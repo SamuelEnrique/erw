@@ -33,11 +33,11 @@
   {
    "name": "SunPower",
    "role": {
-    "value": "Sells and installs home solar through its own sales force and dealers; third quarter 2026 revenue was USD 65.1 million",
+    "value": "Sells and installs home solar; its third quarter 2026 revenue was USD 65.1 million",
     "part": "Installers",
     "as_of": "2026-11-19",
     "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026122000/ea031290001ex99-1.htm",
-    "said": "a solar technology, services, and installation company ... Our Q3'26 revenue was $65.1 million",
+    "said": "a solar technology, services, and installation company ... Our Q3'26 revenue was $65.1 million ... is a leading residential solar services provider in North America",
     "publisher": "SunPower"
    },
    "status": {
@@ -190,11 +190,11 @@
   {
    "name": "Spruce Power",
    "role": {
-    "value": "Owns and services home solar systems across the United States, bought from others and paid for by leases and power agreements",
+    "value": "Owns and runs rooftop solar on homes across the United States, for which homeowners pay by subscription",
     "part": "Lessors and loan funders",
     "as_of": "2026-09-30",
     "url": "https://www.sec.gov/Archives/edgar/data/1772720/000162828026073465/spruearningsrelease-9302026.htm",
-    "said": "a leading owner and operator of distributed solar energy assets across the United States ... Revenues totaled $29.7 million for the third quarter of 2026",
+    "said": "Spruce Power is a leading owner and operator of distributed solar energy assets across the United States. We provide subscription-based services that make it easy for homeowners to benefit from rooftop solar power and battery storage.",
     "publisher": "Spruce Power"
    },
    "status": {
@@ -268,7 +268,7 @@
   {
    "name": "SunStrong Management",
    "role": {
-    "value": "Runs billing, upkeep and customer support for more than 500,000 home solar systems that others own",
+    "value": "Runs billing, upkeep and customer support for some 500K home solar systems",
     "part": "Lessors and loan funders",
     "as_of": "2026-12-21",
     "url": "https://sunstrongmanagement.com/",
@@ -284,7 +284,7 @@
   {
    "name": "PosiGen",
    "role": {
-    "value": "A home solar lessor that is winding down: in February 2026 it passed its customers' accounts to other firms",
+    "value": "A home solar company in restructuring, whose customers' accounts passed in February 2026 to Renewbrook, SunStrong and GoodLeap",
     "part": "Lessors and loan funders",
     "as_of": "2026-02-16",
     "url": "https://posigen.com/",
@@ -325,11 +325,11 @@
   {
    "name": "SolarEdge Technologies",
    "role": {
-    "value": "Makes the inverters and power optimizers used in home and business solar systems, some of them now made in Texas and Florida",
+    "value": "Makes inverters, power optimizers and batteries for home and business solar, with inverters and optimizers now made in Texas and Florida",
     "part": "Panels and inverters",
     "as_of": "2026-09-30",
     "url": "https://www.sec.gov/Archives/edgar/data/1419612/000117891326005036/zk2636287.htm",
-    "said": "inverters in Texas, power optimizers and inverters in Florida",
+    "said": "We develop, manufacture and sell products that address a broad range of energy market segments through our diversified product offering, including residential, commercial and large scale PV, energy storage and backup solutions ... inverters in Texas, power optimizers and inverters in Florida",
     "publisher": "SolarEdge Technologies"
    },
    "status": {
@@ -403,11 +403,11 @@
   {
    "name": "Silfab Solar",
    "role": {
-    "value": "Makes solar panels for homes and businesses in the United States and Canada",
+    "value": "Makes solar panels for homes, businesses and solar farms, in Washington State and South Carolina; since 21 December 2026 it is protected from its creditors by a Canadian court while it seeks a buyer",
     "part": "Panels and inverters",
     "as_of": "2026-12-21",
-    "url": "https://silfabsolar.com/",
-    "said": "Silfab Solar products are designed and engineered specifically for the North American environment. ... EXCLUSIVELY MADE IN THE USA.",
+    "url": "https://silfabsolar.com/silfab-solar-takes-strategic-action-under-ccaa-to-facilitate-sale-transaction/",
+    "said": "obtained an order from the Ontario Superior Court of Justice (the \"Canadian Court\") granting Silfab protection from creditors under the Companies' Creditors Arrangement Act (\"CCAA\") in Canada to facilitate a sale of the business that will allow for continued operations. ... Silfab has operating facilities in Burlington, Washington, and Fort Mill, South Carolina.",
     "publisher": "Silfab Solar"
    },
    "status": {
@@ -424,7 +424,7 @@
     "publisher": "BDC Capital"
    },
    "not_found": {
-    "round": "its site has no newsroom this reader could open; its releases of 2023 and 2024 are on Business Wire, whose robots file could not be read on the day (time out)"
+    "round": "its press pages give none; its releases of 2023 and 2024 are on Business Wire, whose robots file could not be read on the day (time out)"
    }
   },
   {
@@ -548,7 +548,7 @@
   {
    "gap": "",
    "date": "2026-02-12",
-   "what": "The Treasury and the IRS issued Notice 2026-15, interim rules for telling whether leased solar holds too much equipment from China and other barred countries to earn the Section 48E credit.",
+   "what": "The Treasury and the IRS issued Notice 2026-15, interim rules for telling whether a project, leased home solar included, took too much help from a barred foreign entity to earn its tax credit.",
    "kind": "law, tax guidance or tariff",
    "parties": "US Treasury; Internal Revenue Service",
    "law": "Section 48E of the tax code; Notice 2026-15",
@@ -569,7 +569,7 @@
   {
    "gap": "",
    "date": "2026-02-16",
-   "what": "PosiGen, a lessor in restructuring, moved its customers' billing and upkeep to Renewbrook and SunStrong and its unfinished projects to GoodLeap.",
+   "what": "PosiGen, a home solar company in restructuring, moved its customers' billing and upkeep to Renewbrook and SunStrong and its unfinished projects to GoodLeap.",
    "kind": "failure, fire or closure",
    "parties": "PosiGen; Renewbrook; SunStrong; GoodLeap",
    "law": "",
@@ -601,11 +601,11 @@
    "publisher": "California Court of Appeal",
    "state": {
     "is": "followed",
-    "date": "2026-04-20",
-    "what": "The groups that sued asked the California Supreme Court on 20 April 2026 to overturn it; no primary page read here gives that court's answer.",
-    "url": "https://biologicaldiversity.org/w/news/press-releases/",
-    "said": "California's Regressive Rooftop Solar Policy Hit With Second Appeal to State Supreme Court April 20, 2026 ... have appealed to the California Supreme Court to overturn the state's new rooftop solar policy after a lower court approved it a second time.",
-    "publisher": "Center for Biological Diversity"
+    "date": "2026-06-10",
+    "what": "The California Supreme Court refused on 10 June 2026 to hear a further appeal, so the tariff stands.",
+    "url": "https://supreme.courts.ca.gov/sites/default/files/supremecourt/default/documents/conference%20results%20-%20061026%20-%20R.pdf",
+    "said": "Results from the petition conference of 6/10/2026 ... CENTER FOR BIOLOGICAL DIVERSITY v. PUBLIC S296256 A167721 Petition for Review Denied UTILITIES COMMISSION (PACIFIC GAS AND ELECTRIC COMPANY)",
+    "publisher": "Supreme Court of California"
    }
   },
   {
@@ -653,10 +653,10 @@
   {
    "gap": "",
    "date": "2026-04-08",
-   "what": "Palmetto sold USD 300 million of the investment tax credits earned by its home systems to a corporate buyer.",
+   "what": "Palmetto said it had completed a transfer of USD 300 million of investment tax credits to a buyer.",
    "kind": "private round or project finance",
    "parties": "Palmetto",
-   "law": "Section 48E of the tax code",
+   "law": "",
    "rank": 1,
    "url": "https://www.prnewswire.com/news/palmetto/",
    "title": "Palmetto Mobilizes $300 Million in ITC Transfers as Corporate Demand for Transferable Clean-Energy Credits Accelerates",
@@ -665,7 +665,7 @@
    "state": {
     "is": "final",
     "date": "2026-04-08",
-    "what": "Palmetto sold USD 300 million of the investment tax credits earned by its home systems to a corporate buyer.",
+    "what": "Palmetto said it had completed a transfer of USD 300 million of investment tax credits to a buyer.",
     "url": "https://www.prnewswire.com/news/palmetto/",
     "said": "Apr 08, 2026, 14:43 ET Palmetto Mobilizes $300 Million in ITC Transfers as Corporate Demand for Transferable Clean-Energy Credits Accelerates Palmetto, America's leading consumer energy platform, today announced the completion of its next $300 million Investment Tax Credit (ITC) transfer to",
     "publisher": "Palmetto"
@@ -702,7 +702,7 @@
    "rank": 1,
    "url": "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070158/run-20260930.htm",
    "title": "Sunrun Form 10-Q, third quarter 2026",
-   "said": "On June 6, 2026, the U.S. District Court for the District of Columbia vacated Notice 2025-42 in its entirety and remanded it to the IRS for further consideration.",
+   "said": "Notice 2025-42, which provides for beginning of construction rules for wind and solar ... On June 6, 2026, the U.S. District Court for the District of Columbia vacated Notice 2025-42 in its entirety and remanded it to the IRS for further consideration.",
    "publisher": "Sunrun",
    "state": {
     "is": "still open",
@@ -884,7 +884,7 @@
   {
    "gap": "",
    "date": "2026-10-02",
-   "what": "GoodLeap closed a USD 389 million sale of notes backed by its home improvement and solar loans, its 26th.",
+   "what": "GoodLeap, which lends for home solar and other home work, closed a USD 389 million securitization, its 26th.",
    "kind": "private round or project finance",
    "parties": "GoodLeap",
    "law": "",
@@ -896,7 +896,7 @@
    "state": {
     "is": "final",
     "date": "2026-10-02",
-    "what": "GoodLeap closed a USD 389 million sale of notes backed by its home improvement and solar loans, its 26th.",
+    "what": "GoodLeap, which lends for home solar and other home work, closed a USD 389 million securitization, its 26th.",
     "url": "https://www.prnewswire.com/news/goodleap/",
     "said": "Oct 02, 2026, 12:00 ET GoodLeap Announces Closing of $389 Million Securitization Bringing the Company's Total to 26 GoodLeap, LLC, America's leading technology for financing and software products to deploy sustainable solutions, announced the closing of GoodLeap",
     "publisher": "GoodLeap"
@@ -947,7 +947,7 @@
   {
    "gap": "",
    "date": "2026-11-20",
-   "what": "Enphase Energy said it would cut about 12 percent of its staff, some 320 people, as US home solar demand fell after the credit ended.",
+   "what": "Enphase Energy said it would cut about 12 percent of its staff, some 320 people.",
    "kind": "failure, fire or closure",
    "parties": "Enphase Energy",
    "law": "",
@@ -1068,6 +1068,27 @@
     "url": "https://seia.org/research-resources/solar-market-insight-report-q4-2026/",
     "said": "December 8, 2026 ... The residential segment installed 870 MWdc of solar capacity, declining 24% year-over-year and 14% quarter-over-quarter. ... residential solar experienced its lowest quarter since Q3 2020 as the market continues to adjust to the elimination of the 25D tax credit.",
     "publisher": "Solar Energy Industries Association"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-21",
+   "what": "The panel maker Silfab Solar won protection from its creditors in an Ontario court and filed in Delaware too, to sell the business as a going concern with up to USD 50 million of new loans.",
+   "kind": "failure, fire or closure",
+   "parties": "Silfab Solar; FTI Consulting Canada; its term loan lenders",
+   "law": "Companies' Creditors Arrangement Act (Canada); chapter 15 of the US Bankruptcy Code",
+   "rank": 1,
+   "url": "https://silfabsolar.com/silfab-solar-takes-strategic-action-under-ccaa-to-facilitate-sale-transaction/",
+   "title": "Silfab Solar Takes Strategic Action Under CCAA to Facilitate Sale Transaction",
+   "said": "December 21, 2026 Expects to conduct court-supervised sale and investment solicitation process, building on positive momentum to identify a buyer for the business as a going concern ... obtained an order from the Ontario Superior Court of Justice (the \"Canadian Court\") granting Silfab protection from creditors under the Companies' Creditors Arrangement Act (\"CCAA\") in Canada to facilitate a sale of the business that will allow for continued operations. ... has commenced chapter 15 proceedings in the United States Bankruptcy Court for the District of Delaware ... agreed to provide up to $50 million in debtor-in-possession (\"DIP\") financing.",
+   "publisher": "Silfab Solar",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "The court's stay runs to 31 December 2026, and Silfab goes back to it on 30 December for leave to run the sale.",
+    "url": "https://silfabsolar.com/silfab-solar-takes-strategic-action-under-ccaa-to-facilitate-sale-transaction/",
+    "said": "for an initial period up to and including December 31, 2026 ... Silfab will participate in a \"comeback hearing\" before the Canadian Court on December 30, 2026, where the Company will seek, among other things, access to the full amount of its DIP financing, Canadian Court approval of the SISP, and an extension of the stay of proceedings.",
+    "publisher": "Silfab Solar"
    }
   }
  ],

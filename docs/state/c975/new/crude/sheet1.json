@@ -1,0 +1,638 @@
+{
+ "key": "crude",
+ "niche": "US crude oil exports",
+ "geography": "United States",
+ "question": "How much crude oil is the United States sending abroad each week, and does that cover the crude it brings in?",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Enbridge: what it does in the niche: Owns the Enbridge Ingleside Energy Center near Corpus Christi, the largest crude export terminal by volume in North America, able to load 1.6 million barrels a day. (as of 2025-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/895728/000119312526049810/enb-20251231.htm",
+   "said": "We own 100% of the EIEC, the largest crude oil export terminal by volume in North America. EIEC has an export capability of 1.6 mmbpd."
+  },
+  {
+   "id": "c1.status",
+   "claim": "Enbridge: is Public, listed as NYSE: ENB, today",
+   "url": "https://www.prnewswire.com/news-releases/enbridge-reports-strong-third-quarter-results-places-over-3-billion-of-gas-transmission-projects-into-service-and-reaffirms-2026-financial-guidance-302931417.html",
+   "said": "Enbridge Inc. (Enbridge or the Company) (TSX: ENB) (NYSE: ENB)"
+  },
+  {
+   "id": "c2.role",
+   "claim": "Gibson Energy: what it does in the niche: Owns the Gateway terminal at Ingleside, Texas, whose two deep-water docks can load two very large crude carriers at once, with a permitted 1 million barrels a day. (as of 2026-12-21)",
+   "url": "https://www.gibsonenergy.com/operations/south-texas-gateway-terminal/",
+   "said": "With two deep-water docks that enable the simultaneous loading of two VLCCs (Very Large Crude Carriers) and a permitted throughput capacity of 1 mmbbl/d, STGT is the second largest U.S. crude oil export terminal by capacity"
+  },
+  {
+   "id": "c2.status",
+   "claim": "Gibson Energy: is Public, listed as TSX: GEI, today",
+   "url": "https://www.gibsonenergy.com/press-releases/gibson-energy-reports-third-quarter-2026-results-highlighted-by-record-consolidated-and-infrastructure-adjusted-ebitda-and-sanctions-the-chauvin-pipeline-expansion-project/",
+   "said": "Gibson Energy Inc. (TSX:GEI)"
+  },
+  {
+   "id": "c3.role",
+   "claim": "Enterprise Products Partners: what it does in the niche: Runs crude docks on the Houston Ship Channel that can load up to 2.9 million barrels a day, and holds the federal license for the Sea Port Oil Terminal, an offshore port it has not decided to build. (as of 2025-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231.htm",
+   "said": "The EHT marine terminal located on the Houston Ship Channel includes export assets capable of loading up to 2.9 MMBPD of crude oil. ... In April 2024, we received the deepwater port license for SPOT from the U.S. Department of Transportation's Maritime Administration. While we have not made a final investment decision, we continue to hold the license and monitor customer demand for this project."
+  },
+  {
+   "id": "c3.status",
+   "claim": "Enterprise Products Partners: is Public, listed as NYSE: EPD, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000031/epd-20260930.htm",
+   "said": "We are a publicly traded Delaware limited partnership, the common units of which are listed on the New York Stock Exchange (“NYSE”) under the ticker symbol “EPD.”"
+  },
+  {
+   "id": "c4.role",
+   "claim": "Energy Transfer: what it does in the niche: Owns the Nederland and Houston terminals on the Texas coast, which store crude and load it onto ships; Houston's five deep-water docks can load Suezmax tankers. (as of 2025-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et-20251231.htm",
+   "said": "This facility has five deep-water ship docks on the Houston Ship Channel capable of loading and unloading Suezmax cargo vessels"
+  },
+  {
+   "id": "c4.status",
+   "claim": "Energy Transfer: is Public, listed as NYSE: ET, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et-20251231.htm",
+   "said": "Common Units ET New York Stock Exchange"
+  },
+  {
+   "id": "c5.role",
+   "claim": "Eagle Ford Terminals Corpus Christi: what it does in the niche: Owns the Eagle Ford Corpus Christi terminal, a crude terminal on the Corpus Christi waterfront in which Plains All American and Enterprise Products each hold half. (as of 2025-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/paa-20251231.htm",
+   "said": "We own a 50% interest in the entity that owns the Eagle Ford Corpus Christi terminal through a joint venture with a subsidiary of Enterprise Products."
+  },
+  {
+   "id": "c5.status",
+   "claim": "Eagle Ford Terminals Corpus Christi: is Private, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/paa-20251231.htm",
+   "said": "We own a 50% interest in the entity that owns the Eagle Ford Corpus Christi terminal through a joint venture with a subsidiary of Enterprise Products."
+  },
+  {
+   "id": "c5.owner",
+   "claim": "Eagle Ford Terminals Corpus Christi: is owned by Plains All American (50%) and Enterprise Products Partners (50%)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/paa-20251231.htm",
+   "said": "We own a 50% interest in the entity that owns the Eagle Ford Corpus Christi terminal through a joint venture with a subsidiary of Enterprise Products."
+  },
+  {
+   "id": "c6.role",
+   "claim": "Plains All American Pipeline: what it does in the niche: Operates the Cactus II and Cactus III pipelines, which carry Permian crude to Corpus Christi: about 670,000 and over 600,000 barrels a day. (as of 2025-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/paa-20251231.htm",
+   "said": "The Cactus II Pipeline is a Permian mainline system that extends directly to the Corpus Christi market and has a capacity of approximately 670,000 barrels per day. ... We own and operate the Cactus III Pipeline (formerly the EPIC Crude Oil Pipeline), which we acquired from EPIC Crude Holdings, LP (“EPIC”) in the fourth quarter of 2025. The Cactus III Pipeline has a capacity of over 600,000 barrels per day"
+  },
+  {
+   "id": "c6.status",
+   "claim": "Plains All American Pipeline: is Public, listed as Nasdaq: PAA, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/paa-20251231.htm",
+   "said": "Our common units are listed on the Nasdaq Global Select Market (“Nasdaq”) under the ticker symbol “PAA.”"
+  },
+  {
+   "id": "c7.role",
+   "claim": "Cactus II Pipeline: what it does in the niche: Owns the pipeline that carries about 670,000 barrels a day of Permian crude to the Corpus Christi market. (as of 2025-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/paa-20251231.htm",
+   "said": "The Cactus II Pipeline is a Permian mainline system that extends directly to the Corpus Christi market and has a capacity of approximately 670,000 barrels per day."
+  },
+  {
+   "id": "c7.status",
+   "claim": "Cactus II Pipeline: is Private, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/paa-20251231.htm",
+   "said": "We operate the Cactus II Pipeline and own a 70% interest in Cactus II, the entity that owns the Cactus II Pipeline, through a joint venture with Enbridge Inc."
+  },
+  {
+   "id": "c7.owner",
+   "claim": "Cactus II Pipeline: is owned by Plains All American (70%) and Enbridge, its partner in the joint venture",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/paa-20251231.htm",
+   "said": "We operate the Cactus II Pipeline and own a 70% interest in Cactus II, the entity that owns the Cactus II Pipeline, through a joint venture with Enbridge Inc."
+  },
+  {
+   "id": "c8.role",
+   "claim": "Sentinel Midstream: what it does in the niche: Develops Texas GulfLink, a deepwater crude export port about 30 miles off Freeport, Texas, able to load very large crude carriers full at sea; it said on 5 May 2026 that building would begin at once. (as of 2026-05-05)",
+   "url": "https://www.texasgulflink.com/sentinel-midstream-advances-texas-gulflink-deepwater-port/",
+   "said": "Upon this commencement, Texas GulfLink will immediately begin construction of its deepwater crude oil export terminal"
+  },
+  {
+   "id": "c8.status",
+   "claim": "Sentinel Midstream: is Private, today",
+   "url": "https://www.crestafunds.com/cresta-closes-a-new-investment-vehicle-to-support-the-growth-of-sentinel-midstreams-enercoast-platform/",
+   "said": "today announced the completion of a new investment vehicle for Sentinel Midstream (Sentinel), a liquids pipeline platform across the Gulf Coast. The new vehicle, managed by Cresta and backed by investor Endurance Investment Partners (Endurance)"
+  },
+  {
+   "id": "c8.owner",
+   "claim": "Sentinel Midstream: is owned by Cresta Fund Management, through a vehicle it manages and Endurance Investment Partners backs",
+   "url": "https://www.crestafunds.com/cresta-closes-a-new-investment-vehicle-to-support-the-growth-of-sentinel-midstreams-enercoast-platform/",
+   "said": "today announced the completion of a new investment vehicle for Sentinel Midstream (Sentinel), a liquids pipeline platform across the Gulf Coast. The new vehicle, managed by Cresta and backed by investor Endurance Investment Partners (Endurance), will provide liquidity to existing investors while enabling Cresta to remain a long-term partner in Sentinel's growth strategy."
+  },
+  {
+   "id": "c9.role",
+   "claim": "Port of Corpus Christi Authority: what it does in the niche: Runs the port and ship channel through which more US crude is exported than through any other: it calls itself the largest crude export gateway in the country, with a channel 54 feet deep. (as of 2026-12-21)",
+   "url": "https://portofcc.com/about/",
+   "said": "ranking #1 largest crude oil export gateway in the US, and third largest in the world. With a 54-foot-deep channel"
+  },
+  {
+   "id": "c9.status",
+   "claim": "Port of Corpus Christi Authority: is Government, today",
+   "url": "https://portofcc.com/port-of-corpus-christi-commission/",
+   "said": "The Authority is governed by a Port Commission composed of seven commissioners who serve without pay. ... Three commissioners are appointed by the Corpus Christi City Council"
+  },
+  {
+   "id": "c10.role",
+   "claim": "MPLX: what it does in the niche: Holds 41% of LOOP LLC, which includes the Louisiana Offshore Oil Port, a deepwater port built to unload crude, with its storage. (as of 2025-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1552000/000155200026000009/mplx-20251231.htm",
+   "said": "LOOP LLC(3) 48\" 48 41% ... LOOP LLC also includes the Louisiana Offshore Oil Port, a deepwater offloading crude oil port, as well as temporary crude oil storage."
+  },
+  {
+   "id": "c10.status",
+   "claim": "MPLX: is Public, listed as NYSE: MPLX, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1552000/000155200026000045/mplxq32026earningsrelease.htm",
+   "said": "MPLX LP (NYSE: MPLX) today reported"
+  },
+  {
+   "id": "c11.role",
+   "claim": "EOG Resources: what it does in the niche: An oil producer that sold some of its crude at the Port of Corpus Christi for export in 2025. (as of 2025-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/821189/000082118926000054/eog-20251231.htm",
+   "said": "In 2025, EOG also sold crude oil at the Port of Corpus Christi for export to foreign destinations."
+  },
+  {
+   "id": "c11.status",
+   "claim": "EOG Resources: is Public, listed as NYSE: EOG, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/821189/000082118926000054/eog-20251231.htm",
+   "said": "Common Stock, par value $0.01 per share EOG New York Stock Exchange"
+  },
+  {
+   "id": "c12.role",
+   "claim": "Occidental: what it does in the niche: An oil producer whose marketing arm sells its own crude and crude it buys, and whose marketing results move with demand for export sales and the price gap between Midland and the Gulf Coast. (as of 2025-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000162828026009059/oxy-20251231.htm",
+   "said": "The marketing group markets substantially all of the Company's oil, NGL and natural gas production and optimizes its transportation and storage capacity. The Company's third-party marketing activities focus on purchasing oil, NGL and natural gas for resale ... Midstream and marketing segment results can experience volatility depending on commodity price changes, demand impacting export sales, the Midland-to-Gulf-Coast oil spreads and Waha-to-Gulf-Coast gas spreads."
+  },
+  {
+   "id": "c12.status",
+   "claim": "Occidental: is Public, listed as NYSE: OXY, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000162828026072193/oxyex9919-30x26earningsrel.htm",
+   "said": "Occidental (NYSE: OXY) today announced results for the third quarter of 2026"
+  },
+  {
+   "id": "c13.role",
+   "claim": "Trafigura: what it does in the niche: A commodity trading house that buys, ships and sells crude; in its year to September 2026 it was awarded a major share of the barrels released from the US Strategic Petroleum Reserve. (as of 2026-09-30)",
+   "url": "https://www.trafigura.com/media/miadal41/2026_trafigura_annual_report.pdf",
+   "said": "We were also awarded a major allocation of barrels ... released from the US Strategic Petroleum Reserve"
+  },
+  {
+   "id": "c13.status",
+   "claim": "Trafigura: is Private, today",
+   "url": "https://www.trafigura.com/news-and-insights/press-releases/2026/trafigura-publishes-2026-annual-results/",
+   "said": "Founded over 30 years ago and owned by its employees"
+  },
+  {
+   "id": "c13.owner",
+   "claim": "Trafigura: is owned by Its employees: more than 1,400 are shareholders",
+   "url": "https://www.trafigura.com/news-and-insights/press-releases/2026/trafigura-publishes-2026-annual-results/",
+   "said": "Founded over 30 years ago and owned by its employees ... The Group employs approximately 14,500 people, of which more than 1,400 are shareholders"
+  },
+  {
+   "id": "c14.role",
+   "claim": "Teekay Tankers: what it does in the niche: Owns crude tankers and a ship-to-ship transfer business that lighters cargoes in the US Gulf and the Caribbean. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1419945/000141994526000070/tnkq3-26erdocument.htm",
+   "said": "owns a ship-to-ship transfer business that performs full service lightering and lightering support operations in the U.S. Gulf and Caribbean"
+  },
+  {
+   "id": "c14.status",
+   "claim": "Teekay Tankers: is Public, listed as NYSE: TNK, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1419945/000141994526000070/tnkq3-26erdocument.htm",
+   "said": "Teekay Tankers' Class A common shares trade on the New York Stock Exchange under the symbol “TNK.”"
+  },
+  {
+   "id": "c15.role",
+   "claim": "International Seaways: what it does in the niche: Owns crude tankers up to the largest class and a business that lighters crude from ship to ship in the US Gulf. (as of 2025-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926020113/insw-20251231x10k.htm",
+   "said": "Our Crude Tankers reportable business segment is made up of a fleet of VLCCs, Suezmaxes, and Aframaxes engaged in the worldwide transportation of crude oil. ... This segment also includes our Crude Tankers Lightering business through which we provide ship-to-ship (or “STS”) lightering support services and full-service STS lightering to customers in the U.S. Gulf (“USG”)"
+  },
+  {
+   "id": "c15.status",
+   "claim": "International Seaways: is Public, listed as NYSE: INSW, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123058/tm2629068d1_ex99-1.htm",
+   "said": "International Seaways, Inc. (NYSE: INSW)"
+  },
+  {
+   "id": "c16.role",
+   "claim": "Kpler: what it does in the niche: Sells data on the ships, cargoes and stocks of crude and other commodities, tracking crude exports by grade. (as of 2026-12-21)",
+   "url": "https://www.kpler.com/solutions/fundamental-intelligence/oils-chemicals",
+   "said": "Leverage Kpler's coverage of 720+ grades to gain clarity into shifts in the global oil & chemicals markets."
+  },
+  {
+   "id": "c16.status",
+   "claim": "Kpler: is Private, today",
+   "url": "https://www.kpler.com/blog/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth",
+   "said": "Insight Partners, an investor since 2022, remains a shareholder alongside Kpler's founders"
+  },
+  {
+   "id": "c16.owner",
+   "claim": "Kpler: its named investors include Sixth Street, Insight Partners, the founders François Cazor and Jean Maynier, and the management team",
+   "url": "https://www.kpler.com/blog/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth",
+   "said": "today announced the completion of a previously announced investment by Sixth Street, which has acquired over $1.5bn worth of shares in the company. Insight Partners, an investor since 2022, remains a shareholder alongside Kpler's founders François Cazor and Jean Maynier and the management team. Five Arrows has exited its investment."
+  },
+  {
+   "id": "c16.round",
+   "claim": "Kpler: its latest funding round is Purchase of existing shares by a new investor, over $1.5bn, 2026-11-20, from Sixth Street",
+   "url": "https://www.kpler.com/blog/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth",
+   "said": "today announced the completion of a previously announced investment by Sixth Street, which has acquired over $1.5bn worth of shares in the company."
+  },
+  {
+   "id": "c17.role",
+   "claim": "Vortexa: what it does in the niche: Sells tracking and analysis of oil and gas cargoes at sea, crude oil among them. (as of 2026-12-21)",
+   "url": "https://www.vortexa.com/",
+   "said": "Track global flows of crude, clean and dirty products, and LNG, down to grade level"
+  },
+  {
+   "id": "c17.status",
+   "claim": "Vortexa: is Private, today",
+   "url": "https://assets.ctfassets.net/flb0vcva9nx7/6hpLHzSx3XCIXpQOXqbvCq/c8266b156edebc4623bd4341cb5ff826/Vortexa_Oxford_-_Press_Release_-_April_14th_2026.pdf",
+   "said": "today announced a $50m strategic debt financing with Oxford Finance LLC, complementing its Series C financing led by Morgan Stanley"
+  },
+  {
+   "id": "c17.owner",
+   "claim": "Vortexa: its named investors include Morgan Stanley Expansion Capital, Notion Capital, Monashees, Metaplanet, FJ Labs and Communitas Capital",
+   "url": "https://assets.ctfassets.net/flb0vcva9nx7/5XOHq2p3y9smvhsGZ73KCR/c123b88ac48197a4e6c30dea2a292377/CRC6178910-FINAL-Vortexa-x-Expansion-Capital-Series-C.pdf",
+   "said": "Investment funds managed by Morgan Stanley Expansion Capital spearheaded the funding, with strong participation from existing investors Notion Capital, Monashees, Metaplanet, FJ Labs and Communitas Capital."
+  },
+  {
+   "id": "c17.round",
+   "claim": "Vortexa: its latest funding round is Debt financing, $50m, 2026-04-14, from Oxford Finance",
+   "url": "https://assets.ctfassets.net/flb0vcva9nx7/6hpLHzSx3XCIXpQOXqbvCq/c8266b156edebc4623bd4341cb5ff826/Vortexa_Oxford_-_Press_Release_-_April_14th_2026.pdf",
+   "said": "today announced a $50m strategic debt financing with Oxford Finance LLC, complementing its Series C financing led by Morgan Stanley"
+  },
+  {
+   "id": "c18.role",
+   "claim": "Voyager Portal: what it does in the niche: Sells software with which charterers, traders and brokers run voyages and settle demurrage, the charge for a ship kept waiting. (as of 2025-07-31)",
+   "url": "https://www.voyagerportal.com/resources/voyager-portal-funding-motion-ventures/",
+   "said": "Voyager is a software platform that helps commodity charterers, traders and brokers manage complex maritime workflows by digitising and automating voyage operations and demurrage processes."
+  },
+  {
+   "id": "c18.status",
+   "claim": "Voyager Portal: is Private, today",
+   "url": "https://www.voyagerportal.com/resources/voyager-portal-funding-motion-ventures/",
+   "said": "Maritime software company Voyager Portal has secured strategic funding from Singapore-based venture capital firm Motion Ventures"
+  },
+  {
+   "id": "c18.owner",
+   "claim": "Voyager Portal: its named investors include Motion Ventures",
+   "url": "https://www.voyagerportal.com/resources/voyager-portal-funding-motion-ventures/",
+   "said": "Maritime software company Voyager Portal has secured strategic funding from Singapore-based venture capital firm Motion Ventures"
+  },
+  {
+   "id": "c18.round",
+   "claim": "Voyager Portal: its latest funding round is Strategic funding, not disclosed, 2025-07-31, from Motion Ventures",
+   "url": "https://www.voyagerportal.com/resources/voyager-portal-funding-motion-ventures/",
+   "said": "Maritime software company Voyager Portal has secured strategic funding from Singapore-based venture capital firm Motion Ventures to accelerate development of its AI-powered platform"
+  },
+  {
+   "id": "c19.role",
+   "claim": "Argus Media: what it does in the niche: Publishes the prices US crude is sold on: its WTI assessments at Midland and Houston are physical benchmarks for US crude. (as of 2026-12-21)",
+   "url": "https://www.argusmedia.com/en/commodities/crude",
+   "said": "For more than two decades Argus WTI assessments at Midland and Houston have been the standard physical benchmarks for US crude"
+  },
+  {
+   "id": "c19.status",
+   "claim": "Argus Media: is Private, today",
+   "url": "https://www.argusmedia.com/en/about-argus",
+   "said": "Argus remains a privately held UK-registered company owned by employee shareholders and global growth equity firm General Atlantic."
+  },
+  {
+   "id": "c19.owner",
+   "claim": "Argus Media: is owned by Its employee shareholders and General Atlantic",
+   "url": "https://www.argusmedia.com/en/about-argus",
+   "said": "Argus remains a privately held UK-registered company owned by employee shareholders and global growth equity firm General Atlantic."
+  },
+  {
+   "id": "p1",
+   "claim": "plant Enbridge Ingleside Energy Center, Texas: is owned by Enbridge (100%)",
+   "url": "https://www.sec.gov/Archives/edgar/data/895728/000119312526049810/enb-20251231.htm",
+   "said": "We own 100% of the EIEC, the largest crude oil export terminal by volume in North America."
+  },
+  {
+   "id": "p2",
+   "claim": "plant Gateway Terminal (South Texas Gateway), Ingleside, Texas: is owned by Gibson Energy (100%)",
+   "url": "https://www.gibsonenergy.com/press-releases/gibson-energy-announces-closing-of-acquisition-of-south-texas-gateway-terminal-and-exchange-of-subscription-receipts-into-common-shares/",
+   "said": "is pleased to announce the closing of the acquisition of 100% of the membership interests of South Texas Gateway Terminal LLC"
+  },
+  {
+   "id": "p3",
+   "claim": "plant Enterprise Hydrocarbons Terminal, Houston Ship Channel, Texas: is owned by Enterprise Products Partners (100%)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231.htm",
+   "said": "Description of Asset Location Ownership Interest ... EHT (crude oil) Texas 100.0 %"
+  },
+  {
+   "id": "p4",
+   "claim": "plant Beaumont Marine West, Texas: is owned by Enterprise Products Partners (100%)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231.htm",
+   "said": "Description of Asset Location Ownership Interest ... Beaumont Marine West Texas 100.0 %"
+  },
+  {
+   "id": "p5",
+   "claim": "plant Nederland Terminal, Texas: is owned by Energy Transfer (100%)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et-20251231.htm",
+   "said": "Nederland Terminal 100 %"
+  },
+  {
+   "id": "p6",
+   "claim": "plant Houston Terminal, Texas: is owned by Energy Transfer (100%)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et-20251231.htm",
+   "said": "Houston Terminal 100 %"
+  },
+  {
+   "id": "p9",
+   "claim": "plant Eagle Ford Corpus Christi terminal, Texas: is owned by Plains All American (50%) and Enterprise Products Partners (50%)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/paa-20251231.htm",
+   "said": "We own a 50% interest in the entity that owns the Eagle Ford Corpus Christi terminal through a joint venture with a subsidiary of Enterprise Products."
+  },
+  {
+   "id": "p10",
+   "claim": "plant Texas GulfLink, offshore Freeport, Texas (being built): is owned by Sentinel Midstream",
+   "url": "https://www.texasgulflink.com/sentinel-midstream-advances-texas-gulflink-deepwater-port/",
+   "said": "Sentinel will lead the development of Texas GulfLink, overseeing construction, commercial operations, and long-term management of the terminal."
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-03-02: Iran closed the Strait of Hormuz, and tanker rates from the US Gulf Coast rose to record highs as demand for crude rose and ships ran short.",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67386",
+   "said": "The price increase followed Iran's closure of the Strait of Hormuz on March 2. ... Crude oil tanker rates from the Americas, especially the U.S. Gulf Coast, also rose to record highs because of high demand for crude oil and fewer vessels available for shipment."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Iran closed the Strait of Hormuz, and tanker rates from the US Gulf Coast rose to record highs as demand for crude rose and ships ran short.\" is still open as of 2026-11-19: The conflict runs on. Shipments through the strait rose in the third quarter from the second, when they were severely constrained.",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68485",
+   "said": "Oil shipments through the Strait of Hormuz and Suez Canal each increased while those through the Bab el-Mandeb decreased compared with the second quarter, when flows were severely constrained following the onset of the conflict with Iran. ... Steadily increasing flows through the Strait of Hormuz have helped push prices down."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-03-11: The President authorized the release of 172 million barrels from the Strategic Petroleum Reserve, the US part of a 400 million barrel release by 32 nations.",
+   "url": "https://www.energy.gov/articles/united-states-release-172-million-barrels-oil-strategic-petroleum-reserve",
+   "said": "32 member nations of the International Energy Agency unanimously agreed to President Trump's request to lower energy prices with a coordinated release of 400 million barrels of oil and refined products from their respective reserves. ... President Trump authorized the Department of Energy to release 172 million barrels from the Strategic Petroleum Reserve, beginning next week."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"The President authorized the release of 172 million barrels from the Strategic Petroleum Reserve, the US part of a 400 million barrel release by 32 nations.\" was followed on 2026-10-29: The department said its latest awards completed the release of 172 million barrels.",
+   "url": "https://www.energy.gov/hgeo/opr/articles/energy-department-awards-contracts-strategic-petroleum-reserve-part-president",
+   "said": "DOE's latest awards of more than 40 million barrels complete our commitment to release 172 million barrels from the Strategic Petroleum Reserve"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-03-17: The Department of Homeland Security waived the Jones Act, the law on ships that carry cargo between US ports, for a time.",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67386",
+   "said": "On March 17, the U.S. Department of Homeland Security issued a temporary waiver for compliance with the Jones Act, which may contribute to additional shifts in global shipping and tanker availability."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"The Department of Homeland Security waived the Jones Act, the law on ships that carry cargo between US ports, for a time.\" is still open as of 2026-09-04: Ships were still moving fuel from the Gulf Coast under limited waivers.",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68104",
+   "said": "Shipments from the U.S. Gulf Coast on vessels operating under limited Jones Act waivers have partially offset reduced imports."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-04-20: The President found that petroleum production, refining, pipelines, storage and marine terminals are essential to the national defense.",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/04/presidential-determination-pursuant-to-section-303-of-the-defense-production-act-of-1950-as-amended-on-domestic-petroleum-production-refining-and-logistics-capacity/",
+   "said": "domestic petroleum production, refining, and logistics capacity, including exploration and production, gathering and transmission pipelines, storage, and marine terminals, are industrial resources, materials, or critical technology items essential to the national defense"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"The President found that petroleum production, refining, pipelines, storage and marine terminals are essential to the national defense.\" was followed on 2026-10-22: The President made the same finding for the Secretary of War.",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/10/presidential-determination-pursuant-to-section-303-of-the-defense-production-act-of-1950-as-amended-on-domestic-petroleum-production-refining-and-logistics-capacity-c139/",
+   "said": "October 22, 2026 MEMORANDUM FOR THE SECRETARY OF WAR"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-01: The Transportation Department announced that the Maritime Administration will take over deepwater port licensing from the Coast Guard.",
+   "url": "https://www.texasgulflink.com/trumps-transportation-secretary-uleashes-american-energy/",
+   "said": "U.S. Secretary of Transportation Sean P. Duffy today announced the Maritime Administration (MARAD) will take on oversight of deepwater port licensing from the U.S. Coast Guard (USCG)."
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"The Transportation Department announced that the Maritime Administration will take over deepwater port licensing from the Coast Guard.\" was followed on 2026-02-03: The department announced the first license, to Texas GulfLink, and dated the change of oversight to January.",
+   "url": "https://www.crestafunds.com/trumps-transportation-secretary-sean-p-duffy-unleashes-american-energy-awards-texas-gulflink-first-u-s-deepwater-port-license/",
+   "said": "Texas GulfLink, LLC received a license to own, construct, and operate a deepwater port for the export of crude oil from the United States. ... Secretary Duffy announced in January that MARAD will take over and streamline the deepwater port licensing process."
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-01-29: Texas GulfLink received its federal license to build and run a deepwater port for crude exports, more than six years after it applied.",
+   "url": "https://www.texasgulflink.com/home/project-overview/",
+   "said": "Texas GulfLink applied with the Maritime Administration (“MARAD”) for a license to construct, own, operate, and decommission the crude oil export terminal on May 30, 2019 and received its license on January 29, 2026."
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Texas GulfLink received its federal license to build and run a deepwater port for crude exports, more than six years after it applied.\" was followed on 2026-05-05: Sentinel Midstream announced the project's commencement and said building would begin at once.",
+   "url": "https://www.texasgulflink.com/sentinel-midstream-advances-texas-gulflink-deepwater-port/",
+   "said": "Upon this commencement, Texas GulfLink will immediately begin construction of its deepwater crude oil export terminal"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-05-05: Sentinel Midstream announced the start of Texas GulfLink, a deepwater crude export port off Freeport, Texas, with money from the trade agreement between the United States and Japan.",
+   "url": "https://www.texasgulflink.com/sentinel-midstream-advances-texas-gulflink-deepwater-port/",
+   "said": "Sentinel Midstream LLC (Sentinel) today announced the commencement of its Texas GulfLink deepwater port (Texas GulfLink or the Project), marking a significant milestone enabled by funding received pursuant to the U.S.-Japan Trade Agreement."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"Sentinel Midstream announced the start of Texas GulfLink, a deepwater crude export port off Freeport, Texas, with money from the trade agreement between the United States and Japan.\" is still open as of 2026-05-05: The port is to be built; no later page read says it has opened.",
+   "url": "https://www.texasgulflink.com/sentinel-midstream-advances-texas-gulflink-deepwater-port/",
+   "said": "Upon this commencement, Texas GulfLink will immediately begin construction of its deepwater crude oil export terminal"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-04-17: Japan's state bank lent about $104 million, part of a co-financing of about $313 million, to a US company investing in a deepwater crude export terminal off Texas.",
+   "url": "https://www.jbic.go.jp/en/information/press/press-2026/press_00016.html",
+   "said": "signed on April 17 a loan agreement amounting to approximately USD104 million with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC. The loan is co-financed with private financial institutions, bringing the total co-financing amount to approximately USD313 million. ... This project will develop a crude oil export terminal in deep waters off the coast of Texas"
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"Japan's state bank lent about $104 million, part of a co-financing of about $313 million, to a US company investing in a deepwater crude export terminal off Texas.\" was followed on 2026-10-20: The bank raised its loan to about $283 million, and the co-financing to about $850 million.",
+   "url": "https://www.jbic.go.jp/en/information/press/press-2026/press_00100.html",
+   "said": "increased on October 20 the maximum amount of financing available under its loan agreement with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC, to approximately USD283 million (from approximately USD138 million*1). The loan is co-financed with private financial institutions, bringing the total co-financing amount to approximately USD850 million."
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-04-24: US crude exports reached 6,438 thousand barrels a day in the week ending 24 April 2026.",
+   "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCREXUS2&f=W",
+   "said": "04/24 6,438"
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"US crude exports reached 6,438 thousand barrels a day in the week ending 24 April 2026.\" was followed on 2026-12-11: Weekly exports have since come down to 4,284 thousand barrels a day.",
+   "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCREXUS2&f=W",
+   "said": "2026-Dec 12/04 3,538 12/11 4,284"
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-04-24: The United States sent out more crude than it brought in during the week ending 24 April 2026: net imports were minus 688 thousand barrels a day.",
+   "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCRNTUS2&f=W",
+   "said": "04/24 -688"
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"The United States sent out more crude than it brought in during the week ending 24 April 2026: net imports were minus 688 thousand barrels a day.\" was followed on 2026-12-11: The country is a net importer of crude again, by 1,216 thousand barrels a day.",
+   "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCRNTUS2&f=W",
+   "said": "2026-Dec 12/04 2,906 12/11 1,216"
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-07-08: The Energy Information Administration reported that crude exports averaged a record 5.6 million barrels a day in April, 21% above the record of December 2023.",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67825",
+   "said": "Crude oil exports made up the largest share of total petroleum exports, averaging 5.6 million b/d in April, 21% more than the previous record set in December 2023."
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"The Energy Information Administration reported that crude exports averaged a record 5.6 million barrels a day in April, 21% above the record of December 2023.\" was followed on 2026-11-30: Later months are out: May was higher still, at 5,728 thousand barrels a day, and September was down to 4,098.",
+   "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCREXUS2&f=M",
+   "said": "2026 3,922 4,345 4,043 5,593 5,728 4,735 3,556 3,992 4,098"
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-03-10: The Energy Information Administration reported that US crude exports fell 3% in 2025 to 4.0 million barrels a day, the first yearly fall since 2021.",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67324",
+   "said": "Annual U.S. crude oil exports in 2025 decreased 3% from 2024, the first annual decrease since 2021. ... In 2025, the United States exported 4.0 million b/d of crude oil"
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"The Energy Information Administration reported that US crude exports fell 3% in 2025 to 4.0 million barrels a day, the first yearly fall since 2021.\" is done, and nothing later changed it: The count for the year 2025 is published.",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67324",
+   "said": "Annual U.S. crude oil exports in 2025 decreased 3% from 2024, the first annual decrease since 2021."
+  },
+  {
+   "id": "e13",
+   "claim": "on 2026-06-10: The Energy Department asked for bids to borrow up to 40 million barrels of crude from the Strategic Petroleum Reserve.",
+   "url": "https://www.energy.gov/hgeo/opr/articles/energy-department-issues-rfp-advance-president-trumps-172-million-barrel",
+   "said": "today issued a Request for Proposal (RFP) for an exchange of up to 40 million barrels of crude oil from the Strategic Petroleum Reserve (SPR)."
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"The Energy Department asked for bids to borrow up to 40 million barrels of crude from the Strategic Petroleum Reserve.\" was followed on 2026-09-29: The department asked again for bids on up to 40 million barrels.",
+   "url": "https://www.energy.gov/articles/united-states-energy-department-continues-execution-strategic-reserve-release-commitments",
+   "said": "today issued a Request for Proposal (RFP) for an exchange of up to 40 million barrels of crude oil from the Strategic Petroleum Reserve (SPR)"
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-10-29: The Energy Department awarded contracts for more than 40 million barrels from the Strategic Petroleum Reserve, completing the 172 million it had promised.",
+   "url": "https://www.energy.gov/hgeo/opr/articles/energy-department-awards-contracts-strategic-petroleum-reserve-part-president",
+   "said": "DOE's latest awards of more than 40 million barrels complete our commitment to release 172 million barrels from the Strategic Petroleum Reserve"
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"The Energy Department awarded contracts for more than 40 million barrels from the Strategic Petroleum Reserve, completing the 172 million it had promised.\" is still open as of 2026-10-29: The borrowers owe the reserve more than 216 million barrels, to come back from early next year.",
+   "url": "https://www.energy.gov/hgeo/opr/articles/energy-department-awards-contracts-strategic-petroleum-reserve-part-president",
+   "said": "we have secured the return of more than 216 million barrels to the Reserve beginning early next year"
+  },
+  {
+   "id": "e15",
+   "claim": "on 2026-06-17: The United States and Iran signed a memorandum meant, among other things, to bring ships back through the Strait of Hormuz.",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67865",
+   "said": "On June 17, the United States and Iran signed a Memorandum of Understanding (MOU) that, among other things, sought to resume traffic through the Strait of Hormuz."
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"The United States and Iran signed a memorandum meant, among other things, to bring ships back through the Strait of Hormuz.\" was followed on 2026-07-07: Military strikes resumed on 7 July, and crude prices rose.",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68245",
+   "said": "Following the resumption of military strikes on July 7, crude oil prices increased"
+  },
+  {
+   "id": "e16",
+   "claim": "on 2026-05-08: Enbridge said the expansions of its Gray Oak pipeline and of storage at its Ingleside crude export terminal had entered service.",
+   "url": "https://www.prnewswire.com/news-releases/enbridge-reports-strong-first-quarter-results-reaffirms-2026-financial-guidance-and-grows-secured-backlog-to-40-billion-302766377.html",
+   "said": "the Enbridge Ingleside Energy Center Phase VII storage expansion and Gray Oak pipeline expansion entered service"
+  },
+  {
+   "id": "e16.state",
+   "claim": "the event \"Enbridge said the expansions of its Gray Oak pipeline and of storage at its Ingleside crude export terminal had entered service.\" is done, and nothing later changed it: Both are in service.",
+   "url": "https://www.prnewswire.com/news-releases/enbridge-reports-strong-first-quarter-results-reaffirms-2026-financial-guidance-and-grows-secured-backlog-to-40-billion-302766377.html",
+   "said": "the Enbridge Ingleside Energy Center Phase VII storage expansion and Gray Oak pipeline expansion entered service"
+  },
+  {
+   "id": "e17",
+   "claim": "on 2026-08-26: Enbridge agreed to buy Salt Creek Midstream's crude gathering business in the Permian for $600 million.",
+   "url": "https://www.prnewswire.com/news-releases/enbridge-to-extend-permian-export-value-chain-with-acquisition-of-salt-creek-midstreams-crude-gathering-business-302859894.html",
+   "said": "definitive agreement to acquire Salt Creek Midstream's crude oil gathering business, comprising 100% of the Orla and Wink North systems and a 50% interest in the Delaware Crossing (DCX) system for cash consideration of US$600 million"
+  },
+  {
+   "id": "e17.state",
+   "claim": "the event \"Enbridge agreed to buy Salt Creek Midstream's crude gathering business in the Permian for $600 million.\" was followed on 2026-10: Enbridge closed the purchase in October.",
+   "url": "https://www.prnewswire.com/news-releases/enbridge-reports-strong-third-quarter-results-places-over-3-billion-of-gas-transmission-projects-into-service-and-reaffirms-2026-financial-guidance-302931417.html",
+   "said": "In October, we closed our acquisition of Salt Creek Midstream's crude oil gathering business, extending our position deeper into the Permian basin"
+  },
+  {
+   "id": "e18",
+   "claim": "on 2026-09-09: Enbridge agreed to buy the crude oil business of Tallgrass Energy, whose Pony Express pipeline runs from the Rockies to Cushing, for $2.55 billion.",
+   "url": "https://www.sec.gov/Archives/edgar/data/895728/000110465926106344/tm2624881d6_ex99-1.htm",
+   "said": "it has entered into a definitive agreement with wholly-owned subsidiaries of Tallgrass Energy, LP (“Tallgrass”) to acquire its crude oil business which includes ... 75% of Pony Express Pipeline (Pony Express), a 1,050-mile, ~460 kbpd crude system connecting Rockies production to Cushing, OK ... Under the agreement, Enbridge will acquire the business for cash consideration of U.S.$2.55 billion"
+  },
+  {
+   "id": "e18.state",
+   "claim": "the event \"Enbridge agreed to buy the crude oil business of Tallgrass Energy, whose Pony Express pipeline runs from the Rockies to Cushing, for $2.55 billion.\" is still open as of 2026-12-02: The Federal Trade Commission asked for more information on 23 November, and the companies now expect to close late in the first quarter of 2027 or early in the second.",
+   "url": "https://www.prnewswire.com/news-releases/enbridge-declares-3-dividend-increase-announces-2027-financial-guidance-302954676.html",
+   "said": "On November 23, the U.S. Federal Trade Commission (FTC) issued a request to Enbridge for additional information in connection with FTC's review of Enbridge's proposed acquisition of Tallgrass Energy LP's (Tallgrass) crude oil business. ... Enbridge and Tallgrass now expect the proposed transaction to close in late Q1/27 or early Q2/27"
+  },
+  {
+   "id": "e19",
+   "claim": "on 2026-10: Gibson Energy put into service its Wink-to-Gateway project, which improves the connections of its Gateway crude export terminal in Texas.",
+   "url": "https://www.gibsonenergy.com/press-releases/gibson-energy-reports-third-quarter-2026-results-highlighted-by-record-consolidated-and-infrastructure-adjusted-ebitda-and-sanctions-the-chauvin-pipeline-expansion-project/",
+   "said": "In October, placed the Wink-to-Gateway Integration Project into service, enhancing connectivity and operational flexibility at Gateway"
+  },
+  {
+   "id": "e19.state",
+   "claim": "the event \"Gibson Energy put into service its Wink-to-Gateway project, which improves the connections of its Gateway crude export terminal in Texas.\" is done, and nothing later changed it: The project is in service.",
+   "url": "https://www.gibsonenergy.com/press-releases/gibson-energy-reports-third-quarter-2026-results-highlighted-by-record-consolidated-and-infrastructure-adjusted-ebitda-and-sanctions-the-chauvin-pipeline-expansion-project/",
+   "said": "In October, placed the Wink-to-Gateway Integration Project into service, enhancing connectivity and operational flexibility at Gateway"
+  },
+  {
+   "id": "e20",
+   "claim": "on 2026-04-15: The Port of Corpus Christi reported crude exports above 2.4 million barrels a day in March 2026, among its highest months.",
+   "url": "https://portofcc.com/port-of-corpus-christi-customers-move-record-tonnage-in-first-quarter-of-2026/",
+   "said": "Crude oil exports exceeded 2.4 million barrels per day in March 2026, one of the highest monthly levels seen in this market."
+  },
+  {
+   "id": "e20.state",
+   "claim": "the event \"The Port of Corpus Christi reported crude exports above 2.4 million barrels a day in March 2026, among its highest months.\" was followed on 2026-10-20: Crude shipments in the third quarter were 30.4 million tons, 2.8% below a year before.",
+   "url": "https://portofcc.com/port-of-corpus-christi-announces-third-quarter-volumes-and-nine-month-tonnage-record/",
+   "said": "Crude oil shipments totaled 30.4 million tons, a 2.8% decrease from the third quarter of 2025."
+  },
+  {
+   "id": "e21",
+   "claim": "on 2026-10-29: Enterprise Products reported crude volumes at its marine terminals of 926 thousand barrels a day in the third quarter, against 720 thousand a year before.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000028/epd-20261029xex991q.htm",
+   "said": "Total crude oil marine terminal volumes were 926 MBPD in the third quarter of 2026 compared to 720 MBPD in the third quarter of 2025."
+  },
+  {
+   "id": "e21.state",
+   "claim": "the event \"Enterprise Products reported crude volumes at its marine terminals of 926 thousand barrels a day in the third quarter, against 720 thousand a year before.\" is done, and nothing later changed it: The count for the third quarter is published, the latest there is.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000028/epd-20261029xex991q.htm",
+   "said": "Total crude oil marine terminal volumes were 926 MBPD in the third quarter of 2026 compared to 720 MBPD in the third quarter of 2025."
+  },
+  {
+   "id": "e22",
+   "claim": "on 2026-11-20: Kpler, which tracks oil cargoes, said Sixth Street had completed its purchase of over $1.5bn of the company's shares.",
+   "url": "https://www.kpler.com/blog/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth",
+   "said": "today announced the completion of a previously announced investment by Sixth Street, which has acquired over $1.5bn worth of shares in the company."
+  },
+  {
+   "id": "e22.state",
+   "claim": "the event \"Kpler, which tracks oil cargoes, said Sixth Street had completed its purchase of over $1.5bn of the company's shares.\" is done, and nothing later changed it: The purchase is complete and Five Arrows is out.",
+   "url": "https://www.kpler.com/blog/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth",
+   "said": "today announced the completion of a previously announced investment by Sixth Street ... Five Arrows has exited its investment."
+  },
+  {
+   "id": "e23",
+   "claim": "on 2026-04-14: Vortexa, which tracks oil cargoes, took a $50m debt financing from Oxford Finance.",
+   "url": "https://assets.ctfassets.net/flb0vcva9nx7/6hpLHzSx3XCIXpQOXqbvCq/c8266b156edebc4623bd4341cb5ff826/Vortexa_Oxford_-_Press_Release_-_April_14th_2026.pdf",
+   "said": "today announced a $50m strategic debt financing with Oxford Finance LLC, complementing its Series C financing led by Morgan Stanley"
+  },
+  {
+   "id": "e23.state",
+   "claim": "the event \"Vortexa, which tracks oil cargoes, took a $50m debt financing from Oxford Finance.\" is done, and nothing later changed it: The financing was announced as made; no later round is on the company's press page.",
+   "url": "https://assets.ctfassets.net/flb0vcva9nx7/6hpLHzSx3XCIXpQOXqbvCq/c8266b156edebc4623bd4341cb5ff826/Vortexa_Oxford_-_Press_Release_-_April_14th_2026.pdf",
+   "said": "today announced a $50m strategic debt financing with Oxford Finance LLC, complementing its Series C financing led by Morgan Stanley"
+  }
+ ],
+ "series": [
+  {
+   "id": "s1",
+   "claim": "This series measures the niche's own question, and is what its title says: US exports of crude oil, weekly (EIA). It counts: the crude oil shipped out of the United States to all countries, averaged over the week, in thousand barrels a day (crude oil exports, thousand barrels a day)",
+   "series": "erw:eia_petroleum_trade_weekly|eia:WCREXUS2|flow"
+  },
+  {
+   "id": "s2",
+   "claim": "This series measures the niche's own question, and is what its title says: US net imports of crude oil, weekly (EIA). It counts: crude oil imports less crude oil exports for the whole country, averaged over the week, in thousand barrels a day; below zero, the country sent out more crude than it took in (crude oil net imports, thousand barrels a day)",
+   "series": "erw:eia_petroleum_trade_weekly|eia:WCRNTUS2|flow"
+  }
+ ]
+}
