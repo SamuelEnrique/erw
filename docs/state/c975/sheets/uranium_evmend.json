@@ -1,0 +1,79 @@
+{
+ "key": "uranium",
+ "niche": "Uranium and enrichment for US reactors",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-12-10: Orano announced that the NRC had posted its draft environmental impact statement for the Project IKE enrichment plant in Oak Ridge, Tennessee, in which the staff's preliminary recommendation is to license it unless the separate safety review mandates otherwise.",
+   "url": "https://www.orano.group/usa/en/our-news/news-releases/2026/orano-welcomes-nrc-staff-licensing-recommendation-included-in-draft-eis-for-project-ike",
+   "said": "the U.S. Nuclear Regulatory Commission (NRC) has posted its draft Environmental Impact Statement (EIS) for Project IKE, the company's uranium enrichment facility development in Oak Ridge, Tennessee. ... the staff's preliminary recommendation is that the NRC issue Orano a license to construct and operate the Project IKE uranium enrichment facility, unless the NRC's ongoing separate Safety Review mandates otherwise."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Orano announced that the NRC had posted its draft environmental impact statement for the Project IKE enrichment plant in Oak Ridge, Tennessee, in which the staff's preliminary recommendation is to license it unless the separate safety review mandates otherwise.\" is still open as of 2026-12-10: The licence is not issued: Orano expects the NRC's accelerated review to conclude in mid-2027.",
+   "url": "https://www.orano.group/usa/en/our-news/news-releases/2026/orano-welcomes-nrc-staff-licensing-recommendation-included-in-draft-eis-for-project-ike",
+   "said": "The NRC's accelerated licensing review process is expected to conclude in mid-2027."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-11-12: Oklo and Centrus announced that Oklo had signed definitive multi-year contracts to buy HALEU from Centrus for up to five Aurora powerhouses, with deliveries from the American Centrifuge Plant in Ohio from 2029, Oklo prepaying Centrus and Meta's prepayment for future Oklo power supporting the purchase.",
+   "url": "https://www.centrusenergy.com/news/oklo-centrus-secure-fuel-supply-for-aurora-powerhouse-deployment-in-ohio/",
+   "said": "FOR IMMEDIATE RELEASE: November 12, 2026 ... it has signed multiple definitive, multi-year contracts with Centrus Energy Corp. ... Oklo will make prepayments for future HALEU deliveries ... include enough HALEU to support up to five Aurora powerhouses for multiple years, with fuel deliveries from Centrus' American Centrifuge Plant in Pike County, Ohio, scheduled to begin in 2029. The HALEU purchase is supported by Meta's prepayment for future Oklo power production"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Oklo and Centrus announced that Oklo had signed definitive multi-year contracts to buy HALEU from Centrus for up to five Aurora powerhouses, with deliveries from the American Centrifuge Plant in Ohio from 2029, Oklo prepaying Centrus and Meta's prepayment for future Oklo power supporting the purchase.\" is done, and nothing later changed it: The contracts are signed; they turn the June 2026 letter of intent into purchase agreements.",
+   "url": "https://www.centrusenergy.com/news/oklo-centrus-secure-fuel-supply-for-aurora-powerhouse-deployment-in-ohio/",
+   "said": "it has signed multiple definitive, multi-year contracts ... The agreements formalize the June 2026 letter of intent between Oklo and Centrus"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-06: Centrus completed the final 900 kilograms of HALEU UF6 under its DOE demonstration contract in mid-June, two weeks ahead of schedule.",
+   "url": "https://www.centrusenergy.com/news/centrus-signs-contract-with-department-of-energy-for-900-million-award-intends-to-transition-haleu-production-cascade-to-commercial-operation/",
+   "said": "Production of the final 900 kilograms of HALEU UF6 required under that contract was completed in mid-June, two weeks ahead of schedule"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Centrus completed the final 900 kilograms of HALEU UF6 under its DOE demonstration contract in mid-June, two weeks ahead of schedule.\" was followed on 2026-10-20: DOE transferred title to the HALEU and other materials made under the contract to Centrus's subsidiary, which holds the HALEU for resale to DOE on request; agreements to let Centrus run the cascade indefinitely are still being worked on.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+   "said": "on October 20, 2026, the Company signed a contract with the DOE (the \"HALEU Transfer Agreement\") under which the DOE transferred to ACO title to certain materials ... including HALEU ... agreed to hold the HALEU for resale to DOE upon request. ... the Company is working with DOE on further agreements to enable the Company to privately operate the cascade indefinitely on a commercial basis"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-09-17: Centrus and Antares announced the signing of a multi-year contract for Centrus to supply HALEU to Antares, with deliveries before the end of the decade and prepayments by Antares.",
+   "url": "https://www.centrusenergy.com/news/centrus-and-antares-sign-multi-year-haleu-supply-contract/",
+   "said": "09.17.2026 ... today announced the signing of a definitive multi-year contract for Centrus to supply Antares with High-Assay Low-Enriched Uranium (HALEU), with deliveries commencing before the end of the decade. ... The new contract includes prepayments from Antares"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Centrus and Antares announced the signing of a multi-year contract for Centrus to supply HALEU to Antares, with deliveries before the end of the decade and prepayments by Antares.\" is done, and nothing later changed it: The contract is signed.",
+   "url": "https://www.centrusenergy.com/news/centrus-and-antares-sign-multi-year-haleu-supply-contract/",
+   "said": "today announced the signing of a definitive multi-year contract for Centrus to supply Antares with High-Assay Low-Enriched Uranium (HALEU), with deliveries commencing before the end of the decade. ... The new contract includes prepayments from Antares"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"The NRC gave notice that it had received Orano's application to build and operate the Project IKE enrichment facility in Oak Ridge, Tennessee, enriching to at most 8 percent uranium-235, and offered an opportunity to request a contested hearing.\" was followed on 2026-12-10: Orano announced that the NRC had posted its draft environmental impact statement, in which the staff's preliminary recommendation is to issue the licence.",
+   "url": "https://www.orano.group/usa/en/our-news/news-releases/2026/orano-welcomes-nrc-staff-licensing-recommendation-included-in-draft-eis-for-project-ike",
+   "said": "has posted its draft Environmental Impact Statement (EIS) for Project IKE ... the staff's preliminary recommendation is that the NRC issue Orano a license to construct and operate the Project IKE uranium enrichment facility"
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Orano completed its NRC licence application for Project IKE, its USD 5 billion uranium enrichment facility planned in Oak Ridge, Tennessee, by submitting the technical portion after the environmental report of late January.\" was followed on 2026-12-10: Orano announced that the NRC had posted its draft environmental impact statement, in which the staff's preliminary recommendation is to issue the licence.",
+   "url": "https://www.orano.group/usa/en/our-news/news-releases/2026/orano-welcomes-nrc-staff-licensing-recommendation-included-in-draft-eis-for-project-ike",
+   "said": "has posted its draft Environmental Impact Statement (EIS) for Project IKE ... the staff's preliminary recommendation is that the NRC issue Orano a license to construct and operate the Project IKE uranium enrichment facility"
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"Energy Fuels said it plans to begin a processing campaign at the White Mesa Mill in Utah in December 2026, expected to produce about 1,000,000 pounds of U3O8, from its Pinyon Plain mine in Arizona, its La Sal Complex in Utah and other feed.\" was followed on 2026-12-21: Energy Fuels said the campaign had begun in December 2026 and was the mill's current one.",
+   "url": "https://investors.energyfuels.com/2026-12-21-Energy-Fuels-Announces-Australian-Monazite-Purchase-Agreement-to-Support-Rare-Earth-Magnet-Supply-Chain",
+   "said": "DENVER, Dec. 21, 2026 ... planned rare earth processing campaign at its White Mesa Mill in Utah beginning in mid-2027, following completion of the current uranium processing campaign initiated in December 2026."
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"The President cut Bears Ears National Monument in Utah by about 1,238,904 acres, naming uranium among the region's resources, and set the excluded lands to open to mining claims 60 days later.\" was followed on 2026-11-18: The Pueblo of Zuni, the Ute Mountain Ute Tribe and the Hopi Tribe sued in the US District Court for the District of Columbia to undo the proclamation.",
+   "url": "https://narf.org/cases/bears-ears/",
+   "said": "On November 18, 2026, Tribal Nations represented by the Native American Rights Fund (\"NARF\"), filed a lawsuit in the U. S. District Court for the District of Columbia (D.D.C.), challenging the President's unlawful revocation of the Bears Ears National Monument. The complaint, filed on behalf of the Pueblo of Zuni, Ute Mountain Ute Tribe, and Hopi Tribe"
+  }
+ ]
+}

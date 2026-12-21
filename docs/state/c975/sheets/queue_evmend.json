@@ -1,0 +1,31 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.round",
+   "claim": "ThinkLabs AI: its latest funding round is Series A, USD 28 million, 2026",
+   "url": "https://www.prnewswire.com/news-releases/thinklabs-ai-expands-leadership-bench-to-meet-ais-speed-to-power-challenge-302933946.html",
+   "said": "Nov. 10, 2026 ... These appointments follow a period of strong momentum for ThinkLabs, including the recent addition of Dragos co-founder and CEO Robert M. Lee to its board of directors, and a $28 million Series A funding round earlier this year."
+  },
+  {
+   "id": "c2.owner",
+   "claim": "Tapestry: is owned by Google, of which it is a group",
+   "url": "https://www.tapestryenergy.com/en",
+   "said": "Tapestry is a group within Google applying AI to the electric grid."
+  },
+  {
+   "id": "c3.role",
+   "claim": "GE Vernova: what it does in the niche: Makes PSLF, software for power flow and transient stability studies of transmission systems, built for transmission planners, ISOs and utilities. (as of 2026-12-21)",
+   "url": "https://www.gevernova.com/consulting/pslf",
+   "said": "GE Vernova's PSLF software delivers power flow and transient stability for systems up to 125,000 buses, built for transmission planners, ISOs, and utilities. ... Simulate transmission systems up to 150,000 buses with the scale and detail required for power flow studies."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"FERC refused to let PJM return the readiness deposits of Murphy Solar and Bells Solar, two affiliates of SunEnergy1, which had asked for a waiver of the rule that keeps them.\" is still open as of 2026-06-02: SunEnergy1 asked FERC for a rehearing on 14 May 2026, and PJM asked FERC to deny it on 2 June 2026; no order on the request was found.",
+   "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20260602-er26-1020-000.pdf",
+   "said": "the request for rehearing filed by SunEnergy1, LLC (“SunEnergy1”) and SE1 Devco, LLC ... on behalf of their affiliates Murphy Solar, LLC (“Murphy”) and Bells Solar, LLC ... Docket No. ER26-1020-001 (May 14, 2026) ... PJM requests that the Commission accept this answer and deny the Request for Rehearing ... June 2, 2026"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "key": "rng",
+ "niche": "Renewable natural gas for transport (D3 RINs)",
+ "geography": "United States",
+ "by": "mender events 2",
+ "day": "2026-12-21",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-06-03",
+   "what": "OPAL Fuels and GFL Environmental said construction was advancing on two landfill RNG plants they own 50 percent each, at the Stones Throw Landfill in Alabama and the Grady Road Landfill in Georgia, with nearly 2 million MMBtu of design capacity together.",
+   "kind": "construction, first operation or restart step",
+   "parties": "OPAL Fuels; GFL Environmental",
+   "law": false,
+   "rank": 2,
+   "state": {
+    "is": "still open",
+    "date": "2026-09-30",
+    "what": "OPAL's quarterly report for the period ended 30 September 2026 lists both plants, Grady Road and Stones Throw, among its RNG projects in construction.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm",
+    "said": "For the quarterly period ended September 30, 2026 ... RNG Projects in Construction(5): ... Grady Road 530,000 LFG 100% Stones Throw 390,000 LFG 100%",
+    "publisher": "OPAL Fuels (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-21",
+   "what": "Vanguard Renewables signed an agreement to buy the five North American facilities of Generate Upcycle, in Ontario and upstate New York, from Generate Capital.",
+   "kind": "acquisition or merger",
+   "parties": "Vanguard Renewables; Generate Capital; Generate Upcycle",
+   "law": false,
+   "rank": 1,
+   "state": {
+    "is": "followed",
+    "date": "2026-10-01",
+    "what": "The purchase closed on 1 October 2026, giving Vanguard 19 facilities across North America, able by its count to produce 2.3 billion cubic feet of RNG a year.",
+    "url": "https://www.vanguardrenewables.com/latest/vanguard-renewables-and-generate-upcycle-unite",
+    "said": "It has been updated to reflect the closing of the transaction on October 1, 2026. ... bringing the combined platform to 19 facilities across North America. ... creating a platform capable of processing approximately 1.34 million tons of organic waste and producing 2.3 Bcf of renewable natural gas annually.",
+    "publisher": "Vanguard Renewables"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-05-04",
+   "what": "Mobius Renewables, a company set up by funds managed by IFM Investors, closed its purchase of Air Liquide's biogas production business, which includes six operating landfill gas to RNG sites in the US.",
+   "kind": "acquisition or merger",
+   "parties": "Mobius Renewables; IFM Investors; Air Liquide",
+   "law": false,
+   "rank": 1,
+   "state": {
+    "is": "final",
+    "date": "2026-05-04",
+    "what": "The purchase is closed. GreenGasUSA and the bought business are to run under one brand, while the Redo Biosolutions brand is kept.",
+    "url": "https://americanbiogascouncil.org/mobius-renewables-acquires-air-liquides-biogas-production-activities-in-the-united-states-france-norway-and-sweden/",
+    "said": "May 4, 2026 – Mobius Renewables today announced the closing of the acquisition of Air Liquide’s biogas production activities in the United States, France, Norway, and Sweden. ... GreenGasUSA and the acquired portfolio will operate under one brand ... The Company will retain the Redo Biosolutions strategy and brand.",
+    "publisher": "Mobius Renewables (its release, carried by the American Biogas Council)"
+   }
+  }
+ ],
+ "permission": [],
+ "not_found": []
+}
