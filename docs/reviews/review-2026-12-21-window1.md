@@ -32,3 +32,10 @@ Each can be undone with one commit, or as said.
    run counts and is named. GitHub still runs the whole suite in one piece before anything lands.
 5. **Five finished landing folders of chain 900 were thinned** on the data machine: 13 GB freed, nothing lost, each can
    be brought back with one command (ruling 23).
+6. **The nightly run does its sums on one thread.** It is about four times faster at them, and the results are the same to
+   the last digit. (`warehouse/run_data_machine.sh`)
+7. **A Thesis Builder run takes its niche's company list by itself.** The writer reads it after the year's events, and the
+   run's log says what the report leaves out. `--companies-from none` turns it off. (`warehouse/thesis/run_lists.py`)
+8. **The testing note loses eight battery-model passages, not only the two bullets:** the same model stood in other
+   sentences. One older line that names "the battery tab" was on the page before and stays.
+   (`docs/methods/research_typed_questions.md`)

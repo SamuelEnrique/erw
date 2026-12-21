@@ -86,6 +86,11 @@ if [ -z "${PYTHON:-}" ]; then
   else PYTHON=python; fi
 fi
 export PYTHON
+# Session 30004 (chain 970): the maths library on one thread. The forecasts are hundreds of thousands of small least
+# squares fits, and on this machine's 20 threads each took 1.08 ms where one thread takes 0.29 ms, with the same
+# coefficients to the last bit (two places of real demand, 10,321 hours each: the same bytes). The forecast steps were
+# about 12 of the run's 15 hours on Sunday 20 December 2026. A caller's own setting stands.
+export OPENBLAS_NUM_THREADS="${OPENBLAS_NUM_THREADS:-1}" OMP_NUM_THREADS="${OMP_NUM_THREADS:-1}"
 # The day of the week the run started on (data request 106): a Sunday step that starts after midnight UTC, behind a
 # step that ended late, still belongs to the Sunday run
 RUN_WEEKDAY="$(date -u +%u)"

@@ -49,3 +49,10 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 21:53 **Why the run takes 15 hours:** on Sunday 20 December the forecast took about 12 of 16: `ahead --more` 4.4 h
   (Sundays), `ahead` 2.9 h, the long backtest 2.5 h (Sundays), `run.py` 2.1 h. Each reads its places one after another in one
   process, on a machine of 20 processors. Next landing.
+- 22:20 **Part C built** (`wip/c970-land2`, on landing 1): `wip/c950-thesis` merged; a run now reads its niche's company
+  list and is held against both lists in its log (`warehouse/thesis/run_lists.py`; 957 thesis tests passed).
+- 22:24 **Why the nightly run takes 15 hours: 20 threads fighting over tiny sums.** Each least squares fit of the forecast
+  took 1.08 ms on 20 threads and 0.29 ms on one, with the same coefficients to the last bit. The run now uses one.
+  About 12 of Sunday's 15 hours were these steps. The next nightly run shows the true gain.
+- 22:29 **Part D built** on the same branch: AF10, AF11, AF13, AF14 and AF15, as Part 2 decided; Alberta's megawatts are
+  the sum of a request's phases (the table is rebuilt after the landing, under the data lock).
