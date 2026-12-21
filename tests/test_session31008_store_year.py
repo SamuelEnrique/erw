@@ -141,6 +141,9 @@ class AfterTheReaders(unittest.TestCase):
         SR.tell_later([trend], later, [e], {"S4"}, lambda *_: None)
         self.assertEqual((trend["title"], trend["fact"]["sources"]), ("Price fell below its level of a year before", ["E1", "S4"]))
         self.assertTrue(trend["fact"]["text"].endswith("in May. EIA put the September price at USD 203.47, 4.4% below a year before."))
+        two = {"n": 3, "title": "x", "series": {"id": "erw:t|e|export_price"}, "fact": {"text": "It was USD 205.71 in May.", "sources": ["E1"]}, "sources": ["E1"], "table": {"rows": [["2025-09-01", "212.82"], ["2026-05-01", "205.71"]]}}
+        SR.tell_later([two], [dict(later[0], value=203.47, words="USD 203.47", period="2026-09", publisher="EIA")], [e], {"S4"}, lambda *_: None)
+        self.assertTrue(two["fact"]["text"].endswith("in May. EIA's report of 14 December 2026 puts September 2026 at USD 203.47, 4.4% below September 2025."), two["fact"]["text"])
 
     def test_money_in_one_form_and_no_words_about_the_reading(self):
         self.assertEqual(SY.plain("Sixth Street bought over $1.5bn of shares, and Oxford lent $50m"), "Sixth Street bought over USD 1.5 billion of shares, and Oxford lent USD 50 million")

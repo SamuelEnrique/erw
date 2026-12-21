@@ -37,18 +37,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Makes wood pellets for its own Drax Power Station in England and for buyers in Asia and Europe; about 5 million tonnes a year of capacity at 14 plants in the United States and Canada",
+    "value": "Made about 2.3 million tonnes of pellets in 2025 at mills in Louisiana, Mississippi and Alabama, all sold to its own Drax Power Station in England, and about 1.8 million tonnes in Canada, sold mainly to Japan",
     "pages": [
-     "https://www.drax.com/us/about-us/"
+     "https://www.drax.com/wp-content/uploads/2026/11/Drax-CMD-November-2026-qai-compressed.pdf"
     ],
-    "said": "A vertically integrated producer, user, buyer, and seller of sustainable biomass. Producing wood pellets for use for generation at Drax Power Station and for contracted sales to third parties in Asia and Europe. ... c.5Mt p.a. of capacity ... Across 14 plants in the USA and Canada",
+    "said": "Canadian Pellets US Pellets Biomass Generation: UK's largest power station Low-carbon dispatchable CfD agreed for all four biomass units 1.8Mt(1) 2.3Mt(1) ... Mills in BC and Alberta Mills in LA, MS and AL ... 1) 2025 output.",
     "publisher": "Drax Group plc",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, pellets_all",
+     "by": "second reader, pellets_v2",
      "day": "2026-12-21"
     },
-    "as_of": "2026-06"
+    "as_of": "2026-11-23"
    }
   },
   {
@@ -67,35 +67,35 @@
     }
    },
    "owner": {
-    "value": "A-ENV Funding LP, a vehicle of the private equity firm American Industrial Partners, with 43.0% of the units at 6 December 2024; the page does not name the other holders",
+    "value": "A-ENV Funding LP, a vehicle of the private equity firm American Industrial Partners, which held 43.0% of the units at 6 December 2024",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1592057/000110465924128584/tm2430857d1_sc13d.htm"
     ],
-    "said": "AIP VIII Cayman GP is a private equity fund affiliated with the private equity firm commonly known as American Industrial Partners. ... Immediately prior to the effectiveness of the LLC Conversion, Lightship III directly held 32,230,491 shares of Common Stock representing 43.0% of the outstanding Common Stock ... Lightship III transferred all of the Common Units that it held to A-ENV Funding ... A-ENV Funding directly holds 32,230,491 Common Units and each of (1) A-ENV Funding; (2) A-ENV GP, as general partner of A-ENV Funding; (3) Global Corp Holding, as sole member of A-ENV GP; (4) AIP VIII Cayman GP, as general partner of Global Corp Holding",
+    "said": "AIP VIII Cayman GP is a private equity fund affiliated with the private equity firm commonly known as American Industrial Partners. ... Immediately prior to the effectiveness of the LLC Conversion, Lightship III directly held 32,230,491 shares of Common Stock representing 43.0% of the outstanding Common Stock ... Lightship III transferred all of the Common Units that it held to A-ENV Funding ... A-ENV Funding directly holds 32,230,491 Common Units",
     "publisher": "A-ENV Funding LP and American Industrial Partners (SEC filing)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, pellets_mend",
+     "by": "second reader, pellets_v2",
      "day": "2026-12-21"
     },
     "as": "investors"
    },
    "round": {
-    "value": "Rights offering of new common stock on leaving Chapter 11, USD 92.3 million for the shares Lightship Capital III LP bought under its commitments; the page gives no total for the offering",
+    "value": "Rights offering of new common stock on leaving Chapter 11, 35,834,243 new shares issued, of which Lightship Capital III LP bought 13,070,810 at USD 7.06 a share, USD 92.3 million in all for its part",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1592057/000110465924128584/tm2430857d1_sc13d.htm"
     ],
-    "said": "pursuant to the Rights Offering, the Issuer issued an aggregate of 35,834,243 shares of New Common Stock ... On the Effective Date, Lightship III purchased an aggregate of 13,070,810 shares of New Common Stock pursuant to its Funding Commitments at a purchase price of $7.06 per share for an aggregate total cash consideration of $92.3 million.",
-    "publisher": "Lightship Capital III LP, Schedule 13D, SEC",
+    "said": "on December 6, 2024 (the \"Effective Date\"), the Plan became effective ... the Issuer issued an aggregate of 35,834,243 shares of New Common Stock pursuant to the terms of the Rights Offering procedures as filed with the Plan. On the Effective Date, Lightship III purchased an aggregate of 13,070,810 shares of New Common Stock pursuant to its Funding Commitments at a purchase price of $7.06 per share for an aggregate total cash consideration of $92.3 million.",
+    "publisher": "Lightship Capital III LP, Schedule 13D (SEC filing)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, pellets_all",
+     "by": "second reader, pellets_v2",
      "day": "2026-12-21"
     },
     "date": "2024-12-06",
     "kind": "Rights offering of new common stock on leaving Chapter 11",
-    "amount": "USD 92.3 million for the shares Lightship Capital III LP bought under its commitments; the page gives no total for the offering",
-    "investors": "Lightship Capital III LP (American Industrial Partners) and other holders",
+    "amount": "35,834,243 new shares issued, of which Lightship Capital III LP bought 13,070,810 at USD 7.06 a share, USD 92.3 million in all for its part",
+    "investors": "Lightship Capital III LP, a fund vehicle of American Industrial Partners, among others",
     "class": "public offering"
    },
    "gaps": [],
@@ -112,18 +112,18 @@
     }
    ],
    "role": {
-    "value": "Makes industrial wood pellets at plants across the US Southeast and sells most of them under long-term take-or-pay contracts to customers in the United Kingdom, the European Union and Japan",
+    "value": "Makes industrial wood pellets at plants across the US Southeast and sells them under long-term take-or-pay contracts to customers in the United Kingdom, Europe and Japan; it made about 5.0 million tonnes in 2023, and its plant at Epes, Alabama, begun in 2022, is designed for more than one million tonnes a year",
     "pages": [
-     "https://americanindustrial.com/portfolio/enviva/"
+     "https://www.sec.gov/Archives/edgar/data/1592057/000159205724000036/eva-20231231.htm"
     ],
-    "said": "Enviva, LLC is a leading producer of industrial wood pellets ... Enviva owns and operates plants across the Southeast U.S. and sells most of its wood pellets through long-term, take-or-pay off-take contracts with customers in the U.K., EU, and Japan",
-    "publisher": "American Industrial Partners",
+    "said": "In 2022, we commenced construction of a wood pellet production plant in Epes, Alabama (the \"Epes plant\") which is designed and permitted to produce more than one million metric tons per year (\"MTPY\") of wood pellets. For 2023, our production capacity from our wood pellet production plants was contracted under our long-term, take-or-pay off-take contracts. ... During 2023, we produced approximately 5.0 million metric tons (\"MT\") of wood pellets. ... In 2023, we had contracts with 16 customers in jurisdictions ranging from Japan, U.K., Denmark, the Netherlands, Belgium, and Poland.",
+    "publisher": "Enviva Inc., annual report for 2023 (SEC filing)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, pellets_all",
+     "by": "second reader, pellets_v2",
      "day": "2026-12-21"
     },
-    "as_of": ""
+    "as_of": "2023-12-31"
    }
   },
   {
@@ -132,9 +132,9 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "status: framfuels.com, the Sustainable Biomass Program's pages and Enviva's SEC filings do not say how it is held",
+    "status: every page of framfuels.com that opens (about, history, mills, sustainability) and Albioma's release of 2 July 2026: none says how it is held",
     "owner: the same pages name no owner",
-    "round: the same pages give no round; no Form D found"
+    "round: the same pages give no round"
    ],
    "leads": [
     {
@@ -303,15 +303,15 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Pellet trader, named CM Biomass until September 2026, that trades more than 3.1 million tonnes a year and calls itself the largest independent one",
+    "value": "Trades more than 3.1 million tonnes of pellets a year and calls itself the largest independent pellet trader in the world and one of the five largest producers; it was named CM Biomass until September 2026",
     "pages": [
      "https://ustc.dk/news/cm-biomass-becomes-northflare-energy/"
     ],
-    "said": "The world’s largest independent wood pellet trader, CM Biomass, has changed its name to Northflare Energy and launched a new visual identity. ... trades more than 3.1 million tonnes annually",
+    "said": "The new name and visual identity reflect the company we have become ... Northflare Energy is the world's largest independent wood pellet trader and one of the world's five largest producers. The company employs more than 200 dedicated employees across 13 countries, works with a broad range of customers across multiple sectors, trades more than 3.1 million tonnes annually",
     "publisher": "USTC",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, pellets_all",
+     "by": "second reader, pellets_v2",
      "day": "2026-12-21"
     },
     "as_of": "2026-09-29"
@@ -333,15 +333,15 @@
     }
    },
    "owner": {
-    "value": "Albioma (80 percent; the page does not name the holder of the rest)",
+    "value": "Albioma, with 80 percent; Fram Renewable Fuels, which sold it that stake in July 2026, keeps 20 percent",
     "pages": [
-     "https://albioma.com/en/site/united-states/archer-forest-products/"
+     "https://albioma.com/app/uploads/2026/07/Albioma_CP_20260702_ENG.pdf"
     ],
-    "said": "Albioma acquired an 80% stake in Archer Forest Products, a wood pellet production facility located in the state of Georgia, USA, in 2026.",
+    "said": "Press release Paris La Défense, on July 2, 2026 ... Albioma has announced the acquisition of an 80% stake in Archer Forest Products, a wood pellet production facility located in the state of Georgia, USA, from Fram Renewable Fuels, a recognised pioneer in the sector, which will retain a 20% minority interest.",
     "publisher": "Albioma",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, pellets_all",
+     "by": "second reader, pellets_v2",
      "day": "2026-12-21"
     },
     "as": "owner"
@@ -977,9 +977,9 @@
   }
  ],
  "gaps": [
-  "Fram Renewable Fuels, LLC: status: framfuels.com, the Sustainable Biomass Program's pages and Enviva's SEC filings do not say how it is held",
+  "Fram Renewable Fuels, LLC: status: every page of framfuels.com that opens (about, history, mills, sustainability) and Albioma's release of 2 July 2026: none says how it is held",
   "Fram Renewable Fuels, LLC: owner: the same pages name no owner",
-  "Fram Renewable Fuels, LLC: round: the same pages give no round; no Form D found",
+  "Fram Renewable Fuels, LLC: round: the same pages give no round",
   "Highland Pellets, LLC: status: highlandpellets.com gives no readable text, highland-pellets.com does not serve its robots file; OIC's page, the Sustainable Biomass Program's audit and the Arkansas air permit do not say how it is held"
  ]
 }

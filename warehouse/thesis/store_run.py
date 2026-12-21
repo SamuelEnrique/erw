@@ -319,7 +319,18 @@ def tell_later(trends, later, events, checked_ids, log):
         t = next((t for t in trends if t.get("series") and str(t["series"].get("id", "")).endswith(x["series"])), None)
         if e is None or t is None:
             continue
-        said = e["what"].rstrip(".") + (f" ({in_words(e['date'])})" if x.get("dated") else "") + "."
+        said = e["what"].rstrip(".") + "."
+        if x.get("dated"):
+            said = f"On {sy.in_words(e['date'])}, {said[:1].lower() + said[1:]} {str((e.get('state') or {}).get('what') or '').strip()}".strip()
+        if x.get("value") is not None:      # against the same month a year before, from the series itself
+            pts = {str(p[0])[:7]: p[1] for p in ((t.get("table") or {}).get("rows") or [])}
+            ago = f"{int(x['period'][:4]) - 1}{x['period'][4:]}"
+            was = float(str(pts.get(ago) or 0).replace(",", ""))
+            if re.search(r"\d[\d.,]*\d", x["words"]).group(0) not in e["what"] or not was or x["period"] in pts:
+                continue
+            by = float(x["value"]) / was - 1
+            said = (f"{x['publisher']}'s report of {sy.in_words(e['date'])} puts {sy.in_words(x['period'])} at {x['words']}, {abs(by) * 100:.1f}% {'above' if by > 0 else 'below'} {sy.in_words(ago)}"
+                    + (", its tonnage rounded." if x.get("rounded") else "."))
         if said[:60] not in t["fact"]["text"]:
             t["fact"] = {**t["fact"], "text": t["fact"]["text"].rstrip() + " " + said, "sources": list(dict.fromkeys([*t["fact"]["sources"], *e["ids"]]))}
             t["sources"] = t["fact"]["sources"]

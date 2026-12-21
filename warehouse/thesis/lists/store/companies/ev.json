@@ -1536,10 +1536,26 @@
     },
     "as": "investors"
    },
-   "round": null,
+   "round": {
+    "value": "capital raise, more than USD 1 billion",
+    "pages": [
+     "https://vision-ridge.com/news/"
+    ],
+    "said": "09/13/22 Business Wire TeraWatt Raises Over $1 Billion to Scale Commercial EV Charging Centers Across America",
+    "publisher": "Vision Ridge Partners",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_v3",
+     "day": "2026-12-21"
+    },
+    "date": "2022-09-13",
+    "kind": "capital raise",
+    "amount": "more than USD 1 billion",
+    "investors": "",
+    "class": "investment"
+   },
    "gaps": [
-    "status: the second reader marked what was found wrong: The page is of September 2022 and nowhere says private, privately held or unlisted (it speaks only of institutional capital and named funds), and none of Terawatt's later pages read (its About page, the releases of June and November 2026) says so either, so Private is an inference.",
-    "round: the second reader marked what was found wrong: The page carries no date and never calls the money equity: it says 'more than $1 billion of institutional capital', with funds that 'have invested'; the date 13 September 2022 is right but stands only on Vision Ridge's own news page (https://vision-ridge.com/news/), which the cell does not cite."
+    "status: no page of its own says it is private (home, about, privacy policy, releases of 2022 and 2026, five-years post); Vision Ridge's investments page does not say so; no Form D was found, since the SEC's company search is closed to automated reading"
    ],
    "leads": [],
    "role": {
@@ -1594,7 +1610,21 @@
    "gaps": [
     "owner: wattupusa.com (about, press release, capital partners): it says it is privately held and names no owner, backer or lender"
    ],
-   "leads": []
+   "leads": [],
+   "role": {
+    "value": "Installs and runs ultra-fast public charging with battery storage on site at shopping centers, grocery stores, restaurants and convenience stores, at no upfront cost to the property owner.",
+    "pages": [
+     "https://wattupusa.com/press-release"
+    ],
+    "said": "WattUp USA installs ultra-fast DC fast charging stations at shopping centers, grocery stores, restaurants, convenience stores, and mixed-use developments ... What sets the platform apart is the integration of onsite battery storage with the fast chargers. ... Property owners participate at no upfront cost. WattUp USA takes on the full project scope with a turnkey solution including site evaluation, engineering, permitting, utility coordination, equipment procurement, construction, and ongoing operations",
+    "publisher": "WattUp USA",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_v3",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-03-12"
+   }
   }
  ],
  "plants": [],
@@ -1602,8 +1632,7 @@
   "Gravity: status: gravitytechnologies.com (home, press room) and GV's portfolio page: neither says how it is held; SEC filer Gravity Platform I LLC is another body",
   "Gravity: owner: GV's portfolio page gives only the name Gravity, with no business or address to tie it to this company; gravitytechnologies.com names no backer",
   "Gravity: round: no release of a round in its press room, no Form D under its name at the SEC; web search gave only the press",
-  "Terawatt Infrastructure: status: the second reader marked what was found wrong: The page is of September 2022 and nowhere says private, privately held or unlisted (it speaks only of institutional capital and named funds), and none of Terawatt's later pages read (its About page, the releases of June and November 2026) says so either, so Private is an inference.",
-  "Terawatt Infrastructure: round: the second reader marked what was found wrong: The page carries no date and never calls the money equity: it says 'more than $1 billion of institutional capital', with funds that 'have invested'; the date 13 September 2022 is right but stands only on Vision Ridge's own news page (https://vision-ridge.com/news/), which the cell does not cite.",
+  "Terawatt Infrastructure: status: no page of its own says it is private (home, about, privacy policy, releases of 2022 and 2026, five-years post); Vision Ridge's investments page does not say so; no Form D was found, since the SEC's company search is closed to automated reading",
   "WattUp USA: owner: wattupusa.com (about, press release, capital partners): it says it is privately held and names no owner, backer or lender"
  ]
 }

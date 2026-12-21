@@ -1,0 +1,38 @@
+{
+ "by": "second reader, ev_v3",
+ "day": "2026-12-21",
+ "marks": {
+  "c1.round": {
+   "mark": "right",
+   "why": "Right as the latest equity raise found. A later financing exists and is debt, not a round: a five-year senior secured bank facility of USD 150 million committed, with an option for USD 150 million more, reported 25 June 2026 (abfjournal.com/terawatt-infrastructure-secures-300mm-in-secured-debt-financing/)."
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": "The letter counts the 56% for LS Power Equity Advisors together with certain of its affiliates."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": "No later answer found: EDGAR's folder for EVgo, read 2026-12-21, has nothing newer than 17 November 2026, and what follows the release there is holders' forms (13G/A, 144, and Form 4 by file name), no 8-K or 13D/A."
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

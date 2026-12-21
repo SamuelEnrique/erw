@@ -554,7 +554,7 @@
   },
   {
    "date": "2026-11-02",
-   "what": "LS Power Equity Advisors, which owns about 56% of EVgo's voting securities, offered in a letter to EVgo's board to buy the Class A shares it does not own for USD 2.00 a share in cash, 59% above the closing price of 30 October 2026.",
+   "what": "LS Power Equity Advisors, which owns about 56% of EVgo's voting securities, made a non-binding offer to take EVgo private: USD 2.00 a share in cash for the Class A shares it does not own, 59% above the closing price of 30 October 2026, and only if a special committee of independent directors recommends it.",
    "kind": "acquisition or merger",
    "rank": 1,
    "parties": "LS Power; EVgo",
@@ -564,13 +564,13 @@
      "title": "LS Power's proposal letter to EVgo's board",
      "page_age": "",
      "passages": [
-      "submit this proposal to acquire all of the outstanding shares of Class A common stock of EVgo Inc. (the \"Company\") that are not owned by us for a purchase price of $2.00 per share in cash ... a 62% premium to the 30-day VWAP of the Company's shares of Class A common stock as of October 30, 2026 and a 59% premium to the closing price on the same date ... representing approximately 56% of the outstanding voting securities of the Company"
+      "submit this proposal to acquire all of the outstanding shares of Class A common stock of EVgo Inc. (the \"Company\") that are not owned by us for a purchase price of $2.00 per share in cash ... as of October 30, 2026 and a 59% premium to the closing price on the same date. ... representing approximately 56% of the outstanding voting securities of the Company. ... We will not move forward with our Proposal unless it is recommended to the Company's Board of Directors by such special committee ... This Proposal is a non-binding expression of interest only"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-21",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, ev_events",
+      "by": "second reader, ev_v3",
       "day": "2026-12-21"
      }
     }
@@ -580,23 +580,23 @@
    "day": "2026-12-21",
    "law": false,
    "read": "2026-12-21",
-   "said": "submit this proposal to acquire all of the outstanding shares of Class A common stock of EVgo Inc. (the \"Company\") that are not owned by us for a purchase price of $2.00 per share in cash ... a 62% premium to the 30-day VWAP of the Company's shares of Class A common stock as of October 30, 2026 and a 59% premium to the closing price on the same date ... representing approximately 56% of the outstanding voting securities of the Company",
+   "said": "submit this proposal to acquire all of the outstanding shares of Class A common stock of EVgo Inc. (the \"Company\") that are not owned by us for a purchase price of $2.00 per share in cash ... as of October 30, 2026 and a 59% premium to the closing price on the same date. ... representing approximately 56% of the outstanding voting securities of the Company. ... We will not move forward with our Proposal unless it is recommended to the Company's Board of Directors by such special committee ... This Proposal is a non-binding expression of interest only",
    "checked": {
-    "by": "second reader, ev_events",
+    "by": "second reader, ev_v3",
     "day": "2026-12-21"
    },
    "state": {
     "is": "still open",
     "date": "2026-11-09",
-    "what": "EVgo's board set up a special committee of independent directors to review the offer and had made no decision on its answer.",
+    "what": "EVgo's board had set up a special committee of independent directors to review the offer of USD 2.00 a share, and no decision had been made on the answer.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000032/exhibit991evgoearningsrele.htm"
     ],
-    "said": "The Board has established a special committee composed of independent and disinterested directors to review and evaluate the Proposal. ... No decisions have been made with respect to EVgo's response to the Proposal.",
+    "said": "for $2.00 per share cash consideration. The Board has established a special committee composed of independent and disinterested directors to review and evaluate the Proposal. ... No decisions have been made with respect to EVgo's response to the Proposal.",
     "publisher": "EVgo (SEC filing)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, ev_events",
+     "by": "second reader, ev_v3",
      "day": "2026-12-21"
     }
    }
@@ -1648,7 +1648,7 @@
      "retrieved": "2026-12-21",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, ev_v2",
+      "by": "second reader, ev_v3",
       "day": "2026-12-21"
      }
     }
@@ -1660,11 +1660,23 @@
    "read": "2026-12-21",
    "said": "On March 12, 2026, WattUp USA announced a minimum $130 million structured capital facility arranged by Founders First Advisory, positioning the company to deploy charging infrastructure at 100 commercial sites in its first phase of expansion. ... the integration of onsite battery storage with the fast chargers",
    "checked": {
-    "by": "second reader, ev_v2",
+    "by": "second reader, ev_v3",
     "day": "2026-12-21"
    },
    "state": {
-    "is": "not known"
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "WattUp USA listed sites under construction in Southern California, among them Fontana with 12 bays and Gardena with 16.",
+    "pages": [
+     "https://wattupusa.com/about"
+    ],
+    "said": "Fontana San Bernardino County310kW Ultra Fast Charging12 charging baysUnder construction Gardena Los Angeles County310kW Ultra Fast Charging16 charging baysUnder construction",
+    "publisher": "WattUp USA",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_v3",
+     "day": "2026-12-21"
+    }
    }
   },
   {
@@ -1810,6 +1822,55 @@
     "read": "2026-12-21",
     "checked": {
      "by": "second reader, ev_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-02-03",
+   "what": "Mitra EV, which leases electric vehicles to commercial fleets and runs shared fast charging hubs for them, announced a USD 27 million financing: equity led by Ultra Capital and a credit facility from S2G Investments.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Mitra EV; Ultra Capital; S2G Investments",
+   "sources": [
+    {
+     "url": "https://www.vcaonline.com/news/2026020305/mitra-ev-raises-27-million-to-scale-capital-efficient-fleet-electrification/",
+     "title": "Mitra EV Raises $27 Million to Scale Capital-Efficient Fleet Electrification",
+     "page_age": "",
+     "passages": [
+      "LOS ANGELES, February 3, 2026-- Mitra EV, a commercial fleet electrification platform ... today announced a $27 million financing including equity funding from lead investor Ultra Capital and a credit facility from S2G Investments. ... By combining no-upfront-cost EV leasing of vehicles ... and access to a growing network of shared DC fast-charging hubs"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, ev_v3",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "LOS ANGELES, February 3, 2026-- Mitra EV, a commercial fleet electrification platform ... today announced a $27 million financing including equity funding from lead investor Ultra Capital and a credit facility from S2G Investments. ... By combining no-upfront-cost EV leasing of vehicles ... and access to a growing network of shared DC fast-charging hubs",
+   "checked": {
+    "by": "second reader, ev_v3",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-02-03",
+    "what": "The credit facility is Mitra EV's first institutional debt; Ultra Capital had led its USD 5 million seed round in 2023.",
+    "pages": [
+     "https://www.vcaonline.com/news/2026020305/mitra-ev-raises-27-million-to-scale-capital-efficient-fleet-electrification/"
+    ],
+    "said": "The financing includes both equity and Mitra's first institutional debt facility ... Ultra Capital first invested in Mitra EV in 2023, leading a $5 million seed round.",
+    "publisher": "Mitra EV (its release, carried whole by vcaonline.com)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_v3",
      "day": "2026-12-21"
     }
    }
@@ -2213,7 +2274,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-03-12 WattUp USA announced a structured capital facility of at: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): EVgo's third quarter told without the 29% rise in charging revenue (ev_try5 a)",
   "missing or stale (a reader's lead): Tesla's Supercharger for Business passing 600 stalls missing (ev_try5 a)",
   "missing or stale (a reader's lead): ChargePoint's first positive EBITDA quarter missing (ev_try5 a)",
