@@ -1,0 +1,199 @@
+{
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-11-02: LS Power Equity Advisors, which owns about 56% of EVgo's voting securities, offered in a letter to EVgo's board to buy the Class A shares it does not own for USD 2.00 a share in cash, 59% above the closing price of 30 October 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000027/lspower-proposalletter.htm",
+   "said": "submit this proposal to acquire all of the outstanding shares of Class A common stock of EVgo Inc. (the \"Company\") that are not owned by us for a purchase price of $2.00 per share in cash ... a 62% premium to the 30-day VWAP of the Company's shares of Class A common stock as of October 30, 2026 and a 59% premium to the closing price on the same date ... representing approximately 56% of the outstanding voting securities of the Company"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"LS Power Equity Advisors, which owns about 56% of EVgo's voting securities, offered in a letter to EVgo's board to buy the Class A shares it does not own for USD 2.00 a share in cash, 59% above the closing price of 30 October 2026.\" is still open as of 2026-11-09: EVgo's board set up a special committee of independent directors to review the offer and had made no decision on its answer.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000032/exhibit991evgoearningsrele.htm",
+   "said": "The Board has established a special committee composed of independent and disinterested directors to review and evaluate the Proposal. ... No decisions have been made with respect to EVgo's response to the Proposal."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-11-09: EVgo reported its third quarter: charging network revenue rose 29% to USD 72 million on 8% more energy sold, 103 GWh, while total revenue slipped 1%; it added 160 fast charging stalls, energy sold per public stall fell to 283 kWh a day from 295 a year earlier, and it had over 290 NACS connectors in operation.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000032/exhibit991evgoearningsrele.htm",
+   "said": "Charging network revenue totaled $72 million in the third quarter, an increase of 29% year-over-year ... Network throughput reached 103 gigawatt-hours (\"GWh\") in the third quarter, an increase of 8% year-over-year. ... EVgo added 160 new DC fast charging stalls during the quarter. ... 283 kilowatt hours per day in the third quarter of 2026, compared to 295 kilowatt hours per day in the third quarter of 2025 ... Over 290 NACS connectors in operation as of November 6, 2026. ... Revenue $ 91,417 $ 92,299 (1)%"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"EVgo reported its third quarter: charging network revenue rose 29% to USD 72 million on 8% more energy sold, 103 GWh, while total revenue slipped 1%; it added 160 fast charging stalls, energy sold per public stall fell to 283 kWh a day from 295 a year earlier, and it had over 290 NACS connectors in operation.\" is done, and nothing later changed it: The quarter's results are published; the network ended September with 5,530 stalls in operation.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000032/exhibit991evgoearningsrele.htm",
+   "said": "Ended the third quarter with 5,530 stalls in operation, an increase of 20% year-over-year."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-08-05: EVgo set its 2026 outlook at 1,350 to 1,625 new stalls and revenue of USD 400 million to USD 430 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000017/exhibit991evgoearningsrele.htm",
+   "said": "EVgo is updating full year 2026 guidance as follows: •Total new stalls of 1,350 - 1,625 •Total revenue of $400 - $430 million"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"EVgo set its 2026 outlook at 1,350 to 1,625 new stalls and revenue of USD 400 million to USD 430 million.\" was followed on 2026-11-09: EVgo cut the outlook to 1,075 to 1,275 new stalls and revenue of USD 375 million to USD 400 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000032/exhibit991evgoearningsrele.htm",
+   "said": "EVgo is updating full year 2026 guidance as follows: •Total new stalls of 1,075 - 1,275 •Total revenue of $375 - $400 million"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-04-29: EVgo and the US Department of Energy amended EVgo's loan guarantee, cutting the most it covers to USD 750 million, USD 625 million of it borrowings, from about USD 1.248 billion.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000010/evgo-20260331.htm",
+   "said": "On April 29, 2026, EVgo Swift Borrower LLC (the \"Borrower\"), a subsidiary of the Company, entered into the First Omnibus Amendment Agreement ... The Amendment changes the Maximum Guaranteed Loan Amount under the facility to $750 million (which includes $625 million in borrowings and up to $125 million in capitalized interest), from approximately $1.248 billion."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"EVgo and the US Department of Energy amended EVgo's loan guarantee, cutting the most it covers to USD 750 million, USD 625 million of it borrowings, from about USD 1.248 billion.\" was followed on 2026-11-09: EVgo reported USD 229.4 million outstanding on the loan and USD 409.0 million still open to borrow at 30 September 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+   "said": "As of September 30, 2026, the outstanding balance under the DOE Loan was $229.4 million, which includes $13.5 million in paid-in-kind interest. As of September 30, 2026, Swift Borrower had $409.0 million of principal remaining available to borrow under the DOE Loan"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-08: EVgo agreed with Tesla to put EVgo-owned and branded Tesla V4 Superchargers on its network, up to 20 stalls a site, starting in 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000017/exhibit991evgoearningsrele.htm",
+   "said": "EVgo and Tesla signed an agreement to deploy EVgo-owned and branded V4 Superchargers starting in 2026. Each site is expected to have up to 20 stalls"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"EVgo agreed with Tesla to put EVgo-owned and branded Tesla V4 Superchargers on its network, up to 20 stalls a site, starting in 2026.\" was followed on 2026-11-09: EVgo said the sites under the August 2026 agreement had come online more slowly than it expected.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+   "said": "In August 2026, we entered into an agreement with Tesla under its Supercharger for Business program to deploy EVgo-owned and branded Tesla V4 Superchargers ... these sites have come online more slowly than we anticipated."
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-06-30: The last day on which a charger could be placed in service and earn the section 30C tax credit, under Public Law 119-21, the One, Big, Beautiful Bill, which also ended the new clean vehicle credit for vehicles acquired after 30 September 2025.",
+   "url": "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-act-obbb",
+   "said": "under Public Law 119-21, 139 Stat. 72 (July 4, 2025), commonly known as the One, Big, Beautiful Bill (OBBB) ... 30C Alternative fuel vehicle refueling property credit The credit will not be allowed for any property placed in service after June 30, 2026. 30D New clean vehicle credit The credit will not be allowed for any vehicle acquired after September 30, 2025."
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"The last day on which a charger could be placed in service and earn the section 30C tax credit, under Public Law 119-21, the One, Big, Beautiful Bill, which also ended the new clean vehicle credit for vehicles acquired after 30 September 2025.\" is done, and nothing later changed it: The credit has ended for anything placed in service after 30 June 2026, as EVgo's quarterly report confirms.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+   "said": "The OBBBA accelerated the phase-out of IRA credits and 30C income tax credits expired on June 30, 2026 for any property placed in service after that date."
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-01-23: The US District Court for the Western District of Washington gave its final ruling for the states against the Trump administration's withholding of NEVI charging money, which California said secured its access to USD 379 million.",
+   "url": "https://oag.ca.gov/news/press-releases/major-win-attorney-general-bonta-secures-final-ruling-ensures-release-all",
+   "said": "today celebrated the U.S. District Court for the Western District of Washington's final ruling against the Trump Administration in multistate litigation challenging the illegal withholding of funding for electric vehicle charging infrastructure. ... has now ensured that California can access $379 million in funding"
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"The US District Court for the Western District of Washington gave its final ruling for the states against the Trump administration's withholding of NEVI charging money, which California said secured its access to USD 379 million.\" is done, and nothing later changed it: The ruling was final, and the Federal Highway Administration had by then approved nearly all of California's NEVI money.",
+   "url": "https://oag.ca.gov/news/press-releases/major-win-attorney-general-bonta-secures-final-ruling-ensures-release-all",
+   "said": "As of today, the U.S. Federal Highway Administration (FHWA) has approved nearly all funding allocated to California under the National Electric Vehicle Infrastructure (NEVI) Formula Program."
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-02-03: The Consolidated Appropriations Act, 2026 (Public Law 119-75) took back unspent charging money to pay for other highway programs: USD 503,756,000 of the states' NEVI formula funds, USD 300,000,000 of the NEVI set-aside for grants to states and localities, and USD 75,000,000 of the Joint Office of Energy and Transportation.",
+   "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ75/html/PLAW-119publ75.htm",
+   "said": "Public Law 119-75 119th Congress An Act ... This Act may be cited as the ``Consolidated Appropriations Act, 2026''. ... shall be derived from the unobligated balances of amounts previously appropriated ... $75,000,000 from amounts previously appropriated for fiscal year 2022 in paragraph (2) of such title VIII for the Joint Office of Energy and Transportation; (C) $300,000,000 from amounts previously appropriated ... for grants to States or localities that require additional assistance to strategically deploy electric vehicle charging infrastructure; (D) $503,756,000 from amounts previously appropriated for fiscal years 2022, 2023, 2024, 2025, and 2026 in paragraph (2) of such title VIII that were distributed among the States"
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"The Consolidated Appropriations Act, 2026 (Public Law 119-75) took back unspent charging money to pay for other highway programs: USD 503,756,000 of the states' NEVI formula funds, USD 300,000,000 of the NEVI set-aside for grants to states and localities, and USD 75,000,000 of the Joint Office of Energy and Transportation.\" is done, and nothing later changed it: The act became law on 3 February 2026.",
+   "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ75/html/PLAW-119publ75.htm",
+   "said": "An Act Making further consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes. <<NOTE: Feb. 3, 2026 - [H.R. 7148]>>"
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-02-12: The Federal Highway Administration asked for comments on raising the share of a charger's cost that must be US-made, for chargers in federal-aid highway projects, from 55 percent to up to 100 percent.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-02-12/html/2026-02825.htm",
+   "said": "FHWA is specifically seeking comment on whether it should modify the waiver to increase the cost threshold of components manufactured in the United States for EV Chargers used in Federal-aid highway projects from 55 percent to up to 100 percent of the cost of all components."
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"The Federal Highway Administration asked for comments on raising the share of a charger's cost that must be US-made, for chargers in federal-aid highway projects, from 55 percent to up to 100 percent.\" is still open as of 2026-03-16: It is still a proposal: comments closed on 16 March 2026, the day California and other states asked for its withdrawal, saying no charger on the market could comply.",
+   "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-new-trump-administration-requirements-would-halt",
+   "said": "Monday, March 16, 2026 ... I urge the administration to withdraw this proposal immediately. ... no electric vehicle charger on the market can comply. If finalized, the 100% requirement would apply to projects whose funding is obligated after publication of a final notice."
+  },
+  {
+   "id": "e10",
+   "claim": "on 2025-12-16: California and a coalition of 17 attorneys general and Pennsylvania sued the Trump administration for refusing to approve new money under two federal charging grant programs, Charging and Fueling Infrastructure and the charger reliability accelerator.",
+   "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-trump-administration%E2%80%99s-illegal-attempt-stop-funding-ev",
+   "said": "today co-led a coalition of 17 attorneys general and the State of Pennsylvania in filing a lawsuit against the Trump Administration for unlawfully suspending two bipartisan grant programs for electric vehicle charging infrastructure ... has quietly refused to approve any new funding under two electric vehicle charging infrastructure programs created in the Infrastructure Investment & Jobs Act (IIJA): Charging and Fueling Infrastructure Program (CFI) and the Electric Vehicle Charger Reliability and Accessibility Accelerator (Accelerator) Program"
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"California and a coalition of 17 attorneys general and Pennsylvania sued the Trump administration for refusing to approve new money under two federal charging grant programs, Charging and Fueling Infrastructure and the charger reliability accelerator.\" is still open as of 2026-03-16: California still described the case over the frozen programs as running in March 2026.",
+   "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-new-trump-administration-requirements-would-halt",
+   "said": "Attorney General Rob Bonta has partnered with more than a dozen states in litigation challenging freezes of the National Electric Vehicle Infrastructure, Charging and Fueling Infrastructure, and Electric Vehicle Charger Reliability and Accessibility Accelerator programs."
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-05-19: A five-year highway bill, H.R. 8870, was introduced in the House with a federal registration fee of USD 130 a year on each electric vehicle.",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8870ih/html/BILLS-119hr8870ih.htm",
+   "said": "[H.R. 8870 Introduced in House (IH)] ... May 19, 2026 Mr. Graves (for himself, Mr. Larsen of Washington ... introduced the following bill ... shall impose for each year the following registration fee amounts on the owner of a vehicle registered for operation by a State motor vehicle department: ``(1) $130 for a covered electric vehicle."
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"A five-year highway bill, H.R. 8870, was introduced in the House with a federal registration fee of USD 130 a year on each electric vehicle.\" is still open as of 2026-09-01: The committee approved it on 22 May 2026, but Congress had passed no multi-year bill: the House kept the programs funded through 11 December by a stopgap.",
+   "url": "https://transportation.house.gov/news/documentsingle.aspx?DocumentID=410255",
+   "said": "legislation to continue funding the federal government, including federal surface transportation programs, through December 11th: \"Passing a multi-year surface transportation reauthorization bill before the end of this Congress remains a top priority ... The Committee overwhelmingly approved the bipartisan BUILD America 250 Act (H.R. 8870) on May 22nd, and I look forward to moving this bill through the legislative process"
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-01-13: US electric vehicle sales fell to 234,000 in the fourth quarter of 2025, down 46% from the third and the lowest since the fourth quarter of 2022, after federal sales incentives ended at the start of October, Cox Automotive reported.",
+   "url": "https://www.coxautoinc.com/insights/q4-2025-ev-sales-report-commentary/",
+   "said": "With government-backed sales incentives revoked at the start of October, total EV sales in Q4 plunged to 234,000 units, down 46% compared to Q3 and 36% lower year over year. Sales in the final quarter of 2025 were at the lowest point since Q4 2022."
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"US electric vehicle sales fell to 234,000 in the fourth quarter of 2025, down 46% from the third and the lowest since the fourth quarter of 2022, after federal sales incentives ended at the start of October, Cox Automotive reported.\" was followed on 2026-10-12: Sales recovered to 262,649 in the third quarter of 2026, the most since the record third quarter of 2025, though 39.5% below that record.",
+   "url": "https://www.coxautoinc.com/insights/q3-2026-ev-sales-report-commentary/",
+   "said": "262,649 EVs were sold in Q3, up 6.1% from the second quarter and the highest quarterly total since the record-setting third quarter of 2025. EV sales in Q3 were down 39.5% from a year ago"
+  },
+  {
+   "id": "e13",
+   "claim": "on 2026-12: Electrify America's 10-year, USD 2 billion investment plan for US charging and related programs reaches the end of its fourth and last cycle.",
+   "url": "https://www.electrifyamerica.com/our-plan/",
+   "said": "Over a 10-year period (made up of four 30-month \"cycles\"), Electrify America plans to invest $2 billion in Zero Emission Vehicle (ZEV) infrastructure, access, and education programs in the United States. ... Cycle 4 (July 2024-December 2026)"
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"Electrify America's 10-year, USD 2 billion investment plan for US charging and related programs reaches the end of its fourth and last cycle.\" is still open as of 2026-12-21: Electrify America's plan page, read on 21 December 2026, still has the last cycle under way until the end of the month.",
+   "url": "https://www.electrifyamerica.com/our-plan/",
+   "said": "Electrify America is implementing the following plans between July 2024 and December 2026: Cycle 4 National ZEV Investment Plan (PDF) Cycle 4 California ZEV Investment Plan (PDF)"
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-11-18: IONNA said it had over 220 locations and that Tesla drivers could now charge there by plugging in, with no card or tap, at up to 400 kW; its newest site, in Westminster, California, has 22 bays.",
+   "url": "https://www.ionna.com/news/ionna-and-automaker-partners-prove-network-scale-with-multiple-cross-country-road-trips/",
+   "said": "charging at roughly 30% of IONNA's over 220 locations along the way. ... Presto is enabling Autocharge for Tesla drivers, exclusively at IONNA. No card, tap or extra steps. Just the frictionless charging experience they know, at up to 400kW. ... The Westminster station, at 6260 Westminster Blvd., ... It features 22 high-powered charging bays"
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"IONNA said it had over 220 locations and that Tesla drivers could now charge there by plugging in, with no card or tap, at up to 400 kW; its newest site, in Westminster, California, has 22 bays.\" is done, and nothing later changed it: Autocharge for Tesla drivers is live, and Stellantis drivers were to follow the next month.",
+   "url": "https://www.ionna.com/news/ionna-and-automaker-partners-prove-network-scale-with-multiple-cross-country-road-trips/",
+   "said": "With Stellantis coming next month and Tesla available now, these drivers join owners of BMW, GM, Hyundai, Kia, Mercedes-Benz, Toyota, Rivian, Ford, Porsche and Volvo EVs in plugging in and charging automatically at IONNA."
+  },
+  {
+   "id": "e15",
+   "claim": "on 2026-09-30: IONNA said it had passed 180 live charging sites, more than double its size at the start of 2026, and ranked first among fast chargers in the J.D. Power 2026 public charging study.",
+   "url": "https://www.ionna.com/news/ionna-ranked-1-in-jd-power-study-as-network-more-than-doubles-size-during-2026/",
+   "said": "it surpassed more than 180 live charging sites nationwide, more than doubling the size of the network since the beginning of 2026. This growth is anchored by industry-leading customer satisfaction, with IONNA earning the top ranking among DC Fast Chargers in the JD Power 2026 U.S. Electric Vehicle Experience (EVX) Public Charging Study"
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"IONNA said it had passed 180 live charging sites, more than double its size at the start of 2026, and ranked first among fast chargers in the J.D. Power 2026 public charging study.\" was followed on 2026-11-18: IONNA had grown to over 220 locations.",
+   "url": "https://www.ionna.com/news/ionna-and-automaker-partners-prove-network-scale-with-multiple-cross-country-road-trips/",
+   "said": "charging at roughly 30% of IONNA's over 220 locations along the way"
+  },
+  {
+   "id": "e16",
+   "claim": "on 2026-04-14: IONNA and Circle K announced a partnership with the ambition of more than 350 IONNA charging sites at Circle K stores in the US.",
+   "url": "https://www.ionna.com/news/ionna-and-circle-k-enter-partnership-to-expand-access-to-ev-charging-in-the-u-s-at-ionna-rechargeries-circle-k/",
+   "said": "The collaboration is centered around a strategic ambition to expand to more than 350 sites featuring Rechargeries @ Circle K"
+  },
+  {
+   "id": "e16.state",
+   "claim": "the event \"IONNA and Circle K announced a partnership with the ambition of more than 350 IONNA charging sites at Circle K stores in the US.\" was followed on 2026-09-30: IONNA had brought over 40 Circle K locations online.",
+   "url": "https://www.ionna.com/news/ionna-ranked-1-in-jd-power-study-as-network-more-than-doubles-size-during-2026/",
+   "said": "IONNA has already brought over 40 Circle K charging locations online"
+  }
+ ]
+}

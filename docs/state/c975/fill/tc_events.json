@@ -17,7 +17,7 @@
    "rank": 2,
    "url": "https://www.energy.gov/articles/energy-department-announces-28-billion-loan-strengthen-grid-reliability-and-help-lower",
    "title": "Energy Department announces a conditional loan commitment for the Wyoming Intertie",
-   "said": "announced a conditional loan commitment of up to $2.8 billion for Grid United's Wyoming Intertie project to lower electricity costs and strengthen grid reliability in Wyoming The U.S. Department of Energy's Office of Energy Dominance Financing today announced a conditional loan commitment of up to $2.8 billion for Grid United's Wyoming Intertie project to lower electricity costs and strengthen grid reliability in Wyoming Energy Department Announces $2.8 Billion Loan to Strengthen Grid Reliability and Help Lower Costs in Wyoming Skip to main content An official website of the United States government Here's how you know Here's how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Energy Department Announces $2.8 Billion Loan to Strengthen Grid Reliability and Help Lower Costs in Wyoming The U.S. Department of Energy's Office of Energy Dominance Financing today announced a conditional loan commitment of up to $2.8 billion for Grid United's Wyoming Intertie project to lower electricity costs and strengthen grid reliability in Wyoming Energy.gov November 17, 2026 Estimated Read Time min WASHINGTON-The U.S. Department of Energy's (DOE) Office of Energy Dominance Financing (EDF) today announced a conditional loan commitment of up to $2.8 billion for Grid United's Wyoming Intertie project to lower electricity costs and strengthen grid reliability in Wyoming. ... The project will add approximately 1.8 gigawatts (GW) of electricity transfer capacity",
+   "said": "announced a conditional loan commitment of up to $2.8 billion for Grid United's Wyoming Intertie project to lower electricity costs and strengthen grid reliability in Wyoming ... The project will add approximately 1.8 gigawatts (GW) of electricity transfer capacity",
    "publisher": "U.S. Department of Energy",
    "state": {
     "is": "still open",
@@ -87,7 +87,7 @@
     "date": "2026-12-03",
     "what": "The President signed the Act on 3 December 2026; the rulemaking it orders is due to start within a year of that day.",
     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
-    "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the \"Bipartisan American Affordability and Jobs Act of 2026,\" which reforms the On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the \"Bipartisan American Affordability and Jobs Act of 2026,\" which reforms the Congressional Bill H.R. 2347 Signed into Law On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the \"Bipartisan American Affordability and Jobs Act of 2026,\" which reforms the Skip to content Menu Search Search for: Close Featured Featured Official White House App 365 Days of Wins About President Trump About Vice President Vance 365 Days of Wins Official White House App The Great Healthcare Plan INVESTMENT ANNOUNCEMENTS White House Wire First Year in Office America's Founding East Wing Expansion X Instagram TikTok Share Icon Share Icon Facebook YouTube Briefings & Statements Congressional Bill H.R. 2347 Signed into Law The White House December 3, 2026 On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the \"Bipartisan American Affordability and Jobs Act of 2026,\" which reforms the Federal permitting process",
+    "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the \"Bipartisan American Affordability and Jobs Act of 2026",
     "publisher": "The White House"
    }
   },
@@ -168,7 +168,7 @@
    "publisher": "Federal Energy Regulatory Commission",
    "state": {
     "is": "still open",
-    "date": "2026-09-30",
+    "date": "2026-11-09",
     "what": "PJM made the further filing in August 2026 and FERC had not yet ruled on it when Constellation filed its report for the third quarter of 2026.",
     "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000119/ceg-20260930.htm",
     "said": "In August 2026, PJM submitted its compliance filing and we are awaiting a FERC order on the filing.",
@@ -203,14 +203,14 @@
    "kind": "loan, guarantee, award or programme",
    "parties": "U.S. Department of Energy; AEP Texas",
    "law": false,
-   "rank": 1,
+   "rank": 2,
    "url": "https://www.energy.gov/edf/aep-texas",
    "title": "Office of Energy Dominance Financing: AEP Texas",
    "said": "In July 2026, EDF closed a loan of up to $3.26 billion to AEP Texas to help finance projects that will increase power carrying capacity by 100%, decrease disruption, and deliver approximately $685 million in electricity cost savings over 30 years to 1.1 million customers in Texas. ... The loan to AEP will finance a portfolio of approximately 100 projects to increase the power carrying capacity of existing infrastructure by 100% and build critical infrastructure, allowing new sources of baseload power to meet demand",
    "publisher": "U.S. Department of Energy",
    "state": {
     "is": "final",
-    "date": "2026-07-08",
+    "date": "2026-07",
     "what": "The loan is closed.",
     "url": "https://www.energy.gov/edf/aep-texas",
     "said": "In July 2026, EDF closed a loan of up to $3.26 billion to AEP Texas to help finance projects that will increase power carrying capacity by 100%, decrease disruption, and deliver approximately $685 million in electricity cost savings over 30 years to 1.1 million customers in Texas.",
@@ -325,11 +325,11 @@
   {
    "gap": "The Federal Energy Regulatory Commission upheld its decisions approving",
    "date": "2026-01-22",
-   "what": "FERC upheld on rehearing its approval of the temporary fast-track study of new power plants, the Expedited Resource Addition Study, of the Midcontinent Independent System Operator, and on the same day that of the Southwest Power Pool.",
+   "what": "FERC upheld on rehearing its approval of the temporary fast-track study of new power plants, the Expedited Resource Addition Study, of the Midcontinent Independent System Operator.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "parties": "Federal Energy Regulatory Commission; Midcontinent Independent System Operator; Southwest Power Pool",
+   "parties": "Federal Energy Regulatory Commission; Midcontinent Independent System Operator",
    "law": false,
-   "rank": 1,
+   "rank": 2,
    "url": "https://www.ferc.gov/sites/default/files/2026-01/ER25-2454-002.pdf",
    "title": "FERC order addressing arguments raised on rehearing, Docket ER25-2454-002",
    "said": "ORDER ADDRESSING ARGUMENTS RAISED ON REHEARING (Issued January 22, 2026) ... Expedited Resource Addition Study (ERAS) process ... we are modifying the discussion in the MISO ERAS Order and continue to reach the same result in this proceeding, as discussed below.",
@@ -337,9 +337,30 @@
    "state": {
     "is": "final",
     "date": "2026-01-22",
-    "what": "FERC reached the same result in the Southwest Power Pool's case on the same day.",
+    "what": "The approval stands: FERC kept to the same result on rehearing.",
+    "url": "https://www.ferc.gov/sites/default/files/2026-01/ER25-2454-002.pdf",
+    "said": "we are modifying the discussion in the MISO ERAS Order and continue to reach the same result in this proceeding, as discussed below.",
+    "publisher": "Federal Energy Regulatory Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-01-22",
+   "what": "FERC upheld on rehearing its approval of the Southwest Power Pool's Expedited Resource Adequacy Study, a faster study of new power plants for urgent, near-term supply needs.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Federal Energy Regulatory Commission; Southwest Power Pool",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.ferc.gov/sites/default/files/2026-01/ER25-2296-002.pdf",
+   "title": "FERC order addressing arguments raised on rehearing, Docket ER25-2296-002",
+   "said": "ORDER ADDRESSING ARGUMENTS RAISED ON REHEARING (Issued January 22, 2026) ... accepting Southwest Power Pool, Inc.'s (SPP) proposal, under section 205 of the Federal Power Act (FPA),2 to revise the SPP Open Access Transmission Tariff (Tariff)3 in order to establish the Expedited Resource Adequacy Study (ERAS) process to provide a framework for the expedited study of interconnection requests to address urgent, near-term resource adequacy needs. ... we are modifying the discussion in the SPP ERAS Order and continue to reach the same result in this proceeding, as discussed below.",
+   "publisher": "Federal Energy Regulatory Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-01-22",
+    "what": "The approval stands: FERC kept to the same result on rehearing.",
     "url": "https://www.ferc.gov/sites/default/files/2026-01/ER25-2296-002.pdf",
-    "said": "ORDER ADDRESSING ARGUMENTS RAISED ON REHEARING (Issued January 22, 2026) ... we are modifying the discussion in the SPP ERAS Order and continue to reach the same result in this proceeding, as discussed below.",
+    "said": "we are modifying the discussion in the SPP ERAS Order and continue to reach the same result in this proceeding, as discussed below.",
     "publisher": "Federal Energy Regulatory Commission"
    }
   },
@@ -356,11 +377,11 @@
    "said": "On January 14, 2026, the Commission accepted revisions to SPP's tariff to add a high impact large load (HILL) study process and High Impact Large Load Generation Assessment (HILLGA) process. ... The tariff revisions also established the HILLGA process, a new generator interconnection service and related interconnection process to facilitate the prompt interconnection of generating facilities that are specifically identified for, and limited to, serving a HILL",
    "publisher": "Federal Energy Regulatory Commission",
    "state": {
-    "is": "followed",
-    "date": "2026-06-18",
-    "what": "FERC ordered the regional grid markets, the Southwest Power Pool included, to answer whether their tariffs deal well enough with large and co-located loads.",
-    "url": "https://www.ferc.gov/sites/default/files/2026-06/E-7%20to%20E-12%20SCO%20Presentation%20-%20June%20CM.pdf",
-    "said": "The draft show cause orders preliminarily find that these markets' existing tariffs appear to be unjust and unreasonable because they do not adequately address the challenges associated with the integration of large and co-located loads onto the transmission system.",
+    "is": "final",
+    "date": "2026-01-14",
+    "what": "The changes to the tariff are accepted.",
+    "url": "https://www.ferc.gov/sites/default/files/2026-06/EL26-67-000.pdf",
+    "said": "On January 14, 2026, the Commission accepted revisions to SPP's tariff to add a high impact large load (HILL) study process and High Impact Large Load Generation Assessment (HILLGA) process.",
     "publisher": "Federal Energy Regulatory Commission"
    }
   },
@@ -381,7 +402,7 @@
     "date": "2026-06-30",
     "what": "The review is done; the letter says the Department is still considering whether to give the loan guarantee.",
     "url": "https://www.energy.gov/documents/ipl-bobcat-energy-center-environmental-review-completion-letter",
-    "said": "considering whether to provide Federal financial assistance",
+    "said": "is considering whether to provide Federal financial assistance (i.e., a loan or loan guarantee) to Interstate Power and Light Company (IPL) for the Bobcat Energy Center",
     "publisher": "U.S. Department of Energy"
    }
   },
@@ -413,7 +434,7 @@
    "kind": "market design or grid operator's rule",
    "parties": "California ISO",
    "law": false,
-   "rank": 1,
+   "rank": 2,
    "url": "https://www.caiso.com/about/news/news-releases/iso-board-of-governors-approves-2025-2026-transmission-plan",
    "title": "ISO Board of Governors approves 2025-2026 transmission plan",
    "said": "The California Independent System Operator Board of Governors today approved the ISO's 2025-2026 Transmission Plan, recommending 38 infrastructure projects to accommodate rising electricity demand and support the state's energy goals. ... More than half the projects - and more than half the $6.7 billion estimated cost - are driven by forecasted load growth. Most of the remaining projects are needed to access resource development basins",
@@ -524,7 +545,7 @@
    "said": "in the case of an applicable wind facility or applicable solar facility that is placed in service after December 31, 2027 ... The credit termination date applies to applicable wind and solar facilities the construction of which begins after July 4, 2026 (beginning of construction deadline)",
    "publisher": "Internal Revenue Service",
    "state": {
-    "is": "still open",
+    "is": "final",
     "date": "2026-07-04",
     "what": "A plant begun after 4 July 2026 loses the credits if it is placed in service after 31 December 2027.",
     "url": "https://www.irs.gov/pub/irs-drop/n-25-42.pdf",
@@ -539,10 +560,10 @@
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "parties": "Federal Energy Regulatory Commission; U.S. Department of Energy",
    "law": false,
-   "rank": 1,
+   "rank": 2,
    "url": "https://www.ferc.gov/sites/default/files/2026-06/EL26-67-000.pdf",
    "title": "FERC order in Docket EL26-67-000, on the order of 16 April 2026",
-   "said": "The ANOPR proposed that, in light of the unprecedented current and expected growth of large loads seeking to interconnect to the transmission system, the Commission should standardize interconnection procedures and agreements for large loads, including those that seek to share a point of interconnection with new or existing generation facilities. ... On April 16, 2026, the Commission issued an order regarding its intent to act with respect to the ANOPR docket.",
+   "said": "The ANOPR proposed that, in light of the unprecedented current and expected growth of large loads seeking to interconnect to the transmission system, the Commission should standardize interconnection procedures and agreements for large loads, including those that seek to share a point of interconnection with new or existing generation facilities. ... On April 16, 2026, the Commission issued an order regarding its intent to act with respect to the ANOPR docket. ... the Commission concluded that it was clear that additional \"action is warranted to support further progress where it is needed.",
    "publisher": "Federal Energy Regulatory Commission",
    "state": {
     "is": "followed",
@@ -598,7 +619,7 @@
   {
    "gap": "",
    "date": "2026-11-13",
-   "what": "ISO New England told that it filed with FERC, with its members and transmission owners, a proposal for a set application and study process for large loads from 1 June 2027.",
+   "what": "ISO New England, with its members and transmission owners, filed with FERC a proposal for a set application and study process for large loads from 1 June 2027.",
    "kind": "market design or grid operator's rule",
    "parties": "ISO New England; New England Power Pool; Federal Energy Regulatory Commission",
    "law": false,
@@ -630,7 +651,7 @@
    "publisher": "American Electric Power, Form 10-Q at the SEC",
    "state": {
     "is": "still open",
-    "date": "2026-09-30",
+    "date": "2026-11-09",
     "what": "PJM has said that it will make a further filing, with no details given.",
     "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000119/ceg-20260930.htm",
     "said": "FERC largely rejected the proposal, finding that it improperly intruded on state jurisdiction over retail rates and that PJM had not established the lawfulness of certain provisions. PJM has indicated that they will make a subsequent filing, but no details are available at this time.",
@@ -710,21 +731,21 @@
    "rank": 1,
    "url": "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF",
    "title": "ERCOT Batch Zero verification results and study schedule",
-   "said": "Total qualified (including energized Large Loads): 344 Large Loads, 180,072 Peak MW Disqualified following verification: 18 Large Loads, 11,237 Peak MW ... Source: ERCOT Batch Zero Eligibility Verification and Audit Report, Dec.",
+   "said": "Total qualified (including energized Large Loads): 344 Large Loads, 180,072 Peak MW Disqualified following verification: 18 Large Loads, 11,237 Peak MW ... Source: ERCOT Batch Zero Eligibility Verification and Audit Report, Dec. 10, 2026",
    "publisher": "ERCOT, filed at the Public Utility Commission of Texas",
    "state": {
     "is": "still open",
     "date": "2026-12-17",
-    "what": "ERCOT is studying the qualified loads; its report is due on 8 October 2027 and disqualified loads may ask to join a later study.",
+    "what": "The study of the qualified loads runs from April to October 2027 and its report is due on 8 October 2027.",
     "url": "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF",
-    "said": "Disqualified Large Loads may Studied load 4 136 (6) seek inclusion in a future batch study. ... Oct. 8,2027 Batch Zero study report posted",
+    "said": "Apr.-Oct. 2027 ERCOT performs Batch Zero studies ... Oct. 8,2027 Batch Zero study report posted",
     "publisher": "ERCOT, filed at the Public Utility Commission of Texas"
    }
   },
   {
    "gap": "",
    "date": "2026-09-18",
-   "what": "The Public Utility Commission of Texas adopted its large load interconnection standards: a large load must sign an agreement, make disclosures and post security of USD 50,000 per MW before ERCOT studies it.",
+   "what": "The Public Utility Commission of Texas adopted its large load interconnection standards: a large load must sign an intermediate agreement, make disclosures and post security of USD 50,000 per MW before ERCOT studies it.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "parties": "Public Utility Commission of Texas; ERCOT",
    "law": false,
@@ -812,7 +833,7 @@
    "kind": "private round or project finance",
    "parties": "LineVision; Centaurus Capital; New System Ventures; National Grid Partners",
    "law": false,
-   "rank": 1,
+   "rank": 2,
    "url": "https://linevisioninc.com/news/linevision-secures-capital-to-accelerate-global-deployment",
    "title": "LineVision secures capital to accelerate global deployment",
    "said": "today announced its Series D financing round led by new investors with deep energy-sector experience, Centaurus Capital and New System Ventures, with additional participation from National Grid Partners and other existing investors, for a total of up to $37.5 million.",
@@ -833,7 +854,7 @@
    "kind": "private round or project finance",
    "parties": "Critical Loop; Conifer Infrastructure Partners; Hanover",
    "law": false,
-   "rank": 1,
+   "rank": 2,
    "url": "https://criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection",
    "title": "Critical Loop raises $26M Series A to accelerate grid interconnection",
    "said": "today announced a $26 million Series A round led by Conifer Infrastructure Partners and Hanover, with participation from Better Ventures",

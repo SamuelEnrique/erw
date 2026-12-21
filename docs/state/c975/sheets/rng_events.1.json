@@ -1,0 +1,253 @@
+{
+ "key": "rng",
+ "niche": "Renewable natural gas for transport (D3 RINs)",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-11-16: Montauk Renewables lowered its 2026 outlook for RNG revenue to between USD 175 million and USD 180 million, a reduction it puts down to Environmental Attributes pricing, and left its RNG production outlook unchanged at 5.8 to 6.0 million MMBtu.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462117/mntk-ex99_1.htm",
+   "said": "RNG revenues are expected to range between $175 and $180 million (reduction from Environmental Attributes pricing) ... RNG production volumes are expected to range between 5.8 and 6.0 million MMBtu (unchanged)"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Montauk Renewables lowered its 2026 outlook for RNG revenue to between USD 175 million and USD 180 million, a reduction it puts down to Environmental Attributes pricing, and left its RNG production outlook unchanged at 5.8 to 6.0 million MMBtu.\" is done, and nothing later changed it: The outlook of 16 November 2026 is the latest Montauk has published.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462117/mntk-ex99_1.htm",
+   "said": "PITTSBURGH, PENNSYLVANIA - November 16, 2026 ... RNG revenues are expected to range between $175 and $180 million (reduction from Environmental Attributes pricing)"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-10-20: OPAL Fuels said co-chief executive Jonathan Maurer plans to retire on 31 March 2027, after which Adam Comora becomes sole chief executive, and that its board has begun a search for a president.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026066561/opalco-ceopressrelease.htm",
+   "said": "Jonathan Maurer plans to retire from his role as Co-Chief Executive Officer on March 31, 2027. Following Mr. Maurer’s retirement, Adam Comora will become the Company’s sole Chief Executive Officer. ... the Board has commenced an executive search for a President, who will report to Adam Comora."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"OPAL Fuels said co-chief executive Jonathan Maurer plans to retire on 31 March 2027, after which Adam Comora becomes sole chief executive, and that its board has begun a search for a president.\" is still open as of 2026-11-09: The retirement is set for 31 March 2027; on 9 November 2026 Maurer still spoke as co-chief executive in the third-quarter release.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026071902/opalfuelsq326earningsrelea.htm",
+   "said": "November 9, 2026 ... said Jonathan Maurer, Co-Chief Executive Officer of OPAL Fuels."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-02-03: The Treasury Department and the IRS proposed regulations on the 45Z clean fuel production credit: how the credit is worked out, emissions rates, certification and registration, with negative emissions rates barred except for fuels made from animal manure.",
+   "url": "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-the-clean-fuel-production-credit-under-the-one-big-beautiful-bill",
+   "said": "IR-2026-20, Feb. 3, 2026 ... what is often referred to as the 45Z credit. ... The proposed regulations provide guidance on the determination of clean fuel production credits, emissions rates, and certification and registration requirements. ... Prohibit negative emissions rates except for fuels derived from animal manure;"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"The Treasury Department and the IRS proposed regulations on the 45Z clean fuel production credit: how the credit is worked out, emissions rates, certification and registration, with negative emissions rates barred except for fuels made from animal manure.\" is still open as of 2026-09-08: The rules are still proposed: the IRS said on 8 September 2026 that they were under final consideration, and no final rule was found by 21 December 2026.",
+   "url": "https://www.irs.gov/newsroom/irs-issues-notice-on-45z-clean-fuel-production-tax-credit-to-support-domestic-biofuel-production-and-american-agriculture",
+   "said": "IR-2026-108, Sept. 8, 2026 ... The section 45Z proposed regulations, which were issued February 4, 2026 and are under final consideration by the IRS and Treasury Department"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-12-09: Erik R. Watson, until then Montauk Renewables' chief accounting officer, became its chief financial officer with effect from 9 December 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526487067/d194616d8k.htm",
+   "said": "On December 2, 2026, the Board of Directors of Montauk Renewables, Inc. (the “Corporation”) appointed Erik R. Watson, currently Chief Accounting Officer of the Corporation, to be the Corporation’s Chief Financial Officer, effective December 9, 2026."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Erik R. Watson, until then Montauk Renewables' chief accounting officer, became its chief financial officer with effect from 9 December 2026.\" is done, and nothing later changed it: The appointment took effect on 9 December 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526487067/d194616d8k.htm",
+   "said": "On December 2, 2026, the Board of Directors of Montauk Renewables, Inc. (the “Corporation”) appointed Erik R. Watson, currently Chief Accounting Officer of the Corporation, to be the Corporation’s Chief Financial Officer, effective December 9, 2026."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-11-16: Montauk Renewables reported its third quarter without the going concern qualification it had expected in its notice of late filing, having signed a non-binding term sheet with its lender to borrow more and to put off certain debt covenant tests.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462117/mntk-ex99_1.htm",
+   "said": "We have executed a non-binding term sheet with the lender of our New Senior Credit Facility for an amendment to borrow additional debt and temporarily forbear and standstill certain debt covenant requirements. As a result of management's updated assessment of the Company's liquidity and financial position, the financial statements included in the Company's Form 10-Q for the third quarter of 2026 do not include the previously anticipated going concern qualification discussed in the Company's Form 12b-25 filing."
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Montauk Renewables reported its third quarter without the going concern qualification it had expected in its notice of late filing, having signed a non-binding term sheet with its lender to borrow more and to put off certain debt covenant tests.\" is still open as of 2026-11-16: The amendment was not yet signed: without relief from the lender Montauk expects to be in default of its covenants as of 31 December 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462117/mntk-ex99_1.htm",
+   "said": "November 16, 2026 ... If we are unsuccessful in obtaining relief from the lenders under our New Senior Credit Facility, we expect to be in default of the covenants thereunder as of December 31, 2026."
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-11-09: OPAL Fuels said its 2026 RNG production would be modestly below its guidance range because operational improvements took longer to implement, and kept its 2026 Adjusted EBITDA guidance.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026071902/opalfuelsq326earningsrelea.htm",
+   "said": "the operational improvements took longer to implement. We now expect 2026 RNG production to be modestly below our guidance range.” ... We maintain our 2026 Adjusted EBITDA guidance."
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"OPAL Fuels said its 2026 RNG production would be modestly below its guidance range because operational improvements took longer to implement, and kept its 2026 Adjusted EBITDA guidance.\" is done, and nothing later changed it: It is OPAL's latest guidance.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026071902/opalfuelsq326earningsrelea.htm",
+   "said": "(November 9, 2026) ... We maintain our 2026 Adjusted EBITDA guidance. ... We expect RNG production to be modestly below our 2026 guidance."
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-09-24: Clean Energy Fuels said it had completed the sale of USD 30.7 million of federal tax credits from seven of its RNG production facilities, among them a USD 26 million investment tax credit for South Fork Dairy in Texas and all the 2025 Section 45Z credits of its dairy RNG projects.",
+   "url": "https://cleanenergyfuels.com/press-room/clean-energy-closes-30-7-million-tax-credit-sale-from-its-rng-portfolio",
+   "said": "September 24, 2026 - Clean Energy Fuels Corp. (Nasdaq: CLNE) announced that it has completed the sale of $30.7 million in federal tax credits generated by seven of its renewable natural gas (RNG) production facilities. ... The largest credit in the transaction is the $26 million investment tax credit (ITC) tied to South Fork Dairy, Clean Energy’s RNG facility in Dimmit, Texas ... the transaction also included all the 2025 Section 45Z clean fuel production credits from Clean Energy’s portfolio of dairy RNG projects."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"Clean Energy Fuels said it had completed the sale of USD 30.7 million of federal tax credits from seven of its RNG production facilities, among them a USD 26 million investment tax credit for South Fork Dairy in Texas and all the 2025 Section 45Z credits of its dairy RNG projects.\" is done, and nothing later changed it: Closed; Clean Energy confirmed it in its third-quarter results of 5 November 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123341/clne-ex99d1.htm",
+   "said": "November 5, 2026 ... Closed the sale of $30.7 million of federal tax credits generated by seven of our RNG production facilities"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-10: Two new dairy digesters of Aemetis Biogas began operating, giving it 14 digesters that take waste from 17 dairies.",
+   "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035092/ex_1037901.htm",
+   "said": "Two new dairy digesters began operating in October 2026, bringing the Aemetis Biogas network to 14 digesters receiving waste from 17 dairies"
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"Two new dairy digesters of Aemetis Biogas began operating, giving it 14 digesters that take waste from 17 dairies.\" is done, and nothing later changed it: The two digesters are running.",
+   "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035092/ex_1037901.htm",
+   "said": "Two new dairy digesters began operating in October 2026, bringing the Aemetis Biogas network to 14 digesters receiving waste from 17 dairies"
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-10-27: WM reported that it began operating a new renewable natural gas facility in New York in the third quarter, its eighteenth new facility completed since 2022, and that it spent USD 55 million on sustainability growth investments in the quarter, against USD 141 million a year before.",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465926119188/tm2628322d1_ex99-1.htm",
+   "said": "October 27, 2026 ... During the quarter, the Company began operations at a new renewable natural gas facility in New York, marking its eighteenth new facility completed since 2022. ... Capital expenditures - sustainability growth investments (55 ) (141 )"
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"WM reported that it began operating a new renewable natural gas facility in New York in the third quarter, its eighteenth new facility completed since 2022, and that it spent USD 55 million on sustainability growth investments in the quarter, against USD 141 million a year before.\" is done, and nothing later changed it: The New York facility is running.",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465926119188/tm2628322d1_ex99-1.htm",
+   "said": "During the quarter, the Company began operations at a new renewable natural gas facility in New York, marking its eighteenth new facility completed since 2022."
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-10-06: Clean Energy Fuels named JJ Armstrong chief financial officer, effective at once, succeeding Robert Vreeland, who is retiring.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926113910/tm2626770d1_ex99-1.htm",
+   "said": "October 6, 2026 ... has named JJ Armstrong its new Chief Financial Officer (CFO), succeeding Robert Vreeland, effective immediately. ... As he heads into retirement"
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"Clean Energy Fuels named JJ Armstrong chief financial officer, effective at once, succeeding Robert Vreeland, who is retiring.\" is done, and nothing later changed it: Clean Energy's results of 5 November 2026 list the appointment as made.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123341/clne-ex99d1.htm",
+   "said": "November 5, 2026 ... Announced Leadership changes with the appointment of Sean Wine as Chief Revenue Officer, and JJ Armstrong as Chief Financial Officer."
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-09-08: Treasury and the IRS issued Notice 2026-53, whose 2026 table of 45Z emissions rates lists dairy manure and swine manure as feedstocks of their own, and which lets a producer of manure-based fuel use the farm's own earlier manure management to work out its rate.",
+   "url": "https://www.irs.gov/pub/irs-drop/n-26-53.pdf",
+   "said": "Section 45Z Clean Fuel Production Credit; Emissions Rates Notice 2026-53 ... dairy manure and swine manure are included as primary feedstocks in the 2026 emissions rate table in the Appendix to this notice. ... a distinct emissions rate for a transportation fuel derived from animal manure may be determined within the 45ZCF- GREET model on the basis of the farm-specific prior manure management practices applied to each specific animal manure feedstock ... This notice is effective on and after September 8, 2026."
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"Treasury and the IRS issued Notice 2026-53, whose 2026 table of 45Z emissions rates lists dairy manure and swine manure as feedstocks of their own, and which lets a producer of manure-based fuel use the farm's own earlier manure management to work out its rate.\" is done, and nothing later changed it: In force: Aemetis says the matching model update of 8 September 2026 raised the 45Z value of its dairy RNG from about USD 15 to about USD 62 per MMBtu before sale discounts and costs.",
+   "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035092/ex_1037901.htm",
+   "said": "The September 8th update to the 45ZCF-GREET model increased the Section 45Z credit value for our dairy RNG from approximately $15 to approximately $62 per MMBtu, before sale discounts and transaction costs"
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-06-12: The first version of the 45ZCF-GREET model to take in some of the 2025 tax law's changes to the 45Z credit was released.",
+   "url": "https://www.irs.gov/pub/irs-drop/n-26-53.pdf",
+   "said": "The first version of the 45ZCF-GREET model to incorporate some of these OBBBA amendments was released on June 12, 2026 (June 2026 version of the 45ZCF- GREET model)."
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"The first version of the 45ZCF-GREET model to take in some of the 2025 tax law's changes to the 45Z credit was released.\" was followed on 2026-09: The September 2026 revision added pathways for RNG from dairy manure and from swine manure; the June version had ruled out the generic animal manure pathway.",
+   "url": "https://www.energy.gov/documents/45zcf-greet-changelog-september-2026",
+   "said": "45ZCF-GREET (Rev. Sept. 2026) ... Added pathway for RNG from dairy manure via anaerobic digestion and upgrading • Added pathway for RNG from swine manure via anaerobic digestion and upgrading 45ZCF-GREET (Rev. June 2026) ... The pathway for RNG from [Generic] Animal Manures via Anaerobic Digestion may no longer be used; pathways for specific species must be established"
+  },
+  {
+   "id": "e13",
+   "claim": "on 2026-06-03: OPAL Fuels and GFL Environmental said construction was advancing on two landfill RNG plants they own 50 percent each, at the Stones Throw Landfill in Alabama and the Grady Road Landfill in Georgia, with nearly 2 million MMBtu of design capacity together.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026040255/gradyroadandstonesthrowcon.htm",
+   "said": "June 3, 2026 ... announced today the advancement of construction for two new RNG facilities at the Stones Throw Landfill in Tallapoosa County, Alabama and the Grady Road Landfill in Polk County, Georgia. The projects together represent nearly 2 million MMBTU of plant design capacity and are owned jointly, 50 percent each, by GFL and OPAL Fuels."
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"OPAL Fuels and GFL Environmental said construction was advancing on two landfill RNG plants they own 50 percent each, at the Stones Throw Landfill in Alabama and the Grady Road Landfill in Georgia, with nearly 2 million MMBtu of design capacity together.\" is still open as of 2026-11-09: Not yet running: OPAL expects its three new RNG projects to begin commercial operations over the course of 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026071902/opalfuelsq326earningsrelea.htm",
+   "said": "November 9, 2026 ... three new RNG projects representing approximately 2.0 million MMBtu of annual design capacity expected to begin commercial operations over the course of 2027"
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-04-23: Clean Energy Fuels appointed Clay Corbus president and chief executive, succeeding co-founder Andrew Littlefair, who stays on the board and becomes a non-employee government relations consultant.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926047340/tm2612417d1_ex99-1.htm",
+   "said": "April 23, 2026 ... has appointed Clay Corbus as President and Chief Executive Officer, effective immediately. Corbus also joins Clean Energy’s board as he succeeds Andrew Littlefair, Clean Energy’s co-founder and CEO ... to serve the company as a non-employee government relations consultant. He will continue to serve on Clean Energy’s Board of Directors."
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"Clean Energy Fuels appointed Clay Corbus president and chief executive, succeeding co-founder Andrew Littlefair, who stays on the board and becomes a non-employee government relations consultant.\" is done, and nothing later changed it: Corbus is in post.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123341/clne-ex99d1.htm",
+   "said": "November 5, 2026 ... Commentary by Clay Corbus, President and Chief Executive Officer"
+  },
+  {
+   "id": "e15",
+   "claim": "on 2026-03-27: EPA announced its final Renewable Fuel Standard volumes for 2026 and 2027: 1.36 billion cellulosic RINs for 2026 and 1.43 billion for 2027; the same rule partly waived the 2025 cellulosic requirement, to 1.21 billion, because too little was produced.",
+   "url": "https://www.epa.gov/renewable-fuel-standard/final-renewable-fuel-standards-2026-and-2027",
+   "said": "On March 27, 2026, EPA announces a final rule to establish required Renewable Fuel Standard volumes and percentage standards for 2026 and 2027 ... This rule also partially waives the 2025 cellulosic biofuel volume requirement and revises the associated percentage standard due to a shortfall in cellulosic biofuel production. ... Cellulosic biofuel 1.21 1.36 1.43 0 0 1.36 1.43 ... All volumes in billion RINs."
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"EPA announced its final Renewable Fuel Standard volumes for 2026 and 2027: 1.36 billion cellulosic RINs for 2026 and 1.43 billion for 2027; the same rule partly waived the 2025 cellulosic requirement, to 1.21 billion, because too little was produced.\" was followed on 2026-10-13: EPA proposed on 13 October 2026 to revise the 2026 and 2027 volumes that make up for small refinery exemptions, because more were granted for 2025 than it had projected.",
+   "url": "https://www.epa.gov/renewable-fuel-standard/proposed-reallocation-additional-2025-small-refinery-exemptions",
+   "said": "On October 13, 2026, EPA announced a proposed rule to revise the existing 2026 and 2027 small refinery exemption reallocation volumes under the Renewable Fuel Standard program in response to a higher volume of 2025 SREs than previously projected"
+  },
+  {
+   "id": "e16",
+   "claim": "on 2026-03-09: Montauk Renewables entered a five-year senior credit facility of up to USD 200.0 million with CCH1 MEH Lender LLC, a Hannon Armstrong company, and used the proceeds to repay all its outstanding debt.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526102364/mntk-20251231.htm",
+   "said": "On March 9, 2026, we established a new senior credit facility that consists of up to $200.0 million in senior indebtedness, of which $155.0 million is outstanding as of March 11, 2026. ... On March 9, 2026, the Company entered into a new, five year Senior Credit Facility with CCH1 MEH Lender LLC (a wholly owned subsidiary of Hannon Armstong Capital LLC ... These proceeds were used to repay all outstanding debt of the Company at the date of closing."
+  },
+  {
+   "id": "e16.state",
+   "claim": "the event \"Montauk Renewables entered a five-year senior credit facility of up to USD 200.0 million with CCH1 MEH Lender LLC, a Hannon Armstrong company, and used the proceeds to repay all its outstanding debt.\" is still open as of 2026-11-16: Montauk is seeking relief on its covenants: it has signed only a non-binding term sheet to borrow more, and without relief expects to be in default as of 31 December 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462117/mntk-ex99_1.htm",
+   "said": "November 16, 2026 ... We have executed a non-binding term sheet with the lender of our New Senior Credit Facility for an amendment to borrow additional debt and temporarily forbear and standstill certain debt covenant requirements. ... If we are unsuccessful in obtaining relief from the lenders under our New Senior Credit Facility, we expect to be in default of the covenants thereunder as of December 31, 2026."
+  },
+  {
+   "id": "e17",
+   "claim": "on 2026-03-09: OPAL Fuels closed a USD 180 million preferred stock facility with an affiliate of its majority shareholder, Fortistar: USD 120 million was issued at closing, of which about USD 100 million redeemed the Series A Preferred Units held by Mendocino Capital.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026016131/a991closingof180millionpre.htm",
+   "said": "March 9, 2026 ... it has closed a new $180 million preferred stock facility with an affiliate of its majority shareholder, Fortistar. At closing, $120 million was issued from the facility, of which approximately $100 million was used to fully redeem the Series A Preferred Units previously owned by Mendocino Capital, LLC. The remaining $60 million of the facility will be available for future draw-downs."
+  },
+  {
+   "id": "e17.state",
+   "claim": "the event \"OPAL Fuels closed a USD 180 million preferred stock facility with an affiliate of its majority shareholder, Fortistar: USD 120 million was issued at closing, of which about USD 100 million redeemed the Series A Preferred Units held by Mendocino Capital.\" was followed on 2026-11-09: OPAL has drawn more since: USD 25.2 million of the facility was left undrawn on 30 September 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026071902/opalfuelsq326earningsrelea.htm",
+   "said": "November 9, 2026 ... As of September 30, 2026, our liquidity was $122.0 million, consisting of $86.0 million of cash and cash equivalents, $10.8 million of unused capacity under the revolver and $25.2 million of undrawn preferred stock facility."
+  },
+  {
+   "id": "e18",
+   "claim": "on 2026-01-20: Washington's Department of Ecology opened a rulemaking on its Clean Fuels Program to carry out its 2025 law, which sets a cut of 45 percent below 2017 levels by 2038 in the life cycle greenhouse gases of transport fuels, with adoption planned for fall 2027.",
+   "url": "https://ecology.wa.gov/regulations-permits/laws-rules-rulemaking/rulemaking/wac-173-424-455-clean-fuels-program",
+   "said": "which was signed into law on May 17, 2025. ... Now, the CFS will reduce the life cycle greenhouse gas emissions from transportation fuels by 45% below 2017 levels by 2038 ... January 20 2026 Announce rulemaking (file the CR-101 form) ... Fall 2027 Adopt rule (file the CR-103 form)"
+  },
+  {
+   "id": "e18.state",
+   "claim": "the event \"Washington's Department of Ecology opened a rulemaking on its Clean Fuels Program to carry out its 2025 law, which sets a cut of 45 percent below 2017 levels by 2038 in the life cycle greenhouse gases of transport fuels, with adoption planned for fall 2027.\" is still open as of 2026-11-04: No rule is proposed yet: that is planned for spring 2027. The latest comment period, on the fuel model update, closed on 4 November 2026.",
+   "url": "https://ecology.wa.gov/regulations-permits/laws-rules-rulemaking/rulemaking/wac-173-424-455-clean-fuels-program",
+   "said": "Spring 2027 Propose rule (file the CR-102 form) ... Closed: October 14, 2026 at 12 a.m. - November 4, 2026 at 11:59 p.m. View comments submitted to Ecology on the Washington GREET model update to WA-GREET 4.0."
+  },
+  {
+   "id": "e19",
+   "claim": "on 2026-11-19: BerQ RNG and PSI Fuels announced a joint venture under which BerQ RNG will invest in PSI Fuels' compressed natural gas fuelling stations in North America, to create new transport demand for RNG.",
+   "url": "https://www.berqrng.com/news",
+   "said": "creating new transportation demand for renewable natural gas November 19, 2026 ... BerQ RNG and PSI Fuels today announced the development of a joint venture under which BerQ RNG will invest in PSI Fuels’ development of compressed natural gas (CNG) fueling infrastructure throughout North America."
+  },
+  {
+   "id": "e19.state",
+   "claim": "the event \"BerQ RNG and PSI Fuels announced a joint venture under which BerQ RNG will invest in PSI Fuels' compressed natural gas fuelling stations in North America, to create new transport demand for RNG.\" is still open as of 2026-11-19: The joint venture was announced as in development; the page gives no amount and no closing.",
+   "url": "https://www.berqrng.com/news",
+   "said": "November 19, 2026 ... BerQ RNG and PSI Fuels today announced the development of a joint venture under which BerQ RNG will invest in PSI Fuels’ development of compressed natural gas (CNG) fueling infrastructure throughout North America."
+  },
+  {
+   "id": "e20",
+   "claim": "on 2026-11-10: Montauk Renewables told the SEC it could not file its third-quarter report on time because it was still negotiating with the lender of its senior credit facility, and that it expected a going concern qualification in the report.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526454404/d164030dnt10q.htm",
+   "said": "is unable, without unreasonable effort or expense, to file its Quarterly Report on Form 10-Q for the period ended September 30, 2026 (“Q3 Form 10-Q”) within the prescribed timeframe as a result of ongoing negotiations with the lender under the Company’s New Senior Credit Facility Agreement ... The Company expects that the financial statements included in the Q3 Form 10-Q will include a going concern qualification."
+  },
+  {
+   "id": "e20.state",
+   "claim": "the event \"Montauk Renewables told the SEC it could not file its third-quarter report on time because it was still negotiating with the lender of its senior credit facility, and that it expected a going concern qualification in the report.\" was followed on 2026-11-16: Montauk reported six days later without that qualification.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462117/mntk-ex99_1.htm",
+   "said": "November 16, 2026 ... the financial statements included in the Company's Form 10-Q for the third quarter of 2026 do not include the previously anticipated going concern qualification discussed in the Company's Form 12b-25 filing."
+  },
+  {
+   "id": "e21",
+   "claim": "on 2026-11-05: Clean Energy Fuels raised its 2026 outlook for adjusted EBITDA to a range of USD 75 million to USD 80 million, from USD 70 million to USD 75 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123341/clne-ex99d1.htm",
+   "said": "November 5, 2026 ... Increased our 2026 outlook for adjusted EBITDA from a range of $70 million to $75 million to a range of $75 million to $80 million on a consolidated basis."
+  }
+ ]
+}

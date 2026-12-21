@@ -1,0 +1,253 @@
+{
+ "key": "rng",
+ "niche": "Renewable natural gas for transport (D3 RINs)",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e21.state",
+   "claim": "the event \"Clean Energy Fuels raised its 2026 outlook for adjusted EBITDA to a range of USD 75 million to USD 80 million, from USD 70 million to USD 75 million.\" is done, and nothing later changed it: It is the latest outlook Clean Energy has published.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123341/clne-ex99d1.htm",
+   "said": "November 5, 2026 ... Increased our 2026 outlook for adjusted EBITDA from a range of $70 million to $75 million to a range of $75 million to $80 million on a consolidated basis."
+  },
+  {
+   "id": "e22",
+   "claim": "on 2026-08-04: bp announced its intention to sell Archaea Energy, its US biogas business, and launched a process to market it.",
+   "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426007201/a0879p.htm",
+   "said": "Today, we are announcing our intention to sell Archaea, our biogas business in the US. ... bp today is announcing that it is launching a process to market Archaea Energy for a potential sale."
+  },
+  {
+   "id": "e22.state",
+   "claim": "the event \"bp announced its intention to sell Archaea Energy, its US biogas business, and launched a process to market it.\" is still open as of 2026-10-30: No sale is announced: bp's third-quarter report of 30 October 2026 still names Archaea among its businesses subject to disposal or divestment.",
+   "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000018/a30092026bp6kq3.htm",
+   "said": "the North Sea business, the Archaea business and other bp businesses and assets subject to disposal or divestment ... Dated: 30 October 2026"
+  },
+  {
+   "id": "e23",
+   "claim": "on 2026-10-06: BerQ RNG completed the purchase of assets of Sevana Bioenergy: the Rialto Bioenergy Facility in California, which can produce up to 1 million MMBtu of RNG a year from organic waste, and dairy and swine manure RNG development projects in Idaho, California and Kansas.",
+   "url": "https://www.berqrng.com/news",
+   "said": "(October 6, 2026) ... announced today that it has completed the acquisition of a portfolio of assets from Sevana Bioenergy. The transaction includes the Rialto Bioenergy Facility, an organic waste anaerobic digestion to RNG facility located in Rialto, California, together with a pipeline of dairy and swine manure RNG development projects in Idaho, California and Kansas. ... has the capacity to produce up to 1 million MMBtu of RNG annually."
+  },
+  {
+   "id": "e23.state",
+   "claim": "the event \"BerQ RNG completed the purchase of assets of Sevana Bioenergy: the Rialto Bioenergy Facility in California, which can produce up to 1 million MMBtu of RNG a year from organic waste, and dairy and swine manure RNG development projects in Idaho, California and Kansas.\" is done, and nothing later changed it: The purchase is complete; the page gives no price.",
+   "url": "https://www.berqrng.com/news",
+   "said": "(October 6, 2026) ... announced today that it has completed the acquisition of a portfolio of assets from Sevana Bioenergy. The transaction includes the Rialto Bioenergy Facility, an organic waste anaerobic digestion to RNG facility located in Rialto, California, together with a pipeline of dairy and swine manure RNG development projects in Idaho, California and Kansas."
+  },
+  {
+   "id": "e24",
+   "claim": "on 2026-09-21: Vanguard Renewables signed an agreement to buy the five North American facilities of Generate Upcycle, in Ontario and upstate New York, from Generate Capital.",
+   "url": "https://generatecapital.com/generate-capital-announces-sale-of-global-anaerobic-digestion-platform-generate-upcycle/",
+   "said": "September 21, 2026 ... Vanguard Renewables, a leading U.S. environmental services platform and producer of biomethane from organic waste, has signed an agreement to acquire Upcycle’s five North American facilities in Ontario, Canada and upstate New York."
+  },
+  {
+   "id": "e24.state",
+   "claim": "the event \"Vanguard Renewables signed an agreement to buy the five North American facilities of Generate Upcycle, in Ontario and upstate New York, from Generate Capital.\" was followed on 2026-10-01: The purchase closed on 1 October 2026, giving Vanguard 19 facilities and, by its count, output of 2.3 billion cubic feet of RNG a year.",
+   "url": "https://www.vanguardrenewables.com/latest/vanguard-renewables-and-generate-upcycle-unite",
+   "said": "the closing of the transaction on October 1, 2026. ... bringing the combined platform to 19 facilities across North America. ... producing 2.3 Bcf of renewable natural gas annually."
+  },
+  {
+   "id": "e25",
+   "claim": "on 2026-05-04: Mobius Renewables, a company set up by funds managed by IFM Investors, closed its purchase of Air Liquide's biogas production business, which includes six operating landfill gas to RNG sites in the US.",
+   "url": "https://americanbiogascouncil.org/mobius-renewables-acquires-air-liquides-biogas-production-activities-in-the-united-states-france-norway-and-sweden/",
+   "said": "May 4, 2026 - Mobius Renewables today announced the closing of the acquisition of Air Liquide’s biogas production activities in the United States, France, Norway, and Sweden. ... The acquisition includes six operating landfill gas-to-RNG (Renewable Natural Gas) sites in the U.S. ... established in December 2025 by funds managed by IFM Investors"
+  },
+  {
+   "id": "e25.state",
+   "claim": "the event \"Mobius Renewables, a company set up by funds managed by IFM Investors, closed its purchase of Air Liquide's biogas production business, which includes six operating landfill gas to RNG sites in the US.\" is done, and nothing later changed it: The purchase is closed; GreenGasUSA and the bought sites now trade as Mobius Renewables.",
+   "url": "https://americanbiogascouncil.org/mobius-renewables-acquires-air-liquides-biogas-production-activities-in-the-united-states-france-norway-and-sweden/",
+   "said": "May 4, 2026 - Mobius Renewables today announced the closing of the acquisition of Air Liquide’s biogas production activities in the United States, France, Norway, and Sweden. ... GreenGasUSA and the acquired portfolio will operate under one brand"
+  },
+  {
+   "id": "e26",
+   "claim": "on 2026-12-07: Peaks Renewables, a subsidiary of Summit Utilities, announced that it had bought the Laurel Ridge landfill RNG facility.",
+   "url": "https://peaksrenewables.com/news",
+   "said": "Peaks Renewables Acquires Laurel Ridge Renewable Natural Gas Facility Dec 7, 2026 by Peaks Renewables Acquisition expands Peaks' landfill RNG portfolio ... Peaks Renewables (Peaks), a subsidiary of Summit Utilities, Inc."
+  },
+  {
+   "id": "e26.state",
+   "claim": "the event \"Peaks Renewables, a subsidiary of Summit Utilities, announced that it had bought the Laurel Ridge landfill RNG facility.\" is done, and nothing later changed it: Announced as bought; the newsroom page gives no price.",
+   "url": "https://peaksrenewables.com/news",
+   "said": "Peaks Renewables Acquires Laurel Ridge Renewable Natural Gas Facility Dec 7, 2026 by Peaks Renewables Acquisition expands Peaks' landfill RNG portfolio"
+  },
+  {
+   "id": "e27",
+   "claim": "on 2026-05-29: The American Fuel & Petrochemical Manufacturers sued in the D.C. Circuit to challenge EPA's Renewable Fuel Standard volumes for 2026 and 2027.",
+   "url": "https://www.afpm.org/newsroom/news/afpm-suing-epa-over-rfs-set-2-rule-administrations-most-expensive-regulation",
+   "said": "June 3, 2026 ... The American Fuel & Petrochemical Manufacturers (AFPM) filed a lawsuit Friday in the DC Circuit court challenging the 2026-2027 Renewable Fuel Standard (RFS) volumes finalized by the Environmental Protection Agency (EPA) in March."
+  },
+  {
+   "id": "e27.state",
+   "claim": "the event \"The American Fuel & Petrochemical Manufacturers sued in the D.C. Circuit to challenge EPA's Renewable Fuel Standard volumes for 2026 and 2027.\" is still open as of 2026-06-03: The case was filed and its brief was still to come at the last dated page found; no decision was found.",
+   "url": "https://www.afpm.org/newsroom/news/afpm-suing-epa-over-rfs-set-2-rule-administrations-most-expensive-regulation",
+   "said": "June 3, 2026 ... AFPM’s full case against the RFS Set 2 rule will be detailed in a coming brief."
+  },
+  {
+   "id": "e28",
+   "claim": "on 2026-08-31: EPA decided 34 small refinery petitions for the 2025 compliance year of the Renewable Fuel Standard: 18 full exemptions, 11 half exemptions, three denied and two ineligible.",
+   "url": "https://www.epa.gov/renewable-fuel-standard/august-31-2026-decisions-petitions-rfs-small-refinery-exemptions",
+   "said": "On August 31, 2026, EPA announced its decisions on 34 individual small refinery exemption petitions from 34 refineries seeking an exemption from their Renewable Fuel Standard obligations for the 2025 compliance year. ... EPA is granting full (100 percent) exemptions to 18 petitions, granting partial (50 percent) exemptions to 11 petitions, denying three petitions, and determining two petitions to be ineligible."
+  },
+  {
+   "id": "e28.state",
+   "claim": "the event \"EPA decided 34 small refinery petitions for the 2025 compliance year of the Renewable Fuel Standard: 18 full exemptions, 11 half exemptions, three denied and two ineligible.\" was followed on 2026-10-13: EPA proposed on 13 October 2026 to revise its 2026 and 2027 reallocation volumes, because more was exempted for 2025 than it had projected.",
+   "url": "https://www.epa.gov/renewable-fuel-standard/proposed-reallocation-additional-2025-small-refinery-exemptions",
+   "said": "On October 13, 2026, EPA announced a proposed rule to revise the existing 2026 and 2027 small refinery exemption reallocation volumes under the Renewable Fuel Standard program in response to a higher volume of 2025 SREs than previously projected"
+  },
+  {
+   "id": "e29",
+   "claim": "on 2026-10-13: EPA proposed to reallocate the additional exempted volume of 2025 under the Renewable Fuel Standard, either equally between 2026 and 2027 or all to 2027.",
+   "url": "https://www.epa.gov/renewable-fuel-standard/proposed-reallocation-additional-2025-small-refinery-exemptions",
+   "said": "On October 13, 2026, EPA announced a proposed rule ... One approach would reallocate the additional 2025 SRE volume equally between the 2026 and 2027 SRE reallocation volumes, while the other approach would reallocate all the additional 2025 SRE volume to the 2027 SRE reallocation volume."
+  },
+  {
+   "id": "e29.state",
+   "claim": "the event \"EPA proposed to reallocate the additional exempted volume of 2025 under the Renewable Fuel Standard, either equally between 2026 and 2027 or all to 2027.\" is still open as of 2026-12-04: Still a proposal: on 4 December 2026 the Renewable Fuels Association filed comments asking EPA to finalize it in full, which it puts at 770 million RINs.",
+   "url": "https://ethanolrfa.org/media-and-news/category/news-releases/article/2026/12/rfa-urges-epa-to-fully-reallocate-newly-waived-rfs-volumes",
+   "said": "December 4, 2026 ... “RFA urges EPA to act promptly to finalize 100 percent reallocation of the additional 770 million RINs and recommends that the Agency reallocate that entire volume onto the 2027 RVO,”"
+  },
+  {
+   "id": "e30",
+   "claim": "on 2026-03: EPA set the price of a cellulosic waiver credit for 2025 at USD 1.91; a refiner or importer can use such credits to meet that year's cellulosic (D3) standard.",
+   "url": "https://www.epa.gov/renewable-fuel-standard/cellulosic-waiver-credits-under-renewable-fuel-standard-program",
+   "said": "must provide obligated parties the opportunity to purchase cellulosic waiver credits. ... They must be used to meet the cellulosic biofuel standard for the year that they are offered. ... 2025 $1.91 ... (466.01 KB, March 2026, EPA-420-B-26-011)"
+  },
+  {
+   "id": "e30.state",
+   "claim": "the event \"EPA set the price of a cellulosic waiver credit for 2025 at USD 1.91; a refiner or importer can use such credits to meet that year's cellulosic (D3) standard.\" is done, and nothing later changed it: The price stands on EPA's page.",
+   "url": "https://www.epa.gov/renewable-fuel-standard/cellulosic-waiver-credits-under-renewable-fuel-standard-program",
+   "said": "The price of these credits is determined using a formula specified in the CAA. ... 2025 $1.91 ... Cellulosic Waiver Credit Price Calculation for 2025 (pdf) (466.01 KB, March 2026, EPA-420-B-26-011) ... Last updated on March 27, 2026"
+  },
+  {
+   "id": "e31",
+   "claim": "on 2026-11-13: The Renewable Fuels Association urged EPA to deny a request from the governors of Alabama and Louisiana for a general waiver of the 2027 Renewable Fuel Standard requirements.",
+   "url": "https://ethanolrfa.org/media-and-news/category/news-releases/article/2026/11/rfa-to-zeldin-epa-should-promptly-deny-rfs-waiver-requests",
+   "said": "November 13, 2026 ... urged the agency to “promptly deny” a recent request from the governors of Alabama and Louisiana for a general waiver of the 2027 Renewable Fuel Standard (RFS) blending requirements."
+  },
+  {
+   "id": "e31.state",
+   "claim": "the event \"The Renewable Fuels Association urged EPA to deny a request from the governors of Alabama and Louisiana for a general waiver of the 2027 Renewable Fuel Standard requirements.\" is still open as of 2026-12-08: EPA had not ruled: on 7 December 2026 the governors of Iowa, Nebraska and South Dakota wrote to ask it to refuse.",
+   "url": "https://ethanolrfa.org/media-and-news/category/news-releases/article/2026/12/rfa-thanks-iowa-nebraska-and-south-dakota-governors-for-defending-rfs",
+   "said": "December 8, 2026 ... commended the governors of Iowa, Nebraska, and South Dakota for encouraging EPA Administrator Lee Zeldin to uphold the integrity of the Renewable Fuel Standard and deny a recent request from the governors of Louisiana and Alabama to waive RFS requirements for 2027. ... wrote in a Dec. 7 letter to Zeldin."
+  },
+  {
+   "id": "e32",
+   "claim": "on 2026-10-10: Aemetis Biogas signed the thirteenth amendment of its preferred unit agreement: it must redeem all its Series A Preferred Units by 31 December 2026 for USD 117.3 million or enter into a credit agreement in their place.",
+   "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035093/amtx20260930_10q.htm",
+   "said": "for the sale of Series A Preferred Units to Protair-X Americas, Inc., with Third Eye Capital acting as an agent. ... On October 10, 2026, Aemetis Biogas LLC (\"ABGL\") entered into an agreement titled Thirteenth Waiver and Amendment to Series A Preferred Unit Purchase Agreement (\"PUPA Thirteenth Amendment\") with an effective date of August 31, 2026, that requires, among other provisions, ABGL to either (i) redeem all outstanding Series A Preferred Units by December 31, 2026, for an aggregate redemption price of $117.3 million or (ii) to enter into a credit agreement in the form attached"
+  },
+  {
+   "id": "e32.state",
+   "claim": "the event \"Aemetis Biogas signed the thirteenth amendment of its preferred unit agreement: it must redeem all its Series A Preferred Units by 31 December 2026 for USD 117.3 million or enter into a credit agreement in their place.\" is still open as of 2026-11-05: The units were still outstanding at the report of 5 November 2026; if they are not redeemed the credit agreement runs from 1 January 2027 to 1 January 2028.",
+   "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035093/amtx20260930_10q.htm",
+   "said": "if ABGL does not redeem the Series A Preferred Units by the extended redemption date, ABGL will enter into a credit agreement with Protair-X and Third Eye Capital effective as of January 1, 2027, and maturing January 1, 2028 ... Date: November 5, 2026"
+  },
+  {
+   "id": "e33",
+   "claim": "on 2026-04: OPAL Fuels entered into a USD 100 million master agreement setting the terms on which it sells its Section 45Z production tax credits.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026054993/opalfuelsq226earningsrelea.htm",
+   "said": "(August 10, 2026) ... In April we entered into a $100 million Master Agreement establishing the key terms and conditions to monetize section 45Z Production Tax Credits."
+  },
+  {
+   "id": "e33.state",
+   "claim": "the event \"OPAL Fuels entered into a USD 100 million master agreement setting the terms on which it sells its Section 45Z production tax credits.\" is done, and nothing later changed it: Signed; the page names no buyer.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026054993/opalfuelsq226earningsrelea.htm",
+   "said": "(August 10, 2026) ... In April we entered into a $100 million Master Agreement establishing the key terms and conditions to monetize section 45Z Production Tax Credits."
+  },
+  {
+   "id": "e34",
+   "claim": "on 2026-10: Gevo announced contracted sales of USD 70 million of Section 45Z tax credits, substantially all it expects from its 2026 ethanol and RNG production.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1392380/000162828026072717/gevo_q3x2026-ex991x8k.htm",
+   "said": "In October, Gevo announced that it had contracted sales of $70 million worth of Section 45Z tax credits, representing substantially all of its expected credits from ethanol and RNG production for 2026."
+  },
+  {
+   "id": "e34.state",
+   "claim": "the event \"Gevo announced contracted sales of USD 70 million of Section 45Z tax credits, substantially all it expects from its 2026 ethanol and RNG production.\" was followed on 2026-11-19: A third party validated an updated carbon score for Gevo's RNG, which Gevo expects to add about USD 15 million a year; Gevo expects to sell the extra 2026 credits under the same agreements.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1392380/000162828026074966/gevo_rngxcixscorex2027xout.htm",
+   "said": "November 19, 2026 ... The Company expects the updated score to add approximately $15 million to the annual economics of its RNG business ... Gevo expects to sell the incremental Section 45Z tax credits from 2026 production under existing sales agreements."
+  },
+  {
+   "id": "e35",
+   "claim": "on 2026-06-04: Clean Energy Fuels said it had completed its eighth dairy RNG plant, East Valley Cattle in Jerome, Idaho, a dairy of over 35,000 cows, financed through its joint venture with bp.",
+   "url": "https://www.cleanenergyfuels.com/press-room/clean-energy-begins-producing-rng-at-east-valley-cattle-one-of-the-largest-dairies-in-the-country",
+   "said": "June 4, 2026 - Clean Energy Fuels Corp. (NASDAQ: CLNE) has announced it has completed its eighth dairy renewable natural gas (RNG) production facility in Jerome, Idaho ... Home to over 35,000 cows ... This project has been financed through CE bp Renew Co, Clean Energy’s joint venture with bp."
+  },
+  {
+   "id": "e35.state",
+   "claim": "the event \"Clean Energy Fuels said it had completed its eighth dairy RNG plant, East Valley Cattle in Jerome, Idaho, a dairy of over 35,000 cows, financed through its joint venture with bp.\" is done, and nothing later changed it: It is producing RNG and is approved to generate RINs and California LCFS credits.",
+   "url": "https://www.cleanenergyfuels.com/press-room/clean-energy-begins-producing-rng-at-east-valley-cattle-one-of-the-largest-dairies-in-the-country",
+   "said": "East Valley Cattle has now begun producing and injecting negative carbon-intensity RNG into the interstate pipeline ... received full approval from the U.S. Environmental Protection Agency (EPA) to begin generating Renewable Identification Numbers (RINs) under the Renewable Fuel Standard (RFS) program and from the California Air Resources Board (CARB) to generate California Low Carbon Fuel Standard (LCFS) credits."
+  },
+  {
+   "id": "e36",
+   "claim": "on 2026-05-14: Waga Energy and Casella Waste Systems inaugurated an RNG plant at the Chemung County landfill in Elmira, New York, which will produce up to 610,000 MMBtu a year.",
+   "url": "https://waga-energy.com/news/waga-energy-and-casella-inaugurate-the-largest-wagabox-unit-in-elmira-united-states/",
+   "said": "On May 14, 2026, Waga Energy and Casella Waste Systems inaugurated a new RNG production unit at the Chemung County landfill site in Elmira, New York state. ... The installation will produce up to 610,000 MMBtu of renewable gas per year"
+  },
+  {
+   "id": "e36.state",
+   "claim": "the event \"Waga Energy and Casella Waste Systems inaugurated an RNG plant at the Chemung County landfill in Elmira, New York, which will produce up to 610,000 MMBtu a year.\" is done, and nothing later changed it: The plant has been running since January 2026.",
+   "url": "https://waga-energy.com/news/waga-energy-and-casella-inaugurate-the-largest-wagabox-unit-in-elmira-united-states/",
+   "said": "In operation since January 2026"
+  },
+  {
+   "id": "e37",
+   "claim": "on 2026-09-04: Waga Energy said the McKean landfill RNG plant in Pennsylvania, the last of three it built with Casella Waste Systems, had begun producing; it is expected to make up to 407,000 MMBtu a year.",
+   "url": "https://waga-energy.com/news/mckean-rng-facility-begins-operations-marking-a-new-milestone-in-the-casella-waga-energy-partnership/",
+   "said": "Sep 4, 2026 The McKean RNG facility in Mount Jewett, Pennsylvania, is now producing Renewable Natural Gas (RNG), marking the completion of a three-project development program launched jointly by Casella Waste Systems and Waga Energy in 2023. ... the facility is expected to produce as much as 407,000 MMBtu (120 GWh) of RNG annually."
+  },
+  {
+   "id": "e37.state",
+   "claim": "the event \"Waga Energy said the McKean landfill RNG plant in Pennsylvania, the last of three it built with Casella Waste Systems, had begun producing; it is expected to make up to 407,000 MMBtu a year.\" is done, and nothing later changed it: The plant is producing.",
+   "url": "https://waga-energy.com/news/mckean-rng-facility-begins-operations-marking-a-new-milestone-in-the-casella-waga-energy-partnership/",
+   "said": "The McKean RNG facility in Mount Jewett, Pennsylvania, is now producing Renewable Natural Gas (RNG), marking the completion of a three-project development program launched jointly by Casella Waste Systems and Waga Energy in 2023."
+  },
+  {
+   "id": "e38",
+   "claim": "on 2026-04-28: Vanguard Renewables announced the completion of three RNG plants, two in Wisconsin and one in Virginia, built through a joint venture with TotalEnergies; their gas goes to AstraZeneca.",
+   "url": "https://www.vanguardrenewables.com/latest/vanguard-renewables-celebrates-milestone-completion-of-three-rng-projects",
+   "said": "April 28, 2026 - Vanguard Renewables today announced the completion of three renewable natural gas (RNG) facilities ... Vanguard Renewables developed three facilities-one in River Falls, WI, one in Eden, WI, and the latest in Amelia Court House, VA-through a joint venture with TotalEnergies. ... the RNG produced at each facility supplies AstraZeneca’s research and manufacturing operations in the U.S."
+  },
+  {
+   "id": "e38.state",
+   "claim": "the event \"Vanguard Renewables announced the completion of three RNG plants, two in Wisconsin and one in Virginia, built through a joint venture with TotalEnergies; their gas goes to AstraZeneca.\" is done, and nothing later changed it: The three plants are complete.",
+   "url": "https://www.vanguardrenewables.com/latest/vanguard-renewables-celebrates-milestone-completion-of-three-rng-projects",
+   "said": "April 28, 2026 - Vanguard Renewables today announced the completion of three renewable natural gas (RNG) facilities"
+  },
+  {
+   "id": "e39",
+   "claim": "on 2026-03: California's Air Resources Board issued guidance on the Low Carbon Fuel Standard's Automatic Acceleration Mechanism: the first announcement of whether it is triggered comes on 15 May 2027, on 2026 data, and a tighter schedule would take effect on 1 January of the following year.",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/2026-03/AAM%20Guidance%20Document%20-%20Final.pdf",
+   "said": "Low Carbon Fuel Standard (LCFS) Guidance 26-01 Automatic Acceleration Mechanism (AAM) Implementation Schedule March 2026 ... For the first trigger announcement on May 15, 2027, called for by section 95484(b), CARB will consider data from Q1-Q4 of 2026 to determine whether the AAM has been triggered. ... will take effect January 1 of the calendar year after the Automatic Acceleration Mechanism was triggered."
+  },
+  {
+   "id": "e39.state",
+   "claim": "the event \"California's Air Resources Board issued guidance on the Low Carbon Fuel Standard's Automatic Acceleration Mechanism: the first announcement of whether it is triggered comes on 15 May 2027, on 2026 data, and a tighter schedule would take effect on 1 January of the following year.\" is still open as of 2026-03: Whether it is triggered is announced for the first time on 15 May 2027.",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/2026-03/AAM%20Guidance%20Document%20-%20Final.pdf",
+   "said": "March 2026 ... For the first trigger announcement on May 15, 2027, called for by section 95484(b), CARB will consider data from Q1-Q4 of 2026 to determine whether the AAM has been triggered."
+  },
+  {
+   "id": "e40",
+   "claim": "on 2026-12-13: California's Low Carbon Fuel Standard credits changed hands at an average of USD 90.93 a tonne in the week of 7 to 13 December 2026, by the Air Resources Board's weekly report.",
+   "url": "https://ww2.arb.ca.gov/resources/documents/weekly-lcfs-credit-transfer-activity-reports",
+   "said": "LCFS Weekly Snapshot December 7, 2026 - December 13, 2026 ... Average Price3 ($/MT) $90.93"
+  },
+  {
+   "id": "e40.state",
+   "claim": "the event \"California's Low Carbon Fuel Standard credits changed hands at an average of USD 90.93 a tonne in the week of 7 to 13 December 2026, by the Air Resources Board's weekly report.\" is done, and nothing later changed it: It was the latest weekly report on the page on 21 December 2026.",
+   "url": "https://ww2.arb.ca.gov/resources/documents/weekly-lcfs-credit-transfer-activity-reports",
+   "said": "LCFS Weekly Snapshot December 7, 2026 - December 13, 2026 ... Average Price3 ($/MT) $90.93"
+  },
+  {
+   "id": "e41",
+   "claim": "on 2026-04-01: New Mexico's Clean Transportation Fuel Program, a credit market on the carbon intensity of transport fuel, began its first compliance period, which runs to 31 December 2027; biomethane is among the fuels that can apply for a pathway.",
+   "url": "https://www.env.nm.gov/clean-transportation-fuel-program/",
+   "said": "The program creates a market where companies with fuel exceeding the standard must acquire credits, while those with low-carbon fuel generate credits they can sell or trade. ... including biomass-based diesel, biomethane, ethanol, renewable diesel, renewable naphtha, hydrogen, and other “alternative fuels.” ... the first CTFP compliance period (April 1, 2026, to December 31, 2027)"
+  },
+  {
+   "id": "e41.state",
+   "claim": "the event \"New Mexico's Clean Transportation Fuel Program, a credit market on the carbon intensity of transport fuel, began its first compliance period, which runs to 31 December 2027; biomethane is among the fuels that can apply for a pathway.\" is done, and nothing later changed it: The program is in force.",
+   "url": "https://www.env.nm.gov/clean-transportation-fuel-program/",
+   "said": "The New Mexico Clean Transportation Fuel Program establishes a statewide carbon intensity standard for transportation fuel that decreases annually. ... the first CTFP compliance period (April 1, 2026, to December 31, 2027)"
+  }
+ ]
+}

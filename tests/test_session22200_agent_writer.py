@@ -228,7 +228,8 @@ class FitPicks(unittest.TestCase):
         tables = [r["table"] for r in entry["own"]]
         self.assertNotIn("iso_queue_snapshot_summary", tables)
         # C32 (queue try 3 of chain 930) took the dated withdrawal sums and the sample's size out of the niche's own series
-        self.assertEqual([r["measure"] for r in entry["own"]], ["US MW entering"])
+        # chain 975 (session 31002): the table C32 waited for, what became of the requests by the year they entered, leads
+        self.assertEqual([r["measure"] for r in entry["own"]], ["share withdrawn", "share reaching operation", "US MW entering"])
 
     def test_geothermal_draws_the_yearly_capacity_when_the_monthly_stands_level(self):
         """C12, geothermal try 1 of chain 930 (the agent writer): two trends, the capacity in operation listed with no values."""
@@ -269,7 +270,7 @@ class FitPicks(unittest.TestCase):
         self.assertNotIn("withdrawn_mw", own_vars)
         self.assertNotIn("withdrawn_count", own_vars)
         self.assertIn("withdrawn_mw", near_vars)
-        self.assertEqual(own_vars, ["mw_entered"])
+        self.assertEqual(own_vars, ["cohort_withdrawn_mw_pct", "cohort_operating_mw_pct", "mw_entered"])
 
     def test_time_to_connect_draws_ercot_s_wait_named_as_ercot_s(self):
         """C36 and C37, both readers of time to connect try 1 of chain 930: the wait in ERCOT against the nation's."""
