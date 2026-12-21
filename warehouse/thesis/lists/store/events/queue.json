@@ -1027,8 +1027,19 @@
     "docs/state/c930/reports/queue_try3.md"
    ],
    "state": {
-    "is": "open",
-    "by": "plans to"
+    "is": "still open",
+    "date": "2026-10-13",
+    "what": "GridUnity still counts on the department's money: it says a matching grant of USD 45 million supports its spending on the platform, and does not call the grant DIGITAL.",
+    "pages": [
+     "https://www.gridunity.com/resources/gridunity-is-named-clean-energy-company-of-the-year-by-the-alliance-for-climate-transition"
+    ],
+    "said": "October 13, 2026 ... GridUnity is investing an additional $100 million to accelerate development of the platform, supported by a $45 million matching grant from the U.S. Department of Energy.",
+    "publisher": "GridUnity",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, queue_last",
+     "day": "2026-12-21"
+    }
    }
   },
   {
@@ -1301,7 +1312,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-04-15 The U.S. Department of Energy sent Congress a list: left open by its own words (plans to), and no later held line says what became of it",
   "missing or stale (a reader's lead): PJM's Cycle 01 removals are told as a mailing date, not as removals FERC upheld. (queue_try3 a)",
   "missing or stale (a reader's lead): PJM's removals and FERC's Oklo ruling are told only as a notice date. (queue_try3 b)",
   "missing or stale (a reader's lead): FERC's 2026 action on large-load interconnection is missing. (queue_try3 b)",

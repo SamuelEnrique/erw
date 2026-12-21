@@ -1599,14 +1599,38 @@
   },
   {
    "name": "Maas Energy Works",
-   "status": null,
-   "owner": null,
-   "round": null,
-   "gaps": [
-    "status: maasenergy.com (home, about) and Clean Energy's 10-K for 2025, which names it Maas Energy Works, LLC, do not say who holds it; no filing under its name in EDGAR's company index, 2022 to 2026",
-    "owner: maasenergy.com, about: Daryl Maas is chief executive and the finance chief is called a partner, but no owner is named; the same EDGAR index holds nothing",
-    "round: maasenergy.com speaks only of over USD 600 million of financing through grants, private capital and loans, with no round or day; Clean Energy's joint development agreement of 8 May 2024 pays for projects"
-   ],
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.maasenergy.com/press-kit"
+    ],
+    "said": "Maas Energy Works is a family-owned renewable energy business with headquarters in Redding, California.",
+    "publisher": "Maas Energy Works",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_last",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Family-owned; its founders are Daryl and Christianna Maas",
+    "pages": [
+     "https://www.maasenergy.com/press-kit"
+    ],
+    "said": "Maas Energy Works is a family-owned renewable energy business with headquarters in Redding, California. ... Our founders Daryl and Christianna Maas",
+    "publisher": "Maas Energy Works",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_last",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "closely held"
+   },
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "Develops, owns and runs dairy digester and RNG projects in nine states, with over 90 digester facilities developed.",
@@ -1704,7 +1728,7 @@
    },
    "round": null,
    "gaps": [
-    "round: no equity round of the company itself on pinecreekrng.com or in Constellation's release of 14 May 2026: that is a sale of a minority interest in five plants"
+    "round: pinecreekrng.com, its parent's site and the releases of Constellation (May 2026, a minority interest in plants) and Fiera (August 2023, project debt): none tells of a round of the company itself; no Form D"
    ],
    "leads": [],
    "role": {
@@ -1834,9 +1858,6 @@
   }
  ],
  "gaps": [
-  "Maas Energy Works: status: maasenergy.com (home, about) and Clean Energy's 10-K for 2025, which names it Maas Energy Works, LLC, do not say who holds it; no filing under its name in EDGAR's company index, 2022 to 2026",
-  "Maas Energy Works: owner: maasenergy.com, about: Daryl Maas is chief executive and the finance chief is called a partner, but no owner is named; the same EDGAR index holds nothing",
-  "Maas Energy Works: round: maasenergy.com speaks only of over USD 600 million of financing through grants, private capital and loans, with no round or day; Clean Energy's joint development agreement of 8 May 2024 pays for projects",
-  "Pine Creek RNG: round: no equity round of the company itself on pinecreekrng.com or in Constellation's release of 14 May 2026: that is a sale of a minority interest in five plants"
+  "Pine Creek RNG: round: pinecreekrng.com, its parent's site and the releases of Constellation (May 2026, a minority interest in plants) and Fiera (August 2023, project debt): none tells of a round of the company itself; no Form D"
  ]
 }

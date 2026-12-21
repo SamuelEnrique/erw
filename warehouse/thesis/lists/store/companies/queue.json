@@ -145,9 +145,9 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "status: Its own site and releases to October 2026 do not say how it is held; the SEC has no filer of that name.",
-    "owner: Its own site and releases to October 2026 name no owner or investor.",
-    "round: The money it reports is a federal award of October 2024, not equity; the SEC has no Form D under its name."
+    "status: gridunity.com and every release it lists to 13 October 2026 do not say how it is held; no filer of that name at the SEC",
+    "owner: gridunity.com and every release it lists to 13 October 2026 name no owner or investor",
+    "round: its releases tell only of a federal grant, which is not equity; no Form D under its name at the SEC"
    ],
    "leads": [
     {
@@ -401,8 +401,8 @@
    },
    "round": null,
    "gaps": [
-    "status: It is a group inside Google, not a company of its own, on its own site; no page read calls it a subsidiary.",
-    "round: A group inside Google: no page read gives a round, and none is expected."
+    "status: tapestryenergy.com calls it 'a group within Google', not a company: none of the statuses fits",
+    "round: a group within Google: no page gives a round, and none is to be expected"
    ],
    "leads": [
     {
@@ -514,9 +514,9 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "status: powerworld.com (home, company, history, contact) and the University of Illinois Research Park's page do not say how it is held; the SEC has no filer of that name.",
-    "owner: They name the founders of 1996, not today's owners.",
-    "round: No primary page read gives a round."
+    "status: powerworld.com does not say how it is held; no filer of that name at the SEC",
+    "owner: powerworld.com names the founders of 1996, not today's owners",
+    "round: no primary page and no Form D"
    ],
    "leads": [
     {
@@ -949,8 +949,8 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "owner: cleanview.co names its founder, Michael Thomas, and calls the team bootstrapped; it does not say who owns it.",
-    "round: Its page calls it bootstrapped and names no round."
+    "owner: cleanview.co names its founder and calls the team bootstrapped; it does not say who owns it",
+    "round: its page calls it bootstrapped and names no round"
    ],
    "leads": [],
    "role": {
@@ -974,9 +974,9 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "status: interconnection.fyi and Berkeley Lab's page do not say how it is held; gridtracker.com cannot be read (its server answers 522); the SEC has no filer of that name.",
-    "owner: No primary page read names its owner.",
-    "round: No primary page read gives a round."
+    "status: interconnection.fyi and Berkeley Lab's page do not say how it is held; gridtracker.com does not answer",
+    "owner: the same pages name no owner",
+    "round: no primary page and no Form D"
    ],
    "leads": [],
    "role": {
@@ -997,18 +997,18 @@
  ],
  "plants": [],
  "gaps": [
-  "GridUnity: status: Its own site and releases to October 2026 do not say how it is held; the SEC has no filer of that name.",
-  "GridUnity: owner: Its own site and releases to October 2026 name no owner or investor.",
-  "GridUnity: round: The money it reports is a federal award of October 2024, not equity; the SEC has no Form D under its name.",
-  "Tapestry: status: It is a group inside Google, not a company of its own, on its own site; no page read calls it a subsidiary.",
-  "Tapestry: round: A group inside Google: no page read gives a round, and none is expected.",
-  "PowerWorld Corporation: status: powerworld.com (home, company, history, contact) and the University of Illinois Research Park's page do not say how it is held; the SEC has no filer of that name.",
-  "PowerWorld Corporation: owner: They name the founders of 1996, not today's owners.",
-  "PowerWorld Corporation: round: No primary page read gives a round.",
-  "Cleanview: owner: cleanview.co names its founder, Michael Thomas, and calls the team bootstrapped; it does not say who owns it.",
-  "Cleanview: round: Its page calls it bootstrapped and names no round.",
-  "GridTracker: status: interconnection.fyi and Berkeley Lab's page do not say how it is held; gridtracker.com cannot be read (its server answers 522); the SEC has no filer of that name.",
-  "GridTracker: owner: No primary page read names its owner.",
-  "GridTracker: round: No primary page read gives a round."
+  "GridUnity: status: gridunity.com and every release it lists to 13 October 2026 do not say how it is held; no filer of that name at the SEC",
+  "GridUnity: owner: gridunity.com and every release it lists to 13 October 2026 name no owner or investor",
+  "GridUnity: round: its releases tell only of a federal grant, which is not equity; no Form D under its name at the SEC",
+  "Tapestry: status: tapestryenergy.com calls it 'a group within Google', not a company: none of the statuses fits",
+  "Tapestry: round: a group within Google: no page gives a round, and none is to be expected",
+  "PowerWorld Corporation: status: powerworld.com does not say how it is held; no filer of that name at the SEC",
+  "PowerWorld Corporation: owner: powerworld.com names the founders of 1996, not today's owners",
+  "PowerWorld Corporation: round: no primary page and no Form D",
+  "Cleanview: owner: cleanview.co names its founder and calls the team bootstrapped; it does not say who owns it",
+  "Cleanview: round: its page calls it bootstrapped and names no round",
+  "GridTracker: status: interconnection.fyi and Berkeley Lab's page do not say how it is held; gridtracker.com does not answer",
+  "GridTracker: owner: the same pages name no owner",
+  "GridTracker: round: no primary page and no Form D"
  ]
 }

@@ -1770,6 +1770,10 @@ def lead_of_rows(rounds, log):
         if not best[0]:
             return None
         x = best[1]
+        same_ = [y for y in rows if y["amount"] == x["amount"] and str(y["date"])[:7] == str(x["date"])[:7]]
+        if name.startswith("public") and len(same_) > 1:      # chain 975 (uranium: one of three awards of USD 900 million named as the largest)
+            return (f"The largest {name.split(',')[0].replace('award or loan', 'awards or loans').replace('commitment', 'commitments')} below are of {re.sub('^(.*) USD$', 'USD ' + chr(92) + '1', x['amount'])} each, "
+                    f"in {iso_in_words(str(x['date'])[:7])}: {', '.join(y['company'] for y in same_[:-1])} and {same_[-1]['company']}.", dict(x, sources=list(dict.fromkeys(i for y in same_ for i in y["sources"][:1]))))
         amount = re.sub(r"^((?:up to|more than|over|about|nearly|almost|at least|approximately) )?(.*) USD$", r"\1USD \2", x["amount"])
         when = iso_in_words(str(x["date"]))
         when = when.split(" ", 1)[1] if re.match(r"\d{1,2} [A-Z]", when) else when
@@ -1783,7 +1787,7 @@ def lead_of_rows(rounds, log):
     waits = [x for x in dated if not_yet.search(str(x["kind"]))]
     dated = [x for x in dated if x not in waits]
     payer = re.compile(r"\b(?:loan guarantees?|grants?|awards?|cost-shared?|DOE|US ?DA|Department of|federal|government|Export-Import Bank)\b")
-    public = [x for x in dated if payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}")]
+    public = [x for x in dated if not re.search(r"\b(?:amended|reduced|cut)\b", str(x["kind"]), re.I) and payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}")]
     replaced = re.compile(r"\b(?:refinanc\w*|amend\w*|redemption|redeem\w*|repurchase|repay\w*)\b", re.I)
     private = [x for x in dated if x not in public and not replaced.search(str(x["kind"])) and (tb.VENTURE.search(str(x["kind"])) or re.search(r"\b(?:private placement|equity (?:round|investment)|growth investment)\b", str(x["kind"]), re.I))]
     # money that replaces money, or a price paid later, leads nothing (RNG rehearsal: Aemetis Biogas' amended units)
@@ -3519,6 +3523,44 @@ def base_after_percent(text):
     return re.sub(r"(\d[\d,.]*%) \((\d[\d,.]*(?: [A-Za-z]+)?)\) (more|less|higher|lower|above|below) than in ((?:[A-Z][a-z]+ )?\d{4})\b", r"\1 \3 than the \2 of \4", text or "")
 
 
+def says_gaps(text, s, log, where):
+    """Chain 975 (uranium, both readers: a chart "2003 to 2025" with 2019, 2020 and 2022 missing and nothing said; pellets:
+    12 months of 2019): a yearly or monthly series with periods its publisher left out inside its span says which."""
+    days = [str(p[0]) for p in s.get("points") or [] if p[1] is not None]
+    if len(days) < 6 or not text or re.search(r"\bno (?:value|figure)s? for\b", text):
+        return text
+    yearly = all(re.match(r"\d{4}(?:-01-01)?$", d[:10]) for d in days)
+    if yearly:
+        have = {int(d[:4]) for d in days}
+        lost = [str(y) for y in range(min(have), max(have)) if y not in have]
+    elif s.get("freq") in ("P1M", "monthly") or all(re.match(r"\d{4}-\d\d(?:-01)?$", d[:10]) for d in days):
+        have = {int(d[:4]) * 12 + int(d[5:7]) - 1 for d in days}
+        gone = [m for m in range(min(have), max(have)) if m not in have]
+        whole = [y for y in sorted({m // 12 for m in gone}) if sum(m // 12 == y for m in gone) == 12]
+        lost = [str(y) for y in whole] + [f"{MONTHS[m % 12]} {m // 12}" for m in gone if m // 12 not in whole]
+    else:
+        return text
+    if not lost or len(lost) > 4:
+        return text
+    add = "The publisher gives no value for " + (lost[0] if len(lost) == 1 else ", ".join(lost[:-1]) + " or " + lost[-1]) + "."
+    log(f"    {where}: {add}")
+    return text.rstrip() + " " + add
+
+
+def title_past_its_fact(title, fact, log, where):
+    """Chain 975 (uranium, both readers: "..., lowering its share" over a Fact with no share; geothermal: "still below its
+    high" over a Fact that gives none): the part of a title after its comma that speaks of a share, a high or a low the Fact
+    does not give is not written."""
+    parts = re.split(r",\s+(?=[^,]+$)", title or "")
+    if len(parts) != 2:
+        return title
+    wants = [(r"\bshare\b", r"\bshare\b|% of (?:all|the)\b"), (r"\b(?:high|peak)\b", r"\b(?:high(?:est)?|peak|most)\b"), (r"\b(?:low|bottom)\b", r"\b(?:low(?:est)?|least)\b")]
+    if any(re.search(a, parts[1]) and not re.search(b, fact or "") for a, b in wants) and len(parts[0].split()) >= 4:
+        log(f"    {where}: its Fact gives no figure for {parts[1]!r}; written {parts[0]!r}")
+        return parts[0]
+    return title
+
+
 def window_edge(text, s, log, where):
     """Chain 845 (a reader of nuclear try 5: "The highest count was 104 in 2007" under a series that begins in 2007; the
     publisher's own peak is 112, years before): a Fact that names a highest or a lowest in the first year its series
@@ -4170,6 +4212,9 @@ def page_title(title, url):
     file's boilerplate ("Nrc", "January 2026", "This section of the FEDERAL REGISTER": readers of nuclear try 5) is
     named by its host and its file."""
     import urllib.parse
+    twice = re.fullmatch(r"(.+?): \1", (title or "").strip())      # chain 975: "Cameco: Cameco", a company's page read for the store
+    if twice:
+        return f"{twice.group(1)}, company page"
     if title and not _NO_TITLE.match(title.strip()) and len(title.split()) >= 2:
         return title
     parts = urllib.parse.urlsplit(url or "")
@@ -4599,6 +4644,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             said = since_first_year(said, s, log, f"trend {n} fact")      # chain 930 (C91)
             said = high_inside_year(said, s, log, f"trend {n} fact")      # chain 930 (C110)
             said = window_edge(said, s, log, f"trend {n} fact")
+            said = says_gaps(said, s, log, f"trend {n} fact")
         if s and said:
             said = f"{said} {other_figure(r, s, ids, log, f'trend {n} fact')}".strip()
         fact = {"text": said or "not confirmed", "sources": ids}
@@ -4627,6 +4673,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
                               # publisher, license, read date and row (the row is the table's own, by entity, variable and period)
                               "license": table_license(s["url"][4:]) if s["source"] == "ERW" else ""}
             item["no_series"] = ""
+        item["title"] = title_past_its_fact(item["title"], item["fact"]["text"], log, f"trend {n} title")
         trends.append(item)
     # the verdict on the final round of 6 December: one trend's series said 95 operating reactors and the next trend's
     # sentence "the 94 licensed reactors". A drawn series' figure stands in every trend, not only its own
@@ -5455,7 +5502,9 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         opened = re.sub(r"^(?:In|On|During) (?:(?:early|mid|late)[- ])?(?:\d{1,2} )?(?:January|February|March|April|May|June|July|August|September|October|November|December)(?: \d{1,2},)? \d{4},? (?=\w)", "", x["text"]["text"])
         if opened != x["text"]["text"]:
             x["text"] = dict(x["text"], text=opened if re.match(r"bp\b", opened) else opened[:1].upper() + opened[1:])
-    for row in rounds:
+    # chain 975 (EV, both readers: "EnviroSpark: equity offering reported on Form D, USD 3,013,128", a row of the table above
+    # pasted as an event): beside a checked list the Capital table tells its own rows
+    for row in [] if owned else rounds:
         if not (isinstance(row["date"], str) and re.fullmatch(r"\d{4}-\d{2}(?:-\d{2})?", row["date"]) and in_last_year(row["date"], today)
                 and isinstance(row["amount"], str)):
             continue
@@ -5597,6 +5646,11 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
               # chain 875 (cause B of docs/state/c875/missing_year.md: with 25 events of the niche's first and second rank
               # standing, the cut at 14 left out events the report's own Policy and Risks name): at most 20
               "changed": ev.keep_first_rank(changed, r.year_events, YEAR_MOST, rounds, weighty) if getattr(r, "year_events", None) else changed[:10]}
+    told_twice = sentences(timing["text"]["text"]) if owned and timing["evidence"] else []
+    if told_twice and all(max(sy_.share(e["text"], t_) for e in timing["evidence"]) >= 0.6 for t_ in told_twice):
+        # chain 975 (geothermal, EV and pellets: the stage's paragraph said again in the evidence under it, nearly word for word)
+        log(f"    timing: its {len(told_twice)} sentence(s) are told by the evidence under them; the stage stands with the evidence alone")
+        timing["text"] = {"text": "", "sources": []}
     if getattr(r, "year_events", None) and len(changed) > YEAR_MOST:
         log(f"    last twelve months: {len(changed)} lines stand, the {YEAR_MOST} of most weight are listed")
         listed_ = {(x["date"], x["text"]["text"]) for x in timing["changed"]}

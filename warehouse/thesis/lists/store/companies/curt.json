@@ -404,16 +404,29 @@
     "publisher": "Arevon Energy, 2022 sustainability report",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, curt_companies",
+     "by": "second reader, curt_last",
      "day": "2026-12-21"
     }
    },
-   "owner": null,
-   "round": null,
-   "gaps": [
-    "owner: only its 2022 report, posted in August 2023, names its owners (APG, CalSTRS and a subsidiary of ADIA); its present site (about, team, sustainability, partners) names none, its 2024 report is too large to read, its 2023 and 2025 reports were not at the addresses tried, and CalSTRS's site shuts us out",
-    "round: its releases of 2026 tell of project loans and tax equity, not of a sale of its own shares; that no round applies needs its owners' page, which was not found"
-   ],
+   "owner": {
+    "value": "APG, CalSTRS and a wholly owned subsidiary of ADIA, its three institutional investors",
+    "pages": [
+     "https://arevonenergy.com/wp-content/uploads/2026/07/2025_Sustainability_Report_Arevon.pdf"
+    ],
+    "said": "The Board of Directors consists of seven members: two Board members appointed by each of Arevon's three institutional investors - APG, CalSTRS, and a wholly owned subsidiary of ADIA.",
+    "publisher": "Arevon Energy, 2025 sustainability report",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_last",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   },
+   "gaps": [],
    "leads": [
     {
      "cell": "status or owner",
@@ -1867,8 +1880,6 @@
   }
  ],
  "gaps": [
-  "Arevon Energy: owner: only its 2022 report, posted in August 2023, names its owners (APG, CalSTRS and a subsidiary of ADIA); its present site (about, team, sustainability, partners) names none, its 2024 report is too large to read, its 2023 and 2025 reports were not at the addresses tried, and CalSTRS's site shuts us out",
-  "Arevon Energy: round: its releases of 2026 tell of project loans and tax equity, not of a sale of its own shares; that no round applies needs its owners' page, which was not found",
   "Black Hills Corp.: status: the same company as the store's row Bright Horizon Energy Corporation: it took that name on closing its merger with NorthWestern in November 2026, so this row is a duplicate",
   "Black Hills Corp.: owner: the same company as the store's row Bright Horizon Energy Corporation: it took that name on closing its merger with NorthWestern in November 2026, so this row is a duplicate",
   "Black Hills Corp.: round: the same company as the store's row Bright Horizon Energy Corporation: it took that name on closing its merger with NorthWestern in November 2026, so this row is a duplicate"

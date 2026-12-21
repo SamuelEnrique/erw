@@ -132,9 +132,9 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "status: framfuels.com pages, the SEC filings of Enviva and the pages of sbp-cert.org: none says who owns it or whether it is private",
-    "owner: framfuels.com pages, the SEC filings of Enviva and the pages of sbp-cert.org: none says who owns it or whether it is private",
-    "round: framfuels.com pages, the SEC filings of Enviva and the pages of sbp-cert.org: none says who owns it or whether it is private"
+    "status: framfuels.com, the Sustainable Biomass Program's pages and Enviva's SEC filings do not say how it is held",
+    "owner: the same pages name no owner",
+    "round: the same pages give no round; no Form D found"
    ],
    "leads": [
     {
@@ -166,7 +166,20 @@
   {
    "name": "Highland Pellets, LLC",
    "status": null,
-   "owner": null,
+   "owner": {
+    "value": "OIC, formerly Orion Energy Partners, which funded it in 2020 and calls the investment current; the page names no other backer",
+    "pages": [
+     "https://oic.com/investments/highland-pellets"
+    ],
+    "said": "Highland Pellets is a company OIC has funded. Focus subsector: Renewable Fuels. Investment date: 2020. The investment is current. ... Highland Pellets Closes $135 Million Capital Partnership with Orion Energy Partners",
+    "publisher": "OIC",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_last",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
    "round": {
     "value": "Capital partnership (the page does not say how much of it is equity), USD 135 million",
     "pages": [
@@ -186,8 +199,7 @@
     "class": "investment"
    },
    "gaps": [
-    "status: highland-pellets.com and highlandllcgroup.com do not serve their robots file to the reader (HTTP 202); the Sustainable Biomass Program audit report of 2021 and the Arkansas air permit name no owner and do not say it is private",
-    "owner: highland-pellets.com and highlandllcgroup.com do not serve their robots file to the reader (HTTP 202); the Sustainable Biomass Program audit report of 2021 and the Arkansas air permit name no owner and do not say it is private"
+    "status: highlandpellets.com gives no readable text, highland-pellets.com does not serve its robots file; OIC's page, the Sustainable Biomass Program's audit and the Arkansas air permit do not say how it is held"
    ],
    "leads": [],
    "role": {
@@ -616,14 +628,29 @@
   },
   {
    "name": "Mitsubishi Corporation",
-   "status": null,
-   "owner": null,
-   "round": null,
-   "gaps": [
-    "status: mitsubishicorp.com refused the reader (robots file, HTTP 403); no other primary page read says it",
-    "owner: mitsubishicorp.com refused the reader (robots file, HTTP 403); no other primary page read says it",
-    "round: mitsubishicorp.com refused the reader (robots file, HTTP 403); no other primary page read says it"
-   ],
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://indexes.nikkei.co.jp/en/nkave/index/component"
+    ],
+    "said": "Components:Nikkei Stock Average (Nikkei 225) ... Trading Companies Code Company Name ... 8058 MITSUBISHI CORP.",
+    "publisher": "Nikkei Inc., the index's keeper",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_last",
+     "day": "2026-12-21"
+    },
+    "ticker": "Tokyo: 8058"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "Contracted with Enviva in 2018 to take 180,000 tonnes of wood pellets a year for 15 years from 2022",
@@ -950,13 +977,9 @@
   }
  ],
  "gaps": [
-  "Fram Renewable Fuels, LLC: status: framfuels.com pages, the SEC filings of Enviva and the pages of sbp-cert.org: none says who owns it or whether it is private",
-  "Fram Renewable Fuels, LLC: owner: framfuels.com pages, the SEC filings of Enviva and the pages of sbp-cert.org: none says who owns it or whether it is private",
-  "Fram Renewable Fuels, LLC: round: framfuels.com pages, the SEC filings of Enviva and the pages of sbp-cert.org: none says who owns it or whether it is private",
-  "Highland Pellets, LLC: status: highland-pellets.com and highlandllcgroup.com do not serve their robots file to the reader (HTTP 202); the Sustainable Biomass Program audit report of 2021 and the Arkansas air permit name no owner and do not say it is private",
-  "Highland Pellets, LLC: owner: highland-pellets.com and highlandllcgroup.com do not serve their robots file to the reader (HTTP 202); the Sustainable Biomass Program audit report of 2021 and the Arkansas air permit name no owner and do not say it is private",
-  "Mitsubishi Corporation: status: mitsubishicorp.com refused the reader (robots file, HTTP 403); no other primary page read says it",
-  "Mitsubishi Corporation: owner: mitsubishicorp.com refused the reader (robots file, HTTP 403); no other primary page read says it",
-  "Mitsubishi Corporation: round: mitsubishicorp.com refused the reader (robots file, HTTP 403); no other primary page read says it"
+  "Fram Renewable Fuels, LLC: status: framfuels.com, the Sustainable Biomass Program's pages and Enviva's SEC filings do not say how it is held",
+  "Fram Renewable Fuels, LLC: owner: the same pages name no owner",
+  "Fram Renewable Fuels, LLC: round: the same pages give no round; no Form D found",
+  "Highland Pellets, LLC: status: highlandpellets.com gives no readable text, highland-pellets.com does not serve its robots file; OIC's page, the Sustainable Biomass Program's audit and the Arkansas air permit do not say how it is held"
  ]
 }

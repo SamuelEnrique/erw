@@ -212,11 +212,26 @@
   },
   {
    "date": "2026-11-17",
-   "what": "Avantus signed year power purchase agreements with Pacific Gas and Electric Company for Buttonbush 1A and 1B, providing of solar generation and of battery storage.",
+   "what": "Avantus announced 20-year power purchase agreements with Pacific Gas and Electric Company for Buttonbush 1A and 1B in Kern County, California: 800 MW of solar and 3,200 MWh of battery storage together.",
    "kind": "agreement with a buyer or a supplier",
    "rank": 1,
    "parties": "Avantus; Pacific Gas and Electric Company",
    "sources": [
+    {
+     "url": "https://avantus.com/news/avantus-to-deliver-power-to-PGE",
+     "title": "Avantus to Deliver Reliable, Affordable Clean Power to PG&E in One of California's Largest Clean Energy Deals",
+     "page_age": "",
+     "passages": [
+      "November 17, 2026 - Avantus, a leading developer, owner and operator of utility-scale solar and storage projects, today announced the signing of 20-year power purchase agreements (PPAs) with Pacific Gas and Electric Company (PG&E)* for Buttonbush 1A and 1B, the initial phases of the Buttonbush Solar Center in western Kern County, California. The projects will provide a combined 800 megawatts (MW) of solar generation and 3,200 megawatt-hours (MWh) of battery storage to the state's grid"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_last",
+      "day": "2026-12-21"
+     }
+    },
     {
      "url": "https://finance.yahoo.com/energy/articles/avantus-deliver-reliable-affordable-clean-130300149.html",
      "title": "Avantus to Deliver Reliable, Affordable Clean Power to PG&E in One of California’s Largest Clean Energy Deals",
@@ -230,22 +245,30 @@
      "primary": "trade or business press"
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
-   "law": true,
-   "from": "docs/state/c930/packets/final/curt.md",
-   "said": "Avantus signed year power purchase agreements with Pacific Gas and Electric Company for Buttonbush 1A and 1B, providing of solar generation and of battery storage.",
-   "told_in": [
-    "docs/state/c930/packets/final/curt.md",
-    "docs/state/c930/reports/curt_try5.md",
-    "docs/state/c930/reports/curt_try4.md",
-    "docs/state/c930/reports/curt_try2.md",
-    "docs/state/c930/reports/curt_try1.md"
-   ],
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "November 17, 2026 - Avantus, a leading developer, owner and operator of utility-scale solar and storage projects, today announced the signing of 20-year power purchase agreements (PPAs) with Pacific Gas and Electric Company (PG&E)* for Buttonbush 1A and 1B, the initial phases of the Buttonbush Solar Center in western Kern County, California. The projects will provide a combined 800 megawatts (MW) of solar generation and 3,200 megawatt-hours (MWh) of battery storage to the state's grid",
+   "checked": {
+    "by": "second reader, curt_last",
+    "day": "2026-12-21"
+   },
    "state": {
-    "is": "final",
-    "by": "signed"
+    "is": "still open",
+    "date": "2026-11-17",
+    "what": "The agreements need the approval of the California Public Utilities Commission; building is expected to start in 2027 and commercial operation in 2029.",
+    "pages": [
+     "https://avantus.com/news/avantus-to-deliver-power-to-PGE"
+    ],
+    "said": "Construction is expected to start in 2027, with commercial operations in 2029. ... * The Power Purchase Agreements are subject to approval by the California Public Utilities Commission (CPUC).",
+    "publisher": "Avantus",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_last",
+     "day": "2026-12-21"
+    }
    }
   },
   {
@@ -441,7 +464,19 @@
     "day": "2026-12-21"
    },
    "state": {
-    "is": "not known"
+    "is": "still open",
+    "date": "2026-10-22",
+    "what": "The work goes on: at their fourth joint workshop the two operators asked for written comments by 5 November 2026 and planned to continue the workshops in 2027.",
+    "pages": [
+     "https://www.caiso.com/documents/presentation-joint-market-seams-workshop-oct-22-2026.pdf"
+    ],
+    "said": "Joint Market Seams Workshop Western Electricity Coordinating Council (WECC), Salt Lake City, UT Workshop #4 October 22, 2026 ... Written comments are due by end of day Nov. 5, 2026. • Next meeting: The California ISO and Southwest Power Pool are planning to continue the Joint Market Seams Workshops in 2027.",
+    "publisher": "California ISO and Southwest Power Pool",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_last",
+     "day": "2026-12-21"
+    }
    }
   },
   {
@@ -2584,7 +2619,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-09-30 CAISO and Southwest Power Pool submitted a joint report: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): Bonneville's 16 March 2026 proposed decision is missing (curt_try5 a)",
   "missing or stale (a reader's lead): Record April and May 2026 curtailment is not told (curt_try5 a)",
   "missing or stale (a reader's lead): ROWE loan guarantee told only to the request, not FERC's August acceptance (curt_try5 a)",

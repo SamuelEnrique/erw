@@ -53,7 +53,8 @@ def plain(t):
     t = re.sub(r"^No (?:later )?page read [^:.]*:\s*(\w)", lambda m: m.group(1).upper(), t)
     t = re.sub(r"[;,]\s*(?:no (?:later )?page read|the page (?:does not|gives no|names no))[^.;]*", "", t, flags=re.I)
     t = re.sub(r",? the only backers? named on the page", "", t)
-    t = re.sub(r"[;,]\s*(?:and )?no [^.;,]* is on the page|[;,]\s*(?:the update read|the page) says nothing[^.;]*| at the last dated page found|, as [A-Z]\w+ stated", "", t)
+    t = re.sub(r"[;,]\s*(?:and )?no [^.;,]* is on the page|[;,]\s*(?:the update read|the page) says nothing[^.;]*| at the last dated page found|", "", t)
+    t = re.sub(r", as [A-Z]\w+ stated(?: it)?(?: in ([^,.;]+))?", lambda m: f" ({m.group(1)})" if m.group(1) else "", t)
     t = re.sub(r"\bthe page gives the rest as\b", "the rest are", t)
     t = re.sub(r",? its stage not named in the filing(?: \([^)]*\))?", "", t)
     t = re.sub(r",? beside a noncontrolling interest the page does not name", ", beside a noncontrolling interest", t)
@@ -97,6 +98,11 @@ def lines(events, checked_ids, since, most_rank=2):
             continue
         if any(same_event(y, z["ev"]) for z in out):
             continue
+        twin = next((z for z in out if len(y["date"]) == 10 and z["date"] == y["date"] and z["ev"]["ids"][:1] == y["ids"][:1] and y.get("actor") and z["ev"].get("actor") == y["actor"]), None)
+        if twin is not None:      # EV: one announcement of IONNA and Circle K on two lines
+            if not told(twin["what"], plain(y["what"])):
+                twin["what"] = twin["what"].rstrip() + " " + plain(y["what"])
+            continue
         what, now = plain(y["what"]), stands(y)
         s = y.get("state") or {}
         add = bool(now) and not told(what, now)
@@ -118,6 +124,18 @@ def agency(e, line, publisher):
         return m.group(1).strip()
     m = _COURT.search(line)      # a suit of others is before its court
     return m.group(1) if m else ""
+
+
+def still_worth(why, title, today=None):
+    """A present state under Policy without a deadline that has passed ("It is a proposed rule, with comments due by 13
+    October 2026", read in December), and nothing when all it adds is that a proposal is a proposal."""
+    today = today or dt.date.today()
+
+    def past(m):
+        day = dt.date(int(m.group(4)), MONTHS.index(m.group(3)) + 1, int(m.group(2)))
+        return "" if day < today else m.group(0)
+    out = re.sub(r"(,? (?:with|and) comments (?:were )?due (?:by|on) )(\d{1,2}) (" + "|".join(MONTHS) + r") (\d{4})", past, why)
+    return "" if re.fullmatch(r"(?:It is|This is|The rule is)(?: still)? (?:a|only a)? ?propos(?:ed rule|al|ed)[^.,;:]{0,20}\.", out.strip()) and re.search(r"\bpropos", title) else out
 
 
 def is_policy(e, line):
@@ -146,7 +164,7 @@ def policy(changed, actions, fact, by_src, log, most=14):
         if not who or share(fact or "", title) >= 0.6:
             keep.append(x)      # nobody's act, or what the Policy paragraph tells already
             continue
-        why = "" if told(title, now) or not line.endswith(now) else now
+        why = still_worth("" if told(title, now) or not line.endswith(now) else now, title)
         told_.append((x, {"date": x["date"], "agency": who, "title": title, "why": why, "url": page["url"], "read": "", "event": line, "checked": True, "sources": list(x["text"]["sources"])}))
     # one act on two days (a plan published and approved within weeks, a rule proposed and adopted): the later stands
     out = []

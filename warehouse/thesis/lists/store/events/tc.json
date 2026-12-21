@@ -169,7 +169,19 @@
     "day": "2026-12-21"
    },
    "state": {
-    "is": "not known"
+    "is": "still open",
+    "date": "2026-12-03",
+    "what": "Its work at the Federal Energy Regulatory Commission is still to come: among other duties, the Act gives it 18 months from enactment to issue a rule requiring each Transmission Organization to file one consolidated process for interconnection and regional transmission planning.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm"
+    ],
+    "said": "Not later than 18 months after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, the Federal Energy Regulatory Commission (referred to in this section as the `Commission') shall issue a rule requiring each Transmission Organization to file a consolidated interconnection and regional transmission planning process",
+    "publisher": "U.S. Government Publishing Office",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_last",
+     "day": "2026-12-21"
+    }
    }
   },
   {
@@ -319,12 +331,27 @@
    }
   },
   {
-   "date": "2026-11-11",
-   "what": "Tapestry completed the first deployment of its HyperQ AI platform for PJM Interconnection's Cycle 1 interconnection review.",
+   "date": "2026-11-10",
+   "what": "Tapestry published the final results of the first live use of HyperQ, its artificial intelligence tool, which PJM Interconnection used to review site control papers in the first cycle of its reformed interconnection process.",
    "kind": "construction, first operation or restart step",
    "rank": 2,
    "parties": "Tapestry; PJM Interconnection, L.L.C.",
    "sources": [
+    {
+     "url": "https://www.tapestryenergy.com/en/projects/field-notes-hyperq-deployment-in-pjm-s-cycle-1",
+     "title": "Field Notes: HyperQ deployment in PJM's Cycle 1",
+     "page_age": "",
+     "passages": [
+      "used HyperQ, one of Tapestry's AI-powered interconnection acceleration solutions, in the Application Review phase of its reformed Cycle 1. This series has now wrapped up. ... November 10, 2026 HyperQ final scorecard: PJM Cycle 1 Site Control 11/10: Final results ... In its first live deployment"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_last",
+      "day": "2026-12-21"
+     }
+    },
     {
      "url": "https://www.datacenterdynamics.com/en/news/google-backed-tapestry-completes-deployment-of-hyperq-ai-platform-for-pjms-cycle-1-interconnection-review/",
      "title": "Google-backed Tapestry completes deployment of HyperQ AI platform for PJM's Cycle 1 interconnection review - DCD",
@@ -339,22 +366,30 @@
      "primary": "trade or business press"
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": false,
-   "from": "docs/state/c930/packets/final/tc.md",
-   "said": "Tapestry completed the first deployment of its HyperQ AI platform for PJM Interconnection's Cycle 1 interconnection review.",
-   "told_in": [
-    "docs/state/c930/packets/final/tc.md",
-    "docs/state/c930/reports/tc_try5.md",
-    "docs/state/c930/reports/tc_try4.md",
-    "docs/state/c930/reports/tc_try2.md",
-    "docs/state/c930/reports/tc_try1.md"
-   ],
+   "read": "2026-12-21",
+   "said": "used HyperQ, one of Tapestry's AI-powered interconnection acceleration solutions, in the Application Review phase of its reformed Cycle 1. This series has now wrapped up. ... November 10, 2026 HyperQ final scorecard: PJM Cycle 1 Site Control 11/10: Final results ... In its first live deployment",
+   "checked": {
+    "by": "second reader, tc_last",
+    "day": "2026-12-21"
+   },
    "state": {
-    "is": "final",
-    "by": "completed"
+    "is": "still open",
+    "date": "2026-11-10",
+    "what": "Tapestry says it is now applying the same method to checking technical data and to screening developers' applications before they are sent in.",
+    "pages": [
+     "https://www.tapestryenergy.com/en/projects/field-notes-hyperq-deployment-in-pjm-s-cycle-1"
+    ],
+    "said": "November 10, 2026 ... Tapestry is now applying this same rigorous, AI-assisted, human-in-control framework to solve the next set of systemic interconnection challenges: Technical data validation: ... Developer prescreening: A pre-submission workflow where developers use AI to find compliance gaps in their applications",
+    "publisher": "Tapestry (Google)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_last",
+     "day": "2026-12-21"
+    }
    }
   },
   {
@@ -1345,8 +1380,19 @@
     "docs/state/c930/reports/tc_try2.md"
    ],
    "state": {
-    "is": "final",
-    "by": "reported"
+    "is": "followed",
+    "date": "2026-12-16",
+    "what": "ERCOT told the Public Utility Commission of Texas that 344 large loads asking for 180,072 MW had qualified for its first batch study, Batch Zero, that 18 asking for 11,237 MW had been disqualified, and that 406 asking for 321.2 GW stood outside it.",
+    "pages": [
+     "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF"
+    ],
+    "said": "December 16, 2026 ... Total qualified (including energized Large Loads): 344 Large Loads, 180,072 Peak MW Disqualified following verification: 18 Large Loads, 11,237 Peak MW (12 Base, 6 Studied) ... This chart omits Excluded Load (321.2 GW, 406 projects).",
+    "publisher": "ERCOT (its filing in project 59142 of the Public Utility Commission of Texas)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_last",
+     "day": "2026-12-21"
+    }
    }
   },
   {
@@ -2318,7 +2364,19 @@
     "day": "2026-12-21"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-11-05",
+    "what": "Connecticut announced that Revolution Wind had reached commercial operation, its construction complete.",
+    "pages": [
+     "https://portal.ct.gov/deep/news-releases/news-releases---2026/governor-lamont-and-acting-commissioner-cimino-applaud-announcement-on-revolution-wind-reaching"
+    ],
+    "said": "11/05/2026 ... today's announcement that the Revolution Wind offshore wind project has reached its commercial operation date, marking the project's official completion of construction and the start of it generating commercial power under a power purchase agreement.",
+    "publisher": "Connecticut Department of Energy and Environmental Protection",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_last",
+     "day": "2026-12-21"
+    }
    }
   },
   {
@@ -2487,9 +2545,7 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-12-03 The President signed the Bipartisan American Affordability and Jobs: told once, and no later held line says where it stands",
   "2026-06 ERCOT told its Board of Directors, meeting on 1: left open by its own words (proposed), and no later held line says what became of it",
-  "2026-01-12 Connecticut's Attorney General announced that the U.S. District Court: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): PJM's fourth expedited-track acceptance is in the cited source but not reported. (tc_try5 a)",
   "missing or stale (a reader's lead): Policy is padded with PJM co-location orders and omits FERC's MISO and fast-track rulings. (tc_try5 a)",
   "missing or stale (a reader's lead): FERC's 16 April and 18 June 2026 large-load orders are missing from the timeline. (tc_try5 b)",

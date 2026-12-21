@@ -75,6 +75,46 @@ class ThePolicy(unittest.TestCase):
             self.assertEqual((acts, len(rest)), ([], 1), what)
 
 
+class AfterTheReaders(unittest.TestCase):
+    """What the eight readers of the second tries named, mended where every niche gains (21 December 2026)."""
+
+    def test_one_announcement_of_one_day_is_one_line(self):
+        a = event("2026-04-14", "Alpha and Beta announced a partnership of 350 sites.", 11, actor="Alpha")
+        b = event("2026-04-14", "Alpha takes over the running of Beta's old chargers.", 11, actor="Alpha", rank=2)
+        got = SY.lines([a, b], {"S1"}, SINCE)
+        self.assertEqual([x["what"] for x in got], [a["what"] + " " + b["what"]])
+
+    def test_a_deadline_that_has_passed_says_nothing(self):
+        day = dt.date(2026, 12, 21)
+        self.assertEqual(SY.still_worth("It is a proposed rule, with comments due by 13 October 2026.", "The agency proposed a rule on wells.", day), "")
+        self.assertEqual(SY.still_worth("It is a proposed rule, with comments due by 13 January 2027.", "The agency proposed a rule on wells.", day),
+                         "It is a proposed rule, with comments due by 13 January 2027.")
+        self.assertEqual(SY.plain("Blackstone, CDPQ and its management, as Invenergy stated it in June 2023"), "Blackstone, CDPQ and its management (June 2023)")
+
+    def test_a_listed_company_of_the_same_name_is_not_it(self):
+        base = {"ticker": "", "owner": "", "owner_as": "", "round": None, "role": "Makes chargers and runs sites in two states.", "as_of": "2026-12-21", "kind": "", "ids": {"role": ["S1"]}, "read": "2026-12-21"}
+        got = [dict(base, name="Gravity", status=""), dict(base, name="Beta", status="Private")]
+        rows = [{"name": "Gravity", "status": "Public", "ticker": "GRVY", "value": "x", "sources": []}, {"name": "Beta", "status": "Private", "value": "x", "round": "not disclosed", "sources": []}]
+        out = SR.stand(rows, got, lambda n: {n.lower()}, lambda *_: None)
+        self.assertEqual([(x["name"], x["round"]) for x in out], [("Beta", SR.NO_ROUND_FOUND)])
+
+    def test_a_trend_says_its_gaps_and_a_title_no_more_than_its_fact(self):
+        import run as R
+        no = lambda *_: None      # noqa: E731
+        s = {"points": [[f"{y}-01-01", 1.0] for y in range(2010, 2026) if y not in (2019, 2020, 2022)], "freq": "P1Y"}
+        self.assertTrue(R.says_gaps("It fell.", s, no, "t").endswith("The publisher gives no value for 2019, 2020 or 2022."))
+        self.assertEqual(R.says_gaps("It fell.", dict(s, points=[[f"{y}-01-01", 1.0] for y in range(2010, 2026)]), no, "t"), "It fell.")
+        self.assertEqual(R.title_past_its_fact("Foreign enrichment bought fell faster than all, lowering its share", "It fell 20% from 2024.", no, "t"), "Foreign enrichment bought fell faster than all")
+        self.assertEqual(R.title_past_its_fact("Foreign uranium fell with all purchases, its share little changed", "That was 93% of all the uranium.", no, "t"),
+                         "Foreign uranium fell with all purchases, its share little changed")
+
+    def test_awards_of_one_size_are_named_together_and_a_reduced_one_leads_nothing(self):
+        import run as R
+        row = lambda c, k, a, d="2026-01-05": {"company": c, "kind": k, "amount": a, "date": d, "investors": "US Department of Energy", "sources": ["S1"]}      # noqa: E731
+        got = R.lead_of_rows([row("A", "federal task order", "900 million USD"), row("B", "federal task order", "900 million USD"), row("C", "loan guarantee, amended and reduced", "950 million USD")], lambda *_: None)
+        self.assertEqual(got["text"], "The largest public awards or loans below are of USD 900 million each, in January 2026: A and B.")
+
+
 class TheRows(unittest.TestCase):
     def test_a_role_older_than_the_company_s_newest_event_gives_way_to_the_writer(self):
         row = {"name": "Alpha Fuels", "role": "Is before a final investment decision.", "as_of": "2026-09-30", "owner": "", "owner_as": ""}

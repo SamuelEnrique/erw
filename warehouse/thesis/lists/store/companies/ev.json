@@ -465,10 +465,25 @@
     },
     "as": "investors"
    },
-   "round": null,
-   "gaps": [
-    "round: the second reader marked what was found wrong: The amounts, the date and the debt are on the form, but it does not say warrants: the box ticked is 'Option, Warrant or Other Right to Acquire Another Security', which may be any of the three."
-   ],
+   "round": {
+    "value": "securities sold, Form D: the boxes ticked are Debt and Option, Warrant or Other Right to Acquire Another Security, not Equity, USD 8,879,990 sold of USD 15,000,000 offered",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1823119/000182311925000002/xslFormDX01/primary_doc.xml"
+    ],
+    "said": "Name of Issuer Electric Era Technologies, Inc. ... Date of First Sale 2025-08-08 ... X Debt Tenant-in-Common Securities X Option, Warrant or Other Right to Acquire Another Security ... Total Offering Amount $15,000,000 USD or Indefinite Total Amount Sold $8,879,990 USD",
+    "publisher": "Electric Era Technologies, Inc. (Form D, SEC)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_last",
+     "day": "2026-12-21"
+    },
+    "date": "2025-08-08",
+    "kind": "securities sold, Form D: the boxes ticked are Debt and Option, Warrant or Other Right to Acquire Another Security, not Equity",
+    "amount": "USD 8,879,990 sold of USD 15,000,000 offered",
+    "investors": "not named on the form",
+    "class": "debt"
+   },
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "Makes battery-backed DC fast chargers and installs them for retailers, among them Costco and Love's.",
@@ -1443,10 +1458,25 @@
     },
     "as": "investors"
    },
-   "round": null,
-   "gaps": [
-    "round: its release of 3 February 2026, which tells of USD 27 million, is on businesswire.com, whose robots file timed out again; mitra-ev.com and its PR Newswire page do not carry it. Its Form D of 3 December 2025 (USD 7,000,000 of equity and debt, first sale 20 November 2025) is on sec.gov, but is not the latest"
-   ],
+   "round": {
+    "value": "equity and a credit facility in one financing; the release does not split the sum, USD 27 million",
+    "pages": [
+     "https://www.vcaonline.com/news/2026020305/mitra-ev-raises-27-million-to-scale-capital-efficient-fleet-electrification/"
+    ],
+    "said": "LOS ANGELES, February 3, 2026-- Mitra EV, a commercial fleet electrification platform focused on delivering immediate operating cost savings to fleet operators without upfront costs, today announced a $27 million financing including equity funding from lead investor Ultra Capital and a credit facility from S2G Investments.",
+    "publisher": "Mitra EV (its release, carried whole by vcaonline.com)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_last",
+     "day": "2026-12-21"
+    },
+    "date": "2026-02-03",
+    "kind": "equity and a credit facility in one financing; the release does not split the sum",
+    "amount": "USD 27 million",
+    "investors": "Ultra Capital (lead investor of the equity) and S2G Investments (credit facility)",
+    "class": "debt"
+   },
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "Leases EVs to small commercial fleets and gives them a network of DC fast charging stations that drivers find and reserve in an app.",
@@ -1469,9 +1499,9 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "status: the second reader marked what was found not found: The page lists only 'Gravity, Website, Investors Erik Nordlander' under active and past investments; it does not say the company is private, nor in its text which Gravity it is.",
-    "owner: the second reader marked what was found not found: The page's text gives only the name Gravity, with no business and no web address, so the link to gravitytechnologies.com could not be checked, and Gravity's own home page names no investor.",
-    "round: no release of a round in gravitytechnologies.com's press room or on GV's portfolio page; no Form D under its name in EDGAR's company index, 2022 to 2026"
+    "status: gravitytechnologies.com (home, press room) and GV's portfolio page: neither says how it is held; SEC filer Gravity Platform I LLC is another body",
+    "owner: GV's portfolio page gives only the name Gravity, with no business or address to tie it to this company; gravitytechnologies.com names no backer",
+    "round: no release of a round in its press room, no Form D under its name at the SEC; web search gave only the press"
    ],
    "leads": [],
    "role": {
@@ -1492,10 +1522,8 @@
  ],
  "plants": [],
  "gaps": [
-  "Electric Era Technologies, Inc.: round: the second reader marked what was found wrong: The amounts, the date and the debt are on the form, but it does not say warrants: the box ticked is 'Option, Warrant or Other Right to Acquire Another Security', which may be any of the three.",
-  "Mitra EV: round: its release of 3 February 2026, which tells of USD 27 million, is on businesswire.com, whose robots file timed out again; mitra-ev.com and its PR Newswire page do not carry it. Its Form D of 3 December 2025 (USD 7,000,000 of equity and debt, first sale 20 November 2025) is on sec.gov, but is not the latest",
-  "Gravity: status: the second reader marked what was found not found: The page lists only 'Gravity, Website, Investors Erik Nordlander' under active and past investments; it does not say the company is private, nor in its text which Gravity it is.",
-  "Gravity: owner: the second reader marked what was found not found: The page's text gives only the name Gravity, with no business and no web address, so the link to gravitytechnologies.com could not be checked, and Gravity's own home page names no investor.",
-  "Gravity: round: no release of a round in gravitytechnologies.com's press room or on GV's portfolio page; no Form D under its name in EDGAR's company index, 2022 to 2026"
+  "Gravity: status: gravitytechnologies.com (home, press room) and GV's portfolio page: neither says how it is held; SEC filer Gravity Platform I LLC is another body",
+  "Gravity: owner: GV's portfolio page gives only the name Gravity, with no business or address to tie it to this company; gravitytechnologies.com names no backer",
+  "Gravity: round: no release of a round in its press room, no Form D under its name at the SEC; web search gave only the press"
  ]
 }

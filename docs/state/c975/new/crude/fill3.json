@@ -192,5 +192,11 @@
    "url": "https://www.loopllc.com/",
    "why": "the pages give no text to a plain reader"
   }
+ ],
+ "drop": [
+  {
+   "name": "Texas GulfLink, offshore Freeport, Texas (being built)",
+   "why": "it is not being built: its approval was vacated on 12 August 2026 and a new notice of 18 December 2026 is open; it stands as proposed under its own row"
+  }
  ]
 }

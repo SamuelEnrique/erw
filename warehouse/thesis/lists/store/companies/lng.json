@@ -247,7 +247,7 @@
     "class": "debt"
    },
    "gaps": [
-    "status: the second reader marked what was found wrong: The page never says Delfin is private or unlisted; it is a letter of March 2024 telling of control by two Talisman funds from July 2018, and Delfin's June 2026 release names other investors (Mitsui O.S.K. Lines, Vitol, Diameter), so it does not show the status today."
+    "status: the second reader marked what was found wrong: The filing says Delfin LNG is wholly owned by Delfin Midstream and that MOL's subsidiary has 3.18% of Delfin Midstream; it nowhere says Delfin Midstream is private or unlisted, and the company's own pages do not say it either, so Private is an inference."
    ],
    "leads": [
     {
@@ -1409,8 +1409,8 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "owner: glenfarnegroup.com refused the reader (robots file, HTTP 403); magnolialng.com refused it too (HTTP 202); alaska-lng.com, texaslng.com and the SEC filings of Glenfarne Merger Corp. say only that it is privately held, developed or founded by Brendan Duval, and name no owner",
-    "round: glenfarnegroup.com refused the reader (robots file, HTTP 403); magnolialng.com refused it too (HTTP 202); alaska-lng.com, texaslng.com and the SEC filings of Glenfarne Merger Corp. say only that it is privately held, developed or founded by Brendan Duval, and name no owner; the USD 500 million of July 2026 went to its Texas LNG project, not to the company"
+    "owner: glenfarnegroup.com refuses the reader (robots file, HTTP 403); texaslng.com, alaska-lng.com, Texas LNG's report to the Department of Energy of September 2026 and SEC filings name no owner of the group",
+    "round: glenfarnegroup.com refuses the reader (robots file, HTTP 403); texaslng.com, alaska-lng.com, Texas LNG's report to the Department of Energy of September 2026 and SEC filings give only the USD 500 million that HPS leads in Texas LNG, a project's money and not the group's"
    ],
    "leads": [],
    "role": {
@@ -1575,9 +1575,9 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "status: stonepeak.com pages and Stonepeak's SEC ownership filings (Schedule 13G of 2025): they name funds and general partners, none says who owns the firm",
-    "owner: stonepeak.com pages and Stonepeak's SEC ownership filings (Schedule 13G of 2025): they name funds and general partners, none says who owns the firm",
-    "round: stonepeak.com pages and Stonepeak's SEC ownership filings (Schedule 13G of 2025): they name funds and general partners, none says who owns the firm"
+    "status: stonepeak.com, its SEC ownership filings and Louisiana LNG's filing of May 2025 to the Department of Energy: none says how the firm is held",
+    "owner: the same pages name funds and general partners, not the firm's owners; the SEC's adviser register refuses the reader",
+    "round: the same pages: none"
    ],
    "leads": [],
    "role": {
@@ -1765,9 +1765,9 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "status: kimmeridge.com pages and Kimmeridge Energy Management Company, LLC's SEC ownership filings: they name its managers, none says who owns the firm",
-    "owner: kimmeridge.com pages and Kimmeridge Energy Management Company, LLC's SEC ownership filings: they name its managers, none says who owns the firm",
-    "round: kimmeridge.com pages and Kimmeridge Energy Management Company, LLC's SEC ownership filings: they name its managers, none says who owns the firm"
+    "status: kimmeridge.com, its SEC ownership filings and Commonwealth LNG's filings of 2025 and 2026 to the Department of Energy: none says how the firm is held",
+    "owner: the same pages name its managers and Kimmeridge Energy Management Company, LLC, not that company's owners; the SEC's adviser register refuses the reader",
+    "round: the same pages: none"
    ],
    "leads": [],
    "role": {
@@ -2554,15 +2554,15 @@
   }
  ],
  "gaps": [
-  "Delfin Midstream Inc.: status: the second reader marked what was found wrong: The page never says Delfin is private or unlisted; it is a letter of March 2024 telling of control by two Talisman funds from July 2018, and Delfin's June 2026 release names other investors (Mitsui O.S.K. Lines, Vitol, Diameter), so it does not show the status today.",
-  "Glenfarne: owner: glenfarnegroup.com refused the reader (robots file, HTTP 403); magnolialng.com refused it too (HTTP 202); alaska-lng.com, texaslng.com and the SEC filings of Glenfarne Merger Corp. say only that it is privately held, developed or founded by Brendan Duval, and name no owner",
-  "Glenfarne: round: glenfarnegroup.com refused the reader (robots file, HTTP 403); magnolialng.com refused it too (HTTP 202); alaska-lng.com, texaslng.com and the SEC filings of Glenfarne Merger Corp. say only that it is privately held, developed or founded by Brendan Duval, and name no owner; the USD 500 million of July 2026 went to its Texas LNG project, not to the company",
-  "Stonepeak: status: stonepeak.com pages and Stonepeak's SEC ownership filings (Schedule 13G of 2025): they name funds and general partners, none says who owns the firm",
-  "Stonepeak: owner: stonepeak.com pages and Stonepeak's SEC ownership filings (Schedule 13G of 2025): they name funds and general partners, none says who owns the firm",
-  "Stonepeak: round: stonepeak.com pages and Stonepeak's SEC ownership filings (Schedule 13G of 2025): they name funds and general partners, none says who owns the firm",
-  "Kimmeridge: status: kimmeridge.com pages and Kimmeridge Energy Management Company, LLC's SEC ownership filings: they name its managers, none says who owns the firm",
-  "Kimmeridge: owner: kimmeridge.com pages and Kimmeridge Energy Management Company, LLC's SEC ownership filings: they name its managers, none says who owns the firm",
-  "Kimmeridge: round: kimmeridge.com pages and Kimmeridge Energy Management Company, LLC's SEC ownership filings: they name its managers, none says who owns the firm",
+  "Delfin Midstream Inc.: status: the second reader marked what was found wrong: The filing says Delfin LNG is wholly owned by Delfin Midstream and that MOL's subsidiary has 3.18% of Delfin Midstream; it nowhere says Delfin Midstream is private or unlisted, and the company's own pages do not say it either, so Private is an inference.",
+  "Glenfarne: owner: glenfarnegroup.com refuses the reader (robots file, HTTP 403); texaslng.com, alaska-lng.com, Texas LNG's report to the Department of Energy of September 2026 and SEC filings name no owner of the group",
+  "Glenfarne: round: glenfarnegroup.com refuses the reader (robots file, HTTP 403); texaslng.com, alaska-lng.com, Texas LNG's report to the Department of Energy of September 2026 and SEC filings give only the USD 500 million that HPS leads in Texas LNG, a project's money and not the group's",
+  "Stonepeak: status: stonepeak.com, its SEC ownership filings and Louisiana LNG's filing of May 2025 to the Department of Energy: none says how the firm is held",
+  "Stonepeak: owner: the same pages name funds and general partners, not the firm's owners; the SEC's adviser register refuses the reader",
+  "Stonepeak: round: the same pages: none",
+  "Kimmeridge: status: kimmeridge.com, its SEC ownership filings and Commonwealth LNG's filings of 2025 and 2026 to the Department of Energy: none says how the firm is held",
+  "Kimmeridge: owner: the same pages name its managers and Kimmeridge Energy Management Company, LLC, not that company's owners; the SEC's adviser register refuses the reader",
+  "Kimmeridge: round: the same pages: none",
   "plant Rio Grande LNG terminal: who owns it was not found on a primary page"
  ]
 }

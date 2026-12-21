@@ -240,8 +240,8 @@
    },
    "round": null,
    "gaps": [
-    "status: its own site (tapestryenergy.com) says it is 'a group within Google', so it is an in-house group and not a company: none of the statuses fits it",
-    "round: an in-house group of Google raises no equity of its own; no page says so in those words"
+    "status: tapestryenergy.com calls it 'a group within Google', not a company: none of the statuses fits",
+    "round: a group within Google: no page gives a round, and none is to be expected"
    ],
    "leads": [
     {
@@ -284,8 +284,8 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "owner: the same pages name no owner; the 2022 testimony says only 'a company with Texas-based financial backing'",
-    "round: no equity round on the same pages or on PR Newswire"
+    "owner: gridunited.com (about, news) and its chief executive's testimony to the House name no owner; only the press names a backer",
+    "round: gridunited.com gives none; no Form D found"
    ],
    "leads": [
     {
@@ -819,8 +819,8 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "owner: the same pages name no owner and no investor",
-    "round: the same pages give no equity round, only a federal grant, which is not equity"
+    "owner: gridunity.com and every release it lists to 13 October 2026 name no owner or investor",
+    "round: its releases tell only of a federal grant, which is not equity; no Form D under its name at the SEC"
    ],
    "leads": [
     {
@@ -1652,11 +1652,11 @@
   "California ISO: status: the same body as the store's row California Independent System Operator Corporation (CAISO), whose cells are filled and checked: this row is a duplicate",
   "California ISO: owner: the same body as the store's row California Independent System Operator Corporation (CAISO), whose cells are filled and checked: this row is a duplicate",
   "California ISO: round: the same body as the store's row California Independent System Operator Corporation (CAISO), whose cells are filled and checked: this row is a duplicate",
-  "Tapestry: status: its own site (tapestryenergy.com) says it is 'a group within Google', so it is an in-house group and not a company: none of the statuses fits it",
-  "Tapestry: round: an in-house group of Google raises no equity of its own; no page says so in those words",
-  "Grid United: owner: the same pages name no owner; the 2022 testimony says only 'a company with Texas-based financial backing'",
-  "Grid United: round: no equity round on the same pages or on PR Newswire",
-  "GridUnity: owner: the same pages name no owner and no investor",
-  "GridUnity: round: the same pages give no equity round, only a federal grant, which is not equity"
+  "Tapestry: status: tapestryenergy.com calls it 'a group within Google', not a company: none of the statuses fits",
+  "Tapestry: round: a group within Google: no page gives a round, and none is to be expected",
+  "Grid United: owner: gridunited.com (about, news) and its chief executive's testimony to the House name no owner; only the press names a backer",
+  "Grid United: round: gridunited.com gives none; no Form D found",
+  "GridUnity: owner: gridunity.com and every release it lists to 13 October 2026 name no owner or investor",
+  "GridUnity: round: its releases tell only of a federal grant, which is not equity; no Form D under its name at the SEC"
  ]
 }

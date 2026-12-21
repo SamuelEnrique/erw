@@ -276,6 +276,9 @@ def build(a, cat, sr, ft, today, log=print, read=None, about=None):
         for c in [c for c in comp["companies"] if fl.cl.norm(c["name"]) in out_]:
             comp["companies"].remove(c)
             dropped_all.append({"claim": f"{c['name']} left the list", "mark": "dropped by the filler", "why": out_[fl.cl.norm(c["name"])], "fill": n})
+        for q in [q for q in comp.get("plants") or [] if fl.cl.norm(q.get("plant") or q.get("name") or "") in out_]:      # a plant that is not built, or named twice
+            comp["plants"].remove(q)
+            dropped_all.append({"claim": f"plant {q.get('plant') or q.get('name')} left the list", "mark": "dropped by the filler", "why": out_[fl.cl.norm(q.get("plant") or q.get("name"))], "fill": n})
         missing = lacks(comp, year, frame) + [f"series {x['id']} ({x['title']!r}): " + (wrong_series.get(x["id"]) or "no second reader has read it")
                                               for x in frame["series"] if (x["id"], said_of(x)) not in right]
         log(f"fill {n}: {len(comp['companies'])} companies, {len(year['events'])} events; {len(dropped)} cells not kept; {len(missing)} things lacking")

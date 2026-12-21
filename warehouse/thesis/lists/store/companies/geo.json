@@ -603,7 +603,7 @@
    },
    "round": null,
    "gaps": [
-    "round: Its release on USD 13 million of new financing carries no day and names neither a round nor equity; Business Wire's copy cannot be read (its robots file times out). Its only Form D at the SEC is of January 2024, older than that financing."
+    "round: the second reader marked what was found wrong: ClimateIC's page is only a dated headline (25 March 2025, additional 13 million dollars) and names no investor; XGS's own release (www.xgsenergy.com/xgs-energy-secures-additional-13-million-to-accelerate/) names four: Aligned Climate Capital, ClearSky, ClimateIC and WovenEarth Ventures, so giving ClimateIC alone is a guess from whose page it was and leaves three out."
    ],
    "leads": [
     {
@@ -1329,8 +1329,8 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "owner: Its own pages name no owner. Macquarie's asset management page does not name it; a slide of November 2023 names Macquarie Asset Management and is too old to say who owns it today.",
-    "round: No primary page read gives a round."
+    "owner: cyrqenergy.com and its news name no owner; Macquarie's pages do not name Cyrq; only a slide of November 2023 names Macquarie Asset Management, too old for today",
+    "round: no page of its own, of Macquarie or of the SEC gives a round"
    ],
    "leads": [],
    "role": {
@@ -1413,11 +1413,23 @@
      "day": "2026-12-21"
     }
    },
-   "owner": null,
+   "owner": {
+    "value": "General Motors (strategic investment, 2021) and Stellantis (more than USD 100 million, 2023), the investors its own page names",
+    "pages": [
+     "https://www.cthermal.com/ctr"
+    ],
+    "said": "2021 General Motors Strategic Investment and Collaboration Agreement 2022 Strategic Agreement executed with Stellantis 2023 Stellantis invests $100+MM in CTR",
+    "publisher": "Controlled Thermal Resources",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, geo_last",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
    "round": null,
    "gaps": [
-    "owner: No page read names its holders: its own site, Plum Acquisition Corp. IV's quarterly report of November 2026 (which says only that holders of at least 60% of the votes signed a support agreement) and its Form D.",
-    "round: Its last Form D at the SEC (amended 29 December 2023) shows an equity offering first sold in March 2023, older than money it reports since; no page read dates a later equity round, and the merger with Plum Acquisition Corp. IV had not closed in the filings read."
+    "round: the second reader marked what was found wrong: The form's figures are read right, but it is not the latest funding round and the form does not say what the claim adds about it: it says nothing of a last equity sale or of convertible notes, while the company's own pages give a Stellantis investment of more than 100 million dollars in 2023 and, on 1 October 2026, about 245 million dollars of convertible notes expected at closing."
    ],
    "leads": [],
    "role": {
@@ -1708,7 +1720,7 @@
    },
    "round": null,
    "gaps": [
-    "round: the second reader marked what was found wrong: The stage and the lead backers are public: ThinkGeoEnergy of 18 June 2026 (https://www.thinkgeoenergy.com/critical-energy-raises-22m-seed-funding-for-modular-geothermal-power-plants/) says USD 22 million of seed funding led by Susa Ventures and Upfront Ventures, with MaC Venture Capital only one of several participants, and venture debt from Silicon Valley Bank; the company's own page does not tie MaC's investment to the USD 22 million."
+    "round: criticalenergy.com links only to a press headline on its seed round of June 2026; Susa Ventures, Upfront Ventures, MaC Venture Capital, Scribble Ventures and Humba Ventures pages: none tells of it; no Form D found; only the press gives the sum"
    ],
    "leads": [],
    "role": {
@@ -1732,9 +1744,9 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "status: Its own site, altergresources.com, calls it an LLC and does not say how it is held; the SEC has no filer of that name.",
-    "owner: Its own site names managers, not owners or backers.",
-    "round: No primary page read gives a round; the SEC has no Form D under its name."
+    "status: altergresources.com calls it an LLC and does not say how it is held; no filer of that name at the SEC",
+    "owner: its own site names managers, not owners",
+    "round: no primary page and no Form D"
    ],
    "leads": [],
    "role": {
@@ -1758,9 +1770,9 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "status: Its own site cannot be read (its robots file answers 403); its only SEC filing, a Form D of June 2015, is too old to say how it is held today.",
-    "owner: No primary page read names its owner or backers.",
-    "round: Its only Form D at the SEC is of June 2015; no later round was found on a primary page."
+    "status: its own site refuses the reader (robots file, HTTP 403); its one SEC filing, a Form D of June 2015, is too old",
+    "owner: its site is refused; the Department of Energy's page of its geothermal awards names no owner",
+    "round: its only Form D is of June 2015; no later round on a primary page"
    ],
    "leads": [],
    "role": {
@@ -1784,9 +1796,9 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "status: Only pages of the Department of Energy and the University of Utah on its project were found; neither says how it is held, and the SEC has no filer of that name.",
-    "owner: No primary page read names its owner or backers.",
-    "round: No primary page read gives a round; the SEC has no Form D under its name."
+    "status: the Department of Energy's page of its geothermal awards and the University of Utah do not say how it is held; no filer of that name at the SEC",
+    "owner: the Department of Energy's page of its geothermal awards and the University of Utah name no owner",
+    "round: no primary page and no Form D"
    ],
    "leads": [],
    "role": {
@@ -1934,20 +1946,19 @@
   }
  ],
  "gaps": [
-  "XGS Energy: round: Its release on USD 13 million of new financing carries no day and names neither a round nor equity; Business Wire's copy cannot be read (its robots file times out). Its only Form D at the SEC is of January 2024, older than that financing.",
-  "Cyrq Energy: owner: Its own pages name no owner. Macquarie's asset management page does not name it; a slide of November 2023 names Macquarie Asset Management and is too old to say who owns it today.",
-  "Cyrq Energy: round: No primary page read gives a round.",
-  "Controlled Thermal Resources: owner: No page read names its holders: its own site, Plum Acquisition Corp. IV's quarterly report of November 2026 (which says only that holders of at least 60% of the votes signed a support agreement) and its Form D.",
-  "Controlled Thermal Resources: round: Its last Form D at the SEC (amended 29 December 2023) shows an equity offering first sold in March 2023, older than money it reports since; no page read dates a later equity round, and the merger with Plum Acquisition Corp. IV had not closed in the filings read.",
-  "Critical Energy: round: the second reader marked what was found wrong: The stage and the lead backers are public: ThinkGeoEnergy of 18 June 2026 (https://www.thinkgeoenergy.com/critical-energy-raises-22m-seed-funding-for-modular-geothermal-power-plants/) says USD 22 million of seed funding led by Susa Ventures and Upfront Ventures, with MaC Venture Capital only one of several participants, and venture debt from Silicon Valley Bank; the company's own page does not tie MaC's investment to the USD 22 million.",
-  "AlterG Resources: status: Its own site, altergresources.com, calls it an LLC and does not say how it is held; the SEC has no filer of that name.",
-  "AlterG Resources: owner: Its own site names managers, not owners or backers.",
-  "AlterG Resources: round: No primary page read gives a round; the SEC has no Form D under its name.",
-  "GreenFire Energy: status: Its own site cannot be read (its robots file answers 403); its only SEC filing, a Form D of June 2015, is too old to say how it is held today.",
-  "GreenFire Energy: owner: No primary page read names its owner or backers.",
-  "GreenFire Energy: round: Its only Form D at the SEC is of June 2015; no later round was found on a primary page.",
-  "400C Energy: status: Only pages of the Department of Energy and the University of Utah on its project were found; neither says how it is held, and the SEC has no filer of that name.",
-  "400C Energy: owner: No primary page read names its owner or backers.",
-  "400C Energy: round: No primary page read gives a round; the SEC has no Form D under its name."
+  "XGS Energy: round: the second reader marked what was found wrong: ClimateIC's page is only a dated headline (25 March 2025, additional 13 million dollars) and names no investor; XGS's own release (www.xgsenergy.com/xgs-energy-secures-additional-13-million-to-accelerate/) names four: Aligned Climate Capital, ClearSky, ClimateIC and WovenEarth Ventures, so giving ClimateIC alone is a guess from whose page it was and leaves three out.",
+  "Cyrq Energy: owner: cyrqenergy.com and its news name no owner; Macquarie's pages do not name Cyrq; only a slide of November 2023 names Macquarie Asset Management, too old for today",
+  "Cyrq Energy: round: no page of its own, of Macquarie or of the SEC gives a round",
+  "Controlled Thermal Resources: round: the second reader marked what was found wrong: The form's figures are read right, but it is not the latest funding round and the form does not say what the claim adds about it: it says nothing of a last equity sale or of convertible notes, while the company's own pages give a Stellantis investment of more than 100 million dollars in 2023 and, on 1 October 2026, about 245 million dollars of convertible notes expected at closing.",
+  "Critical Energy: round: criticalenergy.com links only to a press headline on its seed round of June 2026; Susa Ventures, Upfront Ventures, MaC Venture Capital, Scribble Ventures and Humba Ventures pages: none tells of it; no Form D found; only the press gives the sum",
+  "AlterG Resources: status: altergresources.com calls it an LLC and does not say how it is held; no filer of that name at the SEC",
+  "AlterG Resources: owner: its own site names managers, not owners",
+  "AlterG Resources: round: no primary page and no Form D",
+  "GreenFire Energy: status: its own site refuses the reader (robots file, HTTP 403); its one SEC filing, a Form D of June 2015, is too old",
+  "GreenFire Energy: owner: its site is refused; the Department of Energy's page of its geothermal awards names no owner",
+  "GreenFire Energy: round: its only Form D is of June 2015; no later round on a primary page",
+  "400C Energy: status: the Department of Energy's page of its geothermal awards and the University of Utah do not say how it is held; no filer of that name at the SEC",
+  "400C Energy: owner: the Department of Energy's page of its geothermal awards and the University of Utah name no owner",
+  "400C Energy: round: no primary page and no Form D"
  ]
 }

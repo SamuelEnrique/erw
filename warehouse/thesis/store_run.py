@@ -300,6 +300,9 @@ def _with(p, x):
     return q
 
 
+NO_ROUND_FOUND = "no round found on its own pages"
+
+
 def stand(players, got, corp_keys, log, asked=()):
     """The assembled rows with the store's checked cells as the store has them; a store row the assembly took out for a
     blank or an unconfirmed cell comes back when its role and its status are checked."""
@@ -322,8 +325,15 @@ def stand(players, got, corp_keys, log, asked=()):
             q["status"], q["ticker"] = x["status"], _symbol(x["ticker"])
         if not q.get("as_of"):      # the day a second reader read its role
             q["as_of"] = x.get("read") or ""
+        if not x["status"] and q.get("status") == "Public":
+            # chain 975 (EV, both readers: "Gravity, GRVY, Public", a Korean maker of games): the second reader found no page
+            # that states its status, so a listed company that shares its name is not it
+            log(f"    store: {x['name']}: no page states its status, and the list of tickers matched its name alone ({q.get('ticker') or 'no ticker'}); the row is left out")
+            continue
         if x["status"] == "Public":
             q.pop("round", None)
+        elif not x["round"] and x["status"] == "Private":      # "not disclosed" was false of rounds the press had told
+            q["round"] = NO_ROUND_FOUND
         elif x["round"]:
             if p.get("round") != x["round"]:
                 log(f"    store: {x['name']}: latest round {str(p.get('round'))[:70]!r} -> {x['round'][:90]!r}, the checked cell")
@@ -340,8 +350,8 @@ def stand(players, got, corp_keys, log, asked=()):
         log(f"    store: {x['name']}: its row, left out by the assembly's rules for unchecked cells, stands from the store")
         q = {"name": x["name"], "kind": x["kind"] or kinds.get(x["name"], (0, ""))[1] or kind_of(x["role"]), "ticker": _symbol(x["ticker"]), "metric": "Role in the niche", "value": _value(x, ""),
              "as_of": x["as_of"], "sources": _ids(x), "status": x["status"]}
-        if x["status"] != "Public" and x["round"]:
-            q["round"] = x["round"]
+        if x["status"] != "Public" and (x["round"] or x["status"] == "Private"):
+            q["round"] = x["round"] or NO_ROUND_FOUND
         out.append(q)
     if kinds:      # the writer's order, a company it did not name after the last
         out.sort(key=lambda p: next((kinds[y["name"]][0] for y in [match(p["name"], got, corp_keys)] if y and y["name"] in kinds), 999))
