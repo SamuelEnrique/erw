@@ -1,0 +1,457 @@
+{
+ "key": "curt",
+ "niche": "Curtailed wind and solar power and where the surplus goes",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Antora Energy: what it does in the niche: Maker of thermal batteries that store low-cost electricity as heat in carbon blocks for industry; its first large system, 5 GWh at POET's ethanol plant in Big Stone City, South Dakota, gives steam around the clock, and a 5.8 GWh project in Pratt, Kansas, is to deliver energy from 2027 (as of 2026-10-01)",
+   "url": "https://www.antora.com/insights/pratt",
+   "said": "today announced a 5.8 gigawatt-hour, multi-day thermal energy storage project at Pratt Energy's biorefinery in Pratt, Kansas. ... following the company's commissioning of a 5 gigawatt-hour system in Big Stone City, South Dakota. Starting next year, Antora will deliver competitively priced, around-the-clock energy to Pratt Energy under a long-term heat offtake agreement. ... Antora's thermal batteries store low-cost electricity as heat in insulated blocks of solid carbon and deliver it around the clock as heat or power."
+  },
+  {
+   "id": "c2.role",
+   "claim": "Soluna Holdings: what it does in the niche: Builds data centers beside wind farms in Texas that take surplus renewable power, about 206 MW in operation; owns the 150 MW Briscoe Wind Farm that powers its Project Dorothy campus (as of 2026-09-14)",
+   "url": "https://www.solunacomputing.com/news/soluna-secures-conditional-base-load-position-for-project-dorothys-100-mw-in-ercot-batch-zero/",
+   "said": "Project Dorothy is a 100 MW wind-powered campus in Briscoe County, Texas, built behind the meter at the 150 MW Briscoe Wind Farm, which Soluna acquired in April 2026. ... Soluna's total operating capacity is approximately 206 MW ... operates digital infrastructure that transforms surplus renewable energy into global computing resources."
+  },
+  {
+   "id": "c2.status",
+   "claim": "Soluna Holdings: is Public, listed as Nasdaq: SLNH, today",
+   "url": "https://www.solunacomputing.com/news/soluna-and-applied-digital-dorothy-3-joint-venture/",
+   "said": "Soluna Holdings, Inc. (Nasdaq: SLNH)"
+  },
+  {
+   "id": "c3.role",
+   "claim": "Hydrostor: what it does in the niche: Developer of long-duration storage in compressed air; work on the site of its Willow Rock project in Kern County, California, began in July 2026, and Clean Energy Alliance has signed for 60 MW of it to store excess solar power (as of 2026-08-06)",
+   "url": "https://hydrostor.ca/willowrockenergystoragecenterofftakeagreementcea/",
+   "said": "the Willow Rock Energy Storage Center has signed a 60 megawatt (MW) offtake agreement with Clean Energy Alliance (CEA) ... Long-duration energy storage allows us to capture excess solar energy during peak production and discharge it when regional demand is highest ... On-site work has officially begun on the Willow Rock Energy Storage Center as of July 2026."
+  },
+  {
+   "id": "c3.round",
+   "claim": "Hydrostor: its latest funding round is Equity investment, USD 230 million, 2026-08-12, from Baker Hughes, Hatch, Realize Capital Partners and others in a strategic equity round, with money announced earlier from Canada Growth Fund, Goldman Sachs Alternatives and CPP Investments",
+   "url": "https://hydrostor.ca/hydrostor-secures-230-million-to-progress-advanced-compressed-air-energy-storage-projects/",
+   "said": "has secured a $230 million USD equity investment, including previously announced funding from a convertible note that had been committed from Canada Growth Fund Inc. (\"CGF\"), Goldman Sachs Alternatives (\"Goldman Sachs\"), and Canada Pension Plan Investment Board (\"CPP Investments\"). The additional funding comes from a strategic equity round, which includes investments from Baker Hughes; Hatch; Realize Capital Partners, a Social Finance Fund wholesaler; and others."
+  },
+  {
+   "id": "c4.role",
+   "claim": "Everyday Electric: what it does in the niche: Runs the largest home virtual power plant in the US, more than 6 GW of thermostats, electric cars, solar and storage whose use it can shift; bought Smartcar, a connected-vehicle platform, in October 2026 (as of 2026-10-06)",
+   "url": "https://www.everydayelectric.com/news/everyday-electric-acquires-smartcar-extending-its-energy-solutions-and-savings-to-electric-vehicles",
+   "said": "today announced that it has acquired Smartcar, a connected-vehicle platform, extending the company's energy solutions beyond thermostats. ... Operating the largest residential VPP in the U.S., Everyday Electric coordinates 6+ GW of capacity across connected products, including smart thermostats, electric vehicles, solar, and storage."
+  },
+  {
+   "id": "c5.role",
+   "claim": "Bright Horizon Energy: what it does in the niche: Utility group formed on 13 November 2026, when Black Hills Corporation closed its all-stock merger with NorthWestern Energy Group and took this name (as of 2026-11-13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1130464/000110465926127601/tm2629827d1_8k.htm",
+   "said": "Effective November 13, 2026 (the \"Closing Date\"), Bright Horizon Energy Corporation, a South Dakota corporation formerly known as Black Hills Corporation (\"Bright Horizon\" or the \"Company\"), completed its previously announced all-stock merger with NorthWestern Energy Group, Inc."
+  },
+  {
+   "id": "c6.role",
+   "claim": "Intersect Power: what it does in the niche: Developer of renewable energy that builds power beside data centers; Alphabet, Google's parent, completed its purchase of the company for USD 5.9 billion on 10 March 2026 (as of 2026-03-10)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm",
+   "said": "On March 10, 2026, we completed our acquisition of Intersect, a developer of renewable energy, for $5.9 billion, after purchase price adjustments. This acquisition enables acceleration of data center capacity and energy development."
+  },
+  {
+   "id": "c7.round",
+   "claim": "MN8 Energy (MN8 Energy Holdings LLC): its latest funding round is Series A Preferred Units, not disclosed, 2024-03-28, from Mercuria Clean Energy Investments BV and WSI Fund II Holdings, LP",
+   "url": "https://www.sec.gov/Archives/edgar/data/2136853/000213685326000005/mn8-20261124.htm",
+   "said": "On March 28, 2024, MN8 Energy issued 325,000,000 Series A Preferred Units to Mercuria Clean Energy Investments BV and WSI Fund II Holdings, LP (the “Initial Preferred Unit Holders”)."
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-05-19: Antora Energy and the biofuel producer POET announced the commissioning of a 5 GWh thermal battery at POET's plant in Big Stone City, South Dakota: over 200 of Antora's units, which charge in periods of surplus local power and give the plant energy around the clock under a long-term heat agreement. Grok Ventures, the only outside investor, financed it.",
+   "url": "https://www.antora.com/insights/big-stone-release",
+   "said": "Landmark project rapidly deploys over 200 of Antora's thermal batteries ... announced the commissioning of Antora's 5 gigawatt-hour, multi-day thermal energy storage system at POET's Big Stone City, South Dakota bioprocessing facility. ... under a long-term heat offtake agreement ... Grok Ventures structured and provided the project-level financing as the sole external investor ... the rate allows the system to selectively and rapidly charge during periods of surplus local energy production"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Antora Energy and the biofuel producer POET announced the commissioning of a 5 GWh thermal battery at POET's plant in Big Stone City, South Dakota: over 200 of Antora's units, which charge in periods of surplus local power and give the plant energy around the clock under a long-term heat agreement. Grok Ventures, the only outside investor, financed it.\" is still open as of 2026-11-17: The system gives the ethanol plant steam around the clock and has 20 full-time employees.",
+   "url": "https://www.antora.com/insights/bsesp-first-grant",
+   "said": "Project Big Stone, a 5 gigawatt-hour thermal energy storage system that delivers steam around the clock to the neighboring POET Bioprocessing-Big Stone ethanol plant. Antora has prioritized local hiring for Project Big Stone's 20 full-time employees."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-10-01: Antora Energy announced a 5.8 GWh thermal battery at Pratt Energy's ethanol plant in Pratt, Kansas, with outside equity led by Copenhagen Infrastructure Partners and joined by Grok Ventures and University Pension Plan Ontario.",
+   "url": "https://www.antora.com/insights/pratt",
+   "said": "today announced a 5.8 gigawatt-hour, multi-day thermal energy storage project at Pratt Energy's biorefinery in Pratt, Kansas. ... Copenhagen Infrastructure Partners (CIP), a global fund manager and leading investor in energy infrastructure, led the project's third-party equity financing as part of its credit platform investments. Australian investment firm Grok Ventures and University Pension Plan Ontario (UPP) also participated."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Antora Energy announced a 5.8 GWh thermal battery at Pratt Energy's ethanol plant in Pratt, Kansas, with outside equity led by Copenhagen Infrastructure Partners and joined by Grok Ventures and University Pension Plan Ontario.\" is still open as of 2026-10-01: Deliveries of heat to the plant, under a long-term agreement, are to start in 2027.",
+   "url": "https://www.antora.com/insights/pratt",
+   "said": "PRATT, KS - October 1, 2026 ... Starting next year, Antora will deliver competitively priced, around-the-clock energy to Pratt Energy under a long-term heat offtake agreement."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-04-02: Soluna Holdings, which runs data centers on surplus wind power, bought the 150 MW Briscoe Wind Farm in West Texas, beside its Project Dorothy campus, for USD 53.0 million, paid with cash and USD 12.5 million of debt from Generate Capital.",
+   "url": "https://www.solunacomputing.com/news/soluna-acquires-briscoe-wind/",
+   "said": "today announced that it has closed the acquisition of the 150 MW Briscoe Wind Farm in West Texas for a total purchase price of $53.0 million. The transaction was financed through cash on the balance sheet and debt. ... $12.5M Debt (Generate Capital) + Cash (balance sheet)"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Soluna Holdings, which runs data centers on surplus wind power, bought the 150 MW Briscoe Wind Farm in West Texas, beside its Project Dorothy campus, for USD 53.0 million, paid with cash and USD 12.5 million of debt from Generate Capital.\" was followed on 2026-11-16: Soluna has repaid the Generate Capital debt; unplanned turbine repairs at the wind farm cost it USD 3.0 million in the third quarter.",
+   "url": "https://www.solunacomputing.com/news/q3-2026-results/",
+   "said": "despite $3.0 million in unplanned turbine repair expenses and related downtime at the Briscoe Wind Farm. ... fully repaid our Generate Capital debt"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-12-11: Soluna Holdings (49%) and Applied Digital (51%) closed a joint venture for a data center near Silverton, Texas, to be powered in part by the Briscoe Wind Farm; ChronoScale, majority-owned by Applied Digital, leased its 52.8 MW of computing capacity for 10 years for about USD 1.053 billion in base rent.",
+   "url": "https://www.solunacomputing.com/news/soluna-and-applied-digital-dorothy-3-joint-venture/",
+   "said": "Venture owned 51% by Applied Digital and 49% by Soluna signs 10-year triple-net lease with ChronoScale ... data center near Silverton, Texas. ... with a total contract value of approximately $1.053 billion in base rent over the initial term. ChronoScale ... majority-owned by Applied ... 10-year triple-net lease for 52.8 MW of critical IT capacity ... The facility is expected to draw power from Briscoe Wind and the grid."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Soluna Holdings (49%) and Applied Digital (51%) closed a joint venture for a data center near Silverton, Texas, to be powered in part by the Briscoe Wind Farm; ChronoScale, majority-owned by Applied Digital, leased its 52.8 MW of computing capacity for 10 years for about USD 1.053 billion in base rent.\" is still open as of 2026-12-11: The first building is under construction, and the campus is planned for up to 300 MW.",
+   "url": "https://www.solunacomputing.com/news/soluna-and-applied-digital-dorothy-3-joint-venture/",
+   "said": "Crews broke ground in October, and construction of the first building's shell is nearly complete ... This is the first phase of Dorothy 3, a campus planned for up to 300 MW of capacity."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-09-08: Soluna Holdings completed Project Kati 1, an 83 MW Bitcoin data center behind the meter at the Las Majadas wind project in Willacy County, Texas, which brought its operating capacity to about 206 MW.",
+   "url": "https://www.solunacomputing.com/news/kati-1-completion/",
+   "said": "The Company has energized the final 14 MW at Project Kati 1, completing the 83 MW site ... Soluna's total operating capacity increases to approximately 206 MW ... Project Kati is a 166 MW wind-powered campus in Willacy County, Texas, powered by the Las Majadas wind energy project ... Kati 1, the 83 MW first phase, is dedicated to Bitcoin hosting. ... Built behind the meter, the campus converts stranded renewable energy into productive computing capacity"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Soluna Holdings completed Project Kati 1, an 83 MW Bitcoin data center behind the meter at the Las Majadas wind project in Willacy County, Texas, which brought its operating capacity to about 206 MW.\" was followed on 2026-11-16: Soluna began construction of Kati 2 beside it in October 2026 and signed a non-binding letter of intent with a tenant for 118 MW there.",
+   "url": "https://www.solunacomputing.com/news/q3-2026-results/",
+   "said": "in November, signed a non-binding letter of intent with a new prospective tenant to lease 118 IT MW at the planned 350+ MW Kati 2 campus. ... Construction began at both sites in October."
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-07-24: The Public Utility Commission of Texas approved a second AI data center, of 260 MW, behind the meter of the 265.5 MW Goodnight wind farm in Armstrong County, on condition that it cut its load when ERCOT orders it to avoid or ease a grid emergency; it had approved a first one there, of 265 MW, in April 2026. Crusoe develops both and Ensign Infrastructure is to run them.",
+   "url": "https://interchange.puc.texas.gov/Documents/59220_69_1668205.PDF",
+   "said": "The Commission approves the net metering arrangement, subject to the conditions imposed by this Order. ... a generating facility in Armstrong County with two intermittent, non-dispatchable wind generation resources that provide a total of 265.5 megawatts (MW) of generating capacity. ... Crusoe will construct a 265-MW AI data-center complex located next to GOODNIT1 ... Order (Apr. 23, 2026). ... Crusoe is developing a second AI data-center, with a 260-MW load, which will be operated by Ensign (Crusoe Two). ... necessary to avoid or mitigate an actual or anticipated transmission emergency or Energy Emergency Alert (EEA) ... These conditions track those adopted in Docket No. 58881."
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"The Public Utility Commission of Texas approved a second AI data center, of 260 MW, behind the meter of the 265.5 MW Goodnight wind farm in Armstrong County, on condition that it cut its load when ERCOT orders it to avoid or ease a grid emergency; it had approved a first one there, of 265 MW, in April 2026. Crusoe develops both and Ensign Infrastructure is to run them.\" is still open as of 2026-10-19: Ensign Infrastructure has asked a district court in Travis County to reverse three of the order's conditions, the emergency cut among them.",
+   "url": "https://interchange.puc.texas.gov/Documents/59220_75_1694610.PDF",
+   "said": "Ensign Infrastructure LLC (Ensign) is seeking judicial review of the order issued by the Public Utility Commission of Texas on July 24,2026 in PUC Docket No . 59220 ... IN THE DISTRICT COURT OF ... TRAVIS COUNTY, TEXAS ... Conditions 1, 2, and 3 in the Commission' s Order should be reversed on appeal."
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-05: ERCOT's independent market monitor reported that 4.7% of wind generation and about 6% of solar generation in Texas's ERCOT market was curtailed in 2025, because of congestion on the lines, and that solar plants were paid USD 21 per MWh on average for what they sold and wind plants USD 19.",
+   "url": "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf",
+   "said": "They also show the total amount of wind and solar curtailment due to congestion ... Roughly 4.7% of wind generation was curtailed in 2025, consistent with the trend over the last five years. ... Roughly 6% of solar generation was curtailed in 2025, similar to 2024 levels. ... the average captured price for solar at $21 per MWh was nearly at parity with wind at $19 per MWh."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"ERCOT's independent market monitor reported that 4.7% of wind generation and about 6% of solar generation in Texas's ERCOT market was curtailed in 2025, because of congestion on the lines, and that solar plants were paid USD 21 per MWh on average for what they sold and wind plants USD 19.\" is done, and nothing later changed it: The shares cover the whole of 2025, a year in which solar generation in ERCOT grew by almost 49% and wind generation by 2.9%.",
+   "url": "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf",
+   "said": "Wind generation grew by only 2.9% in 2025 ... solar generation grew by almost 49% in 2025."
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-11: CAISO curtailed 301,100 MWh of wind and solar power in November 2026, 192,400 MWh of solar and 108,700 MWh of wind, though prices were below zero in fewer than one in a thousand of its five-minute intervals.",
+   "url": "https://www.caiso.com/documents/monthly-renewables-performance-report-nov-2026.html",
+   "said": "192400MWh Nov Solar Energy Curtailed ... 108700MWh Nov Wind Energy Curtailed ... 0.09257% Percent of 5-min Intervals with Negative Prices ... 301100MWh Nov Wind and Solar Energy Curtailed"
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"CAISO curtailed 301,100 MWh of wind and solar power in November 2026, 192,400 MWh of solar and 108,700 MWh of wind, though prices were below zero in fewer than one in a thousand of its five-minute intervals.\" is done, and nothing later changed it: A year earlier, in November 2025, CAISO curtailed 28,933 MWh of wind and solar power.",
+   "url": "https://www.caiso.com/documents/monthly-renewables-performance-report-november-2025.html",
+   "said": "28933MWh Nov Wind and Solar Energy Curtailed"
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-04: CAISO curtailed 1,415,500 MWh of wind and solar power in April 2026, 1,305,200 MWh of it solar, and prices were below zero in 28.26% of its five-minute intervals that month.",
+   "url": "https://www.caiso.com/documents/monthly-renewables-performance-report-april-2026.html",
+   "said": "1305200MWh Apr Solar Energy Curtailed ... 28.26% Percent of 5-min Intervals with Negative Prices ... 1415500MWh Apr Wind and Solar Energy Curtailed"
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"CAISO curtailed 1,415,500 MWh of wind and solar power in April 2026, 1,305,200 MWh of it solar, and prices were below zero in 28.26% of its five-minute intervals that month.\" is done, and nothing later changed it: In April 2025 CAISO curtailed 738,190 MWh, and prices were below zero in 15.66% of the intervals.",
+   "url": "https://www.caiso.com/documents/monthly-renewables-performance-report-april-2025.html",
+   "said": "15.66% Percent of 5-min Intervals with Negative Prices ... 738190MWh Apr Wind and Solar Energy Curtailed"
+  },
+  {
+   "id": "e10",
+   "claim": "on 2025-05-31: CAISO's curtailment report put the wind and solar power curtailed from January to May 2025 at 2,741,671 MWh: 2,189,006 MWh was cut by market dispatch to relieve local congestion and 551,380 MWh because of oversupply across the whole system.",
+   "url": "https://www.caiso.com/documents/windsolarcurtailmentreport.pdf",
+   "said": "Wind and Solar Curtailment May 31, 2025 ... Economic - Local: Market dispatch of generators with economic bids to mitigate local congestion ... Economic - System: Market dispatch of generators with economic bids to mitigate system- wide oversupply ... TYPE YTD CURTAILED MWH - 5/31/2025 LocalEconomic 2,189,006 LocalSelfSchCut 1,284 SystemEconomic 551,380 TOTAL 2,741,671"
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"CAISO's curtailment report put the wind and solar power curtailed from January to May 2025 at 2,741,671 MWh: 2,189,006 MWh was cut by market dispatch to relieve local congestion and 551,380 MWh because of oversupply across the whole system.\" was followed on 2026-09: CAISO's monthly reports still sort curtailment by the same two causes, system-wide conditions and local congestion; in September 2026 curtailment rose from the month before and most of it was solar.",
+   "url": "https://www.caiso.com/content/monthly-market-performance/sep-2026/renewable-resource.html",
+   "said": "by reason: system wide conditions or local congestion. ... The curtailment of renewable energy increased in September 2026 compared to the previous month. Most curtailments continued to be solar."
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-10: CAISO's market monitor reported that prices were below zero in 22 percent of five-minute intervals in the day-ahead market's areas in April to June 2026, against 14 percent a year earlier, and that California's real-time power price averaged USD 16.76 per MWh, down 43 percent.",
+   "url": "https://www.caiso.com/documents/2026-second-quarter-report-on-market-issues-and-performance.pdf",
+   "said": "Average prices 2026 Q2 %∆ (2025) California $16.76 -43% ... For balancing areas participating in the day-ahead market, the frequency of negative prices increased in the three markets. ... in the 5-minute market, it increased from 14 percent to 22 percent."
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"CAISO's market monitor reported that prices were below zero in 22 percent of five-minute intervals in the day-ahead market's areas in April to June 2026, against 14 percent a year earlier, and that California's real-time power price averaged USD 16.76 per MWh, down 43 percent.\" is done, and nothing later changed it: In sunny hours of May and June CAISO's area sent about 300 MW on average to PacifiCorp's western area through the new day-ahead market.",
+   "url": "https://www.caiso.com/documents/2026-second-quarter-report-on-market-issues-and-performance.pdf",
+   "said": "During the high solar production hours between hours-ending 8 and 18, the CAISO balancing area exported on average around 300 MW to PacifiCorp West in the day-ahead market. ... The average volume of EDAM energy transfers across the system was around 670 MW during May and June."
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-10-29: CAISO reported that sales to its neighbors in the real-time Western market avoided 55,204 MWh of renewable curtailment in its area in July to September 2026, after 197,404 MWh in April to June and 80,832 MWh in January to March.",
+   "url": "https://www.westernenergymarkets.com/documents/western-energy-markets-quarterly-benefits-report-q3-2026.pdf",
+   "said": "Prepared by: Market Performance and Advanced Analytics October 29, 2026 ... If not for energy transfers facilitated by the WEIM, some renewable generation located within the ISO would have been curtailed ... 2026 1 80,832 34,596 2 197,404 84,489 3 55,204 23,627"
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"CAISO reported that sales to its neighbors in the real-time Western market avoided 55,204 MWh of renewable curtailment in its area in July to September 2026, after 197,404 MWh in April to June and 80,832 MWh in January to March.\" is done, and nothing later changed it: In the same three quarters of 2025 the figures were 76,015, 112,712 and 33,227 MWh, first quarter to third.",
+   "url": "https://www.westernenergymarkets.com/documents/western-energy-markets-quarterly-benefits-report-q3-2026.pdf",
+   "said": "2025 1 76,015 32,534 2 112,712 48,241 3 33,227 14,221"
+  },
+  {
+   "id": "e13",
+   "claim": "on 2026-07-30: CAISO reported that transfers in its real-time Western market avoided 197,404 MWh of renewable curtailment in its area in April to June 2026, against 112,712 MWh a year earlier.",
+   "url": "https://www.westernenergymarkets.com/documents/western-energy-markets-quarterly-benefits-report-q2-2026.pdf",
+   "said": "July 30, 2026 ... The total avoided renewable curtailment volume in MWh for Q2 2026 was calculated to be 54,020 MWh (April) + 65,105 MWh (May) + 78,278 MWh (June) = 197,404 MWh total. ... 2025 1 76,015 32,534 2 112,712 48,241"
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"CAISO reported that transfers in its real-time Western market avoided 197,404 MWh of renewable curtailment in its area in April to June 2026, against 112,712 MWh a year earlier.\" was followed on 2026-10-29: For July to September 2026 CAISO reported 55,204 MWh avoided, against 33,227 MWh a year earlier.",
+   "url": "https://www.westernenergymarkets.com/documents/western-energy-markets-quarterly-benefits-report-q3-2026.pdf",
+   "said": "The total avoided renewable curtailment volume in MWh for Q3 2026 was calculated to be 17,115 MWh (July) + 6,487 MWh (August) + 31,601 MWh (September) = 55,204 MWh total. ... 2025 1 76,015 32,534 2 112,712 48,241 3 33,227"
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-05-19: The California ISO's Board of Governors approved the 2025-2026 Transmission Plan, which recommends 38 projects at an estimated cost of USD 6.7 billion.",
+   "url": "https://www.caiso.com/about/news/news-releases/iso-board-of-governors-approves-2025-2026-transmission-plan",
+   "said": "05/19/2026 ... Board of Governors today approved the ISO’s 2025-2026 Transmission Plan, recommending 38 infrastructure projects ... More than half the projects - and more than half the $6.7 billion estimated cost - are driven by forecasted load growth."
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"The California ISO's Board of Governors approved the 2025-2026 Transmission Plan, which recommends 38 projects at an estimated cost of USD 6.7 billion.\" was followed on 2026-08-27: CAISO's updated plan models curtailment of 4,634 GWh of wind and solar power in 2035, 2.10% of what the plants could make, and 18,177 GWh in 2040, 6.15%, mainly in areas where the lines are congested.",
+   "url": "https://www.caiso.com/documents/board-approved-2025-2026-transmission-plan.pdf",
+   "said": "Updated-BOARD APPROVED 2025-2026 ISO TRANSMISSION PLAN August 27, 2026 ... Renewable curtailment in this planning cycle's PCM results was mainly observed in the areas where transmission congestion occurred. ... Total 216,228 4,634 220,862 2.10% 277,408 18,177 295,585 6.15%"
+  },
+  {
+   "id": "e15",
+   "claim": "on 2026-09-17: NV Energy signed to join CAISO's Extended Day-Ahead Market in 2028, the 9th Western energy provider to commit; the Los Angeles Department of Water and Power, the Balancing Authority of Northern California, Public Service Company of New Mexico and Turlock Irrigation District join before it, in 2027.",
+   "url": "https://www.caiso.com/about/news/news-releases/nv-energy-signs-agreement-to-join-extended-day-ahead-market",
+   "said": "has become the 9th Western energy provider to commit to joining the new Extended Day-Ahead Market (EDAM) ... NV Energy plans to begin participating in the market in 2028. ... four different entities are joining next year -- Los Angeles Department of Water and Power, Balancing Authority of Northern California, Public Service Company of New Mexico, and Turlock Irrigation District. The Imperial Irrigation District plans to join in 2028, along with BHE Montana."
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"NV Energy signed to join CAISO's Extended Day-Ahead Market in 2028, the 9th Western energy provider to commit; the Los Angeles Department of Water and Power, the Balancing Authority of Northern California, Public Service Company of New Mexico and Turlock Irrigation District join before it, in 2027.\" is still open as of 2026-12-08: CAISO expects nine entities to trade in the market within two years.",
+   "url": "https://www.caiso.com/about/news/energy-matters-blog/california-iso-2026-year-in-review",
+   "said": "NV Energy and BHE Montana signed implementation agreements to start participating in EDAM in 2028. With those additions, EDAM will grow to nine entities exchanging energy across the West over the next two years."
+  },
+  {
+   "id": "e16",
+   "claim": "on 2026-05-01: The California Independent System Operator and PacifiCorp launched the Extended Day-Ahead Market (EDAM).",
+   "url": "https://www.caiso.com/about/news/news-releases/edam-is-live-pacificorp-and-caiso-successfully-launch-new-market-may-1",
+   "said": "05/01/2026 ... The California Independent System Operator (CAISO) and PacifiCorp have successfully launched the Extended Day-Ahead Market (EDAM)."
+  },
+  {
+   "id": "e16.state",
+   "claim": "the event \"The California Independent System Operator and PacifiCorp launched the Extended Day-Ahead Market (EDAM).\" was followed on 2026-09-17: Portland General Electric was next, on 1 October 2026; Los Angeles, Northern California, New Mexico and Turlock join in 2027, and the Imperial Irrigation District, BHE Montana and NV Energy in 2028.",
+   "url": "https://www.caiso.com/about/news/news-releases/nv-energy-signs-agreement-to-join-extended-day-ahead-market",
+   "said": "NV Energy plans to begin participating in the market in 2028. ... Portland General Electric is on track to begin participating October 1, 2026, and four different entities are joining next year -- Los Angeles Department of Water and Power, Balancing Authority of Northern California, Public Service Company of New Mexico, and Turlock Irrigation District. The Imperial Irrigation District plans to join in 2028, along with BHE Montana."
+  },
+  {
+   "id": "e17",
+   "claim": "on 2026-10-01: Portland General Electric, Oregon's largest electric utility, began participating in CAISO's Extended Day-Ahead Market (EDAM).",
+   "url": "https://www.caiso.com/about/news/news-releases/extended-day-ahead-market-expanded-to-include-portland-general-electric",
+   "said": "10/01/2026 ... Portland General Electric (PGE), Oregon's largest electric utility serving nearly one million customers, has officially begun participation in the California Independent System Operator's (ISO) Extended Day-Ahead Market (EDAM)"
+  },
+  {
+   "id": "e17.state",
+   "claim": "the event \"Portland General Electric, Oregon's largest electric utility, began participating in CAISO's Extended Day-Ahead Market (EDAM).\" is done, and nothing later changed it: Portland General Electric trades in the market, which saved its members more than USD 32.7 million in its first five months.",
+   "url": "https://www.caiso.com/about/news/energy-matters-blog/california-iso-2026-year-in-review",
+   "said": "Portland General Electric (PGE) began participating on October 1 ... In its first five months of operation, financial savings for market participants and their customers exceeded $32.7 million."
+  },
+  {
+   "id": "e18",
+   "claim": "on 2026-08-10: BHE Montana signed its implementation agreement and became the eighth balancing authority to commit to the Extended Day-Ahead Market, which it joins in 2028.",
+   "url": "https://www.caiso.com/about/news/news-releases/bhe-montana-becomes-eighth-utility-to-commit-to-the-extended-day-ahead-market",
+   "said": "08/10/2026 ... has formally committed to joining the California ISO-managed Extended Day-Ahead Market (EDAM) in 2028. With the execution of its implementation agreement, BHE Montana becomes the eighth balancing authority to formally commit to participating in EDAM"
+  },
+  {
+   "id": "e18.state",
+   "claim": "the event \"BHE Montana signed its implementation agreement and became the eighth balancing authority to commit to the Extended Day-Ahead Market, which it joins in 2028.\" is still open as of 2026-09-17: It starts in 2028, after four others that join in 2027: Los Angeles, Northern California, New Mexico and Turlock.",
+   "url": "https://www.caiso.com/about/news/news-releases/nv-energy-signs-agreement-to-join-extended-day-ahead-market",
+   "said": "four different entities are joining next year -- Los Angeles Department of Water and Power, Balancing Authority of Northern California, Public Service Company of New Mexico, and Turlock Irrigation District. The Imperial Irrigation District plans to join in 2028, along with BHE Montana."
+  },
+  {
+   "id": "e19",
+   "claim": "on 2026-03-11: Arevon Energy closed USD 920 million of financing for its 300 MW/1,200 MWh Nighthawk battery in Poway, California: USD 482 million of debt arranged by CIBC with ING Capital, NORD/LB, Santander and Zions Bancorporation, USD 169 million of preferred equity from Goldman Sachs Alternatives, and a USD 268 million commitment to buy its tax credits.",
+   "url": "https://arevonenergy.com/news/releases/arevon-closes-920-million-in-financing-for-its-1200-megawatt-hour-nighthawk-energy-storage-project-in-california/",
+   "said": "successfully closed a $920 million financing package for its 300 megawatt (MW)/1,200 megawatt-hour (MWh) Nighthawk Energy Storage Project, currently under construction in Poway, California. The financing package includes a $482 million debt facility arranged by CIBC as Left Lead Arranger, alongside ING Capital LLC, NORD/LB, Santander, and Zions Bancorporation; a $169 million preferred equity investment structured to simplify the monetization of tax credits with Goldman Sachs Alternatives; and a $268 million tax credit transfer commitment with a corporate purchaser."
+  },
+  {
+   "id": "e19.state",
+   "claim": "the event \"Arevon Energy closed USD 920 million of financing for its 300 MW/1,200 MWh Nighthawk battery in Poway, California: USD 482 million of debt arranged by CIBC with ING Capital, NORD/LB, Santander and Zions Bancorporation, USD 169 million of preferred equity from Goldman Sachs Alternatives, and a USD 268 million commitment to buy its tax credits.\" was followed on 2026-08-12: Arevon announced that Nighthawk is operational.",
+   "url": "https://arevonenergy.com/news/releases/arevons-300-megawatt-nighthawk-energy-storage-project-is-operational-in-poway-california/",
+   "said": "(August 12, 2026) - Arevon Energy, Inc., a leading American energy developer, owner, and operator, today announced that its 300 megawatt (MW)/1,200 megawatt-hour Nighthawk Energy Storage Project in Poway, California, is operational."
+  },
+  {
+   "id": "e20",
+   "claim": "on 2026-12-15: Arevon Energy closed approximately USD 566 million of financing for its 250 MW/1,000 MWh Cormorant battery in Daly City, California, arranged by CIBC, Credit Agricole CIB, Intesa Sanpaolo and National Bank of Canada: a USD 202.5 million construction and term loan, two bridge loans of USD 149.4 million and USD 174.8 million, and a USD 39.5 million letter of credit facility.",
+   "url": "https://arevonenergy.com/news/releases/arevon-closes-566-million-in-financing-for-its-1000-megawatt-hour-cormorant-energy-storage-project-in-california/",
+   "said": "announced the closing of approximately $566 million in financing for its 250 megawatt/1,000 megawatt-hour Cormorant Energy Storage Project, currently under construction in Daly City, California. The financing package funds construction through completion and includes a $202.5 million construction-to-term loan, a $149.4 million tax equity bridge loan, a $174.8 million tax credit bridge loan, and a $39.5 million letter of credit facility. ... Canadian Imperial Bank of Commerce (CIBC), Crédit Agricole CIB, Intesa Sanpaolo, and National Bank of Canada served as Coordinating Lead Arrangers."
+  },
+  {
+   "id": "e20.state",
+   "claim": "the event \"Arevon Energy closed approximately USD 566 million of financing for its 250 MW/1,000 MWh Cormorant battery in Daly City, California, arranged by CIBC, Credit Agricole CIB, Intesa Sanpaolo and National Bank of Canada: a USD 202.5 million construction and term loan, two bridge loans of USD 149.4 million and USD 174.8 million, and a USD 39.5 million letter of credit facility.\" is done, and nothing later changed it: The money covers construction to completion; MCE buys from the battery under a long-term agreement.",
+   "url": "https://arevonenergy.com/news/releases/arevon-closes-566-million-in-financing-for-its-1000-megawatt-hour-cormorant-energy-storage-project-in-california/",
+   "said": "The financing package funds construction through completion ... Cormorant is under a long-term offtake agreement with MCE."
+  },
+  {
+   "id": "e21",
+   "claim": "on 2026-03-10: Alphabet, Google's parent, bought the renewable energy developer Intersect for USD 5.9 billion, after purchase price adjustments.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm",
+   "said": "On March 10, 2026, we completed our acquisition of Intersect, a developer of renewable energy, for $5.9 billion, after purchase price adjustments."
+  },
+  {
+   "id": "e21.state",
+   "claim": "the event \"Alphabet, Google's parent, bought the renewable energy developer Intersect for USD 5.9 billion, after purchase price adjustments.\" is done, and nothing later changed it: The purchase is complete and Intersect is in Alphabet's accounts.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm",
+   "said": "Following the close of the acquisition, the financial results are included in our consolidated financial statements and are allocated to our segments."
+  },
+  {
+   "id": "e22",
+   "claim": "on 2026-03-31: Emerald AI, whose software makes the power use of data centers flexible, raised USD 25 million in a strategic round from Nvidia and others.",
+   "url": "https://www.emeraldai.co/news",
+   "said": "Emerald AI raises $25 million from Nvidia and others to build a fast pass for data centers connecting to the grid Fortune's Jordan Blum covers Emerald AI's $25 million strategic funding round and our partnership with NVIDIA to accelerate how AI factories connect to the grid. March 31, 2026"
+  },
+  {
+   "id": "e22.state",
+   "claim": "the event \"Emerald AI, whose software makes the power use of data centers flexible, raised USD 25 million in a strategic round from Nvidia and others.\" was followed on 2026-08-25: The company was valued at USD 1.05 billion five months later.",
+   "url": "https://www.emeraldai.co/news",
+   "said": "Emerald AI, now valued at $1.05 billion, uses software to keep power demand at the computing facilities from getting out of control. August 25, 2026"
+  },
+  {
+   "id": "e23",
+   "claim": "on 2026-08-06: Hydrostor signed a 60 MW agreement with Clean Energy Alliance, a community power supplier in San Diego County, for its Willow Rock compressed air project in Kern County, California, which would store excess solar power and give it back when demand is highest.",
+   "url": "https://hydrostor.ca/willowrockenergystoragecenterofftakeagreementcea/",
+   "said": "the Willow Rock Energy Storage Center has signed a 60 megawatt (MW) offtake agreement with Clean Energy Alliance (CEA), a community choice aggregator based in San Diego County. ... Long-duration energy storage allows us to capture excess solar energy during peak production and discharge it when regional demand is highest"
+  },
+  {
+   "id": "e23.state",
+   "claim": "the event \"Hydrostor signed a 60 MW agreement with Clean Energy Alliance, a community power supplier in San Diego County, for its Willow Rock compressed air project in Kern County, California, which would store excess solar power and give it back when demand is highest.\" is still open as of 2026-11-12: Hydrostor has started work at the site of the 500 MW Willow Rock project, and puts the cost of a plant of its kind at USD 2 billion.",
+   "url": "https://hydrostor.ca/from-proven-components-to-bankable-projects/",
+   "said": "An A-CAES facility is a massive $2 billion project ... our flagship 500 MW A-CAES facility located in Kern County, California, where we've already started work."
+  },
+  {
+   "id": "e24",
+   "claim": "on 2026-08-12: Hydrostor, developer of the Willow Rock compressed air storage project, secured a USD 230 million equity investment that includes a convertible note from Canada Growth Fund, Goldman Sachs Alternatives and CPP Investments.",
+   "url": "https://hydrostor.ca/hydrostor-secures-230-million-to-progress-advanced-compressed-air-energy-storage-projects/",
+   "said": "AUGUST 12, 2026 - Hydrostor, a global long-duration energy storage (LDES) developer and operator, has secured a $230 million USD equity investment, including previously announced funding from a convertible note that had been committed from Canada Growth Fund Inc. (“CGF”), Goldman Sachs Alternatives (“Goldman Sachs”), and Canada Pension Plan Investment Board (“CPP Investments”). ... Hydrostor’s flagship U.S. project, the Willow Rock Energy Storage Center"
+  },
+  {
+   "id": "e24.state",
+   "claim": "the event \"Hydrostor, developer of the Willow Rock compressed air storage project, secured a USD 230 million equity investment that includes a convertible note from Canada Growth Fund, Goldman Sachs Alternatives and CPP Investments.\" is still open as of 2026-08-12: The money is to carry the 500 MW Willow Rock project to financial close, which Hydrostor planned, with the start of building, before the end of 2026.",
+   "url": "https://hydrostor.ca/hydrostor-secures-230-million-to-progress-advanced-compressed-air-energy-storage-projects/",
+   "said": "will propel Hydrostor's flagship U.S. project, the Willow Rock Energy Storage Center, to financial close later this year. ... The 500 MW Willow Rock Energy Storage Center, Hydrostor's flagship project in the U.S., has received the necessary permits for development and plans to break ground later this year."
+  },
+  {
+   "id": "e25",
+   "claim": "on 2026-03-05: The California Public Utilities Commission issued Decision 26-02-057, adopted on 26 February 2026, under which 1,500 MW of the 6,000 MW that electricity providers must buy has to come from storage that lasts eight hours or more or from plants that can run at any hour.",
+   "url": "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF",
+   "said": "Decision 26-02-057 February 26, 2026 ... at least one-quarter of each LSE's procurement used to satisfy the requirements of this decision come from either long-duration storage ... resources (eight hours or more in curation) or clean firm resources (with a capacity factor of at least 80 percent and not use-limited) ... This means that collectively a total of 1,500 MW NQC of the 6,000 MW NQC required to be procured by this decision must come from either LDES or clean firm resources"
+  },
+  {
+   "id": "e25.state",
+   "claim": "the event \"The California Public Utilities Commission issued Decision 26-02-057, adopted on 26 February 2026, under which 1,500 MW of the 6,000 MW that electricity providers must buy has to come from storage that lasts eight hours or more or from plants that can run at any hour.\" is done, and nothing later changed it: The order stands: the Governor's account of 21 December 2026 tells it as the state's rule for 2029 to 2032.",
+   "url": "https://www.gov.ca.gov/2026/12/21/governor-newsom-delivers-californias-biggest-year-ever-for-clean-energy-8000-megawatts-added-as-pollution-falls-and-the-economy-grows/",
+   "said": "in February, the CPUC ordered new clean energy and storage for 2029-2032, with at least 25% coming from clean firm and/or long-duration energy storage resources."
+  },
+  {
+   "id": "e26",
+   "claim": "on 2026-06-24: Sunrun, Tesla and Renew Home, now Everyday Electric, agreed to offer data centers and utilities more than 16 GW of flexible capacity from home batteries, thermostats and other devices.",
+   "url": "https://www.everydayelectric.com/news/sunrun-renew-home-and-tesla-team-up-to-deliver-more-than-16-gigawatts-of-power",
+   "said": "Sunrun (Nasdaq: RUN), Renew Home, and Tesla (Nasdaq: TSLA), today announced an agreement to deliver more than 16 gigawatts1 of flexible energy capacity to hyperscalers and utilities. ... The combined 16-gigawatt resource draws dispatchable capacity from hundreds of thousands of home battery systems operated by Sunrun and Tesla, alongside flexible peak capacity from more than 8 million smart thermostats and devices managed by Renew Home."
+  },
+  {
+   "id": "e26.state",
+   "claim": "the event \"Sunrun, Tesla and Renew Home, now Everyday Electric, agreed to offer data centers and utilities more than 16 GW of flexible capacity from home batteries, thermostats and other devices.\" was followed on 2026-10-06: Renew Home took the name Everyday Electric and bought Smartcar, whose platform connects electric cars.",
+   "url": "https://www.everydayelectric.com/news/everyday-electric-acquires-smartcar-extending-its-energy-solutions-and-savings-to-electric-vehicles",
+   "said": "Everyday Electric, formerly Renew Home, today announced that it has acquired Smartcar, a connected-vehicle platform"
+  },
+  {
+   "id": "e27",
+   "claim": "on 2026-10-06: Everyday Electric, formerly Renew Home, bought Smartcar, a platform that connects electric cars, to add their charging to the thermostats it shifts in use.",
+   "url": "https://www.everydayelectric.com/news/everyday-electric-acquires-smartcar-extending-its-energy-solutions-and-savings-to-electric-vehicles",
+   "said": "Everyday Electric, formerly Renew Home, today announced that it has acquired Smartcar, a connected-vehicle platform, extending the company's energy solutions beyond thermostats. ... that capability supports simplified customer savings and managed charging"
+  },
+  {
+   "id": "e27.state",
+   "claim": "the event \"Everyday Electric, formerly Renew Home, bought Smartcar, a platform that connects electric cars, to add their charging to the thermostats it shifts in use.\" is done, and nothing later changed it: The purchase is made, and Smartcar's team and platform join Everyday Electric.",
+   "url": "https://www.everydayelectric.com/news/everyday-electric-acquires-smartcar-extending-its-energy-solutions-and-savings-to-electric-vehicles",
+   "said": "today announced that it has acquired Smartcar ... Smartcar's platform and team will join Everyday Electric."
+  },
+  {
+   "id": "e28",
+   "claim": "on 2026-11-13: Black Hills Corporation closed its all-stock merger with NorthWestern Energy Group and took the name Bright Horizon Energy Corporation.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1130464/000110465926127601/tm2629827d1_8k.htm",
+   "said": "Effective November 13, 2026 (the \"Closing Date\"), Bright Horizon Energy Corporation, a South Dakota corporation formerly known as Black Hills Corporation (\"Bright Horizon\" or the \"Company\"), completed its previously announced all-stock merger with NorthWestern Energy Group, Inc."
+  },
+  {
+   "id": "e28.state",
+   "claim": "the event \"Black Hills Corporation closed its all-stock merger with NorthWestern Energy Group and took the name Bright Horizon Energy Corporation.\" is done, and nothing later changed it: The merger is complete, and NorthWestern is a wholly owned subsidiary.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1130464/000110465926127601/tm2629827d1_8k.htm",
+   "said": "with NorthWestern continuing as the surviving entity and a direct wholly owned subsidiary of the Company"
+  },
+  {
+   "id": "e29",
+   "claim": "on 2026-09-08: The U.S. Environmental Protection Agency announced the start of the final phase of battery cleanup at Vistra's Moss Landing battery storage facility in California after the January 2025 fire, and expects battery removal and demolition to be completed in mid-2027.",
+   "url": "https://www.epa.gov/newsreleases/epa-begins-final-phase-post-fire-battery-cleanup-moss-landing",
+   "said": "(Sept. 8, 2026) - Today, U.S. Environmental Protection Agency (EPA) is announcing the start of the final phase of battery cleanup at Vistra’s battery energy storage facility in Moss Landing, California, following the January 2025 fire at the facility. ... Based on current projections, EPA anticipates the battery removal process and building demolition will be completed in mid-2027."
+  },
+  {
+   "id": "e29.state",
+   "claim": "the event \"The U.S. Environmental Protection Agency announced the start of the final phase of battery cleanup at Vistra's Moss Landing battery storage facility in California after the January 2025 fire, and expects battery removal and demolition to be completed in mid-2027.\" is still open as of 2026-11-30: On 18 September 2026 damaged batteries in the building caught fire again: an estimated 1,300 modules burned, against around 56,000 in January 2025, and no one was hurt. The intact batteries left after it, about 1,200, have been removed.",
+   "url": "https://www.epa.gov/ca/moss-landing-vistra-battery-fire-updates",
+   "said": "All intact batteries that remained in the Moss Landing 300 building after the September 18 fire (about 1,200) have been removed ... a portion of the damaged batteries remaining in the fire-impacted Moss Landing 300 building caught on fire. ... No injuries were reported. ... it is estimated that 1,300 battery modules burned, while during the January 2025 fire, around 56,000 battery modules burned."
+  },
+  {
+   "id": "e30",
+   "claim": "on 2026-08-10: The Federal Energy Regulatory Commission accepted, in Docket No. ER26-2789-000, CAISO's two new settlement charges, which let the Regional Organization for Western Energy recover from market participants the cost of a start-up loan of up to USD 8.5 million.",
+   "url": "https://www.caiso.com/documents/aug-10-2026-order-accepting-tariff-revisions-regional-organization-for-western-energy-er26-2789.pdf",
+   "said": "Docket No. ER26-2789-000 ORDER ACCEPTING TARIFF REVISIONS (Issued August 10, 2026) ... to establish two new settlement charges which will enable start-up debt financing for the Regional Organization for Western Energy (ROWE). In this order, we accept CAISO’s proposed revisions ... not to exceed a principal amount of $8.5 million ... to enable ROWE to recover from market participants the cost of its loan"
+  },
+  {
+   "id": "e30.state",
+   "claim": "the event \"The Federal Energy Regulatory Commission accepted, in Docket No. ER26-2789-000, CAISO's two new settlement charges, which let the Regional Organization for Western Energy recover from market participants the cost of a start-up loan of up to USD 8.5 million.\" is done, and nothing later changed it: The revisions are accepted and take effect on 1 January 2028.",
+   "url": "https://www.caiso.com/documents/aug-10-2026-order-accepting-tariff-revisions-regional-organization-for-western-energy-er26-2789.pdf",
+   "said": "CAISO’s proposal is hereby accepted, effective January 1, 2028"
+  },
+  {
+   "id": "e31",
+   "claim": "on 2026-06-17: The Interior Department and the other defendants filed a notice of appeal of the Massachusetts federal court's preliminary injunction against their wind and solar permitting policies, and of its order refusing to dismiss the case.",
+   "url": "https://www.climatecasechart.com/collections/renew-northeast-v-u-s-department-of-the-interior_56e8",
+   "said": "Challenge to federal agency actions disfavoring development of renewable energy facilities on public and private lands. ... United States District Court for the District of Massachusetts (D. Mass.) ... 06/17/2026 Renew Northeast v. U.S. Department of the Interior - notice of appeal Notice of appeal filed by defendants. The defendants filed a notice of appeal of the preliminary injunction and the order denying dismissal."
+  },
+  {
+   "id": "e31.state",
+   "claim": "the event \"The Interior Department and the other defendants filed a notice of appeal of the Massachusetts federal court's preliminary injunction against their wind and solar permitting policies, and of its order refusing to dismiss the case.\" is still open as of 2026-07-08: The Congressional Research Service reports that the department's appeal is before the First Circuit; no ruling on it was found.",
+   "url": "https://www.everycrsreport.com/files/2026-07-08_LSB11453_afa9be2acec0d104421816036f6303f9e4a86cca.html",
+   "said": "July 8, 2026 (LSB11453) ... DOI has appealed the ruling to the U.S. Court of Appeals for the First Circuit."
+  },
+  {
+   "id": "e32",
+   "claim": "on 2026-09-30: CAISO and Southwest Power Pool gave the Federal Energy Regulatory Commission a joint report on how their two Western markets will work side by side where they meet.",
+   "url": "https://www.caiso.com/documents/sep-30-2026-joint-report-of-the-california-independent-system-operator-corporation-and-southwest-power-pool-inc-ad26-10.pdf",
+   "said": "The California Independent System Operator Corporation (CAISO) and Southwest Power Pool, Inc. (SPP) submit this joint report ... The parties have identified six near-term objectives ... Enhancing education and training on market protocols ... Enhancing data sharing ... Maintaining enhanced full network model alignment ... Developing a framework for jointly impacted constraint management ... Dated: September 30, 2026"
+  },
+  {
+   "id": "e32.state",
+   "claim": "the event \"CAISO and Southwest Power Pool gave the Federal Energy Regulatory Commission a joint report on how their two Western markets will work side by side where they meet.\" is still open as of 2026-10-22: The two operators plan more workshops on it in 2027.",
+   "url": "https://www.caiso.com/documents/presentation-joint-market-seams-workshop-oct-22-2026.pdf",
+   "said": "Joint Market Seams Workshop Western Electricity Coordinating Council (WECC), Salt Lake City, UT Workshop #4 October 22, 2026 ... Written comments are due by end of day Nov. 5, 2026. • Next meeting: The California ISO and Southwest Power Pool are planning to continue the Joint Market Seams Workshops in 2027."
+  },
+  {
+   "id": "e33",
+   "claim": "on 2026-08-07: The California Energy Commission reported that California's battery storage capacity is 21,112 MW, an increase of more than 2,500% in seven and a half years.",
+   "url": "https://www.energy.ca.gov/news/2026-08/california-surpasses-21000-megawatts-battery-resources-supporting-states",
+   "said": "For Immediate Release: August 7, 2026 ... Today, total battery storage capacity is 21,112 MW, an increase of more than 2,500% in just seven and a half years."
+  },
+  {
+   "id": "e33.state",
+   "claim": "the event \"The California Energy Commission reported that California's battery storage capacity is 21,112 MW, an increase of more than 2,500% in seven and a half years.\" was followed on 2026-12-21: The Governor of California put the battery fleet at more than 23,000 MW by mid-2026.",
+   "url": "https://www.gov.ca.gov/2026/12/21/governor-newsom-delivers-californias-biggest-year-ever-for-clean-energy-8000-megawatts-added-as-pollution-falls-and-the-economy-grows/",
+   "said": "growing from less than 700 MW at the start of 2019 to more than 23,000 MW by mid-2026"
+  }
+ ]
+}
