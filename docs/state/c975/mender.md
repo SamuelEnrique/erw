@@ -26,3 +26,14 @@ press only, and which faults of the verdicts are not the store's (the writing, a
 
 Go straight to pages: the shared web search allowance is probably spent. Scratch files in a folder of your own. Change no code and
 no other file; no commit, no push; never rm with a wildcard.
+
+## Added at 23:36 on 21 December, from the first ten verdicts
+
+- **The larger fact on the same page.** Seven of ten readers found, on a page the report itself cites, a fact that outweighs the
+  one taken: the exemptions beside a charge, the largest claim beside a small one, the loads already running inside a total, a
+  passed retest beside two failures. For every page behind a rank 1 event and every page the verdicts name, read on past the
+  passage. When the page qualifies, exceeds or reverses the cell, write the cell again with it.
+- A total states what it counts when a reader could take it for something else.
+- A subsidiary or a project company that did raise money from outside in the span has that as its round, not "no round
+  applies".
+- A deal's amount is its whole price. The part paid in cash is said beside it.
