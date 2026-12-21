@@ -1,0 +1,366 @@
+{
+ "by": "second reader, lng v2",
+ "day": "2026-12-21",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.round": {
+   "mark": "right",
+   "why": "The page adds that the investment is subject to usual and customary conditions; the full press release could not be opened, so whether it is debt or equity stays unsaid."
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.round": {
+   "mark": "wrong",
+   "why": "Not the latest and not Glenfarne's own: the Danaos money of 20 January 2026 goes into its affiliate Glenfarne Alaska Partners LLC, and if a project's money counts, Glenfarne announced a later and larger one on 13 July 2026, USD 500 million led by HPS Investment Partners for Texas LNG (texaslng.com news page)."
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.owner": {
+   "mark": "right",
+   "why": "DOE's letter of 16 October 2026 repeats the 22.8%; no later change is listed by DOE to 23 November 2026."
+  },
+  "c6.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.role": {
+   "mark": "right",
+   "why": "The press release of 15 May 2026 says 31% for the total; the two later filings with DOE say 33.1%."
+  },
+  "c7.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.role": {
+   "mark": "right",
+   "why": "The joint venture that would give TotalEnergies 25% of Train 6 (17 December 2026) is agreed but not formed."
+  },
+  "c12.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c13.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c14.role": {
+   "mark": "right",
+   "why": "The page does not name Texas; Golden Pass's own site does (Sabine Pass, Texas)."
+  },
+  "c15.owner": {
+   "mark": "right",
+   "why": "Woodside's 60% is held through Louisiana LNG LLC, in which Williams has 10%, as p4 says; the stakes stand unchanged in Woodside's papers of 21 October and 5 November 2026."
+  },
+  "p1": {
+   "mark": "wrong",
+   "why": "The list of owners is not whole: the page speaks only of XRG's stakes and of the vehicle that sold to it. DOE's letter of 26 January 2026 (energy.gov, Rio Grande LNG 2026 CIC Response Letter) gives Train 4 as NextDecade 40%, a Global Infrastructure Partners vehicle 50% and TotalEnergies 10%, Train 5 as NextDecade 50% and a GIP vehicle 50%, and a GIP vehicle at least 46.12% of the economic interest in Trains 1 to 3; NextDecade's 10-K for 2025 also names GIC and Mubadala. The claim gives NextDecade as owner with unnamed partners and shares for XRG alone, the smallest part."
+  },
+  "p2": {
+   "mark": "right",
+   "why": ""
+  },
+  "p3": {
+   "mark": "right",
+   "why": ""
+  },
+  "p4": {
+   "mark": "right",
+   "why": "Unchanged in Woodside's papers of 21 October and 5 November 2026."
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": "No later release stands in the newsrooms of AGDC or Alaska LNG."
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": "The release day, 8 December 2026, is on EIA's outlook page."
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "wrong",
+   "why": "The day is not the page's: the 10-Q is signed 28 October 2026 and reached EDGAR that day (17:36), not 29 October. The figures are right but were not new then: the 10-K for 2025 and the 10-Q of June 2026 already give USD 18.0 billion, 6.7 billion and 6.7 billion."
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": "The page's own day is 28 October 2026, a day before the one given."
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": "Still so in Woodside's papers of 5 November 2026: 32% complete, first LNG in 2029."
+  },
+  "e20": {
+   "mark": "right",
+   "why": "The release itself says only 'Today'; it reached EDGAR on 13 March 2026."
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e25": {
+   "mark": "right",
+   "why": ""
+  },
+  "e25.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26.state": {
+   "mark": "wrong",
+   "why": "Overtaken: Cheniere's 8-K of 17 November 2026 (sec.gov/Archives/edgar/data/3570/000119312526465510/d169303d8k.htm) says it closed the sale of the USD 1.2 billion of 5.800% Senior Notes due 2037 that day, so the event is done, not open."
+  },
+  "e27": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e28": {
+   "mark": "right",
+   "why": ""
+  },
+  "e28.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29.state": {
+   "mark": "right",
+   "why": "The page's own day is 28 October 2026, a day before the one given."
+  },
+  "e30.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e31": {
+   "mark": "right",
+   "why": ""
+  },
+  "e31.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e32": {
+   "mark": "right",
+   "why": ""
+  },
+  "e32.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

@@ -15,13 +15,13 @@
    "id": "erw:eia_biofuels_supply_monthly|eia_biofuels_supply:M_EPOORDO_YNP_NUS_MBBL|biofuels_plant_net_production",
    "title": "Renewable diesel made at US biofuels plants in the month (EIA)",
    "measure": "renewable diesel made in the US",
-   "what": "Net output of renewable diesel at US renewable fuels plants in the month, in thousand barrels, from January 2021. Imported fuel is not in it."
+   "what": "Net output of renewable diesel at US renewable fuels plants in the month, in thousand barrels, from January 2021. Imported fuel is not in it; fuel made here and later exported is. Renewable jet fuel is not in it. It is a volume of fuel in barrels, and cannot be set against EPA's volumes, which are in credits (RINs)."
   },
   {
    "id": "erw:eia_biofuels_supply_monthly|eia_biofuels_supply:M_EPOORDB_YNP_NUS_MBBL|biofuels_plant_net_production",
    "title": "Biodiesel made at US biofuels plants in the month (EIA)",
    "measure": "biodiesel made in the US",
-   "what": "Net output of biodiesel at US renewable fuels plants in the month, in thousand barrels, from January 2011. Imported fuel is not in it."
+   "what": "Net output of biodiesel at US renewable fuels plants in the month, in thousand barrels, from January 2011. Imported fuel is not in it; fuel made here and later exported is. It is a volume of fuel in barrels, and cannot be set against EPA's volumes, which are in credits (RINs)."
   },
   {
    "id": "erw:epa_rfs_rins_monthly|epa_rfs:d4|rins_generated",

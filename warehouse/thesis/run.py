@@ -5165,6 +5165,9 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             # chain 905 (both readers of storage try 2: "Expanded debt facility, USD 325 million, June 2026, with Nuveen Energy
             # Infrastructure Credit, ..." in the Companies row, "not disclosed" in its Capital row): ", with" and a name is a lead too
             lead = re.search(r"(?:\b(?:(?:co-)?led by|from|with investors including)|,\s+with(?= [A-Z])) ((?:\b[A-Z]\.|\b(?:Inc|Co|Corp|Ltd|Jr|St)\.|[^.;])+)", got)
+            by_ = re.search(r", (arranged by [^.;]+)$", got)      # chain 975 (EV: WattUp's facility, "arranged by Founders First Advisory", once "from arranged by")
+            if not lead and by_ and not isinstance(row["investors"], str):
+                row["investors"] = by_.group(1).strip()
             if lead and not isinstance(row["investors"], str):
                 row["investors"] = lead.group(1).strip()
                 log(f"    capital {row['company']}: its investors from the company's confirmed round ({row['investors'][:60]!r})")

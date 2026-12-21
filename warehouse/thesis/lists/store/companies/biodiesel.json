@@ -86,19 +86,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Refiner with half of the Diamond Green Diesel venture; its Renewable Diesel segment, which counts the whole venture and not only Valero's half, earned USD 353 million of operating income in the third quarter of 2026",
+    "value": "Refiner with half of the Diamond Green Diesel venture. Its Renewable Diesel segment, which counts the whole venture and not only Valero's half, earned USD 353 million of operating income in the third quarter of 2026, after a loss of USD 28 million a year before, and its margin was USD 1.62 a gallon sold against USD 0.50.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1035002/000162828026066795/a9302026exh9901earningsrel.htm"
     ],
-    "said": "The Renewable Diesel segment, which consists of the Diamond Green Diesel joint venture (DGD), reported operating income of $353 million for the third quarter of 2026 ... We are a 50 percent joint venture member in DGD and we consolidate DGD’s financial statements.",
+    "said": "The Renewable Diesel segment, which consists of the Diamond Green Diesel joint venture (DGD), reported operating income of $353 million for the third quarter of 2026, compared to an ... operating loss of $28 million for the third quarter of 2025. ... Valero is a joint venture member in Diamond Green Diesel Holdings LLC ... Renewable Diesel margin per gallon of sales $ 1.62 $ 0.50 $ 1.81 $ 0.26",
     "publisher": "Valero Energy",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, biodiesel 2",
+     "by": "second reader, biodiesel_v1",
      "day": "2026-12-21"
     },
-    "as_of": "2026-09-30",
-    "part": "renewable diesel plants"
+    "as_of": "2026-09-30"
    }
   },
   {
@@ -128,19 +127,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Collects and renders animal by-products and fats, and owns half of Diamond Green Diesel, which sold 314.9 million gallons in the third quarter of 2026",
+    "value": "Collects and renders animal by-products and fats, and owns half of Diamond Green Diesel, which sold 314.9 million gallons in the third quarter of 2026 and earned USD 1.30 a gallon of adjusted EBITDA by Darling's own reckoning, or USD 1.59 a gallon over the first nine months.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/916540/000091654026000025/exh991-pressrelease102226.htm"
     ],
-    "said": "DGD sold/shipped 314.9 million gallons ... Diamond Green Diesel (DGD) is a 50/50 joint venture between Darling Ingredients Inc. and Valero Energy Corporation. ... takes material from the animal agriculture and food industries, and transforms them into valuable ingredients that nourish people, feed animals and crops, and fuel the world with renewable energy",
+    "said": "In the three months ended Sept. 30, 2026, DGD sold/shipped 314.9 million gallons of renewable fuels. ... As determined on a stand-alone basis by Darling Ingredients, DGD Adjusted EBITDA per gallon for the three months ended Sept. 30, 2026, was $1.30. As determined on a stand-alone basis by Darling Ingredients, DGD Adjusted EBITDA per gallon for the nine months ended Sept. 30, 2026, was $1.59. ... then multiplying by 50% to get Darling’s Share of DGD’s Adjusted EBITDA",
     "publisher": "Darling Ingredients",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, biodiesel 1",
+     "by": "second reader, biodiesel_v1",
      "day": "2026-12-21"
     },
-    "as_of": "2026-10-22",
-    "part": "feedstock and oilseed crushing"
+    "as_of": "2026-10-22"
    }
   },
   {
@@ -170,19 +168,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Refiner that makes about 50,000 barrels a day of renewable fuels at its Rodeo complex in California",
+    "value": "Refiner that makes renewable fuels at its Rodeo complex in California and at its Humber refinery in the UK, 47 thousand barrels a day at the two together in the third quarter of 2026. The segment earned USD 191 million before tax in that quarter, after a loss of USD 43 million a year before.",
     "pages": [
-     "https://www.phillips66.com/renewable-fuels/"
+     "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000037/psx-20260930.htm"
     ],
-    "said": "Currently we are producing ~50,000 BPD of renewable fuels at our Rodeo Renewable Energy Complex",
+    "said": "Income (Loss) Before Income Taxes $ 191 (43) 694 (361) Thousands of Barrels Daily Operating Statistics Total Renewable Fuels Produced 47 36 47 40 ... The Renewable Fuels segment processes renewable feedstocks into renewable products at the Rodeo Complex and at our Humber Refinery.",
     "publisher": "Phillips 66",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, biodiesel 1",
+     "by": "second reader, biodiesel_v1",
      "day": "2026-12-21"
     },
-    "as_of": "2026-12-21",
-    "part": "renewable diesel plants"
+    "as_of": "2026-09-30"
    }
   },
   {
@@ -263,19 +260,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Venture of Marathon Petroleum and Neste whose plant at Martinez, California, can make 730 million gallons of renewable diesel a year and reached full capacity in late 2024",
+    "value": "Venture of Marathon Petroleum and Neste whose plant at Martinez, California, can make 730 million gallons of renewable diesel a year. The fuel earns federal RIN credits, the 45Z tax credit and, when sold in California or a like market, low-carbon fuel credits.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000009/mpc-20251231.htm"
     ],
-    "said": "is a partnership structured as a 50/50 joint venture with Neste Corporation to refine renewable feedstocks into renewable diesel. The Martinez Renewables facility, which has the capacity to produce 730 million gallons per year including pretreatment capabilities, reached full capacity in late 2024. ... The Martinez, California renewable diesel facility has the capacity to produce 730 million gallons per year.",
+    "said": "a partnership structured as a 50/50 joint venture with Neste Corporation to refine renewable feedstocks into renewable diesel. The Martinez Renewables facility, which has the capacity to produce 730 million gallons per year including pretreatment capabilities, reached full capacity in late 2024. The produced renewable diesel generates federal RINs, 45Z tax credits and LCFS credits when sold in California or similar markets.",
     "publisher": "Marathon Petroleum",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, biodiesel 2",
+     "by": "second reader, biodiesel_v1",
      "day": "2026-12-21"
     },
-    "as_of": "2025-12-31",
-    "part": "renewable diesel plants"
+    "as_of": "2025-12-31"
    }
   },
   {
@@ -305,19 +301,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Refiner with renewable diesel units at three sites, 380 million gallons a year of capacity together",
+    "value": "Refiner that makes renewable diesel at two sites in Wyoming and one in New Mexico. Its Renewables segment sold 63 million gallons in the third quarter of 2026 and earned USD 123 million before interest and tax, after a loss of USD 55 million a year before.",
     "pages": [
-     "https://www.hfsinclair.com/operations/facilities/default.aspx"
+     "https://www.sec.gov/Archives/edgar/data/1915657/000191565726000071/dinoex99109-30x2026.htm"
     ],
-    "said": "Three of these refineries also produce renewable diesel, with a capacity of 380 million gallons annually.",
+    "said": "Renewables segment income before interest and income taxes was $123 million for the third quarter of 2026 compared to a loss of $55 million for the third quarter of 2025. ... Total sales volumes were 63 million gallons for the third quarter of 2026 compared to 57 million gallons for the third quarter of 2025. ... HF Sinclair produces renewable diesel at two of its facilities in Wyoming and also at its facility in New Mexico.",
     "publisher": "HF Sinclair",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, biodiesel 1",
+     "by": "second reader, biodiesel_v1",
      "day": "2026-12-21"
     },
-    "as_of": "2026-12-21",
-    "part": "renewable diesel plants"
+    "as_of": "2026-09-30"
    }
   },
   {
@@ -356,19 +351,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Makes biodiesel and renewable diesel; it produced 408 million gallons of the two in 2023",
+    "value": "Chevron's biofuels business. At the end of 2025 Chevron had 11 biofuel refineries in the US and Germany: eight making biodiesel, one making renewable diesel and two idle. The Geismar, Louisiana, renewable diesel plant was enlarged in 2025 from 7,000 to 22,000 barrels a day and was still working up to that rate.",
     "pages": [
-     "https://www.regi.com/"
+     "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm"
     ],
-    "said": "408 million gallons biodiesel and renewable diesel produced in 2023",
-    "publisher": "Chevron Renewable Energy Group",
+    "said": "Chevron owns and operates 11 biofuel refineries located in the U.S. and Germany, including eight producing biodiesel, one producing renewable diesel and two others that remained idle in 2025. In 2025, the company began production and continues ramp-up at its Geismar renewable diesel plant in Louisiana, following an expansion to increase plant capacity from 7,000 to 22,000 barrels per day.",
+    "publisher": "Chevron",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, biodiesel 1",
+     "by": "second reader, biodiesel_v1",
      "day": "2026-12-21"
     },
-    "as_of": "2023",
-    "part": "biodiesel plants"
+    "as_of": "2025-12-31"
    }
   },
   {
@@ -398,19 +392,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Specialty products maker that controls Montana Renewables, whose adjusted EBITDA with tax credits was USD 80.4 million in the third quarter of 2026",
+    "value": "Specialty products maker that controls Montana Renewables, which made USD 80.4 million of adjusted EBITDA, its tax credits counted, in the third quarter of 2026, or USD 1.86 a gallon.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000032/clmt-20260930xex991.htm"
     ],
-    "said": "Montana Renewables delivers record earnings in first full quarter of operations since SET2 RVO; Adjusted EBITDA with Tax Attributes of $80.4 million ($1.86 per gallon)",
+    "said": "$248.1 million of Specialty Products & Solutions Adjusted EBITDA ... Montana Renewables delivers record earnings in first full quarter of operations since SET2 RVO; Adjusted EBITDA with Tax Attributes of $80.4 million ($1.86 per gallon)",
     "publisher": "Calumet",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, biodiesel 1",
+     "by": "second reader, biodiesel_v1",
      "day": "2026-12-21"
     },
-    "as_of": "2026-11-06",
-    "part": "renewable diesel plants"
+    "as_of": "2026-11-06"
    }
   },
   {
@@ -449,19 +442,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Makes sustainable aviation fuel and renewable diesel at Great Falls, Montana, and plans to sell 17,000 barrels a day of products by the end of 2028",
+    "value": "Makes sustainable aviation fuel and renewable diesel at Great Falls, Montana. It was making aviation fuel at a rate of 60 million gallons a year in September 2026 and plans about 200 million gallons a year by the end of 2028, for USD 137 million more of spending in place of the USD 1.2 billion project first planned.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000029/montanarenewablesannounces.htm"
     ],
-    "said": "Montana Renewables expects to reach approximately 200 million gallons of annual Sustainable Aviation Fuel (“SAF”) production and 17,000 barrels per day of total product sales by year-end 2028",
+    "said": "The total remaining project capital spend for this expansion is $137 million, compared to the $1.2 billion megaproject contemplated in the original loan ... Montana Renewables is currently producing at a run-rate of 60 million gallons of SAF per year ... and reach approximately 200 million gallons by year-end 2028",
     "publisher": "Calumet",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, biodiesel 1",
+     "by": "second reader, biodiesel_v1",
      "day": "2026-12-21"
     },
-    "as_of": "2026-09-01",
-    "part": "renewable diesel plants"
+    "as_of": "2026-09-01"
    }
   },
   {
@@ -719,19 +711,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Makes renewable diesel at New Rise Reno, Nevada, permitted for up to 40 million gallons a year, and is buying an idle plant in Paramount, California",
+    "value": "Makes renewable diesel at New Rise Reno, Nevada, and is buying an idle plant at Paramount, California. Reno is in default on its loan from Greater Nevada Credit Union, bringing the loan current would take about USD 32,500,000, and the company says there is substantial doubt that it can continue as a going concern.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/ex99-1.htm"
+     "https://www.sec.gov/Archives/edgar/data/2019793/000149315226052518/form10-q.htm"
     ],
-    "said": "The Company’s flagship facility, New Rise Renewables Reno, produces renewable diesel, sustainable aviation fuel and renewable Naptha, and has a permitted nameplate production capacity of up to 40 million gallons per year. XCF is also seeking to complete the acquisition of the recently announced Paramount",
+    "said": "the Buyer will acquire the Seller’s interests in a sustainable aviation fuel production facility located in Paramount, California ... Our operations are centered around the New Rise Renewables Reno facility ... As of September 30, 2026, the amount required to bring the GNCU Loan current is approximately $32,500,000, inclusive of principal and interest ... These conditions raise substantial doubt about our ability to continue as a going concern. ... New Rise Reno is in default of the terms of the financial liability to Greater Nevada Credit Union",
     "publisher": "XCF Global",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, biodiesel 1",
+     "by": "second reader, biodiesel_v1",
      "day": "2026-12-21"
     },
-    "as_of": "2026-12-14",
-    "part": "renewable diesel plants"
+    "as_of": "2026-11-16"
    }
   },
   {
@@ -812,19 +803,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Makes biodiesel beside its chemicals at Batesville, Arkansas; it sold 12.5 million gallons in the third quarter of 2026",
+    "value": "Makes biodiesel beside its chemicals at Batesville, Arkansas. The plant stood idle in the third quarter of 2025 and has restarted: it sold 12.5 million gallons in the third quarter of 2026 against 1.2 million a year before.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1337298/000143774926035902/ff20260930_10q.htm"
     ],
-    "said": "sales volume increased by 11.3 million gallons to 12.5 million gallons in the third quarter of 2026",
+    "said": "FutureFuel’s biofuel segment primarily manufactures and markets biodiesel. ... at the Batesville plant ... During the third quarter of 2025, the facility was idled due to an absence of regulatory clarity regarding the CFPC, limiting prior-period commercial activity to 1.2 million gallons sold out of existing finished goods inventory. Following the resumption of operations, sales volume increased by 11.3 million gallons to 12.5 million gallons in the third quarter of 2026.",
     "publisher": "FutureFuel",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, biodiesel 1",
+     "by": "second reader, biodiesel_v1",
      "day": "2026-12-21"
     },
-    "as_of": "2026-09-30",
-    "part": "biodiesel plants"
+    "as_of": "2026-09-30"
    }
   },
   {
@@ -940,12 +930,12 @@
     "publisher": "Western Dubuque Biodiesel",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, biodiesel 2",
+     "by": "second reader, biodiesel_v1",
      "day": "2026-12-21"
     }
    },
    "owner": {
-    "value": "Its unit holders, whom the page does not name; units change hands through a matching service, and the board must approve each transfer",
+    "value": "Its unit holders. Units change hands through a matching service, and the board must approve each transfer.",
     "pages": [
      "https://www.wdbiodiesel.net/investor-materials/"
     ],
@@ -953,28 +943,14 @@
     "publisher": "Western Dubuque Biodiesel",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, biodiesel 2",
+     "by": "second reader, biodiesel_v1",
      "day": "2026-12-21"
     },
     "as": "owner"
    },
    "round": {
-    "value": "Equity raised in one day to build the plant, the only raise its pages tell of, USD 19.2 million",
-    "pages": [
-     "https://www.wdbiodiesel.net/about-us/"
-    ],
-    "said": "On June 6, 2006 Western Dubuque Biodiesel, LLC set a record by raising the $19.2 Million of equity needed in one day.",
-    "publisher": "Western Dubuque Biodiesel",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, biodiesel 2",
-     "day": "2026-12-21"
-    },
-    "date": "2006-06-06",
-    "kind": "Equity raised in one day to build the plant, the only raise its pages tell of",
-    "amount": "USD 19.2 million",
-    "investors": "",
-    "class": "investment"
+    "applies": false,
+    "why": "closely held"
    },
    "gaps": [],
    "leads": [],
@@ -1072,7 +1048,7 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Processor of soybeans and softseeds that makes the day-to-day operating decisions of Bunge Chevron Ag Renewables and markets the soybean meal and oil the venture makes",
+    "value": "Processor of soybeans and other oilseeds. It runs Bunge Chevron Ag Renewables, its venture with Chevron, day to day and sells the soybean meal and oil the venture makes.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1996862/000162828026068130/bg-20260930.htm"
     ],
@@ -1080,11 +1056,10 @@
     "publisher": "Bunge",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, biodiesel 2",
+     "by": "second reader, biodiesel_v1",
      "day": "2026-12-21"
     },
-    "as_of": "2026-09-30",
-    "part": "feedstock and oilseed crushing"
+    "as_of": "2026-09-30"
    }
   },
   {
@@ -1165,19 +1140,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Oilseed crusher whose crushing profit rose by USD 298 million in the third quarter of 2026 on biofuel margins in North America",
+    "value": "Oilseed crusher that also makes biodiesel. In the third quarter of 2026 its crushing profit rose by USD 298 million on a year before, and profit in refined products rose 82 percent, largely on biodiesel margins in North America, with timing and mark-to-market gains among them.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/7084/000000708426000054/adm-ex991_20260930xq3.htm"
     ],
-    "said": "Crushing operating profit increased by $298 million compared to the prior year quarter as the business performed well in a constructive North American biofuels margin",
+    "said": "Crushing operating profit increased by $298 million compared to the prior year quarter as the business performed well in a constructive North American biofuels margin environment. ... Refined Products and Other operating profit was 82% higher compared to the prior year quarter. The year-over-year increase was largely attributable to favorable North American biodiesel margins, including mark-to-market and timing impacts, driven by higher domestic demand resulting from the RVO policy finalization",
     "publisher": "ADM",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, biodiesel 1",
+     "by": "second reader, biodiesel_v1",
      "day": "2026-12-21"
     },
-    "as_of": "2026-11-03",
-    "part": "feedstock and oilseed crushing"
+    "as_of": "2026-11-03"
    }
   },
   {
@@ -1377,7 +1351,7 @@
     "as": "investors"
    },
    "round": {
-    "value": "Direct investment by Nomura (the page does not say in what form), not disclosed",
+    "value": "Direct investment by Nomura, its form not disclosed, Not disclosed",
     "pages": [
      "https://www.terviva.com/news/xwff5k6ikrnk17bghup036q56p4yev"
     ],
@@ -1385,12 +1359,12 @@
     "publisher": "Terviva",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, biodiesel 3",
+     "by": "second reader, biodiesel_v1",
      "day": "2026-12-21"
     },
     "date": "2025-08-04",
-    "kind": "Direct investment by Nomura (the page does not say in what form)",
-    "amount": "not disclosed",
+    "kind": "Direct investment by Nomura, its form not disclosed",
+    "amount": "Not disclosed",
     "investors": "Nomura Holdings",
     "class": "investment"
    },
@@ -1481,7 +1455,7 @@
     "as": "investors"
    },
    "round": {
-    "value": "Strategic investment by Sojitz, the latest its pages tell of, not disclosed",
+    "value": "Strategic investment by Sojitz, Not disclosed",
     "pages": [
      "https://nxtclean.com/news-3/"
     ],
@@ -1489,17 +1463,17 @@
     "publisher": "NXTClean Fuels",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, biodiesel 3",
+     "by": "second reader, biodiesel_v1",
      "day": "2026-12-21"
     },
     "date": "2023-05-30",
-    "kind": "Strategic investment by Sojitz, the latest its pages tell of",
-    "amount": "not disclosed",
+    "kind": "Strategic investment by Sojitz",
+    "amount": "Not disclosed",
     "investors": "Sojitz",
     "class": "equity round"
    },
    "gaps": [
-    "status: the second reader marked what was found wrong: The page is of 31 October 2023 and says only that the merger with ITAQ was ended; a later page (columbiariverkeeper.org, 5 October 2026, citing Delaware's corporate record) says NEXT Renewable Fuels, Inc. has been void in Delaware since 1 March 2024, with its Port Westward land in foreclosure and lenders and a contractor suing it, so a plain 'Private, today' leaves out its true state; no page shows it listed on an exchange."
+    "status: the store holds this cell; not one to mend"
    ],
    "leads": [],
    "role": {
@@ -1900,6 +1874,6 @@
   }
  ],
  "gaps": [
-  "NXTClean Fuels (was NEXT Renewable Fuels): status: the second reader marked what was found wrong: The page is of 31 October 2023 and says only that the merger with ITAQ was ended; a later page (columbiariverkeeper.org, 5 October 2026, citing Delaware's corporate record) says NEXT Renewable Fuels, Inc. has been void in Delaware since 1 March 2024, with its Port Westward land in foreclosure and lenders and a contractor suing it, so a plain 'Private, today' leaves out its true state; no page shows it listed on an exchange."
+  "NXTClean Fuels (was NEXT Renewable Fuels): status: the store holds this cell; not one to mend"
  ]
 }
