@@ -2,7 +2,7 @@
 
 **NOT YET. Score 5 of 10.** Read 21 December 2026.
 
-How it was checked: web search was refused (shared allowance spent) for all but one query, so about 60 pages were read directly: company newsrooms, SEC filings, CAISO, EPA, CPUC, and the report's own references. "No newer round found" below means none on the company's own pages, not a full press search.
+How it was checked: web search was refused (shared allowance spent) for all but one query, so about 50 pages were read directly: company newsrooms, SEC filings, CAISO, EPA, CPUC, and the report's own references. "No newer round found" below means none on the company's own pages, not a full press search.
 
 ## 1. The bar
 
@@ -21,7 +21,7 @@ How it was checked: web search was refused (shared allowance spent) for all but 
 **1. The citations point to the wrong sources. Blocks showing.**
 - Words: Trend 1, "Its market performance reports say that most curtailment was solar in both April and September 2026. [S48, S49, E1]". In the References S48 is the ROWE loan guarantee memo and S49 is the Renew Northeast court order. The CAISO reports are S51 and S52.
 - Policy opening, "Public Law 119-21 ends the section 45Y production credit ... [S28]". S28 is Antora's Series C release. The law is S31.
-- Risks, "Battery fires ... [S14, S15]" are the CAISO and Southwest Power Pool seams papers. EPA is S17 and S18. "The move to independent market governance could stall ... until 2027" cites S4, S5, which are right, so the error is not uniform.
+- Risks, "Battery fires ... [S14, S15]" are the CAISO and Southwest Power Pool seams papers. EPA is S17 and S18. The governance risk cites S4 and S5, which are right, so the error is not uniform.
 - Capital, Intersect "[S54, S62, S57]": S54 is Arevon, S62 is a Department of Energy release on loan cuts. Only S57 is right. Lunar "[S58, S61]": S58 is a CPUC decision. Emerald AI "[S17, S20]": S17 is EPA.
 - Companies: CAISO, PacifiCorp and Timing cite S40, which is a venture fund's post on GridCARE's Series A. GridCARE appears nowhere in the report.
 - Pattern: two numberings are mixed. The policy bullets and the twelve-month list use the final one. Scope, Sub-segments, Terms, Trends, the policy opening, Risks, Open questions and the Timing evidence mostly use an older one, and Capital and Companies mix both in one cell. S40, S62, S63 and S64 look like leftovers that support nothing.
@@ -44,7 +44,7 @@ How it was checked: web search was refused (shared allowance spent) for all but 
 
 **4. The nation is missing, and so is the listed company of this niche. Should be mended before showing.**
 - Words: "geography United States"; scope, "curtailed on the grid of the California Independent System Operator (CAISO), most of it solar".
-- Nothing is said of ERCOT, which may be shown and where wind is curtailed. Wind has no figure of its own anywhere, though it is in the title.
+- Nothing is said of ERCOT, which may be shown and where wind is curtailed (known, not looked up today). Wind has no figure of its own anywhere, though it is in the title.
 - Missing company: Soluna Holdings (Nasdaq: SLNH), whose site says "We co-locate data centers behind the meter and buy renewable energy the grid doesn't use" and gives 206 MW operating. It bought the 150 MW Briscoe Wind Farm in April 2026 and closed a joint venture with Applied Digital on 11 December 2026 with a lease of about USD 1.053 billion (solunacomputing.com).
 - Meanwhile Google and Intersect hold two rows for a Texas datacenter beside its own power, which the report's own scope puts out: "Wind and solar plants built to serve one datacenter beside them".
 - At fault: search (company list, geography), checks (company row against the out-of-scope list).
@@ -85,7 +85,7 @@ How it was checked: web search was refused (shared allowance spent) for all but 
 - The ROWE row, "up to 8.5 million USD", is CAISO's guarantee of a nonprofit's start-up loan. It is not capital raised by a company.
 - PG&E has two rows, and three Berkshire Hathaway Energy utilities have three. About half of the 29 rows cannot be invested in by a venture fund.
 - The Interior Department appeal concerns permits and is far from curtailment.
-- References named only "California ISO" (seven of them), "Arevon Energy" or "Announcements & News" do not say what they are. No source is untrustworthy in kind.
+- References named only "California ISO" (five of them), "Arevon Energy" or "Announcements & News" do not say what they are. No source is untrustworthy in kind.
 - At fault: writer.
 
 **11. Events missing. Minor to moderate.**
@@ -102,7 +102,7 @@ Capital:
 |---|---|
 | Arevon, Cormorant, USD 566 million, 15 December 2026 | Amount and date right; "lenders, none named" wrong |
 | Voltus, Series D, USD 225 million, 8 October 2026 | Right; co-leads Activate Capital and Vitol left out of this row |
-| Emerald AI, Series A, USD 150 million, 25 August 2026 | Right; lead not given on the company's page and not flagged as unknown |
+| Emerald AI, Series A, USD 150 million, 25 August 2026 | Right; lead not given on the company's news page and not flagged as unknown |
 | Hydrostor, USD 230 million, 12 August 2026 | Right |
 | Antora, Series C, USD 550 million, 30 July 2026 | Right |
 | ROWE guarantee, up to USD 8.5 million, April 2026 | Right; does not belong |

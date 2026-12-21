@@ -93,7 +93,7 @@ Tool part: checks.
 - Everyday Electric bought Smartcar on 6 October 2026, and in June joined Sunrun and Tesla in a combined 16 GW resource (https://www.everydayelectric.com/). Neither is in the report.
 - Emerald AI's California deployment cut load after sunset, "when solar generation goes dark". That is evening relief, not use of surplus, and the report does not say so.
 - The Interior appeal is reported "as of 8 July 2026", more than five months old. It is hedged honestly.
-- Two battery totals, 21,112 MW (CEC, August) and more than 23,000 MW (Governor, "by mid-2026"). The Governor's release of 21 December says "now more than 23,000 MW", so "by mid-2026" was not supported by the parts I read. The report should explain the gap.
+- Two battery totals, 21,112 MW (CEC, August) and more than 23,000 MW (Governor, "by mid-2026"). Both are as their sources give them (the Governor's release says "more than 23,000 MW by mid-2026"), but an August count below a mid-year count is two figures for one thing, and the report sets them side by side without a word on the gap.
 
 Tool part: search for the first two, writer for the rest.
 
@@ -109,7 +109,7 @@ Tool part: search for the first two, writer for the rest.
 | ROWE, guarantee up to USD 8.5 million | Figure right; not a capital round in this niche |
 | Arevon, Nighthawk, USD 920 million, 11 Mar 2026 | Amount and date right; "none named" wrong |
 | Lunar, Series D, USD 102 million, 4 Feb 2026 | Right |
-| Greenbacker, bought by MN8, 1 Dec 2026 | Closing right; USD 375 million could not verify in the text I read |
+| Greenbacker, bought by MN8, 1 Dec 2026 | Right |
 | Intersect, USD 5.9 billion, 10 Mar 2026 | Amount and date right; buyer "not disclosed" wrong (Alphabet) |
 
 ## 4. Company rows
@@ -126,7 +126,7 @@ Tool part: search for the first two, writer for the rest.
 | PG&E Corporation | Not opened; consistent with what I know. Adds nothing beyond the row above |
 | Clean Power Alliance | Right on the pilot; the rest not opened |
 | MCE | Right on Cormorant |
-| Sonoma Clean Power | Could not verify (page not opened) |
+| Sonoma Clean Power | Tie to the Pome battery confirmed on MN8's page; the 10-year term not checked |
 | Arevon | Right (three institutional owners confirmed) |
 | MN8 | Right on the units, holders and month; no dollar amount |
 | Avantus | Right (KKR and EIG backed) |
@@ -136,7 +136,7 @@ Tool part: search for the first two, writer for the rest.
 | Intersect | Facts right; out of scope by the report's own rule |
 | Google | Facts right; out of scope by the report's own rule |
 | Antora | Round right; omits the 5 GWh system |
-| Rondo | Unit right; round could not verify (H&M page not opened; no later equity round on the first page of its news) |
+| Rondo | Unit right; H&M Group investment confirmed, with no later equity round on the first page of its news |
 | Verdagy | Series B and leads right; USD 73 million seen only as a headline on its news page |
 | Voltus | Right |
 | Emerald AI | Right |
