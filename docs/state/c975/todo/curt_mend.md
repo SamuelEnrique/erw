@@ -26,6 +26,18 @@
 - Tyba: what it does in the niche: Software that forecasts, trades and runs grid batteries; supports over 1 GWh of storage in Texas and California (as of 2025-02-06)
   - page: https://www.tyba.ai/series-a-fundraise-announcement/
   - the reader: wrong: The figure is out of date: the page of February 2025 says over 1 GWh in Texas and California, and Tyba's home page today says 6GWh+ of assets under management across markets.
+- on 2026-10-01: CAISO and Southwest Power Pool submitted a joint report to the Federal Energy Regulatory Commission on the seams between their Western markets, with near-term objectives that include data exchange, model alignment, education and training, and transmission constraints that several market areas affect.
+  - page: https://www.caiso.com/about/news/caiso-and-spp-submit-joint-report-to-ferc-on-western-market-seams-coordination
+  - the reader: wrong: CAISO's notice carries the date 1 October 2026 but gives no day of filing, and the joint report itself is signed 'Dated: September 30, 2026', so the submission is of 30 September, not 1 October.
+- the event "Chief Judge Denise Casper of the federal district court in Massachusetts preliminarily enjoined the Interior Department and the Army Corps of Engineers from enforcing five policies that restrict wind and solar permits, but only for the Green Energy Consumers Alliance and the members of the regional clean energy groups that sued." was followed on 2026-06-16: The same court refused to dismiss the case against the five policies, and dismissed only the claim on eagle take permits.
+  - page: https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_25-cv-13961/pdf/USCOURTS-mad-1_25-cv-13961-1.pdf
+  - the reader: wrong: 16 June 2026 is not where the case stands: the Climate Case Chart page of the case (climatecasechart.com/collections/renew-northeast-v-u-s-department-of-the-interior_56e8) lists a notice of appeal filed by the defendants on 17 June 2026 against the preliminary injunction and the order denying dismissal; the refusal to dismiss itself is told rightly.
+- the event "CAISO's market performance report says that curtailment of renewable energy rose in April 2026 from the month before and that most of it was solar." was followed on 2026-05: Curtailment fell in May 2026 from the month before, and most of it was still solar.
+  - page: https://www.caiso.com/content/monthly-market-performance/may-2026/renewable-resource.html
+  - the reader: wrong: May 2026 is not the latest: CAISO's same report for June, July and August 2026 says curtailment decreased again each month, and the one for September 2026 (.../sep-2026/renewable-resource.html) says it increased from August, mostly solar.
+- on 2026-01: The West-Wide Governance Pathways Launch Committee incorporated the Regional Organization for Western Energy (ROWE) in Delaware and appointed a temporary formation board.
+  - page: https://www.caiso.com/documents/decision-on-regional-organization-for-western-energy-loan-guarantee-for-start-up-funding-memo-apr-2026.pdf
+  - the reader: wrong: The memo dates only the incorporation in Delaware to January 2026; it lists the appointment of the temporary formation board without a date, so the page does not put it in January (and CAISO's release of 1 May 2026 says ROWE was incorporated 'last year').
 
 ## Cells the store has empty
 
@@ -37,35 +49,10 @@
 - **MCE**: role
 - **Renew Home**: role
 - **Tyba**: role
-- event 2026-12-03: The President signed H.R. 2347, the Bipartisan American Affordability and Jobs Act of 2026, which became Public Law 119-155: its section 1402 lets the applicant: not read first-hand
-- event 2026-12-01: The Regional Organization for Western Energy and CAISO announced a framework under which the Organization would have sole decision-making authority over the rul: not read first-hand
 - event 2026-11-17: Avantus signed year power purchase agreements with Pacific Gas and Electric Company for Buttonbush 1A and 1B, providing of solar generation and of battery stora: not read first-hand
-- event 2026-10-01: Portland General Electric will officially join the Extended Day-Ahead Market operated by California ISO, a milestone in the evolution of the Western energy mark: not read first-hand
 - event 2026-10-01: CAISO and SPP filed a joint report with the Federal Energy Regulatory Commission (FERC) on the seams between their Western markets, with near-term objectives on: not read first-hand
-- event 2026-09-17: NV Energy became the ninth Western energy provider to commit to the Extended Day-Ahead Market, planning to begin in 2028.: not read first-hand
-- event 2026-09-08: United States Environmental Protection Agency announced the start of the final phase of battery cleanup at Vistra's Moss Landing battery storage facility in Cal: not read first-hand
-- event 2026-08-12: Arevon announced that its 300 MW/1,200 MWh Nighthawk project in Poway, California, is operational.: not read first-hand
-- event 2026-08-10: BHE Montana executed an implementation agreement, the eighth balancing authority to formally commit to the Extended Day-Ahead Market, which it joins in 2028.: not read first-hand
-- event 2026-08-10: Order accepting tariff revisions for ROWE start-up charges, Docket No. ER26-2789-000 (Federal Energy Regulatory Commission): CAISO bills market participants fro: not read first-hand
-- event 2026-08-07: The California Energy Commission reported 21,112 MW of battery storage serving Californians, nearly 16,000 MW of it from 310 utility-scale battery systems.: not read first-hand
-- event 2026-08: The California Energy Commission reported that California's battery storage capacity totals 21,112 MW, an increase of more than 2,500% in seven and a half years: not read first-hand
 - event 2026-07-14: Avantus and Clean Power Alliance signed a 20-year power purchase agreement for the Rexford 2 solar-plus-storage project in Tulare County, California, covering 2: not read first-hand
-- event 2026-07-04: The twelve months that Public Law 119-21, enacted on 4 July 2025, gave wind and solar facilities to begin construction ended; a facility begun later gets neithe: not read first-hand
-- event 2026-05-20: MN8 Energy brought its 100 MW / 400 MWh Pome battery energy storage system in Poway, California, into commercial operation.: not read first-hand
-- event 2026-05-19: California Independent System Operator Board of Governors approved the 2025-2026 Transmission Plan, recommending 38 projects with an estimated cost of USD 6.7 b: not read first-hand
 - event 2026-05-13: Interior Secretary Doug Burgum said the administration will appeal a federal judge's ruling blocking his department from enforcing policies that stalled solar a: not read first-hand
-- event 2026-05-06: Black Hills Corp.'s subsidiaries Black Hills Power and Cheyenne Light, Fuel and Power, and BHE Montana, which operates as PowerWatch, entered the Western Energy: not read first-hand
-- event 2026-05-01: California Independent System Operator and PacifiCorp launched the Extended Day-Ahead Market (EDAM), letting excess renewable energy that might have been curtai: not read first-hand
-- event 2026-04-27: The United States Department of Interior announced an agreement with Golden State Wind to terminate its offshore lease and reimburse the company up to USD 120,2: not read first-hand
-- event 2026-04-22: CAISO management asked its Board of Governors to authorize a guarantee of a commercial loan or line of credit of up to USD 8.5 million for the start-up of the R: not read first-hand
-- event 2026-04-21: A federal judge ruled that the Department of Interior and the Army Corps of Engineers must end a set of policies limiting solar and wind permitting on federal l: not read first-hand
-- event 2026-04: California ISO's monthly market performance report states that curtailment of renewable energy increased in April 2026 compared to the previous month, with most: not read first-hand
-- event 2026-03-24: Arevon began construction of its USD 600 million, 250 MW/1,000 MWh Cormorant project in Daly City, California, under a long-term offtake agreement with MCE, an : not read first-hand
-- event 2026-03-11: Arevon Energy closed a USD 920 million financing package for its 300MW/1,200MWh Nighthawk Energy Storage Project in Poway, California.: not read first-hand
-- event 2026-03-05: California Public Utilities Commission issued Decision requiring that at least one-quarter of each load-serving entity's procurement under the decision come fro: not read first-hand
-- event 2026-03: Ormat Technologies announced commercial operation of its 80MW/320MWh Shirk battery energy storage system in Visalia, California.: not read first-hand
-- event 2026-03: Google completed its USD 4.75 billion acquisition of US renewable energy developer Intersect Power, as part of its plan to power its data centre expansions in t: not read first-hand
-- event 2026-02-27: Grant County Public Utility District and Tacoma Power committed to join Markets+ on 1 October 2028, joining Puget Sound Energy and Chelan County PUD in its seco: not read first-hand
-- event 2026-02-26: Decision 26-02-057, Decision Requiring 2029-2032 Electric Resource Procurement and Transmitting Portfolios for 2026-2027 Transmission Planning Process (Californ: not read first-hand
-- event 2026-01-23: The U.S. Department of Energy announced it will restructure or eliminate USD 83.6 billion in loans and conditional commitments, shifting away from wind and sola: not read first-hand
+- event 2026-04-21: Chief Judge Denise Casper of the federal district court in Massachusetts preliminarily enjoined the Interior Department and the Army Corps of Engineers from enf: no present state
+- event 2026-04: CAISO's market performance report says that curtailment of renewable energy rose in April 2026 from the month before and that most of it was solar.: no present state
 - event 2026-01: The Launch Committee incorporated the Regional Organization for Western Energy in Delaware, appointed a temporary formation board, and started the stakeholder n: not read first-hand

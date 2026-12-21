@@ -15,87 +15,199 @@
  ],
  "events": [
   {
-   "date": "2026-12-03",
-   "what": "The President signed H.R. 2347, the Bipartisan American Affordability and Jobs Act of 2026, which became Public Law 119-155: its section 1402 lets the applicant for a federal permit for an onshore wind, offshore wind or solar project, among other kinds, sue in a United States district court when permits for that kind are denied in bad faith, or delayed more than 60 days past a deadline, as part of a pattern of disparate treatment, and its section 2213 gives the Interior and Agriculture secretaries 30 days to tell an applicant whether a renewable project's right-of-way application is complete, 30 days from a complete application to grant, deny or defer it, and 180 days to develop or adopt categorical exclusions for low disturbance activities, among them solar photovoltaic systems on buildings or on previously disturbed land of less than 10 acres.",
-   "kind": "law, tax guidance or tariff",
-   "rank": 3,
-   "parties": "President",
+   "date": "2026-12-21",
+   "what": "Governor Newsom announced that more than 8,000 MW of new utility-scale clean energy began serving Californians in 2026, the largest one-year gain in the state's history.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Governor of California",
    "sources": [
     {
-     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
-     "title": "H.R. 2347 Enrolled Bill (ENR)",
+     "url": "https://www.gov.ca.gov/2026/12/21/governor-newsom-delivers-californias-biggest-year-ever-for-clean-energy-8000-megawatts-added-as-pollution-falls-and-the-economy-grows/",
+     "title": "Governor Newsom delivers California’s biggest year ever for clean energy: 8,000+ megawatts added as pollution falls and the economy grows",
      "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/curt_try5.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "agency or regulator"
-    },
-    {
-     "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2347.xml",
-     "title": "Bipartisan American Affordability and Jobs Act of 2026",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/curt_try5.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "agency or regulator"
-    },
+     "passages": [
+      "Governor Gavin Newsom today announced that more than 8,000 MW of new utility-scale clean energy began serving Californians in 2026, the largest one-year gain in state history."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Governor Gavin Newsom today announced that more than 8,000 MW of new utility-scale clean energy began serving Californians in 2026, the largest one-year gain in state history.",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-21",
+    "what": "It is the state's latest count, published on the day this was read.",
+    "pages": [
+     "https://www.gov.ca.gov/2026/12/21/governor-newsom-delivers-californias-biggest-year-ever-for-clean-energy-8000-megawatts-added-as-pollution-falls-and-the-economy-grows/"
+    ],
+    "said": "Dec 21, 2026",
+    "publisher": "Governor of California",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "what": "The President signed H.R. 2347, the Bipartisan American Affordability and Jobs Act of 2026, which streamlines federal permitting, expands federal authority over interstate transmission and expedites onshore and offshore energy projects.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "Congress; President of the United States",
+   "sources": [
     {
      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
      "title": "Congressional Bill H.R. 2347 Signed into Law",
      "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/curt_try2.md; its passage is not held here",
-     "retrieved": "",
-     "primary": "agency or regulator"
+     "passages": [
+      "On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the “Bipartisan American Affordability and Jobs Act of 2026,” which reforms the Federal permitting process by streamlining requirements under the National Environmental Policy Act of 1969, the Clean Water Act, the Endangered Species Act, and the National Historic Preservation Act; expanding Federal authority over interstate electricity transmission under the Federal Power Act; expediting onshore and offshore energy projects"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": true,
-   "from": "docs/state/c930/reports/curt_try5.md",
-   "said": "The President signed H.R. 2347, the Bipartisan American Affordability and Jobs Act of 2026, which became Public Law 119-155: its section 1402 lets the applicant for a federal permit for an onshore wind, offshore wind or solar project, among other kinds, sue in a United States district court when permits for that kind are denied in bad faith, or delayed more than 60 days past a deadline, as part of a pattern of disparate treatment, and its section 2213 gives the Interior and Agriculture secretaries 30 days to tell an applicant whether a renewable project's right-of-way application is complete, 30 days from a complete application to grant, deny or defer it, and 180 days to develop or adopt categorical exclusions for low disturbance activities, among them solar photovoltaic systems on buildings or on previously disturbed land of less than 10 acres.",
-   "told_in": [
-    "docs/state/c930/reports/curt_try5.md",
-    "docs/state/c930/reports/curt_try4.md",
-    "docs/state/c930/reports/curt_try3.md",
-    "docs/state/c930/reports/curt_try2.md"
-   ],
+   "read": "2026-12-21",
+   "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the “Bipartisan American Affordability and Jobs Act of 2026,” which reforms the Federal permitting process by streamlining requirements under the National Environmental Policy Act of 1969, the Clean Water Act, the Endangered Species Act, and the National Historic Preservation Act; expanding Federal authority over interstate electricity transmission under the Federal Power Act; expediting onshore and offshore energy projects",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
    "state": {
     "is": "final",
-    "by": "denied"
+    "date": "2026-12-03",
+    "what": "It is law. Its section 1402 lets the applicant for a federal permit of any listed kind of energy project, wind, solar, storage and transmission among them, sue in a federal district court over denials in bad faith or long delays that are part of a pattern of disparate treatment, and its new section 229 of the Federal Power Act bars passing the retail incremental cost of serving data centers to other customers.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm"
+    ],
+    "said": "SEC. 1402. ENSURING FAIRNESS FOR SPECIFIC TYPES OF COVERED PROJECTS. ... electricity from onshore wind. ... electricity from solar. ... An energy storage project. ... An onshore electricity transmission project. ... The applicant seeking a Federal authorization or permit for a specific type of covered project may bring an action in a United States district court ... denied in bad faith as part of a pattern of disparate treatment by the Federal Government ... unreasonably delayed as part of a pattern ... SEC. 229. RATEPAYER PROTECTION WITH RESPECT TO DATA CENTERS. ... No portion of the retail incremental cost may be allocated to, or recovered in the rates of, any customer other than a computational load owner or a computational load operator.",
+    "publisher": "Congress, by the Government Publishing Office",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-12-01",
-   "what": "The Regional Organization for Western Energy and CAISO announced a framework under which the Organization would have sole decision-making authority over the rules of the regional energy markets CAISO operates, with CAISO operating them on its behalf; the two expect to seek their Boards' approval in the second quarter of 2027 and, if both Boards approve, to file with the Federal Energy Regulatory Commission in July 2027.",
-   "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 3,
-   "parties": "Regional Organization for Western Energy and CAISO; California Independent System Operator (CAISO)",
+   "what": "The Regional Organization for Western Energy (ROWE) and CAISO announced a framework under which ROWE would have sole decision-making authority over the rules of the regional energy markets, which CAISO would go on operating; the two expect to seek their Boards' approval in the second quarter of 2027 and, if both approve, to file with the Federal Energy Regulatory Commission in July 2027.",
+   "kind": "market design or grid operator's rule",
+   "rank": 1,
+   "parties": "Regional Organization for Western Energy; California ISO",
    "sources": [
     {
      "url": "https://www.caiso.com/about/news/news-releases/rowe-and-caiso-announce-conceptual-framework-for-independent-regional-market-governance",
-     "title": "ROWE and CAISO announce conceptual framework for independent regional market governance | California ISO",
+     "title": "ROWE and CAISO announce conceptual framework for independent regional market governance",
      "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/curt_try3.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "grid operator"
+     "passages": [
+      "12/01/2026 ... today announced a conceptual framework for independent regional market governance. ... Under the framework, ROWE would have sole decision-making authority over the regional energy market rules within its defined jurisdiction. ... CAISO would continue to operate the regional energy markets on ROWE’s behalf ... the organizations anticipate seeking approval of the principles, terms and conditions from their respective Boards in the second quarter of 2027. If both Boards approve, staff will coordinate to complete the three instruments and file them with FERC in July 2027."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
-   "law": true,
-   "from": "docs/state/c930/reports/curt_try3.md",
-   "said": "The Regional Organization for Western Energy and CAISO announced a framework under which the Organization would have sole decision-making authority over the rules of the regional energy markets CAISO operates, with CAISO operating them on its behalf; the two expect to seek their Boards' approval in the second quarter of 2027 and, if both Boards approve, to file with the Federal Energy Regulatory Commission in July 2027.",
-   "told_in": [
-    "docs/state/c930/reports/curt_try3.md",
-    "docs/state/c930/reports/curt_try2.md"
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "12/01/2026 ... today announced a conceptual framework for independent regional market governance. ... Under the framework, ROWE would have sole decision-making authority over the regional energy market rules within its defined jurisdiction. ... CAISO would continue to operate the regional energy markets on ROWE’s behalf ... the organizations anticipate seeking approval of the principles, terms and conditions from their respective Boards in the second quarter of 2027. If both Boards approve, staff will coordinate to complete the three instruments and file them with FERC in July 2027.",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-03",
+    "what": "The framework is not yet in force: CAISO said on 3 December 2026 that fully independent governance is not expected to take effect until 2028.",
+    "pages": [
+     "https://www.caiso.com/about/news/news-releases/iso-announces-organizational-changes-in-support-of-independent-markets-governance"
+    ],
+    "said": "12/03/2026 ... Although fully independent governance market oversight is not expected to take effect until 2028, the ISO will implement organizational changes in early 2027",
+    "publisher": "California ISO",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "what": "MN8 Energy, owner of the Pome battery in California, completed its acquisition of Greenbacker Renewable Energy Company in a cash-and-equity transaction valued at up to approximately USD 375 million.",
+   "kind": "acquisition or merger",
+   "rank": 2,
+   "parties": "MN8 Energy; Greenbacker Renewable Energy Company",
+   "sources": [
+    {
+     "url": "https://mn8.com/mn8-energy-closes-greenbacker-acquisition-creating-a-top-tier-american-power-platform/",
+     "title": "MN8 Energy closes Greenbacker acquisition, creating a top-tier American power platform",
+     "page_age": "",
+     "passages": [
+      "December 1st, 2026 - MN8 Energy Holdings LLC (MN8) ... has completed its acquisition of Greenbacker Renewable Energy Company LLC (Greenbacker) in a cash-and-equity transaction valued at up to approximately $375 million."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
+    }
    ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "December 1st, 2026 - MN8 Energy Holdings LLC (MN8) ... has completed its acquisition of Greenbacker Renewable Energy Company LLC (Greenbacker) in a cash-and-equity transaction valued at up to approximately $375 million.",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
    "state": {
     "is": "final",
-    "by": "announced"
+    "date": "2026-12-01",
+    "what": "The purchase is complete.",
+    "pages": [
+     "https://mn8.com/mn8-energy-closes-greenbacker-acquisition-creating-a-top-tier-american-power-platform/"
+    ],
+    "said": "has completed its acquisition of Greenbacker Renewable Energy Company LLC",
+    "publisher": "MN8 Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
@@ -137,12 +249,125 @@
    }
   },
   {
-   "date": "2026-10-01",
-   "what": "Portland General Electric will officially join the Extended Day-Ahead Market operated by California ISO, a milestone in the evolution of the Western energy market.",
+   "date": "2026-10-28",
+   "what": "CAISO's Board of Governors approved a proposal on connecting large loads such as data centers, which would let them connect sooner if their use can be made flexible until grid upgrades are complete.",
    "kind": "market design or grid operator's rule",
    "rank": 2,
-   "parties": "Portland General Electric",
+   "parties": "California ISO; Federal Energy Regulatory Commission",
    "sources": [
+    {
+     "url": "https://www.caiso.com/about/news/news-releases/caiso-board-advances-new-procedures-for-connecting-large-loads-quickly-and-reliably",
+     "title": "CAISO Board advances new procedures for connecting large loads quickly and reliably",
+     "page_age": "",
+     "passages": [
+      "10/28/2026 ... The California ISO (ISO) Board of Governors has advanced a proposal to establish new procedures for making sure large loads can be connected to the grid quickly and reliably. ... “flexible interim load interconnection,” would enable large loads to interconnect quickly to the transmission system with enforceable flexibility determined by grid conditions and constraints until associated network upgrades are complete."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "10/28/2026 ... The California ISO (ISO) Board of Governors has advanced a proposal to establish new procedures for making sure large loads can be connected to the grid quickly and reliably. ... “flexible interim load interconnection,” would enable large loads to interconnect quickly to the transmission system with enforceable flexibility determined by grid conditions and constraints until associated network upgrades are complete.",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11",
+    "what": "CAISO filed the tariff amendment with the Federal Energy Regulatory Commission in November 2026.",
+    "pages": [
+     "https://www.caiso.com/about/news/energy-matters-blog/california-iso-2026-year-in-review"
+    ],
+    "said": "in November of this year, we filed our proposed tariff amendment with the Federal Energy Regulatory Commission as required by its June Show Cause Order",
+    "publisher": "California ISO",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-10-08",
+   "what": "Voltus, which pays businesses and homes to shift or cut their power use, raised a USD 225 million Series D led by Generation Investment Management with Activate Capital and Vitol.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Voltus; Generation Investment Management; Activate Capital; Vitol",
+   "sources": [
+    {
+     "url": "https://www.voltus.co/press/voltus-series-d-funding",
+     "title": "Voltus Raises $225 Million to Make Flexibility Foundational to the Grid",
+     "page_age": "",
+     "passages": [
+      "October 8, 2026 - Voltus, a leading distributed energy resource platform, today announced it raised $225 million in an oversubscribed Series D financing round. Generation Investment Management led the round alongside co-leads Activate Capital and Vitol. ... Participants that reduce, shift, or supply power can lower their energy bills and earn new revenue."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "October 8, 2026 - Voltus, a leading distributed energy resource platform, today announced it raised $225 million in an oversubscribed Series D financing round. Generation Investment Management led the round alongside co-leads Activate Capital and Vitol. ... Participants that reduce, shift, or supply power can lower their energy bills and earn new revenue.",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10-08",
+    "what": "The round is raised.",
+    "pages": [
+     "https://www.voltus.co/press/voltus-series-d-funding"
+    ],
+    "said": "today announced it raised $225 million in an oversubscribed Series D financing round",
+    "publisher": "Voltus",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-10-01",
+   "what": "Portland General Electric, Oregon's largest electric utility, began participating in CAISO's Extended Day-Ahead Market (EDAM).",
+   "kind": "market design or grid operator's rule",
+   "rank": 1,
+   "parties": "Portland General Electric; California ISO",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/about/news/news-releases/extended-day-ahead-market-expanded-to-include-portland-general-electric",
+     "title": "Extended Day-Ahead Market expanded to include Portland General Electric",
+     "page_age": "",
+     "passages": [
+      "10/01/2026 ... Portland General Electric (PGE), Oregon's largest electric utility serving nearly one million customers, has officially begun participation in the California Independent System Operator's (ISO) Extended Day-Ahead Market (EDAM)"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
+    },
     {
      "url": "https://www.caiso.com/about/news/energy-matters-blog/caiso-and-portland-general-electric-prepare-for-edam-go-live",
      "title": "CAISO and Portland General Electric prepare for EDAM Go-Live",
@@ -154,33 +379,32 @@
      "read": "the events store's passages, as docs/state/c930/packets/final/curt.md prints them",
      "retrieved": "2026-12-14",
      "primary": "grid operator"
-    },
-    {
-     "url": "https://www.caiso.com/about/news/news-releases/extended-day-ahead-market-expanded-to-include-portland-general-electric",
-     "title": "Extended Day-Ahead Market expanded to include Portland General Electric",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/curt_try4.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "grid operator"
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": false,
-   "from": "docs/state/c930/packets/final/curt.md",
-   "said": "Portland General Electric will officially join the Extended Day-Ahead Market operated by California ISO, a milestone in the evolution of the Western energy market.",
-   "told_in": [
-    "docs/state/c930/packets/final/curt.md",
-    "docs/state/c930/reports/curt_try4.md",
-    "docs/state/c930/reports/curt_try3.md",
-    "docs/state/c930/reports/curt_try2.md",
-    "docs/state/c930/reports/curt_try1.md"
-   ],
+   "read": "2026-12-21",
+   "said": "10/01/2026 ... Portland General Electric (PGE), Oregon's largest electric utility serving nearly one million customers, has officially begun participation in the California Independent System Operator's (ISO) Extended Day-Ahead Market (EDAM)",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
    "state": {
-    "is": "open",
-    "by": "will officially join"
+    "is": "final",
+    "date": "2026-12-08",
+    "what": "Portland General Electric is in the market: CAISO's review of the year of 8 December 2026 says it began participating on 1 October.",
+    "pages": [
+     "https://www.caiso.com/about/news/energy-matters-blog/california-iso-2026-year-in-review"
+    ],
+    "said": "12/08/2026 ... soon after Portland General Electric (PGE) began participating on October 1",
+    "publisher": "California ISO",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
@@ -210,236 +434,607 @@
     "docs/state/c930/reports/curt_try5.md"
    ],
    "state": {
-    "is": "open",
-    "by": "filed"
+    "is": "still open",
+    "date": "2026-10-01",
+    "what": "The coordination agreement the report promises is not yet filed: CAISO and SPP intend to submit it to the Commission for an effective date of 1 October 2027.",
+    "pages": [
+     "https://www.caiso.com/documents/sep-30-2026-joint-report-of-the-california-independent-system-operator-corporation-and-southwest-power-pool-inc-ad26-10.pdf"
+    ],
+    "said": "CAISO and SPP intend to submit this agreement to the Commission for an effective date of October 1, 2027, unless circumstances warrant a later filing.",
+    "publisher": "California ISO",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-09-17",
-   "what": "NV Energy became the ninth Western energy provider to commit to the Extended Day-Ahead Market, planning to begin in 2028.",
+   "what": "NV Energy became the 9th Western energy provider to commit to the Extended Day-Ahead Market, which it plans to join in 2028.",
    "kind": "market design or grid operator's rule",
-   "rank": 3,
-   "parties": "NV Energy",
+   "rank": 1,
+   "parties": "NV Energy; California ISO",
    "sources": [
     {
      "url": "https://www.caiso.com/about/news/news-releases/nv-energy-signs-agreement-to-join-extended-day-ahead-market",
      "title": "NV Energy signs agreement to join Extended Day-Ahead Market",
      "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/curt_try4.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "grid operator"
+     "passages": [
+      "09/17/2026 ... NV Energy, an investor-owned utility serving more than 1.5 million customers in Nevada, has become the 9th Western energy provider to commit to joining the new Extended Day-Ahead Market (EDAM) ... NV Energy plans to begin participating in the market in 2028."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": false,
-   "from": "docs/state/c930/reports/curt_try4.md",
-   "said": "NV Energy became the ninth Western energy provider to commit to the Extended Day-Ahead Market, planning to begin in 2028.",
-   "told_in": [
-    "docs/state/c930/reports/curt_try4.md"
-   ],
+   "read": "2026-12-21",
+   "said": "09/17/2026 ... NV Energy, an investor-owned utility serving more than 1.5 million customers in Nevada, has become the 9th Western energy provider to commit to joining the new Extended Day-Ahead Market (EDAM) ... NV Energy plans to begin participating in the market in 2028.",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
    "state": {
-    "is": "final",
-    "by": "became"
+    "is": "still open",
+    "date": "2026-12-08",
+    "what": "The agreement is signed and the start is still ahead, in 2028.",
+    "pages": [
+     "https://www.caiso.com/about/news/energy-matters-blog/california-iso-2026-year-in-review"
+    ],
+    "said": "12/08/2026 ... NV Energy and BHE Montana signed implementation agreements to start participating in EDAM in 2028.",
+    "publisher": "California ISO",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-09-08",
-   "what": "United States Environmental Protection Agency announced the start of the final phase of battery cleanup at Vistra's Moss Landing battery storage facility in California after the January 2025 fire, with removal and demolition expected to finish in mid-2027.",
-   "kind": "construction, first operation or restart step",
+   "what": "The U.S. Environmental Protection Agency announced the start of the final phase of battery cleanup at Vistra's Moss Landing battery storage facility in California after the January 2025 fire, and expects battery removal and demolition to be completed in mid-2027.",
+   "kind": "failure, fire or closure",
    "rank": 2,
-   "parties": "Vistra",
+   "parties": "U.S. Environmental Protection Agency; Vistra",
    "sources": [
     {
      "url": "https://www.epa.gov/newsreleases/epa-begins-final-phase-post-fire-battery-cleanup-moss-landing",
      "title": "EPA Begins Final Phase of Post-Fire Battery Cleanup at Moss Landing",
      "page_age": "",
      "passages": [
-      "MOSS LANDING, Calif. (Sept. 8, 2026) – Today, U.S. Environmental Protection Agency (EPA) is **announcing the start of the final phase of battery clean...",
-      "Based on current projections, EPA anticipates the battery removal process and building demolition will be completed in mid-2027.",
-      "Environmental Protection Agency (EPA) is announcing the start of the final phase of battery cleanup at Vistra’s battery energy storage facility in Moss Landing, California, following the January 2025 fire at the facility. Environmental Protection Agency (EPA) is announcing the start of the final pha"
+      "(Sept. 8, 2026) - Today, U.S. Environmental Protection Agency (EPA) is announcing the start of the final phase of battery cleanup at Vistra’s battery energy storage facility in Moss Landing, California, following the January 2025 fire at the facility. ... Based on current projections, EPA anticipates the battery removal process and building demolition will be completed in mid-2027."
      ],
-     "read": "the events store's passages, as docs/state/c930/packets/final/curt.md prints them",
-     "retrieved": "2026-12-14",
-     "primary": "agency or regulator"
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": false,
-   "from": "docs/state/c930/packets/final/curt.md",
-   "said": "United States Environmental Protection Agency announced the start of the final phase of battery cleanup at Vistra's Moss Landing battery storage facility in California after the January 2025 fire, with removal and demolition expected to finish in mid-2027.",
-   "told_in": [
-    "docs/state/c930/packets/final/curt.md"
-   ],
+   "read": "2026-12-21",
+   "said": "(Sept. 8, 2026) - Today, U.S. Environmental Protection Agency (EPA) is announcing the start of the final phase of battery cleanup at Vistra’s battery energy storage facility in Moss Landing, California, following the January 2025 fire at the facility. ... Based on current projections, EPA anticipates the battery removal process and building demolition will be completed in mid-2027.",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
    "state": {
-    "is": "open",
-    "by": "expected to"
+    "is": "still open",
+    "date": "2026-11-05",
+    "what": "The removal runs on: EPA's page on the site, last updated on 5 November 2026, says it is working to ensure that Vistra safely removes the batteries, and points to information about another fire, of 18 September 2026.",
+    "pages": [
+     "https://www.epa.gov/ca/moss-landing-vistra-battery-fire"
+    ],
+    "said": "We are working to ensure that Vistra safely removes and disposes of batteries impacted by the fire. ... Information about the September 18, 2026, fire. ... Last updated on November 5, 2026",
+    "publisher": "U.S. Environmental Protection Agency",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-09-03",
+   "what": "Work was opened at Ely, Nevada, on SWIP-North, a 285-mile, 500-kilovolt line that will link Idaho and Nevada to the CAISO system.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "LS Power; California ISO; Idaho Power",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/about/news/energy-matters-blog/swip-north-construction-underway-provides-key-link-in-western-transmission-connectivity",
+     "title": "SWIP-North construction underway; provides key link in Western transmission connectivity",
+     "page_age": "",
+     "passages": [
+      "the 285-mile, 500-kilovolt line will connect Midpoint, Idaho to Robinson Summit, Nevada. ... creates a key energy highway that connects to the California ISO (ISO) system. ... celebrating the start of construction at a September 3 groundbreaking ceremony in Ely, Nevada."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "the 285-mile, 500-kilovolt line will connect Midpoint, Idaho to Robinson Summit, Nevada. ... creates a key energy highway that connects to the California ISO (ISO) system. ... celebrating the start of construction at a September 3 groundbreaking ceremony in Ely, Nevada.",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-08",
+    "what": "It is under construction and expected to operate in 2028.",
+    "pages": [
+     "https://www.caiso.com/about/news/energy-matters-blog/california-iso-2026-year-in-review"
+    ],
+    "said": "12/08/2026 ... the important Southwest Intertie Project-North transmission link expected to become operational in 2028",
+    "publisher": "California ISO",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-08-25",
+   "what": "Emerald AI, whose software makes the power use of AI data centers flexible, raised a USD 150 million Series A at a valuation of USD 1.05 billion, with Energize Capital, DCVC, Aramco Ventures, RWE, Salesforce Ventures and Siemens among the investors.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Emerald AI; Energize Capital; DCVC; Aramco Ventures; RWE; Salesforce Ventures; Siemens",
+   "sources": [
+    {
+     "url": "https://www.emeraldai.co/news",
+     "title": "Announcements & News",
+     "page_age": "",
+     "passages": [
+      "Emerald AI Raises $150M Series A at $1.05B Valuation ... Investors from Energize Capital, DCVC, Aramco Ventures, RWE, Salesforce Ventures, Siemens and more on Emerald AI's $150 million Series A and the AI energy bottleneck. ... August 25, 2026"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Emerald AI Raises $150M Series A at $1.05B Valuation ... Investors from Energize Capital, DCVC, Aramco Ventures, RWE, Salesforce Ventures, Siemens and more on Emerald AI's $150 million Series A and the AI energy bottleneck. ... August 25, 2026",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-08-25",
+    "what": "The round is raised.",
+    "pages": [
+     "https://www.emeraldai.co/news"
+    ],
+    "said": "Emerald AI Raises $150M Series A at $1.05B Valuation",
+    "publisher": "Emerald AI",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-08-12",
-   "what": "Arevon announced that its 300 MW/1,200 MWh Nighthawk project in Poway, California, is operational.",
-   "kind": "other",
-   "rank": 3,
-   "parties": "Arevon",
+   "what": "Arevon announced that its 300 MW/1,200 MWh Nighthawk battery project in Poway, California, is operational, under a long-term agreement with Pacific Gas and Electric.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "Arevon Energy; Pacific Gas and Electric",
    "sources": [
     {
      "url": "https://arevonenergy.com/news/releases/arevons-300-megawatt-nighthawk-energy-storage-project-is-operational-in-poway-california/",
-     "title": "Arevon’s 300 Megawatt Nighthawk Energy Storage Project is Operational in Poway, California | Arevon",
+     "title": "Arevon’s 300 Megawatt Nighthawk Energy Storage Project is Operational in Poway, California",
      "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/curt_try3.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "company release"
+     "passages": [
+      "(August 12, 2026) - Arevon Energy, Inc., a leading American energy developer, owner, and operator, today announced that its 300 megawatt (MW)/1,200 megawatt-hour Nighthawk Energy Storage Project in Poway, California, is operational. ... under a long-term agreement with Pacific Gas and Electric Company (PG&E)"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": false,
-   "from": "docs/state/c930/reports/curt_try3.md",
-   "said": "Arevon announced that its 300 MW/1,200 MWh Nighthawk project in Poway, California, is operational.",
-   "told_in": [
-    "docs/state/c930/reports/curt_try3.md"
-   ],
+   "read": "2026-12-21",
+   "said": "(August 12, 2026) - Arevon Energy, Inc., a leading American energy developer, owner, and operator, today announced that its 300 megawatt (MW)/1,200 megawatt-hour Nighthawk Energy Storage Project in Poway, California, is operational. ... under a long-term agreement with Pacific Gas and Electric Company (PG&E)",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
    "state": {
     "is": "final",
-    "by": "announced"
+    "date": "2026-08-12",
+    "what": "Nighthawk is operational.",
+    "pages": [
+     "https://arevonenergy.com/news/releases/arevons-300-megawatt-nighthawk-energy-storage-project-is-operational-in-poway-california/"
+    ],
+    "said": "Nighthawk Energy Storage Project in Poway, California, is operational.",
+    "publisher": "Arevon Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-08-12",
+   "what": "Hydrostor, developer of the Willow Rock compressed air storage project, secured a USD 230 million equity investment that includes a convertible note from Canada Growth Fund, Goldman Sachs Alternatives and CPP Investments.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "Hydrostor; Canada Growth Fund; Goldman Sachs Alternatives; CPP Investments",
+   "sources": [
+    {
+     "url": "https://hydrostor.ca/hydrostor-secures-230-million-to-progress-advanced-compressed-air-energy-storage-projects/",
+     "title": "Hydrostor Secures $230 Million to Progress Advanced Compressed Air Energy Storage Projects",
+     "page_age": "",
+     "passages": [
+      "AUGUST 12, 2026 - Hydrostor, a global long-duration energy storage (LDES) developer and operator, has secured a $230 million USD equity investment, including previously announced funding from a convertible note that had been committed from Canada Growth Fund Inc. (“CGF”), Goldman Sachs Alternatives (“Goldman Sachs”), and Canada Pension Plan Investment Board (“CPP Investments”). ... Hydrostor’s flagship U.S. project, the Willow Rock Energy Storage Center"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "AUGUST 12, 2026 - Hydrostor, a global long-duration energy storage (LDES) developer and operator, has secured a $230 million USD equity investment, including previously announced funding from a convertible note that had been committed from Canada Growth Fund Inc. (“CGF”), Goldman Sachs Alternatives (“Goldman Sachs”), and Canada Pension Plan Investment Board (“CPP Investments”). ... Hydrostor’s flagship U.S. project, the Willow Rock Energy Storage Center",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-08-12",
+    "what": "The investment is secured.",
+    "pages": [
+     "https://hydrostor.ca/hydrostor-secures-230-million-to-progress-advanced-compressed-air-energy-storage-projects/"
+    ],
+    "said": "has secured a $230 million USD equity investment",
+    "publisher": "Hydrostor",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-08-10",
-   "what": "BHE Montana executed an implementation agreement, the eighth balancing authority to formally commit to the Extended Day-Ahead Market, which it joins in 2028.",
+   "what": "BHE Montana signed its implementation agreement and became the eighth balancing authority to commit to the Extended Day-Ahead Market, which it joins in 2028.",
    "kind": "market design or grid operator's rule",
-   "rank": 3,
-   "parties": "BHE Montana",
+   "rank": 2,
+   "parties": "BHE Montana; California ISO",
    "sources": [
     {
      "url": "https://www.caiso.com/about/news/news-releases/bhe-montana-becomes-eighth-utility-to-commit-to-the-extended-day-ahead-market",
      "title": "BHE Montana becomes eighth utility to commit to the Extended Day-Ahead Market",
      "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/curt_try4.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "grid operator"
+     "passages": [
+      "08/10/2026 ... has formally committed to joining the California ISO-managed Extended Day-Ahead Market (EDAM) in 2028. With the execution of its implementation agreement, BHE Montana becomes the eighth balancing authority to formally commit to participating in EDAM"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": false,
-   "from": "docs/state/c930/reports/curt_try4.md",
-   "said": "BHE Montana executed an implementation agreement, the eighth balancing authority to formally commit to the Extended Day-Ahead Market, which it joins in 2028.",
-   "told_in": [
-    "docs/state/c930/reports/curt_try4.md"
-   ],
+   "read": "2026-12-21",
+   "said": "08/10/2026 ... has formally committed to joining the California ISO-managed Extended Day-Ahead Market (EDAM) in 2028. With the execution of its implementation agreement, BHE Montana becomes the eighth balancing authority to formally commit to participating in EDAM",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
    "state": {
-    "is": "final",
-    "by": "executed"
+    "is": "still open",
+    "date": "2026-12-08",
+    "what": "The agreement is signed and the start is still ahead, in 2028.",
+    "pages": [
+     "https://www.caiso.com/about/news/energy-matters-blog/california-iso-2026-year-in-review"
+    ],
+    "said": "12/08/2026 ... NV Energy and BHE Montana signed implementation agreements to start participating in EDAM in 2028.",
+    "publisher": "California ISO",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-08-10",
-   "what": "Order accepting tariff revisions for ROWE start-up charges, Docket No. ER26-2789-000 (Federal Energy Regulatory Commission): CAISO bills market participants from 2028 to repay ROWE's loan of up to USD 8.5 million.",
+   "what": "The Federal Energy Regulatory Commission accepted, in Docket No. ER26-2789-000, CAISO's two new settlement charges, which let the Regional Organization for Western Energy recover from market participants the cost of a start-up loan of up to USD 8.5 million.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 3,
-   "parties": "Federal Energy Regulatory Commission; California Independent System Operator (CAISO)",
+   "rank": 2,
+   "parties": "Federal Energy Regulatory Commission; California ISO; Regional Organization for Western Energy",
    "sources": [
     {
      "url": "https://www.caiso.com/documents/aug-10-2026-order-accepting-tariff-revisions-regional-organization-for-western-energy-er26-2789.pdf",
-     "title": "Order accepting tariff revisions for ROWE start-up charges, Docket No. ER26-2789-000",
+     "title": "Order Accepting Tariff Revisions, 196 FERC 61,120, Docket No. ER26-2789-000",
      "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/curt_try4.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "grid operator"
+     "passages": [
+      "Docket No. ER26-2789-000 ORDER ACCEPTING TARIFF REVISIONS (Issued August 10, 2026) ... to establish two new settlement charges which will enable start-up debt financing for the Regional Organization for Western Energy (ROWE). In this order, we accept CAISO’s proposed revisions ... not to exceed a principal amount of $8.5 million ... to enable ROWE to recover from market participants the cost of its loan"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
-   "law": true,
-   "from": "docs/state/c930/reports/curt_try4.md",
-   "said": "2026-08-10 Federal Energy Regulatory Commission: Order accepting tariff revisions for ROWE start-up charges, Docket No. ER26-2789-000 | why: CAISO bills market participants from 2028 to repay ROWE's loan of up to USD 8.5 million",
-   "told_in": [
-    "docs/state/c930/reports/curt_try4.md"
-   ],
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Docket No. ER26-2789-000 ORDER ACCEPTING TARIFF REVISIONS (Issued August 10, 2026) ... to establish two new settlement charges which will enable start-up debt financing for the Regional Organization for Western Energy (ROWE). In this order, we accept CAISO’s proposed revisions ... not to exceed a principal amount of $8.5 million ... to enable ROWE to recover from market participants the cost of its loan",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
    "state": {
     "is": "final",
-    "by": "Order"
+    "date": "2026-08-10",
+    "what": "The revisions are accepted and take effect on 1 January 2028.",
+    "pages": [
+     "https://www.caiso.com/documents/aug-10-2026-order-accepting-tariff-revisions-regional-organization-for-western-energy-er26-2789.pdf"
+    ],
+    "said": "CAISO’s proposal is hereby accepted, effective January 1, 2028",
+    "publisher": "Federal Energy Regulatory Commission",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-08-07",
-   "what": "The California Energy Commission reported 21,112 MW of battery storage serving Californians, nearly 16,000 MW of it from 310 utility-scale battery systems.",
-   "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 3,
-   "parties": "",
-   "sources": [
-    {
-     "url": "https://www.energy.ca.gov/news/2026-08/california-surpasses-21000-megawatts-battery-resources-supporting-states",
-     "title": "California surpasses 21,000 megawatts of battery resources supporting the state’s electric grid",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/curt_try4.md; its passage is not held here",
-     "retrieved": "",
-     "primary": "agency or regulator"
-    }
-   ],
-   "found_by": "chain 950, from the documents chain 930 stored",
-   "lead": "",
-   "day": "2026-12-18",
-   "law": true,
-   "from": "docs/state/c930/reports/curt_try4.md",
-   "said": "The California Energy Commission reported 21,112 MW of battery storage serving Californians, nearly 16,000 MW of it from 310 utility-scale battery systems.",
-   "told_in": [
-    "docs/state/c930/reports/curt_try4.md",
-    "docs/state/c930/reports/curt_try3.md",
-    "docs/state/c930/reports/curt_try2.md",
-    "docs/state/c930/reports/curt_try1.md"
-   ],
-   "state": {
-    "is": "final",
-    "by": "reported"
-   }
-  },
-  {
-   "date": "2026-08",
-   "what": "The California Energy Commission reported that California's battery storage capacity totals 21,112 MW, an increase of more than 2,500% in seven and a half years.",
+   "what": "The California Energy Commission reported 21,112 MW of battery storage serving Californians, nearly 16,000 MW of it from 310 utility-scale systems in California and another 2,000 MW from utility-scale batteries in Nevada and Arizona.",
    "kind": "record or published count",
-   "rank": 2,
-   "parties": "",
+   "rank": 3,
+   "parties": "California Energy Commission",
    "sources": [
     {
      "url": "https://www.energy.ca.gov/news/2026-08/california-surpasses-21000-megawatts-battery-resources-supporting-states",
      "title": "California surpasses 21,000 megawatts of battery resources supporting the state’s electric grid",
      "page_age": "",
      "passages": [
-      "**SACRAMENTO** - California's battery energy storage resources now exceed 21,000 megawatts (MW), making the state’s battery fleet one of the largest i...",
-      "Today, total battery storage capacity is 21,112 MW, an increase of more than 2,500% in just seven and a half years.",
-      "For Immediate Release: August 7, 2026 Today, total battery storage capacity is 21,112 MW, an increase of more than 2,500% in just seven and a half years. Of the total 21,112 MW of battery storage serving Californians, nearly 16,000 MW comes from 310 utility-scale battery systems located within Calif"
+      "For Immediate Release: August 7, 2026 ... Of the total 21,112 MW of battery storage serving Californians, nearly 16,000 MW comes from 310 utility-scale battery systems located within California, and an additional 2,000 MW comes from utility-scale battery facilities located in Nevada and Arizona."
      ],
-     "read": "the events store's passages, as docs/state/c930/packets/final/curt.md prints them",
-     "retrieved": "2026-12-14",
-     "primary": "agency or regulator"
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": false,
-   "from": "docs/state/c930/packets/final/curt.md",
-   "said": "The California Energy Commission reported that California's battery storage capacity totals 21,112 MW, an increase of more than 2,500% in seven and a half years.",
-   "told_in": [
-    "docs/state/c930/packets/final/curt.md"
+   "read": "2026-12-21",
+   "said": "For Immediate Release: August 7, 2026 ... Of the total 21,112 MW of battery storage serving Californians, nearly 16,000 MW comes from 310 utility-scale battery systems located within California, and an additional 2,000 MW comes from utility-scale battery facilities located in Nevada and Arizona.",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-21",
+    "what": "The Governor of California put the battery fleet at more than 23,000 MW by mid-2026.",
+    "pages": [
+     "https://www.gov.ca.gov/2026/12/21/governor-newsom-delivers-californias-biggest-year-ever-for-clean-energy-8000-megawatts-added-as-pollution-falls-and-the-economy-grows/"
+    ],
+    "said": "growing from less than 700 MW at the start of 2019 to more than 23,000 MW by mid-2026",
+    "publisher": "Governor of California",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-08-07",
+   "what": "The California Energy Commission reported that California's battery storage capacity is 21,112 MW, an increase of more than 2,500% in seven and a half years.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "California Energy Commission",
+   "sources": [
+    {
+     "url": "https://www.energy.ca.gov/news/2026-08/california-surpasses-21000-megawatts-battery-resources-supporting-states",
+     "title": "California surpasses 21,000 megawatts of battery resources supporting the state’s electric grid",
+     "page_age": "",
+     "passages": [
+      "For Immediate Release: August 7, 2026 ... Today, total battery storage capacity is 21,112 MW, an increase of more than 2,500% in just seven and a half years."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
+    }
    ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "For Immediate Release: August 7, 2026 ... Today, total battery storage capacity is 21,112 MW, an increase of more than 2,500% in just seven and a half years.",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-21",
+    "what": "The Governor of California put the battery fleet at more than 23,000 MW by mid-2026.",
+    "pages": [
+     "https://www.gov.ca.gov/2026/12/21/governor-newsom-delivers-californias-biggest-year-ever-for-clean-energy-8000-megawatts-added-as-pollution-falls-and-the-economy-grows/"
+    ],
+    "said": "growing from less than 700 MW at the start of 2019 to more than 23,000 MW by mid-2026",
+    "publisher": "Governor of California",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-07-30",
+   "what": "CAISO reported that transfers in its real-time Western market avoided 197,404 MWh of renewable curtailment in its area in April to June 2026, against 112,712 MWh a year earlier.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "California ISO",
+   "sources": [
+    {
+     "url": "https://www.westernenergymarkets.com/documents/western-energy-markets-quarterly-benefits-report-q2-2026.pdf",
+     "title": "Western Energy Markets Quarterly Benefits Report, Second Quarter 2026",
+     "page_age": "",
+     "passages": [
+      "July 30, 2026 ... The total avoided renewable curtailment volume in MWh for Q2 2026 was calculated to be 54,020 MWh (April) + 65,105 MWh (May) + 78,278 MWh (June) = 197,404 MWh total. ... 2025 1 76,015 32,534 2 112,712 48,241"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "July 30, 2026 ... The total avoided renewable curtailment volume in MWh for Q2 2026 was calculated to be 54,020 MWh (April) + 65,105 MWh (May) + 78,278 MWh (June) = 197,404 MWh total. ... 2025 1 76,015 32,534 2 112,712 48,241",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-10-29",
+    "what": "For July to September 2026 CAISO reported 55,204 MWh avoided, against 33,227 MWh a year earlier.",
+    "pages": [
+     "https://www.westernenergymarkets.com/documents/western-energy-markets-quarterly-benefits-report-q3-2026.pdf"
+    ],
+    "said": "The total avoided renewable curtailment volume in MWh for Q3 2026 was calculated to be 17,115 MWh (July) + 6,487 MWh (August) + 31,601 MWh (September) = 55,204 MWh total. ... 2025 1 76,015 32,534 2 112,712 48,241 3 33,227",
+    "publisher": "California ISO",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-07-30",
+   "what": "Antora Energy, whose thermal batteries store low-cost electricity as heat for industry, data centers and the grid, closed a USD 550 million Series C co-led by G2 Venture Partners and Eclipse.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Antora Energy; G2 Venture Partners; Eclipse",
+   "sources": [
+    {
+     "url": "https://www.antora.com/insights/series-c",
+     "title": "Antora Closes $550 Million in Series C Funding to Meet Surging Energy Demand and Reindustrialize America",
+     "page_age": "",
+     "passages": [
+      "July 30, 2026 - Antora Energy, a leading U.S. energy storage company, today announced its closing on $550 million in Series C funding. The oversubscribed round was co-led by G2 Venture Partners and Eclipse ... Antora’s thermal batteries store low-cost electricity as heat in insulated blocks of solid carbon"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "July 30, 2026 - Antora Energy, a leading U.S. energy storage company, today announced its closing on $550 million in Series C funding. The oversubscribed round was co-led by G2 Venture Partners and Eclipse ... Antora’s thermal batteries store low-cost electricity as heat in insulated blocks of solid carbon",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
    "state": {
     "is": "final",
-    "by": "reported"
+    "date": "2026-07-30",
+    "what": "The round is closed.",
+    "pages": [
+     "https://www.antora.com/insights/series-c"
+    ],
+    "said": "today announced its closing on $550 million in Series C funding",
+    "publisher": "Antora Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
@@ -483,42 +1078,173 @@
   },
   {
    "date": "2026-07-04",
-   "what": "The twelve months that Public Law 119-21, enacted on 4 July 2025, gave wind and solar facilities to begin construction ended; a facility begun later gets neither the clean electricity production credit (section 45Y) nor the investment credit (section 48E) if placed in service after 31 December 2027.",
+   "what": "The 12 months that Public Law 119-21, enacted on 4 July 2025, gave wind and solar facilities to begin construction ended: a facility begun later loses the clean electricity production credit of section 45Y if it is placed in service after 31 December 2027.",
    "kind": "law, tax guidance or tariff",
-   "rank": 3,
-   "parties": "",
+   "rank": 1,
+   "parties": "Congress",
    "sources": [
     {
      "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
-     "title": "Public Law 119-21",
+     "title": "Public Law 119-21, sections 70512 and 70513",
      "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/curt_try5.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "agency or regulator"
+     "passages": [
+      "Public Law 119-21 ... <<NOTE: July 4, 2025 - [H.R. 1]>> ... Section 45Y(d) is amended ... This section shall not apply with respect to any applicable facility placed in service after December 31, 2027. ... Termination for wind and solar facilities.--The amendments made by subsection (a) shall apply to facilities the construction of which begins after the date which is 12 months after the date of enactment of this Act."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": true,
-   "from": "docs/state/c930/reports/curt_try5.md",
-   "said": "The twelve months that Public Law 119-21, enacted on 4 July 2025, gave wind and solar facilities to begin construction ended; a facility begun later gets neither the clean electricity production credit (section 45Y) nor the investment credit (section 48E) if placed in service after 31 December 2027.",
-   "told_in": [
-    "docs/state/c930/reports/curt_try5.md"
-   ],
+   "read": "2026-12-21",
+   "said": "Public Law 119-21 ... <<NOTE: July 4, 2025 - [H.R. 1]>> ... Section 45Y(d) is amended ... This section shall not apply with respect to any applicable facility placed in service after December 31, 2027. ... Termination for wind and solar facilities.--The amendments made by subsection (a) shall apply to facilities the construction of which begins after the date which is 12 months after the date of enactment of this Act.",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
    "state": {
     "is": "final",
-    "by": "enacted"
+    "date": "2026-07-04",
+    "what": "The date has passed. The same end date stands in the investment credit of section 48E, which keeps energy storage out of the cut-off.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
+    ],
+    "said": "Section 48E(e) is amended ... This section shall not apply to any qualified property placed in service by the taxpayer after December 31, 2027, which is part of an applicable facility. ... This paragraph shall not apply with respect to any energy storage technology which is placed in service at any applicable facility.",
+    "publisher": "Congress, by the Government Publishing Office",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
-   "date": "2026-05-20",
-   "what": "MN8 Energy brought its 100 MW / 400 MWh Pome battery energy storage system in Poway, California, into commercial operation.",
-   "kind": "construction, first operation or restart step",
-   "rank": 3,
-   "parties": "MN8 Energy",
+   "date": "2026-06-16",
+   "what": "The U.S. Energy Information Administration reported that solar generation in CAISO surpassed natural gas in the first five months of 2026.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "U.S. Energy Information Administration; California ISO",
    "sources": [
+    {
+     "url": "https://www.eia.gov/todayinenergy/archive.php",
+     "title": "Today in Energy, article archive",
+     "page_age": "",
+     "passages": [
+      "June 16, 2026 Solar generation in CAISO surpassed natural gas in the first five months of 2026"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "June 16, 2026 Solar generation in CAISO surpassed natural gas in the first five months of 2026",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-08-07",
+    "what": "The California Energy Commission said that California's solar use had passed natural gas use for the first half of 2026.",
+    "pages": [
+     "https://www.energy.ca.gov/news/2026-08/california-surpasses-21000-megawatts-battery-resources-supporting-states"
+    ],
+    "said": "For Immediate Release: August 7, 2026 ... its solar use, which has surpassed natural gas use for the first half of 2026",
+    "publisher": "California Energy Commission",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-06",
+   "what": "The 550-mile SunZia transmission line, designed to deliver up to 3,650 MW of New Mexico wind power to Arizona and the CAISO grid, was energized.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "Pattern Energy; California ISO",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/about/news/energy-matters-blog/california-iso-2026-year-in-review",
+     "title": "California ISO 2026 Year in Review",
+     "page_age": "",
+     "passages": [
+      "In June, the 550-mile SunZia transmission line was energized. It is designed to deliver up to 3,650 MW of New Mexico wind energy to Arizona and the CAISO grid"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "In June, the 550-mile SunZia transmission line was energized. It is designed to deliver up to 3,650 MW of New Mexico wind energy to Arizona and the CAISO grid",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-07-20",
+    "what": "The line is energized and under CAISO's operational control.",
+    "pages": [
+     "https://www.caiso.com/about/news/energy-matters-blog/new-sunzia-transmission-line-is-a-plus-for-reliability-and-affordability"
+    ],
+    "said": "has been energized and put under the ISO’s operational control",
+    "publisher": "California ISO",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-05-19",
+   "what": "MN8 Energy announced the completion and commercial operation, in late 2025, of its 100 MW/400 MWh Pome battery in Poway, California, which is fully contracted to Sonoma Clean Power under a 10-year tolling agreement.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "MN8 Energy; Sonoma Clean Power",
+   "sources": [
+    {
+     "url": "https://mn8.com/mn8-energy-brings-100-mw-400-mwh-battery-storage-project-online-in-southern-california/",
+     "title": "MN8 Energy Brings 100 MW / 400 MWh Battery Storage Project Online in Southern California",
+     "page_age": "",
+     "passages": [
+      "May 19, 2026 - MN8 Energy LLC (“MN8”) announces the completion and commercial operations of the Pome stand‑alone battery energy storage system (BESS) in Poway, California in late 2025. The 100‑megawatt / 400‑megawatt‑hour project is fully contracted to Sonoma Clean Power (SCP) under a 10‑year tolling agreement."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
+    },
     {
      "url": "https://www.ess-news.com/2026/05/20/mn8-energy-brings-400-mwh-tolled-standalone-battery-online-in-southern-california/",
      "title": "MN8 Energy brings 400 MWh tolled standalone battery online in Southern California - Energy Storage",
@@ -532,56 +1258,128 @@
      "primary": "trade or business press"
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": false,
-   "from": "docs/state/c930/packets/final/curt.md",
-   "said": "MN8 Energy brought its 100 MW / 400 MWh Pome battery energy storage system in Poway, California, into commercial operation.",
-   "told_in": [
-    "docs/state/c930/packets/final/curt.md"
-   ],
+   "read": "2026-12-21",
+   "said": "May 19, 2026 - MN8 Energy LLC (“MN8”) announces the completion and commercial operations of the Pome stand‑alone battery energy storage system (BESS) in Poway, California in late 2025. The 100‑megawatt / 400‑megawatt‑hour project is fully contracted to Sonoma Clean Power (SCP) under a 10‑year tolling agreement.",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
    "state": {
     "is": "final",
-    "by": "brought"
+    "date": "2026-05-19",
+    "what": "Pome is in commercial operation.",
+    "pages": [
+     "https://mn8.com/mn8-energy-brings-100-mw-400-mwh-battery-storage-project-online-in-southern-california/"
+    ],
+    "said": "announces the completion and commercial operations of the Pome stand‑alone battery energy storage system (BESS)",
+    "publisher": "MN8 Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-05-19",
-   "what": "California Independent System Operator Board of Governors approved the 2025-2026 Transmission Plan, recommending 38 projects with an estimated cost of USD 6.7 billion.",
+   "what": "The California ISO's Board of Governors approved the 2025-2026 Transmission Plan, which recommends 38 projects at an estimated cost of USD 6.7 billion.",
    "kind": "market design or grid operator's rule",
    "rank": 2,
-   "parties": "",
+   "parties": "California ISO",
    "sources": [
     {
      "url": "https://www.caiso.com/about/news/news-releases/iso-board-of-governors-approves-2025-2026-transmission-plan",
      "title": "ISO Board of Governors approves 2025-2026 transmission plan",
      "page_age": "",
      "passages": [
-      "– The California Independent System Operator Board of Governors today **approved the ISO’s 2025-2026 Transmission Plan**, recommending 38 infrastructu...",
-      "More than half the projects – and more than half the $6.7 billion estimated cost – are driven by forecasted load growth.",
-      "Initial draft estimates released in April projected $7 billion in upgrades but updated cost assumptions have reduced the total projected costs to $6.7..."
+      "05/19/2026 ... Board of Governors today approved the ISO’s 2025-2026 Transmission Plan, recommending 38 infrastructure projects ... More than half the projects - and more than half the $6.7 billion estimated cost - are driven by forecasted load growth."
      ],
-     "read": "the events store's passages, as docs/state/c930/packets/final/curt.md prints them",
-     "retrieved": "2026-12-14",
-     "primary": "grid operator"
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
-   "law": true,
-   "from": "docs/state/c930/packets/final/curt.md",
-   "said": "California Independent System Operator Board of Governors approved the 2025-2026 Transmission Plan, recommending 38 projects with an estimated cost of USD 6.7 billion.",
-   "told_in": [
-    "docs/state/c930/packets/final/curt.md",
-    "docs/state/c930/reports/curt_try5.md",
-    "docs/state/c930/reports/curt_try2.md",
-    "docs/state/c930/reports/curt_try1.md"
-   ],
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "05/19/2026 ... Board of Governors today approved the ISO’s 2025-2026 Transmission Plan, recommending 38 infrastructure projects ... More than half the projects - and more than half the $6.7 billion estimated cost - are driven by forecasted load growth.",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
    "state": {
     "is": "final",
-    "by": "approved"
+    "date": "2026-12-08",
+    "what": "The plan stands as approved in CAISO's review of the year of 8 December 2026.",
+    "pages": [
+     "https://www.caiso.com/about/news/energy-matters-blog/california-iso-2026-year-in-review"
+    ],
+    "said": "12/08/2026 ... In May, the CAISO Board of Governors approved our 2025-2026 Transmission Plan, recommending 38 infrastructure projects",
+    "publisher": "California ISO",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-05-15",
+   "what": "GridCARE, which finds spare grid capacity for data centers, closed a USD 64 million Series A led by Sutter Hill Ventures, with John Doerr, National Grid Partners and Future Energy Ventures.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "GridCARE; Sutter Hill Ventures; John Doerr; National Grid Partners; Future Energy Ventures",
+   "sources": [
+    {
+     "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+     "title": "FEV participates in GridCARE’s $64M Series A led by Sutter Hill Ventures and John Doerr",
+     "page_age": "",
+     "passages": [
+      "15.05.2026 ... GridCARE, the pioneer of Power Acceleration for Al, today announced the closing of its $64 million oversubscribed Series A financing ... The round was led by Sutter Hill Ventures ... The round also includes John Doerr ... unlocking capacity in the grid we’ve already built.“ ... National Grid Partners and Future Energy Ventures"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "15.05.2026 ... GridCARE, the pioneer of Power Acceleration for Al, today announced the closing of its $64 million oversubscribed Series A financing ... The round was led by Sutter Hill Ventures ... The round also includes John Doerr ... unlocking capacity in the grid we’ve already built.“ ... National Grid Partners and Future Energy Ventures",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-05-15",
+    "what": "The round is closed.",
+    "pages": [
+     "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/"
+    ],
+    "said": "today announced the closing of its $64 million oversubscribed Series A financing",
+    "publisher": "Future Energy Ventures, an investor in the round",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
@@ -620,62 +1418,123 @@
   },
   {
    "date": "2026-05-06",
-   "what": "Black Hills Corp.'s subsidiaries Black Hills Power and Cheyenne Light, Fuel and Power, and BHE Montana, which operates as PowerWatch, entered the Western Energy Imbalance Market.",
-   "kind": "other",
-   "rank": 3,
-   "parties": "Black Hills Corp.; BHE Montana",
+   "what": "Black Hills Power and Cheyenne Light, Fuel and Power, two utilities of Black Hills Corporation, entered the Western Energy Imbalance Market.",
+   "kind": "market design or grid operator's rule",
+   "rank": 2,
+   "parties": "Black Hills Corporation; California ISO",
    "sources": [
     {
      "url": "https://www.caiso.com/about/news/news-releases/black-hills-corp-s-south-dakota-and-wyoming-electric-utility-subsidiaries-join-western-energy-imbalance-market",
      "title": "Black Hills Corp.’s South Dakota and Wyoming electric utility subsidiaries join Western Energy Imbalance Market",
      "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/curt_try4.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "grid operator"
-    },
-    {
-     "url": "https://www.caiso.com/about/news/news-releases/bhe-montana-joins-the-western-energy-imbalance-market",
-     "title": "BHE Montana joins the Western Energy Imbalance Market | California ISO",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/curt_try4.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "grid operator"
+     "passages": [
+      "Black Hills Power Inc. and Cheyenne Light, Fuel and Power Company, which both do business as Black Hills Energy, entered the WEIM market on May 6."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": false,
-   "from": "docs/state/c930/reports/curt_try4.md",
-   "said": "Black Hills Corp.'s subsidiaries Black Hills Power and Cheyenne Light, Fuel and Power, and BHE Montana, which operates as PowerWatch, entered the Western Energy Imbalance Market.",
-   "told_in": [
-    "docs/state/c930/reports/curt_try4.md"
-   ],
+   "read": "2026-12-21",
+   "said": "Black Hills Power Inc. and Cheyenne Light, Fuel and Power Company, which both do business as Black Hills Energy, entered the WEIM market on May 6.",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
    "state": {
     "is": "final",
-    "by": "entered"
+    "date": "2026-10-29",
+    "what": "They are in the market: CAISO's report for the third quarter counts Black Hills among its participants, with USD 7.34 million of benefits.",
+    "pages": [
+     "https://www.westernenergymarkets.com/documents/western-energy-markets-quarterly-benefits-report-q3-2026.pdf"
+    ],
+    "said": "Q3 2026 Gross Benefits by Participant (entry year) ... Black Hills (2026) $7.34",
+    "publisher": "California ISO",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-05-06",
+   "what": "BHE Montana joined the Western Energy Imbalance Market, on the same day as two subsidiaries of Black Hills Energy.",
+   "kind": "market design or grid operator's rule",
+   "rank": 2,
+   "parties": "BHE Montana; California ISO",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/about/news/news-releases/bhe-montana-joins-the-western-energy-imbalance-market",
+     "title": "BHE Montana joins the Western Energy Imbalance Market",
+     "page_age": "",
+     "passages": [
+      "05/06/2026 ... BHE Montana, a Montana-based energy producer, operator and services provider, is now participating in the Western Energy Imbalance Market (WEIM). ... It joined the Western Energy Imbalance Market on the same day as two subsidiaries of Black Hills Energy"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "05/06/2026 ... BHE Montana, a Montana-based energy producer, operator and services provider, is now participating in the Western Energy Imbalance Market (WEIM). ... It joined the Western Energy Imbalance Market on the same day as two subsidiaries of Black Hills Energy",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-08-10",
+    "what": "BHE Montana went on to commit to the day-ahead market for 2028.",
+    "pages": [
+     "https://www.caiso.com/about/news/news-releases/bhe-montana-becomes-eighth-utility-to-commit-to-the-extended-day-ahead-market"
+    ],
+    "said": "08/10/2026 ... has formally committed to joining the California ISO-managed Extended Day-Ahead Market (EDAM) in 2028.",
+    "publisher": "California ISO",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-05-01",
-   "what": "California Independent System Operator and PacifiCorp launched the Extended Day-Ahead Market (EDAM), letting excess renewable energy that might have been curtailed in California be scheduled for export to neighboring states.",
+   "what": "The California Independent System Operator and PacifiCorp launched the Extended Day-Ahead Market (EDAM).",
    "kind": "market design or grid operator's rule",
    "rank": 1,
-   "parties": "PacifiCorp",
+   "parties": "California ISO; PacifiCorp",
    "sources": [
     {
      "url": "https://www.caiso.com/about/news/news-releases/edam-is-live-pacificorp-and-caiso-successfully-launch-new-market-may-1",
      "title": "EDAM is live: PacifiCorp and CAISO successfully launch new market May 1",
      "page_age": "",
      "passages": [
-      "Building on WEIM’s proven economic, reliability, and environmental benefits, the **Extended Day-Ahead Market (EDAM), launched May 1, 2026**, optimizes...",
-      "EDAM is live: PacifiCorp and CAISO successfully launch new market May 1 FOLSOM, Calif. - The California Independent System Operator (CAISO) and PacifiCorp have successfully launched the Extended Day-Ahead Market (EDAM). “We are grateful for the partnership with PacifiCorp and a broad coalition of We"
+      "05/01/2026 ... The California Independent System Operator (CAISO) and PacifiCorp have successfully launched the Extended Day-Ahead Market (EDAM)."
      ],
-     "read": "the events store's passages, as docs/state/c930/packets/final/curt.md prints them",
-     "retrieved": "2026-12-14",
-     "primary": "grid operator"
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
     },
     {
      "url": "https://www.ess-news.com/2026/05/04/usa-western-grid-enters-new-era-as-caiso-launches-extended-day-ahead-market/",
@@ -691,32 +1550,54 @@
      "primary": "trade or business press"
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
-   "law": true,
-   "from": "docs/state/c930/packets/final/curt.md",
-   "said": "California Independent System Operator and PacifiCorp launched the Extended Day-Ahead Market (EDAM), letting excess renewable energy that might have been curtailed in California be scheduled for export to neighboring states.",
-   "told_in": [
-    "docs/state/c930/packets/final/curt.md",
-    "docs/state/c930/reports/curt_try5.md",
-    "docs/state/c930/reports/curt_try4.md",
-    "docs/state/c930/reports/curt_try3.md",
-    "docs/state/c930/reports/curt_try2.md",
-    "docs/state/c930/reports/curt_try1.md"
-   ],
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "05/01/2026 ... The California Independent System Operator (CAISO) and PacifiCorp have successfully launched the Extended Day-Ahead Market (EDAM).",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
    "state": {
-    "is": "final",
-    "by": "launched"
+    "is": "followed",
+    "date": "2026-10-29",
+    "what": "The market runs: CAISO reported benefits of USD 21.40 million for the third quarter and USD 32.77 million since May.",
+    "pages": [
+     "https://www.caiso.com/about/news/news-releases/cost-savings-for-participants-in-both-markets-continue-to-grow"
+    ],
+    "said": "10/29/2026 ... For the third quarter of the year, EDAM recorded $21.40 million in savings. Total reported benefits since May are $32.77 million.",
+    "publisher": "California ISO",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-04-27",
-   "what": "The United States Department of Interior announced an agreement with Golden State Wind to terminate its offshore lease and reimburse the company up to USD 120,240,000, the lease payment minus USD 30,060,000 in bid credits.",
+   "what": "The U.S. Department of the Interior announced an agreement under which Golden State Wind gives up its offshore wind lease in the Morro Bay area of California and can recover approximately USD 120 million in lease fees after investing the same amount in United States oil, gas or energy infrastructure along the Gulf Coast.",
    "kind": "agreement with a buyer or a supplier",
    "rank": 2,
-   "parties": "",
+   "parties": "U.S. Department of the Interior; Golden State Wind",
    "sources": [
+    {
+     "url": "https://www.doi.gov/pressreleases/interior-announces-two-historic-agreements-promote-affordable-reliable-energy",
+     "title": "Interior Announces Two Historic Agreements to Promote Affordable, Reliable Energy Production in the United States",
+     "page_age": "",
+     "passages": [
+      "04/27/2026 ... Golden State Wind has committed to voluntarily end its offshore wind lease located in the Morro Bay Wind Energy Area, California (Lease OCS-P 0564). Under the terms of the agreement, Golden State Wind will be eligible to recover approximately $120 million in lease fees after an investment has been made of an equal amount in the development of U.S. oil and gas assets, energy infrastructure, and/or LNG projects along the Gulf Coast."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
+    },
     {
      "url": "https://www.energy.ca.gov/sites/default/files/2026-07/OCLSA_Notice_Letter_6-23-26_ada.pdf",
      "title": "600 WEST BROADWAY, SUITE 1800 SAN DIEGO, CA 92101 Public: (619) 738-9000",
@@ -730,78 +1611,103 @@
      "primary": "agency or regulator"
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": false,
-   "from": "docs/state/c930/packets/final/curt.md",
-   "said": "The United States Department of Interior announced an agreement with Golden State Wind to terminate its offshore lease and reimburse the company up to USD 120,240,000, the lease payment minus USD 30,060,000 in bid credits.",
-   "told_in": [
-    "docs/state/c930/packets/final/curt.md",
-    "docs/state/c930/reports/curt_try1.md"
-   ],
+   "read": "2026-12-21",
+   "said": "04/27/2026 ... Golden State Wind has committed to voluntarily end its offshore wind lease located in the Morro Bay Wind Energy Area, California (Lease OCS-P 0564). Under the terms of the agreement, Golden State Wind will be eligible to recover approximately $120 million in lease fees after an investment has been made of an equal amount in the development of U.S. oil and gas assets, energy infrastructure, and/or LNG projects along the Gulf Coast.",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
    "state": {
-    "is": "final",
-    "by": "announced"
+    "is": "followed",
+    "date": "2026-08-28",
+    "what": "California's Attorney General and Energy Commission sued the federal government and Golden State Wind and asked the court to strike the deal down.",
+    "pages": [
+     "https://oag.ca.gov/news/press-releases/attorney-general-bonta-announces-lawsuit-challenging-unlawful-trump"
+    ],
+    "said": "August 28, 2026 ... California Attorney General Rob Bonta and the California Energy Commission (CEC) today filed a lawsuit against the Trump Administration and Golden State Wind LLC over the Administration’s unlawful buyout of Golden State Wind’s offshore wind energy lease. ... California is arguing that the deal is blatantly unlawful and is asking the court to strike it down.",
+    "publisher": "California Department of Justice",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-04-22",
-   "what": "CAISO management asked its Board of Governors to authorize a guarantee of a commercial loan or line of credit of up to USD 8.5 million for the start-up of the Regional Organization for Western Energy, incorporated in Delaware in January 2026, with repayment in 2028 and the guarantee contingent on FERC accepting tariff amendments for the recovery of its costs.",
-   "kind": "law, tax guidance or tariff",
+   "what": "CAISO management asked its Board of Governors to authorize the guarantee of a commercial loan or line of credit of up to USD 8.5 million for the start-up of the Regional Organization for Western Energy.",
+   "kind": "loan, guarantee, award or programme",
    "rank": 3,
-   "parties": "CAISO",
+   "parties": "California ISO; Regional Organization for Western Energy",
    "sources": [
     {
      "url": "https://www.caiso.com/documents/decision-on-regional-organization-for-western-energy-loan-guarantee-for-start-up-funding-memo-apr-2026.pdf",
-     "title": "FINANCE/FPP/A. Gordon Page 1 of 4 Memorandum To: ISO Board of Governors",
+     "title": "Decision on Regional Organization for Western Energy loan guarantee for start-up funding, memorandum of 22 April 2026",
      "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/curt_try5.md; its passage is not held here",
-     "retrieved": "",
-     "primary": "grid operator"
-    },
-    {
-     "url": "https://www.caiso.com/documents/decision-on-regional-organization-for-western-energy-loan-guarantee-for-start-up-funding-motion-apr-2026.pdf",
-     "title": "Decision on Regional Organization for Western Energy loan guarantee for start-up funding",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/curt_try4.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "grid operator"
-    },
-    {
-     "url": "https://www.caiso.com/documents/aug-10-2026-order-accepting-tariff-revisions-regional-organization-for-western-energy-er26-2789.pdf",
-     "title": "196 FERC ¶ 61,120 California Independent System Operator Corporation Docket No. ER26-2789-000 ORDER ACCEPTING TARIFF REVISIONS (Issued August 10, 2026)",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/curt_try4.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "grid operator"
+     "passages": [
+      "Date: April 22, 2026 ... This memorandum recommends that the Board authorize Management to guarantee a commercial loan or line of credit to the ROWE up to a principal amount of $8.5 million, contingent on FERC ultimately accepting the tariff amendments establishing a cost recovery mechanism."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
-   "law": true,
-   "from": "docs/state/c930/reports/curt_try5.md",
-   "said": "CAISO management asked its Board of Governors to authorize a guarantee of a commercial loan or line of credit of up to USD 8.5 million for the start-up of the Regional Organization for Western Energy, incorporated in Delaware in January 2026, with repayment in 2028 and the guarantee contingent on FERC accepting tariff amendments for the recovery of its costs.",
-   "told_in": [
-    "docs/state/c930/reports/curt_try5.md",
-    "docs/state/c930/reports/curt_try4.md"
-   ],
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Date: April 22, 2026 ... This memorandum recommends that the Board authorize Management to guarantee a commercial loan or line of credit to the ROWE up to a principal amount of $8.5 million, contingent on FERC ultimately accepting the tariff amendments establishing a cost recovery mechanism.",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
    "state": {
-    "is": "final",
-    "by": "authorize"
+    "is": "followed",
+    "date": "2026-08-10",
+    "what": "The Board authorized the guarantee in April, and on 10 August 2026 the Federal Energy Regulatory Commission accepted the tariff revisions it depended on.",
+    "pages": [
+     "https://www.caiso.com/documents/aug-10-2026-order-accepting-tariff-revisions-regional-organization-for-western-energy-er26-2789.pdf"
+    ],
+    "said": "(Issued August 10, 2026) ... In this order, we accept CAISO’s proposed revisions, effective January 1, 2028, as requested. ... the CAISO Board in its April 2026 meeting authorized CAISO to provide a loan guarantee",
+    "publisher": "Federal Energy Regulatory Commission",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-04-21",
-   "what": "A federal judge ruled that the Department of Interior and the Army Corps of Engineers must end a set of policies limiting solar and wind permitting on federal land while litigation plays out.",
+   "what": "Chief Judge Denise Casper of the federal district court in Massachusetts preliminarily enjoined the Interior Department and the Army Corps of Engineers from enforcing five policies that restrict wind and solar permits, but only for the Green Energy Consumers Alliance and the members of the regional clean energy groups that sued.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "rank": 1,
-   "parties": "",
+   "parties": "Renew Northeast; Green Energy Consumers Alliance; U.S. Department of the Interior; U.S. Army Corps of Engineers",
    "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_25-cv-13961/pdf/USCOURTS-mad-1_25-cv-13961-0.pdf",
+     "title": "Renew Northeast et al. v. United States Department of the Interior et al., No. 25-cv-13961-DJC, Memorandum and Order",
+     "page_age": "",
+     "passages": [
+      "Filed 04/21/26 ... the Court ALLOWS Plaintiffs’ motion as to their request to enjoin the Agency Actions preliminarily with respect to GECA and the Regional Organization Plaintiffs’ members and DENIES same to the extent that it sought other relief ... the Court shall grant Plaintiffs’ motion as to their request for a preliminary injunction as sought as to the five Agency Actions with respect to GECA and the Regional Organization Plaintiffs’ members. ... /s Denise J. Casper Chief United States District Judge"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
+    },
     {
      "url": "https://www.utilitydive.com/news/court-trump-wind-solar-permitting/818152/",
      "title": "Court curtails Trump administration moves to stifle wind, solar development",
@@ -812,107 +1718,130 @@
      "read": "the events store's passages, as docs/state/c930/packets/final/curt.md prints them",
      "retrieved": "2026-12-14",
      "primary": "trade or business press"
-    },
-    {
-     "url": "https://www.latitudemedia.com/news/burgum-doi-will-fight-judges-ruling-lifting-renewable-energy-blockade/",
-     "title": "Burgum: DOI will fight judge’s ruling lifting renewable energy blockade",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/curt_try5.md; its passage is not held here",
-     "retrieved": "",
-     "primary": "trade or business press"
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
-   "law": true,
-   "from": "docs/state/c930/packets/final/curt.md",
-   "said": "A federal judge ruled that the Department of Interior and the Army Corps of Engineers must end a set of policies limiting solar and wind permitting on federal land while litigation plays out.",
-   "told_in": [
-    "docs/state/c930/packets/final/curt.md",
-    "docs/state/c930/reports/curt_try5.md",
-    "docs/state/c930/reports/curt_try4.md",
-    "docs/state/c930/reports/curt_try2.md",
-    "docs/state/c930/reports/curt_try1.md"
-   ],
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Filed 04/21/26 ... the Court ALLOWS Plaintiffs’ motion as to their request to enjoin the Agency Actions preliminarily with respect to GECA and the Regional Organization Plaintiffs’ members and DENIES same to the extent that it sought other relief ... the Court shall grant Plaintiffs’ motion as to their request for a preliminary injunction as sought as to the five Agency Actions with respect to GECA and the Regional Organization Plaintiffs’ members. ... /s Denise J. Casper Chief United States District Judge",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
    "state": {
-    "is": "final",
-    "by": "ruled"
+    "is": "not known"
    }
   },
   {
    "date": "2026-04",
-   "what": "California ISO's monthly market performance report states that curtailment of renewable energy increased in April 2026 compared to the previous month, with most curtailments continuing to be solar.",
+   "what": "CAISO's market performance report says that curtailment of renewable energy rose in April 2026 from the month before and that most of it was solar.",
    "kind": "record or published count",
-   "rank": 2,
-   "parties": "",
+   "rank": 1,
+   "parties": "California ISO",
    "sources": [
     {
      "url": "https://www.caiso.com/content/monthly-market-performance/apr-2026/renewable-resource.html",
-     "title": "Section 11 Renewable Resource",
+     "title": "Market Performance Report, April 2026, Section 11 Renewable Resource",
      "page_age": "",
      "passages": [
-      "**The curtailment of renewable energy increased in April 2026** compared to the previous month. Most curtailments continued to be solar.",
-      "The curtailment of renewable energy increased in April 2026 compared to the previous month."
+      "The curtailment of renewable energy increased in April 2026 compared to the previous month. Most curtailments continued to be solar."
      ],
-     "read": "the events store's passages, as docs/state/c930/packets/final/curt.md prints them",
-     "retrieved": "2026-12-14",
-     "primary": "grid operator"
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": false,
-   "from": "docs/state/c930/packets/final/curt.md",
-   "said": "California ISO's monthly market performance report states that curtailment of renewable energy increased in April 2026 compared to the previous month, with most curtailments continuing to be solar.",
-   "told_in": [
-    "docs/state/c930/packets/final/curt.md"
-   ],
+   "read": "2026-12-21",
+   "said": "The curtailment of renewable energy increased in April 2026 compared to the previous month. Most curtailments continued to be solar.",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
    "state": {
-    "is": "final",
-    "by": "states"
+    "is": "not known"
    }
   },
   {
    "date": "2026-03-24",
-   "what": "Arevon began construction of its USD 600 million, 250 MW/1,000 MWh Cormorant project in Daly City, California, under a long-term offtake agreement with MCE, an electricity provider serving Contra Costa, Marin, Napa and Solano counties.",
-   "kind": "agreement with a buyer or a supplier",
-   "rank": 3,
-   "parties": "Arevon",
+   "what": "Arevon began construction of its USD 600 million, 250 MW/1,000 MWh Cormorant battery project in Daly City, California, under a long-term offtake agreement with the electricity provider MCE.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "Arevon Energy; MCE",
    "sources": [
     {
      "url": "https://arevonenergy.com/news/releases/arevon-begins-construction-on-600-million-cormorant-energy-storage-project-in-california/",
-     "title": "Arevon Begins Construction on $600 Million Cormorant Energy Storage Project in California | Arevon",
+     "title": "Arevon Begins Construction on $600 Million Cormorant Energy Storage Project in California",
      "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/curt_try3.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "company release"
+     "passages": [
+      "(March 24, 2026) - Arevon Energy, Inc., a leading American energy developer, owner, and operator, today announced the start of construction on its 250 megawatt (MW)/1,000 megawatt-hour (MWh) Cormorant Energy Storage Project in Daly City, California. Once operational in 2027, the $600 million facility ... Arevon will own and operate Cormorant Energy Storage, which is under a long-term offtake agreement with MCE"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": false,
-   "from": "docs/state/c930/reports/curt_try3.md",
-   "said": "Arevon began construction of its USD 600 million, 250 MW/1,000 MWh Cormorant project in Daly City, California, under a long-term offtake agreement with MCE, an electricity provider serving Contra Costa, Marin, Napa and Solano counties.",
-   "told_in": [
-    "docs/state/c930/reports/curt_try3.md"
-   ],
+   "read": "2026-12-21",
+   "said": "(March 24, 2026) - Arevon Energy, Inc., a leading American energy developer, owner, and operator, today announced the start of construction on its 250 megawatt (MW)/1,000 megawatt-hour (MWh) Cormorant Energy Storage Project in Daly City, California. Once operational in 2027, the $600 million facility ... Arevon will own and operate Cormorant Energy Storage, which is under a long-term offtake agreement with MCE",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
    "state": {
-    "is": "open",
-    "by": "began construction"
+    "is": "followed",
+    "date": "2026-12-15",
+    "what": "Arevon closed approximately USD 566 million in financing for Cormorant, which is still under construction.",
+    "pages": [
+     "https://arevonenergy.com/news/releases/arevon-closes-566-million-in-financing-for-its-1000-megawatt-hour-cormorant-energy-storage-project-in-california/"
+    ],
+    "said": "(December 15, 2026) - Arevon Energy, Inc., a leading American energy developer, owner, and operator, announced the closing of approximately $566 million in financing for its 250 megawatt/1,000 megawatt-hour Cormorant Energy Storage Project, currently under construction in Daly City, California.",
+    "publisher": "Arevon Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-03-11",
-   "what": "Arevon Energy closed a USD 920 million financing package for its 300MW/1,200MWh Nighthawk Energy Storage Project in Poway, California.",
+   "what": "Arevon Energy closed a USD 920 million financing package for its 300 MW/1,200 MWh Nighthawk battery project in Poway, California: a USD 482 million debt facility, a USD 169 million preferred equity investment with Goldman Sachs Alternatives and a USD 268 million tax credit transfer commitment.",
    "kind": "private round or project finance",
    "rank": 1,
-   "parties": "Arevon Energy",
+   "parties": "Arevon Energy; Goldman Sachs Alternatives; CIBC",
    "sources": [
+    {
+     "url": "https://arevonenergy.com/news/releases/arevon-closes-920-million-in-financing-for-its-1200-megawatt-hour-nighthawk-energy-storage-project-in-california/",
+     "title": "Arevon Closes $920 Million in Financing for its 1,200 Megawatt-Hour Nighthawk Energy Storage Project in California",
+     "page_age": "",
+     "passages": [
+      "(March 11, 2026) - Arevon Energy, Inc. ... today announced it has successfully closed a $920 million financing package for its 300 megawatt (MW)/1,200 megawatt-hour (MWh) Nighthawk Energy Storage Project, currently under construction in Poway, California. ... includes a $482 million debt facility arranged by CIBC ... a $169 million preferred equity investment structured to simplify the monetization of tax credits with Goldman Sachs Alternatives; and a $268 million tax credit transfer commitment"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
+    },
     {
      "url": "https://www.energy-storage.news/us-roundup-over-us2-billion-of-financing-updates-from-arevon-primergy-and-gridstor/",
      "title": "Financing updates from GridStor, Arevon, and Primergy - Energy-Storage.News",
@@ -923,87 +1852,165 @@
      "read": "the events store's passages, as docs/state/c930/packets/final/curt.md prints them",
      "retrieved": "2026-12-14",
      "primary": "trade or business press"
-    },
-    {
-     "url": "https://arevonenergy.com/news/releases/arevon-closes-920-million-in-financing-for-its-1200-megawatt-hour-nighthawk-energy-storage-project-in-california/",
-     "title": "Arevon Closes $920 Million in Financing for its 1,200 Megawatt-Hour Nighthawk Energy Storage Project in California",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/curt_try4.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "company release"
-    },
-    {
-     "url": "https://arevonenergy.com/news/releases/arevons-300-megawatt-nighthawk-energy-storage-project-is-operational-in-poway-california/",
-     "title": "Arevon's 300 Megawatt Nighthawk Energy Storage Project is Operational in Poway, California",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/curt_try2.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "company release"
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": false,
-   "from": "docs/state/c930/packets/final/curt.md",
-   "said": "Arevon Energy closed a USD 920 million financing package for its 300MW/1,200MWh Nighthawk Energy Storage Project in Poway, California.",
-   "told_in": [
-    "docs/state/c930/packets/final/curt.md",
-    "docs/state/c930/reports/curt_try4.md",
-    "docs/state/c930/reports/curt_try3.md",
-    "docs/state/c930/reports/curt_try2.md",
-    "docs/state/c930/reports/curt_try1.md"
+   "read": "2026-12-21",
+   "said": "(March 11, 2026) - Arevon Energy, Inc. ... today announced it has successfully closed a $920 million financing package for its 300 megawatt (MW)/1,200 megawatt-hour (MWh) Nighthawk Energy Storage Project, currently under construction in Poway, California. ... includes a $482 million debt facility arranged by CIBC ... a $169 million preferred equity investment structured to simplify the monetization of tax credits with Goldman Sachs Alternatives; and a $268 million tax credit transfer commitment",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-08-12",
+    "what": "Arevon announced that Nighthawk is operational.",
+    "pages": [
+     "https://arevonenergy.com/news/releases/arevons-300-megawatt-nighthawk-energy-storage-project-is-operational-in-poway-california/"
+    ],
+    "said": "(August 12, 2026) - Arevon Energy, Inc., a leading American energy developer, owner, and operator, today announced that its 300 megawatt (MW)/1,200 megawatt-hour Nighthawk Energy Storage Project in Poway, California, is operational.",
+    "publisher": "Arevon Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-03-10",
+   "what": "Alphabet, Google's parent, completed its acquisition of the renewable energy developer Intersect for USD 5.9 billion, after purchase price adjustments.",
+   "kind": "acquisition or merger",
+   "rank": 1,
+   "parties": "Alphabet; Google; Intersect",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm",
+     "title": "Alphabet Inc., Form 10-Q for the quarter ended 31 March 2026",
+     "page_age": "",
+     "passages": [
+      "On March 10, 2026, we completed our acquisition of Intersect, a developer of renewable energy, for $5.9 billion, after purchase price adjustments."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
+    },
+    {
+     "url": "https://www.energy-storage.news/google-completes-us4-75-billion-intersect-power-acquisition-initial-focus-on-california-texas-solar-plus-storage/",
+     "title": "Google completes US$4.75 billion Intersect Power acquisition, initial focus on California & Texas solar-plus-storage ...",
+     "page_age": "",
+     "passages": [
+      "Google has finalised its acquisition of US renewable energy developer Intersect Power, as part of its plan to power its data centre expansions in the ..."
+     ],
+     "read": "the events store's passages, as docs/state/c930/packets/final/curt.md prints them",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
+    }
    ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "On March 10, 2026, we completed our acquisition of Intersect, a developer of renewable energy, for $5.9 billion, after purchase price adjustments.",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
    "state": {
     "is": "final",
-    "by": "closed"
+    "date": "2026-03-10",
+    "what": "The purchase is complete and Intersect is in Alphabet's accounts.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm"
+    ],
+    "said": "Following the close of the acquisition, the financial results are included in our consolidated financial statements and are allocated to our segments.",
+    "publisher": "Alphabet",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-03-05",
-   "what": "California Public Utilities Commission issued Decision requiring that at least one-quarter of each load-serving entity's procurement under the decision come from long-duration storage and/or clean firm resources.",
+   "what": "The California Public Utilities Commission issued Decision 26-02-057, adopted on 26 February 2026, which requires that at least one-quarter of each load-serving entity's procurement under it come from long-duration storage or clean firm resources.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "rank": 1,
-   "parties": "",
+   "parties": "California Public Utilities Commission",
    "sources": [
     {
      "url": "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF",
-     "title": "601777006 - 1 - ALJ/JF2/nd3 Date of Issuance 3/5/2026",
+     "title": "Decision 26-02-057, Decision Requiring 2029-2032 Electric Resource Procurement and Transmitting Portfolios for 2026-2027 Transmission Planning Process",
      "page_age": "",
      "passages": [
-      "Therefore, instead of a cap on storage resources, we will instead make a · requirement that at **least one-quarter of each LSE’s procurement used to s..."
+      "Date of Issuance 3/5/2026 Decision 26-02-057 February 26, 2026 ... at least one-quarter of each LSE’s procurement used to satisfy the requirements of this decision come from either long-duration storage"
      ],
-     "read": "the events store's passages, as docs/state/c930/packets/final/curt.md prints them",
-     "retrieved": "2026-12-14",
-     "primary": "agency or regulator"
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
-   "law": true,
-   "from": "docs/state/c930/packets/final/curt.md",
-   "said": "California Public Utilities Commission issued Decision requiring that at least one-quarter of each load-serving entity's procurement under the decision come from long-duration storage and/or clean firm resources.",
-   "told_in": [
-    "docs/state/c930/packets/final/curt.md",
-    "docs/state/c930/reports/curt_try5.md",
-    "docs/state/c930/reports/curt_try4.md",
-    "docs/state/c930/reports/curt_try1.md"
-   ],
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Date of Issuance 3/5/2026 Decision 26-02-057 February 26, 2026 ... at least one-quarter of each LSE’s procurement used to satisfy the requirements of this decision come from either long-duration storage",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
    "state": {
     "is": "final",
-    "by": "issued"
+    "date": "2026-12-21",
+    "what": "The order stands: the Governor's account of 21 December 2026 tells it as the state's rule for 2029 to 2032.",
+    "pages": [
+     "https://www.gov.ca.gov/2026/12/21/governor-newsom-delivers-californias-biggest-year-ever-for-clean-energy-8000-megawatts-added-as-pollution-falls-and-the-economy-grows/"
+    ],
+    "said": "in February, the CPUC ordered new clean energy and storage for 2029-2032, with at least 25% coming from clean firm and/or long-duration energy storage resources.",
+    "publisher": "Governor of California",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-03",
-   "what": "Ormat Technologies announced commercial operation of its 80MW/320MWh Shirk battery energy storage system in Visalia, California.",
+   "what": "Ormat Technologies began commercial operation of its 80 MW/320 MWh Shirk battery under a 15-year resource adequacy agreement with the City of Riverside, California.",
    "kind": "construction, first operation or restart step",
    "rank": 3,
-   "parties": "Ormat Technologies",
+   "parties": "Ormat Technologies; City of Riverside",
    "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1296445/000143774926015235/ex_958050.htm",
+     "title": "Ormat Technologies, Exhibit 99.1 to Form 8-K of 6 May 2026, first quarter 2026 results",
+     "page_age": "",
+     "passages": [
+      "In March 2026, we commenced commercial operations at the 80MW/320MWh Shirk energy storage facility under a 15-year Resource Adequacy Purchase and Sale Agreement with the City of Riverside."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
+    },
     {
      "url": "https://www.energy-storage.news/ormat-technologies-begins-commercial-operations-at-320mwh-california-bess/",
      "title": "Ormat begins commercial operations at 320MWh California BESS - Energy-Storage.News",
@@ -1017,123 +2024,250 @@
      "primary": "trade or business press"
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": false,
-   "from": "docs/state/c930/packets/final/curt.md",
-   "said": "Ormat Technologies announced commercial operation of its 80MW/320MWh Shirk battery energy storage system in Visalia, California.",
-   "told_in": [
-    "docs/state/c930/packets/final/curt.md"
-   ],
+   "read": "2026-12-21",
+   "said": "In March 2026, we commenced commercial operations at the 80MW/320MWh Shirk energy storage facility under a 15-year Resource Adequacy Purchase and Sale Agreement with the City of Riverside.",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
    "state": {
     "is": "final",
-    "by": "announced"
+    "date": "2026-03",
+    "what": "Shirk is in commercial operation.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1296445/000143774926015235/ex_958050.htm"
+    ],
+    "said": "we commenced commercial operations at the 80MW/320MWh Shirk energy storage facility",
+    "publisher": "Ormat Technologies",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-03",
-   "what": "Google completed its USD 4.75 billion acquisition of US renewable energy developer Intersect Power, as part of its plan to power its data centre expansions in the US.",
-   "kind": "acquisition or merger",
-   "rank": 3,
-   "parties": "Google; Intersect Power",
+   "what": "The Bonneville Power Administration put out for comment, from 12 March to 3 April 2026, a proposed decision to join Southwest Power Pool's Markets+.",
+   "kind": "market design or grid operator's rule",
+   "rank": 1,
+   "parties": "Bonneville Power Administration; Southwest Power Pool",
    "sources": [
     {
-     "url": "https://www.energy-storage.news/google-completes-us4-75-billion-intersect-power-acquisition-initial-focus-on-california-texas-solar-plus-storage/",
-     "title": "Google completes US$4.75 billion Intersect Power acquisition, initial focus on California & Texas solar-plus-storage ...",
+     "url": "https://www.bpa.gov/learn-and-participate/projects/day-ahead-market",
+     "title": "Day-Ahead Market",
      "page_age": "",
      "passages": [
-      "Google has finalised its acquisition of US renewable energy developer Intersect Power, as part of its plan to power its data centre expansions in the ..."
+      "BPA’s Proposed Decision to Join SPP Markets+ - 2026 ... Proposed Decision and Administrator's Letter ... Comments 2026 Comment period March 12 - April 3"
      ],
-     "read": "the events store's passages, as docs/state/c930/packets/final/curt.md prints them",
-     "retrieved": "2026-12-14",
-     "primary": "trade or business press"
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": false,
-   "from": "docs/state/c930/packets/final/curt.md",
-   "said": "Google completed its USD 4.75 billion acquisition of US renewable energy developer Intersect Power, as part of its plan to power its data centre expansions in the US.",
-   "told_in": [
-    "docs/state/c930/packets/final/curt.md"
-   ],
+   "read": "2026-12-21",
+   "said": "BPA’s Proposed Decision to Join SPP Markets+ - 2026 ... Proposed Decision and Administrator's Letter ... Comments 2026 Comment period March 12 - April 3",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
    "state": {
-    "is": "final",
-    "by": "completed"
+    "is": "still open",
+    "date": "2026-11-23",
+    "what": "Bonneville has reopened the choice under its new Administrator, Travis Kavulla: early in the new year it plans a draft decision on whether to go on with Markets+, turn to CAISO's Extended Day-Ahead Market, stay as it is or do something else.",
+    "pages": [
+     "https://www.bpa.gov/learn-and-participate/projects/day-ahead-market"
+    ],
+    "said": "BPA Administrator Travis Kavulla has committed to evaluate the Day-Ahead Market decision with fresh eyes ... Early in the new year, BPA plans to issue a draft decision on whether to continue to pursue Southwest Power Pool’s Markets+, pivot toward the California Independent System Operator's Extended Day-Ahead Market, maintain the status quo, or adopt an alternative approach ... Nov. 23, 2026 SCL Letter to BPA Administrator",
+    "publisher": "Bonneville Power Administration",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-02-27",
-   "what": "Grant County Public Utility District and Tacoma Power committed to join Markets+ on 1 October 2028, joining Puget Sound Energy and Chelan County PUD in its second wave, while Arizona Public Service, Powerex, Public Service Company of Colorado, Salt River Project and Tucson Electric have signed agreements to participate when it launches in October 2027, and the Bonneville Power Administration decided in May 2025 to pursue participation.",
+   "what": "Grant County Public Utility District and Tacoma Power committed to join Markets+, Southwest Power Pool's Western day-ahead and real-time market, on 1 October 2028, a year after its start with Arizona Public Service, Powerex, Public Service Company of Colorado, Salt River Project and Tucson Electric.",
    "kind": "market design or grid operator's rule",
-   "rank": 3,
-   "parties": "Grant County Public Utility District and Tacoma Power",
+   "rank": 1,
+   "parties": "Grant County Public Utility District; Tacoma Power; Southwest Power Pool",
    "sources": [
     {
      "url": "https://spp.org/news-list/more-pacific-northwest-entities-commit-to-join-marketsplus/",
-     "title": "More Pacific Northwest entities commit to join Markets+ - Southwest Power Pool",
+     "title": "More Pacific Northwest entities commit to join Markets+",
      "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/curt_try3.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "grid operator"
+     "passages": [
+      "February 27, 2026 ... Grant County Public Utility District (PUD) and Tacoma Power announced their commitment to join Markets+, Southwest Power Pool’s (SPP) western day-ahead and real-time market, on Oct. 1, 2028. ... Arizona Public Service, Powerex, Public Service Company of Colorado, Salt River Project and Tucson Electric have already signed agreements to participate in Markets+ when it launches in October 2027."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": false,
-   "from": "docs/state/c930/reports/curt_try3.md",
-   "said": "Grant County Public Utility District and Tacoma Power committed to join Markets+ on 1 October 2028, joining Puget Sound Energy and Chelan County PUD in its second wave, while Arizona Public Service, Powerex, Public Service Company of Colorado, Salt River Project and Tucson Electric have signed agreements to participate when it launches in October 2027, and the Bonneville Power Administration decided in May 2025 to pursue participation.",
-   "told_in": [
-    "docs/state/c930/reports/curt_try3.md"
-   ],
+   "read": "2026-12-21",
+   "said": "February 27, 2026 ... Grant County Public Utility District (PUD) and Tacoma Power announced their commitment to join Markets+, Southwest Power Pool’s (SPP) western day-ahead and real-time market, on Oct. 1, 2028. ... Arizona Public Service, Powerex, Public Service Company of Colorado, Salt River Project and Tucson Electric have already signed agreements to participate in Markets+ when it launches in October 2027.",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
    "state": {
-    "is": "final",
-    "by": "signed"
+    "is": "still open",
+    "date": "2026-10-01",
+    "what": "Markets+ has not started: CAISO and Southwest Power Pool's joint report gives its first day as 1 October 2027.",
+    "pages": [
+     "https://www.caiso.com/documents/sep-30-2026-joint-report-of-the-california-independent-system-operator-corporation-and-southwest-power-pool-inc-ad26-10.pdf"
+    ],
+    "said": "Markets+ 34 begins operation on October 1, 2027",
+    "publisher": "California ISO and Southwest Power Pool",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-02-26",
-   "what": "Decision 26-02-057, Decision Requiring 2029-2032 Electric Resource Procurement and Transmitting Portfolios for 2026-2027 Transmission Planning Process (California Public Utilities Commission): Orders 2,000 MW by each of 2030, 2031 and 2032; one-quarter clean firm or long-duration storage.",
+   "what": "The California Public Utilities Commission adopted Decision 26-02-057, which orders retail electricity providers to procure 2,000 MW of net qualifying capacity by 2030, another 2,000 MW by 2031 and another 2,000 MW by 2032.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 3,
+   "rank": 1,
    "parties": "California Public Utilities Commission",
    "sources": [
     {
      "url": "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF",
      "title": "Decision 26-02-057, Decision Requiring 2029-2032 Electric Resource Procurement and Transmitting Portfolios for 2026-2027 Transmission Planning Process",
      "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/curt_try3.md; its passage is not held here",
-     "retrieved": "",
-     "primary": "agency or regulator"
+     "passages": [
+      "Decision 26-02-057 February 26, 2026 BEFORE THE PUBLIC UTILITIES COMMISSION OF THE STATE OF CALIFORNIA ... 2,000 megawatts (MW) of net qualifying capacity (NQC) by 2030, another 2,000 MW NQC, by 2031, and an additional 2,000 MW NQC by 2032."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
-   "law": true,
-   "from": "docs/state/c930/reports/curt_try3.md",
-   "said": "2026-02-26 California Public Utilities Commission: Decision 26-02-057, Decision Requiring 2029-2032 Electric Resource Procurement and Transmitting Portfolios for 2026-2027 Transmission Planning Process | why: Orders 2,000 MW by each of 2030, 2031 and 2032; one-quarter clean firm or long-duration storage",
-   "told_in": [
-    "docs/state/c930/reports/curt_try3.md",
-    "docs/state/c930/reports/curt_try2.md"
-   ],
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Decision 26-02-057 February 26, 2026 BEFORE THE PUBLIC UTILITIES COMMISSION OF THE STATE OF CALIFORNIA ... 2,000 megawatts (MW) of net qualifying capacity (NQC) by 2030, another 2,000 MW NQC, by 2031, and an additional 2,000 MW NQC by 2032.",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
    "state": {
     "is": "final",
-    "by": "Decision"
+    "date": "2026-12-21",
+    "what": "The order stands: the Governor's account of 21 December 2026 tells it as the state's rule for 2029 to 2032.",
+    "pages": [
+     "https://www.gov.ca.gov/2026/12/21/governor-newsom-delivers-californias-biggest-year-ever-for-clean-energy-8000-megawatts-added-as-pollution-falls-and-the-economy-grows/"
+    ],
+    "said": "in February, the CPUC ordered new clean energy and storage for 2029-2032, with at least 25% coming from clean firm and/or long-duration energy storage resources.",
+    "publisher": "Governor of California",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
-   "date": "2026-01-23",
-   "what": "The U.S. Department of Energy announced it will restructure or eliminate USD 83.6 billion in loans and conditional commitments, shifting away from wind and solar, with approximately USD 9.5 billion in wind and solar subsidies eliminated.",
+   "date": "2026-02-04",
+   "what": "Lunar Energy, which sells home batteries and the software that runs them as virtual power plants, raised a USD 102 million Series D led by B Capital and Prelude Ventures, after a USD 130 million Series C led by Activate Capital that it had not announced.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "Lunar Energy; B Capital; Prelude Ventures; Activate Capital",
+   "sources": [
+    {
+     "url": "https://www.lunarenergy.com/blog/lunar-energy-raises-232-million-to-scale-home-battery-deployments-and-ai-powered-vpp-software",
+     "title": "Lunar Energy raises $232 million to scale home battery deployments and AI-powered VPP software",
+     "page_age": "",
+     "passages": [
+      "February 4, 2026 - Lunar Energy, the leader in integrated home battery systems and Virtual Power Plant software, today announced it raised $102 million in an oversubscribed Series D round led by B Capital and Prelude Ventures. This round follows a previously unannounced Series C financing of $130 million led by Activate Capital."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "February 4, 2026 - Lunar Energy, the leader in integrated home battery systems and Virtual Power Plant software, today announced it raised $102 million in an oversubscribed Series D round led by B Capital and Prelude Ventures. This round follows a previously unannounced Series C financing of $130 million led by Activate Capital.",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-02-04",
+    "what": "The round is raised.",
+    "pages": [
+     "https://www.lunarenergy.com/blog/lunar-energy-raises-232-million-to-scale-home-battery-deployments-and-ai-powered-vpp-software"
+    ],
+    "said": "today announced it raised $102 million in an oversubscribed Series D round led by B Capital and Prelude Ventures",
+    "publisher": "Lunar Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-01-22",
+   "what": "The U.S. Department of Energy announced that its Office of Energy Dominance Financing is restructuring, revising or eliminating more than USD 83 billion in loans and conditional commitments of the Biden-era portfolio, and has eliminated around USD 9.5 billion in wind and solar projects.",
    "kind": "loan, guarantee, award or programme",
    "rank": 2,
-   "parties": "U.S. Department of Energy",
+   "parties": "U.S. Department of Energy; Office of Energy Dominance Financing",
    "sources": [
+    {
+     "url": "https://www.energy.gov/articles/energy-department-reins-over-83-billion-biden-era-loans-and-conditional-commitments",
+     "title": "Energy Department Reins in Over $83 Billion in Biden-Era Loans and Conditional Commitments",
+     "page_age": "",
+     "passages": [
+      "The U.S. Department of Energy (DOE) announced today that the Office of Energy Dominance Financing (EDF) is restructuring, revising, or eliminating more than $83 billion in Green New Scam loans and conditional commitments from the Biden-era loan portfolio. ... EDF has eliminated around $9.5 billion in government-subsidized, intermittent wind and solar projects"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
+    },
     {
      "url": "https://www.pv-magazine.com/2026/01/23/u-s-government-cuts-83-billion-in-loans-reversing-energy-transition-funding/",
      "title": "U.S. government cuts $83 billion in loans, reversing energy transition funding",
@@ -1159,19 +2293,30 @@
      "primary": "trade or business press"
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": false,
-   "from": "docs/state/c930/packets/final/curt.md",
-   "said": "The U.S. Department of Energy announced it will restructure or eliminate USD 83.6 billion in loans and conditional commitments, shifting away from wind and solar, with approximately USD 9.5 billion in wind and solar subsidies eliminated.",
-   "told_in": [
-    "docs/state/c930/packets/final/curt.md",
-    "docs/state/c930/reports/curt_try1.md"
-   ],
+   "read": "2026-12-21",
+   "said": "The U.S. Department of Energy (DOE) announced today that the Office of Energy Dominance Financing (EDF) is restructuring, revising, or eliminating more than $83 billion in Green New Scam loans and conditional commitments from the Biden-era loan portfolio. ... EDF has eliminated around $9.5 billion in government-subsidized, intermittent wind and solar projects",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
    "state": {
-    "is": "open",
-    "by": "conditional commitment"
+    "is": "still open",
+    "date": "2026-01-22",
+    "what": "The revision runs on: at the last account found, of USD 104 billion of loan obligations almost USD 30 billion was cancelled or being cancelled and another USD 53 billion was in revision.",
+    "pages": [
+     "https://www.energy.gov/articles/energy-department-reins-over-83-billion-biden-era-loans-and-conditional-commitments"
+    ],
+    "said": "Of the $104 billion in Biden-era principal loan obligations, EDF has completed or is in the process of de-obligating almost $30 billion, with another $53 billion in revision.",
+    "publisher": "U.S. Department of Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
@@ -1206,8 +2351,117 @@
     "docs/state/c930/reports/curt_try2.md"
    ],
    "state": {
-    "is": "final",
-    "by": "appointed"
+    "is": "followed",
+    "date": "2026-09",
+    "what": "ROWE's first board of directors was named; it is expected to begin governing the regional markets in 2028.",
+    "pages": [
+     "https://www.caiso.com/about/news/energy-matters-blog/california-iso-2026-year-in-review"
+    ],
+    "said": "That shift is on track to begin in 2028 once our Board of Governors and the California Public Utilities Commission have determined that certain governance-related conditions have been met. The ROWE’s inaugural board of directors was named in September",
+    "publisher": "California ISO",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2025-12-22",
+   "what": "Alphabet agreed to buy Intersect for USD 4.75 billion in cash plus the assumption of debt, leaving out Intersect's operating assets in Texas and its operating and in-development assets in California.",
+   "kind": "acquisition or merger",
+   "rank": 1,
+   "parties": "Alphabet; Google; Intersect",
+   "sources": [
+    {
+     "url": "https://abc.xyz/investor/news/news-details/2025/Alphabet-Announces-Agreement-to-Acquire-Intersect-to-Advance-U-S--Energy-Innovation-2025-DVIuVDM9wW/default.aspx",
+     "title": "Alphabet Announces Agreement to Acquire Intersect to Advance U.S. Energy Innovation",
+     "page_age": "",
+     "passages": [
+      "December 22, 2025 - Alphabet today announced a definitive agreement to acquire Intersect, which provides data center and energy infrastructure solutions, for $4.75 billion in cash, plus the assumption of debt. ... Intersect’s existing operating assets in Texas, and its operating and in-development assets in California, will not be part of the acquisition."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "December 22, 2025 - Alphabet today announced a definitive agreement to acquire Intersect, which provides data center and energy infrastructure solutions, for $4.75 billion in cash, plus the assumption of debt. ... Intersect’s existing operating assets in Texas, and its operating and in-development assets in California, will not be part of the acquisition.",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-03-10",
+    "what": "Alphabet completed the purchase for USD 5.9 billion, after purchase price adjustments.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm"
+    ],
+    "said": "On March 10, 2026, we completed our acquisition of Intersect, a developer of renewable energy, for $5.9 billion, after purchase price adjustments.",
+    "publisher": "Alphabet",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2025-09-19",
+   "what": "Governor Newsom signed Assembly Bill 825, the California law that opens the way to independent regional governance of the Western markets CAISO runs.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "Governor of California; California Legislature; California ISO",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/about/news/gov-newsom-signs-landmark-legislation-for-independent-governance-of-western-electricity-markets",
+     "title": "Gov. Newsom signs landmark legislation for independent governance of Western electricity markets",
+     "page_age": "",
+     "passages": [
+      "09/19/2025 Governor Newsom’s signing of Assembly Bill 825 is a landmark achievement ... this crucial next step toward independent governance of Western electricity markets. Now that AB 825 is signed into law"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "09/19/2025 Governor Newsom’s signing of Assembly Bill 825 is a landmark achievement ... this crucial next step toward independent governance of Western electricity markets. Now that AB 825 is signed into law",
+   "checked": {
+    "by": "second reader, curt_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-01",
+    "what": "The Regional Organization for Western Energy and CAISO published the framework for that governance, which they say is consistent with the law.",
+    "pages": [
+     "https://www.caiso.com/about/news/news-releases/rowe-and-caiso-announce-conceptual-framework-for-independent-regional-market-governance"
+    ],
+    "said": "12/01/2026 ... The framework enables a new governance model under which ROWE will oversee rules for the regional energy markets operated by CAISO, which is consistent with California Assembly Bill 825.",
+    "publisher": "California ISO",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_events",
+     "day": "2026-12-21"
+    }
    }
   }
  ],
@@ -1259,12 +2513,9 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-10-01 Portland General Electric will officially join the Extended Day-Ahead: left open by its own words (will officially join), and no later held line says what became of it",
-  "2026-10-01 CAISO and SPP filed a joint report with the: left open by its own words (filed), and no later held line says what became of it",
-  "2026-09-08 United States Environmental Protection Agency announced the start of: left open by its own words (expected to), and no later held line says what became of it",
   "2026-05-13 Interior Secretary Doug Burgum said the administration will appeal: left open by its own words (will appeal), and no later held line says what became of it",
-  "2026-03-24 Arevon began construction of its USD 600 million, 250: left open by its own words (began construction), and no later held line says what became of it",
-  "2026-01-23 The U.S. Department of Energy announced it will restructure: left open by its own words (conditional commitment), and no later held line says what became of it",
+  "2026-04-21 Chief Judge Denise Casper of the federal district court: told once, and no later held line says where it stands",
+  "2026-04 CAISO's market performance report says that curtailment of renewable: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): Bonneville's 16 March 2026 proposed decision is missing (curt_try5 a)",
   "missing or stale (a reader's lead): Record April and May 2026 curtailment is not told (curt_try5 a)",
   "missing or stale (a reader's lead): ROWE loan guarantee told only to the request, not FERC's August acceptance (curt_try5 a)",
