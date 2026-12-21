@@ -61,3 +61,8 @@ Each can be undone with one commit, or as said.
     begins with how to cite (BW12); the debt coverage card names its debt (BW13); Ask's note says the longer tables go
     further back (BW17); ERCOT's report is said to be the newest held (BW18); the battery tab's CO2 difference equals the two
     printed figures subtracted (BW26). The order of the data page's sections is your mockup's and was not touched.
+
+13. **A region's demand is summed without the authorities that only generate** (EIA's own list). Four regions had no
+    demand in the table; no page used it. Undo: revert session 30018.
+14. **Three things that ran past a phone's screen** (the grid pages' largest source, a label on `/congestion`, one on
+    `/shoulder`) are pulled in. On a wide screen the bars are as before. Undo: revert session 30019.

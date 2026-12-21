@@ -70,7 +70,7 @@ function DayChart({ v }: { v: View }) {
           <title>{`${s.replace("_", " ")}: ${Array.from({ length: 24 }, (_, h) => `${hourName(h)} ${Math.round(v.hour(s, h)?.value ?? 0).toLocaleString("en-US")}`).join(", ")} MW`}</title>
         </path>
       ))}
-      {[0, 3, 6, 9, 12, 15, 18, 21, 24].map((h) => <text key={h} x={x(h)} y={H - bot + 16} textAnchor="middle" fontSize="11" fill="var(--color-muted)">{hourName(h).replace("midnight", "24:00")}</text>)}
+      {[0, 3, 6, 9, 12, 15, 18, 21, 24].map((h) => <text key={h} x={x(h)} y={H - bot + 16} textAnchor={h === 24 ? "end" : "middle"} fontSize="11" fill="var(--color-muted)">{hourName(h).replace("midnight", "24:00")}</text>)}
       <text x={L} y={11} fontSize="11" fill="var(--color-muted)">MW, local time</text>
     </svg>
   );
