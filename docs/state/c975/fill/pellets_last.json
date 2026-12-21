@@ -1,0 +1,70 @@
+{
+ "key": "pellets",
+ "niche": "US wood pellet production for export",
+ "geography": "United States",
+ "by": "last pass",
+ "day": "2026-12-21",
+ "companies": [
+  {
+   "name": "Highland Pellets, LLC",
+   "owner": {
+    "value": "OIC, formerly Orion Energy Partners, which funded it in 2020 and calls the investment current; the page names no other backer",
+    "as": "investors",
+    "url": "https://oic.com/investments/highland-pellets",
+    "said": "Highland Pellets is a company OIC has funded. Focus subsector: Renewable Fuels. Investment date: 2020. The investment is current. ... Highland Pellets Closes $135 Million Capital Partnership with Orion Energy Partners",
+    "publisher": "OIC"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "highlandpellets.com gives no readable text, highland-pellets.com does not serve its robots file; OIC's page, the Sustainable Biomass Program's audit and the Arkansas air permit do not say how it is held",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Mitsubishi Corporation",
+   "status": {
+    "value": "Public",
+    "ticker": "Tokyo: 8058",
+    "url": "https://indexes.nikkei.co.jp/en/nkave/index/component",
+    "said": "Components:Nikkei Stock Average (Nikkei 225) ... Trading Companies Code Company Name ... 8058 MITSUBISHI CORP.",
+    "publisher": "Nikkei Inc., the index's keeper"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Fram Renewable Fuels, LLC",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "framfuels.com, the Sustainable Biomass Program's pages and Enviva's SEC filings do not say how it is held",
+    "owner": "the same pages name no owner",
+    "round": "the same pages give no round; no Form D found"
+   }
+  },
+  {
+   "name": "RWE AG",
+   "not_found": {
+    "role": "RWE's pages on its Dutch biomass plants say nothing of where the pellets come from, and Enviva's SEC filings do not name RWE: no primary page ties it to US pellets",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [],
+ "permission": [
+  {
+   "url": "https://www.mitsubishicorp.com/",
+   "why": "robots file answers HTTP 403"
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "key": "lng",
+ "niche": "US LNG export terminals",
+ "geography": "United States",
+ "by": "last pass",
+ "day": "2026-12-21",
+ "companies": [
+  {
+   "name": "Delfin Midstream Inc.",
+   "status": {
+    "value": "Private",
+    "url": "https://www.energy.gov/sites/default/files/2026-07/Delfin%20DOE%20filing%20re.%20FLNG%201%20JV%20ownership%20%28070126%20Final%29_Structure%20Chart.pdf",
+    "said": "Delfin LNG has been, and remains, a wholly-owned subsidiary of Delfin Midstream, Inc. (\"DMI\"). The ownership of DMI was detailed in a notice submitted to DOE/FE pursuant to the CIC Procedures on July 10, 2018.8 Since that time, there have been no changes in the ownership of Delfin LNG or DMI that constituted a change of control ... DMI did enter into a strategic investment agreement with Mitsui O.S.K. Lines, Ltd. ... acquired a 3.18% ownership interest in DMI.",
+    "publisher": "Delfin LNG (its filing of 1 July 2026 to the US Department of Energy)"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Glenfarne",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "glenfarnegroup.com refuses the reader (robots file, HTTP 403); texaslng.com, alaska-lng.com, Texas LNG's report to the Department of Energy of September 2026 and SEC filings name no owner of the group",
+    "round": "glenfarnegroup.com refuses the reader (robots file, HTTP 403); texaslng.com, alaska-lng.com, Texas LNG's report to the Department of Energy of September 2026 and SEC filings give only the USD 500 million that HPS leads in Texas LNG, a project's money and not the group's"
+   }
+  },
+  {
+   "name": "Stonepeak",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "stonepeak.com, its SEC ownership filings and Louisiana LNG's filing of May 2025 to the Department of Energy: none says how the firm is held",
+    "owner": "the same pages name funds and general partners, not the firm's owners; the SEC's adviser register refuses the reader",
+    "round": "the same pages: none"
+   }
+  },
+  {
+   "name": "Kimmeridge",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "kimmeridge.com, its SEC ownership filings and Commonwealth LNG's filings of 2025 and 2026 to the Department of Energy: none says how the firm is held",
+    "owner": "the same pages name its managers and Kimmeridge Energy Management Company, LLC, not that company's owners; the SEC's adviser register refuses the reader",
+    "round": "the same pages: none"
+   }
+  }
+ ],
+ "plants": [
+  {
+   "plant": "Rio Grande LNG terminal",
+   "owner": "Joint ventures, train by train, as the Department of Energy set them out on 26 January 2026: Trains 1 to 3 through a holding company in which a Global Infrastructure Partners vehicle has at least 46.12% and, through that vehicle, affiliates of ADNOC 11.7%, the other holders not named; Train 4 by a Global Infrastructure Partners vehicle (50%), NextDecade (40%) and TotalEnergies (10%); Train 5 by a Global Infrastructure Partners vehicle (50%) and NextDecade (50%). The sale by Global Infrastructure Partners of part of its share in Trains 4 and 5 to XRG, completed on 2 July 2026, came after and is not in these shares",
+   "url": "https://www.energy.gov/sites/default/files/2026-01/Rio%20Grande%20LNG%202026%20CIC%20Response%20Letter%20-%20FINAL.pdf",
+   "said": "GIP V Velocity Aggregator T4, L.P. ... and Global LNG North America Corp., a subsidiary of TotalEnergies SE, acquired 50% and 10% membership interests, respectively, in Rio Grande LNG Train 4 Intermediate Holdings, LLC ... NextDecade LNG remains the owner of a 40% membership interest in RGIH 4 ... GIP V Velocity is \"an indirect upstream owner of a minimum of 46.12% economic interest in Rio Grande LNG Intermediate Holdings, LLC\" (RGIH) ... ADNOC, through its affiliates, acquiring an 11.7% equity stake in RGLNG. ... GIP V Velocity Aggregator T5, L.P. ... acquired a 50% membership interest in Rio Grande LNG Train 5 Intermediate Holdings, LLC (RGIH 5) ... NextDecade LNG remains the owner of a 50% membership interest in RGIH 5",
+   "publisher": "US Department of Energy (letter in docket 15-190-LNG)"
+  }
+ ],
+ "events": [
+  {
+   "gap": "Cheniere signed agreements to sell QatarEnergy 4 million tonnes",
+   "date": "2026-10-22",
+   "what": "Cheniere signed agreements to sell QatarEnergy 4 million tonnes of LNG a year from Sabine Pass and Corpus Christi, from the early 2030s through 2054.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Cheniere Energy; QatarEnergy",
+   "law": false,
+   "rank": 2,
+   "state": {
+    "is": "followed",
+    "date": "2026-11-30",
+    "what": "Cheniere announced that its board had decided to build the first phase of the Sabine Pass expansion.",
+    "url": "https://lngir.cheniere.com/news-events/press-releases/detail/354/cheniere-announces-positive-final-investment-decision-on",
+    "said": "November 30, 2026 8:30am EST ... announced today that its Board of Directors has made a positive Final Investment Decision (\"FID\") with respect to the first phase of the SPL Expansion Project",
+    "publisher": "Cheniere Energy, Inc."
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://glenfarnegroup.com/",
+   "why": "robots file answers HTTP 403: the group's own pages, which may name its owner"
+  },
+  {
+   "url": "https://adviserinfo.sec.gov/",
+   "why": "refused to the reader: Form ADV names the owners of Stonepeak and Kimmeridge"
+  }
+ ]
+}

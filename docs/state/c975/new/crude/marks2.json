@@ -1,0 +1,178 @@
+{
+ "by": "second reader, crude 2",
+ "day": "2026-12-21",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "p1": {
+   "mark": "right",
+   "why": ""
+  },
+  "p2": {
+   "mark": "wrong",
+   "why": "The owner list leaves out the largest holder: Shell's own exhibit for 31 December 2025 (https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/a2025exhibits-81.htm) gives Shell 46% of LOOP LLC, beside MPLX's 41% and Marathon Petroleum's 10%, so the cell accounts for only 51%."
+  },
+  "p3": {
+   "mark": "wrong",
+   "why": "The owner holds, but the cell says the port is being built: the cited page is of February 2025 and calls the terminal proposed, the approval was vacated on 12 August 2026, and the Maritime Administration reopened the application on 18 December 2026 (https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25796.pdf); no page read shows building under way."
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "wrong",
+   "why": "Not the present state: on 18 December 2026 the Maritime Administration published a new notice (91 FR 83951, https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25796.pdf) that designates the application area again with the offshore pipeline in it, as the ruling requires, and calls for rival applications, with notices of intent due by 16 February 2027; the ruling of 12 August is true but is no longer the last step."
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "wrong",
+   "why": "Not the present state: on 18 December 2026 the Maritime Administration published a new notice (91 FR 83951, https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25796.pdf) that designates the application area again with the offshore pipeline in it, as the ruling requires, and calls for rival applications, with notices of intent due by 16 February 2027; the ruling of 12 August is true but is no longer the last step."
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "wrong",
+   "why": "Not the present state: on 18 December 2026 the Maritime Administration published a new notice (91 FR 83951, https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25796.pdf) that designates the application area again with the offshore pipeline in it, as the ruling requires, and calls for rival applications, with notices of intent due by 16 February 2027; the cell says no later decision was found and stops at 12 August."
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

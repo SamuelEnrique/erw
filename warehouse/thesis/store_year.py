@@ -21,6 +21,9 @@ _AGENCY = re.compile(r"\b(?:Department|Commission|Courts?|Agency|Administration|
                      r"[Gg]overnments?|Ministry|Office of|Revenue Service|Cooperative Service|Federal Register|White House|EPA|FERC|NRC|DOE|USDA|IRS|PUCT?|CPUC|CARB|ERCOT|CAISO|California ISO|"
                      r"Independent System Operator|Reliability Council|PJM|SPP|Southwest Power Pool|MISO|NYISO|ISO New England|European Union|Ofgem|Attorneys? General|Interior|States? of|states?)\b")
 # a company's own affair, whatever body it stands before
+_NOT_PUBLIC = re.compile(r"\b(?:Defense Council|Club|Alliance|Association|Coalition|Manufacturers|Foundation|Energy Council|Trade Council|Ltd|LLC|Inc|Corp|announces?|approves?|issues?|orders?|signed|proposes?|suing|sues?)\b", re.I)
+_COURT = re.compile(r"\b(?:the )?((?:US |U\.S\. )?(?:Court of Appeals for the )?(?:D\.C\.|First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth|Tenth|Eleventh|Federal) Circuit|"
+                    r"(?:US |U\.S\. )?District Court for the [A-Z]\w+ District of [A-Z]\w+(?: [A-Z]\w+)?)")
 _OWN_AFFAIR = re.compile(r"\b(?:class action|securities|arbitrat\w+|shareholders?|delist\w*|bid price|closing bid|Nasdaq|its shares|settle(?:d|ment)|penalt\w+|fined)\b|"
                          r"\b(?:sold|sells|sale of)\b[^.]{0,60}\b(?:tax )?credits\b", re.I)
 _ONE_CASE = re.compile(r"\b(?:licen[cs]es?|licen[cs]ed|permits?|application|petition of|expansion|corrective action|complaint by)\b", re.I)
@@ -50,6 +53,8 @@ def plain(t):
     t = re.sub(r"^No (?:later )?page read [^:.]*:\s*(\w)", lambda m: m.group(1).upper(), t)
     t = re.sub(r"[;,]\s*(?:no (?:later )?page read|the page (?:does not|gives no|names no))[^.;]*", "", t, flags=re.I)
     t = re.sub(r",? the only backers? named on the page", "", t)
+    t = re.sub(r"[;,]\s*(?:and )?no [^.;,]* is on the page|[;,]\s*(?:the update read|the page) says nothing[^.;]*| at the last dated page found|, as [A-Z]\w+ stated", "", t)
+    t = re.sub(r"\bthe page gives the rest as\b", "the rest are", t)
     t = re.sub(r",? its stage not named in the filing(?: \([^)]*\))?", "", t)
     t = re.sub(r",? beside a noncontrolling interest the page does not name", ", beside a noncontrolling interest", t)
     t = re.sub(r"(?:^|(?<=[.!?]))\s*[^.!?]*\b(?:no (?:later|further|newer) [^.!?]* (?:was|were|is) found|stands? on [^.!?]* page)\b[^.!?]*[.!?]", "", t, flags=re.I)
@@ -103,10 +108,16 @@ def agency(e, line, publisher):
     """The body an act is by: the event's own maker when it is a public body or a grid operator, else its page's publisher
     (pellets: a state's penalty on a company stood under the company's name), else ""."""
     for x in (ev.opens_with(line), e.get("actor"), publisher):
-        if x and _AGENCY.search(str(x)) and len(str(x).split()) <= 12 and not re.search(r"\b(?:announces?|approves?|issues?|orders?|signed|proposes?)\b", str(x), re.I):
-            return re.sub(r"^[Tt]he ", "", str(x).strip())
+        x = re.sub(r"^[Tt]he ", "", str(x or "").strip())
+        own = re.match(r"(.+?)['\u2019]s\b", x)      # "Bureau of Land Management's Utah" is the bureau; "California's Air Resources Board" the board
+        x = own.group(1) if own and _AGENCY.search(own.group(1)) else x
+        if x and _AGENCY.search(x) and len(x.split()) <= 12 and not _NOT_PUBLIC.search(x):
+            return x
     m = re.match(r"(?:The )?((?:[A-Z][\w.&'-]*|of|for|the|and)(?: (?:[A-Z][\w.&'-]*|of|for|the|and))*)(?: \([A-Z]{3,}\))?(?= )", line)      # who the sentence opens with
-    return m.group(1).strip() if m and _AGENCY.search(m.group(0)) else ""
+    if m and _AGENCY.search(m.group(0)) and not _NOT_PUBLIC.search(m.group(0)):
+        return m.group(1).strip()
+    m = _COURT.search(line)      # a suit of others is before its court
+    return m.group(1) if m else ""
 
 
 def is_policy(e, line):

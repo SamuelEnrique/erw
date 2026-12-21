@@ -60,6 +60,15 @@ class ThePolicy(unittest.TestCase):
                          [("Department of Agriculture", law["what"], "As of 16 October 2026, the rule took effect.", ["S1", "S2"])])
         self.assertEqual([x["ev"]["what"] for x in rest], [deal["what"]])
 
+    def test_the_body_an_act_is_by(self):
+        for actor, line, page, want in (
+                ("", "The Bureau of Land Management's Utah geothermal lease sale took USD 24,706,280.", "", "Bureau of Land Management"),
+                ("AFPM", "The American Fuel & Petrochemical Manufacturers sued in the D.C. Circuit to challenge EPA's volumes.", "AFPM suing EPA over RFS rule", "D.C. Circuit"),
+                ("Sierra Club", "Sierra Club and the Natural Resources Defense Council asked for a review.", "", ""),
+                ("CARB", "California's Air Resources Board issued guidance on its credit market.", "", "California's Air Resources Board"),
+                ("", "Alpha bought a pellet plant.", "Alpha", "")):
+            self.assertEqual(SY.agency({"actor": actor}, line, page), want, line)
+
     def test_a_company_s_own_affair_is_no_policy(self):
         for what in ("Alpha was sued in a securities class action in the federal court.", "The Nuclear Regulatory Commission issued a licence to Alpha.", "Nasdaq told Alpha that its shares closed below the minimum bid price."):
             acts, rest = self.run_(event("2026-10-01", what))

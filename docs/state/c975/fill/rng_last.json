@@ -1,0 +1,44 @@
+{
+ "key": "rng",
+ "niche": "Renewable natural gas for transport (D3 RINs)",
+ "geography": "United States",
+ "by": "last pass",
+ "day": "2026-12-21",
+ "companies": [
+  {
+   "name": "Maas Energy Works",
+   "status": {
+    "value": "Private",
+    "url": "https://www.maasenergy.com/press-kit",
+    "said": "Maas Energy Works is a family-owned renewable energy business with headquarters in Redding, California.",
+    "publisher": "Maas Energy Works"
+   },
+   "owner": {
+    "value": "Family-owned; its founders are Daryl and Christianna Maas",
+    "as": "owner",
+    "url": "https://www.maasenergy.com/press-kit",
+    "said": "Maas Energy Works is a family-owned renewable energy business with headquarters in Redding, California. ... Our founders Daryl and Christianna Maas",
+    "publisher": "Maas Energy Works"
+   },
+   "round": {
+    "applies": false,
+    "why": "closely held"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Pine Creek RNG",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "pinecreekrng.com, its parent's site and the releases of Constellation (May 2026, a minority interest in plants) and Fiera (August 2023, project debt): none tells of a round of the company itself; no Form D"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [],
+ "permission": []
+}

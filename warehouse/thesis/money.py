@@ -287,7 +287,7 @@ _UNSAID = {"refinancing": ("A refinancing, not new money", r"refinanc|repa(?:y|i
            "project cost": ("A project's cost, not money raised", r"\bcosts?\b|\bvalued at\b|\bdecided at\b")}
 
 
-def by_rule(capital, players=None, looked="", texts_of=None, today=None, log=None):
+def by_rule(capital, players=None, looked="", texts_of=None, today=None, log=None, led=False):
     """The money section by the rule: rows classed, labelled and ordered, the lead led by new money, and where no venture
     round of the twelve months stands, the sentence that says so and where the tool looked. Returns (section, done):
     `done` lists each thing the rule did as {"what", "text", "because"}. `texts_of(ids)` gives a row's cited passages in
@@ -325,7 +325,7 @@ def by_rule(capital, players=None, looked="", texts_of=None, today=None, log=Non
     named = [named_rows(s, rounds) for s in sents]
     kind_of = ["new" if n and n[0] in lead_rows else "other" if n else "none" for n in named]
     added = []
-    if sents and lead_rows and kind_of[0] != "new" and not (kind_of[0] == "none" and "other" not in kind_of and "new" not in kind_of):
+    if sents and lead_rows and not led and kind_of[0] != "new" and not (kind_of[0] == "none" and "other" not in kind_of and "new" not in kind_of):
         can = next((j for j, k in enumerate(kind_of) if k == "new" and not _LEANS.match(sents[j])), None)
         opened = f"{_name(rounds[named[0][0]])}'s row ({shown[named[0][0]]})" if named[0] else "a sentence that names no row"
         if can is not None:

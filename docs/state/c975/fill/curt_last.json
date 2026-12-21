@@ -1,0 +1,74 @@
+{
+ "key": "curt",
+ "niche": "Curtailed wind and solar power and where the surplus goes",
+ "geography": "United States",
+ "by": "last pass",
+ "day": "2026-12-21",
+ "companies": [
+  {
+   "name": "Arevon Energy",
+   "status": {
+    "value": "Private",
+    "url": "https://arevonenergy.com/wp-content/uploads/2023/08/2022-Arevon-Sustainability-Report.pdf",
+    "said": "Arevon Energy, Inc. is owned by three investors: APG, CalSTRS",
+    "publisher": "Arevon Energy, 2022 sustainability report"
+   },
+   "owner": {
+    "value": "APG, CalSTRS and a wholly owned subsidiary of ADIA, its three institutional investors",
+    "as": "owner",
+    "url": "https://arevonenergy.com/wp-content/uploads/2026/07/2025_Sustainability_Report_Arevon.pdf",
+    "said": "The Board of Directors consists of seven members: two Board members appointed by each of Arevon's three institutional investors - APG, CalSTRS, and a wholly owned subsidiary of ADIA.",
+    "publisher": "Arevon Energy, 2025 sustainability report"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "Avantus signed year power purchase agreements with Pacific Gas and Electric Company",
+   "date": "2026-11-17",
+   "what": "Avantus announced 20-year power purchase agreements with Pacific Gas and Electric Company for Buttonbush 1A and 1B in Kern County, California: 800 MW of solar and 3,200 MWh of battery storage together.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Avantus; Pacific Gas and Electric Company",
+   "law": false,
+   "rank": 1,
+   "url": "https://avantus.com/news/avantus-to-deliver-power-to-PGE",
+   "title": "Avantus to Deliver Reliable, Affordable Clean Power to PG&E in One of California's Largest Clean Energy Deals",
+   "said": "November 17, 2026 - Avantus, a leading developer, owner and operator of utility-scale solar and storage projects, today announced the signing of 20-year power purchase agreements (PPAs) with Pacific Gas and Electric Company (PG&E)* for Buttonbush 1A and 1B, the initial phases of the Buttonbush Solar Center in western Kern County, California. The projects will provide a combined 800 megawatts (MW) of solar generation and 3,200 megawatt-hours (MWh) of battery storage to the state's grid",
+   "publisher": "Avantus",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-17",
+    "what": "The agreements need the approval of the California Public Utilities Commission; building is expected to start in 2027 and commercial operation in 2029.",
+    "url": "https://avantus.com/news/avantus-to-deliver-power-to-PGE",
+    "said": "Construction is expected to start in 2027, with commercial operations in 2029. ... * The Power Purchase Agreements are subject to approval by the California Public Utilities Commission (CPUC).",
+    "publisher": "Avantus"
+   }
+  },
+  {
+   "gap": "CAISO and Southwest Power Pool submitted a joint report to the Federal",
+   "date": "2026-09-30",
+   "what": "CAISO and Southwest Power Pool submitted a joint report to the Federal Energy Regulatory Commission on the seams between their Western markets.",
+   "kind": "market design or grid operator's rule",
+   "parties": "California ISO; Southwest Power Pool; Federal Energy Regulatory Commission",
+   "law": false,
+   "rank": 2,
+   "state": {
+    "is": "still open",
+    "date": "2026-10-22",
+    "what": "The work goes on: at their fourth joint workshop the two operators asked for written comments by 5 November 2026 and planned to continue the workshops in 2027.",
+    "url": "https://www.caiso.com/documents/presentation-joint-market-seams-workshop-oct-22-2026.pdf",
+    "said": "Joint Market Seams Workshop Western Electricity Coordinating Council (WECC), Salt Lake City, UT Workshop #4 October 22, 2026 ... Written comments are due by end of day Nov. 5, 2026. • Next meeting: The California ISO and Southwest Power Pool are planning to continue the Joint Market Seams Workshops in 2027.",
+    "publisher": "California ISO and Southwest Power Pool"
+   }
+  }
+ ],
+ "permission": []
+}

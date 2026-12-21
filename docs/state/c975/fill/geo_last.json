@@ -1,0 +1,119 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "by": "last pass",
+ "day": "2026-12-21",
+ "companies": [
+  {
+   "name": "XGS Energy",
+   "round": {
+    "date": "2025-03",
+    "kind": "additional financing; the page does not say whether it is equity",
+    "amount": "USD 13 million",
+    "investors": "ClimateIC, whose portfolio news this is; the page names no other",
+    "url": "https://www.climateic.com/news",
+    "said": "Learn about what is happening at ClimateIC, our portfolio companies, and the industry here. ... March 25, 2025 XGS Energy Secures Additional $13 Million to Accelerate Advanced Geothermal Deployment XGS Energy",
+    "publisher": "ClimateIC, an investor in XGS Energy"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Controlled Thermal Resources",
+   "owner": {
+    "value": "General Motors (strategic investment, 2021) and Stellantis (more than USD 100 million, 2023), the investors its own page names",
+    "as": "investors",
+    "url": "https://www.cthermal.com/ctr",
+    "said": "2021 General Motors Strategic Investment and Collaboration Agreement 2022 Strategic Agreement executed with Stellantis 2023 Stellantis invests $100+MM in CTR",
+    "publisher": "Controlled Thermal Resources"
+   },
+   "round": {
+    "date": "2023-03-01",
+    "kind": "equity sold, Form D (day of first sale; amount as amended in December 2023), its last equity sale on file: its later money is convertible notes",
+    "amount": "USD 13,098,634 sold of USD 20,000,000 offered",
+    "investors": "not named on the form",
+    "url": "https://www.sec.gov/Archives/edgar/data/1968931/000196893123000002/xslFormDX01/primary_doc.xml",
+    "said": "Name of Issuer CONTROLLED THERMAL RESOURCES HOLDINGS INC. ... Date of First Sale 2023-03-01 ... X Equity ... Total Offering Amount $20,000,000 USD or Indefinite Total Amount Sold $13,098,634 USD",
+    "publisher": "Controlled Thermal Resources Holdings Inc. (Form D/A, SEC)"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Critical Energy",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "criticalenergy.com links only to a press headline on its seed round of June 2026; Susa Ventures, Upfront Ventures, MaC Venture Capital, Scribble Ventures and Humba Ventures pages: none tells of it; no Form D found; only the press gives the sum"
+   }
+  },
+  {
+   "name": "Cyrq Energy",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "cyrqenergy.com and its news name no owner; Macquarie's pages do not name Cyrq; only a slide of November 2023 names Macquarie Asset Management, too old for today",
+    "round": "no page of its own, of Macquarie or of the SEC gives a round"
+   }
+  },
+  {
+   "name": "Amazon",
+   "not_found": {
+    "role": "Amazon's own news pages (sustainability, energy, Nevada) and NV Energy's news page do not tell of the 100 MW contract with Zanskar; Zanskar's site shuts the reader out; only the trade press names Amazon",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "AlterG Resources",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "altergresources.com calls it an LLC and does not say how it is held; no filer of that name at the SEC",
+    "owner": "its own site names managers, not owners",
+    "round": "no primary page and no Form D"
+   }
+  },
+  {
+   "name": "GreenFire Energy",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "its own site refuses the reader (robots file, HTTP 403); its one SEC filing, a Form D of June 2015, is too old",
+    "owner": "its site is refused; the Department of Energy's page of its geothermal awards names no owner",
+    "round": "its only Form D is of June 2015; no later round on a primary page"
+   }
+  },
+  {
+   "name": "400C Energy",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the Department of Energy's page of its geothermal awards and the University of Utah do not say how it is held; no filer of that name at the SEC",
+    "owner": "the Department of Energy's page of its geothermal awards and the University of Utah name no owner",
+    "round": "no primary page and no Form D"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [],
+ "permission": [
+  {
+   "url": "https://www.businesswire.com/news/home/20250326123552/en/",
+   "why": "robots file times out: XGS Energy's release of March 2025 with its named investors"
+  },
+  {
+   "url": "https://www.wsgr.com/en/insights/firm-advises-xgs-energy-on-dollar13-million-financing-to-accelerate-advanced-geothermal-deployment.html",
+   "why": "robots file shuts the reader out by name: XGS Energy's counsel on the same financing"
+  },
+  {
+   "url": "https://www.zanskar.com/",
+   "why": "robots file shuts the reader out by name: its contract with NV Energy and Amazon"
+  }
+ ]
+}

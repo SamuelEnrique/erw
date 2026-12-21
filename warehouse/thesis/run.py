@@ -1784,10 +1784,11 @@ def lead_of_rows(rounds, log):
     dated = [x for x in dated if x not in waits]
     payer = re.compile(r"\b(?:loan guarantees?|grants?|awards?|cost-shared?|DOE|US ?DA|Department of|federal|government|Export-Import Bank)\b")
     public = [x for x in dated if payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}")]
-    private = [x for x in dated if x not in public and (tb.VENTURE.search(str(x["kind"])) or re.search(r"\b(?:private placement|equity (?:round|investment)|growth investment)\b", str(x["kind"]), re.I))]
+    replaced = re.compile(r"\b(?:refinanc\w*|amend\w*|redemption|redeem\w*|repurchase|repay\w*)\b", re.I)
+    private = [x for x in dated if x not in public and not replaced.search(str(x["kind"])) and (tb.VENTURE.search(str(x["kind"])) or re.search(r"\b(?:private placement|equity (?:round|investment)|growth investment)\b", str(x["kind"]), re.I))]
     # money that replaces money, or a price paid later, leads nothing (RNG rehearsal: Aemetis Biogas' amended units)
     old_ = re.compile(r"\b(?:refinanc\w*|amend\w*|redemption|redeem\w*|repurchase|repay\w*|extension|extended)\b", re.I)
-    other = [x for x in dated if x not in public and x not in private and not old_.search(str(x["kind"]))]
+    other = [x for x in dated if x not in public and x not in private and (not old_.search(str(x["kind"])) or re.search(r"\bpart(?:ly)?\b", str(x["kind"]), re.I))]
     said = [y for y in (of(private, "private round"), of(public, "public award or loan") or of([x for x in waits if payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}")], "public commitment, with no money received yet,"), of(other, "other deal" if private or public else "deal")) if y]
     if not said:
         return None
@@ -3206,7 +3207,7 @@ def place_of_code(text, s, log=None, where=""):
     if not m or not text:
         return text
     place = m.group(1)
-    out = re.sub(r"\b[Oo]ne (?:US |U\.S\. )?(?:LNG )?(?:export )?terminal's\b", f"{place}'s", text)
+    out = re.sub(r"\b[Oo]ne (?:US |U\.S\. )?(?:LNG )?(?:export )?terminal's\b", re.sub(r"\s*\(.*\)|,.*", "", place) + "'s", text)
     out = re.sub(r"\b[Oo]ne (?:US |U\.S\. )?(?:LNG )?(?:export )?terminal(?: \(series code [^)]*\))?", place, out)
     out = re.sub(r"\s*\(series code [^)]*\)", "", out)
     if where.endswith("title") and place.split(",")[0] not in out:      # a title on one place's series names it, as one grid's does
@@ -5017,6 +5018,8 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         # company): the bar's line 3, no listed company given a round; its debt or its offering is named as such, or left out
         keys = tb.corp_keys(re.sub(r"\(.*?\)", " ", x["company"]))
         listed = bool(keys & set(sec)) or any(tb.corp_keys(n) & keys for n in listed_now)
+        if re.match(r"(?:an? )?(?:[\w-]+ ){0,4}(?:facility|notes?|loans?|bonds?)\b", str(x.get("kind", "")), re.I):
+            return False      # chain 975: OPAL's preferred stock facility, whatever it repays, is a listed company's own financing
         return listed and not _PUBLIC_MONEY.search(str(x.get("kind", ""))) and bool(re.fullmatch(r"(?:Funding|Financing)?", str(x.get("kind", "")).strip()) or tb.VENTURE.search(str(x.get("kind", ""))) or re.search(r"\bround\b", str(x.get("kind", "")), re.I))
 
     def _no_row(x):
@@ -5451,7 +5454,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             break
         opened = re.sub(r"^(?:In|On|During) (?:(?:early|mid|late)[- ])?(?:\d{1,2} )?(?:January|February|March|April|May|June|July|August|September|October|November|December)(?: \d{1,2},)? \d{4},? (?=\w)", "", x["text"]["text"])
         if opened != x["text"]["text"]:
-            x["text"] = dict(x["text"], text=opened[:1].upper() + opened[1:])
+            x["text"] = dict(x["text"], text=opened if re.match(r"bp\b", opened) else opened[:1].upper() + opened[1:])
     for row in rounds:
         if not (isinstance(row["date"], str) and re.fullmatch(r"\d{4}-\d{2}(?:-\d{2})?", row["date"]) and in_last_year(row["date"], today)
                 and isinstance(row["amount"], str)):
@@ -5716,8 +5719,11 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     # 64 verdicts and held the score down in 29): the rule the writer was told is kept here whatever it wrote. New money
     # of the twelve months leads the table and the lead; a refinancing, a grant or a project's cost is labelled as such;
     # where no venture round is among the rows the lead says so and says where the tool looked, in the report's own sources
-    report["capital"], _ = mn.by_rule(report["capital"], players, mn.where_looked([by_id[i] for i in cited_ids(report) if i in by_id], players),
-                                      lambda ids: [t for i in ids if i in by_id for t in (by_id[i].get("cited") or [])], dt.date.today(), log)
+    # chain 975: beside a checked store the lead is the table's own largest rows (lead_of_rows): no sentence opens it anew,
+    # and none counts the report's sources
+    report["capital"], _ = mn.by_rule(report["capital"], players, mn.where_looked([by_id[i] for i in cited_ids(report) if i in by_id and not getattr(r, "store_rows", None)], players),
+                                      lambda ids: [t for i in ids if i in by_id for t in (by_id[i].get("cited") or [])], dt.date.today(), log,
+                                      led=bool(getattr(r, "store_rows", None)) and str(report["capital"]["fact"].get("text") or "").startswith("The largest "))
     # chain 845 (both readers of nuclear try 5: "64 sources cited" over eleven references no line cites, three of them
     # about a deal the scope check had cut, and S85 cited by a line and not listed): the references are the sources the
     # finished report cites, read off the report itself, no more and no fewer
