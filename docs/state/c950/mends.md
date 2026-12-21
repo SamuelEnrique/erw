@@ -247,6 +247,10 @@ suite was not run (the chain's rule).
 
 **For Samuel's ruling.**
 
+- **Ruled yes on 21 December 2026, and built (chain 970, session 30003).** Every run whose niche has a list now gives it to
+  the writer after the year's events, and to the search pass that asks after the companies; the run's log ends with what
+  the list holds that the report does not tell. `--companies-from none` leaves it out. See `warehouse/thesis/run_lists.py`.
+  What stood here before:
 - **No run reads the lists yet.** The prompt asked for the list, its schema, its validator and its tests. The step that
   makes 1 January's run use it is small and is not taken here: a `--companies-from` beside `--events-from` in `run.py`
   that puts `lines_for_writer` into the writer's notes, and `check_report` in the run's log. It changes what the writer
@@ -360,6 +364,11 @@ not run (the chain's rule).
 
 **For Samuel's ruling.**
 
+0. **Ruled yes on 21 December 2026: the recommendation at the end of point 1 (chain 970, session 30003).** The leads file
+   goes to the paid events stage, whose store the run takes; the list is the check afterwards, which a run now writes in
+   its own log. For the run of 1 January 2027, both paid:
+   `python warehouse/thesis/events.py --niche "US LNG export terminals" --geography "United States" --store-dir <DIR> --leads-file warehouse/thesis/lists/events/lng_leads.txt`,
+   then `python warehouse/thesis/run.py --niche "US LNG export terminals" --geography "United States" --events-from <the store it wrote>`.
 1. **No run reads the lists yet, and there are two ways it could.** `run.py --events-from
    warehouse/thesis/lists/events/<key>.json` costs nothing and works on the loader today: on 1 January the stage's
    `register` would offer 184 of the 187 events (three fall outside the twelve months by then). For the six niches that

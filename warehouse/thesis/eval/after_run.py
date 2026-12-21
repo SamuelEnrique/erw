@@ -3,7 +3,7 @@
 
 Energy Research Warehouse (ERW). No model call, no network, nothing written: the lines are for a person who has just
 run a report and wants to know, before any reader is paid, what the store already held that the report does not tell.
-No run reads the two lists yet (docs/state/c950/mends.md, Parts C and D); this is the check that needs no ruling.
+Since session 30003 a run writes these lines in its own log (warehouse/thesis/run_lists.py).
 
     python warehouse/thesis/eval/after_run.py --key lng --report PATH     # one report: a stored .md, or the tool's .json
     python warehouse/thesis/eval/after_run.py                             # the nine niches' last stored tries, as a table
@@ -140,7 +140,7 @@ def state_words(e):
     st = e["state"]
     if st["is"] == "followed":
         return f"followed on {st['date']}"
-    return {"final": "final", "open": f"open ({st.get('by')})", "not known": "not known"}[st["is"]]
+    return {"final": "final", "open": f"open ({st.get('by')})", "not known": "not known"}.get(st["is"], st["is"])
 
 
 def page(key, rep, path, text=""):
