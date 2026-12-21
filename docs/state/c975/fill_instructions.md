@@ -62,3 +62,8 @@ line it prints until it says clean. Then read your own file once against its pag
 who has not seen your work opens every page after you; what they mark wrong is thrown away.
 
 Reply in at most fifteen lines: how many cells are filled, what was not found, and which hosts need permission.
+
+## Working beside other agents
+
+Several agents work at once and share one scratchpad. Name every scratch file with your own key first
+(`uranium_events_urls.txt`), never `r.sh` or `out`, and never remove a file or folder you did not make.
