@@ -2,7 +2,7 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-**Where it stands at 22:01 UTC, 21 December: not ready.** No niche has yet been read at 8 and 8. The work below is what
+**Where it stands at 22:30 UTC, 21 December: not ready.** The first five reports are being written; no niche has been read yet. The work below is what
 gets it there. This page changes as each part finishes.
 
 **The bar you set:** two fresh readers give 8 of 10 on the tool's own material. No empty line. Every company has a status,
@@ -19,13 +19,36 @@ through the tool's own assembly, so the first scores below are the first true on
 | Uranium and enrichment | 7 and 7 | not read yet | 0 | |
 | LNG export terminals | 6 and 7 | not read yet | 0 | |
 | Geothermal | 6 and 6 | not read yet | 0 | |
-| Renewable gas for transport | 6 and 6 | not read yet | 0 | No table of the fuel credit's price |
+| Renewable gas for transport | 6 and 6 | not read yet | 0 | No chart of the fuel credit's price: EPA shows it only in a dashboard, with no file to read |
 | Time to connect to the grid | 6 and 6 | not read yet | 0 | |
 | EV fast charging | 5 and 5 | not read yet | 0 | |
-| Curtailment, California | 5 and 5 | not read yet | 0 | No table of where the surplus goes |
-| Projects that leave the queue | refused | not read yet | 0 | No table of yearly withdrawals |
-| Wood pellets | refused | not read yet | 0 | No table of export tonnage |
-| Three new niches | none | not chosen yet | 0 | |
+| Curtailment, California | 5 and 5 | not read yet | 0 | Midday exports are built but not drawn: EIA gives a third of the figure CAISO gives for 2025, and I found no reason |
+| Projects that leave the queue | refused | not read yet | 0 | Its table is now built, so the tool accepts the niche |
+| Wood pellets | refused | not read yet | 0 | Its table is now built, so the tool accepts the niche |
+| US crude oil exports (new) | none | lists being built | 0 | |
+| Home solar after the tax credit (new) | none | lists being built | 0 | |
+| Renewable diesel and biodiesel (new) | none | lists being built | 0 | |
+
+## The three new niches, and why
+
+Each was taken from the news of the last twelve months, and each has current public figures of its own.
+
+- **US crude oil exports.** The Strait of Hormuz closed on 28 February 2026. It is the year's largest energy event, with 285
+  stories in our news table.
+- **Home solar after the federal tax credit.** The credit for a household's own system ended on 31 December 2025. This is the
+  first full year without it.
+- **Renewable diesel and biodiesel made in the US.** New federal fuel volumes, the small refinery decisions and the rules of
+  the 45Z credit all changed its economics this year.
+
+## What the store holds (22:30 UTC, 21 December)
+
+A cell counts only when a second reader opened its page and marked it right.
+
+| | Now | Still to come |
+|---|---|---|
+| Companies | 247, of which 195 have a status, an owner and a round, or "no round applies" | 52 with an empty cell, being looked for a second time |
+| Plants with an owner | 65 of 69 | 4 |
+| Events of the year | 170, of which 161 say where they stand now | Events of four niches, with their second readers |
 
 ## What is built
 
