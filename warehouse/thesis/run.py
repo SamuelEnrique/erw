@@ -1781,8 +1781,10 @@ def lead_of_rows(rounds, log):
     payer = re.compile(r"\b(?:loan guarantees?|grants?|awards?|cost-shared?|DOE|US ?DA|Department of|federal|government|Export-Import Bank)\b")
     public = [x for x in dated if payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}")]
     private = [x for x in dated if x not in public and (tb.VENTURE.search(str(x["kind"])) or re.search(r"\b(?:private placement|equity (?:round|investment)|growth investment)\b", str(x["kind"]), re.I))]
-    other = [x for x in dated if x not in public and x not in private]
-    said = [y for y in (of(private, "private round"), of(public, "public award or loan"), of(other, "other deal")) if y]
+    # money that replaces money, or a price paid later, leads nothing (RNG rehearsal: Aemetis Biogas' amended units)
+    old_ = re.compile(r"\b(?:refinanc\w*|amend\w*|redemption|redeem\w*|repurchase|repay\w*|extension|extended)\b", re.I)
+    other = [x for x in dated if x not in public and x not in private and not old_.search(str(x["kind"]))]
+    said = [y for y in (of(private, "private round"), of(public, "public award or loan"), of(other, "other deal" if private or public else "deal")) if y]
     if not said:
         return None
     ids = list(dict.fromkeys(i for _, x in said for i in x["sources"][:2]))
