@@ -28,7 +28,7 @@
 # When it runs: only while the current user is logged on (a task that runs with nobody logged on needs a principal of
 # type S4U, which only an administrator may register, and under S4U git finds no saved sign-in to push with). No
 # elevation is needed. It does not start a missed run late (a run started hours late could hold the lock when the
-# runner's daily run wants it), never runs twice at once, is stopped after six hours, and runs on battery.
+# runner's daily run wants it), never runs twice at once, is stopped after twenty hours (ruling 24 of 17 December 2026; six before), and runs on battery.
 #
 # Idempotent: registering twice leaves one task. To remove it: scripts\unregister_data_machine_daily.ps1, or
 # schtasks /Delete /TN "ERW data machine daily". To see it: Get-ScheduledTask -TaskName "ERW data machine daily".
@@ -68,7 +68,7 @@ $user = [Security.Principal.WindowsIdentity]::GetCurrent().Name
 $action = New-ScheduledTaskAction -Execute $Bash -Argument $argument -WorkingDirectory $Root
 $trigger = New-ScheduledTaskTrigger -Daily -At $At
 $principal = New-ScheduledTaskPrincipal -UserId $user -LogonType Interactive -RunLevel Limited
-$settings = New-ScheduledTaskSettingsSet -ExecutionTimeLimit (New-TimeSpan -Hours 6) -MultipleInstances IgnoreNew -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries
+$settings = New-ScheduledTaskSettingsSet -ExecutionTimeLimit (New-TimeSpan -Hours 20) -MultipleInstances IgnoreNew -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries
 if ($Disabled) { $settings.Enabled = $false }
 
 $zone = (Get-TimeZone).Id
@@ -76,7 +76,7 @@ Write-Output "Task:      $TaskName"
 Write-Output "Runs:      $Bash $argument"
 Write-Output "From:      $Root"
 Write-Output "Starts:    every day at $At local time ($zone), while $user is logged on"
-Write-Output "Settings:  one instance (IgnoreNew), stopped after six hours, a missed run is not started late, runs on battery"
+Write-Output "Settings:  one instance (IgnoreNew), stopped after twenty hours, a missed run is not started late, runs on battery"
 Write-Output "Counted:   warehouse\raw\ercot_zone_prices\manifest.csv is $(if ($counted) { 'here' } else { 'NOT here' })"
 if ($Disabled) { Write-Output "Switched:  OFF (-Disabled). Turn it on with: Enable-ScheduledTask -TaskName `"$TaskName`"" }
 if ($DryRun) {

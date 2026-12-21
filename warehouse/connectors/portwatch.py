@@ -16,7 +16,7 @@ portwatch_chokepoint_transits:
 
     python warehouse/connectors/portwatch.py
 
-Full history each run (from 2019-01-01), 1,000 rows per request (the
+Full history each run (from 2019-01-01), 10,000 rows per request (the
 service's maximum), ordered by ObjectId. Completeness: every calendar day
 from each chokepoint's first date to its last must be present exactly once,
 or the table is not written. The newest date must be within 10 days.
@@ -31,6 +31,7 @@ connector because it is its own source (CLAUDE.md: one connector per source).
 import datetime as dt
 import os
 import sys
+import time
 import traceback
 
 import pandas as pd
@@ -48,12 +49,47 @@ CHOKEPOINTS = {"chokepoint6": "Strait of Hormuz", "chokepoint1": "Suez Canal", "
 KINDS = ["tanker", "container", "dry_bulk", "general_cargo", "roro", "cargo"]
 COUNT_VARS = [f"n_{k}" for k in KINDS] + ["n_total"]
 CAP_VARS = [f"capacity_{k}" for k in KINDS] + ["capacity"]
-PAGE_SIZE = 1000
+PAGE_SIZE = 10000    # the layer's maxRecordCount on 21 December 2026 (1,000 before): a chokepoint's history in one request
 STALE_DAYS = 10
 # Session 3967 (chain 278): the layer is ArcGIS Online's, whose quota is counted per minute across every reader of it.
 # On 14 November 2026 the daily run's third page answered HTTP 429 ("API calls quota exceeded") four times inside 30
 # seconds (the shared waits of 5, 10 and 15 seconds). Waits of 20, 40 and 60 seconds put the retries in later minutes.
 RETRY_WAIT = 20
+# Session 30001 (chain 970): on 14 and 21 December 2026 all four tries still met the quota ("8225 request units", "9134",
+# against 6,000 a minute, "Retry after 60 sec."), because the waits of 20 and 40 seconds fall in the same busy minutes. A
+# 429 now waits as long as the service asks, and longer each time: about ten minutes in all, inside the step's budget of 15.
+QUOTA_WAITS = (65, 95, 125, 155, 185)
+
+
+class QuotaExceeded(RuntimeError):
+    """ArcGIS Online's HTTP 429: every reader of the layer shares one quota a minute."""
+
+
+def patiently(what, call, log, waits=QUOTA_WAITS):
+    """call(), asked again after each of `waits` seconds while the service says its quota is spent. Any other error, and
+    a wait that would pass the step's budget, is raised at once."""
+    for n, wait in enumerate(waits + (None,)):
+        try:
+            return call()
+        except QuotaExceeded as exc:
+            deadline = ip.pull_deadline()
+            if wait is None or (deadline is not None and time.time() + wait >= deadline):
+                raise RuntimeError(f"{what}: the shared quota was spent on {n + 1} tries: {exc}") from exc
+            log(f"    {what}: quota spent, waiting {wait} s ({n + 1}/{len(waits)}): {exc}")
+            time.sleep(wait)
+
+
+def retried(what, call, log):
+    """ip.with_retries for every fault but the quota, which passes through to patiently()."""
+    def guarded():
+        try:
+            return call(), None
+        except QuotaExceeded as exc:
+            return None, exc
+    got, quota = ip.with_retries(what, guarded, log, wait=RETRY_WAIT)
+    if quota is not None:
+        raise quota
+    return got
 
 
 def fetch(portid, log):
@@ -64,13 +100,18 @@ def fetch(portid, log):
 
         def call():
             r = requests.get(URL, params=params, timeout=120)
+            if r.status_code == 429:
+                raise QuotaExceeded("PortWatch HTTP 429")
             if r.status_code != 200:
                 raise RuntimeError(f"PortWatch HTTP {r.status_code}")
             j = r.json()
+            if "error" in j and (j["error"] or {}).get("code") == 429:
+                raise QuotaExceeded(f"PortWatch error {j['error']}")
             if "error" in j:
                 raise RuntimeError(f"PortWatch error {j['error']}")
             return r, j
-        r, j = ip.with_retries(f"PortWatch {portid} offset {offset}", call, log, wait=RETRY_WAIT)
+        what = f"PortWatch {portid} offset {offset}"
+        r, j = patiently(what, lambda: retried(what, call, log), log)
         got = ip.utc_iso(pd.Timestamp.now(tz="UTC"))
         feats = [f["attributes"] for f in j.get("features", [])]
         for f in feats:

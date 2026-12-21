@@ -1,0 +1,30 @@
+# Review, from 21 December 2026: window 1 (chain 970)
+
+For Samuel. Internal. Newest facts first in each section. Progress, a line a step: `docs/state/progress_c970.md`.
+
+## What waits for you
+
+Nothing yet.
+
+## Part A: the two branches, and what the other two hold
+
+- **Deleted from GitHub on 21 December at 21:40 UTC, on your yes:** `wip/c900-notes` and `wip/c940-large-load`. No other
+  branch there reaches SPP's file, the pictures of internal pages or the internal large-load files. GitHub may keep the
+  old commits for a while. The data machine keeps both.
+- **`wip/c925-extract` and `wip/c925-large-load`, not deleted.** The held-file check finds nothing in them: no figure and
+  no row id of a held table. The check does not compare sentences. A second read did: 33 files quote sentences that the
+  internal table `large_load_statements` quotes too. They are 18 files of `runs/c925/extract/`, 13 of `runs/c925/dev/`
+  and `runs/c925/interim/`, the draft method note and one test. Each sentence is from a public SEC filing. The six files
+  opened are on main as well, since the landing of 18 December.
+
+## Decisions made without you
+
+Each can be undone with one commit, or as said.
+
+1. **EIA is asked without a browser's name.** Its site began to refuse the name our connector sent. It allows the page to
+   automated readers and answers a client that says what it is. (`warehouse/connectors/eia860.py`)
+2. **PortWatch is asked three times a day, not nine,** and waits as long as its server asks. (`warehouse/connectors/portwatch.py`)
+3. **When both daily runs built the same page files, the later build is kept whole.** Sessions did this by hand before.
+   (`scripts/resolve_metadata.py`)
+4. **Five finished landing folders of chain 900 were thinned** on the data machine: 13 GB freed, nothing lost, each can
+   be brought back with one command (ruling 23).
