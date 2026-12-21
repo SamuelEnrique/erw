@@ -1,0 +1,31 @@
+{
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1.state",
+   "claim": "the event \"The National Highway Traffic Safety Administration published a final rule recalibrating the fuel economy standards for cars and light trucks of model years 2022 to 2031.\" was followed on 2026-10-02: California led a coalition of 26 states, counties and cities in a suit against the rule in the U.S. Court of Appeals for the First Circuit.",
+   "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-files-lawsuit-challenging-trump-administration%E2%80%99s-rollback",
+   "said": "Friday, October 2, 2026 ... California Attorney General Rob Bonta today led a coalition of 26 states, counties, and cities in filing a lawsuit against the National Highway Traffic Safety Administration (NHTSA) challenging its final rule weakening corporate average fuel economy (CAFE) standards for new passenger cars and light trucks. ... In the lawsuit filed today in the U.S. Court of Appeals for the First Circuit"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"A five-year highway bill, H.R. 8870, was introduced in the House with a federal registration fee of USD 130 a year on each electric vehicle.\" is still open as of 2026-09-01: The House transportation committee approved the bill on 22 May 2026, and on 1 September its chairman still looked to move it and to complete a long-term bill with the Senate.",
+   "url": "https://transportation.house.gov/news/documentsingle.aspx?DocumentID=410255",
+   "said": "September 1, 2026 ... The Committee overwhelmingly approved the bipartisan BUILD America 250 Act (H.R. 8870) on May 22nd, and I look forward to moving this bill through the legislative process and working with the Senate to complete a long-term bill"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"The Texas Transportation Commission authorized a competitive round of grants for fast charging stations in county seats and metropolitan areas, from the USD 323.08 million of federal formula money Texas was allocated over five years.\" is still open as of 2026-04-30: The round was still to run: the schedule passed with the order put applications in May and June 2026, results in August and the signing of grant agreements in November; no later Texas page was found.",
+   "url": "https://www.txdot.gov/content/dam/docs/commission/2026/0430/7.pdf",
+   "said": "Phase II - Schedule Action Date Commission Action April 2026 Accept Applications May - June 2026 Scoring June - July 2026 Publish Results August 2026 Environmental Clearance August 2026 TIP/STIP August 2026 Grant Agreement Signing November 2026"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"The Washington State Department of Transportation awarded five companies USD 12.16 million of federal NEVI money for charging stations.\" was followed on 2026-10-20: The state opened a second round, with a window of about a year, for all the money it had left: about USD 69 million of its roughly USD 71 million.",
+   "url": "https://wsdot.wa.gov/sites/default/files/2026-10/WSDOT-NEVI-Round2-NOFO-RFP.pdf",
+   "said": "Opportunity Open: October 20, 2026 - October 20, 2027 ... Washington State was allocated approximately $71 million in NEVI Formula Program funding across federal fiscal years 2022-2026. ... WSDOT will award approximately $69 million (all remaining funding) in Round 2 NEVI."
+  }
+ ]
+}
