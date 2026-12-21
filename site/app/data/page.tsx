@@ -175,6 +175,11 @@ export default async function Data() {
           {gh("warehouse/metadata/coverage.csv", "coverage.csv")} lists every table of the warehouse.
         </Tip>
       </p>
+      {/* session 30015 (row BW12 of the value read): the citation a reader can make today, where the page begins */}
+      <p className="mb-6 max-w-[68ch] text-sm leading-normal" data-cite-today="1">
+        <strong>To cite a table today,</strong> copy the line that begins <code className="font-mono"># Cite:</code> at the top of its CSV. It names the
+        publisher&apos;s report, the table and the day you downloaded it. When version 1 is released, a citation will also name the Redivis dataset and its version.
+      </p>
       {/* session 14000 (Samuel's word of 5 December 2026): the whole warehouse as STATUS.md has it, then what the site's tools
           read, the one part /start and /about draw (components/look/WarehouseCounts.tsx) */}
       <div className="mb-8">

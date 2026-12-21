@@ -37,5 +37,12 @@ class Bw18(unittest.TestCase):
         self.assertIn("report of {dayWords(s.last.day)}, the newest the ERW holds", src("datacenters", "LargeLoad.tsx"))
 
 
+class Bw12(unittest.TestCase):
+    def test_the_data_page_begins_with_how_to_cite_and_the_csv_has_the_line(self):
+        page = src("data", "page.tsx")
+        self.assertLess(page.index('data-cite-today="1"'), page.index("<WarehouseCounts"))
+        self.assertIn("`# Cite: ${head}", src("api", "download", "route.ts"))
+
+
 if __name__ == "__main__":
     unittest.main()
