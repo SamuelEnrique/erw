@@ -271,8 +271,14 @@ def sheet(fill):
             "cells": [{"id": cid, "claim": claim, "url": x["url"], "said": x["said"]} for cid, claim, x in cells(fill)]}
 
 
+def hyphens(t):
+    """A passage with a plain hyphen for each long dash, one for one: no file of the repository holds a long dash, and
+    read_page.flat reads every dash as one, so the passage still stands in its page."""
+    return re.sub("[\u2012-\u2015]", "-", str(t or ""))
+
+
 def _first_hand(x, day, marked, **more):
-    return dict({"value": x.get("value"), "pages": [x["url"]], "said": x["said"], "publisher": x.get("publisher", ""), "read": day,
+    return dict({"value": x.get("value"), "pages": [x["url"]], "said": hyphens(x["said"]), "publisher": x.get("publisher", ""), "read": day,
                  "checked": marked}, **more)
 
 
@@ -362,10 +368,10 @@ def merge(fill, marks, comp=None, year=None, today=None):
         if ok is None and old is None:
             continue
         if ok:
-            src = {"url": e["url"], "title": e.get("title") or e.get("publisher", ""), "page_age": "", "passages": [e["said"]], "read": "read_page.py",
+            src = {"url": e["url"], "title": e.get("title") or e.get("publisher", ""), "page_age": "", "passages": [hyphens(e["said"])], "read": "read_page.py",
                    "retrieved": day, "primary": e.get("primary") or "primary page", "checked": ok}
             new = {"date": e["date"], "what": e["what"], "kind": e["kind"], "rank": e.get("rank") or 2, "parties": e.get("parties") or "",
-                   "sources": [src], "found_by": "chain 975", "lead": "", "day": day, "law": bool(e.get("law")), "read": day, "said": e["said"], "checked": ok}
+                   "sources": [src], "found_by": "chain 975", "lead": "", "day": day, "law": bool(e.get("law")), "read": day, "said": hyphens(e["said"]), "checked": ok}
             if old is not None:
                 new["sources"] += [s for s in old["sources"] if s.get("passages") and s["url"] != e["url"]]
                 year["events"][year["events"].index(old)] = new
@@ -376,7 +382,7 @@ def merge(fill, marks, comp=None, year=None, today=None):
         if st.get("url"):
             ok2 = right(f"e{i}.state", claims.get(f"e{i}.state", ""))
             if ok2:
-                old["state"] = {"is": st["is"], "date": str(st.get("date") or ""), "what": st["what"], "pages": [st["url"]], "said": st["said"],
+                old["state"] = {"is": st["is"], "date": str(st.get("date") or ""), "what": st["what"], "pages": [st["url"]], "said": hyphens(st["said"]),
                                 "publisher": st.get("publisher", ""), "read": day, "checked": ok2}
         if not isinstance(old.get("state"), dict):
             old["state"] = {"is": "not known"}
@@ -470,7 +476,7 @@ def main(argv=None):
     if a.command == "sheet":
         out = a.out or a.fill.replace(".json", "_sheet.json")
         with open(out, "w", encoding="utf-8", newline="\n") as f:
-            json.dump(sheet(fill), f, indent=1, ensure_ascii=False)
+            f.write(hyphens(json.dumps(sheet(fill), indent=1, ensure_ascii=False)))
             f.write("\n")
         print(f"{len(sheet(fill)['cells'])} cells: {out}")
         return 0

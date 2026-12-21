@@ -383,6 +383,8 @@ TITLE_WORDS.update({
         "California's Low Carbon Fuel Standard credit price, the week's volume-weighted average of credit transfers (CARB)",
     ("afdc_vehicle_registrations_annual", "afdc_reg:US", "registrations_ev"):
         "light-duty electric vehicles (EV, not plug-in hybrids) registered in the United States (DOE AFDC)",
+    ("queue_outcomes_annual", "queue:us:all", "cohort_withdrawn_mw_pct"): "share of the MW entering US queues in each year that had withdrawn by the end of 2025 (Berkeley Lab)",
+    ("queue_outcomes_annual", "queue:us:all", "cohort_operating_mw_pct"): "share of the MW entering US queues in each year that had reached operation by the end of 2025 (Berkeley Lab)",
     ("eia_wood_pellets_monthly", "eia_wood_pellets:export:US", "export_quantity"): "wood pellets US manufacturers sold for export in the month (EIA)",
     ("eia_wood_pellets_monthly", "eia_wood_pellets:production:US-TOTAL:WPU", "production"): "utility wood pellets made in the US in the month (EIA)",
     ("eia_wood_pellets_monthly", "eia_wood_pellets:export:US", "export_price"): "price of US wood pellet exports in the month (EIA)",
@@ -516,9 +518,18 @@ DERIVED_OK = {
     "iso_queue_snapshot_summary": {"withdrawn_count": "requests withdrawn in the year", "withdrawn_mw": "MW withdrawn in the year",
                                    "completed_count": "requests that reached operation in the year", "completed_mw": "MW that reached operation in the year",
                                    "entered_count": "requests entering the queue in the year"},
+    # chain 975 (session 31002): what became of the requests, by the year they entered, from Berkeley Lab's file whole
+    # (docs/methods/queue_outcomes.md); the withdrawals by date are not offered (C32: two thirds of them are dated)
+    "queue_outcomes_annual": {"cohort_withdrawn_mw_pct": "share of the MW that entered the queue in the year and has since withdrawn",
+                              "cohort_operating_mw_pct": "share of the MW that entered the queue in the year and has since reached operation"},
 }
 # chain 905: tables whose coverage interval names snapshot rows beside yearly ones; only the yearly rows are offered
 YEARLY_ROWS_ONLY = {"iso_queue_snapshot_summary"}
+# Chain 975 (session 31002): a series by the year requests ENTERED a queue is settled only some years later: a request of 2023
+# has had two years to withdraw, one of 2010 fifteen, so the last years always seem to fall. The last entry year drawn is the
+# one the method note calls settled (docs/methods/queue_outcomes.md, "Recent years are not settled"), and such a series is
+# current by its publisher's edition, not by its last year (fit.currency)
+SETTLED_TO = {"queue_outcomes_annual": 2018}
 # chain 905: a derived table offered for some of its entities only
 ENTITY_ONLY = {"ercot_storage_dam_awards_monthly": {"ercot:esr_fleet"}}
 FULL_YEARS_ONLY.add("iso_queue_snapshot_summary")      # the queues' snapshots of October 2026 hold part of 2026
@@ -725,6 +736,8 @@ def warehouse_catalog(table_dir, log=None):
             continue
         if c["table"] in YEARLY_ROWS_ONLY and "freq" in df.columns:
             df = df[df["freq"] == "P1Y"]
+        if c["table"] in SETTLED_TO:
+            df = df[df["ts_utc"].str[:4].astype(int) <= SETTLED_TO[c["table"]]]
         if c["table"] in WHOLE_MONTHS_ONLY:      # chain 905: a month held in part is no value of the catalog's span
             part_ = {(e, t) for e in df["entity"].unique() for t in part_months(df, c["table"], e)}
             df = df[[(e, t[:10]) not in part_ for e, t in zip(df["entity"], df["ts_utc"])]]
@@ -968,6 +981,11 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
         part = df[(df["entity"] == entry["entity"]) & (df["variable"] == entry["variable"])]
         if entry["table"] in YEARLY_ROWS_ONLY and "freq" in part.columns:      # chain 905: the yearly rows alone
             part = part[part["freq"] == "P1Y"]
+        if entry["table"] in SETTLED_TO:
+            late = sorted({t[:4] for t in part["ts_utc"] if int(t[:4]) > SETTLED_TO[entry["table"]]})
+            if log and late:
+                log(f"    {entry['id']}: {', '.join(late)} not drawn: requests that entered so late are not settled")
+            part = part[part["ts_utc"].str[:4].astype(int) <= SETTLED_TO[entry["table"]]]
         if entry["table"] in WHOLE_MONTHS_ONLY:      # chain 905: months the table held in part are not drawn
             part_ = part_months(df, entry["table"], entry["entity"])
             if log and set(part["ts_utc"].str[:10]) & part_:

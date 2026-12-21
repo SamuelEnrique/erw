@@ -1,0 +1,402 @@
+{
+ "by": "second reader, geo_companies",
+ "day": "2026-12-21",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.round": {
+   "mark": "wrong",
+   "why": "The page has no date at all, so the claimed 2025-03 is not on it, and it says only 'new financing', neither a round nor equity; the Business Wire address the claim leans on is not cited and could not be opened."
+  },
+  "c10.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c13.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c13.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c14.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c14.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c15.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c15.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c15.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c16.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c16.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c17.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c17.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c17.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c18.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c18.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c18.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c19.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c19.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c19.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c20.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c20.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c21.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c21.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c21.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c22.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c23.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c23.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c23.owner": {
+   "mark": "wrong",
+   "why": "The slide calls Macquarie Asset Management itself 'a global infrastructure fund' and does not say it owns Cyrq through a fund; it is also from November 2023, and Cyrq's own pages today (home, about, leadership, news) name no owner, so it cannot say who owns Cyrq now."
+  },
+  "c24.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c24.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c24.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c25.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c25.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c26.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c26.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c26.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c26.round": {
+   "mark": "wrong",
+   "why": "This is not the latest raise: the page itself puts a CGF commitment of 138 million Canadian dollars in June 2025, after the October 2023 Series B money, and Eavor's own release of 3 June 2025 (eavor.com/press-releases) calls it an additional investment in Eavor, with a definitive agreement to invest up to about C$138 million, C$89 million of it at close."
+  },
+  "c27.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c27.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c27.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c28.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c28.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c28.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c28.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c29.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c29.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c29.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c30.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c30.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c30.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c31.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c32.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c33.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "p1": {
+   "mark": "right",
+   "why": ""
+  },
+  "p2": {
+   "mark": "right",
+   "why": ""
+  },
+  "p3": {
+   "mark": "right",
+   "why": ""
+  },
+  "p4": {
+   "mark": "right",
+   "why": ""
+  },
+  "p5": {
+   "mark": "right",
+   "why": ""
+  },
+  "p6": {
+   "mark": "right",
+   "why": ""
+  },
+  "p7": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

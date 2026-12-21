@@ -7,8 +7,9 @@ PY=../erw/.venv/Scripts/python.exe
 T=C:/Users/Shared/Documents/erw/warehouse/output
 # what is checked is the working tree: outside this chain's own folder it must be what is committed
 [ -n "$(git status --porcelain --untracked-files=no | grep -v docs/state/c975/)" ] && { echo "tracked files are not committed"; exit 8; }
+# the cheap check first
+if git diff origin/main...HEAD -- docs warehouse/thesis | grep -E '^\+' | grep -q $'\xe2\x80\x94'; then echo "an em dash in what this branch adds"; exit 7; fi
 mkdir -p runs/c975
 "$PY" docs/state/c975/held_fast.py --tables "$T" > runs/c975/held.out 2>&1 || { cat runs/c975/held.out | cut -c1-300 | head -20; exit 1; }
 tail -n 1 runs/c975/held.out
-if git diff origin/main...HEAD -- docs warehouse/thesis | grep -E '^\+' | grep -q $'\xe2\x80\x94'; then echo "an em dash in what this branch adds"; exit 7; fi
 git push -q origin HEAD:wip/c975-thesis-store && echo "pushed $(git rev-parse --short HEAD) $(date -u +%H:%M)"

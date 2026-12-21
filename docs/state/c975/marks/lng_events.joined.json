@@ -1,0 +1,422 @@
+{
+ "by": "second reader, lng_events",
+ "day": "2026-12-21",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "wrong",
+   "why": "The cited press release carries no date at all (it says only \"Today\"), so the page does not hold 13 March 2026; the figures are right, and the 8-K it was filed with gives the day: https://www.sec.gov/Archives/edgar/data/2007855/000200785526000018/vg-20260313.htm (\"On March 13, 2026, the Company issued a press release\")."
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "wrong",
+   "why": "The day is the Federal Register's printing day: the notice that opens the scoping is itself dated 12 August 2026 (\"Dated: August 12, 2026\", filed 14 August), so FERC opened it on 2026-08-12, not 2026-08-17; the rest stands."
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "wrong",
+   "why": "The day is the Federal Register's printing day: FERC's notice is itself dated 29 July 2026 (\"Dated: July 29, 2026\"), and NextDecade's quarterly report also puts it in July 2026, so the event is of 2026-07-29, not 2026-08-03; the rest stands."
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e25": {
+   "mark": "right",
+   "why": ""
+  },
+  "e25.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e28": {
+   "mark": "right",
+   "why": ""
+  },
+  "e28.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e30": {
+   "mark": "right",
+   "why": ""
+  },
+  "e30.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e31": {
+   "mark": "right",
+   "why": ""
+  },
+  "e31.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e32": {
+   "mark": "right",
+   "why": ""
+  },
+  "e32.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e33": {
+   "mark": "right",
+   "why": ""
+  },
+  "e33.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e34": {
+   "mark": "right",
+   "why": ""
+  },
+  "e34.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e35": {
+   "mark": "right",
+   "why": ""
+  },
+  "e35.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e36": {
+   "mark": "right",
+   "why": ""
+  },
+  "e36.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e37": {
+   "mark": "right",
+   "why": ""
+  },
+  "e37.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e38": {
+   "mark": "right",
+   "why": ""
+  },
+  "e38.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e39": {
+   "mark": "right",
+   "why": ""
+  },
+  "e39.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e40": {
+   "mark": "right",
+   "why": ""
+  },
+  "e40.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e41": {
+   "mark": "right",
+   "why": ""
+  },
+  "e41.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e42": {
+   "mark": "right",
+   "why": ""
+  },
+  "e42.state": {
+   "mark": "wrong",
+   "why": "The day is the announcement's, not the decision's: the page says on 30 November 2026 only that the decision \"has\" been made, and the partnership's 8-K puts the decision on 23 November and the notice to proceed on 25 November 2026 (https://www.sec.gov/Archives/edgar/data/1383650/000119312526482174/d175087d8k.htm); \"announced\" on 30 November would be right."
+  },
+  "e43": {
+   "mark": "right",
+   "why": ""
+  },
+  "e43.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e44": {
+   "mark": "right",
+   "why": ""
+  },
+  "e44.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e45": {
+   "mark": "right",
+   "why": ""
+  },
+  "e45.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e46": {
+   "mark": "right",
+   "why": ""
+  },
+  "e46.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e47": {
+   "mark": "right",
+   "why": ""
+  },
+  "e47.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e48": {
+   "mark": "right",
+   "why": ""
+  },
+  "e48.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e49": {
+   "mark": "right",
+   "why": ""
+  },
+  "e49.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e50": {
+   "mark": "right",
+   "why": ""
+  },
+  "e50.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e51": {
+   "mark": "right",
+   "why": ""
+  },
+  "e51.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e52": {
+   "mark": "right",
+   "why": ""
+  },
+  "e52.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "question": "How many home solar systems are installed a year, and what does one cost per kW before any tax credit?",
+ "names": [
+  "residential solar",
+  "rooftop solar for homes",
+  "home solar after 25D",
+  "residential solar without the 25D credit"
+ ],
+ "definition": "Solar panels on US homes, sold for cash or a loan, or owned by a third party under a lease or power purchase agreement, after the homeowner's own credit (Section 25D) ended for spending after 31 December 2025.",
+ "out_of_scope": [
+  "utility-scale solar farms",
+  "commercial, industrial and community solar",
+  "home batteries sold on their own and grid-scale batteries",
+  "solar cell and polysilicon trade beyond the panels sold to homes",
+  "solar outside the United States"
+ ],
+ "parts": [
+  {
+   "name": "Installers",
+   "who": "companies that sell and install systems on homes, national, regional and franchised"
+  },
+  {
+   "name": "Lessors and loan funders",
+   "who": "companies that own systems under leases and power purchase agreements, and lenders that fund homeowners' solar loans"
+  },
+  {
+   "name": "Panels and inverters",
+   "who": "makers of the panels, inverters, microinverters and roof equipment sold to homes"
+  },
+  {
+   "name": "Software and marketplaces",
+   "who": "design, sales, permitting and marketplace software that installers and homeowners use"
+  }
+ ],
+ "series": [
+  {
+   "id": "erw:lbnl_tracking_the_sun|tts:ca_res|systems",
+   "title": "Home solar systems installed a year in California (Berkeley Lab, Tracking the Sun)",
+   "measure": "home solar systems installed a year",
+   "what": "Residential solar systems by the year they were installed, in California, counted from the records of state agencies and utilities that Berkeley Lab collects. The last whole year is 2023 and the series ends there for reading: its 2024 row is a partial year (83 systems, against 280,412 in 2023), so the fall it shows in 2024 is missing data, not demand, and nothing in it is after the credit ended."
+  },
+  {
+   "id": "erw:lbnl_tracking_the_sun|tts:ca_res|price_median",
+   "title": "Median installed price of home solar in California, before incentives (Berkeley Lab, Tracking the Sun)",
+   "measure": "installed price of home solar per kW",
+   "what": "The middle price of the residential systems of the year in California whose price is recorded: the total installed price over the system's DC size, in USD per kW, not screened by Berkeley Lab's own rules. The last whole year is 2023 and the series ends there for reading: its 2024 row is a partial year (77 priced systems), so the fall it shows in 2024 is missing data, not demand, and nothing in it is after the credit ended."
+  },
+  {
+   "id": "erw:lbnl_tracking_the_sun|tts:az_res|systems",
+   "title": "Home solar systems installed a year in Arizona (Berkeley Lab, Tracking the Sun)",
+   "measure": "home solar systems installed a year",
+   "what": "Residential solar systems by the year they were installed, in Arizona, counted from the records of state agencies and utilities that Berkeley Lab collects. The last whole year is 2023 and the series ends there for reading: its 2024 row is a partial year (1,832 systems, against 37,869 in 2023), so the fall it shows in 2024 is missing data, not demand, and nothing in it is after the credit ended."
+  },
+  {
+   "id": "erw:lbnl_tracking_the_sun|tts:az_res|price_median",
+   "title": "Median installed price of home solar in Arizona, before incentives (Berkeley Lab, Tracking the Sun)",
+   "measure": "installed price of home solar per kW",
+   "what": "The middle price of the residential systems of the year in Arizona whose price is recorded: the total installed price over the system's DC size, in USD per kW, not screened by Berkeley Lab's own rules. The last whole year is 2023 and the series ends there for reading: its 2024 row is a partial year (1,786 priced systems), so the fall it shows in 2024 is missing data, not demand, and nothing in it is after the credit ended."
+  },
+  {
+   "id": "erw:lbnl_tracking_the_sun|tts:ny_res|systems",
+   "title": "Home solar systems installed a year in New York State (Berkeley Lab, Tracking the Sun)",
+   "measure": "home solar systems installed a year",
+   "what": "Residential solar systems by the year they were installed, in New York State, counted from the records of state agencies and utilities that Berkeley Lab collects. The last whole year is 2023 and the series ends there for reading: its 2024 row is a partial year (1,714 systems, against 18,174 in 2023), so the fall it shows in 2024 is missing data, not demand, and nothing in it is after the credit ended."
+  },
+  {
+   "id": "erw:lbnl_tracking_the_sun|tts:ny_res|price_median",
+   "title": "Median installed price of home solar in New York State, before incentives (Berkeley Lab, Tracking the Sun)",
+   "measure": "installed price of home solar per kW",
+   "what": "The middle price of the residential systems of the year in New York State whose price is recorded: the total installed price over the system's DC size, in USD per kW, not screened by Berkeley Lab's own rules. The last whole year is 2023 and the series ends there for reading: its 2024 row is a partial year (1,695 priced systems), so the fall it shows in 2024 is missing data, not demand, and nothing in it is after the credit ended."
+  },
+  {
+   "id": "erw:lbnl_tracking_the_sun|tts:tx_res|price_median",
+   "title": "Median installed price of home solar in Texas, before incentives (Berkeley Lab, Tracking the Sun)",
+   "measure": "installed price of home solar per kW",
+   "what": "The middle price of the residential systems of the year in Texas whose price is recorded: the total installed price over the system's DC size, in USD per kW, not screened by Berkeley Lab's own rules. The last whole year is 2023 and the series ends there for reading: its 2024 row is a partial year (433 priced systems), so the fall it shows in 2024 is missing data, not demand, and nothing in it is after the credit ended."
+  }
+ ],
+ "near": [
+  {
+   "id": "erw:state_generation_mix_monthly|eia:US|net_generation_solar_mwh",
+   "what": "The month's US net generation of electricity from solar at power plants, from EIA's survey of plants: far wider than homes, whose rooftop output it does not single out."
+  },
+  {
+   "id": "erw:eia_primary_energy_monthly|eia:SOTCBUS|consumption_production",
+   "what": "US solar energy produced and used in the month, all sectors: solar electricity and solar heat together, homes not singled out."
+  },
+  {
+   "id": "erw:eia_seds_state_energy|eia_seds:ESRCD:US|value",
+   "what": "The average price US households pay for electricity, a year, which sets what a home system saves; it ends in 2024."
+  }
+ ],
+ "companies_to_find": [
+  "Sunrun",
+  "SunPower (formerly Complete Solaria)",
+  "Freedom Forever",
+  "Tesla",
+  "Palmetto",
+  "GoodLeap",
+  "Sunnova",
+  "Mosaic",
+  "Posigen",
+  "Enphase",
+  "SolarEdge",
+  "Qcells",
+  "REC",
+  "Maxeon",
+  "Aurora Solar",
+  "OpenSolar",
+  "EnergySage",
+  "Solar Insure",
+  "Trinity Solar",
+  "Momentum Solar",
+  "Sunlight Financial",
+  "LightReach",
+  "Dividend Finance",
+  "Lumio",
+  "Zeo Energy",
+  "Solar Landscape",
+  "Haven Energy",
+  "Lunar Energy",
+  "Span"
+ ],
+ "events_to_find": [
+  "the end of the 25D credit and the IRS guidance on it",
+  "foreign entity rules for leased systems under Section 48E",
+  "the end of 48E for leased solar water heating and small wind, and the start and placed-in-service dates of Section 48E solar",
+  "tariffs and trade cases on imported panels and cells",
+  "California's net billing rulings and the state supreme court case",
+  "state rules and credits that answer the end of 25D",
+  "bankruptcies of installers, lenders and lessors",
+  "mergers and purchases",
+  "financings of leased systems",
+  "attorney general actions on solar sales"
+ ],
+ "where_to_look": [
+  "irs.gov",
+  "treasury.gov",
+  "federalregister.gov",
+  "cpuc.ca.gov",
+  "courts.ca.gov",
+  "usitc.gov",
+  "sec.gov filings",
+  "the claims agents of the bankruptcy cases (Kroll, Epiq, Stretto, Verita)",
+  "company newsrooms and the wires that carry their releases",
+  "state attorneys general"
+ ]
+}

@@ -44,6 +44,18 @@
 - plant Port Fourchon LNG export terminal: is owned by Argent LNG, LLC, wholly held by Argent LNG HoldCo LLC
   - page: https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf
   - the reader: wrong: The chain stops short of the owners the page names: it goes on to say Argent LNG Holdings LLC owns a controlling equity interest in Argent LNG HoldCo LLC and Baker Hughes Energy Services LLC owns 5% of it.
+- on 2026-03-13: Venture Global took the final investment decision on the second phase of its CP2 LNG plant in Louisiana and closed USD 8.6 billion of project financing for it.
+  - page: https://www.sec.gov/Archives/edgar/data/2007855/000200785526000018/cp2phase2fidpressrelease.htm
+  - the reader: wrong: The cited press release carries no date at all (it says only "Today"), so the page does not hold 13 March 2026; the figures are right, and the 8-K it was filed with gives the day: https://www.sec.gov/Archives/edgar/data/2007855/000200785526000018/vg-20260313.htm ("On March 13, 2026, the Company issued a press release").
+- on 2026-08-17: FERC opened the environmental scoping of Venture Global's CP2 LNG Expansion Project, which would raise CP2's peak capacity by 11.7 million tonnes a year.
+  - page: https://www.govinfo.gov/content/pkg/FR-2026-08-17/html/2026-16739.htm
+  - the reader: wrong: The day is the Federal Register's printing day: the notice that opens the scoping is itself dated 12 August 2026 ("Dated: August 12, 2026", filed 14 August), so FERC opened it on 2026-08-12, not 2026-08-17; the rest stands.
+- on 2026-08-03: FERC gave notice that it will write an environmental impact statement on NextDecade's Rio Grande LNG Expansion Project, its sixth train and a third berth in Cameron County, Texas.
+  - page: https://www.govinfo.gov/content/pkg/FR-2026-08-03/html/2026-15695.htm
+  - the reader: wrong: The day is the Federal Register's printing day: FERC's notice is itself dated 29 July 2026 ("Dated: July 29, 2026"), and NextDecade's quarterly report also puts it in July 2026, so the event is of 2026-07-29, not 2026-08-03; the rest stands.
+- the event "Cheniere signed agreements to sell QatarEnergy 4 million tonnes of LNG a year from Sabine Pass and Corpus Christi, from the early 2030s through 2054." was followed on 2026-11-30: Cheniere took the investment decision that 1 of the 4 million tonnes a year waited on.
+  - page: https://lngir.cheniere.com/news-events/press-releases/detail/354/cheniere-announces-positive-final-investment-decision-on
+  - the reader: wrong: The day is the announcement's, not the decision's: the page says on 30 November 2026 only that the decision "has" been made, and the partnership's 8-K puts the decision on 23 November and the notice to proceed on 25 November 2026 (https://www.sec.gov/Archives/edgar/data/1383650/000119312526482174/d175087d8k.htm); "announced" on 30 November would be right.
 
 ## Cells the store has empty
 
@@ -64,43 +76,8 @@
 - plant **Rio Grande LNG terminal**: owner
 - plant **Louisiana LNG**: owner
 - plant **Port Fourchon LNG export terminal**: owner
-- event 2026-12-01: Order Granting Long-Term Authorization to Export Liquefied Natural Gas to Free Trade Agreement and Non-Free Trade Agreement Nations (DOE/HGEO Order No. 5527) (D: not read first-hand
-- event 2026-11-30: Cheniere Energy announced a positive final investment decision on the first phase of the SPL Expansion Project, adding 6.5 to 7.0 million tonnes per annum of LN: not read first-hand
-- event 2026-11-12: Sempra closed the sale of a 45% equity interest in Sempra Infrastructure Partners to the KKR Partners, kept 25% and deconsolidated the partnership.: not read first-hand
-- event 2026-10-31: Venture Global's Plaquemines Phase 1 began commercial operation, just over 53 months after its final investment decision.: not read first-hand
-- event 2026-10-20: The Federal Energy Regulatory Commission voted unanimously to propose an LNG blanket authorization program letting eligible activities at LNG facilities proceed: not read first-hand
-- event 2026-10-07: The ICC International Court of Arbitration informed Venture Global Calcasieu Pass that a partial final award was issued in its arbitration with Galp Trading, fi: not read first-hand
-- event 2026-10-01: Venture Global and ConocoPhillips announced a 20-year sales and purchase agreement under which ConocoPhillips will buy 1.0 million tonnes per annum of LNG start: not read first-hand
-- event 2026-09-29: Cheniere Marketing entered into a long-term LNG sale and purchase agreement with Petrobras for approximately 0.8 million tonnes per annum of LNG on a free-on-bo: not read first-hand
-- event 2026-09: The United States exported 17.77 Bcf/d of LNG to 34 countries in September 2026, the highest rate for the month of September since tracking began in 1997.: not read first-hand
-- event 2026-08-28: Cheniere Energy, Inc. completed its Corpus Christi Liquefaction Stage 3 Project in Texas, taking custody and control of the seventh and last LNG train.: not read first-hand
-- event 2026-08-25: The D.C. Circuit Court of Appeals rejected environmental groups' challenge to the Federal Energy Regulatory Commission's authorization of Venture Global's CP2 L: not read first-hand
+- event 2026-10-22: Cheniere signed agreements to sell QatarEnergy 4 million tonnes of LNG a year from Sabine Pass and Corpus Christi, from the early 2030s through 2054.: no present state
 - event 2026-08-17: Venture Global CP2 LNG, LLC, Venture Global CP Express, LLC; Notice of Scoping Period Requesting Comments on Environmental Issues for the Proposed CP2 LNG Expan: not read first-hand
-- event 2026-08-03: Venture Global CP2 LNG, LLC; Application for Long-Term Authorization To Export Liquefied Natural Gas to Non-Free Trade Agreement Nations (notice, Docket No. 26-: not read first-hand
 - event 2026-08-03: Rio Grande LNG Train 6, LLC; Notice of Intent To Prepare an Environmental Impact Statement for the Proposed Rio Grande LNG Expansion Project, Request for Commen: not read first-hand
-- event 2026-07-28: Order Amending Long-Term Authorization to Export Liquefed [sic] Natural Gas to Non-Free Trade Agreement Countries (DOE/HGEO Order No. 4410-B) (Department of Ene: not read first-hand
-- event 2026-07-23: The Department of Energy authorized Argent LNG, LLC to export LNG from its proposed Port Fourchon project in Louisiana, equivalent to 1,293.75 Bcf/yr of natural: not read first-hand
-- event 2026-07: NextDecade's Phase 1 LLC completed an offering of USD 3.5 billion aggregate principal amount of senior secured notes.: not read first-hand
-- event 2026-06-26: Rio Grande LNG Train 6, LLC; Application for Long-Term Authorization To Export Liquefied Natural Gas to Non-Free Trade Agreement Nations (notice, Docket No. 26-: not read first-hand
-- event 2026-06-03: Delfin Midstream reached a final investment decision on the first US floating LNG export vessel off Louisiana, adding about 4.4 million metric tons/year of capa: not read first-hand
-- event 2026-06: Delfin Midstream named offtakers for its floating LNG project: Expand Energy, Centrica, SEFE, Vitol and Gunvor.: not read first-hand
-- event 2026-06: Cheniere issued USD 1.0 billion of 5.350% Senior Notes due 2036 and USD 750 million of 6.050% Senior Notes.: not read first-hand
-- event 2026-05-26: Order Amending Long-Term Authorization to Export Liquefied Natural Gas to Non-Free Trade Agreement Countries (DOE/HGEO Order No. 4374-B) (Department of Energy):: not read first-hand
-- event 2026-05-15: Caturus announced a positive final investment decision for the 9.5 million tonnes per annum Commonwealth LNG export facility in Cameron Parish, Louisiana, with : not read first-hand
-- event 2026-05-06: The Department of Energy Hydrocarbons and Geothermal Energy Office issued Order No. 5418 authorizing Plaquemines Expansion to export LNG, equivalent to 1,624.25: not read first-hand
-- event 2026-04-30: The Department of Energy granted Cameron LNG an extension of its export commencement deadline from 5 May 2026 to 16 March 2033.: not read first-hand
-- event 2026-04-22: Golden Pass LNG, the 9th US LNG export terminal, shipped its first cargo from Train 1.: not read first-hand
-- event 2026-04-02: The Department of Energy authorized Southern LNG Company to export LNG from the Elba Island Terminal to non-FTA countries, in a volume equivalent to 28.25 billi: not read first-hand
-- event 2026-03-30: Golden Pass LNG achieved first LNG production from Train 1 as it began commissioning and startup.: not read first-hand
-- event 2026-03-18: An attack on the Ras Laffan LNG export facility in Qatar damaged two liquefaction trains, representing 17% of Qatari export capacity, and QatarEnergy estimated : not read first-hand
 - event 2026-03-13: Venture Global Inc. announced a final investment decision and financing close for the second phase of its CP2 terminal in Louisiana, an expansion valued at USD : not read first-hand
-- event 2026-03-13: Order Amending Long-Term Authorization to Export Liquefied Natural Gas to Non-Free Trade Agreement Nations (DOE/HGEO Order No. 4446-B) (Department of Energy): R: not read first-hand
-- event 2026-03-04: QatarEnergy declared force majeure, forcing Asian buyers that import over 80% of Qatari gas to compete for spot cargoes, as the strait closure affected over 10 : not read first-hand
-- event 2026-02-27: Venture Global and Hanwha Aerospace announced a 20-year sales and purchase agreement for 1.5 million tonnes per annum of LNG starting in 2030.: not read first-hand
-- event 2026-02-26: Order Granting Long-Term Authorization to Export Liquefied Natural Gas to Non-Free Trade Agreement Nations (DOE/HGEO Order No. 5391) (Department of Energy): Let: not read first-hand
-- event 2026-02-10: The Department of Energy issued an order on Golden Pass LNG Terminal LLC's application for blanket authorization, effective for two years from 30 March 2026 thr: not read first-hand
-- event 2026-02-06: The Pipeline and Hazardous Materials Safety Administration issued a Correction Action Order to Delfin after the pipeline rupture, in Docket No. CPF 4-2026-028-C: not read first-hand
-- event 2026-02-03: Delfin pipeline ruptured about 650 feet north of the shoreline during testing, causing a fire and release of approximately 56 MMcf of natural gas.: not read first-hand
 - event 2026-01-27: XRG, owned by the Abu Dhabi National Oil Company, announced it will acquire an additional 7.6% equity interest in Trains 4 and 5 at NextDecade's Rio Grande LNG : not read first-hand
-- event 2026-01: An arbitration tribunal ruled in Venture Global's favor in its dispute with Repsol, with the International Chamber of Commerce denying Repsol's claims and award: not read first-hand
-- event 2025-12-16: The Department of Energy extended Louisiana LNG's deadline to commence exports from 2 May 2026 to 31 December 2029.: not read first-hand

@@ -1,0 +1,223 @@
+{
+ "key": "curt",
+ "niche": "Curtailed wind and solar power and where the surplus goes",
+ "geography": "United States",
+ "by": "filler curt events",
+ "day": "2026-12-21",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "Portland General Electric will officially join the Extended Day-Ahead",
+   "date": "2026-10-01",
+   "what": "Portland General Electric, Oregon's largest electric utility, began participating in CAISO's Extended Day-Ahead Market (EDAM).",
+   "kind": "market design or grid operator's rule",
+   "parties": "Portland General Electric; California ISO",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.caiso.com/about/news/news-releases/extended-day-ahead-market-expanded-to-include-portland-general-electric",
+   "title": "Extended Day-Ahead Market expanded to include Portland General Electric",
+   "said": "10/01/2026 ... Portland General Electric (PGE), Oregon's largest electric utility serving nearly one million customers, has officially begun participation in the California Independent System Operator's (ISO) Extended Day-Ahead Market (EDAM)",
+   "publisher": "California ISO",
+   "state": {
+    "is": "final",
+    "date": "2026-12-08",
+    "what": "Portland General Electric is in the market: CAISO's review of the year of 8 December 2026 says it began participating on 1 October.",
+    "url": "https://www.caiso.com/about/news/energy-matters-blog/california-iso-2026-year-in-review",
+    "said": "12/08/2026 ... soon after Portland General Electric (PGE) began participating on October 1",
+    "publisher": "California ISO"
+   }
+  },
+  {
+   "gap": "CAISO and SPP filed a joint report with the",
+   "date": "2026-10-01",
+   "what": "CAISO and Southwest Power Pool submitted a joint report to the Federal Energy Regulatory Commission on the seams between their Western markets, with near-term objectives that include data exchange, model alignment, education and training, and transmission constraints that several market areas affect.",
+   "kind": "market design or grid operator's rule",
+   "parties": "California ISO; Southwest Power Pool; Federal Energy Regulatory Commission",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.caiso.com/about/news/caiso-and-spp-submit-joint-report-to-ferc-on-western-market-seams-coordination",
+   "title": "CAISO and SPP submit joint report to FERC on Western Market Seams coordination",
+   "said": "10/01/2026 The California Independent System Operator (CAISO) and Southwest Power Pool (SPP) submitted their joint report to the Federal Energy Regulatory Commission (FERC) outlining a coordinated approach to addressing future market seams issues ... It includes improving data exchange, enhancing model alignment, expanding education and training efforts ... developing processes to address for transmission constraints that are affected by multiple market areas",
+   "publisher": "California ISO",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-01",
+    "what": "The coordination agreement the report promises is not yet filed: CAISO and SPP intend to submit it to the Commission for an effective date of 1 October 2027.",
+    "url": "https://www.caiso.com/documents/sep-30-2026-joint-report-of-the-california-independent-system-operator-corporation-and-southwest-power-pool-inc-ad26-10.pdf",
+    "said": "CAISO and SPP intend to submit this agreement to the Commission for an effective date of October 1, 2027, unless circumstances warrant a later filing.",
+    "publisher": "California ISO"
+   }
+  },
+  {
+   "gap": "The U.S. Department of Energy announced it will restructure",
+   "date": "2026-01-22",
+   "what": "The U.S. Department of Energy announced that its Office of Energy Dominance Financing is restructuring, revising or eliminating more than USD 83 billion in loans and conditional commitments of the Biden-era portfolio, and has eliminated around USD 9.5 billion in wind and solar projects.",
+   "kind": "loan, guarantee, award or programme",
+   "parties": "U.S. Department of Energy; Office of Energy Dominance Financing",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.energy.gov/articles/energy-department-reins-over-83-billion-biden-era-loans-and-conditional-commitments",
+   "title": "Energy Department Reins in Over $83 Billion in Biden-Era Loans and Conditional Commitments",
+   "said": "The U.S. Department of Energy (DOE) announced today that the Office of Energy Dominance Financing (EDF) is restructuring, revising, or eliminating more than $83 billion in Green New Scam loans and conditional commitments from the Biden-era loan portfolio. ... EDF has eliminated around $9.5 billion in government-subsidized, intermittent wind and solar projects",
+   "publisher": "U.S. Department of Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-01-22",
+    "what": "The revision runs on: at the last account found, of USD 104 billion of loan obligations almost USD 30 billion was cancelled or being cancelled and another USD 53 billion was in revision.",
+    "url": "https://www.energy.gov/articles/energy-department-reins-over-83-billion-biden-era-loans-and-conditional-commitments",
+    "said": "Of the $104 billion in Biden-era principal loan obligations, EDF has completed or is in the process of de-obligating almost $30 billion, with another $53 billion in revision.",
+    "publisher": "U.S. Department of Energy"
+   }
+  },
+  {
+   "gap": "Arevon began construction of its USD 600 million, 250",
+   "date": "2026-03-24",
+   "what": "Arevon began construction of its USD 600 million, 250 MW/1,000 MWh Cormorant battery project in Daly City, California, under a long-term offtake agreement with the electricity provider MCE.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Arevon Energy; MCE",
+   "law": false,
+   "rank": 1,
+   "url": "https://arevonenergy.com/news/releases/arevon-begins-construction-on-600-million-cormorant-energy-storage-project-in-california/",
+   "title": "Arevon Begins Construction on $600 Million Cormorant Energy Storage Project in California",
+   "said": "(March 24, 2026) - Arevon Energy, Inc., a leading American energy developer, owner, and operator, today announced the start of construction on its 250 megawatt (MW)/1,000 megawatt-hour (MWh) Cormorant Energy Storage Project in Daly City, California. Once operational in 2027, the $600 million facility ... Arevon will own and operate Cormorant Energy Storage, which is under a long-term offtake agreement with MCE",
+   "publisher": "Arevon Energy",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-15",
+    "what": "Arevon closed approximately USD 566 million in financing for Cormorant, which is still under construction.",
+    "url": "https://arevonenergy.com/news/releases/arevon-closes-566-million-in-financing-for-its-1000-megawatt-hour-cormorant-energy-storage-project-in-california/",
+    "said": "(December 15, 2026) - Arevon Energy, Inc., a leading American energy developer, owner, and operator, announced the closing of approximately $566 million in financing for its 250 megawatt/1,000 megawatt-hour Cormorant Energy Storage Project, currently under construction in Daly City, California.",
+    "publisher": "Arevon Energy"
+   }
+  },
+  {
+   "gap": "A federal judge ruled that the Department of Interior",
+   "date": "2026-04-21",
+   "what": "Chief Judge Denise Casper of the federal district court in Massachusetts preliminarily enjoined the Interior Department and the Army Corps of Engineers from enforcing five policies that restrict wind and solar permits, but only for the Green Energy Consumers Alliance and the members of the regional clean energy groups that sued.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Renew Northeast; Green Energy Consumers Alliance; U.S. Department of the Interior; U.S. Army Corps of Engineers",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_25-cv-13961/pdf/USCOURTS-mad-1_25-cv-13961-0.pdf",
+   "title": "Renew Northeast et al. v. United States Department of the Interior et al., No. 25-cv-13961-DJC, Memorandum and Order",
+   "said": "Filed 04/21/26 ... the Court ALLOWS Plaintiffs’ motion as to their request to enjoin the Agency Actions preliminarily with respect to GECA and the Regional Organization Plaintiffs’ members and DENIES same to the extent that it sought other relief ... the Court shall grant Plaintiffs’ motion as to their request for a preliminary injunction as sought as to the five Agency Actions with respect to GECA and the Regional Organization Plaintiffs’ members. ... /s Denise J. Casper Chief United States District Judge",
+   "publisher": "U.S. District Court, District of Massachusetts",
+   "state": {
+    "is": "followed",
+    "date": "2026-06-16",
+    "what": "The same court refused to dismiss the case against the five policies, and dismissed only the claim on eagle take permits.",
+    "url": "https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_25-cv-13961/pdf/USCOURTS-mad-1_25-cv-13961-1.pdf",
+    "said": "Filed 06/16/26 ... the Court DENIES Defendants’ motion to dismiss in part as to Plaintiffs’ challenges to the DOI Review Procedures Memo, the Wind and Solar IPaC Ban, the DOI Land Order, the Corps’ Memo and the Zerzan M-Opinion and ALLOWS same in part as to Plaintiffs’ challenge to the Eagle Take Ban.",
+    "publisher": "U.S. District Court, District of Massachusetts"
+   }
+  },
+  {
+   "gap": "California Independent System Operator and PacifiCorp launched the Extended",
+   "date": "2026-05-01",
+   "what": "The California Independent System Operator and PacifiCorp launched the Extended Day-Ahead Market (EDAM).",
+   "kind": "market design or grid operator's rule",
+   "parties": "California ISO; PacifiCorp",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.caiso.com/about/news/news-releases/edam-is-live-pacificorp-and-caiso-successfully-launch-new-market-may-1",
+   "title": "EDAM is live: PacifiCorp and CAISO successfully launch new market May 1",
+   "said": "05/01/2026 ... The California Independent System Operator (CAISO) and PacifiCorp have successfully launched the Extended Day-Ahead Market (EDAM).",
+   "publisher": "California ISO",
+   "state": {
+    "is": "followed",
+    "date": "2026-10-29",
+    "what": "The market runs: CAISO reported benefits of USD 21.40 million for the third quarter and USD 32.77 million since May.",
+    "url": "https://www.caiso.com/about/news/news-releases/cost-savings-for-participants-in-both-markets-continue-to-grow",
+    "said": "10/29/2026 ... For the third quarter of the year, EDAM recorded $21.40 million in savings. Total reported benefits since May are $32.77 million.",
+    "publisher": "California ISO"
+   }
+  },
+  {
+   "gap": "Arevon Energy closed a USD 920 million financing package",
+   "date": "2026-03-11",
+   "what": "Arevon Energy closed a USD 920 million financing package for its 300 MW/1,200 MWh Nighthawk battery project in Poway, California: a USD 482 million debt facility, a USD 169 million preferred equity investment with Goldman Sachs Alternatives and a USD 268 million tax credit transfer commitment.",
+   "kind": "private round or project finance",
+   "parties": "Arevon Energy; Goldman Sachs Alternatives; CIBC",
+   "law": false,
+   "rank": 1,
+   "url": "https://arevonenergy.com/news/releases/arevon-closes-920-million-in-financing-for-its-1200-megawatt-hour-nighthawk-energy-storage-project-in-california/",
+   "title": "Arevon Closes $920 Million in Financing for its 1,200 Megawatt-Hour Nighthawk Energy Storage Project in California",
+   "said": "(March 11, 2026) - Arevon Energy, Inc. ... today announced it has successfully closed a $920 million financing package for its 300 megawatt (MW)/1,200 megawatt-hour (MWh) Nighthawk Energy Storage Project, currently under construction in Poway, California. ... includes a $482 million debt facility arranged by CIBC ... a $169 million preferred equity investment structured to simplify the monetization of tax credits with Goldman Sachs Alternatives; and a $268 million tax credit transfer commitment",
+   "publisher": "Arevon Energy",
+   "state": {
+    "is": "followed",
+    "date": "2026-08-12",
+    "what": "Arevon announced that Nighthawk is operational.",
+    "url": "https://arevonenergy.com/news/releases/arevons-300-megawatt-nighthawk-energy-storage-project-is-operational-in-poway-california/",
+    "said": "(August 12, 2026) - Arevon Energy, Inc., a leading American energy developer, owner, and operator, today announced that its 300 megawatt (MW)/1,200 megawatt-hour Nighthawk Energy Storage Project in Poway, California, is operational.",
+    "publisher": "Arevon Energy"
+   }
+  },
+  {
+   "gap": "Arevon announced that its 300 MW/1,200 MWh Nighthawk project",
+   "date": "2026-08-12",
+   "what": "Arevon announced that its 300 MW/1,200 MWh Nighthawk battery project in Poway, California, is operational, under a long-term agreement with Pacific Gas and Electric.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Arevon Energy; Pacific Gas and Electric",
+   "law": false,
+   "rank": 2,
+   "url": "https://arevonenergy.com/news/releases/arevons-300-megawatt-nighthawk-energy-storage-project-is-operational-in-poway-california/",
+   "title": "Arevon’s 300 Megawatt Nighthawk Energy Storage Project is Operational in Poway, California",
+   "said": "(August 12, 2026) - Arevon Energy, Inc., a leading American energy developer, owner, and operator, today announced that its 300 megawatt (MW)/1,200 megawatt-hour Nighthawk Energy Storage Project in Poway, California, is operational. ... under a long-term agreement with Pacific Gas and Electric Company (PG&E)",
+   "publisher": "Arevon Energy",
+   "state": {
+    "is": "final",
+    "date": "2026-08-12",
+    "what": "Nighthawk is operational.",
+    "url": "https://arevonenergy.com/news/releases/arevons-300-megawatt-nighthawk-energy-storage-project-is-operational-in-poway-california/",
+    "said": "Nighthawk Energy Storage Project in Poway, California, is operational.",
+    "publisher": "Arevon Energy"
+   }
+  },
+  {
+   "gap": "Decision 26-02-057, Decision Requiring 2029-2032 Electric Resource Procurement and",
+   "date": "2026-02-26",
+   "what": "The California Public Utilities Commission adopted Decision 26-02-057, which orders retail electricity providers to procure 2,000 MW of net qualifying capacity by 2030, another 2,000 MW by 2031 and another 2,000 MW by 2032.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "California Public Utilities Commission",
+   "law": false,
+   "rank": 1,
+   "url": "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF",
+   "title": "Decision 26-02-057, Decision Requiring 2029-2032 Electric Resource Procurement and Transmitting Portfolios for 2026-2027 Transmission Planning Process",
+   "said": "Decision 26-02-057 February 26, 2026 BEFORE THE PUBLIC UTILITIES COMMISSION OF THE STATE OF CALIFORNIA ... 2,000 megawatts (MW) of net qualifying capacity (NQC) by 2030, another 2,000 MW NQC, by 2031, and an additional 2,000 MW NQC by 2032.",
+   "publisher": "California Public Utilities Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-12-21",
+    "what": "The order stands: the Governor's account of 21 December 2026 tells it as the state's rule for 2029 to 2032.",
+    "url": "https://www.gov.ca.gov/2026/12/21/governor-newsom-delivers-californias-biggest-year-ever-for-clean-energy-8000-megawatts-added-as-pollution-falls-and-the-economy-grows/",
+    "said": "in February, the CPUC ordered new clean energy and storage for 2029–2032, with at least 25% coming from clean firm and/or long-durati",
+    "publisher": "Governor of California"
+   }
+  },
+  {
+   "gap": "California Public Utilities Commission issued Decision requiring that at",
+   "date": "2026-03-05",
+   "what": "The California Public Utilities Commission issued Decision 26-02-057, adopted on 26 February 2026, which requires that at least one-quarter of each load-serving entity's procurement under it come from long-duration storage or clean firm resources.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "California Public Utilities Commission",
+   "law": false,
+   "rank": 1,
+   "url": "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF",
+   "title": "Decision 26-02-057, Decision Requiring 2029-2032 Electric Resource Procurement and Transmitting Portfolios for 2026-2027 Transmission Planning Process",
+   "said": "Date of Issuance 3/5/2026 Decision 26-02-057 February 26, 2026 ... at least one-quarter of each LSE’s procurement used to satisfy the requirements of this decision come from either long-duration storage",
+   "publisher": "California Public Utilities Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-12-21",
+    "what": "The order stands: the Governor's account of 21 December 2026 tells it as the state's rule for 2029 to 2032.",
+    "url": "https://www.gov.ca.gov/2026/12/21/governor-newsom-delivers-californias-biggest-year-ever-for-clean-energy-8000-megawatts-added-as-pollution-falls-and-the-economy-grows/",
+    "said": "in February, the CPUC ordered new clean energy and storage for 2029–2032, with at least 25% coming from clean firm and/or long-durati",
+    "publisher": "Governor of California"
+   }
+  }
+ ],
+ "permission": [],
+ "not_found": []
+}

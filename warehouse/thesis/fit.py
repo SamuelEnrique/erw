@@ -136,7 +136,11 @@ NICHES = [
      # many requests, so a sum by date leaves them out of every year, and the readers' arithmetic (the active queue's fall
      # plus the MW entering) agrees with the publisher. Until a table holds Berkeley Lab's yearly withdrawn total, the dated
      # sums are near, not the niche's own; the sample of projects that reached operation is a sample's size, near too)
-     "own": [own("interconnection_queue_summary", r"queue:us:all", r"mw_entered", "US MW entering", "MW of requests entering US queues in the year (Berkeley Lab)")],
+     # chain 975 (session 31002): the table C32 asked for: every request of Berkeley Lab's file by the year it entered and
+     # what became of it, so the share that withdrew and the share that reached operation, the niche's two halves, lead
+     "own": [own("queue_outcomes_annual", r"queue:us:all", r"cohort_withdrawn_mw_pct", "share withdrawn", "share of the MW that entered US queues in each year and had withdrawn by the end of 2025, to the last settled year (Berkeley Lab)"),
+             own("queue_outcomes_annual", r"queue:us:all", r"cohort_operating_mw_pct", "share reaching operation", "share of the MW that entered US queues in each year and had reached operation by the end of 2025, to the last settled year (Berkeley Lab)"),
+             own("interconnection_queue_summary", r"queue:us:all", r"mw_entered", "US MW entering", "MW of requests entering US queues in the year (Berkeley Lab)")],
      "near": [own("lbnl_interconnection_queue", r"lbnl_withdrawn:US", r"withdrawn_mw", "US requests withdrawn (dated only)", "MW withdrawn from US queues in the year, requests with a withdrawal date only (Berkeley Lab's file dates many withdrawals not at all)"),
               own("lbnl_interconnection_queue", r"lbnl_withdrawn:US", r"withdrawn_count", "US requests withdrawn (dated only)", "requests withdrawn from US queues in the year, requests with a withdrawal date only"),
               own("interconnection_durations_summary", r"lbnl_durations:us", r"projects", "projects in Berkeley Lab's sample", "projects that began operating in the year in Berkeley Lab's sample, US (a sample's size)"),
@@ -307,6 +311,8 @@ def currency(e, today, points=None):
     if not last:
         return ("current", "") if e.get("source") != "ERW" or e.get("table") in sr.EVENT_TABLES else ("stale", "no last value")
     y, m = int(last[:4]), int(last[5:7])
+    if e.get("table") in sr.SETTLED_TO:      # chain 975: drawn to its last settled entry year, by design some years back
+        return ("current", "") if y >= sr.SETTLED_TO[e["table"]] else ("stale", f"its last value is for {y}")
     if freq in ("P1Y", "annual"):
         if y < today.year - 2:
             return ("stale", f"its last value is for {y}")
