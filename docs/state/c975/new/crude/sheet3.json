@@ -1,0 +1,111 @@
+{
+ "key": "crude",
+ "niche": "US crude oil exports",
+ "geography": "United States",
+ "question": "How much crude oil is the United States sending abroad each week, and does that cover the crude it brings in?",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Sentinel Midstream: what it does in the niche: Leads the development of Texas GulfLink, a deepwater crude export port proposed about 30 miles off Freeport, Texas, to load very large crude carriers full at sea. (as of 2026-05-05)",
+   "url": "https://www.texasgulflink.com/sentinel-midstream-advances-texas-gulflink-deepwater-port/",
+   "said": "Sentinel will lead the development of Texas GulfLink, overseeing construction, commercial operations, and long-term management of the terminal. ... will be located approximately 30 miles off the coast west of Freeport, Texas, in the Gulf of America. Once complete, it will have the capability to fully load Very Large Crude Carriers (VLCCs) offshore"
+  },
+  {
+   "id": "c1.status",
+   "claim": "Sentinel Midstream: is Private, today",
+   "url": "https://www.crestafunds.com/cresta-closes-a-new-investment-vehicle-to-support-the-growth-of-sentinel-midstreams-enercoast-platform/",
+   "said": "today announced the completion of a new investment vehicle for Sentinel Midstream (Sentinel), a liquids pipeline platform across the Gulf Coast. The new vehicle, managed by Cresta and backed by investor Endurance Investment Partners (Endurance)"
+  },
+  {
+   "id": "c1.owner",
+   "claim": "Sentinel Midstream: is owned by Cresta Fund Management, through a vehicle it manages and Endurance Investment Partners backs",
+   "url": "https://www.crestafunds.com/cresta-closes-a-new-investment-vehicle-to-support-the-growth-of-sentinel-midstreams-enercoast-platform/",
+   "said": "today announced the completion of a new investment vehicle for Sentinel Midstream (Sentinel), a liquids pipeline platform across the Gulf Coast. The new vehicle, managed by Cresta and backed by investor Endurance Investment Partners (Endurance), will provide liquidity to existing investors while enabling Cresta to remain a long-term partner in Sentinel's growth strategy."
+  },
+  {
+   "id": "c2.role",
+   "claim": "Seaway Crude Pipeline Company: what it does in the niche: Carries about 950 thousand barrels a day of crude from Cushing, Oklahoma, to the Texas coast, and has marine terminals at Freeport and Texas City; the Freeport one loads crude for export. (as of 2025-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231.htm",
+   "said": "The aggregate transportation capacity of the Longhaul System is approximately 950 MBPD ... The Freeport System consists of a marine terminal that facilitates both crude oil imports and exports, along with pipelines that transport crude oil to and from Freeport, Texas and the Jones Creek terminal. The Texas City System consists of a marine terminal and storage tanks"
+  },
+  {
+   "id": "c2.status",
+   "claim": "Seaway Crude Pipeline Company: is Private, today",
+   "url": "https://www.enbridge.com/~/media/enb/documents/factsheets/fs_energyinfrastructureassets.pdf",
+   "said": "Enbridge has a 50% ownership interest in the pipeline, a joint venture with the operator, Enterprise Products Partners L.P. ... Ownership: Enbridge (50%), Enterprise Products (50%)"
+  },
+  {
+   "id": "c2.owner",
+   "claim": "Seaway Crude Pipeline Company: is owned by Enterprise Products Partners (50%), the operator, and Enbridge (50%)",
+   "url": "https://www.enbridge.com/~/media/enb/documents/factsheets/fs_energyinfrastructureassets.pdf",
+   "said": "Enbridge has a 50% ownership interest in the pipeline, a joint venture with the operator, Enterprise Products Partners L.P. ... Ownership: Enbridge (50%), Enterprise Products (50%)"
+  },
+  {
+   "id": "p1",
+   "claim": "plant Louisiana Offshore Oil Port (LOOP), Louisiana: is owned by LOOP LLC, held by Shell (19.5% and 26.6%, together the largest holder), MPL Louisiana Holdings (40.7%), Marathon Petroleum (10.0%) and Valero (3.2%), by its accounts for 2016, the latest full list found",
+   "url": "https://www.sec.gov/Archives/edgar/data/1552000/000155200017000067/mplxex99-5lpauditedfinanci.htm",
+   "said": "LOOP LLC (LOOP), headquartered in Covington, Louisiana, owns and operates midstream crude oil infrastructure, including a deep water oil port offshore of Louisiana ... At December 31, 2016, 2015 and 2014 the ownership of LOOP and the associated T&D obligations were as follows: Ownership T&D Obligation Marathon Petroleum Company LP 10.0 % 50.7 % MPL Louisiana Holdings LLC 40.7 * Valero Terminaling and Distribution Company 3.2 3.2 Shell Oil Company 19.5 46.1 Shell Pipeline Company LP 26.6 ** 100.0 % 100.0 %"
+  },
+  {
+   "id": "p2",
+   "claim": "plant Texas GulfLink, offshore Freeport, Texas (proposed): is owned by Texas GulfLink, LLC, a subsidiary of Sentinel Midstream",
+   "url": "https://www.crestafunds.com/sentinel-midstreams-texas-gulflink-deepwater-port-receives-approval-from-u-s-maritime-administration/",
+   "said": "Texas GulfLink’s proposed deepwater crude oil export terminal will cater to Very Large Crude Carriers ... remarked Jeff Ballard, President and CEO of Sentinel and its subsidiary, Texas GulfLink, LLC."
+  },
+  {
+   "id": "p4",
+   "claim": "plant Seaway's Freeport and Texas City marine terminals, Texas: is owned by Enterprise Products Partners (50%), the operator, and Enbridge (50%), the joint owners of Seaway",
+   "url": "https://www.enbridge.com/~/media/enb/documents/factsheets/fs_energyinfrastructureassets.pdf",
+   "said": "Enbridge has a 50% ownership interest in the pipeline, a joint venture with the operator, Enterprise Products Partners L.P. ... Ownership: Enbridge (50%), Enterprise Products (50%)"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-01-29: Texas GulfLink received its federal license to build and run a deepwater port for crude exports, more than six years after it applied.",
+   "url": "https://www.texasgulflink.com/home/project-overview/",
+   "said": "Texas GulfLink applied with the Maritime Administration (“MARAD”) for a license to construct, own, operate, and decommission the crude oil export terminal on May 30, 2019 and received its license on January 29, 2026."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Texas GulfLink received its federal license to build and run a deepwater port for crude exports, more than six years after it applied.\" was followed on 2026-12-18: The Maritime Administration designated the port's application area again, now with its offshore pipeline, because an appeals court had found the first area in error, and called for any other applications for a port there.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25796.htm",
+   "said": "calls for submission of any applications for licenses for the ownership, construction, and operation of a deepwater port within the designated application area. ... a methodology that the U.S. Court of Appeals for the Fifth Circuit found was in error ... MARAD is designating the application area for Texas GulfLink's application to include its offshore pipeline"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-05-05: Sentinel Midstream announced the start of Texas GulfLink, a deepwater crude export port off Freeport, Texas, with money from the trade agreement between the United States and Japan.",
+   "url": "https://www.texasgulflink.com/sentinel-midstream-advances-texas-gulflink-deepwater-port/",
+   "said": "Sentinel Midstream LLC (Sentinel) today announced the commencement of its Texas GulfLink deepwater port (Texas GulfLink or the Project), marking a significant milestone enabled by funding received pursuant to the U.S.-Japan Trade Agreement."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Sentinel Midstream announced the start of Texas GulfLink, a deepwater crude export port off Freeport, Texas, with money from the trade agreement between the United States and Japan.\" was followed on 2026-12-18: The Maritime Administration designated the port's application area again, now with its offshore pipeline, because an appeals court had found the first area in error, and called for any other applications for a port there.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25796.htm",
+   "said": "calls for submission of any applications for licenses for the ownership, construction, and operation of a deepwater port within the designated application area. ... a methodology that the U.S. Court of Appeals for the Fifth Circuit found was in error ... MARAD is designating the application area for Texas GulfLink's application to include its offshore pipeline"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-08-12: A federal appeals court vacated the Maritime Administration's approval of Texas GulfLink, because the port's pipeline would cross the planned pipeline of the SPOT port and the law allows one deepwater port to an area.",
+   "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-60202-CV0.pdf",
+   "said": "Texas GulfLink’s application area, properly drawn, would have intersected with SPOT’s planned pipeline; thus, MARAD’s ROD approving Texas GulfLink’s application violated the DWPA’s requirement that only one deepwater port be approved per application area. Accordingly, we GRANT the petition for review, VACATE the ROD, and REMAND for further proceedings."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"A federal appeals court vacated the Maritime Administration's approval of Texas GulfLink, because the port's pipeline would cross the planned pipeline of the SPOT port and the law allows one deepwater port to an area.\" was followed on 2026-12-18: The Maritime Administration designated the port's application area again, now with its offshore pipeline, because an appeals court had found the first area in error, and called for any other applications for a port there.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25796.htm",
+   "said": "calls for submission of any applications for licenses for the ownership, construction, and operation of a deepwater port within the designated application area. ... a methodology that the U.S. Court of Appeals for the Fifth Circuit found was in error ... MARAD is designating the application area for Texas GulfLink's application to include its offshore pipeline"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-12-18: The Maritime Administration designated the application area of the Texas GulfLink port again, now with its offshore pipeline, and called for any other applications for a port there, with notices of intent due by 16 February 2027.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25796.htm",
+   "said": "MARAD announces the designation of the application area for Texas GulfLink, LLC's (Texas GulfLink) deepwater port license application and calls for submission of any applications for licenses for the ownership, construction, and operation of a deepwater port within the designated application area. ... must file with MARAD a notice of intent to file an application not later than February 16, 2027. ... MARAD is designating the application area for Texas GulfLink's application to include its offshore pipeline"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"The Maritime Administration designated the application area of the Texas GulfLink port again, now with its offshore pipeline, and called for any other applications for a port there, with notices of intent due by 16 February 2027.\" is still open as of 2026-12-18: Notices of intent are due by 16 February 2027, and completed applications within 90 days of the notice.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25796.htm",
+   "said": "a notice of intent to file an application not later than February 16, 2027. ... must submit a completed application no later than 90 days after publication of this notice."
+  }
+ ],
+ "series": []
+}

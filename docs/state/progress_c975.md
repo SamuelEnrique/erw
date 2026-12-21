@@ -5,14 +5,14 @@ by 4 January 2027. Branch `wip/c975-thesis-store` only, worktree `erw-c975`, fro
 `origin/wip/c950-thesis` merged in. Nothing lands from this window and no file under `site/` is changed. Model spend:
 USD 0 (no model API called, no paid report run; the fillers, readers and writers are agents of this session).
 
-**If this window stops here:** (22:44) Part A: every first fill of the nine niches is read and merged; the mends of the
-companies of rng, ev, uranium, tc and curt too. With a second reader: `lng_mend`, `pellets_mend`, and `KEY_evmend` of all
-niches but pellets (sheets in `docs/state/c975/sheets/`, marks in `marks/NAME.json`, then `pass.py merge NAME`). Part B: biodiesel's
-first fill is with its second reader (`docs/state/c975/new/biodiesel/marks1.json`); crude and homesolar with their builders; go
-on with `bash docs/state/c975/new.sh KEY`. Part C: one rehearsal each of uranium, geo, lng, pellets and queue read by their
-writers and mended in code; rehearsals of curt, ev, rng and tc under way. The counted tries (`dry.sh KEY 2`, after
-`freeze.sh`) are not begun; each then goes to two fresh readers with `reader_brief.md`. Tests: `bash docs/state/c975/tests.sh`.
-Push: `bash docs/state/c975/push.sh`.
+**If this window stops here:** (23:18) Part A: every fill is merged but the last pass on the empty cells, which is with its
+second reader (sheets `docs/state/c975/sheets/KEY_last.json`, marks in `marks/KEY_last.json`; then `pass.py merge KEY_last`,
+`mend.py KEY`, `missing.py`). Part B: biodiesel is done and in the store; crude waits for its third fill and home solar for
+its second (`bash docs/state/c975/new.sh crude|homesolar` says what is wanted). Part C: all nine second tries are written.
+They were assembled again from their saved answers after the mends of session 31006 (`runs/c975/replay2.sh KEY 2`, no call
+answered anew but the scope check) and stand as `docs/state/c975/reports/KEY_t2b.md`; uranium, ev, geo and pellets are with
+two fresh readers each (`verdicts/KEY_t2_a.md`, `_b.md`), the other five go next. Biodiesel's first try is with its writer on
+the frozen copy r3. Tests: `bash docs/state/c975/tests.sh`. Push: `bash docs/state/c975/push.sh`.
 
 | UTC | Session | Step |
 |---|---|---|
@@ -21,3 +21,4 @@ Push: `bash docs/state/c975/push.sh`.
 | 22:01 | 31001 | `store_run.py`: the checked store heads the writer's notes, a company the writer leaves out gets its row, and a checked cell stands at the end of the assembly. `standin.py`: a whole run with a session standing in for the model; the first call of uranium reached in 12 s. Thesis tests in four parts: all pass (one failed only under a variable of my own shell, now cleared). Fills: LNG 119 cells and EV 73 cells clean in code, with their second readers. Samuel's page begun. |
 | 22:17 | 31002 | Part B: `new_niche.py` (tables, frame, fill, second reader, up to two more rounds, keep) with 5 tests; three new niches out with their builders. Second readers' marks merged: ev 68 right of 73, uranium 79 of 82, lng 105 of 119, rng 75 of 89, tc 78 of 81, curt 86 of 94, pellets 84 of 90, uranium events 78 of 86. Pellets: the export tonnage and utility output now drawn (`eia_wood_pellets.py`, table outside git), so the fit check passes the niche with 3 series. RIN prices: EPA gives them only in an embedded dashboard, no file; not built. Two pinned tests changed for the new pellets series. Thesis tests: all four parts pass; `test_session147` failed once in five runs of its part and passed 6 of 6 alone (cause not found, not touched by this chain) |
 | 22:44 | 31003 | Five rehearsals of Part C (uranium, geo, lng, pellets, queue), written before any mend and sent to no reader: their writers' lists gave 15 faults of assembly. Mended with tests: a checked claim travels with its source, so its date and figures stand (the year's events of uranium went from 15 to 28, pellets 7 to 15, geo 19 to 28); a law under Policy says where it stands now; the part's share of its whole is computed; foreign tickers; kinds of companies; who took notes and loans; titles that lost their subject. Replayed from the saved answers at no cost (`runs/c975/replay.sh`). Thesis tests: four parts, all exit 0. 141 mended cells written, 49 of them read and 45 kept |
+| 23:18 | 31004 to 31008 | The nine second tries written by nine stand-in writers on the frozen copy r2. Their lists gave about 60 remarks, most of one root: each writer told the store's events again, and the rules for unchecked lines then merged, moved or cut them. Mended at the root (`store_year.py`, session 31006): for a niche with a checked store the year's list and the laws under Policy come from the checked events, each once with where it stands now; also a status taken from another niche's list by exact name, trend figures no longer changed by a rule for levels, the Capital lead from the table's own rows. A new derived table, homes with solar on net metering (session 31007, equal to EIA's own total in all 11 years), since Tracking the Sun ends in 2023 and the stage now refuses it. Thesis tests: four parts, all exit 0. Biodiesel's lists: 31 companies, 21 plants, 21 events, one company with no status |
