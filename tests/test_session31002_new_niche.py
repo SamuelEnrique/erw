@@ -88,7 +88,7 @@ class TheStage(unittest.TestCase):
         self.assertIn(words, str(w.exception))
 
     def marks(self, by="reader", n=1, mark="right", **over):
-        ids = [i for i, _, _ in FL.cells(a_fill())] + (["s1", "s2"] if n == 1 else [])
+        ids = [i for i, _, _ in FL.cells(a_fill())] + (["s1", "s2"] if n == 1 else [k for k in over if k.startswith("s")])
         return {"by": by, "day": "2026-12-21", "marks": {i: over.get(i.replace(".", "_"), {"mark": mark, "why": "w"}) for i in ids}}
 
     def test_a_niche_whose_question_no_series_measures_is_refused_before_a_page_is_read(self):

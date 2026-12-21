@@ -1,0 +1,160 @@
+#!/usr/bin/env python3
+"""Thesis Builder: the year's list and the laws of a niche with a checked store (chain 975, session 31006). INTERNAL.
+
+Energy Research Warehouse (ERW). No model call, no network. The nine writers of chain 975's second try each retold the
+store's events, and the assembly's rules for unchecked lines then merged two events into one, told a present state twice,
+moved a day, or cut a line by weight before the laws had left the list. The store's sentences were read on their pages and
+marked right by a second reader, so they are the list:
+
+  lines()    the year's list: each checked event of the first and second rank once, with where it stands now
+  policy()   the laws, orders and rules among them, told once, under Policy, and taken out of the list
+"""
+
+import datetime as dt
+import re
+
+import events as ev
+
+MONTHS = ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December")
+_TOK = re.compile(r"\d[\d,.]*\d|\d|[a-z]{4,}")
+_AGENCY = re.compile(r"\b(?:Department|Commission|Courts?|Agency|Administration|Bureau|Board|Congress|House|Senate|Treasury|President|Governor|Legislature|Council|Parliament|"
+                     r"[Gg]overnments?|Ministry|Office of|Revenue Service|Cooperative Service|Federal Register|White House|EPA|FERC|NRC|DOE|USDA|IRS|PUCT?|CPUC|CARB|ERCOT|CAISO|California ISO|"
+                     r"Independent System Operator|Reliability Council|PJM|SPP|Southwest Power Pool|MISO|NYISO|ISO New England|European Union|Ofgem|Attorneys? General|Interior|States? of|states?)\b")
+# a company's own affair, whatever body it stands before
+_OWN_AFFAIR = re.compile(r"\b(?:class action|securities|arbitrat\w+|shareholders?|delist\w*|bid price|closing bid|Nasdaq|its shares|settle(?:d|ment)|penalt\w+|fined)\b|"
+                         r"\b(?:sold|sells|sale of)\b[^.]{0,60}\b(?:tax )?credits\b", re.I)
+_ONE_CASE = re.compile(r"\b(?:licen[cs]es?|licen[cs]ed|permits?|application|petition of|expansion|corrective action|complaint by)\b", re.I)
+_PROGRAMME = re.compile(r"\b(?:programmes?|programs?|round of|grants?|states|solicitation|funding opportunity)\b", re.I)
+
+
+def share(text, other):
+    """The share of `other`'s words and numbers that `text` holds."""
+    want = set(_TOK.findall(str(other).lower()))
+    return len(want & set(_TOK.findall(str(text).lower()))) / len(want) if want else 0.0
+
+
+def told(text, state):
+    """Does a line already say what its present state says: six of ten of its words, or six words of it in a row?"""
+    if not state or share(text, state) >= 0.6:
+        return True
+    ws, run = (re.findall(r"[a-z0-9]+", str(t).lower()) for t in (state, text))
+    joined = " " + " ".join(run) + " "
+    return any(" " + " ".join(ws[i:i + 6]) + " " in joined for i in range(len(ws) - 5))
+
+
+def plain(t):
+    """A store cell's words without what they say of the reading itself ("the page gives no shares", "no later page read
+    says it has been taken up again"): true, and nothing a report's reader can use."""
+    t = str(t or "")
+    t = re.sub(r"\s*\([^()]*\bpage\b[^()]*\)", "", t)
+    t = re.sub(r"^No (?:later )?page read [^:.]*:\s*(\w)", lambda m: m.group(1).upper(), t)
+    t = re.sub(r"[;,]\s*(?:no (?:later )?page read|the page (?:does not|gives no|names no))[^.;]*", "", t, flags=re.I)
+    t = re.sub(r",? the only backers? named on the page", "", t)
+    t = re.sub(r",? its stage not named in the filing(?: \([^)]*\))?", "", t)
+    t = re.sub(r",? beside a noncontrolling interest the page does not name", ", beside a noncontrolling interest", t)
+    t = re.sub(r"(?:^|(?<=[.!?]))\s*[^.!?]*\b(?:no (?:later|further|newer) [^.!?]* (?:was|were|is) found|stands? on [^.!?]* page)\b[^.!?]*[.!?]", "", t, flags=re.I)
+    t = re.sub(r",? of which [^,;]*conversion of SAFEs", "", t)
+    return "" if re.fullmatch(r"\s*not named on the (?:page|form)\.?\s*", t, re.I) else re.sub(r"\s{2,}", " ", t).strip()
+
+
+def in_words(day):
+    m = re.fullmatch(r"(\d{4})-(\d\d)(?:-(\d\d))?", str(day or ""))
+    return "" if not m else (f"{int(m.group(3))} " if m.group(3) else "") + f"{MONTHS[int(m.group(2)) - 1]} {m.group(1)}"
+
+
+def stands(e):
+    """Where a matter that moved on, or is still open, stands now, with its day when the sentence gives none; "" else."""
+    s = e.get("state") or {}
+    t = plain(s.get("what"))
+    if s.get("is") not in ("followed", "still open") or not t:
+        return ""
+    if not re.search(r"\b(?:19|20)\d\d\b|\b(?:" + "|".join(MONTHS) + r")\b", t) and in_words(s.get("date")) and s["date"] != e.get("date"):
+        t = f"As of {in_words(s['date'])}, " + (t[:1].lower() + t[1:] if re.match(r"(?:The|A|An|Its|It|No|Both|This|That|They|Their|Two|Three|Over|About|Nearly|More|Most|All|Some|Comments|Work|Construction|Only|One)\b", t) else t)
+    return t if t.endswith((".", "!", "?")) else t + "."
+
+
+def same_event(a, b):
+    """Two events of the store that are one: a page in common, the same month or the same present state, and most of the
+    shorter one's words (the curtailment store held one decision of the utilities' commission twice)."""
+    near = a["date"][:7] == b["date"][:7]
+    one_state = bool((a.get("state") or {}).get("what")) and (a.get("state") or {}).get("what") == (b.get("state") or {}).get("what")
+    alike = max(share(a["what"], b["what"]), share(b["what"], a["what"]))
+    return (near and set(a["ids"]) & set(b["ids"]) and alike >= 0.6) or (one_state and alike >= 0.45)
+
+
+def lines(events, checked_ids, since, most_rank=2):
+    """The year's list from the checked events: [{date, what, sources, ev}], the weightier of two that are one."""
+    out = []
+    for y in sorted(events, key=lambda y: (int(y.get("rank") or 3), [-ord(c) for c in y["date"]])):
+        if int(y.get("rank") or 3) > most_rank or not set(y["ids"]) & checked_ids or len(y["date"]) < 7:
+            continue
+        if y["date"] < (since.isoformat() if len(y["date"]) == 10 else since.isoformat()[:7]):
+            continue
+        if any(same_event(y, z["ev"]) for z in out):
+            continue
+        what, now = plain(y["what"]), stands(y)
+        s = y.get("state") or {}
+        add = bool(now) and not told(what, now)
+        out.append({"date": y["date"], "what": what + (" " + now if add else ""), "sources": list(dict.fromkeys(list(y["ids"]) + (list(s.get("ids") or []) if add else []))), "ev": y})
+    return out
+
+
+def agency(e, line, publisher):
+    """The body an act is by: the event's own maker when it is a public body or a grid operator, else its page's publisher
+    (pellets: a state's penalty on a company stood under the company's name), else ""."""
+    for x in (ev.opens_with(line), e.get("actor"), publisher):
+        if x and _AGENCY.search(str(x)) and len(str(x).split()) <= 12 and not re.search(r"\b(?:announces?|approves?|issues?|orders?|signed|proposes?)\b", str(x), re.I):
+            return re.sub(r"^[Tt]he ", "", str(x).strip())
+    m = re.match(r"(?:The )?((?:[A-Z][\w.&'-]*|of|for|the|and)(?: (?:[A-Z][\w.&'-]*|of|for|the|and))*)(?: \([A-Z]{3,}\))?(?= )", line)      # who the sentence opens with
+    return m.group(1).strip() if m and _AGENCY.search(m.group(0)) else ""
+
+
+def is_policy(e, line):
+    """Is an event of the store a law, an order, a rule or a programme, not one company's own affair?"""
+    kind = e.get("kind")
+    if kind not in ev.POLICY_KINDS or _OWN_AFFAIR.search(line):
+        return False
+    if kind == ev.KINDS[1]:
+        return bool(_PROGRAMME.search(line))
+    return not (kind == ev.KINDS[5] and _ONE_CASE.search(line))
+
+
+def policy(changed, actions, fact, by_src, log, most=14):
+    """(the Policy actions, the year's list without them). changed: [{date, text: {text, sources}, ev}]."""
+    told_, keep = [], []
+    for x in changed:
+        y = x.get("ev")
+        line = x["text"]["text"].strip()
+        page = next((by_src[i] for i in (y or {}).get("ids", []) if i in by_src and by_src[i].get("checked")), None)
+        if not y or not page or len(told_) >= most or not is_policy(y, line):
+            keep.append(x)
+            continue
+        now = stands(y)
+        title = plain(y["what"]) if line.startswith(plain(y["what"])) else line      # as the number check left it
+        who = agency(y, title, str(page.get("title") or "").split(":")[0]) or ("Congress" if re.search(r"\b(?:Act|Public Law|H\.R\.|bill)\b", title) else "")
+        if not who or share(fact or "", title) >= 0.6:
+            keep.append(x)      # nobody's act, or what the Policy paragraph tells already
+            continue
+        why = "" if told(title, now) or not line.endswith(now) else now
+        told_.append((x, {"date": x["date"], "agency": who, "title": title, "why": why, "url": page["url"], "read": "", "event": line, "checked": True, "sources": list(x["text"]["sources"])}))
+    # one act on two days (a plan published and approved within weeks, a rule proposed and adopted): the later stands
+    out = []
+    for x, a in sorted(told_, key=lambda t: t[1]["date"], reverse=True):
+        twin = next((b for b in out if abs((_day(a["date"]) - _day(b["date"])).days) <= 60 and max(share(a["title"], b["title"]), share(b["title"], a["title"])) >= 0.6), None)
+        # (a draft whose present state is the approval listed a week later: time to connect, the 2025-2026 plan)
+        s = x["ev"].get("state") or {}
+        twin = twin or next((b for b in out if s.get("date") and s["date"] == b["date"] and share(b["title"], s.get("what")) >= 0.5), None)
+        if twin is not None:
+            log(f"    policy: the act of {a['date']} is told by the line of {twin['date']}: {a['title'][:90]!r}")
+            twin["sources"] = list(dict.fromkeys(twin["sources"] + a["sources"]))
+            continue
+        out.append(a)
+    if told_:
+        rest = [a for a in actions if not any(len(a["date"]) >= 7 and abs((_day(a["date"]) - _day(b["date"])).days) <= 45 and share(b["title"], a["title"]) >= 0.4 for b in out)]
+        log(f"    policy: {len(out)} law(s), order(s) and rule(s) of the checked store told under Policy, once, and not in the year's list")
+        return sorted(rest + out, key=lambda a: a["date"], reverse=True), keep
+    return actions, keep
+
+
+def _day(d):
+    return dt.date.fromisoformat((d + "-15" if len(d) == 7 else d)[:10])

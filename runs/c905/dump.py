@@ -84,7 +84,7 @@ for x in rep["capital"]["rounds"]:
 P("\n## Policy")
 P(rep["policy"].get("fact", "") + (f" [{', '.join(rep['policy']['fact_sources'])}]" if rep["policy"].get("fact") and rep["policy"].get("fact_sources") else ""))
 for a in rep["policy"].get("actions") or []:
-    P(f"- {a['date']} {a['agency']}: {a['title']}" + (f" | why: {a['why']}" if a.get('why') else '') + (f" | read: {a['read'][:300]}" if a.get('read') else '') + f" | {a['url']}")
+    P(f"- {a['date']} {a['agency']}: {a['title']}" + (f" | why: {a['why']}" if a.get('why') else '') + (f" | read: {a['read'][:300]}" if a.get('read') else '') + (f" [{', '.join(a['sources'])}]" if a.get('sources') else "") + f" | {a['url']}")
 P("\n## Risks")
 P("| Risk | How | Not known | Sources |\n|---|---|---|---|")
 for x in rep["risks"]:

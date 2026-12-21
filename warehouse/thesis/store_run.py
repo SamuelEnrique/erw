@@ -19,6 +19,7 @@ import os
 import re
 
 import events as ev
+import store_year as sy
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 STORE = os.path.join(HERE, "lists", "store")
@@ -74,6 +75,35 @@ def round_words(cell):
                                  in_words(cell.get("date")), who) if x)
 
 
+def everywhere(name, corp_keys, but="", folder=None):
+    """The company of this name in another niche's list, as that list holds it, or None. Chain 975 (queue: PJM and GridUnity
+    without a status in one list, checked in the next): a status, an owner and a latest round are the company's, not the
+    niche's. The same name only, without its suffixes; two that could be it decide nothing."""
+    base, hit = os.path.join(folder or STORE, "companies"), {}
+    if os.environ.get("THESIS_STORE", "on") == "off" or not os.path.isdir(base):
+        return None
+    keys = _keys(name, corp_keys)
+    for f_ in sorted(os.listdir(base)):
+        if not f_.endswith(".json") or f_ == f"{but}.json":
+            continue
+        with open(os.path.join(base, f_), encoding="utf-8") as f:
+            for c in json.load(f).get("companies") or []:
+                if keys & _keys(c["name"], corp_keys) and checked(c.get("status")):
+                    hit.setdefault(c["status"]["value"], []).append(c)
+    return max(next(iter(hit.values())), key=lambda c: sum(checked(c.get(k)) for k in ("owner", "round"))) if len(hit) == 1 else None
+
+
+def newest(got, events, corp_keys):
+    """On each row, the day of the newest checked event that opens with the company and is later than the store's role
+    (LNG: "before a final investment decision" in the role, the decision of November among the events)."""
+    for x in got:
+        heads = [k for k in _keys(x["name"], corp_keys) if len(k) >= 4]
+        days = [max(y["date"], str((y.get("state") or {}).get("date") or "")) for y in events or []
+                if any(re.search(rf"\b{re.escape(k)}\b", y["what"][:90].lower()) for k in heads)]
+        last = max(days, default="")
+        x["newer"] = last if x["as_of"] and last[:7] > x["as_of"][:7] else ""
+
+
 def _register(r, cell, title, said=""):
     ids = []
     for u in cell.get("pages") or []:
@@ -110,8 +140,11 @@ def rows(r, lst):
                 row["round"], row["round_date"] = round_words(cell), cell.get("date") or ""
             else:
                 row["role"], row["as_of"], row["kind"] = cell["value"], cell.get("as_of") or "", cell.get("kind") or ""
+                row["read"] = str(cell.get("read") or "")[:10]
         for k in ("role", "status", "owner"):      # the house's spelling, and a brand written small opening a line
             row[k] = re.sub(r"\b([Dd])ata (center)", r"\1ata\2", row[k])
+            row[k] = sy.plain(row[k])
+        row["round"] = sy.plain(row["round"]) if row["round"] else row["round"]
         rd = c.get("round")
         if row["round"] is None and row["status"] in ("Subsidiary", "State-owned", "Government", "Nonprofit"):      # by its status none applies
             row["round"] = f"no round applies ({WHY_WORDS.get(row['status'].lower(), 'a nonprofit')})"
@@ -182,7 +215,7 @@ def notes(r, lst):
 
 
 def _keys(name, corp_keys):
-    return corp_keys(re.sub(r"\(.*?\)", " ", name or ""))
+    return corp_keys(re.sub(r",?\s*\b(?:L\.L\.C|L\.P|N\.V|S\.A|p\.l\.c)\b\.?", " ", re.sub(r"\(.*?\)", " ", name or "")))
 
 
 def match(name, got, corp_keys):
@@ -200,7 +233,9 @@ def match(name, got, corp_keys):
 
 def _value(row, value):
     """The company's line: the store's role where it has one, else the writer's; then the owner, named once."""
-    line = (row["role"] or value or "").strip()
+    # chain 975: the store's role, unless a checked event of the company is newer and the writer, who had both, wrote after it
+    value = value.strip() if isinstance(value, str) else ""
+    line = (value if row.get("newer") and len(value) >= 40 else row["role"] or value or "").strip()
     if line and not line.endswith((".", "!", "?")):
         line += "."
     own = owner_words(row)
@@ -212,10 +247,25 @@ def _ids(row, more=()):
     return list(dict.fromkeys([i for k in ("role", "status", "owner", "round") for i in row["ids"].get(k, [])] + list(more or ())))
 
 
-def join(m2, got, corp_keys, log):
-    """The writer's companies with the store's cells on them, and a row for every store company it left out."""
+def join(m2, got, corp_keys, log, r=None, but=""):
+    """The writer's companies with the store's cells on them, and a row for every store company it left out. With r, a
+    company whose status this niche's store does not hold takes it from another niche's (everywhere)."""
     if not got:
         return m2
+    for p in m2["incumbents"]["players"] if r is not None else []:
+        x = match(p["name"], got, corp_keys)
+        if x is not None and x["status"]:
+            continue
+        c = everywhere(p["name"], corp_keys, but)
+        if c is None:
+            continue
+        new = rows(r, {"companies": [{k: c.get(k) for k in ("name", "status", "owner", "round")}]})
+        if new and x is None:
+            got.append(dict(new[0], newer="9999"))
+        elif new:
+            x.update({k: new[0][k] for k in ("status", "ticker") + (() if x["owner"] else ("owner", "owner_as")) + (() if x["round"] else ("round",))}, ids={**new[0]["ids"], **x["ids"]})
+        if new:
+            log(f"    store: {p['name']}: its status ({new[0]['status']}) from another niche's checked list")
     players, seen = [], set()
     for p in m2["incumbents"]["players"]:
         x = match(p["name"], got, corp_keys)
@@ -241,7 +291,7 @@ def _with(p, x):
     q = dict(p, name=x["name"], value=_value(x, p.get("value")), sources=_ids(x, p.get("sources")))
     q["status"] = x["status"] or p.get("status") or "Not stated"
     q["ticker"] = x["ticker"] if x["status"] else p.get("ticker") or ""
-    q["as_of"] = x["as_of"] or p.get("as_of") or ""
+    q["as_of"] = (p.get("as_of") if x.get("newer") and p.get("value") else x["as_of"]) or x["as_of"] or p.get("as_of") or ""
     q.setdefault("latest_round", "")
     q.setdefault("latest_round_sources", [])
     if x["round"]:
@@ -270,6 +320,8 @@ def stand(players, got, corp_keys, log, asked=()):
             if x["status"] != p.get("status"):
                 log(f"    store: {x['name']}: status {p.get('status')!r} -> {x['status']!r}, the checked cell")
             q["status"], q["ticker"] = x["status"], _symbol(x["ticker"])
+        if not q.get("as_of"):      # the day a second reader read its role
+            q["as_of"] = x.get("read") or ""
         if x["status"] == "Public":
             q.pop("round", None)
         elif x["round"]:

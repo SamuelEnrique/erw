@@ -1,0 +1,267 @@
+{
+ "key": "crude",
+ "niche": "US crude oil exports",
+ "geography": "United States",
+ "question": "How much crude oil is the United States sending abroad each week, and does that cover the crude it brings in?",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Kpler: what it does in the niche: Sells data on the ships, cargoes and stocks of crude and other commodities, tracking crude exports by grade. (as of 2026-12-21)",
+   "url": "https://www.kpler.com/solutions/fundamental-intelligence/oils-chemicals",
+   "said": "Leverage Kpler's coverage of 720+ grades to gain clarity into shifts in the global oil & chemicals markets."
+  },
+  {
+   "id": "c1.status",
+   "claim": "Kpler: is Private, today",
+   "url": "https://www.kpler.com/blog/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth",
+   "said": "Insight Partners, an investor since 2022, remains a shareholder alongside Kpler's founders"
+  },
+  {
+   "id": "c1.owner",
+   "claim": "Kpler: its named investors include Sixth Street, Insight Partners, the founders François Cazor and Jean Maynier, and the management team",
+   "url": "https://www.kpler.com/blog/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth",
+   "said": "today announced the completion of a previously announced investment by Sixth Street, which has acquired over $1.5bn worth of shares in the company. Insight Partners, an investor since 2022, remains a shareholder alongside Kpler's founders François Cazor and Jean Maynier and the management team. Five Arrows has exited its investment."
+  },
+  {
+   "id": "c1.round",
+   "claim": "Kpler: its latest funding round is Purchase of shares by a new investor, over $1.5bn, 2026-11-20, from Sixth Street",
+   "url": "https://www.kpler.com/blog/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth",
+   "said": "today announced the completion of a previously announced investment by Sixth Street, which has acquired over $1.5bn worth of shares in the company."
+  },
+  {
+   "id": "c2.role",
+   "claim": "Vortexa: what it does in the niche: Sells tracking and analysis of oil and gas cargoes at sea, crude oil among them. (as of 2026-12-21)",
+   "url": "https://www.vortexa.com/",
+   "said": "Track global flows of crude, clean and dirty products, and LNG, down to grade level"
+  },
+  {
+   "id": "c2.status",
+   "claim": "Vortexa: is Private, today",
+   "url": "https://assets.ctfassets.net/flb0vcva9nx7/6hpLHzSx3XCIXpQOXqbvCq/c8266b156edebc4623bd4341cb5ff826/Vortexa_Oxford_-_Press_Release_-_April_14th_2026.pdf",
+   "said": "today announced a $50m strategic debt financing with Oxford Finance LLC, complementing its Series C financing led by Morgan Stanley"
+  },
+  {
+   "id": "c2.owner",
+   "claim": "Vortexa: its named investors include Morgan Stanley Expansion Capital, Notion Capital, Monashees, Metaplanet, FJ Labs and Communitas Capital",
+   "url": "https://assets.ctfassets.net/flb0vcva9nx7/5XOHq2p3y9smvhsGZ73KCR/c123b88ac48197a4e6c30dea2a292377/CRC6178910-FINAL-Vortexa-x-Expansion-Capital-Series-C.pdf",
+   "said": "Investment funds managed by Morgan Stanley Expansion Capital spearheaded the funding, with strong participation from existing investors Notion Capital, Monashees, Metaplanet, FJ Labs and Communitas Capital."
+  },
+  {
+   "id": "c2.round",
+   "claim": "Vortexa: its latest funding round is Series C, $34 million, 2024-01-08, from Morgan Stanley Expansion Capital (lead), Notion Capital, Monashees, Metaplanet, FJ Labs, Communitas Capital",
+   "url": "https://assets.ctfassets.net/flb0vcva9nx7/5XOHq2p3y9smvhsGZ73KCR/c123b88ac48197a4e6c30dea2a292377/CRC6178910-FINAL-Vortexa-x-Expansion-Capital-Series-C.pdf",
+   "said": "London, UK, January 8, 2024 - Vortexa, the leading real-time global analytics platform for energy and freight markets, is excited to announce the successful completion of its $34 million Series C funding round. Investment funds managed by Morgan Stanley Expansion Capital spearheaded the funding, with strong participation from existing investors Notion Capital, Monashees, Metaplanet, FJ Labs and Communitas Capital."
+  },
+  {
+   "id": "c3.role",
+   "claim": "Energy Transfer: what it does in the niche: Owns the Nederland and Houston terminals on the Texas coast, which store crude and load it onto ships; Houston's five deep-water docks can load Suezmax tankers. (as of 2025-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et-20251231.htm",
+   "said": "This facility has five deep-water ship docks on the Houston Ship Channel capable of loading and unloading Suezmax cargo vessels"
+  },
+  {
+   "id": "c3.status",
+   "claim": "Energy Transfer: is Public, listed as TXSE: ET, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000066/ex991eterq32026.htm",
+   "said": "Energy Transfer LP (TXSE:ET) (“Energy Transfer” or the “Partnership”) today reported financial results"
+  },
+  {
+   "id": "c4.role",
+   "claim": "ONEOK: what it does in the niche: Owns 60% of the BridgeTex pipeline, which can carry up to 440 thousand barrels a day of Permian crude to its East Houston terminal, which its Houston system links to crude export facilities. (as of 2025-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1039684/000103968426000006/oke-20251231.htm",
+   "said": "Our Houston distribution system connects our East Houston terminal through several interchanges to various points, including multiple refineries throughout the Houston area and crude oil import and export facilities. ... a 60% ownership interest in BridgeTex, which owns an approximately 400-mile crude oil pipeline with transport capacity of up to 440 MBbl/d that connects Permian Basin crude oil to our East Houston terminal"
+  },
+  {
+   "id": "c4.status",
+   "claim": "ONEOK: is Public, listed as NYSE: OKE, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1039684/000103968426000039/oke-20260930.htm",
+   "said": "Common stock, par value of $0.01 OKE New York Stock Exchange"
+  },
+  {
+   "id": "c5.role",
+   "claim": "Kinder Morgan: what it does in the niche: Owns the Kinder Morgan Crude & Condensate pipeline, which can carry 350,000 barrels a day from the Eagle Ford to Houston terminals with access to refineries and docks, and links to Gray Oak for Permian crude. (as of 2026-12-21)",
+   "url": "https://www.kindermorgan.com/Operations/Products/Index",
+   "said": "Kinder Morgan Crude & Condensate pipeline (KMCC) originates in the Eagle Ford shale and delivers crude/condensate to multiple terminals with access to refineries, petrochemical plants and docks on the Texas Gulf Coast. ... The 266-mile KMCC pipeline was expanded to 350,000 BPD capacity in 2019 in conjunction with its connection to the Gray Oak pipeline, which provides Permian producers and marketers with access to the Houston market."
+  },
+  {
+   "id": "c5.status",
+   "claim": "Kinder Morgan: is Public, listed as NYSE: KMI, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1506307/000150630726000132/kmi-20260930.htm",
+   "said": "Class P Common Stock KMI New York Stock Exchange"
+  },
+  {
+   "id": "c6.role",
+   "claim": "Phillips 66: what it does in the niche: Owns the Beaumont terminal in Texas, which stores 16,800 thousand barrels of crude and products and whose docks can load 85 thousand barrels an hour, and 7% of the Gray Oak crude pipeline. (as of 2025-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000006/psx-20251231.htm",
+   "said": "Gray Oak Pipeline Texas 7 862 900 ... Beaumont Texas Crude Oil, Refined Petroleum Products 100 16,800 8 ... Marine Beaumont Texas Crude Oil, Refined Petroleum Products 100 % 85 ... * Marine facilities in thousands of barrels per hour (MB/h)"
+  },
+  {
+   "id": "c6.status",
+   "claim": "Phillips 66: is Public, listed as NYSE: PSX, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000037/psx-20260930.htm",
+   "said": "Our common stock trades on the New York Stock Exchange under the symbol PSX."
+  },
+  {
+   "id": "c7.role",
+   "claim": "Shell: what it does in the niche: Holds 46% of LOOP LLC, the company of the Louisiana Offshore Oil Port. (as of 2025-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/a2025exhibits-81.htm",
+   "said": "Shell’s percentage of share capital is shown to the nearest whole number. ... LOOP LLC THE CORPORATION TRUST COMPANY, CORPORATION TRUST CENTRE, 1209 ORANGE STREET, WILMINGTON, 19801 46"
+  },
+  {
+   "id": "c7.status",
+   "claim": "Shell: is Public, listed as NYSE: SHEL, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/shel-20251231.htm",
+   "said": "SHEL New York Stock Exchange"
+  },
+  {
+   "id": "c8.role",
+   "claim": "LOOP LLC: what it does in the niche: Runs the Louisiana Offshore Oil Port, about eighteen miles off Grand Isle, the only deepwater crude port at work in North America, which both imports and exports crude and has storage for more than eighty million barrels. (as of 2026-12-21)",
+   "url": "https://www.dotd.la.gov/about/office-of-multimodal-commerce/loop",
+   "said": "the Louisiana Offshore Oil Port (LOOP), the first and so far only operational deepwater crude oil export and import terminal in North America ... approximately eighteen miles offshore of Grand Isle, LA. LOOP provides crude oil importing and exporting services ... capacities in excess of eighty million barrels"
+  },
+  {
+   "id": "c8.status",
+   "claim": "LOOP LLC: is Private, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000009/mpc-20251231.htm",
+   "said": "As of December 31, 2025, we had partial ownership interests in the following pipeline companies. ... LOOP(a) 48” 48 10 % No ... (a) Represents interest retained by MPC and excludes MPLX’s 41 percent ownership interest in LOOP."
+  },
+  {
+   "id": "c8.owner",
+   "claim": "LOOP LLC: is owned by Shell Oil (19.5%) and Shell Pipeline (26.6%), MPL Louisiana Holdings (40.7%), Marathon Petroleum (10.0%) and Valero (3.2%), by its accounts for 2016, the latest full list found",
+   "url": "https://www.sec.gov/Archives/edgar/data/1552000/000155200017000067/mplxex99-5lpauditedfinanci.htm",
+   "said": "At December 31, 2016, 2015 and 2014 the ownership of LOOP and the associated T&D obligations were as follows: Ownership T&D Obligation Marathon Petroleum Company LP 10.0 % 50.7 % MPL Louisiana Holdings LLC 40.7 * Valero Terminaling and Distribution Company 3.2 3.2 Shell Oil Company 19.5 46.1 Shell Pipeline Company LP 26.6 ** 100.0 % 100.0 %"
+  },
+  {
+   "id": "c9.role",
+   "claim": "Seaway Crude Pipeline Company: what it does in the niche: Carries about 950 thousand barrels a day of crude from Cushing, Oklahoma, to the Texas coast, and has marine terminals at Freeport and Texas City; the Freeport one loads crude for export. (as of 2025-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231.htm",
+   "said": "The aggregate transportation capacity of the Longhaul System is approximately 950 MBPD ... The Freeport System consists of a marine terminal that facilitates both crude oil imports and exports, along with pipelines that transport crude oil to and from Freeport, Texas and the Jones Creek terminal. The Texas City System consists of a marine terminal and storage tanks"
+  },
+  {
+   "id": "c9.status",
+   "claim": "Seaway Crude Pipeline Company: is Private, today",
+   "url": "https://www.enbridge.com/media-center/news/details?id=122666",
+   "said": "Seaway Crude Pipeline Company LLC is a 50/50 joint venture owned by affiliates of Enterprise Products Partners (NYSE:EPD) and Enbridge Inc. (NYSE:ENB) (TSX:ENB). ... The Seaway system also includes dock facilities at Freeport and Texas City."
+  },
+  {
+   "id": "c9.owner",
+   "claim": "Seaway Crude Pipeline Company: is owned by Enterprise Products Partners and Enbridge, 50/50",
+   "url": "https://www.enbridge.com/media-center/news/details?id=122666",
+   "said": "Seaway Crude Pipeline Company LLC is a 50/50 joint venture owned by affiliates of Enterprise Products Partners (NYSE:EPD) and Enbridge Inc. (NYSE:ENB) (TSX:ENB). ... The Seaway system also includes dock facilities at Freeport and Texas City."
+  },
+  {
+   "id": "p1",
+   "claim": "plant Seaway's Freeport and Texas City marine terminals, Texas: is owned by Enterprise Products Partners and Enbridge, 50/50, through Seaway Crude Pipeline Company",
+   "url": "https://www.enbridge.com/media-center/news/details?id=122666",
+   "said": "Seaway Crude Pipeline Company LLC is a 50/50 joint venture owned by affiliates of Enterprise Products Partners (NYSE:EPD) and Enbridge Inc. (NYSE:ENB) (TSX:ENB). ... The Seaway system also includes dock facilities at Freeport and Texas City."
+  },
+  {
+   "id": "p2",
+   "claim": "plant Louisiana Offshore Oil Port (LOOP), Louisiana: is owned by MPLX (41%) and Marathon Petroleum (10%); the filing does not name the other holders",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000009/mpc-20251231.htm",
+   "said": "As of December 31, 2025, we had partial ownership interests in the following pipeline companies. ... LOOP(a) 48” 48 10 % No ... (a) Represents interest retained by MPC and excludes MPLX’s 41 percent ownership interest in LOOP."
+  },
+  {
+   "id": "p3",
+   "claim": "plant Texas GulfLink, offshore Freeport, Texas (being built): is owned by Texas GulfLink, LLC, a subsidiary of Sentinel Midstream",
+   "url": "https://www.crestafunds.com/sentinel-midstreams-texas-gulflink-deepwater-port-receives-approval-from-u-s-maritime-administration/",
+   "said": "its “Texas GulfLink” deepwater crude oil export terminal has received its Record of Decision ... remarked Jeff Ballard, President and CEO of Sentinel and its subsidiary, Texas GulfLink, LLC."
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-01-29: Texas GulfLink received its federal license to build and run a deepwater port for crude exports, more than six years after it applied.",
+   "url": "https://www.texasgulflink.com/home/project-overview/",
+   "said": "Texas GulfLink applied with the Maritime Administration (“MARAD”) for a license to construct, own, operate, and decommission the crude oil export terminal on May 30, 2019 and received its license on January 29, 2026."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Texas GulfLink received its federal license to build and run a deepwater port for crude exports, more than six years after it applied.\" was followed on 2026-08-12: A federal appeals court vacated the Maritime Administration's decision approving the port's application and sent it back for further proceedings.",
+   "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-60202-CV0.pdf",
+   "said": "we grant the petition for review, vacate the record of decision (“ROD”) approving Texas GulfLink’s application, and remand for further proceedings."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-05-05: Sentinel Midstream announced the start of Texas GulfLink, a deepwater crude export port off Freeport, Texas, with money from the trade agreement between the United States and Japan.",
+   "url": "https://www.texasgulflink.com/sentinel-midstream-advances-texas-gulflink-deepwater-port/",
+   "said": "Sentinel Midstream LLC (Sentinel) today announced the commencement of its Texas GulfLink deepwater port (Texas GulfLink or the Project), marking a significant milestone enabled by funding received pursuant to the U.S.-Japan Trade Agreement."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Sentinel Midstream announced the start of Texas GulfLink, a deepwater crude export port off Freeport, Texas, with money from the trade agreement between the United States and Japan.\" was followed on 2026-08-12: A federal appeals court vacated the Maritime Administration's decision approving the port's application and sent it back for further proceedings.",
+   "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-60202-CV0.pdf",
+   "said": "we grant the petition for review, vacate the record of decision (“ROD”) approving Texas GulfLink’s application, and remand for further proceedings."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-03-17: The Department of Homeland Security waived the Jones Act, the law on ships that carry cargo between US ports, for a time.",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67386",
+   "said": "On March 17, the U.S. Department of Homeland Security issued a temporary waiver for compliance with the Jones Act, which may contribute to additional shifts in global shipping and tanker availability."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"The Department of Homeland Security waived the Jones Act, the law on ships that carry cargo between US ports, for a time.\" is still open as of 2026-11-13: The department approved a third extension, of 90 days from 16 November; cargo must be loaded by 14 February 2027.",
+   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/432c16c",
+   "said": "the Department of Homeland Security (DHS) has approved a third extension of the waiver, dated March 17, 2026, at the request of the Department of War (DOW). The waiver will be extended for an additional 90-day period commencing on November 16, 2026, at 12:00 a.m. Eastern Time. ... any covered product must be loaded onboard the relevant vessel before the deadline expires at 11:59 pm Eastern Time on Sunday, February 14, 2027."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-08-12: A federal appeals court vacated the Maritime Administration's approval of Texas GulfLink, because the port's pipeline would cross the planned pipeline of the SPOT port and the law allows one deepwater port to an area.",
+   "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-60202-CV0.pdf",
+   "said": "Texas GulfLink’s application area, properly drawn, would have intersected with SPOT’s planned pipeline; thus, MARAD’s ROD approving Texas GulfLink’s application violated the DWPA’s requirement that only one deepwater port be approved per application area. Accordingly, we GRANT the petition for review, VACATE the ROD, and REMAND for further proceedings."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"A federal appeals court vacated the Maritime Administration's approval of Texas GulfLink, because the port's pipeline would cross the planned pipeline of the SPOT port and the law allows one deepwater port to an area.\" is still open as of 2026-08-12: The matter went back to the Maritime Administration; no later decision was found.",
+   "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-60202-CV0.pdf",
+   "said": "Accordingly, we GRANT the petition for review, VACATE the ROD, and REMAND for further proceedings."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-11-06: The US Trade Representative suspended again, until 9 January 2027, its action against Chinese shipping and shipbuilding, so that no one owes its fees on maritime transport services meanwhile.",
+   "url": "https://ustr.gov/sites/default/files/files/Issue_Areas/Enforcement/Section%20301/USTR%20Section%20301%20Ships%20FRN%20Further%20Suspension.pdf",
+   "said": "Action: China’s Targeting of the ... taken in this investigation are further ... suspended through 11:59 p.m. Eastern ... Time on January 9, 2027. ... During the suspension period, no ... party will accrue liability for or be ... required to pay the fees on maritime ... transport services under Annexes I, II"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"The US Trade Representative suspended again, until 9 January 2027, its action against Chinese shipping and shipbuilding, so that no one owes its fees on maritime transport services meanwhile.\" is still open as of 2026-11-06: The suspension runs through 9 January 2027.",
+   "url": "https://ustr.gov/sites/default/files/files/Issue_Areas/Enforcement/Section%20301/USTR%20Section%20301%20Ships%20FRN%20Further%20Suspension.pdf",
+   "said": "suspended through 11:59 p.m. Eastern ... Time on January 9, 2027."
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-12-08: Port Houston's commission approved a user fee by which industry would pay half of the local cost of Project 11, the widening and deepening of the Houston Ship Channel.",
+   "url": "https://porthouston.com/wp-content/uploads/2026/12/Port-Houston-Commission-Meeting-Press-Release-December-2026_FINAL.pdf",
+   "said": "The fee is intended to formalize industry’s share of a 2019 funding agreement, under which industry would cover half of the local Project 11 costs. ... The Port Commission approved the proposed Project 11 User Fee ordinance"
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Port Houston's commission approved a user fee by which industry would pay half of the local cost of Project 11, the widening and deepening of the Houston Ship Channel.\" is still open as of 2026-12-14: The port has still to put the fee into effect, which includes publishing the ordinance in the Federal Register.",
+   "url": "https://porthouston.com/wp-content/uploads/2026/12/Port-Houston-Commission-Meeting-Press-Release-December-2026_FINAL.pdf",
+   "said": "authorized the Port Houston CEO to take any and all steps to implement the proposed fee, including pursuing publication of the proposed ordinance in the Federal Register."
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-04: Crude exports through the Port of Corpus Christi averaged 2,518,931 barrels a day in April 2026, their highest month of the year so far.",
+   "url": "https://portofcc.com/transparency/by-the-numbers/outbound-crude-oil-domestic-and-export-markets/",
+   "said": "Outbound Crude Oil – Domestic and Export Markets 2026 BPD Jan’26 Feb’26 Mar’26 Apr’26 May’26 Jun’26 Jul’26 Aug’26 Sep’26 Oct’26 Nov’26 Dec’26 ... Exports 2,125,295 2,167,672 2,462,665 2,518,931 2,402,899 2,230,426 1,924,566 2,011,175 2,178,429 2,296,922 2,144,680"
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"Crude exports through the Port of Corpus Christi averaged 2,518,931 barrels a day in April 2026, their highest month of the year so far.\" was followed on 2026-11: They averaged 2,144,680 barrels a day in November.",
+   "url": "https://portofcc.com/transparency/by-the-numbers/outbound-crude-oil-domestic-and-export-markets/",
+   "said": "Outbound Crude Oil – Domestic and Export Markets 2026 BPD Jan’26 Feb’26 Mar’26 Apr’26 May’26 Jun’26 Jul’26 Aug’26 Sep’26 Oct’26 Nov’26 Dec’26 ... Exports 2,125,295 2,167,672 2,462,665 2,518,931 2,402,899 2,230,426 1,924,566 2,011,175 2,178,429 2,296,922 2,144,680"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-10-01: Plains All American closed its purchase of Silver Creek, a crude gathering and pipeline business in the Powder River Basin of Wyoming, for about $585 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000058/paa-20260930.htm",
+   "said": "we entered into a definitive agreement to acquire SCM PR II, LLC and its subsidiaries (collectively, “Silver Creek”), which own an integrated crude oil gathering and transmission business in the Powder River Basin in Wyoming, including a 49% non-operated interest in the Powder River Gateway JV, for approximately $585 million. ... The transaction closed on October 1, 2026."
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"Plains All American closed its purchase of Silver Creek, a crude gathering and pipeline business in the Powder River Basin of Wyoming, for about $585 million.\" is done, and nothing later changed it: The purchase is closed.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000058/paa-20260930.htm",
+   "said": "The transaction closed on October 1, 2026."
+  }
+ ],
+ "series": []
+}

@@ -695,7 +695,9 @@ def listed_rounds(rounds, players, log, sec=None):
                 listed.setdefault(k, why)
     kept = []
     for x in rounds or []:
-        if VENTURE.search(x.get("kind") or ""):
+        # chain 975 (RNG: OPAL's USD 180 million preferred stock facility, "partly redeeming Series A Preferred Units", dropped as
+        # a venture round): a facility, notes or a loan is a listed company's own financing, whatever it repays
+        if VENTURE.search(x.get("kind") or "") and not re.match(r"(?:an? )?(?:[\w-]+ ){0,4}(?:facility|notes?|loans?|bonds?)\b", x.get("kind") or "", re.I):
             keys = corp_keys(x.get("company"))
             why = next((listed[k] for k in keys if k in listed), "") or next((sec[k] for k in keys if k in sec), "")
             if why:
