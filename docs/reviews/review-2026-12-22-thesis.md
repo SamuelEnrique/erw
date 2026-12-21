@@ -2,8 +2,12 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-**Where it stands at 22:24 UTC, 21 December: not ready.** The first five reports are being written; no niche has been read yet. The work below is what
-gets it there. This page changes as each part finishes.
+**Where it stands at 22:46 UTC, 21 December: not ready.** Five reports were written as rehearsals and four more are under
+way. No niche has a score yet. The work below is what gets it there. This page changes as each part finishes.
+
+**What the five rehearsals showed:** the tool was dropping its own checked facts. The uranium report lost 13 of 28 events
+of the year because the quoted sentence did not repeat the year. That and 14 other faults are mended in code, and the same
+five reports now keep them. The scored tries start from there.
 
 **The bar you set:** two fresh readers give 8 of 10 on the tool's own material. No empty line. Every company has a status,
 an owner and a latest round from a cited page, or "no round applies". Every chart measures the niche's own question. A
@@ -40,15 +44,15 @@ Each was taken from the news of the last twelve months, and each has current pub
 - **Renewable diesel and biodiesel made in the US.** New federal fuel volumes, the small refinery decisions and the rules of
   the 45Z credit all changed its economics this year.
 
-## What the store holds (22:24 UTC, 21 December)
+## What the store holds (22:46 UTC, 21 December)
 
 A cell counts only when a second reader opened its page and marked it right.
 
 | | Now | Still to come |
 |---|---|---|
-| Companies | 247, of which 195 have a status, an owner and a round, or "no round applies" | 52 with an empty cell, being looked for a second time |
-| Plants with an owner | 65 of 69 | 4 |
-| Events of the year | 170, of which 161 say where they stand now | Events of four niches, with their second readers |
+| Companies | 250, of which 214 have a status, an owner and a round, or "no round applies" | 36 with an empty cell |
+| Plants with an owner | 68 of 69 | 1: Rio Grande LNG, whose partners changed in July 2026 |
+| Events of the year | 323, of which 303 say where they stand now | 64 mended facts, with their second readers |
 
 ## What is built
 
