@@ -51,21 +51,6 @@
    }
   },
   {
-   "name": "Marathon Petroleum",
-   "role": {
-    "value": "Refiner that owns the Dickinson, North Dakota, renewable diesel plant and half of the Martinez Renewables venture in California. Its Renewable Diesel segment made USD 254 million of adjusted EBITDA in the third quarter of 2026, after minus USD 56 million a year before.",
-    "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000069/mpcq32026earningsrelease.htm",
-    "said": "Segment adjusted EBITDA was $254 million in the third quarter of 2026, versus $(56) million for the third quarter of 2025. The results reflect a stronger margin environment, improved regulatory credit values, and higher throughputs. ... including from our Martinez Renewables JV",
-    "publisher": "Marathon Petroleum",
-    "as_of": "2026-11-03"
-   },
-   "not_found": {
-    "status": "the store holds this cell; not one to mend",
-    "owner": "the store holds this cell; not one to mend",
-    "round": "the store holds this cell; not one to mend"
-   }
-  },
-  {
    "name": "Martinez Renewables",
    "role": {
     "value": "Venture of Marathon Petroleum and Neste whose plant at Martinez, California, can make 730 million gallons of renewable diesel a year. The fuel earns federal RIN credits, the 45Z tax credit and, when sold in California or a like market, low-carbon fuel credits.",
@@ -83,9 +68,9 @@
   {
    "name": "HF Sinclair",
    "role": {
-    "value": "Refiner with renewable diesel units at three sites. Its Renewables segment sold 63 million gallons in the third quarter of 2026 and earned USD 123 million before interest and tax, after a loss of USD 55 million a year before.",
+    "value": "Refiner that makes renewable diesel at two sites in Wyoming and one in New Mexico. Its Renewables segment sold 63 million gallons in the third quarter of 2026 and earned USD 123 million before interest and tax, after a loss of USD 55 million a year before.",
     "url": "https://www.sec.gov/Archives/edgar/data/1915657/000191565726000071/dinoex99109-30x2026.htm",
-    "said": "Renewables segment income before interest and income taxes was $123 million for the third quarter of 2026 compared to a loss of $55 million for the third quarter of 2025. ... Total sales volumes were 63 million gallons for the third quarter of 2026 compared to 57 million gallons for the third quarter of 2025.",
+    "said": "Renewables segment income before interest and income taxes was $123 million for the third quarter of 2026 compared to a loss of $55 million for the third quarter of 2025. ... Total sales volumes were 63 million gallons for the third quarter of 2026 compared to 57 million gallons for the third quarter of 2025. ... HF Sinclair produces renewable diesel at two of its facilities in Wyoming and also at its facility in New Mexico.",
     "publisher": "HF Sinclair",
     "as_of": "2026-09-30"
    },
@@ -115,7 +100,7 @@
    "role": {
     "value": "Specialty products maker that controls Montana Renewables, which made USD 80.4 million of adjusted EBITDA, its tax credits counted, in the third quarter of 2026, or USD 1.86 a gallon.",
     "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000032/clmt-20260930xex991.htm",
-    "said": "Montana Renewables delivers record earnings in first full quarter of operations since SET2 RVO; Adjusted EBITDA with Tax Attributes of $80.4 million ($1.86 per gallon)",
+    "said": "$248.1 million of Specialty Products & Solutions Adjusted EBITDA ... Montana Renewables delivers record earnings in first full quarter of operations since SET2 RVO; Adjusted EBITDA with Tax Attributes of $80.4 million ($1.86 per gallon)",
     "publisher": "Calumet",
     "as_of": "2026-11-06"
    },
@@ -160,7 +145,7 @@
    "role": {
     "value": "Makes biodiesel beside its chemicals at Batesville, Arkansas. The plant stood idle in the third quarter of 2025 and has restarted: it sold 12.5 million gallons in the third quarter of 2026 against 1.2 million a year before.",
     "url": "https://www.sec.gov/Archives/edgar/data/1337298/000143774926035902/ff20260930_10q.htm",
-    "said": "During the third quarter of 2025, the facility was idled due to an absence of regulatory clarity regarding the CFPC, limiting prior-period commercial activity to 1.2 million gallons sold out of existing finished goods inventory. Following the resumption of operations, sales volume increased by 11.3 million gallons to 12.5 million gallons in the third quarter of 2026.",
+    "said": "FutureFuel’s biofuel segment primarily manufactures and markets biodiesel. ... at the Batesville plant ... During the third quarter of 2025, the facility was idled due to an absence of regulatory clarity regarding the CFPC, limiting prior-period commercial activity to 1.2 million gallons sold out of existing finished goods inventory. Following the resumption of operations, sales volume increased by 11.3 million gallons to 12.5 million gallons in the third quarter of 2026.",
     "publisher": "FutureFuel",
     "as_of": "2026-09-30"
    },
@@ -188,9 +173,9 @@
   {
    "name": "Archer-Daniels-Midland (ADM)",
    "role": {
-    "value": "Oilseed crusher that also makes biodiesel. In the third quarter of 2026 its crushing profit rose by USD 298 million on a year before, and profit in refined products rose 82 percent, largely on biodiesel margins in North America.",
+    "value": "Oilseed crusher that also makes biodiesel. In the third quarter of 2026 its crushing profit rose by USD 298 million on a year before, and profit in refined products rose 82 percent, largely on biodiesel margins in North America, with timing and mark-to-market gains among them.",
     "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708426000054/adm-ex991_20260930xq3.htm",
-    "said": "Crushing operating profit increased by $298 million compared to the prior year quarter as the business performed well in a constructive North American biofuels margin environment. ... Refined Products and Other operating profit was 82% higher compared to the prior year quarter. The year-over-year increase was largely attributable to favorable North American biodiesel margins",
+    "said": "Crushing operating profit increased by $298 million compared to the prior year quarter as the business performed well in a constructive North American biofuels margin environment. ... Refined Products and Other operating profit was 82% higher compared to the prior year quarter. The year-over-year increase was largely attributable to favorable North American biodiesel margins, including mark-to-market and timing impacts, driven by higher domestic demand resulting from the RVO policy finalization",
     "publisher": "ADM",
     "as_of": "2026-11-03"
    },
@@ -216,7 +201,7 @@
     "publisher": "Western Dubuque Biodiesel"
    },
    "owner": {
-    "value": "Its unit holders, set up by eastern Iowa farmers and business people. Units change hands through a matching service, and the board must approve each transfer.",
+    "value": "Its unit holders. Units change hands through a matching service, and the board must approve each transfer.",
     "url": "https://www.wdbiodiesel.net/investor-materials/",
     "said": "Since the nature of the material is confidential to Western Dubuque Biodiesel LLC., and its Unit Holders, the quarterly letters and financials will not be posted for public view. ... has implemented a Qualified Matching Service or trading platform to assist investors in buying or selling WDB Units ... The Board of Directors will need to approve the transfer consistent with the operating agreement before any transfer is allowed.",
     "publisher": "Western Dubuque Biodiesel",
@@ -225,21 +210,6 @@
    "round": {
     "applies": false,
     "why": "closely held"
-   }
-  },
-  {
-   "name": "LanzaJet",
-   "role": {
-    "value": "Turns ethanol into aviation fuel and renewable diesel at Freedom Pines in Soperton, Georgia. In October 2026 LanzaTech received warrants that would give it 66.67 percent of the fully diluted shares and of the votes if exercised, and LanzaTech's chief executive became LanzaJet's interim chief executive.",
-    "url": "https://www.sec.gov/Archives/edgar/data/1843724/000162828026066526/amci-20261014.htm",
-    "said": "Upon exercise by LanzaTech of its LanzaJet Warrants, LanzaTech would own 66.67% of LanzaJet’s fully diluted shares, assuming $20,000,000 of the Senior Secured Notes is funded, and be entitled to at least 66.67% of LanzaJet’s total voting power ... Jennifer Holmgren, the Company’s Chief Executive Officer, was appointed interim Chief Executive Officer of LanzaJet",
-    "publisher": "LanzaTech",
-    "as_of": "2026-10-14"
-   },
-   "not_found": {
-    "status": "the store holds this cell; not one to mend",
-    "owner": "the store holds this cell; not one to mend",
-    "round": "the store holds this cell; not one to mend"
    }
   },
   {
@@ -289,7 +259,7 @@
    "rank": 1,
    "url": "https://www.epa.gov/renewable-fuel-standard/final-renewable-fuel-standards-2026-and-2027",
    "title": "Final Renewable Fuel Standards for 2026 and 2027",
-   "said": "On March 27, 2026, EPA announces a final rule to establish required Renewable Fuel Standard volumes and percentage standards for 2026 and 2027, which include 70 percent reallocation of small refinery exemptions granted for 2023–2025. ... Biomass-based diesel n/a 8.86 8.95 0.21 0.25 9.07 9.20 ... Note: All volumes in billion RINs. One RIN is equivalent to one ethanol-equivalent gallon of renewable fuel.",
+   "said": "On March 27, 2026, EPA announces a final rule to establish required Renewable Fuel Standard volumes and percentage standards for 2026 and 2027, which include 70 percent reallocation of small refinery exemptions granted for 2023-2025. ... Biomass-based diesel n/a 8.86 8.95 0.21 0.25 9.07 9.20 ... Note: All volumes in billion RINs. One RIN is equivalent to one ethanol-equivalent gallon of renewable fuel.",
    "publisher": "EPA",
    "state": {
     "is": "still open",
@@ -345,7 +315,7 @@
   {
    "gap": "EPA exempted 29 small refineries",
    "date": "2026-08-31",
-   "what": "EPA decided 34 small refinery petitions for 2025 and exempted 29 refineries, 18 in full and 11 by half, from 1.76 billion RINs across all renewable fuels, where it had expected 990 million.",
+   "what": "EPA decided 34 small refinery petitions for 2025 and exempted 29 small refineries, 18 in full and 11 by half, from 1.76 billion RINs across all renewable fuels, where it had expected 990 million.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "parties": "EPA; 34 small refineries",
    "law": true,
@@ -449,7 +419,7 @@
   },
   {
    "gap": "",
-   "date": "2026-07-16",
+   "date": "2026-07",
    "what": "Hawaii became the fifth state with a clean fuel standard, after California, Oregon, Washington and New Mexico, to cut transport emissions 10 percent from their 2019 level by 2035.",
    "kind": "law, tax guidance or tariff",
    "parties": "State of Hawaii",
@@ -492,7 +462,7 @@
   {
    "gap": "",
    "date": "2026-10-22",
-   "what": "Diamond Green Diesel, the venture of Valero and Darling, returned to profit: USD 1,209 million of operating income in the first nine months of 2026 after a loss of USD 248 million a year before, on a margin of USD 1.81 a gallon against USD 0.26.",
+   "what": "Diamond Green Diesel, Valero's renewable diesel venture, returned to profit: USD 1,209 million of operating income in the first nine months of 2026 after a loss of USD 248 million a year before, on a margin of USD 1.81 a gallon against USD 0.26.",
    "kind": "record or published count",
    "parties": "Valero Energy; Darling Ingredients",
    "law": false,
@@ -513,7 +483,7 @@
   {
    "gap": "",
    "date": "2026-11-03",
-   "what": "Marathon Petroleum's Renewable Diesel segment made USD 550 million of adjusted EBITDA in the first nine months of 2026, after minus USD 117 million a year before.",
+   "what": "Marathon Petroleum's Renewable Diesel segment made USD 254 million of adjusted EBITDA in the third quarter of 2026 and USD 550 million over nine months, after minus USD 56 million and minus USD 117 million a year before.",
    "kind": "record or published count",
    "parties": "Marathon Petroleum",
    "law": false,
@@ -525,7 +495,7 @@
    "state": {
     "is": "final",
     "date": "2026-11-03",
-    "what": "Marathon Petroleum's Renewable Diesel segment made USD 550 million of adjusted EBITDA in the first nine months of 2026, after minus USD 117 million a year before.",
+    "what": "Marathon Petroleum's Renewable Diesel segment made USD 254 million of adjusted EBITDA in the third quarter of 2026 and USD 550 million over nine months, after minus USD 56 million and minus USD 117 million a year before.",
     "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000069/mpcq32026earningsrelease.htm",
     "said": "Three Months Ended September 30, Nine Months Ended September 30, (In millions) 2026 2025 2026 2025 ... Renewable Diesel segment adjusted EBITDA 254 (56) 550 (117) ... The results reflect a stronger margin environment, improved regulatory credit values, and higher throughputs.",
     "publisher": "Marathon Petroleum"
@@ -625,7 +595,7 @@
    "rank": 1,
    "url": "https://cleanfuels.org/clean-fuels-celebrates-u-s-biodiesel-production-rebound/",
    "title": "Clean Fuels Celebrates U.S. Biodiesel Production Rebound",
-   "said": "U.S. companies produced more than 154 million gallons of biodiesel in October, generating 231.5 million RINs – the most in a single month since December 2024. The U.S. biodiesel industry has about 157.5 million gallons of operable monthly capacity, according to the Energy Information Administration, meaning the biodiesel industry ran at more than 90% of operable capacity.",
+   "said": "U.S. companies produced more than 154 million gallons of biodiesel in October, generating 231.5 million RINs - the most in a single month since December 2024. The U.S. biodiesel industry has about 157.5 million gallons of operable monthly capacity, according to the Energy Information Administration, meaning the biodiesel industry ran at more than 90% of operable capacity.",
    "publisher": "Clean Fuels Alliance America",
    "state": {
     "is": "final",
@@ -765,14 +735,14 @@
   {
    "gap": "LanzaJet secured at least USD 20 million",
    "date": "2026-10-14",
-   "what": "LanzaJet was recapitalized: Future Solution Investments, an affiliate of a large LanzaTech shareholder, bought USD 10,000,000 of senior secured notes, and LanzaTech received warrants for 66.67 percent of LanzaJet's fully diluted shares.",
+   "what": "LanzaJet was recapitalized: Future Solution Investments, an affiliate of a large LanzaTech shareholder, bought USD 10,000,000 of senior secured notes, LanzaTech received warrants that would give it 66.67 percent of LanzaJet's fully diluted shares and of its votes, and LanzaTech's chief executive became LanzaJet's interim chief executive.",
    "kind": "private round or project finance",
    "parties": "LanzaJet; LanzaTech; Future Solution Investments",
    "law": false,
    "rank": 2,
    "url": "https://www.sec.gov/Archives/edgar/data/1843724/000162828026066526/amci-20261014.htm",
    "title": "LanzaTech report of October 14, 2026",
-   "said": "Future Solution Investments LLC (“FSI”), an entity affiliated with a large existing stockholder of the Company, as purchaser and collateral agent, pursuant to which LanzaJet issued $10,000,000 aggregate principal amount of senior secured notes on the Tranche 1 Closing Date ... Upon exercise by LanzaTech of its LanzaJet Warrants, LanzaTech would own 66.67% of LanzaJet’s fully diluted shares, assuming $20,000,000 of the Senior Secured Notes is funded",
+   "said": "Future Solution Investments LLC (“FSI”), an entity affiliated with a large existing stockholder of the Company, as purchaser and collateral agent, pursuant to which LanzaJet issued $10,000,000 aggregate principal amount of senior secured notes on the Tranche 1 Closing Date ... Upon exercise by LanzaTech of its LanzaJet Warrants, LanzaTech would own 66.67% of LanzaJet’s fully diluted shares, assuming $20,000,000 of the Senior Secured Notes is funded, and be entitled to at least 66.67% of LanzaJet’s total voting power ... Jennifer Holmgren, the Company’s Chief Executive Officer, was appointed interim Chief Executive Officer of LanzaJet",
    "publisher": "LanzaTech",
    "state": {
     "is": "still open",
@@ -819,9 +789,9 @@
    "state": {
     "is": "final",
     "date": "2026-08-28",
-    "what": "The expansion has USD 137 million of spending left, against the USD 1.2 billion project first planned.",
-    "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000029/montanarenewablesannounces.htm",
-    "said": "The total remaining project capital spend for this expansion is $137 million, compared to the $1.2 billion megaproject contemplated in the original loan",
+    "what": "The change is done and the last USD 34.0 million was paid out.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000036/clmt-20260930.htm",
+    "said": "The Company received proceeds of $34.0 million upon completion of the First Amendment to DOE Loan.",
     "publisher": "Calumet"
    }
   },

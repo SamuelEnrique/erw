@@ -12,28 +12,22 @@
  "built": "2026-12-21",
  "own": [
   {
+   "id": "erw:eia_biofuels_supply_monthly|eia_biofuels_supply:M_EPOORDO_YNP_NUS_MBBL|biofuels_plant_net_production",
+   "title": "Renewable diesel made at US biofuels plants in the month (EIA)",
+   "measure": "renewable diesel made in the US",
+   "what": "Net output of renewable diesel at US renewable fuels plants in the month, in thousand barrels, from January 2021. Imported fuel is not in it."
+  },
+  {
+   "id": "erw:eia_biofuels_supply_monthly|eia_biofuels_supply:M_EPOORDB_YNP_NUS_MBBL|biofuels_plant_net_production",
+   "title": "Biodiesel made at US biofuels plants in the month (EIA)",
+   "measure": "biodiesel made in the US",
+   "what": "Net output of biodiesel at US renewable fuels plants in the month, in thousand barrels, from January 2011. Imported fuel is not in it."
+  },
+  {
    "id": "erw:epa_rfs_rins_monthly|epa_rfs:d4|rins_generated",
    "title": "Biomass-based diesel (D4) credits generated under the Renewable Fuel Standard in the month, United States (EPA)",
    "measure": "biomass-based diesel credited under the Renewable Fuel Standard",
    "what": "The D4 credits (RINs) generated in the month for biomass-based diesel, the unit in which EPA sets the biomass-based diesel volume. Nearly all of it is renewable diesel and biodiesel; renewable jet fuel made in the same way is in it too. Fuel made abroad and imported with credits is counted beside fuel made in the United States."
-  },
-  {
-   "id": "erw:epa_rfs_fuel_annual|epa_rfs:d4:40|batch_volume",
-   "title": "Renewable diesel credited as biomass-based diesel in the year, only the largest of the groups EPA sorts it into by credits a gallon, United States (EPA)",
-   "measure": "renewable diesel volume credited",
-   "what": "Gallons of non-ester renewable diesel for which D4 (biomass-based diesel) credits were generated in the credit year at the equivalence value of 1.7 credits a gallon. It is at least two thirds of the renewable diesel with D4 credits in every year from 2010 to 2025, and all of it only in 2016 to 2018. What EPA reports at lower values in the other years is left out: at 1.6 credits a gallon, under 60 million gallons a year up to 2022, then 555 million gallons in 2023, 525 million in 2024 and 233 million in 2025, and at 1.5, under 1 million gallons a year, in 2011 to 2014 only. EPA's records begin on 1 July 2010, so 2010 is half a year; the credit year still running is not drawn. Imports with credits are counted."
-  },
-  {
-   "id": "erw:epa_rfs_fuel_annual|epa_rfs:d4:20|batch_volume",
-   "title": "Biodiesel credited as biomass-based diesel under the Renewable Fuel Standard in the year, United States (EPA)",
-   "measure": "biodiesel volume credited",
-   "what": "Gallons of biodiesel for which D4 credits were generated in the credit year. The latest year is partial, through the last month EPA had published when it was read. Imports with credits are counted."
-  },
-  {
-   "id": "erw:epa_rfs_rins_monthly|epa_rfs:d4|batch_volume",
-   "title": "Biomass-based diesel (D4) fuel credited under the Renewable Fuel Standard in the month, United States (EPA)",
-   "measure": "biomass-based diesel credited under the Renewable Fuel Standard",
-   "what": "The gallons of fuel behind the month's D4 credits: renewable diesel, biodiesel and a smaller amount of renewable jet fuel, imports with credits included."
   }
  ],
  "near": [
@@ -46,6 +40,21 @@
    "id": "erw:epa_rfs_fuel_annual|epa_rfs:d4:141|batch_volume",
    "measure": "Renewable jet fuel credited as biomass-based diesel: it competes for the same fats, oils and plants.",
    "what": "Renewable jet fuel credited as biomass-based diesel: it competes for the same fats, oils and plants."
+  },
+  {
+   "id": "erw:epa_rfs_fuel_annual|epa_rfs:d4:40|batch_volume",
+   "measure": "renewable diesel volume credited",
+   "what": "Gallons of non-ester renewable diesel for which D4 (biomass-based diesel) credits were generated in the credit year at the equivalence value of 1.7 credits a gallon. It is at least two thirds of the renewable diesel with D4 credits in every year from 2010 to 2025, and all of it only in 2016 to 2018. What EPA reports at lower values in the other years is left out: at 1.6 credits a gallon, under 60 million gallons a year up to 2022, then 555 million gallons in 2023, 525 million in 2024 and 233 million in 2025, and at 1.5, under 1 million gallons a year, in 2011 to 2014 only. EPA's records begin on 1 July 2010, so 2010 is half a year; the credit year still running is not drawn. Imports with credits are counted."
+  },
+  {
+   "id": "erw:epa_rfs_fuel_annual|epa_rfs:d4:20|batch_volume",
+   "measure": "biodiesel volume credited",
+   "what": "Gallons of biodiesel for which D4 credits were generated in the credit year. The latest year is partial, through the last month EPA had published when it was read. Imports with credits are counted."
+  },
+  {
+   "id": "erw:epa_rfs_rins_monthly|epa_rfs:d4|batch_volume",
+   "measure": "biomass-based diesel credited under the Renewable Fuel Standard",
+   "what": "The gallons of fuel behind the month's D4 credits: renewable diesel, biodiesel and a smaller amount of renewable jet fuel, imports with credits included."
   }
  ]
 }

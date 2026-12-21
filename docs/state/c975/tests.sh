@@ -5,7 +5,7 @@ unset THESIS_TABLE_OVER THESIS_STORE THESIS_FIT      # a shell that has run pack
 export OPENBLAS_NUM_THREADS=1 PYTHONIOENCODING=utf-8
 PY=C:/Users/Shared/Documents/erw/.venv/Scripts/python.exe
 mkdir -p runs/c975; N=4
-mapfile -t F < <( (cat docs/state/c950/thesis_test_files.txt; ls tests/test_session3100*.py tests/test_session2800*.py 2>/dev/null) | tr -d '\r' | tr ' ' '\n' | grep -v '^$' | sort -u)
+mapfile -t F < <( (cat docs/state/c950/thesis_test_files.txt; ls tests/test_session310*.py tests/test_session2800*.py 2>/dev/null) | tr -d '\r' | tr ' ' '\n' | grep -v '^$' | sort -u)
 for i in $(seq 0 $((N-1))); do
   part=(); for j in "${!F[@]}"; do [ $((j % N)) -eq $i ] && part+=("${F[$j]}"); done
   "$PY" -m pytest -q --no-header -p no:cacheprovider --durations=3 "${part[@]}" > runs/c975/tests_$i.out 2>&1 & p[$i]=$!

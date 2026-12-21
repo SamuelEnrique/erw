@@ -400,7 +400,9 @@ def settle(row, not_found, said_of, i):
         rule = cl.NO_OWNER if k == "owner" else cl.NO_ROUND
         if st in rule and not cl.filled(x):
             row[k] = {"applies": False, "why": rule[st]}
-        elif st in rule and k == "round":
+        elif st in rule and k == "round" and not (st == "Subsidiary" and cl.filled(x)):
+            # a subsidiary that did take money from outside keeps it (chain 975, both LNG readers: Texas LNG, "no round
+            # applies", beside USD 500 million led by HPS on the page the row cites)
             row[k] = {"applies": False, "why": rule[st]}
         elif cl.not_applying(x) and st not in rule and not (k == "round" and x.get("why") in PRIVATE_NO_ROUND and cl.filled(row.get("owner"))):
             row[k] = None
