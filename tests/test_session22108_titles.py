@@ -121,8 +121,8 @@ class SentencesWrittenInCode(unittest.TestCase):
     def test_a_unit_written_as_a_code_is_written_in_words(self):
         share = {"title": "share of CAISO's wind and solar output curtailed in the month", "unit": "pct", "freq": "P1M",
                  "points": [["2025-10-01", 4.018], ["2026-10-01", 2.7344]]}
-        self.assertEqual(R.series_sentence(share), "Share of CAISO's wind and solar output curtailed in the month: 2.734 percent in "
-                                                   "October 2026, against 4.018 in October 2025.")
+        self.assertEqual(R.series_sentence(share), "Share of CAISO's wind and solar output curtailed in the month: 2.7 percent in "
+                                                   "October 2026, against 4.0 in October 2025.")      # chain 975: a percent to one decimal
         price = {"title": "price of US wood pellet exports in the month (EIA)", "unit": "USD/short_ton", "freq": "P1M",
                  "points": [["2025-05-01", 203.4], ["2026-05-01", 205.7]]}
         self.assertEqual(R.series_sentence(price), "Price of US wood pellet exports in the month (EIA): 206 USD/short ton in May 2026, "

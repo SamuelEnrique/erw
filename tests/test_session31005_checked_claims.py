@@ -83,6 +83,18 @@ class Lines(unittest.TestCase):
                            ("Reactor developer that has signed contracts", "Developer"), ("Something else", "Other company")):
             self.assertEqual(ST.kind_of(role), kind, role)
 
+    def test_who_took_notes_a_loan_or_an_offering_is_said_and_a_private_round_is_not_guessed(self):
+        gone = {"missing": "not_disclosed", "note": "n"}
+        self.assertEqual(R.buyers_words({"kind": "Senior notes due 2036", "investors": gone})["investors"], "buyers of the notes, none named")
+        self.assertEqual(R.buyers_words({"kind": "underwritten public offering of stock", "investors": "not disclosed"})["investors"], "buyers in a public offering")
+        self.assertEqual(R.buyers_words({"kind": "Series A", "investors": gone})["investors"], gone)
+        self.assertEqual(R.buyers_words({"kind": "term loan", "investors": "Alpha Bank"})["investors"], "Alpha Bank")
+
+    def test_a_generation_series_keeps_its_measure_in_a_title_written_again(self):
+        s = {"title": "geothermal (US net generation, geothermal, all sectors)", "freq": "P1Y", "unit": "x", "points": [["2023", 12.0], ["2024", 10.0], ["2025", 11.0]]}
+        self.assertEqual(R.title_direction("Geothermal fell in 2025", s), "US net generation from geothermal rose in 2025")
+        self.assertEqual(R.title_direction("Geothermal rose but stayed below its recent high", s), "Geothermal rose but stayed below its recent high")
+
     def test_a_passage_is_cut_at_a_word(self):
         r = Sources()
         r.source(U, "t", "", "word " * 200 + "agreement")

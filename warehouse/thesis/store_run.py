@@ -135,7 +135,7 @@ KINDS = [
 
 
 def kind_of(role):
-    m = re.match(r"([A-Z][\w' -]{2,40}?(?: company| contractor| chain| trader| club| laboratory| manufacturer| exporter))\b", role or "")
+    m = re.match(r"([A-Z][\w' -]{2,40}?(?: company| contractor| chain| trader| club| laboratory| manufacturer))\b", role or "")
     return m.group(1) if m else next((k for pat, k in KINDS if re.search(pat, role or "", re.I)), "Other company")
 
 

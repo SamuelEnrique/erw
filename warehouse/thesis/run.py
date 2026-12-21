@@ -1742,6 +1742,24 @@ def asked_back(notes, what):
 _PART_OF = re.compile(r"_(?:foreign|us|domestic|imported)_origin$|_from_[a-z_]+$")
 
 
+def buyers_words(row):
+    """Chain 975 (writers and rehearsals of try 0: thirteen Capital rows of LNG and uranium with investors "not disclosed",
+    of notes, bank loans and public offerings, which name none by their nature): who took the paper, as far as the kind of
+    financing says it. A private round that names nobody stays "not disclosed"."""
+    if isinstance(row.get("investors"), str) and row["investors"].strip().lower() not in ("not disclosed", "not stated", "unknown", ""):
+        return row
+    kind = str(row.get("kind") or "").lower()
+    if re.search(r"\b(?:notes|bonds?)\b", kind):
+        who = "buyers of the notes, none named"
+    elif re.search(r"\b(?:term loan|loan|credit (?:facility|agreement)|project financing)\b", kind):
+        who = "lenders, none named"
+    elif re.search(r"\bpublic offering\b|\bipo\b|\bat.the.market\b|\bregistered direct\b", kind):
+        who = "buyers in a public offering"
+    else:
+        return row
+    return dict(row, investors=who)
+
+
 def values_of(e, log):
     """Chain 975 (all five writers of try 0: "call 1 asks for each series' rise or fall, its highest and lowest, but shows
     none"): a marked series' latest value, the one a year before, its highest and its lowest, for the first call; "" for a
@@ -2784,7 +2802,9 @@ def only_confirmed(r, t, ids, log, where):
             if placed != s and not HELD_GRID.search(placed):
                 log(f"    {where}: a held grid ({HELD_GRID.search(s).group(1)}) is only the place of a company's own figure; written without its name: {placed[:140]!r}")
                 s = placed
-        if HELD_GRID.search(s) and MEASURED.search(s):
+        # chain 975 (queue and time to connect try 0: FERC's "file again within 60 days" cut as a figure of PJM's): the
+        # days an order gives are the regulator's, not what a grid measures
+        if HELD_GRID.search(s) and MEASURED.search(re.sub(r"\b(?:with)?in (?:\d+|sixty|thirty) days\b", "", s) if re.search(r"\b(?:FERC|Commission|court|order(?:ed)?)\b", s) else s):
             cut += 1
             lost = i == 0
             log(f"    {where}: a {'sentence' if lost else 'clause'} gives a figure of a grid held for a license ({HELD_GRID.search(s).group(1)}); cut: {s[:140]!r}")
@@ -3249,6 +3269,8 @@ def series_sentence(s):
     then = next((p for p in pts if str(p[0]) == ago), first)
     title = clean(s["title"])
     unit = clean(s["unit"])
+    if unit.lower() in ("pct", "percent", "%"):      # chain 975 (queue try 0: "8.273 percent in 2018, against 13.7 in 2017")
+        num = lambda v: f"{v:,.1f}"      # noqa: E731
     unit = {"pct": "percent"}.get(unit, unit).replace("_", " ")      # chain 906: "2.734 pct", "206 USD/short_ton" read as codes
     unit = "" if unit.lower() in ("count", "number", "units", "unit not stated") or unit.lower() in title.lower() else " " + unit
     if not annual and any(re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(p[0])[:10]) and str(p[0])[8:10] != "01" for p in pts):
@@ -3553,6 +3575,8 @@ def title_direction(title, s, log=None, where=""):
     second = re.search(r"\b(?:less|more|fewer|lower|higher|smaller|larger|below|above|short of|behind|ahead of) (?:than )?(?:their|its) (?:own )?([a-z]{4,})", title)
     if not reach and second and second.group(1) not in clean(s.get("title", "")).lower() and second.group(1) not in ("peak", "high", "highest", "level", "value", "record"):
         reach = second
+    if reach and re.search(r"\bbelow its recent (?:high|peak)\b", title) and max(float(p[1]) for p in pts[-6:]) > float(last[1]):
+        reach = None      # chain 975 (geothermal try 0): the series does show a recent value above its latest
     if reach and log:
         log(f"    {where}: the title claims {reach.group(0)!r}, which its series cannot show")
     # chain 845 (both readers of nuclear try 5: "remains high" stood over the two lowest values of the eleven drawn): a
@@ -3594,6 +3618,10 @@ def title_direction(title, s, log=None, where=""):
         return title
     what = clean(s.get("title", ""))
     what = re.sub(r",\s*(?:United States|US|U\.S\.)(?:,.*)?$", "", what).strip()
+    # chain 975 (geothermal try 0: "Geothermal rose in 2025", the title of EIA's generation series being a fuel's name and,
+    # in brackets, what is measured): the measure is the title's subject
+    fuel_ = re.fullmatch(r"([a-z][a-z ]+?)\s*\((US net generation), [^)]*\)", what, re.I)
+    what = f"{fuel_.group(2)} from {fuel_.group(1).lower()}" if fuel_ else what
     what = re.sub(r"\s*\([^)]*\)$", "", what).strip()      # chain 825: the unit is the chart's, not the title's
     # chain 975 (uranium and pellets try 0: "... bought by US reactor owners and operators in the year fell in 2025",
     # "Utility wood pellets made in the US in the month was higher"): the title's own month or year stands at its end
@@ -5549,7 +5577,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     report = {"version": REPORT_VERSION, "niche": niche, "stage": stage, "geography": geography, "built": ip.utc_iso(dt.datetime.now(dt.timezone.utc)),
               "sources": [], "scope": scope, "trends": trends,
               "landscape": {"fact": {"text": "", "sources": []}, "rule": "", "companies": []}, "funnel": {"stages": [], "companies": []}, "pipeline": {"companies": []},
-              "capital": {"fact": public_offering_not_private(financings_word(lead_sources_of_rows(capital_lead(gone_named(no_rows_talk(found_not_largest(largest_checked(F(T(w.get("capital", "") or cap["fact"], cap_ids or cap["fact_sources"], "capital fact")), rounds, changed, log), log), log), log, rounds), rounds, log), rounds, log), rounds, log), rounds, log), "rounds": rounds},
+              "capital": {"fact": public_offering_not_private(financings_word(lead_sources_of_rows(capital_lead(gone_named(no_rows_talk(found_not_largest(largest_checked(F(T(w.get("capital", "") or cap["fact"], cap_ids or cap["fact_sources"], "capital fact")), rounds, changed, log), log), log), log, rounds), rounds, log), rounds, log), rounds, log), rounds, log), "rounds": [buyers_words(x) for x in rounds]},
               "incumbents": {"fact": gone_from_lead(named_have_rows(F(T(w.get("incumbents", "") or m2["incumbents"]["fact"], inc_ids or m2["incumbents"]["fact_sources"], "incumbents fact")), players, log), players, log), "players": players},
               "risks": risks, "policy": policy, "timing": timing, "open_questions": questions,
               "connector_tabs": {"note": CONNECTOR_NOTE, "columns": CONNECTOR_TABS}}
