@@ -239,7 +239,7 @@ NICHES = [
     # chain 930 (uranium try 1 of chain 930, the agent writer: enrichment, half the niche, never drawn: its two series sit
     # in the one table that holds the uranium series, and at most two charts came from one table): every series of this
     # niche's own is in EIA's one Uranium Marketing Annual table, so three charts may come from it
-    {"key": "uranium_fuel", "name": "Uranium and enrichment for US reactors", "per_table": 3,
+    {"key": "uranium_fuel", "name": "Uranium and enrichment for US reactors", "per_table": 4,
      "names": ["uranium and enrichment for us reactors", "uranium supply", "nuclear fuel supply", "uranium enrichment", "haleu"],
      "question": "Where does the uranium and enrichment US reactors buy come from, and at what price?",
      "own": [own("eia_uranium_marketing_annual", r"eia_uranium:us", r"purchased_foreign_origin", "uranium of foreign origin bought", "uranium of foreign origin bought by US reactor owners and operators (EIA)"),

@@ -411,7 +411,9 @@ class Researcher:
     def source_list(self):
         out = []
         for s in self.sources.values():
-            cited = " | ".join(c[:SPAN_CHARS] for c in s["cited"][:MAX_SPANS])  # session 30 (B5): capped
+            # session 30 (B5): capped; chain 975 (all five writers of try 0: "S37 As pa", "Diameter Capital Partners agree"):
+            # a passage is cut at a word, with " ..."; a page a second reader checked is given at twice the length
+            cited = " | ".join(title_cut(" ".join(c.split()), SPAN_CHARS * (2 if s.get("checked") else 1)) for c in s["cited"][:MAX_SPANS])
             out.append(f"{s['id']} | {title_cut(s['title'], 120)} | {s['url']}" + (f" | cited: {cited}" if cited else ""))
         return "\n".join(out)
 
@@ -753,6 +755,10 @@ def incumbents_checked(players, log, sec=None, tickers=None):
             if NOT_LISTED.search(kind) or not kind.strip():
                 p["kind"] = f"listed on {ex}" if ex else "listed"
                 log(f"    incumbent {name}: kind {kind!r} -> {p['kind']!r} ({hit})")
+        elif re.match(r"[A-Z]{2,}[A-Za-z ]*:", old) and not re.match(r"(?:NYSE|NASDAQ|OTC|CBOE)", old, re.I):
+            # chain 975 (uranium try 0: "ASX: PEN" blanked as Penumbra's PEN, "ASX: BOE" as a BlackRock trust's): the SEC's
+            # list says nothing of another country's exchange
+            log(f"    incumbent {name}: ticker {old!r} is on an exchange outside the SEC's list; kept as written")
         elif TICKER.fullmatch(old) and old.upper() not in ("NA", "NONE", "TBD"):
             tk = old.split(":", 1)[-1].strip().upper()
             holder = tickers.get(tk, "")

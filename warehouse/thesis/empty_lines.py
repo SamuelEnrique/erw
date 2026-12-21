@@ -157,7 +157,7 @@ def niche_words(report):
 def linked(action, own, firms):
     """Whether a Policy line names the niche: a word of the niche in its title or its why (a longer word may hold it:
     connect in interconnection), or a company of the table."""
-    text = f"{action.get('title', '')} {action.get('why', '')} {action.get('read', '')}"
+    text = f"{action.get('title', '')} {action.get('why', '')} {action.get('read', '')} {action.get('event', '')}"
     got = set(words(text))
     if got & own or any(len(o) >= 5 and o in g for o in own for g in got):
         return True

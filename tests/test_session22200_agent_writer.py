@@ -284,7 +284,8 @@ class FitPicks(unittest.TestCase):
 
     def test_uranium_draws_three_charts_from_its_one_table(self):
         """C21, uranium try 1 of chain 930 (the agent writer): enrichment never drawn, two charts a table."""
-        self.assertEqual(FIT.match("Uranium and enrichment for US reactors").get("per_table"), 3)
+        # chain 975: four, so that the price of enrichment, the niche's own question, is drawn too (it stood fourth and was dropped)
+        self.assertEqual(FIT.match("Uranium and enrichment for US reactors").get("per_table"), 4)
         fits = [{"id": f"u{i}", "table": "eia_uranium_marketing_annual", "measure": m} for i, m in enumerate(["a", "b", "c", "d"])]
         self.assertEqual([f["id"] for f in FIT._count(fits, 3)], ["u0", "u1", "u2"])
         self.assertEqual([f["id"] for f in FIT._count(fits)], ["u0", "u1"])

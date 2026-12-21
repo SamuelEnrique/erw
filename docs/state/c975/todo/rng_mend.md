@@ -44,6 +44,15 @@
 - Waga Energy: what it does in the niche: French company that builds, owns and runs landfill gas upgrading units, in the US among other countries: 61 units worldwide, 38 of them operating. (as of 2026-12-21)
   - page: https://waga-energy.com/
   - the reader: wrong: the page gives the 61 units, 38 operating, and the US work, but does not say that Waga Energy is a French company; it only lists France among its countries
+- the event "OPAL Fuels and GFL Environmental said construction was advancing on two landfill RNG plants they own 50 percent each, at the Stones Throw Landfill in Alabama and the Grady Road Landfill in Georgia, with nearly 2 million MMBtu of design capacity together." is still open as of 2026-11-09: Not yet running: OPAL expects its three new RNG projects to begin commercial operations over the course of 2027.
+  - page: https://www.sec.gov/Archives/edgar/data/1842279/000162828026071902/opalfuelsq326earningsrelea.htm
+  - the reader: wrong: The page speaks of "three new RNG projects representing approximately 2.0 million MMBtu" beginning operations over 2027 but names none of them, so it does not say Stones Throw and Grady Road are among them; OPAL's 10-Q of the same day (https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm) lists eight projects in construction, both landfills included, and gives them no start date.
+- the event "Vanguard Renewables signed an agreement to buy the five North American facilities of Generate Upcycle, in Ontario and upstate New York, from Generate Capital." was followed on 2026-10-01: The purchase closed on 1 October 2026, giving Vanguard 19 facilities and, by its count, output of 2.3 billion cubic feet of RNG a year.
+  - page: https://www.vanguardrenewables.com/latest/vanguard-renewables-and-generate-upcycle-unite
+  - the reader: wrong: The close on 1 October 2026 and the 19 facilities are right, but 2.3 Bcf is capacity, not output: the page says the deal creates "a platform capable of processing approximately 1.34 million tons of organic waste and producing 2.3 Bcf of renewable natural gas annually".
+- the event "Mobius Renewables, a company set up by funds managed by IFM Investors, closed its purchase of Air Liquide's biogas production business, which includes six operating landfill gas to RNG sites in the US." is done, and nothing later changed it: The purchase is closed; GreenGasUSA and the bought sites now trade as Mobius Renewables.
+  - page: https://americanbiogascouncil.org/mobius-renewables-acquires-air-liquides-biogas-production-activities-in-the-united-states-france-norway-and-sweden/
+  - the reader: wrong: The close is right, but not all the bought sites trade as Mobius: the page says GreenGasUSA and the acquired portfolio "will operate under one brand" and that the company "will retain the Redo Biosolutions strategy and brand", the bought business in Norway and Sweden (51 percent).
 
 ## Cells the store has empty
 
@@ -57,21 +66,6 @@
 - **Viridi Energy**: round
 - **Waga Energy**: role
 - **Maas Energy Works**: status, owner, round
-- event 2026-12-09: Erik R. Watson became Montauk Renewables' chief financial officer, succeeding Kevin Van Asdalan, whose departure the company says is not due to a conflict or di: not read first-hand
-- event 2026-11-16: Montauk Renewables lowered its 2026 RNG revenue guidance to USD 175 million to USD 180 million, from USD 175 million to USD 190 million in August, a reduction i: not read first-hand
-- event 2026-11-16: Montauk Renewables filed its third-quarter report without the going concern qualification it had expected in its notice of late filing of 10 November 2026.: not read first-hand
-- event 2026-11-09: OPAL Fuels said its 2026 RNG production would be modestly below its guidance range because operational improvements took longer to implement.: not read first-hand
-- event 2026-11-05: Clean Energy Fuels reported closing the sale of USD 30.7 million of federal tax credits from seven of its RNG production facilities, including all 2025 Section : not read first-hand
-- event 2026-10-27: WM reported that it began operating a renewable natural gas facility in New York in the third quarter, its eighteenth new facility completed since 2022, and tha: not read first-hand
-- event 2026-10-20: OPAL Fuels said co-chief executive Jonathan Maurer will retire on 31 March 2027, after which Adam Comora becomes sole chief executive.: not read first-hand
-- event 2026-10-06: Clean Energy Fuels named JJ Armstrong chief financial officer, effective at once, succeeding Robert Vreeland, who is retiring.: not read first-hand
-- event 2026-10: Aemetis brought two more dairy digesters into operation, giving it 14 digesters that take waste from 17 dairies.: not read first-hand
-- event 2026-09-08: Notice 2026-53, Section 45Z Clean Fuel Production Credit; Emissions Rates (Treasury Department and Internal Revenue Service): publishes the 2026 45Z emissions r: not read first-hand
-- event 2026-06-12: DOE released the first version of 45ZCF-GREET under Public Law 119-21, and its change log says the generic animal manure RNG pathway may no longer be used and p: not read first-hand
-- event 2026-06-03: OPAL Fuels and GFL Environmental announced construction advancing on two landfill RNG plants they own 50 percent each, at the Stones Throw Landfill in Tallapoos: not read first-hand
-- event 2026-04-23: Clean Energy Fuels appointed Clay Corbus president and chief executive, succeeding co-founder Andrew Littlefair, who stays on the board as a non-employee govern: not read first-hand
-- event 2026-03-27: EPA announced its final Renewable Fuel Standard volumes for 2026 and 2027, which the Federal Register published on 1 April 2026.: not read first-hand
-- event 2026-03-09: Montauk Renewables entered a five-year senior credit facility of up to USD 200.0 million with CCH1 MEH Lender LLC and used the proceeds to repay all its outstan: not read first-hand
-- event 2026-03-09: OPAL Fuels closed a USD 180 million preferred stock facility with an affiliate of its majority shareholder, Fortistar, and used about USD 100 million to redeem : not read first-hand
-- event 2026-02-03: The Treasury Department and the IRS proposed regulations on eligibility, emissions rates, certification and registration for the clean fuel production credit.: not read first-hand
-- event 2026-01-20: Washington's Department of Ecology opened a rulemaking on its Clean Fuels Program to carry out its 2025 law, with adoption planned for fall 2027.: not read first-hand
+- event 2026-09-21: Vanguard Renewables signed an agreement to buy the five North American facilities of Generate Upcycle, in Ontario and upstate New York, from Generate Capital.: no present state
+- event 2026-06-03: OPAL Fuels and GFL Environmental said construction was advancing on two landfill RNG plants they own 50 percent each, at the Stones Throw Landfill in Alabama an: no present state
+- event 2026-05-04: Mobius Renewables, a company set up by funds managed by IFM Investors, closed its purchase of Air Liquide's biogas production business, which includes six opera: no present state

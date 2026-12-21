@@ -82,7 +82,7 @@ P("| Date | Company | Round | Amount | Investors | Sources |\n|---|---|---|---|-
 for x in rep["capital"]["rounds"]:
     P(f"| {cell(x['date'])} | {x['company']} | {x['kind']} | {cell(x['amount'])} | {cell(x['investors'])} | {', '.join(x['sources'])} |")
 P("\n## Policy")
-P(rep["policy"].get("fact", ""))
+P(rep["policy"].get("fact", "") + (f" [{', '.join(rep['policy']['fact_sources'])}]" if rep["policy"].get("fact") and rep["policy"].get("fact_sources") else ""))
 for a in rep["policy"].get("actions") or []:
     P(f"- {a['date']} {a['agency']}: {a['title']}" + (f" | why: {a['why']}" if a.get('why') else '') + (f" | read: {a['read'][:300]}" if a.get('read') else '') + f" | {a['url']}")
 P("\n## Risks")

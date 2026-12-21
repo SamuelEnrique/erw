@@ -49,7 +49,21 @@
      "reader": "rng_try4 a",
      "says": "OPAL's USD 180 million preferred facility is missing"
     }
-   ]
+   ],
+   "role": {
+    "value": "Makes RNG from landfill gas and dairy manure and supplies it to trucking fleets through fuelling stations: 1.3 million MMBtu of RNG produced and 40.0 million gallons equivalent of fuel delivered in all in the third quarter of 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm"
+    ],
+    "said": "Our principal sources of biogas are (i) LFG, which is produced by the decomposition of organic waste at landfills, and (ii) dairy manure, which is processed through anaerobic digesters to produce the biogas. We also design, develop, construct, operate and service Fueling Stations for trucking fleets across the country ... established an expanding network of Fueling Stations for dispensing RNG ... Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 RNG Fuel volume produced (Million MMBtus) 1.3 1.3 3.8 3.5 ... Total volume delivered (Million GGEs) 40.0 38.9 117.9 120.4",
+    "publisher": "OPAL Fuels",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_mend",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-09-30"
+   }
   },
   {
    "name": "Clean Energy Fuels Corp.",
@@ -683,14 +697,38 @@
   },
   {
    "name": "CE bp Renew Co, LLC",
-   "status": null,
-   "owner": null,
-   "round": null,
-   "gaps": [
-    "status: the second reader marked what was found wrong: everything else in the cell stands, but the page never names the venture CE bp Renew Co, LLC: it says only 'the bpJV', and Clean Energy's 10-K for 2025 lists its agreement as the 'Limited Liability Company Agreement of CE Renewco, LLC'",
-    "owner: the second reader marked what was found wrong: everything else in the cell stands, but the page never names the venture CE bp Renew Co, LLC: it says only 'the bpJV', and Clean Energy's 10-K for 2025 lists its agreement as the 'Limited Liability Company Agreement of CE Renewco, LLC'",
-    "round: not found on a primary page"
-   ],
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1368265/000110465926019215/clne-20251231x10k.htm"
+    ],
+    "said": "we entered into an agreement (“bp JV Agreement”) with bp that created a 50-50 joint venture (the “bpJV”) to develop, own and operate new ADG RNG production facilities in the U.S. ... Limited Liability Company Agreement of CE Renewco, LLC between Clean Energy and BP Products North America Inc.",
+    "publisher": "Clean Energy Fuels",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_mend",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Clean Energy (50%) and bp (50%): a 50-50 joint venture, whose agreement Clean Energy files as that of CE Renewco, LLC",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1368265/000110465926019215/clne-20251231x10k.htm"
+    ],
+    "said": "we entered into an agreement (“bp JV Agreement”) with bp that created a 50-50 joint venture (the “bpJV”) to develop, own and operate new ADG RNG production facilities in the U.S. ... our 50-50 joint venture with BP (the “bpJV”) ... Limited Liability Company Agreement of CE Renewco, LLC between Clean Energy and BP Products North America Inc.",
+    "publisher": "Clean Energy Fuels",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_mend",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   },
+   "gaps": [],
    "leads": [
     {
      "cell": "status or owner",
@@ -702,7 +740,21 @@
      "reader": "rng_try5 a",
      "says": "CE bp Renew given an undisclosed round"
     }
-   ]
+   ],
+   "role": {
+    "value": "The RNG joint venture of Clean Energy and bp (CE Renewco, LLC in Clean Energy's filings): at the end of 2025 it had five plants running on digester gas in operation and a sixth under construction, the six estimated to produce up to 8.2 million gallons equivalent a year.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1368265/000110465926019215/clne-20251231x10k.htm"
+    ],
+    "said": "we entered into an agreement (“bp JV Agreement”) with bp that created a 50-50 joint venture (the “bpJV”) to develop, own and operate new ADG RNG production facilities in the U.S. ... Currently, there are five ADG RNG projects in operation and one large ADG RNG project under construction, which is planned to be completed in 2026. Collectively, the six ADG RNG projects in the bpJV are currently estimated to produce up to 8.2 million GGEs of RNG annually ... Limited Liability Company Agreement of CE Renewco, LLC between Clean Energy and BP Products North America Inc.",
+    "publisher": "Clean Energy Fuels",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_mend",
+     "day": "2026-12-21"
+    },
+    "as_of": "2025-12-31"
+   }
   },
   {
    "name": "UGI Energy Services",
@@ -800,34 +852,35 @@
    "status": {
     "value": "Private",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm"
+     "https://www.sec.gov/Archives/edgar/data/93410/000009341025000009/cvx-20241231.htm"
     ],
-    "said": "Chevron continues to advance its dairy biomethane activities through Chevron RNG and investments in CalBioGas LLC and CalBioGas Hilmar LLC (collectively, CalBioGas investments).",
+    "said": "CalBioGas Hilmar LLC, the company’s newest partnership with California Bioenergy LLC",
     "publisher": "Chevron",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_companies",
+     "by": "second reader, rng_mend",
      "day": "2026-12-21"
     }
    },
    "owner": {
-    "value": "Chevron",
+    "value": "Chevron and California Bioenergy LLC, as partners (shares not given)",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm"
+     "https://www.sec.gov/Archives/edgar/data/93410/000009341025000009/cvx-20241231.htm"
     ],
-    "said": "Chevron continues to advance its dairy biomethane activities through Chevron RNG and investments in CalBioGas LLC and CalBioGas Hilmar LLC (collectively, CalBioGas investments).",
+    "said": "The company continues to advance its dairy biomethane activities through Brightmark RNG Holdings LLC (Brightmark), CalBioGas LLC, and CalBioGas Hilmar LLC. ... commercial operations began in 2024 at the central gas processing facility for CalBioGas Hilmar LLC, the company’s newest partnership with California Bioenergy LLC",
     "publisher": "Chevron",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_companies",
+     "by": "second reader, rng_mend",
      "day": "2026-12-21"
     },
-    "as": "investors"
+    "as": "owner"
    },
-   "round": null,
-   "gaps": [
-    "round: no page read says how the company is jointly held: Chevron's 10-K says only that it has an investment in it, and the state's page names a strategic relationship with CalBio and Chevron; Chevron's and CalBio's releases cannot be read (permission)"
-   ],
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   },
+   "gaps": [],
    "leads": [
     {
      "cell": "status or owner",
@@ -860,35 +913,50 @@
    "status": {
     "value": "Private",
     "pages": [
-     "https://www.sagepointenergy.com/media"
+     "https://www.sagepointenergy.com/who-we-are"
     ],
-    "said": "US renewables businesses combine to form Ares-backed Sagepoint Energy",
+    "said": "Sagepoint Energy is a portfolio company of funds managed by Ares Management’s Infrastructure Opportunities strategy (“Ares”)",
     "publisher": "Sagepoint Energy",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_companies",
+     "by": "second reader, rng_mend",
      "day": "2026-12-21"
     }
    },
    "owner": {
-    "value": "Ares",
+    "value": "Funds managed by Ares Management's Infrastructure Opportunities strategy (majority owner), with an unregulated affiliate of NorthWestern Energy as a minority investor",
     "pages": [
-     "https://www.sagepointenergy.com/media"
+     "https://www.sagepointenergy.com/who-we-are"
     ],
-    "said": "US renewables businesses combine to form Ares-backed Sagepoint Energy",
+    "said": "Sagepoint Energy is a portfolio company of funds managed by Ares Management’s Infrastructure Opportunities strategy (“Ares”), a leading alternative investment manager across the infrastructure value chain. Ares serves as majority owner of the platform. In addition, an unregulated affiliate of NorthWestern Energy (“NorthWestern”) executed a minority investment in Sagepoint Energy.",
     "publisher": "Sagepoint Energy",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_companies",
+     "by": "second reader, rng_mend",
      "day": "2026-12-21"
     },
-    "as": "investors"
+    "as": "owner"
    },
-   "round": null,
-   "gaps": [
-    "round: its own media page says only 'Ares-backed'; the formation release on businesswire.com, which should give the owners' shares, could not be read (permission). The USD 85 million of February 2026 is debt"
-   ],
-   "leads": []
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Turns landfill gas and dairy waste into pipeline-quality RNG, and runs a trucking arm, Sagepoint Logistics, which said in September 2026 that it had doubled its fleet with 60 RNG-powered trucks.",
+    "pages": [
+     "https://www.sagepointenergy.com/"
+    ],
+    "said": "Sagepoint Energy’s team partners with dairy farm owners to successfully convert their organic waste into pipeline-quality renewable natural gas (RNG). ... With comprehensive, full-service expertise in landfill-derived renewable natural gas (RNG), we make your transition to RNG seamless and efficient. From project development to gas production and delivery, we manage every step of the process ... Sagepoint Logistics Doubles Its Fleet with 60 RNG-Powered Trucks to Meet Growing Demand September 22, 2026",
+    "publisher": "Sagepoint Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_mend",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-09-22"
+   }
   },
   {
    "name": "BerQ RNG",
@@ -976,7 +1044,20 @@
      "day": "2026-12-21"
     }
    },
-   "owner": null,
+   "owner": {
+    "value": "ERA Infra Fund I LP, advised by ERA Partners LLC, which made a majority equity investment in December 2021",
+    "pages": [
+     "https://www.erapartners.com/era-completes-strategic-investment-in-novilla-rng/"
+    ],
+    "said": "December 22, 2021 - ERA Infra Fund I LP, advised by ERA Partners LLC (“ERA”), has completed a majority equity investment in Novilla Investment Holdings, LLC (“Novilla RNG”).",
+    "publisher": "ERA Partners",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_mend",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
    "round": {
     "value": "Majority equity investment, not disclosed",
     "pages": [
@@ -995,9 +1076,7 @@
     "investors": "ERA Infra Fund I LP, advised by ERA Partners LLC",
     "class": "investment"
    },
-   "gaps": [
-    "owner: the second reader marked what was found wrong: the page says only that Novilla 'has been sponsored by' ERA Partners LLC, not that ERA owns it; the December 2021 release says a fund ERA advises, ERA Infra Fund I LP, made a majority equity investment, so it is a majority and not the whole"
-   ],
+   "gaps": [],
    "leads": [
     {
      "cell": "round",
@@ -1065,7 +1144,21 @@
     "why": "listed"
    },
    "gaps": [],
-   "leads": []
+   "leads": [],
+   "role": {
+    "value": "Shell Biogas, built on Nature Energy, which Shell acquired in 2023, is one of Europe's largest producers of RNG; by 2025 Shell operated 17 biogas plants across Europe and the USA.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/shel-20251231.htm"
+    ],
+    "said": "Shell Biogas is one of Europe's largest producers of RNG following the acquisition of Nature Energy in 2023. ... In 2023, Shell acquired Nature Energy, one of Europe's largest biogas producers, and by 2025 operated 17 biogas plants, across Europe and the USA.",
+    "publisher": "Shell",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_mend",
+     "day": "2026-12-21"
+    },
+    "as_of": "2025-12-31"
+   }
   },
   {
    "name": "Cummins Inc.",
@@ -1092,7 +1185,21 @@
     "why": "listed"
    },
    "gaps": [],
-   "leads": []
+   "leads": [],
+   "role": {
+    "value": "Engine maker: it makes natural gas engines for heavy-duty trucks, medium-duty trucks and buses, and sells on-site power systems that can use renewable natural gas.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/26172/000002617226000009/cmi-20251231.htm"
+    ],
+    "said": "Heavy-duty truck - We manufacture diesel and natural gas engines that range from 310 to 615 horsepower ... Medium-duty truck and bus - We manufacture diesel, natural gas and gasoline engines ... We also provide turnkey solutions for distributed generation and energy management applications using diesel, natural gas, battery energy storage systems and newer alternative sustainable fuels such as hydrotreated vegetable oil and renewable natural gas.",
+    "publisher": "Cummins",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_mend",
+     "day": "2026-12-21"
+    },
+    "as_of": "2025-12-31"
+   }
   },
   {
    "name": "U.S. Energy (U.S. Gain)",
@@ -1314,10 +1421,25 @@
     },
     "as": "investors"
    },
-   "round": null,
-   "gaps": [
-    "round: the second reader marked what was found wrong: the page says HASI's structured equity went into the Marathon project, so it is not a round of Viridi Energy itself, whose own equity on these pages is the USD 300+ million commitment led by Warburg Pincus"
-   ],
+   "round": {
+    "value": "line of equity commitment, about USD 320 million",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/veteran-renewable-natural-gas-management-team-forms-viridi-energy-with-equity-commitment-from-warburg-pincus-301560125.html"
+    ],
+    "said": "NEW YORK, June 2, 2022 /PRNewswire/ -- Viridi Energy (\"Viridi\"), a full-service renewable natural gas (\"RNG\") platform, today announced an approximately $320 million line of equity commitment led by Warburg Pincus, a leading global growth investor.",
+    "publisher": "Viridi Energy (PR Newswire)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_mend",
+     "day": "2026-12-21"
+    },
+    "date": "2022-06-02",
+    "kind": "line of equity commitment",
+    "amount": "about USD 320 million",
+    "investors": "led by Warburg Pincus",
+    "class": "investment"
+   },
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "Develops and runs landfill RNG plants: its plant in Baldwin County, Alabama began operating in April 2025, and it started building one at the City of Lincoln's landfill in July 2026.",
@@ -1359,7 +1481,21 @@
     "why": "listed"
    },
    "gaps": [],
-   "leads": []
+   "leads": [],
+   "role": {
+    "value": "Builds, owns and operates units that upgrade landfill gas into biomethane for the gas grid, in the US among other countries: 61 units worldwide, 38 of them operating and 23 under construction.",
+    "pages": [
+     "https://waga-energy.com/"
+    ],
+    "said": "Waga Energy builds, owns, and operates high-performance facilities that upgrade landfill gas into grid-compliant biomethane. ... 61 WAGABOX® units worldwide 23 under construction and 38 operational ... Old Dixie Landfill becomes the first WAGABOX® project in Georgia",
+    "publisher": "Waga Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_mend",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21"
+   }
   },
   {
    "name": "Terreva Renewables",
@@ -1467,9 +1603,9 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "status: maasenergy.com (home and about) names its founder, Daryl Maas, and calls its finance chief a partner, but does not say who owns it",
-    "owner: maasenergy.com, home and about: no owner is named",
-    "round: maasenergy.com and Clean Energy's 10-Q of 5 November 2026 (joint development agreement of May 2024): no equity round is given"
+    "status: maasenergy.com (home, about) and Clean Energy's 10-K for 2025, which names it Maas Energy Works, LLC, do not say who holds it; no filing under its name in EDGAR's company index, 2022 to 2026",
+    "owner: maasenergy.com, about: Daryl Maas is chief executive and the finance chief is called a partner, but no owner is named; the same EDGAR index holds nothing",
+    "round: maasenergy.com speaks only of over USD 600 million of financing through grants, private capital and loans, with no round or day; Clean Energy's joint development agreement of 8 May 2024 pays for projects"
    ],
    "leads": [],
    "role": {
@@ -1485,6 +1621,105 @@
      "day": "2026-12-21"
     },
     "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "Neogenyx Fuels",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm"
+    ],
+    "said": "we contributed our existing biogas operations and related assets and liabilities in exchange for a 70% equity interest, while HASI acquired a 30% interest ... Accordingly, following the formation, Ameresco retains control over Neogenyx.",
+    "publisher": "Ameresco",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_mend",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Ameresco, which keeps control (70%), with HA Sustainable Infrastructure Capital, HASI, holding 30%",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm"
+    ],
+    "said": "an affiliate of HA Sustainable Infrastructure Capital and an affiliate thereof (“HASI”) to combine our biogas business into a new joint venture, Neogenyx Fuels LLC (“Neogenyx Transaction”). At closing on May 12, 2026, we contributed our existing biogas operations and related assets and liabilities in exchange for a 70% equity interest, while HASI acquired a 30% interest ... Ameresco retains control over Neogenyx.",
+    "publisher": "Ameresco",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_mend",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Develops, owns and operates plants that turn raw biogas from waste into fuel and energy, RNG among them.",
+    "pages": [
+     "https://neogenyxfuels.com/"
+    ],
+    "said": "Premier developer, owner, and operator of advanced fuel solutions ... Neogenyx Fuels develops, owns, and operates advanced energy infrastructure - converting raw biogas from waste into usable forms of energy, fuel, and biogenic gases ... achieved commercial operation - the second Illinois RNG facility to come online in a matter of months",
+    "publisher": "Neogenyx Fuels",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_mend",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "Pine Creek RNG",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html"
+    ],
+    "said": "Pine Creek is a privately held independent developer, owner, and operator of Renewable Natural Gas (\"RNG\") production facilities across the U.S.",
+    "publisher": "Constellation (joint release with Pine Creek RNG)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_mend",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Pine Creek Renewables, of which it is a division",
+    "pages": [
+     "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html"
+    ],
+    "said": "Pine Creek RNG, LLC (\"Pine Creek\") is a division of Pine Creek Renewables.",
+    "publisher": "Constellation (joint release with Pine Creek RNG)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_mend",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": null,
+   "gaps": [
+    "round: no equity round of the company itself on pinecreekrng.com or in Constellation's release of 14 May 2026: that is a sale of a minority interest in five plants"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Develops, owns and operates RNG plants: five operating in Washington, Utah, Iowa and Illinois, producing about 1.5 million MMBtu a year.",
+    "pages": [
+     "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html"
+    ],
+    "said": "Pine Creek RNG, an independent developer, owner, and operator of renewable natural gas (RNG) production assets ... five operating Pine Creek RNG production facilities. The portfolio of facilities, located in Washington, Utah, Iowa and Illinois, currently produces approximately 1.5 million MMBtus of RNG per year",
+    "publisher": "Constellation",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_mend",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-05-14"
    }
   }
  ],
@@ -1599,15 +1834,9 @@
   }
  ],
  "gaps": [
-  "CE bp Renew Co, LLC: status: the second reader marked what was found wrong: everything else in the cell stands, but the page never names the venture CE bp Renew Co, LLC: it says only 'the bpJV', and Clean Energy's 10-K for 2025 lists its agreement as the 'Limited Liability Company Agreement of CE Renewco, LLC'",
-  "CE bp Renew Co, LLC: owner: the second reader marked what was found wrong: everything else in the cell stands, but the page never names the venture CE bp Renew Co, LLC: it says only 'the bpJV', and Clean Energy's 10-K for 2025 lists its agreement as the 'Limited Liability Company Agreement of CE Renewco, LLC'",
-  "CE bp Renew Co, LLC: round: not found on a primary page",
-  "CalBioGas Hilmar LLC: round: no page read says how the company is jointly held: Chevron's 10-K says only that it has an investment in it, and the state's page names a strategic relationship with CalBio and Chevron; Chevron's and CalBio's releases cannot be read (permission)",
-  "Sagepoint Energy: round: its own media page says only 'Ares-backed'; the formation release on businesswire.com, which should give the owners' shares, could not be read (permission). The USD 85 million of February 2026 is debt",
-  "Novilla RNG, LLC: owner: the second reader marked what was found wrong: the page says only that Novilla 'has been sponsored by' ERA Partners LLC, not that ERA owns it; the December 2021 release says a fund ERA advises, ERA Infra Fund I LP, made a majority equity investment, so it is a majority and not the whole",
-  "Viridi Energy: round: the second reader marked what was found wrong: the page says HASI's structured equity went into the Marathon project, so it is not a round of Viridi Energy itself, whose own equity on these pages is the USD 300+ million commitment led by Warburg Pincus",
-  "Maas Energy Works: status: maasenergy.com (home and about) names its founder, Daryl Maas, and calls its finance chief a partner, but does not say who owns it",
-  "Maas Energy Works: owner: maasenergy.com, home and about: no owner is named",
-  "Maas Energy Works: round: maasenergy.com and Clean Energy's 10-Q of 5 November 2026 (joint development agreement of May 2024): no equity round is given"
+  "Maas Energy Works: status: maasenergy.com (home, about) and Clean Energy's 10-K for 2025, which names it Maas Energy Works, LLC, do not say who holds it; no filing under its name in EDGAR's company index, 2022 to 2026",
+  "Maas Energy Works: owner: maasenergy.com, about: Daryl Maas is chief executive and the finance chief is called a partner, but no owner is named; the same EDGAR index holds nothing",
+  "Maas Energy Works: round: maasenergy.com speaks only of over USD 600 million of financing through grants, private capital and loans, with no round or day; Clean Energy's joint development agreement of 8 May 2024 pays for projects",
+  "Pine Creek RNG: round: no equity round of the company itself on pinecreekrng.com or in Constellation's release of 14 May 2026: that is a sale of a minority interest in five plants"
  ]
 }

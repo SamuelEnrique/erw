@@ -48,14 +48,10 @@
 ## Cells the store has empty
 
 - **PJM Interconnection, L.L.C.**: round
-- **Electric Reliability Council of Texas, Inc. (ERCOT)**: role
 - **California ISO**: role, status, owner, round
 - **Tapestry**: status, round
 - **Grid United**: status, owner, round
-- **Avangrid**: role
 - **GridUnity**: status, owner, round
-- **GridStrong**: owner
-- **Splight**: owner
 - event 2026-12-03: President Donald Trump signed the Bipartisan American Affordability and Jobs Act into law, which includes Section 2110 directing FERC to start a rulemaking requ: not read first-hand
 - event 2026-11-20: The Federal Energy Regulatory Commission approved the Midcontinent Independent System Operator's plan for clearing its legacy interconnection queue, including a: not read first-hand
 - event 2026-11-11: Tapestry completed the first deployment of its HyperQ AI platform for PJM Interconnection's Cycle 1 interconnection review.: not read first-hand

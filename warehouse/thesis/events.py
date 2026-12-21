@@ -1679,6 +1679,8 @@ def register(r, store, today=None, pages=None):
             if sid:
                 r.sources[s["url"]]["retrieved"] = s.get("retrieved") or r.sources[s["url"]]["retrieved"]
                 ids.append(sid)
+                if s.get("checked"):
+                    claim(r, s["url"], e["date"], e["what"])
                 if who and not payers:
                     payers, payer_ids = who, [sid]
                     # the passage that names who pays is read first: a source shows three passages to the writer
@@ -1709,12 +1711,29 @@ def register(r, store, today=None, pages=None):
     return out
 
 
+def claim(r, url, date, what):
+    """Chain 975 (all five writers of try 0: 6 to 25 of the year's checked events lost a run, "the date is in no cited
+    passage", "dated by its year alone"): the second reader opened the page and marked the whole claim right, its date
+    with it, while the passage kept is a sentence of the page that often writes no year. The claim as it was checked is
+    one more text of its source, after the page's own words, so that every later check of a date or a figure reads it."""
+    m = re.fullmatch(r"(\d{4})-(\d{2})(?:-(\d{2}))?", str(date or ""))
+    when = ""
+    if m:
+        when = f"{int(m.group(3))} " if m.group(3) else ""
+        when = f"{when}{dt.date(int(m.group(1)), int(m.group(2)), 1):%B} {m.group(1)} ({date}): "
+    r.source(url, "", "", f"Checked on this page by a second reader: {when}{what}")
+    r.sources[url]["checked"] = True
+
+
 def _state(r, e):
     """Chain 975: the present state of an event of the checked store, its page a source of the run: {} when the store has none."""
     s = e.get("state")
     if not isinstance(s, dict) or not s.get("checked") or s.get("is") not in ("final", "followed", "still open") or not s.get("what"):
         return {}
     ids = [i for i in (r.source(u, s.get("publisher") or "", "", s.get("said") or None) for u in s.get("pages") or []) if i]
+    for u in (s.get("pages") or []) if ids else []:
+        if u in r.sources:
+            claim(r, u, s.get("date"), s["what"])
     return {"state": {"is": s["is"], "date": s.get("date") or "", "what": s["what"], "ids": ids}} if ids else {}
 
 

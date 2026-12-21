@@ -18,6 +18,8 @@ import json
 import os
 import re
 
+import events as ev
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 STORE = os.path.join(HERE, "lists", "store")
 _PLACE = re.compile(r"\b(?:in|of|the|for|to|and|on|a|an|us|u\.s|united|states|american?)\b")
@@ -70,13 +72,15 @@ def round_words(cell):
                                  in_words(cell.get("date")), who) if x)
 
 
-def _register(r, cell, title):
+def _register(r, cell, title, said=""):
     ids = []
     for u in cell.get("pages") or []:
         i = r.source(u, title, "", cell.get("said") or None)
         if i:
             r.sources[u]["retrieved"] = cell.get("read") or r.sources[u]["retrieved"]
             ids.append(i)
+            if said:      # the claim as the second reader checked it (events.claim)
+                ev.claim(r, u, cell.get("date"), said)
     return ids
 
 
@@ -89,7 +93,10 @@ def rows(r, lst):
             cell = c.get(k)
             if not checked(cell):
                 continue
-            ids = _register(r, cell, f"{cell.get('publisher') or c['name']}: {c['name']}")
+            said = {"role": f"{c['name']}: {cell['value']}", "status": f"{c['name']} is {cell['value']}",
+                    "owner": f"{c['name']} is " + ("backed by " if cell.get("as") == "investors" else "owned by ") + str(cell["value"]),
+                    "round": f"{c['name']}: {round_words(cell)}"}[k]
+            ids = _register(r, cell, f"{cell.get('publisher') or c['name']}: {c['name']}", said)
             if not ids:
                 continue
             row["ids"][k] = ids
@@ -109,18 +116,44 @@ def rows(r, lst):
     return out
 
 
+# chain 975 (uranium try 0: eight rows of the Companies table under the kind "Company of the niche"): a row the store
+# writes takes its kind from the opening words of its checked role
+KINDS = [
+    (r"^.{0,70}\b(?:grid operator|runs? (?:[A-Z][a-z]+'s|the) .{0,25}grid)\b", "Grid operator"),
+    (r"^.{0,60}\butility\b", "Utility"),
+    (r"^(?:Its .{0,40} )?(?:Holds|Owns|Keeps) (?:\w+ )?(?:the .{0,30} )?[\d.]+%|^Controls .{0,60}%", "Part owner"),
+    (r"^(?:Buys|Buyer)\b|^.{0,25}\bbuyer\b", "Buyer"),
+    (r"^.{0,60}\bsoftware\b", "Software maker"),
+    (r"^(?:Works on|Plans|Develops|Is developing|Is looking for|Finds|Has assembled|Selected by|Leads)\b|^.{0,40}\bdeveloper\b|^Development-stage", "Developer"),
+    (r"^(?:Produces|Mines|Enriches)\b|^.{0,45}\b(?:producer|miner)\b", "Producer"),
+    (r"^(?:Makes|Maker|Designs|Manufactures|Sells|Supplies|Supplier)\b|^.{0,45}\b(?:maker|supplier|exporter)\b", "Maker or supplier"),
+    (r"^(?:Builds|Has applied)\b", "Developer"),
+    (r"^(?:Runs|Operates|Owns|Holds|Its .{0,40} owns)\b|^.{0,45}\b(?:owner|operator)\b", "Owner or operator"),
+    (r"^(?:Provides|Pays|Brings|Leases|Offers|Installs|Drills|Handles)\b", "Service provider"),
+    (r"^(?:Invests|Finances|Lends)\b|^.{0,45}\b(?:fund|investor)\b", "Investor"),
+]
+
+
+def kind_of(role):
+    m = re.match(r"([A-Z][\w' -]{2,40}?(?: company| contractor| chain| trader| club| laboratory| manufacturer| exporter))\b", role or "")
+    return m.group(1) if m else next((k for pat, k in KINDS if re.search(pat, role or "", re.I)), "Other company")
+
+
 def owner_words(row):
     """The owner as one sentence for the company's line, "" when the line already names it or none applies."""
     if not row["owner"]:
         return ""
     head = "Backed by " if row["owner_as"] == "investors" else "Owned by "
-    return head + re.sub(r"^(?:owned|backed) by ", "", row["owner"].strip(), flags=re.I).rstrip(".") + "."
+    who = re.sub(r"^(?:owned|backed) by ", "", row["owner"].strip(), flags=re.I).rstrip(".")
+    return head + re.sub(r"^The (?=[A-Z][A-Za-z]* (?:government|state|family|public)\b|State of)", "the ", who) + "."
 
 
 def notes(r, lst):
     """(the block that heads the writer's notes, the rows). Registers the pages."""
     got, lines = rows(r, lst), []
     for x in got:
+        if not (x["role"] and x["status"]):      # chain 975: a company whose row could not be written is not asked for
+            continue
         parts = [x["name"], (x["status"] or "status not held") + (f" ({x['ticker']})" if x["ticker"] else "")]
         if x["role"]:
             parts.append(x["role"].rstrip(".") + (f" (as of {x['as_of']})" if x["as_of"] else ""))
@@ -132,12 +165,12 @@ def notes(r, lst):
     for p in lst.get("plants") or []:
         cell = p.get("owner")
         if checked(cell):
-            ids = _register(r, cell, f"{cell.get('publisher') or p['plant']}: {p['plant']}")
+            ids = _register(r, cell, f"{cell.get('publisher') or p['plant']}: {p['plant']}", f"{p['plant']} is owned by {cell['value']}")
             if ids:
                 lines.append(f"- plant: {p['plant']} | {cell.get('role', 'owner')}: {cell['value']} [{', '.join(ids)}]")
     if not lines:
         return "", []
-    return (f"The niche's companies ({len(got)}, from the store; every cell was read on the primary page it cites and checked there by a second reader). "
+    return (f"The niche's companies ({sum(1 for x in got if x['role'] and x['status'])}, from the store; every cell was read on the primary page it cites and checked there by a second reader). "
             "Where a line and a passage differ on a status, an owner or a latest round, the line stands; each company here has a row among the companies:\n"
             + "\n".join(lines)), got
 
@@ -194,7 +227,7 @@ def join(m2, got, corp_keys, log):
                 log(f"    store: {x['name']} has no row from the writer and no checked role or status; not written")
             continue
         log(f"    store: {x['name']} had no row from the writer; written from the store")
-        players.append(_with({"name": x["name"], "kind": x["kind"] or "Company of the niche", "metric": "Role in the niche", "value": "", "as_of": x["as_of"], "sources": []}, x))
+        players.append(_with({"name": x["name"], "kind": x["kind"] or kind_of(x["role"]), "metric": "Role in the niche", "value": "", "as_of": x["as_of"], "sources": []}, x))
     return dict(m2, incumbents=dict(m2["incumbents"], players=players))
 
 
@@ -242,7 +275,7 @@ def stand(players, got, corp_keys, log):
         if x["name"] in seen or not (x["role"] and x["status"]):
             continue
         log(f"    store: {x['name']}: its row, left out by the assembly's rules for unchecked cells, stands from the store")
-        q = {"name": x["name"], "kind": x["kind"] or "Company of the niche", "ticker": _symbol(x["ticker"]), "metric": "Role in the niche", "value": _value(x, ""),
+        q = {"name": x["name"], "kind": x["kind"] or kind_of(x["role"]), "ticker": _symbol(x["ticker"]), "metric": "Role in the niche", "value": _value(x, ""),
              "as_of": x["as_of"], "sources": _ids(x), "status": x["status"]}
         if x["status"] != "Public" and x["round"]:
             q["round"] = x["round"]

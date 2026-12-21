@@ -1,0 +1,31 @@
+{
+ "key": "tc",
+ "niche": "Time to connect new power plants to the grid",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c2.role",
+   "claim": "Electric Reliability Council of Texas, Inc. (ERCOT): what it does in the niche: Grid operator that every new power plant of 1 MW or more must go through to connect to its Texas grid: it does a first screening study of each project and coordinates the later studies, which the transmission companies do (as of 2026-01-14)",
+   "url": "https://interchange.puc.texas.gov/Documents/55999_204_1574413.PDF",
+   "said": "All newly proposed generation projects 1 MW and larger that connect to the ERCOT System are required to go through the ERCOT generation interconnection process ... ERCOT's Resource Integration Department performs feasibility studies (i.e., security screening studies) for each new generation project as required under 16 TAC § 25.198. The Resource Integration Department also coordinates subsequent studies by TSPs as the interconnection process progresses for each generation project."
+  },
+  {
+   "id": "c6.role",
+   "claim": "Avangrid: what it does in the niche: Energy company whose New England Clean Energy Connect is a direct current line from the Quebec-Maine border to Lewiston, Maine; in commercial operation since 16 January 2026, it brings 1,200 MW of hydropower to New England (as of 2026-01-16)",
+   "url": "https://media.wbur.org/wp/2026/01/AGR-NECEC-Completion.pdf",
+   "said": "1,200 MW of low-cost, baseload power is now connected to New England ... Avangrid, Inc., a leading energy company and member of the Iberdrola Group, announced today that the New England Clean Energy Connect (NECEC) project is complete and energized. ... The project’s commercial operation date is January 16, 2026. ... With the introduction of 1,200 MW of new hydropower ... high voltage direct current (HVDC) transmission line from the Quebec-Maine border to the new Merrill Road converter substation located in Lewiston"
+  },
+  {
+   "id": "c8.owner",
+   "claim": "GridStrong: its named investors include Congruent Ventures, Energize Capital and Engie Renewables North America, among others",
+   "url": "https://www.prnewswire.com/news-releases/gridstrong-secures-10m-in-seed-funding-to-automate-grid-compliance-and-reliability-302558254.html",
+   "said": "The $10 million round was led by Congruent Ventures with participation from Energize Capital, along with strategic investments from Engie Renewables North America and other major utilities."
+  },
+  {
+   "id": "c9.owner",
+   "claim": "Splight: its named investors include Blue Bear Capital and ZOMA Capital",
+   "url": "https://www.prnewswire.com/news-releases/splight-raises-12-4m-to-expand-transmission-capacity-with-machine-learning-amid-surging-demand-from-data-centers-and-utilities-302538185.html",
+   "said": "today announced a $12.4 million SAFE funding round led by Blue Bear Capital, with participation from ZOMA Capital."
+  }
+ ]
+}

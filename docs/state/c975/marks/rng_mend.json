@@ -1,0 +1,86 @@
+{
+ "by": "second reader, rng mend",
+ "day": "2026-12-21",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": "Right for the end of 2025, as the claim dates it; since then Clean Energy's release of 4 June 2026 says the sixth plant, East Valley Cattle in Idaho, is completed and producing."
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": "Clean Energy's 10-Q for 30 September 2026 still says the company and bp each own 50%."
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.owner": {
+   "mark": "right",
+   "why": "Chevron's later 10-K, for 2025, still names CalBioGas Hilmar LLC among its investments."
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.owner": {
+   "mark": "right",
+   "why": "The page is from 2021; a financing release of 29 June 2026 still names ERA Partners as Novilla's sponsor."
+  },
+  "c7.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.round": {
+   "mark": "right",
+   "why": "Viridi's news page has a later deal, HASI's structured equity investment of 11 March 2026, but it says that money went into the Marathon project, not into the company."
+  },
+  "c10.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.role": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

@@ -44,7 +44,7 @@
    },
    "round": null,
    "gaps": [
-    "round: PJM is a nonstock company whose members do not buy their interests (its 2025 financial report and its July 2024 court disclosure), so it has raised no equity; none of the kinds a private company may give fits it"
+    "round: PJM is a nonstock company whose members do not buy their interests (its 2025 financial report and its July 2024 court disclosure), so there is no equity round to give, and none of the kinds a private company may give fits it"
    ],
    "leads": [
     {
@@ -193,7 +193,21 @@
     "why": "nonprofit"
    },
    "gaps": [],
-   "leads": []
+   "leads": [],
+   "role": {
+    "value": "Grid operator that every new power plant of 1 MW or more must go through to connect to its Texas grid: it does a first screening study of each project and coordinates the later studies, which the transmission companies do",
+    "pages": [
+     "https://interchange.puc.texas.gov/Documents/55999_204_1574413.PDF"
+    ],
+    "said": "All newly proposed generation projects 1 MW and larger that connect to the ERCOT System are required to go through the ERCOT generation interconnection process ... ERCOT's Resource Integration Department performs feasibility studies (i.e., security screening studies) for each new generation project as required under 16 TAC § 25.198. The Resource Integration Department also coordinates subsequent studies by TSPs as the interconnection process progresses for each generation project.",
+    "publisher": "ERCOT (its 2025 Operations Report and Plan, filed with the Public Utility Commission of Texas on 14 January 2026)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_mend",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-01-14"
+   }
   },
   {
    "name": "California ISO",
@@ -201,9 +215,9 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "status: no try states it",
-    "round: no try states the status, so whether a round applies is not known",
-    "owner: no try's row names the owner in a form the list reads"
+    "status: the same body as the store's row California Independent System Operator Corporation (CAISO), whose cells are filled and checked: this row is a duplicate",
+    "owner: the same body as the store's row California Independent System Operator Corporation (CAISO), whose cells are filled and checked: this row is a duplicate",
+    "round: the same body as the store's row California Independent System Operator Corporation (CAISO), whose cells are filled and checked: this row is a duplicate"
    ],
    "leads": []
   },
@@ -226,8 +240,8 @@
    },
    "round": null,
    "gaps": [
-    "status: the second reader marked what was found wrong: The page calls Tapestry a current project of X and never a company or a subsidiary; Tapestry's own site (tapestryenergy.com, read today) says it is 'a group within Google', so it is an in-house group, not a subsidiary.",
-    "round: not found on a primary page"
+    "status: its own site (tapestryenergy.com) says it is 'a group within Google', so it is an in-house group and not a company: none of the statuses fits it",
+    "round: an in-house group of Google raises no equity of its own; no page says so in those words"
    ],
    "leads": [
     {
@@ -270,8 +284,8 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "owner: its own site and releases name its founders and management, not its owners",
-    "round: no equity round on its site, on PR Newswire or in the Department of Energy's release"
+    "owner: the same pages name no owner; the 2022 testimony says only 'a company with Texas-based financial backing'",
+    "round: no equity round on the same pages or on PR Newswire"
    ],
    "leads": [
     {
@@ -456,7 +470,21 @@
     "why": "subsidiary"
    },
    "gaps": [],
-   "leads": []
+   "leads": [],
+   "role": {
+    "value": "Energy company whose New England Clean Energy Connect is a direct current line from the Quebec-Maine border to Lewiston, Maine; in commercial operation since 16 January 2026, it brings 1,200 MW of hydropower to New England",
+    "pages": [
+     "https://media.wbur.org/wp/2026/01/AGR-NECEC-Completion.pdf"
+    ],
+    "said": "1,200 MW of low-cost, baseload power is now connected to New England ... Avangrid, Inc., a leading energy company and member of the Iberdrola Group, announced today that the New England Clean Energy Connect (NECEC) project is complete and energized. ... The project’s commercial operation date is January 16, 2026. ... With the introduction of 1,200 MW of new hydropower ... high voltage direct current (HVDC) transmission line from the Quebec-Maine border to the new Merrill Road converter substation located in Lewiston",
+    "publisher": "Avangrid (its own release of 16 January 2026, the PDF as posted by WBUR)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_mend",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-01-16"
+   }
   },
   {
    "name": "Pearl Street Technologies",
@@ -792,7 +820,7 @@
    "round": null,
    "gaps": [
     "owner: the same pages name no owner and no investor",
-    "round: the same pages give no equity round; the only funding they name is a matching grant of USD 45 million from the U.S. Department of Energy, which is not equity"
+    "round: the same pages give no equity round, only a federal grant, which is not equity"
    ],
    "leads": [
     {
@@ -1504,7 +1532,20 @@
      "day": "2026-12-21"
     }
    },
-   "owner": null,
+   "owner": {
+    "value": "Congruent Ventures, Energize Capital and Engie Renewables North America, among others",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/gridstrong-secures-10m-in-seed-funding-to-automate-grid-compliance-and-reliability-302558254.html"
+    ],
+    "said": "The $10 million round was led by Congruent Ventures with participation from Energize Capital, along with strategic investments from Engie Renewables North America and other major utilities.",
+    "publisher": "GridStrong (its release on PR Newswire, 17 September 2025)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_mend",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
    "round": {
     "value": "seed, USD 10 million",
     "pages": [
@@ -1523,9 +1564,7 @@
     "investors": "",
     "class": "equity round"
    },
-   "gaps": [
-    "owner: its site (home, about) and the head of its release on PR Newswire name no investor; the release's own address was not found while the search allowance was spent"
-   ],
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "Engineering firm with its own software platform that prepares the models, stability studies and compliance records a plant needs from its connection request to operation",
@@ -1557,7 +1596,20 @@
      "day": "2026-12-21"
     }
    },
-   "owner": null,
+   "owner": {
+    "value": "Blue Bear Capital and ZOMA Capital",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/splight-raises-12-4m-to-expand-transmission-capacity-with-machine-learning-amid-surging-demand-from-data-centers-and-utilities-302538185.html"
+    ],
+    "said": "today announced a $12.4 million SAFE funding round led by Blue Bear Capital, with participation from ZOMA Capital.",
+    "publisher": "Splight (its release on PR Newswire, 26 August 2025)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_mend",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
    "round": {
     "value": "funding round, USD 12.4 million",
     "pages": [
@@ -1576,9 +1628,7 @@
     "investors": "",
     "class": "equity round"
    },
-   "gaps": [
-    "owner: its site and the head of its release on PR Newswire name no investor; the release's own address was not found while the search allowance was spent"
-   ],
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "Sells a control system that watches the grid in real time and adjusts connected plants or loads when conditions change, so existing lines can carry more; it runs on more than 4 GW of plants, and the company now focuses on North America",
@@ -1598,17 +1648,15 @@
  ],
  "plants": [],
  "gaps": [
-  "PJM Interconnection, L.L.C.: round: PJM is a nonstock company whose members do not buy their interests (its 2025 financial report and its July 2024 court disclosure), so it has raised no equity; none of the kinds a private company may give fits it",
-  "California ISO: status: no try states it",
-  "California ISO: round: no try states the status, so whether a round applies is not known",
-  "California ISO: owner: no try's row names the owner in a form the list reads",
-  "Tapestry: status: the second reader marked what was found wrong: The page calls Tapestry a current project of X and never a company or a subsidiary; Tapestry's own site (tapestryenergy.com, read today) says it is 'a group within Google', so it is an in-house group, not a subsidiary.",
-  "Tapestry: round: not found on a primary page",
-  "Grid United: owner: its own site and releases name its founders and management, not its owners",
-  "Grid United: round: no equity round on its site, on PR Newswire or in the Department of Energy's release",
+  "PJM Interconnection, L.L.C.: round: PJM is a nonstock company whose members do not buy their interests (its 2025 financial report and its July 2024 court disclosure), so there is no equity round to give, and none of the kinds a private company may give fits it",
+  "California ISO: status: the same body as the store's row California Independent System Operator Corporation (CAISO), whose cells are filled and checked: this row is a duplicate",
+  "California ISO: owner: the same body as the store's row California Independent System Operator Corporation (CAISO), whose cells are filled and checked: this row is a duplicate",
+  "California ISO: round: the same body as the store's row California Independent System Operator Corporation (CAISO), whose cells are filled and checked: this row is a duplicate",
+  "Tapestry: status: its own site (tapestryenergy.com) says it is 'a group within Google', so it is an in-house group and not a company: none of the statuses fits it",
+  "Tapestry: round: an in-house group of Google raises no equity of its own; no page says so in those words",
+  "Grid United: owner: the same pages name no owner; the 2022 testimony says only 'a company with Texas-based financial backing'",
+  "Grid United: round: no equity round on the same pages or on PR Newswire",
   "GridUnity: owner: the same pages name no owner and no investor",
-  "GridUnity: round: the same pages give no equity round; the only funding they name is a matching grant of USD 45 million from the U.S. Department of Energy, which is not equity",
-  "GridStrong: owner: its site (home, about) and the head of its release on PR Newswire name no investor; the release's own address was not found while the search allowance was spent",
-  "Splight: owner: its site and the head of its release on PR Newswire name no investor; the release's own address was not found while the search allowance was spent"
+  "GridUnity: round: the same pages give no equity round, only a federal grant, which is not equity"
  ]
 }

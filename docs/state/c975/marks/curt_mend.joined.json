@@ -1,0 +1,54 @@
+{
+ "by": "second reader, curt_mend",
+ "day": "2026-12-21",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.owner": {
+   "mark": "wrong",
+   "why": "The page says SIP \"has built businesses\" and today \"operate[s] two such businesses, Everyday Electric and Verrus\"; it never says SIP owns the company, and the company's own launch release of 9 May 2024 calls SIP the \"majority owner\", so a plain \"is owned by\" hides that other holders exist: say majority owner, from that release."
+  },
+  "c8.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.role": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

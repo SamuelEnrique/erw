@@ -38,17 +38,14 @@
 - on 2026-01: The West-Wide Governance Pathways Launch Committee incorporated the Regional Organization for Western Energy (ROWE) in Delaware and appointed a temporary formation board.
   - page: https://www.caiso.com/documents/decision-on-regional-organization-for-western-energy-loan-guarantee-for-start-up-funding-memo-apr-2026.pdf
   - the reader: wrong: The memo dates only the incorporation in Delaware to January 2026; it lists the appointment of the temporary formation board without a date, so the page does not put it in January (and CAISO's release of 1 May 2026 says ROWE was incorporated 'last year').
+- Everyday Electric: is owned by Sidewalk Infrastructure Partners (SIP), which built it and counts it among its companies
+  - page: https://sidewalkinfra.com/companies
+  - the reader: wrong: The page says SIP "has built businesses" and today "operate[s] two such businesses, Everyday Electric and Verrus"; it never says SIP owns the company, and the company's own launch release of 9 May 2024 calls SIP the "majority owner", so a plain "is owned by" hides that other holders exist: say majority owner, from that release.
 
 ## Cells the store has empty
 
-- **Pacific Gas and Electric Company**: role
-- **Arevon Energy**: role, owner, round
-- **Google**: role
+- **Arevon Energy**: owner, round
 - **Black Hills Corp.**: role, status, owner, round
-- **Bright Horizon Energy Corporation (formerly Black Hills Corporation; EDGAR CIK 1130464)**: role
-- **MCE**: role
-- **Renew Home**: role
-- **Tyba**: role
 - event 2026-11-17: Avantus signed year power purchase agreements with Pacific Gas and Electric Company for Buttonbush 1A and 1B, providing of solar generation and of battery stora: not read first-hand
 - event 2026-10-01: CAISO and SPP filed a joint report with the Federal Energy Regulatory Commission (FERC) on the seams between their Western markets, with near-term objectives on: not read first-hand
 - event 2026-07-14: Avantus and Clean Power Alliance signed a 20-year power purchase agreement for the Rexford 2 solar-plus-storage project in Tulare County, California, covering 2: not read first-hand

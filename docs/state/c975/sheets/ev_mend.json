@@ -1,0 +1,73 @@
+{
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "EVgo: what it does in the niche: Runs public fast charging, with more than 1,200 locations in 47 states. Of its 5,530 stalls in operation at the end of September 2026, it owns and operates 4,020 public ones and 120 for autonomous fleets; the other 1,390 were built with partners for their customers and are serviced through its network. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000032/exhibit991evgoearningsrele.htm",
+   "said": "EVgo public network1 4,020 3,570 13% EVgo AV network2 120 140 (14)% EVgo eXtend™ 3 1,390 880 58% Total stalls in operation 5,530 ... 1 Stalls at publicly available charging stations that we own and operate on our network. 2 Stalls at charging stations that we own and operate on our network that are only available to AV fleet customers. 3 Stalls at eXtend sites are EV charging stations built via partnerships for use by their customers with assets serviced through, and often cobranded with, our national network. ... With more than 1,200 fast charging locations across 47 states"
+  },
+  {
+   "id": "c2.owner",
+   "claim": "Electric Era Technologies, Inc.: its named investors include Blackhorn Ventures",
+   "url": "https://www.blackhornvc.com/portfolio",
+   "said": "Companies in the Blackhorn portfolio are at the forefront of developing digital infrastructure ... Electric Era Electric Era engineers and manufactures AI-driven high-power storage systems for EV fast charging stations."
+  },
+  {
+   "id": "c2.round",
+   "claim": "Electric Era Technologies, Inc.: its latest funding round is debt with warrants, reported on Form D, USD 8,879,990 sold of USD 15,000,000 offered, 2025-08-08, from not named on the form",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823119/000182311925000002/xslFormDX01/primary_doc.xml",
+   "said": "Name of Issuer Electric Era Technologies, Inc. ... Date of First Sale 2025-08-08 ... X Debt Tenant-in-Common Securities X Option, Warrant or Other Right to Acquire Another Security ... Total Offering Amount $15,000,000 USD or Indefinite Total Amount Sold $8,879,990 USD"
+  },
+  {
+   "id": "c3.status",
+   "claim": "BTC Power: is Subsidiary, today",
+   "url": "https://btcpower.com/whistleblowing/",
+   "said": "BTC POWER is part of the E.ON group and utilizes the E.ON Whistleblowing protocols"
+  },
+  {
+   "id": "c3.owner",
+   "claim": "BTC Power: is owned by E.ON",
+   "url": "https://btcpower.com/whistleblowing/",
+   "said": "BTC POWER is part of the E.ON group and utilizes the E.ON Whistleblowing protocols"
+  },
+  {
+   "id": "c4.owner",
+   "claim": "bp pulse: is owned by bp",
+   "url": "https://www.prnewswire.com/news-releases/bp-signs-deal-with-simon-to-expand-ultra-fast-ev-charging-network-in-us-302193822.html",
+   "said": "bp pulse is bp's electric vehicle (EV) charging business."
+  },
+  {
+   "id": "c5.role",
+   "claim": "Blink Charging: what it does in the niche: Provides, owns and operates EV charging equipment, made for it by contract manufacturers since January 2026, and is investing in DC fast charging; its energy management platform runs at 52 sites it owns. (as of 2026-11-05)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1429764/000149315226050225/ex99-1.htm",
+   "said": "Expanded EnergyConnectTM deployment to 52 Blink-owned sites ... a leading global owner, operator, and provider of electric vehicle (EV) charging equipment and energy management solutions ... Following the completion of its transition to contract manufacturing in January 2026 ... Blink continues to invest in high-quality DC fast charging infrastructure and energy management solutions, such as the EnergyConnect platform."
+  },
+  {
+   "id": "c6.owner",
+   "claim": "EnviroSpark: its named investors include funds advised by Basalt Infrastructure Partners LLP (investment of May 2024) and Ultra Capital (led its 2022 funding round)",
+   "url": "https://www.prnewswire.com/news-releases/ev-charging-company-envirospark-secures-50-million-investment-from-basalt-infrastructure-partners-302134720.html",
+   "said": "EnviroSpark Energy Solutions (\"EnviroSpark\" or the \"Company\") announced it has secured a $50 million investment by funds advised by Basalt Infrastructure Partners LLP (\"Basalt\") ... Building upon the momentum of its $15M funding round led by Ultra Capital in 2022"
+  },
+  {
+   "id": "c6.round",
+   "claim": "EnviroSpark: its latest funding round is equity offering reported on Form D by EnviroSpark Holdings, Inc., USD 3,013,128 sold of USD 11,500,000 offered, 2026-03-26, from not named on the form",
+   "url": "https://www.sec.gov/Archives/edgar/data/1909649/000190964926000001/xslFormDX01/primary_doc.xml",
+   "said": "Name of Issuer EnviroSpark Holdings, Inc. ... Date of First Sale 2026-03-26 ... X Equity ... Total Offering Amount $11,500,000 USD or Indefinite Total Amount Sold $3,013,128 USD"
+  },
+  {
+   "id": "c8.status",
+   "claim": "Gravity: is Private, today",
+   "url": "https://www.gv.com/portfolio",
+   "said": "GV Portfolio ... Gravity Website Investors Erik Nordlander"
+  },
+  {
+   "id": "c8.owner",
+   "claim": "Gravity: its named investors include GV (the Gravity on its portfolio page links to gravitytechnologies.com)",
+   "url": "https://www.gv.com/portfolio",
+   "said": "GV Portfolio ... Gravity Website Investors Erik Nordlander"
+  }
+ ]
+}
