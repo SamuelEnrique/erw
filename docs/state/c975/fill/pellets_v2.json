@@ -37,13 +37,13 @@
     "as": "investors"
    },
    "round": {
-    "date": "2024-12",
-    "kind": "New equity on leaving Chapter 11",
-    "amount": "USD 250 million",
-    "investors": "a group of the company's creditors, which backstopped it",
-    "url": "https://www.davispolk.com/experience/enviva-emerges-chapter-11",
-    "said": "December 9, 2024 ... Davis Polk advised an ad hoc group of creditors in connection with the successful restructuring of Enviva Inc. and certain of its affiliates. In addition, members of the ad hoc group backstopped a $500 million debtor-in-possession (DIP) financing and a $250 million new-money equity financing.",
-    "publisher": "Davis Polk, counsel to the creditors who backstopped the financing"
+    "date": "2024-12-06",
+    "kind": "Rights offering of new common stock on leaving Chapter 11",
+    "amount": "35,834,243 new shares issued, of which Lightship Capital III LP bought 13,070,810 at USD 7.06 a share, USD 92.3 million in all for its part",
+    "investors": "Lightship Capital III LP, a fund vehicle of American Industrial Partners, among others",
+    "url": "https://www.sec.gov/Archives/edgar/data/1592057/000110465924128584/tm2430857d1_sc13d.htm",
+    "said": "on December 6, 2024 (the \"Effective Date\"), the Plan became effective ... the Issuer issued an aggregate of 35,834,243 shares of New Common Stock pursuant to the terms of the Rights Offering procedures as filed with the Plan. On the Effective Date, Lightship III purchased an aggregate of 13,070,810 shares of New Common Stock pursuant to its Funding Commitments at a purchase price of $7.06 per share for an aggregate total cash consideration of $92.3 million.",
+    "publisher": "Lightship Capital III LP, Schedule 13D (SEC filing)"
    },
    "not_found": {
     "status": "the store holds this cell; not one to mend"
@@ -453,23 +453,23 @@
   },
   {
    "gap": "",
-   "date": "2026-04-22",
-   "what": "US trade figures for 2025 put wood pellet exports at 10,091,308,888 kilograms, about 10 million tonnes, worth USD 1,934,340,483; the United Kingdom took 7,343,295,153 kilograms, more than 7 in every 10 tonnes, Japan 977,777,998 and Denmark 690,892,263.",
+   "date": "2025-12",
+   "what": "UK customs counted 7,230,934,669 kilograms of wood pellets from the United States in 2025, about 7 million tonnes, worth GBP 1,322,268,444.",
    "kind": "record or published count",
-   "parties": "US government trade returns, published by the United Nations",
+   "parties": "HM Revenue and Customs",
    "law": "",
    "rank": 1,
-   "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=842&period=2025&cmdCode=440131&flowCode=X&motCode=0&partner2Code=0",
-   "title": "UN Comtrade: US exports of wood pellets (HS 440131) by destination, 2025 (partner codes: 0 all countries, 208 Denmark, 392 Japan, 826 United Kingdom)",
-   "said": "\"partnerCode\": 0, ... \"netWgt\": 10091308888 ... \"primaryValue\": 1934340483 ... \"partnerCode\": 208, ... \"netWgt\": 690892263 ... \"partnerCode\": 392, ... \"netWgt\": 977777998 ... \"partnerCode\": 826, ... \"netWgt\": 7343295153",
-   "publisher": "United Nations Statistics Division (UN Comtrade), from US returns",
+   "url": "https://api.uktradeinfo.com/OTS?$apply=filter(CommodityId%20eq%2044013100%20and%20FlowTypeId%20eq%203%20and%20CountryId%20eq%20400%20and%20MonthId%20ge%20202501%20and%20MonthId%20le%20202512)/groupby((CountryId),aggregate(NetMass%20with%20sum%20as%20NetMass,Value%20with%20sum%20as%20Value))",
+   "title": "UK overseas trade statistics: imports of wood pellets (code 44013100) from the United States (country 400), January to December 2025",
+   "said": "\"CountryId\": 400, \"Value\": 1322268444 ... \"NetMass\": 7230934669",
+   "publisher": "HM Revenue and Customs (UK Trade Info)",
    "state": {
     "is": "final",
-    "date": "2026-04-28",
-    "what": "The 2025 figures were first released on 22 April 2026 and last revised on 28 April 2026.",
-    "url": "https://comtradeapi.un.org/public/v1/getDA/C/A/HS?reporterCode=842&period=2025",
-    "said": "\"firstReleased\": \"2026-04-22T01:49:58.5566667\", \"lastReleased\": \"2026-04-28T08:40:02.06\"",
-    "publisher": "United Nations Statistics Division (UN Comtrade)"
+    "date": "2025-12",
+    "what": "The count covers the whole of 2025.",
+    "url": "https://api.uktradeinfo.com/OTS?$apply=filter(CommodityId%20eq%2044013100%20and%20FlowTypeId%20eq%203%20and%20CountryId%20eq%20400%20and%20MonthId%20ge%20202501%20and%20MonthId%20le%20202512)/groupby((CountryId),aggregate(NetMass%20with%20sum%20as%20NetMass,Value%20with%20sum%20as%20Value))",
+    "said": "\"CountryId\": 400, \"Value\": 1322268444 ... \"NetMass\": 7230934669",
+    "publisher": "HM Revenue and Customs (UK Trade Info)"
    }
   },
   {
@@ -495,6 +495,10 @@
   }
  ],
  "permission": [
+  {
+   "url": "https://comtradeplus.un.org/",
+   "why": "UN Comtrade (also comtrade.un.org): its terms ask permission for re-use of its data; it would give US exports of wood pellets by destination country, by year and month, in kilograms and dollars"
+  },
   {
    "url": "https://www.businesswire.com/news/home/20241206254913/en/",
    "why": "the robots file did not answer (timeout, three tries): Enviva's own release on leaving Chapter 11, with its USD 250 million equity rights offering"

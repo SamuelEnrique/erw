@@ -1,0 +1,55 @@
+{
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.round",
+   "claim": "Terawatt Infrastructure: its latest funding round is capital raise, more than USD 1 billion, 2022-09-13",
+   "url": "https://vision-ridge.com/news/",
+   "said": "09/13/22 Business Wire TeraWatt Raises Over $1 Billion to Scale Commercial EV Charging Centers Across America"
+  },
+  {
+   "id": "c2.role",
+   "claim": "WattUp USA: what it does in the niche: Installs and runs ultra-fast public charging with battery storage on site at shopping centers, grocery stores, restaurants and convenience stores, at no upfront cost to the property owner. (as of 2026-03-12)",
+   "url": "https://wattupusa.com/press-release",
+   "said": "WattUp USA installs ultra-fast DC fast charging stations at shopping centers, grocery stores, restaurants, convenience stores, and mixed-use developments ... What sets the platform apart is the integration of onsite battery storage with the fast chargers. ... Property owners participate at no upfront cost. WattUp USA takes on the full project scope with a turnkey solution including site evaluation, engineering, permitting, utility coordination, equipment procurement, construction, and ongoing operations"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-11-02: LS Power Equity Advisors, which owns about 56% of EVgo's voting securities, made a non-binding offer to take EVgo private: USD 2.00 a share in cash for the Class A shares it does not own, 59% above the closing price of 30 October 2026, and only if a special committee of independent directors recommends it.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000027/lspower-proposalletter.htm",
+   "said": "submit this proposal to acquire all of the outstanding shares of Class A common stock of EVgo Inc. (the \"Company\") that are not owned by us for a purchase price of $2.00 per share in cash ... as of October 30, 2026 and a 59% premium to the closing price on the same date. ... representing approximately 56% of the outstanding voting securities of the Company. ... We will not move forward with our Proposal unless it is recommended to the Company's Board of Directors by such special committee ... This Proposal is a non-binding expression of interest only"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"LS Power Equity Advisors, which owns about 56% of EVgo's voting securities, made a non-binding offer to take EVgo private: USD 2.00 a share in cash for the Class A shares it does not own, 59% above the closing price of 30 October 2026, and only if a special committee of independent directors recommends it.\" is still open as of 2026-11-09: EVgo's board had set up a special committee of independent directors to review the offer of USD 2.00 a share, and no decision had been made on the answer.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000032/exhibit991evgoearningsrele.htm",
+   "said": "for $2.00 per share cash consideration. The Board has established a special committee composed of independent and disinterested directors to review and evaluate the Proposal. ... No decisions have been made with respect to EVgo's response to the Proposal."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-03-12: WattUp USA announced a structured capital facility of at least USD 130 million, arranged by Founders First Advisory, to put fast chargers with battery storage at 100 commercial sites in its first phase.",
+   "url": "https://wattupusa.com/press-release",
+   "said": "On March 12, 2026, WattUp USA announced a minimum $130 million structured capital facility arranged by Founders First Advisory, positioning the company to deploy charging infrastructure at 100 commercial sites in its first phase of expansion. ... the integration of onsite battery storage with the fast chargers"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"WattUp USA announced a structured capital facility of at least USD 130 million, arranged by Founders First Advisory, to put fast chargers with battery storage at 100 commercial sites in its first phase.\" is still open as of 2026-12-21: WattUp USA listed sites under construction in Southern California, among them Fontana with 12 bays and Gardena with 16.",
+   "url": "https://wattupusa.com/about",
+   "said": "Fontana San Bernardino County310kW Ultra Fast Charging12 charging baysUnder construction Gardena Los Angeles County310kW Ultra Fast Charging16 charging baysUnder construction"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-02-03: Mitra EV, which leases electric vehicles to commercial fleets and runs shared fast charging hubs for them, announced a USD 27 million financing: equity led by Ultra Capital and a credit facility from S2G Investments.",
+   "url": "https://www.vcaonline.com/news/2026020305/mitra-ev-raises-27-million-to-scale-capital-efficient-fleet-electrification/",
+   "said": "LOS ANGELES, February 3, 2026-- Mitra EV, a commercial fleet electrification platform ... today announced a $27 million financing including equity funding from lead investor Ultra Capital and a credit facility from S2G Investments. ... By combining no-upfront-cost EV leasing of vehicles ... and access to a growing network of shared DC fast-charging hubs"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Mitra EV, which leases electric vehicles to commercial fleets and runs shared fast charging hubs for them, announced a USD 27 million financing: equity led by Ultra Capital and a credit facility from S2G Investments.\" is done, and nothing later changed it: The credit facility is Mitra EV's first institutional debt; Ultra Capital had led its USD 5 million seed round in 2023.",
+   "url": "https://www.vcaonline.com/news/2026020305/mitra-ev-raises-27-million-to-scale-capital-efficient-fleet-electrification/",
+   "said": "The financing includes both equity and Mitra's first institutional debt facility ... Ultra Capital first invested in Mitra EV in 2023, leading a $5 million seed round."
+  }
+ ]
+}

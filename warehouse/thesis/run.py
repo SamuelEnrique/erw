@@ -1780,13 +1780,17 @@ def lead_of_rows(rounds, log):
         who = x["investors"] if isinstance(x["investors"], str) and not re.search(r"not (?:named|disclosed|stated)|none named", x["investors"]) else ""
         who = f", from {who}" if who and len(who) <= 90 else ""
         kind = re.sub(r"\s*\(.*?\)", "", str(x["kind"])).split(":")[0].split(",")[0].strip()
-        return (f"The largest {name.split(',')[0]} below{', w' + name.split(', w', 1)[1] if ', w' in name else ''} is {x['company']}{"'" if x['company'].endswith('s') else "'s"}: {kind if kind[:6] in ('Series',) or kind.isupper() else kind[:1].lower() + kind[1:]}, "
+        # chain 975 (both renewable gas readers: "the largest deal" of USD 180 million above a row of no stated amount, USD 400 million)
+        silent = " with its amount stated" if any(not isinstance(y.get("amount"), str) or not usd_amounts(y["amount"]) for y in rounds) else ""
+        if re.match(r"(?:acquisition|purchase) of (?:the|its|a|an) ", kind) or re.match(r"acquisition\b", kind, re.I):      # "Tallgrass Energy's crude oil business': acquisition ..., from Enbridge"
+            return (f"The largest {name.split(',')[0]} below{silent} is the acquisition of {x['company']}{who.replace(', from ', ' by ')}, {amount} in {when}.", x)
+        return (f"The largest {name.split(',')[0]} below{silent}{', w' + name.split(', w', 1)[1] if ', w' in name else ''} is {x['company']}{"'" if x['company'].endswith('s') else "'s"}: {kind if kind[:6] in ('Series',) or kind.isupper() else kind[:1].lower() + kind[1:]}, "
                 f"{amount} in {when}{who}.", x)
     dated = [x for x in rounds if isinstance(x.get("amount"), str) and isinstance(x.get("date"), str)]
     not_yet = re.compile(r"\b(?:letters? of (?:interest|intent)|no loan signed|conditional|proposed|potential|not closed|offer to)\b", re.I)
     waits = [x for x in dated if not_yet.search(str(x["kind"]))]
     dated = [x for x in dated if x not in waits]
-    payer = re.compile(r"\b(?:loan guarantees?|grants?|awards?|cost-shared?|DOE|US ?DA|Department of|federal|government|Export-Import Bank)\b")
+    payer = re.compile(r"\b(?:loan guarantees?|grants?|awards?|cost-shared?|JBIC|Japan Bank for International Cooperation|DOE|US ?DA|Department of|federal|government|Export-Import Bank)\b")
     public = [x for x in dated if not re.search(r"\b(?:amended|reduced|cut)\b", str(x["kind"]), re.I) and payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}")]
     replaced = re.compile(r"\b(?:refinanc\w*|amend\w*|redemption|redeem\w*|repurchase|repay\w*)\b", re.I)
     private = [x for x in dated if x not in public and not replaced.search(str(x["kind"])) and (tb.VENTURE.search(str(x["kind"])) or re.search(r"\b(?:private placement|equity (?:round|investment)|growth investment)\b", str(x["kind"]), re.I))]
@@ -3693,6 +3697,34 @@ def high_inside_year(text, s, log, where):
     return f"{text} {month}, at {val}{' ' + unit if unit else ''}, was the highest of any month from {first} to {last}.".strip()
 
 
+def year_so_far(title, fact, s, log, where):
+    """Chain 975 (both curtailment readers: "the share curtailed fell from a year before", October alone, above ten months
+    that rose): a monthly series whose year so far runs the other way from its latest month says both, in the title and
+    the Fact."""
+    if str(s.get("freq", "")).lower() not in ("p1m", "monthly", "m"):
+        return title, fact
+    pts = {str(p[0])[:7]: float(p[1]) for p in s.get("points") or [] if p[1] is not None}
+    if not pts:
+        return title, fact
+    y, m = int(max(pts)[:4]), int(max(pts)[5:7])
+    this = [pts.get(f"{y}-{i:02d}") for i in range(1, m + 1)]
+    then = [pts.get(f"{y - 1}-{i:02d}") for i in range(1, m + 1)]
+    if m < 3 or None in this or None in then or not sum(then) or not then[-1]:
+        return title, fact
+    month, year = this[-1] / then[-1] - 1, sum(this) / sum(then) - 1
+    if month * year >= 0 or abs(month) < 0.01 or abs(year) < 0.01 or re.search(r"\bso far\b|\bJanuary to\b", title):
+        return title, fact
+    way = "higher" if year > 0 else "lower"
+    span = f"January to {MONTHS[m - 1]}"
+    pct = clean(s["unit"]).lower() in ("pct", "percent", "%")
+    if not re.search(r"\bJanuary to\b", fact):
+        a, b = sum(this) / m, sum(then) / m
+        fact = fact.rstrip() + (f" The average of the months from {span} {y} was {a:,.1f}%, against {b:,.1f}% in the same months of {y - 1}." if pct
+                                else f" Over {span} {y} it was {abs(year) * 100:,.0f}% {way} than in the same months of {y - 1}.")
+    log(f"    {where}: {MONTHS[m - 1]} and the year so far run opposite ways ({month:+.0%}, {year:+.0%}); both are told")
+    return f"{title.rstrip('.')}, though {way} over {span}", fact
+
+
 def title_direction(title, s, log=None, where=""):
     """Chain 825 (session 15201; the verdicts of rounds 5 and 6 flagged titles that say rising over figures that fell, and
     run b8277f's "ticks up" stood over a series read again at 94 and 94): a drawn trend's title that says its subject
@@ -3724,6 +3756,15 @@ def title_direction(title, s, log=None, where=""):
     if span_ and annual_ and str(last[0])[:4].isdigit():
         y0 = int(span_.group(2)) if span_.group(2) else int(str(last[0])[:4]) - (5 if span_.group(1) == "five years" else 10)
         prev = next((p for p in pts if str(p[0])[:4] == str(y0)), prev)
+    # chain 975 (crude try 1: "net imports dipped below zero in April 2026, then rose", true of the weeks drawn, written again
+    # as "fell in the report of 11 December 2026"): a title that says what came after a month it names is read from there
+    then_ = re.search(r"\bin (" + "|".join(MONTHS) + r") (20\d\d)\b.*\b(?:then|since)\b(.*)", title)
+    if then_:
+        key_ = f"{then_.group(2)}-{MONTHS.index(then_.group(1)) + 1:02d}"
+        there = [p for p in pts[:-1] if str(p[0])[:7] == key_]
+        if there:
+            falls = bool(re.search(r"\b(?:fell|fallen|dropped|declined|eased|down)\b", then_.group(3)))
+            prev = (max if falls else min)(there, key=lambda p: float(p[1]))
     d = float(last[1]) - float(prev[1])
     up, down = bool(_UP.search(title)), bool(_DOWN.search(title))
     flat = abs(d) <= 1e-9 * max(1.0, abs(float(prev[1])))
@@ -3806,7 +3847,7 @@ def title_direction(title, s, log=None, where=""):
     what = re.sub(r"\s*\([^)]*\)$", "", what).strip()      # chain 825: the unit is the chart's, not the title's
     # chain 975 (uranium and pellets try 0: "... bought by US reactor owners and operators in the year fell in 2025",
     # "Utility wood pellets made in the US in the month was higher"): the title's own month or year stands at its end
-    what = re.sub(r" in the (?:month|year)$", "", what).strip()
+    what = re.sub(r" in the (?:month|year)$|, (?:weekly|monthly|yearly)$", "", what).strip()
     be_ = "were" if re.match(r"(?:[A-Za-z-]+ ){0,4}?(?:pellets|services|exports|imports|projects|requests|deliveries|sales|purchases|prices)\b", what) else "was"
     # chain 845 (a reader of nuclear try 4: "... approved in total held level in 2025" is not an English sentence)
     verb = "did not change" if flat else ("rose" if d > 0 else "fell")
@@ -3826,7 +3867,8 @@ def title_direction(title, s, log=None, where=""):
     year = (str(last[0])[:4] if annual else day_words(str(last[0])[:10]) if on_day
             else day_words(str(last[0])[:10]).split(" ", 1)[-1] if monthly and re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(last[0])[:10]) else str(last[0]))
     if on_day:      # chain 825 (run 53088e: "fell in 19 June 2026"): a report's day is "in the report of", against the one before
-        new = f"{what[:1].upper() + what[1:]} {verb} in the report of {year}" if what else title
+        weeks_ = len(pts) >= 3 and (dt.date.fromisoformat(str(last[0])[:10]) - dt.date.fromisoformat(str(pts[-2][0])[:10])).days <= 8
+        new = f"{what[:1].upper() + what[1:]} {verb} {'from a year before' if weeks_ else f'in the report of {year}'}" if what else title
     elif from_first and re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(pts[0][0])[:10]):      # chain 905: read from the series' first month
         new = (f"{what[:1].upper() + what[1:]} {verb} from {day_words(str(pts[0][0])[:10]).split(' ', 1)[-1]} to {year}"
                if what else title)
@@ -4224,7 +4266,7 @@ def cited_ids(report):
     return out
 
 
-_NO_TITLE = re.compile(r"^(?:\W*(?:nrc|doe|ferc|pdf|untitled|document|home|news|press release)\W*|(?:January|February|March|April|May|June|July|August|September|October|November|December) \d{4}|"
+_NO_TITLE = re.compile(r"^(?:.*[~<>].*|the [a-z]+ (?:a|an|the) [a-z]+$|\W*(?:nrc|doe|ferc|pdf|untitled|document|home|news|press release)\W*|(?:January|February|March|April|May|June|July|August|September|October|November|December) \d{4}|"
                        r"This section of the FEDERAL REGISTER.*|\[?\d{4}-\d{2}-P\]?.*|Microsoft Word - .*)$", re.I)
 
 
@@ -4267,13 +4309,20 @@ def page_title(title, url):
     named by its host and its file."""
     import urllib.parse
     twice = re.fullmatch(r"(.+?): \1", (title or "").strip())      # chain 975: "Cameco: Cameco", a company's page read for the store
-    if twice:
-        return f"{twice.group(1)}, company page"
+    if twice:      # its filing when the page is the SEC's or the company's release on a wire
+        host_ = (urllib.parse.urlsplit(url or "").hostname or "")
+        return f"{twice.group(1)}, " + ("filing with the SEC" if host_.endswith("sec.gov") else "press release" if re.search(r"(?:prnewswire|globenewswire|businesswire|accessnewswire)\.com$", host_) else "company page")
     if title and not _NO_TITLE.match(title.strip()) and len(title.split()) >= 2:
         return title
     parts = urllib.parse.urlsplit(url or "")
     host = re.sub(r"^www\.", "", parts.hostname or "")
     leaf = urllib.parse.unquote(parts.path.rstrip("/").rsplit("/", 1)[-1])
+    if re.search(r"\.(?:ashx|php|aspx|cfm|jsp)$", leaf, re.I):      # "eia.gov: LeafHandler.ashx" (crude try 1): a program's name is no title
+        return {"www.eia.gov": "Today in Energy" if "/todayinenergy/" in parts.path else "EIA data page"}.get(parts.hostname or "", host)
+    slug = re.sub(r"\.html?$", "", leaf, flags=re.I)
+    if slug.count("-") >= 3 and re.search(r"[a-z]", slug):      # "enbridge-declares-3-dividend-increase-...-302954676.html"
+        words_ = re.sub(r"(?:-\d{6,}|(?:-[a-z0-9]*\d[a-z0-9]*|-[bcdfghjklmnpqrstvwxz]{5,})+)$", "", slug).replace("-", " ").strip()
+        return f"{host}: {words_[:1].upper() + words_[1:]}"
     return f"{host}: {leaf}" if host and leaf else (host or title)
 
 
@@ -4730,6 +4779,11 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
                               "license": table_license(s["url"][4:]) if s["source"] == "ERW" else ""}
             item["no_series"] = ""
         item["title"] = title_past_its_fact(item["title"], item["fact"]["text"], log, f"trend {n} title")
+        if s and item["fact"]["text"] != "not confirmed":
+            item["title"], told_ = year_so_far(item["title"], item["fact"]["text"], s, log, f"trend {n} title")
+            # "1.9 months shorter than in 2024, the highest of any year from 2004 to 2025" reads as if the later year were the highest
+            told_ = re.sub(r"(\bthan (?:in|for) (?:[A-Z][a-z]+ )?\d{4}), the (highest|lowest|longest|shortest|most|least)\b", r"\1, which was the \2", told_)
+            item["fact"] = dict(item["fact"], text=told_)
         trends.append(item)
     # the verdict on the final round of 6 December: one trend's series said 95 operating reactors and the next trend's
     # sentence "the 94 licensed reactors". A drawn series' figure stands in every trend, not only its own

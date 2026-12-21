@@ -49,12 +49,16 @@ def plain(t):
     """A store cell's words without what they say of the reading itself ("the page gives no shares", "no later page read
     says it has been taken up again"): true, and nothing a report's reader can use."""
     t = str(t or "")
+    # chain 975 (crude try 1: "$1.5bn", "$50m" beside "USD 2.55 billion"): money in one form
+    t = re.sub(r"(?<![A-Za-z])(?:US)?\$\s?(\d[\d,]*(?:\.\d+)?)(?:\s?(bn|billion|mn|m|million|k|tn|trillion)\b)?",
+               lambda m: f"USD {m.group(1)}" + ({"b": " billion", "m": " million", "k": ",000", "t": " trillion"}[m.group(2)[0].lower()] if m.group(2) else ""), t)
     t = re.sub(r"\s*\([^()]*\bpage\b[^()]*\)", "", t)
     t = re.sub(r"^No (?:later )?page read [^:.]*:\s*(\w)", lambda m: m.group(1).upper(), t)
     t = re.sub(r"[;,]\s*(?:no (?:later )?page read|the page (?:does not|gives no|names no))[^.;]*", "", t, flags=re.I)
     t = re.sub(r",? the only backers? named on the page", "", t)
     t = re.sub(r"[;,]\s*(?:and )?no [^.;,]* is on the page|[;,]\s*(?:the update read|the page) says nothing[^.;]*| at the last dated page found|", "", t)
     t = re.sub(r", as [A-Z]\w+ stated(?: it)?(?: in ([^,.;]+))?", lambda m: f" ({m.group(1)})" if m.group(1) else "", t)
+    t = re.sub(r",? (?:the only raise|the latest) its pages tell of|,? whom the page does not name", "", t)      # "machine voice", both biodiesel readers
     t = re.sub(r"\bthe page gives the rest as\b", "the rest are", t)
     t = re.sub(r",? its stage not named in the filing(?: \([^)]*\))?", "", t)
     t = re.sub(r",? beside a noncontrolling interest the page does not name", ", beside a noncontrolling interest", t)
@@ -110,7 +114,8 @@ def lines(events, checked_ids, since, most_rank=2):
     # a present state that is itself an event of the list is told there (LanzaJet's notes, on their own line and on February's)
     for z in out:
         s, now = z["ev"].get("state") or {}, stands(z["ev"])
-        if now and z["what"].endswith(now) and any(y is not z and y["date"] == s.get("date") and share(y["what"], s.get("what")) >= 0.6 for y in out):
+        # a license since vacated, an outlook since cut: a reader of the older line must see it there too (crude try 1)
+        if now and z["what"].endswith(now) and not _TURNED.search(now) and any(y is not z and y["date"] == s.get("date") and share(y["what"], s.get("what")) >= 0.6 for y in out):
             z["what"] = z["what"][:-len(now)].rstrip()
             z["sources"] = list(z["ev"]["ids"])
     return out
@@ -130,6 +135,9 @@ def agency(e, line, publisher):
         return m.group(1).strip()
     m = _COURT.search(line)      # a suit of others is before its court
     return m.group(1) if m else ""
+
+
+_TURNED = re.compile(r"\b(?:vacat|cut\b|lower|revers|withdr|cancel|closed\b|replac|overturn|postpon|delay|den(?:y|ied)|block|paus|stopp|fell|struck|revok|sued|expired|bankrupt)", re.I)
 
 
 def still_worth(why, title, today=None):

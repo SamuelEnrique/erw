@@ -66,12 +66,12 @@ def in_words(day):
 def round_words(cell):
     """The latest round in the report's own form: "Series B, USD 60 million, March 2026, led by X"."""
     amount = str(cell.get("amount") or "").strip()
-    who = str(cell.get("investors") or "").strip().rstrip(".")
+    who = sy.plain(cell.get("investors")).rstrip(".")
     if re.search(r"^not (?:named|disclosed|given|stated)|^none named", who, re.I):      # chain 975: "from not named on the form"
         who = ""
     if who and not re.match(r"(?:led|co-led|from|with)\b", who, re.I):
         who = "from " + who
-    return ", ".join(x for x in (str(cell.get("kind") or "").strip(), "amount not disclosed" if amount.lower() in ("", "not disclosed") else amount,
+    return ", ".join(x for x in (sy.plain(cell.get("kind")), "amount not disclosed" if amount.lower() in ("", "not disclosed") else sy.plain(amount),
                                  in_words(cell.get("date")), who) if x)
 
 
@@ -389,7 +389,7 @@ def stand(players, got, corp_keys, log, asked=()):
 
 def _symbol(ticker):
     """A US ticker as the page writes it (LNG); another exchange's keeps its exchange (LSE: DRX)."""
-    return re.sub(r"^(?:NYSE(?: American| Arca)?|NYSEAMERICAN|NASDAQ|Nasdaq|AMEX)\s*:\s*", "", (ticker or "").strip())
+    return re.sub(r"^(?:NYSE(?: American| Arca)?|NYSEAMERICAN|NASDAQ|Nasdaq|AMEX|TXSE)\s*:\s*", "", (ticker or "").strip())
 
 
 def state_words(e):

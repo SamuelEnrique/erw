@@ -1,0 +1,271 @@
+{
+ "key": "pellets",
+ "niche": "US wood pellet production for export",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Drax Group plc: what it does in the niche: Made about 2.3 million tonnes of pellets in 2025 at mills in Louisiana, Mississippi and Alabama, all sold to its own Drax Power Station in England, and about 1.8 million tonnes in Canada, sold mainly to Japan (as of 2026-11-23)",
+   "url": "https://www.drax.com/wp-content/uploads/2026/11/Drax-CMD-November-2026-qai-compressed.pdf",
+   "said": "Canadian Pellets US Pellets Biomass Generation: UK's largest power station Low-carbon dispatchable CfD agreed for all four biomass units 1.8Mt(1) 2.3Mt(1) ... Mills in BC and Alberta Mills in LA, MS and AL ... 1) 2025 output."
+  },
+  {
+   "id": "c2.role",
+   "claim": "Enviva, LLC: what it does in the niche: Makes industrial wood pellets at plants across the US Southeast and sells them under long-term take-or-pay contracts to customers in the United Kingdom, Europe and Japan; it made about 5.0 million tonnes in 2023, and its plant at Epes, Alabama, begun in 2022, is designed for more than one million tonnes a year (as of 2023-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1592057/000159205724000036/eva-20231231.htm",
+   "said": "In 2022, we commenced construction of a wood pellet production plant in Epes, Alabama (the \"Epes plant\") which is designed and permitted to produce more than one million metric tons per year (\"MTPY\") of wood pellets. For 2023, our production capacity from our wood pellet production plants was contracted under our long-term, take-or-pay off-take contracts. ... During 2023, we produced approximately 5.0 million metric tons (\"MT\") of wood pellets. ... In 2023, we had contracts with 16 customers in jurisdictions ranging from Japan, U.K., Denmark, the Netherlands, Belgium, and Poland."
+  },
+  {
+   "id": "c2.owner",
+   "claim": "Enviva, LLC: its named investors include A-ENV Funding LP, a vehicle of the private equity firm American Industrial Partners, which held 43.0% of the units at 6 December 2024",
+   "url": "https://www.sec.gov/Archives/edgar/data/1592057/000110465924128584/tm2430857d1_sc13d.htm",
+   "said": "AIP VIII Cayman GP is a private equity fund affiliated with the private equity firm commonly known as American Industrial Partners. ... Immediately prior to the effectiveness of the LLC Conversion, Lightship III directly held 32,230,491 shares of Common Stock representing 43.0% of the outstanding Common Stock ... Lightship III transferred all of the Common Units that it held to A-ENV Funding ... A-ENV Funding directly holds 32,230,491 Common Units"
+  },
+  {
+   "id": "c2.round",
+   "claim": "Enviva, LLC: its latest funding round is Rights offering of new common stock on leaving Chapter 11, 35,834,243 new shares issued, of which Lightship Capital III LP bought 13,070,810 at USD 7.06 a share, USD 92.3 million in all for its part, 2024-12-06, from Lightship Capital III LP, a fund vehicle of American Industrial Partners, among others",
+   "url": "https://www.sec.gov/Archives/edgar/data/1592057/000110465924128584/tm2430857d1_sc13d.htm",
+   "said": "on December 6, 2024 (the \"Effective Date\"), the Plan became effective ... the Issuer issued an aggregate of 35,834,243 shares of New Common Stock pursuant to the terms of the Rights Offering procedures as filed with the Plan. On the Effective Date, Lightship III purchased an aggregate of 13,070,810 shares of New Common Stock pursuant to its Funding Commitments at a purchase price of $7.06 per share for an aggregate total cash consideration of $92.3 million."
+  },
+  {
+   "id": "c3.owner",
+   "claim": "Archer Forest Products: is owned by Albioma, with 80 percent; Fram Renewable Fuels, which sold it that stake in July 2026, keeps 20 percent",
+   "url": "https://albioma.com/app/uploads/2026/07/Albioma_CP_20260702_ENG.pdf",
+   "said": "Press release Paris La Défense, on July 2, 2026 ... Albioma has announced the acquisition of an 80% stake in Archer Forest Products, a wood pellet production facility located in the state of Georgia, USA, from Fram Renewable Fuels, a recognised pioneer in the sector, which will retain a 20% minority interest."
+  },
+  {
+   "id": "c4.role",
+   "claim": "Northflare Energy: what it does in the niche: Trades more than 3.1 million tonnes of pellets a year and calls itself the largest independent pellet trader in the world and one of the five largest producers; it was named CM Biomass until September 2026 (as of 2026-09-29)",
+   "url": "https://ustc.dk/news/cm-biomass-becomes-northflare-energy/",
+   "said": "The new name and visual identity reflect the company we have become ... Northflare Energy is the world's largest independent wood pellet trader and one of the world's five largest producers. The company employs more than 200 dedicated employees across 13 countries, works with a broad range of customers across multiple sectors, trades more than 3.1 million tonnes annually"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2025-11: Drax signed a contract for difference with the UK government that supports about 6 TWh a year of biomass power at Drax Power Station from April 2027 to March 2031, about 30 percent of baseload output, at a strike price of GBP 109.90 per MWh in 2012 money; Drax may sell more output on the market, and may ask to supply up to 500 MW to a data centre.",
+   "url": "https://www.drax.com/financial-news/trading-update-strong-performance-and-options-to-invest/",
+   "said": "In November 2025, Drax signed a CfD agreement with the UK Government to provide c.6TWh of biomass generation pa between April 2027 and March 2031 - equivalent to c.30% of baseload output - with a strike price of £109.90/MWh (2012 real). In addition to the option to produce additional merchant generation above the cap and for system support and ancillary services, the agreement includes a mechanism for Drax to request up to 500MW to power a data centre during this period."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Drax signed a contract for difference with the UK government that supports about 6 TWh a year of biomass power at Drax Power Station from April 2027 to March 2031, about 30 percent of baseload output, at a strike price of GBP 109.90 per MWh in 2012 money; Drax may sell more output on the market, and may ask to supply up to 500 MW to a data centre.\" was followed on 2026-11-23: Drax put the strike price for the contract's first year, April 2027 to March 2028, at about GBP 163 per MWh.",
+   "url": "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/",
+   "said": "Low-carbon dispatchable CfD strike price, c.£163/MWh (Apr-27 to Mar-28)."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-11-23: Drax said its power station will need about 3 million tonnes of pellets a year under the contract that starts in April 2027: about 2 million from its own mills, whose US output all goes to the station, and about 1 million from other producers, already contracted.",
+   "url": "https://www.drax.com/wp-content/uploads/2026/11/Drax-CMD-November-2026-qai-compressed.pdf",
+   "said": "US output sold directly to Drax ... Biomass requirements Strategic review ongoing c.3Mt pa FX hedged Secured c.2Mt own-use Full four-year term Third-party supply contracted c.1Mt third-party"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Drax said its power station will need about 3 million tonnes of pellets a year under the contract that starts in April 2027: about 2 million from its own mills, whose US output all goes to the station, and about 1 million from other producers, already contracted.\" is done, and nothing later changed it: The figures cover the contract's four years, to March 2031.",
+   "url": "https://www.drax.com/wp-content/uploads/2026/11/Drax-CMD-November-2026-qai-compressed.pdf",
+   "said": "Contract period: Mills in BC and Alberta Mills in LA, MS and AL operation,27% av. load factor Apr-27 to Mar-31 ... c.3Mt pa"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-03: Drax's annual report gave 14.98 TWh of biomass power from Drax Power Station in 2025; the contract that starts in April 2027 supports about 6 TWh a year.",
+   "url": "https://www.drax.com/wp-content/uploads/2026/03/Drax_AR25_Interactive.pdf",
+   "said": "In November 2025, Drax signed a low carbon dispatchable CfD ... to provide c.6TWh of biomass ... This is an important measure of the renewable power 2025 14.98 ... Biomass generation plays a (TWh) generation at Drax Power Station"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Drax's annual report gave 14.98 TWh of biomass power from Drax Power Station in 2025; the contract that starts in April 2027 supports about 6 TWh a year.\" was followed on 2026-11-23: Drax had also sold about 2 TWh of power from biomass for summer 2027 above the level of the new contract.",
+   "url": "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/",
+   "said": "This includes c.2TWh of merchant biomass generation in summer 2027, which reflects additional volume above the level specified in the new low-carbon dispatchable CfD agreement."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-11-03: Drax, Brookfield, Radiant and Qai announced a partnership to build a very large data centre at Drax Power Station, which could exceed GBP 20 billion in all, of which a first phase of up to 100 MW could receive GBP 2.5 billion; Drax said the station could supply data centres directly from generation it already has.",
+   "url": "https://www.drax.com/news/drax-brookfield-and-radiant-announce-20bn-partnership-to-deliver-gw-scale-data-centre-capacity-at-drax-power-station/",
+   "said": "Investment in the full North Yorkshire development could exceed £20bn and initial up to 100MW data centre phase could receive £2.5bn in backing ... Drax Power Station is one of the few UK sites that can provide large-scale reliable power directly to data centre customers by utilising existing and underutilised generation capacity."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Drax, Brookfield, Radiant and Qai announced a partnership to build a very large data centre at Drax Power Station, which could exceed GBP 20 billion in all, of which a first phase of up to 100 MW could receive GBP 2.5 billion; Drax said the station could supply data centres directly from generation it already has.\" is still open as of 2026-11-23: Radiant was still in talks with possible tenants for the first phase.",
+   "url": "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/",
+   "said": "Radiant, as the project's commercial partner, has been discussing commercial arrangements and requirements with potential tenants for the first phase of the project. These discussions are ongoing."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-02-26: Drax reported a record 4.2 million tonnes of pellets made in 2025 at its mills in the United States and Canada, against 4.0 million in 2024.",
+   "url": "https://www.drax.com/financial-news/full-year-results-for-the-twelve-months-ended-31-december-2025/",
+   "said": "Pellet Production - North American supply chain supporting UK energy security and sales to third parties Record year for production - 4.2Mt (2024: 4.0Mt) - 5% increase"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Drax reported a record 4.2 million tonnes of pellets made in 2025 at its mills in the United States and Canada, against 4.0 million in 2024.\" was followed on 2026-07-30: Drax made 1.9 million tonnes in the first half of 2026, against 2.1 million a year earlier.",
+   "url": "https://www.drax.com/financial-news/half-year-results-for-the-six-months-ended-30-june-2026/",
+   "said": "Production of 1.9Mt (H1-25: 2.1Mt) reflects closure of Williams Lake in Canada"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2025-12: Drax closed two of its seven US pellet plants by the end of 2025, small satellite plants whose volumes it moved into larger mills in the region.",
+   "url": "https://www.drax.com/wp-content/uploads/2026/03/Drax_AR25_Interactive.pdf",
+   "said": "we closed two small satellite plants in the US, with ... volumes consolidated into larger plants in the region. ... Drax operated seven wood pellet production facilities across ... the US South in 2025, with two of these facilities closing by the ... end of the year."
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Drax closed two of its seven US pellet plants by the end of 2025, small satellite plants whose volumes it moved into larger mills in the region.\" is done, and nothing later changed it: The two plants are closed.",
+   "url": "https://www.drax.com/wp-content/uploads/2026/03/Drax_AR25_Interactive.pdf",
+   "said": "we closed two small satellite plants in the US"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-02-03: Drax began a consultation in the UK, and told staff in North America of changes, that could cut more than 350 jobs across the group.",
+   "url": "https://www.drax.com/press_release/structuring-the-drax-group-for-growth/",
+   "said": "we are commencing a consultation process in the UK, and will be briefing colleagues in North America on changes that could result in a reduction of more than 350 roles across the Drax Group."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"Drax began a consultation in the UK, and told staff in North America of changes, that could cut more than 350 jobs across the group.\" was followed on 2026-07-30: Drax said it was fitting its costs to the new contract and still aimed to save more than GBP 150 million a year from 2027, measured against 2024.",
+   "url": "https://www.drax.com/financial-news/half-year-results-for-the-six-months-ended-30-june-2026/",
+   "said": "Adjusting cost base and resource in line with needs of new CfD contract, growth strategy and value creation Continuing to target annual structural savings of >£150 million pa from 2027 vs. 2024 base"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-06-18: The UK's Financial Conduct Authority closed its investigation of Drax's annual reports for 2021, 2022 and 2023 and what they said on biomass, and found nothing that justified further action.",
+   "url": "https://www.fca.org.uk/news/statements/fca-closes-investigation-drax-group-plc",
+   "said": "FCA closes investigation into Drax Group PLC ... First published: 18/06/2026 ... regarding disclosures to the market about the sustainability of Drax's Canadian biomass. We did not find evidence that justified any further action. ... The FCA investigation's scope was limited to examining Annual Reports and Accounts for 2021, 2022 and 2023."
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"The UK's Financial Conduct Authority closed its investigation of Drax's annual reports for 2021, 2022 and 2023 and what they said on biomass, and found nothing that justified further action.\" is done, and nothing later changed it: The case is closed with no action taken.",
+   "url": "https://www.fca.org.uk/news/statements/fca-closes-investigation-drax-group-plc",
+   "said": "We did not find evidence that justified any further action."
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-07-02: Albioma bought 80 percent of Archer Forest Products, a pellet mill in Georgia that can make about 180,000 tonnes a year, from Fram Renewable Fuels, which keeps 20 percent.",
+   "url": "https://albioma.com/app/uploads/2026/07/Albioma_CP_20260702_ENG.pdf",
+   "said": "Albioma has announced the acquisition of an 80% stake in Archer Forest Products, a wood pellet production facility located in the state of Georgia, USA, from Fram Renewable Fuels, a recognised pioneer in the sector, which will retain a 20% minority interest. ... The Archer facility has an annual production capacity of approximately 180,000 tonnes of wood pellets"
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"Albioma bought 80 percent of Archer Forest Products, a pellet mill in Georgia that can make about 180,000 tonnes a year, from Fram Renewable Fuels, which keeps 20 percent.\" is done, and nothing later changed it: Albioma holds 80 percent of Archer Forest Products.",
+   "url": "https://albioma.com/en/site/united-states/archer-forest-products/",
+   "said": "Albioma acquired an 80% stake in Archer Forest Products, a wood pellet production facility located in the state of Georgia, USA, in 2026."
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-01-20: Highland Pellets asked Arkansas to let its Pine Bluff mill make up to 900,000 tonnes of pellets in any twelve months.",
+   "url": "https://www.adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2341-AOP-R8-SOB.pdf",
+   "said": "Highland Pellets, LLC 5601 Industrial Drive North Pine Bluff, Arkansas ... 1/20/2026 Modification Increased pellet throughput ... With this modification, the facility is increasing the pellets throughput at the facility to 900,000 metric tons per consecutive 12 month period."
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"Highland Pellets asked Arkansas to let its Pine Bluff mill make up to 900,000 tonnes of pellets in any twelve months.\" was followed on 2026-10-29: Arkansas approved the permit, 2341-AOP-R8, and it is active.",
+   "url": "https://www.adeq.state.ar.us/home/pdssql/p_permit_details_air.aspx?PmtNbr=2341-AOP-R8",
+   "said": "Details for Permit Number: 2341-AOP-R8 ... Permit Status Code: A - Active ... Facility Name: Highland Pellets, LLC ... Date Approved: 10/29/2026"
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-06-01: Louisiana's governor signed Act 664, a law to support wood pellet manufacturing in the state.",
+   "url": "https://www.legis.la.gov/legis/BillInfo.aspx?s=26RS&b=HB670&sbi=y",
+   "said": "HB670 ... ECONOMIC DEVELOPMENT: Provides relative to wood pellet manufacturing ... Current Status: Signed by the Governor - Act 664 ... 06/01 H Signed by the Governor. Becomes Act No. 664."
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"Louisiana's governor signed Act 664, a law to support wood pellet manufacturing in the state.\" was followed on 2026-08-01: Since 1 August 2026 the state's development agency may support new and larger pellet mills through job incentives, worker training, clearer permitting and priority for pellet cargo at state ports, within its present powers and funds.",
+   "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1486851",
+   "said": "New law allows Louisiana Economic Development to support the recruitment, retention, and expansion of wood pellet manufacturing facilities in this state within existing statutory authority and subject to the availability of funds ... (1) Prioritizing and enhancing job creation incentives ... (2) Establishing workforce development and training initiatives ... (5) Providing clear regulatory pathways ... (6) Prioritizing wood pellet and wood-derived fuel cargo for loading, docking, and processing at state ports. Effective August 1, 2026."
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-02-27: The UK closed its consultation on one set of sustainability rules for biomass across its support schemes, opened on 2 December 2025, which would strengthen the present rules and the checks on them.",
+   "url": "https://www.gov.uk/government/consultations/common-biomass-sustainability-framework",
+   "said": "This consultation ran from 11am on 2 December 2025 to 11:59pm on 27 February 2026 ... includes proposals for strengthening existing biomass sustainability criteria in line with latest evidence as well as improvements to current monitoring, reporting and verification practices"
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"The UK closed its consultation on one set of sustainability rules for biomass across its support schemes, opened on 2 December 2025, which would strengthen the present rules and the checks on them.\" is still open as of 2026-12-21: The government was still studying the replies and had published no decision.",
+   "url": "https://www.gov.uk/government/consultations/common-biomass-sustainability-framework",
+   "said": "We are analysing your feedback Visit this page again soon to download the outcome to this public feedback."
+  },
+  {
+   "id": "e13",
+   "claim": "on 2025-12-19: The European Union's second amendment of its deforestation regulation, which covers wood, put off its start to 30 December 2026 for large and medium-sized companies and 30 June 2027 for small ones not already under the older timber rules, and changed the due diligence duties.",
+   "url": "https://environment.ec.europa.eu/topics/forests/eu-deforestation-regulation-eudr_en",
+   "said": "The Regulation covers the seven commodities most associated with deforestation or forest degradation: cattle, cocoa, coffee, oil palm, rubber, soy, wood, and certain products made from these. ... Large and medium-sized companies, as well as micro and small companies covered by the EU Timber Regulation (EUTR): 30 December 2026. ... Date of application for micro & small enterprises (SMEs), 30 June 2027 ... 19 December 2025 Second EUDR amendment Postponement of application date and amendment of due diligence requirements"
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"The European Union's second amendment of its deforestation regulation, which covers wood, put off its start to 30 December 2026 for large and medium-sized companies and 30 June 2027 for small ones not already under the older timber rules, and changed the due diligence duties.\" is still open as of 2026-12-15: The Commission confirmed that the rules begin to apply on 30 December 2026.",
+   "url": "https://environment.ec.europa.eu/news/groundbreaking-eu-deforestation-law-apply-end-year-2026-12-15_en",
+   "said": "The EU Deforestation Regulation (EUDR) will gradually begin to apply from 30 December onwards."
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-12-15: The European Commission confirmed that companies which buy wood and other covered goods from countries it rates low risk may use a simplified due diligence under the deforestation regulation, though each shipment still needs the location of the land it came from.",
+   "url": "https://environment.ec.europa.eu/news/groundbreaking-eu-deforestation-law-apply-end-year-2026-12-15_en",
+   "said": "The Regulation covers seven commodities most linked to deforestation and forest degradation: cattle, oil palm, soy, coffee, cocoa, rubber, and wood, and some products made from them. ... covered by a digital statement or simplified declaration, including geolocation of plots of land where commodities were produced. ... Operators sourcing from low-risk countries will be able to benefit from simplified due diligence."
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"The European Commission confirmed that companies which buy wood and other covered goods from countries it rates low risk may use a simplified due diligence under the deforestation regulation, though each shipment still needs the location of the land it came from.\" is still open as of 2026-12-21: The United States is in the low risk category on the Commission's list.",
+   "url": "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation/eudr-cooperation-and-partnerships/country-classification-list_en",
+   "said": "Country Classification List The benchmarking system classifies countries according to the level of risk of producing commodities covered by the scope of EUDR that are not deforestation-free. ... United States of America low risk category"
+  },
+  {
+   "id": "e15",
+   "claim": "on 2026-05-04: The European Commission published its simplification review of the deforestation regulation, with further measures to put it into effect.",
+   "url": "https://environment.ec.europa.eu/topics/forests/eu-deforestation-regulation-eudr_en",
+   "said": "4 May 2026 Publication of Simplification Review See Simplification Review, further measures for effective EUDR implementation"
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"The European Commission published its simplification review of the deforestation regulation, with further measures to put it into effect.\" was followed on 2026-09-17: The Commission adopted an act that updates the list of products the regulation covers.",
+   "url": "https://environment.ec.europa.eu/topics/forests/eu-deforestation-regulation-eudr_en",
+   "said": "17 September 2026 Adoption of Delegated Act updating product scope of Annex I of Regulation"
+  },
+  {
+   "id": "e16",
+   "claim": "on 2026-06: Alabama proposed a consent order with a USD 40,000 penalty for CM Biomass because its Crossville pellet mill failed particulate tests in July and December 2025; the mill passed a further test on 17 December 2025, before the order was proposed.",
+   "url": "https://adem.alabama.gov/sites/default/files/2026-06/07-26cmbiomass.pdf",
+   "said": "On January 20, 2026, the Department received the results of stack tests performed at the Facility on December 17, 2025. Test results indicated a PM average of23,38 lbs/hr, which was 91,4 percent of the applicable emission limit ... The Permittee failed to comply with the Particulate Matter emission standard set forth by Air Permit No. XO 16 for the Drying System by failing stack testing on July 23, 2025, and December 2, 2025. ... The Perrnittee agrees to pay the Department a civil penalty in the amount of $40,000"
+  },
+  {
+   "id": "e16.state",
+   "claim": "the event \"Alabama proposed a consent order with a USD 40,000 penalty for CM Biomass because its Crossville pellet mill failed particulate tests in July and December 2025; the mill passed a further test on 17 December 2025, before the order was proposed.\" is still open as of 2026-06: The order was a proposal open to public comment.",
+   "url": "https://adem.alabama.gov/sites/default/files/2026-06/07-26cmbiomass.pdf",
+   "said": "final approval and entry into this Order are subject to the requirements that the Department give notice of proposed Orders to the public"
+  },
+  {
+   "id": "e17",
+   "claim": "on 2026-05-13: Highland FR asked Arkansas to raise the output limit in the air permit of its Pine Bluff pellet mill from 150,000 to 180,000 tonnes of pellets a year.",
+   "url": "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/0684-AOP-R1-SOB.pdf",
+   "said": "05/13/2026 Significant Modification Increase throughput limits ... Highland FR, LLC (formerly Fiber Resources, Inc.), located at 1609 Celia Road, Pine Bluff ... Revise the production limit from 150,000 to 180,000 metric tons of finished pellets per consecutive 12-month period."
+  },
+  {
+   "id": "e17.state",
+   "claim": "the event \"Highland FR asked Arkansas to raise the output limit in the air permit of its Pine Bluff pellet mill from 150,000 to 180,000 tonnes of pellets a year.\" was followed on 2026-09-15: Arkansas approved the permit, 0684-AOP-R1, and it is active.",
+   "url": "https://www.adeq.state.ar.us/home/pdssql/p_permit_details_air.aspx?PmtNbr=0684-AOP-R1",
+   "said": "Details for Permit Number: 0684-AOP-R1 ... Permit Status Code: A - Active ... Facility Name: Highland FR LLC ... Date Approved: 9/15/2026"
+  },
+  {
+   "id": "e18",
+   "claim": "on 2025-12: UK customs counted 7,230,934,669 kilograms of wood pellets from the United States in 2025, about 7 million tonnes, worth GBP 1,322,268,444.",
+   "url": "https://api.uktradeinfo.com/OTS?$apply=filter(CommodityId%20eq%2044013100%20and%20FlowTypeId%20eq%203%20and%20CountryId%20eq%20400%20and%20MonthId%20ge%20202501%20and%20MonthId%20le%20202512)/groupby((CountryId),aggregate(NetMass%20with%20sum%20as%20NetMass,Value%20with%20sum%20as%20Value))",
+   "said": "\"CountryId\": 400, \"Value\": 1322268444 ... \"NetMass\": 7230934669"
+  },
+  {
+   "id": "e18.state",
+   "claim": "the event \"UK customs counted 7,230,934,669 kilograms of wood pellets from the United States in 2025, about 7 million tonnes, worth GBP 1,322,268,444.\" is done, and nothing later changed it: The count covers the whole of 2025.",
+   "url": "https://api.uktradeinfo.com/OTS?$apply=filter(CommodityId%20eq%2044013100%20and%20FlowTypeId%20eq%203%20and%20CountryId%20eq%20400%20and%20MonthId%20ge%20202501%20and%20MonthId%20le%20202512)/groupby((CountryId),aggregate(NetMass%20with%20sum%20as%20NetMass,Value%20with%20sum%20as%20Value))",
+   "said": "\"CountryId\": 400, \"Value\": 1322268444 ... \"NetMass\": 7230934669"
+  },
+  {
+   "id": "e19",
+   "claim": "on 2026-12: UK customs counted 6,822,397,943 kilograms of wood pellets from the United States in January to October 2026, close to 7 million tonnes, worth GBP 1,170,860,389.",
+   "url": "https://api.uktradeinfo.com/OTS?$apply=filter(CommodityId%20eq%2044013100%20and%20FlowTypeId%20eq%203%20and%20CountryId%20eq%20400%20and%20MonthId%20ge%20202601)/groupby((CountryId),aggregate(NetMass%20with%20sum%20as%20NetMass,Value%20with%20sum%20as%20Value))",
+   "said": "\"CountryId\": 400, \"Value\": 1170860389 ... \"NetMass\": 6822397943"
+  },
+  {
+   "id": "e19.state",
+   "claim": "the event \"UK customs counted 6,822,397,943 kilograms of wood pellets from the United States in January to October 2026, close to 7 million tonnes, worth GBP 1,170,860,389.\" is done, and nothing later changed it: The count for the same ten months of 2025 was 6,072,377,228 kilograms, about 6 million tonnes.",
+   "url": "https://api.uktradeinfo.com/OTS?$apply=filter(CommodityId%20eq%2044013100%20and%20FlowTypeId%20eq%203%20and%20CountryId%20eq%20400%20and%20MonthId%20ge%20202501%20and%20MonthId%20le%20202510)/groupby((CountryId),aggregate(NetMass%20with%20sum%20as%20NetMass,Value%20with%20sum%20as%20Value))",
+   "said": "\"CountryId\": 400, \"Value\": 1121821778.0, \"NetMass\": 6072377228"
+  }
+ ]
+}

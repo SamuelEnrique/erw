@@ -224,18 +224,18 @@
     }
    ],
    "role": {
-    "value": "Operates a public network of fast chargers open to all EVs, more than 6,200 chargers at more than 1,200 stations in North America.",
+    "value": "Operates a public network of fast chargers open to all EVs, more than 6,200 chargers at over 1,200 stations in the US and Canada; it adds about 700 chargers and 140 stations a year and expects a similar pace in 2027.",
     "pages": [
-     "https://www.electrifyamerica.com/"
+     "https://www.prnewswire.com/news-releases/electrify-america-unveils-plans-for-continued-growth-new-flagship-station-and-next-generation-chargers-302950817.html"
     ],
-    "said": "Electrify America operates the largest open Hyper-Fast charging network in the U.S. ... 6,200+ Hyper-Fast EV Chargers in North America 1,200+ EV Charging Stations in North America",
-    "publisher": "Electrify America",
+    "said": "The company currently adds about 700 chargers and 140 new stations each year and anticipates a similar pace of expansion in 2027. ... building a coast-to-coast DC fast charging network open to all EV drivers. Today, that network is one of the largest in North America, with more than 6,200 chargers at over 1,200 stations across the U.S. and Canada.",
+    "publisher": "Electrify America (PR Newswire)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, ev_companies",
+     "by": "second reader, ev_v2",
      "day": "2026-12-21"
     },
-    "as_of": "2026-12-21"
+    "as_of": "2026-11-30"
    }
   },
   {
@@ -872,32 +872,32 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "bp's EV charging business; in July 2024 it signed to install and operate fast charging Gigahubs on 75 sites with Simon in the US.",
+    "value": "bp's EV charging network, with 892 charging ports in the US in the Department of Energy's count of 21 December 2026.",
     "pages": [
-     "https://www.prnewswire.com/news/bp-pulse/"
+     "https://afdc.energy.gov/stations/charging-networks"
     ],
-    "said": "bp signs deal with Simon® to expand ultra-fast EV charging network in US ... bp's global EV charging business, bp pulse, to install and operate EV charging Gigahubs on 75 sites",
-    "publisher": "bp (PR Newswire)",
+    "said": "This table summarizes the EV charging networks in the Station Locator and their last import date. ... bp pulse 10/30/2023 API 12/21/2026 892 United States",
+    "publisher": "US Department of Energy, Alternative Fuels Data Center",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, ev_companies",
+     "by": "second reader, ev_v2",
      "day": "2026-12-21"
     },
-    "as_of": "2024-07-10"
+    "as_of": "2026-12-21"
    }
   },
   {
-   "name": "Blink Charging",
+   "name": "Blink Energy",
    "status": {
     "value": "Public",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1429764/000149315226050225/ex99-1.htm"
+     "https://www.sec.gov/Archives/edgar/data/1429764/000149315226055775/form8-k.htm"
     ],
-    "said": "Blink Charging Co. (NASDAQ: BLNK)",
-    "publisher": "Blink Charging",
+    "said": "Blink Energy Co., previously known as Blink Charging Co. ... will begin trading under its new name, Blink Energy Co., on The Nasdaq Stock Market LLC effective December 9, 2026. The Common Stock continues to trade on The Nasdaq Stock Market LLC under the symbol \"BLNK.\"",
+    "publisher": "Blink Energy (SEC filing)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, ev_companies",
+     "by": "second reader, ev_v2",
      "day": "2026-12-21"
     },
     "ticker": "Nasdaq: BLNK"
@@ -1139,21 +1139,21 @@
     "as": "investors"
    },
    "round": {
-    "value": "Series A-1, USD 15.5 million",
+    "value": "Series A-1, with a venture loan facility beside it, USD 15.5 million of equity and a USD 15 million loan",
     "pages": [
      "https://www.sparkcharge.io/post/sparkcharge-raises-30-5-million-in-capital-to-accelerate-mobile-ev-charging-expansion"
     ],
-    "said": "today announced the close of a $15.5 million Series A-1 funding round led by Monte’s Fam ... Venture capital and strategic investment firms participated in the Series A-1, including Collab Capital, Cleveland Avenue, Non-sibi Ventures, Elemental Impact, and MarcyPen.",
+    "said": "today announced the close of a $15.5 million Series A-1 funding round led by Monte’s Fam and $15 million venture loan facility provided by Horizon Technology Finance Corporation, totaling $30.5 million. Venture capital and strategic investment firms participated in the Series A-1, including Collab Capital, Cleveland Avenue, Non-sibi Ventures, Elemental Impact, and MarcyPen.",
     "publisher": "SparkCharge",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, ev_companies",
+     "by": "second reader, ev_v2",
      "day": "2026-12-21"
     },
     "date": "2025-05-21",
-    "kind": "Series A-1",
-    "amount": "USD 15.5 million",
-    "investors": "Monte's Fam (lead), Collab Capital, Cleveland Avenue, Non-sibi Ventures, Elemental Impact and MarcyPen",
+    "kind": "Series A-1, with a venture loan facility beside it",
+    "amount": "USD 15.5 million of equity and a USD 15 million loan",
+    "investors": "equity: Monte's Fam (lead), Collab Capital, Cleveland Avenue, Non-sibi Ventures, Elemental Impact and MarcyPen; loan: Horizon Technology Finance",
     "class": "equity round"
    },
    "gaps": [],
@@ -1253,15 +1253,15 @@
     }
    },
    "owner": {
-    "value": "NGP",
+    "value": "NGP, which committed a further USD 75 million of growth equity in September 2025",
     "pages": [
      "https://evrealtyus.com/2025/09/ev-realty-raises-75-million-from-ngp-to-scale-fleet-charging-breaks-ground-on-major-charging-hub-in-san-bernardino/"
     ],
-    "said": "it has secured an additional $75 million growth equity commitment from private equity investor NGP alongside contributions from EV Realty’s management team",
+    "said": "SAN FRANCISCO, Sept. 18, 2025 (GLOBE NEWSWIRE) - EV Realty today announced that it has secured an additional $75 million growth equity commitment from private equity investor NGP alongside contributions from EV Realty’s management team.",
     "publisher": "EV Realty",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, ev_companies",
+     "by": "second reader, ev_v2",
      "day": "2026-12-21"
     },
     "as": "investors"
@@ -1287,18 +1287,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Builds and runs charging hubs shared by truck fleets; its San Bernardino, California hub opened in April 2026 with 76 ports and 9 MW.",
+    "value": "Builds and runs charging hubs shared by truck fleets: a 9 MW hub in San Bernardino, California, open since April 2026, and a second in Torrance, 9 MW with 50 ports, under construction and due to open in mid-2027.",
     "pages": [
-     "https://evrealtyus.com/2026/04/ev-realty-opens-major-truck-charging-hub-in-californias-inland-empire-with-76-ports-and-9-mw-of-capacity/"
+     "https://evrealtyus.com/2026/11/ev-realty-breaks-ground-on-9-mw-truck-charging-hub-in-torrance/"
     ],
-    "said": "EV Realty today announced the opening of its flagship multi-fleet truck charging hub in San Bernardino with 76 high-power charging ports and 9 MW of capacity",
+    "said": "today announced it has broken ground and begun construction on a Powered Properties® truck charging hub at 18715 S. Western Avenue in Torrance, California. ... The 9 MW charging hub will have 50 high-power charging ports ... is scheduled to open for commercial fleet charging in mid-2027 ... The company opened a 9 MW fleet charging hub in San Bernardino in April 2026",
     "publisher": "EV Realty",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, ev_companies",
+     "by": "second reader, ev_v2",
      "day": "2026-12-21"
     },
-    "as_of": "2026-04-09"
+    "as_of": "2026-11-17"
    }
   },
   {
@@ -1381,15 +1381,15 @@
     }
    },
    "owner": {
-    "value": "funds advised by Basalt Infrastructure Partners LLP (investment of May 2024) and Ultra Capital (led its 2022 funding round)",
+    "value": "funds advised by Basalt Infrastructure Partners, which invested USD 50 million in May 2024, and Ultra Capital, which led a USD 15 million round in 2022",
     "pages": [
      "https://www.prnewswire.com/news-releases/ev-charging-company-envirospark-secures-50-million-investment-from-basalt-infrastructure-partners-302134720.html"
     ],
-    "said": "EnviroSpark Energy Solutions (\"EnviroSpark\" or the \"Company\") announced it has secured a $50 million investment by funds advised by Basalt Infrastructure Partners LLP (\"Basalt\") ... Building upon the momentum of its $15M funding round led by Ultra Capital in 2022",
+    "said": "ATLANTA, May 1, 2024 /PRNewswire/ ... announced it has secured a $50 million investment by funds advised by Basalt Infrastructure Partners LLP ... Building upon the momentum of its $15M funding round led by Ultra Capital in 2022",
     "publisher": "EnviroSpark (PR Newswire)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, ev_mend",
+     "by": "second reader, ev_v2",
      "day": "2026-12-21"
     },
     "as": "investors"
@@ -1518,12 +1518,92 @@
     },
     "as_of": "2026-12-21"
    }
+  },
+  {
+   "name": "Terawatt Infrastructure",
+   "status": null,
+   "owner": {
+    "value": "funds managed by Vision Ridge Partners, Keyframe Capital and Cyrus Capital",
+    "pages": [
+     "https://www.terawattinfrastructure.com/blog/terawatt-raises-over-1-billion-to-scale-commercial-ev-charging-centers-across-america"
+    ],
+    "said": "Funds managed by Vision Ridge Partners have invested in TeraWatt alongside existing investors Keyframe Capital and Cyrus Capital, both of which have increased their commitments to the Company.",
+    "publisher": "Terawatt Infrastructure",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_v2",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
+   "round": null,
+   "gaps": [
+    "status: the second reader marked what was found wrong: The page is of September 2022 and nowhere says private, privately held or unlisted (it speaks only of institutional capital and named funds), and none of Terawatt's later pages read (its About page, the releases of June and November 2026) says so either, so Private is an inference.",
+    "round: the second reader marked what was found wrong: The page carries no date and never calls the money equity: it says 'more than $1 billion of institutional capital', with funds that 'have invested'; the date 13 September 2022 is right but stands only on Vision Ridge's own news page (https://vision-ridge.com/news/), which the cell does not cite."
+   ],
+   "leads": [],
+   "role": {
+    "value": "Builds, owns and runs charging depots for robotaxi, ride-hail and truck fleets, with nearly 30 sites in construction or development across 16 US markets in November 2026.",
+    "pages": [
+     "https://www.terawattinfrastructure.com/blog/terawatt-expands-national-charging-network-with-four-new-fleet-depots"
+    ],
+    "said": "Serving the largest industry fleet operators, including Waymo and Flexdrive by Lyft, Terawatt acquires, develops, and operates purpose-built depots for autonomous vehicles, heavy-duty logistics, and commercial electric fleets ... including nearly 30 sites in active construction or development across 16 markets",
+    "publisher": "Terawatt Infrastructure",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_v2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-11-12"
+   }
+  },
+  {
+   "name": "WattUp USA",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://wattupusa.com/press-release"
+    ],
+    "said": "WattUp USA is a privately held electric vehicle charging infrastructure company building a national network of ultra-fast charging stations at high-traffic retail and commercial properties.",
+    "publisher": "WattUp USA",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_v2",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": null,
+   "round": {
+    "value": "structured capital facility, at least USD 130 million",
+    "pages": [
+     "https://wattupusa.com/press-release"
+    ],
+    "said": "On March 12, 2026, WattUp USA announced a minimum $130 million structured capital facility arranged by Founders First Advisory, positioning the company to deploy charging infrastructure at 100 commercial sites in its first phase of expansion.",
+    "publisher": "WattUp USA",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_v2",
+     "day": "2026-12-21"
+    },
+    "date": "2026-03-12",
+    "kind": "structured capital facility",
+    "amount": "at least USD 130 million",
+    "investors": "arranged by Founders First Advisory",
+    "class": "debt"
+   },
+   "gaps": [
+    "owner: wattupusa.com (about, press release, capital partners): it says it is privately held and names no owner, backer or lender"
+   ],
+   "leads": []
   }
  ],
  "plants": [],
  "gaps": [
   "Gravity: status: gravitytechnologies.com (home, press room) and GV's portfolio page: neither says how it is held; SEC filer Gravity Platform I LLC is another body",
   "Gravity: owner: GV's portfolio page gives only the name Gravity, with no business or address to tie it to this company; gravitytechnologies.com names no backer",
-  "Gravity: round: no release of a round in its press room, no Form D under its name at the SEC; web search gave only the press"
+  "Gravity: round: no release of a round in its press room, no Form D under its name at the SEC; web search gave only the press",
+  "Terawatt Infrastructure: status: the second reader marked what was found wrong: The page is of September 2022 and nowhere says private, privately held or unlisted (it speaks only of institutional capital and named funds), and none of Terawatt's later pages read (its About page, the releases of June and November 2026) says so either, so Private is an inference.",
+  "Terawatt Infrastructure: round: the second reader marked what was found wrong: The page carries no date and never calls the money equity: it says 'more than $1 billion of institutional capital', with funds that 'have invested'; the date 13 September 2022 is right but stands only on Vision Ridge's own news page (https://vision-ridge.com/news/), which the cell does not cite.",
+  "WattUp USA: owner: wattupusa.com (about, press release, capital partners): it says it is privately held and names no owner, backer or lender"
  ]
 }

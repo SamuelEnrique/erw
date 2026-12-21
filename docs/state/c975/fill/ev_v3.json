@@ -1,0 +1,125 @@
+{
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "by": "mender, second mend after try 2",
+ "day": "2026-12-21",
+ "companies": [
+  {
+   "name": "Terawatt Infrastructure",
+   "round": {
+    "date": "2022-09-13",
+    "kind": "capital raise",
+    "amount": "more than USD 1 billion",
+    "url": "https://vision-ridge.com/news/",
+    "said": "09/13/22 Business Wire TeraWatt Raises Over $1 Billion to Scale Commercial EV Charging Centers Across America",
+    "publisher": "Vision Ridge Partners"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "status": "no page of its own says it is private (home, about, privacy policy, releases of 2022 and 2026, five-years post); Vision Ridge's investments page does not say so; no Form D was found, since the SEC's company search is closed to automated reading"
+   }
+  },
+  {
+   "name": "WattUp USA",
+   "role": {
+    "value": "Installs and runs ultra-fast public charging with battery storage on site at shopping centers, grocery stores, restaurants and convenience stores, at no upfront cost to the property owner.",
+    "as_of": "2026-03-12",
+    "url": "https://wattupusa.com/press-release",
+    "publisher": "WattUp USA",
+    "said": "WattUp USA installs ultra-fast DC fast charging stations at shopping centers, grocery stores, restaurants, convenience stores, and mixed-use developments ... What sets the platform apart is the integration of onsite battery storage with the fast chargers. ... Property owners participate at no upfront cost. WattUp USA takes on the full project scope with a turnkey solution including site evaluation, engineering, permitting, utility coordination, equipment procurement, construction, and ongoing operations"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend",
+    "owner": "wattupusa.com (about, press release, capital partners): it says it is privately held and names no owner, backer or lender"
+   }
+  },
+  {
+   "name": "EV Realty",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend",
+    "owner": "the store's cell (NGP) stands: no one page names both holders. EV Realty's release of 12 November 2025 names only Outpost, its releases of September 2025 and September 2026 only NGP; Outpost's minority stake is in the round cell"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "LS Power Equity Advisors, which owns about 56% of EVgo's voting",
+   "date": "2026-11-02",
+   "kind": "acquisition or merger",
+   "parties": "LS Power; EVgo",
+   "law": false,
+   "rank": 1,
+   "what": "LS Power Equity Advisors, which owns about 56% of EVgo's voting securities, made a non-binding offer to take EVgo private: USD 2.00 a share in cash for the Class A shares it does not own, 59% above the closing price of 30 October 2026, and only if a special committee of independent directors recommends it.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000027/lspower-proposalletter.htm",
+   "title": "LS Power's proposal letter to EVgo's board",
+   "publisher": "LS Power (EVgo SEC filing)",
+   "said": "submit this proposal to acquire all of the outstanding shares of Class A common stock of EVgo Inc. (the \"Company\") that are not owned by us for a purchase price of $2.00 per share in cash ... as of October 30, 2026 and a 59% premium to the closing price on the same date. ... representing approximately 56% of the outstanding voting securities of the Company. ... We will not move forward with our Proposal unless it is recommended to the Company's Board of Directors by such special committee ... This Proposal is a non-binding expression of interest only",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-09",
+    "what": "EVgo's board had set up a special committee of independent directors to review the offer of USD 2.00 a share, and no decision had been made on the answer.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000032/exhibit991evgoearningsrele.htm",
+    "publisher": "EVgo (SEC filing)",
+    "said": "for $2.00 per share cash consideration. The Board has established a special committee composed of independent and disinterested directors to review and evaluate the Proposal. ... No decisions have been made with respect to EVgo's response to the Proposal."
+   }
+  },
+  {
+   "gap": "WattUp USA announced a structured capital facility of at lea",
+   "date": "2026-03-12",
+   "kind": "private round or project finance",
+   "parties": "WattUp USA; Founders First Advisory",
+   "law": false,
+   "rank": 1,
+   "what": "WattUp USA announced a structured capital facility of at least USD 130 million, arranged by Founders First Advisory, to put fast chargers with battery storage at 100 commercial sites in its first phase.",
+   "url": "https://wattupusa.com/press-release",
+   "title": "WattUp USA Secures $130 Million in Funding to Deploy Retail-Focused Ultra-Fast EV Charging Network",
+   "publisher": "WattUp USA",
+   "said": "On March 12, 2026, WattUp USA announced a minimum $130 million structured capital facility arranged by Founders First Advisory, positioning the company to deploy charging infrastructure at 100 commercial sites in its first phase of expansion. ... the integration of onsite battery storage with the fast chargers",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "WattUp USA listed sites under construction in Southern California, among them Fontana with 12 bays and Gardena with 16.",
+    "url": "https://wattupusa.com/about",
+    "publisher": "WattUp USA",
+    "said": "Fontana San Bernardino County310kW Ultra Fast Charging12 charging baysUnder construction Gardena Los Angeles County310kW Ultra Fast Charging16 charging baysUnder construction"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-03",
+   "kind": "private round or project finance",
+   "parties": "Mitra EV; Ultra Capital; S2G Investments",
+   "law": false,
+   "rank": 1,
+   "what": "Mitra EV, which leases electric vehicles to commercial fleets and runs shared fast charging hubs for them, announced a USD 27 million financing: equity led by Ultra Capital and a credit facility from S2G Investments.",
+   "url": "https://www.vcaonline.com/news/2026020305/mitra-ev-raises-27-million-to-scale-capital-efficient-fleet-electrification/",
+   "title": "Mitra EV Raises $27 Million to Scale Capital-Efficient Fleet Electrification",
+   "publisher": "Mitra EV (its release, carried whole by vcaonline.com)",
+   "said": "LOS ANGELES, February 3, 2026-- Mitra EV, a commercial fleet electrification platform ... today announced a $27 million financing including equity funding from lead investor Ultra Capital and a credit facility from S2G Investments. ... By combining no-upfront-cost EV leasing of vehicles ... and access to a growing network of shared DC fast-charging hubs",
+   "state": {
+    "is": "final",
+    "date": "2026-02-03",
+    "what": "The credit facility is Mitra EV's first institutional debt; Ultra Capital had led its USD 5 million seed round in 2023.",
+    "url": "https://www.vcaonline.com/news/2026020305/mitra-ev-raises-27-million-to-scale-capital-efficient-fleet-electrification/",
+    "publisher": "Mitra EV (its release, carried whole by vcaonline.com)",
+    "said": "The financing includes both equity and Mitra's first institutional debt facility ... Ultra Capital first invested in Mitra EV in 2023, leading a $5 million seed round."
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar",
+   "why": "robots file disallows the company search: a Form D of Terawatt Infrastructure could not be looked for"
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20220913005307/en/",
+   "why": "robots file times out: Terawatt's dated release of 13 September 2022"
+  }
+ ]
+}

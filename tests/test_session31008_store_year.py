@@ -142,6 +142,41 @@ class AfterTheReaders(unittest.TestCase):
         self.assertEqual((trend["title"], trend["fact"]["sources"]), ("Price fell below its level of a year before", ["E1", "S4"]))
         self.assertTrue(trend["fact"]["text"].endswith("in May. EIA put the September price at USD 203.47, 4.4% below a year before."))
 
+    def test_money_in_one_form_and_no_words_about_the_reading(self):
+        self.assertEqual(SY.plain("Sixth Street bought over $1.5bn of shares, and Oxford lent $50m"), "Sixth Street bought over USD 1.5 billion of shares, and Oxford lent USD 50 million")
+        self.assertEqual(SR.round_words({"kind": "Strategic investment by Sojitz, the latest its pages tell of", "amount": "$10 million", "date": "2024-03"}), "Strategic investment by Sojitz, USD 10 million, March 2024")
+
+    def test_a_license_since_vacated_says_so_on_its_own_line(self):
+        jan = event("2026-01-29", "The port received its federal license.", 1, **{"is": "followed", "date": "2026-08-12", "what": "A federal court vacated the license.", "ids": ["S2"]})
+        aug = event("2026-08-12", "A federal court vacated the license of the port.", 1, pages=("S2",))
+        got = [x["what"] for x in SY.lines([jan, aug], {"S1", "S2"}, SINCE)]
+        self.assertTrue(got[1].startswith("The port received its federal license. A federal court vacated the license"))
+
+    def test_a_month_against_its_year(self):
+        import run as R
+        no = lambda *_: None      # noqa: E731
+        pts = [[f"2025-{m:02d}-01", 4.0] for m in range(1, 11)] + [[f"2026-{m:02d}-01", 9.0] for m in range(1, 10)] + [["2026-10-01", 2.7]]
+        title, fact = R.year_so_far("Share curtailed fell from a year before", "It was 2.7% in October 2026.", {"points": pts, "freq": "P1M", "unit": "percent"}, no, "t")
+        self.assertEqual(title, "Share curtailed fell from a year before, though higher over January to October")
+        self.assertTrue(fact.endswith("The average of the months from January to October 2026 was 8.4%, against 4.0% in the same months of 2025."))
+        self.assertEqual(R.year_so_far("Exports fell", "x", {"points": pts[:10], "freq": "P1M", "unit": "x"}, no, "t")[0], "Exports fell")
+
+    def test_a_title_that_says_what_came_after_a_month(self):
+        import run as R
+        pts = [["2025-12-12", 1861], ["2026-04-17", -100], ["2026-04-24", -688], ["2026-11-27", 900], ["2026-12-04", 1000], ["2026-12-11", 1216]]
+        s = {"points": pts, "freq": "P1W", "title": "US net imports of crude oil, weekly (EIA)", "unit": "kbbl/d", "id": "x", "source": "ERW"}
+        said = "US crude net imports dipped below zero in April 2026, then rose"
+        self.assertEqual(R.title_direction(said, s), said)
+        self.assertEqual(R.title_direction("US net imports of crude oil rose", s), "US net imports of crude oil fell from a year before")
+
+    def test_a_reference_is_no_programs_name(self):
+        import run as R
+        self.assertEqual(R.page_title("", "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET"), "EIA data page")
+        self.assertEqual(R.page_title("~* TEX>~ PUBL~ 4 Filing Receipt", "https://interchange.puc.texas.gov/Documents/58317_18_1666954.PDF"), "interchange.puc.texas.gov: 58317_18_1666954.PDF")
+        self.assertEqual(R.page_title("", "https://www.prnewswire.com/news-releases/enbridge-declares-3-dividend-increase-302954676.html"), "prnewswire.com: Enbridge declares 3 dividend increase")
+        self.assertEqual(R.page_title("MPLX: MPLX", "https://www.sec.gov/Archives/x.htm"), "MPLX, filing with the SEC")
+        self.assertEqual(R.page_title("Queued Up: 2026 Edition", "https://x.gov/a"), "Queued Up: 2026 Edition")
+
     def test_awards_of_one_size_are_named_together_and_a_reduced_one_leads_nothing(self):
         import run as R
         row = lambda c, k, a, d="2026-01-05": {"company": c, "kind": k, "amount": a, "date": d, "investors": "US Department of Energy", "sources": ["S1"]}      # noqa: E731
