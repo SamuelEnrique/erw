@@ -1,0 +1,94 @@
+{
+ "by": "second reader, lng mend",
+ "day": "2026-12-21",
+ "marks": {
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "wrong",
+   "why": "The page never says Delfin is private or unlisted; it is a letter of March 2024 telling of control by two Talisman funds from July 2018, and Delfin's June 2026 release names other investors (Mitsui O.S.K. Lines, Vitol, Diameter), so it does not show the status today."
+  },
+  "c2.round": {
+   "mark": "right",
+   "why": "Note: the money of June 2026 on the same page goes into the first phase of the project, not shown to be the company's own round."
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.owner": {
+   "mark": "right",
+   "why": "Note: the page also puts Stonepeak at 57% of the shares at 31 December 2025, expected to revert to 40% when revenue starts, and Williams at 10% of Louisiana LNG LLC."
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c14.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c14.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "p1": {
+   "mark": "wrong",
+   "why": "The list of partners is the 2025 report's and no longer whole: XRG's own page of 2 July 2026 says it completed the purchase of a 7.6% equity interest in Trains 4 and 5 and already held an indirect 11.7% of Phase 1, and the claim leaves XRG out."
+  },
+  "p2": {
+   "mark": "right",
+   "why": ""
+  },
+  "p3": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

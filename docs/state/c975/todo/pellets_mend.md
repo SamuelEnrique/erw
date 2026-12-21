@@ -23,11 +23,7 @@
 
 ## Cells the store has empty
 
-- **Enviva, LLC**: owner
 - **Fram Renewable Fuels, LLC**: status, owner, round
 - **Highland Pellets, LLC**: status, owner
 - **RWE AG**: role
-- **Sumitomo Corporation**: role
-- **Orsted**: status, owner, round
-- plant **Greenwood, South Carolina**: owner
-- event 2026-05-13: Highland FR asked Arkansas to raise the output limit in the air permit of its Pine Bluff pellet mill from 150,000 to 180,000 tonnes of pellets a year.: no present state
+- **Mitsubishi Corporation**: status, owner, round

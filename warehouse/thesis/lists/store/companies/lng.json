@@ -126,7 +126,20 @@
      "day": "2026-12-21"
     }
    },
-   "owner": null,
+   "owner": {
+    "value": "Kimmeridge, Mubadala Energy and CPP Investments",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/caturus-announces-final-investment-decision-for-9-5-mtpa-commonwealth-lng-export-facility-in-cameron-la-302773264.html"
+    ],
+    "said": "Kimmeridge, Mubadala Energy and CPP Investments provide new financing for Commonwealth LNG and continue as equity investors in Caturus",
+    "publisher": "Caturus LLC (PR Newswire)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, lng_mend",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
    "round": {
     "value": "financing that raises CPP Investments' stake in the Caturus platform to 31%, USD 1.2 billion",
     "pages": [
@@ -145,9 +158,7 @@
     "investors": "CPP Investments",
     "class": "investment"
    },
-   "gaps": [
-    "owner: the second reader marked what was found wrong: The email gives 52.6%, 24.1%, 22.8% and 0.5% as ownership interests in Commonwealth LNG, not in Caturus LLC, which it does not name; Caturus's own release of 15 May 2026 puts CPP Investments' total stake in the Caturus platform at 31%, not 22.8%."
-   ],
+   "gaps": [],
    "leads": [
     {
      "cell": "status or owner",
@@ -217,10 +228,26 @@
     },
     "as": "investors"
    },
-   "round": null,
+   "round": {
+    "value": "investment in the company, whether equity or debt is not said, not disclosed",
+    "pages": [
+     "https://delfinmidstream.com/wp-content/uploads/2026/06/Delfin_FID-Press-Release.pdf"
+    ],
+    "said": "“We are delighted to share in this milestone with Delfin after investing in the Company last year,” said Scott Goodwin and Jon Lewinsohn, co-founders and Managing Partners of Diameter.",
+    "publisher": "Delfin Midstream Inc.",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, lng_mend",
+     "day": "2026-12-21"
+    },
+    "date": "2025",
+    "kind": "investment in the company, whether equity or debt is not said",
+    "amount": "not disclosed",
+    "investors": "Diameter Capital Partners",
+    "class": "debt"
+   },
    "gaps": [
-    "status: the second reader marked what was found wrong: The release names some of Delfin's investors but nowhere says the company is private or unlisted, and Delfin's own company page does not say it either.",
-    "round: the second reader marked what was found wrong: The page says the group agreed to invest in the first phase of the Delfin LNG project, so it is project money and not shown to be Delfin Midstream's own equity round; the only investment in the company the page mentions is Diameter's of the year before and MOL's from 2023."
+    "status: the second reader marked what was found wrong: The page never says Delfin is private or unlisted; it is a letter of March 2024 telling of control by two Talisman funds from July 2018, and Delfin's June 2026 release names other investors (Mitsui O.S.K. Lines, Vitol, Diameter), so it does not show the status today."
    ],
    "leads": [
     {
@@ -349,7 +376,21 @@
      "reader": "lng_try5 b",
      "says": "Golden Pass LNG given status Private"
     }
-   ]
+   ],
+   "role": {
+    "value": "Runs the Golden Pass LNG export terminal: Train 1 made its first LNG on 30 March 2026, and Trains 2 and 3 were under construction.",
+    "pages": [
+     "https://www.energy.gov/documents/20260401-doegp-semi-annual-reportpdf"
+    ],
+    "said": "GPLNG has commenced commissioning and startup of Train 1, with first LNG production achieved on March 30, 2026. Construction on Trains 2 and 3 is ongoing.",
+    "publisher": "US Department of Energy (Golden Pass LNG Terminal LLC's report)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, lng_mend",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-04-01"
+   }
   },
   {
    "name": "NextDecade Corporation",
@@ -531,14 +572,38 @@
   },
   {
    "name": "Louisiana LNG Infrastructure LLC",
-   "status": null,
-   "owner": null,
-   "round": null,
-   "gaps": [
-    "status: the second reader marked what was found wrong: The same annual report calls Louisiana LNG Infrastructure LLC a subsidiary controlled by the Woodside Group, so its status is Subsidiary, not Private.",
-    "owner: the second reader marked what was found wrong: The same page's notes say Stonepeak held 57% (56.84%) of the shares at 31 December 2025 and Woodside 43%, a share that moves with contributions during construction and is expected to revert to 40% once the project earns revenue; 60/40 is the agreed split, not the holding at that date.",
-    "round: not found on a primary page"
-   ],
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/844551/000162828026010858/exhibit152-2025annualrep.htm"
+    ],
+    "said": "acquire a 40% interest in Louisiana LNG Infrastructure LLC, a subsidiary within the Group. The transaction completed on 25 June 2025 with the Group continuing to retain control of Louisiana LNG Infrastructure LLC.",
+    "publisher": "Woodside Energy Group Ltd (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, lng_mend",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Woodside Energy Group Ltd, which controls it; Stonepeak holds a non-controlling interest",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/844551/000162828026010858/exhibit152-2025annualrep.htm"
+    ],
+    "said": "Under the agreement, the Group still controls Louisiana LNG Infrastructure LLC, while Stonepeak now holds a non-controlling interest.",
+    "publisher": "Woodside Energy Group Ltd (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, lng_mend",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
    "leads": [
     {
      "cell": "status or owner",
@@ -570,19 +635,71 @@
      "reader": "lng_try5 b",
      "says": "Louisiana LNG row omits Stonepeak's share"
     }
-   ]
+   ],
+   "role": {
+    "value": "Has the permits for the Louisiana LNG project, where work on Trains 1, 2 and 3 is under way; first exports are expected in 2029.",
+    "pages": [
+     "https://www.energy.gov/sites/default/files/2026-10/2026.10.01%20LA%20LNG%20Semi-Annual%20Report.pdf"
+    ],
+    "said": "Louisiana LNG Infrastructure LLC (“LALNG”) is providing herein the semi-annual status report for the Woodside Louisiana LNG Project (the “Project”) ... LALNG has obtained all applicable federal, state, and local permits required for the Project at this time. ... concrete work for LNG Trains 1, 2, and 3 ... First exports from the Project are currently expected to commence in 2029.",
+    "publisher": "US Department of Energy (Louisiana LNG Infrastructure LLC's report)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, lng_mend",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-10-01"
+   }
   },
   {
    "name": "Plaquemines Expansion",
-   "status": null,
-   "owner": null,
-   "round": null,
-   "gaps": [
-    "status: no try states it",
-    "round: no try states the status, so whether a round applies is not known",
-    "owner: no try's row names the owner in a form the list reads"
-   ],
-   "leads": []
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.energy.gov/sites/default/files/2026-05/ord5418.pdf"
+    ],
+    "said": "It is an indirect, wholly-owned subsidiary of Venture Global LNG, Inc. (Venture Global)",
+    "publisher": "US Department of Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, lng_mend",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Venture Global LNG, Inc., indirectly and wholly",
+    "pages": [
+     "https://www.energy.gov/sites/default/files/2026-05/ord5418.pdf"
+    ],
+    "said": "It is an indirect, wholly-owned subsidiary of Venture Global LNG, Inc. (Venture Global)",
+    "publisher": "US Department of Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, lng_mend",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Plans an LNG export terminal beside the Plaquemines terminal in Plaquemines Parish, Louisiana; it applied to FERC on 17 November 2025 and expects first operation as early as 2029, if the approvals come when targeted.",
+    "pages": [
+     "https://www.energy.gov/sites/default/files/2026-10/Plaquemines%20Expansion%20October%202026%20DOE%20Progress%20Report.pdf"
+    ],
+    "said": "their application for the siting, construction, and operation of the Project on November 17, 2025 (“FERC Application”). As described in the FERC Application, the Project consists of an LNG export terminal and associated facilities to be sited adjacent to the LNG export terminal and associated facilities currently under construction and commissioning by Plaquemines LNG along the west bank of the Mississippi River in Plaquemines Parish, Louisiana ... Assuming that the necessary authorizations from FERC and DOE/HGEO are obtained when targeted, Plaquemines Expansion anticipates it will begin initial operation of the Project as early as 2029.",
+    "publisher": "US Department of Energy (Plaquemines Expansion, LLC's report)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, lng_mend",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-10-01"
+   }
   },
   {
    "name": "Argent LNG, LLC",
@@ -642,14 +759,38 @@
   },
   {
    "name": "Bechtel Energy Inc.",
-   "status": null,
-   "owner": null,
-   "round": null,
-   "gaps": [
-    "status: the second reader marked what was found wrong: The page speaks of the Bechtel group in its 2024 report ('Bechtel is a private company') and does not name Bechtel Energy Inc.; it says nothing of that company's own status, and it is more than a year old.",
-    "owner: No page read names Bechtel Energy Inc.'s direct parent (bechtel.com, its 2018 and 2020 reports, Cheniere's and NextDecade's filings); the 2018 and 2020 reports say only that Bechtel is privately owned by active management",
-    "round: No equity round of Bechtel on its site or in a filing read; that it is closely held rests on reports of 2018 and 2020, too old to stand for today"
-   ],
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1383650/000138365026000028/exhibit104cqpq22026form10q.htm"
+    ],
+    "said": "ATTACHMENT U FORM OF PARENT GUARANTEE ... is entered into by BECHTEL GLOBAL ENERGY, INC., a corporation organized and existing under the laws of the state of Delaware ... Engineering, Procurement and Construction agreement between Owner and Guarantor’s wholly owned affiliate BECHTEL ENERGY INC. (“Contractor”)",
+    "publisher": "Cheniere Energy Partners, L.P. (SEC filing: its construction contract with Bechtel Energy Inc.)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, lng_mend",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Bechtel Global Energy, Inc.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1383650/000138365026000028/exhibit104cqpq22026form10q.htm"
+    ],
+    "said": "ATTACHMENT U FORM OF PARENT GUARANTEE ... is entered into by BECHTEL GLOBAL ENERGY, INC., a corporation organized and existing under the laws of the state of Delaware ... Engineering, Procurement and Construction agreement between Owner and Guarantor’s wholly owned affiliate BECHTEL ENERGY INC. (“Contractor”)",
+    "publisher": "Cheniere Energy Partners, L.P. (SEC filing: its construction contract with Bechtel Energy Inc.)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, lng_mend",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
    "leads": [
     {
      "cell": "status or owner",
@@ -773,7 +914,21 @@
      "reader": "lng_try4 b",
      "says": "XRG's stake purchase has no Capital row"
     }
-   ]
+   ],
+   "role": {
+    "value": "Holds an indirect 11.7% stake in Trains 1, 2 and 3 of Rio Grande LNG in Texas, and has added a 7.6% equity interest in Trains 4 and 5.",
+    "pages": [
+     "https://www.xrg.com/en/news/XRG-Strengthens-US-LNG-Position-with-Second-Rio-Grande-LNG-Transaction-Completion"
+    ],
+    "said": "XRG has completed the acquisition of an additional equity interest in Trains 4 and 5 of Rio Grande LNG at the Port of Brownsville, Texas. ... by acquiring an additional 7.6% equity interest in Trains 4 and 5 of the project from an acquisition vehicle of Global Infrastructure Partners (GIP), a part of BlackRock. The transaction builds on XRG's initial investment in Rio Grande LNG, through which the company acquired an indirect 11.7% stake in Phase 1 of the project, including Trains 1, 2, and 3, also through GIP.",
+    "publisher": "XRG",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, lng_mend",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-07-02"
+   }
   },
   {
    "name": "Cheniere Energy Partners, L.P.",
@@ -806,7 +961,21 @@
      "reader": "lng_try5 a",
      "says": "Cheniere Energy Partners' June 2026 note amount is understated"
     }
-   ]
+   ],
+   "role": {
+    "value": "Owns the Sabine Pass LNG export terminal in Louisiana, with more than 30 million tonnes a year of capacity; at 30 September 2026 it was developing, before a final investment decision, an expansion of up to about 20 million tonnes a year.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1383650/000138365026000038/cqp-20260930.htm"
+    ],
+    "said": "We own a natural gas liquefaction and export facility located in Cameron Parish, Louisiana at Sabine Pass ... which has natural gas liquefaction facilities with total production capacity of over 30 mtpa of LNG (the “Liquefaction Project”) as of September 30, 2026. ... with an expected total peak production capacity of up to approximately 20 mtpa of LNG, inclusive of estimated debottlenecking opportunities (the “SPL Expansion Project”) ... The SPL Expansion Project requires, among other things, regulatory approvals and acceptable commercial and financing arrangements before we make a positive FID.",
+    "publisher": "Cheniere Energy Partners, L.P. (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, lng_mend",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-09-30"
+   }
   },
   {
    "name": "Sempra Infrastructure Partners, LP",
@@ -957,7 +1126,21 @@
      "reader": "lng_try2 a",
      "says": "Woodside row omits Stonepeak and Williams stakes in Louisiana LNG"
     }
-   ]
+   ],
+   "role": {
+    "value": "Builds the Louisiana LNG project, with a 90% interest in Louisiana LNG LLC: the project was 32% complete, with first LNG targeted in 2029.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/844551/000119312526427148/d166690dex991.htm"
+    ],
+    "said": "The Louisiana LNG Project remains on budget, targeting first LNG in 2029. It is 32% complete with Train 1 41% complete. ... Capital expenditure is reported on the basis of Woodside’s net ownership interests for each project as at 30 September 2026. Louisiana LNG (90% Louisiana LNG LLC, 60% Louisiana LNG Infrastructure LLC and 20% Driftwood Pipeline LLC)",
+    "publisher": "Woodside Energy Group Ltd (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, lng_mend",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-09-30"
+   }
   },
   {
    "name": "Sempra",
@@ -1226,8 +1409,8 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "owner: Who owns Glenfarne Group is not on alaska-lng.com, texaslng.com, the partners' releases or its DOE reports; glenfarnegroup.com refuses its robots file (403)",
-    "round: the second reader marked what was found wrong: The page does not say the USD 500 million is equity, and it went to the Texas LNG project, not to Glenfarne itself; Latham & Watkins, who acted for Glenfarne, call it a financing with both preferred equity and senior financing work, so it is not shown to be the company's own latest equity round."
+    "owner: glenfarnegroup.com refused the reader (robots file, HTTP 403); magnolialng.com refused it too (HTTP 202); alaska-lng.com, texaslng.com and the SEC filings of Glenfarne Merger Corp. say only that it is privately held, developed or founded by Brendan Duval, and name no owner",
+    "round: glenfarnegroup.com refused the reader (robots file, HTTP 403); magnolialng.com refused it too (HTTP 202); alaska-lng.com, texaslng.com and the SEC filings of Glenfarne Merger Corp. say only that it is privately held, developed or founded by Brendan Duval, and name no owner; the USD 500 million of July 2026 went to its Texas LNG project, not to the company"
    ],
    "leads": [],
    "role": {
@@ -1297,14 +1480,38 @@
   },
   {
    "name": "QatarEnergy",
-   "status": null,
-   "owner": null,
-   "round": null,
-   "gaps": [
-    "status: qatarenergy.qa shuts ClaudeBot out by name; EIA's Qatar overview, EIA's articles, trade.gov's Qatar guide and ConocoPhillips' 10-K name it without saying who owns it; state.gov refuses its robots file",
-    "owner: As for the status",
-    "round: No round applies to a state-owned company, but its status could not be read on a primary page"
-   ],
+   "status": {
+    "value": "State-owned",
+    "pages": [
+     "https://iq.com.qa/media/nqcayijj/2025-iq-governance-report_english.pdf"
+    ],
+    "said": "Industries Qatar was established by QatarEnergy, a Qatari state-owned public corporation established by Decree Law no. 10 of 1974",
+    "publisher": "Industries Qatar Q.P.S.C.",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, lng_mend",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "The Qatari state",
+    "pages": [
+     "https://iq.com.qa/media/nqcayijj/2025-iq-governance-report_english.pdf"
+    ],
+    "said": "Industries Qatar was established by QatarEnergy, a Qatari state-owned public corporation established by Decree Law no. 10 of 1974",
+    "publisher": "Industries Qatar Q.P.S.C.",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, lng_mend",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "state-owned"
+   },
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "Holds 70% of Golden Pass LNG in Texas, whose three trains have a nominal capacity of 2.0 billion cubic feet a day.",
@@ -1368,9 +1575,9 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "status: stonepeak.com's home, about, team and investments pages call it an alternative investment firm and do not say whether it is privately held",
-    "owner: Not on stonepeak.com's home, about, team or investments pages",
-    "round: Not on stonepeak.com's pages read"
+    "status: stonepeak.com pages and Stonepeak's SEC ownership filings (Schedule 13G of 2025): they name funds and general partners, none says who owns the firm",
+    "owner: stonepeak.com pages and Stonepeak's SEC ownership filings (Schedule 13G of 2025): they name funds and general partners, none says who owns the firm",
+    "round: stonepeak.com pages and Stonepeak's SEC ownership filings (Schedule 13G of 2025): they name funds and general partners, none says who owns the firm"
    ],
    "leads": [],
    "role": {
@@ -1558,9 +1765,9 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "status: kimmeridge.com calls it an alternative asset manager and does not say whether it is privately held",
-    "owner: Not on kimmeridge.com's home, team, news or investments pages",
-    "round: Not on kimmeridge.com's pages read"
+    "status: kimmeridge.com pages and Kimmeridge Energy Management Company, LLC's SEC ownership filings: they name its managers, none says who owns the firm",
+    "owner: kimmeridge.com pages and Kimmeridge Energy Management Company, LLC's SEC ownership filings: they name its managers, none says who owns the firm",
+    "round: kimmeridge.com pages and Kimmeridge Energy Management Company, LLC's SEC ownership filings: they name its managers, none says who owns the firm"
    ],
    "leads": [],
    "role": {
@@ -1630,14 +1837,38 @@
   },
   {
    "name": "CPP Investments",
-   "status": null,
-   "owner": null,
-   "round": null,
-   "gaps": [
-    "status: cppinvestments.com does not serve its robots file to the reader (202) and Canada's laws site shuts ClaudeBot out by name",
-    "owner: As for the status",
-    "round: As for the status"
-   ],
+   "status": {
+    "value": "State-owned",
+    "pages": [
+     "https://www.energy.gov/sites/default/files/2026-06/Commonwealth%20LNG%20DOE%20Notice%20of%20Change%20in%20Control%20%28CPP%29.pdf"
+    ],
+    "said": "CPP Investments is a federal Crown corporation that is owned by the Government of Canada but that is governed and managed independently of the Canada Pension Plan and at an arm’s length from the government.",
+    "publisher": "US Department of Energy (Commonwealth LNG, LLC's notice)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, lng_mend",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "The Government of Canada",
+    "pages": [
+     "https://www.energy.gov/sites/default/files/2026-06/Commonwealth%20LNG%20DOE%20Notice%20of%20Change%20in%20Control%20%28CPP%29.pdf"
+    ],
+    "said": "CPP Investments is a federal Crown corporation that is owned by the Government of Canada but that is governed and managed independently of the Canada Pension Plan and at an arm’s length from the government.",
+    "publisher": "US Department of Energy (Commonwealth LNG, LLC's notice)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, lng_mend",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "state-owned"
+   },
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "Holds 22.8% of Caturus, the owner of Commonwealth LNG in Louisiana, bought in May 2026.",
@@ -2163,14 +2394,18 @@
    "plant": "Louisiana LNG",
    "counted": "lng_try5, the Companies table",
    "owner": {
-    "value": "Louisiana LNG Infrastructure LLC",
-    "role": "developer",
+    "value": "Louisiana LNG Infrastructure LLC, which the Woodside group controls and in which Stonepeak holds a non-controlling interest; Williams holds 10% of Louisiana LNG LLC",
     "pages": [
-     "https://www.energy.gov/sites/default/files/2025-12/ord4373-C.pdf",
-     "https://www.eia.gov/todayinenergy/detail.php?id=67264"
+     "https://www.sec.gov/Archives/edgar/data/844551/000162828026010858/exhibit152-2025annualrep.htm"
     ],
-    "from": "docs/state/c930/reports/lng_try5.md",
-    "said": "Develops Louisiana LNG, whose Phase 1 reached a final investment decision in 2025"
+    "said": "In 2025 we completed the sales of an equity interest in Louisiana LNG Infrastructure LLC to Stonepeak (40%) and equity interests in Louisiana LNG LLC (10%) and Driftwood Pipeline LLC (80%) to Williams ... Under the agreement, the Group still controls Louisiana LNG Infrastructure LLC, while Stonepeak now holds a non-controlling interest.",
+    "publisher": "Woodside Energy Group Ltd (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, lng_mend",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
    }
   },
   {
@@ -2231,13 +2466,18 @@
    "plant": "Port Fourchon LNG export terminal",
    "counted": "lng_try5, the Companies table",
    "owner": {
-    "value": "Argent LNG, LLC",
-    "role": "developer",
+    "value": "Argent LNG, LLC, whose sole member is Argent LNG HoldCo LLC; Argent LNG Holdings LLC, whose sole member is Jonathan Bass, holds a controlling interest in HoldCo, and Baker Hughes Energy Services LLC holds 5% of it",
     "pages": [
      "https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf"
     ],
-    "from": "docs/state/c930/reports/lng_try5.md",
-    "said": "Plans an LNG export terminal at Port Fourchon in Lafourche Parish, Louisiana"
+    "said": "Argent LNG states that it “owns the assets for the project.”16 According to Argent LNG, Argent LNG HoldCo LLC (HoldCo), a Delaware limited liability company, is the sole member of Argent LNG. ... Argent LNG adds that Argent LNG Holdings LLC, a Delaware limited liability company (Argent Holdings), owns a controlling equity interest in HoldCo, while Baker Hughes Energy Services LLC, a Delaware limited liability company, owns a minority percentage (5%) of the equity of HoldCo. ... represents that Jonathan Bass is the sole member of Argent Holdings.",
+    "publisher": "US Department of Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, lng_mend",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
    }
   },
   {
@@ -2314,34 +2554,15 @@
   }
  ],
  "gaps": [
-  "Caturus LLC: owner: the second reader marked what was found wrong: The email gives 52.6%, 24.1%, 22.8% and 0.5% as ownership interests in Commonwealth LNG, not in Caturus LLC, which it does not name; Caturus's own release of 15 May 2026 puts CPP Investments' total stake in the Caturus platform at 31%, not 22.8%.",
-  "Delfin Midstream Inc.: status: the second reader marked what was found wrong: The release names some of Delfin's investors but nowhere says the company is private or unlisted, and Delfin's own company page does not say it either.",
-  "Delfin Midstream Inc.: round: the second reader marked what was found wrong: The page says the group agreed to invest in the first phase of the Delfin LNG project, so it is project money and not shown to be Delfin Midstream's own equity round; the only investment in the company the page mentions is Diameter's of the year before and MOL's from 2023.",
-  "Louisiana LNG Infrastructure LLC: status: the second reader marked what was found wrong: The same annual report calls Louisiana LNG Infrastructure LLC a subsidiary controlled by the Woodside Group, so its status is Subsidiary, not Private.",
-  "Louisiana LNG Infrastructure LLC: owner: the second reader marked what was found wrong: The same page's notes say Stonepeak held 57% (56.84%) of the shares at 31 December 2025 and Woodside 43%, a share that moves with contributions during construction and is expected to revert to 40% once the project earns revenue; 60/40 is the agreed split, not the holding at that date.",
-  "Louisiana LNG Infrastructure LLC: round: not found on a primary page",
-  "Plaquemines Expansion: status: no try states it",
-  "Plaquemines Expansion: round: no try states the status, so whether a round applies is not known",
-  "Plaquemines Expansion: owner: no try's row names the owner in a form the list reads",
-  "Bechtel Energy Inc.: status: the second reader marked what was found wrong: The page speaks of the Bechtel group in its 2024 report ('Bechtel is a private company') and does not name Bechtel Energy Inc.; it says nothing of that company's own status, and it is more than a year old.",
-  "Bechtel Energy Inc.: owner: No page read names Bechtel Energy Inc.'s direct parent (bechtel.com, its 2018 and 2020 reports, Cheniere's and NextDecade's filings); the 2018 and 2020 reports say only that Bechtel is privately owned by active management",
-  "Bechtel Energy Inc.: round: No equity round of Bechtel on its site or in a filing read; that it is closely held rests on reports of 2018 and 2020, too old to stand for today",
-  "Glenfarne: owner: Who owns Glenfarne Group is not on alaska-lng.com, texaslng.com, the partners' releases or its DOE reports; glenfarnegroup.com refuses its robots file (403)",
-  "Glenfarne: round: the second reader marked what was found wrong: The page does not say the USD 500 million is equity, and it went to the Texas LNG project, not to Glenfarne itself; Latham & Watkins, who acted for Glenfarne, call it a financing with both preferred equity and senior financing work, so it is not shown to be the company's own latest equity round.",
-  "QatarEnergy: status: qatarenergy.qa shuts ClaudeBot out by name; EIA's Qatar overview, EIA's articles, trade.gov's Qatar guide and ConocoPhillips' 10-K name it without saying who owns it; state.gov refuses its robots file",
-  "QatarEnergy: owner: As for the status",
-  "QatarEnergy: round: No round applies to a state-owned company, but its status could not be read on a primary page",
-  "Stonepeak: status: stonepeak.com's home, about, team and investments pages call it an alternative investment firm and do not say whether it is privately held",
-  "Stonepeak: owner: Not on stonepeak.com's home, about, team or investments pages",
-  "Stonepeak: round: Not on stonepeak.com's pages read",
-  "Kimmeridge: status: kimmeridge.com calls it an alternative asset manager and does not say whether it is privately held",
-  "Kimmeridge: owner: Not on kimmeridge.com's home, team, news or investments pages",
-  "Kimmeridge: round: Not on kimmeridge.com's pages read",
-  "CPP Investments: status: cppinvestments.com does not serve its robots file to the reader (202) and Canada's laws site shuts ClaudeBot out by name",
-  "CPP Investments: owner: As for the status",
-  "CPP Investments: round: As for the status",
-  "plant Rio Grande LNG terminal: who owns it was not found on a primary page",
-  "plant Louisiana LNG: who owns it was not found on a primary page",
-  "plant Port Fourchon LNG export terminal: who owns it was not found on a primary page"
+  "Delfin Midstream Inc.: status: the second reader marked what was found wrong: The page never says Delfin is private or unlisted; it is a letter of March 2024 telling of control by two Talisman funds from July 2018, and Delfin's June 2026 release names other investors (Mitsui O.S.K. Lines, Vitol, Diameter), so it does not show the status today.",
+  "Glenfarne: owner: glenfarnegroup.com refused the reader (robots file, HTTP 403); magnolialng.com refused it too (HTTP 202); alaska-lng.com, texaslng.com and the SEC filings of Glenfarne Merger Corp. say only that it is privately held, developed or founded by Brendan Duval, and name no owner",
+  "Glenfarne: round: glenfarnegroup.com refused the reader (robots file, HTTP 403); magnolialng.com refused it too (HTTP 202); alaska-lng.com, texaslng.com and the SEC filings of Glenfarne Merger Corp. say only that it is privately held, developed or founded by Brendan Duval, and name no owner; the USD 500 million of July 2026 went to its Texas LNG project, not to the company",
+  "Stonepeak: status: stonepeak.com pages and Stonepeak's SEC ownership filings (Schedule 13G of 2025): they name funds and general partners, none says who owns the firm",
+  "Stonepeak: owner: stonepeak.com pages and Stonepeak's SEC ownership filings (Schedule 13G of 2025): they name funds and general partners, none says who owns the firm",
+  "Stonepeak: round: stonepeak.com pages and Stonepeak's SEC ownership filings (Schedule 13G of 2025): they name funds and general partners, none says who owns the firm",
+  "Kimmeridge: status: kimmeridge.com pages and Kimmeridge Energy Management Company, LLC's SEC ownership filings: they name its managers, none says who owns the firm",
+  "Kimmeridge: owner: kimmeridge.com pages and Kimmeridge Energy Management Company, LLC's SEC ownership filings: they name its managers, none says who owns the firm",
+  "Kimmeridge: round: kimmeridge.com pages and Kimmeridge Energy Management Company, LLC's SEC ownership filings: they name its managers, none says who owns the firm",
+  "plant Rio Grande LNG terminal: who owns it was not found on a primary page"
  ]
 }

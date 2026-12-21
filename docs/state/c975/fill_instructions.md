@@ -31,7 +31,7 @@ It obeys robots files, paused publishers and terms, and keeps the text the check
 browser, an archive or a cache in its place, and never look for a way round a refusal: a page it refuses goes in
 `permission` (address, why) and you look for another primary page that says the same. A search result's summary is
 never a source: open the page. SEC filings: search for the filing's address on www.sec.gov/Archives, or read
-`https://data.sec.gov/submissions/CIK##########.json` for a company's list of filings. Several reads can go in one
+`https://data.sec.gov/submissions/CIK##########.json` for a company's list of filings (one line a filing, with its address). `--links WORDS` shows a page's links. Several reads can go in one
 command, in the background with `&` and `wait`, so long as they are of different hosts.
 
 ## The cells

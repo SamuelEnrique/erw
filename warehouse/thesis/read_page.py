@@ -7,6 +7,7 @@ standing in for the model) names its page, the passage and the day read. This co
 read, by the filler and by the second reader alike:
 
     python warehouse/thesis/read_page.py URL [--find WORDS] [--chars N] [--from N]     the page's text
+    python warehouse/thesis/read_page.py URL --links [WORDS]                           the page's links, those holding WORDS
     python warehouse/thesis/read_page.py --check URL --said "the passage"              exit 0 when the words stand in it
 
 It keeps the rules of pages.py (one plain GET, the ERW's user agent, robots.txt read first, never a paused publisher or a
@@ -28,6 +29,7 @@ Exit 0 read (or the passage stands), 1 refused or not read (or the passage does 
 import argparse
 import datetime as dt
 import hashlib
+import html
 import importlib.util
 import json
 import os
@@ -40,7 +42,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 STORE = os.environ.get("THESIS_PAGES_DIR") or os.path.join(ROOT, "runs", "c975", "pages")
 OURS = ("claudebot", "anthropic-ai", "claude-web", "claude-user", "claude-searchbot")
-MAX_BYTES = 12_000_000
+MAX_BYTES = 40_000_000      # a large company's annual report with its tables is 15 to 30 MB
 _spec = importlib.util.spec_from_file_location("erw_thesis_pages_reader", os.path.join(HERE, "pages.py"))
 pg = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(pg)
@@ -264,7 +266,9 @@ def read(url, again=False, get=None):
             if cut:
                 rec["why"] = f"longer than {MAX_BYTES} bytes"
                 break
-            text = pg.text_of(head.get("content-type", ""), body)[1]
+            kind = head.get("content-type", "")
+            text = json_text(body) if "json" in kind.lower() else pg.text_of(kind, body)[1]
+            rec["links"] = links_of(body, target) if "html" in kind.lower() else []
             rec["sha256"] = hashlib.sha256(body).hexdigest()
             rec["text"], rec["ok"] = text or "", bool((text or "").strip())
             if not rec["ok"]:
@@ -280,6 +284,36 @@ def read(url, again=False, get=None):
         with open(os.path.join(STORE, "refused.jsonl"), "a", encoding="utf-8") as f:
             f.write(json.dumps({k: rec[k] for k in ("url", "final_url", "day", "status", "why")}) + "\n")
     return rec
+
+
+def json_text(body):
+    """A JSON answer as lines of text. SEC's list of a company's filings (data.sec.gov/submissions/CIK##########.json), held
+    as columns, is one line a filing: date, form, items, and the filing's address (session 31003: fillers and second readers
+    could not read the one page that shows whether a later Form D or 8-K exists)."""
+    d = json.loads(body.decode("utf-8", "replace"))
+    recent = ((d.get("filings") or {}).get("recent") or {}) if isinstance(d, dict) else {}
+    if recent.get("accessionNumber"):
+        cik = str(d.get("cik", "")).lstrip("0")
+        head = [f"{d.get('name', '')}, CIK {cik}; former names: {', '.join(x.get('name', '') for x in d.get('formerNames') or []) or 'none'}; "
+                f"tickers: {', '.join(d.get('tickers') or []) or 'none'}; SIC: {d.get('sicDescription', '')}. Its latest filings, newest first:"]
+        cols = [recent.get(k) or [] for k in ("filingDate", "form", "items", "primaryDocDescription", "accessionNumber", "primaryDocument")]
+        for when, form, items, what, acc, doc in zip(*cols):
+            head.append(f"{when} | {form} | {items} | {what} | https://www.sec.gov/Archives/edgar/data/{cik}/{acc.replace('-', '')}/{doc}")
+        return "\n".join(head)
+    return json.dumps(d, ensure_ascii=False, indent=0)[:2_000_000]
+
+
+def links_of(body, base):
+    """The links of an HTML page, [words, address], in the page's order, each address once."""
+    out, seen = [], set()
+    for m in re.finditer(rb"<a\b[^>]*?\bhref\s*=\s*[\"']([^\"']+)[\"'][^>]*>(.*?)</a>", body, re.I | re.S):
+        to = urllib.parse.urljoin(base, html.unescape(m.group(1).decode("utf-8", "replace").strip()))
+        if not to.startswith("http") or to in seen:
+            continue
+        seen.add(to)
+        said = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", m.group(2).decode("utf-8", "replace")))).strip()
+        out.append([said[:160], to])
+    return out[:2000]
 
 
 def windows(text, words, width=700, most=8):
@@ -301,6 +335,7 @@ def main(argv=None):
     ap.add_argument("--find", default="", help="show only the parts around these words, | between them")
     ap.add_argument("--chars", type=int, default=6000)
     ap.add_argument("--from", dest="start", type=int, default=0)
+    ap.add_argument("--links", nargs="?", const="", default=None, help="the page's links, those whose words or address hold WORDS (| between them)")
     ap.add_argument("--again", action="store_true")
     ap.add_argument("--check", action="store_true", help="say whether --said stands in the page")
     ap.add_argument("--said", default="")
@@ -320,7 +355,14 @@ def main(argv=None):
         ok = stands(a.said, rec["text"])
         print("the passage stands in the page" if ok else "the passage does NOT stand in the page")
         return 0 if ok else 1
-    if a.find:
+    if a.links is not None:
+        want = [w.strip().lower() for w in a.links.split("|") if w.strip()]
+        if "links" not in rec:
+            print("read before links were kept: add --again")
+            return 1
+        got = [f"{t or '(no words)'} -> {u}" for t, u in rec["links"] if not want or any(w in (t + " " + u).lower() for w in want)]
+        print("\n".join(got[:300]) if got else "no such link on the page")
+    elif a.find:
         got = windows(rec["text"], a.find)
         print("\n---\n".join(got) if got else f"none of {a.find!r} is on the page")
     else:

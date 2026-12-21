@@ -1,0 +1,30 @@
+{
+ "by": "second reader, pellets mend",
+ "day": "2026-12-21",
+ "marks": {
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "p1": {
+   "mark": "right",
+   "why": "Note: the page says 'Our plants'; Enviva's 10-K for 2022 lists Greenwood as wholly owned."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": "Note: this page gives the approval, the day and the active code; that R1 is the rise to 180,000 tonnes is in the statement of basis of the same permit number."
+  }
+ }
+}

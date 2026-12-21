@@ -583,7 +583,19 @@
     "day": "2026-12-21"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-09-15",
+    "what": "Arkansas approved Highland FR's air permit 0684-AOP-R1, the revision asked for, and lists it as active.",
+    "pages": [
+     "https://www.adeq.state.ar.us/home/pdssql/p_permit_details_air.aspx?PmtNbr=0684-AOP-R1"
+    ],
+    "said": "Details for Permit Number: 0684-AOP-R1 ... Permit Status Code: A - Active ... Facility Name: Highland FR LLC ... Date Approved: 9/15/2026",
+    "publisher": "Arkansas Division of Environmental Quality",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_mend",
+     "day": "2026-12-21"
+    }
    }
   },
   {
@@ -1018,7 +1030,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-05-13 Highland FR asked Arkansas to raise the output limit: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): The twelve months hold only Drax events (pellets_try2 a)",
   "missing or stale (a reader's lead): Ofgem's December 2026 audit of Drax is missing (pellets_try2 a)",
   "missing or stale (a reader's lead): Drax's Canadian review and closure are missing (pellets_try2 a)",

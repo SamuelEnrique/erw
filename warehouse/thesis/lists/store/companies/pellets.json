@@ -66,7 +66,20 @@
      "day": "2026-12-21"
     }
    },
-   "owner": null,
+   "owner": {
+    "value": "A-ENV Funding LP, a vehicle of the private equity firm American Industrial Partners, with 43.0% of the units at 6 December 2024; the page does not name the other holders",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1592057/000110465924128584/tm2430857d1_sc13d.htm"
+    ],
+    "said": "AIP VIII Cayman GP is a private equity fund affiliated with the private equity firm commonly known as American Industrial Partners. ... Immediately prior to the effectiveness of the LLC Conversion, Lightship III directly held 32,230,491 shares of Common Stock representing 43.0% of the outstanding Common Stock ... Lightship III transferred all of the Common Units that it held to A-ENV Funding ... A-ENV Funding directly holds 32,230,491 Common Units and each of (1) A-ENV Funding; (2) A-ENV GP, as general partner of A-ENV Funding; (3) Global Corp Holding, as sole member of A-ENV GP; (4) AIP VIII Cayman GP, as general partner of Global Corp Holding",
+    "publisher": "A-ENV Funding LP and American Industrial Partners (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_mend",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
    "round": {
     "value": "Rights offering of new common stock on leaving Chapter 11, USD 92.3 million for the shares Lightship Capital III LP bought under its commitments; the page gives no total for the offering",
     "pages": [
@@ -85,9 +98,7 @@
     "investors": "Lightship Capital III LP (American Industrial Partners) and other holders",
     "class": "public offering"
    },
-   "gaps": [
-    "owner: the second reader marked what was found wrong: The same filing says that on 6 December 2024, right after the conversion, Lightship Capital III LP transferred all its units to A-ENV Funding LP and then held no voting or dispositive power; the holder of the 43.0% is A-ENV Funding LP, another American Industrial Partners vehicle."
-   ],
+   "gaps": [],
    "leads": [
     {
      "cell": "round",
@@ -121,9 +132,9 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "status: framfuels.com (home, about, mills, team pages): no word of ownership or listing",
-    "owner: framfuels.com (home, about, mills, team pages): no owner named",
-    "round: framfuels.com and web search: no equity round on a primary page"
+    "status: framfuels.com pages, the SEC filings of Enviva and the pages of sbp-cert.org: none says who owns it or whether it is private",
+    "owner: framfuels.com pages, the SEC filings of Enviva and the pages of sbp-cert.org: none says who owns it or whether it is private",
+    "round: framfuels.com pages, the SEC filings of Enviva and the pages of sbp-cert.org: none says who owns it or whether it is private"
    ],
    "leads": [
     {
@@ -175,8 +186,8 @@
     "class": "investment"
    },
    "gaps": [
-    "status: oic.com calls it a company OIC has funded, not who owns it; www.highlandpellets.com gives no readable text",
-    "owner: oic.com, www.highlandpellets.com, the Arkansas air permit of its Pine Bluff mill: no owner named"
+    "status: highland-pellets.com and highlandllcgroup.com do not serve their robots file to the reader (HTTP 202); the Sustainable Biomass Program audit report of 2021 and the Arkansas air permit name no owner and do not say it is private",
+    "owner: highland-pellets.com and highlandllcgroup.com do not serve their robots file to the reader (HTTP 202); the Sustainable Biomass Program audit report of 2021 and the Arkansas air permit name no owner and do not say it is private"
    ],
    "leads": [],
    "role": {
@@ -546,18 +557,47 @@
     "why": "listed"
    },
    "gaps": [],
-   "leads": []
+   "leads": [],
+   "role": {
+    "value": "Contracted with Enviva's sponsor to take 250,000 tonnes of wood pellets a year for 15 years from 2021, for new biomass power plants in Japan",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1592057/000159205719000003/eva-20181231x10k.htm"
+    ],
+    "said": "Our sponsor has executed the following take-or-pay off-take contacts to supply new biomass power plants in Japan: ... A 15-year, 250,000 MTPY contact with Sumitomo Corporation commencing in 2021",
+    "publisher": "Enviva Partners, LP (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_mend",
+     "day": "2026-12-21"
+    },
+    "as_of": "2018-12-31"
+   }
   },
   {
    "name": "Orsted",
-   "status": null,
-   "owner": null,
-   "round": null,
-   "gaps": [
-    "status: orsted.com refuses its robots file (403); no other primary page read",
-    "owner: orsted.com refuses its robots file (403); no other primary page read",
-    "round: orsted.com refuses its robots file (403); no other primary page read"
-   ],
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://via.ritzau.dk/ir-files/13560592/15149012/29185/Orsted%20CA%20No.%2009.pdf"
+    ],
+    "said": "Ørsted's shares are listed on Nasdaq Copenhagen (Orsted).",
+    "publisher": "Orsted A/S (company announcement, Ritzau)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_mend",
+     "day": "2026-12-21"
+    },
+    "ticker": "Nasdaq Copenhagen: ORSTED"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "European buyer, one of the six customers Enviva expected to take substantially all its pellets in 2023",
@@ -572,6 +612,32 @@
      "day": "2026-12-21"
     },
     "as_of": "2023"
+   }
+  },
+  {
+   "name": "Mitsubishi Corporation",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: mitsubishicorp.com refused the reader (robots file, HTTP 403); no other primary page read says it",
+    "owner: mitsubishicorp.com refused the reader (robots file, HTTP 403); no other primary page read says it",
+    "round: mitsubishicorp.com refused the reader (robots file, HTTP 403); no other primary page read says it"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Contracted with Enviva in 2018 to take 180,000 tonnes of wood pellets a year for 15 years from 2022",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1592057/000159205719000003/eva-20181231x10k.htm"
+    ],
+    "said": "During the year ended December 31, 2018, we have executed the following new take-or-pay off-take contracts: ... A 15-year, 180,000 MTPY contract with Mitsubishi Corporation commencing in 2022",
+    "publisher": "Enviva Partners, LP (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_mend",
+     "day": "2026-12-21"
+    },
+    "as_of": "2018-12-31"
    }
   }
  ],
@@ -687,7 +753,20 @@
   {
    "plant": "Greenwood, South Carolina",
    "counted": 1,
-   "owner": null
+   "owner": {
+    "value": "Enviva, LLC",
+    "pages": [
+     "https://www.envivabiomass.com/our-process/locations/plants/"
+    ],
+    "said": "Our Plants Our manufacturing facilities operate 24/7 across the U.S. Southeast ... Greenwood, SC",
+    "publisher": "Enviva, LLC",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_mend",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
   },
   {
    "plant": "Hamlet, North Carolina",
@@ -871,15 +950,13 @@
   }
  ],
  "gaps": [
-  "Enviva, LLC: owner: the second reader marked what was found wrong: The same filing says that on 6 December 2024, right after the conversion, Lightship Capital III LP transferred all its units to A-ENV Funding LP and then held no voting or dispositive power; the holder of the 43.0% is A-ENV Funding LP, another American Industrial Partners vehicle.",
-  "Fram Renewable Fuels, LLC: status: framfuels.com (home, about, mills, team pages): no word of ownership or listing",
-  "Fram Renewable Fuels, LLC: owner: framfuels.com (home, about, mills, team pages): no owner named",
-  "Fram Renewable Fuels, LLC: round: framfuels.com and web search: no equity round on a primary page",
-  "Highland Pellets, LLC: status: oic.com calls it a company OIC has funded, not who owns it; www.highlandpellets.com gives no readable text",
-  "Highland Pellets, LLC: owner: oic.com, www.highlandpellets.com, the Arkansas air permit of its Pine Bluff mill: no owner named",
-  "Orsted: status: orsted.com refuses its robots file (403); no other primary page read",
-  "Orsted: owner: orsted.com refuses its robots file (403); no other primary page read",
-  "Orsted: round: orsted.com refuses its robots file (403); no other primary page read",
-  "plant Greenwood, South Carolina: who owns it was not found on a primary page"
+  "Fram Renewable Fuels, LLC: status: framfuels.com pages, the SEC filings of Enviva and the pages of sbp-cert.org: none says who owns it or whether it is private",
+  "Fram Renewable Fuels, LLC: owner: framfuels.com pages, the SEC filings of Enviva and the pages of sbp-cert.org: none says who owns it or whether it is private",
+  "Fram Renewable Fuels, LLC: round: framfuels.com pages, the SEC filings of Enviva and the pages of sbp-cert.org: none says who owns it or whether it is private",
+  "Highland Pellets, LLC: status: highland-pellets.com and highlandllcgroup.com do not serve their robots file to the reader (HTTP 202); the Sustainable Biomass Program audit report of 2021 and the Arkansas air permit name no owner and do not say it is private",
+  "Highland Pellets, LLC: owner: highland-pellets.com and highlandllcgroup.com do not serve their robots file to the reader (HTTP 202); the Sustainable Biomass Program audit report of 2021 and the Arkansas air permit name no owner and do not say it is private",
+  "Mitsubishi Corporation: status: mitsubishicorp.com refused the reader (robots file, HTTP 403); no other primary page read says it",
+  "Mitsubishi Corporation: owner: mitsubishicorp.com refused the reader (robots file, HTTP 403); no other primary page read says it",
+  "Mitsubishi Corporation: round: mitsubishicorp.com refused the reader (robots file, HTTP 403); no other primary page read says it"
  ]
 }

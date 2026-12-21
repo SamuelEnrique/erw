@@ -56,26 +56,20 @@
 - the event "Cheniere signed agreements to sell QatarEnergy 4 million tonnes of LNG a year from Sabine Pass and Corpus Christi, from the early 2030s through 2054." was followed on 2026-11-30: Cheniere took the investment decision that 1 of the 4 million tonnes a year waited on.
   - page: https://lngir.cheniere.com/news-events/press-releases/detail/354/cheniere-announces-positive-final-investment-decision-on
   - the reader: wrong: The day is the announcement's, not the decision's: the page says on 30 November 2026 only that the decision "has" been made, and the partnership's 8-K puts the decision on 23 November and the notice to proceed on 25 November 2026 (https://www.sec.gov/Archives/edgar/data/1383650/000119312526482174/d175087d8k.htm); "announced" on 30 November would be right.
+- Delfin Midstream Inc.: is Private, today
+  - page: https://www.energy.gov/sites/default/files/2024-03/Delfin%20DOE%20Extension%20request%20%28030124%20FINAL%29.pdf
+  - the reader: wrong: The page never says Delfin is private or unlisted; it is a letter of March 2024 telling of control by two Talisman funds from July 2018, and Delfin's June 2026 release names other investors (Mitsui O.S.K. Lines, Vitol, Diameter), so it does not show the status today.
+- plant Rio Grande LNG terminal: is owned by NextDecade Corporation in joint ventures, as its report for 2025 gives them: for Phase 1 with equity partners the passage does not name, for Train 4 with Global Infrastructure Partners, GIC, Mubadala Investment Company and TotalEnergies, and for Train 5 with the first three of these
+  - page: https://www.sec.gov/Archives/edgar/data/1612720/000161272026000009/next-20251231.htm
+  - the reader: wrong: The list of partners is the 2025 report's and no longer whole: XRG's own page of 2 July 2026 says it completed the purchase of a 7.6% equity interest in Trains 4 and 5 and already held an indirect 11.7% of Phase 1, and the claim leaves XRG out.
 
 ## Cells the store has empty
 
-- **Caturus LLC**: owner
-- **Delfin Midstream Inc.**: status, round
-- **Golden Pass LNG**: role
-- **Louisiana LNG Infrastructure LLC**: role, status, owner, round
-- **Plaquemines Expansion**: role, status, owner, round
-- **Bechtel Energy Inc.**: status, owner, round
-- **XRG**: role
-- **Cheniere Energy Partners, L.P.**: role
-- **Woodside Energy Group Ltd**: role
+- **Delfin Midstream Inc.**: status
 - **Glenfarne**: owner, round
-- **QatarEnergy**: status, owner, round
 - **Stonepeak**: status, owner, round
 - **Kimmeridge**: status, owner, round
-- **CPP Investments**: status, owner, round
 - plant **Rio Grande LNG terminal**: owner
-- plant **Louisiana LNG**: owner
-- plant **Port Fourchon LNG export terminal**: owner
 - event 2026-10-22: Cheniere signed agreements to sell QatarEnergy 4 million tonnes of LNG a year from Sabine Pass and Corpus Christi, from the early 2030s through 2054.: no present state
 - event 2026-08-17: Venture Global CP2 LNG, LLC, Venture Global CP Express, LLC; Notice of Scoping Period Requesting Comments on Environmental Issues for the Proposed CP2 LNG Expan: not read first-hand
 - event 2026-08-03: Rio Grande LNG Train 6, LLC; Notice of Intent To Prepare an Environmental Impact Statement for the Proposed Rio Grande LNG Expansion Project, Request for Commen: not read first-hand
