@@ -1,0 +1,43 @@
+{
+ "key": "pellets",
+ "niche": "US wood pellet production for export",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.owner",
+   "claim": "Enviva, LLC: its named investors include A-ENV Funding LP, a vehicle of the private equity firm American Industrial Partners, with 43.0% of the units at 6 December 2024; the page does not name the other holders",
+   "url": "https://www.sec.gov/Archives/edgar/data/1592057/000110465924128584/tm2430857d1_sc13d.htm",
+   "said": "AIP VIII Cayman GP is a private equity fund affiliated with the private equity firm commonly known as American Industrial Partners. ... Immediately prior to the effectiveness of the LLC Conversion, Lightship III directly held 32,230,491 shares of Common Stock representing 43.0% of the outstanding Common Stock ... Lightship III transferred all of the Common Units that it held to A-ENV Funding ... A-ENV Funding directly holds 32,230,491 Common Units and each of (1) A-ENV Funding; (2) A-ENV GP, as general partner of A-ENV Funding; (3) Global Corp Holding, as sole member of A-ENV GP; (4) AIP VIII Cayman GP, as general partner of Global Corp Holding"
+  },
+  {
+   "id": "c5.role",
+   "claim": "Sumitomo Corporation: what it does in the niche: Contracted with Enviva's sponsor to take 250,000 tonnes of wood pellets a year for 15 years from 2021, for new biomass power plants in Japan (as of 2018-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1592057/000159205719000003/eva-20181231x10k.htm",
+   "said": "Our sponsor has executed the following take-or-pay off-take contacts to supply new biomass power plants in Japan: ... A 15-year, 250,000 MTPY contact with Sumitomo Corporation commencing in 2021"
+  },
+  {
+   "id": "c6.role",
+   "claim": "Mitsubishi Corporation: what it does in the niche: Contracted with Enviva in 2018 to take 180,000 tonnes of wood pellets a year for 15 years from 2022 (as of 2018-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1592057/000159205719000003/eva-20181231x10k.htm",
+   "said": "During the year ended December 31, 2018, we have executed the following new take-or-pay off-take contracts: ... A 15-year, 180,000 MTPY contract with Mitsubishi Corporation commencing in 2022"
+  },
+  {
+   "id": "c7.status",
+   "claim": "Orsted: is Public, listed as Nasdaq Copenhagen: ORSTED, today",
+   "url": "https://via.ritzau.dk/ir-files/13560592/15149012/29185/Orsted%20CA%20No.%2009.pdf",
+   "said": "Ørsted's shares are listed on Nasdaq Copenhagen (Orsted)."
+  },
+  {
+   "id": "p1",
+   "claim": "plant Greenwood, South Carolina: is owned by Enviva, LLC",
+   "url": "https://www.envivabiomass.com/our-process/locations/plants/",
+   "said": "Our Plants Our manufacturing facilities operate 24/7 across the U.S. Southeast ... Greenwood, SC"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Highland FR asked Arkansas to raise the output limit in the air permit of its Pine Bluff pellet mill from 150,000 to 180,000 tonnes of pellets a year.\" was followed on 2026-09-15: Arkansas approved Highland FR's air permit 0684-AOP-R1, the revision asked for, and lists it as active.",
+   "url": "https://www.adeq.state.ar.us/home/pdssql/p_permit_details_air.aspx?PmtNbr=0684-AOP-R1",
+   "said": "Details for Permit Number: 0684-AOP-R1 ... Permit Status Code: A - Active ... Facility Name: Highland FR LLC ... Date Approved: 9/15/2026"
+  }
+ ]
+}

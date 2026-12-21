@@ -1,0 +1,174 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "by": "mender events",
+ "day": "2026-12-21",
+ "companies": [
+  {
+   "name": "Eavor",
+   "round": {
+    "date": "2025-06-03",
+    "kind": "additional investment by its shareholder, whether equity or debt not stated",
+    "amount": "up to about 138 million Canadian dollars, about 89 million of it on financial close",
+    "investors": "Canada Growth Fund",
+    "url": "https://eavor.com/press-releases/canada-growth-fund-announces-additional-investment-in-eavor-technologies-a-calgary-based-advanced-geothermal-technology-company/",
+    "said": "CALGARY, JUNE 3, 2025 ... announced today a financing commitment by CGF of up to ~C$138 million ... CGF executed a definitive agreement committing it to invest up to ~C$138 million: ~C$89 million on financial close and ~C$48 million upon the achievement of certain milestones. ... CGF first invested C$90 million in Eavor in October 2023, through a direct commitment in its Series B preferred equity fundraise.",
+    "publisher": "Eavor"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Hephae Energy Technology",
+   "round": {
+    "date": "2026-06-30",
+    "kind": "equity round, its stage not named in the filing (the date is that of the first sale)",
+    "amount": "USD 17,800,464 sold, of which USD 6,300,469.75 came from the conversion of SAFEs",
+    "investors": "",
+    "url": "https://www.sec.gov/Archives/edgar/data/2039556/000203955626000003/xslFormDX01/primary_doc.xml",
+    "said": "Name of Issuer Hephae Energy Technology Corp ... Date of First Sale 2026-06-30 ... Total Amount Sold $17,800,464 USD ... Total Offering Amount and Total Amount Sold includes $6,300,469.75 from the conversion of SAFEs.",
+    "publisher": "Hephae Energy Technology Corp (SEC Form D)"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Critical Energy",
+   "round": {
+    "date": "2026-06-18",
+    "kind": "venture round, its stage not given",
+    "amount": "USD 22 million, as the headline of a press story the company lists puts it",
+    "investors": "MaC Venture Capital, the only backer the page names",
+    "url": "https://criticalenergy.com/",
+    "said": "06.18.26 TechCrunch: SpaceX alum nabs $22M to turn rocket engines into geothermal power plants ... 06.18.26 MaC Venture Capital is excited to announce investment into Critical",
+    "publisher": "Critical Energy"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "XGS Energy",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "Its release on USD 13 million of new financing carries no day and names neither a round nor equity; Business Wire's copy cannot be read (its robots file times out). Its only Form D at the SEC is of January 2024, older than that financing."
+   }
+  },
+  {
+   "name": "Amazon",
+   "not_found": {
+    "role": "Its deal for 100 MW of geothermal power in Nevada (May 2026) was seen in the trade press only. Zanskar's release of 8 May 2026 on the same plants names NV Energy and not Amazon; aboutamazon.com's news pages, its carbon-free energy page and NV Energy's news page do not name it.",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Cyrq Energy",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "Its own pages name no owner. Macquarie's asset management page does not name it; a slide of November 2023 names Macquarie Asset Management and is too old to say who owns it today.",
+    "round": "No primary page read gives a round."
+   }
+  },
+  {
+   "name": "Controlled Thermal Resources",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "No page read names its holders: its own site, Plum Acquisition Corp. IV's quarterly report of November 2026 (which says only that holders of at least 60% of the votes signed a support agreement) and its Form D.",
+    "round": "Its last Form D at the SEC (amended 29 December 2023) shows an equity offering first sold in March 2023, older than money it reports since; no page read dates a later equity round, and the merger with Plum Acquisition Corp. IV had not closed in the filings read."
+   }
+  },
+  {
+   "name": "AlterG Resources",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "Its own site, altergresources.com, calls it an LLC and does not say how it is held; the SEC has no filer of that name.",
+    "owner": "Its own site names managers, not owners or backers.",
+    "round": "No primary page read gives a round; the SEC has no Form D under its name."
+   }
+  },
+  {
+   "name": "GreenFire Energy",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "Its own site cannot be read (its robots file answers 403); its only SEC filing, a Form D of June 2015, is too old to say how it is held today.",
+    "owner": "No primary page read names its owner or backers.",
+    "round": "Its only Form D at the SEC is of June 2015; no later round was found on a primary page."
+   }
+  },
+  {
+   "name": "400C Energy",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "Only pages of the Department of Energy and the University of Utah on its project were found; neither says how it is held, and the SEC has no filer of that name.",
+    "owner": "No primary page read names its owner or backers.",
+    "round": "No primary page read gives a round; the SEC has no Form D under its name."
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-01-21",
+   "what": "Zanskar raised a USD 115 million Series C led by Spring Lane Capital, which brings its total equity funding to USD 180 million, to build geothermal plants at sites it has discovered.",
+   "kind": "private round or project finance",
+   "parties": "Zanskar; Spring Lane Capital",
+   "law": false,
+   "rank": 1,
+   "state": {
+    "is": "followed",
+    "date": "2026-04-16",
+    "what": "Zanskar said the round had since been expanded with a further investment from Just Climate.",
+    "url": "https://zanskargeothermal.substack.com/p/zanskar-closes-40m-in-novel-development",
+    "said": "April 16, 2026 ... This announcement follows Zanskar's recent $115 million Series C raise in January 2026, which has since been expanded with an additional investment from Just Climate.",
+    "publisher": "Zanskar"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-01-07",
+   "what": "Constellation Energy completed its purchase of Calpine, whose fleet is natural gas and geothermal, from Energy Capital Partners.",
+   "kind": "acquisition or merger",
+   "parties": "Constellation Energy; Calpine; Energy Capital Partners",
+   "law": false,
+   "rank": 1,
+   "state": {
+    "is": "followed",
+    "date": "2026-11-25",
+    "what": "Constellation announced that it had completed the sale to LS Power of the last Calpine plants it was required to sell because of the purchase.",
+    "url": "https://constellationenergy.com/news/2026/11/constellation-completes-divestiture-of-legacy-calpine-pjm-generation-assets-to-ls-power.html",
+    "said": "Constellation Completes Divestiture of Legacy Calpine PJM Generation Assets to LS Power ... NOV. 25, 2026 ... The transaction completes the required divestitures related to Constellation's acquisition of Calpine, which closed in January 2026.",
+    "publisher": "Constellation Energy"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.hephaeet.com/",
+   "why": "its robots file answers 403"
+  },
+  {
+   "url": "https://www.greenfireenergy.com/",
+   "why": "its robots file answers 403"
+  },
+  {
+   "url": "https://www.businesswire.com/",
+   "why": "its robots file times out: XGS Energy's release of March 2025"
+  }
+ ]
+}

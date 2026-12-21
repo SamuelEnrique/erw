@@ -1,0 +1,139 @@
+{
+ "key": "lng",
+ "niche": "US LNG export terminals",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.owner",
+   "claim": "Caturus LLC: its named investors include Kimmeridge, Mubadala Energy and CPP Investments",
+   "url": "https://www.prnewswire.com/news-releases/caturus-announces-final-investment-decision-for-9-5-mtpa-commonwealth-lng-export-facility-in-cameron-la-302773264.html",
+   "said": "Kimmeridge, Mubadala Energy and CPP Investments provide new financing for Commonwealth LNG and continue as equity investors in Caturus"
+  },
+  {
+   "id": "c2.status",
+   "claim": "Delfin Midstream Inc.: is Private, today",
+   "url": "https://www.energy.gov/sites/default/files/2024-03/Delfin%20DOE%20Extension%20request%20%28030124%20FINAL%29.pdf",
+   "said": "In July 2018, Delfin filed with DOE/FECM a notice of change in control explaining changes in ownership of the company resulting in it being controlled and largely owned by two funds, Talisman Global Alternative Master, L.P. and Talisman Global Capital Master, L.P."
+  },
+  {
+   "id": "c2.round",
+   "claim": "Delfin Midstream Inc.: its latest funding round is investment in the company, whether equity or debt is not said, not disclosed, 2025, from Diameter Capital Partners",
+   "url": "https://delfinmidstream.com/wp-content/uploads/2026/06/Delfin_FID-Press-Release.pdf",
+   "said": "“We are delighted to share in this milestone with Delfin after investing in the Company last year,” said Scott Goodwin and Jon Lewinsohn, co-founders and Managing Partners of Diameter."
+  },
+  {
+   "id": "c3.role",
+   "claim": "Golden Pass LNG: what it does in the niche: Runs the Golden Pass LNG export terminal: Train 1 made its first LNG on 30 March 2026, and Trains 2 and 3 were under construction. (as of 2026-04-01)",
+   "url": "https://www.energy.gov/documents/20260401-doegp-semi-annual-reportpdf",
+   "said": "GPLNG has commenced commissioning and startup of Train 1, with first LNG production achieved on March 30, 2026. Construction on Trains 2 and 3 is ongoing."
+  },
+  {
+   "id": "c4.role",
+   "claim": "Louisiana LNG Infrastructure LLC: what it does in the niche: Has the permits for the Louisiana LNG project, where work on Trains 1, 2 and 3 is under way; first exports are expected in 2029. (as of 2026-10-01)",
+   "url": "https://www.energy.gov/sites/default/files/2026-10/2026.10.01%20LA%20LNG%20Semi-Annual%20Report.pdf",
+   "said": "Louisiana LNG Infrastructure LLC (“LALNG”) is providing herein the semi-annual status report for the Woodside Louisiana LNG Project (the “Project”) ... LALNG has obtained all applicable federal, state, and local permits required for the Project at this time. ... concrete work for LNG Trains 1, 2, and 3 ... First exports from the Project are currently expected to commence in 2029."
+  },
+  {
+   "id": "c4.status",
+   "claim": "Louisiana LNG Infrastructure LLC: is Subsidiary, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/844551/000162828026010858/exhibit152-2025annualrep.htm",
+   "said": "acquire a 40% interest in Louisiana LNG Infrastructure LLC, a subsidiary within the Group. The transaction completed on 25 June 2025 with the Group continuing to retain control of Louisiana LNG Infrastructure LLC."
+  },
+  {
+   "id": "c4.owner",
+   "claim": "Louisiana LNG Infrastructure LLC: is owned by Woodside Energy Group Ltd, which controls it; Stonepeak holds a non-controlling interest",
+   "url": "https://www.sec.gov/Archives/edgar/data/844551/000162828026010858/exhibit152-2025annualrep.htm",
+   "said": "Under the agreement, the Group still controls Louisiana LNG Infrastructure LLC, while Stonepeak now holds a non-controlling interest."
+  },
+  {
+   "id": "c5.role",
+   "claim": "Plaquemines Expansion: what it does in the niche: Plans an LNG export terminal beside the Plaquemines terminal in Plaquemines Parish, Louisiana; it applied to FERC on 17 November 2025 and expects first operation as early as 2029, if the approvals come when targeted. (as of 2026-10-01)",
+   "url": "https://www.energy.gov/sites/default/files/2026-10/Plaquemines%20Expansion%20October%202026%20DOE%20Progress%20Report.pdf",
+   "said": "their application for the siting, construction, and operation of the Project on November 17, 2025 (“FERC Application”). As described in the FERC Application, the Project consists of an LNG export terminal and associated facilities to be sited adjacent to the LNG export terminal and associated facilities currently under construction and commissioning by Plaquemines LNG along the west bank of the Mississippi River in Plaquemines Parish, Louisiana ... Assuming that the necessary authorizations from FERC and DOE/HGEO are obtained when targeted, Plaquemines Expansion anticipates it will begin initial operation of the Project as early as 2029."
+  },
+  {
+   "id": "c5.status",
+   "claim": "Plaquemines Expansion: is Subsidiary, today",
+   "url": "https://www.energy.gov/sites/default/files/2026-05/ord5418.pdf",
+   "said": "It is an indirect, wholly-owned subsidiary of Venture Global LNG, Inc. (Venture Global)"
+  },
+  {
+   "id": "c5.owner",
+   "claim": "Plaquemines Expansion: is owned by Venture Global LNG, Inc., indirectly and wholly",
+   "url": "https://www.energy.gov/sites/default/files/2026-05/ord5418.pdf",
+   "said": "It is an indirect, wholly-owned subsidiary of Venture Global LNG, Inc. (Venture Global)"
+  },
+  {
+   "id": "c6.status",
+   "claim": "Bechtel Energy Inc.: is Subsidiary, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1383650/000138365026000028/exhibit104cqpq22026form10q.htm",
+   "said": "ATTACHMENT U FORM OF PARENT GUARANTEE ... is entered into by BECHTEL GLOBAL ENERGY, INC., a corporation organized and existing under the laws of the state of Delaware ... Engineering, Procurement and Construction agreement between Owner and Guarantor’s wholly owned affiliate BECHTEL ENERGY INC. (“Contractor”)"
+  },
+  {
+   "id": "c6.owner",
+   "claim": "Bechtel Energy Inc.: is owned by Bechtel Global Energy, Inc.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1383650/000138365026000028/exhibit104cqpq22026form10q.htm",
+   "said": "ATTACHMENT U FORM OF PARENT GUARANTEE ... is entered into by BECHTEL GLOBAL ENERGY, INC., a corporation organized and existing under the laws of the state of Delaware ... Engineering, Procurement and Construction agreement between Owner and Guarantor’s wholly owned affiliate BECHTEL ENERGY INC. (“Contractor”)"
+  },
+  {
+   "id": "c7.role",
+   "claim": "XRG: what it does in the niche: Holds an indirect 11.7% stake in Trains 1, 2 and 3 of Rio Grande LNG in Texas, and has added a 7.6% equity interest in Trains 4 and 5. (as of 2026-07-02)",
+   "url": "https://www.xrg.com/en/news/XRG-Strengthens-US-LNG-Position-with-Second-Rio-Grande-LNG-Transaction-Completion",
+   "said": "XRG has completed the acquisition of an additional equity interest in Trains 4 and 5 of Rio Grande LNG at the Port of Brownsville, Texas. ... by acquiring an additional 7.6% equity interest in Trains 4 and 5 of the project from an acquisition vehicle of Global Infrastructure Partners (GIP), a part of BlackRock. The transaction builds on XRG's initial investment in Rio Grande LNG, through which the company acquired an indirect 11.7% stake in Phase 1 of the project, including Trains 1, 2, and 3, also through GIP."
+  },
+  {
+   "id": "c8.role",
+   "claim": "Cheniere Energy Partners, L.P.: what it does in the niche: Owns the Sabine Pass LNG export terminal in Louisiana, with more than 30 million tonnes a year of capacity; at 30 September 2026 it was developing, before a final investment decision, an expansion of up to about 20 million tonnes a year. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1383650/000138365026000038/cqp-20260930.htm",
+   "said": "We own a natural gas liquefaction and export facility located in Cameron Parish, Louisiana at Sabine Pass ... which has natural gas liquefaction facilities with total production capacity of over 30 mtpa of LNG (the “Liquefaction Project”) as of September 30, 2026. ... with an expected total peak production capacity of up to approximately 20 mtpa of LNG, inclusive of estimated debottlenecking opportunities (the “SPL Expansion Project”) ... The SPL Expansion Project requires, among other things, regulatory approvals and acceptable commercial and financing arrangements before we make a positive FID."
+  },
+  {
+   "id": "c9.role",
+   "claim": "Woodside Energy Group Ltd: what it does in the niche: Builds the Louisiana LNG project, with a 90% interest in Louisiana LNG LLC: the project was 32% complete, with first LNG targeted in 2029. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/844551/000119312526427148/d166690dex991.htm",
+   "said": "The Louisiana LNG Project remains on budget, targeting first LNG in 2029. It is 32% complete with Train 1 41% complete. ... Capital expenditure is reported on the basis of Woodside’s net ownership interests for each project as at 30 September 2026. Louisiana LNG (90% Louisiana LNG LLC, 60% Louisiana LNG Infrastructure LLC and 20% Driftwood Pipeline LLC)"
+  },
+  {
+   "id": "c11.status",
+   "claim": "QatarEnergy: is State-owned, today",
+   "url": "https://iq.com.qa/media/nqcayijj/2025-iq-governance-report_english.pdf",
+   "said": "Industries Qatar was established by QatarEnergy, a Qatari state-owned public corporation established by Decree Law no. 10 of 1974"
+  },
+  {
+   "id": "c11.owner",
+   "claim": "QatarEnergy: is owned by The Qatari state",
+   "url": "https://iq.com.qa/media/nqcayijj/2025-iq-governance-report_english.pdf",
+   "said": "Industries Qatar was established by QatarEnergy, a Qatari state-owned public corporation established by Decree Law no. 10 of 1974"
+  },
+  {
+   "id": "c14.status",
+   "claim": "CPP Investments: is State-owned, today",
+   "url": "https://www.energy.gov/sites/default/files/2026-06/Commonwealth%20LNG%20DOE%20Notice%20of%20Change%20in%20Control%20%28CPP%29.pdf",
+   "said": "CPP Investments is a federal Crown corporation that is owned by the Government of Canada but that is governed and managed independently of the Canada Pension Plan and at an arm’s length from the government."
+  },
+  {
+   "id": "c14.owner",
+   "claim": "CPP Investments: is owned by The Government of Canada",
+   "url": "https://www.energy.gov/sites/default/files/2026-06/Commonwealth%20LNG%20DOE%20Notice%20of%20Change%20in%20Control%20%28CPP%29.pdf",
+   "said": "CPP Investments is a federal Crown corporation that is owned by the Government of Canada but that is governed and managed independently of the Canada Pension Plan and at an arm’s length from the government."
+  },
+  {
+   "id": "p1",
+   "claim": "plant Rio Grande LNG terminal: is owned by NextDecade Corporation in joint ventures, as its report for 2025 gives them: for Phase 1 with equity partners the passage does not name, for Train 4 with Global Infrastructure Partners, GIC, Mubadala Investment Company and TotalEnergies, and for Train 5 with the first three of these",
+   "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000009/next-20251231.htm",
+   "said": "Pursuant to a joint venture agreement with equity partners for ownership of Phase 1 at the Rio Grande LNG Facility, we expect to receive up to approximately 20.8% of distributions ... A joint venture agreement which included approximately $1.69 billion of financial commitments from Global Infrastructure Partners, a part of BlackRock (\"GIP\"), GIC, Mubadala Investment Company, and TotalEnergies; ◦A commitment by the Company to invest approximately $1.13 billion in Train 4 ... A joint venture agreement which included approximately $1.29 billion of financial commitments from GIP, GIC, and Mubadala Investment Company; ◦A commitment by the Company to invest approximately $1.29 billion in Train 5"
+  },
+  {
+   "id": "p2",
+   "claim": "plant Louisiana LNG: is owned by Louisiana LNG Infrastructure LLC, which the Woodside group controls and in which Stonepeak holds a non-controlling interest; Williams holds 10% of Louisiana LNG LLC",
+   "url": "https://www.sec.gov/Archives/edgar/data/844551/000162828026010858/exhibit152-2025annualrep.htm",
+   "said": "In 2025 we completed the sales of an equity interest in Louisiana LNG Infrastructure LLC to Stonepeak (40%) and equity interests in Louisiana LNG LLC (10%) and Driftwood Pipeline LLC (80%) to Williams ... Under the agreement, the Group still controls Louisiana LNG Infrastructure LLC, while Stonepeak now holds a non-controlling interest."
+  },
+  {
+   "id": "p3",
+   "claim": "plant Port Fourchon LNG export terminal: is owned by Argent LNG, LLC, whose sole member is Argent LNG HoldCo LLC; Argent LNG Holdings LLC, whose sole member is Jonathan Bass, holds a controlling interest in HoldCo, and Baker Hughes Energy Services LLC holds 5% of it",
+   "url": "https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf",
+   "said": "Argent LNG states that it “owns the assets for the project.”16 According to Argent LNG, Argent LNG HoldCo LLC (HoldCo), a Delaware limited liability company, is the sole member of Argent LNG. ... Argent LNG adds that Argent LNG Holdings LLC, a Delaware limited liability company (Argent Holdings), owns a controlling equity interest in HoldCo, while Baker Hughes Energy Services LLC, a Delaware limited liability company, owns a minority percentage (5%) of the equity of HoldCo. ... represents that Jonathan Bass is the sole member of Argent Holdings."
+  }
+ ]
+}

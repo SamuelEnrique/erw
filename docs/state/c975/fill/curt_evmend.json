@@ -1,0 +1,139 @@
+{
+ "key": "curt",
+ "niche": "Curtailed wind and solar power and where the surplus goes",
+ "geography": "United States",
+ "by": "mender events",
+ "day": "2026-12-21",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "CAISO and SPP filed a joint report with the Federal Energy Regulatory Commission",
+   "date": "2026-09-30",
+   "what": "CAISO and Southwest Power Pool submitted a joint report to the Federal Energy Regulatory Commission on the seams between their Western markets, with near-term objectives that include education and training, data sharing, model alignment, and transmission constraints that both markets affect.",
+   "kind": "market design or grid operator's rule",
+   "parties": "California ISO; Southwest Power Pool; Federal Energy Regulatory Commission",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.caiso.com/documents/sep-30-2026-joint-report-of-the-california-independent-system-operator-corporation-and-southwest-power-pool-inc-ad26-10.pdf",
+   "title": "Joint Report of California Independent System Operator Corporation and Southwest Power Pool, Inc., Docket No. AD26-10-000",
+   "said": "The California Independent System Operator Corporation (CAISO) and Southwest Power Pool, Inc. (SPP) submit this joint report ... The parties have identified six near-term objectives ... Enhancing education and training on market protocols ... Enhancing data sharing ... Maintaining enhanced full network model alignment ... Developing a framework for jointly impacted constraint management ... Dated: September 30, 2026",
+   "publisher": "California ISO",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-01",
+    "what": "The coordination agreement the report promises is not yet filed: CAISO and SPP intend to submit it to the Commission for an effective date of 1 October 2027.",
+    "url": "https://www.caiso.com/documents/sep-30-2026-joint-report-of-the-california-independent-system-operator-corporation-and-southwest-power-pool-inc-ad26-10.pdf",
+    "said": "CAISO and SPP intend to submit this agreement to the Commission for an effective date of October 1, 2027, unless circumstances warrant a later filing.",
+    "publisher": "California ISO"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-04-21",
+   "what": "Chief Judge Denise Casper of the federal district court in Massachusetts preliminarily enjoined the Interior Department and the Army Corps of Engineers from enforcing five policies that restrict wind and solar permits, but only for the Green Energy Consumers Alliance and the members of the regional clean energy groups that sued.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Renew Northeast; Green Energy Consumers Alliance; U.S. Department of the Interior; U.S. Army Corps of Engineers",
+   "law": false,
+   "rank": 1,
+   "state": {
+    "is": "followed",
+    "date": "2026-06-17",
+    "what": "The defendants filed a notice of appeal of the preliminary injunction and of the order that refused to dismiss the case.",
+    "url": "https://www.climatecasechart.com/collections/renew-northeast-v-u-s-department-of-the-interior_56e8",
+    "said": "06/17/2026 Renew Northeast v. U.S. Department of the Interior - notice of appeal Notice of appeal filed by defendants. The defendants filed a notice of appeal of the preliminary injunction and the order denying dismissal.",
+    "publisher": "Sabin Center for Climate Change Law, Columbia Law School (its list of the court's filings)"
+   }
+  },
+  {
+   "gap": "Interior Secretary Doug Burgum said the administration will appeal a federal jud",
+   "date": "2026-06-17",
+   "what": "The Interior Department and the other defendants filed a notice of appeal of the Massachusetts federal court's preliminary injunction against their wind and solar permitting policies, and of its order refusing to dismiss the case.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "U.S. Department of the Interior; Renew Northeast",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.climatecasechart.com/collections/renew-northeast-v-u-s-department-of-the-interior_56e8",
+   "title": "Renew Northeast v. U.S. Department of the Interior, No. 25-cv-13961, list of filings",
+   "said": "Challenge to federal agency actions disfavoring development of renewable energy facilities on public and private lands. ... United States District Court for the District of Massachusetts (D. Mass.) ... 06/17/2026 Renew Northeast v. U.S. Department of the Interior - notice of appeal Notice of appeal filed by defendants. The defendants filed a notice of appeal of the preliminary injunction and the order denying dismissal.",
+   "publisher": "Sabin Center for Climate Change Law, Columbia Law School (its list of the court's filings)",
+   "state": {
+    "is": "still open",
+    "date": "2026-07-08",
+    "what": "The Congressional Research Service reports that the department's appeal is before the First Circuit; no ruling on it was found.",
+    "url": "https://www.everycrsreport.com/files/2026-07-08_LSB11453_afa9be2acec0d104421816036f6303f9e4a86cca.html",
+    "said": "July 8, 2026 (LSB11453) ... DOI has appealed the ruling to the U.S. Court of Appeals for the First Circuit.",
+    "publisher": "Congressional Research Service (copy at everycrsreport.com)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-04",
+   "what": "CAISO's market performance report says that curtailment of renewable energy rose in April 2026 from the month before and that most of it was solar.",
+   "kind": "record or published count",
+   "parties": "California ISO",
+   "law": false,
+   "rank": 1,
+   "state": {
+    "is": "followed",
+    "date": "2026-09",
+    "what": "Curtailment rose in September 2026 from the month before, and most of it was still solar.",
+    "url": "https://www.caiso.com/content/monthly-market-performance/sep-2026/renewable-resource.html",
+    "said": "The curtailment of renewable energy increased in September 2026 compared to the previous month. Most curtailments continued to be solar.",
+    "publisher": "California ISO"
+   }
+  },
+  {
+   "gap": "The Launch Committee incorporated the Regional Organization for Western Energy i",
+   "date": "2026-01",
+   "what": "The West-Wide Governance Pathways Launch Committee incorporated the Regional Organization for Western Energy (ROWE) in Delaware.",
+   "kind": "other",
+   "parties": "Pathways Launch Committee; Regional Organization for Western Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.caiso.com/documents/decision-on-regional-organization-for-western-energy-loan-guarantee-for-start-up-funding-memo-apr-2026.pdf",
+   "title": "Decision on Regional Organization for Western Energy loan guarantee for start-up funding, memorandum of 22 April 2026",
+   "said": "The Launch Committee has developed and approved corporate bylaws and incorporation documents for the Regional Organization for Western Energy as well as other foundational corporate policies; appointed a temporary formation board; incorporated the ROWE in Delaware in January 2026",
+   "publisher": "California ISO",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-01",
+    "what": "ROWE and CAISO announced a conceptual framework under which ROWE would oversee the rules of the regional energy markets that CAISO operates.",
+    "url": "https://www.caiso.com/about/news/news-releases/rowe-and-caiso-announce-conceptual-framework-for-independent-regional-market-governance",
+    "said": "12/01/2026 ... The Regional Organization for Western Energy (ROWE) and the California Independent System Operator (CAISO) today announced a conceptual framework for independent regional market governance. The framework enables a new governance model under which ROWE will oversee rules for the regional energy markets operated by CAISO",
+    "publisher": "California ISO"
+   }
+  },
+  {
+   "gap": "Avantus and Clean Power Alliance signed a 20-year power purchase agreement for t",
+   "date": "2026-07-13",
+   "what": "Clean Power Alliance announced that it had approved a 20-year power purchase agreement with Avantus for the Rexford 2 project in Tulare County, California: 200 MW of solar and a 200 MW/800 MWh battery.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Clean Power Alliance; Avantus",
+   "law": false,
+   "rank": 2,
+   "url": "https://files.cleanpoweralliance.org/uploads/2026/07/Press-Release-Clean-Power-Alliance-Approves-200-MW-Solar-and-Battery-Storage-Agreement-7.13.2026.pdf",
+   "title": "Clean Power Alliance Approves 200 MW Solar and Battery Storage Agreement",
+   "said": "For immediate release: July 13, 2026 ... has approved a long-term power purchase agreement (PPA) with renewable energy developer Avantus for the Rexford 2 solar and battery storage project. The project will deliver 200 megawatts (MW) of solar generation and 200 MW/800 megawatt-hours (MWh) of battery storage capacity ... Located in Tulare County ... With the 20-year agreement, CPA will receive the full output",
+   "publisher": "Clean Power Alliance",
+   "state": {
+    "is": "final",
+    "date": "2026-07-13",
+    "what": "The agreement is approved; the project is expected to begin operations under it by 1 May 2029.",
+    "url": "https://files.cleanpoweralliance.org/uploads/2026/07/Press-Release-Clean-Power-Alliance-Approves-200-MW-Solar-and-Battery-Storage-Agreement-7.13.2026.pdf",
+    "said": "has approved a long-term power purchase agreement (PPA) ... Rexford 2 is expected to begin commercial operations under the PPA by May 1, 2029.",
+    "publisher": "Clean Power Alliance"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.courtlistener.com/docket/72076757/",
+   "why": "its robots file answers 403: the docket of Renew Northeast v. Interior"
+  },
+  {
+   "url": "https://www.businesswire.com/",
+   "why": "its robots file times out: Avantus's own release on the PG&E agreements of November 2026"
+  }
+ ]
+}

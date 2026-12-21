@@ -1,0 +1,10 @@
+#!/bin/bash
+# Chain 975, Part C: a frozen copy of the branch's code and store for dry runs, so that a cell merged or a rule mended
+# meanwhile does not change the calls under way. Usage: bash docs/state/c975/freeze.sh   (prints its name, runs/c975/code/rN)
+cd C:/Users/Shared/Documents/erw-c975 || exit 9
+[ -z "$(git status --porcelain warehouse package)" ] || { echo "warehouse/ or package/ holds uncommitted work: commit first"; exit 1; }
+n=1; while [ -e "runs/c975/code/r$n" ]; do n=$((n+1)); done
+mkdir -p "runs/c975/code/r$n"
+git archive HEAD warehouse package docs/methods | tar -x -C "runs/c975/code/r$n" --exclude=warehouse/output --exclude=warehouse/chat/eval || exit 1
+git rev-parse --short HEAD > "runs/c975/code/r$n/HEAD.txt"
+echo "r$n $(cat runs/c975/code/r$n/HEAD.txt)"

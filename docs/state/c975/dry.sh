@@ -20,8 +20,12 @@ case "$1" in
   biodiesel) N="Renewable diesel and biodiesel made in the US" ;;
   *) echo "unknown niche $1"; exit 2 ;;
 esac
-W=runs/c975/dry/$1_t$2
-C:/Users/Shared/Documents/erw/.venv/Scripts/python.exe warehouse/thesis/standin.py --niche "$N" --geo "United States" --work "$W" --in-dir C:/Users/Shared/Documents/erw/warehouse/output
+W=C:/Users/Shared/Documents/erw-c975/runs/c975/dry/$1_t$2
+# The try reads the newest frozen copy of the code and the store (freeze.sh) that stood when it began
+mkdir -p "$W"
+[ -f "$W/root.txt" ] || ls -d runs/c975/code/r* | sort -V | tail -1 > "$W/root.txt"
+R=C:/Users/Shared/Documents/erw-c975/$(cat "$W/root.txt")
+C:/Users/Shared/Documents/erw/.venv/Scripts/python.exe "$R/warehouse/thesis/standin.py" --niche "$N" --geo "United States" --work "$W" --in-dir C:/Users/Shared/Documents/erw/warehouse/output
 e=$?
 [ $e -eq 0 ] && { mkdir -p docs/state/c975/reports; cp "$W/report.md" "docs/state/c975/reports/$1_t$2.md"; echo "report: docs/state/c975/reports/$1_t$2.md"; }
 exit $e
