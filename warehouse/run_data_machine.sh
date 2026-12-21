@@ -67,7 +67,7 @@
 # (GitHub sets it in every workflow job); the machine's role is not "data" (warehouse/lock.py role, .erw/machine.json);
 # or one of the three price histories is not in warehouse/output. Any of the three: one line, nothing built, exit 0.
 #
-#   python warehouse/lock.py run --task "data machine daily" --wait 60 -- bash warehouse/run_data_machine.sh
+#   python warehouse/lock.py run --task "data machine daily" --wait 240 -- bash warehouse/run_data_machine.sh
 #   bash warehouse/run_data_machine.sh --check      # say where this is and what would run; build, ask and write nothing
 #
 # The data lock is needed for the load zone table, the stores and the commit, so the whole run goes under

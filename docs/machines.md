@@ -149,7 +149,7 @@ above says otherwise, this section is the newer one.
   - Trigger: the daily trigger alone, and only while `Shared` is logged on (logon type `Interactive`).
   - The twenty-hour stop: the task is ended after twenty hours (`ExecutionTimeLimit` `PT20H`; six until 21 December
     2026, ruling 24 of `docs/reviews/rulings-2026-12-17.md`).
-  - What it runs: `warehouse/lock.py run --task 'data machine daily' --wait 60 -- bash warehouse/run_data_machine.sh`,
+  - What it runs: `warehouse/lock.py run --task 'data machine daily' --wait 240 -- bash warehouse/run_data_machine.sh`,
     with `GCM_INTERACTIVE=never` and `GIT_TERMINAL_PROMPT=0`, its output added to `runs/data_machine_daily.out`.
   - Last run: 11 October 2026, 17:00 UTC, result 0; 14 steps, all `ok` (`runs/data_machine_status.txt`); its commit
     `483c412d` was pushed.
@@ -467,18 +467,18 @@ machine, once a day, after the runner's daily run:
 - **It runs under the data lock**, in the checkout that holds the tables and the saved workbooks:
 
   ```bash
-  .venv/Scripts/python.exe warehouse/lock.py run --task "data machine daily" --wait 60 -- bash warehouse/run_data_machine.sh > runs/data_machine_daily.out 2>&1; echo "exit=$?"
+  .venv/Scripts/python.exe warehouse/lock.py run --task "data machine daily" --wait 240 -- bash warehouse/run_data_machine.sh > runs/data_machine_daily.out 2>&1; echo "exit=$?"
   ```
 
 - **When.** After the day's prices are in: the runner's daily run starts at 14:00 UTC and holds the data lock until
-  about 16:00 UTC; 17:00 UTC leaves room, and `--wait 60` waits for the lock if the runner is late.
+  about 16:00 UTC; 17:00 UTC leaves room, and `--wait 240` waits for the lock if the runner is late (its run ended as late as 18:58 UTC in December 2026, and a wait of 60 minutes then lost the night).
 - **What starts it.** Nothing in the repository: GitHub cannot reach a laptop, and the schedule in the database only
   dispatches workflows. A person runs the command above, or registers it once with the machine's own scheduler. On
   Windows, once, from a terminal of the person who owns the checkout (10:00 Pacific is 17:00 UTC in summer and 18:00
   UTC in winter, both after the runner):
 
   ```
-  schtasks /Create /TN "ERW data machine daily" /SC DAILY /ST 10:00 /TR "\"C:\Program Files\Git\bin\bash.exe\" -lc \"cd /c/Users/<you>/Documents/erw && .venv/Scripts/python.exe warehouse/lock.py run --task 'data machine daily' --wait 60 -- bash warehouse/run_data_machine.sh >> runs/data_machine_daily.out 2>&1\""
+  schtasks /Create /TN "ERW data machine daily" /SC DAILY /ST 10:00 /TR "\"C:\Program Files\Git\bin\bash.exe\" -lc \"cd /c/Users/<you>/Documents/erw && .venv/Scripts/python.exe warehouse/lock.py run --task 'data machine daily' --wait 240 -- bash warehouse/run_data_machine.sh >> runs/data_machine_daily.out 2>&1\""
   ```
 
   `schtasks /Delete /TN "ERW data machine daily"` removes it. This is the one schedule that lives on a machine and not
