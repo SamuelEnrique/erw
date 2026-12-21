@@ -107,6 +107,13 @@ class TheGroupsAndTheChart(unittest.TestCase):
         self.assertIn("const items = topItems(DOCS.latest, 5);", p)
         self.assertIn('<ol className="prose-erw list-decimal pl-5" data-home-stories={items.length}>', p)
 
+    def test_a_paused_digest_is_said_and_never_called_the_weekday_brief(self):
+        # session 30006 (chain 970): the block promised a weekday brief over an issue five weeks old
+        p = src("site", "app", "page.tsx")
+        d = p[p.index("function Digest() {"):p.index("export default async function Home()")]
+        self.assertLess(d.index("if (NEWSLETTERS_PAUSED)"), d.index("note={<>The weekday brief of energy news"))
+        self.assertIn("Paused: no Digest is written for now. The newest is of {dayWords(title)}", d)
+
 
 class TheChecks(unittest.TestCase):
     def test_the_value_checker_counts_the_findings_from_the_catalogue(self):
