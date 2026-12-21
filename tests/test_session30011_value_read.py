@@ -31,5 +31,11 @@ class Bw17(unittest.TestCase):
         self.assertIn("the daily, monthly and yearly tables go further back", src("ask", "page.tsx"))
 
 
+class Bw18(unittest.TestCase):
+    def test_ercots_report_is_said_to_be_the_newest_held(self):
+        self.assertIn("own report of {day(t.day)}, the newest the ERW holds,", src("cost-of-power", "LoadAnswers.tsx"))
+        self.assertIn("report of {dayWords(s.last.day)}, the newest the ERW holds", src("datacenters", "LargeLoad.tsx"))
+
+
 if __name__ == "__main__":
     unittest.main()
