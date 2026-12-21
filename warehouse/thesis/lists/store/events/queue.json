@@ -976,7 +976,19 @@
     "day": "2026-12-21"
    },
    "state": {
-    "is": "not known"
+    "is": "still open",
+    "date": "2026-06-02",
+    "what": "SunEnergy1 asked FERC for a rehearing on 14 May 2026, and PJM asked FERC to deny it on 2 June 2026; no order on the request was found.",
+    "pages": [
+     "https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20260602-er26-1020-000.pdf"
+    ],
+    "said": "the request for rehearing filed by SunEnergy1, LLC (“SunEnergy1”) and SE1 Devco, LLC ... on behalf of their affiliates Murphy Solar, LLC (“Murphy”) and Bells Solar, LLC ... Docket No. ER26-1020-001 (May 14, 2026) ... PJM requests that the Commission accept this answer and deny the Request for Rehearing ... June 2, 2026",
+    "publisher": "PJM Interconnection (its answer filed at FERC)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, queue_evmend",
+     "day": "2026-12-21"
+    }
    }
   },
   {
@@ -1289,7 +1301,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-04-16 FERC refused to let PJM return the readiness deposits: told once, and no later held line says where it stands",
   "2026-04-15 The U.S. Department of Energy sent Congress a list: left open by its own words (plans to), and no later held line says what became of it",
   "missing or stale (a reader's lead): PJM's Cycle 01 removals are told as a mailing date, not as removals FERC upheld. (queue_try3 a)",
   "missing or stale (a reader's lead): PJM's removals and FERC's Oklo ruling are told only as a notice date. (queue_try3 b)",

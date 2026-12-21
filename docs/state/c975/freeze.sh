@@ -6,6 +6,6 @@ cd C:/Users/Shared/Documents/erw-c975 || exit 9
 [ -z "$(git status --porcelain warehouse package)" ] || { echo "warehouse/ or package/ holds uncommitted work: commit first"; exit 1; }
 n=1; while [ -e "../erw-c975-code/r$n" ]; do n=$((n+1)); done
 mkdir -p "../erw-c975-code/r$n"
-git archive HEAD warehouse package docs/methods docs/voice.md docs/datastandard.md | tar -x -C "../erw-c975-code/r$n" --exclude=warehouse/output --exclude=warehouse/chat/eval || exit 1
+git archive HEAD warehouse package docs/methods docs/voice.md docs/datastandard.md docs/grids/grids.json docs/grids/grid_tables.json | tar -x -C "../erw-c975-code/r$n" --exclude=warehouse/output --exclude=warehouse/chat/eval || exit 1
 git rev-parse --short HEAD > "../erw-c975-code/r$n/HEAD.txt"
 echo "r$n $(cat ../erw-c975-code/r$n/HEAD.txt)"

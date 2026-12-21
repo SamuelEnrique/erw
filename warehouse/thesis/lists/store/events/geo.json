@@ -1713,7 +1713,19 @@
     "day": "2026-12-21"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-04-16",
+    "what": "Zanskar said the round had since been expanded with a further investment from Just Climate.",
+    "pages": [
+     "https://zanskargeothermal.substack.com/p/zanskar-closes-40m-in-novel-development"
+    ],
+    "said": "April 16, 2026 ... This announcement follows Zanskar's recent $115 million Series C raise in January 2026, which has since been expanded with an additional investment from Just Climate.",
+    "publisher": "Zanskar",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, geo_evmend",
+     "day": "2026-12-21"
+    }
    }
   },
   {
@@ -1799,7 +1811,19 @@
     "day": "2026-12-21"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-11-25",
+    "what": "Constellation announced that it had completed the sale to LS Power of the last Calpine plants it was required to sell because of the purchase.",
+    "pages": [
+     "https://constellationenergy.com/news/2026/11/constellation-completes-divestiture-of-legacy-calpine-pjm-generation-assets-to-ls-power.html"
+    ],
+    "said": "Constellation Completes Divestiture of Legacy Calpine PJM Generation Assets to LS Power ... NOV. 25, 2026 ... The transaction completes the required divestitures related to Constellation's acquisition of Calpine, which closed in January 2026.",
+    "publisher": "Constellation Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, geo_evmend",
+     "day": "2026-12-21"
+    }
    }
   },
   {
@@ -1934,8 +1958,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-01-21 Zanskar raised a USD 115 million Series C led: told once, and no later held line says where it stands",
-  "2026-01-07 Constellation Energy completed its purchase of Calpine, whose fleet: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): Fervo's short report, share collapse and class action are missing (geo_try5 a)",
   "missing or stale (a reader's lead): Fervo's August 2026 share fall is missing (geo_try5 a)",
   "missing or stale (a reader's lead): XGS's DOE selection is not mentioned (geo_try5 a)",

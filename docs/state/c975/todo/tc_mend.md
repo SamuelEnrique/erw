@@ -44,6 +44,12 @@
 - on 2026-11-13: ISO New England, with its members and transmission owners, filed with FERC a proposal for a set application and study process for large loads from 1 June 2027.
   - page: https://isonewswire.com/2026/11/13/iso-ne-files-proposal-with-ferc-to-address-large-loads/
   - the reader: wrong: The page is dated 13 November 2026 but says that the proposal was filed 'this week'; it does not say that it was filed on the 13th.
+- the event "The President signed the Bipartisan American Affordability and Jobs Act of 2026, which reforms Federal permitting and expands Federal authority over interstate electricity transmission." is still open as of 2026-12-03: The Act sets FERC two duties on interconnection: to start, within 1 year of enactment, a rulemaking on computing tools such as artificial intelligence in the study of requests, and to issue, within 18 months, a rule on one process for interconnection and regional transmission planning.
+  - page: https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm
+  - the reader: wrong: The two rules and their deadlines are as the page says, but the Act does not set FERC only two duties on interconnection: section 2111 of the same page also has FERC issue, within 1 year, a rule or order on the grid data needed for generation and load interconnection studies, and publish with the Energy Secretary, within 1 year, a specification for automating interconnection studies.
+- the event "Connecticut's Attorney General announced that the U.S. District Court for the District of Columbia had granted a preliminary injunction against the federal government's latest effort to suspend work on the Revolution Wind offshore wind project." is still open as of 2026-08-14: The project was still short of commercial operation: Eversource, which sold its half of it in 2024, reports that Fitch was by 14 August 2026 more confident that it will get there by year-end 2026.
+  - page: https://www.sec.gov/Archives/edgar/data/72741/000162828026071541/es-20260930.htm
+  - the reader: wrong: Out of date: the project is no longer short of commercial operation. The Wikipedia page Revolution_Wind gives its status as Operational and says it became fully operational in November 2026, citing WBUR of 6 November 2026 (WBUR itself refuses our reader); the cited filing covers the period to 30 September 2026 and says only what Fitch expected on 14 August.
 
 ## Cells the store has empty
 
@@ -52,14 +58,9 @@
 - **Tapestry**: status, round
 - **Grid United**: status, owner, round
 - **GridUnity**: status, owner, round
-- event 2026-12-03: President Donald Trump signed the Bipartisan American Affordability and Jobs Act into law, which includes Section 2110 directing FERC to start a rulemaking requ: not read first-hand
+- event 2026-12-03: The President signed the Bipartisan American Affordability and Jobs Act of 2026, which reforms Federal permitting and expands Federal authority over interstate : no present state
 - event 2026-11-20: The Federal Energy Regulatory Commission approved the Midcontinent Independent System Operator's plan for clearing its legacy interconnection queue, including a: not read first-hand
 - event 2026-11-11: Tapestry completed the first deployment of its HyperQ AI platform for PJM Interconnection's Cycle 1 interconnection review.: not read first-hand
-- event 2026-06-30: The U.S. Department of Energy completed the environmental review of a proposed federal loan guarantee to Interstate Power and Light for the Bobcat Energy Center: no present state
-- event 2026-06-18: The Public Utility Commission of Texas approved ERCOT Planning Guide Revision Request 145, which establishes the Batch Zero interconnection process for large lo: not read first-hand
-- event 2026-06-18: Items E-7 through E-12: RTO/ISO Show Cause Orders (FERC): makes each grid operator justify or change its rules for plants serving nearby large loads.: not read first-hand
 - event 2026-06-01: ERCOT reported tracking 438 GW of Large Load Interconnection requests and 452 GW of Generation Interconnection requests.: not read first-hand
 - event 2026-06: ERCOT told its Board of Directors, meeting on 1 and 2 June 2026, that all new generators must be assessed in its Quarterly Stability Assessment five to eight mo: not read first-hand
-- event 2026-04-16: FERC issued an order on what it intends to do about the Energy Secretary's proposal to standardize how large loads connect to the transmission system, and said : no present state
-- event 2026-03-13: FERC approved the Southwest Power Pool's Consolidated Planning Process, which joins the study of generator interconnection requests with the yearly transmission: no present state
-- event 2026-01-13: A federal judge ruled that Ørsted can resume construction of its nearly complete, 704-megawatt Revolution Wind project off the coast of Rhode Island.: not read first-hand
+- event 2026-01-12: Connecticut's Attorney General announced that the U.S. District Court for the District of Columbia had granted a preliminary injunction against the federal gove: no present state

@@ -1,0 +1,26 @@
+{
+ "by": "second reader, geo_evmend",
+ "day": "2026-12-21",
+ "marks": {
+  "c1.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.round": {
+   "mark": "wrong",
+   "why": "The stage and the lead backers are public: ThinkGeoEnergy of 18 June 2026 (https://www.thinkgeoenergy.com/critical-energy-raises-22m-seed-funding-for-modular-geothermal-power-plants/) says USD 22 million of seed funding led by Susa Ventures and Upfront Ventures, with MaC Venture Capital only one of several participants, and venture debt from Silicon Valley Bank; the company's own page does not tie MaC's investment to the USD 22 million."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

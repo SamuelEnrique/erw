@@ -114,11 +114,26 @@
   },
   {
    "date": "2026-12-03",
-   "what": "President Donald Trump signed the Bipartisan American Affordability and Jobs Act into law, which includes Section 2110 directing FERC to start a rulemaking requiring utilities to use computing technologies such as artificial intelligence to expedite interconnection studies.",
+   "what": "The President signed the Bipartisan American Affordability and Jobs Act of 2026, which reforms Federal permitting and expands Federal authority over interstate electricity transmission.",
    "kind": "law, tax guidance or tariff",
    "rank": 1,
-   "parties": "President Donald Trump",
+   "parties": "U.S. Congress; President of the United States; Federal Energy Regulatory Commission",
    "sources": [
+    {
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+     "title": "Congressional Bill H.R. 2347 Signed into Law",
+     "page_age": "",
+     "passages": [
+      "On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the “Bipartisan American Affordability and Jobs Act of 2026,” which reforms the Federal permitting process ... expanding Federal authority over interstate electricity transmission under the Federal Power Act"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_evmend",
+      "day": "2026-12-21"
+     }
+    },
     {
      "url": "https://www.energy-storage.news/trump-signs-baaja-into-law-bess-renewables-oil-and-gas-industries-all-claim-victory/",
      "title": "Trump signs BAAJA into law: BESS, renewables, oil, and gas industries all claim victory",
@@ -141,42 +156,20 @@
      "read": "the events store's passages, as docs/state/c930/packets/final/tc.md prints them",
      "retrieved": "2026-12-14",
      "primary": "agency or regulator"
-    },
-    {
-     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
-     "title": "Congressional Bill H.R. 2347 Signed into Law",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/tc_try5.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "agency or regulator"
-    },
-    {
-     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
-     "title": "H.R. 2347 Enrolled Bill (ENR), Bipartisan American Affordability and Jobs Act of 2026",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/tc_try5.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "agency or regulator"
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": true,
-   "from": "docs/state/c930/packets/final/tc.md",
-   "said": "President Donald Trump signed the Bipartisan American Affordability and Jobs Act into law, which includes Section 2110 directing FERC to start a rulemaking requiring utilities to use computing technologies such as artificial intelligence to expedite interconnection studies.",
-   "told_in": [
-    "docs/state/c930/packets/final/tc.md",
-    "docs/state/c930/reports/tc_try5.md",
-    "docs/state/c930/reports/tc_try4.md",
-    "docs/state/c930/reports/tc_try3.md",
-    "docs/state/c930/reports/tc_try1.md"
-   ],
+   "read": "2026-12-21",
+   "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the “Bipartisan American Affordability and Jobs Act of 2026,” which reforms the Federal permitting process ... expanding Federal authority over interstate electricity transmission under the Federal Power Act",
+   "checked": {
+    "by": "second reader, tc_evmend",
+    "day": "2026-12-21"
+   },
    "state": {
-    "is": "final",
-    "by": "signed"
+    "is": "not known"
    }
   },
   {
@@ -272,6 +265,55 @@
     "read": "2026-12-21",
     "checked": {
      "by": "second reader, tc_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-11-13",
+   "what": "ISO New England announced that it, its members and its transmission owners had filed with FERC that week a proposal for a set application and study process for large loads from 1 June 2027.",
+   "kind": "market design or grid operator's rule",
+   "rank": 2,
+   "parties": "ISO New England; New England Power Pool; Federal Energy Regulatory Commission",
+   "sources": [
+    {
+     "url": "https://isonewswire.com/2026/11/13/iso-ne-files-proposal-with-ferc-to-address-large-loads/",
+     "title": "ISO-NE files proposal with FERC to address large loads",
+     "page_age": "",
+     "passages": [
+      "November 13, 2026 ISO-NE files proposal with FERC to address ‘large loads’ ... ISO New England, the New England Power Pool, and the Participating Transmission Owners Administrative Committee jointly filed the proposal with the Federal Energy Regulatory Commission (FERC) this week. Under the proposal, the ISO would assess the system impact of proposed large loads through a clearly defined application and study process to be implemented June 1, 2027."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_evmend",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "November 13, 2026 ISO-NE files proposal with FERC to address ‘large loads’ ... ISO New England, the New England Power Pool, and the Participating Transmission Owners Administrative Committee jointly filed the proposal with the Federal Energy Regulatory Commission (FERC) this week. Under the proposal, the ISO would assess the system impact of proposed large loads through a clearly defined application and study process to be implemented June 1, 2027.",
+   "checked": {
+    "by": "second reader, tc_evmend",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-13",
+    "what": "The proposal is before FERC, and talks with members on one of its parts continue in 2027.",
+    "pages": [
+     "https://isonewswire.com/2026/11/13/iso-ne-files-proposal-with-ferc-to-address-large-loads/"
+    ],
+    "said": "jointly filed the proposal with the Federal Energy Regulatory Commission (FERC) this week. ... Stakeholder discussions will continue in 2027 on the \"bring your own new capacity\" requirement.",
+    "publisher": "ISO New England",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_evmend",
      "day": "2026-12-21"
     }
    }
@@ -605,6 +647,55 @@
     "read": "2026-12-21",
     "checked": {
      "by": "second reader, tc_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-08-04",
+   "what": "FERC accepted in part and rejected in part the California ISO's proposed changes to its generator interconnection rules, which the operator says will help serve projects that are ready first.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Federal Energy Regulatory Commission; California ISO",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/documents/aug-4-2026-order-on-tariff-revisions-interconnection-process-enhancements-5-er26-2747.pdf",
+     "title": "FERC order on tariff revisions, Docket ER26-2747-000",
+     "page_age": "",
+     "passages": [
+      "CAISO states that the Tariff revisions will enhance its interconnection procedures by adapting or enhancing existing policies and will also help serve first-ready projects. In this order, we accept in part and reject in part CAISO's proposed Tariff revisions, effective August 5, 2026, as requested."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_evmend",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "CAISO states that the Tariff revisions will enhance its interconnection procedures by adapting or enhancing existing policies and will also help serve first-ready projects. In this order, we accept in part and reject in part CAISO's proposed Tariff revisions, effective August 5, 2026, as requested.",
+   "checked": {
+    "by": "second reader, tc_evmend",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-08-04",
+    "what": "The accepted changes took effect on 5 August 2026; the California ISO was told to make a compliance filing within 30 days.",
+    "pages": [
+     "https://www.caiso.com/documents/aug-4-2026-order-on-tariff-revisions-interconnection-process-enhancements-5-er26-2747.pdf"
+    ],
+    "said": "CAISO's proposed Tariff revisions are hereby accepted in part, effective August 5, 2026, and rejected in part, as discussed in the body of the order. (B) CAISO is hereby directed to submit a compliance filing within 30 days of the date of this order, as discussed in the body of this order.",
+    "publisher": "Federal Energy Regulatory Commission",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_evmend",
      "day": "2026-12-21"
     }
    }
@@ -949,16 +1040,43 @@
     "day": "2026-12-21"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-10-26",
+    "what": "Interstate Power and Light signed a loan guarantee agreement with the Department on 26 October 2026, a facility it may draw on to repay part of the cost of eligible projects; the filing does not name the Bobcat plant.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/352541/000119312526435177/d160574d8k.htm"
+    ],
+    "said": "In addition, on October 26, 2026, pursuant to the DOE Loan Guarantee Program, Interstate Power and Light Company (“IPL”), a wholly owned subsidiary of the Company, entered into (i) a loan guarantee agreement, dated as of October 26, 2026 (the “IPL LGA” and, together with the WPL LGA, the “Loan Guarantee Agreements”), between IPL and the DOE, as guarantor and loan servicer ... Proceeds of advances under each Credit Facility must be for the purpose of reimbursing the applicable Borrower for a portion (up to 80%) of “eligible project costs”",
+    "publisher": "Alliant Energy (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_evmend",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-06-18",
-   "what": "The Public Utility Commission of Texas approved ERCOT Planning Guide Revision Request 145, which establishes the Batch Zero interconnection process for large loads of 75 MW or more.",
+   "what": "The Public Utility Commission of Texas approved ERCOT Planning Guide Revision Request 145, which sets which large loads may enter Batch Zero, an interconnection study, and how that study is done.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "rank": 1,
-   "parties": "Electric Reliability Council of Texas, Inc. (ERCOT)",
+   "parties": "Public Utility Commission of Texas; ERCOT",
    "sources": [
+    {
+     "url": "https://interchange.puc.texas.gov/Documents/58481_218_1684654.PDF",
+     "title": "Order adopting the large load interconnection standards, Project No. 58481",
+     "page_age": "",
+     "passages": [
+      "PGRR 145 was approved by the commission on June 18, 2026; therefore, changes to PGRR 145 are moot. Additionally, PGRR 145 establishes the eligibility criteria for large load customers to be included in the batch zero interconnection study as either base load or studied load and the process for the batch zero interconnection study."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_evmend",
+      "day": "2026-12-21"
+     }
+    },
     {
      "url": "https://interchange.puc.texas.gov/Documents/58317_18_1666954.PDF",
      "title": "~* TEX>~ PUBL~ 4 Filing Receipt Filed Date - 2026-07-20 11:38:56 AM",
@@ -971,84 +1089,18 @@
      "read": "the events store's passages, as docs/state/c930/packets/final/tc.md prints them",
      "retrieved": "2026-12-14",
      "primary": "agency or regulator"
-    },
-    {
-     "url": "https://ftp.puc.texas.gov/public/puct-info/agency/resources/pubs/news/2026/PUCT-Approves-New-ERCOT-Process-to-Manage-Electricity-Requests-from-Data-Centers-Large-Power-Users.pdf",
-     "title": "PUCT Approves New ERCOT Process to Manage Electricity Requests from Data Centers, Large Power Users",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/tc_try4.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "agency or regulator"
-    },
-    {
-     "url": "https://www.ercot.com/mktrules/issues/PGRR145",
-     "title": "Issues",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/tc_try4.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "grid operator"
-    },
-    {
-     "url": "https://www.ercot.com/files/docs/2026/06/18/ERCOT-Trending-Topic-New-Batch-Connection-Process-for-Large-Electricity-Users.pdf",
-     "title": "ERCOT Trending Topics: ERCOT's New Batch Connection Process for Large Electricity Users",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/tc_try3.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "grid operator"
-    },
-    {
-     "url": "https://www.ercot.com/files/docs/2026/09/11/14-Batch-Zero-Update.pdf",
-     "title": "Item 14: Batch Zero Update",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/tc_try3.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "grid operator"
-    },
-    {
-     "url": "https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf",
-     "title": "Batch Zero Eligibility Verification and Audit Report, December 10, 2026",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/tc_try3.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "grid operator"
-    },
-    {
-     "url": "https://www.ercot.com/news/release/06182026-puct-approves-ercots",
-     "title": "PUCT Approves ERCOT's Batch Zero Process for Connecting Large Electricity Users While Protecting System Reliability for Texans",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/tc_try2.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "grid operator"
-    },
-    {
-     "url": "https://www.ercot.com/news/release/12102026-ercot-publishes-data",
-     "title": "ERCOT Publishes Data Center State and Community Impact Report and Batch Zero Eligibility Verification Report",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/tc_try2.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "grid operator"
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
-   "law": true,
-   "from": "docs/state/c930/packets/final/tc.md",
-   "said": "The Public Utility Commission of Texas approved ERCOT Planning Guide Revision Request 145, which establishes the Batch Zero interconnection process for large loads of 75 MW or more.",
-   "told_in": [
-    "docs/state/c930/packets/final/tc.md",
-    "docs/state/c930/reports/tc_try4.md",
-    "docs/state/c930/reports/tc_try3.md",
-    "docs/state/c930/reports/tc_try2.md",
-    "docs/state/c930/reports/tc_try1.md"
-   ],
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "PGRR 145 was approved by the commission on June 18, 2026; therefore, changes to PGRR 145 are moot. Additionally, PGRR 145 establishes the eligibility criteria for large load customers to be included in the batch zero interconnection study as either base load or studied load and the process for the batch zero interconnection study.",
+   "checked": {
+    "by": "second reader, tc_evmend",
+    "day": "2026-12-21"
+   },
    "state": {
     "is": "followed",
     "date": "2026-12-17",
@@ -1060,7 +1112,7 @@
     "publisher": "ERCOT, filed at the Public Utility Commission of Texas",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, tc_events",
+     "by": "second reader, tc_evmend",
      "day": "2026-12-21"
     }
    }
@@ -1165,30 +1217,37 @@
   },
   {
    "date": "2026-06-18",
-   "what": "Items E-7 through E-12: RTO/ISO Show Cause Orders (FERC): makes each grid operator justify or change its rules for plants serving nearby large loads.",
+   "what": "FERC issued six show cause orders, one to each of the electric markets under its jurisdiction, on how they connect and serve large loads; the order to PJM gave it and its transmission owners 60 days to answer.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 3,
-   "parties": "FERC; California ISO",
+   "rank": 1,
+   "parties": "Federal Energy Regulatory Commission; California ISO; ISO New England; Midcontinent Independent System Operator; New York ISO; PJM Interconnection; Southwest Power Pool",
    "sources": [
     {
-     "url": "https://www.ferc.gov/sites/default/files/2026-06/E-7%20to%20E-12%20SCO%20Presentation%20-%20June%20CM.pdf",
-     "title": "Items E-7 through E-12: RTO/ISO Show Cause Orders",
+     "url": "https://www.ferc.gov/sites/default/files/2026-06/EL26-67-000.pdf",
+     "title": "FERC order in Docket EL26-67-000, with the Chairman's concurrence",
      "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/tc_try3.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "agency or regulator"
+     "passages": [
+      "(Issued June 18, 2026) ... we direct PJM and the Transmission Owners,13 within 60 days of the date of this order, to either: (1) show cause as to why the Tariff remains just and reasonable ... And now, through this suite of six orders, we deliver. Simply put, the show cause orders the Commission issues today to each of the six electric markets subject to its jurisdiction find that the status quo across much of the country is not good enough."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_evmend",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
-   "law": true,
-   "from": "docs/state/c930/reports/tc_try3.md",
-   "said": "2026-06-18 FERC: Items E-7 through E-12: RTO/ISO Show Cause Orders | why: makes each grid operator justify or change its rules for plants serving nearby large loads",
-   "told_in": [
-    "docs/state/c930/reports/tc_try3.md"
-   ],
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "(Issued June 18, 2026) ... we direct PJM and the Transmission Owners,13 within 60 days of the date of this order, to either: (1) show cause as to why the Tariff remains just and reasonable ... And now, through this suite of six orders, we deliver. Simply put, the show cause orders the Commission issues today to each of the six electric markets subject to its jurisdiction find that the status quo across much of the country is not good enough.",
+   "checked": {
+    "by": "second reader, tc_evmend",
+    "day": "2026-12-21"
+   },
    "state": {
     "is": "still open",
     "date": "2026-12-08",
@@ -1200,7 +1259,7 @@
     "publisher": "California ISO",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, tc_events",
+     "by": "second reader, tc_evmend",
      "day": "2026-12-21"
     }
    }
@@ -1531,6 +1590,55 @@
    }
   },
   {
+   "date": "2026-04-29",
+   "what": "PJM said that HyperQ, an artificial intelligence tool made by Google's Tapestry, was already helping it review the applications to the first cycle of its reformed interconnection process.",
+   "kind": "other",
+   "rank": 2,
+   "parties": "PJM Interconnection; Tapestry",
+   "sources": [
+    {
+     "url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20260429-over-800-new-generation-projects-seek-to-connect-under-pjms-reformed-process.pdf",
+     "title": "PJM release on the first cycle of its reformed interconnection process",
+     "page_age": "",
+     "passages": [
+      "This includes HyperQ, the AI-enabled tool developed by Google’s Tapestry to help review large volumes of application data more quickly and efficiently. HyperQ is already helping with these reviews by identifying and helping to assess sections of documents for further review."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_evmend",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "This includes HyperQ, the AI-enabled tool developed by Google’s Tapestry to help review large volumes of application data more quickly and efficiently. HyperQ is already helping with these reviews by identifying and helping to assess sections of documents for further review.",
+   "checked": {
+    "by": "second reader, tc_evmend",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-08-03",
+    "what": "PJM is using the tool and will be judging its effect throughout the first cycle.",
+    "pages": [
+     "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20260803-over-700-new-generation-projects-accepted-into-first-cycle-of-reformed-interconnection-process.pdf"
+    ],
+    "said": "This includes HyperQ, an AI-enabled tool developed by Google’s Tapestry to help review large volumes of application data. PJM will be evaluating the tool’s impact throughout Cycle 1.",
+    "publisher": "PJM Interconnection",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_evmend",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
    "date": "2026-04-16",
    "what": "FERC accepted in part PJM's filing that makes clear how its generator interconnection process applies to plants that will serve a load beside them.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
@@ -1613,7 +1721,19 @@
     "day": "2026-12-21"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-06-18",
+    "what": "FERC issued six show cause orders, one to each of the electric markets under its jurisdiction; in the one to PJM it said, citing its April order, that it must now take further action.",
+    "pages": [
+     "https://www.ferc.gov/sites/default/files/2026-06/EL26-67-000.pdf"
+    ],
+    "said": "(Issued June 18, 2026) ... as the Commission explained in the April Order Regarding Intent to Act, we find that the Commission must now take further action to ensure that PJM promptly proposes revisions ... through this suite of six orders, we deliver. Simply put, the show cause orders the Commission issues today to each of the six electric markets subject to its jurisdiction",
+    "publisher": "Federal Energy Regulatory Commission",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_evmend",
+     "day": "2026-12-21"
+    }
    }
   },
   {
@@ -1699,7 +1819,19 @@
     "day": "2026-12-21"
    },
    "state": {
-    "is": "not known"
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "The process is in use and its rules are still being changed: its page on the operator's site lists an official posting of the new interconnection rates and a manual with pending tariff changes.",
+    "pages": [
+     "https://www.spp.org/engineering/consolidated-planning-process/"
+    ],
+    "said": "Consolidated Planning Process Manual v3.0A (language with pending Tariff changes) GRID-C_Official_Rates_Posting",
+    "publisher": "Southwest Power Pool",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_evmend",
+     "day": "2026-12-21"
+    }
    }
   },
   {
@@ -2141,12 +2273,27 @@
    }
   },
   {
-   "date": "2026-01-13",
-   "what": "A federal judge ruled that Ørsted can resume construction of its nearly complete, 704-megawatt Revolution Wind project off the coast of Rhode Island.",
+   "date": "2026-01-12",
+   "what": "Connecticut's Attorney General announced that the U.S. District Court for the District of Columbia had granted a preliminary injunction against the federal government's latest effort to suspend work on the Revolution Wind offshore wind project.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "rank": 2,
-   "parties": "",
+   "parties": "U.S. District Court for the District of Columbia; Revolution Wind; State of Connecticut",
    "sources": [
+    {
+     "url": "https://portal.ct.gov/ag/press-releases?page=17",
+     "title": "Attorney General Tong Secures Preliminary Injunction to Block Latest Trump Attempt to Stop Revolution Wind",
+     "page_age": "",
+     "passages": [
+      "1/12/2026 Attorney General Tong Secures Preliminary Injunction to Block Latest Trump Attempt to Stop Revolution Wind Attorney General William Tong today announced that the U.S. District Court for the District of Columbia has granted a preliminary injunction to block the Trump Administration’s latest effort to suspend work on the Revolution Wind offshore wind project."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_evmend",
+      "day": "2026-12-21"
+     }
+    },
     {
      "url": "https://www.canarymedia.com/articles/offshore-wind/judge-blocks-trump-revolution-orsted-order",
      "title": "Judge blocks Trump’s latest pause on a major offshore…",
@@ -2160,18 +2307,18 @@
      "primary": "trade or business press"
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
-   "law": true,
-   "from": "docs/state/c930/packets/final/tc.md",
-   "said": "A federal judge ruled that Ørsted can resume construction of its nearly complete, 704-megawatt Revolution Wind project off the coast of Rhode Island.",
-   "told_in": [
-    "docs/state/c930/packets/final/tc.md"
-   ],
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "1/12/2026 Attorney General Tong Secures Preliminary Injunction to Block Latest Trump Attempt to Stop Revolution Wind Attorney General William Tong today announced that the U.S. District Court for the District of Columbia has granted a preliminary injunction to block the Trump Administration’s latest effort to suspend work on the Revolution Wind offshore wind project.",
+   "checked": {
+    "by": "second reader, tc_evmend",
+    "day": "2026-12-21"
+   },
    "state": {
-    "is": "final",
-    "by": "ruled"
+    "is": "not known"
    }
   },
   {
@@ -2340,10 +2487,9 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-06-30 The U.S. Department of Energy completed the environmental review: told once, and no later held line says where it stands",
+  "2026-12-03 The President signed the Bipartisan American Affordability and Jobs: told once, and no later held line says where it stands",
   "2026-06 ERCOT told its Board of Directors, meeting on 1: left open by its own words (proposed), and no later held line says what became of it",
-  "2026-04-16 FERC issued an order on what it intends to: told once, and no later held line says where it stands",
-  "2026-03-13 FERC approved the Southwest Power Pool's Consolidated Planning Process: told once, and no later held line says where it stands",
+  "2026-01-12 Connecticut's Attorney General announced that the U.S. District Court: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): PJM's fourth expedited-track acceptance is in the cited source but not reported. (tc_try5 a)",
   "missing or stale (a reader's lead): Policy is padded with PJM co-location orders and omits FERC's MISO and fast-track rulings. (tc_try5 a)",
   "missing or stale (a reader's lead): FERC's 16 April and 18 June 2026 large-load orders are missing from the timeline. (tc_try5 b)",

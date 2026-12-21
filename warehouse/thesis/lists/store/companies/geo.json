@@ -603,7 +603,7 @@
    },
    "round": null,
    "gaps": [
-    "round: the second reader marked what was found wrong: The page has no date at all, so the claimed 2025-03 is not on it, and it says only 'new financing', neither a round nor equity; the Business Wire address the claim leans on is not cited and could not be opened."
+    "round: Its release on USD 13 million of new financing carries no day and names neither a round nor equity; Business Wire's copy cannot be read (its robots file times out). Its only Form D at the SEC is of January 2024, older than that financing."
    ],
    "leads": [
     {
@@ -1329,8 +1329,8 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "owner: the second reader marked what was found wrong: The slide calls Macquarie Asset Management itself 'a global infrastructure fund' and does not say it owns Cyrq through a fund; it is also from November 2023, and Cyrq's own pages today (home, about, leadership, news) name no owner, so it cannot say who owns Cyrq now.",
-    "round: not found on a primary page"
+    "owner: Its own pages name no owner. Macquarie's asset management page does not name it; a slide of November 2023 names Macquarie Asset Management and is too old to say who owns it today.",
+    "round: No primary page read gives a round."
    ],
    "leads": [],
    "role": {
@@ -1416,8 +1416,8 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "owner: No page read names its holders. Its release of 1 October 2026 says only 'strategic investors'; Plum Acquisition Corp. IV's filings and CTR's investor page were read too. A Stellantis investment of 2023 was not found on Stellantis's own list of releases.",
-    "round: No page read gives a dated equity round. Its release of 9 March 2026 says more than USD 285 million raised in all, and that of 1 October 2026 says about USD 245 million of convertible notes; the merger with Plum Acquisition Corp. IV had not closed in the latest filings read, of November 2026."
+    "owner: No page read names its holders: its own site, Plum Acquisition Corp. IV's quarterly report of November 2026 (which says only that holders of at least 60% of the votes signed a support agreement) and its Form D.",
+    "round: Its last Form D at the SEC (amended 29 December 2023) shows an equity offering first sold in March 2023, older than money it reports since; no page read dates a later equity round, and the merger with Plum Acquisition Corp. IV had not closed in the filings read."
    ],
    "leads": [],
    "role": {
@@ -1464,10 +1464,25 @@
     },
     "as": "investors"
    },
-   "round": null,
-   "gaps": [
-    "round: the second reader marked what was found wrong: This is not the latest raise: the page itself puts a CGF commitment of 138 million Canadian dollars in June 2025, after the October 2023 Series B money, and Eavor's own release of 3 June 2025 (eavor.com/press-releases) calls it an additional investment in Eavor, with a definitive agreement to invest up to about C$138 million, C$89 million of it at close."
-   ],
+   "round": {
+    "value": "additional investment by its shareholder, whether equity or debt not stated, up to about 138 million Canadian dollars, about 89 million of it on financial close",
+    "pages": [
+     "https://eavor.com/press-releases/canada-growth-fund-announces-additional-investment-in-eavor-technologies-a-calgary-based-advanced-geothermal-technology-company/"
+    ],
+    "said": "CALGARY, JUNE 3, 2025 ... announced today a financing commitment by CGF of up to ~C$138 million ... CGF executed a definitive agreement committing it to invest up to ~C$138 million: ~C$89 million on financial close and ~C$48 million upon the achievement of certain milestones. ... CGF first invested C$90 million in Eavor in October 2023, through a direct commitment in its Series B preferred equity fundraise.",
+    "publisher": "Eavor",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, geo_evmend",
+     "day": "2026-12-21"
+    },
+    "date": "2025-06-03",
+    "kind": "additional investment by its shareholder, whether equity or debt not stated",
+    "amount": "up to about 138 million Canadian dollars, about 89 million of it on financial close",
+    "investors": "Canada Growth Fund",
+    "class": "debt"
+   },
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "Canadian developer of closed-loop geothermal. It names the eastern United States among the regions it targets.",
@@ -1627,10 +1642,25 @@
     },
     "as": "investors"
    },
-   "round": null,
-   "gaps": [
-    "round: Its own site cannot be read (its robots file answers 403), nor its backers' (Underground Ventures, Susquehanna Sustainable Investments). A Series A of July 2026 was seen in a search result only, so it is not given."
-   ],
+   "round": {
+    "value": "equity round, its stage not named in the filing (the date is that of the first sale), USD 17,800,464 sold, of which USD 6,300,469.75 came from the conversion of SAFEs",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2039556/000203955626000003/xslFormDX01/primary_doc.xml"
+    ],
+    "said": "Name of Issuer Hephae Energy Technology Corp ... Date of First Sale 2026-06-30 ... Total Amount Sold $17,800,464 USD ... Total Offering Amount and Total Amount Sold includes $6,300,469.75 from the conversion of SAFEs.",
+    "publisher": "Hephae Energy Technology Corp (SEC Form D)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, geo_evmend",
+     "day": "2026-12-21"
+    },
+    "date": "2026-06-30",
+    "kind": "equity round, its stage not named in the filing (the date is that of the first sale)",
+    "amount": "USD 17,800,464 sold, of which USD 6,300,469.75 came from the conversion of SAFEs",
+    "investors": "",
+    "class": "equity round"
+   },
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "Builds high-temperature drilling tools, in Houston, for geothermal developers that need to reach deeper, hotter rock.",
@@ -1678,7 +1708,7 @@
    },
    "round": null,
    "gaps": [
-    "round: Its site shows only a press headline of 18 June 2026 that speaks of USD 22 million, with no word on how much is equity or who led. Its backers' pages (MaC Venture Capital, Upfront Ventures) give no amount."
+    "round: the second reader marked what was found wrong: The stage and the lead backers are public: ThinkGeoEnergy of 18 June 2026 (https://www.thinkgeoenergy.com/critical-energy-raises-22m-seed-funding-for-modular-geothermal-power-plants/) says USD 22 million of seed funding led by Susa Ventures and Upfront Ventures, with MaC Venture Capital only one of several participants, and venture debt from Silicon Valley Bank; the company's own page does not tie MaC's investment to the USD 22 million."
    ],
    "leads": [],
    "role": {
@@ -1702,9 +1732,9 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "status: Its own site and the Department of Energy's page were read; neither says how it is held.",
-    "owner: No primary page read names its owner or backers.",
-    "round: No primary page read gives a round."
+    "status: Its own site, altergresources.com, calls it an LLC and does not say how it is held; the SEC has no filer of that name.",
+    "owner: Its own site names managers, not owners or backers.",
+    "round: No primary page read gives a round; the SEC has no Form D under its name."
    ],
    "leads": [],
    "role": {
@@ -1728,9 +1758,9 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "status: Its own site cannot be read (its robots file answers 403); the Department of Energy's page does not say how it is held.",
+    "status: Its own site cannot be read (its robots file answers 403); its only SEC filing, a Form D of June 2015, is too old to say how it is held today.",
     "owner: No primary page read names its owner or backers.",
-    "round: No primary page read gives a round."
+    "round: Its only Form D at the SEC is of June 2015; no later round was found on a primary page."
    ],
    "leads": [],
    "role": {
@@ -1754,9 +1784,9 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "status: Only the Department of Energy's page on its project was found; no primary page read says how it is held.",
+    "status: Only pages of the Department of Energy and the University of Utah on its project were found; neither says how it is held, and the SEC has no filer of that name.",
     "owner: No primary page read names its owner or backers.",
-    "round: No primary page read gives a round."
+    "round: No primary page read gives a round; the SEC has no Form D under its name."
    ],
    "leads": [],
    "role": {
@@ -1904,22 +1934,20 @@
   }
  ],
  "gaps": [
-  "XGS Energy: round: the second reader marked what was found wrong: The page has no date at all, so the claimed 2025-03 is not on it, and it says only 'new financing', neither a round nor equity; the Business Wire address the claim leans on is not cited and could not be opened.",
-  "Cyrq Energy: owner: the second reader marked what was found wrong: The slide calls Macquarie Asset Management itself 'a global infrastructure fund' and does not say it owns Cyrq through a fund; it is also from November 2023, and Cyrq's own pages today (home, about, leadership, news) name no owner, so it cannot say who owns Cyrq now.",
-  "Cyrq Energy: round: not found on a primary page",
-  "Controlled Thermal Resources: owner: No page read names its holders. Its release of 1 October 2026 says only 'strategic investors'; Plum Acquisition Corp. IV's filings and CTR's investor page were read too. A Stellantis investment of 2023 was not found on Stellantis's own list of releases.",
-  "Controlled Thermal Resources: round: No page read gives a dated equity round. Its release of 9 March 2026 says more than USD 285 million raised in all, and that of 1 October 2026 says about USD 245 million of convertible notes; the merger with Plum Acquisition Corp. IV had not closed in the latest filings read, of November 2026.",
-  "Eavor: round: the second reader marked what was found wrong: This is not the latest raise: the page itself puts a CGF commitment of 138 million Canadian dollars in June 2025, after the October 2023 Series B money, and Eavor's own release of 3 June 2025 (eavor.com/press-releases) calls it an additional investment in Eavor, with a definitive agreement to invest up to about C$138 million, C$89 million of it at close.",
-  "Hephae Energy Technology: round: Its own site cannot be read (its robots file answers 403), nor its backers' (Underground Ventures, Susquehanna Sustainable Investments). A Series A of July 2026 was seen in a search result only, so it is not given.",
-  "Critical Energy: round: Its site shows only a press headline of 18 June 2026 that speaks of USD 22 million, with no word on how much is equity or who led. Its backers' pages (MaC Venture Capital, Upfront Ventures) give no amount.",
-  "AlterG Resources: status: Its own site and the Department of Energy's page were read; neither says how it is held.",
-  "AlterG Resources: owner: No primary page read names its owner or backers.",
-  "AlterG Resources: round: No primary page read gives a round.",
-  "GreenFire Energy: status: Its own site cannot be read (its robots file answers 403); the Department of Energy's page does not say how it is held.",
+  "XGS Energy: round: Its release on USD 13 million of new financing carries no day and names neither a round nor equity; Business Wire's copy cannot be read (its robots file times out). Its only Form D at the SEC is of January 2024, older than that financing.",
+  "Cyrq Energy: owner: Its own pages name no owner. Macquarie's asset management page does not name it; a slide of November 2023 names Macquarie Asset Management and is too old to say who owns it today.",
+  "Cyrq Energy: round: No primary page read gives a round.",
+  "Controlled Thermal Resources: owner: No page read names its holders: its own site, Plum Acquisition Corp. IV's quarterly report of November 2026 (which says only that holders of at least 60% of the votes signed a support agreement) and its Form D.",
+  "Controlled Thermal Resources: round: Its last Form D at the SEC (amended 29 December 2023) shows an equity offering first sold in March 2023, older than money it reports since; no page read dates a later equity round, and the merger with Plum Acquisition Corp. IV had not closed in the filings read.",
+  "Critical Energy: round: the second reader marked what was found wrong: The stage and the lead backers are public: ThinkGeoEnergy of 18 June 2026 (https://www.thinkgeoenergy.com/critical-energy-raises-22m-seed-funding-for-modular-geothermal-power-plants/) says USD 22 million of seed funding led by Susa Ventures and Upfront Ventures, with MaC Venture Capital only one of several participants, and venture debt from Silicon Valley Bank; the company's own page does not tie MaC's investment to the USD 22 million.",
+  "AlterG Resources: status: Its own site, altergresources.com, calls it an LLC and does not say how it is held; the SEC has no filer of that name.",
+  "AlterG Resources: owner: Its own site names managers, not owners or backers.",
+  "AlterG Resources: round: No primary page read gives a round; the SEC has no Form D under its name.",
+  "GreenFire Energy: status: Its own site cannot be read (its robots file answers 403); its only SEC filing, a Form D of June 2015, is too old to say how it is held today.",
   "GreenFire Energy: owner: No primary page read names its owner or backers.",
-  "GreenFire Energy: round: No primary page read gives a round.",
-  "400C Energy: status: Only the Department of Energy's page on its project was found; no primary page read says how it is held.",
+  "GreenFire Energy: round: Its only Form D at the SEC is of June 2015; no later round was found on a primary page.",
+  "400C Energy: status: Only pages of the Department of Energy and the University of Utah on its project were found; neither says how it is held, and the SEC has no filer of that name.",
   "400C Energy: owner: No primary page read names its owner or backers.",
-  "400C Energy: round: No primary page read gives a round."
+  "400C Energy: round: No primary page read gives a round; the SEC has no Form D under its name."
  ]
 }

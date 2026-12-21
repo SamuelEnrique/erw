@@ -1,0 +1,42 @@
+{
+ "by": "second reader, lng_evmend",
+ "day": "2026-12-21",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "wrong",
+   "why": "The cited 8-K gives the 23 November 2026 final investment decision on Phase 1 but never names QatarEnergy or says any sale waited on it; that clause is true (1 of the 4 million tonnes, from Sabine Pass) but stands on another page, https://hydrocarbonengineering.com/gas-processing/26102026/cheniere-signs-long-term-spa-to-supply-qatarenergy-with-lng-through-2054/, so cite it too or drop the clause."
+  }
+ }
+}

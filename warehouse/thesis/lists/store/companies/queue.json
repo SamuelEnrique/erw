@@ -104,10 +104,25 @@
     },
     "as": "investors"
    },
-   "round": null,
-   "gaps": [
-    "round: the second reader marked what was found wrong: The page is an investor's letter of 4 March 2026 that says the USD 28 million Series A led by Energy Impact Partners 'recently closed', so the amount, stage and lead stand but March 2026 is the month of the letter, not a date it gives for the round."
-   ],
+   "round": {
+    "value": "Series A, USD 28 million",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/thinklabs-ai-expands-leadership-bench-to-meet-ais-speed-to-power-challenge-302933946.html"
+    ],
+    "said": "Nov. 10, 2026 ... These appointments follow a period of strong momentum for ThinkLabs, including the recent addition of Dragos co-founder and CEO Robert M. Lee to its board of directors, and a $28 million Series A funding round earlier this year.",
+    "publisher": "ThinkLabs AI (PR Newswire)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, queue_evmend",
+     "day": "2026-12-21"
+    },
+    "date": "2026",
+    "kind": "Series A",
+    "amount": "USD 28 million",
+    "investors": "",
+    "class": "equity round"
+   },
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "Sells AI models of the grid that run interconnection studies for utilities; it reports about 4 GW of large load flexibility and interconnection studies run in minutes at one large North American utility.",
@@ -130,9 +145,9 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "status: looked: gridunity.com (home, about, careers, innovation, resources), its releases on prnewswire.com to October 2026 and its DIGITAL award release; none says how the company is held",
-    "owner: looked: gridunity.com (home, about, careers, innovation, resources), its releases on prnewswire.com to October 2026 and its DIGITAL award release; none names an owner or an investor",
-    "round: looked: gridunity.com (home, about, careers, innovation, resources), its releases on prnewswire.com to October 2026 and its DIGITAL award release; the money it reports is a federal award of October 2024, not equity"
+    "status: Its own site and releases to October 2026 do not say how it is held; the SEC has no filer of that name.",
+    "owner: Its own site and releases to October 2026 name no owner or investor.",
+    "round: The money it reports is a federal award of October 2024, not equity; the SEC has no Form D under its name."
    ],
    "leads": [
     {
@@ -370,12 +385,24 @@
   {
    "name": "Tapestry",
    "status": null,
-   "owner": null,
+   "owner": {
+    "value": "Google, of which it is a group",
+    "pages": [
+     "https://www.tapestryenergy.com/en"
+    ],
+    "said": "Tapestry is a group within Google applying AI to the electric grid.",
+    "publisher": "Tapestry",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, queue_evmend",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
    "round": null,
    "gaps": [
-    "status: the second reader marked what was found wrong: The page calls Tapestry a current project and team of X ('X's moonshot for the electric grid'), and its own site (tapestryenergy.com) calls it 'a group within Google'; neither says it is a subsidiary company.",
-    "owner: the second reader marked what was found wrong: X is Alphabet's innovation lab, not a parent company: Tapestry's own site today says it is 'a group within Google' that was incubated at 'X, Alphabet's Moonshot Factory', so the owner is Alphabet (Google).",
-    "round: not found on a primary page"
+    "status: It is a group inside Google, not a company of its own, on its own site; no page read calls it a subsidiary.",
+    "round: A group inside Google: no page read gives a round, and none is expected."
    ],
    "leads": [
     {
@@ -465,7 +492,21 @@
     "why": "listed"
    },
    "gaps": [],
-   "leads": []
+   "leads": [],
+   "role": {
+    "value": "Makes PSLF, software for power flow and transient stability studies of transmission systems, built for transmission planners, ISOs and utilities.",
+    "pages": [
+     "https://www.gevernova.com/consulting/pslf"
+    ],
+    "said": "GE Vernova's PSLF software delivers power flow and transient stability for systems up to 125,000 buses, built for transmission planners, ISOs, and utilities. ... Simulate transmission systems up to 150,000 buses with the scale and detail required for power flow studies.",
+    "publisher": "GE Vernova",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, queue_evmend",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21"
+   }
   },
   {
    "name": "PowerWorld Corporation",
@@ -473,9 +514,9 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "status: looked: powerworld.com (home, company, history) and the University of Illinois Research Park's page on it; none says how the company is held",
-    "owner: looked: powerworld.com (home, company, history) and the University of Illinois Research Park's page on it; they name the founders of 1996, not today's owners",
-    "round: looked: powerworld.com (home, company, history) and the University of Illinois Research Park's page on it; none names a round"
+    "status: powerworld.com (home, company, history, contact) and the University of Illinois Research Park's page do not say how it is held; the SEC has no filer of that name.",
+    "owner: They name the founders of 1996, not today's owners.",
+    "round: No primary page read gives a round."
    ],
    "leads": [
     {
@@ -908,8 +949,8 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "owner: looked: cleanview.co (home, about); the page calls the company bootstrapped and names no owner, investor or round",
-    "round: looked: cleanview.co (home, about); the page calls the company bootstrapped and names no owner, investor or round"
+    "owner: cleanview.co names its founder, Michael Thomas, and calls the team bootstrapped; it does not say who owns it.",
+    "round: Its page calls it bootstrapped and names no round."
    ],
    "leads": [],
    "role": {
@@ -933,9 +974,9 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "status: looked: interconnection.fyi (home, blog); gridtracker.com could not be read (its robots file answers with an error)",
-    "owner: looked: interconnection.fyi (home, blog); gridtracker.com could not be read (its robots file answers with an error)",
-    "round: looked: interconnection.fyi (home, blog); gridtracker.com could not be read (its robots file answers with an error)"
+    "status: interconnection.fyi and Berkeley Lab's page do not say how it is held; gridtracker.com cannot be read (its server answers 522); the SEC has no filer of that name.",
+    "owner: No primary page read names its owner.",
+    "round: No primary page read gives a round."
    ],
    "leads": [],
    "role": {
@@ -956,20 +997,18 @@
  ],
  "plants": [],
  "gaps": [
-  "ThinkLabs AI: round: the second reader marked what was found wrong: The page is an investor's letter of 4 March 2026 that says the USD 28 million Series A led by Energy Impact Partners 'recently closed', so the amount, stage and lead stand but March 2026 is the month of the letter, not a date it gives for the round.",
-  "GridUnity: status: looked: gridunity.com (home, about, careers, innovation, resources), its releases on prnewswire.com to October 2026 and its DIGITAL award release; none says how the company is held",
-  "GridUnity: owner: looked: gridunity.com (home, about, careers, innovation, resources), its releases on prnewswire.com to October 2026 and its DIGITAL award release; none names an owner or an investor",
-  "GridUnity: round: looked: gridunity.com (home, about, careers, innovation, resources), its releases on prnewswire.com to October 2026 and its DIGITAL award release; the money it reports is a federal award of October 2024, not equity",
-  "Tapestry: status: the second reader marked what was found wrong: The page calls Tapestry a current project and team of X ('X's moonshot for the electric grid'), and its own site (tapestryenergy.com) calls it 'a group within Google'; neither says it is a subsidiary company.",
-  "Tapestry: owner: the second reader marked what was found wrong: X is Alphabet's innovation lab, not a parent company: Tapestry's own site today says it is 'a group within Google' that was incubated at 'X, Alphabet's Moonshot Factory', so the owner is Alphabet (Google).",
-  "Tapestry: round: not found on a primary page",
-  "PowerWorld Corporation: status: looked: powerworld.com (home, company, history) and the University of Illinois Research Park's page on it; none says how the company is held",
-  "PowerWorld Corporation: owner: looked: powerworld.com (home, company, history) and the University of Illinois Research Park's page on it; they name the founders of 1996, not today's owners",
-  "PowerWorld Corporation: round: looked: powerworld.com (home, company, history) and the University of Illinois Research Park's page on it; none names a round",
-  "Cleanview: owner: looked: cleanview.co (home, about); the page calls the company bootstrapped and names no owner, investor or round",
-  "Cleanview: round: looked: cleanview.co (home, about); the page calls the company bootstrapped and names no owner, investor or round",
-  "GridTracker: status: looked: interconnection.fyi (home, blog); gridtracker.com could not be read (its robots file answers with an error)",
-  "GridTracker: owner: looked: interconnection.fyi (home, blog); gridtracker.com could not be read (its robots file answers with an error)",
-  "GridTracker: round: looked: interconnection.fyi (home, blog); gridtracker.com could not be read (its robots file answers with an error)"
+  "GridUnity: status: Its own site and releases to October 2026 do not say how it is held; the SEC has no filer of that name.",
+  "GridUnity: owner: Its own site and releases to October 2026 name no owner or investor.",
+  "GridUnity: round: The money it reports is a federal award of October 2024, not equity; the SEC has no Form D under its name.",
+  "Tapestry: status: It is a group inside Google, not a company of its own, on its own site; no page read calls it a subsidiary.",
+  "Tapestry: round: A group inside Google: no page read gives a round, and none is expected.",
+  "PowerWorld Corporation: status: powerworld.com (home, company, history, contact) and the University of Illinois Research Park's page do not say how it is held; the SEC has no filer of that name.",
+  "PowerWorld Corporation: owner: They name the founders of 1996, not today's owners.",
+  "PowerWorld Corporation: round: No primary page read gives a round.",
+  "Cleanview: owner: cleanview.co names its founder, Michael Thomas, and calls the team bootstrapped; it does not say who owns it.",
+  "Cleanview: round: Its page calls it bootstrapped and names no round.",
+  "GridTracker: status: interconnection.fyi and Berkeley Lab's page do not say how it is held; gridtracker.com cannot be read (its server answers 522); the SEC has no filer of that name.",
+  "GridTracker: owner: No primary page read names its owner.",
+  "GridTracker: round: No primary page read gives a round."
  ]
 }

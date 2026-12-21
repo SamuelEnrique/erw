@@ -44,7 +44,3 @@
 - **Electric Era Technologies, Inc.**: round
 - **Mitra EV**: round
 - **Gravity**: status, owner, round
-- event 2026-09-30: The National Highway Traffic Safety Administration published a final rule recalibrating the fuel economy standards for cars and light trucks of model years 2022: no present state
-- event 2026-05-19: A five-year highway bill, H.R. 8870, was introduced in the House with a federal registration fee of USD 130 a year on each electric vehicle.: no present state
-- event 2026-04-30: The Texas Transportation Commission authorized a competitive round of grants for fast charging stations in county seats and metropolitan areas, from the USD 323: no present state
-- event 2026-01: The Washington State Department of Transportation awarded five companies USD 12.16 million of federal NEVI money for charging stations.: no present state

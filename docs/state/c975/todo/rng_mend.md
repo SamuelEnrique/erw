@@ -56,16 +56,5 @@
 
 ## Cells the store has empty
 
-- **OPAL Fuels Inc.**: role
-- **CE bp Renew Co, LLC**: role, status, owner, round
-- **CalBioGas Hilmar LLC**: round
-- **Sagepoint Energy**: role, round
-- **Novilla RNG, LLC**: owner
-- **Shell plc**: role
-- **Cummins Inc.**: role
-- **Viridi Energy**: round
-- **Waga Energy**: role
 - **Maas Energy Works**: status, owner, round
-- event 2026-09-21: Vanguard Renewables signed an agreement to buy the five North American facilities of Generate Upcycle, in Ontario and upstate New York, from Generate Capital.: no present state
-- event 2026-06-03: OPAL Fuels and GFL Environmental said construction was advancing on two landfill RNG plants they own 50 percent each, at the Stones Throw Landfill in Alabama an: no present state
-- event 2026-05-04: Mobius Renewables, a company set up by funds managed by IFM Investors, closed its purchase of Air Liquide's biogas production business, which includes six opera: no present state
+- **Pine Creek RNG**: round
