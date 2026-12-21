@@ -214,7 +214,7 @@ def check(fill, read=None):
                 for k in ("kind", "amount"):
                     if not rd.get(k):
                         errors.append(f"{n}: the round has no {k}")
-                if st.get("value") in cl.NO_ROUND:
+                if st.get("value") in cl.NO_ROUND and st.get("value") != "Subsidiary":
                     errors.append(f"{n}: a {st.get('value')} company carries a round")
     for e in fill.get("events") or []:
         w = f"event {e.get('date')} {' '.join(str(e.get('what') or '').split()[:7])}"

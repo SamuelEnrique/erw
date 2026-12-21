@@ -213,7 +213,7 @@ def validate(lst, held=None):
                 errors.append(f"{w}: 'no round applies' ({rd.get('why')!r}) does not fit the status {status!r}")
         elif filled(rd):
             _cell(rd, f"{w}, round", errors, need_value_in_said=False)
-            if status in NO_ROUND:
+            if status in NO_ROUND and status != "Subsidiary":      # chain 975: a project company that took money from outside keeps it (Texas LNG)
                 errors.append(f"{w}: a {status} company carries a round; no round applies")
             if not rd.get("date") or not _DATE.fullmatch(str(rd.get("date"))):
                 errors.append(f"{w}: the round has no date (YYYY, YYYY-MM or YYYY-MM-DD)")
