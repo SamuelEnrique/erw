@@ -1,0 +1,933 @@
+{
+ "key": "uranium",
+ "niche": "Uranium and enrichment for US reactors",
+ "geography": "United States",
+ "by": "mender after try 2",
+ "day": "2026-12-21",
+ "companies": [
+  {
+   "name": "Centrus Energy",
+   "role": {
+    "value": "Sells enriched uranium to electric utilities, with Russia's TENEX a major supplier. Its orders for enriched uranium stood at USD 6.2 billion, running to 2040, of which USD 5.4 billion depend on new capacity it has yet to build at Piketon, Ohio, on a government lease that ends on 1 October 2027.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+    "said": "the Company's current lease at Piketon expires on October 1, 2027. ... The Russian government-owned entity TENEX is a major supplier of SWU to the Company. ... Our backlog in the LEU segment extends to 2040. ... our backlog was approximately $6.2 billion ... Of the $6.2 billion, approximately $5.4 billion represents contingent LEU and HALEU sales contracts and commitments, $5.1 billion of which are under definitive agreements, in support of potential construction of LEU and HALEU production capacity at Piketon.",
+    "publisher": "Centrus Energy (SEC filing)",
+    "as_of": "2026-09-30"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "TENEX",
+   "role": {
+    "value": "Russia's exporter of enriched uranium. Its contract with Centrus runs through 2028 and is the source of well over half of the enriched uranium Centrus expects to deliver through 2027. A Russian decree, extended to 31 December 2027, makes each shipment need its own export licence.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+    "said": "Enriched Product Transitional Supply Contract with TENEX through 2028 ... Through 2027, well over one-half of the LEU that we expect to deliver to customers was sourced under the TENEX Supply Contract. ... the Russian Decree, which has been extended through December 31, 2027, that rescinded TENEX's general license to export LEU to the United States ... TENEX is required to obtain a specific export license from the Russian authorities for each shipment to Centrus through 2027.",
+    "publisher": "Centrus Energy (SEC filing)",
+    "as_of": "2026-09-30"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Global Laser Enrichment",
+   "owner": {
+    "value": "Silex Systems (51%) and Cameco (49%), which holds an option, open until April 2028, to buy a further 26%",
+    "url": "https://www.silex.com.au/silex-technology/silex-uranium-enrichment-technology/",
+    "said": "TBD",
+    "publisher": "Silex Systems",
+    "as": "owner"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Quantum Leap Energy",
+   "role": {
+    "value": "Development-stage company that plans a plant for HALEU at Pelindaba, South Africa, in a joint venture of which it would hold about 80% and the South African state company Necsa about 20%. It has agreements to supply TerraPower, and has not yet enriched uranium-235.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1921865/000119312526422325/aspi-ex99_1.htm",
+    "said": "The Agreement establishes a binding commercial framework for a joint venture between QLE and Necsa ... for the production of High-Assay Low-Enriched Uranium (\"HALEU\") at Necsa's Pelindaba site in South Africa. ... through supply agreements with TerraPower ... QLE will hold approximately 80% of the ownership interest in the Joint Venture ... Necsa will hold approximately 20% ... As the statutory nuclear energy institution of the Republic of South Africa ... Quantum Leap Energy is a development-stage nuclear fuels company ... The company has not applied its enrichment technologies to the enrichment of U-235",
+    "publisher": "ASP Isotopes (SEC filing)",
+    "as_of": "2026-10-15"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "DISA Uranium",
+   "round": {
+    "date": "2026-08-19",
+    "kind": "private placement",
+    "amount": "USD 105 million closed, with more than USD 45 million of further commitments announced on 14 December 2026",
+    "investors": "IsoEnergy (the largest shareholder), Tembo Capital, BHP, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs and Veriten; the further commitments are from Constellation, two pension funds and Tribeca Nuclear Energy Opportunities Fund",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001997377/000127956926001147/ex991.htm",
+    "publisher": "IsoEnergy, its largest shareholder (SEC filing)",
+    "said": "DISA Uranium secured more than US$45 million in additional investment commitments from Constellation, two major pension funds and Tribeca Nuclear Energy Opportunities Fund (\"Tribeca\"). The initial closing on August 19, 2026, raised US$105 million. ... As its largest shareholder ... DISA Uranium is backed by a broad consortium of strategic and institutional investors with expertise across nuclear energy, mining and technology including, IsoEnergy, Tembo Capital, BHP, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs and Veriten"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Energy Fuels",
+   "role": {
+    "value": "Mines uranium ore and owns the White Mesa Mill in Utah, the only licensed and operating uranium mill in the United States. The mill made 1.66 million pounds of U3O8 in the first nine months of 2026, all of it before its ore run ended in the second quarter; the next run was set for the fourth quarter.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm",
+    "said": "The Company's White Mesa Mill near Blanding, Utah, is the only licensed and operating uranium mill ... The Mill processed and produced 1.66 million pounds of finished U3O8 during the nine months ended September 30, 2026. As planned, the Company commenced its conventional ore processing campaign at the Mill in Q4 2025 and completed it in Q2 2026. ... the next conventional uranium ore run at the Mill, which is currently scheduled to commence in Q4 2026",
+    "publisher": "Energy Fuels (SEC filing)",
+    "as_of": "2026-09-30"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Uranium Energy Corp",
+   "role": {
+    "value": "Produces uranium by in situ recovery. In the quarter to 31 October 2026 it made 47,964 pounds at Christensen Ranch, Wyoming, at a total cost of USD 42.31 a pound, and 32,435 pounds at Burke Hollow, Texas, at USD 30.28 a pound. It also plans a US conversion plant.",
+    "url": "https://www.uraniumenergy.com/news/releases/index.php?content_id=1147",
+    "said": "UEC is strategically pursuing the addition of domestic conversion capacity ... first fiscal quarter ended October 31, 2026 ... Christensen Ranch produced 47,964 pounds of precipitated uranium and dried and drummed U3O8, at a Total Cash Cost per Pound of $32.80 and a Total Cost per Pound of $42.31 ... Burke Hollow produced 32,435 pounds of precipitated uranium and dried and drummed U3O8 ... Total Cash Cost per Pound was $28.12 and Total Cost per Pound was $30.28.",
+    "publisher": "Uranium Energy Corp",
+    "as_of": "2026-10-31"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Kazatomprom",
+   "role": {
+    "value": "The world's largest uranium producer, with about 20% of primary output in 2025, all of it mined in Kazakhstan, whose state indirectly owns 75% of the company. It sells to nuclear plant operators in Asia, Europe and the Americas.",
+    "url": "https://www.kazatomprom.kz/en/media/view/operatsionnie_rezultati_deyatelnosti_ao_nak_kazatomprom_za_3i_kvartal_2026_goda",
+    "said": "its ultimate majority shareholder, the Republic of Kazakhstan (\"BBB\"/Stable), which indirectly owns 75% of the Company's shares. ... Kazatomprom is the world's largest producer of uranium, with the Company's attributable production representing approximately 20% of global primary uranium production in 2025. ... All of the Company's mining operations are located in Kazakhstan ... the principal export markets for the Group's products are countries in Asia, Europe, and the Americas",
+    "publisher": "Kazatomprom",
+    "as_of": "2026-11-03"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "X-energy",
+   "role": {
+    "value": "Reactor and fuel developer that has signed a contract to buy LEU and HALEU enrichment from Centrus for its first Xe-100 reactors and its TRISO-X fuel, and pays part of it in advance.",
+    "url": "https://www.centrusenergy.com/news/centrus-energy-signs-leu-and-haleu-supply-agreement-with-x-energy/",
+    "said": "today announced a signed definitive contract for Centrus to provide X-energy with enrichment services for Low-Enriched Uranium (\"LEU\") and High-Assay, Low-Enriched Uranium (\"HALEU\") with quantities that are expected to support X-energy's initial Xe-100 small modular reactors and TRISO-X fuel deployments. Under the contract, X-energy will provide prepayments to Centrus",
+    "publisher": "Centrus Energy",
+    "as_of": "2026-08-06"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://x-energy.com/news/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania/",
+    "said": "X-Energy, Inc. (Nasdaq: XE)",
+    "publisher": "X-energy",
+    "ticker": "NASDAQ: XE"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Antares",
+   "role": {
+    "value": "Microreactor developer that buys nuclear fuel: it has agreements for natural uranium and conversion with ConverDyn, and for enrichment with Centrus, General Matter and Urenco. It plans its first deliveries of reactors in 2028.",
+    "url": "https://www.antaresindustries.com/updates/series-d",
+    "said": "locked in agreements across the nuclear fuel supply chain, including natural uranium and conversion with ConverDyn; enrichment with Centrus, General Matter, and Urenco ... deploy first reactors to military installations in 2028",
+    "publisher": "Antares",
+    "as_of": "2026-12-14"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.antaresindustries.com/updates/series-d",
+    "said": "Antares raised a $465 million Series D at a $4 billion post-money valuation",
+    "publisher": "Antares"
+   },
+   "owner": {
+    "value": "Paradigm, Caffeinated Capital, Point72 Ventures, Shine Capital and Industrious Ventures",
+    "url": "https://www.antaresindustries.com/updates/antares-raises-470m-series-c-to-deploy-nuclear-microreactors-for-critical-missions",
+    "said": "Antares has raised $470 million in Series C funding, co-led by Paradigm and Caffeinated Capital, with participation from Point72 Ventures, Shine Capital, Industrious Ventures, and others.",
+    "publisher": "Antares",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2026-12-14",
+    "kind": "Series D",
+    "amount": "USD 465 million in equity and debt",
+    "investors": "Paradigm (lead)",
+    "url": "https://www.antaresindustries.com/updates/series-d",
+    "said": "Antares raised a $465 million Series D at a $4 billion post-money valuation ... Paradigm led the equity round. ... the round, which included a mix of equity and debt",
+    "publisher": "Antares"
+   }
+  },
+  {
+   "name": "Nusano",
+   "role": {
+    "value": "Is developing a process that enriches uranium as metal to make HALEU, chosen in 2026 for the federal Nuclear Energy Launch Pad programme. It expects each unit to make 5.9 metric tons of HALEU a year, the first of them from 2031.",
+    "url": "https://nusano.com/nusano-haleu-platform-selected-for-nuclear-energy-launch-pad/",
+    "said": "has been selected by the National Reactor Innovation Center (NRIC) and the U.S. Department of Energy to develop its direct metallization HALEU nuclear fuel production line, as part of the Nuclear Energy Launch Pad Program, a federal initiative ... The Nusano HALEU production line uses metallic uranium feedstock ... Nusano expects each unit will produce 5.9 metric tons (MT) of HALEU per year, with the first unit scheduled to be operational in 2031.",
+    "publisher": "Nusano",
+    "as_of": "2026-09-14"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://nusano.com/nusano-haleu-platform-selected-for-nuclear-energy-launch-pad/",
+    "said": "Nusano is a privately held physics company",
+    "publisher": "Nusano"
+   },
+   "not_found": {
+    "owner": "nusano.com (home, company, news and its HALEU pages) names no investor",
+    "round": "nusano.com (news, company) tells of no funding round; no filing found by its site"
+   }
+  },
+  {
+   "name": "General Matter",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "generalmatter.com (every item of its news page, 14 April 2025 to 28 September 2026) tells of no round; Anti Fund's page says only that it invested in 2026 at the growth stage; Founders Fund's lists the name with no day or sum; only the press gives figures"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-09-30",
+   "what": "The spot price of enrichment stood at USD 203 per SWU on 30 September 2026, against USD 200 at the end of 2025 and a low of USD 34 in August 2018, Centrus reported; the average price it bills its own customers, under contracts signed in earlier years, typically lags published prices by several years.",
+   "kind": "record or published count",
+   "parties": "Centrus Energy Corp. (publisher)",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+   "title": "Centrus Energy, quarterly report to 30 September 2026",
+   "said": "spot prices fell to a low of $34 per SWU by August 2018. This was followed by a period of price increases, reaching $200 per SWU by December 31, 2025. As of September 30, 2026, spot prices remained steady at $203 per SWU. ... Since our backlog includes contracts awarded to us in previous years, the average SWU price billed to customers typically lags published price indicators by several years.",
+   "publisher": "Centrus Energy (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-09-30",
+    "what": "The price is that of the quarter's last day.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+    "said": "As of September 30, 2026, spot prices remained steady at $203 per SWU.",
+    "publisher": "Centrus Energy (SEC filing)"
+   }
+  },
+  {
+   "gap": "EIA reported that US reactor owners bought 13 million SWU of",
+   "date": "2026-07-29",
+   "what": "EIA reported that US reactor owners bought 13 million SWU of enrichment in 2025 at an average USD 108.70 per SWU, up 11% from 2024; 77% of it was of foreign origin, with 26% from Russia, 18% from France, 14% from the United Kingdom and 8% from the Netherlands. They bought 46.9 million pounds of U3O8 equivalent at an average USD 58.46 a pound.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/uranium/marketing/",
+   "title": "Uranium Marketing Annual Report, data for 2025",
+   "said": "Release Date: July 29, 2026 ... purchased a total of 46.9 million pounds U3O8e (equivalenta) of deliveries from U.S. suppliers and foreign suppliers during 2025 at a weighted-average price of $58.46 per pound U3O8e. ... The average price paid by the COOs for the 13 million SWU was $108.70 per SWU in 2025, up 11% from the $97.66 per SWU paid in 2024. In 2025, the U.S.-origin SWU share was 23%, and the foreign-origin SWU accounted for the remaining 77%. Foreign-origin SWU included 26% from Russia, 18% from France, 14% from the United Kingdom, and 8% from the Netherlands",
+   "publisher": "EIA",
+   "state": {
+    "is": "followed",
+    "date": "2026-08-13",
+    "what": "EIA re-released the report with a revision notice.",
+    "url": "https://www.eia.gov/uranium/marketing/",
+    "said": "Re-release date August 13, 2026 (Revision Notice)",
+    "publisher": "EIA"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-20",
+   "what": "EIA reported that the United States produced 243,673 pounds of uranium concentrate in the third quarter of 2026, down 78% from 1,087,504 pounds in the second, mainly because the White Mesa mill in Utah said it would stop processing in June to rebuild its ore inventory.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration; Energy Fuels",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/uranium/production/quarterly/",
+   "title": "Domestic Uranium Production Report, third quarter 2026",
+   "said": "Release Date: November 20, 2026 ... U.S. production of uranium concentrate (U3O8) in the third quarter of 2026 totaled 243,673 pounds U3O8, a 78% decrease from the second quarter of 2026 (1,087,504 pounds U3O8). The third quarter production decrease is primarily attributable to the White Mesa mill, which announced it would stop processing in June to rebuild its ore inventory.",
+   "publisher": "EIA",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-20",
+    "what": "EIA is reviewing the report's data for inconsistencies and will repost it.",
+    "url": "https://www.eia.gov/uranium/production/quarterly/",
+    "said": "Release Date: November 20, 2026 ... We are reviewing the report's data for inconsistencies and will repost it when the review is complete.",
+    "publisher": "EIA"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06-23",
+   "what": "EIA reported that US facilities produced about 2.1 million pounds of uranium concentrate in 2025, up from 657,000 pounds in 2024.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.eia.gov/uranium/production/annual/",
+   "title": "Domestic Uranium Production Report, annual, data for 2025",
+   "said": "Release Date: June 23, 2026 ... U.S. uranium production facilities produced about 2.1 million pounds of triuranium octoxide (U3O8) concentrate in 2025, a significant increase from the 657,000 pounds produced in 2024.",
+   "publisher": "EIA",
+   "state": {
+    "is": "followed",
+    "date": "2026-08-27",
+    "what": "EIA re-released the report with a revision notice.",
+    "url": "https://www.eia.gov/uranium/production/annual/",
+    "said": "Re-release date August 27, 2026 (Revision Notice)",
+    "publisher": "EIA"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-17",
+   "what": "LIS Technologies closed its initial public offering of 3,100,000 shares at USD 6.00 each, for gross proceeds of USD 18.6 million; its shares had begun trading on Nasdaq as LIS on 16 December 2026.",
+   "kind": "listing or filing to list",
+   "parties": "LIS Technologies; Titan Partners",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/0001973276/000149315226057491/ex99-2.htm",
+   "title": "LIS Technologies Announces Closing of its Initial Public Offering",
+   "said": "announced the closing of its previously announced initial public offering (the \"Offering\") of 3,100,000 shares of its common stock at a public offering price of $6.00 per share, for total gross proceeds to the Company of $18.6 million ... The closing of the Offering occurred on December 17, 2026. ... began trading on the Nasdaq Capital Market under the symbol \"LIS\" on December 16, 2026.",
+   "publisher": "LIS Technologies (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-12-17",
+    "what": "The offering closed.",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001973276/000149315226057491/ex99-2.htm",
+    "said": "The closing of the Offering occurred on December 17, 2026.",
+    "publisher": "LIS Technologies (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03",
+   "what": "LIS Technologies raised about USD 7.1 million in its Series C, selling 1,781,945 shares at USD 4.00 each in a private placement.",
+   "kind": "private round or project finance",
+   "parties": "LIS Technologies",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/0001973276/000149315226057152/form424b4.htm",
+   "title": "LIS Technologies, prospectus of December 2026",
+   "said": "approximately $7 million from a private placement at $4.00 per share in March 2026. ... Series C In March 2026, the Company sold 1,781,945 shares of common stock at a price of $4.00 per share for proceeds of $7,127,780.",
+   "publisher": "LIS Technologies (SEC filing)",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-17",
+    "what": "LIS Technologies closed its initial public offering at USD 6.00 a share.",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001973276/000149315226057491/ex99-2.htm",
+    "said": "closing of its previously announced initial public offering (the \"Offering\") of 3,100,000 shares of its common stock at a public offering price of $6.00 per share ... December 17, 2026",
+    "publisher": "LIS Technologies (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-01",
+   "what": "LIS Technologies raised about USD 17.1 million in its Series B, selling 4,885,396 shares at USD 3.50 each in a private placement.",
+   "kind": "private round or project finance",
+   "parties": "LIS Technologies",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/0001973276/000149315226057152/form424b4.htm",
+   "title": "LIS Technologies, prospectus of December 2026",
+   "said": "gross proceeds of approximately $17 million from the private placement of our common stock at $3.50 per share in January 2026 ... Series B During the three months ended January 31, 2026, the Company sold 4,885,396 shares of common stock at a price of $3.50 per share for proceeds of $17,098,912 as part of the Company's Series B financing.",
+   "publisher": "LIS Technologies (SEC filing)",
+   "state": {
+    "is": "followed",
+    "date": "2026-03",
+    "what": "LIS Technologies sold a Series C at USD 4.00 a share.",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001973276/000149315226057152/form424b4.htm",
+    "said": "Series C In March 2026, the Company sold 1,781,945 shares of common stock at a price of $4.00 per share",
+    "publisher": "LIS Technologies (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-18",
+   "what": "The Lindsey O. Graham Sanctioning Russia and Iran Act of 2026 became law: it orders duties of up to 500% on goods from Russia and tells the President to carry out the existing ban on Russian uranium, and it exempts low-enriched uranium imported under a waiver of that ban.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "US Congress; The White House",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ111/html/PLAW-119publ111.htm",
+   "title": "Public Law 119-111",
+   "said": "LINDSEY O. GRAHAM SANCTIONING RUSSIA AND IRAN ACT OF 2026 ... Sept. 18, 2026 ... the President shall take all necessary steps to implement the requirements of section 3112A(d) of the USEC Privatization Act ... regarding the importation of uranium from the Russian Federation ... increase the rate of duty for all goods ... imported into the United States from the Russian Federation to a rate of up to 500 percent ad valorem. ... This title shall not apply with respect to imports into the United States of low-enriched uranium ... for which a waiver has been issued",
+   "publisher": "US Congress (Public Law 119-111)",
+   "state": {
+    "is": "followed",
+    "date": "2026-10-16",
+    "what": "The President waived the Act's duties and most of its sanctions by Executive Order 14436, until the President or the Secretary of State decides on further action.",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/10/implementing-the-lindsey-o-graham-sanctioning-russia-and-iran-act-of-2026/",
+    "said": "October 16, 2026 Executive Order 14436 ... I hereby waive the application of any duties provided for in sections 112 and 113 of the Graham Act or this order. ... I hereby waive the application of the following sanctions provisions ... shall remain in effect until such time as the President or the Secretary of State, in consultation with the Secretary of the Treasury and the Trade Representative, as appropriate, determine that further action is appropriate.",
+    "publisher": "The White House"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2024-05-13",
+   "what": "The Prohibiting Russian Uranium Imports Act became law: from 90 days later it bans imports of low-enriched uranium from Russia, lets the Secretary of Energy waive the ban within yearly limits (464,183 kilograms in 2026 and 459,083 in 2027), and ends every waiver by 1 January 2028.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "US Congress; US Department of Energy",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.govinfo.gov/content/pkg/PLAW-118publ62/html/PLAW-118publ62.htm",
+   "title": "Public Law 118-62",
+   "said": "May 13, 2024 ... Beginning on the date that is 90 days after the date of the enactment of this subsection ... the following may not be imported into the United States: ``(A) Unirradiated low-enriched uranium that is produced in the Russian Federation or by a Russian entity. ... the Secretary of Energy ... may waive the application of paragraph (1) ... (III) in calendar year 2026, 464,183 kilograms; and ``(IV) in calendar year 2027, 459,083 kilograms. ... Any waiver issued under subparagraph (A) shall terminate not later than January 1, 2028.",
+   "publisher": "US Congress (Public Law 118-62)",
+   "state": {
+    "is": "followed",
+    "date": "2026-09-18",
+    "what": "The Graham Act told the President to take all necessary steps to carry out the ban, imports from Rosatom included.",
+    "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ111/html/PLAW-119publ111.htm",
+    "said": "Sept. 18, 2026 ... the President shall take all necessary steps to implement the requirements of section 3112A(d) of the USEC Privatization Act ... including the importation of any uranium from Rosatom State Atomic Energy Corporation",
+    "publisher": "US Congress (Public Law 119-111)"
+   }
+  },
+  {
+   "gap": "Centrus reported that its DOE waivers from the ban on Russia",
+   "date": "2026-11-05",
+   "what": "Centrus reported that its waivers from the US Department of Energy under the Prohibiting Russian Uranium Imports Act, which has banned Russian low-enriched uranium since 11 August 2024, cover deliveries already committed to US customers through 2027, while its request of 11 December 2024 for imports in 2026 and 2027 for future US sales is pending.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Centrus Energy Corp.; US Department of Energy; TENEX",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+   "title": "Centrus Energy, quarterly report to 30 September 2026",
+   "said": "The \"Prohibiting Russian Uranium Imports Act\" enacted in May 2024 that bans imports of LEU from Russia into the U.S., effective August 11, 2024, subject to issuance of waivers by the DOE ... has received waivers allowing importation of LEU from Russia for deliveries already committed by the Company to its (i) U.S. customers in years 2024 through 2027 ... On December 11, 2024, the Company filed a third waiver request application to allow for importation of LEU from Russia in 2026 and 2027 for use in future sales to our U.S. customers. ... our pending or any potential future applications",
+   "publisher": "Centrus Energy (SEC filing)",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-05",
+    "what": "The third request is undecided, and a Russian decree extended through 2027 makes each shipment to Centrus need its own export licence.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+    "said": "It is uncertain whether any waiver would be granted in response to our pending or any potential future applications ... the Russian Decree, which has been extended through December 31, 2027 ... TENEX is required to obtain a specific export license from the Russian authorities for each shipment to Centrus through 2027.",
+    "publisher": "Centrus Energy (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-05",
+   "what": "Centrus reported USD 5.4 billion of contingent contracts and commitments, at 30 September 2026, to sell LEU and HALEU from capacity it may build at Piketon, Ohio, USD 5.1 billion of them under definitive agreements.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Centrus Energy Corp.",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+   "title": "Centrus Energy, quarterly report to 30 September 2026",
+   "said": "As of September 30, 2026 ... Of the $6.2 billion, approximately $5.4 billion represents contingent LEU and HALEU sales contracts and commitments, $5.1 billion of which are under definitive agreements, in support of potential construction of LEU and HALEU production capacity at Piketon.",
+   "publisher": "Centrus Energy (SEC filing)",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-05",
+    "what": "The sales are contingent, for the most part on operational milestones.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+    "said": "The contingent sales commitments tend to relate to achievement of operational milestones.",
+    "publisher": "Centrus Energy (SEC filing)"
+   }
+  },
+  {
+   "gap": "General Matter said it had submitted its first NRC licence ap",
+   "date": "2026-09-28",
+   "what": "General Matter said it had submitted its first NRC licence application, under 10 CFR Part 70 for a commercial enrichment facility at Paducah, Kentucky, and asked for an accelerated review.",
+   "kind": "licence or permit",
+   "parties": "General Matter; NRC",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.generalmatter.com/news/submitted-our-first-nrc-license",
+   "title": "Filed: NRC License Application",
+   "said": "General Matter has submitted our first license application to the U.S. Nuclear Regulatory Commission ... This first license application was filed under 10 CFR Part 70, the standard federal process for uranium enrichment licenses, to produce special nuclear material at our facility in Paducah, Kentucky. ... the NRC's efforts to modernize licensing processes enabled us to request an accelerated review",
+   "publisher": "General Matter",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-27",
+    "what": "The NRC accepted the application for detailed review on 29 October 2026 and is taking comments until 28 December 2026 on the scope of its environmental impact statement.",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24127.htm",
+    "said": "Submit comments on the scope of the EIS by December 28, 2026. ... determined it contains sufficient information for the NRC to conduct a detailed technical review. An acceptance letter was issued to GeM on October 29, 2026",
+    "publisher": "US Nuclear Regulatory Commission (Federal Register)"
+   }
+  },
+  {
+   "gap": "General Matter said the US Export-Import Bank had signed lett",
+   "date": "2026-03-17",
+   "what": "General Matter said the US Export-Import Bank had signed letters of interest supporting up to USD 4.2 billion in financing to supply American-enriched uranium to Japan and South Korea.",
+   "kind": "loan, guarantee, award or programme",
+   "parties": "General Matter; Export-Import Bank of the United States",
+   "law": false,
+   "rank": 1,
+   "url": "https://generalmatter.com/news/fueling-americas-allies/",
+   "title": "Fueling America's Allies",
+   "said": "the U.S. Export-Import Bank signed letters of interest supporting up to $4.2 billion in financing to supply American-enriched uranium to Japan and South Korea.",
+   "publisher": "General Matter",
+   "state": {
+    "is": "still open",
+    "date": "2026-03-17",
+    "what": "These are letters of interest, meant to reduce the financing risk of foreign utilities that buy American nuclear fuel, and not loans.",
+    "url": "https://generalmatter.com/news/fueling-americas-allies/",
+    "said": "By reducing financing risk for foreign utilities who buy American nuclear fuel, these letters of interest will help restore US leadership in nuclear energy.",
+    "publisher": "General Matter"
+   }
+  },
+  {
+   "gap": "General Matter said it had signed a lease with DOE for the 19",
+   "date": "2026-02-04",
+   "what": "General Matter said it had signed a lease with DOE for the 190,000 square foot Fuels and Materials Examination Facility at the Hanford Site in Washington, never used in any nuclear capacity, to support advanced fuel production.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "General Matter; US Department of Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://generalmatter.com/news/reactivating-hanford-washington/",
+   "title": "Reactivating Hanford, Washington",
+   "said": "at the Hanford Site, an early anchor of America's nuclear program, to support advanced fuel production ... General Matter has signed a lease with the Department of Energy for Hanford's Fuels and Materials Examination Facility (FMEF). ... Spanning 190,000 square feet, the FMEF was never used in any nuclear capacity.",
+   "publisher": "General Matter",
+   "state": {
+    "is": "final",
+    "date": "2026-02-04",
+    "what": "The lease is signed; how the building will be used is still to be evaluated.",
+    "url": "https://generalmatter.com/news/reactivating-hanford-washington/",
+    "said": "General Matter has signed a lease with the Department of Energy ... General Matter will evaluate putting this facility to use to serve the next generation of nuclear energy.",
+    "publisher": "General Matter"
+   }
+  },
+  {
+   "gap": "DISA Uranium said it had raised its private placement to more",
+   "date": "2026-12-14",
+   "what": "DISA Uranium said it had secured more than USD 45 million of further commitments from Constellation, two pension funds and the Tribeca Nuclear Energy Opportunities Fund, on top of the USD 105 million its private placement raised at its first closing on 19 August 2026.",
+   "kind": "private round or project finance",
+   "parties": "DISA Uranium Corporation; Constellation; Tribeca Nuclear Energy Opportunities Fund",
+   "law": false,
+   "rank": 1,
+   "url": "https://disauranium.com/news/",
+   "title": "DISA Uranium Secures Over US$150 Million, Backed by Constellation and Two Major Pension Funds",
+   "said": "it has upsized its oversubscribed private placement financing to more than US$150 million. The Company secured more than US$45 million in additional investment commitments from Constellation, two major pension funds and Tribeca Nuclear Energy Opportunities Fund (\"Tribeca\"). The initial closing on August 19, 2026, raised US$105 million.",
+   "publisher": "DISA Uranium",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-14",
+    "what": "The further commitments have yet to close.",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001997377/000127956926001147/ex991.htm",
+    "said": "forward-looking statements, including, without limitation, statements regarding the closing of the additional investment commitments under DISA Uranium's private placement financing",
+    "publisher": "IsoEnergy, its largest shareholder (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-08-19",
+   "what": "IsoEnergy and DISA Technologies formed DISA Uranium: IsoEnergy put in its past-producing Utah uranium mines for shares, and a USD 105 million private placement closed the same day, USD 33 million of it from IsoEnergy, which owns about 33% of the company.",
+   "kind": "private round or project finance",
+   "parties": "DISA Uranium Corporation; IsoEnergy; DISA Technologies; Tembo Capital; BHP Ventures; Galvanize Climate Solutions",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.prnewswire.com/news-releases/isoenergy-and-disa-technologies-announce-closing-of-transaction-to-form-disa-uranium-corporation-302855666.html",
+   "title": "IsoEnergy and DISA Technologies Announce Closing of Transaction to Form DISA Uranium Corporation",
+   "said": "IsoEnergy contributed its portfolio of permitted, past-producing conventional uranium mines in Utah ... in exchange for 1,677,350 shares of Common Stock of the Company ... Concurrent with the closing of the Transaction, DISA Uranium closed on the commitments for its previously announced US$105 million private placement financing ... IsoEnergy invested US$33 million in the Financing. Following completion of the Transaction and Financing, IsoEnergy owns approximately 33% of DISA Uranium on a fully diluted basis",
+   "publisher": "IsoEnergy and DISA Technologies (PR Newswire)",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-14",
+    "what": "DISA Uranium secured more than USD 45 million of further commitments.",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001997377/000127956926001147/ex991.htm",
+    "said": "TORONTO, Dec. 14, 2026 ... DISA Uranium secured more than US$45 million in additional investment commitments",
+    "publisher": "IsoEnergy, its largest shareholder (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-04-30",
+   "what": "DISA Technologies, now part of DISA Uranium, closed a USD 33 million financing led by Galvanize and supported by BHP Ventures, with Evok Innovations, Constellation Energy, Halliburton Labs, Valor Equity Partners and Veriten taking part again.",
+   "kind": "private round or project finance",
+   "parties": "DISA Technologies; Galvanize; BHP Ventures",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.prnewswire.com/news-releases/disa-technologies-closes-33m-strategic-financing-led-by-galvanize-and-supported-by-bhp-ventures-302758232.html",
+   "title": "DISA Technologies Closes $33M Strategic Financing Led by Galvanize and Supported by BHP Ventures",
+   "said": "Apr. 30, 2026 ... has closed a $33 million strategic financing led by Galvanize and supported by BHP Ventures. ... Key existing investors including Evok Innovations, Constellation Energy, Halliburton Labs, Valor Equity Partners, and Veriten continued their participation in the round.",
+   "publisher": "DISA Technologies (PR Newswire)",
+   "state": {
+    "is": "followed",
+    "date": "2026-08-19",
+    "what": "DISA Technologies combined with IsoEnergy's Utah uranium mines to form DISA Uranium.",
+    "url": "https://www.prnewswire.com/news-releases/isoenergy-and-disa-technologies-announce-closing-of-transaction-to-form-disa-uranium-corporation-302855666.html",
+    "said": "Aug. 19, 2026 ... completion of the previously announced transaction to form DISA Uranium ... DISA Uranium combined IsoEnergy's Utah Portfolio with DISA's proprietary HPSA",
+    "publisher": "IsoEnergy and DISA Technologies (PR Newswire)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-21",
+   "what": "Fluxnium announced a USD 7 million seed round led by Congruent Ventures, with Constellation Technology Ventures and Active Impact Investments, to develop its fibre for drawing uranium from seawater.",
+   "kind": "private round or project finance",
+   "parties": "Fluxnium; Congruent Ventures; Constellation Technology Ventures; Active Impact Investments",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.prnewswire.com/news-releases/fluxnium-secures-7-million-seed-round-to-build-a-new-domestic-supply-of-uranium-302883764.html",
+   "title": "Fluxnium Secures $7 Million Seed Round to Build a New Domestic Supply of Uranium",
+   "said": "Sept. 21, 2026 ... a pioneer of domestic uranium supply adsorbed from seawater, today announced a $7 million seed round led by Congruent Ventures, with participation from Constellation Technology Ventures, the venture investing organization within Constellation ... and Active Impact Investments ... its proprietary high-surface-area fiber",
+   "publisher": "Fluxnium (PR Newswire)",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-21",
+    "what": "The money is for further development, pilot testing and scale-up.",
+    "url": "https://www.prnewswire.com/news-releases/fluxnium-secures-7-million-seed-round-to-build-a-new-domestic-supply-of-uranium-302883764.html",
+    "said": "Proceeds will go towards further development, pilot testing and scale-up of Fluxnium's technology platform.",
+    "publisher": "Fluxnium (PR Newswire)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-10",
+   "what": "FluxPoint Energy closed its seed round, of an amount it did not disclose, to pay for the design and permitting of its planned US uranium conversion plant.",
+   "kind": "private round or project finance",
+   "parties": "FluxPoint Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.prnewswire.com/news-releases/fluxpoint-energy-closes-seed-funding-round-to-advance-us-uranium-conversion-facility-302934544.html",
+   "title": "FluxPoint Energy Closes Seed Funding Round to Advance U.S. Uranium Conversion Facility",
+   "said": "Nov. 10, 2026 ... today announced the closing of its seed funding round. ... Proceeds will advance front-end engineering design (FEED), support regulatory and permitting activities, and expand the company's development team.",
+   "publisher": "FluxPoint Energy (PR Newswire)",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-10",
+    "what": "FluxPoint is targeting its first commercial production in 2030 to 2031.",
+    "url": "https://www.prnewswire.com/news-releases/fluxpoint-energy-closes-seed-funding-round-to-advance-us-uranium-conversion-facility-302934544.html",
+    "said": "FluxPoint is targeting initial commercial production in 2030-2031.",
+    "publisher": "FluxPoint Energy (PR Newswire)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-15",
+   "what": "Quantum Leap Energy, a subsidiary of ASP Isotopes, signed a binding agreement with South Africa's state nuclear company Necsa for a joint venture, about 80% its own, to build a plant for HALEU at Pelindaba.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Quantum Leap Energy; ASP Isotopes; Necsa",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1921865/000119312526422325/aspi-ex99_1.htm",
+   "title": "Quantum Leap Energy and Necsa Sign Binding Heads of Agreement to Establish Joint Venture for HALEU Production in South Africa",
+   "said": "October 15, 2026 ... has signed a Heads of Agreement (the \"Agreement\") with the Nuclear Energy Corporation of South Africa SOC Limited (\"Necsa\"). The Agreement establishes a binding commercial framework for a joint venture between QLE and Necsa ... for the production of High-Assay Low-Enriched Uranium (\"HALEU\") at Necsa's Pelindaba site in South Africa. ... QLE will hold approximately 80% of the ownership interest in the Joint Venture",
+   "publisher": "ASP Isotopes (SEC filing)",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-16",
+    "what": "TerraPower has agreed to buy up to 150 metric tons of HALEU over 10 years and to lend towards the plant; none of the loan had been drawn by 30 September 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1921865/000119312526463698/aspi-20260930.htm",
+    "said": "No drawdowns have been requested as of September 30, 2026. ... The long-term supply agreement is a 10-year supply agreement of up to a total of 150 metric tons",
+    "publisher": "ASP Isotopes (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-16",
+   "what": "ASP Isotopes gave holders of the convertible notes of its subsidiary Quantum Leap Energy 23,160,682 of its own shares for about USD 109.2 million of the notes, which left about USD 80.6 million of them with outside investors.",
+   "kind": "other",
+   "parties": "ASP Isotopes; Quantum Leap Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1921865/000119312526463698/aspi-20260930.htm",
+   "title": "ASP Isotopes, quarterly report to 30 September 2026",
+   "said": "such noteholders exchanged approximately $109.2 million in aggregate principal amount of the outstanding 2025 Convertible Notes, plus accrued and unpaid interest thereon, for an aggregate of 23,160,682 shares of our common stock (the \"Exchange Transactions\"). The Exchange Transactions closed on July 16, 2026. Upon the closing of the Exchange Transactions, the outstanding principal amount of 2025 Convertible Notes held by third party investors was reduced to approximately $80.6 million.",
+   "publisher": "ASP Isotopes (SEC filing)",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-16",
+    "what": "ASP Isotopes still plans to list Quantum Leap Energy as a separate public company.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1921865/000119312526463698/aspi-20260930.htm",
+    "said": "We plan to effect the separation through a listing of QLE in a transaction that results in QLE existing as a separate public company with shares listed on a U.S. national securities exchange",
+    "publisher": "ASP Isotopes (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-05",
+   "what": "The NRC accepted Orano's application for the Project IKE enrichment plant in Oak Ridge, Tennessee, for review on an accelerated 12-month timeline, which Orano targeted for completion by April 2027 with construction to begin in September 2027.",
+   "kind": "licence or permit",
+   "parties": "Orano; NRC",
+   "law": true,
+   "rank": 2,
+   "url": "https://www.orano.group/usa/en/our-portfolio-expertise/project-ike-enrichment",
+   "title": "Project IKE Enrichment",
+   "said": "In May 2026, the Nuclear Regulatory Commission accepted Orano's Project IKE facility license submission for review on an accelerated 12-month timeline. ... Based on the expected schedule, the NRC license application review is targeted for completion by April 2027, construction begins September 2027",
+   "publisher": "Orano USA",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-10",
+    "what": "Orano said it expected the review to conclude in mid-2027.",
+    "url": "https://www.orano.group/usa/en/our-news/news-releases/2026/orano-welcomes-nrc-staff-licensing-recommendation-included-in-draft-eis-for-project-ike",
+    "said": "Dec. 10, 2026 ... The NRC's accelerated licensing review process is expected to conclude in mid-2027.",
+    "publisher": "Orano USA"
+   }
+  },
+  {
+   "gap": "Orano announced that the NRC had posted its draft environment",
+   "date": "2026-11-25",
+   "what": "The NRC issued for public comment its draft environmental impact statement for the Project IKE enrichment plant of Orano near Oak Ridge, Tennessee.",
+   "kind": "licence or permit",
+   "parties": "Orano; NRC",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-24019.htm",
+   "title": "Orano Enrichment USA, LLC; Uranium Enrichment Facility; Draft Environmental Impact Statement",
+   "said": "Wednesday, November 25, 2026 ... The U.S. Nuclear Regulatory Commission (NRC) is issuing for public comment a draft Environmental Impact Statement (EIS) regarding a license application from Orano Enrichment USA, LLC (Orano) to construct and operate a gaseous centrifuge uranium enrichment facility in Roane County, Tennessee. ... southwest of Oak Ridge, Tennessee",
+   "publisher": "US Nuclear Regulatory Commission (Federal Register)",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-10",
+    "what": "The licence is not issued: Orano said the staff's preliminary recommendation is to issue it, subject to the separate safety review, and expected the NRC's review to conclude in mid-2027, where it had first targeted April 2027.",
+    "url": "https://www.orano.group/usa/en/our-news/news-releases/2026/orano-welcomes-nrc-staff-licensing-recommendation-included-in-draft-eis-for-project-ike",
+    "said": "the staff's preliminary recommendation is that the NRC issue Orano a license to construct and operate the Project IKE uranium enrichment facility, unless the NRC's ongoing separate Safety Review mandates otherwise. The NRC's accelerated licensing review process is expected to conclude in mid-2027.",
+    "publisher": "Orano USA"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03-26",
+   "what": "Global Laser Enrichment said it had preliminary approval of up to USD 98.9 million in tax and other incentives from Kentucky and McCracken County for its planned Paducah laser enrichment plant.",
+   "kind": "loan, guarantee, award or programme",
+   "parties": "Global Laser Enrichment; Commonwealth of Kentucky; McCracken County",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.gle-us.com/wp-content/uploads/2026/03/GLE-Kentucky-Incentive-Announcement.pdf",
+   "title": "GLE Secures $98.9 Million Incentives Package from the Commonwealth of Kentucky and McCracken County",
+   "said": "March 26, 2026 ... has received preliminary approval of a comprehensive incentive package with the Commonwealth of Kentucky and McCracken County ... planned Paducah Laser Enrichment Facility (PLEF). ... will potentially provide up to $98.9 million in tax and other economic incentives",
+   "publisher": "Global Laser Enrichment",
+   "state": {
+    "is": "still open",
+    "date": "2026-03-26",
+    "what": "The money depends on Global Laser Enrichment reaching agreed levels of investment and jobs.",
+    "url": "https://www.gle-us.com/wp-content/uploads/2026/03/GLE-Kentucky-Incentive-Announcement.pdf",
+    "said": "should GLE reach agreed investment and job creation thresholds.",
+    "publisher": "Global Laser Enrichment"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-15",
+   "what": "Kazatomprom signed a multi-year agreement to supply natural uranium to the US reactor developer Kairos Power, enough by Kairos's account for its first 500 MW of capacity through 2037.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Kazatomprom; Kairos Power",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.kazatomprom.kz/en/media/view/signs_uranium%20_supply_agreement_kairos",
+   "title": "Kazatomprom Signs Uranium Supply Agreement with Kairos Power",
+   "said": "15 December ... and American company Kairos Power, a leading developer of small modular reactors (SMRs), have signed a multi-year natural uranium supply agreement. ... This uranium will be sufficient to fuel our first 500 MW of capacity through 2037",
+   "publisher": "Kazatomprom",
+   "state": {
+    "is": "final",
+    "date": "2026-12-15",
+    "what": "The agreement is signed.",
+    "url": "https://www.kazatomprom.kz/en/media/view/signs_uranium%20_supply_agreement_kairos",
+    "said": "have signed a multi-year natural uranium supply agreement.",
+    "publisher": "Kazatomprom"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-02",
+   "what": "Antares signed an agreement with ConverDyn for natural uranium to fuel more than 20 of its microreactors and for its conversion to uranium hexafluoride.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Antares; ConverDyn; Solstice Advanced Materials",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.antaresindustries.com/updates/converdyn-agreement",
+   "title": "Antares Secures Nuclear Fuel Supply Chain From Uranium Procurement Through Fabrication",
+   "said": "Dec 2, 2026 ... Antares has executed an agreement with ConverDyn for enough natural uranium to fuel more than 20 reactors and uranium hexafluoride (UF₆) conversion services.",
+   "publisher": "Antares",
+   "state": {
+    "is": "final",
+    "date": "2026-12-02",
+    "what": "The agreement is signed.",
+    "url": "https://www.antaresindustries.com/updates/converdyn-agreement",
+    "said": "Antares has executed an agreement with ConverDyn",
+    "publisher": "Antares"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-14",
+   "what": "Antares, a microreactor developer that buys enrichment from Centrus, General Matter and Urenco, raised a USD 465 million Series D of equity and debt, led by Paradigm, at a valuation of USD 4 billion after the money, in part to pay for fuel.",
+   "kind": "private round or project finance",
+   "parties": "Antares; Paradigm",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.antaresindustries.com/updates/series-d",
+   "title": "Antares Announces $465M Series D at $4B Valuation to Power the Endless Frontier",
+   "said": "New capital will fund team growth, reactor production, testing infrastructure, and fuel supply ... Antares raised a $465 million Series D at a $4 billion post-money valuation ... Paradigm led the equity round. ... the round, which included a mix of equity and debt ... enrichment with Centrus, General Matter, and Urenco",
+   "publisher": "Antares",
+   "state": {
+    "is": "final",
+    "date": "2026-12-14",
+    "what": "The round is raised.",
+    "url": "https://www.antaresindustries.com/updates/series-d",
+    "said": "Antares raised a $465 million Series D at a $4 billion post-money valuation",
+    "publisher": "Antares"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-04-23",
+   "what": "X-energy, a reactor and fuel developer, priced its initial public offering of 44,254,659 shares at USD 23 each, for trading on Nasdaq as XE.",
+   "kind": "listing or filing to list",
+   "parties": "X-energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://x-energy.com/news/x-energy-announces-pricing-of-upsized-initial-public-offering",
+   "title": "X-energy Announces Pricing of Upsized Initial Public Offering",
+   "said": "April 23, 2026 ... a leader in advanced nuclear reactor and fuel technology, today announced the pricing of its upsized initial public offering (\"IPO\") of 44,254,659 shares of its Class A common stock at a public offering price of $23 per share. ... expected to begin trading on the Nasdaq Global Select Market (\"Nasdaq\") on April 24, 2026, under the ticker symbol \"XE.\"",
+   "publisher": "X-energy",
+   "state": {
+    "is": "final",
+    "date": "2026-12-21",
+    "what": "X-energy is listed on Nasdaq.",
+    "url": "https://x-energy.com/news/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania/",
+    "said": "X-Energy, Inc. (Nasdaq: XE)",
+    "publisher": "X-energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-14",
+   "what": "Nusano said the US Department of Energy and the National Reactor Innovation Center had selected its process for making HALEU from uranium metal for the Nuclear Energy Launch Pad programme, which gives access to federal authorization and laboratories.",
+   "kind": "loan, guarantee, award or programme",
+   "parties": "Nusano; US Department of Energy; National Reactor Innovation Center",
+   "law": false,
+   "rank": 2,
+   "url": "https://nusano.com/nusano-haleu-platform-selected-for-nuclear-energy-launch-pad/",
+   "title": "Nusano's HALEU Platform Selected for NRIC Nuclear Energy Launch Pad USA Program",
+   "said": "Sept. 14, 2026 ... has been selected by the National Reactor Innovation Center (NRIC) and the U.S. Department of Energy to develop its direct metallization HALEU nuclear fuel production line, as part of the Nuclear Energy Launch Pad Program ... Nusano will gain access to DOE authorization processes, national laboratory expertise ... uses metallic uranium feedstock",
+   "publisher": "Nusano",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-14",
+    "what": "Nusano expects its first unit, of 5.9 metric tons of HALEU a year, to operate in 2031.",
+    "url": "https://nusano.com/nusano-haleu-platform-selected-for-nuclear-energy-launch-pad/",
+    "said": "Nusano expects each unit will produce 5.9 metric tons (MT) of HALEU per year, with the first unit scheduled to be operational in 2031.",
+    "publisher": "Nusano"
+   }
+  },
+  {
+   "gap": "The NRC proposed a rule that would set groundwater protection",
+   "date": "2026-09-10",
+   "what": "The NRC proposed a rule that would set groundwater protection requirements for uranium in situ recovery facilities and give licensees more flexibility to delay the start of decommissioning.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "US Nuclear Regulatory Commission",
+   "law": true,
+   "rank": 2,
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-10/html/2026-18504.htm",
+   "title": "In Situ Recovery Monitoring and Decommissioning Timeliness",
+   "said": "issuing risk-informed requirements for groundwater protection at uranium in situ recovery (ISR) facilities. ... NRC proposes to amend its regulations that govern decommissioning timeliness for all licensees to provide additional flexibility for licensees to delay the initiation of decommissioning activities in situations where safety would not be impacted.",
+   "publisher": "US Nuclear Regulatory Commission (Federal Register)",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-10",
+    "what": "If adopted, it would apply to new in situ mines, and to new wellfields and production units of licensed ones, whose applications come after the rule takes effect.",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-10/html/2026-18504.htm",
+    "said": "this proposed rule, if [[Page 57733]] adopted, would apply to an application for, and the licensing, operation, and decommissioning of, a new ISR facility, a new wellfield within a licensed ISR facility, or a new production unit within an operating wellfield of a licensed ISR facility, if the application is submitted after the effective date of this rule.",
+    "publisher": "US Nuclear Regulatory Commission (Federal Register)"
+   }
+  },
+  {
+   "gap": "The President acted on the Section 232 investigation of proce",
+   "date": "2026-01-14",
+   "what": "The President acted on the Section 232 investigation of processed critical minerals, among which the proclamation names uranium, by ordering negotiations with trading partners, with price floors to be considered.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "The White House; US Department of Commerce; US Trade Representative",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/01/adjusting-imports-of-processed-critical-minerals-and-their-derivative-products-into-the-united-states/",
+   "title": "Adjusting Imports of Processed Critical Minerals and Their Derivative Products into the United States",
+   "said": "on the national security of the United States under section 232 of the Trade Expansion Act of 1962 ... the energy sector relies on critical minerals, such as cobalt, nickel, uranium, praseodymium, and terbium, for battery storage, nuclear fuel ... shall jointly pursue negotiation of agreements ... should consider price floors for trade in critical minerals and other trade-restricting measures.",
+   "publisher": "The White House",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-05",
+    "what": "A tariff on the sector was still a possible remedy in November 2026, depending on the outcome of those talks, Centrus reported.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+    "said": "Proclamation 11001 indicated that, depending on the status or outcome of those negotiations, alternative remedies may be considered in the future, including the imposition of an additional sectoral tariff.",
+    "publisher": "Centrus Energy (SEC filing)"
+   }
+  },
+  {
+   "gap": "The President cut Bears Ears National Monument in Utah by ab",
+   "date": "2026-07-13",
+   "what": "The President cut Bears Ears National Monument in Utah by about 1,238,904 acres, naming uranium among the region's resources, and set the excluded lands to open to mining claims 60 days later.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "The White House; Bureau of Land Management",
+   "law": true,
+   "rank": 3,
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/07/modifying-the-bears-ears-national-monument/",
+   "title": "Modifying the Bears Ears National Monument",
+   "said": "critical minerals such as silver, copper, molybdenum, lead, uranium, vanadium, and zinc ... exclude from its reservation approximately 1,238,904 acres of land ... on the date that is 60 days after the date of this proclamation ... the public and National Forest System lands excluded from the Monument reservation shall be open to: ... location, entry, and patent under the mining laws.",
+   "publisher": "The White House",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-18",
+    "what": "The Pueblo of Zuni, the Ute Mountain Ute Tribe and the Hopi Tribe sued in the US District Court for the District of Columbia to undo the proclamation.",
+    "url": "https://narf.org/cases/bears-ears/",
+    "said": "On November 18, 2026, Tribal Nations represented by the Native American Rights Fund (\"NARF\"), filed a lawsuit in the U. S. District Court for the District of Columbia (D.D.C.), challenging the President's unlawful revocation of the Bears Ears National Monument. The complaint, filed on behalf of the Pueblo of Zuni, Ute Mountain Ute Tribe, and Hopi Tribe",
+    "publisher": "Native American Rights Fund, counsel to the tribes"
+   },
+   "rank_why": "both readers call it padding: it opens land to mining claims and adds no uranium, enrichment or customer"
+  }
+ ],
+ "press_only": [
+  {
+   "what": "General Matter: USD 50 million round led by Founders Fund, Peter Thiel joining the board, reported 14 April 2025 (a Bloomberg story carried by energyconnects.com). The company, its investors and the SEC's filings give no sum or day.",
+   "url": "https://www.energyconnects.com/"
+  },
+  {
+   "what": "General Matter: reported on 13 March 2026 to be raising about USD 500 million at about USD 2 billion before the money, on one source (Axios Pro); no announcement that it closed.",
+   "url": "https://www.axios.com/pro"
+  },
+  {
+   "what": "Project IKE: the NRC had planned to finish by 30 April 2027 and an extension for answers to its questions may add about two months, reported by the American Nuclear Society on 13 November 2026. The store tells the move from April to mid-2027 on Orano's own pages.",
+   "url": "https://www.ans.org/news/"
+  },
+  {
+   "what": "Hexium: USD 12 million in 2025, seen only in search results; its own site says it starts with lithium, so it is not in this niche today.",
+   "url": "https://www.hexium.com/"
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.ans.org/news/",
+   "why": "robots.txt shuts claudebot out by name"
+  },
+  {
+   "url": "https://www.qleapenergy.com/",
+   "why": "robots.txt shuts claudebot out by name"
+  },
+  {
+   "url": "https://investors.x-energy.com/",
+   "why": "robots.txt cannot be read (HTTP 403)"
+  },
+  {
+   "url": "https://nric.inl.gov/news/",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.congress.gov/bill/118th-congress/house-bill/1042",
+   "why": "robots.txt shuts claudebot out by name; govinfo.gov's text used"
+  }
+ ]
+}
