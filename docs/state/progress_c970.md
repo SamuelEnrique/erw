@@ -66,3 +66,8 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 23:00 **Landing 1 pushed** as `task/c970-land-1` (`bc90fdac0`): gate 0, value comparison 0, hand checks 0; 15,041 of
   15,041 values match. The suite ran in 23 minutes, four batches at a time (81 minutes of tests).
 - 22:50 Row C980-2 is built, on `wip/c970-land4` (session 30010). Rows BW13 and BW17 are being mended on landing 5.
+- 23:04 Gate 2 started on `7397bb50b` (landing 2).
+- 23:20 Waiting their gates, each on its own branch and holding the ones before it: `wip/c970-land3` (Digest block), `4` (row C980-2),
+  `5` (BW11), `6` (BW13), `7` (BW17), `8` (BW18), `9` (BW12), `11` (BW26). `10` is row C975-2, whose tables are still to be
+  written under the data lock: trials gave 3,703 pellet rows (2,090 held ones unchanged) and 1,917 queue rows, validator 0.
+- Row C975-1 is not asked to land yet; C975-3 is held by its own window.
