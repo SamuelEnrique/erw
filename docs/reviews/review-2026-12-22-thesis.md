@@ -2,7 +2,7 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-**Where it stands at 22:46 UTC, 21 December: not ready.** Five reports were written as rehearsals and four more are under
+**Where it stands at 22:45 UTC, 21 December: not ready.** Five reports were written as rehearsals and four more are under
 way. No niche has a score yet. The work below is what gets it there. This page changes as each part finishes.
 
 **What the five rehearsals showed:** the tool was dropping its own checked facts. The uranium report lost 13 of 28 events
@@ -44,7 +44,7 @@ Each was taken from the news of the last twelve months, and each has current pub
 - **Renewable diesel and biodiesel made in the US.** New federal fuel volumes, the small refinery decisions and the rules of
   the 45Z credit all changed its economics this year.
 
-## What the store holds (22:46 UTC, 21 December)
+## What the store holds (22:45 UTC, 21 December)
 
 A cell counts only when a second reader opened its page and marked it right.
 

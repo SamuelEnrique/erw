@@ -23,7 +23,7 @@ esac
 W=C:/Users/Shared/Documents/erw-c975/runs/c975/dry/$1_t$2
 # The try reads the newest frozen copy of the code and the store (freeze.sh) that stood when it began
 mkdir -p "$W"
-[ -f "$W/root.txt" ] || ls -d runs/c975/code/r* | sort -V | tail -1 > "$W/root.txt"
+[ -f "$W/root.txt" ] || ls -d ../erw-c975-code/r* | sort -V | tail -1 > "$W/root.txt"
 R=C:/Users/Shared/Documents/erw-c975/$(cat "$W/root.txt")
 C:/Users/Shared/Documents/erw/.venv/Scripts/python.exe "$R/warehouse/thesis/standin.py" --niche "$N" --geo "United States" --work "$W" --in-dir C:/Users/Shared/Documents/erw/warehouse/output
 e=$?
