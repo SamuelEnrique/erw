@@ -574,19 +574,19 @@
    "round": {
     "value": "Series A, USD 28 million",
     "pages": [
-     "https://www.prnewswire.com/news-releases/thinklabs-ai-expands-leadership-bench-to-meet-ais-speed-to-power-challenge-302933946.html"
+     "https://thinklabs.ai/news?58806ce6_page=2"
     ],
-    "said": "These appointments follow a period of strong momentum for ThinkLabs, including the recent addition of Dragos co-founder and CEO Robert M. Lee to its board of directors, and a $28 million Series A funding round earlier this year.",
-    "publisher": "ThinkLabs AI (its release on PR Newswire, November 2026)",
+    "said": "March 31, 2026 Nvidia-backed ThinkLabs AI raises $28 million to tackle a growing power grid crunch ... announced today that it has closed a $28 million Series A financing round led by Energy Impact Partners (EIP)",
+    "publisher": "ThinkLabs AI",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, tc_companies",
+     "by": "second reader, tc_v2",
      "day": "2026-12-21"
     },
-    "date": "2026",
+    "date": "2026-03-31",
     "kind": "Series A",
     "amount": "USD 28 million",
-    "investors": "",
+    "investors": "led by Energy Impact Partners",
     "class": "equity round"
    },
    "gaps": [],
@@ -819,8 +819,8 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "owner: gridunity.com and every release it lists to 13 October 2026 name no owner or investor",
-    "round: its releases tell only of a federal grant, which is not equity; no Form D under its name at the SEC"
+    "owner: gridunity.com, its about page and every release it lists to 13 October 2026 name no owner or investor",
+    "round: its releases tell only of a USD 45 million matching federal grant, which is not equity; no equity round on its own pages"
    ],
    "leads": [
     {
@@ -850,15 +850,15 @@
     }
    ],
    "role": {
-    "value": "Makes the software that most U.S. regional grid operators use to take in and manage requests from power plants and loads to connect; it is being deployed to more than 70 transmission owners and utilities",
+    "value": "Makes the software in which most U.S. regional grid operators take in and manage requests to connect power plants and loads, from start to finish; it is being deployed to more than 70 transmission owners and utilities, and the company is investing a further USD 100 million in it with the help of a USD 45 million matching federal grant",
     "pages": [
      "https://www.gridunity.com/resources/gridunity-is-named-clean-energy-company-of-the-year-by-the-alliance-for-climate-transition"
     ],
-    "said": "The GridUnity platform manages generation and load interconnection end-to-end, across both transmission and distribution. ... The platform is used by the majority of U.S. ISOs/RTOs and is being deployed to more than 70 transmission owners and utilities",
+    "said": "The GridUnity platform manages generation and load interconnection end-to-end, across both transmission and distribution. ... The platform is used by the majority of U.S. ISOs/RTOs and is being deployed to more than 70 transmission owners and utilities ... GridUnity is investing an additional $100 million to accelerate development of the platform, supported by a $45 million matching grant from the U.S. Department of Energy.",
     "publisher": "GridUnity",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, tc_companies",
+     "by": "second reader, tc_v2",
      "day": "2026-12-21"
     },
     "as_of": "2026-10-13"
@@ -1149,31 +1149,31 @@
     "pages": [
      "https://www.ta.com/news/powergem-secures-strategic-growth-investment-from-general-atlantic-and-announces-acquisition-of-telos-energy/"
     ],
-    "said": "May 14, 2026 ... PowerGEM, LLC, has secured a strategic growth investment from General Atlantic, a leading global investor, through its BeyondNetZero fund focused on the energy transition. ... Financial terms of the transactions were not disclosed.",
-    "publisher": "PowerGEM (its release, carried by TA Associates)",
+    "said": "Date May 14, 2026 ... PowerGEM, LLC, has secured a strategic growth investment from General Atlantic, a leading global investor, through its BeyondNetZero fund ... will join TA Associates (TA), a PowerGEM investor since 2024 ... Financial terms of the transactions were not disclosed.",
+    "publisher": "TA Associates (an investor in PowerGEM)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, tc_companies",
+     "by": "second reader, tc_v2",
      "day": "2026-12-21"
     },
     "date": "2026-05-14",
     "kind": "strategic growth investment",
     "amount": "not disclosed",
-    "investors": "General Atlantic, through its BeyondNetZero fund",
+    "investors": "General Atlantic, through its BeyondNetZero fund, which joins TA Associates",
     "class": "equity round"
    },
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Makes simulation software and gives technical services for transmission planning and interconnection analysis; it serves every U.S. power system operator",
+    "value": "Makes simulation software and gives technical services for transmission planning and interconnection analysis; it serves every U.S. power system operator, and in 2026 it bought Telos Energy, an engineering consultancy for power system studies",
     "pages": [
      "https://www.ta.com/news/powergem-secures-strategic-growth-investment-from-general-atlantic-and-announces-acquisition-of-telos-energy/"
     ],
-    "said": "the company serves all U.S. power system operators and many of the power industry’s largest utilities, power producers, and energy developers, consultants, and traders ... PowerGEM’s capabilities span transmission planning and operations, resource adequacy, market simulation, demand forecasting and interconnection analysis.",
-    "publisher": "PowerGEM (its release, carried by TA Associates)",
+    "said": "PowerGEM also announced its recent acquisition of Telos Energy (Telos), an engineering consulting company that specializes in complex power system analysis ... The company serves all U.S. power system operators ... PowerGEM's capabilities span transmission planning and operations, resource adequacy, market simulation, demand forecasting and interconnection analysis.",
+    "publisher": "TA Associates (an investor in PowerGEM)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, tc_companies",
+     "by": "second reader, tc_v2",
      "day": "2026-12-21"
     },
     "as_of": "2026-05-14"
@@ -1549,19 +1549,19 @@
    "round": {
     "value": "seed, USD 10 million",
     "pages": [
-     "https://www.prnewswire.com/news/gridstrong/"
+     "https://www.prnewswire.com/news-releases/gridstrong-secures-10m-in-seed-funding-to-automate-grid-compliance-and-reliability-302558254.html"
     ],
-    "said": "Sep 17, 2025, 08:00 ET GridStrong Secures $10M in Seed Funding to Automate Grid Compliance and Reliability",
-    "publisher": "GridStrong (its release on PR Newswire)",
+    "said": "Sep 17, 2025 ... today announced it has raised an oversubscribed seed funding round ... The $10 million round was led by Congruent Ventures with participation from Energize Capital, along with strategic investments from Engie Renewables North America and other major utilities.",
+    "publisher": "GridStrong (PR Newswire)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, tc_companies",
+     "by": "second reader, tc_v2",
      "day": "2026-12-21"
     },
     "date": "2025-09-17",
     "kind": "seed",
     "amount": "USD 10 million",
-    "investors": "",
+    "investors": "led by Congruent Ventures, with Energize Capital and Engie Renewables North America",
     "class": "equity round"
    },
    "gaps": [],
@@ -1611,21 +1611,21 @@
     "as": "investors"
    },
    "round": {
-    "value": "funding round, USD 12.4 million",
+    "value": "SAFE funding round, USD 12.4 million",
     "pages": [
-     "https://www.prnewswire.com/news/splight/"
+     "https://www.prnewswire.com/news-releases/splight-raises-12-4m-to-expand-transmission-capacity-with-machine-learning-amid-surging-demand-from-data-centers-and-utilities-302538185.html"
     ],
-    "said": "Aug 26, 2025, 07:00 ET Splight Raises $12.4M to Expand Transmission Capacity with Machine Learning Amid Surging Demand from Data Centers and Utilities",
-    "publisher": "Splight (its release on PR Newswire)",
+    "said": "Aug. 26, 2025 ... today announced a $12.4 million SAFE funding round led by Blue Bear Capital, with participation from ZOMA Capital.",
+    "publisher": "Splight (PR Newswire)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, tc_companies",
+     "by": "second reader, tc_v2",
      "day": "2026-12-21"
     },
     "date": "2025-08-26",
-    "kind": "funding round",
+    "kind": "SAFE funding round",
     "amount": "USD 12.4 million",
-    "investors": "",
+    "investors": "led by Blue Bear Capital, with ZOMA Capital",
     "class": "equity round"
    },
    "gaps": [],
@@ -1644,6 +1644,134 @@
     },
     "as_of": "2026-12-21"
    }
+  },
+  {
+   "name": "Critical Loop",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection"
+    ],
+    "said": "Critical Loop, an industrial power solutions company, today announced a $26 million Series A round",
+    "publisher": "Critical Loop",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_v2",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Conifer Infrastructure Partners, Hanover, Better Ventures, Climate Capital, Adapt Nation Capital and Cyrus Ventures, among others",
+    "pages": [
+     "https://criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection"
+    ],
+    "said": "led by Conifer Infrastructure Partners and Hanover, with participation from Better Ventures, Climate Capital, Adapt Nation Capital, and Cyrus Ventures.",
+    "publisher": "Critical Loop",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_v2",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series A, USD 26 million",
+    "pages": [
+     "https://criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection"
+    ],
+    "said": "(April 13, 2026) - Critical Loop, an industrial power solutions company, today announced a $26 million Series A round led by Conifer Infrastructure Partners and Hanover, with participation from Better Ventures, Climate Capital, Adapt Nation Capital, and Cyrus Ventures.",
+    "publisher": "Critical Loop",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_v2",
+     "day": "2026-12-21"
+    },
+    "date": "2026-04-13",
+    "kind": "Series A",
+    "amount": "USD 26 million",
+    "investors": "led by Conifer Infrastructure Partners and Hanover, with Better Ventures, Climate Capital, Adapt Nation Capital and Cyrus Ventures",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Serves power users, not power plants: it supplies 1 MW battery systems, on-site generation and its own controller, Cygnus, so that industrial sites can run while they wait for permanent grid upgrades; it operates across California",
+    "pages": [
+     "https://criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection"
+    ],
+    "said": "Businesses and utilities across the United States routinely wait for years for permanent grid infrastructure upgrades before they can connect or expand. ... The company combines battery storage, generation, and Cygnus, its software-defined power controller, into a single deployable platform. ... Critical Loop's CLB-5100 is a scalable, integrated 1 MW battery system ... allowing utilities to connect customers while permanent upgrades proceed in the background. ... Critical Loop is currently operating across California",
+    "publisher": "Critical Loop",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_v2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-04-13"
+   }
+  },
+  {
+   "name": "Emerald AI",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.emeraldai.co/blog/emerald-ai-raises-150-million-series-a"
+    ],
+    "said": "today announced it has raised $150 million in an oversubscribed Series A financing",
+    "publisher": "Emerald AI",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_v2",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Energize Capital, DCVC, NVIDIA, Siemens, GE Vernova, RWE, Aramco Ventures and Salesforce Ventures, among others",
+    "pages": [
+     "https://www.emeraldai.co/blog/emerald-ai-raises-150-million-series-a"
+    ],
+    "said": "The Series A round was co-led by Energize Capital and DCVC. ... participated, including NVIDIA, Samsung Ventures, Siemens, Aramco Ventures, Salesforce Ventures, GE Vernova, RWE",
+    "publisher": "Emerald AI",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_v2",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series A, USD 150 million",
+    "pages": [
+     "https://www.emeraldai.co/blog/emerald-ai-raises-150-million-series-a"
+    ],
+    "said": "August 25, 2026 - Emerald AI, the company transforming data centers into flexible assets for the power grid, today announced it has raised $150 million in an oversubscribed Series A financing at a valuation of $1.05 billion. ... The Series A round was co-led by Energize Capital and DCVC. ... participated, including NVIDIA, Samsung Ventures, Siemens, Aramco Ventures, Salesforce Ventures, GE Vernova, RWE",
+    "publisher": "Emerald AI",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_v2",
+     "day": "2026-12-21"
+    },
+    "date": "2026-08-25",
+    "kind": "Series A",
+    "amount": "USD 150 million",
+    "investors": "co-led by Energize Capital and DCVC, with NVIDIA, Siemens, GE Vernova, RWE, Aramco Ventures and Salesforce Ventures among others",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Serves data centers, not power plants: its software cuts a data center's power draw when the grid is under strain, which it says lets the data center connect sooner and at larger scale",
+    "pages": [
+     "https://www.emeraldai.co/blog/emerald-ai-raises-150-million-series-a"
+    ],
+    "said": "The Emerald Conductor software platform dynamically orchestrates AI computational workloads and onsite energy resources to control a facility's power draw when the grid is stressed while protecting the performance of critical AI workloads. ... Data centers running Emerald AI's software can connect to the grid faster and at larger scale",
+    "publisher": "Emerald AI",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_v2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-08-25"
+   }
   }
  ],
  "plants": [],
@@ -1656,7 +1784,7 @@
   "Tapestry: round: a group within Google: no page gives a round, and none is to be expected",
   "Grid United: owner: gridunited.com (about, news) and its chief executive's testimony to the House name no owner; only the press names a backer",
   "Grid United: round: gridunited.com gives none; no Form D found",
-  "GridUnity: owner: gridunity.com and every release it lists to 13 October 2026 name no owner or investor",
-  "GridUnity: round: its releases tell only of a federal grant, which is not equity; no Form D under its name at the SEC"
+  "GridUnity: owner: gridunity.com, its about page and every release it lists to 13 October 2026 name no owner or investor",
+  "GridUnity: round: its releases tell only of a USD 45 million matching federal grant, which is not equity; no equity round on its own pages"
  ]
 }
