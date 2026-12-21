@@ -392,6 +392,12 @@ TITLE_WORDS.update({
     ("eia_wood_pellets_monthly", "eia_wood_pellets:export:US", "export_price"): "price of US wood pellet exports in the month (EIA)",
     ("eia_wood_pellets_monthly", "eia_wood_pellets:sales:US-TOTAL", "domestic_price"): "price of wood pellets sold in the US in the month (EIA)",
     ("eia_wood_pellets_monthly", "eia_wood_pellets:capacity:US-TOTAL", "facilities"): "wood pellet facilities in the US in the month (EIA)",
+    # chain 975 (session 31010; both verdicts on biodiesel try 1: EPA's credits count imported fuel under "made in the US"):
+    # what US plants made and what was imported, apart, each by EIA's own series
+    ("eia_biofuels_supply_monthly", "eia_biofuels_supply:M_EPOORDO_YNP_NUS_MBBL", "biofuels_plant_net_production"): "renewable diesel made at US biofuels plants in the month (EIA)",
+    ("eia_biofuels_supply_monthly", "eia_biofuels_supply:M_EPOORDB_YNP_NUS_MBBL", "biofuels_plant_net_production"): "biodiesel made at US biofuels plants in the month (EIA)",
+    ("eia_biofuels_supply_monthly", "eia_biofuels_supply:M_EPOORDO_IM0_NUS-Z00_MBBL", "imports"): "US imports of renewable diesel in the month (EIA)",
+    ("eia_biofuels_supply_monthly", "eia_biofuels_supply:M_EPOORDB_IM0_NUS-Z00_MBBL", "imports"): "US imports of biodiesel in the month (EIA)",
     ("eia_uranium_marketing_annual", "eia_uranium:us", "purchased_foreign_origin"):
         "foreign-origin uranium bought by US reactor owners and operators in the year (EIA)",
     ("eia_uranium_marketing_annual", "eia_uranium:us", "price_purchased_total"):
@@ -527,7 +533,12 @@ DERIVED_OK = {
     # chain 975 (session 31005): homes with solar on net metering, equal to EIA's published total (docs/methods/home_solar_net_metering.md)
     "home_solar_net_metering_annual": {"systems": "homes with solar panels on net metering at the end of the year",
                                        "systems_added": "homes with solar panels on net metering added in the year, net"},
+    # chain 975 (session 31010): a source table, named here so that it is offered before the coverage file names it
+    # (docs/methods/eia_biofuels_supply.md)
+    "eia_biofuels_supply_monthly": {"biofuels_plant_net_production": "fuel made at US biofuels plants in the month", "imports": "US imports in the month"},
 }
+# chain 975 (session 31010): a unit's code in a table, and the words a report prints for it (the same figure)
+UNIT_WORDS = {"kbbl": "thousand barrels"}
 # chain 905: tables whose coverage interval names snapshot rows beside yearly ones; only the yearly rows are offered
 YEARLY_ROWS_ONLY = {"iso_queue_snapshot_summary"}
 # Chain 975 (session 31002): a series by the year requests ENTERED a queue is settled only some years later: a request of 2023
@@ -1021,6 +1032,9 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
         if entry.get("unit") and "unit" in df.columns:
             if entry["unit"] == "percent" and not (part["unit"] == "percent").any():      # a saved run's series, shown in percent from the table's ratio
                 entry = dict(entry, unit="ratio")
+            code = next((c for c, w in UNIT_WORDS.items() if w == entry["unit"]), None)      # a saved run's series, its unit in words
+            if code and not (part["unit"] == entry["unit"]).any():
+                entry = dict(entry, unit=code)
             part = part[part["unit"] == entry["unit"]]
         pts = sorted((r["ts_utc"][:10], _num(r["value"])) for _, r in part.iterrows())
         if entry["table"] in FULL_YEARS_ONLY and pts and pts[-1][0][:4] == now[:4]:
@@ -1122,6 +1136,7 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
             raise RuntimeError(f"{len(pts)} values counting {MIN_COUNT} or more: too few to draw")
     unit = entry.get("unit") or ""
     pts, unit, note = ratio_as_percent(pts, unit, note)
+    unit = UNIT_WORDS.get(unit, unit)
     return {"id": entry["id"], "source": src, "title": entry["title"], "unit": unit, "freq": entry["freq"], "url": redact(url),
             "retrieved": retrieved, "points": pts, "cut": cut, "note": note}
 

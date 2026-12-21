@@ -54,15 +54,15 @@
     }
    ],
    "role": {
-    "value": "Sells enriched uranium to electric utilities, with Russia's TENEX a major supplier, and holds the centrifuge site at Piketon, Ohio, on a government lease that ends on 1 October 2027.",
+    "value": "Sells enriched uranium to electric utilities, with Russia's TENEX a major supplier. Its orders for enriched uranium stood at USD 6.2 billion, running to 2040, of which USD 5.4 billion depend on new capacity it has yet to build at Piketon, Ohio, on a government lease that ends on 1 October 2027.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm"
     ],
-    "said": "Revenue for the LEU segment is derived from the sales of the SWU component of LEU, from sales of both the SWU and uranium components, and from sales of UF6 and U3O8, to electric utility customers ... the Company's current lease at Piketon expires on October 1, 2027. ... The Russian government-owned entity TENEX is a major supplier of SWU to the Company.",
+    "said": "the Company's current lease at Piketon expires on October 1, 2027. ... The Russian government-owned entity TENEX is a major supplier of SWU to the Company. ... Our backlog in the LEU segment extends to 2040. ... our backlog was approximately $6.2 billion ... Of the $6.2 billion, approximately $5.4 billion represents contingent LEU and HALEU sales contracts and commitments, $5.1 billion of which are under definitive agreements, in support of potential construction of LEU and HALEU production capacity at Piketon.",
     "publisher": "Centrus Energy (SEC filing)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, uranium_companies",
+     "by": "second reader, uranium_v2",
      "day": "2026-12-21"
     },
     "as_of": "2026-09-30"
@@ -190,15 +190,15 @@
     }
    },
    "owner": {
-    "value": "Silex Systems (51%) and Cameco (49%)",
+    "value": "Silex Systems (51%) and Cameco (49%), which holds an option, open until April 2028, to buy a further 26%",
     "pages": [
-     "https://www.gle-us.com/about-us/"
+     "https://clients3.weblink.com.au/pdf/SLX/03149163.pdf"
     ],
-    "said": "GLE is owned jointly by Silex Systems Limited (51%) and Cameco Corporation (49%)",
-    "publisher": "Global Laser Enrichment",
+    "said": "Global Laser Enrichment (GLE) - Silex (51%) and Cameco (49%) ... call option for Cameco to acquire an additional 26% ... Option window: open until April 2028",
+    "publisher": "Silex Systems",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, uranium_companies",
+     "by": "second reader, uranium_v2",
      "day": "2026-12-21"
     },
     "as": "owner"
@@ -255,7 +255,7 @@
    },
    "round": null,
    "gaps": [
-    "round: generalmatter.com (home and news) tells of no round; Anti Fund's page says only that it invested in 2026 at the growth stage, and Founders Fund's lists the name with no day; no Form D under its name in EDGAR's company index, 2022 to 2026"
+    "round: generalmatter.com (every item of its news page, 14 April 2025 to 28 September 2026) tells of no round; Anti Fund's page says only that it invested in 2026 at the growth stage; Founders Fund's lists the name with no day or sum; only the press gives figures"
    ],
    "leads": [
     {
@@ -449,18 +449,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Mines uranium ore and owns the White Mesa Mill in Utah, the only working conventional uranium mill in the United States, where a run due to start in December 2026 is expected to make about 1,000,000 pounds of U3O8.",
+    "value": "Mines uranium ore and owns the White Mesa Mill in Utah, the only licensed and operating uranium mill in the United States. The mill made 1.66 million pounds of U3O8 in the first nine months of 2026; its ore run ended in the second quarter and the next was set to begin in the fourth.",
     "pages": [
-     "https://investors.energyfuels.com/2026-11-23-Energy-Fuels-Targets-Additional-One-Million-Pounds-of-Low-Cost-U-S-Uranium-Production-in-Upcoming-Processing-Campaign-Advances-Additional-Uranium-Ramp-Ups"
+     "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm"
     ],
-    "said": "Energy Fuels plans to begin the uranium processing campaign at the White Mesa Mill in December 2026, which is anticipated to produce approximately one million (1,000,000) pounds of U3O8. ... Energy Fuels also owns the White Mesa Mill in Utah, which is the only fully licensed and operating conventional uranium processing facility in the United States.",
-    "publisher": "Energy Fuels",
+    "said": "The Company's White Mesa Mill near Blanding, Utah, is the only licensed and operating uranium mill ... The Mill processed and produced 1.66 million pounds of finished U3O8 during the nine months ended September 30, 2026. As planned, the Company commenced its conventional ore processing campaign at the Mill in Q4 2025 and completed it in Q2 2026. ... the next conventional uranium ore run at the Mill, which is currently scheduled to commence in Q4 2026",
+    "publisher": "Energy Fuels (SEC filing)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, uranium_companies",
+     "by": "second reader, uranium_v2",
      "day": "2026-12-21"
     },
-    "as_of": "2026-11-23"
+    "as_of": "2026-09-30"
    }
   },
   {
@@ -490,15 +490,15 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Produces uranium by in situ recovery: 47,964 pounds at Christensen Ranch, Wyoming, and 32,435 pounds at Burke Hollow, Texas, in the quarter to 31 October 2026; its subsidiary UR&C plans a US conversion plant.",
+    "value": "Produces uranium by in situ recovery. In the quarter to 31 October 2026 it made 47,964 pounds at Christensen Ranch, Wyoming, at a total cost of USD 42.31 a pound, and 32,435 pounds at Burke Hollow, Texas, at USD 30.28 a pound. It also plans a US conversion plant.",
     "pages": [
      "https://www.uraniumenergy.com/news/releases/index.php?content_id=1147"
     ],
-    "said": "UEC is strategically pursuing the addition of domestic conversion capacity ... first fiscal quarter ended October 31, 2026 ... Christensen Ranch produced 47,964 pounds of precipitated uranium and dried and drummed U3O8 ... Burke Hollow produced 32,435 pounds of precipitated uranium and dried and drummed U3O8",
+    "said": "UEC is strategically pursuing the addition of domestic conversion capacity ... first fiscal quarter ended October 31, 2026 ... Christensen Ranch produced 47,964 pounds of precipitated uranium and dried and drummed U3O8, at a Total Cash Cost per Pound of $32.80 and a Total Cost per Pound of $42.31 ... Burke Hollow produced 32,435 pounds of precipitated uranium and dried and drummed U3O8 ... Total Cash Cost per Pound was $28.12 and Total Cost per Pound was $30.28.",
     "publisher": "Uranium Energy Corp",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, uranium_companies",
+     "by": "second reader, uranium_v2",
      "day": "2026-12-21"
     },
     "as_of": "2026-10-31"
@@ -993,15 +993,15 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "The world's largest uranium producer, about 20% of primary output in 2025, all of it mined in Kazakhstan; its customers are nuclear plant operators in Asia, Europe and the Americas.",
+    "value": "The world's largest uranium producer, with about 20% of primary output in 2025, all of it mined in Kazakhstan, whose state indirectly owns 75% of the company. It sells to nuclear plant operators in Asia, Europe and the Americas.",
     "pages": [
      "https://www.kazatomprom.kz/en/media/view/operatsionnie_rezultati_deyatelnosti_ao_nak_kazatomprom_za_3i_kvartal_2026_goda"
     ],
-    "said": "Kazatomprom is the world's largest producer of uranium, with the Company's attributable production representing approximately 20% of global primary uranium production in 2025. ... All of the Company's mining operations are located in Kazakhstan ... the principal export markets for the Group's products are countries in Asia, Europe, and the Americas",
+    "said": "its ultimate majority shareholder, the Republic of Kazakhstan (\"BBB\"/Stable), which indirectly owns 75% of the Company's shares. ... Kazatomprom is the world's largest producer of uranium, with the Company's attributable production representing approximately 20% of global primary uranium production in 2025. ... All of the Company's mining operations are located in Kazakhstan ... the principal export markets for the Group's products are countries in Asia, Europe, and the Americas",
     "publisher": "Kazatomprom",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, uranium_companies",
+     "by": "second reader, uranium_v2",
      "day": "2026-12-21"
     },
     "as_of": "2026-11-03"
@@ -1043,15 +1043,15 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Russia's exporter of enriched uranium: a major supplier of enrichment to Centrus under a contract that runs through 2028, on shipments that need Russian export licences.",
+    "value": "Russia's exporter of enriched uranium. Its contract with Centrus runs through 2028 and is the source of well over half of the enriched uranium Centrus expects to deliver through 2027. A Russian decree, extended to 31 December 2027, makes each shipment need its own export licence.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm"
     ],
-    "said": "Russian Federal Decree No. 1544, passed on November 14, 2024, that rescinded TENEX's general license to export LEU to the United States or to entities registered in the United States, effective through December 31, 2025 and extended through December 31, 2027 ... Enriched Product Transitional Supply Contract with TENEX through 2028 ... The Russian government-owned entity TENEX is a major supplier of SWU to the Company.",
+    "said": "Enriched Product Transitional Supply Contract with TENEX through 2028 ... Through 2027, well over one-half of the LEU that we expect to deliver to customers was sourced under the TENEX Supply Contract. ... the Russian Decree, which has been extended through December 31, 2027, that rescinded TENEX's general license to export LEU to the United States ... TENEX is required to obtain a specific export license from the Russian authorities for each shipment to Centrus through 2027.",
     "publisher": "Centrus Energy (SEC filing)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, uranium_companies",
+     "by": "second reader, uranium_v2",
      "day": "2026-12-21"
     },
     "as_of": "2026-09-30"
@@ -1087,21 +1087,21 @@
     "as": "investors"
    },
    "round": {
-    "value": "private placement, more than USD 150 million in commitments, of which USD 105 million closed on 19 August 2026",
+    "value": "private placement, USD 105 million closed, with more than USD 45 million of further commitments announced on 14 December 2026",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/0001997377/000127956926001147/ex991.htm"
     ],
-    "said": "has upsized its oversubscribed private placement financing to more than US$150 million. DISA Uranium secured more than US$45 million in additional investment commitments from Constellation, two major pension funds and Tribeca Nuclear Energy Opportunities Fund (\"Tribeca\"). The initial closing on August 19, 2026, raised US$105 million.",
-    "publisher": "IsoEnergy (SEC filing)",
+    "said": "DISA Uranium secured more than US$45 million in additional investment commitments from Constellation, two major pension funds and Tribeca Nuclear Energy Opportunities Fund (\"Tribeca\"). The initial closing on August 19, 2026, raised US$105 million. ... As its largest shareholder ... DISA Uranium is backed by a broad consortium of strategic and institutional investors with expertise across nuclear energy, mining and technology including, IsoEnergy, Tembo Capital, BHP, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs and Veriten",
+    "publisher": "IsoEnergy, its largest shareholder (SEC filing)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, uranium_companies",
+     "by": "second reader, uranium_v2",
      "day": "2026-12-21"
     },
-    "date": "2026-12-14",
+    "date": "2026-08-19",
     "kind": "private placement",
-    "amount": "more than USD 150 million in commitments, of which USD 105 million closed on 19 August 2026",
-    "investors": "Constellation, two pension funds that are not named, and Tribeca Nuclear Energy Opportunities Fund in the last USD 45 million",
+    "amount": "USD 105 million closed, with more than USD 45 million of further commitments announced on 14 December 2026",
+    "investors": "IsoEnergy (the largest shareholder), Tembo Capital, BHP, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs and Veriten; the further commitments are from Constellation, two pension funds and Tribeca Nuclear Energy Opportunities Fund",
     "class": "investment"
    },
    "gaps": [],
@@ -1271,18 +1271,160 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Development-stage company working on uranium enrichment for HALEU, with a planned joint venture with Fermi America for a HALEU plant at Amarillo, Texas.",
+    "value": "Development-stage company that plans a plant for HALEU at Pelindaba, South Africa, in a joint venture of which it would hold about 80% and the South African state company Necsa about 20%. It has agreements to supply TerraPower, and has not yet enriched uranium-235.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1921865/000147793226000834/aspi_ex991.htm"
+     "https://www.sec.gov/Archives/edgar/data/1921865/000119312526422325/aspi-ex99_1.htm"
     ],
-    "said": "The collaboration contemplated by the MOU includes a joint venture between QLE and Fermi America focused on the development of a high-assay-low enriched uranium (\"HALEU\") enrichment research and commercial production facility ... Fermi America's hypergrid campus in Amarillo, Texas ... Quantum Leap Energy is a development stage nuclear fuels company",
+    "said": "The Agreement establishes a binding commercial framework for a joint venture between QLE and Necsa ... for the production of High-Assay Low-Enriched Uranium (\"HALEU\") at Necsa's Pelindaba site in South Africa. ... through supply agreements with TerraPower ... QLE will hold approximately 80% of the ownership interest in the Joint Venture ... Necsa will hold approximately 20% ... As the statutory nuclear energy institution of the Republic of South Africa ... Quantum Leap Energy is a development-stage nuclear fuels company ... The company has not applied its enrichment technologies to the enrichment of U-235",
     "publisher": "ASP Isotopes (SEC filing)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, uranium_companies",
+     "by": "second reader, uranium_v2",
      "day": "2026-12-21"
     },
-    "as_of": "2026-02-17"
+    "as_of": "2026-10-15"
+   }
+  },
+  {
+   "name": "X-energy",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://x-energy.com/news/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania/"
+    ],
+    "said": "X-Energy, Inc. (Nasdaq: XE)",
+    "publisher": "X-energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_v2",
+     "day": "2026-12-21"
+    },
+    "ticker": "NASDAQ: XE"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Reactor and fuel developer that has signed a contract to buy LEU and HALEU enrichment from Centrus for its first Xe-100 reactors and its TRISO-X fuel, and pays part of it in advance.",
+    "pages": [
+     "https://www.centrusenergy.com/news/centrus-energy-signs-leu-and-haleu-supply-agreement-with-x-energy/"
+    ],
+    "said": "today announced a signed definitive contract for Centrus to provide X-energy with enrichment services for Low-Enriched Uranium (\"LEU\") and High-Assay, Low-Enriched Uranium (\"HALEU\") with quantities that are expected to support X-energy's initial Xe-100 small modular reactors and TRISO-X fuel deployments. Under the contract, X-energy will provide prepayments to Centrus",
+    "publisher": "Centrus Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_v2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-08-06"
+   }
+  },
+  {
+   "name": "Antares",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.antaresindustries.com/updates/series-d"
+    ],
+    "said": "Antares raised a $465 million Series D at a $4 billion post-money valuation",
+    "publisher": "Antares",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_v2",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Paradigm, Caffeinated Capital, Point72 Ventures, Shine Capital and Industrious Ventures",
+    "pages": [
+     "https://www.antaresindustries.com/updates/antares-raises-470m-series-c-to-deploy-nuclear-microreactors-for-critical-missions"
+    ],
+    "said": "Antares has raised $470 million in Series C funding, co-led by Paradigm and Caffeinated Capital, with participation from Point72 Ventures, Shine Capital, Industrious Ventures, and others.",
+    "publisher": "Antares",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_v2",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series D, USD 465 million in equity and debt",
+    "pages": [
+     "https://www.antaresindustries.com/updates/series-d"
+    ],
+    "said": "Antares raised a $465 million Series D at a $4 billion post-money valuation ... Paradigm led the equity round. ... the round, which included a mix of equity and debt",
+    "publisher": "Antares",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_v2",
+     "day": "2026-12-21"
+    },
+    "date": "2026-12-14",
+    "kind": "Series D",
+    "amount": "USD 465 million in equity and debt",
+    "investors": "Paradigm (lead)",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Microreactor developer that buys nuclear fuel: it has agreements for natural uranium and conversion with ConverDyn, and for enrichment with Centrus, General Matter and Urenco. It plans its first deliveries of reactors in 2028.",
+    "pages": [
+     "https://www.antaresindustries.com/updates/series-d"
+    ],
+    "said": "locked in agreements across the nuclear fuel supply chain, including natural uranium and conversion with ConverDyn; enrichment with Centrus, General Matter, and Urenco ... deploy first reactors to military installations in 2028",
+    "publisher": "Antares",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_v2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-14"
+   }
+  },
+  {
+   "name": "Nusano",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://nusano.com/nusano-haleu-platform-selected-for-nuclear-energy-launch-pad/"
+    ],
+    "said": "Nusano is a privately held physics company",
+    "publisher": "Nusano",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_v2",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "owner: nusano.com (home, company, news and its HALEU pages) names no investor",
+    "round: nusano.com (news, company) tells of no funding round; no filing found by its site"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Is developing a process that enriches uranium as metal to make HALEU, chosen in 2026 for the federal Nuclear Energy Launch Pad programme. It expects each unit to make 5.9 metric tons of HALEU a year, the first of them from 2031.",
+    "pages": [
+     "https://nusano.com/nusano-haleu-platform-selected-for-nuclear-energy-launch-pad/"
+    ],
+    "said": "has been selected by the National Reactor Innovation Center (NRIC) and the U.S. Department of Energy to develop its direct metallization HALEU nuclear fuel production line, as part of the Nuclear Energy Launch Pad Program, a federal initiative ... The Nusano HALEU production line uses metallic uranium feedstock ... Nusano expects each unit will produce 5.9 metric tons (MT) of HALEU per year, with the first unit scheduled to be operational in 2031.",
+    "publisher": "Nusano",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_v2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-09-14"
    }
   }
  ],
@@ -1541,7 +1683,9 @@
   }
  ],
  "gaps": [
-  "General Matter: round: generalmatter.com (home and news) tells of no round; Anti Fund's page says only that it invested in 2026 at the growth stage, and Founders Fund's lists the name with no day; no Form D under its name in EDGAR's company index, 2022 to 2026",
-  "FluxPoint Energy: owner: its two PR Newswire releases (26 March and 10 November 2026) and fluxpointenergy.com (home, about, news) name no investor; no Form D under its name in EDGAR's company index, 2022 to 2026"
+  "General Matter: round: generalmatter.com (every item of its news page, 14 April 2025 to 28 September 2026) tells of no round; Anti Fund's page says only that it invested in 2026 at the growth stage; Founders Fund's lists the name with no day or sum; only the press gives figures",
+  "FluxPoint Energy: owner: its two PR Newswire releases (26 March and 10 November 2026) and fluxpointenergy.com (home, about, news) name no investor; no Form D under its name in EDGAR's company index, 2022 to 2026",
+  "Nusano: owner: nusano.com (home, company, news and its HALEU pages) names no investor",
+  "Nusano: round: nusano.com (news, company) tells of no funding round; no filing found by its site"
  ]
 }

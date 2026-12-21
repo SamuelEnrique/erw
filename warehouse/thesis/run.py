@@ -3569,7 +3569,7 @@ def says_gaps(text, s, log, where):
 def says_open(text, s, log, where):
     """Chain 975 (both queue readers: "a smaller share reached operation", where a fifth of the later year's capacity had
     neither left nor started): a share of the requests of one year says how much of that year is still undecided."""
-    m = re.search(r"queue_outcomes_annual\|([^|]+)\|cohort_(operating|withdrawn)_mw_pct$", str(s.get("id")))
+    m = re.search(r"queue_outcomes_annual\|([^|]+)\|cohort_(operating)_mw_pct$", str(s.get("id")))
     if not m or not text:
         return text
     try:
@@ -3592,7 +3592,7 @@ def says_high(text, s, log, where):
     """Chain 975 (both queue readers: a share that "rose" on two of its lowest years, under a chart that falls from 92% to 70%):
     a yearly series far from its highest value, whose Fact names no high, says it."""
     pts = [(str(p[0])[:4], p[1]) for p in s.get("points") or [] if p[1] is not None]
-    if len(pts) < 8 or str(s.get("freq", "")).lower() not in ("p1y", "annual", "a", "yearly") or not text or re.search(r"\b(?:high(?:est)?|peak|most|record)\b", text, re.I):
+    if len(pts) < 8 or str(s.get("freq", "")).lower() not in ("p1y", "annual", "a", "yearly") or not text or re.search(r"\b(?:highest|peak|record|(?:its|the|a) high|most (?:since|of any))\b", text, re.I):
         return text
     y, top = max(pts, key=lambda p: p[1])
     if y == pts[-1][0] or not pts[-1][1] or pts[-1][1] > 0.85 * top or pts[-1][1] <= 0:
@@ -3605,7 +3605,7 @@ def says_high(text, s, log, where):
     return text.rstrip() + " " + add
 
 
-def title_past_its_fact(title, fact, log, where):
+def title_past_its_fact(title, fact, log, where, s=None):
     """Chain 975 (uranium, both readers: "..., lowering its share" over a Fact with no share; geothermal: "still below its
     high" over a Fact that gives none): the part of a title after its comma that speaks of a share, a high or a low the Fact
     does not give is not written."""
@@ -3613,7 +3613,13 @@ def title_past_its_fact(title, fact, log, where):
     if len(parts) != 2:
         return title
     wants = [(r"\bshare\b", r"\bshare\b|% of (?:all|the)\b|percentage points?\b|% (?:had|have|of)\b"), (r"\b(?:high|peak)\b", r"\b(?:high(?:est)?|peak|most)\b"), (r"\b(?:low|bottom)\b", r"\b(?:low(?:est)?|least)\b")]
-    if any(re.search(a, parts[1]) and not re.search(b, fact or "") for a, b in wants) and len(parts[0].split()) >= 4:
+    # both queue readers: "..., and the withdrawn share rose", on two of its lowest years: a clause that says up over a value
+    # below the middle of all the years drawn (or down over one above it) tells the wrong half of the chart
+    vals = sorted(float(p[1]) for p in (s or {}).get("points") or [] if p[1] is not None)
+    last = next((float(p[1]) for p in reversed((s or {}).get("points") or []) if p[1] is not None), None)
+    turned = (len(vals) >= 8 and str(s.get("freq", "")).lower() in ("p1y", "annual", "a", "yearly")
+              and ((re.search(r"\b(?:rose|risen|grew|up)\b", parts[1]) and last < vals[len(vals) // 2]) or (re.search(r"\b(?:fell|fallen|down)\b", parts[1]) and last > vals[len(vals) // 2])))
+    if (turned or any(re.search(a, parts[1]) and not re.search(b, fact or "") for a, b in wants)) and len(parts[0].split()) >= 4:
         log(f"    {where}: its Fact gives no figure for {parts[1]!r}; written {parts[0]!r}")
         return parts[0]
     return title
@@ -4778,7 +4784,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
                               # publisher, license, read date and row (the row is the table's own, by entity, variable and period)
                               "license": table_license(s["url"][4:]) if s["source"] == "ERW" else ""}
             item["no_series"] = ""
-        item["title"] = title_past_its_fact(item["title"], item["fact"]["text"], log, f"trend {n} title")
+        item["title"] = title_past_its_fact(item["title"], item["fact"]["text"], log, f"trend {n} title", s)
         if s and item["fact"]["text"] != "not confirmed":
             item["title"], told_ = year_so_far(item["title"], item["fact"]["text"], s, log, f"trend {n} title")
             # "1.9 months shorter than in 2024, the highest of any year from 2004 to 2025" reads as if the later year were the highest

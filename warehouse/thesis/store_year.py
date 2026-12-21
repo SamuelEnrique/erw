@@ -58,6 +58,7 @@ def plain(t):
     t = re.sub(r",? the only backers? named on the page", "", t)
     t = re.sub(r"[;,]\s*(?:and )?no [^.;,]* is on the page|[;,]\s*(?:the update read|the page) says nothing[^.;]*| at the last dated page found|", "", t)
     t = re.sub(r", as [A-Z]\w+ stated(?: it)?(?: in ([^,.;]+))?", lambda m: f" ({m.group(1)})" if m.group(1) else "", t)
+    t = re.sub(r"\b([Ll])icence(s?)\b", r"\1icense\2", t).replace("programme", "program").replace("Programme", "Program")      # the site's American spelling
     t = re.sub(r",? (?:the only raise|the latest) its pages tell of|,? whom the page does not name", "", t)      # "machine voice", both biodiesel readers
     t = re.sub(r"\bthe page gives the rest as\b", "the rest are", t)
     t = re.sub(r",? its stage not named in the filing(?: \([^)]*\))?", "", t)
