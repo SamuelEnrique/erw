@@ -1,5 +1,5 @@
 # Energy Research Warehouse (ERW): finding batteries_curtailment_hourly, BY HOW MUCH DO BATTERIES CUT CURTAILMENT, HOUR BY HOUR
-# Computed 2026-12-20T03:41:49Z by warehouse/analysis/findings/batteries_curtailment_hourly.py; method /data/methods/automated_analysis_findings on the ERW site
+# Computed 2026-12-21T09:15:57Z by warehouse/analysis/findings/batteries_curtailment_hourly.py; method /data/methods/automated_analysis_findings on the ERW site
 # Rows: one per hour held (day and hour are Pacific): curtailed MW (solar plus wind), battery charging MW, net load MW (demand less solar and wind), the fleet's EIA-860M MW of the month, the largest charging hour of the 30 days before the day; a blank is not held
 # Sources: caiso_curtailment_intervals, caiso_fuel_supply_history, caiso_fuel_supply, storage_buildout_monthly
 day,hour,curtailed_mw,charging_mw,net_load_mw,fleet_mw,trail_max_charging_mw

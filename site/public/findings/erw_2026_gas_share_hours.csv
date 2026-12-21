@@ -1,5 +1,5 @@
 # Energy Research Warehouse (ERW): finding gas_sets_price, GAS SETS THE PRICE LESS OFTEN?
-# Computed 2026-12-20T03:40:04Z by warehouse/analysis/findings/gas_sets_price.py; method /data/methods/automated_analysis_findings on the ERW site
+# Computed 2026-12-21T09:14:09Z by warehouse/analysis/findings/gas_sets_price.py; method /data/methods/automated_analysis_findings on the ERW site
 # Rows: one per grid and local year: held hours and the percent of them with the real-time price below heat rate x Henry Hub (6.5, 7.0, 8.0)
 # A blank is a year the warehouse does not hold for that grid. Sources: ercot_all_hub_prices_history, iso_hub_prices_history, iso_rtm_hub_prices, eia_fuel_spot_prices
 grid,year,n_hours,first_hour,last_hour,share_below_hr6p5,share_below_hr7,share_below_hr8
@@ -10,7 +10,7 @@ ercot,2022,8760.0,2022-01-01,2022-12-31,45.21689497716895,51.34703196347032,61.4
 ercot,2023,8760.0,2023-01-01,2023-12-31,28.51598173515982,33.15068493150685,43.04794520547945
 ercot,2024,8784.0,2024-01-01,2024-12-31,27.88023679417122,32.673041894353375,41.58697632058288
 ercot,2025,8760.0,2025-01-01,2025-12-31,35.3310502283105,40.89041095890411,52.84246575342466
-ercot,2026,8448.0,2026-01-01,2026-12-18,33.818655303030305,37.890625,47.36032196969697
+ercot,2026,8472.0,2026-01-01,2026-12-19,33.817280453257794,37.87771482530689,47.36779981114259
 caiso,2019,,,,,,
 caiso,2020,,,,,,
 caiso,2021,,,,,,
