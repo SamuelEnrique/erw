@@ -1,0 +1,271 @@
+{
+ "key": "rng",
+ "niche": "Renewable natural gas for transport (D3 RINs)",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c18.owner",
+   "claim": "Sagepoint Energy: its named investors include Ares",
+   "url": "https://www.sagepointenergy.com/media",
+   "said": "US renewables businesses combine to form Ares-backed Sagepoint Energy"
+  },
+  {
+   "id": "c19.role",
+   "claim": "BerQ RNG: what it does in the niche: Develops, owns and runs RNG plants; on 6 October 2026 it completed the purchase of the Rialto food waste plant in California, which can produce up to 1 million MMBtu a year. (as of 2026-10-06)",
+   "url": "https://www.berqrng.com/news",
+   "said": "October 6, 2026 ... BerQ RNG, an innovative developer, owner and operator of renewable natural gas (“RNG”) facilities headquartered in Burlington, Ontario, announced today that it has completed the acquisition of a portfolio of assets from Sevana Bioenergy. The transaction includes the Rialto Bioenergy Facility, an organic waste anaerobic digestion to RNG facility located in Rialto, California ... has the capacity to produce up to 1 million MMBtu of RNG annually"
+  },
+  {
+   "id": "c19.status",
+   "claim": "BerQ RNG: is Private, today",
+   "url": "https://www.berqrng.com/news",
+   "said": "BerQ RNG is a portfolio company of Lotus Infrastructure Partners, a private equity investment firm based in Greenwich, CT"
+  },
+  {
+   "id": "c19.owner",
+   "claim": "BerQ RNG: is owned by Lotus Infrastructure Partners (a controlling stake)",
+   "url": "https://www.lotusinfrastructure.com/our-investments/",
+   "said": "In August 2021, Lotus acquired a controlling stake in BerQ RNG (BerQ) along with its assets, operations, and intellectual property."
+  },
+  {
+   "id": "c20.role",
+   "claim": "Novilla RNG, LLC: what it does in the niche: Designs, builds, owns and runs dairy RNG projects, five of them operating in June 2026, and is building two in South Dakota with USD 45 million of senior secured debt. (as of 2026-06-29)",
+   "url": "https://powersustainable.com/en/news/power-sustainable-infrastructure-credit-closes-senior-secured-financing-for-novilla-rngs-dairy-renewable-natural-gas-platform/",
+   "said": "recently closed a US$45 million senior secured financing for Novilla RNG ... including the construction of two greenfield dairy RNG projects in South Dakota ... Novilla designs, permits, constructs, owns and operates dairy RNG projects across the United States with five projects operating as of June 2026."
+  },
+  {
+   "id": "c20.status",
+   "claim": "Novilla RNG, LLC: is Private, today",
+   "url": "https://powersustainable.com/en/news/power-sustainable-infrastructure-credit-closes-senior-secured-financing-for-novilla-rngs-dairy-renewable-natural-gas-platform/",
+   "said": "Novilla has been sponsored by ERA Partners LLC, a value-add infrastructure investment firm"
+  },
+  {
+   "id": "c20.owner",
+   "claim": "Novilla RNG, LLC: is owned by ERA Partners LLC, the investment firm that has sponsored it since its inception",
+   "url": "https://powersustainable.com/en/news/power-sustainable-infrastructure-credit-closes-senior-secured-financing-for-novilla-rngs-dairy-renewable-natural-gas-platform/",
+   "said": "Novilla has been sponsored by ERA Partners LLC, a value-add infrastructure investment firm that specializes in helping to build platforms of asset-rich operating businesses that deliver essential services in the North American lower middle market, since the Company’s inception."
+  },
+  {
+   "id": "c20.round",
+   "claim": "Novilla RNG, LLC: its latest funding round is Majority equity investment, not disclosed, 2021-12-22, from ERA Infra Fund I LP, advised by ERA Partners LLC",
+   "url": "https://pubt.io/view/945FEEC6AD38CC55D4B532D684985454FAF1F3D8",
+   "said": "San Francisco, California - December 22, 2021 - ERA Infra Fund I LP, advised by ERA Partners LLC (\"ERA\"), has completed a majority equity investment in Novilla Investment Holdings, LLC (\"Novilla RNG\")."
+  },
+  {
+   "id": "c21.role",
+   "claim": "Shell plc: what it does in the niche: Makes biogas, the raw form of RNG: it operated 17 biogas plants across Europe and the USA by 2025. (as of 2025-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/shel-20251231.htm",
+   "said": "In 2023, Shell acquired Nature Energy, one of Europe’s largest biogas producers, and by 2025 operated 17 biogas plants, across Europe and the USA."
+  },
+  {
+   "id": "c21.status",
+   "claim": "Shell plc: is Public, listed as NYSE: SHEL, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/R1.htm",
+   "said": "Entity Registrant Name Shell plc ... Trading Symbol SHEL Security Exchange Name NYSE"
+  },
+  {
+   "id": "c22.role",
+   "claim": "Cummins Inc.: what it does in the niche: Engine maker: its natural gas engine is the X15N, which it showed to customers and dealers on its 2026 tour. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/26172/000002617226000035/cmi2026q38-kex99.htm",
+   "said": "During the quarter, it completed the 2026 Forever Rising Tour, giving more than 500 customers and dealers the opportunity to experience its 2027 X15 engine, alongside the X10 and natural gas X15N engines."
+  },
+  {
+   "id": "c22.status",
+   "claim": "Cummins Inc.: is Public, listed as NYSE: CMI, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/26172/000002617226000035/cmi2026q38-kex99.htm",
+   "said": "Cummins Inc. (NYSE: CMI) today reported results for the third quarter of 2026."
+  },
+  {
+   "id": "c23.role",
+   "claim": "U.S. Energy (U.S. Gain): what it does in the niche: Buys, markets and supplies RNG, for vehicle fleets among others, and handles compliance: over 55 projects and over 140 transport distribution points, by its own count. (as of 2026-12-21)",
+   "url": "https://www.us-energy.com/alternative-energy/renewable-natural-gas/",
+   "said": "Renewable natural gas (RNG) supply, offtake, and marketing from U.S. Energy. 55+ projects, 140+ transportation distribution points, in-house compliance."
+  },
+  {
+   "id": "c23.status",
+   "claim": "U.S. Energy (U.S. Gain): is Subsidiary, today",
+   "url": "https://www.us-energy.com/who-we-are/",
+   "said": "At U.S. Energy ®, we’re a part of something bigger. For over 75 years, our parent company, U.S. Venture, Inc."
+  },
+  {
+   "id": "c23.owner",
+   "claim": "U.S. Energy (U.S. Gain): is owned by U.S. Venture, Inc.",
+   "url": "https://www.us-energy.com/who-we-are/",
+   "said": "At U.S. Energy ®, we’re a part of something bigger. For over 75 years, our parent company, U.S. Venture, Inc."
+  },
+  {
+   "id": "c24.role",
+   "claim": "GFL Environmental Inc.: what it does in the niche: Waste company that owns half of two landfill RNG plants under construction with OPAL Fuels, in Alabama and Georgia, with nearly 2 million MMBtu of design capacity together. (as of 2026-06-03)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026040255/gradyroadandstonesthrowcon.htm",
+   "said": "announced today the advancement of construction for two new RNG facilities at the Stones Throw Landfill in Tallapoosa County, Alabama and the Grady Road Landfill in Polk County, Georgia. The projects together represent nearly 2 million MMBTU of plant design capacity and are owned jointly, 50 percent each, by GFL and OPAL Fuels."
+  },
+  {
+   "id": "c24.status",
+   "claim": "GFL Environmental Inc.: is Public, listed as NYSE: GFL, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1780232/000110465926135446/tm2631487d1_ex99-1.htm",
+   "said": "GFL Environmental Inc. (NYSE: GFL) (TSX: GFL)"
+  },
+  {
+   "id": "c25.role",
+   "claim": "Vanguard Renewables: what it does in the niche: Turns food waste into RNG; in 2026 it bought Generate Upcycle's North American operations. (as of 2026-09-21)",
+   "url": "https://www.vanguardrenewables.com/news",
+   "said": "Vanguard Renewables has acquired Generate Upcycle’s North American operations, merging two industry leaders to create the leading food waste-to-renewable natural gas platform."
+  },
+  {
+   "id": "c25.status",
+   "claim": "Vanguard Renewables: is Private, today",
+   "url": "https://www.vanguardrenewables.com/news",
+   "said": "Vanguard Renewables is a portfolio company of Global Infrastructure Partners (GIP), a part of BlackRock."
+  },
+  {
+   "id": "c25.owner",
+   "claim": "Vanguard Renewables: is owned by Global Infrastructure Partners (GIP), a part of BlackRock",
+   "url": "https://www.vanguardrenewables.com/news",
+   "said": "Vanguard Renewables is a portfolio company of Global Infrastructure Partners (GIP), a part of BlackRock."
+  },
+  {
+   "id": "c26.role",
+   "claim": "Mobius Renewables (GreenGasUSA): what it does in the niche: Develops, owns and runs RNG plants; with the six US landfill gas plants it bought from Air Liquide in May 2026 and GreenGasUSA it generates and distributes over 5.5 million MMBtu a year in North America and Europe. (as of 2026-05-04)",
+   "url": "https://americanbiogascouncil.org/mobius-renewables-acquires-air-liquides-biogas-production-activities-in-the-united-states-france-norway-and-sweden/",
+   "said": "The acquisition includes six operating landfill gas-to-RNG (Renewable Natural Gas) sites in the U.S. ... GreenGasUSA and the acquired portfolio will operate under one brand ... Generating and distributing over 5.5 million MMBtu of renewable natural gas each year from landfill gas and anaerobic digestion"
+  },
+  {
+   "id": "c26.status",
+   "claim": "Mobius Renewables (GreenGasUSA): is Private, today",
+   "url": "https://americanbiogascouncil.org/mobius-renewables-acquires-air-liquides-biogas-production-activities-in-the-united-states-france-norway-and-sweden/",
+   "said": "Mobius Renewables is owned by funds managed by IFM Investors"
+  },
+  {
+   "id": "c26.owner",
+   "claim": "Mobius Renewables (GreenGasUSA): is owned by Funds managed by IFM Investors",
+   "url": "https://americanbiogascouncil.org/mobius-renewables-acquires-air-liquides-biogas-production-activities-in-the-united-states-france-norway-and-sweden/",
+   "said": "Mobius Renewables is owned by funds managed by IFM Investors"
+  },
+  {
+   "id": "c27.role",
+   "claim": "Viridi Energy: what it does in the niche: Develops and runs landfill RNG plants: its plant in Baldwin County, Alabama began operating in April 2025, and it started building one at the City of Lincoln's landfill in July 2026. (as of 2026-07-14)",
+   "url": "https://viridirng.com/news",
+   "said": "Jul 14, 2026 ... Viridi Energy announced the start of construction on a transformative renewable natural gas (RNG) facility at the City of Lincoln’s Bluff Road Landfill ... Apr 28, 2025 ... today announced it has begun operations at its new RNG facility in Summerdale, Alabama. Developed in partnership with the Solid Waste Disposal Authority of Baldwin County"
+  },
+  {
+   "id": "c27.status",
+   "claim": "Viridi Energy: is Private, today",
+   "url": "https://viridirng.com/",
+   "said": "Launched with a $300+ million equity commitment led by Warburg Pincus and additional funding from Green Rock Energy Partners"
+  },
+  {
+   "id": "c27.owner",
+   "claim": "Viridi Energy: its named investors include Warburg Pincus (lead) and Green Rock Energy Partners",
+   "url": "https://viridirng.com/",
+   "said": "Launched with a $300+ million equity commitment led by Warburg Pincus and additional funding from Green Rock Energy Partners"
+  },
+  {
+   "id": "c27.round",
+   "claim": "Viridi Energy: its latest funding round is Structured equity investment in its Marathon landfill gas project (project level), not disclosed, 2026-03-11, from HASI",
+   "url": "https://viridirng.com/news",
+   "said": "Mar 11, 2026 Viridi Closes Structured Equity Investment with HASI to Advance Marathon RNG Facility Viridi Energy today announced the successful closing of a structured equity investment by HASI into Viridi’s Marathon landfill gas (“LFG”) to renewable natural gas (“RNG”) project."
+  },
+  {
+   "id": "c28.role",
+   "claim": "Pine Creek RNG: what it does in the niche: Develops, owns and runs landfill and digester RNG plants: five operating in Washington, Utah, Iowa and Illinois, producing about 1.5 million MMBtu a year. (as of 2026-05-14)",
+   "url": "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html",
+   "said": "Pine Creek RNG, an independent developer, owner, and operator of renewable natural gas (RNG) production assets ... five operating Pine Creek RNG production facilities. The portfolio of facilities, located in Washington, Utah, Iowa and Illinois, currently produces approximately 1.5 million MMBtus of RNG per year"
+  },
+  {
+   "id": "c28.round",
+   "claim": "Pine Creek RNG: its latest funding round is Agreement to sell a minority equity interest in its five operating plants (project level), not disclosed, 2026-05-14, from Constellation",
+   "url": "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html",
+   "said": "BALTIMORE (May 14, 2026) ... today announced a long-term agreement that includes Constellation's purchase of a minority equity interest in five operating Pine Creek RNG production facilities."
+  },
+  {
+   "id": "c29.role",
+   "claim": "Waga Energy: what it does in the niche: French company that builds, owns and runs landfill gas upgrading units, in the US among other countries: 61 units worldwide, 38 of them operating. (as of 2026-12-21)",
+   "url": "https://waga-energy.com/",
+   "said": "Waga Energy builds, owns, and operates high-performance facilities that upgrade landfill gas into grid-compliant biomethane. ... 61 WAGABOX® units worldwide 23 under construction and 38 operational ... Old Dixie Landfill becomes the first WAGABOX® project in Georgia"
+  },
+  {
+   "id": "c29.status",
+   "claim": "Waga Energy: is Public, listed as Euronext Paris: WAGA, today",
+   "url": "https://waga-energy.com/investors/",
+   "said": "Name: WAGA ENERGY ISIN Code: FR0012532810 Symbol: WAGA Market: Euronext Paris Compartment B"
+  },
+  {
+   "id": "c30.role",
+   "claim": "Terreva Renewables: what it does in the niche: Develops, owns and runs RNG projects with capacity to produce more than 3.9 million MMBtu a year, by its own count. (as of 2026-12-21)",
+   "url": "https://www.terrevarenewables.com/",
+   "said": "Terreva is an industry-leading developer, owner and operator of renewable natural gas projects. ... Terreva's current portfolio has the capacity to produce more than 3.9 million MMBtu annually."
+  },
+  {
+   "id": "c30.status",
+   "claim": "Terreva Renewables: is Subsidiary, today",
+   "url": "https://www.terrevarenewables.com/",
+   "said": "Terreva Renewables, LLC is owned by CIM Group"
+  },
+  {
+   "id": "c30.owner",
+   "claim": "Terreva Renewables: is owned by CIM Group",
+   "url": "https://www.terrevarenewables.com/",
+   "said": "Terreva Renewables, LLC is owned by CIM Group"
+  },
+  {
+   "id": "c31.role",
+   "claim": "Anew Climate: what it does in the niche: Works in carbon credits and RNG, RNG compliance included: over 400 projects across the two, by its own count. (as of 2026-12-21)",
+   "url": "https://www.anewclimate.com/",
+   "said": "400 + projects across our carbon & RNG portfolio ... Compliance expertise Navigate RNG compliance with trusted experts."
+  },
+  {
+   "id": "c31.status",
+   "claim": "Anew Climate: is Private, today",
+   "url": "https://www.anewclimate.com/about",
+   "said": "Anew Climate, a TPG Rise Climate portfolio company"
+  },
+  {
+   "id": "c31.owner",
+   "claim": "Anew Climate: its named investors include TPG Rise Fund and NGP Energy",
+   "url": "https://www.anewclimate.com/",
+   "said": "backed by TPG Rise Fund and NGP Energy"
+  },
+  {
+   "id": "c32.role",
+   "claim": "Maas Energy Works: what it does in the niche: Develops, owns and runs dairy digester and RNG projects in nine states, with over 90 digester facilities developed. (as of 2026-12-21)",
+   "url": "https://www.maasenergy.com/about",
+   "said": "MEW has since developed 90+ new or upgraded dairy digester facilities across nine states ... Maas Energy Works (MEW) develops, owns, and operates dairy-based anaerobic digester and renewable natural gas (RNG) projects"
+  },
+  {
+   "id": "p1",
+   "claim": "plant South Fork Dairy RNG facility: is owned by Clean Energy Fuels Corp., which consolidates it, beside a noncontrolling interest the page does not name",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+   "said": "related to the Company’s consolidated ADG RNG project (“South Fork” or “the Company’s consolidated RNG project”) ... the Company recorded $4.0 million of income allocated, and distributed, to the noncontrolling interest in the consolidated South Fork entity."
+  },
+  {
+   "id": "p2",
+   "claim": "plant Turkey, North Carolina facility: is owned by Montauk Renewables, Inc.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462117/mntk-ex99_1.htm",
+   "said": "In July 2026, we began generating power for sale from our Turkey, North Carolina facility"
+  },
+  {
+   "id": "p3",
+   "claim": "plant Rialto Bioenergy Facility: is owned by BerQ RNG",
+   "url": "https://www.berqrng.com/news",
+   "said": "it has completed the acquisition of a portfolio of assets from Sevana Bioenergy. The transaction includes the Rialto Bioenergy Facility"
+  },
+  {
+   "id": "p4",
+   "claim": "plant Stones Throw Landfill RNG plant, Tallapoosa County, Alabama (under construction): is owned by OPAL Fuels (50%) and GFL Environmental (50%)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026040255/gradyroadandstonesthrowcon.htm",
+   "said": "Stones Throw Landfill in Tallapoosa County, Alabama ... are owned jointly, 50 percent each, by GFL and OPAL Fuels."
+  },
+  {
+   "id": "p5",
+   "claim": "plant Grady Road Landfill RNG plant, Polk County, Georgia (under construction): is owned by OPAL Fuels (50%) and GFL Environmental (50%)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026040255/gradyroadandstonesthrowcon.htm",
+   "said": "Grady Road Landfill in Polk County, Georgia. The projects together represent nearly 2 million MMBTU of plant design capacity and are owned jointly, 50 percent each, by GFL and OPAL Fuels."
+  },
+  {
+   "id": "p6",
+   "claim": "plant Aurum Renewables landfill gas plant, Hegins, Pennsylvania: is owned by Aurum Renewables LLC, a joint venture of Archaea Holdings, LLC and UGI Corporation (40%)",
+   "url": "https://www.sec.gov/Archives/edgar/data/884614/000088461426000070/ugi-20260930.htm",
+   "said": "entered into a joint venture agreement with a third party Archaea Holdings, LLC (“Archaea”). The primary purpose of the joint venture, Aurum Renewables LLC, is to upgrade landfill gas from the Commonwealth Environmental Systems landfill located in Hegins, Pennsylvania to pipeline-quality RNG. ... in return for a 40% equity interest in the joint venture."
+  }
+ ]
+}

@@ -2,7 +2,7 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-**Where it stands at 22:05 UTC, 21 December: not ready.** No niche has yet been read at 8 and 8. The work below is what
+**Where it stands at 22:01 UTC, 21 December: not ready.** No niche has yet been read at 8 and 8. The work below is what
 gets it there. This page changes as each part finishes.
 
 **The bar you set:** two fresh readers give 8 of 10 on the tool's own material. No empty line. Every company has a status,

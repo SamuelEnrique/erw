@@ -1,0 +1,499 @@
+{
+ "key": "uranium",
+ "niche": "Uranium and enrichment for US reactors",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Centrus Energy: what it does in the niche: Sells enriched uranium to electric utilities, with Russia's TENEX a major supplier, and holds the centrifuge site at Piketon, Ohio, on a government lease that ends on 1 October 2027. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+   "said": "Revenue for the LEU segment is derived from the sales of the SWU component of LEU, from sales of both the SWU and uranium components, and from sales of UF6 and U3O8, to electric utility customers ... the Company's current lease at Piketon expires on October 1, 2027. ... The Russian government-owned entity TENEX is a major supplier of SWU to the Company."
+  },
+  {
+   "id": "c1.status",
+   "claim": "Centrus Energy: is Public, listed as NYSE: LEU, today",
+   "url": "https://www.centrusenergy.com/news/centrus-accelerates-uranium-enrichment-buildout-targets-deployment-of-cascades-13-years-ahead-of-schedule/",
+   "said": "Centrus Energy (NYSE: LEU) will host an Investor Day this morning at its American Centrifuge Plant in Piketon, Ohio."
+  },
+  {
+   "id": "c2.role",
+   "claim": "Urenco USA (Louisiana Energy Services, LLC): what it does in the niche: Runs the only commercial-scale uranium enrichment plant in the United States, at Eunice, New Mexico: 4.3 million SWU a year, about one third of US demand, with 350,000 SWU added in 2026. (as of 2026-12-17)",
+   "url": "https://www.urenco.com/news/uusa/2026/urenco-usa-expands-us-uranium-enrichment-capacity-by-350000-swu-in-2026",
+   "said": "The four cascades that started operating in 2026 added 350,000 separative work units (SWU) of production capacity to the plant. ... As America's only commercial-scale producer of enriched uranium, Urenco USA operates the National Enrichment Facility ... The facility's existing annual capacity of 4.3 million SWU can meet approximately one-third of current U.S. demand for low enriched uranium."
+  },
+  {
+   "id": "c2.status",
+   "claim": "Urenco USA (Louisiana Energy Services, LLC): is Subsidiary, today",
+   "url": "https://www.nrc.gov/docs/ML2633/ML26334A169.pdf",
+   "said": "Louisiana Energy Services, LLC is wholly owned by Urenco USA Inc. and Urenco Deelnemingen B.V. ... Urenco USA Inc. and Urenco Deelnemingen B.V. are ultimately wholly owned subsidiaries of Urenco Limited."
+  },
+  {
+   "id": "c2.owner",
+   "claim": "Urenco USA (Louisiana Energy Services, LLC): is owned by Urenco",
+   "url": "https://www.nrc.gov/docs/ML2633/ML26334A169.pdf",
+   "said": "Louisiana Energy Services, LLC is wholly owned by Urenco USA Inc. and Urenco Deelnemingen B.V. ... Urenco USA Inc. and Urenco Deelnemingen B.V. are ultimately wholly owned subsidiaries of Urenco Limited."
+  },
+  {
+   "id": "c3.role",
+   "claim": "Urenco: what it does in the niche: Enriches uranium at plants in Germany, the Netherlands, the UK and the USA, with 17.2 million SWU a year of capacity at the end of 2025. (as of 2025-12-31)",
+   "url": "https://www.urenco.com/about",
+   "said": "At the end of 2025, our global production capacity was 17.2m SWU/year ... These are located in Germany, the Netherlands, the UK and the USA."
+  },
+  {
+   "id": "c3.status",
+   "claim": "Urenco: is Private, today",
+   "url": "https://www.nrc.gov/docs/ML2633/ML26334A169.pdf",
+   "said": "Urenco Limited was incorporated and registered in England and Wales as a private company limited by shares on August 31, 1971"
+  },
+  {
+   "id": "c3.owner",
+   "claim": "Urenco: is owned by The UK government (one third), the Dutch government (one third), and the German utilities E.ON and RWE (one third between them, half each)",
+   "url": "https://www.urenco.com/investors/our-governance",
+   "said": "One third of Urenco's shares are ultimately held by the UK government, through Enrichment Investments Limited, one third by the Dutch government, through Ultra-Centrifuge Nederland N.V., and one third by two German utilities, through a holding company, Uranit UK Limited. Shares in the German holding company are indirectly held 50% by E.ON S.E. and 50% by RWE AG."
+  },
+  {
+   "id": "c4.role",
+   "claim": "Orano: what it does in the niche: Is developing the Project IKE enrichment plant at Oak Ridge, Tennessee, with a first 4 million SWU of capacity due in the early 2030s; it supplies 12% of the world's enrichment capacity from France. (as of 2026-12-21)",
+   "url": "https://www.orano.group/usa/en/our-portfolio-expertise/project-ike-enrichment",
+   "said": "Orano is developing the Project IKE uranium enrichment center on a 624-acre former Manhattan Project property in Oak Ridge as a multi-structure, expandable commercial production facility with an initial 4 million separative work units (SWU) capacity coming online in the early 2030s. ... Orano provides 12% of global uranium enrichment capacity through its Tricastin fuel enrichment site in France"
+  },
+  {
+   "id": "c4.status",
+   "claim": "Orano: is State-owned, today",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-08-12/html/2026-16372.htm",
+   "said": "Orano is a regional subsidiary of Orano SA, a French multinational nuclear fuel cycle corporation majority-owned by the French state."
+  },
+  {
+   "id": "c4.owner",
+   "claim": "Orano: is owned by The French state (majority owner)",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-08-12/html/2026-16372.htm",
+   "said": "Orano is a regional subsidiary of Orano SA, a French multinational nuclear fuel cycle corporation majority-owned by the French state."
+  },
+  {
+   "id": "c5.role",
+   "claim": "Global Laser Enrichment: what it does in the niche: Holds an NRC licence to build and run the proposed Paducah Laser Enrichment Facility in Kentucky, which would recover usable uranium from the government's depleted stockpile. (as of 2026-11-30)",
+   "url": "https://www.nrc.gov/about-nrc/news-releases/2026/26-085",
+   "said": "The Nuclear Regulatory Commission has issued a license to Global Laser Enrichment to build and operate the Paducah Laser Enrichment Facility in McCracken County, Kentucky. ... The proposed facility would use laser technology to recover usable uranium from depleted uranium stockpiles stored at the Department of Energy's Paducah Site."
+  },
+  {
+   "id": "c5.status",
+   "claim": "Global Laser Enrichment: is Private, today",
+   "url": "https://www.silex.com.au/silex-technology/silex-uranium-enrichment-technology/",
+   "said": "a joint venture business today owned by Silex (51%) and Cameco Corporation (49%)"
+  },
+  {
+   "id": "c5.owner",
+   "claim": "Global Laser Enrichment: is owned by Silex Systems (51%) and Cameco (49%)",
+   "url": "https://www.gle-us.com/about-us/",
+   "said": "GLE is owned jointly by Silex Systems Limited (51%) and Cameco Corporation (49%)"
+  },
+  {
+   "id": "c6.role",
+   "claim": "General Matter: what it does in the niche: Has applied to the NRC for a licence for a commercial enrichment plant at Paducah, Kentucky, and says it will make LEU, LEU+ and HALEU by 2030. (as of 2026-09-28)",
+   "url": "https://www.generalmatter.com/news/submitted-our-first-nrc-license",
+   "said": "General Matter has submitted our first license application to the U.S. Nuclear Regulatory Commission ... This approach is how we will produce LEU, LEU+, and HALEU by 2030."
+  },
+  {
+   "id": "c6.status",
+   "claim": "General Matter: is Private, today",
+   "url": "https://antifund.com/",
+   "said": "General Matter Nuclear fuel infrastructure. Invested 2026·Growth"
+  },
+  {
+   "id": "c6.owner",
+   "claim": "General Matter: its named investors include Founders Fund",
+   "url": "https://foundersfund.com/portfolio/",
+   "said": "Founders Fund continues to invest in revolutionary technologies ... Varda General Matter Impulse"
+  },
+  {
+   "id": "c6.round",
+   "claim": "General Matter: its latest funding round is growth round, not disclosed, 2026, from Anti Fund",
+   "url": "https://antifund.com/",
+   "said": "General Matter Nuclear fuel infrastructure. Invested 2026·Growth"
+  },
+  {
+   "id": "c7.role",
+   "claim": "ConverDyn: what it does in the niche: Sells all the uranium hexafluoride made at the Metropolis, Illinois, conversion plant, as its sole marketing agent. (as of 2026-12-21)",
+   "url": "https://www.converdyn.com/",
+   "said": "the sole marketing agent of UF6 produced at the Solstice Advanced Materials Uranium Hexafluoride Processing Facility in Metropolis, Illinois"
+  },
+  {
+   "id": "c7.status",
+   "claim": "ConverDyn: is Private, today",
+   "url": "https://converdyn.com/about/",
+   "said": "we're proud to operate as a 50/50 partnership between industry leaders Solstice Advanced Materials and General Atomics"
+  },
+  {
+   "id": "c7.owner",
+   "claim": "ConverDyn: is owned by Solstice Advanced Materials (50%) and General Atomics (50%)",
+   "url": "https://converdyn.com/about/",
+   "said": "we're proud to operate as a 50/50 partnership between industry leaders Solstice Advanced Materials and General Atomics"
+  },
+  {
+   "id": "c8.role",
+   "claim": "Solstice Advanced Materials: what it does in the niche: Owns the Metropolis, Illinois, plant, the only one in the United States that turns uranium into hexafluoride for enrichment. (as of 2025-08-21)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2064953/000206495325000006/exhibit991-form10.htm",
+   "said": "Solstice Advanced Materials provides conversion services from its wholly owned Metropolis plant, which is the only uranium hexafluoride conversion facility located in the U.S."
+  },
+  {
+   "id": "c8.status",
+   "claim": "Solstice Advanced Materials: is Public, listed as NASDAQ: SOLS, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/2064953/000206495326000100/sols-20260930.htm",
+   "said": "Common Stock, par value $0.01 per share SOLS The Nasdaq Stock Market LLC"
+  },
+  {
+   "id": "c9.role",
+   "claim": "Cameco: what it does in the niche: Supplies mined uranium (its operations are licensed for more than 53 million pounds a year), refining and conversion, and owns 49% of Global Laser Enrichment. (as of 2026-12-21)",
+   "url": "https://www.gle-us.com/about-us/",
+   "said": "GLE is owned jointly by Silex Systems Limited (51%) and Cameco Corporation (49%) ... Cameco's tier-one operations have the licensed capacity to produce more than 53 million pounds (100% basis) of uranium concentrates annually ... They are also a leading supplier of uranium refining, conversion and fuel manufacturing services."
+  },
+  {
+   "id": "c9.status",
+   "claim": "Cameco: is Public, listed as NYSE: CCJ, today",
+   "url": "https://www.cameco.com/media/news",
+   "said": "Cameco is one of the world's largest publicly traded uranium companies. ... NYSE: CCJ"
+  },
+  {
+   "id": "c10.role",
+   "claim": "Energy Fuels: what it does in the niche: Mines uranium ore and owns the White Mesa Mill in Utah, the only working conventional uranium mill in the United States, where a run due to start in December 2026 is expected to make about 1,000,000 pounds of U3O8. (as of 2026-11-23)",
+   "url": "https://investors.energyfuels.com/2026-11-23-Energy-Fuels-Targets-Additional-One-Million-Pounds-of-Low-Cost-U-S-Uranium-Production-in-Upcoming-Processing-Campaign-Advances-Additional-Uranium-Ramp-Ups",
+   "said": "Energy Fuels plans to begin the uranium processing campaign at the White Mesa Mill in December 2026, which is anticipated to produce approximately one million (1,000,000) pounds of U3O8. ... Energy Fuels also owns the White Mesa Mill in Utah, which is the only fully licensed and operating conventional uranium processing facility in the United States."
+  },
+  {
+   "id": "c10.status",
+   "claim": "Energy Fuels: is Public, listed as NYSE American: UUUU, today",
+   "url": "https://investors.energyfuels.com/2026-11-23-Energy-Fuels-Targets-Additional-One-Million-Pounds-of-Low-Cost-U-S-Uranium-Production-in-Upcoming-Processing-Campaign-Advances-Additional-Uranium-Ramp-Ups",
+   "said": "Energy Fuels Inc. (NYSE American: UUUU)"
+  },
+  {
+   "id": "c11.role",
+   "claim": "Uranium Energy Corp: what it does in the niche: Produces uranium by in situ recovery: 47,964 pounds at Christensen Ranch, Wyoming, and 32,435 pounds at Burke Hollow, Texas, in the quarter to 31 October 2026; its subsidiary UR&C plans a US conversion plant. (as of 2026-10-31)",
+   "url": "https://www.uraniumenergy.com/news/releases/index.php?content_id=1147",
+   "said": "UEC is strategically pursuing the addition of domestic conversion capacity ... first fiscal quarter ended October 31, 2026 ... Christensen Ranch produced 47,964 pounds of precipitated uranium and dried and drummed U3O8 ... Burke Hollow produced 32,435 pounds of precipitated uranium and dried and drummed U3O8"
+  },
+  {
+   "id": "c11.status",
+   "claim": "Uranium Energy Corp: is Public, listed as NYSE American: UEC, today",
+   "url": "https://www.uraniumenergy.com/news/releases/index.php?content_id=1147",
+   "said": "Uranium Energy Corp (NYSE American: UEC)"
+  },
+  {
+   "id": "c12.role",
+   "claim": "enCore Energy: what it does in the niche: Runs two in situ uranium processing plants in South Texas: Rosita (800,000 pounds a year) and Alta Mesa (1.5 million pounds a year), the second in a 70/30 venture with Boss Energy. (as of 2026-12-21)",
+   "url": "https://encoreuranium.com/projects/south-texas-operations/",
+   "said": "Rosita and Alta Mesa Central Processing Plants are currently operating. ... A fully licensed CPP with an operational capacity of 800,000 pounds of U3O8 per year ... Total operating capacity is 1.5 million lbs. per year ... The Alta Mesa ISR Uranium Project operates under a 70/30 joint venture between enCore and Boss Energy Ltd. that is managed by the Company."
+  },
+  {
+   "id": "c12.status",
+   "claim": "enCore Energy: is Public, listed as NASDAQ: EU, today",
+   "url": "https://encoreuranium.com/news/encore-energy-commences-initial-uranium-extraction-operations-at-upper-spring-creek/",
+   "said": "enCore Energy Corp. (NASDAQ: EU) (TSXV: EU)"
+  },
+  {
+   "id": "c13.role",
+   "claim": "Ur-Energy: what it does in the niche: Mines uranium by in situ recovery in Wyoming at Lost Creek, which it calls the largest such mine in the United States (over 3 million pounds made so far), and at Shirley Basin. (as of 2026-12-21)",
+   "url": "https://www.ur-energy.com/projects/lost-creek/",
+   "said": "Since production activities began, Ur-Energy's Lost Creek production has totaled over 3 million pounds. ... Ur-Energy's Lost Creek mine is the largest ISR uranium mine in the United States and is ramping up to full production. ... which acts as a hub for both the Lost Creek mine and the Shirley Basin mine"
+  },
+  {
+   "id": "c13.status",
+   "claim": "Ur-Energy: is Public, listed as NYSE American: URG, today",
+   "url": "https://www.ur-energy.com/investors/",
+   "said": "Shares of Ur-Energy trade on the NYSE American under the symbol \"URG\""
+  },
+  {
+   "id": "c14.role",
+   "claim": "Peninsula Energy: what it does in the niche: Owns the Lance in situ uranium operation in Wyoming, whose processing plant is built for 2.0 million pounds a year. (as of 2026-12-21)",
+   "url": "https://www.pel.net.au/",
+   "said": "its 100%-owned Lance and Dagger Projects in Wyoming ... a constructed Central Processing Plant with 2.0 Mlb per annum nameplate capacity"
+  },
+  {
+   "id": "c14.status",
+   "claim": "Peninsula Energy: is Public, listed as ASX: PEN, today",
+   "url": "https://www.pel.net.au/",
+   "said": "Peninsula Energy is an ASX-listed uranium company (ASX: PEN; OTCQB: PENMF)"
+  },
+  {
+   "id": "c15.role",
+   "claim": "Boss Energy: what it does in the niche: Australian uranium miner that owns 30% of the Alta Mesa operation in South Texas. (as of 2026-12-21)",
+   "url": "https://www.bossenergy.com/",
+   "said": "a 30% interest in the Alta Mesa Uranium Operation in South Texas"
+  },
+  {
+   "id": "c15.status",
+   "claim": "Boss Energy: is Public, listed as ASX: BOE, today",
+   "url": "https://www.bossenergy.com/",
+   "said": "Boss Energy is an ASX-listed uranium company ... ASX: BOE"
+  },
+  {
+   "id": "c16.role",
+   "claim": "Constellation Energy: what it does in the niche: Buys the fuel: it has the largest US nuclear fleet (about 22 GW, stakes in 14 stations) and gets uranium, conversion and enrichment mostly under long-term contracts, some of it from Russia. (as of 2025-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1168165/000186827526000032/ceg-20251231.htm",
+   "said": "Our nuclear fleet is the nation's largest, with current generating capacity of approximately 22 GWs ... We have ownership interests in 14 nuclear generating stations currently in service ... Nuclear fuel is obtained predominantly through long-term contracts for uranium concentrates, conversion services, enrichment services, (or a combination thereof) and fabrication services, including contracts sourced from Russia."
+  },
+  {
+   "id": "c16.status",
+   "claim": "Constellation Energy: is Public, listed as NASDAQ: CEG, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1168165/000186827526000032/ceg-20251231.htm",
+   "said": "Our common stock is listed on the Nasdaq (trading symbol: CEG)."
+  },
+  {
+   "id": "c17.role",
+   "claim": "Oklo: what it does in the niche: Reactor developer that has signed contracts to buy HALEU from Centrus for up to five Aurora powerhouses, with deliveries due from 2029, and pays in advance. (as of 2026-11-12)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026073175/oklo_metasecurefuelfromc.htm",
+   "said": "Under the agreements, Oklo will make prepayments for future HALEU deliveries to support construction of new U.S. uranium enrichment capacity with Centrus. ... include enough HALEU to support up to five Aurora powerhouses for multiple years, with fuel deliveries from Centrus' American Centrifuge Plant in Pike County, Ohio, scheduled to begin in 2029."
+  },
+  {
+   "id": "c17.status",
+   "claim": "Oklo: is Public, listed as NYSE: OKLO, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026073175/oklo_metasecurefuelfromc.htm",
+   "said": "Oklo Inc. (NYSE: OKLO)"
+  },
+  {
+   "id": "c18.role",
+   "claim": "Westerman Holdings: what it does in the niche: Makes industrial equipment, among it the cylinders that carry uranium hexafluoride, at four plants in Ohio, Oklahoma and Wyoming with about 400 employees. (as of 2026-10-19)",
+   "url": "https://www.centrusenergy.com/news/centrus-acquires-westerman-holdings-llc-bringing-a-key-supplier-in-house-and-diversifying-its-manufacturing-capacity/",
+   "said": "With approximately 400 employees and four world-class facilities in Ohio, Oklahoma, and Wyoming, Westerman provides a broad portfolio of products that span upstream and midstream oil and gas production equipment, engineered industrial systems, and nuclear-grade products including UF6 cylinders."
+  },
+  {
+   "id": "c18.status",
+   "claim": "Westerman Holdings: is Subsidiary, today",
+   "url": "https://www.centrusenergy.com/news/centrus-acquires-westerman-holdings-llc-bringing-a-key-supplier-in-house-and-diversifying-its-manufacturing-capacity/",
+   "said": "Centrus acquired all of Westerman's business lines and Westerman has become a subsidiary within Centrus."
+  },
+  {
+   "id": "c18.owner",
+   "claim": "Westerman Holdings: is owned by Centrus Energy",
+   "url": "https://www.centrusenergy.com/news/centrus-acquires-westerman-holdings-llc-bringing-a-key-supplier-in-house-and-diversifying-its-manufacturing-capacity/",
+   "said": "Centrus acquired all of Westerman's business lines and Westerman has become a subsidiary within Centrus."
+  },
+  {
+   "id": "c19.role",
+   "claim": "FluxPoint Energy: what it does in the niche: Plans a new US uranium conversion plant of 10,000 tonnes of uranium a year, with commercial operation targeted for 2031. (as of 2026-12-21)",
+   "url": "https://www.fluxpointenergy.com/",
+   "said": "FluxPoint Energy is developing a new U.S. uranium conversion facility ... 10,000tU/year nameplate capacity ... 2031target year for commercial operation"
+  },
+  {
+   "id": "c19.status",
+   "claim": "FluxPoint Energy: is Private, today",
+   "url": "https://www.prnewswire.com/news-releases/fluxpoint-energy-closes-seed-funding-round-to-advance-us-uranium-conversion-facility-302934544.html",
+   "said": "today announced the closing of its seed funding round"
+  },
+  {
+   "id": "c19.round",
+   "claim": "FluxPoint Energy: its latest funding round is seed, not disclosed, 2026-11-10",
+   "url": "https://www.prnewswire.com/news-releases/fluxpoint-energy-closes-seed-funding-round-to-advance-us-uranium-conversion-facility-302934544.html",
+   "said": "HOUSTON and MCLEAN, Va., Nov. 10, 2026 /PRNewswire/ -- FluxPoint Energy ... today announced the closing of its seed funding round."
+  },
+  {
+   "id": "c20.role",
+   "claim": "LIS Technologies: what it does in the niche: Is developing a laser enrichment process at Oak Ridge, Tennessee; it plans a pilot plant of about 0.5 million SWU a year around 2030 and a plant of about 5.0 million SWU around 2033, and has no revenue yet. (as of 2026-12-15)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001973276/000149315226057152/form424b4.htm",
+   "said": "As of the date of this prospectus, we have not generated any revenues. ... serves as our Oak Ridge Test Demonstration Facility for our CRISLA laser enrichment process ... toward operational readiness in or around 2030, with a planned annual production capacity of approximately 50 metric tons of LEU and approximately 0.5 million separative work units ... designed to produce approximately 500 metric tons of LEU per year in or around 2033, with a planned production capacity of approximately 5.0 million SWU per year"
+  },
+  {
+   "id": "c20.status",
+   "claim": "LIS Technologies: is Public, listed as NASDAQ: LIS, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001973276/000149315226057491/ex99-2.htm",
+   "said": "The Company's common stock began trading on the Nasdaq Capital Market under the symbol \"LIS\" on December 16, 2026."
+  },
+  {
+   "id": "c21.role",
+   "claim": "Kazatomprom: what it does in the niche: The world's largest uranium producer, about 20% of primary output in 2025, all of it mined in Kazakhstan; its customers are nuclear plant operators in Asia, Europe and the Americas. (as of 2026-11-03)",
+   "url": "https://www.kazatomprom.kz/en/media/view/operatsionnie_rezultati_deyatelnosti_ao_nak_kazatomprom_za_3i_kvartal_2026_goda",
+   "said": "Kazatomprom is the world's largest producer of uranium, with the Company's attributable production representing approximately 20% of global primary uranium production in 2025. ... All of the Company's mining operations are located in Kazakhstan ... the principal export markets for the Group's products are countries in Asia, Europe, and the Americas"
+  },
+  {
+   "id": "c21.status",
+   "claim": "Kazatomprom: is Public, listed as LSE: KAP, today",
+   "url": "https://www.kazatomprom.kz/en/media/view/operatsionnie_rezultati_deyatelnosti_ao_nak_kazatomprom_za_3i_kvartal_2026_goda",
+   "said": "\"KAP\" or the \"Company\" ... Kazatomprom securities are listed on the London Stock Exchange and Astana International Exchange."
+  },
+  {
+   "id": "c22.role",
+   "claim": "TENEX: what it does in the niche: Russia's exporter of enriched uranium: a major supplier of enrichment to Centrus under a contract that runs through 2028, on shipments that need Russian export licences. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+   "said": "Russian Federal Decree No. 1544, passed on November 14, 2024, that rescinded TENEX's general license to export LEU to the United States or to entities registered in the United States, effective through December 31, 2025 and extended through December 31, 2027 ... Enriched Product Transitional Supply Contract with TENEX through 2028 ... The Russian government-owned entity TENEX is a major supplier of SWU to the Company."
+  },
+  {
+   "id": "c22.status",
+   "claim": "TENEX: is Subsidiary, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026007117/leu-20251231.htm",
+   "said": "Rosatom, a Russian government entity, which sells LEU through its wholly-owned subsidiary TENEX"
+  },
+  {
+   "id": "c22.owner",
+   "claim": "TENEX: is owned by Rosatom (the Russian state nuclear corporation)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026007117/leu-20251231.htm",
+   "said": "Rosatom Russian State Atomic Energy Corporation ... Rosatom, a Russian government entity, which sells LEU through its wholly-owned subsidiary TENEX"
+  },
+  {
+   "id": "c23.role",
+   "claim": "DISA Uranium: what it does in the niche: Recovers uranium from abandoned mine waste under the only NRC licence for that work at many sites, and plans a uranium mill at Lisbon Valley, Utah, the first new conventional one in the United States in over four decades. (as of 2026-12-14)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001997377/000127956926001147/ex991.htm",
+   "said": "plans to develop its Critical Mineral Recycling Facility at the BHP-owned Lisbon Valley Mill site in San Juan County, Utah ... The proposed facility would be the first new conventional uranium processing facility in the United States in more than four decades ... DISA Uranium holds the only U.S. Nuclear Regulatory Commission (NRC) license to treat and recover AUM waste across multiple sites"
+  },
+  {
+   "id": "c23.status",
+   "claim": "DISA Uranium: is Private, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001997377/000127956926001147/ex991.htm",
+   "said": "has upsized its oversubscribed private placement financing to more than US$150 million"
+  },
+  {
+   "id": "c23.owner",
+   "claim": "DISA Uranium: its named investors include IsoEnergy (largest shareholder), Tembo Capital, BHP, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs, Veriten, Constellation and Tribeca Nuclear Energy Opportunities Fund",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001997377/000127956926001147/ex991.htm",
+   "said": "Constellation, two major pension funds and Tribeca Nuclear Energy Opportunities Fund ... As its largest shareholder, we are very pleased with the progress the team has made ... DISA Uranium is backed by a broad consortium of strategic and institutional investors with expertise across nuclear energy, mining and technology including, IsoEnergy, Tembo Capital, BHP, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs and Veriten"
+  },
+  {
+   "id": "c23.round",
+   "claim": "DISA Uranium: its latest funding round is private placement, more than USD 150 million in commitments, of which USD 105 million closed on 19 August 2026, 2026-12-14, from Constellation, two pension funds that are not named, and Tribeca Nuclear Energy Opportunities Fund in the last USD 45 million",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001997377/000127956926001147/ex991.htm",
+   "said": "has upsized its oversubscribed private placement financing to more than US$150 million. DISA Uranium secured more than US$45 million in additional investment commitments from Constellation, two major pension funds and Tribeca Nuclear Energy Opportunities Fund (\"Tribeca\"). The initial closing on August 19, 2026, raised US$105 million."
+  },
+  {
+   "id": "c24.role",
+   "claim": "Fluxnium: what it does in the niche: Is developing a fibre that collects uranium from seawater, as a new US supply; it is at the pilot-testing stage. (as of 2026-09-21)",
+   "url": "https://www.prnewswire.com/news-releases/fluxnium-secures-7-million-seed-round-to-build-a-new-domestic-supply-of-uranium-302883764.html",
+   "said": "Proceeds will go towards further development, pilot testing and scale-up of Fluxnium's technology platform. ... proprietary high-surface-area fiber, recently developed with a leading U.S. national laboratory, that passively adsorbs uranium as seawater moves past it"
+  },
+  {
+   "id": "c24.status",
+   "claim": "Fluxnium: is Private, today",
+   "url": "https://www.prnewswire.com/news-releases/fluxnium-secures-7-million-seed-round-to-build-a-new-domestic-supply-of-uranium-302883764.html",
+   "said": "today announced a $7 million seed round led by Congruent Ventures"
+  },
+  {
+   "id": "c24.owner",
+   "claim": "Fluxnium: its named investors include Congruent Ventures, Constellation Technology Ventures and Active Impact Investments",
+   "url": "https://www.prnewswire.com/news-releases/fluxnium-secures-7-million-seed-round-to-build-a-new-domestic-supply-of-uranium-302883764.html",
+   "said": "today announced a $7 million seed round led by Congruent Ventures, with participation from Constellation Technology Ventures, the venture investing organization within Constellation (NASDAQ: CEG), the nation's largest producer of reliable and clean energy, and Active Impact Investments"
+  },
+  {
+   "id": "c24.round",
+   "claim": "Fluxnium: its latest funding round is seed, USD 7 million, 2026-09-21, from Congruent Ventures (lead), Constellation Technology Ventures, Active Impact Investments",
+   "url": "https://www.prnewswire.com/news-releases/fluxnium-secures-7-million-seed-round-to-build-a-new-domestic-supply-of-uranium-302883764.html",
+   "said": "LOS ANGELES, Sept. 21, 2026 /PRNewswire/ -- Fluxnium, Inc. (Fluxnium), a pioneer of domestic uranium supply adsorbed from seawater, today announced a $7 million seed round led by Congruent Ventures, with participation from Constellation Technology Ventures, the venture investing organization within Constellation (NASDAQ: CEG), the nation's largest producer of reliable and clean energy, and Active Impact Investments"
+  },
+  {
+   "id": "c25.role",
+   "claim": "Nucleon Fuel: what it does in the niche: Is looking for a site near Gillette, Wyoming, for a new uranium conversion plant. (as of 2026-10-16)",
+   "url": "https://www.nucleon-energy.com/nucleon-fuel-to-host-community-open-house-in-gillette-wyoming/",
+   "said": "Nucleon Fuel, a subsidiary of Nucleon Energy, is exploring potential locations for a new uranium conversion facility in the Gillette area of Wyoming."
+  },
+  {
+   "id": "c25.status",
+   "claim": "Nucleon Fuel: is Subsidiary, today",
+   "url": "https://www.nucleon-energy.com/nucleon-fuel-to-host-community-open-house-in-gillette-wyoming/",
+   "said": "Nucleon Fuel is a subsidiary of Nucleon Energy focused on the development of modern uranium conversion facilities in North America."
+  },
+  {
+   "id": "c25.owner",
+   "claim": "Nucleon Fuel: is owned by Nucleon Energy",
+   "url": "https://www.nucleon-energy.com/nucleon-fuel-to-host-community-open-house-in-gillette-wyoming/",
+   "said": "Nucleon Fuel is a subsidiary of Nucleon Energy focused on the development of modern uranium conversion facilities in North America."
+  },
+  {
+   "id": "c26.role",
+   "claim": "Quantum Leap Energy: what it does in the niche: Development-stage company working on uranium enrichment for HALEU, with a planned joint venture with Fermi America for a HALEU plant at Amarillo, Texas. (as of 2026-02-17)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1921865/000147793226000834/aspi_ex991.htm",
+   "said": "The collaboration contemplated by the MOU includes a joint venture between QLE and Fermi America focused on the development of a high-assay-low enriched uranium (\"HALEU\") enrichment research and commercial production facility ... Fermi America's hypergrid campus in Amarillo, Texas ... Quantum Leap Energy is a development stage nuclear fuels company"
+  },
+  {
+   "id": "c26.status",
+   "claim": "Quantum Leap Energy: is Subsidiary, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1921865/000119312526463698/aspi-20260930.htm",
+   "said": "Quantum Leap Energy LLC (\"QLE\"), the Company's subsidiary, is currently pursuing an initiative to apply its enrichment technologies to the enrichment of Uranium-235"
+  },
+  {
+   "id": "c26.owner",
+   "claim": "Quantum Leap Energy: is owned by ASP Isotopes",
+   "url": "https://www.sec.gov/Archives/edgar/data/1921865/000147793226000834/aspi_ex991.htm",
+   "said": "Quantum Leap Energy LLC (\"QLE\" or the \"Company\"), a wholly-owned subsidiary of ASPI"
+  },
+  {
+   "id": "p1",
+   "claim": "plant American Centrifuge Plant: is owned by US Department of Energy (Centrus Energy leases it)",
+   "url": "https://www.nrc.gov/docs/ML2235/ML22353A529.pdf",
+   "said": "at the Department of Energy (DOE) owned facilities in Piketon, Ohio, known as the American Centrifuge Plant (ACP). ... DOE will lease the ACP to the Contractor."
+  },
+  {
+   "id": "p2",
+   "claim": "plant Urenco USA enrichment plant: is owned by Louisiana Energy Services, LLC, wholly owned by Urenco",
+   "url": "https://www.nrc.gov/docs/ML2633/ML26334A169.pdf",
+   "said": "Louisiana Energy Services, LLC is wholly owned by Urenco USA Inc. and Urenco Deelnemingen B.V. ... are ultimately wholly owned subsidiaries of Urenco Limited. ... No other companies operate on the URENCO USA site other than services specifically contracted by Urenco Ltd. or LES."
+  },
+  {
+   "id": "p3",
+   "claim": "plant Project IKE: is owned by Orano (planned; it owns the site)",
+   "url": "https://www.orano.group/usa/en/our-news/news-releases/2026",
+   "said": "Final ownership transfer of the 607-acre parcel from the Oak Ridge Industrial Development Board to Orano USA concludes the agreement signed in March 2026. ... The 607-acre parcel now owned by Orano"
+  },
+  {
+   "id": "p4",
+   "claim": "plant Paducah Laser Enrichment Facility: is owned by Global Laser Enrichment (planned; it owns the site)",
+   "url": "https://www.gle-us.com/gle-acquires-paducah-ky-property/",
+   "said": "Global Laser Enrichment (GLE) is pleased to announce that it has acquired a 665-acre land parcel for the planned Paducah Laser Enrichment Facility (PLEF) in Kentucky."
+  },
+  {
+   "id": "p5",
+   "claim": "plant Paducah LEU and HALEU enrichment: is owned by General Matter (planned, on land leased from the US Department of Energy)",
+   "url": "https://generalmatter.com/news/paducah/",
+   "said": "Today, we announced our lease with the Department of Energy at the former Paducah Gaseous Diffusion Plant to establish the nation's first U.S.-owned, privately developed uranium enrichment facility. ... This is a multi-decade, one hundred-acre lease with the Department of Energy."
+  },
+  {
+   "id": "p6",
+   "claim": "plant Metropolis uranium hexafluoride facility: is owned by Solstice Advanced Materials",
+   "url": "https://www.converdyn.com/",
+   "said": "Located in Metropolis, Illinois, this cutting-edge plant, owned and operated by Solstice Advanced Materials' Specialty Materials division, produces a variety of fluorine products, including uranium hexafluoride (UF6) for nuclear fuel."
+  },
+  {
+   "id": "p7",
+   "claim": "plant White Mesa Mill: is owned by Energy Fuels",
+   "url": "https://investors.energyfuels.com/2026-11-23-Energy-Fuels-Targets-Additional-One-Million-Pounds-of-Low-Cost-U-S-Uranium-Production-in-Upcoming-Processing-Campaign-Advances-Additional-Uranium-Ramp-Ups",
+   "said": "Energy Fuels also owns the White Mesa Mill in Utah, which is the only fully licensed and operating conventional uranium processing facility in the United States."
+  },
+  {
+   "id": "p8",
+   "claim": "plant Pinyon Plain, La Sal and Pandora mines: is owned by Energy Fuels",
+   "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000009/efr-20251231.htm",
+   "said": "from uranium properties currently owned by the Company ... Pinyon Plain Tons (000) ... All properties reported in this table were owned by the Company on December 31, 2025 and continue to be owned by the Company. ... The La Sal Complex is made up of three operating mines, La Sal, Beaver and Pandora."
+  },
+  {
+   "id": "p9",
+   "claim": "plant Alta Mesa project: is owned by enCore Energy (70%) and Boss Energy (30%)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1500881/000162828026073447/encr-20260930.htm",
+   "said": "The Company has a 70% interest in the Alta Mesa Central Processing Plant (\"CPP\") and Wellfield project (\"Alta Mesa\" or the \"Alta Mesa Project\") with Boss Energy Limited (\"Boss\" or \"Boss Energy\") owning the remaining 30%."
+  },
+  {
+   "id": "p10",
+   "claim": "plant Rosita plant: is owned by enCore Energy",
+   "url": "https://www.sec.gov/Archives/edgar/data/1500881/000162828026073447/encr-20260930.htm",
+   "said": "The Company owns a 100% interest in the South Texas Integrated Projects (Rosita CPP) which is located on over 7,074 acres of private land in the state of Texas."
+  },
+  {
+   "id": "p11",
+   "claim": "plant Irigaray plant: is owned by Uranium Energy Corp",
+   "url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926031414/uec20260731_10k.htm",
+   "said": "Our fully licensed and 100% owned Irigaray CPP is the hub to our permitted ISR projects located in the Powder River Basin of Wyoming"
+  },
+  {
+   "id": "p12",
+   "claim": "plant Hobson plant: is owned by Uranium Energy Corp",
+   "url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926031414/uec20260731_10k.htm",
+   "said": "Our fully licensed and 100% owned Hobson CPP forms the basis for our regional operating strategy in the State of Texas"
+  },
+  {
+   "id": "p13",
+   "claim": "plant Lost Creek operation: is owned by Ur-Energy",
+   "url": "https://www.ur-energy.com/",
+   "said": "The Company owns and operates the Lost Creek ISR uranium facility in south-central Wyoming"
+  },
+  {
+   "id": "p14",
+   "claim": "plant Lance Uranium Project: is owned by Peninsula Energy",
+   "url": "https://www.pel.net.au/",
+   "said": "a sustainable, long-life U.S. uranium production business at its 100%-owned Lance and Dagger Projects in Wyoming"
+  }
+ ]
+}

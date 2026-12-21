@@ -1,0 +1,289 @@
+{
+ "key": "curt",
+ "niche": "Curtailed wind and solar power and where the surplus goes",
+ "geography": "California, United States",
+ "cells": [
+  {
+   "id": "c19.status",
+   "claim": "WeaveGrid: is Private, today",
+   "url": "https://www.weavegrid.com/news/weavegrid-announces-strategic-investment-from-lg-technology-ventures",
+   "said": "WeaveGrid, a software company that enables rapid electric vehicle (EV) adoption on the electric grid, today announced a strategic investment from LG Technology Ventures, the venture capital arm of LG Group."
+  },
+  {
+   "id": "c19.owner",
+   "claim": "WeaveGrid: its named investors include LG Technology Ventures, Woven Capital (Toyota's growth fund), Hyundai Motor Company and Kia Corporation",
+   "url": "https://www.weavegrid.com/news/weavegrid-announces-strategic-investment-from-lg-technology-ventures",
+   "said": "Joining strategic investors Woven Capital (Toyota's growth fund), Hyundai Motor Company, and Kia Corporation, this investment by LG Technology Ventures"
+  },
+  {
+   "id": "c19.round",
+   "claim": "WeaveGrid: its latest funding round is Strategic investment, not disclosed, 2025-09-18, from LG Technology Ventures",
+   "url": "https://www.weavegrid.com/news/weavegrid-announces-strategic-investment-from-lg-technology-ventures",
+   "said": "SAN FRANCISCO, CA – September 18, 2025 – WeaveGrid, a software company that enables rapid electric vehicle (EV) adoption on the electric grid, today announced a strategic investment from LG Technology Ventures, the venture capital arm of LG Group."
+  },
+  {
+   "id": "c20.role",
+   "claim": "Leap: what it does in the niche: Virtual power plant software; from August 2026 it pays batteries in PG&E's area for sending power back to the grid under California's Emergency Load Reduction Program, and manages over 400,000 sites and devices in all its markets (as of 2026-08-12)",
+   "url": "https://www.leap.energy/news/leap-opens-new-grid-revenue-opportunity-for-california-batteries",
+   "said": "Leap’s new ELRP A.4 offering, now available to eligible customers in Pacific Gas and Electric Company (PG&E) service area, creates an additional revenue opportunity for battery storage providers by compensating participating systems for exporting energy back to the grid. ... Managing over 400,000 energy sites and devices across U.S. energy markets"
+  },
+  {
+   "id": "c20.status",
+   "claim": "Leap: is Private, today",
+   "url": "https://www.leap.energy/news/leap-secures-follow-on-funding-from-presidio-ventures",
+   "said": "it has secured additional equity financing from Presidio Ventures"
+  },
+  {
+   "id": "c20.owner",
+   "claim": "Leap: its named investors include National Grid Partners, Park West, Presidio Ventures, Standard Investments, DNV Ventures, Sustainable Future Ventures and Elemental Impact",
+   "url": "https://www.leap.energy/about",
+   "said": "DNV Ventures Elemental Impact National Grid Partners Park West Presidio Ventures Sustainable Future Ventures Standard Investments"
+  },
+  {
+   "id": "c20.round",
+   "claim": "Leap: its latest funding round is Series B extension, follow-on equity, not disclosed for the follow-on; USD 16 million for the whole extension, 2023-11-16, from Presidio Ventures",
+   "url": "https://www.leap.energy/news/leap-secures-follow-on-funding-from-presidio-ventures",
+   "said": "SAN FRANCISCO, November 16, 2023 ... it has secured additional equity financing from Presidio Ventures, bringing Leap’s total B-EXT funding to $16M after a round announced in July 2023"
+  },
+  {
+   "id": "c21.role",
+   "claim": "Antora Energy: what it does in the niche: San Jose maker of thermal batteries that charge when electricity is cheapest and most abundant and give industry steady heat and power (as of 2026-12-21)",
+   "url": "https://www.antora.com/",
+   "said": "Antora’s thermal batteries store low-cost electricity as heat in solid carbon blocks and deliver it around the clock as firm power or heat ... Antora's batteries charge when electricity is cheapest and most abundant ... Inside Our San Jose, California Factory"
+  },
+  {
+   "id": "c21.status",
+   "claim": "Antora Energy: is Private, today",
+   "url": "https://www.antora.com/insights/series-c",
+   "said": "Antora Energy, a leading U.S. energy storage company, today announced its closing on $550 million in Series C funding."
+  },
+  {
+   "id": "c21.owner",
+   "claim": "Antora Energy: its named investors include G2 Venture Partners, Eclipse, Ribbit Capital, Salesforce Ventures, Activate Capital, Breakthrough Energy Ventures, Lowercarbon Capital, Decarbonization Partners and others",
+   "url": "https://www.antora.com/insights/series-c",
+   "said": "The oversubscribed round was co-led by G2 Venture Partners and Eclipse, with participation from new investors including Ribbit Capital, Salesforce Ventures, Activate Capital, John Doerr, Westly Group, StepStone Group, and Liberty Mutual Strategic Ventures. ... Existing investors also contributed to the round, including Decarbonization Partners, Impact Science Ventures, Trust Ventures, Breakthrough Energy Ventures, and Lowercarbon Capital."
+  },
+  {
+   "id": "c21.round",
+   "claim": "Antora Energy: its latest funding round is Series C, USD 550 million, 2026-07-30, from G2 Venture Partners and Eclipse (co-leads)",
+   "url": "https://www.antora.com/insights/series-c",
+   "said": "San Jose, CA ... July 30, 2026 ... Antora Energy, a leading U.S. energy storage company, today announced its closing on $550 million in Series C funding. The oversubscribed round was co-led by G2 Venture Partners and Eclipse"
+  },
+  {
+   "id": "c22.role",
+   "claim": "Rondo Energy: what it does in the niche: Maker of brick heat batteries; a 100 MWh unit charged only by on-site solar gives round-the-clock steam to a fuel plant in California since October 2025 (as of 2025-10-16)",
+   "url": "https://www.rondo.com/news-press/rondo-powers-up-worlds-largest-industrial-heat-battery",
+   "said": "A 100 MWh Rondo Heat Battery (RHB) has entered daily automatic operation, powered exclusively by an on-site PV solar array and delivering continuous high-pressure industrial heat and steam to a fuel production facility in California."
+  },
+  {
+   "id": "c22.status",
+   "claim": "Rondo Energy: is Private, today",
+   "url": "https://www.prnewswire.com/news-releases/hm-group-invests-in-rondo-energy-to-further-strengthen-their-climate-strategy-302176925.html",
+   "said": "The fashion company is also making an investment in Rondo and joining Rondo's Strategic Investor Advisory Board (SIAB)."
+  },
+  {
+   "id": "c22.owner",
+   "claim": "Rondo Energy: its named investors include Breakthrough Energy Ventures, Energy Impact Partners, SCG, TITAN, Microsoft's Climate Innovation Fund, Rio Tinto, SABIC, Aramco Ventures, SEEIT and John Doerr",
+   "url": "https://www.prnewswire.com/news-releases/rondo-energy-secures-60-million-from-global-giants-and-leading-climate-investors-to-speed-industrial-decarbonization-301901797.html",
+   "said": "The financing brings together funding from current Rondo investors Breakthrough Energy Ventures, Energy Impact Partners, SCG, and TITAN, industrial leaders including Microsoft's Climate Innovation Fund, Rio Tinto, SABIC, Aramco Ventures, and climate investors SDCL Energy Efficiency Income Trust (SEEIT) and John Doerr."
+  },
+  {
+   "id": "c22.round",
+   "claim": "Rondo Energy: its latest funding round is Strategic investment, not disclosed, 2024-06-19, from H&M Group",
+   "url": "https://www.prnewswire.com/news-releases/hm-group-invests-in-rondo-energy-to-further-strengthen-their-climate-strategy-302176925.html",
+   "said": "ALAMEDA, Calif., June 19, 2024 ... The fashion company is also making an investment in Rondo and joining Rondo's Strategic Investor Advisory Board (SIAB)."
+  },
+  {
+   "id": "c23.role",
+   "claim": "Renew Home: what it does in the niche: Moves the energy use of millions of homes to cheaper or cleaner hours (Energy Shift); customers on time-of-use rates in California saved about USD 35 on average over the summer of 2025 (as of 2025-11-04)",
+   "url": "https://www.renewhome.com/press/press-release/energy-shift-capacity-4gw-of-new-flexible-capacity-ready-to-be-rewarded-now",
+   "said": "Millions of households have turned on Energy Shift to manage energy costs, usage, and support their communities. ... SAN FRANCISCO, Nov. 4, 2025 ... was designed to make it easier for households to prioritize cheaper or cleaner energy through subtle adjustments in usage ... customers with Energy Shift on Time-of-use (TOU) rates in California were able to save an average of about $35 on their bills this summer"
+  },
+  {
+   "id": "c23.status",
+   "claim": "Renew Home: is Private, today",
+   "url": "https://www.renewhome.com/press/press-release/googles-nest-renew-and-ohmconnect-combine-to-form-renew-home-the-nations-largest-residential-virtual-power-plant",
+   "said": "Backed by a $100M investment from majority owner Sidewalk Infrastructure Partners (SIP)"
+  },
+  {
+   "id": "c23.owner",
+   "claim": "Renew Home: is owned by Sidewalk Infrastructure Partners (majority owner)",
+   "url": "https://www.renewhome.com/press/press-release/googles-nest-renew-and-ohmconnect-combine-to-form-renew-home-the-nations-largest-residential-virtual-power-plant",
+   "said": "Backed by a $100M investment from majority owner Sidewalk Infrastructure Partners (SIP) ... Renew Home is a Sidewalk Infrastructure Partners (SIP) company."
+  },
+  {
+   "id": "c23.round",
+   "claim": "Renew Home: its latest funding round is Investment by its majority owner, told at the company's launch, USD 100 million, 2024-05-09, from Sidewalk Infrastructure Partners",
+   "url": "https://www.renewhome.com/press/press-release/googles-nest-renew-and-ohmconnect-combine-to-form-renew-home-the-nations-largest-residential-virtual-power-plant",
+   "said": "May 9, 2024 ... Backed by a $100M investment from majority owner Sidewalk Infrastructure Partners (SIP)"
+  },
+  {
+   "id": "c24.role",
+   "claim": "Emerald AI: what it does in the niche: Software that lets data centers move their load with the grid; its first full data center deployment, in California, cut use at CAISO's peak on a hot day, after sunset when solar output is gone (as of 2026)",
+   "url": "https://www.emeraldai.co/",
+   "said": "Counteracting the California Duck Curve Emerald's first multi-MW, full data center deployment cut power use during peak California CAISO demand on a hot summer day, reducing load after sunset when solar generation goes dark."
+  },
+  {
+   "id": "c24.status",
+   "claim": "Emerald AI: is Private, today",
+   "url": "https://www.emeraldai.co/news",
+   "said": "Emerald AI Raises $150M Series A at $1.05B Valuation"
+  },
+  {
+   "id": "c24.owner",
+   "claim": "Emerald AI: its named investors include Energize Capital, DCVC, Aramco Ventures, RWE, Salesforce Ventures, Siemens and others",
+   "url": "https://www.emeraldai.co/news",
+   "said": "Investors from Energize Capital, DCVC, Aramco Ventures, RWE, Salesforce Ventures, Siemens and more on Emerald AI's $150 million Series A"
+  },
+  {
+   "id": "c24.round",
+   "claim": "Emerald AI: its latest funding round is Series A, USD 150 million, at a valuation of USD 1.05 billion, 2026-08-25, from Energize Capital, DCVC, Aramco Ventures, RWE, Salesforce Ventures and Siemens among them",
+   "url": "https://www.emeraldai.co/news",
+   "said": "Emerald AI Raises $150M Series A at $1.05B Valuation ... Investors from Energize Capital, DCVC, Aramco Ventures, RWE, Salesforce Ventures, Siemens and more on Emerald AI's $150 million Series A and the AI energy bottleneck. August 25, 2026"
+  },
+  {
+   "id": "c25.role",
+   "claim": "Voltus: what it does in the niche: Pays commercial, industrial and home users to change their use when the grid needs it, in nine wholesale markets, CAISO among them (as of 2026-12-21)",
+   "url": "https://www.voltus.co/",
+   "said": "Voltus pays thousands of commercial, industrial and residential energy users to adjust their energy use when the grid needs it most. ... We pay energy users across all nine wholesale power markets in the US and Canada ... California Independent System Operator (CAISO)"
+  },
+  {
+   "id": "c25.status",
+   "claim": "Voltus: is Private, today",
+   "url": "https://www.voltus.co/press/voltus-series-d-funding",
+   "said": "Voltus, a leading distributed energy resource platform, today announced it raised $225 million in an oversubscribed Series D financing round."
+  },
+  {
+   "id": "c25.owner",
+   "claim": "Voltus: its named investors include Generation Investment Management, Activate Capital, Vitol, Broadscale Group, Climate Investment, NGP, Ajax Strategies and All Aboard Fund",
+   "url": "https://www.voltus.co/press/voltus-series-d-funding",
+   "said": "Generation Investment Management led the round alongside co-leads Activate Capital and Vitol. Other investors include Broadscale Group, Climate Investment, NGP, Ajax Strategies and All Aboard Fund."
+  },
+  {
+   "id": "c25.round",
+   "claim": "Voltus: its latest funding round is Series D, USD 225 million, 2026-10-08, from Generation Investment Management (lead), Activate Capital and Vitol (co-leads)",
+   "url": "https://www.voltus.co/press/voltus-series-d-funding",
+   "said": "SAN FRANCISCO, October 8, 2026 ... Voltus, a leading distributed energy resource platform, today announced it raised $225 million in an oversubscribed Series D financing round. Generation Investment Management led the round alongside co-leads Activate Capital and Vitol."
+  },
+  {
+   "id": "c26.role",
+   "claim": "Lunar Energy: what it does in the niche: Maker of home batteries and of the Gridshare software that runs them as a power plant; thousands of its systems stand in California, whose community power suppliers use the software (as of 2026-02-04)",
+   "url": "https://www.lunarenergy.com/blog/lunar-energy-raises-232-million-to-scale-home-battery-deployments-and-ai-powered-vpp-software",
+   "said": "In its first year of commercialization, Lunar deployed thousands of systems in California. ... Lunar Gridshare is also used by California Community Choice Aggregators to develop and deploy new distributed power programs across the state"
+  },
+  {
+   "id": "c26.status",
+   "claim": "Lunar Energy: is Private, today",
+   "url": "https://www.lunarenergy.com/blog/lunar-energy-raises-232-million-to-scale-home-battery-deployments-and-ai-powered-vpp-software",
+   "said": "today announced it raised $102 million in an oversubscribed Series D round led by B Capital and Prelude Ventures"
+  },
+  {
+   "id": "c26.owner",
+   "claim": "Lunar Energy: its named investors include B Capital, Prelude Ventures, Activate Capital, DCVC, Piva Capital, Leitmotif, Sunrun, Itochu Corporation and Q Capital Partners",
+   "url": "https://www.lunarenergy.com/blog/lunar-energy-raises-232-million-to-scale-home-battery-deployments-and-ai-powered-vpp-software",
+   "said": "Series D round led by B Capital and Prelude Ventures. This round follows a previously unannounced Series C financing of $130 million led by Activate Capital. ... The Series C and Series D funding rounds also included participation from DCVC, Piva Capital, Leitmotif, Sunrun, Itochu Corporation, and Q Capital Partners."
+  },
+  {
+   "id": "c26.round",
+   "claim": "Lunar Energy: its latest funding round is Series D, USD 102 million, 2026-02-04, from B Capital and Prelude Ventures (leads)",
+   "url": "https://www.lunarenergy.com/blog/lunar-energy-raises-232-million-to-scale-home-battery-deployments-and-ai-powered-vpp-software",
+   "said": "MOUNTAIN VIEW, California, February 4, 2026 ... Lunar Energy, the leader in integrated home battery systems and Virtual Power Plant software, today announced it raised $102 million in an oversubscribed Series D round led by B Capital and Prelude Ventures."
+  },
+  {
+   "id": "c27.role",
+   "claim": "Hydrostor: what it does in the niche: Developer of long-duration storage in compressed air; its Willow Rock project in Kern County, California (500 MW, 4,000 MWh, late-stage development) would turn the state's solar and wind into power on demand (as of 2026-12-21)",
+   "url": "https://hydrostor.ca/project-profile/willow-rock/",
+   "said": "Willow Rock is a 500 MW Advanced Compressed Air Energy Storage (A-CAES) facility that is under late-stage development in California. ... The proposed Center will discharge 4,000 megawatt hours (MWh) of electricity ... Location Kern County, California ... Willow Rock will allow California’s growing solar and wind resources to be directly converted into reliable, on-demand electricity"
+  },
+  {
+   "id": "c27.status",
+   "claim": "Hydrostor: is Private, today",
+   "url": "https://hydrostor.ca/hydrostor-secures-230-million-to-progress-advanced-compressed-air-energy-storage-projects/",
+   "said": "Hydrostor is backed by Goldman Sachs Alternatives, CPP Investments, Canada Growth Fund, and other forward-thinking institutional investors"
+  },
+  {
+   "id": "c27.owner",
+   "claim": "Hydrostor: its named investors include Goldman Sachs Alternatives, CPP Investments, Canada Growth Fund, Baker Hughes, Hatch, Realize Capital Partners and others",
+   "url": "https://hydrostor.ca/hydrostor-secures-230-million-to-progress-advanced-compressed-air-energy-storage-projects/",
+   "said": "Hydrostor is backed by Goldman Sachs Alternatives, CPP Investments, Canada Growth Fund, and other forward-thinking institutional investors ... The additional funding comes from a strategic equity round, which includes investments from Baker Hughes; Hatch; Realize Capital Partners, a Social Finance Fund wholesaler; and others."
+  },
+  {
+   "id": "c27.round",
+   "claim": "Hydrostor: its latest funding round is Equity investment, with a convertible note announced earlier, USD 230 million, 2026-08-12, from Canada Growth Fund, Goldman Sachs Alternatives, CPP Investments, Baker Hughes, Hatch and Realize Capital Partners among them",
+   "url": "https://hydrostor.ca/hydrostor-secures-230-million-to-progress-advanced-compressed-air-energy-storage-projects/",
+   "said": "TORONTO, Ontario, AUGUST 12, 2026 - Hydrostor, a global long-duration energy storage (LDES) developer and operator, has secured a $230 million USD equity investment, including previously announced funding from a convertible note that had been committed from Canada Growth Fund Inc. (“CGF”), Goldman Sachs Alternatives (“Goldman Sachs”), and Canada Pension Plan Investment Board (“CPP Investments”). ... strategic equity round, which includes investments from Baker Hughes; Hatch; Realize Capital Partners"
+  },
+  {
+   "id": "c28.role",
+   "claim": "Tyba: what it does in the niche: Software that forecasts, trades and runs grid batteries; supports over 1 GWh of storage in Texas and California (as of 2025-02-06)",
+   "url": "https://www.tyba.ai/series-a-fundraise-announcement/",
+   "said": "scale its AI-enabled energy forecasting, trading and optimization solution ... supports the operations of over 1GWh of storage assets in Texas and California"
+  },
+  {
+   "id": "c28.status",
+   "claim": "Tyba: is Private, today",
+   "url": "https://www.tyba.ai/series-a-fundraise-announcement/",
+   "said": "Tyba, a leading energy storage optimization platform, today announced $13.9 million in Series A funding led by Energize Capital."
+  },
+  {
+   "id": "c28.owner",
+   "claim": "Tyba: its named investors include Energize Capital, Pear VC, Mobilize Climate Capital, Borusan Ventures, Powerhouse, Wireframe, Virta and Lorimer",
+   "url": "https://www.tyba.ai/series-a-fundraise-announcement/",
+   "said": "$13.9 million in Series A funding led by Energize Capital. The round includes new investment from Pear VC, Mobilize Climate Capital, and Borusan Ventures and follow-on investment from Powerhouse, Wireframe, Virta, and Lorimer."
+  },
+  {
+   "id": "c28.round",
+   "claim": "Tyba: its latest funding round is Series A, USD 13.9 million, 2025-02-06, from Energize Capital (lead)",
+   "url": "https://www.tyba.ai/series-a-fundraise-announcement/",
+   "said": "Feb. 6, 2025 (SAN FRANCISCO) – Tyba, a leading energy storage optimization platform, today announced $13.9 million in Series A funding led by Energize Capital."
+  },
+  {
+   "id": "c29.role",
+   "claim": "Verdagy: what it does in the niche: Maker of electrolyzers for hydrogen from electricity, with a factory in Newark, California and a 2 megawatt plant in Moss Landing, California (as of 2026-12-21)",
+   "url": "https://verdagy.com/company/",
+   "said": "The newly opened factory is in Newark, California ... 2 Megawatt Dynamic Alkaline Electrolyzer Plant in Moss Landing, California"
+  },
+  {
+   "id": "c29.status",
+   "claim": "Verdagy: is Private, today",
+   "url": "https://verdagy.com/verdagy-secures-series-b-funding-led-by-temasek-and-shell-ventures/",
+   "said": "today announced the closing of a $73-million Series B funding round"
+  },
+  {
+   "id": "c29.owner",
+   "claim": "Verdagy: its named investors include Temasek, Shell Ventures, Bidra Innovation Ventures, BlueScope, Galp, Samsung Venture Investment, Toppan Ventures, Tupras Ventures, Yara Growth Ventures and Zeon Ventures",
+   "url": "https://verdagy.com/verdagy-secures-series-b-funding-led-by-temasek-and-shell-ventures/",
+   "said": "Temasek and Shell Ventures co-led the Series B round, with participation from new global investors Bidra Innovation Ventures, BlueScope, Galp, Samsung Venture Investment, Toppan Ventures, Tupras Ventures, Yara Growth Ventures and Zeon Ventures."
+  },
+  {
+   "id": "c29.round",
+   "claim": "Verdagy: its latest funding round is Series B, USD 73 million, 2023-08-08, from Temasek and Shell Ventures (co-leads)",
+   "url": "https://verdagy.com/verdagy-secures-series-b-funding-led-by-temasek-and-shell-ventures/",
+   "said": "August 8, 2023 ... today announced the closing of a $73-million Series B funding round. Temasek and Shell Ventures co-led the Series B round"
+  },
+  {
+   "id": "p1",
+   "claim": "plant Nighthawk battery project: is owned by Arevon Energy",
+   "url": "https://arevonenergy.com/news/releases/arevons-300-megawatt-nighthawk-energy-storage-project-is-operational-in-poway-california/",
+   "said": "Arevon developed, constructed, owns, and operates the project, which is under a long-term agreement with Pacific Gas and Electric Company (PG&E)"
+  },
+  {
+   "id": "p2",
+   "claim": "plant Cormorant battery project: is owned by Arevon Energy",
+   "url": "https://arevonenergy.com/news/releases/arevon-closes-566-million-in-financing-for-its-1000-megawatt-hour-cormorant-energy-storage-project-in-california/",
+   "said": "Arevon developed and will own and operate the Cormorant Energy Storage Project, which started construction in March"
+  },
+  {
+   "id": "p3",
+   "claim": "plant Pome battery: is owned by MN8 Energy (MN8 Energy Holdings LLC)",
+   "url": "https://mn8.com/mn8-energy-brings-100-mw-400-mwh-battery-storage-project-online-in-southern-california/",
+   "said": "With the addition of Pome, MN8’s operational storage portfolio in California now totals 1.5 gigawatt-hours of grid‑scale battery capacity serving the CAISO market."
+  },
+  {
+   "id": "p4",
+   "claim": "plant Willow Rock Energy Storage Center: is owned by Hydrostor",
+   "url": "https://hydrostor.ca/project-profile/willow-rock/",
+   "said": "Size 500 MW / 4,000 megawatt hours (MWh) Owner Hydrostor Location Kern County, California"
+  }
+ ]
+}
