@@ -38,6 +38,12 @@ the keys this list adds are marked +.
                  An event whose state is open or not known is a GAP and is listed in "gaps" as
                  "<date> <first words>: <why>". Nothing is guessed: the state is read off held words or it is a gap.
 
+  A FIRST-HAND event or state (chain 975, warehouse/thesis/fill.py) was read on a primary page and not in a held
+  report: it has no "from" and no "told_in"; it carries "read" (the day), "said" (the page's own words) and "checked"
+  {"by", "day"}, the second reader who opened the page and marked it right. A first-hand state is {"is", "date", "what",
+  "pages", "said", "read", "checked"}, and may be "still open": its latest dated page says the matter is pending or runs
+  on, which is a present state and not a gap.
+
   gaps also holds the events and laws a reader of the niche's last try named as missing or as told only to their
   start, each as "missing or stale (a reader's lead): ...". A lead is a thing to look for, never a fact.
 
@@ -65,6 +71,7 @@ KINDS = ("agreement with a buyer or a supplier", "loan, guarantee, award or prog
          "law, tax guidance or tariff", "market design or grid operator's rule", "licence or permit",
          "construction, first operation or restart step", "failure, fire or closure", "record or published count", "other")      # events.KINDS, held equal by a test
 STATES = ("final", "followed", "open", "not known")
+STATES_NOW = STATES + ("still open",)      # chain 975: a first-hand state may also be this
 GAP_STATES = ("open", "not known")
 LEAD = "missing or stale (a reader's lead): "
 BLOCKED = ("pitchbook.com",)
@@ -106,6 +113,12 @@ def gap_of(e):
     if st.get("is") == "not known":
         return f"{head_of(e)}: told once, and no later held line says where it stands"
     return None
+
+
+def first_hand(x):
+    """An event or a state read on a primary page and marked right by a second reader (chain 975)."""
+    ck = (x or {}).get("checked")
+    return isinstance(ck, dict) and bool(ck.get("by")) and bool(re.fullmatch(r"\d{4}-\d\d-\d\d", str(ck.get("day") or "")))
 
 
 def _flat(t):
@@ -185,12 +198,27 @@ def validate(lst, held=None):
                 errors.append(f"{w}: a page needs its kind of primary page, its passages (a list, empty where none is held) and where its address was read")
             if isinstance(s, dict) and s.get("retrieved") and (not re.fullmatch(r"\d{4}-\d\d-\d\d", str(s["retrieved"])) or str(s["retrieved"]) > str(lst.get("built"))):
                 errors.append(f"{w}: the day a page was read ({s['retrieved']!r}) is a day, YYYY-MM-DD, not after the list was built; empty where no held document gives it")
-        if not e.get("from") or not e.get("said") or not isinstance(e.get("told_in"), list) or e.get("from") not in (e.get("told_in") or []):
+        own = first_hand(e)
+        if own:
+            if not e.get("said") or not e.get("read") or not any(s.get("passages") for s in srcs if isinstance(s, dict)):
+                errors.append(f"{w}: a first-hand event needs its page's words, the day read and its passages")
+        elif not e.get("from") or not e.get("said") or not isinstance(e.get("told_in"), list) or e.get("from") not in (e.get("told_in") or []):
             errors.append(f"{w}: it needs the held document it was read in, that document's words, and every document that tells it")
         st = e.get("state")
-        if not isinstance(st, dict) or st.get("is") not in STATES:
+        if not isinstance(st, dict) or st.get("is") not in STATES_NOW:
             errors.append(f"{w}: its present state is not one of {', '.join(STATES)}")
             st = {}
+        if "checked" in st or st.get("is") == "still open":
+            if not first_hand(st):
+                errors.append(f"{w}: a first-hand state names the second reader who marked it right, and the day")
+            for k in ("what", "pages", "said", "read"):
+                if not st.get(k):
+                    errors.append(f"{w}: its state needs its {k}")
+            for u in st.get("pages") or []:
+                _page(u, f"{w}, its state", errors)
+            if st.get("is") != "final" and not _DATE.fullmatch(str(st.get("date") or "")):
+                errors.append(f"{w}: its state needs its day")
+            st = {"is": ""}      # the checks below are of a state read off held words
         if st.get("is") in ("final", "open") and not st.get("by"):
             errors.append(f"{w}: a state read off its own words names the word")
         if st.get("is") in ("final", "open") and st.get("by") and str(st["by"]).lower() not in what.lower():
@@ -207,7 +235,7 @@ def validate(lst, held=None):
         if g:
             want.append(g)
         if held:
-            d = stands(e.get("said") or "", e.get("from") or "", w) if e.get("from") else None
+            d = stands(e.get("said") or "", e.get("from") or "", w) if e.get("from") and not own else None
             if d:
                 told = set(d[1])
                 for path in e.get("told_in") or []:
