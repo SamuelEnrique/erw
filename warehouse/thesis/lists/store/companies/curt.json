@@ -1406,18 +1406,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Runs a platform, once named Renew Home, that shifts when home devices use energy, starting with smart thermostats, to times when it is more affordable or cleaner or when the grid is less stressed",
+    "value": "Runs the largest home virtual power plant in the US, more than 6 GW of thermostats, electric cars, solar and storage whose use it can shift; bought Smartcar, a connected-vehicle platform, in October 2026",
     "pages": [
-     "https://www.renewhome.com/"
+     "https://www.everydayelectric.com/news/everyday-electric-acquires-smartcar-extending-its-energy-solutions-and-savings-to-electric-vehicles"
     ],
-    "said": "Renew Home is now Everyday Electric ... Renew Home embeds energy-smart features into home device experiences, starting with smart thermostats. ... Our platform intelligently adjusts how devices use energy. Shifting to when it's more affordable, cleaner, or when the grid is less stressed.",
-    "publisher": "Everyday Electric (its site under its former name, Renew Home)",
+    "said": "today announced that it has acquired Smartcar, a connected-vehicle platform, extending the company's energy solutions beyond thermostats. ... Operating the largest residential VPP in the U.S., Everyday Electric coordinates 6+ GW of capacity across connected products, including smart thermostats, electric vehicles, solar, and storage.",
+    "publisher": "Everyday Electric",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, curt_mend",
+     "by": "second reader, curt_v2",
      "day": "2026-12-21"
     },
-    "as_of": "2026-12-21"
+    "as_of": "2026-10-06"
    }
   },
   {
@@ -1642,38 +1642,38 @@
     "as": "investors"
    },
    "round": {
-    "value": "Equity investment, with a convertible note announced earlier, USD 230 million",
+    "value": "Equity investment, USD 230 million",
     "pages": [
      "https://hydrostor.ca/hydrostor-secures-230-million-to-progress-advanced-compressed-air-energy-storage-projects/"
     ],
-    "said": "TORONTO, Ontario, AUGUST 12, 2026 - Hydrostor, a global long-duration energy storage (LDES) developer and operator, has secured a $230 million USD equity investment, including previously announced funding from a convertible note that had been committed from Canada Growth Fund Inc. (“CGF”), Goldman Sachs Alternatives (“Goldman Sachs”), and Canada Pension Plan Investment Board (“CPP Investments”). ... strategic equity round, which includes investments from Baker Hughes; Hatch; Realize Capital Partners",
+    "said": "has secured a $230 million USD equity investment, including previously announced funding from a convertible note that had been committed from Canada Growth Fund Inc. (\"CGF\"), Goldman Sachs Alternatives (\"Goldman Sachs\"), and Canada Pension Plan Investment Board (\"CPP Investments\"). The additional funding comes from a strategic equity round, which includes investments from Baker Hughes; Hatch; Realize Capital Partners, a Social Finance Fund wholesaler; and others.",
     "publisher": "Hydrostor",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, curt_companies",
+     "by": "second reader, curt_v2",
      "day": "2026-12-21"
     },
     "date": "2026-08-12",
-    "kind": "Equity investment, with a convertible note announced earlier",
+    "kind": "Equity investment",
     "amount": "USD 230 million",
-    "investors": "Canada Growth Fund, Goldman Sachs Alternatives, CPP Investments, Baker Hughes, Hatch and Realize Capital Partners among them",
-    "class": "debt"
+    "investors": "Baker Hughes, Hatch, Realize Capital Partners and others in a strategic equity round, with money announced earlier from Canada Growth Fund, Goldman Sachs Alternatives and CPP Investments",
+    "class": "investment"
    },
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Developer of long-duration storage in compressed air; its Willow Rock project in Kern County, California (500 MW, 4,000 MWh, late-stage development) would turn the state's solar and wind into power on demand",
+    "value": "Developer of long-duration storage in compressed air; work on the site of its Willow Rock project in Kern County, California, began in July 2026, and Clean Energy Alliance has signed for 60 MW of it to store excess solar power",
     "pages": [
-     "https://hydrostor.ca/project-profile/willow-rock/"
+     "https://hydrostor.ca/willowrockenergystoragecenterofftakeagreementcea/"
     ],
-    "said": "Willow Rock is a 500 MW Advanced Compressed Air Energy Storage (A-CAES) facility that is under late-stage development in California. ... The proposed Center will discharge 4,000 megawatt hours (MWh) of electricity ... Location Kern County, California ... Willow Rock will allow California’s growing solar and wind resources to be directly converted into reliable, on-demand electricity",
+    "said": "the Willow Rock Energy Storage Center has signed a 60 megawatt (MW) offtake agreement with Clean Energy Alliance (CEA) ... Long-duration energy storage allows us to capture excess solar energy during peak production and discharge it when regional demand is highest ... On-site work has officially begun on the Willow Rock Energy Storage Center as of July 2026.",
     "publisher": "Hydrostor",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, curt_companies",
+     "by": "second reader, curt_v2",
      "day": "2026-12-21"
     },
-    "as_of": "2026-12-21"
+    "as_of": "2026-08-06"
    }
   },
   {
@@ -1803,6 +1803,33 @@
     },
     "as_of": "2026-12-21"
    }
+  },
+  {
+   "name": "Soluna Holdings",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.solunacomputing.com/news/soluna-and-applied-digital-dorothy-3-joint-venture/"
+    ],
+    "said": "Soluna Holdings, Inc. (Nasdaq: SLNH)",
+    "publisher": "Soluna Holdings",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_v2",
+     "day": "2026-12-21"
+    },
+    "ticker": "Nasdaq: SLNH"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
   }
  ],
  "plants": [
