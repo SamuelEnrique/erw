@@ -2,12 +2,16 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-**Where it stands at 22:45 UTC, 21 December: not ready.** Five reports were written as rehearsals and four more are under
-way. No niche has a score yet. The work below is what gets it there. This page changes as each part finishes.
+**Where it stands at 23:35 UTC, 21 December: not ready.** Four niches have been read by two fresh readers each. They gave
+4 to 6 of 10, against a bar of 8 and 8. The other eight are being read or prepared. This page changes as each part finishes.
 
-**What the five rehearsals showed:** the tool was dropping its own checked facts. The uranium report lost 13 of 28 events
-of the year because the quoted sentence did not repeat the year. That and 14 other faults are mended in code, and the same
-five reports now keep them. The scored tries start from there.
+**What the first eight readings say, in one line:** the rows are nearly all right, but the reports miss facts a principal in
+that market already knows. For uranium it is the spot price of enrichment and a December share offering. For EV
+charging it is an outlook the company had since cut. For geothermal it is who led the seed rounds. These are gaps in
+the store, not in the writing, so they are being filled from the pages now, and each niche is then written again.
+
+**What had to be mended first:** the tool was dropping its own checked facts. Uranium lost 13 of 28 events of the year
+because a quoted sentence did not repeat the year. That is mended in code, and the reports read so far already have it.
 
 **The bar you set:** two fresh readers give 8 of 10 on the tool's own material. No empty line. Every company has a status,
 an owner and a latest round from a cited page, or "no round applies". Every chart measures the niche's own question. A
@@ -16,22 +20,22 @@ niche the tool has never seen runs from start to end without a person.
 ## Score of each niche
 
 The readers are agents, not people. "Before" is chain 930's best of five tries or fewer. Those reports did not pass
-through the tool's own assembly, so the first scores below are the first true ones.
+through the tool's own assembly, so the "Now" scores are the first true ones, and lower.
 
 | Niche | Before | Now | Tries | What holds it down |
 |---|---|---|---|---|
-| Uranium and enrichment | 7 and 7 | not read yet | 0 | |
-| LNG export terminals | 6 and 7 | not read yet | 0 | |
-| Geothermal | 6 and 6 | not read yet | 0 | |
-| Renewable gas for transport | 6 and 6 | not read yet | 0 | No chart of the fuel credit's price: EPA shows it only in a dashboard, with no file to read |
-| Time to connect to the grid | 6 and 6 | not read yet | 0 | |
-| EV fast charging | 5 and 5 | not read yet | 0 | |
-| Curtailment, California | 5 and 5 | not read yet | 0 | Midday exports are built but not drawn: EIA gives a third of the figure CAISO gives for 2025, and I found no reason |
-| Projects that leave the queue | refused | not read yet | 0 | Its table is now built, so the tool accepts the niche |
-| Wood pellets | refused | not read yet | 0 | Its table is now built, so the tool accepts the niche |
-| US crude oil exports (new) | none | lists being built | 0 | |
+| Uranium and enrichment | 7 and 7 | 6 and 5 | 1 | No market price beside the contract price; an offering of December and the Russian import ban missing |
+| LNG export terminals | 6 and 7 | with its readers | 1 | |
+| Geothermal | 6 and 6 | 5 and 5 | 1 | Four private rounds incomplete; Fervo's costs and contracts not told |
+| Renewable gas for transport | 6 and 6 | with its readers | 1 | No chart of the fuel credit's price: EPA shows it only in a dashboard, with no file to read |
+| Time to connect to the grid | 6 and 6 | with its readers | 1 | |
+| EV fast charging | 5 and 5 | 4 and 4 | 1 | EVgo's outlook out of date; rounds missing; charts end in December 2025 |
+| Curtailment, California | 5 and 5 | with its readers | 1 | Midday exports are built but not drawn: EIA gives a third of the figure CAISO gives for 2025, and I found no reason |
+| Projects that leave the queue | refused | with its readers | 1 | Its table is now built, so the tool accepts the niche |
+| Wood pellets | refused | 5.5 and 5 | 1 | Charts stop in May 2026; Drax's contract from April 2027 never sized |
+| US crude oil exports (new) | none | lists in their last check | 0 | |
 | Home solar after the tax credit (new) | none | lists being built | 0 | |
-| Renewable diesel and biodiesel (new) | none | lists being built | 0 | |
+| Renewable diesel and biodiesel (new) | none | with its readers | 1 | The first new niche to run from start to end |
 
 ## The three new niches, and why
 
@@ -44,15 +48,17 @@ Each was taken from the news of the last twelve months, and each has current pub
 - **Renewable diesel and biodiesel made in the US.** New federal fuel volumes, the small refinery decisions and the rules of
   the 45Z credit all changed its economics this year.
 
-## What the store holds (22:45 UTC, 21 December)
+## What the store holds (23:25 UTC, 21 December)
 
 A cell counts only when a second reader opened its page and marked it right.
 
-| | Now | Still to come |
+| | Now | Still empty |
 |---|---|---|
-| Companies | 250, of which 214 have a status, an owner and a round, or "no round applies" | 36 with an empty cell |
-| Plants with an owner | 68 of 69 | 1: Rio Grande LNG, whose partners changed in July 2026 |
-| Events of the year | 323, of which 303 say where they stand now | 64 mended facts, with their second readers |
+| Companies | 281, of which 252 have a status, an owner and a round, or "no round applies" | 29 |
+| Plants with an owner | 89 of 90 | 1: Rio Grande LNG, whose partners changed in July 2026 |
+| Events of the year | 365, and every one says where it stands now | 0 |
+
+Most of the empty cells are rounds or owners that only the press tells, or that no page states.
 
 ## What is built
 
@@ -78,5 +84,12 @@ A cell counts only when a second reader opened its page and marked it right.
 
 ## Sources that need permission
 
-Listed, not fetched. The full list comes with the store. So far the one that matters most is businesswire.com, which
-carries many private companies' own releases.
+Listed, not fetched: each one's terms or its robots file shuts an automated reader out. The ones that would fill the most:
+
+- **businesswire.com and globenewswire.com**: many private companies publish their rounds only there.
+- **Company sites**: fervoenergy.com, zanskar.com, evgo.com, tesla.com, bp.com, energytransfer.com, gridcare.ai, hephaeet.com,
+  ameresco.com, laserisotopeseparation.com, graanulinvest.com.
+- **Public bodies**: ferc.gov's news pages, ercot.com, federalregister.gov's pages (its open data service is read instead),
+  congress.gov, eur-lex.europa.eu, leginfo.legislature.ca.gov, gov.texas.gov.
+
+The whole list, about 100 sites, is in `docs/state/c975/permission.md`.

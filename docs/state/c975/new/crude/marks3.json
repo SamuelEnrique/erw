@@ -1,0 +1,20 @@
+{"by": "second reader, crude 3", "day": "2026-12-21",
+ "marks": {
+  "c1.role": {"mark": "right", "why": ""},
+  "c1.status": {"mark": "right", "why": ""},
+  "c1.owner": {"mark": "wrong", "why": "The page never says Cresta owns Sentinel: it says a new investment vehicle for Sentinel, managed by Cresta and backed by Endurance, lets Cresta 'remain a long-term partner', with no share and no word on control; Cresta's other pages say only 'backed by' and 'partnered with' (backed by Cresta is what can be said)."},
+  "c2.role": {"mark": "wrong", "why": "The page gives about 950 MBPD as the transportation capacity of the Longhaul System, depending on the crude mix, not what Seaway carries; the cell states a capacity as a flow (the terminals and the Freeport exports are as the page says)."},
+  "c2.status": {"mark": "right", "why": ""},
+  "c2.owner": {"mark": "right", "why": ""},
+  "p1": {"mark": "right", "why": ""},
+  "p2": {"mark": "right", "why": ""},
+  "p4": {"mark": "wrong", "why": "The cited Enbridge page gives the 50/50 ownership of three Seaway pipelines only and names no marine terminal at Freeport or Texas City; Enterprise's 10-K for 2025 is the page that puts both terminals inside the Seaway system, so the cell needs that page, not this one alone."},
+  "e1": {"mark": "right", "why": ""},
+  "e1.state": {"mark": "right", "why": ""},
+  "e2": {"mark": "right", "why": ""},
+  "e2.state": {"mark": "right", "why": ""},
+  "e3": {"mark": "right", "why": ""},
+  "e3.state": {"mark": "right", "why": ""},
+  "e4": {"mark": "right", "why": ""},
+  "e4.state": {"mark": "right", "why": ""}
+ }}

@@ -1,0 +1,106 @@
+# Sites the fillers could not read (chain 975, 21 December 2026)
+
+Named by the fillers and second readers. Each refused an automated reader by its robots file, its terms or a 403, so nothing was
+fetched from it. A page a person opens by hand may still be used, and a site's owner may be asked.
+No connection at all: proezaventures.com, sqmlithiumventures.com.
+
+- businesswire.com
+- globenewswire.com
+- fervoenergy.com
+- zanskar.com
+- ercot.com
+- ferc.gov (news pages)
+- federalregister.gov (pages; its API is read)
+- congress.gov
+- insidelines.pjm.com
+- gridcare.ai
+- orsted.com
+- us.orsted.com
+- revolution-wind.com
+- evgo.com
+- tesla.com
+- bp.com
+- archaea.energy
+- ameresco.com
+- glenfarnegroup.com
+- magnolialng.com
+- highland-pellets.com
+- highlandllcgroup.com
+- investors.next-decade.com
+- ir.energytransfer.com
+- energytransfer.com
+- qatarenergy.qa
+- sempra.com
+- eur-lex.europa.eu
+- consilium.europa.eu
+- capestation.com
+- atlantica.com
+- ecpgp.com
+- hephaeet.com
+- greenfireenergy.com
+- oriah.com
+- canadagrowthfund.ca
+- anzupartners.com
+- enverus.com
+- energyimpactpartners.com
+- gridtracker.com
+- criticalloop.energy
+- gov.texas.gov
+- highways.dot.gov
+- fhwa.dot.gov
+- transportation.gov
+- maritime.dot.gov
+- ugicorp.com
+- investors.opalfuels.com
+- investors.gevo.com
+- iid.com
+- leginfo.legislature.ca.gov
+- courtlistener.com
+- renewne.org
+- avangrid.com
+- maine.gov/mpuc
+- blackhillscorp.com
+- calstrs.com
+- chevron.com
+- cargill.com
+- bayer.com
+- commerce.gov
+- exxonmobil.com
+- eon.com
+- bppulse.com
+- customerservice.costco.com
+- rovecharging.com
+- cppinvestments.com
+- akleg.gov
+- laws-lois.justice.gc.ca
+- adnoc.ae
+- cdn.orano.group
+- tenex.ru
+- rosatom.ru
+- laserisotopeseparation.com
+- aspisotopes.com
+- investor.solstice.com
+- disatechnologies.com
+- calbioenergy.com (PDF files)
+- aresmgmt.com
+- investors.constellationenergy.com
+- warburgpincus.com
+- iberdrola.com
+- ctcglobal.com
+- berkshirepartners.com
+- mitsubishicorp.com
+- erex.co.jp
+- meti.go.jp
+- graanulinvest.com
+- sumitomocorp.com
+- ljrforestproducts.com
+- lowcarboncontracts.uk
+- fas.usda.gov
+- sentinelmidstream.com
+- docs.fcc.gov
+- michigan.gov
+- nomuraholdings.com
+- viridos.com
+- regulations.gov
+- renewbrook.com
+- emma.msrb.org
