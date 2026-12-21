@@ -1,0 +1,61 @@
+{
+ "key": "curt",
+ "niche": "Curtailed wind and solar power and where the surplus goes",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Antora Energy: what it does in the niche: Maker of thermal batteries that turn low-cost electricity into always-on heat and power for industry; its 5 GWh system in Big Stone City, South Dakota, commissioned in 2026, delivers steam around the clock to the neighboring POET ethanol plant (as of 2026-11-17)",
+   "url": "https://www.antora.com/insights/bsesp-first-grant",
+   "said": "BIG STONE CITY, SD - November 17, 2026 ... Earlier this year, Antora Energy announced the commissioning of Project Big Stone, a 5 gigawatt-hour thermal energy storage system that delivers steam around the clock to the neighboring POET Bioprocessing-Big Stone ethanol plant. ... Antora's thermal batteries turn low-cost electricity into always-on heat and power"
+  },
+  {
+   "id": "c2.role",
+   "claim": "Soluna Holdings: what it does in the niche: Builds data centers that buy and use excess renewable energy; of its 206 MW in operation, three sites in Texas run on wind power (50, 48 and 83 MW) and one in Kentucky, 25 MW, runs on grid power (as of 2026-11-25)",
+   "url": "https://www.solunacomputing.com/data-centers/",
+   "said": "We build small-footprint data centers to buy & use all your excess energy. ... clean renewable behind-the-meter computing infrastructure ... 206MW Operating ... Project Dorothy 1A+1B ... 50MW MW Energized North TX Cluster Wind Powered By Operating ... Project Dorothy 2 ... 48MW Total Capacity TX Location Wind Powered By ... Project Sophie ... 25MW MW Energized KY Location ... Grid Powered By Operating ... Project Kati 1 ... 83MW Total Capacity TX Location Wind Powered By"
+  },
+  {
+   "id": "c4.role",
+   "claim": "Intersect Power: what it does in the niche: Developer of renewable energy; Alphabet, Google's parent, completed its purchase of the company for USD 5.9 billion on 10 March 2026 and says it speeds up data center capacity and energy development (as of 2026-03-10)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+   "said": "On March 10, 2026, we completed our acquisition of Intersect, a developer of renewable energy, for $5.9 billion, after purchase price adjustments. This acquisition enables acceleration of data center capacity and energy development."
+  },
+  {
+   "id": "c5.round",
+   "claim": "MN8 Energy (MN8 Energy Holdings LLC): its latest funding round is Series A Preferred Units, USD 325,000,000 (325,000,000 units at USD 1 each), 2024-03-28, from Mercuria Clean Energy Investments BV and WSI Fund II Holdings, LP",
+   "url": "https://www.sec.gov/Archives/edgar/data/2136853/000213685326000005/exhibit31.htm",
+   "said": "\"Mercuria Investor Member\" means Mercuria Clean Energy Investments BV ... \"Prior MN8 Energy LLC Agreement\" means the Fourth Amended and Restated Limited Liability Company Agreement of MN8 Energy, dated as of March 28, 2024 ... \"Ridgewood Investor Member\" means WSI Fund II Holdings, LP ... \"Series A Unit Purchase Price\" means a dollar amount equal to one dollar per Series A Preferred Unit. ... 325,000,000 Series A-1 Preferred Units"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"The California Independent System Operator and PacifiCorp launched the Extended Day-Ahead Market (EDAM).\" was followed on 2026-10-01: Portland General Electric joined on 1 October 2026. The Los Angeles Department of Water and Power, the Balancing Authority of Northern California, Public Service Company of New Mexico and Turlock Irrigation District are due from 2027; the Imperial Irrigation District, BHE Montana and NV Energy have committed to 2028.",
+   "url": "https://www.caiso.com/about/news/news-releases/extended-day-ahead-market-expanded-to-include-portland-general-electric",
+   "said": "10/01/2026 ... Portland General Electric (PGE), Oregon's largest electric utility serving nearly one million customers, has officially begun participation in the California Independent System Operator's (ISO) Extended Day-Ahead Market (EDAM) ... Additional utilities are scheduled to join beginning in 2027, including the Los Angeles Department of Water and Power, the Balancing Authority of Northern California, the Public Service Company of New Mexico and Turlock Irrigation District. The Imperial Irrigation District, BHE Montana and NV Energy have committed to join in 2028."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-03-05: The California Public Utilities Commission issued Decision 26-02-057, adopted on 26 February 2026, under which 1,500 MW of the 6,000 MW that electricity providers must buy has to come from storage that lasts eight hours or more or from clean firm resources, those with a capacity factor of at least 80 percent and no limit on their use.",
+   "url": "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF",
+   "said": "Decision 26-02-057 February 26, 2026 ... at least one-quarter of each LSE's procurement used to satisfy the requirements of this decision come from either long-duration storage ... resources (eight hours or more in curation) or clean firm resources (with a capacity factor of at least 80 percent and not use-limited) ... This means that collectively a total of 1,500 MW NQC of the 6,000 MW NQC required to be procured by this decision must come from either LDES or clean firm resources"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"The California Public Utilities Commission issued Decision 26-02-057, adopted on 26 February 2026, under which 1,500 MW of the 6,000 MW that electricity providers must buy has to come from storage that lasts eight hours or more or from clean firm resources, those with a capacity factor of at least 80 percent and no limit on their use.\" is done, and nothing later changed it: The order stands: the Governor's account of 21 December 2026 tells it as the state's rule for 2029 to 2032.",
+   "url": "https://www.gov.ca.gov/2026/12/21/governor-newsom-delivers-californias-biggest-year-ever-for-clean-energy-8000-megawatts-added-as-pollution-falls-and-the-economy-grows/",
+   "said": "in February, the CPUC ordered new clean energy and storage for 2029-2032, with at least 25% coming from clean firm and/or long-duration energy storage resources."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-09-30: CAISO and Southwest Power Pool gave the Federal Energy Regulatory Commission a joint report on how they will coordinate where three markets in the West meet: CAISO's Extended Day-Ahead Market, and Southwest Power Pool's Markets+ and expanded regional transmission organization.",
+   "url": "https://www.caiso.com/documents/sep-30-2026-joint-report-of-the-california-independent-system-operator-corporation-and-southwest-power-pool-inc-ad26-10.pdf",
+   "said": "The California Independent System Operator Corporation (CAISO) and Southwest Power Pool, Inc. (SPP) submit this joint report ... The objectives identified in this report support coordinated operations between and among CAISO, SPP, and affected entities in the West. ... Markets+, the Extended Day-Ahead Market (EDAM) and SPP's expanded Regional Transmission Organization (RTO) footprint. ... This report applies to all three markets ... Dated: September 30, 2026"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"CAISO and Southwest Power Pool gave the Federal Energy Regulatory Commission a joint report on how they will coordinate where three markets in the West meet: CAISO's Extended Day-Ahead Market, and Southwest Power Pool's Markets+ and expanded regional transmission organization.\" is still open as of 2026-10-22: The two operators plan more workshops on it in 2027.",
+   "url": "https://www.caiso.com/documents/presentation-joint-market-seams-workshop-oct-22-2026.pdf",
+   "said": "Joint Market Seams Workshop Western Electricity Coordinating Council (WECC), Salt Lake City, UT Workshop #4 October 22, 2026 ... Written comments are due by end of day Nov. 5, 2026. • Next meeting: The California ISO and Southwest Power Pool are planning to continue the Joint Market Seams Workshops in 2027."
+  }
+ ]
+}
