@@ -64,7 +64,7 @@ export default async function AskPage({ searchParams }: { searchParams: Promise<
             <Fold label="What Ask can answer, and what it cannot" id="ask-how">
               <p className="m-0 max-w-[68ch] text-sm leading-relaxed">
                 Each answer is written from queries of the tables the site reads. A figure the warehouse does not hold is said
-                to be missing. Power prices and demand cover about the last month. At most 10 questions an hour, and {perDay} a day.
+                to be missing. Hour-by-hour prices and demand cover about the last month; the daily, monthly and yearly tables go further back. At most 10 questions an hour, and {perDay} a day.
               </p>
             </Fold>
           } />
