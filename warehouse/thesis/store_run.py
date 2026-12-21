@@ -66,6 +66,8 @@ def round_words(cell):
     """The latest round in the report's own form: "Series B, USD 60 million, March 2026, led by X"."""
     amount = str(cell.get("amount") or "").strip()
     who = str(cell.get("investors") or "").strip().rstrip(".")
+    if re.search(r"^not (?:named|disclosed|given|stated)|^none named", who, re.I):      # chain 975: "from not named on the form"
+        who = ""
     if who and not re.match(r"(?:led|co-led|from|with)\b", who, re.I):
         who = "from " + who
     return ", ".join(x for x in (str(cell.get("kind") or "").strip(), "amount not disclosed" if amount.lower() in ("", "not disclosed") else amount,
@@ -108,7 +110,11 @@ def rows(r, lst):
                 row["round"], row["round_date"] = round_words(cell), cell.get("date") or ""
             else:
                 row["role"], row["as_of"], row["kind"] = cell["value"], cell.get("as_of") or "", cell.get("kind") or ""
+        for k in ("role", "status", "owner"):      # the house's spelling, and a brand written small opening a line
+            row[k] = re.sub(r"\b([Dd])ata (center)", r"\1ata\2", row[k])
         rd = c.get("round")
+        if row["round"] is None and row["status"] in ("Subsidiary", "State-owned", "Government", "Nonprofit"):      # by its status none applies
+            row["round"] = f"no round applies ({WHY_WORDS.get(row['status'].lower(), 'a nonprofit')})"
         if row["round"] is None and isinstance(rd, dict) and rd.get("applies") is False and row["status"]:
             row["round"] = f"no round applies ({WHY_WORDS.get(rd.get('why'), rd.get('why') or 'not a company that raises rounds')})"
         if row["ids"]:
@@ -145,7 +151,7 @@ def owner_words(row):
         return ""
     head = "Backed by " if row["owner_as"] == "investors" else "Owned by "
     who = re.sub(r"^(?:owned|backed) by ", "", row["owner"].strip(), flags=re.I).rstrip(".")
-    return head + re.sub(r"^The (?=[A-Z][A-Za-z]* (?:government|state|family|public)\b|State of)", "the ", who) + "."
+    return head + re.sub(r"^(The|An?|Its|Their)(?= [a-z]| [A-Z][A-Za-z]* (?:government|state|family|public)\b| State of)", lambda m: m.group(1).lower(), who) + "."
 
 
 def notes(r, lst):
@@ -244,7 +250,7 @@ def _with(p, x):
     return q
 
 
-def stand(players, got, corp_keys, log):
+def stand(players, got, corp_keys, log, asked=()):
     """The assembled rows with the store's checked cells as the store has them; a store row the assembly took out for a
     blank or an unconfirmed cell comes back when its role and its status are checked."""
     if not got:
@@ -271,15 +277,22 @@ def stand(players, got, corp_keys, log):
                 log(f"    store: {x['name']}: latest round {str(p.get('round'))[:70]!r} -> {x['round'][:90]!r}, the checked cell")
             q["round"] = x["round"]
         out.append(q)
+    kinds = {}      # chain 975: the kind the writer gave a row the rules then took out (curtailment rehearsal: MCE "Other company")
+    for n, p in enumerate(asked or []):
+        y = match(p["name"], got, corp_keys)
+        if y is not None:
+            kinds.setdefault(y["name"], (n, str(p.get("kind") or "")))
     for x in got:
         if x["name"] in seen or not (x["role"] and x["status"]):
             continue
         log(f"    store: {x['name']}: its row, left out by the assembly's rules for unchecked cells, stands from the store")
-        q = {"name": x["name"], "kind": x["kind"] or kind_of(x["role"]), "ticker": _symbol(x["ticker"]), "metric": "Role in the niche", "value": _value(x, ""),
+        q = {"name": x["name"], "kind": x["kind"] or kinds.get(x["name"], (0, ""))[1] or kind_of(x["role"]), "ticker": _symbol(x["ticker"]), "metric": "Role in the niche", "value": _value(x, ""),
              "as_of": x["as_of"], "sources": _ids(x), "status": x["status"]}
         if x["status"] != "Public" and x["round"]:
             q["round"] = x["round"]
         out.append(q)
+    if kinds:      # the writer's order, a company it did not name after the last
+        out.sort(key=lambda p: next((kinds[y["name"]][0] for y in [match(p["name"], got, corp_keys)] if y and y["name"] in kinds), 999))
     return out
 
 

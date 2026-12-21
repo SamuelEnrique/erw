@@ -1640,10 +1640,12 @@ def register(r, store, today=None, pages=None):
     month carries the words around it as one more passage."""
     today = today or dt.date.today()
     out = []
+    # chain 975: a list a second reader went through offers only the events whose page he marked right
+    read_ = any(s.get("checked") for e in store.get("events") or [] for s in e.get("sources") or [])
     for e in store.get("events") or []:
-        if not in_span(e["date"], today):
+        if not in_span(e["date"], today) or (read_ and not any(s.get("checked") for s in e.get("sources") or [])):
             continue
-        what = place_only(e["what"], e.get("parties", ""))
+        what = re.sub(r"\b([Dd])ata (center)", r"\1ata\2", place_only(e["what"], e.get("parties", "")))      # chain 975: the house's spelling
         # chain 905 (time to connect try 3: "PJM Interconnection's Cycle 1 interconnection review", a name's number, kept
         # Tapestry's HyperQ event out as a held grid's figure): a name's own number (Cycle 1, Order No. 2023, Section 2110)
         # is not a figure

@@ -1,0 +1,663 @@
+{
+ "key": "homesolar",
+ "niche": "Home solar after the federal tax credit",
+ "geography": "United States",
+ "question": "How many home solar systems are installed a year, and what does one cost per kW before any tax credit?",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Sunrun: what it does in the niche: Puts solar and batteries on homes with no upfront cost and owns the systems, which homes pay for by subscription; its new subscribers fell 24 percent in the third quarter of 2026 (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070143/exhibit991q326.htm",
+   "said": "In the third quarter of 2026, Subscriber Additions were 22,957, a 24% decrease compared to the third quarter of 2025. As of September 30, 2026, Sunrun had 1,057,695 Subscribers. ... As the pioneer of home energy systems offered through a no-upfront-cost subscription model"
+  },
+  {
+   "id": "c1.status",
+   "claim": "Sunrun: is Public, listed as Nasdaq: RUN, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070143/exhibit991q326.htm",
+   "said": "Sunrun (Nasdaq: RUN), America's largest provider of home battery storage, solar, and home-to-grid power plants"
+  },
+  {
+   "id": "c2.role",
+   "claim": "SunPower: what it does in the niche: Sells and installs home solar; its third quarter 2026 revenue was USD 65.1 million (as of 2026-11-19)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026122000/ea031290001ex99-1.htm",
+   "said": "a solar technology, services, and installation company ... Our Q3'26 revenue was $65.1 million ... is a leading residential solar services provider in North America"
+  },
+  {
+   "id": "c2.status",
+   "claim": "SunPower: is Public, listed as Nasdaq: SPWR, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026122000/ea031290001ex99-1.htm",
+   "said": "SunPower Inc. (herein \"SunPower,\" the \"Company,\" or Nasdaq: \"SPWR\")"
+  },
+  {
+   "id": "c3.role",
+   "claim": "Zeo Energy: what it does in the niche: Sells, designs, installs and maintains home solar systems, mostly in Florida, Texas, Ohio, Illinois and Virginia (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1865506/000121390026120848/ea0311628-10q_zeoenergy.htm",
+   "said": "We are a vertically integrated company offering energy solutions and services that include sale, design, procurement, installation, and maintenance of residential solar energy systems. ... The majority of our customers are located in Florida, Texas, Ohio, Illinois, and Virginia"
+  },
+  {
+   "id": "c3.status",
+   "claim": "Zeo Energy: is Public, listed as Nasdaq: ZEO, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1865506/000121390026127692/ea031472401ex99-2.htm",
+   "said": "Zeo Energy Corp. (Nasdaq: ZEO)"
+  },
+  {
+   "id": "c4.role",
+   "claim": "SUNation Energy: what it does in the niche: Installs solar and batteries on homes and businesses in New York and Hawaii; its revenue fell 41 percent in a year in the third quarter of 2026, after the homeowner's credit ended (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/22701/000121390026122798/ea031315501ex99-1.htm",
+   "said": "a leading provider of residential and commercial solar energy systems, battery storage solutions and comprehensive energy services ... reflecting higher revenue across the Company's New York and Hawaii operations ... Consolidated revenue declined 41% year over year"
+  },
+  {
+   "id": "c4.status",
+   "claim": "SUNation Energy: is Public, listed as Nasdaq: SUNE, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/22701/000121390026122798/ea031315501ex99-1.htm",
+   "said": "SUNation Energy, Inc. (Nasdaq: SUNE)"
+  },
+  {
+   "id": "c5.role",
+   "claim": "Trinity Solar: what it does in the niche: A home solar installer working in nine states, with more than 2,500 employees (as of 2026)",
+   "url": "https://www.trinitysolar.com/about-us",
+   "said": "30 years later, Trinity Solar is one of the nation's largest residential solar providers, with more than 2,500 employees across nine states"
+  },
+  {
+   "id": "c5.status",
+   "claim": "Trinity Solar: is Private, today",
+   "url": "https://www.trinitysolar.com/about-us",
+   "said": "In 2023, we partnered with TSG Consumer Partners, giving us the stability and resources to keep serving homeowners for generations to come ... the backing of TSG, you can trust Trinity to be here for the long haul"
+  },
+  {
+   "id": "c5.owner",
+   "claim": "Trinity Solar: its named investors include TSG Consumer Partners, a private equity firm, is its named backer",
+   "url": "https://www.trinitysolar.com/about-us",
+   "said": "2023 TSG Consumer Partners backs Trinity Solar for continued growth ... In 2023, we partnered with TSG Consumer Partners, giving us the stability and resources to keep serving homeowners for generations to come"
+  },
+  {
+   "id": "c5.round",
+   "claim": "Trinity Solar: its latest funding round is private equity investment, not disclosed, 2023, from TSG Consumer Partners",
+   "url": "https://www.trinitysolar.com/about-us",
+   "said": "2023 TSG Consumer Partners backs Trinity Solar for continued growth ... In 2023, we partnered with TSG Consumer Partners, giving us the stability and resources to keep serving homeowners for generations to come"
+  },
+  {
+   "id": "c6.role",
+   "claim": "Palmetto (LightReach): what it does in the niche: Funds home solar leases and power purchase agreements under its LightReach name, sold through more than 600 installers and partners (as of 2025-01-17)",
+   "url": "https://www.prnewswire.com/news-releases/palmetto-secures-1-2b-to-supercharge-us-residential-clean-energy-financing-302353891.html",
+   "said": "Palmetto's LightReach energy plans enable homeowners to install rooftop solar and storage systems with $0 upfront investment and stable monthly payments. ... any of Palmetto's network of over 600 small- and medium-sized businesses and enterprise partners."
+  },
+  {
+   "id": "c6.status",
+   "claim": "Palmetto (LightReach): is Private, today",
+   "url": "https://palmetto.com/about/media-center/press-release/palmetto-raises-375-million-to-accelerate-residential-clean-energy-independence",
+   "said": "Series C Round Led by Social Capital. ... today announced it has raised approximately $375 million"
+  },
+  {
+   "id": "c6.owner",
+   "claim": "Palmetto (LightReach): its named investors include Social Capital, ArcTern Ventures, Gaingels, Lerer Hippeau and MacKinnon, Bennett & Co. (MKB) are the backers it names",
+   "url": "https://palmetto.com/about/media-center/press-release/palmetto-raises-375-million-to-accelerate-residential-clean-energy-independence",
+   "said": "The round was led by Social Capital, with participation from new and existing investors including ArcTern Ventures, Gaingels, Lerer Hippeau, and MacKinnon, Bennett & Co. (MKB)."
+  },
+  {
+   "id": "c6.round",
+   "claim": "Palmetto (LightReach): its latest funding round is Series C, about USD 375 million, 2022-02-24, from Social Capital (lead), ArcTern Ventures, Gaingels, Lerer Hippeau, MacKinnon, Bennett & Co. (MKB)",
+   "url": "https://palmetto.com/about/media-center/press-release/palmetto-raises-375-million-to-accelerate-residential-clean-energy-independence",
+   "said": "Series C Round Led by Social Capital. ... Feb. 24, 2022 ... today announced it has raised approximately $375 million to accelerate the adoption of residential solar and clean energy independence across the United States. The round was led by Social Capital, with participation from new and existing investors including ArcTern Ventures, Gaingels, Lerer Hippeau, and MacKinnon, Bennett & Co. (MKB)."
+  },
+  {
+   "id": "c7.role",
+   "claim": "GoodLeap: what it does in the niche: Lends to homeowners for solar panels, batteries and other home work, through contractors; more than USD 69 billion funded to date (as of 2026-12-21)",
+   "url": "https://www.goodleap.com/about-us",
+   "said": "GoodLeap is a technology company delivering best-in-class financing and software products for sustainable solutions, from solar panels and batteries to energy-efficient HVAC, heat pumps, roofing, windows, and more. ... Our platform has led to more than $69 billion in financing for sustainable solutions."
+  },
+  {
+   "id": "c8.role",
+   "claim": "Spruce Power: what it does in the niche: Owns and runs rooftop solar on homes across the United States, for which homeowners pay by subscription (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1772720/000162828026073465/spruearningsrelease-9302026.htm",
+   "said": "Spruce Power is a leading owner and operator of distributed solar energy assets across the United States. We provide subscription-based services that make it easy for homeowners to benefit from rooftop solar power and battery storage."
+  },
+  {
+   "id": "c8.status",
+   "claim": "Spruce Power: is Public, listed as NYSE: SPRU, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1772720/000162828026073465/spruearningsrelease-9302026.htm",
+   "said": "Spruce Power Holding Corporation (NYSE: SPRU)"
+  },
+  {
+   "id": "c9.role",
+   "claim": "HA Sustainable Infrastructure (HASI): what it does in the niche: An investor that lends to the owners of home solar systems, USD 1.7 billion of such loans at 30 September 2026, and holds about USD 179 million of the equity in Palmetto's projects (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1561894/000156189426000143/hasi-20260930.htm",
+   "said": "As of September 30, 2026, this category of assets includes $1.7 billion of mezzanine loans made on a non-recourse basis to bankruptcy-remote special purpose subsidiaries of residential solar companies which hold residential solar assets ... We have an equity investment in Palmetto HASI Holdings LLC (\"Palmetto\") which owns residential solar projects developed and managed by the project sponsor. We have made investments in the sponsor equity interests of Palmetto of approximately $179 million through September 30, 2026."
+  },
+  {
+   "id": "c9.status",
+   "claim": "HA Sustainable Infrastructure (HASI): is Public, listed as NYSE: HASI, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1561894/000156189426000143/hasi-20260930.htm",
+   "said": "Our common stock is listed on the New York Stock Exchange (\"NYSE\") under the symbol \"HASI."
+  },
+  {
+   "id": "c10.role",
+   "claim": "EnFin: what it does in the niche: The solar finance arm of the panel maker Qcells: leases and power purchase agreements for homes, sold through installers (as of 2026-12-21)",
+   "url": "https://www.enfin.com/",
+   "said": "EnFin is committed to helping residential solar installers grow by providing homeowners with flexible financing options, including third-party ownership (TPO) solutions such as leases and PPAs. ... EnFin is Qcells' In-House Solar & Storage Financing Provider"
+  },
+  {
+   "id": "c10.status",
+   "claim": "EnFin: is Subsidiary, today",
+   "url": "https://www.enfin.com/",
+   "said": "EnFin is Qcells' In-House Solar & Storage Financing Provider"
+  },
+  {
+   "id": "c10.owner",
+   "claim": "EnFin: is owned by Qcells",
+   "url": "https://www.enfin.com/",
+   "said": "EnFin is Qcells' In-House Solar & Storage Financing Provider"
+  },
+  {
+   "id": "c11.role",
+   "claim": "SunStrong Management: what it does in the niche: Runs billing, upkeep and customer support for some 500K home solar systems (as of 2026-12-21)",
+   "url": "https://sunstrongmanagement.com/",
+   "said": "SunStrong manages your billing, operations, and customer support ... Residential 500K+ Systems"
+  },
+  {
+   "id": "c12.role",
+   "claim": "PosiGen: what it does in the niche: A home solar company in restructuring, whose customers' accounts passed in February 2026 to Renewbrook, SunStrong and GoodLeap (as of 2026-02-16)",
+   "url": "https://posigen.com/",
+   "said": "We are currently undergoing a business restructuring and transitioning customer support services to third party providers. ... your account will transition to either Renewbrook (serviced by Omnidian) or Sunstrong. If your system is newly installed but not yet activated, your project will be transitioned to GoodLeap."
+  },
+  {
+   "id": "c13.role",
+   "claim": "Enphase Energy: what it does in the niche: Makes the microinverters and batteries used in home solar systems; what US homes took of its products fell 35 percent in a year in the third quarter of 2026 (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000112/ex991_q426.htm",
+   "said": "The federal 30% Residential Clean Energy Tax Credit (25D) expired on December 31, 2025, eliminating the incentive for homeowners purchasing solar systems with cash or loans beginning in 2026. ... Our U.S. sell-through declined 35% year over year in the third quarter of 2026"
+  },
+  {
+   "id": "c13.status",
+   "claim": "Enphase Energy: is Public, listed as Nasdaq: ENPH, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000112/enph-20261120.htm",
+   "said": "Common Stock, $0.00001 par value per share ENPH Nasdaq Global Market"
+  },
+  {
+   "id": "c14.role",
+   "claim": "SolarEdge Technologies: what it does in the niche: Makes inverters, power optimizers and batteries for home and business solar, with inverters and optimizers now made in Texas and Florida (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1419612/000117891326005036/zk2636287.htm",
+   "said": "We develop, manufacture and sell products that address a broad range of energy market segments through our diversified product offering, including residential, commercial and large scale PV, energy storage and backup solutions ... inverters in Texas, power optimizers and inverters in Florida"
+  },
+  {
+   "id": "c14.status",
+   "claim": "SolarEdge Technologies: is Public, listed as Nasdaq: SEDG, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1419612/000117891326004999/exhibit_99-1.htm",
+   "said": "SolarEdge Technologies, Inc. (Nasdaq: SEDG), a global leader in smart energy technology"
+  },
+  {
+   "id": "c15.role",
+   "claim": "Tigo Energy: what it does in the niche: Makes the electronics fitted to each solar panel and home energy storage; its US revenue fell 51.4 percent in a year in the third quarter of 2026, after the homeowner's credit ended (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1855447/000121390026115952/ea031086401ex99-1.htm",
+   "said": "we shipped 698 thousand units, or 517 MW, of Module Level Power Electronics (\"MLPE\") ... with U.S. revenue down 51.4% year over year as the U.S. market adjusts to the expiration of the IRS Section 25D tax credit at the end of 2025."
+  },
+  {
+   "id": "c15.status",
+   "claim": "Tigo Energy: is Public, listed as Nasdaq: TYGO, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1855447/000121390026115952/ea031086401ex99-1.htm",
+   "said": "Tigo Energy, Inc. (\"Tigo\" or the \"Company\") (NASDAQ: TYGO)"
+  },
+  {
+   "id": "c16.role",
+   "claim": "Qcells: what it does in the niche: Makes solar panels in Georgia and sells them, with batteries and leases, to homes and home builders (as of 2026-04-01)",
+   "url": "https://www.hanwha.com/newsroom/news/press-releases/qcells-launches-qcells-new-homes-the-residential-building-industrys-only-direct-from-manufacturer-solar-and-storage-partner.do",
+   "said": "Qcells New Homes provides homebuilders with solar panels manufactured at Qcells' Georgia factory, in addition to domestically produced battery systems, financing, installation support, and long-term system monitoring."
+  },
+  {
+   "id": "c16.status",
+   "claim": "Qcells: is Subsidiary, today",
+   "url": "https://www.hanwha.com/newsroom/news/press-releases/hanwha-qcells-named-an-s-p-global-2025-tier-1-cleantech-company.do",
+   "said": "Hanwha Qcells, a subsidiary of Hanwha Solutions"
+  },
+  {
+   "id": "c16.owner",
+   "claim": "Qcells: is owned by Hanwha Solutions, part of South Korea's Hanwha Group",
+   "url": "https://www.hanwha.com/newsroom/news/press-releases/hanwha-qcells-named-an-s-p-global-2025-tier-1-cleantech-company.do",
+   "said": "Hanwha Qcells, a subsidiary of Hanwha Solutions"
+  },
+  {
+   "id": "c17.role",
+   "claim": "Silfab Solar: what it does in the niche: Makes solar panels for homes, businesses and solar farms, in Washington State and South Carolina; since 21 December 2026 it is protected from its creditors by a Canadian court while it seeks a buyer (as of 2026-12-21)",
+   "url": "https://silfabsolar.com/silfab-solar-takes-strategic-action-under-ccaa-to-facilitate-sale-transaction/",
+   "said": "obtained an order from the Ontario Superior Court of Justice (the \"Canadian Court\") granting Silfab protection from creditors under the Companies' Creditors Arrangement Act (\"CCAA\") in Canada to facilitate a sale of the business that will allow for continued operations. ... Silfab has operating facilities in Burlington, Washington, and Fort Mill, South Carolina."
+  },
+  {
+   "id": "c17.status",
+   "claim": "Silfab Solar: is Private, today",
+   "url": "https://www.bdc.ca/en/bdc-capital/venture-capital/portfolio/silfab-solar",
+   "said": "Venture Capital > Our portfolio > Silfab Solar ... Investment year 2022"
+  },
+  {
+   "id": "c17.owner",
+   "claim": "Silfab Solar: its named investors include BDC Capital, of Canada, is one named backer, through its Cleantech Practice",
+   "url": "https://www.bdc.ca/en/bdc-capital/venture-capital/portfolio/silfab-solar",
+   "said": "Portfolio company: Silfab Solar ... Investment year 2022 Fund Cleantech Practice"
+  },
+  {
+   "id": "c18.role",
+   "claim": "Aurora Solar: what it does in the niche: Software with which installers design, price and sell home solar systems and prepare the permits (as of 2026-12-21)",
+   "url": "https://aurorasolar.com/",
+   "said": "Residential solar design and sales solutions that are accurate at every stage, from design to signed permit, with physics-based accuracy. ... Designs, proposals, financing, contracts, drone mapping, home electrification, plan sets... everything you need to close deals and get through permitting faster."
+  },
+  {
+   "id": "c18.status",
+   "claim": "Aurora Solar: is Private, today",
+   "url": "https://aurorasolar.com/blog/raising-a-series-d-to-gear-up-for-solars-extraordinary-growth/",
+   "said": "we've raised a $200 million Series D funding to accelerate our mission of creating a future of solar energy for all. This round was co-led by current investors Coatue and Energize Ventures with participation from Fifth Wall, ICONIQ, and new investors, Lux Capital and Emerson Collective."
+  },
+  {
+   "id": "c18.owner",
+   "claim": "Aurora Solar: its named investors include Coatue, Energize Ventures, Fifth Wall, ICONIQ, Lux Capital and Emerson Collective are the backers it names",
+   "url": "https://aurorasolar.com/blog/raising-a-series-d-to-gear-up-for-solars-extraordinary-growth/",
+   "said": "This round was co-led by current investors Coatue and Energize Ventures with participation from Fifth Wall, ICONIQ, and new investors, Lux Capital and Emerson Collective."
+  },
+  {
+   "id": "c18.round",
+   "claim": "Aurora Solar: its latest funding round is Series D, USD 200 million, 2022-02-28, from Coatue and Energize Ventures (leads), Fifth Wall, ICONIQ, Lux Capital, Emerson Collective",
+   "url": "https://aurorasolar.com/blog/raising-a-series-d-to-gear-up-for-solars-extraordinary-growth/",
+   "said": "we've raised a $200 million Series D funding to accelerate our mission of creating a future of solar energy for all. This round was co-led by current investors Coatue and Energize Ventures with participation from Fifth Wall, ICONIQ, and new investors, Lux Capital and Emerson Collective."
+  },
+  {
+   "id": "c19.role",
+   "claim": "OpenSolar: what it does in the niche: Free software with which more than 25,000 solar installers design and sell systems, in over 160 countries (as of 2025-10-02)",
+   "url": "https://tools.prnewswire.com/en-us/live/20823/release/20251002EN89701",
+   "said": "a software platform serving more than 25,000 solar installer businesses in over 160 countries"
+  },
+  {
+   "id": "c19.status",
+   "claim": "OpenSolar: is Private, today",
+   "url": "https://tools.prnewswire.com/en-us/live/20823/release/20251002EN89701",
+   "said": "announced new equity financing from leading technology investors including Titanium Ventures, Google, 2150 Sustainability Fund, and other investors"
+  },
+  {
+   "id": "c19.owner",
+   "claim": "OpenSolar: its named investors include Titanium Ventures, Google and 2150 Sustainability Fund are the backers it names",
+   "url": "https://tools.prnewswire.com/en-us/live/20823/release/20251002EN89701",
+   "said": "announced new equity financing from leading technology investors including Titanium Ventures, Google, 2150 Sustainability Fund, and other investors"
+  },
+  {
+   "id": "c19.round",
+   "claim": "OpenSolar: its latest funding round is equity round, USD 20 million, 2025-10-02, from Titanium Ventures, Google, 2150 Sustainability Fund, others",
+   "url": "https://tools.prnewswire.com/en-us/live/20823/release/20251002EN89701",
+   "said": "announced new equity financing from leading technology investors including Titanium Ventures, Google, 2150 Sustainability Fund, and other investors ... OpenSolar has now secured $20m in equity financing"
+  },
+  {
+   "id": "c20.role",
+   "claim": "EnergySage: what it does in the niche: A marketplace where homeowners compare quotes from vetted solar installers (as of 2026-12-21)",
+   "url": "https://www.energysage.com/about-us/",
+   "said": "EnergySage connects you with top local installers and providers who compete to earn your business. You compare transparent, real quotes from the best installers, side by side, so you get the full picture before you decide"
+  },
+  {
+   "id": "c20.status",
+   "claim": "EnergySage: is Subsidiary, today",
+   "url": "https://www.energysage.com/press/schneider-electric-energysage-acquisition/",
+   "said": "EnergySage announced today that Schneider Electric, the global leader in the digital transformation of energy management and automation, has purchased a controlling stake in EnergySage"
+  },
+  {
+   "id": "c20.owner",
+   "claim": "EnergySage: is owned by Schneider Electric, which bought a controlling stake in February 2022",
+   "url": "https://www.energysage.com/press/schneider-electric-energysage-acquisition/",
+   "said": "Feb 17, 2022 ... EnergySage announced today that Schneider Electric, the global leader in the digital transformation of energy management and automation, has purchased a controlling stake in EnergySage"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2025-12-31: The 30 percent federal credit for homeowners who buy solar, Section 25D, ended: no system put in service after 31 December 2025 earns it.",
+   "url": "https://www.irs.gov/credits-deductions/residential-clean-energy-credit",
+   "said": "The Residential Clean Energy Credit equals 30% of the costs of new, qualified clean energy property for your home installed anytime from 2022 through December 31, 2025. The credit is not available for any property placed in service after December 31, 2025."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"The 30 percent federal credit for homeowners who buy solar, Section 25D, ended: no system put in service after 31 December 2025 earns it.\" is done, and nothing later changed it: The 30 percent federal credit for homeowners who buy solar, Section 25D, ended: no system put in service after 31 December 2025 earns it.",
+   "url": "https://www.irs.gov/credits-deductions/residential-clean-energy-credit",
+   "said": "The Residential Clean Energy Credit equals 30% of the costs of new, qualified clean energy property for your home installed anytime from 2022 through December 31, 2025. The credit is not available for any property placed in service after December 31, 2025."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-02-12: The Treasury and the IRS issued Notice 2026-15, interim rules for telling whether a project, leased home solar included, took too much help from a barred foreign entity to earn its tax credit.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070158/run-20260930.htm",
+   "said": "On February 12, 2026, the U.S. Department of Treasury and the IRS issued Notice 2026-15, which provides interim guidance, including regarding safe harbors for purposes of determining a taxpayer's material assistance from a PFE."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"The Treasury and the IRS issued Notice 2026-15, interim rules for telling whether a project, leased home solar included, took too much help from a barred foreign entity to earn its tax credit.\" is still open as of 2026-11-04: The full proposed rules were still to come, and the agencies had said they meant to issue them by the end of 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070158/run-20260930.htm",
+   "said": "The U.S. Department of Treasury and the IRS have indicated that they intend to issue comprehensive proposed regulations with respect to the definitions of a PFE and material assistance from a PFE by the end of 2026."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-02-16: PosiGen, a home solar company in restructuring, moved its customers' billing and upkeep to Renewbrook and SunStrong and its unfinished projects to GoodLeap.",
+   "url": "https://posigen.com/",
+   "said": "We are currently undergoing a business restructuring and transitioning customer support services to third party providers. During the week of February 16th, 2026, servicing, monitoring, and billing for active systems will be transitioning to a new service provider. For active accounts, your account will transition to either Renewbrook (serviced by Omnidian) or Sunstrong. If your system is newly installed but not yet activated, your project will be transitioned to GoodLeap."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"PosiGen, a home solar company in restructuring, moved its customers' billing and upkeep to Renewbrook and SunStrong and its unfinished projects to GoodLeap.\" is still open as of 2026-02-16: The notice, its latest page read here, says the restructuring runs on; how it ended stands on no page that could be read.",
+   "url": "https://posigen.com/",
+   "said": "We are currently undergoing a business restructuring and transitioning customer support services to third party providers. ... During the week of February 16th, 2026"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-03-09: California's Court of Appeal upheld for a second time the state's net billing tariff, which cut what new home solar earns for power sent to the grid.",
+   "url": "https://biologicaldiversity.org/programs/energy-justice/pdfs/Court-of-Appeal-Decision-on-Remand-Net-Energy-Metering.pdf",
+   "said": "Filed 3/9/26 ... After applying that standard here, we again affirm the Decision."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"California's Court of Appeal upheld for a second time the state's net billing tariff, which cut what new home solar earns for power sent to the grid.\" was followed on 2026-06-10: The California Supreme Court refused on 10 June 2026 to hear a further appeal, so the tariff stands.",
+   "url": "https://supreme.courts.ca.gov/sites/default/files/supremecourt/default/documents/conference%20results%20-%20061026%20-%20R.pdf",
+   "said": "Results from the petition conference of 6/10/2026 ... CENTER FOR BIOLOGICAL DIVERSITY v. PUBLIC S296256 A167721 Petition for Review Denied UTILITIES COMMISSION (PACIFIC GAS AND ELECTRIC COMPANY)"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-03-17: New York's attorney general sued the home solar seller Attyx and two of its lenders over sales she puts at nearly USD 275 million.",
+   "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-sues-home-solar-power-company-and-lenders-cheating-new",
+   "said": "March 17, 2026 ... today sued Attyx, formerly known as SUNco, along with its two CEOs and two lending companies it partnered with ... generated nearly $275 million for Attyx in New York alone."
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"New York's attorney general sued the home solar seller Attyx and two of its lenders over sales she puts at nearly USD 275 million.\" is still open as of 2026-03-17: The suit asks the court to stop the sales and cancel the contracts; no later page read here gives a ruling.",
+   "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-sues-home-solar-power-company-and-lenders-cheating-new",
+   "said": "Attorney General James is seeking a court order to stop Attyx's illegal practices, cancel all of Attyx and its lending partners' agreements with consumers, and deliver restitution for those who were defrauded."
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-04-01: Qcells opened a business, Qcells New Homes, that sells panels, batteries and leases straight to the builders of new houses.",
+   "url": "https://www.hanwha.com/newsroom/news/press-releases/qcells-launches-qcells-new-homes-the-residential-building-industrys-only-direct-from-manufacturer-solar-and-storage-partner.do",
+   "said": "April 1, 2026 ... today announced the official launch of Qcells New Homes. This new division will work with homebuilders to integrate onsite, end-to-end clean energy solutions for new residential construction."
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Qcells opened a business, Qcells New Homes, that sells panels, batteries and leases straight to the builders of new houses.\" is done, and nothing later changed it: Qcells opened a business, Qcells New Homes, that sells panels, batteries and leases straight to the builders of new houses.",
+   "url": "https://www.hanwha.com/newsroom/news/press-releases/qcells-launches-qcells-new-homes-the-residential-building-industrys-only-direct-from-manufacturer-solar-and-storage-partner.do",
+   "said": "April 1, 2026 ... today announced the official launch of Qcells New Homes. This new division will work with homebuilders to integrate onsite, end-to-end clean energy solutions for new residential construction."
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-04-08: Palmetto said it had completed a transfer of USD 300 million of investment tax credits to a buyer.",
+   "url": "https://www.prnewswire.com/news/palmetto/",
+   "said": "Apr 08, 2026, 14:43 ET Palmetto Mobilizes $300 Million in ITC Transfers as Corporate Demand for Transferable Clean-Energy Credits Accelerates Palmetto, America's leading consumer energy platform, today announced the completion of its next $300 million Investment Tax Credit (ITC) transfer to"
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"Palmetto said it had completed a transfer of USD 300 million of investment tax credits to a buyer.\" is done, and nothing later changed it: Palmetto said it had completed a transfer of USD 300 million of investment tax credits to a buyer.",
+   "url": "https://www.prnewswire.com/news/palmetto/",
+   "said": "Apr 08, 2026, 14:43 ET Palmetto Mobilizes $300 Million in ITC Transfers as Corporate Demand for Transferable Clean-Energy Credits Accelerates Palmetto, America's leading consumer energy platform, today announced the completion of its next $300 million Investment Tax Credit (ITC) transfer to"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-06-05: The installer SUNation Energy and the solar cell maker Suniva signed an agreement to merge.",
+   "url": "https://www.sec.gov/Archives/edgar/data/22701/000002270126000012/sune-20260930x10q.htm",
+   "said": "On June 5, 2026, the Company entered into an Agreement and Plan of Merger (the \"Merger Agreement\") with SUNation Merger Sub, Inc., a Delaware corporation and a wholly-owned subsidiary of the Company (the \"Merger Sub\"), and Suniva, Inc., a Delaware corporation (\"Suniva\")"
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"The installer SUNation Energy and the solar cell maker Suniva signed an agreement to merge.\" is still open as of 2026-12-08: Not closed: stockholders have yet to vote, and closing is expected in the first quarter of 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/22701/000121390026127734/ea031489501ex99-1.htm",
+   "said": "The merger is expected to close in the first quarter of 2027, subject to approval by SUNation's and Suniva's stockholders, Nasdaq and other regulatory approvals and the satisfaction or waiver of other customary closing conditions."
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-06-06: A federal court in Washington threw out Notice 2025-42, the IRS rule on when a solar project counts as begun, and sent it back to the IRS.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070158/run-20260930.htm",
+   "said": "Notice 2025-42, which provides for beginning of construction rules for wind and solar ... On June 6, 2026, the U.S. District Court for the District of Columbia vacated Notice 2025-42 in its entirety and remanded it to the IRS for further consideration."
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"A federal court in Washington threw out Notice 2025-42, the IRS rule on when a solar project counts as begun, and sent it back to the IRS.\" is still open as of 2026-11-04: The notice was back with the IRS for further consideration, by Sunrun's filing of 4 November 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070158/run-20260930.htm",
+   "said": "vacated Notice 2025-42 in its entirety and remanded it to the IRS for further consideration."
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-07-04: The last day to begin building solar, leased home systems included, and still have four years to finish it for the Section 48E credit passed; what begins later must be in service by the end of 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070158/run-20260930.htm",
+   "said": "requiring construction to have begun prior to July 4, 2026 to maintain the four-year continuity safe-harbor to place a facility in service. Solar facilities that began construction after July 4, 2026 must be placed in service by the end of 2027 to be eligible for Section 48E tax credits."
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"The last day to begin building solar, leased home systems included, and still have four years to finish it for the Section 48E credit passed; what begins later must be in service by the end of 2027.\" is done, and nothing later changed it: The last day to begin building solar, leased home systems included, and still have four years to finish it for the Section 48E credit passed; what begins later must be in service by the end of 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070158/run-20260930.htm",
+   "said": "requiring construction to have begun prior to July 4, 2026 to maintain the four-year continuity safe-harbor to place a facility in service. Solar facilities that began construction after July 4, 2026 must be placed in service by the end of 2027 to be eligible for Section 48E tax credits."
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-07-28: The Federal Communications Commission put foreign-made power inverters on its Covered List, so new foreign models cannot get the approval they need to be sold in the United States.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1419612/000117891326005036/zk2636287.htm",
+   "said": "On July 28, 2026, the FCC updated its \"Covered List,\" maintained under the Secure and Trusted Communications Networks Act, to include certain power inverters produced in foreign countries, which generally prevents covered new inverter models from receiving FCC equipment authorizations required for their importation and sale in the United States."
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"The Federal Communications Commission put foreign-made power inverters on its Covered List, so new foreign models cannot get the approval they need to be sold in the United States.\" was followed on 2026-08-20: The commission narrowed the entry on 20 August 2026, leaving out some foreign-made inverters that qualify for the Section 45X credit.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1419612/000117891326005036/zk2636287.htm",
+   "said": "On August 20, 2026, the FCC modified the Covered List entry for power inverters following an updated national security determination, including to exclude from the applicable restrictions certain foreign-produced power inverters that are eligible for the advanced manufacturing production credit under Section 45X of the Code"
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-08-04: Sunrun priced USD 267 million of notes backed by the leases and power agreements of 37,595 home systems, at 6.28 percent interest.",
+   "url": "https://investors.sunrun.com/news-events/press-releases/detail/377/sunrun-prices-267-million-securitization-of-residential",
+   "said": "SAN FRANCISCO, Aug. 04, 2026 (GLOBE NEWSWIRE) ... The $267 million Class A Notes were marketed in a public asset backed securitization. The Class A Notes were priced with a coupon of 6.28%. ... The notes are backed by a diversified portfolio of 37,595 systems distributed across 42 utility service territories in 13 states."
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"Sunrun priced USD 267 million of notes backed by the leases and power agreements of 37,595 home systems, at 6.28 percent interest.\" is still open as of 2026-08-04: Priced, with closing expected by the end of August 2026; no later page read here records the closing.",
+   "url": "https://investors.sunrun.com/news-events/press-releases/detail/377/sunrun-prices-267-million-securitization-of-residential",
+   "said": "The transaction is expected to close by the end of August."
+  },
+  {
+   "id": "e13",
+   "claim": "on 2026-08-06: The President set minimum import prices on solar materials, USD 0.38 per watt for panels and USD 0.22 per watt for cells, and a 15 percent duty, both from 4 December 2026.",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/08/adjusting-imports-of-polysilicon-and-its-derivatives-into-the-united-states/",
+   "said": "(iii) $0.22 per watt for solar cells; and (iv) $0.38 per watt for solar modules. ... on or after 12:01 a.m. eastern time on December 4, 2026, imports of polysilicon and polysilicon derivatives specified in Annexes I and II to the proclamation shall be subject to the MIP program ... shall be subject to an additional 15 percent ad valorem rate of duty"
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"The President set minimum import prices on solar materials, USD 0.38 per watt for panels and USD 0.22 per watt for cells, and a 15 percent duty, both from 4 December 2026.\" was followed on 2026-12-03: Customs issued its guidance on collecting the duties on 3 December 2026, a day before they began.",
+   "url": "https://www.cbp.gov/trade/remedies",
+   "said": "70580692 12/03/2026 GUIDANCE: Section 232 Duties on Imports of Polysilicon and Polysilicon Derivatives"
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-09-03: SunPower raised USD 26.2 million by selling shares privately, in a round anchored by Foris Ventures, the family office of John Doerr.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026097221/ea030447901ex99-1.htm",
+   "said": "today announced it has raised $26.2 million in an equity private placement round ... The round was anchored by Foris Ventures, the family office of John Doerr, Chairman of venture firm Kleiner-Perkins."
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"SunPower raised USD 26.2 million by selling shares privately, in a round anchored by Foris Ventures, the family office of John Doerr.\" was followed on 2026-12-02: SunPower took a further USD 750,000 from one institutional investor on 2 December 2026, against shares to be issued later.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026128051/ea0314963-8k_sunpower.htm",
+   "said": "On December 2, 2026, SunPower Inc. (the \"Company\") entered into a simple agreement for future equity (the \"SAFE\") with an institutional investor in connection with its investment of $750,000 (the \"Purchase Amount\") in the Company."
+  },
+  {
+   "id": "e15",
+   "claim": "on 2026-09-03: Everlight Solar, a door-to-door seller, settled with Nebraska: USD 200,000 and three years of reports on its sales practices.",
+   "url": "https://ago.nebraska.gov/sites/default/files/doc/everlight.pdf",
+   "said": "September 3, 2026 ... Today, Attorney General Mike Hilgers finalized a settlement with Sunburn Construction, LLC, also known as Everlight Solar. ... report its compliance under the agreement to the Attorney General's Office for three years. ... lump sum payment into the State Settlement Cash Fund of $200,000"
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"Everlight Solar, a door-to-door seller, settled with Nebraska: USD 200,000 and three years of reports on its sales practices.\" is done, and nothing later changed it: Everlight Solar, a door-to-door seller, settled with Nebraska: USD 200,000 and three years of reports on its sales practices.",
+   "url": "https://ago.nebraska.gov/sites/default/files/doc/everlight.pdf",
+   "said": "September 3, 2026 ... Today, Attorney General Mike Hilgers finalized a settlement with Sunburn Construction, LLC, also known as Everlight Solar. ... report its compliance under the agreement to the Attorney General's Office for three years. ... lump sum payment into the State Settlement Cash Fund of $200,000"
+  },
+  {
+   "id": "e16",
+   "claim": "on 2026-09-11: The Commerce Department found that solar cells and panels from India, Indonesia and Laos were dumped and subsidized, with dumping margins of 123.04 percent, 94.36 percent and 65.43 percent.",
+   "url": "https://www.trade.gov/final-affirmative-determinations-antidumping-duty-and-countervailing-duty-investigations-0",
+   "said": "On September 11, 2026, the U.S. Department of Commerce (Commerce) announced its final affirmative determinations in the antidumping duty (AD) and countervailing duty (CVD) investigations of crystalline silicon photovoltaic cells, whether or not assembled into modules (solar cells) from India, Indonesia, and the Lao People's Democratic Republic (Laos). ... All Others 123.04 ... All Others 94.36 ... Laos-Wide Entity 65.43"
+  },
+  {
+   "id": "e16.state",
+   "claim": "the event \"The Commerce Department found that solar cells and panels from India, Indonesia and Laos were dumped and subsidized, with dumping margins of 123.04 percent, 94.36 percent and 65.43 percent.\" was followed on 2026-10-14: The trade commission voted on 14 October 2026 that the imports injure US industry, so duty orders follow.",
+   "url": "https://www.usitc.gov/press_room/news_release/2026/er1014_69351.htm",
+   "said": "October 14, 2026 News Release ... today determined that a U.S. industry is materially injured by reason of imports of crystalline silicon photovoltaic cells, whether or not assembled into modules, from India, Indonesia, and Laos ... As a result of the USITC's affirmative determinations, Commerce will issue antidumping and countervailing duty orders on imports of these products from India, Indonesia, and Laos."
+  },
+  {
+   "id": "e17",
+   "claim": "on 2026-09-30: California's governor signed SB 868, which frees small plug-in solar panels from the utility connection rules for home systems until January 2030.",
+   "url": "https://www.gov.ca.gov/2026/09/30/governor-gavin-newsom-signs-landmark-solar-package-to-unleash-more-clean-energy-in-california/",
+   "said": "Governor Gavin Newsom today signed Assembly Bills 1156 (Wicks) and 550 (Petrie-Norris), and Senate Bill 868 (Wiener). ... Until January 2030, the bill exempts small, portable solar generation devices, plug-in panels that connect to a home through a standard outlet, from the interconnection rules that apply to full-scale residential solar systems."
+  },
+  {
+   "id": "e17.state",
+   "claim": "the event \"California's governor signed SB 868, which frees small plug-in solar panels from the utility connection rules for home systems until January 2030.\" is done, and nothing later changed it: California's governor signed SB 868, which frees small plug-in solar panels from the utility connection rules for home systems until January 2030.",
+   "url": "https://www.gov.ca.gov/2026/09/30/governor-gavin-newsom-signs-landmark-solar-package-to-unleash-more-clean-energy-in-california/",
+   "said": "Governor Gavin Newsom today signed Assembly Bills 1156 (Wicks) and 550 (Petrie-Norris), and Senate Bill 868 (Wiener). ... Until January 2030, the bill exempts small, portable solar generation devices, plug-in panels that connect to a home through a standard outlet, from the interconnection rules that apply to full-scale residential solar systems."
+  },
+  {
+   "id": "e18",
+   "claim": "on 2026-10-02: GoodLeap, which lends for home solar and other home work, closed a USD 389 million securitization, its 26th.",
+   "url": "https://www.prnewswire.com/news/goodleap/",
+   "said": "Oct 02, 2026, 12:00 ET GoodLeap Announces Closing of $389 Million Securitization Bringing the Company's Total to 26 GoodLeap, LLC, America's leading technology for financing and software products to deploy sustainable solutions, announced the closing of GoodLeap"
+  },
+  {
+   "id": "e18.state",
+   "claim": "the event \"GoodLeap, which lends for home solar and other home work, closed a USD 389 million securitization, its 26th.\" is done, and nothing later changed it: GoodLeap, which lends for home solar and other home work, closed a USD 389 million securitization, its 26th.",
+   "url": "https://www.prnewswire.com/news/goodleap/",
+   "said": "Oct 02, 2026, 12:00 ET GoodLeap Announces Closing of $389 Million Securitization Bringing the Company's Total to 26 GoodLeap, LLC, America's leading technology for financing and software products to deploy sustainable solutions, announced the closing of GoodLeap"
+  },
+  {
+   "id": "e19",
+   "claim": "on 2026-10-23: Sunrun agreed to pay Connecticut USD 300,000 and to make good customers misled by its sales agents, to settle a suit the state brought in 2024.",
+   "url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-announces-settlements-with-sunrun-solar-and-others-to-require-consumer-relief",
+   "said": "10/23/2026 ... Attorney General Tong sued SunRun, Elevate, Bright Planet Solar Inc. and salespeople Dakota Grumet and Sierra Howes in July 2024 alleging deceptive, unfair and unlawful sales of solar panel systems ... The settlement requires SunRun to pay $300,000 to the state and forces significant reforms and relief to stop and address fraudulent contracts."
+  },
+  {
+   "id": "e19.state",
+   "claim": "the event \"Sunrun agreed to pay Connecticut USD 300,000 and to make good customers misled by its sales agents, to settle a suit the state brought in 2024.\" is done, and nothing later changed it: Sunrun agreed to pay Connecticut USD 300,000 and to make good customers misled by its sales agents, to settle a suit the state brought in 2024.",
+   "url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-announces-settlements-with-sunrun-solar-and-others-to-require-consumer-relief",
+   "said": "10/23/2026 ... Attorney General Tong sued SunRun, Elevate, Bright Planet Solar Inc. and salespeople Dakota Grumet and Sierra Howes in July 2024 alleging deceptive, unfair and unlawful sales of solar panel systems ... The settlement requires SunRun to pay $300,000 to the state and forces significant reforms and relief to stop and address fraudulent contracts."
+  },
+  {
+   "id": "e20",
+   "claim": "on 2026-10-30: Spruce Power signed a term sheet, not binding, to refinance the debt on three of its groups of home systems, which gave it until 30 January 2027 to repay one loan.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1772720/000162828026073465/spruearningsrelease-9302026.htm",
+   "said": "we met the October 30 milestone by executing a non-binding term sheet for the refinancing of SP1, SP2, and SP3. Meeting this important milestone extended the maturity of the SP1 facility to January 30, 2027."
+  },
+  {
+   "id": "e20.state",
+   "claim": "the event \"Spruce Power signed a term sheet, not binding, to refinance the debt on three of its groups of home systems, which gave it until 30 January 2027 to repay one loan.\" is still open as of 2026-11-12: The refinancing was not signed when Spruce reported on 12 November 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1772720/000162828026073465/spruearningsrelease-9302026.htm",
+   "said": "(November 12, 2026) ... a non-binding term sheet for the refinancing of SP1, SP2, and SP3."
+  },
+  {
+   "id": "e21",
+   "claim": "on 2026-11-20: Enphase Energy said it would cut about 12 percent of its staff, some 320 people.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000112/enph-20261120.htm",
+   "said": "Date of earliest event reported): November 20, 2026 ... affecting approximately 12% of its workforce, or approximately 320 employees"
+  },
+  {
+   "id": "e21.state",
+   "claim": "the event \"Enphase Energy said it would cut about 12 percent of its staff, some 320 people.\" is still open as of 2026-11-20: The cuts were under way, and most are to be done in the first half of 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000112/enph-20261120.htm",
+   "said": "The actions associated with employee restructuring under the Plan are expected to be substantially complete within the first half of 2027"
+  },
+  {
+   "id": "e22",
+   "claim": "on 2026-11-23: Nasdaq told SunPower that it no longer met the listing rules, since its third quarter report was late.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026124574/ea031370901ex99-1.htm",
+   "said": "it received a deficiency notification letter from the Listing Qualifications staff of The Nasdaq Stock Market LLC (\"Nasdaq\") on November 23, 2026 ... because it did not timely file its Quarterly Report on Form 10-Q for the quarter ended September 27, 2026"
+  },
+  {
+   "id": "e22.state",
+   "claim": "the event \"Nasdaq told SunPower that it no longer met the listing rules, since its third quarter report was late.\" is still open as of 2026-11-27: The report was still to be filed, and SunPower had 60 days from the notice to send Nasdaq a plan.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026124574/ea031370901ex99-1.htm",
+   "said": "the Company has 60 calendar days after the Notice to submit a plan to regain compliance with the Listing Rule. ... The Company continues to work diligently to complete its Q3 Form 10-Q."
+  },
+  {
+   "id": "e23",
+   "claim": "on 2026-12-03: The Bipartisan American Affordability and Jobs Act became law; it allows up to USD 20 million a year through 2031 to help towns approve home solar and batteries by software.",
+   "url": "https://investors.sunrun.com/news-events/press-releases/detail/389/sunrun-applauds-enactment-of-the-bipartisan-american",
+   "said": "SAN FRANCISCO, Dec. 03, 2026 ... The second provision, based on U.S. Rep. Susie Lee's SHINE Act, directs the Department of Energy to carry out a program supporting state, local, and Tribal governments adopting automated permitting and inspections for home battery and solar systems. The law authorizes up to $20 million annually for fiscal years 2026 through 2031 to help local governments implement these automated processes"
+  },
+  {
+   "id": "e23.state",
+   "claim": "the event \"The Bipartisan American Affordability and Jobs Act became law; it allows up to USD 20 million a year through 2031 to help towns approve home solar and batteries by software.\" is done, and nothing later changed it: The President signed the act, H.R. 2347, on 3 December 2026.",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+   "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the \"Bipartisan American Affordability and Jobs Act of 2026"
+  },
+  {
+   "id": "e24",
+   "claim": "on 2026-12-03: EnFin, the finance arm of Qcells, and funds run by Oaktree closed a joint venture, Meridian Solar Partners, to buy up to 300 MW of leased home solar and batteries over two years.",
+   "url": "https://us.qcells.com/blog/enfin-closes-residential-solar-financing-platform-with-oaktree-and-credit-agricole-cib/",
+   "said": "San Francisco, CA, December 3, 2026 ... today announced the closing of Meridian Solar Partners, LLC, a new joint venture with funds managed by Oaktree ... Meridian is expected to acquire up to 300MW of residential solar and battery storage systems originated through its nationwide installer network over a two-year period."
+  },
+  {
+   "id": "e24.state",
+   "claim": "the event \"EnFin, the finance arm of Qcells, and funds run by Oaktree closed a joint venture, Meridian Solar Partners, to buy up to 300 MW of leased home solar and batteries over two years.\" is done, and nothing later changed it: EnFin, the finance arm of Qcells, and funds run by Oaktree closed a joint venture, Meridian Solar Partners, to buy up to 300 MW of leased home solar and batteries over two years.",
+   "url": "https://us.qcells.com/blog/enfin-closes-residential-solar-financing-platform-with-oaktree-and-credit-agricole-cib/",
+   "said": "San Francisco, CA, December 3, 2026 ... today announced the closing of Meridian Solar Partners, LLC, a new joint venture with funds managed by Oaktree ... Meridian is expected to acquire up to 300MW of residential solar and battery storage systems originated through its nationwide installer network over a two-year period."
+  },
+  {
+   "id": "e25",
+   "claim": "on 2026-12-08: Nasdaq told Tigo Energy that its shares had closed below USD 1.00 for 30 business days, short of the listing rule.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1855447/000121390026128431/ea0315109-8k_tigo.htm",
+   "said": "On December 8, 2026, Tigo Energy, Inc. (the \"Company\") received a letter from the Listing Qualifications Department of The Nasdaq Stock Market, LLC (\"Nasdaq\"), indicating that, based on the closing bid price for the previous 30 consecutive business days, the listing of the Company's common stock was not in compliance with Nasdaq Listing Rule 5550(a)(2) to maintain a minimum bid price of $1.00 per share (the \"Bid Price Requirement\")"
+  },
+  {
+   "id": "e25.state",
+   "claim": "the event \"Nasdaq told Tigo Energy that its shares had closed below USD 1.00 for 30 business days, short of the listing rule.\" is still open as of 2026-12-08: Tigo has until 7 June 2027 to bring its share price back above the minimum.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1855447/000121390026128431/ea0315109-8k_tigo.htm",
+   "said": "provides a compliance period of 180 calendar days, or until June 7, 2027 (the \"Compliance Date\"), to regain compliance."
+  },
+  {
+   "id": "e26",
+   "claim": "on 2026-12-08: The solar trade group counted 870 MW of home solar installed in the third quarter of 2026, down 24 percent in a year and the least since the third quarter of 2020.",
+   "url": "https://seia.org/research-resources/solar-market-insight-report-q4-2026/",
+   "said": "December 8, 2026 ... The residential segment installed 870 MWdc of solar capacity, declining 24% year-over-year and 14% quarter-over-quarter. ... residential solar experienced its lowest quarter since Q3 2020 as the market continues to adjust to the elimination of the 25D tax credit."
+  },
+  {
+   "id": "e26.state",
+   "claim": "the event \"The solar trade group counted 870 MW of home solar installed in the third quarter of 2026, down 24 percent in a year and the least since the third quarter of 2020.\" is done, and nothing later changed it: The solar trade group counted 870 MW of home solar installed in the third quarter of 2026, down 24 percent in a year and the least since the third quarter of 2020.",
+   "url": "https://seia.org/research-resources/solar-market-insight-report-q4-2026/",
+   "said": "December 8, 2026 ... The residential segment installed 870 MWdc of solar capacity, declining 24% year-over-year and 14% quarter-over-quarter. ... residential solar experienced its lowest quarter since Q3 2020 as the market continues to adjust to the elimination of the 25D tax credit."
+  },
+  {
+   "id": "e27",
+   "claim": "on 2026-12-21: The panel maker Silfab Solar won protection from its creditors in an Ontario court and filed in Delaware too, to sell the business as a going concern with up to USD 50 million of new loans.",
+   "url": "https://silfabsolar.com/silfab-solar-takes-strategic-action-under-ccaa-to-facilitate-sale-transaction/",
+   "said": "December 21, 2026 Expects to conduct court-supervised sale and investment solicitation process, building on positive momentum to identify a buyer for the business as a going concern ... obtained an order from the Ontario Superior Court of Justice (the \"Canadian Court\") granting Silfab protection from creditors under the Companies' Creditors Arrangement Act (\"CCAA\") in Canada to facilitate a sale of the business that will allow for continued operations. ... has commenced chapter 15 proceedings in the United States Bankruptcy Court for the District of Delaware ... agreed to provide up to $50 million in debtor-in-possession (\"DIP\") financing."
+  },
+  {
+   "id": "e27.state",
+   "claim": "the event \"The panel maker Silfab Solar won protection from its creditors in an Ontario court and filed in Delaware too, to sell the business as a going concern with up to USD 50 million of new loans.\" is still open as of 2026-12-21: The court's stay runs to 31 December 2026, and Silfab goes back to it on 30 December for leave to run the sale.",
+   "url": "https://silfabsolar.com/silfab-solar-takes-strategic-action-under-ccaa-to-facilitate-sale-transaction/",
+   "said": "for an initial period up to and including December 31, 2026 ... Silfab will participate in a \"comeback hearing\" before the Canadian Court on December 30, 2026, where the Company will seek, among other things, access to the full amount of its DIP financing, Canadian Court approval of the SISP, and an extension of the stay of proceedings."
+  }
+ ],
+ "series": [
+  {
+   "id": "s1",
+   "claim": "This series measures the niche's own question, and is what its title says: Home solar systems installed a year in California (Berkeley Lab, Tracking the Sun). It counts: Residential solar systems by the year they were installed, in California, counted from the records of state agencies and utilities that Berkeley Lab collects. The last whole year is 2023 and the series ends there for reading: its 2024 row is a partial year (83 systems, against 280,412 in 2023), so the fall it shows in 2024 is missing data, not demand, and nothing in it is after the credit ended. (home solar systems installed a year)",
+   "series": "erw:lbnl_tracking_the_sun|tts:ca_res|systems"
+  },
+  {
+   "id": "s2",
+   "claim": "This series measures the niche's own question, and is what its title says: Median installed price of home solar in California, before incentives (Berkeley Lab, Tracking the Sun). It counts: The middle price of the residential systems of the year in California whose price is recorded: the total installed price over the system's DC size, in USD per kW, not screened by Berkeley Lab's own rules. The last whole year is 2023 and the series ends there for reading: its 2024 row is a partial year (77 priced systems), so the fall it shows in 2024 is missing data, not demand, and nothing in it is after the credit ended. (installed price of home solar per kW)",
+   "series": "erw:lbnl_tracking_the_sun|tts:ca_res|price_median"
+  },
+  {
+   "id": "s3",
+   "claim": "This series measures the niche's own question, and is what its title says: Home solar systems installed a year in Arizona (Berkeley Lab, Tracking the Sun). It counts: Residential solar systems by the year they were installed, in Arizona, counted from the records of state agencies and utilities that Berkeley Lab collects. The last whole year is 2023 and the series ends there for reading: its 2024 row is a partial year (1,832 systems, against 37,869 in 2023), so the fall it shows in 2024 is missing data, not demand, and nothing in it is after the credit ended. (home solar systems installed a year)",
+   "series": "erw:lbnl_tracking_the_sun|tts:az_res|systems"
+  },
+  {
+   "id": "s4",
+   "claim": "This series measures the niche's own question, and is what its title says: Median installed price of home solar in Arizona, before incentives (Berkeley Lab, Tracking the Sun). It counts: The middle price of the residential systems of the year in Arizona whose price is recorded: the total installed price over the system's DC size, in USD per kW, not screened by Berkeley Lab's own rules. The last whole year is 2023 and the series ends there for reading: its 2024 row is a partial year (1,786 priced systems), so the fall it shows in 2024 is missing data, not demand, and nothing in it is after the credit ended. (installed price of home solar per kW)",
+   "series": "erw:lbnl_tracking_the_sun|tts:az_res|price_median"
+  },
+  {
+   "id": "s5",
+   "claim": "This series measures the niche's own question, and is what its title says: Home solar systems installed a year in New York State (Berkeley Lab, Tracking the Sun). It counts: Residential solar systems by the year they were installed, in New York State, counted from the records of state agencies and utilities that Berkeley Lab collects. The last whole year is 2023 and the series ends there for reading: its 2024 row is a partial year (1,714 systems, against 18,174 in 2023), so the fall it shows in 2024 is missing data, not demand, and nothing in it is after the credit ended. (home solar systems installed a year)",
+   "series": "erw:lbnl_tracking_the_sun|tts:ny_res|systems"
+  },
+  {
+   "id": "s6",
+   "claim": "This series measures the niche's own question, and is what its title says: Median installed price of home solar in New York State, before incentives (Berkeley Lab, Tracking the Sun). It counts: The middle price of the residential systems of the year in New York State whose price is recorded: the total installed price over the system's DC size, in USD per kW, not screened by Berkeley Lab's own rules. The last whole year is 2023 and the series ends there for reading: its 2024 row is a partial year (1,695 priced systems), so the fall it shows in 2024 is missing data, not demand, and nothing in it is after the credit ended. (installed price of home solar per kW)",
+   "series": "erw:lbnl_tracking_the_sun|tts:ny_res|price_median"
+  },
+  {
+   "id": "s7",
+   "claim": "This series measures the niche's own question, and is what its title says: Median installed price of home solar in Texas, before incentives (Berkeley Lab, Tracking the Sun). It counts: The middle price of the residential systems of the year in Texas whose price is recorded: the total installed price over the system's DC size, in USD per kW, not screened by Berkeley Lab's own rules. The last whole year is 2023 and the series ends there for reading: its 2024 row is a partial year (433 priced systems), so the fall it shows in 2024 is missing data, not demand, and nothing in it is after the credit ended. (installed price of home solar per kW)",
+   "series": "erw:lbnl_tracking_the_sun|tts:tx_res|price_median"
+  }
+ ]
+}

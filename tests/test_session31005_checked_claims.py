@@ -95,6 +95,33 @@ class Lines(unittest.TestCase):
         self.assertEqual(R.title_direction("Geothermal fell in 2025", s), "US net generation from geothermal rose in 2025")
         self.assertEqual(R.title_direction("Geothermal rose but stayed below its recent high", s), "Geothermal rose but stayed below its recent high")
 
+    def test_the_capital_lead_is_written_from_the_rows(self):
+        rows = [{"date": "2026-12-14", "company": "Alpha", "kind": "Private placement, first part closed, the rest commitments", "amount": "more than 150 million USD", "investors": "Fund A", "sources": ["S1"]},
+                {"date": "2026-05", "company": "Beta", "kind": "Series A", "amount": "7 million USD", "investors": "Fund B", "sources": ["S2"]},
+                {"date": "2026-03-17", "company": "Gamma", "kind": "letters of interest, no loan signed", "amount": "up to 4.2 billion USD", "investors": "Export-Import Bank", "sources": ["S3"]},
+                {"date": "2026-01-05", "company": "Delta", "kind": "federal award", "amount": "900 million USD", "investors": "Department of Energy", "sources": ["S4"]}]
+        got = R.lead_of_rows(rows, lambda *_: None)
+        self.assertIn("The largest private round below is Alpha's: private placement, more than USD 150 million in December 2026, from Fund A.", got["text"])
+        self.assertIn("The largest public award or loan below is Delta's: federal award, USD 900 million in January 2026", got["text"])
+        self.assertNotIn("Gamma", got["text"])
+        self.assertEqual(got["sources"], ["S1", "S4"])
+        self.assertIsNone(R.lead_of_rows([], lambda *_: None))
+
+    def test_a_line_takes_the_checked_day_of_the_event_it_tells(self):
+        r = Sources()
+        i = r.source(U, "t", "", "x")
+        r.sources[U]["checked"] = True
+        r.year_events = [{"date": "2026-03-24", "ids": [i], "what": "Arevon began construction of the Cormorant battery in Daly City."}]
+        self.assertEqual(R.store_event(r, "Arevon began construction of its Cormorant battery.", "2026-03", [i]), "2026-03-24")
+        self.assertEqual(R.store_event(r, "Another company sold a wind farm in Texas.", "2026-03", [i]), "")
+        r.sources[U]["checked"] = False
+        self.assertEqual(R.store_event(r, "Arevon began construction of its Cormorant battery.", "2026-03", [i]), "")
+
+    def test_a_span_drawn_is_no_far_comparison(self):
+        s = {"title": "x", "unit": "MWh", "freq": "P1M", "points": [["2025-11-01", 10.0], ["2026-11-01", 20.0]]}
+        said = "Output was 20 MWh in November 2026, 100% more than a year before and the highest of any month from June 2014 to November 2026."
+        self.assertEqual(R.long_span_lead(said, s, lambda *_: None, "t"), said)
+
     def test_a_passage_is_cut_at_a_word(self):
         r = Sources()
         r.source(U, "t", "", "word " * 200 + "agreement")

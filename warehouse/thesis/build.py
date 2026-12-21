@@ -1047,7 +1047,14 @@ OIL_GAS = re.compile(r"^(gas|oil|lng|pipelines?|petroleum|crude|methane|natural|
 OIL_GAS_TITLE = r"natural gas|crude oil|\boil and gas\b|\bpipeline|petroleum|\bLNG\b|offshore oil|oil and natural gas"
 
 
-def policy_candidates(niche_words):
+# chain 975: words of a niche's name that say nothing of which niche it is (measured on the monitor's 2,261 actions of 21
+# December 2026: public 298, natural gas 99, plants 24 of other fuels, connect 26)
+COMMON_POLICY_WORDS = {"public", "power", "energy", "electric", "electricity", "plant", "plants", "project", "projects", "new", "time", "grid", "gas", "natural", "federal", "tax",
+                       "credit", "after", "from", "that", "the", "where", "goes", "made", "and", "for", "use", "home", "supply", "supplies", "fuel", "production", "year", "leave", "leaving",
+                       "connect", "connecting", "texas", "california", "states", "united", "america", "fast", "market", "markets", "service", "wind", "solar"}
+
+
+def policy_candidates(niche_words, most=40):
     path = os.path.join(TABLE_DIR or ip.OUT_DIR, "policy_actions.csv")
     if not os.path.exists(path):
         return pd.DataFrame()
@@ -1063,7 +1070,7 @@ def policy_candidates(niche_words):
     if not any(OIL_GAS.search(w) for w in niche_words):
         m = m[~m["title"].str.contains(OIL_GAS_TITLE, case=False, regex=True)]
     m = m.assign(sig=pd.to_numeric(m["significance"], errors="coerce").fillna(0)).sort_values("sig", ascending=False)
-    return m.head(40)
+    return m.head(most)
 
 
 def main(argv=None):

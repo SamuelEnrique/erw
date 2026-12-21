@@ -865,7 +865,8 @@ class PublicOfferingNotPrivate(unittest.TestCase):
 
     def test_the_assembly_calls_it(self):
         src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
-        self.assertIn('"capital": {"fact": public_offering_not_private(financings_word(', src)
+        # chain 975: with a checked store the lead is written from the table's own rows; without one, as before
+        self.assertIn('or public_offering_not_private(financings_word(', src)
 
 
 class HeldFigureOutOfTitle(unittest.TestCase):
