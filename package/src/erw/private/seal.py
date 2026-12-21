@@ -117,8 +117,20 @@ PATH_EVENTS = {
 _GENERIC_WRITE = 0x40000000 | 0x10000000   # GENERIC_WRITE, GENERIC_ALL: _winapi.CreateFile's desired access
 _WRITE_FLAGS = os.O_WRONLY | os.O_RDWR | os.O_APPEND | os.O_CREAT | os.O_TRUNC
 
-_state = {"root": None, "installed": False}
+_state = {"root": None, "installed": False, "stops": []}
 _busy = threading.local()   # set while this thread resolves a path: those calls raise audit events of their own
+
+
+def _stopped(message: str) -> PrivateRunLeak:
+    """Write a stop down and hand back its error to raise. A stop that never reaches the run (caught on the way,
+    or raised on another thread) is found in this list when the seal closes."""
+    _state["stops"].append(message)
+    return PrivateRunLeak(message)
+
+
+def stops() -> tuple:
+    """Every call stopped while the open seal (or, with none open, the last one) was open, in order."""
+    return tuple(_state["stops"])
 
 
 def _real(path) -> str:
@@ -152,19 +164,19 @@ def _hook(event: str, args) -> None:
     if root is None or getattr(_busy, "on", False):
         return
     if event in NETWORK_EVENTS:
-        raise PrivateRunLeak(f"a private run is open and the process tried to reach the network ({event}). "
+        raise _stopped(f"a private run is open and the process tried to reach the network ({event}). "
                              "Nothing was sent: the call was stopped first.")
     if event in PROCESS_EVENTS:
-        raise PrivateRunLeak(f"a private run is open and the process tried to start another program ({event}). "
+        raise _stopped(f"a private run is open and the process tried to start another program ({event}). "
                              "It was stopped first.")
     if event in FOREIGN_EVENTS:
-        raise PrivateRunLeak(f"a private run is open and the process tried to call a library outside the interpreter "
+        raise _stopped(f"a private run is open and the process tried to call a library outside the interpreter "
                              f"({event}). It was stopped first: a private run calls none.")
     if event in ELSEWHERE_EVENTS:
-        raise PrivateRunLeak(f"a private run is open and the process tried to write outside its workspace ({event}). "
+        raise _stopped(f"a private run is open and the process tried to write outside its workspace ({event}). "
                              "Nothing was written: the call was stopped first.")
     if event in DATABASE_EVENTS:
-        raise PrivateRunLeak(f"a private run is open and the process tried to open a database ({event}). It was "
+        raise _stopped(f"a private run is open and the process tried to open a database ({event}). It was "
                              "stopped first: a database writes where its own statements say, and a private run "
                              "opens none.")
     if event == "open":
@@ -188,14 +200,14 @@ def _hook(event: str, args) -> None:
     finally:
         _busy.on = False
     if outside:
-        raise PrivateRunLeak(f"a private run is open and the process tried to write outside its workspace ({event}). "
+        raise _stopped(f"a private run is open and the process tried to write outside its workspace ({event}). "
                              "Nothing was written: the call was stopped first. The workspace is the only folder a "
                              "private run writes to.")
 
 
 def _refusal(module: str, name: str):
     def refuse(*_args, **_kwargs):
-        raise PrivateRunLeak(f"a private run is open and the process tried a call that raises no audit event for "
+        raise _stopped(f"a private run is open and the process tried a call that raises no audit event for "
                              f"the seal to read ({module}.{name}). It was stopped first: a private run makes none.")
     return refuse
 
@@ -255,8 +267,13 @@ def is_sealed() -> Optional[str]:
 
 
 @contextmanager
-def sealed(root):
-    """Seal this process to one folder until the block ends: no network, no other program, no write outside it."""
+def sealed(root, strict: bool = True):
+    """Seal this process to one folder until the block ends: no network, no other program, no write outside it.
+
+    strict (as a run opens it): when the block ends with no error although a call was stopped while it was open,
+    the seal raises PrivateRunLeak then. So a run that ends with an answer made no call the seal stopped: a stop
+    caught on the way (by a bare except, by a library that carries on) or raised on another thread still ends the
+    run in a failure. With strict=False the stops are only written down (stops())."""
     real = _real(root)
     if not os.path.isdir(real):
         raise PrivateRunLeak(f"no such folder to seal a private run to: {root}")
@@ -268,6 +285,7 @@ def sealed(root):
     bytecode = sys.dont_write_bytecode
     sys.dont_write_bytecode = True
     held = _shut_past_the_hook()
+    seen = _state["stops"] = []
     _state["root"] = real
     try:
         yield real
@@ -276,3 +294,9 @@ def sealed(root):
         for module, name, value in reversed(held):
             setattr(module, name, value)
         sys.dont_write_bytecode = bytecode
+    if strict and seen:
+        raise PrivateRunLeak(
+            f"a private run came to its end, and {len(seen)} call{'s' if len(seen) != 1 else ''} made while it was "
+            "open had been stopped without the stop reaching the run: it was caught on the way, or it was made on "
+            "another thread, or by other code of the same process. Nothing was sent or written by a stopped call. "
+            f"The run is not kept. The first: {seen[0]}")

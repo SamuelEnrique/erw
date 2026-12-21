@@ -34,7 +34,8 @@ import pandas as pd
 
 from .. import ownfile
 from .run import (PRIVATE_LINE, PUBLIC_COLUMNS, SEALED_LINE, WHOLESALE, PrivateRunRefused, _cell, _made_up_lines,
-                  _money, _private, _public_months, _terms_in_force, _text, _write_csv, intervals_in_month)
+                  _money, _private, _public_months, _terms_in_force, _text, _write_csv, intervals_in_month,
+                  no_folder_from_a_stopped_run)
 from .seal import sealed
 from .workspace import LICENSE, Workspace, now_utc
 
@@ -111,8 +112,9 @@ def run_load(ws: Workspace, label: str, mw: Optional[float] = None, price: Optio
     table. mw, price (USD/MWh), share (percent of the energy): typed for this run, when the terms do not hold them.
     hub: another of the place's hubs than the ERW's main one. Returns {folder, answer, inputs, rows, sums}. Sealed.
     """
-    with sealed(ws.root):
-        return _run_load(ws, label, mw, price, share, hub)
+    with no_folder_from_a_stopped_run(ws):
+        with sealed(ws.root):
+            return _run_load(ws, label, mw, price, share, hub)
 
 
 def _run_load(ws: Workspace, label: str, mw, price, share, hub) -> dict:

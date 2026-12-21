@@ -117,6 +117,7 @@ class Workspace:
         self.private = root / "private"
         self.public = root / "public"
         self.runs = root / "runs"
+        self.made = []   # the run folders this object made, for a run that a stop ends to take away again
 
     def __repr__(self) -> str:
         return f"Workspace({str(self.root)!r})"
@@ -191,4 +192,5 @@ class Workspace:
             n += 1
             folder = self.runs / f"{stamp}_{name}_{n}"
         folder.mkdir(parents=True)
+        self.made.append(folder)
         return folder

@@ -26,6 +26,8 @@ from __future__ import annotations
 
 import csv
 import json
+import shutil
+from contextlib import contextmanager
 from datetime import date, datetime, timedelta, timezone
 from typing import Dict, List, Optional, Tuple
 
@@ -34,7 +36,7 @@ import pandas as pd
 from .. import ownfile
 from . import replication
 from .public import read_public
-from .seal import sealed
+from .seal import PrivateRunLeak, sealed
 from .workspace import LICENSE, MADE_UP_LINE, PrivateWorkspaceRefused, Workspace, now_utc
 
 __all__ = ["run_bills", "run_battery", "PrivateRunRefused", "RETAIL", "SECTORS", "WHOLESALE", "FIELDS",
@@ -273,6 +275,25 @@ def bill_figures(bills: List[Dict], retail: Dict[str, float], wholesale: Dict[st
     return out
 
 
+@contextmanager
+def no_folder_from_a_stopped_run(ws: Workspace):
+    """Around a sealed run: if a stop ends it, also one the seal raises only at its end (a stop that was caught on
+    the way), the folder the run had begun or written is taken away. A reader never finds an answer from a run in
+    which a call was stopped. Only folders this Workspace object made in this run are touched."""
+    already = len(ws.made)
+    try:
+        yield
+    except PrivateRunLeak:
+        for folder in ws.made[already:]:
+            shutil.rmtree(folder, ignore_errors=True)
+        del ws.made[already:]
+        try:
+            ws.log("stopped", "", "", "", "the seal ended a run; nothing of it is kept")
+        except OSError:   # the stop is what the reader must see, not a log that could not be written
+            pass
+        raise
+
+
 def run_bills(ws: Workspace, label: str, sector: str = "RES", hub: Optional[str] = None) -> dict:
     """The reader's bills beside the retail and wholesale prices the ERW holds for the place and the months.
 
@@ -280,8 +301,9 @@ def run_bills(ws: Workspace, label: str, sector: str = "RES", hub: Optional[str]
     of the account. hub: for a place with a public wholesale table, another of its hubs than the ERW's main one.
     Returns {folder, answer, rows, sums}. Sealed: no connection, no write outside the workspace.
     """
-    with sealed(ws.root):
-        return _run_bills(ws, label, sector, hub)
+    with no_folder_from_a_stopped_run(ws):
+        with sealed(ws.root):
+            return _run_bills(ws, label, sector, hub)
 
 
 def _run_bills(ws: Workspace, label: str, sector: str, hub: Optional[str]) -> dict:
@@ -477,8 +499,9 @@ def run_battery(ws: Workspace, label: str, battery_kw: Optional[float] = None, b
     Reads private_<label>_terms and private_<label>_meter. battery_kw, battery_kwh, round_trip (percent): the
     battery asked about, when the terms do not name it. Returns {folder, answer, inputs, figures}. Sealed.
     """
-    with sealed(ws.root):
-        return _run_battery(ws, label, battery_kw, battery_kwh, round_trip)
+    with no_folder_from_a_stopped_run(ws):
+        with sealed(ws.root):
+            return _run_battery(ws, label, battery_kw, battery_kwh, round_trip)
 
 
 def _run_battery(ws: Workspace, label: str, battery_kw, battery_kwh, round_trip) -> dict:

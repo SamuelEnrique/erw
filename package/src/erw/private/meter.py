@@ -32,7 +32,8 @@ from typing import Dict, List, Optional
 from .. import ownfile
 from .public import read_public_rows
 from .run import (PRIVATE_LINE, PUBLIC_COLUMNS, SEALED_LINE, STEP_HOURS, PrivateRunRefused, _made_up_lines, _money,
-                  _private, _text, _write_csv)
+                  _private, _text, _write_csv,
+                  no_folder_from_a_stopped_run)
 from .seal import sealed
 from .workspace import LICENSE, PrivateWorkspaceRefused, Workspace, now_utc
 
@@ -105,8 +106,9 @@ def run_meter(ws: Workspace, label: str, hub: Optional[str] = None) -> dict:
     price table. hub: another of the place's hubs than the ERW's main one. Returns {folder, answer, rows, months,
     sums}. Sealed.
     """
-    with sealed(ws.root):
-        return _run_meter(ws, label, hub)
+    with no_folder_from_a_stopped_run(ws):
+        with sealed(ws.root):
+            return _run_meter(ws, label, hub)
 
 
 def _num(v) -> str:

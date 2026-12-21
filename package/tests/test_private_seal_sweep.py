@@ -212,7 +212,7 @@ def test_inside_a_seal_this_way_of_writing_outside_is_stopped(tmp_path, name):
     cwd = os.getcwd()
     not_here = None
     try:
-        with sealed(ws):
+        with sealed(ws, strict=False):
             try:
                 call()
             except PrivateRunLeak:
@@ -254,7 +254,7 @@ def test_what_the_seal_does_not_stop_is_memory_of_this_machine_and_is_said(tmp_p
 
     ws, out = folders(tmp_path)
     before = picture(out)
-    with sealed(ws):
+    with sealed(ws, strict=False):
         m = mmap.mmap(-1, 16, tagname="erw_private_test_memory")
         m.close()
         r, w = os.pipe()

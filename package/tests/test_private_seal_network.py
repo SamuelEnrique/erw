@@ -278,7 +278,7 @@ def test_inside_a_seal_this_way_of_reaching_another_machine_is_stopped(tmp_path,
     logging.raiseExceptions = False        # a handler that did swallow the stop would then say nothing: it must not
     not_here = None
     try:
-        with sealed(tmp_path):
+        with sealed(tmp_path, strict=False):
             try:
                 call()
             except PrivateRunLeak:
@@ -328,18 +328,18 @@ def test_a_stop_is_not_an_error_that_a_careful_library_swallows(tmp_path, ear):
     reached_the_end = []
     try:
         with pytest.raises(PrivateRunLeak, match="reach the network"):
-            with sealed(tmp_path):
+            with sealed(tmp_path, strict=False):
                 log.error("made-up words")
                 reached_the_end.append(True)                  # a run would write its answer here
         import contextlib
 
         with pytest.raises(PrivateRunLeak):
-            with sealed(tmp_path):
+            with sealed(tmp_path, strict=False):
                 with contextlib.suppress(Exception):
                     socket.create_connection((HOST, ear.port), timeout=1)
                 reached_the_end.append(True)
         with pytest.raises(PrivateRunLeak):
-            with sealed(tmp_path):
+            with sealed(tmp_path, strict=False):
                 try:
                     open(tmp_path.parent / "outside_made_up.txt", "w")
                 except Exception:

@@ -28,6 +28,7 @@ import shutil
 import socket
 import subprocess
 import sys
+import threading
 import urllib.request
 from pathlib import Path
 
@@ -53,7 +54,7 @@ def test_inside_a_seal_the_network_is_stopped_before_anything_is_sent(tmp_path):
     ws = Workspace.create(tmp_path / "ws")
     s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)      # made before the seal: inside it, it reaches nothing
     try:
-        with sealed(ws.root):
+        with sealed(ws.root, strict=False):
             assert is_sealed() is not None
             with pytest.raises(PrivateRunLeak, match="reach the network"):
                 socket.create_connection(("127.0.0.1", 9), timeout=1)
@@ -78,7 +79,7 @@ def test_inside_a_seal_the_network_is_stopped_before_anything_is_sent(tmp_path):
 
 def test_inside_a_seal_no_other_program_is_started(tmp_path):
     ws = Workspace.create(tmp_path / "ws")
-    with sealed(ws.root):
+    with sealed(ws.root, strict=False):
         with pytest.raises(PrivateRunLeak, match="start another program"):
             subprocess.run([sys.executable, "-c", "print(1)"])
         with pytest.raises(PrivateRunLeak, match="start another program"):
@@ -97,7 +98,7 @@ def test_inside_a_seal_nothing_is_written_outside_the_workspace(tmp_path):
     out = tmp_path / "outside"
     out.mkdir()
     frame = pd.DataFrame({"a": [1]})
-    with sealed(ws.root):
+    with sealed(ws.root, strict=False):
         tries = [
             lambda: open(out / "leak.txt", "w"),
             lambda: open(out / "leak.txt", "a"),
@@ -135,7 +136,7 @@ def test_a_link_out_of_the_workspace_does_not_fool_the_seal(tmp_path):
         os.symlink(out, ws.runs / "door", target_is_directory=True)
     except (OSError, NotImplementedError):
         pytest.skip("this account may not make a symbolic link")
-    with sealed(ws.root):
+    with sealed(ws.root, strict=False):
         with pytest.raises(PrivateRunLeak, match="write outside its workspace"):
             open(ws.runs / "door" / "leak.txt", "w")
     assert list(out.iterdir()) == []
@@ -149,7 +150,7 @@ def test_a_junction_out_of_the_workspace_does_not_fool_the_seal(tmp_path):
     out = tmp_path / "outside"
     out.mkdir()
     _winapi.CreateJunction(str(out), str(ws.runs / "door"))
-    with sealed(ws.root):
+    with sealed(ws.root, strict=False):
         with pytest.raises(PrivateRunLeak, match="write outside its workspace"):
             open(ws.runs / "door" / "leak.txt", "w")
         with pytest.raises(PrivateRunLeak, match="write outside its workspace"):
@@ -163,7 +164,7 @@ def test_inside_a_seal_no_library_is_called_past_the_interpreter(tmp_path):
     import ctypes
     ws = Workspace.create(tmp_path / "ws")
     found_before = ctypes.pythonapi.Py_IsInitialized
-    with sealed(ws.root):
+    with sealed(ws.root, strict=False):
         with pytest.raises(PrivateRunLeak, match="outside the interpreter"):
             found_before()
         with pytest.raises(PrivateRunLeak, match="outside the interpreter"):
@@ -179,7 +180,7 @@ def test_inside_a_seal_nothing_is_written_to_the_registry(tmp_path):
     ws = Workspace.create(tmp_path / "ws")
     name = r"Software\erw_private_test_never_made"
     try:
-        with sealed(ws.root):
+        with sealed(ws.root, strict=False):
             with pytest.raises(PrivateRunLeak, match="write outside its workspace"):
                 winreg.CreateKey(winreg.HKEY_CURRENT_USER, name)
         with pytest.raises(FileNotFoundError):
@@ -224,7 +225,7 @@ def test_a_loop_made_before_the_seal_cannot_connect_a_new_socket_inside_it(tmp_p
         writer.close()
 
     try:
-        with sealed(tmp_path):
+        with sealed(tmp_path, strict=False):
             with pytest.raises(PrivateRunLeak, match="reach the network"):
                 loop.run_until_complete(leak())
             with pytest.raises(PrivateRunLeak, match="reach the network"):
@@ -251,7 +252,7 @@ def test_inside_a_seal_no_pipe_or_socket_is_reached_through_windows_overlapped_c
     on[0] = False
     assert seen == []                # the reason for the refusal below: the call raises no audit event to stop it by
     held = {n: getattr(_overlapped, n) for n in ("ConnectPipe", "Overlapped", "WSAConnect", "BindLocal")}
-    with sealed(tmp_path):
+    with sealed(tmp_path, strict=False):
         with pytest.raises(PrivateRunLeak, match=r"raises no audit event for the seal to read \(_overlapped\."):
             _overlapped.ConnectPipe(name)
         one = _overlapped.Overlapped(0)            # the object of one operation: it may read, and nothing else
@@ -267,7 +268,7 @@ def test_inside_a_seal_no_pipe_or_socket_is_reached_through_windows_overlapped_c
     assert {n: getattr(_overlapped, n) for n in held} == held  # put back when the seal closes
     assert callable(one.ConnectEx)                             # and an object made inside it refuses nothing after
     with pytest.raises(RuntimeError):
-        with sealed(tmp_path):
+        with sealed(tmp_path, strict=False):
             raise RuntimeError("the run failed")
     assert {n: getattr(_overlapped, n) for n in held} == held  # and when the run fails
 
@@ -289,13 +290,13 @@ def test_a_call_that_raises_no_audit_event_is_replaced_by_a_refusal_while_a_seal
     real = fake.write_out
     ws = tmp_path / "ws"
     ws.mkdir()
-    with sealed(ws):
+    with sealed(ws, strict=False):
         with pytest.raises(PrivateRunLeak, match=r"\(erw_private_test_made_up_module.write_out\)"):
             fake.write_out()
         assert fake.harmless() == "read only"
     assert fake.write_out is real and not outside.exists()
     with pytest.raises(RuntimeError):
-        with sealed(ws):
+        with sealed(ws, strict=False):
             raise RuntimeError("the run failed")
     assert fake.write_out is real                             # put back when the run fails, too
     # this system's own: a database of dbm is refused by its name, before any file is made
@@ -303,7 +304,7 @@ def test_a_call_that_raises_no_audit_event_is_replaced_by_a_refusal_while_a_seal
     import shelve
 
     opened = dbm.open
-    with sealed(ws):
+    with sealed(ws, strict=False):
         with pytest.raises(PrivateRunLeak, match=r"\(dbm.open\)"):
             dbm.open(str(tmp_path / "db"), "c")
         with pytest.raises(PrivateRunLeak, match=r"\(dbm.open\)"):
@@ -331,7 +332,7 @@ def test_inside_a_seal_no_database_is_opened_even_in_the_workspace(tmp_path):
     conn.close()
     assert outside.is_file()
     outside.unlink()
-    with sealed(ws):
+    with sealed(ws, strict=False):
         for target in (ws / "inside.db", ws / "new.db", outside, ":memory:"):
             with pytest.raises(PrivateRunLeak, match="open a database"):
                 sqlite3.connect(str(target))
@@ -340,9 +341,9 @@ def test_inside_a_seal_no_database_is_opened_even_in_the_workspace(tmp_path):
 
 def test_one_seal_at_a_time_and_only_on_a_folder(tmp_path):
     ws = Workspace.create(tmp_path / "ws")
-    with sealed(ws.root):
+    with sealed(ws.root, strict=False):
         with pytest.raises(PrivateRunLeak, match="already open"):
-            with sealed(ws.root):
+            with sealed(ws.root, strict=False):
                 pass
     with pytest.raises(PrivateRunLeak, match="no such folder"):
         with sealed(tmp_path / "nowhere"):
@@ -354,7 +355,7 @@ def test_the_seal_closes_when_the_run_fails(tmp_path):
     ws = Workspace.create(tmp_path / "ws")
     bytecode = sys.dont_write_bytecode
     with pytest.raises(ZeroDivisionError):
-        with sealed(ws.root):
+        with sealed(ws.root, strict=False):
             1 / 0
     assert is_sealed() is None and sys.dont_write_bytecode is bytecode
     (tmp_path / "free.txt").write_text("x", encoding="utf-8")
@@ -434,7 +435,7 @@ def test_the_whole_private_path_opens_no_socket_and_writes_only_in_the_workspace
         # the replication files, run in this process under both walls: no socket, nothing written anywhere
         for folder in (bills["folder"], battery["folder"]):
             before = sorted(p.name for p in Path(folder).iterdir())
-            with sealed(ws.root):
+            with sealed(ws.root, strict=False):
                 with pytest.raises(SystemExit) as done:
                     runpy.run_path(str(Path(folder) / "replicate.py"), run_name="__main__")
             assert done.value.code == 0
@@ -557,7 +558,7 @@ def test_a_table_the_backend_cannot_give_is_a_refusal_in_words(tmp_path, monkeyp
 def test_pull_refuses_inside_a_seal_and_refuses_a_private_table_as_a_public_one(tmp_path, monkeypatch):
     ws = filled(tmp_path)
     asked = fake_erw(monkeypatch)
-    with sealed(ws.root):
+    with sealed(ws.root, strict=False):
         with pytest.raises(PrivateWorkspaceRefused, match="a private run is open"):
             pull(ws, "fixture_all_prices")
     assert asked == []
@@ -634,3 +635,100 @@ def test_nothing_of_the_workspace_reaches_the_repository(tmp_path):
     after = {p for p in (here / "package").rglob("*") if p.is_file() and "__pycache__" not in p.parts}
     assert after == before
     assert "private:home" in every_text(ws.root)
+
+
+# ------------------------------------------------- a stop that never reaches the run (session 24013, chain 915)
+
+def test_a_stop_caught_on_the_way_still_ends_the_seal_in_a_failure(tmp_path):
+    """A stop is raised where the call is made. Code between there and the run can catch it (a bare except, a
+    library that carries on): the seal writes every stop down and, as a run opens it, raises when it closes."""
+    from erw.private.seal import stops
+
+    with pytest.raises(PrivateRunLeak, match="without the stop reaching the run") as caught:
+        with sealed(tmp_path):
+            try:
+                socket.getaddrinfo("localhost", 80)
+            except BaseException:  # noqa: B036  (the careless catch this test is about)
+                pass
+    assert "socket.getaddrinfo" in str(caught.value) and "1 call made" in str(caught.value)
+    assert is_sealed() is None and len(stops()) == 1
+    with sealed(tmp_path):                      # the next seal starts with nothing written down, and ends in peace
+        assert stops() == ()
+        (tmp_path / "made_up.txt").write_text("made up", encoding="utf-8")
+    with sealed(tmp_path, strict=False):        # a caller that means to catch a stop says so
+        with pytest.raises(PrivateRunLeak):
+            socket.getaddrinfo("localhost", 80)
+    assert len(stops()) == 1 and is_sealed() is None
+
+
+@pytest.mark.filterwarnings("ignore::pytest.PytestUnhandledThreadExceptionWarning")
+def test_a_stop_on_another_thread_ends_the_seal_in_a_failure(tmp_path):
+    """A stop raised on another thread ends that thread, not the run: the write is stopped, and the run would go
+    on to its answer. The seal raises when it closes."""
+    ws, out = tmp_path / "ws", tmp_path / "outside"
+    ws.mkdir()
+    out.mkdir()
+    said = []
+    hook = threading.excepthook
+    threading.excepthook = lambda args: said.append(args.exc_type)   # keep the thread's own complaint off the screen
+    try:
+        with pytest.raises(PrivateRunLeak, match=r"(?s)without the stop reaching the run.*write outside its workspace"):
+            with sealed(ws):
+                thread = threading.Thread(target=lambda: open(out / "made_up.txt", "w"))
+                thread.start()
+                thread.join()
+    finally:
+        threading.excepthook = hook
+    assert said == [PrivateRunLeak] and list(out.iterdir()) == [] and is_sealed() is None
+
+
+@pytest.mark.parametrize("tried", [
+    lambda out: socket.create_connection(("127.0.0.1", 9), timeout=1),
+    lambda out: open(out / "bills_copy.csv", "w"),
+    lambda out: subprocess.run(["curl", "http://example.invalid"]),
+])
+def test_a_run_in_which_a_stop_was_swallowed_fails_and_keeps_no_answer(tmp_path, monkeypatch, tried):
+    """The run's arithmetic is replaced by one that tries to leak and swallows the stop. The run goes on, writes its
+    answer, and the seal fails it at its end: the folder it wrote is taken away, and the log says a run was ended."""
+    ws = filled(tmp_path)
+    out = tmp_path / "outside"
+    out.mkdir()
+    real = run_module.bill_figures
+
+    def careless(bills, retail, wholesale):
+        try:
+            tried(out)
+        except BaseException:  # noqa: B036
+            pass
+        return real(bills, retail, wholesale)
+
+    monkeypatch.setattr(run_module, "bill_figures", careless)
+    with pytest.raises(PrivateRunLeak, match="without the stop reaching the run"):
+        run_bills(ws, "home")
+    assert list(out.iterdir()) == [] and is_sealed() is None
+    assert list(ws.runs.iterdir()) == []        # the answer it had written is not kept
+    log = (ws.root / "log.csv").read_text(encoding="utf-8")
+    assert "stopped" in log and "the seal ended a run" in log
+    monkeypatch.setattr(run_module, "bill_figures", real)
+    done = run_bills(ws, "home")                # the same run with nothing stopped is kept
+    assert Path(done["folder"]).is_dir() and len(list(ws.runs.iterdir())) == 1
+
+
+def test_the_runs_on_the_example_files_stop_nothing(tmp_path):
+    """What the rule above rests on: a run of the package itself makes no call the seal stops, not one that is
+    caught on the way either. Each run is made (or refused, where this workspace lacks one of its tables: a refusal
+    is reached inside the seal too), and the seal's own list of stops is empty after it. The load run and the meter
+    run are made in full, in a seal that would fail them, by test_private_load.py and test_private_meter.py."""
+    from erw.private import run_load, run_meter
+    from erw.private.run import PrivateRunRefused
+    from erw.private.seal import stops
+
+    ws = filled(tmp_path)
+    made, refused = [], []
+    for run in (run_bills, run_battery, run_load, run_meter):
+        try:
+            made.append(run(ws, "home"))
+        except (PrivateRunRefused, PrivateWorkspaceRefused):
+            refused.append(run.__name__)
+        assert stops() == (), (run.__name__, stops())
+    assert len(made) >= 1 and "run_bills" not in refused, refused
