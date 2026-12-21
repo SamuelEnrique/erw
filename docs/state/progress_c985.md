@@ -24,3 +24,9 @@ copy `site/.env.local` from the main checkout, `npm ci` in `site/`, and go on fr
 - 21:50 UTC (s33000): Part B. NVIDIA SkillSpector does not install here: its YARA part has no build for Python 3.14, there
   is no compiler, and Windows Application Control refuses the Python 3.13 it could use. So every file is read instead, by
   three readers. genjutsu is left out: its condition was a clean scan, and it cannot be scanned here.
+- 21:56 UTC (s33000): Part B installed on the branch: `hallmark` (the ERW wrapper: audit and polish only), `unslop-anything`, four of
+  emilkowalski/skills, four of gsap-skills (words only, the library is not installed). `docs/tooling.md` has the table and what
+  was left out; the three records are in `docs/state/c985/skills/`.
+- 21:52 UTC (s33000): Part A. A local production build with every page open (an uncommitted switch in `site/lib/release.ts`, kept
+  from git by `skip-worktree`), read with no cookie, so the audit sees what a stranger would; the model key and the service key
+  are blank in this worktree, and the usage counter is blocked in the audit browser.
