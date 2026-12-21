@@ -821,7 +821,7 @@ def file_catalog(path=CATALOG_FILE):
 
 # The tables of US publishers, by the first word of the table's name (the coverage file holds no country). A table not
 # named here is offered after them when the run's geography is the United States or not given.
-US_PREFIXES = {"eia", "eia930", "eia861", "eia860", "eia860m", "eia923", "eia411", "eia861m", "ercot", "caiso", "nyiso", "isone", "spp", "pjm",
+US_PREFIXES = {"home", "eia", "eia930", "eia861", "eia860", "eia860m", "eia923", "eia411", "eia861m", "ercot", "caiso", "nyiso", "isone", "spp", "pjm",
                "miso", "ferc", "ferc714", "epa", "egrid", "lbnl", "nrc", "census", "ornl", "doe", "usgs", "usbr", "onrr", "boem", "bsee", "afdc",
                "frb", "wapa", "bpa", "cftc", "msha", "blm", "carb", "cec", "noaa", "nrel", "nlr", "usace", "usaspending", "uswtdb", "uspvdb",
                "usdm", "treasury", "fhwa", "fema", "irs", "hifld", "rggi", "rrc", "texas", "nhc", "ntd", "wfigs", "nrcs", "dbedt"}

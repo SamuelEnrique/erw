@@ -1,5 +1,5 @@
 {
- "question": "How many home solar systems are installed a year, and what does one cost per kW before any tax credit?",
+ "question": "How many US homes add solar in a year, in the country and in its largest states, up to the last year of the homeowner's own credit?",
  "names": [
   "residential solar",
   "rooftop solar for homes",
@@ -34,53 +34,31 @@
  ],
  "series": [
   {
-   "id": "erw:lbnl_tracking_the_sun|tts:ca_res|systems",
-   "title": "Home solar systems installed a year in California (Berkeley Lab, Tracking the Sun)",
-   "measure": "home solar systems installed a year",
-   "what": "Residential solar systems by the year they were installed, in California, counted from the records of state agencies and utilities that Berkeley Lab collects. The last whole year is 2023 and the series ends there for reading: its 2024 row is a partial year (83 systems, against 280,412 in 2023), so the fall it shows in 2024 is missing data, not demand, and nothing in it is after the credit ended."
+   "id": "erw:home_solar_net_metering_annual|home_solar:US|systems_added",
+   "title": "Homes that added solar in the year, net, United States (EIA, net metering)",
+   "measure": "homes that add solar in a year",
+   "what": "US homes with solar panels on net metering added in the year, from what utilities report to EIA on Form EIA-861. The count is the change from the end of the year before, so homes that left net metering are taken off, and a home whose utility does not offer or report net metering is not in it. The credit for homeowners (Section 25D) ended for spending after 31 December 2025: every year drawn is before that end."
   },
   {
-   "id": "erw:lbnl_tracking_the_sun|tts:ca_res|price_median",
-   "title": "Median installed price of home solar in California, before incentives (Berkeley Lab, Tracking the Sun)",
-   "measure": "installed price of home solar per kW",
-   "what": "The middle price of the residential systems of the year in California whose price is recorded: the total installed price over the system's DC size, in USD per kW, not screened by Berkeley Lab's own rules. The last whole year is 2023 and the series ends there for reading: its 2024 row is a partial year (77 priced systems), so the fall it shows in 2024 is missing data, not demand, and nothing in it is after the credit ended."
+   "id": "erw:home_solar_net_metering_annual|home_solar:US-CA|systems_added",
+   "title": "Homes that added solar in the year, net, California (EIA, net metering)",
+   "measure": "homes that add solar in a year",
+   "what": "California homes with solar panels on net metering added in the year, from what utilities report to EIA on Form EIA-861; California is the state that adds the most in every year drawn. The count is the change from the end of the year before, so homes that left net metering are taken off, and a home whose utility does not offer or report net metering is not in it. The credit for homeowners (Section 25D) ended for spending after 31 December 2025: every year drawn is before that end."
   },
   {
-   "id": "erw:lbnl_tracking_the_sun|tts:az_res|systems",
-   "title": "Home solar systems installed a year in Arizona (Berkeley Lab, Tracking the Sun)",
-   "measure": "home solar systems installed a year",
-   "what": "Residential solar systems by the year they were installed, in Arizona, counted from the records of state agencies and utilities that Berkeley Lab collects. The last whole year is 2023 and the series ends there for reading: its 2024 row is a partial year (1,832 systems, against 37,869 in 2023), so the fall it shows in 2024 is missing data, not demand, and nothing in it is after the credit ended."
+   "id": "erw:home_solar_net_metering_annual|home_solar:US-FL|systems_added",
+   "title": "Homes that added solar in the year, net, Florida (EIA, net metering)",
+   "measure": "homes that add solar in a year",
+   "what": "Florida homes with solar panels on net metering added in the year, from what utilities report to EIA on Form EIA-861. The count is the change from the end of the year before, so homes that left net metering are taken off, and a home whose utility does not offer or report net metering is not in it. The credit for homeowners (Section 25D) ended for spending after 31 December 2025: every year drawn is before that end."
   },
   {
-   "id": "erw:lbnl_tracking_the_sun|tts:az_res|price_median",
-   "title": "Median installed price of home solar in Arizona, before incentives (Berkeley Lab, Tracking the Sun)",
-   "measure": "installed price of home solar per kW",
-   "what": "The middle price of the residential systems of the year in Arizona whose price is recorded: the total installed price over the system's DC size, in USD per kW, not screened by Berkeley Lab's own rules. The last whole year is 2023 and the series ends there for reading: its 2024 row is a partial year (1,786 priced systems), so the fall it shows in 2024 is missing data, not demand, and nothing in it is after the credit ended."
-  },
-  {
-   "id": "erw:lbnl_tracking_the_sun|tts:ny_res|systems",
-   "title": "Home solar systems installed a year in New York State (Berkeley Lab, Tracking the Sun)",
-   "measure": "home solar systems installed a year",
-   "what": "Residential solar systems by the year they were installed, in New York State, counted from the records of state agencies and utilities that Berkeley Lab collects. The last whole year is 2023 and the series ends there for reading: its 2024 row is a partial year (1,714 systems, against 18,174 in 2023), so the fall it shows in 2024 is missing data, not demand, and nothing in it is after the credit ended."
-  },
-  {
-   "id": "erw:lbnl_tracking_the_sun|tts:ny_res|price_median",
-   "title": "Median installed price of home solar in New York State, before incentives (Berkeley Lab, Tracking the Sun)",
-   "measure": "installed price of home solar per kW",
-   "what": "The middle price of the residential systems of the year in New York State whose price is recorded: the total installed price over the system's DC size, in USD per kW, not screened by Berkeley Lab's own rules. The last whole year is 2023 and the series ends there for reading: its 2024 row is a partial year (1,695 priced systems), so the fall it shows in 2024 is missing data, not demand, and nothing in it is after the credit ended."
-  },
-  {
-   "id": "erw:lbnl_tracking_the_sun|tts:tx_res|price_median",
-   "title": "Median installed price of home solar in Texas, before incentives (Berkeley Lab, Tracking the Sun)",
-   "measure": "installed price of home solar per kW",
-   "what": "The middle price of the residential systems of the year in Texas whose price is recorded: the total installed price over the system's DC size, in USD per kW, not screened by Berkeley Lab's own rules. The last whole year is 2023 and the series ends there for reading: its 2024 row is a partial year (433 priced systems), so the fall it shows in 2024 is missing data, not demand, and nothing in it is after the credit ended."
+   "id": "erw:home_solar_net_metering_annual|home_solar:US|systems",
+   "title": "Homes with solar at the end of the year, United States (EIA, net metering)",
+   "measure": "homes with solar at the end of a year",
+   "what": "US homes with solar panels on net metering at the end of the year, from what utilities report to EIA on Form EIA-861: the installed base that installers, lessors and service companies serve. A home whose utility does not offer or report net metering is not in it."
   }
  ],
  "near": [
-  {
-   "id": "erw:state_generation_mix_monthly|eia:US|net_generation_solar_mwh",
-   "what": "The month's US net generation of electricity from solar at power plants, from EIA's survey of plants: far wider than homes, whose rooftop output it does not single out."
-  },
   {
    "id": "erw:eia_primary_energy_monthly|eia:SOTCBUS|consumption_production",
    "what": "US solar energy produced and used in the month, all sectors: solar electricity and solar heat together, homes not singled out."
