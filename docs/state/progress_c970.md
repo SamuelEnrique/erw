@@ -56,3 +56,8 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   About 12 of Sunday's 15 hours were these steps. The next nightly run shows the true gain.
 - 22:29 **Part D built** on the same branch: AF10, AF11, AF13, AF14 and AF15, as Part 2 decided; Alberta's megawatts are
   the sum of a request's phases (the table is rebuilt after the landing, under the data lock).
+- 22:35 The trial rebuild of `large_load_waits` with phases summed, from the saved copies: 2 size classes move, 16
+  megawatt figures change, nothing else. The table itself is rebuilt after landing 2, under the data lock.
+- 22:36 **Row C980-3 mended** (landing 2): the held check now reads `analysis_internal/` and `runs/`. It found rows of the
+  large-load table in 592 files already on main, all from SEC filings (the review's question 1).
+- 22:36 Landing 3 waits on `wip/c970-land3`: the home page says the Digest is paused.
