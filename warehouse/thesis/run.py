@@ -1998,6 +1998,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     r.year_events = offered
     n_events = max(12, min(28, sum(1 for y in offered if y.get("rank") == 1)))      # chain 975
     comp_block, r.store_rows = st_.notes(r, store_list) if store_list else ("", [])
+    r.store_key = str((store_list or {}).get("key") or "")
     st_.newest(r.store_rows, offered, tb.corp_keys)
     if store_list:
         log(f"  the niche's store: {len(r.store_rows)} of {len(store_list['companies'])} companies hold a checked cell; they head the notes")
@@ -2684,6 +2685,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
              "series_requests": count.n, "write": w, "policy": chosen, "company_search": COMPANY_SEARCH,
              "scope_check": getattr(r, "scope_record", None) or {}, "status_pass": getattr(r, "status_found", None) or {},
              "fit": {k: fit.get(k) for k in ("key", "name", "how", "question", "ok")} | {"drawable": [f["id"] for f in fit["drawable"]], "fits": [f["id"] for f in fit["fits"]]}}
+    state["store_key"] = r.store_key
     state["store_rows"] = r.store_rows      # chain 975: the checked companies, by this run's own source ids
     if events_from:      # chain 845: the events offered, by this run's own source ids, for a later assembly with no model
         state["year_events"], state["events_from"] = r.year_events, str(events_from)      # not "offered": the series pick reuses that name
@@ -3556,6 +3558,45 @@ def says_gaps(text, s, log, where):
     if not lost or len(lost) > 4:
         return text
     add = "The publisher gives no value for " + (lost[0] if len(lost) == 1 else ", ".join(lost[:-1]) + " or " + lost[-1]) + "."
+    log(f"    {where}: {add}")
+    return text.rstrip() + " " + add
+
+
+def says_open(text, s, log, where):
+    """Chain 975 (both queue readers: "a smaller share reached operation", where a fifth of the later year's capacity had
+    neither left nor started): a share of the requests of one year says how much of that year is still undecided."""
+    m = re.search(r"queue_outcomes_annual\|([^|]+)\|cohort_(operating|withdrawn)_mw_pct$", str(s.get("id")))
+    if not m or not text:
+        return text
+    try:
+        d = sr.table_now("queue_outcomes_annual")
+        last = str(s["points"][-1][0])[:4]
+        got = d[(d["entity"] == m.group(1)) & (d["ts_utc"].astype(str).str[:4] == last)]
+        pick = {v: float(x) for v, x in zip(got["variable"], got["value"])}
+        left = 100 - pick["cohort_operating_mw_pct"] - pick["cohort_withdrawn_mw_pct"]
+    except Exception as exc:      # a table not at hand: the Fact stands as it is
+        log(f"    {where}: the share still undecided was not read ({type(exc).__name__})")
+        return text
+    if left < 2 or re.search(r"\bneither\b", text):
+        return text
+    add = f"Another {left:.1f}% of the {last} MW had neither withdrawn nor begun operating by then, so the share can still rise."
+    log(f"    {where}: {add}")
+    return text.rstrip() + " " + add
+
+
+def says_high(text, s, log, where):
+    """Chain 975 (both queue readers: a share that "rose" on two of its lowest years, under a chart that falls from 92% to 70%):
+    a yearly series far from its highest value, whose Fact names no high, says it."""
+    pts = [(str(p[0])[:4], p[1]) for p in s.get("points") or [] if p[1] is not None]
+    if len(pts) < 8 or str(s.get("freq", "")).lower() not in ("p1y", "annual", "a", "yearly") or not text or re.search(r"\b(?:high(?:est)?|peak|most|record)\b", text, re.I):
+        return text
+    y, top = max(pts, key=lambda p: p[1])
+    if y == pts[-1][0] or not pts[-1][1] or pts[-1][1] > 0.85 * top or pts[-1][1] <= 0:
+        return text
+    pct = clean(s["unit"]).lower() in ("pct", "percent", "%")
+    num = f"{top:,.1f}%" if pct else f"{top:,.0f}" if top >= 100 else f"{top:,.2f}"
+    unit = "" if pct or clean(s["unit"]).lower() in ("count", "number", "unit not stated") else " " + clean(s["unit"]).replace("_", " ")
+    add = f"The highest value from {pts[0][0]} on was {num}{unit}, for {y}."
     log(f"    {where}: {add}")
     return text.rstrip() + " " + add
 
@@ -4658,6 +4699,8 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             said = high_inside_year(said, s, log, f"trend {n} fact")      # chain 930 (C110)
             said = window_edge(said, s, log, f"trend {n} fact")
             said = says_gaps(said, s, log, f"trend {n} fact")
+            said = says_open(said, s, log, f"trend {n} fact")
+            said = says_high(said, s, log, f"trend {n} fact")
         if s and said:
             said = f"{said} {other_figure(r, s, ids, log, f'trend {n} fact')}".strip()
         fact = {"text": said or "not confirmed", "sources": ids}
@@ -4704,6 +4747,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
                 still = f"{head_} {still}".strip() if head_ else still
                 if still != item["fact"]["text"]:
                     item["fact"] = dict(item["fact"], text=still or "not confirmed")
+    trends = st_.tell_later(trends, st_.later_figures((getattr(r, "store_key", "") or "")), getattr(r, "year_events", None) or [], {x["id"] for x in r.sources.values() if x.get("checked")}, log)
     log(f"  the literal-number check: {checked['facts']} trend facts, {checked['unconfirmed']} written with a sentence holding a number no source holds (cut)")
     r.checked = checked
     # session 14500 (the owner's bar: every trend has a real number, a chart from a real series and its source): when at
@@ -5660,10 +5704,15 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
               # standing, the cut at 14 left out events the report's own Policy and Risks name): at most 20
               "changed": ev.keep_first_rank(changed, r.year_events, YEAR_MOST, rounds, weighty) if getattr(r, "year_events", None) else changed[:10]}
     told_twice = sentences(timing["text"]["text"]) if owned and timing["evidence"] else []
-    if told_twice and all(max(sy_.share(e["text"], t_) for e in timing["evidence"]) >= 0.6 for t_ in told_twice):
-        # chain 975 (geothermal, EV and pellets: the stage's paragraph said again in the evidence under it, nearly word for word)
-        log(f"    timing: its {len(told_twice)} sentence(s) are told by the evidence under them; the stage stands with the evidence alone")
-        timing["text"] = {"text": "", "sources": []}
+    if told_twice:
+        # chain 975 (geothermal, EV and pellets: the stage's paragraph said again in the evidence under it, nearly word for
+        # word; and both queue readers of a bare "Stage: its parts stand at different stages."): the paragraph stays, and the
+        # evidence under it keeps only what it does not say
+        more = [e for e in timing["evidence"] if max(sy_.share(e["text"], t_) for t_ in told_twice) < 0.6]
+        if len(more) < len(timing["evidence"]):
+            log(f"    timing: {len(timing['evidence']) - len(more)} line(s) of evidence say what the stage's paragraph says; left out")
+            timing["text"]["sources"] = list(dict.fromkeys([*timing["text"].get("sources", []), *(i for e in timing["evidence"] if e not in more for i in e["sources"])]))
+            timing["evidence"] = more
     if getattr(r, "year_events", None) and len(changed) > YEAR_MOST:
         log(f"    last twelve months: {len(changed)} lines stand, the {YEAR_MOST} of most weight are listed")
         listed_ = {(x["date"], x["text"]["text"]) for x in timing["changed"]}
@@ -5755,7 +5804,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             and not any((by_src.get(i) or {}).get("checked") or tb.established((by_src.get(i) or {}).get("url")) for i in timing["text"].get("sources") or []):
         log(f"    timing: its line's figures stand on no page a reader knows; not written: {timing['text']['text'][:100]!r}")
         timing["text"] = {"text": "", "sources": []}
-    if (not clean(timing["text"].get("text", "") if isinstance(timing["text"], dict) else "") and changed) and not (owned and timing["evidence"]):
+    if (not clean(timing["text"].get("text", "") if isinstance(timing["text"], dict) else "") and changed):
         # chain 825 (run 6dd2ca: "Stage: deploying." and nothing after it): the stage's line, when every sentence of it was
         # cut, is the latest dated event of the twelve months, with its date
         e = (timing["changed"] or changed)[0]
@@ -6793,6 +6842,7 @@ def assemble_again(path, log, repull=False):
         _STAGE_PAGES.update(ev.load_pages(st["events_from"]))      # chain 875: the pages the stage read, for the days they carry
     r.year_events = [e for e in st.get("year_events") or [] if "date" in e and "ids" in e]      # chain 845: the events the run's list was ranked by
     r.store_rows = st.get("store_rows") or []
+    r.store_key = st.get("store_key") or ""
     if not r.year_events and st.get("events_from") and os.path.exists(st["events_from"]):
         # run 5e0157 kept the offered series under this key by a slip of a name: the store itself is read again
         r.year_events = ev.register(r, ev.load_store(st["events_from"]), pages=ev.load_pages(st["events_from"]))

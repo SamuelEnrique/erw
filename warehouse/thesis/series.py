@@ -968,6 +968,15 @@ def still_reported(entry, pts, head, log=None):
     return pts
 
 
+def table_now(table):
+    """A whole table as a run reads it: the copy that waits to land (THESIS_TABLE_OVER), else the warehouse's own."""
+    over = os.environ.get("THESIS_TABLE_OVER", "")
+    for folder in ([over] if over else []) + [os.path.join(ROOT, "warehouse", "output"), os.path.join(ROOT, "runs", "thesis_tables")]:
+        if os.path.exists(os.path.join(folder, table + ".csv")):
+            return _read(os.path.join(folder, table + ".csv"))[0]
+    raise FileNotFoundError(f"{table}: no copy at hand")
+
+
 def pull(entry, count, table_dir=None, log=None, raw_dir=None):
     """{id, source, title, unit, freq, url, retrieved, points: [[period, value]], cut, note}. Raises on a failure."""
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")

@@ -22,7 +22,7 @@ import events as ev
 import store_year as sy
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-STORE = os.path.join(HERE, "lists", "store")
+STORE = os.environ.get("THESIS_STORE") or os.path.join(HERE, "lists", "store")      # another folder: a replay of saved answers, which number the pages of the store they were given
 _PLACE = re.compile(r"\b(?:in|of|the|for|to|and|on|a|an|us|u\.s|united|states|american?)\b")
 MONTHS = ("", "January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December")
 WHY_WORDS = {"subsidiary": "a subsidiary", "nonprofit": "a nonprofit", "state-owned": "state-owned", "government": "a government body",
@@ -299,6 +299,34 @@ def _with(p, x):
         none = x["round"].startswith("no round applies")
         q["latest_round"], q["latest_round_sources"] = ("", []) if none or x["status"] == "Public" else (x["round"], x["ids"].get("round", []))
     return q
+
+
+def later_figures(key, folder=None):
+    """[{"series", "date", "event", "title"}] of a niche (lists/store/later.json): the checked events that give a drawn series'
+    later figure, which its publisher states on a page before its data service holds it (chain 975, the wood pellets report:
+    charts to May 2026 beside EIA's own report for September)."""
+    path = os.path.join(folder or STORE, "later.json")
+    if not key or not os.path.exists(path):
+        return []
+    with open(path, encoding="utf-8") as f:
+        return json.load(f).get(key) or []
+
+
+def tell_later(trends, later, events, checked_ids, log):
+    """Each trend whose series a checked event carries further says so in its Fact, and takes the title written for it."""
+    for x in later:
+        e = next((e for e in events or [] if e["date"] == x["date"] and e["what"].startswith(x["event"]) and set(e["ids"]) & set(checked_ids)), None)
+        t = next((t for t in trends if t.get("series") and str(t["series"].get("id", "")).endswith(x["series"])), None)
+        if e is None or t is None:
+            continue
+        said = e["what"].rstrip(".") + (f" ({in_words(e['date'])})" if x.get("dated") else "") + "."
+        if said[:60] not in t["fact"]["text"]:
+            t["fact"] = {**t["fact"], "text": t["fact"]["text"].rstrip() + " " + said, "sources": list(dict.fromkeys([*t["fact"]["sources"], *e["ids"]]))}
+            t["sources"] = t["fact"]["sources"]
+        if x.get("title"):
+            log(f"  trend {t['n']}: its publisher's later figure is told; titled {x['title']!r} (was {t['title']!r})")
+            t["title"] = x["title"]
+    return trends
 
 
 NO_ROUND_FOUND = "no round found on its own pages"

@@ -4,6 +4,7 @@ import datetime as dt
 import os
 import sys
 import unittest
+from unittest import mock
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "thesis"))
@@ -118,6 +119,28 @@ class AfterTheReaders(unittest.TestCase):
         self.assertEqual(R.title_past_its_fact("Foreign enrichment bought fell faster than all, lowering its share", "It fell 20% from 2024.", no, "t"), "Foreign enrichment bought fell faster than all")
         self.assertEqual(R.title_past_its_fact("Foreign uranium fell with all purchases, its share little changed", "That was 93% of all the uranium.", no, "t"),
                          "Foreign uranium fell with all purchases, its share little changed")
+
+    def test_a_series_far_below_its_high_says_so_and_a_year_still_open_says_how_much(self):
+        import run as R
+        no = lambda *_: None      # noqa: E731
+        s = {"points": [[f"{2003 + i}-01-01", v] for i, v in enumerate([72, 92.2, 80, 78, 70, 66, 65, 64, 69.9])], "freq": "P1Y", "unit": "percent", "id": "x"}
+        self.assertEqual(R.says_high("It was 69.9% in 2011.", s, no, "t"), "It was 69.9% in 2011. The highest value from 2003 on was 92.2%, for 2004.")
+        self.assertEqual(R.says_high("It was 69.9% in 2011, below its peak.", s, no, "t"), "It was 69.9% in 2011, below its peak.")
+        import pandas as pd
+        table = pd.DataFrame([dict(entity="queue:us:all", variable=v, ts_utc="2011-01-01T00:00:00Z", value=x) for v, x in (("cohort_operating_mw_pct", 8.3), ("cohort_withdrawn_mw_pct", 69.9))])
+        q = dict(s, id="erw:queue_outcomes_annual|queue:us:all|cohort_operating_mw_pct")
+        with mock.patch.object(R.sr, "table_now", return_value=table):
+            self.assertEqual(R.says_open("8.3% operated.", q, no, "t"), "8.3% operated. Another 21.8% of the 2011 MW had neither withdrawn nor begun operating by then, so the share can still rise.")
+
+    def test_a_publishers_later_figure_is_told_in_the_trend(self):
+        trend = {"n": 1, "title": "Price holds near its level", "series": {"id": "erw:t|e|export_price"}, "fact": {"text": "It was USD 205.71 in May.", "sources": ["E1"]}, "sources": ["E1"]}
+        e = event("2026-12-14", "EIA put the September price at USD 203.47, 4.4% below a year before.", 1, pages=("S4",))
+        later = [{"series": "|export_price", "date": "2026-12-14", "event": "EIA put the September", "title": "Price fell below its level of a year before"}]
+        SR.tell_later([trend], later, [e], {"S9"}, lambda *_: None)
+        self.assertEqual(trend["title"], "Price holds near its level")      # no checked page: nothing told
+        SR.tell_later([trend], later, [e], {"S4"}, lambda *_: None)
+        self.assertEqual((trend["title"], trend["fact"]["sources"]), ("Price fell below its level of a year before", ["E1", "S4"]))
+        self.assertTrue(trend["fact"]["text"].endswith("in May. EIA put the September price at USD 203.47, 4.4% below a year before."))
 
     def test_awards_of_one_size_are_named_together_and_a_reduced_one_leads_nothing(self):
         import run as R
