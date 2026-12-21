@@ -31,7 +31,7 @@ These are leads from memory, not facts: a company or an event no primary page sh
 
 ## What the lists still lack
 
-The first fill's right cells are kept. Write only these, each company or event whole (a company you mend is written again under its own name with the cells it lacks):
+The first fill's right cells are kept. Write only these, each company or event whole (a company you mend is written again under its own name with the cells it lacks). A company that does not belong goes in "drop", a list of {"name", "why"}. A series whose title or words were wrong, or a better one of the list in frame/02_frame-the-niche.md, goes in "series", each whole: {"id", "title", "measure", "what"}:
 
 - Kpler: no round that a second reader found right
 - Vortexa: no round that a second reader found right

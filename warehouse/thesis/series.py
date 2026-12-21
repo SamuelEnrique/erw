@@ -378,6 +378,8 @@ for _c, _n in _LNG_EXIT.items():
 # check passes, in the publisher's own words (each row's node: "Cellulosic Biofuel", "Electric (EV)", "Foreign-origin
 # uranium", "Total purchased (weighted-average price)", ...; each table's header for the rest)
 TITLE_WORDS.update({
+    ("home_solar_net_metering_annual", "home_solar:US", "systems"): "homes with solar panels on net metering at the end of the year, United States (EIA)",
+    ("home_solar_net_metering_annual", "home_solar:US", "systems_added"): "homes with solar panels on net metering added in the year, net, United States (EIA)",
     ("epa_rfs_rins_monthly", "epa_rfs:d3", "rins_generated"): "cellulosic biofuel (D3) RINs generated in the month, United States (EPA)",
     ("carb_lcfs_credit_prices", "carb:lcfs_credit", "credit_price_weekly_avg"):
         "California's Low Carbon Fuel Standard credit price, the week's volume-weighted average of credit transfers (CARB)",
@@ -522,6 +524,9 @@ DERIVED_OK = {
     # (docs/methods/queue_outcomes.md); the withdrawals by date are not offered (C32: two thirds of them are dated)
     "queue_outcomes_annual": {"cohort_withdrawn_mw_pct": "share of the MW that entered the queue in the year and has since withdrawn",
                               "cohort_operating_mw_pct": "share of the MW that entered the queue in the year and has since reached operation"},
+    # chain 975 (session 31005): homes with solar on net metering, equal to EIA's published total (docs/methods/home_solar_net_metering.md)
+    "home_solar_net_metering_annual": {"systems": "homes with solar panels on net metering at the end of the year",
+                                       "systems_added": "homes with solar panels on net metering added in the year, net"},
 }
 # chain 905: tables whose coverage interval names snapshot rows beside yearly ones; only the yearly rows are offered
 YEARLY_ROWS_ONLY = {"iso_queue_snapshot_summary"}
@@ -530,6 +535,11 @@ YEARLY_ROWS_ONLY = {"iso_queue_snapshot_summary"}
 # one the method note calls settled (docs/methods/queue_outcomes.md, "Recent years are not settled"), and such a series is
 # current by its publisher's edition, not by its last year (fit.currency)
 SETTLED_TO = {"queue_outcomes_annual": 2018}
+# Chain 975 (session 31005, the stage's own trial on home solar): Tracking the Sun's last year is a stub (California 83 systems
+# in 2024 after 280,412 in 2023), drawn as a collapse and, by its date, taken for current. Its last whole year is where it is
+# read to, and it is as old as that year says
+FULL_YEARS_ONLY.add("epa_rfs_fuel_annual")      # EPA's credit year in progress is part of a year
+LAST_WHOLE = {"lbnl_tracking_the_sun": 2023}
 # chain 905: a derived table offered for some of its entities only
 ENTITY_ONLY = {"ercot_storage_dam_awards_monthly": {"ercot:esr_fleet"}}
 FULL_YEARS_ONLY.add("iso_queue_snapshot_summary")      # the queues' snapshots of October 2026 hold part of 2026
@@ -736,6 +746,8 @@ def warehouse_catalog(table_dir, log=None):
             continue
         if c["table"] in YEARLY_ROWS_ONLY and "freq" in df.columns:
             df = df[df["freq"] == "P1Y"]
+        if c["table"] in LAST_WHOLE:
+            df = df[df["ts_utc"].str[:4].astype(int) <= LAST_WHOLE[c["table"]]]
         if c["table"] in SETTLED_TO:
             df = df[df["ts_utc"].str[:4].astype(int) <= SETTLED_TO[c["table"]]]
         if c["table"] in WHOLE_MONTHS_ONLY:      # chain 905: a month held in part is no value of the catalog's span
@@ -981,6 +993,8 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
         part = df[(df["entity"] == entry["entity"]) & (df["variable"] == entry["variable"])]
         if entry["table"] in YEARLY_ROWS_ONLY and "freq" in part.columns:      # chain 905: the yearly rows alone
             part = part[part["freq"] == "P1Y"]
+        if entry["table"] in LAST_WHOLE:
+            part = part[part["ts_utc"].str[:4].astype(int) <= LAST_WHOLE[entry["table"]]]
         if entry["table"] in SETTLED_TO:
             late = sorted({t[:4] for t in part["ts_utc"] if int(t[:4]) > SETTLED_TO[entry["table"]]})
             if log and late:

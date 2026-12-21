@@ -3059,6 +3059,9 @@ def table_about(table, full=False):
     """What a warehouse table holds, in its own header's first line (less the ERW's name and the session), or "".
     full: with the header's second line, which says what each variable is."""
     path = os.path.join(TABLE_DIR or ip.OUT_DIR, table + ".csv")
+    waiting = os.path.join(os.environ.get("THESIS_TABLE_OVER") or ".", table + ".csv")
+    if os.environ.get("THESIS_TABLE_OVER") and os.path.exists(waiting):      # chain 975: a table that waits to land describes itself
+        path = waiting
     try:
         with open(path, encoding="utf-8") as f:
             line = f.readline()

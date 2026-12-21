@@ -147,10 +147,21 @@ class TheStage(unittest.TestCase):
         self.put("frame/02_frame-the-niche.json", frame("exports", "price"))
         for n in (1, 2, 3):
             self.put(f"fill{n}.json", a_fill())
-            self.put(f"marks{n}.json", self.marks(n=n, **({"s2": {"mark": "wrong", "why": "all fuels"}} if n == 1 else {})))
+            self.put(f"marks{n}.json", self.marks(n=n, s2={"mark": "wrong", "why": "all fuels"}))      # asked again each round until its words change
         with self.assertRaises(NN.Refused) as e:
             self.go()
         self.assertIn("a second reader found 1 series", str(e.exception))
+
+    def test_a_series_is_mended_and_a_company_dropped_by_a_later_fill(self):
+        fr = frame("exports", "price")
+        old = NN.said_of(fr["series"][1])
+        got = NN.with_series(fr, {"series": [dict(fr["series"][1], title="US fuel price at the port (EIA)"), {"id": "erw:t|e:new|new", "title": "a new one here", "measure": "m", "what": "w"}]})
+        self.assertEqual([x["title"] for x in got["series"]], ["US fuel exports in the month (EIA)", "US fuel price at the port (EIA)", "a new one here"])
+        self.assertEqual(fr["series"][1]["title"], "US fuel price in the month (EIA)")
+        # a mark holds for the words it was given for: the retitled series is asked again, the right one is not
+        right = {("erw:t|e:exports|exports", NN.said_of(fr["series"][0])), ("erw:t|e:price|price", old)}
+        self.assertEqual([x["id"] for x in NN.reader_sheet(a_fill(), got, right)["series"]], ["s2", "s3"])
+        self.assertEqual(NN.reader_sheet(a_fill(), fr, right)["series"], [])
 
 
 if __name__ == "__main__":

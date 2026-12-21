@@ -161,9 +161,23 @@ def lacks(comp, year, frame):
     return out
 
 
+def said_of(x):
+    """What a second reader is asked of a series: a mark holds for these words only."""
+    return f"This series measures the niche's own question, and is what its title says: {x['title']}. It counts: {x['what']} ({x['measure']})"
+
+
+def with_series(frame, fill):
+    """The frame with the series a later fill mends or adds: one of the same id takes its place, a new one comes after."""
+    new = {x["id"]: x for x in fill.get("series") or []}
+    kept = [new.pop(x["id"], x) for x in frame["series"]]
+    return dict(frame, series=kept + [x for x in fill.get("series") or [] if x["id"] in new])
+
+
 def fill_prompt(a, frame, n, missing, path):
     more = ("" if n == 1 else "\n## What the lists still lack\n\nThe first fill's right cells are kept. Write only these, each company or event whole (a "
-            "company you mend is written again under its own name with the cells it lacks):\n\n" + "\n".join("- " + x for x in missing) + "\n")
+            "company you mend is written again under its own name with the cells it lacks). A company that does not belong goes in \"drop\", a list "
+            "of {\"name\", \"why\"}. A series whose title or words were wrong, or a better one of the list in frame/02_frame-the-niche.md, goes in "
+            "\"series\", each whole: {\"id\", \"title\", \"measure\", \"what\"}:\n\n" + "\n".join("- " + x for x in missing) + "\n")
     parts = "\n".join(f"- **{p['name']}**: {p['who']}" for p in frame["parts"])
     return (f"# Fill {n}: {a.niche} ({a.geo})\n\nWrite `{path}`. Follow `docs/state/c975/fill_instructions.md` and the form at the top of "
             f"`warehouse/thesis/fill.py`. Its head: key `{a.key}`, niche `{a.niche}`, geography `{a.geo}`.\n\n"
@@ -175,12 +189,11 @@ def fill_prompt(a, frame, n, missing, path):
             f"and the private companies that raised equity.\n{more}")
 
 
-def reader_sheet(fill, frame, first):
+def reader_sheet(fill, frame, right):
+    """The second reader's sheet: the fill's cells, and every series of the frame whose words no reader has found right."""
     sheet = {"key": fill["key"], "niche": fill["niche"], "geography": fill["geography"], "question": frame["question"],
              "cells": [{"id": i, "claim": claim, "url": x.get("url"), "said": x.get("said")} for i, claim, x in fl.cells(fill)]}
-    if first:
-        sheet["series"] = [{"id": f"s{i}", "claim": f"This series measures the niche's own question, and is what its title says: {x['title']}. It counts: {x['what']} ({x['measure']})", "series": x["id"]}
-                           for i, x in enumerate(frame["series"], 1)]
+    sheet["series"] = [{"id": f"s{i}", "claim": said_of(x), "series": x["id"]} for i, x in enumerate(frame["series"], 1) if (x["id"], said_of(x)) not in right]
     return sheet
 
 
@@ -216,7 +229,7 @@ def build(a, cat, sr, ft, today, log=print, read=None, about=None):
     if wrong:
         raise si.Waiting(f"mend {w('frame')}/02_frame-the-niche.json: " + "; ".join(wrong))
     comp = year = None
-    missing, dropped_all, series_marks = [], [], {}
+    missing, dropped_all, right, wrong_series = [], [], set(), {}
     for n in range(1, ROUNDS + 1):
         path = w(f"fill{n}.json")
         if not os.path.exists(path):
@@ -228,30 +241,47 @@ def build(a, cat, sr, ft, today, log=print, read=None, about=None):
         if faults:
             write(w(f"fill{n}_faults.txt"), "\n".join(faults) + "\n")
             raise si.Waiting(f"mend {path}: {len(faults)} lines in {w(f'fill{n}_faults.txt')}; the first: {faults[0]}")
-        sheet, marks_path = reader_sheet(fill, frame, n == 1), w(f"marks{n}.json")
+        if fill.get("series"):
+            frame = with_series(frame, fill)
+            wrong, _ = frame_faults(frame, cat, ft, today)
+            wrong = [x for x in wrong if any(x.startswith(y["id"]) for y in fill["series"])]
+            if wrong:
+                raise si.Waiting(f"mend the series of {path}: " + "; ".join(wrong))
+        sheet, marks_path, sheet_path = reader_sheet(fill, frame, right), w(f"marks{n}.json"), w(f"sheet{n}.json")
+        if os.path.exists(marks_path) and os.path.exists(sheet_path):      # the series the reader was asked of, by the words then
+            sheet["series"] = load(sheet_path).get("series") or []
         if not os.path.exists(marks_path):
-            write(w(f"sheet{n}.json"), sheet)
+            write(sheet_path, sheet)
             raise si.Waiting(f"a second reader, not {fill['by']!r}, writes {marks_path} from {w(f'sheet{n}.json')} by docs/state/c975/second_reader.md")
         marks = load(marks_path)
         if not marks.get("by") or marks["by"] == fill["by"]:
             raise si.Waiting(f"{marks_path} is signed {marks.get('by')!r}, the filler: the second reader is someone else")
-        want = [c["id"] for c in sheet["cells"] + sheet.get("series", [])]
+        want = [c["id"] for c in sheet["cells"] + sheet["series"]]
         unread = [i for i in want if (marks.get("marks") or {}).get(i, {}).get("mark") not in fl.MARKS]
         if unread:
             raise si.Waiting(f"{marks_path} has no mark for {', '.join(unread[:8])}")
-        if n == 1:
-            series_marks = {x["series"]: marks["marks"][x["id"]] for x in sheet["series"]}
+        for x in sheet["series"]:
+            m = marks["marks"][x["id"]]
+            if m["mark"] == "right":
+                right.add((x["series"], x["claim"]))
+            else:
+                wrong_series[x["series"]] = m.get("why") or m["mark"]
         parts = {fl.cl.norm(c["name"]): (c.get("role") or {}).get("part") for c in fill.get("companies") or []}
         comp, year, _, dropped = fl.merge(fill, marks, comp, year)
         for c in comp["companies"]:
             if isinstance(c.get("role"), dict) and parts.get(fl.cl.norm(c["name"])):
                 c["role"]["part"] = parts[fl.cl.norm(c["name"])]
         dropped_all += [dict(d, fill=n) for d in dropped]
-        missing = lacks(comp, year, frame)
+        out_ = {fl.cl.norm(d["name"]): d["why"] for d in fill.get("drop") or []}
+        for c in [c for c in comp["companies"] if fl.cl.norm(c["name"]) in out_]:
+            comp["companies"].remove(c)
+            dropped_all.append({"claim": f"{c['name']} left the list", "mark": "dropped by the filler", "why": out_[fl.cl.norm(c["name"])], "fill": n})
+        missing = lacks(comp, year, frame) + [f"series {x['id']} ({x['title']!r}): " + (wrong_series.get(x["id"]) or "no second reader has read it")
+                                              for x in frame["series"] if (x["id"], said_of(x)) not in right]
         log(f"fill {n}: {len(comp['companies'])} companies, {len(year['events'])} events; {len(dropped)} cells not kept; {len(missing)} things lacking")
         if not missing:
             break
-    kept = [x for x in frame["series"] if series_marks.get(x["id"], {}).get("mark") == "right"]
+    kept = [x for x in frame["series"] if (x["id"], said_of(x)) in right]
     drawable = ft._count([dict(x, table=next((e.get("table") for e in cat if e["id"] == x["id"]), None)) for x in kept])
     if len(drawable) < ft.MIN_FIT:
         raise Refused(f"Thesis Builder does not write {a.niche!r}: a second reader found {len(drawable)} series that measure its question ({frame['question']}), "
