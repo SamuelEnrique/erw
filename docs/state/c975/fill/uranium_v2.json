@@ -39,8 +39,8 @@
    "name": "Global Laser Enrichment",
    "owner": {
     "value": "Silex Systems (51%) and Cameco (49%), which holds an option, open until April 2028, to buy a further 26%",
-    "url": "https://www.silex.com.au/silex-technology/silex-uranium-enrichment-technology/",
-    "said": "TBD",
+    "url": "https://clients3.weblink.com.au/pdf/SLX/03149163.pdf",
+    "said": "Global Laser Enrichment (GLE) – Silex (51%) and Cameco (49%) ... call option for Cameco to acquire an additional 26% ... Option window: open until April 2028",
     "publisher": "Silex Systems",
     "as": "owner"
    },
@@ -85,7 +85,7 @@
   {
    "name": "Energy Fuels",
    "role": {
-    "value": "Mines uranium ore and owns the White Mesa Mill in Utah, the only licensed and operating uranium mill in the United States. The mill made 1.66 million pounds of U3O8 in the first nine months of 2026, all of it before its ore run ended in the second quarter; the next run was set for the fourth quarter.",
+    "value": "Mines uranium ore and owns the White Mesa Mill in Utah, the only licensed and operating uranium mill in the United States. The mill made 1.66 million pounds of U3O8 in the first nine months of 2026; its ore run ended in the second quarter and the next was set to begin in the fourth.",
     "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm",
     "said": "The Company's White Mesa Mill near Blanding, Utah, is the only licensed and operating uranium mill ... The Mill processed and produced 1.66 million pounds of finished U3O8 during the nine months ended September 30, 2026. As planned, the Company commenced its conventional ore processing campaign at the Mill in Q4 2025 and completed it in Q2 2026. ... the next conventional uranium ore run at the Mill, which is currently scheduled to commence in Q4 2026",
     "publisher": "Energy Fuels (SEC filing)",
@@ -324,7 +324,7 @@
   {
    "gap": "",
    "date": "2026-03",
-   "what": "LIS Technologies raised about USD 7.1 million in its Series C, selling 1,781,945 shares at USD 4.00 each in a private placement.",
+   "what": "LIS Technologies raised about USD 7 million in its Series C, selling 1,781,945 shares at USD 4.00 each in a private placement.",
    "kind": "private round or project finance",
    "parties": "LIS Technologies",
    "law": false,
@@ -345,7 +345,7 @@
   {
    "gap": "",
    "date": "2026-01",
-   "what": "LIS Technologies raised about USD 17.1 million in its Series B, selling 4,885,396 shares at USD 3.50 each in a private placement.",
+   "what": "LIS Technologies raised about USD 17 million in its Series B, selling 4,885,396 shares at USD 3.50 each in a private placement.",
    "kind": "private round or project finance",
    "parties": "LIS Technologies",
    "law": false,
@@ -378,9 +378,9 @@
    "state": {
     "is": "followed",
     "date": "2026-10-16",
-    "what": "The President waived the Act's duties and most of its sanctions by Executive Order 14436, until the President or the Secretary of State decides on further action.",
+    "what": "By Executive Order 14436 the President waived the Act's duties and most of its sanctions, those of its section on Russian uranium among them, until the President or the Secretary of State decides on further action.",
     "url": "https://www.whitehouse.gov/presidential-actions/2026/10/implementing-the-lindsey-o-graham-sanctioning-russia-and-iran-act-of-2026/",
-    "said": "October 16, 2026 Executive Order 14436 ... I hereby waive the application of any duties provided for in sections 112 and 113 of the Graham Act or this order. ... I hereby waive the application of the following sanctions provisions ... shall remain in effect until such time as the President or the Secretary of State, in consultation with the Secretary of the Treasury and the Trade Representative, as appropriate, determine that further action is appropriate.",
+    "said": "October 16, 2026 Executive Order 14436 ... I hereby waive the application of any duties provided for in sections 112 and 113 of the Graham Act or this order. ... I hereby waive the application of the following sanctions provisions ... 109, 110, 111, and 117 of the Graham Act. ... shall remain in effect until such time as the President or the Secretary of State, in consultation with the Secretary of the Treasury and the Trade Representative, as appropriate, determine that further action is appropriate.",
     "publisher": "The White House"
    }
   },
@@ -423,27 +423,6 @@
     "what": "The third request is undecided, and a Russian decree extended through 2027 makes each shipment to Centrus need its own export licence.",
     "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
     "said": "It is uncertain whether any waiver would be granted in response to our pending or any potential future applications ... the Russian Decree, which has been extended through December 31, 2027 ... TENEX is required to obtain a specific export license from the Russian authorities for each shipment to Centrus through 2027.",
-    "publisher": "Centrus Energy (SEC filing)"
-   }
-  },
-  {
-   "gap": "",
-   "date": "2026-11-05",
-   "what": "Centrus reported USD 5.4 billion of contingent contracts and commitments, at 30 September 2026, to sell LEU and HALEU from capacity it may build at Piketon, Ohio, USD 5.1 billion of them under definitive agreements.",
-   "kind": "agreement with a buyer or a supplier",
-   "parties": "Centrus Energy Corp.",
-   "law": false,
-   "rank": 1,
-   "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
-   "title": "Centrus Energy, quarterly report to 30 September 2026",
-   "said": "As of September 30, 2026 ... Of the $6.2 billion, approximately $5.4 billion represents contingent LEU and HALEU sales contracts and commitments, $5.1 billion of which are under definitive agreements, in support of potential construction of LEU and HALEU production capacity at Piketon.",
-   "publisher": "Centrus Energy (SEC filing)",
-   "state": {
-    "is": "still open",
-    "date": "2026-11-05",
-    "what": "The sales are contingent, for the most part on operational milestones.",
-    "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
-    "said": "The contingent sales commitments tend to relate to achievement of operational milestones.",
     "publisher": "Centrus Energy (SEC filing)"
    }
   },
@@ -527,7 +506,7 @@
     "date": "2026-12-14",
     "what": "The further commitments have yet to close.",
     "url": "https://www.sec.gov/Archives/edgar/data/0001997377/000127956926001147/ex991.htm",
-    "said": "forward-looking statements, including, without limitation, statements regarding the closing of the additional investment commitments under DISA Uranium's private placement financing",
+    "said": "events or developments that the Company expects or anticipates will or may occur in the future, including, without limitation, statements regarding the closing of the additional investment commitments under DISA Uranium's private placement financing",
     "publisher": "IsoEnergy, its largest shareholder (SEC filing)"
    }
   },
@@ -597,7 +576,7 @@
   {
    "gap": "",
    "date": "2026-11-10",
-   "what": "FluxPoint Energy closed its seed round, of an amount it did not disclose, to pay for the design and permitting of its planned US uranium conversion plant.",
+   "what": "FluxPoint Energy closed its seed round, to pay for the design and permitting of its planned US uranium conversion plant.",
    "kind": "private round or project finance",
    "parties": "FluxPoint Energy",
    "law": false,
@@ -693,7 +672,7 @@
    "state": {
     "is": "still open",
     "date": "2026-12-10",
-    "what": "The licence is not issued: Orano said the staff's preliminary recommendation is to issue it, subject to the separate safety review, and expected the NRC's review to conclude in mid-2027, where it had first targeted April 2027.",
+    "what": "The licence is not issued: Orano said the staff's preliminary recommendation is to issue it, subject to the separate safety review, and expected the NRC's review to conclude in mid-2027.",
     "url": "https://www.orano.group/usa/en/our-news/news-releases/2026/orano-welcomes-nrc-staff-licensing-recommendation-included-in-draft-eis-for-project-ike",
     "said": "the staff's preliminary recommendation is that the NRC issue Orano a license to construct and operate the Project IKE uranium enrichment facility, unless the NRC's ongoing separate Safety Review mandates otherwise. The NRC's accelerated licensing review process is expected to conclude in mid-2027.",
     "publisher": "Orano USA"
@@ -893,14 +872,14 @@
  "press_only": [
   {
    "what": "General Matter: USD 50 million round led by Founders Fund, Peter Thiel joining the board, reported 14 April 2025 (a Bloomberg story carried by energyconnects.com). The company, its investors and the SEC's filings give no sum or day.",
-   "url": "https://www.energyconnects.com/"
+   "url": "https://www.bloomberg.com/news/articles/2025-04-14/peter-thiel-joins-board-of-enriched-uranium-startup-general-matter"
   },
   {
-   "what": "General Matter: reported on 13 March 2026 to be raising about USD 500 million at about USD 2 billion before the money, on one source (Axios Pro); no announcement that it closed.",
+   "what": "General Matter: reported on 13 March 2026 to be raising about USD 500 million at about USD 2 billion before the money, on one source (Axios Pro); no announcement that it closed. The address is of the publisher, the story answered 403.",
    "url": "https://www.axios.com/pro"
   },
   {
-   "what": "Project IKE: the NRC had planned to finish by 30 April 2027 and an extension for answers to its questions may add about two months, reported by the American Nuclear Society on 13 November 2026. The store tells the move from April to mid-2027 on Orano's own pages.",
+   "what": "Project IKE: the NRC had planned to finish by 30 April 2027 and an extension for answers to its questions may add about two months, reported by the American Nuclear Society on 13 November 2026 (the address is of its news section). The store tells the move from April to mid-2027 on Orano's own pages.",
    "url": "https://www.ans.org/news/"
   },
   {

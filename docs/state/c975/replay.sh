@@ -1,0 +1,10 @@
+# replays a counted try's saved answers through the code as it stands: bash runs/c975/replay2.sh KEY TRY
+# (the scope check, whose list changed, is asked again; an answer once given to the replay is kept beside it)
+. runs/c975/env.sh
+d=runs/c975/dry/$1_a$2; k=runs/c975/dry/$1_a$2.scope.json
+s=$(ls $d/*_classify-companies-and-events-against-the-scope.json 2>/dev/null | head -1); [ -n "$s" ] && cp "$s" "$k"
+[ -d "$d" ] && rm -r "$d"; cp -r "runs/c975/dry/$1_t$2" "$d"
+for f in "$d"/*_classify-companies-and-events-against-the-scope.json; do [ -f "$f" ] && mv "$f" "$f.first" && [ -f "$k" ] && cp "$k" "$f"; done
+export THESIS_STORE="$PWD/$(cat $d/root.txt)/warehouse/thesis/lists/store"      # the store its answers were written from: a cell merged since moves the page numbers
+N=$(sed -n "s/^  $1) N=\"\(.*\)\" ;;/\1/p" docs/state/c975/dry.sh)
+$PY warehouse/thesis/standin.py --niche "$N" --geo "United States" --work $d --in-dir $IN --keep > $d.out 2>&1; echo "$1 exit=$? $(tail -1 $d.out | cut -c1-200)"
