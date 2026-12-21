@@ -1,0 +1,22 @@
+# Chain 980, Parts B and D, 21 December 2026, 21:53 to 21:58 UTC. Each site's robots file read before any other request to it; no retry; a refusal was not pressed. "no" = its presentations and documents were not requested.
+slug,company,site,robots,terms_page,terms_in_short,read_its_documents
+duke,Duke Energy,investors.duke-energy.com,"allows all, 10 s between requests, no AI agent named",https://www.duke-energy.com/legal/terms-of-use (updated 3 April 2023),"forbids any engine, software, tool, agent or other device except an ordinary browser; content for internal residential or business use only",no
+algonquin,Algonquin Power & Utilities,investors.algonquinpower.com,"allows all, 10 s between requests",https://algonquinpower.com/terms-of-use.html,no right to copy or download any material,no
+avangrid,Avangrid,www.avangrid.com,no answer,not read,not read,no
+awr,American States Water,www.aswater.com,refused (403),not read,not read,no
+bhe,Berkshire Hathaway Energy,www.brkenergy.com,sends every request to a sign-in page,not read,not read,no
+cenhud,Central Hudson,www.cenhud.com,answers with a bot check,not read,not read,no
+chesapeake,Chesapeake Utilities,investor.chpk.com,refused (403),not read,not read,no
+edison,Edison International,www.edison.com,"allows all, ClaudeBot by name",https://www.edison.com/website-terms-of-use,"automated reading allowed when it does not burden the site; pages for personal or internal business use; downloads only for non-commercial, personal use","two pages of links read, no document"
+entergy,Entergy,investors.entergy.com,"allows all, 10 s between requests",https://www.entergy.com/terms/,"forbids any robot, spider, scraper or other automatic means",no
+eversource,Eversource,investors.eversource.com,refused (403),not read,not read,no
+hei,Hawaiian Electric Industries,www.hei.com,"allows all, 10 s between requests",opened by script on the home page,could not be read,no
+mge,MGE Energy,www.mgeenergy.com,allows its pages,https://www.mgeenergy.com/terms-and-conditions,"forbids robots and other data gathering; personal, non-commercial use",no
+nationalgrid,National Grid,www.nationalgrid.com,"allows its pages, not its search",home page refused (403),not read,no
+oge,OGE Energy,ogeenergy.gcs-web.com,refused (403),not read,not read,no
+puget,Puget Energy,www.pugetenergy.com,none (404),https://www.pugetenergy.com/pages/terms.html,"informational, non-commercial, personal use only",no
+tampa,Tampa Electric (Emera),investors.emera.com,"allows all, 10 s between requests",https://www.emera.com/legal,"one copy for personal, non-commercial viewing",no
+txnm,TXNM Energy,www.txnmenergy.com,"names crawlers it bars, not this one; /investis/ and other paths closed",https://www.txnmenergy.com/site-services/terms-of-use-and-linking-policy.aspx,"personal, non-commercial use",no
+ugi,UGI,www.ugicorp.com,refused (403),not read,not read,no
+unitil,Unitil,investors.unitil.com,refused (403),not read,not read,no
+xcel,Xcel Energy,investors.xcelenergy.com,"allows all, 10 s between requests",only a customer account's terms linked,no terms for the site found,no
