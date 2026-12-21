@@ -1,0 +1,1437 @@
+{
+ "version": 1,
+ "key": "crude",
+ "niche": "US crude oil exports",
+ "geography": "United States",
+ "built": "2026-12-21",
+ "built_from": [
+  "primary pages, each named in its line"
+ ],
+ "events": [
+  {
+   "date": "2026-12-18",
+   "what": "The Maritime Administration designated the application area of the Texas GulfLink port again, now with its offshore pipeline, and called for any other applications for a port there, with notices of intent due by 16 February 2027.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Maritime Administration, Texas GulfLink",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25796.htm",
+     "title": "Request Notice: Designation of Deepwater Port License Application Area",
+     "page_age": "",
+     "passages": [
+      "MARAD announces the designation of the application area for Texas GulfLink, LLC's (Texas GulfLink) deepwater port license application and calls for submission of any applications for licenses for the ownership, construction, and operation of a deepwater port within the designated application area. ... must file with MARAD a notice of intent to file an application not later than February 16, 2027. ... MARAD is designating the application area for Texas GulfLink's application to include its offshore pipeline"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 3",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "MARAD announces the designation of the application area for Texas GulfLink, LLC's (Texas GulfLink) deepwater port license application and calls for submission of any applications for licenses for the ownership, construction, and operation of a deepwater port within the designated application area. ... must file with MARAD a notice of intent to file an application not later than February 16, 2027. ... MARAD is designating the application area for Texas GulfLink's application to include its offshore pipeline",
+   "checked": {
+    "by": "second reader, crude 3",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-18",
+    "what": "Notices of intent are due by 16 February 2027, and completed applications within 90 days of the notice.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25796.htm"
+    ],
+    "said": "a notice of intent to file an application not later than February 16, 2027. ... must submit a completed application no later than 90 days after publication of this notice.",
+    "publisher": "Maritime Administration (Federal Register, 91 FR 83951)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 3",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "what": "Port Houston's commission approved a user fee by which industry would pay half of the local cost of Project 11, the widening and deepening of the Houston Ship Channel.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "Port Commission of the Port of Houston Authority",
+   "sources": [
+    {
+     "url": "https://porthouston.com/wp-content/uploads/2026/12/Port-Houston-Commission-Meeting-Press-Release-December-2026_FINAL.pdf",
+     "title": "December 2026 Meeting: Port Houston Advances Planning for Future Houston Ship Channel Improvements",
+     "page_age": "",
+     "passages": [
+      "The fee is intended to formalize industry’s share of a 2019 funding agreement, under which industry would cover half of the local Project 11 costs. ... The Port Commission approved the proposed Project 11 User Fee ordinance"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "The fee is intended to formalize industry’s share of a 2019 funding agreement, under which industry would cover half of the local Project 11 costs. ... The Port Commission approved the proposed Project 11 User Fee ordinance",
+   "checked": {
+    "by": "second reader, crude 2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-14",
+    "what": "The port has still to put the fee into effect, which includes publishing the ordinance in the Federal Register.",
+    "pages": [
+     "https://porthouston.com/wp-content/uploads/2026/12/Port-Houston-Commission-Meeting-Press-Release-December-2026_FINAL.pdf"
+    ],
+    "said": "authorized the Port Houston CEO to take any and all steps to implement the proposed fee, including pursuing publication of the proposed ordinance in the Federal Register.",
+    "publisher": "Port Houston",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-11-20",
+   "what": "Kpler, which tracks oil cargoes, said Sixth Street had completed its purchase of over $1.5bn of the company's shares.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "Kpler, Sixth Street, Insight Partners, Five Arrows",
+   "sources": [
+    {
+     "url": "https://www.kpler.com/blog/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth",
+     "title": "Kpler completes $1.5bn Sixth Street investment",
+     "page_age": "",
+     "passages": [
+      "today announced the completion of a previously announced investment by Sixth Street, which has acquired over $1.5bn worth of shares in the company."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "today announced the completion of a previously announced investment by Sixth Street, which has acquired over $1.5bn worth of shares in the company.",
+   "checked": {
+    "by": "second reader, crude 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-20",
+    "what": "The purchase is complete and Five Arrows is out.",
+    "pages": [
+     "https://www.kpler.com/blog/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth"
+    ],
+    "said": "today announced the completion of a previously announced investment by Sixth Street ... Five Arrows has exited its investment.",
+    "publisher": "Kpler",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-11-06",
+   "what": "The US Trade Representative suspended again, until 9 January 2027, its action against Chinese shipping and shipbuilding, so that no one owes its fees on maritime transport services meanwhile.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "Office of the US Trade Representative, China",
+   "sources": [
+    {
+     "url": "https://ustr.gov/sites/default/files/files/Issue_Areas/Enforcement/Section%20301/USTR%20Section%20301%20Ships%20FRN%20Further%20Suspension.pdf",
+     "title": "Notice of Modification to Further Suspend Action for Two Months",
+     "page_age": "",
+     "passages": [
+      "Action: China’s Targeting of the ... taken in this investigation are further ... suspended through 11:59 p.m. Eastern ... Time on January 9, 2027. ... During the suspension period, no ... party will accrue liability for or be ... required to pay the fees on maritime ... transport services under Annexes I, II"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "Action: China’s Targeting of the ... taken in this investigation are further ... suspended through 11:59 p.m. Eastern ... Time on January 9, 2027. ... During the suspension period, no ... party will accrue liability for or be ... required to pay the fees on maritime ... transport services under Annexes I, II",
+   "checked": {
+    "by": "second reader, crude 2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-06",
+    "what": "The suspension runs through 9 January 2027.",
+    "pages": [
+     "https://ustr.gov/sites/default/files/files/Issue_Areas/Enforcement/Section%20301/USTR%20Section%20301%20Ships%20FRN%20Further%20Suspension.pdf"
+    ],
+    "said": "suspended through 11:59 p.m. Eastern ... Time on January 9, 2027.",
+    "publisher": "Office of the US Trade Representative (Federal Register)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-10-29",
+   "what": "The Energy Department awarded contracts for more than 40 million barrels from the Strategic Petroleum Reserve, completing the 172 million it had promised.",
+   "kind": "loan, guarantee, award or programme",
+   "rank": 1,
+   "parties": "US Department of Energy",
+   "sources": [
+    {
+     "url": "https://www.energy.gov/hgeo/opr/articles/energy-department-awards-contracts-strategic-petroleum-reserve-part-president",
+     "title": "Energy Department Awards Contracts from the Strategic Petroleum Reserve as Part of President Trump's Emergency Exchange",
+     "page_age": "",
+     "passages": [
+      "DOE's latest awards of more than 40 million barrels complete our commitment to release 172 million barrels from the Strategic Petroleum Reserve"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "DOE's latest awards of more than 40 million barrels complete our commitment to release 172 million barrels from the Strategic Petroleum Reserve",
+   "checked": {
+    "by": "second reader, crude 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-10-29",
+    "what": "The borrowers owe the reserve more than 216 million barrels, to come back from early next year.",
+    "pages": [
+     "https://www.energy.gov/hgeo/opr/articles/energy-department-awards-contracts-strategic-petroleum-reserve-part-president"
+    ],
+    "said": "we have secured the return of more than 216 million barrels to the Reserve beginning early next year",
+    "publisher": "US Department of Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-10-29",
+   "what": "Enterprise Products reported crude volumes at its marine terminals of 926 thousand barrels a day in the third quarter, against 720 thousand a year before.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Enterprise Products Partners",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000028/epd-20261029xex991q.htm",
+     "title": "Enterprise Reports Third Quarter 2026 Earnings",
+     "page_age": "",
+     "passages": [
+      "Total crude oil marine terminal volumes were 926 MBPD in the third quarter of 2026 compared to 720 MBPD in the third quarter of 2025."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Total crude oil marine terminal volumes were 926 MBPD in the third quarter of 2026 compared to 720 MBPD in the third quarter of 2025.",
+   "checked": {
+    "by": "second reader, crude 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10-29",
+    "what": "The count for the third quarter is published, the latest there is.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000028/epd-20261029xex991q.htm"
+    ],
+    "said": "Total crude oil marine terminal volumes were 926 MBPD in the third quarter of 2026 compared to 720 MBPD in the third quarter of 2025.",
+    "publisher": "Enterprise Products Partners",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-10-01",
+   "what": "Plains All American closed its purchase of Silver Creek, a crude gathering and pipeline business in the Powder River Basin of Wyoming, for about $585 million.",
+   "kind": "acquisition or merger",
+   "rank": 3,
+   "parties": "Plains All American, Silver Creek, The Energy & Minerals Group, Tailwater Capital",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000058/paa-20260930.htm",
+     "title": "Plains All American, 10-Q for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "we entered into a definitive agreement to acquire SCM PR II, LLC and its subsidiaries (collectively, “Silver Creek”), which own an integrated crude oil gathering and transmission business in the Powder River Basin in Wyoming, including a 49% non-operated interest in the Powder River Gateway JV, for approximately $585 million. ... The transaction closed on October 1, 2026."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "we entered into a definitive agreement to acquire SCM PR II, LLC and its subsidiaries (collectively, “Silver Creek”), which own an integrated crude oil gathering and transmission business in the Powder River Basin in Wyoming, including a 49% non-operated interest in the Powder River Gateway JV, for approximately $585 million. ... The transaction closed on October 1, 2026.",
+   "checked": {
+    "by": "second reader, crude 2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10-01",
+    "what": "The purchase is closed.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000058/paa-20260930.htm"
+    ],
+    "said": "The transaction closed on October 1, 2026.",
+    "publisher": "Plains All American (10-Q)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-10",
+   "what": "Gibson Energy put into service its Wink-to-Gateway project, which improves the connections of its Gateway crude export terminal in Texas.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "Gibson Energy",
+   "sources": [
+    {
+     "url": "https://www.gibsonenergy.com/press-releases/gibson-energy-reports-third-quarter-2026-results-highlighted-by-record-consolidated-and-infrastructure-adjusted-ebitda-and-sanctions-the-chauvin-pipeline-expansion-project/",
+     "title": "Gibson Energy Reports Third Quarter 2026 Results",
+     "page_age": "",
+     "passages": [
+      "In October, placed the Wink-to-Gateway Integration Project into service, enhancing connectivity and operational flexibility at Gateway"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "In October, placed the Wink-to-Gateway Integration Project into service, enhancing connectivity and operational flexibility at Gateway",
+   "checked": {
+    "by": "second reader, crude 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10",
+    "what": "The project is in service.",
+    "pages": [
+     "https://www.gibsonenergy.com/press-releases/gibson-energy-reports-third-quarter-2026-results-highlighted-by-record-consolidated-and-infrastructure-adjusted-ebitda-and-sanctions-the-chauvin-pipeline-expansion-project/"
+    ],
+    "said": "In October, placed the Wink-to-Gateway Integration Project into service, enhancing connectivity and operational flexibility at Gateway",
+    "publisher": "Gibson Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-09-09",
+   "what": "Enbridge agreed to buy the crude oil business of Tallgrass Energy, whose Pony Express pipeline runs from the Rockies to Cushing, for $2.55 billion.",
+   "kind": "acquisition or merger",
+   "rank": 1,
+   "parties": "Enbridge, Tallgrass Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/895728/000110465926106344/tm2624881d6_ex99-1.htm",
+     "title": "Enbridge to Acquire Tallgrass' Crude Transportation Business",
+     "page_age": "",
+     "passages": [
+      "it has entered into a definitive agreement with wholly-owned subsidiaries of Tallgrass Energy, LP (“Tallgrass”) to acquire its crude oil business which includes ... 75% of Pony Express Pipeline (Pony Express), a 1,050-mile, ~460 kbpd crude system connecting Rockies production to Cushing, OK ... Under the agreement, Enbridge will acquire the business for cash consideration of U.S.$2.55 billion"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "it has entered into a definitive agreement with wholly-owned subsidiaries of Tallgrass Energy, LP (“Tallgrass”) to acquire its crude oil business which includes ... 75% of Pony Express Pipeline (Pony Express), a 1,050-mile, ~460 kbpd crude system connecting Rockies production to Cushing, OK ... Under the agreement, Enbridge will acquire the business for cash consideration of U.S.$2.55 billion",
+   "checked": {
+    "by": "second reader, crude 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-02",
+    "what": "The Federal Trade Commission asked for more information on 23 November, and the companies now expect to close late in the first quarter of 2027 or early in the second.",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/enbridge-declares-3-dividend-increase-announces-2027-financial-guidance-302954676.html"
+    ],
+    "said": "On November 23, the U.S. Federal Trade Commission (FTC) issued a request to Enbridge for additional information in connection with FTC's review of Enbridge's proposed acquisition of Tallgrass Energy LP's (Tallgrass) crude oil business. ... Enbridge and Tallgrass now expect the proposed transaction to close in late Q1/27 or early Q2/27",
+    "publisher": "Enbridge",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-08-26",
+   "what": "Enbridge agreed to buy Salt Creek Midstream's crude gathering business in the Permian for $600 million.",
+   "kind": "acquisition or merger",
+   "rank": 2,
+   "parties": "Enbridge, Salt Creek Midstream",
+   "sources": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/enbridge-to-extend-permian-export-value-chain-with-acquisition-of-salt-creek-midstreams-crude-gathering-business-302859894.html",
+     "title": "Enbridge to Extend Permian Export Value Chain",
+     "page_age": "",
+     "passages": [
+      "definitive agreement to acquire Salt Creek Midstream's crude oil gathering business, comprising 100% of the Orla and Wink North systems and a 50% interest in the Delaware Crossing (DCX) system for cash consideration of US$600 million"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "definitive agreement to acquire Salt Creek Midstream's crude oil gathering business, comprising 100% of the Orla and Wink North systems and a 50% interest in the Delaware Crossing (DCX) system for cash consideration of US$600 million",
+   "checked": {
+    "by": "second reader, crude 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-10",
+    "what": "Enbridge closed the purchase in October.",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/enbridge-reports-strong-third-quarter-results-places-over-3-billion-of-gas-transmission-projects-into-service-and-reaffirms-2026-financial-guidance-302931417.html"
+    ],
+    "said": "In October, we closed our acquisition of Salt Creek Midstream's crude oil gathering business, extending our position deeper into the Permian basin",
+    "publisher": "Enbridge",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-08-12",
+   "what": "A federal appeals court vacated the Maritime Administration's approval of Texas GulfLink, because the port's pipeline would cross the planned pipeline of the SPOT port and the law allows one deepwater port to an area.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "US Court of Appeals for the Fifth Circuit, Citizens for Clean Air & Clean Water in Brazoria County, Maritime Administration, Texas GulfLink",
+   "sources": [
+    {
+     "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-60202-CV0.pdf",
+     "title": "Citizens for Clean Air & Clean Water in Brazoria County v. US Department of Transportation, No. 25-60202",
+     "page_age": "",
+     "passages": [
+      "Texas GulfLink’s application area, properly drawn, would have intersected with SPOT’s planned pipeline; thus, MARAD’s ROD approving Texas GulfLink’s application violated the DWPA’s requirement that only one deepwater port be approved per application area. Accordingly, we GRANT the petition for review, VACATE the ROD, and REMAND for further proceedings."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 3",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "Texas GulfLink’s application area, properly drawn, would have intersected with SPOT’s planned pipeline; thus, MARAD’s ROD approving Texas GulfLink’s application violated the DWPA’s requirement that only one deepwater port be approved per application area. Accordingly, we GRANT the petition for review, VACATE the ROD, and REMAND for further proceedings.",
+   "checked": {
+    "by": "second reader, crude 3",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-18",
+    "what": "The Maritime Administration designated the port's application area again, now with its offshore pipeline, because an appeals court had found the first area in error, and called for any other applications for a port there.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25796.htm"
+    ],
+    "said": "calls for submission of any applications for licenses for the ownership, construction, and operation of a deepwater port within the designated application area. ... a methodology that the U.S. Court of Appeals for the Fifth Circuit found was in error ... MARAD is designating the application area for Texas GulfLink's application to include its offshore pipeline",
+    "publisher": "Maritime Administration (Federal Register, 91 FR 83951)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 3",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-07-08",
+   "what": "The Energy Information Administration reported that crude exports averaged a record 5.6 million barrels a day in April, 21% above the record of December 2023.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=67825",
+     "title": "Today in Energy, 8 July 2026",
+     "page_age": "",
+     "passages": [
+      "Crude oil exports made up the largest share of total petroleum exports, averaging 5.6 million b/d in April, 21% more than the previous record set in December 2023."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Crude oil exports made up the largest share of total petroleum exports, averaging 5.6 million b/d in April, 21% more than the previous record set in December 2023.",
+   "checked": {
+    "by": "second reader, crude 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-30",
+    "what": "Later months are out: May was higher still, at 5,728 thousand barrels a day, and September was down to 4,098.",
+    "pages": [
+     "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCREXUS2&f=M"
+    ],
+    "said": "2026 3,922 4,345 4,043 5,593 5,728 4,735 3,556 3,992 4,098",
+    "publisher": "EIA",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-06-17",
+   "what": "The United States and Iran signed a memorandum meant, among other things, to bring ships back through the Strait of Hormuz.",
+   "kind": "other",
+   "rank": 2,
+   "parties": "United States, Iran",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=67865",
+     "title": "Today in Energy",
+     "page_age": "",
+     "passages": [
+      "On June 17, the United States and Iran signed a Memorandum of Understanding (MOU) that, among other things, sought to resume traffic through the Strait of Hormuz."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "On June 17, the United States and Iran signed a Memorandum of Understanding (MOU) that, among other things, sought to resume traffic through the Strait of Hormuz.",
+   "checked": {
+    "by": "second reader, crude 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-07-07",
+    "what": "Military strikes resumed on 7 July, and crude prices rose.",
+    "pages": [
+     "https://www.eia.gov/todayinenergy/detail.php?id=68245"
+    ],
+    "said": "Following the resumption of military strikes on July 7, crude oil prices increased",
+    "publisher": "EIA",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-06-10",
+   "what": "The Energy Department asked for bids to borrow up to 40 million barrels of crude from the Strategic Petroleum Reserve.",
+   "kind": "loan, guarantee, award or programme",
+   "rank": 2,
+   "parties": "US Department of Energy",
+   "sources": [
+    {
+     "url": "https://www.energy.gov/hgeo/opr/articles/energy-department-issues-rfp-advance-president-trumps-172-million-barrel",
+     "title": "Energy Department Issues RFP to Advance President Trump's 172-Million-Barrel Strategic Petroleum Reserve Exchange",
+     "page_age": "",
+     "passages": [
+      "today issued a Request for Proposal (RFP) for an exchange of up to 40 million barrels of crude oil from the Strategic Petroleum Reserve (SPR)."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "today issued a Request for Proposal (RFP) for an exchange of up to 40 million barrels of crude oil from the Strategic Petroleum Reserve (SPR).",
+   "checked": {
+    "by": "second reader, crude 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-09-29",
+    "what": "The department asked again for bids on up to 40 million barrels.",
+    "pages": [
+     "https://www.energy.gov/articles/united-states-energy-department-continues-execution-strategic-reserve-release-commitments"
+    ],
+    "said": "today issued a Request for Proposal (RFP) for an exchange of up to 40 million barrels of crude oil from the Strategic Petroleum Reserve (SPR)",
+    "publisher": "US Department of Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-05-08",
+   "what": "Enbridge said the expansions of its Gray Oak pipeline and of storage at its Ingleside crude export terminal had entered service.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "Enbridge",
+   "sources": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/enbridge-reports-strong-first-quarter-results-reaffirms-2026-financial-guidance-and-grows-secured-backlog-to-40-billion-302766377.html",
+     "title": "Enbridge Reports Strong First Quarter Results",
+     "page_age": "",
+     "passages": [
+      "the Enbridge Ingleside Energy Center Phase VII storage expansion and Gray Oak pipeline expansion entered service"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "the Enbridge Ingleside Energy Center Phase VII storage expansion and Gray Oak pipeline expansion entered service",
+   "checked": {
+    "by": "second reader, crude 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-05-08",
+    "what": "Both are in service.",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/enbridge-reports-strong-first-quarter-results-reaffirms-2026-financial-guidance-and-grows-secured-backlog-to-40-billion-302766377.html"
+    ],
+    "said": "the Enbridge Ingleside Energy Center Phase VII storage expansion and Gray Oak pipeline expansion entered service",
+    "publisher": "Enbridge",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-05-05",
+   "what": "Sentinel Midstream announced the start of Texas GulfLink, a deepwater crude export port off Freeport, Texas, with money from the trade agreement between the United States and Japan.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "Sentinel Midstream, Government of Japan, US Department of Commerce",
+   "sources": [
+    {
+     "url": "https://www.texasgulflink.com/sentinel-midstream-advances-texas-gulflink-deepwater-port/",
+     "title": "Sentinel Midstream Advances Texas GulfLink Deepwater Port",
+     "page_age": "",
+     "passages": [
+      "Sentinel Midstream LLC (Sentinel) today announced the commencement of its Texas GulfLink deepwater port (Texas GulfLink or the Project), marking a significant milestone enabled by funding received pursuant to the U.S.-Japan Trade Agreement."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 3",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Sentinel Midstream LLC (Sentinel) today announced the commencement of its Texas GulfLink deepwater port (Texas GulfLink or the Project), marking a significant milestone enabled by funding received pursuant to the U.S.-Japan Trade Agreement.",
+   "checked": {
+    "by": "second reader, crude 3",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-18",
+    "what": "The Maritime Administration designated the port's application area again, now with its offshore pipeline, because an appeals court had found the first area in error, and called for any other applications for a port there.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25796.htm"
+    ],
+    "said": "calls for submission of any applications for licenses for the ownership, construction, and operation of a deepwater port within the designated application area. ... a methodology that the U.S. Court of Appeals for the Fifth Circuit found was in error ... MARAD is designating the application area for Texas GulfLink's application to include its offshore pipeline",
+    "publisher": "Maritime Administration (Federal Register, 91 FR 83951)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 3",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-04-24",
+   "what": "US crude exports reached 6,438 thousand barrels a day in the week ending 24 April 2026.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCREXUS2&f=W",
+     "title": "Weekly U.S. Exports of Crude Oil",
+     "page_age": "",
+     "passages": [
+      "04/24 6,438"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "04/24 6,438",
+   "checked": {
+    "by": "second reader, crude 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-11",
+    "what": "Weekly exports have since come down to 4,284 thousand barrels a day.",
+    "pages": [
+     "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCREXUS2&f=W"
+    ],
+    "said": "2026-Dec 12/04 3,538 12/11 4,284",
+    "publisher": "EIA",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-04-24",
+   "what": "The United States sent out more crude than it brought in during the week ending 24 April 2026: net imports were minus 688 thousand barrels a day.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCRNTUS2&f=W",
+     "title": "Weekly U.S. Net Imports of Crude Oil",
+     "page_age": "",
+     "passages": [
+      "04/24 -688"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "04/24 -688",
+   "checked": {
+    "by": "second reader, crude 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-11",
+    "what": "The country is a net importer of crude again, by 1,216 thousand barrels a day.",
+    "pages": [
+     "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCRNTUS2&f=W"
+    ],
+    "said": "2026-Dec 12/04 2,906 12/11 1,216",
+    "publisher": "EIA",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-04-20",
+   "what": "The President found that petroleum production, refining, pipelines, storage and marine terminals are essential to the national defense.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "The White House, US Department of Energy",
+   "sources": [
+    {
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/04/presidential-determination-pursuant-to-section-303-of-the-defense-production-act-of-1950-as-amended-on-domestic-petroleum-production-refining-and-logistics-capacity/",
+     "title": "Presidential Determination Pursuant to Section 303 of the Defense Production Act, on Domestic Petroleum Production, Refining, and Logistics Capacity",
+     "page_age": "",
+     "passages": [
+      "domestic petroleum production, refining, and logistics capacity, including exploration and production, gathering and transmission pipelines, storage, and marine terminals, are industrial resources, materials, or critical technology items essential to the national defense"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "domestic petroleum production, refining, and logistics capacity, including exploration and production, gathering and transmission pipelines, storage, and marine terminals, are industrial resources, materials, or critical technology items essential to the national defense",
+   "checked": {
+    "by": "second reader, crude 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-10-22",
+    "what": "The President made the same finding for the Secretary of War.",
+    "pages": [
+     "https://www.whitehouse.gov/presidential-actions/2026/10/presidential-determination-pursuant-to-section-303-of-the-defense-production-act-of-1950-as-amended-on-domestic-petroleum-production-refining-and-logistics-capacity-c139/"
+    ],
+    "said": "October 22, 2026 MEMORANDUM FOR THE SECRETARY OF WAR",
+    "publisher": "The White House",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-04-17",
+   "what": "Japan's state bank lent about $104 million, part of a co-financing of about $313 million, to a US company investing in a deepwater crude export terminal off Texas.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Japan Bank for International Cooperation, Japan Invest 2 LLC, Nippon Export and Investment Insurance",
+   "sources": [
+    {
+     "url": "https://www.jbic.go.jp/en/information/press/press-2026/press_00016.html",
+     "title": "Financing for Crude Oil Transportation and Export Infrastructure Project in United States",
+     "page_age": "",
+     "passages": [
+      "signed on April 17 a loan agreement amounting to approximately USD104 million with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC. The loan is co-financed with private financial institutions, bringing the total co-financing amount to approximately USD313 million. ... This project will develop a crude oil export terminal in deep waters off the coast of Texas"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "signed on April 17 a loan agreement amounting to approximately USD104 million with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC. The loan is co-financed with private financial institutions, bringing the total co-financing amount to approximately USD313 million. ... This project will develop a crude oil export terminal in deep waters off the coast of Texas",
+   "checked": {
+    "by": "second reader, crude 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-10-20",
+    "what": "The bank raised its loan to about $283 million, and the co-financing to about $850 million.",
+    "pages": [
+     "https://www.jbic.go.jp/en/information/press/press-2026/press_00100.html"
+    ],
+    "said": "increased on October 20 the maximum amount of financing available under its loan agreement with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC, to approximately USD283 million (from approximately USD138 million*1). The loan is co-financed with private financial institutions, bringing the total co-financing amount to approximately USD850 million.",
+    "publisher": "Japan Bank for International Cooperation",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-04-15",
+   "what": "The Port of Corpus Christi reported crude exports above 2.4 million barrels a day in March 2026, among its highest months.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Port of Corpus Christi",
+   "sources": [
+    {
+     "url": "https://portofcc.com/port-of-corpus-christi-customers-move-record-tonnage-in-first-quarter-of-2026/",
+     "title": "Port of Corpus Christi Customers Move Record Tonnage in First Quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "Crude oil exports exceeded 2.4 million barrels per day in March 2026, one of the highest monthly levels seen in this market."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Crude oil exports exceeded 2.4 million barrels per day in March 2026, one of the highest monthly levels seen in this market.",
+   "checked": {
+    "by": "second reader, crude 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-10-20",
+    "what": "Crude shipments in the third quarter were 30.4 million tons, 2.8% below a year before.",
+    "pages": [
+     "https://portofcc.com/port-of-corpus-christi-announces-third-quarter-volumes-and-nine-month-tonnage-record/"
+    ],
+    "said": "Crude oil shipments totaled 30.4 million tons, a 2.8% decrease from the third quarter of 2025.",
+    "publisher": "Port of Corpus Christi",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-04-14",
+   "what": "Vortexa, which tracks oil cargoes, took a $50m debt financing from Oxford Finance.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "Vortexa, Oxford Finance",
+   "sources": [
+    {
+     "url": "https://assets.ctfassets.net/flb0vcva9nx7/6hpLHzSx3XCIXpQOXqbvCq/c8266b156edebc4623bd4341cb5ff826/Vortexa_Oxford_-_Press_Release_-_April_14th_2026.pdf",
+     "title": "Vortexa and Oxford Finance, press release",
+     "page_age": "",
+     "passages": [
+      "today announced a $50m strategic debt financing with Oxford Finance LLC, complementing its Series C financing led by Morgan Stanley"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "today announced a $50m strategic debt financing with Oxford Finance LLC, complementing its Series C financing led by Morgan Stanley",
+   "checked": {
+    "by": "second reader, crude 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-04-14",
+    "what": "The financing was announced as made; no later round is on the company's press page.",
+    "pages": [
+     "https://assets.ctfassets.net/flb0vcva9nx7/6hpLHzSx3XCIXpQOXqbvCq/c8266b156edebc4623bd4341cb5ff826/Vortexa_Oxford_-_Press_Release_-_April_14th_2026.pdf"
+    ],
+    "said": "today announced a $50m strategic debt financing with Oxford Finance LLC, complementing its Series C financing led by Morgan Stanley",
+    "publisher": "Vortexa",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-04",
+   "what": "Crude exports through the Port of Corpus Christi averaged 2,518,931 barrels a day in April 2026, their highest month of the year so far.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Port of Corpus Christi",
+   "sources": [
+    {
+     "url": "https://portofcc.com/transparency/by-the-numbers/outbound-crude-oil-domestic-and-export-markets/",
+     "title": "Outbound Crude Oil: Domestic and Export Markets",
+     "page_age": "",
+     "passages": [
+      "Outbound Crude Oil - Domestic and Export Markets 2026 BPD Jan’26 Feb’26 Mar’26 Apr’26 May’26 Jun’26 Jul’26 Aug’26 Sep’26 Oct’26 Nov’26 Dec’26 ... Exports 2,125,295 2,167,672 2,462,665 2,518,931 2,402,899 2,230,426 1,924,566 2,011,175 2,178,429 2,296,922 2,144,680"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Outbound Crude Oil - Domestic and Export Markets 2026 BPD Jan’26 Feb’26 Mar’26 Apr’26 May’26 Jun’26 Jul’26 Aug’26 Sep’26 Oct’26 Nov’26 Dec’26 ... Exports 2,125,295 2,167,672 2,462,665 2,518,931 2,402,899 2,230,426 1,924,566 2,011,175 2,178,429 2,296,922 2,144,680",
+   "checked": {
+    "by": "second reader, crude 2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11",
+    "what": "They averaged 2,144,680 barrels a day in November.",
+    "pages": [
+     "https://portofcc.com/transparency/by-the-numbers/outbound-crude-oil-domestic-and-export-markets/"
+    ],
+    "said": "Outbound Crude Oil - Domestic and Export Markets 2026 BPD Jan’26 Feb’26 Mar’26 Apr’26 May’26 Jun’26 Jul’26 Aug’26 Sep’26 Oct’26 Nov’26 Dec’26 ... Exports 2,125,295 2,167,672 2,462,665 2,518,931 2,402,899 2,230,426 1,924,566 2,011,175 2,178,429 2,296,922 2,144,680",
+    "publisher": "Port of Corpus Christi",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-03-17",
+   "what": "The Department of Homeland Security waived the Jones Act, the law on ships that carry cargo between US ports, for a time.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "US Department of Homeland Security",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=67386",
+     "title": "Today in Energy, 26 March 2026",
+     "page_age": "",
+     "passages": [
+      "On March 17, the U.S. Department of Homeland Security issued a temporary waiver for compliance with the Jones Act, which may contribute to additional shifts in global shipping and tanker availability."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "On March 17, the U.S. Department of Homeland Security issued a temporary waiver for compliance with the Jones Act, which may contribute to additional shifts in global shipping and tanker availability.",
+   "checked": {
+    "by": "second reader, crude 2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-13",
+    "what": "The department approved a third extension, of 90 days from 16 November; cargo must be loaded by 14 February 2027.",
+    "pages": [
+     "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/432c16c"
+    ],
+    "said": "the Department of Homeland Security (DHS) has approved a third extension of the waiver, dated March 17, 2026, at the request of the Department of War (DOW). The waiver will be extended for an additional 90-day period commencing on November 16, 2026, at 12:00 a.m. Eastern Time. ... any covered product must be loaded onboard the relevant vessel before the deadline expires at 11:59 pm Eastern Time on Sunday, February 14, 2027.",
+    "publisher": "US Customs and Border Protection",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-03-11",
+   "what": "The President authorized the release of 172 million barrels from the Strategic Petroleum Reserve, the US part of a 400 million barrel release by 32 nations.",
+   "kind": "loan, guarantee, award or programme",
+   "rank": 1,
+   "parties": "US Department of Energy, International Energy Agency",
+   "sources": [
+    {
+     "url": "https://www.energy.gov/articles/united-states-release-172-million-barrels-oil-strategic-petroleum-reserve",
+     "title": "United States to Release 172 Million Barrels of Oil From the Strategic Petroleum Reserve",
+     "page_age": "",
+     "passages": [
+      "32 member nations of the International Energy Agency unanimously agreed to President Trump's request to lower energy prices with a coordinated release of 400 million barrels of oil and refined products from their respective reserves. ... President Trump authorized the Department of Energy to release 172 million barrels from the Strategic Petroleum Reserve, beginning next week."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "32 member nations of the International Energy Agency unanimously agreed to President Trump's request to lower energy prices with a coordinated release of 400 million barrels of oil and refined products from their respective reserves. ... President Trump authorized the Department of Energy to release 172 million barrels from the Strategic Petroleum Reserve, beginning next week.",
+   "checked": {
+    "by": "second reader, crude 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-10-29",
+    "what": "The department said its latest awards completed the release of 172 million barrels.",
+    "pages": [
+     "https://www.energy.gov/hgeo/opr/articles/energy-department-awards-contracts-strategic-petroleum-reserve-part-president"
+    ],
+    "said": "DOE's latest awards of more than 40 million barrels complete our commitment to release 172 million barrels from the Strategic Petroleum Reserve",
+    "publisher": "US Department of Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-03-10",
+   "what": "The Energy Information Administration reported that US crude exports fell 3% in 2025 to 4.0 million barrels a day, the first yearly fall since 2021.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=67324",
+     "title": "Today in Energy, 10 March 2026",
+     "page_age": "",
+     "passages": [
+      "Annual U.S. crude oil exports in 2025 decreased 3% from 2024, the first annual decrease since 2021. ... In 2025, the United States exported 4.0 million b/d of crude oil"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Annual U.S. crude oil exports in 2025 decreased 3% from 2024, the first annual decrease since 2021. ... In 2025, the United States exported 4.0 million b/d of crude oil",
+   "checked": {
+    "by": "second reader, crude 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-03-10",
+    "what": "The count for the year 2025 is published.",
+    "pages": [
+     "https://www.eia.gov/todayinenergy/detail.php?id=67324"
+    ],
+    "said": "Annual U.S. crude oil exports in 2025 decreased 3% from 2024, the first annual decrease since 2021.",
+    "publisher": "EIA",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-03-02",
+   "what": "Iran closed the Strait of Hormuz, and tanker rates from the US Gulf Coast rose to record highs as demand for crude rose and ships ran short.",
+   "kind": "failure, fire or closure",
+   "rank": 1,
+   "parties": "Iran",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=67386",
+     "title": "Today in Energy, 26 March 2026",
+     "page_age": "",
+     "passages": [
+      "The price increase followed Iran's closure of the Strait of Hormuz on March 2. ... Crude oil tanker rates from the Americas, especially the U.S. Gulf Coast, also rose to record highs because of high demand for crude oil and fewer vessels available for shipment."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "The price increase followed Iran's closure of the Strait of Hormuz on March 2. ... Crude oil tanker rates from the Americas, especially the U.S. Gulf Coast, also rose to record highs because of high demand for crude oil and fewer vessels available for shipment.",
+   "checked": {
+    "by": "second reader, crude 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-19",
+    "what": "The conflict runs on. Shipments through the strait rose in the third quarter from the second, when they were severely constrained.",
+    "pages": [
+     "https://www.eia.gov/todayinenergy/detail.php?id=68485"
+    ],
+    "said": "Oil shipments through the Strait of Hormuz and Suez Canal each increased while those through the Bab el-Mandeb decreased compared with the second quarter, when flows were severely constrained following the onset of the conflict with Iran. ... Steadily increasing flows through the Strait of Hormuz have helped push prices down.",
+    "publisher": "EIA",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-01-29",
+   "what": "Texas GulfLink received its federal license to build and run a deepwater port for crude exports, more than six years after it applied.",
+   "kind": "licence or permit",
+   "rank": 1,
+   "parties": "Texas GulfLink, Sentinel Midstream, Maritime Administration",
+   "sources": [
+    {
+     "url": "https://www.texasgulflink.com/home/project-overview/",
+     "title": "Project Overview",
+     "page_age": "",
+     "passages": [
+      "Texas GulfLink applied with the Maritime Administration (“MARAD”) for a license to construct, own, operate, and decommission the crude oil export terminal on May 30, 2019 and received its license on January 29, 2026."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 3",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Texas GulfLink applied with the Maritime Administration (“MARAD”) for a license to construct, own, operate, and decommission the crude oil export terminal on May 30, 2019 and received its license on January 29, 2026.",
+   "checked": {
+    "by": "second reader, crude 3",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-18",
+    "what": "The Maritime Administration designated the port's application area again, now with its offshore pipeline, because an appeals court had found the first area in error, and called for any other applications for a port there.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25796.htm"
+    ],
+    "said": "calls for submission of any applications for licenses for the ownership, construction, and operation of a deepwater port within the designated application area. ... a methodology that the U.S. Court of Appeals for the Fifth Circuit found was in error ... MARAD is designating the application area for Texas GulfLink's application to include its offshore pipeline",
+    "publisher": "Maritime Administration (Federal Register, 91 FR 83951)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 3",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-01",
+   "what": "The Transportation Department announced that the Maritime Administration will take over deepwater port licensing from the Coast Guard.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "US Department of Transportation, Maritime Administration, US Coast Guard",
+   "sources": [
+    {
+     "url": "https://www.texasgulflink.com/trumps-transportation-secretary-uleashes-american-energy/",
+     "title": "Accelerating deepwater port licensing will unleash American energy dominance",
+     "page_age": "",
+     "passages": [
+      "U.S. Secretary of Transportation Sean P. Duffy today announced the Maritime Administration (MARAD) will take on oversight of deepwater port licensing from the U.S. Coast Guard (USCG)."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "U.S. Secretary of Transportation Sean P. Duffy today announced the Maritime Administration (MARAD) will take on oversight of deepwater port licensing from the U.S. Coast Guard (USCG).",
+   "checked": {
+    "by": "second reader, crude 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-02-03",
+    "what": "The department announced the first license, to Texas GulfLink, and dated the change of oversight to January.",
+    "pages": [
+     "https://www.crestafunds.com/trumps-transportation-secretary-sean-p-duffy-unleashes-american-energy-awards-texas-gulflink-first-u-s-deepwater-port-license/"
+    ],
+    "said": "Texas GulfLink, LLC received a license to own, construct, and operate a deepwater port for the export of crude oil from the United States. ... Secretary Duffy announced in January that MARAD will take over and streamline the deepwater port licensing process.",
+    "publisher": "Cresta Fund Management (the department's release)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    }
+   }
+  }
+ ],
+ "leads": [],
+ "left_out": [],
+ "passes": [],
+ "gaps": []
+}
