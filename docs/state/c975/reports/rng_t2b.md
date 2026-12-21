@@ -1,5 +1,5 @@
 # Renewable natural gas for transport (D3 RINs)
-Run standin | geography United States | built 2026-12-21T23:14:31Z | 89 sources cited
+Run standin | geography United States | built 2026-12-21T23:27:43Z | 91 sources cited
 
 ## Scope and definitions
 Definition: Renewable natural gas (RNG) for transport is biogas from landfills, manure and food waste, cleaned to pipeline quality and sold as vehicle fuel. It earns Renewable Identification Numbers (RINs) under the federal Renewable Fuel Standard, which the US Environmental Protection Agency (EPA) runs, and credits under state fuel programs such as California's Low Carbon Fuel Standard. [S29, S31, S65, S78]
@@ -65,7 +65,7 @@ EPA's final rule of 27 March 2026 requires 1.36 billion cellulosic RINs for 2026
 - 2026-09-08 Treasury and the IRS: Treasury and the IRS issued Notice 2026-53, whose 2026 table of 45Z emissions rates lists dairy manure and swine manure as feedstocks of their own, and which lets a producer of manure-based fuel use the farm's own earlier manure management to work out its rate. [S23] | https://www.irs.gov/pub/irs-drop/n-26-53.pdf
 - 2026-08-31 EPA: EPA decided 34 small refinery petitions for the 2025 compliance year of the Renewable Fuel Standard: 18 full exemptions, 11 half exemptions, three denied and two ineligible. | why: EPA proposed on 13 October 2026 to revise its 2026 and 2027 reallocation volumes, because more was exempted for 2025 than it had projected. [S25, S13] | https://www.epa.gov/renewable-fuel-standard/august-31-2026-decisions-petitions-rfs-small-refinery-exemptions
 - 2026-06-12 Department of Energy: The first version of the 45ZCF-GREET model to take in some of the 2025 tax law's changes to the 45Z credit was released. | why: The September 2026 revision added pathways for RNG from dairy manure and from swine manure; the June version had ruled out the generic animal manure pathway. [S23, S28] | https://www.irs.gov/pub/irs-drop/n-26-53.pdf
-- 2026-05-29 D.C. Circuit: The American Fuel & Petrochemical Manufacturers sued in the D.C. Circuit to challenge EPA's Renewable Fuel Standard volumes for 2026 and 2027. | why: As of 3 June 2026, the case was filed and its brief was still to come; no decision was found. [S32] | https://www.afpm.org/newsroom/news/afpm-suing-epa-over-rfs-set-2-rule-administrations-most-expensive-regulation
+- 2026-05-29 D.C. Circuit: The American Fuel & Petrochemical Manufacturers sued in the D.C. Circuit to challenge EPA's Renewable Fuel Standard volumes for 2026 and 2027. | why: The case was filed and its brief was still to come; no decision was found (as of 3 June 2026). [S32] | https://www.afpm.org/newsroom/news/afpm-suing-epa-over-rfs-set-2-rule-administrations-most-expensive-regulation
 - 2026-04-01 New Mexico Environment Department: New Mexico's Clean Transportation Fuel Program, a credit market on the carbon intensity of transport fuel, began its first compliance period, which runs to 31 December 2027; biomethane is among the fuels that can apply for a pathway. [S37] | https://www.env.nm.gov/clean-transportation-fuel-program/
 - 2026-03-27 EPA: EPA announced its final Renewable Fuel Standard volumes for 2026 and 2027: 1.36 billion cellulosic RINs for 2026 and 1.43 billion for 2027; the same rule partly waived the 2025 cellulosic requirement, to 1.21 billion, because too little was produced. | why: EPA proposed on 13 October 2026 to revise the 2026 and 2027 volumes that make up for small refinery exemptions, because more were granted for 2025 than it had projected. [S39, S13] | https://www.epa.gov/renewable-fuel-standard/final-renewable-fuel-standards-2026-and-2027
 - 2026-03 EPA: EPA set the price of a cellulosic waiver credit for 2025 at USD 1.91; a refiner or importer can use such credits to meet that year's cellulosic (D3) standard. [S42] | https://www.epa.gov/renewable-fuel-standard/cellulosic-waiver-credits-under-renewable-fuel-standard-program
@@ -111,7 +111,7 @@ Open questions:
 | UGI Energy Services |  | Subsidiary | RNG marketer and developer | Delivers RNG to vehicle fleets through its subsidiary GHI, which earns federal and California fuel credits, and develops, owns and operates RNG plants. Owned by UGI Corporation. | no round applies (a subsidiary) | 2026-09-30 | S60 |
 | TotalEnergies SE | TTE | Public | Energy company and joint venture partner | Partner of Clean Energy Fuels in 50-50 joint ventures for dairy RNG plants in the US; one project is running and is expected to make up to 0.8 million gallons equivalent a year. | not applicable | 2026-09-30 | S47, S62, S35 |
 | CalBioGas Hilmar LLC |  | Private | Dairy RNG joint venture | Runs the Hilmar cluster in California: gas from eight family dairy farms is cleaned at one central plant and put into the pipeline as fuel for trucks and buses; about 250,000 MMBtu of RNG produced since December 2024. Owned by Chevron and California Bioenergy LLC, as partners (shares not given). | no round applies (a joint venture) | 2026-02-02 | S63, S64 |
-| Sagepoint Energy |  | Private | RNG developer and trucking operator | Turns landfill gas and dairy waste into pipeline-quality RNG, and runs a trucking arm, Sagepoint Logistics, which said in September 2026 that it had doubled its fleet with 60 RNG-powered trucks. Owned by Funds managed by Ares Management's Infrastructure Opportunities strategy (majority owner), with an unregulated affiliate of NorthWestern Energy as a minority investor. | no round applies (owned by funds) | 2026-09-22 | S65, S66 |
+| Sagepoint Energy |  | Private | RNG developer and trucking operator | Turns landfill gas and dairy waste into pipeline-quality RNG, and runs a trucking arm, Sagepoint Logistics, which said in September 2026 that it had doubled its fleet with 60 RNG-powered trucks. Owned by funds managed by Ares Management's Infrastructure Opportunities strategy (majority owner), with an unregulated affiliate of NorthWestern Energy as a minority investor. | no round applies (owned by funds) | 2026-09-22 | S65, S66 |
 | BerQ RNG |  | Private | RNG developer and producer | Develops, owns and runs RNG plants, among them the Rialto Bioenergy Facility, a food waste plant in California; Lotus Infrastructure Partners holds a controlling stake. | no round applies (owned by funds) | 2026-11-19 | S4, S67 |
 | Novilla RNG, LLC |  | Private | Dairy RNG developer and producer | Designs, builds, owns and runs dairy RNG projects, five of them operating in June 2026, and is building two in South Dakota with USD 45 million of senior secured debt. Owned by ERA Infra Fund I LP, advised by ERA Partners LLC, which made a majority equity investment in December 2021. | Majority equity investment, amount not disclosed, December 2021, from ERA Infra Fund I LP, advised by ERA Partners LLC | 2026-06-29 | S68, S69, S70 |
 | Shell plc | SHEL | Public | Oil and gas company and RNG producer | Shell Biogas, built on Nature Energy, which Shell acquired in 2023, is one of Europe's largest producers of RNG; by 2025 Shell operated 17 biogas plants across Europe and the USA. | not applicable | 2025-12-31 | S71, S72 |
@@ -119,20 +119,21 @@ Open questions:
 | U.S. Energy (U.S. Gain) |  | Subsidiary | RNG marketer | Buys, markets and supplies RNG, for vehicle fleets among others, and handles compliance: over 55 projects and over 140 transport distribution points, by its own count. Owned by U.S. Venture, Inc. | no round applies (a subsidiary) | 2026-12-21 | S75, S76 |
 | GFL Environmental Inc. | GFL | Public | Waste company | Waste company that owns half of two landfill RNG plants under construction with OPAL Fuels, at the Stones Throw Landfill in Alabama and the Grady Road Landfill in Georgia. | not applicable | 2026-06-03 | S30, S77 |
 | Vanguard Renewables |  | Private | Food waste RNG producer | Turns food waste into RNG; a portfolio company of Global Infrastructure Partners, a part of BlackRock. | no round applies (owned by funds) | 2026-10-01 | S78, S22 |
-| Mobius Renewables (GreenGasUSA) |  | Private | RNG developer and producer | Develops, owns and runs RNG plants; with the six US landfill gas plants it bought from Air Liquide in May 2026 and GreenGasUSA it generates and distributes over 5.5 million MMBtu a year in North America and Europe. Owned by Funds managed by IFM Investors. | no round applies (owned by funds) | 2026-05-04 | S34 |
+| Mobius Renewables (GreenGasUSA) |  | Private | RNG developer and producer | Develops, owns and runs RNG plants; with the six US landfill gas plants it bought from Air Liquide in May 2026 and GreenGasUSA it generates and distributes over 5.5 million MMBtu a year in North America and Europe. Owned by funds managed by IFM Investors. | no round applies (owned by funds) | 2026-05-04 | S34 |
 | Viridi Energy |  | Private | Landfill RNG developer | Develops and runs landfill RNG plants: its plant in Baldwin County, Alabama began operating in April 2025, and it started building one at the City of Lincoln's landfill in July 2026. Backed by Warburg Pincus (lead) and Green Rock Energy Partners. | line of equity commitment, about USD 320 million, June 2022, led by Warburg Pincus | 2026-07-14 | S79, S80, S81 |
 | Waga Energy | Euronext Paris: WAGA | Public | Landfill gas upgrading company | Builds, owns and operates units that upgrade landfill gas into biomethane for the gas grid, in the US among other countries: 61 units worldwide, 38 of them operating and 23 under construction. | not applicable | 2026-12-21 | S82, S83 |
 | Terreva Renewables |  | Subsidiary | RNG developer and producer | Develops, owns and runs RNG projects with capacity to produce more than 3.9 million MMBtu a year, by its own count. Owned by CIM Group. | no round applies (a subsidiary) | 2026-12-21 | S84 |
 | Anew Climate |  | Private | Carbon credit and RNG compliance company | Works in carbon credits and RNG, RNG compliance included: over 400 projects across the two, by its own count. Backed by TPG Rise Fund and NGP Energy. | no round applies (owned by funds) | 2026-12-21 | S85, S86 |
-| Neogenyx Fuels |  | Subsidiary | RNG developer and producer | Develops, owns and operates plants that turn raw biogas from waste into fuel and energy, RNG among them. Owned by Ameresco, which keeps control (70%), with HA Sustainable Infrastructure Capital, HASI, holding 30%. | no round applies (a subsidiary) | 2026-12-21 | S88, S52 |
-| Pine Creek RNG |  | Private | RNG developer and producer | Develops, owns and operates RNG plants: five operating in Washington, Utah, Iowa and Illinois, producing about 1.5 million MMBtu a year. Owned by Pine Creek Renewables, of which it is a division. | not disclosed | 2026-05-14 | S89 |
+| Neogenyx Fuels |  | Subsidiary | RNG developer and producer | Develops, owns and operates plants that turn raw biogas from waste into fuel and energy, RNG among them. Owned by Ameresco, which keeps control (70%), with HA Sustainable Infrastructure Capital, HASI, holding 30%. | no round applies (a subsidiary) | 2026-12-21 | S89, S52, S88 |
+| Pine Creek RNG |  | Private | RNG developer and producer | Develops, owns and operates RNG plants: five operating in Washington, Utah, Iowa and Illinois, producing about 1.5 million MMBtu a year. Owned by Pine Creek Renewables, of which it is a division. | no round found on its own pages | 2026-05-14 | S90, S89 |
+| Maas Energy Works |  | Private | Dairy digester developer | Develops, owns and runs dairy digester and RNG projects in nine states, with over 90 digester facilities developed. Owned by Family-owned; its founders are Daryl and Christianna Maas. | no round applies (closely held) | 2026-12-21 | S87, S88 |
 | Gevo | GEVO | Public | Ethanol and RNG producer | Makes RNG beside ethanol and sells the section 45Z tax credits both earn. | not applicable | 2026-11-19 | S18, S19 |
 | Peaks Renewables |  | Subsidiary | Landfill RNG producer | Subsidiary of Summit Utilities, Inc.; bought the Laurel Ridge landfill RNG facility in December 2026. | no round applies (a subsidiary) | 2026-12-07 | S3 |
 | Aurum Renewables LLC |  | Private | Landfill gas joint venture | Joint venture of Archaea Holdings, LLC and UGI Corporation (40%) that owns the landfill gas plant in Hegins, Pennsylvania. | not disclosed | 2026-09-30 | S60 |
 | PSI Fuels |  | Private | Fuelling station developer | Develops compressed natural gas fuelling stations in North America, with BerQ RNG as its partner in a joint venture announced in November 2026. | not disclosed | 2026-11-19 | S4 |
 
 ## Timing
-Stage: deploying at scale. OPAL Fuels produced 1.3 million MMBtu of renewable natural gas (RNG) and delivered 40.0 million gallons equivalent of fuel in the third quarter of 2026. WM began operating an RNG plant in New York in the same quarter, its eighteenth new facility completed since 2022. [S11, S31, S47]
+Stage: deploying at scale. 
 Evidence:
 - OPAL Fuels produced 1.3 million MMBtu of RNG and delivered 40.0 million gallons equivalent of fuel in the third quarter of 2026. [S31]
 - Clean Energy Fuels delivered RNG through over 570 stations in 43 states and the District of Columbia as of 30 September 2026. [S47]
@@ -145,7 +146,7 @@ The last twelve months:
 - 2026-11-19: BerQ RNG and PSI Fuels announced a joint venture under which BerQ RNG will invest in PSI Fuels' compressed natural gas fuelling stations in North America, to create new transport demand for RNG. [S4]
 - 2026-11-16: Montauk Renewables lowered its 2026 outlook for RNG revenue to between USD 175 million and USD 180 million, a reduction it puts down to Environmental Attributes pricing, and left its RNG production outlook unchanged at 5.8 to 6.0 million MMBtu. [S5]
 - 2026-11-13: The Renewable Fuels Association urged EPA to deny a request from the governors of Alabama and Louisiana for a general waiver of the 2027 Renewable Fuel Standard requirements. EPA had not ruled: on 7 December 2026 the governors of Iowa, Nebraska and South Dakota wrote to ask it to refuse. [S6, S7]
-- 2026-11-10: Montauk Renewables told the SEC it could not file its third-quarter report on time because it was still negotiating with the lender of its senior credit facility, and that it expected a going concern qualification in the report. As of 16 November 2026, Montauk reported six days later without that qualification. [S8, S5]
+- 2026-11-10: Montauk Renewables told the SEC it could not file its third-quarter report on time because it was still negotiating with the lender of its senior credit facility, and that it expected a going concern qualification in the report. Montauk reported six days later without that qualification (as of 16 November 2026). [S8, S5]
 - 2026-11-09: OPAL Fuels said its 2026 RNG production would be modestly below its guidance range because operational improvements took longer to implement, and kept its 2026 Adjusted EBITDA guidance. [S9]
 - 2026-11-05: Clean Energy Fuels raised its 2026 outlook for adjusted EBITDA to a range of USD 75 million to USD 80 million, from USD 70 million to USD 75 million. [S10]
 - 2026-10-27: WM reported that it began operating a new renewable natural gas facility in New York in the third quarter, its eighteenth new facility completed since 2022, and that it spent USD 55 million on sustainability growth investments in the quarter, against USD 141 million a year before. [S11]
@@ -218,11 +219,11 @@ The last twelve months:
 - S46 (web): Clean Fuels Program Rule rulemaking (Chapter 173-424 WAC) https://ecology.wa.gov/regulations-permits/laws-rules-rulemaking/rulemaking/wac-173-424-455-clean-fuels-program
 - S47 (web): Clean Energy Fuels: Clean Energy Fuels Corp. https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm
 - S48 (web): bp: Archaea Energy https://www.sec.gov/Archives/edgar/data/313807/000031380726000016/bp-20260630.htm
-- S49 (web): CalBio: CalBio https://www.calbioenergy.com/
+- S49 (web): CalBio, company page https://www.calbioenergy.com/
 - S50 (web): California State Treasurer (CAEATFA): CalBio https://www.treasurer.ca.gov/caeatfa/meeting/2024/0716/4a6.pdf
 - S51 (web): Brookfield Renewable: CalBio https://www.sec.gov/Archives/edgar/data/1533232/000153323223000008/bep2022annualreport.htm
-- S52 (web): Ameresco: Ameresco https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm
-- S53 (web): Ameresco: Ameresco https://www.sec.gov/Archives/edgar/data/1488139/000162828026072159/amrc_20260930x8-kxexx991.htm
+- S52 (web): Ameresco, company page https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm
+- S53 (web): Ameresco, company page https://www.sec.gov/Archives/edgar/data/1488139/000162828026072159/amrc_20260930x8-kxexx991.htm
 - S54 (web): Kinder Morgan: Kinder Morgan, Inc. https://www.sec.gov/Archives/edgar/data/1506307/000150630726000132/kmi-20260930.htm
 - S55 (web): Kinder Morgan: Kinder Morgan, Inc. https://www.sec.gov/Archives/edgar/data/1506307/000150630726000132/R1.htm
 - S56 (web): Republic Services: Republic Services, Inc. https://www.sec.gov/Archives/edgar/data/1060391/000106039126000327/R9.htm
@@ -234,8 +235,8 @@ The last twelve months:
 - S62 (web): TotalEnergies: TotalEnergies SE https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/R1.htm
 - S63 (web): California Department of Food and Agriculture: CalBioGas Hilmar LLC https://blogs.cdfa.ca.gov/Oars-blog/index.php/2026/02/02/hilmar-cluster-making-a-real-difference/
 - S64 (web): Chevron: CalBioGas Hilmar LLC https://www.sec.gov/Archives/edgar/data/93410/000009341025000009/cvx-20241231.htm
-- S65 (web): Sagepoint Energy: Sagepoint Energy https://www.sagepointenergy.com/
-- S66 (web): Sagepoint Energy: Sagepoint Energy https://www.sagepointenergy.com/who-we-are
+- S65 (web): Sagepoint Energy, company page https://www.sagepointenergy.com/
+- S66 (web): Sagepoint Energy, company page https://www.sagepointenergy.com/who-we-are
 - S67 (web): Lotus Infrastructure Partners: BerQ RNG https://www.lotusinfrastructure.com/our-investments/
 - S68 (web): Power Sustainable: Novilla RNG, LLC https://powersustainable.com/en/news/power-sustainable-infrastructure-credit-closes-senior-secured-financing-for-novilla-rngs-dairy-renewable-natural-gas-platform/
 - S69 (web): ERA Partners: Novilla RNG, LLC https://www.erapartners.com/era-completes-strategic-investment-in-novilla-rng/
@@ -247,14 +248,16 @@ The last twelve months:
 - S75 (web): U.S. Energy: U.S. Energy (U.S. Gain) https://www.us-energy.com/alternative-energy/renewable-natural-gas/
 - S76 (web): U.S. Energy: U.S. Energy (U.S. Gain) https://www.us-energy.com/who-we-are/
 - S77 (web): GFL Environmental: GFL Environmental Inc. https://www.sec.gov/Archives/edgar/data/1780232/000110465926135446/tm2631487d1_ex99-1.htm
-- S78 (web): Vanguard Renewables: Vanguard Renewables https://www.vanguardrenewables.com/news
-- S79 (web): Viridi Energy: Viridi Energy https://viridirng.com/news
-- S80 (web): Viridi Energy: Viridi Energy https://viridirng.com/
+- S78 (web): Vanguard Renewables, company page https://www.vanguardrenewables.com/news
+- S79 (web): Viridi Energy, company page https://viridirng.com/news
+- S80 (web): Viridi Energy, company page https://viridirng.com/
 - S81 (web): Viridi Energy (PR Newswire): Viridi Energy https://www.prnewswire.com/news-releases/veteran-renewable-natural-gas-management-team-forms-viridi-energy-with-equity-commitment-from-warburg-pincus-301560125.html
-- S82 (web): Waga Energy: Waga Energy https://waga-energy.com/
-- S83 (web): Waga Energy: Waga Energy https://waga-energy.com/investors/
-- S84 (web): Terreva Renewables: Terreva Renewables https://www.terrevarenewables.com/
-- S85 (web): Anew Climate: Anew Climate https://www.anewclimate.com/
-- S86 (web): Anew Climate: Anew Climate https://www.anewclimate.com/about
-- S88 (web): Neogenyx Fuels: Neogenyx Fuels https://neogenyxfuels.com/
-- S89 (web): Constellation: Pine Creek RNG https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html
+- S82 (web): Waga Energy, company page https://waga-energy.com/
+- S83 (web): Waga Energy, company page https://waga-energy.com/investors/
+- S84 (web): Terreva Renewables, company page https://www.terrevarenewables.com/
+- S85 (web): Anew Climate, company page https://www.anewclimate.com/
+- S86 (web): Anew Climate, company page https://www.anewclimate.com/about
+- S87 (web): Maas Energy Works, company page https://www.maasenergy.com/about
+- S88 (web): Maas Energy Works, company page https://www.maasenergy.com/press-kit
+- S89 (web): Neogenyx Fuels, company page https://neogenyxfuels.com/
+- S90 (web): Constellation: Pine Creek RNG https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html

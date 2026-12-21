@@ -3567,7 +3567,7 @@ def title_past_its_fact(title, fact, log, where):
     parts = re.split(r",\s+(?=[^,]+$)", title or "")
     if len(parts) != 2:
         return title
-    wants = [(r"\bshare\b", r"\bshare\b|% of (?:all|the)\b"), (r"\b(?:high|peak)\b", r"\b(?:high(?:est)?|peak|most)\b"), (r"\b(?:low|bottom)\b", r"\b(?:low(?:est)?|least)\b")]
+    wants = [(r"\bshare\b", r"\bshare\b|% of (?:all|the)\b|percentage points?\b|% (?:had|have|of)\b"), (r"\b(?:high|peak)\b", r"\b(?:high(?:est)?|peak|most)\b"), (r"\b(?:low|bottom)\b", r"\b(?:low(?:est)?|least)\b")]
     if any(re.search(a, parts[1]) and not re.search(b, fact or "") for a, b in wants) and len(parts[0].split()) >= 4:
         log(f"    {where}: its Fact gives no figure for {parts[1]!r}; written {parts[0]!r}")
         return parts[0]
@@ -5755,7 +5755,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             and not any((by_src.get(i) or {}).get("checked") or tb.established((by_src.get(i) or {}).get("url")) for i in timing["text"].get("sources") or []):
         log(f"    timing: its line's figures stand on no page a reader knows; not written: {timing['text']['text'][:100]!r}")
         timing["text"] = {"text": "", "sources": []}
-    if not clean(timing["text"].get("text", "") if isinstance(timing["text"], dict) else "") and changed:
+    if (not clean(timing["text"].get("text", "") if isinstance(timing["text"], dict) else "") and changed) and not (owned and timing["evidence"]):
         # chain 825 (run 6dd2ca: "Stage: deploying." and nothing after it): the stage's line, when every sentence of it was
         # cut, is the latest dated event of the twelve months, with its date
         e = (timing["changed"] or changed)[0]

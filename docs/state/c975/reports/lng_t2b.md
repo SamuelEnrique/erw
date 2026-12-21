@@ -1,5 +1,5 @@
 # US LNG export terminals
-Run standin | geography United States | built 2026-12-21T23:14:31Z | 94 sources cited
+Run standin | geography United States | built 2026-12-21T23:27:44Z | 94 sources cited
 
 ## Scope and definitions
 Definition: US LNG export terminals are plants on or off the US coast that cool natural gas into liquefied natural gas (LNG), store it and load it on ships for buyers abroad. [S77, S68, S69]
@@ -43,8 +43,8 @@ Chart: LNG exports from Plaquemines, LA (Venture Global's terminal) in the month
 Source: EIA, via ERW table eia_lng_exports_monthly, retrieved 10 December 2026.
 Values (period: value): 2024-12-01: 3649; 2025-01-01: 21491; 2025-02-01: 31610; 2025-03-01: 49380; 2025-04-01: 53479; 2025-05-01: 60148; 2025-06-01: 67329; 2025-07-01: 69965; 2025-08-01: 78451; 2025-09-01: 78594; 2025-10-01: 107241; 2025-11-01: 104782; 2025-12-01: 110558; 2026-01-01: 115867; 2026-02-01: 96379; 2026-03-01: 118514; 2026-04-01: 108576; 2026-05-01: 111570; 2026-06-01: 104869; 2026-07-01: 100810; 2026-08-01: 104765; 2026-09-01: 109485
 
-### 3. LNG from Sabine Pass sells for more than a year ago and far less than in 2022
-Fact: LNG exported from Sabine Pass, Cheniere's terminal in Louisiana, was priced at USD 6.95 per Mcf in September 2026, 10% more than in September 2025 and 51% less than at its highest, USD 14.24 per Mcf in September 2022. This is the price at Sabine Pass's point of exit, not what a buyer pays on delivery. [S77, E3]
+### 3. Sabine Pass LNG export price: above last year, far below its 2022 high
+Fact: LNG exported from Sabine Pass, Cheniere's terminal in Louisiana, was priced at USD 6.95 per Mcf in September 2026, 10% more than in September 2025 and 51% less than at its highest, USD 14.24 per Mcf in September 2022. This is the price at Sabine Pass's point of exit, not what a buyer pays on delivery. The publisher gives no value for 2019, 2020 or 2021. [S77, E3]
 Chart: price of LNG exported from Sabine Pass, LA (Cheniere's terminal) in the month (EIA, point of exit) (USD/Mcf), 92 values, 2016-02-01 to 2026-09-01; series id erw:eia_lng_exports_monthly|eia:NGM_EPG0_PNG_YSPL-Z00_DMCF|export_price
 Source: EIA, via ERW table eia_lng_exports_monthly, retrieved 10 December 2026.
 Values (period: value): 2016-02-01: 3.54; 2016-03-01: 4; 2016-04-01: 3.95; 2016-05-01: 4.19; 2016-06-01: 4.71; 2016-07-01: 5.62; ...: ...; 2025-10-01: 6.28; 2025-11-01: 6.82; 2025-12-01: 8.07; 2026-01-01: 8.38; 2026-02-01: 11.52; 2026-03-01: 6.88; 2026-04-01: 6.9; 2026-05-01: 6.24; 2026-06-01: 6.78; 2026-07-01: 7.05; 2026-08-01: 6.69; 2026-09-01: 6.95
@@ -127,14 +127,14 @@ Open questions:
 | Elba Liquefaction Company, L.L.C. |  | Private | Liquefaction plant owner | Owns the 10 small liquefaction units at Elba Island, Georgia: about 2.5 million tonnes a year of LNG for export, all of it contracted to Shell. Owned by Blackstone Credit (49%), Kinder Morgan, Inc. (25.5%) and an undisclosed financial buyer (25.5%). | no round applies (a joint venture) | 2026-12-21 | S68 |
 | Kinder Morgan, Inc. | KMI | Public | Terminal owner | Owns the Elba Island LNG terminal in Georgia through Southern LNG, and 25.5% of the company that owns its liquefaction units. | not applicable | 2026-12-21 | S68, S78 |
 | Argent LNG, LLC |  | Subsidiary | Terminal developer | Plans an LNG export terminal of 25 million tonnes a year at Port Fourchon, Louisiana, the first phase of 12 million. Owned by Argent LNG HoldCo LLC, controlled by Argent LNG Holdings LLC, with Baker Hughes Energy Services LLC holding 5%. | no round applies (a subsidiary) | 2026-07-23 | S72, S32 |
-| Glenfarne |  | Private | Terminal developer | Develops LNG export projects in Alaska, Louisiana and Texas, 32.8 million tonnes a year in all, and owns 75% of Alaska LNG. | not disclosed | 2026-01-20 | S84 |
+| Glenfarne |  | Private | Terminal developer | Develops LNG export projects in Alaska, Louisiana and Texas, 32.8 million tonnes a year in all, and owns 75% of Alaska LNG. | no round found on its own pages | 2026-01-20 | S84 |
 | Texas LNG Brownsville LLC |  | Subsidiary | Terminal developer | Plans an LNG export terminal at the Port of Brownsville, Texas, allowed to export about 204.4 billion cubic feet of gas a year; it gave its builder Kiewit a limited notice to proceed in July 2026. Owned by Glenfarne Energy Transition, LLC. | no round applies (a subsidiary) | 2026-09-30 | S96, S97 |
 | Glenfarne Alaska LNG, LLC |  | Subsidiary | Terminal developer | Majority owner and developer of Alaska LNG: a gas pipeline from the North Slope first, then a terminal to export 20 million tonnes a year. Owned by Glenfarne Group. | no round applies (a subsidiary) | 2026-01-20 | S84, S98 |
 | Alaska Gasline Development Corporation |  | State-owned | Project co-owner | Holds the State of Alaska's 25% of Alaska LNG, the project Glenfarne leads. | no round applies (state-owned) | 2026-12-21 | S98, S99 |
 | Energy Transfer LP | ET | Public | Pipeline company | Suspended its Lake Charles LNG export project in December 2025; it still owns the import terminal at the site. | not applicable | 2025-12-31 | S83, S67 |
 
 ## Timing
-Stage: its parts stand at different stages. Golden Pass, which shipped its first cargo in April 2026, is the ninth onshore terminal in the United States, and the Louisiana LNG project was 32% complete at 30 September 2026. Floating liquefaction has yet to start: Delfin's vessel, the first in the country, is scheduled to begin LNG production in 2030. [S23, S25, S35, S46, S66, S72]
+Stage: its parts stand at different stages. 
 Evidence:
 - Onshore terminals are a working industry: Golden Pass, which shipped its first cargo in April 2026, is the ninth in the United States. [S46]
 - More onshore plants are being built: the Louisiana LNG project was 32% complete at 30 September 2026, with first LNG targeted in 2029, and Rio Grande LNG expects first LNG from its Train 1 in the second quarter of 2027. [S66, S25]
@@ -152,14 +152,14 @@ The last twelve months:
 - 2026-10-29: Woodside signed an agreement to sell QatarEnergy up to 3 million tonnes of LNG a year for 20 years from its Louisiana LNG project. [S12]
 - 2026-10-22: Cheniere signed agreements to sell QatarEnergy 4 million tonnes of LNG a year from Sabine Pass and Corpus Christi, from the early 2030s through 2054. [S13]
 - 2026-10-15: The Federal Energy Regulatory Commission proposed a blanket authorization programme that would let eligible activities at LNG plants go ahead without case-specific orders. It is a proposed rule, not a final one: comments were due on 21 December 2026, and FERC will answer them in a final rule. [S14, S15]
-- 2026-10-07: Venture Global Calcasieu Pass was told that an ICC tribunal, by a majority, had found it breached its duty to declare commercial operation in time under its contract with Galp Trading. As of 9 November 2026, the money is still to be set, at a damages hearing not yet scheduled; Venture Global says the award is capped at USD 170 million. [S16, S17]
+- 2026-10-07: Venture Global Calcasieu Pass was told that an ICC tribunal, by a majority, had found it breached its duty to declare commercial operation in time under its contract with Galp Trading. The money is still to be set, at a damages hearing not yet scheduled; Venture Global says the award is capped at USD 170 million (as of 9 November 2026). [S16, S17]
 - 2026-10-01: Venture Global and ConocoPhillips signed a 20-year agreement under which ConocoPhillips will buy 1.0 million tonnes of LNG a year starting in 2030. [S18, S19]
 - 2026-09-29: Cheniere Marketing signed an agreement to sell Petrobras about 0.8 million tonnes of LNG a year on a free-on-board basis for 22 years. [S20, S21]
 - 2026-09-15: Caturus announced a 7.75 million tonnes a year expansion of Commonwealth LNG that would take the Louisiana site to about 17.25 million tonnes a year. It is a plan, targeted to enter service in the early 2030s after the base project. [S23]
 - 2026-09: The United States exported 17.77 Bcf a day of LNG to 34 countries in September 2026, the highest rate for a September since tracking began in 1997. [S24]
 - 2026-09: FERC approved an increase in the authorized capacity of the first five trains of NextDecade's Rio Grande LNG plant to 30.15 million tonnes a year. [S25]
 - 2026-08-28: Cheniere completed its Corpus Christi Stage 3 Project in Texas, taking custody and control of the seventh and last LNG train. [S26]
-- 2026-08-12: FERC opened the environmental scoping of Venture Global's CP2 LNG Expansion Project, which would raise CP2's peak capacity by 11.7 million tonnes a year. As of 9 November 2026, Venture Global's quarterly report says the FERC and DOE applications for the CP2 expansion are both pending. [S27, S17]
+- 2026-08-12: FERC opened the environmental scoping of Venture Global's CP2 LNG Expansion Project, which would raise CP2's peak capacity by 11.7 million tonnes a year. Venture Global's quarterly report says the FERC and DOE applications for the CP2 expansion are both pending (as of 9 November 2026). [S27, S17]
 - 2026-07-02: NextDecade's Rio Grande LNG, LLC completed an offering of senior secured notes: USD 1,000 million due 2031, USD 500 million due 2034, USD 1,250 million due 2036 and USD 750 million due 2041. [S33]
 - 2026-06-03: Delfin Midstream took a USD 5 billion final investment decision on its first floating LNG vessel, off Louisiana, with an export capacity of 4.4 million tonnes a year. [S35, S36, S37]
 - 2026-05-15: Caturus took the final investment decision on its 9.5 million tonnes a year Commonwealth LNG plant in Cameron Parish, Louisiana, and closed USD 9.75 billion of project financing. [S40, S41]
@@ -167,7 +167,7 @@ The last twelve months:
 - 2026-03-18: An attack on Qatar's Ras Laffan LNG export plant damaged two liquefaction trains, 17% of Qatar's export capacity, with repairs put at up to five years by QatarEnergy. EIA's November 2026 outlook has LNG exports through the Strait of Hormuz still well below pre-war levels. [S50, S47]
 - 2026-03-13: Venture Global closed the financing of the second phase of its CP2 LNG plant in Cameron Parish, Louisiana, raising the project's construction loan by USD 7.85 billion and its working capital facility by USD 750.0 million. [S51]
 - 2026-03-04: QatarEnergy declared force majeure after the closure of the Strait of Hormuz, which affected over 10 billion cubic feet a day of global LNG supply, about 20%, and sent Asian buyers to the spot market. EIA's November 2026 outlook says tanker strikes and other disruptions still limit LNG exports through the strait, which stay well below pre-war levels. [S53, S47]
-- 2026-01-26: XRG announced that it will buy a further 7.6% equity interest in Trains 4 and 5 of the Rio Grande LNG project in Texas from a vehicle of Global Infrastructure Partners, on top of its indirect 11.7% stake in Trains 1 to 3. As of 2 July 2026, XRG announced that the purchase was complete. [S60, S61, S62]
+- 2026-01-26: XRG announced that it will buy a further 7.6% equity interest in Trains 4 and 5 of the Rio Grande LNG project in Texas from a vehicle of Global Infrastructure Partners, on top of its indirect 11.7% stake in Trains 1 to 3. XRG announced that the purchase was complete (as of 2 July 2026). [S60, S61, S62]
 - 2025-12: Energy Transfer suspended development of its Lake Charles LNG export project in Louisiana to put its money into natural gas pipelines. [S67]
 
 ## References
@@ -237,10 +237,10 @@ The last twelve months:
 - S72 (web): Argent LNG: Argent LNG, LLC https://www.argentlng.com/
 - S73 (web): Cheniere Energy Partners, L.P. (SEC filing: its construction contract with Bechtel Energy Inc.): Bechtel Energy Inc. https://www.sec.gov/Archives/edgar/data/1383650/000138365026000028/exhibit104cqpq22026form10q.htm
 - S74 (web): NextDecade Corporation (SEC filing): Global Infrastructure Partners https://www.sec.gov/Archives/edgar/data/1612720/000161272026000009/next-20251231.htm
-- S75 (web): Global Infrastructure Partners: Global Infrastructure Partners https://www.global-infra.com/about/
-- S76 (web): XRG: XRG https://www.xrg.com/
+- S75 (web): Global Infrastructure Partners, company page https://www.global-infra.com/about/
+- S76 (web): XRG, company page https://www.xrg.com/
 - S77 (web): Cheniere Energy Partners, L.P. (SEC filing): Cheniere Energy Partners, L.P. https://www.sec.gov/Archives/edgar/data/1383650/000138365026000038/cqp-20260930.htm
-- S78 (web): Kinder Morgan, Inc.: Kinder Morgan, Inc. https://www.kindermorgan.com/
+- S78 (web): Kinder Morgan, Inc., company page https://www.kindermorgan.com/
 - S79 (web): Sempra (SEC filing): Sempra https://www.sec.gov/Archives/edgar/data/1032208/000103220826000051/ex99_1x20260930xearningsta.htm
 - S80 (web): BHE GT&S: Cove Point LNG, LP https://www.bhegts.com/
 - S81 (web): US Department of Energy: Cove Point LNG, LP https://www.energy.gov/documents/order-5436
@@ -248,20 +248,20 @@ The last twelve months:
 - S83 (web): Energy Transfer LP (SEC filing): Energy Transfer LP https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et-20251231.htm
 - S84 (web): Danaos Corporation (PR Newswire): Glenfarne https://www.prnewswire.com/news-releases/danaos-corporation-announces-strategic-partnership-with-glenfarne-group-to-advance-the-alaska-lng-project-302665871.html
 - S85 (web): Industries Qatar Q.P.S.C.: QatarEnergy https://iq.com.qa/media/nqcayijj/2025-iq-governance-report_english.pdf
-- S86 (web): ExxonMobil Holdings Corporation: ExxonMobil Holdings Corporation https://investor.exxonmobil.com/company-information/press-releases/detail/1213/exxonmobil-announces-third-quarter-2026-results
+- S86 (web): ExxonMobil Holdings Corporation, company page https://investor.exxonmobil.com/company-information/press-releases/detail/1213/exxonmobil-announces-third-quarter-2026-results
 - S87 (web): The Williams Companies, Inc. (SEC filing): The Williams Companies, Inc. https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm
 - S88 (web): ConocoPhillips (SEC filing): ConocoPhillips https://www.sec.gov/Archives/edgar/data/1163165/000116316526000009/cop-20251231.htm
 - S89 (web): KKR & Co. Inc. (SEC filing): KKR & Co. Inc. https://www.sec.gov/Archives/edgar/data/1404912/000140491226000034/R1.htm
 - S90 (web): Blackstone Inc. (SEC filing): Blackstone Inc. https://www.sec.gov/Archives/edgar/data/1393818/000119312526340208/R1.htm
 - S91 (web): US Department of Energy (Commonwealth LNG's counsel, docket 19-134-LNG): Kimmeridge https://www.energy.gov/documents/commonwealth-follow-questions
-- S92 (web): Mubadala Energy: Mubadala Energy https://mubadalaenergy.com/who-we-are/
+- S92 (web): Mubadala Energy, company page https://mubadalaenergy.com/who-we-are/
 - S93 (web): US Department of Energy (Commonwealth LNG's notice, docket 19-134-LNG): CPP Investments https://www.energy.gov/sites/default/files/2026-06/Commonwealth%20LNG%20DOE%20Notice%20of%20Change%20in%20Control%20%28CPP%29.pdf
-- S94 (web): Brookfield Asset Management: Brookfield Asset Management https://bam.brookfield.com/
+- S94 (web): Brookfield Asset Management, company page https://bam.brookfield.com/
 - S95 (web): Sempra (SEC filing): Port Arthur LNG Phase II, LLC https://www.sec.gov/Archives/edgar/data/86521/000103220826000054/sre-20260930.htm
 - S96 (web): US Department of Energy (Texas LNG Brownsville LLC's report): Texas LNG Brownsville LLC https://www.energy.gov/sites/default/files/2026-10/Texas%20LNG%20Progress%20Report%20%28H1%202026%29_Final.pdf
-- S97 (web): Texas LNG Brownsville LLC: Texas LNG Brownsville LLC https://www.texaslng.com/
-- S98 (web): Glenfarne Alaska LNG, LLC: Glenfarne Alaska LNG, LLC https://alaska-lng.com/
-- S99 (web): Alaska Gasline Development Corporation: Alaska Gasline Development Corporation https://agdc.us/
+- S97 (web): Texas LNG Brownsville LLC, company page https://www.texaslng.com/
+- S98 (web): Glenfarne Alaska LNG, LLC, company page https://alaska-lng.com/
+- S99 (web): Alaska Gasline Development Corporation, company page https://agdc.us/
 - S100 (web): Cheniere Energy, Inc. (SEC filing): Corpus Christi terminal https://www.sec.gov/Archives/edgar/data/3570/000000357026000005/lng-20251231.htm
 - S101 (web): Venture Global, Inc. (SEC filing): CP2 LNG https://www.sec.gov/Archives/edgar/data/2007855/000200785526000018/cp2phase2fidpressrelease.htm
 - S102 (web): TotalEnergies: TotalEnergies SE https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/R1.htm
