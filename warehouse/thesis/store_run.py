@@ -69,7 +69,7 @@ def round_words(cell):
     who = sy.plain(cell.get("investors")).rstrip(".")
     if re.search(r"^not (?:named|disclosed|given|stated)|^none named", who, re.I):      # chain 975: "from not named on the form"
         who = ""
-    if who and not re.match(r"(?:led|co-led|from|with)\b", who, re.I):
+    if who and not re.match(r"(?:led|co-led|from|with|arranged by)\b", who, re.I):      # (EV: "from arranged by Founders First Advisory")
         who = "from " + who
     return ", ".join(x for x in (sy.plain(cell.get("kind")), "amount not disclosed" if amount.lower() in ("", "not disclosed") else sy.plain(amount),
                                  in_words(cell.get("date")), who) if x)
@@ -183,6 +183,8 @@ def owner_words(row):
     """The owner as one sentence for the company's line, "" when the line already names it or none applies."""
     if not row["owner"]:
         return ""
+    if re.match(r"an? (?:[\w-]+ )?joint venture (?:of|between)\b", row["owner"].strip(), re.I):      # EV: "Owned by a joint venture of eight automakers", of IONNA, which is that venture
+        return row["owner"].strip()[:1].upper() + row["owner"].strip()[1:].rstrip(".") + "."
     head = "Backed by " if row["owner_as"] == "investors" else "Owned by "
     who = re.sub(r"^(?:owned|backed) by ", "", row["owner"].strip(), flags=re.I).rstrip(".")
     who = re.sub(r"^(Local|Regional|Private|Funds|Members|Former|Individual|Farmers?|Employees|Several|Other|Most|All|Unit holders|Shareholders)\b(?= [a-z])", lambda m: m.group(1)[:1].lower() + m.group(1)[1:], who)
@@ -316,6 +318,8 @@ def capital(rounds, got, corp_keys, since, missing, log):
         if any(corp_keys(y["company"]) & keys and (str(y["date"])[:7] == day[:7] or (amount and y["amount"] == amount)) for y in out):
             continue
         who = "" if re.match(r"not (?:named|disclosed|stated|given)|none named", c["investors"], re.I) else c["investors"].rstrip(".")
+        if not amount and not who:      # a row with neither tells a reader nothing; it stands under Companies
+            continue
         out.append({"date": day, "company": x["name"], "kind": c["kind"], "amount": amount or dict(missing), "investors": who or dict(missing), "sources": list(x["ids"]["round"])})
         log(f"    capital {x['name']}: its checked round of {day} had no row; written from the store: {c['kind'][:80]!r}")
     return sorted(out, key=lambda y: y["date"] if isinstance(y["date"], str) else "", reverse=True) if len(out) > len(rounds) else rounds
@@ -351,7 +355,8 @@ def tell_later(trends, later, events, checked_ids, log):
             by = float(x["value"]) / was - 1
             said = (f"{x['publisher']}'s report of {sy.in_words(e['date'])} puts {sy.in_words(x['period'])} at {x['words']}, {abs(by) * 100:.1f}% {'above' if by > 0 else 'below'} {sy.in_words(ago)}"
                     + (", its tonnage rounded." if x.get("rounded") else "."))
-        if said[:60] not in t["fact"]["text"]:
+        given = re.search(r"\d{1,3}(?:,\d{3})+", e["what"])      # EV try 3: the figure the writer had set in the Fact, told again beside another count of the year before
+        if said[:60] not in t["fact"]["text"] and not (x.get("dated") and given and given.group(0) in t["fact"]["text"]):
             t["fact"] = {**t["fact"], "text": t["fact"]["text"].rstrip() + " " + said, "sources": list(dict.fromkeys([*t["fact"]["sources"], *e["ids"]]))}
             t["sources"] = t["fact"]["sources"]
         if x.get("title"):

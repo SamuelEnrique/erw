@@ -36,9 +36,19 @@ def share(text, other):
     return len(want & set(_TOK.findall(str(text).lower()))) / len(want) if want else 0.0
 
 
+_HAPPENED = (r"\bbeg[au]n\b|\bstarted\b", r"\bcompleted\b|\bfinished\b", r"\bno decision\b|\bundecided\b|\bnot (?:yet )?decided\b", r"\bresumed\b", r"\brejected\b|\bdenied\b",
+             r"\bwithdr[ae]wn?\b", r"\bvacated\b", r"\bnot (?:yet )?(?:signed|closed|begun|started|approved|issued|running)\b")
+
+
 def told(text, state):
     """Does a line already say what its present state says: six of ten of its words, or six words of it in a row?"""
-    if not state or share(text, state) >= 0.6:
+    if not state:
+        return True
+    # chain 975 (uranium try 3: "plans to begin a campaign ... in December" kept, "the campaign had begun in December" taken
+    # for its repeat; EV: "no decision had been made" on the offer): a state that says it happened, or did not, is news
+    if any(re.search(x, str(state), re.I) and not re.search(x, str(text), re.I) for x in _HAPPENED):
+        return share(text, state) >= 0.95
+    if share(text, state) >= 0.6:
         return True
     ws, run = (re.findall(r"[a-z0-9]+", str(t).lower()) for t in (state, text))
     joined = " " + " ".join(run) + " "

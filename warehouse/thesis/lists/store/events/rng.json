@@ -14,6 +14,55 @@
  ],
  "events": [
   {
+   "date": "2026-12-16",
+   "what": "Clean Energy Fuels waived the remaining conditions on Amazon's warrant of 2021, so that Amazon may now buy up to 58,767,714 Clean Energy shares; it expects a large one-time charge without cash cost in the fourth quarter.",
+   "kind": "other",
+   "rank": 2,
+   "parties": "Clean Energy Fuels; Amazon",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926137871/tm2631999d1_8k.htm",
+     "title": "Clean Energy Fuels Form 8-K, 16 December 2026",
+     "page_age": "",
+     "passages": [
+      "On December 16, 2026 ... acquire up to 58,767,714 shares ... the Company waived all remaining Vesting Events (as defined in the Warrant), and, as a result, all 58,767,714 Warrant Shares became fully vested ... The Waiver is expected to result in a substantial one-time non-cash charge for the Company in the quarter ending December 31, 2026."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "On December 16, 2026 ... acquire up to 58,767,714 shares ... the Company waived all remaining Vesting Events (as defined in the Warrant), and, as a result, all 58,767,714 Warrant Shares became fully vested ... The Waiver is expected to result in a substantial one-time non-cash charge for the Company in the quarter ending December 31, 2026.",
+   "checked": {
+    "by": "second reader, rng_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-16",
+    "what": "The waiver took effect on 16 December 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1368265/000110465926137871/tm2631999d1_8k.htm"
+    ],
+    "said": "all 58,767,714 Warrant Shares became fully vested as of the date of the Waiver",
+    "publisher": "Clean Energy Fuels (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
    "date": "2026-12-13",
    "what": "California's Low Carbon Fuel Standard credits changed hands at an average of USD 90.93 a tonne in the week of 7 to 13 December 2026, by the Air Resources Board's weekly report.",
    "kind": "record or published count",
@@ -66,7 +115,7 @@
    "date": "2026-12-09",
    "what": "Erik R. Watson, until then Montauk Renewables' chief accounting officer, became its chief financial officer with effect from 9 December 2026.",
    "kind": "other",
-   "rank": 2,
+   "rank": 3,
    "parties": "Montauk Renewables",
    "sources": [
     {
@@ -80,7 +129,7 @@
      "retrieved": "2026-12-21",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, rng_events",
+      "by": "second reader, rng_v2",
       "day": "2026-12-21"
      }
     }
@@ -92,7 +141,7 @@
    "read": "2026-12-21",
    "said": "On December 2, 2026, the Board of Directors of Montauk Renewables, Inc. (the “Corporation”) appointed Erik R. Watson, currently Chief Accounting Officer of the Corporation, to be the Corporation’s Chief Financial Officer, effective December 9, 2026.",
    "checked": {
-    "by": "second reader, rng_events",
+    "by": "second reader, rng_v2",
     "day": "2026-12-21"
    },
    "state": {
@@ -106,7 +155,7 @@
     "publisher": "Montauk Renewables (SEC filing)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_events",
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     }
    }
@@ -156,6 +205,55 @@
     "read": "2026-12-21",
     "checked": {
      "by": "second reader, rng_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "what": "Clean Energy Fuels said it will supply RNG to customers of Penske Truck Leasing, which is adding heavy trucks with Cummins' 15-liter X15N natural gas engine to its leasing fleet; Penske has four demonstration trucks on trial with large carriers.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "parties": "Clean Energy Fuels; Penske Truck Leasing; Cummins",
+   "sources": [
+    {
+     "url": "https://cleanenergyfuels.com/press-room/clean-energy-to-provide-nationwide-rng-fueling-for-penske-truck-leasings-new-x15n-fleet-offering",
+     "title": "Clean Energy to provide nationwide RNG fueling for Penske Truck Leasing's new X15N fleet offering",
+     "page_age": "",
+     "passages": [
+      "December 7, 2026 ... announced it will supply low-carbon RNG and nationwide fueling access for Penske Truck Leasing customers as the company adds Class 8 trucks equipped with the Cummins X15N 15-liter natural gas engine to its full-service leasing portfolio. ... Penske has added four demo trucks equipped with the X15N to its nationwide fleet, which are successfully being trialed by major carriers and shippers"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "December 7, 2026 ... announced it will supply low-carbon RNG and nationwide fueling access for Penske Truck Leasing customers as the company adds Class 8 trucks equipped with the Cummins X15N 15-liter natural gas engine to its full-service leasing portfolio. ... Penske has added four demo trucks equipped with the X15N to its nationwide fleet, which are successfully being trialed by major carriers and shippers",
+   "checked": {
+    "by": "second reader, rng_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-07",
+    "what": "The trucks are on trial; no order was announced.",
+    "pages": [
+     "https://cleanenergyfuels.com/press-room/clean-energy-to-provide-nationwide-rng-fueling-for-penske-truck-leasings-new-x15n-fleet-offering"
+    ],
+    "said": "December 7, 2026 ... Penske has added four demo trucks equipped with the X15N to its nationwide fleet, which are successfully being trialed",
+    "publisher": "Clean Energy Fuels",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     }
    }
@@ -260,10 +358,10 @@
   },
   {
    "date": "2026-11-16",
-   "what": "Montauk Renewables reported its third quarter without the going concern qualification it had expected in its notice of late filing, having signed a non-binding term sheet with its lender to borrow more and to put off certain debt covenant tests.",
+   "what": "Montauk Renewables reported its third quarter without the going concern qualification it had warned of six days earlier. It has signed a non-binding term sheet with the lender of its senior credit facility to borrow more and to put off certain debt covenant tests.",
    "kind": "other",
    "rank": 1,
-   "parties": "Montauk Renewables",
+   "parties": "Montauk Renewables; HASI (HA Sustainable Infrastructure Capital)",
    "sources": [
     {
      "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462117/mntk-ex99_1.htm",
@@ -276,7 +374,7 @@
      "retrieved": "2026-12-21",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, rng_events",
+      "by": "second reader, rng_v2",
       "day": "2026-12-21"
      }
     }
@@ -288,21 +386,119 @@
    "read": "2026-12-21",
    "said": "We have executed a non-binding term sheet with the lender of our New Senior Credit Facility for an amendment to borrow additional debt and temporarily forbear and standstill certain debt covenant requirements. As a result of management's updated assessment of the Company's liquidity and financial position, the financial statements included in the Company's Form 10-Q for the third quarter of 2026 do not include the previously anticipated going concern qualification discussed in the Company's Form 12b-25 filing.",
    "checked": {
-    "by": "second reader, rng_events",
+    "by": "second reader, rng_v2",
     "day": "2026-12-21"
    },
    "state": {
     "is": "still open",
     "date": "2026-11-16",
-    "what": "The amendment was not yet signed: without relief from the lender Montauk expects to be in default of its covenants as of 31 December 2026.",
+    "what": "The amendment was not yet signed. Without it Montauk expects to be in default of its covenants as of 31 December 2026, and it judged that it would probably lack the cash to last twelve months.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462117/mntk-ex99_1.htm"
+     "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm"
     ],
-    "said": "November 16, 2026 ... If we are unsuccessful in obtaining relief from the lenders under our New Senior Credit Facility, we expect to be in default of the covenants thereunder as of December 31, 2026.",
+    "said": "without such an amendment we believe it is probable we will not have sufficient liquidity to fund our operations and meet our existing debt covenant requirements through the twelve months following the issuance of these financials. If we are unsuccessful in obtaining relief from the Lender under our New Senior Credit Facility, we expect to be in default of the covenants thereunder as of December 31, 2026.",
     "publisher": "Montauk Renewables (SEC filing)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_events",
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-11-16",
+   "what": "The D3 RIN index price averaged USD 2.47 in the third quarter of 2026, against USD 2.19 a year before, by Montauk Renewables' quarterly report; Montauk's own RINs sold at an average of USD 2.58, against USD 2.29.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Montauk Renewables",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+     "title": "Montauk Renewables Form 10-Q, third quarter 2026",
+     "page_age": "",
+     "passages": [
+      "Average pricing realized on RIN sales during the third quarter of 2026 was $2.58 as compared to $2.29 in the third quarter of 2025, an increase of 12.7%. Average D3 RIN index price for the third quarter of 2026 was $2.47 compared to $2.19 in the third quarter of 2025"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Average pricing realized on RIN sales during the third quarter of 2026 was $2.58 as compared to $2.29 in the third quarter of 2025, an increase of 12.7%. Average D3 RIN index price for the third quarter of 2026 was $2.47 compared to $2.19 in the third quarter of 2025",
+   "checked": {
+    "by": "second reader, rng_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-16",
+    "what": "It is the latest quarter Montauk has reported.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm"
+    ],
+    "said": "The average D3 RIN index price for the third quarter of 2026 was approximately $2.47.",
+    "publisher": "Montauk Renewables (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-11-16",
+   "what": "Making RNG cost Montauk Renewables USD 15.98 of operating expenses per MMBtu in the third quarter of 2026, against USD 15.16 a year before. Natural gas averaged USD 2.95 per MMBtu, and one MMBtu of RNG used as vehicle fuel can earn 11.6935 RINs, which Montauk sold at an average of USD 2.58.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Montauk Renewables",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+     "title": "Montauk Renewables Form 10-Q, third quarter 2026",
+     "page_age": "",
+     "passages": [
+      "Average Realized RIN price $ 2.58 $ 2.29 $ 0.29 12.7 % Operating Expenses Renewable Natural Gas Operating Expenses $ 24,644 $ 21,899 $ 2,745 12.5 % Operating Expenses per MMBtu (actual) $ 15.98 $ 15.16 ... One MMBtu of RNG has the same energy content as 11.6935 gallons of ethanol, and thus may generate 11.6935 RINs under the RFS program. ... Average commodity pricing for natural gas for the third quarter of 2026 was $2.95 per MMBtu"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Average Realized RIN price $ 2.58 $ 2.29 $ 0.29 12.7 % Operating Expenses Renewable Natural Gas Operating Expenses $ 24,644 $ 21,899 $ 2,745 12.5 % Operating Expenses per MMBtu (actual) $ 15.98 $ 15.16 ... One MMBtu of RNG has the same energy content as 11.6935 gallons of ethanol, and thus may generate 11.6935 RINs under the RFS program. ... Average commodity pricing for natural gas for the third quarter of 2026 was $2.95 per MMBtu",
+   "checked": {
+    "by": "second reader, rng_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-16",
+    "what": "It is the latest quarter Montauk has reported.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm"
+    ],
+    "said": "For the three months ended September 30, Change 2026 2025 ... Operating Expenses per MMBtu (actual) $ 15.98 $ 15.16",
+    "publisher": "Montauk Renewables (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     }
    }
@@ -360,7 +556,7 @@
    "date": "2026-11-10",
    "what": "Montauk Renewables told the SEC it could not file its third-quarter report on time because it was still negotiating with the lender of its senior credit facility, and that it expected a going concern qualification in the report.",
    "kind": "other",
-   "rank": 2,
+   "rank": 3,
    "parties": "Montauk Renewables",
    "sources": [
     {
@@ -374,7 +570,7 @@
      "retrieved": "2026-12-21",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, rng_events",
+      "by": "second reader, rng_v2",
       "day": "2026-12-21"
      }
     }
@@ -386,7 +582,7 @@
    "read": "2026-12-21",
    "said": "is unable, without unreasonable effort or expense, to file its Quarterly Report on Form 10-Q for the period ended September 30, 2026 (“Q3 Form 10-Q”) within the prescribed timeframe as a result of ongoing negotiations with the lender under the Company’s New Senior Credit Facility Agreement ... The Company expects that the financial statements included in the Q3 Form 10-Q will include a going concern qualification.",
    "checked": {
-    "by": "second reader, rng_events",
+    "by": "second reader, rng_v2",
     "day": "2026-12-21"
    },
    "state": {
@@ -400,30 +596,30 @@
     "publisher": "Montauk Renewables (SEC filing)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_events",
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     }
    }
   },
   {
-   "date": "2026-11-09",
-   "what": "OPAL Fuels said its 2026 RNG production would be modestly below its guidance range because operational improvements took longer to implement, and kept its 2026 Adjusted EBITDA guidance.",
-   "kind": "record or published count",
+   "date": "2026-11-10",
+   "what": "Divert opened its plant in Lexington, North Carolina, which already makes RNG from unsold food and puts it into the local pipeline; at full capacity it can take up to 120,000 tons of food a year.",
+   "kind": "construction, first operation or restart step",
    "rank": 2,
-   "parties": "OPAL Fuels",
+   "parties": "Divert",
    "sources": [
     {
-     "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026071902/opalfuelsq326earningsrelea.htm",
-     "title": "OPAL Fuels Reports Third Quarter 2026 Results",
+     "url": "https://divertinc.com/divert-opens-north-carolina-facility-expanding-its-circularity-platform-in-the-southeast/",
+     "title": "Divert Opens North Carolina Facility",
      "page_age": "",
      "passages": [
-      "the operational improvements took longer to implement. We now expect 2026 RNG production to be modestly below our guidance range.” ... We maintain our 2026 Adjusted EBITDA guidance."
+      "November 10, 2026 ... today announced the opening of its new Integrated Diversion & Energy Facility in Lexington, North Carolina. ... capable of processing up to 120,000 tons of unsold, non-donatable food annually ... Renewable natural gas, which is injected directly into local pipeline infrastructure, is already being produced at the Divert facility"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-21",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, rng_events",
+      "by": "second reader, rng_v2",
       "day": "2026-12-21"
      }
     }
@@ -433,9 +629,58 @@
    "day": "2026-12-21",
    "law": false,
    "read": "2026-12-21",
-   "said": "the operational improvements took longer to implement. We now expect 2026 RNG production to be modestly below our guidance range.” ... We maintain our 2026 Adjusted EBITDA guidance.",
+   "said": "November 10, 2026 ... today announced the opening of its new Integrated Diversion & Energy Facility in Lexington, North Carolina. ... capable of processing up to 120,000 tons of unsold, non-donatable food annually ... Renewable natural gas, which is injected directly into local pipeline infrastructure, is already being produced at the Divert facility",
    "checked": {
-    "by": "second reader, rng_events",
+    "by": "second reader, rng_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-10",
+    "what": "The plant is open and producing.",
+    "pages": [
+     "https://divertinc.com/divert-opens-north-carolina-facility-expanding-its-circularity-platform-in-the-southeast/"
+    ],
+    "said": "November 10, 2026 ... Renewable natural gas, which is injected directly into local pipeline infrastructure, is already being produced at the Divert facility",
+    "publisher": "Divert",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-11-09",
+   "what": "OPAL Fuels said its 2026 RNG production would be modestly below its guidance range, because operational improvements took longer than planned, and that its full-year Adjusted EBITDA would be at the lower end of its guidance range.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "OPAL Fuels",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026071902/opalfuelsq326earningsrelea.htm",
+     "title": "OPAL Fuels Reports Third Quarter 2026 Results",
+     "page_age": "",
+     "passages": [
+      "support full year Adjusted EBITDA results to be within the lower end of our guidance range ... the operational improvements took longer to implement. We now expect 2026 RNG production to be modestly below our guidance range."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "support full year Adjusted EBITDA results to be within the lower end of our guidance range ... the operational improvements took longer to implement. We now expect 2026 RNG production to be modestly below our guidance range.",
+   "checked": {
+    "by": "second reader, rng_v2",
     "day": "2026-12-21"
    },
    "state": {
@@ -449,7 +694,56 @@
     "publisher": "OPAL Fuels (SEC filing)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_events",
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-11-09",
+   "what": "A D3 RIN was worth USD 2.26 on 30 September 2026, by OPAL Fuels' third-quarter report, below the USD 2.47 at which OPAL sold its RINs on average over the quarter.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "OPAL Fuels",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026071902/opalfuelsq326earningsrelea.htm",
+     "title": "OPAL Fuels Reports Third Quarter 2026 Results",
+     "page_age": "",
+     "passages": [
+      "September 30, 2026 ... D3 price per RIN at quarter end $ 2.26 ... Average realized sales price during quarter - RIN $ 2.47"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "September 30, 2026 ... D3 price per RIN at quarter end $ 2.26 ... Average realized sales price during quarter - RIN $ 2.47",
+   "checked": {
+    "by": "second reader, rng_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-09",
+    "what": "It is the latest quarter OPAL has reported.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1842279/000162828026071902/opalfuelsq326earningsrelea.htm"
+    ],
+    "said": "November 9, 2026 ... D3 price per RIN at quarter end $ 2.26",
+    "publisher": "OPAL Fuels (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     }
    }
@@ -504,24 +798,24 @@
    }
   },
   {
-   "date": "2026-10-27",
-   "what": "WM reported that it began operating a new renewable natural gas facility in New York in the third quarter, its eighteenth new facility completed since 2022, and that it spent USD 55 million on sustainability growth investments in the quarter, against USD 141 million a year before.",
-   "kind": "construction, first operation or restart step",
-   "rank": 2,
-   "parties": "WM",
+   "date": "2026-11-05",
+   "what": "Aemetis sold 158.2 thousand MMBtu of dairy RNG in the third quarter of 2026 at an average of USD 3.16 per MMBtu for the gas, and beside it 1,371 thousand RINs at USD 2.45 each and 27.8 thousand California Low Carbon Fuel Standard credits at USD 73 each.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Aemetis",
    "sources": [
     {
-     "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465926119188/tm2628322d1_ex99-1.htm",
-     "title": "WM Announces Third Quarter 2026 Earnings",
+     "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035092/ex_1037901.htm",
+     "title": "Aemetis Reports Third Quarter 2026 Financial Results",
      "page_age": "",
      "passages": [
-      "October 27, 2026 ... During the quarter, the Company began operations at a new renewable natural gas facility in New York, marking its eighteenth new facility completed since 2022. ... Capital expenditures - sustainability growth investments (55 ) (141 )"
+      "MMBtu sold (in thousands) 158.2 ... Average price per MMBtu $ 3.16 ... RINs sold (in thousands) 1,371 ... Average price per RIN $ 2.45 ... LCFS credits sold (in thousands) 27.8 ... Average price per LCFS credit $ 73"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-21",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, rng_events",
+      "by": "second reader, rng_v2",
       "day": "2026-12-21"
      }
     }
@@ -531,9 +825,107 @@
    "day": "2026-12-21",
    "law": false,
    "read": "2026-12-21",
-   "said": "October 27, 2026 ... During the quarter, the Company began operations at a new renewable natural gas facility in New York, marking its eighteenth new facility completed since 2022. ... Capital expenditures - sustainability growth investments (55 ) (141 )",
+   "said": "MMBtu sold (in thousands) 158.2 ... Average price per MMBtu $ 3.16 ... RINs sold (in thousands) 1,371 ... Average price per RIN $ 2.45 ... LCFS credits sold (in thousands) 27.8 ... Average price per LCFS credit $ 73",
    "checked": {
-    "by": "second reader, rng_events",
+    "by": "second reader, rng_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-05",
+    "what": "It is the latest quarter Aemetis has reported.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/738214/000143774926035092/ex_1037901.htm"
+    ],
+    "said": "November 5, 2026 ... Average price per RIN $ 2.45",
+    "publisher": "Aemetis (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-11-05",
+   "what": "Aemetis said the update of 8 September 2026 to the government's emissions model raised the Section 45Z credit on its dairy RNG from about USD 15 to about USD 62 per MMBtu, before the discount and costs of selling the credit. Its dairy RNG earned USD 20.1 million of the credit in the third quarter, of which about USD 11.0 million made up for the first half of the year.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Aemetis; Treasury Department; Department of Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035092/ex_1037901.htm",
+     "title": "Aemetis Reports Third Quarter 2026 Financial Results",
+     "page_age": "",
+     "passages": [
+      "The September 8th update to the 45ZCF-GREET model increased the Section 45Z credit value for our dairy RNG from approximately $15 to approximately $62 per MMBtu, before sale discounts and transaction costs ... comprised of $20.1 million for Dairy RNG ... an approximately $11.0 million cumulative true-up for RNG dispensed in the first and second quarters of 2026"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "The September 8th update to the 45ZCF-GREET model increased the Section 45Z credit value for our dairy RNG from approximately $15 to approximately $62 per MMBtu, before sale discounts and transaction costs ... comprised of $20.1 million for Dairy RNG ... an approximately $11.0 million cumulative true-up for RNG dispensed in the first and second quarters of 2026",
+   "checked": {
+    "by": "second reader, rng_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-05",
+    "what": "The credit now runs to 31 December 2029.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/738214/000143774926035093/amtx20260930_10q.htm"
+    ],
+    "said": "enacted in July 2025 extended the term of the credits to December 31, 2029. In September 2026, updates to the 45ZCF-GREET model decreased the emissions rate used in calculating Section 45Z credits, resulting in an increase in the credit earned for 2026.",
+    "publisher": "Aemetis (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-10-27",
+   "what": "WM reported that it began operating a new RNG plant in New York in the third quarter, its eighteenth new facility completed since 2022, and that the federal fuel credits it sold fetched an average of USD 2.32 in the quarter, against USD 2.56 a year before. Its sustainability growth investments fell to USD 55 million from USD 141 million.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "WM",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465926119188/tm2628322d1_ex99-1.htm",
+     "title": "WM Announces Third Quarter 2026 Earnings",
+     "page_age": "",
+     "passages": [
+      "October 27, 2026 ... During the quarter, the Company began operations at a new renewable natural gas facility in New York, marking its eighteenth new facility completed since 2022. ... The average price received for Renewable Fuel Standard credits was $2.32 during the quarter compared to $2.56 in the prior year period. ... Capital expenditures - sustainability growth investments (55 ) (141 )"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "October 27, 2026 ... During the quarter, the Company began operations at a new renewable natural gas facility in New York, marking its eighteenth new facility completed since 2022. ... The average price received for Renewable Fuel Standard credits was $2.32 during the quarter compared to $2.56 in the prior year period. ... Capital expenditures - sustainability growth investments (55 ) (141 )",
+   "checked": {
+    "by": "second reader, rng_v2",
     "day": "2026-12-21"
    },
    "state": {
@@ -547,7 +939,7 @@
     "publisher": "WM (SEC filing)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_events",
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     }
    }
@@ -637,7 +1029,7 @@
    "state": {
     "is": "still open",
     "date": "2026-12-04",
-    "what": "Still a proposal: on 4 December 2026 the Renewable Fuels Association filed comments asking EPA to finalize it in full, which it puts at 770 million RINs.",
+    "what": "Still a proposal. The Renewable Fuels Association, an ethanol trade body, asked EPA on 4 December 2026 to finalize it in full: 770 million RINs, counted over all renewable fuel and not cellulosic.",
     "pages": [
      "https://ethanolrfa.org/media-and-news/category/news-releases/article/2026/12/rfa-urges-epa-to-fully-reallocate-newly-waived-rfs-volumes"
     ],
@@ -645,7 +1037,7 @@
     "publisher": "Renewable Fuels Association",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_events",
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     }
    }
@@ -668,7 +1060,7 @@
      "retrieved": "2026-12-21",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, rng_events",
+      "by": "second reader, rng_v2",
       "day": "2026-12-21"
      }
     }
@@ -680,21 +1072,21 @@
    "read": "2026-12-21",
    "said": "for the sale of Series A Preferred Units to Protair-X Americas, Inc., with Third Eye Capital acting as an agent. ... On October 10, 2026, Aemetis Biogas LLC (\"ABGL\") entered into an agreement titled Thirteenth Waiver and Amendment to Series A Preferred Unit Purchase Agreement (\"PUPA Thirteenth Amendment\") with an effective date of August 31, 2026, that requires, among other provisions, ABGL to either (i) redeem all outstanding Series A Preferred Units by December 31, 2026, for an aggregate redemption price of $117.3 million or (ii) to enter into a credit agreement in the form attached",
    "checked": {
-    "by": "second reader, rng_events",
+    "by": "second reader, rng_v2",
     "day": "2026-12-21"
    },
    "state": {
     "is": "still open",
     "date": "2026-11-05",
-    "what": "The units were still outstanding at the report of 5 November 2026; if they are not redeemed the credit agreement runs from 1 January 2027 to 1 January 2028.",
+    "what": "The units were still outstanding. If they are not redeemed, the credit agreement runs from 1 January 2027 to 1 January 2028. Aemetis said that, given its debt and its reliance on its senior lender, there is substantial doubt that it can continue as a going concern over the next twelve months.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/738214/000143774926035093/amtx20260930_10q.htm"
     ],
-    "said": "if ABGL does not redeem the Series A Preferred Units by the extended redemption date, ABGL will enter into a credit agreement with Protair-X and Third Eye Capital effective as of January 1, 2027, and maturing January 1, 2028 ... Date: November 5, 2026",
+    "said": "if ABGL does not redeem the Series A Preferred Units by the extended redemption date, ABGL will enter into a credit agreement with Protair-X and Third Eye Capital effective as of January 1, 2027, and maturing January 1, 2028 ... based on the extent of our debt and reliance on our senior secured lender, substantial doubt exists about our ability to continue as a going concern over the next twelve months.",
     "publisher": "Aemetis (SEC filing)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_events",
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     }
    }
@@ -703,7 +1095,7 @@
    "date": "2026-10-06",
    "what": "Clean Energy Fuels named JJ Armstrong chief financial officer, effective at once, succeeding Robert Vreeland, who is retiring.",
    "kind": "other",
-   "rank": 2,
+   "rank": 3,
    "parties": "Clean Energy Fuels",
    "sources": [
     {
@@ -717,7 +1109,7 @@
      "retrieved": "2026-12-21",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, rng_events",
+      "by": "second reader, rng_v2",
       "day": "2026-12-21"
      }
     }
@@ -729,7 +1121,7 @@
    "read": "2026-12-21",
    "said": "October 6, 2026 ... has named JJ Armstrong its new Chief Financial Officer (CFO), succeeding Robert Vreeland, effective immediately. ... As he heads into retirement",
    "checked": {
-    "by": "second reader, rng_events",
+    "by": "second reader, rng_v2",
     "day": "2026-12-21"
    },
    "state": {
@@ -743,7 +1135,7 @@
     "publisher": "Clean Energy Fuels (SEC filing)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_events",
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     }
    }
@@ -897,8 +1289,8 @@
   },
   {
    "date": "2026-09-24",
-   "what": "Clean Energy Fuels said it had completed the sale of USD 30.7 million of federal tax credits from seven of its RNG production facilities, among them a USD 26 million investment tax credit for South Fork Dairy in Texas and all the 2025 Section 45Z credits of its dairy RNG projects.",
-   "kind": "law, tax guidance or tariff",
+   "what": "Clean Energy Fuels sold federal tax credits with a face value of USD 30.7 million from seven of its RNG plants, among them a USD 26 million investment tax credit for South Fork Dairy in Texas and all the 2025 Section 45Z credits of its dairy RNG projects.",
+   "kind": "private round or project finance",
    "rank": 1,
    "parties": "Clean Energy Fuels",
    "sources": [
@@ -913,7 +1305,7 @@
      "retrieved": "2026-12-21",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, rng_events",
+      "by": "second reader, rng_v2",
       "day": "2026-12-21"
      }
     }
@@ -921,25 +1313,25 @@
    "found_by": "chain 975",
    "lead": "",
    "day": "2026-12-21",
-   "law": true,
+   "law": false,
    "read": "2026-12-21",
    "said": "September 24, 2026 - Clean Energy Fuels Corp. (Nasdaq: CLNE) announced that it has completed the sale of $30.7 million in federal tax credits generated by seven of its renewable natural gas (RNG) production facilities. ... The largest credit in the transaction is the $26 million investment tax credit (ITC) tied to South Fork Dairy, Clean Energy’s RNG facility in Dimmit, Texas ... the transaction also included all the 2025 Section 45Z clean fuel production credits from Clean Energy’s portfolio of dairy RNG projects.",
    "checked": {
-    "by": "second reader, rng_events",
+    "by": "second reader, rng_v2",
     "day": "2026-12-21"
    },
    "state": {
     "is": "final",
     "date": "2026-11-05",
-    "what": "Closed; Clean Energy confirmed it in its third-quarter results of 5 November 2026.",
+    "what": "Buyers paid less than face value: USD 24.3 million for USD 26.0 million of investment credits and USD 0.8 million of 45Z credits, and USD 3.6 million for USD 4.0 million of 45Z credits of its joint ventures with bp and TotalEnergies.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123341/clne-ex99d1.htm"
+     "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm"
     ],
-    "said": "November 5, 2026 ... Closed the sale of $30.7 million of federal tax credits generated by seven of our RNG production facilities",
+    "said": "completed the sale of $26.0 million of ITCs and $0.8 million of 2025 Section 45Z PTCs for gross consideration of $24.3 million. The bpJV and TotalEnergies JV also sold an aggregate of $4.0 million of 2025 Section 45Z PTCs in the same transaction for gross consideration of $3.6 million.",
     "publisher": "Clean Energy Fuels (SEC filing)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_events",
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     }
    }
@@ -1011,7 +1403,7 @@
      "retrieved": "2026-12-21",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, rng_events",
+      "by": "second reader, rng_v2",
       "day": "2026-12-21"
      }
     }
@@ -1023,21 +1415,21 @@
    "read": "2026-12-21",
    "said": "Section 45Z Clean Fuel Production Credit; Emissions Rates Notice 2026-53 ... dairy manure and swine manure are included as primary feedstocks in the 2026 emissions rate table in the Appendix to this notice. ... a distinct emissions rate for a transportation fuel derived from animal manure may be determined within the 45ZCF- GREET model on the basis of the farm-specific prior manure management practices applied to each specific animal manure feedstock ... This notice is effective on and after September 8, 2026.",
    "checked": {
-    "by": "second reader, rng_events",
+    "by": "second reader, rng_v2",
     "day": "2026-12-21"
    },
    "state": {
     "is": "final",
-    "date": "2026-11-05",
-    "what": "In force: Aemetis says the matching model update of 8 September 2026 raised the 45Z value of its dairy RNG from about USD 15 to about USD 62 per MMBtu before sale discounts and costs.",
+    "date": "2026-09-08",
+    "what": "In force. The credit covers fuel produced after 2024 and sold by 31 December 2029.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/738214/000143774926035092/ex_1037901.htm"
+     "https://www.irs.gov/pub/irs-drop/n-26-53.pdf"
     ],
-    "said": "The September 8th update to the 45ZCF-GREET model increased the Section 45Z credit value for our dairy RNG from approximately $15 to approximately $62 per MMBtu, before sale discounts and transaction costs",
-    "publisher": "Aemetis (SEC filing)",
+    "said": "provides an income tax credit for clean transportation fuel produced domestically after December 31, 2024, and sold by December 31, 2029. ... This notice is effective on and after September 8, 2026.",
+    "publisher": "Internal Revenue Service",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_events",
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     }
    }
@@ -1095,7 +1487,7 @@
    "date": "2026-08-31",
    "what": "EPA decided 34 small refinery petitions for the 2025 compliance year of the Renewable Fuel Standard: 18 full exemptions, 11 half exemptions, three denied and two ineligible.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 1,
+   "rank": 2,
    "parties": "Environmental Protection Agency",
    "sources": [
     {
@@ -1109,7 +1501,7 @@
      "retrieved": "2026-12-21",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, rng_events",
+      "by": "second reader, rng_v2",
       "day": "2026-12-21"
      }
     }
@@ -1121,21 +1513,107 @@
    "read": "2026-12-21",
    "said": "On August 31, 2026, EPA announced its decisions on 34 individual small refinery exemption petitions from 34 refineries seeking an exemption from their Renewable Fuel Standard obligations for the 2025 compliance year. ... EPA is granting full (100 percent) exemptions to 18 petitions, granting partial (50 percent) exemptions to 11 petitions, denying three petitions, and determining two petitions to be ineligible.",
    "checked": {
-    "by": "second reader, rng_events",
+    "by": "second reader, rng_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "not known"
+   }
+  },
+  {
+   "date": "2026-08-10",
+   "what": "A D3 RIN was worth USD 2.68 on 30 June 2026, by OPAL Fuels' second-quarter report; OPAL sold its RINs at an average of USD 2.50 over the quarter.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "OPAL Fuels",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026054993/opalfuelsq226earningsrelea.htm",
+     "title": "OPAL Fuels Reports Second Quarter 2026 Results",
+     "page_age": "",
+     "passages": [
+      "June 30, 2026 ... D3 price per RIN at quarter end $ 2.68 ... Average realized sales price during quarter - RIN $ 2.50"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "June 30, 2026 ... D3 price per RIN at quarter end $ 2.68 ... Average realized sales price during quarter - RIN $ 2.50",
+   "checked": {
+    "by": "second reader, rng_v2",
     "day": "2026-12-21"
    },
    "state": {
     "is": "followed",
-    "date": "2026-10-13",
-    "what": "EPA proposed on 13 October 2026 to revise its 2026 and 2027 reallocation volumes, because more was exempted for 2025 than it had projected.",
+    "date": "2026-11-09",
+    "what": "The price had fallen to USD 2.26 by 30 September 2026.",
     "pages": [
-     "https://www.epa.gov/renewable-fuel-standard/proposed-reallocation-additional-2025-small-refinery-exemptions"
+     "https://www.sec.gov/Archives/edgar/data/1842279/000162828026071902/opalfuelsq326earningsrelea.htm"
     ],
-    "said": "On October 13, 2026, EPA announced a proposed rule to revise the existing 2026 and 2027 small refinery exemption reallocation volumes under the Renewable Fuel Standard program in response to a higher volume of 2025 SREs than previously projected",
-    "publisher": "Environmental Protection Agency",
+    "said": "September 30, 2026 ... D3 price per RIN at quarter end $ 2.26",
+    "publisher": "OPAL Fuels (SEC filing)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_events",
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-08-05",
+   "what": "The D3 RIN index price averaged USD 2.54 in the second quarter of 2026, against USD 2.36 a year before, by Montauk Renewables' quarterly report; Montauk's own RINs sold at an average of USD 2.45, against USD 2.42.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Montauk Renewables",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526335335/mntk-20260630.htm",
+     "title": "Montauk Renewables Form 10-Q, second quarter 2026",
+     "page_age": "",
+     "passages": [
+      "Average pricing realized on RIN sales during the second quarter of 2026 was $2.45 as compared to $2.42 in the second quarter of 2025, an increase of 1.2%. Average D3 RIN index price for the second quarter of 2026 was $2.54 compared to $2.36 in the second quarter of 2025"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Average pricing realized on RIN sales during the second quarter of 2026 was $2.45 as compared to $2.42 in the second quarter of 2025, an increase of 1.2%. Average D3 RIN index price for the second quarter of 2026 was $2.54 compared to $2.36 in the second quarter of 2025",
+   "checked": {
+    "by": "second reader, rng_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-16",
+    "what": "The index averaged USD 2.47 in the third quarter of 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm"
+    ],
+    "said": "Average D3 RIN index price for the third quarter of 2026 was $2.47 compared to $2.19 in the third quarter of 2025",
+    "publisher": "Montauk Renewables (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     }
    }
@@ -1185,6 +1663,55 @@
     "read": "2026-12-21",
     "checked": {
      "by": "second reader, rng_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-06-29",
+   "what": "Power Sustainable Infrastructure Credit announced that it had closed a USD 45 million senior secured financing for Novilla RNG, which pays for growth including two new dairy RNG projects in South Dakota.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Power Sustainable Infrastructure Credit; Novilla RNG",
+   "sources": [
+    {
+     "url": "https://powersustainable.com/en/news/power-sustainable-infrastructure-credit-closes-senior-secured-financing-for-novilla-rngs-dairy-renewable-natural-gas-platform/",
+     "title": "Power Sustainable Infrastructure Credit Closes Senior Secured Financing for Novilla RNG",
+     "page_age": "",
+     "passages": [
+      "June 29, 2026 ... Power Sustainable Infrastructure Credit (“PSIC”) recently closed a US$45 million senior secured financing for Novilla RNG ... The financing will support growth capital expenditures, including the construction of two greenfield dairy RNG projects in South Dakota"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "June 29, 2026 ... Power Sustainable Infrastructure Credit (“PSIC”) recently closed a US$45 million senior secured financing for Novilla RNG ... The financing will support growth capital expenditures, including the construction of two greenfield dairy RNG projects in South Dakota",
+   "checked": {
+    "by": "second reader, rng_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06-29",
+    "what": "The loan is closed.",
+    "pages": [
+     "https://powersustainable.com/en/news/power-sustainable-infrastructure-credit-closes-senior-secured-financing-for-novilla-rngs-dairy-renewable-natural-gas-platform/"
+    ],
+    "said": "June 29, 2026 ... Power Sustainable Infrastructure Credit (“PSIC”) recently closed a US$45 million senior secured financing for Novilla RNG",
+    "publisher": "Power Sustainable",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     }
    }
@@ -1435,6 +1962,153 @@
    }
   },
   {
+   "date": "2026-05-14",
+   "what": "Constellation agreed to buy a minority equity interest in five operating RNG plants of Pine Creek RNG, in Washington, Utah, Iowa and Illinois, which make about 1.5 million MMBtu a year. The agreement also sets a framework for the two to develop about 3.0 million MMBtu a year more. No price was given.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Constellation; Pine Creek RNG",
+   "sources": [
+    {
+     "url": "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html",
+     "title": "Constellation and Pine Creek RNG Announce Equity Purchase Agreement in RNG Facilities",
+     "page_age": "",
+     "passages": [
+      "May 14, 2026 ... today announced a long-term agreement that includes Constellation's purchase of a minority equity interest in five operating Pine Creek RNG production facilities. The portfolio of facilities, located in Washington, Utah, Iowa and Illinois, currently produces approximately 1.5 million MMBtus of RNG per year, and the agreement creates the framework for Constellation and Pine Creek to develop approximately 3.0 million MMBtus annually of additional RNG production."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "May 14, 2026 ... today announced a long-term agreement that includes Constellation's purchase of a minority equity interest in five operating Pine Creek RNG production facilities. The portfolio of facilities, located in Washington, Utah, Iowa and Illinois, currently produces approximately 1.5 million MMBtus of RNG per year, and the agreement creates the framework for Constellation and Pine Creek to develop approximately 3.0 million MMBtus annually of additional RNG production.",
+   "checked": {
+    "by": "second reader, rng_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-05-14",
+    "what": "The agreement was announced without a price or a closing date.",
+    "pages": [
+     "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html"
+    ],
+    "said": "May 14, 2026 ... today announced a long-term agreement that includes Constellation's purchase of a minority equity interest in five operating Pine Creek RNG production facilities.",
+    "publisher": "Constellation",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-05-12",
+   "what": "HASI (HA Sustainable Infrastructure Capital) took 30% of Neogenyx Fuels, the joint venture that now holds Ameresco's biogas business, for a commitment of USD 400.0 million: USD 233.8 million was paid to Ameresco at closing, and the other USD 166.2 million goes into the venture over time to fund it. Ameresco keeps 70%.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "HASI (HA Sustainable Infrastructure Capital); Ameresco; Neogenyx Fuels",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm",
+     "title": "Ameresco Form 10-Q, third quarter 2026",
+     "page_age": "",
+     "passages": [
+      "At closing on May 12, 2026, we contributed our existing biogas operations and related assets and liabilities in exchange for a 70% equity interest, while HASI acquired a 30% interest through a $400.0 million cash commitment. Of this amount, (i) $233.8 million was paid to Ameresco at closing, of which $57.9 million, was used to pay existing project-level debt and approximately $5.4 million was used to pay fees, and (ii) a portion of the remaining $166.2 million was contributed to the joint venture at closing and the remainder thereof will be contributed over a period of time to fund the joint venture."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "At closing on May 12, 2026, we contributed our existing biogas operations and related assets and liabilities in exchange for a 70% equity interest, while HASI acquired a 30% interest through a $400.0 million cash commitment. Of this amount, (i) $233.8 million was paid to Ameresco at closing, of which $57.9 million, was used to pay existing project-level debt and approximately $5.4 million was used to pay fees, and (ii) a portion of the remaining $166.2 million was contributed to the joint venture at closing and the remainder thereof will be contributed over a period of time to fund the joint venture.",
+   "checked": {
+    "by": "second reader, rng_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-08-25",
+    "what": "HASI contributed a further USD 66.0 million to the venture.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm"
+    ],
+    "said": "On August 25, 2026, HASI contributed additional capital in the amount of $66.0 million",
+    "publisher": "Ameresco (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-05-06",
+   "what": "The D3 RIN index price averaged USD 2.41 in the first quarter of 2026, against USD 2.43 a year before, by Montauk Renewables' quarterly report; Montauk's own RINs sold at an average of USD 2.42, against USD 2.46.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Montauk Renewables",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526209250/mntk-20260331.htm",
+     "title": "Montauk Renewables Form 10-Q, first quarter 2026",
+     "page_age": "",
+     "passages": [
+      "Average pricing realized on RIN sales during the first quarter of 2026 was $2.42 as compared to $2.46 in the first quarter of 2025, a decrease of 1.7%. Average D3 RIN index price for the first quarter of 2026 was $2.41 compared to $2.43 in the first quarter of 2025"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Average pricing realized on RIN sales during the first quarter of 2026 was $2.42 as compared to $2.46 in the first quarter of 2025, a decrease of 1.7%. Average D3 RIN index price for the first quarter of 2026 was $2.41 compared to $2.43 in the first quarter of 2025",
+   "checked": {
+    "by": "second reader, rng_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-08-05",
+    "what": "The index averaged USD 2.54 in the second quarter of 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1826600/000119312526335335/mntk-20260630.htm"
+    ],
+    "said": "Average D3 RIN index price for the second quarter of 2026 was $2.54 compared to $2.36 in the second quarter of 2025",
+    "publisher": "Montauk Renewables (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
    "date": "2026-05-04",
    "what": "Mobius Renewables, a company set up by funds managed by IFM Investors, closed its purchase of Air Liquide's biogas production business, which includes six operating landfill gas to RNG sites in the US.",
    "kind": "acquisition or merger",
@@ -1479,6 +2153,55 @@
     "read": "2026-12-21",
     "checked": {
      "by": "second reader, rng_evmend",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-05-04",
+   "what": "Ameresco and HASI signed the agreement to form Neogenyx Fuels, at a post-money enterprise value of USD 1.8 billion for the venture.",
+   "kind": "acquisition or merger",
+   "rank": 2,
+   "parties": "Ameresco; HASI (HA Sustainable Infrastructure Capital); Neogenyx Fuels",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1488139/000162828026029811/exhibit_993neogenyxfuelsjv.htm",
+     "title": "Ameresco and HASI announce Neogenyx Fuels, 4 May 2026",
+     "page_age": "",
+     "passages": [
+      "May 4, 2026 ... today announced their agreement to spin off Ameresco’s biofuels business into a newly formed joint venture: Neogenyx Fuels. ... representing a $1.8 billion post-money enterprise value. The agreement has been signed, with closing expected within the quarter."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "May 4, 2026 ... today announced their agreement to spin off Ameresco’s biofuels business into a newly formed joint venture: Neogenyx Fuels. ... representing a $1.8 billion post-money enterprise value. The agreement has been signed, with closing expected within the quarter.",
+   "checked": {
+    "by": "second reader, rng_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-05-12",
+    "what": "The deal closed on 12 May 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm"
+    ],
+    "said": "At closing on May 12, 2026, we contributed our existing biogas operations",
+    "publisher": "Ameresco (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     }
    }
@@ -1582,6 +2305,55 @@
    }
   },
   {
+   "date": "2026-04-14",
+   "what": "Divert, which makes RNG from unsold food, announced its Series C financing with Mitsubishi Corporation as lead investor, at a valuation of over USD 1 billion. Mitsubishi also received preferred rights to buy Divert's RNG. The size of the round was not disclosed.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Divert; Mitsubishi Corporation; Ara Partners",
+   "sources": [
+    {
+     "url": "https://divertinc.com/divert-secures-strategic-partnership-with-mitsubishi-to-scale-circular-infrastructure-across-north-america/",
+     "title": "Divert Secures Strategic Partnership with Mitsubishi",
+     "page_age": "",
+     "passages": [
+      "April 14, 2026 ... today announced a strategic partnership with Mitsubishi Corporation (MC) serving as the lead investor in Divert’s Series C financing. ... elevating the company to a valuation of over $1 billion. ... MC has made an equity investment in Divert and in connection with that investment, has been granted preferred offtake rights for renewable natural gas."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "April 14, 2026 ... today announced a strategic partnership with Mitsubishi Corporation (MC) serving as the lead investor in Divert’s Series C financing. ... elevating the company to a valuation of over $1 billion. ... MC has made an equity investment in Divert and in connection with that investment, has been granted preferred offtake rights for renewable natural gas.",
+   "checked": {
+    "by": "second reader, rng_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-15",
+    "what": "The first gas under the partnership, about 25,000 cubic metres, reached Tokyo Gas in Japan.",
+    "pages": [
+     "https://divertinc.com/divert-produced-renewable-natural-gas-reaches-japan-through-mitsubishi-corporation-partnership/"
+    ],
+    "said": "Dec. 15, 2026 ... under which RNG produced from U.S. food waste was supplied to Tokyo Gas Co., Ltd. ... Tokyo Gas received approximately 25,000 cubic meters (gas equivalent) of RNG, also known as biomethane, at its Hitachi LNG Terminal.",
+    "publisher": "Divert",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
    "date": "2026-04-01",
    "what": "New Mexico's Clean Transportation Fuel Program, a credit market on the carbon intensity of transport fuel, began its first compliance period, which runs to 31 December 2027; biomethane is among the fuels that can apply for a pathway.",
    "kind": "law, tax guidance or tariff",
@@ -1631,8 +2403,57 @@
    }
   },
   {
+   "date": "2026-04-01",
+   "what": "EPA's final rule for 2026 and 2027 found that the supply of RNG credits is held back by how much natural gas trucks and buses burn, not by how much RNG plants can make: it expects production to exceed use as transport fuel in both years. Cellulosic RINs retired because the gas went to other uses rose from 0.4 million in 2024 to 74.5 million in 2025.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Environmental Protection Agency",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-01/pdf/2026-06275.pdf",
+     "title": "Renewable Fuel Standard Program: Standards for 2026 and 2027, final rule, 91 FR 16388",
+     "page_age": "",
+     "passages": [
+      "that consumption, not production, is the ... primary constraint on future volumes of ... production is expected to exceed ... consumption as transportation fuel. ... retirements of ... cellulosic RINs for non-transportation ... use increased from 0.4 million RINs in ... 2024 to 74.5 million RINs in 2025"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "that consumption, not production, is the ... primary constraint on future volumes of ... production is expected to exceed ... consumption as transportation fuel. ... retirements of ... cellulosic RINs for non-transportation ... use increased from 0.4 million RINs in ... 2024 to 74.5 million RINs in 2025",
+   "checked": {
+    "by": "second reader, rng_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-06-03",
+    "what": "The refiners' trade body has challenged the rule's volumes in the D.C. Circuit.",
+    "pages": [
+     "https://www.afpm.org/newsroom/news/afpm-suing-epa-over-rfs-set-2-rule-administrations-most-expensive-regulation"
+    ],
+    "said": "June 3, 2026 ... filed a lawsuit Friday in the DC Circuit court challenging the 2026-2027 Renewable Fuel Standard (RFS) volumes finalized by the Environmental Protection Agency (EPA) in March.",
+    "publisher": "American Fuel & Petrochemical Manufacturers",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
    "date": "2026-04",
-   "what": "OPAL Fuels entered into a USD 100 million master agreement setting the terms on which it sells its Section 45Z production tax credits.",
+   "what": "OPAL Fuels signed a USD 100 million master agreement that sets the terms on which it can sell its Section 45Z production tax credits. It is a framework for sales to come, not a completed sale.",
    "kind": "private round or project finance",
    "rank": 1,
    "parties": "OPAL Fuels",
@@ -1648,7 +2469,7 @@
      "retrieved": "2026-12-21",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, rng_events",
+      "by": "second reader, rng_v2",
       "day": "2026-12-21"
      }
     }
@@ -1660,13 +2481,13 @@
    "read": "2026-12-21",
    "said": "(August 10, 2026) ... In April we entered into a $100 million Master Agreement establishing the key terms and conditions to monetize section 45Z Production Tax Credits.",
    "checked": {
-    "by": "second reader, rng_events",
+    "by": "second reader, rng_v2",
     "day": "2026-12-21"
    },
    "state": {
     "is": "final",
     "date": "2026-08-10",
-    "what": "Signed; the page names no buyer.",
+    "what": "Signed; no buyer was named.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1842279/000162828026054993/opalfuelsq226earningsrelea.htm"
     ],
@@ -1674,14 +2495,14 @@
     "publisher": "OPAL Fuels (SEC filing)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_events",
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     }
    }
   },
   {
    "date": "2026-03-27",
-   "what": "EPA announced its final Renewable Fuel Standard volumes for 2026 and 2027: 1.36 billion cellulosic RINs for 2026 and 1.43 billion for 2027; the same rule partly waived the 2025 cellulosic requirement, to 1.21 billion, because too little was produced.",
+   "what": "EPA announced its final Renewable Fuel Standard volumes for 2026 and 2027: 1.36 billion cellulosic RINs for 2026 and 1.43 billion for 2027, with nothing added to the cellulosic volumes for exempted small refineries. The same rule cut the 2025 cellulosic requirement to 1.21 billion because too little was produced.",
    "kind": "law, tax guidance or tariff",
    "rank": 1,
    "parties": "Environmental Protection Agency",
@@ -1697,7 +2518,7 @@
      "retrieved": "2026-12-21",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, rng_events",
+      "by": "second reader, rng_v2",
       "day": "2026-12-21"
      }
     }
@@ -1709,44 +2530,44 @@
    "read": "2026-12-21",
    "said": "On March 27, 2026, EPA announces a final rule to establish required Renewable Fuel Standard volumes and percentage standards for 2026 and 2027 ... This rule also partially waives the 2025 cellulosic biofuel volume requirement and revises the associated percentage standard due to a shortfall in cellulosic biofuel production. ... Cellulosic biofuel 1.21 1.36 1.43 0 0 1.36 1.43 ... All volumes in billion RINs.",
    "checked": {
-    "by": "second reader, rng_events",
+    "by": "second reader, rng_v2",
     "day": "2026-12-21"
    },
    "state": {
     "is": "followed",
     "date": "2026-10-13",
-    "what": "EPA proposed on 13 October 2026 to revise the 2026 and 2027 volumes that make up for small refinery exemptions, because more were granted for 2025 than it had projected.",
+    "what": "EPA proposed to revise other volumes of the rule for exempted small refineries; the cellulosic standards stay at 0.79% for 2026 and 0.84% for 2027 in the proposal.",
     "pages": [
-     "https://www.epa.gov/renewable-fuel-standard/proposed-reallocation-additional-2025-small-refinery-exemptions"
+     "https://www.govinfo.gov/content/pkg/FR-2026-10-16/pdf/2026-21155.pdf"
     ],
-    "said": "On October 13, 2026, EPA announced a proposed rule to revise the existing 2026 and 2027 small refinery exemption reallocation volumes under the Renewable Fuel Standard program in response to a higher volume of 2025 SREs than previously projected",
-    "publisher": "Environmental Protection Agency",
+    "said": "The EPA did not establish SRE reallocation ... volumes for cellulosic biofuel for the reasons ... Percentage Standard: Cellulosic biofuel ... 0.79% 0.84% 0.79% 0.84% 0.79% 0.84%",
+    "publisher": "Environmental Protection Agency (Federal Register)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_events",
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     }
    }
   },
   {
-   "date": "2026-03-09",
-   "what": "Montauk Renewables entered a five-year senior credit facility of up to USD 200.0 million with CCH1 MEH Lender LLC, a Hannon Armstrong company, and used the proceeds to repay all its outstanding debt.",
-   "kind": "private round or project finance",
-   "rank": 1,
-   "parties": "Montauk Renewables; CCH1 MEH Lender LLC; Hannon Armstrong",
+   "date": "2026-03-16",
+   "what": "A D3 RIN was worth USD 2.39 on 31 December 2025, by OPAL Fuels' fourth-quarter report; OPAL sold its RINs at an average of USD 2.40 over the quarter.",
+   "kind": "record or published count",
+   "rank": 3,
+   "parties": "OPAL Fuels",
    "sources": [
     {
-     "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526102364/mntk-20251231.htm",
-     "title": "Montauk Renewables Form 10-K for 2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026017893/opalfuels4q25earningsrelea.htm",
+     "title": "OPAL Fuels Reports Fourth Quarter 2025 Results",
      "page_age": "",
      "passages": [
-      "On March 9, 2026, we established a new senior credit facility that consists of up to $200.0 million in senior indebtedness, of which $155.0 million is outstanding as of March 11, 2026. ... On March 9, 2026, the Company entered into a new, five year Senior Credit Facility with CCH1 MEH Lender LLC (a wholly owned subsidiary of Hannon Armstong Capital LLC ... These proceeds were used to repay all outstanding debt of the Company at the date of closing."
+      "December 31, 2025 ... D3 price per RIN at quarter end $ 2.39 ... Average realized sales price during quarter - RIN $ 2.40"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-21",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, rng_events",
+      "by": "second reader, rng_v2",
       "day": "2026-12-21"
      }
     }
@@ -1756,9 +2577,156 @@
    "day": "2026-12-21",
    "law": false,
    "read": "2026-12-21",
-   "said": "On March 9, 2026, we established a new senior credit facility that consists of up to $200.0 million in senior indebtedness, of which $155.0 million is outstanding as of March 11, 2026. ... On March 9, 2026, the Company entered into a new, five year Senior Credit Facility with CCH1 MEH Lender LLC (a wholly owned subsidiary of Hannon Armstong Capital LLC ... These proceeds were used to repay all outstanding debt of the Company at the date of closing.",
+   "said": "December 31, 2025 ... D3 price per RIN at quarter end $ 2.39 ... Average realized sales price during quarter - RIN $ 2.40",
    "checked": {
-    "by": "second reader, rng_events",
+    "by": "second reader, rng_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-05-11",
+    "what": "The price was USD 2.43 on 31 March 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1842279/000162828026033124/opalfuels1q26earningsrelea.htm"
+    ],
+    "said": "March 31, 2026 ... D3 price per RIN at quarter end $ 2.43",
+    "publisher": "OPAL Fuels (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-03-11",
+   "what": "Viridi Energy closed a structured equity investment by HASI in its Marathon landfill gas to RNG project, HASI's third investment in Viridi's portfolio. No amount was given.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Viridi Energy; HASI (HA Sustainable Infrastructure Capital)",
+   "sources": [
+    {
+     "url": "https://viridirng.com/article/viridi_closes_structured_equity_investment_with_hasi_to_advance_marathon_rng_facility",
+     "title": "Viridi Closes Structured Equity Investment with HASI to Advance Marathon RNG Facility",
+     "page_age": "",
+     "passages": [
+      "Mar 11, 2026 ... today announced the successful closing of a structured equity investment by HASI into Viridi’s Marathon landfill gas (“LFG”) to renewable natural gas (“RNG”) project. This is HASI’s third investment into Viridi’s portfolio and highlights their continued strategic partnership."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Mar 11, 2026 ... today announced the successful closing of a structured equity investment by HASI into Viridi’s Marathon landfill gas (“LFG”) to renewable natural gas (“RNG”) project. This is HASI’s third investment into Viridi’s portfolio and highlights their continued strategic partnership.",
+   "checked": {
+    "by": "second reader, rng_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-03-11",
+    "what": "The investment is closed.",
+    "pages": [
+     "https://viridirng.com/article/viridi_closes_structured_equity_investment_with_hasi_to_advance_marathon_rng_facility"
+    ],
+    "said": "Mar 11, 2026 ... today announced the successful closing of a structured equity investment by HASI",
+    "publisher": "Viridi Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-03-11",
+   "what": "The D3 RIN index price averaged USD 2.34 in 2025, down from USD 3.12 in 2024, by Montauk Renewables' annual report; it averaged USD 2.39 in the fourth quarter of 2025. Montauk's own RINs sold at an average of USD 2.33 in 2025, against USD 3.28 in 2024.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Montauk Renewables",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526102364/mntk-20251231.htm",
+     "title": "Montauk Renewables Form 10-K for 2025",
+     "page_age": "",
+     "passages": [
+      "The average D3 RIN index price for the fourth quarter of 2025 and January 2026 through February 28, 2026 was approximately $2.39 and $2.41, respectively. ... Average pricing realized on RIN sales during 2025 was $2.33 as compared to $3.28 in 2024, a decrease of 29.0%. This compares to the average D3 RIN index price for 2025 of $2.34 being approximately 25.0% lower than the average D3 RIN index price in 2024 of $3.12."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "The average D3 RIN index price for the fourth quarter of 2025 and January 2026 through February 28, 2026 was approximately $2.39 and $2.41, respectively. ... Average pricing realized on RIN sales during 2025 was $2.33 as compared to $3.28 in 2024, a decrease of 29.0%. This compares to the average D3 RIN index price for 2025 of $2.34 being approximately 25.0% lower than the average D3 RIN index price in 2024 of $3.12.",
+   "checked": {
+    "by": "second reader, rng_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-05-06",
+    "what": "The index averaged USD 2.41 in the first quarter of 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1826600/000119312526209250/mntk-20260331.htm"
+    ],
+    "said": "Average D3 RIN index price for the first quarter of 2026 was $2.41 compared to $2.43 in the first quarter of 2025",
+    "publisher": "Montauk Renewables (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-03-09",
+   "what": "Montauk Renewables entered a five-year senior credit facility of up to USD 200.0 million with a company of HASI, of which it had drawn USD 155.0 million by 11 March 2026, and used the proceeds to repay all its outstanding debt.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Montauk Renewables; HASI (HA Sustainable Infrastructure Capital)",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526102364/mntk-20251231.htm",
+     "title": "Montauk Renewables Form 10-K for 2025",
+     "page_age": "",
+     "passages": [
+      "On March 9, 2026, we established a new senior credit facility that consists of up to $200.0 million in senior indebtedness, of which $155.0 million is outstanding as of March 11, 2026. ... CCH1 MEH Lender LLC (a wholly owned subsidiary of Hannon Armstong Capital LLC) (\"HASI\") ... These proceeds were used to repay all outstanding debt"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "On March 9, 2026, we established a new senior credit facility that consists of up to $200.0 million in senior indebtedness, of which $155.0 million is outstanding as of March 11, 2026. ... CCH1 MEH Lender LLC (a wholly owned subsidiary of Hannon Armstong Capital LLC) (\"HASI\") ... These proceeds were used to repay all outstanding debt",
+   "checked": {
+    "by": "second reader, rng_v2",
     "day": "2026-12-21"
    },
    "state": {
@@ -1772,7 +2740,7 @@
     "publisher": "Montauk Renewables (SEC filing)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_events",
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     }
    }
@@ -1974,6 +2942,55 @@
    }
   },
   {
+   "date": "2026-01-29",
+   "what": "Waga Energy, which builds and owns landfill RNG plants in the US, renewed its board after the investment firm EQT acquired 85.88% of its shares; five of the ten directors represent EQT.",
+   "kind": "acquisition or merger",
+   "rank": 2,
+   "parties": "EQT; Waga Energy",
+   "sources": [
+    {
+     "url": "https://waga-energy.com/wp-content/uploads/2026-01-29_PR_NewBoard.pdf",
+     "title": "Waga Energy reinforces its Board of Directors, 29 January 2026",
+     "page_age": "",
+     "passages": [
+      "renewed its Board of Directors at its meeting on January 29, 2026. These changes follow the acquisition of 85.88% of the Company's share capital by the leading international investment firm EQT. ... will thus be composed of 10 members and 2 observers ... Luc Rémont (Chair), Philippe Delpech, Neil H. Smith, Patrick Jaslowitzer, and Noura Loukil as EQT representatives"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "renewed its Board of Directors at its meeting on January 29, 2026. These changes follow the acquisition of 85.88% of the Company's share capital by the leading international investment firm EQT. ... will thus be composed of 10 members and 2 observers ... Luc Rémont (Chair), Philippe Delpech, Neil H. Smith, Patrick Jaslowitzer, and Noura Loukil as EQT representatives",
+   "checked": {
+    "by": "second reader, rng_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-13",
+    "what": "EQT holds the majority and Waga's shares are still listed in Paris.",
+    "pages": [
+     "https://waga-energy.com/investors/"
+    ],
+    "said": "Listed on Euronext Paris ... As of November 13, 2026 ... For information on EQT’s majority stake in Waga Energy",
+    "publisher": "Waga Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
    "date": "2026-01-20",
    "what": "Washington's Department of Ecology opened a rulemaking on its Clean Fuels Program to carry out its 2025 law, which sets a cut of 45 percent below 2017 levels by 2038 in the life cycle greenhouse gases of transport fuels, with adoption planned for fall 2027.",
    "kind": "law, tax guidance or tariff",
@@ -2018,6 +3035,153 @@
     "read": "2026-12-21",
     "checked": {
      "by": "second reader, rng_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-01-20",
+   "what": "Divert, which makes RNG from unsold food, secured new funding led by Wittington Investments, Limited, for plants in Longview, Washington and Lexington, North Carolina. The amount was not disclosed.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Divert; Wittington Investments",
+   "sources": [
+    {
+     "url": "https://divertinc.com/divert-inc-secures-funding-to-scale-infrastructure-addressing-the-wasted-food-crisis-in-north-america/",
+     "title": "Divert, Inc. Secures Funding to Scale Infrastructure",
+     "page_age": "",
+     "passages": [
+      "January 20, 2026 ... has secured new funding to support their growing operations and bring wasted food solutions to more retailers and manufacturers. The funding, led by Wittington Investments, Limited ... including the buildout of its Integrated Diversion & Energy Facilities in Longview, Washington and Lexington, North Carolina"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "January 20, 2026 ... has secured new funding to support their growing operations and bring wasted food solutions to more retailers and manufacturers. The funding, led by Wittington Investments, Limited ... including the buildout of its Integrated Diversion & Energy Facilities in Longview, Washington and Lexington, North Carolina",
+   "checked": {
+    "by": "second reader, rng_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-04-14",
+    "what": "Divert's Series C financing followed, led by Mitsubishi Corporation.",
+    "pages": [
+     "https://divertinc.com/divert-secures-strategic-partnership-with-mitsubishi-to-scale-circular-infrastructure-across-north-america/"
+    ],
+    "said": "April 14, 2026 ... Mitsubishi Corporation (MC) serving as the lead investor in Divert’s Series C financing.",
+    "publisher": "Divert",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-01-14",
+   "what": "Viridi Energy sold its first Section 48 investment tax credits, from its Magnolia Landfill RNG plant in Baldwin County, Alabama. No amount was given.",
+   "kind": "other",
+   "rank": 3,
+   "parties": "Viridi Energy",
+   "sources": [
+    {
+     "url": "https://viridirng.com/article/viridi_announces_sale_of_first_section_48_investment_tax_credits_from_magnolia_landfill_rng_project_in_baldwin_county_alabama",
+     "title": "Viridi Announces Sale of First Section 48 Investment Tax Credits",
+     "page_age": "",
+     "passages": [
+      "Jan 14, 2026 ... today announced the successful sale of its first Investment Tax Credits (ITCs) under Section 48 related to Viridi’s landfill gas-to-RNG project at Magnolia Landfill in Baldwin County, Alabama."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Jan 14, 2026 ... today announced the successful sale of its first Investment Tax Credits (ITCs) under Section 48 related to Viridi’s landfill gas-to-RNG project at Magnolia Landfill in Baldwin County, Alabama.",
+   "checked": {
+    "by": "second reader, rng_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-01-14",
+    "what": "The sale is done.",
+    "pages": [
+     "https://viridirng.com/article/viridi_announces_sale_of_first_section_48_investment_tax_credits_from_magnolia_landfill_rng_project_in_baldwin_county_alabama"
+    ],
+    "said": "Jan 14, 2026 ... today announced the successful sale of its first Investment Tax Credits (ITCs) under Section 48",
+    "publisher": "Viridi Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2025-08-07",
+   "what": "A D3 RIN was worth USD 2.11 on 30 June 2025, by OPAL Fuels' second-quarter report; OPAL sold its RINs at an average of USD 2.50 over the quarter.",
+   "kind": "record or published count",
+   "rank": 3,
+   "parties": "OPAL Fuels",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828025038987/opalfuels2q25earningsrelea.htm",
+     "title": "OPAL Fuels Reports Second Quarter 2025 Results",
+     "page_age": "",
+     "passages": [
+      "June 30, 2025 ... D3 price per RIN at quarter end $ 2.11 ... Average realized sales price during quarter - RIN - - $ 2.50"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "June 30, 2025 ... D3 price per RIN at quarter end $ 2.11 ... Average realized sales price during quarter - RIN - - $ 2.50",
+   "checked": {
+    "by": "second reader, rng_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2025-11-06",
+    "what": "The price was USD 2.23 on 30 September 2025.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1842279/000162828025050443/opalfuels3q25earningsrelea.htm"
+    ],
+    "said": "September 30, 2025 ... D3 price per RIN at quarter end $ 2.23",
+    "publisher": "OPAL Fuels (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     }
    }
@@ -2083,6 +3247,7 @@
  ],
  "passes": [],
  "gaps": [
+  "2026-08-31 EPA decided 34 small refinery petitions for the 2025: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): BerQ's PSI Fuels partnership of November 2026 is missing (rng_try5 a)",
   "missing or stale (a reader's lead): Montauk's late filing and going concern warning are missing (rng_try5 a)",
   "missing or stale (a reader's lead): The February 2026 proposed 45Z regulations are missing (rng_try5 a)",

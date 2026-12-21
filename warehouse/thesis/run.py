@@ -1770,10 +1770,11 @@ def lead_of_rows(rounds, log):
         if not best[0]:
             return None
         x = best[1]
-        same_ = [y for y in rows if y["amount"] == x["amount"] and str(y["date"])[:7] == str(x["date"])[:7]]
+        same_ = [y for y in rows if y["amount"] == x["amount"]]      # one contract of three was signed months later (uranium try 3)
+        months_ = list(dict.fromkeys(iso_in_words(str(y["date"])[:7]) for y in sorted(same_, key=lambda y: str(y["date"]))))
         if name.startswith("public") and len(same_) > 1:      # chain 975 (uranium: one of three awards of USD 900 million named as the largest)
             return (f"The largest {name.split(',')[0].replace('award or loan', 'awards or loans').replace('commitment', 'commitments')} below are of {re.sub('^(.*) USD$', 'USD ' + chr(92) + '1', x['amount'])} each, "
-                    f"in {iso_in_words(str(x['date'])[:7])}: {', '.join(y['company'] for y in same_[:-1])} and {same_[-1]['company']}.", dict(x, sources=list(dict.fromkeys(i for y in same_ for i in y["sources"][:1]))))
+                    f"in {' and '.join(months_)}: {', '.join(y['company'] for y in same_[:-1])} and {same_[-1]['company']}.", dict(x, sources=list(dict.fromkeys(i for y in same_ for i in y["sources"][:1]))))
         amount = re.sub(r"^((?:up to|more than|over|about|nearly|almost|at least|approximately) )?(.*) USD$", r"\1USD \2", x["amount"])
         when = iso_in_words(str(x["date"]))
         when = when.split(" ", 1)[1] if re.match(r"\d{1,2} [A-Z]", when) else when
@@ -1793,7 +1794,7 @@ def lead_of_rows(rounds, log):
     payer = re.compile(r"\b(?:loan guarantees?|grants?|awards?|cost-shared?|JBIC|Japan Bank for International Cooperation|DOE|US ?DA|Department of|federal|government|Export-Import Bank)\b")
     public = [x for x in dated if not re.search(r"\b(?:amended|reduced|cut)\b", str(x["kind"]), re.I) and payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}")]
     replaced = re.compile(r"\b(?:refinanc\w*|amend\w*|redemption|redeem\w*|repurchase|repay\w*)\b", re.I)
-    private = [x for x in dated if x not in public and not replaced.search(str(x["kind"])) and (tb.VENTURE.search(str(x["kind"])) or re.search(r"\b(?:private placement|equity (?:round|investment)|growth investment)\b", str(x["kind"]), re.I))]
+    private = [x for x in dated if x not in public and not replaced.search(str(x["kind"])) and (tb.VENTURE.search(str(x["kind"])) or re.search(r"\b(?:private placement|equity (?:round|investment|and (?:a )?(?:credit|loan|debt))|growth investment)\b", str(x["kind"]), re.I))]
     # money that replaces money, or a price paid later, leads nothing (RNG rehearsal: Aemetis Biogas' amended units)
     old_ = re.compile(r"\b(?:refinanc\w*|amend\w*|redemption|redeem\w*|repurchase|repay\w*|extension|extended)\b", re.I)
     other = [x for x in dated if x not in public and x not in private and (not old_.search(str(x["kind"])) or re.search(r"\bpart(?:ly)?\b", str(x["kind"]), re.I))]
@@ -3600,6 +3601,11 @@ def says_high(text, s, log, where):
     pct = clean(s["unit"]).lower() in ("pct", "percent", "%")
     num = f"{top:,.1f}%" if pct else f"{top:,.0f}" if top >= 100 else f"{top:,.2f}"
     unit = "" if pct or clean(s["unit"]).lower() in ("count", "number", "unit not stated") else " " + clean(s["unit"]).replace("_", " ")
+    per = re.fullmatch(r" USD ?(?:/|per )(.+)", unit)      # uranium try 3: "142 USD/SWU" beside "USD 108.70 per SWU", and "55,732,000 lb" beside pounds
+    if per:
+        num, unit = f"USD {top:,.2f}", " per " + {"lb": "pound", "bbl": "barrel", "gal": "gallon"}.get(per.group(1), per.group(1))
+    elif unit == " lb":
+        unit = " pounds"
     add = f"The highest value from {pts[0][0]} on was {num}{unit}, for {y}."
     log(f"    {where}: {add}")
     return text.rstrip() + " " + add
@@ -5232,7 +5238,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         # chain 975 (geothermal try 0: "NV Energy | Series B | 180 million USD", Quaise's round, whose event names NV Energy):
         # a company whose round the store settles, or for which it says none applies, takes none from a line
         x_ = st_.match(p["name"], getattr(r, "store_rows", None) or [], tb.corp_keys)
-        if x_ and x_["round"]:
+        if x_:      # uranium try 3: General Matter, whose round the store looked for and did not find, took Antares' Series D from a line that names it as a supplier
             continue
         got = stage_round(p["name"], getattr(r, "year_events", None) or [])
         if got:
@@ -5759,6 +5765,21 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     if owned:
         fact_ = policy.get("fact")
         policy["actions"], changed[:] = sy_.policy(changed, policy["actions"], clean(str(fact_.get("text") if isinstance(fact_, dict) else fact_ or "")), by_src, log)
+        # EV try 3: the end of the section 30C credit in the paragraph, and again as the action of the same law and day
+        said_ = clean(str(fact_.get("text") if isinstance(fact_, dict) else fact_ or ""))
+        marks_ = set(re.findall(r"Public Law \d+-\d+|H\.R\. ?\d+|Order (?:No\. )?\d+", said_))
+        if marks_ and any(marks_ & set(re.findall(r"Public Law \d+-\d+|H\.R\. ?\d+|Order (?:No\. )?\d+", a["title"])) and sy_.in_words(a["date"]) in said_ for a in policy["actions"]):
+            log(f"    policy: the paragraph tells the same law and day as an action under it; the action stays: {said_[:90]!r}")
+            policy["fact"] = ""
+            policy.pop("fact_sources", None)
+        # a brand written small opens a line as its owner writes it ("EnCore Energy began")
+        for n_ in {str(x_["name"]) for x_ in getattr(r, "store_rows", None) or [] if re.match(r"[a-z]+[A-Z]", str(x_["name"]))}:
+            for x in changed:
+                if x["text"]["text"].startswith(n_[:1].upper() + n_[1:]):
+                    x["text"] = dict(x["text"], text=n_ + x["text"]["text"][len(n_):])
+    # chain 975 (uranium and EV try 3: two sentences on seven and on twelve sources, of which two and four hold them): the
+    # paragraph cites the evidence whose words it says
+    says_ = [e for e in tim["evidence"] if owned and max((sy_.share(e["text"], t_) for t_ in sentences(w.get("timing", ""))), default=0) >= 0.4]
     timing = {"stage": stage_, "text": F(T(w.get("timing", ""), sorted({i for e in tim["evidence"] for i in e["sources"]}), "timing")),
               "evidence": kept([T(e["text"], e["sources"], "timing evidence") for e in tim["evidence"] if keep(e["sources"])
                                 and (not re.search(r"\d", e.get("text", "")) or any((by_src.get(i) or {}).get("checked") or tb.established((by_src.get(i) or {}).get("url")) for i in keep(e["sources"])))]),
@@ -5776,6 +5797,10 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             log(f"    timing: {len(timing['evidence']) - len(more)} line(s) of evidence say what the stage's paragraph says; left out")
             timing["text"]["sources"] = list(dict.fromkeys([*timing["text"].get("sources", []), *(i for e in timing["evidence"] if e not in more for i in e["sources"])]))
             timing["evidence"] = more
+        few = list(dict.fromkeys(i for e in says_ for i in keep(e["sources"])))
+        if few and len(few) < len(timing["text"]["sources"]):
+            log(f"    timing: its paragraph cites the {len(few)} source(s) of the evidence it says, not all {len(timing['text']['sources'])}")
+            timing["text"]["sources"] = few
     if getattr(r, "year_events", None) and len(changed) > YEAR_MOST:
         log(f"    last twelve months: {len(changed)} lines stand, the {YEAR_MOST} of most weight are listed")
         listed_ = {(x["date"], x["text"]["text"]) for x in timing["changed"]}
@@ -6534,6 +6559,9 @@ def amount_words(amount, currency):
         a = re.sub(r"\s*\bUSD\b\s*", " ", a).strip()
         a = re.sub(r"(\d)\s*(bn|mm|B|M|K)\b", lambda m: f"{m.group(1)} {({'b': 'billion', 'bn': 'billion', 'm': 'million', 'mm': 'million', 'k': 'thousand'})[m.group(2).lower()]}", a)
         c = "USD"
+    m = re.fullmatch(r"((?:up to|more than|about|at least) )?([\d.,]+) (a|per) (share|unit|warrant)", a, re.I)
+    if m and c:      # chain 975 (EV try 3: "2.00 a share USD")
+        return f"{m.group(1) or ''}{c} {m.group(2)} {m.group(3)} {m.group(4)}"
     return a if not c or re.search(rf"\b{re.escape(c)}\b", a) else f"{a} {c}"
 
 

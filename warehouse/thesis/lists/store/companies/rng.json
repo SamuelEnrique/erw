@@ -196,15 +196,15 @@
     }
    ],
    "role": {
-    "value": "Makes dairy RNG in California from 14 digesters that take waste from 17 dairies; it sold 158,200 MMBtu in the third quarter of 2026.",
+    "value": "Makes dairy RNG in California from 14 digesters that take waste from 17 dairies, and has agreements with over fifty; its report of November 2026 says there is substantial doubt that it can continue as a going concern over the next twelve months.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/738214/000143774926035092/ex_1037901.htm"
+     "https://www.sec.gov/Archives/edgar/data/738214/000143774926035093/amtx20260930_10q.htm"
     ],
-    "said": "Aemetis Biogas RNG sales volume grew 39% to 158,200 MMBtu, compared with 114,000 MMBtu in the third quarter of 2025 ... Two new dairy digesters began operating in October 2026, bringing the Aemetis Biogas network to 14 digesters receiving waste from 17 dairies ... Aemetis is operating and expanding a California biogas digester network and pipeline system to convert dairy waste gas into Renewable Natural Gas.",
-    "publisher": "Aemetis",
+    "said": "We currently have fourteen anaerobic digesters that produce biogas from dairy waste received from seventeen dairies. ... We have agreements with over fifty dairies. ... based on the extent of our debt and reliance on our senior secured lender, substantial doubt exists about our ability to continue as a going concern over the next twelve months.",
+    "publisher": "Aemetis (SEC filing)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_companies",
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     },
     "as_of": "2026-11-05"
@@ -237,15 +237,15 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Waste company that builds and runs RNG plants: the one it started in New York in the third quarter of 2026 is the eighteenth new facility it has completed since 2022.",
+    "value": "Builds and runs RNG plants at landfills: the one it started in New York in the third quarter of 2026 is its eighteenth new facility since 2022. Its federal fuel credits sold at an average of USD 2.32 in that quarter.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/823768/000110465926119188/tm2628322d1_ex99-1.htm"
     ],
-    "said": "During the quarter, the Company began operations at a new renewable natural gas facility in New York, marking its eighteenth new facility completed since 2022.",
-    "publisher": "WM",
+    "said": "During the quarter, the Company began operations at a new renewable natural gas facility in New York, marking its eighteenth new facility completed since 2022. ... The average price received for Renewable Fuel Standard credits was $2.32 during the quarter compared to $2.56 in the prior year period.",
+    "publisher": "WM (SEC filing)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_companies",
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     },
     "as_of": "2026-09-30"
@@ -357,20 +357,20 @@
     "as": "investors"
    },
    "round": {
-    "value": "Minority equity investment (10% interest), USD 150 million, with an option on up to about USD 350 million more",
+    "value": "Convertible investment with protection against loss, for a 10% interest, USD 150 million, with an option on up to USD 350 million more",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1533232/000153323223000008/bep2022annualreport.htm"
     ],
-    "said": "California Bioenergy (“Calbio”) On December 21, 2022, Brookfield Renewable, together with its institutional partners, closed its purchase of a 10% interest in a developer, operator and owner of renewable natural gas assets in the U.S. with an initial equity commitment of $150 million ($30 million net to Brookfield Renewable) and secured the option to invest up to approximately $350 million ($70 million net to Brookfield Renewable) of follow-on equity capital",
-    "publisher": "Brookfield Renewable",
+    "said": "We have invested an initial $150 million ($30 million net to Brookfield Renewable) into the business in a downside protected convertible structure and have a priority right to invest up to an additional $350 million ... On December 21, 2022, Brookfield Renewable, together with its institutional partners, closed its purchase of a 10% interest",
+    "publisher": "Brookfield Renewable (SEC filing)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_companies",
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     },
     "date": "2022-12-21",
-    "kind": "Minority equity investment (10% interest)",
-    "amount": "USD 150 million, with an option on up to about USD 350 million more",
+    "kind": "Convertible investment with protection against loss, for a 10% interest",
+    "amount": "USD 150 million, with an option on up to USD 350 million more",
     "investors": "Brookfield Renewable and its institutional partners",
     "class": "investment"
    },
@@ -449,15 +449,15 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Holds 70% of Neogenyx Fuels, the joint venture into which it put its biogas business, RNG plants included, on 12 May 2026; HASI holds the other 30%.",
+    "value": "Put its biogas business, RNG plants included, into the joint venture Neogenyx Fuels on 12 May 2026 and holds 70% of it; HASI committed USD 400.0 million for the other 30%, of which USD 233.8 million was paid to Ameresco at closing.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm"
     ],
-    "said": "At closing on May 12, 2026, we contributed our existing biogas operations and related assets and liabilities in exchange for a 70% equity interest, while HASI acquired a 30% interest",
-    "publisher": "Ameresco",
+    "said": "At closing on May 12, 2026, we contributed our existing biogas operations and related assets and liabilities in exchange for a 70% equity interest, while HASI acquired a 30% interest through a $400.0 million cash commitment. Of this amount, (i) $233.8 million was paid to Ameresco at closing",
+    "publisher": "Ameresco (SEC filing)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_companies",
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     },
     "as_of": "2026-09-30"
@@ -496,7 +496,7 @@
     }
    ],
    "role": {
-    "value": "Pipeline company that also makes RNG: about 6.9 Bcf a year of gross RNG generation capacity.",
+    "value": "Makes RNG beside its pipeline business, with about 6.9 Bcf a year of gross RNG generation capacity.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1506307/000150630726000132/kmi-20260930.htm"
     ],
@@ -504,7 +504,7 @@
     "publisher": "Kinder Morgan",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_companies",
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     },
     "as_of": "2026-09-30"
@@ -563,7 +563,7 @@
     }
    ],
    "role": {
-    "value": "Landfill owner with a non-controlling stake in a joint venture, begun in 2022 with a landfill gas developer, that builds RNG plants at its landfills; it carried the stake at about USD 300 million at 30 September 2026.",
+    "value": "Holds a non-controlling stake in a joint venture, begun in 2022 with a landfill gas developer, that builds RNG plants at its landfills; it carried the stake at about USD 300 million at 30 September 2026.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1060391/000106039126000327/R9.htm"
     ],
@@ -571,7 +571,7 @@
     "publisher": "Republic Services",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_companies",
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     },
     "as_of": "2026-09-30"
@@ -1061,13 +1061,13 @@
    "round": {
     "value": "Majority equity investment, not disclosed",
     "pages": [
-     "https://pubt.io/view/945FEEC6AD38CC55D4B532D684985454FAF1F3D8"
+     "https://www.erapartners.com/era-completes-strategic-investment-in-novilla-rng/"
     ],
-    "said": "San Francisco, California - December 22, 2021 - ERA Infra Fund I LP, advised by ERA Partners LLC (\"ERA\"), has completed a majority equity investment in Novilla Investment Holdings, LLC (\"Novilla RNG\").",
-    "publisher": "ERA Partners LLC (its own release, as distributed by Public Technologies)",
+    "said": "December 22, 2021 ... ERA Infra Fund I LP, advised by ERA Partners LLC (“ERA”), has completed a majority equity investment in Novilla Investment Holdings, LLC (“Novilla RNG”).",
+    "publisher": "ERA Partners",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_companies",
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     },
     "date": "2021-12-22",
@@ -1105,15 +1105,15 @@
     }
    ],
    "role": {
-    "value": "Designs, builds, owns and runs dairy RNG projects, five of them operating in June 2026, and is building two in South Dakota with USD 45 million of senior secured debt.",
+    "value": "Designs, builds, owns and runs dairy RNG projects, five of them operating in June 2026; Power Sustainable Infrastructure Credit lent it USD 45 million, which helps to build two more in South Dakota.",
     "pages": [
      "https://powersustainable.com/en/news/power-sustainable-infrastructure-credit-closes-senior-secured-financing-for-novilla-rngs-dairy-renewable-natural-gas-platform/"
     ],
-    "said": "recently closed a US$45 million senior secured financing for Novilla RNG ... including the construction of two greenfield dairy RNG projects in South Dakota ... Novilla designs, permits, constructs, owns and operates dairy RNG projects across the United States with five projects operating as of June 2026.",
+    "said": "Power Sustainable Infrastructure Credit (“PSIC”) recently closed a US$45 million senior secured financing for Novilla RNG ... including the construction of two greenfield dairy RNG projects in South Dakota ... Novilla designs, permits, constructs, owns and operates dairy RNG projects across the United States with five projects operating as of June 2026.",
     "publisher": "Power Sustainable",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_companies",
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     },
     "as_of": "2026-06-29"
@@ -1187,7 +1187,7 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Engine maker: it makes natural gas engines for heavy-duty trucks, medium-duty trucks and buses, and sells on-site power systems that can use renewable natural gas.",
+    "value": "Makes natural gas engines for heavy-duty trucks, medium-duty trucks and buses, and sells on-site power systems that can use RNG.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/26172/000002617226000009/cmi-20251231.htm"
     ],
@@ -1195,7 +1195,7 @@
     "publisher": "Cummins",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_mend",
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     },
     "as_of": "2025-12-31"
@@ -1278,7 +1278,7 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Waste company that owns half of two landfill RNG plants under construction with OPAL Fuels, in Alabama and Georgia, with nearly 2 million MMBtu of design capacity together.",
+    "value": "Owns half of two landfill RNG plants under construction with OPAL Fuels at its landfills in Alabama and Georgia, with nearly 2 million MMBtu of design capacity together.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1842279/000162828026040255/gradyroadandstonesthrowcon.htm"
     ],
@@ -1286,7 +1286,7 @@
     "publisher": "OPAL Fuels and GFL Environmental",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_companies",
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     },
     "as_of": "2026-06-03"
@@ -1408,35 +1408,35 @@
     }
    },
    "owner": {
-    "value": "Warburg Pincus (lead) and Green Rock Energy Partners",
+    "value": "Warburg Pincus, which led an equity commitment of about USD 320 million in June 2022",
     "pages": [
-     "https://viridirng.com/"
+     "https://www.prnewswire.com/news-releases/veteran-renewable-natural-gas-management-team-forms-viridi-energy-with-equity-commitment-from-warburg-pincus-301560125.html"
     ],
-    "said": "Launched with a $300+ million equity commitment led by Warburg Pincus and additional funding from Green Rock Energy Partners",
+    "said": "June 2, 2022 ... today announced an approximately $320 million line of equity commitment led by Warburg Pincus, a leading global growth investor.",
     "publisher": "Viridi Energy",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_companies",
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     },
     "as": "investors"
    },
    "round": {
-    "value": "line of equity commitment, about USD 320 million",
+    "value": "Structured equity investment in one project, its Marathon landfill RNG plant, not in the company itself, not disclosed",
     "pages": [
-     "https://www.prnewswire.com/news-releases/veteran-renewable-natural-gas-management-team-forms-viridi-energy-with-equity-commitment-from-warburg-pincus-301560125.html"
+     "https://viridirng.com/article/viridi_closes_structured_equity_investment_with_hasi_to_advance_marathon_rng_facility"
     ],
-    "said": "NEW YORK, June 2, 2022 /PRNewswire/ -- Viridi Energy (\"Viridi\"), a full-service renewable natural gas (\"RNG\") platform, today announced an approximately $320 million line of equity commitment led by Warburg Pincus, a leading global growth investor.",
-    "publisher": "Viridi Energy (PR Newswire)",
+    "said": "Mar 11, 2026 ... the successful closing of a structured equity investment by HASI into Viridi’s Marathon landfill gas (“LFG”) to renewable natural gas (“RNG”) project.",
+    "publisher": "Viridi Energy",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_mend",
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     },
-    "date": "2022-06-02",
-    "kind": "line of equity commitment",
-    "amount": "about USD 320 million",
-    "investors": "led by Warburg Pincus",
+    "date": "2026-03-11",
+    "kind": "Structured equity investment in one project, its Marathon landfill RNG plant, not in the company itself",
+    "amount": "not disclosed",
+    "investors": "HASI (HA Sustainable Infrastructure Capital)",
     "class": "investment"
    },
    "gaps": [],
@@ -1473,8 +1473,18 @@
     "ticker": "Euronext Paris: WAGA"
    },
    "owner": {
-    "applies": false,
-    "why": "listed"
+    "value": "EQT, the investment firm, which acquired 85.88% of the shares; the rest stay listed in Paris",
+    "pages": [
+     "https://waga-energy.com/wp-content/uploads/2026-01-29_PR_NewBoard.pdf"
+    ],
+    "said": "These changes follow the acquisition of 85.88% of the Company's share capital by the leading international investment firm EQT.",
+    "publisher": "Waga Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
    },
    "round": {
     "applies": false,
@@ -1613,7 +1623,7 @@
     }
    },
    "owner": {
-    "value": "Family-owned; its founders are Daryl and Christianna Maas",
+    "value": "its founding family; the founders are Daryl and Christianna Maas",
     "pages": [
      "https://www.maasenergy.com/press-kit"
     ],
@@ -1621,7 +1631,7 @@
     "publisher": "Maas Energy Works",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_last",
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     },
     "as": "owner"
@@ -1650,35 +1660,49 @@
   {
    "name": "Neogenyx Fuels",
    "status": {
-    "value": "Subsidiary",
+    "value": "Private",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm"
     ],
-    "said": "we contributed our existing biogas operations and related assets and liabilities in exchange for a 70% equity interest, while HASI acquired a 30% interest ... Accordingly, following the formation, Ameresco retains control over Neogenyx.",
-    "publisher": "Ameresco",
+    "said": "to combine our biogas business into a new joint venture, Neogenyx Fuels LLC (“Neogenyx”).",
+    "publisher": "Ameresco (SEC filing)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_mend",
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     }
    },
    "owner": {
-    "value": "Ameresco, which keeps control (70%), with HA Sustainable Infrastructure Capital, HASI, holding 30%",
+    "value": "Ameresco (70%) and HASI, HA Sustainable Infrastructure Capital (30%)",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm"
     ],
-    "said": "an affiliate of HA Sustainable Infrastructure Capital and an affiliate thereof (“HASI”) to combine our biogas business into a new joint venture, Neogenyx Fuels LLC (“Neogenyx Transaction”). At closing on May 12, 2026, we contributed our existing biogas operations and related assets and liabilities in exchange for a 70% equity interest, while HASI acquired a 30% interest ... Ameresco retains control over Neogenyx.",
-    "publisher": "Ameresco",
+    "said": "an affiliate of HA Sustainable Infrastructure Capital and an affiliate thereof (“HASI”) to combine our biogas business into a new joint venture, Neogenyx Fuels LLC (“Neogenyx”). At closing on May 12, 2026, we contributed our existing biogas operations and related assets and liabilities in exchange for a 70% equity interest, while HASI acquired a 30% interest",
+    "publisher": "Ameresco (SEC filing)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, rng_mend",
+     "by": "second reader, rng_v2",
      "day": "2026-12-21"
     },
     "as": "owner"
    },
    "round": {
-    "applies": false,
-    "why": "subsidiary"
+    "value": "Purchase of a 30% equity interest at the forming of the joint venture, USD 400.0 million committed, of which USD 233.8 million was paid at closing",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm"
+    ],
+    "said": "At closing on May 12, 2026 ... HASI acquired a 30% interest through a $400.0 million cash commitment. Of this amount, (i) $233.8 million was paid to Ameresco at closing",
+    "publisher": "Ameresco (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    },
+    "date": "2026-05-12",
+    "kind": "Purchase of a 30% equity interest at the forming of the joint venture",
+    "amount": "USD 400.0 million committed, of which USD 233.8 million was paid at closing",
+    "investors": "HASI (HA Sustainable Infrastructure Capital)",
+    "class": "investment"
    },
    "gaps": [],
    "leads": [],
@@ -1728,7 +1752,7 @@
    },
    "round": null,
    "gaps": [
-    "round: pinecreekrng.com, its parent's site and the releases of Constellation (May 2026, a minority interest in plants) and Fiera (August 2023, project debt): none tells of a round of the company itself; no Form D"
+    "round: the second reader marked what was found wrong: The page announces an agreement that includes Constellation's purchase of the stake, not a sale made on 14 May 2026: its title is an equity purchase agreement, and neither it nor any later page read (Pine Creek's press list, Constellation's 10-Qs of August and November 2026) says the purchase closed; the cell should say agreed, not closed."
    ],
    "leads": [],
    "role": {
@@ -1744,6 +1768,202 @@
      "day": "2026-12-21"
     },
     "as_of": "2026-05-14"
+   }
+  },
+  {
+   "name": "HASI (HA Sustainable Infrastructure Capital)",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1488139/000162828026029811/exhibit_993neogenyxfuelsjv.htm"
+    ],
+    "said": "HA Sustainable Infrastructure Capital, Inc. (NYSE: HASI), a leading investor in sustainable infrastructure assets",
+    "publisher": "Ameresco and HASI (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: HASI"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Investor in energy infrastructure; it committed USD 400.0 million for 30% of Neogenyx Fuels, Ameresco's former biogas business, and contributed USD 66.0 million after the closing, on 25 August 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm"
+    ],
+    "said": "HASI acquired a 30% interest through a $400.0 million cash commitment. ... On August 25, 2026, HASI contributed additional capital in the amount of $66.0 million",
+    "publisher": "Ameresco (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-09-30"
+   }
+  },
+  {
+   "name": "Constellation",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html"
+    ],
+    "said": "Constellation (Nasdaq: CEG)",
+    "publisher": "Constellation",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    },
+    "ticker": "Nasdaq: CEG"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Power producer and energy supplier that agreed in May 2026 to buy a minority interest in five RNG plants of Pine Creek RNG and to develop about 3.0 million MMBtu a year more with it; it can also market the gas and its credits.",
+    "pages": [
+     "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html"
+    ],
+    "said": "Constellation's purchase of a minority equity interest in five operating Pine Creek RNG production facilities. ... the agreement creates the framework for Constellation and Pine Creek to develop approximately 3.0 million MMBtus annually of additional RNG production. ... our ability to market the RNG production and environmental attributes",
+    "publisher": "Constellation",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-05-14"
+   }
+  },
+  {
+   "name": "Divert",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://divertinc.com/divert-produced-renewable-natural-gas-reaches-japan-through-mitsubishi-corporation-partnership/"
+    ],
+    "said": "Divert is a portfolio company of Ara Partners, a global private equity, infrastructure and energy firm",
+    "publisher": "Divert",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Ara Partners, of which it is a portfolio company, and Mitsubishi Corporation, which led its Series C financing",
+    "pages": [
+     "https://divertinc.com/divert-produced-renewable-natural-gas-reaches-japan-through-mitsubishi-corporation-partnership/"
+    ],
+    "said": "Mitsubishi served as the lead investor in Divert’s Series C financing. ... Divert is a portfolio company of Ara Partners, a global private equity, infrastructure and energy firm",
+    "publisher": "Divert",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series C, at a valuation of over USD 1 billion, not disclosed",
+    "pages": [
+     "https://divertinc.com/divert-secures-strategic-partnership-with-mitsubishi-to-scale-circular-infrastructure-across-north-america/"
+    ],
+    "said": "April 14, 2026 ... Mitsubishi Corporation (MC) serving as the lead investor in Divert’s Series C financing. ... elevating the company to a valuation of over $1 billion.",
+    "publisher": "Divert",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    },
+    "date": "2026-04-14",
+    "kind": "Series C, at a valuation of over USD 1 billion",
+    "amount": "not disclosed",
+    "investors": "led by Mitsubishi Corporation",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Makes RNG from unsold food; its newest plant, in Lexington, North Carolina, opened in November 2026 and can take up to 120,000 tons of food a year at full capacity.",
+    "pages": [
+     "https://divertinc.com/divert-opens-north-carolina-facility-expanding-its-circularity-platform-in-the-southeast/"
+    ],
+    "said": "The new facility transforms unsold food that can no longer be donated into renewable natural gas (RNG) ... At full capacity, the Lexington facility will be capable of processing up to 120,000 tons of unsold, non-donatable food annually",
+    "publisher": "Divert",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-11-10"
+   }
+  },
+  {
+   "name": "Aurum Renewables LLC",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/884614/000088461426000070/ugi-20260930.htm"
+    ],
+    "said": "The primary purpose of the joint venture, Aurum Renewables LLC",
+    "publisher": "UGI Corporation (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Archaea Holdings, LLC and UGI Corporation (40%)",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/884614/000088461426000070/ugi-20260930.htm"
+    ],
+    "said": "entered into a joint venture agreement with a third party Archaea Holdings, LLC (“Archaea”). ... in return for a 40% equity interest in the joint venture.",
+    "publisher": "UGI Corporation (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Joint venture that upgrades gas from the landfill in Hegins, Pennsylvania to pipeline-quality RNG.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/884614/000088461426000070/ugi-20260930.htm"
+    ],
+    "said": "The primary purpose of the joint venture, Aurum Renewables LLC, is to upgrade landfill gas from the Commonwealth Environmental Systems landfill located in Hegins, Pennsylvania to pipeline-quality RNG.",
+    "publisher": "UGI Corporation (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-09-30"
    }
   }
  ],
@@ -1858,6 +2078,6 @@
   }
  ],
  "gaps": [
-  "Pine Creek RNG: round: pinecreekrng.com, its parent's site and the releases of Constellation (May 2026, a minority interest in plants) and Fiera (August 2023, project debt): none tells of a round of the company itself; no Form D"
+  "Pine Creek RNG: round: the second reader marked what was found wrong: The page announces an agreement that includes Constellation's purchase of the stake, not a sale made on 14 May 2026: its title is an equity purchase agreement, and neither it nor any later page read (Pine Creek's press list, Constellation's 10-Qs of August and November 2026) says the purchase closed; the cell should say agreed, not closed."
  ]
 }

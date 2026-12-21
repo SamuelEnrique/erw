@@ -187,6 +187,20 @@ class AfterTheReaders(unittest.TestCase):
         out = SR.capital(held, got, lambda n: {n.lower()}, "2025-12-21", {"missing": "not_disclosed"}, lambda *_: None)
         self.assertEqual([(x["company"], x["amount"]) for x in out], [("Epsilon", "4 million USD"), ("Beta", {"missing": "not_disclosed"}), ("Alpha", "28 million USD")])
 
+    def test_a_state_that_says_it_happened_is_told(self):
+        text = "Energy Fuels said it plans to begin a processing campaign at the White Mesa Mill in Utah in December 2026."
+        self.assertFalse(SY.told(text, "Energy Fuels said the campaign had begun in December 2026 and was the mill's current one."))
+        offer = "LS Power made an offer of USD 2.00 a share, only if a special committee of independent directors recommends it."
+        self.assertFalse(SY.told(offer, "EVgo's board had set up a special committee of independent directors to review the offer of USD 2.00 a share, and no decision had been made."))
+        self.assertTrue(SY.told("The campaign had begun in December 2026.", "The campaign had begun in December 2026."))
+
+    def test_an_owner_that_is_the_venture_itself_and_an_arranger(self):
+        row = {"owner": "a joint venture of eight automakers: BMW and others", "owner_as": "owner"}
+        self.assertEqual(SR.owner_words(row), "A joint venture of eight automakers: BMW and others.")
+        self.assertIn(", arranged by Founders", SR.round_words({"kind": "facility", "amount": "USD 130 million", "date": "2026-03-12", "investors": "arranged by Founders First Advisory"}))
+        import run
+        self.assertEqual(run.amount_words("2.00 a share", "USD"), "USD 2.00 a share")
+
     def test_awards_of_one_size_are_named_together_and_a_reduced_one_leads_nothing(self):
         import run as R
         row = lambda c, k, a, d="2026-01-05": {"company": c, "kind": k, "amount": a, "date": d, "investors": "US Department of Energy", "sources": ["S1"]}      # noqa: E731
