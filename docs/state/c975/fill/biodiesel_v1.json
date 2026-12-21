@@ -1,0 +1,886 @@
+{
+ "key": "biodiesel",
+ "niche": "Renewable diesel and biodiesel made in the US",
+ "geography": "United States",
+ "by": "mender, after try 1",
+ "day": "2026-12-21",
+ "companies": [
+  {
+   "name": "Valero Energy",
+   "role": {
+    "value": "Refiner with half of the Diamond Green Diesel venture. Its Renewable Diesel segment, which counts the whole venture and not only Valero's half, earned USD 353 million of operating income in the third quarter of 2026, after a loss of USD 28 million a year before, and its margin was USD 1.62 a gallon sold against USD 0.50.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026066795/a9302026exh9901earningsrel.htm",
+    "said": "The Renewable Diesel segment, which consists of the Diamond Green Diesel joint venture (DGD), reported operating income of $353 million for the third quarter of 2026, compared to an ... operating loss of $28 million for the third quarter of 2025. ... Valero is a joint venture member in Diamond Green Diesel Holdings LLC ... Renewable Diesel margin per gallon of sales $ 1.62 $ 0.50 $ 1.81 $ 0.26",
+    "publisher": "Valero Energy",
+    "as_of": "2026-09-30"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Darling Ingredients",
+   "role": {
+    "value": "Collects and renders animal by-products and fats, and owns half of Diamond Green Diesel, which sold 314.9 million gallons in the third quarter of 2026 and earned USD 1.30 a gallon of adjusted EBITDA by Darling's own reckoning, or USD 1.59 a gallon over the first nine months.",
+    "url": "https://www.sec.gov/Archives/edgar/data/916540/000091654026000025/exh991-pressrelease102226.htm",
+    "said": "In the three months ended Sept. 30, 2026, DGD sold/shipped 314.9 million gallons of renewable fuels. ... As determined on a stand-alone basis by Darling Ingredients, DGD Adjusted EBITDA per gallon for the three months ended Sept. 30, 2026, was $1.30. As determined on a stand-alone basis by Darling Ingredients, DGD Adjusted EBITDA per gallon for the nine months ended Sept. 30, 2026, was $1.59. ... then multiplying by 50% to get Darling’s Share of DGD’s Adjusted EBITDA",
+    "publisher": "Darling Ingredients",
+    "as_of": "2026-10-22"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Phillips 66",
+   "role": {
+    "value": "Refiner that makes renewable fuels at its Rodeo complex in California and at its Humber refinery in the UK, 47 thousand barrels a day at the two together in the third quarter of 2026. The segment earned USD 191 million before tax in that quarter, after a loss of USD 43 million a year before.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000037/psx-20260930.htm",
+    "said": "Income (Loss) Before Income Taxes $ 191 (43) 694 (361) Thousands of Barrels Daily Operating Statistics Total Renewable Fuels Produced 47 36 47 40 ... The Renewable Fuels segment processes renewable feedstocks into renewable products at the Rodeo Complex and at our Humber Refinery.",
+    "publisher": "Phillips 66",
+    "as_of": "2026-09-30"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Marathon Petroleum",
+   "role": {
+    "value": "Refiner that owns the Dickinson, North Dakota, renewable diesel plant and half of the Martinez Renewables venture in California. Its Renewable Diesel segment made USD 254 million of adjusted EBITDA in the third quarter of 2026, after minus USD 56 million a year before.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000069/mpcq32026earningsrelease.htm",
+    "said": "Segment adjusted EBITDA was $254 million in the third quarter of 2026, versus $(56) million for the third quarter of 2025. The results reflect a stronger margin environment, improved regulatory credit values, and higher throughputs. ... including from our Martinez Renewables JV",
+    "publisher": "Marathon Petroleum",
+    "as_of": "2026-11-03"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Martinez Renewables",
+   "role": {
+    "value": "Venture of Marathon Petroleum and Neste whose plant at Martinez, California, can make 730 million gallons of renewable diesel a year. The fuel earns federal RIN credits, the 45Z tax credit and, when sold in California or a like market, low-carbon fuel credits.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000009/mpc-20251231.htm",
+    "said": "a partnership structured as a 50/50 joint venture with Neste Corporation to refine renewable feedstocks into renewable diesel. The Martinez Renewables facility, which has the capacity to produce 730 million gallons per year including pretreatment capabilities, reached full capacity in late 2024. The produced renewable diesel generates federal RINs, 45Z tax credits and LCFS credits when sold in California or similar markets.",
+    "publisher": "Marathon Petroleum",
+    "as_of": "2025-12-31"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "HF Sinclair",
+   "role": {
+    "value": "Refiner with renewable diesel units at three sites. Its Renewables segment sold 63 million gallons in the third quarter of 2026 and earned USD 123 million before interest and tax, after a loss of USD 55 million a year before.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1915657/000191565726000071/dinoex99109-30x2026.htm",
+    "said": "Renewables segment income before interest and income taxes was $123 million for the third quarter of 2026 compared to a loss of $55 million for the third quarter of 2025. ... Total sales volumes were 63 million gallons for the third quarter of 2026 compared to 57 million gallons for the third quarter of 2025.",
+    "publisher": "HF Sinclair",
+    "as_of": "2026-09-30"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Chevron Renewable Energy Group",
+   "role": {
+    "value": "Chevron's biofuels business. At the end of 2025 Chevron had 11 biofuel refineries in the US and Germany: eight making biodiesel, one making renewable diesel and two idle. The Geismar, Louisiana, renewable diesel plant was enlarged in 2025 from 7,000 to 22,000 barrels a day and was still working up to that rate.",
+    "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm",
+    "said": "Chevron owns and operates 11 biofuel refineries located in the U.S. and Germany, including eight producing biodiesel, one producing renewable diesel and two others that remained idle in 2025. In 2025, the company began production and continues ramp-up at its Geismar renewable diesel plant in Louisiana, following an expansion to increase plant capacity from 7,000 to 22,000 barrels per day.",
+    "publisher": "Chevron",
+    "as_of": "2025-12-31"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Calumet",
+   "role": {
+    "value": "Specialty products maker that controls Montana Renewables, which made USD 80.4 million of adjusted EBITDA, its tax credits counted, in the third quarter of 2026, or USD 1.86 a gallon.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000032/clmt-20260930xex991.htm",
+    "said": "Montana Renewables delivers record earnings in first full quarter of operations since SET2 RVO; Adjusted EBITDA with Tax Attributes of $80.4 million ($1.86 per gallon)",
+    "publisher": "Calumet",
+    "as_of": "2026-11-06"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Montana Renewables",
+   "role": {
+    "value": "Makes sustainable aviation fuel and renewable diesel at Great Falls, Montana. It was making aviation fuel at a rate of 60 million gallons a year in September 2026 and plans about 200 million gallons a year by the end of 2028, for USD 137 million more of spending in place of the USD 1.2 billion project first planned.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000029/montanarenewablesannounces.htm",
+    "said": "The total remaining project capital spend for this expansion is $137 million, compared to the $1.2 billion megaproject contemplated in the original loan ... Montana Renewables is currently producing at a run-rate of 60 million gallons of SAF per year ... and reach approximately 200 million gallons by year-end 2028",
+    "publisher": "Calumet",
+    "as_of": "2026-09-01"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "XCF Global",
+   "role": {
+    "value": "Makes renewable diesel at New Rise Reno, Nevada, and is buying an idle plant at Paramount, California. Reno is in default on its loan from Greater Nevada Credit Union, bringing the loan current would take about USD 32,500,000, and the company says there is substantial doubt that it can continue as a going concern.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226052518/form10-q.htm",
+    "said": "the Buyer will acquire the Seller’s interests in a sustainable aviation fuel production facility located in Paramount, California ... Our operations are centered around the New Rise Renewables Reno facility ... As of September 30, 2026, the amount required to bring the GNCU Loan current is approximately $32,500,000, inclusive of principal and interest ... These conditions raise substantial doubt about our ability to continue as a going concern. ... New Rise Reno is in default of the terms of the financial liability to Greater Nevada Credit Union",
+    "publisher": "XCF Global",
+    "as_of": "2026-11-16"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "FutureFuel",
+   "role": {
+    "value": "Makes biodiesel beside its chemicals at Batesville, Arkansas. The plant stood idle in the third quarter of 2025 and has restarted: it sold 12.5 million gallons in the third quarter of 2026 against 1.2 million a year before.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1337298/000143774926035902/ff20260930_10q.htm",
+    "said": "During the third quarter of 2025, the facility was idled due to an absence of regulatory clarity regarding the CFPC, limiting prior-period commercial activity to 1.2 million gallons sold out of existing finished goods inventory. Following the resumption of operations, sales volume increased by 11.3 million gallons to 12.5 million gallons in the third quarter of 2026.",
+    "publisher": "FutureFuel",
+    "as_of": "2026-09-30"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Bunge",
+   "role": {
+    "value": "Processor of soybeans and other oilseeds. It runs Bunge Chevron Ag Renewables, its venture with Chevron, day to day and sells the soybean meal and oil the venture makes.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026068130/bg-20260930.htm",
+    "said": "Bunge Chevron Ag Renewables LLC (\"BCAR\") is a VIE in which Bunge is considered to be the primary beneficiary because it is responsible for the day-to-day operating decisions of BCAR as well as the marketing of the principal products, primarily soybean meal and oil produced and sold by BCAR ... The Soybean Processing and Refining segment is a globally integrated business ... The Softseed Processing and Refining segment is a globally integrated business",
+    "publisher": "Bunge",
+    "as_of": "2026-09-30"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Archer-Daniels-Midland (ADM)",
+   "role": {
+    "value": "Oilseed crusher that also makes biodiesel. In the third quarter of 2026 its crushing profit rose by USD 298 million on a year before, and profit in refined products rose 82 percent, largely on biodiesel margins in North America.",
+    "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708426000054/adm-ex991_20260930xq3.htm",
+    "said": "Crushing operating profit increased by $298 million compared to the prior year quarter as the business performed well in a constructive North American biofuels margin environment. ... Refined Products and Other operating profit was 82% higher compared to the prior year quarter. The year-over-year increase was largely attributable to favorable North American biodiesel margins",
+    "publisher": "ADM",
+    "as_of": "2026-11-03"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Western Dubuque Biodiesel",
+   "role": {
+    "value": "Iowa biodiesel maker set up by local farmers and business people. Its plant can make 45 million gallons a year from soybean oil and made its 500th million gallon in October 2026.",
+    "url": "https://www.iowabiodiesel.org/the-newsroom/ibb-news-releases/western-dubuque-biodiesel-celebrates-a-half-billion-gallons-of-production/",
+    "said": "producing its 500th million gallon of biodiesel in October ... It has the nameplate capacity to produce 45 million gallons per year, using soybean oil, a locally grown resource.",
+    "publisher": "Iowa Biodiesel Board",
+    "as_of": "2026-11-05"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.wdbiodiesel.net/",
+    "said": "Western Dubuque Biodiesel LLC. was formed by a group of eastern Iowa farmers and business people.",
+    "publisher": "Western Dubuque Biodiesel"
+   },
+   "owner": {
+    "value": "Its unit holders, set up by eastern Iowa farmers and business people. Units change hands through a matching service, and the board must approve each transfer.",
+    "url": "https://www.wdbiodiesel.net/investor-materials/",
+    "said": "Since the nature of the material is confidential to Western Dubuque Biodiesel LLC., and its Unit Holders, the quarterly letters and financials will not be posted for public view. ... has implemented a Qualified Matching Service or trading platform to assist investors in buying or selling WDB Units ... The Board of Directors will need to approve the transfer consistent with the operating agreement before any transfer is allowed.",
+    "publisher": "Western Dubuque Biodiesel",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "closely held"
+   }
+  },
+  {
+   "name": "LanzaJet",
+   "role": {
+    "value": "Turns ethanol into aviation fuel and renewable diesel at Freedom Pines in Soperton, Georgia. In October 2026 LanzaTech received warrants that would give it 66.67 percent of the fully diluted shares and of the votes if exercised, and LanzaTech's chief executive became LanzaJet's interim chief executive.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1843724/000162828026066526/amci-20261014.htm",
+    "said": "Upon exercise by LanzaTech of its LanzaJet Warrants, LanzaTech would own 66.67% of LanzaJet’s fully diluted shares, assuming $20,000,000 of the Senior Secured Notes is funded, and be entitled to at least 66.67% of LanzaJet’s total voting power ... Jennifer Holmgren, the Company’s Chief Executive Officer, was appointed interim Chief Executive Officer of LanzaJet",
+    "publisher": "LanzaTech",
+    "as_of": "2026-10-14"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Terviva",
+   "round": {
+    "date": "2025-08-04",
+    "kind": "Direct investment by Nomura, its form not disclosed",
+    "amount": "Not disclosed",
+    "investors": "Nomura Holdings",
+    "url": "https://www.terviva.com/news/xwff5k6ikrnk17bghup036q56p4yev",
+    "said": "Tokyo, August 4, 2025-Nomura Holdings, Inc. today announced that it has invested in Terviva, Inc., an agricultural and food innovation company based in Alameda, California. This is Nomura’s first investment under its sustainable innovation investment scheme",
+    "publisher": "Terviva"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "NXTClean Fuels (was NEXT Renewable Fuels)",
+   "round": {
+    "date": "2023-05-30",
+    "kind": "Strategic investment by Sojitz",
+    "amount": "Not disclosed",
+    "investors": "Sojitz",
+    "url": "https://nxtclean.com/news-3/",
+    "said": "HOUSTON, May 30, 2023 - Sojitz Corporation and its subsidiary, Sojitz Corporation of America (“Sojitz”), and NEXT Renewable Fuels, Inc. (“NEXT”) are pleased to announce that Sojitz and NEXT have entered into a strategic relationship whereby Sojitz has made a strategic investment in NEXT.",
+    "publisher": "NXTClean Fuels"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "EPA set the 2026 and 2027 fuel volumes",
+   "date": "2026-03-27",
+   "what": "EPA required 9.07 billion RINs of biomass-based diesel for 2026 and 9.20 billion for 2027, and spread 70 percent of the 2023 to 2025 small refinery exemptions over the two years; a RIN is a credit for one ethanol-equivalent gallon.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "EPA",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.epa.gov/renewable-fuel-standard/final-renewable-fuel-standards-2026-and-2027",
+   "title": "Final Renewable Fuel Standards for 2026 and 2027",
+   "said": "On March 27, 2026, EPA announces a final rule to establish required Renewable Fuel Standard volumes and percentage standards for 2026 and 2027, which include 70 percent reallocation of small refinery exemptions granted for 2023–2025. ... Biomass-based diesel n/a 8.86 8.95 0.21 0.25 9.07 9.20 ... Note: All volumes in billion RINs. One RIN is equivalent to one ethanol-equivalent gallon of renewable fuel.",
+   "publisher": "EPA",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-03",
+    "what": "Refiners and biofuel groups are challenging the rule in the D.C. Circuit, where their petitions remain pending.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000043/cvi-20260930.htm",
+    "said": "Numerous refiners, including Coffeyville Resources Refining & Marketing, LLC and WRC, biofuels groups and others filed petitions for review of the 2026/2027 RFS Final Rule in the D.C. Circuit, which petitions remain pending and in their early stages.",
+    "publisher": "CVR Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03-27",
+   "what": "EPA chose not to cut credits for imported biofuel and feedstock in 2026 and 2027, and said they are to earn half the credit from 2028.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "EPA",
+   "law": true,
+   "rank": 2,
+   "url": "https://www.epa.gov/system/files/documents/2026-03/set-2-detailed-fact-sheet.pdf",
+   "title": "Renewable Fuel Standard Set 2 detailed fact sheet",
+   "said": "Additionally, starting in 2028 in “Set 3,” imported feedstock and biofuels will receive half the renewable fuel credit relative to domestically produced biofuels using domestic feedstock. ... In this rule, EPA is not finalizing the proposed provisions to reduce the number of RINs generated for imported biofuels and biofuels produced from imported feedstocks.",
+   "publisher": "EPA",
+   "state": {
+    "is": "still open",
+    "date": "2026-03-27",
+    "what": "The cut from 2028 needs a further rule.",
+    "url": "https://www.epa.gov/system/files/documents/2026-03/set-2-detailed-fact-sheet.pdf",
+    "said": "EPA intends to finalize regulatory provisions that will reduce the number of RINs generated for imported biofuels and biofuels produced from imported feedstocks beginning in 2028 in a future action.",
+    "publisher": "EPA"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03-27",
+   "what": "The same EPA rule cut the standard credit for a gallon of renewable diesel from 1.7 RINs to 1.5, the same as biodiesel, from 1 January 2027.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "EPA; FutureFuel",
+   "law": true,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1337298/000143774926035902/ff20260930_10q.htm",
+   "title": "FutureFuel quarterly report for the third quarter of 2026",
+   "said": "On March 27, 2026, the EPA finalized the “Set 2” RFS volumes ... The rule reduced the RIN equivalency factor for renewable diesel from 1.7 to 1.5 (from a revenue advantage on every gallon sold of 13% to 6%) (the same as biodiesel) effective January 1, 2027",
+   "publisher": "FutureFuel",
+   "state": {
+    "is": "final",
+    "date": "2026-03-27",
+    "what": "The same EPA rule cut the standard credit for a gallon of renewable diesel from 1.7 RINs to 1.5, the same as biodiesel, from 1 January 2027.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1337298/000143774926035902/ff20260930_10q.htm",
+    "said": "On March 27, 2026, the EPA finalized the “Set 2” RFS volumes ... The rule reduced the RIN equivalency factor for renewable diesel from 1.7 to 1.5 (from a revenue advantage on every gallon sold of 13% to 6%) (the same as biodiesel) effective January 1, 2027",
+    "publisher": "FutureFuel"
+   }
+  },
+  {
+   "gap": "EPA exempted 29 small refineries",
+   "date": "2026-08-31",
+   "what": "EPA decided 34 small refinery petitions for 2025 and exempted 29 refineries, 18 in full and 11 by half, from 1.76 billion RINs across all renewable fuels, where it had expected 990 million.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "EPA; 34 small refineries",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.epa.gov/newsreleases/epa-announces-action-2025-small-refinery-exemptions-and-related-actions",
+   "title": "EPA Announces Action on 2025 Small Refinery Exemptions and Related Actions",
+   "said": "announced decisions for 34 small refinery exemption (SRE) petitions under the Renewable Fuel Standards (RFS) program for 2025. ... Based on that analysis, EPA is exempting 1.76 billion RFS compliance credits, known as Renewable Identification Numbers (RINs), for 29 small refineries. ... Full (100%) 18 Partial (50%) 11 Denial (0%) 3 Ineligible (0%) 2 ... the agency estimated that 990 million RINs would be exempted in 2025",
+   "publisher": "EPA",
+   "state": {
+    "is": "followed",
+    "date": "2026-10-13",
+    "what": "EPA proposed to put back the 770 million RINs exempted beyond its forecast, either half in 2026 and half in 2027 or all of it in 2027.",
+    "url": "https://www.epa.gov/node/301440",
+    "said": "an additional 770 million renewable identification numbers (RINs) worth of renewable fuels were exempted from RFS obligations. EPA is now proposing to fully reallocate this volume ... Proposed approach one: EPA would divide the additional 2025 SRE volume equally between the 2026 and 2027 compliance years. ... Proposed approach two: EPA would reallocate all the additional 2025 SRE volume to the 2027 compliance year",
+    "publisher": "EPA"
+   }
+  },
+  {
+   "gap": "EPA proposed two ways to put back",
+   "date": "2026-10-13",
+   "what": "EPA proposed two ways to put back the 770 million RINs exempted beyond its forecast: half in 2026 and half in 2027, or all of it in 2027, and took comments until 4 December 2026.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "EPA",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.epa.gov/node/301440",
+   "title": "Administrator Zeldin proposes full reallocation of the additional 2025 small refinery exemptions",
+   "said": "an additional 770 million renewable identification numbers (RINs) worth of renewable fuels were exempted from RFS obligations. EPA is now proposing to fully reallocate this volume ... Proposed approach one: EPA would divide the additional 2025 SRE volume equally between the 2026 and 2027 compliance years. ... Proposed approach two: EPA would reallocate all the additional 2025 SRE volume to the 2027 compliance year ... EPA will take public comments on the proposal until December 4, 2026.",
+   "publisher": "EPA",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-08",
+    "what": "The rule was not final: on 7 December 2026 the governors of Iowa, Nebraska and South Dakota asked EPA to finish it without delay.",
+    "url": "https://ethanolrfa.org/media-and-news/category/news-releases/article/2026/12/rfa-thanks-iowa-nebraska-and-south-dakota-governors-for-defending-rfs",
+    "said": "December 8, 2026 ... Govs. Jim Pillen (NE), Kim Reynolds (IA), and Larry Rhoden (SD) wrote in a Dec. 7 letter to Zeldin. ... We strongly urge EPA to deny the unsupported waiver request, finalize full reallocation without delay",
+    "publisher": "Renewable Fuels Association"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-09",
+   "what": "The governors of Alabama and Louisiana asked EPA to waive part of the 2027 renewable fuel volumes.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Governors of Alabama and Louisiana; EPA",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.epa.gov/system/files/documents/2026-11/fuel-waiver-request-gov-al-la-2026-1109.pdf",
+   "title": "Request for a partial waiver of the 2027 Renewable Fuel Standard volumes",
+   "said": "The Governors of Alabama and Louisiana (the “Petitioning States”) respectfully petition the Administrator under Clean Air Act section 211(o)(7)(A)(i) for a partial waiver of the Renewable Fuel Standard (“RFS”) volume requirements for the 2027 compliance year.",
+   "publisher": "EPA",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-08",
+    "what": "EPA had not ruled, and on 7 December 2026 the governors of Nebraska, Iowa and South Dakota asked it to refuse.",
+    "url": "https://ethanolrfa.org/media-and-news/category/news-releases/article/2026/12/rfa-thanks-iowa-nebraska-and-south-dakota-governors-for-defending-rfs",
+    "said": "commended the governors of Iowa, Nebraska, and South Dakota for encouraging EPA Administrator Lee Zeldin to uphold the integrity of the Renewable Fuel Standard and deny a recent request from the governors of Louisiana and Alabama to waive RFS requirements for 2027. ... Govs. Jim Pillen (NE), Kim Reynolds (IA), and Larry Rhoden (SD) wrote in a Dec. 7 letter to Zeldin.",
+    "publisher": "Renewable Fuels Association"
+   }
+  },
+  {
+   "gap": "Treasury and the IRS proposed rules for the 45Z",
+   "date": "2026-02-03",
+   "what": "Treasury and the IRS proposed the rules that carry out the changed clean fuel production credit, known as 45Z: the 2025 law runs it to the end of 2029, limits feedstock to the US, Mexico and Canada, and ends the higher rate for aviation fuel.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Treasury; IRS",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-the-clean-fuel-production-credit-under-the-one-big-beautiful-bill",
+   "title": "Treasury, IRS issue proposed regulations on the clean fuel production credit under the One, Big, Beautiful Bill",
+   "said": "The new law made important changes to what is often referred to as the 45Z credit. ... OBBB changed the clean fuel production credit to: Extend the credit to Dec. 31, 2029; Limit feedstocks to those grown or produced in the US, Mexico, or Canada; ... Eliminate the special rate for sustainable aviation fuel;",
+   "publisher": "IRS",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-08",
+    "what": "The proposed rules were still under final consideration at the IRS and Treasury.",
+    "url": "https://www.irs.gov/newsroom/irs-issues-notice-on-45z-clean-fuel-production-tax-credit-to-support-domestic-biofuel-production-and-american-agriculture",
+    "said": "The section 45Z proposed regulations, which were issued February 4, 2026 and are under final consideration by the IRS and Treasury Department",
+    "publisher": "IRS"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-30",
+   "what": "Senators Grassley and Klobuchar proposed to extend through 2029 the credit that pays small makers USD 0.20 a gallon on their first 15 million gallons of biodiesel a year.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Chuck Grassley; Amy Klobuchar",
+   "law": true,
+   "rank": 2,
+   "url": "https://cleanfuels.org/clean-fuels-applauds-proposal-to-extend-the-small-agri-biodiesel-producer-credit/",
+   "title": "Clean Fuels Applauds Proposal to Extend the Small Agri-Biodiesel Producer Credit",
+   "said": "Today, Sens. Chuck Grassley (R-IA) and Amy Klobuchar (D-MN) introduced legislation to extend availability of the Small Agri-Biodiesel Producer Credit through 2029. U.S. companies that produce up to 60 million gallons of biodiesel per year using domestic agricultural feedstocks can claim this income tax credit of $0.20 per gallon on the first 15 million gallons of production.",
+   "publisher": "Clean Fuels Alliance America",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-30",
+    "what": "The credit ends on 31 December 2026 unless Congress extends it.",
+    "url": "https://cleanfuels.org/clean-fuels-applauds-proposal-to-extend-the-small-agri-biodiesel-producer-credit/",
+    "said": "The credit will expire on December 31 this year unless Congress adopts the extension introduced today.",
+    "publisher": "Clean Fuels Alliance America"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-16",
+   "what": "Hawaii became the fifth state with a clean fuel standard, after California, Oregon, Washington and New Mexico, to cut transport emissions 10 percent from their 2019 level by 2035.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "State of Hawaii",
+   "law": true,
+   "rank": 2,
+   "url": "https://cleanfuels.org/clean-fuels-welcomes-hawaii-clean-fuel-standard-for-alternative-fuels/",
+   "title": "Clean Fuels Welcomes Hawaii Clean Fuel Standard for Alternative Fuels",
+   "said": "applauds Hawaii Governor Josh Green, M.D., for signing legislation to create a clean fuel standard for the State of Hawaii. ... develop regulations to reduce transportation emissions by 10% from 2019 levels by 2035 and no less than 50% by 2045. ... Hawaii becomes the fifth state to pass a clean fuel standard, alongside California, Oregon, Washington and New Mexico.",
+   "publisher": "Clean Fuels Alliance America",
+   "state": {
+    "is": "still open",
+    "date": "2026-07-16",
+    "what": "The state must adopt the programme's rules by 1 January 2028, and it starts on 1 January 2029.",
+    "url": "https://cleanfuels.org/clean-fuels-welcomes-hawaii-clean-fuel-standard-for-alternative-fuels/",
+    "said": "HDOT must adopt program rules by Jan. 1, 2028, with implementation beginning Jan. 1, 2029.",
+    "publisher": "Clean Fuels Alliance America"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06-10",
+   "what": "The D4 credit, which home-made and imported biomass-based diesel both earn, traded at USD 2.41 on 4 June 2026, about twice its value at the start of the year; at 1.5 credits a gallon of biodiesel and 1.6 to 1.7 a gallon of renewable diesel, the credits were worth more than USD 3.50 a gallon.",
+   "kind": "record or published count",
+   "parties": "EIA",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67765",
+   "title": "EIA Today in Energy, 10 June 2026",
+   "said": "Compliance credits for biomass-based diesel and ethanol have doubled in value since the start of this year. ... RINs are credits generated when biofuels are produced or imported ... As of June 4, biomass-based diesel (D4) RINs traded at $2.41 and ethanol (D6) RINs traded at $2.37, both close to their all-time highs set in 2021. Because one gallon (gal) generates 1.5 RINs for biodiesel and 1.6 RINs to 1.7 RINs for renewable diesel, these fuels currently generate more than $3.50/gal of credits.",
+   "publisher": "EIA",
+   "state": {
+    "is": "followed",
+    "date": "2026-10-22",
+    "what": "The credit averaged USD 2.23 in the third quarter of 2026, against USD 1.13 a year before.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026066795/a9302026exh9901earningsrel.htm",
+    "said": "Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 ... Biodiesel Renewable Identification Number (RIN) (dollars per RIN) 2.23 1.13 1.93 1.00",
+    "publisher": "Valero Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-22",
+   "what": "Diamond Green Diesel, the venture of Valero and Darling, returned to profit: USD 1,209 million of operating income in the first nine months of 2026 after a loss of USD 248 million a year before, on a margin of USD 1.81 a gallon against USD 0.26.",
+   "kind": "record or published count",
+   "parties": "Valero Energy; Darling Ingredients",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026066795/a9302026exh9901earningsrel.htm",
+   "title": "Valero Energy results for the third quarter of 2026",
+   "said": "The Renewable Diesel segment, which consists of the Diamond Green Diesel joint venture (DGD) ... Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 ... Renewable Diesel operating income (loss) $ 353 $ (28) $ 1,209 $ (248) ... Renewable Diesel margin per gallon of sales $ 1.62 $ 0.50 $ 1.81 $ 0.26",
+   "publisher": "Valero Energy",
+   "state": {
+    "is": "final",
+    "date": "2026-10-22",
+    "what": "Costs rose too: used cooking oil averaged USD 0.74 a pound in the nine months against USD 0.56, while California's low-carbon fuel credit averaged USD 71.43 a metric ton against USD 57.30.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026066795/a9302026exh9901earningsrel.htm",
+    "said": "California Low-Carbon Fuel Standard carbon credit (dollars per metric ton) 80.60 53.36 71.43 57.30 U.S. Gulf Coast (USGC) used cooking oil (dollars per pound) 0.76 0.62 0.74 0.56",
+    "publisher": "Valero Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-03",
+   "what": "Marathon Petroleum's Renewable Diesel segment made USD 550 million of adjusted EBITDA in the first nine months of 2026, after minus USD 117 million a year before.",
+   "kind": "record or published count",
+   "parties": "Marathon Petroleum",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000069/mpcq32026earningsrelease.htm",
+   "title": "Marathon Petroleum results for the third quarter of 2026",
+   "said": "Three Months Ended September 30, Nine Months Ended September 30, (In millions) 2026 2025 2026 2025 ... Renewable Diesel segment adjusted EBITDA 254 (56) 550 (117) ... The results reflect a stronger margin environment, improved regulatory credit values, and higher throughputs.",
+   "publisher": "Marathon Petroleum",
+   "state": {
+    "is": "final",
+    "date": "2026-11-03",
+    "what": "Marathon Petroleum's Renewable Diesel segment made USD 550 million of adjusted EBITDA in the first nine months of 2026, after minus USD 117 million a year before.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000069/mpcq32026earningsrelease.htm",
+    "said": "Three Months Ended September 30, Nine Months Ended September 30, (In millions) 2026 2025 2026 2025 ... Renewable Diesel segment adjusted EBITDA 254 (56) 550 (117) ... The results reflect a stronger margin environment, improved regulatory credit values, and higher throughputs.",
+    "publisher": "Marathon Petroleum"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11",
+   "what": "US plants made 1,151 million gallons of biodiesel in 2025, down from 1,671 million in 2024, while imports fell from 10,231 thousand barrels to 821 thousand.",
+   "kind": "record or published count",
+   "parties": "EIA",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/totalenergy/data/monthly/pdf/sec10_8.pdf",
+   "title": "EIA Monthly Energy Review, November 2026, Table 10.4a",
+   "said": "Table 10.4a Biodiesel Overview ... Productiona Imports Exports ... 216 3 39,795 1,671 213 10,231 4,303 5,928 ... 149 2 27,402 1,151 147 821 1,868 -1,047",
+   "publisher": "EIA",
+   "state": {
+    "is": "followed",
+    "date": "2026-11",
+    "what": "Output is rising again: 971 million gallons in the first eight months of 2026, against 775 million in the same months of 2025.",
+    "url": "https://www.eia.gov/totalenergy/data/monthly/pdf/sec10_8.pdf",
+    "said": "8-Month Total ..... 126 2 23,119 971 124 663 1,208 ... 2025 8-Month Total ..... 100 1 18,457 775 99 414 1,553",
+    "publisher": "EIA"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11",
+   "what": "US plants made 2,946 million gallons of renewable diesel in 2025, down from 3,194 million in 2024, while imports fell from 12,394 thousand barrels to 3,393 thousand.",
+   "kind": "record or published count",
+   "parties": "EIA",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/totalenergy/data/monthly/pdf/sec10_9.pdf",
+   "title": "EIA Monthly Energy Review, November 2026, Table 10.4b",
+   "said": "Table 10.4b Renewable Diesel Fuel Overview ... Productiona,d Imports Exports ... 76,054 3,194 418 12,394 ... 70,147 2,946 385 3,393 14,888 -11,495",
+   "publisher": "EIA",
+   "state": {
+    "is": "followed",
+    "date": "2026-11",
+    "what": "Output reached 2,186 million gallons in the first eight months of 2026, against 1,895 million in the same months of 2025, and imports fell further, to 475 thousand barrels from 1,559 thousand.",
+    "url": "https://www.eia.gov/totalenergy/data/monthly/pdf/sec10_9.pdf",
+    "said": "8-Month Total ..... NA NA 52,038 2,186 286 475 9,989 ... 2025 8-Month Total ..... NA NA 45,119 1,895 248 1,559 8,681",
+    "publisher": "EIA"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-05-07",
+   "what": "The US exported nearly 50,000 barrels a day of renewable diesel and other biofuels in the second half of 2025, about 20 percent of what it made of them, half of it to Canada.",
+   "kind": "record or published count",
+   "parties": "EIA",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67665",
+   "title": "EIA Today in Energy, 7 May 2026",
+   "said": "The United States exported nearly 50,000 barrels per day (b/d) of renewable diesel and other biofuels—a category which includes sustainable aviation fuel (SAF)—in the second half of 2025 (2H25), about 20% of the combined production for those fuels. About half of these exports went to Canada, with the rest mostly going to Europe.",
+   "publisher": "EIA",
+   "state": {
+    "is": "final",
+    "date": "2026-05-07",
+    "what": "The US exported nearly 50,000 barrels a day of renewable diesel and other biofuels in the second half of 2025, about 20 percent of what it made of them, half of it to Canada.",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=67665",
+    "said": "The United States exported nearly 50,000 barrels per day (b/d) of renewable diesel and other biofuels—a category which includes sustainable aviation fuel (SAF)—in the second half of 2025 (2H25), about 20% of the combined production for those fuels. About half of these exports went to Canada, with the rest mostly going to Europe.",
+    "publisher": "EIA"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-30",
+   "what": "US plants could make 5,033 million gallons a year of renewable diesel and other biofuels and 1,895 million of biodiesel in September 2026.",
+   "kind": "record or published count",
+   "parties": "EIA",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.eia.gov/dnav/pet/pet_pnp_capbio_dcu_nus_m.htm",
+   "title": "EIA Biofuels Operable Production Capacity",
+   "said": "Biofuels Operable Production Capacity (Million Gallons per Year) ... Biodiesel 1,955 1,955 1,955 1,955 1,890 1,895 ... Renewable Diesel and Other Biofuels 4,969 4,969 4,969 4,972 4,972 5,033 ... Release Date: 11/30/2026",
+   "publisher": "EIA",
+   "state": {
+    "is": "final",
+    "date": "2026-11-30",
+    "what": "The two are different fuels: renewable diesel is a hydrocarbon, most often made by hydrotreating, and meets the standard for petroleum diesel, while biodiesel is an ester, has its own standard and is blended with petroleum diesel.",
+    "url": "https://afdc.energy.gov/fuels/renewable-diesel",
+    "said": "Renewable diesel and biodiesel are not the same fuel. Renewable diesel is a hydrocarbon produced most often by hydrotreating and also via gasification, pyrolysis, and other biochemical and thermochemical technologies. It meets ASTM D975 specification for petroleum diesel. Biodiesel is a mono-alkyl ester produced via transesterification. Biodiesel meets ASTM D6751 and is approved for blending with petroleum diesel.",
+    "publisher": "US Department of Energy, Alternative Fuels Data Center"
+   }
+  },
+  {
+   "gap": "US biodiesel output for October",
+   "date": "2026-11-23",
+   "what": "US plants made more than 154 million gallons of biodiesel in October 2026 and ran at more than 90 percent of capacity, the producers' association said; the credits they earned, 231.5 million, were the most in a month since December 2024.",
+   "kind": "record or published count",
+   "parties": "Clean Fuels Alliance America; EPA; EIA",
+   "law": false,
+   "rank": 1,
+   "url": "https://cleanfuels.org/clean-fuels-celebrates-u-s-biodiesel-production-rebound/",
+   "title": "Clean Fuels Celebrates U.S. Biodiesel Production Rebound",
+   "said": "U.S. companies produced more than 154 million gallons of biodiesel in October, generating 231.5 million RINs – the most in a single month since December 2024. The U.S. biodiesel industry has about 157.5 million gallons of operable monthly capacity, according to the Energy Information Administration, meaning the biodiesel industry ran at more than 90% of operable capacity.",
+   "publisher": "Clean Fuels Alliance America",
+   "state": {
+    "is": "final",
+    "date": "2026-11-23",
+    "what": "Biomass-based diesel as a whole has earned 764 million D4 credits a month on average since April 2026, a pace the association says would more than meet the year's requirement if held for twelve months.",
+    "url": "https://cleanfuels.org/clean-fuels-celebrates-u-s-biodiesel-production-rebound/",
+    "said": "Since April 2026, the biomass-based diesel industry has generated D4 RINs at an average rate of 764 million per month, equating to 468 million gallons. Over a full year, that rate would be more than sufficient to meet the robust Renewable Volume Obligation set by EPA for the year.",
+    "publisher": "Clean Fuels Alliance America"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-12",
+   "what": "Chevron said it will restart its idle biodiesel plant at Ralston, Iowa, able to make nearly 42 million gallons a year, with the farmer-owned Landus Cooperative.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Chevron; Landus Cooperative",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.iowabiodiesel.org/the-newsroom/ibb-news-releases/iowa-biodiesel-comeback-continues-as-chevron-announces-restart-of-ralston-plant/",
+   "title": "Iowa Biodiesel Comeback Continues as Chevron Announces Restart of Ralston Plant",
+   "said": "applauded today’s announcement from Chevron U.S.A. Inc. that it will restart its biodiesel plant in Ralston, Iowa. The restart is supported by a commercial and operational agreement with farmer-owned Landus Cooperative. Chevron idled the Ralston plant in 2024 after a market downturn. The company says the restart will happen in stages, and that the plant can make nearly 42 million gallons of biodiesel a year.",
+   "publisher": "Iowa Biodiesel Board",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-23",
+    "what": "The restart is planned and is to come in stages.",
+    "url": "https://cleanfuels.org/clean-fuels-celebrates-u-s-biodiesel-production-rebound/",
+    "said": "In November, Chevron announced plans to reopen a 42-million-gallon-per-year biodiesel facility in Ralston, Iowa",
+    "publisher": "Clean Fuels Alliance America"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-16",
+   "what": "XCF Global said its Reno plant is in default on its loan from Greater Nevada Credit Union, that bringing the loan current would take about USD 32,500,000, and that there is substantial doubt it can continue as a going concern.",
+   "kind": "failure, fire or closure",
+   "parties": "XCF Global; Greater Nevada Credit Union",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226052518/form10-q.htm",
+   "title": "XCF Global quarterly report for the third quarter of 2026",
+   "said": "As of September 30, 2026, the amount required to bring the GNCU Loan current is approximately $32,500,000, inclusive of principal and interest, excluding approximately $2,800,000 of penalties/late charges. ... These conditions raise substantial doubt about our ability to continue as a going concern. ... New Rise Reno is in default of the terms of the financial liability to Greater Nevada Credit Union (“GNCU”) for its failure to make certain payments ... On August 27, 2025, GNCU withdrew the notice of acceleration; however, GNCU did not withdraw, modify, or waive the notice of additional events of default",
+   "publisher": "XCF Global",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-14",
+    "what": "The financing proposed in December 2026 is meant to bring the plant's senior debt current; it has not closed.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/ex99-1.htm",
+    "said": "The proposed $191 million Reno transaction is intended to allow XCF’s operating subsidiary to continue leasing the land beneath the plant and bring the facility’s senior debt current.",
+    "publisher": "XCF Global"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-04-02",
+   "what": "Phillips 66 gave notice to end its supply and offtake agreement with XCF Global's Reno plant.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Phillips 66; XCF Global",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226052518/form10-q.htm",
+   "title": "XCF Global quarterly report for the third quarter of 2026",
+   "said": "In May 2025, New Rise Reno began selling renewable diesel under its Supply and Offtake Agreement with Phillips 66 (the “P66 Agreement”). On April 2, 2026, P66 delivered notice to New Rise Reno of termination of the P66 Agreement",
+   "publisher": "XCF Global",
+   "state": {
+    "is": "final",
+    "date": "2026-04-02",
+    "what": "Phillips 66 gave notice to end its supply and offtake agreement with XCF Global's Reno plant.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226052518/form10-q.htm",
+    "said": "In May 2025, New Rise Reno began selling renewable diesel under its Supply and Offtake Agreement with Phillips 66 (the “P66 Agreement”). On April 2, 2026, P66 delivered notice to New Rise Reno of termination of the P66 Agreement",
+    "publisher": "XCF Global"
+   }
+  },
+  {
+   "gap": "XCF Global announced letters",
+   "date": "2026-12-14",
+   "what": "Two lenders arranged by CFDD gave commitment letters for XCF Global's plants: New Rise CFO SPV 1 for up to USD 191,000,000 at Reno, and Paramount CFO SPV 1 for up to USD 110,000,000 at Paramount and a bridge loan of USD 12,240,000 to buy it.",
+   "kind": "private round or project finance",
+   "parties": "XCF Global; EEME Energy; New Rise CFO SPV 1; Paramount CFO SPV 1; CFDD Advisory Group",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/form8-k.htm",
+   "title": "XCF Global report of December 14, 2026",
+   "said": "the commitment letter (the “Paramount Commitment Letter”) issued by Paramount CFO SPV 1 LLC ... with CFDD as arranger, for a $12,240,000 bridge loan (the “Bridge Loan”) for the acquisition of the renewable fuels facility at 14700 Downey Avenue, Paramount, California (the “Paramount Facility”), and an up to $110,000,000 take-out sale-leaseback and restart facility ... issued by New Rise CFO SPV 1 LLC (the “New Rise Lender”), with CFDD Advisory Group Inc. (“CFDD”) as arranger, for an up to $191,000,000 New Rise Reno Acquisition, Lease Continuation and Reinstatement Facility",
+   "publisher": "XCF Global",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-14",
+    "what": "The company is not a party to the commitment letters and cannot enforce them, and the agreement that would give it rights had not been signed.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/form8-k.htm",
+    "said": "The Company is not a party to the Commitment Letters and may not rely on or enforce them; its rights will arise only under the Mirror Agreement, which has not yet been entered into.",
+    "publisher": "XCF Global"
+   }
+  },
+  {
+   "gap": "XCF Global agreed to buy the idle Paramount",
+   "date": "2026-10-20",
+   "what": "XCF Global agreed to buy the idle Paramount, California, plant from Air Products for USD 10,000,000 at closing and a further USD 50,000,000 within three years, less if it pays early.",
+   "kind": "acquisition or merger",
+   "parties": "XCF Global; Air Products",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226052518/form10-q.htm",
+   "title": "XCF Global quarterly report for the third quarter of 2026",
+   "said": "On October 20, 2026, New Rise Renewables Paramount, LLC (the “Buyer”), a wholly owned indirect subsidiary of the Company, entered into an Asset Purchase and Sale Agreement ... with Air Products Manufacturing LLC ... The purchase price consists of (i) $10,000,000 in cash payable at closing, subject to customary prorations and adjustments, and (ii) an additional payment with a base amount of $50,000,000, which may be prepaid at any time without premium or penalty, with payments made within twenty-four months after closing reducing the base amount by a specified factor that declines over time. ... final payment is due thirty-six months after closing.",
+   "publisher": "XCF Global",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "The purchase had not closed: on 15 December 2026 buyer and seller moved the date after which either may walk away to 31 December 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226057657/form8-k.htm",
+    "said": "The Purchase Agreement provided that either party may terminate the Purchase Agreement if closing has not occurred by 5:00 p.m. (Central Time) on December 15, 2026 (the “Outside Date”) ... On December 15, 2026, the Buyer and the Seller entered into an amendment to the Purchase Agreement ... extends the Outside Date to December 31, 2026. ... Dated: December 21, 2026",
+    "publisher": "XCF Global"
+   }
+  },
+  {
+   "gap": "LanzaJet announced the first close",
+   "date": "2026-02-19",
+   "what": "LanzaJet closed the first part of an equity round with a USD 135 million target, at USD 650 million before the money; with a UK government grant for a plant in Teesside it came to USD 47 million.",
+   "kind": "private round or project finance",
+   "parties": "LanzaJet; IAG; Shell; Groupe ADP; LanzaTech; Mitsui; UK Department for Transport",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.lanzajet.com/news-insights/lanzajet-announces-47m-in-new-capital-and-first-close-of-equity-round-at-650m-pre-money-valuation",
+   "title": "LanzaJet Announces $47M in New Capital and First Close of Equity Round",
+   "said": "today announced the first close of an overall $135 million target equity investment round, at a $650 million pre-money enterprise valuation. The round is co-led by IAG and Shell, with participation from Groupe ADP, LanzaTech, and Mitsui ... grant from the UK Department for Transport’s Advanced Fuels Fund (AFF) to accelerate development of its Project Speedbird, a major SAF biorefinery in Teesside, United Kingdom. The first close of the equity round and the grant together provide LanzaJet with $47 million in capital.",
+   "publisher": "LanzaJet",
+   "state": {
+    "is": "followed",
+    "date": "2026-10-14",
+    "what": "LanzaJet issued USD 10 million of senior secured notes, with another USD 10 million committed on conditions, as its investors swapped part of their loans and preferred stock for warrants.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1843724/000162828026066526/amci-20261014.htm",
+    "said": "the Investors exchanged portions of their existing FPF indebtedness, convertible notes and preferred stock of LanzaJet and certain offtake rights for warrants of LanzaJet ... LanzaJet issued $10,000,000 aggregate principal amount of Senior Secured Notes to FSI on the Tranche 1 Closing Date; (ii) FSI has committed, subject to certain conditions, to purchase an additional $10,000,000 aggregate principal amount",
+    "publisher": "LanzaTech"
+   }
+  },
+  {
+   "gap": "LanzaJet secured at least USD 20 million",
+   "date": "2026-10-14",
+   "what": "LanzaJet was recapitalized: Future Solution Investments, an affiliate of a large LanzaTech shareholder, bought USD 10,000,000 of senior secured notes, and LanzaTech received warrants for 66.67 percent of LanzaJet's fully diluted shares.",
+   "kind": "private round or project finance",
+   "parties": "LanzaJet; LanzaTech; Future Solution Investments",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1843724/000162828026066526/amci-20261014.htm",
+   "title": "LanzaTech report of October 14, 2026",
+   "said": "Future Solution Investments LLC (“FSI”), an entity affiliated with a large existing stockholder of the Company, as purchaser and collateral agent, pursuant to which LanzaJet issued $10,000,000 aggregate principal amount of senior secured notes on the Tranche 1 Closing Date ... Upon exercise by LanzaTech of its LanzaJet Warrants, LanzaTech would own 66.67% of LanzaJet’s fully diluted shares, assuming $20,000,000 of the Senior Secured Notes is funded",
+   "publisher": "LanzaTech",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-14",
+    "what": "Future Solution Investments has committed, on conditions, to buy another USD 10,000,000 of the notes by 1 December 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1843724/000162828026066526/amci-20261014.htm",
+    "said": "FSI has committed, subject to certain conditions, to purchase an additional $10,000,000 aggregate principal amount of Senior Secured Notes at a subsequent closing to occur on or before December 1, 2026",
+    "publisher": "LanzaTech"
+   }
+  },
+  {
+   "gap": "Calumet and Warburg Pincus rewrote",
+   "date": "2026-11-04",
+   "what": "Calumet and Warburg Pincus rewrote Warburg's stake in Montana Renewables: the preferred return rose from 8.0 to 11.5 percent, and Warburg gave up its 13.17 percent of the common equity for warrants on up to 8.0 percent.",
+   "kind": "private round or project finance",
+   "parties": "Calumet; Montana Renewables; Warburg Pincus",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000036/clmt-20260930.htm",
+   "title": "Calumet quarterly report for the third quarter of 2026",
+   "said": "On November 4, 2026, the Company entered into agreements with Warburg Pincus, LLC to amend certain terms of its investment in MRHL. ... replaced the existing preferred units with new preferred units and warrants for Warburg Pincus to acquire up to 8.0% ownership interest in MRHL, exercisable above a ... $750 million common equity value, and an increase in the preferred return from 8.0% to 11.5%. In connection with receiving the warrants, Warburg Pincus relinquished its 13.17% common equity interest in MRHL.",
+   "publisher": "Calumet",
+   "state": {
+    "is": "final",
+    "date": "2026-11-04",
+    "what": "Calumet and Warburg Pincus rewrote Warburg's stake in Montana Renewables: the preferred return rose from 8.0 to 11.5 percent, and Warburg gave up its 13.17 percent of the common equity for warrants on up to 8.0 percent.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000036/clmt-20260930.htm",
+    "said": "On November 4, 2026, the Company entered into agreements with Warburg Pincus, LLC to amend certain terms of its investment in MRHL. ... replaced the existing preferred units with new preferred units and warrants for Warburg Pincus to acquire up to 8.0% ownership interest in MRHL, exercisable above a ... $750 million common equity value, and an increase in the preferred return from 8.0% to 11.5%. In connection with receiving the warrants, Warburg Pincus relinquished its 13.17% common equity interest in MRHL.",
+    "publisher": "Calumet"
+   }
+  },
+  {
+   "gap": "Montana Renewables and the Department of Energy cut",
+   "date": "2026-08-28",
+   "what": "Montana Renewables and the Department of Energy cut the second part of their loan from USD 658 million to a last draw of USD 34 million, after a first part of USD 782 million; the plant pays for the rest of its smaller expansion from its own earnings.",
+   "kind": "loan, guarantee, award or programme",
+   "parties": "Montana Renewables; US Department of Energy; Calumet",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000029/montanarenewablesannounces.htm",
+   "title": "Montana Renewables release of September 1, 2026",
+   "said": "Phase 2 DOE funding is reduced from up to $658 million to a single, final draw of $34 million, with the balance of the expansion self-funded from MRL earnings. ... The first tranche of $782 million was funded in February 2025",
+   "publisher": "Calumet",
+   "state": {
+    "is": "final",
+    "date": "2026-08-28",
+    "what": "The expansion has USD 137 million of spending left, against the USD 1.2 billion project first planned.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000029/montanarenewablesannounces.htm",
+    "said": "The total remaining project capital spend for this expansion is $137 million, compared to the $1.2 billion megaproject contemplated in the original loan",
+    "publisher": "Calumet"
+   }
+  },
+  {
+   "gap": "EPA decided six small refinery petitions",
+   "date": "2026-08-03",
+   "what": "EPA decided six small refinery petitions for 2023 and 2024, with one full and two half exemptions.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "EPA; four small refineries",
+   "law": true,
+   "rank": 3,
+   "url": "https://www.epa.gov/renewable-fuel-standard/august-3-2026-decisions-petitions-rfs-small-refinery-exemptions",
+   "title": "August 3, 2026 Decisions on Petitions for RFS Small Refinery Exemptions",
+   "said": "On August 3, 2026, EPA announced its decisions on six individual small refinery exemption petitions from four refineries ... for the 2023 and 2024 compliance years. ... granting full (100 percent) exemptions to one petition, granting partial (50 percent) exemptions to two petitions",
+   "publisher": "EPA",
+   "state": {
+    "is": "followed",
+    "date": "2026-08-31",
+    "what": "EPA reissued one of the partial exemptions for 2024.",
+    "url": "https://www.epa.gov/renewable-fuel-standard/august-31-2026-decisions-petitions-rfs-small-refinery-exemptions",
+    "said": "EPA is also reissuing a partial exemption for one petition for the 2024 compliance year that was originally issued in the August 3, 2026 SRE Decisions Action.",
+    "publisher": "EPA"
+   }
+  },
+  {
+   "gap": "EPA let Chevron's Geismar plant",
+   "date": "2026-07-14",
+   "what": "EPA let Chevron's Geismar plant earn D4 and D5 credits on renewable diesel made from CoverCress oil.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "EPA; Chevron; CoverCress",
+   "law": true,
+   "rank": 3,
+   "url": "https://www.epa.gov/renewable-fuel-standard/approved-pathways-renewable-fuel",
+   "title": "Approved Pathways for Renewable Fuel",
+   "said": "Chevron Geismar (pdf) (870.27 KB, July 14, 2026) Renewable Diesel, Jet Fuel, Naphtha, LPG CoverCress Oil 4/5 7/14/2026",
+   "publisher": "EPA",
+   "state": {
+    "is": "final",
+    "date": "2026-07-14",
+    "what": "EPA let Chevron's Geismar plant earn D4 and D5 credits on renewable diesel made from CoverCress oil.",
+    "url": "https://www.epa.gov/renewable-fuel-standard/approved-pathways-renewable-fuel",
+    "said": "Chevron Geismar (pdf) (870.27 KB, July 14, 2026) Renewable Diesel, Jet Fuel, Naphtha, LPG CoverCress Oil 4/5 7/14/2026",
+    "publisher": "EPA"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.chevron.com/newsroom",
+   "why": "robots file answers 403: Chevron's own release on the Ralston restart"
+  },
+  {
+   "url": "https://www.landus.ag/news",
+   "why": "robots file answers 429: Landus Cooperative's release on the Ralston restart"
+  },
+  {
+   "url": "https://www.capitol.hawaii.gov/",
+   "why": "robots file answers 403: the text of Hawaii's SB2999"
+  }
+ ],
+ "press_only": []
+}

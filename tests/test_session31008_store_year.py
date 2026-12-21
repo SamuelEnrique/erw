@@ -180,6 +180,13 @@ class AfterTheReaders(unittest.TestCase):
         self.assertEqual(R.page_title("MPLX: MPLX", "https://www.sec.gov/Archives/x.htm"), "MPLX, filing with the SEC")
         self.assertEqual(R.page_title("Queued Up: 2026 Edition", "https://x.gov/a"), "Queued Up: 2026 Edition")
 
+    def test_a_checked_round_of_the_year_has_its_capital_row(self):
+        cell = lambda name, day, amount, status="Private": {"name": name, "status": status, "round_date": day, "ids": {"round": ["S7"]}, "cell": {"kind": "Series A", "amount": amount, "investors": "X Ventures (lead)"}}      # noqa: E731
+        got = [cell("Alpha", "2026-03", "USD 28 million"), cell("Beta", "2026-05-14", "not disclosed"), cell("Gamma", "2025-01", "USD 5 million"), cell("Delta", "2026-07", "USD 9 million", "Public"), cell("Epsilon", "2026-06", "USD 4 million")]
+        held = [{"date": "2026-06-02", "company": "Epsilon", "kind": "Series A", "amount": "4 million USD", "investors": "Y", "sources": ["S1"]}]
+        out = SR.capital(held, got, lambda n: {n.lower()}, "2025-12-21", {"missing": "not_disclosed"}, lambda *_: None)
+        self.assertEqual([(x["company"], x["amount"]) for x in out], [("Epsilon", "4 million USD"), ("Beta", {"missing": "not_disclosed"}), ("Alpha", "28 million USD")])
+
     def test_awards_of_one_size_are_named_together_and_a_reduced_one_leads_nothing(self):
         import run as R
         row = lambda c, k, a, d="2026-01-05": {"company": c, "kind": k, "amount": a, "date": d, "investors": "US Department of Energy", "sources": ["S1"]}      # noqa: E731

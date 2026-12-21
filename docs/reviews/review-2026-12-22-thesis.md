@@ -2,13 +2,18 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-**Where it stands at 23:35 UTC, 21 December: not ready.** Four niches have been read by two fresh readers each. They gave
-4 to 6 of 10, against a bar of 8 and 8. The other eight are being read or prepared. This page changes as each part finishes.
+**Where it stands at 23:46 UTC, 21 December: not ready.** Ten of the twelve niches have been read by two fresh readers each.
+They gave 4 to 6 of 10, against a bar of 8 and 8. This page changes as each part finishes.
 
-**What the first eight readings say, in one line:** the rows are nearly all right, but the reports miss facts a principal in
-that market already knows. For uranium it is the spot price of enrichment and a December share offering. For EV
-charging it is an outlook the company had since cut. For geothermal it is who led the seed rounds. These are gaps in
-the store, not in the writing, so they are being filled from the pages now, and each niche is then written again.
+**What twenty readings say, in one line:** the rows are nearly all right, and no reader found a storage title or a
+market-report seller. But the page a report cites often holds a bigger fact than the one the report took. Three examples:
+
+- LNG: the report gave a claim capped at USD 170 million. The same filing holds BP's, of USD 3.7 billion to over 6 billion.
+- Renewable gas: a deal was marked "not disclosed". The cited filing gives USD 400 million.
+- Uranium: no spot price of enrichment, though Centrus's cited filing gives it.
+
+These are gaps in the store, not in the writing. An agent now reads each of those pages to the end, a second one checks
+every new cell, and the niche is written again.
 
 **What had to be mended first:** the tool was dropping its own checked facts. Uranium lost 13 of 28 events of the year
 because a quoted sentence did not repeat the year. That is mended in code, and the reports read so far already have it.
@@ -20,22 +25,23 @@ niche the tool has never seen runs from start to end without a person.
 ## Score of each niche
 
 The readers are agents, not people. "Before" is chain 930's best of five tries or fewer. Those reports did not pass
-through the tool's own assembly, so the "Now" scores are the first true ones, and lower.
+through the tool's own assembly, so the "Now" scores are the first true ones, and lower. A try counts when a report was written, so "2" holds one rehearsal
+that no reader saw.
 
 | Niche | Before | Now | Tries | What holds it down |
 |---|---|---|---|---|
-| Uranium and enrichment | 7 and 7 | 6 and 5 | 1 | No market price beside the contract price; an offering of December and the Russian import ban missing |
-| LNG export terminals | 6 and 7 | with its readers | 1 | |
-| Geothermal | 6 and 6 | 5 and 5 | 1 | Four private rounds incomplete; Fervo's costs and contracts not told |
-| Renewable gas for transport | 6 and 6 | with its readers | 1 | No chart of the fuel credit's price: EPA shows it only in a dashboard, with no file to read |
-| Time to connect to the grid | 6 and 6 | with its readers | 1 | |
-| EV fast charging | 5 and 5 | 4 and 4 | 1 | EVgo's outlook out of date; rounds missing; charts end in December 2025 |
-| Curtailment, California | 5 and 5 | with its readers | 1 | Midday exports are built but not drawn: EIA gives a third of the figure CAISO gives for 2025, and I found no reason |
-| Projects that leave the queue | refused | with its readers | 1 | Its table is now built, so the tool accepts the niche |
-| Wood pellets | refused | 5.5 and 5 | 1 | Charts stop in May 2026; Drax's contract from April 2027 never sized |
-| US crude oil exports (new) | none | lists in their last check | 0 | |
-| Home solar after the tax credit (new) | none | lists being built | 0 | |
-| Renewable diesel and biodiesel (new) | none | with its readers | 1 | The first new niche to run from start to end |
+| Uranium and enrichment | 7 and 7 | 6 and 5 | 2 | Being written again, with 77 more checked facts |
+| LNG export terminals | 6 and 7 | 4 and 5 | 2 | Private money and the largest legal claim missed on cited pages |
+| Geothermal | 6 and 6 | 5 and 5 | 2 | Four private rounds incomplete; Fervo's costs and contracts not told |
+| Renewable gas for transport | 6 and 6 | 4 and 5 | 2 | No price of the fuel credit; the largest deal and two others missed |
+| Time to connect to the grid | 6 and 6 | 5 and 4 | 2 | Two federal steps missing. Its page numbers were wrong through my own error, not the tool's |
+| EV fast charging | 5 and 5 | 4 and 4 | 2 | Being written again, with 50 more checked facts |
+| Curtailment, California | 5 and 5 | 5 and 4 | 2 | Heat storage plants understated; lenders and buyers not named. Same error of mine in its page numbers |
+| Projects that leave the queue | refused | 6 and 5 | 2 | A title that said the opposite of its chart (mended in code); exemptions left out |
+| Wood pellets | refused | 5.5 and 5 | 2 | Charts stop in May 2026; Drax's contract from April 2027 never sized |
+| US crude oil exports (new) | none | not read yet | 1 | Lists done, first report written |
+| Home solar after the tax credit (new) | none | not read yet | 0 | Lists with their second reader |
+| Renewable diesel and biodiesel (new) | none | 5 and 4 | 1 | Charts count imported fuel; the year's volumes and margins missing |
 
 ## The three new niches, and why
 

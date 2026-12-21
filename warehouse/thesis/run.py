@@ -5256,6 +5256,9 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             rounds.sort(key=lambda x: x["date"] if isinstance(x["date"], str) else "", reverse=True)
             used.update(row["sources"])
             log(f"    capital {p['name']}: no Capital row held its confirmed round; a row is written from it: {got[:100]!r}")
+    if getattr(r, "store_rows", None):
+        rounds = st_.capital(rounds, r.store_rows, tb.corp_keys, (dt.date.today() - dt.timedelta(days=365)).isoformat(), {"missing": "not_disclosed", "note": NOTE["not_disclosed"]}, log)
+        used.update(i for x in rounds for i in x["sources"])
     rounds = part_of_larger(rounds, r.texts_of, log)
     # the owner's bar: each company with its true status. With six or more whose status a source or the SEC's list
     # gives, a company left without one is not shown.

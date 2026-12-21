@@ -138,6 +138,7 @@ def rows(r, lst):
                 row["owner"], row["owner_as"] = cell["value"], cell.get("as") or "owner"
             elif k == "round":
                 row["round"], row["round_date"] = round_words(cell), cell.get("date") or ""
+                row["cell"] = {x: sy.plain(cell.get(x)) for x in ("kind", "amount", "investors")}
             else:
                 row["role"], row["as_of"], row["kind"] = cell["value"], cell.get("as_of") or "", cell.get("kind") or ""
                 row["read"] = str(cell.get("read") or "")[:10]
@@ -299,6 +300,25 @@ def _with(p, x):
         none = x["round"].startswith("no round applies")
         q["latest_round"], q["latest_round_sources"] = ("", []) if none or x["status"] == "Public" else (x["round"], x["ids"].get("round", []))
     return q
+
+
+def capital(rounds, got, corp_keys, since, missing, log):
+    """The Capital rows and, for each checked latest round of the span that no row of its company tells, a row of its own
+    (chain 975, time to connect: ThinkLabs AI's Series A of March 2026 stood under Companies and in no row of Capital)."""
+    out = list(rounds)
+    for x in got or []:
+        c, day = x.get("cell") or {}, str(x.get("round_date") or "")
+        if not c or len(day) < 7 or day[:7] < since[:7] or x["status"] == "Public" or not c["kind"]:
+            continue
+        m = re.fullmatch(r"((?:up to|more than|over|about|nearly|almost|at least|approximately) )?USD (.+)", c["amount"], re.I)
+        amount = f"{m.group(1) or ''}{m.group(2)} USD" if m and not re.search(r"\bUSD\b|[,;] ", m.group(2)) else ""
+        keys = corp_keys(x["name"])
+        if any(corp_keys(y["company"]) & keys and (str(y["date"])[:7] == day[:7] or (amount and y["amount"] == amount)) for y in out):
+            continue
+        who = "" if re.match(r"not (?:named|disclosed|stated|given)|none named", c["investors"], re.I) else c["investors"].rstrip(".")
+        out.append({"date": day, "company": x["name"], "kind": c["kind"], "amount": amount or dict(missing), "investors": who or dict(missing), "sources": list(x["ids"]["round"])})
+        log(f"    capital {x['name']}: its checked round of {day} had no row; written from the store: {c['kind'][:80]!r}")
+    return sorted(out, key=lambda y: y["date"] if isinstance(y["date"], str) else "", reverse=True) if len(out) > len(rounds) else rounds
 
 
 def later_figures(key, folder=None):
