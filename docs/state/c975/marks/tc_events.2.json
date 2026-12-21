@@ -1,0 +1,174 @@
+{
+ "by": "second reader, tc_events 2",
+ "day": "2026-12-21",
+ "marks": {
+  "e22": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22.state": {
+   "mark": "wrong",
+   "why": "Out of date: the page is of 16 March 2026 and says the first interconnection rate will come 'this fall'; SPP's own Consolidated Planning Process page now lists a 'GRID-C_Official_Rates_Posting', so that step is past."
+  },
+  "e23": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e25": {
+   "mark": "right",
+   "why": ""
+  },
+  "e25.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27.state": {
+   "mark": "wrong",
+   "why": "The cited slides say that the docket is left open, but they carry no date and speak of 'draft' orders, so the day 18 June 2026 and the issue are not on the page; EL26-67-000.pdf (Issued June 18, 2026) holds the day."
+  },
+  "e28": {
+   "mark": "wrong",
+   "why": "The page does not say 'fifth set of changes': it calls the initiative 'IPE 5' and itself lists many earlier rounds of changes (since 2008, and three tracks of IPE 2023 alone). The date, the partial acceptance and the first-ready aim are right."
+  },
+  "e28.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e30": {
+   "mark": "wrong",
+   "why": "The page is dated 13 November 2026 but says that the proposal was filed 'this week'; it does not say that it was filed on the 13th."
+  },
+  "e30.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e31": {
+   "mark": "right",
+   "why": ""
+  },
+  "e31.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e32": {
+   "mark": "right",
+   "why": ""
+  },
+  "e32.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e33": {
+   "mark": "right",
+   "why": ""
+  },
+  "e33.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e34": {
+   "mark": "right",
+   "why": ""
+  },
+  "e34.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e35": {
+   "mark": "right",
+   "why": ""
+  },
+  "e35.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e36": {
+   "mark": "right",
+   "why": ""
+  },
+  "e36.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e37": {
+   "mark": "right",
+   "why": ""
+  },
+  "e37.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e38": {
+   "mark": "right",
+   "why": ""
+  },
+  "e38.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e39": {
+   "mark": "right",
+   "why": ""
+  },
+  "e39.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e40": {
+   "mark": "right",
+   "why": ""
+  },
+  "e40.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e41": {
+   "mark": "right",
+   "why": ""
+  },
+  "e41.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e42": {
+   "mark": "right",
+   "why": ""
+  },
+  "e42.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

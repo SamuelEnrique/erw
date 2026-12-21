@@ -11,6 +11,39 @@
 - Avangrid: what it does in the niche: Utility group that was building, as of September 2024, the New England Clean Energy Connect, a 145-mile line between Québec and New England to add 1,200 MW of transmission capacity (as of 2024-09-30)
   - page: https://www.sec.gov/Archives/edgar/data/1634997/000163499724000079/agr-20240930.htm
   - the reader: wrong: Out of date: the page is of September 2024 and the line is no longer being built; Avangrid's release of 16 January 2026 (media.wbur.org/wp/2026/01/AGR-NECEC-Completion.pdf) says the project is complete and energized, with commercial operation from that day.
+- on 2026-12-03: The Bipartisan American Affordability and Jobs Act of 2026 became law; its section 2110 tells FERC to start, within 1 year, a rulemaking on using computing technologies such as artificial intelligence to speed the study of interconnection requests.
+  - page: https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm
+  - the reader: wrong: The cited page is the enrolled bill: section 2110 and its 1 year stand there, but it does not say that the Act became law or give 3 December 2026; that day is on the White House page cited in e4.state, so the cell needs that page.
+- the event "The Bipartisan American Affordability and Jobs Act of 2026 became law; its section 2110 tells FERC to start, within 1 year, a rulemaking on using computing technologies such as artificial intelligence to speed the study of interconnection requests." is still open as of 2026-12-03: The President signed the Act on 3 December 2026; the rulemaking it orders is due to start within a year of that day.
+  - page: https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/
+  - the reader: wrong: The cited White House page gives the signing on 3 December 2026 but says nothing of a rulemaking or of a year; that duty stands only in the enrolled bill cited in e4, so the cell needs both pages.
+- on 2026-12-03: The Bipartisan American Affordability and Jobs Act of 2026, in a second duty, tells FERC to issue, within 18 months, a rule that makes each regional grid operator file one process for both generator interconnection and regional transmission planning.
+  - page: https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm
+  - the reader: wrong: The cited page is the enrolled bill: the 18-month duty stands there, but not that the Act became law nor the day 3 December 2026, which is on the White House page cited in e4.state.
+- the event "The Bipartisan American Affordability and Jobs Act of 2026, in a second duty, tells FERC to issue, within 18 months, a rule that makes each regional grid operator file one process for both generator interconnection and regional transmission planning." is still open as of 2026-12-03: The Act was signed on 3 December 2026; the rule is due within 18 months of enactment.
+  - page: https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm
+  - the reader: wrong: The cited enrolled bill gives the 18 months but not that the Act was signed on 3 December 2026; the signing is on the White House page cited in e4.state.
+- on 2026-06-18: The Public Utility Commission of Texas approved ERCOT Planning Guide Revision Request 145, which sets up Batch Zero, a one-time study of large loads of 75 MW or more as a group in place of the project-by-project approach.
+  - page: https://interchange.puc.texas.gov/Documents/58317_18_1666954.PDF
+  - the reader: wrong: The cited letter says only 'In June 2026'; the day 18 June is not on it. The Commission's order 58481_218_1684654.PDF does say that ERCOT Planning Guide Section 9 was approved on June 18, 2026: cite it for the day, or date the event 2026-06.
+- the event "The U.S. Department of Energy completed the environmental review of a proposed federal loan guarantee to Interstate Power and Light for the Bobcat Energy Center, a new gas plant with a 1-mile interconnection line in Marshall County, Iowa." is still open as of 2026-06-30: The review is done; the letter says the Department is still considering whether to give the loan guarantee.
+  - page: https://www.energy.gov/documents/ipl-bobcat-energy-center-environmental-review-completion-letter
+  - the reader: wrong: Out of date: the Department announced on 28 October 2026 the close of a USD 5.1 billion loan package to Alliant Energy, and its project page (energy.gov/edf/alliant) says the loans support Interstate Power and Light and new gas plants in Iowa. Neither page names Bobcat, but 'still considering' as of 30 June no longer describes the matter.
+- on 2026-06-18: FERC issued parallel show cause orders to the six regional grid operators under its jurisdiction, finding on a first view that their tariffs do not deal adequately with connecting large and co-located loads, and gave them 60 days to answer.
+  - page: https://www.ferc.gov/sites/default/files/2026-06/E-7%20to%20E-12%20SCO%20Presentation%20-%20June%20CM.pdf
+  - the reader: wrong: The cited slides speak of 'draft show cause orders' and carry no date, so neither the issue nor the day 18 June 2026 is on the page. FERC's order EL26-67-000.pdf (Issued June 18, 2026) holds both, with 'six orders' to 'each of the six electric markets subject to its jurisdiction': cite it.
+- the event "FERC approved the Southwest Power Pool's Consolidated Planning Process, which joins the study of generator interconnection requests with the yearly transmission plan; the two were handled separately before." is still open as of 2026-03: The process is approved and in effect; its first window was to open in April 2026 and the first interconnection charge under it to be published in the fall.
+  - page: https://www.spp.org/news-list/ferc-approves-spp-s-groundbreaking-transmission-planning-proposal/
+  - the reader: wrong: Out of date: the page is of 16 March 2026 and says the first interconnection rate will come 'this fall'; SPP's own Consolidated Planning Process page now lists a 'GRID-C_Official_Rates_Posting', so that step is past.
+- the event "FERC issued an order on what it intends to do about the Energy Secretary's proposal to standardize how large loads connect to the transmission system, and said that further action is warranted." was followed on 2026-06-18: FERC issued show cause orders to the regional grid operators and left the Secretary's docket open for possible further action.
+  - page: https://www.ferc.gov/sites/default/files/2026-06/E-7%20to%20E-12%20SCO%20Presentation%20-%20June%20CM.pdf
+  - the reader: wrong: The cited slides say that the docket is left open, but they carry no date and speak of 'draft' orders, so the day 18 June 2026 and the issue are not on the page; EL26-67-000.pdf (Issued June 18, 2026) holds the day.
+- on 2026-08-04: FERC accepted in part and rejected in part the California ISO's fifth set of changes to its generator interconnection rules, meant to help serve projects that are ready first.
+  - page: https://www.caiso.com/documents/aug-4-2026-order-on-tariff-revisions-interconnection-process-enhancements-5-er26-2747.pdf
+  - the reader: wrong: The page does not say 'fifth set of changes': it calls the initiative 'IPE 5' and itself lists many earlier rounds of changes (since 2008, and three tracks of IPE 2023 alone). The date, the partial acceptance and the first-ready aim are right.
+- on 2026-11-13: ISO New England, with its members and transmission owners, filed with FERC a proposal for a set application and study process for large loads from 1 June 2027.
+  - page: https://isonewswire.com/2026/11/13/iso-ne-files-proposal-with-ferc-to-address-large-loads/
+  - the reader: wrong: The page is dated 13 November 2026 but says that the proposal was filed 'this week'; it does not say that it was filed on the 13th.
 
 ## Cells the store has empty
 
@@ -25,26 +58,12 @@
 - **Splight**: owner
 - event 2026-12-03: President Donald Trump signed the Bipartisan American Affordability and Jobs Act into law, which includes Section 2110 directing FERC to start a rulemaking requ: not read first-hand
 - event 2026-11-20: The Federal Energy Regulatory Commission approved the Midcontinent Independent System Operator's plan for clearing its legacy interconnection queue, including a: not read first-hand
-- event 2026-11-17: The U.S. Department of Energy's Office of Energy Dominance Financing offered a conditional commitment of up to USD 2.8 billion for Wyoming Intertie, a 106-mile : not read first-hand
 - event 2026-11-11: Tapestry completed the first deployment of its HyperQ AI platform for PJM Interconnection's Cycle 1 interconnection review.: not read first-hand
-- event 2026-07-08: The Department of Energy closed a USD 3.26 billion loan to AEP Texas to help fund nearly 100 transmission projects like reconductoring existing lines and buildi: not read first-hand
-- event 2026-06-30: The U.S. Department of Energy completed an environmental review of a proposed federal loan guarantee to Interstate Power and Light Company for the Bobcat Energy: not read first-hand
+- event 2026-06-30: The U.S. Department of Energy completed the environmental review of a proposed federal loan guarantee to Interstate Power and Light for the Bobcat Energy Center: no present state
 - event 2026-06-18: The Public Utility Commission of Texas approved ERCOT Planning Guide Revision Request 145, which establishes the Batch Zero interconnection process for large lo: not read first-hand
-- event 2026-06-18: The Federal Energy Regulatory Commission issued an order on rehearing, clarification, compliance filing and paper hearing regarding co-located load and eligible: not read first-hand
-- event 2026-06-18: Pattern Energy announced that SunZia, an approximately 3,650 MW wind project with a 550-mile high-voltage direct current line from New Mexico to Arizona, is ful: not read first-hand
 - event 2026-06-18: Items E-7 through E-12: RTO/ISO Show Cause Orders (FERC): makes each grid operator justify or change its rules for plants serving nearby large loads.: not read first-hand
-- event 2026-06-09: The Federal Energy Regulatory Commission approved PJM Interconnection's proposed expedited interconnection track.: not read first-hand
-- event 2026-06-05: Pattern Energy's SunZia wind and transmission projects, combined the largest clean energy infrastructure project in U.S. history, are delivering power to Califo: not read first-hand
 - event 2026-06-01: ERCOT reported tracking 438 GW of Large Load Interconnection requests and 452 GW of Generation Interconnection requests.: not read first-hand
 - event 2026-06: ERCOT told its Board of Directors, meeting on 1 and 2 June 2026, that all new generators must be assessed in its Quarterly Stability Assessment five to eight mo: not read first-hand
-- event 2026-05-19: The California ISO's Board of Governors approved its 2025-2026 transmission plan of 38 projects at an estimated USD 6.7 billion, more than half of them driven b: not read first-hand
-- event 2026-05-12: The California ISO found the need for 38 transmission projects, an estimated billion of investment at full buildout over the next years, in its revised draft 20: not read first-hand
-- event 2026-04-16: The Federal Energy Regulatory Commission accepted in part PJM Interconnection's compliance filing on clarifying that aspects of its generator interconnection pr: not read first-hand
-- event 2026-03-13: FERC approved Southwest Power Pool's Consolidated Planning Process, which ends SPP's separate handling of generator interconnection requests and of its annual I: not read first-hand
-- event 2026-02-12: The PJM Interconnection's board approved a transmission expansion plan.: not read first-hand
-- event 2026-01-22: The Federal Energy Regulatory Commission upheld its decisions approving temporary fast-track generator interconnection processes for the Midcontinent Independen: not read first-hand
-- event 2026-01-14: The Federal Energy Regulatory Commission approved the Southwest Power Pool's High Impact Large Load initiative, establishing protocols intended to accelerate in: not read first-hand
+- event 2026-04-16: FERC issued an order on what it intends to do about the Energy Secretary's proposal to standardize how large loads connect to the transmission system, and said : no present state
+- event 2026-03-13: FERC approved the Southwest Power Pool's Consolidated Planning Process, which joins the study of generator interconnection requests with the yearly transmission: no present state
 - event 2026-01-13: A federal judge ruled that Ørsted can resume construction of its nearly complete, 704-megawatt Revolution Wind project off the coast of Rhode Island.: not read first-hand
-- event 2026-01: Avangrid began operations scheduled on the New England Clean Energy Connect transmission line, a 1,200 MW HVDC line connecting Québec to New England.: not read first-hand
-- event 2026-01: A judge granted the Empire Wind project a preliminary injunction allowing construction to resume off New York's coast.: not read first-hand
-- event 2025-12-18: The Federal Energy Regulatory Commission issued an order on a show cause proceeding on co-location arrangements, directing compliance filings, establishing a pa: not read first-hand

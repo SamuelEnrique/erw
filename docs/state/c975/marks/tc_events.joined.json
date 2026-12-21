@@ -1,0 +1,342 @@
+{
+ "by": "second reader, tc_events",
+ "day": "2026-12-21",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "wrong",
+   "why": "The cited page is the enrolled bill: section 2110 and its 1 year stand there, but it does not say that the Act became law or give 3 December 2026; that day is on the White House page cited in e4.state, so the cell needs that page."
+  },
+  "e4.state": {
+   "mark": "wrong",
+   "why": "The cited White House page gives the signing on 3 December 2026 but says nothing of a rulemaking or of a year; that duty stands only in the enrolled bill cited in e4, so the cell needs both pages."
+  },
+  "e5": {
+   "mark": "wrong",
+   "why": "The cited page is the enrolled bill: the 18-month duty stands there, but not that the Act became law nor the day 3 December 2026, which is on the White House page cited in e4.state."
+  },
+  "e5.state": {
+   "mark": "wrong",
+   "why": "The cited enrolled bill gives the 18 months but not that the Act was signed on 3 December 2026; the signing is on the White House page cited in e4.state."
+  },
+  "e6": {
+   "mark": "wrong",
+   "why": "The cited letter says only 'In June 2026'; the day 18 June is not on it. The Commission's order 58481_218_1684654.PDF does say that ERCOT Planning Guide Section 9 was approved on June 18, 2026: cite it for the day, or date the event 2026-06."
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": "Right as dated. No later page was found on the project's own site, but the BOEM page says the order suspended work for 90 days from 22 December 2025, so the state is eleven months old and may have moved."
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "wrong",
+   "why": "Out of date: the Department announced on 28 October 2026 the close of a USD 5.1 billion loan package to Alliant Energy, and its project page (energy.gov/edf/alliant) says the loans support Interstate Power and Light and new gas plants in Iowa. Neither page names Bobcat, but 'still considering' as of 30 June no longer describes the matter."
+  },
+  "e20": {
+   "mark": "wrong",
+   "why": "The cited slides speak of 'draft show cause orders' and carry no date, so neither the issue nor the day 18 June 2026 is on the page. FERC's order EL26-67-000.pdf (Issued June 18, 2026) holds both, with 'six orders' to 'each of the six electric markets subject to its jurisdiction': cite it."
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22.state": {
+   "mark": "wrong",
+   "why": "Out of date: the page is of 16 March 2026 and says the first interconnection rate will come 'this fall'; SPP's own Consolidated Planning Process page now lists a 'GRID-C_Official_Rates_Posting', so that step is past."
+  },
+  "e23": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e25": {
+   "mark": "right",
+   "why": ""
+  },
+  "e25.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27.state": {
+   "mark": "wrong",
+   "why": "The cited slides say that the docket is left open, but they carry no date and speak of 'draft' orders, so the day 18 June 2026 and the issue are not on the page; EL26-67-000.pdf (Issued June 18, 2026) holds the day."
+  },
+  "e28": {
+   "mark": "wrong",
+   "why": "The page does not say 'fifth set of changes': it calls the initiative 'IPE 5' and itself lists many earlier rounds of changes (since 2008, and three tracks of IPE 2023 alone). The date, the partial acceptance and the first-ready aim are right."
+  },
+  "e28.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e30": {
+   "mark": "wrong",
+   "why": "The page is dated 13 November 2026 but says that the proposal was filed 'this week'; it does not say that it was filed on the 13th."
+  },
+  "e30.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e31": {
+   "mark": "right",
+   "why": ""
+  },
+  "e31.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e32": {
+   "mark": "right",
+   "why": ""
+  },
+  "e32.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e33": {
+   "mark": "right",
+   "why": ""
+  },
+  "e33.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e34": {
+   "mark": "right",
+   "why": ""
+  },
+  "e34.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e35": {
+   "mark": "right",
+   "why": ""
+  },
+  "e35.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e36": {
+   "mark": "right",
+   "why": ""
+  },
+  "e36.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e37": {
+   "mark": "right",
+   "why": ""
+  },
+  "e37.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e38": {
+   "mark": "right",
+   "why": ""
+  },
+  "e38.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e39": {
+   "mark": "right",
+   "why": ""
+  },
+  "e39.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e40": {
+   "mark": "right",
+   "why": ""
+  },
+  "e40.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e41": {
+   "mark": "right",
+   "why": ""
+  },
+  "e41.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e42": {
+   "mark": "right",
+   "why": ""
+  },
+  "e42.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}
