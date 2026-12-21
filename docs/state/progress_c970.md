@@ -5,6 +5,8 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
+0. The order, each its own gate and landing, each branch holding the ones before it: `wip/c970-land1` (pushed at 23:00 UTC,
+   21 December), `wip/c970-land2`, `wip/c970-land3` (the Digest block), `wip/c970-land4` (row C980-2), `wip/c970-land5` (BW13, BW17).
 1. Landing 1 (`task/c970-land-1` in `erw-c970`, saved `wip/c970-land1`): the health gate's mends, the nightly run's
    resolver and its 20-hour limit. Gate, snapshot, push, after snapshot, compare. After it lands, on the data machine:
    `powershell -ExecutionPolicy Bypass -File scripts/register_data_machine_daily.ps1` (the task itself still says six
@@ -61,3 +63,6 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 22:36 **Row C980-3 mended** (landing 2): the held check now reads `analysis_internal/` and `runs/`. It found rows of the
   large-load table in 592 files already on main, all from SEC filings (the review's question 1).
 - 22:36 Landing 3 waits on `wip/c970-land3`: the home page says the Digest is paused.
+- 23:00 **Landing 1 pushed** as `task/c970-land-1` (`bc90fdac0`): gate 0, value comparison 0, hand checks 0; 15,041 of
+  15,041 values match. The suite ran in 23 minutes, four batches at a time (81 minutes of tests).
+- 22:50 Row C980-2 is built, on `wip/c970-land4` (session 30010). Rows BW13 and BW17 are being mended on landing 5.
