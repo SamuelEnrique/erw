@@ -11,6 +11,55 @@
  ],
  "events": [
   {
+   "date": "2026-12-15",
+   "what": "The European Commission said the deforestation regulation begins to apply on 30 December 2026, to wood among other goods, and that companies which buy from countries it rates low risk may use a simplified due diligence.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "European Commission",
+   "sources": [
+    {
+     "url": "https://environment.ec.europa.eu/news/groundbreaking-eu-deforestation-law-apply-end-year-2026-12-15_en",
+     "title": "Groundbreaking EU deforestation law to apply from end of year",
+     "page_age": "",
+     "passages": [
+      "The EU Deforestation Regulation (EUDR) will gradually begin to apply from 30 December onwards. ... The Regulation covers seven commodities most linked to deforestation and forest degradation: cattle, oil palm, soy, coffee, cocoa, rubber, and wood, and some products made from them. ... It classifies each country as high, standard, or low risk. Operators sourcing from low-risk countries will be able to benefit from simplified due diligence."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v3",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "The EU Deforestation Regulation (EUDR) will gradually begin to apply from 30 December onwards. ... The Regulation covers seven commodities most linked to deforestation and forest degradation: cattle, oil palm, soy, coffee, cocoa, rubber, and wood, and some products made from them. ... It classifies each country as high, standard, or low risk. Operators sourcing from low-risk countries will be able to benefit from simplified due diligence.",
+   "checked": {
+    "by": "second reader, pellets_v3",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "The United States is in the low risk category on the Commission's list.",
+    "pages": [
+     "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation/eudr-cooperation-and-partnerships/country-classification-list_en"
+    ],
+    "said": "Country Classification List The benchmarking system classifies countries according to the level of risk of producing commodities covered by the scope of EUDR that are not deforestation-free. ... United States of America low risk category",
+    "publisher": "European Commission",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_v3",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
    "date": "2026-12-14",
    "what": "EIA counted 74 operating makers of densified biomass fuel with 13.2 million tons a year of capacity, and exports of 0.86 million tons in September 2026 at an average of USD 203.47 per ton.",
    "kind": "record or published count",
@@ -760,7 +809,19 @@
     "day": "2026-12-21"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-08-05",
+    "what": "Alabama issued the order to CM Biomass, number 26-069-CAP, with the USD 40,000 penalty.",
+    "pages": [
+     "https://adem.alabama.gov/sites/default/files/2026-10/2026orders.pdf"
+    ],
+    "said": "26-069-CAP CM Biomass 08/05/2026 $40,000",
+    "publisher": "Alabama Department of Environmental Management",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_v3",
+     "day": "2026-12-21"
+    }
    }
   },
   {
@@ -1287,7 +1348,19 @@
     "day": "2026-12-21"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-11-23",
+    "what": "Drax aimed at lasting savings of more than GBP 150 million a year from 2029, measured against 2024.",
+    "pages": [
+     "https://www.drax.com/wp-content/uploads/2026/11/Drax-CMD-November-2026-qai-compressed.pdf"
+    ],
+    "said": "Cost reductions delivering structural savings aligned with strategy for growth Targeting annual structural savings of >£150m pa from 2029 vs 2024 base",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_v3",
+     "day": "2026-12-21"
+    }
    }
   },
   {
@@ -1374,16 +1447,16 @@
    },
    "state": {
     "is": "still open",
-    "date": "2026-12-15",
-    "what": "The Commission confirmed that the rules begin to apply on 30 December 2026.",
+    "date": "2026-12-21",
+    "what": "A buyer that sources only from low-risk countries is spared the risk assessment and the risk mitigation, but must still gather the information and give the place where the wood was grown; one due diligence statement can cover many shipments over up to a year.",
     "pages": [
-     "https://environment.ec.europa.eu/news/groundbreaking-eu-deforestation-law-apply-end-year-2026-12-15_en"
+     "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation/understand-due-diligence_en"
     ],
-    "said": "The EU Deforestation Regulation (EUDR) will gradually begin to apply from 30 December onwards.",
+    "said": "Operators sourcing relevant products from countries classified as low-risk, do not need to continue to steps 2) risk assessment and 3) risk mitigation. These lighter obligations for sourcing only from low-risk countries is known as simplified due diligence (Article 13). ... A single due diligence statement (DDS) can cover multiple physical batches or shipments of relevant products. For example, where a product is placed on the EU market successively over a period of up to one year. ... There is no exception for sourcing from land in countries classified as low-risk, the place of production must always be provided.",
     "publisher": "European Commission",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, pellets_v2",
+     "by": "second reader, pellets_v3",
      "day": "2026-12-21"
     }
    }
@@ -1624,8 +1697,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-06 Alabama proposed a consent order with a USD 40,000: told once, and no later held line says where it stands",
-  "2026-02-03 Drax began a consultation in the UK, and told: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): The twelve months hold only Drax events (pellets_try2 a)",
   "missing or stale (a reader's lead): Ofgem's December 2026 audit of Drax is missing (pellets_try2 a)",
   "missing or stale (a reader's lead): Drax's Canadian review and closure are missing (pellets_try2 a)",
