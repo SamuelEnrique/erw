@@ -287,6 +287,17 @@ let dcimpactParams = null, dcimpactLib = null;   // chain 740: the datacenter on
 const dcAnswers = new Map();   // session 228: the answers of one address of /cost-of-power, read once
 const pfDocs = new Map();      // chain 720 (session 10410): a page file of site/data, parsed once a run (pf| keys)
 const dcllRows = new Map();
+let llfRows = null;   // session 30010: id -> megawatts
+function filingRows() {
+  const text = fs.readFileSync(new URL("../public/datacenter/erw_2026_utility_large_load_filings.csv", import.meta.url), "utf8");
+  // id, company, parent, state, grid, stage, mw: read by position after the head; a quoted name may hold a comma
+  const out = new Map();
+  for (const line of text.split("\n")) {
+    const f = line.match(/("([^"]|"")*"|[^,]*)(,|$)/g)?.map((x) => x.replace(/,$/, ""));
+    if (f && /^c9\d\d:/.test(f[0])) out.set(f[0], Number(f[6]));
+  }
+  return out;
+}
 const dcqRows = new Map();   // session 468: the view by grid of /datacenters, one grid's groups read once
 const newsRows = new Map();   // session 3823: a news table kept in git, by event_id, read once (the Digest's story rows)
 let R_statOf = null;
@@ -987,6 +998,12 @@ async function truth(check) {
       return y?.per ?? undefined;
     }
     return undefined;
+  }
+  // session 30010: the utilities' SEC filings on /datacenters?view=grids, llf|<row id>|mw: the row of the public file
+  // (public/datacenter/erw_2026_utility_large_load_filings.csv), not the page's own JSON
+  if (p[0] === "llf") {
+    llfRows ??= filingRows();
+    return llfRows.get(p[1]);
   }
   // session 468: the datacenter tracker by grid, dcq|<grid>|<zone or ->|<stat>: the queue positions that name a datacenter
   // or a large load (the builder's pattern, read from the grid's own queue table by name and by fuel field, as

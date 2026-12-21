@@ -21,6 +21,7 @@ import { PowerSide } from "./PowerSide";
 import { Rollups } from "./Rollups";
 import { FacilitiesVsGrid } from "./FacilitiesVsGrid";
 import { Timeline } from "./Timeline";
+import { UtilityFilings } from "./UtilityFilings";
 import { DcCharts } from "./DcCharts";
 import { DecisionsBlock } from "@/components/tool/DecisionsBlock";
 import { DATACENTER_TRACKER_DECISIONS } from "@/lib/decisions";
@@ -71,6 +72,8 @@ export default async function DatacentersPage({ searchParams }: { searchParams: 
           {header}
           <Tabs page="/datacenters" active="grids" />
           <GridsView sites={queues} active={active} />
+          {/* session 30010: the utilities' own SEC filings, and who has signed a gigawatt */}
+          <UtilityFilings />
           <FacilitiesVsGrid read={facs} held={facsHeld} />
           {decisions}
           <TableDownloads tables={[...grids.map((g) => `${g}_interconnection_queue`), ...priceTables]} />
