@@ -1,0 +1,26 @@
+# Geothermal power in the US: the year list's gaps, as leads for the events stage (events.py --leads-file). Built 2026-12-18 by chain 950.
+# A lead is not a fact: an event joins the store only from a page the stage reads.
+A primary page for this event of 2026-04-11, which a held report tells from a page the stage does not count as primary: XGS Energy and CC Power, a joint powers authority of nine California community choice aggregators, signed a GEODE agreement supporting 115 MW of XGS Energy's geothermal development in California.
+A primary page for this event of 2026-05-08, which a held report tells from a page the stage does not count as primary: Zanskar signed a 20-year power purchase agreement to deliver 100 MW of geothermal power from multiple projects to NV Energy by 2030, running through 2050.
+A primary page for this event of 2026-05-08, which a held report tells from a page the stage does not count as primary: Zanskar signed a 20-year, 100 MW power purchase agreement with NV Energy, to deliver upon approval of NV Energy's 2026 Integrated Resource Plan.
+A primary page for this event of 2026-04-11, which a held report tells from a page the stage does not count as primary: XGS Energy and California Community Power signed an agreement to develop 115 MW of geothermal power in California.
+Fervo's short report, share collapse and class action are missing
+Fervo's August 2026 share fall is missing
+XGS's DOE selection is not mentioned
+Google's framework agreement is missing from the timeline
+Constellation's Calpine purchase is missing from the timeline
+Amazon's May 2026 geothermal procurement is missing
+The December 2026 federal geothermal permitting law (H.R. 2347) is missing
+Interior's April 2026 exclusion for geothermal exploration is missing
+Tax credit paragraph does not say geothermal keeps 45Y and 48E through 2033
+Capacity factor chart ends before its title's 2026 claim
+Ormat's row dated September 2026; closing still called expected
+Fervo's short report, share collapse and class action are missing
+The Cape Station well blowout is missing
+Google and Fervo's framework is missing from the timeline
+Ormat's USD 340 million Coso purchase is missing from the timeline
+Ormat and Oriah's agreement is missing
+Fervo's transmission agreement is missing
+The December 2026 geothermal permitting law is missing
+BLM's April 2026 exclusion for geothermal exploration is missing
+Cape Station's permit figure is from the May prospectus

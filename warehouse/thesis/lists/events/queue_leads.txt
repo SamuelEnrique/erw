@@ -1,0 +1,11 @@
+# Projects that leave the interconnection queue: the year list's gaps, as leads for the events stage (events.py --leads-file). Built 2026-12-18 by chain 950.
+# A lead is not a fact: an event joins the store only from a page the stage reads.
+What became, by today, of this event of 2026-05: CAISO held the 2025 Reassessment and Cluster 15 restudy report meetings, with interconnection facilities studies anticipated to begin on 3 July 2026. | CAISO 2026 latest
+What became, by today, of this event of 2026-04-15: The U.S. Department of Energy sent Congress a list of nearly 2,000 awards it plans to retain or modify, and GridUnity's DIGITAL award is on it under "RETAIN/MODIFY". | U.S. Department of Energy; GridUnity 2026 latest
+A primary page for this event of 2026-07-08, which a held report tells from a page the stage does not count as primary: Piq Energy, a San Francisco company whose software automates the power system studies needed to connect new projects to the grid, announced a USD 5 million seed round.
+A primary page for this event of 2026-03-31, which a held report tells from a page the stage does not count as primary: ThinkLabs AI, a maker of grid study software, closed a USD 28 million Series A led by Energy Impact Partners.
+PJM's Cycle 01 removals are told as a mailing date, not as removals FERC upheld.
+PJM's removals and FERC's Oklo ruling are told only as a notice date.
+FERC's 2026 action on large-load interconnection is missing.
+DOE's change of the grant program funding GridUnity is missing, though in source S110.
+Trend 2 carries CAISO's June 2025 Cluster 15 fact.
