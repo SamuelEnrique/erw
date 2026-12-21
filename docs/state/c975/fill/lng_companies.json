@@ -471,9 +471,9 @@
   {
    "name": "Sempra",
    "role": {
-    "value": "Keeps 25% of Sempra Infrastructure Partners, its former LNG export subsidiary, after it sold 45% to KKR and CPP Investments on 12 November 2026.",
+    "value": "Keeps 25% of Sempra Infrastructure Partners, which it no longer controls after it sold 45% to KKR and CPP Investments on 12 November 2026.",
     "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000057/sempra-20261112.htm",
-    "said": "On November 12, 2026, Sempra completed the sale of a 45% equity interest in Sempra Infrastructure Partners, LP ... Following the sale, the KKR Partners own 65% of SI Partners, Sempra retained a 25% interest and ADIA retained a 10% interest.",
+    "said": "On November 12, 2026, Sempra completed the sale of a 45% equity interest in Sempra Infrastructure Partners, LP (“SI Partners”) to entities owned by affiliates of Kohlberg Kravis Roberts & Co. L.P. and indirect co-investor Canada Pension Plan Investment Board ... Following the sale, the KKR Partners own 65% of SI Partners, Sempra retained a 25% interest and ADIA retained a 10% interest. As a result of Sempra’s loss of a controlling financial interest in SI Partners, it has deconsolidated SI Partners",
     "publisher": "Sempra (SEC filing)",
     "as_of": "2026-11-12"
    },
@@ -755,10 +755,19 @@
     "publisher": "Sempra (SEC filing)",
     "as_of": "2025-12-31"
    },
-   "not_found": {
-    "owner": "It hangs on the status: no owner applies to a listed company",
-    "status": "blackstone.com refuses its shareholder page (403), ir.blackstone.com names no listing, and the address of its latest SEC filing was not found",
-    "round": "As for the status"
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526340208/R1.htm",
+    "said": "Trading Symbol BX Entity Registrant Name Blackstone Inc. ... Security Exchange Name NYSE",
+    "publisher": "Blackstone Inc. (SEC filing)",
+    "ticker": "NYSE: BX"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
    }
   },
   {

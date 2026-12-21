@@ -1,0 +1,55 @@
+# Thesis Builder: is it ready for you and the VCs you know?
+
+Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
+
+**Where it stands at 22:05 UTC, 21 December: not ready.** No niche has yet been read at 8 and 8. The work below is what
+gets it there. This page changes as each part finishes.
+
+**The bar you set:** two fresh readers give 8 of 10 on the tool's own material. No empty line. Every company has a status,
+an owner and a latest round from a cited page, or "no round applies". Every chart measures the niche's own question. A
+niche the tool has never seen runs from start to end without a person.
+
+## Score of each niche
+
+The readers are agents, not people. "Before" is chain 930's best of five tries or fewer. Those reports did not pass
+through the tool's own assembly, so the first scores below are the first true ones.
+
+| Niche | Before | Now | Tries | What holds it down |
+|---|---|---|---|---|
+| Uranium and enrichment | 7 and 7 | not read yet | 0 | |
+| LNG export terminals | 6 and 7 | not read yet | 0 | |
+| Geothermal | 6 and 6 | not read yet | 0 | |
+| Renewable gas for transport | 6 and 6 | not read yet | 0 | No table of the fuel credit's price |
+| Time to connect to the grid | 6 and 6 | not read yet | 0 | |
+| EV fast charging | 5 and 5 | not read yet | 0 | |
+| Curtailment, California | 5 and 5 | not read yet | 0 | No table of where the surplus goes |
+| Projects that leave the queue | refused | not read yet | 0 | No table of yearly withdrawals |
+| Wood pellets | refused | not read yet | 0 | No table of export tonnage |
+| Three new niches | none | not chosen yet | 0 | |
+
+## What is built
+
+1. **A cell gets into the store only from its own page.** An agent finds the page and copies its words. Code checks that the
+   words stand on the page. A second agent, who has not seen the first one's work, opens the page and marks the cell right,
+   wrong or not found. Only "right" is kept.
+2. **The checked cells reach the report and stay there.** The writer starts from them. A company it forgets gets its row
+   anyway, and no later rule can change a checked cell.
+3. **A whole run at no cost.** An agent answers the calls the tool would make to a model, and the tool's own code does the rest.
+
+## What the paid run of 1 January should test first
+
+1. One niche with a full store, once, beside the free try of the same niche. It answers one question: does the paid model
+   write as well from the store as the agents did?
+2. The same run's log, for any checked cell that did not reach the report.
+3. One new niche, only when the first passes.
+
+## What it would cost, for your yes
+
+- Fifteen paid runs of 14 December cost USD 0.55 to 0.90 each, USD 0.77 on average.
+- The store makes the writer's notes longer, so I plan on USD 1.00 a run, which is also the tool's own hard stop.
+- **First test: one run, at most USD 1.00. All three steps: at most USD 3.00.** Nothing is spent before you say yes.
+
+## Sources that need permission
+
+Listed, not fetched. The full list comes with the store. So far the one that matters most is businesswire.com, which
+carries many private companies' own releases.
