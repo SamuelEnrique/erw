@@ -1,0 +1,235 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-12-16: The Department of Energy's Office of Energy Dominance Financing issued Fervo Energy a conditional commitment for a loan of up to USD 4.8 billion, USD 4.3 billion of it for eligible project costs and up to USD 500 million for interest capitalized during construction, to finance 1 GW of expansions at Cape Station in Beaver County, Utah.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026079475/exhibit991pressrelease1216.htm",
+   "said": "today announced that the U.S. Department of Energy's (DOE) Office of Energy Dominance Financing (EDF) has issued a conditional commitment to Fervo for a loan of up to $4.8 billion, including $4.3 billion for eligible project costs and up to $500 million for capitalized interest during construction, the largest financing commitment in the history of geothermal power. The conditional loan will finance expansions at Fervo’s Cape Station development, ultimately adding 1 gigawatt (GW) of enhanced geothermal power capacity in Beaver County, Utah."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"The Department of Energy's Office of Energy Dominance Financing issued Fervo Energy a conditional commitment for a loan of up to USD 4.8 billion, USD 4.3 billion of it for eligible project costs and up to USD 500 million for interest capitalized during construction, to finance 1 GW of expansions at Cape Station in Beaver County, Utah.\" is still open as of 2026-12-16: The loan is not closed: Fervo must first satisfy technical, legal, environmental and financial conditions, after which the department enters definitive financing documents and funds it.",
+   "url": "https://www.energy.gov/articles/energy-department-announces-43-billion-loan-fervo-energy-worlds-largest-enhanced",
+   "said": "While this conditional commitment indicates DOE’s intent to provide a loan, Fervo must satisfy certain technical, legal, environmental, and financial conditions before the Department enters definitive financing documents and funds the loan."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-12-08: Ormat Technologies priced an upsized offering of 7,117,438 shares at USD 84.30, with estimated net proceeds of approximately USD 592.9 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000121390026128164/ea0315026-8k_ormat.htm",
+   "said": "the Company agreed to issue and sell 7,117,438 shares (the “Base Shares”) of the Company’s common stock, par value $0.001 per share (the “Common Stock”), at a public offering price of $84.30 per share. ... The estimated net proceeds from the Offering will be approximately $592.9 million"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Ormat Technologies priced an upsized offering of 7,117,438 shares at USD 84.30, with estimated net proceeds of approximately USD 592.9 million.\" is still open as of 2026-12-10: The filing of 10 December expected the offering to close on or about that day, and the underwriters hold a 30-day option on up to 1,067,615 further shares.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000121390026128164/ea0315026-8k_ormat.htm",
+   "said": "the Company granted the Underwriters a 30-day option to purchase up to an additional 1,067,615 shares of Common Stock ... The Offering is expected to close on or about December 10, 2026, subject to customary closing conditions."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-12-03: The Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347) makes federal geothermal lease sales yearly instead of every 2 years, sets 30-day steps for deciding a geothermal drilling permit, orders a categorical exclusion for geothermal observation test projects within 1 year, and creates a Geothermal Ombudsman at the Bureau of Land Management within 60 days.",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+   "said": "[H.R. 2347 Enrolled Bill (ENR)] ... This Act may be cited as the ``Bipartisan American Affordability and Jobs Act of 2026'' ... Not later than 1 year after the date of enactment of this section, the Secretary concerned shall develop a categorical exclusion for geothermal observation test projects. ... (a) Annual Leasing. ... by striking ``2 years'' and inserting ``year'' ... Not later than 30 days after the Secretary has provided written notice to an applicant for a geothermal drilling permit that the application for such permit is complete ... (i) issue the permit ... (ii) defer the decision on the permit ... Not later than 60 days after the date of enactment of this Act, the Secretary of the Interior shall appoint from within the Bureau an individual to serve as Geothermal Ombudsman."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"The Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347) makes federal geothermal lease sales yearly instead of every 2 years, sets 30-day steps for deciding a geothermal drilling permit, orders a categorical exclusion for geothermal observation test projects within 1 year, and creates a Geothermal Ombudsman at the Bureau of Land Management within 60 days.\" is done, and nothing later changed it: The President signed H.R. 2347 into law on Thursday, 3 December 2026.",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+   "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the “Bipartisan American Affordability and Jobs Act of 2026,” which reforms the Federal permitting process"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-11-30: Ormat Technologies announced an agreement to acquire from affiliates of Atlantica Sustainable Infrastructure plc the Coso geothermal power complex in California, with an average net generating output of 105 MW in 2025, together with two battery projects of 45 MW and 180 MWh and geothermal leases with the potential for up to 470 MW of enhanced geothermal development, for an aggregate base purchase price of USD 340 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000143774926038675/ex_1053597.htm",
+   "said": "entered into a definitive agreement with affiliates of Atlantica Sustainable Infrastructure plc (“Atlantica”) to acquire the Coso geothermal power complex in California with an average net generating output of 105MW in 2025. As part of this agreement Ormat will also acquire two battery energy storage projects with a total capacity of 45 MW / 180 MWh and geothermal leases with the potential to support up to 470 MW of enhanced geothermal systems (“EGS”) development, all located in California. ... The aggregate base purchase price of $340 million consists of $265 million in cash payable at closing and three deferred annual payments of $25 million each"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Ormat Technologies announced an agreement to acquire from affiliates of Atlantica Sustainable Infrastructure plc the Coso geothermal power complex in California, with an average net generating output of 105 MW in 2025, together with two battery projects of 45 MW and 180 MWh and geothermal leases with the potential for up to 470 MW of enhanced geothermal development, for an aggregate base purchase price of USD 340 million.\" is still open as of 2026-12-09: The purchase, signed on 25 November 2026, has not closed: it needs regulatory approvals, and the agreements may be ended if it has not closed by 10 March 2027, subject to a possible 30-day extension.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000121390026128114/ea0314949-424b5_ormat.htm",
+   "said": "On November 25, 2026, the Company, through wholly-owned subsidiaries, entered into purchase and sale agreements to acquire the Coso geothermal power complex in California ... The agreements may be terminated in certain circumstances, including if closing has not occurred by March 10, 2027, subject to a potential 30-day automatic extension for certain outstanding regulatory approvals or required consents."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-11-17: Quaise Energy agreed to supply Google with 50 MW from Project Obsidian in central Oregon, beginning as early as 2030, for Google's datacenter operations in The Dalles.",
+   "url": "https://www.quaise.com/news/quaise-energy-signs-50-mw-geothermal-power-purchase-agreement-with-google",
+   "said": "today announced that Google has signed a power purchase agreement (PPA) for 50 megawatts (MW) of superhot geothermal power from Project Obsidian, Quaise's flagship project in Central Oregon. Once online, this always-on, carbon-free energy is slated to support Google's existing data center operations in The Dalles, Ore. and the region’s communities. ... Beginning as early as 2030, Google will purchase 50 MW of power from Project Obsidian."
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Quaise Energy agreed to supply Google with 50 MW from Project Obsidian in central Oregon, beginning as early as 2030, for Google's datacenter operations in The Dalles.\" is still open as of 2026-12-17: The plant is not built: Quaise has broken ground on its first confirmation well at Project Obsidian and plans a flow test in 2027.",
+   "url": "https://www.quaise.com/news/looking-back-on-2026",
+   "said": "In Oregon, we broke ground on our first confirmation well at Project Obsidian to measure superhot temperatures at depth. We also welcomed Google as our first customer and will deliver 50 MW of the most powerful form of geothermal energy to its existing Oregon operations as early as 2030. ... In 2027, the world’s first commercial-scale superhot flow test will reveal a new class of energy."
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-11-17: The Bureau of Land Management accepted winning bids totaling USD 7,924,129 on 23 geothermal lease parcels covering nearly 71,411 acres in Idaho.",
+   "url": "https://www.blm.gov/press-release/blm-idaho-geothermal-lease-sale-nets-nearly-8-million",
+   "said": "The Bureau of Land Management accepted winning bids totaling $7,924,129 on 23 geothermal lease parcels covering nearly 71,411 acres in Idaho."
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"The Bureau of Land Management accepted winning bids totaling USD 7,924,129 on 23 geothermal lease parcels covering nearly 71,411 acres in Idaho.\" is still open as of 2026-11-17: The bids are accepted; the leases may be issued once the bureau has completed its review and been paid.",
+   "url": "https://www.blm.gov/press-release/blm-idaho-geothermal-lease-sale-nets-nearly-8-million",
+   "said": "The BLM may issue the leases after completing its review and receiving payment."
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-11-17: Controlled Thermal Resources appointed BBVA to structure, arrange and syndicate about USD 420 million of debt for Stage 1 Power, a planned 50 MW geothermal plant at its Hell's Kitchen project in Imperial County, California.",
+   "url": "https://www.cthermal.com/latest-news/controlled-thermal-resources-appoints-bbva-to-lead-420-million-stage-1-power-project-debt-financing",
+   "said": "today announced that it has appointed BBVA, a leading global financial group, as financial advisor to assist in structuring, arranging and syndicating the approximately $420 million debt financing for Stage 1 Power at its Hell’s Kitchen project in Imperial County, California. Stage 1 Power is a planned 50 MW baseload geothermal power facility"
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"Controlled Thermal Resources appointed BBVA to structure, arrange and syndicate about USD 420 million of debt for Stage 1 Power, a planned 50 MW geothermal plant at its Hell's Kitchen project in Imperial County, California.\" is still open as of 2026-11-17: The debt is still to be raised; the plant is targeted for commercial operation in the first quarter of 2029.",
+   "url": "https://www.cthermal.com/latest-news/controlled-thermal-resources-appoints-bbva-to-lead-420-million-stage-1-power-project-debt-financing",
+   "said": "targeted for commercial operation in the first quarter of 2029. ... BBVA will assist in structuring, arranging and syndicating the Stage 1 Power debt package"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-11: ARPA-E, the Department of Energy's advanced research agency, selected eight projects to receive up to a combined USD 30 million for superhot geothermal technologies under its SUPERHOT program.",
+   "url": "https://arpa-e.energy.gov/news-and-events/news-and-insights/does-arpa-e-announces-30-million-advance-superhot-geothermal-baseload-power",
+   "said": "The U.S. Department of Energy’s (DOE) Advanced Research Projects Agency-Energy (ARPA-E) today announced the selection of eight projects to receive up to a combined $30 million to accelerate the development of geothermal technologies through the Stimulate Utilization of Plentiful Energy in Rocks through High-temperature Original Technologies (SUPERHOT) program."
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"ARPA-E, the Department of Energy's advanced research agency, selected eight projects to receive up to a combined USD 30 million for superhot geothermal technologies under its SUPERHOT program.\" is done, and nothing later changed it: The agency's project list gives each selection with its sum, among them Blade Energy Partners with USD 6,300,000, Lawrence Livermore National Laboratory with USD 5,500,000 and XGS Energy with USD 3,000,000.",
+   "url": "https://arpa-e.energy.gov/sites/default/files/2026-11/SUPERHOT_Project_Descriptions_v2.pdf",
+   "said": "Blade Energy Partners, Ltd. – Houston, TX Enabling Robust SHR Well Design and Construction - $6,300,000 ... Lawrence Livermore National Laboratory – Livermore, CA Evaluation of Novel Gravity Assisted Geothermal Energy Development (ENGAGED) - $5,500,000 ... XGS Energy – Houston, TX High Thermal Conductivity Materials System for Supercritical Geothermal Energy Production - $3,000,000"
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-11: Fervo Energy, certain of its top executives and directors, and underwriters of its public offering were sued in a securities class action, Nikolov v. Fervo Energy Company, in the federal court for the Southern District of Texas, which alleges that the offering documents misled buyers on production temperatures, water loss, drilling costs and transmission capacity; when it was filed the shares had closed as low as USD 7.79, against an offering price of USD 27.00.",
+   "url": "https://www.rgrdlaw.com/cases-fervo-energy-company-class-action-lawsuit-frvo.html",
+   "said": "Captioned Nikolov v. Fervo Energy Company, No. 26-cv-10141 (S.D. Tex), the Fervo Energy class action lawsuit charges Fervo Energy and certain of Fervo Energy’s top executives, directors, and underwriters of the IPO with violations of the Securities Act of 1933. ... (i) Fervo Energy’s pilot plant was experiencing inconsistent production temperatures and premature thermal decline; (ii) Fervo Energy’s Enhanced Geothermal Systems operations were experiencing significant injected water loss ... (iii) Fervo Energy’s drilling costs were not declining as represented ... (iv) Fervo Energy lacked sufficient transmission capacity ... At the time the complaint was filed, Fervo Energy’s stock price had closed as low as $7.79 per share, a more than 71% decline from the $27.00 per share IPO price."
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"Fervo Energy, certain of its top executives and directors, and underwriters of its public offering were sued in a securities class action, Nikolov v. Fervo Energy Company, in the federal court for the Southern District of Texas, which alleges that the offering documents misled buyers on production temperatures, water loss, drilling costs and transmission capacity; when it was filed the shares had closed as low as USD 7.79, against an offering price of USD 27.00.\" is still open as of 2026-11-23: The case is at its start: the deadline to ask to be lead plaintiff is 19 January 2027.",
+   "url": "https://www.bgandg.com/frvo",
+   "said": "Lead Plaintiff Deadline: January 19, 2027 ... a class action lawsuit has been filed against Fervo Energy Company (NASDAQ: FRVO) and certain of its officers. ... Last updated: November 23, 2026"
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-10-28: The Bureau of Land Management accepted winning bids on 16 parcels in California totaling 33,362 acres, for about USD 3.7 million in total receipts, from its 27 October geothermal lease sale.",
+   "url": "https://www.blm.gov/press-release/blm-strengthens-us-energy-security-successful-california-geothermal-lease-sale",
+   "said": "The Bureau of Land Management accepted winning bids on 16 parcels in California totaling 33,362 acres for about $3.7 million in total receipts from the Oct. 27 geothermal lease sale."
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"The Bureau of Land Management accepted winning bids on 16 parcels in California totaling 33,362 acres, for about USD 3.7 million in total receipts, from its 27 October geothermal lease sale.\" is still open as of 2026-10-28: The bids are accepted; the leases may be issued once review and payment are complete.",
+   "url": "https://www.blm.gov/press-release/blm-strengthens-us-energy-security-successful-california-geothermal-lease-sale",
+   "said": "The BLM may issue leases once review and payment are complete."
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-10-20: The Bureau of Land Management accepted winning bids on 60 parcels in Nevada, totaling 186,641 acres, for USD 4.83 million in total receipts from a geothermal lease sale.",
+   "url": "https://www.blm.gov/press-release/blm-geothermal-lease-sales-nevada-net-over-4-million",
+   "said": "The Bureau of Land Management accepted winning bids on 60 parcels in Nevada, totaling 186,641 acres for $4.83 million in total receipts for a geothermal lease sale."
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"The Bureau of Land Management accepted winning bids on 60 parcels in Nevada, totaling 186,641 acres, for USD 4.83 million in total receipts from a geothermal lease sale.\" was followed on 2026-11-04: Ormat said it had acquired approximately 16,000 acres of new leases in the sale, part of its land for enhanced geothermal systems.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000143774926034968/ex_1038582.htm",
+   "said": "This includes approximately 16,000 acres of new BLM leases acquired in Nevada’s October 2026 lease sale"
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-10-08: The Bureau of Land Management reported USD 42.4 million in geothermal lease sales so far in 2026, USD 25.8 million of it from July through September, including an August sale in Oregon that brought in more than USD 1.1 million on two parcels of more than 9,500 acres.",
+   "url": "https://www.blm.gov/press-release/blms-third-quarter-oil-gas-and-geothermal-sales-generate-nearly-400-million-revenue",
+   "said": "From July through September 2026, the BLM generated $25.8 million for geothermal sales. ... Another August sale in Oregon brought in more than $1.1 million on two parcels totaling more than 9,500 acres. So far in 2026, the BLM has reported $42.4 million in geothermal lease sales, which reflects continuing industry interest."
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"The Bureau of Land Management reported USD 42.4 million in geothermal lease sales so far in 2026, USD 25.8 million of it from July through September, including an August sale in Oregon that brought in more than USD 1.1 million on two parcels of more than 9,500 acres.\" was followed on 2026-11-17: A further sale, in Idaho, took winning bids totaling USD 7,924,129.",
+   "url": "https://www.blm.gov/press-release/blm-idaho-geothermal-lease-sale-nets-nearly-8-million",
+   "said": "The Bureau of Land Management accepted winning bids totaling $7,924,129 on 23 geothermal lease parcels covering nearly 71,411 acres in Idaho."
+  },
+  {
+   "id": "e13",
+   "claim": "on 2026-10-06: Morpheus Research, a short seller, published a report on Fervo Energy alleging that it had failed to disclose issues with production temperatures and thermal decline, water loss, equipment damage from seismicity, transmission capacity and rising costs.",
+   "url": "https://www.morpheus-research.com/fervo/",
+   "said": "Published on 06 Oct 2026 ... reveals that Fervo has failed to disclose existential issues related to inconsistent production temperatures and premature thermal decline, excessive water loss, seismicity-related equipment damage, transmission capacity, and ballooning costs."
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"Morpheus Research, a short seller, published a report on Fervo Energy alleging that it had failed to disclose issues with production temperatures and thermal decline, water loss, equipment damage from seismicity, transmission capacity and rising costs.\" was followed on 2026-11: A securities class action that cites the report was filed against Fervo in the federal court for the Southern District of Texas.",
+   "url": "https://www.rgrdlaw.com/cases-fervo-energy-company-class-action-lawsuit-frvo.html",
+   "said": "Captioned Nikolov v. Fervo Energy Company, No. 26-cv-10141 (S.D. Tex) ... The Fervo Energy class action lawsuit further alleges that on October 6, 2026, Morpheus Research published a short report"
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-09-30: Fervo Energy declared commercial operation of the first 33 MW GeoBlock at Cape Station, Utah, after synchronizing it to the grid on 24 September 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026064103/exhibit991pressrelease10126.htm",
+   "said": "First GeoBlock achieved 33 MW of net power production – meeting the expected production threshold under the PPA ... Cape Station synchronized to the grid on September 24 and declared commercial operation just six days later on September 30, one day before its contractual COD."
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"Fervo Energy declared commercial operation of the first 33 MW GeoBlock at Cape Station, Utah, after synchronizing it to the grid on 24 September 2026.\" was followed on 2026-11-04: GeoBlock 2 synchronized to the grid and began exporting test energy; it had not reached commercial operation.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm",
+   "said": "On November 4, 2026, GeoBlock 2 at Cape Station Phase I achieved grid synchronization and began exporting test energy to the grid. GeoBlock 2 has not yet achieved commercial operation."
+  },
+  {
+   "id": "e15",
+   "claim": "on 2026-09-21: The Department of Energy selected 21 geothermal projects, five field tests of enhanced geothermal systems and 16 exploration drilling projects, to receive up to USD 99 million for the first budget period of work.",
+   "url": "https://www.energy.gov/hgeo/geothermal/articles/21-projects-selected-advance-egs-field-tests-and-exploration-drilling",
+   "said": "The selections include five projects for enhanced geothermal systems (EGS) field tests that will evaluate and validate EGS reservoir development technologies and methods, and 16 projects for exploration drilling to characterize and confirm promising next-generation and hydrothermal resources. The projects will receive a total of up to $99 million for the first budget period of work"
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"The Department of Energy selected 21 geothermal projects, five field tests of enhanced geothermal systems and 16 exploration drilling projects, to receive up to USD 99 million for the first budget period of work.\" is still open as of 2026-11-10: The awards were still to be negotiated: Fervo, selected for two of them worth approximately USD 20.0 million, said no funding agreement had been executed and no funding received as of 30 September 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm",
+   "said": "we had been selected for two potential U.S. Department of Energy awards totaling approximately $20.0 million ... Funding remains subject to the successful completion of negotiations and the execution of definitive funding agreements. As of September 30, 2026, no funding agreements had been executed, and no funding had been received."
+  },
+  {
+   "id": "e16",
+   "claim": "on 2026-09-21: The Department of Energy's list of its 21 geothermal projects names Fervo Energy, Zanskar, AlterG Resources, the University of Utah and Quaise Energy for field tests of enhanced geothermal systems, and XGS Energy among those for exploration drilling, with an appraisal well in Socorro County, New Mexico.",
+   "url": "https://www.energy.gov/hgeo/geothermal/pilots-and-demonstrations-next-generation-field-tests-and-drilling-new-resources",
+   "said": "The Office of Geothermal is supporting 21 projects ... Five projects are conducting field-scale EGS tests ... Fervo Energy Company (Houston, Texas) ... Zanskar Geothermal and Minerals (Salt Lake City, Utah) ... AlterG Resources (Salt Lake City, Utah) ... University of Utah (Salt Lake City, Utah) ... Quaise Energy (Houston, Texas) ... Sixteen projects are working on exploration drilling ... XGS Energy Inc. (Palo Alto, California) — Drill deep vertical appraisal well in Socorro County, New Mexico"
+  },
+  {
+   "id": "e16.state",
+   "claim": "the event \"The Department of Energy's list of its 21 geothermal projects names Fervo Energy, Zanskar, AlterG Resources, the University of Utah and Quaise Energy for field tests of enhanced geothermal systems, and XGS Energy among those for exploration drilling, with an appraisal well in Socorro County, New Mexico.\" is still open as of 2026-09-21: A selection is not an award: the department and the applicants negotiate first, and the department may cancel.",
+   "url": "https://www.energy.gov/hgeo/geothermal/articles/21-projects-selected-advance-egs-field-tests-and-exploration-drilling",
+   "said": "Selection for award negotiations is not a commitment by DOE to issue an award or provide funding. Before funding is issued, DOE and the applicants will undergo a negotiation process, and DOE may cancel negotiations and rescind the selection for any reason during that time."
+  },
+  {
+   "id": "e17",
+   "claim": "on 2026-09-17: Mazama Energy raised USD 135 million to scale its engineered geothermal system, which it calls the world's hottest.",
+   "url": "https://mazamaenergy.com/news/mazama-energy-raises-135-million",
+   "said": "Mazama Energy Raises $135 Million to Scale the World’s Hottest Engineered Geothermal System September 17, 2026"
+  },
+  {
+   "id": "e17.state",
+   "claim": "the event \"Mazama Energy raised USD 135 million to scale its engineered geothermal system, which it calls the world's hottest.\" is done, and nothing later changed it: The company announced the round as raised.",
+   "url": "https://mazamaenergy.com/news/mazama-energy-raises-135-million",
+   "said": "Mazama Energy Raises $135 Million to Scale the World’s Hottest Engineered Geothermal System"
+  },
+  {
+   "id": "e18",
+   "claim": "on 2026-09-01: Fervo Energy and Google announced a 396 MW power purchase agreement for the enhanced geothermal GeoCluster at Cape Station, Utah, expected online in 2028, with an option for Google to take approximately 600 MW more.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026059707/exhibit991pressrelease9126.htm",
+   "said": "today announced a 396-megawatt (MW) power purchase agreement (PPA) with Google to enable the continued development of the Cape Station enhanced geothermal systems (EGS) GeoCluster, expected to come online in 2028. ... As part of the PPA, Fervo will offer Google an option to expand its offtake by approximately 600 MW, for a total of nearly 1 GW, by June 2030."
+  },
+  {
+   "id": "e18.state",
+   "claim": "the event \"Fervo Energy and Google announced a 396 MW power purchase agreement for the enhanced geothermal GeoCluster at Cape Station, Utah, expected online in 2028, with an option for Google to take approximately 600 MW more.\" is still open as of 2026-11-09: The eight GeoBlocks that serve it are under construction, with first power expected in mid-2028 and full capacity targeted by the end of 2028.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026071911/exhibit991earningsrelease1.htm",
+   "said": "Fervo progressed construction across Cape Station GeoBlocks 4 through 11, now referred to as Cape Google 400. ... The agreement is a 15-year, grid-connected, take-or-pay contract for 396 megawatts across eight GeoBlocks, with fixed terms. First power is expected from these GeoBlocks in mid-2028, with full capacity in operation targeted by year-end 2028."
+  },
+  {
+   "id": "e19",
+   "claim": "on 2026-08-27: Quaise Energy closed its Series B at USD 180 million, including USD 35 million from Nabors Industries, which brings its total funding to USD 280 million.",
+   "url": "https://www.quaise.com/news/quaise-energy-closes-180-million-series-b-with-35-million-investment-by-nabors-industries",
+   "said": "today announced the final close of its Series B, raising a total of $180 million in equity financing, including a $35 million investment from Nabors Industries (NYSE: NBR) ... The Series B brings Quaise’s total funding to date to $280 million."
+  },
+  {
+   "id": "e19.state",
+   "claim": "the event \"Quaise Energy closed its Series B at USD 180 million, including USD 35 million from Nabors Industries, which brings its total funding to USD 280 million.\" is done, and nothing later changed it: The company's review of the year counts the round as closed.",
+   "url": "https://www.quaise.com/news/looking-back-on-2026",
+   "said": "we closed a $180M Series B, the largest ever by a geothermal company, thanks to strategic investments from Nabors Industries, Idemitsu, and JERA."
+  }
+ ]
+}

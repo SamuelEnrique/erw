@@ -383,6 +383,8 @@ TITLE_WORDS.update({
         "California's Low Carbon Fuel Standard credit price, the week's volume-weighted average of credit transfers (CARB)",
     ("afdc_vehicle_registrations_annual", "afdc_reg:US", "registrations_ev"):
         "light-duty electric vehicles (EV, not plug-in hybrids) registered in the United States (DOE AFDC)",
+    ("eia_wood_pellets_monthly", "eia_wood_pellets:export:US", "export_quantity"): "wood pellets US manufacturers sold for export in the month (EIA)",
+    ("eia_wood_pellets_monthly", "eia_wood_pellets:production:US-TOTAL:WPU", "production"): "utility wood pellets made in the US in the month (EIA)",
     ("eia_wood_pellets_monthly", "eia_wood_pellets:export:US", "export_price"): "price of US wood pellet exports in the month (EIA)",
     ("eia_wood_pellets_monthly", "eia_wood_pellets:sales:US-TOTAL", "domestic_price"): "price of wood pellets sold in the US in the month (EIA)",
     ("eia_wood_pellets_monthly", "eia_wood_pellets:capacity:US-TOTAL", "facilities"): "wood pellet facilities in the US in the month (EIA)",
@@ -676,6 +678,13 @@ def part_months(df, table, entity):
             if held_.get(str(t)[:10]) is None or full_.get(str(t)[:10]) is None or held_[str(t)[:10]] < full_[str(t)[:10]]}
 
 
+def _freq_of(path):
+    """The one interval a table's freq column holds, "" for a mixed or a missing one."""
+    df, _ = _read(path)
+    got = set(df["freq"]) if "freq" in df.columns else set()
+    return got.pop() if len(got) == 1 else ""
+
+
 def warehouse_catalog(table_dir, log=None):
     """[entry] for each entity and variable of the warehouse's public series tables of a monthly, weekly or annual
     interval held on this machine. An entry's id is erw:<table>|<entity>|<variable>."""
@@ -691,9 +700,19 @@ def warehouse_catalog(table_dir, log=None):
     # its yearly rows alone (YEARLY_ROWS_ONLY)
     keep = cov[(cov["license"] == "public") & (cov["interval"].isin(["P1M", "P1Y", "P1W"]) | cov["table"].isin(list(YEARLY_ROWS_ONLY)))
                & (((cov["derived"] == "no") & (pd.to_numeric(cov["n_nodes"], errors="coerce").fillna(999) <= 40)) | cov["table"].isin(list(DERIVED_OK)))]
+    # chain 975: a corrected or a new table kept while it waits to land (THESIS_TABLE_OVER, as in pull) is read in place of the
+    # warehouse's own; one the coverage file does not name yet is offered only when it is named in DERIVED_OK, here in code
+    over = os.environ.get("THESIS_TABLE_OVER", "")
+    waiting = [t for t in DERIVED_OK if over and t not in set(cov["table"]) and os.path.exists(os.path.join(over, t + ".csv"))]
+    if waiting:
+        keep = pd.concat([keep, pd.DataFrame([{"table": t, "interval": _freq_of(os.path.join(over, t + ".csv")), "license": "public"} for t in waiting])], ignore_index=True)
+        if log:
+            log(f"    warehouse catalog: {', '.join(waiting)} read from {over} (THESIS_TABLE_OVER): not in the coverage file yet")
     out = []
     for _, c in keep.iterrows():
         path = os.path.join(table_dir, c["table"] + ".csv")
+        if over and os.path.exists(os.path.join(over, c["table"] + ".csv")):
+            path = os.path.join(over, c["table"] + ".csv")
         if not os.path.exists(path):
             continue
         try:

@@ -94,7 +94,8 @@ class WrittenTitles(unittest.TestCase):
                        rule["variable"].pattern if hasattr(rule["variable"], "pattern") else rule["variable"])
                 self.assertIn(key, SR.TITLE_WORDS, (entry["key"], key))
                 seen += 1
-        self.assertEqual(seen, 12)      # the twelve above, the two EV charging series titled before (chain 905), and
+        # and the pellets sold for export and the utility pellets made, built in chain 975 (session 31002): 12 and 2
+        self.assertEqual(seen, 14)      # the twelve above, the two EV charging series titled before (chain 905), and
         #                                 geothermal's yearly capacity, drawn when the monthly one stands level (chain 930, C12);
         #                                 less the count of all charging locations, now near, not drawn (chain 930, C13), and
         #                                 less the pellet plants and the price at home, now near (chain 930, C38)

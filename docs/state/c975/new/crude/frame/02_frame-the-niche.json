@@ -1,0 +1,32 @@
+{
+ "question": "How much crude oil is the United States sending abroad each week, and does that cover the crude it brings in?",
+ "names": ["crude oil exports", "US Gulf Coast crude exports", "crude export terminals", "deepwater crude ports", "WTI exports"],
+ "definition": "The sale of crude oil produced or stored in the United States to buyers abroad, and the pipelines, terminals, ports and ships that carry it from the field to the water.",
+ "out_of_scope": ["exports of refined products, propane, ethane and other gas liquids", "LNG exports", "crude imports for their own sake", "crude production where it does not reach a port", "exports of crude by other countries"],
+ "parts": [
+  {"name": "Marine terminals", "who": "owners and operators of the docks and tanks on the Gulf Coast where crude is loaded onto tankers"},
+  {"name": "Pipelines to the coast", "who": "owners of the long-haul pipelines that carry Permian, Eagle Ford, Cushing and Bakken crude to the export docks"},
+  {"name": "Deepwater ports", "who": "developers of offshore ports licensed by the Maritime Administration that could load a very large crude carrier whole, and the port authorities that deepen channels"},
+  {"name": "Producers, exporters and traders", "who": "oil producers that sell their barrels abroad and the trading houses that buy crude at the coast and ship it"},
+  {"name": "Tankers and lightering", "who": "owners of crude tankers and of the smaller ships that fill larger ones offshore"},
+  {"name": "Software, data and prices", "who": "venture-backed and other firms that sell cargo tracking, logistics software or price benchmarks for crude moving over water"}
+ ],
+ "series": [
+  {"id": "erw:eia_petroleum_trade_weekly|eia:WCREXUS2|flow", "title": "US exports of crude oil, weekly (EIA)", "measure": "crude oil exports, thousand barrels a day", "what": "the crude oil shipped out of the United States to all countries, averaged over the week, in thousand barrels a day"},
+  {"id": "erw:eia_petroleum_trade_weekly|eia:WCRNTUS2|flow", "title": "US net imports of crude oil, weekly (EIA)", "measure": "crude oil net imports, thousand barrels a day", "what": "crude oil imports less crude oil exports for the whole country, averaged over the week, in thousand barrels a day; below zero, the country sent out more crude than it took in"}
+ ],
+ "near": [
+  {"id": "erw:eia_petroleum_trade_weekly|eia:WCRIMUS2|flow", "what": "US imports of crude oil, weekly, thousand barrels a day"},
+  {"id": "erw:wb_commodity_prices_monthly|wb_pink:crude_oil_brent|price", "what": "the world price of Brent crude oil, monthly, USD a barrel"},
+  {"id": "erw:wb_commodity_prices_monthly|wb_pink:crude_oil_wti|price", "what": "the price of West Texas Intermediate crude oil, monthly, USD a barrel"},
+  {"id": "erw:eia_petroleum_supply_weekly|eia:W_EPC0_FPF_R48_MBBLD|production", "what": "crude oil production of the lower 48 states, weekly, thousand barrels a day"},
+  {"id": "erw:eia_basin_production_monthly|eia:COPRPM|crude_production", "what": "crude oil production of the Permian region, monthly, thousand barrels a day"},
+  {"id": "erw:eia_petroleum_supply_weekly|eia:WCRRIUS2|crude_input", "what": "the crude oil US refiners put through their plants, weekly, thousand barrels a day"},
+  {"id": "erw:eia_petroleum_stocks_weekly|eia:WCESTUS1|stocks", "what": "US commercial crude oil stocks, outside the Strategic Petroleum Reserve, weekly, thousand barrels"},
+  {"id": "erw:eia_petroleum_stocks_weekly|eia:WCSSTUS1|stocks", "what": "crude oil in the Strategic Petroleum Reserve, weekly, thousand barrels"},
+  {"id": "erw:eia_padd_crude_pipeline_flows|eia:MCRMPP3P21|pipeline_receipts", "what": "crude oil the Gulf Coast received by pipeline from the Midwest, monthly, thousand barrels"}
+ ],
+ "companies_to_find": ["Enbridge (Ingleside)", "Gibson Energy (Gateway, Ingleside)", "Enterprise Products Partners", "Energy Transfer", "Plains All American", "Kinder Morgan", "Phillips 66", "ONEOK", "MPLX", "Buckeye Partners (South Texas Gateway's former operator; Texas Hub)", "Sentinel Midstream (Texas GulfLink)", "EPIC Crude", "Cactus II owners", "LOOP LLC", "Occidental", "Trafigura", "Vitol", "Max Midstream", "Howard Energy Partners", "International Seaways", "DHT", "Port of Corpus Christi Authority", "Vortexa, Kpler and other venture-backed cargo data firms"],
+ "events_to_find": ["the closing of the Strait of Hormuz in 2026 and what it did to US loadings", "record weekly US crude exports", "sales and loans from the Strategic Petroleum Reserve and any talk of export limits", "decisions of the Maritime Administration on deepwater port licenses", "sales of terminals and pipelines", "expansions of the pipelines to Corpus Christi and Houston", "the deepening of the Corpus Christi and Houston ship channels", "Jones Act waivers", "port fees on foreign ships"],
+ "where_to_look": ["EIA weekly petroleum data and Today in Energy", "Maritime Administration deepwater port pages", "Federal Register", "Department of Energy, Strategic Petroleum Reserve releases", "SEC filings of the pipeline and terminal owners", "company newsrooms", "Port of Corpus Christi Authority"]
+}

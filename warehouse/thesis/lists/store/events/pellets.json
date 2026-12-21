@@ -1,0 +1,1040 @@
+{
+ "version": 1,
+ "key": "pellets",
+ "niche": "US wood pellet production for export",
+ "geography": "United States",
+ "built": "2026-12-21",
+ "built_from": [
+  "docs/state/c930/reports/pellets_try1.md",
+  "docs/state/c930/reports/pellets_try2.md",
+  "docs/state/c950/event_faults_c945.json"
+ ],
+ "events": [
+  {
+   "date": "2026-12-14",
+   "what": "EIA counted 74 operating makers of densified biomass fuel with 13.2 million tons a year of capacity, and exports of 0.86 million tons in September 2026 at an average of USD 203.47 per ton.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/biofuels/biomass/",
+     "title": "Monthly Densified Biomass Fuel Report",
+     "page_age": "",
+     "passages": [
+      "As of September 2026, the monthly data collection included 74 operating manufacturers of densified biomass fuel. These manufacturers had a total production capacity of 13.2 million tons per year ... Exports in September 2026 were 0.86 million tons and averaged $203.47 per ton."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "As of September 2026, the monthly data collection included 74 operating manufacturers of densified biomass fuel. These manufacturers had a total production capacity of 13.2 million tons per year ... Exports in September 2026 were 0.86 million tons and averaged $203.47 per ton.",
+   "checked": {
+    "by": "second reader, pellets_all",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-14",
+    "what": "September 2026 is the newest month; the next release is due in January 2027.",
+    "pages": [
+     "https://www.eia.gov/biofuels/biomass/"
+    ],
+    "said": "Release date: December 14, 2026 | Next release date: January 2027",
+    "publisher": "US Energy Information Administration",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_all",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "what": "Ofgem published the independent audit of Drax's biomass reporting: materially correct in five of six countries, with a misstatement for Latvia that Drax had corrected in 2024.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Drax Group plc; Ofgem; Forvis Mazars",
+   "sources": [
+    {
+     "url": "https://www.ofgem.gov.uk/compliance-action/conclusion-independent-global-audit-drax-annual-profiling-data",
+     "title": "Conclusion of independent global audit of Drax annual profiling data",
+     "page_age": "",
+     "passages": [
+      "Drax’s annual profiling data reporting was materially correct across five of six countries reviewed. A material misstatement related to data from Latvia which Drax identified, corrected and resubmitted to Ofgem in 2024."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Drax’s annual profiling data reporting was materially correct across five of six countries reviewed. A material misstatement related to data from Latvia which Drax identified, corrected and resubmitted to Ofgem in 2024.",
+   "checked": {
+    "by": "second reader, pellets_all",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-09",
+    "what": "Ofgem considers the matter closed.",
+    "pages": [
+     "https://www.ofgem.gov.uk/compliance-action/conclusion-independent-global-audit-drax-annual-profiling-data"
+    ],
+    "said": "Given Drax had corrected and resubmitted the data in October 2024 following the conclusion of Ofgem’s investigation, Ofgem considers the matter closed.",
+    "publisher": "Ofgem",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_all",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "what": "Drax said its position includes about 2 TWh of merchant biomass generation in summer 2027, above the level its new contract for difference specifies.",
+   "kind": "other",
+   "rank": 2,
+   "parties": "Drax Group plc",
+   "sources": [
+    {
+     "url": "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/",
+     "title": "Trading update and capital markets day with earnings upgrades",
+     "page_age": "",
+     "passages": [
+      "This includes c.2TWh of merchant biomass generation in summer 2027, which reflects additional volume above the level specified in the new low-carbon dispatchable CfD agreement."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "This includes c.2TWh of merchant biomass generation in summer 2027, which reflects additional volume above the level specified in the new low-carbon dispatchable CfD agreement.",
+   "checked": {
+    "by": "second reader, pellets_all",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-23",
+    "what": "Drax's own update of 23 November 2026 is its latest word on the volume.",
+    "pages": [
+     "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/"
+    ],
+    "said": "This includes c.2TWh of merchant biomass generation in summer 2027, which reflects additional volume above the level specified in the new low-carbon dispatchable CfD agreement.",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_all",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "what": "Drax put its US South pellet mills and biomass generation at Drax Power Station into one Biomass Operations reporting segment and called biomass an important but smaller part of the group.",
+   "kind": "other",
+   "rank": 2,
+   "parties": "Drax Group plc",
+   "sources": [
+    {
+     "url": "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/",
+     "title": "Trading update and capital markets day with earnings upgrades",
+     "page_age": "",
+     "passages": [
+      "Drax has a broad portfolio of UK-focused flexible and renewable generation assets, of which biomass remains an important but smaller part of the Group. ... Reflecting the integrated nature of its operations in the US South and biomass generation at Drax Power Station, the Group is combining these activities into a Biomass Operations reporting segment. This segment also includes the Group’s Canadian operations, which are currently under a strategic review."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Drax has a broad portfolio of UK-focused flexible and renewable generation assets, of which biomass remains an important but smaller part of the Group. ... Reflecting the integrated nature of its operations in the US South and biomass generation at Drax Power Station, the Group is combining these activities into a Biomass Operations reporting segment. This segment also includes the Group’s Canadian operations, which are currently under a strategic review.",
+   "checked": {
+    "by": "second reader, pellets_all",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-23",
+    "what": "Announced in the same update.",
+    "pages": [
+     "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/"
+    ],
+    "said": "Reflecting the integrated nature of its operations in the US South and biomass generation at Drax Power Station, the Group is combining these activities into a Biomass Operations reporting segment. This segment also includes the Group’s Canadian operations, which are currently under a strategic review.",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_all",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-09-29",
+   "what": "CM Biomass, which trades more than 3.1 million tonnes of pellets a year, changed its name to Northflare Energy.",
+   "kind": "other",
+   "rank": 3,
+   "parties": "Northflare Energy; USTC",
+   "sources": [
+    {
+     "url": "https://ustc.dk/news/cm-biomass-becomes-northflare-energy/",
+     "title": "CM Biomass becomes Northflare Energy",
+     "page_age": "",
+     "passages": [
+      "The world’s largest independent wood pellet trader, CM Biomass, has changed its name to Northflare Energy and launched a new visual identity. ... trades more than 3.1 million tonnes annually"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "The world’s largest independent wood pellet trader, CM Biomass, has changed its name to Northflare Energy and launched a new visual identity. ... trades more than 3.1 million tonnes annually",
+   "checked": {
+    "by": "second reader, pellets_all",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-29",
+    "what": "The new name is in use.",
+    "pages": [
+     "https://northflare-energy.com/ownership/"
+    ],
+    "said": "Northflare Energy is fully owned by United Shipping & Trading Company (USTC)",
+    "publisher": "Northflare Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_all",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-09-17",
+   "what": "Drax said it had substantively contracted all the external biomass volumes Drax Power Station needs for its new contract for difference, April 2027 to March 2031.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "Drax Group plc",
+   "sources": [
+    {
+     "url": "https://www.drax.com/financial-news/trading-update-upgraded-outlook-for-2026-ebitda/",
+     "title": "Trading Update: upgraded outlook for 2026 EBITDA",
+     "page_age": "",
+     "passages": [
+      "The Group has now substantively contracted all external volumes required for Drax Power Station during the period of the new low carbon CfD agreement (April 2027 to March 2031)."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "The Group has now substantively contracted all external volumes required for Drax Power Station during the period of the new low carbon CfD agreement (April 2027 to March 2031).",
+   "checked": {
+    "by": "second reader, pellets_all",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-17",
+    "what": "The volumes are contracted; the page names no supplier.",
+    "pages": [
+     "https://www.drax.com/financial-news/trading-update-upgraded-outlook-for-2026-ebitda/"
+    ],
+    "said": "The Group has now substantively contracted all external volumes required for Drax Power Station during the period of the new low carbon CfD agreement (April 2027 to March 2031).",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_all",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-07-30",
+   "what": "Drax reported that the Financial Conduct Authority had closed its investigation of Drax's past statements on biomass sourcing and its 2021, 2022 and 2023 annual reports, with no action taken.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "Drax Group plc; Financial Conduct Authority",
+   "sources": [
+    {
+     "url": "https://www.drax.com/financial-news/half-year-results-for-the-six-months-ended-30-june-2026/",
+     "title": "Half year results for the six months ended 30 June 2026",
+     "page_age": "",
+     "passages": [
+      "Closure of FCA investigation related to certain historical statements regarding Drax’s biomass sourcing and the compliance of Drax’s 2021, 2022 and 2023 Annual Reports – no action taken"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Closure of FCA investigation related to certain historical statements regarding Drax’s biomass sourcing and the compliance of Drax’s 2021, 2022 and 2023 Annual Reports – no action taken",
+   "checked": {
+    "by": "second reader, pellets_all",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06-18",
+    "what": "The regulator's own statement of 18 June 2026 says it found no evidence that justified further action.",
+    "pages": [
+     "https://www.fca.org.uk/news/statements/fca-closes-investigation-drax-group-plc"
+    ],
+    "said": "Drax Group PLC (Drax) has announced the FCA has closed its investigation into the company. ... We did not find evidence that justified any further action.",
+    "publisher": "Financial Conduct Authority",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_all",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-07-30",
+   "what": "Drax said it made 1.9 million tonnes of pellets in the first half of 2026, against 2.1 million a year earlier, after closing its Williams Lake plant in Canada.",
+   "kind": "failure, fire or closure",
+   "rank": 2,
+   "parties": "Drax Group plc",
+   "sources": [
+    {
+     "url": "https://www.drax.com/financial-news/half-year-results-for-the-six-months-ended-30-june-2026/",
+     "title": "Half year results for the six months ended 30 June 2026",
+     "page_age": "",
+     "passages": [
+      "Production of 1.9Mt (H1-25: 2.1Mt) reflects closure of Williams Lake in Canada and H2 weighted production aligned to Drax Power Station generation"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Production of 1.9Mt (H1-25: 2.1Mt) reflects closure of Williams Lake in Canada and H2 weighted production aligned to Drax Power Station generation",
+   "checked": {
+    "by": "second reader, pellets_all",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-07-30",
+    "what": "The plant is closed.",
+    "pages": [
+     "https://www.drax.com/financial-news/half-year-results-for-the-six-months-ended-30-june-2026/"
+    ],
+    "said": "Production of 1.9Mt (H1-25: 2.1Mt) reflects closure of Williams Lake in Canada",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_all",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-07-08",
+   "what": "The UK signed a low-carbon dispatchable contract for difference with Lynemouth Power Station from 1 April 2027 to 31 March 2031, at GBP 154 per MWh in 2024 prices, with subsidy capped at a 27 percent load factor and all biomass to be sustainably sourced.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "EP Lynemouth Ltd (now TTEP Lynemouth Power Ltd); Low Carbon Contracts Company; Department for Energy Security and Net Zero",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/government/publications/lynemouth-power-station-signature-of-low-carbon-dispatchable-contract-for-difference/lynemouth-power-station-signature-of-low-carbon-dispatchable-contract-for-difference-lcd-cfd-summary",
+     "title": "Lynemouth Power Station: signature of low-carbon dispatchable Contract for Difference (LCD CfD) - summary",
+     "page_age": "",
+     "passages": [
+      "The contract will run from 1 April 2027 to 31 March 2031. ... £154/MWh in 2024 prices ... The contract includes a ‘generation collar’ that caps the annual load factor eligible for subsidy at 27%. ... an increase in the proportion of biomass that must be sustainably sourced from 70% to 100% ... we have now signed the low-carbon dispatchable Contract for Difference with Lynemouth"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "The contract will run from 1 April 2027 to 31 March 2031. ... £154/MWh in 2024 prices ... The contract includes a ‘generation collar’ that caps the annual load factor eligible for subsidy at 27%. ... an increase in the proportion of biomass that must be sustainably sourced from 70% to 100% ... we have now signed the low-carbon dispatchable Contract for Difference with Lynemouth",
+   "checked": {
+    "by": "second reader, pellets_all",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-07-08",
+    "what": "The final terms were signed on 8 July 2026.",
+    "pages": [
+     "https://www.gov.uk/government/publications/lynemouth-power-station-signature-of-low-carbon-dispatchable-contract-for-difference"
+    ],
+    "said": "On 8 July 2026, the final terms of the LCD CfD were signed by EP Lynemouth Ltd. and the Low Carbon Contracts Company, following direction by the Secretary of State for Energy Security and Net Zero.",
+    "publisher": "Department for Energy Security and Net Zero",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_all",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-07-02",
+   "what": "Albioma announced that it had bought a wood pellet plant in Georgia, its entry into the United States.",
+   "kind": "acquisition or merger",
+   "rank": 1,
+   "parties": "Albioma; Archer Forest Products",
+   "sources": [
+    {
+     "url": "https://albioma.com/en/press/",
+     "title": "Albioma expands into the United States with the acquisition of a wood pellet production facility in Georgia",
+     "page_age": "",
+     "passages": [
+      "Albioma expands into the United States with the acquisition of a wood pellet production facility in Georgia (pdf) 2 July 2026"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Albioma expands into the United States with the acquisition of a wood pellet production facility in Georgia (pdf) 2 July 2026",
+   "checked": {
+    "by": "second reader, pellets_all",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-07-02",
+    "what": "Albioma holds 80 percent of Archer Forest Products.",
+    "pages": [
+     "https://albioma.com/en/site/united-states/archer-forest-products/"
+    ],
+    "said": "Albioma acquired an 80% stake in Archer Forest Products, a wood pellet production facility located in the state of Georgia, USA, in 2026.",
+    "publisher": "Albioma",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_all",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-06",
+   "what": "Alabama's environmental department proposed a consent order with a USD 40,000.00 penalty for the Crossville Pellets mill, which failed stack tests in July and December 2025.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "CM Biomass; Alabama Department of Environmental Management",
+   "sources": [
+    {
+     "url": "https://adem.alabama.gov/sites/default/files/2026-06/07-26cmbiomass.pdf",
+     "title": "Proposed consent order, CM Biomass",
+     "page_age": "",
+     "passages": [
+      "The Permittee owns and operates Crossville Pellets, LLC, a pellet mill ... by failing stack testing on July 23, 2025, and December 2, 2025 ... The Perrnittee agrees to pay the Department a civil penalty in the amount of $40,000.00"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "The Permittee owns and operates Crossville Pellets, LLC, a pellet mill ... by failing stack testing on July 23, 2025, and December 2, 2025 ... The Perrnittee agrees to pay the Department a civil penalty in the amount of $40,000.00",
+   "checked": {
+    "by": "second reader, pellets_all",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-06",
+    "what": "The order was a proposal open to public comment; no signed order was found.",
+    "pages": [
+     "https://adem.alabama.gov/sites/default/files/2026-06/07-26cmbiomass.pdf"
+    ],
+    "said": "final approval and entry into this Order are subject to the requirements that the Department give notice of proposed Orders to the public",
+    "publisher": "Alabama Department of Environmental Management",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_all",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-05-13",
+   "what": "Highland FR asked Arkansas to raise the output limit in the air permit of its Pine Bluff pellet mill from 150,000 to 180,000 tonnes of pellets a year.",
+   "kind": "licence or permit",
+   "rank": 2,
+   "parties": "Highland FR, LLC; Arkansas Division of Environmental Quality",
+   "sources": [
+    {
+     "url": "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/0684-AOP-R1-SOB.pdf",
+     "title": "Statement of basis, draft permit 0684-AOP-R1",
+     "page_age": "",
+     "passages": [
+      "05/13/2026 Significant Modification Increase throughput limits ... SC-43: Revise the production limit from 150,000 to 180,000 metric tons of finished pellets per consecutive 12-month period."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "05/13/2026 Significant Modification Increase throughput limits ... SC-43: Revise the production limit from 150,000 to 180,000 metric tons of finished pellets per consecutive 12-month period.",
+   "checked": {
+    "by": "second reader, pellets_all",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "not known"
+   }
+  },
+  {
+   "date": "2026-05-04",
+   "what": "The European Commission published its simplification review of the deforestation regulation, with further measures to put it into effect.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "European Commission",
+   "sources": [
+    {
+     "url": "https://environment.ec.europa.eu/topics/forests/eu-deforestation-regulation-eudr_en",
+     "title": "EU Deforestation Regulation",
+     "page_age": "",
+     "passages": [
+      "4 May 2026 Publication of Simplification Review"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "4 May 2026 Publication of Simplification Review",
+   "checked": {
+    "by": "second reader, pellets_all",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-09-17",
+    "what": "The act updating the regulation's product scope was adopted on 17 September 2026.",
+    "pages": [
+     "https://environment.ec.europa.eu/topics/forests/eu-deforestation-regulation-eudr_en"
+    ],
+    "said": "17 September 2026 Adoption of Delegated Act updating product scope of Annex I of Regulation",
+    "publisher": "European Commission",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_all",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-04-29",
+   "what": "EPH and TotalEnergies set up TTEP, a 50/50 partnership that took in EPH's flexible power plants in Western Europe; its UK arm operates the Lynemouth station.",
+   "kind": "acquisition or merger",
+   "rank": 2,
+   "parties": "EPH; TotalEnergies; TTEP",
+   "sources": [
+    {
+     "url": "https://www.epuki.co.uk/press-release/",
+     "title": "TTEP is Created by EPH and TotalEnergies",
+     "page_age": "",
+     "passages": [
+      "TTEP is pleased to announce its successful establishment by EPH and TotalEnergies, a 50/50 partnership headquartered in Amsterdam. This strategic partnership follows the contribution of EPH’s flexible power generation platform in Western Europe in exchange for shares in TotalEnergies. ... The transaction becomes effective on April 29, 2026."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "TTEP is pleased to announce its successful establishment by EPH and TotalEnergies, a 50/50 partnership headquartered in Amsterdam. This strategic partnership follows the contribution of EPH’s flexible power generation platform in Western Europe in exchange for shares in TotalEnergies. ... The transaction becomes effective on April 29, 2026.",
+   "checked": {
+    "by": "second reader, pellets_all",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-04-29",
+    "what": "The deal took effect on 29 April 2026.",
+    "pages": [
+     "https://www.epuki.co.uk/press-release/"
+    ],
+    "said": "The transaction becomes effective on April 29, 2026.",
+    "publisher": "TTEP",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_all",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-03-04",
+   "what": "A procedural review found that the UK National Contact Point had materially breached procedure in handling a group of NGOs' complaint about Drax, and recommended that it reconsider the complaint.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "Drax Group plc; UK National Contact Point",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/government/publications/group-of-ngos-complaint-to-the-uk-ncp-about-drax-group-plc/procedural-review-of-group-of-ngos-complaint-to-the-uk-ncp-about-drax-group-plc",
+     "title": "Procedural Review of Group of NGOs complaint to the UK NCP about Drax Group PLC",
+     "page_age": "",
+     "passages": [
+      "We consider this a material breach, and we recommend that the complaint be remitted to the NCP for reconsideration."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "We consider this a material breach, and we recommend that the complaint be remitted to the NCP for reconsideration.",
+   "checked": {
+    "by": "second reader, pellets_all",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-10",
+    "what": "The review was corrected on 10 December 2026 with its recommendation unchanged; no new decision on the complaint is on the page.",
+    "pages": [
+     "https://www.gov.uk/government/publications/group-of-ngos-complaint-to-the-uk-ncp-about-drax-group-plc"
+    ],
+    "said": "10 December 2026 Four incorrect references to the UK NCP's published procedures have been corrected in sections 2 and 4 of this report. These corrections do not affect the findings or recommendations. 4 March 2026 'Procedural Review of Group of NGOs complaint to the UK NCP about Drax Group PLC' added as an attachment.",
+    "publisher": "UK Department for Business and Trade",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_all",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-02-26",
+   "what": "Drax said future demand from Drax Power Station is covered by its US Pellet Production business, as it took a GBP 337 million impairment on its Canadian pellet business and its paused Longview pellet project.",
+   "kind": "other",
+   "rank": 2,
+   "parties": "Drax Group plc",
+   "sources": [
+    {
+     "url": "https://www.drax.com/financial-news/full-year-results-for-the-twelve-months-ended-31-december-2025/",
+     "title": "Full year results for the twelve months ended 31 December 2025",
+     "page_age": "",
+     "passages": [
+      "Canadian pellet business and paused Longview pellet project (£337 million) – lower expected margins, constrained Canadian fibre market and future demand from Drax Power Station covered by US Pellet Production business"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Canadian pellet business and paused Longview pellet project (£337 million) – lower expected margins, constrained Canadian fibre market and future demand from Drax Power Station covered by US Pellet Production business",
+   "checked": {
+    "by": "second reader, pellets_all",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-23",
+    "what": "Drax still had its Canadian operations under strategic review on 23 November 2026; the update read says nothing new of Longview.",
+    "pages": [
+     "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/"
+    ],
+    "said": "This segment also includes the Group’s Canadian operations, which are currently under a strategic review.",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_all",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-02-26",
+   "what": "Drax began a strategic review of its Canadian pellet operations, citing a constrained fibre market and lower margins.",
+   "kind": "other",
+   "rank": 2,
+   "parties": "Drax Group plc",
+   "sources": [
+    {
+     "url": "https://www.drax.com/financial-news/full-year-results-for-the-twelve-months-ended-31-december-2025/",
+     "title": "Full year results for the twelve months ended 31 December 2025",
+     "page_age": "",
+     "passages": [
+      "Canadian operations – constrained Canadian fibre market, lower margins – commencing strategic review of options"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Canadian operations – constrained Canadian fibre market, lower margins – commencing strategic review of options",
+   "checked": {
+    "by": "second reader, pellets_all",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-23",
+    "what": "The review was still running on 23 November 2026.",
+    "pages": [
+     "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/"
+    ],
+    "said": "This segment also includes the Group’s Canadian operations, which are currently under a strategic review.",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_all",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-02-06",
+   "what": "The UK government agreed heads of terms with Lynemouth Power Station for a contract for difference from 2027 to 2031.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "parties": "EP Lynemouth Ltd; Department for Energy Security and Net Zero",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/government/publications/lynemouth-power-station-agreement-between-desnz-and-ep-lynemouth-ltd",
+     "title": "Lynemouth Power Station: agreement between DESNZ and EP Lynemouth Ltd",
+     "page_age": "",
+     "passages": [
+      "Government has agreed Heads of Terms with Lynemouth Power Station. Notice of the agreement of a time-limited Heads of Terms for a low-carbon dispatchable Contract for Difference (CfD) with Lynemouth Power Station from 2027 to 2031."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Government has agreed Heads of Terms with Lynemouth Power Station. Notice of the agreement of a time-limited Heads of Terms for a low-carbon dispatchable Contract for Difference (CfD) with Lynemouth Power Station from 2027 to 2031.",
+   "checked": {
+    "by": "second reader, pellets_all",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-07-08",
+    "what": "The final contract was signed on 8 July 2026.",
+    "pages": [
+     "https://www.gov.uk/government/publications/lynemouth-power-station-signature-of-low-carbon-dispatchable-contract-for-difference"
+    ],
+    "said": "On 8 July 2026, the final terms of the LCD CfD were signed by EP Lynemouth Ltd. and the Low Carbon Contracts Company",
+    "publisher": "Department for Energy Security and Net Zero",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_all",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2025-12-19",
+   "what": "The European Union published a second amendment of its deforestation regulation, putting off its start and changing the due diligence duties.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "European Union",
+   "sources": [
+    {
+     "url": "https://environment.ec.europa.eu/topics/forests/eu-deforestation-regulation-eudr_en",
+     "title": "EU Deforestation Regulation",
+     "page_age": "",
+     "passages": [
+      "19 December 2025 Second EUDR amendment Postponement of application date and amendment of due diligence requirements"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "19 December 2025 Second EUDR amendment Postponement of application date and amendment of due diligence requirements",
+   "checked": {
+    "by": "second reader, pellets_all",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-15",
+    "what": "On 15 December 2026 the Commission said the rules begin to apply from 30 December 2026.",
+    "pages": [
+     "https://environment.ec.europa.eu/news/groundbreaking-eu-deforestation-law-apply-end-year-2026-12-15_en"
+    ],
+    "said": "The EU Deforestation Regulation (EUDR) will gradually begin to apply from 30 December onwards.",
+    "publisher": "European Commission",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_all",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2025-09",
+   "what": "Enviva's Epes, Alabama plant began production; Enviva calls it the highest-capacity wood pellet plant in the world.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "Enviva, LLC",
+   "sources": [
+    {
+     "url": "https://www.envivabiomass.com/facility/epes-al/",
+     "title": "Epes, AL",
+     "page_age": "",
+     "passages": [
+      "The Epes plant began production in September 2025 and employs over 100 full-time employees. It is the world’s highest production-capacity wood pellet plant."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "The Epes plant began production in September 2025 and employs over 100 full-time employees. It is the world’s highest production-capacity wood pellet plant.",
+   "checked": {
+    "by": "second reader, pellets_all",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2025-09",
+    "what": "The plant is on Enviva's list of plants that operate.",
+    "pages": [
+     "https://www.envivabiomass.com/our-process/locations/plants/"
+    ],
+    "said": "Our manufacturing facilities operate 24/7 across the U.S. Southeast ... Epes, AL",
+    "publisher": "Enviva, LLC",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_all",
+     "day": "2026-12-21"
+    }
+   }
+  }
+ ],
+ "leads": [],
+ "left_out": [
+  {
+   "date": "2026-03-04",
+   "what": "The UK National Contact Point for the Guidelines for Multinational Enterprises of the Organisation for Economic Co-operation and Development added to its page on a group of NGOs' complaint about Drax Group PLC a procedural review that upheld breaches in its handling and recommended the complaint be remitted for reconsideration.",
+   "reason": "no primary page among www.gov.uk",
+   "pages": [
+    "https://www.gov.uk/government/publications/group-of-ngos-complaint-to-the-uk-ncp-about-drax-group-plc/procedural-review-of-group-of-ngos-complaint-to-the-uk-ncp-about-drax-group-plc",
+    "https://www.gov.uk/government/publications/group-of-ngos-complaint-to-the-uk-ncp-about-drax-group-plc"
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/pellets_try2.md"
+  },
+  {
+   "date": "2026-07-09",
+   "what": "Lynemouth Power Station: signature of low-carbon dispatchable Contract for Difference (LCD CfD) - summary (Department for Energy Security and Net Zero): requires all Lynemouth biomass sustainably sourced and caps its subsidised load factor at 27%.",
+   "reason": "no primary page among www.gov.uk",
+   "pages": [
+    "https://www.gov.uk/government/publications/lynemouth-power-station-signature-of-low-carbon-dispatchable-contract-for-difference/lynemouth-power-station-signature-of-low-carbon-dispatchable-contract-for-difference-lcd-cfd-summary"
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/pellets_try2.md"
+  },
+  {
+   "date": "2025-12-19",
+   "what": "Second EUDR amendment (European Union): postponed the deforestation rules' start and changed due diligence for sellers of wood and other commodities.",
+   "reason": "no primary page among environment.ec.europa.eu",
+   "pages": [
+    "https://environment.ec.europa.eu/topics/forests/deforestation/regulation-deforestation-free-products_en"
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/pellets_try2.md"
+  }
+ ],
+ "passes": [],
+ "gaps": [
+  "2026-05-13 Highland FR asked Arkansas to raise the output limit: told once, and no later held line says where it stands",
+  "missing or stale (a reader's lead): The twelve months hold only Drax events (pellets_try2 a)",
+  "missing or stale (a reader's lead): Ofgem's December 2026 audit of Drax is missing (pellets_try2 a)",
+  "missing or stale (a reader's lead): Drax's Canadian review and closure are missing (pellets_try2 a)",
+  "missing or stale (a reader's lead): Drax calling biomass a smaller part of the group is left out (pellets_try2 a)",
+  "missing or stale (a reader's lead): Lynemouth's contract is missing from the twelve months (pellets_try2 a)",
+  "missing or stale (a reader's lead): Enviva's Epes plant opening is missing from its row (pellets_try2 a)",
+  "missing or stale (a reader's lead): The EUDR start is missing from the twelve months (pellets_try2 a)",
+  "missing or stale (a reader's lead): EU's EUDR simplification review is missing (pellets_try2 a)",
+  "missing or stale (a reader's lead): Export price chart is four months old, and its title reverses on EIA's newest month (pellets_try2 a)",
+  "missing or stale (a reader's lead): Plant count title, down slightly, fails on the latest month (pellets_try2 a)",
+  "missing or stale (a reader's lead): Drax's segment change is missing though in source S114 (pellets_try2 b)",
+  "missing or stale (a reader's lead): Drax's paused Longview project is barely told (pellets_try2 b)",
+  "missing or stale (a reader's lead): EU's EUDR simplification review is missing (pellets_try2 b)",
+  "missing or stale (a reader's lead): Export price is stale; EIA's September 2026 figure reverses the title (pellets_try2 b)",
+  "missing or stale (a reader's lead): EUDR risk rests on an outdated Enviva filing (pellets_try2 b)",
+  "missing or stale (a reader's lead): Enviva's 2023 output and customers stand in for 2026 (pellets_try2 b)"
+ ],
+ "by_hand": []
+}

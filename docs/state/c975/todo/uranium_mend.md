@@ -11,6 +11,30 @@
 - Fluxnium: what it does in the niche: Is developing a fibre that collects uranium from seawater, as a new US supply; it is at the pilot-testing stage. (as of 2026-09-21)
   - page: https://www.prnewswire.com/news-releases/fluxnium-secures-7-million-seed-round-to-build-a-new-domestic-supply-of-uranium-302883764.html
   - the reader: wrong: The page does not say that the company is at the pilot-testing stage: it says the seed money will go towards further development, pilot testing and scale-up, so pilot testing is still ahead.
+- on 2026-12-10: The NRC posted its staff's draft environmental impact statement for Orano's Project IKE enrichment plant in Oak Ridge, Tennessee, with a preliminary recommendation to license it unless the separate safety review mandates otherwise.
+  - page: https://www.orano.group/usa/en/our-news/news-releases/2026/orano-welcomes-nrc-staff-licensing-recommendation-included-in-draft-eis-for-project-ike
+  - the reader: wrong: The page is Orano's release of 10 December 2026, which says that day that the NRC "has posted" the draft; it does not give the day the NRC posted it (it would stand as "Orano said the NRC had posted").
+- on 2026-11-12: Oklo signed definitive multi-year contracts to buy HALEU from Centrus for up to five Aurora powerhouses, with deliveries from the American Centrifuge Plant in Ohio from 2029, Oklo prepaying Centrus and Meta's prepayment for future Oklo power supporting the purchase.
+  - page: https://www.centrusenergy.com/news/oklo-centrus-secure-fuel-supply-for-aurora-powerhouse-deployment-in-ohio/
+  - the reader: wrong: The page says on 12 November 2026 that Oklo "has signed" the contracts and gives no signing day; Centrus's 10-Q signed 5 November 2026 already says the June letter of intent "has since been definitized", so the signing was before 12 November, which is only the announcement.
+- the event "The NRC gave notice that it had received Orano's application to build and operate the Project IKE enrichment facility in Oak Ridge, Tennessee, enriching to at most 8 percent uranium-235, and offered an opportunity to request a contested hearing." was followed on 2026-12-10: The NRC posted the draft environmental impact statement, whose preliminary recommendation is to issue the licence.
+  - page: https://www.orano.group/usa/en/our-news/news-releases/2026/orano-welcomes-nrc-staff-licensing-recommendation-included-in-draft-eis-for-project-ike
+  - the reader: wrong: The page is Orano's release of 10 December 2026, which says the NRC "has posted" the draft statement; it does not say that the NRC posted it on that day.
+- on 2026-06: Centrus completed the final 900 kilograms of HALEU UF6 under its DOE demonstration contract in mid-June, two weeks ahead of schedule, and said it intends to operate the cascade privately on a commercial basis.
+  - page: https://www.centrusenergy.com/news/centrus-signs-contract-with-department-of-energy-for-900-million-award-intends-to-transition-haleu-production-cascade-to-commercial-operation/
+  - the reader: wrong: The production was completed in mid-June, but the intention to operate the cascade privately was said in the release of 1 July 2026, not in June 2026 as the claim's date has it.
+- the event "Orano completed its NRC licence application for Project IKE, its USD 5 billion uranium enrichment facility planned in Oak Ridge, Tennessee, by submitting the technical portion after the environmental report of late January." was followed on 2026-05-21: The NRC staff formally accepted the application for detailed technical review.
+  - page: https://www.govinfo.gov/content/pkg/FR-2026-08-12/html/2026-16372.htm
+  - the reader: wrong: The acceptance of 21 May 2026 is not the latest: the same page is itself the NRC's notice of 12 August 2026 opening the hearing opportunity, and Orano's release of 10 December 2026 says the NRC has posted the draft environmental impact statement recommending the licence.
+- on 2026-09-17: Centrus and Antares signed a multi-year contract for Centrus to supply HALEU for Antares's advanced reactor projects, with deliveries before the end of the decade and prepayments by Antares.
+  - page: https://www.centrusenergy.com/news/centrus-and-antares-sign-multi-year-haleu-supply-contract/
+  - the reader: wrong: The release of 17 September 2026 announces the signing that day but does not say on which day the contract was signed (it would stand as "announced").
+- the event "Energy Fuels said it plans to begin a processing campaign at the White Mesa Mill in Utah in December 2026, expected to produce about 1,000,000 pounds of U3O8, from its Pinyon Plain mine in Arizona, its La Sal Complex in Utah and other feed." is still open as of 2026-11-23: The campaign is expected to run through the first quarter of 2027; no later page says that it has begun.
+  - page: https://investors.energyfuels.com/2026-11-23-Energy-Fuels-Targets-Additional-One-Million-Pounds-of-Low-Cost-U-S-Uranium-Production-in-Upcoming-Processing-Campaign-Advances-Additional-Uranium-Ramp-Ups
+  - the reader: wrong: A later page says that it has begun: Energy Fuels' release of 21 December 2026 (investors.energyfuels.com, Australian monazite purchase agreement) speaks of "the current uranium processing campaign initiated in December 2026".
+- the event "The President cut Bears Ears National Monument in Utah by about 1,238,904 acres, naming uranium among the region's resources, and set the excluded lands to open to mining claims 60 days later." is still open as of 2026-07-13: The proclamation set the opening for 60 days after its date; no later primary page on the opening, or on any court challenge, was found.
+  - page: https://www.whitehouse.gov/presidential-actions/2026/07/modifying-the-bears-ears-national-monument/
+  - the reader: wrong: A later page exists: the Native American Rights Fund, counsel to the plaintiffs (narf.org/cases/bears-ears/), says the Hopi Tribe, Pueblo of Zuni and Ute Mountain Ute Tribe sued on 18 November 2026 in the US District Court for the District of Columbia; the 60 days also ran out in September 2026, so a state as of 13 July is out of date.
 
 ## Cells the store has empty
 
@@ -19,20 +43,9 @@
 - **LIS Technologies**: role
 - **Fluxnium**: role
 - event 2026-12-10: The NRC staff's draft environmental impact statement for Orano's Project IKE enrichment plant in Oak Ridge, Tennessee, gives a preliminary recommendation to lic: not read first-hand
-- event 2026-12-07: Centrus Energy said it targets deploying its potential 96 centrifuge cascades at Piketon, Ohio, by 2033, 13 years ahead of prior conceptual estimates.: not read first-hand
-- event 2026-11-30: The NRC licensed Global Laser Enrichment to build and operate the Paducah Laser Enrichment Facility in Kentucky after a 16-month review, the first NRC authoriza: not read first-hand
+- event 2026-11-23: Energy Fuels said it plans to begin a processing campaign at the White Mesa Mill in Utah in December 2026, expected to produce about 1,000,000 pounds of U3O8, f: no present state
 - event 2026-11-12: Oklo signed definitive multi-year contracts to buy from Centrus enough HALEU for up to five Aurora powerhouses, with deliveries from the American Centrifuge Pla: not read first-hand
-- event 2026-11-05: Uranium Energy Corp signed long-term contracts with two US nuclear utilities for 1,100,000 pounds of U3O8 delivered over six years, each delivery priced at the : not read first-hand
-- event 2026-11-02: Urenco USA produced its first commercial cylinder of LEU+ at Eunice, New Mexico, and Urenco said it will begin building a new enrichment plant at the facility i: not read first-hand
-- event 2026-10-29: Centrus shipped the first new centrifuge made at its Oak Ridge, Tennessee plant to Ohio for final assembly, after announcing a USD 560 million investment in the: not read first-hand
-- event 2026-10-19: Centrus Energy said it had acquired Westerman Holdings, an equipment fabricator with facilities in Ohio, Oklahoma and Wyoming, for about USD 116 million, paid w: not read first-hand
-- event 2026-10-19: Amendment to the lease for Piketon between Enrichment Corp. and DOE, expiration fixed at 1 October 2027 (DOE): Centrus's lease of its Piketon, Ohio, enrichment : not read first-hand
-- event 2026-09-28: General Matter filed its first NRC licence application, for a commercial enrichment facility at Paducah, Kentucky, and asked for an accelerated review.: not read first-hand
-- event 2026-09-10: In Situ Recovery Monitoring and Decommissioning Timeliness (proposed rule) (NRC): proposes groundwater protection requirements for uranium in situ recovery site: not read first-hand
-- event 2026-08-12: Orano Enrichment USA LLC; (Project Ike Enrichment Facility); Notice of Receipt of Application for License; Notice of Consideration of Issuance of License; Notic: not read first-hand
-- event 2026-07-30: Crow Butte Resources, Inc.; Crow Butte Project and Marsland Expansion Area; Environmental Assessment and Finding of No Significant Impact (NRC): assesses renewi: not read first-hand
-- event 2026-07: Urenco USA added a fifth cascade of enrichment capacity at its Eunice plant, under a plan to install 700,000 SWU over two years, including three more cascades, : not read first-hand
+- event 2026-08-12: The NRC gave notice that it had received Orano's application to build and operate the Project IKE enrichment facility in Oak Ridge, Tennessee, enriching to at m: no present state
+- event 2026-07-13: The President cut Bears Ears National Monument in Utah by about 1,238,904 acres, naming uranium among the region's resources, and set the excluded lands to open: no present state
 - event 2026-06: Centrus completed the final 900 kilograms of HALEU UF6 under its DOE demonstration contract in mid-June, two weeks ahead of schedule, and said it intends to ope: not read first-hand
-- event 2026-05-26: Louisiana Energy Services, LLC, dba Urenco USA; National Enrichment Facility; Revised Environmental Assessment and Finding of No Significant Impact (NRC): no si: not read first-hand
-- event 2026-04-08: Uranium Energy Corp began production at Burke Hollow in Texas, which it calls the first new US in situ recovery operation in over a decade, after approval by th: not read first-hand
-- event 2026-01-05: DOE awarded task orders totaling USD 2.7 billion for LEU and HALEU enrichment services to three companies, USD 900 million each.: not read first-hand
+- event 2026-03-27: Orano completed its NRC licence application for Project IKE, its USD 5 billion uranium enrichment facility planned in Oak Ridge, Tennessee, by submitting the te: no present state

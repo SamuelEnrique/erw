@@ -12,6 +12,153 @@
  ],
  "events": [
   {
+   "date": "2026-12-17",
+   "what": "Urenco USA announced the startup, on 15 December 2026, of the seventh new cascade at its Eunice, New Mexico, plant; the four cascades started in 2026 added 350,000 SWU, part of a campaign to install 700,000 SWU from 2025 to 2027.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "Urenco USA",
+   "sources": [
+    {
+     "url": "https://www.urenco.com/news/uusa/2026/urenco-usa-expands-us-uranium-enrichment-capacity-by-350000-swu-in-2026",
+     "title": "Urenco USA Expands U.S. Uranium Enrichment Capacity by 350,000 SWU in 2026",
+     "page_age": "",
+     "passages": [
+      "EUNICE, NM - Urenco USA announced today the startup of the seventh cascade of new U.S. uranium enrichment capacity ... The cascade began production on December 15 ... The four cascades that started operating in 2026 added 350,000 separative work units (SWU) of production capacity to the plant. ... current capacity expansion campaign to install 700,000 SWU of new capacity between 2025-2027 through the installation of eight centrifuge cascades"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "EUNICE, NM - Urenco USA announced today the startup of the seventh cascade of new U.S. uranium enrichment capacity ... The cascade began production on December 15 ... The four cascades that started operating in 2026 added 350,000 separative work units (SWU) of production capacity to the plant. ... current capacity expansion campaign to install 700,000 SWU of new capacity between 2025-2027 through the installation of eight centrifuge cascades",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-17",
+    "what": "One cascade of the eight remains, expected to start in the spring of 2027.",
+    "pages": [
+     "https://www.urenco.com/news/uusa/2026/urenco-usa-expands-us-uranium-enrichment-capacity-by-350000-swu-in-2026"
+    ],
+    "said": "through the installation of eight centrifuge cascades to an existing building at the site. Urenco USA expects to install and begin operations of the final cascade in the spring of 2027.",
+    "publisher": "Urenco",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "what": "Orano said it had completed the transfer of 607 acres in Oak Ridge, Tennessee, from the city's Industrial Development Board for its USD 5 billion Project IKE enrichment plant, with operations planned to begin in 2031.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "Orano; Oak Ridge Industrial Development Board",
+   "sources": [
+    {
+     "url": "https://www.orano.group/usa/en/our-news/news-releases/2026/orano-finalizes-land-transfer-in-oak-ridge-tn-for-project-ike-uranium-enrichment-facility",
+     "title": "Orano Finalizes Land Transfer in Oak Ridge, TN, for Project IKE Uranium Enrichment Facility",
+     "page_age": "",
+     "passages": [
+      "Final ownership transfer of the 607-acre parcel from the Oak Ridge Industrial Development Board to Orano USA concludes the agreement signed in March 2026. ... on track for enrichment operations beginning in 2031. ... The $5 billion Project IKE development"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Final ownership transfer of the 607-acre parcel from the Oak Ridge Industrial Development Board to Orano USA concludes the agreement signed in March 2026. ... on track for enrichment operations beginning in 2031. ... The $5 billion Project IKE development",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-17",
+    "what": "Orano owns the parcel.",
+    "pages": [
+     "https://www.orano.group/usa/en/our-news/news-releases/2026/orano-finalizes-land-transfer-in-oak-ridge-tn-for-project-ike-uranium-enrichment-facility"
+    ],
+    "said": "The 607-acre parcel now owned by Orano represents the largest transfer of property by the Department of Energy for reuse by private-sector investment.",
+    "publisher": "Orano USA",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "what": "DISA Uranium said it had raised its private placement to more than USD 150 million, with more than USD 45 million of new commitments from Constellation, two pension funds and the Tribeca Nuclear Energy Opportunities Fund.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "DISA Uranium Corporation; Constellation; Tribeca Nuclear Energy Opportunities Fund",
+   "sources": [
+    {
+     "url": "https://disauranium.com/news/",
+     "title": "DISA Uranium Secures Over US$150 Million, Backed by Constellation and Two Major Pension Funds",
+     "page_age": "",
+     "passages": [
+      "it has upsized its oversubscribed private placement financing to more than US$150 million. The Company secured more than US$45 million in additional investment commitments from Constellation, two major pension funds and Tribeca Nuclear Energy Opportunities Fund (\"Tribeca\"). The initial closing on August 19, 2026, raised US$105 million."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "it has upsized its oversubscribed private placement financing to more than US$150 million. The Company secured more than US$45 million in additional investment commitments from Constellation, two major pension funds and Tribeca Nuclear Energy Opportunities Fund (\"Tribeca\"). The initial closing on August 19, 2026, raised US$105 million.",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-14",
+    "what": "The first USD 105 million closed on 19 August 2026; the page gives the rest as commitments.",
+    "pages": [
+     "https://disauranium.com/news/"
+    ],
+    "said": "The Company secured more than US$45 million in additional investment commitments ... The initial closing on August 19, 2026, raised US$105 million.",
+    "publisher": "DISA Uranium",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
    "date": "2026-12-10",
    "what": "The NRC staff's draft environmental impact statement for Orano's Project IKE enrichment plant in Oak Ridge, Tennessee, gives a preliminary recommendation to license it, after the NRC accepted the application for an accelerated review on 21 May 2026.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
@@ -56,70 +203,252 @@
     "docs/state/c930/reports/uranium_try2.md"
    ],
    "state": {
-    "is": "open",
-    "by": "draft"
+    "is": "still open",
+    "date": "2026-12-10",
+    "what": "The licence is not issued: Orano expects the NRC's accelerated review to conclude in mid-2027.",
+    "pages": [
+     "https://www.orano.group/usa/en/our-news/news-releases/2026/orano-welcomes-nrc-staff-licensing-recommendation-included-in-draft-eis-for-project-ike"
+    ],
+    "said": "The NRC's accelerated licensing review process is expected to conclude in mid-2027.",
+    "publisher": "Orano USA",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-12-07",
    "what": "Centrus Energy said it targets deploying its potential 96 centrifuge cascades at Piketon, Ohio, by 2033, 13 years ahead of prior conceptual estimates.",
-   "kind": "other",
-   "rank": 3,
-   "parties": "Centrus Energy",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "Centrus Energy Corp.",
    "sources": [
     {
      "url": "https://www.centrusenergy.com/news/centrus-accelerates-uranium-enrichment-buildout-targets-deployment-of-cascades-13-years-ahead-of-schedule/",
      "title": "Centrus Accelerates Uranium Enrichment Buildout, Targets Deployment of Cascades 13 Years Ahead of Schedule",
      "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/uranium_try3.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "company release"
+     "passages": [
+      "PIKETON, Ohio, Dec. 7, 2026 ... management will discuss the significantly accelerated timeline for its planned uranium enrichment capacity expansion, targeting a deployment of its potential 96 cascades by 2033, 13 years ahead of prior conceptual estimates."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": false,
-   "from": "docs/state/c930/reports/uranium_try3.md",
-   "said": "Centrus Energy said it targets deploying its potential 96 centrifuge cascades at Piketon, Ohio, by 2033, 13 years ahead of prior conceptual estimates.",
-   "told_in": [
-    "docs/state/c930/reports/uranium_try3.md"
-   ],
+   "read": "2026-12-21",
+   "said": "PIKETON, Ohio, Dec. 7, 2026 ... management will discuss the significantly accelerated timeline for its planned uranium enrichment capacity expansion, targeting a deployment of its potential 96 cascades by 2033, 13 years ahead of prior conceptual estimates.",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
    "state": {
-    "is": "final",
-    "by": "said"
+    "is": "still open",
+    "date": "2026-12-07",
+    "what": "It is a target: Centrus says deploying the 96 cascades is subject to additional investments.",
+    "pages": [
+     "https://www.centrusenergy.com/news/centrus-accelerates-uranium-enrichment-buildout-targets-deployment-of-cascades-13-years-ahead-of-schedule/"
+    ],
+    "said": "Deployment of 96 cascades is subject to additional investments, and - pending further expansion and commitments - deployment beyond an initial 96 cascades is achievable.",
+    "publisher": "Centrus Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "what": "DISA Uranium said it plans to build a uranium processing facility at the Lisbon Valley Mill site in San Juan County, Utah, owned by a BHP subsidiary, and signed a memorandum of understanding with Utah.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "DISA Uranium Corporation; State of Utah; BHP",
+   "sources": [
+    {
+     "url": "https://disauranium.com/news/",
+     "title": "DISA Uranium to Repurpose Lisbon Valley Mill Site for First New U.S. Conventional Uranium Processing Facility In 40+ Years",
+     "page_age": "",
+     "passages": [
+      "Signs Utah MOU to Advance Facility and Mine Waste Cleanup ... today announced that it plans to build its Critical Mineral Recycling Facility at the Lisbon Valley Mill site in San Juan County, Utah. The site is owned by Rio Algom Mining LLC, a BHP subsidiary"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Signs Utah MOU to Advance Facility and Mine Waste Cleanup ... today announced that it plans to build its Critical Mineral Recycling Facility at the Lisbon Valley Mill site in San Juan County, Utah. The site is owned by Rio Algom Mining LLC, a BHP subsidiary",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-03",
+    "what": "It is a plan: DISA is still to assess whether to buy and redevelop the site.",
+    "pages": [
+     "https://disauranium.com/news/"
+    ],
+    "said": "has entered into arrangements with DISA Uranium for DISA to assess a potential acquisition and redevelopment of the site.",
+    "publisher": "DISA Uranium",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "what": "enCore Energy began uranium extraction at Upper Spring Creek in South Texas with oxygen injection into the first wellfield; the loaded resin will be processed into yellowcake at its Rosita plant.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "enCore Energy Corp.",
+   "sources": [
+    {
+     "url": "https://encoreuranium.com/news/encore-energy-commences-initial-uranium-extraction-operations-at-upper-spring-creek/",
+     "title": "enCore Energy Commences Initial Uranium Extraction Operations at Upper Spring Creek",
+     "page_age": "",
+     "passages": [
+      "Water circulation and oxygen injection began in the USC PAA-1 wellfield on December 1, 2026, marking the start of the uranium extraction process at USC. ... Uranium-loaded resin from the Satellite IX Plant will be trucked to the Rosita CPP, where it will be processed into yellowcake."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Water circulation and oxygen injection began in the USC PAA-1 wellfield on December 1, 2026, marking the start of the uranium extraction process at USC. ... Uranium-loaded resin from the Satellite IX Plant will be trucked to the Rosita CPP, where it will be processed into yellowcake.",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-03",
+    "what": "The wellfield runs at reduced flow until the final approval to operate its waste disposal well.",
+    "pages": [
+     "https://encoreuranium.com/news/encore-energy-commences-initial-uranium-extraction-operations-at-upper-spring-creek/"
+    ],
+    "said": "The wellfield is operating at reduced flow rates while the Company awaits final approval to operate its Waste Disposal Well (WDW-467).",
+    "publisher": "enCore Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-11-30",
-   "what": "The NRC licensed Global Laser Enrichment to build and operate the Paducah Laser Enrichment Facility in Kentucky after a 16-month review, the first NRC authorization for a new US enrichment facility in nearly 15 years, GLE says.",
-   "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 3,
-   "parties": "NRC; Global Laser Enrichment",
+   "what": "The NRC issued Global Laser Enrichment a licence to build and operate the Paducah Laser Enrichment Facility in Kentucky after a 16-month review, its first authorization of a new commercial uranium enrichment facility in more than a decade.",
+   "kind": "licence or permit",
+   "rank": 1,
+   "parties": "Global Laser Enrichment; NRC",
    "sources": [
     {
      "url": "https://www.nrc.gov/about-nrc/news-releases/2026/26-085",
      "title": "NRC Licenses World's First Commercial Laser Uranium Enrichment Plant",
      "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/uranium_try2.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "agency or regulator"
+     "passages": [
+      "The Nuclear Regulatory Commission has issued a license to Global Laser Enrichment to build and operate the Paducah Laser Enrichment Facility in McCracken County, Kentucky. The license marks the NRC's first authorization for a new commercial uranium enrichment facility in more than a decade. The agency completed its safety, security and environmental reviews in 16 months"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": true,
-   "from": "docs/state/c930/reports/uranium_try2.md",
-   "said": "The NRC licensed Global Laser Enrichment to build and operate the Paducah Laser Enrichment Facility in Kentucky after a 16-month review, the first NRC authorization for a new US enrichment facility in nearly 15 years, GLE says.",
-   "told_in": [
-    "docs/state/c930/reports/uranium_try2.md"
-   ],
+   "read": "2026-12-21",
+   "said": "The Nuclear Regulatory Commission has issued a license to Global Laser Enrichment to build and operate the Paducah Laser Enrichment Facility in McCracken County, Kentucky. The license marks the NRC's first authorization for a new commercial uranium enrichment facility in more than a decade. The agency completed its safety, security and environmental reviews in 16 months",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
    "state": {
     "is": "final",
-    "by": "authorization"
+    "date": "2026-11-30",
+    "what": "The licence, SNM-7006, is issued.",
+    "pages": [
+     "https://www.nrc.gov/facilities-safety/fuel-cycle-facilities/new-fuel-cycle-facility-licensing/global-laser-enrichment-facility-licensing"
+    ],
+    "said": "Global Laser Enrichment, LLC (GLE), is an NRC licensee under Docket 70-7033 and license SNM-7006 issued on November 30, 2026 (ML26244A041).",
+    "publisher": "NRC",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "what": "Energy Fuels said it plans to begin a processing campaign at the White Mesa Mill in Utah in December 2026, expected to produce about 1,000,000 pounds of U3O8, from its Pinyon Plain mine in Arizona, its La Sal Complex in Utah and other feed.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "Energy Fuels Inc.",
+   "sources": [
+    {
+     "url": "https://investors.energyfuels.com/2026-11-23-Energy-Fuels-Targets-Additional-One-Million-Pounds-of-Low-Cost-U-S-Uranium-Production-in-Upcoming-Processing-Campaign-Advances-Additional-Uranium-Ramp-Ups",
+     "title": "Energy Fuels Targets Additional One Million Pounds of Low-Cost U.S. Uranium Production in Upcoming Processing Campaign",
+     "page_age": "",
+     "passages": [
+      "from uranium ore and mineralized material produced from the Company's Pinyon Plain mine in Arizona and La Sal Complex in Utah, together with other uranium-bearing alternate feed materials. ... Energy Fuels plans to begin the uranium processing campaign at the White Mesa Mill in December 2026, which is anticipated to produce approximately one million (1,000,000) pounds of U3O8."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "from uranium ore and mineralized material produced from the Company's Pinyon Plain mine in Arizona and La Sal Complex in Utah, together with other uranium-bearing alternate feed materials. ... Energy Fuels plans to begin the uranium processing campaign at the White Mesa Mill in December 2026, which is anticipated to produce approximately one million (1,000,000) pounds of U3O8.",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "not known"
    }
   },
   {
@@ -187,349 +516,1023 @@
    ],
    "state": {
     "is": "final",
-    "by": "signed"
+    "date": "2026-11-12",
+    "what": "The contracts are signed; they turn the June 2026 letter of intent into purchase agreements.",
+    "pages": [
+     "https://www.centrusenergy.com/news/oklo-centrus-secure-fuel-supply-for-aurora-powerhouse-deployment-in-ohio/"
+    ],
+    "said": "it has signed multiple definitive, multi-year contracts ... The agreements formalize the June 2026 letter of intent between Oklo and Centrus",
+    "publisher": "Centrus Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-11-05",
-   "what": "Uranium Energy Corp signed long-term contracts with two US nuclear utilities for 1,100,000 pounds of U3O8 delivered over six years, each delivery priced at the prevailing spot price.",
-   "kind": "other",
-   "rank": 3,
+   "what": "Uranium Energy Corp said its subsidiary signed long-term contracts with two US nuclear utilities for 1,100,000 pounds of U3O8 delivered over six years, each delivery priced at the prevailing spot price.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
    "parties": "Uranium Energy Corp",
    "sources": [
     {
      "url": "https://www.uraniumenergy.com/news/releases/2026/index.php?content_id=1143",
      "title": "Uranium Energy Corp Signs Unhedged Long-Term Sales Contracts with Two Prominent U.S. Utilities",
      "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/uranium_try2.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "company release"
+     "passages": [
+      "UEC US Uranium LLC has entered into definitive long-term sales agreements with two prominent U.S. nuclear utilities. The supply contracts cover a total of 1,100,000 pounds of uranium concentrates (U3O8) to be delivered over six years. Each delivery will be priced at prevailing spot market prices"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": false,
-   "from": "docs/state/c930/reports/uranium_try2.md",
-   "said": "Uranium Energy Corp signed long-term contracts with two US nuclear utilities for 1,100,000 pounds of U3O8 delivered over six years, each delivery priced at the prevailing spot price.",
-   "told_in": [
-    "docs/state/c930/reports/uranium_try2.md"
-   ],
+   "read": "2026-12-21",
+   "said": "UEC US Uranium LLC has entered into definitive long-term sales agreements with two prominent U.S. nuclear utilities. The supply contracts cover a total of 1,100,000 pounds of uranium concentrates (U3O8) to be delivered over six years. Each delivery will be priced at prevailing spot market prices",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
    "state": {
     "is": "final",
-    "by": "signed"
+    "date": "2026-11-05",
+    "what": "The contracts are signed, with deliveries of 100,000 pounds a year under each from 2027 and 2028 to 2032.",
+    "pages": [
+     "https://www.uraniumenergy.com/news/releases/2026/index.php?content_id=1143"
+    ],
+    "said": "has entered into definitive long-term sales agreements ... Deliveries under each contract are scheduled at 100,000 pounds per year, from 2027 through 2032 under one contract, and from 2028 through 2032 under the other.",
+    "publisher": "Uranium Energy Corp",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-11-05",
+   "what": "Centrus reported that its DOE waivers from the ban on Russian enriched uranium cover deliveries already committed to US customers through 2027, while its request of 11 December 2024 for imports in 2026 and 2027 for future US sales is pending.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Centrus Energy Corp.; US Department of Energy; TENEX",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+     "title": "Centrus Energy Corp. Form 10-Q for the quarter ended 30 September 2026",
+     "page_age": "",
+     "passages": [
+      "has received waivers allowing importation of LEU from Russia for deliveries already committed by the Company to its (i) U.S. customers in years 2024 through 2027 ... On December 11, 2024, the Company filed a third waiver request application to allow for importation of LEU from Russia in 2026 and 2027 for use in future sales to our U.S. customers. ... It is uncertain whether any waiver would be granted in response to our pending or any potential future applications"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "has received waivers allowing importation of LEU from Russia for deliveries already committed by the Company to its (i) U.S. customers in years 2024 through 2027 ... On December 11, 2024, the Company filed a third waiver request application to allow for importation of LEU from Russia in 2026 and 2027 for use in future sales to our U.S. customers. ... It is uncertain whether any waiver would be granted in response to our pending or any potential future applications",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-05",
+    "what": "The third request is undecided; Centrus says well over half of the LEU it expects to deliver through 2027 came under its Russian supply contract.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm"
+    ],
+    "said": "Through 2027, well over one-half of the LEU that we expect to deliver to customers was sourced under the TENEX Supply Contract. ... It is uncertain whether any waiver would be granted in response to our pending or any potential future applications",
+    "publisher": "Centrus Energy (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-11-02",
-   "what": "Urenco USA produced its first commercial cylinder of LEU+ at Eunice, New Mexico, and Urenco said it will begin building a new enrichment plant at the facility in 2029, adding 2.1 million SWU with initial cascades producing from 2032.",
-   "kind": "other",
-   "rank": 3,
+   "what": "Urenco USA said it had produced its first cylinder of LEU+ at Eunice, New Mexico, and will begin building a new enrichment plant there in 2029, adding 2.1 million SWU with the first cascades producing in 2032.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
    "parties": "Urenco USA",
    "sources": [
     {
      "url": "https://www.urenco.com/news/uusa/2026/urenco-usa-produces-first-commercial-cylinder-of-leu-plus",
      "title": "Urenco USA Produces First Commercial Cylinder of LEU+",
      "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/uranium_try3.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "company release"
+     "passages": [
+      "EUNICE, N.M. - Urenco USA announced today that it has successfully completed production of its first product cylinder of low-enriched uranium plus (LEU+). ... Urenco will begin construction of a new enrichment plant at the facility in 2029 and will install 2.1 million SWU of new enrichment capacity, with the initial cascades starting production in 2032"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
-   "law": true,
-   "from": "docs/state/c930/reports/uranium_try3.md",
-   "said": "Urenco USA produced its first commercial cylinder of LEU+ at Eunice, New Mexico, and Urenco said it will begin building a new enrichment plant at the facility in 2029, adding 2.1 million SWU with initial cascades producing from 2032.",
-   "told_in": [
-    "docs/state/c930/reports/uranium_try3.md",
-    "docs/state/c930/reports/uranium_try2.md"
-   ],
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "EUNICE, N.M. - Urenco USA announced today that it has successfully completed production of its first product cylinder of low-enriched uranium plus (LEU+). ... Urenco will begin construction of a new enrichment plant at the facility in 2029 and will install 2.1 million SWU of new enrichment capacity, with the initial cascades starting production in 2032",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
    "state": {
-    "is": "final",
-    "by": "produced"
+    "is": "still open",
+    "date": "2026-12-17",
+    "what": "The first cylinder is made; the new plant is a plan, which Urenco restated on 17 December 2026 with construction from 2029.",
+    "pages": [
+     "https://www.urenco.com/news/uusa/2026/urenco-usa-expands-us-uranium-enrichment-capacity-by-350000-swu-in-2026"
+    ],
+    "said": "In 2029, Urenco USA will begin construction of a new enrichment plant at the facility and will install 2.1 million SWU of new enrichment capacity, with the initial cascades starting production in 2032 and additional cascades installed through 2036.",
+    "publisher": "Urenco",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-10-29",
-   "what": "Centrus shipped the first new centrifuge made at its Oak Ridge, Tennessee plant to Ohio for final assembly, after announcing a USD 560 million investment in the Oak Ridge plant in January 2026.",
-   "kind": "other",
-   "rank": 3,
-   "parties": "Centrus",
+   "what": "Centrus completed and began shipping the first new centrifuge made at its Oak Ridge, Tennessee, plant to Ohio for final assembly, ahead of its year-end target.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "Centrus Energy Corp.",
    "sources": [
     {
      "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026068047/ex991_firstcentrifuge.htm",
-     "title": "Centrus Begins Shipping Centrifuges to Ohio to Support Major Expansion of Uranium Enrichment Capacity (Exhibit 99.1 to Form 8-K)",
+     "title": "Centrus Begins Shipping Centrifuges to Ohio to Support Major Expansion of Uranium Enrichment Capacity",
      "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/uranium_try2.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "SEC filing"
+     "passages": [
+      "Centrus Energy's (NYSE: LEU) Oak Ridge manufacturing plant has completed and is shipping the first new centrifuge today ... completed centrifuges manufactured in Tennessee will be shipped to Ohio for final assembly ... Both milestones were achieved ahead of Centrus' previously-announced year-end target."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": false,
-   "from": "docs/state/c930/reports/uranium_try2.md",
-   "said": "Centrus shipped the first new centrifuge made at its Oak Ridge, Tennessee plant to Ohio for final assembly, after announcing a USD 560 million investment in the Oak Ridge plant in January 2026.",
-   "told_in": [
-    "docs/state/c930/reports/uranium_try2.md"
-   ],
+   "read": "2026-12-21",
+   "said": "Centrus Energy's (NYSE: LEU) Oak Ridge manufacturing plant has completed and is shipping the first new centrifuge today ... completed centrifuges manufactured in Tennessee will be shipped to Ohio for final assembly ... Both milestones were achieved ahead of Centrus' previously-announced year-end target.",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
    "state": {
     "is": "final",
-    "by": "shipped"
+    "date": "2026-10-29",
+    "what": "The shipment is made; the first new capacity in Ohio is expected online in 2029.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1065059/000162828026068047/ex991_firstcentrifuge.htm"
+    ],
+    "said": "is shipping the first new centrifuge today ... with the first new capacity expected to come online in Ohio in 2029 as previously announced.",
+    "publisher": "Centrus Energy (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-10-23",
+   "what": "Global Laser Enrichment said the NRC had issued the final environmental impact statement for its planned Paducah laser enrichment plant in Kentucky, which recommends issuing the licence.",
+   "kind": "licence or permit",
+   "rank": 3,
+   "parties": "Global Laser Enrichment; NRC",
+   "sources": [
+    {
+     "url": "https://www.gle-us.com/news/nrc-issues-final-environmental-impact-statement-for-the-paducah-laser-enrichment-facility/",
+     "title": "NRC Issues Final Environmental Impact Statement for the Paducah Laser Enrichment Facility",
+     "page_age": "",
+     "passages": [
+      "has issued the Final Environmental Impact Statement (FEIS) for GLE's planned Paducah Laser Enrichment Facility (PLEF) in Paducah, Kentucky ... The FEIS recommends that the NRC issue the license to construct and operate the proposed enrichment facility to GLE."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "has issued the Final Environmental Impact Statement (FEIS) for GLE's planned Paducah Laser Enrichment Facility (PLEF) in Paducah, Kentucky ... The FEIS recommends that the NRC issue the license to construct and operate the proposed enrichment facility to GLE.",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-30",
+    "what": "The NRC issued the licence.",
+    "pages": [
+     "https://www.nrc.gov/about-nrc/news-releases/2026/26-085"
+    ],
+    "said": "The Nuclear Regulatory Commission has issued a license to Global Laser Enrichment to build and operate the Paducah Laser Enrichment Facility in McCracken County, Kentucky.",
+    "publisher": "NRC",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-10-19",
-   "what": "Centrus Energy said it had acquired Westerman Holdings, an equipment fabricator with facilities in Ohio, Oklahoma and Wyoming, for about USD 116 million, paid with about USD 95 million of cash on hand and USD 21 million of equity.",
+   "what": "Centrus Energy said it had acquired Westerman Holdings, a maker of centrifuge casings and UF6 cylinders with facilities in Ohio, Oklahoma and Wyoming, for about USD 116 million, paid with about USD 95 million of cash on hand and USD 21 million of equity.",
    "kind": "acquisition or merger",
-   "rank": 3,
-   "parties": "Centrus Energy; Westerman Holdings",
+   "rank": 2,
+   "parties": "Centrus Energy Corp.; Westerman Holdings, LLC",
    "sources": [
     {
      "url": "https://www.centrusenergy.com/news/centrus-acquires-westerman-holdings-llc-bringing-a-key-supplier-in-house-and-diversifying-its-manufacturing-capacity/",
      "title": "Centrus Acquires Westerman Holdings, LLC, Bringing a Key Supplier In-House and Diversifying Its Manufacturing Capacity",
      "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/uranium_try3.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "company release"
+     "passages": [
+      "it has acquired Westerman Holdings, LLC (\"Westerman\"), one of Centrus' largest and most diversified suppliers, for approximately $116 million, funded through a combination of approximately $95 million cash on hand and $21 million of equity. ... Westerman is an existing manufacturer for centrifuge casings ... four world-class facilities in Ohio, Oklahoma, and Wyoming ... nuclear-grade products including UF6 cylinders."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": false,
-   "from": "docs/state/c930/reports/uranium_try3.md",
-   "said": "Centrus Energy said it had acquired Westerman Holdings, an equipment fabricator with facilities in Ohio, Oklahoma and Wyoming, for about USD 116 million, paid with about USD 95 million of cash on hand and USD 21 million of equity.",
-   "told_in": [
-    "docs/state/c930/reports/uranium_try3.md"
-   ],
+   "read": "2026-12-21",
+   "said": "it has acquired Westerman Holdings, LLC (\"Westerman\"), one of Centrus' largest and most diversified suppliers, for approximately $116 million, funded through a combination of approximately $95 million cash on hand and $21 million of equity. ... Westerman is an existing manufacturer for centrifuge casings ... four world-class facilities in Ohio, Oklahoma, and Wyoming ... nuclear-grade products including UF6 cylinders.",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
    "state": {
     "is": "final",
-    "by": "acquired"
+    "date": "2026-10-19",
+    "what": "The purchase closed; Westerman is a subsidiary of Centrus.",
+    "pages": [
+     "https://www.centrusenergy.com/news/centrus-acquires-westerman-holdings-llc-bringing-a-key-supplier-in-house-and-diversifying-its-manufacturing-capacity/"
+    ],
+    "said": "Centrus acquired all of Westerman's business lines and Westerman has become a subsidiary within Centrus.",
+    "publisher": "Centrus Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-10-19",
-   "what": "Amendment to the lease for Piketon between Enrichment Corp. and DOE, expiration fixed at 1 October 2027 (DOE): Centrus's lease of its Piketon, Ohio, enrichment site now ends 1 October 2027.",
-   "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 3,
-   "parties": "DOE; Centrus Energy",
+   "what": "Centrus's subsidiary Enrichment Corp. and DOE amended the lease for the Piketon, Ohio, enrichment site, fixing its expiration at 1 October 2027 and permitting continued use of the demonstration cascade.",
+   "kind": "other",
+   "rank": 1,
+   "parties": "Centrus Energy Corp.; US Department of Energy",
    "sources": [
     {
      "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
-     "title": "Amendment to the lease for Piketon between Enrichment Corp. and DOE, expiration fixed at 1 October 2027",
+     "title": "Centrus Energy Corp. Form 10-Q for the quarter ended 30 September 2026",
      "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/uranium_try3.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "SEC filing"
+     "passages": [
+      "on October 19, 2026, Enrichment Corp. and DOE entered into an amendment to the lease for Piketon. Pursuant to the amendment, the expiration date of the lease was fixed at October 1, 2027, and DOE expressly permitted continued use of the demonstration cascade."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
-   "law": true,
-   "from": "docs/state/c930/reports/uranium_try3.md",
-   "said": "2026-10-19 DOE: Amendment to the lease for Piketon between Enrichment Corp. and DOE, expiration fixed at 1 October 2027 | why: Centrus's lease of its Piketon, Ohio, enrichment site now ends 1 October 2027",
-   "told_in": [
-    "docs/state/c930/reports/uranium_try3.md"
-   ],
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "on October 19, 2026, Enrichment Corp. and DOE entered into an amendment to the lease for Piketon. Pursuant to the amendment, the expiration date of the lease was fixed at October 1, 2027, and DOE expressly permitted continued use of the demonstration cascade.",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
    "state": {
-    "is": "final",
-    "by": "Amendment to"
+    "is": "still open",
+    "date": "2026-11-05",
+    "what": "A long-term extension is not signed: DOE has said it will work to complete one before 31 December 2026 but is under no obligation to do so.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm"
+    ],
+    "said": "The DOE has indicated that it will work diligently with the Company to complete a long-term extension of the lease for Piketon before December 31, 2026. However, the DOE is under no obligation to do so",
+    "publisher": "Centrus Energy (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-09-28",
-   "what": "General Matter filed its first NRC licence application, for a commercial enrichment facility at Paducah, Kentucky, and asked for an accelerated review.",
-   "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 3,
-   "parties": "General Matter",
+   "what": "General Matter said it had submitted its first NRC licence application, under 10 CFR Part 70 for a commercial enrichment facility at Paducah, Kentucky, and asked for an accelerated review.",
+   "kind": "licence or permit",
+   "rank": 1,
+   "parties": "General Matter; NRC",
    "sources": [
     {
      "url": "https://www.generalmatter.com/news/submitted-our-first-nrc-license",
      "title": "Filed: NRC License Application",
      "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/uranium_try3.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "company release"
+     "passages": [
+      "General Matter has submitted our first license application to the U.S. Nuclear Regulatory Commission ... This first license application was filed under 10 CFR Part 70, the standard federal process for uranium enrichment licenses, to produce special nuclear material at our facility in Paducah, Kentucky. ... the NRC's efforts to modernize licensing processes enabled us to request an accelerated review"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": true,
-   "from": "docs/state/c930/reports/uranium_try3.md",
-   "said": "General Matter filed its first NRC licence application, for a commercial enrichment facility at Paducah, Kentucky, and asked for an accelerated review.",
-   "told_in": [
-    "docs/state/c930/reports/uranium_try3.md",
-    "docs/state/c930/reports/uranium_try2.md"
-   ],
+   "read": "2026-12-21",
+   "said": "General Matter has submitted our first license application to the U.S. Nuclear Regulatory Commission ... This first license application was filed under 10 CFR Part 70, the standard federal process for uranium enrichment licenses, to produce special nuclear material at our facility in Paducah, Kentucky. ... the NRC's efforts to modernize licensing processes enabled us to request an accelerated review",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
    "state": {
-    "is": "open",
-    "by": "filed"
+    "is": "still open",
+    "date": "2026-09-28",
+    "what": "The application is with the NRC; General Matter intends to submit an amendment to produce HALEU in 2027.",
+    "pages": [
+     "https://www.generalmatter.com/news/submitted-our-first-nrc-license"
+    ],
+    "said": "the NRC will publish additional data in the coming months and request feedback from the public. ... Next year, we intend to submit an amendment to produce High-Assay Low-Enriched Uranium (HALEU).",
+    "publisher": "General Matter",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-09-10",
-   "what": "In Situ Recovery Monitoring and Decommissioning Timeliness (proposed rule) (NRC): proposes groundwater protection requirements for uranium in situ recovery sites and flexible decommissioning timing.",
-   "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 3,
-   "parties": "NRC",
+   "what": "The NRC proposed a rule that would set groundwater protection requirements for uranium in situ recovery facilities and give licensees more flexibility to delay the start of decommissioning.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "US Nuclear Regulatory Commission",
    "sources": [
     {
-     "url": "https://www.federalregister.gov/documents/2026/09/10/2026-18504/in-situ-recovery-monitoring-and-decommissioning-timeliness",
-     "title": "In Situ Recovery Monitoring and Decommissioning Timeliness (proposed rule)",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/uranium_try3.md; its passage is not held here",
-     "retrieved": "",
-     "primary": "agency or regulator"
-    },
-    {
      "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-10/html/2026-18504.htm",
-     "title": "In Situ Recovery Monitoring and Decommissioning Timeliness (proposed rule)",
+     "title": "In Situ Recovery Monitoring and Decommissioning Timeliness; Proposed Rule",
      "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/uranium_try2.md; its passage is not held here",
-     "retrieved": "",
-     "primary": "agency or regulator"
+     "passages": [
+      "issuing risk-informed requirements for groundwater protection at uranium in situ recovery (ISR) facilities. ... NRC proposes to amend its regulations that govern decommissioning timeliness for all licensees to provide additional flexibility for licensees to delay the initiation of decommissioning activities in situations where safety would not be impacted."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": true,
-   "from": "docs/state/c930/reports/uranium_try3.md",
-   "said": "2026-09-10 NRC: In Situ Recovery Monitoring and Decommissioning Timeliness (proposed rule) | why: proposes groundwater protection requirements for uranium in situ recovery sites and flexible decommissioning timing",
-   "told_in": [
-    "docs/state/c930/reports/uranium_try3.md",
-    "docs/state/c930/reports/uranium_try2.md"
-   ],
+   "read": "2026-12-21",
+   "said": "issuing risk-informed requirements for groundwater protection at uranium in situ recovery (ISR) facilities. ... NRC proposes to amend its regulations that govern decommissioning timeliness for all licensees to provide additional flexibility for licensees to delay the initiation of decommissioning activities in situations where safety would not be impacted.",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
    "state": {
-    "is": "open",
-    "by": "(proposed rule)"
+    "is": "still open",
+    "date": "2026-09-10",
+    "what": "It is a proposed rule, with comments due by 13 October 2026.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-09-10/html/2026-18504.htm"
+    ],
+    "said": "ACTION: Proposed rule and draft guidance; request for comment. ... Comments must be submitted electronically using https://www.regulations.gov no later than 11:59 p.m. eastern time on October 13, 2026.",
+    "publisher": "Federal Register (NRC)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-09-09",
+   "what": "Centrus priced an underwritten public offering of Class A stock, pre-funded warrants and common warrants at USD 199.64 a share with warrants, for gross proceeds of about USD 500 million.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Centrus Energy Corp.; Guggenheim Securities; Barclays",
+   "sources": [
+    {
+     "url": "https://www.centrusenergy.com/news/centrus-announces-pricing-of-500-million-underwritten-public-offering-of-class-a-common-stock-and-warrants/",
+     "title": "Centrus Announces Pricing of $500 Million Underwritten Public Offering of Class A Common Stock and Warrants",
+     "page_age": "",
+     "passages": [
+      "The offering is priced at a combined public offering price of $199.64 per share of Class A Common Stock and accompanying Common Warrants ... The gross proceeds from the offering are expected to be approximately $500 million"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "The offering is priced at a combined public offering price of $199.64 per share of Class A Common Stock and accompanying Common Warrants ... The gross proceeds from the offering are expected to be approximately $500 million",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-30",
+    "what": "The securities were sold; none of the warrants had been exercised by 30 September 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm"
+    ],
+    "said": "The Company received gross proceeds of approximately $500.0 million related to this sale ... As of September 30, 2026, none of the pre-funded or common warrants have been exercised.",
+    "publisher": "Centrus Energy (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-09-09",
+   "what": "Centrus and Radiant announced a definitive multi-year contract to supply HALEU for multiple Kaleidos microreactors, with deliveries before the end of the decade and prepayments by Radiant.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 3,
+   "parties": "Centrus Energy Corp.; Radiant",
+   "sources": [
+    {
+     "url": "https://www.centrusenergy.com/news/centrus-and-radiant-announce-long-term-partnership-for-domestic-haleu-to-supply-kaleidos-microreactors/",
+     "title": "Centrus and Radiant Announce Long-Term Partnership for Domestic HALEU to Supply Kaleidos Microreactors",
+     "page_age": "",
+     "passages": [
+      "today announced a definitive multi-year contract to supply high-assay, low-enriched uranium (HALEU) fuel needed to deploy multiple Kaleidos microreactors. Under the agreement, Centrus will begin delivering HALEU before the end of the decade ... The agreement includes Radiant prepayments to Centrus"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "today announced a definitive multi-year contract to supply high-assay, low-enriched uranium (HALEU) fuel needed to deploy multiple Kaleidos microreactors. Under the agreement, Centrus will begin delivering HALEU before the end of the decade ... The agreement includes Radiant prepayments to Centrus",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-09",
+    "what": "The contract is signed.",
+    "pages": [
+     "https://www.centrusenergy.com/news/centrus-and-radiant-announce-long-term-partnership-for-domestic-haleu-to-supply-kaleidos-microreactors/"
+    ],
+    "said": "today announced a definitive multi-year contract to supply high-assay, low-enriched uranium (HALEU) fuel needed to deploy multiple Kaleidos microreactors. Under the agreement, Centrus will begin delivering HALEU before the end of the decade ... The agreement includes Radiant prepayments to Centrus",
+    "publisher": "Centrus Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-09",
+   "what": "Global Laser Enrichment and Cameco executed an offtake agreement under which Cameco will buy all of GLE's future production at market pricing, GLE's majority owner Silex says.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "Global Laser Enrichment; Cameco; Silex Systems",
+   "sources": [
+    {
+     "url": "https://clients3.weblink.com.au/pdf/SLX/03149163.pdf",
+     "title": "Silex Systems Limited 2026 Annual General Meeting",
+     "page_age": "",
+     "passages": [
+      "Offtake Agreement for all of GLE's future production executed by GLE and Cameco in September ... 2026 - GLE's products purchased by Cameco at market pricing, underpinning future FID"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Offtake Agreement for all of GLE's future production executed by GLE and Cameco in September ... 2026 - GLE's products purchased by Cameco at market pricing, underpinning future FID",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10-16",
+    "what": "The agreement is executed; it is to underpin a future final investment decision by GLE.",
+    "pages": [
+     "https://clients3.weblink.com.au/pdf/SLX/03149163.pdf"
+    ],
+    "said": "Offtake Agreement for all of GLE's future production executed by GLE and Cameco in September ... underpinning future FID",
+    "publisher": "Silex Systems",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-09",
+   "what": "Solstice Advanced Materials said it had reached an agreement in principle on a global settlement of all litigation over its Metropolis, Illinois, uranium conversion plant.",
+   "kind": "other",
+   "rank": 2,
+   "parties": "Solstice Advanced Materials; City of Metropolis; Massac County",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2064953/000206495326000100/sols-20260930.htm",
+     "title": "Solstice Advanced Materials Form 10-Q for the quarter ended 30 September 2026",
+     "page_age": "",
+     "passages": [
+      "its uranium conversion facility in Metropolis ... In September 2026, the Company announced that it had reached an agreement in principle with plaintiffs representing individual and putative class members, the City of Metropolis, Illinois, and Massac County, Illinois, on a global settlement of all litigation relating to the Metropolis facility"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "its uranium conversion facility in Metropolis ... In September 2026, the Company announced that it had reached an agreement in principle with plaintiffs representing individual and putative class members, the City of Metropolis, Illinois, and Massac County, Illinois, on a global settlement of all litigation relating to the Metropolis facility",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11",
+    "what": "The settlement needs a final agreement and the court's approval.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2064953/000206495326000100/sols-20260930.htm"
+    ],
+    "said": "which agreement in principle is subject to a final settlement agreement and review and approval by the court and other stakeholders.",
+    "publisher": "Solstice Advanced Materials (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-08-19",
+   "what": "Ur-Energy made the first shipment of uranium from its Shirley Basin mine in Wyoming, its second in situ recovery operation, with licensed capacity of up to 2.0 million pounds of U3O8 equivalent, to its Lost Creek processing plant.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "Ur-Energy Inc.",
+   "sources": [
+    {
+     "url": "https://www.ur-energy.com/news-media/press-releases/detail/410/ur-energy-announces-first-shipment-of-uranium-from-shirley",
+     "title": "Ur-Energy Announces First Shipment of Uranium from Shirley Basin Mine, Wyoming",
+     "page_age": "",
+     "passages": [
+      "on August 19, 2026, it made the first shipment of uranium from its Shirley Basin mine to its Lost Creek processing plant in Wyoming. ... With licensed wellfield and toll processing capacity of up to 2.0 million pounds of U3O8 equivalent, Ur-Energy's Shirley Basin mine is the Company's second uranium in-situ recovery (\"ISR\") operation in Wyoming."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "on August 19, 2026, it made the first shipment of uranium from its Shirley Basin mine to its Lost Creek processing plant in Wyoming. ... With licensed wellfield and toll processing capacity of up to 2.0 million pounds of U3O8 equivalent, Ur-Energy's Shirley Basin mine is the Company's second uranium in-situ recovery (\"ISR\") operation in Wyoming.",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-09",
+    "what": "Ur-Energy reported that the mine had begun its ramp up towards commercial production.",
+    "pages": [
+     "https://www.ur-energy.com/news-media/press-releases/detail/414/ur-energy-reports-third-quarter-2026-results"
+    ],
+    "said": "Launched Full Operations and Began Ramp Up at Shirley Basin: Made first shipments of U₃O₈ captured at Shirley Basin; commenced ramp up towards commercial production.",
+    "publisher": "Ur-Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-08-12",
-   "what": "Orano Enrichment USA LLC; (Project Ike Enrichment Facility); Notice of Receipt of Application for License; Notice of Consideration of Issuance of License; Notice of Hearing and Commission Order; Opportunity To Request a Contested Hearing; and Order Imposing Procedures for Access to Sensitive Unclassified Non-Safeguards Information and Safeguards Information for Contention Preparation (NRC): offers a contested hearing and sets information-access procedures for Orano's Oak Ridge enrichment licence.",
-   "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 3,
-   "parties": "NRC; Orano",
+   "what": "The NRC gave notice that it had received Orano's application to build and operate the Project IKE enrichment facility in Oak Ridge, Tennessee, enriching to at most 8 percent uranium-235, and offered an opportunity to request a contested hearing.",
+   "kind": "licence or permit",
+   "rank": 2,
+   "parties": "Orano Enrichment USA LLC; NRC",
    "sources": [
-    {
-     "url": "https://www.federalregister.gov/documents/2026/08/12/2026-16372/orano-enrichment-usa-llc-project-ike-enrichment-facility-notice-of-receipt-of-application-for",
-     "title": "Orano Enrichment USA LLC; (Project Ike Enrichment Facility); Notice of Receipt of Application for License; Notice of Consideration of Issuance of License; Notice of Hearing and Commission Order; Opportunity To Request a Contested Hearing; and Order Imposing Procedures for Access to Sensitive Unclassified Non-Safeguards Information and Safeguards Information for Contention Preparation",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/uranium_try3.md; its passage is not held here",
-     "retrieved": "",
-     "primary": "agency or regulator"
-    },
     {
      "url": "https://www.govinfo.gov/content/pkg/FR-2026-08-12/html/2026-16372.htm",
-     "title": "Orano Enrichment USA LLC; (Project Ike Enrichment Facility); Notice of Receipt of Application for License; Notice of Consideration of Issuance of License; Notice of Hearing and Commission Order",
+     "title": "Orano Enrichment USA LLC; (Project Ike Enrichment Facility); Notice of Receipt of Application for License",
      "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/uranium_try2.md; its passage is not held here",
-     "retrieved": "",
-     "primary": "agency or regulator"
+     "passages": [
+      "Notice of Receipt of Application for License; Notice of Consideration of Issuance of License; Notice of Hearing and Commission Order; Opportunity To Request a Contested Hearing ... for the purpose of constructing and operating the Project IKE Enrichment Facility in Oak Ridge, Tennessee. ... enrich natural-grade UF6 to a maximum of 8-weight percent uranium-235."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": true,
-   "from": "docs/state/c930/reports/uranium_try3.md",
-   "said": "2026-08-12 NRC: Orano Enrichment USA LLC; (Project Ike Enrichment Facility); Notice of Receipt of Application for License; Notice of Consideration of Issuance of License; Notice of Hearing and Commission Order; Opportunity To Request a Contested Hearing; and Order Imposing Procedures for Access to Sensitive Unclassified Non-Safeguards Information and Safeguards Information for Contention Preparation | why: offers a contested hearing and sets information-access procedures for Orano's Oak Ridge enrichment licence",
-   "told_in": [
-    "docs/state/c930/reports/uranium_try3.md",
-    "docs/state/c930/reports/uranium_try2.md"
-   ],
-   "state": {
-    "is": "followed",
-    "date": "2026-12-10",
-    "what": "The NRC staff's draft environmental impact statement for Orano's Project IKE enrichment plant in Oak Ridge, Tennessee, gives a preliminary recommendation to license it, after the NRC accepted the application for an accelerated review on 21 May 2026.",
-    "from": "docs/state/c930/reports/uranium_try2.md",
-    "said": "The NRC staff's draft environmental impact statement for Orano's Project IKE enrichment plant in Oak Ridge, Tennessee, gives a preliminary recommendation to license it, after the NRC accepted the application for an accelerated review on 21 May 2026.",
-    "told_in": [
-     "docs/state/c930/reports/uranium_try2.md"
-    ],
-    "pages": [
-     "https://www.orano.group/usa/en/our-news/news-releases/2026",
-     "https://www.nrc.gov/about-nrc/news-releases/2026",
-     "https://www.orano.group/usa/en/our-portfolio-expertise/project-ike-enrichment"
-    ]
-   }
-  },
-  {
-   "date": "2026-07-30",
-   "what": "Crow Butte Resources, Inc.; Crow Butte Project and Marsland Expansion Area; Environmental Assessment and Finding of No Significant Impact (NRC): assesses renewing Crow Butte's in situ uranium license for 20 years, with a Marsland satellite.",
-   "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 3,
-   "parties": "NRC",
-   "sources": [
-    {
-     "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-30/html/2026-15338.htm",
-     "title": "Crow Butte Resources, Inc.; Crow Butte Project and Marsland Expansion Area; Environmental Assessment and Finding of No Significant Impact",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/uranium_try2.md; its passage is not held here",
-     "retrieved": "",
-     "primary": "agency or regulator"
-    }
-   ],
-   "found_by": "chain 950, from the documents chain 930 stored",
-   "lead": "",
-   "day": "2026-12-18",
-   "law": true,
-   "from": "docs/state/c930/reports/uranium_try2.md",
-   "said": "2026-07-30 NRC: Crow Butte Resources, Inc.; Crow Butte Project and Marsland Expansion Area; Environmental Assessment and Finding of No Significant Impact | why: assesses renewing Crow Butte's in situ uranium license for 20 years, with a Marsland satellite",
-   "told_in": [
-    "docs/state/c930/reports/uranium_try2.md"
-   ],
+   "read": "2026-12-21",
+   "said": "Notice of Receipt of Application for License; Notice of Consideration of Issuance of License; Notice of Hearing and Commission Order; Opportunity To Request a Contested Hearing ... for the purpose of constructing and operating the Project IKE Enrichment Facility in Oak Ridge, Tennessee. ... enrich natural-grade UF6 to a maximum of 8-weight percent uranium-235.",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
    "state": {
     "is": "not known"
    }
   },
   {
-   "date": "2026-07",
-   "what": "Urenco USA added a fifth cascade of enrichment capacity at its Eunice plant, under a plan to install 700,000 SWU over two years, including three more cascades, by early 2027.",
-   "kind": "other",
-   "rank": 3,
-   "parties": "Urenco USA",
+   "date": "2026-08-06",
+   "what": "Centrus and X-energy announced a definitive contract for LEU and HALEU enrichment for X-energy's first Xe-100 reactors and TRISO-X fuel, with X-energy prepaying Centrus.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "parties": "Centrus Energy Corp.; X-energy",
    "sources": [
     {
-     "url": "https://www.ans.org/news/2026-07-06/article-8180/doe-contract-boosts-centruss-haleu-goals-as-urenco-continues-leu-expansion/",
-     "title": "DOE contract boosts Centrus’s HALEU goals as Urenco continues LEU expansion (ANS Nuclear Newswire)",
+     "url": "https://www.centrusenergy.com/news/centrus-energy-signs-leu-and-haleu-supply-agreement-with-x-energy/",
+     "title": "Centrus Energy Signs LEU and HALEU Supply Agreement with X-energy",
      "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/uranium_try2.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "trade or business press"
+     "passages": [
+      "a signed definitive contract for Centrus to provide X-energy with enrichment services for Low-Enriched Uranium (\"LEU\") and High-Assay, Low-Enriched Uranium (\"HALEU\") with quantities that are expected to support X-energy's initial Xe-100 small modular reactors and TRISO-X fuel deployments. Under the contract, X-energy will provide prepayments to Centrus"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": false,
-   "from": "docs/state/c930/reports/uranium_try2.md",
-   "said": "Urenco USA added a fifth cascade of enrichment capacity at its Eunice plant, under a plan to install 700,000 SWU over two years, including three more cascades, by early 2027.",
-   "told_in": [
-    "docs/state/c930/reports/uranium_try2.md"
-   ],
+   "read": "2026-12-21",
+   "said": "a signed definitive contract for Centrus to provide X-energy with enrichment services for Low-Enriched Uranium (\"LEU\") and High-Assay, Low-Enriched Uranium (\"HALEU\") with quantities that are expected to support X-energy's initial Xe-100 small modular reactors and TRISO-X fuel deployments. Under the contract, X-energy will provide prepayments to Centrus",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
    "state": {
-    "is": "open",
-    "by": "plan to"
+    "is": "final",
+    "date": "2026-08-06",
+    "what": "The contract is signed.",
+    "pages": [
+     "https://www.centrusenergy.com/news/centrus-energy-signs-leu-and-haleu-supply-agreement-with-x-energy/"
+    ],
+    "said": "a signed definitive contract for Centrus to provide X-energy with enrichment services for Low-Enriched Uranium (\"LEU\") and High-Assay, Low-Enriched Uranium (\"HALEU\") with quantities that are expected to support X-energy's initial Xe-100 small modular reactors and TRISO-X fuel deployments. Under the contract, X-energy will provide prepayments to Centrus",
+    "publisher": "Centrus Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-07-30",
+   "what": "The NRC issued an environmental assessment and a finding of no significant impact for renewing Crow Butte Resources' in situ uranium recovery licence in Nebraska for 20 years, with a satellite facility at the Marsland Expansion Area.",
+   "kind": "licence or permit",
+   "rank": 2,
+   "parties": "Crow Butte Resources; NRC",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-30/html/2026-15338.htm",
+     "title": "Crow Butte Resources, Inc.; Crow Butte Project and Marsland Expansion Area; Environmental Assessment and Finding of No Significant Impact",
+     "page_age": "",
+     "passages": [
+      "is considering renewal of Crow Butte Resources, Inc.'s (CBR or the licensee), source and byproduct materials license SUA-1534 for continued in situ recovery (ISR) of uranium at the Crow Butte Project and for construction and operation of a satellite facility and support operations at the Marsland Expansion Area in Crawford, Nebraska, for an additional 20 years. The NRC staff is issuing an environmental assessment (EA) and finding of no significant impact (FONSI)."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "is considering renewal of Crow Butte Resources, Inc.'s (CBR or the licensee), source and byproduct materials license SUA-1534 for continued in situ recovery (ISR) of uranium at the Crow Butte Project and for construction and operation of a satellite facility and support operations at the Marsland Expansion Area in Crawford, Nebraska, for an additional 20 years. The NRC staff is issuing an environmental assessment (EA) and finding of no significant impact (FONSI).",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-10-29",
+    "what": "The NRC's page on the site, last updated on 29 October 2026, still lists the licence renewal among pending actions.",
+    "pages": [
+     "https://www.nrc.gov/facilities-safety/facility-finder/materials/uranium/licensed-facilities/crow-butte"
+    ],
+    "said": "Pending Licensing Actions: License Renewal Application Accepted July 31, 2025 ... Page Last Reviewed/Updated Thursday, October 29, 2026",
+    "publisher": "NRC",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-07-29",
+   "what": "EIA reported that US reactor owners bought 13 million SWU of enrichment in 2025 at an average USD 108.70 per SWU, up 11% from 2024, with 23% of it of US origin, and 46.9 million pounds of U3O8 equivalent at USD 58.46 a pound.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/uranium/marketing/",
+     "title": "Uranium Marketing Annual Report",
+     "page_age": "",
+     "passages": [
+      "Release Date: July 29, 2026 ... purchased a total of 46.9 million pounds U3O8e (equivalenta) of deliveries from U.S. suppliers and foreign suppliers during 2025 at a weighted-average price of $58.46 per pound U3O8e. ... The average price paid by the COOs for the 13 million SWU was $108.70 per SWU in 2025, up 11% from the $97.66 per SWU paid in 2024. In 2025, the U.S.-origin SWU share was 23%"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Release Date: July 29, 2026 ... purchased a total of 46.9 million pounds U3O8e (equivalenta) of deliveries from U.S. suppliers and foreign suppliers during 2025 at a weighted-average price of $58.46 per pound U3O8e. ... The average price paid by the COOs for the 13 million SWU was $108.70 per SWU in 2025, up 11% from the $97.66 per SWU paid in 2024. In 2025, the U.S.-origin SWU share was 23%",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-08-13",
+    "what": "EIA re-released the report with a revision notice.",
+    "pages": [
+     "https://www.eia.gov/uranium/marketing/"
+    ],
+    "said": "Re-release date August 13, 2026 (Revision Notice)",
+    "publisher": "EIA",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-07-13",
+   "what": "The President cut Bears Ears National Monument in Utah by about 1,238,904 acres, naming uranium among the region's resources, and set the excluded lands to open to mining claims 60 days later.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "The White House; Bureau of Land Management",
+   "sources": [
+    {
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/07/modifying-the-bears-ears-national-monument/",
+     "title": "Modifying the Bears Ears National Monument",
+     "page_age": "",
+     "passages": [
+      "critical minerals such as silver, copper, molybdenum, lead, uranium, vanadium, and zinc ... exclude from its reservation approximately 1,238,904 acres of land ... on the date that is 60 days after the date of this proclamation ... the public and National Forest System lands excluded from the Monument reservation shall be open to: ... location, entry, and patent under the mining laws."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "critical minerals such as silver, copper, molybdenum, lead, uranium, vanadium, and zinc ... exclude from its reservation approximately 1,238,904 acres of land ... on the date that is 60 days after the date of this proclamation ... the public and National Forest System lands excluded from the Monument reservation shall be open to: ... location, entry, and patent under the mining laws.",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "not known"
+   }
+  },
+  {
+   "date": "2026-07-01",
+   "what": "Centrus signed the DOE contract for its USD 900 million award to deploy commercial-scale HALEU production at Piketon, Ohio, worth up to USD 1.07 billion with DOE's options to buy up to USD 170 million of HALEU.",
+   "kind": "loan, guarantee, award or programme",
+   "rank": 1,
+   "parties": "Centrus Energy Corp.; US Department of Energy",
+   "sources": [
+    {
+     "url": "https://www.centrusenergy.com/news/centrus-signs-contract-with-department-of-energy-for-900-million-award-intends-to-transition-haleu-production-cascade-to-commercial-operation/",
+     "title": "Centrus Signs Contract with Department of Energy for $900 Million Award; Intends to Transition HALEU Production Cascade to Commercial Operation",
+     "page_age": "",
+     "passages": [
+      "has signed a contract to finalize the terms of the competitively-awarded, $900 million task order ... calls for Centrus to deploy commercial-scale HALEU production capacity in Piketon. It also includes options, at the Department's discretion, for up to $170 million in HALEU purchases for Departmental missions, the total contract value with all options included is $1.07 billion."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "has signed a contract to finalize the terms of the competitively-awarded, $900 million task order ... calls for Centrus to deploy commercial-scale HALEU production capacity in Piketon. It also includes options, at the Department's discretion, for up to $170 million in HALEU purchases for Departmental missions, the total contract value with all options included is $1.07 billion.",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-07-01",
+    "what": "The contract is signed; the first new capacity is expected online by 2029.",
+    "pages": [
+     "https://www.centrusenergy.com/news/centrus-signs-contract-with-department-of-energy-for-900-million-award-intends-to-transition-haleu-production-cascade-to-commercial-operation/"
+    ],
+    "said": "it has signed a contract to finalize the terms ... The first new capacity is expected to come online by 2029.",
+    "publisher": "Centrus Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-06-30",
+   "what": "The NRC issued a 20-year renewal of the source materials licence for enCore Energy's Dewey Burdock in situ recovery uranium project in South Dakota, which enCore says completes its federal permits.",
+   "kind": "licence or permit",
+   "rank": 2,
+   "parties": "enCore Energy Corp.; NRC",
+   "sources": [
+    {
+     "url": "https://encoreuranium.com/news/nuclear-regulatory-commission-issues-license-for-encore-energys-dewey-burdock-uranium-project/",
+     "title": "Nuclear Regulatory Commission Issues License for enCore Energy's Dewey Burdock Uranium Project",
+     "page_age": "",
+     "passages": [
+      "has issued a 20-year renewal of the Source Materials License for the Dewey Burdock In-Situ Recovery (\"ISR\") Uranium Project in South Dakota. ... With the issuance of the NRC Source Material License, the Dewey Burdock Project has received all necessary federal permits."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "has issued a 20-year renewal of the Source Materials License for the Dewey Burdock In-Situ Recovery (\"ISR\") Uranium Project in South Dakota. ... With the issuance of the NRC Source Material License, the Dewey Burdock Project has received all necessary federal permits.",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11",
+    "what": "State permits are outstanding: the water permit is under review with the state water engineer and the mine permit is being updated.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1500881/000162828026073447/encr-20260930.htm"
+    ],
+    "said": "The water appropriation permit is currently under review with the state water engineer. As part of the permit revision process, Western Water Consultants has completed updated wildlife surveys and the permit is currently being updated with revised sampling data.",
+    "publisher": "enCore Energy (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
@@ -559,111 +1562,497 @@
     "docs/state/c930/reports/uranium_try3.md"
    ],
    "state": {
-    "is": "final",
-    "by": "completed"
+    "is": "followed",
+    "date": "2026-10-20",
+    "what": "DOE transferred title to the HALEU and other materials made under the contract to Centrus's subsidiary, which holds the HALEU for resale to DOE on request; agreements to let Centrus run the cascade indefinitely are still being worked on.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm"
+    ],
+    "said": "on October 20, 2026, the Company signed a contract with the DOE (the \"HALEU Transfer Agreement\") under which the DOE transferred to ACO title to certain materials ... including HALEU ... agreed to hold the HALEU for resale to DOE upon request. ... the Company is working with DOE on further agreements to enable the Company to privately operate the cascade indefinitely on a commercial basis",
+    "publisher": "Centrus Energy (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-05-26",
-   "what": "Louisiana Energy Services, LLC, dba Urenco USA; National Enrichment Facility; Revised Environmental Assessment and Finding of No Significant Impact (NRC): no significant impact found for Urenco USA shipping UF6 enriched up to 10 percent.",
-   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "what": "The NRC issued a revised environmental assessment and a finding of no significant impact on Urenco USA's request for an exemption to ship limited amounts of UF6 enriched up to 10 percent in a package certified for 5 percent.",
+   "kind": "licence or permit",
    "rank": 3,
-   "parties": "NRC; Urenco USA (Louisiana Energy Services, LLC)",
+   "parties": "Louisiana Energy Services, LLC (Urenco USA); NRC",
    "sources": [
-    {
-     "url": "https://www.federalregister.gov/documents/2026/05/26/2026-10374/louisiana-energy-services-llc-dba-urenco-usa-national-enrichment-facility-revised-environmental",
-     "title": "Louisiana Energy Services, LLC, dba Urenco USA; National Enrichment Facility; Revised Environmental Assessment and Finding of No Significant Impact",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/uranium_try3.md; its passage is not held here",
-     "retrieved": "",
-     "primary": "agency or regulator"
-    },
     {
      "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-26/html/2026-10374.htm",
      "title": "Louisiana Energy Services, LLC, dba Urenco USA; National Enrichment Facility; Revised Environmental Assessment and Finding of No Significant Impact",
      "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/uranium_try2.md; its passage is not held here",
-     "retrieved": "",
-     "primary": "agency or regulator"
+     "passages": [
+      "is issuing a revised environmental assessment (EA) and finding of no significant impact (FONSI) for an exemption request submitted by Louisiana Energy Services, LLC (LES) also doing business as (dba) Urenco USA (UUSA) ... certain limited shipments of uranium hexafluoride (UF6) up to 10 weight (wt.) percent enrichment ... Currently, CoC No. 9362, Revision No. 5, allows for transport of UF6 with U-235 mass percentage not to exceed 5 wt. percent."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": true,
-   "from": "docs/state/c930/reports/uranium_try3.md",
-   "said": "2026-05-26 NRC: Louisiana Energy Services, LLC, dba Urenco USA; National Enrichment Facility; Revised Environmental Assessment and Finding of No Significant Impact | why: no significant impact found for Urenco USA shipping UF6 enriched up to 10 percent",
-   "told_in": [
-    "docs/state/c930/reports/uranium_try3.md",
-    "docs/state/c930/reports/uranium_try2.md"
-   ],
+   "read": "2026-12-21",
+   "said": "is issuing a revised environmental assessment (EA) and finding of no significant impact (FONSI) for an exemption request submitted by Louisiana Energy Services, LLC (LES) also doing business as (dba) Urenco USA (UUSA) ... certain limited shipments of uranium hexafluoride (UF6) up to 10 weight (wt.) percent enrichment ... Currently, CoC No. 9362, Revision No. 5, allows for transport of UF6 with U-235 mass percentage not to exceed 5 wt. percent.",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
    "state": {
-    "is": "final",
-    "by": "found"
+    "is": "still open",
+    "date": "2026-05-26",
+    "what": "The notice is the environmental finding only; it says the NRC is still reviewing the exemption request itself.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-05-26/html/2026-10374.htm"
+    ],
+    "said": "The NRC is reviewing an exemption request from LES, also dba UUSA ... If approved, the exemption would allow UUSA to use 30B cylinders within certified DN30 transportation packages",
+    "publisher": "Federal Register (NRC)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-04-08",
-   "what": "Uranium Energy Corp began production at Burke Hollow in Texas, which it calls the first new US in situ recovery operation in over a decade, after approval by the Texas Commission on Environmental Quality.",
-   "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 3,
+   "what": "Uranium Energy Corp said it had begun production at Burke Hollow in Texas, which it calls the first new US in situ recovery operation in over a decade, after approval by the Texas Commission on Environmental Quality.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
    "parties": "Uranium Energy Corp",
    "sources": [
     {
      "url": "https://www.uraniumenergy.com/news/releases/2026/index.php?content_id=1134",
      "title": "Uranium Energy Corp Commences Production at Burke Hollow, the World's Newest Operating ISR Uranium Mine",
      "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/uranium_try2.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "company release"
+     "passages": [
+      "it has received approval from the Texas Commission on Environmental Quality (\"TCEQ\") and commenced production at its Burke Hollow project, the world's newest in-situ recovery (\"ISR\") uranium mine and the first new U.S. ISR operation in over a decade."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
-   "law": true,
-   "from": "docs/state/c930/reports/uranium_try2.md",
-   "said": "Uranium Energy Corp began production at Burke Hollow in Texas, which it calls the first new US in situ recovery operation in over a decade, after approval by the Texas Commission on Environmental Quality.",
-   "told_in": [
-    "docs/state/c930/reports/uranium_try2.md"
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "it has received approval from the Texas Commission on Environmental Quality (\"TCEQ\") and commenced production at its Burke Hollow project, the world's newest in-situ recovery (\"ISR\") uranium mine and the first new U.S. ISR operation in over a decade.",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-10",
+    "what": "The mine is ramping up: it produced 32,435 pounds in the quarter to 31 October 2026, up 87% from the quarter before.",
+    "pages": [
+     "https://www.uraniumenergy.com/news/releases/index.php?content_id=1147"
+    ],
+    "said": "The initial production area was expanded from 126 to 188 wells during the quarter. 32,435 pounds of precipitated uranium and dried and drummed U3O8 were produced, up 87% from the prior quarter ... for its first fiscal quarter ended October 31, 2026.",
+    "publisher": "Uranium Energy Corp",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-03-27",
+   "what": "Orano completed its NRC licence application for Project IKE, its USD 5 billion uranium enrichment facility planned in Oak Ridge, Tennessee, by submitting the technical portion after the environmental report of late January.",
+   "kind": "licence or permit",
+   "rank": 2,
+   "parties": "Orano; NRC",
+   "sources": [
+    {
+     "url": "https://www.orano.group/usa/en/our-news/news-releases/2026/orano-finishes-scheduled-license-submission-for-project-ike-uranium-enrichment-facility-to-NRC",
+     "title": "Orano Finishes Scheduled License Submission for Project IKE Uranium Enrichment Facility to the U.S. Nuclear Regulatory Commission",
+     "page_age": "",
+     "passages": [
+      "developing Orano's $5 billion uranium enrichment facility in Oak Ridge, Tennessee. ... OAK RIDGE, Tenn., March 27, 2026 - Following its Environmental Report (ER) submission in late January to the U.S. Nuclear Regulatory Commission (NRC), Orano completed the Project IKE license application today by submitting the technical portion of the application."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
+    }
    ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "developing Orano's $5 billion uranium enrichment facility in Oak Ridge, Tennessee. ... OAK RIDGE, Tenn., March 27, 2026 - Following its Environmental Report (ER) submission in late January to the U.S. Nuclear Regulatory Commission (NRC), Orano completed the Project IKE license application today by submitting the technical portion of the application.",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "not known"
+   }
+  },
+  {
+   "date": "2026-03-18",
+   "what": "Uranium Energy Corp's subsidiary United States Uranium Refining & Conversion Corp received an NRC docket number for a planned US uranium conversion facility, whose site is not yet chosen.",
+   "kind": "licence or permit",
+   "rank": 2,
+   "parties": "Uranium Energy Corp; United States Uranium Refining & Conversion Corp; NRC",
+   "sources": [
+    {
+     "url": "https://www.uraniumenergy.com/news/releases/2026/index.php?content_id=1133",
+     "title": "Uranium Energy Corp Receives Approval for Expanded Production at Christensen Ranch and Secures NRC Docketing for U.S. Conversion Facility",
+     "page_age": "",
+     "passages": [
+      "On March 18, 2026, United States Uranium Refining & Conversion Corp (\"UR&C\"), a wholly-owned subsidiary of UEC, received a Docket Number from the U.S. Nuclear Regulatory Commission (\"NRC\") for its planned uranium conversion facility. ... The formal license application is expected to be submitted once engineering and design activities, currently underway with Fluor, are complete and a site has been selected."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "On March 18, 2026, United States Uranium Refining & Conversion Corp (\"UR&C\"), a wholly-owned subsidiary of UEC, received a Docket Number from the U.S. Nuclear Regulatory Commission (\"NRC\") for its planned uranium conversion facility. ... The formal license application is expected to be submitted once engineering and design activities, currently underway with Fluor, are complete and a site has been selected.",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-10",
+    "what": "The project is in engineering with Fluor, working toward a Class 4 cost estimate.",
+    "pages": [
+     "https://www.uraniumenergy.com/news/releases/index.php?content_id=1147"
+    ],
+    "said": "UR&C and Fluor Enterprises, Inc. (\"Fluor\") advanced technology development, defined U.S. Nuclear Regulatory Commission (\"NRC\") safety analysis requirements and awarded key subcontracts toward a Class 4 cost estimate.",
+    "publisher": "Uranium Energy Corp",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-03-17",
+   "what": "General Matter said the US Export-Import Bank had signed letters of interest supporting up to USD 4.2 billion in financing to supply American-enriched uranium to Japan and South Korea.",
+   "kind": "loan, guarantee, award or programme",
+   "rank": 2,
+   "parties": "General Matter; Export-Import Bank of the United States",
+   "sources": [
+    {
+     "url": "https://generalmatter.com/news/fueling-americas-allies/",
+     "title": "Fueling America's Allies",
+     "page_age": "",
+     "passages": [
+      "the U.S. Export-Import Bank signed letters of interest supporting up to $4.2 billion in financing to supply American-enriched uranium to Japan and South Korea."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "the U.S. Export-Import Bank signed letters of interest supporting up to $4.2 billion in financing to supply American-enriched uranium to Japan and South Korea.",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-03-17",
+    "what": "These are letters of interest; the page names no loan or signed sale.",
+    "pages": [
+     "https://generalmatter.com/news/fueling-americas-allies/"
+    ],
+    "said": "these letters of interest will help restore US leadership in nuclear energy.",
+    "publisher": "General Matter",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-02-04",
+   "what": "General Matter said it had signed a lease with DOE for the 190,000 square foot Fuels and Materials Examination Facility at the Hanford Site in Washington, never used in any nuclear capacity, to support advanced fuel production.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "parties": "General Matter; US Department of Energy",
+   "sources": [
+    {
+     "url": "https://generalmatter.com/news/reactivating-hanford-washington/",
+     "title": "Reactivating Hanford, Washington",
+     "page_age": "",
+     "passages": [
+      "at the Hanford Site, an early anchor of America's nuclear program, to support advanced fuel production ... General Matter has signed a lease with the Department of Energy for Hanford's Fuels and Materials Examination Facility (FMEF). ... Spanning 190,000 square feet, the FMEF was never used in any nuclear capacity."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "at the Hanford Site, an early anchor of America's nuclear program, to support advanced fuel production ... General Matter has signed a lease with the Department of Energy for Hanford's Fuels and Materials Examination Facility (FMEF). ... Spanning 190,000 square feet, the FMEF was never used in any nuclear capacity.",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
    "state": {
     "is": "final",
-    "by": "began"
+    "date": "2026-02-04",
+    "what": "The lease is signed; how the building will be used is still to be evaluated.",
+    "pages": [
+     "https://generalmatter.com/news/reactivating-hanford-washington/"
+    ],
+    "said": "General Matter has signed a lease with the Department of Energy ... General Matter will evaluate putting this facility to use to serve the next generation of nuclear energy.",
+    "publisher": "General Matter",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-01-31",
+   "what": "The uranium spot price ended January 2026 at USD 94.28 a pound, up from USD 81.55 a month before, the highest month-end of the year to November on Cameco's average of the UxC and TradeTech prices.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Cameco (publisher)",
+   "sources": [
+    {
+     "url": "https://www.cameco.com/invest/markets/uranium-price",
+     "title": "Uranium Price",
+     "page_age": "",
+     "passages": [
+      "Cameco calculates industry average prices from the month-end prices published by UxC and TradeTech. ... 2025/12/31 81.55 86.50 2026/01/31 94.28 89.00 2026/02/28 86.95 90.00 2026/03/31 84.25 91.50 2026/04/30 86.35 91.50 2026/05/31 84.18 94.00 2026/06/30 85.00 95.50 2026/07/31 86.38 95.50 2026/08/31 89.68 96.50 2026/09/30 89.63 96.50 2026/10/30 91.55 98.00 2026/10/30 91.55 98.00 2026/11/30 89.78 98.50"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Cameco calculates industry average prices from the month-end prices published by UxC and TradeTech. ... 2025/12/31 81.55 86.50 2026/01/31 94.28 89.00 2026/02/28 86.95 90.00 2026/03/31 84.25 91.50 2026/04/30 86.35 91.50 2026/05/31 84.18 94.00 2026/06/30 85.00 95.50 2026/07/31 86.38 95.50 2026/08/31 89.68 96.50 2026/09/30 89.63 96.50 2026/10/30 91.55 98.00 2026/10/30 91.55 98.00 2026/11/30 89.78 98.50",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-30",
+    "what": "The spot price ended November 2026 at USD 89.78 a pound and the long-term price at USD 98.50.",
+    "pages": [
+     "https://www.cameco.com/invest/markets/uranium-price"
+    ],
+    "said": "Uranium Spot Price Long-term Uranium Price ... 2026/11/30 89.78 98.50",
+    "publisher": "Cameco",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-01-23",
+   "what": "Centrus said it would invest more than USD 560 million over several years to turn its Oak Ridge, Tennessee, centrifuge plant into a high-rate factory, with nearly 430 new jobs.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "Centrus Energy Corp.; State of Tennessee",
+   "sources": [
+    {
+     "url": "https://www.centrusenergy.com/news/centrus-to-expand-oak-ridge-centrifuge-manufacturing-plant-to-facilitate-large-scale-deployment/",
+     "title": "Centrus to Expand Oak Ridge Centrifuge Manufacturing Plant to Facilitate Large-Scale Deployment",
+     "page_age": "",
+     "passages": [
+      "transitioning its Oak Ridge facility to a high-rate manufacturing plant. As part of the expansion, Centrus plans to create nearly 430 new jobs and invest more than $560 million in Anderson County over the next several years"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "transitioning its Oak Ridge facility to a high-rate manufacturing plant. As part of the expansion, Centrus plans to create nearly 430 new jobs and invest more than $560 million in Anderson County over the next several years",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-10-29",
+    "what": "The plant completed and shipped its first new centrifuge.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1065059/000162828026068047/ex991_firstcentrifuge.htm"
+    ],
+    "said": "Oak Ridge manufacturing plant has completed and is shipping the first new centrifuge today",
+    "publisher": "Centrus Energy (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-01-14",
+   "what": "The President acted on the Section 232 investigation of processed critical minerals, among which the proclamation names uranium, by ordering negotiations with trading partners, with price floors to be considered and an update due within 180 days.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "The White House; US Department of Commerce; US Trade Representative",
+   "sources": [
+    {
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/01/adjusting-imports-of-processed-critical-minerals-and-their-derivative-products-into-the-united-states/",
+     "title": "Adjusting Imports of Processed Critical Minerals and Their Derivative Products into the United States",
+     "page_age": "",
+     "passages": [
+      "on the national security of the United States under section 232 of the Trade Expansion Act of 1962 ... the energy sector relies on critical minerals, such as cobalt, nickel, uranium, praseodymium, and terbium, for battery storage, nuclear fuel ... shall jointly pursue negotiation of agreements ... should consider price floors for trade in critical minerals and other trade-restricting measures. ... shall provide one of these updates within 180 days of the date of this proclamation."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "on the national security of the United States under section 232 of the Trade Expansion Act of 1962 ... the energy sector relies on critical minerals, such as cobalt, nickel, uranium, praseodymium, and terbium, for battery storage, nuclear fuel ... shall jointly pursue negotiation of agreements ... should consider price floors for trade in critical minerals and other trade-restricting measures. ... shall provide one of these updates within 180 days of the date of this proclamation.",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-05",
+    "what": "Centrus's quarterly report of November 2026 still describes a sectoral tariff as a remedy that may be considered, depending on the negotiations.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm"
+    ],
+    "said": "Proclamation 11001 indicated that, depending on the status or outcome of those negotiations, alternative remedies may be considered in the future, including the imposition of an additional sectoral tariff.",
+    "publisher": "Centrus Energy (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
    }
   },
   {
    "date": "2026-01-05",
-   "what": "DOE awarded task orders totaling USD 2.7 billion for LEU and HALEU enrichment services to three companies, USD 900 million each.",
+   "what": "DOE awarded enrichment task orders totaling USD 2.7 billion, USD 900 million each to American Centrifuge Operating (Centrus) and General Matter for HALEU and to Orano Federal Services for LEU, and a further USD 28 million to Global Laser Enrichment.",
    "kind": "loan, guarantee, award or programme",
-   "rank": 3,
-   "parties": "",
+   "rank": 1,
+   "parties": "US Department of Energy; American Centrifuge Operating (Centrus); General Matter; Orano Federal Services; Global Laser Enrichment",
    "sources": [
     {
      "url": "https://www.energy.gov/articles/us-department-energy-awards-27-billion-restore-american-uranium-enrichment",
-     "title": "U.S. Department of Energy Awards $2.7 Billion to Restore American Uranium Enrichment | Department of Energy",
+     "title": "U.S. Department of Energy Awards $2.7 Billion to Restore American Uranium Enrichment",
      "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/uranium_try2.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "agency or regulator"
+     "passages": [
+      "The following companies were awarded task orders totaling $2.7 billion to provide enrichment services for LEU and HALEU: • American Centrifuge Operating ($900 million) to create domestic HALEU enrichment capacity • General Matter ($900 million) to create domestic HALEU enrichment capacity • Orano Federal Services ($900 million) to expand U.S. domestic LEU enrichment capacity ... DOE also awarded an additional $28 million today to Global Laser Enrichment"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_events",
+      "day": "2026-12-21"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-21",
    "law": false,
-   "from": "docs/state/c930/reports/uranium_try2.md",
-   "said": "DOE awarded task orders totaling USD 2.7 billion for LEU and HALEU enrichment services to three companies, USD 900 million each.",
-   "told_in": [
-    "docs/state/c930/reports/uranium_try2.md"
-   ],
+   "read": "2026-12-21",
+   "said": "The following companies were awarded task orders totaling $2.7 billion to provide enrichment services for LEU and HALEU: • American Centrifuge Operating ($900 million) to create domestic HALEU enrichment capacity • General Matter ($900 million) to create domestic HALEU enrichment capacity • Orano Federal Services ($900 million) to expand U.S. domestic LEU enrichment capacity ... DOE also awarded an additional $28 million today to Global Laser Enrichment",
+   "checked": {
+    "by": "second reader, uranium_events",
+    "day": "2026-12-21"
+   },
    "state": {
-    "is": "final",
-    "by": "awarded"
+    "is": "followed",
+    "date": "2026-07-01",
+    "what": "Centrus signed the contract that finalizes the terms of its USD 900 million task order.",
+    "pages": [
+     "https://www.centrusenergy.com/news/centrus-signs-contract-with-department-of-energy-for-900-million-award-intends-to-transition-haleu-production-cascade-to-commercial-operation/"
+    ],
+    "said": "it has signed a contract to finalize the terms of the competitively-awarded, $900 million task order it received from the U.S. Department of Energy earlier this year.",
+    "publisher": "Centrus Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_events",
+     "day": "2026-12-21"
+    }
    }
   }
  ],
@@ -745,11 +2134,10 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-12-10 The NRC staff's draft environmental impact statement for Orano's: left open by its own words (draft), and no later held line says what became of it",
-  "2026-09-28 General Matter filed its first NRC licence application, for: left open by its own words (filed), and no later held line says what became of it",
-  "2026-09-10 In Situ Recovery Monitoring and Decommissioning Timeliness (proposed rule): left open by its own words ((proposed rule)), and no later held line says what became of it",
-  "2026-07-30 Crow Butte Resources, Inc.; Crow Butte Project and Marsland: told once, and no later held line says where it stands",
-  "2026-07 Urenco USA added a fifth cascade of enrichment capacity: left open by its own words (plan to), and no later held line says what became of it",
+  "2026-11-23 Energy Fuels said it plans to begin a processing: told once, and no later held line says where it stands",
+  "2026-08-12 The NRC gave notice that it had received Orano's: told once, and no later held line says where it stands",
+  "2026-07-13 The President cut Bears Ears National Monument in Utah: told once, and no later held line says where it stands",
+  "2026-03-27 Orano completed its NRC licence application for Project IKE: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): Orano's licence steps missing from the timeline (uranium_try3 a)",
   "missing or stale (a reader's lead): DOE's USD 2.7 billion awards missing from the timeline (uranium_try3 a)",
   "missing or stale (a reader's lead): January 2026 spot price peak missing from the timeline (uranium_try3 a)",

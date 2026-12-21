@@ -218,8 +218,12 @@ NICHES = [
               own("afdc_station_counts_annual", r"afdc_st:US", r"ev_locations", "US charging locations", "public EV charging locations in the US, Level 2 among them")]},
     {"key": "wood_pellets", "name": "US wood pellet production for export",
      "names": ["us wood pellet production for export", "wood pellets", "wood pellet exports", "us wood pellets"],
-     "question": "How much wood pellet capacity operates in the US, and what do pellets sell for at home and abroad?",
-     "own": [own("eia_wood_pellets_monthly", r"eia_wood_pellets:export:US", r"export_price", "pellet export price", "the price of US wood pellet exports (EIA)"),
+     "question": "How much wood pellet do US mills sell abroad, and at what price?",
+     # chain 975: the export tonnage C38 asked for, and the output of the grade power plants burn (EIA's utility pellets)
+     "per_table": 3,
+     "own": [own("eia_wood_pellets_monthly", r"eia_wood_pellets:export:US", r"export_quantity", "pellet exports", "wood pellets US manufacturers sold for export in the month, short tons (EIA)"),
+             own("eia_wood_pellets_monthly", r"eia_wood_pellets:production:US-TOTAL:WPU", r"production", "utility pellet output", "utility wood pellets, the grade power plants burn, made in the US in the month, short tons (EIA)"),
+             own("eia_wood_pellets_monthly", r"eia_wood_pellets:export:US", r"export_price", "pellet export price", "the price of US wood pellet exports (EIA)"),
              ],
      # chain 930 (wood pellets try 1 of chain 930, the agent writer: the plants operating, the niche's own production, not
      # drawn, since at most two charts come from one table and the domestic price stood before it: C20 put the plants

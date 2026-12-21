@@ -1,0 +1,71 @@
+# What the `curt` store still lacks
+
+## Cells the second reader did not mark right
+
+- Pacific Gas and Electric Company: what it does in the niche: Utility of Northern and Central California; buys the power of 800 MW of solar and 3,200 MWh of storage from Avantus under power purchase agreements (as of 2026-12-21)
+  - page: https://avantus.com/news
+  - the reader: wrong: The page gives only the headline of signed power purchase agreements for 800 MW of solar and 3,200 MWh of storage that Avantus is 'to deliver'; it does not say the plants run, so PG&E has contracted the power and is not shown to buy it today.
+- MCE: what it does in the niche: Community power supplier of Contra Costa, Marin, Napa and Solano counties; buys the output of Arevon's 250 MW/1,000 MWh Cormorant battery under a long-term agreement (as of 2026-03-24)
+  - page: https://arevonenergy.com/news/releases/arevon-begins-construction-on-600-million-cormorant-energy-storage-project-in-california/
+  - the reader: wrong: The battery is not running: the page says construction began on 24 March 2026 and it is operational 'in 2027' (Arevon's page of 15 December 2026 still says under construction), so MCE has contracted the output and does not buy it yet.
+- Arevon Energy: what it does in the niche: Owns and runs batteries and solar plants that store California's power for the evening: Nighthawk (300 MW/1,200 MWh, Poway) is operational since August 2026, under a long-term agreement with PG&E (as of 2026-08-12)
+  - page: https://arevonenergy.com/news/releases/arevons-300-megawatt-nighthawk-energy-storage-project-is-operational-in-poway-california/
+  - the reader: wrong: The page of 12 August 2026 announces that Nighthawk 'is operational' and gives no day or month on which operation began, so 'operational since August 2026' says more than the page; the size, the place and the PG&E agreement stand.
+- Arevon Energy: is owned by APG, CalSTRS (the California State Teachers' Retirement System) and a wholly owned subsidiary of ADIA (the Abu Dhabi Investment Authority)
+  - page: https://arevonenergy.com/wp-content/uploads/2023/08/2022-Arevon-Sustainability-Report.pdf
+  - the reader: wrong: The page is Arevon's report for 2022, posted in August 2023, too old to say who owns it today; Arevon's site lists reports for 2023, 2024 and 2025, which could not be opened, and none of its current pages that were read names the owners.
+- Google: what it does in the niche: Its parent agreed in December 2025 to buy the developer Intersect for USD 4.75 billion in cash plus debt, to build power beside new data centers; Intersect's California assets were not part of the deal (as of 2025-12-22)
+  - page: https://abc.xyz/investor/news/news-details/2025/Alphabet-Announces-Agreement-to-Acquire-Intersect-to-Advance-U-S--Energy-Innovation-2025-DVIuVDM9wW/default.aspx
+  - the reader: wrong: The page says Intersect's California assets are not part of the deal, so the role is not about this niche, and it stops at the agreement of December 2025 though Intersect's own page says Google acquired it in March 2026.
+- Bright Horizon Energy Corporation: what it does in the niche: Utility group of Rapid City, South Dakota (Black Hills Corporation until November 2026); two of its electric utilities have traded in CAISO's Western Energy Imbalance Market since 6 May 2026 (as of 2026-05-06)
+  - page: https://www.caiso.com/about/news/news-releases/black-hills-corp-s-south-dakota-and-wyoming-electric-utility-subsidiaries-join-western-energy-imbalance-market
+  - the reader: wrong: The page of 6 May 2026 names Black Hills Corporation only, and the count is out of date: the 8-K of 13 November 2026 makes NorthWestern Energy Group a wholly owned subsidiary, and CAISO's third quarter 2026 report lists NorthWestern Energy in the same market since 2021, so more than two of the group's utilities trade there.
+- Renew Home: what it does in the niche: Moves the energy use of millions of homes to cheaper or cleaner hours (Energy Shift); customers on time-of-use rates in California saved about USD 35 on average over the summer of 2025 (as of 2025-11-04)
+  - page: https://www.renewhome.com/press/press-release/energy-shift-capacity-4gw-of-new-flexible-capacity-ready-to-be-rewarded-now
+  - the reader: wrong: The company is no longer called Renew Home: its own site says 'Renew Home is now Everyday Electric' (6 October 2026) and that it now covers electric cars, solar and batteries too; the saving of about USD 35 in summer 2025 stands.
+- Tyba: what it does in the niche: Software that forecasts, trades and runs grid batteries; supports over 1 GWh of storage in Texas and California (as of 2025-02-06)
+  - page: https://www.tyba.ai/series-a-fundraise-announcement/
+  - the reader: wrong: The figure is out of date: the page of February 2025 says over 1 GWh in Texas and California, and Tyba's home page today says 6GWh+ of assets under management across markets.
+
+## Cells the store has empty
+
+- **Pacific Gas and Electric Company**: role
+- **Arevon Energy**: role, owner, round
+- **Google**: role
+- **Black Hills Corp.**: role, status, owner, round
+- **Bright Horizon Energy Corporation (formerly Black Hills Corporation; EDGAR CIK 1130464)**: role
+- **MCE**: role
+- **Renew Home**: role
+- **Tyba**: role
+- event 2026-12-03: The President signed H.R. 2347, the Bipartisan American Affordability and Jobs Act of 2026, which became Public Law 119-155: its section 1402 lets the applicant: not read first-hand
+- event 2026-12-01: The Regional Organization for Western Energy and CAISO announced a framework under which the Organization would have sole decision-making authority over the rul: not read first-hand
+- event 2026-11-17: Avantus signed year power purchase agreements with Pacific Gas and Electric Company for Buttonbush 1A and 1B, providing of solar generation and of battery stora: not read first-hand
+- event 2026-10-01: Portland General Electric will officially join the Extended Day-Ahead Market operated by California ISO, a milestone in the evolution of the Western energy mark: not read first-hand
+- event 2026-10-01: CAISO and SPP filed a joint report with the Federal Energy Regulatory Commission (FERC) on the seams between their Western markets, with near-term objectives on: not read first-hand
+- event 2026-09-17: NV Energy became the ninth Western energy provider to commit to the Extended Day-Ahead Market, planning to begin in 2028.: not read first-hand
+- event 2026-09-08: United States Environmental Protection Agency announced the start of the final phase of battery cleanup at Vistra's Moss Landing battery storage facility in Cal: not read first-hand
+- event 2026-08-12: Arevon announced that its 300 MW/1,200 MWh Nighthawk project in Poway, California, is operational.: not read first-hand
+- event 2026-08-10: BHE Montana executed an implementation agreement, the eighth balancing authority to formally commit to the Extended Day-Ahead Market, which it joins in 2028.: not read first-hand
+- event 2026-08-10: Order accepting tariff revisions for ROWE start-up charges, Docket No. ER26-2789-000 (Federal Energy Regulatory Commission): CAISO bills market participants fro: not read first-hand
+- event 2026-08-07: The California Energy Commission reported 21,112 MW of battery storage serving Californians, nearly 16,000 MW of it from 310 utility-scale battery systems.: not read first-hand
+- event 2026-08: The California Energy Commission reported that California's battery storage capacity totals 21,112 MW, an increase of more than 2,500% in seven and a half years: not read first-hand
+- event 2026-07-14: Avantus and Clean Power Alliance signed a 20-year power purchase agreement for the Rexford 2 solar-plus-storage project in Tulare County, California, covering 2: not read first-hand
+- event 2026-07-04: The twelve months that Public Law 119-21, enacted on 4 July 2025, gave wind and solar facilities to begin construction ended; a facility begun later gets neithe: not read first-hand
+- event 2026-05-20: MN8 Energy brought its 100 MW / 400 MWh Pome battery energy storage system in Poway, California, into commercial operation.: not read first-hand
+- event 2026-05-19: California Independent System Operator Board of Governors approved the 2025-2026 Transmission Plan, recommending 38 projects with an estimated cost of USD 6.7 b: not read first-hand
+- event 2026-05-13: Interior Secretary Doug Burgum said the administration will appeal a federal judge's ruling blocking his department from enforcing policies that stalled solar a: not read first-hand
+- event 2026-05-06: Black Hills Corp.'s subsidiaries Black Hills Power and Cheyenne Light, Fuel and Power, and BHE Montana, which operates as PowerWatch, entered the Western Energy: not read first-hand
+- event 2026-05-01: California Independent System Operator and PacifiCorp launched the Extended Day-Ahead Market (EDAM), letting excess renewable energy that might have been curtai: not read first-hand
+- event 2026-04-27: The United States Department of Interior announced an agreement with Golden State Wind to terminate its offshore lease and reimburse the company up to USD 120,2: not read first-hand
+- event 2026-04-22: CAISO management asked its Board of Governors to authorize a guarantee of a commercial loan or line of credit of up to USD 8.5 million for the start-up of the R: not read first-hand
+- event 2026-04-21: A federal judge ruled that the Department of Interior and the Army Corps of Engineers must end a set of policies limiting solar and wind permitting on federal l: not read first-hand
+- event 2026-04: California ISO's monthly market performance report states that curtailment of renewable energy increased in April 2026 compared to the previous month, with most: not read first-hand
+- event 2026-03-24: Arevon began construction of its USD 600 million, 250 MW/1,000 MWh Cormorant project in Daly City, California, under a long-term offtake agreement with MCE, an : not read first-hand
+- event 2026-03-11: Arevon Energy closed a USD 920 million financing package for its 300MW/1,200MWh Nighthawk Energy Storage Project in Poway, California.: not read first-hand
+- event 2026-03-05: California Public Utilities Commission issued Decision requiring that at least one-quarter of each load-serving entity's procurement under the decision come fro: not read first-hand
+- event 2026-03: Ormat Technologies announced commercial operation of its 80MW/320MWh Shirk battery energy storage system in Visalia, California.: not read first-hand
+- event 2026-03: Google completed its USD 4.75 billion acquisition of US renewable energy developer Intersect Power, as part of its plan to power its data centre expansions in t: not read first-hand
+- event 2026-02-27: Grant County Public Utility District and Tacoma Power committed to join Markets+ on 1 October 2028, joining Puget Sound Energy and Chelan County PUD in its seco: not read first-hand
+- event 2026-02-26: Decision 26-02-057, Decision Requiring 2029-2032 Electric Resource Procurement and Transmitting Portfolios for 2026-2027 Transmission Planning Process (Californ: not read first-hand
+- event 2026-01-23: The U.S. Department of Energy announced it will restructure or eliminate USD 83.6 billion in loans and conditional commitments, shifting away from wind and sola: not read first-hand
+- event 2026-01: The Launch Committee incorporated the Regional Organization for Western Energy in Delaware, appointed a temporary formation board, and started the stakeholder n: not read first-hand
