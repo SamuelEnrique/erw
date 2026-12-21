@@ -2,7 +2,7 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-**Where it stands at 22:30 UTC, 21 December: not ready.** The first five reports are being written; no niche has been read yet. The work below is what
+**Where it stands at 22:24 UTC, 21 December: not ready.** The first five reports are being written; no niche has been read yet. The work below is what
 gets it there. This page changes as each part finishes.
 
 **The bar you set:** two fresh readers give 8 of 10 on the tool's own material. No empty line. Every company has a status,
@@ -40,7 +40,7 @@ Each was taken from the news of the last twelve months, and each has current pub
 - **Renewable diesel and biodiesel made in the US.** New federal fuel volumes, the small refinery decisions and the rules of
   the 45Z credit all changed its economics this year.
 
-## What the store holds (22:30 UTC, 21 December)
+## What the store holds (22:24 UTC, 21 December)
 
 A cell counts only when a second reader opened its page and marked it right.
 
