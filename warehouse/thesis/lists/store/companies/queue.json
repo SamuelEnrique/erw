@@ -401,8 +401,8 @@
    },
    "round": null,
    "gaps": [
-    "status: tapestryenergy.com calls it 'a group within Google', not a company: none of the statuses fits",
-    "round: a group within Google: no page gives a round, and none is to be expected"
+    "status: the store holds this cell; not one to mend",
+    "round: the store holds this cell; not one to mend"
    ],
    "leads": [
     {
@@ -412,15 +412,15 @@
     }
    ],
    "role": {
-    "value": "Makes HyperQ, an AI tool that PJM uses to review the large volume of applications in its interconnection process.",
+    "value": "Makes HyperQ, an AI tool that PJM uses to help review the large volume of applications in its interconnection process. PJM says it will evaluate the tool's effect throughout Cycle 1.",
     "pages": [
      "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20260803-over-700-new-generation-projects-accepted-into-first-cycle-of-reformed-interconnection-process.pdf"
     ],
-    "said": "This includes HyperQ, an AI-enabled tool developed by Google's Tapestry to help review large volumes of application data.",
+    "said": "This includes HyperQ, an AI-enabled tool developed by Google's Tapestry to help review large volumes of application data. PJM will be evaluating the tool's impact throughout Cycle 1.",
     "publisher": "PJM Interconnection",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, queue_all",
+     "by": "second reader, queue_v2",
      "day": "2026-12-21"
     },
     "as_of": "2026-08-03"
@@ -571,18 +571,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Runs California's interconnection queue: it scores each request, decides which may go on to study, and starts its Cluster 16 study on 14 January 2027.",
+    "value": "Runs California's interconnection queue. It scores each request and holds an auction after the scoring where one is required, as for its Cluster 16 in December 2026.",
     "pages": [
-     "https://www.caiso.com/notices/preliminary-cluster-16-interconnection-queue-posted"
+     "https://www.caiso.com/notices/cluster-16-auction-results-posted"
     ],
-    "said": "During this window, projects will be scored to determine which will be eligible to proceed to validation and ultimately participate in the Cluster 16 cluster study which begins on Jan. 14, 2027.",
+    "said": "Cluster 16 required an auction process following the points assessment and distribution factor analysis. Projects that qualified for the auction were required to submit confidential bids no later than Dec. 4, 2026. The bids have been reviewed, and the results are now posted",
     "publisher": "California ISO",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, queue_all",
+     "by": "second reader, queue_v2",
      "day": "2026-12-21"
     },
-    "as_of": "2026-10-16"
+    "as_of": "2026-12-10"
    }
   },
   {
@@ -611,15 +611,15 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Runs the Texas grid and its Batch Zero study of large loads, from which it disqualified 18 requests of 11,237 MW after checking them, leaving 344 of 180,072 MW.",
+    "value": "Runs the Texas grid and its Batch Zero study of large loads. Of the 344 loads that qualified, 110 are already running and 136, for 107,296 MW, are to be studied; it disqualified 18 and left 406 projects outside the study.",
     "pages": [
      "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF"
     ],
-    "said": "Total qualified (including energized Large Loads): 344 Large Loads, 180,072 Peak MW Disqualified following verification: 18 Large Loads, 11,237 Peak MW (12 Base, 6 Studied)",
+    "said": "Batch Zero Loads Post-Verification: 208 Base Loads, 136 Studied ... 107,296 MW Total Requested ... Total qualified (including energized Large Loads): 344 Large Loads, 180,072 Peak MW Disqualified following verification: 18 Large Loads, 11,237 Peak MW ... 110 energized loads needed no verification ... This chart omits Excluded Load (321.2 GW, 406 projects).",
     "publisher": "ERCOT, filed at the Public Utility Commission of Texas",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, queue_all",
+     "by": "second reader, queue_v2",
      "day": "2026-12-21"
     },
     "as_of": "2026-12-16"
@@ -936,21 +936,21 @@
    "status": {
     "value": "Private",
     "pages": [
-     "https://cleanview.co/about"
+     "https://www.cleanview.co/about"
     ],
-    "said": "We're a small, bootstrapped team based in Colorado.",
+    "said": "Cleanview was founded by Michael Thomas ... We're a small, bootstrapped team based in Colorado.",
     "publisher": "Cleanview",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, queue_all",
+     "by": "second reader, queue_v2",
      "day": "2026-12-21"
     }
    },
    "owner": null,
    "round": null,
    "gaps": [
-    "owner: cleanview.co names its founder and calls the team bootstrapped; it does not say who owns it",
-    "round: its page calls it bootstrapped and names no round"
+    "owner: the second reader marked what was found wrong: The page says only that Cleanview was founded by Michael Thomas and is a small, bootstrapped team; it names no owner and does not say that the team holds shares.",
+    "round: not found on a primary page"
    ],
    "leads": [],
    "role": {
@@ -993,6 +993,213 @@
     },
     "as_of": "2026-12-21"
    }
+  },
+  {
+   "name": "RWE Americas",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://americas.rwe.com/"
+    ],
+    "said": "RWE Americas, a subsidiary of RWE, is a US-based energy company",
+    "publisher": "RWE Americas",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, queue_v2",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "RWE",
+    "pages": [
+     "https://americas.rwe.com/"
+    ],
+    "said": "RWE Americas, a subsidiary of RWE, is a US-based energy company",
+    "publisher": "RWE Americas",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, queue_v2",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Develops, owns and runs power plants and energy storage across the United States. FERC upheld the removal of four of its battery projects and one wind farm from the interconnection process in December 2026.",
+    "pages": [
+     "https://www.ferc.gov/sites/default/files/2026-12/EL26-106-000.pdf"
+    ],
+    "said": "ORDER DENYING COMPLAINT (Issued December 17, 2026) ... RWE states that it is a limited liability company engaged in developing, owning and operating wholesale electric generation and energy storage facilities throughout the United States ... four battery energy storage system (BESS) projects ... and one wind project, the Livingston Project",
+    "publisher": "Federal Energy Regulatory Commission",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, queue_v2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-17"
+   }
+  },
+  {
+   "name": "Oklo",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://oklo.com/newsroom/oklo-lightbridge-expand-collaboration-to-explore-nuclear-fuel-supply-and-recycling-opportunities"
+    ],
+    "said": "Oklo Inc. (NYSE: OKLO) (\"Oklo\"), an advanced nuclear technology company",
+    "publisher": "Oklo",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, queue_v2",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: OKLO"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Develops nuclear power plants. Its project of nuclear, fuel cell and gas generation was removed from the interconnection process, and FERC denied its complaint in September 2026.",
+    "pages": [
+     "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260924-el26-101-000.PDF"
+    ],
+    "said": "ORDER DENYING COMPLAINT (Issued September 24, 2026) ... 150 MW of advanced nuclear generation ... 300 MW of fuel cell generation, and 300 MW of natural gas generation",
+    "publisher": "Federal Energy Regulatory Commission",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, queue_v2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-09-24"
+   }
+  },
+  {
+   "name": "Agilitas Energy",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: its About page names its co-founder and a private equity affiliate, Madbury Capital, but does not say whether the company is privately held",
+    "owner: its About, home and news pages: none says who owns it",
+    "round: its news pages: its latest financing is a loan and tax equity package from 1st Source Bank of 19 November 2024, with no amount; no equity round"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Develops, owns and runs energy projects. Its 30 MW Tygart hydroelectric project was removed from the interconnection process over faults in its application, and FERC denied its complaint in December 2026.",
+    "pages": [
+     "https://www.ferc.gov/sites/default/files/2026-12/EL26-105-000.pdf"
+    ],
+    "said": "ORDER DENYING COMPLAINT (Issued December 17, 2026) ... Agilitas states that it develops, owns, and operates energy infrastructure projects. According to Agilitas, it is developing the 30 MW hydroelectric Tygart Project ... Agilitas contests PJM's withdrawal of the Tygart Project",
+    "publisher": "Federal Energy Regulatory Commission",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, queue_v2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-17"
+   }
+  },
+  {
+   "name": "Lanyard Power Holdings",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: its site is a page that announces a launch, and FERC's order does not say",
+    "owner: its site and FERC's order name no owner; one web search named none",
+    "round: its site and FERC's order name no financing"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Once owned and ran the Morgantown coal units in Maryland, and now plans the 1,122 MW Morgantown Battery Project. It was removed from the interconnection process, and FERC denied its complaint in December 2026.",
+    "pages": [
+     "https://www.ferc.gov/sites/default/files/2026-12/EL26-107-000.pdf"
+    ],
+    "said": "ORDER DENYING COMPLAINT AND WAIVER REQUEST (Issued December 17, 2026) ... PJM's withdrawal of the Morgantown Battery Project (Project) ... Lanyard states that it previously owned and operated coal generation units located in Newburg, Maryland (Morgantown Units) ... Lanyard states that the Project is a proposed 1,122 MW battery energy storage system",
+    "publisher": "Federal Energy Regulatory Commission",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, queue_v2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-17"
+   }
+  },
+  {
+   "name": "SunEnergy1",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: its home, history, team and news pages do not say whether it is privately held",
+    "owner: the same pages name its founder, Kenny Habul, but no owner",
+    "round: its news page to 10 September 2026 names project sales to Brookfield and no round"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Develops solar projects. Two of its affiliates withdrew two solar projects of 126 MW each after the change in federal tax credits, and FERC refused in April 2026 to have their deposits of about USD 44.1 million returned.",
+    "pages": [
+     "https://www.ferc.gov/sites/default/files/2026-04/ER26-1020-000.pdf"
+    ],
+    "said": "ORDER DENYING WAIVER REQUEST (Issued April 16, 2026) ... SunEnergy1, LLC and SE1 Devco, LLC ... on behalf of their affiliates Murphy Solar, LLC and Bells Solar, LLC ... two separate proposed 126 MW solar generating facilities ... since the tax credits are vital to the economics of both projects, this change in circumstances required withdrawal ... approximately $44.1 million in Readiness Deposits",
+    "publisher": "Federal Energy Regulatory Commission",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, queue_v2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-04-16"
+   }
+  },
+  {
+   "name": "Advantage Capital Renewables",
+   "status": null,
+   "owner": {
+    "value": "Advantage Capital, its sponsor",
+    "pages": [
+     "https://www.advantagecap.com/renewable-energy/"
+    ],
+    "said": "We sponsor Advantage Renewables, a solar development company that finances and develops high-impact, utility scale solar projects.",
+    "publisher": "Advantage Capital",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, queue_v2",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
+   "round": null,
+   "gaps": [
+    "status: Advantage Capital's page calls itself the company's sponsor and does not say whether it is a subsidiary",
+    "round: Advantage Capital's page and FERC's order name no round"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Finances and develops large solar and storage projects. Its Freshwater Dune storage project was removed from the interconnection process, and FERC denied its complaint in October 2026.",
+    "pages": [
+     "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20261001-el26-99-000.PDF"
+    ],
+    "said": "ORDER DENYING COMPLAINT (Issued October 1, 2026) ... withdrawal of the Freshwater Dune Project (Project) ... Advantage Renewables states that it is a limited liability company engaged in financing and developing utility-scale solar and energy storage projects and is the developer of the Project, an energy storage generating facility.",
+    "publisher": "Federal Energy Regulatory Commission",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, queue_v2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-10-01"
+   }
   }
  ],
  "plants": [],
@@ -1000,15 +1207,26 @@
   "GridUnity: status: gridunity.com and every release it lists to 13 October 2026 do not say how it is held; no filer of that name at the SEC",
   "GridUnity: owner: gridunity.com and every release it lists to 13 October 2026 name no owner or investor",
   "GridUnity: round: its releases tell only of a federal grant, which is not equity; no Form D under its name at the SEC",
-  "Tapestry: status: tapestryenergy.com calls it 'a group within Google', not a company: none of the statuses fits",
-  "Tapestry: round: a group within Google: no page gives a round, and none is to be expected",
+  "Tapestry: status: the store holds this cell; not one to mend",
+  "Tapestry: round: the store holds this cell; not one to mend",
   "PowerWorld Corporation: status: powerworld.com does not say how it is held; no filer of that name at the SEC",
   "PowerWorld Corporation: owner: powerworld.com names the founders of 1996, not today's owners",
   "PowerWorld Corporation: round: no primary page and no Form D",
-  "Cleanview: owner: cleanview.co names its founder and calls the team bootstrapped; it does not say who owns it",
-  "Cleanview: round: its page calls it bootstrapped and names no round",
+  "Cleanview: owner: the second reader marked what was found wrong: The page says only that Cleanview was founded by Michael Thomas and is a small, bootstrapped team; it names no owner and does not say that the team holds shares.",
+  "Cleanview: round: not found on a primary page",
   "GridTracker: status: interconnection.fyi and Berkeley Lab's page do not say how it is held; gridtracker.com does not answer",
   "GridTracker: owner: the same pages name no owner",
-  "GridTracker: round: no primary page and no Form D"
+  "GridTracker: round: no primary page and no Form D",
+  "Agilitas Energy: status: its About page names its co-founder and a private equity affiliate, Madbury Capital, but does not say whether the company is privately held",
+  "Agilitas Energy: owner: its About, home and news pages: none says who owns it",
+  "Agilitas Energy: round: its news pages: its latest financing is a loan and tax equity package from 1st Source Bank of 19 November 2024, with no amount; no equity round",
+  "Lanyard Power Holdings: status: its site is a page that announces a launch, and FERC's order does not say",
+  "Lanyard Power Holdings: owner: its site and FERC's order name no owner; one web search named none",
+  "Lanyard Power Holdings: round: its site and FERC's order name no financing",
+  "SunEnergy1: status: its home, history, team and news pages do not say whether it is privately held",
+  "SunEnergy1: owner: the same pages name its founder, Kenny Habul, but no owner",
+  "SunEnergy1: round: its news page to 10 September 2026 names project sales to Brookfield and no round",
+  "Advantage Capital Renewables: status: Advantage Capital's page calls itself the company's sponsor and does not say whether it is a subsidiary",
+  "Advantage Capital Renewables: round: Advantage Capital's page and FERC's order name no round"
  ]
 }
