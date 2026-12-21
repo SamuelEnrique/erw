@@ -1,0 +1,301 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c17.status",
+   "claim": "NV Energy: is Subsidiary, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1081316/000108131626000026/bhe-20260930.htm",
+   "said": "NV Energy, Inc., which is an indirect, wholly owned subsidiary of Berkshire Hathaway Energy Company."
+  },
+  {
+   "id": "c17.owner",
+   "claim": "NV Energy: is owned by Berkshire Hathaway Energy",
+   "url": "https://www.sec.gov/Archives/edgar/data/1081316/000108131626000026/bhe-20260930.htm",
+   "said": "NV Energy, Inc., which is an indirect, wholly owned subsidiary of Berkshire Hathaway Energy Company."
+  },
+  {
+   "id": "c18.role",
+   "claim": "Southern California Edison: what it does in the niche: California utility that signed two contracts with Fervo for 320 MW in total from the next expansion of Cape Station in Utah. (as of 2026-02-19)",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67204",
+   "said": "The company is planning further expansion in 2028 after signing two power purchase agreements totaling 320 MW with Southern California Edison."
+  },
+  {
+   "id": "c18.status",
+   "claim": "Southern California Edison: is Subsidiary, today",
+   "url": "https://www.sce.com/about-us/who-we-are",
+   "said": "We are an investor-owned public utility operating as a subsidiary of Edison International (NYSE EIX)."
+  },
+  {
+   "id": "c18.owner",
+   "claim": "Southern California Edison: is owned by Edison International",
+   "url": "https://www.sce.com/about-us/who-we-are",
+   "said": "We are an investor-owned public utility operating as a subsidiary of Edison International (NYSE EIX)."
+  },
+  {
+   "id": "c19.role",
+   "claim": "BHE Renewables: what it does in the niche: Runs 10 geothermal plants under the CalEnergy name in California's Imperial Valley, 345 MW net in total. (as of 2026-12-21)",
+   "url": "https://www.bherenewables.com/geothermal-energy-projects",
+   "said": "operating 10 facilities under the CalEnergy name in California's Imperial Valley. With a total net capacity of 345 megawatts, these plants have been serving power customers and contributing to the local economy for more than four decades."
+  },
+  {
+   "id": "c19.status",
+   "claim": "BHE Renewables: is Subsidiary, today",
+   "url": "https://www.bherenewables.com/about",
+   "said": "A subsidiary of Berkshire Hathaway Energy, we were founded to develop, own and operate renewable projects."
+  },
+  {
+   "id": "c19.owner",
+   "claim": "BHE Renewables: is owned by Berkshire Hathaway Energy",
+   "url": "https://www.bherenewables.com/about",
+   "said": "A subsidiary of Berkshire Hathaway Energy, we were founded to develop, own and operate renewable projects."
+  },
+  {
+   "id": "c20.role",
+   "claim": "Constellation Energy Corporation: what it does in the niche: Owns Calpine, whose geothermal plants it added to its nuclear fleet on 7 January 2026. (as of 2026-01-07)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1168165/000110465926001780/tm2532248d1_ex99-1.htm",
+   "said": "BALTIMORE and HOUSTON (January 7, 2026) ... Constellation (Nasdaq: CEG) today announced it has completed its acquisition of Calpine Corporation ... By uniting Constellation's zero-emission nuclear fleet with Calpine's industry-leading natural gas and geothermal generation"
+  },
+  {
+   "id": "c20.status",
+   "claim": "Constellation Energy Corporation: is Public, listed as Nasdaq: CEG, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1168165/000110465926001780/tm2532248d1_ex99-1.htm",
+   "said": "Constellation (Nasdaq: CEG) today announced it has completed its acquisition of Calpine Corporation"
+  },
+  {
+   "id": "c21.role",
+   "claim": "Berkshire Hathaway Energy: what it does in the niche: Holds 345 MW of geothermal plants in California's Imperial Valley through BHE Renewables. (as of 2026)",
+   "url": "https://www.brkenergy.com/assets/pdf/2026-BHE-Corporate-Overview.pdf",
+   "said": "Geothermal: BHE Renewables operates 345 megawatts of geothermal generation in California's Imperial Valley"
+  },
+  {
+   "id": "c21.status",
+   "claim": "Berkshire Hathaway Energy: is Subsidiary, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1081316/000108131626000026/bhe-20260930.htm",
+   "said": "Berkshire Hathaway Energy Company (\"BHE\"), a wholly owned subsidiary of Berkshire Hathaway Inc. (\"Berkshire Hathaway\")"
+  },
+  {
+   "id": "c21.owner",
+   "claim": "Berkshire Hathaway Energy: is owned by Berkshire Hathaway Inc.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1081316/000108131626000026/bhe-20260930.htm",
+   "said": "Berkshire Hathaway Energy Company (\"BHE\"), a wholly owned subsidiary of Berkshire Hathaway Inc. (\"Berkshire Hathaway\")"
+  },
+  {
+   "id": "c22.status",
+   "claim": "Amazon: is Public, listed as Nasdaq: AMZN, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
+   "said": "Common Stock, par value $.01 per share AMZN The Nasdaq Stock Market LLC"
+  },
+  {
+   "id": "c23.role",
+   "claim": "Cyrq Energy: what it does in the niche: Owns and runs geothermal plants: Soda Lake and Patua in Nevada, Thermo in Utah and Hudson Ranch in California. It sold Blue Mountain in Nevada to Ormat for USD 88 million in 2025. (as of 2025-08-08)",
+   "url": "https://cyrqenergy.com/cyrq-energy-completes-sale-of-blue-mountain-as-part-of-its-5-year-strategic-plan/",
+   "said": "Cyrq Energy Completes Sale of Blue Mountain as Part of Its 5-Year Strategic Plan August 8, 2025 ... an agreement to sell its Blue Mountain geothermal power facility in Nevada for $88 million to a subsidiary of Ormat Technologies, Inc. (NYSE:ORA) ... Currently, Cyrq owns several power generating facilities, including the Soda Lake and Patua geothermal power plants in north central Nevada, the Thermo geothermal power plant in south central Utah, and the Hudson Ranch geothermal power plant in southern California."
+  },
+  {
+   "id": "c23.status",
+   "claim": "Cyrq Energy: is Private, today",
+   "url": "https://www.swri.org/sites/default/files/documents/gems-donald-leger-2023.pdf",
+   "said": "Cyrq is the second largest privately held geothermal power producer in the U.S."
+  },
+  {
+   "id": "c23.owner",
+   "claim": "Cyrq Energy: is owned by Macquarie Asset Management, through an infrastructure fund, as Cyrq stated it in November 2023",
+   "url": "https://www.swri.org/sites/default/files/documents/gems-donald-leger-2023.pdf",
+   "said": "GEMS Workshop November 2023 ... Cyrq is a portfolio company of Macquarie Asset ... Management (MAM), a global infrastructure fund"
+  },
+  {
+   "id": "c24.role",
+   "claim": "Enel Green Power North America: what it does in the niche: Former owner: it sold two geothermal plants and a hybrid geothermal and solar plant to Ormat on 4 January 2024, in a portfolio sale of USD 274.6 million. (as of 2024-01-04)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000129644526000006/ora-20251231.htm",
+   "said": "On January 4, 2024, the Company closed a purchase transaction with Enel Green Power North America (\"EGPNA\"), a subsidiary of Enel SpA (ENEL.MI) to acquire a portfolio of assets which includes two contracted geothermal power plants, one triple hybrid power plant which consists of geothermal, solar PV, and solar thermal units, two stand-alone solar power plants, and two greenfield development assets, for a total cash consideration of $274.6 million"
+  },
+  {
+   "id": "c24.status",
+   "claim": "Enel Green Power North America: is Subsidiary, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000129644526000006/ora-20251231.htm",
+   "said": "On January 4, 2024, the Company closed a purchase transaction with Enel Green Power North America (\"EGPNA\"), a subsidiary of Enel SpA (ENEL.MI) to acquire a portfolio of assets which includes two contracted geothermal power plants, one triple hybrid power plant which consists of geothermal, solar PV, and solar thermal units, two stand-alone solar power plants, and two greenfield development assets, for a total cash consideration of $274.6 million"
+  },
+  {
+   "id": "c24.owner",
+   "claim": "Enel Green Power North America: is owned by Enel SpA",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000129644526000006/ora-20251231.htm",
+   "said": "On January 4, 2024, the Company closed a purchase transaction with Enel Green Power North America (\"EGPNA\"), a subsidiary of Enel SpA (ENEL.MI) to acquire a portfolio of assets which includes two contracted geothermal power plants, one triple hybrid power plant which consists of geothermal, solar PV, and solar thermal units, two stand-alone solar power plants, and two greenfield development assets, for a total cash consideration of $274.6 million"
+  },
+  {
+   "id": "c25.role",
+   "claim": "Controlled Thermal Resources: what it does in the niche: Plans the Hell's Kitchen plant at the Salton Sea in California: a first stage of 50 MW targeted for the first quarter of 2029, then 600 MW more. It is arranging about USD 420 million of debt for the first stage. (as of 2026-11-17)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030482/000121390026121345/ea0312653-425_plum4.htm",
+   "said": "structuring, arranging and syndicating the approximately $420 million debt financing for Stage 1 Power at its Hell's Kitchen project in Imperial County, California. Stage 1 Power is a planned 50 MW baseload geothermal power facility on the northern extension of the Salton Sea Known Geothermal Resource Area ... targeted for commercial operation in the first quarter of 2029. Stage 1 Power is planned to be followed by a further 600 MW"
+  },
+  {
+   "id": "c25.status",
+   "claim": "Controlled Thermal Resources: is Private, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030482/000121390026105490/ea030732501ex99-1.htm",
+   "said": "their previously announced proposed business combination. ... The Proposed Transactions are expected to close in the fourth quarter of 2026, subject to shareholder approval, regulatory approvals, and other customary closing conditions."
+  },
+  {
+   "id": "c26.role",
+   "claim": "Eavor: what it does in the niche: Canadian developer of closed-loop geothermal. It names the eastern United States among the regions it targets. (as of 2025)",
+   "url": "https://eavor.com/year-in-review-2025/",
+   "said": "Eavor is targeting regions where zero-emission power resources are constrained, including Japan and the eastern United States"
+  },
+  {
+   "id": "c26.status",
+   "claim": "Eavor: is Private, today",
+   "url": "https://eavor.com/investors/",
+   "said": "Eavor Technologies Inc. is a private company."
+  },
+  {
+   "id": "c26.owner",
+   "claim": "Eavor: its named investors include Backed by the Canada Growth Fund, the only backer named on the page",
+   "url": "https://eavor.com/year-in-review-2025/",
+   "said": "supported by programs like the Canada Growth Fund (CGF) ... CGF first invested $90 million in Eavor in October 2023, through a direct commitment in its Series B preferred equity fundraise."
+  },
+  {
+   "id": "c26.round",
+   "claim": "Eavor: its latest funding round is Series B preferred equity (the last raise the page calls equity), 90 million Canadian dollars from the Canada Growth Fund; the round's total is not on the page. The fund committed 138 million Canadian dollars more in June 2025, in a form the page does not state, 2023-10, from Canada Growth Fund",
+   "url": "https://eavor.com/year-in-review-2025/",
+   "said": "In June of 2025, CGF announced a commitment of $138 million CAD to support the development and deployment of Eavor's geothermal technology. CGF first invested $90 million in Eavor in October 2023, through a direct commitment in its Series B preferred equity fundraise."
+  },
+  {
+   "id": "c27.role",
+   "claim": "Oriah Geothermal: what it does in the niche: Holds land and geothermal rights in Idaho and Oregon: Ormat has exclusive access to evaluate about 185,000 acres held by it and its affiliates, for up to two plants of up to 1 GW, in which Oriah would be a minority investor. (as of 2026-12-07)",
+   "url": "https://investor.ormat.com/news-events/news/news-details/2026/Ormat-Technologies-Signs-Strategic-Joint-Development-Agreement-with-Oriah-Geothermal-to-Advance-Up-to-1-GW-of-Next-Generation-Geothermal-Power/default.aspx",
+   "said": "across a significant private land position in Idaho and Oregon. ... Ormat will have exclusive access to evaluate approximately 185,000 acres of land and geothermal rights held by Oriah and its affiliates ... The agreement contemplates the potential development of up to two geothermal power projects with aggregate generating capacity of up to 1 GW ... Oriah will provide the land and geothermal rights for the projects and participate in the geothermal power projects as a minority investor."
+  },
+  {
+   "id": "c27.status",
+   "claim": "Oriah Geothermal: is Private, today",
+   "url": "https://investor.ormat.com/news-events/news/news-details/2026/Ormat-Technologies-Signs-Strategic-Joint-Development-Agreement-with-Oriah-Geothermal-to-Advance-Up-to-1-GW-of-Next-Generation-Geothermal-Power/default.aspx",
+   "said": "Oriah is part of the Leon Power powered-land platform of Dan and Farris Wilks."
+  },
+  {
+   "id": "c27.owner",
+   "claim": "Oriah Geothermal: is owned by Dan and Farris Wilks, through their Leon Power platform",
+   "url": "https://investor.ormat.com/news-events/news/news-details/2026/Ormat-Technologies-Signs-Strategic-Joint-Development-Agreement-with-Oriah-Geothermal-to-Advance-Up-to-1-GW-of-Next-Generation-Geothermal-Power/default.aspx",
+   "said": "Oriah is part of the Leon Power powered-land platform of Dan and Farris Wilks."
+  },
+  {
+   "id": "c28.role",
+   "claim": "TerraWave Energy: what it does in the niche: Develops a laser drill for deep, superhot rock: it drilled a one-meter bore in basalt with laser energy alone in September 2026. (as of 2026-12-21)",
+   "url": "https://www.terrawave.energy/",
+   "said": "TerraWave is building a high-power, laser-based drilling system to reach deep, superhot rock ... WORLD FIRST · SEPTEMBER 2026 ... TerraWave drilled a one-meter vertical bore through solid basalt using laser energy alone"
+  },
+  {
+   "id": "c28.status",
+   "claim": "TerraWave Energy: is Private, today",
+   "url": "https://www.up.partners/portfolio",
+   "said": "TerraWave is developing high-power laser drilling technology to unlock vast geothermal resources deep beneath the Earth's surface. ... Founded 2024 Backed since 2026 Stage invested Seed Current stage Seed"
+  },
+  {
+   "id": "c28.owner",
+   "claim": "TerraWave Energy: its named investors include Backed by UP.Partners, the only backer named on the page",
+   "url": "https://www.up.partners/portfolio",
+   "said": "TerraWave is developing high-power laser drilling technology to unlock vast geothermal resources deep beneath the Earth's surface. ... Founded 2024 Backed since 2026 Stage invested Seed Current stage Seed"
+  },
+  {
+   "id": "c28.round",
+   "claim": "TerraWave Energy: its latest funding round is raise, its stage not named (a headline listed in the company's own newsroom), USD 22 million, 2026-12, from not named on the page",
+   "url": "https://www.terrawave.energy/newsroom",
+   "said": "Dec 6, 2026 TerraWave Raises $22 Million to Drill for Deep Geothermal Energy with Lasers"
+  },
+  {
+   "id": "c29.role",
+   "claim": "Hephae Energy Technology: what it does in the niche: Builds high-temperature drilling tools, in Houston, for geothermal developers that need to reach deeper, hotter rock. (as of 2026-12-21)",
+   "url": "https://elementalimpact.com/portfolio/",
+   "said": "Elemental's newest investment, Hephae, is building high-temperature drilling technologies that help geothermal developers reach deeper, hotter energy resources. ... Hephae High-temperature drilling technologies to unlock scalability for next-gen geothermal Houston, TX"
+  },
+  {
+   "id": "c29.status",
+   "claim": "Hephae Energy Technology: is Private, today",
+   "url": "https://elementalimpact.com/portfolio/",
+   "said": "Elemental's newest investment, Hephae, is building high-temperature drilling technologies that help geothermal developers reach deeper, hotter energy resources."
+  },
+  {
+   "id": "c29.owner",
+   "claim": "Hephae Energy Technology: its named investors include Backed by Elemental Impact, the only backer named on the page",
+   "url": "https://elementalimpact.com/portfolio/",
+   "said": "Elemental's newest investment, Hephae, is building high-temperature drilling technologies that help geothermal developers reach deeper, hotter energy resources."
+  },
+  {
+   "id": "c30.role",
+   "claim": "Critical Energy: what it does in the niche: Builds modular power plants for geothermal and waste heat, in sizes of 2.5 MW and 5 MW. Its first demonstration system made over 50 kW in testing. (as of 2026-12-21)",
+   "url": "https://criticalenergy.com/what-were-building/",
+   "said": "Deploy one, or run several in parallel to match the heat source at geothermal and waste heat recovery sites. Our first demo system has already generated over 50 kW in testing. ... Apex 2500L Net power output 2.5 MW ... Apex 5000M Net power output 5 MW"
+  },
+  {
+   "id": "c30.status",
+   "claim": "Critical Energy: is Private, today",
+   "url": "https://criticalenergy.com/",
+   "said": "06.18.26 MaC Venture Capital is excited to announce investment into Critical"
+  },
+  {
+   "id": "c30.owner",
+   "claim": "Critical Energy: its named investors include Backed by MaC Venture Capital, the only backer named on the page",
+   "url": "https://criticalenergy.com/",
+   "said": "06.18.26 MaC Venture Capital is excited to announce investment into Critical"
+  },
+  {
+   "id": "c31.role",
+   "claim": "AlterG Resources: what it does in the niche: Selected by the Department of Energy to test enhanced geothermal with a pair of deep horizontal wells in Pershing and Churchill Counties, Nevada. (as of 2026-09-21)",
+   "url": "https://www.energy.gov/hgeo/geothermal/pilots-and-demonstrations-next-generation-field-tests-and-drilling-new-resources",
+   "said": "AlterG Resources (Salt Lake City, Utah) — Field validate technical performance of EGS at commercially relevant depths in Pershing and Churchill Counties, Nevada, using a deep horizontal EGS well pair"
+  },
+  {
+   "id": "c32.role",
+   "claim": "GreenFire Energy: what it does in the niche: Selected by the Department of Energy to drill a well at the Sierra Army Depot in California that would confirm a deep geothermal resource. (as of 2026-09-21)",
+   "url": "https://www.energy.gov/hgeo/geothermal/pilots-and-demonstrations-next-generation-field-tests-and-drilling-new-resources",
+   "said": "GreenFire Energy Inc. (Oklahoma City, Oklahoma) — Confirm and characterize deep geothermal resource potential in Sierra Army Depot (California) by siting and drilling a vertical well targeting 204°C"
+  },
+  {
+   "id": "c33.role",
+   "claim": "400C Energy: what it does in the niche: Selected by the Department of Energy to deepen an existing geothermal well in Beaver County, Utah, and test for a high-temperature resource in the Salt Cove area. (as of 2026-09-21)",
+   "url": "https://www.energy.gov/hgeo/geothermal/pilots-and-demonstrations-next-generation-field-tests-and-drilling-new-resources",
+   "said": "400C Energy Inc. (Denver, Colorado) — Re-enter and deepen an existing geothermal well in Beaver County, Utah, to determine whether the Salt Cove area contains an extension of the nearby Roosevelt Hot Springs hydrothermal system, a high-temperature next-generation geothermal resource"
+  },
+  {
+   "id": "p1",
+   "claim": "plant Cape Station: is owned by Fervo Energy; outside investors, among them Granite Energy InvestCo (Catalyst) and Centaurus, hold project-level preferred equity in Phase I",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm",
+   "said": "Our Cape Station Phase I project is financed through agreements with Granite Energy InvestCo, LLC (\"Catalyst\") and Centaurus. The financing arrangements are held through Cape Phase I HoldCo, LLC and Cape PI Intermediate HoldCo, which are consolidated by the Company and accounted for as variable interest entities (\"VIEs\"). These arrangements involve project-level preferred equity"
+  },
+  {
+   "id": "p2",
+   "claim": "plant The Geysers: is owned by Calpine, which owns and operates 13 power plants there",
+   "url": "https://geysers.com/",
+   "said": "Calpine, the largest geothermal power producer in the U.S., owns and operates 13 power plants at The Geysers."
+  },
+  {
+   "id": "p3",
+   "claim": "plant Coso geothermal complex: is owned by Affiliates of Atlantica Sustainable Infrastructure; a sale to Ormat was agreed on 30 November 2026 and is expected to close toward the end of the first quarter of 2027",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000143774926038675/ex_1053597.htm",
+   "said": "November 30, 2026 ... it has entered into a definitive agreement with affiliates of Atlantica Sustainable Infrastructure plc (\"Atlantica\") to acquire the Coso geothermal power complex in California ... The acquisition is expected to close toward the end of the first quarter of 2027"
+  },
+  {
+   "id": "p4",
+   "claim": "plant Lightning Dock plant: is owned by Zanskar",
+   "url": "https://zanskargeothermal.substack.com/p/zanskar-selected-for-two-us-department",
+   "said": "Zanskar's operating Lightning Dock power plant in New Mexico"
+  },
+  {
+   "id": "p5",
+   "claim": "plant Salton Sea plants: is owned by BHE Renewables, of Berkshire Hathaway Energy",
+   "url": "https://www.brkenergy.com/assets/pdf/2026-BHE-Corporate-Overview.pdf",
+   "said": "Geothermal: BHE Renewables operates 345 megawatts of geothermal generation in California's Imperial Valley ... BHE Renewables is advancing lithium production research in California's Imperial Valley, where brine containing recoverable lithium is processed at the company's geothermal facilities."
+  },
+  {
+   "id": "p6",
+   "claim": "plant Hudson Ranch: is owned by Cyrq Energy",
+   "url": "https://cyrqenergy.com/cyrq-energy-completes-sale-of-blue-mountain-as-part-of-its-5-year-strategic-plan/",
+   "said": "Currently, Cyrq owns several power generating facilities, including ... the Hudson Ranch geothermal power plant in southern California."
+  },
+  {
+   "id": "p7",
+   "claim": "plant Project Obsidian: is owned by Quaise Energy, its developer; not built yet",
+   "url": "https://www.quaise.com/news/quaise-energy-signs-50-mw-geothermal-power-purchase-agreement-with-google",
+   "said": "Project Obsidian, Quaise's flagship project in Central Oregon"
+  }
+ ]
+}

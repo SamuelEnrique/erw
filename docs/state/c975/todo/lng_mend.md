@@ -1,0 +1,106 @@
+# What the `lng` store still lacks
+
+## Cells the second reader did not mark right
+
+- Caturus LLC: is owned by Kimmeridge (52.6%), Mubadala Energy (24.1%), CPP Investments (22.8%) and Caturus Management HoldCo (0.5%)
+  - page: https://www.energy.gov/documents/commonwealth-follow-questions
+  - the reader: wrong: The email gives 52.6%, 24.1%, 22.8% and 0.5% as ownership interests in Commonwealth LNG, not in Caturus LLC, which it does not name; Caturus's own release of 15 May 2026 puts CPP Investments' total stake in the Caturus platform at 31%, not 22.8%.
+- Delfin Midstream Inc.: is Private, today
+  - page: https://delfinmidstream.com/wp-content/uploads/2026/06/Delfin_FID-Press-Release.pdf
+  - the reader: wrong: The release names some of Delfin's investors but nowhere says the company is private or unlisted, and Delfin's own company page does not say it either.
+- Delfin Midstream Inc.: its latest funding round is investment in the first phase of the Delfin LNG project, not disclosed, 2026-06-03, from a group led by Global Infrastructure Partners, with Mitsui O.S.K. Lines, Vitol and Diameter Capital Partners
+  - page: https://delfinmidstream.com/wp-content/uploads/2026/06/Delfin_FID-Press-Release.pdf
+  - the reader: wrong: The page says the group agreed to invest in the first phase of the Delfin LNG project, so it is project money and not shown to be Delfin Midstream's own equity round; the only investment in the company the page mentions is Diameter's of the year before and MOL's from 2023.
+- Golden Pass LNG: what it does in the niche: Runs the Golden Pass LNG export terminal in Texas: Train 1 made its first LNG on 30 March 2026, and Trains 2 and 3 were under construction. (as of 2026-04-01)
+  - page: https://www.energy.gov/documents/20260401-doegp-semi-annual-reportpdf
+  - the reader: wrong: The dates and trains are right, but the page does not say the terminal is in Texas: Texas appears only in the Houston office address and in a gas supplier's name.
+- Louisiana LNG Infrastructure LLC: what it does in the niche: Holds the Louisiana LNG export terminal under construction near Lake Charles: 32% complete at the end of September 2026, first LNG targeted in 2029. (as of 2026-09-30)
+  - page: https://www.sec.gov/Archives/edgar/data/844551/000119312526427148/d166690dex991.htm
+  - the reader: wrong: The 32% and 2029 are right, but the cited quarterly report never says the site is near Lake Charles (Woodside's 2025 annual report does).
+- Louisiana LNG Infrastructure LLC: is Private, today
+  - page: https://www.sec.gov/Archives/edgar/data/844551/000162828026010858/exhibit152-2025annualrep.htm
+  - the reader: wrong: The same annual report calls Louisiana LNG Infrastructure LLC a subsidiary controlled by the Woodside Group, so its status is Subsidiary, not Private.
+- Louisiana LNG Infrastructure LLC: is owned by Woodside's Louisiana LNG LLC (60%) and Stonepeak (40%); Williams holds 10% of Louisiana LNG LLC
+  - page: https://www.sec.gov/Archives/edgar/data/844551/000162828026010858/exhibit152-2025annualrep.htm
+  - the reader: wrong: The same page's notes say Stonepeak held 57% (56.84%) of the shares at 31 December 2025 and Woodside 43%, a share that moves with contributions during construction and is expected to revert to 40% once the project earns revenue; 60/40 is the agreed split, not the holding at that date.
+- Bechtel Energy Inc.: is Private, today
+  - page: https://www.bechtel.com/impact/financials/
+  - the reader: wrong: The page speaks of the Bechtel group in its 2024 report ('Bechtel is a private company') and does not name Bechtel Energy Inc.; it says nothing of that company's own status, and it is more than a year old.
+- Cheniere Energy Partners, L.P.: what it does in the niche: Owns the Sabine Pass LNG export terminal in Louisiana, with more than 30 million tonnes a year of capacity, and an expansion of up to about 20 million. (as of 2026-09-30)
+  - page: https://www.sec.gov/Archives/edgar/data/1383650/000138365026000038/cqp-20260930.htm
+  - the reader: wrong: The page says the expansion of up to about 20 million tonnes is only being developed, before a final investment decision; the claim lists it as something the partnership owns and does not say it is unbuilt.
+- Woodside Energy Group Ltd: what it does in the niche: Builds Louisiana LNG near Lake Charles: it holds 90% of Louisiana LNG LLC and 60% of Louisiana LNG Infrastructure LLC; the project was 32% complete, with first LNG targeted in 2029. (as of 2026-09-30)
+  - page: https://www.sec.gov/Archives/edgar/data/844551/000119312526427148/d166690dex991.htm
+  - the reader: wrong: The stakes, the 32% and 2029 are on the page, but it never says the site is near Lake Charles (the 2025 annual report does, and that report also gives Woodside 43% of Louisiana LNG Infrastructure LLC's shares at the end of 2025 while Stonepeak funds construction).
+- Glenfarne: its latest funding round is investment in its Texas LNG project, whether equity or debt is not said, USD 500 million, 2026-07, from led by HPS Investment Partners, part of BlackRock
+  - page: https://www.energy.gov/sites/default/files/2026-10/Texas%20LNG%20Progress%20Report%20%28H1%202026%29_Final.pdf
+  - the reader: wrong: The page does not say the USD 500 million is equity, and it went to the Texas LNG project, not to Glenfarne itself; Latham & Watkins, who acted for Glenfarne, call it a financing with both preferred equity and senior financing work, so it is not shown to be the company's own latest equity round.
+- plant Rio Grande LNG terminal: is owned by NextDecade Corporation, in joint ventures: with Global Infrastructure Partners, GIC, Mubadala Investment Company and TotalEnergies on Train 4, and with the first three of them on Train 5
+  - page: https://www.sec.gov/Archives/edgar/data/1612720/000161272026000009/next-20251231.htm
+  - the reader: wrong: The owners of Phase 1 (Trains 1 to 3) are missing: the same 10-K says Phase 1 is also held in a joint venture with equity partners, from which NextDecade expects at most about 20.8% of distributions, so the claim reads as if NextDecade held the first three trains alone.
+- plant Louisiana LNG: is owned by Louisiana LNG Infrastructure LLC: Woodside's Louisiana LNG LLC (60%) and Stonepeak (40%)
+  - page: https://www.sec.gov/Archives/edgar/data/844551/000162828026010858/exhibit152-2025annualrep.htm
+  - the reader: wrong: A partner is missing: the same page says Williams holds 10% of Louisiana LNG LLC (Woodside 90%), so that company is not Woodside's alone; its notes also put Stonepeak's holding in the infrastructure company at 57% (56.84%) at 31 December 2025, expected to revert to 40% when revenue starts.
+- plant Port Fourchon LNG export terminal: is owned by Argent LNG, LLC, wholly held by Argent LNG HoldCo LLC
+  - page: https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf
+  - the reader: wrong: The chain stops short of the owners the page names: it goes on to say Argent LNG Holdings LLC owns a controlling equity interest in Argent LNG HoldCo LLC and Baker Hughes Energy Services LLC owns 5% of it.
+
+## Cells the store has empty
+
+- **Caturus LLC**: owner
+- **Delfin Midstream Inc.**: status, round
+- **Golden Pass LNG**: role
+- **Louisiana LNG Infrastructure LLC**: role, status, owner, round
+- **Plaquemines Expansion**: role, status, owner, round
+- **Bechtel Energy Inc.**: status, owner, round
+- **XRG**: role
+- **Cheniere Energy Partners, L.P.**: role
+- **Woodside Energy Group Ltd**: role
+- **Glenfarne**: owner, round
+- **QatarEnergy**: status, owner, round
+- **Stonepeak**: status, owner, round
+- **Kimmeridge**: status, owner, round
+- **CPP Investments**: status, owner, round
+- plant **Rio Grande LNG terminal**: owner
+- plant **Louisiana LNG**: owner
+- plant **Port Fourchon LNG export terminal**: owner
+- event 2026-12-01: Order Granting Long-Term Authorization to Export Liquefied Natural Gas to Free Trade Agreement and Non-Free Trade Agreement Nations (DOE/HGEO Order No. 5527) (D: not read first-hand
+- event 2026-11-30: Cheniere Energy announced a positive final investment decision on the first phase of the SPL Expansion Project, adding 6.5 to 7.0 million tonnes per annum of LN: not read first-hand
+- event 2026-11-12: Sempra closed the sale of a 45% equity interest in Sempra Infrastructure Partners to the KKR Partners, kept 25% and deconsolidated the partnership.: not read first-hand
+- event 2026-10-31: Venture Global's Plaquemines Phase 1 began commercial operation, just over 53 months after its final investment decision.: not read first-hand
+- event 2026-10-20: The Federal Energy Regulatory Commission voted unanimously to propose an LNG blanket authorization program letting eligible activities at LNG facilities proceed: not read first-hand
+- event 2026-10-07: The ICC International Court of Arbitration informed Venture Global Calcasieu Pass that a partial final award was issued in its arbitration with Galp Trading, fi: not read first-hand
+- event 2026-10-01: Venture Global and ConocoPhillips announced a 20-year sales and purchase agreement under which ConocoPhillips will buy 1.0 million tonnes per annum of LNG start: not read first-hand
+- event 2026-09-29: Cheniere Marketing entered into a long-term LNG sale and purchase agreement with Petrobras for approximately 0.8 million tonnes per annum of LNG on a free-on-bo: not read first-hand
+- event 2026-09: The United States exported 17.77 Bcf/d of LNG to 34 countries in September 2026, the highest rate for the month of September since tracking began in 1997.: not read first-hand
+- event 2026-08-28: Cheniere Energy, Inc. completed its Corpus Christi Liquefaction Stage 3 Project in Texas, taking custody and control of the seventh and last LNG train.: not read first-hand
+- event 2026-08-25: The D.C. Circuit Court of Appeals rejected environmental groups' challenge to the Federal Energy Regulatory Commission's authorization of Venture Global's CP2 L: not read first-hand
+- event 2026-08-17: Venture Global CP2 LNG, LLC, Venture Global CP Express, LLC; Notice of Scoping Period Requesting Comments on Environmental Issues for the Proposed CP2 LNG Expan: not read first-hand
+- event 2026-08-03: Venture Global CP2 LNG, LLC; Application for Long-Term Authorization To Export Liquefied Natural Gas to Non-Free Trade Agreement Nations (notice, Docket No. 26-: not read first-hand
+- event 2026-08-03: Rio Grande LNG Train 6, LLC; Notice of Intent To Prepare an Environmental Impact Statement for the Proposed Rio Grande LNG Expansion Project, Request for Commen: not read first-hand
+- event 2026-07-28: Order Amending Long-Term Authorization to Export Liquefed [sic] Natural Gas to Non-Free Trade Agreement Countries (DOE/HGEO Order No. 4410-B) (Department of Ene: not read first-hand
+- event 2026-07-23: The Department of Energy authorized Argent LNG, LLC to export LNG from its proposed Port Fourchon project in Louisiana, equivalent to 1,293.75 Bcf/yr of natural: not read first-hand
+- event 2026-07: NextDecade's Phase 1 LLC completed an offering of USD 3.5 billion aggregate principal amount of senior secured notes.: not read first-hand
+- event 2026-06-26: Rio Grande LNG Train 6, LLC; Application for Long-Term Authorization To Export Liquefied Natural Gas to Non-Free Trade Agreement Nations (notice, Docket No. 26-: not read first-hand
+- event 2026-06-03: Delfin Midstream reached a final investment decision on the first US floating LNG export vessel off Louisiana, adding about 4.4 million metric tons/year of capa: not read first-hand
+- event 2026-06: Delfin Midstream named offtakers for its floating LNG project: Expand Energy, Centrica, SEFE, Vitol and Gunvor.: not read first-hand
+- event 2026-06: Cheniere issued USD 1.0 billion of 5.350% Senior Notes due 2036 and USD 750 million of 6.050% Senior Notes.: not read first-hand
+- event 2026-05-26: Order Amending Long-Term Authorization to Export Liquefied Natural Gas to Non-Free Trade Agreement Countries (DOE/HGEO Order No. 4374-B) (Department of Energy):: not read first-hand
+- event 2026-05-15: Caturus announced a positive final investment decision for the 9.5 million tonnes per annum Commonwealth LNG export facility in Cameron Parish, Louisiana, with : not read first-hand
+- event 2026-05-06: The Department of Energy Hydrocarbons and Geothermal Energy Office issued Order No. 5418 authorizing Plaquemines Expansion to export LNG, equivalent to 1,624.25: not read first-hand
+- event 2026-04-30: The Department of Energy granted Cameron LNG an extension of its export commencement deadline from 5 May 2026 to 16 March 2033.: not read first-hand
+- event 2026-04-22: Golden Pass LNG, the 9th US LNG export terminal, shipped its first cargo from Train 1.: not read first-hand
+- event 2026-04-02: The Department of Energy authorized Southern LNG Company to export LNG from the Elba Island Terminal to non-FTA countries, in a volume equivalent to 28.25 billi: not read first-hand
+- event 2026-03-30: Golden Pass LNG achieved first LNG production from Train 1 as it began commissioning and startup.: not read first-hand
+- event 2026-03-18: An attack on the Ras Laffan LNG export facility in Qatar damaged two liquefaction trains, representing 17% of Qatari export capacity, and QatarEnergy estimated : not read first-hand
+- event 2026-03-13: Venture Global Inc. announced a final investment decision and financing close for the second phase of its CP2 terminal in Louisiana, an expansion valued at USD : not read first-hand
+- event 2026-03-13: Order Amending Long-Term Authorization to Export Liquefied Natural Gas to Non-Free Trade Agreement Nations (DOE/HGEO Order No. 4446-B) (Department of Energy): R: not read first-hand
+- event 2026-03-04: QatarEnergy declared force majeure, forcing Asian buyers that import over 80% of Qatari gas to compete for spot cargoes, as the strait closure affected over 10 : not read first-hand
+- event 2026-02-27: Venture Global and Hanwha Aerospace announced a 20-year sales and purchase agreement for 1.5 million tonnes per annum of LNG starting in 2030.: not read first-hand
+- event 2026-02-26: Order Granting Long-Term Authorization to Export Liquefied Natural Gas to Non-Free Trade Agreement Nations (DOE/HGEO Order No. 5391) (Department of Energy): Let: not read first-hand
+- event 2026-02-10: The Department of Energy issued an order on Golden Pass LNG Terminal LLC's application for blanket authorization, effective for two years from 30 March 2026 thr: not read first-hand
+- event 2026-02-06: The Pipeline and Hazardous Materials Safety Administration issued a Correction Action Order to Delfin after the pipeline rupture, in Docket No. CPF 4-2026-028-C: not read first-hand
+- event 2026-02-03: Delfin pipeline ruptured about 650 feet north of the shoreline during testing, causing a fire and release of approximately 56 MMcf of natural gas.: not read first-hand
+- event 2026-01-27: XRG, owned by the Abu Dhabi National Oil Company, announced it will acquire an additional 7.6% equity interest in Trains 4 and 5 at NextDecade's Rio Grande LNG : not read first-hand
+- event 2026-01: An arbitration tribunal ruled in Venture Global's favor in its dispute with Repsol, with the International Chamber of Commerce denying Repsol's claims and award: not read first-hand
+- event 2025-12-16: The Department of Energy extended Louisiana LNG's deadline to commence exports from 2 May 2026 to 31 December 2029.: not read first-hand

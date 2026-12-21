@@ -1,0 +1,1421 @@
+{
+ "version": 1,
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "built": "2026-12-21",
+ "built_from": [
+  "docs/state/c930/reports/ev_try1.md",
+  "docs/state/c930/reports/ev_try2.md",
+  "docs/state/c930/reports/ev_try3.md",
+  "docs/state/c930/reports/ev_try4.md",
+  "docs/state/c930/reports/ev_try5.md",
+  "docs/state/c950/company_faults_c945.json"
+ ],
+ "companies": [
+  {
+   "name": "Tesla",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/tsla-20261021.htm"
+    ],
+    "said": "Common stock TSLA The Nasdaq Global Select Market",
+    "publisher": "Tesla (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "ticker": "Nasdaq: TSLA"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Runs the Supercharger network, 8,904 stations and 84,465 connectors worldwide at the end of September 2026, and sells Superchargers to site owners, a program now above 600 stalls.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm"
+    ],
+    "said": "Supercharger stations 7,753 8,182 8,463 8,704 8,904 Supercharger connectors 73,817 77,682 79,918 82,357 84,465 ... Our Supercharger for Business program also grew to over 600 stalls. These customer- owned chargers allow us to further scale the charging network",
+    "publisher": "Tesla",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-09-30"
+   }
+  },
+  {
+   "name": "EVgo",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000032/exhibit991evgoearningsrele.htm"
+    ],
+    "said": "EVgo Inc. (Nasdaq: EVGO) (“EVgo” or the “Company”), one of the nation’s largest providers of public fast charging infrastructure for electric vehicles (EVs)",
+    "publisher": "EVgo",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "ticker": "Nasdaq: EVGO"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "ev_try2 a",
+     "says": "EVgo's USD 225 million loan says other lenders not named; its release names them"
+    },
+    {
+     "cell": "round",
+     "reader": "ev_try2 b",
+     "says": "EVgo's USD 225 million loan: lenders named in its own release"
+    },
+    {
+     "cell": "round",
+     "reader": "ev_try4 a",
+     "says": "EVgo's USD 225 million loan row omits the further USD 75 million"
+    },
+    {
+     "cell": "round",
+     "reader": "ev_try4 b",
+     "says": "EVgo's USD 225 million loan row incomplete"
+    }
+   ]
+  },
+  {
+   "name": "ChargePoint",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1777393/000162828026077081/chpt8-kerfy2027q3exx991.htm"
+    ],
+    "said": "ChargePoint Holdings, Inc. (NYSE:CHPT)",
+    "publisher": "ChargePoint",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: CHPT"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Sells chargers and charging software to site owners, DC fast chargers among them (its new Express Solo), and connects drivers to about 1.5 million public and private ports worldwide.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1777393/000162828026077081/chpt8-kerfy2027q3exx991.htm"
+    ],
+    "said": "ChargePoint accelerated commercialization of Express Solo, its next-generation DC fast charging platform ... connecting them to approximately 1.5 million public and private charging ports worldwide",
+    "publisher": "ChargePoint",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-03"
+   }
+  },
+  {
+   "name": "Electrify America",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://ww2.arb.ca.gov/our-work/programs/volkswagen-zero-emission-vehicle-zev-investment-commitment"
+    ],
+    "said": "The Volkswagen (VW) Zero Emission Vehicle (ZEV) Investment Commitment (Commitment) requires VW subsidiary Electrify America to invest $800 million in California",
+    "publisher": "California Air Resources Board",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Volkswagen, with Siemens a minority shareholder since 2022",
+    "pages": [
+     "https://press.siemens.com/global/en/pressrelease/volkswagen-and-siemens-invest-electrify-americas-ambitious-growth-plan"
+    ],
+    "said": "confirms Volkswagen's successful e-mobility strategy in North America ... Siemens becomes a minority shareholder in Electrify America with a low triple-digit million USD investment and will hold a seat on the board.",
+    "publisher": "Siemens",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "ev_try2 a",
+     "says": "Electrify America's 2022 round given as amount not disclosed; it was USD 450 million"
+    },
+    {
+     "cell": "round",
+     "reader": "ev_try2 b",
+     "says": "Electrify America's 2022 round given as amount not disclosed"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "ev_try3 a",
+     "says": "Electrify America's status Not stated; it is a Volkswagen Group of America subsidiary"
+    },
+    {
+     "cell": "round",
+     "reader": "ev_try3 a",
+     "says": "Electrify America's June 2022 round given as not disclosed"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "ev_try3 b",
+     "says": "Electrify America's status and owner not stated"
+    },
+    {
+     "cell": "round",
+     "reader": "ev_try3 b",
+     "says": "Electrify America's latest round given as not disclosed"
+    }
+   ],
+   "role": {
+    "value": "Operates a public network of fast chargers open to all EVs, more than 6,200 chargers at more than 1,200 stations in North America.",
+    "pages": [
+     "https://www.electrifyamerica.com/"
+    ],
+    "said": "Electrify America operates the largest open Hyper-Fast charging network in the U.S. ... 6,200+ Hyper-Fast EV Chargers in North America 1,200+ EV Charging Stations in North America",
+    "publisher": "Electrify America",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "IONNA",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://group.mercedes-benz.com/technology/e-mobility/charging/joint-venture-ionna.html"
+    ],
+    "said": "IONNA is a joint venture of seven of the world's foremost automakers: BMW, General Motors, Honda, Hyundai, Kia, Mercedes-Benz, and Stellantis.",
+    "publisher": "Mercedes-Benz Group",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "A joint venture of eight automakers: BMW, General Motors, Honda, Hyundai, Kia, Mercedes-Benz, Stellantis and Toyota (the page gives no shares)",
+    "pages": [
+     "https://www.ionna.com/news/toyota-invests-in-ionnas-ev-charging-network/"
+    ],
+    "said": "Toyota has joined seven other automakers as an investor in IONNA ... Toyota is the latest manufacturer to join in its support of the EV charging company, with BMW, GM, Honda, Hyundai, Kia, Mercedes-Benz and Stellantis also pledging support.",
+    "publisher": "IONNA",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "ev_try2 a",
+     "says": "IONNA's status says Subsidiary; it is an eight-automaker joint venture"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "ev_try2 b",
+     "says": "IONNA's status says Subsidiary"
+    },
+    {
+     "cell": "round",
+     "reader": "ev_try4 b",
+     "says": "IONNA's founding capital not given"
+    },
+    {
+     "cell": "round",
+     "reader": "ev_try5 a",
+     "says": "IONNA's latest round is Toyota's joining, not a round"
+    },
+    {
+     "cell": "round",
+     "reader": "ev_try5 b",
+     "says": "IONNA's latest round is Toyota's joining in July 2024"
+    }
+   ],
+   "role": {
+    "value": "Builds and runs a public fast charging network for all EVs, with over 220 locations in November 2026.",
+    "pages": [
+     "https://www.ionna.com/news/ionna-and-automaker-partners-prove-network-scale-with-multiple-cross-country-road-trips/"
+    ],
+    "said": "IONNA, the EV charging network founded by eight of the world’s leading automakers ... charging at roughly 30% of IONNA’s over 220 locations along the way",
+    "publisher": "IONNA",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-11-18"
+   }
+  },
+  {
+   "name": "Walmart",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://corporate.walmart.com/news/2026/08/21/walmart-energizes-100th-store-with-ev-fast-charging-in-monument-co"
+    ],
+    "said": "Walmart Inc. (Nasdaq: WMT)",
+    "publisher": "Walmart",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "ticker": "Nasdaq: WMT"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Owns and operates its own fast charging at its stores: 100 stores in 20 states in August 2026.",
+    "pages": [
+     "https://corporate.walmart.com/news/2026/08/21/walmart-energizes-100th-store-with-ev-fast-charging-in-monument-co"
+    ],
+    "said": "Walmart celebrated the opening of its 100th company-owned and operated electric vehicle (EV) fast-charging site ... Walmart EV Chargers are now available at 100 stores across 20 states.",
+    "publisher": "Walmart",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-08-21"
+   }
+  },
+  {
+   "name": "Revel",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://gorevel.com/"
+    ],
+    "said": "June 30th, 2026 Revel is now part of Voltera",
+    "publisher": "Revel",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Voltera",
+    "pages": [
+     "https://gorevel.com/"
+    ],
+    "said": "June 30th, 2026 Revel is now part of Voltera",
+    "publisher": "Revel",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "ev_try2 a",
+     "says": "Revel's latest round not disclosed, though its loan is in the report and its Series B is public"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "ev_try2 b",
+     "says": "Revel's row is of February 2025; it has agreed to combine with Voltera under EQT"
+    },
+    {
+     "cell": "round",
+     "reader": "ev_try2 b",
+     "says": "Revel's latest round not disclosed, though its Series B is public"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "ev_try4 a",
+     "says": "Revel's row says Private; it is part of Voltera since June 2026"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "ev_try4 b",
+     "says": "Revel's status rests on old sources and is wrong or stale"
+    },
+    {
+     "cell": "round",
+     "reader": "ev_try4 b",
+     "says": "Revel's latest round given as not disclosed"
+    }
+   ],
+   "role": {
+    "value": "Runs public fast charging hubs in dense cities, 100 live stalls and more than 260 coming, now as part of Voltera.",
+    "pages": [
+     "https://gorevel.com/"
+    ],
+    "said": "Revel is now part of Voltera ... 100 live charging stalls 260+ stalls coming soon",
+    "publisher": "Revel",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "Electric Era Technologies, Inc.",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1823119/000182311925000002/xslFormDX01/primary_doc.xml"
+    ],
+    "said": "Notice of Exempt Offering of Securities ... Name of Issuer Electric Era Technologies, Inc. ... X Rule 506(b)",
+    "publisher": "Electric Era Technologies (SEC Form D)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "owner: its Forms D of 2023 and 2025 name no investor; its about page shows investors as logos without text; the 2023 releases that name them (Series A, Chevron Technology Ventures) are on businesswire.com, whose robots file did not answer",
+    "round: the second reader marked what was found wrong: Not the latest: the company's own later Form D (0001823119-25-000002, the page of c8.status, signed 2025-08-19) reports debt with warrants, first sale 2025-08-08, USD 8,879,990 sold of USD 15,000,000 to 15 investors."
+   ],
+   "leads": [],
+   "role": {
+    "value": "Makes battery-backed DC fast chargers and installs them for retailers, among them Costco and Love's.",
+    "pages": [
+     "https://www.prnewswire.com/news/electric-era/"
+    ],
+    "said": "Electric Era EV Chargers Go Live at Love's ... Electric Era Sets New Industry Standard With 54-day DC Fast Charger Installation at Florida Costco Wholesale Location ... Electric Era, the Seattle-based full-service EV charging solutions provider with patented battery-backed technology",
+    "publisher": "Electric Era (PR Newswire)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2025-10-07"
+   }
+  },
+  {
+   "name": "Voltera",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.volterapower.com/post/voltera-opens-12-charging-hubs-for-electric-ride-hail-robotaxi-fleets-in-2026"
+    ],
+    "said": "Backed by long-term partners EQT and Global Infrastructure Partners, a part of BlackRock, Voltera can secure land in one location",
+    "publisher": "Voltera",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "EQT (majority) and Global Infrastructure Partners, a part of BlackRock (minority)",
+    "pages": [
+     "https://www.volterapower.com/post/voltera-and-revel-announce-combination-to-create-scaled-ev-infrastructure-platform-for-fleet-and-autonomous-mobility"
+    ],
+    "said": "EQT will serve as the majority owner of the combined company, with Global Infrastructure Partners, a part of BlackRock, Revel’s existing lead sponsor, retaining a minority stake.",
+    "publisher": "Voltera",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "ev_try2 b",
+     "says": "Revel's row is of February 2025; it has agreed to combine with Voltera under EQT"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "ev_try4 a",
+     "says": "Revel's row says Private; it is part of Voltera since June 2026"
+    }
+   ],
+   "role": {
+    "value": "Owns and operates charging hubs for ride-hail and robotaxi fleets and some public sites, 26 operating sites with 822 stalls in December 2026, after its merger with Revel in the same year.",
+    "pages": [
+     "https://www.volterapower.com/post/voltera-opens-12-charging-hubs-for-electric-ride-hail-robotaxi-fleets-in-2026"
+    ],
+    "said": "Expansion brings Voltera’s portfolio to 26 operating sites, with 822 charging stalls ... Voltera’s portfolio includes dedicated fleet hubs and public charging sites ... Voltera’s expansion follows its merger with Revel earlier this year",
+    "publisher": "Voltera",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-10"
+   }
+  },
+  {
+   "name": "LS Power",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.lspower.com/about-us/"
+    ],
+    "said": "LS Power is a family and employee-owned development, investment, and operating company focused on the power and energy infrastructure sector.",
+    "publisher": "LS Power",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Its founding family and its employees",
+    "pages": [
+     "https://www.lspower.com/about-us/"
+    ],
+    "said": "LS Power is a family and employee-owned development, investment, and operating company focused on the power and energy infrastructure sector.",
+    "publisher": "LS Power",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "closely held"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "ev_try3 a",
+     "says": "LS Power's status Not stated; it is privately held"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "ev_try3 b",
+     "says": "LS Power's status Not stated"
+    }
+   ],
+   "role": {
+    "value": "Controls the charging network EVgo with about 56% of its votes and on 2 November 2026 proposed to buy the Class A shares it does not own for USD 2.00 each in cash.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000027/exhibit991pressrelease2026.htm"
+    ],
+    "said": "to acquire all of the outstanding shares of EVgo’s Class A common stock not currently owned by LS Power for cash consideration of $2.00 per share. LS Power currently holds approximately 56% of the combined voting power of EVgo’s outstanding common stock.",
+    "publisher": "EVgo",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-11-02"
+   }
+  },
+  {
+   "name": "Kempower",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://investors.kempower.com/share/"
+    ],
+    "said": "Kempower’s share has been listed on the main list of Nasdaq Helsinki. ... The trading code of the shares is KEMPOWR",
+    "publisher": "Kempower",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "ticker": "Nasdaq Helsinki: KEMPOWR"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Designs and makes DC fast charging systems, sold in North America to charge point operators and retail sites as well as fleets.",
+    "pages": [
+     "https://kempower.com/america/"
+    ],
+    "said": "Kempower offers cutting-edge charging solutions in North America. ... Kempower designs and manufactures reliable and user-friendly DC fast-charging solutions for electric vehicles. ... Experience the fastest public EV charging solutions for CPOs and retail",
+    "publisher": "Kempower",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "BTC Power",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: btcpower.com and its 2026 releases name no owner; the last primary page is innogy's release of 2 July 2018 that it bought the company, and E.ON, which took over innogy, refuses the reader (eon.com and annualreport.eon.com, robots file HTTP 403)",
+    "owner: as for status: only innogy's purchase of 2018 is on a page that can be read, which does not prove the owner today",
+    "round: no equity round on btcpower.com or in its PR Newswire releases"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "ev_try4 a",
+     "says": "BTC Power's status and owner Not stated"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "ev_try4 b",
+     "says": "BTC Power's status and owner Not stated"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "ev_try5 a",
+     "says": "BTC Power's status and owner Not stated"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "ev_try5 b",
+     "says": "BTC Power's status and owner Not stated"
+    }
+   ],
+   "role": {
+    "value": "Makes DC fast and AC chargers in Irvine, California, with more than 25,000 systems sold; in December 2026 it launched a 320 kW fast charger built to meet the federal NEVI minimum.",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/btc-power-launches-320-kw-all-in-one-dc-fast-charger-that-meets-nevi-minimums-from-one-enclosure-302972879.html"
+    ],
+    "said": "BTC POWER today introduced three EV chargers, led by the 320 kW All-in-One DC fast charger, which delivers 160 kW per port and meets the 150 kW-per-port minimum for NEVI ... with 25,000+ charging systems sold across 4 continents ... its headquarters and Buy America production facility in Irvine, Calif",
+    "publisher": "BTC POWER (PR Newswire)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "Alpitronic Americas",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.commerce.nc.gov/news/press-releases/2023/05/23/italian-tech-company-create-300-jobs-mecklenburg-county-new-us-headquarters-ev-charging-operations"
+    ],
+    "said": "Italian Tech Company to Create 300 Jobs in Mecklenburg County as New U.S. Headquarters for EV Charging Operations ... alpitronic Americas LLC, a manufacturer of high-power electric vehicle charging stations ... Founded in Bolzano, Italy in 2009, alpitronic is the developer and producer of the hypercharger",
+    "publisher": "North Carolina Department of Commerce",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Alpitronic, of Bolzano, Italy",
+    "pages": [
+     "https://www.commerce.nc.gov/news/press-releases/2023/05/23/italian-tech-company-create-300-jobs-mecklenburg-county-new-us-headquarters-ev-charging-operations"
+    ],
+    "said": "Italian Tech Company to Create 300 Jobs in Mecklenburg County as New U.S. Headquarters for EV Charging Operations ... alpitronic Americas LLC, a manufacturer of high-power electric vehicle charging stations ... Founded in Bolzano, Italy in 2009, alpitronic is the developer and producer of the hypercharger",
+    "publisher": "North Carolina Department of Commerce",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "ev_try4 a",
+     "says": "Alpitronic Americas' status Not stated"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "ev_try4 b",
+     "says": "Alpitronic Americas' status Not stated"
+    }
+   ],
+   "role": {
+    "value": "The US arm of the maker of Hypercharger DC fast chargers; it will build models up to the HYC1000 at a USD 33.94 million plant in Fort Mill, South Carolina, due to start in February 2027.",
+    "pages": [
+     "https://www.sccommerce.com/newsroom/alpitronic-americas-selects-york-county-first-south-carolina-operation"
+    ],
+    "said": "Alpitronic Americas, Inc. (Alpitronic), a manufacturer of DC fast-charging hardware ... The company’s $33.94 million investment will create 70 new jobs. ... in Fort Mill, Alpitronic will manufacture various chargers in its Hypercharger line, including the HYC400 and highly anticipated HYC1000. ... Initial operations are expected to be online in February 2027.",
+    "publisher": "South Carolina Department of Commerce",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-11-18"
+   }
+  },
+  {
+   "name": "Rivian",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1874178/000187417826000066/rivn-20260930.htm"
+    ],
+    "said": "Class A common stock, $0.001 par value per share RIVN The Nasdaq Stock Market",
+    "publisher": "Rivian (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "ticker": "Nasdaq: RIVN"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Makes its own DC fast chargers and operates them as the Rivian Adventure Network, over 95% of it open to other makers' EVs.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1874178/000187417826000066/rivn-20260930.htm"
+    ],
+    "said": "We design, develop, and manufacture Rivian Adventure Network Direct Current fast chargers which we operate at sites across North America ... Over 95% of our Rivian Adventure Network is open to non-Rivian EVs",
+    "publisher": "Rivian (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-09-30"
+   }
+  },
+  {
+   "name": "bp pulse",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.prnewswire.com/news/bp-pulse/"
+    ],
+    "said": "bp's global EV charging business, bp pulse",
+    "publisher": "bp (PR Newswire)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": null,
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [
+    "owner: the second reader marked what was found wrong: The page says less than the claim: it lists bp pulse only among the trade marks of the bp group and does not say who owns the charging business."
+   ],
+   "leads": [],
+   "role": {
+    "value": "bp's EV charging business; in July 2024 it signed to install and operate fast charging Gigahubs on 75 sites with Simon in the US.",
+    "pages": [
+     "https://www.prnewswire.com/news/bp-pulse/"
+    ],
+    "said": "bp signs deal with Simon® to expand ultra-fast EV charging network in US ... bp's global EV charging business, bp pulse, to install and operate EV charging Gigahubs on 75 sites",
+    "publisher": "bp (PR Newswire)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2024-07-10"
+   }
+  },
+  {
+   "name": "Blink Charging",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1429764/000149315226050225/ex99-1.htm"
+    ],
+    "said": "Blink Charging Co. (NASDAQ: BLNK)",
+    "publisher": "Blink Charging",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "ticker": "Nasdaq: BLNK"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Mercedes-Benz High-Power Charging",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://group.mercedes-benz.com/company/north-america/mercedes-benz-high-power-charging.html"
+    ],
+    "said": "Mercedes-Benz High-Power-Charging is a joint venture between subsidiaries of Mercedes-Benz Group and MN8 Energy LLC.",
+    "publisher": "Mercedes-Benz Group",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "A joint venture between subsidiaries of Mercedes-Benz Group and MN8 Energy LLC (the page gives no shares)",
+    "pages": [
+     "https://group.mercedes-benz.com/company/north-america/mercedes-benz-high-power-charging.html"
+    ],
+    "said": "Mercedes-Benz High-Power-Charging is a joint venture between subsidiaries of Mercedes-Benz Group and MN8 Energy LLC.",
+    "publisher": "Mercedes-Benz Group",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Runs a fast charging network open to all brands, more than 775 charging points in 25 states and British Columbia in June 2026.",
+    "pages": [
+     "https://group.mercedes-benz.com/company/north-america/mercedes-benz-high-power-charging.html"
+    ],
+    "said": "the network provides charging facilities for electric vehicles from different brands. With more than 775 charging points across 25 U.S. states and British Columbia, Canada ... This article was last updated in June 2026.",
+    "publisher": "Mercedes-Benz Group",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-06"
+   }
+  },
+  {
+   "name": "Pilot",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm"
+    ],
+    "said": "On January 16, 2024, Berkshire acquired the remaining 20% noncontrolling interest and Pilot became an indirect wholly-owned subsidiary.",
+    "publisher": "Berkshire Hathaway (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Berkshire Hathaway",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm"
+    ],
+    "said": "On January 16, 2024, Berkshire acquired the remaining 20% noncontrolling interest and Pilot became an indirect wholly-owned subsidiary.",
+    "publisher": "Berkshire Hathaway (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Travel center chain that offers EV charging at about 245 of its sites at the end of 2025, under an agreement with General Motors for up to 2,000 fast charging stalls at up to 500 US locations.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm"
+    ],
+    "said": "Pilot provides charging stations for electric vehicles at approximately 245 travel centers in connection with an agreement with General Motors to develop a nationwide electric vehicle fast charger network of up to 2,000 charging stalls in up to 500 U.S. locations.",
+    "publisher": "Berkshire Hathaway (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2025-12-31"
+   }
+  },
+  {
+   "name": "General Motors",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000013/gm-20251231.htm"
+    ],
+    "said": "Common Stock, $0.01 par value GM New York Stock Exchange",
+    "publisher": "General Motors (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: GM"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Partner of Pilot and EVgo in a network of up to 2,000 fast charging stalls at Pilot sites, which Pilot owns.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm"
+    ],
+    "said": "with Pilot Travel Centers LLC (the “Pilot Company”) and General Motors LLC (“GM”) to build, operate, and maintain up to 2,000 stalls served by DC chargers that the Pilot Company will own. The stalls will be located at the Pilot Company sites across the U.S.",
+    "publisher": "EVgo (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-09-30"
+   }
+  },
+  {
+   "name": "Costco",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"
+    ],
+    "said": "Our common stock trades on the NASDAQ Global Select Market, under the symbol “COST.”",
+    "publisher": "Costco (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "ticker": "Nasdaq: COST"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Warehouse club that hosts fast charging at some US warehouses; Electric Era installed DC fast chargers at a Florida warehouse in 54 days in 2025.",
+    "pages": [
+     "https://www.prnewswire.com/news/electric-era/"
+    ],
+    "said": "Jun 19, 2025, 10:00 ET Unprecedented: Electric Era Sets New Industry Standard With 54-day DC Fast Charger Installation at Florida Costco Wholesale Location ... Electric Era Powers Costco's Rapid EV Charging Rollout",
+    "publisher": "Electric Era (PR Newswire)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2025-06-19"
+   }
+  },
+  {
+   "name": "SparkCharge",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sparkcharge.io/post/sparkcharge-raises-30-5-million-in-capital-to-accelerate-mobile-ev-charging-expansion"
+    ],
+    "said": "Venture capital and strategic investment firms participated in the Series A-1",
+    "publisher": "SparkCharge",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Monte's Fam (lead), Collab Capital, Cleveland Avenue, Non-sibi Ventures, Elemental Impact and MarcyPen",
+    "pages": [
+     "https://www.sparkcharge.io/post/sparkcharge-raises-30-5-million-in-capital-to-accelerate-mobile-ev-charging-expansion"
+    ],
+    "said": "today announced the close of a $15.5 million Series A-1 funding round led by Monte’s Fam ... Venture capital and strategic investment firms participated in the Series A-1, including Collab Capital, Cleveland Avenue, Non-sibi Ventures, Elemental Impact, and MarcyPen.",
+    "publisher": "SparkCharge",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series A-1, USD 15.5 million",
+    "pages": [
+     "https://www.sparkcharge.io/post/sparkcharge-raises-30-5-million-in-capital-to-accelerate-mobile-ev-charging-expansion"
+    ],
+    "said": "today announced the close of a $15.5 million Series A-1 funding round led by Monte’s Fam ... Venture capital and strategic investment firms participated in the Series A-1, including Collab Capital, Cleveland Avenue, Non-sibi Ventures, Elemental Impact, and MarcyPen.",
+    "publisher": "SparkCharge",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "date": "2025-05-21",
+    "kind": "Series A-1",
+    "amount": "USD 15.5 million",
+    "investors": "Monte's Fam (lead), Collab Capital, Cleveland Avenue, Non-sibi Ventures, Elemental Impact and MarcyPen",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Brings mobile fast charging from batteries, at 320 kW and more, to the sites of its customers without a grid upgrade, and runs it for them.",
+    "pages": [
+     "https://www.sparkcharge.io/"
+    ],
+    "said": "High-power DC fast charging without the grid upgrades. ... 320+ kW DCFC speeds ... SparkCharge deploys, operates, and manages your mobile EV charging infrastructure.",
+    "publisher": "SparkCharge",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "L-Charge",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://l-charge.net/news/press-release-l-charge-raises-10m-to-fund-new-deployments-and-scale/"
+    ],
+    "said": "L-Charge today announced the close of a $10 million funding round, led by Ultra Capital, with co-investment from Founder Dmitry Lashin ... The new equity capital will be used to",
+    "publisher": "L-Charge",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Ultra Capital and the founder, Dmitry Lashin",
+    "pages": [
+     "https://l-charge.net/news/press-release-l-charge-raises-10m-to-fund-new-deployments-and-scale/"
+    ],
+    "said": "L-Charge today announced the close of a $10 million funding round, led by Ultra Capital, with co-investment from Founder Dmitry Lashin ... The new equity capital will be used to",
+    "publisher": "L-Charge",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "equity round, USD 10 million",
+    "pages": [
+     "https://l-charge.net/news/press-release-l-charge-raises-10m-to-fund-new-deployments-and-scale/"
+    ],
+    "said": "L-Charge today announced the close of a $10 million funding round, led by Ultra Capital, with co-investment from Founder Dmitry Lashin ... The new equity capital will be used to",
+    "publisher": "L-Charge",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "date": "2026-01-19",
+    "kind": "equity round",
+    "amount": "USD 10 million",
+    "investors": "Ultra Capital (lead), founder Dmitry Lashin",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Supplies off-grid DC fast charging to fleets as a service, more than 10 GWh and 250,000 sessions delivered by July 2026.",
+    "pages": [
+     "https://l-charge.net/news/press-release-l-charge-surpasses-10-gwh-delivered-and-250000-charging-sessions-for-fleet-electrification/"
+    ],
+    "said": "L-Charge today announced that its solutions have delivered more than 10 GWh of energy to fleets and completed over 250,000 charging sessions. ... intelligent off-grid EV charging and microgrid solutions that deliver DC fast charging",
+    "publisher": "L-Charge",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-07-29"
+   }
+  },
+  {
+   "name": "EV Realty",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://evrealtyus.com/2025/09/ev-realty-raises-75-million-from-ngp-to-scale-fleet-charging-breaks-ground-on-major-charging-hub-in-san-bernardino/"
+    ],
+    "said": "it has secured an additional $75 million growth equity commitment from private equity investor NGP alongside contributions from EV Realty’s management team",
+    "publisher": "EV Realty",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "NGP",
+    "pages": [
+     "https://evrealtyus.com/2025/09/ev-realty-raises-75-million-from-ngp-to-scale-fleet-charging-breaks-ground-on-major-charging-hub-in-san-bernardino/"
+    ],
+    "said": "it has secured an additional $75 million growth equity commitment from private equity investor NGP alongside contributions from EV Realty’s management team",
+    "publisher": "EV Realty",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "minority investment, paid in contributed assets, not disclosed",
+    "pages": [
+     "https://evrealtyus.com/2025/11/ev-realty-secures-additional-investment-from-outpost-a-greenpoint-portfolio-company-adds-to-real-estate-portfolio-with-stockton-property-acquisition/"
+    ],
+    "said": "EV Realty announced today that Outpost, a GreenPoint portfolio company, has contributed assets for a direct minority investment in the company.",
+    "publisher": "EV Realty",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "date": "2025-11-12",
+    "kind": "minority investment, paid in contributed assets",
+    "amount": "not disclosed",
+    "investors": "Outpost, a GreenPoint portfolio company",
+    "class": "investment"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Builds and runs charging hubs shared by truck fleets; its San Bernardino, California hub opened in April 2026 with 76 ports and 9 MW.",
+    "pages": [
+     "https://evrealtyus.com/2026/04/ev-realty-opens-major-truck-charging-hub-in-californias-inland-empire-with-76-ports-and-9-mw-of-capacity/"
+    ],
+    "said": "EV Realty today announced the opening of its flagship multi-fleet truck charging hub in San Bernardino with 76 high-power charging ports and 9 MW of capacity",
+    "publisher": "EV Realty",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-04-09"
+   }
+  },
+  {
+   "name": "EcoG",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://ecog.io/resources/news/ecog-secures-16-million"
+    ],
+    "said": "Growth and impact investors GET Fund, Extantia, and Bayern Kapital invest in the Munich-based scale-up as part of a €16 million Series B funding round",
+    "publisher": "EcoG",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "GET Fund, Extantia and Bayern Kapital",
+    "pages": [
+     "https://ecog.io/resources/news/ecog-secures-16-million"
+    ],
+    "said": "Growth and impact investors GET Fund, Extantia, and Bayern Kapital invest in the Munich-based scale-up as part of a €16 million Series B funding round",
+    "publisher": "EcoG",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series B, EUR 16 million",
+    "pages": [
+     "https://ecog.io/resources/news/ecog-secures-16-million"
+    ],
+    "said": "Growth and impact investors GET Fund, Extantia, and Bayern Kapital invest in the Munich-based scale-up as part of a €16 million Series B funding round",
+    "publisher": "EcoG",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "date": "2025-11-26",
+    "kind": "Series B",
+    "amount": "EUR 16 million",
+    "investors": "GET Fund, Extantia, Bayern Kapital",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Makes the operating system and reference designs that charger makers build DC fast chargers on, in use in 25,000 systems worldwide, the US among its markets; based in Munich and Detroit.",
+    "pages": [
+     "https://ecog.io/resources/news/ecog-secures-16-million"
+    ],
+    "said": "already in use in 25,000 systems worldwide ... headquartered in Munich and Detroit ... the company is increasingly setting the standard as the operating system for fast-charging infrastructure. The technology is already widely used today in Europe, India, and the USA.",
+    "publisher": "EcoG",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2025-11-26"
+   }
+  },
+  {
+   "name": "EnviroSpark",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.ultracapital.com/portfolio/"
+    ],
+    "said": "EnviroSpark EV Charging Status: Active",
+    "publisher": "Ultra Capital",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": null,
+   "round": {
+    "value": "investment (the page does not say whether it is equity), USD 50 million",
+    "pages": [
+     "https://www.prnewswire.com/news/envirospark/"
+    ],
+    "said": "May 02, 2024, 13:00 ET EV Charging Company EnviroSpark Secures $50 Million Investment from Basalt Infrastructure Partners",
+    "publisher": "EnviroSpark (PR Newswire)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "date": "2024-05-02",
+    "kind": "investment (the page does not say whether it is equity)",
+    "amount": "USD 50 million",
+    "investors": "Basalt Infrastructure Partners",
+    "class": "investment"
+   },
+   "gaps": [
+    "owner: the second reader marked what was found wrong: The Basalt part rests on a May 2024 headline, and Basalt's own list of current and realised flagship fund investments (basaltinfra.com/our-investments/, read 2026-12-21) does not name EnviroSpark, so it is in doubt that Basalt is an investor today; Ultra Capital does stand, its portfolio page shows EnviroSpark as active."
+   ],
+   "leads": [],
+   "role": {
+    "value": "Designs, installs and operates charging stations for property owners, Level 2 and fast (Level 3), with more than 10,000 ports installed.",
+    "pages": [
+     "https://envirosparkenergy.com/"
+    ],
+    "said": "Our 11 years of experience with both Level 2 chargers and Level 3 EV chargers ... 10,000+ Charging Ports Installed from Coast to Coast",
+    "publisher": "EnviroSpark",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "Mitra EV",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.ultracapital.com/portfolio/"
+    ],
+    "said": "Mitra EV Commercial Fleet Electrification Status: Active",
+    "publisher": "Ultra Capital",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Ultra Capital",
+    "pages": [
+     "https://www.ultracapital.com/portfolio/"
+    ],
+    "said": "Mitra EV Commercial Fleet Electrification Status: Active",
+    "publisher": "Ultra Capital",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
+   "round": null,
+   "gaps": [
+    "round: its release of 3 February 2026 is on businesswire.com, whose robots file did not answer in three tries; mitra-ev.com and the sites of Ultra Capital and S2G do not carry it"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Leases EVs to small commercial fleets and gives them a network of DC fast charging stations that drivers find and reserve in an app.",
+    "pages": [
+     "https://www.mitra-ev.com/"
+    ],
+    "said": "EV Leasing Explore our tailored leasing plans for eco-friendly fleet solutions. ... Fast Charging Access our specially designed network of DCFC fast-charging stations. ... Find and reserve fast chargers across the network",
+    "publisher": "Mitra EV",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "Gravity",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: gravitytechnologies.com says nothing of its ownership; no filing of its own was found",
+    "owner: gravitytechnologies.com names no investor; GV lists a company called Gravity on gv.com/portfolio, but nothing on either page shows it is this one",
+    "round: no release on gravitytechnologies.com; only the press tells of a seed round led by GV in 2023"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Makes its own DC fast chargers, up to 500 kW, and runs public charging sites with them in New York and California.",
+    "pages": [
+     "https://gravitytechnologies.com/"
+    ],
+    "said": "Fast charging for the public, fleets, and cities ... Competitive pricing for full range of DC fast chargers designed for all fleet use cases – 30kW, 200kW, 500kW. ... You can find us in New York and California",
+    "publisher": "Gravity",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, ev_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21"
+   }
+  }
+ ],
+ "plants": [],
+ "gaps": [
+  "Electric Era Technologies, Inc.: owner: its Forms D of 2023 and 2025 name no investor; its about page shows investors as logos without text; the 2023 releases that name them (Series A, Chevron Technology Ventures) are on businesswire.com, whose robots file did not answer",
+  "Electric Era Technologies, Inc.: round: the second reader marked what was found wrong: Not the latest: the company's own later Form D (0001823119-25-000002, the page of c8.status, signed 2025-08-19) reports debt with warrants, first sale 2025-08-08, USD 8,879,990 sold of USD 15,000,000 to 15 investors.",
+  "BTC Power: status: btcpower.com and its 2026 releases name no owner; the last primary page is innogy's release of 2 July 2018 that it bought the company, and E.ON, which took over innogy, refuses the reader (eon.com and annualreport.eon.com, robots file HTTP 403)",
+  "BTC Power: owner: as for status: only innogy's purchase of 2018 is on a page that can be read, which does not prove the owner today",
+  "BTC Power: round: no equity round on btcpower.com or in its PR Newswire releases",
+  "bp pulse: owner: the second reader marked what was found wrong: The page says less than the claim: it lists bp pulse only among the trade marks of the bp group and does not say who owns the charging business.",
+  "EnviroSpark: owner: the second reader marked what was found wrong: The Basalt part rests on a May 2024 headline, and Basalt's own list of current and realised flagship fund investments (basaltinfra.com/our-investments/, read 2026-12-21) does not name EnviroSpark, so it is in doubt that Basalt is an investor today; Ultra Capital does stand, its portfolio page shows EnviroSpark as active.",
+  "Mitra EV: round: its release of 3 February 2026 is on businesswire.com, whose robots file did not answer in three tries; mitra-ev.com and the sites of Ultra Capital and S2G do not carry it",
+  "Gravity: status: gravitytechnologies.com says nothing of its ownership; no filing of its own was found",
+  "Gravity: owner: gravitytechnologies.com names no investor; GV lists a company called Gravity on gv.com/portfolio, but nothing on either page shows it is this one",
+  "Gravity: round: no release on gravitytechnologies.com; only the press tells of a seed round led by GV in 2023"
+ ]
+}

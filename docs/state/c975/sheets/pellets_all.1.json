@@ -1,0 +1,277 @@
+{
+ "key": "pellets",
+ "niche": "US wood pellet production for export",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Drax Group plc: what it does in the niche: Makes wood pellets for its own Drax Power Station in England and for buyers in Asia and Europe; about 5 million tonnes a year of capacity at 14 plants in the United States and Canada (as of 2026-06)",
+   "url": "https://www.drax.com/us/about-us/",
+   "said": "A vertically integrated producer, user, buyer, and seller of sustainable biomass. Producing wood pellets for use for generation at Drax Power Station and for contracted sales to third parties in Asia and Europe. ... c.5Mt p.a. of capacity ... Across 14 plants in the USA and Canada"
+  },
+  {
+   "id": "c1.status",
+   "claim": "Drax Group plc: is Public, listed as LSE: DRX, today",
+   "url": "https://www.drax.com/investors/shareholder-information/equity-investors-faqs/",
+   "said": "Drax Group plc shares are listed on the London Stock Exchange (LSE). ... The stock symbol for Drax Group plc on the LSE is DRX."
+  },
+  {
+   "id": "c2.role",
+   "claim": "Enviva, LLC: what it does in the niche: Makes industrial wood pellets at plants across the US Southeast and sells most of them under long-term take-or-pay contracts to customers in the United Kingdom, the European Union and Japan",
+   "url": "https://americanindustrial.com/portfolio/enviva/",
+   "said": "Enviva, LLC is a leading producer of industrial wood pellets ... Enviva owns and operates plants across the Southeast U.S. and sells most of its wood pellets through long-term, take-or-pay off-take contracts with customers in the U.K., EU, and Japan"
+  },
+  {
+   "id": "c2.status",
+   "claim": "Enviva, LLC: is Private, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1592057/000110465924128584/tm2430857d1_sc13d.htm",
+   "said": "were converted into limited liability company interests in Enviva, LLC on a one-for-one basis. ... On October 21, 2024, the Issuer filed on Form 15 with the SEC a certification and notice of termination of registration of the Common Stock under Section 12(g) of the Exchange Act"
+  },
+  {
+   "id": "c2.owner",
+   "claim": "Enviva, LLC: its named investors include Lightship Capital III LP, a fund of American Industrial Partners, held 43.0 percent of the stock at 6 December 2024; the other holders are not named on the page",
+   "url": "https://www.sec.gov/Archives/edgar/data/1592057/000110465924128584/tm2430857d1_sc13d.htm",
+   "said": "Lightship Capital III LP, a Delaware limited partnership (“Lightship III”) ... AIP VIII Cayman GP is a private equity fund affiliated with the private equity firm commonly known as American Industrial Partners. ... Lightship III directly held 32,230,491 shares of Common Stock representing 43.0% of the outstanding Common Stock"
+  },
+  {
+   "id": "c2.round",
+   "claim": "Enviva, LLC: its latest funding round is Rights offering of new common stock on leaving Chapter 11, USD 92.3 million for the shares Lightship Capital III LP bought under its commitments; the page gives no total for the offering, 2024-12-06, from Lightship Capital III LP (American Industrial Partners) and other holders",
+   "url": "https://www.sec.gov/Archives/edgar/data/1592057/000110465924128584/tm2430857d1_sc13d.htm",
+   "said": "pursuant to the Rights Offering, the Issuer issued an aggregate of 35,834,243 shares of New Common Stock ... On the Effective Date, Lightship III purchased an aggregate of 13,070,810 shares of New Common Stock pursuant to its Funding Commitments at a purchase price of $7.06 per share for an aggregate total cash consideration of $92.3 million."
+  },
+  {
+   "id": "c3.role",
+   "claim": "Fram Renewable Fuels, LLC: what it does in the niche: Georgia pellet maker; its wholly owned Appling County and Hazlehurst mills are given as 200,000 and up to 500,000 tonnes a year on its site, whose figures are of about 2020",
+   "url": "https://framfuels.com/mills",
+   "said": "Appling County Pellets, LLC (ACP) is the wholly owned subsidiary of Fram Renewable Fuels L.L.C. ... 200,000 MT annually starting in 2012 ... Hazlehurst Wood Pellets, LLC (HWP) is the wholly own subsidiary of Fram Renewable Fuels L.L.C. ... full capacity in 2020 producing up to 500,000 MT per year"
+  },
+  {
+   "id": "c4.role",
+   "claim": "Highland Pellets, LLC: what it does in the niche: Arkansas pellet maker that supplies a major power producer in the United Kingdom under a long-term contract",
+   "url": "https://oic.com/investments/highland-pellets",
+   "said": "Highland Pellets, LLC (“Highland”) is an Arkansas-based wood pellet producer that supplies sustainably-sourced renewable biomass fuel to a major power producer in the UK under a long-term contract."
+  },
+  {
+   "id": "c4.round",
+   "claim": "Highland Pellets, LLC: its latest funding round is Capital partnership (the page does not say how much of it is equity), USD 135 million, 2020, from Orion Energy Partners, now OIC",
+   "url": "https://oic.com/investments/highland-pellets",
+   "said": "Highland Pellets is a company OIC has funded. ... Investment date: 2020. ... Highland Pellets Closes $135 Million Capital Partnership with Orion Energy Partners"
+  },
+  {
+   "id": "c5.role",
+   "claim": "Woodville Pellets LLC: what it does in the niche: Makes pellets at Woodville, Texas (496 thousand short tons a year of capacity) and ships them through its own terminal at Port Arthur, Texas",
+   "url": "https://woodvillepellets.com/about/",
+   "said": "The company has a manufacturing facility in Woodville, Texas and a pellet storage and shipping terminal in Port Arthur, Texas. ... Woodville Pellets pellet plant has a production capacity of 496 000 short tons per year"
+  },
+  {
+   "id": "c5.status",
+   "claim": "Woodville Pellets LLC: is Subsidiary, today",
+   "url": "https://woodvillepellets.com/",
+   "said": "Woodville Pellets belongs to Graanul Invest Group"
+  },
+  {
+   "id": "c5.owner",
+   "claim": "Woodville Pellets LLC: is owned by Graanul Invest Group",
+   "url": "https://woodvillepellets.com/about/",
+   "said": "Woodville Pellets was purchased by Graanul Invest Group in June 2019."
+  },
+  {
+   "id": "c6.role",
+   "claim": "Northflare Energy: what it does in the niche: Pellet trader, named CM Biomass until September 2026, that trades more than 3.1 million tonnes a year and calls itself the largest independent one (as of 2026-09-29)",
+   "url": "https://ustc.dk/news/cm-biomass-becomes-northflare-energy/",
+   "said": "The world’s largest independent wood pellet trader, CM Biomass, has changed its name to Northflare Energy and launched a new visual identity. ... trades more than 3.1 million tonnes annually"
+  },
+  {
+   "id": "c6.status",
+   "claim": "Northflare Energy: is Subsidiary, today",
+   "url": "https://northflare-energy.com/ownership/",
+   "said": "Northflare Energy is fully owned by United Shipping & Trading Company (USTC)"
+  },
+  {
+   "id": "c6.owner",
+   "claim": "Northflare Energy: is owned by United Shipping & Trading Company (USTC), a Danish family-owned group",
+   "url": "https://northflare-energy.com/ownership/",
+   "said": "Northflare Energy is fully owned by United Shipping & Trading Company (USTC), a long-established Danish family-owned group founded in 1876."
+  },
+  {
+   "id": "c7.role",
+   "claim": "Archer Forest Products: what it does in the niche: Georgia pellet maker near the Port of Brunswick, 180 thousand tonnes a year, set to feed Albioma's power plants in the French West Indies",
+   "url": "https://albioma.com/en/site/united-states/archer-forest-products/",
+   "said": "Annual production: 180 000 tonnes ... Located close to the Port of Brunswick, the facility benefits from logistics infrastructure well suited to exporting wood pellets to Albioma’s assets, particularly those in the French West Indies."
+  },
+  {
+   "id": "c7.status",
+   "claim": "Archer Forest Products: is Subsidiary, today",
+   "url": "https://albioma.com/en/site/united-states/archer-forest-products/",
+   "said": "Albioma acquired an 80% stake in Archer Forest Products, a wood pellet production facility located in the state of Georgia, USA, in 2026."
+  },
+  {
+   "id": "c7.owner",
+   "claim": "Archer Forest Products: is owned by Albioma (80 percent; the page does not name the holder of the rest)",
+   "url": "https://albioma.com/en/site/united-states/archer-forest-products/",
+   "said": "Albioma acquired an 80% stake in Archer Forest Products, a wood pellet production facility located in the state of Georgia, USA, in 2026."
+  },
+  {
+   "id": "c8.role",
+   "claim": "TTEP Lynemouth Power Ltd: what it does in the niche: Runs Lynemouth Power Station in England, 420 MW burning wood pellets, under a contract for difference to March 2027 and a new one to March 2031",
+   "url": "https://www.epuki.co.uk/about/our-power-stations/lynemouth/",
+   "said": "Fuel: Biomass Wood Pellets Capacity: 420 MW ... Lynemouth has operated under a Contract for Difference (CfD) since 2018, which ends in March 2027. It will then operate under a new Low Carbon Dispatchable CfD from April 2027 to March 2031"
+  },
+  {
+   "id": "c8.status",
+   "claim": "TTEP Lynemouth Power Ltd: is Subsidiary, today",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/07866585/persons-with-significant-control",
+   "said": "TTEP LYNEMOUTH POWER LTD ... Ttep Uk&I Investments Ltd Active ... Ownership of shares – 75% or more"
+  },
+  {
+   "id": "c8.owner",
+   "claim": "TTEP Lynemouth Power Ltd: is owned by TTEP UK&I Investments Ltd (75 percent or more of the shares)",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/07866585/persons-with-significant-control",
+   "said": "Persons with significant control: 1 active person with significant control ... Ttep Uk&I Investments Ltd Active ... Ownership of shares – 75% or more"
+  },
+  {
+   "id": "c9.role",
+   "claim": "TTEP: what it does in the niche: Partnership of TotalEnergies and EPH whose UK and Ireland arm operates Lynemouth, a station that burns wood pellets, among others",
+   "url": "https://www.epuki.co.uk/",
+   "said": "TTEP UK&I Investments Ltd (TTEP UK&I) is the UK and Ireland division of TTEP, a strategic and equal partnership between TotalEnergies and EPH. ... We operate a number of power stations including Ballylumford, Corby, Kilroot, Tynagh, Langage, Lynemouth, and South Humber Bank."
+  },
+  {
+   "id": "c9.status",
+   "claim": "TTEP: is Private, today",
+   "url": "https://www.epuki.co.uk/press-release/",
+   "said": "TTEP is pleased to announce its successful establishment by EPH and TotalEnergies, a 50/50 partnership headquartered in Amsterdam."
+  },
+  {
+   "id": "c9.owner",
+   "claim": "TTEP: is owned by EPH and TotalEnergies, 50 percent each",
+   "url": "https://www.epuki.co.uk/press-release/",
+   "said": "TTEP is pleased to announce its successful establishment by EPH and TotalEnergies, a 50/50 partnership headquartered in Amsterdam."
+  },
+  {
+   "id": "c10.role",
+   "claim": "MGT Teesside Ltd: what it does in the niche: Company behind the Tees Renewable Energy Plant in England, which takes its biomass from its long-term supplier Enviva",
+   "url": "https://teesrep.co.uk/our-responsibilities/",
+   "said": "Our biomass is provided by our long-term supplier, Enviva. ... Registered Address MGT Teesside Ltd"
+  },
+  {
+   "id": "c10.status",
+   "claim": "MGT Teesside Ltd: is Subsidiary, today",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/06574235/persons-with-significant-control",
+   "said": "Chaptre Holdings Limited Active ... Ownership of shares – 75% or more"
+  },
+  {
+   "id": "c10.owner",
+   "claim": "MGT Teesside Ltd: is owned by Chaptre Holdings Limited (75 percent or more of the shares)",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/06574235/persons-with-significant-control",
+   "said": "Chaptre Holdings Limited Active ... Ownership of shares – 75% or more"
+  },
+  {
+   "id": "c11.role",
+   "claim": "RWE AG: what it does in the niche: Burns wood pellets at its Amer power plant in the Netherlands, which has run only on biomass since the start of 2025; the page does not say where the pellets come from",
+   "url": "https://benelux.rwe.com/en/locations-and-projects/amer-power-plant/",
+   "said": "the power plant has been running entirely on sustainable biomass since the beginning of 2025. ... The biomass arrives in the form of wood pellets"
+  },
+  {
+   "id": "c11.status",
+   "claim": "RWE AG: is Public, listed as Xetra: RWE, today",
+   "url": "https://www.rwe.com/en/investor-relations/rwe-share/share-at-a-glance/",
+   "said": "The statutory share capital of RWE AG ... In Germany, RWE shares are traded on the Frankfurt am Main and Düsseldorf Stock Exchanges as well as via the electronic platform Xetra. ... Bloomberg: Xetra RWE GY"
+  },
+  {
+   "id": "c12.role",
+   "claim": "Sumitomo Corporation: what it does in the niche: Japanese trading house, one of the six customers Enviva expected to take substantially all its pellets in 2023 (as of 2023)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1592057/000159205723000004/eva-20221231.htm",
+   "said": "We expect to derive substantially all our revenues from six customers in 2023 ... Our contracts with Drax, Lynemouth Power, MGT, Ørsted, Sumitomo, and Mitsubishi, four of which are located in Europe, represent substantially all of our expected product sales volumes in 2023"
+  },
+  {
+   "id": "c12.status",
+   "claim": "Sumitomo Corporation: is Public, listed as TSE: 8053, today",
+   "url": "https://www.sumitomocorp.com/en/jp/ir/faq",
+   "said": "What is Sumitomo Corporation's stock code? It's 8053. ... We are listed on Tokyo Stock Exchange Prime Market."
+  },
+  {
+   "id": "c13.role",
+   "claim": "Orsted: what it does in the niche: European buyer, one of the six customers Enviva expected to take substantially all its pellets in 2023 (as of 2023)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1592057/000159205723000004/eva-20221231.htm",
+   "said": "We expect to derive substantially all our revenues from six customers in 2023 ... Our contracts with Drax, Lynemouth Power, MGT, Ørsted, Sumitomo, and Mitsubishi, four of which are located in Europe, represent substantially all of our expected product sales volumes in 2023"
+  },
+  {
+   "id": "c14.role",
+   "claim": "Mitsubishi Corporation: what it does in the niche: Buyer named only as Mitsubishi, one of the six customers Enviva expected to take substantially all its pellets in 2023 (as of 2023)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1592057/000159205723000004/eva-20221231.htm",
+   "said": "We expect to derive substantially all our revenues from six customers in 2023 ... Our contracts with Drax, Lynemouth Power, MGT, Ørsted, Sumitomo, and Mitsubishi, four of which are located in Europe, represent substantially all of our expected product sales volumes in 2023"
+  },
+  {
+   "id": "p1",
+   "claim": "plant LaSalle BioEnergy, Amite, Morehouse, Aliceville and Demopolis pellet plants: is owned by Drax Group plc",
+   "url": "https://www.drax.com/about-us/where-we-operate/",
+   "said": "LaSalle Overview ... Drax pellet plant Commissioned: 2017 ... Amite ... Drax pellet plant Commissioned: 2015 ... Demopolis ... Drax pellet plant Commissioned: 2022 ... Morehouse ... Drax pellet plant Commissioned: 2015 ... Aliceville ... Drax pellet plant Commissioned: 2022"
+  },
+  {
+   "id": "p2",
+   "claim": "plant Appling County Pellets and Hazlehurst Wood Pellets: is owned by Fram Renewable Fuels, LLC",
+   "url": "https://framfuels.com/mills",
+   "said": "Appling County Pellets, LLC (ACP) is the wholly owned subsidiary of Fram Renewable Fuels L.L.C. ... Hazlehurst Wood Pellets, LLC (HWP) is the wholly own subsidiary of Fram Renewable Fuels L.L.C."
+  },
+  {
+   "id": "p3",
+   "claim": "plant Enviva's ten plants: is owned by Enviva, LLC",
+   "url": "https://www.envivabiomass.com/our-process/locations/plants/",
+   "said": "Our Plants Our manufacturing facilities operate 24/7 across the U.S. Southeast ... Ahoskie, NC ... Cottondale, FL ... Epes, AL ... Greenwood, SC ... Hamlet, NC ... Lucedale, MS ... Northampton County, NC ... Sampson County, NC ... Southampton County, VA ... Waycross, GA"
+  },
+  {
+   "id": "p4",
+   "claim": "plant Ahoskie, North Carolina: is owned by Enviva, LLC",
+   "url": "https://www.envivabiomass.com/facility/ahoskie-nc/",
+   "said": "our first Enviva-built wood pellet production plant"
+  },
+  {
+   "id": "p5",
+   "claim": "plant Cottondale, Florida: is owned by Enviva, LLC",
+   "url": "https://www.envivabiomass.com/facility/cottondale-fl/",
+   "said": "The Cottondale plant began production in 2008 and was acquired by Enviva in 2015."
+  },
+  {
+   "id": "p6",
+   "claim": "plant Epes, Alabama: is owned by Enviva, LLC",
+   "url": "https://www.envivabiomass.com/facility/epes-al/",
+   "said": "Enviva’s newest wood pellet production plant and the first plant built by Enviva in Alabama ... The Epes plant began production in September 2025"
+  },
+  {
+   "id": "p7",
+   "claim": "plant Greenwood, South Carolina: is owned by Enviva, LLC",
+   "url": "https://www.envivabiomass.com/facility/greenwood-sc/",
+   "said": "The Greenwood plant joined the Enviva family of companies when it was acquired in 2018 by Enviva JV Development Company, LLC"
+  },
+  {
+   "id": "p8",
+   "claim": "plant Hamlet, North Carolina: is owned by Enviva, LLC",
+   "url": "https://www.envivabiomass.com/facility/hamlet-nc/",
+   "said": "Enviva’s wood pellet production plant in Richmond County employs at least 80 full-time associates"
+  },
+  {
+   "id": "p9",
+   "claim": "plant Lucedale, Mississippi: is owned by Enviva, LLC",
+   "url": "https://www.envivabiomass.com/facility/lucedale-ms/",
+   "said": "Enviva Lucedale ... The Lucedale plant, located in George County, began its ramp in production at the beginning of 2022."
+  },
+  {
+   "id": "p10",
+   "claim": "plant Northampton County, North Carolina: is owned by Enviva, LLC",
+   "url": "https://www.envivabiomass.com/facility/northampton-county-nc/",
+   "said": "is our second wood pellet plant in the state of North Carolina and began operations in 2013"
+  },
+  {
+   "id": "p11",
+   "claim": "plant Sampson County, North Carolina: is owned by Enviva, LLC",
+   "url": "https://www.envivabiomass.com/facility/sampson-county-nc/",
+   "said": "was the third plant built by Enviva in North Carolina."
+  },
+  {
+   "id": "p12",
+   "claim": "plant Southampton County, Virginia: is owned by Enviva, LLC",
+   "url": "https://www.envivabiomass.com/facility/southampton-county-va/",
+   "said": "Enviva Southampton ... The Southampton plant, announced in 2011"
+  }
+ ]
+}

@@ -296,7 +296,7 @@ def merge(fill, marks, comp=None, year=None, today=None):
 
     claims = {cid: claim for cid, claim, _ in cells(fill)}
     comp = comp or {"version": cl.VERSION, "key": fill["key"], "niche": fill["niche"], "geography": fill["geography"], "built": today,
-                    "built_from": [], "companies": [], "plants": [], "gaps": []}
+                    "built_from": ["primary pages, each named in its cell"], "companies": [], "plants": [], "gaps": []}
     comp["built"] = today
     rows = {cl.norm(c["name"]): c for c in comp["companies"]}
     for i, c in enumerate(fill.get("companies") or [], 1):
@@ -352,10 +352,12 @@ def merge(fill, marks, comp=None, year=None, today=None):
             row["not_found"] = p["not_found"]
     comp["gaps"] = comp_gaps(comp)
     year = year or {"version": yl.VERSION, "key": fill["key"], "niche": fill["niche"], "geography": fill["geography"], "built": today,
-                    "built_from": [], "events": [], "leads": [], "left_out": [], "passes": [], "gaps": []}
+                    "built_from": ["primary pages, each named in its line"], "events": [], "leads": [], "left_out": [], "passes": [], "gaps": []}
     year["built"] = today
     for i, e in enumerate(fill.get("events") or [], 1):
         old = next((o for o in year["events"] if e.get("gap") and str(o["what"]).startswith(e["gap"][:60])), None) if e.get("gap") else None
+        if old is None:      # an event the store holds already, filled again (its state looked up once more): one line, not two
+            old = next((o for o in year["events"] if o["date"] == e.get("date") and o["what"].lower()[:60] == str(e.get("what") or "").lower()[:60]), None)
         ok = right(f"e{i}", claims.get(f"e{i}", "")) if e.get("url") else None
         if ok is None and old is None:
             continue

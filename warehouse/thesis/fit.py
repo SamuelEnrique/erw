@@ -31,6 +31,7 @@ WHAT IT CHECKS
 
 import argparse
 import datetime as dt
+import json
 import os
 import re
 import sys
@@ -259,11 +260,23 @@ def _norm(text):
     return re.sub(r"[^a-z0-9]+", " ", str(text or "").lower().replace("-", " ")).strip()
 
 
+def stored(folder=None):
+    """Chain 975: the niches the stage for a new one framed (new_niche.py), each series marked by a second reader as a
+    measure of the niche's own question: lists/store/niches/."""
+    folder = folder or os.path.join(os.path.dirname(os.path.abspath(__file__)), "lists", "store", "niches")
+    out = []
+    for name in sorted(os.listdir(folder)) if os.path.isdir(folder) else ():
+        if name.endswith(".json"):
+            with open(os.path.join(folder, name), encoding="utf-8") as f:
+                out.append(json.load(f))
+    return out
+
+
 def match(niche):
     """The listed niche a niche's name names (its name or one of its other names, letter case and punctuation aside),
     or None."""
     want = _norm(niche)
-    for n in NICHES:
+    for n in NICHES + stored():
         if want in {_norm(n["name"])} | {_norm(x) for x in n["names"]}:
             return n
     return None

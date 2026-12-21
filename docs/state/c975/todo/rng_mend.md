@@ -1,0 +1,77 @@
+# What the `rng` store still lacks
+
+## Cells the second reader did not mark right
+
+- OPAL Fuels Inc.: what it does in the niche: Makes RNG from landfill and dairy gas and sells it as truck fuel through CNG stations: it produced 1.3 million MMBtu of RNG in the third quarter of 2026, and its station business sold, dispensed and serviced 40.0 million gallons equivalent. (as of 2026-09-30)
+  - page: https://www.sec.gov/Archives/edgar/data/1842279/000162828026071902/opalfuelsq326earningsrelea.htm
+  - the reader: wrong: the page holds the figures (1.3 million MMBtu, 40.0 million GGE) and the landfill plants, but the word dairy, or anything like it, is nowhere on it, so 'landfill and dairy gas' needs another page
+- Neogenyx Fuels: what it does in the niche: Develops, owns and runs plants that make RNG and power from biogas; it counts 11.9 million MMBtu of energy supply and 141 MW of electric generation developed. (as of 2026-12-21)
+  - page: https://neogenyxfuels.com/portfolio/
+  - the reader: wrong: the page holds 11.9 million MMBtu and 141 MW but calls the company only a 'leading RNG developer' and does not say it owns and runs plants; its home page (https://neogenyxfuels.com/) does say 'develops, owns, and operates'
+- Neogenyx Fuels: is Private, today
+  - page: https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm
+  - the reader: wrong: the page says Ameresco holds 70%, 'retains control over Neogenyx' and consolidates it, so it is a controlled subsidiary of a listed company and not a private one
+- CE bp Renew Co, LLC (the Clean Energy and bp joint venture): what it does in the niche: Joint venture of Clean Energy and bp that owns six dairy RNG plants, estimated to produce up to 8.2 million gallons equivalent a year. (as of 2026-09-30)
+  - page: https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm
+  - the reader: wrong: everything else in the cell stands, but the page never names the venture CE bp Renew Co, LLC: it says only 'the bpJV', and Clean Energy's 10-K for 2025 lists its agreement as the 'Limited Liability Company Agreement of CE Renewco, LLC'
+- CE bp Renew Co, LLC (the Clean Energy and bp joint venture): is Private, today
+  - page: https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm
+  - the reader: wrong: everything else in the cell stands, but the page never names the venture CE bp Renew Co, LLC: it says only 'the bpJV', and Clean Energy's 10-K for 2025 lists its agreement as the 'Limited Liability Company Agreement of CE Renewco, LLC'
+- CE bp Renew Co, LLC (the Clean Energy and bp joint venture): is owned by Clean Energy Fuels Corp. (50%) and bp, through BP Products North America, Inc. (50%)
+  - page: https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm
+  - the reader: wrong: everything else in the cell stands, but the page never names the venture CE bp Renew Co, LLC: it says only 'the bpJV', and Clean Energy's 10-K for 2025 lists its agreement as the 'Limited Liability Company Agreement of CE Renewco, LLC'
+- Sagepoint Energy: what it does in the niche: Develops and runs landfill and dairy RNG plants and an RNG trucking fleet; it closed USD 85 million of senior secured debt in February 2026 to expand its landfill plants. (as of 2026-02-24)
+  - page: https://powersustainable.com/en/news/power-sustainable-infrastructure-credit-closes-senior-secured-financing-for-sagepoint-energy-landfill-rng-platform/
+  - the reader: wrong: the page gives the USD 85 million and the landfill and dairy operations but says only 'RNG logistics', with no trucking fleet; the fleet is on the company's own pages (https://www.sagepointenergy.com/ and /media)
+- Novilla RNG, LLC: is owned by ERA Partners LLC, the investment firm that has sponsored it since its inception
+  - page: https://powersustainable.com/en/news/power-sustainable-infrastructure-credit-closes-senior-secured-financing-for-novilla-rngs-dairy-renewable-natural-gas-platform/
+  - the reader: wrong: the page says only that Novilla 'has been sponsored by' ERA Partners LLC, not that ERA owns it; the December 2021 release says a fund ERA advises, ERA Infra Fund I LP, made a majority equity investment, so it is a majority and not the whole
+- Shell plc: what it does in the niche: Makes biogas, the raw form of RNG: it operated 17 biogas plants across Europe and the USA by 2025. (as of 2025-12-31)
+  - page: https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/shel-20251231.htm
+  - the reader: wrong: the 17 biogas plants stand, but the page does not call biogas 'the raw form of RNG': it says RNG is 'also known as biogas or biomethane', gas processed until it is interchangeable with natural gas
+- Cummins Inc.: what it does in the niche: Engine maker: its natural gas engine is the X15N, which it showed to customers and dealers on its 2026 tour. (as of 2026-09-30)
+  - page: https://www.sec.gov/Archives/edgar/data/26172/000002617226000035/cmi2026q38-kex99.htm
+  - the reader: wrong: the page says only that the 'natural gas X15N' was shown on the 2026 tour beside the X15 and X10; it does not say that it is Cummins's natural gas engine, as if the only one, and says nothing of RNG
+- Viridi Energy: its latest funding round is Structured equity investment in its Marathon landfill gas project (project level), not disclosed, 2026-03-11, from HASI
+  - page: https://viridirng.com/news
+  - the reader: wrong: the page says HASI's structured equity went into the Marathon project, so it is not a round of Viridi Energy itself, whose own equity on these pages is the USD 300+ million commitment led by Warburg Pincus
+- Pine Creek RNG: what it does in the niche: Develops, owns and runs landfill and digester RNG plants: five operating in Washington, Utah, Iowa and Illinois, producing about 1.5 million MMBtu a year. (as of 2026-05-14)
+  - page: https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html
+  - the reader: wrong: the page gives the five plants, the four states and 1.5 million MMBtu, but does not say Pine Creek's plants run on landfill and digester gas (it names those only as sources of biogas in general); the company's home page (https://www.pinecreekrng.com/) does say it
+- Pine Creek RNG: its latest funding round is Agreement to sell a minority equity interest in its five operating plants (project level), not disclosed, 2026-05-14, from Constellation
+  - page: https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html
+  - the reader: wrong: the page says Constellation agreed to buy a minority interest in five plants, which is a sale of part of the plants and not a funding round of Pine Creek RNG itself
+- Waga Energy: what it does in the niche: French company that builds, owns and runs landfill gas upgrading units, in the US among other countries: 61 units worldwide, 38 of them operating. (as of 2026-12-21)
+  - page: https://waga-energy.com/
+  - the reader: wrong: the page gives the 61 units, 38 operating, and the US work, but does not say that Waga Energy is a French company; it only lists France among its countries
+
+## Cells the store has empty
+
+- **OPAL Fuels Inc.**: role
+- **CE bp Renew Co, LLC**: role, status, owner, round
+- **CalBioGas Hilmar LLC**: round
+- **Sagepoint Energy**: role, round
+- **Novilla RNG, LLC**: owner
+- **Shell plc**: role
+- **Cummins Inc.**: role
+- **Viridi Energy**: round
+- **Waga Energy**: role
+- **Maas Energy Works**: status, owner, round
+- event 2026-12-09: Erik R. Watson became Montauk Renewables' chief financial officer, succeeding Kevin Van Asdalan, whose departure the company says is not due to a conflict or di: not read first-hand
+- event 2026-11-16: Montauk Renewables lowered its 2026 RNG revenue guidance to USD 175 million to USD 180 million, from USD 175 million to USD 190 million in August, a reduction i: not read first-hand
+- event 2026-11-16: Montauk Renewables filed its third-quarter report without the going concern qualification it had expected in its notice of late filing of 10 November 2026.: not read first-hand
+- event 2026-11-09: OPAL Fuels said its 2026 RNG production would be modestly below its guidance range because operational improvements took longer to implement.: not read first-hand
+- event 2026-11-05: Clean Energy Fuels reported closing the sale of USD 30.7 million of federal tax credits from seven of its RNG production facilities, including all 2025 Section : not read first-hand
+- event 2026-10-27: WM reported that it began operating a renewable natural gas facility in New York in the third quarter, its eighteenth new facility completed since 2022, and tha: not read first-hand
+- event 2026-10-20: OPAL Fuels said co-chief executive Jonathan Maurer will retire on 31 March 2027, after which Adam Comora becomes sole chief executive.: not read first-hand
+- event 2026-10-06: Clean Energy Fuels named JJ Armstrong chief financial officer, effective at once, succeeding Robert Vreeland, who is retiring.: not read first-hand
+- event 2026-10: Aemetis brought two more dairy digesters into operation, giving it 14 digesters that take waste from 17 dairies.: not read first-hand
+- event 2026-09-08: Notice 2026-53, Section 45Z Clean Fuel Production Credit; Emissions Rates (Treasury Department and Internal Revenue Service): publishes the 2026 45Z emissions r: not read first-hand
+- event 2026-06-12: DOE released the first version of 45ZCF-GREET under Public Law 119-21, and its change log says the generic animal manure RNG pathway may no longer be used and p: not read first-hand
+- event 2026-06-03: OPAL Fuels and GFL Environmental announced construction advancing on two landfill RNG plants they own 50 percent each, at the Stones Throw Landfill in Tallapoos: not read first-hand
+- event 2026-04-23: Clean Energy Fuels appointed Clay Corbus president and chief executive, succeeding co-founder Andrew Littlefair, who stays on the board as a non-employee govern: not read first-hand
+- event 2026-03-27: EPA announced its final Renewable Fuel Standard volumes for 2026 and 2027, which the Federal Register published on 1 April 2026.: not read first-hand
+- event 2026-03-09: Montauk Renewables entered a five-year senior credit facility of up to USD 200.0 million with CCH1 MEH Lender LLC and used the proceeds to repay all its outstan: not read first-hand
+- event 2026-03-09: OPAL Fuels closed a USD 180 million preferred stock facility with an affiliate of its majority shareholder, Fortistar, and used about USD 100 million to redeem : not read first-hand
+- event 2026-02-03: The Treasury Department and the IRS proposed regulations on eligibility, emissions rates, certification and registration for the clean fuel production credit.: not read first-hand
+- event 2026-01-20: Washington's Department of Ecology opened a rulemaking on its Clean Fuels Program to carry out its 2025 law, with adoption planned for fall 2027.: not read first-hand

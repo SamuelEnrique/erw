@@ -620,10 +620,31 @@ def one_chart_a_measure(picks, by_id, log=None, per_table=2):
     return out
 
 
+_STORED = None
+
+
+def stored_titles(folder=None):
+    """Chain 975: the titles of the series a new niche's frame named, each read by a second reader against what the series
+    counts (lists/store/niches/, new_niche.py): {id: title}. Read once."""
+    global _STORED
+    if _STORED is None or folder:
+        got, base = {}, folder or os.path.join(os.path.dirname(os.path.abspath(__file__)), "lists", "store", "niches")
+        for name in sorted(os.listdir(base)) if os.path.isdir(base) else ():
+            if name.endswith(".json"):
+                with open(os.path.join(base, name), encoding="utf-8") as f:
+                    got.update({x["id"]: x["title"] for x in json.load(f).get("own") or [] if x.get("title")})
+        if folder:
+            return got
+        _STORED = got
+    return _STORED
+
+
 def title_of(table, entity, variable):
     """A series' title as a chart shows it: what it measures, then where, without the warehouse's codes."""
     if (table, entity, variable) in TITLE_WORDS:      # chain 905: the words written for one series stand first
         return TITLE_WORDS[(table, entity, variable)]
+    if f"erw:{table}|{entity}|{variable}" in stored_titles():
+        return stored_titles()[f"erw:{table}|{entity}|{variable}"]
     words = (DERIVED_OK.get(table) or {}).get(variable) if isinstance(DERIVED_OK.get(table), dict) else None
     own = TITLE_WORDS.get((table, entity, variable)) or TITLE_WORDS.get((table, variable)) or next((e["title"] for e in EVENT_SERIES if (e["table"], e["entity"], e["variable"]) == (table, entity, variable)), None)
     if not words and own:

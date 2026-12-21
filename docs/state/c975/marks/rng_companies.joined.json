@@ -1,0 +1,362 @@
+{
+ "by": "second reader, rng_companies",
+ "day": "2026-12-21",
+ "marks": {
+  "c1.role": {
+   "mark": "wrong",
+   "why": "the page holds the figures (1.3 million MMBtu, 40.0 million GGE) and the landfill plants, but the word dairy, or anything like it, is nowhere on it, so 'landfill and dairy gas' needs another page"
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.role": {
+   "mark": "wrong",
+   "why": "the page holds 11.9 million MMBtu and 141 MW but calls the company only a 'leading RNG developer' and does not say it owns and runs plants; its home page (https://neogenyxfuels.com/) does say 'develops, owns, and operates'"
+  },
+  "c9.status": {
+   "mark": "wrong",
+   "why": "the page says Ameresco holds 70%, 'retains control over Neogenyx' and consolidates it, so it is a controlled subsidiary of a listed company and not a private one"
+  },
+  "c9.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c13.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c13.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c13.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c14.role": {
+   "mark": "wrong",
+   "why": "everything else in the cell stands, but the page never names the venture CE bp Renew Co, LLC: it says only 'the bpJV', and Clean Energy's 10-K for 2025 lists its agreement as the 'Limited Liability Company Agreement of CE Renewco, LLC'"
+  },
+  "c14.status": {
+   "mark": "wrong",
+   "why": "everything else in the cell stands, but the page never names the venture CE bp Renew Co, LLC: it says only 'the bpJV', and Clean Energy's 10-K for 2025 lists its agreement as the 'Limited Liability Company Agreement of CE Renewco, LLC'"
+  },
+  "c14.owner": {
+   "mark": "wrong",
+   "why": "everything else in the cell stands, but the page never names the venture CE bp Renew Co, LLC: it says only 'the bpJV', and Clean Energy's 10-K for 2025 lists its agreement as the 'Limited Liability Company Agreement of CE Renewco, LLC'"
+  },
+  "c15.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c15.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c15.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c16.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c16.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c17.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c17.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c17.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c18.role": {
+   "mark": "wrong",
+   "why": "the page gives the USD 85 million and the landfill and dairy operations but says only 'RNG logistics', with no trucking fleet; the fleet is on the company's own pages (https://www.sagepointenergy.com/ and /media)"
+  },
+  "c18.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c18.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c19.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c19.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c19.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c20.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c20.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c20.owner": {
+   "mark": "wrong",
+   "why": "the page says only that Novilla 'has been sponsored by' ERA Partners LLC, not that ERA owns it; the December 2021 release says a fund ERA advises, ERA Infra Fund I LP, made a majority equity investment, so it is a majority and not the whole"
+  },
+  "c20.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c21.role": {
+   "mark": "wrong",
+   "why": "the 17 biogas plants stand, but the page does not call biogas 'the raw form of RNG': it says RNG is 'also known as biogas or biomethane', gas processed until it is interchangeable with natural gas"
+  },
+  "c21.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c22.role": {
+   "mark": "wrong",
+   "why": "the page says only that the 'natural gas X15N' was shown on the 2026 tour beside the X15 and X10; it does not say that it is Cummins's natural gas engine, as if the only one, and says nothing of RNG"
+  },
+  "c22.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c23.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c23.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c23.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c24.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c24.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c25.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c25.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c25.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c26.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c26.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c26.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c27.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c27.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c27.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c27.round": {
+   "mark": "wrong",
+   "why": "the page says HASI's structured equity went into the Marathon project, so it is not a round of Viridi Energy itself, whose own equity on these pages is the USD 300+ million commitment led by Warburg Pincus"
+  },
+  "c28.role": {
+   "mark": "wrong",
+   "why": "the page gives the five plants, the four states and 1.5 million MMBtu, but does not say Pine Creek's plants run on landfill and digester gas (it names those only as sources of biogas in general); the company's home page (https://www.pinecreekrng.com/) does say it"
+  },
+  "c28.round": {
+   "mark": "wrong",
+   "why": "the page says Constellation agreed to buy a minority interest in five plants, which is a sale of part of the plants and not a funding round of Pine Creek RNG itself"
+  },
+  "c29.role": {
+   "mark": "wrong",
+   "why": "the page gives the 61 units, 38 operating, and the US work, but does not say that Waga Energy is a French company; it only lists France among its countries"
+  },
+  "c29.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c30.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c30.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c30.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c31.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c31.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c31.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c32.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "p1": {
+   "mark": "right",
+   "why": ""
+  },
+  "p2": {
+   "mark": "right",
+   "why": ""
+  },
+  "p3": {
+   "mark": "right",
+   "why": ""
+  },
+  "p4": {
+   "mark": "right",
+   "why": ""
+  },
+  "p5": {
+   "mark": "right",
+   "why": ""
+  },
+  "p6": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

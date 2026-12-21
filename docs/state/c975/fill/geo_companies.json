@@ -1,0 +1,992 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "by": "chain 975 filler",
+ "day": "2026-12-21",
+ "companies": [
+  {
+   "name": "Fervo Energy",
+   "role": {
+    "value": "Develops and runs enhanced geothermal plants: the first 33 MW block of Cape Station in Utah reached commercial operation on 30 September 2026, about 100 MW is due by 1 January 2027, and another 400 MW is under construction for 2028.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026064103/exhibit991pressrelease10126.htm",
+    "said": "Cape Station synchronized to the grid on September 24 and declared commercial operation just six days later on September 30 ... Cape Station's Phase I comprises approximately 100 MW across three 33-megawatt GeoBlocks. The first GeoBlock produced 33 MW of net power production ... Commissioning continues at the remaining two Phase I GeoBlocks, which are expected to reach contractual COD by January 1, 2027. The next phase, an additional 400 MW, is already under construction, with an expected COD in 2028.",
+    "publisher": "Fervo Energy (SEC filing)",
+    "as_of": "2026-10-01"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026059707/exhibit991pressrelease9126.htm",
+    "said": "Fervo Energy (Nasdaq: FRVO), a global pioneer of next-generation geothermal energy",
+    "publisher": "Fervo Energy (SEC filing)",
+    "ticker": "Nasdaq: FRVO"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Ormat Technologies",
+   "role": {
+    "value": "Owns and runs geothermal plants in the United States and abroad: its geothermal and solar portfolio is 1,358 MW of a 1,853 MW total that includes storage. It is preparing two enhanced geothermal pilots with SLB and Sage.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1296445/000143774926034968/ex_1038582.htm",
+    "said": "Ormat continues to advance the two EGS pilot programs with SLB and Sage ... Ormat's current total generating portfolio is 1,853MW with a 1,358MW geothermal and solar generation portfolio that is spread globally in the U.S., Kenya, Guatemala, Indonesia, Honduras, Guadeloupe, and Dominica, and a 495MW energy storage portfolio that is located in the U.S.",
+    "publisher": "Ormat Technologies (SEC filing)",
+    "as_of": "2026-11-04"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1296445/000143774926038675/ex_1053597.htm",
+    "said": "Ormat Technologies, Inc. (NYSE: ORA), a leading geothermal and renewable energy company",
+    "publisher": "Ormat Technologies (SEC filing)",
+    "ticker": "NYSE: ORA"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Calpine",
+   "role": {
+    "value": "Runs The Geysers in California, the largest geothermal complex in the world, with 725 MW of capacity and about 50% of the state's in-state geothermal power.",
+    "url": "https://www.calpine.com/operations/geothermal/",
+    "said": "Calpine operates The Geysers Geothermal Energy Center, the largest complex of geothermal energy facilities in the world. At The Geysers Geothermal Energy Center, dry or superheated steam provides about 50% of California's in-state geothermal power. ... The Geysers Geothermal Energy Center has the current capacity to produce 725 megawatts of electricity around the clock",
+    "publisher": "Calpine",
+    "as_of": "2026-12-21"
+   },
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://www.calpine.com/",
+    "said": "AMERICA'S PREMIER COMPETITIVE POWER COMPANY IS NOW A BUSINESS UNIT OF CONSTELLATION ENERGY CORPORATION (NASDAQ: CEG)",
+    "publisher": "Calpine"
+   },
+   "owner": {
+    "value": "Constellation Energy Corporation, since it completed the purchase from Energy Capital Partners on 7 January 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/1168165/000110465926001780/tm2532248d1_ex99-1.htm",
+    "said": "BALTIMORE and HOUSTON (January 7, 2026) ... Constellation (Nasdaq: CEG) today announced it has completed its acquisition of Calpine Corporation from Energy Capital Partners (ECP) ... Constellation Energy Corporation (Nasdaq: CEG), a Fortune 200 company",
+    "publisher": "Constellation Energy (SEC filing)",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   }
+  },
+  {
+   "name": "Atlantica",
+   "role": {
+    "value": "Owns the Coso geothermal complex in California, four plants with an average net output of 105 MW in 2025, and has agreed to sell it to Ormat, with closing expected toward the end of the first quarter of 2027.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1296445/000143774926038675/ex_1053597.htm",
+    "said": "it has entered into a definitive agreement with affiliates of Atlantica Sustainable Infrastructure plc (\"Atlantica\") to acquire the Coso geothermal power complex in California with an average net generating output of 105MW in 2025. ... The acquisition is expected to close toward the end of the first quarter of 2027 ... The Coso geothermal complex comprises four fully contracted geothermal power plants",
+    "publisher": "Ormat Technologies (SEC filing)",
+    "as_of": "2026-11-30"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.sec.gov/Archives/edgar/data/1601072/000114036124049098/ef20039835_6k.htm",
+    "said": "effective as of December 12, 2024 (the \"Closing Date\"), the Scheme has become effective in accordance with its terms and the Transaction has closed. ... As a result, the Company Shares will no longer be listed on Nasdaq.",
+    "publisher": "Atlantica Sustainable Infrastructure (SEC filing)"
+   },
+   "owner": {
+    "value": "Funds managed or advised by Energy Capital Partners, with a group of institutional co-investors, through California Buyer Limited, since 12 December 2024",
+    "url": "https://www.sec.gov/Archives/edgar/data/1601072/000114036124049098/ef20039835_6k.htm",
+    "said": "California Buyer Limited (\"Bidco\"), a vehicle controlled by funds managed or advised by Energy Capital Partners and that includes a large group of institutional co-investors ... effective as of December 12, 2024 (the \"Closing Date\"), the Scheme has become effective in accordance with its terms and the Transaction has closed.",
+    "publisher": "Atlantica Sustainable Infrastructure (SEC filing)",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   }
+  },
+  {
+   "name": "Quaise Energy",
+   "role": {
+    "value": "Develops superhot geothermal power and a millimeter wave drill: its first plant, Project Obsidian in Central Oregon, has a contract to sell 50 MW to Google from as early as 2030.",
+    "url": "https://www.quaise.com/news/quaise-energy-signs-50-mw-geothermal-power-purchase-agreement-with-google",
+    "said": "today announced that Google has signed a power purchase agreement (PPA) for 50 megawatts (MW) of superhot geothermal power from Project Obsidian, Quaise's flagship project in Central Oregon. ... Beginning as early as 2030, Google will purchase 50 MW of power from Project Obsidian. ... The second phase of development at Project Obsidian is expected to be the first in the world to use millimeter wave drilling",
+    "publisher": "Quaise Energy",
+    "as_of": "2026-11-17"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.quaise.com/news/quaise-energy-closes-180-million-series-b-with-35-million-investment-by-nabors-industries",
+    "said": "today announced the final close of its Series B, raising a total of $180 million in equity financing, including a $35 million investment from Nabors Industries (NYSE: NBR)",
+    "publisher": "Quaise Energy"
+   },
+   "owner": {
+    "value": "Backed by Nabors Industries, Prelude Ventures, JERA and Idemitsu Kosan, among others",
+    "url": "https://www.quaise.com/news/quaise-energy-closes-180-million-series-b-with-35-million-investment-by-nabors-industries",
+    "said": "today announced the final close of its Series B, raising a total of $180 million in equity financing, including a $35 million investment from Nabors Industries (NYSE: NBR) ... The Series B round's first close, announced in July 2026, was led by Prelude Ventures, with strategic investments from JERA Co., Inc. and Idemitsu Kosan",
+    "publisher": "Quaise Energy",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2026-08-27",
+    "kind": "Series B, final close",
+    "amount": "USD 180 million",
+    "investors": "Prelude Ventures (led the first close), Nabors Industries (USD 35 million), JERA, Idemitsu Kosan",
+    "url": "https://www.quaise.com/news/quaise-energy-closes-180-million-series-b-with-35-million-investment-by-nabors-industries",
+    "said": "today announced the final close of its Series B, raising a total of $180 million in equity financing, including a $35 million investment from Nabors Industries (NYSE: NBR) ... The Series B round's first close, announced in July 2026, was led by Prelude Ventures, with strategic investments from JERA Co., Inc. and Idemitsu Kosan",
+    "publisher": "Quaise Energy"
+   }
+  },
+  {
+   "name": "Mazama Energy",
+   "role": {
+    "value": "Develops superhot rock geothermal at Newberry, Oregon, where it created an engineered system at 629°F in 2025 and is drilling a second well toward 750°F.",
+    "url": "https://via.ritzau.dk/pressemeddelelse/15168685/mazama-energy?publisherId=90446",
+    "said": "In 2025 at Newberry, Oregon, Mazama created an engineered geothermal system at 629°F (331°C) ... Its second well, Project Athena, reached that same 10,350-foot depth in 15 days this month, about 80% faster than the 2025 well, and is drilling a mile further down toward 750°F (400°C).",
+    "publisher": "Mazama Energy (company release on the Ritzau newswire)",
+    "as_of": "2026-09-17"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://via.ritzau.dk/pressemeddelelse/15168685/mazama-energy?publisherId=90446",
+    "said": "Mazama Energy today announced $135 million in new capital to accelerate superhot rock geothermal commercial development, including an oversubscribed Series B led by Centaurus Capital, founded by John Arnold, and Doerr Capital. ConocoPhillips and Shell Ventures joined the round, with repeat investment from Khosla Ventures and Gates Frontier. Additional investors include SiteGround Capital, H. Barton Asset Management, and the Jeffrey and Marieke Rothschild Foundation.",
+    "publisher": "Mazama Energy (company release on the Ritzau newswire)"
+   },
+   "owner": {
+    "value": "Backed by Centaurus Capital, Doerr Capital, ConocoPhillips, Shell Ventures, Khosla Ventures and Gates Frontier, among others",
+    "url": "https://via.ritzau.dk/pressemeddelelse/15168685/mazama-energy?publisherId=90446",
+    "said": "Mazama Energy today announced $135 million in new capital to accelerate superhot rock geothermal commercial development, including an oversubscribed Series B led by Centaurus Capital, founded by John Arnold, and Doerr Capital. ConocoPhillips and Shell Ventures joined the round, with repeat investment from Khosla Ventures and Gates Frontier. Additional investors include SiteGround Capital, H. Barton Asset Management, and the Jeffrey and Marieke Rothschild Foundation.",
+    "publisher": "Mazama Energy (company release on the Ritzau newswire)",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2026-09-17",
+    "kind": "Series B, within a larger raise of new capital",
+    "amount": "USD 135 million of new capital, the Series B included; the Series B alone is not stated",
+    "investors": "Centaurus Capital and Doerr Capital (led), ConocoPhillips, Shell Ventures, Khosla Ventures, Gates Frontier, SiteGround Capital, H. Barton Asset Management, Jeffrey and Marieke Rothschild Foundation",
+    "url": "https://via.ritzau.dk/pressemeddelelse/15168685/mazama-energy?publisherId=90446",
+    "said": "Mazama Energy today announced $135 million in new capital to accelerate superhot rock geothermal commercial development, including an oversubscribed Series B led by Centaurus Capital, founded by John Arnold, and Doerr Capital. ConocoPhillips and Shell Ventures joined the round, with repeat investment from Khosla Ventures and Gates Frontier. Additional investors include SiteGround Capital, H. Barton Asset Management, and the Jeffrey and Marieke Rothschild Foundation.",
+    "publisher": "Mazama Energy (company release on the Ritzau newswire)"
+   }
+  },
+  {
+   "name": "Sage Geosystems",
+   "role": {
+    "value": "Develops geothermal power and energy storage, and plans to pilot its pressure geothermal technology at an existing Ormat power plant.",
+    "url": "https://investor.ormat.com/news-events/news/news-details/2026/Ormat-Technologies-Announces-Co-Lead-of-Series-B-Investment-in-Sage-Geosystems-to-Advance-Next-Generation-Geothermal-Technology/default.aspx",
+    "said": "a pioneer in next-generation geothermal and energy storage technology. ... Sage plans to pilot its proprietary Pressure Geothermal technology at an existing Ormat power plant",
+    "publisher": "Ormat Technologies",
+    "as_of": "2026-01-21"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://investor.ormat.com/news-events/news/news-details/2026/Ormat-Technologies-Announces-Co-Lead-of-Series-B-Investment-in-Sage-Geosystems-to-Advance-Next-Generation-Geothermal-Technology/default.aspx",
+    "said": "today announced a $25 million equity investment in an over $97 million Series B funding round for Sage Geosystems Inc. (\"Sage\"), a pioneer in next-generation geothermal and energy storage technology. Ormat and Carbon Direct Capital co-led the Series B financing",
+    "publisher": "Ormat Technologies"
+   },
+   "owner": {
+    "value": "Backed by Ormat Technologies and Carbon Direct Capital, the two co-leads of its latest round",
+    "url": "https://investor.ormat.com/news-events/news/news-details/2026/Ormat-Technologies-Announces-Co-Lead-of-Series-B-Investment-in-Sage-Geosystems-to-Advance-Next-Generation-Geothermal-Technology/default.aspx",
+    "said": "today announced a $25 million equity investment in an over $97 million Series B funding round for Sage Geosystems Inc. (\"Sage\"), a pioneer in next-generation geothermal and energy storage technology. Ormat and Carbon Direct Capital co-led the Series B financing",
+    "publisher": "Ormat Technologies",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2026-01-21",
+    "kind": "Series B",
+    "amount": "over USD 97 million",
+    "investors": "Ormat Technologies (USD 25 million) and Carbon Direct Capital, co-leads",
+    "url": "https://investor.ormat.com/news-events/news/news-details/2026/Ormat-Technologies-Announces-Co-Lead-of-Series-B-Investment-in-Sage-Geosystems-to-Advance-Next-Generation-Geothermal-Technology/default.aspx",
+    "said": "today announced a $25 million equity investment in an over $97 million Series B funding round for Sage Geosystems Inc. (\"Sage\"), a pioneer in next-generation geothermal and energy storage technology. Ormat and Carbon Direct Capital co-led the Series B financing",
+    "publisher": "Ormat Technologies"
+   }
+  },
+  {
+   "name": "Zanskar",
+   "role": {
+    "value": "Finds geothermal fields with artificial intelligence and builds on them: it has a 20-year contract to sell 100 MW to NV Energy by 2030, which waits for Nevada's regulator, and it turned around the Lightning Dock field in New Mexico.",
+    "url": "https://zanskargeothermal.substack.com/p/zanskar-inks-100-mw-power-purchase",
+    "said": "The 20-year PPA will deliver 100 MW of new, reliable geothermal power to NV Energy by 2030 ... upon approval of NV Energy's 2026 Integrated Resource Plan filed with the Public Utilities Commission of Nevada (PUCN). Zanskar uses artificial intelligence and other advanced technologies to de-risk geothermal exploration and drilling. ... Following the turnaround of Lightning Dock in New Mexico, now the site of the most productive pumped geothermal well in the United States",
+    "publisher": "Zanskar",
+    "as_of": "2026-05-08"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://zanskargeothermal.substack.com/p/zanskar-raises-115m-series-c-following",
+    "said": "today announced a $115 million Series C funding round led by Spring Lane Capital. The round included participation from Obvious Ventures, who led the Series B; Union Square Ventures and Lowercarbon Capital, who co-led the Series A; and more than a dozen other notable energy and technology investors, including Munich Re Ventures, Susquehanna Sustainable Investments",
+    "publisher": "Zanskar"
+   },
+   "owner": {
+    "value": "Backed by Spring Lane Capital, Obvious Ventures, Union Square Ventures, Lowercarbon Capital, Munich Re Ventures and Susquehanna Sustainable Investments, among others",
+    "url": "https://zanskargeothermal.substack.com/p/zanskar-raises-115m-series-c-following",
+    "said": "today announced a $115 million Series C funding round led by Spring Lane Capital. The round included participation from Obvious Ventures, who led the Series B; Union Square Ventures and Lowercarbon Capital, who co-led the Series A; and more than a dozen other notable energy and technology investors, including Munich Re Ventures, Susquehanna Sustainable Investments",
+    "publisher": "Zanskar",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2026-01-21",
+    "kind": "Series C",
+    "amount": "USD 115 million",
+    "investors": "Spring Lane Capital (led), Obvious Ventures, Union Square Ventures, Lowercarbon Capital, Munich Re Ventures, Susquehanna Sustainable Investments and others",
+    "url": "https://zanskargeothermal.substack.com/p/zanskar-raises-115m-series-c-following",
+    "said": "today announced a $115 million Series C funding round led by Spring Lane Capital. The round included participation from Obvious Ventures, who led the Series B; Union Square Ventures and Lowercarbon Capital, who co-led the Series A; and more than a dozen other notable energy and technology investors, including Munich Re Ventures, Susquehanna Sustainable Investments",
+    "publisher": "Zanskar"
+   }
+  },
+  {
+   "name": "XGS Energy",
+   "role": {
+    "value": "Develops geothermal systems that do not depend on natural water: it plans a 150 MW project in New Mexico and has an agreement with CC Power to develop 115 MW for California.",
+    "url": "https://www.xgsenergy.com/xgs-energy-and-cc-power-partner-on-115-mw-next-generation-geothermal-development-agreement/",
+    "said": "XGS Energy enters agreement with CC Power to develop 115 MW of next-generation geothermal energy, partnering to bring new clean, reliable geothermal energy supplies to California ... XGS's multi-gigawatt U.S. West development pipeline, which includes a 150 MW grid-connected project in New Mexico ... The XGS system decouples geothermal energy production from its historical dependence on natural water resources",
+    "publisher": "XGS Energy",
+    "as_of": "2026-04-11"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.xgsenergy.com/xgs-energy-and-cc-power-partner-on-115-mw-next-generation-geothermal-development-agreement/",
+    "said": "XGS's scalable, financeable geothermal energy approach is supported by leading investors globally including Aligned Climate Capital, Anzu Partners, BlueScopeX, B Current Impact Investment, ClearSky, ClimateIC, Constellation Technology Ventures, H&P, MIH Capital, Thin Line Capital, Valo Ventures, VoLo Earth Ventures, and WovenEarth Ventures.",
+    "publisher": "XGS Energy"
+   },
+   "owner": {
+    "value": "Backed by Aligned Climate Capital, Anzu Partners, BlueScopeX, B Current Impact Investment, ClearSky, ClimateIC, Constellation Technology Ventures, H&P, MIH Capital, Thin Line Capital, Valo Ventures, VoLo Earth Ventures and WovenEarth Ventures",
+    "url": "https://www.xgsenergy.com/xgs-energy-and-cc-power-partner-on-115-mw-next-generation-geothermal-development-agreement/",
+    "said": "XGS's scalable, financeable geothermal energy approach is supported by leading investors globally including Aligned Climate Capital, Anzu Partners, BlueScopeX, B Current Impact Investment, ClearSky, ClimateIC, Constellation Technology Ventures, H&P, MIH Capital, Thin Line Capital, Valo Ventures, VoLo Earth Ventures, and WovenEarth Ventures.",
+    "publisher": "XGS Energy",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2025-03",
+    "kind": "additional financing, its stage not named (the page carries no date; the same release's address on Business Wire is dated 26 March 2025)",
+    "amount": "USD 13 million",
+    "investors": "Aligned Climate Capital, ClearSky, ClimateIC, WovenEarth Ventures",
+    "url": "https://www.xgsenergy.com/xgs-energy-secures-additional-13-million-to-accelerate/",
+    "said": "XGS Energy has secured $13 million in new financing from Aligned Climate Capital, ClearSky, ClimateIC, and WovenEarth Ventures to accelerate its next-generation geothermal power projects across the Western U.S.",
+    "publisher": "XGS Energy"
+   }
+  },
+  {
+   "name": "Rodatherm Energy",
+   "role": {
+    "value": "Runs a closed-loop geothermal pilot near Milford, Utah, that circulates a refrigerant in place of water.",
+    "url": "https://www.rodatherm.com/news",
+    "said": "Rodatherm Energy Corporation has reached a major milestone at its geothermal pilot project near Milford, Utah, successfully establishing the continuous cycling of an organic refrigerant through its innovative underground energy system.",
+    "publisher": "Rodatherm Energy",
+    "as_of": "2026-12-21"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://rodatherm.com/rodatherm-secures-usd-38-million-oversubscribed-series-a-funding-to-pioneer-next-generation-geothermal-energy/",
+    "said": "has successfully closed an oversubscribed $38 million Series A funding round. ... The financing was led by Evok Innovations and included participation from TDK Ventures, Toyota Ventures, TechEnergy Ventures, MCJ, Active Impact Investments, Renewal Funds, Grantham Foundation for the Protection of the Environment, Giga Investments, and others.",
+    "publisher": "Rodatherm Energy"
+   },
+   "owner": {
+    "value": "Backed by Evok Innovations, TDK Ventures, Toyota Ventures, TechEnergy Ventures, MCJ, Active Impact Investments, Renewal Funds, the Grantham Foundation and Giga Investments, among others",
+    "url": "https://rodatherm.com/rodatherm-secures-usd-38-million-oversubscribed-series-a-funding-to-pioneer-next-generation-geothermal-energy/",
+    "said": "has successfully closed an oversubscribed $38 million Series A funding round. ... The financing was led by Evok Innovations and included participation from TDK Ventures, Toyota Ventures, TechEnergy Ventures, MCJ, Active Impact Investments, Renewal Funds, Grantham Foundation for the Protection of the Environment, Giga Investments, and others.",
+    "publisher": "Rodatherm Energy",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2025-09-17",
+    "kind": "Series A (its day is on the company's news page, rodatherm.com/news)",
+    "amount": "USD 38 million",
+    "investors": "Evok Innovations (led), TDK Ventures, Toyota Ventures, TechEnergy Ventures, MCJ, Active Impact Investments, Renewal Funds, Grantham Foundation, Giga Investments",
+    "url": "https://rodatherm.com/rodatherm-secures-usd-38-million-oversubscribed-series-a-funding-to-pioneer-next-generation-geothermal-energy/",
+    "said": "has successfully closed an oversubscribed $38 million Series A funding round. ... The financing was led by Evok Innovations and included participation from TDK Ventures, Toyota Ventures, TechEnergy Ventures, MCJ, Active Impact Investments, Renewal Funds, Grantham Foundation for the Protection of the Environment, Giga Investments, and others.",
+    "publisher": "Rodatherm Energy"
+   }
+  },
+  {
+   "name": "Invenergy",
+   "role": {
+    "value": "Has assembled nearly 20 geothermal projects in Idaho, Nevada, Utah, New Mexico and California, with more than 151,000 acres under lease.",
+    "url": "https://invenergy.com/2026/09/24/tapping-the-earths-heat-a-qa-on-invenergys-geothermal-strategy-with-james-j-murphy/",
+    "said": "Invenergy has assembled a portfolio of nearly 20 geothermal projects across Idaho, Nevada, Utah, New Mexico, and California, representing multiple gigawatts of potential generating capacity or enough to power millions of homes. We're now one of the largest federal geothermal leaseholders in the country, with more than 151,000 acres under lease.",
+    "publisher": "Invenergy",
+    "as_of": "2026-09-24"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://invenergy.com/",
+    "said": "We are North America's largest privately held developer, owner, and operator of power infrastructure.",
+    "publisher": "Invenergy"
+   },
+   "owner": {
+    "value": "Blackstone (funds managed by Blackstone Infrastructure Partners), CDPQ and Invenergy management, as Invenergy stated it in June 2023",
+    "url": "https://invenergy.com/news/invenergy-announces-1-billion-follow-on-investment-from-blackstone-infrastructure-partners",
+    "said": "CHICAGO (June 21, 2023) ... funds managed by Blackstone Infrastructure Partners (\"Blackstone\") have completed an approximately $1 billion equity investment in Invenergy Renewables Holdings LLC ... Invenergy's ownership includes Blackstone, CDPQ and Invenergy management.",
+    "publisher": "Invenergy",
+    "as": "owner"
+   },
+   "round": {
+    "date": "2023-06-21",
+    "kind": "equity investment in Invenergy Renewables Holdings",
+    "amount": "about USD 1 billion",
+    "investors": "funds managed by Blackstone Infrastructure Partners",
+    "url": "https://invenergy.com/news/invenergy-announces-1-billion-follow-on-investment-from-blackstone-infrastructure-partners",
+    "said": "CHICAGO (June 21, 2023) ... funds managed by Blackstone Infrastructure Partners (\"Blackstone\") have completed an approximately $1 billion equity investment in Invenergy Renewables Holdings LLC",
+    "publisher": "Invenergy"
+   }
+  },
+  {
+   "name": "University of Utah",
+   "role": {
+    "value": "Leads Utah FORGE, the Department of Energy's field laboratory for enhanced geothermal near Milford, Utah, and works on two projects, at Dixie Valley West and Cove Fort, selected together for up to about USD 35 million.",
+    "url": "https://attheu.utah.edu/announcements/u-selected-for-major-doe-geothermal-projects/",
+    "said": "enhanced geothermal systems demonstration at the Dixie Valley West geothermal field in Nevada and an exploration project at the Cove Fort geothermal field in Utah. Together, the projects have been selected for up to approximately $35 million in DOE funding, subject to award negotiations. ... its leadership of Utah FORGE, DOE's dedicated field laboratory for developing and testing enhanced geothermal systems technologies near Milford, Utah.",
+    "publisher": "University of Utah",
+    "as_of": "2026-09-30"
+   },
+   "status": {
+    "value": "Government",
+    "url": "https://attheu.utah.edu/announcements/u-selected-for-major-doe-geothermal-projects/",
+    "said": "The University of Utah is the state's flagship institution of higher education ... Ranked #1 public university in the West by the Wall Street Journal",
+    "publisher": "University of Utah"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "government"
+   }
+  },
+  {
+   "name": "SLB",
+   "role": {
+    "value": "Oilfield services company that works with Ormat on one of its two enhanced geothermal pilots, with drilling expected in late 2026 or early 2027, and on the Dixie Valley project in Nevada selected for federal funding.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1296445/000143774926034968/ex_1038582.htm",
+    "said": "Ormat continues to advance the two EGS pilot programs with SLB and Sage, with drilling expected to commence late 2026 or early 2027 in both locations. ... Ormat was selected by the U.S. Department of Energy (DOE) for up to $35 million in funding, alongside SLB and the University of Utah, to advance enhanced geothermal systems at Dixie Valley, Nevada",
+    "publisher": "Ormat Technologies (SEC filing)",
+    "as_of": "2026-11-04"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.slb.com/newsroom",
+    "said": "SLB (NYSE: SLB) today announced results for the third-quarter 2026.",
+    "publisher": "SLB",
+    "ticker": "NYSE: SLB"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Nabors Industries",
+   "role": {
+    "value": "Drilling contractor and the largest shareholder of Quaise Energy, with 14% fully diluted after a USD 35 million investment in August 2026. Its rig is drilling at Quaise's Project Obsidian in Oregon.",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001163739/000110465926101937/tm2622350d4_ex99-1.htm",
+    "said": "today announced the completion of a $35 million strategic equity investment in Quaise Energy, Inc. (\"Quaise\"). The transaction positions Nabors as Quaise's largest shareholder with a fully diluted ownership of 14%. ... A Nabors PACE®-B rig is currently drilling at Quaise's Project Obsidian in Oregon",
+    "publisher": "Nabors Industries (SEC filing)",
+    "as_of": "2026-08-27"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001163739/000110465926101937/tm2622350d4_ex99-1.htm",
+    "said": "Nabors Industries Ltd. (\"Nabors\" or the \"Company\") (NYSE: NBR)",
+    "publisher": "Nabors Industries (SEC filing)",
+    "ticker": "NYSE: NBR"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Google",
+   "role": {
+    "value": "Buys geothermal power for its data centers: it signed for 396 MW from Fervo's Cape Station in Utah, expected online in 2028, with an option on about 600 MW more.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026059707/exhibit991pressrelease9126.htm",
+    "said": "today announced a 396-megawatt (MW) power purchase agreement (PPA) with Google to enable the continued development of the Cape Station enhanced geothermal systems (EGS) GeoCluster, expected to come online in 2028. ... Fervo will offer Google an option to expand its offtake by approximately 600 MW",
+    "publisher": "Fervo Energy (SEC filing)",
+    "as_of": "2026-09-01"
+   },
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/googexhibit2101q42025.htm",
+    "said": "The following is a list of subsidiaries of Alphabet Inc. ... Google LLC Delaware",
+    "publisher": "Alphabet (SEC filing)"
+   },
+   "owner": {
+    "value": "Alphabet Inc.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/googexhibit2101q42025.htm",
+    "said": "The following is a list of subsidiaries of Alphabet Inc. ... Google LLC Delaware",
+    "publisher": "Alphabet (SEC filing)",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   }
+  },
+  {
+   "name": "Meta Platforms",
+   "role": {
+    "value": "Buyer: its data centers in New Mexico are to be supported by XGS Energy's planned 150 MW geothermal project there, through the grid of the utility PNM.",
+    "url": "https://www.xgsenergy.com/xgs-energy-and-baker-hughes-announce-strategic-collaboration-to-advance-geothermal-development-in-new-mexico/",
+    "said": "XGS's planned 150-megawatt geothermal project in New Mexico. The project, once developed, will support the delivery of clean, round-the-clock power to the Public Service Company of New Mexico's (PNM) grid in support of Meta's data center operations in the state.",
+    "publisher": "XGS Energy",
+    "as_of": "2026-03-25"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
+    "said": "Class A Common Stock, $0.000006 par value META The Nasdaq Stock Market LLC",
+    "publisher": "Meta Platforms (SEC filing)",
+    "ticker": "Nasdaq: META"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "NV Energy",
+   "role": {
+    "value": "Nevada utility that buys geothermal power: one contract with Ormat covers up to 150 MW of new capacity for Google's operations in Nevada, subject to the state regulator when signed.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1296445/000143774926004369/ex_921781.htm",
+    "said": "it has entered into a long-term geothermal Power Purchase Agreement (PPA) with NV Energy to support Google's operations in Nevada with up to 150MW of new geothermal capacity. The PPA, which will cover a multi-project portfolio, is enabled through NV Energy's Clean Transition Tariff (CTT) and is subject to approval by the Public Utilities Commission of Nevada (PUCN)",
+    "publisher": "Ormat Technologies (SEC filing)",
+    "as_of": "2026-02-17"
+   },
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://www.sec.gov/Archives/edgar/data/1081316/000108131626000026/bhe-20260930.htm",
+    "said": "NV Energy, Inc., which is an indirect, wholly owned subsidiary of Berkshire Hathaway Energy Company.",
+    "publisher": "Berkshire Hathaway Energy (SEC filing)"
+   },
+   "owner": {
+    "value": "Berkshire Hathaway Energy",
+    "url": "https://www.sec.gov/Archives/edgar/data/1081316/000108131626000026/bhe-20260930.htm",
+    "said": "NV Energy, Inc., which is an indirect, wholly owned subsidiary of Berkshire Hathaway Energy Company.",
+    "publisher": "Berkshire Hathaway Energy (SEC filing)",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   }
+  },
+  {
+   "name": "Southern California Edison",
+   "role": {
+    "value": "California utility that signed two contracts with Fervo for 320 MW in total from the next expansion of Cape Station in Utah.",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=67204",
+    "said": "The company is planning further expansion in 2028 after signing two power purchase agreements totaling 320 MW with Southern California Edison.",
+    "publisher": "US Energy Information Administration",
+    "as_of": "2026-02-19"
+   },
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://www.sce.com/about-us/who-we-are",
+    "said": "We are an investor-owned public utility operating as a subsidiary of Edison International (NYSE EIX).",
+    "publisher": "Southern California Edison"
+   },
+   "owner": {
+    "value": "Edison International",
+    "url": "https://www.sce.com/about-us/who-we-are",
+    "said": "We are an investor-owned public utility operating as a subsidiary of Edison International (NYSE EIX).",
+    "publisher": "Southern California Edison",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   }
+  },
+  {
+   "name": "BHE Renewables",
+   "role": {
+    "value": "Runs 10 geothermal plants under the CalEnergy name in California's Imperial Valley, 345 MW net in total.",
+    "url": "https://www.bherenewables.com/geothermal-energy-projects",
+    "said": "operating 10 facilities under the CalEnergy name in California's Imperial Valley. With a total net capacity of 345 megawatts, these plants have been serving power customers and contributing to the local economy for more than four decades.",
+    "publisher": "BHE Renewables",
+    "as_of": "2026-12-21"
+   },
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://www.bherenewables.com/about",
+    "said": "A subsidiary of Berkshire Hathaway Energy, we were founded to develop, own and operate renewable projects.",
+    "publisher": "BHE Renewables"
+   },
+   "owner": {
+    "value": "Berkshire Hathaway Energy",
+    "url": "https://www.bherenewables.com/about",
+    "said": "A subsidiary of Berkshire Hathaway Energy, we were founded to develop, own and operate renewable projects.",
+    "publisher": "BHE Renewables",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   }
+  },
+  {
+   "name": "Constellation Energy Corporation",
+   "role": {
+    "value": "Owns Calpine, whose geothermal plants it added to its nuclear fleet on 7 January 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1168165/000110465926001780/tm2532248d1_ex99-1.htm",
+    "said": "BALTIMORE and HOUSTON (January 7, 2026) ... Constellation (Nasdaq: CEG) today announced it has completed its acquisition of Calpine Corporation ... By uniting Constellation's zero-emission nuclear fleet with Calpine's industry-leading natural gas and geothermal generation",
+    "publisher": "Constellation Energy (SEC filing)",
+    "as_of": "2026-01-07"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1168165/000110465926001780/tm2532248d1_ex99-1.htm",
+    "said": "Constellation (Nasdaq: CEG) today announced it has completed its acquisition of Calpine Corporation",
+    "publisher": "Constellation Energy (SEC filing)",
+    "ticker": "Nasdaq: CEG"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Berkshire Hathaway Energy",
+   "role": {
+    "value": "Holds 345 MW of geothermal plants in California's Imperial Valley through BHE Renewables.",
+    "url": "https://www.brkenergy.com/assets/pdf/2026-BHE-Corporate-Overview.pdf",
+    "said": "Geothermal: BHE Renewables operates 345 megawatts of geothermal generation in California's Imperial Valley",
+    "publisher": "Berkshire Hathaway Energy",
+    "as_of": "2026"
+   },
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://www.sec.gov/Archives/edgar/data/1081316/000108131626000026/bhe-20260930.htm",
+    "said": "Berkshire Hathaway Energy Company (\"BHE\"), a wholly owned subsidiary of Berkshire Hathaway Inc. (\"Berkshire Hathaway\")",
+    "publisher": "Berkshire Hathaway Energy (SEC filing)"
+   },
+   "owner": {
+    "value": "Berkshire Hathaway Inc.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1081316/000108131626000026/bhe-20260930.htm",
+    "said": "Berkshire Hathaway Energy Company (\"BHE\"), a wholly owned subsidiary of Berkshire Hathaway Inc. (\"Berkshire Hathaway\")",
+    "publisher": "Berkshire Hathaway Energy (SEC filing)",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   }
+  },
+  {
+   "name": "Amazon",
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
+    "said": "Common Stock, par value $.01 per share AMZN The Nasdaq Stock Market LLC",
+    "publisher": "Amazon (SEC filing)",
+    "ticker": "Nasdaq: AMZN"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "not_found": {
+    "role": "The trade press says Amazon announced in May 2026 that it is the buyer behind Zanskar's 100 MW contract with NV Energy. Amazon's own statement was not found: its news tags for energy, sustainability and Nevada and its carbon-free energy page were read, and none has it. Zanskar's release does not name Amazon."
+   }
+  },
+  {
+   "name": "Cyrq Energy",
+   "role": {
+    "value": "Owns and runs geothermal plants: Soda Lake and Patua in Nevada, Thermo in Utah and Hudson Ranch in California. It sold Blue Mountain in Nevada to Ormat for USD 88 million in 2025.",
+    "url": "https://cyrqenergy.com/cyrq-energy-completes-sale-of-blue-mountain-as-part-of-its-5-year-strategic-plan/",
+    "said": "Cyrq Energy Completes Sale of Blue Mountain as Part of Its 5-Year Strategic Plan August 8, 2025 ... an agreement to sell its Blue Mountain geothermal power facility in Nevada for $88 million to a subsidiary of Ormat Technologies, Inc. (NYSE:ORA) ... Currently, Cyrq owns several power generating facilities, including the Soda Lake and Patua geothermal power plants in north central Nevada, the Thermo geothermal power plant in south central Utah, and the Hudson Ranch geothermal power plant in southern California.",
+    "publisher": "Cyrq Energy",
+    "as_of": "2025-08-08"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.swri.org/sites/default/files/documents/gems-donald-leger-2023.pdf",
+    "said": "Cyrq is the second largest privately held geothermal power producer in the U.S.",
+    "publisher": "Cyrq Energy (slides, on Southwest Research Institute's site)"
+   },
+   "owner": {
+    "value": "Macquarie Asset Management, through an infrastructure fund, as Cyrq stated it in November 2023",
+    "url": "https://www.swri.org/sites/default/files/documents/gems-donald-leger-2023.pdf",
+    "said": "GEMS Workshop November 2023 ... Cyrq is a portfolio company of Macquarie Asset ... Management (MAM), a global infrastructure fund",
+    "publisher": "Cyrq Energy (slides, on Southwest Research Institute's site)",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   }
+  },
+  {
+   "name": "Enel Green Power North America",
+   "role": {
+    "value": "Former owner: it sold two geothermal plants and a hybrid geothermal and solar plant to Ormat on 4 January 2024, in a portfolio sale of USD 274.6 million.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1296445/000129644526000006/ora-20251231.htm",
+    "said": "On January 4, 2024, the Company closed a purchase transaction with Enel Green Power North America (\"EGPNA\"), a subsidiary of Enel SpA (ENEL.MI) to acquire a portfolio of assets which includes two contracted geothermal power plants, one triple hybrid power plant which consists of geothermal, solar PV, and solar thermal units, two stand-alone solar power plants, and two greenfield development assets, for a total cash consideration of $274.6 million",
+    "publisher": "Ormat Technologies (SEC filing)",
+    "as_of": "2024-01-04"
+   },
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://www.sec.gov/Archives/edgar/data/1296445/000129644526000006/ora-20251231.htm",
+    "said": "On January 4, 2024, the Company closed a purchase transaction with Enel Green Power North America (\"EGPNA\"), a subsidiary of Enel SpA (ENEL.MI) to acquire a portfolio of assets which includes two contracted geothermal power plants, one triple hybrid power plant which consists of geothermal, solar PV, and solar thermal units, two stand-alone solar power plants, and two greenfield development assets, for a total cash consideration of $274.6 million",
+    "publisher": "Ormat Technologies (SEC filing)"
+   },
+   "owner": {
+    "value": "Enel SpA",
+    "url": "https://www.sec.gov/Archives/edgar/data/1296445/000129644526000006/ora-20251231.htm",
+    "said": "On January 4, 2024, the Company closed a purchase transaction with Enel Green Power North America (\"EGPNA\"), a subsidiary of Enel SpA (ENEL.MI) to acquire a portfolio of assets which includes two contracted geothermal power plants, one triple hybrid power plant which consists of geothermal, solar PV, and solar thermal units, two stand-alone solar power plants, and two greenfield development assets, for a total cash consideration of $274.6 million",
+    "publisher": "Ormat Technologies (SEC filing)",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   }
+  },
+  {
+   "name": "Controlled Thermal Resources",
+   "role": {
+    "value": "Plans the Hell's Kitchen plant at the Salton Sea in California: a first stage of 50 MW targeted for the first quarter of 2029, then 600 MW more. It is arranging about USD 420 million of debt for the first stage.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2030482/000121390026121345/ea0312653-425_plum4.htm",
+    "said": "structuring, arranging and syndicating the approximately $420 million debt financing for Stage 1 Power at its Hell's Kitchen project in Imperial County, California. Stage 1 Power is a planned 50 MW baseload geothermal power facility on the northern extension of the Salton Sea Known Geothermal Resource Area ... targeted for commercial operation in the first quarter of 2029. Stage 1 Power is planned to be followed by a further 600 MW",
+    "publisher": "Controlled Thermal Resources (SEC filing)",
+    "as_of": "2026-11-17"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.sec.gov/Archives/edgar/data/2030482/000121390026105490/ea030732501ex99-1.htm",
+    "said": "their previously announced proposed business combination. ... The Proposed Transactions are expected to close in the fourth quarter of 2026, subject to shareholder approval, regulatory approvals, and other customary closing conditions.",
+    "publisher": "Controlled Thermal Resources and Plum Acquisition Corp. IV (SEC filing)"
+   },
+   "not_found": {
+    "owner": "No page read names its holders. Its release of 1 October 2026 says only 'strategic investors'; Plum Acquisition Corp. IV's filings and CTR's investor page were read too. A Stellantis investment of 2023 was not found on Stellantis's own list of releases.",
+    "round": "No page read gives a dated equity round. Its release of 9 March 2026 says more than USD 285 million raised in all, and that of 1 October 2026 says about USD 245 million of convertible notes; the merger with Plum Acquisition Corp. IV had not closed in the latest filings read, of November 2026."
+   }
+  },
+  {
+   "name": "Eavor",
+   "role": {
+    "value": "Canadian developer of closed-loop geothermal. It names the eastern United States among the regions it targets.",
+    "url": "https://eavor.com/year-in-review-2025/",
+    "said": "Eavor is targeting regions where zero-emission power resources are constrained, including Japan and the eastern United States",
+    "publisher": "Eavor Technologies",
+    "as_of": "2025"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://eavor.com/investors/",
+    "said": "Eavor Technologies Inc. is a private company.",
+    "publisher": "Eavor Technologies"
+   },
+   "owner": {
+    "value": "Backed by the Canada Growth Fund, the only backer named on the page",
+    "url": "https://eavor.com/year-in-review-2025/",
+    "said": "supported by programs like the Canada Growth Fund (CGF) ... CGF first invested $90 million in Eavor in October 2023, through a direct commitment in its Series B preferred equity fundraise.",
+    "publisher": "Eavor Technologies",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2023-10",
+    "kind": "Series B preferred equity (the last raise the page calls equity)",
+    "amount": "90 million Canadian dollars from the Canada Growth Fund; the round's total is not on the page. The fund committed 138 million Canadian dollars more in June 2025, in a form the page does not state",
+    "investors": "Canada Growth Fund",
+    "url": "https://eavor.com/year-in-review-2025/",
+    "said": "In June of 2025, CGF announced a commitment of $138 million CAD to support the development and deployment of Eavor's geothermal technology. CGF first invested $90 million in Eavor in October 2023, through a direct commitment in its Series B preferred equity fundraise.",
+    "publisher": "Eavor Technologies"
+   }
+  },
+  {
+   "name": "Oriah Geothermal",
+   "role": {
+    "value": "Holds land and geothermal rights in Idaho and Oregon: Ormat has exclusive access to evaluate about 185,000 acres held by it and its affiliates, for up to two plants of up to 1 GW, in which Oriah would be a minority investor.",
+    "url": "https://investor.ormat.com/news-events/news/news-details/2026/Ormat-Technologies-Signs-Strategic-Joint-Development-Agreement-with-Oriah-Geothermal-to-Advance-Up-to-1-GW-of-Next-Generation-Geothermal-Power/default.aspx",
+    "said": "across a significant private land position in Idaho and Oregon. ... Ormat will have exclusive access to evaluate approximately 185,000 acres of land and geothermal rights held by Oriah and its affiliates ... The agreement contemplates the potential development of up to two geothermal power projects with aggregate generating capacity of up to 1 GW ... Oriah will provide the land and geothermal rights for the projects and participate in the geothermal power projects as a minority investor.",
+    "publisher": "Ormat Technologies",
+    "as_of": "2026-12-07"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://investor.ormat.com/news-events/news/news-details/2026/Ormat-Technologies-Signs-Strategic-Joint-Development-Agreement-with-Oriah-Geothermal-to-Advance-Up-to-1-GW-of-Next-Generation-Geothermal-Power/default.aspx",
+    "said": "Oriah is part of the Leon Power powered-land platform of Dan and Farris Wilks.",
+    "publisher": "Ormat Technologies"
+   },
+   "owner": {
+    "value": "Dan and Farris Wilks, through their Leon Power platform",
+    "url": "https://investor.ormat.com/news-events/news/news-details/2026/Ormat-Technologies-Signs-Strategic-Joint-Development-Agreement-with-Oriah-Geothermal-to-Advance-Up-to-1-GW-of-Next-Generation-Geothermal-Power/default.aspx",
+    "said": "Oriah is part of the Leon Power powered-land platform of Dan and Farris Wilks.",
+    "publisher": "Ormat Technologies",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "closely held"
+   }
+  },
+  {
+   "name": "TerraWave Energy",
+   "role": {
+    "value": "Develops a laser drill for deep, superhot rock: it drilled a one-meter bore in basalt with laser energy alone in September 2026.",
+    "url": "https://www.terrawave.energy/",
+    "said": "TerraWave is building a high-power, laser-based drilling system to reach deep, superhot rock ... WORLD FIRST · SEPTEMBER 2026 ... TerraWave drilled a one-meter vertical bore through solid basalt using laser energy alone",
+    "publisher": "TerraWave Energy",
+    "as_of": "2026-12-21"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.up.partners/portfolio",
+    "said": "TerraWave is developing high-power laser drilling technology to unlock vast geothermal resources deep beneath the Earth's surface. ... Founded 2024 Backed since 2026 Stage invested Seed Current stage Seed",
+    "publisher": "UP.Partners (investor)"
+   },
+   "owner": {
+    "value": "Backed by UP.Partners, the only backer named on the page",
+    "url": "https://www.up.partners/portfolio",
+    "said": "TerraWave is developing high-power laser drilling technology to unlock vast geothermal resources deep beneath the Earth's surface. ... Founded 2024 Backed since 2026 Stage invested Seed Current stage Seed",
+    "publisher": "UP.Partners (investor)",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2026-12",
+    "kind": "raise, its stage not named (a headline listed in the company's own newsroom)",
+    "amount": "USD 22 million",
+    "investors": "not named on the page",
+    "url": "https://www.terrawave.energy/newsroom",
+    "said": "Dec 6, 2026 TerraWave Raises $22 Million to Drill for Deep Geothermal Energy with Lasers",
+    "publisher": "TerraWave Energy"
+   }
+  },
+  {
+   "name": "Hephae Energy Technology",
+   "role": {
+    "value": "Builds high-temperature drilling tools, in Houston, for geothermal developers that need to reach deeper, hotter rock.",
+    "url": "https://elementalimpact.com/portfolio/",
+    "said": "Elemental's newest investment, Hephae, is building high-temperature drilling technologies that help geothermal developers reach deeper, hotter energy resources. ... Hephae High-temperature drilling technologies to unlock scalability for next-gen geothermal Houston, TX",
+    "publisher": "Elemental Impact (investor)",
+    "as_of": "2026-12-21"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://elementalimpact.com/portfolio/",
+    "said": "Elemental's newest investment, Hephae, is building high-temperature drilling technologies that help geothermal developers reach deeper, hotter energy resources.",
+    "publisher": "Elemental Impact (investor)"
+   },
+   "owner": {
+    "value": "Backed by Elemental Impact, the only backer named on the page",
+    "url": "https://elementalimpact.com/portfolio/",
+    "said": "Elemental's newest investment, Hephae, is building high-temperature drilling technologies that help geothermal developers reach deeper, hotter energy resources.",
+    "publisher": "Elemental Impact (investor)",
+    "as": "investors"
+   },
+   "not_found": {
+    "round": "Its own site cannot be read (its robots file answers 403), nor its backers' (Underground Ventures, Susquehanna Sustainable Investments). A Series A of July 2026 was seen in a search result only, so it is not given."
+   }
+  },
+  {
+   "name": "Critical Energy",
+   "role": {
+    "value": "Builds modular power plants for geothermal and waste heat, in sizes of 2.5 MW and 5 MW. Its first demonstration system made over 50 kW in testing.",
+    "url": "https://criticalenergy.com/what-were-building/",
+    "said": "Deploy one, or run several in parallel to match the heat source at geothermal and waste heat recovery sites. Our first demo system has already generated over 50 kW in testing. ... Apex 2500L Net power output 2.5 MW ... Apex 5000M Net power output 5 MW",
+    "publisher": "Critical Energy",
+    "as_of": "2026-12-21"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://criticalenergy.com/",
+    "said": "06.18.26 MaC Venture Capital is excited to announce investment into Critical",
+    "publisher": "Critical Energy"
+   },
+   "owner": {
+    "value": "Backed by MaC Venture Capital, the only backer named on the page",
+    "url": "https://criticalenergy.com/",
+    "said": "06.18.26 MaC Venture Capital is excited to announce investment into Critical",
+    "publisher": "Critical Energy",
+    "as": "investors"
+   },
+   "not_found": {
+    "round": "Its site shows only a press headline of 18 June 2026 that speaks of USD 22 million, with no word on how much is equity or who led. Its backers' pages (MaC Venture Capital, Upfront Ventures) give no amount."
+   }
+  },
+  {
+   "name": "AlterG Resources",
+   "role": {
+    "value": "Selected by the Department of Energy to test enhanced geothermal with a pair of deep horizontal wells in Pershing and Churchill Counties, Nevada.",
+    "url": "https://www.energy.gov/hgeo/geothermal/pilots-and-demonstrations-next-generation-field-tests-and-drilling-new-resources",
+    "said": "AlterG Resources (Salt Lake City, Utah) — Field validate technical performance of EGS at commercially relevant depths in Pershing and Churchill Counties, Nevada, using a deep horizontal EGS well pair",
+    "publisher": "US Department of Energy",
+    "as_of": "2026-09-21"
+   },
+   "not_found": {
+    "status": "Its own site and the Department of Energy's page were read; neither says how it is held.",
+    "owner": "No primary page read names its owner or backers.",
+    "round": "No primary page read gives a round."
+   }
+  },
+  {
+   "name": "GreenFire Energy",
+   "role": {
+    "value": "Selected by the Department of Energy to drill a well at the Sierra Army Depot in California that would confirm a deep geothermal resource.",
+    "url": "https://www.energy.gov/hgeo/geothermal/pilots-and-demonstrations-next-generation-field-tests-and-drilling-new-resources",
+    "said": "GreenFire Energy Inc. (Oklahoma City, Oklahoma) — Confirm and characterize deep geothermal resource potential in Sierra Army Depot (California) by siting and drilling a vertical well targeting 204°C",
+    "publisher": "US Department of Energy",
+    "as_of": "2026-09-21"
+   },
+   "not_found": {
+    "status": "Its own site cannot be read (its robots file answers 403); the Department of Energy's page does not say how it is held.",
+    "owner": "No primary page read names its owner or backers.",
+    "round": "No primary page read gives a round."
+   }
+  },
+  {
+   "name": "400C Energy",
+   "role": {
+    "value": "Selected by the Department of Energy to deepen an existing geothermal well in Beaver County, Utah, and test for a high-temperature resource in the Salt Cove area.",
+    "url": "https://www.energy.gov/hgeo/geothermal/pilots-and-demonstrations-next-generation-field-tests-and-drilling-new-resources",
+    "said": "400C Energy Inc. (Denver, Colorado) — Re-enter and deepen an existing geothermal well in Beaver County, Utah, to determine whether the Salt Cove area contains an extension of the nearby Roosevelt Hot Springs hydrothermal system, a high-temperature next-generation geothermal resource",
+    "publisher": "US Department of Energy",
+    "as_of": "2026-09-21"
+   },
+   "not_found": {
+    "status": "Only the Department of Energy's page on its project was found; no primary page read says how it is held.",
+    "owner": "No primary page read names its owner or backers.",
+    "round": "No primary page read gives a round."
+   }
+  }
+ ],
+ "plants": [
+  {
+   "plant": "Cape Station",
+   "owner": "Fervo Energy; outside investors, among them Granite Energy InvestCo (Catalyst) and Centaurus, hold project-level preferred equity in Phase I",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm",
+   "said": "Our Cape Station Phase I project is financed through agreements with Granite Energy InvestCo, LLC (\"Catalyst\") and Centaurus. The financing arrangements are held through Cape Phase I HoldCo, LLC and Cape PI Intermediate HoldCo, which are consolidated by the Company and accounted for as variable interest entities (\"VIEs\"). These arrangements involve project-level preferred equity",
+   "publisher": "Fervo Energy (SEC filing)",
+   "counted": "Phase I, about 100 MW, the first block in operation since 30 September 2026"
+  },
+  {
+   "plant": "The Geysers",
+   "owner": "Calpine, which owns and operates 13 power plants there",
+   "url": "https://geysers.com/",
+   "said": "Calpine, the largest geothermal power producer in the U.S., owns and operates 13 power plants at The Geysers.",
+   "publisher": "Calpine (The Geysers)",
+   "counted": "Calpine's 13 plants"
+  },
+  {
+   "plant": "Coso geothermal complex",
+   "owner": "Affiliates of Atlantica Sustainable Infrastructure; a sale to Ormat was agreed on 30 November 2026 and is expected to close toward the end of the first quarter of 2027",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000143774926038675/ex_1053597.htm",
+   "said": "November 30, 2026 ... it has entered into a definitive agreement with affiliates of Atlantica Sustainable Infrastructure plc (\"Atlantica\") to acquire the Coso geothermal power complex in California ... The acquisition is expected to close toward the end of the first quarter of 2027",
+   "publisher": "Ormat Technologies (SEC filing)",
+   "counted": "four plants, 105 MW average net output in 2025"
+  },
+  {
+   "plant": "Lightning Dock plant",
+   "owner": "Zanskar",
+   "url": "https://zanskargeothermal.substack.com/p/zanskar-selected-for-two-us-department",
+   "said": "Zanskar's operating Lightning Dock power plant in New Mexico",
+   "publisher": "Zanskar",
+   "counted": "one plant"
+  },
+  {
+   "plant": "Salton Sea plants",
+   "owner": "BHE Renewables, of Berkshire Hathaway Energy",
+   "url": "https://www.brkenergy.com/assets/pdf/2026-BHE-Corporate-Overview.pdf",
+   "said": "Geothermal: BHE Renewables operates 345 megawatts of geothermal generation in California's Imperial Valley ... BHE Renewables is advancing lithium production research in California's Imperial Valley, where brine containing recoverable lithium is processed at the company's geothermal facilities.",
+   "publisher": "Berkshire Hathaway Energy",
+   "counted": "10 plants under the CalEnergy name, 345 MW net"
+  },
+  {
+   "plant": "Hudson Ranch",
+   "owner": "Cyrq Energy",
+   "url": "https://cyrqenergy.com/cyrq-energy-completes-sale-of-blue-mountain-as-part-of-its-5-year-strategic-plan/",
+   "said": "Currently, Cyrq owns several power generating facilities, including ... the Hudson Ranch geothermal power plant in southern California.",
+   "publisher": "Cyrq Energy",
+   "counted": "one plant"
+  },
+  {
+   "plant": "Project Obsidian",
+   "owner": "Quaise Energy, its developer; not built yet",
+   "url": "https://www.quaise.com/news/quaise-energy-signs-50-mw-geothermal-power-purchase-agreement-with-google",
+   "said": "Project Obsidian, Quaise's flagship project in Central Oregon",
+   "publisher": "Quaise Energy",
+   "counted": "planned, 50 MW contracted"
+  }
+ ],
+ "events": [],
+ "permission": [
+  {
+   "url": "https://www.businesswire.com/news/home/20261203346910",
+   "why": "its robots file could not be read (timed out): TerraWave's own release on its USD 22 million round"
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20260121330914",
+   "why": "the same: Sage Geosystems's own release on its Series B, with its full list of investors"
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20250326123552",
+   "why": "the same: XGS Energy's own release on its USD 13 million, which carries the date"
+  },
+  {
+   "url": "https://fervoenergy.com/",
+   "why": "its robots file shuts claudebot out by name; Fervo's SEC filings were used"
+  },
+  {
+   "url": "https://capestation.com/",
+   "why": "its robots file shuts claudebot out by name"
+  },
+  {
+   "url": "https://www.zanskar.com/",
+   "why": "its robots file shuts claudebot out by name; Zanskar's own Substack was used"
+  },
+  {
+   "url": "https://www.globenewswire.com/",
+   "why": "its robots file answers 403: Mazama Energy's release was read on the Ritzau newswire instead"
+  },
+  {
+   "url": "https://atlantica.com/",
+   "why": "its robots file answers 403"
+  },
+  {
+   "url": "https://www.ecpgp.com/",
+   "why": "its robots file answers 403: Energy Capital Partners, Atlantica's owner"
+  },
+  {
+   "url": "https://hephaeet.com/",
+   "why": "its robots file answers 403: Hephae's own site, with its Series A"
+  },
+  {
+   "url": "https://www.greenfireenergy.com/",
+   "why": "its robots file answers 403: GreenFire Energy's status, backers and round"
+  },
+  {
+   "url": "https://oriah.com/",
+   "why": "its robots file could not be read"
+  },
+  {
+   "url": "https://www.canadagrowthfund.ca/",
+   "why": "its robots file could not be read: the form of the fund's 2025 commitment to Eavor"
+  },
+  {
+   "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=25197",
+   "why": "its robots file shuts claudebot out by name: Stellantis and Controlled Thermal Resources"
+  },
+  {
+   "url": "https://anzupartners.com/",
+   "why": "its robots file answers 403: a backer of XGS Energy"
+  }
+ ]
+}
