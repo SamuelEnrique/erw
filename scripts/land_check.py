@@ -17,6 +17,7 @@ own process whose exit code is read (never piped), and writes one line a step:
         --keep-worktree       leave the clean worktree in place at the end (default: removed; it holds no branch)
         --suite-batch N       the suite at most N modules a process (session 4000); 0 one process; default: 40 on a
                               machine with under 12 GB of memory, else one process
+        --suite-jobs N        up to N of those batches at once, as the memory allows (session 30002); default 1
 
 The steps, in order:
 
@@ -426,6 +427,8 @@ class Gate:
         given = getattr(self.a, "suite_batch", None)
         if given is not None:
             return max(0, given)
+        if (getattr(self.a, "suite_jobs", None) or 1) > 1:
+            return AUTO_BATCH
         mb = getattr(self.ops, "total_mb", lambda: 0)()
         return AUTO_BATCH if 0 < mb < SUITE_BATCH_BELOW_MB else 0
 
@@ -435,6 +438,9 @@ class Gate:
         runner = os.path.join(self.root, "scripts", "suite_batches.py")
         if n and self.ops.exists(runner):
             argv = [self.py, runner, "--batch", str(n)]
+            jobs = getattr(self.a, "suite_jobs", None) or 1
+            if jobs > 1:
+                argv += ["--jobs", str(jobs)]
             alone = os.path.join(self.root, "scripts", "suite_alone.txt")
             if self.ops.exists(alone):
                 argv += ["--alone", alone]
@@ -444,7 +450,9 @@ class Gate:
         if c is None:
             return "fail", None, f"stopped after {SUITE_MIN} minutes"
         tail = [x for x in self.ops.read(self.log("suite")).splitlines() if x.startswith(("Ran ", "OK", "FAILED"))]
+        alone = sum(x.startswith("suite_batches: again alone: ") for x in self.ops.read(self.log("suite")).splitlines())
         how = f"; in batches of {n} modules (scripts/suite_batches.py)" if n else ""
+        how += f"; {alone} batches run again alone" if alone else ""
         return ("pass" if c == 0 else "fail"), c, "; ".join(tail[-2:]) + how
 
     def s_ask_replay(self):
@@ -641,6 +649,8 @@ def parse(argv=None):
     ap.add_argument("--suite-batch", type=int, default=None,
                     help="modules a process for the suite (scripts/suite_batches.py); 0 one process; default: "
                          f"{AUTO_BATCH} on a machine with under {SUITE_BATCH_BELOW_MB // 1024} GB, else one process")
+    ap.add_argument("--suite-jobs", type=int, default=1,
+                    help="up to this many batches of the suite at once, while the machine has the memory; 1 by default")
     return ap.parse_args(argv)
 
 

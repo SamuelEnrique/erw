@@ -82,7 +82,7 @@ class TestTheRegisterScript(unittest.TestCase):
         for word in ("-AtStartup", "S4U", "Highest", "-StartWhenAvailable", "-WakeToRun"):
             self.assertNotIn(word, self.code)
         self.assertIn("-MultipleInstances IgnoreNew", self.code)
-        self.assertIn("-ExecutionTimeLimit (New-TimeSpan -Hours 6)", self.code)
+        self.assertIn("-ExecutionTimeLimit (New-TimeSpan -Hours 20)", self.code)
 
     def test_a_dry_run_on_a_machine_whose_role_is_code_registers_nothing(self):
         if os.name != "nt" or not shutil.which("powershell") or not os.path.exists(BASH):

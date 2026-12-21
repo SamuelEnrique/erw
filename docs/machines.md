@@ -147,7 +147,8 @@ above says otherwise, this section is the newer one.
 - **The daily run.** Task `ERW data machine daily` (`Get-ScheduledTask`, `Get-ScheduledTaskInfo`).
   - Time: every day at 10:00 Pacific (17:00 UTC in summer, 18:00 UTC in winter), after the runner's run.
   - Trigger: the daily trigger alone, and only while `Shared` is logged on (logon type `Interactive`).
-  - The six-hour stop: the task is ended after six hours (`ExecutionTimeLimit` `PT6H`).
+  - The twenty-hour stop: the task is ended after twenty hours (`ExecutionTimeLimit` `PT20H`; six until 21 December
+    2026, ruling 24 of `docs/reviews/rulings-2026-12-17.md`).
   - What it runs: `warehouse/lock.py run --task 'data machine daily' --wait 60 -- bash warehouse/run_data_machine.sh`,
     with `GCM_INTERACTIVE=never` and `GIT_TERMINAL_PROMPT=0`, its output added to `runs/data_machine_daily.out`.
   - Last run: 11 October 2026, 17:00 UTC, result 0; 14 steps, all `ok` (`runs/data_machine_status.txt`); its commit
@@ -490,7 +491,7 @@ machine, once a day, after the runner's daily run:
   would ask ERCOT for every workbook again and count from zero (`-Disabled` registers it switched off there). The task
   sets `GCM_INTERACTIVE=never` and `GIT_TERMINAL_PROMPT=0`, so on a machine with no GitHub sign-in the run's push
   fails at once and is recorded (`dm_commit` failed), and never waits for a sign-in window while it holds the data
-  lock. A missed run is not started late; the task is stopped after six hours.
+  lock. A missed run is not started late; the task is stopped after twenty hours.
 - **What it does not do.** It downloads no EIA-930 workbook: the capture price and SPP's shares advance only as far as
   the workbooks under `warehouse/raw/eia930_emissions` on the machine. It does not build
   `site/data/curtailment/ercot.json`, which the runner builds every day from a table that is newer there. A commit to
@@ -784,7 +785,7 @@ not alerts, and are not touched by this.
 ### One alert policy, draft for Samuel's ruling (session 377)
 
 Draft for Samuel's ruling, not in force: the rules already in force (the email rule of session 243, the chain watch,
-the idle alarm, the data machine's six-hour stop) said as one policy. Where it and the sections around it differ, they
+the idle alarm, the data machine's twenty-hour stop) said as one policy. Where it and the sections around it differ, they
 govern until the ruling.
 
 1. A person gets two emails from the machinery: a machine is ready for review (15 minutes after its idle row, not at all when it is on duty again by then), and the daily run is red (once a UTC day).
@@ -793,7 +794,7 @@ govern until the ruling.
 4. A machine on duty is watched by its duty mark: the precheck writes it; the queue's idle step or `duty.py off` removes it; it lapses by itself after 16 hours.
 5. A silence is 30 minutes on duty without a commit, a push or a beat; `duty.py beat` comes before a step longer than that; each silence and each lapsed mark is said once.
 6. Every message is said once: the memory is a row of workflow `alerts`, and a failure still there at the next run adds nothing.
-7. The data machine's daily task is stopped at six hours (`PT6H`), so it holds the data lock until 16:00 Pacific at the latest; a missed run is not started late.
+7. The data machine's daily task is stopped at twenty hours (`PT20H`, ruling 24 of 17 December 2026; six before), so it holds the data lock until 05:00 Pacific the next day at the latest, an hour before GitHub's run of 14:00 UTC; a missed run is not started late.
 8. A day is green when no step of a scheduled job and no `dm_` step failed (a publisher's lag, "stale at source", is not a failure); `site/data/health_days.json` counts the days, and a session's own rows never count.
 9. What GitHub sends itself (a failed `code branch` check, to the pusher) is outside this policy.
 
