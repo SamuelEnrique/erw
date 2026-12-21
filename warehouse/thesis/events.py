@@ -1658,7 +1658,8 @@ def register(r, store, today=None, pages=None):
         owners, owner_ids = "", []
         names_ = [p.strip() for p in str(e.get("parties") or "").split(";") if p.strip()] or [actor_of(what, e.get("parties", ""))]
         for s in e["sources"]:
-            if not primary_kind(s["url"], e.get("parties", "")):      # primary by the rule as it stands today
+            # chain 975: a page a second reader marked right as the event's own primary page is one, whatever its host
+            if not s.get("checked") and not primary_kind(s["url"], e.get("parties", "")):      # primary by the rule as it stands today
                 continue
             # chain 930: the words of an event of money that name who pays, from its passages or its page
             who = payer_passage("\n".join(list(s.get("passages") or []) + [(pages or {}).get(s["url"], "")])) if money_event(e) else ""
@@ -1704,8 +1705,17 @@ def register(r, store, today=None, pages=None):
         if ids:
             out.append({"date": e["date"], "what": what, "kind": e["kind"], "rank": int(e.get("rank") or 3),
                         "ids": list(dict.fromkeys(ids)), "actor": actor_of(what, e.get("parties", "")),
-                        "payers": payers, "payer_ids": payer_ids, "owners": owners, "owner_ids": owner_ids})
+                        "payers": payers, "payer_ids": payer_ids, "owners": owners, "owner_ids": owner_ids, **_state(r, e)})
     return out
+
+
+def _state(r, e):
+    """Chain 975: the present state of an event of the checked store, its page a source of the run: {} when the store has none."""
+    s = e.get("state")
+    if not isinstance(s, dict) or not s.get("checked") or s.get("is") not in ("final", "followed", "still open") or not s.get("what"):
+        return {}
+    ids = [i for i in (r.source(u, s.get("publisher") or "", "", s.get("said") or None) for u in s.get("pages") or []) if i]
+    return {"state": {"is": s["is"], "date": s.get("date") or "", "what": s["what"], "ids": ids}} if ids else {}
 
 
 def notes_block(offered, store):
@@ -1719,6 +1729,7 @@ def notes_block(offered, store):
     lines = "\n".join(f"- {e['date']} | rank {e['rank']} | {e['kind']} | {e['what']} [{', '.join(e['ids'])}]"
                       + (f" Who pays, in its page's words: \"{e['payers']}\" [{', '.join(e.get('payer_ids') or [])}]" if e.get("payers") else "")
                       + (f" Who owns, in its page's words: \"{e['owners']}\" [{', '.join(e.get('owner_ids') or [])}]" if e.get("owners") else "")
+                      + (f" Where it stands now ({e['state']['is']}, {e['state']['date']}): {e['state']['what']} [{', '.join(e['state']['ids'])}]" if (e.get("state") or {}).get("is") in ("followed", "still open") else "")
                       for e in order)
     return (f"The year's events ({len(offered)}, found by the events stage" + (f" on {', '.join(days)}" if days else "") + "). Each line was read on the "
             "primary page it cites: a company's own release, an agency's, a regulator's or a grid operator's own page, an SEC filing or the established "

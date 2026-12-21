@@ -85,6 +85,7 @@ ft = _load("erw_thesis_fit", os.path.join(HERE, "fit.py"))          # chain 905:
 el = _load("erw_thesis_empty_lines", os.path.join(HERE, "empty_lines.py"))   # chain 950: the lines that say nothing, taken out in code
 mn = _load("erw_thesis_money", os.path.join(HERE, "money.py"))      # chain 950: the rule for the money section (mend 5 of the diagnosis of 17 December)
 import iso_prices as ip  # noqa: E402
+st_ = _load("erw_thesis_store_run", os.path.join(HERE, "store_run.py"))      # chain 975: the niche's checked store in a run
 
 TABLE_DIR = None                # --in-dir: read the warehouse's tables from another folder (a working copy has few of them)
 
@@ -1869,6 +1870,10 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     # missing): the events the stage before the writer found, each read on a primary page and kept in the niche's store
     # with its date, its address and the passage, are sources of this run and head the notes both structure calls read
     offered, block = [], ""
+    # chain 975: the niche's store, each cell read on a primary page and checked by a second reader, when it is filled
+    store_list, store_events = st_.find(niche)
+    if events_from is None and store_events:
+        events_from = store_events
     if events_from:
         ev_store = ev.load_store(events_from)
         ev.told_by_its_maker(ev_store, ev.sibling_stores(events_from), log)      # in this run's copy only: the store's file is not written
@@ -1879,6 +1884,9 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         log(f"  the year's events: {len(offered)} of the store's {len(ev_store.get('events') or [])} offered (rank 1: {sum(1 for e in offered if e['rank'] == 1)}); "
             f"store {os.path.relpath(events_from, ROOT) if os.path.isabs(events_from) else events_from}")
     r.year_events = offered
+    comp_block, r.store_rows = st_.notes(r, store_list) if store_list else ("", [])
+    if store_list:
+        log(f"  the niche's store: {len(r.store_rows)} of {len(store_list['companies'])} companies hold a checked cell; they head the notes")
     if research_from:
         # session 14500: the report is written from the research earlier runs of this niche kept (pooled_research), and
         # one short pass of searches looks only for what that research lacks; no search is paid for twice
@@ -1910,9 +1918,10 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
                             8, erw_tools=False, model=SMALL)
         notes = notes + "\n\nSecond pass (companies, the last twelve months, open questions):\n" + notes2
         r.partial["notes"] = notes
-    if block:
-        notes = block + "\n\n" + notes
-        r.partial["notes"] = notes
+    for head_ in (comp_block, block):      # the year's events first, then the companies
+        if head_:
+            notes = head_ + "\n\n" + notes
+            r.partial["notes"] = notes
     # chain 805: the series the warehouse holds that share words with the niche and the notes, offered before the trends
     # are written, so that a trend is one a real series can draw where the notes support it (the run of 4 December 2026
     # at 09:23 UTC drew none of its five: they were market-report shares no public series measures)
@@ -2188,6 +2197,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "A page that suspends, lifts or keeps measures by their dates (those announced since a day) covers only the measures "
         "of those dates: one dated before that day is not said lifted, and not said open, from that page. "
         "Write a lender's or an agency's name in full the first time. " + NEUTRAL + HOUSE), notes, SCHEMA_M2, model=None)      # session 14500: the run's writer model
+    m2 = st_.join(m2, r.store_rows, tb.corp_keys, log)      # chain 975: the checked cells, before anything is looked up or cut
     # chain 845: what the companies the structure call left without a status are, looked up once (status_pass)
     r.status_found = {}
     lacking = no_status_names(m2)
@@ -2547,6 +2557,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
              "series_requests": count.n, "write": w, "policy": chosen, "company_search": COMPANY_SEARCH,
              "scope_check": getattr(r, "scope_record", None) or {}, "status_pass": getattr(r, "status_found", None) or {},
              "fit": {k: fit.get(k) for k in ("key", "name", "how", "question", "ok")} | {"drawable": [f["id"] for f in fit["drawable"]], "fits": [f["id"] for f in fit["fits"]]}}
+    state["store_rows"] = r.store_rows      # chain 975: the checked companies, by this run's own source ids
     if events_from:      # chain 845: the events offered, by this run's own source ids, for a later assembly with no model
         state["year_events"], state["events_from"] = r.year_events, str(events_from)      # not "offered": the series pick reuses that name
     if research_from:
@@ -4930,6 +4941,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         log(f"    company {p['name']}: its row is as of {p['as_of']}, two years or more before the run, with no round; not a row")
         _ROWS_GONE.append(p["name"])
     players = [p for p in players if p not in old_]
+    players = st_.stand(players, getattr(r, "store_rows", None), tb.corp_keys, log)      # chain 975: a checked cell stands
     inc_ids = sorted({i for p in players for i in p["sources"]})
     risks = []
     for x in m2["risks"]["risks"]:
@@ -5344,6 +5356,17 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         # readers of try 8, where this rule made it "deploying": "deploying at scale" beside a count flat since 2021)
         log(f"    timing: the stage was 'being installed', and the report's own series counts {many}; the stage is '{STAGE_APART}'")
         stage_ = STAGE_APART
+    # chain 975: a line of the year whose matter moved on, or is still open, says where it stands, from the page checked for it
+    for x in changed:
+        y = next((y for y in getattr(r, "year_events", None) or [] if y["date"][:7] == x["date"][:7] and x["text"]["text"].strip()[:60] == clean(y["what"])[:60]), None)
+        s_ = (y or {}).get("state") or {}
+        if s_.get("is") in ("followed", "still open") and s_.get("what") and s_["what"].strip().rstrip(".").lower() not in x["text"]["text"].lower():
+            now_ = T(s_["what"], s_["ids"], "last twelve months, where it stands now")
+            if now_["text"] and now_["text"] != "not confirmed":
+                was_ = (x["date"], x["text"]["text"])
+                x["text"] = {"text": x["text"]["text"].rstrip() + " " + now_["text"], "sources": list(dict.fromkeys(x["text"]["sources"] + now_["sources"]))}
+                if was_ in weighty:
+                    weighty.add((x["date"], x["text"]["text"]))
     timing = {"stage": stage_, "text": F(T(w.get("timing", ""), sorted({i for e in tim["evidence"] for i in e["sources"]}), "timing")),
               "evidence": kept([T(e["text"], e["sources"], "timing evidence") for e in tim["evidence"] if keep(e["sources"])
                                 and (not re.search(r"\d", e.get("text", "")) or any(tb.established((by_src.get(i) or {}).get("url")) for i in keep(e["sources"])))]),
@@ -6417,6 +6440,7 @@ def assemble_again(path, log, repull=False):
     if st.get("events_from") and os.path.exists(st["events_from"]):
         _STAGE_PAGES.update(ev.load_pages(st["events_from"]))      # chain 875: the pages the stage read, for the days they carry
     r.year_events = [e for e in st.get("year_events") or [] if "date" in e and "ids" in e]      # chain 845: the events the run's list was ranked by
+    r.store_rows = st.get("store_rows") or []
     if not r.year_events and st.get("events_from") and os.path.exists(st["events_from"]):
         # run 5e0157 kept the offered series under this key by a slip of a name: the store itself is read again
         r.year_events = ev.register(r, ev.load_store(st["events_from"]), pages=ev.load_pages(st["events_from"]))

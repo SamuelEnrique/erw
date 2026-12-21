@@ -1,0 +1,1171 @@
+{
+ "key": "lng",
+ "niche": "US LNG export terminals",
+ "geography": "United States",
+ "by": "chain 975 filler",
+ "day": "2026-12-21",
+ "companies": [
+  {
+   "name": "Cheniere Energy, Inc.",
+   "role": {
+    "value": "Runs the Sabine Pass and Corpus Christi LNG export terminals: about 56 million tonnes a year of liquefaction capacity in operation and about 5 million under construction.",
+    "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000040/cei20263rdqtrerex991.htm",
+    "said": "In aggregate across the Sabine Pass LNG terminal and the Corpus Christi LNG terminal, we have approximately 56 mtpa of liquefaction capacity in operation, approximately 5 mtpa under construction, and over 40 mtpa in the regulatory permitting process.",
+    "publisher": "Cheniere Energy, Inc. (SEC filing)",
+    "as_of": "2026-09-30"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000040/cei20263rdqtrerex991.htm",
+    "said": "Cheniere Energy, Inc. (“Cheniere”) (NYSE: LNG) today announced its financial results for the third quarter 2026.",
+    "publisher": "Cheniere Energy, Inc. (SEC filing)",
+    "ticker": "NYSE: LNG"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Venture Global, Inc.",
+   "role": {
+    "value": "Develops, builds, owns and operates LNG export plants on the US Gulf Coast: Calcasieu Pass operating, Plaquemines in commissioning, CP2 under construction.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm",
+    "said": "The Company is a liquefied natural gas (\"LNG\") company engaged in the development, construction, ownership, and operation of LNG production facilities and associated infrastructure along the U.S. Gulf Coast. ... Calcasieu Project Operating Plaquemines Project Construction and Commissioning Plaquemines Expansion Project Development CP2 Project Construction",
+    "publisher": "Venture Global, Inc. (SEC filing)",
+    "as_of": "2026-09-30"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm",
+    "said": "Class A common stock, $ 0.01 par value VG New York Stock Exchange",
+    "publisher": "Venture Global, Inc. (SEC filing)",
+    "ticker": "NYSE: VG"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Caturus LLC",
+   "role": {
+    "value": "Builds the 9.5 million tonnes a year Commonwealth LNG export terminal near Cameron, Louisiana, and produces natural gas in Texas.",
+    "url": "https://caturus.com/caturus-to-nearly-double-planned-commonwealth-lng-capacity-to-17-25-mtpa-with-7-75-mtpa-expansion-project/",
+    "said": "The platform comprises Caturus Energy, LLC, formerly Kimmeridge Texas Gas, an upstream producer with more than 600 MMcfe/d across approximately 250,000 net acres in Texas, and Commonwealth LNG, a 9.5 Mtpa liquefied natural gas export terminal project located on the U.S. Gulf Coast near Cameron, Louisiana.",
+    "publisher": "Caturus",
+    "as_of": "2026-09-15"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://caturus.com/caturus-to-nearly-double-planned-commonwealth-lng-capacity-to-17-25-mtpa-with-7-75-mtpa-expansion-project/",
+    "said": "Caturus is a privately held company backed by Kimmeridge and supported by strategic investments from Mubadala Energy and Canada Pension Plan Investment Board (CPP Investments)",
+    "publisher": "Caturus"
+   },
+   "owner": {
+    "value": "Kimmeridge (52.6%), Mubadala Energy (24.1%), CPP Investments (22.8%) and Caturus Management HoldCo (0.5%)",
+    "url": "https://www.energy.gov/documents/commonwealth-follow-questions",
+    "said": "Kimmeridge’s ownership interest is more accurately rounded down to 52.6%, which when combined with Mubadala’s 24.1% ownership interest, CPP’s 22.8% ownership interest, and the 0.5% ownership interest of Caturus Management HoldCo, equals 100.0%.",
+    "publisher": "US Department of Energy (Commonwealth LNG's counsel, docket 19-134-LNG)",
+    "as": "owner"
+   },
+   "round": {
+    "date": "2026-05-15",
+    "kind": "financing that raises CPP Investments' stake in the Caturus platform to 31%",
+    "amount": "USD 1.2 billion",
+    "investors": "CPP Investments",
+    "url": "https://www.prnewswire.com/news-releases/caturus-announces-final-investment-decision-for-9-5-mtpa-commonwealth-lng-export-facility-in-cameron-la-302773264.html",
+    "said": "Canada Pension Plan Investment Board (CPP Investments) will contribute $1.2 billion in financing to increase its total stake in the Caturus platform to 31%, including previous investments.",
+    "publisher": "Caturus LLC (PR Newswire)"
+   }
+  },
+  {
+   "name": "Delfin Midstream Inc.",
+   "role": {
+    "value": "Builds the first floating LNG export plant in the United States, off Louisiana: the first vessel is to make 4.4 million tonnes a year from 2030.",
+    "url": "https://delfinmidstream.com/wp-content/uploads/2026/06/Delfin_FID-Press-Release.pdf",
+    "said": "Delfin FLNG 1 will be the first floating liquefaction facility in the United States and the largest FLNG project globally, with an expected export capacity of 4.4 million tonnes of LNG per year. ... With the first vessel scheduled to begin LNG production in 2030",
+    "publisher": "Delfin Midstream Inc.",
+    "as_of": "2026-06-03"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://delfinmidstream.com/wp-content/uploads/2026/06/Delfin_FID-Press-Release.pdf",
+    "said": "including existing Delfin investors Mitsui O.S.K. Lines, Ltd. (“MOL”), owner of the world’s largest fleet of LNG carriers, Vitol, a leading energy and commodities trader, and Diameter Capital Partners, a leading alternative credit asset manager",
+    "publisher": "Delfin Midstream Inc."
+   },
+   "owner": {
+    "value": "Mitsui O.S.K. Lines, Vitol and Diameter Capital Partners",
+    "url": "https://delfinmidstream.com/wp-content/uploads/2026/06/Delfin_FID-Press-Release.pdf",
+    "said": "including existing Delfin investors Mitsui O.S.K. Lines, Ltd. (“MOL”), owner of the world’s largest fleet of LNG carriers, Vitol, a leading energy and commodities trader, and Diameter Capital Partners, a leading alternative credit asset manager",
+    "publisher": "Delfin Midstream Inc.",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2026-06-03",
+    "kind": "investment in the first phase of the Delfin LNG project",
+    "amount": "not disclosed",
+    "investors": "a group led by Global Infrastructure Partners, with Mitsui O.S.K. Lines, Vitol and Diameter Capital Partners",
+    "url": "https://delfinmidstream.com/wp-content/uploads/2026/06/Delfin_FID-Press-Release.pdf",
+    "said": "Concurrent with the FID, a group of investors led by Global Infrastructure Partners (“GIP”), a part of BlackRock, including existing Delfin investors Mitsui O.S.K. Lines, Ltd. (“MOL”), owner of the world’s largest fleet of LNG carriers, Vitol, a leading energy and commodities trader, and Diameter Capital Partners, a leading alternative credit asset manager, have agreed to invest in the first phase of this critical energy infrastructure project.",
+    "publisher": "Delfin Midstream Inc."
+   }
+  },
+  {
+   "name": "Golden Pass LNG",
+   "role": {
+    "value": "Runs the Golden Pass LNG export terminal in Texas: Train 1 made its first LNG on 30 March 2026, and Trains 2 and 3 were under construction.",
+    "url": "https://www.energy.gov/documents/20260401-doegp-semi-annual-reportpdf",
+    "said": "GPLNG has commenced commissioning and startup of Train 1, with first LNG production achieved on March 30, 2026. Construction on Trains 2 and 3 is ongoing.",
+    "publisher": "US Department of Energy (Golden Pass LNG Terminal LLC's report)",
+    "as_of": "2026-04-01"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=67564",
+    "said": "Golden Pass LNG was developed by a joint venture of QatarEnergy (70% ownership) and ExxonMobil (30% ownership), bearing the same name.",
+    "publisher": "US Energy Information Administration"
+   },
+   "owner": {
+    "value": "QatarEnergy (70%) and ExxonMobil (30%)",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=67564",
+    "said": "Golden Pass LNG was developed by a joint venture of QatarEnergy (70% ownership) and ExxonMobil (30% ownership), bearing the same name.",
+    "publisher": "US Energy Information Administration",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   }
+  },
+  {
+   "name": "NextDecade Corporation",
+   "role": {
+    "value": "Builds the Rio Grande LNG export terminal near Brownsville, Texas: five liquefaction trains under construction, Trains 6 to 8 in development.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000062/next-20260930.htm",
+    "said": "The first five liquefaction trains and related infrastructure (together, “Phase 1”, “Train 4”, and “Train 5”) at the Rio Grande LNG Facility are currently under construction. We are also developing and advancing the permitting process for expansion Trains 6 through 8 at the Rio Grande LNG Facility.",
+    "publisher": "NextDecade Corporation (SEC filing)",
+    "as_of": "2026-09-30"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000062/next-20260930.htm",
+    "said": "refer to NextDecade Corporation (NASDAQ: NEXT) and its consolidated subsidiaries",
+    "publisher": "NextDecade Corporation (SEC filing)",
+    "ticker": "NASDAQ: NEXT"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Southern LNG Company, L.L.C.",
+   "role": {
+    "value": "Owns and operates the Elba Island LNG terminal near Savannah, Georgia: the storage tanks and the ship dock for import and export.",
+    "url": "https://www.kindermorgan.com/Operations/Natural-Gas/Index",
+    "said": "KMI owns 100% of SLNG, which owns and operates the Elba Island LNG Terminal, including the LNG storage tanks and the ship dock for import and export.",
+    "publisher": "Kinder Morgan, Inc."
+   },
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://www.energy.gov/sites/default/files/2026-04/ord5404.pdf",
+    "said": "SLNG states that it is a wholly owned indirect subsidiary of Kinder Morgan, Inc.",
+    "publisher": "US Department of Energy"
+   },
+   "owner": {
+    "value": "Kinder Morgan, Inc.",
+    "url": "https://www.energy.gov/sites/default/files/2026-04/ord5404.pdf",
+    "said": "SLNG states that it is a wholly owned indirect subsidiary of Kinder Morgan, Inc.",
+    "publisher": "US Department of Energy",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   }
+  },
+  {
+   "name": "Elba Liquefaction Company, L.L.C.",
+   "role": {
+    "value": "Owns the 10 small liquefaction units at Elba Island, Georgia: about 2.5 million tonnes a year of LNG for export, all of it contracted to Shell.",
+    "url": "https://www.kindermorgan.com/Operations/Natural-Gas/Index",
+    "said": "Elba Island LNG (Elba) is an innovative and flexible small-scale liquefaction plant, with 10 identical Movable Modular Liquefaction units. The facility has a total capacity of approximately 2.5 million tonnes per year of LNG for export ... Elba is supported by a 20-year contract with Shell LNG NA, LLC, who is subscribed to 100% of the liquefaction capacity.",
+    "publisher": "Kinder Morgan, Inc."
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.kindermorgan.com/Operations/Natural-Gas/Index",
+    "said": "Elba is owned by the Elba Liquefaction Company, L.L.C, a joint venture between Kinder Morgan, Inc., an undisclosed buyer and Blackstone Credit. KMI and the undisclosed financial buyer each hold a 25.5% interest. Blackstone Credit owns the remaining 49%.",
+    "publisher": "Kinder Morgan, Inc."
+   },
+   "owner": {
+    "value": "Blackstone Credit (49%), Kinder Morgan, Inc. (25.5%) and an undisclosed financial buyer (25.5%)",
+    "url": "https://www.kindermorgan.com/Operations/Natural-Gas/Index",
+    "said": "Elba is owned by the Elba Liquefaction Company, L.L.C, a joint venture between Kinder Morgan, Inc., an undisclosed buyer and Blackstone Credit. KMI and the undisclosed financial buyer each hold a 25.5% interest. Blackstone Credit owns the remaining 49%.",
+    "publisher": "Kinder Morgan, Inc.",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   }
+  },
+  {
+   "name": "Cameron LNG, LLC",
+   "role": {
+    "value": "Runs the Cameron LNG export terminal in Louisiana: three liquefaction trains with a combined nameplate capacity of 13.9 million tonnes a year.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000010/sre-20251231.htm",
+    "said": "The three liquefaction trains have a combined nameplate capacity of 13.9 Mtpa of LNG with an export capacity of 12 Mtpa of LNG, or approximately 1.7 Bcf of natural gas per day.",
+    "publisher": "Sempra (SEC filing)",
+    "as_of": "2025-12-31"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000010/sre-20251231.htm",
+    "said": "SI Partners owns 50.2% of Cameron LNG JV. An affiliate of TotalEnergies SE, an affiliate of Mitsui & Co., Ltd., and Japan LNG Investment, LLC (a company jointly owned by Mitsubishi Corporation and Nippon Yusen Kabushiki Kaisha) each own 16.6% of Cameron LNG JV.",
+    "publisher": "Sempra (SEC filing)"
+   },
+   "owner": {
+    "value": "Sempra Infrastructure Partners (50.2%), affiliates of TotalEnergies (16.6%) and Mitsui & Co. (16.6%), and Japan LNG Investment, held by Mitsubishi Corporation and Nippon Yusen Kabushiki Kaisha (16.6%)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000010/sre-20251231.htm",
+    "said": "SI Partners owns 50.2% of Cameron LNG JV. An affiliate of TotalEnergies SE, an affiliate of Mitsui & Co., Ltd., and Japan LNG Investment, LLC (a company jointly owned by Mitsubishi Corporation and Nippon Yusen Kabushiki Kaisha) each own 16.6% of Cameron LNG JV.",
+    "publisher": "Sempra (SEC filing)",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   }
+  },
+  {
+   "name": "Louisiana LNG Infrastructure LLC",
+   "role": {
+    "value": "Holds the Louisiana LNG export terminal under construction near Lake Charles: 32% complete at the end of September 2026, first LNG targeted in 2029.",
+    "url": "https://www.sec.gov/Archives/edgar/data/844551/000119312526427148/d166690dex991.htm",
+    "said": "The Louisiana LNG Project remains on budget, targeting first LNG in 2029. It is 32% complete with Train 1 41% complete.",
+    "publisher": "Woodside Energy Group Ltd (SEC filing)",
+    "as_of": "2026-09-30"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.sec.gov/Archives/edgar/data/844551/000162828026010858/exhibit152-2025annualrep.htm",
+    "said": "In June 2025, Woodside closed the sale of a 40% interest in Louisiana LNG Infrastructure LLC (InfraCo) to Stonepeak. ... As of year-end Woodside owns 20% of PipelineCo, 60% of InfraCo and 90% of HoldCo and continues to progress further sell-down opportunities.",
+    "publisher": "Woodside Energy Group Ltd (SEC filing)"
+   },
+   "owner": {
+    "value": "Woodside's Louisiana LNG LLC (60%) and Stonepeak (40%); Williams holds 10% of Louisiana LNG LLC",
+    "url": "https://www.sec.gov/Archives/edgar/data/844551/000162828026010858/exhibit152-2025annualrep.htm",
+    "said": "In June 2025, Woodside closed the sale of a 40% interest in Louisiana LNG Infrastructure LLC (InfraCo) to Stonepeak. ... This strategic partnership included divesting a 10% interest in Louisiana LNG LLC (HoldCo) ... As of year-end Woodside owns 20% of PipelineCo, 60% of InfraCo and 90% of HoldCo",
+    "publisher": "Woodside Energy Group Ltd (SEC filing)",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   }
+  },
+  {
+   "name": "Argent LNG, LLC",
+   "role": {
+    "value": "Plans an LNG export terminal of 25 million tonnes a year at Port Fourchon, Louisiana, the first phase of 12 million.",
+    "url": "https://www.argentlng.com/",
+    "said": "The terminal is structured in two phases, with Phase 1 targeting 12 MTPA and full buildout reaching 25 MTPA.",
+    "publisher": "Argent LNG"
+   },
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf",
+    "said": "According to Argent LNG, Argent LNG HoldCo LLC (HoldCo), a Delaware limited liability company, is the sole member of Argent LNG.17 Argent LNG adds that Argent LNG Holdings LLC, a Delaware limited liability company (Argent Holdings), owns a controlling equity interest in HoldCo, while Baker Hughes Energy Services LLC, a Delaware limited liability company, owns a minority percentage (5%) of the equity of HoldCo.",
+    "publisher": "US Department of Energy"
+   },
+   "owner": {
+    "value": "Argent LNG HoldCo LLC, controlled by Argent LNG Holdings LLC, with Baker Hughes Energy Services LLC holding 5%",
+    "url": "https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf",
+    "said": "According to Argent LNG, Argent LNG HoldCo LLC (HoldCo), a Delaware limited liability company, is the sole member of Argent LNG.17 Argent LNG adds that Argent LNG Holdings LLC, a Delaware limited liability company (Argent Holdings), owns a controlling equity interest in HoldCo, while Baker Hughes Energy Services LLC, a Delaware limited liability company, owns a minority percentage (5%) of the equity of HoldCo.",
+    "publisher": "US Department of Energy",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   }
+  },
+  {
+   "name": "Bechtel Energy Inc.",
+   "role": {
+    "value": "Builds LNG export plants under fixed-price contracts: it holds the construction contracts for all five Rio Grande LNG trains under way.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000062/next-20260930.htm",
+    "said": "Progress on Trains 1 through 5 under the engineering, procurement, and construction (“EPC”) contracts with Bechtel Energy, Inc. (“Bechtel”) as of September 2026",
+    "publisher": "NextDecade Corporation (SEC filing)",
+    "as_of": "2026-09-30"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.bechtel.com/impact/financials/",
+    "said": "While Bechtel is a private company and does not publicly report income, our results were in line with our financial expectations",
+    "publisher": "Bechtel"
+   },
+   "not_found": {
+    "owner": "No page read names Bechtel Energy Inc.'s direct parent (bechtel.com, its 2018 and 2020 reports, Cheniere's and NextDecade's filings); the 2018 and 2020 reports say only that Bechtel is privately owned by active management",
+    "round": "No equity round of Bechtel on its site or in a filing read; that it is closely held rests on reports of 2018 and 2020, too old to stand for today"
+   }
+  },
+  {
+   "name": "Global Infrastructure Partners",
+   "role": {
+    "value": "Infrastructure investor: with GIC, Mubadala and TotalEnergies it committed about USD 1.69 billion to Rio Grande LNG's Train 4.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000009/next-20251231.htm",
+    "said": "A joint venture agreement which included approximately $1.69 billion of financial commitments from Global Infrastructure Partners, a part of BlackRock (\"GIP\"), GIC, Mubadala Investment Company, and TotalEnergies",
+    "publisher": "NextDecade Corporation (SEC filing)",
+    "as_of": "2025-12-31"
+   },
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://www.global-infra.com/about/",
+    "said": "As of October 1, 2024 (the “Closing Date”), Global Infrastructure Management, LLC (together with its affiliates, “GIP”) was acquired by and became a direct wholly-owned subsidiary of BlackRock, Inc.",
+    "publisher": "Global Infrastructure Partners"
+   },
+   "owner": {
+    "value": "BlackRock, Inc.",
+    "url": "https://www.global-infra.com/about/",
+    "said": "As of October 1, 2024 (the “Closing Date”), Global Infrastructure Management, LLC (together with its affiliates, “GIP”) was acquired by and became a direct wholly-owned subsidiary of BlackRock, Inc.",
+    "publisher": "Global Infrastructure Partners",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   }
+  },
+  {
+   "name": "XRG",
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://www.xrg.com/",
+    "said": "XRG is ADNOC's international investment company.",
+    "publisher": "XRG"
+   },
+   "owner": {
+    "value": "ADNOC (Abu Dhabi National Oil Company)",
+    "url": "https://www.xrg.com/",
+    "said": "XRG is ADNOC's international investment company.",
+    "publisher": "XRG",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "not_found": {
+    "role": "Its stake in Rio Grande LNG: not on xrg.com's pages read nor in NextDecade's 10-K for 2025 or 10-Q for September 2026; adnoc.ae answers 403 and NextDecade's release on businesswire.com could not be read"
+   }
+  },
+  {
+   "name": "Cheniere Energy Partners, L.P.",
+   "role": {
+    "value": "Owns the Sabine Pass LNG export terminal in Louisiana, with more than 30 million tonnes a year of capacity, and an expansion of up to about 20 million.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1383650/000138365026000038/cqp-20260930.htm",
+    "said": "which has natural gas liquefaction facilities with total production capacity of over 30 mtpa of LNG (the “Liquefaction Project”) as of September 30, 2026. ... with an expected total peak production capacity of up to approximately 20 mtpa of LNG, inclusive of estimated debottlenecking opportunities (the “SPL Expansion Project”)",
+    "publisher": "Cheniere Energy Partners, L.P. (SEC filing)",
+    "as_of": "2026-09-30"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1383650/000138365026000038/cqp-20260930.htm",
+    "said": "Common Units Representing Limited Partner Interests CQP New York Stock Exchange",
+    "publisher": "Cheniere Energy Partners, L.P. (SEC filing)",
+    "ticker": "NYSE: CQP"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Sempra Infrastructure Partners, LP",
+   "role": {
+    "value": "Holds 50.2% of Cameron LNG in Louisiana, and 28% of Phase 1 and 50.1% of Phase 2 of Port Arthur LNG in Texas.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000010/sre-20251231.htm",
+    "said": "SI Partners owns 50.2% of Cameron LNG JV. ... SI Partners, KKR Denali and an affiliate of ConocoPhillips own a 28%, 42% and 30% interest, respectively, in the PA LNG Phase 1 project ... Since September 2025, SI Partners owns 50.1% and Blackstone owns 49.9% of the PA LNG Phase 2 project",
+    "publisher": "Sempra (SEC filing)",
+    "as_of": "2025-12-31"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000057/sempra-20261112.htm",
+    "said": "Following the sale, the KKR Partners own 65% of SI Partners, Sempra retained a 25% interest and ADIA retained a 10% interest.",
+    "publisher": "Sempra (SEC filing)"
+   },
+   "owner": {
+    "value": "KKR and its co-investor Canada Pension Plan Investment Board (65%), Sempra (25%) and ADIA (10%)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000057/sempra-20261112.htm",
+    "said": "entities owned by affiliates of Kohlberg Kravis Roberts & Co. L.P. and indirect co-investor Canada Pension Plan Investment Board (collectively, the “KKR Partners”). ... Following the sale, the KKR Partners own 65% of SI Partners, Sempra retained a 25% interest and ADIA retained a 10% interest.",
+    "publisher": "Sempra (SEC filing)",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   }
+  },
+  {
+   "name": "Kinder Morgan, Inc.",
+   "role": {
+    "value": "Owns the Elba Island LNG terminal in Georgia through Southern LNG, and 25.5% of the company that owns its liquefaction units.",
+    "url": "https://www.kindermorgan.com/Operations/Natural-Gas/Index",
+    "said": "KMI and the undisclosed financial buyer each hold a 25.5% interest. Blackstone Credit owns the remaining 49%. KMI owns 100% of SLNG, which owns and operates the Elba Island LNG Terminal",
+    "publisher": "Kinder Morgan, Inc."
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.kindermorgan.com/",
+    "said": "NYSE: KMI $ (%) Pricing delayed by 20 minutes",
+    "publisher": "Kinder Morgan, Inc.",
+    "ticker": "NYSE: KMI"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Woodside Energy Group Ltd",
+   "role": {
+    "value": "Builds Louisiana LNG near Lake Charles: it holds 90% of Louisiana LNG LLC and 60% of Louisiana LNG Infrastructure LLC; the project was 32% complete, with first LNG targeted in 2029.",
+    "url": "https://www.sec.gov/Archives/edgar/data/844551/000119312526427148/d166690dex991.htm",
+    "said": "The Louisiana LNG Project remains on budget, targeting first LNG in 2029. It is 32% complete with Train 1 41% complete. ... Louisiana LNG (90% Louisiana LNG LLC, 60% Louisiana LNG Infrastructure LLC and 20% Driftwood Pipeline LLC) capital expenditure adjusted for the cash contributions from Stonepeak Wallaby I Acquiror LP (Stonepeak) and Williams Louisiana LNG LLC (Williams).",
+    "publisher": "Woodside Energy Group Ltd (SEC filing)",
+    "as_of": "2026-09-30"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/844551/000119312526427148/d166690dex991.htm",
+    "said": "THIRD QUARTER REPORT FOR PERIOD ENDED 30 SEPTEMBER 2026 ASX: WDS | NYSE: WDS",
+    "publisher": "Woodside Energy Group Ltd (SEC filing)",
+    "ticker": "ASX: WDS; NYSE: WDS"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Sempra",
+   "role": {
+    "value": "Keeps 25% of Sempra Infrastructure Partners, its former LNG export subsidiary, after it sold 45% to KKR and CPP Investments on 12 November 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000057/sempra-20261112.htm",
+    "said": "On November 12, 2026, Sempra completed the sale of a 45% equity interest in Sempra Infrastructure Partners, LP ... Following the sale, the KKR Partners own 65% of SI Partners, Sempra retained a 25% interest and ADIA retained a 10% interest.",
+    "publisher": "Sempra (SEC filing)",
+    "as_of": "2026-11-12"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000051/ex99_1x20260930xearningsta.htm",
+    "said": "Sempra (NYSE: SRE) today reported third-quarter 2026 earnings",
+    "publisher": "Sempra (SEC filing)",
+    "ticker": "NYSE: SRE"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Cove Point LNG, LP",
+   "role": {
+    "value": "Runs the Cove Point LNG import, export and liquefaction plant in Lusby, Maryland, the first LNG export plant on the East Coast.",
+    "url": "https://www.bhegts.com/",
+    "said": "its 75% operating stake in Cove Point LNG — the import, export and liquefaction facility in Lusby, Maryland ... Cove Point LNG The first LNG export facility on the East Coast",
+    "publisher": "BHE GT&S"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.energy.gov/documents/order-5436",
+    "said": "BHE GT&S, an indirect wholly-owned subsidiary of Berkshire Hathaway Energy Company, owns 75% of Cove Point’s limited partnership interest.18 Bowie Acquisitions LLC, an affiliate of the “global alternative asset manager” Brookfield Asset Management Inc., owns the remaining 25% of Cove Point’s limited partnership interest.",
+    "publisher": "US Department of Energy"
+   },
+   "owner": {
+    "value": "BHE GT&S, a subsidiary of Berkshire Hathaway Energy (75%), and Bowie Acquisitions LLC, an affiliate of Brookfield Asset Management Inc. (25%)",
+    "url": "https://www.energy.gov/documents/order-5436",
+    "said": "BHE GT&S, an indirect wholly-owned subsidiary of Berkshire Hathaway Energy Company, owns 75% of Cove Point’s limited partnership interest.18 Bowie Acquisitions LLC, an affiliate of the “global alternative asset manager” Brookfield Asset Management Inc., owns the remaining 25% of Cove Point’s limited partnership interest.",
+    "publisher": "US Department of Energy",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   }
+  },
+  {
+   "name": "Freeport LNG Development, L.P.",
+   "role": {
+    "value": "Runs the Freeport LNG export terminal at Quintana, Texas: three trains of about 17 million tonnes a year, with a fourth planned.",
+    "url": "https://www.jera.co.jp/en/corporate/business/projects/freeport",
+    "said": "JERA is involved in the Freeport LNG project holistically (Train1-3, capacity: approx. 17 million tonnes per year), and will contribute to the future projects such as expansion of LNG production capacity and development of Train 4. ... Location Quintana, Texas, U.S.A.",
+    "publisher": "JERA"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.jera.co.jp/en/corporate/business/projects/freeport",
+    "said": "Investors Freeport LNG Investments (63.5%), JERA (approx.21.9%), Osaka Gas (10.8%), JAPEX (approx.3.8%)",
+    "publisher": "JERA"
+   },
+   "owner": {
+    "value": "Freeport LNG Investments (63.5%), JERA (about 21.9%), Osaka Gas (10.8%) and JAPEX (about 3.8%)",
+    "url": "https://www.jera.co.jp/en/corporate/business/projects/freeport",
+    "said": "Investors Freeport LNG Investments (63.5%), JERA (approx.21.9%), Osaka Gas (10.8%), JAPEX (approx.3.8%)",
+    "publisher": "JERA",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   }
+  },
+  {
+   "name": "BHE GT&S",
+   "role": {
+    "value": "Gas transmission and storage company that holds the 75% operating stake in the Cove Point LNG plant in Lusby, Maryland.",
+    "url": "https://www.bhegts.com/",
+    "said": "its 75% operating stake in Cove Point LNG — the import, export and liquefaction facility in Lusby, Maryland",
+    "publisher": "BHE GT&S"
+   },
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://www.bhegts.com/",
+    "said": "It is a standalone subsidiary of Berkshire Hathaway Energy.",
+    "publisher": "BHE GT&S"
+   },
+   "owner": {
+    "value": "Berkshire Hathaway Energy",
+    "url": "https://www.bhegts.com/",
+    "said": "It is a standalone subsidiary of Berkshire Hathaway Energy.",
+    "publisher": "BHE GT&S",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   }
+  },
+  {
+   "name": "Energy Transfer LP",
+   "role": {
+    "value": "Pipeline company that suspended its Lake Charles LNG export project in December 2025; it still owns the import terminal at the site.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et-20251231.htm",
+    "said": "In December 2025, we announced the suspension of development of the Lake Charles LNG project in order to focus on allocating capital to our significant backlog of natural gas pipeline infrastructure projects ... Lake Charles LNG, our wholly owned subsidiary, owns an LNG import terminal and regasification facility",
+    "publisher": "Energy Transfer LP (SEC filing)",
+    "as_of": "2025-12-31"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000004/et12312025ex991er.htm",
+    "said": "Energy Transfer LP (NYSE:ET)",
+    "publisher": "Energy Transfer LP (SEC filing)",
+    "ticker": "NYSE: ET"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Glenfarne",
+   "role": {
+    "value": "Develops LNG export projects in Alaska, Louisiana and Texas, 32.8 million tonnes a year in all, and owns 75% of Alaska LNG.",
+    "url": "https://www.prnewswire.com/news-releases/danaos-corporation-announces-strategic-partnership-with-glenfarne-group-to-advance-the-alaska-lng-project-302665871.html",
+    "said": "Glenfarne owns 75% of Alaska LNG and the Alaska Gasline Development Corporation owns 25%. ... Glenfarne's permitted North American LNG portfolio totals 32.8 MTPA of capacity under development in Alaska, Louisiana, and Texas.",
+    "publisher": "Danaos Corporation (PR Newswire)",
+    "as_of": "2026-01-20"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.prnewswire.com/news-releases/danaos-corporation-announces-strategic-partnership-with-glenfarne-group-to-advance-the-alaska-lng-project-302665871.html",
+    "said": "Glenfarne Group is a privately held global developer, owner, and operator of energy infrastructure assets",
+    "publisher": "Danaos Corporation (PR Newswire)"
+   },
+   "round": {
+    "date": "2026-07",
+    "kind": "investment in its Texas LNG project, whether equity or debt is not said",
+    "amount": "USD 500 million",
+    "investors": "led by HPS Investment Partners, part of BlackRock",
+    "url": "https://www.energy.gov/sites/default/files/2026-10/Texas%20LNG%20Progress%20Report%20%28H1%202026%29_Final.pdf",
+    "said": "In July 2026, Texas LNG also announced a $500 million investment led by HPS Investment Partners (part of BlackRock) to support continued development and early pre-construction activities",
+    "publisher": "US Department of Energy (Texas LNG Brownsville LLC's report)"
+   },
+   "not_found": {
+    "owner": "Who owns Glenfarne Group is not on alaska-lng.com, texaslng.com, the partners' releases or its DOE reports; glenfarnegroup.com refuses its robots file (403)"
+   }
+  },
+  {
+   "name": "QatarEnergy",
+   "role": {
+    "value": "Holds 70% of Golden Pass LNG in Texas, whose three trains have a nominal capacity of 2.0 billion cubic feet a day.",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=67564",
+    "said": "Golden Pass LNG was developed by a joint venture of QatarEnergy (70% ownership) and ExxonMobil (30% ownership), bearing the same name. ... The total nominal capacity of the facility will be 2.0 Bcf/d (2.4 Bcf/d peak capacity).",
+    "publisher": "US Energy Information Administration"
+   },
+   "not_found": {
+    "status": "qatarenergy.qa shuts ClaudeBot out by name; EIA's Qatar overview, EIA's articles, trade.gov's Qatar guide and ConocoPhillips' 10-K name it without saying who owns it; state.gov refuses its robots file",
+    "owner": "As for the status",
+    "round": "No round applies to a state-owned company, but its status could not be read on a primary page"
+   }
+  },
+  {
+   "name": "ExxonMobil Holdings Corporation",
+   "role": {
+    "value": "Holds 30% of Golden Pass LNG in Texas, the export terminal it built with QatarEnergy.",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=67564",
+    "said": "Golden Pass LNG was developed by a joint venture of QatarEnergy (70% ownership) and ExxonMobil (30% ownership), bearing the same name.",
+    "publisher": "US Energy Information Administration"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1213/exxonmobil-announces-third-quarter-2026-results",
+    "said": "ExxonMobil Holdings Corporation (NYSE:XOM)",
+    "publisher": "ExxonMobil Holdings Corporation",
+    "ticker": "NYSE: XOM"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Stonepeak",
+   "role": {
+    "value": "Infrastructure investor that holds 40% of Louisiana LNG Infrastructure and agreed to provide USD 5.7 billion for its foundation development.",
+    "url": "https://www.sec.gov/Archives/edgar/data/844551/000162828026010858/exhibit152-2025annualrep.htm",
+    "said": "In June 2025, Woodside closed the sale of a 40% interest in Louisiana LNG Infrastructure LLC (InfraCo) to Stonepeak. Under the transaction, Stonepeak agreed to provide $5.7 billion in capital towards the foundation development",
+    "publisher": "Woodside Energy Group Ltd (SEC filing)",
+    "as_of": "2025-12-31"
+   },
+   "not_found": {
+    "status": "stonepeak.com's home, about, team and investments pages call it an alternative investment firm and do not say whether it is privately held",
+    "owner": "Not on stonepeak.com's home, about, team or investments pages",
+    "round": "Not on stonepeak.com's pages read"
+   }
+  },
+  {
+   "name": "The Williams Companies, Inc.",
+   "role": {
+    "value": "Pipeline company that owns 10% of Louisiana LNG and builds and will operate the pipeline that feeds it, of which it owns 80%.",
+    "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+    "said": "Williams owns an 80 percent interest in Driftwood Pipeline LLC ... Williams, as the operator of Driftwood Pipeline, is responsible for the construction of Line 200 which will supply gas to Louisiana LNG LLC’s (Louisiana LNG) export facility near Lake Charles, Louisiana. ... Williams owns a 10 percent interest in Louisiana LNG",
+    "publisher": "The Williams Companies, Inc. (SEC filing)",
+    "as_of": "2026-09-30"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+    "said": "The Williams Companies, Inc. Common Stock, $1.00 par value WMB New York Stock Exchange",
+    "publisher": "The Williams Companies, Inc. (SEC filing)",
+    "ticker": "NYSE: WMB"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "ConocoPhillips",
+   "role": {
+    "value": "Holds 30% of Phase 1 of Port Arthur LNG in Texas, due to start up in 2027.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000009/cop-20251231.htm",
+    "said": "We also have a 30 percent direct equity holding in Port Arthur Liquefaction Holdings, LLC (PALNG) for Phase 1 of the Port Arthur LNG project, which is scheduled to start up in 2027.",
+    "publisher": "ConocoPhillips (SEC filing)",
+    "as_of": "2025-12-31"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000009/cop-20251231.htm",
+    "said": "Common Stock, $.01 Par Value COP New York Stock Exchange",
+    "publisher": "ConocoPhillips (SEC filing)",
+    "ticker": "NYSE: COP"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "KKR & Co. Inc.",
+   "role": {
+    "value": "With its co-investor CPP Investments it owns 65% of Sempra Infrastructure Partners, since it bought 45% more on 12 November 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000057/sempra-20261112.htm",
+    "said": "On November 12, 2026, Sempra completed the sale of a 45% equity interest in Sempra Infrastructure Partners, LP (“SI Partners”) to entities owned by affiliates of Kohlberg Kravis Roberts & Co. L.P. and indirect co-investor Canada Pension Plan Investment Board (collectively, the “KKR Partners”). ... Following the sale, the KKR Partners own 65% of SI Partners, Sempra retained a 25% interest and ADIA retained a 10% interest.",
+    "publisher": "Sempra (SEC filing)",
+    "as_of": "2026-11-12"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491226000034/R1.htm",
+    "said": "Title of 12(b) Security Common Stock Trading Symbol KKR Security Exchange Name NYSE",
+    "publisher": "KKR & Co. Inc. (SEC filing)",
+    "ticker": "NYSE: KKR"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Blackstone Inc.",
+   "role": {
+    "value": "Holds 49.9% of Phase 2 of Port Arthur LNG in Texas, since September 2025.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000010/sre-20251231.htm",
+    "said": "Since September 2025, SI Partners owns 50.1% and Blackstone owns 49.9% of the PA LNG Phase 2 project",
+    "publisher": "Sempra (SEC filing)",
+    "as_of": "2025-12-31"
+   },
+   "not_found": {
+    "owner": "It hangs on the status: no owner applies to a listed company",
+    "status": "blackstone.com refuses its shareholder page (403), ir.blackstone.com names no listing, and the address of its latest SEC filing was not found",
+    "round": "As for the status"
+   }
+  },
+  {
+   "name": "Kimmeridge",
+   "role": {
+    "value": "Holds 52.6% of Commonwealth LNG in Louisiana, beside Mubadala Energy and CPP Investments.",
+    "url": "https://www.energy.gov/documents/commonwealth-follow-questions",
+    "said": "Kimmeridge’s ownership interest is more accurately rounded down to 52.6%, which when combined with Mubadala’s 24.1% ownership interest, CPP’s 22.8% ownership interest ... in order to provide a complete description of Commonwealth’s ownership.",
+    "publisher": "US Department of Energy (Commonwealth LNG's counsel, docket 19-134-LNG)",
+    "as_of": "2026-06-24"
+   },
+   "not_found": {
+    "status": "kimmeridge.com calls it an alternative asset manager and does not say whether it is privately held",
+    "owner": "Not on kimmeridge.com's home, team, news or investments pages",
+    "round": "Not on kimmeridge.com's pages read"
+   }
+  },
+  {
+   "name": "Mubadala Energy",
+   "role": {
+    "value": "Holds 24.1% of Caturus, the builder of Commonwealth LNG in Louisiana.",
+    "url": "https://www.prnewswire.com/news-releases/caturus-announces-final-investment-decision-for-9-5-mtpa-commonwealth-lng-export-facility-in-cameron-la-302773264.html",
+    "said": "Mubadala Energy, which already holds a 24.1% stake in the Caturus platform that includes Commonwealth LNG and Caturus' upstream operations, is also an equity participant in the project's financing.",
+    "publisher": "Caturus LLC (PR Newswire)",
+    "as_of": "2026-05-15"
+   },
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://mubadalaenergy.com/who-we-are/",
+    "said": "Mubadala Energy is a wholly-owned subsidiary of Mubadala Investment Company (Mubadala), which is owned by the Government of Abu Dhabi.",
+    "publisher": "Mubadala Energy"
+   },
+   "owner": {
+    "value": "Mubadala Investment Company, owned by the Government of Abu Dhabi",
+    "url": "https://mubadalaenergy.com/who-we-are/",
+    "said": "Mubadala Energy is a wholly-owned subsidiary of Mubadala Investment Company (Mubadala), which is owned by the Government of Abu Dhabi.",
+    "publisher": "Mubadala Energy",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   }
+  },
+  {
+   "name": "CPP Investments",
+   "role": {
+    "value": "Holds 22.8% of Caturus, the owner of Commonwealth LNG in Louisiana, bought in May 2026.",
+    "url": "https://www.energy.gov/sites/default/files/2026-06/Commonwealth%20LNG%20DOE%20Notice%20of%20Change%20in%20Control%20%28CPP%29.pdf",
+    "said": "the successful closing of $9.75 billion in project financing on May 14, 2026 (the “Transaction”), Canada Pension Plan Investment Board (“CPP Investments”) acquired a 22.8% equity interest in Caturus Holdco, LLC (“Caturus”), the corporate parent of Commonwealth.",
+    "publisher": "US Department of Energy (Commonwealth LNG's notice, docket 19-134-LNG)",
+    "as_of": "2026-06-15"
+   },
+   "not_found": {
+    "status": "cppinvestments.com does not serve its robots file to the reader (202) and Canada's laws site shuts ClaudeBot out by name",
+    "owner": "As for the status",
+    "round": "As for the status"
+   }
+  },
+  {
+   "name": "Brookfield Asset Management",
+   "role": {
+    "value": "Its affiliate Bowie Acquisitions LLC owns 25% of the Cove Point LNG export plant in Maryland.",
+    "url": "https://www.energy.gov/documents/order-5436",
+    "said": "Bowie Acquisitions LLC, an affiliate of the “global alternative asset manager” Brookfield Asset Management Inc., owns the remaining 25% of Cove Point’s limited partnership interest.",
+    "publisher": "US Department of Energy"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://bam.brookfield.com/",
+    "said": "Brookfield Asset Management (BAM) is a leading global alternative asset manager ... NYSE |",
+    "publisher": "Brookfield Asset Management",
+    "ticker": "NYSE: BAM"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Port Arthur LNG, LLC",
+   "role": {
+    "value": "Builds Phase 1 of Port Arthur LNG in Texas: two trains with a nameplate capacity of about 13 million tonnes a year, due to run commercially from 2027 and 2028.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000010/sre-20251231.htm",
+    "said": "The PA LNG Phase 1 project will consist of two liquefaction trains, two LNG storage tanks, a marine berth and associated loading facilities and related infrastructure necessary to provide liquefaction services with a nameplate capacity of approximately 13 Mtpa ... we continue to expect the first and second trains to commence commercial operations at or near the end of 2027 and in 2028, respectively.",
+    "publisher": "Sempra (SEC filing)",
+    "as_of": "2025-12-31"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000010/sre-20251231.htm",
+    "said": "SI Partners, KKR Denali and an affiliate of ConocoPhillips own a 28%, 42% and 30% interest, respectively, in the PA LNG Phase 1 project",
+    "publisher": "Sempra (SEC filing)"
+   },
+   "owner": {
+    "value": "KKR Denali, a KKR affiliate (42%), ConocoPhillips (30%) and Sempra Infrastructure Partners (28%)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000010/sre-20251231.htm",
+    "said": "KKR Denali KKR Denali Holdco LLC, an affiliate of Kohlberg Kravis Roberts & Co. L.P. ... SI Partners, KKR Denali and an affiliate of ConocoPhillips own a 28%, 42% and 30% interest, respectively, in the PA LNG Phase 1 project",
+    "publisher": "Sempra (SEC filing)",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   }
+  },
+  {
+   "name": "Port Arthur LNG Phase II, LLC",
+   "role": {
+    "value": "Builds Phase 2 of Port Arthur LNG in Texas: the third and fourth trains, due to run commercially in 2030 and 2031.",
+    "url": "https://www.sec.gov/Archives/edgar/data/86521/000103220826000054/sre-20260930.htm",
+    "said": "We expect the third and fourth trains of the Port Arthur LNG liquefaction project to commence commercial operations in 2030 and 2031, respectively.",
+    "publisher": "Sempra (SEC filing)",
+    "as_of": "2026-09-30"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000010/sre-20251231.htm",
+    "said": "Since September 2025, SI Partners owns 50.1% and Blackstone owns 49.9% of the PA LNG Phase 2 project",
+    "publisher": "Sempra (SEC filing)"
+   },
+   "owner": {
+    "value": "Sempra Infrastructure Partners (50.1%) and Blackstone (49.9%)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000010/sre-20251231.htm",
+    "said": "Since September 2025, SI Partners owns 50.1% and Blackstone owns 49.9% of the PA LNG Phase 2 project",
+    "publisher": "Sempra (SEC filing)",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   }
+  },
+  {
+   "name": "Texas LNG Brownsville LLC",
+   "role": {
+    "value": "Plans an LNG export terminal at the Port of Brownsville, Texas, allowed to export about 204.4 billion cubic feet of gas a year; it gave its builder Kiewit a limited notice to proceed in July 2026.",
+    "url": "https://www.energy.gov/sites/default/files/2026-10/Texas%20LNG%20Progress%20Report%20%28H1%202026%29_Final.pdf",
+    "said": "authorized Texas LNG Brownsville LLC (Texas LNG) to export approximately 204.4 Bcf/yr. of natural gas in the form of liquefied natural gas (LNG) produced from domestic sources from its proposed terminal at the Port of Brownsville, Texas ... Texas LNG issued a Limited Notice to Proceed to EPC Contractor Kiewit in July 2026",
+    "publisher": "US Department of Energy (Texas LNG Brownsville LLC's report)",
+    "as_of": "2026-09-30"
+   },
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://www.texaslng.com/",
+    "said": "Texas LNG is a 4 MTPA LNG export facility owned and managed by global energy transition leader Glenfarne Energy Transition, LLC",
+    "publisher": "Texas LNG Brownsville LLC"
+   },
+   "owner": {
+    "value": "Glenfarne Energy Transition, LLC",
+    "url": "https://www.texaslng.com/",
+    "said": "Texas LNG is a 4 MTPA LNG export facility owned and managed by global energy transition leader Glenfarne Energy Transition, LLC",
+    "publisher": "Texas LNG Brownsville LLC",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   }
+  },
+  {
+   "name": "Glenfarne Alaska LNG, LLC",
+   "role": {
+    "value": "Majority owner and developer of Alaska LNG: a gas pipeline from the North Slope first, then a terminal to export 20 million tonnes a year.",
+    "url": "https://www.prnewswire.com/news-releases/danaos-corporation-announces-strategic-partnership-with-glenfarne-group-to-advance-the-alaska-lng-project-302665871.html",
+    "said": "Glenfarne Alaska LNG, LLC, majority owner and developer of the Alaska LNG Project. Glenfarne is developing Alaska LNG in two financially independent phases to accelerate project execution. Phase One consists of a 765-mile, 42-inch pipeline to transport natural gas from Alaska's North Slope to meet Alaska's domestic energy needs. Phase Two will add the LNG liquefaction terminal and related infrastructure to export 20 million tonnes per annum (MTPA) of LNG.",
+    "publisher": "Danaos Corporation (PR Newswire)",
+    "as_of": "2026-01-20"
+   },
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://alaska-lng.com/",
+    "said": "Glenfarne Group, through Glenfarne Alaska LNG, LLC, is the developer and 75% owner of Alaska LNG in partnership with the State of Alaska, which owns 25% through the Alaska Gasline Development Corporation.",
+    "publisher": "Glenfarne Alaska LNG, LLC"
+   },
+   "owner": {
+    "value": "Glenfarne Group",
+    "url": "https://alaska-lng.com/",
+    "said": "Glenfarne Group, through Glenfarne Alaska LNG, LLC, is the developer and 75% owner of Alaska LNG in partnership with the State of Alaska, which owns 25% through the Alaska Gasline Development Corporation.",
+    "publisher": "Glenfarne Alaska LNG, LLC",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   }
+  },
+  {
+   "name": "Alaska Gasline Development Corporation",
+   "role": {
+    "value": "Holds the State of Alaska's 25% of Alaska LNG, the project Glenfarne leads.",
+    "url": "https://alaska-lng.com/",
+    "said": "Glenfarne Group, through Glenfarne Alaska LNG, LLC, is the developer and 75% owner of Alaska LNG in partnership with the State of Alaska, which owns 25% through the Alaska Gasline Development Corporation.",
+    "publisher": "Glenfarne Alaska LNG, LLC"
+   },
+   "status": {
+    "value": "State-owned",
+    "url": "https://agdc.us/",
+    "said": "The Alaska Gasline Development Corporation (AGDC) is an independent, public corporation of the State of Alaska",
+    "publisher": "Alaska Gasline Development Corporation"
+   },
+   "owner": {
+    "value": "State of Alaska",
+    "url": "https://agdc.us/",
+    "said": "The Alaska Gasline Development Corporation (AGDC) is an independent, public corporation of the State of Alaska",
+    "publisher": "Alaska Gasline Development Corporation",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "state-owned"
+   }
+  }
+ ],
+ "plants": [
+  {
+   "plant": "Sabine Pass terminal",
+   "owner": "Cheniere Energy Partners, L.P.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1383650/000138365026000038/cqp-20260930.htm",
+   "said": "We own a natural gas liquefaction and export facility located in Cameron Parish, Louisiana at Sabine Pass (the “Sabine Pass LNG Terminal”)",
+   "publisher": "Cheniere Energy Partners, L.P. (SEC filing)"
+  },
+  {
+   "plant": "Corpus Christi terminal",
+   "owner": "Cheniere Energy, Inc. (100%)",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000005/lng-20251231.htm",
+   "said": "our natural gas liquefaction and export facility located near Corpus Christi, Texas (the “Corpus Christi LNG Terminal”), of which we have 100% ownership interest.",
+   "publisher": "Cheniere Energy, Inc. (SEC filing)"
+  },
+  {
+   "plant": "Calcasieu Pass",
+   "owner": "Venture Global, Inc. (about 77%) and outside holders of Calcasieu Pass Holdings, LLC (about 23%)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm",
+   "said": "This conversion was equal to approximately 23% of the total outstanding common units of Calcasieu Holdings, reducing the Company's common equity interest in the Calcasieu Project to approximately 77%.",
+   "publisher": "Venture Global, Inc. (SEC filing)"
+  },
+  {
+   "plant": "Plaquemines",
+   "owner": "Venture Global, Inc.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm",
+   "said": "The Company is a liquefied natural gas (\"LNG\") company engaged in the development, construction, ownership, and operation of LNG production facilities ... The Company's LNG projects include: Project Name Stage of Development Calcasieu Project Operating Plaquemines Project Construction and Commissioning Plaquemines Expansion Project Development CP2 Project Construction",
+   "publisher": "Venture Global, Inc. (SEC filing)"
+  },
+  {
+   "plant": "CP2 LNG",
+   "owner": "Venture Global, Inc.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000018/cp2phase2fidpressrelease.htm",
+   "said": "for the second phase of the company’s third project, Venture Global CP2 LNG (CP2). ... and required no outside equity investment.",
+   "publisher": "Venture Global, Inc. (SEC filing)"
+  },
+  {
+   "plant": "Plaquemines Expansion",
+   "owner": "Venture Global LNG, Inc.",
+   "url": "https://www.energy.gov/sites/default/files/2026-05/ord5418.pdf",
+   "said": "Plaquemines Expansion is a Delaware limited liability company with its primary place of business in Houston, Texas.20 It is an indirect, wholly-owned subsidiary of Venture Global LNG, Inc.",
+   "publisher": "US Department of Energy"
+  },
+  {
+   "plant": "Rio Grande LNG terminal",
+   "owner": "NextDecade Corporation, in joint ventures: with Global Infrastructure Partners, GIC, Mubadala Investment Company and TotalEnergies on Train 4, and with the first three of them on Train 5",
+   "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000009/next-20251231.htm",
+   "said": "A joint venture agreement which included approximately $1.69 billion of financial commitments from Global Infrastructure Partners, a part of BlackRock (\"GIP\"), GIC, Mubadala Investment Company, and TotalEnergies; ◦A commitment by the Company to invest approximately $1.13 billion in Train 4 ... A joint venture agreement which included approximately $1.29 billion of financial commitments from GIP, GIC, and Mubadala Investment Company; ◦A commitment by the Company to invest approximately $1.29 billion in Train 5",
+   "publisher": "NextDecade Corporation (SEC filing)"
+  },
+  {
+   "plant": "Elba Island Terminal",
+   "owner": "Southern LNG Company (100% Kinder Morgan, Inc.); its liquefaction units belong to Elba Liquefaction Company, a joint venture of Blackstone Credit (49%), Kinder Morgan (25.5%) and an undisclosed buyer (25.5%)",
+   "url": "https://www.kindermorgan.com/Operations/Natural-Gas/Index",
+   "said": "Elba is owned by the Elba Liquefaction Company, L.L.C, a joint venture between Kinder Morgan, Inc., an undisclosed buyer and Blackstone Credit. KMI and the undisclosed financial buyer each hold a 25.5% interest. Blackstone Credit owns the remaining 49%. KMI owns 100% of SLNG, which owns and operates the Elba Island LNG Terminal",
+   "publisher": "Kinder Morgan, Inc."
+  },
+  {
+   "plant": "Cameron LNG terminal",
+   "owner": "Cameron LNG: Sempra Infrastructure Partners (50.2%), affiliates of TotalEnergies (16.6%) and Mitsui & Co. (16.6%), and Japan LNG Investment, held by Mitsubishi Corporation and Nippon Yusen Kabushiki Kaisha (16.6%)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000010/sre-20251231.htm",
+   "said": "SI Partners owns 50.2% of Cameron LNG JV. An affiliate of TotalEnergies SE, an affiliate of Mitsui & Co., Ltd., and Japan LNG Investment, LLC (a company jointly owned by Mitsubishi Corporation and Nippon Yusen Kabushiki Kaisha) each own 16.6% of Cameron LNG JV.",
+   "publisher": "Sempra (SEC filing)"
+  },
+  {
+   "plant": "Cove Point terminal",
+   "owner": "Cove Point LNG, LP: BHE GT&S, a subsidiary of Berkshire Hathaway Energy (75%), and Bowie Acquisitions LLC, an affiliate of Brookfield Asset Management Inc. (25%)",
+   "url": "https://www.energy.gov/documents/order-5436",
+   "said": "BHE GT&S, an indirect wholly-owned subsidiary of Berkshire Hathaway Energy Company, owns 75% of Cove Point’s limited partnership interest.18 Bowie Acquisitions LLC, an affiliate of the “global alternative asset manager” Brookfield Asset Management Inc., owns the remaining 25% of Cove Point’s limited partnership interest.",
+   "publisher": "US Department of Energy"
+  },
+  {
+   "plant": "Freeport LNG Terminal",
+   "owner": "Freeport LNG Development, L.P.: Freeport LNG Investments (63.5%), JERA (about 21.9%), Osaka Gas (10.8%) and JAPEX (about 3.8%)",
+   "url": "https://www.jera.co.jp/en/corporate/business/projects/freeport",
+   "said": "Company Name Freeport LNG Development, L.P. Location Houston, Texas, U.S.A. Investors Freeport LNG Investments (63.5%), JERA (approx.21.9%), Osaka Gas (10.8%), JAPEX (approx.3.8%)",
+   "publisher": "JERA"
+  },
+  {
+   "plant": "Golden Pass LNG terminal",
+   "owner": "Golden Pass LNG: QatarEnergy (70%) and ExxonMobil (30%)",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67564",
+   "said": "Golden Pass LNG was developed by a joint venture of QatarEnergy (70% ownership) and ExxonMobil (30% ownership), bearing the same name.",
+   "publisher": "US Energy Information Administration"
+  },
+  {
+   "plant": "Commonwealth LNG project",
+   "owner": "Caturus",
+   "url": "https://www.energy.gov/sites/default/files/2026-06/Commonwealth%20LNG%20DOE%20Notice%20of%20Change%20in%20Control%20%28CPP%29.pdf",
+   "said": "Kimmeridge and Mubadala Energy remain equity owners of Caturus, which remains the 100% indirect owner of Commonwealth.",
+   "publisher": "US Department of Energy (Commonwealth LNG's notice, docket 19-134-LNG)"
+  },
+  {
+   "plant": "Louisiana LNG",
+   "owner": "Louisiana LNG Infrastructure LLC: Woodside's Louisiana LNG LLC (60%) and Stonepeak (40%)",
+   "url": "https://www.sec.gov/Archives/edgar/data/844551/000162828026010858/exhibit152-2025annualrep.htm",
+   "said": "In June 2025, Woodside closed the sale of a 40% interest in Louisiana LNG Infrastructure LLC (InfraCo) to Stonepeak. ... As of year-end Woodside owns 20% of PipelineCo, 60% of InfraCo and 90% of HoldCo and continues to progress further sell-down opportunities.",
+   "publisher": "Woodside Energy Group Ltd (SEC filing)"
+  },
+  {
+   "plant": "Texas LNG",
+   "owner": "Glenfarne Energy Transition, LLC",
+   "url": "https://www.texaslng.com/",
+   "said": "Texas LNG is a 4 MTPA LNG export facility owned and managed by global energy transition leader Glenfarne Energy Transition, LLC",
+   "publisher": "Texas LNG Brownsville LLC"
+  },
+  {
+   "plant": "Delfin FLNG 1",
+   "owner": "Delfin Midstream Inc., with a group of investors led by Global Infrastructure Partners in the first phase",
+   "url": "https://delfinmidstream.com/wp-content/uploads/2026/06/Delfin_FID-Press-Release.pdf",
+   "said": "Concurrent with the FID, a group of investors led by Global Infrastructure Partners (“GIP”), a part of BlackRock ... have agreed to invest in the first phase of this critical energy infrastructure project. ... Delfin is the parent company of Delfin LNG",
+   "publisher": "Delfin Midstream Inc."
+  },
+  {
+   "plant": "Lake Charles LNG export project",
+   "owner": "Energy Transfer LP",
+   "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et-20251231.htm",
+   "said": "Lake Charles LNG Export, our wholly owned subsidiary, was previously developing a natural gas liquefaction project at the site of our Lake Charles LNG import terminal and regasification facility.",
+   "publisher": "Energy Transfer LP (SEC filing)"
+  },
+  {
+   "plant": "Port Fourchon LNG export terminal",
+   "owner": "Argent LNG, LLC, wholly held by Argent LNG HoldCo LLC",
+   "url": "https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf",
+   "said": "Argent LNG states that it “owns the assets for the project.”16 According to Argent LNG, Argent LNG HoldCo LLC (HoldCo), a Delaware limited liability company, is the sole member of Argent LNG.",
+   "publisher": "US Department of Energy"
+  },
+  {
+   "plant": "Port Arthur LNG Phase 1",
+   "owner": "KKR Denali, a KKR affiliate (42%), ConocoPhillips (30%) and Sempra Infrastructure Partners (28%)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000010/sre-20251231.htm",
+   "said": "KKR Denali KKR Denali Holdco LLC, an affiliate of Kohlberg Kravis Roberts & Co. L.P. ... SI Partners, KKR Denali and an affiliate of ConocoPhillips own a 28%, 42% and 30% interest, respectively, in the PA LNG Phase 1 project",
+   "publisher": "Sempra (SEC filing)"
+  },
+  {
+   "plant": "Port Arthur LNG Phase 2",
+   "owner": "Sempra Infrastructure Partners (50.1%) and Blackstone (49.9%)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000010/sre-20251231.htm",
+   "said": "Since September 2025, SI Partners owns 50.1% and Blackstone owns 49.9% of the PA LNG Phase 2 project",
+   "publisher": "Sempra (SEC filing)"
+  },
+  {
+   "plant": "Alaska LNG",
+   "owner": "Glenfarne Group (75%) and the State of Alaska through the Alaska Gasline Development Corporation (25%)",
+   "url": "https://alaska-lng.com/",
+   "said": "Glenfarne Group, through Glenfarne Alaska LNG, LLC, is the developer and 75% owner of Alaska LNG in partnership with the State of Alaska, which owns 25% through the Alaska Gasline Development Corporation.",
+   "publisher": "Glenfarne Alaska LNG, LLC"
+  }
+ ],
+ "events": [],
+ "permission": [
+  {
+   "url": "https://glenfarnegroup.com/",
+   "why": "robots.txt answers HTTP 403; it would give Glenfarne's owner and the terms of the HPS investment"
+  },
+  {
+   "url": "https://www.qatarenergy.qa/",
+   "why": "robots.txt shuts ClaudeBot out by name; it would give QatarEnergy's status and owner"
+  },
+  {
+   "url": "https://www.sempra.com/",
+   "why": "robots.txt shuts ClaudeBot out by name (Sempra's SEC filings were read instead)"
+  },
+  {
+   "url": "https://www.cppinvestments.com/",
+   "why": "robots.txt cannot be read (HTTP 202); it would give CPP Investments' status"
+  },
+  {
+   "url": "https://www.akleg.gov/",
+   "why": "robots.txt shuts ClaudeBot out by name (alaska-lng.com was read instead)"
+  },
+  {
+   "url": "https://laws-lois.justice.gc.ca/",
+   "why": "robots.txt shuts ClaudeBot out by name; it holds the act that sets up the Canada Pension Plan Investment Board"
+  },
+  {
+   "url": "https://investors.next-decade.com/",
+   "why": "robots.txt answers HTTP 403; it would give XRG's stake in Rio Grande LNG"
+  },
+  {
+   "url": "https://www.businesswire.com/",
+   "why": "robots.txt timed out at each try today; NextDecade's, Glenfarne's and Stonepeak's releases are there"
+  },
+  {
+   "url": "https://www.adnoc.ae/",
+   "why": "HTTP 403; it would give XRG's stake in Rio Grande LNG"
+  },
+  {
+   "url": "https://freeportlng.com/",
+   "why": "robots.txt cannot be read (connection refused); JERA's page was read instead"
+  }
+ ]
+}

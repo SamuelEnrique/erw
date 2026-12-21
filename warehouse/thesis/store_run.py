@@ -1,0 +1,263 @@
+#!/usr/bin/env python3
+"""Thesis Builder: a niche's checked store in a run (chain 975, session 31001, 21 December 2026). INTERNAL.
+
+Energy Research Warehouse (ERW). No model call, no network. The store (lists/store/, filled by fill.py) holds cells a
+second reader marked right on a primary page. A run takes them three times:
+
+  notes()   before the writer: every cell's page is a source of the run with its own words as the cited passage, and the
+            companies head the notes, so the writer writes from them
+  join()    after the writer's companies: a store company the writer left out gets its row, and the store's cells take the
+            place of the writer's on status, ticker, owner, latest round and (where the store has one) role
+  stand()   at the end of the assembly: the assembly's own rules (the SEC's list of tickers, the number check, the rows
+            left out for a blank cell) are for cells nobody has checked; what they did to a store cell is put back
+
+A niche with no filled store runs as before. THESIS_STORE=off leaves the store out.
+"""
+
+import json
+import os
+import re
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+STORE = os.path.join(HERE, "lists", "store")
+_PLACE = re.compile(r"\b(?:in|of|the|for|to|and|on|a|an|us|u\.s|united|states|american?)\b")
+MONTHS = ("", "January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December")
+WHY_WORDS = {"subsidiary": "a subsidiary", "nonprofit": "a nonprofit", "state-owned": "state-owned", "government": "a government body",
+             "joint venture": "a joint venture", "owned by funds": "owned by funds", "closely held": "closely held", "listed": "listed"}
+
+
+def _words(t):
+    return frozenset(w for w in re.sub(r"[^a-z0-9]+", " ", _PLACE.sub(" ", (t or "").lower())).split() if w)
+
+
+def find(niche, folder=None):
+    """(companies list, path of the events list) of the filled store whose niche is this one, or (None, None)."""
+    folder = folder or STORE
+    if os.environ.get("THESIS_STORE", "on") == "off":
+        return None, None
+    base, want = os.path.join(folder, "companies"), _words(niche)
+    for name in sorted(os.listdir(base)) if os.path.isdir(base) else ():
+        if not name.endswith(".json"):
+            continue
+        with open(os.path.join(base, name), encoding="utf-8") as f:
+            lst = json.load(f)
+        if want and (_words(lst.get("niche")) == want or niche.strip().lower() == lst.get("key")):
+            events = os.path.join(folder, "events", name)
+            return lst, events if os.path.exists(events) else None
+    return None, None
+
+
+def checked(cell):
+    """A cell of the store with a value read on its page and marked right."""
+    return isinstance(cell, dict) and cell.get("applies", True) is not False and bool(cell.get("value") or cell.get("kind")) \
+        and bool(cell.get("pages")) and bool(cell.get("checked"))
+
+
+def in_words(day):
+    m = re.fullmatch(r"(\d{4})(?:-(\d\d))?(?:-(\d\d))?", day or "")
+    if not m:
+        return day or ""
+    return " ".join(x for x in (MONTHS[int(m.group(2))] if m.group(2) else "", m.group(1)) if x)
+
+
+def round_words(cell):
+    """The latest round in the report's own form: "Series B, USD 60 million, March 2026, led by X"."""
+    amount = str(cell.get("amount") or "").strip()
+    who = str(cell.get("investors") or "").strip().rstrip(".")
+    if who and not re.match(r"(?:led|co-led|from|with)\b", who, re.I):
+        who = "from " + who
+    return ", ".join(x for x in (str(cell.get("kind") or "").strip(), "amount not disclosed" if amount.lower() in ("", "not disclosed") else amount,
+                                 in_words(cell.get("date")), who) if x)
+
+
+def _register(r, cell, title):
+    ids = []
+    for u in cell.get("pages") or []:
+        i = r.source(u, title, "", cell.get("said") or None)
+        if i:
+            r.sources[u]["retrieved"] = cell.get("read") or r.sources[u]["retrieved"]
+            ids.append(i)
+    return ids
+
+
+def rows(r, lst):
+    """The store's companies for this run: each cell's words with the source ids of its pages."""
+    out = []
+    for c in lst.get("companies") or []:
+        row = {"name": c["name"], "status": "", "ticker": "", "owner": "", "owner_as": "", "round": None, "role": "", "as_of": "", "kind": "", "ids": {}}
+        for k in ("role", "status", "owner", "round"):
+            cell = c.get(k)
+            if not checked(cell):
+                continue
+            ids = _register(r, cell, f"{cell.get('publisher') or c['name']}: {c['name']}")
+            if not ids:
+                continue
+            row["ids"][k] = ids
+            if k == "status":
+                row["status"], row["ticker"] = cell["value"], cell.get("ticker") or ""
+            elif k == "owner":
+                row["owner"], row["owner_as"] = cell["value"], cell.get("as") or "owner"
+            elif k == "round":
+                row["round"], row["round_date"] = round_words(cell), cell.get("date") or ""
+            else:
+                row["role"], row["as_of"], row["kind"] = cell["value"], cell.get("as_of") or "", cell.get("kind") or ""
+        rd = c.get("round")
+        if row["round"] is None and isinstance(rd, dict) and rd.get("applies") is False and row["status"]:
+            row["round"] = f"no round applies ({WHY_WORDS.get(rd.get('why'), rd.get('why') or 'not a company that raises rounds')})"
+        if row["ids"]:
+            out.append(row)
+    return out
+
+
+def owner_words(row):
+    """The owner as one sentence for the company's line, "" when the line already names it or none applies."""
+    if not row["owner"]:
+        return ""
+    head = "Backed by " if row["owner_as"] == "investors" else "Owned by "
+    return head + re.sub(r"^(?:owned|backed) by ", "", row["owner"].strip(), flags=re.I).rstrip(".") + "."
+
+
+def notes(r, lst):
+    """(the block that heads the writer's notes, the rows). Registers the pages."""
+    got, lines = rows(r, lst), []
+    for x in got:
+        parts = [x["name"], (x["status"] or "status not held") + (f" ({x['ticker']})" if x["ticker"] else "")]
+        if x["role"]:
+            parts.append(x["role"].rstrip(".") + (f" (as of {x['as_of']})" if x["as_of"] else ""))
+        if x["owner"]:
+            parts.append(owner_words(x).rstrip("."))
+        if x["round"]:
+            parts.append(f"latest round: {x['round']}" if not x["round"].startswith("no round") else x["round"])
+        lines.append("- " + " | ".join(parts) + f" [{', '.join(dict.fromkeys(i for v in x['ids'].values() for i in v))}]")
+    for p in lst.get("plants") or []:
+        cell = p.get("owner")
+        if checked(cell):
+            ids = _register(r, cell, f"{cell.get('publisher') or p['plant']}: {p['plant']}")
+            if ids:
+                lines.append(f"- plant: {p['plant']} | {cell.get('role', 'owner')}: {cell['value']} [{', '.join(ids)}]")
+    if not lines:
+        return "", []
+    return (f"The niche's companies ({len(got)}, from the store; every cell was read on the primary page it cites and checked there by a second reader). "
+            "Where a line and a passage differ on a status, an owner or a latest round, the line stands; each company here has a row among the companies:\n"
+            + "\n".join(lines)), got
+
+
+def _keys(name, corp_keys):
+    return corp_keys(re.sub(r"\(.*?\)", " ", name or ""))
+
+
+def match(name, got, corp_keys):
+    """The store row this company name is, or None: the same name without its suffixes, or the one row whose name holds
+    all the words of the other's. Two rows that could be it decide nothing."""
+    keys = _keys(name, corp_keys)
+    hit = [x for x in got if keys & _keys(x["name"], corp_keys)]
+    if not hit:
+        hit = [x for x in got if keys & corp_keys(x["name"])]
+    if not hit and keys:
+        mine = set(" ".join(keys).split())
+        hit = [x for x in got if (w := set(" ".join(_keys(x["name"], corp_keys)).split())) and (mine < w or w < mine) and len(mine & w) >= 2]
+    return hit[0] if len(hit) == 1 else None
+
+
+def _value(row, value):
+    """The company's line: the store's role where it has one, else the writer's; then the owner, named once."""
+    line = (row["role"] or value or "").strip()
+    if line and not line.endswith((".", "!", "?")):
+        line += "."
+    own = owner_words(row)
+    lead = re.split(r"[,;(]| and ", re.sub(r"^(?:Owned|Backed) by ", "", own))[0].strip().rstrip(".")
+    return (line + " " + own).strip() if own and lead.lower() not in line.lower() else line
+
+
+def _ids(row, more=()):
+    return list(dict.fromkeys([i for k in ("role", "status", "owner", "round") for i in row["ids"].get(k, [])] + list(more or ())))
+
+
+def join(m2, got, corp_keys, log):
+    """The writer's companies with the store's cells on them, and a row for every store company it left out."""
+    if not got:
+        return m2
+    players, seen = [], set()
+    for p in m2["incumbents"]["players"]:
+        x = match(p["name"], got, corp_keys)
+        if x is None:
+            players.append(p)
+            continue
+        if x["name"] in seen:
+            log(f"    store: {p['name']} is a second row of {x['name']}; left out")
+            continue
+        seen.add(x["name"])
+        players.append(_with(p, x))
+    for x in got:
+        if x["name"] in seen or not (x["role"] and x["status"]):
+            if x["name"] not in seen:
+                log(f"    store: {x['name']} has no row from the writer and no checked role or status; not written")
+            continue
+        log(f"    store: {x['name']} had no row from the writer; written from the store")
+        players.append(_with({"name": x["name"], "kind": x["kind"] or "Company of the niche", "metric": "Role in the niche", "value": "", "as_of": x["as_of"], "sources": []}, x))
+    return dict(m2, incumbents=dict(m2["incumbents"], players=players))
+
+
+def _with(p, x):
+    q = dict(p, name=x["name"], value=_value(x, p.get("value")), sources=_ids(x, p.get("sources")))
+    q["status"] = x["status"] or p.get("status") or "Not stated"
+    q["ticker"] = x["ticker"] if x["status"] else p.get("ticker") or ""
+    q["as_of"] = x["as_of"] or p.get("as_of") or ""
+    q.setdefault("latest_round", "")
+    q.setdefault("latest_round_sources", [])
+    if x["round"]:
+        none = x["round"].startswith("no round applies")
+        q["latest_round"], q["latest_round_sources"] = ("", []) if none or x["status"] == "Public" else (x["round"], x["ids"].get("round", []))
+    return q
+
+
+def stand(players, got, corp_keys, log):
+    """The assembled rows with the store's checked cells as the store has them; a store row the assembly took out for a
+    blank or an unconfirmed cell comes back when its role and its status are checked."""
+    if not got:
+        return players
+    out, seen = [], set()
+    for p in players:
+        x = match(p["name"], got, corp_keys)
+        if x is None or x["name"] in seen:
+            out.append(p)
+            continue
+        seen.add(x["name"])
+        q = dict(p, name=x["name"], sources=_ids(x, p.get("sources")))
+        if x["role"] or x["owner"]:
+            value = _value(x, p["value"] if isinstance(p.get("value"), str) else "")
+            q["value"] = value or p.get("value")
+        if x["status"]:
+            if x["status"] != p.get("status"):
+                log(f"    store: {x['name']}: status {p.get('status')!r} -> {x['status']!r}, the checked cell")
+            q["status"], q["ticker"] = x["status"], _symbol(x["ticker"])
+        if x["status"] == "Public":
+            q.pop("round", None)
+        elif x["round"]:
+            if p.get("round") != x["round"]:
+                log(f"    store: {x['name']}: latest round {str(p.get('round'))[:70]!r} -> {x['round'][:90]!r}, the checked cell")
+            q["round"] = x["round"]
+        out.append(q)
+    for x in got:
+        if x["name"] in seen or not (x["role"] and x["status"]):
+            continue
+        log(f"    store: {x['name']}: its row, left out by the assembly's rules for unchecked cells, stands from the store")
+        q = {"name": x["name"], "kind": x["kind"] or "Company of the niche", "ticker": _symbol(x["ticker"]), "metric": "Role in the niche", "value": _value(x, ""),
+             "as_of": x["as_of"], "sources": _ids(x), "status": x["status"]}
+        if x["status"] != "Public" and x["round"]:
+            q["round"] = x["round"]
+        out.append(q)
+    return out
+
+
+def _symbol(ticker):
+    """A US ticker as the page writes it (LNG); another exchange's keeps its exchange (LSE: DRX)."""
+    return re.sub(r"^(?:NYSE(?: American| Arca)?|NYSEAMERICAN|NASDAQ|Nasdaq|AMEX)\s*:\s*", "", (ticker or "").strip())
+
+
+def state_words(e):
+    """The present state of a year's event as a clause for its line, "" for one that is done or whose state is not checked."""
+    s = e.get("state")
+    if not isinstance(s, dict) or s.get("is") not in ("followed", "still open") or not s.get("checked") or not s.get("what"):
+        return ""
+    return s["what"].strip().rstrip(".") + "."
