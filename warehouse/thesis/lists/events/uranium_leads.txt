@@ -1,0 +1,23 @@
+# Uranium and enrichment for US reactors: the year list's gaps, as leads for the events stage (events.py --leads-file). Built 2026-12-18 by chain 950.
+# A lead is not a fact: an event joins the store only from a page the stage reads.
+What became, by today, of this event of 2026-12-10: The NRC staff's draft environmental impact statement for Orano's Project IKE enrichment plant in Oak Ridge, Tennessee, gives a preliminary recommendation to license it, after the NRC accepted the application for an accelerated review on 21 May 2026. | NRC; Orano 2026 latest
+What became, by today, of this event of 2026-09-28: General Matter filed its first NRC licence application, for a commercial enrichment facility at Paducah, Kentucky, and asked for an accelerated review. | General Matter 2026 latest
+What became, by today, of this event of 2026-09-10: In Situ Recovery Monitoring and Decommissioning Timeliness (proposed rule) (NRC): proposes groundwater protection requirements for uranium in situ recovery sites and flexible decommissioning timing. | NRC 2026 latest
+What became, by today, of this event of 2026-07: Urenco USA added a fifth cascade of enrichment capacity at its Eunice plant, under a plan to install 700,000 SWU over two years, including three more cascades, by early 2027. | Urenco USA 2026 latest
+What became, by today, of this event of 2026-07-30: Crow Butte Resources, Inc.; Crow Butte Project and Marsland Expansion Area; Environmental Assessment and Finding of No Significant Impact (NRC): assesses renewing Crow Butte's in situ uranium license for 20 years, with a Marsland satellite. | NRC 2026 latest
+A primary page for this event of 2026-12-01, which a held report tells from a page the stage does not count as primary: enCore Energy began uranium extraction at Upper Spring Creek in South Texas with oxygen injection into the wellfield, the loaded resin to be processed into yellowcake at its Rosita plant.
+A primary page for this event of 2026-11-30, which a held report tells from a page the stage does not count as primary: The NRC issued Global Laser Enrichment a licence under 10 CFR Part 70 to build and operate the Paducah Laser Enrichment Facility in Kentucky, the first NRC authorization of a new US enrichment plant in nearly 15 years.
+A primary page for this event of 2026-11-30, which a held report tells from a page the stage does not count as primary: Peninsula Energy said it had restored the control software of its Lance plant in Wyoming after a cyber security incident reported on 23 November 2026 and expected wellfield extraction and the ion exchange circuit to restart within three to five days, keeping its 2027 guidance of 500,000 to 600,000 pounds of U3O8.
+A primary page for this event of 2026-11-23, which a held report tells from a page the stage does not count as primary: Energy Fuels said it plans to begin a processing campaign at the White Mesa Mill in December 2026, expected to produce about 1,000,000 pounds of U3O8 from ore of its Pinyon Plain mine in Arizona and La Sal Complex in Utah.
+A primary page for this event of 2026-09, which a held report tells from a page the stage does not count as primary: Global Laser Enrichment and Cameco executed an offtake agreement under which Cameco will buy all of GLE's future production at market pricing, Silex says.
+Orano's licence steps missing from the timeline
+DOE's USD 2.7 billion awards missing from the timeline
+January 2026 spot price peak missing from the timeline
+No word on a Section 232 or waiver decision
+Twelve-month list covers only June to December 2026
+General Matter's Hanford lease missing
+Centrus's first centrifuge shipment missing
+Urenco USA's 700,000 SWU expansion missing from open question 1
+Oklo's HALEU deal told without Meta's money
+Section 232 proclamation of 14 January 2026 missing
+Opening of Utah uranium lands to claims missing

@@ -1,0 +1,358 @@
+{
+ "version": 1,
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "built": "2026-12-18",
+ "built_from": [
+  "docs/state/c930/reports/queue_try1.md",
+  "docs/state/c930/reports/queue_try2.md",
+  "docs/state/c930/reports/queue_try3.md",
+  "docs/state/c950/company_faults_c945.json"
+ ],
+ "companies": [
+  {
+   "name": "Piq Energy",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://itbrief.news/story/piq-energy-raises-usd-5-million-to-speed-grid-studies"
+    ],
+    "from": "docs/state/c930/reports/queue_try3.md",
+    "said": "| Piq Energy | | Private |"
+   },
+   "owner": null,
+   "round": {
+    "value": "Seed, USD 5 million, July 2026, led by Active Impact Investments",
+    "date": "2026-07",
+    "kind": "Seed",
+    "amount": "USD 5 million",
+    "class": "equity round",
+    "pages": [
+     "https://itbrief.news/story/piq-energy-raises-usd-5-million-to-speed-grid-studies"
+    ],
+    "from": "docs/state/c930/reports/queue_try3.md",
+    "said": "Seed, USD 5 million, July 2026, led by Active Impact Investments"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "ThinkLabs AI",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://venturebeat.com/infrastructure/nvidia-backed-thinklabs-ai-raises-usd28-million-to-tackle-a-growing-power",
+     "https://www.thinklabs.ai/"
+    ],
+    "from": "docs/state/c930/reports/queue_try2.md",
+    "said": "| ThinkLabs AI | | Private |"
+   },
+   "owner": null,
+   "round": {
+    "value": "Series A, USD 28 million, March 2026, led by Energy Impact Partners",
+    "date": "2026-03-31",
+    "kind": "Series A",
+    "amount": "USD 28 million",
+    "class": "equity round",
+    "pages": [
+     "https://venturebeat.com/infrastructure/nvidia-backed-thinklabs-ai-raises-usd28-million-to-tackle-a-growing-power"
+    ],
+    "from": "docs/state/c930/reports/queue_try2.md",
+    "said": "Series A, USD 28 million, March 2026, led by Energy Impact Partners"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "GridUnity",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: no try states it",
+    "round: queue_try3 gives one, and its reader writes: GridUnity's latest round is a 2024 federal grant, not a round.",
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "queue_try2 a",
+     "says": "GridUnity's status is Not stated though it is private."
+    },
+    {
+     "cell": "round",
+     "reader": "queue_try2 a",
+     "says": "GridUnity's company row says not disclosed while Capital shows its USD 49.5 million award."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "queue_try2 b",
+     "says": "GridUnity's status is Not stated though it is private."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "queue_try3 a",
+     "says": "GridUnity and PowerWorld have status Not stated."
+    },
+    {
+     "cell": "round",
+     "reader": "queue_try3 a",
+     "says": "GridUnity's latest round is a 2024 federal grant, not a round."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "queue_try3 b",
+     "says": "GridUnity and PowerWorld have status Not stated."
+    },
+    {
+     "cell": "round",
+     "reader": "queue_try3 b",
+     "says": "GridUnity's latest round cell holds a federal grant."
+    }
+   ]
+  },
+  {
+   "name": "Pearl Street Technologies",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://ece.cmu.edu/news-and-events/story/2025/03/enverus-acquires-pearl-street-technologies.html",
+     "https://www.prnewswire.com/news-releases/peak-rock-capital-affiliate-signs-definitive-agreement-to-sell-spatial-business-systems-to-enverus-a-blackstone-company-302703315.html"
+    ],
+    "from": "docs/state/c930/reports/queue_try3.md",
+    "said": "| Pearl Street Technologies | | Subsidiary |"
+   },
+   "owner": {
+    "value": "Enverus since March 2025",
+    "pages": [
+     "https://ece.cmu.edu/news-and-events/story/2025/03/enverus-acquires-pearl-street-technologies.html"
+    ],
+    "from": "docs/state/c930/reports/queue_try2.md",
+    "said": "Owned by Enverus since March 2025"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Clearway Energy Group",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: queue_try2 says Subsidiary, and its reader writes: Clearway Energy Group is a 50/50 joint venture with a listed affiliate, not a subsidiary.",
+    "owner: queue_try2 names one, and its reader writes: Clearway Energy Group is a 50/50 joint venture with a listed affiliate, not a subsidiary.",
+    "round: no try states the status, so whether a round applies is not known"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "queue_try2 a",
+     "says": "Clearway Energy Group is a 50/50 joint venture with a listed affiliate, not a subsidiary."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "queue_try2 b",
+     "says": "Clearway Energy Group's status is wrong, and its listed affiliate goes unmentioned."
+    }
+   ]
+  },
+  {
+   "name": "Nira Energy",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/nira-energy-partners-with-energize-capital-to-scale-transmission-automation-software-302467710.html",
+     "https://www.ycombinator.com/companies/nira-energy"
+    ],
+    "from": "docs/state/c930/reports/queue_try3.md",
+    "said": "| Nira Energy | | Private |"
+   },
+   "owner": null,
+   "round": {
+    "value": "Strategic partnership with Energize Capital, May 2025, amount not disclosed",
+    "date": "2025-05-29",
+    "kind": "Strategic partnership with Energize Capital",
+    "amount": "not disclosed",
+    "class": "investment",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/nira-energy-partners-with-energize-capital-to-scale-transmission-automation-software-302467710.html"
+    ],
+    "from": "docs/state/c930/reports/queue_try3.md",
+    "said": "Strategic partnership with Energize Capital, May 2025, amount not disclosed"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "queue_try3 a",
+     "says": "Energize Capital's equity investment in Nira Energy is labelled a strategic partnership."
+    }
+   ]
+  },
+  {
+   "name": "Tapestry",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://x.company/projects/tapestry/"
+    ],
+    "from": "docs/state/c930/reports/queue_try3.md",
+    "said": "| Tapestry | | Subsidiary |"
+   },
+   "owner": {
+    "value": "X, a division of Google LLC",
+    "pages": [
+     "https://x.company/projects/tapestry/"
+    ],
+    "from": "docs/state/c930/reports/queue_try3.md",
+    "said": "X's moonshot for the electric grid, owned by X, a division of Google LLC"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "queue_try3 a",
+     "says": "Tapestry is labelled a subsidiary; it is a project inside X."
+    }
+   ]
+  },
+  {
+   "name": "Siemens AG",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.siemens.com/global/en/products/energy/grid-software/planning/pss-software/pss-e.html",
+     "https://www.siemens.com/en-us/company/investor-relations/share-bonds-rating/basic-data-key-share-figures/",
+     "https://www.ercot.com/files/docs/2026/10/27/October-29-2026-Planning-Guide.pdf"
+    ],
+    "from": "docs/state/c930/reports/queue_try3.md",
+    "said": "| Siemens AG | Frankfurt: SIE | Public |",
+    "ticker": "Frankfurt: SIE"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "GE Vernova",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.gevernova.com/consulting/pslf",
+     "https://www.gevernova.com/news/press-releases/ge-vernova-declares-fourth-quarter-2026-dividend",
+     "https://www.caiso.com/Documents/ISO-SDGEMOD-032-1Requirements.pdf"
+    ],
+    "from": "docs/state/c930/reports/queue_try3.md",
+    "said": "| GE Vernova | NYSE: GEV | Public |",
+    "ticker": "NYSE: GEV"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "PowerWorld Corporation",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: no try states it",
+    "round: no try states the status, so whether a round applies is not known",
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "queue_try3 a",
+     "says": "GridUnity and PowerWorld have status Not stated."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "queue_try3 b",
+     "says": "GridUnity and PowerWorld have status Not stated."
+    }
+   ]
+  },
+  {
+   "name": "California Independent System Operator (CAISO)",
+   "status": {
+    "value": "Nonprofit",
+    "pages": [
+     "https://www.caiso.com/legal-regulatory/legal-policies",
+     "https://www.caiso.com/documents/summary-of-cluster-15-intake-scoring-results.pdf"
+    ],
+    "from": "docs/state/c930/reports/queue_try3.md",
+    "said": "| California Independent System Operator (CAISO) | | Nonprofit |"
+   },
+   "owner": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "round": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Electric Reliability Council of Texas (ERCOT)",
+   "status": {
+    "value": "Nonprofit",
+    "pages": [
+     "https://www.ercot.com/about",
+     "https://www.ercot.com/files/docs/2026/10/27/October-29-2026-Planning-Guide.pdf"
+    ],
+    "from": "docs/state/c930/reports/queue_try3.md",
+    "said": "| Electric Reliability Council of Texas (ERCOT) | | Nonprofit |"
+   },
+   "owner": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "round": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "gaps": [],
+   "leads": []
+  }
+ ],
+ "plants": [],
+ "gaps": [
+  "GridUnity: status: no try states it",
+  "GridUnity: round: queue_try3 gives one, and its reader writes: GridUnity's latest round is a 2024 federal grant, not a round.",
+  "GridUnity: owner: no try's row names the owner in a form the list reads",
+  "Clearway Energy Group: status: queue_try2 says Subsidiary, and its reader writes: Clearway Energy Group is a 50/50 joint venture with a listed affiliate, not a subsidiary.",
+  "Clearway Energy Group: owner: queue_try2 names one, and its reader writes: Clearway Energy Group is a 50/50 joint venture with a listed affiliate, not a subsidiary.",
+  "Clearway Energy Group: round: no try states the status, so whether a round applies is not known",
+  "PowerWorld Corporation: status: no try states it",
+  "PowerWorld Corporation: round: no try states the status, so whether a round applies is not known",
+  "PowerWorld Corporation: owner: no try's row names the owner in a form the list reads",
+  "missing company (a reader's lead): PowerGEM and Paces may be missing. (queue_try3 a)",
+  "missing company (a reader's lead): The company table is padded with grid operators, and PowerGEM is absent. (queue_try3 b)"
+ ]
+}

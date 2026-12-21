@@ -1,0 +1,2294 @@
+[
+ {
+  "verdict": "curt_try1_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "MN8's December 2026 Greenbacker acquisition is missing"
+ },
+ {
+  "verdict": "curt_try1_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "EDAM commitments and the Markets+ split are missing from the year"
+ },
+ {
+  "verdict": "curt_try1_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "The IPX Power spin-out from Intersect is missing as an event"
+ },
+ {
+  "verdict": "curt_try1_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "California's notice to sue over the lease is cited but not told"
+ },
+ {
+  "verdict": "curt_try1_verdict_a",
+  "held_down": true,
+  "code": "LAW",
+  "about": "Federal credit deadline for new wind and solar is missing"
+ },
+ {
+  "verdict": "curt_try1_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "CPUC decision told without its 6,000 MW, or why it bears on curtailment"
+ },
+ {
+  "verdict": "curt_try1_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Vistra row omits the Moss Landing fire behind the cleanup it cites"
+ },
+ {
+  "verdict": "curt_try1_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "California's notice to sue over the wind lease is cited as S9 but never mentioned"
+ },
+ {
+  "verdict": "curt_try1_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "The 2027 EDAM entrants are missing from the year"
+ },
+ {
+  "verdict": "curt_try1_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Portland General Electric told only as scheduled to join EDAM on 1 October"
+ },
+ {
+  "verdict": "curt_try1_verdict_b",
+  "held_down": true,
+  "code": "LAW",
+  "about": "CPUC D.26-02-057's headline 6,000 MW order is left out"
+ },
+ {
+  "verdict": "curt_try1_verdict_b",
+  "held_down": true,
+  "code": "LAW",
+  "about": "Federal tax credit deadline is missing"
+ },
+ {
+  "verdict": "curt_try1_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Policy section is thin, with no federal policy"
+ },
+ {
+  "verdict": "curt_try2_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "H.R. 2347, signed 3 December 2026, is only in Policy"
+ },
+ {
+  "verdict": "curt_try2_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "The record curtailment month is not listed as an event"
+ },
+ {
+  "verdict": "curt_try2_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "CAISO's record solar peak is missing"
+ },
+ {
+  "verdict": "curt_try2_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "NV Energy's commitment to EDAM is not told as an event"
+ },
+ {
+  "verdict": "curt_try2_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "H.R. 2347's bearing on permitting and transmission for this niche is not told"
+ },
+ {
+  "verdict": "curt_try2_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Public Law 119-21's 4 July 2026 credit cutoff is only in Risks"
+ },
+ {
+  "verdict": "curt_try2_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Markets+ commitments of Southwest utilities are missing from the year"
+ },
+ {
+  "verdict": "curt_try2_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "H.R. 2347 is missing from the twelve months"
+ },
+ {
+  "verdict": "curt_try2_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "The Alphabet and Intersect deal is not a timeline event"
+ },
+ {
+  "verdict": "curt_try2_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "CAISO's loan guarantee for ROWE is cited but not listed"
+ },
+ {
+  "verdict": "curt_try2_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Public Law 119-21 risk omits that storage keeps its credit"
+ },
+ {
+  "verdict": "curt_try3_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "BHE Montana's EDAM commitment is missing as a dated event"
+ },
+ {
+  "verdict": "curt_try3_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "NV Energy's EDAM commitment is missing as a dated event"
+ },
+ {
+  "verdict": "curt_try3_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Black Hills' move from SPP's service is missing, leaving the Markets+ risk one-sided"
+ },
+ {
+  "verdict": "curt_try3_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "ROWE loan guarantee is cited but not listed"
+ },
+ {
+  "verdict": "curt_try3_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Record April and May 2026 curtailment is not an event"
+ },
+ {
+  "verdict": "curt_try3_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "H.R. 2347 entry misses what the law mainly is"
+ },
+ {
+  "verdict": "curt_try3_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Policy lead does not name California's AB 825"
+ },
+ {
+  "verdict": "curt_try3_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Record April and May 2026 curtailment is not named as a record"
+ },
+ {
+  "verdict": "curt_try3_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "ROWE loan guarantee is missing"
+ },
+ {
+  "verdict": "curt_try3_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "No event on dynamic rates or load shifting"
+ },
+ {
+  "verdict": "curt_try3_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "California's AB 825 is not named"
+ },
+ {
+  "verdict": "curt_try4_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "The Black Hills and NorthWestern merger is missing"
+ },
+ {
+  "verdict": "curt_try4_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "MN8's main deal of the year is missing"
+ },
+ {
+  "verdict": "curt_try4_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "H.R. 2347 is only in Policy"
+ },
+ {
+  "verdict": "curt_try4_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "CAISO's 19 May 2026 transmission plan approval is missing from the year"
+ },
+ {
+  "verdict": "curt_try4_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Markets+ commitments of February 2026 are missing"
+ },
+ {
+  "verdict": "curt_try4_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "The October 2026 seams report is missing"
+ },
+ {
+  "verdict": "curt_try4_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "H.R. 2347 is called an enrolled bill though signed into law"
+ },
+ {
+  "verdict": "curt_try4_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "H.R. 2347's FERC permitting duty is misread as optional"
+ },
+ {
+  "verdict": "curt_try4_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "The 4 July 2026 federal credit deadline is missing"
+ },
+ {
+  "verdict": "curt_try4_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "CPUC D.26-02-057's 6,000 MW is left out"
+ },
+ {
+  "verdict": "curt_try4_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "CPUC decision dated 5 March, not its adoption on 26 February"
+ },
+ {
+  "verdict": "curt_try4_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "MN8's Greenbacker acquisition is missing"
+ },
+ {
+  "verdict": "curt_try4_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "H.R. 2347 is missing from the twelve months"
+ },
+ {
+  "verdict": "curt_try4_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "The Black Hills merger is missing"
+ },
+ {
+  "verdict": "curt_try4_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Markets+ commitments of February 2026 are missing"
+ },
+ {
+  "verdict": "curt_try4_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "April 2026's doubling of curtailment is not listed"
+ },
+ {
+  "verdict": "curt_try4_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Federal credit deadline is missing"
+ },
+ {
+  "verdict": "curt_try4_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "CPUC D.26-02-057 told without its headline size"
+ },
+ {
+  "verdict": "curt_try4_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "H.R. 2347's signing and main content are left out"
+ },
+ {
+  "verdict": "curt_try4_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "CPUC decision is missing from Policy"
+ },
+ {
+  "verdict": "curt_try5_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Bonneville's 16 March 2026 proposed decision is missing"
+ },
+ {
+  "verdict": "curt_try5_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Record April and May 2026 curtailment is not told"
+ },
+ {
+  "verdict": "curt_try5_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "ROWE loan guarantee told only to the request, not FERC's August acceptance"
+ },
+ {
+  "verdict": "curt_try5_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Portland General Electric's EDAM entry is missing from the twelve months"
+ },
+ {
+  "verdict": "curt_try5_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "May 2026 WEIM entries are missing from the twelve months"
+ },
+ {
+  "verdict": "curt_try5_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Solar passing gas in California is missing"
+ },
+ {
+  "verdict": "curt_try5_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Buttonbush risk misreads the tax beginning-of-construction rule of Public Law 119-21"
+ },
+ {
+  "verdict": "curt_try5_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "H.R. 2347's right to sue is told too narrowly"
+ },
+ {
+  "verdict": "curt_try5_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "H.R. 2347's data center cost provision is left out"
+ },
+ {
+  "verdict": "curt_try5_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Massachusetts permitting injunction is stated too broadly"
+ },
+ {
+  "verdict": "curt_try5_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Bonneville's proposed Markets+ decision is missing"
+ },
+ {
+  "verdict": "curt_try5_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Record spring curtailment is never called a record"
+ },
+ {
+  "verdict": "curt_try5_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Emerald AI's round is arguably missing"
+ },
+ {
+  "verdict": "curt_try5_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Buttonbush risk misreads the tax beginning-of-construction rule"
+ },
+ {
+  "verdict": "ev_try2_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "The fall in EV sales after the federal purchase credits ended is missing"
+ },
+ {
+  "verdict": "ev_try2_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "2026 slowdown in new fast ports and Tesla's share falling below half are missing"
+ },
+ {
+  "verdict": "ev_try2_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "EVgo's third quarter told in part: use per stall given without its fall"
+ },
+ {
+  "verdict": "ev_try2_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Revel's exit from ride-hail, and its San Francisco sites, missing from its row"
+ },
+ {
+  "verdict": "ev_try2_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "End of the 30C charger credit under Public Law 119-21 hedged, and absent from Policy"
+ },
+ {
+  "verdict": "ev_try2_verdict_a",
+  "held_down": true,
+  "code": "STALE",
+  "about": "All three trend series stop at the end of 2025, under titles saying rose every year"
+ },
+ {
+  "verdict": "ev_try2_verdict_a",
+  "held_down": false,
+  "code": "STALE",
+  "about": "EVgo's DOE loan balance is of March 2026 though September figures were at hand"
+ },
+ {
+  "verdict": "ev_try2_verdict_a",
+  "held_down": false,
+  "code": "STALE",
+  "about": "Fiscal 2027 appropriations status given as of 3 September 2026"
+ },
+ {
+  "verdict": "ev_try2_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Voltera and Revel combination of May 2026 missing from the twelve months"
+ },
+ {
+  "verdict": "ev_try2_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "EVgo's third quarter told without the fall in use per stall"
+ },
+ {
+  "verdict": "ev_try2_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Fall in new EV sales after the purchase credit ended is missing; stock shown always rising"
+ },
+ {
+  "verdict": "ev_try2_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Texas told to its April authorization; the October awards are missing"
+ },
+ {
+  "verdict": "ev_try2_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "IONNA and Circle K deal told without its headline figure"
+ },
+ {
+  "verdict": "ev_try2_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "End of the 30C credit hedged as modifies"
+ },
+ {
+  "verdict": "ev_try2_verdict_b",
+  "held_down": false,
+  "code": "STALE",
+  "about": "Fiscal 2027 appropriations risk is dated 3 September 2026"
+ },
+ {
+  "verdict": "ev_try3_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "LS Power's bid told without EVgo's market price"
+ },
+ {
+  "verdict": "ev_try3_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Voltera and Revel merger told only to its agreement"
+ },
+ {
+  "verdict": "ev_try3_verdict_a",
+  "held_down": true,
+  "code": "LAW",
+  "about": "End of the 30C charger credit missing"
+ },
+ {
+  "verdict": "ev_try3_verdict_a",
+  "held_down": true,
+  "code": "LAW",
+  "about": "End of NEVI's authorization not followed up"
+ },
+ {
+  "verdict": "ev_try3_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Other NEVI transfers of the 2026 act (USD 300 million and 75 million) left out"
+ },
+ {
+  "verdict": "ev_try3_verdict_a",
+  "held_down": true,
+  "code": "STALE",
+  "about": "Federal status is six months old: CFI, Buy America, NEVI station count"
+ },
+ {
+  "verdict": "ev_try3_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "LS Power's bid told without its premium or EVgo's USD 1.26 price"
+ },
+ {
+  "verdict": "ev_try3_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Voltera and Revel merger told only to its agreement"
+ },
+ {
+  "verdict": "ev_try3_verdict_b",
+  "held_down": true,
+  "code": "LAW",
+  "about": "End of the 30C charger credit on 30 June 2026 missing"
+ },
+ {
+  "verdict": "ev_try3_verdict_b",
+  "held_down": true,
+  "code": "LAW",
+  "about": "End of NEVI's authorization stated without its consequence"
+ },
+ {
+  "verdict": "ev_try4_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Voltera and Revel combination missing from the twelve months"
+ },
+ {
+  "verdict": "ev_try4_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "EVgo's third quarter told without throughput lagging stall growth"
+ },
+ {
+  "verdict": "ev_try4_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Walmart's 100th fast charging site missing, though in a cited article"
+ },
+ {
+  "verdict": "ev_try4_verdict_a",
+  "held_down": true,
+  "code": "LAW",
+  "about": "Proposed NEVI and CFI cancellation, in a source read, missing from the report"
+ },
+ {
+  "verdict": "ev_try4_verdict_a",
+  "held_down": true,
+  "code": "STALE",
+  "about": "Revel's row rests on old sources"
+ },
+ {
+  "verdict": "ev_try4_verdict_a",
+  "held_down": false,
+  "code": "STALE",
+  "about": "CFI pause told as of 16 June 2026"
+ },
+ {
+  "verdict": "ev_try4_verdict_a",
+  "held_down": false,
+  "code": "STALE",
+  "about": "Kempower's row dates from September 2023"
+ },
+ {
+  "verdict": "ev_try4_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Voltera and Revel merger missing"
+ },
+ {
+  "verdict": "ev_try4_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "EVgo's third quarter told by its rising figures only"
+ },
+ {
+  "verdict": "ev_try4_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "States' suit over the CFI pause missing"
+ },
+ {
+  "verdict": "ev_try4_verdict_b",
+  "held_down": true,
+  "code": "STALE",
+  "about": "NEVI station count six months old"
+ },
+ {
+  "verdict": "ev_try4_verdict_b",
+  "held_down": false,
+  "code": "STALE",
+  "about": "EVgo's DOE loan balance is of 31 December 2025"
+ },
+ {
+  "verdict": "ev_try4_verdict_b",
+  "held_down": false,
+  "code": "STALE",
+  "about": "Kempower's row dates from September 2023"
+ },
+ {
+  "verdict": "ev_try4_verdict_b",
+  "held_down": false,
+  "code": "STALE",
+  "about": "BTC Power's row dates from April 2025"
+ },
+ {
+  "verdict": "ev_try5_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "EVgo's third quarter told without the 29% rise in charging revenue"
+ },
+ {
+  "verdict": "ev_try5_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Tesla's Supercharger for Business passing 600 stalls missing"
+ },
+ {
+  "verdict": "ev_try5_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "ChargePoint's first positive EBITDA quarter missing"
+ },
+ {
+  "verdict": "ev_try5_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Electrify America's shift to NACS missing"
+ },
+ {
+  "verdict": "ev_try5_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "IONNA's milestones missing"
+ },
+ {
+  "verdict": "ev_try5_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "IONNA and Circle K plan missing"
+ },
+ {
+  "verdict": "ev_try5_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "LS Power's bid told without EVgo's share price"
+ },
+ {
+  "verdict": "ev_try5_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "EV demand after the purchase credit ended missing"
+ },
+ {
+  "verdict": "ev_try5_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "30C credit described as live; the law that ended it not named"
+ },
+ {
+  "verdict": "ev_try5_verdict_a",
+  "held_down": false,
+  "code": "STALE",
+  "about": "Federal status not checked after June 2026"
+ },
+ {
+  "verdict": "ev_try5_verdict_a",
+  "held_down": false,
+  "code": "STALE",
+  "about": "NEVI obligation figure is a year old"
+ },
+ {
+  "verdict": "ev_try5_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "EVgo's 2026 outlook cut and its cause missing"
+ },
+ {
+  "verdict": "ev_try5_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "The networks' shift to NACS missing"
+ },
+ {
+  "verdict": "ev_try5_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "IONNA's J.D. Power ranking missing"
+ },
+ {
+  "verdict": "ev_try5_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Costco's own fast charging missing"
+ },
+ {
+  "verdict": "ev_try5_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Tesla's sales of Superchargers to others missing"
+ },
+ {
+  "verdict": "ev_try5_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "End of the federal EV purchase credit in September 2025 missing"
+ },
+ {
+  "verdict": "ev_try5_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "30C credit described as live; the law that ended it not named"
+ },
+ {
+  "verdict": "ev_try5_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Other NEVI transfers of the 2026 act left out"
+ },
+ {
+  "verdict": "geo_try2_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Zanskar's 100 MW contract with NV Energy is missing"
+ },
+ {
+  "verdict": "geo_try2_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "ARPA-E's superhot selections of November and December 2026 are missing"
+ },
+ {
+  "verdict": "geo_try2_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Ormat's December share offering is absent from the timeline"
+ },
+ {
+  "verdict": "geo_try2_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Sage's September 2026 choice of the Blue Mountain plant is missing"
+ },
+ {
+  "verdict": "geo_try2_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Tax credit paragraph omits the wind and solar construction-start exception"
+ },
+ {
+  "verdict": "geo_try2_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Policy names only the 45Y credit, not the 48E investment credit Fervo uses"
+ },
+ {
+  "verdict": "geo_try2_verdict_a",
+  "held_down": false,
+  "code": "STALE",
+  "about": "Nevada commission approval of Ormat's contract, expected by end of 2026, not looked up again"
+ },
+ {
+  "verdict": "geo_try2_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Policy omits the 48E investment credit and what the law means for the niche"
+ },
+ {
+  "verdict": "geo_try3_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Zanskar Series C, Ormat notes and Quaise Series B missing from the timeline"
+ },
+ {
+  "verdict": "geo_try3_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Sage's Blue Mountain selection is absent from the timeline"
+ },
+ {
+  "verdict": "geo_try3_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Record 2026 federal geothermal lease sales are missing"
+ },
+ {
+  "verdict": "geo_try3_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Fervo's and Quaise's DOE selections are missing from their rows"
+ },
+ {
+  "verdict": "geo_try3_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "BLM's 2026 memorandum on yearly geothermal lease sales is missing"
+ },
+ {
+  "verdict": "geo_try3_verdict_a",
+  "held_down": false,
+  "code": "STALE",
+  "about": "Capacity factor chart stops at December 2025 though EIA publishes to September 2026"
+ },
+ {
+  "verdict": "geo_try3_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Fervo and Google's 3 GW framework of March 2026 is missing"
+ },
+ {
+  "verdict": "geo_try3_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "The 2026 federal geothermal lease sales are missing"
+ },
+ {
+  "verdict": "geo_try3_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Sage's Blue Mountain selection is missing from the timeline"
+ },
+ {
+  "verdict": "geo_try3_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Utah's SB132 is absent from Policy"
+ },
+ {
+  "verdict": "geo_try4_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Fervo's IPO is missing from the timeline"
+ },
+ {
+  "verdict": "geo_try4_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Quaise and Google, XGS and CC Power, DOE selections, Fervo Series E missing from timeline"
+ },
+ {
+  "verdict": "geo_try4_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "The 45Y and 48E credits for geothermal, and federal permitting changes, are missing"
+ },
+ {
+  "verdict": "geo_try4_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Nevada commission's tariff and resource plan decisions are missing from Policy"
+ },
+ {
+  "verdict": "geo_try4_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Western states' geothermal consortium is missing from Policy"
+ },
+ {
+  "verdict": "geo_try4_verdict_a",
+  "held_down": false,
+  "code": "STALE",
+  "about": "Capacity factor chart ends nine months before EIA's data"
+ },
+ {
+  "verdict": "geo_try4_verdict_a",
+  "held_down": false,
+  "code": "STALE",
+  "about": "XGS Energy's row is dated June 2025"
+ },
+ {
+  "verdict": "geo_try4_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Fervo's IPO is missing from the timeline"
+ },
+ {
+  "verdict": "geo_try4_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Series E, DOE selections, Quaise, Mazama and XGS deals missing from timeline"
+ },
+ {
+  "verdict": "geo_try4_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Federal tax credit position of geothermal is missing"
+ },
+ {
+  "verdict": "geo_try4_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Nevada's tariff and Utah's SB132 are missing from Policy"
+ },
+ {
+  "verdict": "geo_try4_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "DOE's September selections are absent from Policy"
+ },
+ {
+  "verdict": "geo_try4_verdict_b",
+  "held_down": false,
+  "code": "STALE",
+  "about": "Capacity factor chart ends months before its own Fact"
+ },
+ {
+  "verdict": "geo_try4_verdict_b",
+  "held_down": false,
+  "code": "STALE",
+  "about": "XGS Energy's row is dated June 2025"
+ },
+ {
+  "verdict": "geo_try5_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Fervo's short report, share collapse and class action are missing"
+ },
+ {
+  "verdict": "geo_try5_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Fervo's August 2026 share fall is missing"
+ },
+ {
+  "verdict": "geo_try5_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "XGS's DOE selection is not mentioned"
+ },
+ {
+  "verdict": "geo_try5_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Google's framework agreement is missing from the timeline"
+ },
+ {
+  "verdict": "geo_try5_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Constellation's Calpine purchase is missing from the timeline"
+ },
+ {
+  "verdict": "geo_try5_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Amazon's May 2026 geothermal procurement is missing"
+ },
+ {
+  "verdict": "geo_try5_verdict_a",
+  "held_down": true,
+  "code": "LAW",
+  "about": "The December 2026 federal geothermal permitting law (H.R. 2347) is missing"
+ },
+ {
+  "verdict": "geo_try5_verdict_a",
+  "held_down": true,
+  "code": "LAW",
+  "about": "Interior's April 2026 exclusion for geothermal exploration is missing"
+ },
+ {
+  "verdict": "geo_try5_verdict_a",
+  "held_down": true,
+  "code": "LAW",
+  "about": "Tax credit paragraph does not say geothermal keeps 45Y and 48E through 2033"
+ },
+ {
+  "verdict": "geo_try5_verdict_a",
+  "held_down": false,
+  "code": "STALE",
+  "about": "Capacity factor chart ends before its title's 2026 claim"
+ },
+ {
+  "verdict": "geo_try5_verdict_a",
+  "held_down": false,
+  "code": "STALE",
+  "about": "Ormat's row dated September 2026; closing still called expected"
+ },
+ {
+  "verdict": "geo_try5_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Fervo's short report, share collapse and class action are missing"
+ },
+ {
+  "verdict": "geo_try5_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "The Cape Station well blowout is missing"
+ },
+ {
+  "verdict": "geo_try5_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Google and Fervo's framework is missing from the timeline"
+ },
+ {
+  "verdict": "geo_try5_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Ormat's USD 340 million Coso purchase is missing from the timeline"
+ },
+ {
+  "verdict": "geo_try5_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Ormat and Oriah's agreement is missing"
+ },
+ {
+  "verdict": "geo_try5_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Fervo's transmission agreement is missing"
+ },
+ {
+  "verdict": "geo_try5_verdict_b",
+  "held_down": true,
+  "code": "LAW",
+  "about": "The December 2026 geothermal permitting law is missing"
+ },
+ {
+  "verdict": "geo_try5_verdict_b",
+  "held_down": true,
+  "code": "LAW",
+  "about": "BLM's April 2026 exclusion for geothermal exploration is missing"
+ },
+ {
+  "verdict": "geo_try5_verdict_b",
+  "held_down": false,
+  "code": "STALE",
+  "about": "Cape Station's permit figure is from the May prospectus"
+ },
+ {
+  "verdict": "lng_try1_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Lake Charles suspension, Plaquemines commercial operation, BP and Galp arbitrations, Golden Pass slip, Texas LNG missing"
+ },
+ {
+  "verdict": "lng_try1_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Three 2026 sales agreements are missing from the report's count"
+ },
+ {
+  "verdict": "lng_try1_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "XRG and GIP rows tell the January announcement, not the July 2026 closing"
+ },
+ {
+  "verdict": "lng_try1_verdict_a",
+  "held_down": true,
+  "code": "LAW",
+  "about": "Cameron LNG Order 3846-C vacated Train 5; authorization is 350, not 515 Bcf/yr"
+ },
+ {
+  "verdict": "lng_try1_verdict_a",
+  "held_down": true,
+  "code": "LAW",
+  "about": "Cheniere row says Order 5527 authorizes Stage IV; it authorizes the Midscale Uprate"
+ },
+ {
+  "verdict": "lng_try1_verdict_a",
+  "held_down": true,
+  "code": "LAW",
+  "about": "DOE Order 5454, Corpus Christi Stage 4, 12 August 2026, is missing"
+ },
+ {
+  "verdict": "lng_try1_verdict_a",
+  "held_down": true,
+  "code": "LAW",
+  "about": "The EU's ban on Russian LNG is missing from events and Policy"
+ },
+ {
+  "verdict": "lng_try1_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "2026 agreements undercounted: Trafigura, and RWE with Texas LNG"
+ },
+ {
+  "verdict": "lng_try1_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "XRG's Rio Grande purchase told only to its announcement and absent from Capital"
+ },
+ {
+  "verdict": "lng_try1_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Energy Transfer's suspension of Lake Charles LNG is missing"
+ },
+ {
+  "verdict": "lng_try1_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Timeline lacks Galp award, Order 5527, SPL loan, Sempra-KKR closing, CP2 ruling"
+ },
+ {
+  "verdict": "lng_try1_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "DOE Orders 5404, 5418, 5447, 5454, 5527 and the CP2 court ruling absent from Policy"
+ },
+ {
+  "verdict": "lng_try1_verdict_b",
+  "held_down": true,
+  "code": "LAW",
+  "about": "EU Regulation 2026/261 banning Russian LNG is missing"
+ },
+ {
+  "verdict": "lng_try1_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "China's tariff on US LNG is missing from Policy"
+ },
+ {
+  "verdict": "lng_try1_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Plaquemines Expansion order described as a full export authorization"
+ },
+ {
+  "verdict": "lng_try1_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Cheniere row overstates what DOE Order 5527 covers"
+ },
+ {
+  "verdict": "lng_try1_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Cameron order's dropping of Train 5 is missed"
+ },
+ {
+  "verdict": "lng_try1_verdict_b",
+  "held_down": false,
+  "code": "STALE",
+  "about": "July 2026 export value predates EIA's revision"
+ },
+ {
+  "verdict": "lng_try2_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Report says pre-war but never names the Iran war"
+ },
+ {
+  "verdict": "lng_try2_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Ras Laffan strikes of 18 and 19 March and multi-year repairs missing"
+ },
+ {
+  "verdict": "lng_try2_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Galp's award against Venture Global, 7 October 2026, missing from the timeline"
+ },
+ {
+  "verdict": "lng_try2_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "China Gas and Petrobras agreements and Rio Grande's first gas missing from events"
+ },
+ {
+  "verdict": "lng_try2_verdict_a",
+  "held_down": false,
+  "code": "STALE",
+  "about": "Bechtel's 2026 ownership rests on a 2020 source"
+ },
+ {
+  "verdict": "lng_try2_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "China Gas agreement, Galp award, CP2 ruling, Lake Charles, force majeure extension missing from timeline"
+ },
+ {
+  "verdict": "lng_try2_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "China's tariff and US-EU trade terms missing"
+ },
+ {
+  "verdict": "lng_try2_verdict_b",
+  "held_down": false,
+  "code": "STALE",
+  "about": "Bechtel's status rests on a 2020 report"
+ },
+ {
+  "verdict": "lng_try3_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Suspension of Energy Transfer's Lake Charles LNG is missing"
+ },
+ {
+  "verdict": "lng_try3_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Ras Laffan strikes and Petrobras agreement missing from the timeline"
+ },
+ {
+  "verdict": "lng_try3_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Orders 5447, 5418, 5404 and 3846-C absent from Policy"
+ },
+ {
+  "verdict": "lng_try3_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "EU Russian LNG phase-out, methane rules and China's tariff missing"
+ },
+ {
+  "verdict": "lng_try3_verdict_a",
+  "held_down": false,
+  "code": "STALE",
+  "about": "EIA capacity workbook of June 2025 presented as read in December 2026"
+ },
+ {
+  "verdict": "lng_try3_verdict_a",
+  "held_down": false,
+  "code": "STALE",
+  "about": "Freeport LNG's owners come from a 2023 order"
+ },
+ {
+  "verdict": "lng_try3_verdict_a",
+  "held_down": false,
+  "code": "STALE",
+  "about": "Venture Global row is dated March 2026"
+ },
+ {
+  "verdict": "lng_try3_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Plaquemines Phase 1 commercial operation, 31 October 2026, is missing"
+ },
+ {
+  "verdict": "lng_try3_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Venture Global's China Gas agreement and CP2's mid-2027 first LNG missing"
+ },
+ {
+  "verdict": "lng_try3_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Lake Charles LNG suspension is missing"
+ },
+ {
+  "verdict": "lng_try3_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Policy omits Order 5447, Order 5418 and FERC's blanket program"
+ },
+ {
+  "verdict": "lng_try3_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "EU methane rules for LNG imports missing"
+ },
+ {
+  "verdict": "lng_try3_verdict_b",
+  "held_down": false,
+  "code": "STALE",
+  "about": "Hormuz closure and TTF/JKM facts stop in April 2026"
+ },
+ {
+  "verdict": "lng_try3_verdict_b",
+  "held_down": false,
+  "code": "STALE",
+  "about": "Freeport LNG's ownership rests on a 2023 order"
+ },
+ {
+  "verdict": "lng_try3_verdict_b",
+  "held_down": false,
+  "code": "STALE",
+  "about": "Venture Global row is dated March 2026"
+ },
+ {
+  "verdict": "lng_try4_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Cheniere's agreements with QatarEnergy and Petrobras missing from the timeline"
+ },
+ {
+  "verdict": "lng_try4_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Texas LNG, Alaska LNG and Lake Charles events are missing"
+ },
+ {
+  "verdict": "lng_try4_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "QatarEnergy's force majeure told only to its March start"
+ },
+ {
+  "verdict": "lng_try4_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "BP's larger arbitration win is missing beside Galp's"
+ },
+ {
+  "verdict": "lng_try4_verdict_a",
+  "held_down": true,
+  "code": "LAW",
+  "about": "EU phase-out of Russian gas is missing"
+ },
+ {
+  "verdict": "lng_try4_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Demand-side and shipping policy missing from Policy"
+ },
+ {
+  "verdict": "lng_try4_verdict_a",
+  "held_down": false,
+  "code": "STALE",
+  "about": "Delfin's 2031 start predates its June 2026 decision; newer source says 2029-2030"
+ },
+ {
+  "verdict": "lng_try4_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Missile strikes of 18 and 19 March and the 17% capacity loss missing"
+ },
+ {
+  "verdict": "lng_try4_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Cheniere's agreements with QatarEnergy and Petrobras missing from the timeline"
+ },
+ {
+  "verdict": "lng_try4_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Lake Charles suspension and BP's arbitration win missing"
+ },
+ {
+  "verdict": "lng_try4_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "SPL Expansion's FERC and DOE permits missing"
+ },
+ {
+  "verdict": "lng_try4_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Demand-side policy missing"
+ },
+ {
+  "verdict": "lng_try4_verdict_b",
+  "held_down": false,
+  "code": "STALE",
+  "about": "Golden Pass Train 2's status in December 2026 is not given"
+ },
+ {
+  "verdict": "lng_try5_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "XRG's Rio Grande deal told only to its January announcement"
+ },
+ {
+  "verdict": "lng_try5_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Lake Charles suspension, QatarEnergy agreements and Plaquemines commercial operation missing from timeline"
+ },
+ {
+  "verdict": "lng_try5_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Texas LNG's RWE and Kiewit contracts missing"
+ },
+ {
+  "verdict": "lng_try5_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "BP's award against Venture Global is missing"
+ },
+ {
+  "verdict": "lng_try5_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Cheniere Energy Partners row omits its own 30 November investment decision"
+ },
+ {
+  "verdict": "lng_try5_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Wanted: where Hormuz and Ras Laffan stand in December 2026"
+ },
+ {
+  "verdict": "lng_try5_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "FERC's blanket authorization proposal is absent from Policy"
+ },
+ {
+  "verdict": "lng_try5_verdict_a",
+  "held_down": true,
+  "code": "STALE",
+  "about": "March 2026 called close to December 2025 on an outdated EIA estimate"
+ },
+ {
+  "verdict": "lng_try5_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Hormuz reopening, first Qatari transit and force majeure extension missing"
+ },
+ {
+  "verdict": "lng_try5_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "QatarEnergy agreements, Plaquemines operation, Lake Charles and Galp ruling missing from timeline"
+ },
+ {
+  "verdict": "lng_try5_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "FERC's blanket authorization proposal is absent from Policy"
+ },
+ {
+  "verdict": "pellets_try2_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "The twelve months hold only Drax events"
+ },
+ {
+  "verdict": "pellets_try2_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Ofgem's December 2026 audit of Drax is missing"
+ },
+ {
+  "verdict": "pellets_try2_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Drax's Canadian review and closure are missing"
+ },
+ {
+  "verdict": "pellets_try2_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Drax calling biomass a smaller part of the group is left out"
+ },
+ {
+  "verdict": "pellets_try2_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Lynemouth's contract is missing from the twelve months"
+ },
+ {
+  "verdict": "pellets_try2_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Enviva's Epes plant opening is missing from its row"
+ },
+ {
+  "verdict": "pellets_try2_verdict_a",
+  "held_down": true,
+  "code": "LAW",
+  "about": "The EUDR start is missing from the twelve months"
+ },
+ {
+  "verdict": "pellets_try2_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "EU's EUDR simplification review is missing"
+ },
+ {
+  "verdict": "pellets_try2_verdict_a",
+  "held_down": true,
+  "code": "STALE",
+  "about": "Export price chart is four months old, and its title reverses on EIA's newest month"
+ },
+ {
+  "verdict": "pellets_try2_verdict_a",
+  "held_down": true,
+  "code": "STALE",
+  "about": "Plant count title, down slightly, fails on the latest month"
+ },
+ {
+  "verdict": "pellets_try2_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Drax's segment change is missing though in source S114"
+ },
+ {
+  "verdict": "pellets_try2_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Drax's paused Longview project is barely told"
+ },
+ {
+  "verdict": "pellets_try2_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "EU's EUDR simplification review is missing"
+ },
+ {
+  "verdict": "pellets_try2_verdict_b",
+  "held_down": true,
+  "code": "STALE",
+  "about": "Export price is stale; EIA's September 2026 figure reverses the title"
+ },
+ {
+  "verdict": "pellets_try2_verdict_b",
+  "held_down": false,
+  "code": "STALE",
+  "about": "EUDR risk rests on an outdated Enviva filing"
+ },
+ {
+  "verdict": "pellets_try2_verdict_b",
+  "held_down": false,
+  "code": "STALE",
+  "about": "Enviva's 2023 output and customers stand in for 2026"
+ },
+ {
+  "verdict": "queue_try2_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "The 4 July 2026 wind and solar credit deadline is missing from Policy and the timeline."
+ },
+ {
+  "verdict": "queue_try2_verdict_a",
+  "held_down": false,
+  "code": "STALE",
+  "about": "GridUnity's award is shown at USD 49.5 million; it now stands at 45.2 million."
+ },
+ {
+  "verdict": "queue_try2_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "PJM's Cycle 1 intake and acceptances are missing."
+ },
+ {
+  "verdict": "queue_try2_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "FERC's 18 June 2026 large-load orders are missing."
+ },
+ {
+  "verdict": "queue_try2_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Order No. 2023's fine-free withdrawal is told by its third exemption only."
+ },
+ {
+  "verdict": "queue_try2_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "The 4 July 2026 wind and solar credit deadline is missing from the timeline."
+ },
+ {
+  "verdict": "queue_try2_verdict_b",
+  "held_down": true,
+  "code": "STALE",
+  "about": "GridUnity's award is shown at USD 49.5 million; it now stands at 45.2 million."
+ },
+ {
+  "verdict": "queue_try3_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "PJM's Cycle 01 removals are told as a mailing date, not as removals FERC upheld."
+ },
+ {
+  "verdict": "queue_try3_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "PJM's removals and FERC's Oklo ruling are told only as a notice date."
+ },
+ {
+  "verdict": "queue_try3_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "FERC's 2026 action on large-load interconnection is missing."
+ },
+ {
+  "verdict": "queue_try3_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "DOE's change of the grant program funding GridUnity is missing, though in source S110."
+ },
+ {
+  "verdict": "queue_try3_verdict_b",
+  "held_down": false,
+  "code": "STALE",
+  "about": "Trend 2 carries CAISO's June 2025 Cluster 15 fact."
+ },
+ {
+  "verdict": "rng_try2_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "DOE's 45Z model update is missing from the timeline"
+ },
+ {
+  "verdict": "rng_try2_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "California, Oregon and Washington clean fuel programs missing from Policy"
+ },
+ {
+  "verdict": "rng_try2_verdict_a",
+  "held_down": false,
+  "code": "STALE",
+  "about": "Project counts for the stage date from 2023 and June 2024"
+ },
+ {
+  "verdict": "rng_try2_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Montauk's covenant warning and the AFPM petition missing from the timeline"
+ },
+ {
+  "verdict": "rng_try2_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "California's LCFS amendments are missing from Policy"
+ },
+ {
+  "verdict": "rng_try2_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Oregon's and Washington's clean fuel programs are missing"
+ },
+ {
+  "verdict": "rng_try2_verdict_b",
+  "held_down": false,
+  "code": "STALE",
+  "about": "Project counts for the stage date from 2023 and June 2024"
+ },
+ {
+  "verdict": "rng_try3_verdict_a",
+  "held_down": true,
+  "code": "LAW",
+  "about": "EPA's 2026 and 2027 cellulosic volumes are not given"
+ },
+ {
+  "verdict": "rng_try3_verdict_a",
+  "held_down": true,
+  "code": "LAW",
+  "about": "The One Big Beautiful Bill Act's 45Z changes are missing"
+ },
+ {
+  "verdict": "rng_try3_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "EPA's waiver credits and the 70 percent reallocation are missing"
+ },
+ {
+  "verdict": "rng_try3_verdict_a",
+  "held_down": false,
+  "code": "STALE",
+  "about": "Chevron's role is two years old"
+ },
+ {
+  "verdict": "rng_try3_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Montauk's late filing and going concern warning are missing"
+ },
+ {
+  "verdict": "rng_try3_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Vanguard and TotalEnergies' three projects are missing from the timeline"
+ },
+ {
+  "verdict": "rng_try3_verdict_b",
+  "held_down": true,
+  "code": "LAW",
+  "about": "EPA's 2026 and 2027 cellulosic volumes are not given"
+ },
+ {
+  "verdict": "rng_try3_verdict_b",
+  "held_down": true,
+  "code": "LAW",
+  "about": "EPA's reallocation of exempted volumes is missing"
+ },
+ {
+  "verdict": "rng_try3_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "The One Big Beautiful Bill Act's 45Z changes are missing"
+ },
+ {
+  "verdict": "rng_try3_verdict_b",
+  "held_down": false,
+  "code": "STALE",
+  "about": "Chevron's row is two years old"
+ },
+ {
+  "verdict": "rng_try4_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "TotalEnergies' plan to sell Clean Energy shares is missing"
+ },
+ {
+  "verdict": "rng_try4_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Clean Energy's chief executive and finance chief changes are missing"
+ },
+ {
+  "verdict": "rng_try4_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "OPAL's leadership change is missing"
+ },
+ {
+  "verdict": "rng_try4_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "EPA's 2027 cellulosic volume of 1.43 billion is missing"
+ },
+ {
+  "verdict": "rng_try4_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "45Z proposed regulations and model release missing from Policy"
+ },
+ {
+  "verdict": "rng_try4_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "State clean fuel programs missing from Policy"
+ },
+ {
+  "verdict": "rng_try4_verdict_a",
+  "held_down": true,
+  "code": "STALE",
+  "about": "TotalEnergies' Clean Energy stake dated November 2021"
+ },
+ {
+  "verdict": "rng_try4_verdict_a",
+  "held_down": false,
+  "code": "STALE",
+  "about": "Ameresco's row dates from 2024"
+ },
+ {
+  "verdict": "rng_try4_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "WM's halved RNG spending is missing"
+ },
+ {
+  "verdict": "rng_try4_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Montauk's guidance cut is missing"
+ },
+ {
+  "verdict": "rng_try4_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "bp's stated reason for selling Archaea is missing"
+ },
+ {
+  "verdict": "rng_try4_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "EPA's 2027 cellulosic volume is missing"
+ },
+ {
+  "verdict": "rng_try4_verdict_b",
+  "held_down": true,
+  "code": "STALE",
+  "about": "TotalEnergies' 19% stake is five years old"
+ },
+ {
+  "verdict": "rng_try4_verdict_b",
+  "held_down": true,
+  "code": "STALE",
+  "about": "Ameresco's 2024 row and the 2019 CalBioGas grant shown as current"
+ },
+ {
+  "verdict": "rng_try5_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "BerQ's PSI Fuels partnership of November 2026 is missing"
+ },
+ {
+  "verdict": "rng_try5_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Montauk's late filing and going concern warning are missing"
+ },
+ {
+  "verdict": "rng_try5_verdict_a",
+  "held_down": true,
+  "code": "LAW",
+  "about": "The February 2026 proposed 45Z regulations are missing"
+ },
+ {
+  "verdict": "rng_try5_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "DOE's June 2026 model release is missing"
+ },
+ {
+  "verdict": "rng_try5_verdict_a",
+  "held_down": false,
+  "code": "STALE",
+  "about": "BerQ's row is dated September 2025"
+ },
+ {
+  "verdict": "rng_try5_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "BerQ's PSI Fuels partnership of November 2026 is missing"
+ },
+ {
+  "verdict": "rng_try5_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "OPAL and GFL's two projects are missing"
+ },
+ {
+  "verdict": "rng_try5_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Clean Energy's raised outlook is missing"
+ },
+ {
+  "verdict": "rng_try5_verdict_b",
+  "held_down": false,
+  "code": "STALE",
+  "about": "OPAL's undrawn preferred amount is out of date"
+ },
+ {
+  "verdict": "rng_try5_verdict_b",
+  "held_down": false,
+  "code": "STALE",
+  "about": "CARB's August average quoted when later months were likely published"
+ },
+ {
+  "verdict": "tc_try1_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "FERC's two orders of 18 June 2026 are cited elsewhere but missing from the timeline."
+ },
+ {
+  "verdict": "tc_try1_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "FERC's 16 April order on DOE's large-load proposal (RM26-4) is missing; the lesser act is given."
+ },
+ {
+  "verdict": "tc_try1_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "SPP's CHILLS order and its HILLGA generator service are absent from the events."
+ },
+ {
+  "verdict": "tc_try1_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "NECEC's January 2026 start is told as scheduled, never resolved."
+ },
+ {
+  "verdict": "tc_try1_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Policy is one sentence on Section 2111 and omits Order 2023 and the year's FERC orders."
+ },
+ {
+  "verdict": "tc_try1_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "FERC's two orders of 18 June 2026 are missing from the timeline."
+ },
+ {
+  "verdict": "tc_try1_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "FERC's 16 April 2026 large-load order is missing."
+ },
+ {
+  "verdict": "tc_try1_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "NECEC told only as scheduled for January 2026, never followed up."
+ },
+ {
+  "verdict": "tc_try1_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Policy gives Section 2111 only; Section 2110 and FERC's year of orders are not drawn together."
+ },
+ {
+  "verdict": "tc_try2_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "FERC's national large-load orders to six grid operators are shown as PJM's alone."
+ },
+ {
+  "verdict": "tc_try2_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "PJM's Cycle 1 opening and August acceptances are missing as events."
+ },
+ {
+  "verdict": "tc_try2_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Berkeley Lab's May 2026 release of Queued Up 2026 is not given as an event."
+ },
+ {
+  "verdict": "tc_try2_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "ERCOT's pause omits Governor Abbott's 3 August letter and the halt on data-center energizations."
+ },
+ {
+  "verdict": "tc_try2_verdict_a",
+  "held_down": true,
+  "code": "LAW",
+  "about": "Jobs act sections 2106 and 2111 are omitted; only section 2110 is given."
+ },
+ {
+  "verdict": "tc_try2_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Policy omits Order 2023 compliance, SPP's process and FERC's national orders."
+ },
+ {
+  "verdict": "tc_try2_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "FERC's six national large-load orders are shown as PJM's alone."
+ },
+ {
+  "verdict": "tc_try2_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "ERCOT's pause is told without Governor Abbott's August letter or the energization halt."
+ },
+ {
+  "verdict": "tc_try2_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "ERCOT's 30 November 2026 research agreement with MIT on faster grid studies is missing."
+ },
+ {
+  "verdict": "tc_try2_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Berkeley Lab's May 2026 Queued Up release is not given as an event."
+ },
+ {
+  "verdict": "tc_try2_verdict_b",
+  "held_down": true,
+  "code": "LAW",
+  "about": "Jobs act sections 2106, 2109 and 2111 are omitted; only 2110 is given."
+ },
+ {
+  "verdict": "tc_try2_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Policy leaves out FERC's national orders and the state of Order 2023 compliance."
+ },
+ {
+  "verdict": "tc_try2_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "The July 2026 begin-construction deadline for wind and solar credits is missing."
+ },
+ {
+  "verdict": "tc_try3_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "FERC Order No. 2023 is missing; first-ready rules are credited to PJM alone."
+ },
+ {
+  "verdict": "tc_try3_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "ERCOT's Batch Zero audit is mentioned without its findings."
+ },
+ {
+  "verdict": "tc_try3_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "CAISO's own interconnection process is absent from the year's events."
+ },
+ {
+  "verdict": "tc_try3_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "FERC Order No. 2023 is missing; its rule is credited to PJM alone."
+ },
+ {
+  "verdict": "tc_try4_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "ERCOT's Quarterly Stability Assessment bottleneck, in cited S10, is missing."
+ },
+ {
+  "verdict": "tc_try4_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "CAISO's transmission plan is dated by its draft, not its May approval."
+ },
+ {
+  "verdict": "tc_try4_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "The jobs act's drafting history is told as a change to existing interconnection fees."
+ },
+ {
+  "verdict": "tc_try4_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "FERC's MISO order is reduced to penalty-free withdrawal, without its restudy limit and threshold."
+ },
+ {
+  "verdict": "tc_try5_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "PJM's fourth expedited-track acceptance is in the cited source but not reported."
+ },
+ {
+  "verdict": "tc_try5_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Policy is padded with PJM co-location orders and omits FERC's MISO and fast-track rulings."
+ },
+ {
+  "verdict": "tc_try5_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "FERC's 16 April and 18 June 2026 large-load orders are missing from the timeline."
+ },
+ {
+  "verdict": "tc_try5_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "The July 2026 wind and solar tax credit deadline is missing."
+ },
+ {
+  "verdict": "uranium_try2_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Centrus HALEU contracts and DOE HALEU allocations of 2026 missing"
+ },
+ {
+  "verdict": "uranium_try2_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Cameco and GLE offtake missing"
+ },
+ {
+  "verdict": "uranium_try2_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Centrus's December acceleration, Westerman purchase and construction contracts missing"
+ },
+ {
+  "verdict": "uranium_try2_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Urenco's decision on a new 2.1 million SWU plant at Eunice missing"
+ },
+ {
+  "verdict": "uranium_try2_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Peninsula's shutdown and withdrawn guidance missing"
+ },
+ {
+  "verdict": "uranium_try2_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Energy Fuels' restart of White Mesa processing missing"
+ },
+ {
+  "verdict": "uranium_try2_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "enCore's Upper Spring Creek start missing"
+ },
+ {
+  "verdict": "uranium_try2_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "FluxPoint's launch missing"
+ },
+ {
+  "verdict": "uranium_try2_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "ConverDyn's possible second conversion plant missing"
+ },
+ {
+  "verdict": "uranium_try2_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Solstice's Metropolis settlement missing"
+ },
+ {
+  "verdict": "uranium_try2_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "General Matter's Export-Import Bank financing missing"
+ },
+ {
+  "verdict": "uranium_try2_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Urenco USA's first LEU+ missing; only the first commercial cylinder told"
+ },
+ {
+  "verdict": "uranium_try2_verdict_a",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Oklo's HALEU deal told without Meta's money"
+ },
+ {
+  "verdict": "uranium_try2_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Policy misses DOE HALEU allocations and the Hanford lease"
+ },
+ {
+  "verdict": "uranium_try2_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Piketon lease ending 1 October 2027 missing"
+ },
+ {
+  "verdict": "uranium_try2_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Outcome of the Section 232 investigation covering uranium not told"
+ },
+ {
+  "verdict": "uranium_try2_verdict_a",
+  "held_down": true,
+  "code": "STALE",
+  "about": "Trends end in 2025; price figure lags the year's market"
+ },
+ {
+  "verdict": "uranium_try2_verdict_a",
+  "held_down": true,
+  "code": "STALE",
+  "about": "Peninsula's row says production at Ross"
+ },
+ {
+  "verdict": "uranium_try2_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Centrus's 96 cascades by 2033 and Westerman purchase missing"
+ },
+ {
+  "verdict": "uranium_try2_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "HALEU deals of Antares, Blykalla and ConverDyn missing"
+ },
+ {
+  "verdict": "uranium_try2_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Cameco and GLE offtake missing"
+ },
+ {
+  "verdict": "uranium_try2_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Oklo's HALEU deal told without Meta's money"
+ },
+ {
+  "verdict": "uranium_try2_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "White Mesa restart and Upper Spring Creek start missing"
+ },
+ {
+  "verdict": "uranium_try2_verdict_b",
+  "held_down": true,
+  "code": "STALE",
+  "about": "Peninsula's row misses the Lance shutdown"
+ },
+ {
+  "verdict": "uranium_try3_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Orano's licence steps missing from the timeline"
+ },
+ {
+  "verdict": "uranium_try3_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "DOE's USD 2.7 billion awards missing from the timeline"
+ },
+ {
+  "verdict": "uranium_try3_verdict_a",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "January 2026 spot price peak missing from the timeline"
+ },
+ {
+  "verdict": "uranium_try3_verdict_a",
+  "held_down": false,
+  "code": "LAW",
+  "about": "No word on a Section 232 or waiver decision"
+ },
+ {
+  "verdict": "uranium_try3_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Twelve-month list covers only June to December 2026"
+ },
+ {
+  "verdict": "uranium_try3_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "General Matter's Hanford lease missing"
+ },
+ {
+  "verdict": "uranium_try3_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Centrus's first centrifuge shipment missing"
+ },
+ {
+  "verdict": "uranium_try3_verdict_b",
+  "held_down": true,
+  "code": "EVENT",
+  "about": "Urenco USA's 700,000 SWU expansion missing from open question 1"
+ },
+ {
+  "verdict": "uranium_try3_verdict_b",
+  "held_down": false,
+  "code": "EVENT",
+  "about": "Oklo's HALEU deal told without Meta's money"
+ },
+ {
+  "verdict": "uranium_try3_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Section 232 proclamation of 14 January 2026 missing"
+ },
+ {
+  "verdict": "uranium_try3_verdict_b",
+  "held_down": false,
+  "code": "LAW",
+  "about": "Opening of Utah uranium lands to claims missing"
+ }
+]
