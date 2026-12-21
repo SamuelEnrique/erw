@@ -185,6 +185,8 @@ full:
   # session 348: the six ISOs' queues by entry year (about 1,500 rows: entered, withdrawn, operating, waiting, MW, withdrawal
   # rate, waits), whole, for the map's Queues tab (in review); under review_hold, its source under sources_hold
   - '^iso_queue_statistics$'
+  # session 30016 (chain 975): what became of the queue requests of each entry year, 1,917 rows; the Thesis Builder reads it
+  - '^queue_outcomes_annual$'
   # session 3984 (chain 279, docs/state/data_requests_ask.md rows 1 and 2): the forecast tool's parameters (768 rows: EIA's
   # overnight cost, JEDI's construction cost and taxable share, the gas defaults) and the ISOs' reserve margin reports
   # (5 rows), whole, so the chat's catalogue lists them and its tools read them; no page reads them: under review_hold

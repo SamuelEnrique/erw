@@ -156,6 +156,7 @@ SECTOR_RULES = [
     (r"^(utility_large_load_rules|utility_large_load_rule_changes|state_large_load_laws|utility_large_load_queue_totals)$", "power;datacenters"),  # session 3937: the large-load research pass  # session 2924: the steps a document states to connect a large load (the registry)
     (r"^iso_reserve_margin_reports$", "power"),  # session 3798: grid operators' reserve margins as their assessments print them (the registry)
     (r"^generator_pipeline_by_grid$", "power"),  # session 2951: EIA-860M's pipeline by grid and its monthly moves (derived)
+    (r"^queue_outcomes_annual$", "power"),  # session 30016 (chain 975): what became of queue requests by entry year (derived)
     (r"^iso_queue_snapshot_summary$", "power"),  # session 2953: the ISO queues summarized from their own snapshots (derived)
     (r"^nuclear_fleet_status$", "power"),  # session 2955: the reactor fleet by reactor and year, and by grid (derived)
     (r"^gas_balance_weekly$", "gas"),  # session 2956: weekly gas storage by region and the monthly U.S. gas balance (derived)
