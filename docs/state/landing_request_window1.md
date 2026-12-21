@@ -1882,3 +1882,9 @@ unchanged.
 | id | branch at head | what |
 |---|---|---|
 | C945-1 | **`wip/c945-review` at f557cf9d8** (written 09:41 UTC, 17 December; cut from origin/main 03c5aa069; the one later commit adds only this row) | Documents only, 13 new files, none changed: five pages under `docs/reviews/` (`review-2026-12-17-start-here.md`, `rulings-2026-12-17.md`, `yearend-shortlist-2026-12-17.md`, `after-freeze-plan-2026-12-17.md`, `thesis-diagnosis-2026-12-17.md`), `docs/state/progress_c945.md` and the seven files of `docs/state/c945/`. No test was run here; `held_public.py --only docs/state/c945`: exit 0, nothing new. No snapshot was taken. The start page links the other four, so land them together. **Landed** (chain 900, 18 December 2026 17:15 UTC, merge `70a695561` of `task/c900-land-45`, run 50342354587; gated on `c0517ed2e`, merged with C940-104 keeping both sections of this file). |
+
+## The Christmas map and large load, from lab-desktop window 3 (chain 980, 21 December)
+
+| id | branch | what |
+|---|---|---|
+| C980-1 | `wip/c980-map-load`, the commit that adds this row | Documents only: `docs/reviews/review-2026-12-21-christmas.md` and its two stills, `docs/state/progress_c980.md` and `docs/state/c980/christmas/`. No site, table or test file, and no test was run. **A fault for window 1, not mended here:** `eia930_region_hourly` writes a region's demand only when every authority of the region has a value, and authorities that only generate never report demand, so `demand_mw` is absent for CAR, NW, SE and SW and nearly absent for MIDW, while coverage says 13 regions |
