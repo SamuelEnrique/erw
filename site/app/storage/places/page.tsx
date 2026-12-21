@@ -68,7 +68,7 @@ export default async function StoragePlaces({ searchParams }: { searchParams: Pr
         title="Batteries in every authority and state"
         crumb={<a href="/storage" className="underline">Battery storage</a>}
         lead={<>Every battery of EIA&apos;s monthly generator inventory, by the balancing authority and the state EIA gives it: what operates, in power and energy, when it started, and what is planned. Any two side by side; the seven grids are among the authorities, as{" "}
-          <a className="underline" href="/storage">the storage page</a> counts them. <Hint words="What is counted" why={F.rule} /></>}
+          <a className="underline" href="/storage">the storage page</a> counts them. What one earns is on <a className="underline" href="/cost-of-power/battery">the battery tab</a>. <Hint words="What is counted" why={F.rule} /></>}
         under={<p className="mt-2 text-xs text-muted" data-license-line="1">License: public (EIA). EIA-860M edition {F.vintage}; file built {F.built.slice(0, 10)}.</p>}
       />
       <form method="get" action="/storage/places#side" className="mb-3 flex flex-wrap items-end gap-3 text-sm [&_label]:max-w-full [&_select]:max-w-full" data-storage-places-form="1">

@@ -58,6 +58,11 @@ export function BatteryForm({ x, internal = false }: { x: Inputs; internal?: boo
             );
           })}
         </ul>
+        {/* session 30011 (row BW11 of the value read): the tab prices one hub a grid; where to build is on three other pages */}
+        <p className="mt-2 text-xs leading-snug text-muted" data-where-links="1">
+          Where in a grid: <Link href="/curtailment/where-when">hubs and zones by hours priced below zero</Link>, <Link href="/congestion">the lines that bind</Link>,{" "}
+          <Link href="/storage/places">batteries already built</Link>.
+        </p>
         {/* session 208: the "Other grids" table is this one line */}
         <p className="mt-2 text-xs leading-snug text-muted" data-other-grids="1">
           The other five grids, in words only: PJM&apos;s prices are licensed and not held; SPP is built and in review; NYISO&apos;s, ISO-NE&apos;s and MISO&apos;s prices are held, not shown

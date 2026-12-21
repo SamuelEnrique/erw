@@ -143,7 +143,7 @@ export default async function WhereWhenPage({ searchParams }: { searchParams: Pr
       <ToolHeader
         title="Where and when power is spare"
         crumb={<a href="/curtailment" className="underline">Curtailment</a>}
-        lead={<>Where and when power went unused or unpaid: the wind and solar energy the grid operators curtailed, by hour of the day and month, and the hours each hub and zone priced below zero, over every year held. Two places can stand side by side. {" "}
+        lead={<>Where and when power went unused or unpaid: the wind and solar energy the grid operators curtailed, by hour of the day and month, and the hours each hub and zone priced below zero, over every year held. Two places can stand side by side. <a className="underline" href="/cost-of-power/battery">What a battery earns</a> is on its own tab.{" "}
           <Hint words="What it does not say" why="The view shows what the operators and the prices recorded. It gives no advice on where to put a load, and it makes no estimate of its own." /></>}
         under={<p className="mt-2 text-xs text-muted" data-license-line="1">License: public. File built {F.built.slice(0, 10)}.</p>}
       />
