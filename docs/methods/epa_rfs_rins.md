@@ -39,7 +39,8 @@ Both tables: `rins_generated` unit `count` (RINs); `batch_volume` unit `gal`, th
 
 ## Reading the source
 
-- No `<stem>_<mon><year>.csv` link on a listing page stops the run.
+- No `<stem>_<mon><year>.csv` link on a listing page stops the run. EPA's names vary (`rindata_oct2026.csv`, `rindata-nov2026.csv`, `rindata_sept2018.csv`): each form is read, and a link of the kind whose month cannot be read stops the run.
+- The newest month of D3 (cellulosic) is far from complete when a file first gives it: September 2026 stood at 16.4 million RINs in the file of October and at 137.1 million in the file of December. November 2026, 22.1 million in the file of December, should be read the same way.
 - A file without its columns (`COLS`) stops the run.
 - Every column but Fuel and Fuel Category must be a whole number (commas allowed), or the run stops. Rows that are empty in every column are passed over.
 - The D codes' names come from the fuel type file (`d_names`): a D code given two names stops the run, and a D code in the monthly file that the fuel type file does not name stops it.
