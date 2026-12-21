@@ -55,6 +55,21 @@ class RegionSums(unittest.TestCase):
         self.assertTrue(out[(out["entity"] == "eia930:CAL") & (out["variable"] == "demand_mw")].empty)
         self.assertEqual(short["demand_mw"], 1)
 
+    def test_a_generation_only_member_is_not_waited_for(self):      # session 30018
+        b = balance({"DUK": 9000, "CPLE": 6000, "YAD": 0}).assign(Region="CAR")
+        b.loc[b["Balancing Authority"] == "YAD", ["Demand (MW)", "Demand (MW) (Adjusted)"]] = float("nan")
+        b["Net Generation (MW)"] = b["Net Generation (MW) (Adjusted)"] = [8000.0, 5000.0, float("nan")]
+        out, short = rh.region_rows(b, "2025_Jul_Dec", None)
+        d = out[out["variable"] == "demand_mw"]
+        self.assertEqual((d["entity"].iloc[0], d["value"].iloc[0], int(d["x_bas"].iloc[0])), ("eia930:CAR", 15000, 2))
+        self.assertTrue(out[out["variable"] == "net_generation_mw"].empty)      # it does file its generation, so that is waited for
+        self.assertEqual((short["demand_mw"], short["net_generation_mw"]), (0, 1))
+
+    def test_an_authority_that_files_demand_is_waited_for_however_long_it_is_silent(self):      # Puget Sound Energy, 2020
+        b = balance({"BPAT": 6000, "PSEI": 0}).assign(Region="NW")
+        b.loc[b["Balancing Authority"] == "PSEI", ["Demand (MW)", "Demand (MW) (Adjusted)"]] = float("nan")
+        self.assertTrue(rh.region_rows(b, "2020_Jul_Dec", None)[0].empty)
+
     def test_a_reported_value_stands_in_where_no_adjusted_is_printed(self):
         b = balance({"CISO": 33243})
         b["Demand (MW) (Adjusted)"] = float("nan")
