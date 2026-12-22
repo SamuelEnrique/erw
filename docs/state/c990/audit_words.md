@@ -73,6 +73,8 @@ before it was taken.
 
 - **The event pages were "not for 4 January" and can open.** The first version took their charts for a breach of a hold. They
   are what your answer of 30 November allows; the figures were wrong to be hidden.
+- **Three more pages** (California's alerts, Conditions, the queue explorer) were put off and need one landing each: rows
+  C990-46 to 48.
 - **Storage was "ready now" and is not:** 16 of its download links refuse a visitor. Six more pages moved for the same cause.
 - **The map** draws a held table's rows (C990-43). The first version missed it.
 - **The demo films** do show their answers. The first version judged them from one still.

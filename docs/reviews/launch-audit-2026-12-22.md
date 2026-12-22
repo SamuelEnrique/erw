@@ -93,6 +93,8 @@ before it was taken.
 
 - **The event pages were "not for 4 January" and can open.** The first version took their charts for a breach of a hold. They
   are what your answer of 30 November allows; the figures were wrong to be hidden.
+- **Three more pages** (California's alerts, Conditions, the queue explorer) were put off and need one landing each: rows
+  C990-46 to 48.
 - **Storage was "ready now" and is not:** 16 of its download links refuse a visitor. Six more pages moved for the same cause.
 - **The map** draws a held table's rows (C990-43). The first version missed it.
 - **The demo films** do show their answers. The first version judged them from one still.
@@ -135,17 +137,17 @@ the rows; the others give the same result with and without the patches. The whol
 | Grid: the network, `/grid?view=network` | Ready with mends | No dot is named, so the picture cannot be read without clicking. |
 | Grid: how clean, `/grid?grid=ercot&view=clean` | Ready with mends | It says "none kg CO2 per MWh used here" where it has no figure. |
 | Grid: exchange, `/grid?grid=ercot&view=exchange` | Ready with mends | Its answer (155 MW net, 0.3 percent of demand) is under controls and caveats. |
-| Flex Alert scorecard, `/grid/caiso/alerts` | Not for 4 January | Its headline, a cut of -503.18 MW, needs decoding and would be quoted wrongly. |
+| Flex Alert scorecard, `/grid/caiso/alerts` | Ready with mends | Its headline, a cut of -503.18 MW, would be quoted wrongly; the finding (we cannot tell) is four paragraphs down. |
 | Demand growth, `/demand` | Ready with mends | It opens on a note about its other two views, before its own answer. |
 | Consumption by sector, `/demand?view=consumption` | Ready with mends | Its 8 download links refuse a visitor. |
 | Where and when power is spare, `/curtailment/where-when` | Ready with mends | On a phone the heat map shows midnight to 9 am, nearly all blank. |
 | Congestion, `/congestion` | Ready with mends | The ranking is of codes (TMP128_29363) with no line name or place. |
-| Grid conditions, `/conditions` | Not for 4 January | It asks whether the grid is tight and three of its measures say "source needed". |
+| Grid conditions, `/conditions` | Ready with mends | It opens on Texas, where most of what tells whether a grid is tight is not held; California's view holds it. |
 | ERW forecast, `/forecast` | Ready with mends | It never says who wins; the tables say 4.93 percent error against the operator's 2.06. |
 | Every state, `/states` | Ready with mends | It shows a visitor a note about a robots file and "session 5304". |
 | Explorer: ERCOT peak premium, `/explore/ercot-peak-premium` | Ready with mends | A second copy of /prices?tab=ercot, with a red "Stale since 12 December" over figures that reach 20 December, and the same refused downloads. |
 | Explorer: demand growth, `/explore/demand-growth` | Ready with mends | A second copy of /demand; on a phone its charts stop at 2022 and 2023. |
-| Explorer: queues, `/explore/interconnection` | Not for 4 January | Its headline is a year the page itself calls badly incomplete, and three of six queues are held. |
+| Explorer: queues, `/explore/interconnection` | Ready with mends | It opens on 2023, a year of 4 positions, "far fewer than the requests made" by its own note. |
 | Map: queues, `/map?tab=queues` | Ready with mends | No total or answer; recent waits rest on one project and are drawn like the rest. |
 | Map: resources, `/map?tab=resources` | Ready with mends | Its 4 download links refuse a visitor. |
 | Queues outside the seven grids, `/queues/places` | Ready with mends | Queue owners are codes (TSGT, CLPT) with no names. |
@@ -203,7 +205,7 @@ the rows; the others give the same result with and without the patches. The whol
 
 **Ready now (5).** Games: the EV; The bill; Problem sets; One stop of the tour; Demos.
 
-**Ready with mends (73).** The rows named are in `docs/state/landing_request_window1.md`, one landing each; those that serve the whole site (C990-3, C990-5) are named only where they decide it.
+**Ready with mends (76).** The rows named are in `docs/state/landing_request_window1.md`, one landing each; those that serve the whole site (C990-3, C990-5) are named only where they decide it.
 
 | Page | Its rows |
 |---|---|
@@ -238,14 +240,17 @@ the rows; the others give the same result with and without the patches. The whol
 | Grid: the network | no row: what it needs is written in its line below, or is a ruling |
 | Grid: how clean | C990-18 |
 | Grid: exchange | no row: what it needs is written in its line below, or is a ruling |
+| Flex Alert scorecard | C990-46, C990-38 |
 | Demand growth | C990-5 |
 | Consumption by sector | C990-26 |
 | Where and when power is spare | C990-3, C990-26 |
 | Congestion | no row: what it needs is written in its line below, or is a ruling |
+| Grid conditions | C990-47 |
 | ERW forecast | C990-19, C990-26 |
 | Every state | C990-20, C990-26 |
 | Explorer: ERCOT peak premium | C990-3, C990-26 |
 | Explorer: demand growth | C990-3, C990-5, C990-26 |
+| Explorer: queues | C990-48 |
 | Map: queues | C990-5 |
 | Map: resources | C990-26 |
 | Queues outside the seven grids | C990-26 |
@@ -281,7 +286,7 @@ the rows; the others give the same result with and without the patches. The whol
 | Demo: datacenter | C990-39 |
 | The in-review page | C990-37 |
 
-**Not for 4 January (25).** Thesis Builder; Datacenters: the tracker; Deals; Start (the reviewer's page); Energy equities; Power contracts; Datacenters: all grids; The shoulder hours; Flex Alert scorecard; Grid conditions; Explorer: queues; Deals: tracker; Deals: companies; Capital flows; Attention; Digest; One day's Digest; Roundup; Data standard; Licenses; A method note; Email; Home, version 2; Draft reports; Severance finder, real leases.
+**Not for 4 January (22).** Thesis Builder; Datacenters: the tracker; Deals; Start (the reviewer's page); Energy equities; Power contracts; Datacenters: all grids; The shoulder hours; Deals: tracker; Deals: companies; Capital flows; Attention; Digest; One day's Digest; Roundup; Data standard; Licenses; A method note; Email; Home, version 2; Draft reports; Severance finder, real leases.
 
 ## How it was read
 
@@ -557,9 +562,9 @@ Ready with mends. Its answer (155 MW net, 0.3 percent of demand) is under contro
 
 ### Flex Alert scorecard, `/grid/caiso/alerts`
 
-Not for 4 January. Its headline, a cut of -503.18 MW, needs decoding and would be quoted wrongly.
+Ready with mends. Its headline, a cut of -503.18 MW, would be quoted wrongly; the finding (we cannot tell) is four paragraphs down.
 
-**Loads:** yes, 0.3 s here; 15,917 px long on a phone. **Values:** 395 checked, all match. **License needed:** 0. **Charts:** mouse 0 of 8, finger 0 of 4. **Thirty seconds:** The topic, not the answer. **Phone:** Three tables cut. **Unfinished or machine-made:** "no price" in nearly every Value cell; a notebook's file name.
+**Loads:** yes, 0.3 s here; 15,917 px long on a phone. **Values:** 395 checked, all match. **License needed:** 0. **Charts:** mouse 0 of 8, finger 0 of 4. **Thirty seconds:** The topic, not the answer. **Phone:** Three tables cut. **Unfinished or machine-made:** "no price" in nearly every Value cell; a notebook's file name. **Rows:** C990-46, C990-38.
 
 ### Demand growth, `/demand`
 
@@ -587,9 +592,9 @@ Ready with mends. The ranking is of codes (TMP128_29363) with no line name or pl
 
 ### Grid conditions, `/conditions`
 
-Not for 4 January. It asks whether the grid is tight and three of its measures say "source needed".
+Ready with mends. It opens on Texas, where most of what tells whether a grid is tight is not held; California's view holds it.
 
-**Loads:** yes, 0.2 s here; 3,345 px long on a phone. **Values:** 1 checked, all match. **License needed:** 12. **Charts:** mouse 2 of 2, finger 2 of 2. **Thirty seconds:** "Mostly tells me what it doesn't have." **Phone:** The hourly chart is a green scribble. **Unfinished or machine-made:** Twelve "license needed"; "when a session reads them".
+**Loads:** yes, 0.2 s here; 3,345 px long on a phone. **Values:** 1 checked, all match. **License needed:** 12. **Charts:** mouse 2 of 2, finger 2 of 2. **Thirty seconds:** "Mostly tells me what it doesn't have." **Phone:** The hourly chart is a green scribble. **Unfinished or machine-made:** Twelve "license needed"; "when a session reads them". **Rows:** C990-47.
 
 ### ERW forecast, `/forecast`
 
@@ -617,9 +622,9 @@ Ready with mends. A second copy of /demand; on a phone its charts stop at 2022 a
 
 ### Explorer: queues, `/explore/interconnection`
 
-Not for 4 January. Its headline is a year the page itself calls badly incomplete, and three of six queues are held.
+Ready with mends. It opens on 2023, a year of 4 positions, "far fewer than the requests made" by its own note.
 
-**Loads:** yes, 0.3 s here; 5,232 px long on a phone. **Values:** 1 checked, all match. **License needed:** 6. **Charts:** mouse 3 of 3, finger 3 of 3. **Thirty seconds:** The first box "read like an error". **Phone:** Bar labels collide. **Unfinished or machine-made:** "The table's header says it was built at".
+**Loads:** yes, 0.3 s here; 5,232 px long on a phone. **Values:** 1 checked, all match. **License needed:** 6. **Charts:** mouse 3 of 3, finger 3 of 3. **Thirty seconds:** The first box "read like an error". **Phone:** Bar labels collide. **Unfinished or machine-made:** "The table's header says it was built at". **Rows:** C990-48.
 
 ### Map: queues, `/map?tab=queues`
 
