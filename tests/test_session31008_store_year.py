@@ -1172,6 +1172,18 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertTrue(EL.why_is_title({"title": title, "why": "The Department of Energy makes USD 99 million available to 21 geothermal projects across the country."}))
         self.assertFalse(EL.why_is_title({"title": title, "why": "It pays for wells hotter than 375 degrees, and the awards are still to be negotiated."}))
 
+    def test_a_rewritten_event_takes_the_place_of_the_old_one(self):
+        import fill as FL
+        old = {"date": "2026-08-19", "what": "Sage Geosystems announced that it had placed its SMECI facility in service, and that this validated key elements of its approach."}
+        year = {"events": [{"date": "2026-08-19", "what": "Another thing happened on that day in Texas."}, old]}
+        new = "Sage Geosystems announced that it had placed in service its facility at San Miguel Electric Cooperative (SMECI), and that this validated key elements of its approach."
+        for gap in ("2026-08-19 Sage Geosystems announced that it had placed its", "Sage Geosystems announced that it had placed its"):
+            self.assertIs(FL.pointed_at({"date": "2026-08-19", "what": new, "gap": gap}, year), old)
+        self.assertIsNone(FL.pointed_at({"date": "2026-08-19", "what": new, "gap": "2026-08-18 Sage Geosystems announced that it had placed its"}, year))
+        self.assertIn("names no event", FL.told_twice({"events": [{"date": "2026-08-19", "what": new, "gap": "2026-08-19 Sage placed"}]}, year)[0])
+        self.assertIn("tells it already", FL.told_twice({"events": [{"date": "2026-08-19", "what": new, "gap": ""}]}, year)[0])
+        self.assertEqual(FL.told_twice({"events": [{"date": "2026-08-20", "what": "Sage began drilling a new well in Nevada.", "gap": ""}]}, year), [])
+
     def test_an_owner_is_told_once(self):
         row = {"role": "", "owner": "Its employees: more than 1,400 are shareholders", "owner_as": "owner", "newer": True}
         said = SR._value(row, "Ships US crude to Europe and Asia, and was awarded barrels of the reserve. Owned by more than 1,400 of its employees.")

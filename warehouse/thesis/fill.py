@@ -328,6 +328,40 @@ def _first_hand(x, day, marked, **more):
                  "checked": marked}, **more)
 
 
+def pointed_at(e, year):
+    """The store's event a fill's event writes again, or None: the one its `gap` names by its first words, with or without the date
+    before them (geothermal, 22 December: "2026-08-19 Sage Geosystems announced" met no line, and the event stood twice), or the one of
+    the same day that begins alike."""
+    events, gap = year.get("events") or [], str(e.get("gap") or "").strip()
+    day = re.match(r"(20\d\d-\d\d(?:-\d\d)?)[:,]?\s+", gap)
+    words_ = gap[day.end():] if day else gap
+    if words_:
+        for o in events:
+            if str(o["what"]).startswith(words_[:60]) and (not day or str(o["date"]) == day.group(1)):
+                return o
+    return next((o for o in events if o["date"] == e.get("date") and o["what"].lower()[:60] == str(e.get("what") or "").lower()[:60]), None)
+
+
+def told_twice(fill, year):
+    """What would stand twice in the store: an event whose `gap` names no line of it, and a new one that a line of the same day tells in
+    nearly the same words."""
+    out, bag = [], lambda t: set(re.findall(r"[a-z0-9.]{3,}", str(t).lower()))
+    for e in fill.get("events") or []:
+        if pointed_at(e, year):
+            continue
+        w = f"event {e.get('date')} {' '.join(str(e.get('what') or '').split()[:7])}"
+        if e.get("gap"):
+            out.append(f"{w}: its gap names no event of the store: {str(e['gap'])[:80]!r}")
+            continue
+        mine = bag(e.get("what"))
+        for o in year.get("events") or []:
+            his = bag(o["what"])
+            if o["date"] == e.get("date") and mine and his and len(mine & his) / min(len(mine), len(his)) >= 0.85:
+                out.append(f"{w}: the store tells it already; point at it with gap: {o['what'][:80]!r}")
+                break
+    return out
+
+
 def merge(fill, marks, comp=None, year=None, today=None):
     """The lists with every cell the second reader marked right, and what was not kept. A cell a list already holds
     from a held report is replaced by a first-hand one; a cell marked wrong or not found never enters, and where the
@@ -407,9 +441,7 @@ def merge(fill, marks, comp=None, year=None, today=None):
                     "built_from": ["primary pages, each named in its line"], "events": [], "leads": [], "left_out": [], "passes": [], "gaps": []}
     year["built"] = today
     for i, e in enumerate(fill.get("events") or [], 1):
-        old = next((o for o in year["events"] if e.get("gap") and str(o["what"]).startswith(e["gap"][:60])), None) if e.get("gap") else None
-        if old is None:      # an event the store holds already, filled again (its state looked up once more): one line, not two
-            old = next((o for o in year["events"] if o["date"] == e.get("date") and o["what"].lower()[:60] == str(e.get("what") or "").lower()[:60]), None)
+        old = pointed_at(e, year)
         ok = right(f"e{i}", claims.get(f"e{i}", "")) if e.get("url") else None
         if ok is None and old is None:
             continue
@@ -556,7 +588,8 @@ def main(argv=None):
         print(f"the fill is not JSON: {exc}")
         return 2
     if a.command == "check":
-        errors = check(fill)
+        held_ = os.path.join(STORE_E, f"{fill.get('key')}.json")
+        errors = check(fill) + (told_twice(fill, json.load(open(held_, encoding="utf-8"))) if os.path.exists(held_) else [])
         print("\n".join(errors) or f"clean: {len(cells(fill))} cells, every passage stands in its page")
         return 1 if errors else 0
     if a.command == "sheet":
