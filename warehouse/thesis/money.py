@@ -344,7 +344,7 @@ def by_rule(capital, players=None, looked="", texts_of=None, today=None, log=Non
         if kinds == [OLDER]:
             line = "No money of the twelve months was found: every sum below is older."
         else:
-            line = f"No {'wholly ' if 'part refinancing' in kinds else ''}new money of the twelve months was found: the sums below are {_list([_PLURAL.get(k, k) for k in kinds])}."
+            line = f"No {'wholly ' if 'part refinancing' in kinds else ''}new money of the twelve months was found: the {'sums' if any(usd(x.get('amount')) for x in rounds) else 'deals'} below are {_list([_PLURAL.get(k, k) for k in kinds])}."
         did("lead sentence written", line, "no row is new money of the twelve months and the lead did not say so")
         sents.insert(0, line)
         named.insert(0, [])

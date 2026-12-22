@@ -1633,7 +1633,7 @@ def page_title(title, text, what=""):
     return words or title
 
 
-def register(r, store, today=None, pages=None):
+def register(r, store, today=None, pages=None, older=False):
     """The store's events as this run's sources: each page is a source of the run with its passages (a blocked host as
     the list stands today is not carried, and an event left with no primary page is not offered). Returns the events
     offered: [{date, what, kind, rank, ids}]. With pages ({url: text}, load_pages), a page whose dateline is the event's
@@ -1643,7 +1643,12 @@ def register(r, store, today=None, pages=None):
     # chain 975: a list a second reader went through offers only the events whose page he marked right
     read_ = any(s.get("checked") for e in store.get("events") or [] for s in e.get("sources") or [])
     for e in store.get("events") or []:
-        if not in_span(e["date"], today) or (read_ and not any(s.get("checked") for s in e.get("sources") or [])):
+        # chain 975 (both uranium readers: "once the waivers end" with no date, while the store held the Act of 2024 that ends
+        # them; pellets: Drax's contract of November 2025, the EU's new start of 19 December 2025): with older=True, the
+        # checked events of the first rank from before the span, which still govern the market
+        if older and (in_span(e["date"], today) or int(e.get("rank") or 3) != 1 or not (e.get("state") or {}).get("checked")):
+            continue
+        if (not older and not in_span(e["date"], today)) or (read_ and not any(s.get("checked") for s in e.get("sources") or [])):
             continue
         what = re.sub(r"\b([Dd])ata (center)", r"\1ata\2", place_only(e["what"], e.get("parties", "")))      # chain 975: the house's spelling
         # chain 905 (time to connect try 3: "PJM Interconnection's Cycle 1 interconnection review", a name's number, kept
@@ -1677,6 +1682,7 @@ def register(r, store, today=None, pages=None):
                 passages = (s.get("passages") or [None]) + ([said] if said else [])
             title_ = page_title(s.get("title", ""), (pages or {}).get(s["url"], ""), what)      # chain 930
             for passage in passages:
+                passage = re.sub(r"\bc\.(\d[\d.]*)(Mt|bn|m|GW|MW|TWh)\b", r"c. \1 \2", passage) if passage else passage      # "c.3Mt" read as no 3 (pellets try 3)
                 sid = r.source(s["url"], title_, s.get("page_age", ""), passage)
             if sid:
                 r.sources[s["url"]]["retrieved"] = s.get("retrieved") or r.sources[s["url"]]["retrieved"]

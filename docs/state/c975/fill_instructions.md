@@ -67,3 +67,6 @@ Reply in at most fifteen lines: how many cells are filled, what was not found, a
 
 Several agents work at once and share one scratchpad. Name every scratch file with your own key first
 (`uranium_events_urls.txt`), never `r.sh` or `out`, and never remove a file or folder you did not make.
+
+Never start Python on an empty here-document (`python - <<E` with nothing in it): it does not end, and holds a processor. Put a script
+in a file of your own and run that with `$PY`.

@@ -1,0 +1,9 @@
+{"by": "second reader, lng v3", "day": "2026-12-22",
+ "marks": {
+  "c1.round": {"mark": "wrong", "why": "The page holds the USD 500 million led by HPS for Texas LNG on 13 July 2026, but not that it is the latest: on 30 September 2026 Glenfarne itself announced a USD 50 billion-plus South Korean investment in Alaska LNG, of which it owns 75% (structure still to be finalized; https://alaska-lng.com/wp-content/uploads/2026/09/2026-09-30-Glenfarne-Commerce-Press-Release-vf-web.pdf)."},
+  "p1": {"mark": "wrong", "why": "The letter gives these shares, from deals closed in September and October 2025, but the partners changed later: ADNOC's XRG completed the purchase of an additional equity interest in Trains 4 and 5 (reported 2 July 2026, https://lngprime.com/americas/adnocs-xrg-boosts-stake-in-nextdecades-rio-grande-lng/190895/), and the cell shows ADNOC only in Trains 1 to 3; it also leaves out NextDecade's own interest in Trains 1 to 3 (up to about 20.8% of distributions, 10-Q of 28 October 2026)."},
+  "e1": {"mark": "right", "why": ""},
+  "e1.state": {"mark": "right", "why": ""},
+  "e2.state": {"mark": "right", "why": ""},
+  "e3.state": {"mark": "right", "why": ""}
+ }}

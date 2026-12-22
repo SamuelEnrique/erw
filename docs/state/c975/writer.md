@@ -23,3 +23,6 @@ Rules:
 Your reply, at most twelve lines: the report's path; every place where the tool itself let the writer down, with the exact
 words: material that was missing, wrong, doubled or unclear; a rule that could not be kept; and in the finished report, any
 line the assembly dropped, changed for the worse or left empty. That list is what I mend.
+
+Never start Python on an empty here-document (`python - <<E` with nothing in it): it does not end, and holds a processor. Put a script
+in a file of your own and run that with `$PY`.

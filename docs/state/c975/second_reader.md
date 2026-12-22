@@ -38,3 +38,6 @@ The marks file:
 
 Every id of the sheet has a mark, and every mark that is not `right` says why in one sentence, with what the page does
 say. Reply in at most ten lines: the counts, and the wrong ones with the reason.
+
+Never start Python on an empty here-document (`python - <<E` with nothing in it): it does not end, and holds a processor. Put a script
+in a file of your own and run that with `$PY`.

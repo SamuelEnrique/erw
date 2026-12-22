@@ -1801,7 +1801,9 @@ def lead_of_rows(rounds, log):
     # money that replaces money, or a price paid later, leads nothing (RNG rehearsal: Aemetis Biogas' amended units)
     old_ = re.compile(r"\b(?:refinanc\w*|amend\w*|redemption|redeem\w*|repurchase|repay\w*|extension|extended)\b", re.I)
     other = [x for x in dated if x not in public and x not in private and (not old_.search(str(x["kind"])) or re.search(r"\bpart(?:ly)?\b", str(x["kind"]), re.I))]
-    said = [y for y in (of(private, "private round"), of(public, "public award or loan") or of([x for x in waits if payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}")], "public commitment, with no money received yet,"), of(other, "other deal" if private or public else "deal")) if y]
+    reduced = [x for x in dated if x not in public and payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}") and re.search(r"\b(?:reduced|cut)\b", str(x["kind"]), re.I)]
+    cut_ = of(reduced, "public commitment, which was cut in the year,") if reduced and not public else None      # both EV readers: a guarantee of USD 750 million under a lead of USD 150 million
+    said = [y for y in (of(private, "private round"), of(public, "public award or loan") or cut_ or of([x for x in waits if payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}")], "public commitment, with no money received yet,"), of(other, "other deal" if private or public else "deal")) if y]
     if not said:
         return None
     ids = list(dict.fromkeys(i for _, x in said for i in x["sources"][:2]))
@@ -2004,11 +2006,15 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         log(f"  the year's events: {len(offered)} of the store's {len(ev_store.get('events') or [])} offered (rank 1: {sum(1 for e in offered if e['rank'] == 1)}); "
             f"store {os.path.relpath(events_from, ROOT) if os.path.isabs(events_from) else events_from}")
     r.year_events = offered
+    r.older_events = ev.register(r, ev_store, today, pages=_STAGE_PAGES, older=True) if store_events and events_from == store_events else []
+    if r.older_events:
+        block += "\n\nFrom before the twelve months, checked, and still in force or running (never an event of the year; the report tells a law of these under Policy):\n" + "\n".join(
+            f"- {e['date']}: {sy_.plain(e['what'])} {sy_.stands(e)} [{', '.join(e['ids'])}]" for e in r.older_events)
     n_events = max(12, min(28, sum(1 for y in offered if y.get("rank") == 1)))      # chain 975
     comp_block, r.store_rows = st_.notes(r, store_list) if store_list else ("", [])
     r.store_key = str((store_list or {}).get("key") or "")
     st_.newest(r.store_rows, offered, tb.corp_keys)
-    figs_ = st_.figures(r.store_key, offered, {x["id"] for x in r.sources.values() if x.get("checked")})
+    figs_ = st_.figures(r.store_key, offered + r.older_events, {x["id"] for x in r.sources.values() if x.get("checked")})
     if figs_:
         comp_block += ("\n\nThe niche's key figures, checked, which the report prints under Timing. A risk, a trend or an open question that turns on one of them gives it, "
                        "and nothing given here is called unknown:\n" + "\n".join(f"- {x['text']} [{', '.join(x['sources'])}]" for x in figs_))
@@ -5553,7 +5559,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     # chain 975 (the nine writers of the second try): with a checked store the list is the store's own lines, each once
     owned = getattr(r, "store_rows", None) and sy_.lines(getattr(r, "year_events", None) or [], {x["id"] for x in r.sources.values() if x.get("checked")},
                                                          today - dt.timedelta(days=365)) or []
-    figs_ = st_.figures(getattr(r, "store_key", ""), getattr(r, "year_events", None) or [], {x["id"] for x in r.sources.values() if x.get("checked")}) if owned else []
+    figs_ = st_.figures(getattr(r, "store_key", ""), (getattr(r, "year_events", None) or []) + (getattr(r, "older_events", None) or []), {x["id"] for x in r.sources.values() if x.get("checked")}) if owned else []
     if figs_:
         owned = [x for x in owned if not any(x["ev"] is f_["ev"] for f_ in figs_)]
         log(f"    timing: the niche's {len(figs_)} key figures of the checked store are its evidence, and not again in the year's list")
@@ -5801,7 +5807,15 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
                     weighty.add((x["date"], x["text"]["text"]))
     if owned:
         fact_ = policy.get("fact")
+        # the laws from before the span that still govern it, told under Policy with their own day and never in the year's list;
+        # a law of the span's first days, which the month brought in and the day left out, among them
+        first_ = today - dt.timedelta(days=365)
+        old_ = [x for x in sy_.lines((getattr(r, "older_events", None) or []) + [y for y in getattr(r, "year_events", None) or [] if y["date"] < first_.isoformat() and len(y["date"]) == 10],
+                                     {x["id"] for x in r.sources.values() if x.get("checked")}, dt.date(2000, 1, 1), most_rank=1)
+                if x["date"] < first_.isoformat()[:len(x["date"])] and sy_.is_policy(x["ev"], x["what"]) and not any(x["ev"] is f_["ev"] for f_ in figs_)]
+        changed.extend({"date": x["date"], "text": {"text": x["what"], "sources": x["sources"]}, "ev": x["ev"]} for x in old_)
         policy["actions"], changed[:] = sy_.policy(changed, policy["actions"], clean(str(fact_.get("text") if isinstance(fact_, dict) else fact_ or "")), by_src, log)
+        changed[:] = [x for x in changed if not any(x.get("ev") is y["ev"] for y in old_)]
         # EV try 3: the end of the section 30C credit in the paragraph, and again as the action of the same law and day
         said_ = clean(str(fact_.get("text") if isinstance(fact_, dict) else fact_ or ""))
         marks_ = set(re.findall(r"Public Law \d+-\d+|H\.R\. ?\d+|Order (?:No\. )?\d+", said_))
@@ -6536,6 +6550,8 @@ def gone_named(fact, log, rounds=None):
     private rounds found are VoltaGrid's USD 1 billion investment" over a table whose VoltaGrid row no source dated): nor
     one that names a company whose Capital row was left out and that has no other row."""
     held = {k for x in rounds or [] for k in tb.corp_keys(x["company"])}
+    # chain 975 (pellets try 3: Albioma, a buyer in the table, had no row under Companies, and the lead's sentence went)
+    held |= {k for x in rounds or [] if isinstance(x.get("investors"), str) for n_ in re.split(r",| and |;|\(", x["investors"]) if n_.strip() for k in tb.corp_keys(n_)}
     gone = list(_SCOPE_GONE) + [g for g in _ROWS_GONE if not tb.corp_keys(g) & held]
     if not gone or not isinstance(fact, dict) or not fact.get("text"):
         return fact

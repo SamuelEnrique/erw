@@ -46,3 +46,6 @@ are named in `warehouse/thesis/lists/store/figures.json`. When the readers miss 
 not the latest its page gives, write it as an event with its day, the latest value, the one a year before when the page has it,
 and what it counts, in one or two sentences. In your reply name the events, old and new, that should be the niche's key
 figures, in the order an investor would read them.
+
+Never start Python on an empty here-document (`python - <<E` with nothing in it): it does not end, and holds a processor. Put a script
+in a file of your own and run that with `$PY`.

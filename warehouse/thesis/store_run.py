@@ -377,7 +377,7 @@ def tell_later(trends, later, events, checked_ids, log):
             said = (f"{x['publisher']}'s report of {sy.in_words(e['date'])} puts {sy.in_words(x['period'])} at {x['words']}, {abs(by) * 100:.1f}% {'above' if by > 0 else 'below'} {sy.in_words(ago)}"
                     + (", its tonnage rounded." if x.get("rounded") else "."))
         given = re.search(r"\d{1,3}(?:,\d{3})+", e["what"])      # EV try 3: the figure the writer had set in the Fact, told again beside another count of the year before
-        if said[:60] not in t["fact"]["text"] and not (x.get("dated") and given and given.group(0) in t["fact"]["text"]):
+        if said[:60] not in t["fact"]["text"] and not (x.get("dated") and given and given.group(0) in t["fact"]["text"]) and not (x.get("words") and x["words"] in t["fact"]["text"]):
             t["fact"] = {**t["fact"], "text": t["fact"]["text"].rstrip() + " " + said, "sources": list(dict.fromkeys([*t["fact"]["sources"], *e["ids"]]))}
             t["sources"] = t["fact"]["sources"]
         if x.get("title"):

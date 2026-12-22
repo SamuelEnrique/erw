@@ -67,3 +67,6 @@ source one a careful investor would not trust?
 - A share by the year a request entered a queue, or a table that ends some years back by its publisher's design, is not
   stale for that reason alone; say so only if the report hides it.
 - Name any scratch file after your own report and letter ("KEY_a_"), outside the repository's tracked folders. Never use rm with a wildcard. No commit, no push.
+
+Never start Python on an empty here-document (`python - <<E` with nothing in it): it does not end, and holds a processor. Put a script
+in a file of your own and run that with `$PY`.

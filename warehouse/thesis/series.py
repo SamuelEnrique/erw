@@ -413,6 +413,14 @@ TITLE_WORDS.update({
     # chain 930 (C12): drawn when the monthly capacity stands level
     ("eia_capacity_factors_annual", "eia_epa_cf:geothermal:all", "time_adjusted_capacity"): "US geothermal capacity in operation (the year's monthly average, EIA)",
 })
+# chain 975 (session 31012, the crude oil export niche): US exports of crude oil a month, and where they went. The table of
+# destinations holds nine products and about 200 places; the crude oil sent to these seven countries alone is offered (EIA's
+# destination codes; EPC0 is crude oil). EIA lists no record for a month without a shipment (China since March 2025): the
+# series then has no value for that month, which is not written as a zero
+_CRUDE_TO = {"NNL": "the Netherlands", "NKS": "South Korea", "NJA": "Japan", "NIN": "India", "NUK": "the United Kingdom", "NCH": "China", "NCA": "Canada"}
+TITLE_WORDS[("eia_petroleum_snd_monthly", "eia_petroleum_snd:MCREXUS2", "exports_per_day")] = "US exports of crude oil, monthly (EIA)"
+for _c, _n in _CRUDE_TO.items():
+    TITLE_WORDS[("eia_petroleum_exports_by_destination", f"eia_petroleum_exports:NUS-{_c}:EPC0", "exports_per_day")] = f"US crude oil exported to {_n}, monthly (EIA)"
 # chain 825 (both verdicts on nuclear try 2, 6 and 6 of 10: "none of the charts measures the niche ... such as the NRC's
 # approved uprates by year"): series computed from an events table of the warehouse, each from its rows as they stand.
 # The NRC's list of approved power uprates (nrc_license_actions, read 23 October 2026) holds every approval to date; the
@@ -538,6 +546,10 @@ DERIVED_OK = {
     # chain 975 (session 31010): a source table, named here so that it is offered before the coverage file names it
     # (docs/methods/eia_biofuels_supply.md)
     "eia_biofuels_supply_monthly": {"biofuels_plant_net_production": "fuel made at US biofuels plants in the month", "imports": "US imports in the month"},
+    # chain 975 (session 31012): two source tables of more places than the catalog takes whole (warehouse_catalog's 40),
+    # offered for the crude oil exports named in ENTITY_ONLY and nothing else
+    "eia_petroleum_snd_monthly": {"exports_per_day": "US exports per day in the month"},
+    "eia_petroleum_exports_by_destination": {"exports_per_day": "US exports per day in the month"},
 }
 # chain 975 (session 31010): a unit's code in a table, and the words a report prints for it (the same figure)
 UNIT_WORDS = {"kbbl": "thousand barrels"}
@@ -554,7 +566,9 @@ SETTLED_TO = {"queue_outcomes_annual": 2018}
 FULL_YEARS_ONLY.add("epa_rfs_fuel_annual")      # EPA's credit year in progress is part of a year
 LAST_WHOLE = {"lbnl_tracking_the_sun": 2023}
 # chain 905: a derived table offered for some of its entities only
-ENTITY_ONLY = {"ercot_storage_dam_awards_monthly": {"ercot:esr_fleet"}}
+ENTITY_ONLY = {"ercot_storage_dam_awards_monthly": {"ercot:esr_fleet"},
+               "eia_petroleum_snd_monthly": {"eia_petroleum_snd:MCREXUS2"},      # chain 975 (session 31012): crude oil alone
+               "eia_petroleum_exports_by_destination": {f"eia_petroleum_exports:NUS-{c}:EPC0" for c in _CRUDE_TO}}
 FULL_YEARS_ONLY.add("iso_queue_snapshot_summary")      # the queues' snapshots of October 2026 hold part of 2026
 # chain 905 (storage try 1, run 402deb: "USD 50 per MW in September 2026, down 90%", a month of which the table held two
 # days): a table whose monthly sums count the days it held is drawn for whole months only, by its own day counts
