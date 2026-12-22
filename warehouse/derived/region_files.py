@@ -413,7 +413,22 @@ def events_list():
     return out
 
 
-def event_doc(e, region_series, pair_series):
+def screened_region(keys):
+    """Session 30030 (row C990-32): a region's hourly series with the hours that did not happen left out
+    (docs/methods/impossible_hours.md), as demand_doc leaves them out: demand and net generation each by the rule, and
+    generation by source at the hours the region's net generation fails it. Returns the series and {variable: hours left
+    out}. The event files were built from the values as printed, so a page named an impossible hour as a region's peak."""
+    out, left = dict(keys), {}
+    for k in ("demand_mw", "net_generation_mw"):
+        full = hourly_index(keys[k])
+        used = dg.screened(full)
+        out[k] = used
+        left[k] = full.index[(full.notna() & used.reindex(full.index).isna()).to_numpy()]
+    out["gen"] = {s_: v.where(~v.index.isin(left["net_generation_mw"])) for s_, v in keys["gen"].items()}
+    return out, left
+
+
+def event_doc(e, region_series, pair_series, left_out=None):
     """region_series: {region: {key: hourly Series}}; pair_series: {pair: Series}. The window runs from the first day's
     midnight in Eastern time to the last day's midnight after, in Pacific time, so every region's local days are in it."""
     start = pd.Timestamp(e["start"], tz="America/New_York").tz_convert("UTC")
@@ -437,6 +452,9 @@ def event_doc(e, region_series, pair_series):
     def arr(v):
         return [None if (v_ is None or (isinstance(v_, float) and np.isnan(v_))) else int(round(float(v_))) for v_ in v]
     regions = {}
+    read_hours = hours.union(pd.DatetimeIndex(np.concatenate([sh.to_numpy() for sh in shifts]), tz="UTC")) if shifts else hours
+    left = [{"region": r, "variable": k, "ts_utc": ip.utc_iso(t)} for r, by in sorted((left_out or {}).items())
+            for k, ix in by.items() for t in ix[ix.isin(read_hours)]]
     for r, keys in region_series.items():
         d = {}
         for k in ("demand_mw", "net_generation_mw", "net_imports_mw"):
@@ -460,7 +478,9 @@ def event_doc(e, region_series, pair_series):
             "event": e["event"], "title": e["title"], "start": e["start"], "end": e["end"],
             "baseline": e["baseline"], "baseline_offsets_days": offsets,
             "window": "from the first day's midnight, Eastern time, to the midnight after the last day, Pacific time",
-            "hours": {"start": ip.utc_iso(hours[0]), "step_hours": 1, "n": len(hours)}, "regions": regions, "pairs": pairs}
+            "hours": {"start": ip.utc_iso(hours[0]), "step_hours": 1, "n": len(hours)}, "regions": regions, "pairs": pairs,
+            # session 30030: the hours of the event and of its baseline days left out as impossible, each a blank above
+            "left_out": left, "left_out_rule": "docs/methods/impossible_hours.md"}
 
 
 # ------------------------------------------------------------------------------------------------ main
@@ -595,18 +615,18 @@ def main(argv=None):
                 sizes[f"trade/{r.lower()}.json"] = write(site, f"trade/{r.lower()}.json", doc)
         print(f"{now()} trade", flush=True)
     if "events" in parts:
-        rs = {}
+        rs, left_out = {}, {}
         for r in regions:
-            rs[r] = {"demand_mw": demand_of[r], "net_generation_mw": series(reg, f"eia930:{r}", "net_generation_mw"),
+            rs[r], left_out[r] = screened_region({"demand_mw": demand_of[r], "net_generation_mw": series(reg, f"eia930:{r}", "net_generation_mw"),
                      "net_imports_mw": -series(reg, f"eia930:{r}", "total_interchange_mw"),
-                     "gen": {s: series(fuel, f"eia930:{r}", f"net_generation_{s}_mw") for s in SOURCES}}
+                     "gen": {s: series(fuel, f"eia930:{r}", f"net_generation_{s}_mw") for s in SOURCES}})
         ps = {}
         for ent, g in pairs.groupby("entity"):
             ix = pd.DatetimeIndex(g["ts"])
             ps[ent.split(":")[1]] = tuple(pd.Series(g[c].to_numpy(dtype=float), index=ix).sort_index()
                                           for c in ("value", "x_first_report", "x_second_report"))
         for e in events_list():
-            sizes[f"events/{e['event']}.json"] = write(site, f"events/{e['event']}.json", event_doc(e, rs, ps))
+            sizes[f"events/{e['event']}.json"] = write(site, f"events/{e['event']}.json", event_doc(e, rs, ps, left_out))
         print(f"{now()} events", flush=True)
     for k, v in sorted(sizes.items()):
         print(f"  {k}: {v:,} bytes")
