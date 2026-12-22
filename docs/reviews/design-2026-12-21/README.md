@@ -155,6 +155,38 @@ Figures: the page's own hourly files, `site/data/datacenter/`, through `docs/sta
 
 Left open: on a phone A's year bars are 24 px wide, under the 44 px used elsewhere; the year list in the sentence makes the same choice at full size.
 
+## Batteries, two directions (session 33006)
+
+What the audit found on today's page: it gives USD 80.40 per kW, debt covered 2.58 times and an NPV of USD -58.39 million, and never says in a sentence whether the battery is worth building. The answer is two screens down on a phone. Whether the page opens at all is still Samuel's word (the audit's item 1); these are drawings either way.
+
+| | A, "Is it worth building?" | B, "Paid to wait, paid to work" |
+|---|---|---|
+| First screen | The verdict, yes or no, then what it earned and what it would need | How many cents of each dollar came from standing by |
+| The motion is | The owners' cash, year by year: building digs a hole and each year fills some of it | The share paid for waiting, twelve months at a time, draining from 81 cents to 33 |
+| Pictures | [1280](bat-a_1280.png), [390](bat-a_390.png), [film](bat-a.mp4) | [1280](bat-b_1280.png), [390](bat-b_390.png), [film](bat-b.mp4) |
+| Strong at | The question a lender or a council asks; "every year pays like 2023" shows why people still build them | The market's story since 2018 in one picture |
+| Weak at | The verdict rests on Lazard's midpoint cost and a 12 percent return, and both are printed under the chart | It does not say whether the battery pays |
+
+**Recommendation: A.** It says the thing today's page leaves the reader to work out: covering the debt 2.58 times is not the same as paying off. A 4-hour battery in Texas would need about USD 195 a kW and earned 80.
+
+Figures: the page's own download (`/cost-of-power/battery/months.csv`) through `docs/state/c985/tools/design_earn_data.py`, and the page's own arithmetic (`site/lib/battery/finance.ts`), which gives back 80.40, 33 percent, 2.58 and -58.39 exactly. The USD 195.36 is new: it is the income at which that same arithmetic gives an NPV of zero. Both pages say that the model knew every price in advance, and that it took 5.71 times the reserve income ERCOT's storage was awarded from January to August 2026.
+
+## Generators, two directions (session 33007)
+
+What the audit found on today's page: solar's USD 58.54 per kW and debt covered 0.65 times are there, among many other figures, and the revenue chart stops at 2022 on a phone.
+
+| | A, "What the sun is worth" | B, "Which plant pays its way?" |
+|---|---|---|
+| First screen | Cents a plant was paid for every dollar of the average price | Six plants, solar and wind on three grids, against one line |
+| The motion is | The months: solar in Texas went from 134 cents in the year to June 2019 to 71 in the year to October 2026 | Twelve months of income adding up toward the debt and the upkeep |
+| Pictures | [1280](gen-a_1280.png), [390](gen-a_390.png), [film](gen-a.mp4) | [1280](gen-b_1280.png), [390](gen-b_390.png), [film](gen-b.mp4) |
+| Strong at | The one idea a newcomer needs: a plant is paid the price of its own hours | A verdict at a glance, comparable across grids: one of six pays |
+| Weak at | It is a share, so it says nothing of cost | The one that passes, solar on SPP, rests on a small fleet and 26 months of prices, and the page says so |
+
+**Recommendation: B as the page's opening, A as the first chart under it.** B answers "should I build one here?"; A explains why the answer is mostly no.
+
+Figures: the page's own download (`/cost-of-power/seller/months.csv`) for each grid and plant, through the same tool. USD 58.54 and 0.65 match today's page. Two others are a choice: the drawing has solar's price at USD 23.06 per MWh and the average at 32.41, today's headline says 23.22 and 32.49 for the same twelve months. Both pairs are already on today's page, which explains them: the headline weighs hours by the whole fleet's generation, the drawing by output per MW built (`docs/methods/generator_earns_algorithm.md`, edge cases 7 and 8). For solar on SPP the two weighings differ by 5.5 percent in that note, more than elsewhere.
+
 ## What was checked on every page
 
 - Stillness with "reduce motion" asked for, a name and a size for every control, one h1, no text under 12 px, no sideways scroll, at 1280 and 390 px:
