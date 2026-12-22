@@ -2,7 +2,7 @@
 
 **NOT YET. Score 6 out of 10 for "I would forward this to a partner".**
 
-Method: the report read end to end; five web searches ran before the shared allowance was refused, twice; after that, pages were opened directly with the page reader (SEC filings, SEIA, company sites, PR Newswire, trade press). What was not reached is marked so.
+Method: the report read end to end; four web searches ran, the rest were refused (shared allowance spent); after that, pages were opened directly with the page reader (SEC filings, SEIA, company sites, PR Newswire, trade press). What was not reached is marked so.
 
 ## 1. The seven bar lines
 

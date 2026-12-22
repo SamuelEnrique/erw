@@ -2,7 +2,7 @@
 
 **NOT YET. Score 6 out of 10.**
 
-How this was checked: web search was refused (its shared allowance was spent), so I opened about 45 pages directly with the page reader: SEC filings, company sites, SEIA, EnergySage, Berkeley Lab, courts, state sites and Solar Power World's residential list for June to December 2026. pv-magazine-usa.com refuses automated readers by name and was not read. "Could not verify" below means I did not open a page that settles the row; it does not mean I doubt it.
+How this was checked: web search was refused (its shared allowance was spent), so I opened about 60 pages directly with the page reader: SEC filings, company sites, SEIA, EnergySage, Berkeley Lab, courts, state sites and Solar Power World's residential list for June to December 2026. pv-magazine-usa.com refuses automated readers by name and was not read. "Could not verify" below means I did not open a page that settles the row; it does not mean I doubt it.
 
 ## The seven bar lines
 
@@ -25,7 +25,7 @@ How this was checked: web search was refused (its shared allowance was spent), s
 
 2. **The headline of the Capital section is not a home solar round.**
    - Words: "The largest private round below with its amount stated in dollars is Base Power's: Series D, USD 1 billion in August 2026".
-   - What is true: the round is real. But Base Power's own page says "Solar is not required", and it sells home batteries with retail electricity. The report's own row says "with or without solar", while its scope says "Solar panels put on homes ... with or without a battery". A venture reader would conclude that USD 1 billion went into home solar. With it set aside, the largest equity rounds are SPAN (panels and AI computing nodes) and Lunar (batteries), which means venture money went around home solar and not into it. That is the finding, and the report does not say it.
+   - What is true: the round is real. But Base Power's own page says "Solar is not required", and it sells home batteries with retail electricity. The report's own row says "with or without solar", while its scope says "Solar panels put on homes ... with or without a battery". A venture reader would conclude that USD 1 billion went into home solar. With it set aside, the largest venture rounds are SPAN (panels and AI computing nodes) and Lunar (batteries), which means venture money went around home solar and not into it. That is the finding, and the report does not say it.
    - Tool: writer and checks (the capital lead must be a company inside the scope, or say that it is not). Seriousness: blocks showing.
 
 3. **A reverse merger is shown as a USD 700 million investment by SUNation.**
@@ -92,7 +92,7 @@ How this was checked: web search was refused (its shared allowance was spent), s
 | EverBright | Right (NextEra subsidiary, 16 states) |
 | Dividend Finance | Subsidiary status right; the July 2026 pause could not be verified |
 | Maxwell Power | Right |
-| Daylight | Could not verify investors; its blog confirms the USD 75 million total and shows nothing newer |
+| Daylight | Right (USD 15 million equity led by Framework, beside a USD 60 million facility led by Turtle Hill) |
 | Haven Energy | Round right (USD 40 million, December 2025); wording garbled |
 | Base Power | Round, leads and valuation right; outside the scope as defined |
 | Renewbrook Energy | Purchase right; Brookfield ownership not checked separately |
@@ -110,7 +110,7 @@ How this was checked: web search was refused (its shared allowance was spent), s
 | REC Group | Could not verify today's ownership |
 | Canadian Solar | Right (Nasdaq: CSIQ) |
 | Aurora Solar | Could not verify a round after 2022; listed one matches the cited release's title |
-| OpenSolar | Could not verify |
+| OpenSolar | Right (USD 20 million, October 2025) |
 | EnergySage | Right by the cited release's title; not opened |
 | PosiGen | Bankruptcy right; status wording poor |
 | SolSource Solutions | **Wrong**: no true status, and kind "Investor" is wrong |
@@ -125,12 +125,12 @@ How this was checked: web search was refused (its shared allowance was spent), s
 | SunPower, USD 750,000 | Right, trivial |
 | Maxwell, USD 800 million | Right |
 | SunPower, USD 26.2 million | Right |
-| Silfab, last-out loan USD 20 million | Could not verify the amount |
+| Silfab, last-out loan USD 20 million | Right (court record) |
 | Sunrun, USD 267 million | Right |
 | Base Power, USD 1 billion | Right as a fact, outside the scope |
 | Suniva and SUNation, USD 700 million | **Wrong** as shown: a reverse merger in shares, no investor and no money raised |
 | Maxwell, USD 750 million | Right |
-| Silfab, Class E | Could not verify |
+| Silfab, Class E | Right (at least USD 25 million, May 2026, court record) |
 | Sunrun, USD 584 million | Right |
 | Palmetto, USD 300 million credits | Right |
 | PosiGen to Renewbrook | Right |
