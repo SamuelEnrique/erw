@@ -1,6 +1,6 @@
-# Chain 995, sessions 36000 to 36043: report
+# Chain 995, sessions 36000 to 36066: report
 
-Lab-desktop, a fourth window, 22 December 2026, 10:53 to 15:25 UTC. Branch `wip/c995-judgment`, worktree `erw-c995`.
+Lab-desktop, a fourth window, 22 December 2026, 10:53 to 17:35 UTC. Branch `wip/c995-judgment`, worktree `erw-c995`.
 Nothing landed. No file under `site/` or `warehouse/` was changed. No npm install, no build, no whole test suite.
 Model spend USD 0: every reader and writer was an agent of this session. Every push went through
 `docs/state/c995/push.sh` (held_public over `docs/`: 30 finds, 0 new, each time).
@@ -23,7 +23,7 @@ change the site):
 
 | Part | Answer | File |
 |---|---|---|
-| A. Why the Thesis Builder stays at 6; mend the pipeline or let an agent write | Stop mending the assembly, keep the store, let an agent write from it under one brief, check what it writes, and spend the mending on the store's search | `docs/reviews/review-2026-12-22-thesis-judgment.md`; evidence in `docs/state/c995/part_a_account.md` |
+| A. Why the Thesis Builder stays at 6; mend the pipeline or let an agent write | Stop mending the assembly, keep the store, let an agent write from it under one brief, have cold readers read it, and spend the mending on the store's search. One report is at the bar (LNG, 8 from six readers of six); the others are at 7 to 8 with every reader saying show | `docs/reviews/review-2026-12-22-thesis-judgment.md`; evidence in `docs/state/c995/part_a_account.md` |
 | B. The investor's five minutes | The tool's best report is not forwarded to a partner by any of three investors; the hand-written one is, with a note, by all three. Ranked list of what a paid map has | the same page, section B; reads in `docs/state/c995/investors/` |
 | C. The research editor | Five gates, proposed beside the present standard; all eight weak controls refused by six fresh markers; 17 of 30 filmed year-end findings refused by all six | `docs/reviews/research-editor-proposal-2026-12-22.md`; marks in `docs/state/c995/editor/` |
 | D. The stranger on 4 January | Twenty items ranked, from three strangers | `docs/reviews/review-2026-12-22-strangers.md`; reads in `docs/state/c995/strangers/` |
@@ -47,12 +47,19 @@ change the site):
 - One mending pass on the two nearest (LNG, wood pellets), then two new readers of each alone: 7, 7, 7, 7 (before:
   7 and 8, 8 and 7). The new readers found new things, not the old ones.
 - A second pass of another kind (the editor reads as the next reader first), then two new readers of each alone: LNG 8
-  and 8, the first report with two fresh readers at 8 who saw it alone; wood pellets 7 and 7. Sixteen solo readings in
-  all: twelve 7s, four 8s, all show. The two LNG readers had 13 searches and 1 (the allowance was spent); a check
-  reader with a fuller allowance is owed and named in To finish if it is not in.
+  and 8, the first report with two fresh readers at 8 who saw it alone; wood pellets 7 and 7. Those two LNG readers
+  had 13 searches and 1, so two more read the same version with 26 and 21 searches: 8 and 8.
+- A narrow fourth version of the LNG report, mended from those four verdicts, read alone by two more: 8 and 8. Six
+  fresh readers of six at 8 over two versions. `docs/state/c995/agent/lng_agent4.md` is the one to show.
+- A second writer's brief (`docs/state/c995/agent_writer_brief2.md`: the writer reads its own draft as the next
+  reader before it finishes), one pass on two niches no agent had written: home solar 8 and 7, renewable diesel 8
+  and 7.5 (the tool alone: 6 and 6 on each). An editor's pass on each, then two new readers: 7 and 7, 8 and 7.
+- Twenty-eight solo readings of agent-written reports in all, six niches: sixteen 7s, one 7.5, eleven 8s; every one
+  says show and none marks a blocking fault. Leaving out the LNG report's last two versions, five 8s in twenty-two.
 - The whole course for one report (writer, two editors, six readers): about 2.0 million tokens, about three hours.
 - Tokens, as the session counts an agent's: an agent writer 353,133 (EV), 157,896 (LNG), 345,684 (pellets) and
-  208,420 (geothermal); a reader of one report 172,488 to 211,888; a blind reader of a
+  208,420 (geothermal); 208,420 (geothermal), and under the second brief 229,110 (home solar) and 246,742 (renewable diesel); an
+  editor's pass 140,979 to 368,187; a reader of one report 172,488 to 273,174; a blind reader of a
   pair 208,819 to 238,924; the pipeline's writing calls, counted from chain 975's prompt files at four characters a
   token, about 73,000 to 154,000 in and 6,000 to 14,000 out a report.
 
@@ -75,7 +82,12 @@ They are in `docs/state/progress_c995.md`, with the time and the reason for each
 
 - Part B has six reads, not three, because after the blind reading there were two candidates for "the best report".
 - Part A has a third experiment the prompt did not ask for (the two agent-written reports), because the
-  recommendation turns on whether an agent can do what I did by hand.
+  recommendation turns on whether an agent can do what I did by hand. It then has four more for the same reason,
+  each begun to test a doubt the page itself named: the reports read alone (pairing lifts a score); two weak
+  niches; mending passes on the nearest reports (does a 7 become an 8); check readers with full searches (were the
+  8s the readers' thin searching); and a second writer's brief on two untried niches (can one pass do it).
+- A yardstick (a published report read under the same brief) was begun and dropped unread: its question was
+  answered by the LNG report's 8 and 8, and no fitting report could be reached.
 - Part C's gates were revised once after the first test, and the proposal says the second version was fitted after
   seeing the first fail.
 - Part D was read at second hand. The audit's pictures are not in its branch and this window may not build the
