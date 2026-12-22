@@ -4200,6 +4200,31 @@ def credits_made(text, s):
     return re.sub(r"(?<=[a-z] )(?:the United States|the US|US (?:producers|makers|plants|companies)) (generated|made)\b", r"makers and importers \1", text)
 
 
+def last_quarter(title, fact, s, log, where):
+    """Chain 975 (both home solar readers of try 4: "Homes added about half as much solar capacity as a year before", one preliminary month
+    of 161.5 MW against 305.5, while the quarter it closes was 20% down and the trade's own count 24%): an amount added or made "in the
+    month" whose last month moved 15 points more than the three months to it, the same way, is told by the three months."""
+    pts = {str(p[0])[:7]: float(p[1]) for p in s.get("points") or [] if p[1] is not None and re.match(r"\d{4}-\d{2}", str(p[0]))}
+    label = clean(s.get("title") or "")
+    if len(pts) < 15 or str(s.get("freq", "")).lower() not in ("p1m", "monthly", "m") or not re.search(r"\bin the month\b", label):
+        return title, fact
+    y, m = int(max(pts)[:4]), int(max(pts)[5:7])
+    this, then = [pts.get(f"{y}-{i:02d}") for i in range(m - 2, m + 1)], [pts.get(f"{y - 1}-{i:02d}") for i in range(m - 2, m + 1)]
+    if m < 3 or None in this or None in then or min(then) <= 0:
+        return title, fact
+    month, three = this[-1] / then[-1] - 1, sum(this) / sum(then) - 1
+    if month * three <= 0 or abs(month) - abs(three) < 0.15 or abs(three) < 0.03:
+        return title, fact
+    span, way = f"{MONTHS[m - 3]} to {MONTHS[m - 1]}", "above" if three > 0 else "below"
+    fact = f"{fact.rstrip()} Over {span} together it stood {abs(three) * 100:,.0f}% {way} the same months of {y - 1}."
+    if turns(title) or re.search(r"\b(?:half|third|quarter|twice|double)\b", title):
+        name = re.sub(r"\s*\([^)]*\)|,? (?:net|by month)\b", "", label)
+        name = re.sub(r"\bin the month\b", f"in {span}", name).strip(" ,")
+        log(f"    {where}: {MONTHS[m - 1]} moved {month:+.0%} and the three months to it {three:+.0%}; the title is told by the three months")
+        title = f"{name[:1].upper() + name[1:]} was {abs(three) * 100:,.0f}% {way} a year before"
+    return title, fact
+
+
 def year_so_far(title, fact, s, log, where):
     """Chain 975 (both curtailment readers: "the share curtailed fell from a year before", October alone, above ten months
     that rose): a monthly series whose year so far runs the other way from its latest month says both, in the title and
@@ -4208,6 +4233,7 @@ def year_so_far(title, fact, s, log, where):
         return quarter_so_far(title, fact, s, log, where)
     # chain 975 (reader b of home solar try 3: "Far less home solar capacity was added than a year before", one month down 47% in a
     # year 3% down, which the Fact alone said): a title on one month gives the year's own size when that is a third of it or less
+    title, fact = last_quarter(title, fact, s, log, where)
     told = re.search(r"\bOver ([A-Z][a-z]+ to [A-Z][a-z]+), (?:the average of )?(\d{4}) stands (?:(\d+)% (above|below)|(level with)) ", fact or "")
     held_ = [(str(p[0])[:7], float(p[1])) for p in s.get("points") or [] if p[1] is not None]
     before = dict(held_).get(f"{int(held_[-1][0][:4]) - 1}{held_[-1][0][4:]}") if held_ and re.match(r"\d{4}-", held_[-1][0]) else None

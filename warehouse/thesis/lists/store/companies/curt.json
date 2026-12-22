@@ -2350,7 +2350,20 @@
      "day": "2026-12-22"
     }
    },
-   "owner": null,
+   "owner": {
+    "value": "CPP Investments (Canada Pension Plan Investment Board), a consortium headed by APG, for the Dutch pension fund ABP, and Australian Retirement Trust, and Pattern's management",
+    "pages": [
+     "https://patternenergy.com/pattern-energy-announces-closing-of-equity-investment-from-consortium-headed-by-apg-and-art/"
+    ],
+    "said": "the consortium is now an owner in Pattern Energy alongside Canada Pension Plan Investment Board (CPP Investments) and Pattern management",
+    "publisher": "Pattern Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v17",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
    "round": {
     "value": "Purchase of Riverstone's equity stake, with growth capital, not disclosed",
     "pages": [
@@ -2369,9 +2382,7 @@
     "investors": "a consortium headed by APG, for the Dutch pension fund ABP, and Australian Retirement Trust, which became an owner beside CPP Investments and Pattern's management",
     "class": "equity round"
    },
-   "gaps": [
-    "owner: the second reader marked what was found wrong: The page calls CPP Investments only the majority shareholder, and Pattern's release of 9 June 2025 names the other owners the claim leaves out: a consortium headed by APG (for the Dutch pension fund ABP) and Australian Retirement Trust, and Pattern management."
-   ],
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "Built and runs SunZia, about 3,650 MW of wind in New Mexico and the 550-mile line that carries it to Arizona and the western grid, CAISO's included; fully operational since June 2026",
@@ -2591,7 +2602,5 @@
    }
   }
  ],
- "gaps": [
-  "Pattern Energy: owner: the second reader marked what was found wrong: The page calls CPP Investments only the majority shareholder, and Pattern's release of 9 June 2025 names the other owners the claim leaves out: a consortium headed by APG (for the Dutch pension fund ABP) and Australian Retirement Trust, and Pattern management."
- ]
+ "gaps": []
 }

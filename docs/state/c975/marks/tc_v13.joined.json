@@ -1,0 +1,22 @@
+{
+ "by": "second reader, tc_v13",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.round": {
+   "mark": "wrong",
+   "why": "The date is not the grant's: October 13, 2026 is the day of the award press release, which says only that GridUnity is investing an additional $100 million \"supported by a $45 million matching grant from the U.S. Department of Energy\" and gives no date for the grant; GridUnity's own release of October 18, 2024 gives it as the DIGITAL project's award (then $49.5 million, with an equal cost share), and the federal grant record DEGD0001020 (highergov.com) says it was awarded on 1/1/25, with a federal obligation now of $45,231,415."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": "Note only: the PDF has no date; 12/09/2026 is the day the California ISO's request and study page gives for posting \"Auction Results\". The quoted event's words \"scored until 13 January 2027\" are loose: the ISO's Standards Fair slides put the criteria check in October to November, the auction results in December, and validation of technical data from November 2026 to January 2027."
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

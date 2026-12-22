@@ -799,6 +799,16 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertTrue(R.lead_of_rows(got, lambda *_: None)["text"].startswith("The largest private deal below is Kpler's: purchase of shares"), R.lead_of_rows(got, lambda *_: None))
         self.assertEqual(R.pages_read_here({"q": ["nothing published since shows why"], "url": "nothing published shows"}), {"q": ["no page read here shows why"], "url": "nothing published shows"})
 
+    def test_a_month_that_fell_far_more_than_its_quarter(self):
+        import run as R
+        pts = [[f"2025-{i:02d}-01", 300.0] for i in range(1, 13)] + [[f"2026-{i:02d}-01", 290.0] for i in range(1, 9)] + [["2026-09-01", 150.0]]
+        s = {"id": "erw:x", "title": "home solar capacity added in the month in the United States, net (EIA's estimate)", "unit": "MW", "freq": "P1M", "points": pts}
+        title, fact = R.last_quarter("Homes added about half as much solar capacity as a year before", "Homes added 150 MW in September 2026.", s, lambda *_: None, "t")
+        self.assertEqual(title, "Home solar capacity added in July to September in the United States was 19% below a year before")
+        self.assertTrue(fact.endswith("Over July to September together it stood 19% below the same months of 2025."))
+        s["points"][-1][1] = 285.0
+        self.assertEqual(R.last_quarter("Homes added less", "x", s, lambda *_: None, "t"), ("Homes added less", "x"))
+
     def test_a_sum_of_two_series_of_notes(self):
         import run as R
         t = "closed the sale of $1 billion aggregate principal amount of Senior Notes due 2036 and $750 million aggregate principal amount due 2056"

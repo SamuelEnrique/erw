@@ -7,7 +7,7 @@
   "home solar after 25D",
   "residential solar without the 25D credit"
  ],
- "question": "How much solar do US homes add, by month through the end of the homeowner's own credit, how much of it do companies that own the panels add, and how many homes add it in a year, in the country and in its largest states?",
+ "question": "How much solar do US homes add, by month through the end of the homeowner's own credit, how much of it do companies that own the panels add, what do homes pay for the power a system saves, and how many homes add solar in a year?",
  "built": "2026-12-22",
  "own": [
   {
@@ -21,6 +21,12 @@
    "title": "Homes with solar owned by a company that files as an owner with EIA, added in the month, net",
    "measure": "homes with panels owned by a company, added in a month",
    "what": "The homes that leases and power purchase agreements added in the month, as far as EIA sees them: homes whose panels belong to a company that files Form EIA-861M as a third party owner. Seven such companies report homes in 2026: Sunrun, Tesla, Palmetto, SunStrong, EverBright, Spruce and Greenbacker. An owner that does not file is missing, so this is a count of theirs, not of every lease, and it is never to be given as a share of all homes. It is net: homes less those that left. EverBright's July report, a correction of 22,536 homes across many states at once, is left out. EIA opens the months of 2026 only, so there is no year before to compare with."
+  },
+  {
+   "id": "erw:eia_retail_electricity_prices|eia:retail_price:US:RES|retail_price",
+   "title": "Average price US homes pay for electricity, by month (EIA)",
+   "measure": "price homes pay for electricity",
+   "what": "The average price US homes paid for electricity in the month, in USD per MWh (10 USD per MWh is 1 cent per kWh), from EIA's Electric Power Monthly. It is what a home system saves for each unit it makes that the home would have bought, so it sets how the sale stands without the credit. Months differ by season: compare a month with the same month a year before."
   },
   {
    "id": "erw:home_solar_net_metering_annual|home_solar:US|systems_added",

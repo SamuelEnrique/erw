@@ -1769,7 +1769,7 @@
    },
    "round": null,
    "gaps": [
-    "round: the second reader marked what was found wrong: The page of July 2022 says the amounts and names, but it is not the latest round: Dealroom's page on EVCS (https://dealroom.co/companies/evcs/, a vendor page) lists a later 'EARLY VC, Equity / VC, Dec 2023, $7.5M, $94M valuation, Undisclosed' investors, and a TechCrunch headline of 21 December 2023 (page refused to an automated reader) is on an EVCS fundraising."
+    "round: the second reader marked what was found wrong: The release of July 6, 2022 does say 'a $50 million debt facility from Spring Lane Capital, and a Series A equity investment of $18.8 million co-led by Abdo Partners, Spring Lane Capital and the Copulos Group', but it is not the latest round: https://dealroom.co/companies/evcs/ (a vendor page) records a later equity round, 'EARLY VC, Equity / VC, Dec 2023, $7.5M, $94M, Undisclosed'."
    ],
    "leads": [],
    "role": {
@@ -1797,6 +1797,6 @@
   "Red E Charge: status: its privacy policy names Red E Charging LLC, a Michigan limited liability company, and nothing of whether it is privately held; home, about, terms and careers pages and the California Energy Commission's grant papers of November 2025 and December 2026 were read",
   "Red E Charge: owner: the same pages name no owner, parent or investor; its founder is Abass El-Hage",
   "Red E Charge: round: the same pages and its list of news name no round",
-  "EVCS: round: the second reader marked what was found wrong: The page of July 2022 says the amounts and names, but it is not the latest round: Dealroom's page on EVCS (https://dealroom.co/companies/evcs/, a vendor page) lists a later 'EARLY VC, Equity / VC, Dec 2023, $7.5M, $94M valuation, Undisclosed' investors, and a TechCrunch headline of 21 December 2023 (page refused to an automated reader) is on an EVCS fundraising."
+  "EVCS: round: the second reader marked what was found wrong: The release of July 6, 2022 does say 'a $50 million debt facility from Spring Lane Capital, and a Series A equity investment of $18.8 million co-led by Abdo Partners, Spring Lane Capital and the Copulos Group', but it is not the latest round: https://dealroom.co/companies/evcs/ (a vendor page) records a later equity round, 'EARLY VC, Equity / VC, Dec 2023, $7.5M, $94M, Undisclosed'."
  ]
 }

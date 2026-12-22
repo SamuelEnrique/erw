@@ -1,0 +1,10 @@
+{
+ "by": "second reader, queue_v15",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.round": {
+   "mark": "wrong",
+   "why": "The date is not the grant's: October 13, 2026 is the day of the award press release, which says only that GridUnity is investing an additional $100 million \"supported by a $45 million matching grant from the U.S. Department of Energy\" and gives no date for the grant; GridUnity's own release of October 18, 2024 gives it as the DIGITAL project's award (then $49.5 million, with an equal cost share), and the federal grant record DEGD0001020 (highergov.com) says it was awarded on 1/1/25, with a federal obligation now of $45,231,415."
+  }
+ }
+}

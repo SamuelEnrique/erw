@@ -395,6 +395,7 @@ TITLE_WORDS.update({
     ("afdc_vehicle_registrations_annual", "afdc_reg:US", "registrations_ev"):
         "light-duty electric vehicles (EV, not plug-in hybrids) registered in the United States (DOE AFDC)",
     ("eia_small_scale_solar_monthly", "small_scale_solar:US", "residential_capacity_added"): "home solar capacity added in the month in the United States, net (EIA's estimate)",
+    ("eia_retail_electricity_prices", "eia:retail_price:US:RES", "retail_price"): "average price US homes pay for electricity, by month (EIA)",
     ("eia_net_metering_monthly", "home_solar_monthly:US", "third_party_homes_added_steps_out"):
         "homes with solar owned by a company that files as an owner with EIA, added in the month, net (one large correction left out)",
     ("eia_small_scale_solar_monthly", "small_scale_solar:US", "residential_capacity"): "home solar capacity in place in the United States at the end of the month (EIA's estimate)",
