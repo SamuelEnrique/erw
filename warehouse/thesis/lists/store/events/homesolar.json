@@ -26,7 +26,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar_v1",
+      "by": "second reader, homesolar_v10",
       "day": "2026-12-22"
      }
     }
@@ -38,21 +38,21 @@
    "read": "2026-12-22",
    "said": "December 21, 2026 Expects to conduct court-supervised sale and investment solicitation process, building on positive momentum to identify a buyer for the business as a going concern ... obtained an order from the Ontario Superior Court of Justice (the \"Canadian Court\") granting Silfab protection from creditors under the Companies' Creditors Arrangement Act (\"CCAA\") in Canada to facilitate a sale of the business that will allow for continued operations. ... has commenced chapter 15 proceedings in the United States Bankruptcy Court for the District of Delaware ... agreed to provide up to $50 million in debtor-in-possession (\"DIP\") financing.",
    "checked": {
-    "by": "second reader, homesolar_v1",
+    "by": "second reader, homesolar_v10",
     "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
     "date": "2026-12-21",
-    "what": "The new loans come from lenders led by Breakwall Credit Management, USD 20 million at first; on 30 December 2026 Silfab is to ask the court to raise that to USD 50 million and to lengthen its protection.",
+    "what": "The new loans are led by Breakwall Credit Management, which had given Silfab notice of default on 16 August 2026 on term loans of which about USD 120 million is owed; one of the owners, ARC, had lent a further USD 20 million in September. A hearing on 30 December 2026 is to decide on raising the new loans to their full size and lengthening the protection.",
     "pages": [
      "https://cfcanada.fticonsulting.com/SilfabSolar/docs/app%20record.pdf"
     ],
-    "said": "led by Breakwall Credit Management LLC as agent (in such capacity, the \"DIP Agent\"), under a debtor-in-possession credit facility (the \"DIP Facility\") in the initial maximum principal amount of $20,000,000 ... a comeback hearing to be held on December 30, 2026 (the \"Comeback Hearing\"), providing for, among other things: (a) Extending the Stay; (b) Increasing the maximum borrowing limit under the DIP Facility to $50,000,000 ... The Company has now secured $50 million of DIP Financing",
+    "said": "led by Breakwall Credit Management LLC as agent (in such capacity, the \"DIP Agent\") ... a comeback hearing to be held on December 30, 2026 (the \"Comeback Hearing\"), providing for, among other things: (a) Extending the Stay; (b) Increasing the maximum borrowing limit under the DIP Facility to $50,000,000 ... Approximately $120 million in principal amount is outstanding under the Term Loan Credit Agreement. ... On August 16, 2026, Breakwall delivered a notice of default under the Term Loan Credit Agreement ... in September 2026, funds managed by ARC provided $20 million of new last-out term loans",
     "publisher": "Silfab Solar, its court filing, on the monitor FTI Consulting's site",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v1",
+     "by": "second reader, homesolar_v10",
      "day": "2026-12-22"
     }
    }
@@ -110,7 +110,7 @@
    "date": "2026-12-08",
    "what": "Nasdaq told Tigo Energy that its shares had closed below USD 1.00 for 30 business days, short of the listing rule.",
    "kind": "other",
-   "rank": 3,
+   "rank": 2,
    "parties": "Tigo Energy; Nasdaq",
    "sources": [
     {
@@ -121,59 +121,10 @@
       "On December 8, 2026, Tigo Energy, Inc. (the \"Company\") received a letter from the Listing Qualifications Department of The Nasdaq Stock Market, LLC (\"Nasdaq\"), indicating that, based on the closing bid price for the previous 30 consecutive business days, the listing of the Company's common stock was not in compliance with Nasdaq Listing Rule 5550(a)(2) to maintain a minimum bid price of $1.00 per share (the \"Bid Price Requirement\")"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, homesolar, cells and series",
-      "day": "2026-12-21"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-21",
-   "law": false,
-   "read": "2026-12-21",
-   "said": "On December 8, 2026, Tigo Energy, Inc. (the \"Company\") received a letter from the Listing Qualifications Department of The Nasdaq Stock Market, LLC (\"Nasdaq\"), indicating that, based on the closing bid price for the previous 30 consecutive business days, the listing of the Company's common stock was not in compliance with Nasdaq Listing Rule 5550(a)(2) to maintain a minimum bid price of $1.00 per share (the \"Bid Price Requirement\")",
-   "checked": {
-    "by": "second reader, homesolar, cells and series",
-    "day": "2026-12-21"
-   },
-   "state": {
-    "is": "still open",
-    "date": "2026-12-08",
-    "what": "Tigo has until 7 June 2027 to bring its share price back above the minimum.",
-    "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1855447/000121390026128431/ea0315109-8k_tigo.htm"
-    ],
-    "said": "provides a compliance period of 180 calendar days, or until June 7, 2027 (the \"Compliance Date\"), to regain compliance.",
-    "publisher": "Tigo Energy",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, homesolar, cells and series",
-     "day": "2026-12-21"
-    }
-   }
-  },
-  {
-   "date": "2026-12-08",
-   "what": "The solar trade group counted 870 MW of home solar installed in the third quarter of 2026, down 24 percent in a year and 14 percent in a quarter, and the least since the third quarter of 2020.",
-   "kind": "record or published count",
-   "rank": 1,
-   "parties": "SEIA",
-   "sources": [
-    {
-     "url": "https://seia.org/research-resources/solar-market-insight-report-q4-2026/",
-     "title": "Solar Market Insight Report Q4 2026",
-     "page_age": "",
-     "passages": [
-      "December 8, 2026 ... The residential segment installed 870 MWdc of solar capacity, declining 24% year-over-year and 14% quarter-over-quarter. ... residential solar experienced its lowest quarter since Q3 2020 as the market continues to adjust to the elimination of the 25D tax credit."
-     ],
-     "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar_v1",
+      "by": "second reader, homesolar_v10",
       "day": "2026-12-22"
      }
     }
@@ -183,25 +134,62 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "December 8, 2026 ... The residential segment installed 870 MWdc of solar capacity, declining 24% year-over-year and 14% quarter-over-quarter. ... residential solar experienced its lowest quarter since Q3 2020 as the market continues to adjust to the elimination of the 25D tax credit.",
+   "said": "On December 8, 2026, Tigo Energy, Inc. (the \"Company\") received a letter from the Listing Qualifications Department of The Nasdaq Stock Market, LLC (\"Nasdaq\"), indicating that, based on the closing bid price for the previous 30 consecutive business days, the listing of the Company's common stock was not in compliance with Nasdaq Listing Rule 5550(a)(2) to maintain a minimum bid price of $1.00 per share (the \"Bid Price Requirement\")",
    "checked": {
-    "by": "second reader, homesolar_v1",
+    "by": "second reader, homesolar_v10",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "final",
+    "is": "still open",
     "date": "2026-12-08",
-    "what": "The solar trade group counted 870 MW of home solar installed in the third quarter of 2026, down 24 percent in a year and 14 percent in a quarter, and the least since the third quarter of 2020.",
+    "what": "Tigo, which makes the electronics fitted to solar panels, has until 7 June 2027 to bring its share price back above the minimum, and is weighing a reverse split of its shares to do so.",
     "pages": [
-     "https://seia.org/research-resources/solar-market-insight-report-q4-2026/"
+     "https://www.sec.gov/Archives/edgar/data/1855447/000121390026128431/ea0315109-8k_tigo.htm"
     ],
-    "said": "December 8, 2026 ... The residential segment installed 870 MWdc of solar capacity, declining 24% year-over-year and 14% quarter-over-quarter. ... residential solar experienced its lowest quarter since Q3 2020 as the market continues to adjust to the elimination of the 25D tax credit.",
-    "publisher": "SEIA, the solar trade group",
+    "said": "provides a compliance period of 180 calendar days, or until June 7, 2027 (the \"Compliance Date\"), to regain compliance. ... is evaluating available options, including seeking to effect a reverse stock split",
+    "publisher": "Tigo Energy",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v1",
+     "by": "second reader, homesolar_v10",
      "day": "2026-12-22"
     }
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "what": "The solar trade group counted 870 MW of home solar installed in the third quarter of 2026, measured in dc, the panels' own rating. That is down 24 percent in a year and 14 percent in a quarter, and the least since the third quarter of 2020. The group expects 3.8 GW dc in the whole of 2026, 20 percent less than in 2025, and growth again from 2027.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "SEIA",
+   "sources": [
+    {
+     "url": "https://seia.org/research-resources/solar-market-insight-report-q4-2026/",
+     "title": "Solar Market Insight Report Q4 2026",
+     "page_age": "",
+     "passages": [
+      "The residential segment installed 870 MWdc of solar capacity, declining 24% year-over-year and 14% quarter-over-quarter. ... The segment posted its lowest quarter since Q3 2020 ... We expect 843 MWdc of capacity additions in Q4 2026, putting full year 2026 at 3.8 GWdc (down 20% year-over-year, versus -23% in our Q3 forecast). ... The segment will recover and grow at an average annual rate of 6% between 2027 and 2031"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The residential segment installed 870 MWdc of solar capacity, declining 24% year-over-year and 14% quarter-over-quarter. ... The segment posted its lowest quarter since Q3 2020 ... We expect 843 MWdc of capacity additions in Q4 2026, putting full year 2026 at 3.8 GWdc (down 20% year-over-year, versus -23% in our Q3 forecast). ... The segment will recover and grow at an average annual rate of 6% between 2027 and 2031",
+   "checked": {
+    "by": "second reader, homesolar_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "not known"
    }
   },
   {
@@ -298,6 +286,104 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "what": "Panels for homes and businesses cost USD 0.39 per watt in the third quarter of 2026, 6.9 percent more than in the quarter before, by the solar trade group's count. Suppliers had raised their prices as soon as the President announced the import price floors and the 15 percent duty on 6 August 2026, four months before either took effect.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Solar Energy Industries Association; Wood Mackenzie",
+   "sources": [
+    {
+     "url": "https://seia.org/research-resources/solar-market-insight-report-q4-2026/",
+     "title": "Solar Market Insight Report Q4 2026",
+     "page_age": "",
+     "passages": [
+      "President Trump signed a Section 232 proclamation announcing minimum import prices (MIPs) on imports of polysilicon and derivative products and a 15% ad valorem tariff on derivatives on August 6, 2026. ... Although these trade measures don't take effect until December 4, suppliers began increasing module prices immediately after the proclamation was released. Distributed module prices rose by an average of 6.9%, to $0.39/W, quarter-over-quarter"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "President Trump signed a Section 232 proclamation announcing minimum import prices (MIPs) on imports of polysilicon and derivative products and a 15% ad valorem tariff on derivatives on August 6, 2026. ... Although these trade measures don't take effect until December 4, suppliers began increasing module prices immediately after the proclamation was released. Distributed module prices rose by an average of 6.9%, to $0.39/W, quarter-over-quarter",
+   "checked": {
+    "by": "second reader, homesolar_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-08",
+    "what": "A whole home system cost USD 3.38 per watt in the same quarter, so the panels were a small part of its price. The count ends with September 2026, before the floors and the duty took effect on 4 December.",
+    "pages": [
+     "https://seia.org/research-resources/solar-market-insight-report-q4-2026/"
+    ],
+    "said": "PV system prices rose across all segments in Q3 2026 ... Residential system pricing rose 0.6% to $3.38/Wdc year-over-year. ... Although these trade measures don't take effect until December 4",
+    "publisher": "SEIA, the solar trade group",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "what": "The solar trade group said home installers face high interest rates and a shortage of cash, because some of the companies that fund leases struggle to get bridge loans and pay the installers late.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Solar Energy Industries Association; Wood Mackenzie",
+   "sources": [
+    {
+     "url": "https://seia.org/research-resources/solar-market-insight-report-q4-2026/",
+     "title": "Solar Market Insight Report Q4 2026",
+     "page_age": "",
+     "passages": [
+      "Installers are navigating a difficult year, characterized by high interest rates and cash flow pressure as some financiers struggle with bridge-loan funding, which has led to delayed payments, along with lower customer urgency after the expiration of the 25D tax credit."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Installers are navigating a difficult year, characterized by high interest rates and cash flow pressure as some financiers struggle with bridge-loan funding, which has led to delayed payments, along with lower customer urgency after the expiration of the 25D tax credit.",
+   "checked": {
+    "by": "second reader, homesolar_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-08",
+    "what": "The group expects the fourth quarter of 2026 to be the lowest point, at 843 MW dc, before the market grows again in 2027.",
+    "pages": [
+     "https://seia.org/research-resources/solar-market-insight-report-q4-2026/"
+    ],
+    "said": "The fourth quarter of 2026 will mark the bottom for residential solar before it resets to growth in 2027 ... We expect 843 MWdc of capacity additions in Q4 2026",
+    "publisher": "SEIA, the solar trade group",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v10",
      "day": "2026-12-22"
     }
    }
@@ -598,9 +684,9 @@
   },
   {
    "date": "2026-11-19",
-   "what": "SunPower reported third quarter revenue of USD 65.1 million, up USD 10.2 million from the quarter before, on figures it called preliminary and unaudited.",
+   "what": "SunPower reported an operating loss of USD 51,978 thousand for the third quarter of 2026, against USD 23,456 thousand in the quarter before, on revenue of USD 65.1 million, up USD 10.2 million. The loss includes a charge of USD 22.6 million for bills it does not expect to collect. It had USD 13.1 million of cash, and called the figures preliminary and unaudited.",
    "kind": "record or published count",
-   "rank": 2,
+   "rank": 1,
    "parties": "SunPower",
    "sources": [
     {
@@ -608,13 +694,13 @@
      "title": "SunPower third quarter 2026 results",
      "page_age": "",
      "passages": [
-      "The preliminary, unaudited Q3'26 quarterly report of key financial parameters is shown below ... Our Q3'26 revenue was $65.1 million, up $10.2 million from $54.9 million in the prior quarter."
+      "The preliminary, unaudited Q3'26 quarterly report of key financial parameters is shown below ... Operating Income (loss) (51,978 )5 (23,456 ) ... Our Q3'26 revenue was $65.1 million, up $10.2 million from $54.9 million in the prior quarter. ... a one-time, non-cash charge of $22.6 million for a second group of aged, uncollectable backlog ... our Q3'26 ending cash balance was $13.1 million."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar_v1",
+      "by": "second reader, homesolar_v10",
       "day": "2026-12-22"
      }
     }
@@ -624,30 +710,30 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "The preliminary, unaudited Q3'26 quarterly report of key financial parameters is shown below ... Our Q3'26 revenue was $65.1 million, up $10.2 million from $54.9 million in the prior quarter.",
+   "said": "The preliminary, unaudited Q3'26 quarterly report of key financial parameters is shown below ... Operating Income (loss) (51,978 )5 (23,456 ) ... Our Q3'26 revenue was $65.1 million, up $10.2 million from $54.9 million in the prior quarter. ... a one-time, non-cash charge of $22.6 million for a second group of aged, uncollectable backlog ... our Q3'26 ending cash balance was $13.1 million.",
    "checked": {
-    "by": "second reader, homesolar_v1",
+    "by": "second reader, homesolar_v10",
     "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
     "date": "2026-11-27",
-    "what": "SunPower had still to file the quarterly report itself, for which Nasdaq had sent it a notice on 23 November 2026.",
+    "what": "The quarterly report with the final figures had still to be filed.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1838987/000121390026124574/ea031370901ex99-1.htm"
     ],
-    "said": "it received a deficiency notification letter from the Listing Qualifications staff of The Nasdaq Stock Market LLC (\"Nasdaq\") on November 23, 2026 ... because it did not timely file its Quarterly Report on Form 10-Q for the quarter ended September 27, 2026 ... The Company continues to work diligently to complete its Q3 Form 10-Q.",
+    "said": "it did not timely file its Quarterly Report on Form 10-Q for the quarter ended September 27, 2026 ... The Company continues to work diligently to complete its Q3 Form 10-Q.",
     "publisher": "SunPower",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v1",
+     "by": "second reader, homesolar_v10",
      "day": "2026-12-22"
     }
    }
   },
   {
    "date": "2026-11-04",
-   "what": "Sunrun added 22,957 subscribers in the third quarter of 2026, up from 17,665 in the first and 19,793 in the second, yet 24 percent fewer than a year before; its cost of project capital was 8.4 percent, against 7.3 percent.",
+   "what": "Sunrun added 22,957 subscribers in the third quarter of 2026, up from 17,665 in the first and 19,793 in the second, yet 24 percent fewer than a year before, and installed 204 MW of solar, 15 percent less. Its cost of project capital was 8.4 percent, against 7.3 percent, and the net value it put on each new subscriber fell 28 percent to USD 9,462.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "Sunrun",
@@ -657,13 +743,13 @@
      "title": "Sunrun third quarter 2026 results",
      "page_age": "",
      "passages": [
-      "San Francisco, November 4, 2026 -- Sunrun ... In the third quarter of 2026, Subscriber Additions were 22,957, a 24% decrease compared to the third quarter of 2025. ... Subscriber Value figures for the third quarter of 2026 reflect an 8.4% discount rate based on observed project-level capital costs, compared to 7.3% in the prior year period. ... Subscriber Additions in period 30,104 25,475 17,665 19,793 22,957"
+      "Subscriber Additions were 22,957, a 24% decrease compared to the third quarter of 2025. ... Solar Capacity Installed was 204 megawatts in the third quarter of 2026, a 15% decrease from the third quarter of 2025. ... Subscriber Value figures for the third quarter of 2026 reflect an 8.4% discount rate based on observed project-level capital costs, compared to 7.3% in the prior year period. ... Net Subscriber Value was $9,462 in the third quarter of 2026, a 28% decrease compared to $13,205 in the third quarter of 2025. ... Subscriber Additions (included within Customer Additions) 30,104 25,475 17,665 19,793 22,957"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar_v1",
+      "by": "second reader, homesolar_v10",
       "day": "2026-12-22"
      }
     }
@@ -673,23 +759,121 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "San Francisco, November 4, 2026 -- Sunrun ... In the third quarter of 2026, Subscriber Additions were 22,957, a 24% decrease compared to the third quarter of 2025. ... Subscriber Value figures for the third quarter of 2026 reflect an 8.4% discount rate based on observed project-level capital costs, compared to 7.3% in the prior year period. ... Subscriber Additions in period 30,104 25,475 17,665 19,793 22,957",
+   "said": "Subscriber Additions were 22,957, a 24% decrease compared to the third quarter of 2025. ... Solar Capacity Installed was 204 megawatts in the third quarter of 2026, a 15% decrease from the third quarter of 2025. ... Subscriber Value figures for the third quarter of 2026 reflect an 8.4% discount rate based on observed project-level capital costs, compared to 7.3% in the prior year period. ... Net Subscriber Value was $9,462 in the third quarter of 2026, a 28% decrease compared to $13,205 in the third quarter of 2025. ... Subscriber Additions (included within Customer Additions) 30,104 25,475 17,665 19,793 22,957",
    "checked": {
-    "by": "second reader, homesolar_v1",
+    "by": "second reader, homesolar_v10",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "final",
+    "is": "still open",
     "date": "2026-11-04",
-    "what": "Sunrun added 22,957 subscribers in the third quarter of 2026, up from 17,665 in the first and 19,793 in the second, yet 24 percent fewer than a year before; its cost of project capital was 8.4 percent, against 7.3 percent.",
+    "what": "Sunrun expects to generate about USD 200 million of cash in the whole of 2026 before what it spends on equipment to secure the tax credit; it had expected USD 200 million to USD 375 million.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070143/exhibit991q326.htm"
     ],
-    "said": "San Francisco, November 4, 2026 -- Sunrun ... In the third quarter of 2026, Subscriber Additions were 22,957, a 24% decrease compared to the third quarter of 2025. ... Subscriber Value figures for the third quarter of 2026 reflect an 8.4% discount rate based on observed project-level capital costs, compared to 7.3% in the prior year period. ... Subscriber Additions in period 30,104 25,475 17,665 19,793 22,957",
+    "said": "Cash Generation1,2 is now expected to be approximately $200 million for the full-year 2026, excluding investments related to equipment safe harboring, compared to the company's prior guidance of $200 million to $375 million.",
     "publisher": "Sunrun",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v1",
+     "by": "second reader, homesolar_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-04",
+   "what": "California's property tax exclusion for solar is due to end on 1 January 2027. Until then a new system does not raise the taxable value of a home; after it, Sunrun said, newly installed solar and batteries become subject to reassessment, which could raise what they cost to own.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "State of California; Sunrun",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070158/run-20260930.htm",
+     "title": "Sunrun Form 10-Q, third quarter 2026",
+     "page_age": "",
+     "passages": [
+      "California's solar property tax exclusion under Revenue and Taxation Code Section 73, which has shielded solar energy systems from triggering a reassessment of a property's taxable value, is currently scheduled to sunset on January 1, 2027. Newly installed solar and storage systems will become subject to property tax reassessment, potentially increasing the effective cost of ownership for customers"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "California's solar property tax exclusion under Revenue and Taxation Code Section 73, which has shielded solar energy systems from triggering a reassessment of a property's taxable value, is currently scheduled to sunset on January 1, 2027. Newly installed solar and storage systems will become subject to property tax reassessment, potentially increasing the effective cost of ownership for customers",
+   "checked": {
+    "by": "second reader, homesolar_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-22",
+    "what": "The state's Board of Equalization still gave 1 January 2027 as the day the exclusion ends.",
+    "pages": [
+     "https://www.boe.ca.gov/proptaxes/active-solar-energy-system/"
+    ],
+    "said": "the sunset date for the active solar energy system new construction exclusion was extended through 2025-26 fiscal year. The statute is now scheduled to sunset on January 1, 2027.",
+    "publisher": "California State Board of Equalization",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-04",
+   "what": "California's exemption of solar customers from the Utility Users Tax, which many homes in the state pay, is set to expire at the end of 2026. Sunrun expects its sales there to move from power purchase agreements to leases as a result.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "State of California; Sunrun",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070158/run-20260930.htm",
+     "title": "Sunrun Form 10-Q, third quarter 2026",
+     "page_age": "",
+     "passages": [
+      "in California many residential customers are required to pay a Utility Users Tax. Solar customers have had an exemption since 2013, which was extended in 2017 for an additional seven years. This exemption is set to expire at the end of 2026. As a result, we expect to see originations shift from PPAs to lease agreements within California."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "in California many residential customers are required to pay a Utility Users Tax. Solar customers have had an exemption since 2013, which was extended in 2017 for an additional seven years. This exemption is set to expire at the end of 2026. As a result, we expect to see originations shift from PPAs to lease agreements within California.",
+   "checked": {
+    "by": "second reader, homesolar_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-04",
+    "what": "The exemption had still to expire when Sunrun reported on 4 November 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070158/run-20260930.htm"
+    ],
+    "said": "This exemption is set to expire at the end of 2026.",
+    "publisher": "Sunrun",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v10",
      "day": "2026-12-22"
     }
    }
@@ -747,7 +931,7 @@
    "date": "2026-10-23",
    "what": "Sunrun agreed to pay Connecticut USD 300,000 and to make good customers misled by its sales agents, to settle a suit the state brought in 2024.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 1,
+   "rank": 3,
    "parties": "Sunrun; Elevate Solar Solutions; Connecticut Attorney General",
    "sources": [
     {
@@ -758,23 +942,23 @@
       "10/23/2026 ... Attorney General Tong sued SunRun, Elevate, Bright Planet Solar Inc. and salespeople Dakota Grumet and Sierra Howes in July 2024 alleging deceptive, unfair and unlawful sales of solar panel systems ... The settlement requires SunRun to pay $300,000 to the state and forces significant reforms and relief to stop and address fraudulent contracts."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar, cells and series",
-      "day": "2026-12-21"
+      "by": "second reader, homesolar_v10",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": true,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "10/23/2026 ... Attorney General Tong sued SunRun, Elevate, Bright Planet Solar Inc. and salespeople Dakota Grumet and Sierra Howes in July 2024 alleging deceptive, unfair and unlawful sales of solar panel systems ... The settlement requires SunRun to pay $300,000 to the state and forces significant reforms and relief to stop and address fraudulent contracts.",
    "checked": {
-    "by": "second reader, homesolar, cells and series",
-    "day": "2026-12-21"
+    "by": "second reader, homesolar_v10",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
@@ -785,10 +969,10 @@
     ],
     "said": "10/23/2026 ... Attorney General Tong sued SunRun, Elevate, Bright Planet Solar Inc. and salespeople Dakota Grumet and Sierra Howes in July 2024 alleging deceptive, unfair and unlawful sales of solar panel systems ... The settlement requires SunRun to pay $300,000 to the state and forces significant reforms and relief to stop and address fraudulent contracts.",
     "publisher": "Connecticut Attorney General",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar, cells and series",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v10",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1006,7 +1190,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar_v2",
+      "by": "second reader, homesolar_v10",
       "day": "2026-12-22"
      }
     }
@@ -1018,28 +1202,28 @@
    "read": "2026-12-22",
    "said": "SAN FRANCISCO, Sept. 23, 2026 ... Under the partnership, Sunrun will provide home solar and battery storage to help power SPAN's XFRA distributed data center solution ... SPAN and Sunrun will partner with leading homebuilders and begin deployments in new construction residential communities in Texas and other specified markets",
    "checked": {
-    "by": "second reader, homesolar_v2",
+    "by": "second reader, homesolar_v10",
     "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
     "date": "2026-09-23",
-    "what": "The release of 23 September 2026 speaks of the first homes as still to come: the two companies will begin in new housing developments in Texas and other markets, with no day given.",
+    "what": "The work is to begin in newly built communities in Texas and other markets.",
     "pages": [
      "https://investors.sunrun.com/news-events/press-releases/detail/382/sunrun-and-span-expand-partnership-to-accelerate"
     ],
-    "said": "SAN FRANCISCO, Sept. 23, 2026 ... Under the partnership, Sunrun will provide home solar and battery storage to help power SPAN's XFRA distributed data center solution ... SPAN and Sunrun will partner with leading homebuilders and begin deployments in new construction residential communities in Texas and other specified markets",
+    "said": "begin deployments in new construction residential communities in Texas and other specified markets",
     "publisher": "Sunrun",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v2",
+     "by": "second reader, homesolar_v10",
      "day": "2026-12-22"
     }
    }
   },
   {
    "date": "2026-09-11",
-   "what": "The Commerce Department found that solar cells and panels from India, Indonesia and Laos were dumped and subsidized, with dumping margins of 123.04 percent, 94.36 percent and 65.43 percent.",
+   "what": "The Commerce Department found that solar cells and panels from India, Indonesia and Laos were dumped and subsidized. It set dumping margins of 123.04 percent for India and 94.36 percent for Indonesia, and subsidy rates of 126.09 percent for India, 73.20 to 173.70 percent for Indonesia and 82.03 to 153.67 percent for Laos.",
    "kind": "law, tax guidance or tariff",
    "rank": 1,
    "parties": "US Department of Commerce; US International Trade Commission",
@@ -1049,40 +1233,40 @@
      "title": "Final Affirmative Determinations in the Antidumping Duty and Countervailing Duty Investigations of Crystalline Silicon Photovoltaic Cells",
      "page_age": "",
      "passages": [
-      "On September 11, 2026, the U.S. Department of Commerce (Commerce) announced its final affirmative determinations in the antidumping duty (AD) and countervailing duty (CVD) investigations of crystalline silicon photovoltaic cells, whether or not assembled into modules (solar cells) from India, Indonesia, and the Lao People's Democratic Republic (Laos). ... All Others 123.04 ... All Others 94.36 ... Laos-Wide Entity 65.43"
+      "On September 11, 2026, the U.S. Department of Commerce (Commerce) announced its final affirmative determinations in the antidumping duty (AD) and countervailing duty (CVD) investigations of crystalline silicon photovoltaic cells ... All Others 123.04 ... All Others 94.36 ... Final Subsidy Rates ... All Others 126.09 ... PT Blue Sky Solar Indonesia 173.70 ... All Others 73.20 ... Vietnam Sunergy Joint Stock Company 153.67 ... All Others 82.03"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar 2",
-      "day": "2026-12-21"
+      "by": "second reader, homesolar_v10",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": true,
-   "read": "2026-12-21",
-   "said": "On September 11, 2026, the U.S. Department of Commerce (Commerce) announced its final affirmative determinations in the antidumping duty (AD) and countervailing duty (CVD) investigations of crystalline silicon photovoltaic cells, whether or not assembled into modules (solar cells) from India, Indonesia, and the Lao People's Democratic Republic (Laos). ... All Others 123.04 ... All Others 94.36 ... Laos-Wide Entity 65.43",
+   "read": "2026-12-22",
+   "said": "On September 11, 2026, the U.S. Department of Commerce (Commerce) announced its final affirmative determinations in the antidumping duty (AD) and countervailing duty (CVD) investigations of crystalline silicon photovoltaic cells ... All Others 123.04 ... All Others 94.36 ... Final Subsidy Rates ... All Others 126.09 ... PT Blue Sky Solar Indonesia 173.70 ... All Others 73.20 ... Vietnam Sunergy Joint Stock Company 153.67 ... All Others 82.03",
    "checked": {
-    "by": "second reader, homesolar 2",
-    "day": "2026-12-21"
+    "by": "second reader, homesolar_v10",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
-    "date": "2026-12-10",
-    "what": "Commerce published the duty orders on 9 November 2026 and on 10 December added terms for entries from India and Laos, where the trade commission found no critical circumstances.",
+    "date": "2026-11-09",
+    "what": "Commerce put the dumping duties into force by its orders of 9 November 2026, and corrected an error in the margin for Laos, which is 65.76 percent as amended.",
     "pages": [
-     "https://www.federalregister.gov/api/v1/documents/2026-25117.json?fields[]=title&fields[]=abstract&fields[]=publication_date&fields[]=html_url&fields[]=raw_text_url&fields[]=pdf_url&fields[]=dates&fields[]=action"
+     "https://www.govinfo.gov/content/pkg/FR-2026-11-09/html/2026-22825.htm"
     ],
-    "said": "The U.S. Department of Commerce (Commerce) published notice in the Federal Register of November 9, 2026, in which Commerce issued antidumping duty (AD) orders on crystalline silicon photovoltaic cells, whether or not assembled into modules (solar cells), from India, Indonesia, and the Lao People's Democratic Republic (Laos). This notice includes language regarding the entries of subject merchandise from India and Laos to be liquidated as a result of the U.S. International Trade Commission's (ITC) negative finding of critical circumstances. ... \"publication_date\": \"2026-12-10\"",
-    "publisher": "US Department of Commerce, Federal Register",
-    "read": "2026-12-21",
+    "said": "Commerce is issuing antidumping duty (AD) orders on crystalline silicon photovoltaic cells, whether or not assembled into modules (solar cells), from India, Indonesia, and the Lao People's Democratic Republic (Laos). In addition, Commerce is amending its final determination with respect to solar cells from Laos to correct a ministerial error. DATES: Applicable November 9, 2026. ... Laos-Wide Entity................ .................. 65.76",
+    "publisher": "US Department of Commerce, Federal Register, on govinfo.gov",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar 2",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v10",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1188,7 +1372,7 @@
    "date": "2026-08-16",
    "what": "Breakwall Credit Management, agent for a group of lenders to the solar panel maker Silfab Solar, gave Silfab notice that it had defaulted on its term loans.",
    "kind": "failure, fire or closure",
-   "rank": 2,
+   "rank": 3,
    "parties": "Silfab Solar; Breakwall Credit Management",
    "sources": [
     {
@@ -1202,7 +1386,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar_v2",
+      "by": "second reader, homesolar_v10",
       "day": "2026-12-22"
      }
     }
@@ -1214,7 +1398,7 @@
    "read": "2026-12-22",
    "said": "Breakwall, as administrative agent and collateral agent (in such capacities, the \"Term Loan Agent\") ... On August 16, 2026, Breakwall delivered a notice of default under the Term Loan Credit Agreement. ... The Company subsequently missed scheduled interest payments due under that facility.",
    "checked": {
-    "by": "second reader, homesolar_v2",
+    "by": "second reader, homesolar_v10",
     "day": "2026-12-22"
    },
    "state": {
@@ -1228,7 +1412,7 @@
     "publisher": "Ontario Superior Court of Justice, its order, on the monitor FTI Consulting's site",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v2",
+     "by": "second reader, homesolar_v10",
      "day": "2026-12-22"
     }
    }
@@ -1286,7 +1470,7 @@
    "date": "2026-08-05",
    "what": "The US International Trade Commission sent the President and Congress its report on the expired safeguard tariff: US panel makers had grown, though still with a minority of the market, and their finances had generally been poor.",
    "kind": "record or published count",
-   "rank": 2,
+   "rank": 3,
    "parties": "US International Trade Commission",
    "sources": [
     {
@@ -1300,7 +1484,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar 3",
+      "by": "second reader, homesolar_v10",
       "day": "2026-12-22"
      }
     }
@@ -1312,7 +1496,7 @@
    "read": "2026-12-22",
    "said": "the domestic industry has increased capacity, production, U.S. shipments, and employment, and now holds a significant although still minority share of the market for CSPV modules. However, while some of its financial performance metrics improved, the industry's financial performance has generally been poor. ... August 5, 2026 Commission's transmittal of report to the President and the Congress",
    "checked": {
-    "by": "second reader, homesolar 3",
+    "by": "second reader, homesolar_v10",
     "day": "2026-12-22"
    },
    "state": {
@@ -1326,14 +1510,14 @@
     "publisher": "US International Trade Commission",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar 3",
+     "by": "second reader, homesolar_v10",
      "day": "2026-12-22"
     }
    }
   },
   {
    "date": "2026-08-04",
-   "what": "Sunrun priced USD 267 million of notes backed by the leases and power agreements of 37,595 home systems, at 6.28 percent interest.",
+   "what": "Sunrun priced USD 267 million of notes backed by the leases and power agreements of 37,595 home systems, at 6.28 percent interest and a yield of 6.33 percent. The notes equal 74.2 percent of the value Sunrun puts on those payments, discounted at 7.5 percent a year.",
    "kind": "private round or project finance",
    "rank": 1,
    "parties": "Sunrun; BofA Securities",
@@ -1343,40 +1527,40 @@
      "title": "Sunrun Prices $267 Million Securitization of Residential Solar and Storage Assets",
      "page_age": "",
      "passages": [
-      "SAN FRANCISCO, Aug. 04, 2026 (GLOBE NEWSWIRE) ... The $267 million Class A Notes were marketed in a public asset backed securitization. The Class A Notes were priced with a coupon of 6.28%. ... The notes are backed by a diversified portfolio of 37,595 systems distributed across 42 utility service territories in 13 states."
+      "SAN FRANCISCO, Aug. 04, 2026 ... The $267 million Class A Notes were marketed in a public asset backed securitization. The Class A Notes were priced with a coupon of 6.28%. The pricing of the Class A Notes reflects a spread of 200 basis points and a 6.33% yield. The initial balance of the Class A Notes represents a 74.2% advance rate on ADSAB (present value using a 7.5% discount rate). ... The notes are backed by a diversified portfolio of 37,595 systems"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar, cells and series",
-      "day": "2026-12-21"
+      "by": "second reader, homesolar_v10",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "SAN FRANCISCO, Aug. 04, 2026 (GLOBE NEWSWIRE) ... The $267 million Class A Notes were marketed in a public asset backed securitization. The Class A Notes were priced with a coupon of 6.28%. ... The notes are backed by a diversified portfolio of 37,595 systems distributed across 42 utility service territories in 13 states.",
+   "read": "2026-12-22",
+   "said": "SAN FRANCISCO, Aug. 04, 2026 ... The $267 million Class A Notes were marketed in a public asset backed securitization. The Class A Notes were priced with a coupon of 6.28%. The pricing of the Class A Notes reflects a spread of 200 basis points and a 6.33% yield. The initial balance of the Class A Notes represents a 74.2% advance rate on ADSAB (present value using a 7.5% discount rate). ... The notes are backed by a diversified portfolio of 37,595 systems",
    "checked": {
-    "by": "second reader, homesolar, cells and series",
-    "day": "2026-12-21"
+    "by": "second reader, homesolar_v10",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
     "date": "2026-08-04",
-    "what": "Priced, with closing expected by the end of August 2026; no later page read here records the closing.",
+    "what": "The margin over the market rate was 200 basis points, 20 less than in its sale of April 2026. The sale was priced, with closing expected by the end of August.",
     "pages": [
      "https://investors.sunrun.com/news-events/press-releases/detail/377/sunrun-prices-267-million-securitization-of-residential"
     ],
-    "said": "The transaction is expected to close by the end of August.",
+    "said": "priced at a 200 basis point credit spread, a 20 basis point improvement from the public Class A-1 Notes in Sunrun's April 2026 securitization. ... The transaction is expected to close by the end of August.",
     "publisher": "Sunrun",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar, cells and series",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v10",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1545,7 +1729,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar_v3",
+      "by": "second reader, homesolar_v10",
       "day": "2026-12-22"
      }
     }
@@ -1557,13 +1741,13 @@
    "read": "2026-12-22",
    "said": "The nation's largest developers and operators of home battery storage, smart thermostats, and vehicle-to-grid systems can orchestrate more than 16 GW of home energy resources to help meet surging electricity demand from data centers and AI growth ... SAN FRANCISCO, June 24, 2026 ... to hyperscalers and utilities. The agreement establishes a framework for three of the largest players in home energy to aggregate millions of existing demand side and energy exporting devices in states across the country",
    "checked": {
-    "by": "second reader, homesolar_v3",
+    "by": "second reader, homesolar_v10",
     "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
     "date": "2026-10-14",
-    "what": "In October 2026 the framework still rested on a non-binding letter of intent; in September the three companies had announced plans to enroll nearly 21,000 home devices in a programme with the Californian utility PG&E that Google pays for.",
+    "what": "In October 2026 the framework still rested on a non-binding letter of intent. In September the three companies, of which Renew Home is now named Everyday Electric, had announced plans to enroll nearly 21,000 home devices in a programme with the Californian utility PG&E that Google pays for.",
     "pages": [
      "https://investors.sunrun.com/news-events/press-releases/detail/384/sunrun-leads-record-grid-dispatch-delivering-enough-energy"
     ],
@@ -1571,7 +1755,7 @@
     "publisher": "Sunrun",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v3",
+     "by": "second reader, homesolar_v10",
      "day": "2026-12-22"
     }
    }
@@ -1580,7 +1764,7 @@
    "date": "2026-06-22",
    "what": "Nasdaq told SolarMax Technology that the market value of its shares was below the USD 35.0 million its listing needs.",
    "kind": "other",
-   "rank": 3,
+   "rank": 2,
    "parties": "SolarMax Technology; Nasdaq",
    "sources": [
     {
@@ -1594,7 +1778,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar_v1",
+      "by": "second reader, homesolar_v10",
       "day": "2026-12-22"
      }
     }
@@ -1606,21 +1790,21 @@
    "read": "2026-12-22",
    "said": "On June 22, 2026, the Company received a notice from Nasdaq that the Company does not meet the continued listing requirement that the Company maintain a minimum market value of listed securities of $35.0 million.",
    "checked": {
-    "by": "second reader, homesolar_v1",
+    "by": "second reader, homesolar_v10",
     "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
     "date": "2026-11-16",
-    "what": "SolarMax had until 21 December 2026 to meet the rule or face delisting.",
+    "what": "SolarMax had until 21 December 2026 to meet the rule; if it did not, Nasdaq was to tell it that its shares were subject to delisting. It had already met the rule on the minimum share price, after a reverse split of its shares in August 2026.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1519472/000164033426001826/solarmax_10q.htm"
     ],
-    "said": "The Nasdaq rule provides that the Company has a compliance period of 180 calendar days to regain compliance. This period expires on December 21, 2026. ... In the event the Company does not regain compliance with this rule prior to the expiration of the compliance period, it will receive written notification that its securities are subject to delisting",
+    "said": "This period expires on December 21, 2026. ... In the event the Company does not regain compliance with this rule prior to the expiration of the compliance period, it will receive written notification that its securities are subject to delisting ... The reverse split supported the Company's effort to regain compliance with the minimum bid price requirement ... The closing bid price of the Company's common stock was at least $1.00 per share for ten consecutive business days prior to August 31, 2026.",
     "publisher": "SolarMax Technology",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v1",
+     "by": "second reader, homesolar_v10",
      "day": "2026-12-22"
     }
    }
@@ -1676,7 +1860,7 @@
   },
   {
    "date": "2026-06-06",
-   "what": "A federal court in Washington threw out Notice 2025-42, the IRS rule on when a solar project counts as begun, and sent it back to the IRS.",
+   "what": "A federal court in Washington threw out Notice 2025-42, the IRS rule on when a solar project counts as begun, and sent it back to the IRS. The notice had largely ended the older 5 percent safe harbor, under which a project counts as begun once 5 percent of its cost is spent, but had kept it through 4 July 2026 for solar of up to 1.5 megawatts, far more than a home system.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "rank": 1,
    "parties": "US District Court for the District of Columbia; Internal Revenue Service",
@@ -1686,50 +1870,65 @@
      "title": "Sunrun Form 10-Q, third quarter 2026",
      "page_age": "",
      "passages": [
-      "Notice 2025-42, which provides for beginning of construction rules for wind and solar ... On June 6, 2026, the U.S. District Court for the District of Columbia vacated Notice 2025-42 in its entirety and remanded it to the IRS for further consideration."
+      "revising existing guidance by largely eliminating the long-established 5% safe harbor. However, the 5% safe harbor continues to apply to solar facilities with maximum output of 1.5 megawatts or less through July 4, 2026. ... On June 6, 2026, the U.S. District Court for the District of Columbia vacated Notice 2025-42 in its entirety and remanded it to the IRS for further consideration."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar, cells and series",
-      "day": "2026-12-21"
+      "by": "second reader, homesolar_v10",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": true,
-   "read": "2026-12-21",
-   "said": "Notice 2025-42, which provides for beginning of construction rules for wind and solar ... On June 6, 2026, the U.S. District Court for the District of Columbia vacated Notice 2025-42 in its entirety and remanded it to the IRS for further consideration.",
+   "read": "2026-12-22",
+   "said": "revising existing guidance by largely eliminating the long-established 5% safe harbor. However, the 5% safe harbor continues to apply to solar facilities with maximum output of 1.5 megawatts or less through July 4, 2026. ... On June 6, 2026, the U.S. District Court for the District of Columbia vacated Notice 2025-42 in its entirety and remanded it to the IRS for further consideration.",
    "checked": {
-    "by": "second reader, homesolar, cells and series",
-    "day": "2026-12-21"
+    "by": "second reader, homesolar_v10",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
     "date": "2026-11-04",
-    "what": "The notice was back with the IRS for further consideration, by Sunrun's filing of 4 November 2026.",
+    "what": "Sunrun said the systems it secured before 4 July 2026 \"should not be impacted\" by the notice. The IRS had still to act again, and Sunrun said it could not predict how later guidance would affect what it has secured.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070158/run-20260930.htm"
     ],
-    "said": "vacated Notice 2025-42 in its entirety and remanded it to the IRS for further consideration.",
+    "said": "Therefore, our existing safe harbor strategies, which we executed prior to July 4, 2026, should not be impacted by such guidance. ... vacated Notice 2025-42 in its entirety and remanded it to the IRS for further consideration. ... We cannot predict with certainty what such guidance, or any other future guidance, will say, or how it will impact our existing safe harboring strategies.",
     "publisher": "Sunrun",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar, cells and series",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v10",
+     "day": "2026-12-22"
     }
    }
   },
   {
    "date": "2026-06-05",
-   "what": "The installer SUNation Energy and the solar cell maker Suniva signed an agreement to merge.",
+   "what": "The installer SUNation Energy and the solar cell maker Suniva signed an agreement to merge, for which SUNation is to pay USD 700.0 million in its own shares. Suniva's owners would hold about 98.3 percent of the joined company, which is to take the name Suniva.",
    "kind": "acquisition or merger",
    "rank": 1,
    "parties": "SUNation Energy; Suniva",
    "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/22701/000114036126048492/ny20075765x5_s4.htm",
+     "title": "SUNation Energy, Form S-4",
+     "page_age": "",
+     "passages": [
+      "On June 5, 2026, SUNation Energy, Inc. ... entered into an Agreement and Plan of Merger ... SUNation will change its corporate name to \"Suniva Inc.\" ... pre-Merger Suniva stockholders are expected to own approximately 98.3% of the combined company ... will be fully vested and converted into shares of SUNation Common Stock at the Exchange Ratio ... the Merger Consideration of $700.0 million to be paid by SUNation was fair"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar_v10",
+      "day": "2026-12-22"
+     }
+    },
     {
      "url": "https://www.sec.gov/Archives/edgar/data/22701/000002270126000012/sune-20260930x10q.htm",
      "title": "SUNation Energy Form 10-Q, third quarter 2026",
@@ -1751,9 +1950,9 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "On June 5, 2026, the Company entered into an Agreement and Plan of Merger (the \"Merger Agreement\") with SUNation Merger Sub, Inc., a Delaware corporation and a wholly-owned subsidiary of the Company (the \"Merger Sub\"), and Suniva, Inc., a Delaware corporation (\"Suniva\")",
+   "said": "On June 5, 2026, SUNation Energy, Inc. ... entered into an Agreement and Plan of Merger ... SUNation will change its corporate name to \"Suniva Inc.\" ... pre-Merger Suniva stockholders are expected to own approximately 98.3% of the combined company ... will be fully vested and converted into shares of SUNation Common Stock at the Exchange Ratio ... the Merger Consideration of $700.0 million to be paid by SUNation was fair",
    "checked": {
-    "by": "second reader, homesolar_v2",
+    "by": "second reader, homesolar_v10",
     "day": "2026-12-22"
    },
    "state": {
@@ -1767,7 +1966,7 @@
     "publisher": "SUNation Energy, Form S-4",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v2",
+     "by": "second reader, homesolar_v10",
      "day": "2026-12-22"
     }
    }
@@ -1921,7 +2120,7 @@
   },
   {
    "date": "2026-04-28",
-   "what": "Sunrun priced a USD 584 million sale of notes backed by the leases and power agreements of 38,706 home systems, its first of the year.",
+   "what": "Sunrun priced a USD 584 million sale of notes backed by the leases and power agreements of 38,706 home systems, its first of the year, at 6.30 percent interest. The notes equal 79.3 percent of the value Sunrun puts on its share of those payments, discounted at 7.5 percent a year.",
    "kind": "private round or project finance",
    "rank": 1,
    "parties": "Sunrun; Atlas SP",
@@ -1931,40 +2130,40 @@
      "title": "Sunrun Prices $584 Million Securitization of Residential Solar and Storage Assets",
      "page_age": "",
      "passages": [
-      "SAN FRANCISCO, April 28, 2026 (GLOBE NEWSWIRE) ... today announced it has priced a securitization of leases and power purchase agreements. The securitization is Sunrun's sixteenth securitization since 2015 and first issuance in 2026. ... This $584 million securitization transaction ... The notes are backed by a diversified portfolio of 38,706 systems"
+      "SAN FRANCISCO, April 28, 2026 ... The securitization is Sunrun's sixteenth securitization since 2015 and first issuance in 2026. ... This $584 million securitization transaction ... The Class A Notes were priced with a coupon of 6.30%. ... The initial balance of the Class A Notes represents a 79.3% advance rate on the Securitization Share of ADSAB (present value using a 7.5% discount rate). ... The notes are backed by a diversified portfolio of 38,706 systems"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar 2",
-      "day": "2026-12-21"
+      "by": "second reader, homesolar_v10",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "SAN FRANCISCO, April 28, 2026 (GLOBE NEWSWIRE) ... today announced it has priced a securitization of leases and power purchase agreements. The securitization is Sunrun's sixteenth securitization since 2015 and first issuance in 2026. ... This $584 million securitization transaction ... The notes are backed by a diversified portfolio of 38,706 systems",
+   "read": "2026-12-22",
+   "said": "SAN FRANCISCO, April 28, 2026 ... The securitization is Sunrun's sixteenth securitization since 2015 and first issuance in 2026. ... This $584 million securitization transaction ... The Class A Notes were priced with a coupon of 6.30%. ... The initial balance of the Class A Notes represents a 79.3% advance rate on the Securitization Share of ADSAB (present value using a 7.5% discount rate). ... The notes are backed by a diversified portfolio of 38,706 systems",
    "checked": {
-    "by": "second reader, homesolar 2",
-    "day": "2026-12-21"
+    "by": "second reader, homesolar_v10",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
     "date": "2026-08-04",
-    "what": "Sunrun priced its next one, USD 267 million, on 4 August 2026, and called it its second of the year.",
+    "what": "Sunrun priced its second sale of the year, USD 267 million, on 4 August 2026 at almost the same interest, 6.28 percent.",
     "pages": [
      "https://investors.sunrun.com/news-events/press-releases/detail/377/sunrun-prices-267-million-securitization-of-residential"
     ],
-    "said": "SAN FRANCISCO, Aug. 04, 2026 (GLOBE NEWSWIRE) ... The securitization is Sunrun's seventeenth securitization since 2015 and second issuance in 2026. ... This $267 million public securitization",
+    "said": "SAN FRANCISCO, Aug. 04, 2026 ... second issuance in 2026. ... The $267 million Class A Notes ... were priced with a coupon of 6.28%.",
     "publisher": "Sunrun",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar 2",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v10",
+     "day": "2026-12-22"
     }
    }
   },
@@ -2210,6 +2409,55 @@
     "checked": {
      "by": "second reader, homesolar, cells and series",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-03-24",
+   "what": "In a survey of more than 600 solar professionals early in 2026 by the software maker Aurora Solar, 55 percent of installers said that leases and power purchase agreements were now their most popular way to pay, ahead of loans and cash. For 2026, 65 percent expected them to make up more than half of their sales.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Aurora Solar",
+   "sources": [
+    {
+     "url": "https://aurorasolar.com/news/aurora-solar-snapshot-reveals-solar-enters-new-era-as-financing-and-resilience-overtake-incentives/",
+     "title": "Aurora Solar Snapshot Reveals Solar Enters New Era as Financing and Resilience Overtake Incentives",
+     "page_age": "",
+     "passages": [
+      "March 24, 2026 - SAN FRANCISCO - Aurora Solar ... surveys of 1,112 homeowners and more than 600 solar professionals conducted in early 2026. ... 55% of installers say third-party ownership (TPO) is now their most popular financing option, ahead of loans and cash, and 65% expect TPO to account for more than half of their 2026 sales volume."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "March 24, 2026 - SAN FRANCISCO - Aurora Solar ... surveys of 1,112 homeowners and more than 600 solar professionals conducted in early 2026. ... 55% of installers say third-party ownership (TPO) is now their most popular financing option, ahead of loans and cash, and 65% expect TPO to account for more than half of their 2026 sales volume.",
+   "checked": {
+    "by": "second reader, homesolar_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-03-24",
+    "what": "In a survey of more than 600 solar professionals early in 2026 by the software maker Aurora Solar, 55 percent of installers said that leases and power purchase agreements were now their most popular way to pay, ahead of loans and cash.",
+    "pages": [
+     "https://aurorasolar.com/news/aurora-solar-snapshot-reveals-solar-enters-new-era-as-financing-and-resilience-overtake-incentives/"
+    ],
+    "said": "more than 600 solar professionals conducted in early 2026. ... 55% of installers say third-party ownership (TPO) is now their most popular financing option, ahead of loans and cash",
+    "publisher": "Aurora Solar",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v10",
+     "day": "2026-12-22"
     }
    }
   },
@@ -2574,7 +2822,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar_v1",
+      "by": "second reader, homesolar_v10",
       "day": "2026-12-22"
      }
     }
@@ -2586,21 +2834,21 @@
    "read": "2026-12-22",
    "said": "On January 15, 2026, Eaton invested $75 million in SPAN for a stake of approximately 7 percent. SPAN is a manufacturer of smart panel and power controls technology to further enable affordable home electrification at scale.",
    "checked": {
-    "by": "second reader, homesolar_v1",
+    "by": "second reader, homesolar_v10",
     "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
-    "date": "2026-03-09",
-    "what": "Eaton and SPAN announced on 9 March 2026 that they would also develop products together and widen distribution.",
+    "date": "2026-01-27",
+    "what": "SPAN reported on 27 January 2026 that it had sold USD 163,252,859 of its shares to 15 investors, the first of them on the day Eaton invested. Whether Eaton's investment is part of that sum is not stated.",
     "pages": [
-     "https://www.span.io/blog/announcing-our-collaboration-with-eaton"
+     "https://www.sec.gov/Archives/edgar/data/1763476/000176347626000001/xslFormDX01/primary_doc.xml"
     ],
-    "said": "3/9/2026 ... The partnership includes a $75 million investment from Eaton and a plan to increase distribution and to co-develop innovative products.",
-    "publisher": "SPAN",
+    "said": "Name of Issuer Span.IO, Inc. ... Date of First Sale 2026-01-15 ... Total Amount Sold $163,252,859 USD ... enter the total number of investors who already have invested in the offering: 15 ... Chief Executive Officer 2026-01-27",
+    "publisher": "SPAN (Span.IO, Inc.), Form D",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v1",
+     "by": "second reader, homesolar_v10",
      "day": "2026-12-22"
     }
    }
@@ -2623,7 +2871,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar 3",
+      "by": "second reader, homesolar_v10",
       "day": "2026-12-22"
      }
     }
@@ -2635,13 +2883,13 @@
    "read": "2026-12-22",
    "said": "January 06, 2026 ... The partnership is expected to ultimately finance over 300 megawatts of capacity across more than 40,000 home power plants across the country. Under the agreement, which closed in December 2025, HASI will invest up to $500 million over an 18-month period into a newly formed joint venture with Sunrun.",
    "checked": {
-    "by": "second reader, homesolar 3",
+    "by": "second reader, homesolar_v10",
     "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
     "date": "2026-02-26",
-    "what": "Sunrun said again that HASI's money, up to USD 500 million, goes in over an 18-month period; the venture closed in December 2025.",
+    "what": "The venture closed in December 2025 and is to pay for more than 300 megawatts of home systems.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1469367/000162828026012266/q4258-kexhibit991.htm"
     ],
@@ -2649,7 +2897,7 @@
     "publisher": "Sunrun",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar 3",
+     "by": "second reader, homesolar_v10",
      "day": "2026-12-22"
     }
    }
@@ -2756,5 +3004,7 @@
  "leads": [],
  "left_out": [],
  "passes": [],
- "gaps": []
+ "gaps": [
+  "2026-12-08 The solar trade group counted 870 MW of home: told once, and no later held line says where it stands"
+ ]
 }

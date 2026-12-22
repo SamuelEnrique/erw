@@ -25,12 +25,6 @@
   ],
   "ranks": [
    {
-    "date": "2026-09-08",
-    "event": "The U.S. Environmental Protection Agency announced the start of the final phase of battery clea",
-    "rank": 3,
-    "why": "a fire's cleanup, not surplus power"
-   },
-   {
     "date": "2026-12-01",
     "event": "MN8 Energy, owner of the Pome battery",
     "rank": 3,
@@ -111,5 +105,34 @@
     "why": "the same finding as the line of that day on BP's damages"
    }
   ]
+ },
+ "uranium": {
+  "neighbors": {
+   "names": [
+    "Oklo",
+    "X-energy",
+    "Antares",
+    "Radiant",
+    "NANO Nuclear Energy",
+    "Constellation Energy"
+   ],
+   "as": "which build or run reactors and buy the fuel"
+  },
+  "companies": [],
+  "ranks": []
+ },
+ "ev": {
+  "neighbors": {
+   "names": [
+    "Mitra EV",
+    "L-Charge",
+    "SparkCharge",
+    "EV Realty",
+    "Terawatt Infrastructure"
+   ],
+   "as": "which charge vehicle fleets and not the public"
+  },
+  "companies": [],
+  "ranks": []
  }
 }

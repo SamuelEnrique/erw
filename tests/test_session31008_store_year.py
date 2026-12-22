@@ -346,7 +346,7 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
             SR.set_aside(lst, ev, lambda *_: None, d)
             self.assertEqual([c["name"] for c in lst["companies"]], ["B"])
             self.assertEqual([e["rank"] for e in ev["events"]], [2, 1])
-            self.assertEqual(SR.aside("other", d), {"companies": [], "ranks": []})
+            self.assertEqual(SR.aside("other", d), {"companies": [], "ranks": [], "neighbors": {}})
 
     def test_every_entry_left_aside_names_a_company_or_an_event_of_the_store_and_says_why(self):
         base = SR.STORE
@@ -467,6 +467,15 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
                "amount": "47 million USD", "investors": "Shell", "sources": ["S1"]}
         text = R.lead_of_rows([row], no)
         self.assertIn("a sum that also counts an earlier UK government grant", str(text))
+
+    def test_a_company_beside_the_niche_does_not_lead_its_capital(self):
+        import run as R
+        no = lambda *_: None      # noqa: E731
+        row = lambda c, amt: {"date": "2026-05-01", "company": c, "kind": "Series C", "amount": amt, "investors": "x", "sources": ["S1"]}      # noqa: E731
+        got = R.lead_of_rows([row("Antares", "470 million USD"), row("DISA Uranium", "105 million USD")], no, {"names": ["Antares"], "as": "which build reactors"})["text"]
+        self.assertIn("DISA Uranium's: Series C, USD 105 million", got)
+        self.assertIn("The row of Antares, which build reactors, is in the table and not in this comparison.", got)
+        self.assertIn("Antares", R.lead_of_rows([row("Antares", "470 million USD")], no)["text"])
 
     def test_the_bound_and_the_day_of_a_round_stay_with_it(self):
         import run as R

@@ -56,7 +56,7 @@
     "value": "CS Technology Ventures, LLC, the company that offers GridTracker and Interconnection.fyi",
     "as": "owner",
     "url": "https://www.gridtracker.io/terms-of-use",
-    "said": "GridTracker Energy Intelligence Platform ... CS Technology Ventures, LLC Terms of Use Last Modified: April 3, 2026 ... services offered from time to time (\"Services\") of CS Technology Ventures, LLC (hereinafter, \"Company\")",
+    "said": "GridTracker Energy Intelligence Platform ... CS Technology Ventures, LLC Terms of Use Last Modified: April 3, 2026 ... interconnection.fyi services offered from time to time (\"Services\") of CS Technology Ventures, LLC (hereinafter, \"Company\")",
     "publisher": "GridTracker"
    },
    "not_found": {
@@ -268,7 +268,7 @@
    "rank": 1,
    "url": "https://newsletter.interconnection.fyi/p/big-withdrawals-in-wecc-batch-zero",
    "title": "Big Withdrawals in WECC, Batch Zero Pauses in TX, and more",
-   "said": "All six grid operators answered FERC's large load show cause orders on August 17. FERC issued the orders on June 18 and directed each RTO and ISO to demonstrate that its tariff appropriately handles the interconnection of large and co-located loads.",
+   "said": "FERC issued the orders on June 18 and directed each RTO and ISO to demonstrate that its tariff appropriately handles the interconnection of large and co-located loads.",
    "publisher": "GridTracker (Interconnection.fyi)",
    "state": {
     "is": "followed",
@@ -499,11 +499,11 @@
   {
    "gap": "CAISO's quarterly count shows that developers withdrew 37 re",
    "date": "2026-09",
-   "what": "Developers leave CAISO's queue mostly after they see study results, its quarterly count shows. Under its present interconnection rules 37 requests were withdrawn in the fourth quarter of 2025, when the first cluster study was finished for 145, and none in the quarter after. Another 8 left in the second quarter of 2026, when the restudy was finished for 102, and 15 in the third.",
+   "what": "Under CAISO's present interconnection rules 37 requests were withdrawn in the fourth quarter of 2025, when the cluster study was finished for 145, its quarterly count shows. None left in the next quarter, 8 did in the second quarter of 2026, when the restudy was finished for 102, and 15 in the third. Another 25 had left in the second quarter of 2025, before any of these studies was finished.",
    "kind": "record or published count",
    "parties": "CAISO",
    "law": false,
-   "rank": 2,
+   "rank": 1,
    "url": "https://www.caiso.com/documents/ferc-845-interconnection-study-statistics-ris-kk-3-6-1.pdf",
    "title": "CAISO Interconnection Statistics Quarterly Report, Resource Interconnection Standards",
    "said": "Resource Interconnection Standards Q1 2025 Q2 2025 Q3 2025 Q4 2025 Q1 2026 Q2 2026 Q3 2026 ... (A) IRs that have Completed Cluster Study 0 0 0 145 0 0 0 ... (A) Number of Interconnection Requests that had Cluster Restudies completed 0 0 0 0 0 102 0 ... (A) Number of Interconnection Requests that had Facilities Studies completed 0 0 0 0 0 0 0 ... (A) IRs Withdrawn during Quarter 0 25 0 37 0 8 15",
@@ -545,6 +545,36 @@
     "date": "2026-12-17",
     "what": "FERC denied RWE Americas' complaint against PJM's removal of five projects from the interconnection process: batteries of 149, 51, 200 and 200 MW and a wind farm of 100 MW. RWE had filed 22 applications, of which 16 were accepted. The case turned on faults left after the one chance to correct them, such as errors in the batteries' models, and on the wind farm's proof of site control, which another RWE request also used."
    }
+  }
+ ],
+ "key_figures": [
+  {
+   "date": "2026-07-14",
+   "event": "Withdrawals from US interconnection queues slowed to 245 GW "
+  },
+  {
+   "date": "2026-06",
+   "event": "Over 750 GW of capacity withdrew from US interconnection que"
+  },
+  {
+   "date": "2026-11-05",
+   "event": "The cost of grid upgrades separated the projects that left M"
+  },
+  {
+   "date": "2026-06",
+   "event": "A signed interconnection agreement does not mean that a proj"
+  },
+  {
+   "date": "2026-06",
+   "event": "Solar and battery projects make up most of those that leave "
+  },
+  {
+   "date": "2026-06",
+   "event": "The capacity still active in US interconnection queues fell "
+  },
+  {
+   "date": "2026-12-10",
+   "event": "The large load in ERCOT's Batch Zero fell about 7% in three "
   }
  ],
  "permission": [

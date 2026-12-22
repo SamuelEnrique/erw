@@ -56,10 +56,10 @@ def aside(key, folder=None):
     of time to connect: Emerald AI's round led a report whose scope leaves datacenters out)."""
     path = os.path.join(folder or STORE, "aside.json")
     if not key or not os.path.exists(path):
-        return {"companies": [], "ranks": []}
+        return {"companies": [], "ranks": [], "neighbors": {}}
     with open(path, encoding="utf-8") as f:
         got = json.load(f).get(key) or {}
-    return {"companies": got.get("companies") or [], "ranks": got.get("ranks") or []}
+    return {"companies": got.get("companies") or [], "ranks": got.get("ranks") or [], "neighbors": got.get("neighbors") or {}}
 
 
 def set_aside(lst, ev_store, log, folder=None):

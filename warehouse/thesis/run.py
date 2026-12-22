@@ -1787,11 +1787,21 @@ def in_parts(row, log):
     return dict(row, amount=f"USD {words}: {said}")
 
 
-def lead_of_rows(rounds, log):
+def beside_niche(rounds, neighbors):
+    """(the rows a niche's Capital lead may name, the companies left out of it). Chain 975 (both readers of uranium try 4: "the
+    largest private round below is Antares'", a reactor maker, in a report whose scope leaves reactors out; reader b of EV try 4: fleet
+    depots leading public charging): the store names the companies beside the niche, whose rows stay in the table (aside.json)."""
+    names = [n.lower() for n in (neighbors or {}).get("names") or []]
+    out = [x for x in rounds if any(re.match(rf"{re.escape(n)}\b", str(x.get("company") or "").lower()) for n in names)]
+    return [x for x in rounds if x not in out], list(dict.fromkeys(re.sub(r"\s*\([^)]*\)", "", str(x["company"])).strip() for x in out))
+
+
+def lead_of_rows(rounds, log, neighbors=None):
     """Chain 975 (every rehearsal's writer: "Among the public money found is in federal loans", "Among the new money is
     Aemetis Biogas' amendment", a lead that cited pages of other rows): the Capital lead of a niche with a checked store,
     written from the table under it: its largest private round, its largest public award, its largest other deal, each by
     the row's own words and pages. "Below" is all it claims."""
+    rounds, beside = beside_niche(rounds, neighbors)
     def of(rows, name):
         best = max(((whole_price(x["amount"]) or max(usd_amounts(x["amount"]) or [0]), x) for x in rows), key=lambda t: t[0], default=(0, None))
         if not best[0]:
@@ -1848,6 +1858,10 @@ def lead_of_rows(rounds, log):
         return None
     ids = list(dict.fromkeys(i for _, x in said for i in x["sources"][:2]))
     log(f"    capital fact: written from the table's own rows ({len(said)} sentence(s))")
+    if beside:
+        log(f"    capital fact: {', '.join(beside)} stand beside the niche; their rows lead nothing")
+        said.append((f"The {'rows' if len(beside) > 1 else 'row'} of {' and '.join([', '.join(beside[:-1]), beside[-1]] if len(beside) > 1 else beside)}, {neighbors['as']}, "
+                     f"{'are' if len(beside) > 1 else 'is'} in the table and not in this comparison.", None))
     return {"text": " ".join(t for t, _ in said), "sources": ids}
 
 
@@ -6178,7 +6192,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     report = {"version": REPORT_VERSION, "niche": niche, "stage": stage, "geography": geography, "built": ip.utc_iso(dt.datetime.now(dt.timezone.utc)),
               "sources": [], "scope": scope, "trends": trends,
               "landscape": {"fact": {"text": "", "sources": []}, "rule": "", "companies": []}, "funnel": {"stages": [], "companies": []}, "pipeline": {"companies": []},
-              "capital": {"fact": (lead_of_rows(rounds, log) if getattr(r, "store_rows", None) else None) or public_offering_not_private(financings_word(lead_sources_of_rows(capital_lead(gone_named(no_rows_talk(found_not_largest(largest_checked(F(T(w.get("capital", "") or cap["fact"], cap_ids or cap["fact_sources"], "capital fact")), rounds, changed, log), log), log), log, rounds), rounds, log), rounds, log), rounds, log), rounds, log), "rounds": [in_parts(buyers_words(x), log) if getattr(r, "store_rows", None) else buyers_words(x) for x in rounds]},
+              "capital": {"fact": (lead_of_rows(rounds, log, st_.aside(getattr(r, "store_key", ""))["neighbors"]) if getattr(r, "store_rows", None) else None) or public_offering_not_private(financings_word(lead_sources_of_rows(capital_lead(gone_named(no_rows_talk(found_not_largest(largest_checked(F(T(w.get("capital", "") or cap["fact"], cap_ids or cap["fact_sources"], "capital fact")), rounds, changed, log), log), log), log, rounds), rounds, log), rounds, log), rounds, log), rounds, log), "rounds": [in_parts(buyers_words(x), log) if getattr(r, "store_rows", None) else buyers_words(x) for x in rounds]},
               "incumbents": {"fact": gone_from_lead(named_have_rows(F(T(w.get("incumbents", "") or m2["incumbents"]["fact"], inc_ids or m2["incumbents"]["fact_sources"], "incumbents fact")), players, log), players, log), "players": players},
               "risks": risks, "policy": policy, "timing": timing, "open_questions": questions,
               "connector_tabs": {"note": CONNECTOR_NOTE, "columns": CONNECTOR_TABS}}

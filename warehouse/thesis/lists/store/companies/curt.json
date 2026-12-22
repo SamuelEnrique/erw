@@ -510,16 +510,16 @@
     }
    },
    "owner": {
-    "value": "Mercuria Clean Energy Investments BV and WSI Fund II Holdings, LP (preferred units), and former Greenbacker holders, issued about 243.3 million common units in December 2026",
+    "value": "Mercuria Clean Energy Investments BV and WSI Fund II Holdings, LP, through preferred units; and the former holders of Greenbacker Renewable Energy Company, who received about 243.3 million common units when it merged into MN8's group on 1 December 2026",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/2136853/000213685326000005/mn8-20261124.htm"
     ],
-    "said": "MN8 paid approximately $84.6 million in cash and issued approximately 243.3 million MN8 Common Units as closing consideration. ... On March 28, 2024, MN8 Energy issued 325,000,000 Series A Preferred Units to Mercuria Clean Energy Investments BV and WSI Fund II Holdings, LP (the “Initial Preferred Unit Holders”).",
+    "said": "Monarch Merger Sub merged with and into Greenbacker (the “Merger”), with Greenbacker surviving the Merger as a direct, wholly owned subsidiary of MN8 Energy ... MN8 paid approximately $84.6 million in cash and issued approximately 243.3 million MN8 Common Units as closing consideration. ... Mercuria Clean Energy Investments BV and WSI Fund II Holdings, LP",
     "publisher": "MN8 Energy Holdings, Form 8-K of 1 December 2026",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_companies",
-     "day": "2026-12-21"
+     "by": "second reader, curt_v10",
+     "day": "2026-12-22"
     },
     "as": "investors"
    },
@@ -1885,7 +1885,7 @@
     "publisher": "Crusoe",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v5",
+     "by": "second reader, curt_v10",
      "day": "2026-12-22"
     }
    },
@@ -1898,13 +1898,13 @@
     "publisher": "Crusoe",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v5",
+     "by": "second reader, curt_v10",
      "day": "2026-12-22"
     },
     "as": "investors"
    },
    "round": {
-    "value": "Series F, USD 3.9 billion, at a valuation of USD 30.9 billion after the money",
+    "value": "Series F, first closing, anticipated USD 3.9 billion in all, the part closed so far not stated, at a valuation of USD 30.9 billion after the money",
     "pages": [
      "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding"
     ],
@@ -1912,12 +1912,12 @@
     "publisher": "Crusoe",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v5",
+     "by": "second reader, curt_v10",
      "day": "2026-12-22"
     },
     "date": "2026-09-17",
-    "kind": "Series F",
-    "amount": "USD 3.9 billion, at a valuation of USD 30.9 billion after the money",
+    "kind": "Series F, first closing",
+    "amount": "anticipated USD 3.9 billion in all, the part closed so far not stated, at a valuation of USD 30.9 billion after the money",
     "investors": "Atreides Management, Mubadala Capital and Valor Equity Partners (co-leads), with Founders Fund, GIC, NVIDIA, Qatar Investment Authority, Radical Ventures and TPG among others",
     "class": "equity round"
    },
@@ -1932,7 +1932,7 @@
     "publisher": "Public Utility Commission of Texas",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v5",
+     "by": "second reader, curt_v10",
      "day": "2026-12-22"
     },
     "as_of": "2026-07-24"
@@ -1977,6 +1977,283 @@
      "day": "2026-12-22"
     },
     "as_of": "2026-12-11"
+   }
+  },
+  {
+   "name": "LineVision",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.linevisioninc.com/news/linevision-secures-capital-to-accelerate-global-deployment"
+    ],
+    "said": "today announced its Series D financing round led by new investors with deep energy-sector experience, Centaurus Capital and New System Ventures, with additional participation from National Grid Partners and other existing investors, for a total of up to $37.5 million.",
+    "publisher": "LineVision",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v10",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Centaurus Capital, New System Ventures, National Grid Partners and other existing investors",
+    "pages": [
+     "https://www.linevisioninc.com/news/linevision-secures-capital-to-accelerate-global-deployment"
+    ],
+    "said": "today announced its Series D financing round led by new investors with deep energy-sector experience, Centaurus Capital and New System Ventures, with additional participation from National Grid Partners and other existing investors, for a total of up to $37.5 million.",
+    "publisher": "LineVision",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v10",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series D, up to USD 37.5 million",
+    "pages": [
+     "https://www.linevisioninc.com/news/linevision-secures-capital-to-accelerate-global-deployment"
+    ],
+    "said": "BOSTON, September 17, 2026 - LineVision, Inc. (“LineVision”) today announced its Series D financing round led by new investors with deep energy-sector experience, Centaurus Capital and New System Ventures, with additional participation from National Grid Partners and other existing investors, for a total of up to $37.5 million.",
+    "publisher": "LineVision",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v10",
+     "day": "2026-12-22"
+    },
+    "date": "2026-09-17",
+    "kind": "Series D",
+    "amount": "up to USD 37.5 million",
+    "investors": "Centaurus Capital and New System Ventures (leads), with National Grid Partners and other existing investors",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Smart Wires",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.smartwires.com/investors-landing-page/"
+    ],
+    "said": "Smart Wires Technology Ltd was previously listed on the Nasdaq First North Growth Market. Its last trading day was 7 March 2023.",
+    "publisher": "Smart Wires",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v10",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "BP Energy Partners and Keystone Group",
+    "pages": [
+     "https://www.smartwires.com/2025/01/29/smart-wires-raises-65-million-in-growth-capital-to-unlock-electric-grid-capacity-with-backing-from-bp-energy-partners/"
+    ],
+    "said": "January 29, 2025 ... Smart Wires today announced it has raised $65 million to propel its growth ... The funding includes new investments from BP Energy Partners alongside significant contributions from Keystone Group.",
+    "publisher": "Smart Wires",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v10",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Growth capital, USD 65 million",
+    "pages": [
+     "https://www.smartwires.com/2025/01/29/smart-wires-raises-65-million-in-growth-capital-to-unlock-electric-grid-capacity-with-backing-from-bp-energy-partners/"
+    ],
+    "said": "January 29, 2025 ... Smart Wires today announced it has raised $65 million to propel its growth ... The funding includes new investments from BP Energy Partners alongside significant contributions from Keystone Group.",
+    "publisher": "Smart Wires",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v10",
+     "day": "2026-12-22"
+    },
+    "date": "2025-01-29",
+    "kind": "Growth capital",
+    "amount": "USD 65 million",
+    "investors": "BP Energy Partners and Keystone Group",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Maker of SmartValve, a device that steers power from full lines to ones with room, and of line ratings that follow the weather; chosen in October 2026 for a federal grant with NorthWestern Energy on a Montana-Wyoming line",
+    "pages": [
+     "https://www.smartwires.com/2026/10/05/northwestern-energy-and-smart-wires-to-deploy-advanced-transmission-technologies-on-montana-wyoming-transmission-corridor/"
+    ],
+    "said": "NorthWestern Energy and Smart Wires are selected for grant funding ... The project will use advanced flow control and dynamic line rating technologies to address transmission constraints ... By deploying SmartValve™ advanced power flow control to address the corridor’s limiting element",
+    "publisher": "Smart Wires",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v10",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-10-05"
+   }
+  },
+  {
+   "name": "Heimdall Power",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.heimdallpower.com/news/heimdall-power-raises-25-million-usd-series-b-to-accelerate-power-grid-optimization-globally"
+    ],
+    "said": "today announced a $25 million USD capital raise in a Series B financing.",
+    "publisher": "Heimdall Power",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v10",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Orlen, NRP Zero, the Steinsvik Family Office, Investinor, Eviny, Hafslund, Lyse and Sarsia Seed",
+    "pages": [
+     "https://www.heimdallpower.com/news/heimdall-power-raises-25-million-usd-series-b-to-accelerate-power-grid-optimization-globally"
+    ],
+    "said": "The round was co-led by the international energy company Orlen, Nordic cleantech fund NRP Zero, and the Steinsvik Family Office. Existing shareholders, including Investinor, Eviny, Hafslund, Lyse, and Sarsia Seed, participated in the round",
+    "publisher": "Heimdall Power",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v10",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series B, USD 25 million",
+    "pages": [
+     "https://www.heimdallpower.com/news/heimdall-power-raises-25-million-usd-series-b-to-accelerate-power-grid-optimization-globally"
+    ],
+    "said": "July 16, 2024 ... today announced a $25 million USD capital raise in a Series B financing. The round was co-led by the international energy company Orlen, Nordic cleantech fund NRP Zero, and the Steinsvik Family Office. Existing shareholders, including Investinor, Eviny, Hafslund, Lyse, and Sarsia Seed, participated in the round",
+    "publisher": "Heimdall Power",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v10",
+     "day": "2026-12-22"
+    },
+    "date": "2024-07-16",
+    "kind": "Series B",
+    "amount": "USD 25 million",
+    "investors": "Orlen, NRP Zero and the Steinsvik Family Office (co-leads)",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Maker of sensors for power lines and of software that shows how much more the lines can carry; Pacific Gas and Electric put them on trial in California in December 2025, partly to reduce congestion",
+    "pages": [
+     "https://www.heimdallpower.com/news/pg-e-powers-ahead-on-breakthrough-grid-innovation-with-heimdall-power"
+    ],
+    "said": "Pacific Gas and Electric Company (PG&E) announced the successful launch of the Heimdall Power solution as part of a Dynamic Line Rating (DLR) and asset health monitoring pilot. ... PG&E is testing three solutions, including Heimdall Power’s, as part of ongoing efforts to reduce congestion",
+    "publisher": "Heimdall Power",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v10",
+     "day": "2026-12-22"
+    },
+    "as_of": "2025-12-16"
+   }
+  },
+  {
+   "name": "Base Power",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.lsvp.com/company/base-power/"
+    ],
+    "said": "**Status:** Private",
+    "publisher": "Lightspeed Venture Partners, an investor",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v10",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Lightspeed Venture Partners, among others",
+    "pages": [
+     "https://www.lsvp.com/company/base-power/"
+    ],
+    "said": "**Invested:** 2025 - **Funds:** LSVP",
+    "publisher": "Lightspeed Venture Partners",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v10",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": null,
+   "gaps": [
+    "round: Its Series D of 3 August 2026 stands on its release at businesswire.com, which could not be read (robots.txt timed out, tried five times), and in trade press; its own press, careers, core, about and utilities pages and its investors' pages (Lightspeed, a16z, CapitalG, Valor, Thrive, Altimeter, Addition, JPMorganChase) tell only the Series C or the USD 2.5 billion raised to date"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Texas company that puts batteries in homes, sells the homes their power and runs the batteries as one fleet for the grid; it counts more than 40,000 homes and USD 2.5 billion raised to date",
+    "pages": [
+     "https://www.basepowercompany.com/careers"
+    ],
+    "said": "Build the future of American power ... 2023 Founded in Austin, TX $2.5B Raised to date ... 40,000+ Homes powered ... Base Power is deploying a network of distributed batteries to protect American families from outages",
+    "publisher": "Base Power",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v10",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-22"
+   }
+  },
+  {
+   "name": "Jupiter Power",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://jupiterpower.io/samsung-sdi-secures-16-gwh-lfp-battery-order-from-jupiter-power-in-u-s/"
+    ],
+    "said": "Jupiter Power, backed by Global Infrastructure Partners (GIP), a part of BlackRock",
+    "publisher": "Jupiter Power (release of Samsung SDI)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v10",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Global Infrastructure Partners, part of BlackRock",
+    "pages": [
+     "https://jupiterpower.io/samsung-sdi-secures-16-gwh-lfp-battery-order-from-jupiter-power-in-u-s/"
+    ],
+    "said": "Jupiter Power, backed by Global Infrastructure Partners (GIP), a part of BlackRock",
+    "publisher": "Jupiter Power (release of Samsung SDI)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v10",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Austin owner and operator of large batteries, with projects running and being built in Texas; it has 5.6 GW and 19.7 GWh operating, in construction or under contract across the country",
+    "pages": [
+     "https://jupiterpower.io/jupiter-power-secures-1-4-billion-in-project-financing-for-ten-utility-scale-battery-energy-storage-projects/"
+    ],
+    "said": "supporting ten utility-scale battery energy storage system (BESS) projects in Texas and Michigan ... The company currently has 5.6 GW / 19.7 GWh of projects operating, in construction or under contract",
+    "publisher": "Jupiter Power",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v10",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-16"
    }
   }
  ],
@@ -2054,5 +2331,7 @@
    }
   }
  ],
- "gaps": []
+ "gaps": [
+  "Base Power: round: Its Series D of 3 August 2026 stands on its release at businesswire.com, which could not be read (robots.txt timed out, tried five times), and in trade press; its own press, careers, core, about and utilities pages and its investors' pages (Lightspeed, a16z, CapitalG, Valor, Thrive, Altimeter, Addition, JPMorganChase) tell only the Series C or the USD 2.5 billion raised to date"
+ ]
 }

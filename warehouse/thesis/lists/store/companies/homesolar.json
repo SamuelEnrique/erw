@@ -35,15 +35,15 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Puts solar and batteries on homes with no upfront cost, for a subscription; its own installations grew 9 percent in a year in the third quarter of 2026, while new subscribers were 24 percent fewer, and 75 percent took a battery",
+    "value": "Puts solar and batteries on homes with no upfront cost, for a subscription, and has 1,057,695 subscribers; in the third quarter of 2026 it installed 204 MW of solar, 15 percent less than a year before, and 75 percent of its new customers took a battery",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070143/exhibit991q326.htm"
     ],
-    "said": "Sunrun has returned its direct business to growth, with installations increasing 9% year-over-year. ... In the third quarter of 2026, Subscriber Additions were 22,957, a 24% decrease compared to the third quarter of 2025. ... Storage Attachment Rate was 75% in the third quarter of 2026 compared to 70% in the prior year period. ... As the pioneer of home energy systems offered through a no-upfront-cost subscription model",
+    "said": "As of September 30, 2026, Sunrun had 1,057,695 Subscribers. ... Solar Capacity Installed was 204 megawatts in the third quarter of 2026, a 15% decrease from the third quarter of 2025. ... Storage Attachment Rate was 75% in the third quarter of 2026 compared to 70% in the prior year period. ... As the pioneer of home energy systems offered through a no-upfront-cost subscription model",
     "publisher": "Sunrun",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v1",
+     "by": "second reader, homesolar_v10",
      "day": "2026-12-22"
     },
     "as_of": "2026-09-30"
@@ -1458,13 +1458,13 @@
     "publisher": "SPAN (Span.IO, Inc.), Form D of 27 January 2026",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v2",
+     "by": "second reader, homesolar_v10",
      "day": "2026-12-22"
     },
     "date": "2026-01-15",
     "kind": "equity round, series not named",
     "amount": "USD 163,252,859 sold of USD 175,842,412 offered",
-    "investors": "15 investors, none named in the filing",
+    "investors": "15 investors, not named; Eaton invested USD 75 million on the same day, and whether that is part of the sum is not stated",
     "class": "equity round"
    },
    "gaps": [],
@@ -1520,11 +1520,125 @@
     },
     "as_of": "2025-08-12"
    }
+  },
+  {
+   "name": "Base Power",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.lsvp.com/companies/base-power.md"
+    ],
+    "said": "# Base Power ... **Status:** Private",
+    "publisher": "Lightspeed, an investor in Base Power",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v10",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Lightspeed",
+    "pages": [
+     "https://www.lsvp.com/stories/modernizing-the-electric-grid-our-investment-in-base-power.md"
+    ],
+    "said": "we're proud to deepen our partnership with [Base Power](https://www.basepowercompany.com/) for their Series C.",
+    "publisher": "Lightspeed, an investor in Base Power",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v10",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": null,
+   "gaps": [
+    "round: the second reader marked what was found wrong: A later round exists: Base Power announced a Series D of USD 1 billion on 3 August 2026 at a USD 13 billion post-money valuation, led by Ribbit, Addition, Valor Equity Partners and JPMorganChase's Strategic Investment Group, with Lightspeed among the existing investors re-investing (nacleanenergy.com, 3 August 2026; evertiq.com, 5 August 2026); the Series C of October 2025 is not the latest."
+   ],
+   "leads": [],
+   "role": {
+    "value": "A home energy company in Texas and Illinois that puts batteries on homes, with or without solar, and sells them electricity; more than 40,000 homes use it",
+    "pages": [
+     "https://www.basepowercompany.com/"
+    ],
+    "said": "Base Power is a home energy company serving Texas and Illinois that pairs a home battery with retail electricity service. ... Solar is not required, and it also works with existing solar. ... Trusted by 40,000+ homeowners across Texas and Illinois",
+    "publisher": "Base Power",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v10",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-22"
+   }
+  },
+  {
+   "name": "Daylight",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://blog.godaylight.com/daylight-fundraise"
+    ],
+    "said": "This includes $15 million in equity capital led by Framework Ventures, with participation from a16z crypto, Lerer Hippeau, M13, Room40 Ventures, and EV3.",
+    "publisher": "Daylight",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v10",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Framework Ventures, a16z crypto, Lerer Hippeau, M13, Room40 Ventures and EV3",
+    "pages": [
+     "https://blog.godaylight.com/daylight-fundraise"
+    ],
+    "said": "This includes $15 million in equity capital led by Framework Ventures, with participation from a16z crypto, Lerer Hippeau, M13, Room40 Ventures, and EV3.",
+    "publisher": "Daylight",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v10",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "equity round, series not named, USD 15 million, beside a USD 60 million project loan facility led by Turtle Hill Capital",
+    "pages": [
+     "https://blog.godaylight.com/daylight-fundraise"
+    ],
+    "said": "October 16, 2025 ... Daylight has secured $75 million in new financing to accelerate the transition to distributed energy. This includes $15 million in equity capital led by Framework Ventures, with participation from a16z crypto, Lerer Hippeau, M13, Room40 Ventures, and EV3. In parallel, Turtle Hill Capital has led a $60 million project development facility",
+    "publisher": "Daylight",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v10",
+     "day": "2026-12-22"
+    },
+    "date": "2025-10-16",
+    "kind": "equity round, series not named",
+    "amount": "USD 15 million, beside a USD 60 million project loan facility led by Turtle Hill Capital",
+    "investors": "Framework Ventures (lead), a16z crypto, Lerer Hippeau, M13, Room40 Ventures and EV3",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Puts solar and a battery on homes with nothing to pay up front, for a monthly subscription, and sends stored power from the homes to the grid when demand is high; it began in Illinois and Massachusetts",
+    "pages": [
+     "https://blog.godaylight.com/daylight-fundraise"
+    ],
+    "said": "offering a simple energy subscription that gives homeowners access to solar, battery storage, and network participation, all with no upfront cost. ... When demand spikes, the Daylight Network dispatches stored energy from participating homes back to the grid. ... We are actively originating subscriptions in Illinois and Massachusetts",
+    "publisher": "Daylight",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v10",
+     "day": "2026-12-22"
+    },
+    "as_of": "2025-10-16"
+   }
   }
  ],
  "plants": [],
  "gaps": [
   "Freedom Forever: owner: neither the court docket nor the company's own releases read here name its owners; the claims agent's site refuses automated reading",
-  "Freedom Forever: round: no release, filing or docket entry read here tells of an outside round"
+  "Freedom Forever: round: no release, filing or docket entry read here tells of an outside round",
+  "Base Power: round: the second reader marked what was found wrong: A later round exists: Base Power announced a Series D of USD 1 billion on 3 August 2026 at a USD 13 billion post-money valuation, led by Ribbit, Addition, Valor Equity Partners and JPMorganChase's Strategic Investment Group, with Lightspeed among the existing investors re-investing (nacleanenergy.com, 3 August 2026; evertiq.com, 5 August 2026); the Series C of October 2025 is not the latest."
  ]
 }
