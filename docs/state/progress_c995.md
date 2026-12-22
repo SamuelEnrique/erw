@@ -86,3 +86,4 @@ session).
 | 17:52 | 36067 | Part A. The session report brought current; the second editor of the renewable diesel report still at work |
 | 18:10 | 36068 | Part A. The renewable diesel report after a second editor's pass (147,034 tokens) |
 | 18:21 | 36070 | Part A. That version read alone by two new readers: 7.5 and 7. The page, the evidence file (section 13) and the report closed on it. Nothing running |
+| 21:25 | 36071 | Part E begun (the chain's second prompt: the LNG course on five niches, and part F, the offer page). `docs/state/c995/course_brief.md` written: what thirty readings add to the editor's brief. Editors started on EV fast charging and geothermal (first pass) and home solar (second pass) |
