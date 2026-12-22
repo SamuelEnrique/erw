@@ -744,54 +744,6 @@
    "how": "value"
   },
   {
-   "name": "nw",
-   "t": "T8",
-   "table": "hub_price_comparison",
-   "entity": "ercot:HB_WEST",
-   "variable": "rtm_negative_hours_share_pct",
-   "by": "all",
-   "how": "value",
-   "where": {
-    "freq": "P1Y"
-   }
-  },
-  {
-   "name": "nh",
-   "t": "T8",
-   "table": "hub_price_comparison",
-   "entity": "ercot:HB_HOUSTON",
-   "variable": "rtm_negative_hours_share_pct",
-   "by": "all",
-   "how": "value",
-   "where": {
-    "freq": "P1Y"
-   }
-  },
-  {
-   "name": "ns",
-   "t": "T8",
-   "table": "hub_price_comparison",
-   "entity": "caiso:TH_SP15_GEN-APND",
-   "variable": "rtm_negative_hours_share_pct",
-   "by": "all",
-   "how": "value",
-   "where": {
-    "freq": "P1Y"
-   }
-  },
-  {
-   "name": "nn",
-   "t": "T8",
-   "table": "hub_price_comparison",
-   "entity": "caiso:TH_NP15_GEN-APND",
-   "variable": "rtm_negative_hours_share_pct",
-   "by": "all",
-   "how": "value",
-   "where": {
-    "freq": "P1Y"
-   }
-  },
-  {
    "name": "sl2025jn",
    "t": "T1",
    "table": "iso_curtailment_monthly",
@@ -2226,37 +2178,6 @@
    }
   },
   {
-   "name": "cwh",
-   "figure": "1,027",
-   "what": "of which January to June 2026, thousand MWh",
-   "how": "a-b",
-   "in": {
-    "a": [
-     1099,
-     "S25"
-    ],
-    "b": [
-     72,
-     "S25"
-    ]
-   }
-  },
-  {
-   "name": "cwp",
-   "figure": "93",
-   "what": "January to June as a share of the nine months, percent",
-   "how": "100*a/b",
-   "in": {
-    "a": [
-     "cwh"
-    ],
-    "b": [
-     1099,
-     "S25"
-    ]
-   }
-  },
-  {
    "name": "rt",
    "figure": "0.864",
    "what": "energy returned over energy taken, CAISO's batteries, January to November 2026",
@@ -3109,20 +3030,6 @@
    }
   },
   {
-   "name": "amsysp",
-   "figure": "15",
-   "what": "that as a part of the cut of those months, percent",
-   "how": "100*a/b",
-   "in": {
-    "a": [
-     "amsys"
-    ],
-    "b": [
-     "am"
-    ]
-   }
-  },
-  {
    "name": "cfout",
    "figure": "83",
    "what": "May 2026: the same after the loss of a full cycle, percent",
@@ -3315,34 +3222,6 @@
    }
   },
   {
-   "name": "jju",
-   "figure": "344,204",
-   "what": "of it in June, MWh",
-   "how": "a-b",
-   "in": {
-    "a": [
-     "m202606"
-    ],
-    "b": [
-     "m202506"
-    ]
-   }
-  },
-  {
-   "name": "jno",
-   "figure": "274,062",
-   "what": "of it in November, MWh",
-   "how": "a-b",
-   "in": {
-    "a": [
-     "nov26"
-    ],
-    "b": [
-     "m202511"
-    ]
-   }
-  },
-  {
    "name": "potg",
    "figure": "8.5",
    "what": "rise of output and cut together, January to October 2025 to 2026, percent",
@@ -3405,75 +3284,6 @@
    }
   },
   {
-   "name": "dmar",
-   "figure": "24,981",
-   "what": "cut on the average day of March 2026, MWh",
-   "how": "a/b",
-   "in": {
-    "a": [
-     "m202603"
-    ],
-    "b": [
-     31,
-     "days in March"
-    ]
-   }
-  },
-  {
-   "name": "djun",
-   "figure": "20,003",
-   "what": "cut on the average day of June 2026, MWh",
-   "how": "a/b",
-   "in": {
-    "a": [
-     "m202606"
-    ],
-    "b": [
-     30,
-     "days in June"
-    ]
-   }
-  },
-  {
-   "name": "djo",
-   "figure": "6,058",
-   "what": "cut on the average day of July to October 2026, MWh",
-   "how": "(a+b+d+e)/g",
-   "in": {
-    "a": [
-     "m202607"
-    ],
-    "b": [
-     "m202608"
-    ],
-    "d": [
-     "m202609"
-    ],
-    "e": [
-     "m202610"
-    ],
-    "g": [
-     123,
-     "days from July to October"
-    ]
-   }
-  },
-  {
-   "name": "dnov",
-   "figure": "10,042",
-   "what": "cut on the average day of November 2026, MWh",
-   "how": "a/b",
-   "in": {
-    "a": [
-     "nov26"
-    ],
-    "b": [
-     30,
-     "days in November"
-    ]
-   }
-  },
-  {
    "name": "noosw",
    "figure": "3,319",
    "what": "the plan's cut for 2035 without its offshore wind zone, GWh",
@@ -3524,22 +3334,6 @@
    }
   },
   {
-   "name": "sol131",
-   "figure": "131",
-   "what": "of them Dorothy 2 and Kati 1, MW",
-   "how": "a+b",
-   "in": {
-    "a": [
-     48,
-     "S182"
-    ],
-    "b": [
-     83,
-     "S182"
-    ]
-   }
-  },
-  {
    "name": "mine",
    "figure": "-2,000",
    "what": "Soluna's own mining, January to September 2026: revenue less direct costs and its own overhead, USD thousand",
@@ -3580,17 +3374,6 @@
    }
   },
   {
-   "name": "hostm",
-   "figure": "2.4",
-   "what": "the same, USD million",
-   "how": "a/1000",
-   "in": {
-    "a": [
-     "host"
-    ]
-   }
-  },
-  {
    "name": "minep",
    "figure": "59",
    "what": "power as a share of mining revenue, percent",
@@ -3619,50 +3402,6 @@
     "b": [
      31790,
      "S23"
-    ]
-   }
-  },
-  {
-   "name": "five",
-   "figure": "2,632",
-   "what": "five of the eight, USD million",
-   "how": "a+b+d+e+f",
-   "in": {
-    "a": [
-     1000,
-     "S68 gives it as 1 billion"
-    ],
-    "b": [
-     750,
-     "S69"
-    ],
-    "d": [
-     550,
-     "S73"
-    ],
-    "e": [
-     230,
-     "S62"
-    ],
-    "f": [
-     102,
-     "S136"
-    ]
-   }
-  },
-  {
-   "name": "juptx",
-   "figure": "794",
-   "what": "Jupiter's two deals for Texas alone, USD million",
-   "how": "a+b",
-   "in": {
-    "a": [
-     536,
-     "S50"
-    ],
-    "b": [
-     258,
-     "S50"
     ]
    }
   },

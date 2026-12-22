@@ -1816,6 +1816,21 @@
    "Agilitas Energy, round: debt and tax equity financing, amount not disclosed, November 2024, from 1st Source Bank (dated 2024-11-19)"
   ]
  },
+ "S135": {
+  "url": "https://www.ferc.gov/sites/default/files/2025-12/ER11-2508-028.pdf",
+  "title": "",
+  "publisher": "Federal Energy Regulatory Commission, order of December 2025",
+  "read": "2026-12-22",
+  "said": [
+   "The GenOn Northeast Sellers state that they are each an indirect subsidiary of GenOn Holdings, Inc. (GenOn Holdings). ... Lanyard Power Holdings, LLC (Lanyard Power) owns and operates four oil-fired generating facilities with a total generating capacity of 192 MW",
+   "The GenOn Northeast Sellers state that they are each an indirect subsidiary of GenOn Holdings, Inc. (GenOn Holdings). ... The GenOn Northeast Sellers represent that each of the GenOn Northeast Sellers ... Lanyard Power Holdings, LLC (Lanyard Power) owns and operates four oil-fired generating facilities"
+  ],
+  "claims": [
+   "Lanyard Power Holdings, role: Owns and runs four oil-fired power plants of 192 MW in all, and is an indirect subsidiary of GenOn Holdings. (as of 2025-12)",
+   "Lanyard Power Holdings, status: Subsidiary",
+   "Lanyard Power Holdings, owner: GenOn Holdings, Inc."
+  ]
+ },
  "S102": {
   "url": "https://www.sunenergy1.com/about/history/",
   "title": "",
@@ -1840,6 +1855,31 @@
   "claims": [
    "Advantage Capital Renewables, status: Private",
    "Advantage Capital Renewables, owner: named investors: Advantage Capital, which sponsors it, and Perennial Power Holdings, set up by Sumitomo Corporation, which invests through Perennial Renewables, a joint venture with Advantage Capital"
+  ]
+ },
+ "S136": {
+  "url": "https://www.currenthydro.com/",
+  "title": "",
+  "publisher": "Current Hydro",
+  "read": "2026-12-21",
+  "said": [
+   "Current Hydro develops run-of-river hydropower projects at existing non-powered dams ... Current Hydro is advancing a multi-year development program to add approximately 500 MW of new hydropower capacity at existing U.S. Army Corps of Engineers non-powered dams."
+  ],
+  "claims": [
+   "Current Hydro, role: Develops run-of-river hydropower projects at existing dams that make no power today. Its program is to add about 500 MW at dams of the US Army Corps of Engineers. (as of 2026-12-21)"
+  ]
+ },
+ "S137": {
+  "url": "https://www.currenthydro.com/news-blog/tom-salter-vice-president-construction",
+  "title": "",
+  "publisher": "Current Hydro",
+  "read": "2026-12-22",
+  "said": [
+   "Current Hydro is wholly owned by Conifer Infrastructure Partners, a U.S.-based infrastructure investment firm."
+  ],
+  "claims": [
+   "Current Hydro, status: Private",
+   "Current Hydro, owner: Conifer Infrastructure Partners, an infrastructure investment firm"
   ]
  }
 }

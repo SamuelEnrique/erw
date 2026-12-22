@@ -190,16 +190,8 @@
  "queue": {
   "companies": [
    {
-    "name": "Current Hydro",
-    "why": "its complaint is about one plant's place in line, not about leaving it (reader b of queue try 4)"
-   },
-   {
     "name": "Clearway Energy Group",
     "why": "its cited pages tell of plants it builds, not of leaving a queue (reader b of queue try 4)"
-   },
-   {
-    "name": "Lanyard Power Holdings",
-    "why": "its cited order is a review of its sellers' market rates; nothing ties it to a queue (both readers of queue try 5)"
    }
   ],
   "ranks": []

@@ -291,54 +291,6 @@
    }
   },
   {
-   "name": "tenm25",
-   "figure": "1,063.0",
-   "what": "D3 RINs made in January to October 2025, million",
-   "how": "a+b+c+d+e+f+g+h+i+j",
-   "in": {
-    "a": [
-     "gm",
-     "2025-01"
-    ],
-    "b": [
-     "gm",
-     "2025-02"
-    ],
-    "c": [
-     "gm",
-     "2025-03"
-    ],
-    "d": [
-     "gm",
-     "2025-04"
-    ],
-    "e": [
-     "gm",
-     "2025-05"
-    ],
-    "f": [
-     "gm",
-     "2025-06"
-    ],
-    "g": [
-     "gm",
-     "2025-07"
-    ],
-    "h": [
-     "gm",
-     "2025-08"
-    ],
-    "i": [
-     "gm",
-     "2025-09"
-    ],
-    "j": [
-     "gm",
-     "2025-10"
-    ]
-   }
-  },
-  {
    "name": "pace26",
    "figure": "1,542.2",
    "what": "D3 RINs of 2026 if November and December each match October, million",
@@ -350,22 +302,6 @@
     "b": [
      "gm",
      "2026-10"
-    ]
-   }
-  },
-  {
-   "name": "ntshare",
-   "figure": "5.4",
-   "what": "share of 2026's D3 RINs already retired for use outside transport, percent",
-   "how": "100*a/b/1000000",
-   "in": {
-    "a": [
-     69538532,
-     "S19"
-    ],
-    "b": [
-     "gy",
-     "2026"
     ]
    }
   },
@@ -692,26 +628,6 @@
     ],
     "b": [
      "rng24"
-    ]
-   }
-  },
-  {
-   "name": "eiaca",
-   "figure": "412",
-   "what": "natural gas EIA counts in California's vehicles in 2024, million ethanol-equivalent gallons",
-   "how": "b*h/1000*r",
-   "in": {
-    "b": [
-     "vca",
-     "2024"
-    ],
-    "h": [
-     "hc",
-     "2024"
-    ],
-    "r": [
-     11.6935,
-     "S25"
     ]
    }
   },
@@ -1222,22 +1138,6 @@
     "b": [
      2.58,
      "S25"
-    ]
-   }
-  },
-  {
-   "name": "rindrop",
-   "figure": "0.30",
-   "what": "Montauk's RIN price of the third quarter less EPA's average of the week of 23 November 2026, USD",
-   "how": "a-b",
-   "in": {
-    "a": [
-     2.58,
-     "S25"
-    ],
-    "b": [
-     "d3w",
-     "2026-11-23"
     ]
    }
   },
@@ -2025,34 +1925,6 @@
    "in": {
     "a": [
      "rinper"
-    ]
-   }
-  },
-  {
-   "name": "rinhit2",
-   "figure": "2.72",
-   "what": "the fall from Montauk's price to EPA's latest week, for each MMBtu made, USD",
-   "how": "a*b",
-   "in": {
-    "a": [
-     "rindrop"
-    ],
-    "b": [
-     "rinper"
-    ]
-   }
-  },
-  {
-   "name": "rinhitp",
-   "figure": "43",
-   "what": "the same, percent of the operating income",
-   "how": "100*a/b",
-   "in": {
-    "a": [
-     "rinhit2"
-    ],
-    "b": [
-     "mop"
     ]
    }
   },
@@ -3246,21 +3118,6 @@
    }
   },
   {
-   "name": "nov25",
-   "figure": "5.4",
-   "what": "RINs made in EPA's file of November 2025 less today's count of January to October 2025, million",
-   "how": "m/1000000-a",
-   "in": {
-    "m": [
-     1068468472,
-     "S209"
-    ],
-    "a": [
-     "tenm25"
-    ]
-   }
-  },
-  {
    "name": "l2g",
    "figure": "94",
    "what": "Land2Gas, net proceeds over the face of its credits, percent",
@@ -3527,10 +3384,6 @@
    "why": "Searched all passages for 'purchase price', 'total consideration' and 'for USD': in the twelve months only DTE Vantage (S41, a whole company) and Anaergia's two plants together, in shares (S51), carry an amount; S12, S23, S58, S61, S62 and S85 hold none."
   },
   {
-   "said": "A count of gas trucks sold or ordered across the country in the year was looked for and not found",
-   "why": "Searched all passages for 'X15N', 'orders', 'registrations' and 'trucks', and the web in the first half: S14, S69, S90, S108 and S176 name single fleets or orders by value; none counts the country's sales."
-  },
-  {
    "said": "No count of the year s sales was found",
    "why": "The same search."
   },
@@ -3545,10 +3398,6 @@
   {
    "said": "Amounts are in USD million No sum means that the page cited gives none",
    "why": "The pages of S12, S23, S58, S61, S62, S68, S80, S85, S89, S98, S114 and S115 were searched whole for a dollar amount of the deal: the only amounts on them are other matters (assets under management, earlier loans, Divert's valuation)."
-  },
-  {
-   "said": "bp gives no separate figure for its write-down",
-   "why": "bp's annual report (S101) was searched whole for Archaea: it gives USD 3,537 million for the transition businesses together and the sensitivity of USD 0.5 billion."
   },
   {
    "said": "The cause of the November fall was looked for and not found",

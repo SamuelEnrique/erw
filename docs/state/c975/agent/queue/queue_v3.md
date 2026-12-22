@@ -1,6 +1,6 @@
 # Projects that leave the US interconnection queue: who goes, what it costs, and who is left with the bill
 
-Geography United States | written 22 December 2026 | 124 sources cited | every figure is from a cited page or an ERW table; a figure marked [a] is worked out here, and the sum is at the end
+Geography United States | written 22 December 2026 | 127 sources cited | every figure is from a cited page or an ERW table; a figure marked [a] is worked out here, and the sum is at the end
 
 ## 1. The market on one page
 
@@ -89,7 +89,7 @@ The removals turned on paperwork and models, not on cost: a transformer rating, 
 
 ### What a developer can do instead of leaving
 
-- **Use a connection that exists.** Surplus service adds a project where service is already secured. It made up 17 of 72 new requests, for 1.76 GW, in GridTracker's issue of 29 July 2026, a possible sign, it says, that developers want a way round long studies and upgrade bills [S124].
+- **Use a connection that exists.** Surplus service adds a project where service is already secured. It made up 17 of 72 new requests, for 1.76 GW, in GridTracker's issue of 29 July 2026, a possible sign, it says, of a way round long studies and upgrade bills [S124].
 - **Ask for time.** On 22 January 2026 FERC let Greenswitch Wind, in Illinois, start 16 months later, by 15 April 2029, and Byron Solar, in Minnesota, two years later, by 1 September 2029 [S130][S131].
 - **Take a faster track.** In June 2026 FERC accepted an expedited track in PJM with stricter tests of readiness, and found its projects less likely to be speculative and withdraw [S41]. Public interest organizations have asked for a rehearing, which PJM answered in July [S42].
 
@@ -132,7 +132,7 @@ BPA's charge for leaving does not reach it yet. Later it would be at most USD 5 
 
 PJM's transition groups are those studied between its old process and its new cycles; its decision points follow each study phase.
 
-### Six projects in money, four of them in PJM
+### Five PJM projects in money, and two elsewhere
 
 | Project | Size, MW | Upgrades before | Upgrades after | USD per kW, before and after [a] | Money at risk |
 |---|---|---|---|---|---|
@@ -145,7 +145,7 @@ Sources: [S58], with the sums as RWE stated them, [S47] and [S55]. No finding of
 
 The operator put the rises at Gaston and Bethel down to other projects' exits [S47]. At 75.3% and 57.7% both pass the 25% test of the national rule and BPA's 40% test, but in their own group no free exit was left after the last decision point [S47].
 
-The deposits of Murphy and Bells go first to upgrades that the exits left short of money; what remains is paid back in proportion [S55]. The sum in the table is the most they can lose, not a known loss.
+The deposits of Murphy and Bells go first to upgrades that the exits left short of money; what remains is paid back in proportion [S55]. So the sum in the table is the most they can lose.
 
 Two projects that stayed, and got more time, say what they had spent on development: Byron Solar over USD 5.3 million, Greenswitch Wind about USD 12.5 million [S131][S130].
 
@@ -329,7 +329,7 @@ GridTracker put the queue at 1,919 GW at the end of June [S34] and at about 2.00
 | Southeast | 76.6 | 17.2 | 72.1 | 54.7 | 129.4 |
 | United States | 70.2 | 16.8 | 836.4 | 64.3 | 1,786.9 |
 
-Source: [T1]. The US row holds every region, those not shown included. It counts areas with full status records only, so its active total is below the lab's 2,061 GW.
+Source: [T1]. The US row holds every region. It counts areas with full status records only, so its active total is below the lab's 2,061 GW.
 
 ### What falls due
 
@@ -398,8 +398,8 @@ BPA, a federal agency in the Pacific Northwest, runs the third queue followed he
 | Agilitas Energy | Private [S99] | AB CarVal, a strategic investor since 2022 [S100] | A 30 MW hydropower project removed [S3] | Debt and tax equity, no sum given, November 2024 [S101] |
 | SunEnergy1 | No listing found; ownership not published | Founded in 2009 by Kenny Habul [S102] | Murphy and Bells left with their deposits at risk [S55]; Gaston and Bethel were refused a free exit [S47] | No round found |
 | Advantage Capital Renewables | Private [S103] | Advantage Capital; Perennial Power, set up by Sumitomo [S103] | A storage project removed [S23] | No round found |
-
-Lanyard Power and Current Hydro stand in the table of cases in section 3 and have no row here.
+| Lanyard Power Holdings | Subsidiary [S135] | GenOn Holdings, Inc. [S135] | A 1,122 MW battery project removed [S4]; runs four oil-fired plants, 192 MW in all [S135] | None applies |
+| Current Hydro | Private [S137] | Conifer Infrastructure Partners [S137] | Four hydropower projects removed [S26]; adds power plants at existing Army Corps dams, a program of about 500 MW [S136] | None applies |
 
 ## 8. Capital in the twelve months to 22 December 2026
 
@@ -448,7 +448,7 @@ None of these pages gives a valuation or a purchase price.
 5. **18 June 2026.** FERC orders six regional operators to answer for their rules on large loads [S28].
 6. **4 July 2026.** The construction deadline for wind and solar credits passes [S114].
 7. **10 to 16 December 2026.** ERCOT disqualifies 18 loads and moves the Batch Zero report by six months, to October 2027 [S8][S9].
-8. **March to August 2026.** At least six offshore wind developers agree to give up leases for money; states later sue over three of the agreements [S122][S123][S126][S127][S128][S129].
+8. **March to August 2026.** At least six offshore wind developers agree to give up leases for money; states later sue over three of the agreements [S122][S123][S126][S127][S128][S129][S133].
 9. **13 March 2026.** FERC accepts one entry charge per MW in the Southwest Power Pool [S117].
 10. **8 October 2026.** The Texas rule puts a price on leaving Batch Zero late [S21].
 11. **16 April and 21 May 2026.** FERC gives four solar projects of SunEnergy1 no relief from the cost of leaving [S55][S47].
@@ -597,3 +597,6 @@ None of these pages gives a valuation or a purchase price.
 - S132: Cleanview, pricing of its data subscriptions. https://www.cleanview.co/pricing
 - S133: US Department of the Interior, release of 29 June 2026 on its agreement with Duke Energy. https://www.doi.gov/node/67266
 - S134: Southwest Power Pool, page of its Consolidated Planning Process, with a list of documents. https://www.spp.org/engineering/consolidated-planning-process/
+- S135: Federal Energy Regulatory Commission, order of December 2025 on the market rates of the GenOn sellers, Docket No. ER11-2508-028. https://www.ferc.gov/sites/default/files/2025-12/ER11-2508-028.pdf
+- S136: Current Hydro, home page. https://www.currenthydro.com/
+- S137: Current Hydro, notice of its vice president of construction. https://www.currenthydro.com/news-blog/tom-salter-vice-president-construction
