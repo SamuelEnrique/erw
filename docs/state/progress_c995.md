@@ -7,7 +7,7 @@ reads and tests, and builds nothing that lands. Branch `wip/c995-judgment` only,
 install, no build, never the whole test suite. Model spend: USD 0 (no model API; the readers are agents of this
 session).
 
-**If this window stops here:** (13:25, 22 December) All four parts are written and pushed, and the two checks of part A's own doubts are in the page. A and B: `docs/reviews/review-2026-12-22-thesis-judgment.md` (evidence `docs/state/c995/part_a_account.md`). C: `docs/reviews/research-editor-proposal-2026-12-22.md`. D: `docs/reviews/review-2026-12-22-strangers.md`. The session report: `docs/state/c995/report.md`, with what is for Samuel's ruling and a "To finish". Nothing is running. To push: `bash docs/state/c995/push.sh` from the worktree's root.
+**If this window stops here:** (13:25, 22 December) All four parts are written and pushed, and the two checks of part A's own doubts are in the page. A and B: `docs/reviews/review-2026-12-22-thesis-judgment.md` (evidence `docs/state/c995/part_a_account.md`). C: `docs/reviews/research-editor-proposal-2026-12-22.md`. D: `docs/reviews/review-2026-12-22-strangers.md`. The session report: `docs/state/c995/report.md`, with what is for Samuel's ruling and a "To finish". Running since 13:25, a test of the page's last open question (does one mending pass turn a 7 into an 8): two menders on the LNG and the wood pellets reports under `docs/state/c995/mend_brief.md` (to `docs/state/c995/agent/lng_agent2.md` and `pellets_agent2.md`), then two new readers of each alone. If they are lost, everything above stands as pushed. To push: `bash docs/state/c995/push.sh` from the worktree's root.
 
 ## The four parts
 
@@ -34,6 +34,7 @@ session).
 | 11:43 | The gates were revised once after the first three appliers (`gates_v2.md`), and three fresh appliers read the same forty | The first version refused one of Samuel's two liked posts and cut the divorce line from the other. The second version was fitted after seeing that, which the proposal says |
 | 12:36 | With the four parts pushed, two checks of the page's own doubts were begun: the two agent-written reports read alone by two fresh readers each, and two more niches (geothermal, the tool's lowest at 5 and 5; wood pellets, the smallest store) written by an agent | A score moves with what is read beside it, and Samuel's bar is of a report read alone. Four niches are few, and none was a weak one |
 | 12:36 | The writer's brief now says that "session" is barred only as a word for this project's work | The EV writer had replaced "charging session" throughout |
+| 13:25 | A fourth test was begun: one mending pass on the two reports nearest the bar (LNG, wood pellets), each then read alone by two new readers. A fact a reader found outside the store may enter only if the mender opens the page and reads it there | The page says an 8 is in reach and says it is not tested whether one pass gets there. That is the question Samuel's date turns on, and it can be answered today |
 
 ## Steps
 
