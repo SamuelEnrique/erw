@@ -1,0 +1,91 @@
+{
+ "key": "coal",
+ "niche": "US coal power plants and the orders that keep them open",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-09-30: Hallador's Merom coal plant kept USD 5.41 of segment profit (EBITDA) on each MWh it sold in the first nine months of 2026, down from USD 17.05 a year before. Each MWh brought USD 45.76 for energy and USD 14.45 for capacity; power bought in from others took USD 9.46 out of each MWh sold, up from USD 2.79.",
+   "url": "https://www.sec.gov/Archives/edgar/data/788965/000162828026072347/hnrg-20260930.htm",
+   "said": "MWh Generated (in thousands) 1,408 1,530 3,143 3,706 ... Delivered Energy $ 47.76 $ 49.29 $ 45.76 $ 48.88 Accredited Capacity Revenue 12.03 9.80 14.45 11.36 Electric Sales $ 59.79 $ 59.08 $ 60.21 $ 60.24 Fuel $ (27.97) $ (28.36) $ (26.33) $ (26.23) ... Cost of Purchased Power (7.15) (1.31) (9.46) (2.79) Utilities (1.48) (1.19) (1.75) (0.99) Labor (6.31) (5.04) (7.26) (5.98) General and Administrative (0.97) (0.83) (1.18) (1.00) Segment EBITDA 11.34 16.42 5.41 17.05"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Hallador's Merom coal plant kept USD 5.41 of segment profit (EBITDA) on each MWh it sold in the first nine months of 2026, down from USD 17.05 a year before. Each MWh brought USD 45.76 for energy and USD 14.45 for capacity; power bought in from others took USD 9.46 out of each MWh sold, up from USD 2.79.\" is still open as of 2026-09-30: The third quarter alone was better, at USD 11.34 a MWh, but still below the USD 16.42 of a year before.",
+   "url": "https://www.sec.gov/Archives/edgar/data/788965/000162828026072347/hnrg-20260930.htm",
+   "said": "Segment EBITDA 11.34 16.42 5.41 17.05"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-09-30: Hallador has sold capacity of its Merom coal plant ahead at prices that double: USD 244 a MW-day for the rest of 2026, USD 262 in 2027, USD 324 in 2028, USD 478 in 2029 and USD 502 in 2030. Its energy is sold ahead at USD 42.93 to USD 50.91 a MWh.",
+   "url": "https://www.sec.gov/Archives/edgar/data/788965/000162828026072347/hnrg-20260930.htm",
+   "said": "Forward Sales Position 1 2026 2027 2028 2029 2030 2031 - 2035 2036 - 2040 Total Power Accredited Capacity Average daily contracted accredited capacity MW 727 789 768 750 725 697 500 Average contracted accredited capacity price per MWd $ 244 $ 262 $ 324 $ 478 $ 502 $ 499 $ 480 ... Average contracted price per MWh $ 42.93 $ 44.68 $ 44.99 $ 44.47 $ 47.73 $ 50.91"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Hallador has sold capacity of its Merom coal plant ahead at prices that double: USD 244 a MW-day for the rest of 2026, USD 262 in 2027, USD 324 in 2028, USD 478 in 2029 and USD 502 in 2030. Its energy is sold ahead at USD 42.93 to USD 50.91 a MWh.\" was followed on 2026-11-18: Indiana regulators approved the 12-year sale of Merom capacity that Hallador signed in May 2026, and it is in effect. Hallador put all its sales ahead at about USD 3 billion.",
+   "url": "https://www.sec.gov/Archives/edgar/data/788965/000162828026075099/hnrg-exhibit_991.htm",
+   "said": "the Indiana Utility Regulatory Commission has approved its previously announced 12-year capacity agreement with a subsidiary of a utility. The Commission’s order, issued on November 18, 2026, satisfies the regulatory approval condition to the agreement, which is now effective. The agreement, entered into on May 1, 2026 ... Subsequent agreements have increased the Company’s total forward sales book to approximately $3 billion."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-10-07: Duke Energy Indiana agreed to buy an average of 200 MW of electricity, and capacity credits as well, from the Merom coal plant of Hallador for six years from June 2029.",
+   "url": "https://www.sec.gov/Archives/edgar/data/788965/000162828026072347/hnrg-20260930.htm",
+   "said": "On October 7, 2026, Hallador Power entered into two agreements with Duke Energy Indiana, LLC (the \"Indiana Utility\"); a six year Power Purchase agreement (the \"Energy PPA\"), which contains an annual average base energy quantity of 200 MW of electricity from the Merom Station, and an agreement under a Master Power Purchase and Sale Agreement (the \"Capacity PPA\"), under which Hallador Power will sell the Indiana Utility certain Zonal Resource Credits. Both agreements run from June 1, 2029 through May 31, 2035."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Duke Energy Indiana agreed to buy an average of 200 MW of electricity, and capacity credits as well, from the Merom coal plant of Hallador for six years from June 2029.\" is still open as of 2026-10-07: Deliveries start on 1 June 2029. When a unit of the plant is out, the amount of energy falls in proportion.",
+   "url": "https://www.sec.gov/Archives/edgar/data/788965/000162828026072347/hnrg-20260930.htm",
+   "said": "Both agreements run from June 1, 2029 through May 31, 2035. ... when one or both power generating units at the Merom Station is not producing energy above a certain threshold, the base quantities are reduced proportionate to the number of power generating units in operation."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-09-30: Consumers Energy put the net cost of keeping Campbell open under the federal orders at USD 303 million from the first order through 30 September 2026. That is after USD 344 million of market revenue, so the plant earned about 53 percent of the USD 647 million it cost to keep and run (computed).",
+   "url": "https://www.sec.gov/Archives/edgar/data/811156/000081115626000032/cms-20260930.htm",
+   "said": "From the date the first emergency order became effective through September 30, 2026, the amount Consumers expects to seek recovery from FERC associated with the emergency orders, including amounts already requested, is $303 million after applying MISO revenues of $344 million.",
+   "computed": [
+    {
+     "figure": "647",
+     "how": "303 + 344"
+    },
+    {
+     "figure": "53",
+     "how": "344 / (303 + 344) * 100"
+    }
+   ]
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Consumers Energy put the net cost of keeping Campbell open under the federal orders at USD 303 million from the first order through 30 September 2026. That is after USD 344 million of market revenue, so the plant earned about 53 percent of the USD 647 million it cost to keep and run (computed).\" is still open as of 2026-10-27: Consumers had asked federal regulators in January 2026 for USD 42 million and in July 2026, in further requests, for USD 97 million; approval of the January request was still pending.",
+   "url": "https://www.sec.gov/Archives/edgar/data/811156/000081115626000032/cms-20260930.htm",
+   "said": "In January 2026, Consumers filed a request at FERC seeking recovery and allocation of the net financial impact of complying with the May 2025 emergency order, which was $42 million after applying MISO revenues of $78 million. FERC approval of this filing ... remains pending. In July 2026, Consumers filed subsequent requests with FERC seeking recovery and allocation of the net financial impact of complying with the August 2025 and November 2025 emergency orders, which totaled $97 million"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-06-04: The Department of Energy chose four coal projects for up to USD 350 million: the restart of the 205 MW Warrior Run plant in Cumberland, Maryland, which shut in 2024, the renewal of a 510 MW plant in Puerto Rico, and studies for new plants of 1.25 GW in Alaska and 1.6 GW in West Virginia.",
+   "url": "https://www.energy.gov/articles/fact-sheet-energy-department-unleashing-beautiful-clean-coal",
+   "said": "On Thursday, June 4, 2026 ... Four projects will receive up to $350 million through the Energy Department’s “Restoring Reliability: Coal Recommissioning and Modernization” initiative ... Projects assessing the commissioning of two new coal-powered plants-including a new 1.25 GW coal plant in Anchorage, Alaska and a 1.6 GW coal plant at the West Virginia Energy Campus. Projects to recommission the 205-megawatt (MW) AES Warrior Run Generating Plant in Cumberland, Maryland that was shuttered in 2024 and plans for retrofitting and modernizing AES Puerto Rico, an existing 510 MW coal-fired plant in Guayama, Puerto Rico."
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"The Department of Energy chose four coal projects for up to USD 350 million: the restart of the 205 MW Warrior Run plant in Cumberland, Maryland, which shut in 2024, the renewal of a 510 MW plant in Puerto Rico, and studies for new plants of 1.25 GW in Alaska and 1.6 GW in West Virginia.\" is still open as of 2026-10-05: The restart of Warrior Run is to cost USD 156 million, half of it federal, or about USD 761 a kW (computed). The Alaska plant's USD 89 million of federal money is for engineering and design.",
+   "url": "https://www.energy.gov/hgeo/project-selections-broad-agency-announcement-de-foa-0003605-restoring-reliability-coal-0",
+   "said": "The Facility is a 205 MW gross/180 MW net coal facility ... DOE Funding: $78,000,000 Non-DOE Funding: $78,000,000 Total Value: $156,000,000 Alaska Carbon Capture, Utilization, and Storage Coal Commissioning Project ... focusing on engineering and design of a 1,250 MW (target gross) nameplate-capacity, coal-fired baseload power facility ... DOE Funding: $89,000,000 ... This was last updated October 5, 2026.",
+   "computed": [
+    {
+     "figure": "156",
+     "how": "156,000,000 / 1000000"
+    },
+    {
+     "figure": "761",
+     "how": "156,000,000 / 205 / 1000"
+    },
+    {
+     "figure": "89",
+     "how": "89,000,000 / 1000000"
+    }
+   ]
+  }
+ ]
+}

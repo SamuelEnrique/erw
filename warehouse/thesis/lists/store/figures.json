@@ -436,5 +436,35 @@
    "date": "2026-12-08",
    "event": "The US Energy Information Administration forecast that the wholesale price of"
   }
+ ],
+ "coal": [
+  {
+   "date": "2026-12-22",
+   "event": "The Energy Information Administration put US coal capacity in operation"
+  },
+  {
+   "date": "2026-10-21",
+   "event": "The Energy Information Administration put the cost of running a fossil steam plant"
+  },
+  {
+   "date": "2026-12-22",
+   "event": "Coal delivered to US power plants and other users cost"
+  },
+  {
+   "date": "2026-09-30",
+   "event": "Consumers Energy put the net cost of keeping Campbell open"
+  },
+  {
+   "date": "2026-08",
+   "event": "The Federal Energy Regulatory Commission approved an extension through 31 May 2031"
+  },
+  {
+   "date": "2026-09-30",
+   "event": "Hallador has sold capacity of its Merom coal plant ahead"
+  },
+  {
+   "date": "2026-02-23",
+   "event": "Owners planned to retire 6.4 GW of coal plants in 2026"
+  }
  ]
 }

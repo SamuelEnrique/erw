@@ -1451,6 +1451,175 @@
     "as_of": "2026-12-22",
     "part": "Coal ash and plant site reuse"
    }
+  },
+  {
+   "name": "WEC Energy Group",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/783325/000078332526000107/wec-20260930.htm"
+    ],
+    "said": "Common Stock, $.01 Par Value WEC New York Stock Exchange",
+    "publisher": "WEC Energy Group",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, coal 1",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE: WEC"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Wisconsin utility group that now means to keep Units 7 and 8 of its Oak Creek coal plant through 2027 and plans to burn coal at Columbia Units 1 and 2 through at least 2030.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/783325/000078332526000107/wec-20260930.htm"
+    ],
+    "said": "On April 1, 2026, we announced plans to extend the operating lives of OCPP Units 7 and 8, and expect to have the units available to meet high energy demand periods through 2027. ... we and the other co-owners of Columbia Units 1 and 2 currently plan to continue coal operations at these units through at least 2030.",
+    "publisher": "WEC Energy Group",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, coal 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-30"
+   }
+  },
+  {
+   "name": "Terra Energy Center",
+   "status": null,
+   "owner": {
+    "value": "KOREIT (USD 500 million committed)",
+    "pages": [
+     "https://www.doi.gov/trump-administration-announces-deals-totaling-56-billion-during-indo-pacific-energy-security-summit"
+    ],
+    "said": "KOREIT, one of Korea's largest infrastructure private equity firms, committed $500 million as an equity investment in the Terra Energy Center coal power plant project.",
+    "publisher": "US Department of the Interior",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, coal 1",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": null,
+   "gaps": [
+    "status: its own sites (terraenergycenter.com and www.terraenergycenter.com) refuse automated reading; the Energy and Interior departments' pages do not say what kind of company it is",
+    "round: the Interior Department's page gives the USD 500 million commitment of KOREIT but no date; its own sites refuse automated reading"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Developer of a planned 1.25 GW coal plant in Alaska; it has an agreement in principle to buy USD 1 billion of boilers from Hyundai Heavy Industries Power Systems.",
+    "pages": [
+     "https://www.doi.gov/trump-administration-announces-deals-totaling-56-billion-during-indo-pacific-energy-security-summit"
+    ],
+    "said": "Terra Energy Center reached a $1 billion agreement in principle with Hyundai Heavy Industries Power Systems to provide large-scale coal power plant boilers for a 1.25 GW project in Alaska",
+    "publisher": "US Department of the Interior",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, coal 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-22"
+   }
+  },
+  {
+   "name": "TerraSpark",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: the Energy Department's selection page and Mantel's newsroom do not say; its own release is on GlobeNewswire, which refuses automated reading",
+    "owner: the same pages; none names an owner or a backer",
+    "round: the same pages; the only money named is the federal award"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Developer of a planned 1,600 MW coal plant with carbon capture beside the Mount Storm station in West Virginia, meant to sell power straight to large users on its site; it is at the study stage.",
+    "pages": [
+     "https://www.energy.gov/hgeo/project-selections-broad-agency-announcement-de-foa-0003605-restoring-reliability-coal-0"
+    ],
+    "said": "a proposed greenfield 1,600 MW (target gross) next-generation coal-fired power plant located near Dominion Energy’s existing Mount Storm station. Developed by TerraSpark, the facility is designed to co-locate with behind-the-meter mixed industry applications. ... The Department of Energy partnership funds Phase 1 (FEED Study) and Phase 2 (Initial Design) of the project.",
+    "publisher": "US Department of Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, coal 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-10-05"
+   }
+  },
+  {
+   "name": "Mantel",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://newsletter.mcj.vc/p/mantel"
+    ],
+    "said": "we’re proud to back Cameron Halliday, Danielle Colson, Sean Robertson, and the entire Mantel team in their Series A",
+    "publisher": "Override Ventures (formerly MCJ)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, coal 1",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Shell Ventures, Eni Next, Engine Ventures, New Climate Ventures, Override Ventures (formerly MCJ)",
+    "pages": [
+     "https://newsletter.mcj.vc/p/mantel"
+    ],
+    "said": "Override Ventures (formerly MCJ) backs early-stage founders ... we’re proud to back Cameron Halliday, Danielle Colson, Sean Robertson, and the entire Mantel team in their Series A, co-led by Shell Ventures and Eni Next with participation from Engine Ventures, New Climate Ventures, and others.",
+    "publisher": "Override Ventures (formerly MCJ)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, coal 1",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Strategic investment, USD 18 million",
+    "pages": [
+     "https://mantelcapture.com/newsroom/"
+    ],
+    "said": "08/24/2026 GlobeNewswire: Mantel Raises Strategic Investment from Constellation Technology Ventures and Azimut 08/24/2026 Axios: Mantel raises $18M for carbon capture",
+    "publisher": "Mantel",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, coal 1",
+     "day": "2026-12-22"
+    },
+    "date": "2026-08-24",
+    "kind": "Strategic investment",
+    "amount": "USD 18 million",
+    "investors": "Constellation Technology Ventures, Azimut",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Start-up whose molten-salt carbon capture system is the one chosen for the planned 1,600 MW TerraSpark coal plant in West Virginia.",
+    "pages": [
+     "https://www.energy.gov/hgeo/project-selections-broad-agency-announcement-de-foa-0003605-restoring-reliability-coal-0"
+    ],
+    "said": "a proposed greenfield 1,600 MW (target gross) next-generation coal-fired power plant ... Developed by TerraSpark ... These systems will feed flue gas to a high-temperature molten-salt carbon capture system developed by Mantel.",
+    "publisher": "US Department of Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, coal 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-10-05"
+   }
   }
  ],
  "plants": [
@@ -1708,6 +1877,11 @@
   }
  ],
  "gaps": [
-  "PHNX Materials: round: no primary page gives it: its own site states a total raised of more than USD 15 million with no round or date, and the portfolio pages of KdT Ventures and Overture give no amount or day"
+  "PHNX Materials: round: no primary page gives it: its own site states a total raised of more than USD 15 million with no round or date, and the portfolio pages of KdT Ventures and Overture give no amount or day",
+  "Terra Energy Center: status: its own sites (terraenergycenter.com and www.terraenergycenter.com) refuse automated reading; the Energy and Interior departments' pages do not say what kind of company it is",
+  "Terra Energy Center: round: the Interior Department's page gives the USD 500 million commitment of KOREIT but no date; its own sites refuse automated reading",
+  "TerraSpark: status: the Energy Department's selection page and Mantel's newsroom do not say; its own release is on GlobeNewswire, which refuses automated reading",
+  "TerraSpark: owner: the same pages; none names an owner or a backer",
+  "TerraSpark: round: the same pages; the only money named is the federal award"
  ]
 }

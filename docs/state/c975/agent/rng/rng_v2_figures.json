@@ -2700,6 +2700,159 @@
      "S15"
     ]
    }
+  },
+  {
+   "name": "ethpace",
+   "figure": "109.8",
+   "what": "ethanol's D3 RINs in 2026 at October's pace, million",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "net26"
+    ],
+    "b": [
+     "rngpace"
+    ]
+   }
+  },
+  {
+   "name": "userin",
+   "figure": "1,178",
+   "what": "RINs that 2025's use of gas in vehicles stands for, all of it renewable, million",
+   "how": "a*b/8",
+   "in": {
+    "a": [
+     806,
+     "S84"
+    ],
+    "b": [
+     11.6935,
+     "S25"
+    ]
+   }
+  },
+  {
+   "name": "short26",
+   "figure": "72",
+   "what": "what 2026 would lack at 2025's use, million",
+   "how": "1000*r-a-e",
+   "in": {
+    "r": [
+     1.36,
+     "S22"
+    ],
+    "a": [
+     "userin"
+    ],
+    "e": [
+     "ethpace"
+    ]
+   }
+  },
+  {
+   "name": "needgge",
+   "figure": "855",
+   "what": "vehicle fuel that 2026's requirement needs, ethanol counted in, million GGE",
+   "how": "(1000*r-e)*8/b",
+   "in": {
+    "r": [
+     1.36,
+     "S22"
+    ],
+    "e": [
+     "ethpace"
+    ],
+    "b": [
+     11.6935,
+     "S25"
+    ]
+   }
+  },
+  {
+   "name": "needp",
+   "figure": "6",
+   "what": "that over 2025's use, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     "needgge"
+    ],
+    "b": [
+     806,
+     "S84"
+    ]
+   }
+  },
+  {
+   "name": "fortdrawn",
+   "figure": "154.8",
+   "what": "OPAL, preferred stock facility drawn by 30 September 2026, USD million",
+   "how": "a-b",
+   "in": {
+    "a": [
+     180,
+     "S100"
+    ],
+    "b": [
+     25.2,
+     "S31"
+    ]
+   }
+  },
+  {
+   "name": "fortlate",
+   "figure": "34.8",
+   "what": "of that, drawn after closing, USD million",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "fortdrawn"
+    ],
+    "b": [
+     120,
+     "S100"
+    ]
+   }
+  },
+  {
+   "name": "replall",
+   "figure": "80",
+   "what": "older money or sellers, percent of the closings with the later draws counted in",
+   "how": "100*a/(b+c+d)",
+   "in": {
+    "a": [
+     "repl"
+    ],
+    "b": [
+     "close"
+    ],
+    "c": [
+     "fortlate"
+    ],
+    "d": [
+     66.0,
+     "S82"
+    ]
+   }
+  },
+  {
+   "name": "aemx2",
+   "figure": "2.0",
+   "what": "Aemetis Biogas, redemption price over four times the third quarter's sales and own tax credit, times",
+   "how": "a/(4*(b/1000+c))",
+   "in": {
+    "a": [
+     117.3,
+     "S39"
+    ],
+    "b": [
+     5872,
+     "S39"
+    ],
+    "c": [
+     "aown"
+    ]
+   }
   }
  ],
  "counts": [],
@@ -2735,6 +2888,10 @@
   {
    "said": "31 August and 16 October 2026 Small refinery exemptions For 2025",
    "why": "S47 says EPA did not establish reallocation volumes for cellulosic biofuel, and its table leaves the cellulosic percentages unchanged."
+  },
+  {
+   "said": "Montauk says it sells ahead so its price can differ from the index",
+   "why": "S44, S45 and S72 were searched for a reason for WM's lower credit price; none stands in their passages."
   }
  ]
 }
