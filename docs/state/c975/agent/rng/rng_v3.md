@@ -46,7 +46,7 @@ Since 1 January 2025 a RIN is generally generated when the gas enters a commerci
 | Left before tax credit | 6.40 | 3.72 |
 | 45Z credit of the quarter itself | not in the lines used | 57.21 |
 
-Sources: quarterly reports of Montauk [S25] and Aemetis [S39]. Montauk's costs are all those of its RNG segment, Aemetis' its cost of goods sold, which it says includes depreciation. The charge is its whole dairy segment's; if part sits outside cost of goods sold, the USD 11.40 is a little high.
+Sources: S25 and S39. Montauk's costs are all those of its RNG segment, Aemetis' its cost of goods sold, which it says includes depreciation. The charge is its whole dairy segment's; if part sits outside cost of goods sold, the USD 11.40 is a little high.
 
 **Where the money comes from.** The gas itself is the small part: natural gas averaged USD 2.95 in the quarter, a full set of 11.6935 RINs at Montauk's USD 2.58 comes to USD 30.17 [a] [S25]. But Montauk sold 13,927 thousand RINs in the quarter and made 1,542 thousand MMBtu: about 9.0 [a] RINs each, worth USD 23.30 [a].
 
@@ -256,7 +256,7 @@ At October's rate 2026 would end with 1,542.2 million [a] RINs made, well over w
 
 **Reading three: the trucks named so far are few beside the growth.** By Clean Energy's count 4.1 million heavy trucks burn over 40 billion gallons a year [S40], or about 9,756 gallons [a] each. The step from 2025's separations to 2026's requirement is 154.7 million RINs [a], or 106 million GGE [a] if all of it is gas: the yearly fuel of about 10,900 such trucks [a], or fewer, since a gallon of diesel holds more energy. By the end of November EPA's count had grown by 78 million GGE [a], some of it perhaps RNG in place of ordinary gas. Against that, Penske has four trucks with the new 15-liter engine on trial [S14], Sagepoint runs 120 [S69], and Clean Energy's California fund contracted none in 2025 and expected 50 in 2026 [S108]. A count of gas trucks sold or ordered across the country in the year was looked for and not found. Heavy Duty Trucking reported in September 2026, from the nonprofit Energy Vision, that trucks with that engine are still few, and that dear diesel shortens their payback.
 
-**Who earns from the limit.** Montauk holds 51% of GreenWave, a venture that moves other producers' gas through what it calls expanded transportation fuel uses, and is paid in separated RINs: income of USD 9.7 million in nine months, against USD 1.5 million in all of 2025. Its report does not say what burns the gas. The outlets that put Montauk's own gas in vehicles kept 11.4% [a] of its RINs in nine months, against 13.6% [a] a year before [S25]. More outlets are planned: OPAL is to weigh stations at about 100 sites of the waste hauler Waste Pro, one of them agreed, for about 5.5 million GGE over ten years [S8], and BerQ is to invest in PSI Fuels' stations [S23].
+**Who earns from the limit.** Montauk holds 51% of GreenWave, a venture that moves other producers' gas through what it calls expanded transportation fuel uses, and is paid in separated RINs: income of USD 9.7 million in nine months, against USD 1.5 million in all of 2025. Its report does not say what burns the gas. The outlets that put Montauk's own gas in vehicles kept 11.4% [a] of its RINs in nine months, against 13.6% [a] a year before [S25]. More outlets are planned: OPAL is to weigh stations at about 100 sites of the hauler Waste Pro, one agreed, for about 5.5 million GGE over ten years [S8], and BerQ is to invest in PSI Fuels' stations [S23].
 
 **What the price says.** Compressed gas of all kinds was USD 1.36 cheaper than diesel at the pump in July 2026, before September's record, for the energy of a gallon of diesel [S190]. Against that stands a gas truck's higher price [S108].
 
@@ -421,7 +421,7 @@ EPA wrote that the exemptions could lower RIN prices and demand [S47]. The truck
 - **What Archaea is worth.** bp gives no separate figure for its write-down, but says 10% less revenue would have added USD 0.5 billion [S101].
 - **What dairy gas is worth after 2029,** when the 45Z credit ends and California's credit remains.
 
-**Dates ahead, as the pages cited give them**
+**Dates ahead**
 
 | When | What |
 |---|---|

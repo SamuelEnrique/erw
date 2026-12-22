@@ -1,0 +1,14 @@
+{
+ "by": "second reader, uranium 4c",
+ "day": "2026-12-22",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "wrong",
+   "why": "The cited page does not say 'in all': its words are 'our intention to double our expansion target, adding a further 1.5 million SWU of capacity, with the latter phase expected to come online from 2030 onwards'. The total stands only on Urenco's release of 20 October 2025 ('In total, the two expansions represent approximately 1.5M SWU'). Wording the cited page bears: 'says it intends to double its expansion target at Almelo, with 1.5 million SWU a year of new capacity, the later part from 2030'; the rest of the cell is right."
+  }
+ }
+}
