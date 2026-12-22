@@ -45,7 +45,7 @@ are off screen, the first lines are table names and licenses, and few pages say 
 
 ## What each page needs once window 1's mends are on main
 
-Window 1 (chain 970) took this audit's rows the same day and wrote mends for 38 of the 54, in landings 21 to 37. **None was on main
+Window 1 (chain 970) took this audit's rows the same day and wrote mends for 39 of the 54, in landings 21 to 37. **None was on main
 at 15:06 UTC;** they land one at a time after 16:15 UTC. All of them were built together on this machine and the pages read again:
 every mend does what its row asks (C990-38 in part), no page is wider than a phone, and no figure disagrees with its table. The
 verdicts in this audit stay those of main until each lands. After that:
