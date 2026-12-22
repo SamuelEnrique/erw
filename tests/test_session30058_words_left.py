@@ -21,8 +21,7 @@ class WordsLeft(unittest.TestCase):
 
     def test_the_terms_page_reads_each_report_through_the_rule(self):
         t = src("site", "app", "terms", "page.tsx")
-        self.assertEqual(t.count("publicText(s.report)"), 2)
-        self.assertNotIn(">{s.report}<", t)
+        self.assertIn(".map((s) => ({ ...s, report: publicText(s.report) }));", t)
 
 
 if __name__ == "__main__":
