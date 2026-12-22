@@ -1,0 +1,22 @@
+{
+ "by": "second reader, pellets v12",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "wrong",
+   "why": "the page only says OIC has funded Highland Pellets and that the investment is current; it never says private or names an owner, and the release it links to describes Orion's capital as non-control, senior secured loans, so it does not show the ownership either"
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

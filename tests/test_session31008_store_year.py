@@ -556,7 +556,7 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
                 {"date": "2026-01-06", "company": "Joint venture of Sunrun and HASI", "kind": "structured equity investment", "amount": "up to 500 million USD", "investors": "HASI", "sources": ["S2"]}]
         lead = R.lead_of_rows(rows, say)["text"]
         self.assertIn("38,706 home systems", lead)
-        self.assertIn("is that of the joint venture of Sunrun and HASI: ", lead)
+        self.assertIn("is that of the joint venture of Sunrun and HASI: ", R.lead_of_rows(rows[1:], say)["text"])
         texts = {"S1": ["a facility of up to $50 million ... with Breakwall as agent; ARC lent $20 million in September"], "S2": ["Funds managed by ARC lent $20 million"]}
         two = [{"date": "2026-12-21", "company": "Silfab Solar", "amount": "up to 50 million USD", "investors": "lenders, not named; Breakwall Credit is their agent", "sources": ["S1"]},
                {"date": "2026-09", "company": "Silfab Solar", "amount": "20 million USD", "investors": "Funds managed by ARC", "sources": ["S2"]}]
@@ -569,6 +569,19 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertEqual(inv("ARC and certain co-investors"), "ARC, with co-investors")
         self.assertEqual(inv("Two Fortune 1000 companies, not named"), "Two Fortune 1000 companies, not named")
         self.assertEqual(inv("Not named"), "not disclosed")
+
+    def test_what_reader_b_of_home_solar_three_named(self):
+        import run as R
+        say = lambda *_: None      # noqa: E731
+        ps = [{"name": "Base Power", "round": SR.NO_ROUND_FOUND, "sources": ["S107"]}, {"name": "Beta", "round": SR.NO_ROUND_FOUND, "sources": ["S1"]}]
+        SR.rounds_of_table(ps, [], R.tb.corp_keys, say, lambda ids: ["proud to deepen our partnership for their Series C."] if ids == ["S107"] else ["a company"])
+        self.assertEqual([p["round"] for p in ps], ["Series C, named on a page cited here that gives no date", SR.NO_ROUND_FOUND])
+        s = {"id": "x", "freq": "monthly", "unit": "MW", "points": [("2025-09-01", 305.5), ("2026-09-01", 161.5)]}
+        title, _ = R.year_so_far("Far less was added than a year before", "It was 162. Over February to September, 2026 stands 3% below the same months of 2025.", s, say, "t")
+        self.assertEqual(title, "Far less was added than a year before, though February to September was only 3% lower")
+        rows = [{"date": "2026-01-06", "company": "Joint venture of Sunrun and HASI", "kind": "structured equity investment", "amount": "up to 500 million USD", "investors": "HASI", "sources": ["S2"]},
+                {"date": "2026-02-04", "company": "Lunar Energy", "kind": "Series D", "amount": "102 million USD", "investors": "B Capital", "sources": ["S60"]}]
+        self.assertRegex(R.lead_of_rows(rows, say)["text"], r"^The largest equity round below is Lunar Energy's: Series D")
 
     def test_the_bound_and_the_day_of_a_round_stay_with_it(self):
         import run as R

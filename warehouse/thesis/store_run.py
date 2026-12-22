@@ -110,7 +110,7 @@ def round_words(cell):
     return ", ".join(x for x in (kind, amount, when, who) if x)
 
 
-def rounds_of_table(players, rounds, corp_keys, log):
+def rounds_of_table(players, rounds, corp_keys, log, texts_of=None):
     """Chain 975 (uranium try 5: Uranium Digital with "no round found on its own pages" under a Capital row of its venture round,
     which its investor's page tells): a private company with a checked row of equity in the report's own Capital table has that
     row as its latest round."""
@@ -125,6 +125,12 @@ def rounds_of_table(players, rounds, corp_keys, log):
             p["round"] = round_words({"kind": x["kind"], "amount": amount, "date": x["date"], "investors": x["investors"] if isinstance(x.get("investors"), str) else ""})
             p["sources"] = list(dict.fromkeys([*(p.get("sources") or []), *(x.get("sources") or [])]))
             log(f"    store: {p['name']}: its latest round is its own Capital row: {p['round'][:100]!r}")
+            continue
+        # reader b of home solar try 3: Base Power "no round found on its own pages", beside its investor's page on the Series C
+        named = re.findall(r"\bSeries ([A-H])\b", " ".join(texts_of(p.get("sources") or [])) if texts_of else "")
+        if named:
+            p["round"] = f"Series {max(named)}, named on a page cited here that gives no date"
+            log(f"    store: {p['name']}: a page its row cites names its Series {max(named)}; not 'no round found'")
 
 
 def everywhere(name, corp_keys, but="", folder=None):

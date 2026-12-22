@@ -1,0 +1,511 @@
+{
+ "key": "rng",
+ "niche": "Renewable natural gas for transport (D3 RINs)",
+ "geography": "United States",
+ "by": "mender of what the readers of rng_t4 found missing or wrong (v13)",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "BerQ RNG",
+   "role": {
+    "value": "Develops, owns and runs RNG plants. On 6 October 2026 it completed the purchase of a portfolio from Sevana Bioenergy: the Rialto food waste plant in California, which can produce up to 1 million MMBtu (million British thermal units) of RNG a year, and dairy and swine manure projects in development in Idaho, California and Kansas.",
+    "url": "https://www.berqrng.com/news",
+    "publisher": "BerQ RNG",
+    "as_of": "2026-10-06",
+    "said": "(October 6, 2026) ... BerQ RNG, an innovative developer, owner and operator of renewable natural gas (\"RNG\") facilities headquartered in Burlington, Ontario, announced today that it has completed the acquisition of a portfolio of assets from Sevana Bioenergy. The transaction includes the Rialto Bioenergy Facility, an organic waste anaerobic digestion to RNG facility located in Rialto, California, together with a pipeline of dairy and swine manure RNG development projects in Idaho, California and Kansas. ... designed to process up to 1,000 tons per day of food waste ... has the capacity to produce up to 1 million MMBtu of RNG annually"
+   },
+   "round": {
+    "date": "2025-01-27",
+    "kind": "Revenue bonds issued by the Michigan Strategic Fund to build four dairy manure RNG plants in Michigan (a later loan, of July 2025, went to a landfill project in Kentucky that it has since sold)",
+    "amount": "USD 110 million",
+    "investors": "bond buyers not named; Barclays Capital underwrote the bonds",
+    "url": "https://www.berqrng.com/news",
+    "publisher": "BerQ RNG",
+    "said": "it has completed the sale of two landfill-gas-to-RNG projects. ... The first project located at the West Daviess County Landfill in Owensboro, Kentucky ... July 14, 2025 BerQ RNG is proud to announce that its subsidiary, Owensboro RNG, LLC, has closed a $36 million credit facility with Comerica Bank ... January 27, 2025 BerQ RNG, a leading developer of renewable natural gas (RNG) projects, today announced the successful closing of $110 million in Solid Waste Facilities Limited Obligation Revenue Bonds issued by the Michigan Strategic Fund. The proceeds will be used to fund the construction of four dairy manure-to-RNG projects across Michigan. ... The bonds were underwritten by Barclays Capital, Inc."
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "Sagepoint Energy",
+   "round": {
+    "date": "2026-02-24",
+    "kind": "Senior secured financing to expand its landfill RNG plants",
+    "amount": "USD 85 million",
+    "investors": "Power Sustainable Infrastructure Credit",
+    "url": "https://powersustainable.com/en/news/power-sustainable-infrastructure-credit-closes-senior-secured-financing-for-sagepoint-energy-landfill-rng-platform/",
+    "publisher": "Power Sustainable",
+    "said": "February 24, 2026 - Power Sustainable Infrastructure Credit (\"PSIC\") recently closed an $85M senior secured financing for Sagepoint Energy ... The financing will support the expansion of Sagepoint's landfill RNG asset base"
+   },
+   "not_found": {
+    "role": "not looked at again in this fill: the store's cell stands",
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "Vision RNG",
+   "round": {
+    "date": "2024-10-16",
+    "kind": "Project financing for two landfill RNG plants in Ohio: a USD 130 million construction facility and a USD 77 million tax credit bridge loan",
+    "amount": "USD 207 million",
+    "investors": "HASI (HA Sustainable Infrastructure Capital)",
+    "url": "https://investors.hasi.com/news/press-releases/detail/294/",
+    "publisher": "HASI",
+    "said": "October 16, 2024 ... Vision RNG (VRNG), a leader in renewable natural gas (RNG) production, has closed on an aggregate $207 million in project financing with HASI ... The financing package includes both a $130 million construction facility and a $77 million investment tax credit (ITC) bridge loan ... at the Ohio landfills of sustainable waste and recycling service provider WIN Waste Innovations."
+   },
+   "not_found": {
+    "role": "left to the fill rng_v12, which writes it",
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "Neogenyx Fuels",
+   "round": {
+    "date": "2026-05-04",
+    "kind": "HASI's commitment for 30% at the forming of the joint venture, at a post-money enterprise value of USD 1.8 billion",
+    "amount": "USD 400 million committed",
+    "investors": "HASI (HA Sustainable Infrastructure Capital)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1488139/000162828026029811/exhibit_993neogenyxfuelsjv.htm",
+    "publisher": "Ameresco (SEC filing)",
+    "said": "May 4, 2026 ... Neogenyx Fuels will be owned 70% by Ameresco and 30% by HASI. ... HASI will commit to invest $400 million to support the growth of Neogenyx Fuels. The transaction represents a strategic step to unlock the significant value embedded in Ameresco's biofuels business, representing a $1.8 billion post-money enterprise value."
+   },
+   "not_found": {
+    "role": "not looked at again in this fill: the store's cell stands",
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "LoCI Controls, Inc.",
+   "role": {
+    "value": "Sells measuring devices and software that watch and tune the gas wells of landfills, so that RNG plants and landfill operators collect more methane: more than 6,000 devices in place, across more than 35 states. RNG producers are among its customers: its review of 2026 covered 19 of their projects.",
+    "url": "https://locicontrols.com/loci-news/renewable-natural-gas-producers-see-24-million-in-annualized-earning-gains-with-loci-controls",
+    "publisher": "LoCI Controls",
+    "as_of": "2026-12-10",
+    "said": "Dec. 10, 2026 ... across 19 qualifying RNG customer projects ... With more than 6,000 measurement devices deployed and its recent expansion into Canada, LoCI is bringing advanced wellfield automation to a growing number of landfill projects across North America. ... LoCI combines on-site measurement hardware with cloud-based analytics through its WellWatcher® platform to continuously optimize landfill gas collection. With deployments across 35+ U.S. States"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://locicontrols.com/loci-news/loci-controls-inc.-completes-series-c-funding-round",
+    "publisher": "LoCI Controls",
+    "said": "announced today the completion of its Series C funding round. ... The funding round was led by a strategic investor with participation from existing investors, including Turnbridge Capital Partners."
+   },
+   "owner": {
+    "value": "Turnbridge Capital Partners, an investor since 2017, and the strategic investor, not named, that led its Series C round",
+    "as": "investors",
+    "url": "https://locicontrols.com/loci-news/loci-controls-inc.-completes-series-c-funding-round",
+    "publisher": "LoCI Controls",
+    "said": "The funding round was led by a strategic investor with participation from existing investors, including Turnbridge Capital Partners. ... Turnbridge has been invested in LoCI since 2017"
+   },
+   "round": {
+    "date": "2022-11-18",
+    "kind": "Series C",
+    "amount": "not disclosed",
+    "investors": "a strategic investor, not named, as lead; Turnbridge Capital Partners",
+    "url": "https://locicontrols.com/loci-news/loci-controls-inc.-completes-series-c-funding-round",
+    "publisher": "LoCI Controls",
+    "said": "November 18, 2022 - LoCI Controls, Inc., the leader in real-time data and control technology used to increase methane capture and reduce emissions at landfills, announced today the completion of its Series C funding round. ... The funding round was led by a strategic investor with participation from existing investors, including Turnbridge Capital Partners."
+   }
+  },
+  {
+   "name": "Align RNG",
+   "role": {
+    "value": "Makes RNG from hog manure. Its first project was completed in Utah in 2020, and it lists four more, in North Carolina, Virginia and Arizona; the largest, in Sampson and Duplin counties, North Carolina, is to take gas from 19 farms and make 321,456 dekatherms of RNG a year.",
+    "url": "https://alignrng.com/projects.aspx",
+    "publisher": "Align RNG",
+    "as_of": "2026-12-22",
+    "said": "Align RNG is actively developing projects across the country, with the first completed in Utah in 2020. Additional projects are under development in North Carolina, Virginia, and Arizona. ... Sampson and Duplin Counties, North Carolina ... Farms: 19 Annual RNG Production: 321,456 Dth ... Waverly, Virginia ... Snowflake, Arizona ... Duplin County, North Carolina"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://alignrng.com/about-us.aspx",
+    "publisher": "Align RNG",
+    "said": "Align RNG is an industry-leading, $500 million joint venture between Dominion Energy and Smithfield Foods"
+   },
+   "owner": {
+    "value": "Dominion Energy and Smithfield Foods, as partners in a joint venture (shares not given)",
+    "as": "owner",
+    "url": "https://alignrng.com/about-us.aspx",
+    "publisher": "Align RNG",
+    "said": "Align RNG is an industry-leading, $500 million joint venture between Dominion Energy and Smithfield Foods that is turning methane from our nation's hog farms into clean energy for U.S. consumers."
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   }
+  }
+ ],
+ "events": [
+  {
+   "gap": "BerQ RNG completed the purchase of assets of Sevana Bioenergy",
+   "date": "2026-10-06",
+   "kind": "acquisition or merger",
+   "rank": 1,
+   "law": false,
+   "what": "BerQ RNG, owned by Lotus Infrastructure Partners, bought a portfolio of RNG assets from Sevana Bioenergy. The portfolio is the Rialto Bioenergy Facility in California, which is designed to take up to 1,000 tons of food and other organic waste a day and to make up to 1 million MMBtu (million British thermal units) of RNG a year, and dairy and swine manure projects in development in Idaho, California and Kansas. No price was stated.",
+   "parties": "BerQ RNG; Sevana Bioenergy; Lotus Infrastructure Partners",
+   "url": "https://www.berqrng.com/news",
+   "title": "BerQ RNG Acquires Rialto Bioenergy Facility, 6 October 2026",
+   "publisher": "BerQ RNG",
+   "said": "BerQ RNG Acquires Rialto Bioenergy Facility ... it has completed the acquisition of a portfolio of assets from Sevana Bioenergy. The transaction includes the Rialto Bioenergy Facility, an organic waste anaerobic digestion to RNG facility located in Rialto, California, together with a pipeline of dairy and swine manure RNG development projects in Idaho, California and Kansas. ... is designed to process up to 1,000 tons per day of food waste diverted from municipal solid waste streams, liquid organic waste and municipal biosolids, and has the capacity to produce up to 1 million MMBtu of RNG annually. ... BerQ RNG is a portfolio company of Lotus Infrastructure Partners",
+   "state": {
+    "is": "final",
+    "date": "2026-10-06",
+    "what": "The purchase was complete on the day it was announced.",
+    "url": "https://www.berqrng.com/news",
+    "said": "(October 6, 2026) ... announced today that it has completed the acquisition of a portfolio of assets from Sevana Bioenergy.",
+    "publisher": "BerQ RNG"
+   }
+  },
+  {
+   "gap": "BerQ RNG and PSI Fuels announced a joint venture",
+   "date": "2026-11-19",
+   "kind": "private round or project finance",
+   "what": "BerQ RNG and PSI Fuels announced a joint venture under which BerQ RNG will invest in PSI Fuels' compressed natural gas fuelling stations in North America, to create new transport demand for RNG.",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-19",
+    "what": "The joint venture was announced as in development. No amount was stated.",
+    "url": "https://www.berqrng.com/news",
+    "said": "November 19, 2026 ... BerQ RNG and PSI Fuels today announced the development of a joint venture under which BerQ RNG will invest in PSI Fuels' development of compressed natural gas (CNG) fueling infrastructure throughout North America.",
+    "publisher": "BerQ RNG"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-24",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "law": false,
+   "what": "Power Sustainable Infrastructure Credit announced that it had closed a USD 85 million senior secured financing for Sagepoint Energy, to expand its landfill RNG plants and raise their output.",
+   "parties": "Sagepoint Energy; Power Sustainable Infrastructure Credit",
+   "url": "https://powersustainable.com/en/news/power-sustainable-infrastructure-credit-closes-senior-secured-financing-for-sagepoint-energy-landfill-rng-platform/",
+   "title": "Power Sustainable Infrastructure Credit closes senior secured financing for Sagepoint Energy's landfill RNG platform, 24 February 2026",
+   "publisher": "Power Sustainable",
+   "said": "February 24, 2026 - Power Sustainable Infrastructure Credit (\"PSIC\") recently closed an $85M senior secured financing for Sagepoint Energy ... The financing will support the expansion of Sagepoint's landfill RNG asset base, materially increasing RNG production capacity",
+   "state": {
+    "is": "final",
+    "date": "2026-02-24",
+    "what": "The financing is closed.",
+    "url": "https://powersustainable.com/en/news/power-sustainable-infrastructure-credit-closes-senior-secured-financing-for-sagepoint-energy-landfill-rng-platform/",
+    "said": "recently closed an $85M senior secured financing for Sagepoint Energy",
+    "publisher": "Power Sustainable"
+   }
+  },
+  {
+   "gap": "OPAL Fuels said the Section 45Z tax credit was the main reason",
+   "date": "2026-11-09",
+   "kind": "record or published count",
+   "rank": 1,
+   "law": false,
+   "what": "OPAL Fuels books the Section 45Z tax credit as a cut to its cost of sales, so the cost it reports for RNG fell in 2026 while the cost before the credit rose. In the third quarter the reported cost was USD 4.3 million lower than a year before, after USD 7.9 million of the credit; over nine months it was USD 13.7 million lower, after USD 18 million of the credit. OPAL names maintenance and other running costs as what rose.",
+   "parties": "OPAL Fuels",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm",
+   "title": "OPAL Fuels quarterly report, 30 September 2026",
+   "publisher": "OPAL Fuels (SEC filing)",
+   "said": "Section 45Z credits are accounted for as income-related grants and recognized as a reduction of cost of sales when the qualifying fuel is produced and sold. ... Cost of sales from RNG Fuel decreased by $4.3 million, or 32%, for the three months ended September 30, 2026 ... primarily attributable to $7.9 million 45z (net of RECs and transaction costs) ... offset by ($4.8) O&M non-labor including maintenance ... Cost of sales from RNG Fuel decreased by $13.7 million, or 33%, for the nine months ended September 30, 2026 ... primarily attributable to $18 million of 45z offset by higher major maintenance of $1.6 million ... and higher O&M expenses of $2.0 million",
+   "state": {
+    "is": "final",
+    "date": "2026-11-09",
+    "what": "OPAL took up this way of booking the credit in the third quarter of 2026 and applied it to earlier periods too.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm",
+    "said": "During the third quarter of 2026, we changed our accounting policy for transferable Section 45Z credits and ITCs from accounting for such credits under income tax accounting guidance to accounting for them as government grants.",
+    "publisher": "OPAL Fuels (SEC filing)"
+   }
+  },
+  {
+   "gap": "OPAL Fuels put about USD 8.0 million into the company that borrows",
+   "date": "2026-05-30",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "law": false,
+   "what": "OPAL Fuels put about USD 8.0 million into the subsidiary that borrows under its bank loan, so that the subsidiary would stay within the loan's financial covenants. USD 396.7 million of the loan was outstanding on 30 September 2026.",
+   "parties": "OPAL Fuels; Bank of America",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm",
+   "title": "OPAL Fuels quarterly report, 30 September 2026",
+   "publisher": "OPAL Fuels (SEC filing)",
+   "said": "As of September 30, 2026 and December 31, 2025, the outstanding loan balance (current and non-current) excluding deferred financing costs and including revolving borrowings was $396.7 million and $341.6 million, respectively. ... On May 30, 2026, OPAL Fuels Inc. exercised its right ... Bank of America, N.A., as administrative agent, to contribute approximately $8.0 million to the Borrower in order for the Borrower to maintain compliance with certain financial covenants under its credit facility.",
+   "state": {
+    "is": "followed",
+    "date": "2026-09-30",
+    "what": "OPAL met the loan's financial covenants at 30 September 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm",
+    "said": "As of September 30, 2026, we are in compliance with the financial covenants under the OPAL Term Loan.",
+    "publisher": "OPAL Fuels (SEC filing)"
+   }
+  },
+  {
+   "gap": "EPA counted 1,290,777,387 cellulosic (D3) RINs generated in 2026",
+   "date": "2026-11-30",
+   "kind": "record or published count",
+   "rank": 1,
+   "law": false,
+   "what": "EPA counted 1,290,777,387 cellulosic (D3) RINs of 2026 in its file of November 2026, imports included: 1,244,390,333 from fuel made in the United States and 46,387,054 from imports.",
+   "parties": "Environmental Protection Agency",
+   "url": "https://www.epa.gov/system/files/other-files/2026-12/generationbreakout-nov2026.csv",
+   "title": "EPA, RINs generated by origin, file of November 2026 (CSV)",
+   "publisher": "Environmental Protection Agency",
+   "said": "RIN_YEAR | Fuel Code | DOMESTIC | IMPORTER | Foreign Generation | Total RINs ... 2026 | 3 | 1244390333 | 46387054 | 0 | 1290777387",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-30",
+    "what": "The file holds what was reported to EPA by the end of November 2026, so the count of the year is not complete. EPA posts a new file on the third Thursday of each month.",
+    "url": "https://www.epa.gov/fuels-registration-reporting-and-compliance-help/public-data-renewable-fuel-standard",
+    "said": "Monthly updates to RFS program data will be posted publicly on the third Thursday of each month. EMTS data will include transactions such as RIN generation and RIN retirement reported through the last day of the previous month.",
+    "publisher": "Environmental Protection Agency"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-30",
+   "kind": "record or published count",
+   "rank": 1,
+   "law": false,
+   "what": "Cellulosic (D3) RINs, imports included, were generated at 136,750,637 in October 2026, against 114,941,836 in October 2025. Every month from May to October was larger than any from January to April. November stands at 22,107,642 in the same file, a partial count and not a fall.",
+   "parties": "Environmental Protection Agency",
+   "url": "https://www.epa.gov/system/files/other-files/2026-12/rindata-nov2026.csv",
+   "title": "EPA, RINs generated by month, file of November 2026 (CSV)",
+   "publisher": "Environmental Protection Agency",
+   "said": "FUEL_CODE | RIN_YEAR | Production Month | RIN_QUANTITY | BATCH_VOLUME ... 3 | 2025 | 10 | 114941836 ... 3 | 2026 | 1 | 112099496 ... 3 | 2026 | 2 | 108619229 ... 3 | 2026 | 3 | 118442205 ... 3 | 2026 | 4 | 123938762 ... 3 | 2026 | 5 | 130805538 ... 3 | 2026 | 6 | 130714570 ... 3 | 2026 | 7 | 134055032 ... 3 | 2026 | 8 | 136116115 ... 3 | 2026 | 9 | 137128161 ... 3 | 2026 | 10 | 136750637 ... 3 | 2026 | 11 | 22107642",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-30",
+    "what": "The year requires 1.36 billion. The ten months from January to October together made more than nine tenths of that, and two more months as large as October would take the total past it, before the RINs that cannot be used to comply are taken off.",
+    "url": "https://www.epa.gov/renewable-fuel-standard/final-renewable-fuel-standards-2026-and-2027",
+    "said": "On March 27, 2026, EPA announces a final rule to establish required Renewable Fuel Standard volumes ... Cellulosic biofuel 1.21 1.36 1.43",
+    "publisher": "Environmental Protection Agency"
+   }
+  },
+  {
+   "gap": "Not every RIN generated counts toward the year's requirement.",
+   "date": "2026-11-30",
+   "kind": "record or published count",
+   "rank": 1,
+   "law": false,
+   "what": "Not every RIN generated counts toward the year's requirement. By EPA's file of November 2026, 69,538,532 cellulosic (D3) RINs of 2026 so far had been retired because the fuel was used, or was meant to be used, for something other than transport, heating oil or jet fuel, against 80,767,594 of all 2025 and 420,102 of 2024.",
+   "parties": "Environmental Protection Agency",
+   "url": "https://www.epa.gov/system/files/other-files/2026-12/retiretransaction-nov2026.csv",
+   "title": "EPA, RINs retired by reason, file of November 2026 (CSV)",
+   "publisher": "Environmental Protection Agency",
+   "said": "2024 | 3 | Cellulosic Biofuel | 90 | Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel | 420102 ... 2025 | 3 | Cellulosic Biofuel | 90 | Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel | 80767594 ... 2026 | 3 | Cellulosic Biofuel | 90 | Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel | 69538532",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-30",
+    "what": "The count of 2026 holds what was reported by the end of November. EPA updates it each month, and earlier figures can change too.",
+    "url": "https://www.epa.gov/fuels-registration-reporting-and-compliance-help/public-data-renewable-fuel-standard",
+    "said": "The data in these reports may change due to reasons such as remedial actions or updated/resubmitted reports. Monthly updates to RFS program data will be posted publicly on the third Thursday of each month. EMTS data will include transactions such as RIN generation and RIN retirement reported through the last day of the previous month.",
+    "publisher": "Environmental Protection Agency"
+   }
+  },
+  {
+   "gap": "EPA's final rule for 2026 and 2027 found that the supply of RNG",
+   "date": "2026-04-01",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "law": true,
+   "what": "EPA's final rule for 2026 and 2027 found that the supply of RNG credits is held back by how much natural gas trucks and buses burn, not by how much RNG plants can make: it expects production to exceed use as transport fuel in both years.",
+   "parties": "Environmental Protection Agency",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-01/pdf/2026-06275.pdf",
+   "title": "Renewable Fuel Standard Program: Standards for 2026 and 2027, final rule, 91 FR 16388",
+   "publisher": "Environmental Protection Agency (Federal Register)",
+   "said": "that consumption, not production, is the ... primary constraint on future volumes of ... production is expected to exceed ... consumption as transportation fuel.",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-16",
+    "what": "The rule is challenged from both sides in the D.C. Circuit: by refiners, and by the RNG industry's own coalition. The court has joined the cases into one.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+    "said": "The D.C. Circuit Court of Appeals has consolidated legal challenges of the RFS \"Set 2\" rule, including those filed by the Center for Biological Diversity, Sierra Club, Small Refineries of America, the Coalition for Renewable Natural Gas, Biogas Works for America LLC and Biogas Works Coalition, and several refining companies.",
+    "publisher": "Montauk Renewables (SEC filing)"
+   }
+  },
+  {
+   "gap": "The D3 RIN index price averaged USD 2.47 in the third quarter of 2026",
+   "date": "2026-11-16",
+   "kind": "record or published count",
+   "rank": 1,
+   "law": false,
+   "what": "The D3 RIN index price averaged USD 2.47 in the third quarter of 2026, against USD 2.19 a year before, and USD 2.47 over the first nine months, against USD 2.32, by Montauk Renewables' quarterly report. Montauk's own RINs sold at an average of USD 2.58 in the quarter, against USD 2.29.",
+   "parties": "Montauk Renewables",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+   "title": "Montauk Renewables Form 10-Q, third quarter 2026",
+   "publisher": "Montauk Renewables (SEC filing)",
+   "said": "Average pricing realized on RIN sales during the third quarter of 2026 was $2.58 as compared to $2.29 in the third quarter of 2025, an increase of 12.7%. Average D3 RIN index price for the third quarter of 2026 was $2.47 compared to $2.19 in the third quarter of 2025 ... The average D3 RIN index price for the first nine months of 2026 was $2.47 as compared to $2.32 for the first nine months of 2025",
+   "state": {
+    "is": "final",
+    "date": "2026-11-16",
+    "what": "It is the latest quarter Montauk has reported.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+    "said": "The average D3 RIN index price for the third quarter of 2026 was approximately $2.47.",
+    "publisher": "Montauk Renewables (SEC filing)"
+   }
+  },
+  {
+   "gap": "A D3 RIN was worth USD 2.26 on 30 September 2026, by OPAL Fuels",
+   "date": "2026-11-09",
+   "kind": "record or published count",
+   "what": "A D3 RIN was worth USD 2.26 on 30 September 2026, by OPAL Fuels' third-quarter report, below the USD 2.47 at which OPAL sold its RINs on average over the quarter.",
+   "state": {
+    "is": "final",
+    "date": "2026-11-09",
+    "what": "A year before, on 30 September 2025, the price was USD 2.23.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828025050443/opalfuels3q25earningsrelea.htm",
+    "said": "September 30, 2025 ... D3 price per RIN at quarter end $ 2.23",
+    "publisher": "OPAL Fuels (SEC filing)"
+   }
+  },
+  {
+   "gap": "Gevo announced contracted sales of USD 70 million of Section 45Z",
+   "date": "2026-10",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "law": false,
+   "what": "Gevo announced contracted sales of USD 70 million of Section 45Z tax credits, substantially all it expects from its 2026 production of ethanol and RNG together. Gevo gave no split between the two; in the third quarter it made 19 million gallons of ethanol and 91,729 MMBtu (million British thermal units) of RNG.",
+   "parties": "Gevo",
+   "url": "https://www.sec.gov/Archives/edgar/data/1392380/000162828026072717/gevo_q3x2026-ex991x8k.htm",
+   "title": "Gevo Reports Record Third Quarter 2026 Financial Results",
+   "publisher": "Gevo (SEC filing)",
+   "said": "In October, Gevo announced that it had contracted sales of $70 million worth of Section 45Z tax credits, representing substantially all of its expected credits from ethanol and RNG production for 2026. ... Gevo produced 19 million gallons of low-carbon ethanol during the third quarter of 2026 ... Gevo produced 91,729 MMBtu of RNG during the third quarter of 2026",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-19",
+    "what": "A third party validated an updated carbon score for Gevo's RNG, which Gevo expects to add about USD 15 million a year; Gevo expects to sell the extra 2026 credits under the same agreements.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1392380/000162828026074966/gevo_rngxcixscorex2027xout.htm",
+    "said": "November 19, 2026 ... The Company expects the updated score to add approximately $15 million to the annual economics of its RNG business ... Gevo expects to sell the incremental Section 45Z tax credits from 2026 production under existing sales agreements.",
+    "publisher": "Gevo (SEC filing)"
+   }
+  },
+  {
+   "gap": "Ameresco and HASI signed the agreement to form Neogenyx Fuels",
+   "date": "2026-05-04",
+   "kind": "acquisition or merger",
+   "rank": 1,
+   "law": false,
+   "what": "Ameresco and HASI signed the agreement to form Neogenyx Fuels, the joint venture that takes over Ameresco's biogas business, at a post-money enterprise value of USD 1.8 billion. HASI committed USD 400 million and takes 30%; Ameresco keeps 70%.",
+   "parties": "Ameresco; HASI (HA Sustainable Infrastructure Capital); Neogenyx Fuels",
+   "url": "https://www.sec.gov/Archives/edgar/data/1488139/000162828026029811/exhibit_993neogenyxfuelsjv.htm",
+   "title": "Ameresco and HASI announce Neogenyx Fuels, 4 May 2026",
+   "publisher": "Ameresco (SEC filing)",
+   "said": "May 4, 2026 ... Neogenyx Fuels will be owned 70% by Ameresco and 30% by HASI. ... HASI will commit to invest $400 million to support the growth of Neogenyx Fuels. The transaction represents a strategic step to unlock the significant value embedded in Ameresco's biofuels business, representing a $1.8 billion post-money enterprise value. The agreement has been signed, with closing expected within the quarter.",
+   "state": {
+    "is": "followed",
+    "date": "2026-05-12",
+    "what": "The deal closed on 12 May 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm",
+    "said": "At closing on May 12, 2026, we contributed our existing biogas operations",
+    "publisher": "Ameresco (SEC filing)"
+   }
+  },
+  {
+   "gap": "California's amended Low Carbon Fuel Standard took effect",
+   "date": "2025-07-01",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "law": true,
+   "what": "California's amended Low Carbon Fuel Standard took effect. RNG from a project that breaks ground after 31 December 2029 can earn no credit at all in compressed gas vehicles after 31 December 2040, whatever waste it comes from. The extra credits that dairy and swine manure projects earn for methane kept out of the air end sooner or later for all: on that same day for such new projects, after three ten-year periods for pathways certified before the rule took effect, and after two for those certified from then until the end of 2029.",
+   "parties": "California Air Resources Board",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/2025-07/atta1_finalcomparison_070125.pdf",
+   "title": "Low Carbon Fuel Standard, the amended sections as approved, unofficial version of 1 July 2025",
+   "publisher": "California Air Resources Board",
+   "said": "For projects that break ground after December 31, 2029, pathways for bio-CNG, bio-LNG, and bio-L-CNG used in CNG vehicles are ineligible for LCFS credit generation after December 31, 2040. ... certified before July 1, 2025, is limited to three consecutive 10 -years crediting periods ... certified on or after July 1, 2025, and before January 1, 2030, is limited to two consecutive 10-year crediting periods ... For pathways for bio-CNG, bio-LNG, and bio-L-CNG used in CNG vehicles associated with projects that break ground after December 31, 2029, the Executive Officer shall only approve avoided methane crediting through December 31, 2040.",
+   "state": {
+    "is": "final",
+    "date": "2025-07-01",
+    "what": "The regulation has been in force since 1 July 2025.",
+    "url": "https://ww2.arb.ca.gov/rulemaking/2024/lcfs2024",
+    "said": "The effective date of the regulation is July 1, 2025.",
+    "publisher": "California Air Resources Board"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03",
+   "kind": "record or published count",
+   "rank": 1,
+   "law": false,
+   "what": "Almost all the natural gas that vehicles burn in California is already renewable: 370.6 million of 374.4 million ethanol-equivalent gallons in 2024, or 99%, against 77% in 2019. EPA calls the market saturated: more RNG can be sold there only as the whole use of gas in vehicles grows.",
+   "parties": "Environmental Protection Agency; California Air Resources Board",
+   "url": "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf",
+   "title": "Regulatory Impact Analysis, Renewable Fuel Standard for 2026 and 2027, Table 2.1.2.1-1",
+   "publisher": "Environmental Protection Agency",
+   "said": "meaning that the total market has been saturated with renewable CNG/LNG. Table 2.1.2.1-1: CNG/LNG Usage in California and Oregon (million ethanol-equivalent gallons) 2019 2020 2021 2022 2023 2024 Total CNG/LNG 305.0 278.0 302.6 335.4 355.8 374.4 Year-over-year growth 7% -9% 9% 11% 6% 5% California Renewable CNG/LNG 236.1 256.9 295.9 323.3 344.2 370.6 Blend Rate 77% 92% 98% 96% 97% 99% ... Despite this saturation, volumes of renewable CNG/LNG can continue to rise as the overall CNG/LNG market grows.",
+   "state": {
+    "is": "final",
+    "date": "2026-03",
+    "what": "EPA published the figures in March 2026, in the analysis beside its final rule for 2026 and 2027; 2024 is the latest year in them.",
+    "url": "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf",
+    "said": "CNG/LNG Usage in California and Oregon (million ethanol-equivalent gallons) 2019 2020 2021 2022 2023 2024",
+    "publisher": "Environmental Protection Agency"
+   }
+  },
+  {
+   "gap": "DTE Energy agreed to sell its subsidiary DTE Vantage",
+   "date": "2026-11-01",
+   "kind": "acquisition or merger",
+   "what": "DTE Energy agreed to sell its subsidiary DTE Vantage for USD 2,970,672,573 before adjustments, to a company owned by institutional investors whom J.P. Morgan Asset Management's infrastructure group advises. The price covers more than RNG: DTE Vantage also sells electricity and energy services to industry.",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-05",
+    "what": "The sale is expected to close in mid-2027, by DTE's filing of 5 November 2026. Buyer and seller may each end the agreement if it has not closed by 1 August 2027, or up to 90 days later in some cases.",
+    "url": "https://www.sec.gov/Archives/edgar/data/936340/000119312526448536/d143691d8k.htm",
+    "said": "November 5, 2026 (November 1, 2026) ... The consummation of the Transaction is currently expected to occur in mid-2027 ... certain termination rights for Buyer and DTE, including the right to terminate the Purchase Agreement if the Transaction is not consummated by August 1, 2027 (subject to extension for an additional 90 days",
+    "publisher": "DTE Energy (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-15",
+   "kind": "other",
+   "rank": 2,
+   "law": false,
+   "what": "Montauk Renewables' chief financial officer, Kevin Van Asdalan, gave notice that he would resign, and was to stay until 9 December 2026. The company said he left over no disagreement with it or its auditors.",
+   "parties": "Montauk Renewables",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462120/d84351d8k.htm",
+   "title": "Montauk Renewables Form 8-K, 16 November 2026",
+   "publisher": "Montauk Renewables (SEC filing)",
+   "said": "On November 15, 2026, Mr. Kevin Van Asdalan informed Montauk Renewables, Inc. (the \"Company\") of his intention to resign from the position of Chief Financial Officer (\"CFO\"). Mr. Van Asdalan's departure is not due to a conflict or disagreement with the Company, its Board of Directors or its external auditors. Mr. Van Asdalan will continue to serve as CFO until December 9, 2026",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-09",
+    "what": "Erik R. Watson, until then chief accounting officer, became chief financial officer on 9 December 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526487067/d194616d8k.htm",
+    "said": "On December 2, 2026, the Board of Directors of Montauk Renewables, Inc. (the “Corporation”) appointed Erik R. Watson, currently Chief Accounting Officer of the Corporation, to be the Corporation’s Chief Financial Officer, effective December 9, 2026.",
+    "publisher": "Montauk Renewables (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "law": false,
+   "what": "Emvolon closed a USD 22 million Series A round, with MassVentures, VX Ventures and Wagner Carbon among the investors, to deploy its first commercial modular system, which turns waste methane into methanol.",
+   "parties": "Emvolon; MassVentures; VX Ventures; Wagner Carbon",
+   "url": "https://www.emvolon.com/news",
+   "title": "Emvolon Closes $22M Series A Funding Round",
+   "publisher": "Emvolon",
+   "said": "October 2026 · Funding Emvolon Closes $22M Series A Funding Round Emvolon announced the close of its $22 million Series A funding round, with participation from MassVentures, VX Ventures, Wagner Carbon, and others, alongside non-dilutive federal and state grants. With the funds, Emvolon will deploy its first commercial-scale modular system converting waste methane into biomethanol.",
+   "state": {
+    "is": "final",
+    "date": "2026-10",
+    "what": "The round is closed.",
+    "url": "https://www.emvolon.com/news",
+    "said": "Emvolon announced the close of its $22 million Series A funding round",
+    "publisher": "Emvolon"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.globenewswire.com/news-release/2026/10/27/3388922/0/en/emvolon-raises-22-million-funding-round-to-launch-its-modular-waste-to-fuel-chemical-plants.html",
+   "why": "robots file cannot be read (HTTP 403)"
+  },
+  {
+   "url": "https://www.osmoses.com/",
+   "why": "robots file cannot be read (HTTP 202)"
+  }
+ ]
+}

@@ -1845,7 +1845,8 @@ def lead_of_rows(rounds, log, neighbors=None):
     shares_ = lambda x: re.search(r"\bseries [a-h]\b|\bseed\b|\bequity (?:round|investment|financing|commitments?|and (?:a )?(?:credit|loan|debt))|\bgrowth investment\b|^investment\b", str(x["kind"]), re.I) is not None      # noqa: E731
     public = [x for x in dated if not re.search(r"\b(?:amended|reduced|cut)\b", str(x["kind"]), re.I) and not shares_(x) and not private_payer.search(str(x["investors"])) and payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}")]
     replaced = re.compile(r"\b(?:refinanc\w*|amend\w*|redemption|redeem\w*|repurchase|repay\w*)\b", re.I)
-    private = [x for x in dated if x not in public and not replaced.search(str(x["kind"])) and (shares_(x) or not paper.search(str(x["kind"])) and (tb.VENTURE.search(str(x["kind"])) or re.search(r"\b(?:private placement|equity (?:round|investment|and (?:a )?(?:credit|loan|debt))|growth investment)\b", str(x["kind"]), re.I)))]
+    # (nor is a joint venture of two listed companies a round: reader b of home solar try 3, Sunrun and HASI)
+    private = [x for x in dated if x not in public and not re.match(r"joint venture\b", str(x["company"]), re.I) and not replaced.search(str(x["kind"])) and (shares_(x) or not paper.search(str(x["kind"])) and (tb.VENTURE.search(str(x["kind"])) or re.search(r"\b(?:private placement|equity (?:round|investment|and (?:a )?(?:credit|loan|debt))|growth investment)\b", str(x["kind"]), re.I)))]
     # money that replaces money, or a price paid later, leads nothing (RNG rehearsal: Aemetis Biogas' amended units)
     old_ = re.compile(r"\b(?:refinanc\w*|amend\w*|redemption|redeem\w*|repurchase|repay\w*|extension|extended)\b", re.I)
     cut_rows = [x for x in dated if x not in public and payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}") and (re.search(r"\b(?:reduced|cut|lowered|to a lower)\b", str(x["kind"]), re.I))]
@@ -3981,6 +3982,17 @@ def year_so_far(title, fact, s, log, where):
     the Fact."""
     if str(s.get("freq", "")).lower() in ("p1w", "weekly", "w", "p7d"):
         return quarter_so_far(title, fact, s, log, where)
+    # chain 975 (reader b of home solar try 3: "Far less home solar capacity was added than a year before", one month down 47% in a
+    # year 3% down, which the Fact alone said): a title on one month gives the year's own size when that is a third of it or less
+    told = re.search(r"\bOver ([A-Z][a-z]+ to [A-Z][a-z]+), (?:the average of )?(\d{4}) stands (?:(\d+)% (above|below)|(level with)) ", fact or "")
+    held_ = [(str(p[0])[:7], float(p[1])) for p in s.get("points") or [] if p[1] is not None]
+    before = dict(held_).get(f"{int(held_[-1][0][:4]) - 1}{held_[-1][0][4:]}") if held_ and re.match(r"\d{4}-", held_[-1][0]) else None
+    if told and before and not re.search(r"\bthough\b|\bso far\b|\byear to date\b", title):
+        month_, year_ = 100 * abs(held_[-1][1] / before - 1), float(told.group(3) or 0)
+        if month_ - year_ >= 15 and year_ <= month_ / 3:
+            log(f"    {where}: the latest month moved {month_:.0f}% and the year so far {year_:.0f}%; the title says both")
+            tail = "level with the year before" if told.group(5) or not year_ else f"only {told.group(3)}% {'higher' if told.group(4) == 'above' else 'lower'}"
+            title = f"{title.rstrip('.')}, though {told.group(1)} was {tail}"
     if str(s.get("freq", "")).lower() not in ("p1m", "monthly", "m"):
         return title, fact
     pts = {str(p[0])[:7]: float(p[1]) for p in s.get("points") or [] if p[1] is not None}
@@ -6293,7 +6305,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     # where no venture round is among the rows the lead says so and says where the tool looked, in the report's own sources
     # chain 975: beside a checked store the lead is the table's own largest rows (lead_of_rows): no sentence opens it anew,
     # and none counts the report's sources
-    st_.rounds_of_table(report["incumbents"].get("players") or [], report["capital"].get("rounds") or [], tb.corp_keys, log)
+    st_.rounds_of_table(report["incumbents"].get("players") or [], report["capital"].get("rounds") or [], tb.corp_keys, log, r.texts_of)
     report["capital"], _ = mn.by_rule(report["capital"], players, mn.where_looked([by_id[i] for i in cited_ids(report) if i in by_id and not getattr(r, "store_rows", None)], players),
                                       lambda ids: [t for i in ids if i in by_id for t in (by_id[i].get("cited") or [])], dt.date.today(), log,
                                       led=bool(getattr(r, "store_rows", None)) and str(report["capital"]["fact"].get("text") or "").startswith("The largest "))
