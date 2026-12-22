@@ -111,7 +111,7 @@
   {
    "name": "Citgo Petroleum",
    "role": {
-    "value": "Runs three refineries, at Lake Charles in Louisiana, Corpus Christi in Texas and Lemont in Illinois, that can process up to 829,000 barrels a day.",
+    "value": "Runs three refineries, at Lake Charles, Corpus Christi and Lemont, that can process up to 829,000 barrels a day.",
     "url": "https://www.citgo.com/what-we-do/refineries/",
     "said": "Processing up to 829,000 barrels a day, our refineries in Lake Charles, Lemont and Corpus Christi",
     "publisher": "Citgo Petroleum",
@@ -164,7 +164,7 @@
   {
    "name": "HF Sinclair",
    "role": {
-    "value": "Inland and western refiner, 30% of whose sales are diesel. It earned an adjusted gross margin of USD 54.22 a barrel sold in the third quarter of 2026, against USD 19.16 a year before.",
+    "value": "Refiner, 30% of whose sales of its own products are diesel. It earned an adjusted gross margin of USD 54.22 a barrel sold in the third quarter of 2026, against USD 19.16 a year before.",
     "url": "https://www.sec.gov/Archives/edgar/data/1915657/000191565726000071/dinoex99109-30x2026.htm",
     "said": "Adjusted refinery gross margin was $54.22 per produced barrel sold, a 183% increase compared to $19.16 for the third quarter of 2025. ... Diesel fuels 30 % 32 % 30 % 33 %",
     "publisher": "HF Sinclair",
@@ -214,7 +214,7 @@
   {
    "name": "Colonial Pipeline",
    "role": {
-    "value": "The largest pipeline system for refined fuels in the United States, about 5,500 miles from Texas to New York. It carries Gulf Coast fuel to the East Coast, which competes with buyers abroad for it.",
+    "value": "The largest pipeline system for refined fuels in the United States, about 5,500 miles from Texas to New York.",
     "url": "https://www.sec.gov/Archives/edgar/data/1406234/000117184325002037/exh_991.htm",
     "said": "Colonial is comprised of the largest refined products system in the U.S., spanning approximately 5,500 miles between Texas and New York.",
     "publisher": "Brookfield Infrastructure",
@@ -242,7 +242,7 @@
   {
    "name": "Explorer Pipeline",
    "role": {
-    "value": "Carries refined fuels from the Gulf Coast to the Midwest, the inland buyers who compete with exports, on a line that can move 660 thousand barrels a day.",
+    "value": "Carries refined fuels from the Gulf Coast to the Midwest on a line that can move 660 thousand barrels a day.",
     "url": "https://www.expl.com/",
     "said": "REFINED PRODUCTS PIPELINE TRANSPORTATION From the Gulf Coast to the Midwest ... 660K Barrels a Day Of Capacity",
     "publisher": "Explorer Pipeline",
@@ -270,7 +270,7 @@
   {
    "name": "Kinder Morgan",
    "role": {
-    "value": "Its pipelines delivered 363 thousand barrels a day of diesel in the third quarter of 2026, against 373 thousand a year before. It also stores fuels in tanks on the Houston Ship Channel, where a customer's refinery closed in 2025.",
+    "value": "Its pipelines delivered 363 thousand barrels a day of diesel in the third quarter of 2026, against 373 thousand a year before. It also has terminals on the Houston Ship Channel, where a customer's refinery closed in 2025.",
     "url": "https://www.sec.gov/Archives/edgar/data/1506307/000150630726000132/kmi-20260930.htm",
     "said": "Diesel fuel 363 373 354 359 ... partially offset by the effects of a customer's closure of its refinery in 2025 at our Houston Ship Channel facilities",
     "publisher": "Kinder Morgan (10-Q)",
@@ -320,7 +320,7 @@
   {
    "name": "Enterprise Products Partners",
    "role": {
-    "value": "Its marine terminals for refined products and petrochemicals handled 413 thousand barrels a day in the third quarter of 2026, against 347 thousand a year before. The refined products terminal at Beaumont, Texas gained 62 thousand of that.",
+    "value": "Its marine terminals for refined products and petrochemicals handled 413 thousand barrels a day in the third quarter of 2026, against 347 thousand a year before. The refined products terminal at Beaumont, Texas, handled 62 thousand more than a year before.",
     "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000031/epd-20260930.htm",
     "said": "Marine terminal volumes, primarily refined products and petrochemicals (MBPD) 413 347 405 329 ... Refined products marine terminal volumes at Beaumont increased 62 MBPD quarter-to-quarter.",
     "publisher": "Enterprise Products Partners (10-Q)",
@@ -375,7 +375,7 @@
    "role": {
     "value": "Runs tank terminals that store fuels and other liquids for others. The one at St. Rose, Louisiana, on the Mississippi River, handles petroleum products and has five deepwater ship berths and 17 barge berths.",
     "url": "https://imtt.com/terminals/st-rose-la/",
-    "said": "St. Rose, LA Bulk Liquid Handling in St. Rose, Louisiana Products Commodity and Specialty Chemicals Ethanol Petroleum Products ... Five deepwater ship berths",
+    "said": "St. Rose, LA Bulk Liquid Handling in St. Rose, Louisiana Products Commodity and Specialty Chemicals Ethanol Petroleum Products ... Five deepwater ship berths ... 17 barge berths",
     "publisher": "International-Matex Tank Terminals",
     "as_of": "2026-12-22",
     "part": "Marine terminals"
@@ -877,7 +877,7 @@
   {
    "gap": "",
    "date": "2026-09",
-   "what": "Mexico, Brazil and the Netherlands each bought close to 190 thousand barrels a day of US distillate fuel in September 2026: 191, 188 and 187 thousand. Since April, Brazil had gone up from 53 thousand and the Netherlands down from 267 thousand.",
+   "what": "Mexico, Brazil and the Netherlands bought almost the same amount of US distillate fuel in September 2026: 191, 188 and 187 thousand barrels a day. Since April, Brazil had gone up from 53 thousand and the Netherlands down from 267 thousand.",
    "kind": "record or published count",
    "parties": "US Energy Information Administration; buyers in Mexico, Brazil and the Netherlands",
    "law": false,
@@ -898,7 +898,7 @@
   {
    "gap": "",
    "date": "2026-12-17",
-   "what": "The US Energy Information Administration reported that the United States, the largest seaborne exporter of diesel, shipped 1.4 million barrels a day from March to November 2026, 22% more than in the same months of 2025, while Middle East and Russian supply fell.",
+   "what": "The US Energy Information Administration reported that the United States, the largest seaborne exporter of diesel, shipped 1.4 million barrels a day from March to November 2026, 22% more than in the same months of 2025.",
    "kind": "record or published count",
    "parties": "US Energy Information Administration",
    "law": false,
@@ -919,28 +919,28 @@
   {
    "gap": "",
    "date": "2026-03-02",
-   "what": "With the Strait of Hormuz shut from early March 2026, the diesel passing out through it fell to 40,000 barrels a day that month, from an average of 840,000 in 2025, and more US diesel went abroad to make up part of the loss.",
+   "what": "Iran closed the Strait of Hormuz, and the cost of hiring tankers rose, those that carry refined fuels among them.",
    "kind": "other",
-   "parties": "Iran; US Energy Information Administration (the count)",
+   "parties": "Iran",
    "law": false,
    "rank": 1,
-   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
-   "title": "Diesel through the Strait of Hormuz (Today in Energy, 17 December 2026)",
-   "said": "Diesel flows through the Strait of Hormuz averaged 840,000 barrels per day (b/d) in 2025 ... Exports fell to 40,000 b/d in March 2026 and increased to 450,000 b/d in November. ... Offsetting some of these losses were increased diesel exports from the United States",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67386",
+   "title": "Middle East crude oil tanker rates reached a multi-decade high in March",
+   "said": "The price increase followed Iran's closure of the Strait of Hormuz on March 2. ... Clean tanker (used for petroleum products) and natural gas carrier rates have also increased.",
    "publisher": "US Energy Information Administration",
    "state": {
     "is": "still open",
     "date": "2026-12-17",
-    "what": "Diesel passing out through the strait was back to 450,000 barrels a day in November, still well below 2025.",
+    "what": "Diesel passing out through the strait fell to 40,000 barrels a day in March, from an average of 840,000 in 2025, and was back to 450,000 in November. US exports made up part of the loss.",
     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
-    "said": "In November, diesel flows southbound through the Strait of Hormuz increased to 450,000 b/d.",
+    "said": "Diesel flows through the Strait of Hormuz averaged 840,000 barrels per day (b/d) in 2025 ... Exports fell to 40,000 b/d in March 2026 and increased to 450,000 b/d in November. ... Offsetting some of these losses were increased diesel exports from the United States",
     "publisher": "US Energy Information Administration"
    }
   },
   {
    "gap": "",
    "date": "2026-03-17",
-   "what": "The Department of Homeland Security waived the Jones Act for a time. That law keeps cargo between US ports on American ships, so the waiver changes which tankers can carry fuel along the coast.",
+   "what": "The Department of Homeland Security waived the Jones Act, the law on shipping between US ports, for a time. The US Energy Information Administration said this may add to shifts in world shipping and in the supply of tankers.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "parties": "US Department of Homeland Security",
    "law": true,
@@ -1052,12 +1052,12 @@
    "rank": 1,
    "url": "https://investor.phillips66.com/financial-information/news-releases/news-release-details/2026/Phillips-66-Kinder-Morgan-and-HF-Sinclair-Announce-Final-Investment-Decision-for-Western-Gateway-Pipeline/default.aspx",
    "title": "Final investment decision for Western Gateway Pipeline",
-   "said": "Western Gateway is a proposed 1,300-mile refined products pipeline system that would create a new fuel supply path from St. Louis, Missouri, and expanded Gulf Coast origin points to Arizona and California. With a design capacity of 230,000 barrels per day ... The project's enterprise value is approximately $5.0 billion.",
+   "said": "Phillips 66 (NYSE: PSX), Kinder Morgan, Inc. (NYSE: KMI) and HF Sinclair Corporation ... finalized a joint venture agreement and made a final investment decision ... Western Gateway is a proposed 1,300-mile refined products pipeline system that would create a new fuel supply path from St. Louis, Missouri, and expanded Gulf Coast origin points to Arizona and California. With a design capacity of 230,000 barrels per day ... The project's enterprise value is approximately $5.0 billion.",
    "publisher": "Phillips 66, Kinder Morgan and HF Sinclair",
    "state": {
     "is": "still open",
     "date": "2026-10-28",
-    "what": "Not built yet. Phillips 66 still called it a proposed system in its report of 28 October 2026.",
+    "what": "Not built yet. Its largest owner still called it a proposed system in its report of 28 October 2026.",
     "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000037/psx-20260930.htm",
     "said": "During the third quarter of 2026, we executed a joint venture agreement and made a final investment decision on the proposed Western Gateway Pipeline system.",
     "publisher": "Phillips 66 (10-Q)"
@@ -1087,7 +1087,7 @@
   {
    "gap": "",
    "date": "2026-09-22",
-   "what": "The American Petroleum Institute, the oil companies' trade body, came out against limits on US diesel exports after news that the administration was considering them. It said Gulf Coast refineries make more diesel than their region uses and would have to cut output.",
+   "what": "The American Petroleum Institute, the oil companies' trade body, came out against limits on US diesel exports after news that the administration was considering them. It said Gulf Coast refineries make more diesel than their region uses and could be forced to cut output.",
    "kind": "other",
    "parties": "American Petroleum Institute; US administration",
    "law": false,
@@ -1150,7 +1150,7 @@
   {
    "gap": "",
    "date": "2026-09",
-   "what": "The refiner's share of the pump price of diesel reached 44.0% in September 2026, or USD 2.77 of the USD 6.291 a gallon (computed), more than the 36.0% that went to crude oil.",
+   "what": "The refiner's share of the pump price of diesel was 44.0% in September 2026, or USD 2.77 of the USD 6.291 a gallon (computed), more than the 36.0% that went to crude oil.",
    "kind": "record or published count",
    "parties": "US Energy Information Administration",
    "law": false,
@@ -1189,23 +1189,23 @@
    "state": {
     "is": "followed",
     "date": "2026-10-15",
-    "what": "The board of the International Energy Agency agreed to speed up the rest of the release, with over 20 million barrels of diesel as soon as possible.",
-    "url": "https://www.iea.org/news/iea-governing-board-statement-on-energy-markets-and-security",
-    "said": "15 October 2026 ... Agreed to accelerate the release of the remaining volumes, with specific plans already in place, including over 20 million barrels of diesel as soon as possible.",
-    "publisher": "International Energy Agency"
+    "what": "The International Energy Agency said its members would deliver the rest of the oil they had promised, some of it diesel.",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
+    "said": "On October 15, the International Energy Agency announced its members would deliver remaining committed oil volumes to market, some of which will be diesel.",
+    "publisher": "US Energy Information Administration"
    }
   },
   {
    "gap": "",
    "date": "2026-10-21",
-   "what": "Kpler reported that the cost of the ship, not the price of the fuel, had stopped US Gulf Coast diesel from selling at a profit in Europe: a cargo landed in Rotterdam lost about USD 1 a barrel. European diesel futures stood close to USD 200 a barrel, against just under USD 110 for Brent crude.",
+   "what": "Kpler reported that the cost of the ship, not the price of the fuel, had stopped US Gulf Coast diesel from selling at a profit in Europe: a cargo due in Rotterdam in November stood to lose about USD 1 a barrel. European diesel futures stood close to USD 200 a barrel, against just under USD 110 for Brent crude.",
    "kind": "record or published count",
    "parties": "Kpler",
    "law": false,
    "rank": 1,
    "url": "https://www.kpler.com/blog/diesel-arbitrage-why-freight-has-shut-the-europe-import-window",
    "title": "Diesel arbitrage: why freight has shut the Europe import window",
-   "said": "Rates for prompt US Gulf Coast cargoes have climbed from around 250 to over 400 worldscale ... US Gulf Coast, around $1/bbl closed ... Brent for December trades just under $110/bbl, while November ICE gasoil is around $1,477/t, close to $200/bbl.",
+   "said": "Freight, not relative diesel prices, has closed the US arbitrage into Europe. Rates for prompt US Gulf Coast cargoes have climbed from around 250 to over 400 worldscale ... US Gulf Coast, around $1/bbl closed ... Brent for December trades just under $110/bbl, while November ICE gasoil is around $1,477/t, close to $200/bbl.",
    "publisher": "Kpler",
    "state": {
     "is": "followed",
@@ -1351,7 +1351,7 @@
   {
    "gap": "",
    "date": "2026-11-04",
-   "what": "The Department of Energy lent 300,000 barrels of ultra-low sulfur fuel oil, nearly the same as diesel, from the Northeast Home Heating Oil Reserve, to be returned with a premium before the winter of 2027 to 2028.",
+   "what": "The Department of Energy lent 300,000 barrels of ultra-low sulfur fuel oil from the Northeast Home Heating Oil Reserve, to be returned with a premium before the winter of 2027 to 2028.",
    "kind": "loan, guarantee, award or programme",
    "parties": "US Department of Energy",
    "law": false,
@@ -1372,7 +1372,7 @@
   {
    "gap": "",
    "date": "2026-11-06",
-   "what": "The US Trade Representative put off its port fees on Chinese-built and Chinese-run ships for two more months, to 9 January 2027.",
+   "what": "The US Trade Representative put off for two more months, to 9 January 2027, the fees on ships in its case against China's shipping and shipbuilding.",
    "kind": "law, tax guidance or tariff",
    "parties": "Office of the US Trade Representative",
    "law": true,
@@ -1435,7 +1435,7 @@
   {
    "gap": "",
    "date": "2026-12-21",
-   "what": "The Department of Energy gave more than USD 26 million under the Defense Production Act to upgrade seven refineries in five states, beside USD 104 million from their owners. It expects about 40,000 barrels a day more output.",
+   "what": "The Department of Energy announced more than USD 26 million under the Defense Production Act to upgrade seven refineries in five states, beside USD 104 million of private money. It expects about 40,000 barrels a day more output.",
    "kind": "loan, guarantee, award or programme",
    "parties": "US Department of Energy; the owners of seven refineries",
    "law": false,
@@ -1451,48 +1451,6 @@
     "url": "https://www.energy.gov/articles/energy-department-use-defense-production-act-funding-expand-capacity-seven-refineries",
     "said": "The selected projects will upgrade existing refinery infrastructure, address production bottlenecks, improve operational efficiency, and return idled processing equipment to service",
     "publisher": "US Department of Energy"
-   }
-  },
-  {
-   "gap": "",
-   "date": "2026-11-20",
-   "what": "Sixth Street completed its purchase of more than USD 1.5 billion of shares in Kpler, which tracks fuel cargoes at sea.",
-   "kind": "private round or project finance",
-   "parties": "Sixth Street, Kpler",
-   "law": false,
-   "rank": 2,
-   "url": "https://www.kpler.com/blog/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth",
-   "title": "Kpler completes $1.5bn+ Sixth Street investment",
-   "said": "London, 20 November 2026 ... today announced the completion of a previously announced investment by Sixth Street, which has acquired over $1.5bn worth of shares in the company.",
-   "publisher": "Kpler",
-   "state": {
-    "is": "final",
-    "date": "2026-11-20",
-    "what": "Completed on the day it was announced.",
-    "url": "https://www.kpler.com/blog/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth",
-    "said": "today announced the completion of a previously announced investment by Sixth Street",
-    "publisher": "Kpler"
-   }
-  },
-  {
-   "gap": "",
-   "date": "2026-10-02",
-   "what": "The employees who own the trading house Gunvor voted to rename it Centalion and said it would move its head office from Cyprus to Singapore. A management buyout of the company was completed in December 2025.",
-   "kind": "other",
-   "parties": "Centalion (formerly Gunvor)",
-   "law": false,
-   "rank": 3,
-   "url": "https://centalion.com/news/gunvor-becomes-centalion/",
-   "title": "Gunvor becomes Centalion",
-   "said": "The employee partnership that owns Gunvor Group Ltd (the \"Company\") has voted to change the name of the Company to Centalion Group Ltd ... The Company concurrently announces its intention to redomicile its corporate headquarters from Cyprus to Singapore. ... following the completion of the December 2025 management buyout",
-   "publisher": "Centalion",
-   "state": {
-    "is": "still open",
-    "date": "2026-12-22",
-    "what": "The name has changed. The company still says it intends to move.",
-    "url": "https://centalion.com/",
-    "said": "We also intend to relocate our parent holding company from Cyprus to Singapore.",
-    "publisher": "Centalion"
    }
   }
  ],

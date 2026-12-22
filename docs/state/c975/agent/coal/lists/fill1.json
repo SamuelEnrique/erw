@@ -33,11 +33,11 @@
   {
    "name": "NiSource (NIPSCO)",
    "role": {
-    "value": "Parent of NIPSCO, the Indiana utility that owns the coal-fired Schahfer Units 17 and 18; it has deferred USD 141.4 million of cost to keep them ready under a federal order.",
+    "value": "Parent of NIPSCO, whose Schahfer coal plant in Indiana was to retire at the end of 2025 and runs on under federal orders; NIPSCO has deferred USD 141.4 million of cost to comply.",
     "part": "Utility and cooperative coal plant owners",
     "as_of": "2026-09-30",
     "url": "https://www.sec.gov/Archives/edgar/data/1111711/000111171126000100/nix-20260930.htm",
-    "said": "NIPSCO Northern Indiana Public Service Company LLC ... As of September 30, 2026, $141.4 million has been deferred to non-current regulatory assets for incremental costs incurred to comply with the Section 202(c) emergency order",
+    "said": "NIPSCO Northern Indiana Public Service Company LLC ... Before the planned retirement of the R.M. Schahfer coal facility at the end of December 2025, NIPSCO received the first of several successive emergency orders under Section 202(c) of the Federal Power Act, to continue operating in 90-day increments, currently through December 18, 2026. ... As of September 30, 2026, $141.4 million has been deferred to non-current regulatory assets for incremental costs incurred to comply with the Section 202(c) emergency order",
     "publisher": "NiSource"
    },
    "status": {
@@ -83,11 +83,11 @@
   {
    "name": "Tri-State Generation and Transmission Association",
    "role": {
-    "value": "Power supply cooperative that runs the Craig coal station in Colorado: it shares Unit 1 (427 MW, held open by federal order) and Unit 2 (410 MW) and owns all of Unit 3 (448 MW).",
+    "value": "Power supply cooperative that runs the Craig coal station in Colorado: it shares Unit 1 (427 MW) and Unit 2 (410 MW) and owns all of Unit 3 (448 MW).",
     "part": "Utility and cooperative coal plant owners",
     "as_of": "2026-01-23",
     "url": "https://tristate.coop/tri-state-makes-craig-generating-station-unit-1-available-operate-compliance-doe-emergency-order",
-    "said": "Unit 1 went into an outage on Dec. 19, 2025, due to a mechanical failure of a valve. ... Craig Units 1 and 2 are part of the Yampa Project, jointly owned with multiple utility services providers including Tri-State, Platte River Power Authority, PacifiCorp, Xcel Energy and Salt River Project, with Tri-State as the operating entity. Tri-State owns 100% of Unit 3. Craig Unit 1's capacity is 427 megawatts. Unit 2, with a capacity of 410 megawatts, and Unit 3, with a capacity of 448 megawatts, are scheduled to retire in 2028.",
+    "said": "Tri-State makes Craig Generating Station Unit 1 available to operate in compliance with DOE emergency order ... Craig Units 1 and 2 are part of the Yampa Project, jointly owned with multiple utility services providers including Tri-State, Platte River Power Authority, PacifiCorp, Xcel Energy and Salt River Project, with Tri-State as the operating entity. Tri-State owns 100% of Unit 3. Craig Unit 1's capacity is 427 megawatts. Unit 2, with a capacity of 410 megawatts, and Unit 3, with a capacity of 448 megawatts, are scheduled to retire in 2028.",
     "publisher": "Tri-State Generation and Transmission Association"
    },
    "status": {
@@ -135,7 +135,7 @@
     "part": "Utility and cooperative coal plant owners",
     "as_of": "2026-09-30",
     "url": "https://www.sec.gov/Archives/edgar/data/92122/000009212226000069/so-20260930.htm",
-    "said": "Third Quarter 2026 Third Quarter 2025 Year-to-Date 2026 Year-to-Date 2025 Total generation (in billions of KWHs) 57 53 152 144 Total purchased power (in billions of KWHs) 6 6 16 16 Sources of generation (percent) - Gas 53 53 51 51 Coal 21 21 20 20 Nuclear 18 19 19 19 Hydro 1 1 2 3 Wind, Solar, and Other 7 6 8 7 Cost of fuel, generated (in cents per net KWH)- Gas 3.38 3.13 3.62 3.40 Coal 3.75 3.68 3.59 3.81",
+    "said": "traditional electric operating companies Alabama Power, Georgia Power, and Mississippi Power ... Third Quarter 2026 Third Quarter 2025 Year-to-Date 2026 Year-to-Date 2025 Total generation (in billions of KWHs) 57 53 152 144 Total purchased power (in billions of KWHs) 6 6 16 16 Sources of generation (percent) - Gas 53 53 51 51 Coal 21 21 20 20 Nuclear 18 19 19 19 Hydro 1 1 2 3 Wind, Solar, and Other 7 6 8 7 Cost of fuel, generated (in cents per net KWH)- Gas 3.38 3.13 3.62 3.40 Coal 3.75 3.68 3.59 3.81",
     "publisher": "Southern Company"
    },
    "status": {
@@ -234,11 +234,11 @@
   {
    "name": "Xcel Energy",
    "role": {
-    "value": "Utility holding company that owns the Sherco coal units in Minnesota, under a federal order from 31 December 2026, and Comanche Unit 3 in Colorado, which was out of service from August 2025 to September 2026.",
+    "value": "Utility holding company with the Sherco Unit 1 coal unit in Minnesota, booked as due to retire, and Comanche Unit 3 in Colorado, which was out of service from August 2025 to September 2026.",
     "part": "Utility and cooperative coal plant owners",
     "as_of": "2026-09-30",
     "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000181/xel-20260930.htm",
-    "said": "Amounts include Sherco Units 1 & 3 and A.S. King for NSP-Minnesota; Comanche Unit 3, Craig Unit 2, Hayden Units 1 and 2 for PSCo ... A performance framework applicable to the operation of Comanche Unit 3 coal facility from effective date of rates through 2029. PSCo also agreed to file a prudence review related to the outage at the unit (from August 2025 to September 2026) in June 2027.",
+    "said": "Plant to be retired (a) ... Amounts include Sherco Units 1 & 3 and A.S. King for NSP-Minnesota; Comanche Unit 3, Craig Unit 2, Hayden Units 1 and 2 for PSCo ... A performance framework applicable to the operation of Comanche Unit 3 coal facility from effective date of rates through 2029. PSCo also agreed to file a prudence review related to the outage at the unit (from August 2025 to September 2026) in June 2027.",
     "publisher": "Xcel Energy"
    },
    "status": {
@@ -259,7 +259,7 @@
   {
    "name": "NorthWestern Energy",
    "role": {
-    "value": "Montana utility that took over the Avista and Puget shares of Colstrip Units 3 and 4 for USD 0 on 1 January 2026 and now bears their operating cost.",
+    "value": "Utility that took over the Avista and Puget shares of Colstrip Units 3 and 4 for USD 0 on 1 January 2026 and now bears their operating cost.",
     "part": "Utility and cooperative coal plant owners",
     "as_of": "2026-09-30",
     "url": "https://www.sec.gov/Archives/edgar/data/1993004/000199300426000057/nwe-20260930.htm",
@@ -309,11 +309,11 @@
   {
    "name": "Talen Energy",
    "role": {
-    "value": "Power producer paid USD 145 million a year in fixed cost, or USD 312 per MW-day, to keep its Brandon Shores coal plant in Maryland open past the retirement it had planned.",
+    "value": "Power producer paid USD 145 million a year in fixed cost, or USD 312 per MW-day, for a longer life of its 1,273 MW Brandon Shores coal plant in Maryland, kept open until transmission upgrades are ready.",
     "part": "Independent coal plant owners",
-    "as_of": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000086/tln-20260930.htm",
-    "said": "Brandon Shores and H.A. Wagner RMR Agreements. In May 2025 ... under which: (i) Talen will operate the generation facilities in accordance with such arrangements ... (ii) Brandon Shores will earn annual fixed-cost payments of $145 million ($312/MWd)",
+    "as_of": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000017/tln-20251231.htm",
+    "said": "The Brandon Shores and H.A. Wagner RMR arrangements extend the operating life of these plants through May 31, 2029, or until such time the necessary transmission upgrades are placed into service. Beginning June 1, 2025, the RMR arrangements provide an annual fixed-cost payment of $145 million ($312/MWd) for Brandon Shores ... Brandon Shores (e) 1,273 100 % 1,273 Coal RMR MD",
     "publisher": "Talen Energy"
    },
    "status": {
@@ -365,11 +365,11 @@
   {
    "name": "Hallador Energy",
    "role": {
-    "value": "Owner of the 1,080 MW Merom coal plant in Indiana and the mines that feed it; in the first nine months of 2026 each MWh sold brought USD 60.21 of energy and capacity revenue against USD 26.33 of fuel.",
+    "value": "Owner of the 1,080 MW Merom coal plant in Indiana and of coal mines there; in the first nine months of 2026 each MWh sold brought USD 60.21 of energy and capacity revenue against USD 26.33 of fuel.",
     "part": "Independent coal plant owners",
     "as_of": "2026-09-30",
     "url": "https://www.sec.gov/Archives/edgar/data/788965/000162828026072347/hnrg-20260930.htm",
-    "said": "Our Electric Operations segment includes the electric power generation facilities of the Merom Station, which is a two-unit, 1,080-megawatt rated coal fired power plant located in Sullivan County, Indiana. ... (in thousands) (in thousands) (per MWh) (per MWh) MWh Generated (in thousands) 1,408 1,530 3,143 3,706 MWh Purchased (in thousands) 145 48 513 264 MWh Sold (in thousands) 1,553 1,578 3,656 3,970 ... Electric Sales $ 59.79 $ 59.08 $ 60.21 $ 60.24 Fuel $ (27.97) $ (28.36) $ (26.33) $ (26.23)",
+    "said": "Sunrise mines bituminous coal in Indiana to serve various power plants ... the Merom Station, which is a two-unit, 1,080-megawatt rated coal fired power plant located in Sullivan County, Indiana. ... Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 (in thousands) (in thousands) (per MWh) (per MWh) MWh Generated (in thousands) 1,408 1,530 3,143 3,706 MWh Purchased (in thousands) 145 48 513 264 MWh Sold (in thousands) 1,553 1,578 3,656 3,970 ... Delivered Energy $ 47.76 $ 49.29 $ 45.76 $ 48.88 Accredited Capacity Revenue 12.03 9.80 14.45 11.36 Electric Sales $ 59.79 $ 59.08 $ 60.21 $ 60.24 Fuel $ (27.97) $ (28.36) $ (26.33) $ (26.23)",
     "publisher": "Hallador Energy"
    },
    "status": {
@@ -590,7 +590,7 @@
   {
    "name": "Babcock & Wilcox",
    "role": {
-    "value": "Maker of boilers and emission controls for utilities, with an aftermarket service business that keeps existing power plants, coal ones among them, running.",
+    "value": "Supplier of emission controls and energy technology, coal included, to electric utilities, with aftermarket services that keep existing power plants running.",
     "part": "Plant equipment, upkeep and emission controls",
     "as_of": "2025-12-31",
     "url": "https://www.sec.gov/Archives/edgar/data/1630805/000163080526000018/bw-20251231.htm",
@@ -643,7 +643,7 @@
   {
    "name": "Gecko Robotics",
    "role": {
-    "value": "Inspects power plant equipment with robots and software so that owners can plan repairs and avoid unplanned outages.",
+    "value": "Gathers data on power plant equipment with robots and joins it in one software system, so that plants can spend less and run more safely.",
     "part": "Plant equipment, upkeep and emission controls",
     "as_of": "2026-12-22",
     "url": "https://www.geckorobotics.com/power",
@@ -746,8 +746,8 @@
    },
    "status": {
     "value": "Private",
-    "url": "https://www.sec.gov/Archives/edgar/data/1730346/000114036123029267/ny20008842x2_defm14a.htm",
-    "said": "Upon completion of the transactions contemplated thereby, Charah will be a direct wholly owned subsidiary of Parent. The Parent is a wholly owned subsidiary of investment funds affiliated with SER Capital Partners, LLC (\"SER\"), a private investment firm focused on sustainable investment.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730346/000114036123035286/brhc20055816_8k.htm",
+    "said": "each holder of Company common stock ceased to have any rights as a stockholder of the Company ... at the Effective Time, the Company became a wholly owned subsidiary of Parent and, accordingly, a change in control of the Company occurred. ... Ms. Graziano, age 40, serves as Partner and as Chair of the Investment Committee at SER Capital Partners",
     "publisher": "Charah Solutions"
    },
    "owner": {
@@ -815,7 +815,7 @@
  "plants": [
   {
    "url": "https://www.sec.gov/Archives/edgar/data/811156/000081115626000032/cms-20260930.htm",
-   "said": "J.H. Campbell Generating Complex, a three-unit coal-fueled electric generating facility comprised of Units 1 and 2, which are wholly owned by Consumers, and Unit 3, which Consumers jointly owns with the Michigan Public Power Agency, holding a 4.80-percent interest",
+   "said": "J.H. Campbell Generating Complex, a three-unit coal-fueled electric generating facility comprised of Units 1 and 2, which are wholly owned by Consumers, and Unit 3, which Consumers jointly owns with the Michigan Public Power Agency, holding a 4.80-percent interest, and Wolverine Power, holding a 1.89-percent interest",
    "publisher": "CMS Energy",
    "plant": "J.H. Campbell, Michigan",
    "owner": "Consumers Energy (Units 1 and 2, and most of Unit 3, shared with the Michigan Public Power Agency and Wolverine)",
@@ -1025,11 +1025,11 @@
    "title": "Annual report for the year ended 30 September 2026",
    "state": {
     "url": "https://www.energy.gov/articles/energy-department-keeps-tennessee-coal-plant-online-prevent-blackouts",
-    "said": "Energy.gov December 15, 2026 ... TVA's current air permit prohibits simultaneous operation of the two units ... The order is effective from December 15, 2026, through March 14, 2027.",
+    "said": "Energy.gov December 15, 2026 ... The emergency order directs the Tennessee Valley Authority (TVA) to operate Units 1 and 2 of the coal-fired Cumberland Fossil Plant (Cumberland) in Cumberland City, Tennessee, as needed to meet electricity demand ... TVA's current air permit prohibits simultaneous operation of the two units ... The order is effective from December 15, 2026, through March 14, 2027.",
     "publisher": "US Department of Energy",
     "is": "followed",
     "date": "2026-12-15",
-    "what": "The Department of Energy ordered Cumberland Units 1 and 2 to run as needed through 14 March 2027, because the plant's air permit bars running both at once."
+    "what": "The Department of Energy ordered Cumberland Units 1 and 2 to run as needed through 14 March 2027; the plant's air permit bars running both at once."
    }
   },
   {
@@ -1206,7 +1206,7 @@
    "publisher": "Talen Energy",
    "gap": "",
    "date": "2026-08",
-   "what": "The Federal Energy Regulatory Commission approved an extension through 31 May 2031 of the agreements that pay Talen to keep Brandon Shores and H.A. Wagner in Maryland open for reliability.",
+   "what": "The Federal Energy Regulatory Commission approved an extension through 31 May 2031 of the agreements that pay Talen to keep Brandon Shores and H.A. Wagner open for reliability.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "parties": "Talen Energy, PJM",
    "law": "Federal Power Act",
@@ -1248,7 +1248,7 @@
    "publisher": "Talen Energy",
    "gap": "",
    "date": "2026-09",
-   "what": "Talen sold its 12.34 percent share of the Keystone coal plant in Pennsylvania for USD 73 million in cash, a gain of USD 66 million.",
+   "what": "Talen sold its 12.34 percent share of the Keystone power plant for USD 73 million in cash, a gain of USD 66 million.",
    "kind": "acquisition or merger",
    "parties": "Talen Energy; the buyer is not named",
    "law": "",
@@ -1328,11 +1328,11 @@
   },
   {
    "url": "https://www.sec.gov/Archives/edgar/data/1144800/000114480026000050/a20260930tacex992mda.htm",
-   "said": "On Oct. 1 and 19, 2026, respectively, FERC rejected the Company's cost recovery petition for the first and second 90-day Orders; both rulings affirmed the Company's ability to recover costs and allows for filing new petitions.",
+   "said": "for the Centralia facility for the period of Sept. 13 to Dec. 11, 2026. ... On Oct. 1 and 19, 2026, respectively, FERC rejected the Company's cost recovery petition for the first and second 90-day Orders; both rulings affirmed the Company's ability to recover costs and allows for filing new petitions.",
    "publisher": "TransAlta",
    "gap": "",
    "date": "2026-10-01",
-   "what": "The Federal Energy Regulatory Commission rejected the request of TransAlta to recover its cost of holding Centralia Unit 2 ready under the first federal order.",
+   "what": "The Federal Energy Regulatory Commission rejected the request of TransAlta to recover its cost under the first federal order that holds the Centralia plant open.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "parties": "TransAlta",
    "law": "Federal Power Act, section 202(c)",
@@ -1349,7 +1349,7 @@
   },
   {
    "url": "https://navenergy.com/aps-extends-four-corners-power-plant-operations-beyond-2031/",
-   "said": "welcomed the decision by Arizona Public Service to extend the operation of the Four Corners Power Plant (FCPP) beyond 2031. NTEC's Navajo Mine provides the necessary coal for the operation of the plant",
+   "said": "FARMINGTON, N.M., Oct. 1, 2026 - Navajo Transitional Energy Company, LLC (NTEC) welcomed the decision by Arizona Public Service to extend the operation of the ... of the Four Corners Power Plant (FCPP) beyond 2031.",
    "publisher": "Navajo Transitional Energy Company",
    "gap": "",
    "date": "2026-10-01",
