@@ -156,6 +156,18 @@ SECTOR_RULES = [
     (r"^(utility_large_load_rules|utility_large_load_rule_changes|state_large_load_laws|utility_large_load_queue_totals)$", "power;datacenters"),  # session 3937: the large-load research pass  # session 2924: the steps a document states to connect a large load (the registry)
     (r"^iso_reserve_margin_reports$", "power"),  # session 3798: grid operators' reserve margins as their assessments print them (the registry)
     (r"^generator_pipeline_by_grid$", "power"),  # session 2951: EIA-860M's pipeline by grid and its monthly moves (derived)
+    (r"^queue_outcomes_annual$", "power"),  # session 30016 (chain 975): what became of queue requests by entry year (derived)
+    (r"^home_solar_net_metering_annual$", "power"),  # session 30020 (chain 975): homes with solar on net metering, by state (derived)
+    (r"^eia_uranium_supply_annual$", "power;uranium"),  # session 30020 (chain 975): US output of uranium, enrichment by country
+    (r"^eia_biofuels_supply_monthly$", "products"),  # session 30020 (chain 975): US output and imports of renewable diesel and biodiesel
+    (r"^eia_net_metering_monthly$", "power"),  # session 30023 (chain 975): homes with solar on net metering, by state, a month
+    (r"^eia_small_scale_solar_monthly$", "power"),  # session 30023 (chain 975): EIA's estimate of small-scale solar capacity, a month
+    (r"^interconnection_phases_annual$", "power"),  # session 30023 (chain 975): months from request to agreement and to operation (derived)
+    (r"^caiso_curtailment_causes_monthly$", "power"),  # session 30023 (chain 975): the share of CAISO's curtailed solar that is local (derived)
+    (r"^census_wood_pellet_exports_monthly$", "power"),  # session 30023 (chain 975): wood pellet exports by country, the customs record
+    (r"^us_lng_capacity_annual$", "gas"),  # session 30023 (chain 975): US LNG export capacity at each year's end (derived)
+    (r"^crude_price_gap_monthly$", "oil"),  # session 30023 (chain 975): Brent over WTI, a month (derived)
+    (r"^epa_rin_prices_weekly$", "products;carbon"),  # session 30023 (chain 975): EPA's weekly RIN prices and volumes by D code
     (r"^iso_queue_snapshot_summary$", "power"),  # session 2953: the ISO queues summarized from their own snapshots (derived)
     (r"^nuclear_fleet_status$", "power"),  # session 2955: the reactor fleet by reactor and year, and by grid (derived)
     (r"^gas_balance_weekly$", "gas"),  # session 2956: weekly gas storage by region and the monthly U.S. gas balance (derived)

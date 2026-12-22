@@ -1,0 +1,843 @@
+{
+ "version": 1,
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "built": "2026-12-18",
+ "built_from": [
+  "docs/state/c930/reports/geo_try1.md",
+  "docs/state/c930/reports/geo_try2.md",
+  "docs/state/c930/reports/geo_try3.md",
+  "docs/state/c930/reports/geo_try4.md",
+  "docs/state/c930/reports/geo_try5.md",
+  "docs/state/c950/company_faults_c945.json"
+ ],
+ "companies": [
+  {
+   "name": "Fervo Energy",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+     "https://fervoenergy.com/fervo-energy-announces-pricing-of-its-upsized-initial-public-offering/",
+     "https://fervoenergy.com/fervo-energy-declares-commercial-operation-at-cape-station-ahead-of-schedule-leading-the-race-for-next-generation-geothermal-energy/"
+    ],
+    "from": "docs/state/c930/reports/geo_try5.md",
+    "said": "| Fervo Energy | Nasdaq: FRVO | Public |",
+    "ticker": "Nasdaq: FRVO"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "geo_try2 a",
+     "says": "Fervo's last private round before its IPO is missing from Capital and timeline"
+    },
+    {
+     "cell": "round",
+     "reader": "geo_try2 a",
+     "says": "Fervo IPO row says underwriters not named; they are public"
+    },
+    {
+     "cell": "round",
+     "reader": "geo_try2 a",
+     "says": "Fervo IPO total is not marked as including the over-allotment"
+    },
+    {
+     "cell": "round",
+     "reader": "geo_try2 b",
+     "says": "Fervo's last private round is missing from Capital and timeline"
+    },
+    {
+     "cell": "round",
+     "reader": "geo_try2 b",
+     "says": "Fervo IPO underwriters said to be unnamed though public"
+    },
+    {
+     "cell": "round",
+     "reader": "geo_try5 a",
+     "says": "Fervo's USD 462 million Series E is missing"
+    },
+    {
+     "cell": "round",
+     "reader": "geo_try5 b",
+     "says": "Fervo's USD 462 million Series E is missing from Capital"
+    }
+   ]
+  },
+  {
+   "name": "Ormat Technologies",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1296445/000129644526000006/ora-20251231.htm",
+     "https://investor.ormat.com/news-events/news/news-details/2026/Ormat-Selected-for-Approximately-35-Million-in-U-S--Department-of-Energy-Funding-to-Advance-EGS-and-Hydrothermal-Development/default.aspx"
+    ],
+    "from": "docs/state/c930/reports/geo_try5.md",
+    "said": "| Ormat Technologies | NYSE: ORA | Public |",
+    "ticker": "NYSE: ORA"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Calpine",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.constellationenergy.com/news/2026/01/constellation-completes-calpine-transaction-powering-americas-clean-energy-future.html",
+     "https://www.calpine.com/operations/geothermal/",
+     "https://www.constellationenergy.com/news/2026/06/the-geysers-geothermal-complex-completes-25-megawatt-expansion-project-strengthening-california-grid-reliability.html"
+    ],
+    "from": "docs/state/c930/reports/geo_try5.md",
+    "said": "| Calpine | | Subsidiary |"
+   },
+   "owner": {
+    "value": "Constellation Energy since Constellation completed its purchase of Calpine on 7 January 2026",
+    "pages": [
+     "https://www.constellationenergy.com/news/2026/01/constellation-completes-calpine-transaction-powering-americas-clean-energy-future.html",
+     "https://www.calpine.com/operations/geothermal/",
+     "https://www.constellationenergy.com/news/2026/06/the-geysers-geothermal-complex-completes-25-megawatt-expansion-project-strengthening-california-grid-reliability.html"
+    ],
+    "from": "docs/state/c930/reports/geo_try5.md",
+    "said": "a business unit of Constellation Energy since Constellation completed its purchase of Calpine on 7 January 2026"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Atlantica",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1296445/000143774926038675/ex_1053597.htm",
+     "https://atlantica.com/"
+    ],
+    "from": "docs/state/c930/reports/geo_try5.md",
+    "said": "| Atlantica | | Private |"
+   },
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "round: no try gives a round with a date",
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "geo_try2 a",
+     "says": "Atlantica's status is Not stated; it is private, owned by Energy Capital Partners"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "geo_try2 b",
+     "says": "Atlantica's status is Not stated though its own site shows private ownership"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "geo_try5 b",
+     "says": "Atlantica's owner, Energy Capital Partners, is not named"
+    }
+   ]
+  },
+  {
+   "name": "Quaise Energy",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.quaise.com/news/quaise-energy-selected-for-up-to-25-million-in-u-s-department-of-energy-support-to-advance-worlds-first-commercial-superhot-geothermal-power-plant",
+     "https://www.quaise.com/news/quaise-energy-closes-180-million-series-b-with-35-million-investment-by-nabors-industries"
+    ],
+    "from": "docs/state/c930/reports/geo_try5.md",
+    "said": "| Quaise Energy | | Private |"
+   },
+   "owner": null,
+   "round": {
+    "value": "Series B, USD 180 million, August 2026, first close led by Prelude Ventures",
+    "date": "2026-08-27",
+    "kind": "Series B",
+    "amount": "USD 180 million",
+    "class": "equity round",
+    "pages": [
+     "https://www.quaise.com/news/quaise-energy-closes-180-million-series-b-with-35-million-investment-by-nabors-industries"
+    ],
+    "from": "docs/state/c930/reports/geo_try5.md",
+    "said": "Series B, USD 180 million, August 2026, first close led by Prelude Ventures"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "geo_try3 a",
+     "says": "Quaise's Series B lead is missing"
+    },
+    {
+     "cell": "round",
+     "reader": "geo_try3 b",
+     "says": "Quaise's Series B lead is missing"
+    }
+   ]
+  },
+  {
+   "name": "Mazama Energy",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://techcrunch.com/2026/09/17/khosla-backed-mazama-energy-just-raised-135m-to-drill-deeper-into-super-hot-rock-geothermal/"
+    ],
+    "from": "docs/state/c930/reports/geo_try5.md",
+    "said": "| Mazama Energy | | Private |"
+   },
+   "owner": null,
+   "round": {
+    "value": "Series B, USD 135 million, September 2026, led by Centaurus Capital and Doerr Capital",
+    "date": "2026-09-17",
+    "kind": "Series B",
+    "amount": "USD 135 million",
+    "class": "equity round",
+    "pages": [
+     "https://techcrunch.com/2026/09/17/khosla-backed-mazama-energy-just-raised-135m-to-drill-deeper-into-super-hot-rock-geothermal/"
+    ],
+    "from": "docs/state/c930/reports/geo_try5.md",
+    "said": "Series B, USD 135 million, September 2026, led by Centaurus Capital and Doerr Capital"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "geo_try4 b",
+     "says": "Mazama's Series B is called only a round"
+    },
+    {
+     "cell": "round",
+     "reader": "geo_try5 a",
+     "says": "Mazama's USD 135 million is labeled wholly Series B"
+    }
+   ]
+  },
+  {
+   "name": "Sage Geosystems",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://investor.ormat.com/news-events/news/news-details/2026/Ormat-Technologies-Announces-Co-Lead-of-Series-B-Investment-in-Sage-Geosystems-to-Advance-Next-Generation-Geothermal-Technology/default.aspx"
+    ],
+    "from": "docs/state/c930/reports/geo_try5.md",
+    "said": "| Sage Geosystems | | Private |"
+   },
+   "owner": null,
+   "round": {
+    "value": "Series B, over USD 97 million, January 2026, co-led by Ormat Technologies and Carbon Direct Capital",
+    "date": "2026-01-21",
+    "kind": "Series B",
+    "amount": "over USD 97 million",
+    "class": "equity round",
+    "pages": [
+     "https://investor.ormat.com/news-events/news/news-details/2026/Ormat-Technologies-Announces-Co-Lead-of-Series-B-Investment-in-Sage-Geosystems-to-Advance-Next-Generation-Geothermal-Technology/default.aspx"
+    ],
+    "from": "docs/state/c930/reports/geo_try5.md",
+    "said": "Series B, over USD 97 million, January 2026, co-led by Ormat Technologies and Carbon Direct Capital"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "geo_try3 a",
+     "says": "Sage Geosystems has status Not stated"
+    },
+    {
+     "cell": "round",
+     "reader": "geo_try3 a",
+     "says": "Sage's round is given as not disclosed though public"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "geo_try3 b",
+     "says": "Sage Geosystems has status Not stated"
+    },
+    {
+     "cell": "round",
+     "reader": "geo_try3 b",
+     "says": "Sage's round given as not disclosed though it announced a Series A"
+    }
+   ]
+  },
+  {
+   "name": "Zanskar",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://zanskargeothermal.substack.com/p/zanskar-raises-115m-series-c-following"
+    ],
+    "from": "docs/state/c930/reports/geo_try5.md",
+    "said": "| Zanskar | | Private |"
+   },
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "round: geo_try5 gives one, and its reader writes: Zanskar facility row omits an investor",
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "geo_try2 a",
+     "says": "Zanskar's USD 40 million development financing of April 2026 is missing"
+    },
+    {
+     "cell": "round",
+     "reader": "geo_try3 a",
+     "says": "Zanskar's latest round is given as debt, not its Series C"
+    },
+    {
+     "cell": "round",
+     "reader": "geo_try3 b",
+     "says": "Zanskar's latest round is a credit facility, not its Series C"
+    },
+    {
+     "cell": "round",
+     "reader": "geo_try4 b",
+     "says": "Zanskar's April 2026 facility is missing from Capital"
+    },
+    {
+     "cell": "round",
+     "reader": "geo_try5 a",
+     "says": "Zanskar facility row omits an investor"
+    }
+   ]
+  },
+  {
+   "name": "XGS Energy",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.xgsenergy.com/xgs-energy-and-cc-power-partner-on-115-mw-next-generation-geothermal-development-agreement/",
+     "https://www.xgsenergy.com/xgs-energy-and-baker-hughes-announce-strategic-collaboration-to-advance-geothermal-development-in-new-mexico/",
+     "https://www.xgsenergy.com/geothermal-innovator-xgs-energy-completes-oversubscribed-20m-capital-raise/"
+    ],
+    "from": "docs/state/c930/reports/geo_try5.md",
+    "said": "| XGS Energy | | Private |"
+   },
+   "owner": null,
+   "round": {
+    "value": "financing, USD 13 million, April 2025, from Aligned Climate Capital, ClearSky, ClimateIC and WovenEarth Ventures",
+    "date": "2025-04",
+    "kind": "financing",
+    "amount": "USD 13 million",
+    "class": "investment",
+    "pages": [
+     "https://www.xgsenergy.com/xgs-energy-and-meta-to-partner-on-150-mw-advanced-geothermal-project/",
+     "https://www.xgsenergy.com/xgs-energy-secures-additional-13-million-to-accelerate/",
+     "https://www.xgsenergy.com/wp-json/wp/v2/posts?slug=xgs-energy-secures-additional-13-million-to-accelerate"
+    ],
+    "from": "docs/state/c930/reports/geo_try4.md",
+    "said": "financing, USD 13 million, April 2025, from Aligned Climate Capital, ClearSky, ClimateIC and WovenEarth Ventures"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "geo_try2 a",
+     "says": "XGS Energy and Invenergy Geothermal have no status"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "geo_try2 b",
+     "says": "XGS Energy and Rodatherm have no status"
+    },
+    {
+     "cell": "round",
+     "reader": "geo_try3 a",
+     "says": "XGS Energy's round is given as not disclosed though public"
+    },
+    {
+     "cell": "round",
+     "reader": "geo_try5 a",
+     "says": "XGS Energy's latest round is a 2024 one dated 2026; USD 13 million in 2025 missed"
+    },
+    {
+     "cell": "round",
+     "reader": "geo_try5 b",
+     "says": "XGS Energy's latest round is wrong; USD 13 million of March 2025 missed"
+    }
+   ]
+  },
+  {
+   "name": "Rodatherm Energy",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://rodatherm.com/rodatherm-secures-usd-38-million-oversubscribed-series-a-funding-to-pioneer-next-generation-geothermal-energy/",
+     "https://www.rodatherm.com/news"
+    ],
+    "from": "docs/state/c930/reports/geo_try4.md",
+    "said": "| Rodatherm Energy | | Private |"
+   },
+   "owner": null,
+   "round": {
+    "value": "Series A, USD 38 million, September 2025, led by Evok Innovations",
+    "date": "2025-09-17",
+    "kind": "Series A",
+    "amount": "USD 38 million",
+    "class": "equity round",
+    "pages": [
+     "https://rodatherm.com/rodatherm-secures-usd-38-million-oversubscribed-series-a-funding-to-pioneer-next-generation-geothermal-energy/",
+     "https://www.rodatherm.com/news"
+    ],
+    "from": "docs/state/c930/reports/geo_try4.md",
+    "said": "Series A, USD 38 million, September 2025, led by Evok Innovations"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "geo_try2 a",
+     "says": "Rodatherm's status Not stated and round not disclosed, though its USD 38 million Series A is public"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "geo_try2 b",
+     "says": "XGS Energy and Rodatherm have no status"
+    }
+   ]
+  },
+  {
+   "name": "Invenergy",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://invenergy.com/",
+     "https://invenergy.com/2026/09/24/tapping-the-earths-heat-a-qa-on-invenergys-geothermal-strategy-with-james-j-murphy/",
+     "https://www.energy.gov/node/4860242"
+    ],
+    "from": "docs/state/c930/reports/geo_try3.md",
+    "said": "| Invenergy | | Private |"
+   },
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "round: no try gives a round with a date",
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "geo_try2 a",
+     "says": "XGS Energy and Invenergy Geothermal have no status"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "geo_try2 b",
+     "says": "Invenergy Geothermal Development has no status"
+    }
+   ]
+  },
+  {
+   "name": "University of Utah",
+   "status": {
+    "value": "Government",
+    "pages": [
+     "https://attheu.utah.edu/announcements/u-selected-for-major-doe-geothermal-projects/"
+    ],
+    "from": "docs/state/c930/reports/geo_try3.md",
+    "said": "| University of Utah | | Government |"
+   },
+   "owner": {
+    "applies": false,
+    "why": "government"
+   },
+   "round": {
+    "applies": false,
+    "why": "government"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "geo_try2 a",
+     "says": "University of Utah listed as a company with status Not stated"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "geo_try2 b",
+     "says": "University of Utah listed as a company with an undisclosed round"
+    }
+   ]
+  },
+  {
+   "name": "SLB",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/0001296445/000143774926034968/ex_1038582.htm"
+    ],
+    "from": "docs/state/c930/reports/geo_try2.md",
+    "said": "| SLB | NYSE: SLB | Public |",
+    "ticker": "NYSE: SLB"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Nabors Industries",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/0001163739/000110465926101937/tm2622350d4_ex99-1.htm"
+    ],
+    "from": "docs/state/c930/reports/geo_try2.md",
+    "said": "| Nabors Industries | NYSE: NBR | Public |",
+    "ticker": "NYSE: NBR"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Google",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1853868/000162828026059707/exhibit991pressrelease9126.htm",
+     "https://www.quaise.com/news/quaise-energy-signs-50-mw-geothermal-power-purchase-agreement-with-google",
+     "https://fervoenergy.com/fervo-energy-raises-462-million-series-e-to-accelerate-geothermal-development-and-meet-surging-energy-demand-with-clean-firm-power/"
+    ],
+    "from": "docs/state/c930/reports/geo_try3.md",
+    "said": "| Google | | Subsidiary |"
+   },
+   "owner": {
+    "value": "Alphabet Inc",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1853868/000162828026059707/exhibit991pressrelease9126.htm",
+     "https://www.quaise.com/news/quaise-energy-signs-50-mw-geothermal-power-purchase-agreement-with-google",
+     "https://fervoenergy.com/fervo-energy-raises-462-million-series-e-to-accelerate-geothermal-development-and-meet-surging-energy-demand-with-clean-firm-power/"
+    ],
+    "from": "docs/state/c930/reports/geo_try3.md",
+    "said": "a subsidiary of Alphabet Inc."
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Meta Platforms",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "http://cleantechnica.com/2026/01/21/sage-geosystems-raises-over-97-million-to-deploy-worlds-first-commercial-pressure-geothermal-power-generation-facility/",
+     "https://www.governor.state.nm.us/newsroom/governor-announces-xgs-energy-meta-geothermal-partnership-nation-leadi-100004482",
+     "https://www.eia.gov/todayinenergy/detail.php?id=67204"
+    ],
+    "from": "docs/state/c930/reports/geo_try2.md",
+    "said": "| Meta Platforms | Nasdaq: META | Public |",
+    "ticker": "Nasdaq: META"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "NV Energy",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1853868/000162828026059707/exhibit991pressrelease9126.htm",
+     "https://zanskargeothermal.substack.com/p/zanskar-inks-100-mw-power-purchase",
+     "https://www.sec.gov/Archives/edgar/data/71180/000108131626000026/bhe-20260930.htm"
+    ],
+    "from": "docs/state/c930/reports/geo_try3.md",
+    "said": "| NV Energy | | Subsidiary |"
+   },
+   "owner": {
+    "value": "Berkshire Hathaway Energy",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1853868/000162828026059707/exhibit991pressrelease9126.htm",
+     "https://zanskargeothermal.substack.com/p/zanskar-inks-100-mw-power-purchase",
+     "https://www.sec.gov/Archives/edgar/data/71180/000108131626000026/bhe-20260930.htm"
+    ],
+    "from": "docs/state/c930/reports/geo_try3.md",
+    "said": "an indirect, wholly owned subsidiary of Berkshire Hathaway Energy"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "geo_try2 a",
+     "says": "NV Energy's status is Not stated; it is a Berkshire Hathaway Energy subsidiary"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "geo_try2 b",
+     "says": "NV Energy, a Berkshire Hathaway Energy subsidiary, has no status"
+    }
+   ]
+  },
+  {
+   "name": "Southern California Edison",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.eia.gov/todayinenergy/detail.php?id=67204",
+     "https://www.sce.com/about-us/who-we-are"
+    ],
+    "from": "docs/state/c930/reports/geo_try2.md",
+    "said": "| Southern California Edison | | Subsidiary |"
+   },
+   "owner": {
+    "value": "Edison International",
+    "pages": [
+     "https://www.eia.gov/todayinenergy/detail.php?id=67204",
+     "https://www.sce.com/about-us/who-we-are"
+    ],
+    "from": "docs/state/c930/reports/geo_try2.md",
+    "said": "A subsidiary of Edison International"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "BHE Renewables",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.bherenewables.com/geothermal-energy-projects",
+     "https://www.bherenewables.com/about",
+     "https://www.sec.gov/Archives/edgar/data/71180/000108131626000026/bhe-20260930.htm"
+    ],
+    "from": "docs/state/c930/reports/geo_try3.md",
+    "said": "| BHE Renewables | | Subsidiary |"
+   },
+   "owner": {
+    "value": "Berkshire Hathaway Energy",
+    "pages": [
+     "https://www.bherenewables.com/geothermal-energy-projects",
+     "https://www.bherenewables.com/about",
+     "https://www.sec.gov/Archives/edgar/data/71180/000108131626000026/bhe-20260930.htm"
+    ],
+    "from": "docs/state/c930/reports/geo_try3.md",
+    "said": "a subsidiary of Berkshire Hathaway Energy, which Berkshire Hathaway Inc. wholly owns"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Constellation Energy Corporation",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.calpine.com/",
+     "https://www.sec.gov/Archives/edgar/data/1168165/000110465926001780/tm2532248d1_ex99-1.htm"
+    ],
+    "from": "docs/state/c930/reports/geo_try4.md",
+    "said": "| Constellation Energy Corporation | CEG (Nasdaq) | Public |",
+    "ticker": "CEG (Nasdaq)"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Berkshire Hathaway Energy",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.brkenergy.com/assets/pdf/2026-BHE-Corporate-Overview.pdf",
+     "https://ema.bherenewables.com/imperialvalley_geothermal.aspx",
+     "https://www.berkshirehathaway.com/subs/sublinks.html"
+    ],
+    "from": "docs/state/c930/reports/geo_try5.md",
+    "said": "| Berkshire Hathaway Energy | | Subsidiary |"
+   },
+   "owner": null,
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "geo_try2 a",
+     "says": "NV Energy's status is Not stated; it is a Berkshire Hathaway Energy subsidiary"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "geo_try2 b",
+     "says": "NV Energy, a Berkshire Hathaway Energy subsidiary, has no status"
+    }
+   ]
+  }
+ ],
+ "plants": [
+  {
+   "plant": "Cape Station",
+   "counted": "geo_try5, the Companies table and the report's lines on Fervo",
+   "owner": {
+    "value": "Fervo Energy",
+    "role": "operator",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+     "https://fervoenergy.com/fervo-energy-announces-pricing-of-its-upsized-initial-public-offering/",
+     "https://fervoenergy.com/fervo-energy-declares-commercial-operation-at-cape-station-ahead-of-schedule-leading-the-race-for-next-generation-geothermal-energy/"
+    ],
+    "from": "docs/state/c930/reports/geo_try5.md",
+    "said": "Builds and runs Cape Station, an enhanced geothermal project in Utah"
+   }
+  },
+  {
+   "plant": "The Geysers",
+   "counted": "geo_try5, the Companies table",
+   "owner": {
+    "value": "Calpine",
+    "role": "operator",
+    "pages": [
+     "https://www.constellationenergy.com/news/2026/01/constellation-completes-calpine-transaction-powering-americas-clean-energy-future.html",
+     "https://www.calpine.com/operations/geothermal/",
+     "https://www.constellationenergy.com/news/2026/06/the-geysers-geothermal-complex-completes-25-megawatt-expansion-project-strengthening-california-grid-reliability.html"
+    ],
+    "from": "docs/state/c930/reports/geo_try5.md",
+    "said": "Runs The Geysers in California's Mayacamas Mountains, with a current capacity to produce 725 MW"
+   }
+  },
+  {
+   "plant": "Coso geothermal complex",
+   "counted": "geo_try5, the Companies table",
+   "owner": {
+    "value": "Atlantica",
+    "role": "owner",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1296445/000143774926038675/ex_1053597.htm",
+     "https://atlantica.com/"
+    ],
+    "from": "docs/state/c930/reports/geo_try5.md",
+    "said": "Owns the Coso geothermal complex in California, four plants with an average net output of 105 MW in 2025, until its sale to Ormat Technologies closes"
+   }
+  },
+  {
+   "plant": "Lightning Dock plant",
+   "counted": "geo_try5, the Companies table",
+   "owner": {
+    "value": "Zanskar",
+    "role": "owner",
+    "pages": [
+     "https://zanskargeothermal.substack.com/p/zanskar-raises-115m-series-c-following"
+    ],
+    "from": "docs/state/c930/reports/geo_try5.md",
+    "said": "Finds, develops, builds, owns and runs geothermal plants, among them its Lightning Dock plant in New Mexico"
+   }
+  },
+  {
+   "plant": "Salton Sea plants",
+   "counted": "geo_try5, the Companies table",
+   "owner": {
+    "value": "Berkshire Hathaway Energy",
+    "role": "operator",
+    "pages": [
+     "https://www.brkenergy.com/assets/pdf/2026-BHE-Corporate-Overview.pdf",
+     "https://ema.bherenewables.com/imperialvalley_geothermal.aspx",
+     "https://www.berkshirehathaway.com/subs/sublinks.html"
+    ],
+    "from": "docs/state/c930/reports/geo_try5.md",
+    "said": "Its BHE Renewables operates 10 geothermal plants, about 345 net MW, in the Salton Sea Known Geothermal Resource Area of California's Imperial Valley, held by CE Generation, LLC"
+   }
+  },
+  {
+   "plant": "Project Obsidian",
+   "counted": "geo_try5, the Companies table",
+   "owner": {
+    "value": "Quaise Energy",
+    "role": "developer",
+    "pages": [
+     "https://www.quaise.com/news/quaise-energy-selected-for-up-to-25-million-in-u-s-department-of-energy-support-to-advance-worlds-first-commercial-superhot-geothermal-power-plant",
+     "https://www.quaise.com/news/quaise-energy-closes-180-million-series-b-with-35-million-investment-by-nabors-industries"
+    ],
+    "from": "docs/state/c930/reports/geo_try5.md",
+    "said": "Building Project Obsidian, a commercial superhot geothermal power plant, south of Bend, Oregon"
+   }
+  }
+ ],
+ "gaps": [
+  "Atlantica: round: no try gives a round with a date",
+  "Atlantica: owner: no try's row names the owner in a form the list reads",
+  "Zanskar: round: geo_try5 gives one, and its reader writes: Zanskar facility row omits an investor",
+  "Zanskar: owner: no try's row names the owner in a form the list reads",
+  "Invenergy: round: no try gives a round with a date",
+  "Invenergy: owner: no try's row names the owner in a form the list reads",
+  "Berkshire Hathaway Energy: owner: no try's row names the owner in a form the list reads",
+  "plant Cape Station: geo_try5 says Fervo Energy runs it; who owns it is not held",
+  "plant The Geysers: geo_try5 says Calpine runs it; who owns it is not held",
+  "plant Salton Sea plants: geo_try5 says Berkshire Hathaway Energy runs it; who owns it is not held",
+  "plant Project Obsidian: geo_try5 says Quaise Energy develops it; who owns it is not held",
+  "missing company (a reader's lead): Amazon, the buyer behind Zanskar's NV Energy deal, is missing (geo_try5 a)",
+  "missing company (a reader's lead): Cyrq, Enel Green Power, TerraWave and drilling partners are missing (geo_try5 a)",
+  "missing company (a reader's lead): Amazon, behind Zanskar's contract, is missing (geo_try5 b)",
+  "missing company (a reader's lead): Cyrq, Controlled Thermal Resources, Eavor, Oriah and the hyperscaler buyers are missing (geo_try5 b)",
+  "missing company (a reader's lead): Venture-stage Hephae and Critical Energy are missing (geo_try5 b)"
+ ]
+}

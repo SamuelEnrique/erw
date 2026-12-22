@@ -65,7 +65,11 @@ import iso_prices as ip  # noqa: E402
 
 PAGE = "https://www.eia.gov/electricity/data/eia860m/"
 BASE = "https://www.eia.gov"
-UA = {"User-Agent": "Mozilla/5.0 (ERW research warehouse)"}
+# Session 30001 (chain 970): from 19 December 2026 EIA's site answered HTTP 403, on every address, to the identity this
+# connector sent ("Mozilla/5.0 (ERW research warehouse)", a browser's name that is no browser's), from GitHub and from the
+# data machine alike. Its robots file allows this page (Disallow: names other folders), and it answers a client that says
+# plainly what it is, so none is set here: the requests library sends its own name.
+UA = {}
 SOURCE = "eia:860m"
 INSTRUCTIONS = "https://www.eia.gov/survey/form/eia_860/instructions.pdf"
 MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august",

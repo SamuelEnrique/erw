@@ -1,0 +1,754 @@
+{
+ "version": 1,
+ "key": "uranium",
+ "niche": "Uranium and enrichment for US reactors",
+ "geography": "United States",
+ "built": "2026-12-18",
+ "built_from": [
+  "docs/state/c930/reports/uranium_try1.md",
+  "docs/state/c930/reports/uranium_try2.md",
+  "docs/state/c930/reports/uranium_try3.md",
+  "docs/state/c950/company_faults_c945.json"
+ ],
+ "companies": [
+  {
+   "name": "Centrus Energy",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.centrusenergy.com/news/centrus-accelerates-uranium-enrichment-buildout-targets-deployment-of-cascades-13-years-ahead-of-schedule/",
+     "https://www.centrusenergy.com/news/centrus-signs-contract-with-department-of-energy-for-900-million-award-intends-to-transition-haleu-production-cascade-to-commercial-operation/",
+     "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "| Centrus Energy | NYSE: LEU | Public |",
+    "ticker": "NYSE: LEU"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "uranium_try2 b",
+     "says": "Centrus's offering told without its warrants"
+    },
+    {
+     "cell": "round",
+     "reader": "uranium_try3 a",
+     "says": "Centrus's DOE task order told without its options"
+    },
+    {
+     "cell": "round",
+     "reader": "uranium_try3 b",
+     "says": "Centrus's offering told without its warrants"
+    }
+   ]
+  },
+  {
+   "name": "Urenco USA (Louisiana Energy Services, LLC)",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.urenco.com/news/uusa/2026/urenco-usa-produces-first-commercial-cylinder-of-leu-plus",
+     "https://www.urenco.com/about-us"
+    ],
+    "from": "docs/state/c930/reports/uranium_try2.md",
+    "said": "| Urenco USA (Louisiana Energy Services, LLC) | | Subsidiary |"
+   },
+   "owner": {
+    "value": "Urenco",
+    "pages": [
+     "https://www.urenco.com/news/uusa/2026/urenco-usa-produces-first-commercial-cylinder-of-leu-plus",
+     "https://www.urenco.com/about-us"
+    ],
+    "from": "docs/state/c930/reports/uranium_try2.md",
+    "said": "Subsidiary of Urenco"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Orano",
+   "status": {
+    "value": "State-owned",
+    "pages": [
+     "https://www.orano.group/usa/en/our-portfolio-expertise/project-ike-enrichment",
+     "https://cdn.orano.group/orano/docs/default-source/orano-doc/finance/publications-financieres-et-reglementees/2025/orano_-annual-activity-report-2025_mel.pdf?sfvrsn=316136e0_24",
+     "https://www.orano.group/usa/en/our-portfolio-expertise/products-services/federal-services"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "| Orano | | State-owned |"
+   },
+   "owner": {
+    "value": "French Republic at 90.33%, the CEA at 1 share, JNFL at 4.83% and MHI at 4.83%",
+    "pages": [
+     "https://www.orano.group/usa/en/our-portfolio-expertise/project-ike-enrichment",
+     "https://cdn.orano.group/orano/docs/default-source/orano-doc/finance/publications-financieres-et-reglementees/2025/orano_-annual-activity-report-2025_mel.pdf?sfvrsn=316136e0_24",
+     "https://www.orano.group/usa/en/our-portfolio-expertise/products-services/federal-services"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "Orano SA is owned by the French Republic at 90.33%, the CEA at 1 share, JNFL at 4.83% and MHI at 4.83%"
+   },
+   "round": {
+    "applies": false,
+    "why": "state-owned"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "uranium_try2 b",
+     "says": "Orano's kind understates it"
+    }
+   ]
+  },
+  {
+   "name": "Global Laser Enrichment",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://clients3.weblink.com.au/pdf/SLX/03149163.pdf",
+     "https://www.gle-us.com/wp-content/uploads/2026/11/NRC-Issues-PLEF-License.pdf"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "| Global Laser Enrichment | | Private |"
+   },
+   "owner": {
+    "value": "Silex Systems (51%) and Cameco (49%)",
+    "pages": [
+     "https://clients3.weblink.com.au/pdf/SLX/03149163.pdf",
+     "https://www.gle-us.com/wp-content/uploads/2026/11/NRC-Issues-PLEF-License.pdf"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "Joint venture of Silex Systems (51%) and Cameco (49%), exclusive licensee of the SILEX laser technology, planning the Paducah Laser Enrichment Facility in Kentucky to re-enrich DOE's depleted tails"
+   },
+   "round": null,
+   "gaps": [
+    "round: no try gives a round with a date"
+   ],
+   "leads": []
+  },
+  {
+   "name": "General Matter",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.generalmatter.com/news/fueling-americas-allies",
+     "https://www.generalmatter.com/news/submitted-our-first-nrc-license",
+     "https://generalmatter.com/news/fueling-american-power/",
+     "https://generalmatter.com/careers/"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "| General Matter | | Private |"
+   },
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "round: no try gives a round with a date",
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "uranium_try2 a",
+     "says": "General Matter's status Not stated; it is privately held"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "uranium_try2 b",
+     "says": "General Matter's status Not stated"
+    }
+   ]
+  },
+  {
+   "name": "ConverDyn",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.converdyn.com/"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "| ConverDyn | | Private |"
+   },
+   "owner": {
+    "value": "General Atomics and Solstice Advanced Materials",
+    "pages": [
+     "https://www.converdyn.com/"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "a joint venture of General Atomics and Solstice Advanced Materials"
+   },
+   "round": null,
+   "gaps": [
+    "round: no try gives a round with a date"
+   ],
+   "leads": []
+  },
+  {
+   "name": "Solstice Advanced Materials",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.converdyn.com/",
+     "https://www.solstice.com/us/en/about-us/solstice-advanced-materials-history-and-brand-transition",
+     "https://www.solstice.com/us/en/news-events/press-releases/2026/11/solstice-advanced-materials-reports-third-quarter-2026-results"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "| Solstice Advanced Materials | Nasdaq: SOLS | Public |",
+    "ticker": "Nasdaq: SOLS"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Cameco",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.cameco.com/businesses/uranium-operations",
+     "https://www.cameco.com/businesses/uranium-operations/suspended/smith-ranch-highland",
+     "https://www.cameco.com/businesses/uranium-operations/suspended/crow-butte",
+     "https://www.cameco.com/media/news/cameco-reports-2026-third-quarter-results",
+     "https://clients3.weblink.com.au/pdf/SLX/03149163.pdf"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "| Cameco | NYSE: CCJ; TSX: CCO | Public |",
+    "ticker": "NYSE: CCJ; TSX: CCO"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "uranium_try3 a",
+     "says": "Cameco's option on a further 26% of GLE missing"
+    }
+   ]
+  },
+  {
+   "name": "Energy Fuels",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://investors.energyfuels.com/2026-11-23-Energy-Fuels-Targets-Additional-One-Million-Pounds-of-Low-Cost-U-S-Uranium-Production-in-Upcoming-Processing-Campaign-Advances-Additional-Uranium-Ramp-Ups",
+     "https://investors.energyfuels.com/2026-11-04-Energy-Fuels-Announces-Q3-2026-Results"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "| Energy Fuels | NYSE American: UUUU; TSX: EFR; ASX: EF2 | Public |",
+    "ticker": "NYSE American: UUUU; TSX: EFR; ASX: EF2"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Uranium Energy Corp",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.uraniumenergy.com/news/releases/index.php?content_id=1147",
+     "https://www.uraniumenergy.com/"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "| Uranium Energy Corp | NYSE American: UEC | Public |",
+    "ticker": "NYSE American: UEC"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "enCore Energy",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://encoreuranium.com/news/encore-energy-commences-initial-uranium-extraction-operations-at-upper-spring-creek/",
+     "https://encoreuranium.com/projects/south-texas-operations/"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "| enCore Energy | NASDAQ: EU; TSXV: EU | Public |",
+    "ticker": "NASDAQ: EU; TSXV: EU"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Ur-Energy",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.ur-energy.com/investors/",
+     "https://www.ur-energy.com/"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "| Ur-Energy | NYSE American: URG; TSX: URE | Public |",
+    "ticker": "NYSE American: URG; TSX: URE"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Peninsula Energy",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03168309-6A1357824?access_token=83ff96335c2d45a094df02a206a39ff4"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "| Peninsula Energy | ASX: PEN; OTCQB: PENMF | Public |",
+    "ticker": "ASX: PEN; OTCQB: PENMF"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Constellation Energy",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1168165/000186827526000032/ceg-20251231.htm"
+    ],
+    "from": "docs/state/c930/reports/uranium_try2.md",
+    "said": "| Constellation Energy | Nasdaq: CEG | Public |",
+    "ticker": "Nasdaq: CEG"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Oklo",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1065059/000162828026073175/oklo_metasecurefuelfromc.htm"
+    ],
+    "from": "docs/state/c930/reports/uranium_try2.md",
+    "said": "| Oklo | NYSE: OKLO | Public |",
+    "ticker": "NYSE: OKLO"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Westerman Holdings",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.centrusenergy.com/news/centrus-acquires-westerman-holdings-llc-bringing-a-key-supplier-in-house-and-diversifying-its-manufacturing-capacity/"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "| Westerman Holdings | | Subsidiary |"
+   },
+   "owner": {
+    "value": "Centrus Energy",
+    "pages": [
+     "https://www.centrusenergy.com/news/centrus-acquires-westerman-holdings-llc-bringing-a-key-supplier-in-house-and-diversifying-its-manufacturing-capacity/"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "Subsidiary of Centrus Energy, which announced on 19 October 2026 that it had acquired it (the release gives no other closing date) to bring a key supplier in-house"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "uranium_try3 a",
+     "says": "Westerman's latest round given as not disclosed"
+    },
+    {
+     "cell": "round",
+     "reader": "uranium_try3 b",
+     "says": "Westerman's latest round given as not disclosed"
+    }
+   ]
+  },
+  {
+   "name": "Urenco",
+   "status": {
+    "value": "State-owned",
+    "pages": [
+     "https://www.urenco.com/news/uusa/2026/urenco-usa-produces-first-commercial-cylinder-of-leu-plus",
+     "https://www.urenco.com/investors/our-governance",
+     "https://www.urenco.com/about-us"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "| Urenco | | State-owned |"
+   },
+   "owner": null,
+   "round": {
+    "applies": false,
+    "why": "state-owned"
+   },
+   "gaps": [
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "uranium_try3 a",
+     "says": "Urenco labelled State-owned; a third belongs to E.ON and RWE"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "uranium_try3 b",
+     "says": "Urenco labelled State-owned"
+    }
+   ]
+  },
+  {
+   "name": "FluxPoint Energy",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.fluxpointenergy.com/",
+     "https://www.prnewswire.com/news-releases/fluxpoint-energy-closes-seed-funding-round-to-advance-us-uranium-conversion-facility-302934544.html"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "| FluxPoint Energy | | Private |"
+   },
+   "owner": null,
+   "round": {
+    "value": "seed funding round, closed on 10 November 2026; amount and investors not disclosed",
+    "date": "2026-11",
+    "kind": "seed funding round",
+    "amount": "not disclosed",
+    "class": "equity round",
+    "pages": [
+     "https://www.fluxpointenergy.com/",
+     "https://www.prnewswire.com/news-releases/fluxpoint-energy-closes-seed-funding-round-to-advance-us-uranium-conversion-facility-302934544.html"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "seed funding round, closed on 10 November 2026; amount and investors not disclosed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Boss Energy",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.bossenergy.com/"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "| Boss Energy | ASX: BOE | Public |",
+    "ticker": "ASX: BOE"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  }
+ ],
+ "plants": [
+  {
+   "plant": "American Centrifuge Plant",
+   "counted": "uranium_try3, the Companies table",
+   "owner": {
+    "value": "Centrus Energy",
+    "role": "operator",
+    "pages": [
+     "https://www.centrusenergy.com/news/centrus-accelerates-uranium-enrichment-buildout-targets-deployment-of-cascades-13-years-ahead-of-schedule/",
+     "https://www.centrusenergy.com/news/centrus-signs-contract-with-department-of-energy-for-900-million-award-intends-to-transition-haleu-production-cascade-to-commercial-operation/",
+     "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "Runs the American Centrifuge Plant in Piketon, Ohio, with its HALEU cascade"
+   }
+  },
+  {
+   "plant": "Urenco USA enrichment plant",
+   "counted": "uranium_try3, the Companies table",
+   "owner": {
+    "value": "Urenco",
+    "role": "operator",
+    "pages": [
+     "https://www.urenco.com/news/uusa/2026/urenco-usa-produces-first-commercial-cylinder-of-leu-plus",
+     "https://www.urenco.com/investors/our-governance",
+     "https://www.urenco.com/about-us"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "Runs the Urenco USA enrichment plant at Eunice, New Mexico"
+   }
+  },
+  {
+   "plant": "Project IKE",
+   "counted": "uranium_try3, the Companies table",
+   "owner": {
+    "value": "Orano",
+    "role": "developer",
+    "pages": [
+     "https://www.orano.group/usa/en/our-portfolio-expertise/project-ike-enrichment",
+     "https://cdn.orano.group/orano/docs/default-source/orano-doc/finance/publications-financieres-et-reglementees/2025/orano_-annual-activity-report-2025_mel.pdf?sfvrsn=316136e0_24",
+     "https://www.orano.group/usa/en/our-portfolio-expertise/products-services/federal-services"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "Plans Project IKE, a centrifuge enrichment plant at Oak Ridge, Tennessee"
+   }
+  },
+  {
+   "plant": "Paducah Laser Enrichment Facility",
+   "counted": "uranium_try3, the Companies table",
+   "owner": {
+    "value": "Global Laser Enrichment",
+    "role": "developer",
+    "pages": [
+     "https://clients3.weblink.com.au/pdf/SLX/03149163.pdf",
+     "https://www.gle-us.com/wp-content/uploads/2026/11/NRC-Issues-PLEF-License.pdf"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "planning the Paducah Laser Enrichment Facility in Kentucky to re-enrich DOE's depleted tails"
+   }
+  },
+  {
+   "plant": "Paducah LEU and HALEU enrichment",
+   "counted": "uranium_try3, the Companies table",
+   "owner": {
+    "value": "General Matter",
+    "role": "developer",
+    "pages": [
+     "https://www.generalmatter.com/news/fueling-americas-allies",
+     "https://www.generalmatter.com/news/submitted-our-first-nrc-license",
+     "https://generalmatter.com/news/fueling-american-power/",
+     "https://generalmatter.com/careers/"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "Plans LEU, LEU+ and HALEU enrichment at Paducah, Kentucky"
+   }
+  },
+  {
+   "plant": "Metropolis uranium hexafluoride facility",
+   "counted": "uranium_try3, the Companies table",
+   "owner": {
+    "value": "Solstice Advanced Materials",
+    "role": "owner",
+    "pages": [
+     "https://www.converdyn.com/",
+     "https://www.solstice.com/us/en/about-us/solstice-advanced-materials-history-and-brand-transition",
+     "https://www.solstice.com/us/en/news-events/press-releases/2026/11/solstice-advanced-materials-reports-third-quarter-2026-results"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "Owns and operates the uranium hexafluoride processing facility in Metropolis, Illinois, through its Specialty Materials division"
+   }
+  },
+  {
+   "plant": "White Mesa Mill",
+   "counted": "uranium_try3, the Companies table",
+   "owner": {
+    "value": "Energy Fuels",
+    "role": "owner",
+    "pages": [
+     "https://investors.energyfuels.com/2026-11-23-Energy-Fuels-Targets-Additional-One-Million-Pounds-of-Low-Cost-U-S-Uranium-Production-in-Upcoming-Processing-Campaign-Advances-Additional-Uranium-Ramp-Ups",
+     "https://investors.energyfuels.com/2026-11-04-Energy-Fuels-Announces-Q3-2026-Results"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "Owns the White Mesa Mill in Utah and mines uranium at Pinyon Plain in Arizona, La Sal in Utah and Pandora"
+   }
+  },
+  {
+   "plant": "Pinyon Plain, La Sal and Pandora mines",
+   "counted": "uranium_try3, the Companies table",
+   "owner": {
+    "value": "Energy Fuels",
+    "role": "operator",
+    "pages": [
+     "https://investors.energyfuels.com/2026-11-23-Energy-Fuels-Targets-Additional-One-Million-Pounds-of-Low-Cost-U-S-Uranium-Production-in-Upcoming-Processing-Campaign-Advances-Additional-Uranium-Ramp-Ups",
+     "https://investors.energyfuels.com/2026-11-04-Energy-Fuels-Announces-Q3-2026-Results"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "Owns the White Mesa Mill in Utah and mines uranium at Pinyon Plain in Arizona, La Sal in Utah and Pandora"
+   }
+  },
+  {
+   "plant": "Alta Mesa project",
+   "counted": "uranium_try3, the Companies table",
+   "owner": {
+    "value": "enCore Energy",
+    "role": "owner",
+    "pages": [
+     "https://encoreuranium.com/news/encore-energy-commences-initial-uranium-extraction-operations-at-upper-spring-creek/",
+     "https://encoreuranium.com/projects/south-texas-operations/"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "Holds the Alta Mesa project in South Texas in a 70/30 joint venture with Boss Energy"
+   }
+  },
+  {
+   "plant": "Rosita plant",
+   "counted": "uranium_try3, the Companies table",
+   "owner": {
+    "value": "enCore Energy",
+    "role": "operator",
+    "pages": [
+     "https://encoreuranium.com/news/encore-energy-commences-initial-uranium-extraction-operations-at-upper-spring-creek/",
+     "https://encoreuranium.com/projects/south-texas-operations/"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "runs the Rosita plant, which processes resin from Upper Spring Creek"
+   }
+  },
+  {
+   "plant": "Irigaray plant",
+   "counted": "uranium_try3, the Companies table",
+   "owner": {
+    "value": "Uranium Energy Corp",
+    "role": "owner",
+    "pages": [
+     "https://www.uraniumenergy.com/news/releases/index.php?content_id=1147",
+     "https://www.uraniumenergy.com/"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "Produces at Christensen Ranch for its Irigaray plant in Wyoming and at Burke Hollow for its Hobson plant in Texas"
+   }
+  },
+  {
+   "plant": "Hobson plant",
+   "counted": "uranium_try3, the Companies table",
+   "owner": {
+    "value": "Uranium Energy Corp",
+    "role": "owner",
+    "pages": [
+     "https://www.uraniumenergy.com/news/releases/index.php?content_id=1147",
+     "https://www.uraniumenergy.com/"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "Produces at Christensen Ranch for its Irigaray plant in Wyoming and at Burke Hollow for its Hobson plant in Texas"
+   }
+  },
+  {
+   "plant": "Lost Creek operation",
+   "counted": "uranium_try3, the Companies table",
+   "owner": {
+    "value": "Ur-Energy",
+    "role": "operator",
+    "pages": [
+     "https://www.ur-energy.com/investors/",
+     "https://www.ur-energy.com/"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "Runs the Lost Creek operation in Wyoming, with a processing facility serving several mines"
+   }
+  },
+  {
+   "plant": "Lance Uranium Project",
+   "counted": "uranium_try3, the Companies table",
+   "owner": {
+    "value": "Peninsula Energy",
+    "role": "owner",
+    "pages": [
+     "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03168309-6A1357824?access_token=83ff96335c2d45a094df02a206a39ff4"
+    ],
+    "from": "docs/state/c930/reports/uranium_try3.md",
+    "said": "Owns 100% of the Lance Uranium Project in Wyoming"
+   }
+  }
+ ],
+ "gaps": [
+  "Global Laser Enrichment: round: no try gives a round with a date",
+  "General Matter: round: no try gives a round with a date",
+  "General Matter: owner: no try's row names the owner in a form the list reads",
+  "ConverDyn: round: no try gives a round with a date",
+  "Urenco: owner: no try's row names the owner in a form the list reads",
+  "plant American Centrifuge Plant: uranium_try3 says Centrus Energy runs it; who owns it is not held",
+  "plant Urenco USA enrichment plant: uranium_try3 says Urenco runs it; who owns it is not held",
+  "plant Project IKE: uranium_try3 says Orano develops it; who owns it is not held",
+  "plant Paducah Laser Enrichment Facility: uranium_try3 says Global Laser Enrichment develops it; who owns it is not held",
+  "plant Paducah LEU and HALEU enrichment: uranium_try3 says General Matter develops it; who owns it is not held",
+  "plant Pinyon Plain, La Sal and Pandora mines: uranium_try3 says Energy Fuels runs it; who owns it is not held",
+  "plant Rosita plant: uranium_try3 says enCore Energy runs it; who owns it is not held",
+  "plant Lost Creek operation: uranium_try3 says Ur-Energy runs it; who owns it is not held",
+  "missing company (a reader's lead): LIS Technologies absent (uranium_try3 a)",
+  "missing company (a reader's lead): Foreign suppliers Kazatomprom and TENEX have no row (uranium_try3 a)",
+  "missing company (a reader's lead): Uranium Energy Corp's planned conversion business left out (uranium_try3 a)",
+  "missing company (a reader's lead): Private enrichment start-ups absent (uranium_try3 b)"
+ ]
+}

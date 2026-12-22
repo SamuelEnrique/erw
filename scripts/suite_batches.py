@@ -13,6 +13,14 @@ memory of one batch is given back before the next begins:
     python scripts/suite_batches.py --alone tests/heavy_modules.txt    modules named there each run in a process alone
     python scripts/suite_batches.py --profile runs/suite_profile.csv  every module alone, its peak memory and time written
 
+    python scripts/suite_batches.py --batch 25 --jobs 4    four batches at a time (session 30002, chain 970)
+
+With --jobs N up to N batches run at once, each still its own process, and the output is printed batch after batch in the
+suite's order. A batch is started only while the machine has ROOM_MB of memory it can still promise (and one always
+runs), so a busy machine falls back to fewer. Two batches at once can meet where one process never does (a file, a port,
+a clock on a loaded machine), so a batch that fails beside others is run again by itself after them, and that second run
+is the one that counts; the line "suite_batches: again alone" names each. A test that fails alone fails the suite.
+
 What it prints is what unittest prints, batch after batch, then the whole run's two summary lines in unittest's own
 form ("Ran N tests in Xs", then "OK (skipped=K)" or "FAILED (failures=F, errors=E, skipped=K)"), so scripts/land_check.py
 and scripts/suite_gate.py read it as they read one process. A batch that stops without its summary (a MemoryError, a
@@ -31,10 +39,12 @@ Standard library only.
 import argparse
 import csv
 import fnmatch
+import io
 import os
 import re
 import subprocess
 import sys
+import threading
 import time
 
 RAN = re.compile(r"^Ran (\d+) tests? in ([\d.]+)s")
@@ -42,6 +52,7 @@ RAN = re.compile(r"^Ran (\d+) tests? in ([\d.]+)s")
 VERDICT = re.compile(r"^(OK|FAILED|NO TESTS RAN)(?: \((.*)\))?\s*$")
 PEAK = re.compile(r"^suite_batches: peak MB (\d+)")
 COUNTS = ("failures", "errors", "skipped", "expected failures", "unexpected successes")
+ROOM_MB = 2500         # the memory left to promise below which no further batch is started beside another
 PATTERN = "test*.py"   # unittest discover's default
 
 
@@ -177,6 +188,61 @@ def total_mb():
     return 0
 
 
+def room_mb():
+    """The memory the machine can still promise in MB: the free commit on Windows, MemAvailable on Linux; None unknown."""
+    try:
+        if os.name == "nt":
+            import ctypes
+
+            class MS(ctypes.Structure):
+                _fields_ = [("dwLength", ctypes.c_ulong), ("dwMemoryLoad", ctypes.c_ulong)] + [(n, ctypes.c_ulonglong) for n in (
+                    "total", "avail", "total_page", "avail_page", "total_virtual", "avail_virtual", "avail_extended")]
+            m = MS()
+            m.dwLength = ctypes.sizeof(MS)
+            return int(m.avail_page / 2**20) if ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(m)) else None
+        with open("/proc/meminfo") as f:
+            return next((int(ln.split()[1]) // 1024 for ln in f if ln.startswith("MemAvailable:")), None)
+    except Exception:   # a reading of memory never fails the run
+        return None
+
+
+def run_together(plan, jobs, one, room=room_mb, wait=2.0):
+    """one(names, out) for every batch of `plan`, at most `jobs` at once; yields (names, answer, text, shared) in the
+    plan's order. `shared` is true when another batch ran beside it at any moment."""
+    done, running, shared, cond, todo = {}, set(), set(), threading.Condition(), list(range(len(plan)))
+
+    def go(i):
+        buf = io.StringIO()
+        try:
+            got = one(plan[i], buf)
+        except Exception as exc:   # the batch counts as stopped without a summary
+            got = (None, [f"{exc!r}"], 0.0)
+        with cond:
+            running.discard(i)
+            done[i] = (got, buf.getvalue())
+            cond.notify_all()
+    nxt = 0
+    while nxt < len(plan):
+        with cond:
+            while nxt not in done:
+                while todo and len(running) < jobs:
+                    free = room() if running else None
+                    if running and free is not None and free < ROOM_MB:
+                        break
+                    i = todo.pop(0)
+                    running.add(i)
+                    if len(running) > 1:
+                        shared.update(running)
+                    threading.Thread(target=go, args=(i,), daemon=True).start()
+                    if len(running) > 1:
+                        cond.wait(wait)   # a batch's memory is read before the next is started
+                if nxt not in done:
+                    cond.wait(wait)
+            got, text = done.pop(nxt)
+        yield plan[nxt], got, text, nxt in shared
+        nxt += 1
+
+
 def worker(names, tests_dir, verbosity=1):
     """One batch, as discover would run it: exit 0 when it passed, 1 when not."""
     import importlib
@@ -235,6 +301,7 @@ def main(argv=None):
     ap.add_argument("--batch", type=int, default=40, help="modules a process (default 40)")
     ap.add_argument("--tests", default="tests", help="the tests folder (default tests)")
     ap.add_argument("--alone", help="a file of module names, each run in a process alone")
+    ap.add_argument("--jobs", type=int, default=1, help="batches at once while the machine has the memory (default 1)")
     ap.add_argument("--profile", help="run every module alone and write module, tests, seconds and peak MB to this CSV")
     ap.add_argument("--verbose", action="store_true", help="each test's name and verdict, as unittest -v (to compare with a discover run)")
     ap.add_argument("--worker", action="store_true", help=argparse.SUPPRESS)
@@ -254,8 +321,28 @@ def main(argv=None):
           f"{total_mb()} MB", flush=True)
     total, secs, counts, heavy, lost, prof = 0, 0.0, dict.fromkeys(COUNTS, 0), [], [], []
     out = sys.stdout
-    for i, names in enumerate(plan, 1):
-        code, lines, took = run_batch(names, a.tests, out, verbose=a.verbose)
+    jobs = 1 if a.profile else max(1, a.jobs)
+    if jobs > 1:
+        print(f"suite_batches: up to {jobs} batches at once", flush=True)
+
+    def ran():
+        """Each batch's (names, exit, lines, seconds), in order; one that failed beside another comes from its run alone."""
+        if jobs == 1:
+            for names in plan:
+                yield (names, *run_batch(names, a.tests, out, verbose=a.verbose))
+            return
+        again = []
+        for names, (code, lines, took), text, shared in run_together(plan, jobs, lambda n, o: run_batch(n, a.tests, o, verbose=a.verbose)):
+            if shared and (code != 0 or parse(lines) is None):
+                again.append((names, code))    # its output is not printed: the readers of this log count its failures
+                continue
+            out.write(text)
+            out.flush()
+            yield names, code, lines, took
+        for names, code in again:
+            print(f"suite_batches: again alone: {names[0]} to {names[-1]} (exit {code} beside other batches)", flush=True)
+            yield (names, *run_batch(names, a.tests, out, verbose=a.verbose))
+    for i, (names, code, lines, took) in enumerate(ran(), 1):
         got = parse(lines)
         if got is None and len(names) > 1:    # stopped without a summary: each of its modules again, alone, once
             print(f"suite_batches: batch {i} ({names[0]} to {names[-1]}) stopped without a summary (exit {code}); "

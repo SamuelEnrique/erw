@@ -1,0 +1,155 @@
+{
+ "national": {
+  "median_min": 59.7,
+  "shift_median_min": 70.5,
+  "thu2025_min": 95.2,
+  "region_christmases": 84,
+  "later": 84,
+  "shift_later": 71
+ },
+ "regions": {
+  "CAL": {
+   "name": "California",
+   "median_min": 35.0,
+   "shift_median_min": 65.0,
+   "christmases": 7,
+   "later_in": 7,
+   "min": 1,
+   "max": 92,
+   "dec_mw": 30315,
+   "thu2025_min": 99
+  },
+  "NW": {
+   "name": "Northwest",
+   "median_min": 37.0,
+   "shift_median_min": 45.0,
+   "christmases": 7,
+   "later_in": 7,
+   "min": 21,
+   "max": 57,
+   "dec_mw": 43836,
+   "thu2025_min": 56
+  },
+  "SW": {
+   "name": "Southwest",
+   "median_min": 24.0,
+   "shift_median_min": 20.0,
+   "christmases": 7,
+   "later_in": 7,
+   "min": 1,
+   "max": 52,
+   "dec_mw": 12008,
+   "thu2025_min": 35
+  },
+  "TEX": {
+   "name": "Texas",
+   "median_min": 78.5,
+   "shift_median_min": 82.5,
+   "christmases": 6,
+   "later_in": 6,
+   "min": 6,
+   "max": 140,
+   "dec_mw": 50436,
+   "thu2025_min": 207
+  },
+  "CENT": {
+   "name": "Central",
+   "median_min": 64.0,
+   "shift_median_min": 75.0,
+   "christmases": 7,
+   "later_in": 7,
+   "min": 7,
+   "max": 91,
+   "dec_mw": 34950,
+   "thu2025_min": 106
+  },
+  "MIDW": {
+   "name": "Midwest",
+   "median_min": 80.0,
+   "shift_median_min": 85.0,
+   "christmases": 7,
+   "later_in": 7,
+   "min": 16,
+   "max": 108,
+   "dec_mw": 85105,
+   "thu2025_min": 100
+  },
+  "TEN": {
+   "name": "Tennessee",
+   "median_min": 47.5,
+   "shift_median_min": 80.0,
+   "christmases": 6,
+   "later_in": 6,
+   "min": 9,
+   "max": 94,
+   "dec_mw": 20216,
+   "thu2025_min": 120
+  },
+  "SE": {
+   "name": "Southeast",
+   "median_min": 45.0,
+   "shift_median_min": 45.0,
+   "christmases": 5,
+   "later_in": 5,
+   "min": 16,
+   "max": 108,
+   "dec_mw": 27510,
+   "thu2025_min": 114
+  },
+  "MIDA": {
+   "name": "Mid-Atlantic",
+   "median_min": 55.5,
+   "shift_median_min": 75.0,
+   "christmases": 6,
+   "later_in": 6,
+   "min": 8,
+   "max": 107,
+   "dec_mw": 105276,
+   "thu2025_min": 51
+  },
+  "CAR": {
+   "name": "Carolinas",
+   "median_min": 37.0,
+   "shift_median_min": 42.5,
+   "christmases": 6,
+   "later_in": 6,
+   "min": 7,
+   "max": 57,
+   "dec_mw": 27729,
+   "thu2025_min": 63
+  },
+  "FLA": {
+   "name": "Florida",
+   "median_min": 102.5,
+   "shift_median_min": 95.0,
+   "christmases": 6,
+   "later_in": 6,
+   "min": 51,
+   "max": 114,
+   "dec_mw": 25618,
+   "thu2025_min": 124
+  },
+  "NY": {
+   "name": "New York",
+   "median_min": 59.0,
+   "shift_median_min": 70.0,
+   "christmases": 7,
+   "later_in": 7,
+   "min": 24,
+   "max": 130,
+   "dec_mw": 18718,
+   "thu2025_min": 66
+  },
+  "NE": {
+   "name": "New England",
+   "median_min": 59.0,
+   "shift_median_min": 75.0,
+   "christmases": 7,
+   "later_in": 7,
+   "min": 24,
+   "max": 130,
+   "dec_mw": 15112,
+   "thu2025_min": 112
+  }
+ }
+}

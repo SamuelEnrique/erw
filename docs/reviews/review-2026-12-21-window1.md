@@ -1,0 +1,88 @@
+# Review, from 21 December 2026: window 1 (chain 970)
+
+For Samuel. Internal. Newest facts first in each section. Progress, a line a step: `docs/state/progress_c970.md`.
+
+## What waits for you
+
+**1. Rows of the large-load table are already public. Leave them?**
+
+- 592 files on GitHub carry rows of the table of utilities' filings, which was marked internal. 583 are chain 940's
+  reading sheets, 6 chain 925's, 3 are in `docs/state/c940/`. They came with the landing of 18 December.
+- Every one of the table's 989 rows is from a public SEC filing, and your answer to Q1 today makes those rows public.
+- The check missed them because it never compared this folder of tables. It does now.
+- **My default: yes, leave them.** Taking them out would not take them out of the history.
+
+**2. May a reader quote a finding and reprint its chart, with credit?**
+
+- Row AF7 asks for one line under each finding saying so. The terms page says nothing on it today, so the line would set terms.
+- It would read: "You may quote this and reprint the chart. Credit: Energy Research Warehouse, from" and the publisher's name.
+- **My default: no line until you say yes.** With your yes it is one landing.
+
+**3. Rebuild California's CO2 rate for 12 December 2023 to 15 December 2025?** (Part 1, item 5: the cause is found.)
+
+- EIA's hourly figures counted geothermal and biomass plants, and the charging of batteries, as natural gas. So they counted
+  CO2 for power that burned no gas: about 7.8 million tons too much in 2024 and 9.8 million in 2025.
+- For: California's rate for those two years is too high on every page that uses it. CAISO's own gas figures are held for 98
+  of every 100 of those hours, and matched EIA's before and after.
+- Against: the new figure would be CAISO's gas times EIA's factor, so it is ours, not one EIA printed. The pages must say so.
+- **My default: yes, after your word.** Nothing is rebuilt until then. The pages it shows on are in review, not open to visitors.
+
+## Part A: the two branches, and what the other two hold
+
+- **Deleted from GitHub on 21 December at 21:40 UTC, on your yes:** `wip/c900-notes` and `wip/c940-large-load`. No other
+  branch there reaches SPP's file, the pictures of internal pages or the internal large-load files. GitHub may keep the
+  old commits for a while. The data machine keeps both.
+- **`wip/c925-extract` and `wip/c925-large-load`, not deleted.** The held-file check finds nothing in them: no figure and
+  no row id of a held table. The check does not compare sentences. A second read did: 33 files quote sentences that the
+  internal table `large_load_statements` quotes too. They are 18 files of `runs/c925/extract/`, 13 of `runs/c925/dev/`
+  and `runs/c925/interim/`, the draft method note and one test. Each sentence is from a public SEC filing. The six files
+  opened are on main as well, since the landing of 18 December.
+
+## Decisions made without you
+
+Each can be undone with one commit, or as said.
+
+1. **EIA is asked without a browser's name.** Its site began to refuse the name our connector sent. It allows the page to
+   automated readers and answers a client that says what it is. (`warehouse/connectors/eia860.py`)
+2. **PortWatch is read from the file it keeps ready for download.** Its query service was over its shared quota for as long
+   as I watched, and waiting did not help. The file gives the same rows; 145 of 121,968 values differ by one unit of
+   rounding. (`warehouse/connectors/portwatch.py`)
+3. **When both daily runs built the same page files, the later build is kept whole.** Sessions did this by hand before.
+   (`scripts/resolve_metadata.py`)
+4. **The gate may run its tests in several parts at once.** A part that fails beside others is run again alone, and that
+   run counts and is named. GitHub still runs the whole suite in one piece before anything lands.
+5. **Five finished landing folders of chain 900 were thinned** on the data machine: 13 GB freed, nothing lost, each can
+   be brought back with one command (ruling 23).
+6. **The nightly run does its sums on one thread.** It is about four times faster at them, and the results are the same to
+   the last digit. (`warehouse/run_data_machine.sh`)
+7. **A Thesis Builder run takes its niche's company list by itself.** The writer reads it after the year's events, and the
+   run's log says what the report leaves out. `--companies-from none` turns it off. (`warehouse/thesis/run_lists.py`)
+8. **The testing note loses eight battery-model passages, not only the two bullets:** the same model stood in other
+   sentences. One older line that names "the battery tab" was on the page before and stays.
+   (`docs/methods/research_typed_questions.md`)
+9. **The nightly run waits four hours for its turn, not one.** GitHub's daily run has been ending as late as 18:58 UTC, and
+   the nightly run gave up at 18:00: it was skipped on 17 and 21 December. (`scripts/register_data_machine_daily.ps1`)
+10. **The held-data check reads two places it missed:** the internal analysis tables, and `runs/` when it is named. A check
+    that reads no file is no longer a pass. (`warehouse/held_public.py`)
+11. **The utilities' SEC figures go public as one file, not as the whole table.** The table also holds other bodies' figures and
+    working columns. The file holds the 926 rows that are the companies' own, 47 marked not sure. (row C980-2)
+12. **Page faults mended, one landing each:** the battery tab and the pages of places link each other (BW11); the data page
+    begins with how to cite (BW12); the debt coverage card names its debt (BW13); Ask's note says the longer tables go
+    further back (BW17); ERCOT's report is said to be the newest held (BW18); the battery tab's CO2 difference equals the two
+    printed figures subtracted (BW26). The order of the data page's sections is your mockup's and was not touched.
+
+13. **A region's demand is summed without the authorities that only generate** (EIA's own list). Four regions had no
+    demand in the table; no page used it. Undo: revert session 30018.
+14. **Three things that ran past a phone's screen** (the grid pages' largest source, a label on `/congestion`, one on
+    `/shoulder`) are pulled in. On a wide screen the bars are as before. Undo: revert session 30019.
+15. **Five tables chain 975 asked for are built:** what became of queue requests by the year they entered; homes with solar
+    on net metering, by state; uranium made here and enriched abroad, by country; renewable diesel and biodiesel; wood pellet
+    tons. Public sources, in the unreleased Redivis draft. Undo: revert sessions 30016 and 30020.
+16. **A forecast day with any hour missing is held back, with its reason.** Before, only a day with every hour missing was.
+    (`warehouse/predict/ahead.py`) Undo: revert session 30021.
+17. **Eight more tables chain 975 asked for are built, and two reach further:** homes with solar by state and month; small solar's
+    capacity; how long each half of a grid connection takes; why California's solar is cut; wood pellet exports by country; LNG
+    export capacity; Brent over WTI; EPA's weekly credit prices. Pellets and capacity factors now reach September 2026.
+    The credit prices are read from EPA's public dashboard as any visitor sees it: EPA publishes them nowhere else, offers them
+    for export there, and the host has no robots file. Undo: revert session 30023.
+18. **The nightly run may take 20 hours and waits 4 hours for its turn** (your ruling 24). It still starts at 09:00.

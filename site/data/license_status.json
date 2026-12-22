@@ -1,6 +1,6 @@
 {
  "from": "2026-10-21",
- "written": "2026-12-14",
+ "written": "2026-12-22",
  "what": "Tables flagged public whose publisher's own page asks for permission or a license (docs/licenses.md). From 2026-10-21 a table with status 'license needed' shows 'license needed' on the site unless a permission is recorded (warehouse/metadata/license_status.csv).",
  "tables": {
   "ai_power_regions": {
@@ -617,44 +617,51 @@
   "abs_suriname_electricity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "aedg_alaska_generation_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "aeso_alberta_load_hourly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "afdc_ev_charging_state_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "afdc_station_counts_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "afdc_vehicle_registrations_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ai_energy_published": {
    "status": "public",
    "pages": [
     "/ai-energy",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ai_power_regions": {
@@ -666,69 +673,80 @@
     "NYISO"
    ],
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "aneel_siga_plants": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "asli_liechtenstein_electricity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "asub_aland_electricity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "asub_aland_electricity_sales_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "attention_index_weekly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "attention_story_links": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ba_boundaries": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ba_supply_monthly": {
    "status": "public",
    "pages": [
     "/data",
-    "/grid"
+    "/grid",
+    "/terms"
    ]
   },
   "ba_trade_partners": {
    "status": "public",
    "pages": [
     "/data",
-    "/learn/problems"
+    "/learn/problems",
+    "/terms"
    ]
   },
   "battery_sourced_ranges": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "battery_stack_monthly": {
@@ -737,7 +755,8 @@
     "/",
     "/cost-of-power/battery",
     "/cost-of-power/seller",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "battery_stack_review_monthly": {
@@ -750,7 +769,8 @@
     "/",
     "/cost-of-power/battery",
     "/cost-of-power/seller",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "battery_stack_stress_daily": {
@@ -759,75 +779,87 @@
     "/",
     "/cost-of-power/battery",
     "/cost-of-power/seller",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "bcrp_peru_electricity_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "bcrp_peru_hydrocarbons_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "bfe_ch_electricity_wednesdays": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "bfe_switzerland_electricity_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "blm_ca_renewable_rows": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "blm_oil_gas_statistics_annual": {
    "status": "public",
    "pages": [
     "/data",
-    "/policy"
+    "/policy",
+    "/terms"
    ]
   },
   "boem_offshore_platforms": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "boem_ogor_lease_production_monthly": {
    "status": "public",
    "pages": [
     "/data",
-    "/policy"
+    "/policy",
+    "/terms"
    ]
   },
   "boem_renewable_leases": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "bpa_ba_hourly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "bsee_offshore_incidents": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "caiso_area_load_hourly": {
@@ -835,7 +867,8 @@
    "pages": [
     "/cost-of-power",
     "/data",
-    "/datacenters"
+    "/datacenters",
+    "/terms"
    ]
   },
   "caiso_as_prices": {
@@ -843,7 +876,8 @@
    "pages": [
     "/board",
     "/cost-of-power/battery",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "caiso_battery_storage": {
@@ -854,7 +888,14 @@
     "/data",
     "/grid",
     "/shoulder",
-    "/storage"
+    "/storage",
+    "/terms"
+   ]
+  },
+  "caiso_curtailment_causes_monthly": {
+   "status": "public",
+   "pages": [
+    "/data"
    ]
   },
   "caiso_curtailment_daily": {
@@ -865,7 +906,8 @@
     "/curtailment",
     "/data",
     "/grid",
-    "/shoulder"
+    "/shoulder",
+    "/terms"
    ]
   },
   "caiso_curtailment_intervals": {
@@ -886,19 +928,22 @@
    "pages": [
     "/curtailment",
     "/curtailment/where-when",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "caiso_dam_alert_day_hub_prices": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "caiso_dam_cleared_energy": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "caiso_fuel_supply": {
@@ -907,7 +952,8 @@
     "/",
     "/curtailment",
     "/data",
-    "/shoulder"
+    "/shoulder",
+    "/terms"
    ]
   },
   "caiso_fuel_supply_history": {
@@ -915,7 +961,8 @@
    "pages": [
     "/",
     "/curtailment",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "caiso_grid_emergencies": {
@@ -923,52 +970,60 @@
    "pages": [
     "/cost-of-power",
     "/data",
-    "/grid"
+    "/grid",
+    "/terms"
    ]
   },
   "caiso_interconnection_queue": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "caiso_outlook_demand": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "caiso_reliability_daily": {
    "status": "public",
    "pages": [
     "/data",
-    "/grid"
+    "/grid",
+    "/terms"
    ]
   },
   "caiso_tie_flows_5min": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "caiso_wind_solar_forecast": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "carb_auction_allowance_prices": {
    "status": "public",
    "pages": [
     "/board",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "carb_lcfs_credit_prices": {
    "status": "public",
    "pages": [
     "/board",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "carbon_intensity_daily": {
@@ -976,7 +1031,8 @@
    "pages": [
     "/data",
     "/grid",
-    "/learn/problems"
+    "/learn/problems",
+    "/terms"
    ]
   },
   "carbon_intensity_hourly": {
@@ -988,7 +1044,8 @@
     "/data",
     "/datacenters",
     "/grid",
-    "/learn/problems"
+    "/learn/problems",
+    "/terms"
    ]
   },
   "carbon_intensity_monthly": {
@@ -997,74 +1054,92 @@
     "/ask",
     "/cost-of-power",
     "/data",
-    "/grid"
+    "/grid",
+    "/terms"
    ]
   },
   "cbs_curacao_electricity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "cbs_netherlands_electricity_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "cec_total_system_generation_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "censtatd_hk_electricity": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "census_bps_state_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "census_c30_construction_monthly": {
    "status": "public",
    "pages": [
     "/data",
-    "/research"
+    "/research",
+    "/terms"
    ]
   },
   "census_cbp_construction_annual": {
    "status": "public",
    "pages": [
     "/data",
-    "/impact"
+    "/impact",
+    "/terms"
    ]
   },
   "census_cbp_hosting_annual": {
    "status": "public",
    "pages": [
     "/data",
-    "/impact"
+    "/impact",
+    "/terms"
    ]
   },
   "census_county_population": {
    "status": "public",
    "pages": [
     "/data",
-    "/queues/places"
+    "/queues/places",
+    "/terms"
    ]
   },
   "census_metro_population": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "census_qss_utilities_hosting_quarterly": {
+   "status": "public",
+   "pages": [
+    "/data",
+    "/terms"
+   ]
+  },
+  "census_wood_pellet_exports_monthly": {
    "status": "public",
    "pages": [
     "/data"
@@ -1073,26 +1148,30 @@
   "cer_electricity_trade": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "cer_gas_trade": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "cer_pipeline_throughput": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "cftc_cot_positions": {
    "status": "public",
    "pages": [
     "/data",
-    "/supply"
+    "/supply",
+    "/terms"
    ]
   },
   "clean_energy_hourly": {
@@ -1106,7 +1185,8 @@
    "pages": [
     "/cost-of-power",
     "/data",
-    "/grid"
+    "/grid",
+    "/terms"
    ]
   },
   "clean_energy_summary": {
@@ -1120,7 +1200,8 @@
    "pages": [
     "/cost-of-power",
     "/data",
-    "/grid"
+    "/grid",
+    "/terms"
    ]
   },
   "company_aliases": {
@@ -1165,7 +1246,8 @@
    ],
    "pages": [
     "/companies",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "company_directory": {
@@ -1211,7 +1293,8 @@
    "pages": [
     "/companies",
     "/data",
-    "/deals/capital"
+    "/deals/capital",
+    "/terms"
    ]
   },
   "company_links": {
@@ -1257,7 +1340,8 @@
    "pages": [
     "/companies",
     "/data",
-    "/deals/capital"
+    "/deals/capital",
+    "/terms"
    ]
   },
   "constraints_binding_hourly": {
@@ -1265,14 +1349,16 @@
    "pages": [
     "/conditions",
     "/congestion",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "constraints_binding_monthly": {
    "status": "public",
    "pages": [
     "/congestion",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "cost_of_power_carbon": {
@@ -1285,7 +1371,8 @@
    ],
    "pages": [
     "/cost-of-power",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "cost_of_power_hourly_profile": {
@@ -1299,7 +1386,8 @@
    "pages": [
     "/cost-of-power",
     "/data",
-    "/learn/problems"
+    "/learn/problems",
+    "/terms"
    ]
   },
   "cost_of_power_monthly": {
@@ -1316,19 +1404,28 @@
     "/data",
     "/grid",
     "/learn/bill",
-    "/learn/problems"
+    "/learn/problems",
+    "/terms"
+   ]
+  },
+  "crude_price_gap_monthly": {
+   "status": "public",
+   "pages": [
+    "/data"
    ]
   },
   "cso_ireland_electricity_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "czso_cz_regional_electricity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "datacenter_facilities": {
@@ -1368,7 +1465,8 @@
     "/data",
     "/datacenters",
     "/grid",
-    "/map"
+    "/map",
+    "/terms"
    ]
   },
   "datacenter_operator_sites": {
@@ -1387,7 +1485,8 @@
    ],
    "pages": [
     "/data",
-    "/datacenters"
+    "/datacenters",
+    "/terms"
    ]
   },
   "datacenter_projects": {
@@ -1413,7 +1512,8 @@
    "pages": [
     "/data",
     "/datacenters",
-    "/roundup"
+    "/roundup",
+    "/terms"
    ]
   },
   "datacenter_queue_positions": {
@@ -1425,7 +1525,8 @@
     "NYISO"
    ],
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "deal_counterparties": {
@@ -1455,170 +1556,198 @@
     "pv magazine USA"
    ],
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "desnz_gb_regional_consumption_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "desnz_gb_regional_gas_consumption_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "desnz_regional_renewable_capacity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "desnz_regional_renewables_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "desnz_uk_capacity_by_connection_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "desnz_uk_co2_intensity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "desnz_uk_derated_capacity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "desnz_uk_electricity_quarterly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "desnz_uk_fuel_used_generation_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "desnz_uk_gas_quarterly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "desnz_uk_interconnector_flows_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "desnz_uk_mpp_capacity_countries_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "desnz_uk_nations_electricity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "desnz_uk_plant_loads_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "desnz_uk_power_stations": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "desnz_uk_renewables_quarterly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "desnz_uk_storage_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "destatis_de_electricity_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "dfe_ni_electricity_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "doe_grip_selections": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "doe_lead_energy_burden": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "doe_lng_export_applications": {
    "status": "public",
    "pages": [
     "/data",
-    "/policy"
+    "/policy",
+    "/terms"
    ]
   },
   "doe_oe417_events": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "doe_useer_employment": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "dosm_malaysia_electricity_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "dst_dk_electricity_supply_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "edf_sei_islands_electricity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "egrid_power_plants": {
@@ -1626,75 +1755,87 @@
    "pages": [
     "/cost-of-power",
     "/data",
-    "/datacenters"
+    "/datacenters",
+    "/terms"
    ]
   },
   "egrid_subregions_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia411_capacity_margins_annual": {
    "status": "public",
    "pages": [
     "/cost-of-power",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia860_boilers": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia860_cooling_systems": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia860_emission_controls": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia860_generator_owners": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia860_multifuel_generators": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia860_plants_annual": {
    "status": "public",
    "pages": [
     "/data",
-    "/impact"
+    "/impact",
+    "/terms"
    ]
   },
   "eia860_solar_generators": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia860_storage_generators": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia860_wind_generators": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia860m_operating_generators": {
@@ -1706,7 +1847,8 @@
     "/data",
     "/learn/problems",
     "/map",
-    "/storage/places"
+    "/storage/places",
+    "/terms"
    ]
   },
   "eia860m_planned_generators": {
@@ -1720,7 +1862,8 @@
     "/learn/problems",
     "/map",
     "/policy",
-    "/storage/places"
+    "/storage/places",
+    "/terms"
    ]
   },
   "eia860m_retired_generators": {
@@ -1729,20 +1872,23 @@
     "/cost-of-power/seller",
     "/data",
     "/learn/problems",
-    "/policy"
+    "/policy",
+    "/terms"
    ]
   },
   "eia860m_retired_generators_all": {
    "status": "public",
    "pages": [
     "/",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia861_advanced_meters": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia861_delivery_only": {
@@ -1750,68 +1896,79 @@
    "pages": [
     "/cost-of-power",
     "/data",
-    "/datacenters"
+    "/datacenters",
+    "/terms"
    ]
   },
   "eia861_demand_response": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia861_distributed_generation": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia861_distribution_systems": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia861_dynamic_pricing": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia861_energy_efficiency": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia861_net_metering": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia861_operational_data": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia861_short_form": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia861_utility_data": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia861_utility_reliability": {
    "status": "public",
    "pages": [
     "/data",
-    "/policy"
+    "/policy",
+    "/terms"
    ]
   },
   "eia861_utility_sales": {
@@ -1819,31 +1976,36 @@
    "pages": [
     "/cost-of-power",
     "/data",
-    "/datacenters"
+    "/datacenters",
+    "/terms"
    ]
   },
   "eia861m_utility_sales_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia923_fuel_receipts": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia923_plant_fuel_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia923_plant_fuel_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia930_all_demand": {
@@ -1853,7 +2015,8 @@
     "/data",
     "/digest",
     "/grid",
-    "/learn/problems"
+    "/learn/problems",
+    "/terms"
    ]
   },
   "eia930_all_emissions": {
@@ -1861,7 +2024,8 @@
    "pages": [
     "/data",
     "/grid",
-    "/learn/problems"
+    "/learn/problems",
+    "/terms"
    ]
   },
   "eia930_all_generation": {
@@ -1871,13 +2035,15 @@
     "/data",
     "/grid",
     "/learn/problems",
-    "/play/battery"
+    "/play/battery",
+    "/terms"
    ]
   },
   "eia930_all_history": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia930_all_interchange": {
@@ -1885,7 +2051,8 @@
    "pages": [
     "/data",
     "/grid",
-    "/learn/problems"
+    "/learn/problems",
+    "/terms"
    ]
   },
   "eia930_all_storage": {
@@ -1893,7 +2060,8 @@
    "pages": [
     "/data",
     "/grid",
-    "/storage"
+    "/storage",
+    "/terms"
    ]
   },
   "eia930_ba_demand_hourly": {
@@ -1901,73 +2069,85 @@
    "pages": [
     "/conditions",
     "/data",
-    "/learn/problems"
+    "/learn/problems",
+    "/terms"
    ]
   },
   "eia930_ba_interchange_hourly_2018": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia930_ba_interchange_hourly_2019": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia930_ba_interchange_hourly_2020": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia930_ba_interchange_hourly_2021": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia930_ba_interchange_hourly_2022": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia930_ba_interchange_hourly_2023": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia930_ba_interchange_hourly_2024": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia930_ba_interchange_hourly_2025": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia930_ba_interchange_hourly_2026": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia930_ba_supply_hourly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia930_ba_wind_solar_hourly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia930_daily_demand": {
@@ -1975,7 +2155,8 @@
    "pages": [
     "/",
     "/data",
-    "/grid"
+    "/grid",
+    "/terms"
    ]
   },
   "eia930_daily_interchange": {
@@ -1983,14 +2164,16 @@
    "pages": [
     "/",
     "/data",
-    "/grid"
+    "/grid",
+    "/terms"
    ]
   },
   "eia930_daily_total_interchange": {
    "status": "public",
    "pages": [
     "/data",
-    "/research"
+    "/research",
+    "/terms"
    ]
   },
   "eia930_demand_growth": {
@@ -1999,46 +2182,53 @@
     "/cost-of-power",
     "/data",
     "/datacenters",
-    "/demand"
+    "/demand",
+    "/terms"
    ]
   },
   "eia930_demand_weather": {
    "status": "public",
    "pages": [
     "/data",
-    "/demand"
+    "/demand",
+    "/terms"
    ]
   },
   "eia930_event_hourly_interchange": {
    "status": "public",
    "pages": [
     "/data",
-    "/grid"
+    "/grid",
+    "/terms"
    ]
   },
   "eia930_forecast_error_daily": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia930_forecast_error_hourly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia930_generation_latest": {
    "status": "public",
    "pages": [
     "/data",
-    "/grid"
+    "/grid",
+    "/terms"
    ]
   },
   "eia930_more_emissions": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia930_region_fuel_hourly": {
@@ -2046,14 +2236,16 @@
    "pages": [
     "/data",
     "/grid",
-    "/learn/problems"
+    "/learn/problems",
+    "/terms"
    ]
   },
   "eia930_region_hourly": {
    "status": "public",
    "pages": [
     "/data",
-    "/learn/problems"
+    "/learn/problems",
+    "/terms"
    ]
   },
   "eia930_region_pair_hourly": {
@@ -2061,7 +2253,8 @@
    "pages": [
     "/data",
     "/grid",
-    "/learn/problems"
+    "/learn/problems",
+    "/terms"
    ]
   },
   "eia930_subba_demand_hourly": {
@@ -2069,242 +2262,288 @@
    "pages": [
     "/cost-of-power",
     "/data",
-    "/datacenters"
+    "/datacenters",
+    "/terms"
    ]
   },
   "eia930_subba_demand_hourly_2019": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia930_subba_demand_hourly_2020": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia930_subba_demand_hourly_2021": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia930_subba_demand_hourly_2022": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia930_subba_demand_hourly_2023": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia930_subba_demand_hourly_2024": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia930_subba_demand_hourly_2025": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia930_subba_demand_hourly_2026": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_aeo_electricity": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_aeo_emm_regions": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_aeo_industrial": {
    "status": "public",
    "pages": [
     "/data",
-    "/industry"
+    "/industry",
+    "/terms"
    ]
   },
   "eia_annual_crosscheck_ba": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_annual_generation_ba": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_basin_production_monthly": {
    "status": "public",
    "pages": [
     "/data",
-    "/supply"
+    "/supply",
+    "/terms"
    ]
   },
   "eia_biofuel_plants": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
+   ]
+  },
+  "eia_biofuels_supply_monthly": {
+   "status": "public",
+   "pages": [
+    "/data",
+    "/terms"
    ]
   },
   "eia_capacity_factors_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_capacity_factors_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_cbecs_commercial_buildings": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_co2_state_annual": {
    "status": "public",
    "pages": [
     "/data",
-    "/research"
+    "/research",
+    "/terms"
    ]
   },
   "eia_coal_delivered_price_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_coal_distribution_quarterly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_coal_mine_production_annual": {
    "status": "public",
    "pages": [
     "/data",
-    "/policy"
+    "/policy",
+    "/terms"
    ]
   },
   "eia_coal_price_rank_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_coal_prices_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_coal_production_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_coal_receipts_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_coal_trade_price_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_county_region": {
    "status": "public",
    "pages": [
     "/data",
-    "/queues/places"
+    "/queues/places",
+    "/terms"
    ]
   },
   "eia_crude_first_purchase_prices": {
    "status": "public",
    "pages": [
     "/board",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_crude_imports_by_country": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_crude_imports_detail_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_crude_production_state_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_crude_quality_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_crude_reserves_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_crude_stream_prices": {
    "status": "public",
    "pages": [
     "/board",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_crude_tank_farm_stocks_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_drilling_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_energy_efficiency_state_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_fuel_spot_prices": {
@@ -2319,100 +2558,116 @@
     "/learn/problems",
     "/prices",
     "/research",
-    "/severance"
+    "/severance",
+    "/terms"
    ]
   },
   "eia_gas_balance_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_gas_consumers_state_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_gas_consumption_state_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_gas_for_others_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_gas_heat_content_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_gas_interstate_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_gas_other_uses_state_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_gas_pipeline_projects": {
    "status": "public",
    "pages": [
     "/data",
-    "/policy"
+    "/policy",
+    "/terms"
    ]
   },
   "eia_gas_plant_processing_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_gas_prices_state_monthly": {
    "status": "public",
    "pages": [
     "/board",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_gas_production_state_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_gas_reserves_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_gas_storage_capacity_monthly": {
    "status": "public",
    "pages": [
     "/data",
-    "/policy"
+    "/policy",
+    "/terms"
    ]
   },
   "eia_gas_storage_state_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_gas_storage_type_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_gas_storage_weekly": {
@@ -2420,13 +2675,15 @@
    "pages": [
     "/board",
     "/data",
-    "/supply"
+    "/supply",
+    "/terms"
    ]
   },
   "eia_gas_trade_country_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_gas_trade_monthly": {
@@ -2434,66 +2691,76 @@
    "pages": [
     "/board",
     "/data",
-    "/supply"
+    "/supply",
+    "/terms"
    ]
   },
   "eia_gas_wells_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_heat_rates_annual": {
    "status": "public",
    "pages": [
     "/board",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_heating_fuel_prices_weekly": {
    "status": "public",
    "pages": [
     "/board",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_hgl_pipelines": {
    "status": "public",
    "pages": [
     "/data",
-    "/map"
+    "/map",
+    "/terms"
    ]
   },
   "eia_ieo_projections": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_international_electricity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_lng_exports_monthly": {
    "status": "public",
    "pages": [
     "/board",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_lng_liquefaction_projects": {
    "status": "public",
    "pages": [
     "/data",
-    "/policy"
+    "/policy",
+    "/terms"
    ]
   },
   "eia_lng_storage_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_mecs_manufacturing": {
@@ -2501,16 +2768,25 @@
    "pages": [
     "/data",
     "/industry",
-    "/learn/problems"
+    "/learn/problems",
+    "/terms"
    ]
   },
   "eia_meters_state_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_net_imports_monthly": {
+   "status": "public",
+   "pages": [
+    "/data",
+    "/terms"
+   ]
+  },
+  "eia_net_metering_monthly": {
    "status": "public",
    "pages": [
     "/data"
@@ -2519,123 +2795,143 @@
   "eia_net_metering_state_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_ngl_production_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_nuclear_outages_daily": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_nuclear_outages_facility_daily": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_nuclear_outages_generator_daily": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_oxygenate_production_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_padd_crude_pipeline_flows": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_padd_rail_barge_movements_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_petroleum_exports_by_destination": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_petroleum_snd_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_petroleum_stocks_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_petroleum_stocks_state_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_petroleum_stocks_weekly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_petroleum_supply_weekly": {
    "status": "public",
    "pages": [
     "/data",
-    "/supply"
+    "/supply",
+    "/terms"
    ]
   },
   "eia_petroleum_trade_weekly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_power_co2_state_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_power_costs_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_power_fuel_stocks_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_power_plant_fuel_costs": {
    "status": "public",
    "pages": [
     "/board",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_primary_energy_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_product_spot_prices": {
@@ -2643,49 +2939,57 @@
    "pages": [
     "/board",
     "/data",
-    "/research"
+    "/research",
+    "/terms"
    ]
   },
   "eia_product_supplied_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_recs_households": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_refinery_capacity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_refinery_inputs_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_refinery_production_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_refinery_utilization_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_refinery_weekly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_regional_retail_fuel_prices": {
@@ -2693,7 +2997,8 @@
    "pages": [
     "/board",
     "/data",
-    "/play/ev"
+    "/play/ev",
+    "/terms"
    ]
   },
   "eia_retail_electricity_prices": {
@@ -2703,14 +3008,16 @@
     "/data",
     "/learn/bill",
     "/learn/problems",
-    "/play/ev"
+    "/play/ev",
+    "/terms"
    ]
   },
   "eia_retail_fuel_prices": {
    "status": "public",
    "pages": [
     "/board",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_retail_sales_monthly": {
@@ -2719,7 +3026,8 @@
     "/data",
     "/demand",
     "/industry",
-    "/research"
+    "/research",
+    "/terms"
    ]
   },
   "eia_sector_energy_consumption_monthly": {
@@ -2728,7 +3036,8 @@
     "/data",
     "/demand",
     "/industry",
-    "/learn/problems"
+    "/learn/problems",
+    "/terms"
    ]
   },
   "eia_seds_industrial_annual": {
@@ -2736,13 +3045,15 @@
    "pages": [
     "/data",
     "/industry",
-    "/learn/problems"
+    "/learn/problems",
+    "/terms"
    ]
   },
   "eia_seds_residential_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_seds_state_energy": {
@@ -2750,10 +3061,18 @@
    "pages": [
     "/data",
     "/industry",
-    "/research"
+    "/research",
+    "/terms"
    ]
   },
   "eia_shale_gas_reserves_annual": {
+   "status": "public",
+   "pages": [
+    "/data",
+    "/terms"
+   ]
+  },
+  "eia_small_scale_solar_monthly": {
    "status": "public",
    "pages": [
     "/data"
@@ -2764,26 +3083,30 @@
    "pages": [
     "/cost-of-power",
     "/data",
-    "/datacenters"
+    "/datacenters",
+    "/terms"
    ]
   },
   "eia_state_generation_monthly": {
    "status": "public",
    "pages": [
     "/data",
-    "/research"
+    "/research",
+    "/terms"
    ]
   },
   "eia_state_source_disposition_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_state_to_state_capacity": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_steo_forecasts": {
@@ -2791,118 +3114,144 @@
    "pages": [
     "/data",
     "/impact",
-    "/severance"
+    "/severance",
+    "/terms"
    ]
   },
   "eia_uranium_facilities": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_uranium_marketing_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_uranium_production_quarterly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
+   ]
+  },
+  "eia_uranium_supply_annual": {
+   "status": "public",
+   "pages": [
+    "/data",
+    "/terms"
    ]
   },
   "eia_wood_pellets_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_world_coal_annual": {
    "status": "public",
    "pages": [
     "/data",
-    "/research"
+    "/research",
+    "/terms"
    ]
   },
   "eia_world_electricity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_world_energy_co2_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_world_oil_gas_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eia_world_oil_monthly": {
    "status": "public",
    "pages": [
     "/data",
-    "/research"
+    "/research",
+    "/terms"
    ]
   },
   "elexon_gb_demand_daily": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "emi_nz_generation_demand_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "energinet_dk_production_hourly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "energy_charts_belgium_hourly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "energy_charts_central_europe": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "energy_charts_italy_power": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "energy_charts_portugal_power": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "energy_charts_southeast_europe_daily": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "energy_companies": {
    "status": "public",
    "pages": [
     "/data",
-    "/deals"
+    "/deals",
+    "/terms"
    ]
   },
   "energy_deals": {
@@ -2936,7 +3285,8 @@
     "/data",
     "/deals",
     "/deals/capital",
-    "/roundup"
+    "/roundup",
+    "/terms"
    ]
   },
   "energy_projects": {
@@ -2951,94 +3301,117 @@
     "/data",
     "/grid",
     "/impact",
-    "/map"
+    "/map",
+    "/terms"
    ]
   },
   "epa_avert_co2_rates_annual": {
    "status": "public",
    "pages": [
-    "/cost-of-power/seller"
+    "/cost-of-power/seller",
+    "/data",
+    "/terms"
    ]
   },
   "epa_avert_marginal_co2_hourly": {
    "status": "public",
    "pages": [
     "/cost-of-power/battery",
-    "/cost-of-power/seller"
+    "/cost-of-power/seller",
+    "/data",
+    "/terms"
    ]
   },
   "epa_ghg_inventory_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "epa_ghgrp_facility_emissions": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "epa_ghgrp_power_co2": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "epa_lmop_landfill_projects": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "epa_needs_units": {
    "status": "public",
    "pages": [
     "/data",
-    "/policy"
+    "/policy",
+    "/terms"
    ]
   },
   "epa_rfs_fuel_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "epa_rfs_rins_monthly": {
    "status": "public",
    "pages": [
     "/data",
-    "/policy"
+    "/policy",
+    "/terms"
+   ]
+  },
+  "epa_rin_prices_weekly": {
+   "status": "public",
+   "pages": [
+    "/data"
    ]
   },
   "epa_tri_energy_releases_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "epe_brazil_consumption_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "epra_kenya_electricity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "equity_fundamentals_quarterly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "equity_universe": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ercot_4cp_intervals": {
@@ -3047,7 +3420,8 @@
     "/board",
     "/cost-of-power",
     "/data",
-    "/datacenters"
+    "/datacenters",
+    "/terms"
    ]
   },
   "ercot_all_hub_prices_history": {
@@ -3062,7 +3436,8 @@
     "/curtailment/where-when",
     "/data",
     "/datacenters",
-    "/play/battery"
+    "/play/battery",
+    "/terms"
    ]
   },
   "ercot_as_prices": {
@@ -3070,25 +3445,29 @@
    "pages": [
     "/board",
     "/cost-of-power/battery",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ercot_as_prices_daily": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ercot_as_prices_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ercot_as_quantities": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ercot_cdr_reserve_margins": {
@@ -3096,19 +3475,22 @@
    "pages": [
     "/cost-of-power",
     "/data",
-    "/datacenters"
+    "/datacenters",
+    "/terms"
    ]
   },
   "ercot_cdr_units": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ercot_dam_cleared_energy": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ercot_dam_esr_awards": {
@@ -3123,7 +3505,8 @@
   "ercot_grid_notices": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ercot_hub_prices_daily": {
@@ -3131,13 +3514,15 @@
    "pages": [
     "/ask",
     "/data",
-    "/grid"
+    "/grid",
+    "/terms"
    ]
   },
   "ercot_interconnection_queue": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ercot_large_load_status": {
@@ -3145,7 +3530,8 @@
    "pages": [
     "/cost-of-power",
     "/data",
-    "/datacenters"
+    "/datacenters",
+    "/terms"
    ]
   },
   "ercot_node_places": {
@@ -3153,25 +3539,29 @@
    "pages": [
     "/cost-of-power",
     "/data",
-    "/datacenters"
+    "/datacenters",
+    "/terms"
    ]
   },
   "ercot_node_planned_generation": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ercot_node_transmission": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ercot_node_wires_utilities": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ercot_peak_premium_annual": {
@@ -3180,20 +3570,23 @@
     "/ask",
     "/data",
     "/grid",
-    "/prices"
+    "/prices",
+    "/terms"
    ]
   },
   "ercot_peak_premium_monthly": {
    "status": "public",
    "pages": [
     "/data",
-    "/prices"
+    "/prices",
+    "/terms"
    ]
   },
   "ercot_peak_premium_node_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ercot_rtm_node_prices": {
@@ -3211,7 +3604,8 @@
     "/board",
     "/conditions",
     "/cost-of-power",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ercot_sced_esr_hourly": {
@@ -3227,37 +3621,43 @@
    "status": "public",
    "pages": [
     "/cost-of-power/battery",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ercot_storage_dam_offers_daily": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ercot_storage_dam_offers_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ercot_storage_node_basis": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ercot_storage_rt_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ercot_storage_rt_offers_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ercot_transmission_projects": {
@@ -3265,40 +3665,46 @@
    "pages": [
     "/cost-of-power",
     "/data",
-    "/datacenters"
+    "/datacenters",
+    "/terms"
    ]
   },
   "ercot_wind_solar_forecast": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ercot_wind_solar_hsl_daily": {
    "status": "public",
    "pages": [
     "/curtailment",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ercot_wind_solar_hsl_hourly": {
    "status": "public",
    "pages": [
     "/curtailment",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ercot_wind_solar_hsl_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ercot_wind_solar_output_hourly": {
    "status": "public",
    "pages": [
     "/curtailment",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ercot_zone_load_hourly": {
@@ -3307,7 +3713,8 @@
     "/",
     "/cost-of-power",
     "/data",
-    "/datacenters"
+    "/datacenters",
+    "/terms"
    ]
   },
   "ercot_zone_prices_history": {
@@ -3321,169 +3728,197 @@
     "/curtailment/where-when",
     "/data",
     "/datacenters",
-    "/research"
+    "/research",
+    "/terms"
    ]
   },
   "eurostat_crude_imports_by_field_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eurostat_crude_imports_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eurostat_data_centre_electricity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eurostat_electricity_capacity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eurostat_electricity_consumption_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eurostat_electricity_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eurostat_electricity_production_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eurostat_electricity_trade_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eurostat_electrification_rate_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eurostat_ev_recharging_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eurostat_ev_recharging_power_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eurostat_fossil_share_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eurostat_gas_balance_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eurostat_gas_import_origin_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eurostat_gas_imports_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eurostat_hard_coal_imports_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eurostat_household_electricity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eurostat_import_concentration_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eurostat_import_dependency_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eurostat_industry_electricity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eurostat_nonhousehold_bands_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eurostat_nuclear_fuel_cycle_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eurostat_oil_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eurostat_renewable_capacity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eurostat_renewable_shares_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eurostat_solid_fuels_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "eurostat_supply_diversity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "event_study_estimates": {
@@ -3496,7 +3931,8 @@
    ],
    "pages": [
     "/data",
-    "/events"
+    "/events",
+    "/terms"
    ]
   },
   "event_window_daily": {
@@ -3511,19 +3947,22 @@
     "/",
     "/data",
     "/events",
-    "/learn/problems"
+    "/learn/problems",
+    "/terms"
    ]
   },
   "fbos_fiji_electricity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "fema_disaster_declarations": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ferc714_forecast_growth": {
@@ -3531,103 +3970,119 @@
    "pages": [
     "/cost-of-power",
     "/data",
-    "/datacenters"
+    "/datacenters",
+    "/terms"
    ]
   },
   "ferc714_planning_area_forecasts": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "fhwa_motor_fuel_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "flex_alert_effects": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "flex_alert_model": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "forecast_tool_parameters": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "frb_treasury_yields": {
    "status": "public",
    "pages": [
     "/board",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "frb_utility_output_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "friction_index_weekly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "gas_balance_weekly": {
    "status": "public",
    "pages": [
     "/data",
-    "/research"
+    "/research",
+    "/terms"
    ]
   },
   "generation_mix_hourly_profile": {
    "status": "public",
    "pages": [
     "/data",
-    "/grid"
+    "/grid",
+    "/terms"
    ]
   },
   "generation_mix_records": {
    "status": "public",
    "pages": [
     "/data",
-    "/grid"
+    "/grid",
+    "/terms"
    ]
   },
   "generation_outages_hourly": {
    "status": "public",
    "pages": [
     "/conditions",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "generator_pipeline_by_grid": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "gfz_kp_index_3h": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "grid_all_alerts": {
    "status": "public",
    "pages": [
     "/conditions",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "grid_network_links": {
@@ -3635,14 +4090,16 @@
    "pages": [
     "/data",
     "/grid",
-    "/policy"
+    "/policy",
+    "/terms"
    ]
   },
   "grid_network_nodes": {
    "status": "public",
    "pages": [
     "/data",
-    "/grid"
+    "/grid",
+    "/terms"
    ]
   },
   "grid_peak_vs_capacity": {
@@ -3650,7 +4107,8 @@
    "pages": [
     "/cost-of-power",
     "/data",
-    "/datacenters"
+    "/datacenters",
+    "/terms"
    ]
   },
   "grid_stress_days": {
@@ -3662,7 +4120,8 @@
     "NYISO"
    ],
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "grid_stress_yearly": {
@@ -3670,26 +4129,37 @@
    "pages": [
     "/cost-of-power",
     "/data",
-    "/grid"
+    "/grid",
+    "/terms"
    ]
   },
   "hagstofa_iceland_power_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "hagstova_faroe_electricity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "hifld_transmission_lines": {
    "status": "public",
    "pages": [
     "/data",
-    "/map"
+    "/map",
+    "/terms"
+   ]
+  },
+  "home_solar_net_metering_annual": {
+   "status": "public",
+   "pages": [
+    "/data",
+    "/terms"
    ]
   },
   "hub_price_comparison": {
@@ -3701,32 +4171,37 @@
     "NYISO"
    ],
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ieso_generation_fuel_hourly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ieso_ontario_demand_hourly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ilr_luxembourg_electricity": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "imf_commodity_prices": {
    "status": "public",
    "pages": [
     "/board",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "impact_tax_rules": {
@@ -3737,32 +4212,37 @@
    ],
    "pages": [
     "/data",
-    "/impact"
+    "/impact",
+    "/terms"
    ]
   },
   "ine_es_dwellings_electricity_2021": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "interchange_event_pairs": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "interchange_pair_daily": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "interchange_pair_monthly": {
    "status": "public",
    "pages": [
     "/data",
-    "/learn/problems"
+    "/learn/problems",
+    "/terms"
    ]
   },
   "interconnection_agreements_by_grid": {
@@ -3770,13 +4250,15 @@
    "pages": [
     "/cost-of-power",
     "/data",
-    "/datacenters"
+    "/datacenters",
+    "/terms"
    ]
   },
   "interconnection_agreements_signed": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "interconnection_durations": {
@@ -3784,10 +4266,18 @@
    "pages": [
     "/cost-of-power",
     "/data",
-    "/datacenters"
+    "/datacenters",
+    "/terms"
    ]
   },
   "interconnection_durations_summary": {
+   "status": "public",
+   "pages": [
+    "/data",
+    "/terms"
+   ]
+  },
+  "interconnection_phases_annual": {
    "status": "public",
    "pages": [
     "/data"
@@ -3798,13 +4288,15 @@
    "pages": [
     "/cost-of-power",
     "/data",
-    "/research"
+    "/research",
+    "/terms"
    ]
   },
   "irs_soi_energy_credits_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "iso_curtailment_monthly": {
@@ -3813,7 +4305,8 @@
     "/ask",
     "/curtailment",
     "/data",
-    "/grid"
+    "/grid",
+    "/terms"
    ]
   },
   "iso_dam_hub_prices": {
@@ -3853,13 +4346,15 @@
     "/curtailment/where-when",
     "/data",
     "/datacenters",
-    "/play/battery"
+    "/play/battery",
+    "/terms"
    ]
   },
   "iso_hub_prices_history_2018": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "iso_queue_snapshot_summary": {
@@ -3867,7 +4362,8 @@
    "pages": [
     "/cost-of-power",
     "/data",
-    "/datacenters"
+    "/datacenters",
+    "/terms"
    ]
   },
   "iso_queue_statistics": {
@@ -3880,7 +4376,8 @@
    ],
    "pages": [
     "/data",
-    "/map"
+    "/map",
+    "/terms"
    ]
   },
   "iso_reserve_margin_reports": {
@@ -3888,7 +4385,8 @@
    "pages": [
     "/cost-of-power",
     "/data",
-    "/datacenters"
+    "/datacenters",
+    "/terms"
    ]
   },
   "iso_rt_top_intervals": {
@@ -3899,7 +4397,8 @@
     "NYISO"
    ],
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "iso_rtm_hub_prices": {
@@ -3918,7 +4417,8 @@
     "/data",
     "/datacenters",
     "/play/battery",
-    "/prices"
+    "/prices",
+    "/terms"
    ]
   },
   "iso_trader_daily": {
@@ -3966,7 +4466,8 @@
    "pages": [
     "/curtailment",
     "/data",
-    "/prices"
+    "/prices",
+    "/terms"
    ]
   },
   "isone_interconnection_queue": {
@@ -3977,7 +4478,8 @@
    ],
    "pages": [
     "/data",
-    "/policy"
+    "/policy",
+    "/terms"
    ]
   },
   "isone_rtm_zone_prices": {
@@ -3987,7 +4489,8 @@
     "ISO-NE"
    ],
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "isone_rtm_zone_prices_hourly": {
@@ -3998,7 +4501,8 @@
    ],
    "pages": [
     "/data",
-    "/prices"
+    "/prices",
+    "/terms"
    ]
   },
   "known_data_faults": {
@@ -4007,7 +4511,8 @@
     "/data",
     "/data/faults",
     "/demand",
-    "/grid"
+    "/grid",
+    "/terms"
    ]
   },
   "large_load_connection_rules": {
@@ -4016,7 +4521,8 @@
     "/cost-of-power",
     "/data",
     "/datacenters",
-    "/policy"
+    "/policy",
+    "/terms"
    ]
   },
   "large_load_public": {
@@ -4024,13 +4530,15 @@
    "pages": [
     "/cost-of-power",
     "/data",
-    "/learn/problems"
+    "/learn/problems",
+    "/terms"
    ]
   },
   "large_load_rule_reads": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "large_load_rules": {
@@ -4039,13 +4547,15 @@
     "/cost-of-power",
     "/data",
     "/datacenters",
-    "/policy"
+    "/policy",
+    "/terms"
    ]
   },
   "lbnl_hybrid_ppa_prices": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "lbnl_interconnection_queue": {
@@ -4055,45 +4565,52 @@
     "/cost-of-power",
     "/data",
     "/queues/places",
-    "/research"
+    "/research",
+    "/terms"
    ]
   },
   "lbnl_ppa_prices": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "lbnl_solar_projects": {
    "status": "public",
    "pages": [
     "/data",
-    "/impact"
+    "/impact",
+    "/terms"
    ]
   },
   "lbnl_tracking_the_sun": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "lbnl_wind_capacity_factors": {
    "status": "public",
    "pages": [
     "/data",
-    "/impact"
+    "/impact",
+    "/terms"
    ]
   },
   "lbnl_wind_costs": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "lbnl_wind_turbine_orders": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "merchant_revenue_monthly": {
@@ -4109,7 +4626,8 @@
     "/cost-of-power/seller",
     "/data",
     "/grid",
-    "/learn/problems"
+    "/learn/problems",
+    "/terms"
    ]
   },
   "miso_interconnection_queue": {
@@ -4119,25 +4637,29 @@
     "MISO"
    ],
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "msha_coal_mines": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "msha_coal_production_quarterly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ncsi_oman_electricity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "news_index": {
@@ -4178,154 +4700,179 @@
     "/data",
     "/digest",
     "/grid",
-    "/roundup"
+    "/roundup",
+    "/terms"
    ]
   },
   "nhc_hurdat2_track_points": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "nlr_atb_electricity_costs": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "nlr_jedi_multipliers": {
    "status": "public",
    "pages": [
     "/data",
-    "/impact"
+    "/impact",
+    "/terms"
    ]
   },
   "noaa_climdiv_state_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "noaa_cpc_degree_days_daily": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "noaa_cpc_oni_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "noaa_grid_weather_daily": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "noaa_grid_weather_hourly": {
    "status": "public",
    "pages": [
     "/data",
-    "/demand"
+    "/demand",
+    "/terms"
    ]
   },
   "noaa_grid_weather_stations": {
    "status": "public",
    "pages": [
     "/data",
-    "/demand"
+    "/demand",
+    "/terms"
    ]
   },
   "noaa_isd_hourly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "noaa_ncei_billion_disasters": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "noaa_ncei_storm_events": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "noaa_region_station_hourly_2018": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "noaa_region_station_hourly_2019": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "noaa_region_station_hourly_2020": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "noaa_region_station_hourly_2021": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "noaa_region_station_hourly_2022": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "noaa_region_station_hourly_2023": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "noaa_region_station_hourly_2024": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "noaa_region_station_hourly_2025": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "noaa_region_station_hourly_2026": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "noaa_region_stations": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "noaa_station_weather_hourly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "noaa_uscrn_solar_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "node_basis_daily": {
@@ -4333,7 +4880,8 @@
    "pages": [
     "/cost-of-power",
     "/data",
-    "/datacenters"
+    "/datacenters",
+    "/terms"
    ]
   },
   "node_basis_summary": {
@@ -4343,71 +4891,82 @@
     "/cost-of-power",
     "/cost-of-power/battery",
     "/cost-of-power/seller",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "nrc_advanced_reactor_preapplicants": {
    "status": "public",
    "pages": [
     "/data",
-    "/policy"
+    "/policy",
+    "/terms"
    ]
   },
   "nrc_event_notifications": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "nrc_license_actions": {
    "status": "public",
    "pages": [
     "/data",
-    "/policy"
+    "/policy",
+    "/terms"
    ]
   },
   "nrc_new_reactor_applications": {
    "status": "public",
    "pages": [
     "/data",
-    "/policy"
+    "/policy",
+    "/terms"
    ]
   },
   "nrc_power_reactors": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "nrc_reactor_status": {
    "status": "public",
    "pages": [
     "/data",
-    "/research"
+    "/research",
+    "/terms"
    ]
   },
   "nrc_rop_findings": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ntd_transit_energy_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "nuclear_fleet_status": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "nve_norway_reservoirs_weekly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "nyiso_as_prices": {
@@ -4419,7 +4978,8 @@
    "pages": [
     "/board",
     "/cost-of-power/battery",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "nyiso_dam_cleared_energy": {
@@ -4429,7 +4989,8 @@
     "NYISO"
    ],
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "nyiso_dam_zone_prices": {
@@ -4442,7 +5003,8 @@
     "/cost-of-power/battery",
     "/curtailment",
     "/data",
-    "/prices"
+    "/prices",
+    "/terms"
    ]
   },
   "nyiso_interconnection_queue": {
@@ -4452,7 +5014,8 @@
     "NYISO"
    ],
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "nyiso_load_queue": {
@@ -4463,7 +5026,8 @@
    ],
    "pages": [
     "/cost-of-power",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "nyiso_rtm_zone_prices": {
@@ -4475,7 +5039,8 @@
    "pages": [
     "/cost-of-power/battery",
     "/data",
-    "/prices"
+    "/prices",
+    "/terms"
    ]
   },
   "nyiso_zone_load_hourly": {
@@ -4485,70 +5050,81 @@
     "NYISO"
    ],
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "onrr_production_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "onrr_production_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "onrr_revenue_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ons_brazil_balance_hourly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ornl_eha_hydropower_plants": {
    "status": "public",
    "pages": [
     "/data",
-    "/policy"
+    "/policy",
+    "/terms"
    ]
   },
   "ornl_eha_hydropower_units": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ornl_hydropower_pipeline": {
    "status": "public",
    "pages": [
     "/data",
-    "/policy"
+    "/policy",
+    "/terms"
    ]
   },
   "ornl_hydropower_relicensing": {
    "status": "public",
    "pages": [
     "/data",
-    "/policy"
+    "/policy",
+    "/terms"
    ]
   },
   "ornl_npd_potential": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "owid_ember_electricity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "policy_action_tags": {
@@ -4558,7 +5134,8 @@
     "Public Utility Commission of Texas"
    ],
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "policy_actions": {
@@ -4570,7 +5147,8 @@
    "pages": [
     "/companies",
     "/data",
-    "/policy"
+    "/policy",
+    "/terms"
    ]
   },
   "policy_reads": {
@@ -4581,31 +5159,36 @@
    ],
    "pages": [
     "/data",
-    "/policy"
+    "/policy",
+    "/terms"
    ]
   },
   "predict_demand_backtest": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "predict_demand_forecasts": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "predict_price_backtest": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "predict_price_forecasts": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "price_board_latest": {
@@ -4618,7 +5201,8 @@
    ],
    "pages": [
     "/data",
-    "/grid"
+    "/grid",
+    "/terms"
    ]
   },
   "price_board_peak_offpeak": {
@@ -4631,7 +5215,8 @@
    ],
    "pages": [
     "/data",
-    "/grid"
+    "/grid",
+    "/terms"
    ]
   },
   "price_board_spreads": {
@@ -4643,21 +5228,24 @@
     "NYISO"
    ],
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "price_congestion_hourly": {
    "status": "public",
    "pages": [
     "/congestion",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "price_congestion_monthly": {
    "status": "public",
    "pages": [
     "/congestion",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "price_years_by_window": {
@@ -4666,38 +5254,51 @@
     "/cost-of-power",
     "/cost-of-power/battery",
     "/cost-of-power/seller",
-    "/data"
+    "/data",
+    "/terms"
+   ]
+  },
+  "queue_outcomes_annual": {
+   "status": "public",
+   "pages": [
+    "/data",
+    "/terms"
    ]
   },
   "ree_spain_balance_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "region_weather_hourly": {
    "status": "public",
    "pages": [
     "/data",
-    "/demand"
+    "/demand",
+    "/terms"
    ]
   },
   "resource_layer_features": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "rrc_lease_production_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "rte_eco2mix_france_halfhourly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "scarcity_hours_by_grid": {
@@ -4710,19 +5311,22 @@
    ],
    "pages": [
     "/cost-of-power",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "scb_sweden_electricity_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "scripps_co2_mlo_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "shoulder_hours_monthly": {
@@ -4730,37 +5334,43 @@
    "pages": [
     "/data",
     "/demand",
-    "/shoulder"
+    "/shoulder",
+    "/terms"
    ]
   },
   "singstat_singapore_electricity": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "smard_germany_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "sne_panama_electricity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "sne_panama_generation_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "sors_serbia_electricity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "spp_as_prices": {
@@ -4768,13 +5378,15 @@
    "pages": [
     "/board",
     "/cost-of-power/battery",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "spp_as_quantities": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "spp_curtailment_daily": {
@@ -4784,122 +5396,142 @@
     "/curtailment",
     "/curtailment/where-when",
     "/data",
-    "/grid"
+    "/grid",
+    "/terms"
    ]
   },
   "spp_dam_cleared_energy": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "spp_interconnection_queue": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "spp_mtlf_hourly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "ssb_norway_electricity_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "stat_kz_kazakhstan_electricity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "stat_tj_tajikistan_electricity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "statat_austria_electricity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "statat_austria_electricity_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "statbank_moldova_electricity_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "statbel_be_electricity_production_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "statcan_electricity_generation_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "statcan_electricity_trade_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "statcan_energy_balance_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "statcan_generating_capacity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "statcan_generation_class_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "statcan_oil_gas_supply_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "statcan_petroleum_products_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "statcan_power_disposition_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "state_generation_mix_monthly": {
    "status": "public",
    "pages": [
     "/data",
-    "/grid"
+    "/grid",
+    "/terms"
    ]
   },
   "state_large_load_laws": {
@@ -4908,55 +5540,64 @@
     "/cost-of-power",
     "/data",
     "/datacenters",
-    "/policy"
+    "/policy",
+    "/terms"
    ]
   },
   "statec_lu_electricity_generation_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "statec_lu_electricity_trade_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "statec_lu_power_capacity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "statec_lu_supplier_mix_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "statee_estonia_electricity_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "statfi_finland_electricity_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "statsbots_botswana_electricity_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "statsmu_mauritius_electricity_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "storage_buildout_monthly": {
@@ -4965,7 +5606,8 @@
     "/",
     "/data",
     "/shoulder",
-    "/storage"
+    "/storage",
+    "/terms"
    ]
   },
   "storage_capacity": {
@@ -4976,7 +5618,8 @@
     "/grid",
     "/play/battery",
     "/policy",
-    "/storage"
+    "/storage",
+    "/terms"
    ]
   },
   "storage_daily_cycle": {
@@ -4985,17 +5628,26 @@
     "/data",
     "/grid",
     "/learn/problems",
-    "/storage"
+    "/storage",
+    "/terms"
    ]
   },
   "storage_owners_monthly": {
    "status": "public",
    "pages": [
     "/data",
-    "/storage"
+    "/storage",
+    "/terms"
    ]
   },
   "subregion_demand_growth": {
+   "status": "public",
+   "pages": [
+    "/data",
+    "/terms"
+   ]
+  },
+  "us_lng_capacity_annual": {
    "status": "public",
    "pages": [
     "/data"
@@ -5004,67 +5656,78 @@
   "usace_nid_dams": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "usbr_crsp_reservoirs_daily": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "usbr_hydropower_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "usbr_mead_powell_daily": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "usdm_drought_state_weekly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "usgs_comcat_earthquakes_south_central": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "usgs_mcs_critical_minerals": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "usgs_streamflow_daily": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "uspvdb_solar_facilities": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "uswtdb_wind_turbines": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "utility_large_load_queue_totals": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "utility_large_load_rule_changes": {
@@ -5073,7 +5736,8 @@
     "/cost-of-power",
     "/data",
     "/datacenters",
-    "/policy"
+    "/policy",
+    "/terms"
    ]
   },
   "utility_large_load_rules": {
@@ -5082,7 +5746,8 @@
     "/cost-of-power",
     "/data",
     "/datacenters",
-    "/policy"
+    "/policy",
+    "/terms"
    ]
   },
   "utility_large_load_tariffs": {
@@ -5090,7 +5755,8 @@
    "pages": [
     "/cost-of-power",
     "/data",
-    "/datacenters"
+    "/datacenters",
+    "/terms"
    ]
   },
   "utility_service_territories": {
@@ -5098,50 +5764,58 @@
    "pages": [
     "/cost-of-power",
     "/data",
-    "/datacenters"
+    "/datacenters",
+    "/terms"
    ]
   },
   "wapa_energy_sales_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "wb_commodity_prices_monthly": {
    "status": "public",
    "pages": [
     "/board",
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "wb_electricity_access_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "weather_forecast_hourly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "weather_forecast_issued_hourly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "weather_obs_hourly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   },
   "wfigs_wildfires": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/terms"
    ]
   }
  },
@@ -5176,12 +5850,59 @@
    "label": "Terms",
    "dark": "part",
    "license_needed": [
+    "ai_power_regions",
+    "battery_stack_review_monthly",
+    "clean_energy_hourly",
+    "clean_energy_summary",
+    "company_aliases",
+    "company_directory",
+    "company_links",
+    "cost_of_power_carbon",
+    "cost_of_power_hourly_profile",
+    "cost_of_power_monthly",
+    "datacenter_facilities",
+    "datacenter_operator_sites",
+    "datacenter_projects",
+    "datacenter_queue_positions",
+    "deal_counterparties",
+    "energy_deals",
+    "energy_projects",
+    "event_study_estimates",
+    "event_window_daily",
+    "grid_stress_days",
+    "hub_price_comparison",
+    "impact_tax_rules",
     "iso_dam_hub_prices",
+    "iso_hub_prices_history",
+    "iso_queue_statistics",
+    "iso_rt_top_intervals",
+    "iso_rtm_hub_prices",
     "iso_trader_daily",
-    "iso_zone_prices_history"
+    "iso_zone_prices_history",
+    "isone_dam_zone_prices",
+    "isone_interconnection_queue",
+    "isone_rtm_zone_prices",
+    "isone_rtm_zone_prices_hourly",
+    "merchant_revenue_monthly",
+    "miso_interconnection_queue",
+    "news_index",
+    "nyiso_as_prices",
+    "nyiso_dam_cleared_energy",
+    "nyiso_dam_zone_prices",
+    "nyiso_interconnection_queue",
+    "nyiso_load_queue",
+    "nyiso_rtm_zone_prices",
+    "nyiso_zone_load_hourly",
+    "policy_action_tags",
+    "policy_actions",
+    "policy_reads",
+    "price_board_latest",
+    "price_board_peak_offpeak",
+    "price_board_spreads",
+    "scarcity_hours_by_grid"
    ],
-   "internal": 0,
-   "public": 4
+   "internal": 117,
+   "public": 557
   },
   "/data": {
    "label": "Data and methods",
@@ -5238,8 +5959,8 @@
     "price_board_spreads",
     "scarcity_hours_by_grid"
    ],
-   "internal": 1,
-   "public": 551
+   "internal": 117,
+   "public": 565
   },
   "/data/faults": {
    "label": "Known faults in source data",

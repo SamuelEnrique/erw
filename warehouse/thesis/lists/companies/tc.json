@@ -1,0 +1,654 @@
+{
+ "version": 1,
+ "key": "tc",
+ "niche": "Time to connect new power plants to the grid",
+ "geography": "United States",
+ "built": "2026-12-18",
+ "built_from": [
+  "docs/state/c930/reports/tc_try1.md",
+  "docs/state/c930/reports/tc_try2.md",
+  "docs/state/c930/reports/tc_try3.md",
+  "docs/state/c930/reports/tc_try4.md",
+  "docs/state/c930/reports/tc_try5.md",
+  "docs/state/c950/company_faults_c945.json"
+ ],
+ "companies": [
+  {
+   "name": "PJM Interconnection, L.L.C.",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20260803-over-700-new-generation-projects-accepted-into-first-cycle-of-reformed-interconnection-process.pdf",
+     "https://services.pjm.com/annualreport2025/assets/PJM_2025_Financial-Report.pdf"
+    ],
+    "from": "docs/state/c930/reports/tc_try3.md",
+    "said": "| PJM Interconnection, L.L.C. | | Private |"
+   },
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "round: no try gives a round with a date",
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "tc_try2 a",
+     "says": "PJM's and MISO's status is Not stated."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try2 b",
+     "says": "PJM's and MISO's status is Not stated."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try3 b",
+     "says": "PJM is labelled Private; it is a nonstock, cost-recovered company."
+    }
+   ]
+  },
+  {
+   "name": "Midcontinent Independent System Operator, Inc. (MISO)",
+   "status": {
+    "value": "Nonprofit",
+    "pages": [
+     "https://www.utilitydive.com/news/ferc-miso-spp-fast-track-generator-eras/810343/",
+     "https://en.wikipedia.org/wiki/Midcontinent_Independent_System_Operator"
+    ],
+    "from": "docs/state/c930/reports/tc_try3.md",
+    "said": "| Midcontinent Independent System Operator, Inc. (MISO) | | Nonprofit |"
+   },
+   "owner": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "round": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "tc_try2 a",
+     "says": "PJM's and MISO's status is Not stated."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try2 b",
+     "says": "PJM's and MISO's status is Not stated."
+    }
+   ]
+  },
+  {
+   "name": "Southwest Power Pool, Inc. (SPP)",
+   "status": {
+    "value": "Nonprofit",
+    "pages": [
+     "https://www.spp.org/news-list/ferc-approves-spp-s-groundbreaking-transmission-planning-proposal/",
+     "https://www.spp.org/about-us/"
+    ],
+    "from": "docs/state/c930/reports/tc_try3.md",
+    "said": "| Southwest Power Pool, Inc. (SPP) | | Nonprofit |"
+   },
+   "owner": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "round": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Electric Reliability Council of Texas, Inc. (ERCOT)",
+   "status": {
+    "value": "Nonprofit",
+    "pages": [
+     "https://www.ercot.com/files/docs/2026/05/24/8-Interconnection-and-Grid-Analysis-Update.pdf",
+     "https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf",
+     "https://www.ercot.com/about"
+    ],
+    "from": "docs/state/c930/reports/tc_try3.md",
+    "said": "| Electric Reliability Council of Texas, Inc. (ERCOT) | | Nonprofit |"
+   },
+   "owner": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "round": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "California ISO",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: no try states it",
+    "round: no try states the status, so whether a round applies is not known",
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": []
+  },
+  {
+   "name": "Tapestry",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://x.company/projects/tapestry/",
+     "https://insidelines.pjm.com/first-gridadvance-summit-explores-applying-ai-to-the-rto/",
+     "https://www.datacenterdynamics.com/en/news/google-backed-tapestry-completes-deployment-of-hyperq-ai-platform-for-pjms-cycle-1-interconnection-review/"
+    ],
+    "from": "docs/state/c930/reports/tc_try5.md",
+    "said": "| Tapestry | | Subsidiary |"
+   },
+   "owner": {
+    "value": "Google LLC",
+    "pages": [
+     "https://x.company/projects/tapestry/",
+     "https://www.datacenterdynamics.com/en/news/google-backed-tapestry-completes-deployment-of-hyperq-ai-platform-for-pjms-cycle-1-interconnection-review/"
+    ],
+    "from": "docs/state/c930/reports/tc_try4.md",
+    "said": "X's moonshot for the electric grid (X is a division of Google LLC)"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "tc_try1 a",
+     "says": "Tapestry is called a Google-backed company; it is an Alphabet X project."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try1 b",
+     "says": "Tapestry's kind is wrong: an X (Alphabet) project, not a company."
+    }
+   ]
+  },
+  {
+   "name": "Grid United",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.linkedin.com/company/grid-united",
+     "https://www.energy.gov/articles/energy-department-announces-28-billion-loan-strengthen-grid-reliability-and-help-lower"
+    ],
+    "from": "docs/state/c930/reports/tc_try5.md",
+    "said": "| Grid United | | Private |"
+   },
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "round: no try gives a round with a date",
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "tc_try4 a",
+     "says": "GridUnity and Grid United have status Not stated though both are private."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try4 b",
+     "says": "GridUnity and Grid United have status Not stated though both are private."
+    },
+    {
+     "cell": "round",
+     "reader": "tc_try5 b",
+     "says": "John Arnold's commitment to Grid United is public but its round reads not disclosed."
+    }
+   ]
+  },
+  {
+   "name": "AEP Texas",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: tc_try4 says Subsidiary, and its reader writes: AEP Texas's ticker cell is blank though its parent is listed.",
+    "owner: tc_try4 names one, and its reader writes: AEP Texas's ticker cell is blank though its parent is listed.",
+    "round: no try states the status, so whether a round applies is not known"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "tc_try4 b",
+     "says": "AEP Texas's ticker cell is blank though its parent is listed."
+    }
+   ]
+  },
+  {
+   "name": "Pattern Energy",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://patternenergy.com/sunzia-comes-online/",
+     "https://patternenergy.com/pattern-energy-announces-closing-of-equity-investment-from-consortium-headed-by-apg-and-art/"
+    ],
+    "from": "docs/state/c930/reports/tc_try5.md",
+    "said": "| Pattern Energy | | Private |"
+   },
+   "owner": {
+    "value": "CPP Investments, a consortium headed by APG and Australian Retirement Trust (an owner since June 2025), and its management",
+    "pages": [
+     "https://patternenergy.com/sunzia-comes-online/",
+     "https://patternenergy.com/pattern-energy-announces-closing-of-equity-investment-from-consortium-headed-by-apg-and-art/"
+    ],
+    "from": "docs/state/c930/reports/tc_try5.md",
+    "said": "privately owned by CPP Investments, a consortium headed by APG and Australian Retirement Trust (an owner since June 2025), and its management"
+   },
+   "round": null,
+   "gaps": [
+    "round: no try gives a round with a date"
+   ],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "tc_try4 a",
+     "says": "Pattern Energy is wholly owned by CPP Investments, so no round applies."
+    },
+    {
+     "cell": "round",
+     "reader": "tc_try4 b",
+     "says": "Pattern Energy's latest round reads not disclosed where none applies."
+    }
+   ]
+  },
+  {
+   "name": "Avangrid",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: no try states it",
+    "round: no try states the status, so whether a round applies is not known",
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": []
+  },
+  {
+   "name": "Pearl Street Technologies",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.pearlstreettechnologies.com/"
+    ],
+    "from": "docs/state/c930/reports/tc_try5.md",
+    "said": "| Pearl Street Technologies | | Subsidiary |"
+   },
+   "owner": null,
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "tc_try2 b",
+     "says": "Enverus's March 2025 purchase of Pearl Street is not dated."
+    }
+   ]
+  },
+  {
+   "name": "ThinkLabs AI",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/thinklabs-ai-expands-leadership-bench-to-meet-ais-speed-to-power-challenge-302933946.html",
+     "https://betakit.com/thinklabs-secures-28-million-usd-series-a-to-help-power-grids-manage-data-centre-demand/"
+    ],
+    "from": "docs/state/c930/reports/tc_try5.md",
+    "said": "| ThinkLabs AI | | Private |"
+   },
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "round: tc_try5 gives one, and its reader writes: ThinkLabs AI's Series A omits GE Vernova and other returning investors.",
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "tc_try2 a",
+     "says": "ThinkLabs AI's origin as a GE Vernova spinout is not stated."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try2 b",
+     "says": "ThinkLabs AI's GE Vernova origin is not stated."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try3 a",
+     "says": "ThinkLabs AI's GE Vernova origin is not stated."
+    },
+    {
+     "cell": "round",
+     "reader": "tc_try4 a",
+     "says": "ThinkLabs AI's row omits Edison International and names Nvidia, not NVentures."
+    },
+    {
+     "cell": "round",
+     "reader": "tc_try5 a",
+     "says": "ThinkLabs AI's Series A omits GE Vernova and other returning investors."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try5 b",
+     "says": "Enverus's owners and ThinkLabs's GE Vernova origin are not described."
+    }
+   ]
+  },
+  {
+   "name": "Paces",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.paces.com/news/paces-raises-11-million-to-accelerate-clean-energy-development"
+    ],
+    "from": "docs/state/c930/reports/tc_try2.md",
+    "said": "| Paces | | Private |"
+   },
+   "owner": null,
+   "round": {
+    "value": "Series A, USD 11 million, July 2024, led by Navitas Capital",
+    "date": "2024-07-24",
+    "kind": "Series A",
+    "amount": "USD 11 million",
+    "class": "equity round",
+    "pages": [
+     "https://www.paces.com/news/paces-raises-11-million-to-accelerate-clean-energy-development"
+    ],
+    "from": "docs/state/c930/reports/tc_try2.md",
+    "said": "Series A, USD 11 million, July 2024, led by Navitas Capital"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "LineVision",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://linevisioninc.com/news/linevision-secures-capital-to-accelerate-global-deployment"
+    ],
+    "from": "docs/state/c930/reports/tc_try2.md",
+    "said": "| LineVision | | Private |"
+   },
+   "owner": null,
+   "round": {
+    "value": "Series D, up to USD 37.5 million, September 2026, led by Centaurus Capital and New System Ventures",
+    "date": "2026-09-17",
+    "kind": "Series D",
+    "amount": "up to USD 37.5 million",
+    "class": "equity round",
+    "pages": [
+     "https://linevisioninc.com/news/linevision-secures-capital-to-accelerate-global-deployment"
+    ],
+    "from": "docs/state/c930/reports/tc_try2.md",
+    "said": "Series D, up to USD 37.5 million, September 2026, led by Centaurus Capital and New System Ventures"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "California Independent System Operator Corporation (CAISO)",
+   "status": {
+    "value": "Nonprofit",
+    "pages": [
+     "https://www.ferc.gov/sites/default/files/2026-06/EL26-71-000.pdf",
+     "https://www.gridunity.com/resources",
+     "https://www.caiso.com/documents/audited-financial-report-2025.pdf"
+    ],
+    "from": "docs/state/c930/reports/tc_try3.md",
+    "said": "| California Independent System Operator Corporation (CAISO) | | Nonprofit |"
+   },
+   "owner": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "round": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "GridUnity",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.gridunity.com/resources/gridunity-is-named-clean-energy-company-of-the-year-by-the-alliance-for-climate-transition",
+     "https://www.linkedin.com/company/gridunity"
+    ],
+    "from": "docs/state/c930/reports/tc_try5.md",
+    "said": "| GridUnity | | Private |"
+   },
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "round: no try gives a round with a date",
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "tc_try3 a",
+     "says": "GridUnity, Enverus, Nira Energy and Electric Power Engineers have status Not stated."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try3 b",
+     "says": "GridUnity, Enverus, Nira Energy and Electric Power Engineers have status Not stated."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try4 a",
+     "says": "GridUnity and Grid United have status Not stated though both are private."
+    },
+    {
+     "cell": "round",
+     "reader": "tc_try4 a",
+     "says": "GridUnity's latest round reads not disclosed, dated by a 2024 federal grant."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try4 b",
+     "says": "GridUnity and Grid United have status Not stated though both are private."
+    }
+   ]
+  },
+  {
+   "name": "Enverus",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.enverus.com/about-enverus/",
+     "https://hf.com/blackstone-announces-agreement-to-acquire-enverus/",
+     "https://www.prnewswire.com/news-releases/undo-the-queue-enverus-acquires-pearl-street-technologies-to-solve-for-a-more-reliable-resilient-grid-302401156.html"
+    ],
+    "from": "docs/state/c930/reports/tc_try4.md",
+    "said": "| Enverus | | Private |"
+   },
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "round: no try gives a round with a date",
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "tc_try2 b",
+     "says": "Enverus's March 2025 purchase of Pearl Street is not dated."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try3 a",
+     "says": "GridUnity, Enverus, Nira Energy and Electric Power Engineers have status Not stated."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try3 a",
+     "says": "Enverus's private equity owners and Blackstone's agreed purchase are missing."
+    },
+    {
+     "cell": "round",
+     "reader": "tc_try3 a",
+     "says": "Enverus's latest round reads not disclosed instead of the Blackstone buyout."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try3 b",
+     "says": "GridUnity, Enverus, Nira Energy and Electric Power Engineers have status Not stated."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try4 a",
+     "says": "Whether Blackstone's purchase of Enverus closed is not said sixteen months later."
+    },
+    {
+     "cell": "round",
+     "reader": "tc_try4 a",
+     "says": "Enverus's buyout by Blackstone is treated as an undisclosed round."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try4 b",
+     "says": "Whether Blackstone's purchase of Enverus closed is not said."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try5 b",
+     "says": "Enverus's owners and ThinkLabs's GE Vernova origin are not described."
+    }
+   ]
+  },
+  {
+   "name": "Nira Energy",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.niraenergy.com/company",
+     "https://energizecap.com/insights/why-we-invested-in-nira-energy"
+    ],
+    "from": "docs/state/c930/reports/tc_try5.md",
+    "said": "| Nira Energy | | Private |"
+   },
+   "owner": null,
+   "round": {
+    "value": "strategic growth investment, May 2025, led by Energize Capital",
+    "date": "2025-05",
+    "kind": "strategic growth investment",
+    "amount": "not disclosed",
+    "class": "equity round",
+    "pages": [
+     "https://www.niraenergy.com/company",
+     "https://energizecap.com/insights/why-we-invested-in-nira-energy"
+    ],
+    "from": "docs/state/c930/reports/tc_try5.md",
+    "said": "strategic growth investment, May 2025, led by Energize Capital"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "tc_try3 a",
+     "says": "GridUnity, Enverus, Nira Energy and Electric Power Engineers have status Not stated."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try3 b",
+     "says": "GridUnity, Enverus, Nira Energy and Electric Power Engineers have status Not stated."
+    }
+   ]
+  },
+  {
+   "name": "Electric Power Engineers",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://epeconsulting.com/epe-intelligence/news/electric-power-engineers-receives-strategic-growth-investment-from-berkshire-partners",
+     "https://epeconsulting.com/solutions"
+    ],
+    "from": "docs/state/c930/reports/tc_try5.md",
+    "said": "| Electric Power Engineers | | Private |"
+   },
+   "owner": null,
+   "round": {
+    "value": "strategic growth investment, January 2025, from Berkshire Partners",
+    "date": "2025-01",
+    "kind": "strategic growth investment",
+    "amount": "not disclosed",
+    "class": "equity round",
+    "pages": [
+     "https://epeconsulting.com/epe-intelligence/news/electric-power-engineers-receives-strategic-growth-investment-from-berkshire-partners",
+     "https://epeconsulting.com/solutions"
+    ],
+    "from": "docs/state/c930/reports/tc_try5.md",
+    "said": "strategic growth investment, January 2025, from Berkshire Partners"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "tc_try3 a",
+     "says": "GridUnity, Enverus, Nira Energy and Electric Power Engineers have status Not stated."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try3 b",
+     "says": "GridUnity, Enverus, Nira Energy and Electric Power Engineers have status Not stated."
+    },
+    {
+     "cell": "round",
+     "reader": "tc_try3 b",
+     "says": "Electric Power Engineers' Berkshire Partners investment is public but given as not disclosed."
+    }
+   ]
+  }
+ ],
+ "plants": [],
+ "gaps": [
+  "PJM Interconnection, L.L.C.: round: no try gives a round with a date",
+  "PJM Interconnection, L.L.C.: owner: no try's row names the owner in a form the list reads",
+  "California ISO: status: no try states it",
+  "California ISO: round: no try states the status, so whether a round applies is not known",
+  "California ISO: owner: no try's row names the owner in a form the list reads",
+  "Grid United: round: no try gives a round with a date",
+  "Grid United: owner: no try's row names the owner in a form the list reads",
+  "AEP Texas: status: tc_try4 says Subsidiary, and its reader writes: AEP Texas's ticker cell is blank though its parent is listed.",
+  "AEP Texas: owner: tc_try4 names one, and its reader writes: AEP Texas's ticker cell is blank though its parent is listed.",
+  "AEP Texas: round: no try states the status, so whether a round applies is not known",
+  "Pattern Energy: round: no try gives a round with a date",
+  "Avangrid: status: no try states it",
+  "Avangrid: round: no try states the status, so whether a round applies is not known",
+  "Avangrid: owner: no try's row names the owner in a form the list reads",
+  "Pearl Street Technologies: owner: no try's row names the owner in a form the list reads",
+  "ThinkLabs AI: round: tc_try5 gives one, and its reader writes: ThinkLabs AI's Series A omits GE Vernova and other returning investors.",
+  "ThinkLabs AI: owner: no try's row names the owner in a form the list reads",
+  "GridUnity: round: no try gives a round with a date",
+  "GridUnity: owner: no try's row names the owner in a form the list reads",
+  "Enverus: round: no try gives a round with a date",
+  "Enverus: owner: no try's row names the owner in a form the list reads",
+  "missing company (a reader's lead): Incumbent study-software makers are missing from the companies. (tc_try5 a)",
+  "missing company (a reader's lead): Siemens, PowerGEM and Paces are missing. (tc_try5 b)"
+ ]
+}

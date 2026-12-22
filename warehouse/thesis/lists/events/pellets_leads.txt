@@ -1,0 +1,22 @@
+# US wood pellet production for export: the year list's gaps, as leads for the events stage (events.py --leads-file). Built 2026-12-18 by chain 950.
+# A lead is not a fact: an event joins the store only from a page the stage reads.
+What became, by today, of this event of 2026-02-26: Drax said future demand from Drax Power Station is covered by its US Pellet Production business, as it took a GBP 337 million impairment on its Canadian pellet business and its paused Longview pellet project. | Drax 2026 latest
+A primary page for this event of 2026-03-04, which a held report tells from a page the stage does not count as primary: The UK National Contact Point for the Guidelines for Multinational Enterprises of the Organisation for Economic Co-operation and Development added to its page on a group of NGOs' complaint about Drax Group PLC a procedural review that upheld breaches in its handling and recommended the complaint be remitted for reconsideration.
+A primary page for this event of 2026-07-09, which a held report tells from a page the stage does not count as primary: Lynemouth Power Station: signature of low-carbon dispatchable Contract for Difference (LCD CfD) - summary (Department for Energy Security and Net Zero): requires all Lynemouth biomass sustainably sourced and caps its subsidised load factor at 27%.
+A primary page for this event of 2025-12-19, which a held report tells from a page the stage does not count as primary: Second EUDR amendment (European Union): postponed the deforestation rules' start and changed due diligence for sellers of wood and other commodities.
+The twelve months hold only Drax events
+Ofgem's December 2026 audit of Drax is missing
+Drax's Canadian review and closure are missing
+Drax calling biomass a smaller part of the group is left out
+Lynemouth's contract is missing from the twelve months
+Enviva's Epes plant opening is missing from its row
+The EUDR start is missing from the twelve months
+EU's EUDR simplification review is missing
+Export price chart is four months old, and its title reverses on EIA's newest month
+Plant count title, down slightly, fails on the latest month
+Drax's segment change is missing though in source S114
+Drax's paused Longview project is barely told
+EU's EUDR simplification review is missing
+Export price is stale; EIA's September 2026 figure reverses the title
+EUDR risk rests on an outdated Enviva filing
+Enviva's 2023 output and customers stand in for 2026

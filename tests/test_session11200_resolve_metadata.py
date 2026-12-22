@@ -82,5 +82,62 @@ class TheResolver(unittest.TestCase):
         self.g("rebase", "--abort")
 
 
+class TheBuilds(TheResolver):
+    """Session 30001 (chain 970): the page files both daily runs build, taken whole from the later build."""
+
+    def board(self, stamp, extra=()):
+        for p in ("site/public/board/s", "site/data/datacenter"):
+            os.makedirs(os.path.join(self.d, p), exist_ok=True)
+        self.write("site/data/board.json", '{"built":"%s"}\n' % stamp)
+        self.write("site/public/board/s/a.json", '{"a":"%s"}\n' % stamp)
+        for name in extra:
+            self.write(f"site/public/board/s/{name}.json", '{"x":"%s"}\n' % stamp)
+
+    def center(self, stamp, rules):
+        self.write("site/data/datacenter/index.json", '{"built":"%s"}\n' % stamp)
+        self.write("site/data/datacenter/ercot_2026.json", '{"built":"%s"}\n' % stamp)
+        self.write("site/data/datacenter/rules.json", rules + "\n")
+
+    def stopped(self, board, center, how="rebase"):
+        """main's build of the 19th against the data machine's stamps; stopped as the night's commit stops."""
+        self.board("2026-12-18T00:00:00Z")
+        self.center("2026-12-18T00:00:00Z", "one\ntwo\nthree")
+        self.g("add", "-A")
+        self.g("commit", "-qm", "both")
+        self.g("checkout", "-q", "-b", "dm")
+        self.board(board, ["only_dm"])
+        self.center(center, "one\ntwo\nthree")
+        self.g("add", "-A")
+        self.g("commit", "-qm", "data machine")
+        self.g("checkout", "-q", "main")
+        self.board("2026-12-19T00:00:00Z", ["only_main"])
+        self.center("2026-12-19T00:00:00Z", "one\ntwo\nTHREE")
+        self.g("add", "-A")
+        self.g("commit", "-qm", "GitHub")
+        self.g("checkout", "-q", "dm")
+        self.assertNotEqual(self.g(*(["rebase", "main"] if how == "rebase" else ["merge", "-q", "--no-edit", "main"]), check=False).returncode, 0)
+        return self.resolver()
+
+    def test_each_build_whole_from_its_later_side(self):
+        for how in ("rebase", "merge"):
+            with self.subTest(how):
+                self.tearDown()
+                self.setUp()
+                r = self.stopped("2026-12-18T09:00:00Z", "2026-12-20T00:00:00Z", how)
+                self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+                self.assertEqual(self.g("diff", "--name-only", "--diff-filter=U").stdout, "")
+                self.assertIn("2026-12-19", self.read("site/data/board.json"))          # main built the board later
+                self.assertIn("2026-12-19", self.read("site/public/board/s/a.json"))
+                self.assertTrue(os.path.exists(os.path.join(self.d, "site/public/board/s/only_main.json")))
+                self.assertFalse(os.path.exists(os.path.join(self.d, "site/public/board/s/only_dm.json")))   # no file of the other build
+                self.assertIn("2026-12-20", self.read("site/data/datacenter/ercot_2026.json"))              # the data machine, the years
+                self.assertIn("THREE", self.read("site/data/datacenter/rules.json"))    # a landing's file in the same folder stays
+
+    def test_a_build_without_a_stamp_is_left(self):
+        r = self.stopped("no stamp", "2026-12-20T00:00:00Z")
+        self.assertNotEqual(r.returncode, 0)
+        self.g("rebase", "--abort")
+
+
 if __name__ == "__main__":
     unittest.main()

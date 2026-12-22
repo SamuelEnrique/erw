@@ -42,11 +42,11 @@ class TestTheRegisterScript(unittest.TestCase):
         self.assertIn("-Force", self.code.split("Register-ScheduledTask", 1)[1].splitlines()[0])
 
     def test_it_runs_the_documented_command_under_the_lock(self):
-        for part in ("warehouse/lock.py run --task 'data machine daily' --wait 60 -- bash warehouse/run_data_machine.sh",
+        for part in ("warehouse/lock.py run --task 'data machine daily' --wait 240 -- bash warehouse/run_data_machine.sh",
                      ">> runs/data_machine_daily.out 2>&1", ".venv/Scripts/python.exe"):
             self.assertIn(part, self.code)
         self.assertTrue(os.path.exists(RUN))
-        self.assertIn("warehouse/lock.py run --task \"data machine daily\" --wait 60 -- bash warehouse/run_data_machine.sh", read(RUN))
+        self.assertIn("warehouse/lock.py run --task \"data machine daily\" --wait 240 -- bash warehouse/run_data_machine.sh", read(RUN))
 
     def test_a_push_that_needs_a_sign_in_cannot_wait_under_the_lock(self):
         self.assertIn("GCM_INTERACTIVE=never GIT_TERMINAL_PROMPT=0 .venv/Scripts/python.exe warehouse/lock.py run", self.code)
@@ -82,7 +82,7 @@ class TestTheRegisterScript(unittest.TestCase):
         for word in ("-AtStartup", "S4U", "Highest", "-StartWhenAvailable", "-WakeToRun"):
             self.assertNotIn(word, self.code)
         self.assertIn("-MultipleInstances IgnoreNew", self.code)
-        self.assertIn("-ExecutionTimeLimit (New-TimeSpan -Hours 6)", self.code)
+        self.assertIn("-ExecutionTimeLimit (New-TimeSpan -Hours 20)", self.code)
 
     def test_a_dry_run_on_a_machine_whose_role_is_code_registers_nothing(self):
         if os.name != "nt" or not shutil.which("powershell") or not os.path.exists(BASH):

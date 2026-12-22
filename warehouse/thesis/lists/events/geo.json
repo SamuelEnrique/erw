@@ -1,0 +1,1053 @@
+{
+ "version": 1,
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "built": "2026-12-18",
+ "built_from": [
+  "docs/state/c930/reports/geo_try1.md",
+  "docs/state/c930/reports/geo_try2.md",
+  "docs/state/c930/reports/geo_try3.md",
+  "docs/state/c930/reports/geo_try4.md",
+  "docs/state/c930/reports/geo_try5.md",
+  "docs/state/c950/event_faults_c945.json"
+ ],
+ "events": [
+  {
+   "date": "2026-12-08",
+   "what": "Ormat Technologies priced an upsized offering of 7,117,438 shares at USD 84.30, with estimated net proceeds of approximately USD 592.9 million.",
+   "kind": "private round or project finance",
+   "rank": 3,
+   "parties": "Ormat Technologies",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1296445/000121390026128164/ea0315026-8k_ormat.htm",
+     "title": "Form 8-K of Ormat Technologies, Inc., 8 December 2026 (the page has no title)",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try3.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "SEC filing"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1296445/000121390026128164/ea031502601ex99-2.htm",
+     "title": "Ormat Announces Pricing of upsized Public Offering of Common Stock (Exhibit 99.2; the page has no title)",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try3.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "SEC filing"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/geo_try3.md",
+   "said": "Ormat Technologies priced an upsized offering of 7,117,438 shares at USD 84.30, with estimated net proceeds of approximately USD 592.9 million.",
+   "told_in": [
+    "docs/state/c930/reports/geo_try3.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "priced"
+   }
+  },
+  {
+   "date": "2026-11",
+   "what": "The Bureau of Land Management held seven geothermal lease sales, in Idaho (16 December 2025), New Mexico (June 2026), Utah and Oregon (August 2026), Nevada (20 October 2026), California (27 October 2026) and Idaho again (November 2026), for receipts of estimate: USD 60.2 million (USD 1,311,996 + 16,581,926 + 24,706,280 + 1.1 million + 4.83 million + 3.7 million + 7,924,129, Oregon's \"more than\" and California's \"about\" taken at their figures), Utah's USD 24,706,280 the largest.",
+   "kind": "other",
+   "rank": 3,
+   "parties": "Bureau of Land Management",
+   "sources": [
+    {
+     "url": "https://www.blm.gov/press-release/blm-hold-december-2025-geothermal-lease-sale-idaho",
+     "title": "BLM to hold December 2025 geothermal lease sale in Idaho",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    },
+    {
+     "url": "https://www.blm.gov/press-release/blm-geothermal-lease-sales-idaho-net-over-13-million",
+     "title": "BLM geothermal lease sales in Idaho net over $1.3 million",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    },
+    {
+     "url": "https://www.blm.gov/press-release/blm-geothermal-lease-sale-new-mexico-nets-over-165-million",
+     "title": "BLM Geothermal Lease Sale in New Mexico Nets Over $16.5 Million",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    },
+    {
+     "url": "https://www.blm.gov/press-release/blms-third-quarter-oil-gas-and-geothermal-sales-generate-nearly-400-million-revenue",
+     "title": "BLM’s Third Quarter Oil, Gas and Geothermal Sales Generate Nearly $400 Million in Revenue",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    },
+    {
+     "url": "https://www.blm.gov/announcement/blm-hold-october-2026-geothermal-lease-sale-nevada",
+     "title": "BLM to Hold October 2026 Geothermal Lease Sale in Nevada",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    },
+    {
+     "url": "https://www.blm.gov/press-release/blm-geothermal-lease-sales-nevada-net-over-4-million",
+     "title": "BLM Geothermal Lease Sales in Nevada Net Over $4 Million",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    },
+    {
+     "url": "https://www.blm.gov/press-release/blm-strengthens-us-energy-security-successful-california-geothermal-lease-sale",
+     "title": "BLM Strengthens U.S. Energy Security with Successful California Geothermal Lease Sale",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    },
+    {
+     "url": "https://www.blm.gov/press-release/blm-idaho-geothermal-lease-sale-nets-nearly-8-million",
+     "title": "BLM Idaho Geothermal Lease Sale Nets Nearly $8 Million",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/geo_try5.md",
+   "said": "The Bureau of Land Management held seven geothermal lease sales, in Idaho (16 December 2025), New Mexico (June 2026), Utah and Oregon (August 2026), Nevada (20 October 2026), California (27 October 2026) and Idaho again (November 2026), for receipts of estimate: USD 60.2 million (USD 1,311,996 + 16,581,926 + 24,706,280 + 1.1 million + 4.83 million + 3.7 million + 7,924,129, Oregon's \"more than\" and California's \"about\" taken at their figures), Utah's USD 24,706,280 the largest.",
+   "told_in": [
+    "docs/state/c930/reports/geo_try5.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "held"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "what": "Ormat Technologies agreed to acquire from affiliates of Atlantica Sustainable Infrastructure plc the Coso geothermal power complex in California, with an average net generating output of 105 MW in 2025, together with two energy storage projects and geothermal leases with the potential to support up to 470 MW of enhanced geothermal systems, for an aggregate base purchase price of USD 340 million: USD 265 million in cash payable at closing and three deferred annual payments of USD 25 million each, beginning on the first anniversary of closing, plus contingent payments of USD 200,000 per MW of enhanced geothermal capacity installed on the acquired leases if developed by the end of 2035; the acquisition is expected to close toward the end of the first quarter of 2027, subject to closing conditions including required regulatory and third-party approvals.",
+   "kind": "acquisition or merger",
+   "rank": 3,
+   "parties": "Ormat Technologies; Atlantica",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1296445/000143774926038675/ex_1053597.htm",
+     "title": "ORMAT TECHNOLOGIES ANNOUNCES AGREEMENT TO ACQUIRE COSO GEOTHERMAL COMPLEX AND ENERGY STORAGE PROJECTS FROM ATLANTICA FOR $340 MILLION",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try4.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "SEC filing"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/geo_try4.md",
+   "said": "Ormat Technologies agreed to acquire from affiliates of Atlantica Sustainable Infrastructure plc the Coso geothermal power complex in California, with an average net generating output of 105 MW in 2025, together with two energy storage projects and geothermal leases with the potential to support up to 470 MW of enhanced geothermal systems, for an aggregate base purchase price of USD 340 million: USD 265 million in cash payable at closing and three deferred annual payments of USD 25 million each, beginning on the first anniversary of closing, plus contingent payments of USD 200,000 per MW of enhanced geothermal capacity installed on the acquired leases if developed by the end of 2035; the acquisition is expected to close toward the end of the first quarter of 2027, subject to closing conditions including required regulatory and third-party approvals.",
+   "told_in": [
+    "docs/state/c930/reports/geo_try4.md",
+    "docs/state/c930/reports/geo_try2.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "acquired"
+   }
+  },
+  {
+   "date": "2026-11-17",
+   "what": "Quaise Energy agreed to supply Google with 50 MW from Project Obsidian in central Oregon, beginning as early as 2030, for Google's datacenter operations in The Dalles.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 3,
+   "parties": "Quaise Energy; Google",
+   "sources": [
+    {
+     "url": "https://www.quaise.com/news/quaise-energy-signs-50-mw-geothermal-power-purchase-agreement-with-google",
+     "title": "Quaise Energy Signs 50 MW Geothermal Power Purchase Agreement with Google",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "company release"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/geo_try5.md",
+   "said": "Quaise Energy agreed to supply Google with 50 MW from Project Obsidian in central Oregon, beginning as early as 2030, for Google's datacenter operations in The Dalles.",
+   "told_in": [
+    "docs/state/c930/reports/geo_try5.md",
+    "docs/state/c930/reports/geo_try3.md",
+    "docs/state/c930/reports/geo_try2.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "agreed"
+   }
+  },
+  {
+   "date": "2026-11-17",
+   "what": "BLM Idaho Geothermal Lease Sale Nets Nearly USD 8 Million (Bureau of Land Management): accepted winning bids on 23 geothermal lease parcels covering nearly 71,411 acres in Idaho.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 3,
+   "parties": "Bureau of Land Management",
+   "sources": [
+    {
+     "url": "https://www.blm.gov/press-release/blm-idaho-geothermal-lease-sale-nets-nearly-8-million",
+     "title": "BLM Idaho Geothermal Lease Sale Nets Nearly USD 8 Million",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try4.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": true,
+   "from": "docs/state/c930/reports/geo_try4.md",
+   "said": "2026-11-17 Bureau of Land Management: BLM Idaho Geothermal Lease Sale Nets Nearly USD 8 Million | why: accepted winning bids on 23 geothermal lease parcels covering nearly 71,411 acres in Idaho",
+   "told_in": [
+    "docs/state/c930/reports/geo_try4.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "accepted"
+   }
+  },
+  {
+   "date": "2026-11-12",
+   "what": "ARPA-E selected eight SUPERHOT projects for up to a combined USD 30 million, and on 3 December 2026 Sage Geosystems announced its selection for an ARPA-E project to advance superhot geothermal energy.",
+   "kind": "loan, guarantee, award or programme",
+   "rank": 3,
+   "parties": "ARPA-E; Sage Geosystems",
+   "sources": [
+    {
+     "url": "https://arpa-e.energy.gov/news-and-events/news-and-insights/does-arpa-e-announces-30-million-advance-superhot-geothermal-baseload-power",
+     "title": "DOE's ARPA-E Announces Up to $30 Million to Advance Superhot Geothermal Baseload Power",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try3.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    },
+    {
+     "url": "https://arpa-e.energy.gov/sites/default/files/2026-11/SUPERHOT_Project_Descriptions_v2.pdf",
+     "title": "SUPERHOT Project Descriptions",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try3.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    },
+    {
+     "url": "https://www.sagegeosystems.com/",
+     "title": "Sage Geosystems",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try3.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "company release"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/geo_try3.md",
+   "said": "ARPA-E selected eight SUPERHOT projects for up to a combined USD 30 million, and on 3 December 2026 Sage Geosystems announced its selection for an ARPA-E project to advance superhot geothermal energy.",
+   "told_in": [
+    "docs/state/c930/reports/geo_try3.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "selected"
+   }
+  },
+  {
+   "date": "2026-10-28",
+   "what": "BLM Strengthens U.S. Energy Security with Successful California Geothermal Lease Sale (Bureau of Land Management): accepted winning bids on 16 parcels in California from the 27 October geothermal lease sale.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 3,
+   "parties": "Bureau of Land Management",
+   "sources": [
+    {
+     "url": "https://www.blm.gov/press-release/blm-strengthens-us-energy-security-successful-california-geothermal-lease-sale",
+     "title": "BLM Strengthens U.S. Energy Security with Successful California Geothermal Lease Sale",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try4.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": true,
+   "from": "docs/state/c930/reports/geo_try4.md",
+   "said": "2026-10-28 Bureau of Land Management: BLM Strengthens U.S. Energy Security with Successful California Geothermal Lease Sale | why: accepted winning bids on 16 parcels in California from the 27 October geothermal lease sale",
+   "told_in": [
+    "docs/state/c930/reports/geo_try4.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "accepted"
+   }
+  },
+  {
+   "date": "2026-10-20",
+   "what": "The Bureau of Land Management's Nevada geothermal lease sale took USD 4.83 million in total receipts, and Ormat Nevada Inc. is among the bidders its bidding results name.",
+   "kind": "other",
+   "rank": 3,
+   "parties": "Bureau of Land Management; Ormat Technologies",
+   "sources": [
+    {
+     "url": "https://www.blm.gov/press-release/blm-geothermal-lease-sales-nevada-net-over-4-million",
+     "title": "BLM Geothermal Lease Sales in Nevada Net Over $4 Million | Bureau of Land Management",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try4.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    },
+    {
+     "url": "https://www.blm.gov/sites/default/files/docs/2026-10/GEONV-2026-Q4-%20Bidding%20Results.pdf",
+     "title": "GEONV-2026-Q4- Bidding Results (BLM Nevada, Federal Geothermal Lease Sale, October 20, 2026)",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try4.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": true,
+   "from": "docs/state/c930/reports/geo_try4.md",
+   "said": "The Bureau of Land Management's Nevada geothermal lease sale took USD 4.83 million in total receipts, and Ormat Nevada Inc. is among the bidders its bidding results name.",
+   "told_in": [
+    "docs/state/c930/reports/geo_try4.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "took"
+   }
+  },
+  {
+   "date": "2026-09-30",
+   "what": "Fervo Energy declared commercial operation of the first 33 MW GeoBlock at Cape Station, Utah, after synchronizing it to the grid on 24 September 2026.",
+   "kind": "construction, first operation or restart step",
+   "rank": 3,
+   "parties": "Fervo Energy",
+   "sources": [
+    {
+     "url": "https://fervoenergy.com/fervo-energy-declares-commercial-operation-at-cape-station-ahead-of-schedule-leading-the-race-for-next-generation-geothermal-energy/",
+     "title": "Fervo Energy Declares Commercial Operation at Cape Station Ahead of Schedule, Leading the Race for Next-Generation Geothermal Energy",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "company release"
+    },
+    {
+     "url": "https://fervoenergy.com/fervo-energy-reports-third-quarter-2026-results/",
+     "title": "Fervo Energy Reports Third Quarter 2026 Results",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try4.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "company release"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026064103/exhibit991pressrelease10126.htm",
+     "title": "Exhibit 99.1 Press Release 10.1.26 (Fervo Energy Declares Commercial Operation at Cape Station Ahead of Schedule, Leading the Race for Next Generation Geothermal Energy)",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try3.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "SEC filing"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/geo_try5.md",
+   "said": "Fervo Energy declared commercial operation of the first 33 MW GeoBlock at Cape Station, Utah, after synchronizing it to the grid on 24 September 2026.",
+   "told_in": [
+    "docs/state/c930/reports/geo_try5.md",
+    "docs/state/c930/reports/geo_try4.md",
+    "docs/state/c930/reports/geo_try3.md",
+    "docs/state/c930/reports/geo_try2.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "declared"
+   }
+  },
+  {
+   "date": "2026-09-21",
+   "what": "The Department of Energy chose 21 projects for award negotiations, 5 field tests of enhanced geothermal systems (by Fervo Energy Company, Zanskar Geothermal and Minerals, AlterG Resources, the University of Utah and Quaise Energy) and 16 exploration drilling projects, with up to USD 99 million for the first budget period.",
+   "kind": "loan, guarantee, award or programme",
+   "rank": 3,
+   "parties": "Fervo Energy; Quaise Energy; Zanskar; University of Utah",
+   "sources": [
+    {
+     "url": "https://www.energy.gov/hgeo/geothermal/articles/21-projects-selected-advance-egs-field-tests-and-exploration-drilling",
+     "title": "21 Projects Selected to Advance EGS Field Tests and Exploration Drilling",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    },
+    {
+     "url": "https://www.energy.gov/hgeo/geothermal/pilots-and-demonstrations-next-generation-field-tests-and-drilling-new-resources",
+     "title": "Pilots and Demonstrations: Next-Generation Field Tests and Drilling for New Resources",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    },
+    {
+     "url": "https://www.energy.gov/articles/energy-department-announces-99-million-21-projects-advance-us-geothermal-energy",
+     "title": "Energy Department Announces $99 Million for 21 Projects to Advance U.S. Geothermal Energy Development | Department of Energy",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try3.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": true,
+   "from": "docs/state/c930/reports/geo_try5.md",
+   "said": "The Department of Energy chose 21 projects for award negotiations, 5 field tests of enhanced geothermal systems (by Fervo Energy Company, Zanskar Geothermal and Minerals, AlterG Resources, the University of Utah and Quaise Energy) and 16 exploration drilling projects, with up to USD 99 million for the first budget period.",
+   "told_in": [
+    "docs/state/c930/reports/geo_try5.md",
+    "docs/state/c930/reports/geo_try2.md",
+    "docs/state/c930/reports/geo_try3.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "chose"
+   }
+  },
+  {
+   "date": "2026-09-17",
+   "what": "Mazama Energy raised USD 135 million in an oversubscribed Series B to drill wells in superhot rock.",
+   "kind": "private round or project finance",
+   "rank": 3,
+   "parties": "Mazama Energy",
+   "sources": [
+    {
+     "url": "https://techcrunch.com/2026/09/17/khosla-backed-mazama-energy-just-raised-135m-to-drill-deeper-into-super-hot-rock-geothermal/",
+     "title": "Khosla-backed Mazama Energy just raised $135M to drill deeper into superhot-rock geothermal",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/geo_try5.md",
+   "said": "Mazama Energy raised USD 135 million in an oversubscribed Series B to drill wells in superhot rock.",
+   "told_in": [
+    "docs/state/c930/reports/geo_try5.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "raised"
+   }
+  },
+  {
+   "date": "2026-09-01",
+   "what": "Fervo Energy and Google signed a 396 MW power purchase agreement for an enhanced geothermal GeoCluster at Cape Station, expected online in 2028.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 3,
+   "parties": "Fervo Energy and Google",
+   "sources": [
+    {
+     "url": "https://fervoenergy.com/fervo-energy-and-google-sign-396-mw-ppa/",
+     "title": "Fervo Energy and Google Sign 396 MW PPA",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "company release"
+    },
+    {
+     "url": "https://fervoenergy.com/fervo-energy-reports-third-quarter-2026-results/",
+     "title": "Fervo Energy Reports Third Quarter 2026 Results",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try4.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "company release"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026059707/exhibit991pressrelease9126.htm",
+     "title": "Exhibit 99.1 Press Release 9.1.26 (Fervo Energy and Google Sign 396 MW PPA)",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try3.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "SEC filing"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026071911/exhibit991earningsrelease1.htm",
+     "title": "Fervo Energy Reports Third Quarter 2026 Results (Form 8-K exhibit 99.1, 9 November 2026)",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try2.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "SEC filing"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/geo_try5.md",
+   "said": "Fervo Energy and Google signed a 396 MW power purchase agreement for an enhanced geothermal GeoCluster at Cape Station, expected online in 2028.",
+   "told_in": [
+    "docs/state/c930/reports/geo_try5.md",
+    "docs/state/c930/reports/geo_try4.md",
+    "docs/state/c930/reports/geo_try3.md",
+    "docs/state/c930/reports/geo_try2.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "signed"
+   }
+  },
+  {
+   "date": "2026-08-27",
+   "what": "Quaise Energy closed its Series B at USD 180 million, which brings its total funding to USD 280 million.",
+   "kind": "private round or project finance",
+   "rank": 3,
+   "parties": "Quaise Energy",
+   "sources": [
+    {
+     "url": "https://www.quaise.com/news/quaise-energy-closes-180-million-series-b-with-35-million-investment-by-nabors-industries",
+     "title": "Quaise Energy Closes $180 Million Series B with $35 Million Investment from Nabors Industries and Strategic Framework to Build World's First Superhot Geothermal Power Plant",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "company release"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/geo_try5.md",
+   "said": "Quaise Energy closed its Series B at USD 180 million, which brings its total funding to USD 280 million.",
+   "told_in": [
+    "docs/state/c930/reports/geo_try5.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "closed"
+   }
+  },
+  {
+   "date": "2026-08-19",
+   "what": "Utah's geothermal lease sale took USD 24,706,280 in total receipts, the second largest lease sale in total dollars in the Bureau of Land Management's history, and set the bureau's records for the highest parcel bid, USD 4,168,725, and the highest per-acre bid, USD 1,207.",
+   "kind": "record or published count",
+   "rank": 3,
+   "parties": "",
+   "sources": [
+    {
+     "url": "https://www.doi.gov/pressreleases/record-24m-winning-bids-utah-geothermal-leases",
+     "title": "Record $24M in Winning Bids for Utah Geothermal Leases | U.S. Department of the Interior",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try4.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": true,
+   "from": "docs/state/c930/reports/geo_try4.md",
+   "said": "Utah's geothermal lease sale took USD 24,706,280 in total receipts, the second largest lease sale in total dollars in the Bureau of Land Management's history, and set the bureau's records for the highest parcel bid, USD 4,168,725, and the highest per-acre bid, USD 1,207.",
+   "told_in": [
+    "docs/state/c930/reports/geo_try4.md",
+    "docs/state/c930/reports/geo_try2.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "set the"
+   }
+  },
+  {
+   "date": "2026-06-16",
+   "what": "New Mexico's geothermal lease sale took USD 16,581,926 in total receipts.",
+   "kind": "other",
+   "rank": 3,
+   "parties": "",
+   "sources": [
+    {
+     "url": "https://www.blm.gov/press-release/blm-geothermal-lease-sale-new-mexico-nets-over-165-million",
+     "title": "BLM Geothermal Lease Sale in New Mexico Nets Over $16.5 Million | Bureau of Land Management",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try4.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": true,
+   "from": "docs/state/c930/reports/geo_try4.md",
+   "said": "New Mexico's geothermal lease sale took USD 16,581,926 in total receipts.",
+   "told_in": [
+    "docs/state/c930/reports/geo_try4.md",
+    "docs/state/c930/reports/geo_try2.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "took"
+   }
+  },
+  {
+   "date": "2026-06-01",
+   "what": "Credit for Renewable Electricity Production and Publication of Inflation Adjustment Factor and Reference Price for Calendar Year 2026 (Internal Revenue Service, Department of the Treasury): Sets 2026 inflation factor at 2.0570; section 45(b)(1) phaseout does not apply to geothermal electricity.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 3,
+   "parties": "Internal Revenue Service, Department of the Treasury",
+   "sources": [
+    {
+     "url": "https://www.federalregister.gov/documents/2026/06/01/2026-10906/credit-for-renewable-electricity-production-and-publication-of-inflation-adjustment-factor-and",
+     "title": "Credit for Renewable Electricity Production and Publication of Inflation Adjustment Factor and Reference Price for Calendar Year 2026",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try3.md; its passage is not held here",
+     "retrieved": "",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": true,
+   "from": "docs/state/c930/reports/geo_try3.md",
+   "said": "2026-06-01 Internal Revenue Service, Department of the Treasury: Credit for Renewable Electricity Production and Publication of Inflation Adjustment Factor and Reference Price for Calendar Year 2026 | why: Sets 2026 inflation factor at 2.0570; section 45(b)(1) phaseout does not apply to geothermal electricity",
+   "told_in": [
+    "docs/state/c930/reports/geo_try3.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "Credit"
+   }
+  },
+  {
+   "date": "2026-05-12",
+   "what": "Fervo Energy priced its upsized initial public offering of 70,000,000 Class A shares at USD 27.00 a share, and its shares began trading on Nasdaq as FRVO on 13 May 2026.",
+   "kind": "listing or filing to list",
+   "rank": 3,
+   "parties": "Fervo Energy",
+   "sources": [
+    {
+     "url": "https://fervoenergy.com/fervo-energy-announces-pricing-of-its-upsized-initial-public-offering/",
+     "title": "Fervo Energy Announces Pricing of its Upsized Initial Public Offering - Fervo Energy",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "company release"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026035311/fervo-8xkmay2026.htm",
+     "title": "Document (Fervo Energy, Form 8-K of May 2026)",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try3.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "SEC filing"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+     "title": "Fervo Energy - 424(b)(4)",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try3.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "SEC filing"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/geo_try5.md",
+   "said": "Fervo Energy priced its upsized initial public offering of 70,000,000 Class A shares at USD 27.00 a share, and its shares began trading on Nasdaq as FRVO on 13 May 2026.",
+   "told_in": [
+    "docs/state/c930/reports/geo_try5.md",
+    "docs/state/c930/reports/geo_try3.md",
+    "docs/state/c930/reports/geo_try2.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "priced"
+   }
+  },
+  {
+   "date": "2026-04-28",
+   "what": "National Environmental Policy Act Implementing Procedures for the Bureau of Land Management (Department of the Interior): Adds a Bureau of Land Management categorical exclusion for geothermal exploration disturbing at most 10 acres.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 3,
+   "parties": "Department of the Interior",
+   "sources": [
+    {
+     "url": "https://www.federalregister.gov/documents/2026/04/28/2026-08235/national-environmental-policy-act-implementing-procedures-for-the-bureau-of-land-management",
+     "title": "National Environmental Policy Act Implementing Procedures for the Bureau of Land Management",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try3.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": true,
+   "from": "docs/state/c930/reports/geo_try3.md",
+   "said": "2026-04-28 Department of the Interior: National Environmental Policy Act Implementing Procedures for the Bureau of Land Management | why: Adds a Bureau of Land Management categorical exclusion for geothermal exploration disturbing at most 10 acres",
+   "told_in": [
+    "docs/state/c930/reports/geo_try3.md",
+    "docs/state/c930/reports/geo_try2.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "Act"
+   }
+  },
+  {
+   "date": "2026-03",
+   "what": "Fervo Energy executed a Geothermal Framework Agreement that establishes a development framework for up to 3 GW of geothermal capacity through 2033; an expansion of Google's offtake by approximately 600 MW, if Google accepts it, would be its first qualifying project.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 3,
+   "parties": "Fervo Energy; Google",
+   "sources": [
+    {
+     "url": "https://fervoenergy.com/fervo-energy-reports-third-quarter-2026-results/",
+     "title": "Fervo Energy Reports Third Quarter 2026 Results",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try4.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "company release"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/geo_try4.md",
+   "said": "Fervo Energy executed a Geothermal Framework Agreement that establishes a development framework for up to 3 GW of geothermal capacity through 2033; an expansion of Google's offtake by approximately 600 MW, if Google accepts it, would be its first qualifying project.",
+   "told_in": [
+    "docs/state/c930/reports/geo_try4.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "executed"
+   }
+  },
+  {
+   "date": "2026-03-06",
+   "what": "Fervo Energy's Cape Station Phase I subsidiaries signed the Granite Credit Agreement, about USD 421.4 million of senior secured commitments from lenders led by MUFG Bank and HSBC Bank USA.",
+   "kind": "other",
+   "rank": 3,
+   "parties": "Fervo Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm",
+     "title": "Fervo Energy Co, Form 10-Q for the quarter ended 30 September 2026",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try2.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "SEC filing"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/geo_try2.md",
+   "said": "Fervo Energy's Cape Station Phase I subsidiaries signed the Granite Credit Agreement, about USD 421.4 million of senior secured commitments from lenders led by MUFG Bank and HSBC Bank USA.",
+   "told_in": [
+    "docs/state/c930/reports/geo_try2.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "signed"
+   }
+  },
+  {
+   "date": "2026-02-17",
+   "what": "Ormat Technologies signed a portfolio agreement with NV Energy for up to 150 MW of new geothermal capacity to support Google's operations in Nevada through the Clean Transition Tariff, with projects online from 2028 to 2030 and a term of 15 years after the last project's commercial operation.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 3,
+   "parties": "Ormat Technologies; Google; NV Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1296445/000143774926004369/ex_921781.htm",
+     "title": "Ormat Technologies Announces the Signing of Geothermal Portfolio PPA of Up to 150 MW to Support Google’s Data Center Operations Through NV Energy",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "SEC filing"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/geo_try5.md",
+   "said": "Ormat Technologies signed a portfolio agreement with NV Energy for up to 150 MW of new geothermal capacity to support Google's operations in Nevada through the Clean Transition Tariff, with projects online from 2028 to 2030 and a term of 15 years after the last project's commercial operation.",
+   "told_in": [
+    "docs/state/c930/reports/geo_try5.md",
+    "docs/state/c930/reports/geo_try4.md",
+    "docs/state/c930/reports/geo_try2.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "signed"
+   }
+  },
+  {
+   "date": "2026-01-07",
+   "what": "Constellation Energy completed its purchase of Calpine, whose generation is natural gas and geothermal and which operates The Geysers in California, for 50,000,000 new shares and USD 4.50 billion in cash minus company expenses, and Calpine remained the issuer of USD 1,400 million, USD 650 million and USD 850 million of senior notes and USD 1,250 million and USD 900 million of senior secured notes.",
+   "kind": "acquisition or merger",
+   "rank": 3,
+   "parties": "Constellation Energy; Calpine",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1168165/000110465926001780/tm2532248d1_8k.htm",
+     "title": "Constellation Energy Corporation, Form 8-K (current report on the completion of the Calpine merger), filed 2026-01-07",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try4.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "SEC filing"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1168165/000110465926001780/tm2532248d1_ex99-1.htm",
+     "title": "CONSTELLATION COMPLETES CALPINE TRANSACTION, POWERING AMERICA'S CLEAN ENERGY FUTURE",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try4.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "SEC filing"
+    },
+    {
+     "url": "https://www.calpine.com/clean-and-reliable-power/our-assets/geothermal/",
+     "title": "Geothermal - Calpine",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try4.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "company release"
+    },
+    {
+     "url": "https://www.constellationenergy.com/news/2026/01/constellation-completes-calpine-transaction-powering-americas-clean-energy-future.html",
+     "title": "Constellation Completes Calpine Transaction, Powering America's Clean Energy Future (Constellation release, 7 January 2026)",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/geo_try2.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "company release"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/geo_try4.md",
+   "said": "Constellation Energy completed its purchase of Calpine, whose generation is natural gas and geothermal and which operates The Geysers in California, for 50,000,000 new shares and USD 4.50 billion in cash minus company expenses, and Calpine remained the issuer of USD 1,400 million, USD 650 million and USD 850 million of senior notes and USD 1,250 million and USD 900 million of senior secured notes.",
+   "told_in": [
+    "docs/state/c930/reports/geo_try4.md",
+    "docs/state/c930/reports/geo_try3.md",
+    "docs/state/c930/reports/geo_try2.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "completed"
+   }
+  }
+ ],
+ "leads": [],
+ "left_out": [
+  {
+   "date": "2026-04-11",
+   "what": "XGS Energy and CC Power, a joint powers authority of nine California community choice aggregators, signed a GEODE agreement supporting 115 MW of XGS Energy's geothermal development in California.",
+   "reason": "no primary page among www.xgsenergy.com",
+   "pages": [
+    "https://www.xgsenergy.com/xgs-energy-and-cc-power-partner-on-115-mw-next-generation-geothermal-development-agreement/"
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/geo_try5.md"
+  },
+  {
+   "date": "2025-07-04",
+   "what": "Public Law 119-21 (H.R. 1), sections 70512, 70513 and 70524 (US Congress): Ends 45Y and 48E for wind and solar only; geothermal income qualifies for partnerships.",
+   "reason": "its date 2025-07-04 is outside the twelve months to 2026-12-18",
+   "pages": [
+    "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/geo_try5.md"
+  },
+  {
+   "date": "2024-05-21",
+   "what": "Applications of Nevada Power Company and Sierra Pacific Power Company d/b/a NV Energy to implement Clean Transition Tariff Schedule No. CTT (dockets 24-05022 and 24-05023) (Public Utilities Commission of Nevada (filings by NV Energy)): Tariff letting eligible customers take service from new clean resources; Ormat's Google agreement uses it.",
+   "reason": "its date 2024-05-21 is outside the twelve months to 2026-12-18",
+   "pages": [
+    "https://pucweb1.state.nv.us/puc2/Dktinfo.aspx?Util=All"
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/geo_try5.md"
+  },
+  {
+   "date": "2025-05-07",
+   "what": "S.B. 132 Electric Utility Amendments (2025 General Session) (Utah Legislature): Sets service rules for large-scale electrical loads, and a framework for closed private generation systems.",
+   "reason": "its date 2025-05-07 is outside the twelve months to 2026-12-18",
+   "pages": [
+    "https://le.utah.gov/Session/2025/bills/enrolled/SB0132.pdf"
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/geo_try5.md"
+  },
+  {
+   "date": "2026-05-08",
+   "what": "Zanskar signed a 20-year power purchase agreement to deliver 100 MW of geothermal power from multiple projects to NV Energy by 2030, running through 2050.",
+   "reason": "no primary page among zanskargeothermal.substack.com",
+   "pages": [
+    "https://zanskargeothermal.substack.com/p/zanskar-inks-100-mw-power-purchase"
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/geo_try4.md"
+  },
+  {
+   "date": "2026-05-08",
+   "what": "Zanskar signed a 20-year, 100 MW power purchase agreement with NV Energy, to deliver upon approval of NV Energy's 2026 Integrated Resource Plan.",
+   "reason": "no primary page among zanskargeothermal.substack.com",
+   "pages": [
+    "https://zanskargeothermal.substack.com/p/zanskar-inks-100-mw-power-purchase"
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/geo_try3.md"
+  },
+  {
+   "date": "2026-04-11",
+   "what": "XGS Energy and California Community Power signed an agreement to develop 115 MW of geothermal power in California.",
+   "reason": "no primary page among www.xgsenergy.com",
+   "pages": [
+    "https://www.xgsenergy.com/xgs-energy-and-cc-power-partner-on-115-mw-next-generation-geothermal-development-agreement/"
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/geo_try3.md"
+  }
+ ],
+ "passes": [],
+ "gaps": [
+  "missing or stale (a reader's lead): Fervo's short report, share collapse and class action are missing (geo_try5 a)",
+  "missing or stale (a reader's lead): Fervo's August 2026 share fall is missing (geo_try5 a)",
+  "missing or stale (a reader's lead): XGS's DOE selection is not mentioned (geo_try5 a)",
+  "missing or stale (a reader's lead): Google's framework agreement is missing from the timeline (geo_try5 a)",
+  "missing or stale (a reader's lead): Constellation's Calpine purchase is missing from the timeline (geo_try5 a)",
+  "missing or stale (a reader's lead): Amazon's May 2026 geothermal procurement is missing (geo_try5 a)",
+  "missing or stale (a reader's lead): The December 2026 federal geothermal permitting law (H.R. 2347) is missing (geo_try5 a)",
+  "missing or stale (a reader's lead): Interior's April 2026 exclusion for geothermal exploration is missing (geo_try5 a)",
+  "missing or stale (a reader's lead): Tax credit paragraph does not say geothermal keeps 45Y and 48E through 2033 (geo_try5 a)",
+  "missing or stale (a reader's lead): Capacity factor chart ends before its title's 2026 claim (geo_try5 a)",
+  "missing or stale (a reader's lead): Ormat's row dated September 2026; closing still called expected (geo_try5 a)",
+  "missing or stale (a reader's lead): Fervo's short report, share collapse and class action are missing (geo_try5 b)",
+  "missing or stale (a reader's lead): The Cape Station well blowout is missing (geo_try5 b)",
+  "missing or stale (a reader's lead): Google and Fervo's framework is missing from the timeline (geo_try5 b)",
+  "missing or stale (a reader's lead): Ormat's USD 340 million Coso purchase is missing from the timeline (geo_try5 b)",
+  "missing or stale (a reader's lead): Ormat and Oriah's agreement is missing (geo_try5 b)",
+  "missing or stale (a reader's lead): Fervo's transmission agreement is missing (geo_try5 b)",
+  "missing or stale (a reader's lead): The December 2026 geothermal permitting law is missing (geo_try5 b)",
+  "missing or stale (a reader's lead): BLM's April 2026 exclusion for geothermal exploration is missing (geo_try5 b)",
+  "missing or stale (a reader's lead): Cape Station's permit figure is from the May prospectus (geo_try5 b)"
+ ],
+ "by_hand": [
+  {
+   "same": [
+    "2026-08-19",
+    "Utah's geothermal lease sale took"
+   ],
+   "joined": [
+    "2026-08-19",
+    "Record USD 24M in Winning Bids for Utah Geothermal Leases"
+   ],
+   "why": "one lease sale in Utah on 19 August 2026, told by a sentence and by a release's title"
+  },
+  {
+   "same": [
+    "2026-09-21",
+    "The Department of Energy chose 21 projects for award negotiations"
+   ],
+   "joined": [
+    "2026-09-21",
+    "The Department of Energy announced more than USD 99 million for 21 geothermal projects"
+   ],
+   "why": "one selection of 21 geothermal projects on 21 September 2026, told in two sentences"
+  }
+ ]
+}

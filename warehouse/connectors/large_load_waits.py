@@ -909,8 +909,9 @@ def read_aeso(path):
     in the lists of 2016 to 2018), leading zeros aside. Its status is the list's own: Recently Energized or Recently
     Cancelled where the list files it so (a section's title from 2021, the column Status from 2025), else its stage
     number as printed (Stage 0 to Stage 6). No copy says what a stage number stands for, so none is placed on a
-    class. Megawatts: the first load figure of the row as written (Load MW, DTS MW Change, DTS MW of the first
-    energization). The lists of 2016 to 2020 give a project one row a phase: where its rows show one stage, the
+    class. Megawatts: the first load figure of the row as written (Load MW, DTS MW Change, DTS MW of the
+    first energization); since session 30005 (the owner's ruling of 21 December 2026) a copy that gives a project's
+    phases side by side (EN1, EN2 and EN3 DTS MW) gives their sum, as the operator's own totals do. The lists of 2016 to 2020 give a project one row a phase: where its rows show one stage, the
     first is read; where they differ, every row is kept and follow() does not follow the project. Returns (rows,
     notes)."""
     out, notes = [], []
@@ -925,6 +926,7 @@ def read_aeso(path):
         c_name, c_no = at.get("project name", at.get("project")), at.get("proj no")
         c_stage, c_date, c_status = at.get("stage", at.get("process stage")), at.get("applied on", at.get("received")), at.get("status")
         c_mw = next((at[h] for h in ("load mw", "dts mw change", "dts mw", "en1 dts mw") if h in at), None)
+        phases = [at[h] for h in ("en1 dts mw", "en2 dts mw", "en3 dts mw") if h in at] if c_mw is not None and c_mw == at.get("en1 dts mw") else []
         if c_name is None or c_stage is None:
             notes.append(f"the sheet {name.strip()} has no project or stage column: not read")
             continue
@@ -958,7 +960,7 @@ def read_aeso(path):
             stage = num_text(cell(c_stage))
             words = state if state.lower() in AESO_ENDS else (f"Stage {stage}" if stage != "" else "")
             qd = cell(c_date)
-            got.append(dict(id=m.group(1), id_printed=idp, name=nm, developer="", mw=num_text(cell(c_mw)),
+            got.append(dict(id=m.group(1), id_printed=idp, name=nm, developer="", mw=phases_sum([cell(j) for j in phases]) if len(phases) > 1 else num_text(cell(c_mw)),
                             queue_date_printed=qd.strftime("%Y-%m-%d") if isinstance(qd, (dt.datetime, dt.date)) else num_text(qd), queue_date=iso_day(qd),
                             status_code=stage, status_words=words, sheet=f"{name.strip()}: {state}" if state else name.strip(),
                             mw_type=squeeze(cell(at["mw type"]) or "")))
@@ -979,6 +981,20 @@ def read_aeso(path):
             notes.append(f"{no_number} rows carry no project number and are not read")
         break   # one sheet a copy: a second sheet (2025) repeats the list
     return out, notes
+
+
+def phases_sum(cells):
+    """A project's megawatts over its phases, as text: the sum of the phases that carry a number. The first phase as it is
+    written when it is no number, so that nothing is made of a cell nobody filled."""
+    def number(v):
+        try:
+            return float(num_text(v).replace(",", ""))
+        except ValueError:
+            return None
+    got = [number(v) for v in cells]
+    if got[0] is None or sum(x is not None for x in got) == 1:
+        return num_text(cells[0])
+    return num_text(round(sum(x for x in got if x is not None), 6))
 
 
 def aeso_day(path, last_modified, original):

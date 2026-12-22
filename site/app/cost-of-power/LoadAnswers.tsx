@@ -302,7 +302,7 @@ export function HowSoon({ a, f, rules, b, stated = null, lists = null }: { a: An
   return (
     <>
       <p className="mb-6 max-w-3xl font-serif text-xl leading-snug" data-answer="soon">
-        By {f.gridName}&apos;s own report of {day(t.day)}, <N pre={f.pre} stat={`ll:report:${t.day}:approved`} a={a} /> MW of large load was approved to energize and <N pre={f.pre} stat={`ll:report:${t.day}:running`} a={a} /> MW was observed running at the non-simultaneous peak
+        By {f.gridName}&apos;s own report of {day(t.day)}, the newest the ERW holds, <N pre={f.pre} stat={`ll:report:${t.day}:approved`} a={a} /> MW of large load was approved to energize and <N pre={f.pre} stat={`ll:report:${t.day}:running`} a={a} /> MW was observed running at the non-simultaneous peak
         {ya && l.approvedChange !== null ? <>; the approved figure {l.approvedChange >= 0 ? "grew" : "fell"} by <N pre={f.pre} stat="ll:approved_change" a={a} /> MW since the {Date.parse(t.day) - Date.parse(ya.day) >= 365 * 86400_000 ? "report of" : "earliest report held, of"} {day(ya.day)}</> : null}.
         {newest && newest.submissions !== null ? <> New submissions by {day(newest.day)}: <N pre={f.pre} stat={`ll:report:${newest.day}:submissions`} a={a} /> requests{newest.submissionsMw !== null ? <>, <N pre={f.pre} stat={`ll:report:${newest.day}:submissionsMw`} a={a} /> MW</> : null}.</> : null}
         {/* chain 800, hostile read D6, Samuel's word of 4 December 2026: the report gives no wait, but the public

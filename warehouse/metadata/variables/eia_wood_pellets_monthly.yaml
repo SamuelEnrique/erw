@@ -5,10 +5,11 @@
 table: eia_wood_pellets_monthly
 family: eia
 shape: series
-row: One month's figure from EIA's Monthly Densified Biomass Fuel Report (wood pellets) for a region, the U.S. or a feedstock
-  type (a price, a feedstock cost, facilities or employees).
+row: One month's figure from EIA's Monthly Densified Biomass Fuel Report (wood pellets) for a region, the U.S., a feedstock
+  type or a fuel type (a price, a feedstock cost, export or production tonnage, facilities or employees).
 time: ts_utc is the first day of the month at 00:00:00Z (freq P1M).
-vintage_rule: Rewritten whole by each run (write_snapshot). vintage is not filled.
+vintage_rule: 'Rewritten whole by each run (write_snapshot). vintage is filled only on the rows read from the report''s own
+  pages: the date EIA saved or released the page.'
 keys:
 - entity
 - variable
@@ -18,39 +19,56 @@ tier: source
 interval: P1M
 source:
 - name: eia:densified-biomass U.S. Energy Information Administration, Monthly Densified Biomass Fuel Report (API v2, routes
-    densified-biomass/sales-and-price-by-region, export-sales-and-price, capacity-by-region)
+    densified-biomass/sales-and-price-by-region, export-sales-and-price, production-by-region, capacity-by-region, feedstocks-and-cost)
+  url: https://www.eia.gov/biofuels/biomass/
+- name: eia:densified-biomass-report the same report's own page and the page of each month
   url: https://www.eia.gov/biofuels/biomass/
 cite: U.S. Energy Information Administration (EIA). Monthly Densified Biomass Fuel Report (API v2). Via the Energy Research
   Warehouse (ERW), table `eia_wood_pellets_monthly`.
 method: docs/methods/eia_wood_pellets_monthly.md
-header_title: 'EIA, densified biomass (wood pellets): domestic and export prices, plants and employees, a month (session 558)'
-header_shape: 'Shape: series (docs/datastandard.md v0). entity eia_wood_pellets:<sales|export|capacity>:<region>; variable
-  domestic_price or export_price (USD/short_ton), facilities or fte_employees (count), feedstock_cost (USD/short_ton, by fuel
-  type); ts_utc the month''s first day; freq P1M; node EIA''s region or fuel name. EIA''s tonnages are not taken.'
+header_title: 'EIA, densified biomass (wood pellets): domestic and export prices, export and production tonnage, plants and
+  employees, a month (session 558; tonnage session 31002; the months the API lacks session 31014)'
+header_shape: 'Shape: series (docs/datastandard.md v0). entity eia_wood_pellets:<sales|export|capacity|feedstocks>:<region
+  or fuel type> or eia_wood_pellets:production:<region>:<fuel type>; variable domestic_price or export_price (USD/short_ton),
+  facilities or fte_employees (count), feedstock_cost (USD/short_ton, by fuel type), export_quantity and production (short_ton);
+  ts_utc the month''s first day; freq P1M; node EIA''s region or fuel name.'
 read:
-  date: '2026-11-20'
-  rows: 2090
+  date: '2026-12-22'
+  rows: 3827
   key_duplicates: 0
 columns:
 - name: entity
   shared: true
-  particular: eia_wood_pellets:<sales|export|capacity|feedstocks>:<region or fuel type>
+  particular: eia_wood_pellets:<sales|export|capacity|feedstocks>:<region or fuel type>, or eia_wood_pellets:production:<region>:<fuel
+    type>
   type: text
   values:
     list:
-      eia_wood_pellets:capacity:EAST: 250
-      eia_wood_pellets:capacity:SOUTH: 250
-      eia_wood_pellets:capacity:US-TOTAL: 250
-      eia_wood_pellets:capacity:WEST: 250
-      eia_wood_pellets:export:US: 113
+      eia_wood_pellets:capacity:EAST: 258
+      eia_wood_pellets:capacity:SOUTH: 258
+      eia_wood_pellets:capacity:US-TOTAL: 258
+      eia_wood_pellets:capacity:WEST: 258
+      eia_wood_pellets:export:US: 258
       eia_wood_pellets:feedstocks:OR: 105
-      eia_wood_pellets:feedstocks:RP: 124
-      eia_wood_pellets:feedstocks:SR: 124
-      eia_wood_pellets:feedstocks:WPMR: 124
-      eia_wood_pellets:sales:EAST: 125
-      eia_wood_pellets:sales:SOUTH: 125
-      eia_wood_pellets:sales:US-TOTAL: 125
-      eia_wood_pellets:sales:WEST: 125
+      eia_wood_pellets:feedstocks:RP: 128
+      eia_wood_pellets:feedstocks:SR: 128
+      eia_wood_pellets:feedstocks:WPMR: 128
+      eia_wood_pellets:production:EAST:CBL: 125
+      eia_wood_pellets:production:EAST:WPPS: 129
+      eia_wood_pellets:production:EAST:WPU: 129
+      eia_wood_pellets:production:SOUTH:CBL: 125
+      eia_wood_pellets:production:SOUTH:WPPS: 129
+      eia_wood_pellets:production:SOUTH:WPU: 129
+      eia_wood_pellets:production:US-TOTAL:CBL: 125
+      eia_wood_pellets:production:US-TOTAL:WPPS: 129
+      eia_wood_pellets:production:US-TOTAL:WPU: 129
+      eia_wood_pellets:production:WEST:CBL: 125
+      eia_wood_pellets:production:WEST:WPPS: 129
+      eia_wood_pellets:production:WEST:WPU: 129
+      eia_wood_pellets:sales:EAST: 129
+      eia_wood_pellets:sales:SOUTH: 129
+      eia_wood_pellets:sales:US-TOTAL: 129
+      eia_wood_pellets:sales:WEST: 129
   missing_cells: 0
 - name: variable
   shared: true
@@ -62,32 +80,33 @@ columns:
   shared: true
   type: utc time
   values:
-    distinct: 125
+    distinct: 129
     earliest: '2016-01-01T00:00:00Z'
-    latest: '2026-05-01T00:00:00Z'
+    latest: '2026-09-01T00:00:00Z'
   missing_cells: 0
 - name: value
   shared: true
   type: number
   values:
-    distinct: 1370
+    distinct: 2205
     lowest: 0.0
-    highest: 2610.0
+    highest: 943200.0
   missing_cells: 0
 - name: unit
   shared: true
   type: text
   values:
     list:
-      USD/short_ton: 1090
-      count: 1000
+      USD/short_ton: 1134
+      count: 1032
+      short_ton: 1661
   missing_cells: 0
 - name: freq
   shared: true
   type: text
   values:
     list:
-      P1M: 2090
+      P1M: 3827
   missing_cells: 0
 - name: geo
   shared: true
@@ -95,7 +114,7 @@ columns:
   type: text
   values:
     list:
-      US: 2090
+      US: 3827
   missing_cells: 0
 - name: market
   shared: true
@@ -103,29 +122,42 @@ columns:
   type: empty
   values:
     note: no cell holds a value
-  missing_cells: 2090
+  missing_cells: 3827
 - name: node
   shared: true
-  particular: EIA's region or fuel type name
+  particular: EIA's region, feedstock or fuel type name
   type: text
   values:
     list:
-      EAST: 375
+      EAST: 387
+      EAST, Compressed Bricks Log: 125
+      EAST, Wood Pellets Premium Standard: 129
+      EAST, Wood Pellets Utility: 129
       Other Residuals: 105
-      Roundwood/Pulpwood: 124
-      SOUTH: 375
-      Sawmill Residuals: 124
-      US: 113
-      US-TOTAL: 375
-      WEST: 375
-      Wood Product Manufacturing Residuals: 124
+      Roundwood/Pulpwood: 128
+      SOUTH: 387
+      SOUTH, Compressed Bricks Log: 125
+      SOUTH, Wood Pellets Premium Standard: 129
+      SOUTH, Wood Pellets Utility: 129
+      Sawmill Residuals: 128
+      US: 258
+      US-TOTAL: 387
+      US-TOTAL, Compressed Bricks Log: 125
+      US-TOTAL, Wood Pellets Premium Standard: 129
+      US-TOTAL, Wood Pellets Utility: 129
+      WEST: 387
+      WEST, Compressed Bricks Log: 125
+      WEST, Wood Pellets Premium Standard: 129
+      WEST, Wood Pellets Utility: 129
+      Wood Product Manufacturing Residuals: 128
   missing_cells: 0
 - name: source
   shared: true
   type: text
   values:
     list:
-      eia:densified-biomass: 2090
+      eia:densified-biomass: 3703
+      eia:densified-biomass-report: 124
   missing_cells: 0
 - name: source_url
   shared: true
@@ -134,56 +166,108 @@ columns:
     list:
       ? https://api.eia.gov/v2/densified-biomass/capacity-by-region/data/?api_key=REDACTED&frequency=monthly&data%5B%5D=number-of-facilities&data%5B%5D=number-of-fte-employees&start=2016-01
       : 1000
-      ? https://api.eia.gov/v2/densified-biomass/export-sales-and-price/data/?api_key=REDACTED&frequency=monthly&data%5B%5D=average-price&start=2016-01
-      : 113
+      ? https://api.eia.gov/v2/densified-biomass/export-sales-and-price/data/?api_key=REDACTED&frequency=monthly&data%5B%5D=average-price&data%5B%5D=quantity&start=2016-01
+      : 226
       ? https://api.eia.gov/v2/densified-biomass/feedstocks-and-cost/data/?api_key=REDACTED&frequency=monthly&data%5B%5D=cost&start=2016-01
       : 477
+      ? https://api.eia.gov/v2/densified-biomass/production-by-region/data/?api_key=REDACTED&frequency=monthly&data%5B%5D=production&start=2016-01
+      : 1500
       ? https://api.eia.gov/v2/densified-biomass/sales-and-price-by-region/data/?api_key=REDACTED&frequency=monthly&data%5B%5D=average-price&start=2016-01
       : 500
+      https://www.eia.gov/biofuels/biomass/?year=2019&month=01: 2
+      https://www.eia.gov/biofuels/biomass/?year=2019&month=02: 2
+      https://www.eia.gov/biofuels/biomass/?year=2019&month=03: 2
+      https://www.eia.gov/biofuels/biomass/?year=2019&month=04: 2
+      https://www.eia.gov/biofuels/biomass/?year=2019&month=05: 2
+      https://www.eia.gov/biofuels/biomass/?year=2019&month=06: 2
+      https://www.eia.gov/biofuels/biomass/?year=2019&month=07: 2
+      https://www.eia.gov/biofuels/biomass/?year=2019&month=08: 2
+      https://www.eia.gov/biofuels/biomass/?year=2019&month=09: 2
+      https://www.eia.gov/biofuels/biomass/?year=2019&month=10: 2
+      https://www.eia.gov/biofuels/biomass/?year=2019&month=11: 2
+      https://www.eia.gov/biofuels/biomass/?year=2019&month=12: 2
+      https://www.eia.gov/biofuels/biomass/densified_biomass_data.json: 100
   missing_cells: 0
 - name: retrieved_at
   shared: true
   type: utc time
   values:
     list:
-      '2026-10-21T23:57:46Z': 2090
+      '2026-12-22T00:34:29Z': 2
+      '2026-12-22T00:34:32Z': 2
+      '2026-12-22T00:34:47Z': 2
+      '2026-12-22T00:34:50Z': 2
+      '2026-12-22T00:34:53Z': 2
+      '2026-12-22T00:34:57Z': 2
+      '2026-12-22T00:35:00Z': 2
+      '2026-12-22T00:35:03Z': 2
+      '2026-12-22T00:35:06Z': 2
+      '2026-12-22T00:35:10Z': 2
+      '2026-12-22T00:35:13Z': 2
+      '2026-12-22T00:35:17Z': 2
+      '2026-12-22T00:36:32Z': 100
+      '2026-12-22T03:33:04Z': 3703
   missing_cells: 0
 - name: vintage
   shared: true
-  particular: 'Not filled: no cell holds a value'
-  type: empty
+  particular: The date EIA saved or released the report page; empty on the rows of its data service
+  type: utc time
   values:
-    note: no cell holds a value
-  missing_cells: 2090
+    list:
+      '2019-04-16T00:00:00Z': 2
+      '2019-05-15T00:00:00Z': 2
+      '2019-06-18T00:00:00Z': 2
+      '2019-07-17T00:00:00Z': 2
+      '2019-08-21T00:00:00Z': 2
+      '2019-09-18T00:00:00Z': 2
+      '2019-10-16T00:00:00Z': 2
+      '2019-11-20T00:00:00Z': 2
+      '2019-12-18T00:00:00Z': 2
+      '2020-02-20T00:00:00Z': 2
+      '2020-03-18T00:00:00Z': 2
+      '2026-12-14T14:04:25Z': 100
+  missing_cells: 3705
 variables:
 - name: domestic_price
   label: Average price of domestic sales of densified biomass in the region, USD per short ton
   unit: USD/short_ton
-  rows: 500
+  rows: 516
   first: '2016-01-01T00:00:00Z'
-  last: '2026-05-01T00:00:00Z'
+  last: '2026-09-01T00:00:00Z'
 - name: export_price
   label: Average price of densified biomass exports, USD per short ton
   unit: USD/short_ton
-  rows: 113
+  rows: 129
   first: '2016-01-01T00:00:00Z'
-  last: '2026-05-01T00:00:00Z'
+  last: '2026-09-01T00:00:00Z'
+- name: export_quantity
+  label: Densified biomass that US manufacturers sold for export in the month, short tons
+  unit: short_ton
+  rows: 129
+  first: '2016-01-01T00:00:00Z'
+  last: '2026-09-01T00:00:00Z'
 - name: facilities
   label: Number of densified biomass facilities in the region
   unit: count
-  rows: 500
+  rows: 516
   first: '2016-01-01T00:00:00Z'
-  last: '2026-05-01T00:00:00Z'
+  last: '2026-09-01T00:00:00Z'
 - name: feedstock_cost
   label: Cost of the feedstock type, USD per short ton
   unit: USD/short_ton
-  rows: 477
+  rows: 489
   first: '2016-01-01T00:00:00Z'
-  last: '2026-05-01T00:00:00Z'
+  last: '2026-09-01T00:00:00Z'
 - name: fte_employees
   label: Full-time equivalent employees of the region's facilities
   unit: count
-  rows: 500
+  rows: 516
   first: '2016-01-01T00:00:00Z'
-  last: '2026-05-01T00:00:00Z'
+  last: '2026-09-01T00:00:00Z'
+- name: production
+  label: Densified biomass produced in the region in the month, of the fuel type, short tons
+  unit: short_ton
+  rows: 1532
+  first: '2016-01-01T00:00:00Z'
+  last: '2026-09-01T00:00:00Z'
 second_look: null

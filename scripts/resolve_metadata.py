@@ -14,6 +14,16 @@ session replayed them by hand (chain 701's runs/c701/resolve_csv.py and resolve_
   docs/coverage.md                         each table's line from the side whose coverage.csv row is later
   package/llms.txt                         written again from the merged metadata (scripts/build_llms.py)
 
+Session 30001 (chain 970): the page files both daily runs build are resolved too, a build at a time. On 18 December 2026
+the rebase stopped on the board's and the data center's files, which GitHub's daily run and the data machine each write
+every day, and every night after it stopped on the same files. Each build stamps its own time ("built"), so the whole
+build is taken from the side that built it later (as sessions did by hand), never a file of one build beside a file of
+the other:
+
+  site/data/board.json, site/public/board/**                       the stamp of site/data/board.json
+  site/data/datacenter/index.json, site/data/datacenter/*_YYYY.json   the stamp of index.json (the folder's other files
+                                                                   have builders of their own and are left)
+
 Lines outside a conflict hunk are kept as they are. Run in the checkout while a rebase is stopped. Exit 0 when every
 unmerged file was one of these and is resolved and staged; 1 when any other file is unmerged (nothing is staged then:
 the caller aborts the rebase as before); 2 on an error.
@@ -22,6 +32,7 @@ the caller aborts the rebase as before); 2 on an error.
 """
 import csv
 import io
+import json
 import os
 import re
 import subprocess
@@ -37,6 +48,10 @@ CSV_KINDS = {
 MD = "docs/coverage.md"
 LLMS = "package/llms.txt"
 KNOWN = set(CSV_KINDS) | {MD, LLMS}
+# (the file that carries the build's stamp, the paths of that build as git pathspecs, the same as a pattern)
+BUILDS = [("site/data/board.json", ["site/data/board.json", "site/public/board"], re.compile(r"^site/(data/board\.json|public/board/.+)$")),
+          ("site/data/datacenter/index.json", ["site/data/datacenter/index.json", ":(glob)site/data/datacenter/*_[0-9][0-9][0-9][0-9].json"],
+           re.compile(r"^site/data/datacenter/(index|[a-z]+_\d{4})\.json$"))]
 TABLE_LINE = re.compile(r"^\| `([^`]+)` \|")
 
 
@@ -128,15 +143,47 @@ def resolve_md(o, t):
     open(p, "w", encoding="utf-8", newline="").write("".join(out))
 
 
+def other_side():
+    """The commit being merged or replayed: REBASE_HEAD while a rebase is stopped, MERGE_HEAD while a merge is."""
+    for ref in ("REBASE_HEAD", "MERGE_HEAD", "CHERRY_PICK_HEAD"):
+        if git("rev-parse", "-q", "--verify", ref).returncode == 0:
+            return ref
+    raise ValueError("no merge and no rebase is stopped here")
+
+
+def built(ref, path):
+    """The build's own stamp on one side."""
+    r = git("show", f"{ref}:{path}")
+    stamp = json.loads(r.stdout).get("built") if r.returncode == 0 else None
+    if not isinstance(stamp, str) or not re.fullmatch(r"\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ", stamp):
+        raise ValueError(f"{path} carries no build stamp on {ref}: {stamp!r}")
+    return stamp
+
+
+def resolve_build(stamp_file, paths):
+    """One whole build from the side that built it later; HEAD's when both say the same second."""
+    ref = other_side()
+    side = ref if built(ref, stamp_file) > built("HEAD", stamp_file) else "HEAD"
+    r = git("restore", f"--source={side}", "--staged", "--worktree", "--", *paths)
+    if r.returncode != 0:
+        raise ValueError(f"{stamp_file}: git restore from {side}: {r.stderr.strip()[-200:]}")
+    print(f"{stamp_file}: the build of {built(side, stamp_file)} kept, from {side}")
+
+
 def main():
     unmerged = [f for f in git("diff", "--name-only", "--diff-filter=U").stdout.split() if f]
     if not unmerged:
         print("no unmerged file")
         return 0
-    other = [f for f in unmerged if f not in KNOWN]
+    builds = [(b[0], b[1]) for b in BUILDS if any(b[2].match(f) for f in unmerged)]
+    paged = {f for f in unmerged if any(b[2].match(f) for b in BUILDS)}
+    other = [f for f in unmerged if f not in KNOWN and f not in paged]
     if other:
         print("unmerged files that are not generated metadata, left for the caller:", " ".join(other))
         return 1
+    for stamp_file, paths in builds:
+        resolve_build(stamp_file, paths)
+    names, unmerged = unmerged, [f for f in unmerged if f not in paged]
     o, t = last_runs(2), last_runs(3)
     for f in unmerged:
         if f in CSV_KINDS:
@@ -155,7 +202,7 @@ def main():
             print(f, "still holds conflict markers")
             return 2
         git("add", "--", f)
-    print("resolved and staged:", " ".join(unmerged))
+    print("resolved and staged:", " ".join(names))
     return 0
 
 

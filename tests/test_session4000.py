@@ -185,6 +185,67 @@ class TheRun(unittest.TestCase):
             shutil.rmtree(tmp, ignore_errors=True)
 
 
+class TheJobs(unittest.TestCase):
+    """Session 30002 (chain 970): batches beside each other."""
+
+    def together(self, plan, jobs, one, room=lambda: 99999):
+        return list(SB.run_together(plan, jobs, one, room=room, wait=0.01))
+
+    def test_the_order_is_the_plans_and_no_more_than_the_jobs_run(self):
+        import threading
+        import time
+        now, most, lock = [0], [0], threading.Lock()
+
+        def one(names, out):
+            with lock:
+                now[0] += 1
+                most[0] = max(most[0], now[0])
+            time.sleep(0.2 if names == ["a"] else 0.03)      # the first is the slowest, and still comes first
+            out.write(names[0])
+            with lock:
+                now[0] -= 1
+            return 0, [], 0.0
+        got = self.together([[x] for x in "abcdef"], 3, one)
+        self.assertEqual("".join(g[2] for g in got), "abcdef")
+        self.assertTrue(1 < most[0] <= 3, most[0])
+
+    def test_a_machine_without_room_runs_one_at_a_time(self):
+        got = self.together([["a"], ["b"], ["c"]], 3, lambda n, o: (0, [], 0.0), room=lambda: 10)
+        self.assertEqual([g[3] for g in got], [False] * 3)
+
+    def run_in(self, files, *flags):
+        with tempfile.TemporaryDirectory() as d:
+            os.makedirs(os.path.join(d, "tests"))
+            for name, text in files.items():
+                with open(os.path.join(d, "tests", name + ".py"), "w", encoding="utf-8") as f:
+                    f.write(textwrap.dedent(text))
+            r = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "suite_batches.py"), "--batch", "1", *flags], cwd=d,
+                               capture_output=True, text=True, encoding="utf-8")
+            return r.returncode, r.stdout + r.stderr
+
+    GOOD = "import unittest\nclass G(unittest.TestCase):\n    def test_g(self): pass\n"
+    BAD = "import unittest\nclass B(unittest.TestCase):\n    def test_b(self): self.fail('always')\n"
+    # passes only when no other batch has left its mark in the last moments: the first run beside others fails
+    ONCE = ("import os, unittest\nclass O(unittest.TestCase):\n    def test_o(self):\n"
+            "        if not os.path.exists('seen'):\n            open('seen', 'w').close()\n            self.fail('beside others')\n")
+
+    def test_a_real_failure_still_fails_the_suite_and_is_named_once(self):
+        code, text = self.run_in({"test_a": self.GOOD, "test_b": self.BAD, "test_c": self.GOOD}, "--jobs", "3")
+        self.assertEqual(code, 1, text)
+        self.assertEqual(text.count("FAIL: test_b"), 1, text)
+        self.assertIn("Ran 3 tests", text)
+        self.assertIn("FAILED (failures=1)", text)
+
+    def test_a_batch_that_fails_only_beside_others_is_run_again_alone_and_said(self):
+        code, text = self.run_in({"test_a": self.ONCE, "test_b": self.GOOD}, "--jobs", "2")
+        if "again alone" in text:            # the two did run beside each other
+            self.assertEqual(code, 0, text)
+            self.assertIn("again alone: test_a", text)
+            self.assertIn("Ran 2 tests", text)
+        else:                                # a machine without the memory ran them apart: the failure stands
+            self.assertEqual(code, 1, text)
+
+
 class Ops:
     def __init__(self, mb=None, exists=True):
         self.calls, self.mb, self.ex = [], mb, exists

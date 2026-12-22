@@ -1,0 +1,36 @@
+# Public EV fast charging in the US: the year list's gaps, as leads for the events stage (events.py --leads-file). Built 2026-12-18 by chain 950.
+# A lead is not a fact: an event joins the store only from a page the stage reads.
+What became, by today, of this event of 2026-12-08: Electrify America said Volkswagen's 10-year, USD 2 billion investment commitment under its 2016 diesel settlement has ended and that it will keep expanding, with a 24-charger site planned in Orlando. | Electrify America 2026 latest
+What became, by today, of this event of 2026-11-02: LS Power Equity Advisors, which holds about 56% of EVgo's combined voting power, proposed in a non-binding letter to buy the Class A shares it does not own for USD 2.00 a share in cash; EVgo's board set up a special committee of independent directors and has made no decision. | LS Power Equity Advisors; EVgo 2026 latest
+What became, by today, of this event of 2026-06-30: The last day on which a charging port could be placed in service and earn the section 30C credit, as the Internal Revenue Service gives the credit's window, 1 January 2023 to 30 June 2026. | The last day on which a charging port could be placed in service and earn the se 2026 latest
+What became, by today, of this event of 2026-04-14: IONNA and Circle K agreed that IONNA will take over Circle K's US charging portfolio and convert about 85 existing Circle K charging sites. | IONNA and Circle K 2026 latest
+What became, by today, of this event of 2026-02-12: Notice of Proposed Modification of the Waiver of Buy America Requirements for Electric Vehicle Chargers (Federal Highway Administration): Asks whether chargers in federal-aid highway projects need up to 100 percent US-made components. | Federal Highway Administration 2026 latest
+What became, by today, of this event of 2026-01-29: The Washington State Department of Transportation proposed USD 12.16 million in federal NEVI awards to Electric Era, Energy Northwest, EV Gateway, EVgo and Tesla for 14 stations; only Tesla's two sites have gone ahead to construction. | Tesla; EVgo; Electric Era Technologies, Inc. 2026 latest
+A primary page for this event of 2026-11-18, which a held report tells from a page the stage does not count as primary: Alpitronic Americas chose Fort Mill, South Carolina, for a USD 33.94 million, 173,315-square-foot facility to make Hypercharger models including the HYC400 and HYC1000, with 70 new jobs and initial operations expected in February 2027.
+A primary page for this event of 2026-01-23, which a held report tells from a page the stage does not count as primary: The US District Court for the Western District of Washington entered judgment for 20 states, the District of Columbia and the Sierra Club and other intervenors, setting aside the FHWA's 6 February 2025 suspension of state NEVI plans and barring the withholding of NEVI funds for any reason not set out in the Infrastructure Investment and Jobs Act or FHWA regulations.
+A primary page for this event of 2026-01-23, which a held report tells from a page the stage does not count as primary: Judgment in a Civil Case, State of Washington et al. v. U.S. Department of Transportation et al. (2:25-cv-00848-TL) (U.S. District Court for the Western District of Washington): Sets aside FHWA's February 2025 suspension of state NEVI plans and bars withholding their funds.
+A primary page for this event of 2026-05-26, which a held report tells from a page the stage does not count as primary: Voltera and Revel agreed to combine their charging businesses under the Voltera name, expected to hold more than 1,000 charging stalls across 11 major US markets.
+A primary page for this event of 2026-01-13, which a held report tells from a page the stage does not count as primary: Kelley Blue Book estimated 234,000 EVs sold in the fourth quarter of 2025, the lowest quarter since the fourth quarter of 2022, after government-backed sales incentives were revoked at the start of October 2025.
+A primary page for this event of 2026-02, which a held report tells from a page the stage does not count as primary: Consolidated Appropriations Act, 2026 (Public Law 119-75) (Congress): Moves USD 503,756,000 of unobligated NEVI formula funds to other highway programs.
+A primary page for this event of 2026-02, which a held report tells from a page the stage does not count as primary: The Consolidated Appropriations Act, 2026 (Public Law 119-75) transferred USD 503,756,000 of unobligated NEVI formula funds, USD 75 million meant for the Joint Office of Energy and Transportation and USD 300 million of NEVI's set-aside to other programs.
+A primary page for this event of 2026-01, which a held report tells from a page the stage does not count as primary: A federal district court entered a final judgment barring the administration from suspending or revoking approved state NEVI plans or withholding NEVI funds for any reason the Infrastructure Investment and Jobs Act or its regulations do not set out.
+A primary page for this event of 2025-12-16, which a held report tells from a page the stage does not count as primary: A coalition of states sued the Department of Transportation over the pause on CFI payments, saying FHWA had approved no new CFI obligations since the pause began.
+EVgo's third quarter told without the 29% rise in charging revenue
+Tesla's Supercharger for Business passing 600 stalls missing
+ChargePoint's first positive EBITDA quarter missing
+Electrify America's shift to NACS missing
+IONNA's milestones missing
+IONNA and Circle K plan missing
+LS Power's bid told without EVgo's share price
+EV demand after the purchase credit ended missing
+30C credit described as live; the law that ended it not named
+Federal status not checked after June 2026
+NEVI obligation figure is a year old
+EVgo's 2026 outlook cut and its cause missing
+The networks' shift to NACS missing
+IONNA's J.D. Power ranking missing
+Costco's own fast charging missing
+Tesla's sales of Superchargers to others missing
+End of the federal EV purchase credit in September 2025 missing
+30C credit described as live; the law that ended it not named
+Other NEVI transfers of the 2026 act left out

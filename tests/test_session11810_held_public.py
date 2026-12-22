@@ -9,6 +9,7 @@ import json
 import os
 import random
 import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -113,6 +114,24 @@ class Trying(unittest.TestCase):
     def test_a_held_row_by_its_own_name(self):
         self.write("site/data/deal_pairs.json", json.dumps({"pairs": [["deal:0123456789abcdef", "deal:1"]]}))
         self.refused("site/data/deal_pairs.json", "deals")
+
+    def test_a_row_of_an_internal_analysis_table(self):      # session 30008: in no coverage file, so never looked for until then
+        self.write("warehouse/output/analysis_internal/pipeline.csv", "# a header\nevent_id,event_date,event_type,source\nc970:0123456789abcdef,2026-11-01,filing,SEC\n")
+        self.write("docs/rows.csv", "id\nc970:0123456789abcdef\n")
+        self.refused("docs/rows.csv", "analysis_internal/pipeline")
+
+    def test_runs_is_read_as_git_holds_it_when_it_is_named(self):      # session 30008
+        for d in ("runs/a/told.csv", "runs/a/untold.csv"):
+            self.write(d, "v\n" + "\n".join(str(x) for x in self.inn) + "\n")
+        subprocess.run(["git", "init", "-q", "."], cwd=self.root, check=True)
+        subprocess.run(["git", "add", "-f", "runs/a/told.csv"], cwd=self.root, check=True, capture_output=True)
+        self.assertEqual(list(hp.public_files(self.root, ["runs/"])), ["runs/a/told.csv"])
+        got = quiet(hp.check, self.root, os.path.join(self.root, "warehouse", "output"), ["runs/"])
+        self.assertEqual({(f["where"], f["table"]) for f in got if f["how"] != "loaded"}, {("runs/a/told.csv", "ours_internal")})
+        self.assertNotIn("runs/a/told.csv", list(hp.public_files(self.root)))
+
+    def test_a_folder_that_names_no_public_file_is_no_pass(self):      # session 30008: "0 public files read" ended in exit 0
+        self.assertEqual(quiet(hp.main, ["--only", "no/such/folder/"]), 2)
 
     def test_a_download_that_says_it_is_a_held_table(self):
         self.write("site/public/a.csv", "# Energy Research Warehouse (ERW): ours_internal, the first rows\na,b\n1,2\n")

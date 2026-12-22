@@ -1,0 +1,11 @@
+# Time to connect new power plants to the grid: the year list's gaps, as leads for the events stage (events.py --leads-file). Built 2026-12-18 by chain 950.
+# A lead is not a fact: an event joins the store only from a page the stage reads.
+What became, by today, of this event of 2026-11-17: The U.S. Department of Energy's Office of Energy Dominance Financing offered a conditional commitment of up to USD 2.8 billion for Wyoming Intertie, a 106-mile transmission project in southeastern Wyoming under development by Grid United. | U.S. Department of Energy; Grid United 2026 latest
+What became, by today, of this event of 2026-05-12: The California ISO found the need for 38 transmission projects, an estimated billion of investment at full buildout over the next years, in its revised draft 2025-2026 transmission plan. | California ISO 2026 latest
+What became, by today, of this event of 2026-01: Avangrid began operations scheduled on the New England Clean Energy Connect transmission line, a 1,200 MW HVDC line connecting Québec to New England. | Avangrid 2026 latest
+What became, by today, of this event of 2026-06: ERCOT told its Board of Directors, meeting on 1 and 2 June 2026, that all new generators must be assessed in its Quarterly Stability Assessment five to eight months before initial synchronization, and that changes are proposed to give the assessment a four-month cycle. | ERCOT 2026 latest
+A primary page for this event of 2026-12-03, which a held report tells from a page the stage does not count as primary: The Bipartisan American Affordability and Jobs Act became law; under its section 2110, FERC must start, within one year of enactment, a rulemaking on bringing artificial intelligence, machine learning and other automation into the generator interconnection study process.
+PJM's fourth expedited-track acceptance is in the cited source but not reported.
+Policy is padded with PJM co-location orders and omits FERC's MISO and fast-track rulings.
+FERC's 16 April and 18 June 2026 large-load orders are missing from the timeline.
+The July 2026 wind and solar tax credit deadline is missing.

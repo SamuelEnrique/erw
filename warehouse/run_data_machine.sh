@@ -67,7 +67,7 @@
 # (GitHub sets it in every workflow job); the machine's role is not "data" (warehouse/lock.py role, .erw/machine.json);
 # or one of the three price histories is not in warehouse/output. Any of the three: one line, nothing built, exit 0.
 #
-#   python warehouse/lock.py run --task "data machine daily" --wait 60 -- bash warehouse/run_data_machine.sh
+#   python warehouse/lock.py run --task "data machine daily" --wait 240 -- bash warehouse/run_data_machine.sh
 #   bash warehouse/run_data_machine.sh --check      # say where this is and what would run; build, ask and write nothing
 #
 # The data lock is needed for the load zone table, the stores and the commit, so the whole run goes under
@@ -86,6 +86,11 @@ if [ -z "${PYTHON:-}" ]; then
   else PYTHON=python; fi
 fi
 export PYTHON
+# Session 30004 (chain 970): the maths library on one thread. The forecasts are hundreds of thousands of small least
+# squares fits, and on this machine's 20 threads each took 1.08 ms where one thread takes 0.29 ms, with the same
+# coefficients to the last bit (two places of real demand, 10,321 hours each: the same bytes). The forecast steps were
+# about 12 of the run's 15 hours on Sunday 20 December 2026. A caller's own setting stands.
+export OPENBLAS_NUM_THREADS="${OPENBLAS_NUM_THREADS:-1}" OMP_NUM_THREADS="${OMP_NUM_THREADS:-1}"
 # The day of the week the run started on (data request 106): a Sunday step that starts after midnight UTC, behind a
 # step that ended late, still belongs to the Sunday run
 RUN_WEEKDAY="$(date -u +%u)"
@@ -619,6 +624,25 @@ else
 fi
 soft_step dm_seller_hybrid "$PYTHON" warehouse/scheduled.py seller_hybrid
 
+# Session 30001 (chain 970): the page files both daily runs build (the board, the data center years) are resolved by the
+# same script, and commits left here by earlier nights are replayed one after another, each with conflicts of its own, so
+# the resolver is asked again at each stop (it was asked once, and three nights' commits stayed here from 18 December).
+resolve_stops() {
+  local n
+  for n in $(seq 1 20); do
+    [ -n "$(git diff --name-only --diff-filter=U)" ] && [ -f scripts/resolve_metadata.py ] || return 1
+    mkdir -p runs
+    if ! "$PYTHON" scripts/resolve_metadata.py > runs/data_machine_resolve_metadata.out 2>&1; then
+      echo "a conflict outside the generated files: $(tail -1 runs/data_machine_resolve_metadata.out | cut -c1-400)"
+      return 1
+    fi
+    if GIT_EDITOR=true git rebase --continue > /dev/null 2>&1; then
+      echo "the generated files' conflicts resolved (scripts/resolve_metadata.py), $n stops: rebase exit=0"
+      return 0
+    fi
+  done
+  return 1
+}
 # Each group's own tests, on the files as they now stand and the tables on this machine. A group one of whose steps
 # did not finish, or one of whose tests fails, is put back whole as the last commit has it: main never gets a file
 # its own tests refuse, or half of a group. (The table merchant_revenue_monthly is not in git and stays as written.)
@@ -769,15 +793,8 @@ if [ "$rc" -ne 0 ] && [ "$(git diff --name-only --diff-filter=U)" = "package/llm
   rc=$?
   echo "the catalogue's conflict written again from the merged metadata (scripts/build_llms.py): rebase exit=$rc"
 fi
-if [ "$rc" -ne 0 ] && [ -n "$(git diff --name-only --diff-filter=U)" ] && [ -f scripts/resolve_metadata.py ]; then
-  mkdir -p runs
-  if "$PYTHON" scripts/resolve_metadata.py > runs/data_machine_resolve_metadata.out 2>&1; then
-    GIT_EDITOR=true git rebase --continue > /dev/null 2>&1
-    rc=$?
-    echo "the generated metadata's conflicts resolved row by row (scripts/resolve_metadata.py): rebase exit=$rc"
-  else
-    echo "a conflict outside the generated metadata: $(tail -1 runs/data_machine_resolve_metadata.out)"
-  fi
+if [ "$rc" -ne 0 ]; then
+  resolve_stops && rc=0
 fi
 if [ "$rc" -ne 0 ]; then
   git rebase --abort 2>/dev/null || true
@@ -803,7 +820,7 @@ for try in 1 2 3; do
   rc=$?
   echo "push exit=$rc (try $try)"
   [ "$rc" -eq 0 ] && break
-  if ! git pull --rebase --quiet origin main; then
+  if ! git pull --rebase --quiet origin main && ! resolve_stops; then
     git rebase --abort 2>/dev/null || true
     echo "main moved during the guard in a way the commit could not follow: committed here, not pushed"
     break

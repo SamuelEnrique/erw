@@ -73,6 +73,9 @@ adds each source of session 165, its terms word for word, what was pulled and wh
 - **What is not taken.** A generator listed with a load (`Gas + Data Load`). The MW Types `DTS` and `STS`, of which
   the list says: "DTS and STS project types denote active contract change requests and are not governed by the
   Connection Process".
+- **A request's megawatts are the sum of its phases** (session 30005, the owner's ruling of 21 December 2026), where a
+  copy gives them side by side (EN1, EN2 and EN3 DTS MW). The sum reproduces the operator's own total; until then the
+  first phase stood for the request. Of 165 requests seen in such copies, 2 change size class.
 - **The date of a copy** is the day the workbook was last saved, by its own properties; for the `.xls` lists of 2016
   to 2018, the Last-Modified the publisher gave the file, as the Archive kept it. A day that is not near the month the
   file is named for (20 days before its first day to 45 days after) is the day the file was saved or posted again:
@@ -102,6 +105,45 @@ adds each source of session 165, its terms word for word, what was pulled and wh
   Nothing on the page speaks of automated requests. The use here is research and nothing of Alberta's is published:
   held internal. Whether this project's use is "non-commercial" is the owner's to weigh.
 
+## Ontario (Canada): load proposals followed through the IESO's Application Status list (chain 900, 14 December 2026)
+
+**Canada, not the United States**, as Alberta's section is. Internal: the table `ieso_load_waits` on the data machine,
+one row a proposal and stage.
+
+- **The list.** The IESO's Application Status page, in its words: "This list provides the status of all connection
+  proposals (transmission, load, generation and ancillary services) that have submitted a connection application
+  package and executed the required agreement." It is drawn from one file,
+  `https://www.ieso.ca/-/media/files/IESO/files/applicationstatusdata.json`: 2,100 proposals on 14 December 2026, each
+  with the IESO's identifier, the year it prints before the number, a type, a size, a proposed in-service quarter, a
+  status and a Committed flag.
+- **Read first.** ieso.ca's robots file disallows nothing under `/-/media/` or the page and names no agent. The IESO's
+  terms are on the license record as "may be public", each reproduction carrying the IESO's copyright notice. Requests:
+  3 to the IESO and 19 to the Internet Archive (one capture answered 302 and was left).
+- **The copies.** 15, from 20 February 2019 to 14 December 2026: one a year to 2023, then two to five a year. Every
+  copy has the same twelve fields.
+- **The one rule that differs.** This note dates a copy by its publisher. This file carries no date (no Last-Modified,
+  today or in the Archive's saved headers), and the page's "Last Updated" line has no capture beside the copies of
+  2019 to 2023. So a copy is dated by its capture, and what is measured is **the time until the list showed a stage**:
+  a stage first shown by a copy and not by the one before was published after the earlier copy's last capture and by
+  the later copy's first capture. The start is the year the IESO prints, 1 January to 31 December (no later than the
+  first copy holding the proposal). Ranges, never midpoints; the labels are this note's.
+- **Load proposals.** Type, in every copy, one of "Load", "Additional Load", "New load facility", "Increase load"
+  ("Load Transfer", 5 proposals, not taken). 258 seen; 248 followed; 8 in one copy only; 2 whose type changed between
+  copies.
+
+| Stage (the list's words) | Proposals | Range, median of each side |
+|---|---|---|
+| Assessment "Complete", measured | 92 | at least 0.47 years, at most 2.15 years |
+| "Complete" already in the first copy holding it | 79 | (an upper bound each) |
+| Still "Active" or "On-Hold" on 14 December 2026 | 53 | waited at least 0.16 to 7.95 years |
+| "Committed" = Yes, measured | 69 | at least 1.17 years, at most 2.67 years |
+| The Committed flag cleared after a Yes, measured | 36 | at least 2.63 years, at most 4.12 years |
+| "Withdrawn", measured | 24 | at least 1.64 years, at most 2.79 years |
+
+- **What it is not.** The ranges are wide: the start is a year, and the early copies are a year apart. The cleared
+  Committed flag is a change in the list, not a reading of what it means: the page today does not say. The status
+  words are kept as written. No proposal left the list in any copy.
+
 ## ERCOT (Texas): aggregates only (chain 870, 11 December 2026)
 
 Texas is the third US jurisdiction in `large_load_wait_summary`, beside the New York ISO and Bonneville, but not in the same way. **ERCOT publishes no request by name, number or size**, so no Texas wait can be followed request by request as New York's and Bonneville's are. The monthly report ERCOT's Nodal Protocol section 3.2.7 asks for (NPRR1267, approved by the Commission in 2025) would aggregate requests by load zone, transmission provider, load type, the quarter the request was submitted, the quarter energization was requested, size and status, with at least five customers a category; ERCOT's list of approved revision requests gives it no effective date ("upon system implementation"), and no such report is posted. ERCOT's monthly queue charts are pictures, and the ERW reads no number off a picture.
@@ -113,6 +155,27 @@ What ERCOT does state, in dated documents, is read by code from the documents as
 - **Batch Zero** (`llwaitsum:ercot:batch_zero_qualified`): 344 loads qualified on the verification (the audit report's table, page 7; 18 disqualified); ERCOT was required to publish the Batch Zero study's report on 9 April 2027 (page 10). No energization date is stated for them, so no interval is made.
 
 ERCOT's terms allow its raw data to be "used, reproduced, and redistributed in compilations, charts, and analyses", so Texas's rows carry the verdict public; the table stays internal while any publisher's rows are.
+
+**Held from documents the connector does not reach (chain 900, 14 December 2026).** ERCOT's approved-to-energize
+figure is also held from 13 dated documents: its Monthly Operational Overviews of June to October 2026, which state the
+status update's sentences since July 2026, and its "LLI Queue Status Update" decks of 2023 and 2024 under /files/docs/.
+They are read with the connector's own functions and kept in an internal table beside the public one. The two decks of
+2022 state no figure in words. With them the figure runs from 2,620 MW on 31 May 2023 to 9,456 MW on 17 November 2026,
+unchanged in the four overviews after ERCOT's pause of 3 August 2026. These are totals: no Texas wait is followed
+request by request.
+
+**Batch Zero's scale, and the utilities' own figures (chain 900, 15 December 2026).** The verification's report gives
+the megawatts beside the count (Table 1, page 7): 180,072 MW qualified, 72,776 MW of it as base load (208 loads) and
+107,296 MW as studied load (136 loads), and 11,237 MW disqualified. Its Table 2 (page 13) gives ERCOT's conditional
+classification of 3 September 2026: 362 loads of 194.3 GW included (204 as base load, 66.4 GW; 158 studied, 127.9 GW)
+and 373 loads of 302.2 GW excluded. The report's sentence in its section 4.1 (page 17) says 234 loads qualified where
+both copies of its table say 344; the summary takes the table's 344. Three Texas wires utilities state their own Batch
+Zero figures in their filings with the SEC: Oncor, about 44 GW expected to be eligible (6 August 2026), then ERCOT's
+conditional classification of about 24 GW as base load, 10 GW of it already energized, and 21 GW as studied load (5
+November); AEP Texas, letters of agreement for about 49 GW by 2031 and 45 GW of prospective load seeking Batch Zero (28
+October); CenterPoint Houston Electric, about 14 GW submitted, of which about 10 GW of base load and 2 GW of studied load
+remain (27 October). Each counts a different stage, so they are not added together, and no interval is made from any of
+them: against ERCOT's 9,456 MW approved to energize they show the scale a Texas wait sits in, not its length.
 
 ## ISO New England: nothing can be followed
 
@@ -175,6 +238,24 @@ note give counts and days only. The table, the copies and the working files besi
 - **The copies published since 9 October.** NYISO's workbook (one copy), Bonneville's workbook (one copy: it was not asked before this session, since the connector skipped an address it had saved; Bonneville publishes again at that one address, and it is now asked on every pull, as NYISO's is), and Alberta's lists of October and November 2026 (the connector took the newest month only, and now takes every month after the oldest held). Grant County PUD's page links the same queue file as on 9 October (dated 30 July 2026). ERCOT's committee pages list no status report newer than those held. The Internet Archive's listings were not asked again (the connector keeps a listing once; refreshing it would rewrite the saved listings): the copies since 9 October come from the publishers.
 - **The pull against this goal's ceilings** (300 requests, 1 GB): 6 robots files, 6 terms pages, 99 to the publishers (89 of them ERCOT's committee and meeting pages, back to 2022); about 7 MB. The connector's own ceilings across every session: 484 of 1,500 requests.
 - **Other publishers.** The research pass of 13 November (`docs/research/large_load/utilities_2026-11-13.csv`) read 122 rules; 78 rows have a queue_size other than "not published", 43 of them a figure of their own (the others point to another row), and none publishes a dated list of load requests with its own identifiers: each prints a total (MW requested or committed, or a count of requests). Those are kept as dated totals in `utility_large_load_queue_totals` (below), not followed.
+
+## Brought current (chain 900, 14 December 2026)
+
+- **Robots read first.** NYISO, Grant County PUD and Bonneville answered 200, and no rule touches the paths asked;
+  Alberta's operator answered 404 (no file). None names an AI agent.
+- **The publishers' current copies only** (the Internet Archive's listings were not asked again): 6 requests. NYISO's
+  workbook, Grant County PUD's transmission page and its queue (now at a new address under
+  `/images/2026/Transmission-Queue/`), Bonneville's workbook, Alberta's reporting page and its December list. The
+  connector's own ceilings across every session: 490 of 1,500 requests, 95.9 MB of 3 GB.
+- **What changed.** The table holds 2,819 rows (2,745 on 16 November). Requests followed: Alberta 232 (217), Bonneville
+  458 (453), Grant County PUD 1 (1), New York ISO 77 (74). 32 rows are measured that were not: 26 Bonneville's, 4
+  Alberta's, 2 New York's. **Alberta's request to energized (read this way since 21 December 2026, the
+  owner's ruling): a median of 40.20 to 40.87 months, over the requests that do not ask to cut load.** Only 24 of those
+  160 requests have finished; many of the rest are still waiting, so the median of all of them, once they finish, may be
+  longer. The figure over every request is 5.55 to 8.77 months (45 measured; 44 and 8.66 to 10.66 months in the
+  November reading), and it says little of a wait for power: 21 of the 45 ask for less than the load had contracted,
+  and those take 2.37 to 4.86 months. Bonneville's request to energized: 78 measured, 67.20 to
+  127.56 months (77, 67.52 to 128.53). New York's request to energized: still none measured; 56 lower bounds.
 
 ## The public summary: `large_load_wait_summary` (session 7008)
 

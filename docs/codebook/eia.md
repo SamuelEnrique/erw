@@ -12,7 +12,7 @@ Drawn from `warehouse/metadata/variables/` by `warehouse/codebook/build_docs.py`
 - [`eia_basin_production_monthly`](#eia_basin_production_monthly): One producing region's monthly crude oil production or marketed natural gas production, as EIA's Short-Term Energy Outlook gives its history.
 - [`eia_biofuel_plants`](#eia_biofuel_plants): One fuel ethanol, biodiesel or renewable diesel plant's production capacity as of 1 January of one year (Form EIA-819); a plant appears once a year.
 - [`eia_capacity_factors_annual`](#eia_capacity_factors_annual): One energy source and technology's yearly capacity factor or time adjusted capacity for U.S. utility-scale generators, from EIA's Electric Power Annual Tables 4.8.A and 4.8.B.
-- [`eia_capacity_factors_monthly`](#eia_capacity_factors_monthly): One energy source and technology's monthly capacity factor or time adjusted capacity for U.S. utility-scale generators, from EIA's Electric Power Annual Tables 4.8.A and 4.8.B.
+- [`eia_capacity_factors_monthly`](#eia_capacity_factors_monthly): One energy source and technology's monthly capacity factor or time adjusted capacity for U.S. utility-scale generators, from EIA's Electric Power Annual Tables 4.8.A and 4.8.B, and for the months after them from its Electric Power Monthly Tables 6.07.A and 6.07.B.
 - [`eia_cbecs_commercial_buildings`](#eia_cbecs_commercial_buildings): One category of commercial buildings (by a building characteristic, or all buildings) and one figure from EIA's 2018 Commercial Buildings Energy Consumption Survey tables C1, C2 and E1.
 - [`eia_co2_state_annual`](#eia_co2_state_annual): One state's (or the nation's) energy-related carbon dioxide emissions of one sector and one fuel for one year.
 - [`eia_coal_delivered_price_annual`](#eia_coal_delivered_price_annual): One state's, census division's or the nation's yearly average delivered price of coal to one consuming sector.
@@ -110,7 +110,7 @@ Drawn from `warehouse/metadata/variables/` by `warehouse/codebook/build_docs.py`
 - [`eia_uranium_facilities`](#eia_uranium_facilities): One U.S. uranium mill or heap leach facility (Table 3) or in-situ recovery plant (Table 4) of EIA's Domestic Uranium Production Report, with its owner, place, capacity and operating status by period.
 - [`eia_uranium_marketing_annual`](#eia_uranium_marketing_annual): One year's figure of EIA's Uranium Marketing Annual Report summary tables for the U.S. (uranium bought by reactor owners and operators and its price, feed, enrichment, loadings, foreign trade or inventories).
 - [`eia_uranium_production_quarterly`](#eia_uranium_production_quarterly): One U.S. facility's (or EIA's total) uranium concentrate production in one quarter, or the number of facilities of one kind producing at the end of a year or the latest quarter.
-- [`eia_wood_pellets_monthly`](#eia_wood_pellets_monthly): One month's figure from EIA's Monthly Densified Biomass Fuel Report (wood pellets) for a region, the U.S. or a feedstock type (a price, a feedstock cost, facilities or employees).
+- [`eia_wood_pellets_monthly`](#eia_wood_pellets_monthly): One month's figure from EIA's Monthly Densified Biomass Fuel Report (wood pellets) for a region, the U.S., a feedstock type or a fuel type (a price, a feedstock cost, export or production tonnage, facilities or employees).
 - [`eia_world_coal_annual`](#eia_world_coal_annual): One country's or region's yearly coal figure (production, consumption, trade or reserves) for one coal product, from EIA's International Energy Statistics bulk file.
 - [`eia_world_electricity_annual`](#eia_world_electricity_annual): One country's or region's yearly electricity figure (generation by product, consumption, trade, losses or capacity), from EIA's International Energy Statistics bulk file.
 - [`eia_world_energy_co2_annual`](#eia_world_energy_co2_annual): One country's or region's yearly total primary energy production or consumption (in all or by source) or energy-related CO2 emissions, from EIA's International Energy Statistics bulk file.
@@ -423,13 +423,14 @@ Variables (2):
 
 ### `eia_capacity_factors_monthly`
 
-One energy source and technology's monthly capacity factor or time adjusted capacity for U.S. utility-scale generators, from EIA's Electric Power Annual Tables 4.8.A and 4.8.B.
+One energy source and technology's monthly capacity factor or time adjusted capacity for U.S. utility-scale generators, from EIA's Electric Power Annual Tables 4.8.A and 4.8.B, and for the months after them from its Electric Power Monthly Tables 6.07.A and 6.07.B.
 
-Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 1224.
+Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-12-22: 1530.
 
 - **Time:** ts_utc is the first day of the month at 00:00:00Z (freq P1M).
 - **Revisions:** Rewritten whole by each run (write_snapshot); vintage is the workbook's last-modified time.
 - **Source:** eia:electric_power_annual U.S. Energy Information Administration, Electric Power Annual (https://www.eia.gov/electricity/annual/)
+- **Source:** eia:electric_power_monthly U.S. Energy Information Administration, Electric Power Monthly (https://www.eia.gov/electricity/monthly/)
 - **Method note:** [`docs/methods/eia_capacity_factors.md`](../methods/eia_capacity_factors.md)
 - **Cite as:** U.S. Energy Information Administration (EIA). Electric Power Annual (Tables 4.8.A, 4.8.B and 8.1). Via the Energy Research Warehouse (ERW), table `eia_capacity_factors_monthly`.
 
@@ -437,24 +438,24 @@ Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: sour
 |---|---|---|---|---|---|
 | `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: eia_epa_cf:<energy source>:<technology>, all where EIA gives no technology | none | text | eia_epa_cf:coal:all, eia_epa_cf:geothermal:all, eia_epa_cf:hydroelectric:all, eia_epa_cf:natural_gas:combined_cycle, eia_epa_cf:natural_gas:gas_turbine, eia_epa_cf:natural_gas:internal_combustion, eia_epa_cf:natural_gas:steam_turbine, eia_epa_cf:nuclear:all, eia_epa_cf:other_biomass:all, eia_epa_cf:other_fossil_gas:all, eia_epa_cf:petroleum:gas_turbine, eia_epa_cf:petroleum:internal_combustion, eia_epa_cf:petroleum:steam_turbine, eia_epa_cf:solar:photovoltaic, eia_epa_cf:solar:thermal, eia_epa_cf:wind:all, eia_epa_cf:wood:all | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
-| `ts_utc` | The time of the observation, in UTC | none | utc time | 2023-01-01T00:00:00Z to 2025-12-01T00:00:00Z; 36 distinct | 0 |
-| `value` | The number observed, in the row's unit | the row's unit column | number | 0.009 to 293802.5; 744 distinct | 0 |
+| `ts_utc` | The time of the observation, in UTC | none | utc time | 2023-01-01T00:00:00Z to 2026-09-01T00:00:00Z; 45 distinct | 0 |
+| `value` | The number observed, in the row's unit | the row's unit column | number | 0.009 to 294997.3; 874 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MW, ratio | 0 |
 | `freq` | How long the interval of the row is | none | text | P1M | 0 |
 | `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: US on every row | none | text | US | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1224 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1530 |
 | `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: EIA's row name (source, technology) | none | text | Coal, Geothermal, Hydroelectric, Natural Gas, Combined Cycle, Natural Gas, Gas Turbine, Natural Gas, Internal Combustion, Natural Gas, Steam Turbine, Nuclear, Other Biomass, Other Fossil Gas, Petroleum, Gas Turbine, Petroleum, Internal Combustion, Petroleum, Steam Turbine, Solar, Photovoltaic, Solar, Thermal, Wind, Wood | 0 |
-| `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | eia:electric_power_annual | 0 |
-| `source_url` | The address of the exact document the row was read from | none | text | https://www.eia.gov/electricity/annual/xls/epa_04_08_a.xlsx, https://www.eia.gov/electricity/annual/xls/epa_04_08_b.xlsx | 0 |
-| `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-23T14:07:24Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC. Here: The workbook's last-modified time from EIA's server | none | utc time | 2026-10-19T22:48:17Z, 2026-10-19T22:48:21Z | 0 |
+| `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | eia:electric_power_annual, eia:electric_power_monthly | 0 |
+| `source_url` | The address of the exact document the row was read from | none | text | https://www.eia.gov/electricity/annual/xls/epa_04_08_a.xlsx, https://www.eia.gov/electricity/annual/xls/epa_04_08_b.xlsx, https://www.eia.gov/electricity/monthly/xls/table_6_07_a.xlsx, https://www.eia.gov/electricity/monthly/xls/table_6_07_b.xlsx | 0 |
+| `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-23T14:07:24Z, 2026-12-22T03:34:35Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The workbook's last-modified time from EIA's server | none | utc time | 2026-10-19T22:48:17Z, 2026-10-19T22:48:21Z, 2026-11-18T20:55:16Z, 2026-11-18T20:55:20Z | 0 |
 
 Variables (2):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `capacity_factor` | Capacity factor in the month: the energy generated over what the capacity could make, a ratio | ratio | 612 | 2023-01-01T00:00:00Z | 2025-12-01T00:00:00Z |
-| `time_adjusted_capacity` | Summer capacity in operation the whole month, MW | MW | 612 | 2023-01-01T00:00:00Z | 2025-12-01T00:00:00Z |
+| `capacity_factor` | Capacity factor in the month: the energy generated over what the capacity could make, a ratio | ratio | 765 | 2023-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `time_adjusted_capacity` | Summer capacity in operation the whole month, MW | MW | 765 | 2023-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
 
 ### `eia_cbecs_commercial_buildings`
 
@@ -4204,41 +4205,44 @@ Variables (2):
 
 ### `eia_wood_pellets_monthly`
 
-One month's figure from EIA's Monthly Densified Biomass Fuel Report (wood pellets) for a region, the U.S. or a feedstock type (a price, a feedstock cost, facilities or employees).
+One month's figure from EIA's Monthly Densified Biomass Fuel Report (wood pellets) for a region, the U.S., a feedstock type or a fuel type (a price, a feedstock cost, export or production tonnage, facilities or employees).
 
-Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 2090.
+Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-12-22: 3827.
 
 - **Time:** ts_utc is the first day of the month at 00:00:00Z (freq P1M).
-- **Revisions:** Rewritten whole by each run (write_snapshot). vintage is not filled.
-- **Source:** eia:densified-biomass U.S. Energy Information Administration, Monthly Densified Biomass Fuel Report (API v2, routes densified-biomass/sales-and-price-by-region, export-sales-and-price, capacity-by-region) (https://www.eia.gov/biofuels/biomass/)
+- **Revisions:** Rewritten whole by each run (write_snapshot). vintage is filled only on the rows read from the report's own pages: the date EIA saved or released the page.
+- **Source:** eia:densified-biomass U.S. Energy Information Administration, Monthly Densified Biomass Fuel Report (API v2, routes densified-biomass/sales-and-price-by-region, export-sales-and-price, production-by-region, capacity-by-region, feedstocks-and-cost) (https://www.eia.gov/biofuels/biomass/)
+- **Source:** eia:densified-biomass-report the same report's own page and the page of each month (https://www.eia.gov/biofuels/biomass/)
 - **Method note:** [`docs/methods/eia_wood_pellets_monthly.md`](../methods/eia_wood_pellets_monthly.md)
 - **Cite as:** U.S. Energy Information Administration (EIA). Monthly Densified Biomass Fuel Report (API v2). Via the Energy Research Warehouse (ERW), table `eia_wood_pellets_monthly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: eia_wood_pellets:<sales\|export\|capacity\|feedstocks>:<region or fuel type> | none | text | eia_wood_pellets:capacity:EAST, eia_wood_pellets:capacity:SOUTH, eia_wood_pellets:capacity:US-TOTAL, eia_wood_pellets:capacity:WEST, eia_wood_pellets:export:US, eia_wood_pellets:feedstocks:OR, eia_wood_pellets:feedstocks:RP, eia_wood_pellets:feedstocks:SR, eia_wood_pellets:feedstocks:WPMR, eia_wood_pellets:sales:EAST, eia_wood_pellets:sales:SOUTH, eia_wood_pellets:sales:US-TOTAL, eia_wood_pellets:sales:WEST | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: eia_wood_pellets:<sales\|export\|capacity\|feedstocks>:<region or fuel type>, or eia_wood_pellets:production:<region>:<fuel type> | none | text | eia_wood_pellets:capacity:EAST, eia_wood_pellets:capacity:SOUTH, eia_wood_pellets:capacity:US-TOTAL, eia_wood_pellets:capacity:WEST, eia_wood_pellets:export:US, eia_wood_pellets:feedstocks:OR, eia_wood_pellets:feedstocks:RP, eia_wood_pellets:feedstocks:SR, eia_wood_pellets:feedstocks:WPMR, eia_wood_pellets:production:EAST:CBL, eia_wood_pellets:production:EAST:WPPS, eia_wood_pellets:production:EAST:WPU, eia_wood_pellets:production:SOUTH:CBL, eia_wood_pellets:production:SOUTH:WPPS, eia_wood_pellets:production:SOUTH:WPU, eia_wood_pellets:production:US-TOTAL:CBL, eia_wood_pellets:production:US-TOTAL:WPPS, eia_wood_pellets:production:US-TOTAL:WPU, eia_wood_pellets:production:WEST:CBL, eia_wood_pellets:production:WEST:WPPS, eia_wood_pellets:production:WEST:WPU, eia_wood_pellets:sales:EAST, eia_wood_pellets:sales:SOUTH, eia_wood_pellets:sales:US-TOTAL, eia_wood_pellets:sales:WEST | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
-| `ts_utc` | The time of the observation, in UTC | none | utc time | 2016-01-01T00:00:00Z to 2026-05-01T00:00:00Z; 125 distinct | 0 |
-| `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 2610.0; 1370 distinct | 0 |
-| `unit` | The unit of the row's value | none | text | USD/short_ton, count | 0 |
+| `ts_utc` | The time of the observation, in UTC | none | utc time | 2016-01-01T00:00:00Z to 2026-09-01T00:00:00Z; 129 distinct | 0 |
+| `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 943200.0; 2205 distinct | 0 |
+| `unit` | The unit of the row's value | none | text | USD/short_ton, count, short_ton | 0 |
 | `freq` | How long the interval of the row is | none | text | P1M | 0 |
 | `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: US on every row, the regions included | none | text | US | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 2090 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: EIA's region or fuel type name | none | text | EAST, Other Residuals, Roundwood/Pulpwood, SOUTH, Sawmill Residuals, US, US-TOTAL, WEST, Wood Product Manufacturing Residuals | 0 |
-| `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | eia:densified-biomass | 0 |
-| `source_url` | The address of the exact document the row was read from | none | text | https://api.eia.gov/v2/densified-biomass/capacity-by-region/data/?api_key=REDACTED&frequency=monthly&data%5B%5D=number-of-facilities&data%5B%5D=number-of-fte-employees&start=2016-01, https://api.eia.gov/v2/densified-biomass/export-sales-and-price/data/?api_key=REDACTED&frequency=monthly&data%5B%5D=average-price&start=2016-01, https://api.eia.gov/v2/densified-biomass/feedstocks-and-cost/data/?api_key=REDACTED&frequency=monthly&data%5B%5D=cost&start=2016-01, https://api.eia.gov/v2/densified-biomass/sales-and-price-by-region/data/?api_key=REDACTED&frequency=monthly&data%5B%5D=average-price&start=2016-01 | 0 |
-| `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-21T23:57:46Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC. Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 2090 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 3827 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: EIA's region, feedstock or fuel type name | none | text | EAST, EAST, Compressed Bricks Log, EAST, Wood Pellets Premium Standard, EAST, Wood Pellets Utility, Other Residuals, Roundwood/Pulpwood, SOUTH, SOUTH, Compressed Bricks Log, SOUTH, Wood Pellets Premium Standard, SOUTH, Wood Pellets Utility, Sawmill Residuals, US, US-TOTAL, US-TOTAL, Compressed Bricks Log, US-TOTAL, Wood Pellets Premium Standard, US-TOTAL, Wood Pellets Utility, WEST, WEST, Compressed Bricks Log, WEST, Wood Pellets Premium Standard, WEST, Wood Pellets Utility, Wood Product Manufacturing Residuals | 0 |
+| `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | eia:densified-biomass, eia:densified-biomass-report | 0 |
+| `source_url` | The address of the exact document the row was read from | none | text | https://api.eia.gov/v2/densified-biomass/capacity-by-region/data/?api_key=REDACTED&frequency=monthly&data%5B%5D=number-of-facilities&data%5B%5D=number-of-fte-employees&start=2016-01, https://api.eia.gov/v2/densified-biomass/export-sales-and-price/data/?api_key=REDACTED&frequency=monthly&data%5B%5D=average-price&data%5B%5D=quantity&start=2016-01, https://api.eia.gov/v2/densified-biomass/feedstocks-and-cost/data/?api_key=REDACTED&frequency=monthly&data%5B%5D=cost&start=2016-01, https://api.eia.gov/v2/densified-biomass/production-by-region/data/?api_key=REDACTED&frequency=monthly&data%5B%5D=production&start=2016-01, https://api.eia.gov/v2/densified-biomass/sales-and-price-by-region/data/?api_key=REDACTED&frequency=monthly&data%5B%5D=average-price&start=2016-01, https://www.eia.gov/biofuels/biomass/?year=2019&month=01, https://www.eia.gov/biofuels/biomass/?year=2019&month=02, https://www.eia.gov/biofuels/biomass/?year=2019&month=03, https://www.eia.gov/biofuels/biomass/?year=2019&month=04, https://www.eia.gov/biofuels/biomass/?year=2019&month=05, https://www.eia.gov/biofuels/biomass/?year=2019&month=06, https://www.eia.gov/biofuels/biomass/?year=2019&month=07, https://www.eia.gov/biofuels/biomass/?year=2019&month=08, https://www.eia.gov/biofuels/biomass/?year=2019&month=09, https://www.eia.gov/biofuels/biomass/?year=2019&month=10, https://www.eia.gov/biofuels/biomass/?year=2019&month=11, https://www.eia.gov/biofuels/biomass/?year=2019&month=12, https://www.eia.gov/biofuels/biomass/densified_biomass_data.json | 0 |
+| `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-12-22T00:34:29Z, 2026-12-22T00:34:32Z, 2026-12-22T00:34:47Z, 2026-12-22T00:34:50Z, 2026-12-22T00:34:53Z, 2026-12-22T00:34:57Z, 2026-12-22T00:35:00Z, 2026-12-22T00:35:03Z, 2026-12-22T00:35:06Z, 2026-12-22T00:35:10Z, 2026-12-22T00:35:13Z, 2026-12-22T00:35:17Z, 2026-12-22T00:36:32Z, 2026-12-22T03:33:04Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The date EIA saved or released the report page; empty on the rows of its data service | none | utc time | 2019-04-16T00:00:00Z, 2019-05-15T00:00:00Z, 2019-06-18T00:00:00Z, 2019-07-17T00:00:00Z, 2019-08-21T00:00:00Z, 2019-09-18T00:00:00Z, 2019-10-16T00:00:00Z, 2019-11-20T00:00:00Z, 2019-12-18T00:00:00Z, 2020-02-20T00:00:00Z, 2020-03-18T00:00:00Z, 2026-12-14T14:04:25Z | 3705 |
 
-Variables (5):
+Variables (7):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `domestic_price` | Average price of domestic sales of densified biomass in the region, USD per short ton | USD/short_ton | 500 | 2016-01-01T00:00:00Z | 2026-05-01T00:00:00Z |
-| `export_price` | Average price of densified biomass exports, USD per short ton | USD/short_ton | 113 | 2016-01-01T00:00:00Z | 2026-05-01T00:00:00Z |
-| `facilities` | Number of densified biomass facilities in the region | count | 500 | 2016-01-01T00:00:00Z | 2026-05-01T00:00:00Z |
-| `feedstock_cost` | Cost of the feedstock type, USD per short ton | USD/short_ton | 477 | 2016-01-01T00:00:00Z | 2026-05-01T00:00:00Z |
-| `fte_employees` | Full-time equivalent employees of the region's facilities | count | 500 | 2016-01-01T00:00:00Z | 2026-05-01T00:00:00Z |
+| `domestic_price` | Average price of domestic sales of densified biomass in the region, USD per short ton | USD/short_ton | 516 | 2016-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `export_price` | Average price of densified biomass exports, USD per short ton | USD/short_ton | 129 | 2016-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `export_quantity` | Densified biomass that US manufacturers sold for export in the month, short tons | short_ton | 129 | 2016-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `facilities` | Number of densified biomass facilities in the region | count | 516 | 2016-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `feedstock_cost` | Cost of the feedstock type, USD per short ton | USD/short_ton | 489 | 2016-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `fte_employees` | Full-time equivalent employees of the region's facilities | count | 516 | 2016-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `production` | Densified biomass produced in the region in the month, of the fuel type, short tons | short_ton | 1532 | 2016-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
 
 ### `eia_world_coal_annual`
 

@@ -1,0 +1,1159 @@
+{
+ "version": 1,
+ "key": "lng",
+ "niche": "US LNG export terminals",
+ "geography": "United States",
+ "built": "2026-12-18",
+ "built_from": [
+  "docs/state/c930/reports/lng_try1.md",
+  "docs/state/c930/reports/lng_try2.md",
+  "docs/state/c930/reports/lng_try3.md",
+  "docs/state/c930/reports/lng_try4.md",
+  "docs/state/c930/reports/lng_try5.md",
+  "docs/state/c950/company_faults_c945.json"
+ ],
+ "companies": [
+  {
+   "name": "Cheniere Energy, Inc.",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.eia.gov/todayinenergy/detail.php?id=68144",
+     "https://www.sec.gov/Archives/edgar/data/1383650/000138365026000038/cqp-20260930.htm",
+     "https://lngir.cheniere.com/news-events/press-releases/detail/348/cheniere-signs-long-term-sale-and-purchase-agreements-to",
+     "https://finance.yahoo.com/energy/articles/cheniere-petrobras-sign-long-term-123000754.html"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "| Cheniere Energy, Inc. | NYSE: LNG | Public |",
+    "ticker": "NYSE: LNG"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Venture Global, Inc.",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000072/vg-20261007.htm",
+     "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000018/cp2phase2fidpressrelease.htm",
+     "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000091/vgincq32026earningsrelease.htm"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "| Venture Global, Inc. | NYSE: VG | Public |",
+    "ticker": "NYSE: VG"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "lng_try3 b",
+     "says": "Venture Global LNG's revolver is missing"
+    },
+    {
+     "cell": "round",
+     "reader": "lng_try5 a",
+     "says": "Venture Global's revolver is missing from Capital"
+    },
+    {
+     "cell": "round",
+     "reader": "lng_try5 b",
+     "says": "Venture Global's revolver is missing from Capital"
+    }
+   ]
+  },
+  {
+   "name": "Caturus LLC",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/caturus-announces-final-investment-decision-for-9-5-mtpa-commonwealth-lng-export-facility-in-cameron-la-302773264.html"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "| Caturus LLC | | Private |"
+   },
+   "owner": null,
+   "round": {
+    "value": "financing, USD 1.2 billion, May 2026, CPP Investments",
+    "date": "2026-05-15",
+    "kind": "financing",
+    "amount": "USD 1.2 billion",
+    "class": "investment",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/caturus-announces-final-investment-decision-for-9-5-mtpa-commonwealth-lng-export-facility-in-cameron-la-302773264.html"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "financing, USD 1.2 billion, May 2026, CPP Investments"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "lng_try1 a",
+     "says": "Golden Pass, Louisiana LNG, Cameron, Southern LNG, Caturus and others carry no status or owner"
+    },
+    {
+     "cell": "round",
+     "reader": "lng_try1 a",
+     "says": "SPL term loan, CPP into Caturus, XRG purchase and HPS into Texas LNG missing"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "lng_try1 b",
+     "says": "Golden Pass, Caturus, Delfin, Cameron, Louisiana LNG, Bechtel and others lack status and owner"
+    },
+    {
+     "cell": "round",
+     "reader": "lng_try1 b",
+     "says": "SPL term loan, CPP into Caturus, HPS into Texas LNG, KKR and Sempra missing"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "lng_try2 a",
+     "says": "Kimmeridge is not named as Caturus's owner"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "lng_try2 b",
+     "says": "Caturus's controlling owner Kimmeridge not named"
+    },
+    {
+     "cell": "round",
+     "reader": "lng_try5 a",
+     "says": "Caturus row lists only CPP's USD 1.2 billion"
+    }
+   ]
+  },
+  {
+   "name": "Delfin Midstream Inc.",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://delfinmidstream.com/wp-content/uploads/2026/06/Delfin_FID-Press-Release.pdf",
+     "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/060326-delfin-reaches-final-investment-decision-on-us-first-floating-lng-export-project"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "| Delfin Midstream Inc. | | Private |"
+   },
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "round: lng_try5 gives one, and its reader writes: Delfin shown as not disclosed though its release states USD 5 billion",
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "lng_try1 a",
+     "says": "Delfin's final investment decision is entered as its latest round"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "lng_try1 b",
+     "says": "Golden Pass, Caturus, Delfin, Cameron, Louisiana LNG, Bechtel and others lack status and owner"
+    },
+    {
+     "cell": "round",
+     "reader": "lng_try1 b",
+     "says": "Delfin amount called undisclosed though public and stated in the company row"
+    },
+    {
+     "cell": "round",
+     "reader": "lng_try2 a",
+     "says": "Delfin's USD 5 billion FID figure is entered as its latest round"
+    },
+    {
+     "cell": "round",
+     "reader": "lng_try2 b",
+     "says": "Delfin's USD 5 billion FID value entered as its latest round"
+    },
+    {
+     "cell": "round",
+     "reader": "lng_try3 b",
+     "says": "Delfin's USD 3.6 billion debt, in the report's own source, is missing"
+    },
+    {
+     "cell": "round",
+     "reader": "lng_try4 b",
+     "says": "Delfin's debt and co-investors, in the report's own source, are missing"
+    },
+    {
+     "cell": "round",
+     "reader": "lng_try5 a",
+     "says": "Delfin shown as not disclosed though its release states USD 5 billion"
+    },
+    {
+     "cell": "round",
+     "reader": "lng_try5 b",
+     "says": "Delfin's USD 5 billion decision shown as not disclosed"
+    }
+   ]
+  },
+  {
+   "name": "Golden Pass LNG",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.eia.gov/todayinenergy/detail.php?id=67564",
+     "https://www.energy.gov/documents/20260401-doegp-semi-annual-reportpdf"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "| Golden Pass LNG | | Private |"
+   },
+   "owner": {
+    "value": "QatarEnergy (70%) and ExxonMobil (30%)",
+    "pages": [
+     "https://www.eia.gov/todayinenergy/detail.php?id=67564",
+     "https://www.energy.gov/documents/20260401-doegp-semi-annual-reportpdf"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "Joint venture of QatarEnergy (70%) and ExxonMobil (30%)"
+   },
+   "round": null,
+   "gaps": [
+    "round: no try gives a round with a date"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "lng_try1 a",
+     "says": "Golden Pass, Louisiana LNG, Cameron, Southern LNG, Caturus and others carry no status or owner"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "lng_try1 b",
+     "says": "Golden Pass, Caturus, Delfin, Cameron, Louisiana LNG, Bechtel and others lack status and owner"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "lng_try2 a",
+     "says": "Golden Pass, Cameron LNG and Sempra Infrastructure Partners mislabelled Subsidiary"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "lng_try2 b",
+     "says": "Golden Pass, Cameron LNG and Sempra Infrastructure Partners mislabelled"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "lng_try5 a",
+     "says": "Golden Pass LNG's status label is loose"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "lng_try5 b",
+     "says": "Golden Pass LNG given status Private"
+    }
+   ]
+  },
+  {
+   "name": "NextDecade Corporation",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000043/next-20260702.htm",
+     "https://finance.yahoo.com/news/xrg-increase-stake-nextdecade-rio-131517247.html"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "| NextDecade Corporation | Nasdaq: NEXT | Public |",
+    "ticker": "Nasdaq: NEXT"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Southern LNG Company, L.L.C.",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.energy.gov/sites/default/files/2026-04/ord5404.pdf"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "| Southern LNG Company, L.L.C. | | Subsidiary |"
+   },
+   "owner": {
+    "value": "Kinder Morgan, Inc",
+    "pages": [
+     "https://www.energy.gov/sites/default/files/2026-04/ord5404.pdf"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "a wholly owned indirect subsidiary of Kinder Morgan, Inc."
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "lng_try1 a",
+     "says": "Golden Pass, Louisiana LNG, Cameron, Southern LNG, Caturus and others carry no status or owner"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "lng_try3 a",
+     "says": "Southern LNG row omits Elba Liquefaction Company and its owners"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "lng_try3 b",
+     "says": "Southern LNG row omits EIG's share of Elba liquefaction"
+    }
+   ]
+  },
+  {
+   "name": "Cameron LNG, LLC",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://cameronlng.com/about-us/",
+     "https://www.energy.gov/sites/default/files/2026-04/ord3846-C.pdf"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "| Cameron LNG, LLC | | Private |"
+   },
+   "owner": {
+    "value": "Sempra Infrastructure, Mitsui & Co., Mitsubishi Corporation, TotalEnergies and NYK Line",
+    "pages": [
+     "https://cameronlng.com/about-us/",
+     "https://www.energy.gov/sites/default/files/2026-04/ord3846-C.pdf"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "its partners are Sempra Infrastructure, Mitsui & Co., Mitsubishi Corporation, TotalEnergies and NYK Line"
+   },
+   "round": null,
+   "gaps": [
+    "round: no try gives a round with a date"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "lng_try1 a",
+     "says": "Golden Pass, Louisiana LNG, Cameron, Southern LNG, Caturus and others carry no status or owner"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "lng_try1 b",
+     "says": "Golden Pass, Caturus, Delfin, Cameron, Louisiana LNG, Bechtel and others lack status and owner"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "lng_try2 a",
+     "says": "Golden Pass, Cameron LNG and Sempra Infrastructure Partners mislabelled Subsidiary"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "lng_try2 b",
+     "says": "Golden Pass, Cameron LNG and Sempra Infrastructure Partners mislabelled"
+    }
+   ]
+  },
+  {
+   "name": "Louisiana LNG Infrastructure LLC",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.energy.gov/sites/default/files/2025-12/ord4373-C.pdf",
+     "https://www.eia.gov/todayinenergy/detail.php?id=67264"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "| Louisiana LNG Infrastructure LLC | | Subsidiary |"
+   },
+   "owner": null,
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [
+    "owner: lng_try5 names one, and its reader writes: Louisiana LNG row omits Stonepeak and Williams"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "lng_try1 a",
+     "says": "Golden Pass, Louisiana LNG, Cameron, Southern LNG, Caturus and others carry no status or owner"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "lng_try1 b",
+     "says": "Golden Pass, Caturus, Delfin, Cameron, Louisiana LNG, Bechtel and others lack status and owner"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "lng_try2 a",
+     "says": "Woodside row omits Stonepeak and Williams stakes in Louisiana LNG"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "lng_try2 b",
+     "says": "Stonepeak's 40% of Louisiana LNG Infrastructure is omitted"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "lng_try5 a",
+     "says": "Louisiana LNG row omits Stonepeak and Williams"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "lng_try5 b",
+     "says": "Louisiana LNG row omits Stonepeak's share"
+    }
+   ]
+  },
+  {
+   "name": "Plaquemines Expansion",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: no try states it",
+    "round: no try states the status, so whether a round applies is not known",
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": []
+  },
+  {
+   "name": "Argent LNG, LLC",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "| Argent LNG, LLC | | Subsidiary |"
+   },
+   "owner": {
+    "value": "Argent LNG HoldCo LLC",
+    "pages": [
+     "https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "its sole member is Argent LNG HoldCo LLC, in which Baker Hughes Energy Services LLC owns 5%"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "lng_try2 a",
+     "says": "Argent LNG shown as Subsidiary rather than privately held"
+    }
+   ]
+  },
+  {
+   "name": "Bechtel Energy Inc.",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1383650/000119312526482174/d175087d8k.htm",
+     "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000062/next-20260930.htm",
+     "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000054/sre-20260930.htm",
+     "https://www.bechtel.com/wp-content/uploads/2024/12/2020-Bechtel_Report_2020-ns-compressed.pdf"
+    ],
+    "from": "docs/state/c930/reports/lng_try2.md",
+    "said": "| Bechtel Energy Inc. | | Private |"
+   },
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "round: no try gives a round with a date",
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "lng_try1 b",
+     "says": "Golden Pass, Caturus, Delfin, Cameron, Louisiana LNG, Bechtel and others lack status and owner"
+    }
+   ]
+  },
+  {
+   "name": "Global Infrastructure Partners",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://finance.yahoo.com/news/xrg-increase-stake-nextdecade-rio-131517247.html",
+     "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/060326-delfin-reaches-final-investment-decision-on-us-first-floating-lng-export-project"
+    ],
+    "from": "docs/state/c930/reports/lng_try3.md",
+    "said": "| Global Infrastructure Partners | | Subsidiary |"
+   },
+   "owner": {
+    "value": "BlackRock",
+    "pages": [
+     "https://finance.yahoo.com/news/xrg-increase-stake-nextdecade-rio-131517247.html",
+     "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/060326-delfin-reaches-final-investment-decision-on-us-first-floating-lng-export-project"
+    ],
+    "from": "docs/state/c930/reports/lng_try3.md",
+    "said": "A subsidiary of BlackRock"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "lng_try3 b",
+     "says": "Global Infrastructure Partners' relation to BlackRock stated two ways"
+    }
+   ]
+  },
+  {
+   "name": "XRG",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://finance.yahoo.com/news/xrg-increase-stake-nextdecade-rio-131517247.html"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "| XRG | | Subsidiary |"
+   },
+   "owner": {
+    "value": "Abu Dhabi National Oil Company",
+    "pages": [
+     "https://finance.yahoo.com/news/xrg-increase-stake-nextdecade-rio-131517247.html"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "Energy investment company owned by the Abu Dhabi National Oil Company"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "lng_try1 a",
+     "says": "SPL term loan, CPP into Caturus, XRG purchase and HPS into Texas LNG missing"
+    },
+    {
+     "cell": "round",
+     "reader": "lng_try4 b",
+     "says": "XRG's stake purchase has no Capital row"
+    }
+   ]
+  },
+  {
+   "name": "Cheniere Energy Partners, L.P.",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://finance.yahoo.com/energy/articles/cheniere-announces-positive-final-investment-133000823.html?.tsrc=rss",
+     "https://www.sec.gov/Archives/edgar/data/3570/000000357026000005/lng-20251231.htm",
+     "https://lngir.cheniere.com/news-events/press-releases/detail/349/cheniere-reports-third-quarter-2026-results-raises-full",
+     "https://lngir.cheniere.com/news-events/press-releases/detail/354/cheniere-announces-positive-final-investment-decision-on"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "| Cheniere Energy Partners, L.P. | NYSE: CQP | Public |",
+    "ticker": "NYSE: CQP"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "lng_try5 a",
+     "says": "Cheniere Energy Partners' June 2026 note amount is understated"
+    }
+   ]
+  },
+  {
+   "name": "Sempra Infrastructure Partners, LP",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000057/sempra-20261112.htm",
+     "https://www.sec.gov/Archives/edgar/data/86521/000103220826000054/sre-20260930.htm"
+    ],
+    "from": "docs/state/c930/reports/lng_try4.md",
+    "said": "| Sempra Infrastructure Partners, LP | | Private |"
+   },
+   "owner": {
+    "value": "Owned 65% by the KKR Partners, 25% by Sempra and 10% by ADIA",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000057/sempra-20261112.htm",
+     "https://www.sec.gov/Archives/edgar/data/86521/000103220826000054/sre-20260930.htm"
+    ],
+    "from": "docs/state/c930/reports/lng_try4.md",
+    "said": "Owned 65% by the KKR Partners, 25% by Sempra and 10% by ADIA"
+   },
+   "round": null,
+   "gaps": [
+    "round: no try gives a round with a date"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "lng_try2 a",
+     "says": "Golden Pass, Cameron LNG and Sempra Infrastructure Partners mislabelled Subsidiary"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "lng_try2 b",
+     "says": "Golden Pass, Cameron LNG and Sempra Infrastructure Partners mislabelled"
+    },
+    {
+     "cell": "round",
+     "reader": "lng_try4 b",
+     "says": "Sempra Infrastructure Partners' round cell ignores the KKR purchase"
+    }
+   ]
+  },
+  {
+   "name": "Kinder Morgan, Inc.",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.energy.gov/sites/default/files/2026-04/ord5404.pdf",
+     "https://www.sec.gov/files/company_tickers_exchange.json"
+    ],
+    "from": "docs/state/c930/reports/lng_try2.md",
+    "said": "| Kinder Morgan, Inc. | KMI | Public |",
+    "ticker": "KMI"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "lng_try2 a",
+     "says": "Kinder Morgan row misses EIG's share of Elba liquefaction"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "lng_try2 b",
+     "says": "Kinder Morgan row misses who owns Elba's liquefaction"
+    }
+   ]
+  },
+  {
+   "name": "Woodside Energy Group Ltd",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/844551/000119312526427148/d166690dex991.htm",
+     "https://www.energy.gov/sites/default/files/2025-12/ord4373-C.pdf"
+    ],
+    "from": "docs/state/c930/reports/lng_try4.md",
+    "said": "| Woodside Energy Group Ltd | ASX: WDS, NYSE: WDS | Public |",
+    "ticker": "ASX: WDS, NYSE: WDS"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "lng_try2 a",
+     "says": "Woodside row omits Stonepeak and Williams stakes in Louisiana LNG"
+    }
+   ]
+  },
+  {
+   "name": "Sempra",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000057/sempra-20261112.htm",
+     "https://www.sec.gov/Archives/edgar/data/86521/000103220826000051/ex99_1x20260930xearningsta.htm",
+     "https://www.eia.gov/naturalgas/importsexports/liquefactioncapacity/U.S.liquefactioncapacity_2026_Q3.xlsx"
+    ],
+    "from": "docs/state/c930/reports/lng_try4.md",
+    "said": "| Sempra | NYSE: SRE | Public |",
+    "ticker": "NYSE: SRE"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "lng_try1 b",
+     "says": "SPL term loan, CPP into Caturus, HPS into Texas LNG, KKR and Sempra missing"
+    }
+   ]
+  },
+  {
+   "name": "Cove Point LNG, LP",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.energy.gov/documents/order-5436"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "| Cove Point LNG, LP | | Private |"
+   },
+   "owner": {
+    "value": "BHE GT&S, an indirect wholly owned subsidiary of Berkshire Hathaway Energy Company, owns 75% and Bowie Acquisitions LLC, an affiliate of Brookfield Asset Management Inc., 25%",
+    "pages": [
+     "https://www.energy.gov/documents/order-5436"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "BHE GT&S, an indirect wholly owned subsidiary of Berkshire Hathaway Energy Company, owns 75% and Bowie Acquisitions LLC, an affiliate of Brookfield Asset Management Inc., 25%"
+   },
+   "round": null,
+   "gaps": [
+    "round: no try gives a round with a date"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "lng_try3 a",
+     "says": "Cove Point row omits its 25% holder"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "lng_try3 b",
+     "says": "Cove Point row omits its 25% holder"
+    }
+   ]
+  },
+  {
+   "name": "Freeport LNG Development, L.P.",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.energy.gov/sites/default/files/2026-05/ord4374-B.pdf",
+     "https://www.jera.co.jp/en/corporate/business/projects/freeport"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "| Freeport LNG Development, L.P. | | Private |"
+   },
+   "owner": {
+    "value": "Freeport LNG Investments (63.5%), JERA (about 21.9%), Osaka Gas (10.8%) and JAPEX (about 3.8%)",
+    "pages": [
+     "https://www.energy.gov/sites/default/files/2026-05/ord4374-B.pdf",
+     "https://www.jera.co.jp/en/corporate/business/projects/freeport"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "its owners are Freeport LNG Investments (63.5%), JERA (about 21.9%), Osaka Gas (10.8%) and JAPEX (about 3.8%)"
+   },
+   "round": null,
+   "gaps": [
+    "round: no try gives a round with a date"
+   ],
+   "leads": []
+  },
+  {
+   "name": "BHE GT&S",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.bhegts.com/"
+    ],
+    "from": "docs/state/c930/reports/lng_try4.md",
+    "said": "| BHE GT&S | | Subsidiary |"
+   },
+   "owner": {
+    "value": "Berkshire Hathaway Energy",
+    "pages": [
+     "https://www.bhegts.com/"
+    ],
+    "from": "docs/state/c930/reports/lng_try4.md",
+    "said": "A standalone subsidiary of Berkshire Hathaway Energy"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Energy Transfer LP",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000004/et12312025ex991er.htm",
+     "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et-20251231.htm"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "| Energy Transfer LP | NYSE: ET | Public |",
+    "ticker": "NYSE: ET"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Glenfarne",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://glenfarnegroup.com/glenfarne-announces-a-500-million-investment-in-texas-lng-by-hps-investment-partners/",
+     "https://glenfarnegroup.com/glenfarne-issues-limited-notice-to-proceed-for-texas-lng/"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "| Glenfarne | | Private |"
+   },
+   "owner": null,
+   "round": {
+    "value": "investment in Texas LNG, USD 500 million, July 2026, funds and accounts managed by HPS Investment Partners",
+    "date": "2026-07-13",
+    "kind": "investment in Texas LNG",
+    "amount": "USD 500 million",
+    "class": "investment",
+    "pages": [
+     "https://glenfarnegroup.com/glenfarne-announces-a-500-million-investment-in-texas-lng-by-hps-investment-partners/"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "investment in Texas LNG, USD 500 million, July 2026, funds and accounts managed by HPS Investment Partners"
+   },
+   "gaps": [],
+   "leads": []
+  }
+ ],
+ "plants": [
+  {
+   "plant": "Sabine Pass terminal",
+   "counted": "lng_try5, trend 3 and the Companies table",
+   "owner": {
+    "value": "Cheniere Energy Partners, L.P.",
+    "role": "owner",
+    "pages": [
+     "https://finance.yahoo.com/energy/articles/cheniere-announces-positive-final-investment-133000823.html?.tsrc=rss",
+     "https://www.sec.gov/Archives/edgar/data/3570/000000357026000005/lng-20251231.htm",
+     "https://lngir.cheniere.com/news-events/press-releases/detail/349/cheniere-reports-third-quarter-2026-results-raises-full",
+     "https://lngir.cheniere.com/news-events/press-releases/detail/354/cheniere-announces-positive-final-investment-decision-on"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "Owns the Sabine Pass terminal through Sabine Pass Liquefaction, LLC"
+   }
+  },
+  {
+   "plant": "Corpus Christi terminal",
+   "counted": "lng_try5, the Companies table",
+   "owner": {
+    "value": "Cheniere Energy, Inc.",
+    "role": "owner",
+    "pages": [
+     "https://www.eia.gov/todayinenergy/detail.php?id=68144",
+     "https://www.sec.gov/Archives/edgar/data/1383650/000138365026000038/cqp-20260930.htm",
+     "https://lngir.cheniere.com/news-events/press-releases/detail/348/cheniere-signs-long-term-sale-and-purchase-agreements-to",
+     "https://finance.yahoo.com/energy/articles/cheniere-petrobras-sign-long-term-123000754.html"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "Owns the Corpus Christi terminal and the general partner and 48.6% of the limited partner units of Cheniere Energy Partners"
+   }
+  },
+  {
+   "plant": "Calcasieu Pass",
+   "counted": "lng_try5, the Companies table",
+   "owner": {
+    "value": "Venture Global, Inc.",
+    "role": "owner",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000072/vg-20261007.htm",
+     "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000018/cp2phase2fidpressrelease.htm",
+     "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000091/vgincq32026earningsrelease.htm"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "Owns Calcasieu Pass and Plaquemines in Louisiana and is building CP2 LNG"
+   }
+  },
+  {
+   "plant": "Plaquemines",
+   "counted": "lng_try5, trend 2 and the Companies table",
+   "owner": {
+    "value": "Venture Global, Inc.",
+    "role": "owner",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000072/vg-20261007.htm",
+     "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000018/cp2phase2fidpressrelease.htm",
+     "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000091/vgincq32026earningsrelease.htm"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "Owns Calcasieu Pass and Plaquemines in Louisiana and is building CP2 LNG"
+   }
+  },
+  {
+   "plant": "CP2 LNG",
+   "counted": "lng_try5, the Companies table",
+   "owner": {
+    "value": "Venture Global, Inc.",
+    "role": "developer",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000072/vg-20261007.htm",
+     "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000018/cp2phase2fidpressrelease.htm",
+     "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000091/vgincq32026earningsrelease.htm"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "Owns Calcasieu Pass and Plaquemines in Louisiana and is building CP2 LNG"
+   }
+  },
+  {
+   "plant": "Rio Grande LNG terminal",
+   "counted": "lng_try5, the Companies table",
+   "owner": {
+    "value": "NextDecade Corporation",
+    "role": "developer",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000043/next-20260702.htm",
+     "https://finance.yahoo.com/news/xrg-increase-stake-nextdecade-rio-131517247.html"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "Develops the Rio Grande LNG terminal"
+   }
+  },
+  {
+   "plant": "Elba Island Terminal",
+   "counted": "lng_try5, the Companies table",
+   "owner": {
+    "value": "Southern LNG Company, L.L.C.",
+    "role": "owner",
+    "pages": [
+     "https://www.energy.gov/sites/default/files/2026-04/ord5404.pdf"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "Owns the Elba Island Terminal; a wholly owned indirect subsidiary of Kinder Morgan, Inc."
+   }
+  },
+  {
+   "plant": "Cameron LNG terminal",
+   "counted": "lng_try5, the Companies table",
+   "owner": {
+    "value": "Cameron LNG, LLC",
+    "role": "owner",
+    "pages": [
+     "https://cameronlng.com/about-us/",
+     "https://www.energy.gov/sites/default/files/2026-04/ord3846-C.pdf"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "Owns the Cameron LNG terminal at Hackberry, Louisiana"
+   }
+  },
+  {
+   "plant": "Cove Point terminal",
+   "counted": "lng_try5, the Companies table",
+   "owner": {
+    "value": "Cove Point LNG, LP",
+    "role": "owner",
+    "pages": [
+     "https://www.energy.gov/documents/order-5436"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "Owns and operates the Cove Point terminal in Calvert County, Maryland"
+   }
+  },
+  {
+   "plant": "Freeport LNG Terminal",
+   "counted": "lng_try5, the Companies table",
+   "owner": {
+    "value": "Freeport LNG Development, L.P.",
+    "role": "owner",
+    "pages": [
+     "https://www.energy.gov/sites/default/files/2026-05/ord4374-B.pdf",
+     "https://www.jera.co.jp/en/corporate/business/projects/freeport"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "Owns and operates the Freeport LNG Terminal on Quintana Island near Freeport, Texas"
+   }
+  },
+  {
+   "plant": "Golden Pass LNG terminal",
+   "counted": "lng_try5, the Companies table",
+   "owner": {
+    "value": "Golden Pass LNG",
+    "role": "owner",
+    "pages": [
+     "https://www.eia.gov/todayinenergy/detail.php?id=67564",
+     "https://www.energy.gov/documents/20260401-doegp-semi-annual-reportpdf"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "| Golden Pass LNG | | Private | Terminal owner |"
+   }
+  },
+  {
+   "plant": "Commonwealth LNG project",
+   "counted": "lng_try5, the Companies table",
+   "owner": {
+    "value": "Caturus LLC",
+    "role": "owner",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/caturus-announces-final-investment-decision-for-9-5-mtpa-commonwealth-lng-export-facility-in-cameron-la-302773264.html"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "Owns the Commonwealth LNG project and upstream gas production"
+   }
+  },
+  {
+   "plant": "Louisiana LNG",
+   "counted": "lng_try5, the Companies table",
+   "owner": {
+    "value": "Louisiana LNG Infrastructure LLC",
+    "role": "developer",
+    "pages": [
+     "https://www.energy.gov/sites/default/files/2025-12/ord4373-C.pdf",
+     "https://www.eia.gov/todayinenergy/detail.php?id=67264"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "Develops Louisiana LNG, whose Phase 1 reached a final investment decision in 2025"
+   }
+  },
+  {
+   "plant": "Texas LNG",
+   "counted": "lng_try5, the Companies table",
+   "owner": {
+    "value": "Glenfarne",
+    "role": "developer",
+    "pages": [
+     "https://glenfarnegroup.com/glenfarne-announces-a-500-million-investment-in-texas-lng-by-hps-investment-partners/",
+     "https://glenfarnegroup.com/glenfarne-issues-limited-notice-to-proceed-for-texas-lng/"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "Privately held developer of Texas LNG at the Port of Brownsville"
+   }
+  },
+  {
+   "plant": "Delfin FLNG 1",
+   "counted": "lng_try5, the Companies table",
+   "owner": {
+    "value": "Delfin Midstream Inc.",
+    "role": "developer",
+    "pages": [
+     "https://delfinmidstream.com/wp-content/uploads/2026/06/Delfin_FID-Press-Release.pdf",
+     "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/060326-delfin-reaches-final-investment-decision-on-us-first-floating-lng-export-project"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "Develops floating LNG export vessels off Louisiana; Delfin FLNG 1 has construction contracts with Samsung Heavy Industries and Black & Veatch"
+   }
+  },
+  {
+   "plant": "Lake Charles LNG export project",
+   "counted": "lng_try5, the Companies table",
+   "owner": {
+    "value": "Energy Transfer LP",
+    "role": "developer",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000004/et12312025ex991er.htm",
+     "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et-20251231.htm"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "Developed the Lake Charles LNG export project through a wholly owned subsidiary and suspended its development in December 2025"
+   }
+  },
+  {
+   "plant": "Port Fourchon LNG export terminal",
+   "counted": "lng_try5, the Companies table",
+   "owner": {
+    "value": "Argent LNG, LLC",
+    "role": "developer",
+    "pages": [
+     "https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf"
+    ],
+    "from": "docs/state/c930/reports/lng_try5.md",
+    "said": "Plans an LNG export terminal at Port Fourchon in Lafourche Parish, Louisiana"
+   }
+  },
+  {
+   "plant": "Port Arthur LNG Phase 1",
+   "counted": "lng_try4, the Companies table; a reader of lng_try5 named it as missing from that report",
+   "owner": {
+    "value": "Sempra Infrastructure Partners, LP",
+    "role": "owner",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000057/sempra-20261112.htm",
+     "https://www.sec.gov/Archives/edgar/data/86521/000103220826000054/sre-20260930.htm"
+    ],
+    "from": "docs/state/c930/reports/lng_try4.md",
+    "said": "its subsidiary Port Arthur LNG, LLC owns the Port Arthur LNG Phase 1 project in Texas"
+   }
+  },
+  {
+   "plant": "Alaska LNG",
+   "counted": "a reader of lng_try5 named it as missing from that report",
+   "owner": null
+  }
+ ],
+ "gaps": [
+  "Delfin Midstream Inc.: round: lng_try5 gives one, and its reader writes: Delfin shown as not disclosed though its release states USD 5 billion",
+  "Delfin Midstream Inc.: owner: no try's row names the owner in a form the list reads",
+  "Golden Pass LNG: round: no try gives a round with a date",
+  "Cameron LNG, LLC: round: no try gives a round with a date",
+  "Louisiana LNG Infrastructure LLC: owner: lng_try5 names one, and its reader writes: Louisiana LNG row omits Stonepeak and Williams",
+  "Plaquemines Expansion: status: no try states it",
+  "Plaquemines Expansion: round: no try states the status, so whether a round applies is not known",
+  "Plaquemines Expansion: owner: no try's row names the owner in a form the list reads",
+  "Bechtel Energy Inc.: round: no try gives a round with a date",
+  "Bechtel Energy Inc.: owner: no try's row names the owner in a form the list reads",
+  "Sempra Infrastructure Partners, LP: round: no try gives a round with a date",
+  "Cove Point LNG, LP: round: no try gives a round with a date",
+  "Freeport LNG Development, L.P.: round: no try gives a round with a date",
+  "plant CP2 LNG: lng_try5 says Venture Global, Inc. develops it; who owns it is not held",
+  "plant Rio Grande LNG terminal: lng_try5 says NextDecade Corporation develops it; who owns it is not held",
+  "plant Louisiana LNG: lng_try5 says Louisiana LNG Infrastructure LLC develops it; who owns it is not held",
+  "plant Texas LNG: lng_try5 says Glenfarne develops it; who owns it is not held",
+  "plant Delfin FLNG 1: lng_try5 says Delfin Midstream Inc. develops it; who owns it is not held",
+  "plant Lake Charles LNG export project: lng_try5 says Energy Transfer LP develops it; who owns it is not held",
+  "plant Port Fourchon LNG export terminal: lng_try5 says Argent LNG, LLC develops it; who owns it is not held",
+  "plant Alaska LNG: no stored try names it, so no held words say whose it is",
+  "missing company (a reader's lead): Sempra and Port Arthur LNG are missing (lng_try5 a)",
+  "missing company (a reader's lead): Alaska LNG is missing from Glenfarne's row (lng_try5 a)",
+  "missing company (a reader's lead): Sempra and Port Arthur LNG are missing (lng_try5 b)",
+  "missing company (a reader's lead): Alaska LNG is missing (lng_try5 b)"
+ ]
+}

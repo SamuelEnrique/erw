@@ -48,14 +48,14 @@ class TheRetries(unittest.TestCase):
     def test_three_quota_answers_then_the_page(self):
         df = self.run_with([QUOTA, QUOTA, QUOTA, PAGE])
         self.assertEqual(len(df), 1)
-        self.assertEqual(self.waits, [20, 40, 60])
-        # the fourth try comes two minutes after the first: past the quota's minute
-        self.assertGreaterEqual(sum(self.waits), 60)
+        self.assertEqual(self.waits, [65, 95, 125])   # session 30001: the minute the service asks for, then longer
+        # every try comes in a later minute than the one before
+        self.assertGreaterEqual(min(self.waits), 60)
 
-    def test_four_quota_answers_still_fail_loudly(self):
+    def test_a_quota_that_stays_spent_still_fails_loudly(self):
         with self.assertRaises(RuntimeError) as e:
-            self.run_with([QUOTA] * 4)
-        self.assertIn("failed after 4 attempts", str(e.exception))
+            self.run_with([QUOTA] * 5)
+        self.assertIn("quota was spent on 5 tries", str(e.exception))
         self.assertIn("429", str(e.exception))
 
     def test_the_wait_is_the_connectors_own(self):

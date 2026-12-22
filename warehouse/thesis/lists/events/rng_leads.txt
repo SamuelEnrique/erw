@@ -1,0 +1,20 @@
+# Renewable natural gas for transport (D3 RINs): the year list's gaps, as leads for the events stage (events.py --leads-file). Built 2026-12-18 by chain 950.
+# A lead is not a fact: an event joins the store only from a page the stage reads.
+What became, by today, of this event of 2026-11-16: Montauk Renewables lowered its 2026 RNG revenue guidance to USD 175 million to USD 180 million, from USD 175 million to USD 190 million in August, a reduction its release puts down to Environmental Attributes pricing. | Montauk Renewables 2026 latest
+What became, by today, of this event of 2026-10-20: OPAL Fuels said co-chief executive Jonathan Maurer will retire on 31 March 2027, after which Adam Comora becomes sole chief executive. | OPAL Fuels 2026 latest
+What became, by today, of this event of 2026-02-03: The Treasury Department and the IRS proposed regulations on eligibility, emissions rates, certification and registration for the clean fuel production credit. | Treasury Department and the IRS 2026 latest
+A primary page for this event of 2026-10-06, which a held report tells from a page the stage does not count as primary: BerQ RNG acquired assets of Sevana Bioenergy, among them the Rialto Bioenergy Facility in California and manure RNG projects in Idaho, California and Kansas; its page gives no price.
+A primary page for this event of 2026-08, which a held report tells from a page the stage does not count as primary: bp launched a process to market Archaea for potential sale.
+A primary page for this event of 2026-08, which a held report tells from a page the stage does not count as primary: bp launched a process to market Archaea Energy for potential sale.
+A primary page for this event of 2026-08, which a held report tells from a page the stage does not count as primary: California Bioenergy completed its purchase of Sevana Bioenergy's interest in South Dakota Biogas LLC, partner of UGI Energy Services in eight South Dakota dairy RNG projects that produce about 5,500,000 gasoline gallon equivalents of vehicle fuel a year.
+A primary page for this event of 2026-05-29, which a held report tells from a page the stage does not count as primary: The American Fuel & Petrochemical Manufacturers petitioned the U.S. Court of Appeals for the District of Columbia Circuit for review of EPA's rule for 2026 and 2027 (No. 26-1140).
+BerQ's PSI Fuels partnership of November 2026 is missing
+Montauk's late filing and going concern warning are missing
+The February 2026 proposed 45Z regulations are missing
+DOE's June 2026 model release is missing
+BerQ's row is dated September 2025
+BerQ's PSI Fuels partnership of November 2026 is missing
+OPAL and GFL's two projects are missing
+Clean Energy's raised outlook is missing
+OPAL's undrawn preferred amount is out of date
+CARB's August average quoted when later months were likely published

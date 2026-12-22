@@ -1,0 +1,525 @@
+{
+ "version": 1,
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "built": "2026-12-18",
+ "built_from": [
+  "docs/state/c930/reports/ev_try1.md",
+  "docs/state/c930/reports/ev_try2.md",
+  "docs/state/c930/reports/ev_try3.md",
+  "docs/state/c930/reports/ev_try4.md",
+  "docs/state/c930/reports/ev_try5.md",
+  "docs/state/c950/company_faults_c945.json"
+ ],
+ "companies": [
+  {
+   "name": "Tesla",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
+     "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/tsla-20261021.htm"
+    ],
+    "from": "docs/state/c930/reports/ev_try5.md",
+    "said": "| Tesla | NASDAQ: TSLA | Public |",
+    "ticker": "NASDAQ: TSLA"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "EVgo",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000032/exhibit991evgoearningsrele.htm",
+     "https://www.sec.gov/Archives/edgar/data/1821159/000110465924128041/tm2430784d1_ex99-1.htm"
+    ],
+    "from": "docs/state/c930/reports/ev_try5.md",
+    "said": "| EVgo | NASDAQ: EVGO | Public |",
+    "ticker": "NASDAQ: EVGO"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "ev_try2 a",
+     "says": "EVgo's USD 225 million loan says other lenders not named; its release names them"
+    },
+    {
+     "cell": "round",
+     "reader": "ev_try2 b",
+     "says": "EVgo's USD 225 million loan: lenders named in its own release"
+    },
+    {
+     "cell": "round",
+     "reader": "ev_try4 a",
+     "says": "EVgo's USD 225 million loan row omits the further USD 75 million"
+    },
+    {
+     "cell": "round",
+     "reader": "ev_try4 b",
+     "says": "EVgo's USD 225 million loan row incomplete"
+    }
+   ]
+  },
+  {
+   "name": "ChargePoint",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1777393/000162828026077081/chpt8-kerfy2027q3exx991.htm"
+    ],
+    "from": "docs/state/c930/reports/ev_try5.md",
+    "said": "| ChargePoint | NYSE: CHPT | Public |",
+    "ticker": "NYSE: CHPT"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Electrify America",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.utilitydive.com/news/electrify-america-confirms-life-beyond-vws-10-year-funding-commitment/876707/"
+    ],
+    "from": "docs/state/c930/reports/ev_try5.md",
+    "said": "| Electrify America | | Subsidiary |"
+   },
+   "owner": {
+    "value": "Volkswagen Group of America",
+    "pages": [
+     "https://www.utilitydive.com/news/electrify-america-confirms-life-beyond-vws-10-year-funding-commitment/876707/"
+    ],
+    "from": "docs/state/c930/reports/ev_try5.md",
+    "said": "Subsidiary of Volkswagen Group of America, with an investment from Siemens in 2022"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "ev_try2 a",
+     "says": "Electrify America's 2022 round given as amount not disclosed; it was USD 450 million"
+    },
+    {
+     "cell": "round",
+     "reader": "ev_try2 b",
+     "says": "Electrify America's 2022 round given as amount not disclosed"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "ev_try3 a",
+     "says": "Electrify America's status Not stated; it is a Volkswagen Group of America subsidiary"
+    },
+    {
+     "cell": "round",
+     "reader": "ev_try3 a",
+     "says": "Electrify America's June 2022 round given as not disclosed"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "ev_try3 b",
+     "says": "Electrify America's status and owner not stated"
+    },
+    {
+     "cell": "round",
+     "reader": "ev_try3 b",
+     "says": "Electrify America's latest round given as not disclosed"
+    }
+   ]
+  },
+  {
+   "name": "IONNA",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.esgdive.com/news/automaker-backed-ev-fast-charging-network-has-more-than-doubled-in-2026/831784/",
+     "https://www.ionna.com/news/ionna-and-automaker-partners-prove-network-scale-with-multiple-cross-country-road-trips/",
+     "https://www.ionna.com/news"
+    ],
+    "from": "docs/state/c930/reports/ev_try5.md",
+    "said": "| IONNA | | Private |"
+   },
+   "owner": {
+    "value": "eight automakers (BMW, General Motors, Honda, Hyundai, Kia, Mercedes-Benz, Stellantis and Toyota)",
+    "pages": [
+     "https://www.esgdive.com/news/automaker-backed-ev-fast-charging-network-has-more-than-doubled-in-2026/831784/",
+     "https://www.ionna.com/news/ionna-and-automaker-partners-prove-network-scale-with-multiple-cross-country-road-trips/",
+     "https://www.ionna.com/news"
+    ],
+    "from": "docs/state/c930/reports/ev_try5.md",
+    "said": "Joint venture of eight automakers (BMW, General Motors, Honda, Hyundai, Kia, Mercedes-Benz, Stellantis and Toyota) running 400 kW public charging sites, over 220 locations on 18 November 2026"
+   },
+   "round": null,
+   "gaps": [
+    "round: ev_try5 gives one, and its reader writes: IONNA's latest round is Toyota's joining, not a round"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "ev_try2 a",
+     "says": "IONNA's status says Subsidiary; it is an eight-automaker joint venture"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "ev_try2 b",
+     "says": "IONNA's status says Subsidiary"
+    },
+    {
+     "cell": "round",
+     "reader": "ev_try4 b",
+     "says": "IONNA's founding capital not given"
+    },
+    {
+     "cell": "round",
+     "reader": "ev_try5 a",
+     "says": "IONNA's latest round is Toyota's joining, not a round"
+    },
+    {
+     "cell": "round",
+     "reader": "ev_try5 b",
+     "says": "IONNA's latest round is Toyota's joining in July 2024"
+    }
+   ]
+  },
+  {
+   "name": "Walmart",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://corporate.walmart.com/news/2026/08/21/walmart-energizes-100th-store-with-ev-fast-charging-in-monument-co",
+     "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/wmt-20261031.htm"
+    ],
+    "from": "docs/state/c930/reports/ev_try5.md",
+    "said": "| Walmart | NASDAQ: WMT | Public |",
+    "ticker": "NASDAQ: WMT"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Revel",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://gorevel.com/",
+     "https://gorevel.com/charging"
+    ],
+    "from": "docs/state/c930/reports/ev_try5.md",
+    "said": "| Revel | | Subsidiary |"
+   },
+   "owner": null,
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "ev_try2 a",
+     "says": "Revel's latest round not disclosed, though its loan is in the report and its Series B is public"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "ev_try2 b",
+     "says": "Revel's row is of February 2025; it has agreed to combine with Voltera under EQT"
+    },
+    {
+     "cell": "round",
+     "reader": "ev_try2 b",
+     "says": "Revel's latest round not disclosed, though its Series B is public"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "ev_try4 a",
+     "says": "Revel's row says Private; it is part of Voltera since June 2026"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "ev_try4 b",
+     "says": "Revel's status rests on old sources and is wrong or stale"
+    },
+    {
+     "cell": "round",
+     "reader": "ev_try4 b",
+     "says": "Revel's latest round given as not disclosed"
+    }
+   ]
+  },
+  {
+   "name": "Electric Era Technologies, Inc.",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1823119/000182311925000002/primary_doc.xml",
+     "https://electricera.tech/press-releases"
+    ],
+    "from": "docs/state/c930/reports/ev_try4.md",
+    "said": "| Electric Era Technologies, Inc. | | Private |"
+   },
+   "owner": null,
+   "round": {
+    "value": "debt and options offering, USD 8,879,990 sold, August 2025, investors not named",
+    "date": "2025-08-08",
+    "kind": "debt and options offering",
+    "amount": "USD 8,879,990 sold",
+    "class": "debt",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1823119/000182311925000002/primary_doc.xml"
+    ],
+    "from": "docs/state/c930/reports/ev_try4.md",
+    "said": "debt and options offering, USD 8,879,990 sold, August 2025, investors not named"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Voltera",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.volterapower.com/post/voltera-and-revel-announce-combination-to-create-scaled-ev-infrastructure-platform-for-fleet-and-autonomous-mobility",
+     "https://www.volterapower.com/post/voltera-opens-12-charging-hubs-for-electric-ride-hail-robotaxi-fleets-in-2026"
+    ],
+    "from": "docs/state/c930/reports/ev_try5.md",
+    "said": "| Voltera | | Private |"
+   },
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "round: no try gives a round with a date",
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "ev_try2 b",
+     "says": "Revel's row is of February 2025; it has agreed to combine with Voltera under EQT"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "ev_try4 a",
+     "says": "Revel's row says Private; it is part of Voltera since June 2026"
+    }
+   ]
+  },
+  {
+   "name": "LS Power",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.lspower.com/about-us/",
+     "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000027/lspower-proposalletter.htm"
+    ],
+    "from": "docs/state/c930/reports/ev_try4.md",
+    "said": "| LS Power | | Private |"
+   },
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "round: no try gives a round with a date",
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "ev_try3 a",
+     "says": "LS Power's status Not stated; it is privately held"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "ev_try3 b",
+     "says": "LS Power's status Not stated"
+    }
+   ]
+  },
+  {
+   "name": "Kempower",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://kempower.com/news/final-tours-underway-before-grand-opening-of-new-kempower-ev-charging-manufacturing-facility-in-durham-north-carolina/",
+     "https://investors.kempower.com/share/"
+    ],
+    "from": "docs/state/c930/reports/ev_try4.md",
+    "said": "| Kempower | Nasdaq Helsinki: KEMPOWR | Public |",
+    "ticker": "Nasdaq Helsinki: KEMPOWR"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "BTC Power",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: no try states it",
+    "round: no try states the status, so whether a round applies is not known",
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "ev_try4 a",
+     "says": "BTC Power's status and owner Not stated"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "ev_try4 b",
+     "says": "BTC Power's status and owner Not stated"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "ev_try5 a",
+     "says": "BTC Power's status and owner Not stated"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "ev_try5 b",
+     "says": "BTC Power's status and owner Not stated"
+    }
+   ]
+  },
+  {
+   "name": "Alpitronic Americas",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.alpitronic.it/us/legal-notice",
+     "https://www.alpitronic.it/en/legal-notice",
+     "https://www.alpitronic.it/en/about-us/"
+    ],
+    "from": "docs/state/c930/reports/ev_try5.md",
+    "said": "| Alpitronic Americas | | Subsidiary |"
+   },
+   "owner": null,
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "ev_try4 a",
+     "says": "Alpitronic Americas' status Not stated"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "ev_try4 b",
+     "says": "Alpitronic Americas' status Not stated"
+    }
+   ]
+  },
+  {
+   "name": "Rivian",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1874178/000187417826000066/rivn-20260930.htm"
+    ],
+    "from": "docs/state/c930/reports/ev_try5.md",
+    "said": "| Rivian | NASDAQ: RIVN | Public |",
+    "ticker": "NASDAQ: RIVN"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "bp pulse",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.bp.com/en_us/united-states/home/products-and-services/bp-pulse.html"
+    ],
+    "from": "docs/state/c930/reports/ev_try5.md",
+    "said": "| bp pulse | | Subsidiary |"
+   },
+   "owner": null,
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": []
+  }
+ ],
+ "plants": [],
+ "gaps": [
+  "IONNA: round: ev_try5 gives one, and its reader writes: IONNA's latest round is Toyota's joining, not a round",
+  "Revel: owner: no try's row names the owner in a form the list reads",
+  "Voltera: round: no try gives a round with a date",
+  "Voltera: owner: no try's row names the owner in a form the list reads",
+  "LS Power: round: no try gives a round with a date",
+  "LS Power: owner: no try's row names the owner in a form the list reads",
+  "BTC Power: status: no try states it",
+  "BTC Power: round: no try states the status, so whether a round applies is not known",
+  "BTC Power: owner: no try's row names the owner in a form the list reads",
+  "Alpitronic Americas: owner: no try's row names the owner in a form the list reads",
+  "bp pulse: owner: no try's row names the owner in a form the list reads",
+  "missing company (a reader's lead): Blink Charging absent (ev_try5 a)",
+  "missing company (a reader's lead): Hardware makers absent; also operators Mercedes-Benz and Pilot with GM (ev_try5 b)"
+ ]
+}

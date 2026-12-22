@@ -43,6 +43,7 @@ import { STRATEGIES, badMonth, coverage, inputsKey, last36, lastTwelve, monthNam
 import {
   KEYS, MODEL, OPTIONS, SPECS, bound, cellTotals, clampWords, contractYear, coverage as coverageOf, debtUsd, defaultsOf, differenceWords, differing, equityIn, flows, isOldParam, isScenarioParam, merchantShare, npvPerEquity, parseScenarios, paybackYear,
   irrWords, noRangeOf, projection, rangesOf, resultOf, scenarioQuery, sensitivityIn, sensitivityKeys, stepState, stepsOffered, type Assumptions, type Ctx, type Key, type Mode, type Scenarios as Both, type StepCase, type StepState, type Steps,
+  debtYears,
 } from "@/lib/battery/finance";
 import { CHARTS, HEADS, isViewParam, viewQuery, type View as PageView } from "@/lib/battery/view";
 import { U, V } from "./nums";
@@ -192,7 +193,7 @@ export function BatteryHeadline({ ms, x, gridName, gridFrom }: { ms: Month[]; x:
       value={v.units === "kw" ? <>USD <V pre={key} s="p10_36_kw" v={bad ? bad.total! / 1000 : null} keyed={false} /><span className="ml-1 font-sans text-sm text-muted">per kW</span></> : <>USD <U pre={key} s="p10_36" v={bad ? Math.round(bad.total! * x.mw) : null} keyed={model} /></>}
       note={bad && w36 ? <>{monthName(bad.m)}. One month in ten of the <V pre={key} s="n36" v={w36.months.length} keyed={model} /> months held from {monthName(w36.months[0].m)} to {monthName(w36.to)} earned this or less{w36.months.length < 36 ? `: ${gridName} is held from ${gridFrom}` : ""}.</> : null} />,
     cover: <HeadlineNumber key="cover" label="Debt coverage, last twelve months" value={noDebt ? <span data-no-debt="2">No debt</span> : <><V pre={key} s="cover" v={cover} keyed={keyed} /><span className="ml-1 font-sans text-sm text-muted">times</span></>}
-      note={l12 ? <>{monthName(l12[0].m)} to {monthName(l12[11].m)}: {contracted ? <span data-headline-contract="2">scenario A&apos;s contract ({plain(a.cshare)} percent at USD {plain(a.cprice)} per kW-month) plus the market on the rest, </span> : "revenue "}less fixed O&amp;M, over debt payments of USD <U pre={key} s="ds" v={y.ds} /> a year.</> : <>No twelve consecutive months are held.</>} />,
+      note={l12 ? <>{monthName(l12[0].m)} to {monthName(l12[11].m)}: {contracted ? <span data-headline-contract="2">scenario A&apos;s contract ({plain(a.cshare)} percent at USD {plain(a.cprice)} per kW-month) plus the market on the rest, </span> : "revenue "}less fixed O&amp;M, over debt payments of USD <U pre={key} s="ds" v={y.ds} /> a year: scenario A&apos;s debt, {plain(a.share)} percent of the cost at {plain(a.rate)} percent over {plain(debtYears(a))} years.</> : <>No twelve consecutive months are held.</>} />,
     npv: <HeadlineNumber key="npv" label="NPV at the hurdle rate" value={r ? <span data-headline-raw={r.npv}>{money(r.npv)}</span> : none}
       note={r ? <>To equity, scenario A, at {plain(a.hurdle)} percent{afterTax(a, ", ")}: USD {num(r.npv)} per kW for {size}.</> : <>No twelve consecutive months are held.</>} />,
     irr: <HeadlineNumber key="irr" label="IRR" value={r ? (r.irr === null || r.irrWhy.kind === "noequity" ? <span className="text-muted" data-headline-raw="">none</span> : <span data-headline-raw={r.irr}>{num(r.irr, 1)}<span className="ml-1 font-sans text-sm text-muted">percent</span></span>) : none}
@@ -409,9 +410,10 @@ export function Scenarios({ x, carbon = null, carbonMarginal = null, carbonOn = 
         if (!at.ok) return { v: "not held", raw: null, note: carbon ? at.why : "not built for this battery: the CO2 file holds ERCOT and CAISO, at 2, 4 and 8 hours, under both strategies" };
         const out = at.cell.days_out_list;
         const days = at.cell.days_out ? `over ${at.cell.days_carbon} of ${at.cell.days_solved} days; left out, no intensity held: ${out.slice(0, 4).join(", ")}${out.length > 4 ? ` and ${out.length - 4} more` : ""}` : `over all ${at.cell.days_solved} days solved`;
+        // session 30017 (row BW26): B less A is the difference of the two printed figures, as the Decisions record writes it
         // session 15005 (FW14): A and B with one round trip and one cycle limit share one dispatch, so no difference to find
         const same = cols.a.y.rte === cols.b.y.rte && cols.a.y.cycles === cols.b.y.cycles;
-        const diff = c.p === "b" && co2a.ok ? (same ? "the same dispatch as A, so the same CO2; " : `B less A: ${tons(at.t - co2a.t, true)} t; `) : "";
+        const diff = c.p === "b" && co2a.ok ? (same ? "the same dispatch as A, so the same CO2; " : `B less A: ${tons(Math.round(at.t) - Math.round(co2a.t), true)} t; `) : "";
         return { v: `${tons(at.t)} t`, raw: Math.round(at.t * 1000) / 1000, note: `${diff}${days}` };
       }),
       row("co2m", "CO2 avoided at the marginal rate, last twelve months", `metric tons, for ${size}, at EPA AVERT's marginal rate (2023 fleet) for the hour of day and month; negative: added`,
@@ -419,7 +421,7 @@ export function Scenarios({ x, carbon = null, carbonMarginal = null, carbonOn = 
           const at = c.p === "a" ? co2ma : co2mb;
           if (!at.ok) return { v: "not held", raw: null, note: carbonMarginal ? at.why : "not built for this battery: the marginal file holds ERCOT and CAISO, at 2, 4 and 8 hours, under both strategies" };
           const same = cols.a.y.rte === cols.b.y.rte && cols.a.y.cycles === cols.b.y.cycles;
-          const diff = c.p === "b" && co2ma.ok ? (same ? "the same dispatch as A, so the same CO2; " : `B less A: ${tons(at.t - co2ma.t, true)} t; `) : "";
+          const diff = c.p === "b" && co2ma.ok ? (same ? "the same dispatch as A, so the same CO2; " : `B less A: ${tons(Math.round(at.t) - Math.round(co2ma.t), true)} t; `) : "";
           return { v: `${tons(at.t)} t`, raw: Math.round(at.t * 1000) / 1000, note: `${diff}over the same ${at.cell.days_carbon} of ${at.cell.days_solved} days as the average row` };
         })] : []),
   ];

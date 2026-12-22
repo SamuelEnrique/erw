@@ -1,0 +1,196 @@
+{
+ "version": 1,
+ "key": "pellets",
+ "niche": "US wood pellet production for export",
+ "geography": "United States",
+ "built": "2026-12-18",
+ "built_from": [
+  "docs/state/c930/reports/pellets_try1.md",
+  "docs/state/c930/reports/pellets_try2.md",
+  "docs/state/c950/event_faults_c945.json"
+ ],
+ "events": [
+  {
+   "date": "2026-11-23",
+   "what": "Drax said its outlook includes about 2 TWh of merchant biomass generation at Drax Power Station in summer 2027, above the level its new contract for difference specifies.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 3,
+   "parties": "Drax",
+   "sources": [
+    {
+     "url": "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/",
+     "title": "Trading Update and Capital Markets Day (Drax, 23 November 2026)",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/pellets_try2.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "company release"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/pellets_try2.md",
+   "said": "Drax said its outlook includes about 2 TWh of merchant biomass generation at Drax Power Station in summer 2027, above the level its new contract for difference specifies.",
+   "told_in": [
+    "docs/state/c930/reports/pellets_try2.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "said"
+   }
+  },
+  {
+   "date": "2026-09-17",
+   "what": "Drax said it had substantively contracted all the external biomass volumes Drax Power Station needs for the term of its new contract for difference.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 3,
+   "parties": "Drax",
+   "sources": [
+    {
+     "url": "https://www.drax.com/financial-news/trading-update-upgraded-outlook-for-2026-ebitda/",
+     "title": "Trading Update - upgraded outlook for 2026 EBITDA",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/pellets_try2.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "company release"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/pellets_try2.md",
+   "said": "Drax said it had substantively contracted all the external biomass volumes Drax Power Station needs for the term of its new contract for difference.",
+   "told_in": [
+    "docs/state/c930/reports/pellets_try2.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "said"
+   }
+  },
+  {
+   "date": "2026-07-30",
+   "what": "Drax reported that the Financial Conduct Authority had closed its investigation of Drax's historical statements on biomass sourcing in its 2021, 2022 and 2023 annual reports, with no action taken.",
+   "kind": "record or published count",
+   "rank": 3,
+   "parties": "Drax",
+   "sources": [
+    {
+     "url": "https://www.drax.com/financial-news/half-year-results-for-the-six-months-ended-30-june-2026/",
+     "title": "Half year results for the six months ended 30 June 2026",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/pellets_try2.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "company release"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/pellets_try2.md",
+   "said": "Drax reported that the Financial Conduct Authority had closed its investigation of Drax's historical statements on biomass sourcing in its 2021, 2022 and 2023 annual reports, with no action taken.",
+   "told_in": [
+    "docs/state/c930/reports/pellets_try2.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "closed its investigation"
+   }
+  },
+  {
+   "date": "2026-02-26",
+   "what": "Drax said future demand from Drax Power Station is covered by its US Pellet Production business, as it took a GBP 337 million impairment on its Canadian pellet business and its paused Longview pellet project.",
+   "kind": "failure, fire or closure",
+   "rank": 3,
+   "parties": "Drax",
+   "sources": [
+    {
+     "url": "https://www.drax.com/financial-news/full-year-results-for-the-twelve-months-ended-31-december-2025/",
+     "title": "Full year results for the twelve months ended 31 December 2025",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/pellets_try2.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "company release"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/pellets_try2.md",
+   "said": "Drax said future demand from Drax Power Station is covered by its US Pellet Production business, as it took a GBP 337 million impairment on its Canadian pellet business and its paused Longview pellet project.",
+   "told_in": [
+    "docs/state/c930/reports/pellets_try2.md"
+   ],
+   "state": {
+    "is": "open",
+    "by": "paused"
+   }
+  }
+ ],
+ "leads": [],
+ "left_out": [
+  {
+   "date": "2026-03-04",
+   "what": "The UK National Contact Point for the Guidelines for Multinational Enterprises of the Organisation for Economic Co-operation and Development added to its page on a group of NGOs' complaint about Drax Group PLC a procedural review that upheld breaches in its handling and recommended the complaint be remitted for reconsideration.",
+   "reason": "no primary page among www.gov.uk",
+   "pages": [
+    "https://www.gov.uk/government/publications/group-of-ngos-complaint-to-the-uk-ncp-about-drax-group-plc/procedural-review-of-group-of-ngos-complaint-to-the-uk-ncp-about-drax-group-plc",
+    "https://www.gov.uk/government/publications/group-of-ngos-complaint-to-the-uk-ncp-about-drax-group-plc"
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/pellets_try2.md"
+  },
+  {
+   "date": "2026-07-09",
+   "what": "Lynemouth Power Station: signature of low-carbon dispatchable Contract for Difference (LCD CfD) - summary (Department for Energy Security and Net Zero): requires all Lynemouth biomass sustainably sourced and caps its subsidised load factor at 27%.",
+   "reason": "no primary page among www.gov.uk",
+   "pages": [
+    "https://www.gov.uk/government/publications/lynemouth-power-station-signature-of-low-carbon-dispatchable-contract-for-difference/lynemouth-power-station-signature-of-low-carbon-dispatchable-contract-for-difference-lcd-cfd-summary"
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/pellets_try2.md"
+  },
+  {
+   "date": "2025-12-19",
+   "what": "Second EUDR amendment (European Union): postponed the deforestation rules' start and changed due diligence for sellers of wood and other commodities.",
+   "reason": "no primary page among environment.ec.europa.eu",
+   "pages": [
+    "https://environment.ec.europa.eu/topics/forests/deforestation/regulation-deforestation-free-products_en"
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/pellets_try2.md"
+  }
+ ],
+ "passes": [],
+ "gaps": [
+  "2026-02-26 Drax said future demand from Drax Power Station is: left open by its own words (paused), and no later held line says what became of it",
+  "missing or stale (a reader's lead): The twelve months hold only Drax events (pellets_try2 a)",
+  "missing or stale (a reader's lead): Ofgem's December 2026 audit of Drax is missing (pellets_try2 a)",
+  "missing or stale (a reader's lead): Drax's Canadian review and closure are missing (pellets_try2 a)",
+  "missing or stale (a reader's lead): Drax calling biomass a smaller part of the group is left out (pellets_try2 a)",
+  "missing or stale (a reader's lead): Lynemouth's contract is missing from the twelve months (pellets_try2 a)",
+  "missing or stale (a reader's lead): Enviva's Epes plant opening is missing from its row (pellets_try2 a)",
+  "missing or stale (a reader's lead): The EUDR start is missing from the twelve months (pellets_try2 a)",
+  "missing or stale (a reader's lead): EU's EUDR simplification review is missing (pellets_try2 a)",
+  "missing or stale (a reader's lead): Export price chart is four months old, and its title reverses on EIA's newest month (pellets_try2 a)",
+  "missing or stale (a reader's lead): Plant count title, down slightly, fails on the latest month (pellets_try2 a)",
+  "missing or stale (a reader's lead): Drax's segment change is missing though in source S114 (pellets_try2 b)",
+  "missing or stale (a reader's lead): Drax's paused Longview project is barely told (pellets_try2 b)",
+  "missing or stale (a reader's lead): EU's EUDR simplification review is missing (pellets_try2 b)",
+  "missing or stale (a reader's lead): Export price is stale; EIA's September 2026 figure reverses the title (pellets_try2 b)",
+  "missing or stale (a reader's lead): EUDR risk rests on an outdated Enviva filing (pellets_try2 b)",
+  "missing or stale (a reader's lead): Enviva's 2023 output and customers stand in for 2026 (pellets_try2 b)"
+ ],
+ "by_hand": []
+}

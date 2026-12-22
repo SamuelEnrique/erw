@@ -1,0 +1,141 @@
+# Chain 970 progress (lab-desktop window 1, data machine and landing desk, sessions 30000 to 30999)
+
+One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called). The review for Samuel:
+`docs/reviews/review-2026-12-21-window1.md`.
+
+## If this window stops here (kept current)
+
+0. Live, each with 0 differences in 29 pages: landings 1 (23:33 UTC), 2 (00:20 UTC, 22 December), 3 (02:20), 4 (03:29),
+   5 (04:06), 6 (04:36) and 7 (05:21).
+1. On GitHub: landing 8 (`3e11caa189`). Gated clean and next to push: landing 9 (`ae219e9c0a`). In its gate: landing 11.
+   The steps are scripts (`runs/c970/`): `cycle.sh <gated N>` lands N; `land_after.sh <N> 18` waits, takes the after snapshot
+   and compares; `next_gate.sh <gated N> <next X>` readies X and starts its gate. Each stops at the first thing not clean.
+2. Waiting, in this order, each its own gate (`runs/c970/gate.sh`, from a full checkout: it refuses a sparse one) and
+   landing, each branch holding the ones before it: `wip/c970-land12`, `13`, `10`, `14`, `15`.
+   The local branches `task/c970-land-N` are merged forward; push each to its `wip/` name before its gate. After gate 13,
+   `site/scripts/check-390.mjs` on its own build: the grid pages must read 390/390.
+3. **By 17:00 UTC on 22 December, landings 10, 14 and 15 must be on main**, or these twelve new tables must be set aside from
+   `warehouse/output` of the main checkout first: `queue_outcomes_annual`, `home_solar_net_metering_annual`,
+   `eia_uranium_supply_annual`, `eia_biofuels_supply_monthly`, and landing 15's eight: `eia_net_metering_monthly`,
+   `eia_small_scale_solar_monthly`, `interconnection_phases_annual`, `caiso_curtailment_causes_monthly`,
+   `census_wood_pellet_exports_monthly`, `us_lng_capacity_annual`, `crude_price_gap_monthly`, `epa_rin_prices_weekly`. A table the coverage rules do not know stops the nightly run.
+4. After landing 15: pull the main checkout; then the live-set load with the IEA prune (`load.py --prune --dry-run` first: it refuses while this machine's
+   tables are not the ones coverage describes; `runs/c900/sources_diff.py` must show the IEA row as the only extra); then
+   `warehouse/thesis/warehouse_catalog.csv.gz` (`runs/c905/dump_catalog.py`).
+5. The oil reserve (Part 1, item 1) on or after 23 December.
+
+## 21 December
+
+- 21:36 Start. Every branch fetched. Freeze status 0, the data lock free, drive C 22 GB free. No commit, document or test
+  names a session from 30000 to 30999.
+- 21:40 **Part A done.** `wip/c900-notes` (at `3103345164`) and `wip/c940-large-load` (at `dce182420e`) deleted from GitHub.
+  First read: no other branch on GitHub reaches the commits that hold SPP's file, the pictures or Part E's files; main
+  holds a later version of every other file of the first; the second adds to main one progress note and three test
+  outputs. Both stay on the data machine as local branches at the same commits.
+- 21:41 The same held-file check over `wip/c925-extract` and `wip/c925-large-load`, every version of every file in their
+  own commits (337 versions, 174 paths): **0 finds** (58 data files against 146 held tables). It compares figures and row
+  ids, not sentences, so a second read looked for the quotes of `large_load_statements`: 33 files hold some (18 under
+  `runs/c925/extract/`, 13 under `runs/c925/dev/` and `interim/`, the draft method note, one test). Each is a sentence
+  of a public SEC filing. The six opened are on main too, since 18 December. Listed in the review page; neither branch deleted.
+- 21:47 Drive C at 13.2 GB (three windows cut worktrees at once, and the search indexer read them). Chain 900's five
+  finished landing worktrees (erw-land4 to erw-land8: clean, pushed) thinned to one tracked file, as on 16 December:
+  27 GB free. Nothing git does not hold was removed; `git -C ../<name> sparse-checkout disable` brings one back.
+- 21:50 **Part B, the four tables.** EIA: since 19 December www.eia.gov answers 403 on every address to the name the
+  connector sent ("Mozilla/5.0 (ERW research warehouse)"), from here and from GitHub; its robots file allows the page, and
+  it answers a client that says what it is. The name is taken out. PortWatch: ArcGIS's quota (6,000 units a
+  minute) is shared by every reader. My first mend, longer waits, failed its live try: six tries over ten minutes, all
+  refused, at 6,469 to 8,227 units, while one of our requests costs 3. So waiting does not mend it.
+- 22:02 **PortWatch mended by its other door:** the CSV file it keeps ready for download (hub.arcgis.com; robots file
+  read, a minute between the two requests). Against the held table: 121,968 of 121,968 rows, 145 values one unit apart in
+  rounding. The query service is asked only when no file is ready. A newest day over 10 days old now reads as the
+  publisher's lag, a skip, by the rule of session 271 (the IMF may rest over the holidays).
+- 22:02 The gate's suite can run several batches at once (`--suite-jobs`): it was 33 of a gate's 46 minutes.
+- 21:52 **The nightly page files.** The commits of 18, 19 and 20 December never reached main: both daily runs build the
+  board and the data center years, and the resolver knew only the metadata. It now takes each of those builds whole from
+  the side that built it later, and is asked again at each stop. The limit of the task is 20 hours in the script
+  (ruling 24). Today's run was not taken: GitHub's daily held the data lock past the 60 minutes it waits.
+- 21:53 **Why the run takes 15 hours:** on Sunday 20 December the forecast took about 12 of 16: `ahead --more` 4.4 h
+  (Sundays), `ahead` 2.9 h, the long backtest 2.5 h (Sundays), `run.py` 2.1 h. Each reads its places one after another in one
+  process, on a machine of 20 processors. Next landing.
+- 22:20 **Part C built** (`wip/c970-land2`, on landing 1): `wip/c950-thesis` merged; a run now reads its niche's company
+  list and is held against both lists in its log (`warehouse/thesis/run_lists.py`; 957 thesis tests passed).
+- 22:24 **Why the nightly run takes 15 hours: 20 threads fighting over tiny sums.** Each least squares fit of the forecast
+  took 1.08 ms on 20 threads and 0.29 ms on one, with the same coefficients to the last bit. The run now uses one.
+  About 12 of Sunday's 15 hours were these steps. The next nightly run shows the true gain.
+- 22:29 **Part D built** on the same branch: AF10, AF11, AF13, AF14 and AF15, as Part 2 decided; Alberta's megawatts are
+  the sum of a request's phases (the table is rebuilt after the landing, under the data lock).
+- 22:35 The trial rebuild of `large_load_waits` with phases summed, from the saved copies: 2 size classes move, 16
+  megawatt figures change, nothing else. The table itself is rebuilt after landing 2, under the data lock.
+- 22:36 **Row C980-3 mended** (landing 2): the held check now reads `analysis_internal/` and `runs/`. It found rows of the
+  large-load table in 592 files already on main, all from SEC filings (the review's question 1).
+- 22:36 Landing 3 waits on `wip/c970-land3`: the home page says the Digest is paused.
+- 23:00 **Landing 1 pushed** as `task/c970-land-1` (`bc90fdac0`): gate 0, value comparison 0, hand checks 0; 15,041 of
+  15,041 values match. The suite ran in 23 minutes, four batches at a time (81 minutes of tests).
+- 22:50 Row C980-2 is built, on `wip/c970-land4` (session 30010). Rows BW13 and BW17 are being mended on landing 5.
+- 23:04 Gate 2 started on `7397bb50b` (landing 2).
+- 23:20 Waiting their gates, each on its own branch and holding the ones before it: `wip/c970-land3` (Digest block), `4` (row C980-2),
+  `5` (BW11), `6` (BW13), `7` (BW17), `8` (BW18), `9` (BW12), `11` (BW26). `10` is row C975-2, whose tables are still to be
+  written under the data lock: trials gave 3,703 pellet rows (2,090 held ones unchanged) and 1,917 queue rows, validator 0.
+- Row C975-1 is not asked to land yet; C975-3 is held by its own window.
+- 23:34 **Landing 1 is live**: merged `a4483b4f7`, deployed 23:33:36, 29 pages read before and after, **0 differences**.
+- 23:36 **Regional demand** (session 30018, landing 12; reported with row C980-1): `eia930_region_hourly` held none for the
+  Carolinas, the Northwest, the Southeast and the Southwest, because it waited for authorities that only generate. 263 of
+  265 whole region-months now agree with EIA's daily demand within 0.5 percent. No page read those rows.
+- 23:29 A slip of mine, put right: a read-only look at `region_files.py` started its builder, which rewrote 40 page files
+  in the main checkout for two minutes. Stopped; the 40 files, all written by it, restored from the last commit.
+- 23:47 **Gate 2 passed** (15,048 tests, 15,041 of 15,041 values, hand checks 0); landing 2 pushed 23:48.
+- 23:50 The main checkout caught up: the new resolver replayed the three stuck nights by itself.
+- 23:56 Every internal page read at 390 px (194) and for fault words. No page shows a broken value. Past the edge: the
+  grid pages and `/mix` (one line, 7 to 23 px), one label on `/congestion`, one on `/shoulder`: mended, landing 13.
+  Gate 3 started on `57c1106de`.
+
+## 22 December
+
+- 00:20 **Landing 2 is live**: merged `1172a8486`, 29 pages read before and after, **0 differences**.
+- 00:12 Four python processes of chain 975 had stood at full speed for two hours, empty scripts of helpers that had ended.
+  Told to that window, which stopped them itself.
+- 00:24 Gate 3, first try, failed falsely: its copy came from a sparse checkout, so folders were missing. Stopped; the gate
+  script now refuses one. One failure was real (a test holds the home page's source line word for word): mended.
+- 00:36 The large-load waits and their summary rebuilt under the data lock: 2,819 and 150 rows as before; only megawatts
+  and size classes differ, as in the trial.
+- 00:43 Every test that names a file the ten waiting landings change: 4,097 passed, 0 failed.
+- 00:54 Gate 3, second try: 3 failures, all from the nights' data. EIA held nothing for South Carolina's public service
+  authority from 4 to 16 December, nor for Public Service Company of Colorado from 9 to 12 December. The pages say so; the
+  tests knew only a filing that had stopped. Mended (session 30021), with one fault of the builder: a day ahead with one
+  hour missing is now held back with its reason. Third try started 01:01 on `c4709bfe1`.
+- 00:55 **Row C975-2** (landing 10) and **rows C975-4 and C975-5** (landing 14): six tables written under the data lock,
+  validator 0, in the unreleased Redivis draft with equal counts.
+- 01:14 **The cause of California's CO2 rate (Part 1 item 5, find C910-F9) is found**, from files already here, nothing fetched
+  and nothing rebuilt: from 12 December 2023 to 16 December 2025 EIA counted geothermal, biomass and battery charging as gas.
+  Written in `docs/methods/eia930_caiso_break.md`; the counts in `docs/state/c970/find_f9_cause.txt`, the scripts
+  `runs/c970/f9_*.py`. Question 3 of the review page asks for the rebuild.
+- 01:14 Row BW21 (a Research card's large number): mostly mended by chain 860; the rest needs a model call, so it waits for
+  January. BW15 is a question of the menu. No other row of the value read is open.
+- 01:18 **Stopped blocks looked for on all 194 pages of the live site** (`runs/c970/stale_scan.mjs`: every date said beside
+  "newest", "latest", "as of" and the like). Four have stopped: the Digest (12 November), `/forecast` (4 December),
+  `/congestion` for CAISO (29 November), `/conditions` for ERCOT (30 November). Landing 3 carries the mend of all four: the
+  Digest block says it is paused, and the three others get the nights' files, which reach 20 and 21 December. The other old
+  dates are of documents or past events. To do after landing 3: run the scan again.
+- 01:38 Gate 3 passed (gate 0, values 0, hand checks 0). 02:17 **Landing 3 merged** (`59d2dd4599`, run 50946551966), Vercel
+  `success` 02:20:47, after snapshot 02:20:55: **0 differences in 29 pages**. The scan for stopped blocks run again: the
+  Digest says it is paused, `/forecast`, `/congestion` and `/conditions` are current.
+- 01:58 Gate 4's first try stopped on one test: only named modules may read `large_load_rules.json`, and the utilities'
+  filings block (a server component) was not named. Named, with a check that it stays on the server; merged forward to
+  every later branch. The 107 test files that walk the tree were run on the last branch: no other failure.
+- 02:22 **The nightly task registered again** (ruling 24): stopped after 20 hours, waits 4 hours for the data lock, not 1.
+  Its start stays 09:00 local, 17:00 UTC: the script's own default is 10:00, so it was run with `-At 09:00`. The task as it
+  was is kept on this machine (`runs/c970/task_before.xml`).
+- 03:25 **Landing 4 merged** (`1e3675cc0a`), Vercel `success` 03:28:51, after snapshot 03:29:20: **0 differences in 29 pages**.
+  03:28 gate 5 passed (0, 0, 0); 03:30 landing 5 pushed, gate 6 started.
+- 03:50 **Row C975-7** (landing 15, session 30023): eight new tables and two read further, written under the data lock from
+  window 2's own saved files, so no publisher was asked twice; two requests to EIA for the capacity factors of fossil plants,
+  which had not been read. Every figure equals window 2's trial. Validator 0 on all ten; draft counts on Redivis equal the
+  tables, nothing released. The request header that named the project's address is not sent. `caiso_midday_exports` is row
+  C975-3, held by its window, and stays out; the test class that reads the unlanded tool stays with C975-6.
+- 03:50 548 test files that name a changed file were run: two failures. One was real (the curtailment causes' license line did
+  not say "public"), mended and rebuilt with the same rows. The other reads a copy an old build left in this folder.
+- 04:06 Landing 5 live, 04:36 landing 6, 05:21 landing 7: 0 differences each. GitHub's tests take 19 to 31 minutes, its runner's
+  own pace, so gates now run ahead of the landings; the order and one snapshot pair a landing are kept.
+- 05:24 **Every link and download of the 194 pages followed** (`runs/c970/link_scan.mjs`: 1,310 links; 286 addresses asked, up to
+  six variants of a page): none answers an error. Four places on `/research` are missing from the plain page only: they are
+  internal cards, which the browser adds for a signed-in reader.

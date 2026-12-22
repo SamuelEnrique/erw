@@ -1,0 +1,31 @@
+{
+ "note": "Chain 950, session 28003, 18 December 2026: a reader's pass over the nine year lists, written by hand. The builder (warehouse/thesis/eval/year_lists.py) applies each entry and fails when an entry no longer names exactly one event. 'same' joins two tellings of one event that no rule of the builder is sure of: the first sentence stands with its date, the second's pages and documents join it. 'not_one_matter' undoes a pair the rule of one matter made: the later line does not say what became of the event, so the event's state is read off its own words. An entry adds no fact: it only says which held lines are one event, and which are not.",
+ "same": [
+  {"key": "ev", "keep": ["2026-01-23", "A federal court in Seattle entered judgment for 20 states"], "join": ["2026-01-23", "Order on Motion for Summary Judgement, State of Washington"],
+   "why": "one judgment of 23 January 2026 on the states' NEVI plans, told by a sentence and by the order's title"},
+  {"key": "rng", "keep": ["2026-02-03", "The Treasury Department and the IRS proposed regulations"], "join": ["2026-02-04", "Proposed regulations for the 45Z credit were published"],
+   "why": "one proposal of rules for the clean fuel production credit, told by the day it was proposed and by the day it was published"},
+  {"key": "rng", "keep": ["2026-06-12", "DOE released the first version of 45ZCF-GREET"], "join": ["2026-06", "45ZCF-GREET (Rev. June 2026) (DOE)"],
+   "why": "one release of the 45ZCF-GREET model in June 2026, told by a sentence and by the model's title"},
+  {"key": "rng", "keep": ["2026-03-27", "EPA announced its final Renewable Fuel Standard volumes for 2026 and 2027"], "join": ["2026-04-01", "Renewable Fuel Standard (RFS) Program: Standards for 2026 and 2027"],
+   "why": "one final rule, told by the day EPA announced it and by its title on the day the Federal Register published it; the sentence kept names both days"},
+  {"key": "geo", "keep": ["2026-08-19", "Utah's geothermal lease sale took"], "join": ["2026-08-19", "Record USD 24M in Winning Bids for Utah Geothermal Leases"],
+   "why": "one lease sale in Utah on 19 August 2026, told by a sentence and by a release's title"},
+  {"key": "geo", "keep": ["2026-09-21", "The Department of Energy chose 21 projects for award negotiations"], "join": ["2026-09-21", "The Department of Energy announced more than USD 99 million for 21 geothermal projects"],
+   "why": "one selection of 21 geothermal projects on 21 September 2026, told in two sentences"},
+  {"key": "tc", "keep": ["2025-12-18", "The Federal Energy Regulatory Commission issued an order on a show cause proceeding on co-location arrangements"], "join": ["2025-12-18", "FERC found"],
+   "why": "one order of 18 December 2025 on co-located load, told by the events store and by a stored report"}
+ ],
+ "not_one_matter": [
+  {"key": "lng", "event": ["2026-08-17", "Venture Global CP2 LNG, LLC, Venture Global CP Express, LLC; Notice of Scoping Period"], "later": ["2026-08-25", "The D.C. Circuit Court of Appeals rejected environmental groups' challenge"],
+   "why": "the notice opens the review of the proposed CP2 expansion; the court ruled on the authorization of the first CP2 terminal"},
+  {"key": "lng", "event": ["2026-08-03", "Venture Global CP2 LNG, LLC; Application for Long-Term Authorization"], "later": ["2026-08-25", "The D.C. Circuit Court of Appeals rejected environmental groups' challenge"],
+   "why": "the application asks the Department of Energy for exports from the proposed expansion; the court ruled on the Commission's authorization of the first CP2 terminal"},
+  {"key": "queue", "event": ["2026-05", "CAISO held the 2025 Reassessment and Cluster 15 restudy report meetings"], "later": ["2026-10-01", "CAISO began accepting completed applications for Cluster 16"],
+   "why": "the later line is about Cluster 16; it does not say whether Cluster 15's facilities studies began"},
+  {"key": "uranium", "event": ["2026-07", "Urenco USA added a fifth cascade of enrichment capacity"], "later": ["2026-11-02", "Urenco USA produced its first commercial cylinder of LEU+"],
+   "why": "the later line is about LEU+ and a new plant from 2029; it does not say whether the three more cascades were installed"},
+  {"key": "curt", "event": ["2026-10-01", "CAISO and SPP filed a joint report with the Federal Energy Regulatory Commission"], "later": ["2026-12-01", "The Regional Organization for Western Energy and CAISO announced a framework"],
+   "why": "the report is on the seams between CAISO's and SPP's markets; the later line is on who governs CAISO's markets"}
+ ]
+}

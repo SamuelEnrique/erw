@@ -1,0 +1,711 @@
+{
+ "version": 1,
+ "key": "rng",
+ "niche": "Renewable natural gas for transport (D3 RINs)",
+ "geography": "United States",
+ "built": "2026-12-18",
+ "built_from": [
+  "docs/state/c930/reports/rng_try1.md",
+  "docs/state/c930/reports/rng_try2.md",
+  "docs/state/c930/reports/rng_try3.md",
+  "docs/state/c930/reports/rng_try4.md",
+  "docs/state/c930/reports/rng_try5.md",
+  "docs/state/c950/company_faults_c945.json"
+ ],
+ "companies": [
+  {
+   "name": "OPAL Fuels Inc.",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1842279/000162828026071902/opalfuelsq326earningsrelea.htm",
+     "https://www.sec.gov/Archives/edgar/data/1842279/000162828026016131/a991closingof180millionpre.htm"
+    ],
+    "from": "docs/state/c930/reports/rng_try5.md",
+    "said": "| OPAL Fuels Inc. | Nasdaq: OPAL | Public |",
+    "ticker": "Nasdaq: OPAL"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "rng_try3 a",
+     "says": "OPAL's preferred facility lacks its cost terms"
+    },
+    {
+     "cell": "round",
+     "reader": "rng_try4 a",
+     "says": "OPAL's USD 180 million preferred facility is missing"
+    }
+   ]
+  },
+  {
+   "name": "Clean Energy Fuels Corp.",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123341/clne-ex99d1.htm"
+    ],
+    "from": "docs/state/c930/reports/rng_try5.md",
+    "said": "| Clean Energy Fuels Corp. | NASDAQ: CLNE | Public |",
+    "ticker": "NASDAQ: CLNE"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Montauk Renewables, Inc.",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/0001826600/000119312526462117/mntk-ex99_1.htm"
+    ],
+    "from": "docs/state/c930/reports/rng_try5.md",
+    "said": "| Montauk Renewables, Inc. | NASDAQ: MNTK | Public |",
+    "ticker": "NASDAQ: MNTK"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "rng_try2 a",
+     "says": "Montauk's facility, the largest 2026 financing, is missing from Capital"
+    },
+    {
+     "cell": "round",
+     "reader": "rng_try3 a",
+     "says": "Montauk's lender not identified as HASI"
+    },
+    {
+     "cell": "round",
+     "reader": "rng_try4 b",
+     "says": "Montauk's lender named only by its shell company"
+    }
+   ]
+  },
+  {
+   "name": "Aemetis",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/738214/000143774926035092/ex_1037901.htm"
+    ],
+    "from": "docs/state/c930/reports/rng_try4.md",
+    "said": "| Aemetis | AMTX (Nasdaq) | Public |",
+    "ticker": "AMTX (Nasdaq)"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "rng_try2 b",
+     "says": "Aemetis's August 2026 preferred unit amendment is missing"
+    }
+   ]
+  },
+  {
+   "name": "WM",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/823768/000110465926119188/tm2628322d1_ex99-1.htm"
+    ],
+    "from": "docs/state/c930/reports/rng_try5.md",
+    "said": "| WM | NYSE: WM | Public |",
+    "ticker": "NYSE: WM"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Archaea Energy",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.bp.com/en_us/united-states/home/what-we-do/production-and-operations/archaea-energy.html"
+    ],
+    "from": "docs/state/c930/reports/rng_try5.md",
+    "said": "| Archaea Energy | | Subsidiary |"
+   },
+   "owner": {
+    "value": "bp (BP, NYSE)",
+    "pages": [
+     "https://www.bp.com/en-US/about-us/what-we-do/lower-carbon-energy/archaea-energy"
+    ],
+    "from": "docs/state/c930/reports/rng_try4.md",
+    "said": "A subsidiary of bp (BP, NYSE)"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "rng_try2 a",
+     "says": "Archaea's round should read not applicable"
+    },
+    {
+     "cell": "round",
+     "reader": "rng_try2 b",
+     "says": "Archaea's round should read not applicable"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try4 a",
+     "says": "Republic's joint venture partner, likely Archaea, is unnamed"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try5 a",
+     "says": "Republic's joint venture partner, Archaea, is unnamed"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try5 b",
+     "says": "Republic's joint venture partner, Archaea, is unnamed"
+    }
+   ]
+  },
+  {
+   "name": "CalBio",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.calbioenergy.com/_files/ugd/9cc2cc_916fec2b9cfa483694c758e7ffa60d11.pdf",
+     "https://www.calbioenergy.com/_files/ugd/72b29a_fbe42b530a1142bb994fe05a42de2a20.pdf",
+     "https://www.calbioenergy.com/_files/ugd/72b29a_f7d4b588482a4264a3f299ba2f12dc91.pdf"
+    ],
+    "from": "docs/state/c930/reports/rng_try3.md",
+    "said": "| California Bioenergy LLC (CalBio) | | Private |"
+   },
+   "owner": null,
+   "round": {
+    "value": "Funding partnership, up to USD 500 million, December 2022, with Brookfield Renewable and its institutional partners",
+    "date": "2022-12",
+    "kind": "Funding partnership",
+    "amount": "up to USD 500 million",
+    "class": "investment",
+    "pages": [
+     "https://www.calbioenergy.com/_files/ugd/9cc2cc_916fec2b9cfa483694c758e7ffa60d11.pdf",
+     "https://www.calbioenergy.com/_files/ugd/72b29a_fbe42b530a1142bb994fe05a42de2a20.pdf",
+     "https://www.calbioenergy.com/_files/ugd/72b29a_f7d4b588482a4264a3f299ba2f12dc91.pdf"
+    ],
+    "from": "docs/state/c930/reports/rng_try3.md",
+    "said": "Funding partnership, up to USD 500 million, December 2022, with Brookfield Renewable and its institutional partners"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "rng_try2 a",
+     "says": "California Bioenergy has no status and its Chevron venture is missing"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try2 b",
+     "says": "California Bioenergy has status Not stated"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try2 b",
+     "says": "California Bioenergy's venture with Chevron is missing"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try5 a",
+     "says": "Novilla RNG and CalBio have status Not stated"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try5 a",
+     "says": "CalBio's venture with Chevron is missing"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try5 b",
+     "says": "Novilla RNG and CalBio have status Not stated"
+    }
+   ]
+  },
+  {
+   "name": "Ameresco",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.ameresco.com/?p=32228"
+    ],
+    "from": "docs/state/c930/reports/rng_try4.md",
+    "said": "| Ameresco | AMRC (NYSE) | Public |",
+    "ticker": "AMRC (NYSE)"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Kinder Morgan, Inc.",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1506307/000150630726000132/kmi-20260930.htm"
+    ],
+    "from": "docs/state/c930/reports/rng_try3.md",
+    "said": "| Kinder Morgan, Inc. | NYSE: KMI | Public |",
+    "ticker": "NYSE: KMI"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "rng_try3 b",
+     "says": "Kinder Morgan's kind is given as RNG producer"
+    }
+   ]
+  },
+  {
+   "name": "Republic Services, Inc.",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1060391/000106039126000327/R9.htm",
+     "https://www.sec.gov/Archives/edgar/data/1060391/000106039126000327/R1.htm"
+    ],
+    "from": "docs/state/c930/reports/rng_try5.md",
+    "said": "| Republic Services, Inc. | NYSE: RSG | Public |",
+    "ticker": "NYSE: RSG"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "rng_try3 a",
+     "says": "Republic Services' joint venture partner is left unnamed"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try4 a",
+     "says": "Republic's joint venture partner, likely Archaea, is unnamed"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try4 b",
+     "says": "Republic's joint venture partner is unnamed"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try5 a",
+     "says": "Republic's joint venture partner, Archaea, is unnamed"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try5 b",
+     "says": "Republic's joint venture partner, Archaea, is unnamed"
+    }
+   ]
+  },
+  {
+   "name": "Chevron Corporation",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.calbioenergy.com/_files/ugd/72b29a_fbe42b530a1142bb994fe05a42de2a20.pdf"
+    ],
+    "from": "docs/state/c930/reports/rng_try3.md",
+    "said": "| Chevron Corporation | NYSE: CVX | Public |",
+    "ticker": "NYSE: CVX"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "rng_try2 a",
+     "says": "California Bioenergy has no status and its Chevron venture is missing"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try2 b",
+     "says": "California Bioenergy's venture with Chevron is missing"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try5 a",
+     "says": "CalBio's venture with Chevron is missing"
+    }
+   ]
+  },
+  {
+   "name": "MBL Bioenergy",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.calbioenergy.com/_files/ugd/9cc2cc_916fec2b9cfa483694c758e7ffa60d11.pdf"
+    ],
+    "from": "docs/state/c930/reports/rng_try3.md",
+    "said": "| MBL Bioenergy | | Private |"
+   },
+   "owner": {
+    "value": "South Dakota Biogas LLC (California Bioenergy) and UGI Energy Services",
+    "pages": [
+     "https://www.calbioenergy.com/_files/ugd/9cc2cc_916fec2b9cfa483694c758e7ffa60d11.pdf"
+    ],
+    "from": "docs/state/c930/reports/rng_try3.md",
+    "said": "Joint venture of South Dakota Biogas LLC (California Bioenergy) and UGI Energy Services, formed to develop and operate eight dairy RNG projects in South Dakota in the Moody, Brookings and Lakeside clusters"
+   },
+   "round": null,
+   "gaps": [
+    "round: no try gives a round with a date"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "rng_try3 a",
+     "says": "MBL Bioenergy's status Private is imprecise"
+    },
+    {
+     "cell": "round",
+     "reader": "rng_try3 a",
+     "says": "MBL Bioenergy given an undisclosed round"
+    }
+   ]
+  },
+  {
+   "name": "CE bp Renew Co, LLC",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.bp.com/en_us/united-states/home/what-we-do/production-and-operations/archaea-energy.html"
+    ],
+    "from": "docs/state/c930/reports/rng_try5.md",
+    "said": "| CE bp Renew Co, LLC | | Private |"
+   },
+   "owner": {
+    "value": "bp and Clean Energy Fuels",
+    "pages": [
+     "https://www.bp.com/en_us/united-states/home/what-we-do/production-and-operations/archaea-energy.html"
+    ],
+    "from": "docs/state/c930/reports/rng_try5.md",
+    "said": "Joint venture of bp and Clean Energy Fuels"
+   },
+   "round": null,
+   "gaps": [
+    "round: no try gives a round with a date"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "rng_try4 a",
+     "says": "CE bp Renew's status label misfits"
+    },
+    {
+     "cell": "round",
+     "reader": "rng_try5 a",
+     "says": "CE bp Renew given an undisclosed round"
+    }
+   ]
+  },
+  {
+   "name": "UGI Energy Services",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://ugies.com/products-services/renewable-energy/"
+    ],
+    "from": "docs/state/c930/reports/rng_try4.md",
+    "said": "| UGI Energy Services | | Subsidiary |"
+   },
+   "owner": {
+    "value": "UGI Corporation (UGI, NYSE)",
+    "pages": [
+     "https://ugies.com/products-services/renewable-energy/"
+    ],
+    "from": "docs/state/c930/reports/rng_try4.md",
+    "said": "A wholly owned subsidiary of UGI Corporation (UGI, NYSE)"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "TotalEnergies SE",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1368265/000110465926052378/clne-20260610xdef14a.htm",
+     "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123341/clne-ex99d1.htm",
+     "https://data.sec.gov/submissions/CIK0000879764.json"
+    ],
+    "from": "docs/state/c930/reports/rng_try5.md",
+    "said": "| TotalEnergies SE | NYSE: TTE | Public |",
+    "ticker": "NYSE: TTE"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "CalBioGas Hilmar LLC",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: no try states it",
+    "round: no try states the status, so whether a round applies is not known",
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "rng_try4 a",
+     "says": "CalBioGas Hilmar has status Not stated"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try4 b",
+     "says": "CalBioGas Hilmar has status Not stated"
+    }
+   ]
+  },
+  {
+   "name": "Sagepoint Energy",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.wastedive.com/news/ares-launches-sagepoint-rng-developer-plus-news-from-opal-envitec-nexus/744356/"
+    ],
+    "from": "docs/state/c930/reports/rng_try4.md",
+    "said": "| Sagepoint Energy | | Private |"
+   },
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "round: no try gives a round with a date",
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": []
+  },
+  {
+   "name": "BerQ RNG",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.berqrng.com/",
+     "https://www.berqrng.com/news"
+    ],
+    "from": "docs/state/c930/reports/rng_try5.md",
+    "said": "| BerQ RNG | | Private |"
+   },
+   "owner": {
+    "value": "Lotus Infrastructure Partners",
+    "pages": [
+     "https://www.berqrng.com/",
+     "https://www.berqrng.com/news"
+    ],
+    "from": "docs/state/c930/reports/rng_try5.md",
+    "said": "a portfolio company of Lotus Infrastructure Partners"
+   },
+   "round": null,
+   "gaps": [
+    "round: no try gives a round with a date"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "rng_try4 a",
+     "says": "BerQ RNG has status Not stated though its source names its owner"
+    },
+    {
+     "cell": "round",
+     "reader": "rng_try4 a",
+     "says": "BerQ's round not disclosed, contradicting the Capital table"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try4 b",
+     "says": "BerQ RNG has status Not stated though its source names its owner"
+    },
+    {
+     "cell": "round",
+     "reader": "rng_try5 b",
+     "says": "BerQ's USD 36 million Comerica facility of July 2025 missed"
+    }
+   ]
+  },
+  {
+   "name": "Novilla RNG, LLC",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: no try states it",
+    "round: no try states the status, so whether a round applies is not known",
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "rng_try4 a",
+     "says": "Novilla's round not disclosed, contradicting the Capital table"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try4 b",
+     "says": "Novilla RNG has status Not stated"
+    },
+    {
+     "cell": "round",
+     "reader": "rng_try4 b",
+     "says": "Novilla RNG's USD 45 million has no kind or investors"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try5 a",
+     "says": "Novilla RNG and CalBio have status Not stated"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try5 b",
+     "says": "Novilla RNG and CalBio have status Not stated"
+    }
+   ]
+  }
+ ],
+ "plants": [
+  {
+   "plant": "South Fork Dairy RNG facility",
+   "counted": "rng_try5, the money section",
+   "owner": {
+    "value": "Clean Energy Fuels Corp.",
+    "role": "owner",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123341/clne-ex99d1.htm"
+    ],
+    "from": "docs/state/c930/reports/rng_try5.md",
+    "said": "| Clean Energy Fuels | sale of tax credits, closed in the third quarter of 2026: the USD 26.0 million investment tax credit of its South Fork Dairy RNG facility in Dimmit, Texas"
+   }
+  },
+  {
+   "plant": "Turkey, North Carolina facility",
+   "counted": "rng_try5, the risks",
+   "owner": {
+    "value": "Montauk Renewables, Inc.",
+    "role": "owner",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/0001826600/000119312526462117/mntk-ex99_1.htm"
+    ],
+    "from": "docs/state/c930/reports/rng_try5.md",
+    "said": "Its 10-Q ties the strain to difficulty in meeting engineering review and operational requirements for placing its Turkey, North Carolina facility in service"
+   }
+  },
+  {
+   "plant": "Rialto Bioenergy Facility",
+   "counted": "rng_try5, the year's changes",
+   "owner": {
+    "value": "BerQ RNG",
+    "role": "owner",
+    "pages": [
+     "https://www.berqrng.com/news"
+    ],
+    "from": "docs/state/c930/reports/rng_try5.md",
+    "said": "BerQ RNG acquired assets of Sevana Bioenergy, among them the Rialto Bioenergy Facility in California and manure RNG projects in Idaho, California and Kansas"
+   }
+  }
+ ],
+ "gaps": [
+  "MBL Bioenergy: round: no try gives a round with a date",
+  "CE bp Renew Co, LLC: round: no try gives a round with a date",
+  "CalBioGas Hilmar LLC: status: no try states it",
+  "CalBioGas Hilmar LLC: round: no try states the status, so whether a round applies is not known",
+  "CalBioGas Hilmar LLC: owner: no try's row names the owner in a form the list reads",
+  "Sagepoint Energy: round: no try gives a round with a date",
+  "Sagepoint Energy: owner: no try's row names the owner in a form the list reads",
+  "BerQ RNG: round: no try gives a round with a date",
+  "Novilla RNG, LLC: status: no try states it",
+  "Novilla RNG, LLC: round: no try states the status, so whether a round applies is not known",
+  "Novilla RNG, LLC: owner: no try's row names the owner in a form the list reads",
+  "missing company (a reader's lead): Kinder Morgan, Ameresco, Chevron, Shell, fuel retailers and Cummins are missing (rng_try5 a)",
+  "missing company (a reader's lead): Chevron, Kinder Morgan, Ameresco, U.S. Gain, GFL and Vanguard are missing (rng_try5 b)"
+ ]
+}

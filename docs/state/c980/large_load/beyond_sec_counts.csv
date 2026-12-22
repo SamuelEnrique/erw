@@ -1,0 +1,21 @@
+# Chain 980, Part D. Public rows only, each from the warehouse table and row named. Never add them: requests, forecasts and contracts, and one load can stand in two documents.
+slug,parent,public_statement_rows,nyiso_active_requests,internal_rows_not_shown
+algonquin,Algonquin Power & Utilities Corp,0,0,0
+avangrid,Avangrid Inc,0,11,0
+awr,American States Water Co,0,0,0
+bhe,Berkshire Hathaway Energy Co,1,0,27
+cenhud,Central Hudson Gas & Electric Corp,0,1,0
+chesapeake,Chesapeake Utilities Corp,0,0,0
+edison,Edison International,7,0,0
+entergy,Entergy Corp,0,0,5
+eversource,Eversource Energy,0,0,1
+hei,Hawaiian Electric Industries Inc,0,0,0
+mge,MGE Energy Inc,0,0,0
+nationalgrid,National Grid plc,2,21,0
+oge,OGE Energy Corp,0,0,0
+puget,Puget Energy Inc,0,0,1
+tampa,Tampa Electric Co,4,0,4
+txnm,TXNM Energy Inc,0,0,8
+ugi,UGI Corp,0,0,0
+unitil,Unitil Corp,0,0,0
+xcel,Xcel Energy Inc,1,0,6
