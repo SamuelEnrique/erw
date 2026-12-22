@@ -543,7 +543,7 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         pts = [((first + dt.timedelta(days=7 * n)).isoformat(), 2.0 if n < 25 else 2.6 if n < 27 else 2.5) for n in range(78)]
         s = {"id": "x", "freq": "weekly", "points": pts}
         title, fact = R.year_so_far("The price is below a year before", "It was 2.5.", s, lambda *_: None, "t")
-        self.assertEqual(title, "The price is below a year before, though higher over the last thirteen weeks")
+        self.assertEqual(title, "The price rose over the last thirteen weeks from a year before")      # one way, the longer run (crude try 4)
         self.assertRegex(fact, r"The average of the thirteen weeks to \d{1,2} [A-Z][a-z]+ \d{4} was 2\.50, ")
         self.assertEqual(R.credits_made("The United States generated 5 RINs.", {"id": "erw:epa_rfs_rins_monthly|epa_rfs:d3|rins_generated"}), "Makers and importers generated 5 RINs.")
         self.assertEqual(R.credits_made("The United States generated 5 MWh.", {"id": "erw:x"}), "The United States generated 5 MWh.")
@@ -731,6 +731,14 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertEqual(ev.without_held(b), b)
         self.assertEqual(ev.without_held("Tapestry published the results of its tool. PJM used it on 811 papers.", True), "Tapestry published the results of its tool.")
         self.assertEqual(ev.without_held("PJM's auction cleared at USD 329 per MW-day.", True), "")
+
+    def test_a_title_says_one_way(self):
+        import run as R
+        self.assertEqual(R.longer_run("US crude exports slipped below a year earlier after a spring record", "higher", "January to September"),
+                         "US crude exports rose over January to September from a year before")
+        self.assertEqual(R.longer_run("US net crude imports stand below a year earlier", "lower", "the last thirteen weeks"), "US net crude imports fell over the last thirteen weeks from a year before")
+        self.assertIsNone(R.longer_run("Exports fell", "higher", "January to September"))
+        self.assertIsNone(R.longer_run("Less in September 2026 was sold", "higher", "January to September"))
 
     def test_the_bound_and_the_day_of_a_round_stay_with_it(self):
         import run as R

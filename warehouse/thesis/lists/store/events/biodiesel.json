@@ -889,7 +889,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, biodiesel_v13",
+      "by": "second reader, biodiesel_v14",
       "day": "2026-12-22"
      }
     }
@@ -901,11 +901,23 @@
    "read": "2026-12-22",
    "said": "Table 10.4a Biodiesel Overview ... 216 3 39,795 1,671 213 ... 149 2 27,402 1,151 147 ... 8-Month Total ..... 126 2 23,119 971 124 ... 2025 8-Month Total ..... 100 1 18,457 775 99 ... 2024 8-Month Total ..... 142 2 26,158 1,099 140",
    "checked": {
-    "by": "second reader, biodiesel_v13",
+    "by": "second reader, biodiesel_v14",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "final",
+    "date": "2026-11-30",
+    "what": "In September 2026 US plants made 3,242 thousand barrels, against 2,468 thousand in September 2025 and 3,361 thousand in September 2024.",
+    "pages": [
+     "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=M_EPOORDB_YNP_NUS_MBBL&f=M"
+    ],
+    "said": "2024 3,026 2,987 3,232 3,178 3,407 3,370 3,477 3,482 3,361 3,449 3,446 3,381 2025 1,861 1,936 2,371 2,479 2,384 2,351 2,492 2,582 2,468 2,371 2,085 2,022 2026 2,157 2,342 2,726 2,861 3,082 3,330 3,397 3,225 3,242",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v14",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -3354,7 +3366,5 @@
  "leads": [],
  "left_out": [],
  "passes": [],
- "gaps": [
-  "2026-11 US plants made 971 million gallons of biodiesel in: told once, and no later held line says where it stands"
- ]
+ "gaps": []
 }

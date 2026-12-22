@@ -4021,6 +4021,22 @@ def high_inside_year(text, s, log, where):
     return f"{text} {month}, at {val}{' ' + unit if unit else ''}, was the highest of any month from {first} to {last}.".strip()
 
 
+_VERB = re.compile(r"\b(?:is|are|was|were|has|have|had|rose|fell|slipped|eased|stands?|stood|grew|climbed|dropped|jumped|declined|edged|came|sells?|sold|trades?|traded|remains?|"
+                   r"stays?|stayed|ran|hit|reached|slid|sank|dipped|increased|decreased|costs?|averaged|moved|held|keeps?|kept)\b")
+
+
+def longer_run(title, way, span):
+    """Chain 975 (both readers of crude try 4, on "slipped below a year earlier after a spring record, though higher over January to
+    September": "after three of the four titles a partner cannot say which way the thing is moving"): a title says one thing. Where the
+    latest month or week runs against the longer run, the longer run is the title, and the Fact gives both. None when the title's
+    subject cannot be told from its words."""
+    m = _VERB.search(title)
+    subject = title[:m.start()].strip(" ,") if m else ""
+    if len(subject.split()) < 2 or re.search(r"\b(?:in|after|since|than|though|while|as)$|,|\b20\d\d\b", subject):
+        return None
+    return f"{subject} {'rose' if way == 'higher' else 'fell'} over {span} from a year before"
+
+
 def quarter_so_far(title, fact, s, log, where):
     """Chain 975 (both renewable gas readers of try 4: "The D3 credit's price is below its level of a year before", one week of
     November against one, while the thirteen weeks to it stood 13% above those of the year before): a weekly series whose last
@@ -4040,7 +4056,7 @@ def quarter_so_far(title, fact, s, log, where):
         return title, fact
     way, num = "higher" if quarter > 0 else "lower", lambda v: f"{v:,.0f}" if v >= 100 else f"{v:,.2f}"
     log(f"    {where}: the latest week and the thirteen weeks to it run opposite ways ({week:+.0%}, {quarter:+.0%}); both are told")
-    return (f"{title.rstrip('.')}, though {way} over the last thirteen weeks",
+    return (longer_run(title, way, "the last thirteen weeks") or f"{title.rstrip('.')}, though {way} over the last thirteen weeks",
             fact.rstrip() + f" The average of the thirteen weeks to {last.day} {MONTHS[last.month - 1]} {last.year} was {num(a)}, {abs(quarter) * 100:,.0f}% {way} than the {num(b)} of the same weeks a year before.")
 
 
@@ -4098,7 +4114,7 @@ def year_so_far(title, fact, s, log, where):
     if not re.search(r"\bJanuary to\b", fact):
         fact = fact.rstrip() + f" Over {span} {y} it was {abs(year) * 100:,.0f}% {way} than in the same months of {y - 1}."
     log(f"    {where}: {MONTHS[m - 1]} and the year so far run opposite ways ({month:+.0%}, {year:+.0%}); both are told")
-    return f"{title.rstrip('.')}, though {way} over {span}", fact
+    return longer_run(title, way, span) or f"{title.rstrip('.')}, though {way} over {span}", fact
 
 
 def title_direction(title, s, log=None, where=""):
