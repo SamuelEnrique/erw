@@ -14,7 +14,7 @@ Your task names the niche's key, its store, the list of cells time may have over
 `warehouse/thesis/fill.py`. Both hold here whole. To rewrite an event the store has, set `gap` to its first eight to twelve
 words, copied. Two rules above all: primary pages only, and never a guess.
 
-## The six searches, in this order
+## The eight searches, in this order
 
 1. **The list of overtaken cells** your task names (`fill.py again`). For each line, look once for something later. Skip a line
    that the niche's file under `docs/state/c975/again/` (when there is one) says was looked at within two days.
@@ -32,14 +32,20 @@ words, copied. Two rules above all: primary pages only, and never a guess.
 6. **What a cited page says beside the fact that was taken from it.** Open again the pages behind the first-rank events: a term, a
    price, a buyer, a partner, a total, a condition the store's passage leaves out. A report that says "not given" of a thing its
    own cited page gives lost a point in every reading so far.
+7. **The law and the courts.** For each rule, notice, credit or order the store leans on: was it vacated, stayed, replaced or taken up again? One search
+   each, by its own number. Then one search for the laws signed in the last 90 days that touch the niche. (On 22 December a court had struck down the
+   tax notice one report leaned on, and a law of three weeks before had changed the timetable of another: both readers of each saw it.)
+8. **The young companies.** Two or three searches in the niche's own words with "raises", "Series A", "Series B" and the year: every private company
+   whose business is this niche and that raised in the last eighteen months, with its own release or its investor's. One missing name can undo a first-page
+   finding ("only two companies say that surplus power is their feed"). A round only the press prices is listed in your note with the paper's name.
 
-At most about 25 web searches (the allowance is shared; when it is refused, go to the pages directly). About 60 minutes. Quality
+At most about 35 web searches (the allowance is shared; when it is refused, go to the pages directly). About 60 minutes. Quality
 before number: 15 to 40 cells that change what a principal would read are better than a hundred that do not.
 
 ## What you write
 
 - The fill, at the path your task names. Check it with `fill.py check` until it says clean.
-- Beside it, at the path your task names, a note of at most 40 lines: what each of the six searches found; what was looked for
+- Beside it, at the path your task names, a note of at most 40 lines: what each of the eight searches found; what was looked for
   and not found, with where; what only the press tells (with the address; it is not used); which events, by date and first
   words, are now the niche's five to eight key figures.
 
