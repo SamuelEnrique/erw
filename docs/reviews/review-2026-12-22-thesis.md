@@ -2,14 +2,14 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-**Where it stands at 11:43 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
+**Where it stands at 12:13 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
 of them four or five times. No niche has reached the bar of 8 and 8. The best is renewable gas (7 and 7). Crude exports, uranium and time
-to connect have 7 and 6. Eleven niches have used their five tries without reaching the bar. Only geothermal has tries left: three. One reader in two said
+to connect have 7 and 6. Eleven niches have used their five tries without reaching the bar. Only geothermal has tries left: two, after 6.5 and 6 on its fourth. One reader in two said
 "show it", narrowly, of uranium's last two tries, of time to connect's last and of crude's last; both readers said it of renewable
 gas tries 5 and 6 (7 and 7 each time), the only niche where both would show it. The scores have stood near 6 since the third try: each round mends what the last readers named, and new readers name
 other gaps. This page changes as each part finishes.
 
-**What 114 readings say, in one line:** the rows are nearly all right, and no reader found a storage title or a
+**What 116 readings say, in one line:** the rows are nearly all right, and no reader found a storage title or a
 market-report seller. But the page a report cites often holds a bigger fact than the one the report took. Three examples:
 
 - LNG: the report gave a claim capped at USD 170 million. The same filing holds BP's, of USD 3.7 billion to over 6 billion.
@@ -23,7 +23,7 @@ every new cell, and the niche is written again.
 points, nearly the same in every niche:
 
 1. **A chart that misses the question.** Home solar's two charts stop on the day the tax credit ended. Curtailment had two charts
-   of almost one number, and none of wind, which rose 24 times in a year. Both are being mended with new or other series.
+   of almost one number, and none of wind, which rose 24 times in a year. Both stores have new or other series since.
 2. **The publisher's own headline is absent.** Berkeley Lab says over 750 GW left the queues in 2025. The report gave another
    firm's 733 GW.
 3. **A fact told by half.** Sunrun's fall of 24 percent was told, and its rise of 16 percent on the quarter was not.
@@ -71,16 +71,16 @@ that count each niche may have five.
 |---|---|---|---|---|
 | Uranium and enrichment | 7 and 7 | 6 and 7 | 5, the last | Output of 2026 read as a fall, though nine months already passed the whole of 2025; owners' stocks of enriched uranium called "not known", though the cited page gives them; Centrus's plan of 7 December missing |
 | LNG export terminals | 6 and 7 | 6.5 and 6.5 | 5, the last | "Eleven large terminals" counts two in Mexico (being corrected in the store); a South Korean plan with no settled terms stood in the money table (taken out in code since); plants run above the capacity drawn, and the report did not say so |
-| Geothermal | 6 and 6 | 6 and 6 | 2 | Contract prices, a 115 MW Nevada contract for Google, Eavor's setback and both sides of the dispute on Fervo's pilot were missing; three of four charts showed the old plants. All are filled since, with a chart of lease bids; try 4 is being written |
-| Renewable gas for transport | 6 and 6 | 7 and 7 | 5, the last | No wrong row. It asks what plants are worth and leaves out what bp paid for Archaea; Divert's purchase of two plants is missing (both being mended); figures spelled in words (mended in code since) |
-| Time to connect to the grid | 6 and 6 | 6 and 7 | 5, the last | The projects behind each median came from other regions a year before, and the trends did not say so (mended in code since); GridUnity's row lacks money its own cited page gives (being mended) |
+| Geothermal | 6 and 6 | 6.5 and 6 | 3 | Its figures held. It leaves out the earthquakes near Fervo's Utah plant, Fervo's cash, Sage's plant in Texas and Invenergy's settlement of USD 765 million (pages for these are found and with a second reader); a well blowout in May and who led two rounds are told by the press only |
+| Renewable gas for transport | 6 and 6 | 7 and 7 | 5, the last | No wrong row. It asks what plants are worth and leaves out what bp paid for Archaea; Divert's purchase of two plants is missing (what bp paid is in the store since; Divert's purchase is told by the press only); figures spelled in words (mended in code since) |
+| Time to connect to the grid | 6 and 6 | 6 and 7 | 5, the last | The projects behind each median came from other regions a year before, and the trends did not say so (mended in code since); GridUnity's row lacks money its own cited page gives (in the store since) |
 | EV fast charging | 5 and 5 | 6 and 6 | 5, the last | LS Power's offer for the whole of EVgo was left out of the money lead, being priced by the share (mended in code since); no use rate for the whole country: see the question below |
-| Curtailment, California | 5 and 5 | 6 and 6 | 5, the last | Form Energy, an obvious company, missing (its store is being mended); "nearly all" said of a share that was half in January (mended in code since) |
-| Projects that leave the queue | refused | 6 and 6 | 5, the last | A title its own chart contradicts (mended in code since); no chart of capacity leaving by year; how much of the exits was a clean-out of old requests called "not known", though a cited page says it (being mended) |
-| Wood pellets | refused | 6 and 6 | 5, the last | 9.0 million tonnes of mills that sell to the UK read as tonnes the UK stops buying; three buyers described from 2018 contracts, while Enviva's larger ones are left out (being mended) |
-| US crude oil exports (new) | none | 7 and 6 | 5, the last | The value of a tanker deal given as "not disclosed", though the buyer's release says about USD 370 million; the port that gave up its license and the port it had blocked never joined; oil through all of one company's terminals set beside exports. All being mended in the store |
-| Home solar after the tax credit (new) | none | 6 and 6 | 5, the last | The federal count rose 24 percent in the second quarter and the trade group's fell 12, and the report never says they disagree; two lenders shown with no round, though both raised money in 2026 (being mended); a merger paid in shares shown as USD 700 million raised (mended in code since) |
-| Renewable diesel and biodiesel (new) | none | 6 and 6 | 5, the last | Six events of one day run together in one long block (mended in code since); California's credit price, the tariffs proposed in November and how full the plants run are missing (being mended) |
+| Curtailment, California | 5 and 5 | 6 and 6 | 5, the last | Form Energy, an obvious company, missing (in the store since); "nearly all" said of a share that was half in January (mended in code since) |
+| Projects that leave the queue | refused | 6 and 6 | 5, the last | A title its own chart contradicts (mended in code since); no chart of capacity leaving by year; how much of the exits was a clean-out of old requests called "not known", though a cited page says it (in the store since) |
+| Wood pellets | refused | 6 and 6 | 5, the last | 9.0 million tonnes of mills that sell to the UK read as tonnes the UK stops buying; three buyers described from 2018 contracts, while Enviva's larger ones are left out (in the store since) |
+| US crude oil exports (new) | none | 7 and 6 | 5, the last | The value of a tanker deal given as "not disclosed", though the buyer's release says about USD 370 million; the port that gave up its license and the port it had blocked never joined; oil through all of one company's terminals set beside exports. All in the store since |
+| Home solar after the tax credit (new) | none | 6 and 6 | 5, the last | The federal count rose 24 percent in the second quarter and the trade group's fell 12, and the report never says they disagree; two lenders shown with no round, though both raised money in 2026 (Palmetto's and EnFin's of 2026 are among the store's events since); a merger paid in shares shown as USD 700 million raised (mended in code since) |
+| Renewable diesel and biodiesel (new) | none | 6 and 6 | 5, the last | Six events of one day run together in one long block (mended in code since); California's credit price, the tariffs proposed in November and how full the plants run are missing (in the store since) |
 
 ## The three new niches, and why
 
@@ -93,7 +93,7 @@ Each was taken from the news of the last twelve months, and each has current pub
 - **Renewable diesel and biodiesel made in the US.** New federal fuel volumes, the small refinery decisions and the rules of
   the 45Z credit all changed its economics this year.
 
-## What the store holds (11:43 UTC, 22 December)
+## What the store holds (12:12 UTC, 22 December)
 
 A cell counts only when a second reader opened its page and marked it right.
 
@@ -101,7 +101,7 @@ A cell counts only when a second reader opened its page and marked it right.
 |---|---|---|
 | Companies | 422, of which 397 have a status, an owner and a round, or "no round applies" | 25 |
 | Plants with an owner | 102 of 103 | 1: Rio Grande LNG, whose partners changed in July 2026 |
-| Events of the year | 953, of which 949 say where they stand now | 4 |
+| Events of the year | 959, of which 955 say where they stand now | 4 |
 
 Among the 397, seven private companies publish no owner. Their cell names the founder and says the shareholders are not
 published. Whether that meets your bar is yours to say.
@@ -146,7 +146,7 @@ Most of the empty cells are rounds or owners that only the press tells, or that 
    readings on the paid run's own report than on a sixth free try.
 
 5. **May the press name who put money in a round?** The store takes primary pages only, as you asked. Both readers of geothermal's third
-   try marked it down for one round: TerraWave's USD 22 million, whose lead investor is in the trade press and on no page of the company that
+   try, and both of its fourth, marked it down for one round: TerraWave's USD 22 million, whose lead investor is in the trade press and on no page of the company that
    can be read. The same holds for Critical Energy. The report now says "not named on the page cited". I suggest: yes, for
    investors' names only, from two outlets that agree, marked "press" in the row.
 
