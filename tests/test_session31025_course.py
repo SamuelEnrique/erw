@@ -194,8 +194,8 @@ class TheCourse(unittest.TestCase):
                 put(at("gather2.json"), dict(fill, by="editor", events=[again]))
                 self.assertIn("mark2.md", self.step(c)[0][0])
                 put(at("gather2_marks.json"), {"by": "second reader", "day": "2026-12-22", "marks": {"e1": {"mark": "right"}, "e1.state": {"mark": "wrong", "why": "it was appealed"}}})
-                self.assertIn("right2.md", self.step(c)[0][0])      # the refused cell goes back once, to be written right
-                self.assertIn("gather2_merged.json", open(at("right2.md"), encoding="utf-8").read())
+                self.assertIn("right2b.md", self.step(c)[0][0])      # the refused cell goes back once, to be written right
+                self.assertIn("gather2_merged.json", open(at("right2b.md"), encoding="utf-8").read())
                 put(at("gather2b.json"), dict(fill, by="editor", events=[again]))
                 self.assertIn("mark2b.md", self.step(c)[0][0])
                 put(at("gather2b_marks.json"), {"by": "second reader", "day": "2026-12-22", "marks": {"e1": {"mark": "right"}, "e1.state": {"mark": "right"}}})

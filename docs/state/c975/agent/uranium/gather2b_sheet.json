@@ -1,0 +1,25 @@
+{
+ "key": "uranium",
+ "niche": "Uranium and enrichment for US reactors",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.round",
+   "claim": "TerraPower: its latest funding round is private equity raise, USD 650 million, 2025-06-18, from NVentures (NVIDIA's venture arm), with Bill Gates and HD Hyundai, who already held shares",
+   "url": "https://www.terrapower.com/terrapower-announces-650-million-fundraise",
+   "said": "June 18, 2025 - TerraPower, a leading nuclear innovation company, announced today the close of a $650 million fundraise. ... This fundraise was comprised of both new investors, including NVentures, the venture capital arm of NVIDIA, and current investors, including TerraPower-founder Bill Gates and HD Hyundai"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-12-03: The Bipartisan American Affordability and Jobs Act of 2026, H.R. 2347, became law. Its section 1502 allows the building of a uranium enrichment plant to start before the NRC grants the licence, on the terms that hold for other fuel plants. The NRC can still refuse the licence, and has 180 days from the law's enactment to write the rules.",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+   "said": "H.R.2347 ... This Act may be cited as the ``Bipartisan American Affordability and Jobs Act of 2026''. ... SEC. 1502. LICENSING OF URANIUM ENRICHMENT FACILITIES. ... Construction of a uranium enrichment facility prior to the issuance of a license under sections 53 and 63 for that facility shall be permitted under the same terms and conditions applicable to other fuel cycle facilities licensed under those sections. ... including the authority to deny an application for such a license ... Not later than 180 days after the date of enactment of this Act, the Commission shall issue or revise regulations to carry out this section"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"The Bipartisan American Affordability and Jobs Act of 2026, H.R. 2347, became law. Its section 1502 allows the building of a uranium enrichment plant to start before the NRC grants the licence, on the terms that hold for other fuel plants. The NRC can still refuse the licence, and has 180 days from the law's enactment to write the rules.\" is done, and nothing later changed it: The President signed it into law on 3 December 2026.",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+   "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the \"Bipartisan American Affordability and Jobs Act of 2026,\""
+  }
+ ]
+}

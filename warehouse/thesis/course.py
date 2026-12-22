@@ -154,16 +154,17 @@ class Course:
         if os.path.exists(self.w(f"store{n}.md")):
             return
         self.take(n)
-        dropped = load(self.w(f"gather{n}_merged.json"))["dropped"]
-        if dropped:
-            self.take(f"{n}b", dropped)
+        for turn, tag in enumerate(("b", "c")):      # the second turn only for a claim whose words were still off its page
+            dropped = load(self.last_dropped(n))["dropped"]
+            if not dropped:
+                break
+            self.take(f"{n}{tag}", dropped, self.last_dropped(n))
 
     def last_dropped(self, n):
         """The list of a stage's cells that no reader found right: after the round that writes them right, when there was one."""
-        b = self.w(f"gather{n}b_merged.json")
-        return b if os.path.exists(b) else self.w(f"gather{n}_merged.json")
+        return next(p for p in (self.w(f"gather{n}{tag}_merged.json") for tag in ("c", "b", "")) if os.path.exists(p) or p.endswith(f"gather{n}_merged.json"))
 
-    def take(self, n, refused=()):
+    def take(self, n, refused=(), refusals=""):
         k, fill_p, note = self.a.key, self.w(f"gather{n}.json"), self.w(f"gather{n}_note.md")
         done = self.w(f"gather{n}_merged.json")
         if os.path.exists(done):
@@ -172,11 +173,11 @@ class Course:
             where = (f"- key `{k}`, niche `{self.a.niche}`, geography `{self.a.geo}`\n- the store: `{rel(self.folder)}/companies/{k}.json` and `{rel(self.folder)}/events/{k}.json`; its key figures: `{rel(self.folder)}/figures.json` "
                      f"(\"{k}\"; when it has none, name them in the fill as `\"key_figures\": [{{\"date\", \"event\": the event's first words}}]`)\n")
             if refused:
-                m = str(n)[:-1]
-                t = self.task(f"right{m}.md", fill_p, f"A second reader opened the page of every cell of your fill `{rel(self.w(f'gather{m}.json'))}` and refused {len(refused)}. The right ones are in the store. Write the "
-                              f"refused ones right, and nothing else.\n\n{where}- the refused cells and why: `{rel(self.w(f'gather{m}_merged.json'))}` (\"dropped\")\n"
+                t = self.task(f"right{n}.md", fill_p, f"A second reader opened the page of every cell of your fill `{rel(refusals.replace('_merged', ''))}` and refused {len(refused)}. The right ones are in the store. Write the "
+                              f"refused ones right, and nothing else.\n\n{where}- the refused cells and why: `{rel(refusals)}` (\"dropped\")\n"
                               f"- write the fill: `{rel(fill_p)}` (\"by\": \"gatherer, {k} {n}\"), in the form at the top of `warehouse/thesis/fill.py` and by `docs/state/c975/fill_instructions.md`\n\n"
-                              "Open the page the reason names, or the one that says it, and write the cell with that page's address and words. An event whose own line was refused left the store with its state: write "
+                              "Open the page the reason names, or the one that says it, and write the cell with that page's address and words. A cell says only what its own one page says: when the day stands on one page and "
+                              "the matter on another, the event tells the one and its state the other. An event whose own line was refused left the store with its state: write "
                               "both. An event whose state alone was refused is in the store: write it whole again with `gap` set to its first eight to twelve words. A company is written under its own name with the "
                               "refused cells only. When the reason is a judgment you cannot answer from a page, leave the cell out. `fill.py check` says clean; with nothing to write, a fill with empty lists. No new "
                               "finds here, at most 6 searches, about 15 minutes, no commit. Reply in at most five lines.")
