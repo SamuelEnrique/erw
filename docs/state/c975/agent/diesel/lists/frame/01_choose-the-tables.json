@@ -1,0 +1,11 @@
+{
+ "tables": [
+  "eia_petroleum_exports_by_destination",
+  "eia_petroleum_supply_weekly",
+  "eia_petroleum_snd_monthly",
+  "eia_petroleum_stocks_weekly",
+  "eia_petroleum_trade_weekly",
+  "eia_retail_fuel_prices",
+  "eia_regional_retail_fuel_prices"
+ ]
+}

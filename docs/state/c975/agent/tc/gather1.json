@@ -1,0 +1,513 @@
+{
+ "key": "tc",
+ "niche": "Time to connect new power plants to the grid",
+ "geography": "United States",
+ "by": "gatherer, tc 1",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "GridStrong",
+   "role": {
+    "value": "Sells software that tests the computer models a plant or data center must hand in with its request to connect, before a grid operator does; one of four winners of federal awards for faster connection in December 2026",
+    "url": "https://www.gridstrong.ai/resources/doe-si4ix-automated-model-quality-testing",
+    "said": "GridStrong is one of four organizations leading projects under the DOE Office of Electricity's SI4Ix initiative. Its Automated Model Quality Testing Platform is in production for data center and power plant interconnection applications. ... Published December 15, 2026 ... Developers and asset owners run the tests before they submit. Regional transmission operators run the same test suites on the applications they receive",
+    "publisher": "GridStrong",
+    "as_of": "2026-12-15"
+   },
+   "not_found": {
+    "status": "the store's cell stands",
+    "owner": "the store's cell stands",
+    "round": "the store's cell stands"
+   }
+  },
+  {
+   "name": "LineVision",
+   "role": {
+    "value": "Sells sensors and software that rate how much power a transmission line can carry (dynamic line ratings), so utilities can use more of the grid they have; in December 2026 it announced a project with Idaho Power",
+    "url": "https://www.linevisioninc.com/news/linevision-and-idaho-power-bring-dynamic-line-ratings-to-critical-circuits",
+    "said": "LineVision partners with utilities to build digital infrastructure that unlocks grid capacity and resilience through noncontact sensors and analytics. ... December 1, 2026 ... today announced a Dynamic Line Rating (DLR) project with Idaho Power in southern Idaho.",
+    "publisher": "LineVision",
+    "as_of": "2026-12-01"
+   },
+   "not_found": {
+    "status": "the store's cell stands",
+    "owner": "the store's cell stands",
+    "round": "the store's cell stands"
+   }
+  },
+  {
+   "name": "CTC Global",
+   "role": {
+    "value": "Makes the ACCC advanced conductor, a wire with a composite core that lets utilities raise the capacity of the lines they have; its investor says this can help projects past the wait to connect",
+    "url": "https://www.greenbeltcapital.com/news/ctc-global-strategic-investment.html",
+    "said": "CTC specializes in engineering and manufacturing advanced conductor cores for high-voltage transmission cables. ... CTC's advanced conductor technology is well positioned to help mitigate U.S. transmission congestion and interconnect queues by enabling utilities to increase the transmission capacity across their existing assets. ... developed, tested and produces the composite core used in ACCC® Bare Overhead Conductors",
+    "publisher": "Greenbelt Capital Partners",
+    "as_of": "2024-02-12"
+   },
+   "owner": {
+    "value": "Endeavour Capital and Greenbelt Capital Partners",
+    "as": "investors",
+    "url": "https://www.greenbeltcapital.com/news/ctc-global-strategic-investment.html",
+    "said": "Endeavour Capital (“Endeavour”) and Greenbelt Capital Partners (“Greenbelt”) (collectively, the “Investors”) are pleased to announce the close of a strategic investment in CTC Global Corporation",
+    "publisher": "Greenbelt Capital Partners"
+   },
+   "round": {
+    "date": "2024-02-12",
+    "kind": "strategic investment",
+    "amount": "not disclosed",
+    "investors": "Endeavour Capital and Greenbelt Capital Partners",
+    "url": "https://www.greenbeltcapital.com/news/ctc-global-strategic-investment.html",
+    "said": "Irvine, Calif. · February 12, 2024 ... Endeavour Capital (“Endeavour”) and Greenbelt Capital Partners (“Greenbelt”) (collectively, the “Investors”) are pleased to announce the close of a strategic investment in CTC Global Corporation",
+    "publisher": "Greenbelt Capital Partners"
+   },
+   "not_found": {
+    "status": "its own site (its robots file cannot be read) and its investor's pages: neither says private or listed in words"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-12-15",
+   "what": "The U.S. Department of Energy announced USD 19.1 million for four projects that use artificial intelligence, which it calls super intelligence, to speed up requests to connect to the grid: GridCARE gets USD 8 million, Google's Tapestry USD 5.8 million, GridStrong USD 2.8 million and New York University USD 2.5 million.",
+   "kind": "loan, guarantee, award or programme",
+   "parties": "U.S. Department of Energy; GridCARE; Tapestry; GridStrong; New York University",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.energy.gov/oe/articles/super-intelligence-projects-aim-accelerate-grid-connections-and-bring-more-power-0",
+   "title": "Super Intelligence Projects Aim to Accelerate Grid Connections and Bring More Power Online",
+   "said": "December 15, 2026 ... today announced four projects using super intelligence (SI) tools to accelerate the connection of new energy resources to the grid. ... $19.1 million in awards will support advanced tools to identify application errors, streamline interconnection reviews, and reduce costly delays. ... GridCARE: $8 million Tapestry: $5.8 million GridStrong: $2.8 million New York University: $2.5 million",
+   "publisher": "U.S. Department of Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-15",
+    "what": "The projects are at work, and some of the tools are already used by utilities and grid operators. The Department says that more than 80% of applications need corrections before their studies can begin at several regional grid operators, and that the programme aims to cut the 9 to 12 months that can be lost there.",
+    "url": "https://www.energy.gov/oe/articles/super-intelligence-projects-aim-accelerate-grid-connections-and-bring-more-power-0",
+    "said": "Multiple regional transmission organizations (RTOs) report that more than 80% of interconnection applications require corrections before technical studies can begin. SI4Ix aims to reduce the 9- to 12-month delays that can occur before interconnection studies begin. ... with tools already in use by utilities and grid operators and one awardee pursuing commercial agreements with additional customers less than six months into its project.",
+    "publisher": "U.S. Department of Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-15",
+   "what": "GridStrong, which sells software for the computer models that a plant must hand in with its request, put a figure on that paperwork: testing the models takes 26 to 42 engineer-hours a round in three of the largest US grid operator regions, and an application goes through two to six rounds.",
+   "kind": "record or published count",
+   "parties": "GridStrong",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.gridstrong.ai/resources/doe-si4ix-automated-model-quality-testing",
+   "title": "GridStrong Selected for U.S. Department of Energy Initiative to Speed Grid Connections with AI",
+   "said": "GridStrong conducted surveys with the largest market participants that demonstrate the scope of the problem: Model quality testing takes 26 to 42 engineer-hours per cycle in three of the largest U.S. grid operator regions. ... Applications go through two to six review cycles, six on average at one large grid operator.",
+   "publisher": "GridStrong",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-15",
+    "what": "GridStrong says that its own platform, now in production, cuts the test to under 4 engineer-hours a round. The figures are the company's own, from its surveys and its measurements.",
+    "url": "https://www.gridstrong.ai/resources/doe-si4ix-automated-model-quality-testing",
+    "said": "Published December 15, 2026 ... The GridStrong Automated Model Quality Testing Platform built under the project is in production and in use across North America ... fell about 85-90%, from 26 to 42 engineer-hours per cycle to under 4.",
+    "publisher": "GridStrong"
+   }
+  },
+  {
+   "gap": "The U.S. Department of Energy announced that it intends to help fund 31 grid projects",
+   "date": "2026-09-24",
+   "what": "The U.S. Department of Energy announced that it intends to help fund 31 grid projects in 26 states, USD 5.25 billion of work in all: USD 1.9 billion of federal money and USD 3.35 billion from the recipients. They are to rewire or rebuild more than 1,500 miles of lines and put grid-enhancing technology on nearly 21,000 miles, which the Department says will free over 23 GW. That is at most about USD 228 for each kilowatt freed (computed).",
+   "kind": "loan, guarantee, award or programme",
+   "parties": "U.S. Department of Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.energy.gov/articles/energy-department-announces-speed-power-investments-across-26-states-lower-electricity",
+   "title": "Energy Department Announces Speed to Power Investments Across 26 States to Lower Electricity Costs and Improve Grid Reliability",
+   "said": "today announced its intention to help fund 31 grid-improvement projects across 26 states ... The projects will receive $5.25 billion in total, $1.9 billion in federal funding from DOE and $3.35 billion in recipient cost-share funding ... Project recipients are expected to reconductor or rebuild more than 1,500 miles of transmission lines and deploy Grid-Enhancing Technologies (GETs) across nearly 21,000 miles. Together, these efforts will make over 23 gigawatts of additional electricity capacity available.",
+   "publisher": "U.S. Department of Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-08",
+    "what": "The awards themselves are still to be made: the Department expects to make them between October 2026 and January 2027.",
+    "url": "https://www.energy.gov/oe/speed-power-through-accelerated-reconductoring-and-other-key-advanced-transmission-technology",
+    "said": "DOE Notification Selections September 2026 Expected Award Date October 2026 - January 2027 ... This was last updated October 8, 2026.",
+    "publisher": "U.S. Department of Energy"
+   },
+   "computed": [
+    {
+     "figure": "228",
+     "how": "5.25 * 1000 / 23"
+    }
+   ]
+  },
+  {
+   "gap": "ERCOT reported tracking 438 GW of Large Load Interconnection requests",
+   "date": "2026-12-07",
+   "what": "ERCOT, the Texas grid operator, told its Board that 1,847 requests to connect power plants, 461 GW in all, were active at the end of October 2026: 160 GW of batteries, 152 GW of solar, 95 GW of gas, 50 GW of wind and 5 GW of other plants.",
+   "kind": "record or published count",
+   "parties": "ERCOT",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.ercot.com/files/docs/2026/11/30/11-Interconnection-and-Grid-Analysis-Update.pdf",
+   "title": "Item 11: Interconnection and Grid Analysis Update, Board of Directors Meeting, December 7-8, 2026",
+   "said": "December 7-8, 2026 ... 1,847 active generation interconnection requests totaling 461 GW as of October 31, 2026 Solar 152 GW, Wind 50 GW, Gas 95 GW, Battery 160 GW / 384 GWh, and Other 5 GW",
+   "publisher": "ERCOT",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-07",
+    "what": "Gas is what grows: requests for gas plants stood at 95 GW, against 48 GW a year earlier.",
+    "url": "https://www.ercot.com/files/docs/2026/11/30/11-Interconnection-and-Grid-Analysis-Update.pdf",
+    "said": "There are now 95 GW of natural gas generation ... in interconnection requests, up from 48 GW one ... year ago",
+    "publisher": "ERCOT"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02",
+   "what": "What it costs to connect depends on the technology: across all recent requests in five areas outside the organized grid markets the estimate was USD 509 per kW for solar, USD 504 for wind and USD 437 for storage, against USD 150 for gas, Berkeley Lab found.",
+   "kind": "record or published count",
+   "parties": "Lawrence Berkeley National Laboratory",
+   "law": false,
+   "rank": 1,
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf",
+   "title": "Generator interconnection costs in five balancing areas outside the organized markets",
+   "said": "Among all recent interconnection requests ... (right pale bar) solar ($509/kW), wind ($504/kW), and storage projects ($437/kW) have higher interconnection costs than natural gas ($150/kW).",
+   "publisher": "Lawrence Berkeley National Laboratory",
+   "state": {
+    "is": "final",
+    "date": "2026-02",
+    "what": "The gap narrows for projects that finished their studies: USD 216 per kW for solar, USD 103 for wind and USD 151 for storage. No recent gas project had finished them. Size counts too: small projects cost USD 763 per kW and very large ones USD 243.",
+    "url": "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf",
+    "said": "($763/kW for small vs $243/kW for very large projects) ... focusing only on completed studies (left dark bar) for solar ($216/kW), wind ($103/kW), and storage ($151/kW) (but no recent natural gas projects completed all studies in our",
+    "publisher": "Lawrence Berkeley National Laboratory"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10",
+   "what": "A large solar plant that came online in 2025 cost USD 1.69 per watt of grid-side capacity to build, up 2% in a year, Berkeley Lab found. Its power cost USD 61 per MWh over its life without tax credits and USD 41 with them, up 24% since 2022.",
+   "kind": "record or published count",
+   "parties": "Lawrence Berkeley National Laboratory",
+   "law": false,
+   "rank": 1,
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf",
+   "title": "Utility-Scale Solar, 2026 Edition",
+   "said": "The capacity-weighted installed cost of solar projects that came online in 2025 increased slightly to $1.69/W ($1.31/W ), up 2% from 2024 ... The generation-weighted LCOE from utility-scale PV has increased by 24% since 2022 to $61/MWh (without tax credits) or $41/MWh (with tax credits) in 2025.",
+   "publisher": "Lawrence Berkeley National Laboratory",
+   "state": {
+    "is": "final",
+    "date": "2026-10",
+    "what": "What buyers pay under long contracts has risen too: since 2022 prices have typically been USD 25 to 35 per MWh in California and the West outside the grid markets, and USD 45 to 80 elsewhere.",
+    "url": "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf",
+    "said": "Levelized PPA prices have also trended upward the last few years. Since 2022, PPA prices have typically landed between $25-35/MWh in CAISO and the non-ISO West and between $45-$80/MWh elsewhere",
+    "publisher": "Lawrence Berkeley National Laboratory"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10",
+   "what": "A year of waiting has a price: the power and capacity of US solar were worth USD 41 per MWh on the wholesale market in 2025, up 32%, Berkeley Lab found, and the plants it follows ran at 23% of capacity on average. A year's output of one MW was thus worth about USD 82,607 (computed).",
+   "kind": "record or published count",
+   "parties": "Lawrence Berkeley National Laboratory",
+   "law": false,
+   "rank": 1,
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf",
+   "title": "Utility-Scale Solar, 2026 Edition",
+   "said": "The wholesale energy and capacity market value of solar increased 32% in 2025 to $41/MWh on a national-average basis ... The cumulative net capacity factor across the full sample is 23%",
+   "publisher": "Lawrence Berkeley National Laboratory",
+   "state": {
+    "is": "final",
+    "date": "2026-10",
+    "what": "The margin behind that income is thin: after tax credits, plants that came online in 2024 were worth USD 3 per MWh more than their power cost, as a national average.",
+    "url": "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf",
+    "said": "National average net value (levelized energy + capacity value minus LCOE) for solar standalone rose from $0/MWh for 2023 COD to $3/MWh for 2024 COD projects (after accounting for tax credits).",
+    "publisher": "Lawrence Berkeley National Laboratory"
+   },
+   "computed": [
+    {
+     "figure": "82,607",
+     "how": "8760 * 23 / 100 * 41"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-07-06",
+   "what": "The U.S. Energy Information Administration published what power plants installed in 2024 cost to build, on average per kW: USD 1,882 for wind, USD 1,865 for solar, USD 1,469 for batteries and USD 1,004 for gas.",
+   "kind": "record or published count",
+   "parties": "U.S. Energy Information Administration",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.eia.gov/electricity/generatorcosts/",
+   "title": "Construction cost data for electric generators installed in 2024",
+   "said": "Construction cost data for electric generators installed in 2024 Release Date: July 6, 2026 ... Capacity-weighted average cost ($/kW) Solar 1,865 Battery storage 1,469 Wind 1,882 Natural gas 1,004",
+   "publisher": "U.S. Energy Information Administration",
+   "state": {
+    "is": "final",
+    "date": "2026-07-06",
+    "what": "It is the latest edition: costs for plants installed in 2025 are due in September 2027.",
+    "url": "https://www.eia.gov/electricity/generatorcosts/",
+    "said": "EIA expects to publish construction cost data for generators installed in 2025 in September 2027.",
+    "publisher": "U.S. Energy Information Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-20",
+   "what": "The U.S. Energy Information Administration said that developers planned to add 86 GW of large power plants to the US grid in 2026, which would be a record, after 53 GW in 2025, the most in a single year since 2002.",
+   "kind": "record or published count",
+   "parties": "U.S. Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67205",
+   "title": "New U.S. electric generating capacity expected to reach a record high in 2026",
+   "said": "February 20, 2026 ... plan to add 86 gigawatts (GW) of new utility-scale electric generating capacity to the U.S. power grid in 2026 in our latest Preliminary Monthly Electric Generator Inventory report, a record if realized. ... In 2025, 53 GW of new capacity was added to the grid, the largest capacity installation in a single year since 2002.",
+   "publisher": "U.S. Energy Information Administration",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-24",
+    "what": "With three quarters of the year gone, US capacity had grown by 40,262.8 MW net of closures, of which 17,702.6 MW was solar and 12,374.5 MW batteries.",
+    "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_6_01",
+    "said": "Data for September 2026 Release Date: November 24, 2026 ... ...... Solar Subtotal Utility Scale Facilities 168,069.0 2,983.6 0.0 171,052.6 2,983.6 17,702.6 ... ...... Batteries Utility Scale Facilities 54,097.0 1,610.8 0.0 55,707.8 1,610.8 12,374.5 ... TOTAL UTILITY SCALE FACILITIES 1,318,809.0 5,271.2 13.8 1,324,066.4 5,257.4 40,262.8",
+    "publisher": "U.S. Energy Information Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2024-04-16",
+   "what": "FERC's national rule sets a price for a place in the queue. In the version published on 16 April 2024, Order No. 2023-A, a plant of 200 MW or more pays a refundable study deposit of USD 250,000 and posts a readiness deposit of twice that, USD 750,000 at entry in all (computed). A grid operator that finishes a group study late pays USD 1,000 for each business day.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Federal Energy Regulatory Commission",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.govinfo.gov/content/pkg/FR-2024-04-16/pdf/2024-06563.pdf",
+   "title": "Improvements to Generator Interconnection Procedures and Agreements, Order No. 2023-A, Federal Register",
+   "said": "≥200 MW ................. $250,000. ... a refundable study deposit of: ... A Commercial Readiness Deposit equal ... to two times the study deposit described in ... equal to: $1,000 per Business Day for delays ... of Cluster Studies beyond the applicable",
+   "publisher": "Federal Energy Regulatory Commission (Federal Register)",
+   "state": {
+    "is": "followed",
+    "date": "2026-07-31",
+    "what": "The U.S. Court of Appeals for the D.C. Circuit upheld the rule and denied the petitions against it.",
+    "url": "https://media.cadc.uscourts.gov/opinions/docs/2026/07/23-1282-2185998.pdf",
+    "said": "We conclude that FERC acted within its authority and reasonably explained its order. Accordingly, we deny the petitions.",
+    "publisher": "U.S. Court of Appeals for the D.C. Circuit"
+   },
+   "computed": [
+    {
+     "figure": "750,000",
+     "how": "250,000 + 250,000 + 250,000"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-12-17",
+   "what": "FERC refused to put five RWE projects back into the first cycle of PJM's reformed interconnection process: four battery projects and one wind farm that PJM had withdrawn over faults in their applications. RWE had not shown that PJM broke its own rules, FERC found.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Federal Energy Regulatory Commission; RWE Americas; PJM Interconnection",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/EL26-106-000.pdf",
+   "title": "Order denying complaint, RWE Americas, LLC v. PJM Interconnection, L.L.C., Docket EL26-106-000",
+   "said": "ORDER DENYING COMPLAINT (Issued December 17, 2026) ... withdrawal of the York River BESS 1, York River BESS 2, Meade BESS, Kendell County BESS, and Livingston Wind 2 projects (collectively, Projects) ... from Cycle 01 of PJM's interconnection study process ... the deficiencies listed in PJM's withdrawal notice relate to technical modeling data ... We find that RWE failed to meet its burden to show that PJM violated the Tariff ... RWE's complaint is hereby denied",
+   "publisher": "Federal Energy Regulatory Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-12-17",
+    "what": "FERC denied a like complaint from Lanyard, which plans a large battery, the same day, and noted that it could still mend its application and enter the second cycle.",
+    "url": "https://www.ferc.gov/sites/default/files/2026-12/EL26-107-000.pdf",
+    "said": "Lanyard states that the Project is a proposed ... battery energy storage system ... While we deny the complaint, we note that Lanyard can still attempt to cure the remaining deficiencies and submit the Project to PJM's Cycle 02. ... Lanyard's complaint is hereby denied",
+    "publisher": "Federal Energy Regulatory Commission"
+   }
+  },
+  {
+   "gap": "FERC accepted in part and rejected in part PJM's rules for large loads placed beside power plants",
+   "date": "2026-06-18",
+   "what": "FERC accepted in part and rejected in part PJM's rules for large loads placed beside power plants, set rates and terms for the new transmission services and ordered a further filing within 60 days.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Federal Energy Regulatory Commission; PJM Interconnection",
+   "law": false,
+   "rank": 3,
+   "url": "https://www.ferc.gov/sites/default/files/2026-06/EL25-49-002_0.pdf",
+   "title": "FERC order on rehearing, clarification, compliance filing and paper hearing, Docket EL25-49-002",
+   "said": "we accept in part and reject in part PJM's proposed Tariff revisions, and we direct PJM to file, within 60 days of the date of issuance of this order, a further compliance filing. Finally, in response to the record developed in the paper hearing, we establish as just and reasonable certain rates, terms, and conditions for the new transmission services directed in the December Order",
+   "publisher": "Federal Energy Regulatory Commission",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-17",
+    "what": "FERC stood by the order on rehearing, granted some requests to make it clearer and accepted PJM's third compliance filing, in effect from 16 April 2026.",
+    "url": "https://www.ferc.gov/sites/default/files/2026-12/EL25-49-003.pdf",
+    "said": "(Issued December 17, 2026) ... (B) In response to the requests for rehearing, the June 2026 Order is hereby modified and sustained, as discussed in the body of this order. (C) The clarification requests of the June 2026 Order are hereby granted in part, as discussed in the body of this order. (D) PJM's Third Compliance Filing is hereby accepted, effective April 16, 2026",
+    "publisher": "Federal Energy Regulatory Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06",
+   "what": "FERC let Constellation move the grid rights of its Eddystone units to the Crane nuclear plant, the former Three Mile Island Unit 1, which it is restarting. Constellation had asked in March 2026, to cut the number of grid upgrades that must come before Crane can deliver in full.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Federal Energy Regulatory Commission; Constellation Energy; PJM Interconnection",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000119/ceg-20260930.htm",
+   "title": "Constellation Energy, Form 10-Q for the quarter ended 30 September 2026",
+   "said": "In 2024, we announced the restart of Three Mile Island Unit 1, renamed as the Crane Clean Energy Center. ... In March 2026, we filed a waiver request with FERC to allow the transfer of capacity interconnection rights (CIRs) from Eddystone to Crane with the aim of reducing the number of contingent upgrades that would need to be completed prior to Crane being fully deliverable to the grid. ... In June 2026, FERC granted the waiver request",
+   "publisher": "Constellation Energy",
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "The rights have been transferred. Without them Crane faced a long wait: PJM's study had named upgrades with some dates as late as December 2030.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000119/ceg-20260930.htm",
+    "said": "PJM's Phase I System Impact Study for Crane identified contingent transmission upgrades that would need to be completed for Crane to be fully deliverable to the grid, some of which suggested projected in-service dates extending as late as December 2030. ... we subsequently transferred the CIRs to Crane.",
+    "publisher": "Constellation Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-01",
+   "what": "The Bonneville Power Administration, the federal grid owner of the Northwest, reported the first phase of a study of connection requests in groups: 167 requests for about 61,100 MW. One of them, a 100 MW solar and battery project in Washington State, was given an estimate of USD 107 million to connect, or USD 1,070 per kW (computed).",
+   "kind": "record or published count",
+   "parties": "Bonneville Power Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.bpa.gov/-/media/Aep/transmission/interconnection-reports/25TCS_CA-TU2_P1-0.pdf",
+   "title": "2025 Transition Cluster Study, cluster area Tri-Cities/Umatilla 2, phase 1",
+   "said": "January 2026 ... BPA received 167 Transition Requests that were eligible to participate in the Transition Cluster Study with a total requested Interconnection Service level of approximately 61,100 MW. ... Interconnection Request (IR) G0745 in Adams County, WA. The G0745 request is for a combined solar and battery project seeking a 100 MW total Interconnection Service ... The total estimated cost for interconnection of G0745 is $107M including 40% contingency and overhead rates. BPA's construction of equipment and facilities required to interconnect a generator typically takes between 3 and 10 years to complete",
+   "publisher": "Bonneville Power Administration",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-20",
+    "what": "The second phase of the study was to begin on 1 December 2026.",
+    "url": "https://www.bpa.gov/energy-and-services/transmission/notices/20261120-generator-interconnection-phase-two-cluster-study-begins-dec-1-2026",
+    "said": "BPA is providing formal notification that the Phase Two Cluster Study of the Transition Cluster Study of large generator interconnection requests will begin on Dec. 1, 2026.",
+    "publisher": "Bonneville Power Administration"
+   },
+   "computed": [
+    {
+     "figure": "1,070",
+     "how": "107 * 1000 / 100"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-06-02",
+   "what": "After the first study told developers what connecting would cost, 138 of the 167 requests in the Bonneville Power Administration's group renewed their papers to go on, over 80% of them in the last two days allowed.",
+   "kind": "record or published count",
+   "parties": "Bonneville Power Administration",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.bpa.gov/energy-and-services/transmission/notices/20260602-delay-in-large-generator-interconnection-phase-one-cluster-re-study-deci",
+   "title": "Delay in Large Generator Interconnection Phase One Cluster Re-Study Decision",
+   "said": "Out of 167 requests that participated in the Phase One Cluster Study, BPA received 138 redemonstrations, with over 80% of them arriving on the last two days of the Customer Review Period.",
+   "publisher": "Bonneville Power Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-09",
+    "what": "In central and southern Oregon alone 17 requests withdrew, and three were left, for 980 MW.",
+    "url": "https://www.bpa.gov/-/media/Aep/transmission/interconnection-reports/25TCS_CA-SO1_P1-R2.pdf",
+    "said": "September 2026 ... 2.0 Withdrawals: G0673, G0694, G0695, G0702, G0758, G0841, G0861, G0887, G0888, G0900, G0901, G1050, G1051, G1052, G1053, G1054, G1055 ... Cluster Area South 1 (SO1) is in Central and Southern Oregon ... SO1 includes 3 total IRs seeking combined 980 MW total generation Interconnection Service",
+    "publisher": "Bonneville Power Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-09",
+   "what": "The Bonneville Power Administration said that its first group study of 167 connection requests had cost about USD 1.7 million so far, against an estimate of USD 5 million. That is about USD 10,180 a request (computed).",
+   "kind": "record or published count",
+   "parties": "Bonneville Power Administration",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.bpa.gov/-/media/Aep/transmission/interconnection/Transition-Cluster-Phase-One-Review-Meeting-2926v6.pdf",
+   "title": "Generation Interconnection Transition Cluster Study, Phase One Customer Review Period Meeting, February 9, 2026",
+   "said": "February 9, 2026 ... 167 Requests ... BPA good-faith estimated cost of performing the Transition Phase One Cluster Study: $5M Not final, but current cost is approximately $1.7M",
+   "publisher": "Bonneville Power Administration",
+   "state": {
+    "is": "still open",
+    "date": "2026-02-09",
+    "what": "The sum is not final: it was still to take in the review meetings, and developers who withdrew in the review period were to get refunds based on it.",
+    "url": "https://www.bpa.gov/-/media/Aep/transmission/interconnection/Transition-Cluster-Phase-One-Review-Meeting-2926v6.pdf",
+    "said": "Not final, but current cost is approximately $1.7M ... BPA's final cost will include the review meetings ... Those who withdraw in the Customer Review Period will get refunds based on that cost",
+    "publisher": "Bonneville Power Administration"
+   },
+   "computed": [
+    {
+     "figure": "10,180",
+     "how": "1.7 * 1000000 / 167"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-09-17",
+   "what": "Amazon Web Services launched Agentic Grid Planning, a programme that gives utilities AI agents to speed up their connection studies. At Duke Energy, the utility it works with, preparing the data went from two weeks of manual work to hours, it says.",
+   "kind": "other",
+   "parties": "Amazon Web Services; Duke Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://press.aboutamazon.com/aws/2026/9/aws-launches-agentic-grid-planning-program-to-accelerate-interconnection-studies",
+   "title": "AWS Launches Agentic Grid Planning Program to Accelerate Interconnection Studies",
+   "said": "September 17, 2026 ... has announced Agentic Grid Planning on AWS, a program that helps utilities accelerate interconnection studies by providing access to AWS-managed AI agents. Duke Energy, the collaborating utility, has seen data preparation tasks go from two weeks of manual work to hours utilizing these agents.",
+   "publisher": "Amazon Web Services",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-17",
+    "what": "Engineers still direct each study and make the final decisions. Amazon gives a lack of them as the reason for the programme.",
+    "url": "https://press.aboutamazon.com/aws/2026/9/aws-launches-agentic-grid-planning-program-to-accelerate-interconnection-studies",
+    "said": "At the same time, demand for interconnection studies is outpacing the number of qualified engineers available to perform them. ... Engineers direct the study and make final engineering decisions.",
+    "publisher": "Amazon Web Services"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06",
+   "what": "Texas signs agreements faster: requests made since 2010 took 24 months on average from request to signed agreement on its ERCOT grid, against 37 months in other regions for the same light form of connection, Berkeley Lab found.",
+   "kind": "record or published count",
+   "parties": "Lawrence Berkeley National Laboratory; ERCOT",
+   "law": false,
+   "rank": 1,
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+   "title": "Queued Up: 2026 Edition",
+   "said": "the average IR-IA duration for ERIS requests submitted since 2010 (37 months) is slightly (but significantly; p < 0.001)1 shorter than that for NRIS2 requests (41 months). ... But ERCOT's requests are processed significantly (p < 0.001) faster on average (24 months) than ERIS requests in other regions since 2010.",
+   "publisher": "Lawrence Berkeley National Laboratory",
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "One likely reason is who pays: under the Texas approach, called connect and manage, a power plant does not pay for upgrades to the wider grid.",
+    "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+    "said": "Generators do not pay for network upgrades under ERCOT's \"connect and manage\" approach to interconnection. This approach differs from other regions, and is likely one reason for the higher IA rates seen in ERCOT.",
+    "publisher": "Lawrence Berkeley National Laboratory"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.ferc.gov/news-events/news/summaries-december-2026-commission-meeting",
+   "why": "FERC's news pages refuse the reader (HTTP 403); its order PDFs can be read"
+  },
+  {
+   "url": "https://www.ferc.gov/explainer-interconnection-final-rule",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.businesswire.com/",
+   "why": "its robots file cannot be read"
+  },
+  {
+   "url": "https://ctcglobal.com/",
+   "why": "its robots file cannot be read (HTTP 202)"
+  },
+  {
+   "url": "https://www.endeavourcapital.com/",
+   "why": "its robots file cannot be read"
+  },
+  {
+   "url": "https://www.enverus.com/newsroom/",
+   "why": "its robots file answers 403"
+  },
+  {
+   "url": "https://www.gridcare.ai/",
+   "why": "its robots file shuts the reader out by name"
+  },
+  {
+   "url": "https://govtribe.com/",
+   "why": "HTTP 403"
+  }
+ ]
+}
