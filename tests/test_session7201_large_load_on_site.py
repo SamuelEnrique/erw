@@ -145,8 +145,11 @@ class TheTab(unittest.TestCase):
                             text = fh.read()
                         if "large_load_rules.json\"" in text and "import " in text and re.search(r'^import \w+ from "@/data/siting/large_load_rules\.json";', text, re.M):
                             users.append((os.path.relpath(p, SITE).replace(os.sep, "/"), text.lstrip().startswith('"use client"')))
-        self.assertEqual(sorted(users), [("app/cost-of-power/LargeLoadRules.tsx", True), ("app/policy/page.tsx", False), ("lib/sitingdata.ts", False)])
+        self.assertEqual(sorted(users), [("app/cost-of-power/LargeLoadRules.tsx", True), ("app/datacenters/UtilityFilings.tsx", False), ("app/policy/page.tsx", False), ("lib/sitingdata.ts", False)])
         self.assertIn('import "server-only";', src("site", "lib", "sitingdata.ts"))
+        # session 30010: the utilities' filings read the rules' names on the server; neither the page nor the block is a client module
+        for f in ("page.tsx", "UtilityFilings.tsx"):
+            self.assertNotIn('"use client"', src("site", "app", "datacenters", f))
 
     def test_the_table_answers_to_the_mouse(self):
         t = src("site", "app", "cost-of-power", "LargeLoadRules.tsx")
