@@ -174,7 +174,7 @@
    "date": "2026-12-11",
    "what": "SPOT Terminal Services gave up the federal license for the Sea Port Oil Terminal, a crude export port planned off Brazoria County, Texas, after deciding not to go ahead with it; nothing was ever built, and the Maritime Administration also withdrew its 2022 approval.",
    "kind": "licence or permit",
-   "parties": "SPOT Terminal Services, Enterprise Products Partners, Maritime Administration",
+   "parties": "SPOT Terminal Services, Maritime Administration",
    "law": true,
    "rank": 1,
    "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/html/2026-25682.htm",
@@ -187,6 +187,27 @@
     "what": "The surrender was published in the Federal Register and is approved.",
     "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/html/2026-25682.htm",
     "said": "MARAD has approved the surrender of the April 8, 2024, deepwater port license and rescinded the November 21, 2022, ROD.",
+    "publisher": "Maritime Administration (Federal Register, 91 FR 83400)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-27",
+   "what": "Enterprise Products said in its annual report for 2025 that it had received the federal license for the Sea Port Oil Terminal (SPOT) in April 2024 and had made no final investment decision.",
+   "kind": "licence or permit",
+   "parties": "Enterprise Products Partners",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231.htm",
+   "title": "Enterprise Products Partners, 10-K for 2025",
+   "said": "In April 2024, we received the deepwater port license for SPOT from the U.S. Department of Transportation's Maritime Administration. While we have not made a final investment decision",
+   "publisher": "Enterprise Products Partners (10-K)",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-11",
+    "what": "The project was dropped and the license surrendered.",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/html/2026-25682.htm",
+    "said": "The surrender of the license and cancellation of all actions related to the license are effective December 11, 2026.",
     "publisher": "Maritime Administration (Federal Register, 91 FR 83400)"
    }
   },
@@ -256,7 +277,7 @@
   {
    "gap": "Texas GulfLink received its federal license to build and run a deepwater port for crude exports, more than six years after it applied.",
    "date": "2026-02-03",
-   "what": "The Transportation Department announced a federal license for Texas GulfLink to build and run a deepwater port that would export up to 1 million barrels of crude a day from a port about 26.6 nautical miles off Brazoria County, Texas.",
+   "what": "The Transportation Department announced a federal license for Texas GulfLink to build and run a deepwater port about 26.6 nautical miles off Brazoria County, Texas, that would export up to 1 million barrels of crude a day.",
    "kind": "licence or permit",
    "parties": "Texas GulfLink, Sentinel Midstream, Maritime Administration",
    "law": false,

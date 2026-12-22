@@ -3,7 +3,7 @@
 bought, a year, by the country that did the enriching (session 31013). eia_uranium_marketing_annual holds what the same
 owners bought by U.S. or foreign origin only; this table names the countries.
 
-Energy Research Warehouse (ERW) connector. One series table, warehouse/output/eia_uranium_supply_annual.csv, from three
+Energy Research Warehouse (ERW) connector. One series table, warehouse/output/eia_uranium_supply_annual.csv, from four
 files of the U.S. Energy Information Administration (EIA):
 
     uranium/production/annual/xls/uprodshiptbl3.xlsx    Domestic Uranium Production Report, Table 3: total uranium concentrate
@@ -12,6 +12,8 @@ files of the U.S. Energy Information Administration (EIA):
                                                         pounds to two decimals, from 1949; read here for the years before Table 3
     uranium/marketing/xls/umartable16figure15.xlsx      Uranium Marketing Annual Report, Table 16: enrichment services by country of
                                                         origin, thousand SWU, the latest five years
+    uranium/marketing/xls/umartable16figure15.xls       the same table of the 2024 edition (2020 to 2024), which EIA still serves
+                                                        under the workbook's older name
 
     entity    eia_uranium_supply:us; ts_utc the year's 1 January; freq P1Y; geo US (the buyer's or the producer's country);
               node EIA's own row name
@@ -23,14 +25,14 @@ A value EIA withholds ("W", "Withheld") has no row: it is not written as a zero,
 filled. Where Table 3 and Table 8.2 hold the same year they must agree to Table 8.2's last digit, and foreign and U.S.
 enrichment must add up to EIA's total; a heading, a unit or a mark not as read, or a key given twice, stops the run.
 
-Table 16 holds five years, and EIA's earlier editions are under /archive/, which its robots file disallows: they are not asked
-for. A year this table already holds that a new edition no longer lists is therefore kept, with its own source and retrieval
-time.
+Table 16 holds five years. Where two editions hold the same year the newer one stands. The editions before 2024 are under
+/archive/, which EIA's robots file disallows: they are not asked for. A year this table already holds that no edition read now
+lists is kept, with its own source and retrieval time.
 
     python warehouse/connectors/eia_uranium_supply.py [--offline | --fresh]
 
-Ceiling: three requests (the three files, saved in warehouse/raw/eia_uranium_supply/ and reused unless --fresh). EIA's robots
-file allows the three addresses. License: public (EIA, record 1 of license_reads.csv).
+Ceiling: four requests (the four files, saved in warehouse/raw/eia_uranium_supply/ and reused unless --fresh; the 2024
+edition is always reused once saved). EIA's robots file allows the four addresses. License: public (EIA, record 1 of license_reads.csv).
 """
 
 import argparse
@@ -55,11 +57,12 @@ PROD, MER, SWU = "eia:uranium_production_annual", "eia:total_energy_table_8_2", 
 URLS = {PROD: f"https://{HOST}/uranium/production/annual/xls/uprodshiptbl3.xlsx",
         MER: f"https://{HOST}/totalenergy/data/browser/csv.php?tbl=T08.02",
         SWU: f"https://{HOST}/uranium/marketing/xls/umartable16figure15.xlsx"}
+EARLIER = f"https://{HOST}/uranium/marketing/xls/umartable16figure15.xls"      # Table 16 of the 2024 edition, a fixed file
 PAGES = {PROD: ("Domestic Uranium Production Report (Annual), Table 3", f"https://{HOST}/uranium/production/annual/"),
          MER: ("Monthly Energy Review, Table 8.2, Uranium Overview", f"https://{HOST}/totalenergy/data/monthly/"),
          SWU: ("Uranium Marketing Annual Report, Table 16", f"https://{HOST}/uranium/marketing/")}
 WITHHELD = {"W", "Withheld"}
-NOT_NAMED = {"Europe a": "europe_country_not_reported", "Other b": "country_not_reported"}      # EIA's notes a and b
+NOT_NAMED = {"Europe": "europe_country_not_reported", "Other": "country_not_reported"}      # EIA's notes: the country was not reported
 TOTALS = {"Foreign total": "enrichment_foreign_total", "United States": "enrichment_from_united_states", "Total": "enrichment_total"}
 
 
@@ -144,7 +147,7 @@ def enrichment(frame):
         raise RuntimeError(f"{what}: the unit is not as read")
     years, out = years_of(frame, h, what), {}
     for r in range(h + 1, last):
-        name = text(frame.iloc[r, 0])
+        name = re.sub(r"^(Europe|Other) [a-z0-9]$", r"\1", text(frame.iloc[r, 0]))      # the note's letter, or its number in an earlier edition
         if not re.fullmatch(r"[A-Za-z][A-Za-z .'-]*", name):
             raise RuntimeError(f"{what}: a row not as read: {name!r}")
         slug = NOT_NAMED.get(name) or re.sub(r"[^a-z]+", "_", name.lower()).strip("_")
@@ -168,8 +171,8 @@ def enrichment(frame):
 
 
 def kept(path, first):
-    """The enrichment rows of the table already written for years before the new edition's first (EIA drops a year from Table 16
-    with each edition, and its earlier editions are not open to an automated reader)."""
+    """The enrichment rows of the table already written for years before the first an edition read now holds (EIA drops a year
+    from Table 16 with each edition, and most earlier editions are not open to an automated reader)."""
     if not os.path.exists(path):
         return pd.DataFrame(columns=ip.SERIES_COLS)
     old = ip.read_series(path)
@@ -200,23 +203,35 @@ def main(argv=None):
             base[source] = dict(source=source, source_url=url, retrieved_at=rec.get("retrieved_at") or "", vintage=ip.vintage_of(rec))
         t3 = production(pd.read_excel(io.BytesIO(body[PROD]), header=None))
         t82 = review(pd.read_csv(io.BytesIO(body[MER]), dtype=str, keep_default_na=False))
-        t16 = enrichment(pd.read_excel(io.BytesIO(body[SWU]), header=None))
+        editions = [(base[SWU], enrichment(pd.read_excel(io.BytesIO(body[SWU]), header=None)))]
+        try:
+            content, rec = ip.fetch_raw(CONNECTOR, EARLIER, log, offline=args.offline, pause=2, timeout=120, headers=UA)
+            editions.append((dict(source=SWU, source_url=EARLIER, retrieved_at=rec.get("retrieved_at") or "", vintage=ip.vintage_of(rec)),
+                             enrichment(pd.read_excel(io.BytesIO(content), header=None))))
+        except ip.SourceGap as e:
+            log(f"  the 2024 edition is no longer served ({e}): its years stand as the table holds them")
         both = agree(t3, t82)
         rows, withheld = [], {}
 
-        def add(source, variable, node, unit, values):
+        def add(where, variable, node, unit, values):
             for y, v in values.items():
                 if v is None:
                     withheld.setdefault(node, []).append(y)
                 else:
-                    rows.append(dict(base[source], entity=ENTITY, variable=variable, ts_utc=f"{y}-01-01T00:00:00Z", value=v, unit=unit, freq="P1Y",
+                    rows.append(dict(where, entity=ENTITY, variable=variable, ts_utc=f"{y}-01-01T00:00:00Z", value=v, unit=unit, freq="P1Y",
                                      geo="US", market="", node=node))
 
-        add(MER, "us_production", "Domestic Concentrate Production", "lb", {y: v for y, v in t82.items() if y < min(t3)})
-        add(PROD, "us_production", "Total uranium concentrate production", "lb", t3)
-        for (variable, node), values in t16.items():
-            add(SWU, variable, node, "SWU", values)
-        first16 = min(min(v) for v in t16.values())
+        add(base[MER], "us_production", "Domestic Concentrate Production", "lb", {y: v for y, v in t82.items() if y < min(t3)})
+        add(base[PROD], "us_production", "Total uranium concentrate production", "lb", t3)
+        first16 = None      # the first year of the editions read so far, the newest first
+        for where, t16 in editions:
+            for (variable, node), values in t16.items():
+                add(where, variable, node, "SWU", {y: v for y, v in values.items() if first16 is None or y < first16})
+                if first16:
+                    now = editions[0][1].get((variable, node), {})
+                    for y in sorted(y for y in values if y in now and values[y] != now[y]):
+                        log(f"  {node}, {y}: the newer edition gives {now[y]}, the earlier {values[y]}; the newer stands")
+            first16 = min([min(v) for v in t16.values()] + ([first16] if first16 else []))
         old = kept(os.path.join(ip.OUT_DIR, NAME + ".csv"), first16)
         s = pd.DataFrame(rows)[ip.SERIES_COLS]
         if len(old):
@@ -232,15 +247,17 @@ def main(argv=None):
             f"Production {prod.ts_utc.min()[:4]} to {prod.ts_utc.max()[:4]}: Table 3 of the Domestic Uranium Production Report from {min(t3)} (thousand pounds times 1,000), Table 8.2 of the Monthly "
             f"Energy Review before (million pounds to two decimals, times 1,000,000). The two agree to Table 8.2's last digit in all {len(both)} years both hold ({both[0]} to {both[-1]}). "
             "EIA marks 2002 and 2003 as estimates, rounded to avoid disclosure.",
-            f"Enrichment {swu.ts_utc.min()[:4]} to {swu.ts_utc.max()[:4]}: Table 16 of the Uranium Marketing Annual Report (thousand SWU times 1,000), years {first16} on; "
+            f"Enrichment {swu.ts_utc.min()[:4]} to {swu.ts_utc.max()[:4]}: Table 16 of the Uranium Marketing Annual Report (thousand SWU times 1,000), years {first16} on, the newer edition where two hold a year; "
             f"{len(old)} rows of earlier years kept from the table's previous state.",
-            "Withheld by EIA to avoid disclosure of individual company data, so no row and never a zero: " + "; ".join(f"{n} {', '.join(y)}" for n, y in withheld.items()) + ". Nothing is filled.",
+            "Withheld by EIA to avoid disclosure of individual company data, so no row and never a zero: " + "; ".join(f"{n} {', '.join(sorted(y))}" for n, y in withheld.items()) + ". Nothing is filled.",
             f"Retrieved: {run_id} (UTC) by warehouse/connectors/eia_uranium_supply.py; the files retrieved {', '.join(base[k]['retrieved_at'] for k in URLS)}",
             f"Run log: warehouse/output/logs/{CONNECTOR}_{run_id}.log",
             f"Raw files: warehouse/raw/{CONNECTOR}/ (not in git)",
         ]
         for k in URLS:
             header += [f"Source: {k} U.S. Energy Information Administration, {PAGES[k][0]}, {PAGES[k][1]}", f"  access: {URLS[k]}"]
+        if len(editions) > 1:
+            header.append(f"  access: {EARLIER} (the 2024 edition; retrieved {editions[1][0]['retrieved_at']})")
         header.append('License: public (a work of the U.S. government; cite "U.S. Energy Information Administration" and the report named above).')
         ip.write_snapshot(s, NAME, header, log, ip.SERIES_COLS)
         if not args.out_dir:

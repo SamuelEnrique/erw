@@ -1,0 +1,2025 @@
+{
+ "version": 1,
+ "key": "homesolar",
+ "niche": "Home solar after the federal tax credit",
+ "geography": "United States",
+ "built": "2026-12-22",
+ "built_from": [
+  "primary pages, each named in its line"
+ ],
+ "events": [
+  {
+   "date": "2026-12-21",
+   "what": "The panel maker Silfab Solar won protection from its creditors in an Ontario court and filed in Delaware too, to sell the business as a going concern with up to USD 50 million of new loans.",
+   "kind": "failure, fire or closure",
+   "rank": 1,
+   "parties": "Silfab Solar; FTI Consulting Canada; its term loan lenders",
+   "sources": [
+    {
+     "url": "https://silfabsolar.com/silfab-solar-takes-strategic-action-under-ccaa-to-facilitate-sale-transaction/",
+     "title": "Silfab Solar Takes Strategic Action Under CCAA to Facilitate Sale Transaction",
+     "page_age": "",
+     "passages": [
+      "December 21, 2026 Expects to conduct court-supervised sale and investment solicitation process, building on positive momentum to identify a buyer for the business as a going concern ... obtained an order from the Ontario Superior Court of Justice (the \"Canadian Court\") granting Silfab protection from creditors under the Companies' Creditors Arrangement Act (\"CCAA\") in Canada to facilitate a sale of the business that will allow for continued operations. ... has commenced chapter 15 proceedings in the United States Bankruptcy Court for the District of Delaware ... agreed to provide up to $50 million in debtor-in-possession (\"DIP\") financing."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar, cells and series",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "December 21, 2026 Expects to conduct court-supervised sale and investment solicitation process, building on positive momentum to identify a buyer for the business as a going concern ... obtained an order from the Ontario Superior Court of Justice (the \"Canadian Court\") granting Silfab protection from creditors under the Companies' Creditors Arrangement Act (\"CCAA\") in Canada to facilitate a sale of the business that will allow for continued operations. ... has commenced chapter 15 proceedings in the United States Bankruptcy Court for the District of Delaware ... agreed to provide up to $50 million in debtor-in-possession (\"DIP\") financing.",
+   "checked": {
+    "by": "second reader, homesolar, cells and series",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "The court's stay runs to 31 December 2026, and Silfab goes back to it on 30 December for leave to run the sale.",
+    "pages": [
+     "https://silfabsolar.com/silfab-solar-takes-strategic-action-under-ccaa-to-facilitate-sale-transaction/"
+    ],
+    "said": "for an initial period up to and including December 31, 2026 ... Silfab will participate in a \"comeback hearing\" before the Canadian Court on December 30, 2026, where the Company will seek, among other things, access to the full amount of its DIP financing, Canadian Court approval of the SISP, and an extension of the stay of proceedings.",
+    "publisher": "Silfab Solar",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar, cells and series",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "what": "Nasdaq told Tigo Energy that its shares had closed below USD 1.00 for 30 business days, short of the listing rule.",
+   "kind": "other",
+   "rank": 3,
+   "parties": "Tigo Energy; Nasdaq",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1855447/000121390026128431/ea0315109-8k_tigo.htm",
+     "title": "Tigo Energy Form 8-K, December 2026",
+     "page_age": "",
+     "passages": [
+      "On December 8, 2026, Tigo Energy, Inc. (the \"Company\") received a letter from the Listing Qualifications Department of The Nasdaq Stock Market, LLC (\"Nasdaq\"), indicating that, based on the closing bid price for the previous 30 consecutive business days, the listing of the Company's common stock was not in compliance with Nasdaq Listing Rule 5550(a)(2) to maintain a minimum bid price of $1.00 per share (the \"Bid Price Requirement\")"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar, cells and series",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "On December 8, 2026, Tigo Energy, Inc. (the \"Company\") received a letter from the Listing Qualifications Department of The Nasdaq Stock Market, LLC (\"Nasdaq\"), indicating that, based on the closing bid price for the previous 30 consecutive business days, the listing of the Company's common stock was not in compliance with Nasdaq Listing Rule 5550(a)(2) to maintain a minimum bid price of $1.00 per share (the \"Bid Price Requirement\")",
+   "checked": {
+    "by": "second reader, homesolar, cells and series",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-08",
+    "what": "Tigo has until 7 June 2027 to bring its share price back above the minimum.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1855447/000121390026128431/ea0315109-8k_tigo.htm"
+    ],
+    "said": "provides a compliance period of 180 calendar days, or until June 7, 2027 (the \"Compliance Date\"), to regain compliance.",
+    "publisher": "Tigo Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar, cells and series",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "what": "The solar trade group counted 870 MW of home solar installed in the third quarter of 2026, down 24 percent in a year and the least since the third quarter of 2020.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Solar Energy Industries Association; Wood Mackenzie",
+   "sources": [
+    {
+     "url": "https://seia.org/research-resources/solar-market-insight-report-q4-2026/",
+     "title": "Solar Market Insight Report Q4 2026",
+     "page_age": "",
+     "passages": [
+      "December 8, 2026 ... The residential segment installed 870 MWdc of solar capacity, declining 24% year-over-year and 14% quarter-over-quarter. ... residential solar experienced its lowest quarter since Q3 2020 as the market continues to adjust to the elimination of the 25D tax credit."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar, cells and series",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "December 8, 2026 ... The residential segment installed 870 MWdc of solar capacity, declining 24% year-over-year and 14% quarter-over-quarter. ... residential solar experienced its lowest quarter since Q3 2020 as the market continues to adjust to the elimination of the 25D tax credit.",
+   "checked": {
+    "by": "second reader, homesolar, cells and series",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-08",
+    "what": "The solar trade group counted 870 MW of home solar installed in the third quarter of 2026, down 24 percent in a year and the least since the third quarter of 2020.",
+    "pages": [
+     "https://seia.org/research-resources/solar-market-insight-report-q4-2026/"
+    ],
+    "said": "December 8, 2026 ... The residential segment installed 870 MWdc of solar capacity, declining 24% year-over-year and 14% quarter-over-quarter. ... residential solar experienced its lowest quarter since Q3 2020 as the market continues to adjust to the elimination of the 25D tax credit.",
+    "publisher": "Solar Energy Industries Association",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar, cells and series",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "what": "The Bipartisan American Affordability and Jobs Act became law; it allows up to USD 20 million a year through 2031 to help towns approve home solar and batteries by software.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "US Congress; the President; US Department of Energy",
+   "sources": [
+    {
+     "url": "https://investors.sunrun.com/news-events/press-releases/detail/389/sunrun-applauds-enactment-of-the-bipartisan-american",
+     "title": "Sunrun Applauds Enactment of the Bipartisan American Affordability and Jobs Act",
+     "page_age": "",
+     "passages": [
+      "SAN FRANCISCO, Dec. 03, 2026 ... The second provision, based on U.S. Rep. Susie Lee's SHINE Act, directs the Department of Energy to carry out a program supporting state, local, and Tribal governments adopting automated permitting and inspections for home battery and solar systems. The law authorizes up to $20 million annually for fiscal years 2026 through 2031 to help local governments implement these automated processes"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar, cells and series",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "SAN FRANCISCO, Dec. 03, 2026 ... The second provision, based on U.S. Rep. Susie Lee's SHINE Act, directs the Department of Energy to carry out a program supporting state, local, and Tribal governments adopting automated permitting and inspections for home battery and solar systems. The law authorizes up to $20 million annually for fiscal years 2026 through 2031 to help local governments implement these automated processes",
+   "checked": {
+    "by": "second reader, homesolar, cells and series",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-03",
+    "what": "The President signed the act, H.R. 2347, on 3 December 2026.",
+    "pages": [
+     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/"
+    ],
+    "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the \"Bipartisan American Affordability and Jobs Act of 2026",
+    "publisher": "The White House",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar, cells and series",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "what": "EnFin, the finance arm of Qcells, and funds run by Oaktree closed a joint venture, Meridian Solar Partners, to buy up to 300 MW of leased home solar and batteries over two years.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "EnFin; Oaktree Capital Management; Credit Agricole CIB",
+   "sources": [
+    {
+     "url": "https://us.qcells.com/blog/enfin-closes-residential-solar-financing-platform-with-oaktree-and-credit-agricole-cib/",
+     "title": "EnFin Closes Residential Solar Financing Platform with Oaktree and Credit Agricole CIB",
+     "page_age": "",
+     "passages": [
+      "San Francisco, CA, December 3, 2026 ... today announced the closing of Meridian Solar Partners, LLC, a new joint venture with funds managed by Oaktree ... Meridian is expected to acquire up to 300MW of residential solar and battery storage systems originated through its nationwide installer network over a two-year period."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar, cells and series",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "San Francisco, CA, December 3, 2026 ... today announced the closing of Meridian Solar Partners, LLC, a new joint venture with funds managed by Oaktree ... Meridian is expected to acquire up to 300MW of residential solar and battery storage systems originated through its nationwide installer network over a two-year period.",
+   "checked": {
+    "by": "second reader, homesolar, cells and series",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-03",
+    "what": "EnFin, the finance arm of Qcells, and funds run by Oaktree closed a joint venture, Meridian Solar Partners, to buy up to 300 MW of leased home solar and batteries over two years.",
+    "pages": [
+     "https://us.qcells.com/blog/enfin-closes-residential-solar-financing-platform-with-oaktree-and-credit-agricole-cib/"
+    ],
+    "said": "San Francisco, CA, December 3, 2026 ... today announced the closing of Meridian Solar Partners, LLC, a new joint venture with funds managed by Oaktree ... Meridian is expected to acquire up to 300MW of residential solar and battery storage systems originated through its nationwide installer network over a two-year period.",
+    "publisher": "Qcells",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar, cells and series",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "what": "Nasdaq told SunPower that it no longer met the listing rules, since its third quarter report was late.",
+   "kind": "other",
+   "rank": 2,
+   "parties": "SunPower; Nasdaq",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026124574/ea031370901ex99-1.htm",
+     "title": "SunPower Receives Notice of Deficiency from Nasdaq",
+     "page_age": "",
+     "passages": [
+      "it received a deficiency notification letter from the Listing Qualifications staff of The Nasdaq Stock Market LLC (\"Nasdaq\") on November 23, 2026 ... because it did not timely file its Quarterly Report on Form 10-Q for the quarter ended September 27, 2026"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar, cells and series",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "it received a deficiency notification letter from the Listing Qualifications staff of The Nasdaq Stock Market LLC (\"Nasdaq\") on November 23, 2026 ... because it did not timely file its Quarterly Report on Form 10-Q for the quarter ended September 27, 2026",
+   "checked": {
+    "by": "second reader, homesolar, cells and series",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-27",
+    "what": "The report was still to be filed, and SunPower had 60 days from the notice to send Nasdaq a plan.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1838987/000121390026124574/ea031370901ex99-1.htm"
+    ],
+    "said": "the Company has 60 calendar days after the Notice to submit a plan to regain compliance with the Listing Rule. ... The Company continues to work diligently to complete its Q3 Form 10-Q.",
+    "publisher": "SunPower",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar, cells and series",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-11-20",
+   "what": "Enphase Energy said it would cut about 12 percent of its staff, some 320 people.",
+   "kind": "failure, fire or closure",
+   "rank": 1,
+   "parties": "Enphase Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000112/enph-20261120.htm",
+     "title": "Enphase Energy Form 8-K, 20 November 2026",
+     "page_age": "",
+     "passages": [
+      "Date of earliest event reported): November 20, 2026 ... affecting approximately 12% of its workforce, or approximately 320 employees"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar, cells and series",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Date of earliest event reported): November 20, 2026 ... affecting approximately 12% of its workforce, or approximately 320 employees",
+   "checked": {
+    "by": "second reader, homesolar, cells and series",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-20",
+    "what": "The cuts were under way, and most are to be done in the first half of 2027.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000112/enph-20261120.htm"
+    ],
+    "said": "The actions associated with employee restructuring under the Plan are expected to be substantially complete within the first half of 2027",
+    "publisher": "Enphase Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar, cells and series",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-10-30",
+   "what": "Spruce Power signed a term sheet, not binding, to refinance the debt on three of its groups of home systems, which gave it until 30 January 2027 to repay one loan.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "Spruce Power",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1772720/000162828026073465/spruearningsrelease-9302026.htm",
+     "title": "Spruce Power Reports Third Quarter 2026 Results",
+     "page_age": "",
+     "passages": [
+      "we met the October 30 milestone by executing a non-binding term sheet for the refinancing of SP1, SP2, and SP3. Meeting this important milestone extended the maturity of the SP1 facility to January 30, 2027."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar, cells and series",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "we met the October 30 milestone by executing a non-binding term sheet for the refinancing of SP1, SP2, and SP3. Meeting this important milestone extended the maturity of the SP1 facility to January 30, 2027.",
+   "checked": {
+    "by": "second reader, homesolar, cells and series",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-12",
+    "what": "The refinancing was not signed when Spruce reported on 12 November 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1772720/000162828026073465/spruearningsrelease-9302026.htm"
+    ],
+    "said": "(November 12, 2026) ... a non-binding term sheet for the refinancing of SP1, SP2, and SP3.",
+    "publisher": "Spruce Power",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar, cells and series",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-10-23",
+   "what": "Sunrun agreed to pay Connecticut USD 300,000 and to make good customers misled by its sales agents, to settle a suit the state brought in 2024.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Sunrun; Elevate Solar Solutions; Connecticut Attorney General",
+   "sources": [
+    {
+     "url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-announces-settlements-with-sunrun-solar-and-others-to-require-consumer-relief",
+     "title": "Attorney General Tong Announces Settlements with SunRun Solar and Others",
+     "page_age": "",
+     "passages": [
+      "10/23/2026 ... Attorney General Tong sued SunRun, Elevate, Bright Planet Solar Inc. and salespeople Dakota Grumet and Sierra Howes in July 2024 alleging deceptive, unfair and unlawful sales of solar panel systems ... The settlement requires SunRun to pay $300,000 to the state and forces significant reforms and relief to stop and address fraudulent contracts."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar, cells and series",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "10/23/2026 ... Attorney General Tong sued SunRun, Elevate, Bright Planet Solar Inc. and salespeople Dakota Grumet and Sierra Howes in July 2024 alleging deceptive, unfair and unlawful sales of solar panel systems ... The settlement requires SunRun to pay $300,000 to the state and forces significant reforms and relief to stop and address fraudulent contracts.",
+   "checked": {
+    "by": "second reader, homesolar, cells and series",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10-23",
+    "what": "Sunrun agreed to pay Connecticut USD 300,000 and to make good customers misled by its sales agents, to settle a suit the state brought in 2024.",
+    "pages": [
+     "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-announces-settlements-with-sunrun-solar-and-others-to-require-consumer-relief"
+    ],
+    "said": "10/23/2026 ... Attorney General Tong sued SunRun, Elevate, Bright Planet Solar Inc. and salespeople Dakota Grumet and Sierra Howes in July 2024 alleging deceptive, unfair and unlawful sales of solar panel systems ... The settlement requires SunRun to pay $300,000 to the state and forces significant reforms and relief to stop and address fraudulent contracts.",
+    "publisher": "Connecticut Attorney General",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar, cells and series",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-09-30",
+   "what": "California's governor signed SB 868, which frees small plug-in solar panels from the utility connection rules for home systems until January 2030.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "Governor of California; Senator Scott Wiener",
+   "sources": [
+    {
+     "url": "https://www.gov.ca.gov/2026/09/30/governor-gavin-newsom-signs-landmark-solar-package-to-unleash-more-clean-energy-in-california/",
+     "title": "Governor Gavin Newsom signs landmark solar package to unleash more clean energy in California",
+     "page_age": "",
+     "passages": [
+      "Governor Gavin Newsom today signed Assembly Bills 1156 (Wicks) and 550 (Petrie-Norris), and Senate Bill 868 (Wiener). ... Until January 2030, the bill exempts small, portable solar generation devices, plug-in panels that connect to a home through a standard outlet, from the interconnection rules that apply to full-scale residential solar systems."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar, cells and series",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "Governor Gavin Newsom today signed Assembly Bills 1156 (Wicks) and 550 (Petrie-Norris), and Senate Bill 868 (Wiener). ... Until January 2030, the bill exempts small, portable solar generation devices, plug-in panels that connect to a home through a standard outlet, from the interconnection rules that apply to full-scale residential solar systems.",
+   "checked": {
+    "by": "second reader, homesolar, cells and series",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-30",
+    "what": "California's governor signed SB 868, which frees small plug-in solar panels from the utility connection rules for home systems until January 2030.",
+    "pages": [
+     "https://www.gov.ca.gov/2026/09/30/governor-gavin-newsom-signs-landmark-solar-package-to-unleash-more-clean-energy-in-california/"
+    ],
+    "said": "Governor Gavin Newsom today signed Assembly Bills 1156 (Wicks) and 550 (Petrie-Norris), and Senate Bill 868 (Wiener). ... Until January 2030, the bill exempts small, portable solar generation devices, plug-in panels that connect to a home through a standard outlet, from the interconnection rules that apply to full-scale residential solar systems.",
+    "publisher": "Governor of California",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar, cells and series",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-09-30",
+   "what": "EnergySage reported that the share of installers quoting solar owned by a third party on its marketplace rose from about 14 percent to roughly 41 percent in the half year after the homeowner's credit ended.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "EnergySage",
+   "sources": [
+    {
+     "url": "https://www.energysage.com/press/energysage-intel-home-electrification-marketplace-report-23/",
+     "title": "EnergySage Intel: Home Electrification Marketplace Report, 23rd edition",
+     "page_age": "",
+     "passages": [
+      "Sep 30, 2026 ... Throughout the first six months after the expiration of the 30% federal tax credit for purchased residential solar systems ... More installers are offering third-party ownership (TPO) options to help homeowners get there: the share quoting TPO on EnergySage climbed from about 14% to roughly 41% in just six months, though that growth varies by market and is partly due to TPO's recent availability on the marketplace."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Sep 30, 2026 ... Throughout the first six months after the expiration of the 30% federal tax credit for purchased residential solar systems ... More installers are offering third-party ownership (TPO) options to help homeowners get there: the share quoting TPO on EnergySage climbed from about 14% to roughly 41% in just six months, though that growth varies by market and is partly due to TPO's recent availability on the marketplace.",
+   "checked": {
+    "by": "second reader, homesolar 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-30",
+    "what": "EnergySage reported that the share of installers quoting solar owned by a third party on its marketplace rose from about 14 percent to roughly 41 percent in the half year after the homeowner's credit ended.",
+    "pages": [
+     "https://www.energysage.com/press/energysage-intel-home-electrification-marketplace-report-23/"
+    ],
+    "said": "Sep 30, 2026 ... Throughout the first six months after the expiration of the 30% federal tax credit for purchased residential solar systems ... More installers are offering third-party ownership (TPO) options to help homeowners get there: the share quoting TPO on EnergySage climbed from about 14% to roughly 41% in just six months, though that growth varies by market and is partly due to TPO's recent availability on the marketplace.",
+    "publisher": "EnergySage",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-11",
+   "what": "The Commerce Department found that solar cells and panels from India, Indonesia and Laos were dumped and subsidized, with dumping margins of 123.04 percent, 94.36 percent and 65.43 percent.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "US Department of Commerce; US International Trade Commission",
+   "sources": [
+    {
+     "url": "https://www.trade.gov/final-affirmative-determinations-antidumping-duty-and-countervailing-duty-investigations-0",
+     "title": "Final Affirmative Determinations in the Antidumping Duty and Countervailing Duty Investigations of Crystalline Silicon Photovoltaic Cells",
+     "page_age": "",
+     "passages": [
+      "On September 11, 2026, the U.S. Department of Commerce (Commerce) announced its final affirmative determinations in the antidumping duty (AD) and countervailing duty (CVD) investigations of crystalline silicon photovoltaic cells, whether or not assembled into modules (solar cells) from India, Indonesia, and the Lao People's Democratic Republic (Laos). ... All Others 123.04 ... All Others 94.36 ... Laos-Wide Entity 65.43"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar 2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "On September 11, 2026, the U.S. Department of Commerce (Commerce) announced its final affirmative determinations in the antidumping duty (AD) and countervailing duty (CVD) investigations of crystalline silicon photovoltaic cells, whether or not assembled into modules (solar cells) from India, Indonesia, and the Lao People's Democratic Republic (Laos). ... All Others 123.04 ... All Others 94.36 ... Laos-Wide Entity 65.43",
+   "checked": {
+    "by": "second reader, homesolar 2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-10",
+    "what": "Commerce published the duty orders on 9 November 2026 and on 10 December added terms for entries from India and Laos, where the trade commission found no critical circumstances.",
+    "pages": [
+     "https://www.federalregister.gov/api/v1/documents/2026-25117.json?fields[]=title&fields[]=abstract&fields[]=publication_date&fields[]=html_url&fields[]=raw_text_url&fields[]=pdf_url&fields[]=dates&fields[]=action"
+    ],
+    "said": "The U.S. Department of Commerce (Commerce) published notice in the Federal Register of November 9, 2026, in which Commerce issued antidumping duty (AD) orders on crystalline silicon photovoltaic cells, whether or not assembled into modules (solar cells), from India, Indonesia, and the Lao People's Democratic Republic (Laos). This notice includes language regarding the entries of subject merchandise from India and Laos to be liquidated as a result of the U.S. International Trade Commission's (ITC) negative finding of critical circumstances. ... \"publication_date\": \"2026-12-10\"",
+    "publisher": "US Department of Commerce, Federal Register",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar 2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-09-03",
+   "what": "SunPower raised USD 26.2 million by selling shares privately, in a round anchored by Foris Ventures, the family office of John Doerr.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "SunPower; Foris Ventures",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026097221/ea030447901ex99-1.htm",
+     "title": "SunPower Raises $26.2 Million Cash",
+     "page_age": "",
+     "passages": [
+      "today announced it has raised $26.2 million in an equity private placement round ... The round was anchored by Foris Ventures, the family office of John Doerr, Chairman of venture firm Kleiner-Perkins."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar, cells and series",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "today announced it has raised $26.2 million in an equity private placement round ... The round was anchored by Foris Ventures, the family office of John Doerr, Chairman of venture firm Kleiner-Perkins.",
+   "checked": {
+    "by": "second reader, homesolar, cells and series",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "SunPower took a further USD 750,000 from one institutional investor on 2 December 2026, against shares to be issued later.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1838987/000121390026128051/ea0314963-8k_sunpower.htm"
+    ],
+    "said": "On December 2, 2026, SunPower Inc. (the \"Company\") entered into a simple agreement for future equity (the \"SAFE\") with an institutional investor in connection with its investment of $750,000 (the \"Purchase Amount\") in the Company.",
+    "publisher": "SunPower",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar, cells and series",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-09-03",
+   "what": "Everlight Solar, a door-to-door seller, settled with Nebraska: USD 200,000 and three years of reports on its sales practices.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 3,
+   "parties": "Everlight Solar; Nebraska Attorney General",
+   "sources": [
+    {
+     "url": "https://ago.nebraska.gov/sites/default/files/doc/everlight.pdf",
+     "title": "Attorney General Hilgers Secures a Commitment from Everlight Solar to Honest Sales Practices",
+     "page_age": "",
+     "passages": [
+      "September 3, 2026 ... Today, Attorney General Mike Hilgers finalized a settlement with Sunburn Construction, LLC, also known as Everlight Solar. ... report its compliance under the agreement to the Attorney General's Office for three years. ... lump sum payment into the State Settlement Cash Fund of $200,000"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar, cells and series",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "September 3, 2026 ... Today, Attorney General Mike Hilgers finalized a settlement with Sunburn Construction, LLC, also known as Everlight Solar. ... report its compliance under the agreement to the Attorney General's Office for three years. ... lump sum payment into the State Settlement Cash Fund of $200,000",
+   "checked": {
+    "by": "second reader, homesolar, cells and series",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-03",
+    "what": "Everlight Solar, a door-to-door seller, settled with Nebraska: USD 200,000 and three years of reports on its sales practices.",
+    "pages": [
+     "https://ago.nebraska.gov/sites/default/files/doc/everlight.pdf"
+    ],
+    "said": "September 3, 2026 ... Today, Attorney General Mike Hilgers finalized a settlement with Sunburn Construction, LLC, also known as Everlight Solar. ... report its compliance under the agreement to the Attorney General's Office for three years. ... lump sum payment into the State Settlement Cash Fund of $200,000",
+    "publisher": "Nebraska Attorney General",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar, cells and series",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-08-06",
+   "what": "The President set minimum import prices on solar materials, USD 0.38 per watt for panels and USD 0.22 per watt for cells, and a 15 percent duty, both from 4 December 2026.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "The White House; US Department of Commerce",
+   "sources": [
+    {
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/08/adjusting-imports-of-polysilicon-and-its-derivatives-into-the-united-states/",
+     "title": "Adjusting Imports of Polysilicon and its Derivatives into the United States",
+     "page_age": "",
+     "passages": [
+      "(iii) $0.22 per watt for solar cells; and (iv) $0.38 per watt for solar modules. ... on or after 12:01 a.m. eastern time on December 4, 2026, imports of polysilicon and polysilicon derivatives specified in Annexes I and II to the proclamation shall be subject to the MIP program ... shall be subject to an additional 15 percent ad valorem rate of duty"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar 2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "(iii) $0.22 per watt for solar cells; and (iv) $0.38 per watt for solar modules. ... on or after 12:01 a.m. eastern time on December 4, 2026, imports of polysilicon and polysilicon derivatives specified in Annexes I and II to the proclamation shall be subject to the MIP program ... shall be subject to an additional 15 percent ad valorem rate of duty",
+   "checked": {
+    "by": "second reader, homesolar 2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-08",
+    "what": "Commerce set out on 8 December 2026 how makers of these materials can apply for a deal to build in the United States that takes the duty on their imports to zero.",
+    "pages": [
+     "https://www.federalregister.gov/api/v1/documents/2026-24863.json?fields[]=title&fields[]=abstract&fields[]=publication_date&fields[]=html_url&fields[]=raw_text_url&fields[]=pdf_url&fields[]=dates&fields[]=action"
+    ],
+    "said": "This notice announces the procedures for companies that manufacture Polysilicon and Polysilicon Derivatives to apply for company-specific agreements with the Department of Commerce (Commerce) to onshore manufacturing of such products in the United States. Companies with approved onshoring agreements are eligible for zero percent duty rate for imports of their Polysilicon Products. ... \"publication_date\": \"2026-12-08\"",
+    "publisher": "US Department of Commerce, Federal Register",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar 2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-08-05",
+   "what": "The US International Trade Commission sent the President and Congress its report on the expired safeguard tariff: US panel makers had grown, though still with a minority of the market, and their finances had generally been poor.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "US International Trade Commission",
+   "sources": [
+    {
+     "url": "https://www.usitc.gov/sites/default/files/publications/safeguards/pub5773.pdf",
+     "title": "Crystalline Silicon Photovoltaic Cells: Evaluation of the Effectiveness of Import Relief, Publication 5773",
+     "page_age": "",
+     "passages": [
+      "the domestic industry has increased capacity, production, U.S. shipments, and employment, and now holds a significant although still minority share of the market for CSPV modules. However, while some of its financial performance metrics improved, the industry's financial performance has generally been poor. ... August 5, 2026 Commission's transmittal of report to the President and the Congress"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "the domestic industry has increased capacity, production, U.S. shipments, and employment, and now holds a significant although still minority share of the market for CSPV modules. However, while some of its financial performance metrics improved, the industry's financial performance has generally been poor. ... August 5, 2026 Commission's transmittal of report to the President and the Congress",
+   "checked": {
+    "by": "second reader, homesolar 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-08-05",
+    "what": "The US International Trade Commission sent the President and Congress its report on the expired safeguard tariff: US panel makers had grown, though still with a minority of the market, and their finances had generally been poor.",
+    "pages": [
+     "https://www.usitc.gov/sites/default/files/publications/safeguards/pub5773.pdf"
+    ],
+    "said": "the domestic industry has increased capacity, production, U.S. shipments, and employment, and now holds a significant although still minority share of the market for CSPV modules. However, while some of its financial performance metrics improved, the industry's financial performance has generally been poor. ... August 5, 2026 Commission's transmittal of report to the President and the Congress",
+    "publisher": "US International Trade Commission",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-08-04",
+   "what": "Sunrun priced USD 267 million of notes backed by the leases and power agreements of 37,595 home systems, at 6.28 percent interest.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Sunrun; BofA Securities",
+   "sources": [
+    {
+     "url": "https://investors.sunrun.com/news-events/press-releases/detail/377/sunrun-prices-267-million-securitization-of-residential",
+     "title": "Sunrun Prices $267 Million Securitization of Residential Solar and Storage Assets",
+     "page_age": "",
+     "passages": [
+      "SAN FRANCISCO, Aug. 04, 2026 (GLOBE NEWSWIRE) ... The $267 million Class A Notes were marketed in a public asset backed securitization. The Class A Notes were priced with a coupon of 6.28%. ... The notes are backed by a diversified portfolio of 37,595 systems distributed across 42 utility service territories in 13 states."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar, cells and series",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "SAN FRANCISCO, Aug. 04, 2026 (GLOBE NEWSWIRE) ... The $267 million Class A Notes were marketed in a public asset backed securitization. The Class A Notes were priced with a coupon of 6.28%. ... The notes are backed by a diversified portfolio of 37,595 systems distributed across 42 utility service territories in 13 states.",
+   "checked": {
+    "by": "second reader, homesolar, cells and series",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-08-04",
+    "what": "Priced, with closing expected by the end of August 2026; no later page read here records the closing.",
+    "pages": [
+     "https://investors.sunrun.com/news-events/press-releases/detail/377/sunrun-prices-267-million-securitization-of-residential"
+    ],
+    "said": "The transaction is expected to close by the end of August.",
+    "publisher": "Sunrun",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar, cells and series",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-07-28",
+   "what": "The Federal Communications Commission put certain foreign-made power inverters on its Covered List, so new models of those generally cannot get the approval they need to be imported and sold in the United States.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Federal Communications Commission; makers of inverters",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1419612/000117891326005036/zk2636287.htm",
+     "title": "SolarEdge Technologies Form 10-Q, third quarter 2026",
+     "page_age": "",
+     "passages": [
+      "On July 28, 2026, the FCC updated its \"Covered List,\" maintained under the Secure and Trusted Communications Networks Act, to include certain power inverters produced in foreign countries, which generally prevents covered new inverter models from receiving FCC equipment authorizations required for their importation and sale in the United States."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar 2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "On July 28, 2026, the FCC updated its \"Covered List,\" maintained under the Secure and Trusted Communications Networks Act, to include certain power inverters produced in foreign countries, which generally prevents covered new inverter models from receiving FCC equipment authorizations required for their importation and sale in the United States.",
+   "checked": {
+    "by": "second reader, homesolar 2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-08-20",
+    "what": "The commission narrowed the entry on 20 August 2026, leaving out some foreign-made inverters that qualify for the Section 45X credit.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1419612/000117891326005036/zk2636287.htm"
+    ],
+    "said": "On August 20, 2026, the FCC modified the Covered List entry for power inverters following an updated national security determination, including to exclude from the applicable restrictions certain foreign-produced power inverters that are eligible for the advanced manufacturing production credit under Section 45X of the Code",
+    "publisher": "SolarEdge Technologies",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar 2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-07-17",
+   "what": "The Commerce Department opened an inquiry into whether solar cells finished in Ethiopia from Chinese parts, some made into panels in Vietnam, dodge the duties on China.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "US Department of Commerce; First Solar; Hanwha Q CELLS USA; Suniva; Silfab Solar",
+   "sources": [
+    {
+     "url": "https://www.federalregister.gov/api/v1/documents/2026-14416.json?fields[]=title&fields[]=abstract&fields[]=publication_date&fields[]=html_url&fields[]=raw_text_url&fields[]=pdf_url&fields[]=dates&fields[]=action",
+     "title": "Initiation of Circumvention Inquiry on the Antidumping and Countervailing Duty Orders",
+     "page_age": "",
+     "passages": [
+      "the U.S. Department of Commerce (Commerce) is initiating a country-wide circumvention inquiry to determine whether imports of crystalline silicon photovoltaic cells, whether or not assembled into modules (solar cells), that have been completed in Ethiopia using parts and components manufactured in the People's Republic of China (China), that are then subsequently exported from Ethiopia to the United States or are completed or assembled, using additional inputs from China, into modules in Vietnam ... are circumventing the antidumping duty (AD) and countervailing duty (CVD) orders on solar cells from China. ... \"publication_date\": \"2026-07-17\""
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar 2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "the U.S. Department of Commerce (Commerce) is initiating a country-wide circumvention inquiry to determine whether imports of crystalline silicon photovoltaic cells, whether or not assembled into modules (solar cells), that have been completed in Ethiopia using parts and components manufactured in the People's Republic of China (China), that are then subsequently exported from Ethiopia to the United States or are completed or assembled, using additional inputs from China, into modules in Vietnam ... are circumventing the antidumping duty (AD) and countervailing duty (CVD) orders on solar cells from China. ... \"publication_date\": \"2026-07-17\"",
+   "checked": {
+    "by": "second reader, homesolar 2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-07-17",
+    "what": "The inquiry was opened; no finding stands among the Federal Register's later notices on solar cells read here.",
+    "pages": [
+     "https://www.federalregister.gov/api/v1/documents/2026-14416.json?fields[]=title&fields[]=abstract&fields[]=publication_date&fields[]=html_url&fields[]=raw_text_url&fields[]=pdf_url&fields[]=dates&fields[]=action"
+    ],
+    "said": "is initiating a country-wide circumvention inquiry ... Applicable July 17, 2026.",
+    "publisher": "US Department of Commerce, Federal Register",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar 2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-07-04",
+   "what": "The last day to begin building solar, leased home systems included, and still have four years to finish it for the Section 48E credit passed; what begins later must be in service by the end of 2027.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "Owners of leased solar systems",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070158/run-20260930.htm",
+     "title": "Sunrun Form 10-Q, third quarter 2026",
+     "page_age": "",
+     "passages": [
+      "requiring construction to have begun prior to July 4, 2026 to maintain the four-year continuity safe-harbor to place a facility in service. Solar facilities that began construction after July 4, 2026 must be placed in service by the end of 2027 to be eligible for Section 48E tax credits."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar, cells and series",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "requiring construction to have begun prior to July 4, 2026 to maintain the four-year continuity safe-harbor to place a facility in service. Solar facilities that began construction after July 4, 2026 must be placed in service by the end of 2027 to be eligible for Section 48E tax credits.",
+   "checked": {
+    "by": "second reader, homesolar, cells and series",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-07-04",
+    "what": "The last day to begin building solar, leased home systems included, and still have four years to finish it for the Section 48E credit passed; what begins later must be in service by the end of 2027.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070158/run-20260930.htm"
+    ],
+    "said": "requiring construction to have begun prior to July 4, 2026 to maintain the four-year continuity safe-harbor to place a facility in service. Solar facilities that began construction after July 4, 2026 must be placed in service by the end of 2027 to be eligible for Section 48E tax credits.",
+    "publisher": "Sunrun",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar, cells and series",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-06-09",
+   "what": "Qcells began making solar cells at its factory in Cartersville, Georgia.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "Qcells; Hanwha",
+   "sources": [
+    {
+     "url": "https://us.qcells.com/blog/qcells-begins-solar-cell-manufacturing-at-americas-first-and-only-vertically-integrated-solar-factory-in-cartersville-georgia/",
+     "title": "Qcells Begins Solar Cell Manufacturing in Cartersville, Georgia",
+     "page_age": "",
+     "passages": [
+      "CARTERSVILLE, GA. - June 9, 2026 - Qcells ... today announced that it has begun manufacturing solar cells at its Cartersville, Georgia factory"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar 2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "CARTERSVILLE, GA. - June 9, 2026 - Qcells ... today announced that it has begun manufacturing solar cells at its Cartersville, Georgia factory",
+   "checked": {
+    "by": "second reader, homesolar 2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-06-09",
+    "what": "Qcells expected full production by the third quarter of 2026; no later page read here says it was reached.",
+    "pages": [
+     "https://us.qcells.com/blog/qcells-begins-solar-cell-manufacturing-at-americas-first-and-only-vertically-integrated-solar-factory-in-cartersville-georgia/"
+    ],
+    "said": "The company expects to be at full production by Q3 2026",
+    "publisher": "Qcells",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar 2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-06-06",
+   "what": "A federal court in Washington threw out Notice 2025-42, the IRS rule on when a solar project counts as begun, and sent it back to the IRS.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "US District Court for the District of Columbia; Internal Revenue Service",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070158/run-20260930.htm",
+     "title": "Sunrun Form 10-Q, third quarter 2026",
+     "page_age": "",
+     "passages": [
+      "Notice 2025-42, which provides for beginning of construction rules for wind and solar ... On June 6, 2026, the U.S. District Court for the District of Columbia vacated Notice 2025-42 in its entirety and remanded it to the IRS for further consideration."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar, cells and series",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "Notice 2025-42, which provides for beginning of construction rules for wind and solar ... On June 6, 2026, the U.S. District Court for the District of Columbia vacated Notice 2025-42 in its entirety and remanded it to the IRS for further consideration.",
+   "checked": {
+    "by": "second reader, homesolar, cells and series",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-04",
+    "what": "The notice was back with the IRS for further consideration, by Sunrun's filing of 4 November 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070158/run-20260930.htm"
+    ],
+    "said": "vacated Notice 2025-42 in its entirety and remanded it to the IRS for further consideration.",
+    "publisher": "Sunrun",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar, cells and series",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-06-05",
+   "what": "The installer SUNation Energy and the solar cell maker Suniva signed an agreement to merge.",
+   "kind": "acquisition or merger",
+   "rank": 1,
+   "parties": "SUNation Energy; Suniva",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/22701/000002270126000012/sune-20260930x10q.htm",
+     "title": "SUNation Energy Form 10-Q, third quarter 2026",
+     "page_age": "",
+     "passages": [
+      "On June 5, 2026, the Company entered into an Agreement and Plan of Merger (the \"Merger Agreement\") with SUNation Merger Sub, Inc., a Delaware corporation and a wholly-owned subsidiary of the Company (the \"Merger Sub\"), and Suniva, Inc., a Delaware corporation (\"Suniva\")"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar, cells and series",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "On June 5, 2026, the Company entered into an Agreement and Plan of Merger (the \"Merger Agreement\") with SUNation Merger Sub, Inc., a Delaware corporation and a wholly-owned subsidiary of the Company (the \"Merger Sub\"), and Suniva, Inc., a Delaware corporation (\"Suniva\")",
+   "checked": {
+    "by": "second reader, homesolar, cells and series",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-08",
+    "what": "Not closed: stockholders have yet to vote, and closing is expected in the first quarter of 2027.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/22701/000121390026127734/ea031489501ex99-1.htm"
+    ],
+    "said": "The merger is expected to close in the first quarter of 2027, subject to approval by SUNation's and Suniva's stockholders, Nasdaq and other regulatory approvals and the satisfaction or waiver of other customary closing conditions.",
+    "publisher": "SUNation Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar, cells and series",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-05-28",
+   "what": "New York's budget put USD 200 million into NY-Sun, the state programme that pays part of the cost of rooftop and community solar.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "New York State Legislature; Governor of New York; NYSERDA",
+   "sources": [
+    {
+     "url": "https://seia.org/news/new-york-doubles-down-on-solar-energy/",
+     "title": "New York Doubles Down on Rooftop and Community Solar Energy Programs in State Budget",
+     "page_age": "",
+     "passages": [
+      "May 28, 2026 ... Today, the New York State Legislature and the Governor finalized New York's FY2027 budget ... investing $200M in the New York State Energy Research and Development Authority (NYSERDA) NY-Sun program that incentivizes rooftop and community solar"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar 2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "May 28, 2026 ... Today, the New York State Legislature and the Governor finalized New York's FY2027 budget ... investing $200M in the New York State Energy Research and Development Authority (NYSERDA) NY-Sun program that incentivizes rooftop and community solar",
+   "checked": {
+    "by": "second reader, homesolar 2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-05-28",
+    "what": "New York's budget put USD 200 million into NY-Sun, the state programme that pays part of the cost of rooftop and community solar.",
+    "pages": [
+     "https://seia.org/news/new-york-doubles-down-on-solar-energy/"
+    ],
+    "said": "May 28, 2026 ... Today, the New York State Legislature and the Governor finalized New York's FY2027 budget ... investing $200M in the New York State Energy Research and Development Authority (NYSERDA) NY-Sun program that incentivizes rooftop and community solar",
+    "publisher": "Solar Energy Industries Association",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar 2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-05-12",
+   "what": "Maryland passed the Utility RELIEF Act, which closes the state's net metering programme to new homes by 1 July 2027 and orders a successor meant to pay less.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "Maryland General Assembly; Maryland Public Service Commission",
+   "sources": [
+    {
+     "url": "https://mgaleg.maryland.gov/2026RS/fnotes/bil_0002/hb1532.pdf",
+     "title": "Fiscal and Policy Note, House Bill 1532, Enrolled - Revised",
+     "page_age": "",
+     "passages": [
+      "took effect May 12, 2026, upon enactment ... a net energy metering program that provides incentives for the development of distributed generation that are less than the incentives provided by the existing program ... End the availability of new contracts or tariffs under the existing net energy metering program at the earlier of (1) the date on which the generating capacity under the program reaches 3,000 megawatts or (2) July 1, 2027."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar 2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "took effect May 12, 2026, upon enactment ... a net energy metering program that provides incentives for the development of distributed generation that are less than the incentives provided by the existing program ... End the availability of new contracts or tariffs under the existing net energy metering program at the earlier of (1) the date on which the generating capacity under the program reaches 3,000 megawatts or (2) July 1, 2027.",
+   "checked": {
+    "by": "second reader, homesolar 2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-05-12",
+    "what": "The state's commission has until 1 February 2027 to approve the successor programme, which is to begin on 1 July 2027.",
+    "pages": [
+     "https://mgaleg.maryland.gov/2026RS/fnotes/bil_0002/hb1532.pdf"
+    ],
+    "said": "Require PSC to - by order or regulation on or before February 1, 2027 - approve, as a successor program to the existing net energy metering program, a framework for a net energy metering program to begin July 1, 2027",
+    "publisher": "Maryland Department of Legislative Services",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar 2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-04-30",
+   "what": "Virginia's utility regulator turned down Dominion Energy's request to cut what rooftop solar homes earn for the power they send to the grid.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Virginia State Corporation Commission; Dominion Energy",
+   "sources": [
+    {
+     "url": "https://seia.org/news/statement-virginia-regulators-reject-dominion-request-to-slash-compensation-for-solar-customers-sending-energy-to-grid/",
+     "title": "Virginia Regulators Reject Dominion Request to Slash Compensation for Solar Customers Sending Energy to Grid",
+     "page_age": "",
+     "passages": [
+      "May 1, 2026 ... Yesterday Virginia's State Corporation Commission (SCC) protected fair compensation rates for rooftop solar customers that send excess energy to the grid. The SCC denied Dominion Energy's request to slash net energy metering (NEM) compensation rates for rooftop solar customers."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar 2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "May 1, 2026 ... Yesterday Virginia's State Corporation Commission (SCC) protected fair compensation rates for rooftop solar customers that send excess energy to the grid. The SCC denied Dominion Energy's request to slash net energy metering (NEM) compensation rates for rooftop solar customers.",
+   "checked": {
+    "by": "second reader, homesolar 2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-04-30",
+    "what": "Virginia's utility regulator turned down Dominion Energy's request to cut what rooftop solar homes earn for the power they send to the grid.",
+    "pages": [
+     "https://seia.org/news/statement-virginia-regulators-reject-dominion-request-to-slash-compensation-for-solar-customers-sending-energy-to-grid/"
+    ],
+    "said": "May 1, 2026 ... Yesterday Virginia's State Corporation Commission (SCC) protected fair compensation rates for rooftop solar customers that send excess energy to the grid. The SCC denied Dominion Energy's request to slash net energy metering (NEM) compensation rates for rooftop solar customers.",
+    "publisher": "Solar Energy Industries Association",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar 2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-04-28",
+   "what": "Sunrun priced a USD 584 million sale of notes backed by the leases and power agreements of 38,706 home systems, its first of the year.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Sunrun; Atlas SP",
+   "sources": [
+    {
+     "url": "https://investors.sunrun.com/news-events/press-releases/detail/367/sunrun-prices-584-million-securitization-of-residential",
+     "title": "Sunrun Prices $584 Million Securitization of Residential Solar and Storage Assets",
+     "page_age": "",
+     "passages": [
+      "SAN FRANCISCO, April 28, 2026 (GLOBE NEWSWIRE) ... today announced it has priced a securitization of leases and power purchase agreements. The securitization is Sunrun's sixteenth securitization since 2015 and first issuance in 2026. ... This $584 million securitization transaction ... The notes are backed by a diversified portfolio of 38,706 systems"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar 2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "SAN FRANCISCO, April 28, 2026 (GLOBE NEWSWIRE) ... today announced it has priced a securitization of leases and power purchase agreements. The securitization is Sunrun's sixteenth securitization since 2015 and first issuance in 2026. ... This $584 million securitization transaction ... The notes are backed by a diversified portfolio of 38,706 systems",
+   "checked": {
+    "by": "second reader, homesolar 2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-08-04",
+    "what": "Sunrun priced its next one, USD 267 million, on 4 August 2026, and called it its second of the year.",
+    "pages": [
+     "https://investors.sunrun.com/news-events/press-releases/detail/377/sunrun-prices-267-million-securitization-of-residential"
+    ],
+    "said": "SAN FRANCISCO, Aug. 04, 2026 (GLOBE NEWSWIRE) ... The securitization is Sunrun's seventeenth securitization since 2015 and second issuance in 2026. ... This $267 million public securitization",
+    "publisher": "Sunrun",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar 2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-04-24",
+   "what": "Nasdaq told the panel maker Maxeon that its shares would be delisted, because a Singapore court had put it under interim judicial management.",
+   "kind": "failure, fire or closure",
+   "rank": 2,
+   "parties": "Maxeon Solar Technologies; Nasdaq",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1796898/000119312526179237/6-k_27_apr_final_delisti.htm",
+     "title": "Maxeon Solar Technologies Form 6-K, 27 April 2026",
+     "page_age": "",
+     "passages": [
+      "On April 24, 2026, Maxeon Solar Technologies Ltd. (Under Interim Judicial Management) (NASDAQ: MAXN) (the \"Company\") received a written notice (the \"Notice\") from The Nasdaq Stock Market LLC (\"Nasdaq\") that, because the Company had ... the Court had ordered on April 9, 2026 that the Company be placed under interim judicial management ... has determined that the Company's securities will be delisted from Nasdaq"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "On April 24, 2026, Maxeon Solar Technologies Ltd. (Under Interim Judicial Management) (NASDAQ: MAXN) (the \"Company\") received a written notice (the \"Notice\") from The Nasdaq Stock Market LLC (\"Nasdaq\") that, because the Company had ... the Court had ordered on April 9, 2026 that the Company be placed under interim judicial management ... has determined that the Company's securities will be delisted from Nasdaq",
+   "checked": {
+    "by": "second reader, homesolar 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-10-02",
+    "what": "Nasdaq filed the form that removes Maxeon's ordinary shares from its list.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1796898/000135445726000941/xslF25X02/primary_doc.xml"
+    ],
+    "said": "NOTIFICATION OF REMOVAL FROM LISTING ... Issuer: Maxeon Solar Technologies, Ltd. Exchange: Nasdaq Stock Market LLC ... Ordinary Shares ... 2026-10-02",
+    "publisher": "Nasdaq Stock Market, on sec.gov",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-04-09",
+   "what": "A Singapore court put the panel maker Maxeon under interim judicial management.",
+   "kind": "failure, fire or closure",
+   "rank": 1,
+   "parties": "Maxeon Solar Technologies; High Court of Singapore",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1796898/000179689826000004/maxn_form_6-k_10_april_2.htm",
+     "title": "Maxeon Solar Technologies Form 6-K, 10 April 2026",
+     "page_age": "",
+     "passages": [
+      "on April 9, 2026, Maxeon has been placed under the interim judicial management of interim judicial managers, pursuant to an order made by the General Division of the High Court of the Republic of Singapore"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "on April 9, 2026, Maxeon has been placed under the interim judicial management of interim judicial managers, pursuant to an order made by the General Division of the High Court of the Republic of Singapore",
+   "checked": {
+    "by": "second reader, homesolar 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-05-29",
+    "what": "The court put Maxeon under full judicial management, run by two managers from Deloitte.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1796898/000119312526246320/maxn_form_6-k_26_may_202.htm"
+    ],
+    "said": "On May 29, 2026, the General Division of the High Court of the Republic of Singapore (the \"Court\") issued orders for MSPL and the Company (together, the \"Companies\") to be placed under judicial management. Mr. Tan Wei Cheong and Mr. Lim Loo Khoon of Deloitte Singapore SR&T Restructuring Services Pte. Ltd. have been appointed",
+    "publisher": "Maxeon Solar Technologies",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-04-08",
+   "what": "Palmetto said it had completed a transfer of USD 300 million of investment tax credits to two Fortune 1000 companies.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Palmetto",
+   "sources": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/palmetto-mobilizes-300-million-in-itc-transfers-as-corporate-demand-for-transferable-cleanenergy-credits-accelerates-302737364.html",
+     "title": "Palmetto Mobilizes $300 Million in ITC Transfers as Corporate Demand for Transferable Clean-Energy Credits Accelerates",
+     "page_age": "",
+     "passages": [
+      "CHARLOTTE, N.C., April 8, 2026 /PRNewswire/ -- Palmetto, America's leading consumer energy platform, today announced the completion of its next $300 million Investment Tax Credit (ITC) transfer to two Fortune 1000 partners."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar 2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "CHARLOTTE, N.C., April 8, 2026 /PRNewswire/ -- Palmetto, America's leading consumer energy platform, today announced the completion of its next $300 million Investment Tax Credit (ITC) transfer to two Fortune 1000 partners.",
+   "checked": {
+    "by": "second reader, homesolar 2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-04-08",
+    "what": "Palmetto said it had completed a transfer of USD 300 million of investment tax credits to two Fortune 1000 companies.",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/palmetto-mobilizes-300-million-in-itc-transfers-as-corporate-demand-for-transferable-cleanenergy-credits-accelerates-302737364.html"
+    ],
+    "said": "CHARLOTTE, N.C., April 8, 2026 /PRNewswire/ -- Palmetto, America's leading consumer energy platform, today announced the completion of its next $300 million Investment Tax Credit (ITC) transfer to two Fortune 1000 partners.",
+    "publisher": "Palmetto",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar 2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-04-01",
+   "what": "Qcells opened a business, Qcells New Homes, that sells panels, batteries and leases straight to the builders of new houses.",
+   "kind": "other",
+   "rank": 2,
+   "parties": "Qcells; Hanwha",
+   "sources": [
+    {
+     "url": "https://www.hanwha.com/newsroom/news/press-releases/qcells-launches-qcells-new-homes-the-residential-building-industrys-only-direct-from-manufacturer-solar-and-storage-partner.do",
+     "title": "Qcells launches Qcells New Homes",
+     "page_age": "",
+     "passages": [
+      "April 1, 2026 ... today announced the official launch of Qcells New Homes. This new division will work with homebuilders to integrate onsite, end-to-end clean energy solutions for new residential construction."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar, cells and series",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "April 1, 2026 ... today announced the official launch of Qcells New Homes. This new division will work with homebuilders to integrate onsite, end-to-end clean energy solutions for new residential construction.",
+   "checked": {
+    "by": "second reader, homesolar, cells and series",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-04-01",
+    "what": "Qcells opened a business, Qcells New Homes, that sells panels, batteries and leases straight to the builders of new houses.",
+    "pages": [
+     "https://www.hanwha.com/newsroom/news/press-releases/qcells-launches-qcells-new-homes-the-residential-building-industrys-only-direct-from-manufacturer-solar-and-storage-partner.do"
+    ],
+    "said": "April 1, 2026 ... today announced the official launch of Qcells New Homes. This new division will work with homebuilders to integrate onsite, end-to-end clean energy solutions for new residential construction.",
+    "publisher": "Hanwha",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar, cells and series",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-03-17",
+   "what": "New York's attorney general sued the home solar seller Attyx and two of its lenders over sales she puts at nearly USD 275 million.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Attyx; New York Attorney General",
+   "sources": [
+    {
+     "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-sues-home-solar-power-company-and-lenders-cheating-new",
+     "title": "Attorney General James Sues Home Solar Power Company and Lenders",
+     "page_age": "",
+     "passages": [
+      "March 17, 2026 ... today sued Attyx, formerly known as SUNco, along with its two CEOs and two lending companies it partnered with ... generated nearly $275 million for Attyx in New York alone."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar, cells and series",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "March 17, 2026 ... today sued Attyx, formerly known as SUNco, along with its two CEOs and two lending companies it partnered with ... generated nearly $275 million for Attyx in New York alone.",
+   "checked": {
+    "by": "second reader, homesolar, cells and series",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-03-17",
+    "what": "The suit asks the court to stop the sales and cancel the contracts; no later page read here gives a ruling.",
+    "pages": [
+     "https://ag.ny.gov/press-release/2026/attorney-general-james-sues-home-solar-power-company-and-lenders-cheating-new"
+    ],
+    "said": "Attorney General James is seeking a court order to stop Attyx's illegal practices, cancel all of Attyx and its lending partners' agreements with consumers, and deliver restitution for those who were defrauded.",
+    "publisher": "New York Attorney General",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar, cells and series",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-03-09",
+   "what": "California's Court of Appeal upheld for a second time the state's net billing tariff, which cut what new home solar earns for power sent to the grid.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "California Court of Appeal; California Public Utilities Commission; Center for Biological Diversity",
+   "sources": [
+    {
+     "url": "https://biologicaldiversity.org/programs/energy-justice/pdfs/Court-of-Appeal-Decision-on-Remand-Net-Energy-Metering.pdf",
+     "title": "Center for Biological Diversity v. Public Utilities Commission, A167721",
+     "page_age": "",
+     "passages": [
+      "Filed 3/9/26 ... After applying that standard here, we again affirm the Decision."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar, cells and series",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "Filed 3/9/26 ... After applying that standard here, we again affirm the Decision.",
+   "checked": {
+    "by": "second reader, homesolar, cells and series",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-06-10",
+    "what": "The California Supreme Court refused on 10 June 2026 to hear a further appeal, so the tariff stands.",
+    "pages": [
+     "https://supreme.courts.ca.gov/sites/default/files/supremecourt/default/documents/conference%20results%20-%20061026%20-%20R.pdf"
+    ],
+    "said": "Results from the petition conference of 6/10/2026 ... CENTER FOR BIOLOGICAL DIVERSITY v. PUBLIC S296256 A167721 Petition for Review Denied UTILITIES COMMISSION (PACIFIC GAS AND ELECTRIC COMPANY)",
+    "publisher": "Supreme Court of California",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar, cells and series",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-02-23",
+   "what": "Renewbrook Energy, a Brookfield company, said it had bought most of the rooftop systems and customer contracts of the home solar lessor PosiGen.",
+   "kind": "acquisition or merger",
+   "rank": 1,
+   "parties": "Renewbrook Energy; PosiGen; Brookfield; Omnidian",
+   "sources": [
+    {
+     "url": "https://omnidian.com/insights/renewbrook-energy-residential-solar",
+     "title": "Renewbrook Energy selects Omnidian as its service partner",
+     "page_age": "",
+     "passages": [
+      "2/23/2026 - Renewbrook Energy (\"Renewbrook\"), a US residential solar operator, today announced it has acquired the majority of residential rooftop systems and related contracts from PosiGen Solar (\"PosiGen\"). ... Renewbrook is a portfolio company of Brookfield, which operates one of the world's largest publicly traded platforms for renewable power and sustainable solutions."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar 2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "2/23/2026 - Renewbrook Energy (\"Renewbrook\"), a US residential solar operator, today announced it has acquired the majority of residential rooftop systems and related contracts from PosiGen Solar (\"PosiGen\"). ... Renewbrook is a portfolio company of Brookfield, which operates one of the world's largest publicly traded platforms for renewable power and sustainable solutions.",
+   "checked": {
+    "by": "second reader, homesolar 2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-02-23",
+    "what": "The purchase was done, with tens of thousands of customers still to be moved to Renewbrook and Omnidian; no later page read here says the move is over.",
+    "pages": [
+     "https://omnidian.com/insights/renewbrook-energy-residential-solar"
+    ],
+    "said": "Renewbrook and Omnidian will transition the tens of thousands of customers into their care. Once the transition period is complete, Omnidian will act as the primary point of contact",
+    "publisher": "Omnidian",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar 2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-02-12",
+   "what": "The Treasury and the IRS issued Notice 2026-15, interim rules for telling whether a project, leased home solar included, took too much help from a barred foreign entity to earn its tax credit.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "US Treasury; Internal Revenue Service",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070158/run-20260930.htm",
+     "title": "Sunrun Form 10-Q, third quarter 2026",
+     "page_age": "",
+     "passages": [
+      "On February 12, 2026, the U.S. Department of Treasury and the IRS issued Notice 2026-15, which provides interim guidance, including regarding safe harbors for purposes of determining a taxpayer's material assistance from a PFE."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar, cells and series",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "On February 12, 2026, the U.S. Department of Treasury and the IRS issued Notice 2026-15, which provides interim guidance, including regarding safe harbors for purposes of determining a taxpayer's material assistance from a PFE.",
+   "checked": {
+    "by": "second reader, homesolar, cells and series",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-04",
+    "what": "The full proposed rules were still to come, and the agencies had said they meant to issue them by the end of 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070158/run-20260930.htm"
+    ],
+    "said": "The U.S. Department of Treasury and the IRS have indicated that they intend to issue comprehensive proposed regulations with respect to the definitions of a PFE and material assistance from a PFE by the end of 2026.",
+    "publisher": "Sunrun",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar, cells and series",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-02-06",
+   "what": "The safeguard tariff on imported solar cells and panels, imposed by the President under the Trade Act, ended.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "The White House; US International Trade Commission",
+   "sources": [
+    {
+     "url": "https://www.federalregister.gov/api/v1/documents/2026-05170.json?fields[]=title&fields[]=abstract&fields[]=publication_date&fields[]=html_url&fields[]=raw_text_url&fields[]=pdf_url&fields[]=dates&fields[]=action",
+     "title": "Evaluation of the Effectiveness of Import Relief",
+     "page_age": "",
+     "passages": [
+      "for the purpose of evaluating the effectiveness of the relief action imposed by the President on imports of CSPV products under section 203 of the Act, which terminated on February 6, 2026."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "for the purpose of evaluating the effectiveness of the relief action imposed by the President on imports of CSPV products under section 203 of the Act, which terminated on February 6, 2026.",
+   "checked": {
+    "by": "second reader, homesolar 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-08-06",
+    "what": "The President put new tariffs on solar cells and panels under another law, and said they replace the safeguard tariff, which expired in February 2026.",
+    "pages": [
+     "https://www.federalregister.gov/documents/full_text/text/2026/08/11/2026-16400.txt"
+    ],
+    "said": "Proclamation 11052 of August 6, 2026 ... They will also replace a similar but narrower safeguard tariff on solar cells and modules that I imposed in my first term, and which expired in February 2026. ... Section 232 authorizes the President to take action",
+    "publisher": "The White House, Federal Register",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-02-04",
+   "what": "Lunar Energy, which makes home solar and battery systems, said it had raised USD 102 million in a Series D round, after a Series C of USD 130 million it had not announced.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "Lunar Energy; B Capital; Prelude Ventures; Activate Capital",
+   "sources": [
+    {
+     "url": "https://www.lunarenergy.com/blog/lunar-energy-raises-232-million-to-scale-home-battery-deployments-and-ai-powered-vpp-software",
+     "title": "Lunar Energy raises $232 million to scale home battery deployments and AI-powered VPP software",
+     "page_age": "",
+     "passages": [
+      "MOUNTAIN VIEW, California, February 4, 2026 - Lunar Energy, the leader in integrated home battery systems and Virtual Power Plant software, today announced it raised $102 million in an oversubscribed Series D round led by B Capital and Prelude Ventures. This round follows a previously unannounced Series C financing of $130 million led by Activate Capital. ... The Series C and Series D funding rounds also included participation from DCVC, Piva Capital, Leitmotif, Sunrun, Itochu Corporation, and Q Capital Partners."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar 2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "MOUNTAIN VIEW, California, February 4, 2026 - Lunar Energy, the leader in integrated home battery systems and Virtual Power Plant software, today announced it raised $102 million in an oversubscribed Series D round led by B Capital and Prelude Ventures. This round follows a previously unannounced Series C financing of $130 million led by Activate Capital. ... The Series C and Series D funding rounds also included participation from DCVC, Piva Capital, Leitmotif, Sunrun, Itochu Corporation, and Q Capital Partners.",
+   "checked": {
+    "by": "second reader, homesolar 2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-02-04",
+    "what": "Lunar Energy, which makes home solar and battery systems, said it had raised USD 102 million in a Series D round, after a Series C of USD 130 million it had not announced.",
+    "pages": [
+     "https://www.lunarenergy.com/blog/lunar-energy-raises-232-million-to-scale-home-battery-deployments-and-ai-powered-vpp-software"
+    ],
+    "said": "MOUNTAIN VIEW, California, February 4, 2026 - Lunar Energy, the leader in integrated home battery systems and Virtual Power Plant software, today announced it raised $102 million in an oversubscribed Series D round led by B Capital and Prelude Ventures. This round follows a previously unannounced Series C financing of $130 million led by Activate Capital. ... The Series C and Series D funding rounds also included participation from DCVC, Piva Capital, Leitmotif, Sunrun, Itochu Corporation, and Q Capital Partners.",
+    "publisher": "Lunar Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar 2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-01-20",
+   "what": "Enphase Energy said it would cut some 160 jobs, less than 6 percent of its staff.",
+   "kind": "failure, fire or closure",
+   "rank": 2,
+   "parties": "Enphase Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000005/enph-20260120.htm",
+     "title": "Enphase Energy Form 8-K, 20 January 2026",
+     "page_age": "",
+     "passages": [
+      "affecting less than 6% of its workforce or approximately 160 employees"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar 2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "affecting less than 6% of its workforce or approximately 160 employees",
+   "checked": {
+    "by": "second reader, homesolar 2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-20",
+    "what": "Enphase announced a second and larger cut on 20 November 2026, about 12 percent of its staff or some 320 people.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000112/enph-20261120.htm"
+    ],
+    "said": "affecting approximately 12% of its workforce, or approximately 320 employees",
+    "publisher": "Enphase Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar 2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-01-06",
+   "what": "HASI and Sunrun announced a joint venture in which HASI invests up to USD 500 million over 18 months in more than 40,000 home solar and battery systems.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "HA Sustainable Infrastructure Capital; Sunrun",
+   "sources": [
+    {
+     "url": "https://investors.sunrun.com/news-events/press-releases/detail/359/hasi-and-sunrun-expand-long-term-relationship-with-new-500",
+     "title": "HASI and Sunrun Expand Long-Term Relationship with New $500 Million Joint Venture to Accelerate Distributed Power Development",
+     "page_age": "",
+     "passages": [
+      "January 06, 2026 ... The partnership is expected to ultimately finance over 300 megawatts of capacity across more than 40,000 home power plants across the country. Under the agreement, which closed in December 2025, HASI will invest up to $500 million over an 18-month period into a newly formed joint venture with Sunrun."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "January 06, 2026 ... The partnership is expected to ultimately finance over 300 megawatts of capacity across more than 40,000 home power plants across the country. Under the agreement, which closed in December 2025, HASI will invest up to $500 million over an 18-month period into a newly formed joint venture with Sunrun.",
+   "checked": {
+    "by": "second reader, homesolar 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-02-26",
+    "what": "Sunrun said again that HASI's money, up to USD 500 million, goes in over an 18-month period; the venture closed in December 2025.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1469367/000162828026012266/q4258-kexhibit991.htm"
+    ],
+    "said": "In December 2025, Sunrun closed on an innovative joint venture with Hannon Armstrong Sustainable Infrastructure Capital (NYSE: HASI) to finance over 300 megawatts of capacity across more than 40,000 home power plants. Under the agreement, HASI will make a structured equity investment into the joint venture of up to $500 million over an 18-month period.",
+    "publisher": "Sunrun",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-01",
+   "what": "Tesla began delivering a home solar panel of its own make.",
+   "kind": "other",
+   "rank": 2,
+   "parties": "Tesla",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+     "title": "Tesla Form 10-K for 2025",
+     "page_age": "",
+     "passages": [
+      "We began manufacturing a new residential retrofit solar panel in 2025, and began initial customer deliveries in January 2026."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar 2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "We began manufacturing a new residential retrofit solar panel in 2025, and began initial customer deliveries in January 2026.",
+   "checked": {
+    "by": "second reader, homesolar 2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-01",
+    "what": "Tesla began delivering a home solar panel of its own make.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm"
+    ],
+    "said": "We began manufacturing a new residential retrofit solar panel in 2025, and began initial customer deliveries in January 2026.",
+    "publisher": "Tesla",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar 2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2025-12-31",
+   "what": "The 30 percent federal credit for homeowners who buy solar, Section 25D, ended: no system put in service after 31 December 2025 earns it.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "Internal Revenue Service",
+   "sources": [
+    {
+     "url": "https://www.irs.gov/credits-deductions/residential-clean-energy-credit",
+     "title": "Residential Clean Energy Credit",
+     "page_age": "",
+     "passages": [
+      "The Residential Clean Energy Credit equals 30% of the costs of new, qualified clean energy property for your home installed anytime from 2022 through December 31, 2025. The credit is not available for any property placed in service after December 31, 2025."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar, cells and series",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "The Residential Clean Energy Credit equals 30% of the costs of new, qualified clean energy property for your home installed anytime from 2022 through December 31, 2025. The credit is not available for any property placed in service after December 31, 2025.",
+   "checked": {
+    "by": "second reader, homesolar, cells and series",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2025-12-31",
+    "what": "The 30 percent federal credit for homeowners who buy solar, Section 25D, ended: no system put in service after 31 December 2025 earns it.",
+    "pages": [
+     "https://www.irs.gov/credits-deductions/residential-clean-energy-credit"
+    ],
+    "said": "The Residential Clean Energy Credit equals 30% of the costs of new, qualified clean energy property for your home installed anytime from 2022 through December 31, 2025. The credit is not available for any property placed in service after December 31, 2025.",
+    "publisher": "Internal Revenue Service",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, homesolar, cells and series",
+     "day": "2026-12-21"
+    }
+   }
+  }
+ ],
+ "leads": [],
+ "left_out": [],
+ "passes": [],
+ "gaps": []
+}

@@ -1,0 +1,50 @@
+{
+ "key": "homesolar",
+ "name": "Home solar after the federal tax credit",
+ "names": [
+  "residential solar",
+  "rooftop solar for homes",
+  "home solar after 25D",
+  "residential solar without the 25D credit"
+ ],
+ "question": "How many US homes add solar in a year, in the country and in its largest states, up to the last year of the homeowner's own credit?",
+ "built": "2026-12-22",
+ "own": [
+  {
+   "id": "erw:home_solar_net_metering_annual|home_solar:US|systems_added",
+   "title": "Homes that added solar in the year, net, United States (EIA, net metering)",
+   "measure": "homes that add solar in a year",
+   "what": "US homes with solar panels on net metering added in the year, from what utilities report to EIA on Form EIA-861. The count is the change from the end of the year before, so homes that left net metering are taken off, and a home whose utility does not offer or report net metering is not in it. The credit for homeowners (Section 25D) ended for spending after 31 December 2025: every year drawn is before that end."
+  },
+  {
+   "id": "erw:home_solar_net_metering_annual|home_solar:US-CA|systems_added",
+   "title": "Homes that added solar in the year, net, California (EIA, net metering)",
+   "measure": "homes that add solar in a year",
+   "what": "California homes with solar panels on net metering added in the year, from what utilities report to EIA on Form EIA-861; California is the state that adds the most in every year drawn. The count is the change from the end of the year before, so homes that left net metering are taken off, and a home whose utility does not offer or report net metering is not in it. The credit for homeowners (Section 25D) ended for spending after 31 December 2025: every year drawn is before that end."
+  },
+  {
+   "id": "erw:home_solar_net_metering_annual|home_solar:US-FL|systems_added",
+   "title": "Homes that added solar in the year, net, Florida (EIA, net metering)",
+   "measure": "homes that add solar in a year",
+   "what": "Florida homes with solar panels on net metering added in the year, from what utilities report to EIA on Form EIA-861. The count is the change from the end of the year before, so homes that left net metering are taken off, and a home whose utility does not offer or report net metering is not in it. The credit for homeowners (Section 25D) ended for spending after 31 December 2025: every year drawn is before that end."
+  },
+  {
+   "id": "erw:home_solar_net_metering_annual|home_solar:US|systems",
+   "title": "Homes with solar at the end of the year, United States (EIA, net metering)",
+   "measure": "homes with solar at the end of a year",
+   "what": "US homes with solar panels on net metering at the end of the year, from what utilities report to EIA on Form EIA-861: the installed base that installers, lessors and service companies serve. A home whose utility does not offer or report net metering is not in it."
+  }
+ ],
+ "near": [
+  {
+   "id": "erw:eia_primary_energy_monthly|eia:SOTCBUS|consumption_production",
+   "measure": "US solar energy produced and used in the month, all sectors: solar electricity and solar heat together, homes not singled out.",
+   "what": "US solar energy produced and used in the month, all sectors: solar electricity and solar heat together, homes not singled out."
+  },
+  {
+   "id": "erw:eia_seds_state_energy|eia_seds:ESRCD:US|value",
+   "measure": "The average price US households pay for electricity, a year, which sets what a home system saves; it ends in 2024.",
+   "what": "The average price US households pay for electricity, a year, which sets what a home system saves; it ends in 2024."
+  }
+ ]
+}
