@@ -1,0 +1,119 @@
+{
+ "key": "rng",
+ "niche": "Renewable natural gas for transport (D3 RINs)",
+ "geography": "United States",
+ "by": "session 31008, in the second reader's words",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Archaea Energy",
+   "role": {
+    "value": "bp's biogas business in the US; bp said on 4 August 2026 that it intends to sell it, and began a process to find a buyer.",
+    "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000016/bp-20260630.htm",
+    "said": "Today, we announced our intention to sell Archaea, our biogas business in the US. ... bp today announced that it is launching a process to market Archaea Energy for a potential sale.",
+    "publisher": "bp (SEC filing)",
+    "as_of": "2026-08-04"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "Anaergia Inc.",
+   "role": {
+    "value": "Supplies the technology that turns organic waste into RNG, fertilizer and clean water, and builds such plants. On 1 October 2026 it announced that it had given up Charlotte Bioenergy in North Carolina and its interest in Rhode Island Bioenergy in Johnston, for shares in the buyer.",
+    "url": "https://investors.anaergia.com/media-center/news/news-details/2026/Anaergia-Signs-Definitive-Agreement-to-Divest-Non-Core-Assets-Charlotte-and-Rhode-Island-Bioenergy-Facilities/default.aspx",
+    "said": "the buyer has acquired the assets of Charlotte Bioenergy Facility (\"CBF\") in Charlotte, North Carolina, and 100% interests in the Rhode Island Bioenergy Facility HoldCo, LLC and Rhode Island Bioenergy Facility, LLC (\"RIBF\") in Johnston, Rhode Island ... Anaergia has received approximately C$9 million of equity in the buyer, a privately held company. ... Anaergia Inc. is a global technology and project delivery company focused on converting organic waste into renewable natural gas, fertilizer, and clean water.",
+    "publisher": "Anaergia",
+    "as_of": "2026-10-01"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2022-10-17",
+   "what": "bp agreed to buy Archaea Energy, a listed maker of RNG, for USD 26 a share in cash: a total enterprise value of about USD 4.1 billion, about USD 800 million of net debt included.",
+   "kind": "acquisition or merger",
+   "parties": "bp; Archaea Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1823766/000121390022064373/ea167189ex99-1_archaea.htm",
+   "title": "Archaea Energy release, 17 October 2022",
+   "said": "Archaea Energy Inc. (\"Archaea\") (NYSE: LFG), an industry-leading renewable natural gas (\"RNG\") company, today announced that it has agreed to be acquired by bp (NYSE: BP) for $26 per Archaea Class A and Class B share in cash, or a total enterprise value of approximately $4.1 billion, including approximately $800 million of net debt.",
+   "publisher": "Archaea Energy (SEC filing)",
+   "state": {
+    "is": "followed",
+    "date": "2026-03-06",
+    "what": "In its annual report bp wrote down USD 3,537 million for 2025 on its transition businesses, principally Archaea Energy and the solar developer Lightsource bp.",
+    "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000006/bp-20251231.htm",
+    "said": "The 2025 impairment loss of $4,146 million includes $3,537 million relating to the transition businesses, principally Archaea Energy and Lightsource bp",
+    "publisher": "bp (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2022-09-30",
+   "what": "Archaea Energy, in its last quarterly report before bp bought it, owned 46 landfill gas projects in 20 states, wholly or through joint ventures: 13 that it ran made pipeline-quality RNG, and 33 were power plants, one of them not working.",
+   "kind": "record or published count",
+   "parties": "Archaea Energy",
+   "law": false,
+   "rank": 3,
+   "url": "https://www.sec.gov/Archives/edgar/data/1823766/000182376622000025/lfg-20220930.htm",
+   "title": "Archaea Energy Form 10-Q, third quarter 2022",
+   "said": "Archaea owns, through wholly-owned entities or joint ventures, a diversified portfolio of 46 LFG recovery and processing facilities across 20 states, including 13 operated facilities that produce pipeline-quality RNG and 33 LFG to renewable electricity production facilities, including one non-operated facility and one facility that is not operational.",
+   "publisher": "Archaea Energy (SEC filing)",
+   "state": {
+    "is": "followed",
+    "date": "2022-12-28",
+    "what": "bp bought the company.",
+    "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380723000009/bp-20221231.htm",
+    "said": "On 28 December 2022, bp acquired 100% of the issued common stock of Archaea Energy Inc.",
+    "publisher": "bp (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-01",
+   "what": "Anaergia announced that it had sold its Charlotte Bioenergy plant in North Carolina and given up its interest in the Rhode Island Bioenergy plant in Johnston, to a privately held company it did not name, for about CAD 9 million of shares in the buyer. Charlotte had not been running, and Rhode Island ran below its expected capacity.",
+   "kind": "acquisition or merger",
+   "parties": "Anaergia; Charlotte Bioenergy Facility; Rhode Island Bioenergy Facility",
+   "law": false,
+   "rank": 1,
+   "url": "https://investors.anaergia.com/media-center/news/news-details/2026/Anaergia-Signs-Definitive-Agreement-to-Divest-Non-Core-Assets-Charlotte-and-Rhode-Island-Bioenergy-Facilities/default.aspx",
+   "title": "Anaergia Signs Definitive Agreement to Divest Non-Core Assets, 1 October 2026",
+   "said": "as CBF has not been operating and RIBF has been operating below its expected capacity. ... Under the Transaction, Anaergia sold CBF and deconsolidated its interest in RIBF. Approximately C$20 million of project-level debt will be removed from Anaergia's balance sheet. In exchange, Anaergia has received approximately C$9 million of equity in the buyer, a privately held company.",
+   "publisher": "Anaergia",
+   "state": {
+    "is": "final",
+    "date": "2026-11-11",
+    "what": "Anaergia booked the sale at the end of the third quarter of 2026, with a gain of CAD 21.9 million, and says it took USD 20 million off its debt.",
+    "url": "https://investors.anaergia.com/media-center/news/news-details/2026/Anaergia-Reports-30-Revenue-Growth-and-Expands-Revenue-Backlog-to-303-million-in-Third-Quarter/default.aspx",
+    "said": "Recognized a $21.9 million gain and reduced debt by US$20 million on the divestiture of its Charlotte Bioenergy Facility (\"CBF\") and the Company's interests in the Rhode Island Bioenergy Facility HoldCo, LLC (\"RIBF\"), at the end of Q3 2026.",
+    "publisher": "Anaergia"
+   }
+  }
+ ],
+ "not_found": [],
+ "press_only": [
+  "Divert is the buyer of Anaergia's Charlotte and Rhode Island plants: Waste Dive, 19 October 2026. Anaergia's release does not name the buyer, and Divert's releases of 10 November and 15 December 2026 do not mention the plants.",
+  "Sevana paid USD 20 million for Rialto Bioenergy out of bankruptcy in 2024: Waste Dive, 7 October 2026.",
+  "California Bioenergy bought Sevana Bioenergy's stake in South Dakota Biogas LLC: Waste Dive, 7 October 2026; Biomass Magazine, 28 September 2026."
+ ],
+ "permission": [
+  "businesswire.com (Vision RNG and HASI, 16 October 2024): its robots file did not answer",
+  "s28.q4cdn.com (Anaergia's reports as PDF): its robots file answers 403",
+  "cummins.com: answers 403",
+  "rng database of Argonne National Laboratory (anl.gov): its robots file answers 403",
+  "calbioenergy.com PDF files (the release of September 2026)",
+  "bp.com and archaea.energy"
+ ]
+}
