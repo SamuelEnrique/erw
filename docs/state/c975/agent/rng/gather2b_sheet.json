@@ -1,0 +1,49 @@
+{
+ "key": "rng",
+ "niche": "Renewable natural gas for transport (D3 RINs)",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.round",
+   "claim": "Maas Energy Works: its latest funding round is Joint development agreement: equity for dairy RNG projects that Maas builds and manages, not a stake in the company, up to USD 132.0 million contemplated, of which USD 12.0 million was paid in during 2025 and USD 36.0 million in the first nine months of 2026, 2024-05-08, from Clean Energy Fuels",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+   "said": "On May 8, 2024, the Company entered into a joint development agreement (the “Maas JDA”) with Maas Energy Works, LLC (“Maas”) ... Maas will manage and oversee the development, construction, operations and maintenance of such approved projects. ... The Company contemplates investing up to $132.0 million of equity capital in production projects in connection with the Maas JDA. ... In the year ended December 31, 2025, the Project LLC issued capital calls totaling $12.0 million, which have been contributed by the Company. In the nine months ended September 30, 2026, the Company contributed $36.0 million pursuant to capital calls issued by the Project LLC."
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-07-31: Compressed natural gas at the pump was cheaper than diesel by USD 1.36 for the energy of a gallon of diesel on average across the United States in July 2026, by the prices the Energy Department's coalitions reported. The gap ran from USD 0.56 in New England to USD 2.12 on the West Coast.",
+   "url": "https://afdc.energy.gov/files/u/publication/alternative-fuel-price-report-july-2026",
+   "said": "This issue summarizes prices that were provided between July 1 and July 31, 2026 ... National average CNG prices were $0.74/GGE (gasoline gallon equivalent) lower than gasoline and $1.36/DGE (diesel gallon equivalent) lower than diesel, during this period. ... Differences between CNG and diesel prices were smallest in the New England region at $0.56/DGE lower than diesel, and highest in the West Coast region, where price differences were at $2.12/DGE lower than diesel"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Compressed natural gas at the pump was cheaper than diesel by USD 1.36 for the energy of a gallon of diesel on average across the United States in July 2026, by the prices the Energy Department's coalitions reported. The gap ran from USD 0.56 in New England to USD 2.12 on the West Coast.\" is done, and nothing later changed it: Diesel had fallen by USD 0.69 a gallon from April to July 2026 in the same count, while compressed gas rose.",
+   "url": "https://afdc.energy.gov/files/u/publication/alternative-fuel-price-report-july-2026",
+   "said": "average prices increased for: CNG and B99/B100. National average retail prices for gasoline and diesel reported by coalition directors decreased by $0.25/gallon and decreased by $0.69/gallon, respectively, during this period."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-07-28: Casella Waste Systems and Waga Energy announced that their RNG plant at the Hyland landfill in Angelica, New York, had begun operating. It can make up to 610,000 MMBtu (million British thermal units) a year.",
+   "url": "https://americanbiogascouncil.org/casella-waste-systems-and-waga-energy-announce-start-of-operations-of-rng-facility-at-hyland-landfill/",
+   "said": "RUTLAND, Vt., July 28, 2026 ... announced the start of operations of the RNG production facility at the Hyland Landfill in Angelica, New York. ... Hyland can generate up to 610,000 MMBtu (180 GWh) of renewable gas annually"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Casella Waste Systems and Waga Energy announced that their RNG plant at the Hyland landfill in Angelica, New York, had begun operating. It can make up to 610,000 MMBtu (million British thermal units) a year.\" is done, and nothing later changed it: Waga paid for the plant and runs it for 20 years; the two share the revenue.",
+   "url": "https://americanbiogascouncil.org/casella-waste-systems-and-waga-energy-announce-start-of-operations-of-rng-facility-at-hyland-landfill/",
+   "said": "Waga Energy deployed the capital required to fully fund the construction of the facility and will own and operate it for 20 years, while Casella and Waga Energy share the revenue generated from RNG sales."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2022-10: Stonepeak made its first investment in RNG: preferred equity in affiliates of Maas Energy Works, about USD 200 million committed. It put in more during 2023.",
+   "url": "https://stonepeak.com/wp-content/uploads/2024/08/Global-Renewables-Strategy-Impact-Report_2023_vF.pdf",
+   "said": "In 2022, Stonepeak made its first investment into RNG ... through a preferred equity investment into affiliates of Maas Energy Works Inc (\"Maas\"). In 2023, Stonepeak directed additional investment into Maas across seven ... Investment Maas: October 2022 ... Equity Maas: ~$200m committed55"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Stonepeak made its first investment in RNG: preferred equity in affiliates of Maas Energy Works, about USD 200 million committed. It put in more during 2023.\" was followed on 2024-05-08: It is the earlier money, not the latest: Clean Energy Fuels signed a joint development agreement with Maas and contemplates up to USD 132.0 million of equity in dairy RNG projects that Maas manages.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+   "said": "On May 8, 2024, the Company entered into a joint development agreement (the “Maas JDA”) with Maas Energy Works, LLC (“Maas”) ... Maas will manage and oversee the development, construction, operations and maintenance of such approved projects. ... The Company contemplates investing up to $132.0 million of equity capital in production projects in connection with the Maas JDA."
+  }
+ ]
+}

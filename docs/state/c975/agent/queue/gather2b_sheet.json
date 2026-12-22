@@ -1,0 +1,91 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-06-06: A federal court struck down IRS Notice 2025-42, which had narrowed what counts as starting construction for the wind and solar tax credits. For all wind projects and most solar ones the notice had removed the Five Percent Safe Harbor, under which a developer could qualify by spending five percent of a project's cost before the deadline; it kept it only for solar projects of up to 1.5 megawatts. The court found the notice arbitrary and capricious, vacated it in full and sent the matter back to the agency.",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-04400/pdf/USCOURTS-dcd-1_25-cv-04400-0.pdf",
+   "said": "Filed 06/06/26 ... the Notice is arbitrary and capricious, and that the appropriate remedy is to vacate the Notice in full and remand the matter to the agency for further consideration ... \"pay[ing] or incur[ring] . . . five percent or more of the total cost of the facility\" before the statutory deadline. ... for all wind projects and most solar projects, the \"beginning of construction\" for tax credit eligibility under Sections 45Y and 48E will be determined based on the Physical Work Test alone. ... the Five Percent Safe Harbor will remain available only for relatively small solar projects-those with a maximum net output of no more than 1.5 megawatts."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"A federal court struck down IRS Notice 2025-42, which had narrowed what counts as starting construction for the wind and solar tax credits. For all wind projects and most solar ones the notice had removed the Five Percent Safe Harbor, under which a developer could qualify by spending five percent of a project's cost before the deadline; it kept it only for solar projects of up to 1.5 megawatts. The court found the notice arbitrary and capricious, vacated it in full and sent the matter back to the agency.\" is done, and nothing later changed it: The ruling is made. The IRS must take up the faults the court found, and the court said that it may then adopt new guidance.",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-04400/pdf/USCOURTS-dcd-1_25-cv-04400-0.pdf",
+   "said": "on remand, the Defendants will be required to address the deficiencies the Court has identified. In doing so, they may decide to adopt new substantive guidance on the meaning of \"beginning of construction,\""
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-03-13: FERC accepted the Southwest Power Pool's Consolidated Planning Process, under which a developer knows its main grid charge before it applies. The charge, called GRID-C, is set per megawatt and published before each year's requests. Once a project has passed the decision point, the security it posted for the charge is not refunded. FERC expects the higher security to reduce speculative requests.",
+   "url": "https://www.wrightlaw.com/wp-content/uploads/2026/03/Order-Accepting-Tariff-Revisions-Subject-to-Condition-re-Southwest-Power-Pool-Inc.-under-ER26-414.pdf",
+   "said": "(Issued March 13, 2026) ... we accept SPP's proposed Tariff revisions, effective March 1, 2026, as requested, subject to condition. ... we find that the higher financial security requirements will reduce speculative interconnection requests ... we find that SPP's proposal to make the GRID FS non-refundable for all interconnection customers after the Decision Point is just and reasonable ... via a one-time, per-MW, upfront entry fee-the \"GRID-C\" charge. ... SPP publishes the GRID-C charge before interconnection requests are submitted annually."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"FERC accepted the Southwest Power Pool's Consolidated Planning Process, under which a developer knows its main grid charge before it applies. The charge, called GRID-C, is set per megawatt and published before each year's requests. Once a project has passed the decision point, the security it posted for the charge is not refunded. FERC expects the higher security to reduce speculative requests.\" was followed on 2026-11-17: On 17 November 2026 the operator's board authorized it to send notices to build for select projects of the first portfolio planned with the new process, from its 2026 transmission plan and transition study.",
+   "url": "https://www.spp.org/engineering/transmission-planning/integrated-transmission-planning/",
+   "said": "SPP's 2026 ITP and CPP Transition Study ... At its Nov. 17, 2026 meeting, the board authorized SPP to issue notification to construct (NTC) letters for select projects in the approved portfolio."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-08-27: GridTracker counted 55.5 GW of withdrawals in 179 projects over the two weeks to 21 August 2026, its second largest two-week total of the year to then. The Bonneville Power Administration's queue lost 24.7 GW in 58 projects, all from its transition group, and that of the Los Angeles Department of Water and Power 14.8 GW in 27. Part of the count is late record keeping: 24 of the 27 left between February and June.",
+   "url": "https://newsletter.interconnection.fyi/p/big-withdrawals-in-wecc-batch-zero",
+   "said": "Aug 27, 2026 ... Withdrawals: 55.5 GW (179 projects) ... Bonneville Power Administration (BPA) alone saw 24.7 GW of withdrawals across 58 projects. LADWP: 14.8 GW across 27 projects. ... the second largest two-week total we've seen so far in 2026. ... All 58 withdrawals are recorded as Transition Cluster projects. ... only three of its 27 withdrawals this period include withdrawal dates between August 8th and 21st. The remaining 24 range from February 25th through June 26th, which suggests this is a larger queue data update"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"GridTracker counted 55.5 GW of withdrawals in 179 projects over the two weeks to 21 August 2026, its second largest two-week total of the year to then. The Bonneville Power Administration's queue lost 24.7 GW in 58 projects, all from its transition group, and that of the Los Angeles Department of Water and Power 14.8 GW in 27. Part of the count is late record keeping: 24 of the 27 left between February and June.\" was followed on 2026-11-18: GridTracker's issue of 18 November 2026 counts 9 more Bonneville withdrawals, for 3.07 GW, and 32 Bonneville requests that returned to active status in the data. It does not say which requests those are.",
+   "url": "https://newsletter.interconnection.fyi/p/large-load-reform-on-the-horizon",
+   "said": "Nov 18, 2026 ... BPA 3.07 GW (9) ... The non-CAISO West's active queue grew to about 466 GW (accounts for 32 BPA requests returning to active status in the data)"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-08-24: E Source, a portfolio company of Align Capital Partners that focuses on utilities, bought Aneden Consulting, an interconnection and compliance firm founded in 2017. The notice gives no price. It ties the purchase to the growth of the interconnection queues.",
+   "url": "https://aligncp.com/news/e-source-acquires-aneden-consulting-to-deepen-interconnection-engineering-capabilities/",
+   "said": "CLEVELAND and DALLAS, August 24, 2026 ... E Source (the \"Company\") has acquired Aneden Consulting, an interconnection and compliance firm ... As interconnection queues continue to grow nationwide amid surging power demand, Aneden Consulting's deep technical expertise has become increasingly valuable to utilities and developers alike. Founded in 2017"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"E Source, a portfolio company of Align Capital Partners that focuses on utilities, bought Aneden Consulting, an interconnection and compliance firm founded in 2017. The notice gives no price. It ties the purchase to the growth of the interconnection queues.\" is done, and nothing later changed it: The purchase is done: Aneden's law firm reported on 26 August 2026 that it had acted for it.",
+   "url": "https://www.taftlaw.com/news-events/news/taft-represents-aneden-consulting-in-acquisition-by-e-source/",
+   "said": "08/26/2026 ... Taft is pleased to have acted as legal counsel to Aneden Consulting in its acquisition by E Source"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2025-06-12: CAISO reported how far its new intake rules had thinned Cluster 15 before any study began. Of 541 requests filed in 2023, for 347 GW, 255 were filed again when the window reopened, 177 passed the scoring, and 145, for 68 GW, went on to the study. That is 73% fewer requests and 80% less capacity.",
+   "url": "https://www.caiso.com/documents/summary-of-cluster-15-intake-scoring-results.pdf",
+   "said": "Initial Interconnection Requests (2023 window) 541 347 Resubmissions (2025 window) 255 118 ... Projects proceeding to validation 177 96 ... Projects proceeding to studies (includes project withdrawals 145 68 prior to the start of studies) ... reduction OVERALL 73% 80%"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"CAISO reported how far its new intake rules had thinned Cluster 15 before any study began. Of 541 requests filed in 2023, for 347 GW, 255 were filed again when the window reopened, 177 passed the scoring, and 145, for 68 GW, went on to the study. That is 73% fewer requests and 80% less capacity.\" was followed on 2026-09: More requests have left since. By CAISO's count of requests under its present rules, the cluster study was finished for 145 in the fourth quarter of 2025 and a restudy for 102 in the second quarter of 2026. Developers withdrew 37 requests in the fourth quarter of 2025, and 8 and 15 in the second and third quarters of 2026.",
+   "url": "https://www.caiso.com/documents/ferc-845-interconnection-study-statistics-ris-kk-3-6-1.pdf",
+   "said": "Resource Interconnection Standards Q1 2025 Q2 2025 Q3 2025 Q4 2025 Q1 2026 Q2 2026 Q3 2026 ... (A) IRs that have Completed Cluster Study 0 0 0 145 0 0 0 ... Cluster Restudies completed 0 0 0 0 0 102 0 ... (A) IRs Withdrawn during Quarter 0 25 0 37 0 8 15"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-10-08: The Public Utility Commission of Texas's interconnection rule for large loads took effect, and it sets a price on leaving Batch Zero, the study that ERCOT, the grid operator, requires first. It covers loads of 75 megawatts (MW) or more. A load that withdraws after the study has allotted it capacity gives up part of the security it had posted under ERCOT's Planning Guide for that capacity: 20% if it had still to be studied (section 9.2.1.2(1) of the guide), 50% if it is of the class in section 9.2.1.1(1)(f). One that stays must sign the standard agreement, whose security is the greater of USD 50,000 per MW and the upgrade costs the study allots to it. A load that neither withdraws in time nor signs may lose all it posted.",
+   "url": "https://www.puc.texas.gov/agency/rulesnlaws/subrules/electric/25.194/25.194.pdf",
+   "said": "equal to or exceeds 75 MW ... effective 10/08/2026 (P-58481) ... in an amount that is the greater of: (I) $50,000 per MW of the contracted peak demand; or (II) the costs allocated to the large load customer for system upgrades as a result of a batch zero interconnection study ... Financial security posted under ERCOT Planning Guide Section 9 ... 50% of the financial security ... Section 9.2.1.1(1)(f) ... or (ii) 20% of the financial security ... Section 9.2.1.2(1) ... A large load customer that does not withdraw its interconnection request before the deadline to execute a SLLIA and does not execute a SLLIA before the deadline ... may be deemed to have forfeited any financial security ... A batch zero load must execute a SLLIA in compliance with subsection (f)"
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"The Public Utility Commission of Texas's interconnection rule for large loads took effect, and it sets a price on leaving Batch Zero, the study that ERCOT, the grid operator, requires first. It covers loads of 75 megawatts (MW) or more. A load that withdraws after the study has allotted it capacity gives up part of the security it had posted under ERCOT's Planning Guide for that capacity: 20% if it had still to be studied (section 9.2.1.2(1) of the guide), 50% if it is of the class in section 9.2.1.1(1)(f). One that stays must sign the standard agreement, whose security is the greater of USD 50,000 per MW and the upgrade costs the study allots to it. A load that neither withdraws in time nor signs may lose all it posted.\" is still open as of 2026-12-16: Leaving before the study costs less: loads may withdraw or shrink until 29 January 2027 and get the security on what they give up back, less what they owe. ERCOT's schedule puts the last day to commit after the study at 7 December 2027.",
+   "url": "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF",
+   "said": "Filed Date - 2026-12-16 ... Financial security is returned for the ... withdrawn or reduced ... less ... amounts owed. ... Jan. 29,2027 Deadline for TSP/DSP to inform ERCOT a Large Load is ... reducing, withdrawing, or changing load composition ... Dec. 7,2027 Large Load commitment deadline"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-09-19: ERCOT's question sheet for one class of base loads in Batch Zero, those of section 9.2.1.1(1)(f) of its Planning Guide, shows no single price per MW for the security they posted. The local transmission company could base the amount on the estimated cost of the upgrades, use USD 50,000 per MW where no cost could be worked out, or ask for nothing where no upgrade was identified. Security is one test among several: the sheet also asks for the approvals of local government.",
+   "url": "https://www.ercot.com/files/docs/2026/09/18/RFI_Verification_F_Question_Reference_19092026.pdf",
+   "said": "Published 9/19/2026 ... Large Loads conditionally classified as base load under Planning Guide Section 9.2.1.1(1)(f) ... evidencing that it has obtained all discretionary approvals required by the applicable municipality or governmental entity ... (2) Legacy LLIS-based cost estimate: the amount was based on the cost estimate for Transmission Facility improvements identified in the LLIS report that would not be required but for the ILLE's Large Load; or $50,000 per MW peak Demand if those improvements were identified but not costed; or $0 if no such improvements were identified."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"ERCOT's question sheet for one class of base loads in Batch Zero, those of section 9.2.1.1(1)(f) of its Planning Guide, shows no single price per MW for the security they posted. The local transmission company could base the amount on the estimated cost of the upgrades, use USD 50,000 per MW where no cost could be worked out, or ask for nothing where no upgrade was identified. Security is one test among several: the sheet also asks for the approvals of local government.\" was followed on 2026-12-10: ERCOT's audit qualified 14 loads of this kind, for 6,183 MW, and disqualified none.",
+   "url": "https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf",
+   "said": "Base load - 9.2.1.1(1)(f) 14 6,183 0 0"
+  }
+ ]
+}

@@ -1523,38 +1523,6 @@
    }
   },
   {
-   "name": "ycnav",
-   "figure": "16",
-   "what": "the possible offer below Yellow Cake's net assets a share, percent",
-   "how": "100 * (1 - a / b)",
-   "in": {
-    "a": [
-     5.81,
-     "S2"
-    ],
-    "b": [
-     6.93,
-     "S2"
-    ]
-   }
-  },
-  {
-   "name": "ycprem",
-   "figure": "11",
-   "what": "the possible offer above Yellow Cake's last share price, percent",
-   "how": "100 * (a / b - 1)",
-   "in": {
-    "a": [
-     5.81,
-     "S2"
-    ],
-    "b": [
-     5.25,
-     "S2"
-    ]
-   }
-  },
-  {
    "name": "priv",
    "figure": "169.2",
    "what": "private rounds of companies that supply fuel, counting only those whose sum a primary page gives, USD million",
@@ -1896,5 +1864,22 @@
   }
  ],
  "counts": [],
- "answers": []
+ "answers": [
+  {
+   "said": "The plant is to grow to 6 million SWU over six years",
+   "why": "Searched all sources for 1.76: only S110 has it, and its words name the project, 240 jobs and the depleted uranium, no capacity in SWU and no phase."
+  },
+  {
+   "said": "No owner of a planned US plant gives a cost or a price per SWU",
+   "why": "Searched every source for 'per SWU' and '/SWU': S12 gives a fall of about 35% and no dollars, S48 uses the market's USD 180, S29, S83 and S174 are market or study prices; nothing in S35, S36, S51, S60, S99, S113."
+  },
+  {
+   "said": "What is not known",
+   "why": "A heading of the report, not a claim about a source."
+  },
+  {
+   "said": "The EIA tables give the uranium owners have still to buy",
+   "why": "S169 (table 11), S170 (table 15), S168 (table 17), S83, S84 read: enrichment is told only as bought in the past year; S134 names Russia with no amount."
+  }
+ ]
 }
