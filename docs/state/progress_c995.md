@@ -36,6 +36,7 @@ session).
 | 12:36 | The writer's brief now says that "session" is barred only as a word for this project's work | The EV writer had replaced "charging session" throughout |
 | 13:25 | A fourth test was begun: one mending pass on the two reports nearest the bar (LNG, wood pellets), each then read alone by two new readers. A fact a reader found outside the store may enter only if the mender opens the page and reads it there | The page says an 8 is in reach and says it is not tested whether one pass gets there. That is the question Samuel's date turns on, and it can be answered today |
 | 14:29 | A second pass was begun on the same two reports, of another kind: the editor first reads as the next reader will (each first-page claim against anything later, each dated source against its latest issue, the five main companies' last 90 days), then mends | The first pass mended what was named and the next readers found new things of one kind, a report behind its day. Whether that kind can be exhausted is what decides if reading and mending in turn ever reaches 8 |
+| 15:13 | A yardstick was begun: one published report on the same market by a respected research house (found and saved outside git by an agent; the report itself is never copied into the repository), to be read by two fresh readers under the same brief | Wood pellets has now been read alone six times over three versions: 8, 7, 7, 7, 7, 7. Each version had fewer and lighter faults, and the score did not move. Before telling Samuel what the bar should be, I need to know what this reader gives to work a professional would pay for. If that is also 7, the bar of 8 is beyond the instrument, not the report |
 
 ## Steps
 
@@ -67,3 +68,6 @@ session).
 | 14:28 | 36033 | Part A. The mended LNG report read alone by two new readers: 7 and 7 (before: 7 and 8) |
 | 14:31 | 36034 | Part A. The mending test written into the page, the evidence file (section 8) and the report; a second pass begun |
 | 14:56 | 36036 | Part D. The launch audit's check of the twenty items added to the strangers' review. Part A: the two second-pass editors still at work |
+| 15:00 | 36037 | Part A. The wood pellets report after a second pass (232,249 tokens), the editor reading as the next reader first |
+| 15:10 | 36039 | Part A. The LNG report after a second pass (368,187 tokens); two new readers of it begun |
+| 15:11 | 36040 | Part A. The twice-mended pellets report read alone by two new readers: 7 and 7. No fact found wrong; the faults are now in the reasoning of three first-page findings |
