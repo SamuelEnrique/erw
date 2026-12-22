@@ -187,6 +187,24 @@ What the audit found on today's page: solar's USD 58.54 per kW and debt covered 
 
 Figures: the page's own download (`/cost-of-power/seller/months.csv`) for each grid and plant, through the same tool. USD 58.54 and 0.65 match today's page. Two others are a choice: the drawing has solar's price at USD 23.06 per MWh and the average at 32.41, today's headline says 23.22 and 32.49 for the same twelve months. Both pairs are already on today's page, which explains them: the headline weighs hours by the whole fleet's generation, the drawing by output per MW built (`docs/methods/generator_earns_algorithm.md`, edge cases 7 and 8). For solar on SPP the two weighings differ by 5.5 percent in that note, more than elsewhere.
 
+## Price board, two directions (session 33008)
+
+What the audit found on today's page: a block of table names and licenses comes first, then an empty workbench, and an old day is ranked beside a new one without saying so. Both directions put fourteen prices first, date each one, and say in words which feeds are behind.
+
+| | A, "Is that a lot?" | B, "What moved." |
+|---|---|---|
+| First screen | Each price on its own past year, low at the left and high at the right | What rose and what fell since the end of September, in order |
+| The motion is | The marks walking the last 90 days and stopping on the latest price | The bars growing day by day; once a week the rows change places |
+| Pictures | [1280](board-a_1280.png), [390](board-a_390.png), [film](board-a.mp4) | [1280](board-b_1280.png), [390](board-b_390.png), [film](board-b.mp4) |
+| Strong at | Telling a newcomer whether a number is high, which a list of prices never does | The question a trader or a reporter opens the page with |
+| Weak at | One bad day sets the year's high for power, so power always looks low; the page says so | It depends on the day chosen as the start |
+
+**Recommendation: A, with B as its second tab.** The full board of 1,225 rows stays one link away.
+
+Figures: `site/data/board.json`, the board's own file as built on 21 December, through `docs/state/c985/tools/design_board_data.py`, copied and not recomputed. B works out two things in the page: the percent change since 30 September, and a mean of the last seven days for the three power rows. PJM, NYISO, ISO-NE and MISO are named as not priced.
+
+**Two feeds are behind in that file:** ERCOT's day-ahead price stops on 29 November (22 days) and Henry Hub on 24 November (27 days). That is the data's fault, not the design's, and it will show on whichever page is picked.
+
 ## What was checked on every page
 
 - Stillness with "reduce motion" asked for, a name and a size for every control, one h1, no text under 12 px, no sideways scroll, at 1280 and 390 px:
