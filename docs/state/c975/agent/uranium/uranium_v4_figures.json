@@ -1522,22 +1522,6 @@
    }
   },
   {
-   "name": "award",
-   "figure": "18",
-   "what": "the federal award as a part of Orano's build cost, percent",
-   "how": "100 * a / (b * 1000)",
-   "in": {
-    "a": [
-     900,
-     "S120"
-    ],
-    "b": [
-     5,
-     "S35"
-    ]
-   }
-  },
-  {
    "name": "rlow",
    "figure": "0.36",
    "what": "enrichment bought for each pound of uranium sent to be enriched, 2024, the lowest year of 2021 to 2025, SWU",
@@ -1643,6 +1627,22 @@
   {
    "said": "What is not known",
    "why": "A heading of the report, not a claim about a source."
+  },
+  {
+   "said": "Metropolis, Illinois, is the only one",
+   "why": "S116 says it in its own words: 'Metropolis Works is the only UF6 conversion facility in the United States.' FluxPoint, Nucleon Fuel, Uranium Energy's unit and Raven-Flint are plans or laboratory work (S26, S142, S111, S181)."
+  },
+  {
+   "said": "Centrus's filings cited here give no cause for it",
+   "why": "S11, S12, S29, S67, S165, S166 and S180 opened and searched for 'declined', 'share price', 'stock price', 'price of our': only general risk sentences and the prices themselves."
+  },
+  {
+   "said": "no sum stands on the pages of theirs",
+   "why": "S26, S127, S128, S30 and S149 opened and searched for 'million' and 'Series': no sum for these three companies."
+  },
+  {
+   "said": "no reactor owner named on the pages cited here",
+   "why": "S4, S20, S35, S36 and S122 searched for a utility or a customer by name: none."
   }
  ]
 }

@@ -487,6 +487,48 @@
    }
   },
   {
+   "gap": "",
+   "date": "2026-09-01",
+   "what": "The federal appeals court in Washington put on hold a challenge by environmental groups to a FERC order of 19 March 2026 on sharing out the cost of keeping Culley Unit 2 open, until the cases on the Culley and Schahfer orders are decided.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "FERC; CenterPoint Energy",
+   "law": true,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1130310/000113031026000048/cnp-20260930.htm",
+   "title": "CenterPoint Energy, Form 10-Q for the quarter ended September 30, 2026",
+   "said": "On July 20, 2026, the Sierra Club and Environmental Law & Policy Center filed a petition with the United States Court of Appeals for the D.C. Circuit for review of FERC's March 19, 2026 order ... FERC's March 19 Order granting Indiana Electric's Section 202(c) cost allocation complaint against MISO. Indiana Electric intervened as the owner of F.B. Culley Unit 2 ... On August 20, 2026, FERC filed an unopposed motion to hold in abeyance the appeal of its March 19 Order, which was granted on September 1, 2026, pending the outcome of the consolidated Culley and Schahfer DOE Order appeals",
+   "publisher": "CenterPoint Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-30",
+    "what": "The cases on the Culley and Schahfer orders were themselves on hold for the Campbell case.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1130310/000113031026000048/cnp-20260930.htm",
+    "said": "the consolidated Culley and Schahfer DOE Order appeals, which were themselves being held in abeyance pending the outcome of the Consumers Energy DOE Order appeal.",
+    "publisher": "CenterPoint Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03",
+   "what": "The Tennessee Valley Authority asked Tennessee to change the water permits of its Kingston and Cumberland coal plants so that they can run past 31 December 2028.",
+   "kind": "licence or permit",
+   "parties": "Tennessee Valley Authority",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+   "title": "Form 10-K for the year ended September 30, 2026",
+   "said": "In March 2026, TVA submitted requests to the Tennessee Department of Environment and Conservation (\"TDEC\") for modifications of the National Pollutant Discharge Elimination System permits for KIF and CUF that would allow continued operations past December 31, 2028.",
+   "publisher": "Tennessee Valley Authority",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-30",
+    "what": "It also needs air permits to run the coal units along with the new gas units at both sites; one was applied for in May 2026 and the other was being prepared.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+    "said": "In May 2026, TVA submitted an initial Prevention of Significant Deterioration (\"PSD\") permit application for the new gas units at the Cumberland site, and TVA is developing a PSD permit application for the new gas units at the Kingston site. TVA will need to obtain these PSD permits in order to operate the coal units along with the new gas units",
+    "publisher": "Tennessee Valley Authority"
+   }
+  },
+  {
    "gap": "Hallador's Merom coal plant kept USD 5.41 of segment profit (EBITDA) on",
    "date": "2026-09-30",
    "what": "Hallador's Merom coal plant kept USD 5.41 of segment profit (EBITDA) on each MWh it sold in the first nine months of 2026, down from USD 17.05 a year before. Each MWh brought USD 45.76 for energy and USD 14.45 for capacity; power bought in from others took USD 9.46, up from USD 2.79, and other operating and maintenance costs USD 8.82, up from USD 6.20.",

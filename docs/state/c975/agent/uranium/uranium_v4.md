@@ -9,8 +9,8 @@ Geography United States | written 22 December 2026 | 140 sources cited | every f
 3. **In 2025 reactor owners paid far less for enrichment than the market asks now.** They paid an average of USD 108.70 per SWU [S83], all of it under long-term contracts [S168]. The spot price was USD 203 at the end of September 2026 [S29], and the price for new long-term contracts about USD 180 in October [S48] (section 3).
 4. **US uranium mining is recovering from almost nothing, and leans on one mill.** The country made 2.1 million pounds in 2025 [S70], 4.5% [a] of what reactor owners bought. White Mesa in Utah made 48% [a] of it, and when it paused in 2026 national output fell 78% in one quarter [S23]. The Energy Information Administration (EIA) says it is reviewing the data of its quarterly report, on which both of these last figures rest, for inconsistencies [S23] (section 4).
 5. **Between the mine and the enrichment plant stands a single US factory.** Metropolis, Illinois, is the only one that turns uranium into the gas that enrichment needs [S116], and its capacity is largely contracted through 2030 [S91]. Its owner is studying new capacity [S116]. The first date given for a full-size rival is 2030 to 2031 [S26] (section 6).
-6. **The federal money for new enrichment is a promise, and customers have begun to pay ahead of it.** The Department of Energy awarded USD 2.73 billion [a] in January 2026, nearly all of it to be paid over ten years as milestones are met [S120]. Four reactor developers have agreed to prepay Centrus, and a first sum from Meta, which wants the power, reached it in November [S34] (section 7).
-7. **Private rounds of fuel suppliers come to at least USD 169.2 million [a] in the twelve months.** That counts only rounds whose sum a company or a filing gives. It is a floor: FluxPoint, General Matter and Uranium Digital took money too, and the pages of theirs and of their investors cited here give no sum. Axios reported in March 2026 that General Matter was raising more (section 7).
+6. **The federal money for new enrichment is a promise, and the first money of fuel buyers has begun to arrive.** The Department of Energy awarded USD 2.73 billion [a] in January 2026, nearly all of it to be paid over ten years as milestones are met [S120]. Four reactor developers have agreed to prepay Centrus. A first sum came in November from Meta, which wants the power of one of them [S34] (section 7).
+7. **Private rounds of fuel suppliers come to at least USD 169.2 million [a] in the twelve months.** That counts only rounds whose sum a company or a filing gives. It is a floor: FluxPoint, General Matter and Uranium Digital took money too, but no sum stands on the pages of theirs and of their investors cited here. Axios reported in March 2026 that General Matter was raising more (section 7).
 
 ## 2. What the report covers
 
@@ -35,7 +35,7 @@ Out of scope: enrichment for defence, such as BWX Technologies' pilot plant [S17
 
 ### One MWh of nuclear power
 
-EIA puts the fuel cost of the large investor-owned utilities' nuclear plants at USD 6.64 per MWh in 2025. That is 28% [a] of their whole running cost of USD 23.89 [S43]. Owners that sell into open markets are not counted.
+EIA puts the fuel cost of the large investor-owned utilities' nuclear plants at USD 6.64 per MWh in 2025, 28% [a] of their whole running cost of USD 23.89 [S43]. Owners that sell into open markets are not counted.
 
 For the whole fleet, the ERW tables allow a rough split. The fuel loaded in 2025 held 40.9 million pounds of uranium, reactor owners bought 12.71 million SWU [T1, T2], and US reactors generated 785.3 million MWh [T4]. That is 0.052 pounds [a] and 0.016 SWU [a] for each MWh.
 
@@ -45,7 +45,7 @@ For the whole fleet, the ERW tables allow a rough split. The fuel loaded in 2025
 | Enrichment | USD 108.70 per SWU [S83]: USD 1.76 [a] | USD 180 per SWU [S48]: USD 2.91 [a] |
 | The two together | USD 4.80 [a] | USD 8.04 [a] |
 
-The difference, USD 3.24 [a] per MWh, equals 14% [a] of the running cost EIA reports. Four cautions: uranium burnt in a year was bought in earlier ones, so the first column is not what 2025's fuel cost. Loadings in 2025 were the lowest since 2003, where EIA's table starts [T2]. Conversion and fabrication are left out. The late uranium price is Cameco's average of two price reporters.
+The difference, USD 3.24 [a] per MWh, equals 14% [a] of the running cost EIA reports. Four cautions: uranium burnt in a year was bought in earlier ones, so the first column is not what 2025's fuel cost; loadings in 2025 were the lowest since 2003, where EIA's table starts [T2]; conversion and fabrication are left out; and the late uranium price is Cameco's average of two price reporters.
 
 The higher prices reach owners slowly: Centrus says its billed prices typically lag published ones by several years [S29].
 
@@ -77,7 +77,7 @@ At USD 180 per SWU, 6 million SWU would sell for USD 1.08 billion [a] a year, 22
 
 Centrus made a gross profit of USD 72.6 million on USD 229.8 million of enriched uranium sales in the first nine months of 2026, a margin of 32% [a], but a gross loss of USD 6.9 million in the third quarter alone [S29]. Russia's TENEX supplies well over half of the enriched uranium it expects to deliver through 2027 [S140].
 
-**No owner of a planned US plant says what one SWU will cost to make, or sell for.** The one study cited here works with USD 119 to 188 per SWU [S174], an assumption and not the cost of any plant. Centrus says only that it aims at a build cost per SWU about 35% lower by 2032 [S12].
+**No owner of a planned US plant says what one SWU will cost to make, or sell for.** The one study cited here works with USD 119 to 188 per SWU [S174], an assumption and not the cost of any plant.
 
 ## 4. Five series
 
@@ -155,11 +155,9 @@ Million pounds a year; chosen years to 2015, then every year. Source: T1; EIA wi
 |---|---|
 | 1949 | 0.36 |
 | 1960 | 35.28 |
-| 1970 | 25.81 |
 | 1980 | 43.70 |
 | 1990 | 8.89 |
 | 2000 | 3.98 |
-| 2005 | 2.69 |
 | 2010 | 4.23 |
 | 2015 | 3.34 |
 | 2016 | 2.92 |
@@ -184,7 +182,7 @@ By quarter, in pounds [S107] [S23]:
 
 **EIA's own warning belongs to every figure in this table, to White Mesa's 48% and to the 78% fall of the last quarter:** "We are reviewing the report's data for inconsistencies and will repost it when the review is complete" [S23]. The mill's owner counts 1.66 million pounds in the first nine months of 2026, and set the next ore run for the last quarter [S52].
 
-The other sites are far below their stated size. The five in situ plants operating at the end of 2025 could make 13.3 million pounds a year [S70]; all output outside White Mesa in 2025 was about 8% [a] of that. Part of the capacity exists on paper: Smith Ranch-Highland is listed as operating, at 5,500,000 pounds [S97], while Cameco says commercial production there has ceased [S98]. Two new mines began in April 2026: Burke Hollow in Texas [S105] and Shirley Basin in Wyoming [S27].
+The five in situ plants operating at the end of 2025 could make 13.3 million pounds a year [S70]; all output outside White Mesa in 2025 was about 8% [a] of that. Part of that is paper: Smith Ranch-Highland is listed as operating, at 5,500,000 pounds [S97], while Cameco says commercial production there has ceased [S98]. Two new mines began in April 2026: Burke Hollow in Texas [S105] and Shirley Basin in Wyoming [S27].
 
 ### 4.5 Commercial stocks and yearly loadings
 
@@ -223,9 +221,9 @@ Reactor owners bought 14.3 million SWU [a] a year on average from 2021 to 2025, 
 
 They sent 32.1 million pounds in 2025 [T2]. The plans show no growth, and within a year those for 2026 to 2033 were cut by 30.2 million pounds in all [S170]. They are no ceiling either: the far years fill up later, as 2034 did by 9.1 million pounds [S170].
 
-These are pounds and not SWU. In 2021 to 2025 owners bought between 0.36 [a] and 0.45 [a] SWU for each pound they sent. At those ratios the plans for 2028 would mean 13.0 [a] to 16.5 [a] million SWU, and those for 2035 11.2 [a] to 14.3 [a] million. It is a rough guide: a year's purchases and shipments are not the same fuel.
+In 2021 to 2025 owners bought between 0.36 [a] and 0.45 [a] SWU for each pound they sent. At those ratios the plans for 2028 would mean 13.0 [a] to 16.5 [a] million SWU, and those for 2035 11.2 [a] to 14.3 [a] million. It is a rough guide: a year's purchases and shipments are not the same fuel.
 
-New reactors could change all this. LIS Technologies, which wants to sell enrichment, quotes a market study in its prospectus: 11 million SWU in 2045 in a low case, about 39 million if US nuclear capacity roughly triples by 2050 [S113].
+New reactors could change this. LIS Technologies, which wants to sell enrichment, quotes a market study in its prospectus: 11 million SWU in 2045 in a low case, about 39 million if US nuclear capacity roughly triples by 2050 [S113].
 
 ### What is planned, by year
 
@@ -246,9 +244,9 @@ LIS Technologies plans about 0.5 million SWU around 2030 and about 3.0 million a
 
 **Europe is adding in those years.** Orano's 2.5 million SWU extension in France starts in 2028 and is complete in 2030 [S122]. Urenco has built a new centrifuge hall in the Netherlands and installed the first new machines in Germany [S75].
 
-**Stocks can bridge a gap in total, not for everyone.** The owners' enriched UF6 equals 1.2 years [a] of average loadings. Spread over a part of fuel as large as Russia's, it would last about 4.5 years [a] if it were run down to nothing. The stock belongs to many companies. Centrus tells investors it is not clear that US stocks are enough [S29].
+**Stocks can bridge a gap in total, not for everyone.** The owners' enriched UF6 equals 1.2 years [a] of average loadings. Spread over a part of fuel as large as Russia's, it would last about 4.5 years [a] if it were run down to nothing. The stock belongs to many companies, and Centrus says it is not clear that US stocks are enough [S29].
 
-**If all four plans are built, capacity passes today's need by the middle of the 2030s; whether it passes the need of that day is open.** At the lower figure each owner gives, Urenco, Centrus, Orano and Global Laser Enrichment come to 16.6 million SWU [a] a year, 1.2 times [a] the average bought; at the higher, 22.6 million [a], 1.6 times [a]. Both totals stand above what the owners' own plans for 2035 imply. Both also stand above the low case for 2045, and well below the high one [S113]. The lower total takes Orano's first 4 million and the 2 million at Paducah on which its owner Silex bases its sales estimate [S48]; the higher takes 6 million for each. Part of the output would be HALEU, and part may go abroad. The plans are of unequal weight:
+**If all four plans are built, capacity passes today's need by the middle of the 2030s; whether it passes the need of that day is open.** At the lower figure each owner gives, Urenco, Centrus, Orano and Global Laser Enrichment come to 16.6 million SWU [a] a year, 1.2 times [a] the average bought; at the higher, 22.6 million [a], 1.6 times [a]. Both totals stand above what the owners' plans for 2035 imply and above the low case for 2045, and well below the high one [S113]. The lower total takes Orano's first 4 million and the 2 million at Paducah on which its owner Silex bases its sales estimate [S48]; the higher takes 6 million for each. Part of the output would be HALEU, and part may go abroad. The plans are of unequal weight:
 
 - Urenco has a running plant, and has decided to build [S99].
 - Centrus calls 96 cascades a potential buildout that needs further investment [S11] [S12], on a lease that ends on 1 October 2027 [S29]. It held USD 2,236.1 million of cash on 30 September [S29].
@@ -275,7 +273,7 @@ The Bipartisan American Affordability and Jobs Act [S161] lets the building of a
 
 Foreign uranium was 93% [a] of deliveries in 2025, led by Canada (32%), Kazakhstan (28%) and Australia (15%) [S83]. The Department of Energy asked suppliers in September about 4 million pounds a year of US-origin uranium for national security, from as early as 2030 [S37]: a request for information, not an order.
 
-**HALEU.** The Department said in July that no US supplier sells it [S90], and the government has stopped paying for new output at the 16-machine cascade in Piketon [S13] [S96]. These reactor developers have signed for it. Part of it will come from abroad.
+**HALEU.** The Department said in July that no US supplier sells it [S90], and the government has stopped paying for new output at Piketon's 16 machines [S13] [S96]. These developers have signed for it, some of them abroad.
 
 | Buyer | What it has signed | Where its reactor stands |
 |---|---|---|
@@ -334,8 +332,8 @@ US reactor owners sent 32.1 million pounds of uranium to be enriched in 2025, th
 
 | Company | Status | Its place |
 |---|---|---|
-| Constellation Energy | Public (NASDAQ: CEG) | Largest US nuclear fleet, about 22 GW; buys some fuel from Russia [S134]; an investor in DISA [S7] and Fluxnium [S62] |
-| Oklo; X-energy | Public (NYSE: OKLO; NASDAQ: XE) | Reactor developers and HALEU buyers (section 5); X-energy also buys LEU, and had purchase commitments of USD 312.2 million, enrichment and other supplies together [S80] |
+| Constellation Energy | Public (NASDAQ: CEG) | Largest US nuclear fleet, about 22 GW; buys some fuel from Russia [S134]; invests in DISA [S7] and Fluxnium [S62] |
+| Oklo; X-energy | Public (NYSE: OKLO; NASDAQ: XE) | Reactor developers and HALEU buyers (section 5); X-energy has purchase commitments of USD 312.2 million, enrichment and other supplies together [S80] |
 | TerraPower | Private; Bill Gates, NVentures and HD Hyundai among its investors [S176] | Reactor developer and HALEU buyer; last fundraise USD 650 million, June 2025, before the twelve months [S176]. Korea Hydro & Nuclear Power joined in January 2026 through SK's earlier stake, not a new round [S183] |
 | Uranium Digital | Private | Trading platform for physical uranium, closed to persons in the United States [S149] |
 
@@ -416,7 +414,7 @@ On the Russian side a decree, extended through 2027, makes every shipment to Cen
 7. **27 October and 25 November.** The NRC put back the end of its review of Orano's plant to June 2027 [S164], then issued a draft environmental statement with a preliminary recommendation to license it [S19].
 8. **28 September.** General Matter applied for its Paducah licence, HALEU to follow in 2027 [S189]; the NRC estimated its review would end in April 2028 [S61].
 9. **9 September to 4 December.** Centrus raised about USD 500 million [S67]; its shares then lost 55% [a] of their price of the day before [S180] [S166].
-10. **30 September to 12 November.** Oklo signed two HALEU contracts with Centrus [S34] [S25], the first backed by Meta's money; X-energy, Radiant and Antares had signed theirs since August [S29].
+10. **30 September to 12 November.** Oklo signed two HALEU contracts with Centrus [S34] [S25], the first backed by Meta's money; X-energy, Radiant and Antares had signed before [S29].
 11. **17 March.** The US Export-Import Bank issued letters of interest for up to USD 4.2 billion of financing for General Matter's sales to Japan and South Korea [S182].
 12. **5 November.** Centrus's quarterly report showed orders of USD 7.0 billion, USD 6.2 billion of them for enriched uranium, and a Piketon lease that ends on 1 October 2027 [S29].
 13. **20 November.** EIA reported that US uranium output fell 78% in the third quarter, with White Mesa not processing, and that it is reviewing the data [S23].
