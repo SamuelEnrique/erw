@@ -476,6 +476,7 @@ generation_mix_hourly_profile,CAISO; EIA,"the source registry and the tables its
 generation_mix_records,CAISO; EIA,"the source registry and the tables its header derives it from: caiso_fuel_supply, caiso_fuel_supply_history, carbon_intensity_hourly"
 generation_outages_hourly,CAISO; SPP,the source registry
 generator_pipeline_by_grid,EIA,"the source registry and the tables its header derives it from: eia860m_operating_generators, eia860m_planned_generators"
+geothermal_additions_annual,EIA,"the source registry and the tables its header derives it from: eia860m_operating_generators, eia860m_retired_generators_all"
 gfz_kp_index_3h,GFZ Helmholtz Centre for Geosciences (Potsdam),the source registry
 grenada_cso_electricity_annual,Central Statistical Office of Grenada (CSO),the source registry
 grid_all_alerts,CAISO; ERCOT; U.S. Department of Energy (DOE),"the source registry and the tables its header derives it from: caiso_grid_emergencies, doe_oe417_events, ercot_grid_notices"

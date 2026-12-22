@@ -1,0 +1,166 @@
+# The codebook's metadata of table geothermal_additions_annual (warehouse/codebook/build_variables.py; chain 630).
+# Read fields are rewritten from the table by the script; written fields (row, time, vintage_rule,
+# label, unit, missing_meaning, source_name, documented_by, particular) are kept. Shared column names
+# are defined in _shared.yaml.
+table: geothermal_additions_annual
+family: ''
+shape: series
+row: 'The US geothermal generating units that started in one year: their capacity, or their number.'
+time: 'ts_utc is 1 January of the year at 00:00:00Z (freq P1Y): the year the units started.'
+vintage_rule: Rewritten whole by each run (write_snapshot). vintage is the month of EIA's list.
+keys:
+- entity
+- variable
+- ts_utc
+license: public
+tier: derived
+interval: P1Y
+source:
+- name: erw:geothermal_additions_annual ERW derived table (docs/methods/geothermal_additions_annual.md)
+  url: https://github.com/SamuelEnrique/erw/blob/main/docs/methods/geothermal_additions_annual.md
+- name: eia:860m U.S. Energy Information Administration, Preliminary Monthly Electric Generator Inventory (Form EIA-860M),
+    list of 2026-10; retired units from the list of 2026-08
+  url: https://www.eia.gov/electricity/data/eia860m/
+cite: EIA. Via the Energy Research Warehouse (ERW), table `geothermal_additions_annual`.
+method: docs/methods/geothermal_additions_annual.md
+header_title: geothermal generating units started in the United States, by year (session 31022)
+header_shape: 'Shape: series (docs/datastandard.md v0). entity geothermal_additions:US; ts_utc is the year''s first day. added_mw:
+  nameplate MW of the units whose first year of operation is that year, on EIA''s lists of operating and of retired generators
+  together; units: how many.'
+read:
+  date: '2026-12-22'
+  rows: 50
+  key_duplicates: 0
+columns:
+- name: entity
+  shared: true
+  type: text
+  values:
+    list:
+      geothermal_additions:US: 50
+  missing_cells: 0
+  particular: geothermal_additions:US on every row
+- name: variable
+  shared: true
+  type: text
+  values:
+    see: variables
+  missing_cells: 0
+- name: ts_utc
+  shared: true
+  type: utc time
+  values:
+    list:
+      '2001-01-01T00:00:00Z': 2
+      '2002-01-01T00:00:00Z': 2
+      '2003-01-01T00:00:00Z': 2
+      '2004-01-01T00:00:00Z': 2
+      '2005-01-01T00:00:00Z': 2
+      '2006-01-01T00:00:00Z': 2
+      '2007-01-01T00:00:00Z': 2
+      '2008-01-01T00:00:00Z': 2
+      '2009-01-01T00:00:00Z': 2
+      '2010-01-01T00:00:00Z': 2
+      '2011-01-01T00:00:00Z': 2
+      '2012-01-01T00:00:00Z': 2
+      '2013-01-01T00:00:00Z': 2
+      '2014-01-01T00:00:00Z': 2
+      '2015-01-01T00:00:00Z': 2
+      '2016-01-01T00:00:00Z': 2
+      '2017-01-01T00:00:00Z': 2
+      '2018-01-01T00:00:00Z': 2
+      '2019-01-01T00:00:00Z': 2
+      '2020-01-01T00:00:00Z': 2
+      '2021-01-01T00:00:00Z': 2
+      '2022-01-01T00:00:00Z': 2
+      '2023-01-01T00:00:00Z': 2
+      '2024-01-01T00:00:00Z': 2
+      '2025-01-01T00:00:00Z': 2
+  missing_cells: 0
+- name: value
+  shared: true
+  type: number
+  values:
+    distinct: 32
+    lowest: 0.0
+    highest: 209.8
+  missing_cells: 0
+- name: unit
+  shared: true
+  type: text
+  values:
+    list:
+      MW: 25
+      count: 25
+  missing_cells: 0
+- name: freq
+  shared: true
+  type: text
+  values:
+    list:
+      P1Y: 50
+  missing_cells: 0
+- name: geo
+  shared: true
+  type: text
+  values:
+    list:
+      US: 50
+  missing_cells: 0
+- name: market
+  shared: true
+  type: empty
+  values:
+    note: no cell holds a value
+  missing_cells: 50
+  particular: 'Not filled: no cell holds a value'
+- name: node
+  shared: true
+  type: empty
+  values:
+    note: no cell holds a value
+  missing_cells: 50
+  particular: 'Not filled: no cell holds a value'
+- name: source
+  shared: true
+  type: text
+  values:
+    list:
+      erw:geothermal_additions_annual: 50
+  missing_cells: 0
+- name: source_url
+  shared: true
+  type: text
+  values:
+    list:
+      https://github.com/SamuelEnrique/erw/blob/main/docs/methods/geothermal_additions_annual.md: 50
+  missing_cells: 0
+- name: retrieved_at
+  shared: true
+  type: utc time
+  values:
+    list:
+      '2026-11-25T15:07:17Z': 50
+  missing_cells: 0
+- name: vintage
+  shared: true
+  type: text
+  values:
+    list:
+      2026-10: 50
+  missing_cells: 0
+  particular: The month of EIA's list of operating generators
+variables:
+- name: added_mw
+  label: Nameplate capacity of the geothermal units that started in the year, units since retired included, MW
+  unit: MW
+  rows: 25
+  first: '2001-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: units
+  label: How many units that is
+  unit: count
+  rows: 25
+  first: '2001-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+second_look: null

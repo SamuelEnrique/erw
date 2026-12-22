@@ -198,6 +198,7 @@ full:
   - '^caiso_curtailment_causes_monthly$'
   - '^census_wood_pellet_exports_monthly$'
   - '^us_lng_capacity_annual$'
+  - '^geothermal_additions_annual$'  # session 30024 (chain 975, row C975-9): 50 rows
   - '^crude_price_gap_monthly$'
   - '^epa_rin_prices_weekly$'
   # session 3984 (chain 279, docs/state/data_requests_ask.md rows 1 and 2): the forecast tool's parameters (768 rows: EIA's

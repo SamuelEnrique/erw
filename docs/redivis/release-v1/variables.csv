@@ -6516,6 +6516,8 @@ generator_pipeline_by_grid,slipped_count,series variable,count
 generator_pipeline_by_grid,slipped_mw,series variable,MW
 generator_pipeline_by_grid,status_moved_count,series variable,count
 generator_pipeline_by_grid,status_moved_mw,series variable,MW
+geothermal_additions_annual,added_mw,series variable,MW
+geothermal_additions_annual,units,series variable,count
 gfz_kp_index_3h,kp,series variable,index
 grid_all_alerts,event_id,column,
 grid_all_alerts,event_date,column,

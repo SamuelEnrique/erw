@@ -168,6 +168,7 @@ SECTOR_RULES = [
     (r"^us_lng_capacity_annual$", "gas"),  # session 30023 (chain 975): US LNG export capacity at each year's end (derived)
     (r"^crude_price_gap_monthly$", "oil"),  # session 30023 (chain 975): Brent over WTI, a month (derived)
     (r"^epa_rin_prices_weekly$", "products;carbon"),  # session 30023 (chain 975): EPA's weekly RIN prices and volumes by D code
+    (r"^geothermal_additions_annual$", "power"),  # session 30024 (chain 975): US geothermal units by the year they started (derived)
     (r"^iso_queue_snapshot_summary$", "power"),  # session 2953: the ISO queues summarized from their own snapshots (derived)
     (r"^nuclear_fleet_status$", "power"),  # session 2955: the reactor fleet by reactor and year, and by grid (derived)
     (r"^gas_balance_weekly$", "gas"),  # session 2956: weekly gas storage by region and the monthly U.S. gas balance (derived)
