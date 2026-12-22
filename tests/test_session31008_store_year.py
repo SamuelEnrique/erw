@@ -780,6 +780,14 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
                     self.assertIn(w, got)
         self.assertIsNone(SR.unlisted(None, "Yellow Cake", {"OTHER": "OTH on NYSE, SEC list of tickers 20261221"}, lambda n: {n.upper()}, "a fund listed on AIM"))
 
+    def test_one_form_for_the_money(self):
+        import run as R
+        for old, new in (("2,970,672,573 USD", "2.971 billion USD"), ("400.0 million USD", "400 million USD"), ("up to 191,000,000 USD", "up to 191 million USD"), ("499,000 USD", "499,000 USD"),
+                         ("3,013,128 USD", "3.013 million USD"), ("1.28 billion USD", "1.28 billion USD"), ("1,461 million GBP", "1,461 million GBP"), ("53.07 million USD", "53.07 million USD"),
+                         ("10,000,000 at closing and 50,000,000 within three years USD", "10 million at closing and 50 million within three years USD"), ("USD 2.00 per share", "USD 2.00 per share")):
+            self.assertEqual(R.one_amount_form(old), new)
+        self.assertEqual(R.one_amount_form({"missing": "not disclosed"}), {"missing": "not disclosed"})
+
     def test_a_namesake_and_an_owner_told_once(self):
         no = lambda *_: None      # noqa: E731
         row = {"role": "Montana power company", "status": "Subsidiary", "owner": "Berkshire Hathaway Energy Company", "owner_as": "", "ids": {}, "cell": {}, "round": "", "ticker": "", "as_of": ""}

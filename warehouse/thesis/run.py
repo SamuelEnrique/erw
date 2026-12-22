@@ -4719,6 +4719,22 @@ def usd_amounts(text):
     return out
 
 
+def one_amount_form(amount):
+    """Chain 975 (both renewable gas readers of try 5: "2,970,672,573 USD" beside "400.0 million USD", "one format, please"): a Capital
+    amount of a million dollars or more is told in millions or billions, to four figures; a smaller one, and any other text, stays."""
+    if not isinstance(amount, str):
+        return amount
+
+    def word(m):
+        n = int(m.group(0).replace(",", ""))
+        if n < 1_000_000:
+            return m.group(0)
+        size, unit = (n / 1e9, "billion") if n >= 1_000_000_000 else (n / 1e6, "million")
+        return f"{float(f'{size:.4g}'):,.10g} {unit}"
+    out = re.sub(r"(?<![\d,.])\d{1,3}(?:,\d{3}){2,}(?![\d,.]*\d)(?! ?(?:million|billion))", word, amount)
+    return re.sub(r"(?<![\d,.])(\d[\d,]*\.\d*?)0+(?= (?:million|billion)\b)", lambda m: m.group(1).rstrip("."), out)
+
+
 def long_span_lead(said, s, log, where):
     """Chain 825 (the laptop's row FV2: "549,988 MW in 2025, up from 8,749 MW in 1997, a rise of 6,186%" led a report on
     software): a Fact's first sentence that sets a percent against a year more than ten years before is not the lead; the
@@ -6504,6 +6520,8 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     for a_ in policy.get("actions") or []:      # chain 930 (C55): a held grid's figure is in no Policy title either
         if isinstance(a_.get("title"), str):
             a_["title"] = held_figure_out_of_title(a_["title"], a_.get("url") or "", log)
+    if getattr(r, "store_rows", None):
+        rounds = [dict(x, amount=one_amount_form(x["amount"])) for x in rounds]
     report = {"version": REPORT_VERSION, "niche": niche, "stage": stage, "geography": geography, "built": ip.utc_iso(dt.datetime.now(dt.timezone.utc)),
               "sources": [], "scope": scope, "trends": trends,
               "landscape": {"fact": {"text": "", "sources": []}, "rule": "", "companies": []}, "funnel": {"stages": [], "companies": []}, "pipeline": {"companies": []},

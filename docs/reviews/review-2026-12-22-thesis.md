@@ -2,14 +2,14 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-**Where it stands at 03:10 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
-of them four or five times. No niche has reached the bar of 8 and 8. The best is uranium (6 and 7). Crude exports had 7 and 6.5 on its second try and 6 and 5 on its latest.
+**Where it stands at 03:14 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
+of them four or five times. No niche has reached the bar of 8 and 8. The best is renewable gas (7 and 7). Crude exports had 7 and 6.5 on its second try and 6 and 5 on its latest.
 Uranium, queue withdrawals and time to connect have used their five tries without reaching the bar. One reader in two said
-"show it", narrowly, of uranium's last two tries and of time to connect's last; one said it of renewable gas try 5, whose second
-reader is still at work. The scores have stood near 6 since the third try: each round mends what the last readers named, and new readers name
+"show it", narrowly, of uranium's last two tries and of time to connect's last; both readers said it of renewable
+gas try 5 (7 and 7), the first niche where both would show it; it has one try left. The scores have stood near 6 since the third try: each round mends what the last readers named, and new readers name
 other gaps. This page changes as each part finishes.
 
-**What 89 readings say, in one line:** the rows are nearly all right, and no reader found a storage title or a
+**What 90 readings say, in one line:** the rows are nearly all right, and no reader found a storage title or a
 market-report seller. But the page a report cites often holds a bigger fact than the one the report took. Three examples:
 
 - LNG: the report gave a claim capped at USD 170 million. The same filing holds BP's, of USD 3.7 billion to over 6 billion.
@@ -66,7 +66,7 @@ that count each niche may have five.
 | Uranium and enrichment | 7 and 7 | 6 and 7 | 5, the last | Output of 2026 read as a fall, though nine months already passed the whole of 2025; owners' stocks of enriched uranium called "not known", though the cited page gives them; Centrus's plan of 7 December missing |
 | LNG export terminals | 6 and 7 | 6 and 6 | 4 | Facts on pages it already cites are left out. Its store is being mended for the last try |
 | Geothermal | 6 and 6 | 5 and 5 | 1 | Its store is being mended: Fervo's costs and contracts, four private rounds |
-| Renewable gas for transport | 6 and 6 | 7, second reader at work | 4 | The credit surplus of 2026 left as "not known", though the report's own monthly figures give it; one plant sale without its seller; two prices of the same credit with no word on whose each is |
+| Renewable gas for transport | 6 and 6 | 7 and 7 | 4 | The credit surplus of 2026 left as "not known", though the report's own monthly figures give it; one plant sale without its seller; two prices of the same credit with no word on whose each is |
 | Time to connect to the grid | 6 and 6 | 6 and 7 | 5, the last | The projects behind each median came from other regions a year before, and the trends did not say so (mended in code since); GridUnity's row lacks money its own cited page gives (being mended) |
 | EV fast charging | 5 and 5 | 6 and 5.5 | 4 | The money section led with a USD 130 million facility known only from its borrower, above LS Power's offer for the whole of EVgo; two wrong latest rounds (Francis Energy, Terawatt); no use rate for the whole country: see the question below |
 | Curtailment, California | 5 and 5 | 5 and 6 | 4 | SunZia's new wind, and what the state's largest buyer signed, missing; now found, and with the second reader |
