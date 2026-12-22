@@ -25,7 +25,7 @@ I found no false number in what I checked. The score is held down by what the re
 **1. A uranium report with no current uranium price, and no conversion price at all.** (Should be mended; the one a partner sees first.)
 - Words: "The price US reactor owners pay for uranium reached a new high", "USD 58.46 per pound"; and in the scope, "with the prices reactor owners pay for each step".
 - Wrong: 58.46 is the only uranium price per pound in the report, and it is an average of deliveries mostly under old contracts. A reader leaves thinking uranium costs about USD 58.
-- True: Cameco's price page, which the report cites as S12, gives USD 89.78 spot and USD 98.50 long-term for 30 November 2026. The long-term figure is above the USD 95 of 2007 and 2008, the earlier peak I saw on that page. EIA's page (S51) splits the 2025 average into USD 76.01 for spot purchases and USD 55.91 for long-term contracts, with USD 70.46 on contracts signed in 2025. Cameco's third quarter report (S31, also cited) gives North American conversion at USD 62.00 spot and USD 54.00 long-term per kgU on 30 September 2026.
+- True: Cameco's price page, which the report cites as S12, gives USD 89.78 spot and USD 98.50 long-term for 30 November 2026. The long-term figure is the highest month in that page's whole table (from 1988; the 2007 and 2008 peak was USD 95). That is the real record of the year and the report does not mention it. EIA's page (S51) splits the 2025 average into USD 76.01 for spot purchases and USD 55.91 for long-term contracts, with USD 70.46 on contracts signed in 2025. Cameco's third quarter report (S31, also cited) gives North American conversion at USD 62.00 spot and USD 54.00 long-term per kgU on 30 September 2026.
 - "New high" is also in nominal dollars and the report does not say so. The 2011 value in its own list, USD 55.64, would be well above 58.46 in today's money.
 - At fault: writer (figures were on pages it read); checks (a scope that promises a price for each step should be tested against the body).
 
@@ -93,7 +93,7 @@ I found no false number in what I checked. The score is held down by what the re
 | DISA Uranium, 105 million, 19 August | Right (release) |
 | Antares, Series C, 470 million | Right (USD 370 million equity, USD 100 million debt; the split is not given) |
 | Centrus, 900 million federal order | Right (energy.gov and Centrus release) |
-| Centrus, 15.0 million option, 30 June | Could not verify the figure in the part of the filing I read |
+| Centrus, 15.0 million option, 30 June | Right (June quarterly report: fixed price of 15.0 million for three months of upkeep and storage) |
 | DISA Technologies, 33 million, Galvanize | Right (release) |
 | X-energy, IPO, 1.02 billion computed | Right as computed; whether the underwriters' option was used is not said and I could not verify it |
 | Global Laser Enrichment, up to 98.9 million, Kentucky | Right (company release; it depends on investment and jobs) |
@@ -113,7 +113,7 @@ I found no false number in what I checked. The score is held down by what the re
 | Global Laser Enrichment | Right (51% and 49%, option for 26% confirmed in the Silex slides) |
 | General Matter | Status right; license wording misleading (fault 4); round thinly sourced |
 | ConverDyn | Right (General Atomics and Solstice; shut 2017 to 2023) |
-| Solstice Advanced Materials | Status right; the 2.6 billion backlog not opened (July's update said over 2 billion) |
+| Solstice Advanced Materials | Status right; nuclear sales of 66 million, up 4%, confirmed; the 2.6 billion of orders could not verify (July's update said over 2 billion) |
 | Cameco | Right (NYSE: CCJ) |
 | Energy Fuels | Right (NYSE American: UUUU) |
 | Uranium Energy Corp | Right (NYSE American: UEC); its conversion plant is at an early stage, with several possible sites, not said |

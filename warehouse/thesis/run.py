@@ -1837,7 +1837,7 @@ def lead_of_rows(rounds, log):
     reduced = [x for x in dated if x not in public and payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}") and re.search(r"\b(?:reduced|cut)\b", str(x["kind"]), re.I)]
     most_ = lambda rows: max((max(usd_amounts(x["amount"]) or [0]) for x in rows), default=0)      # noqa: E731
     cut_ = of(reduced, "public commitment, which was cut in the year,") if reduced and most_(reduced) > 2 * most_(public) else None      # both EV readers: a guarantee of USD 750 million under a lead of USD 150 million
-    said = [y for y in (of(private, "private round"), cut_ or of(public, "public award or loan") or of([x for x in waits if payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}")], "public commitment, with no money received yet,"), of(other, "other deal" if private or public else "deal")) if y]
+    said = [y for y in (of(private, "equity round" if private and all(shares_(x) for x in private) else "private round"), cut_ or of(public, "public award or loan") or of([x for x in waits if payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}")], "public commitment, with no money received yet,"), of(other, "other deal" if private or public else "deal")) if y]
     if not said:
         return None
     ids = list(dict.fromkeys(i for _, x in said for i in x["sources"][:2]))
