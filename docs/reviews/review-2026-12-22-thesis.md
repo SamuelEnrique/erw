@@ -2,11 +2,13 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-**Where it stands at 02:23 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
-of them several times. No niche has reached the bar of 8 and 8. The best are crude exports (7 and 6.5) and uranium (6 and 7). One
-reader of uranium was the first to say "show it", narrowly; the other did not. This page changes as each part finishes.
+**Where it stands at 02:43 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
+of them four or five times. No niche has reached the bar of 8 and 8. The best are uranium (6 and 7) and crude exports (7 and 6.5).
+Uranium has used its five tries without reaching the bar. In each of its last two, one reader said "show it", narrowly, and the
+other did not. The scores have stood near 6 since the third try: each round mends what the last readers named, and new readers name
+other gaps. This page changes as each part finishes.
 
-**What fifty readings say, in one line:** the rows are nearly all right, and no reader found a storage title or a
+**What 84 readings say, in one line:** the rows are nearly all right, and no reader found a storage title or a
 market-report seller. But the page a report cites often holds a bigger fact than the one the report took. Three examples:
 
 - LNG: the report gave a claim capped at USD 170 million. The same filing holds BP's, of USD 3.7 billion to over 6 billion.
@@ -55,18 +57,18 @@ that count each niche may have five.
 
 | Niche | Before | Now | Tries | What holds it down |
 |---|---|---|---|---|
-| Uranium and enrichment | 7 and 7 | 6 and 7 (6.5 and 7 the try before) | 4 | The tool dropped the order that waived the new Russia duties, so the law read as in force. That is mended. General Matter's round is only a label on an investor's page; the price of enrichment was not drawn, and now is |
-| LNG export terminals | 6 and 7 | 6 and 6 | 3 | The year's list began in July (my fault, mended); whole bond offerings shown as one part; the EU's ban on Russian LNG missing |
+| Uranium and enrichment | 7 and 7 | 6 and 7 | 5, the last | Output of 2026 read as a fall, though nine months already passed the whole of 2025; owners' stocks of enriched uranium called "not known", though the cited page gives them; Centrus's plan of 7 December missing |
+| LNG export terminals | 6 and 7 | 6 and 6 | 4 | Facts on pages it already cites are left out. Its store is being mended for the last try |
 | Geothermal | 6 and 6 | 5 and 5 | 1 | Its store is being mended: Fervo's costs and contracts, four private rounds |
 | Renewable gas for transport | 6 and 6 | 6 and 6 | 3 | A fall in the credit's price read from one week against one, while the quarter rose; imports counted as made in the US; two deals missing |
-| Time to connect to the grid | 6 and 6 | 6 and 5 | 3 | A section of the December law on faster use of existing lines is missing; the law's section on connection is told four to six times; which grids stand behind the wait is not said |
-| EV fast charging | 5 and 5 | 6.5 and 6 | 3 | No use rate or price for the whole country. Paren's free report has both: see the question below |
-| Curtailment, California | 5 and 5 | 6 and 5.5 | 3 | The first open question was false: it says no cause is known for November's rise, and the cited page gives it (full lines). A chart of the causes is now built |
-| Projects that leave the queue | refused | 6 and 6 | 3 | The first half's 245 GW of withdrawals told without its cause; a chart of a flat, noisy line; no chart of yearly withdrawals |
-| Wood pellets | refused | 6 and 6 | 3 | A price per short ton set against contracts per metric ton (mended in the tool); three buyers' contracts of 2018 never tested against Enviva's bankruptcy |
+| Time to connect to the grid | 6 and 6 | 6 and 6 | 4 | Which grids stand behind the wait is not said; companies named in the text have no row. Being mended for the last try |
+| EV fast charging | 5 and 5 | 6 and 5.5 | 4 | The money section led with a USD 130 million facility known only from its borrower, above LS Power's offer for the whole of EVgo; two wrong latest rounds (Francis Energy, Terawatt); no use rate for the whole country: see the question below |
+| Curtailment, California | 5 and 5 | 5 and 6 | 4 | SunZia's new wind, and what the state's largest buyer signed, missing; now found, and with the second reader |
+| Projects that leave the queue | refused | 6 and 6 | 4 | Why projects leave is told without counts by reason; the first half of 2026 told thinly. New cells are with the second reader |
+| Wood pellets | refused | 6 and 6 | 4 | TTEP's price called "not disclosed", though a cited page gives it in shares; the Tees station's contract to 2038 missing; three buyers described from 2023 |
 | US crude oil exports (new) | none | 7 and 6.5 | 2 | Who stands behind the port projects; the gap between Brent and US crude, now a chart |
 | Home solar after the tax credit (new) | none | 6 and 5 | 3 | Base Power stood as "no round found" although a page the report cites names its Series C, and it is one of the sector's largest raises; a headline on one month (both mended in the tool); no permitted source shows the share of leases |
-| Renewable diesel and biodiesel (new) | none | 6 and 6 | 3 | Credits made to November were never set beside what the year requires, though both figures were in the report; imports of biodiesel missing; deal terms dropped. The third report was never read: a chart moved under its text |
+| Renewable diesel and biodiesel (new) | none | 6 and 6 | 4 | The money section led with USD 10 million of notes above a USD 34 million federal loan (mended in code); LanzaJet's February round called "not disclosed", though the cited page gives USD 47 million |
 
 ## The three new niches, and why
 
@@ -79,7 +81,7 @@ Each was taken from the news of the last twelve months, and each has current pub
 - **Renewable diesel and biodiesel made in the US.** New federal fuel volumes, the small refinery decisions and the rules of
   the 45Z credit all changed its economics this year.
 
-## What the store holds (02:23 UTC, 22 December)
+## What the store holds (02:43 UTC, 22 December)
 
 A cell counts only when a second reader opened its page and marked it right.
 

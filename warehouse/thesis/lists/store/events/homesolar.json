@@ -418,7 +418,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar_v12",
+      "by": "second reader, homesolar_v13",
       "day": "2026-12-22"
      }
     }
@@ -430,7 +430,7 @@
    "read": "2026-12-22",
    "said": "The July 4, 2026, begin-construction deadline has passed, locking in a safe-harbored pipeline ... Projects that missed the begin construction deadline now face a December 31, 2027, placed-in-service cliff. ... lower customer urgency after the expiration of the 25D tax credit. ... Continued third-party-ownership (TPO) eligibility for the ITC through 2030 supports the recovery. The TPO market is expanding as new OEMs, installers and traditional financiers launch or expand TPO products and prepaid leases gain market share (7% in 2026, 28% by 2028). There is also shared confidence among leading financiers that safe-harbor capacity will be able to safely meet demand through 2030.",
    "checked": {
-    "by": "second reader, homesolar_v12",
+    "by": "second reader, homesolar_v13",
     "day": "2026-12-22"
    },
    "state": {
@@ -782,7 +782,7 @@
   },
   {
    "date": "2026-11-04",
-   "what": "Sunrun added 22,957 subscribers in the third quarter of 2026, up from 17,665 in the first and 19,793 in the second, yet 24 percent fewer than a year before, and installed 204 MW of solar, 15 percent less. Its cost of project capital was 8.4 percent, against 7.3 percent, and the net value it put on each new subscriber fell 28 percent to USD 9,462.",
+   "what": "Sunrun added 22,957 subscribers in the third quarter of 2026, 24 percent fewer than a year before, and installed 204 MW of solar, 15 percent less. Its own direct business grew: installations there rose 9 percent on the year, and 75 percent of its new customers took a battery, the highest share yet. Its cost of project capital went from 7.3 percent a year before to 6.3 percent in the first quarter of 2026 and 8.4 percent in the third. The net value it put on each new subscriber fell 28 percent to USD 9,462, while the part of that value it gets at the start, after its costs, rose from USD 3,522 to USD 3,718.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "Sunrun",
@@ -792,13 +792,13 @@
      "title": "Sunrun third quarter 2026 results",
      "page_age": "",
      "passages": [
-      "Subscriber Additions were 22,957, a 24% decrease compared to the third quarter of 2025. ... Solar Capacity Installed was 204 megawatts in the third quarter of 2026, a 15% decrease from the third quarter of 2025. ... Subscriber Value figures for the third quarter of 2026 reflect an 8.4% discount rate based on observed project-level capital costs, compared to 7.3% in the prior year period. ... Net Subscriber Value was $9,462 in the third quarter of 2026, a 28% decrease compared to $13,205 in the third quarter of 2025. ... Subscriber Additions (included within Customer Additions) 30,104 25,475 17,665 19,793 22,957"
+      "Sunrun has returned its direct business to growth, with installations increasing 9% year-over-year. ... We hit a 75% attachment rate of storage assets, the highest in our history. ... Subscriber Additions were 22,957, a 24% decrease compared to the third quarter of 2025. ... Solar Capacity Installed was 204 megawatts in the third quarter of 2026, a 15% decrease ... Net Subscriber Value was $9,462 in the third quarter of 2026, a 28% decrease ... Discount rate (observed project-level capital costs) 7.3 % 7.1 % 6.3 % 7.3 % 8.4 % ... Upfront Net Subscriber Value $3,522 $2,692 $5,136 $2,016 $3,718"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar_v10",
+      "by": "second reader, homesolar_v13",
       "day": "2026-12-22"
      }
     }
@@ -808,9 +808,9 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "Subscriber Additions were 22,957, a 24% decrease compared to the third quarter of 2025. ... Solar Capacity Installed was 204 megawatts in the third quarter of 2026, a 15% decrease from the third quarter of 2025. ... Subscriber Value figures for the third quarter of 2026 reflect an 8.4% discount rate based on observed project-level capital costs, compared to 7.3% in the prior year period. ... Net Subscriber Value was $9,462 in the third quarter of 2026, a 28% decrease compared to $13,205 in the third quarter of 2025. ... Subscriber Additions (included within Customer Additions) 30,104 25,475 17,665 19,793 22,957",
+   "said": "Sunrun has returned its direct business to growth, with installations increasing 9% year-over-year. ... We hit a 75% attachment rate of storage assets, the highest in our history. ... Subscriber Additions were 22,957, a 24% decrease compared to the third quarter of 2025. ... Solar Capacity Installed was 204 megawatts in the third quarter of 2026, a 15% decrease ... Net Subscriber Value was $9,462 in the third quarter of 2026, a 28% decrease ... Discount rate (observed project-level capital costs) 7.3 % 7.1 % 6.3 % 7.3 % 8.4 % ... Upfront Net Subscriber Value $3,522 $2,692 $5,136 $2,016 $3,718",
    "checked": {
-    "by": "second reader, homesolar_v10",
+    "by": "second reader, homesolar_v13",
     "day": "2026-12-22"
    },
    "state": {
@@ -824,7 +824,7 @@
     "publisher": "Sunrun",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v10",
+     "by": "second reader, homesolar_v13",
      "day": "2026-12-22"
     }
    }
@@ -1566,7 +1566,7 @@
   },
   {
    "date": "2026-08-04",
-   "what": "Sunrun priced USD 267 million of notes backed by the leases and power agreements of 37,595 home systems, at 6.28 percent interest and a yield of 6.33 percent. The notes equal 74.2 percent of the value Sunrun puts on those payments, discounted at 7.5 percent a year.",
+   "what": "Sunrun priced USD 267 million of notes that refinance an older pool of 37,595 home systems, at 6.28 percent interest and a yield of 6.33 percent. The notes equal 74.2 percent of the value Sunrun puts on the payments from those leases and power agreements, discounted at 7.5 percent a year.",
    "kind": "private round or project finance",
    "rank": 1,
    "parties": "Sunrun; BofA Securities",
@@ -1576,13 +1576,13 @@
      "title": "Sunrun Prices $267 Million Securitization of Residential Solar and Storage Assets",
      "page_age": "",
      "passages": [
-      "SAN FRANCISCO, Aug. 04, 2026 ... The $267 million Class A Notes were marketed in a public asset backed securitization. The Class A Notes were priced with a coupon of 6.28%. The pricing of the Class A Notes reflects a spread of 200 basis points and a 6.33% yield. The initial balance of the Class A Notes represents a 74.2% advance rate on ADSAB (present value using a 7.5% discount rate). ... The notes are backed by a diversified portfolio of 37,595 systems"
+      "SAN FRANCISCO, Aug. 04, 2026 ... This $267 million public securitization involves refinancing a seasoned portfolio of residential solar assets. ... The Class A Notes were priced with a coupon of 6.28%. The pricing of the Class A Notes reflects a spread of 200 basis points and a 6.33% yield. The initial balance of the Class A Notes represents a 74.2% advance rate on ADSAB (present value using a 7.5% discount rate). ... The notes are backed by a diversified portfolio of 37,595 systems"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar_v10",
+      "by": "second reader, homesolar_v13",
       "day": "2026-12-22"
      }
     }
@@ -1592,9 +1592,9 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "SAN FRANCISCO, Aug. 04, 2026 ... The $267 million Class A Notes were marketed in a public asset backed securitization. The Class A Notes were priced with a coupon of 6.28%. The pricing of the Class A Notes reflects a spread of 200 basis points and a 6.33% yield. The initial balance of the Class A Notes represents a 74.2% advance rate on ADSAB (present value using a 7.5% discount rate). ... The notes are backed by a diversified portfolio of 37,595 systems",
+   "said": "SAN FRANCISCO, Aug. 04, 2026 ... This $267 million public securitization involves refinancing a seasoned portfolio of residential solar assets. ... The Class A Notes were priced with a coupon of 6.28%. The pricing of the Class A Notes reflects a spread of 200 basis points and a 6.33% yield. The initial balance of the Class A Notes represents a 74.2% advance rate on ADSAB (present value using a 7.5% discount rate). ... The notes are backed by a diversified portfolio of 37,595 systems",
    "checked": {
-    "by": "second reader, homesolar_v10",
+    "by": "second reader, homesolar_v13",
     "day": "2026-12-22"
    },
    "state": {
@@ -1608,7 +1608,56 @@
     "publisher": "Sunrun",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v10",
+     "by": "second reader, homesolar_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-08-03",
+   "what": "Base Power, which puts batteries on homes and sells them electricity, raised USD 1 billion in a Series D at a valuation of USD 13 billion after the money. Ribbit, Addition, Valor and JPMorganChase's Strategic Investment Group led it.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Base Power; Ribbit Capital; Addition; Valor Equity Partners; JPMorganChase",
+   "sources": [
+    {
+     "url": "https://jobs.a16z.com/company/base-power",
+     "title": "Base Power",
+     "page_age": "",
+     "passages": [
+      "3 Aug 2026 Series D Raised $1B Valuation $13B post-money Led by Ribbit, Addition, Valor, and JPMorganChase's Strategic Investment Group; a16z participated. Other investors included Altimeter, D1, Sands, Coatue, Layer Global, Energy Impact Partners, Thrive, Lightspeed, Trust Ventures, and CapitalG."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "3 Aug 2026 Series D Raised $1B Valuation $13B post-money Led by Ribbit, Addition, Valor, and JPMorganChase's Strategic Investment Group; a16z participated. Other investors included Altimeter, D1, Sands, Coatue, Layer Global, Energy Impact Partners, Thrive, Lightspeed, Trust Ventures, and CapitalG.",
+   "checked": {
+    "by": "second reader, homesolar_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-08-03",
+    "what": "The round followed a Series C of USD 1 billion in October 2025, which Addition led.",
+    "pages": [
+     "https://jobs.a16z.com/company/base-power"
+    ],
+    "said": "8 Oct 2025 Series C Raised $1B ... Led by Addition, with a16z participating.",
+    "publisher": "Andreessen Horowitz, an investor in Base Power",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v13",
      "day": "2026-12-22"
     }
    }
@@ -2169,7 +2218,7 @@
   },
   {
    "date": "2026-04-28",
-   "what": "Sunrun priced a USD 584 million sale of notes backed by the leases and power agreements of 38,706 home systems, its first of the year, at 6.30 percent interest. The notes equal 79.3 percent of the value Sunrun puts on its share of those payments, discounted at 7.5 percent a year.",
+   "what": "Sunrun priced a USD 584 million sale of notes backed by the leases and power agreements of 38,706 home systems, its first of the year, at 6.30 percent interest and, for the part sold to the public, a yield of 6.353 percent. The notes equal 79.3 percent of the value Sunrun puts on its share of those payments, discounted at 7.5 percent a year.",
    "kind": "private round or project finance",
    "rank": 1,
    "parties": "Sunrun; Atlas SP",
@@ -2179,13 +2228,13 @@
      "title": "Sunrun Prices $584 Million Securitization of Residential Solar and Storage Assets",
      "page_age": "",
      "passages": [
-      "SAN FRANCISCO, April 28, 2026 ... The securitization is Sunrun's sixteenth securitization since 2015 and first issuance in 2026. ... This $584 million securitization transaction ... The Class A Notes were priced with a coupon of 6.30%. ... The initial balance of the Class A Notes represents a 79.3% advance rate on the Securitization Share of ADSAB (present value using a 7.5% discount rate). ... The notes are backed by a diversified portfolio of 38,706 systems"
+      "SAN FRANCISCO, April 28, 2026 ... first issuance in 2026. ... This $584 million securitization transaction ... The Class A Notes were priced with a coupon of 6.30%. The pricing of the Class A-1 Notes reflects a spread of 220 basis points and a 6.353% yield. The initial balance of the Class A Notes represents a 79.3% advance rate on the Securitization Share of ADSAB (present value using a 7.5% discount rate). ... The notes are backed by a diversified portfolio of 38,706 systems"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar_v10",
+      "by": "second reader, homesolar_v13",
       "day": "2026-12-22"
      }
     }
@@ -2195,25 +2244,13 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "SAN FRANCISCO, April 28, 2026 ... The securitization is Sunrun's sixteenth securitization since 2015 and first issuance in 2026. ... This $584 million securitization transaction ... The Class A Notes were priced with a coupon of 6.30%. ... The initial balance of the Class A Notes represents a 79.3% advance rate on the Securitization Share of ADSAB (present value using a 7.5% discount rate). ... The notes are backed by a diversified portfolio of 38,706 systems",
+   "said": "SAN FRANCISCO, April 28, 2026 ... first issuance in 2026. ... This $584 million securitization transaction ... The Class A Notes were priced with a coupon of 6.30%. The pricing of the Class A-1 Notes reflects a spread of 220 basis points and a 6.353% yield. The initial balance of the Class A Notes represents a 79.3% advance rate on the Securitization Share of ADSAB (present value using a 7.5% discount rate). ... The notes are backed by a diversified portfolio of 38,706 systems",
    "checked": {
-    "by": "second reader, homesolar_v10",
+    "by": "second reader, homesolar_v13",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "followed",
-    "date": "2026-08-04",
-    "what": "Sunrun priced its second sale of the year, USD 267 million, on 4 August 2026 at almost the same interest, 6.28 percent.",
-    "pages": [
-     "https://investors.sunrun.com/news-events/press-releases/detail/377/sunrun-prices-267-million-securitization-of-residential"
-    ],
-    "said": "SAN FRANCISCO, Aug. 04, 2026 ... second issuance in 2026. ... The $267 million Class A Notes ... were priced with a coupon of 6.28%.",
-    "publisher": "Sunrun",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, homesolar_v10",
-     "day": "2026-12-22"
-    }
+    "is": "not known"
    }
   },
   {
@@ -2871,7 +2908,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar_v10",
+      "by": "second reader, homesolar_v13",
       "day": "2026-12-22"
      }
     }
@@ -2883,21 +2920,21 @@
    "read": "2026-12-22",
    "said": "On January 15, 2026, Eaton invested $75 million in SPAN for a stake of approximately 7 percent. SPAN is a manufacturer of smart panel and power controls technology to further enable affordable home electrification at scale.",
    "checked": {
-    "by": "second reader, homesolar_v10",
+    "by": "second reader, homesolar_v13",
     "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
-    "date": "2026-01-27",
-    "what": "SPAN reported on 27 January 2026 that it had sold USD 163,252,859 of its shares to 15 investors, the first of them on the day Eaton invested. Whether Eaton's investment is part of that sum is not stated.",
+    "date": "2026-03-09",
+    "what": "SPAN announced the partnership on 9 March 2026: Eaton is to widen the sale of its panels, and joint products could be ordered from the second quarter of 2026.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1763476/000176347626000001/xslFormDX01/primary_doc.xml"
+     "https://www.span.io/blog/announcing-our-collaboration-with-eaton"
     ],
-    "said": "Name of Issuer Span.IO, Inc. ... Date of First Sale 2026-01-15 ... Total Amount Sold $163,252,859 USD ... enter the total number of investors who already have invested in the offering: 15 ... Chief Executive Officer 2026-01-27",
-    "publisher": "SPAN (Span.IO, Inc.), Form D",
+    "said": "The partnership includes a $75 million investment from Eaton and a plan to increase distribution and to co-develop innovative products. ... The joint solutions will be available to order starting in Q2 of 2026",
+    "publisher": "SPAN",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v10",
+     "by": "second reader, homesolar_v13",
      "day": "2026-12-22"
     }
    }
@@ -3054,6 +3091,7 @@
  "left_out": [],
  "passes": [],
  "gaps": [
-  "2026-12-08 Prepaid leases, in which the home pays for the: told once, and no later held line says where it stands"
+  "2026-12-08 Prepaid leases, in which the home pays for the: told once, and no later held line says where it stands",
+  "2026-04-28 Sunrun priced a USD 584 million sale of notes: told once, and no later held line says where it stands"
  ]
 }

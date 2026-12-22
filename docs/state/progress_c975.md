@@ -20,16 +20,16 @@ A try counts toward the five when two readers read it: a rehearsal and a report 
 
 | Niche | t1 | t2 | t3 | t4 | t5 |
 |---|---|---|---|---|---|
-| uranium | rehearsal | 6, 5 | 6, 6 | 6.5, 7 | 6, 7 (SHOW) |
+| uranium | rehearsal | 6, 5 | 6, 6 | 6.5, 7 | 6, 7 (SHOW) | t6: 6, 7 (SHOW) |
 | lng | rehearsal | 4, 5 | 6, 6 | 6, 6 | 6, 6 |
 | geo | rehearsal | 5, 5 | | |
 | rng | rehearsal | 4, 5 | 6, 6 | 6, 6 |
 | tc | rehearsal | 5, 4 (page numbers wrong by my re-assembly) | 6, 6 | 6, 5 | 6, 6 |
-| ev | rehearsal | 4, 4 | 6, 6 | 6.5, 6 | 6, (b reading) |
+| ev | rehearsal | 4, 4 | 6, 6 | 6.5, 6 | 6, 5.5 |
 | curt | rehearsal | 5, 4 (the same) | 6, 6 | 6, 5.5 | 5, 6 |
 | queue | rehearsal | 6, 5 | 6, 6 | 6, 6 | 6, 6 |
-| pellets | rehearsal | 5.5, 5 | 5, 5 (page numbers from S40 wrong by my re-assembly) | 6, 6 |
-| biodiesel | 5, 4 | 6, 6 | written, not read | 6, 6 | 6, (b reading) |
+| pellets | rehearsal | 5.5, 5 | 5, 5 (page numbers from S40 wrong by my re-assembly) | 6, 6 | 6, 6 |
+| biodiesel | 5, 4 | 6, 6 | written, not read | 6, 6 | 6, 6 |
 | crude | 5, 4 | 7, 6.5 | written, not read (its charts changed under it) | |
 | homesolar | 5, 5 | 6, 6 | 6, 5 | |
 
@@ -53,3 +53,4 @@ A try counts toward the five when two readers read it: a rehearsal and a report 
 | 02:14 | 31008 | Verdicts: uranium 5 (6 and 7, the first SHOW of any reader), RNG 4 (6 and 6), wood pellets 4 (6 and 6). Mended in code with tests, from those six verdicts and home solar's third writer: a law lost the order that waived it when that order was itself an event; a change in brackets was overwritten by the level of the year before (47 percent, 144 MW, printed as 306 MW; caught before any reader); a number cut at its comma in the money lead; two loans of two lenders joined as one; holders whom a page describes and does not name printed as "not disclosed"; a price per short ton now also per metric ton; a week against a week told beside its thirteen weeks; fuel credits that include imports say so; a Fact that stands on its series cites no other page. Uranium's third chart is now the price of enrichment. |
 | 02:23 | 31008 | Verdicts: home solar 3 (6 and 5: Base Power "no round found" beside its own page on the Series C; a year told by one month). Six reports of try 5 written on r18, and their writers' 80 remarks sorted. Mended with tests: the money lead called a private raise of USD 4 billion public, and passed over the largest deal of its table; a total only anticipated stood as raised; monthly shares were averaged as if every month weighed the same (now the months are counted); true sentences on what left the queues were cut under a chart of what entered; two orders of one day, and two sections of one bill, were told as one; a risk that gives its size was dropped as unsized; a round takes the month and lead its Capital row gives. Kept after second readers: 61 cells (crude 8, uranium 5, renewable gas 45, pellets 3); 4 refused. |
 | 02:34 | 31008 | Verdicts of try 5: LNG 6 and 6, time to connect 6 and 6, queue withdrawals 6 and 6, curtailment 5 and 6, EV 6, renewable diesel 6. The figures hold; the points go to what a cited page says and the report leaves out (exits of the first half of 2026, the end of Stage 3, SunZia, breakage in EVgo's fees), and to titles that compare unlike years. Mended with tests: a title on a share says how much of its last year is undecided; growth from a trough gives the year before the trough; "no venture round found" is not said over an equity raise; a loan's second part is told as a part; the Policy sentence's page was missing from the references. A dated error of the store: GridUnity's grant is of October 2024, not October 2026 (its mender is out). |
+| 02:43 | 31008 | Try 6 of uranium: 6 and 7. Try 5 of wood pellets: 6 and 6; of EV: 6 and 5.5; of renewable diesel: 6 and 6. Mended with tests: a company no page calls public or private stands with "No US listing", from the SEC's own list; the money lead counts growth equity, names what it leaves aside first, and names the largest deal agreed and not closed; an amount written "USD104" is read; a year so far is told once. home solar v13 merged (27 of 29). Out: second readers of queue_v12 and curt_v13; menders of geo_v2, lng_v13, tc_v11, ev_v15, biodiesel_v13, uranium_v14, pellets_v14; readers of crude 4 |

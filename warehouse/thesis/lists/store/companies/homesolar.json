@@ -17,10 +17,10 @@
     ],
     "said": "Sunrun (Nasdaq: RUN), America's largest provider of home battery storage, solar, and home-to-grid power plants",
     "publisher": "Sunrun",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar, cells and series",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v13",
+     "day": "2026-12-22"
     },
     "ticker": "Nasdaq: RUN"
    },
@@ -35,15 +35,15 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Puts solar and batteries on homes with no upfront cost, for a subscription, and has 1,057,695 subscribers; in the third quarter of 2026 it installed 204 MW of solar, 15 percent less than a year before, and 75 percent of its new customers took a battery",
+    "value": "Puts solar and batteries on homes with no upfront cost, for a subscription, and has 1,057,695 subscribers; in the third quarter of 2026 its installations fell 15 percent on the year to 204 MW of solar while those of its own direct business rose 9 percent, and 75 percent of its new customers took a battery",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070143/exhibit991q326.htm"
     ],
-    "said": "As of September 30, 2026, Sunrun had 1,057,695 Subscribers. ... Solar Capacity Installed was 204 megawatts in the third quarter of 2026, a 15% decrease from the third quarter of 2025. ... Storage Attachment Rate was 75% in the third quarter of 2026 compared to 70% in the prior year period. ... As the pioneer of home energy systems offered through a no-upfront-cost subscription model",
+    "said": "Sunrun has returned its direct business to growth, with installations increasing 9% year-over-year. ... As of September 30, 2026, Sunrun had 1,057,695 Subscribers. ... Solar Capacity Installed was 204 megawatts in the third quarter of 2026, a 15% decrease from the third quarter of 2025. ... Storage Attachment Rate was 75% in the third quarter of 2026 ... no-upfront-cost subscription model",
     "publisher": "Sunrun",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v10",
+     "by": "second reader, homesolar_v13",
      "day": "2026-12-22"
     },
     "as_of": "2026-09-30"
@@ -1531,28 +1531,43 @@
     "publisher": "Lightspeed, an investor in Base Power",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v10",
+     "by": "second reader, homesolar_v13",
      "day": "2026-12-22"
     }
    },
    "owner": {
-    "value": "Lightspeed",
+    "value": "Ribbit Capital, Addition, Valor Equity Partners and JPMorganChase's Strategic Investment Group (leads of the Series D), with Andreessen Horowitz, Altimeter, D1, Sands, Coatue, Energy Impact Partners, Thrive, Lightspeed and CapitalG among others",
     "pages": [
-     "https://www.lsvp.com/stories/modernizing-the-electric-grid-our-investment-in-base-power.md"
+     "https://jobs.a16z.com/company/base-power"
     ],
-    "said": "we're proud to deepen our partnership with [Base Power](https://www.basepowercompany.com/) for their Series C.",
-    "publisher": "Lightspeed, an investor in Base Power",
+    "said": "3 Aug 2026 Series D Raised $1B Valuation $13B post-money Led by Ribbit, Addition, Valor, and JPMorganChase's Strategic Investment Group; a16z participated. Other investors included Altimeter, D1, Sands, Coatue, Layer Global, Energy Impact Partners, Thrive, Lightspeed, Trust Ventures, and CapitalG.",
+    "publisher": "Andreessen Horowitz, an investor in Base Power",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v10",
+     "by": "second reader, homesolar_v13",
      "day": "2026-12-22"
     },
     "as": "investors"
    },
-   "round": null,
-   "gaps": [
-    "round: the press alone tells of the latest one, a Series D of USD 1 billion announced on 3 August 2026; the company's own site, its investors Lightspeed, Andreessen Horowitz, Ribbit and Valor, JPMorganChase's newsroom and PR Newswire show no page on it, and Business Wire's robots file could not be read. Lightspeed's page gives only the Series C of 8 October 2025, USD 1 billion"
-   ],
+   "round": {
+    "value": "Series D, USD 1 billion at a valuation of USD 13 billion after the money",
+    "pages": [
+     "https://jobs.a16z.com/company/base-power"
+    ],
+    "said": "3 Aug 2026 Series D Raised $1B Valuation $13B post-money Led by Ribbit, Addition, Valor, and JPMorganChase's Strategic Investment Group; a16z participated. Other investors included Altimeter, D1, Sands, Coatue, Layer Global, Energy Impact Partners, Thrive, Lightspeed, Trust Ventures, and CapitalG.",
+    "publisher": "Andreessen Horowitz, an investor in Base Power",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v13",
+     "day": "2026-12-22"
+    },
+    "date": "2026-08-03",
+    "kind": "Series D",
+    "amount": "USD 1 billion at a valuation of USD 13 billion after the money",
+    "investors": "led by Ribbit Capital, Addition, Valor Equity Partners and JPMorganChase's Strategic Investment Group",
+    "class": "equity round"
+   },
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "A home energy company in Texas and Illinois that puts batteries on homes, with or without solar, and sells them electricity; more than 40,000 homes use it",
@@ -1563,7 +1578,7 @@
     "publisher": "Base Power",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v10",
+     "by": "second reader, homesolar_v13",
      "day": "2026-12-22"
     },
     "as_of": "2026-12-22"
@@ -1632,12 +1647,204 @@
     },
     "as_of": "2025-10-16"
    }
+  },
+  {
+   "name": "Suniva",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/22701/000114036126048492/ny20075765x5_s4.htm"
+    ],
+    "said": "Suniva is a private company, and its shares of common stock and preferred stock are not publicly traded.",
+    "publisher": "SUNation Energy, Form S-4 of 17 December 2026",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v13",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Lion Point Capital, LP and its affiliates, which hold a majority of the common stock and about 90% of the preferred stock",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/22701/000114036126048492/ny20075765x5_s4.htm"
+    ],
+    "said": "which, together with its affiliates, holds a majority of Suniva's outstanding common stock and approximately 90% of its outstanding preferred stock",
+    "publisher": "SUNation Energy, Form S-4 of 17 December 2026",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v13",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Makes solar cells at Norcross, Georgia, in a plant it restarted in November 2024 and rates at 971 MW a year, of which about 760 MW can be reached; it plans a second plant of about 4.5 GW a year in South Carolina, and has agreed to merge with the home solar installer SUNation Energy",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/22701/000114036126048492/ny20075765x5_s4.htm"
+    ],
+    "said": "Suniva manufactures monocrystalline PERC solar cells at its Norcross, Georgia facility, which it restarted in November 2024 (nameplate capacity of approximately 971 MW per year and maximum rated effective capacity of approximately 760 MW per year), and has entered into a long-term lease for a second facility in Laurens County, South Carolina, which Suniva intends to develop into approximately 4.5 GW",
+    "publisher": "SUNation Energy, Form S-4 of 17 December 2026",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v13",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-17"
+   }
+  },
+  {
+   "name": "PosiGen",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: its own site (posigen.com), the court docket 25-90787, Renewbrook's release and the SEC tell of the bankruptcy and do not say how its shares are held",
+    "owner: the same pages name its lenders and the administrator of its bankruptcy plan and no owner",
+    "round: the same pages tell of no equity round; since November 2025 it is in Chapter 11"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Home solar company in a restructuring: in February 2026 it was to hand the service and billing of its active systems to Renewbrook and SunStrong",
+    "pages": [
+     "https://www.posigen.com"
+    ],
+    "said": "We are currently undergoing a business restructuring and transitioning customer support services to third party providers. During the week of February 16th, 2026, servicing, monitoring, and billing for active systems will be transitioning to a new service provider. For active accounts, your account will transition to either Renewbrook (serviced by Omnidian) or Sunstrong.",
+    "publisher": "PosiGen",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v13",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-02-16"
+   }
+  },
+  {
+   "name": "Attyx",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://ag.ny.gov/sites/default/files/court-filings/new-york-v-attyx-llc-complaint-2026.pdf"
+    ],
+    "said": "Defendant Attyx, LLC is a domestic limited liability company formed on August 1, 2019 ... Grant Young is a co-founder, co-owner",
+    "publisher": "New York State Attorney General, complaint",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v13",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Grant Young and Benson Payne, its co-founders and co-chief executives",
+    "pages": [
+     "https://ag.ny.gov/sites/default/files/court-filings/new-york-v-attyx-llc-complaint-2026.pdf"
+    ],
+    "said": "Grant Young is a co-founder, co-owner ... Benson Payne is a co-founder, co-owner",
+    "publisher": "New York State Attorney General, complaint",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v13",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "closely held"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Sells home solar across the United States; formerly SUNco. New York's attorney general puts its sales in that state at nearly USD 275 million and sued it in March 2026",
+    "pages": [
+     "https://ag.ny.gov/press-release/2026/attorney-general-james-sues-home-solar-power-company-and-lenders-cheating-new"
+    ],
+    "said": "today sued Attyx, formerly known as SUNco ... generated nearly $275 million for Attyx in New York alone. ... Attyx is a major home improvement company with operations across the United States.",
+    "publisher": "New York State Attorney General",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v13",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-03-17"
+   }
+  },
+  {
+   "name": "Haven Energy",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://havenenergy.com/about"
+    ],
+    "said": "Haven Energy is a well-funded, venture-backed climate technology company",
+    "publisher": "Haven Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v13",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Giant Ventures (lead), California Infrastructure Bank, Carnrite Ventures, Chaac Ventures, Comcast Ventures and Lerer Hippeau",
+    "pages": [
+     "https://havenenergy.com/blog/raising-new-funds-to-speed-distributed-power"
+    ],
+    "said": "The raise includes equity led by Giant Ventures and a debt facility from Turtle Hill, with additional equity participation from California Infrastructure Bank, Carnrite Ventures, Chaac Ventures, Comcast Ventures, and Lerer Hippeau.",
+    "publisher": "Haven Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v13",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Equity and a debt facility together, series not named, USD 40 million, equity and debt together",
+    "pages": [
+     "https://havenenergy.com/blog/raising-new-funds-to-speed-distributed-power"
+    ],
+    "said": "Haven has raised $40 million in new funding ... The raise includes equity led by Giant Ventures and a debt facility from Turtle Hill, with additional equity participation from California Infrastructure Bank, Carnrite Ventures, Chaac Ventures, Comcast Ventures, and Lerer Hippeau.",
+    "publisher": "Haven Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v13",
+     "day": "2026-12-22"
+    },
+    "date": "2025-12-09",
+    "kind": "Equity and a debt facility together, series not named",
+    "amount": "USD 40 million, equity and debt together",
+    "investors": "equity led by Giant Ventures; debt from Turtle Hill",
+    "class": "debt"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Leases batteries and solar to homes, on its own, through local installers and with utilities and community power agencies; in December 2025 it had installed more than 10 MW and had over 50 MW in development for 2026",
+    "pages": [
+     "https://havenenergy.com/blog/raising-new-funds-to-speed-distributed-power"
+    ],
+    "said": "expand our leasing model and Channel Partner Program for local installers ... we're partnering directly with utilities and community choice aggregators (CCAs) to deploy home solar and battery systems to their customers. ... installed more than 10 MW of distributed capacity, have over 50 MW in development for 2026",
+    "publisher": "Haven Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v13",
+     "day": "2026-12-22"
+    },
+    "as_of": "2025-12-09"
+   }
   }
  ],
  "plants": [],
  "gaps": [
   "Freedom Forever: owner: neither the court docket nor the company's own releases read here name its owners; the claims agent's site refuses automated reading",
   "Freedom Forever: round: no release, filing or docket entry read here tells of an outside round",
-  "Base Power: round: the press alone tells of the latest one, a Series D of USD 1 billion announced on 3 August 2026; the company's own site, its investors Lightspeed, Andreessen Horowitz, Ribbit and Valor, JPMorganChase's newsroom and PR Newswire show no page on it, and Business Wire's robots file could not be read. Lightspeed's page gives only the Series C of 8 October 2025, USD 1 billion"
+  "PosiGen: status: its own site (posigen.com), the court docket 25-90787, Renewbrook's release and the SEC tell of the bankruptcy and do not say how its shares are held",
+  "PosiGen: owner: the same pages name its lenders and the administrator of its bankruptcy plan and no owner",
+  "PosiGen: round: the same pages tell of no equity round; since November 2025 it is in Chapter 11"
  ]
 }

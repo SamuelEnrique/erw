@@ -1,0 +1,516 @@
+{
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "by": "mender after the two readers of ev_t5b (v15)",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Francis Energy",
+   "role": {
+    "value": "Runs a public fast charging network across the middle of the country, 200 stations in 12 states by its own count, most of them with fast chargers. It said in September 2024 that it had secured a further USD 30 million to build stations.",
+    "as_of": "2026-12-22",
+    "url": "https://francisenergy.com/",
+    "publisher": "Francis Energy",
+    "said": "200 stations available 1200+ Sites in development 12 States active ... Our network primarily uses fast chargers ... Francis Energy Secures an Additional $30M Construction Financing for Deployment of Electric Vehicle Charging Stations TULSA, Okla., September 5, 2024"
+   },
+   "round": {
+    "date": "2022-04-05",
+    "kind": "convertible note, since turned into preferred equity",
+    "amount": "USD 20 million",
+    "investors": "Alliance Resource Partners",
+    "url": "https://www.sec.gov/Archives/edgar/data/1086600/000155837022007742/arlp-20220331x10q.htm",
+    "publisher": "Alliance Resource Partners (SEC filing)",
+    "said": "We funded our first commitment payment of $20 million on April 5, 2022, in the form of a convertible note with a maturity date of April 1, 2023. The note converts into preferred equity interests in Francis at maturity, or any time prior at our option. We have determined the note more closely represents equity as opposed to debt."
+   },
+   "not_found": {
+    "status": "the store's cell stands; not looked at again in this fill",
+    "owner": "the store's cell stands; not looked at again in this fill"
+   }
+  },
+  {
+   "name": "Pilot",
+   "role": {
+    "value": "Travel center chain with fast charging for cars at 332 of its locations, 1,430 stalls in 40 states, in December 2026, and for heavy trucks at its first three Tesla Megacharger sites.",
+    "as_of": "2026-12-21",
+    "url": "https://newsroom.pilotcompany.com/pilot-delivers-more-at-every-stop-with-upgraded-experiences-new-truck-parking-and-expanded-ev-charging/",
+    "publisher": "Pilot",
+    "said": "Pilot opened its first Tesla Megacharger sites in Ellabell, Georgia, and Tulare, California, in October, followed by North Las Vegas, Nevada, in December. ... Passenger EV Network Reaches 332 Locations and 1,430 Stalls ... across 40 states"
+   },
+   "not_found": {
+    "status": "the store's cell stands; not looked at again in this fill",
+    "owner": "the store's cell stands; not looked at again in this fill",
+    "round": "the store's cell stands; not looked at again in this fill"
+   }
+  },
+  {
+   "name": "General Motors",
+   "status": {
+    "value": "Public",
+    "ticker": "Nasdaq: GM",
+    "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312526496757/d172624d8k.htm",
+    "publisher": "General Motors (SEC filing)",
+    "said": "Common Stock, $0.01 par value GM The Nasdaq Stock Market LLC"
+   },
+   "not_found": {
+    "role": "the store's cell stands; not looked at again in this fill",
+    "owner": "the store's cell stands; not looked at again in this fill",
+    "round": "the store's cell stands; not looked at again in this fill"
+   }
+  },
+  {
+   "name": "Gravity",
+   "not_found": {
+    "role": "the store's cell stands; not looked at again in this fill",
+    "owner": "the store's cell stands; not looked at again in this fill",
+    "status": "gravitytechnologies.com (home, press room, careers, terms) does not say how it is held, and GV's portfolio lists active and past investments alike; no filer of that name at the SEC",
+    "round": "the same pages give no day or sum; only the press tells of a seed round led by GV in 2023"
+   }
+  },
+  {
+   "name": "Red E Charge",
+   "not_found": {
+    "role": "the store's cell stands; not looked at again in this fill",
+    "status": "its privacy policy names Red E Charging LLC, a Michigan limited liability company, and nothing of whether it is privately held; home, about, terms and careers pages and the California Energy Commission's grant papers of November 2025 and December 2026 were read",
+    "owner": "the same pages name no owner, parent or investor; its founder is Abass El-Hage",
+    "round": "the same pages and its list of news name no round"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "EVgo's total revenue slipped 1% to USD 91.4 million in the t",
+   "date": "2026-11-09",
+   "what": "EVgo's total revenue slipped 1%, to USD 91.4 million from USD 92.3 million, in the third quarter of 2026: its charging network brought in USD 16.0 million more than a year earlier, but eXtend, its business of building and running stations for others, brought in USD 15.7 million less and its autonomous vehicle and ancillary line USD 1.2 million less.",
+   "kind": "record or published count",
+   "parties": "EVgo",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+   "title": "EVgo Form 10-Q for the quarter ended September 30, 2026",
+   "said": "Total revenue for the three months ended September 30, 2026 decreased $0.9 million, or 1%, to $91.4 million compared to $92.3 million for the three months ended September 30, 2025. As further discussed below, the decrease in total revenue was primarily due to a $15.7 million decrease in eXtend revenue and a $1.2 million decrease in AV and ancillary revenue, partially offset by a $16.0 million increase in charging network revenue.",
+   "publisher": "EVgo (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-09",
+    "what": "EVgo's operating loss widened to USD 49.4 million from USD 34.1 million, and USD 13.1 million of the difference was a larger impairment expense, mostly equipment written off.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+    "said": "we had an operating loss of $49.4 million, an increase of $15.4 million, or 45%, compared to $34.1 million ... The increase was primarily driven by a $13.1 million increase in impairment expense, reflecting an 52 Table of Contents equipment write-off and, to a lesser extent, charges related to abandoned projects",
+    "publisher": "EVgo (SEC filing)"
+   },
+   "replaces": {
+    "date": "2026-11-09",
+    "what": "EVgo's total revenue slipped 1% to USD 91.4 million in the third quarter of 2026: eXtend, its business of building and running stations for others, brought in USD 15.7 million less than a year earlier, at USD 16.2 million, and its autonomous vehicle and ancillary line USD 1.2 million less, which outweighed USD 16.0 million more from its charging network."
+   }
+  },
+  {
+   "gap": "EVgo's charging network brought in USD 71.8 million in the t",
+   "date": "2026-11-09",
+   "what": "EVgo's charging network brought in USD 71.8 million in the third quarter of 2026, USD 16.0 million more than a year earlier, and USD 8.6 million of that rise was in network fees from carmakers, mainly because more of the charging credits they had paid for went unused (breakage). Its five lines, in thousands of USD, were retail charging, 39,725 against 35,296; commercial charging, 11,520 against 9,070; charging paid for by carmakers, 3,091 against 6,417; network fees from carmakers, 10,808 against 2,249; and regulatory credits, 6,644 against 2,753.",
+   "kind": "record or published count",
+   "parties": "EVgo",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+   "title": "EVgo Form 10-Q for the quarter ended September 30, 2026",
+   "said": "(in thousands) 2026 2025 2026 2025 Revenue Charging, retail $ 39,725 $ 35,296 $ 111,294 $ 98,090 Charging, commercial 11,520 9,070 31,154 25,426 Charging, OEM 3,091 6,417 11,252 19,583 Regulatory credit sales 6,644 2,753 14,614 7,989 Network, OEM 10,808 2,249 20,612 3,623 Total charging network 71,788 55,785 ... Any unused charging credits are recognized as breakage ... Total charging network increased $16.0 million, or 29%, to $71.8 million ... primarily due to a $8.6 million increase in network revenue, OEM, due to increased breakage revenue, and to a lesser extent, increased marketing revenue",
+   "publisher": "EVgo (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-09",
+    "what": "Most of the credit programs are winding down. EVgo still held USD 14.8 million paid for charging credits at 30 September 2026, which it expects to book as revenue over the next 2.3 years.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+    "said": "Part of the decline reflects the expiration of OEM charging credits, which certain automakers provided to purchasers of their new vehicles as complimentary charging on our network. Those sessions have historically been the lowest-margin part of our charging business, and most of these programs are winding down. ... As of September 30, 2026, there was $14.8 million in consideration received for charging credits, for which the timing of revenue recognition is uncertain. The Company expects to recognize revenue for these amounts as customers use their charging credits over the next 2.3 years.",
+    "publisher": "EVgo (SEC filing)"
+   },
+   "replaces": {
+    "date": "2026-11-09",
+    "what": "EVgo's charging network brought in USD 71.8 million in the third quarter of 2026, USD 16.0 million more than a year earlier. Its five lines, in thousands of USD, were retail charging, 39,725 against 35,296; commercial charging, for ride-hail and delivery fleets, 11,520 against 9,070; charging paid for by carmakers, 3,091 against 6,417; network fees from carmakers, 10,808 against 2,249; and regulatory credits, 6,644 against 2,753."
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-09",
+   "what": "It cost EVgo USD 43.8 million to run its charging network in the third quarter of 2026, before depreciation, against USD 36.1 million a year earlier, for the USD 71.8 million the network brought in. That cost is the power it buys, upkeep, repairs, network charges and site rents.",
+   "kind": "record or published count",
+   "parties": "EVgo",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+   "title": "EVgo Form 10-Q for the quarter ended September 30, 2026",
+   "said": "Charging network cost of sales consists primarily of energy usage fees, site operating and maintenance expenses, network charges, warranty and repair services, and site lease and related expenses associated with the EVgo Public Network. ... Total charging network increased $16.0 million, or 29%, to $71.8 million ... Charging network cost of sales for the three months ended September 30, 2026 increased $7.7 million, or 21%, to $43.8 million compared to $36.1 million",
+   "publisher": "EVgo (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-09",
+    "what": "Power gave USD 4.2 million of the rise, from more energy sold and higher utility rates; upkeep and rent on a larger network gave USD 3.5 million. Depreciation, counted apart, came to USD 18.7 million across the company.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+    "said": "a $4.2 million increase in energy costs from higher throughput, as well as an increase in utility rates and a $3.5 million increase in non-energy costs, resulting primarily from increased maintenance activities, rent and related expenses due to the growth of our network",
+    "publisher": "EVgo (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-09",
+   "what": "EVgo held USD 167.5 million of cash at 30 September 2026, restricted cash included, against USD 210.7 million at the end of 2025, after its operations used USD 57.1 million in the nine months between.",
+   "kind": "record or published count",
+   "parties": "EVgo",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+   "title": "EVgo Form 10-Q for the quarter ended September 30, 2026",
+   "said": "As of September 30, 2026, we had $167.5 million of cash, cash equivalents and restricted cash and working capital of $112.3 million. As of December 31, 2025, we had $210.7 million of cash, cash equivalents and restricted cash and working capital of $161.2 million. ... Cash used in operating activities for the nine months ended September 30, 2026 was $57.1 million compared to cash used in operating activities of $19.0 million",
+   "publisher": "EVgo (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-09",
+    "what": "EVgo said that cash covers at least twelve months. It owed USD 229.4 million on its federal loan and had USD 409.0 million more open to borrow there, if it meets the loan's conditions.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+    "said": "restricted cash on hand as of September 30, 2026 are sufficient to meet our current working capital and capital expenditure requirements for a period of at least twelve months ... As of September 30, 2026, the outstanding balance under the DOE Loan was $229.4 million, which includes $13.5 million in paid-in-kind interest. As of September 30, 2026, Swift Borrower had $409.0 million of principal remaining available to borrow under the DOE Loan, subject to the satisfaction of conditions",
+    "publisher": "EVgo (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-02",
+   "what": "LS Power's offer for EVgo adds up to about two hundred and seventy million dollars: USD 2.00 in cash for each of the 141,715,720 Class A shares except the 5,882,352 it holds already. With its Class B shares it has 56.81% of the votes.",
+   "kind": "private round or project finance",
+   "parties": "LS Power; EVgo",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000110465926120924/xslSCHEDULE_13D_X02/primary_doc.xml",
+   "title": "Schedule 13D, Amendment No. 2, on EVgo Inc.",
+   "said": "5,882,352 shares of Class A Common Stock of the Issuer held by EVgo Member Holdings, LLC ... 56.81% of the Class A Common Stock and Class B Common Stock held by such persons voting together as a single class, based on 141,715,720 shares of Class A Common Stock issued and outstanding ... a proposal (the \"Proposal\") for LS Power to acquire all of the outstanding shares of Class A Common Stock that are not owned by it for a purchase price of $2.00 per share in cash",
+   "publisher": "LS Power (SEC filing)",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-09",
+    "what": "The offer binds no one. A special committee of independent directors was reviewing it, and LS Power had said it would not sell its own holding.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+    "said": "The Board has established a special committee composed of independent and disinterested directors to review and evaluate the Proposal. ... The Proposal is a non-binding expression of interest only ... it has no interest in a disposition or sale of its holdings in the Company",
+    "publisher": "EVgo (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-26",
+   "what": "Alliance Resource Partners, a coal and minerals company, carried its USD 20 million investment in the charging network Francis Energy at zero at the end of 2025, down from USD 4.3 million a year earlier.",
+   "kind": "record or published count",
+   "parties": "Alliance Resource Partners; Francis Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1086600/000110465926020468/arlp-20251231x10k.htm",
+   "title": "Alliance Resource Partners Form 10-K for 2025",
+   "said": "We invested $20 million in Francis, in the form of a convertible note. ... At December 31, 2025, the carrying value of our investment in Francis was zero. At December 31, 2024, the carrying value of our investment in Francis was $4.3 million.",
+   "publisher": "Alliance Resource Partners (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-02-26",
+    "what": "The convertible note had become preferred equity when it fell due on 1 April 2023, and Alliance held about 15.2% of Francis at the end of 2025.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1086600/000110465926020468/arlp-20251231x10k.htm",
+    "said": "Our convertible note matured on April 1, 2023 and was converted into a preferred equity interest in Francis. As of December 31, 2025, we held approximately 15.2% of Francis’ equity.",
+    "publisher": "Alliance Resource Partners (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-01-14",
+   "what": "Francis Energy put Tesla V4 Superchargers in at its station in Norman, Oklahoma, with capital from the asset manager GoodFinch; the sum was not disclosed.",
+   "kind": "private round or project finance",
+   "parties": "Francis Energy; GoodFinch; Tesla",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.okcommerce.gov/francis-energy-announces-supercharger-upgrade-at-crest-in-norman/",
+   "title": "Francis Energy Announces Supercharger Upgrade at Crest Fresh Market in Norman, Oklahoma",
+   "said": "today announced the successful upgrade of its charging site at Crest Fresh Market in Norman, Oklahoma. GoodFinch, a leading asset management company focused on the evolution of energy markets, provided capital for the upgrade. ... the V4 Superchargers installed at the Crest Fresh Market location",
+   "publisher": "Oklahoma Department of Commerce, carrying Francis Energy's release",
+   "state": {
+    "is": "still open",
+    "date": "2026-01-14",
+    "what": "It is the first of a planned series: Francis expected to upgrade more of its stations in Oklahoma and other states in the weeks and months after.",
+    "url": "https://www.okcommerce.gov/francis-energy-announces-supercharger-upgrade-at-crest-in-norman/",
+    "said": "The Norman site serves as the first in a planned series of Supercharger upgrades that Francis Energy expects to roll out across its network in Oklahoma and other states in the coming weeks and months.",
+    "publisher": "Oklahoma Department of Commerce, carrying Francis Energy's release"
+   }
+  },
+  {
+   "gap": "Nasdaq told Blink Charging that its shares still closed belo",
+   "date": "2026-07-28",
+   "what": "Nasdaq gave Blink Charging a second and last period, to 25 January 2027, to bring its shares back above the USD 1.00 minimum bid: they must close at USD 1.00 or more for at least 10 business days in a row, or Nasdaq will tell the company its shares are to be delisted.",
+   "kind": "other",
+   "parties": "Blink Energy; Nasdaq",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1429764/000149315226034964/form8-k.htm",
+   "title": "Blink Charging Form 8-K, July 28, 2026",
+   "said": "the Staff has determined that the Company is eligible for an additional 180 calendar day period, or until January 25, 2027 ... the closing bid price of the Company’s common stock is at least $1.00 per share for a minimum of 10 consecutive business days ... If compliance cannot be demonstrated by January 25, 2027, the Staff will provide written notification that the Company’s securities will be delisted.",
+   "publisher": "Blink Energy (SEC filing)",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-11",
+    "what": "The company, now named Blink Energy, merged every 30 shares into one, which cut its shares outstanding from about 145,201,164 to about 4,840,313.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1429764/000149315226056447/form8-k.htm",
+    "said": "to effectuate a 1-for-30 reverse stock split ... The Reverse Stock Split became effective at 12:01 a.m., Eastern Time, on Friday, December 11, 2026 ... the number of shares of Common Stock outstanding was reduced from approximately 145,201,164 shares to approximately 4,840,313 shares",
+    "publisher": "Blink Energy (SEC filing)"
+   },
+   "replaces": {
+    "date": "2026-07-28",
+    "what": "Nasdaq told Blink Charging that its shares still closed below the USD 1.00 minimum bid and gave it until 25 January 2027 to put that right."
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-21",
+   "what": "Pilot said its charging network for cars had reached 332 travel centers and 1,430 stalls in 40 states, after 20 locations and 100 stalls were added in the second half of 2026.",
+   "kind": "record or published count",
+   "parties": "Pilot",
+   "law": false,
+   "rank": 1,
+   "url": "https://newsroom.pilotcompany.com/pilot-delivers-more-at-every-stop-with-upgraded-experiences-new-truck-parking-and-expanded-ev-charging/",
+   "title": "Pilot delivers more at every stop with upgraded experiences, new truck parking and expanded EV charging",
+   "said": "Passenger EV Network Reaches 332 Locations and 1,430 Stalls ... adding 20 locations and 100 charging stalls across 14 states in the second half of 2026. ... covering more than 2.2 million square miles across 40 states",
+   "publisher": "Pilot",
+   "state": {
+    "is": "final",
+    "date": "2026-12-21",
+    "what": "The network, built with General Motors and EVgo, had passed 300 locations and 1,300 stalls on 4 August 2026.",
+    "url": "https://newsroom.pilotcompany.com/pilot-general-motors-and-evgo-power-ev-road-trips-with-more-than-300-fast-charging-locations-nationwide/",
+    "said": "their collaborative electric vehicle (EV) fast-charging network has surpassed 300 locations with 1,300 fast-charging stalls across 40 states",
+    "publisher": "Pilot"
+   }
+  },
+  {
+   "gap": "The Department of Energy's station table counted 82,392 publ",
+   "date": "2026-12-21",
+   "what": "The Department of Energy's station table counted 82,392 public DC fast charging ports in the US.",
+   "kind": "record or published count",
+   "parties": "US Department of Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://afdc.energy.gov/stations/states",
+   "title": "Alternative Fueling Station Counts by State",
+   "said": "Station Access Public Private Total ... Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 2,005 651 4,764 84,959 | 268,584 642 | 185,538 | 82,392 ... Data last updated: 12/21/2026",
+   "publisher": "US Department of Energy, Alternative Fuels Data Center",
+   "state": {
+    "is": "final",
+    "date": "2026-12-21",
+    "what": "The same table stood at 77,269 at the end of September 2026, so about five thousand one hundred ports were added in the twelve weeks since, more than in any full quarter of 2026 before it.",
+    "url": "https://afdc.energy.gov/stations/states?date=2026-09-30",
+    "said": "Historical Data: You are viewing historical station counts from 9/30/2026. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,996 697 4,804 82,511 | 260,097 698 | 182,118 | 77,269",
+    "publisher": "US Department of Energy, Alternative Fuels Data Center"
+   },
+   "replaces": {
+    "date": "2026-12-21",
+    "what": "The Department of Energy's station table counted 82,392 public DC fast charging ports in the US."
+   }
+  },
+  {
+   "gap": "The Department of Energy's station table counted 77,269 publ",
+   "date": "2026-09-30",
+   "what": "The Department of Energy's station table counted 77,269 public DC fast charging ports in the US at the end of September 2026, about four thousand two hundred more than at the end of June.",
+   "kind": "record or published count",
+   "parties": "US Department of Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://afdc.energy.gov/stations/states?date=2026-09-30",
+   "title": "Alternative Fueling Station Counts by State",
+   "said": "Historical Data: You are viewing historical station counts from 9/30/2026. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,996 697 4,804 82,511 | 260,097 698 | 182,118 | 77,269",
+   "publisher": "US Department of Energy, Alternative Fuels Data Center",
+   "state": {
+    "is": "final",
+    "date": "2026-09-30",
+    "what": "The same table stood at 66,985 at the end of 2025. A little over ten thousand ports were therefore added in the first nine months of 2026, about 19% fewer than in the same months of 2025.",
+    "url": "https://afdc.energy.gov/stations/states?date=2025-12-31",
+    "said": "Historical Data: You are viewing historical station counts from 12/31/2025. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,335 717 4,835 78,432 | 238,009 734 | 170,268 | 66,985",
+    "publisher": "US Department of Energy, Alternative Fuels Data Center"
+   },
+   "replaces": {
+    "date": "2026-09-30",
+    "what": "The Department of Energy's station table counted 77,269 public DC fast charging ports in the US at the end of September 2026."
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06-30",
+   "what": "The Department of Energy's station table counted 73,060 public DC fast charging ports in the US at the end of June 2026.",
+   "kind": "record or published count",
+   "parties": "US Department of Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://afdc.energy.gov/stations/states?date=2026-06-30",
+   "title": "Alternative Fueling Station Counts by State",
+   "said": "Historical Data: You are viewing historical station counts from 6/30/2026. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,998 710 4,993 80,883 | 250,928 710 | 177,139 | 73,060",
+   "publisher": "US Department of Energy, Alternative Fuels Data Center",
+   "state": {
+    "is": "final",
+    "date": "2026-06-30",
+    "what": "The same table stood at 70,244 at the end of March 2026, so about two thousand eight hundred ports were added in the second quarter, the slowest of 2026.",
+    "url": "https://afdc.energy.gov/stations/states?date=2026-03-31",
+    "said": "Historical Data: You are viewing historical station counts from 3/31/2026. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,980 726 4,972 78,695 | 243,090 716 | 172,110 | 70,244",
+    "publisher": "US Department of Energy, Alternative Fuels Data Center"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03-31",
+   "what": "The Department of Energy's station table counted 70,244 public DC fast charging ports in the US at the end of March 2026.",
+   "kind": "record or published count",
+   "parties": "US Department of Energy",
+   "law": false,
+   "rank": 3,
+   "url": "https://afdc.energy.gov/stations/states?date=2026-03-31",
+   "title": "Alternative Fueling Station Counts by State",
+   "said": "Historical Data: You are viewing historical station counts from 3/31/2026. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,980 726 4,972 78,695 | 243,090 716 | 172,110 | 70,244",
+   "publisher": "US Department of Energy, Alternative Fuels Data Center",
+   "state": {
+    "is": "final",
+    "date": "2026-03-31",
+    "what": "The same table stood at 66,985 at the end of 2025, so about three thousand three hundred ports were added in the first quarter.",
+    "url": "https://afdc.energy.gov/stations/states?date=2025-12-31",
+    "said": "Historical Data: You are viewing historical station counts from 12/31/2025. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,335 717 4,835 78,432 | 238,009 734 | 170,268 | 66,985",
+    "publisher": "US Department of Energy, Alternative Fuels Data Center"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-09-30",
+   "what": "The Department of Energy's station table counted 62,517 public DC fast charging ports in the US at the end of September 2025.",
+   "kind": "record or published count",
+   "parties": "US Department of Energy",
+   "law": false,
+   "rank": 3,
+   "url": "https://afdc.energy.gov/stations/states?date=2025-09-30",
+   "title": "Alternative Fueling Station Counts by State",
+   "said": "Historical Data: You are viewing historical station counts from 9/30/2025. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,364 725 4,731 76,724 | 229,272 716 | 166,016 | 62,517",
+   "publisher": "US Department of Energy, Alternative Fuels Data Center",
+   "state": {
+    "is": "final",
+    "date": "2025-09-30",
+    "what": "The same table stood at 49,867 at the end of 2024, so nearly twelve thousand seven hundred ports were added in the first nine months of 2025.",
+    "url": "https://afdc.energy.gov/stations/states?date=2024-12-31",
+    "said": "Historical Data: You are viewing historical station counts from 12/31/2024. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,429 748 4,460 69,583 | 195,699 788 | 145,019 | 49,867",
+    "publisher": "US Department of Energy, Alternative Fuels Data Center"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-22",
+   "what": "The Department of Energy's count of charging ports is built from what networks send it: every day from those with a direct data feed, and at intervals from the others by spreadsheet, Tesla's last on 11 December 2026. Chargers on no network are added by hand and checked every other year.",
+   "kind": "record or published count",
+   "parties": "US Department of Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://afdc.energy.gov/stations/charging-networks",
+   "title": "Electric Vehicle Charging Networks",
+   "said": "For charging networks with an application programming interface (API), the Station Locator imports data from a direct connection daily. ... For charging networks without an API connection, the Station Locator imports data from spreadsheets on a regular basis depending on how frequently the network service provider shares the data. ... For non-networked EV charging stations, the data collection team adds stations to the Station Locator manually as they are identified and verifies the stations every other year. ... Tesla Supercharger 01/20/2015 CSV 12/11/2026",
+   "publisher": "US Department of Energy, Alternative Fuels Data Center",
+   "state": {
+    "is": "final",
+    "date": "2026-12-22",
+    "what": "The table counts the ports of stations open on the day; those out of service for a time are left out unless a reader adds them. Older chargers are in it, home chargers are not.",
+    "url": "https://afdc.energy.gov/stations/states",
+    "said": "This table shows available alternative fueling station counts by state and fuel type. Temporarily unavailable stations may be included by checking the box below. ... Includes legacy chargers but does not include residential electric vehicle charging infrastructure. ... For electric, the total includes charging ports rather than station locations.",
+    "publisher": "US Department of Energy, Alternative Fuels Data Center"
+   }
+  },
+  {
+   "gap": "Kempower, a maker of fast chargers, reported that new public",
+   "date": "2026-11-03",
+   "what": "Kempower, a maker of fast chargers, reported that new public fast charging points in North America were 3% fewer than a year earlier in the third quarter of 2026 and 21% fewer in January to September. It cut its outlook for its own revenue growth in 2026 to about 5% from a range of 10% to 25%, saying charging companies were putting the use of their chargers and profit ahead of new capacity, and its orders from North America fell 59% in the third quarter, to EUR 6.9 million.",
+   "kind": "record or published count",
+   "parties": "Kempower",
+   "law": false,
+   "rank": 1,
+   "url": "https://investors.kempower.com/wp-content/uploads/sites/2/2026/11/kempower-q3-2026-interim-report.pdf",
+   "title": "Kempower interim report, January to September 2026",
+   "said": "Kempower lowered its outlook on 3 November 2026. ... 2026 revenue is expected to grow approximately 5% compared to year 2025 ... CPOs have continued to prioritize network utilization and ... profitability over new capacity ... Previous outlook: • 2026 revenue is expected to grow between 10%-25% compared to year 2025 ... North America ... New public DC charging point installations decreased by 3% in the third ... quarter of 2026 and by 21% in January-September 2026 compared to the ... North America 6.9 16.7 -59%",
+   "publisher": "Kempower",
+   "state": {
+    "is": "final",
+    "date": "2026-11-03",
+    "what": "Kempower's figure is for chargers newly put in during the period, across North America and not the US alone, by the data firm EcoMovement's count. It can fall while the number of ports standing goes on rising.",
+    "url": "https://investors.kempower.com/wp-content/uploads/sites/2/2026/11/kempower-q3-2026-interim-report.pdf",
+    "said": "North America ... New public DC charging point installations decreased by 3% in the third ... quarter of 2026 and by 21% in January-September 2026 compared to the ... Source: EcoMovement, Cox Automotive (Kelly Blue Book)",
+    "publisher": "Kempower"
+   },
+   "replaces": {
+    "date": "2026-11-03",
+    "what": "Kempower, a maker of fast chargers, reported that new public fast charging points in North America were 3% fewer than a year earlier in the third quarter of 2026 and 21% fewer in January to September. It cut its outlook for its own revenue growth in 2026 to about 5% from a range of 10% to 25%, saying charging companies were putting the use of their chargers and profit ahead of new capacity, and its orders from North America fell 59% in the third quarter, to EUR 6.9 million."
+   }
+  },
+  {
+   "gap": "",
+   "date": "2023-06",
+   "what": "The national laboratory now called the National Laboratory of the Rockies put a public fast charging port of 350 kW or more at USD 116,400 to USD 167,400 for the charger and USD 63,700 to USD 117,900 to install, and one of 150 kW at USD 66,400 to USD 102,200 and USD 45,800 to USD 94,000. Grid upgrades by the utility, upkeep and power are not in these sums.",
+   "kind": "record or published count",
+   "parties": "National Laboratory of the Rockies (then NREL)",
+   "law": false,
+   "rank": 1,
+   "url": "https://docs.nlr.gov/docs/fy23osti/85654.pdf",
+   "title": "The 2030 National Charging Network",
+   "said": "Cost estimates exclude cost of front-of-meter utility upgrades (such as new transformers and line extensions), distributed energy resources (such as on-site storage or generation), operating costs (such as utility energy and demand charges), maintenance costs ... Table 5. EVSE Capital Cost Assumptions Charger Unit Cost Install Cost References Hardware per Port per Port ... Low: $66,400 $45,800 ... DC 150 kW High: $102,200 $94,000 ... Low: $116,400 $63,700 DC 350+ kW ... High: $167,400 $117,900",
+   "publisher": "National Laboratory of the Rockies",
+   "state": {
+    "is": "final",
+    "date": "2026-12-22",
+    "what": "The Department of Energy's guide for buyers gives lower ranges, from an earlier study by two of its laboratories: USD 38,000 to USD 90,000 a connector for the fast charger and USD 20,000 to USD 60,000 to install it, more for more power.",
+    "url": "https://afdc.energy.gov/fuels/electricity-infrastructure-development",
+    "said": "The National Laboratory of the Rockies (NLR) and Idaho National Laboratory (INL) Levelized Cost of Charging EVs in the United States report found that public charger costs are approximately $3,500 per connector for Level 2 and $38,000 to $90,000 per connector for DC fast, with higher costs depending on power output. ... DC fast installation costs can range anywhere from $20,000 per connector to $60,000 per connector depending on charger power and number of installed chargers per site.",
+    "publisher": "US Department of Energy, Alternative Fuels Data Center"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2024-08-20",
+   "what": "How much a fast charger is used decides what its power costs. In sample utility bills for eight Mountain West states, a charge at a 150 kW fast charger cost its operator USD 399.06 with four charges a month, USD 41.52 with 40 and USD 5.73 with 400, because the demand charge, set by the month's highest draw, is spread over more charges.",
+   "kind": "record or published count",
+   "parties": "Joint Office of Energy and Transportation",
+   "law": false,
+   "rank": 1,
+   "url": "https://driveelectric.gov/files/evse-rate-of-return.pdf",
+   "title": "Electric Vehicle Supply Equipment and Considerations for a Reasonable Rate of Return",
+   "said": "A demand charge ($/kW), assessed based on the customer’s maximum usage during the month ... NASEO modeled sample bills in Arizona, Colorado, Idaho, Montana, Nevada, New Mexico, Utah, and Wyoming. ... The average “cost per charge” at a 150-kW DCFC drops from $399.06 (Low Use) to $41.52 (Medium Use) to $5.73 (High Use) as utilization increases ... Scenarios based on four charges/month (low), 40 charges/month (medium), and 400 charges/month (high).",
+   "publisher": "Joint Office of Energy and Transportation",
+   "state": {
+    "is": "final",
+    "date": "2024-08-20",
+    "what": "In a national laboratory's example in the same paper, energy and demand charges together were 45% of all the costs a station's operator must earn back.",
+    "url": "https://driveelectric.gov/files/evse-rate-of-return.pdf",
+    "said": "This analysis shows volumetric electricity costs ($/kWh, green oval) and demand charge costs ($/kW, blue oval) account for 45% of net capital and operating expenditures that must be recouped by station operators.",
+    "publisher": "Joint Office of Energy and Transportation"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.tesla.com/support/charging/supercharging-other-evs",
+   "why": "tesla.com answers its robots file with 403: Tesla's price for drivers of other cars was not read"
+  },
+  {
+   "url": "https://investors.evgo.com/",
+   "why": "its robots file answers 403: the third quarter presentation, where the cost of a stall may stand, was not read"
+  },
+  {
+   "url": "https://www.walmart.com/ev-charging",
+   "why": "its robots file cannot be read"
+  },
+  {
+   "url": "https://www.transportationenergy.org/charging-analytics-program/",
+   "why": "needs permission: how the institute counts ports was not read"
+  }
+ ],
+ "not_found": [
+  "Tesla's own price for drivers of other cars: tesla.com refuses automated reading, and its shareholder deck of October 2026 was the only other page of Tesla's considered",
+  "Walmart's own count after 21 August 2026 (100 stores in 20 states): its newsroom, location facts, climate page and 10-Q for October 2026 tell no later one",
+  "How the Transportation Energy Institute counts its 80,547 ports: the NACS page of 20 November 2026 says only that they are US public fast chargers",
+  "The use at which a station pays back: no page read of a filing, a national laboratory or the Department of Energy states one",
+  "The cost of a stall in EVgo's filings: its 10-Q, 10-K, annual report and earnings release of 2026 state none"
+ ],
+ "press_only": [
+  {
+   "what": "Walmart had 158 charging sites with 1,316 stalls in 25 states at the end of November 2026",
+   "url": "https://evchargingstations.com/chargingnews/walmart-ev-charging-december-2026/"
+  }
+ ]
+}
