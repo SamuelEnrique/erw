@@ -754,6 +754,30 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertEqual(R.scaled_twin(two, q, no, "t"), two)
         self.assertEqual(SR.owner_words({"owner": "Founded in 2009 by Kenny Habul; its shareholders are not published", "owner_as": ""}), "Founded in 2009 by Kenny Habul; its shareholders are not published.")
 
+    def test_a_sum_of_held_figures_stands(self):
+        import re
+        import run as R
+        pool = ["7,649,299,403 D4 credits", "requires 9.07 billion RINs", "82,392 ports", "66,700 ports"]
+        held = lambda f: any(re.sub(r"[^\d.]", "", f) == re.sub(r"[^\d.]", "", w) or f in t for t in pool for w in t.split())      # noqa: E731
+        s = "January to November 2026 brought 7,649,299,403, about 84% of the 9.07 billion the agency requires."
+        self.assertEqual(R.summed(s, ["84"], pool, held), ["84"])
+        self.assertEqual(R.summed(s.replace("84%", "74%"), ["74"], pool, held), [])
+        t = "Its count of public ports was 82,392 on 21 December 2026, 15,692 more than on 21 December 2025."
+        self.assertEqual(R.summed(t, ["15,692"], pool, held), ["15,692"])
+        self.assertEqual(R.summed(t.replace("15,692", "15,693"), ["15,693"], pool, held), [])
+
+    def test_a_namesake_and_an_owner_told_once(self):
+        no = lambda *_: None      # noqa: E731
+        row = {"role": "Montana power company", "status": "Subsidiary", "owner": "Berkshire Hathaway Energy Company", "owner_as": "", "ids": {}, "cell": {}, "round": "", "ticker": "", "as_of": ""}
+        self.assertEqual(SR._value(dict(row, role="Nevada utility owned by Berkshire Hathaway Energy; it trades in the West."), ""), "Nevada utility owned by Berkshire Hathaway Energy; it trades in the West.")
+        got = [dict(row, name="NorthWestern Energy", owner="Bright Horizon Energy Corporation (NYSE: HZN)")]
+        out = SR.named_as_owner([{"name": "Bright Horizon Energy Corporation (formerly Black Hills Corporation)", "value": "Two utilities."}], got, None, no)
+        self.assertEqual(out[0]["value"], "Two utilities. Also the owner of NorthWestern Energy.")
+        import run as R
+        s = {"points": [("2021-01-01", 1.0), ("2026-07-01", 7894.0)]}
+        t = "the highest month of the count, which begins in January 2021, was July 2026."
+        self.assertEqual(R.window_edge(t, s, no, "t"), t)
+
     def test_one_deal_of_one_day_is_one_row(self):
         import run as R
         no = lambda *_: None      # noqa: E731

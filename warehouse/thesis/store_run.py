@@ -328,7 +328,7 @@ def _value(row, value):
     lead = re.split(r"[,;(]| and ", re.sub(r"^(?:Owned|Backed) by ", "", own))[0].strip().rstrip(".")
     # (crude try 4: "..., owned by more than 1,400 of its employees. Owned by its employees: more than 1,400 are shareholders.")
     told_ = re.search(r"\bowned by [^.;]*", line)
-    want_ = [w for w in re.findall(r"[A-Za-z]{5,}", lead)]
+    want_ = [w for w in re.findall(r"[A-Za-z]{5,}", lead) if w.lower() not in ("company", "corporation", "limited", "holdings", "local", "regional", "group", "incorporated")]
     if own and told_ and want_ and all(w.lower() in told_.group(0).lower() for w in want_):
         return line
     # EV try 5: IONNA's eight carmakers in its role, and again as "A joint venture of eight automakers: BMW, ..."
@@ -534,7 +534,7 @@ def unlisted(r, name, sec, corp_keys):
     return ids[0] if ids else None
 
 
-def stand(players, got, corp_keys, log, asked=(), listed=None):
+def stand(players, got, corp_keys, log, asked=(), listed=None, said=None):
     """The assembled rows with the store's checked cells as the store has them; a store row the assembly took out for a
     blank or an unconfirmed cell comes back when its role and its status are checked."""
     if not got:
@@ -559,6 +559,12 @@ def stand(players, got, corp_keys, log, asked=(), listed=None):
         if not x["status"] and q.get("status") == "Public":
             # chain 975 (EV, both readers: "Gravity, GRVY, Public", a Korean maker of games): the second reader found no page
             # that states its status, so a listed company that shares its name is not it
+            if (said or {}).get(p["name"]) == "Private":      # the writer of EV try 6: Gravity, private by its notes, a maker of chargers lost for a namesake
+                log(f"    store: {x['name']}: private by its notes; the listed company of that name ({q.get('ticker') or 'no ticker'}) is another")
+                q["status"], q["ticker"] = "Private", ""
+                q["round"] = x["round"] or NO_ROUND_FOUND
+                out.append(q)
+                continue
             log(f"    store: {x['name']}: no page states its status, and the list of tickers matched its name alone ({q.get('ticker') or 'no ticker'}); the row is left out")
             continue
         none_ = listed(x["name"]) if listed and not x["status"] and x["role"] else None
@@ -605,13 +611,18 @@ def named_as_owner(players, got, corp_keys, log):
         core = re.sub(r"\s*\([^)]*\)", "", p["name"]).strip()
         core = re.sub(r",? (?:Inc\.?|LLC|L\.?P\.?|LP|Corp\.?|Corporation|plc|PLC|Ltd\.?|Limited|Partners|Infrastructure|SE|S\.?A\.?|Company|Co\.?|Energy|Group|Holdings)$", "", core).strip() if len(core.split()) > 1 else core
         value = p.get("value") if isinstance(p.get("value"), str) else ""
-        rows_ = []
+        rows_, sole = [], []
         for x in got:
             if len(core) < 3 or x["name"] == p["name"] or not x["owner"] or not (x["role"] and x["status"]) or core.lower() in x["name"].lower():
                 continue
             if re.search(rf"(?<![\w-]){re.escape(core)}(?![\w-])", x["owner"]) and re.sub(r",? (?:LLC|Inc\.?|L\.P\.|LP)$", "", x["name"]) not in value:
                 rows_.append(x["name"])
-        if rows_ and value:
+                if x["status"] == "Subsidiary" and x["owner"].lower().startswith((p["name"].split(" (")[0].lower(), core.lower())) and not re.search(r"%|percent|;| and |jointly|stake|part of", x["owner"]):
+                    sole.append(x["name"])
+        if rows_ and rows_ == sole and value:      # (curtailment try 6: "Also an owner or a backer of" the utility it owns whole)
+            p = dict(p, value=value.rstrip() + f" Also the owner of {', '.join(sole[:-1]) + ' and ' + sole[-1] if len(sole) > 1 else sole[0]}.")
+            log(f"    store: {p['name']}: the owner of {len(sole)} other row(s), and its own row says so")
+        elif rows_ and value:
             said = ", ".join(rows_[:-1]) + (" and " if len(rows_) > 1 else "") + rows_[-1] if len(rows_) <= 5 else ", ".join(rows_[:4]) + f" and {len(rows_) - 4} more"
             p = dict(p, value=value.rstrip() + f" Also an owner or a backer of {said}.")      # ("as that row says", nine times in LNG try 5: a machine's words)
             log(f"    store: {p['name']}: named as an owner in {len(rows_)} other row(s), and its own row says so")

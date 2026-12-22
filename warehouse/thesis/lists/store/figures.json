@@ -245,10 +245,6 @@
    "event": "Drax Power Station in England made 14.98 TWh"
   },
   {
-   "date": "2026-11-23",
-   "event": "Drax said its power station will need"
-  },
-  {
    "date": "2026-07-01",
    "event": "Forisk Consulting, a US forest research firm, put US capacity"
   },
@@ -265,8 +261,12 @@
    "event": "The Netherlands imported 463"
   },
   {
-   "date": "2025-12",
-   "event": "Japan's customs counted 676,477"
+   "date": "2026-10",
+   "event": "Japan's customs counted 653,417"
+  },
+  {
+   "date": "2026-12-14",
+   "event": "EIA counted 74"
   }
  ],
  "biodiesel": [
@@ -305,28 +305,28 @@
    "event": "US crude exports were 4,098 thousand"
   },
   {
-   "date": "2026-12-16",
-   "event": "WTI, the US crude price, averaged USD 89.38"
+   "date": "2026-03-10",
+   "event": "The Energy Information Administration reported"
   },
   {
-   "date": "2026-09",
-   "event": "The Port of Corpus Christi counted crude exports of 2,178,429"
+   "date": "2026-11-30",
+   "event": "The Netherlands took 638 thousand"
   },
   {
-   "date": "2026-02-13",
-   "event": "Enbridge said in its annual report for 2025"
+   "date": "2026-11",
+   "event": "The Port of Corpus Christi counted"
+  },
+  {
+   "date": "2026-05-08",
+   "event": "Enbridge said its Ingleside terminal"
+  },
+  {
+   "date": "2026-11-09",
+   "event": "DHT Holdings said"
   },
   {
    "date": "2026-12-08",
    "event": "Trafigura said in its annual report"
-  },
-  {
-   "date": "2026-11-11",
-   "event": "Teekay Tankers said its Suezmax"
-  },
-  {
-   "date": "2026-11-30",
-   "event": "Japan took 1,084 thousand"
   }
  ],
  "homesolar": [

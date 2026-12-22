@@ -132,9 +132,9 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "status: every page of framfuels.com that opens, Albioma's release of 2 July 2026 and the Sustainable Biomass Program's 2026 audit reports of its mills: none says how it is held",
-    "owner: the same pages name no owner",
-    "round: the same pages give no round"
+    "status: framfuels.com, Albioma's release, the Sustainable Biomass Program's audit: none tells it; Georgia's register of companies refuses the reader (HTTP 403)",
+    "owner: the same pages: none names an owner",
+    "round: the second reader marked what was found wrong: The page tells of Fram selling 80 percent of its mill, Archer Forest Products, to Albioma: a sale of an asset by Fram, not equity raised by Fram Renewable Fuels, LLC, and the page speaks of no round of Fram."
    ],
    "leads": [
     {
@@ -199,7 +199,7 @@
     "class": "investment"
    },
    "gaps": [
-    "status: the second reader marked what was found wrong: the page only says OIC has funded Highland Pellets and that the investment is current; it never says private or names an owner, and the release it links to describes Orion's capital as non-control, senior secured loans, so it does not show the ownership either"
+    "status: OIC's page, its own site and the Arkansas permits: none says how it is held"
    ],
    "leads": [],
    "role": {
@@ -483,15 +483,15 @@
     }
    },
    "owner": {
-    "value": "Macquarie Group and the Danish pension group PKA",
+    "value": "The Macquarie and PKA groups, half each",
     "pages": [
-     "https://www.linklaters.com/about-us/news-and-deals/deals/2024/december/linklaters-advises-the-creditors-on-a-further-restructuring-of-the-tees-renewable-energy-plant"
+     "https://teesrep.co.uk/wp-content/uploads/2026/04/modern-slavery-statement-MGT.pdf"
     ],
-    "said": "operated by MGT Teesside, itself controlled by Macquarie Group and Danish pension group PKA.",
-    "publisher": "Linklaters, counsel to the plant's creditors",
+    "said": "The information included in this statement refers to the financial year 2025/26, ending 31 March 2026. ... MGT is ultimately owned 50/50 between the Macquarie and PKA groups.",
+    "publisher": "MGT Teesside Ltd",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, pellets_v10",
+     "by": "second reader, pellets_v14",
      "day": "2026-12-22"
     },
     "as": "owner"
@@ -640,18 +640,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Was one of the six customers from which Enviva expected substantially all its revenue in 2023. The contracts with the six covered substantially all the pellets that Enviva then expected to sell.",
+    "value": "Agreed to take 420,000 tonnes of pellets a year from Enviva from 2016 to 2026, on the terms that Enviva reported for the end of 2018, so that the contract's term ends in 2026",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1592057/000159205723000004/eva-20221231.htm"
+     "https://www.sec.gov/Archives/edgar/data/1592057/000159205719000003/eva-20181231x10k.htm"
     ],
-    "said": "We expect to derive substantially all our revenues from six customers in 2023, four of which are located in Europe. ... Our contracts with Drax, Lynemouth Power, MGT, Ørsted, Sumitomo, and Mitsubishi, four of which are located in Europe, represent substantially all of our expected product sales volumes in 2023",
-    "publisher": "Enviva Inc. (SEC filing)",
+    "said": "Customer Market Commencement Year Ending Year MTPY ... Ørsted Bioenergy & Thermal Power A/S Europe 2016 2026 420,000",
+    "publisher": "Enviva Partners, LP (SEC filing)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, pellets_v13",
+     "by": "second reader, pellets_v14",
      "day": "2026-12-22"
     },
-    "as_of": "2023-03-01"
+    "as_of": "2019-03-04"
    }
   },
   {
@@ -681,18 +681,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Was one of the six customers from which Enviva expected substantially all its revenue in 2023. The contracts with the six covered substantially all the pellets that Enviva then expected to sell.",
+    "value": "Japanese trading house that agreed to take 180,000 tonnes of pellets a year from Enviva from 2022 to 2037, and 450,000 more a year for 15 years from Enviva's joint venture with John Hancock, on the terms that Enviva reported for the end of 2018",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1592057/000159205723000004/eva-20221231.htm"
+     "https://www.sec.gov/Archives/edgar/data/1592057/000159205719000003/eva-20181231x10k.htm"
     ],
-    "said": "We expect to derive substantially all our revenues from six customers in 2023, four of which are located in Europe. ... Our contracts with Drax, Lynemouth Power, MGT, Ørsted, Sumitomo, and Mitsubishi, four of which are located in Europe, represent substantially all of our expected product sales volumes in 2023",
-    "publisher": "Enviva Inc. (SEC filing)",
+    "said": "Customer Market Commencement Year Ending Year MTPY ... Mitsubishi Corporation Japan 2022 2037 180,000 ... Second Hancock JV Mitsubishi Corporation Japan 2022 15 450,000",
+    "publisher": "Enviva Partners, LP (SEC filing)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, pellets_v13",
+     "by": "second reader, pellets_v14",
      "day": "2026-12-22"
     },
-    "as_of": "2023-03-01"
+    "as_of": "2019-03-04"
    }
   },
   {
@@ -1055,9 +1055,9 @@
   }
  ],
  "gaps": [
-  "Fram Renewable Fuels, LLC: status: every page of framfuels.com that opens, Albioma's release of 2 July 2026 and the Sustainable Biomass Program's 2026 audit reports of its mills: none says how it is held",
-  "Fram Renewable Fuels, LLC: owner: the same pages name no owner",
-  "Fram Renewable Fuels, LLC: round: the same pages give no round",
-  "Highland Pellets, LLC: status: the second reader marked what was found wrong: the page only says OIC has funded Highland Pellets and that the investment is current; it never says private or names an owner, and the release it links to describes Orion's capital as non-control, senior secured loans, so it does not show the ownership either"
+  "Fram Renewable Fuels, LLC: status: framfuels.com, Albioma's release, the Sustainable Biomass Program's audit: none tells it; Georgia's register of companies refuses the reader (HTTP 403)",
+  "Fram Renewable Fuels, LLC: owner: the same pages: none names an owner",
+  "Fram Renewable Fuels, LLC: round: the second reader marked what was found wrong: The page tells of Fram selling 80 percent of its mill, Archer Forest Products, to Albioma: a sale of an asset by Fram, not equity raised by Fram Renewable Fuels, LLC, and the page speaks of no round of Fram.",
+  "Highland Pellets, LLC: status: OIC's page, its own site and the Arkansas permits: none says how it is held"
  ]
 }

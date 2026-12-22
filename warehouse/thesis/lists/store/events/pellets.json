@@ -566,9 +566,9 @@
   },
   {
    "date": "2026-11-03",
-   "what": "Drax, Brookfield, Radiant and Qai announced a partnership to build a very large data centre at Drax Power Station, which could exceed GBP 20 billion in all, of which a first phase of up to 100 MW could receive GBP 2.5 billion; Drax said the station could supply data centres directly from generation it already has.",
-   "kind": "other",
-   "rank": 3,
+   "what": "Drax, Brookfield, Radiant and Qai announced a partnership to build data centres at Drax Power Station, which could exceed GBP 20 billion in all, with GBP 2.5 billion for a first phase of up to 100 MW from early 2028. They aim at up to 500 MW between 2028 and 2031 and at more after 2031, and Drax said the plan can help give the station a long-term future. The first phase still needs planning, regulatory and network approvals and a tenant.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
    "parties": "Drax Group plc; Brookfield; Radiant; Qai",
    "sources": [
     {
@@ -576,13 +576,13 @@
      "title": "Drax, Brookfield, Radiant and Qai announce partnership at Drax Power Station",
      "page_age": "",
      "passages": [
-      "Investment in the full North Yorkshire development could exceed £20bn and initial up to 100MW data centre phase could receive £2.5bn in backing ... Drax Power Station is one of the few UK sites that can provide large-scale reliable power directly to data centre customers by utilising existing and underutilised generation capacity."
+      "total investment in the development could potentially exceed £20bn, including an initial £2.5bn as part of the first phase. ... it can help deliver a long-term future for the power station. ... Phase 1: targeting up to 100MW, operational from Q1 2028 ... Phase 2: ambition to ramp up to 500MW of capacity between 2028 and 2031 ... Phase 3: ambition to develop additional capacity post 2031 ... Progression of the first phase is subject to the timely progression of the necessary planning, as well as receiving the required regulatory and network approvals from Government and the system operator, in addition to securing a suitable tenant for the project."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, pellets_v10",
+      "by": "second reader, pellets_v14",
       "day": "2026-12-22"
      }
     }
@@ -592,23 +592,23 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "Investment in the full North Yorkshire development could exceed £20bn and initial up to 100MW data centre phase could receive £2.5bn in backing ... Drax Power Station is one of the few UK sites that can provide large-scale reliable power directly to data centre customers by utilising existing and underutilised generation capacity.",
+   "said": "total investment in the development could potentially exceed £20bn, including an initial £2.5bn as part of the first phase. ... it can help deliver a long-term future for the power station. ... Phase 1: targeting up to 100MW, operational from Q1 2028 ... Phase 2: ambition to ramp up to 500MW of capacity between 2028 and 2031 ... Phase 3: ambition to develop additional capacity post 2031 ... Progression of the first phase is subject to the timely progression of the necessary planning, as well as receiving the required regulatory and network approvals from Government and the system operator, in addition to securing a suitable tenant for the project.",
    "checked": {
-    "by": "second reader, pellets_v10",
+    "by": "second reader, pellets_v14",
     "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
     "date": "2026-11-23",
-    "what": "Radiant was still in talks with possible tenants for the first phase.",
+    "what": "Drax told investors that supplying data centres beside its services to the grid strengthens the long-term need for the station to run beyond 2031. The second and third phases are to take power straight from the station.",
     "pages": [
-     "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/"
+     "https://www.drax.com/wp-content/uploads/2026/11/Drax-CMD-November-2026-qai-compressed.pdf"
     ],
-    "said": "Radiant, as the project's commercial partner, has been discussing commercial arrangements and requirements with potential tenants for the first phase of the project. These discussions are ongoing.",
+    "said": "Combining system services with data centre supply strengthens long-term need for operation beyond 2031 ... up to 100MW From 2028 Front-of-the-meter Phase 2: ... 500MW 2028-2031 Behind-the-meter Phase 3: ... Additional capacity 2031+ Behind-the-meter",
     "publisher": "Drax Group plc",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, pellets_v10",
+     "by": "second reader, pellets_v14",
      "day": "2026-12-22"
     }
    }
@@ -658,6 +658,70 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, pellets_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10",
+   "what": "Japan's customs counted 653,417 tonnes of wood pellets from the United States in January to October 2026, against 5,084,600 tonnes from Vietnam and 963,697 from Canada.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Japan Customs, Ministry of Finance",
+   "sources": [
+    {
+     "url": "https://www.e-stat.go.jp/en/stat-search/file-download?statInfId=000040532720&fileKind=1",
+     "title": "Trade statistics of Japan, imports by commodity and country, 2026 to October: wood pellets are code 440131000; country 304 is the United States, 302 Canada and 110 Vietnam; Quantity2-Year is metric tons (MT)",
+     "page_age": "",
+     "passages": [
+      "Exp or Imp | Year | HS | Country | Unit1 | Unit2 | Quantity1-Year | Quantity2-Year ... 2 | 2026 | '440131000' | 110 |  | MT | 0 | 5084600 ... 2 | 2026 | '440131000' | 302 |  | MT | 0 | 963697 ... 2 | 2026 | '440131000' | 304 |  | MT | 0 | 653417"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v14",
+      "day": "2026-12-22"
+     }
+    },
+    {
+     "url": "https://www.e-stat.go.jp/en/stat-search/file-download?statInfId=000040524648&fileKind=1",
+     "title": "Trade statistics of Japan, imports by commodity and country, 2025: wood pellets are code 440131000; country 304 is the United States, 302 Canada and 110 Vietnam; Quantity2-Year is metric tons (MT)",
+     "page_age": "",
+     "passages": [
+      "Exp or Imp | Year | HS | Country | Unit1 | Unit2 | Quantity1-Year | Quantity2-Year ... 2 | 2025 | '440131000' | 110 |  | MT | 0 | 5682157 ... 2 | 2025 | '440131000' | 302 |  | MT | 0 | 1292701 ... 2 | 2025 | '440131000' | 304 |  | MT | 0 | 676477"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Exp or Imp | Year | HS | Country | Unit1 | Unit2 | Quantity1-Year | Quantity2-Year ... 2 | 2026 | '440131000' | 110 |  | MT | 0 | 5084600 ... 2 | 2026 | '440131000' | 302 |  | MT | 0 | 963697 ... 2 | 2026 | '440131000' | 304 |  | MT | 0 | 653417",
+   "checked": {
+    "by": "second reader, pellets_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10",
+    "what": "In all of 2025 it counted 676,477 tonnes from the United States, all but 254 of them by the end of October, so 2026 has run slightly below 2025.",
+    "pages": [
+     "https://www.e-stat.go.jp/en/stat-search/file-download?statInfId=000040524648&fileKind=1"
+    ],
+    "said": "2 | 2025 | '440131000' | 304 |  | MT | 0 | 676477 | 23715060 | 0 | 279 | 14059 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28818 | 990051 | 0 | 132986 | 4435169 | 0 | 122515 | 4308085 | 0 | 94710 | 3114182 | 0 | 49435 | 1797368 | 0 | 73376 | 2792782 | 0 | 174104 | 6250817 | 0 | 254 | 12547 | 0 | 0 | 0",
+    "publisher": "Japan Customs, Ministry of Finance (e-Stat)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v14",
      "day": "2026-12-22"
     }
    }
@@ -1009,6 +1073,55 @@
    }
   },
   {
+   "date": "2026-07-01",
+   "what": "Of the three large UK stations that burn pellets, only Drax and Lynemouth lose their present contracts in April 2027 and move to bridge agreements that run to 2031. The Tees station's contract runs to September 2038, because its construction was late.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "MGT Teesside Ltd; Drax Group plc; TTEP Lynemouth Power Ltd",
+   "sources": [
+    {
+     "url": "https://forisk.com/u-k-wood-pellet-demand-post-2027/",
+     "title": "U.K. wood pellet demand post-2027",
+     "page_age": "",
+     "passages": [
+      "Drax Group and Lynemouth power stations have subsidized power contracts that expire in April 2027, while the Teeside contract expires in September 2038 due to delays in construction. ... they have signed “bridge agreements” between when the current contracts end in 2027 and 2031"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Drax Group and Lynemouth power stations have subsidized power contracts that expire in April 2027, while the Teeside contract expires in September 2038 due to delays in construction. ... they have signed “bridge agreements” between when the current contracts end in 2027 and 2031",
+   "checked": {
+    "by": "second reader, pellets_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2024-01",
+    "what": "UK consumers pay for the Tees contract: it gives the station a fixed price for its power, and top-up payments collected through energy bills support that price. The station began to generate under it in September 2023.",
+    "pages": [
+     "https://www.nao.org.uk/wp-content/uploads/2024/01/Report-the-governments-support-for-biomass.pdf"
+    ],
+    "said": "A third large biomass station, MGT Teesside, began generating electricity under a CfD in September 2023. These contracts mean generators receive a fixed price for the electricity they generate, supported by consumer-funded top up payments collected through energy bills",
+    "publisher": "UK National Audit Office",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-06-18",
    "what": "The UK's Financial Conduct Authority closed its investigation of Drax's annual reports for 2021, 2022 and 2023 and what they said on biomass, and found nothing that justified further action.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
@@ -1123,9 +1236,9 @@
   },
   {
    "date": "2026-06",
-   "what": "Alabama proposed a consent order with a USD 40,000 penalty for CM Biomass because its Crossville pellet mill failed particulate tests in July and December 2025; the mill passed a further test on 17 December 2025, before the order was proposed.",
+   "what": "Alabama proposed a consent order with a USD 40,000 penalty for CM Biomass because the dryers of its Crossville pellet mill broke their air permit's limit on particulates. A test in July 2025 found 42.82 pounds an hour against a limit of 25.53, and a second in December 2025 also failed. The mill passed a further test on 17 December 2025, before the order was proposed.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 3,
+   "rank": 2,
    "parties": "CM Biomass (now Northflare Energy); Alabama Department of Environmental Management",
    "sources": [
     {
@@ -1133,26 +1246,26 @@
      "title": "Proposed consent order, CM Biomass",
      "page_age": "",
      "passages": [
-      "On January 20, 2026, the Department received the results of stack tests performed at the Facility on December 17, 2025. Test results indicated a PM average of23,38 lbs/hr, which was 91,4 percent of the applicable emission limit ... The Permittee failed to comply with the Particulate Matter emission standard set forth by Air Permit No. XO 16 for the Drying System by failing stack testing on July 23, 2025, and December 2, 2025. ... The Perrnittee agrees to pay the Department a civil penalty in the amount of $40,000"
+      "Test results indicated a PM average of 42.82 lbs/hr, in violation of the applicable emission limit of 25.53 lbs/hr ... On January 20, 2026, the Department received the results of stack tests performed at the Facility on December 17, 2025. ... The Permittee failed to comply with the Particulate Matter emission standard set forth by Air Permit No. XO 16 for the Drying System by failing stack testing on July 23, 2025, and December 2, 2025. ... The Perrnittee agrees to pay the Department a civil penalty in the amount of $40,000"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, pellets_v2",
-      "day": "2026-12-21"
+      "by": "second reader, pellets_v14",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "On January 20, 2026, the Department received the results of stack tests performed at the Facility on December 17, 2025. Test results indicated a PM average of23,38 lbs/hr, which was 91,4 percent of the applicable emission limit ... The Permittee failed to comply with the Particulate Matter emission standard set forth by Air Permit No. XO 16 for the Drying System by failing stack testing on July 23, 2025, and December 2, 2025. ... The Perrnittee agrees to pay the Department a civil penalty in the amount of $40,000",
+   "read": "2026-12-22",
+   "said": "Test results indicated a PM average of 42.82 lbs/hr, in violation of the applicable emission limit of 25.53 lbs/hr ... On January 20, 2026, the Department received the results of stack tests performed at the Facility on December 17, 2025. ... The Permittee failed to comply with the Particulate Matter emission standard set forth by Air Permit No. XO 16 for the Drying System by failing stack testing on July 23, 2025, and December 2, 2025. ... The Perrnittee agrees to pay the Department a civil penalty in the amount of $40,000",
    "checked": {
-    "by": "second reader, pellets_v2",
-    "day": "2026-12-21"
+    "by": "second reader, pellets_v14",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
@@ -1163,10 +1276,10 @@
     ],
     "said": "26-069-CAP CM Biomass 08/05/2026 $40,000",
     "publisher": "Alabama Department of Environmental Management",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, pellets_v3",
-     "day": "2026-12-21"
+     "by": "second reader, pellets_v14",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1355,14 +1468,14 @@
     "date": "2026-04-29",
     "what": "The deal took effect on 29 April 2026.",
     "pages": [
-     "https://www.epuki.co.uk/press-release/"
+     "https://www.epholding.cz/en/press-releases/ttep-is-created-by-eph-and-totalenergies-a-leading-flexible-power-generation-company-in-europe"
     ],
     "said": "The transaction becomes effective on April 29, 2026.",
-    "publisher": "TTEP",
-    "read": "2026-12-21",
+    "publisher": "EPH",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, pellets_all",
-     "day": "2026-12-21"
+     "by": "second reader, pellets_v14",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1482,7 +1595,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, pellets_v11",
+      "by": "second reader, pellets_v14",
       "day": "2026-12-22"
      }
     }
@@ -1494,21 +1607,21 @@
    "read": "2026-12-22",
    "said": "This is an important measure of the renewable power 2025 14.98 ... Drax Power Station sources of fibre (material used at Drax Power Station) ... Non-woody ... total (t) US 2,608,195 116,112 1,096,284 1,819,805 10,586 161,562 5,812,544 Canada 737,790 74,562 - 77,222 9,777 - 899,351 Latvia 111,997 16,212 9 734,816 - - 863,034 ... Total 3,470,594 207,230 1,127,530 2,698,339 25,543 210,409 7,739,645(1) ... The above tables display tonnages of finished wood pellet equivalents. ... through to the end of the current ... subsidy regime in March 2027.",
    "checked": {
-    "by": "second reader, pellets_v11",
+    "by": "second reader, pellets_v14",
     "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
     "date": "2026-11-23",
-    "what": "From April 2027 to March 2031 the station needs about 3 million tonnes a year, about 2 million from Drax's own mills and 1 million from other producers, because the new contract supports about 6 TWh of output a year, an average load factor of 27 percent.",
+    "what": "From April 2027 to March 2031 the station needs about 3 million tonnes a year, about 2 million from Drax's own mills and 1 million from other producers, which is more than four and a half million tonnes a year less than it burned in 2025. The new contract supports about 6 TWh of output a year; power made for the market beyond that would need more pellets.",
     "pages": [
      "https://www.drax.com/wp-content/uploads/2026/11/Drax-CMD-November-2026-qai-compressed.pdf"
     ],
-    "said": "c.6TWh pa 2027-2031 ... Generation collar, flexible ... 27% av. load factor Apr-27 to Mar-31 ... Biomass requirements ... c.3Mt pa ... c.2Mt own-use ... Third-party supply contracted c.1Mt third-party",
+    "said": "c.6TWh pa 2027-2031 ... Generation collar, flexible ... Biomass requirements ... c.3Mt pa ... c.2Mt own-use ... Third-party supply contracted c.1Mt third-party ... Upside from merchant generation above 6TWh CfD",
     "publisher": "Drax Group plc",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, pellets_v11",
+     "by": "second reader, pellets_v14",
      "day": "2026-12-22"
     }
    }
@@ -1558,6 +1671,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, pellets_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-03",
+   "what": "Drax's accounts assume that Drax Power Station runs until 2039, and that from April 2031 it earns about as much as under the contract that ends in March 2031. The accounts give 2039 as the station's end date, and say that data centres or carbon capture there could put it later.",
+   "kind": "other",
+   "rank": 1,
+   "parties": "Drax Group plc",
+   "sources": [
+    {
+     "url": "https://www.drax.com/wp-content/uploads/2026/03/Drax_AR25_Interactive.pdf",
+     "title": "Annual report and accounts 2025",
+     "page_age": "",
+     "passages": [
+      "Post-March 2031 biomass generation income is based on the assumption that the levels of income forecast under the low carbon dispatchable CfD agreement for the period April 2027 to March 2031 will continue at a similar level of value up to 2039 ... If options, such as UK BECCS or data ... centres, are deployed at Drax Power Station this could result in an extension of the end of station ... life beyond the current assumed end date of 2039."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Post-March 2031 biomass generation income is based on the assumption that the levels of income forecast under the low carbon dispatchable CfD agreement for the period April 2027 to March 2031 will continue at a similar level of value up to 2039 ... If options, such as UK BECCS or data ... centres, are deployed at Drax Power Station this could result in an extension of the end of station ... life beyond the current assumed end date of 2039.",
+   "checked": {
+    "by": "second reader, pellets_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-23",
+    "what": "Drax pointed to the grid's need for its services and to a planned data centre as grounds for running the station beyond 2031.",
+    "pages": [
+     "https://www.drax.com/wp-content/uploads/2026/11/Drax-CMD-November-2026-qai-compressed.pdf"
+    ],
+    "said": "Combining system services with data centre supply strengthens long-term need for operation beyond 2031",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v14",
      "day": "2026-12-22"
     }
    }
@@ -2151,24 +2313,24 @@
    }
   },
   {
-   "date": "2025-12",
-   "what": "Japan's customs counted 676,477 tonnes of wood pellets from the United States in 2025, against 5,682,157 tonnes from Vietnam and 1,292,701 from Canada.",
-   "kind": "record or published count",
-   "rank": 1,
-   "parties": "Japan Customs, Ministry of Finance",
+   "date": "2025-11-28",
+   "what": "Sumitomo and three partners said their 112 MW Sendai Port station in Japan, which burns only biomass, had begun commercial operation in November 2025. Sumitomo owns 45 percent and buys the fuel: pellets, chips and other wood from certified forests.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "Sumitomo Corporation; Tokyo Gas; Hokuriku Electric Power; Sumitomo Corporation Tohoku",
    "sources": [
     {
-     "url": "https://www.e-stat.go.jp/en/stat-search/file-download?statInfId=000040524648&fileKind=1",
-     "title": "Trade statistics of Japan, imports by commodity and country, 2025: wood pellets are code 440131000; country 304 is the United States, 302 Canada and 110 Vietnam; Quantity2-Year is metric tons (MT)",
+     "url": "https://www.tokyo-gas.co.jp/news/press/20251128-01.html",
+     "title": "Sendai Port Biomass Power Plant begins commercial operation (in Japanese)",
      "page_age": "",
      "passages": [
-      "Exp or Imp | Year | HS | Country | Unit1 | Unit2 | Quantity1-Year | Quantity2-Year ... 2 | 2025 | '440131000' | 110 |  | MT | 0 | 5682157 ... 2 | 2025 | '440131000' | 302 |  | MT | 0 | 1292701 ... 2 | 2025 | '440131000' | 304 |  | MT | 0 | 676477"
+      "2025年11月28日 ... 2025年11月から商業運転を開始しました。 ... 発電出力112MW ... 森林認証（注1）取得済みの木質バイオマス（ペレットおよびチップ等）を採用しています。燃料の調達は住友商事が担い ... 住友商事：45％"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, pellets_v13",
+      "by": "second reader, pellets_v14",
       "day": "2026-12-22"
      }
     }
@@ -2178,23 +2340,23 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "Exp or Imp | Year | HS | Country | Unit1 | Unit2 | Quantity1-Year | Quantity2-Year ... 2 | 2025 | '440131000' | 110 |  | MT | 0 | 5682157 ... 2 | 2025 | '440131000' | 302 |  | MT | 0 | 1292701 ... 2 | 2025 | '440131000' | 304 |  | MT | 0 | 676477",
+   "said": "2025年11月28日 ... 2025年11月から商業運転を開始しました。 ... 発電出力112MW ... 森林認証（注1）取得済みの木質バイオマス（ペレットおよびチップ等）を採用しています。燃料の調達は住友商事が担い ... 住友商事：45％",
    "checked": {
-    "by": "second reader, pellets_v13",
+    "by": "second reader, pellets_v14",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "followed",
-    "date": "2026-10",
-    "what": "In the first ten months of 2026 Japan counted 653,417 tonnes from the United States.",
+    "is": "final",
+    "date": "2025-11-28",
+    "what": "The station is in commercial operation.",
     "pages": [
-     "https://www.e-stat.go.jp/en/stat-search/file-download?statInfId=000040532720&fileKind=1"
+     "https://www.tokyo-gas.co.jp/news/press/20251128-01.html"
     ],
-    "said": "Exp or Imp | Year | HS | Country | Unit1 | Unit2 | Quantity1-Year | Quantity2-Year ... 2 | 2026 | '440131000' | 304 |  | MT | 0 | 653417",
-    "publisher": "Japan Customs, Ministry of Finance (e-Stat)",
+    "said": "仙台港バイオマスパワー発電所（以下「本発電所」）は、2025年11月から商業運転を開始しました。",
+    "publisher": "Tokyo Gas, with Sumitomo Corporation",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, pellets_v13",
+     "by": "second reader, pellets_v14",
      "day": "2026-12-22"
     }
    }
@@ -2245,6 +2407,55 @@
     "checked": {
      "by": "second reader, pellets_v2",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2025-10",
+   "what": "Mississippi's environmental regulator approved a changed construction permit and a first Title V air permit for Drax's Amite pellet mill at Gloster, reversing a decision of April 2025. A two-day public hearing came first.",
+   "kind": "licence or permit",
+   "rank": 2,
+   "parties": "Drax Group plc; Mississippi Department of Environmental Quality",
+   "sources": [
+    {
+     "url": "https://www.drax.com/wp-content/uploads/2026/03/Drax_AR25_Interactive.pdf",
+     "title": "Annual report and accounts 2025",
+     "page_age": "",
+     "passages": [
+      "In October 2025, the Amite facility in Gloster, Mississippi ... received unanimous approval from Mississippi Department of ... Environmental Quality for both a modified construction permit ... and an initial Title V operating permit. This reversed an earlier ... decision from April 2025. The approval followed a two-day ... public hearing"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "In October 2025, the Amite facility in Gloster, Mississippi ... received unanimous approval from Mississippi Department of ... Environmental Quality for both a modified construction permit ... and an initial Title V operating permit. This reversed an earlier ... decision from April 2025. The approval followed a two-day ... public hearing",
+   "checked": {
+    "by": "second reader, pellets_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-03",
+    "what": "Drax expected the permits to be formally issued in the first half of 2026.",
+    "pages": [
+     "https://www.drax.com/wp-content/uploads/2026/03/Drax_AR25_Interactive.pdf"
+    ],
+    "said": "Although the final administrative steps ... are still underway, we anticipate that the permits will be formally ... issued in the first half of 2026.",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v14",
+     "day": "2026-12-22"
     }
    }
   },
@@ -2397,7 +2608,7 @@
   },
   {
    "date": "2024-10-04",
-   "what": "Enviva told its creditors that it was bound to supply MGT's Tees station in England with about 1 million tonnes of pellets a year to the end of 2034, a contract it called highly profitable to the extent MGT performs, and that the two meant to amend its volume and pricing after MGT fell about USD 13 million behind.",
+   "what": "Enviva told its creditors that it was bound to supply MGT's Tees station in England with about 1 million tonnes of pellets a year to the end of 2034, a contract it called highly profitable to the extent MGT performs, and that the two meant to amend its volume and pricing. In March 2024 it had lent MGT about USD 20 million: about USD 13 million in cash, with which MGT paid off its debt for earlier pellets, and a shipment of pellets worth about USD 10 million.",
    "kind": "agreement with a buyer or a supplier",
    "rank": 1,
    "parties": "Enviva Inc.; MGT Teesside Ltd",
@@ -2407,13 +2618,13 @@
      "title": "Disclosure statement for the joint chapter 11 plan of Enviva Inc.",
      "page_age": "",
      "passages": [
-      "the MGT Agreement continues until the end of December 31, 2034, unless earlier terminated ... approximately 1 million metric tons of wood pellets each year for use at MGT’s biomass power station. The MGT Agreement is a large, and to the extent MGT performs, highly profitable supply contract. ... as of March 1, 2024, owed EWH approximately $13 million. ... EWH and MGT intend to amend the MGT Agreement on terms mutually acceptable to EWH and MGT, including to incorporate certain contemplated provisions regarding volume, pricing, security, and accounts receivable owed by MGT to EWH."
+      "the MGT Agreement continues until the end of December 31, 2034 ... approximately 1 million metric tons of wood pellets each year ... to the extent MGT performs, highly profitable supply contract. ... On March 7, 2024 ... approximately $20 million working capital loan ... Enviva provided MGT with (a) approximately $13 million in cash, which MGT used to pay off the remainder of its accounts receivable balance with EWH; and (b) a shipment of wood pellets from Enviva’s inventory-not EWH’s-the price of which would otherwise equal approximately $10 million. ... EWH and MGT intend to amend the MGT Agreement on terms mutually acceptable to EWH and MGT, including to incorporate certain contemplated provisions regarding volume, pricing"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, pellets_v11",
+      "by": "second reader, pellets_v14",
       "day": "2026-12-22"
      }
     }
@@ -2423,23 +2634,23 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "the MGT Agreement continues until the end of December 31, 2034, unless earlier terminated ... approximately 1 million metric tons of wood pellets each year for use at MGT’s biomass power station. The MGT Agreement is a large, and to the extent MGT performs, highly profitable supply contract. ... as of March 1, 2024, owed EWH approximately $13 million. ... EWH and MGT intend to amend the MGT Agreement on terms mutually acceptable to EWH and MGT, including to incorporate certain contemplated provisions regarding volume, pricing, security, and accounts receivable owed by MGT to EWH.",
+   "said": "the MGT Agreement continues until the end of December 31, 2034 ... approximately 1 million metric tons of wood pellets each year ... to the extent MGT performs, highly profitable supply contract. ... On March 7, 2024 ... approximately $20 million working capital loan ... Enviva provided MGT with (a) approximately $13 million in cash, which MGT used to pay off the remainder of its accounts receivable balance with EWH; and (b) a shipment of wood pellets from Enviva’s inventory-not EWH’s-the price of which would otherwise equal approximately $10 million. ... EWH and MGT intend to amend the MGT Agreement on terms mutually acceptable to EWH and MGT, including to incorporate certain contemplated provisions regarding volume, pricing",
    "checked": {
-    "by": "second reader, pellets_v11",
+    "by": "second reader, pellets_v14",
     "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
-    "date": "2026-12",
-    "what": "The Tees station still names Enviva as its long-term supplier of biomass.",
+    "date": "2026-04-16",
+    "what": "MGT said its fuel generally comes from one leading supplier and is shipped from the US East Coast.",
     "pages": [
-     "https://teesrep.co.uk/our-responsibilities/"
+     "https://teesrep.co.uk/wp-content/uploads/2026/04/modern-slavery-statement-MGT.pdf"
     ],
-    "said": "Our biomass is provided by our long-term supplier, Enviva. The Fuel is certified under the Sustainable Biomass Program (SBP) scheme.",
-    "publisher": "TeesREP",
+    "said": "fuel is generally supplied from North America by a single leading international supplier, and shipped from East Coast USA ports. ... It was approved by the Board of Directors on 16 April 2026.",
+    "publisher": "MGT Teesside Ltd",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, pellets_v11",
+     "by": "second reader, pellets_v14",
      "day": "2026-12-22"
     }
    }

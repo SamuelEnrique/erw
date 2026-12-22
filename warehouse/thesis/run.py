@@ -2969,6 +2969,35 @@ def in_full(number, line, texts):
     return whole == int(whole) and any(re.search(rf"(?<![\d,]){int(whole):,}(?![\d,]*\d)", t) for t in texts or [])
 
 
+_SAID_STATUS = {}      # a company's status as its notes gave it, before a match by name on the SEC's list made it public
+
+
+def summed(sentence, bad, pool, held):
+    """The figures of `bad` that are the sentence's own sum: a percentage that is one held figure of the sentence over another, or a
+    gap between a held figure of the sentence and a figure its sources hold (exact, a thousand or more). held(f): the sources hold f."""
+    num = r"(\d[\d,]*(?:\.\d+)?)( (?:thousand|million|billion|trillion)\b)?"
+    big = {"": 1, "thousand": 1e3, "million": 1e6, "billion": 1e9, "trillion": 1e12}
+    val = lambda m: float(m.group(1).replace(",", "")) * big[(m.group(2) or "").strip()]      # noqa: E731
+    flat_ = [b.replace(",", "") for b in bad]
+    own = [(m, val(m)) for m in re.finditer(num, sentence) if m.group(1).replace(",", "") not in flat_ and not re.match(r"\s*(?:%|percent)", sentence[m.end():]) and val(m) >= 1000 and not re.fullmatch(r"(?:19|20)\d\d", m.group(0).strip())]
+    own = [v for m, v in own if held(m.group(0))]
+    out = []
+    for b in bad:
+        raw = b.replace(",", "")
+        try:
+            x = float(raw)
+        except ValueError:
+            continue
+        dec = len(raw.split(".")[1]) if "." in raw else 0
+        if re.search(rf"(?<![\d.,]){re.escape(b)}\s*(?:%|percent)\s+of\b", sentence):
+            if any(d and abs(100 * n / d - x) <= 0.5 * 10 ** -dec + 1e-9 for n in own for d in own if n is not d):
+                out.append(b)
+        elif x >= 1000 and dec == 0 and re.search(rf"(?<![\d.,]){re.escape(b)}\b[^.;]{{0,40}}\b(?:more|fewer|less|higher|lower) than\b", sentence):
+            if any(held(f"{int(v + d * x):,}") for v in own for d in (1, -1) if v + d * x >= 1000):
+                out.append(b)
+    return out
+
+
 def only_confirmed(r, t, ids, log, where):
     """(the text without the sentences that hold a number no cited source holds, how many were cut). `ids` is the row's
     own list of sources: a source added because it holds a sentence's figures is appended to it."""
@@ -3059,8 +3088,16 @@ def only_confirmed(r, t, ids, log, where):
             q = re.sub(rf"\b((?:{'|'.join(MONTHS)}) ){now_.year}\b", r"\1", q)
         # (crude try 4: the Japanese state bank writes "USD104 million", and a true sentence with USD 104 million was cut)
         loose = lambda texts: [re.sub(r"\b(USD|EUR|GBP|JPY|CAD|AUD)(?=\d)", r"\1 ", str(t)) for t in texts]      # noqa: E731
+        check_one = lambda f_, texts: chat_ask.unverified(f_, loose(texts)) if texts else [f_]      # noqa: E731
         check = lambda texts: [b for b in (chat_ask.unverified(q, loose(texts)) if texts else re.findall(r"\d[\d,.]*", q)) if b.replace(",", "") not in ident and not in_full(b, q, texts)]      # noqa: E731
         bad = check(pool)
+        # chain 975 (the writers of renewable diesel and EV try 6: "7,649,299,403, about 84% of the 9.07 billion", "82,392 ..., 15,692 more
+        # than" a year before, each a sum of figures the sources do hold): the share or the gap of held figures is no figure without a source
+        if bad:
+            own_sum = summed(s, bad, pool, lambda f_: not check_one(f_, pool))
+            if own_sum:
+                log(f"    {where}: {own_sum} worked out from figures its sources hold: {s[:100]!r}")
+                bad = [b for b in bad if b not in own_sum]
         if bad:
             # a figure the row's own sources do not hold may stand in a passage another source of the run gives: that
             # source is then added to the row's sources (at most two), so the figure still stands beside a source that
@@ -3955,7 +3992,7 @@ def window_edge(text, s, log, where):
     holds says where the series begins, in a sentence of its own."""
     pts = [p for p in s.get("points") or [] if p[1] is not None]
     first = str(pts[0][0])[:4] if pts else ""
-    if not first.isdigit() or re.search(rf"\b(?:begins?|starts?|since|from) (?:in )?{first}\b", text):
+    if not first.isdigit() or re.search(rf"\b(?:begins?|starts?|since|from) (?:in )?(?:(?:\d{{1,2}} )?(?:{'|'.join(MONTHS)}) )?{first}\b", text):
         return text
     if re.search(rf"\bfrom (?:\d{{1,2}} )?(?:[A-Z][a-z]+ )?{first} (?:to|on)\b", text):      # (renewable gas try 5: "from 25 April 2022 to ... . The series begins in 2022.", of a series held from 2013)      # (crude try 4: "of the weeks from May 2022 on. The series begins in 2022.")      # chain 930 (C110): a span stated says where it begins
         return text
@@ -4164,7 +4201,9 @@ def title_direction(title, s, log=None, where=""):
             falls = bool(re.search(r"\b(?:fell|fallen|dropped|declined|eased|down)\b", then_.group(3)))
             prev = (max if falls else min)(there, key=lambda p: float(p[1]))
     d = float(last[1]) - float(prev[1])
-    up, down = bool(_UP.search(title)), bool(_DOWN.search(title))
+    # (curtailment try 6: "puts nearly all its curtailed solar down to local congestion" read as a fall)
+    plain_ = re.sub(r"\bputs?\b(?:(?! but | while |[;,]).)*?\bdown to\b", "names", title)
+    up, down = bool(_UP.search(plain_)), bool(_DOWN.search(plain_))
     flat = abs(d) <= 1e-9 * max(1.0, abs(float(prev[1])))
     # chain 825 (both verdicts on run 1a6cba): "Uprates have added to the licensed capacity" over the fleet's capacity
     # (whose rise was two new reactors), "stays at the top of all power sources" over a nuclear series alone. A title
@@ -4173,7 +4212,7 @@ def title_direction(title, s, log=None, where=""):
     # chain 845 (both readers of datacenter try 4: "Texas power plants connect faster than the California ones" over a
     # series of Texas alone): a comparison with a place the series' own title does not name is one it cannot show
     other = re.search(r"\bthan (?:in |the |those (?:in|of) )?([A-Z][A-Za-z]{3,})", title)
-    if not reach and other and other.group(1).lower() not in clean(s.get("title", "")).lower():
+    if not reach and other and other.group(1) not in MONTHS and other.group(1).lower() not in clean(s.get("title", "")).lower():      # (home solar try 4: "in September than April")
         reach = other
     # chain 905 (both readers of storage try 1: "Ancillary services make up a smaller share of battery revenue" over the
     # level of ancillary revenue per MW): a share or a proportion is claimed only over a series that is one
@@ -5552,6 +5591,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             ticker = ""
         elif (listed or ticker) and status != "Public":
             log(f"    company {name}: status {status!r} -> 'Public' ({'the SEC list of tickers has it on an exchange' if listed else 'its ticker ' + ticker + ' is in the SEC list'})")
+            _SAID_STATUS[name] = status
             status = "Public"
         elif status == "Public" and not (listed or ticker):
             # "Public" with no ticker and no issuer on the SEC list is a guess (a run of 6 December gave it to Orano, which
@@ -5778,7 +5818,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     for p in [p for p in players if any(set(tb.corp_keys(p["name"])) & set(tb.corp_keys(n_)) for n_ in aside_)]:      # time to connect try 6: Pattern Energy, back from another niche's list
         log(f"    company {p['name']}: left aside for this niche in aside.json; not a row")
         players = [q for q in players if q is not p]
-    players = st_.stand(players, getattr(r, "store_rows", None), tb.corp_keys, log, asked=m2["incumbents"]["players"], listed=lambda n_: st_.unlisted(r, n_, tb.sec_listed(), tb.corp_keys))      # chain 975: a checked cell stands
+    players = st_.stand(players, getattr(r, "store_rows", None), tb.corp_keys, log, asked=m2["incumbents"]["players"], said=_SAID_STATUS, listed=lambda n_: st_.unlisted(r, n_, tb.sec_listed(), tb.corp_keys))      # chain 975: a checked cell stands
     inc_ids = sorted({i for p in players for i in p["sources"]})
     risks = []
     for x in m2["risks"]["risks"]:

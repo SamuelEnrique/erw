@@ -118,15 +118,15 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Loads crude for export at its terminal on the Houston Ship Channel, at up to 2.9 million barrels a day, and at Beaumont Marine West on the Neches River, both in Texas. It also owns half of a terminal at Corpus Christi that loads crude onto ocean-going ships.",
+    "value": "Loads crude for export at its terminal on the Houston Ship Channel, at up to 2.9 million barrels a day, and at Beaumont, Texas. The Sea Port Oil Terminal (SPOT), a crude port about 30 nautical miles off Texas, was its project: it received the federal license in April 2024, and at the end of 2025 had made no final investment decision.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231.htm"
     ],
-    "said": "Our 50% ownership interest in the terminal is held indirectly through our equity method investment in Eagle Ford Terminals Corpus Christi LLC. ... The EHT marine terminal located on the Houston Ship Channel includes export assets capable of loading up to 2.9 MMBPD of crude oil. ... The Beaumont Marine West marine terminal is located on the Neches River near Beaumont, Texas. This terminal includes three deep-water docks and one barge dock that facilitate the exporting and importing of crude oil and related products. ... The Corpus Christi marine terminal, located in Corpus Christi, Texas, is capable of loading ocean-going vessels with either crude oil or condensate. The terminal includes one deep-water ship dock",
-    "publisher": "Enterprise Products Partners",
+    "said": "The EHT marine terminal located on the Houston Ship Channel includes export assets capable of loading up to 2.9 MMBPD of crude oil. ... The Beaumont Marine West marine terminal is located on the Neches River near Beaumont, Texas. This terminal includes three deep-water docks and one barge dock that facilitate the exporting and importing of crude oil ... The Sea Port Oil Terminal (“SPOT”) is a proposed deepwater crude oil export facility ... a fixed platform located approximately 30 nautical miles off the Texas coast ... In April 2024, we received the deepwater port license for SPOT from the U.S. Department of Transportation’s Maritime Administration. While we have not made a final investment decision, we continue to hold the license",
+    "publisher": "Enterprise Products Partners (10-K for 2025)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude_v12",
+     "by": "second reader, crude_v13",
      "day": "2026-12-22"
     },
     "as_of": "2025-12-31"
@@ -353,15 +353,15 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Leads the development of Texas GulfLink, a planned port about 30 miles off Freeport, Texas, that would load very large crude carriers full at sea. It announced the start of construction in May 2026.",
+    "value": "Leads the development of Texas GulfLink, a crude export port planned about 30 miles off Freeport, Texas, that would fill very large crude carriers at sea. It announced the start of construction in May 2026, with money from the trade agreement between the United States and Japan.",
     "pages": [
      "https://www.texasgulflink.com/sentinel-midstream-advances-texas-gulflink-deepwater-port/"
     ],
-    "said": "Sentinel will lead the development of Texas GulfLink, overseeing construction, commercial operations, and long-term management of the terminal. ... Upon this commencement, Texas GulfLink will immediately begin construction of its deepwater crude oil export terminal ... will be located approximately 30 miles off the coast west of Freeport, Texas, in the Gulf of America. Once complete, it will have the capability to fully load Very Large Crude Carriers (VLCCs) offshore",
+    "said": "today announced the commencement of its Texas GulfLink deepwater port (Texas GulfLink or the Project), marking a significant milestone enabled by funding received pursuant to the U.S.-Japan Trade Agreement. ... Sentinel will lead the development of Texas GulfLink, overseeing construction, commercial operations, and long-term management of the terminal. ... Upon this commencement, Texas GulfLink will immediately begin construction of its deepwater crude oil export terminal ... will be located approximately 30 miles off the coast west of Freeport, Texas, in the Gulf of America. Once complete, it will have the capability to fully load Very Large Crude Carriers (VLCCs) offshore",
     "publisher": "Sentinel Midstream",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude_v1",
+     "by": "second reader, crude_v13",
      "day": "2026-12-22"
     },
     "as_of": "2026-05-05"
@@ -781,19 +781,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Sells tracking and analysis of oil and gas cargoes at sea, crude oil among them.",
+    "value": "Sells live data on crude, fuels, LNG and freight at sea to traders, charterers and shipping firms. In April 2026 it borrowed USD 50 million from Oxford Finance to pay for new products and expansion abroad.",
     "pages": [
-     "https://www.vortexa.com/"
+     "https://assets.ctfassets.net/flb0vcva9nx7/6hpLHzSx3XCIXpQOXqbvCq/c8266b156edebc4623bd4341cb5ff826/Vortexa_Oxford_-_Press_Release_-_April_14th_2026.pdf"
     ],
-    "said": "Track global flows of crude, clean and dirty products, and LNG, down to grade level",
+    "said": "London, UK - 14th April, 2026 - Vortexa, a leading provider of real-time global energy and freight analytics, today announced a $50m strategic debt financing with Oxford Finance LLC ... This financing will accelerate investment in product innovation and global expansion ... Vortexa gives traders, analysts, charterers and shipping professionals the clarity to act confidently in complex, opaque markets. Its intuitive web-based platform, powerful API and SDK deliver the most complete view of global crude, refined products, LNG and freight movements.",
     "publisher": "Vortexa",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude 2",
-     "day": "2026-12-21"
+     "by": "second reader, crude_v13",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-12-21",
-    "part": "Software, data and prices"
+    "as_of": "2026-04-14"
    }
   },
   {
@@ -1463,18 +1462,18 @@
    ],
    "leads": [],
    "role": {
-    "value": "Captures the exhaust of ships at berth from barges, tankers among them. In April 2026 it already served tankers in Southern California for Olympus, Shell and MOL Chemical, and agreed to serve TransMontaigne's Martinez and Richmond terminals in Northern California, where the state's rule reaches tankers on 1 January 2027.",
+    "value": "Captures the exhaust of ships at berth from barges in California, tankers among them. In June 2026 Bain Capital committed USD 150 million of financing for its next barges, part of it to refinance the debt it had, before California's rule for tankers of 1 January 2027.",
     "pages": [
-     "https://www.staxengineering.com/stax-hub/stax-engineering-transmontaigne-exclusive-agreement/"
+     "https://www.staxengineering.com/stax-hub/stax-engineering-150m-financing-bain-capital-maritime-emissions-capture-carb-2027/"
     ],
-    "said": "Agreement helps advance tanker compliance ahead of CARB’s Jan. 1, 2027 Northern California at-berth deadline ... STAX will service vessels calling at TransMontaigne’s Martinez and Richmond facilities, ensuring compliance with the Jan. 1, 2027 deadline for tanker vessels under the California Air Resources Board’s (CARB) At-Berth Regulation. ... STAX’s signature green barges have become a familiar presence across California ports, capturing emissions from vessels at berth. ... STAX already services tankers in Southern California for partners such as Olympus, Shell, and MOL Chemical",
+    "said": "June 30, 2026 - STAX Engineering, a pioneer in maritime emissions capture and control, today announced a $150 million financing commitment from Bain Capital’s Private Capital Group to fund contracted builds through 2027 ... ahead of the January 1, 2027 tanker compliance deadline under the California Air Resources Board’s (CARB) At-Berth Regulation. ... Bain Capital is serving as the sole financing partner on the transaction, which refinances STAX’s existing debt and provides new capital investment to complete contracted builds through 2027. ... STAX’s barge-based system was built for these operational realities",
     "publisher": "STAX Engineering",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude_v11",
+     "by": "second reader, crude_v13",
      "day": "2026-12-22"
     },
-    "as_of": "2026-04-16"
+    "as_of": "2026-06-30"
    }
   },
   {
@@ -1497,22 +1496,22 @@
    "round": null,
    "gaps": [
     "status: JBIC's releases of 1 May, 14 August and 13 November 2026 call it a US company set up with JBIC's equity and do not say how the rest is held",
-    "round: JBIC's releases give its loans, and no amount of equity"
+    "round: JBIC's three releases of 2026 give its loans, told in the role, and no amount of equity"
    ],
    "leads": [],
    "role": {
-    "value": "Invests in a crude oil export terminal planned in deep water off the Texas coast, built to load the largest tankers directly. JBIC and private banks lent it about USD 313 million for the first investment, in April 2026.",
+    "value": "A US company set up with equity from the Japan Bank for International Cooperation to invest in a US crude transport and export project. The bank raised the ceiling of its loan to it in October 2026, from about USD 138 million to about USD 283 million; with private banks beside it the whole is about USD 850 million.",
     "pages": [
-     "https://www.jbic.go.jp/en/information/press/press-2026/press_00016.html"
+     "https://www.jbic.go.jp/en/information/press/press-2026/press_00100.html"
     ],
-    "said": "signed on April 17 a loan agreement amounting to approximately USD104 million with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC. The loan is co-financed with private financial institutions, bringing the total co-financing amount to approximately USD313 million. ... The loan is intended to provide the funds necessary for JI2 to invest in a crude oil transportation and export infrastructure project ... This loan corresponds to the initial investment for this project. This project will develop a crude oil export terminal in deep waters off the coast of Texas, capable of directly berthing and loading very large crude carriers (VLCCs).",
+    "said": "increased on October 20 the maximum amount of financing available under its loan agreement with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC, to approximately USD283 million (from approximately USD138 million*1). The loan is co-financed with private financial institutions, bringing the total co-financing amount to approximately USD850 million. ... The loan is intended to provide the funds necessary for JI2 to invest in a crude oil transportation and export infrastructure project",
     "publisher": "Japan Bank for International Cooperation",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude_v12",
+     "by": "second reader, crude_v13",
      "day": "2026-12-22"
     },
-    "as_of": "2026-05-01"
+    "as_of": "2026-11-13"
    }
   },
   {
@@ -1769,6 +1768,6 @@
  "gaps": [
   "STAX Engineering: owner: not looked at again in this fill: the store's cell stands",
   "Japan Invest 2 LLC: status: JBIC's releases of 1 May, 14 August and 13 November 2026 call it a US company set up with JBIC's equity and do not say how the rest is held",
-  "Japan Invest 2 LLC: round: JBIC's releases give its loans, and no amount of equity"
+  "Japan Invest 2 LLC: round: JBIC's three releases of 2026 give its loans, told in the role, and no amount of equity"
  ]
 }
