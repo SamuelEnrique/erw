@@ -340,7 +340,7 @@
     "computed": [
      {
       "figure": "58",
-      "how": "21,184 * 1,000 / (4,202 * 8,760) * 100"
+      "how": "21,184 * 1000 / (4,202 * 8,760) * 100"
      }
     ],
     "url": "https://www.sec.gov/Archives/edgar/data/1013871/000101387126000004/nrg-20251231.htm",
@@ -647,7 +647,7 @@
     "part": "Plant equipment, upkeep and emission controls",
     "as_of": "2026-12-22",
     "url": "https://www.geckorobotics.com/power",
-    "said": "is helping power plants optimize CapEx, enhance safety",
+    "said": "integrates robot-collected data layers with disparate data sources into one system. ... is helping power plants optimize CapEx, enhance safety",
     "publisher": "Gecko Robotics"
    },
    "status": {
@@ -815,7 +815,7 @@
  "plants": [
   {
    "url": "https://www.sec.gov/Archives/edgar/data/811156/000081115626000032/cms-20260930.htm",
-   "said": "",
+   "said": "J.H. Campbell Generating Complex, a three-unit coal-fueled electric generating facility comprised of Units 1 and 2, which are wholly owned by Consumers, and Unit 3, which Consumers jointly owns with the Michigan Public Power Agency, holding a 4.80-percent interest",
    "publisher": "CMS Energy",
    "plant": "J.H. Campbell, Michigan",
    "owner": "Consumers Energy (Units 1 and 2, and most of Unit 3, shared with the Michigan Public Power Agency and Wolverine)",
@@ -1349,7 +1349,7 @@
   },
   {
    "url": "https://navenergy.com/aps-extends-four-corners-power-plant-operations-beyond-2031/",
-   "said": "FARMINGTON, N.M., Oct. 1, 2026 - Navajo Transitional Energy Company, LLC (NTEC) welcomed the decision by Arizona Public Service to extend the operation of the... APS Extends Four Corners Power Plant Operations Beyond 2031 Navajo Transitional Energy Company Hit enter to search or ESC to close About Us Community Support Navajo Communities PRB Communities Leadership Our History Safety Stewardship & Reclamation Our Operations Coal Antelope Cordero Rojo Navajo Spring Creek Generation & Transmission Four Corners Power Plant Helium Lithium NavEnergy Hub Carbon Capture Gas Solar Transmission Contribution to the Nation Community Support CHRP Program Education NTEC Community Benefit Fund College Scholarships STEM Scholarship Application News Resolutions of Support Careers News APS Extends Four Corners Power Plant Operations Beyond 2031 By Lauren BurgessOctober 1, 2026October 5th, 2026No Comments FARMINGTON, N.M., Oct. 1, 2026 - Navajo Transitional Energy Company, LLC (NTEC) welcomed the decision by Arizona Public Service to extend the operation of the Four Corners Power Plant (FCPP) beyond 2031. NTEC's Navajo Mine provides the necessary coal for the operation of the plant and is positioned to meet the needs of FCPP well into the future.",
+   "said": "welcomed the decision by Arizona Public Service to extend the operation of the Four Corners Power Plant (FCPP) beyond 2031. NTEC's Navajo Mine provides the necessary coal for the operation of the plant",
    "publisher": "Navajo Transitional Energy Company",
    "gap": "",
    "date": "2026-10-01",

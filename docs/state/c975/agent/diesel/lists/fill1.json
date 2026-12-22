@@ -1,0 +1,1521 @@
+{
+ "key": "diesel",
+ "niche": "US diesel exports",
+ "geography": "United States",
+ "by": "filler, diesel 1",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Valero Energy",
+   "role": {
+    "value": "Runs 14 refineries in the United States, Canada and the United Kingdom and sells in Latin America too. They made 1,162 thousand barrels a day of diesel and other distillates in the third quarter of 2026, and its US Gulf Coast plants earned a refining margin of USD 37.55 a barrel, against USD 12.21 a year before.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026066795/a9302026exh9901earningsrel.htm",
+    "said": "sells its products primarily in the United States (U.S.), Canada, the United Kingdom (U.K.), Ireland, and Latin America. Valero operates 14 petroleum refineries located in the U.S., Canada, and the U.K. ... Distillates 1,162 1,201 1,146 1,130 ... U.S. Gulf Coast region (h) (k) ... Refining margin per barrel of throughput $ 37.55 $ 12.21 $ 26.32 $ 11.24",
+    "publisher": "Valero Energy",
+    "as_of": "2026-09-30",
+    "part": "Refineries"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026068387/a10302026exh9901pressrelea.htm",
+    "said": "Valero Energy Corporation (NYSE: VLO, \"Valero\")",
+    "publisher": "Valero Energy",
+    "ticker": "NYSE: VLO"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Marathon Petroleum",
+   "role": {
+    "value": "Shipped 531 thousand barrels a day of refined products abroad in the third quarter of 2026, against 397 thousand a year before. Its refineries made 1,210 thousand barrels a day of distillates, against 1,103 thousand.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000071/mpc-20260930.htm",
+    "said": "Distillates 1,210 1,103 1,122 1,083 ... Refined product export sales volumes (mbpd)(b) 531 397 444 394 ... Represents fully loaded refined product export cargoes for each time period.",
+    "publisher": "Marathon Petroleum (10-Q)",
+    "as_of": "2026-09-30",
+    "part": "Refineries"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000069/mpcq32026earningsrelease.htm",
+    "said": "Marathon Petroleum Corp. (NYSE: MPC) today reported",
+    "publisher": "Marathon Petroleum",
+    "ticker": "NYSE: MPC"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Phillips 66",
+   "role": {
+    "value": "Refiner that turned a record 41% of what it ran into distillates in the third quarter of 2026. It kept a realized margin of USD 38.00 a barrel, against USD 24.08 in the second quarter.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000035/psx-2026930_ex991.htm",
+    "said": "Third-quarter record distillate yield of 41% ... Realized refining margins (dollars per barrel)2 $ 38.00 24.08",
+    "publisher": "Phillips 66",
+    "as_of": "2026-09-30",
+    "part": "Refineries"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000035/psx-2026930_ex991.htm",
+    "said": "Phillips 66 (NYSE: PSX) announced third-quarter earnings.",
+    "publisher": "Phillips 66",
+    "ticker": "NYSE: PSX"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Motiva Enterprises",
+   "role": {
+    "value": "Runs the largest refinery in North America, at Port Arthur, Texas, with a throughput of 730,000 barrels a day, and markets its fuels throughout the Americas.",
+    "url": "https://www.motiva.com/about-us",
+    "said": "Motiva refines, distributes, and markets petroleum products throughout the Americas. Our Port Arthur Manufacturing Complex in Port Arthur, Texas is comprised of North America's largest refinery with a total throughput of 730,000 barrels a day",
+    "publisher": "Motiva Enterprises",
+    "as_of": "2026-12-22",
+    "part": "Refineries"
+   },
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://www.motiva.com/about-us",
+    "said": "We are wholly owned by Saudi Aramco.",
+    "publisher": "Motiva Enterprises"
+   },
+   "owner": {
+    "value": "Saudi Aramco",
+    "url": "https://www.motiva.com/about-us",
+    "said": "We are wholly owned by Saudi Aramco.",
+    "publisher": "Motiva Enterprises",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   }
+  },
+  {
+   "name": "Citgo Petroleum",
+   "role": {
+    "value": "Runs three refineries, at Lake Charles in Louisiana, Corpus Christi in Texas and Lemont in Illinois, that can process up to 829,000 barrels a day.",
+    "url": "https://www.citgo.com/what-we-do/refineries/",
+    "said": "Processing up to 829,000 barrels a day, our refineries in Lake Charles, Lemont and Corpus Christi",
+    "publisher": "Citgo Petroleum",
+    "as_of": "2026-12-22",
+    "part": "Refineries"
+   },
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://www.citgo.com/who-we-are/venezuela/",
+    "said": "U.S.-based PDV Holding, a holding company incorporated in Delaware and headquartered in Texas, is the indirect sole stockholder of CITGO Petroleum Corporation",
+    "publisher": "Citgo Petroleum"
+   },
+   "owner": {
+    "value": "PDV Holding, which belongs to Petroleos de Venezuela (PDVSA), the Venezuelan state oil company",
+    "url": "https://www.citgo.com/who-we-are/venezuela/",
+    "said": "(PDVSA), the Venezuelan state oil company, owns 100% of the stock of PDV Holding. U.S.-based PDV Holding, a holding company incorporated in Delaware and headquartered in Texas, is the indirect sole stockholder of CITGO Petroleum Corporation",
+    "publisher": "Citgo Petroleum",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   }
+  },
+  {
+   "name": "PBF Energy",
+   "role": {
+    "value": "Refiner with plants in California, Delaware, Louisiana, New Jersey and Ohio that ran 923.8 thousand barrels a day in the third quarter of 2026, at a gross refining margin of USD 34.56 a barrel without special items, against USD 9.00 a year before.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000039/a991pressreleaseq3-26.htm",
+    "said": "operating, through its subsidiaries, oil refineries and related facilities in California, Delaware, Louisiana, New Jersey, and Ohio ... Crude oil and feedstocks throughput (bpd in thousands) 923.8 871.0 885.4 814.0 ... Gross refining margin, excluding special items, per barrel of throughput (Note 4, Note 10) $ 34.56 $ 9.00 $ 22.96 $ 7.89",
+    "publisher": "PBF Energy",
+    "as_of": "2026-09-30",
+    "part": "Refineries"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000039/a991pressreleaseq3-26.htm",
+    "said": "PBF Energy Inc. (NYSE:PBF) today reported",
+    "publisher": "PBF Energy",
+    "ticker": "NYSE: PBF"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "HF Sinclair",
+   "role": {
+    "value": "Inland and western refiner, 30% of whose sales are diesel. It earned an adjusted gross margin of USD 54.22 a barrel sold in the third quarter of 2026, against USD 19.16 a year before.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1915657/000191565726000071/dinoex99109-30x2026.htm",
+    "said": "Adjusted refinery gross margin was $54.22 per produced barrel sold, a 183% increase compared to $19.16 for the third quarter of 2025. ... Diesel fuels 30 % 32 % 30 % 33 %",
+    "publisher": "HF Sinclair",
+    "as_of": "2026-09-30",
+    "part": "Refineries"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1915657/000191565726000071/dinoex99109-30x2026.htm",
+    "said": "HF Sinclair Corporation (NYSE and NYSE Texas, Inc.: DINO)",
+    "publisher": "HF Sinclair",
+    "ticker": "NYSE: DINO"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Chevron",
+   "role": {
+    "value": "Its US refineries ran a record 1.09 million barrels a day of crude in the third quarter of 2026. Its US refining and fuel sales business earned USD 3,585 million, against USD 638 million a year before.",
+    "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000196/a09302026ex9918-k.htm",
+    "said": "U.S. refinery crude unit throughput set a new record of 1.09 million barrels per day ... U.S. Downstream Unit 3Q 2026 2Q 2026 3Q 2025 YTD 2026 YTD 2025 Earnings / (Loss) $ MM $ 3,585 $ 2,411 $ 638",
+    "publisher": "Chevron",
+    "as_of": "2026-09-30",
+    "part": "Refineries"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000196/a09302026ex9918-k.htm",
+    "said": "Chevron Corporation (NYSE: CVX) reported earnings",
+    "publisher": "Chevron",
+    "ticker": "NYSE: CVX"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Colonial Pipeline",
+   "role": {
+    "value": "The largest pipeline system for refined fuels in the United States, about 5,500 miles from Texas to New York. It carries Gulf Coast fuel to the East Coast, which competes with buyers abroad for it.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1406234/000117184325002037/exh_991.htm",
+    "said": "Colonial is comprised of the largest refined products system in the U.S., spanning approximately 5,500 miles between Texas and New York.",
+    "publisher": "Brookfield Infrastructure",
+    "as_of": "2025-04-03",
+    "part": "Product pipelines"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001406234/000140623426000008/bipq32026ex991.htm",
+    "said": "On July 31, 2025, Brookfield Infrastructure, alongside institutional partners (the \"Colonial consortium\"), completed the acquisition of Colonial Enterprises Inc. (\"Colonial\"), the largest refined products pipeline system in the U.S.",
+    "publisher": "Brookfield Infrastructure (third quarter 2026 report)"
+   },
+   "owner": {
+    "value": "Brookfield Infrastructure and its institutional partners; the listed partnership's own share is 15%",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001406234/000140623426000008/bipq32026ex991.htm",
+    "said": "On July 31, 2025, Brookfield Infrastructure, alongside institutional partners (the \"Colonial consortium\"), completed the acquisition of Colonial Enterprises Inc. (\"Colonial\"), the largest refined products pipeline system in the U.S. ... with the partnership having an effective 15% interest",
+    "publisher": "Brookfield Infrastructure (third quarter 2026 report)",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   }
+  },
+  {
+   "name": "Explorer Pipeline",
+   "role": {
+    "value": "Carries refined fuels from the Gulf Coast to the Midwest, the inland buyers who compete with exports, on a line that can move 660 thousand barrels a day.",
+    "url": "https://www.expl.com/",
+    "said": "REFINED PRODUCTS PIPELINE TRANSPORTATION From the Gulf Coast to the Midwest ... 660K Barrels a Day Of Capacity",
+    "publisher": "Explorer Pipeline",
+    "as_of": "2026-12-22",
+    "part": "Product pipelines"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.expl.com/2205-2/",
+    "said": "Explorer is owned by Shell Midstream Operating LLC, MPLX Operations LLC, ET CC Holdings LLC, and Phillips 66 Partners Holdings LLC.",
+    "publisher": "Explorer Pipeline"
+   },
+   "owner": {
+    "value": "Units of Shell, MPLX, Energy Transfer (ET CC Holdings) and Phillips 66",
+    "url": "https://www.expl.com/2205-2/",
+    "said": "Explorer is owned by Shell Midstream Operating LLC, MPLX Operations LLC, ET CC Holdings LLC, and Phillips 66 Partners Holdings LLC.",
+    "publisher": "Explorer Pipeline",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   }
+  },
+  {
+   "name": "Kinder Morgan",
+   "role": {
+    "value": "Its pipelines delivered 363 thousand barrels a day of diesel in the third quarter of 2026, against 373 thousand a year before. It also stores fuels in tanks on the Houston Ship Channel, where a customer's refinery closed in 2025.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1506307/000150630726000132/kmi-20260930.htm",
+    "said": "Diesel fuel 363 373 354 359 ... partially offset by the effects of a customer's closure of its refinery in 2025 at our Houston Ship Channel facilities",
+    "publisher": "Kinder Morgan (10-Q)",
+    "as_of": "2026-09-30",
+    "part": "Product pipelines"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://investor.phillips66.com/financial-information/news-releases/news-release-details/2026/Phillips-66-Kinder-Morgan-and-HF-Sinclair-Announce-Final-Investment-Decision-for-Western-Gateway-Pipeline/default.aspx",
+    "said": "Kinder Morgan, Inc. (NYSE: KMI)",
+    "publisher": "Phillips 66, Kinder Morgan and HF Sinclair",
+    "ticker": "NYSE: KMI"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "ONEOK",
+   "role": {
+    "value": "Its refined fuel pipelines shipped 1,615 thousand barrels a day in the third quarter of 2026, against 1,526 thousand a year before.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1039684/000103968426000039/oke-20260930.htm",
+    "said": "Refined Products volumes shipped (MBbl/d) 1,615 1,526 1,604 1,477",
+    "publisher": "ONEOK (10-Q)",
+    "as_of": "2026-09-30",
+    "part": "Product pipelines"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1039684/000103968426000039/oke-20260930.htm",
+    "said": "Common stock, par value of $0.01 OKE New York Stock Exchange",
+    "publisher": "ONEOK (10-Q)",
+    "ticker": "NYSE: OKE"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Enterprise Products Partners",
+   "role": {
+    "value": "Its marine terminals for refined products and petrochemicals handled 413 thousand barrels a day in the third quarter of 2026, against 347 thousand a year before. The refined products terminal at Beaumont, Texas gained 62 thousand of that.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000031/epd-20260930.htm",
+    "said": "Marine terminal volumes, primarily refined products and petrochemicals (MBPD) 413 347 405 329 ... Refined products marine terminal volumes at Beaumont increased 62 MBPD quarter-to-quarter.",
+    "publisher": "Enterprise Products Partners (10-Q)",
+    "as_of": "2026-09-30",
+    "part": "Marine terminals"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000031/epd-20260930.htm",
+    "said": "the common units of which are listed on the New York Stock Exchange (\"NYSE\") under the ticker symbol \"EPD.\"",
+    "publisher": "Enterprise Products Partners (10-Q)",
+    "ticker": "NYSE: EPD"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Buckeye Partners",
+   "role": {
+    "value": "Owns more than 130 terminals for petroleum products, with about 125 million barrels of tank space, and over 5,000 miles of US pipelines.",
+    "url": "https://www.buckeye.com/who-we-are",
+    "said": "our over 5,000 miles of domestic pipelines, more than 130 liquid petroleum products terminals and approximately 125 million barrels of tank capacity",
+    "publisher": "Buckeye Partners",
+    "as_of": "2026-12-22",
+    "part": "Marine terminals"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.buckeye.com/who-we-are",
+    "said": "are a private company with an aligned shareholder",
+    "publisher": "Buckeye Partners"
+   },
+   "owner": {
+    "value": "IFM Global Infrastructure Fund",
+    "url": "https://www.buckeye.com/who-we-are",
+    "said": "Buckeye Energy Holdings LLC (\"Buckeye\") is a wholly-owned investment of the IFM Global Infrastructure Fund.",
+    "publisher": "Buckeye Partners",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   }
+  },
+  {
+   "name": "IMTT",
+   "role": {
+    "value": "Runs tank terminals that store fuels and other liquids for others. The one at St. Rose, Louisiana, on the Mississippi River, handles petroleum products and has five deepwater ship berths and 17 barge berths.",
+    "url": "https://imtt.com/terminals/st-rose-la/",
+    "said": "St. Rose, LA Bulk Liquid Handling in St. Rose, Louisiana Products Commodity and Specialty Chemicals Ethanol Petroleum Products ... Five deepwater ship berths",
+    "publisher": "International-Matex Tank Terminals",
+    "as_of": "2026-12-22",
+    "part": "Marine terminals"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.sec.gov/Archives/edgar/data/1289790/000115752320001625/a52353418.htm",
+    "said": "completed the previously announced sale (the \"IMTT Transaction\") of all of the outstanding membership interests in Macquarie Terminal Holdings LLC (\"Terminal Holdings\"), which holds the Company's International-Matex Tank Terminals business (\"IMTT\"), to RS Ivy Holdco, Inc. (\"Purchaser\"), a Delaware corporation affiliated with Riverstone Holdings LLC",
+    "publisher": "Macquarie Infrastructure Corporation (8-K)"
+   },
+   "owner": {
+    "value": "Riverstone Holdings, whose affiliate RS Ivy Holdco bought it in December 2020",
+    "url": "https://www.sec.gov/Archives/edgar/data/1289790/000115752320001625/a52353418.htm",
+    "said": "On December 23, 2020 ... completed the previously announced sale (the \"IMTT Transaction\") of all of the outstanding membership interests in Macquarie Terminal Holdings LLC (\"Terminal Holdings\"), which holds the Company's International-Matex Tank Terminals business (\"IMTT\"), to RS Ivy Holdco, Inc. (\"Purchaser\"), a Delaware corporation affiliated with Riverstone Holdings LLC",
+    "publisher": "Macquarie Infrastructure Corporation (8-K)",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   }
+  },
+  {
+   "name": "Sunoco LP",
+   "role": {
+    "value": "Owns over 170 fuel terminals, which moved about 1.0 million barrels a day in the third quarter of 2026, and about 14,000 miles of pipeline.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1552275/000155227526000090/ex991sunocoandsunococorper.htm",
+    "said": "The segment averaged throughput volumes of approximately 1.0 million barrels per day ... approximately 14,000 miles of pipeline and over 170 terminals",
+    "publisher": "Sunoco LP",
+    "as_of": "2026-09-30",
+    "part": "Marine terminals"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1552275/000155227526000090/ex991sunocoandsunococorper.htm",
+    "said": "Sunoco LP (TXSE: SUN)",
+    "publisher": "Sunoco LP",
+    "ticker": "TXSE: SUN"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Trafigura",
+   "role": {
+    "value": "Traded 48.1 million tonnes of diesel, heating oil and jet fuel in the year to 30 September 2026, against 49.2 million the year before.",
+    "url": "https://www.trafigura.com/media/miadal41/2026_trafigura_annual_report.pdf",
+    "said": "Oil and Petroleum Products 368.2 volumes traded (mmt) 2026 2025 ... Middle distillates 48.1 49.2 ... Middle distillates includes gasoil and jet fuel.",
+    "publisher": "Trafigura (2026 annual report)",
+    "as_of": "2026-09-30",
+    "part": "Traders and fuel marketers"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.trafigura.com/news-and-insights/press-releases/2026/trafigura-publishes-2026-annual-results/",
+    "said": "Founded over 30 years ago and owned by its employees",
+    "publisher": "Trafigura"
+   },
+   "owner": {
+    "value": "Its employees, more than 1,400 of whom are shareholders",
+    "url": "https://www.trafigura.com/news-and-insights/press-releases/2026/trafigura-publishes-2026-annual-results/",
+    "said": "Founded over 30 years ago and owned by its employees ... The Group employs approximately 14,500 people, of which more than 1,400 are shareholders",
+    "publisher": "Trafigura",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "closely held"
+   }
+  },
+  {
+   "name": "Centalion",
+   "role": {
+    "value": "The trading house called Gunvor until October 2026. Its diesel traders, some of them in Houston, move cargoes from places with too much, typically the United States and the East, to Europe, South America and Africa.",
+    "url": "https://centalion.com/moving-energy/trading/middle-distillates/",
+    "said": "with traders in Singapore, Dubai, Geneva and Houston ... moving cargoes from surplus areas, typically the U.S. and East of Suez, to deficit areas, typically throughout Europe, South America and Africa",
+    "publisher": "Centalion",
+    "as_of": "2026-12-22",
+    "part": "Traders and fuel marketers"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://centalion.com/",
+    "said": "Centalion is a privately-held partnership solely comprised of the company's employees.",
+    "publisher": "Centalion"
+   },
+   "owner": {
+    "value": "Its employees",
+    "url": "https://centalion.com/",
+    "said": "Centalion is a privately-held partnership solely comprised of the company's employees.",
+    "publisher": "Centalion",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "closely held"
+   }
+  },
+  {
+   "name": "Vitol",
+   "role": {
+    "value": "Traded an average of 8 million barrels a day of crude oil and products in 2025, and holds shares in 1.2 million barrels a day of refining capacity.",
+    "url": "https://www.vitol.com/vitol-2025-volumes-and-review/",
+    "said": "traded an average of 8 million barrels per day (mbpd) of crude oil and products. It is invested in 1.2mbpd of refining capacity",
+    "publisher": "Vitol",
+    "as_of": "2025-12-31",
+    "part": "Traders and fuel marketers"
+   },
+   "not_found": {
+    "status": "vitol.com (about, home, crude and products, 2025 review) and its 2025 ESG report: none says who owns it",
+    "owner": "vitol.com (about, home, crude and products, 2025 review) and its 2025 ESG report: none says who owns it",
+    "round": "vitol.com (about, home, crude and products, 2025 review) and its 2025 ESG report: none says who owns it"
+   }
+  },
+  {
+   "name": "Scorpio Tankers",
+   "role": {
+    "value": "Owns 72 tankers that carry refined fuels. Its MR ships, the medium size, earned about USD 58,000 a day on the spot market so far in the fourth quarter of 2026, with 80% of the days fixed.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1483934/000162828026076750/stngexhibit991-12022026.htm",
+    "said": "MR $ 58,000 2,925 80 % ... Scorpio Tankers Inc. currently owns 72 product tankers (23 LR2 tankers, 35 MR tankers and 14 Handymax tankers)",
+    "publisher": "Scorpio Tankers",
+    "as_of": "2026-12-02",
+    "part": "Product tankers"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1483934/000162828026076750/stngexhibit991-12022026.htm",
+    "said": "Scorpio Tankers Inc. (NYSE:STNG)",
+    "publisher": "Scorpio Tankers",
+    "ticker": "NYSE: STNG"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Hafnia",
+   "role": {
+    "value": "Runs a fleet of over 100 tankers for refined products. They earned an average of USD 32,708 a day in the third quarter of 2026, and 74% of the fourth quarter's days were booked at USD 55,148.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1815779/000114036126044586/ef20085731_ex99-2.htm",
+    "said": "a leading product tanker company with a diversified and modern fleet of over 100 vessels ... resulting in an average TCE3 of USD 32,708 per day. ... 74% of total earning days of the fleet were covered for Q4 2026 at USD 55,148 per day as of 13 November 2026.",
+    "publisher": "Hafnia",
+    "as_of": "2026-11-13",
+    "part": "Product tankers"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1815779/000114036126044586/ef20085731_ex99-2.htm",
+    "said": "OSE ticker code: \"HAFNI\", NYSE ticker code: \"HAFN\"",
+    "publisher": "Hafnia",
+    "ticker": "NYSE: HAFN"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "TORM",
+   "role": {
+    "value": "Carries refined oil products on its own tankers, which earned an average of USD 40,102 a day across the fleet in the third quarter of 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1655891/000091957426008184/p15157214_exh99-1.htm",
+    "said": "In its third quarter 2026 results announced on 4 November 2026, TORM reported record time charter equivalent earnings (\"TCE\") of USD 353m and an average fleet-wide TCE of USD 40,102. ... TORM is one of the world's leading carriers of refined oil products.",
+    "publisher": "TORM",
+    "as_of": "2026-09-30",
+    "part": "Product tankers"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1655891/000091957426008184/p15157214_exh99-1.htm",
+    "said": "TORM plc (\"TORM\") (Nasdaq: TRMD or TRMD A)",
+    "publisher": "TORM",
+    "ticker": "Nasdaq: TRMD"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Ardmore Shipping",
+   "role": {
+    "value": "Its MR tankers, a medium size of fuel carrier, earned USD 27,031 a day on the spot market in the third quarter of 2026. The 45% of fourth quarter days fixed by 3 November were at about USD 57,600.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1577437/000110465926121664/asc-ex99d1.htm",
+    "said": "MR tankers earned an average spot TCE rate of $27,031 per day for the three months ended September 30, 2026. ... Based on approximately 45% of total revenue days currently fixed for the fourth quarter of 2026, the average spot TCE rate is approximately $57,600 per day for MR tankers",
+    "publisher": "Ardmore Shipping",
+    "as_of": "2026-11-03",
+    "part": "Product tankers"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1577437/000110465926121664/asc-ex99d1.htm",
+    "said": "Ardmore Shipping Corporation (NYSE: ASC)",
+    "publisher": "Ardmore Shipping",
+    "ticker": "NYSE: ASC"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Kpler",
+   "role": {
+    "value": "Sells tracking of crude oil and refined fuel cargoes as they move, diesel among them, from more than 1.3 billion ship position messages a day.",
+    "url": "https://www.kpler.com/solutions/fundamental-intelligence/oils-chemicals",
+    "said": "Monitor crude oil, refined products, and chemical flows in real-time. ... 1.3bn+ AIS messages per day ... Diesel/Gasoil",
+    "publisher": "Kpler",
+    "as_of": "2026-12-21",
+    "part": "Software, data and prices"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.kpler.com/blog/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth",
+    "said": "Insight Partners, an investor since 2022, remains a shareholder alongside Kpler's founders",
+    "publisher": "Kpler"
+   },
+   "owner": {
+    "value": "Its management, who hold the majority, with Sixth Street and Insight Partners",
+    "url": "https://www.sixthstreet.com/newsroom/kpler-announces-strategic-growth-equity-investment-from-sixth-street",
+    "said": "announced it has secured a minority strategic growth equity investment of over $1 billion from Sixth Street, a leading global investment firm. As part of the transaction, management will remain majority owners of the business, Insight Partners will remain a shareholder",
+    "publisher": "Sixth Street",
+    "as": "investors"
+   },
+   "round": {
+    "url": "https://www.kpler.com/blog/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth",
+    "said": "London, 20 November 2026 ... today announced the completion of a previously announced investment by Sixth Street, which has acquired over $1.5bn worth of shares in the company.",
+    "publisher": "Kpler",
+    "date": "2026-11-20",
+    "kind": "Purchase of shares in the company by a new investor",
+    "amount": "over USD 1.5 billion",
+    "investors": "Sixth Street"
+   }
+  },
+  {
+   "name": "Vortexa",
+   "role": {
+    "value": "Tracks cargoes of crude oil, refined fuels and gas at sea and the ships that carry them, over USD 3 trillion of energy trade a year.",
+    "url": "https://assets.ctfassets.net/flb0vcva9nx7/6hpLHzSx3XCIXpQOXqbvCq/c8266b156edebc4623bd4341cb5ff826/Vortexa_Oxford_-_Press_Release_-_April_14th_2026.pdf",
+    "said": "tracking over $3 trillion in waterborne energy trades each year ... the most complete view of global crude, refined products, LNG and freight movements",
+    "publisher": "Vortexa",
+    "as_of": "2026-04-14",
+    "part": "Software, data and prices"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://assets.ctfassets.net/flb0vcva9nx7/6hpLHzSx3XCIXpQOXqbvCq/c8266b156edebc4623bd4341cb5ff826/Vortexa_Oxford_-_Press_Release_-_April_14th_2026.pdf",
+    "said": "today announced a $50m strategic debt financing with Oxford Finance LLC, complementing its Series C financing led by Morgan Stanley",
+    "publisher": "Vortexa"
+   },
+   "owner": {
+    "value": "Morgan Stanley Expansion Capital, Notion Capital, Monashees, Metaplanet, FJ Labs and Communitas Capital",
+    "url": "https://assets.ctfassets.net/flb0vcva9nx7/5XOHq2p3y9smvhsGZ73KCR/c123b88ac48197a4e6c30dea2a292377/CRC6178910-FINAL-Vortexa-x-Expansion-Capital-Series-C.pdf",
+    "said": "January 8, 2024 ... the successful completion of its $34 million Series C funding round. Investment funds managed by Morgan Stanley Expansion Capital spearheaded the funding, with strong participation from existing investors Notion Capital, Monashees, Metaplanet, FJ Labs and Communitas Capital.",
+    "publisher": "Vortexa",
+    "as": "investors"
+   },
+   "round": {
+    "url": "https://assets.ctfassets.net/flb0vcva9nx7/5XOHq2p3y9smvhsGZ73KCR/c123b88ac48197a4e6c30dea2a292377/CRC6178910-FINAL-Vortexa-x-Expansion-Capital-Series-C.pdf",
+    "said": "January 8, 2024 ... the successful completion of its $34 million Series C funding round. Investment funds managed by Morgan Stanley Expansion Capital spearheaded the funding, with strong participation from existing investors Notion Capital, Monashees, Metaplanet, FJ Labs and Communitas Capital.",
+    "publisher": "Vortexa",
+    "date": "2024-01-08",
+    "kind": "Series C",
+    "amount": "USD 34 million",
+    "investors": "Morgan Stanley Expansion Capital, Notion Capital, Monashees, Metaplanet, FJ Labs and Communitas Capital"
+   }
+  },
+  {
+   "name": "Argus Media",
+   "role": {
+    "value": "Publishes daily benchmark prices for diesel at the main US trading points, New York Harbor and the Colonial pipeline among them, and delivered in Latin America.",
+    "url": "https://www.argusmedia.com/en/solutions/products/argus-us-products",
+    "said": "It covers gasoline, diesel, jet fuel, fuel oil, naphtha, vacuum gasoil and blending components across all key US trading locations, including New York Harbor, the Colonial pipeline, Group Three, Chicago and the US west coast, as well as delivered Latin American markets.",
+    "publisher": "Argus Media",
+    "as_of": "2026-12-22",
+    "part": "Software, data and prices"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.argusmedia.com/en/about-argus",
+    "said": "Argus remains a privately held UK-registered company owned by employee shareholders and global growth equity firm General Atlantic.",
+    "publisher": "Argus Media"
+   },
+   "owner": {
+    "value": "Its employee shareholders and General Atlantic",
+    "url": "https://www.argusmedia.com/en/about-argus",
+    "said": "Argus remains a privately held UK-registered company owned by employee shareholders and global growth equity firm General Atlantic.",
+    "publisher": "Argus Media",
+    "as": "owner"
+   },
+   "round": {
+    "url": "https://www.argusmedia.com/en/about-argus/media-centre/press-releases/argus-announces-strategic-agreement-to-support-next-phase-of-growth",
+    "said": "London, 22 January 2024 ... with General Atlantic and Argus itself acquiring shares from current minority shareholder, Hg.",
+    "publisher": "Argus Media",
+    "date": "2024-01-22",
+    "kind": "Purchase of shares from an existing holder (agreement signed)",
+    "amount": "not disclosed",
+    "investors": "General Atlantic and Argus itself"
+   }
+  },
+  {
+   "name": "Voyager Portal",
+   "role": {
+    "value": "Houston company that sells software to charterers, traders and brokers of bulk cargoes for running a voyage and settling the charges when a ship waits in port.",
+    "url": "https://www.voyagerportal.com/resources/voyager-portal-funding-motion-ventures/",
+    "said": "Houston, TX ... Voyager is a software platform that helps commodity charterers, traders and brokers manage complex maritime workflows by digitising and automating voyage operations and demurrage processes.",
+    "publisher": "Voyager Portal",
+    "as_of": "2025-07-31",
+    "part": "Software, data and prices"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.voyagerportal.com/resources/voyager-portal-funding-motion-ventures/",
+    "said": "31 July 2025 - Houston, TX - Maritime software company Voyager Portal has secured strategic funding from Singapore-based venture capital firm Motion Ventures",
+    "publisher": "Voyager Portal"
+   },
+   "owner": {
+    "value": "Motion Ventures, Phaze Ventures and ScOp Venture Capital",
+    "url": "https://www.voyagerportal.com/company/",
+    "said": "including Motion Ventures, Phaze Ventures, ScOp Venture Capital, and more.",
+    "publisher": "Voyager Portal",
+    "as": "investors"
+   },
+   "round": {
+    "url": "https://www.voyagerportal.com/resources/voyager-portal-funding-motion-ventures/",
+    "said": "31 July 2025 - Houston, TX - Maritime software company Voyager Portal has secured strategic funding from Singapore-based venture capital firm Motion Ventures",
+    "publisher": "Voyager Portal",
+    "date": "2025-07-31",
+    "kind": "Strategic funding",
+    "amount": "not disclosed",
+    "investors": "Motion Ventures"
+   }
+  }
+ ],
+ "plants": [
+  {
+   "plant": "Port Arthur refinery (Motiva), Texas",
+   "owner": "Motiva Enterprises, which belongs to Saudi Aramco",
+   "url": "https://www.motiva.com/about-us",
+   "said": "Our Port Arthur Manufacturing Complex in Port Arthur, Texas ... We are wholly owned by Saudi Aramco.",
+   "publisher": "Motiva Enterprises",
+   "counted": "730,000 barrels a day of throughput"
+  },
+  {
+   "plant": "Lake Charles refinery, Louisiana",
+   "owner": "Citgo Petroleum",
+   "url": "https://www.citgo.com/what-we-do/refineries/",
+   "said": "Processing up to 829,000 barrels a day, our refineries in Lake Charles, Lemont and Corpus Christi",
+   "publisher": "Citgo Petroleum",
+   "counted": "part of Citgo's 829,000 barrels a day"
+  },
+  {
+   "plant": "Lemont refinery, Illinois",
+   "owner": "Citgo Petroleum",
+   "url": "https://www.citgo.com/what-we-do/refineries/",
+   "said": "Processing up to 829,000 barrels a day, our refineries in Lake Charles, Lemont and Corpus Christi",
+   "publisher": "Citgo Petroleum",
+   "counted": "part of Citgo's 829,000 barrels a day"
+  },
+  {
+   "plant": "Corpus Christi refinery, Texas",
+   "owner": "Citgo Petroleum",
+   "url": "https://www.citgo.com/what-we-do/refineries/",
+   "said": "Processing up to 829,000 barrels a day, our refineries in Lake Charles, Lemont and Corpus Christi",
+   "publisher": "Citgo Petroleum",
+   "counted": "part of Citgo's 829,000 barrels a day"
+  },
+  {
+   "plant": "Port Arthur refinery (Valero), Texas",
+   "owner": "Valero Energy",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026067679/vlo-20260930.htm",
+   "said": "our Port Arthur Refinery experienced a fire in one of the refinery's distillate hydrotreater units",
+   "publisher": "Valero Energy (10-Q)",
+   "counted": "the fire of 23 March 2026"
+  },
+  {
+   "plant": "Benicia refinery, California",
+   "owner": "Valero Energy",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026067679/vlo-20260930.htm",
+   "said": "ceased operation of the fuel production units at our Benicia Refinery",
+   "publisher": "Valero Energy (10-Q)",
+   "counted": "closed in April 2026"
+  },
+  {
+   "plant": "Former Houston refinery of LyondellBasell, Texas",
+   "owner": "LyondellBasell until the sale to Valero closes",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026068387/a10302026exh9901pressrelea.htm",
+   "said": "entered into a definitive agreement to acquire all the outstanding equity interests of LYB Houston Hub Holdings LLC (\"LYB Houston\") from a subsidiary of LyondellBasell Industries N.V. (\"Lyondell\") ... LYB Houston indirectly owns an approximately 700-acre facility adjacent to Valero's Houston refinery on the Houston Ship Channel",
+   "publisher": "Valero Energy",
+   "counted": "165,000 barrels a day planned to restart by the end of 2027"
+  },
+  {
+   "plant": "Martinez refinery, California",
+   "owner": "PBF Energy",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000039/a991pressreleaseq3-26.htm",
+   "said": "The Martinez refinery returned to full operations in May 2026. As previously disclosed, the company expects the fire-related cost of restoring the refinery to full operational status will largely be covered by insurance",
+   "publisher": "PBF Energy",
+   "counted": "back to full operations in May 2026"
+  },
+  {
+   "plant": "Beaumont marine terminal, Texas",
+   "owner": "Enterprise Products Partners",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231.htm",
+   "said": "We own and operate marine terminals located on the Neches River near Beaumont, Texas that handle refined products along with crude oil. Our Beaumont facilities include five deep-water ship docks",
+   "publisher": "Enterprise Products Partners (10-K for 2025)",
+   "counted": "the gain of 62 thousand barrels a day"
+  },
+  {
+   "plant": "St. Rose terminal, Louisiana",
+   "owner": "IMTT",
+   "url": "https://imtt.com/terminals/st-rose-la/",
+   "said": "IMTT is a fully secure, 24-hour manned facility. Bulk Liquid Handling in St. Rose, Louisiana.",
+   "publisher": "International-Matex Tank Terminals",
+   "counted": "five deepwater ship berths"
+  }
+ ],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-12-16",
+   "what": "The United States shipped 1,751 thousand barrels a day of diesel and other distillates abroad in the week ending 11 December 2026, up from 1,299 thousand two weeks before.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WDIEXUS2&f=W",
+   "title": "Weekly U.S. Exports of Total Distillate (Thousand Barrels per Day)",
+   "said": "Weekly U.S. Exports of Total Distillate (Thousand Barrels per Day) ... 2026-Nov 11/06 1,198 11/13 1,354 11/20 1,302 11/27 1,299 2026-Dec 12/04 1,591 12/11 1,751 ... Release Date: 12/16/2026",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "final",
+    "date": "2026-12-16",
+    "what": "The agency's latest weekly count, released on 16 December 2026; the next is due on 23 December.",
+    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WDIEXUS2&f=W",
+    "said": "2026-Dec 12/04 1,591 12/11 1,751 ... Release Date: 12/16/2026 Next Release Date: 12/23/2026",
+    "publisher": "US Energy Information Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-08-07",
+   "what": "US exports of diesel and other distillates reached 1,935 thousand barrels a day in the week ending 7 August 2026, the most in any week since the count began in June 2010.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WDIEXUS2&f=W",
+   "title": "Weekly U.S. Exports of Total Distillate (Thousand Barrels per Day)",
+   "said": "Weekly U.S. Exports of Total Distillate (Thousand Barrels per Day) ... 2010-Jun 06/04 450 ... 2024-Aug ... 2026-Aug 08/07 1,935 08/14 1,601",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-11",
+    "what": "No week since has matched it: the count fell to 1,198 thousand barrels a day in early November and was back at 1,751 thousand in the week ending 11 December.",
+    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WDIEXUS2&f=W",
+    "said": "2026-Nov 11/06 1,198 ... 2026-Dec 12/04 1,591 12/11 1,751",
+    "publisher": "US Energy Information Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07",
+   "what": "US exports of distillate fuel, mostly diesel, averaged 1,745 thousand barrels a day in July 2026, the most in any month since July 2017, when they were 1,750 thousand.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MDIEXUS2&f=M",
+   "title": "U.S. Exports of Distillate Fuel Oil (Thousand Barrels per Day)",
+   "said": "U.S. Exports of Distillate Fuel Oil (Thousand Barrels per Day) ... 2017 1,156 1,237 1,192 1,355 1,510 1,604 1,750 1,380 1,196 1,413 1,358 1,408 ... 2026 1,232 1,141 1,341 1,597 1,655 1,432 1,745 1,733 1,529",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-09",
+    "what": "They stayed near that in August, at 1,733 thousand barrels a day, and fell to 1,529 thousand in September, the latest month counted.",
+    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MDIEXUS2&f=M",
+    "said": "2026 1,232 1,141 1,341 1,597 1,655 1,432 1,745 1,733 1,529",
+    "publisher": "US Energy Information Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09",
+   "what": "Mexico, Brazil and the Netherlands each bought close to 190 thousand barrels a day of US distillate fuel in September 2026: 191, 188 and 187 thousand. Since April, Brazil had gone up from 53 thousand and the Netherlands down from 267 thousand.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration; buyers in Mexico, Brazil and the Netherlands",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/dnav/pet/pet_move_expc_a_EPD0_EEX_mbblpd_m.htm",
+   "title": "Exports of distillate fuel oil by destination",
+   "said": "Apr-26 May-26 Jun-26 Jul-26 Aug-26 Sep-26 ... Brazil 53 108 146 217 166 188 ... Mexico 192 268 288 199 170 191 ... Netherlands 267 253 143 255 214 187",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "final",
+    "date": "2026-11-30",
+    "what": "September is the latest month the agency has counted by buyer.",
+    "url": "https://www.eia.gov/dnav/pet/pet_move_expc_a_EPD0_EEX_mbblpd_m.htm",
+    "said": "Apr-26 May-26 Jun-26 Jul-26 Aug-26 Sep-26",
+    "publisher": "US Energy Information Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-17",
+   "what": "The US Energy Information Administration reported that the United States, the largest seaborne exporter of diesel, shipped 1.4 million barrels a day from March to November 2026, 22% more than in the same months of 2025, while Middle East and Russian supply fell.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
+   "title": "Today in Energy, 17 December 2026",
+   "said": "The United States, the world's largest seaborne exporter of diesel, exported 1.4 million b/d between March and November 2026, 22% (260,000 b/d) more than over the same period in 2025.",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "final",
+    "date": "2026-12-17",
+    "what": "A published count. The agency expects US net exports of diesel and the refining margin on it to fall in 2027.",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
+    "said": "we expect U.S. net exports of diesel and U.S. diesel refining margins to decrease in 2027",
+    "publisher": "US Energy Information Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03-02",
+   "what": "With the Strait of Hormuz shut from early March 2026, the diesel passing out through it fell to 40,000 barrels a day that month, from an average of 840,000 in 2025, and more US diesel went abroad to make up part of the loss.",
+   "kind": "other",
+   "parties": "Iran; US Energy Information Administration (the count)",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
+   "title": "Diesel through the Strait of Hormuz (Today in Energy, 17 December 2026)",
+   "said": "Diesel flows through the Strait of Hormuz averaged 840,000 barrels per day (b/d) in 2025 ... Exports fell to 40,000 b/d in March 2026 and increased to 450,000 b/d in November. ... Offsetting some of these losses were increased diesel exports from the United States",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-17",
+    "what": "Diesel passing out through the strait was back to 450,000 barrels a day in November, still well below 2025.",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
+    "said": "In November, diesel flows southbound through the Strait of Hormuz increased to 450,000 b/d.",
+    "publisher": "US Energy Information Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03-17",
+   "what": "The Department of Homeland Security waived the Jones Act for a time. That law keeps cargo between US ports on American ships, so the waiver changes which tankers can carry fuel along the coast.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "US Department of Homeland Security",
+   "law": true,
+   "rank": 2,
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67386",
+   "title": "Today in Energy, 26 March 2026",
+   "said": "On March 17, the U.S. Department of Homeland Security issued a temporary waiver for compliance with the Jones Act, which may contribute to additional shifts in global shipping and tanker availability.",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-13",
+    "what": "A third extension: another 90 days from 16 November 2026, for listed cargoes loaded by 14 February 2027.",
+    "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/432c16c",
+    "said": "11/13/2026 ... the Department of Homeland Security (DHS) has approved a third extension of the waiver, dated March 17, 2026, at the request of the Department of War (DOW). The waiver will be extended for an additional 90-day period commencing on November 16, 2026 ... any covered product must be loaded onboard the relevant vessel before the deadline expires at 11:59 pm Eastern Time on Sunday, February 14, 2027.",
+    "publisher": "US Customs and Border Protection"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03-23",
+   "what": "A fire in a unit that cleans diesel at Valero's refinery in Port Arthur, Texas shut the whole plant.",
+   "kind": "failure, fire or closure",
+   "parties": "Valero Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026067679/vlo-20260930.htm",
+   "title": "Valero Energy, report for the third quarter of 2026",
+   "said": "On March 23, 2026, our Port Arthur Refinery experienced a fire in one of the refinery's distillate hydrotreater units that prompted a full shut-down of the refinery.",
+   "publisher": "Valero Energy (10-Q)",
+   "state": {
+    "is": "followed",
+    "date": "2026-04",
+    "what": "The plant restarted in April at lower rates and was back to normal during the second quarter of 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026067679/vlo-20260930.htm",
+    "said": "The refinery resumed operations in April 2026 at reduced throughput rates and returned to normal throughput rates during the second quarter.",
+    "publisher": "Valero Energy (10-Q)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-04",
+   "what": "Valero finished shutting its refinery at Benicia, California, which had stopped making fuel earlier in the year.",
+   "kind": "failure, fire or closure",
+   "parties": "Valero Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026067679/vlo-20260930.htm",
+   "title": "Valero Energy, report for the third quarter of 2026",
+   "said": "we began idling the processing units through a phased approach and ceased operation of the fuel production units at our Benicia Refinery. In accordance with our plan, full idling of all processing units was completed in April 2026.",
+   "publisher": "Valero Energy (10-Q)",
+   "state": {
+    "is": "final",
+    "date": "2026-10-28",
+    "what": "The plant stays shut while the company looks at other uses for the land.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026067679/vlo-20260930.htm",
+    "said": "While we continue to evaluate potential redevelopment options for the future use of the refinery property, we plan to maintain all required operating permits and keep the facilities in a safe, clean, and idled condition.",
+    "publisher": "Valero Energy (10-Q)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-05",
+   "what": "PBF Energy's refinery at Martinez, California returned to full operations after a fire.",
+   "kind": "construction, first operation or restart step",
+   "parties": "PBF Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000039/a991pressreleaseq3-26.htm",
+   "title": "PBF Energy, third quarter 2026 results",
+   "said": "The Martinez refinery returned to full operations in May 2026. As previously disclosed, the company expects the fire-related cost of restoring the refinery to full operational status will largely be covered by insurance",
+   "publisher": "PBF Energy",
+   "state": {
+    "is": "final",
+    "date": "2026-10-29",
+    "what": "It has run since then, apart from planned maintenance in September and October.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000039/a991pressreleaseq3-26.htm",
+    "said": "The scheduled turnarounds at both Martinez and Paulsboro commenced in September and were completed in October.",
+    "publisher": "PBF Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07",
+   "what": "Russia began to curb its exports of refined fuels to limit shortages at home. Its seaborne diesel exports, 900,000 barrels a day in 2025, fell below 170,000 in September.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Government of Russia; US Energy Information Administration (the count)",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
+   "title": "Today in Energy, 17 December 2026",
+   "said": "Russia was the world's second-largest source of seaborne diesel exports in 2025, averaging 900,000 b/d ... In July 2026, Russia began curbing exports of refined petroleum products to limit domestic shortfalls, and seaborne diesel exports fell below 170,000 b/d in September.",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-11",
+    "what": "After some exemptions in October, Russian seaborne diesel exports rose to 410,000 barrels a day in November.",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
+    "said": "Russian seaborne exports increased to 410,000 b/d in November after some exemptions to its export bans were passed in October.",
+    "publisher": "US Energy Information Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-08-11",
+   "what": "Phillips 66, Kinder Morgan and HF Sinclair decided to build Western Gateway, a 1,300-mile pipeline system for refined fuels that would carry 230,000 barrels a day from the Midwest and the Gulf Coast to Arizona and California. The project is worth about USD 5.0 billion.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Phillips 66 (49.9%), Kinder Morgan (35.1%), HF Sinclair (15%)",
+   "law": false,
+   "rank": 1,
+   "url": "https://investor.phillips66.com/financial-information/news-releases/news-release-details/2026/Phillips-66-Kinder-Morgan-and-HF-Sinclair-Announce-Final-Investment-Decision-for-Western-Gateway-Pipeline/default.aspx",
+   "title": "Final investment decision for Western Gateway Pipeline",
+   "said": "Western Gateway is a proposed 1,300-mile refined products pipeline system that would create a new fuel supply path from St. Louis, Missouri, and expanded Gulf Coast origin points to Arizona and California. With a design capacity of 230,000 barrels per day ... The project's enterprise value is approximately $5.0 billion.",
+   "publisher": "Phillips 66, Kinder Morgan and HF Sinclair",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-28",
+    "what": "Not built yet. Phillips 66 still called it a proposed system in its report of 28 October 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000037/psx-20260930.htm",
+    "said": "During the third quarter of 2026, we executed a joint venture agreement and made a final investment decision on the proposed Western Gateway Pipeline system.",
+    "publisher": "Phillips 66 (10-Q)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-16",
+   "what": "Two members of the House, Mr. Burchett and Mr. Fuller, introduced a bill that would ban all exports of diesel once the average US retail price had stayed above USD 5 a gallon for fourteen days, until it had been below USD 4.50 for thirty.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Mr. Burchett and Mr. Fuller, US House of Representatives",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10422ih/html/BILLS-119hr10422ih.htm",
+   "title": "H.R. 10422, Diesel Price Reduction Act of 2026",
+   "said": "September 16, 2026 Mr. Burchett (for himself and Mr. Fuller) introduced the following bill ... the Secretary of Commerce shall prohibit the export of diesel fuel to any country ... begins on the date that is the fourteenth consecutive day on which the average retail price of diesel fuel in the United States is greater than $5 per gallon; and (2) ends on the first day after the date described in paragraph (1) that is the thirtieth consecutive day on which such price is less than $4.50 per gallon.",
+   "publisher": "US Congress",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-16",
+    "what": "The bill was sent to the Committee on Foreign Affairs. No page read shows a later step.",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10422ih/html/BILLS-119hr10422ih.htm",
+    "said": "which was referred to the Committee on Foreign Affairs",
+    "publisher": "US Congress"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-22",
+   "what": "The American Petroleum Institute, the oil companies' trade body, came out against limits on US diesel exports after news that the administration was considering them. It said Gulf Coast refineries make more diesel than their region uses and would have to cut output.",
+   "kind": "other",
+   "parties": "American Petroleum Institute; US administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.api.org/news-policy-and-issues/news/2026/09/22/api-statement-on-potential-us-diesel-export-ban",
+   "title": "API statement on potential US diesel export ban",
+   "said": "on news that the administration is considering restrictions on U.S. diesel exports. ... Gulf Coast refineries produce more diesel than the region consumes ... Limiting access to global markets could force refiners to cut runs",
+   "publisher": "American Petroleum Institute",
+   "state": {
+    "is": "followed",
+    "date": "2026-10-02",
+    "what": "The leaders of the G7, the United States among them, said again that they would not restrict energy exports between G7 countries.",
+    "url": "https://www.gov.uk/government/news/g7-leaders-statement-on-global-energy-security-and-market-stability",
+    "said": "We reaffirm our commitment to refrain from export restrictions on energy and energy products between G7 countries",
+    "publisher": "G7 leaders, on GOV.UK"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-21",
+   "what": "The average US retail price of diesel reached USD 6.529 a gallon on 21 September 2026, the highest in a weekly series that began in 1994.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMD_EPD2D_PTE_NUS_DPG&f=W",
+   "title": "Weekly U.S. No 2 Diesel Retail Prices (Dollars per Gallon)",
+   "said": "Weekly U.S. No 2 Diesel Retail Prices (Dollars per Gallon) ... 1994-Mar ... 2026-Sep 09/07 5.967 09/14 6.285 09/21 6.529 09/28 6.382",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-21",
+    "what": "It has come down to USD 4.786 a gallon.",
+    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMD_EPD2D_PTE_NUS_DPG&f=W",
+    "said": "2026-Dec 12/07 5.286 12/14 5.015 12/21 4.786",
+    "publisher": "US Energy Information Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09",
+   "what": "Diesel sold for an average of USD 4.886 a gallon at the US Gulf Coast in September 2026, the highest month in the series, against USD 2.275 a year before. This is the price before freight.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EER_EPD2DXL0_PF4_RGC_DPG&f=M",
+   "title": "U.S. Gulf Coast Ultra-Low Sulfur No 2 Diesel Spot Price (Dollars per Gallon)",
+   "said": "U.S. Gulf Coast Ultra-Low Sulfur No 2 Diesel Spot Price (Dollars per Gallon) ... 2025 2.401 2.359 2.177 2.069 2.015 2.209 2.359 2.200 2.275 2.209 2.366 2.072 2026 2.111 2.302 3.832 3.915 3.862 3.357 3.873 4.208 4.886 4.780 4.023",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-11",
+    "what": "It averaged USD 4.023 in November 2026, against USD 2.366 in November 2025.",
+    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EER_EPD2DXL0_PF4_RGC_DPG&f=M",
+    "said": "2025 2.401 2.359 2.177 2.069 2.015 2.209 2.359 2.200 2.275 2.209 2.366 2.072 2026 2.111 2.302 3.832 3.915 3.862 3.357 3.873 4.208 4.886 4.780 4.023",
+    "publisher": "US Energy Information Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09",
+   "what": "The refiner's share of the pump price of diesel reached 44.0% in September 2026, or USD 2.77 of the USD 6.291 a gallon (computed), more than the 36.0% that went to crude oil.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.eia.gov/petroleum/gasdiesel/dieselpump_hist.php",
+   "title": "What we pay for in a gallon of diesel fuel",
+   "said": "Mon-yr Retail Price (Dollars per gallon) Refining (percentage) Distribution & Marketing (percentage) Taxes (percentage) Crude Oil (percentage) Sep-26 6.291 44.0 10.4 9.6 36.0",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "final",
+    "date": "2026-09",
+    "what": "A published count for the month, the latest on the page.",
+    "url": "https://www.eia.gov/petroleum/gasdiesel/dieselpump_hist.php",
+    "said": "WHAT WE PAY FOR IN A GALLON OF DIESEL FUEL Mon-yr Retail Price (Dollars per gallon) Refining (percentage) Distribution & Marketing (percentage) Taxes (percentage) Crude Oil (percentage) Sep-26 6.291",
+    "publisher": "US Energy Information Administration"
+   },
+   "computed": [
+    {
+     "figure": "2.77",
+     "how": "6.291 * 44.0 / 100"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-10-02",
+   "what": "The leaders of the G7 agreed to release 100 million barrels of oil from emergency stocks over four months, with a large part of the diesel in the first 20 days, and to keep energy exports between their countries free of limits.",
+   "kind": "other",
+   "parties": "G7 leaders; International Energy Agency",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.gov.uk/government/news/g7-leaders-statement-on-global-energy-security-and-market-stability",
+   "title": "G7 Leaders' Statement on global energy security and market stability",
+   "said": "a coordinated release through the IEA of 100 million barrels (MB) to begin immediately over 4 months, including a frontloaded substantial diesel release within the first 20 days by G7 members and partners. ... We reaffirm our commitment to refrain from export restrictions on energy and energy products between G7 countries",
+   "publisher": "G7 leaders, on GOV.UK",
+   "state": {
+    "is": "followed",
+    "date": "2026-10-15",
+    "what": "The board of the International Energy Agency agreed to speed up the rest of the release, with over 20 million barrels of diesel as soon as possible.",
+    "url": "https://www.iea.org/news/iea-governing-board-statement-on-energy-markets-and-security",
+    "said": "15 October 2026 ... Agreed to accelerate the release of the remaining volumes, with specific plans already in place, including over 20 million barrels of diesel as soon as possible.",
+    "publisher": "International Energy Agency"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-21",
+   "what": "Kpler reported that the cost of the ship, not the price of the fuel, had stopped US Gulf Coast diesel from selling at a profit in Europe: a cargo landed in Rotterdam lost about USD 1 a barrel. European diesel futures stood close to USD 200 a barrel, against just under USD 110 for Brent crude.",
+   "kind": "record or published count",
+   "parties": "Kpler",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.kpler.com/blog/diesel-arbitrage-why-freight-has-shut-the-europe-import-window",
+   "title": "Diesel arbitrage: why freight has shut the Europe import window",
+   "said": "Rates for prompt US Gulf Coast cargoes have climbed from around 250 to over 400 worldscale ... US Gulf Coast, around $1/bbl closed ... Brent for December trades just under $110/bbl, while November ICE gasoil is around $1,477/t, close to $200/bbl.",
+   "publisher": "Kpler",
+   "state": {
+    "is": "followed",
+    "date": "2026-10-26",
+    "what": "US diesel exports to Europe averaged about 160 thousand barrels a day so far in October, against 298 thousand in September, while those to Latin America rose to about 970 thousand.",
+    "url": "https://www.kpler.com/blog/economics-improve-but-arbs-remain-closed-into-europe",
+    "said": "Oct 26, 2026 ... US exports to Europe have averaged around 160kbd so far in October, almost half September's 298kbd, while flows to Latin America have edged up to around 970kbd from 925kbd.",
+    "publisher": "Kpler"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-11",
+   "what": "The cost of shipping fuel from the US Gulf Coast to northern Europe jumped by USD 4.42 to USD 16.16 a barrel, by Kpler's count, as ship loadings on the Gulf Coast hit a record.",
+   "kind": "record or published count",
+   "parties": "Kpler",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.kpler.com/blog/vlcc-rates-search-for-a-floor-as-mrs-surge",
+   "title": "VLCC rates search for a floor as MRs surge",
+   "said": "USG-UKC (TC14): Neutral | Rates jumped $4.42/bbl to $16.16/bbl on record PADD 3 MR loadings and rising long-haul naphtha flows to Asia",
+   "publisher": "Kpler",
+   "state": {
+    "is": "final",
+    "date": "2026-12-11",
+    "what": "A published price. Kpler expected it to level off before the holidays.",
+    "url": "https://www.kpler.com/blog/vlcc-rates-search-for-a-floor-as-mrs-surge",
+    "said": "though fading pre-holiday demand should see rates plateau over the forecast",
+    "publisher": "Kpler"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-22",
+   "what": "Valero reported net income of USD 6.8 billion in the third quarter of 2026. On the US Gulf Coast its market guide for diesel was USD 72.27 a barrel over Brent crude, against USD 21.05 a year before. With Brent at USD 91.61, that puts a barrel of diesel near USD 163.88 (computed), after the cost of renewable fuel credits.",
+   "kind": "record or published count",
+   "parties": "Valero Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026066795/a9302026exh9901earningsrel.htm",
+   "title": "Valero Energy, third quarter 2026 results",
+   "said": "Reported net income attributable to Valero stockholders of $6.8 billion ... Brent crude oil $ 91.61 $ 68.14 ... Product margins (RVO adjusted unless otherwise noted) (dollars per barrel) ... Ultra-low-sulfur (ULS) diesel less Brent 72.27 21.05 47.80 17.51",
+   "publisher": "Valero Energy",
+   "state": {
+    "is": "final",
+    "date": "2026-10-28",
+    "what": "A quarter's result. Its later report put the gain from diesel margins at about USD 5.5 billion.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026067679/vlo-20260930.htm",
+    "said": "An increase in distillate margins had a favorable impact of approximately $5.5 billion.",
+    "publisher": "Valero Energy (10-Q)"
+   },
+   "computed": [
+    {
+     "figure": "163.88",
+     "how": "91.61 + 72.27"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-10-28",
+   "what": "Scorpio Tankers reported net income of USD 224.3 million for the third quarter of 2026, against USD 84.5 million a year before, USD 152.6 million of it from selling ships. Its medium-size tankers earned USD 31,183 a day on the spot market.",
+   "kind": "record or published count",
+   "parties": "Scorpio Tankers",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1483934/000162828026067899/q32026earnings-exhibit991.htm",
+   "title": "Scorpio Tankers, third quarter 2026 results",
+   "said": "the Company had net income of $224.3 million ... a $152.6 million gain on sales of vessels ... MR $ 31,183 $ 27,551 $ 12,986 ... compared to net income of $84.5 million for the three months ended September 30, 2025",
+   "publisher": "Scorpio Tankers",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "The same ships were earning about USD 58,000 a day so far in the fourth quarter, with 80% of the days fixed.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1483934/000162828026076750/stngexhibit991-12022026.htm",
+    "said": "December 2, 2026 ... MR $ 58,000 2,925 80 %",
+    "publisher": "Scorpio Tankers"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-30",
+   "what": "US stocks of distillate fuel, mostly diesel, fell to 99,259 thousand barrels in the week ending 30 October 2026, the lowest since May 2003.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WDISTUS1&f=W",
+   "title": "Weekly U.S. Ending Stocks of Distillate Fuel Oil (Thousand Barrels)",
+   "said": "Weekly U.S. Ending Stocks of Distillate Fuel Oil (Thousand Barrels) ... 2003-May 05/02 97,303 ... 2026-Oct 10/02 105,138 10/09 102,611 10/16 104,286 10/23 102,824 10/30 99,259",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-11",
+    "what": "They were back to 113,340 thousand barrels on 11 December 2026, against 118,500 thousand a year before.",
+    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WDISTUS1&f=W",
+    "said": "2025-Dec 12/05 116,788 12/12 118,500 ... 2026-Dec 12/04 112,703 12/11 113,340",
+    "publisher": "US Energy Information Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-30",
+   "what": "Valero agreed to buy the shut Houston refinery of LyondellBasell for USD 320.5 million and plans to restart 165,000 barrels a day of it by the end of 2027.",
+   "kind": "acquisition or merger",
+   "parties": "Valero Energy (buyer), LyondellBasell (seller)",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026068387/a10302026exh9901pressrelea.htm",
+   "title": "Valero to Acquire Former Houston Refinery from LyondellBasell",
+   "said": "from a subsidiary of LyondellBasell Industries N.V. (\"Lyondell\") for a purchase price of $320.5 million, subject to closing adjustments. ... Valero currently expects to initially restart 165,000 BPD of light sweet crude processing capacity by year-end 2027.",
+   "publisher": "Valero Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-30",
+    "what": "The sale was expected to close by the end of 2026. No page read says it has.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026068387/a10302026exh9901pressrelea.htm",
+    "said": "is expected to occur by the end of 2026",
+    "publisher": "Valero Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-03",
+   "what": "Marathon Petroleum reported that its exports of refined products rose to 531 thousand barrels a day in the third quarter of 2026, from 397 thousand a year before. It earned a margin of USD 45.70 on each barrel, against USD 17.60, and paid USD 5.60 to refine it and USD 5.98 to distribute it.",
+   "kind": "record or published count",
+   "parties": "Marathon Petroleum",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000071/mpc-20260930.htm",
+   "title": "Marathon Petroleum, report for the third quarter of 2026",
+   "said": "Refining & Marketing margin per barrel(a)(b) $ 45.70 $ 17.60 $ 33.81 $ 16.26 Less: Refining operating costs per barrel(c) 5.60 5.59 5.84 5.55 Distribution costs per barrel(d) 5.98 5.69 6.01 5.66 ... Refined product export sales volumes (mbpd)(b) 531 397 444 394",
+   "publisher": "Marathon Petroleum (10-Q)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-03",
+    "what": "A quarter's result.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000069/mpcq32026earningsrelease.htm",
+    "said": "R&M margin was $45.70 per barrel for the third quarter of 2026, versus $17.60 per barrel for the third quarter of 2025.",
+    "publisher": "Marathon Petroleum"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-04",
+   "what": "The Department of Energy lent 300,000 barrels of ultra-low sulfur fuel oil, nearly the same as diesel, from the Northeast Home Heating Oil Reserve, to be returned with a premium before the winter of 2027 to 2028.",
+   "kind": "loan, guarantee, award or programme",
+   "parties": "US Department of Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.energy.gov/hgeo/opr/articles/energy-department-awards-contracts-northeast-home-heating-oil-reserve",
+   "title": "Energy Department awards contracts from the Northeast Home Heating Oil Reserve",
+   "said": "November 4, 2026 ... announced contract awards for the exchange of 300,000 barrels of ultra-low sulfur distillate (fuel oil) from the Northeast Home Heating Oil Reserve (NEHHOR) ... exchange recipients will return the same volume of fuel oil plus a premium, ensuring that NEHHOR is refilled ahead of the 2027-2028 heating season",
+   "publisher": "US Department of Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-04",
+    "what": "The fuel left the tanks by 3 November 2026. It is still to be returned.",
+    "url": "https://www.energy.gov/hgeo/opr/nehhor-releases",
+    "said": "Fuel transfers were completed by November 3, 2026. Under the awarded contracts, exchange recipients will return equivalent volumes of fuel oil, plus a premium",
+    "publisher": "US Department of Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-06",
+   "what": "The US Trade Representative put off its port fees on Chinese-built and Chinese-run ships for two more months, to 9 January 2027.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Office of the US Trade Representative",
+   "law": true,
+   "rank": 2,
+   "url": "https://ustr.gov/sites/default/files/files/Issue_Areas/Enforcement/Section%20301/USTR%20Section%20301%20Ships%20FRN%20Further%20Suspension.pdf",
+   "title": "Notice of Modification of Section 301 Action: China's Targeting of the Maritime, Logistics, and Shipbuilding Sectors for Dominance",
+   "said": "Notice of Modification of Section 301 ... Action: China's Targeting of the ... TRADE REPRESENTATIVE ... taken in this investigation are further ... suspended through 11:59 p.m. Eastern ... Time on January 9, 2027.",
+   "publisher": "Office of the US Trade Representative",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-10",
+    "what": "The fees stay off until 11:59 p.m. on 9 January 2027.",
+    "url": "https://ustr.gov/sites/default/files/files/Issue_Areas/Enforcement/Section%20301/USTR%20Section%20301%20Ships%20FRN%20Further%20Suspension.pdf",
+    "said": "taken in this investigation are further ... suspended through 11:59 p.m. Eastern ... Time on January 9, 2027.",
+    "publisher": "Office of the US Trade Representative"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-18",
+   "what": "The board of TORM turned down Hafnia's offers to merge the two fuel tanker owners in exchange for shares, and Hafnia said it would hand its 19.8% stake in TORM to its own shareholders.",
+   "kind": "acquisition or merger",
+   "parties": "TORM, Hafnia",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1655891/000091957426008184/p15157214_exh99-1.htm",
+   "title": "Response to Hafnia's Intention to Exit its Shareholding in TORM",
+   "said": "regarding the proposed distribution of its approximately 19.8% shareholding in TORM to their shareholders. ... made a number of conditional, all-share proposals to effect a combination between Hafnia and TORM ... informed Hafnia that it had unanimously rejected its proposal",
+   "publisher": "TORM",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-17",
+    "what": "Hafnia's shares began to trade without the right to the 20,356,061 TORM shares it is handing out.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1815779/000114036126048395/ef20087911_ex99-1.htm",
+    "said": "ex-dividend of the distribution of 20,356,061 Class A shares in TORM plc (\"TORM\") on the Oslo Stock Exchange from today, 17 December 2026",
+    "publisher": "Hafnia"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-17",
+   "what": "The European Union, in its 22nd set of sanctions on Russia, banned the import of fuels that other countries refine from Russian fuel oil or vacuum gas oil.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "European Union member states; European Commission",
+   "law": true,
+   "rank": 1,
+   "url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en",
+   "title": "EU adopts 22nd package of sanctions against Russia",
+   "said": "17 December 2026 ... The European Commission welcomes the adoption by EU Member States of the 22nd package of sanctions against Russia. ... The import or purchase of refined petroleum obtained in a third country from Russian fuel oil or vacuum gas oil is also prohibited",
+   "publisher": "European Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-12-17",
+    "what": "Adopted. The Commission now lists it beside the ban on fuels made from Russian crude.",
+    "url": "https://commission.europa.eu/topics/eu-solidarity-ukraine/eu-sanctions-against-russia-following-invasion-ukraine/sanctions-energy_en",
+    "said": "an import ban on refined oil products derived from Russian crude a ban on the import or purchase of refined petroleum obtained in a third country from Russian fuel oil or vacuum gas oil",
+    "publisher": "European Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-21",
+   "what": "The Department of Energy gave more than USD 26 million under the Defense Production Act to upgrade seven refineries in five states, beside USD 104 million from their owners. It expects about 40,000 barrels a day more output.",
+   "kind": "loan, guarantee, award or programme",
+   "parties": "US Department of Energy; the owners of seven refineries",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.energy.gov/articles/energy-department-use-defense-production-act-funding-expand-capacity-seven-refineries",
+   "title": "Energy Department to use Defense Production Act funding to expand capacity at seven refineries",
+   "said": "December 21, 2026 ... the seven projects combine more than $26 million in DPA funding with $104 million in private-sector cost sharing ... Once operational, the projects are expected to increase U.S. refining output by approximately 40,000 barrels per day.",
+   "publisher": "US Department of Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "The projects are chosen and still to be built.",
+    "url": "https://www.energy.gov/articles/energy-department-use-defense-production-act-funding-expand-capacity-seven-refineries",
+    "said": "The selected projects will upgrade existing refinery infrastructure, address production bottlenecks, improve operational efficiency, and return idled processing equipment to service",
+    "publisher": "US Department of Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-20",
+   "what": "Sixth Street completed its purchase of more than USD 1.5 billion of shares in Kpler, which tracks fuel cargoes at sea.",
+   "kind": "private round or project finance",
+   "parties": "Sixth Street, Kpler",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.kpler.com/blog/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth",
+   "title": "Kpler completes $1.5bn+ Sixth Street investment",
+   "said": "London, 20 November 2026 ... today announced the completion of a previously announced investment by Sixth Street, which has acquired over $1.5bn worth of shares in the company.",
+   "publisher": "Kpler",
+   "state": {
+    "is": "final",
+    "date": "2026-11-20",
+    "what": "Completed on the day it was announced.",
+    "url": "https://www.kpler.com/blog/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth",
+    "said": "today announced the completion of a previously announced investment by Sixth Street",
+    "publisher": "Kpler"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-02",
+   "what": "The employees who own the trading house Gunvor voted to rename it Centalion and said it would move its head office from Cyprus to Singapore. A management buyout of the company was completed in December 2025.",
+   "kind": "other",
+   "parties": "Centalion (formerly Gunvor)",
+   "law": false,
+   "rank": 3,
+   "url": "https://centalion.com/news/gunvor-becomes-centalion/",
+   "title": "Gunvor becomes Centalion",
+   "said": "The employee partnership that owns Gunvor Group Ltd (the \"Company\") has voted to change the name of the Company to Centalion Group Ltd ... The Company concurrently announces its intention to redomicile its corporate headquarters from Cyprus to Singapore. ... following the completion of the December 2025 management buyout",
+   "publisher": "Centalion",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-22",
+    "what": "The name has changed. The company still says it intends to move.",
+    "url": "https://centalion.com/",
+    "said": "We also intend to relocate our parent holding company from Cyprus to Singapore.",
+    "publisher": "Centalion"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.colpipe.com/about-us",
+   "why": "HTTP 403 to the reader; Colonial Pipeline's own pages (the front page too). Its owner's filings were read instead."
+  },
+  {
+   "url": "https://www.mercuria.com/about-us",
+   "why": "robots.txt cannot be read, so the page was not fetched. Mercuria is left out."
+  },
+  {
+   "url": "https://www.congress.gov/crs-product/IN12744",
+   "why": "robots.txt shuts the reader out by name. The bills' text was read at govinfo.gov; their later steps were not."
+  },
+  {
+   "url": "https://www.consilium.europa.eu/en/press/press-releases/",
+   "why": "robots.txt cannot be read (HTTP 403). The European Commission's own page was read instead."
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20260810331211/en/Phillips-66-Kinder-Morgan-and-HF-Sinclair-Announce-Final-Investment-Decision-for-Western-Gateway-Pipeline",
+   "why": "robots.txt timed out. The same release was read on Phillips 66's investor site."
+  }
+ ]
+}

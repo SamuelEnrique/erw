@@ -239,6 +239,9 @@ def check(md, fig, src, values=tab.values, today=None):
     for l in body.split("\n"):
         if l.startswith("#") and re.search(r"(?i)\b(?:battery|batteries|storage)\b", l):
             faults.append(f"a title about batteries or storage: {l.strip()}")
+        lead = re.match(r"\s*(?:\d+\.|[-*])\s+\*\*(.+?)\*\*", l)      # the bold claim that opens a finding is its title
+        if lead and re.search(r"(?i)\b(?:battery|batteries|storage)\b", lead.group(1)) and len(lead.group(1).split()) > 4:
+            faults.append(f"a finding whose claim is about batteries or storage (tell it as the surplus, the price or the wait, and leave them to the words after): {lead.group(1)}")
     # ids both ways, and each source's own address
     cited, listed = set(re.findall(r"\b[ST]\d+\b", body)), {}
     for l in refs.split("\n"):

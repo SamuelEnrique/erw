@@ -123,9 +123,10 @@ class Course:
         return self.w(f"{self.a.key}_v{n}{tail}")
 
     def task(self, name, answer, body, why=""):
-        """A task file is written once and not rewritten: its age is the stage's beginning."""
+        """A task file is written once: its age is the stage's beginning. It is written again only when its answer lies elsewhere (a report
+        changed before it was read: the copy to read is another one)."""
         path = self.w(name)
-        if not os.path.exists(path):
+        if not os.path.exists(path) or rel(answer) not in open(path, encoding="utf-8").read():
             put(path, f"# Task: {self.a.niche} ({self.a.key})\n\nWork in `{ROOT.replace(chr(92), '/')}`; begin every shell command with a cd to it. Today is {self.today} (read `date -u`). Scripts and files of your own go in `runs/course_work/{self.a.key}_{name.rsplit('.', 1)[0]}/` and nowhere else: others are at work beside you.\n\n" + body.strip() + "\n")
         return (rel(path), rel(answer), why)
 

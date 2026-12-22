@@ -1321,6 +1321,33 @@
    }
   },
   {
+   "name": "ehtb",
+   "figure": "15",
+   "what": "Added crude over Enterprise's Houston Ship Channel terminal in the third quarter, million barrels",
+   "how": "a*92/1000",
+   "in": {
+    "a": [
+     163,
+     "S42"
+    ]
+   }
+  },
+  {
+   "name": "ehtm",
+   "figure": "0.40",
+   "what": "Added margin on each added barrel there, USD",
+   "how": "a/b",
+   "in": {
+    "a": [
+     6,
+     "S42"
+    ],
+    "b": [
+     "ehtb"
+    ]
+   }
+  },
+  {
    "name": "cval",
    "figure": "38.2",
    "what": "Crude exports' value, January to October 2026 less 2025, USD billion",
@@ -1748,6 +1775,10 @@
  ],
  "counts": [],
  "answers": [
+  {
+   "said": "Enterprise Products [S42] | Crude business of its Houston",
+   "why": "S42 gives the change in margin (6 million) and in volume (163 thousand barrels a day) at the terminal, not the two levels; S41 gives volumes of all terminals."
+  },
   {
    "said": "A private terminal's charge to load a ship | not given",
    "why": "Searched every passage for loading fee, per barrel, /bbl and cents: S34 is a pipeline tariff, S92 the port's public wharfage, S42 names loading revenue with no rate. No page gives a terminal's charge."

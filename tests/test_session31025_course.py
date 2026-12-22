@@ -235,6 +235,14 @@ class PointerTwice(unittest.TestCase):
         self.assertTrue(old["what"].startswith(got["event"]) and not new["what"].startswith(got["event"]))
 
 
+class BoldClaim(unittest.TestCase):
+    """Session 31027 (curt, version 1): a finding's bold claim is a title, and none is about batteries."""
+    def test_a_finding_about_batteries_is_a_fault(self):
+        said = lambda md: " ".join(cc.check(md, {"tables": [], "sums": []}, {}, lambda s: [])[0])      # noqa: E731
+        self.assertIn("a finding whose claim is about batteries", said("## 1. The market\n\n1. **In spring the batteries ran short of hours.** Words.\n"))
+        self.assertNotIn("whose claim is about batteries", said("## 1. The market\n\n1. **In spring the surplus outlasted its takers.** Batteries took part.\n- **Battery**: a term.\n"))
+
+
 class RefusedStatus(unittest.TestCase):
     """Session 31027 (rng, 22 December): a joint venture's status was refused, and its "no round applies" stood without one."""
     def test_no_round_applies_goes_with_the_refused_status(self):

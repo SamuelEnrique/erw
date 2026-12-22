@@ -2585,5 +2585,42 @@
   }
  ],
  "counts": [],
- "answers": []
+ "answers": [
+  {
+   "said": "| PJM's transition groups | Up 25% or more and by over USD 10,000 per MW at Decision Point II",
+   "why": "these are the tests of a tariff as FERC's public order in EL26-39 states them (S47), read there word by word; no queue total, cost average or price of that operator is shown"
+  },
+  {
+   "said": "The cited pages do not say what a leaver has spent in all, on land, permits and studies",
+   "why": "searched all sources for sunk cost, spent, write-off and impairment: S43 alone names sunk costs, without a figure"
+  },
+  {
+   "said": "The pages read do not say how much of the 993 GW had begun construction by 4 July 2026",
+   "why": "searched all sources for began, begun and under construction and safe harbor: S37 alone, on the rule and not on a count"
+  },
+  {
+   "said": "| GridUnity | Not found on a primary page | Founded by Brian Fitzsimons",
+   "why": "searched every source's words for the company's name with private, public, round, raised and shareholders; the page cited tells the founder or operator and no more; S20, S71 and S72"
+  },
+  {
+   "said": "| PowerWorld Corporation | Not found on a primary page | Founded in 1996",
+   "why": "searched every source's words for the company's name with private, public, round, raised and shareholders; the page cited tells the founder or operator and no more; S84"
+  },
+  {
+   "said": "| GridTracker | Not found on a primary page | Run by CS Technology Ventures",
+   "why": "searched every source's words for the company's name with private, public, round, raised and shareholders; the page cited tells the founder or operator and no more; S95 and S96"
+  },
+  {
+   "said": "| SunEnergy1 | Not found on a primary page | Founded in 2009",
+   "why": "searched every source's words for the company's name with private, public, round, raised and shareholders; the page cited tells the founder or operator and no more; S55 and S102"
+  },
+  {
+   "said": "| Advantage Capital Renewables | Private [S103] | Advantage Capital",
+   "why": "searched S23 and S103 and every other source for a round or a sum raised by it: neither gives one"
+  },
+  {
+   "said": "The pages read for the four acquisitions and the four investments give no purchase price and no valuation",
+   "why": "searched all sources for valuation, purchase price, price and terms: S5, S38, S49 and S50 give none, and S35, S49, S52 and S61 give the size of the round at most"
+  }
+ ]
 }

@@ -66,7 +66,8 @@ The order of sections is yours, but each must be there.
 ## How to write it
 
 - Plain, exact words. Figures as figures. One unit for one thing throughout. "USD" before amounts. Dates in full. No em dashes. No hype, no advice, no
-  forecast of your own, no ranking of companies, no recommendation: state and compare. No trend and no title about batteries or storage.
+  forecast of your own, no ranking of companies, no recommendation: state and compare. No trend and no title about batteries or storage; the bold claim that
+  opens a finding is a title.
 - Say a fact once, in the place it belongs, and refer to it elsewhere by section.
 - Never speak of your own workings: not "the store", "the tool", "the notes", "the brief", "second reader". Where a limit must be stated, say what the
   company or the agency does not give. Mark a figure worked out here with one small sign, [a], and one note that says every such sum is at the end.
