@@ -1409,7 +1409,21 @@
     "class": "equity round"
    },
    "gaps": [],
-   "leads": []
+   "leads": [],
+   "role": {
+    "value": "Sells software that controls the pumps and pressure of liquid pipelines, through the control system a pipeline already has. In its customers' use it cut the commands typed by hand by up to 85%. Human controllers supervise it and can override it at any time.",
+    "pages": [
+     "https://cruxocm.com/products/pipebot"
+    ],
+    "said": "so your controllers supervise instead of execute. ... Up to 85%Fewer manual commands ... Every command passes through your SCADA/DCS, and operators can override at any time. ... pipeBOT™ is CruxOCM’s closed-loop control software for liquid pipelines. It reads real-time data, executes control actions ... discharge pressure setpoints at mainline pumps ... pump starts and stops",
+    "publisher": "CruxOCM",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v11",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-22"
+   }
   },
   {
    "name": "STAX Engineering",
@@ -1446,9 +1460,23 @@
     "class": "part refinancing"
    },
    "gaps": [
-    "owner: its about page and its releases of 2025 and 2026 name its founders and its lenders, not who owns its shares"
+    "owner: not looked at again in this fill: the store's cell stands"
    ],
-   "leads": []
+   "leads": [],
+   "role": {
+    "value": "Captures the exhaust of ships at berth from barges, tankers among them. In April 2026 it already served tankers in Southern California for Olympus, Shell and MOL Chemical, and agreed to serve TransMontaigne's Martinez and Richmond terminals in Northern California, where the state's rule reaches tankers on 1 January 2027.",
+    "pages": [
+     "https://www.staxengineering.com/stax-hub/stax-engineering-transmontaigne-exclusive-agreement/"
+    ],
+    "said": "Agreement helps advance tanker compliance ahead of CARB’s Jan. 1, 2027 Northern California at-berth deadline ... STAX will service vessels calling at TransMontaigne’s Martinez and Richmond facilities, ensuring compliance with the Jan. 1, 2027 deadline for tanker vessels under the California Air Resources Board’s (CARB) At-Berth Regulation. ... STAX’s signature green barges have become a familiar presence across California ports, capturing emissions from vessels at berth. ... STAX already services tankers in Southern California for partners such as Olympus, Shell, and MOL Chemical",
+    "publisher": "STAX Engineering",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v11",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-04-16"
+   }
   }
  ],
  "plants": [
@@ -1652,6 +1680,6 @@
   }
  ],
  "gaps": [
-  "STAX Engineering: owner: its about page and its releases of 2025 and 2026 name its founders and its lenders, not who owns its shares"
+  "STAX Engineering: owner: not looked at again in this fill: the store's cell stands"
  ]
 }

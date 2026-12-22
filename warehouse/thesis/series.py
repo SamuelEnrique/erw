@@ -395,6 +395,8 @@ TITLE_WORDS.update({
     ("afdc_vehicle_registrations_annual", "afdc_reg:US", "registrations_ev"):
         "light-duty electric vehicles (EV, not plug-in hybrids) registered in the United States (DOE AFDC)",
     ("eia_small_scale_solar_monthly", "small_scale_solar:US", "residential_capacity_added"): "home solar capacity added in the month in the United States, net (EIA's estimate)",
+    ("eia_net_metering_monthly", "home_solar_monthly:US", "third_party_homes_added_steps_out"):
+        "homes with solar owned by a company that files as an owner with EIA, added in the month, net (one large correction left out)",
     ("eia_small_scale_solar_monthly", "small_scale_solar:US", "residential_capacity"): "home solar capacity in place in the United States at the end of the month (EIA's estimate)",
     ("caiso_curtailment_causes_monthly", "caiso:ISO", "solar_local_share_pct"): "share of CAISO's curtailed solar output put down to local congestion, by month",
     ("epa_rin_prices_weekly", "epa_rin:d3", "price_weekly_avg"): "average price of a cellulosic (D3) fuel credit, by week (EPA)",
@@ -576,6 +578,8 @@ DERIVED_OK = {
     # chain 975 (session 31020): what Brent costs above US crude (docs/methods/crude_price_gap_monthly.md)
     "crude_price_gap_monthly": {"brent_over_wti": "what Brent crude cost above US crude (WTI) in the month"},
     # chain 975 (session 31018): home solar by month, EIA's estimate for every utility (docs/methods/eia_small_scale_solar_monthly.md)
+    # chain 975 (session 31015): homes whose panels a company owns, the companies that file with EIA only (docs/methods/eia_net_metering_monthly.md)
+    "eia_net_metering_monthly": {"third_party_homes_added_steps_out": "homes with solar owned by a company that files as an owner with EIA, added in the month, net"},
     "eia_small_scale_solar_monthly": {"residential_capacity_added": "home solar capacity added in the month, net", "residential_capacity": "home solar capacity in place at the end of the month"},
     # chain 975 (sessions 31016, 31017): what the US LNG plants can make, from EIA's list of trains; the two parts of the wait to
     # connect, Berkeley Lab's own yearly medians (docs/methods/us_lng_capacity_annual.md, interconnection_phases_annual.md)

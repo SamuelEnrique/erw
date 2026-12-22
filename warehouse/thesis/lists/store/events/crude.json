@@ -2769,6 +2769,55 @@
      "day": "2026-12-22"
     }
    }
+  },
+  {
+   "date": "2025-04-17",
+   "what": "The US Trade Representative set port fees on Chinese ships, at USD 0 for the first 180 days, and left out of the fee on Chinese-built ships any that arrive empty. Ships owned or run by Chinese companies pay under a separate fee.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "Office of the US Trade Representative; China",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-2025-04-23/html/2025-06927.htm",
+     "title": "Notice of Action, China's Targeting of the Maritime, Logistics, and Shipbuilding Sectors (90 FR 17114)",
+     "page_age": "",
+     "passages": [
+      "Certain Chinese-built vessels are not subject to the fee, including: ... vessels arriving empty or in ballast ... with the initial fee set at $0 for the first 180 days from the date of determination (that is, until October 14, 2025). ... a vessel operated by a Chinese entity or owned by a Chinese entity, will be subject to the fee imposed under Annex I. (4) A vessel may be subject to Annex II when Annex I and Annex III do not apply. ... Effective as of April 17, 2025, a fee in the amount of $0 per net ton for the arriving vessel."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude_v11",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "Certain Chinese-built vessels are not subject to the fee, including: ... vessels arriving empty or in ballast ... with the initial fee set at $0 for the first 180 days from the date of determination (that is, until October 14, 2025). ... a vessel operated by a Chinese entity or owned by a Chinese entity, will be subject to the fee imposed under Annex I. (4) A vessel may be subject to Annex II when Annex I and Annex III do not apply. ... Effective as of April 17, 2025, a fee in the amount of $0 per net ton for the arriving vessel.",
+   "checked": {
+    "by": "second reader, crude_v11",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-06",
+    "what": "All the fees are suspended through 9 January 2027, and no one owes them meanwhile.",
+    "pages": [
+     "https://ustr.gov/sites/default/files/files/Issue_Areas/Enforcement/Section%20301/USTR%20Section%20301%20Ships%20FRN%20Further%20Suspension.pdf"
+    ],
+    "said": "taken in this investigation are further ... suspended through 11:59 p.m. Eastern ... Time on January 9, 2027. ... During the suspension period, no ... party will accrue liability for or be ... required to pay the fees on maritime ... transport services under Annexes I, II",
+    "publisher": "Office of the US Trade Representative (Federal Register)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v11",
+     "day": "2026-12-22"
+    }
+   }
   }
  ],
  "leads": [],

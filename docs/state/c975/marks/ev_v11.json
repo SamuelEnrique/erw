@@ -1,0 +1,22 @@
+{
+ "by": "second reader, ev v11",
+ "day": "2026-12-22",
+ "marks": {
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "wrong",
+   "why": "The home page is undated, its newest news is of September 2024, and the site contradicts itself: 200 stations and 12 active states in one place, nine states in its questions, and 143 charging sites in nine states on the company's story page, so 200 stations is not shown to be so on 22 December 2026."
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

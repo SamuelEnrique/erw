@@ -944,16 +944,16 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Turns landfill gas and dairy waste into pipeline-quality RNG, and runs a trucking arm, Sagepoint Logistics, which said in September 2026 that it had doubled its fleet with 60 RNG-powered trucks.",
+    "value": "Turns landfill gas and dairy waste into pipeline-quality RNG. Its trucking arm, Sagepoint Logistics, doubled its fleet in September 2026 with 60 trucks that run on RNG.",
     "pages": [
      "https://www.sagepointenergy.com/"
     ],
-    "said": "Sagepoint Energy’s team partners with dairy farm owners to successfully convert their organic waste into pipeline-quality renewable natural gas (RNG). ... With comprehensive, full-service expertise in landfill-derived renewable natural gas (RNG), we make your transition to RNG seamless and efficient. From project development to gas production and delivery, we manage every step of the process ... Sagepoint Logistics Doubles Its Fleet with 60 RNG-Powered Trucks to Meet Growing Demand September 22, 2026",
+    "said": "Dairy & Landfill RNG Operations ... successfully convert their organic waste into pipeline-quality renewable natural gas (RNG). ... landfill-derived renewable natural gas (RNG) ... Sagepoint Logistics Doubles Its Fleet with 60 RNG-Powered Trucks to Meet Growing Demand September 22, 2026",
     "publisher": "Sagepoint Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_mend",
-     "day": "2026-12-21"
+     "by": "second reader, rng_v11",
+     "day": "2026-12-22"
     },
     "as_of": "2026-09-22"
    }
@@ -2041,7 +2041,21 @@
     "why": "subsidiary"
    },
    "gaps": [],
-   "leads": []
+   "leads": [],
+   "role": {
+    "value": "One of DTE Energy's two non-utility businesses, beside Energy Trading. It has stakes in, and runs, twenty-two gas recovery sites in ten states that take methane from landfills and farms: the gas makes power or replaces fossil fuel in industry, and certain sites refine it into RNG that earns federal and California credits. It also sells energy services to industry.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/936340/000093634026000054/dte-20251231.htm"
+    ],
+    "said": "Non-utility Operations •The DTE Vantage segment is comprised primarily of renewable energy projects that sell electricity and pipeline-quality gas and projects that deliver custom energy solutions to industrial, commercial, and institutional customers. •The Energy Trading segment consists of energy marketing and trading operations. ... DTE Vantage has ownership interests in, and operates, twenty-two gas recovery sites in ten states. The sites recover methane from landfills and agricultural businesses and convert the gas to generate electricity and replace fossil fuels in industrial and manufacturing operations. Certain sites also refine the methane to produce pipeline-quality gas and generate environmental attributes, including environmental credits from California's Low Carbon Fuel Standard (LCFS) and the federal Renewable Fuel Standard (RFS)",
+    "publisher": "DTE Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v11",
+     "day": "2026-12-22"
+    },
+    "as_of": "2025-12-31"
+   }
   },
   {
    "name": "Gevo",
@@ -2068,7 +2082,21 @@
     "why": "listed"
    },
    "gaps": [],
-   "leads": []
+   "leads": [],
+   "role": {
+    "value": "Ethanol producer that also makes RNG in northwest Iowa from the manure of three dairies: 91,729 MMBtu (million British thermal units) in the third quarter of 2026, against 92,396 a year before.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1392380/000162828026072816/gevo-20260930.htm"
+    ],
+    "said": "The Company also operates a renewable natural gas (“RNG”) facility in Northwest Iowa (“NW Iowa RNG”). NW Iowa RNG produces RNG from dairy cow manure, which is supplied by three local dairies. ... Three Months Ended September 30, 2026 2025 Change Change % Production of RNG (MMBtu) 91,729 92,396",
+    "publisher": "Gevo (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v11",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-30"
+   }
   },
   {
    "name": "Amp Americas",
@@ -2167,7 +2195,21 @@
    "gaps": [
     "round: visionrng.com/news carries the headline that HASI is to finance two of its Ohio projects with USD 207 million, without a date; the release itself is on businesswire.com, whose robots file could not be read"
    ],
-   "leads": []
+   "leads": [],
+   "role": {
+    "value": "Develops, builds, owns and runs plants that turn landfill gas into RNG, and others that burn landfill gas for power.",
+    "pages": [
+     "https://visionrng.com/"
+    ],
+    "said": "Vision RNG develops, builds, owns, and operates LFG to Renewable Natural Gas (“RNG”) facilities, Landfill Gas to Energy (“LFGTE”) power production facilities",
+    "publisher": "Vision RNG",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v11",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-22"
+   }
   }
  ],
  "plants": [

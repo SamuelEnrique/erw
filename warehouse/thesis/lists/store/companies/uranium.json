@@ -54,18 +54,18 @@
     }
    ],
    "role": {
-    "value": "Sells enriched uranium to electric utilities, with Russia's TENEX a major supplier. Its orders for enriched uranium stood at USD 6.2 billion on 30 September 2026, up from USD 2.9 billion nine months before; USD 5.4 billion of them depend on new capacity it has yet to build at Piketon, Ohio, on a government lease that ends on 1 October 2027.",
+    "value": "Sells enriched uranium to electric utilities, with Russia's TENEX a major supplier, and plans to build large new capacity at Piketon, Ohio. The first new centrifuges are due there in 2029, helped by a federal contract of USD 900.0 million. Its orders stood at USD 7.0 billion on 30 September 2026. Of these USD 6.2 billion are for enriched uranium, and USD 5.4 billion of that depends on the new capacity. Its lease at Piketon ends on 1 October 2027.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm"
     ],
-    "said": "the Company's current lease at Piketon expires on October 1, 2027. ... The Russian government-owned entity TENEX is a major supplier of SWU to the Company. ... As of September 30, 2026 and December 31, 2025, our backlog was approximately $6.2 billion and $2.9 billion, respectively. ... Of the $6.2 billion, approximately $5.4 billion represents contingent LEU and HALEU sales contracts and commitments, $5.1 billion of which are under definitive agreements, in support of potential construction of LEU and HALEU production capacity at Piketon",
+    "said": "Company’s current lease at Piketon expires on October 1, 2027. ... The Russian government-owned entity TENEX is a major supplier of SWU to the Company. ... establishes a firm fixed price of $900.0 million to be paid incrementally ... with the first new centrifuges expected to come online in Ohio in 2029. ... backlog is $7.0 billion and $3.8 billion as of September 30, 2026 and December 31, 2025, respectively ... Our backlog in the LEU segment extends to 2040. As of September 30, 2026 and December 31, 2025, our backlog was approximately $6.2 billion ... Of the $6.2 billion, approximately $5.4 billion represents contingent LEU and HALEU sales contracts and commitments ... in support of potential construction of LEU and HALEU production capacity at Piketon",
     "publisher": "Centrus Energy (SEC filing)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v4",
+     "by": "second reader, uranium_v11",
      "day": "2026-12-22"
     },
-    "as_of": "2026-09-30"
+    "as_of": "2026-11-05"
    }
   },
   {
@@ -505,18 +505,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Produces uranium by in situ recovery. In the quarter to 31 October 2026 it made 47,964 pounds at Christensen Ranch, Wyoming, at a total cost of USD 42.31 a pound, and 32,435 pounds at Burke Hollow, Texas, at USD 30.28 a pound. It also plans a US conversion plant.",
+    "value": "Produces uranium by in situ recovery. In the quarter to 31 October 2026 it made 47,964 pounds at Christensen Ranch, Wyoming, at a total cost of USD 42.31 a pound, and 32,435 pounds at Burke Hollow, Texas, at USD 30.28 a pound. It also plans a US conversion plant, and is working with Fluor toward a Class 4 cost estimate for it.",
     "pages": [
      "https://www.uraniumenergy.com/news/releases/index.php?content_id=1147"
     ],
-    "said": "UEC is strategically pursuing the addition of domestic conversion capacity ... first fiscal quarter ended October 31, 2026 ... Christensen Ranch produced 47,964 pounds of precipitated uranium and dried and drummed U3O8, at a Total Cash Cost per Pound of $32.80 and a Total Cost per Pound of $42.31 ... Burke Hollow produced 32,435 pounds of precipitated uranium and dried and drummed U3O8 ... Total Cash Cost per Pound was $28.12 and Total Cost per Pound was $30.28.",
+    "said": "UR&C and Fluor Enterprises, Inc. (“Fluor”) advanced technology development, defined U.S. Nuclear Regulatory Commission (“NRC”) safety analysis requirements and awarded key subcontracts toward a Class 4 cost estimate. ... first fiscal quarter ended October 31, 2026 ... Christensen Ranch produced 47,964 pounds of precipitated uranium and dried and drummed U3O8, at a Total Cash Cost per Pound of $32.80 and a Total Cost per Pound of $42.31 ... Burke Hollow produced 32,435 pounds of precipitated uranium and dried and drummed U3O8 ... Total Cash Cost per Pound was $28.12 and Total Cost per Pound was $30.28.",
     "publisher": "Uranium Energy Corp",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v2",
-     "day": "2026-12-21"
+     "by": "second reader, uranium_v11",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-10-31"
+    "as_of": "2026-12-10"
    }
   },
   {
@@ -1603,7 +1603,7 @@
    },
    "round": null,
    "gaps": [
-    "round: the second reader marked what was found wrong: The amount is disclosed: two pages opened on 22 December 2026 (thesaasnews.com and techflowpost.com, the second citing Fortune) give a $16.5 million Series A led by Blockchain Capital, with Portal Ventures and Apeiron Investment Group, announced 5 November 2026 and completed in October 2026. The cited post gives only its own date and 'we invested', no round, amount or closing day."
+    "round: the only first-hand page found that tells of it, Blockchain Capital's post of 5 November 2026, gives neither the round, its amount nor its closing day; a Series A of USD 16.5 million is told by the press alone"
    ],
    "leads": [],
    "role": {
@@ -1687,7 +1687,21 @@
     "why": "listed"
    },
    "gaps": [],
-   "leads": []
+   "leads": [],
+   "role": {
+    "value": "The largest fund that holds uranium itself: 81,697,348 pounds of U3O8 on 21 December 2026, stored with Cameco in Canada, ConverDyn in the United States and Orano in France.",
+    "pages": [
+     "https://sprott.com/investment-strategies/physical-commodity-funds/uranium/"
+    ],
+    "said": "Data last updated Monday, December 21, 2026 6:00 PM EST ... Total Pounds. of U308 held within Trust* 81,697,348 ... The Sprott Physical Uranium Trust invests and holds substantially all of its assets in uranium in the form of U3O8. ... The World's Largest Physical Uranium Fund* ... Storage Providers & Locations Cameco (Canada); ConverDyn (U.S.); Orano (France)",
+    "publisher": "Sprott",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v11",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-21"
+   }
   },
   {
    "name": "IsoEnergy",
@@ -1988,6 +2002,6 @@
  "gaps": [
   "Nusano: owner: the store holds this cell; not one to mend",
   "Nusano: round: the store holds this cell; not one to mend",
-  "Uranium Digital: round: the second reader marked what was found wrong: The amount is disclosed: two pages opened on 22 December 2026 (thesaasnews.com and techflowpost.com, the second citing Fortune) give a $16.5 million Series A led by Blockchain Capital, with Portal Ventures and Apeiron Investment Group, announced 5 November 2026 and completed in October 2026. The cited post gives only its own date and 'we invested', no round, amount or closing day."
+  "Uranium Digital: round: the only first-hand page found that tells of it, Blockchain Capital's post of 5 November 2026, gives neither the round, its amount nor its closing day; a Series A of USD 16.5 million is told by the press alone"
  ]
 }

@@ -1352,6 +1352,55 @@
    }
   },
   {
+   "date": "2026-08-27",
+   "what": "IONNA said that a charge at its stations never costs more than USD 0.39 a kWh plus tax, with no paid membership needed: the ceiling of one network, not an average of the market.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "IONNA",
+   "sources": [
+    {
+     "url": "https://www.ionna.com/blog/public-ev-charging-prices/",
+     "title": "Public EV Charging Prices Shouldn't Be a Guessing Game",
+     "page_age": "",
+     "passages": [
+      "August 27, 2026 ... Today, across the IONNA network, the price per kilowatt is never more than $0.39, plus applicable taxes. ... no paid monthly membership required to access our $0.39 pricing."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, ev_v11",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "August 27, 2026 ... Today, across the IONNA network, the price per kilowatt is never more than $0.39, plus applicable taxes. ... no paid monthly membership required to access our $0.39 pricing.",
+   "checked": {
+    "by": "second reader, ev_v11",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-22",
+    "what": "Prices differ from station to station, and some stations are trying prices that change with the time of day.",
+    "pages": [
+     "https://www.ionna.com/ev-charging-cost/"
+    ],
+    "said": "Prices vary by Rechargery with some piloting 'time of use' dynamic pricing. The live price always appears on the dispenser before a session starts.",
+    "publisher": "IONNA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, ev_v11",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-08-21",
    "what": "Walmart opened its 100th company-owned and operated fast charging site, at its store in Monument, Colorado, which put its chargers in 20 states.",
    "kind": "construction, first operation or restart step",

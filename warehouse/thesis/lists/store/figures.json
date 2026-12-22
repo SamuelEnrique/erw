@@ -5,20 +5,12 @@
    "event": "The uranium spot price ended November"
   },
   {
+   "date": "2026-07-29",
+   "event": "Reactor owners paid an average USD 58.46"
+  },
+  {
    "date": "2026-09-30",
    "event": "The spot price of enrichment stood at USD 203"
-  },
-  {
-   "date": "2026-07-29",
-   "event": "EIA reported that US reactor owners bought 13 million SWU"
-  },
-  {
-   "date": "2026-07-29",
-   "event": "US reactor owners bought more enrichment from Russia"
-  },
-  {
-   "date": "2026-06-23",
-   "event": "EIA reported that US facilities produced about 2.1 million"
   },
   {
    "date": "2026-09-30",
@@ -26,7 +18,15 @@
   },
   {
    "date": "2026-07-29",
+   "event": "US reactor owners bought more enrichment from Russia"
+  },
+  {
+   "date": "2026-07-29",
    "event": "US reactor owners had yet to contract"
+  },
+  {
+   "date": "2026-06-23",
+   "event": "EIA reported that US facilities produced about 2.1 million"
   }
  ],
  "lng": [
@@ -91,28 +91,32 @@
  ],
  "rng": [
   {
-   "date": "2026-11-09",
-   "event": "A D3 RIN was worth USD 2.26 on 30 September 2026, by OPAL Fuels'"
+   "date": "2026-11-30",
+   "event": "EPA counted 1,290,777,387"
+  },
+  {
+   "date": "2025-12-31",
+   "event": "About 93% of the cellulosic (D3) RINs"
   },
   {
    "date": "2026-11-16",
-   "event": "Making RNG cost Montauk Renewables USD 15.98 of operating expenses per"
+   "event": "The D3 RIN index price averaged USD 2.47"
+  },
+  {
+   "date": "2026-11-16",
+   "event": "Making RNG cost Montauk"
   },
   {
    "date": "2026-11-05",
-   "event": "Aemetis said the update of 8 September 2026 to the government's"
-  },
-  {
-   "date": "2026-03-27",
-   "event": "EPA announced its final Renewable Fuel Standard volumes for 2026 and"
-  },
-  {
-   "date": "2026-04-01",
-   "event": "EPA's final rule for 2026 and 2027 found that the supply of RNG"
+   "event": "Aemetis said the update of 8 September"
   },
   {
    "date": "2026-12-13",
-   "event": "California's Low Carbon Fuel Standard credits changed hands at an"
+   "event": "California's Low Carbon Fuel Standard credits"
+  },
+  {
+   "date": "2026-11-01",
+   "event": "DTE Energy agreed to sell"
   }
  ],
  "tc": [
@@ -225,24 +229,24 @@
  ],
  "pellets": [
   {
+   "date": "2026-11-23",
+   "event": "Drax said its power station will need"
+  },
+  {
    "date": "2026-12-14",
-   "event": "EIA counted 74 operating makers of densified biomass fuel with 13.2"
+   "event": "EIA counted 74 operating"
   },
   {
    "date": "2026-12",
-   "event": "UK customs counted 6,822,397,943 kilograms of wood pellets from the"
+   "event": "UK customs counted"
   },
   {
-   "date": "2026-11-23",
-   "event": "Drax said its power station will need about 3 million tonnes of"
+   "date": "2024-10-03",
+   "event": "Enviva reported a gross loss"
   },
   {
-   "date": "2026-07-08",
-   "event": "The UK signed a low-carbon dispatchable contract for difference with"
-  },
-  {
-   "date": "2026-03",
-   "event": "Drax's annual report gave 14.98 TWh of biomass power from Drax Power"
+   "date": "2026-07-07",
+   "event": "The Netherlands imported 463"
   }
  ],
  "biodiesel": [

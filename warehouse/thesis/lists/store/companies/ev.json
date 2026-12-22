@@ -1237,15 +1237,15 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Charges fleets on their own sites without the grid, as a service, from fuel-burning generators with batteries beside them: more than 10 GWh and 250,000 sessions delivered by July 2026.",
+    "value": "Charges electric fleets on their own sites without the grid, from generators with batteries beside them, and had delivered more than 10 GWh in over 250,000 sessions by July 2026. It works with ride-hail operators, delivery fleets and real estate site hosts, among others.",
     "pages": [
      "https://l-charge.net/news/press-release-l-charge-surpasses-10-gwh-delivered-and-250000-charging-sessions-for-fleet-electrification/"
     ],
-    "said": "L-Charge today announced that its solutions have delivered more than 10 GWh of energy to fleets and completed over 250,000 charging sessions. ... The power hub coordinates generators, battery energy storage, and charging stations for optimized power use, and can reduce fuel costs by up to 50%. ... Fleets can charge on their own sites",
+    "said": "L-Charge today announced that its solutions have delivered more than 10 GWh of energy to fleets and completed over 250,000 charging sessions. ... intelligent off-grid EV charging and microgrid solutions ... The power hub coordinates generators, battery energy storage, and charging stations ... Fleets can charge on their own sites ... working with rideshare operators, logistics and delivery fleets, real estate site hosts, and more.",
     "publisher": "L-Charge",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_v4",
+     "by": "second reader, ev_v11",
      "day": "2026-12-22"
     },
     "as_of": "2026-07-29"
@@ -1581,7 +1581,7 @@
     "class": "investment"
    },
    "gaps": [
-    "status: the second reader marked what was found wrong: The page says less than the claim: it gives only 'Backed by leading climate and infrastructure investors', and nowhere says that the company is private or privately held."
+    "status: no page of the company or of its investors read here says that it is private or privately held: its home page, its about page, its blog, its release of 2022 on raising more than USD 1 billion and its privacy page were read"
    ],
    "leads": [],
    "role": {
@@ -1729,7 +1729,7 @@
  "gaps": [
   "Gravity: status: gravitytechnologies.com (home, press room, careers, terms) does not say how it is held, and GV's portfolio lists active and past investments alike; no filer of that name at the SEC",
   "Gravity: round: the same pages give no day or sum; only the press tells of a seed round led by GV in 2023",
-  "Terawatt Infrastructure: status: the second reader marked what was found wrong: The page says less than the claim: it gives only 'Backed by leading climate and infrastructure investors', and nowhere says that the company is private or privately held.",
+  "Terawatt Infrastructure: status: no page of the company or of its investors read here says that it is private or privately held: its home page, its about page, its blog, its release of 2022 on raising more than USD 1 billion and its privacy page were read",
   "Francis Energy: round: no round of the last years was found on Francis Energy's own pages; Alliance Resource Partners' filing names one note of USD 20 million, since turned into equity, with no date of its signing beside it",
   "Red E Charge: status: its about page and home page say neither who owns it nor whether its shares trade",
   "Red E Charge: owner: its about page and home page name no owner or investor",
