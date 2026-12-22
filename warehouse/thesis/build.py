@@ -598,6 +598,10 @@ def capital_checked(r, x, log):
         investors = "; ".join(dict.fromkeys(kept))
     if (x["investors"] or "").strip().lower().startswith(("not disclosed", "not named")):
         investors = "not disclosed"  # a statement that none is named, not a name: kept as the builder's standard phrase
+        # chain 975 (geothermal try 5: "not disclosed; BBVA is the arranger", its passage given): the bank the page names stays
+        bank = re.match(r"\s*not (?:disclosed|named); ((?:[A-Z][\w&.'-]*(?: (?:and|of|de) (?=[A-Z])| (?=[A-Z])|)){1,6}) (?:is|are) (?:the |its |their )?(?:lead )?(?:arrangers?|agents?|underwriters?|advis[eo]rs?)\.?\s*$", x["investors"] or "")
+        if bank and _norm(bank.group(1)) in pool:
+            investors = "not disclosed; " + x["investors"].split(";", 1)[1].strip().rstrip(".")
     # chain 975 (home solar try 3: "Lenders not named; Breakwall is their agent" printed as "Breakwall is their agent", "ARC and
     # certain co-investors" as "ARC", "Two Fortune 1000 companies, not named" as "not disclosed"): what the page says of holders
     # it does not name stays with the names

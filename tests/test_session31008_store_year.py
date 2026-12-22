@@ -1093,6 +1093,27 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         got = SR.capital([], [x], keys, "2025-12-10", {}, lambda *_: None)
         self.assertEqual(got[0]["amount"], "more than 300 million USD")
 
+    def test_what_the_writer_of_geothermal_try_5_found(self):
+        import build as B
+        import run as R
+        s = {"freq": "P1Y", "points": [["2001-01-01", 127], ["2024-01-01", 154], ["2025-01-01", 3451]]}
+        self.assertEqual(R.since_first("Projects asked for far more connections than ever before", s), "Projects asked for far more connections than in any year since 2001")
+        self.assertEqual(R.since_first("Bids are higher than ever", {"freq": "P1Y", "points": [["2008-01-01", 28], ["2024-01-01", 1], ["2025-01-01", 18]]}), "")
+        self.assertEqual(R.since_first("Bids rose", s), "Bids rose")
+        self.assertEqual(R.last_year_words("Requests reached a high in 2025.", [s["points"]], 2026), "Requests reached a high last year.")
+        self.assertEqual(R.last_year_words("Requests reached a high in 2024.", [s["points"]], 2026), "Requests reached a high in 2024.")
+        said = "Companies paid USD 17.9 million in 2025, against USD 0.8 million in 2024 and USD 0.1 million in 2020, and 36% less than in 2008, the highest year. More came."
+        self.assertEqual(R.without_far_percent(said), "Companies paid USD 17.9 million in 2025, against USD 0.8 million in 2024 and USD 0.1 million in 2020. More came.")
+        row = {"kind": "debt financing", "investors": "not disclosed; BBVA is the arranger", "sources": ["S1"]}
+        self.assertEqual(R.buyers_words(row)["investors"], "not named on the page cited; BBVA is the arranger")
+
+        class Run:
+            def texts_of(self, ids):
+                return ["it has appointed BBVA, a leading global financial group, to arrange the financing, 2026-11-17"]
+        x = {"company": "CTR", "date": "2026-11-17", "investors": "not disclosed; BBVA is the arranger", "investors_spans": ["it has appointed BBVA"], "sources": ["S1"]}
+        self.assertEqual(B.capital_checked(Run(), x, lambda *_: None)[1], "not disclosed; BBVA is the arranger")
+        self.assertEqual(B.capital_checked(Run(), dict(x, investors="not disclosed; HSBC is the arranger"), lambda *_: None)[1], "not disclosed")
+
     def test_an_owner_is_told_once(self):
         row = {"role": "", "owner": "Its employees: more than 1,400 are shareholders", "owner_as": "owner", "newer": True}
         said = SR._value(row, "Ships US crude to Europe and Asia, and was awarded barrels of the reserve. Owned by more than 1,400 of its employees.")

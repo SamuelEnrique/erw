@@ -1930,6 +1930,11 @@ def buyers_words(row):
     of notes, bank loans and public offerings, which name none by their nature): who took the paper, as far as the kind of
     financing says it. A round whose cited page names nobody says that, and not "not disclosed": both readers of geothermal try 3
     found the investors of one in the press."""
+    # (the writer of geothermal try 5: "not disclosed; BBVA is the arranger" lost the bank its page names): what follows stays
+    also = re.match(r"not (?:disclosed|stated); (.+)$", str(row.get("investors") or "").strip(), re.I)
+    if also:
+        plain = buyers_words(dict(row, investors="not disclosed"))
+        return dict(plain, investors=f"{plain['investors']}; {also.group(1)}")
     if isinstance(row.get("investors"), str) and row["investors"].strip().lower() not in ("not disclosed", "not stated", "unknown", ""):
         return row
     kind = str(row.get("kind") or "").lower()
@@ -2811,7 +2816,8 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     for x in w.get("trends") or []:
         n, new = x.get("n"), clean(x.get("title") or "").rstrip(".")
         if isinstance(n, int) and n in series and 1 <= n <= len(m1["trends"]) and 12 <= len(new) <= 110 and not re.search(r"\d", re.sub(r"\b(?:19|20)\d\d\b", "", new)) \
-                and not NOT_SHOWN_SUBJECT.search(new) and new != m1["trends"][n - 1]["title"]:
+                and not NOT_SHOWN_SUBJECT.search(new) and since_first(new, series[n]) and since_first(new, series[n]) != m1["trends"][n - 1]["title"]:
+            new = since_first(new, series[n])
             log(f"  trend {n}: titled again beside its series: {m1['trends'][n - 1]['title']!r} -> {new!r}")
             m1["trends"][n - 1]["title"] = new
     # policy: the policy monitor's tables first (policy_actions), the small model picks those that bear on the niche
@@ -4931,6 +4937,26 @@ def latest_is(s, word):
     return bool(vals) and vals[-1] == (min if word in ("lowest", "shortest", "least") else max)(vals)
 
 
+def since_first(title, s):
+    """Chain 975 (the writer of geothermal try 5: "far more grid connections than ever before" over a series that begins in 2001):
+    "than ever" is told against the chart's own first year when the latest value is the highest of it; "" when it is not."""
+    if not re.search(r"\bthan ever(?: before)?\b", title or "", re.I):
+        return title
+    pts = [p for p in s.get("points") or [] if p[1] is not None]
+    if len(pts) < 3 or not latest_is(s, "highest"):
+        return ""
+    per = "year" if str(s.get("freq", "")).upper() == "P1Y" else "month" if str(s.get("freq", "")).upper() in ("P1M", "MONTHLY") else "period"
+    return re.sub(r"\bthan ever(?: before)?\b", f"than in any {per} since {str(pts[0][0])[:4]}", title, flags=re.I)
+
+
+def last_year_words(text, points_of, year):
+    """Chain 975 (the writer of geothermal try 5: a question lost whole for the "2025" of a drawn series, which no page holds):
+    the last year of a series the report draws, when it is the year before this one, is written "last year"."""
+    if not any(p and str(p[-1][0])[:4] == str(year - 1) for p in points_of):
+        return text
+    return re.sub(rf"\bin {year - 1}\b(?!-)", "last year", text or "")
+
+
 def whole_span(text, s):
     """Chain 975 (both the writer and reader a of geothermal try 4: "the highest of any year from 2013 to 2025", over a chart from 2001
     whose latest value is the highest of all): the span of a high or a low is the chart's own when it holds over the whole of it."""
@@ -4955,7 +4981,7 @@ def without_far_percent(said):
     last = max(year(sents[0]), default=0) if sents else 0
     at = next((i for i in range(0, len(parts), 2) if "%" in parts[i] and any(last - y > 10 for y in year(parts[i]))), None)
     head = "".join(parts[:at - 1]) if at else ""
-    if not head or not re.search(r"\bthan\b", head) or not any(0 < last - y <= 10 for y in year(head)) or any(last - y > 10 for y in year(head)):
+    if not head or not re.search(r"\b(?:than|against)\b", head) or not any(0 < last - y <= 10 for y in year(head)) or any(last - y > 10 for y in year(head)):
         return None
     return " ".join([head.rstrip(" ,") + ".", *sents[1:]])
 
@@ -6192,6 +6218,10 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         if not ask_:
             continue
         why = T(q.get("why_open", ""), q.get("sources"), "open question")
+        if not why["text"] or why["text"] == "not confirmed":
+            again_ = last_year_words(q.get("why_open", ""), [s_.get("points") for s_ in series.values()], dt.date.today().year)
+            if again_ != q.get("why_open", ""):
+                why = T(again_, q.get("sources"), "open question")
         if q.get("sources") and not why["sources"]:      # session 14500: every page it cited is off the list of pages read
             log(f"    open question: none of its pages is read today; left out: {ask_[:100]!r}")
             continue
