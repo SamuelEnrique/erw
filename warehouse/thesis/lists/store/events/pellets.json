@@ -2783,7 +2783,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, pellets_v15",
+      "by": "second reader, pellets_v16",
       "day": "2026-12-22"
      }
     }
@@ -2795,11 +2795,23 @@
    "read": "2026-12-22",
    "said": "Highland Pellets, LLC 5601 Industrial Drive North Pine Bluff, Arkansas ... 3/3/2025 Renewal ... 685,000 MTPY ... based on 80%/20% ... softwood/hardwood mix",
    "checked": {
-    "by": "second reader, pellets_v15",
+    "by": "second reader, pellets_v16",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "final",
+    "date": "2026-10-29",
+    "what": "Arkansas raised the limit in its final permit of 29 October 2026: 900,000 tonnes of pellets in any twelve months.",
+    "pages": [
+     "https://www.adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2341-AOP-R8.pdf"
+    ],
+    "said": "shall not exceed a production limit of 900,000 metric tons of pellets at the facility per consecutive 12-month period",
+    "publisher": "Arkansas Division of Environmental Quality",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v16",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -3136,7 +3148,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2025-03-03 Highland Pellets asked Arkansas to renew the air permit: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): The twelve months hold only Drax events (pellets_try2 a)",
   "missing or stale (a reader's lead): Ofgem's December 2026 audit of Drax is missing (pellets_try2 a)",
   "missing or stale (a reader's lead): Drax's Canadian review and closure are missing (pellets_try2 a)",
