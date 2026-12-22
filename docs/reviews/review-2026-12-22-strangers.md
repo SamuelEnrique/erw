@@ -10,6 +10,10 @@ quote the pages) and the pages' words in the site's source. Where a line below s
 file myself. A figure quoted from a read is a model's reading of a picture and should be looked at once on a screen
 before anyone acts on it. Their full answers: `docs/state/c995/strangers/`.
 
+**Since checked on the running pages.** The launch audit's third version checked these twenty items with the
+site open. Three items below are wrong in part and one is confirmed; see "The audit's check" at the end before
+acting on items 1, 11, 15 or 19.
+
 **The audit's second version.** The three read the first version (commit 796bd5766a). While they read, the laptop
 pushed a second (1d5db783d7, rows C990-31 to C990-42). I read its new rows against this list at 11:52 UTC. It now has
 rows for item 13 (C990-35) and item 8 (C990-38), and for the films' phone width (C990-39). It found by hand that the
@@ -75,3 +79,32 @@ than it holds, shows its workshop, and does not say who it is.
 - The audit's pictures are still not in its branch. When they are, this list should be read again against them.
 - Three readers are three opinions. At least two of them, without seeing each other, raised items 2 to 5, 7 to 10
   and 12 to 17; all three raised 4 and 10. Item 1 is one reader's, ranked first for what it would be if true.
+
+## The audit's check, on the running pages (added 14:35 UTC, 22 December)
+
+The launch audit's third version (`docs/reviews/launch-audit-2026-12-22.md` on `wip/c990-launch-audit`, commit
+dc53dc4f9a) says it checked this list's twenty items on the running pages. What it reports, in its words where
+quoted:
+
+- **Item 1 is confirmed.** Its row C990-43: "The map gives a visitor 278 datacenters of a table held for a
+  license", to be mended before the map opens. Its question 3 asks Samuel whether the map may show them and
+  recommends no.
+- **Item 15 is wrong in its second half.** The Research card headed "barely moved" is right for ERCOT, which it
+  names: 38.8 percent in 2019 and 40.9 in 2025. The chart's 33 to 52 percent is not ERCOT's line. The first half
+  ("Today's finding" of 17 December) is not withdrawn by the audit.
+- **Item 19 does not hold.** The overhead ratio of 1.56 was decided on 29 November. It is a ruling, not an
+  oversight; a stranger may still ask, and the page can say whose choice it is.
+- **Item 11 is wrong in its second half.** Generators' -76.66 million is an old value in a note on a change, not a
+  second answer; it goes with the audit's row C990-38 (workshop words on a page).
+- **Four new rows and two questions came from this list:** C990-49 (the battery page), C990-50 (large load by
+  grid), C990-51 (the map's queues) and C990-52 (queues), question 8 (Samuel's own paragraph on About: who pays,
+  an address to write to, how much of the site AI agents build; item 2 here) and question 9 (may the menu leave
+  out what is shut; item 7 here).
+
+I did not see the running pages; this section reports the audit's check and changes nothing above it. The two
+items that do not hold came from readers who saw a read's words and no page, which is the limit this page named.
+
+One thing in the audit now rests on a figure of this window that has since moved. Its question 4 recommends
+finishing the LNG report's named mends and having it read again. That was done at 14:28 UTC: the mended report
+read alone by two new readers scored 7 and 7 (before: 7 and 8). See
+`docs/reviews/review-2026-12-22-thesis-judgment.md`.
