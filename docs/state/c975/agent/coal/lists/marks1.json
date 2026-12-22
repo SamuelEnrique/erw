@@ -1,0 +1,590 @@
+{
+ "by": "second reader, coal 1",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.status": {
+   "mark": "wrong",
+   "why": "NorthWestern's 8-K of 16 November 2026 (https://www.sec.gov/Archives/edgar/data/1993004/000199300426000072/nwe-20261113.htm) says its merger with Black Hills closed on 13 November 2026, that it is now a wholly owned subsidiary of Bright Horizon Energy Corporation (NYSE: HZN), and that trading in NWE on Nasdaq was suspended before the open on 16 November."
+  },
+  "c12.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c13.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c13.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c14.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c14.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c15.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c15.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c16.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c16.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c17.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c17.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c17.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c18.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c19.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c19.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c20.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c20.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c21.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c21.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c22.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c22.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c22.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c23.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c23.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c23.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c24.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c24.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c25.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c25.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c25.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c26.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c26.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c26.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c26.round": {
+   "mark": "wrong",
+   "why": "The Series D amount was disclosed, USD 125 million (https://siliconangle.com/2025/06/12/gecko-robotics-raises-125m-inspect-monitor-critical-infrastructure/), and CB Insights (https://www.cbinsights.com/company/gecko-robotics/financials) lists a later Series D - II on 5 January 2026, which no second source confirms."
+  },
+  "c27.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c27.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c27.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c27.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c28.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c28.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c28.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c29.role": {
+   "mark": "wrong",
+   "why": "The page says more than 20 million tons of ash each year, and the cell leaves out that the figure is a yearly one."
+  },
+  "c29.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c29.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c30.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c30.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c30.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c31.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c31.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "p1": {
+   "mark": "right",
+   "why": ""
+  },
+  "p2": {
+   "mark": "right",
+   "why": ""
+  },
+  "p3": {
+   "mark": "right",
+   "why": ""
+  },
+  "p4": {
+   "mark": "right",
+   "why": ""
+  },
+  "p5": {
+   "mark": "right",
+   "why": ""
+  },
+  "p6": {
+   "mark": "right",
+   "why": ""
+  },
+  "p7": {
+   "mark": "right",
+   "why": ""
+  },
+  "p8": {
+   "mark": "right",
+   "why": ""
+  },
+  "p9": {
+   "mark": "right",
+   "why": ""
+  },
+  "p10": {
+   "mark": "right",
+   "why": ""
+  },
+  "p11": {
+   "mark": "right",
+   "why": ""
+  },
+  "p12": {
+   "mark": "right",
+   "why": ""
+  },
+  "p13": {
+   "mark": "right",
+   "why": ""
+  },
+  "p14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "wrong",
+   "why": "The renewal orders for Schahfer and Culley (202-26-56 and 202-26-57) were issued on 18 December 2026, says DOE's own list of orders (https://www.energy.gov/ceser/2026-doe-202c-orders); 19 December is only the date of the press release."
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "wrong",
+   "why": "The proposal of 13 May 2026 reverses the limits for unmanaged combustion residual leachate only, while the cell, set after an event on bottom ash transport water, says that the wastewater limits themselves are loosened."
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "wrong",
+   "why": "The renewal order for Craig Unit 1 (202-26-58) was issued on 18 December 2026, says DOE's own list of orders (https://www.energy.gov/ceser/2026-doe-202c-orders); 19 December is only the date of the press release."
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "wrong",
+   "why": "The Cumberland order (202-26-55) was issued on 14 December 2026, says DOE's own list of orders (https://www.energy.gov/ceser/2026-doe-202c-orders); 15 December is the date of the press release and the first day of the order."
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "wrong",
+   "why": "The 10-Q says that the Kentucky commission approved construction and cost recovery only conditionally, while the cell says plainly that both regulators approved."
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "wrong",
+   "why": "It misses the later step that matters: the court approved the sale of the plant to Pleasants Power Generation LLC, a Rockland Capital company, for a base price of USD 422 million on 18 November 2026 (https://www.theintelligencer.net/news/community/2026/11/former-pleasants-power-plant-has-potential-buyer-2/)."
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "wrong",
+   "why": "A later step gives the end date the cell says is missing: KJZZ reported on 9 November 2026 that the utility's most recent resource plan keeps Four Corners operating until as late as 2038."
+  },
+  "e22": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24": {
+   "mark": "wrong",
+   "why": "The order (202-26-54) is signed 11 December 2026 (https://www.energy.gov/documents/202-26-54-202c-centralia-order); 12 December is the date of the press release and the first day of the order."
+  },
+  "e24.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e25": {
+   "mark": "wrong",
+   "why": "The order (202-26-55) was issued on 14 December 2026, says DOE's own list of orders (https://www.energy.gov/ceser/2026-doe-202c-orders); 15 December is the date of the press release and the first day of the order."
+  },
+  "e25.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26": {
+   "mark": "wrong",
+   "why": "The order (202-26-59) is signed 18 December 2026 (https://www.energy.gov/documents/202-26-59-order-sherco-1); 19 December is only the date of the press release."
+  },
+  "e26.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "s1": {
+   "mark": "right",
+   "why": ""
+  },
+  "s2": {
+   "mark": "right",
+   "why": ""
+  },
+  "s3": {
+   "mark": "wrong",
+   "why": "The series is what its title says, but the megawatt-hours made from coal are neither the capacity in operation nor how hard it is run, so it bears on the niche's question only indirectly."
+  },
+  "s4": {
+   "mark": "right",
+   "why": ""
+  },
+  "s5": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}
