@@ -5,18 +5,18 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
-0. The order, each its own gate and landing, each branch holding the ones before it: `wip/c970-land1` (pushed at 23:00 UTC,
-   21 December), `wip/c970-land2`, `wip/c970-land3` (the Digest block), `wip/c970-land4` (row C980-2), `wip/c970-land5` (BW13, BW17).
-1. Landing 1 (`task/c970-land-1` in `erw-c970`, saved `wip/c970-land1`): the health gate's mends, the nightly run's
-   resolver and its 20-hour limit. Gate, snapshot, push, after snapshot, compare. After it lands, on the data machine:
-   `powershell -ExecutionPolicy Bypass -File scripts/register_data_machine_daily.ps1` (the task itself still says six
-   hours until it is registered again), and the main checkout needs it before 17:00 UTC (bash keeps the script it opened).
-2. The main checkout holds three nights' page files (18, 19 and 20 December) that never reached main. The new resolver
-   replays them: after landing 1, in the main checkout, `git pull --rebase origin main`, and at each stop
-   `.venv/Scripts/python.exe scripts/resolve_metadata.py` then `git rebase --continue`; the push guard before the push.
-3. Then: the forecast steps' hours (Part B), the IEA prune (`docs/state/progress_c900.md` on `wip/c900-notes2`, its last
-   section, item 3), Part C (`wip/c950-thesis` at `ad0bf64a7f`, rows C950-1 to C950-5), Part D (AF14, AF10, AF11, AF13,
-   AF15), then Part E (row C980-1 is the oldest waiting).
+0. Landing 1 is live (23:33 UTC, 0 differences in 29 pages). Landing 2 (`7397bb50b`) passed its gate and is pushed as
+   `task/c970-land-2`; when merged and deployed: `snapshot-live.mjs take c970-after-land2`, `compare c970-before-land2`.
+1. Waiting, in this order, each its own gate (`runs/c970/gate.sh`) and landing, each branch holding the ones before it:
+   `wip/c970-land3`, `4`, `5`, `6`, `7`, `8`, `9`, `11`, `12` (a region's demand), `13` (three things past the screen's edge at
+   390 px). After gate 13, `site/scripts/check-390.mjs` on its own build: the grid pages must read 390/390.
+2. The main checkout is up to date with main and holds three nightly commits (18 to 20 December) replayed on it, not
+   pushed. Push them between two landings, with the push guard and a snapshot.
+3. After landing 2 is live: `scripts/register_data_machine_daily.ps1` again (20 hours, `--wait 240`); the IEA prune
+   (`load.py --prune` under the data lock: `runs/c900/sources_diff.py` says it removes one row, the stray IEA source, and
+   nothing else), then `load.py`; then `large_load_waits.py --write` and `large_load_wait_summary.py`.
+4. Row C975-2 (`task/c970-land-10` in `erw-c970`, not pushed): write both tables under the data lock, register
+   `queue_outcomes_annual`, then its gate. The oil reserve (Part 1, item 1) on or after 23 December.
 
 ## 21 December
 
@@ -66,3 +66,19 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 23:00 **Landing 1 pushed** as `task/c970-land-1` (`bc90fdac0`): gate 0, value comparison 0, hand checks 0; 15,041 of
   15,041 values match. The suite ran in 23 minutes, four batches at a time (81 minutes of tests).
 - 22:50 Row C980-2 is built, on `wip/c970-land4` (session 30010). Rows BW13 and BW17 are being mended on landing 5.
+- 23:04 Gate 2 started on `7397bb50b` (landing 2).
+- 23:20 Waiting their gates, each on its own branch and holding the ones before it: `wip/c970-land3` (Digest block), `4` (row C980-2),
+  `5` (BW11), `6` (BW13), `7` (BW17), `8` (BW18), `9` (BW12), `11` (BW26). `10` is row C975-2, whose tables are still to be
+  written under the data lock: trials gave 3,703 pellet rows (2,090 held ones unchanged) and 1,917 queue rows, validator 0.
+- Row C975-1 is not asked to land yet; C975-3 is held by its own window.
+- 23:34 **Landing 1 is live**: merged `a4483b4f7`, deployed 23:33:36, 29 pages read before and after, **0 differences**.
+- 23:36 **Regional demand** (session 30018, landing 12; reported with row C980-1): `eia930_region_hourly` held none for the
+  Carolinas, the Northwest, the Southeast and the Southwest, because it waited for authorities that only generate. 263 of
+  265 whole region-months now agree with EIA's daily demand within 0.5 percent. No page read those rows.
+- 23:29 A slip of mine, put right: a read-only look at `region_files.py` started its builder, which rewrote 40 page files
+  in the main checkout for two minutes. Stopped; the 40 files, all written by it, restored from the last commit.
+- 23:47 **Gate 2 passed** (15,048 tests, 15,041 of 15,041 values, hand checks 0); landing 2 pushed 23:48.
+- 23:50 The main checkout caught up: the new resolver replayed the three stuck nights by itself.
+- 23:56 Every internal page read at 390 px (194) and for fault words. No page shows a broken value. Past the edge: the
+  grid pages and `/mix` (one line, 7 to 23 px), one label on `/congestion`, one on `/shoulder`: mended, landing 13.
+  Gate 3 started on `57c1106de`.

@@ -57,6 +57,10 @@ BASE = "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/"
 PAGE = "https://www.eia.gov/electricity/gridmonitor/about"
 SOURCE = "eia:gridmonitor/sixMonthFiles"
 REGIONS = ["CAL", "CAR", "CENT", "FLA", "MIDA", "MIDW", "NE", "NW", "NY", "SE", "SW", "TEN", "TEX"]
+# session 30018: the authorities EIA's reference tables mark "Generation Only BA" (EIA930_Reference_Tables.xlsx, sheet BAs,
+# U.S. ones). They file no demand, ever, so a region's demand and its forecast do not wait for them. A new one, until it is
+# added here, leaves its region's demand out: a gap that shows, not a sum that is short.
+GENERATION_ONLY = {"AVRN", "DEAA", "EEI", "GLHB", "GRID", "GRIF", "GRMA", "GWA", "HGMA", "SEPA", "SIKE", "WWA", "YAD"}
 # variable: (reported column, adjusted column or None)
 VARS = {"demand_mw": ("Demand (MW)", "Demand (MW) (Adjusted)"),
         "net_generation_mw": ("Net Generation (MW)", "Net Generation (MW) (Adjusted)"),
@@ -159,8 +163,9 @@ def ba_rows(d, file_tag):
 
 
 def region_rows(d, file_tag, after):
-    """Sums by region and hour where every balancing authority listed has the variable; hours after `after` only.
-    Returns the rows and, per variable, the region-hours left out for want of a value."""
+    """Sums by region and hour where every balancing authority listed has the variable; hours after `after` only. Demand
+    and its forecast do not wait for an authority that only generates (GENERATION_ONLY). Returns the rows and, per variable,
+    the region-hours left out for want of a value."""
     d = d[d["Region"].isin(REGIONS)]
     if after is not None:
         d = d[d["ts"] > after]
@@ -169,6 +174,8 @@ def region_rows(d, file_tag, after):
         rep = d[r]
         adj = d[a] if a else pd.Series(float("nan"), index=d.index)
         x = pd.DataFrame({"region": d["Region"], "ts": d["ts"], "val": adj.where(adj.notna(), rep), "rep": rep, "adj": adj})
+        if var.startswith("demand"):
+            x = x[~d["Balancing Authority"].isin(GENERATION_ONLY)]
         g = x.groupby(["region", "ts"])
         agg = pd.DataFrame({"n": g.size(), "n_val": g["val"].count(), "n_rep": g["rep"].count(), "n_adj": g["adj"].count(),
                             "val": g["val"].sum(), "rep": g["rep"].sum(), "adj": g["adj"].sum()}).reset_index()

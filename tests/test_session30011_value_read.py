@@ -44,5 +44,12 @@ class Bw12(unittest.TestCase):
         self.assertIn("`# Cite: ${head}", src("api", "download", "route.ts"))
 
 
+class Bw26(unittest.TestCase):
+    def test_b_less_a_is_the_difference_of_the_printed_tons(self):
+        s = src("cost-of-power", "battery", "Scenarios.tsx")
+        for x in ("co2a", "co2ma"):
+            self.assertIn(f"tons(Math.round(at.t) - Math.round({x}.t), true)", s)
+
+
 if __name__ == "__main__":
     unittest.main()

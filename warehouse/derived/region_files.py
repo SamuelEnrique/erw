@@ -20,9 +20,8 @@ names, time zones, regions and which authorities file no demand.
 A REGION'S DEMAND is the sum of the demand of its balancing authorities that file demand: those EIA's reference tables
 do not mark "Generation Only BA", that are U.S. authorities, and that are active in the hour (after their activation date
 and before their retirement date). The hour is written only when every one of them holds a value; nothing is filled.
-(eia930_region_hourly writes a region's demand only when every authority of the region holds demand, generation-only
-ones included, which never file it, so it holds no demand for the Carolinas, the Northwest, the Southeast and the
-Southwest, and the Midwest's only from September 2022 to May 2025.) The demand of an authority is its own.
+(Since session 30018 eia930_region_hourly leaves the generation-only authorities out of a region's demand too.) The demand
+of an authority is its own.
 
 Then, as the seven grids' files: the hours used are those that pass the impossible-value rule (demand_growth.screened);
 daily, the day's demand and peak only for a day whose every hour is used; growth by year from demand_growth.summarize,

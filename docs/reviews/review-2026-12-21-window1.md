@@ -12,6 +12,12 @@ For Samuel. Internal. Newest facts first in each section. Progress, a line a ste
 - The check missed them because it never compared this folder of tables. It does now.
 - **My default: yes, leave them.** Taking them out would not take them out of the history.
 
+**2. May a reader quote a finding and reprint its chart, with credit?**
+
+- Row AF7 asks for one line under each finding saying so. The terms page says nothing on it today, so the line would set terms.
+- It would read: "You may quote this and reprint the chart. Credit: Energy Research Warehouse, from" and the publisher's name.
+- **My default: no line until you say yes.** With your yes it is one landing.
+
 ## Part A: the two branches, and what the other two hold
 
 - **Deleted from GitHub on 21 December at 21:40 UTC, on your yes:** `wip/c900-notes` and `wip/c940-large-load`. No other
@@ -49,3 +55,14 @@ Each can be undone with one commit, or as said.
    the nightly run gave up at 18:00: it was skipped on 17 and 21 December. (`scripts/register_data_machine_daily.ps1`)
 10. **The held-data check reads two places it missed:** the internal analysis tables, and `runs/` when it is named. A check
     that reads no file is no longer a pass. (`warehouse/held_public.py`)
+11. **The utilities' SEC figures go public as one file, not as the whole table.** The table also holds other bodies' figures and
+    working columns. The file holds the 926 rows that are the companies' own, 47 marked not sure. (row C980-2)
+12. **Page faults mended, one landing each:** the battery tab and the pages of places link each other (BW11); the data page
+    begins with how to cite (BW12); the debt coverage card names its debt (BW13); Ask's note says the longer tables go
+    further back (BW17); ERCOT's report is said to be the newest held (BW18); the battery tab's CO2 difference equals the two
+    printed figures subtracted (BW26). The order of the data page's sections is your mockup's and was not touched.
+
+13. **A region's demand is summed without the authorities that only generate** (EIA's own list). Four regions had no
+    demand in the table; no page used it. Undo: revert session 30018.
+14. **Three things that ran past a phone's screen** (the grid pages' largest source, a label on `/congestion`, one on
+    `/shoulder`) are pulled in. On a wide screen the bars are as before. Undo: revert session 30019.

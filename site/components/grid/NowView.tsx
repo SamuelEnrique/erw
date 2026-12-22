@@ -179,16 +179,17 @@ export async function NowView({ grid, cfg, data }: { grid: GridChoice; /** the g
             </p>
             {/* session 14000 (look B, the mockup "GridMix"): the five largest sources of the hour as bars, the largest in
                 cardinal, each with its figure (its Num and check key, as in the rows under it); the share bar and the rows,
-                fuel by fuel, fold under them */}
+                fuel by fuel, fold under them. Session 30019: at a phone's width the longest bar leaves 9.5rem for its name and
+                figure (every bar is of the same full length, so their proportions hold); the line ran past the screen before */}
             <ol className="m-0 mb-3 flex max-w-2xl list-none flex-col gap-2.5 border-l border-ink py-1.5 pl-0" data-now-top={grid.slug} aria-label={`${grid.label}: the five largest sources in the hour, MW`}>
               {shownFuels.slice(0, 5).map((s, i) => {
                 const r = fuels.find((x) => x.variable === s.variable);
                 const max = shownFuels[0].value || 1;
                 return (
                   <li key={s.variable} className="flex items-center gap-2.5">
-                    <span aria-hidden="true" className={`block h-[30px] shrink-0 ${i ? "bg-ink" : "bg-accent"}`} style={{ width: `${Math.max(0.5, (70 * Math.max(0, s.value)) / max)}%` }} />
-                    <span className={`whitespace-nowrap text-sm ${i ? "text-ink" : "font-semibold text-accent"}`}>
-                      {fuelName(s.variable).replace(/^./, (c) => c.toUpperCase())} <span className="font-mono">{r && !s.folded ? <N t={GEN} r={r} /> : shown(s.value)}</span>
+                    <span aria-hidden="true" className={`block h-[30px] shrink-0 ${i ? "bg-ink" : "bg-accent"}`} style={{ width: `max(0.5%, calc(min(70%, 100% - 9.5rem) * ${(Math.max(0, s.value) / max).toFixed(4)}))` }} />
+                    <span className={`min-w-0 text-sm ${i ? "text-ink" : "font-semibold text-accent"}`}>
+                      {fuelName(s.variable).replace(/^./, (c) => c.toUpperCase())} <span className="whitespace-nowrap font-mono">{r && !s.folded ? <N t={GEN} r={r} /> : shown(s.value)}</span>
                     </span>
                   </li>
                 );
