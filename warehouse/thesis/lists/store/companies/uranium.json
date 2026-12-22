@@ -183,10 +183,10 @@
     ],
     "said": "a joint venture business today owned by Silex (51%) and Cameco Corporation (49%)",
     "publisher": "Silex Systems",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_companies",
-     "day": "2026-12-21"
+     "by": "second reader, uranium 3",
+     "day": "2026-12-22"
     }
    },
    "owner": {
@@ -196,10 +196,10 @@
     ],
     "said": "Global Laser Enrichment (GLE) - Silex (51%) and Cameco (49%) ... call option for Cameco to acquire an additional 26% ... Option window: open until April 2028",
     "publisher": "Silex Systems",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v2",
-     "day": "2026-12-21"
+     "by": "second reader, uranium 3",
+     "day": "2026-12-22"
     },
     "as": "owner"
    },
@@ -210,15 +210,15 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Holds the NRC licence, issued on 30 November 2026, to build and run a laser enrichment plant at Paducah, Kentucky, for up to 2,000 tonnes a year of natural-grade uranium and 6 million SWU a year of enrichment. It would start by enriching over 200,000 tonnes of the government's depleted stock; its technology is still to be shown at full scale.",
+    "value": "Holds the NRC licence, issued on 30 November 2026, to build and run a laser enrichment plant at Paducah, Kentucky, for up to 2,000 tonnes a year of natural-grade uranium and 6 million SWU a year of enrichment. Cameco is to buy all the plant makes, under an agreement of September 2026. The technology is still to be shown at full scale.",
     "pages": [
      "https://www.silex.com.au/silex-technology/global-laser-enrichment/"
     ],
-    "said": "remain focused on the TRL-7 program, which will result in the detailed design and demonstration of the SILEX technology with full-scale production equipment ... acquisition of over 200,000 metric tonnes of depleted tails owned by the DOE, provides the feedstock ... On 30 November 2026, the US Nuclear Regulatory Commission (NRC) issued GLE a full licence under 10 CFR Part 70, which authorises the construction and operation of the planned PLEF in Paducah, Kentucky. ... annual production of up to 2,000 MTU of natural UF6 and up to 6 million units of enrichment (i.e., Separative Work Units (SWU)) to produce LEU",
+    "said": "In September 2026, GLE and Cameco executed an exclusive Offtake Agreement under which Cameco will buy all of the future production of GLE’s planned Paducah Laser Enrichment Facility (PLEF) ... remain focused on the TRL-7 program, which will result in the detailed design and demonstration of the SILEX technology with full-scale production equipment ... On 30 November 2026, the US Nuclear Regulatory Commission (NRC) issued GLE a full licence under 10 CFR Part 70, which authorises the construction and operation of the planned PLEF in Paducah, Kentucky. ... annual production of up to 2,000 MTU of natural UF6 and up to 6 million units of enrichment",
     "publisher": "Silex Systems (its majority owner)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v5",
+     "by": "second reader, uranium 3",
      "day": "2026-12-22"
     },
     "as_of": "2026-11-30"
@@ -1957,6 +1957,43 @@
     },
     "as_of": "2026-09-30"
    }
+  },
+  {
+   "name": "Raven-Flint Nuclear",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.raven-flint.com/press/2026-08-31-doe-launch-pad-selection/"
+    ],
+    "said": "Raven-Flint Nuclear Corporation, a privately held nuclear technology company",
+    "publisher": "Raven-Flint Nuclear",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 3",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "owner: its press release of 31 August 2026 and its home page name no owner or investor",
+    "round: its press release of 31 August 2026 and its home page name no round"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Is developing a way to convert uranium to UF6 without elemental fluorine. It plans a pilot plant, Torch, at Idaho National Laboratory for 500 tonnes of uranium a year, which it says is enough to fuel two large power reactors. It has made UF6 in its laboratory at Idaho Falls; the plant is not built.",
+    "pages": [
+     "https://www.raven-flint.com/press/2026-08-31-doe-launch-pad-selection/"
+    ],
+    "said": "successful production of uranium hexafluoride (UF6) using its process that eliminates elemental fluorine ... The company plans to build Torch, a first-of-a-kind, pilot conversion facility on the INL site. ... will convert 500 tonnes of uranium per year into UF6 ... enough to fuel two large power reactors.",
+    "publisher": "Raven-Flint Nuclear",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 3",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-08-31"
+   }
   }
  ],
  "plants": [
@@ -2214,6 +2251,8 @@
   }
  ],
  "gaps": [
-  "Uranium Digital: round: uraniumdigital.com names its press alone, and the posts of Blockchain Capital (dated 11.5.2026) and Framework Ventures' portfolio give no round, sum or closing day; the SEC's bulk list of filers of 26 November 2026 has no filer of that name"
+  "Uranium Digital: round: uraniumdigital.com names its press alone, and the posts of Blockchain Capital (dated 11.5.2026) and Framework Ventures' portfolio give no round, sum or closing day; the SEC's bulk list of filers of 26 November 2026 has no filer of that name",
+  "Raven-Flint Nuclear: owner: its press release of 31 August 2026 and its home page name no owner or investor",
+  "Raven-Flint Nuclear: round: its press release of 31 August 2026 and its home page name no round"
  ]
 }

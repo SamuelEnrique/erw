@@ -355,6 +355,55 @@
    }
   },
   {
+   "date": "2026-12-15",
+   "what": "LIS Technologies told investors in its share offering that it has no agreement with any buyer of its enriched uranium. With NANO Nuclear Energy it has a framework agreement, rewritten on 8 September 2026, under which it would supply enriched uranium; the terms of sale still need a definitive agreement.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "parties": "LIS Technologies; NANO Nuclear Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226057152/form424b4.htm",
+     "title": "LIS Technologies, prospectus of December 2026",
+     "page_age": "",
+     "passages": [
+      "On September 8, 2026 ... we amended and restated such agreement in its entirety ... Our Joint Collaboration Agreement is a framework for our current and proposed future work with NANO Nuclear ... we will provide NANO Nuclear with EUP in the form of enriched and deconverted UF6 fuel based on the feedstock provided by NANO Nuclear ... Subject to the execution of a definitive agreement between the parties ... The demand for any EUPs that we may be produce is uncertain, particularly because we have not entered into any offtake agreements or future fuel purchase agreements"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "On September 8, 2026 ... we amended and restated such agreement in its entirety ... Our Joint Collaboration Agreement is a framework for our current and proposed future work with NANO Nuclear ... we will provide NANO Nuclear with EUP in the form of enriched and deconverted UF6 fuel based on the feedstock provided by NANO Nuclear ... Subject to the execution of a definitive agreement between the parties ... The demand for any EUPs that we may be produce is uncertain, particularly because we have not entered into any offtake agreements or future fuel purchase agreements",
+   "checked": {
+    "by": "second reader, uranium 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-15",
+    "what": "The company says it is several years away from producing enriched uranium on a commercial scale.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1973276/000149315226057152/form424b4.htm"
+    ],
+    "said": "we are several years away from being able to produce commercial scale quantities of enriched uranium",
+    "publisher": "LIS Technologies (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-12-14",
    "what": "DISA Uranium said it had secured more than USD 45 million of further commitments from Constellation, two pension funds and the Tribeca Nuclear Energy Opportunities Fund, on top of the USD 105 million its private placement raised at its first closing on 19 August 2026.",
    "kind": "private round or project finance",
@@ -1318,7 +1367,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, uranium_v10",
+      "by": "second reader, uranium 3",
       "day": "2026-12-22"
      }
     }
@@ -1330,21 +1379,21 @@
    "read": "2026-12-22",
    "said": "We received $28.7 million from the exercise of 38.3 million warrants for 19.1 million shares at $1.50 per share ... we expect to make deliveries under sales contracts of 700,000 pounds of U3O8 in 2026, which is 300,000 pounds less than our previous guidance, at an average price of $67 per pound for total product sales revenue of $46.9 million.",
    "checked": {
-    "by": "second reader, uranium_v10",
+    "by": "second reader, uranium 3",
     "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-11-09",
-    "what": "The company put off 150,000 pounds of its 2026 deliveries to 2027 and 150,000 to 2029 in the third quarter, and in October another 300,000 pounds to 2029. It gave lower output than expected as the reason, and put down USD 9.0 million in cash as security for the October deferral.",
+    "what": "The company put off 150,000 pounds of its 2026 deliveries to 2027, against a cash deposit of USD 4.1 million, and 150,000 to 2029, against USD 4.2 million. After September it put off another 300,000 pounds to 2029, against USD 9.0 million. The deposits are refundable.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1375205/000110465926124585/urg-20260930x10q.htm"
     ],
-    "said": "in the third quarter of 2026, we entered into transactions to defer delivery of 150,000 pounds of U3O8 from 2026 to 2027 and defer delivery of 150,000 pounds from 2026 to 2029. ... In October 2026, we entered into a transaction to defer delivery of an additional 300,000 pounds of U3O8 from the fourth quarter of 2026 to 2029. The Company posted a refundable cash collateral deposit for this transaction of $9.0 million. Due to lower than expected production in 2026, we entered into these transactions",
+    "said": "the Company entered into transactions to defer delivery of 150,000 pounds from 2026 to 2027, and 150,000 pounds from 2026 to 2029. The Company posted refundable cash collateral deposits for each of these transactions of $4.1 million and $4.2 million, respectively ... Subsequent to September 30, 2026, the Company entered into a transaction to defer delivery of 300,000 pounds from 2026 to 2029. The Company posted a refundable cash collateral deposit for this transaction of $9.0 million.",
     "publisher": "Ur-Energy (SEC filing)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v11",
+     "by": "second reader, uranium 3",
      "day": "2026-12-22"
     }
    }
@@ -2134,6 +2183,43 @@
    }
   },
   {
+   "date": "2026-10-30",
+   "what": "The NRC finalized a rule on contested hearings over reactor and other licence applications. It sets schedules meant to finish most cases in about a year and the simplest in roughly six months, and starts a hearing before the staff's technical review is done.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 3,
+   "parties": "US Nuclear Regulatory Commission",
+   "sources": [
+    {
+     "url": "https://www.nrc.gov/about-nrc/news-releases/2026/26-082",
+     "title": "NRC Finalizes Contested Hearing Rule, Will Resolve Simplest Cases Within Six Months",
+     "page_age": "",
+     "passages": [
+      "October 30, 2026 ... today finalized a rule that overhauls the process for contested hearings on reactor and other licensing applications. The rule sets firm schedules designed to complete most cases in about a year and the simplest cases in roughly six months. ... Rather than waiting for NRC staff to finish their technical review, hearings will start as soon as practicable once a contested issue, or “contention,” is admitted."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "October 30, 2026 ... today finalized a rule that overhauls the process for contested hearings on reactor and other licensing applications. The rule sets firm schedules designed to complete most cases in about a year and the simplest cases in roughly six months. ... Rather than waiting for NRC staff to finish their technical review, hearings will start as soon as practicable once a contested issue, or “contention,” is admitted.",
+   "checked": {
+    "by": "second reader, uranium 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "not known"
+   }
+  },
+  {
    "date": "2026-10-29",
    "what": "Centrus completed and began shipping the first new centrifuge made at its Oak Ridge, Tennessee, plant to Ohio for final assembly, ahead of its year-end target.",
    "kind": "construction, first operation or restart step",
@@ -2184,7 +2270,7 @@
   },
   {
    "date": "2026-10-27",
-   "what": "The NRC put back the end of its review of Orano's Oak Ridge enrichment plant from April 2027 to June 2027, because Orano had answered only part of its questions. It said the plant's structural design criteria were a high-impact issue still unresolved, and that late or incomplete answers may mean an 18-month review.",
+   "what": "The NRC put back the end of its review of Orano's Oak Ridge enrichment plant from April 2027 to June 2027, because Orano had answered only part of its questions. Orano said it expected to submit all its answers by 14 December 2026. The NRC said the plant's structural design criteria were a high-impact issue still unresolved, and that late or incomplete answers may mean an 18-month review.",
    "kind": "licence or permit",
    "rank": 1,
    "parties": "Orano; US Nuclear Regulatory Commission",
@@ -2194,13 +2280,13 @@
      "title": "Updated review schedule for the Orano Enrichment USA LLC special nuclear material license application",
      "page_age": "",
      "passages": [
-      "In its acceptance letter, the NRC provided a schedule for completing the review by April 2027. ... Orano has provided final responses to only a portion of the RAIs. ... the NRC staff identified Orano's structural design criteria as a high-impact technical issue. ... a resolution has not yet been reached. ... the NRC staff now anticipates completing the review of the application by June 2027. ... If the necessary RAI responses and supporting information is incomplete or is not provided in a timely manner, the staff may assign an 18-month review schedule."
+      "In its acceptance letter, the NRC provided a schedule for completing the review by April 2027. ... Orano has provided final responses to only a portion of the RAIs. ... Orano stated that it expects to submit all RAI responses by December 14, 2026 ... the NRC staff identified Orano’s structural design criteria as a high-impact technical issue. ... a resolution has not yet been reached. ... the NRC staff now anticipates completing the review of the application by June 2027. ... If the necessary RAI responses and supporting information is incomplete or is not provided in a timely manner, the staff may assign an 18-month review schedule."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, uranium 2",
+      "by": "second reader, uranium 3",
       "day": "2026-12-22"
      }
     }
@@ -2210,9 +2296,9 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "In its acceptance letter, the NRC provided a schedule for completing the review by April 2027. ... Orano has provided final responses to only a portion of the RAIs. ... the NRC staff identified Orano's structural design criteria as a high-impact technical issue. ... a resolution has not yet been reached. ... the NRC staff now anticipates completing the review of the application by June 2027. ... If the necessary RAI responses and supporting information is incomplete or is not provided in a timely manner, the staff may assign an 18-month review schedule.",
+   "said": "In its acceptance letter, the NRC provided a schedule for completing the review by April 2027. ... Orano has provided final responses to only a portion of the RAIs. ... Orano stated that it expects to submit all RAI responses by December 14, 2026 ... the NRC staff identified Orano’s structural design criteria as a high-impact technical issue. ... a resolution has not yet been reached. ... the NRC staff now anticipates completing the review of the application by June 2027. ... If the necessary RAI responses and supporting information is incomplete or is not provided in a timely manner, the staff may assign an 18-month review schedule.",
    "checked": {
-    "by": "second reader, uranium 2",
+    "by": "second reader, uranium 3",
     "day": "2026-12-22"
    },
    "state": {
@@ -2222,11 +2308,11 @@
     "pages": [
      "https://www.orano.group/usa/en/our-news/news-releases/2026/orano-welcomes-nrc-staff-licensing-recommendation-included-in-draft-eis-for-project-ike"
     ],
-    "said": "Dec. 10, 2026 ... The NRC's accelerated licensing review process is expected to conclude in mid-2027.",
+    "said": "Dec. 10, 2026 ... The NRC’s accelerated licensing review process is expected to conclude in mid-2027.",
     "publisher": "Orano USA",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium 2",
+     "by": "second reader, uranium 3",
      "day": "2026-12-22"
     }
    }
@@ -3717,6 +3803,55 @@
    }
   },
   {
+   "date": "2026-09-08",
+   "what": "Centrus's share closed at USD 185.53 on 8 September 2026, against USD 242.76 on the last day of 2025 and USD 66.61 on the last day of 2024.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Centrus Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1065059/000110465926106409/tm2625019d1_424b5.htm",
+     "title": "Centrus Energy, prospectus supplement for the offering of September 2026 (Form 424B5)",
+     "page_age": "",
+     "passages": [
+      "On September 8, 2026, the reported closing price of Class A Common Stock was $185.53 per share, while on December 31, 2025, the reported closing price of Class A Common Stock was $242.76 per share and on December 31, 2024, the reported closing price of our Class A Common Stock was $66.61 per share."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "On September 8, 2026, the reported closing price of Class A Common Stock was $185.53 per share, while on December 31, 2025, the reported closing price of Class A Common Stock was $242.76 per share and on December 31, 2024, the reported closing price of our Class A Common Stock was $66.61 per share.",
+   "checked": {
+    "by": "second reader, uranium 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-04",
+    "what": "Shares that its chief executive gave up to cover tax were priced at USD 83.50 each on 4 December 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1065059/000162828026077847/xslF345X06/wk-form4_1796743247.xml"
+    ],
+    "said": "President and CEO ... Class A Common Stock 12/04/2026 F 1,804(2) D $83.50 ... Shares surrendered to the Company to satisfy tax withholding",
+    "publisher": "Centrus Energy's chief executive (SEC Form 4)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-09",
    "what": "Global Laser Enrichment and Cameco executed an offtake agreement under which Cameco will buy all of GLE's future production at market pricing, GLE's majority owner Silex says.",
    "kind": "agreement with a buyer or a supplier",
@@ -3811,6 +3946,55 @@
     "checked": {
      "by": "second reader, uranium_events",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-08-31",
+   "what": "Raven-Flint Nuclear, which aims to build the second uranium conversion plant in the United States, said it had made UF6 without elemental fluorine and that the Department of Energy's Launch Pad programme had selected it. Its pilot plant at Idaho National Laboratory is designed for 500 tonnes of uranium a year.",
+   "kind": "loan, guarantee, award or programme",
+   "rank": 2,
+   "parties": "Raven-Flint Nuclear; US Department of Energy",
+   "sources": [
+    {
+     "url": "https://www.raven-flint.com/press/2026-08-31-doe-launch-pad-selection/",
+     "title": "Raven-Flint Selected by DOE to Build America's Second Uranium Conversion Plant",
+     "page_age": "",
+     "passages": [
+      "selection for the U.S. Department of Energy’s (DOE) National Reactor Innovation Center (NRIC) Nuclear Energy Launch Pad at Idaho National Laboratory (INL); successful production of uranium hexafluoride (UF6) using its process that eliminates elemental fluorine ... Torch aims to be America’s second uranium conversion plant and will convert 500 tonnes of uranium per year into UF6"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "selection for the U.S. Department of Energy’s (DOE) National Reactor Innovation Center (NRIC) Nuclear Energy Launch Pad at Idaho National Laboratory (INL); successful production of uranium hexafluoride (UF6) using its process that eliminates elemental fluorine ... Torch aims to be America’s second uranium conversion plant and will convert 500 tonnes of uranium per year into UF6",
+   "checked": {
+    "by": "second reader, uranium 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-08-31",
+    "what": "The NRC has taken up its application for engineering-scale work in its laboratory. The application for a commercial plant is still to come.",
+    "pages": [
+     "https://www.raven-flint.com/press/2026-08-31-doe-launch-pad-selection/"
+    ],
+    "said": "The NRC has also docketed Raven-Flint’s license application to conduct engineering-scale testing of uranium unit operations at the Company’s radiochemistry laboratory in Idaho Falls. ... will directly inform our upcoming NRC application for a commercial-scale facility.",
+    "publisher": "Raven-Flint Nuclear",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 3",
+     "day": "2026-12-22"
     }
    }
   },
@@ -5545,6 +5729,55 @@
    }
   },
   {
+   "date": "2026-06-23",
+   "what": "Energy Fuels agreed to buy Vacuumschmelze, a maker of permanent magnets, from Ara Partners for about USD 718.0 million in cash and 65.85 million new shares. At Energy Fuels' share price of 22 June 2026 the deal implied an equity value of about USD 1.9 billion.",
+   "kind": "acquisition or merger",
+   "rank": 2,
+   "parties": "Energy Fuels; Vacuumschmelze; Ara Partners",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm",
+     "title": "Energy Fuels, Form 10-Q for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "On June 23, 2026, as amended on October 13, 2026, the Company entered into a definitive merger agreement (the “Merger Agreement”) to acquire 100% of Vacuumschmelze GmbH & Co. KG, Ara VAC TopCo US LLC and their respective consolidated subsidiaries (collectively, “VAC”) from Ara Partners ... VAC manufactures permanent magnet materials ... The purchase consideration is expected to consist of approximately $718.0 million in cash, 65.85 million newly issued Energy Fuels common shares ... Based on Energy Fuels’ closing share price as of June 22, 2026, the transaction implies an equity value of approximately $1.9 billion"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "On June 23, 2026, as amended on October 13, 2026, the Company entered into a definitive merger agreement (the “Merger Agreement”) to acquire 100% of Vacuumschmelze GmbH & Co. KG, Ara VAC TopCo US LLC and their respective consolidated subsidiaries (collectively, “VAC”) from Ara Partners ... VAC manufactures permanent magnet materials ... The purchase consideration is expected to consist of approximately $718.0 million in cash, 65.85 million newly issued Energy Fuels common shares ... Based on Energy Fuels’ closing share price as of June 22, 2026, the transaction implies an equity value of approximately $1.9 billion",
+   "checked": {
+    "by": "second reader, uranium 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "The purchase has not closed: Energy Fuels expects it to in early 2027.",
+    "pages": [
+     "https://investors.energyfuels.com/2026-12-21-Energy-Fuels-Announces-Australian-Monazite-Purchase-Agreement-to-Support-Rare-Earth-Magnet-Supply-Chain"
+    ],
+    "said": "Following the anticipated completion of Energy Fuels' pending acquisition of Vacuumschmelze (VAC), currently expected in early 2027",
+    "publisher": "Energy Fuels",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-06-18",
    "what": "Energy Fuels received a conditional commitment from the US Office of Strategic Capital for a loan of USD 725 million over 20 years, to expand the critical minerals processing at its White Mesa Mill in Utah and to build a rare earth metals and alloys plant in the United States.",
    "kind": "loan, guarantee, award or programme",
@@ -6050,6 +6283,55 @@
    }
   },
   {
+   "date": "2026-03-31",
+   "what": "enCore Energy took in USD 17,798 thousand in the first quarter of 2026 from holders of its warrants, who were issued 6,786,495 new shares.",
+   "kind": "private round or project finance",
+   "rank": 3,
+   "parties": "enCore Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1500881/000162828026073447/encr-20260930.htm",
+     "title": "enCore Energy quarterly report (10-Q) to 30 September 2026",
+     "page_age": "",
+     "passages": [
+      "Balance at January 1, 2026 ... Shares issued for exercise of warrants 6,786,495 26,465 (8,667) - - - 17,798 ... Balance at March 31, 2026"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Balance at January 1, 2026 ... Shares issued for exercise of warrants 6,786,495 26,465 (8,667) - - - 17,798 ... Balance at March 31, 2026",
+   "checked": {
+    "by": "second reader, uranium 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-30",
+    "what": "The nine months to September 2026 brought no more: the total for the period is the same USD 17,798 thousand.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1500881/000162828026073447/encr-20260930.htm"
+    ],
+    "said": "Proceeds from exercise of warrants 17,798 236",
+    "publisher": "enCore Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-03-27",
    "what": "Orano completed its NRC licence application for Project IKE, its USD 5 billion uranium enrichment facility planned in Oak Ridge, Tennessee, by submitting the technical portion after the environmental report of late January.",
    "kind": "licence or permit",
@@ -6247,11 +6529,26 @@
   },
   {
    "date": "2026-03-17",
-   "what": "General Matter said the US Export-Import Bank had signed letters of interest supporting up to USD 4.2 billion in financing to supply American-enriched uranium to Japan and South Korea.",
+   "what": "The US Export-Import Bank said it had issued letters of interest supporting up to USD 4.2 billion in potential financing for sales of nuclear fuel by General Matter to nuclear power operators in Japan and South Korea.",
    "kind": "loan, guarantee, award or programme",
    "rank": 1,
    "parties": "General Matter; Export-Import Bank of the United States",
    "sources": [
+    {
+     "url": "https://exim.gov/news/exim-powers-americas-energy-dominance-agenda-unlocking-nearly-30-billion-in-indo-pacific-financing",
+     "title": "EXIM Powers America's Energy Dominance Agenda, Unlocking Nearly $30 Billion in Indo-Pacific Financing",
+     "page_age": "",
+     "passages": [
+      "EXIM issued Letters of Interest supporting up to $4.2 billion in potential financing for nuclear fuel sales by General Matter to nuclear power operators in Japan and the Republic of Korea."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 3",
+      "day": "2026-12-22"
+     }
+    },
     {
      "url": "https://generalmatter.com/news/fueling-americas-allies/",
      "title": "Fueling America's Allies",
@@ -6270,13 +6567,13 @@
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "the U.S. Export-Import Bank signed letters of interest supporting up to $4.2 billion in financing to supply American-enriched uranium to Japan and South Korea.",
+   "read": "2026-12-22",
+   "said": "EXIM issued Letters of Interest supporting up to $4.2 billion in potential financing for nuclear fuel sales by General Matter to nuclear power operators in Japan and the Republic of Korea.",
    "checked": {
-    "by": "second reader, uranium_v2",
-    "day": "2026-12-21"
+    "by": "second reader, uranium 3",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
@@ -6287,10 +6584,10 @@
     ],
     "said": "By reducing financing risk for foreign utilities who buy American nuclear fuel, these letters of interest will help restore US leadership in nuclear energy.",
     "publisher": "General Matter",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v2",
-     "day": "2026-12-21"
+     "by": "second reader, uranium 3",
+     "day": "2026-12-22"
     }
    }
   },
@@ -6638,6 +6935,55 @@
    }
   },
   {
+   "date": "2026-01-20",
+   "what": "TerraPower said Korea Hydro & Nuclear Power had become one of its investors. The stake comes through the investment of USD 250 million in TerraPower that SK had announced before.",
+   "kind": "private round or project finance",
+   "rank": 3,
+   "parties": "TerraPower; Korea Hydro & Nuclear Power; SK",
+   "sources": [
+    {
+     "url": "https://www.terrapower.com/KHNP-Joins-TerraPower-Investor-Base",
+     "title": "Korea Hydro & Nuclear Power Joins TerraPower Investor Base",
+     "page_age": "",
+     "passages": [
+      "January 20, 2026 - TerraPower announced today that Korea Hydro & Nuclear Power (KHNP) has joined SK as part of the company’s visionary investor base ... KHNP’s investment will be through SK’s previously announced $250 million investment into TerraPower."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "January 20, 2026 - TerraPower announced today that Korea Hydro & Nuclear Power (KHNP) has joined SK as part of the company’s visionary investor base ... KHNP’s investment will be through SK’s previously announced $250 million investment into TerraPower.",
+   "checked": {
+    "by": "second reader, uranium 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-01-20",
+    "what": "The US review of foreign investment was completed in December 2025.",
+    "pages": [
+     "https://www.terrapower.com/KHNP-Joins-TerraPower-Investor-Base"
+    ],
+    "said": "KHNP and TerraPower successfully completed the U.S. Committee on Foreign Investment (CFIUS) review process in December 2025.",
+    "publisher": "TerraPower",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-01-14",
    "what": "The President acted on the Section 232 investigation of processed critical minerals, among which the proclamation names uranium, by ordering negotiations with trading partners, with price floors to be considered.",
    "kind": "law, tax guidance or tariff",
@@ -6834,6 +7180,55 @@
    }
   },
   {
+   "date": "2025-12-17",
+   "what": "Radiant raised more than USD 300 million in a Series D round that values the company at over USD 1.8 billion, its investor DCVC said.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "Radiant; DCVC",
+   "sources": [
+    {
+     "url": "https://www.dcvc.com/news-insights/radiant-raises-300-million-series-d-toward-portable-nuclear-energy-at-scale/",
+     "title": "Radiant raises $300 million+ Series D toward portable nuclear energy at scale",
+     "page_age": "",
+     "passages": [
+      "17 Dec 2025 ... Radiant’s $300M+ Series D (in which we participated), which values the company at over $1.8 billion"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "17 Dec 2025 ... Radiant’s $300M+ Series D (in which we participated), which values the company at over $1.8 billion",
+   "checked": {
+    "by": "second reader, uranium 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-16",
+    "what": "Radiant started the test of its Kaleidos microreactor and plans to deliver the first ones to customers in 2028.",
+    "pages": [
+     "https://www.radiantnuclear.com/news/radiant-starts-full-power-test-with-criticality"
+    ],
+    "said": "December 16, 2026 ... its Kaleidos microreactor has achieved first criticality ... an important validation ahead of planned deliveries to military and commercial customers beginning in 2028.",
+    "publisher": "Radiant",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2025-12-15",
    "what": "Ur-Energy, which mines uranium in Wyoming, issued USD 120.0 million of convertible notes at 4.75% a year, due in January 2031, which holders can turn into shares at about USD 1.73 each.",
    "kind": "private round or project finance",
@@ -6880,6 +7275,43 @@
      "by": "second reader, uranium 2",
      "day": "2026-12-22"
     }
+   }
+  },
+  {
+   "date": "2025-10",
+   "what": "Global Laser Enrichment's SILEX laser enrichment reached Technology Readiness Level 6, operation under plant-like conditions, and an outside company confirmed it, its majority owner Silex says.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "Global Laser Enrichment; Silex Systems",
+   "sources": [
+    {
+     "url": "https://www.silex.com.au/silex-technology/global-laser-enrichment/",
+     "title": "Silex Systems: Global Laser Enrichment",
+     "page_age": "",
+     "passages": [
+      "GLE achieved TRL-6 for the SILEX laser uranium enrichment technology in October 2025 ... operating large-scale, third-generation laser-based uranium enrichment technology under plant-like conditions (i.e., at TRL-6, with full independent validation of TRL-6 achievement provided by a leading Fortune 1000 technology provider in October 2025)."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "GLE achieved TRL-6 for the SILEX laser uranium enrichment technology in October 2025 ... operating large-scale, third-generation laser-based uranium enrichment technology under plant-like conditions (i.e., at TRL-6, with full independent validation of TRL-6 achievement provided by a leading Fortune 1000 technology provider in October 2025).",
+   "checked": {
+    "by": "second reader, uranium 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "not known"
    }
   },
   {
@@ -7145,6 +7577,8 @@
  ],
  "passes": [],
  "gaps": [
+  "2026-10-30 The NRC finalized a rule on contested hearings over: told once, and no later held line says where it stands",
+  "2025-10 Global Laser Enrichment's SILEX laser enrichment reached Technology Readiness: told once, and no later held line says where it stands",
   "2017-05-09 The Department of Energy recorded that the Metropolis, Illinois: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): Orano's licence steps missing from the timeline (uranium_try3 a)",
   "missing or stale (a reader's lead): DOE's USD 2.7 billion awards missing from the timeline (uranium_try3 a)",
