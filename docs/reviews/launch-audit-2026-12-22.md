@@ -124,8 +124,9 @@ before it was taken.
 
 A third reading came from chain 995 (`docs/reviews/review-2026-12-22-strangers.md` on `wip/c995-judgment`): three strangers who
 read this audit's first version and the site's source, but saw no page. Its twenty items were checked here on the running pages.
-Rows C990-49 to 52 and questions 8 and 9 come from it. Two of its items do not hold: the Research card "barely moved" is right for
-ERCOT, which it names (38.8 percent in 2019, 40.9 in 2025), and the overhead ratio of 1.56 was decided on 29 November.
+Rows C990-49 to 52 and 54 and questions 8 and 9 come from it. One of its items does not hold: the overhead ratio of 1.56
+was decided on 29 November. **The Research card "barely moved" is a fault, and this audit first said it was not:** it compared 2019
+with 2025 alone. By year the share runs from 32.7 to 52.0 percent (row C990-54).
 Generators' -76.66 million is an old value in a note on a change, and goes with row C990-38.
 
 ## Mends already written
@@ -183,7 +184,7 @@ the rows; the others give the same result with and without the patches. The whol
 | Capital flows, `/deals/capital` | Not for 4 January | Held whole: no figure at all is drawn. |
 | Industry's energy, `/industry` | Ready with mends | Its 8 download links refuse a visitor. |
 | Energy per AI query, `/ai-energy` | Ready with mends | On a phone not one energy figure shows without scrolling sideways. |
-| A research card, `/research/card/gas_sets_price` | Ready with mends | Its headline, "barely moved", is not what the chart shows (33 to 52 percent). |
+| A research card, `/research/card/gas_sets_price` | Ready with mends | Its headline, "barely moved", is false by its own chart: 33 percent in one year, 52 in another. |
 | Ask ERCOT, `/ask/ercot` | Ready with mends | It shows no answer and no question to click, and cannot answer before 1 January. |
 | Policy: the monitor, `/policy?view=monitor&state=MD` | Ready with mends | Opened for one state, its charts and its long figures table stay national and do not say so. |
 | Attention, `/attention` | Not for 4 January | "The week's stories could not be read": the headlines behind its figure are held for a license. |
@@ -283,13 +284,13 @@ the rows; the others give the same result with and without the patches. The whol
 | Batteries in every place | C990-26 |
 | Industry's energy | C990-26 |
 | Energy per AI query | C990-22 |
-| A research card | no row: what it needs is written in its line below, or is a ruling |
+| A research card | C990-54 |
 | Ask ERCOT | C990-15 |
 | Policy: the monitor | C990-11, C990-34 |
 | Events | C990-33, C990-38 |
 | Event: Uri | C990-33, C990-38 |
 | Event: Elliott | C990-33, C990-38 |
-| Event: COVID | C990-33, C990-32, C990-38 |
+| Event: COVID | C990-33, C990-32, C990-38, C990-53 |
 | Event: California 2020 | C990-33, C990-38 |
 | Event: California 2022 | C990-33, C990-38 |
 | Event: Texas 2023 | C990-33, C990-38 |
@@ -723,9 +724,9 @@ Ready with mends. On a phone not one energy figure shows without scrolling sidew
 
 ### A research card, `/research/card/gas_sets_price`
 
-Ready with mends. Its headline, "barely moved", is not what the chart shows (33 to 52 percent).
+Ready with mends. Its headline, "barely moved", is false by its own chart: 33 percent in one year, 52 in another.
 
-**Loads:** yes, 0.1 s here; 1,944 px long on a phone. **Values:** no checked figure. **License needed:** 1. **Charts:** mouse 1 of 1, finger 1 of 1. **Thirty seconds:** Clear to a market reader. **Phone:** The year labels run together. **Unfinished or machine-made:** "placeholders"; "7 x Henry Hub".
+**Loads:** yes, 0.1 s here; 1,944 px long on a phone. **Values:** no checked figure. **License needed:** 1. **Charts:** mouse 1 of 1, finger 1 of 1. **Thirty seconds:** Clear to a market reader. **Phone:** The year labels run together. **Unfinished or machine-made:** "placeholders"; "7 x Henry Hub". **Rows:** C990-54.
 
 ### Ask ERCOT, `/ask/ercot`
 
@@ -767,7 +768,7 @@ Ready with mends. 80 public figures read "license needed"; one line of code brin
 
 Ready with mends. Impossible peaks, 215,682 MW for the Mid-Atlantic and 43,225 for Tennessee, beside 69 public figures that read "license needed".
 
-**Loads:** yes, 0.8 s here; 10,729 px long on a phone. **Values:** 7 checked, all match. **License needed:** 69. **Charts:** mouse 8 of 8, finger 4 of 4. **Thirty seconds:** The topic, not the answer. **Phone:** The estimate tables are cut. **Unfinished or machine-made:** "license needed below what its baseline days predict". **Rows:** C990-33, C990-32, C990-38.
+**Loads:** yes, 0.8 s here; 10,729 px long on a phone. **Values:** 7 checked, all match. **License needed:** 69. **Charts:** mouse 8 of 8, finger 4 of 4. **Thirty seconds:** The topic, not the answer. **Phone:** The estimate tables are cut. **Unfinished or machine-made:** "license needed below what its baseline days predict". **Rows:** C990-33, C990-32, C990-38, C990-53.
 
 ### Event: California 2020, `/events/caiso-heat-2020`
 

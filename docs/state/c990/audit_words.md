@@ -104,8 +104,9 @@ before it was taken.
 
 A third reading came from chain 995 (`docs/reviews/review-2026-12-22-strangers.md` on `wip/c995-judgment`): three strangers who
 read this audit's first version and the site's source, but saw no page. Its twenty items were checked here on the running pages.
-Rows C990-49 to 52 and questions 8 and 9 come from it. Two of its items do not hold: the Research card "barely moved" is right for
-ERCOT, which it names (38.8 percent in 2019, 40.9 in 2025), and the overhead ratio of 1.56 was decided on 29 November.
+Rows C990-49 to 52 and 54 and questions 8 and 9 come from it. One of its items does not hold: the overhead ratio of 1.56
+was decided on 29 November. **The Research card "barely moved" is a fault, and this audit first said it was not:** it compared 2019
+with 2025 alone. By year the share runs from 32.7 to 52.0 percent (row C990-54).
 Generators' -76.66 million is an old value in a note on a change, and goes with row C990-38.
 
 ## Mends already written
