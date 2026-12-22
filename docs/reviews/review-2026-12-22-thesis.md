@@ -2,7 +2,7 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-**Where it stands at 01:40 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
+**Where it stands at 01:52 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
 of them several times. The best now stand at 6.5 and 7, against a bar of 8 and 8, and no reader has yet said "I would forward
 this". This page changes as each part finishes.
 
@@ -26,7 +26,9 @@ points, nearly the same in every niche:
 3. **A fact told by half.** Sunrun's fall of 24 percent was told, and its rise of 16 percent on the quarter was not.
 4. **The same fact told several times.** The law's section on grid connection stood in one report four to six times, and a funding
    round stood both in the money table and in the year's list. Mended in code at 01:33: a deal is told once, unless the line says
-   something the table cannot, and the year's list holds the 16 heaviest events instead of 28.
+   something the table cannot, and the year's list holds 16 events instead of 28. My first version of that cut kept the newest 16, so
+   LNG's year began in July and lost the closing of the Strait of Hormuz. Both of its readers saw it. The list is now spread over the
+   year, and each niche names the events it cannot be told without.
 5. **The money section's first sentence was wrong for LNG.** It named a deal of USD 9.75 billion above one of 9.90 billion. That is
    mended in code.
 
@@ -53,7 +55,7 @@ that no reader saw.
 | Niche | Before | Now | Tries | What holds it down |
 |---|---|---|---|---|
 | Uranium and enrichment | 7 and 7 | 6.5 and 7 | 4 | Today's prices stand far from the 2025 averages they belong beside; too many small events; the money section led by reactor makers |
-| LNG export terminals | 6 and 7 | 6 and 6 | 4 | Fourth report now with its readers |
+| LNG export terminals | 6 and 7 | 6 and 6 | 4 | The year's list began in July (my fault, mended); whole bond offerings shown as one part; the EU's ban on Russian LNG missing |
 | Geothermal | 6 and 6 | 5 and 5 | 2 | Its store is being mended: Fervo's costs and contracts, four private rounds |
 | Renewable gas for transport | 6 and 6 | 6 and 6 | 3 | The price of the fuel credit never drawn; supply never set beside what the law requires. Both now in hand |
 | Time to connect to the grid | 6 and 6 | 6 and 5 | 4 | A section of the December law on faster use of existing lines is missing; the law's section on connection is told four to six times; which grids stand behind the wait is not said |
@@ -63,7 +65,7 @@ that no reader saw.
 | Wood pellets | refused | 5 and 5 | 3 | Customs figures by country now drawn, to October 2026; its store is being mended |
 | US crude oil exports (new) | none | 7 and 6.5 | 2 | Who stands behind the port projects; the gap between Brent and US crude, now a chart |
 | Home solar after the tax credit (new) | none | 6 and 6 | 2 | A headline on one month (September down 47 percent) when the year so far is 3 percent down; a court ruling told without what it left standing; no permitted source shows the share of leases |
-| Renewable diesel and biodiesel (new) | none | 6 and 6 | 4 | Fourth report now with its readers, with the price of the credit, which nearly doubled in a year. The third was never read: a chart moved under its text |
+| Renewable diesel and biodiesel (new) | none | 6 and 6 | 4 | Credits made to November were never set beside what the year requires, though both figures were in the report; imports of biodiesel missing; deal terms dropped. The third report was never read: a chart moved under its text |
 
 ## The three new niches, and why
 
@@ -76,17 +78,17 @@ Each was taken from the news of the last twelve months, and each has current pub
 - **Renewable diesel and biodiesel made in the US.** New federal fuel volumes, the small refinery decisions and the rules of
   the 45Z credit all changed its economics this year.
 
-## What the store holds (01:27 UTC, 22 December)
+## What the store holds (01:51 UTC, 22 December)
 
 A cell counts only when a second reader opened its page and marked it right.
 
 | | Now | Still empty |
 |---|---|---|
-| Companies | 366, of which 341 have a status, an owner and a round, or "no round applies" | 25 |
-| Plants with an owner | 98 of 99 | 1: Rio Grande LNG, whose partners changed in July 2026 |
-| Events of the year | 678, of which 676 say where they stand now | 2 |
+| Companies | 386, of which 355 have a status, an owner and a round, or "no round applies" | 31 |
+| Plants with an owner | 100 of 101 | 1: Rio Grande LNG, whose partners changed in July 2026 |
+| Events of the year | 744, of which 741 say where they stand now | 3 |
 
-Among the 341, seven private companies publish no owner. Their cell names the founder and says the shareholders are not
+Among the 355, seven private companies publish no owner. Their cell names the founder and says the shareholders are not
 published. Whether that meets your bar is yours to say.
 
 Most of the empty cells are rounds or owners that only the press tells, or that no page states.
@@ -113,12 +115,15 @@ Most of the empty cells are rounds or owners that only the press tells, or that 
 - The store makes the writer's notes longer, so I plan on USD 1.00 a run, which is also the tool's own hard stop.
 - **First test: one run, at most USD 1.00. All three steps: at most USD 3.00.** Nothing is spent before you say yes.
 
-## Two questions for you
+## Three questions for you
 
 1. **Paren's free quarterly report on EV charging.** It gives the country's use rate and price, which every EV reader asks for. Its terms
    need permission to reuse the figures. Shall we ask for it? Without it I do not expect EV charging to reach 8.
 2. **Two figures from a federal docket about projects in PJM** (USD 44.1 million and 126 MW, in the queue niche). They are a company's own
    words to the regulator, not PJM's data. I left them in. If your rule on PJM's figures covers them, say so and they go.
+3. **What grid upgrades cost the projects that left, against those that stayed.** GridTracker, a research firm, gives it for three grids
+   whose data we may not show. It is the best answer to why projects leave. I left it out: taking the grid's name off would not
+   change whose figure it is. If GridTracker's own count is outside your rule, say so and it goes in.
 
 ## Sources that need permission
 

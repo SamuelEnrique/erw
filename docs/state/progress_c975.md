@@ -5,12 +5,14 @@ by 4 January 2027. Branch `wip/c975-thesis-store` only, worktree `erw-c975`, fro
 `origin/wip/c950-thesis` merged in. Nothing lands from this window and no file under `site/` is changed. Model spend:
 USD 0 (no model API called, no paid report run; the fillers, readers and writers are agents of this session).
 
-**If this window stops here:** (01:40, 22 December) Part A: a mender writes `docs/state/c975/fill/KEY_vN.json` (`mender.md`), a
-fresh second reader marks it (`marks/KEY_vN.json`), `pass.py merge KEY_vN` keeps the right cells, and the key figures go in
-`warehouse/thesis/lists/store/figures.json`; `aside.json` holds what a report leaves aside, with the reason. Out now: second readers of
-pellets_v10 and of crude_v11, uranium_v11, rng_v11 and ev_v11; menders of geo_v2, curt_v10, homesolar_v10, tc_v10 and queue_v10.
-Part B: done. Part C: with two readers each, `reports/`: biodiesel_t4b and lng_t4b. Next, after the merges and a new `freeze.sh`
-(r16): uranium 5, EV 5, RNG 4, crude 3, geo 3, pellets 4, curt 5, tc 5, queue 5, homesolar 3.
+**If this window stops here:** (01:52, 22 December) Part A: a mender writes `docs/state/c975/fill/KEY_vN.json` (`mender.md`), a
+fresh second reader marks it (`marks/KEY_vN.json`), `pass.py merge KEY_vN` keeps the right cells; then the key figures go in
+`warehouse/thesis/lists/store/figures.json` and the events a year cannot be told without in `must.json`; `aside.json` holds what a
+report leaves aside and the companies beside the niche. Out now: second reader of queue_v10, curt_v11 and homesolar_v11 (after the
+queue's merge retire by hand its older line "ERCOT reported which large loads qualify for its Batch Zero study"); menders of geo_v2,
+ev_v12, lng_v10 and biodiesel_v10. Part B: done. Part C: being written on copy r16: crude 3, uranium 5, RNG 4, pellets 4; each then
+goes to two fresh readers (`reader_brief.md`). Next, on a new `freeze.sh`: tc 5, EV 5, curt 5, queue 5, homesolar 3, geo 3, LNG 5,
+renewable diesel 5. A table of yearly withdrawals (session 31023) is being tried for the queue.
 Tests: `bash docs/state/c975/tests.sh`. Push: `bash docs/state/c975/push.sh`. A saved try is re-assembled with
 `docs/state/c975/replay.sh KEY TRY`, which pins the store that try was written from and says when it did not finish.
 
@@ -19,7 +21,7 @@ Tests: `bash docs/state/c975/tests.sh`. Push: `bash docs/state/c975/push.sh`. A 
 | Niche | t1 | t2 | t3 | t4 |
 |---|---|---|---|---|
 | uranium | rehearsal | 6, 5 | 6, 6 | 6.5, 7 |
-| lng | rehearsal | 4, 5 | 6, 6 | with readers |
+| lng | rehearsal | 4, 5 | 6, 6 | 6, 6 |
 | geo | rehearsal | 5, 5 | | |
 | rng | rehearsal | 4, 5 | 6, 6 | |
 | tc | rehearsal | 5, 4 (page numbers wrong by my re-assembly) | 6, 6 | 6, 5 |
@@ -27,7 +29,7 @@ Tests: `bash docs/state/c975/tests.sh`. Push: `bash docs/state/c975/push.sh`. A 
 | curt | rehearsal | 5, 4 (the same) | 6, 6 | 6, 5.5 |
 | queue | rehearsal | 6, 5 | 6, 6 | 6, 6 |
 | pellets | rehearsal | 5.5, 5 | 5, 5 (page numbers from S40 wrong by my re-assembly) | |
-| biodiesel | 5, 4 | 6, 6 | written, not read | with readers |
+| biodiesel | 5, 4 | 6, 6 | written, not read | 6, 6 |
 | crude | 5, 4 | 7, 6.5 | | |
 | homesolar | 5, 5 | 6, 6 | | |
 
@@ -46,3 +48,4 @@ Tests: `bash docs/state/c975/tests.sh`. Push: `bash docs/state/c975/push.sh`. A 
 | 01:03 | 31014 to 31018 | Six menders' fills checked by fresh second readers: time to connect 65 of 68 right, curtailment 40 of 40, queue 49 of 52, renewable diesel 45 of 53, home solar 59 of 68, LNG 56 of 61, statuses and owners 7 of 12; the wrong ones went back with the page's own words. Four new tables (outside git, `runs/c975/over/`), each with its method note and tests, now drawn: what US LNG plants can make, the two parts of the wait to connect (Berkeley Lab's own medians), home solar added by month through September 2026. Written on r10: uranium and EV try 4, RNG try 3, crude try 2; their writers' lists gave six more faults of assembly, mended with tests: a figure of money took a page of weekly barrels as its source; an offering of shares at a price lost its row; a bound ("more than") and the day of a round were lost; an owner told twice; a rewritten title told only the rise. `aside.json`: companies and events of the store that do not bear on the niche are left out of its report, each with its reason |
 | 01:30 | 31008, 31014, 31019 to 31021 | **The loader dropped checked events:** `events.load_store` joined events that looked alike, 40 of 679 gone and 17 with another's page; a checked event is now never joined. Five tables (outside git), each with a method note and tests: wood pellets by the customs record and by country (January 2023 to October 2026), EIA's pellet report to September 2026, EPA's weekly prices of fuel credits (read as an anonymous visitor from EPA's public dashboard: EPA gives no file), Brent over US crude, and the causes of CAISO's solar curtailment. Verdicts: uranium 4 at 6.5 and 7, EV 4 at 6.5 and 6, RNG 3 at 6 and 6, crude 2 at 7 and 6.5, curtailment 4 at 6 and 5.5. Mended from four writers' lists, with tests or replays: a listed company lost to its namesake's bankruptcy, amounts in whole dollars, one loan named twice as the largest, "D4" and "45Z" read as numbers, a page list shortened too far, a Policy line dropped for a shorter one of the same day, a deadline read as a figure of PJM's, a low month under a large rise. DOE's port count relabelled public and private. **An error of mine:** one commit (7d91ad65c1) went in with a failing test; mended in the next (7e93b06230). `replay.sh` also called an unfinished replay good; it now refuses it |
 | 01:40 | 31008, 31022 | Verdicts of time to connect 4 (6, 5), queue 4 (6, 6) and home solar 2 (6, 6). Checked and merged: 144 cells of crude, uranium, RNG and EV (the message of commit 6eb32cb469 says 146; 144 is the count). Mended in code with tests, from those verdicts and from the writers of renewable diesel 4 and LNG 4: a deal is told once unless its line says more than the table's row; the year's list holds 16 events; a month that moved otherwise than its year gives the year so far beside it; a count in the millions may be told rounded; an investor cell is no longer cut at a decimal point; one clause is read for one financing. Session 31022 looked for the share of new home solar that is leased and built nothing: California's data bars automated use in its terms, and EIA's owner sheet covers only the companies that file, so a share from it would be false. |
+| 01:52 | 31008, 31023 | Verdicts of LNG 4 and renewable diesel 4: 6 and 6 each. **An error of mine:** the year's list, cut to 16 at 01:33, kept the newest of the first rank, so LNG's year began on 13 July; it is now spread over the quarters and keeps the events `must.json` names (seven niches so far). Also mended in code with tests: a company beside the niche no longer leads its Capital section (reactor makers for uranium, fleet depots for EV); a price that rose in a month of a falling year says so; a sum that counts a grant says so. Second readers: 43 of 45, 41 of 48, 71 of 80, 55 of 60, 27 of 27 and 8 of 9 cells right; the wrong ones went back. Dropped: two events of upgrade costs per grid (a question to Samuel), and one event only the press has. |
