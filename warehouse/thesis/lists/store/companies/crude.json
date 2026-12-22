@@ -1661,8 +1661,22 @@
     "as": "owner"
    },
    "round": {
-    "applies": false,
-    "why": "subsidiary"
+    "value": "project funding under the trade agreement between the United States and Japan, not stated by the company",
+    "pages": [
+     "https://www.texasgulflink.com/sentinel-midstream-advances-texas-gulflink-deepwater-port/"
+    ],
+    "said": "May 5, 2026 ... commencement of its Texas GulfLink deepwater port (Texas GulfLink or the Project), marking a significant milestone enabled by funding received pursuant to the U.S.-Japan Trade Agreement.",
+    "publisher": "Sentinel Midstream",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v18",
+     "day": "2026-12-22"
+    },
+    "date": "2026-05-05",
+    "kind": "project funding under the trade agreement between the United States and Japan",
+    "amount": "not stated by the company",
+    "investors": "",
+    "class": "investment"
    },
    "gaps": [],
    "leads": [],

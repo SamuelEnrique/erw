@@ -1266,7 +1266,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, crude_v17",
+      "by": "second reader, crude_v18",
       "day": "2026-12-22"
      }
     },
@@ -1293,11 +1293,23 @@
    "read": "2026-12-22",
    "said": "the execution of agreements to acquire Bruton Limited (OSL: BRUT) (\"Bruton\"), in a series of transactions that values Bruton at approximately $370 million. The transaction combines Bruton's 4 VLCC vessels, including newbuildings ... in exchange for 0.0519 INSW shares for each Bruton share held ... Seaways expects to issue approximately 3.12 million INSW shares in the Transactions, representing approximately 96% of the aggregate consideration payable in the Transactions, with the remainder settled in cash.",
    "checked": {
-    "by": "second reader, crude_v17",
+    "by": "second reader, crude_v18",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-11-02",
+    "what": "The purchase closed on 2 November 2026. One ship was at sea and 3 were still being built, with USD 279 million left to pay the builders. International Seaways gave about 1.6 million shares in October and expects to give about 1.1 million more for the rest, the final number still to be set, and holders of 10,000 Bruton shares or fewer got USD 6.3044 a share in cash.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123078/insw-20260930x10q.htm"
+    ],
+    "said": "for 0.05190 shares of INSW’s common stock ... with the issuance of approximately 1.6 million shares of INSW Common Stock. ... on November 2, 2026, Merger Sub merged with and into Bruton ... held by a holder of 10,000 or fewer Bruton Common Shares received cash consideration of $6.3044 per share ... with the issuance of approximately 1.1 million additional shares of INSW Common Stock ... one 2026-built, scrubber-fitted, dual-fuel (LNG) VLCC and three VLCC newbuildings ... The remaining commitments on the contracts for the construction of the three VLCC newbuilds total $279 million",
+    "publisher": "International Seaways (10-Q)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v18",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -1612,7 +1624,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, crude_v17",
+      "by": "second reader, crude_v18",
       "day": "2026-12-22"
      }
     }
@@ -1624,11 +1636,23 @@
    "read": "2026-12-22",
    "said": "In 2025, the Secretary approved Intervenor Texas GulfLink, LLC's application to construct a deepwater port, even though its proposed pipeline would intersect with another deepwater port's pipeline. ... its proposed pipeline would cross both SPOT's and Texas COLT's pipelines ... Texas COLT ultimately withdrew its application ... Texas GulfLink's application area, properly drawn, would have intersected with SPOT's planned pipeline; thus, MARAD's ROD approving Texas GulfLink's application violated the DWPA's requirement that only one deepwater port be approved per application area. Accordingly, we GRANT the petition for review, VACATE the ROD, and REMAND for further proceedings.",
    "checked": {
-    "by": "second reader, crude_v17",
+    "by": "second reader, crude_v18",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-12-11",
+    "what": "SPOT, the port whose pipeline stood in the way, gave up its license with effect from 11 December 2026, and the government withdrew its approval of 2022.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-12-17/html/2026-25682.htm"
+    ],
+    "said": "The surrender of the license and cancellation of all actions related to the license are effective December 11, 2026. ... MARAD has approved the surrender of the April 8, 2024, deepwater port license and rescinded the November 21, 2022, ROD.",
+    "publisher": "Maritime Administration (Federal Register, 91 FR 83400)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v18",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -2279,6 +2303,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, crude_v1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-04-24",
+   "what": "The Federal Energy Regulatory Commission set how far the ceiling on oil pipeline rates may move each year for 5 years from 1 July 2026: with producer prices for finished goods, minus 0.55%. It had proposed minus 1.42% in November 2025. The index it replaces was producer prices plus 0.78%.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "Federal Energy Regulatory Commission",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-28/html/2026-08264.htm",
+     "title": "Five-Year Review of the Oil Pipeline Index, final rule (91 FR 22920)",
+     "page_age": "",
+     "passages": [
+      "establishes an index level of Producer Price Index for Finished Goods minus 0.55% (PPI-FG-0.55%) for the five-year period beginning July 1, 2026. ... On November 20, 2025, the Commission issued a Notice of Proposed Rulemaking ... proposal to adopt an index level of Producer Price Index for Finished Goods minus 1.42% ... In the 2020 review, the Commission established an index level of PPI-FG + 0.78% for the five-year period beginning July 1, 2021. ... Five-Year Review of the Oil Pipeline Index Docket No. RM26-6-000 (Issued April 24, 2026)"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude_v18",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "establishes an index level of Producer Price Index for Finished Goods minus 0.55% (PPI-FG-0.55%) for the five-year period beginning July 1, 2026. ... On November 20, 2025, the Commission issued a Notice of Proposed Rulemaking ... proposal to adopt an index level of Producer Price Index for Finished Goods minus 1.42% ... In the 2020 review, the Commission established an index level of PPI-FG + 0.78% for the five-year period beginning July 1, 2021. ... Five-Year Review of the Oil Pipeline Index Docket No. RM26-6-000 (Issued April 24, 2026)",
+   "checked": {
+    "by": "second reader, crude_v18",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-05",
+    "what": "Shippers and others have asked the federal appeals court in Washington to review the order, and their petitions are pending.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000070/et-20260930.htm"
+    ],
+    "said": "On April 24, 2026, the FERC issued an order setting the indexed rate at PPI-FG minus 0.55% ... shippers and other parties filed petitions for review with the D.C. Circuit challenging the Index Order. Those petitions are pending.",
+    "publisher": "Energy Transfer (10-Q for the third quarter of 2026)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v18",
      "day": "2026-12-22"
     }
    }
@@ -3331,8 +3404,5 @@
  "leads": [],
  "left_out": [],
  "passes": [],
- "gaps": [
-  "2026-10-16 International Seaways agreed to buy Bruton Limited, a shipowner: told once, and no later held line says where it stands",
-  "2026-08-12 A federal appeals court vacated the record of decision: told once, and no later held line says where it stands"
- ]
+ "gaps": []
 }
