@@ -1,0 +1,25 @@
+"""Sessions 30011 to 30013 (chain 970): rows BW11, BW13 and BW17 of the value read of 10 December 2026, held as mended."""
+import os
+import unittest
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+
+
+def src(*p):
+    with open(os.path.join(ROOT, "site", "app", *p), encoding="utf-8") as f:
+        return f.read()
+
+
+class Bw11(unittest.TestCase):
+    def test_the_battery_tab_says_where_to_look_for_a_place(self):
+        s = src("cost-of-power", "battery", "BatteryForm.tsx")
+        for page in ("/curtailment/where-when", "/congestion", "/storage/places"):
+            self.assertIn(f'<Link href="{page}">', s)
+
+    def test_both_place_pages_link_the_battery_tab(self):
+        for p in (("storage", "places"), ("curtailment", "where-when")):
+            self.assertIn('href="/cost-of-power/battery"', src(*p, "page.tsx"))
+
+
+if __name__ == "__main__":
+    unittest.main()
