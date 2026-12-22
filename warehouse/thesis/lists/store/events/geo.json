@@ -15,11 +15,26 @@
  "events": [
   {
    "date": "2026-12-21",
-   "what": "The federal earthquake catalog counts 144 earthquakes of magnitude 2 or more around Milford, Utah, from 1 January to 21 December 2026. It counts all those of the area, whatever their cause.",
+   "what": "The federal earthquake catalog counts 144 earthquakes of magnitude 2 or more within 30 km of Milford, Utah, from 1 January to 21 December 2026. It counts all those of the area, whatever their cause.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "U.S. Geological Survey; University of Utah Seismograph Stations",
    "sources": [
+    {
+     "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=2&latitude=38.397&longitude=-113.011&maxradiuskm=30&eventtype=earthquake&orderby=time&starttime=2026-01-01&endtime=2026-12-22",
+     "title": "USGS earthquake catalog: magnitude 2 and above around Milford, Utah, 2026",
+     "page_age": "",
+     "passages": [
+      "\"title\": \"USGS Earthquakes\", \"status\": 200, \"api\": \"2.8.4\", \"count\": 144 ... \"place\": \"14 km NE of Milford, Utah\""
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, geo_v20",
+      "day": "2026-12-22"
+     }
+    },
     {
      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-01-01&endtime=2026-12-22&minmagnitude=2&minlatitude=38.3&maxlatitude=38.7&minlongitude=-113.2&maxlongitude=-112.6&eventtype=earthquake&orderby=time",
      "title": "USGS earthquake catalog: magnitude 2 and above around Milford, Utah, 2026",
@@ -43,21 +58,21 @@
    "read": "2026-12-22",
    "said": "\"title\": \"USGS Earthquakes\", \"status\": 200, \"api\": \"2.8.4\", \"count\": 144 ... \"place\": \"14 km NE of Milford, Utah\"",
    "checked": {
-    "by": "second reader, geo_v18",
+    "by": "second reader, geo_v20",
     "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2025-12-31",
-    "what": "In the whole of 2025 the same count was 14.",
+    "what": "In the whole of 2025 the same count was 13.",
     "pages": [
-     "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-01-01&endtime=2026-01-01&minmagnitude=2&minlatitude=38.3&maxlatitude=38.7&minlongitude=-113.2&maxlongitude=-112.6&eventtype=earthquake&orderby=time"
+     "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=2&latitude=38.397&longitude=-113.011&maxradiuskm=30&eventtype=earthquake&orderby=time&starttime=2025-01-01&endtime=2026-01-01"
     ],
-    "said": "\"title\": \"USGS Earthquakes\", \"status\": 200, \"api\": \"2.8.4\", \"count\": 14 ... \"place\": \"15 km NE of Milford, Utah\"",
+    "said": "\"title\": \"USGS Earthquakes\", \"status\": 200, \"api\": \"2.8.4\", \"count\": 13 ... \"place\": \"15 km NE of Milford, Utah\"",
     "publisher": "U.S. Geological Survey, with the measurements of the University of Utah Seismograph Stations",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, geo_v18",
+     "by": "second reader, geo_v20",
      "day": "2026-12-22"
     }
    }
@@ -529,6 +544,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, geo_v2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "what": "An earthquake of magnitude 3.21 struck 15 km from Milford, Utah, the largest of three above magnitude 3 there in 2026, by the measurements of the University of Utah's seismic network. The others were 3.13 on 12 September and 3.12 on 7 November. The catalog gives no cause for them.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "University of Utah Seismograph Stations; U.S. Geological Survey",
+   "sources": [
+    {
+     "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2023-01-01&endtime=2026-12-22&minmagnitude=3&minlatitude=38.3&maxlatitude=38.7&minlongitude=-113.2&maxlongitude=-112.6&orderby=time",
+     "title": "USGS earthquake catalog: magnitude 3 and above around Milford, Utah, 2023 to 21 December 2026",
+     "page_age": "",
+     "passages": [
+      "2026-11-29T20:12:52.810Z | 38.516166666667 | -112.92333333333 | 3.94 | 3.21 ... 15 km NNE of Milford, Utah | earthquake ... 2026-11-07T18:10:56.160Z | 38.478333333333 | -112.89516666667 | 3.5 | 3.12 ... 13 km NE of Milford, Utah | earthquake ... 2026-09-12T22:52:29.720Z | 38.514166666667 | -112.8995 | 3.65 | 3.13 ... 16 km NE of Milford, Utah | earthquake"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, geo_v20",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "2026-11-29T20:12:52.810Z | 38.516166666667 | -112.92333333333 | 3.94 | 3.21 ... 15 km NNE of Milford, Utah | earthquake ... 2026-11-07T18:10:56.160Z | 38.478333333333 | -112.89516666667 | 3.5 | 3.12 ... 13 km NE of Milford, Utah | earthquake ... 2026-09-12T22:52:29.720Z | 38.514166666667 | -112.8995 | 3.65 | 3.13 ... 16 km NE of Milford, Utah | earthquake",
+   "checked": {
+    "by": "second reader, geo_v20",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-14",
+    "what": "Smaller earthquakes went on in December: the latest of magnitude 2 or more was 2.13 on 14 December 2026.",
+    "pages": [
+     "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2026-12-01&endtime=2026-12-22&minmagnitude=2&minlatitude=38.3&maxlatitude=38.7&minlongitude=-113.2&maxlongitude=-112.6&orderby=time"
+    ],
+    "said": "2026-12-14T14:08:03.340Z | 38.493 | -112.899 | 2.84 | 2.13 ... 14 km NE of Milford, Utah | earthquake",
+    "publisher": "U.S. Geological Survey, with the measurements of the University of Utah Seismograph Stations",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v20",
      "day": "2026-12-22"
     }
    }
@@ -1987,7 +2051,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, geo_v17",
+      "by": "second reader, geo_v19",
       "day": "2026-12-22"
      }
     }
@@ -1999,11 +2063,23 @@
    "read": "2026-12-22",
    "said": "08.19.2026 Press Release Press Release 2026 Sage Geosystems Places SMECI Facility in Service, Validating Key Elements of its Scalable EGS Approach",
    "checked": {
-    "by": "second reader, geo_v17",
+    "by": "second reader, geo_v19",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "final",
+    "date": "2026-08-19",
+    "what": "The facility, of 3 MW, is at San Miguel Electric Cooperative in Christine, Texas. Sage's projects page lists it as energy storage, the company's first commercial facility of that kind.",
+    "pages": [
+     "https://www.sagegeosystems.com/projects"
+    ],
+    "said": "Christine, TX Est. Completion: Completed: 2026 Sage's first commercial energy storage facility ... 3MW at San Miguel Electric Cooperative Inc. (SMECI)",
+    "publisher": "Sage Geosystems",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v19",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -2051,6 +2127,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, geo_v18",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-07-10",
+   "what": "The Department of the Interior cancelled Invenergy's two offshore wind leases in the Gulf of Maine, by letters of 10 July 2026, under settlements signed on 12 June 2026.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "Department of the Interior; Bureau of Ocean Energy Management; Invenergy",
+   "sources": [
+    {
+     "url": "https://www.boem.gov/renewable-energy/state-activities/maine/gulf-maine",
+     "title": "Gulf of Maine",
+     "page_age": "",
+     "passages": [
+      "In accordance with the settlement agreements between the United States and Invenergy NE Offshore Wind, LLC, the Department of the Interior has cancelled and rescinded the following leases: OCS-A 0562 Cancellation Letter (July 10, 2026) Settlement Agreement (June 12, 2026) OCS-A 0567 Cancellation Letter (July 10, 2026) Settlement Agreement (June 12, 2026)"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, geo_v19",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "In accordance with the settlement agreements between the United States and Invenergy NE Offshore Wind, LLC, the Department of the Interior has cancelled and rescinded the following leases: OCS-A 0562 Cancellation Letter (July 10, 2026) Settlement Agreement (June 12, 2026) OCS-A 0567 Cancellation Letter (July 10, 2026) Settlement Agreement (June 12, 2026)",
+   "checked": {
+    "by": "second reader, geo_v19",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-07-10",
+    "what": "Invenergy's lease off California was cancelled too, after the company gave the Department an audit report on 6 July 2026. The Department was to request USD 111,769,231 for Invenergy from the Treasury's Judgment Fund for that lease.",
+    "pages": [
+     "https://www.boem.gov/renewable-energy/state-activities/cancellation-letter-ocs-p-0565"
+    ],
+    "said": "Invenergy California Offshore LLC provided on July 6, 2026, an unqualified accounting audit report and supporting documentation ... DOI is hereby cancelling and rescinding Lease OCS-P 0565. ... DOI will, through the Department of Justice, request payment in the amount of $111,769,231 to Invenergy California Offshore LLC from the Judgment Fund Branch at the United States Department of Treasury.",
+    "publisher": "Bureau of Ocean Energy Management",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v19",
      "day": "2026-12-22"
     }
    }
@@ -2171,7 +2296,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, geo_v17",
+      "by": "second reader, geo_v19",
       "day": "2026-12-22"
      }
     }
@@ -2183,11 +2308,23 @@
    "read": "2026-12-22",
    "said": "06/17/2026 ... As part of the settlement agreement, Invenergy will voluntarily terminate its affiliates’ four offshore wind leases located in the New York Bight, Central Coast of California and the Gulf of Maine totaling $765 million, and redirect that amount towards other domestic energy sources with the demonstrated capability to deliver reliable, affordable power, including the development of natural gas-fired power plants in Indiana, Wisconsin, Iowa, Kansas, and Missouri and geothermal power generation projects in the Western U.S.",
    "checked": {
-    "by": "second reader, geo_v17",
+    "by": "second reader, geo_v19",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "still open",
+    "date": "2026-12-22",
+    "what": "The lease in the New York Bight is still to be cancelled: under the settlement of 12 June 2026 that follows once Invenergy has shown that it made the necessary investments in conventional energy in the United States.",
+    "pages": [
+     "https://www.boem.gov/renewable-energy/state-activities/invenergy-ocs-0542"
+    ],
+    "said": "In accordance with the settlement agreement between the United States and Invenergy Wind Offshore LLC, on June 12, 2026, the Department of the Interior will cancel and rescind Lease No. OCS-A 0542 upon demonstration that Invenergy has made the necessary investments in U.S. conventional energy development. ... Invenergy Wind Offshore, LLC was identified as the winner of Lease Area OCS-A 0542 (83,976 acres) located in federal waters approximately 69 miles offshore New York and 35 miles offshore New Jersey.",
+    "publisher": "Bureau of Ocean Energy Management",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v19",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -3286,7 +3423,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, geo_v17",
+      "by": "second reader, geo_v19",
       "day": "2026-12-22"
      }
     }
@@ -3298,11 +3435,23 @@
    "read": "2026-12-22",
    "said": "February 19, 2026 ... Fervo Energy’s Cape Generating Station under construction in Utah will be the first large-scale commercial-scale EGS generator in the United States. ... The company is planning further expansion in 2028 after signing two power purchase agreements totaling 320 MW with Southern California Edison.",
    "checked": {
-    "by": "second reader, geo_v17",
+    "by": "second reader, geo_v19",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-11-10",
+    "what": "Fervo said that it was renegotiating the delivery timing of certain of its contracts for Phase II of Cape Station, with delivery expected in the early 2030s. It did not name the buyers concerned.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm"
+    ],
+    "said": "Separately, we are currently renegotiating the delivery timing under certain of our existing Cape Station Phase II PPAs, with delivery expected to occur in the early 2030s.",
+    "publisher": "Fervo Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v19",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -3877,7 +4026,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, geo_v18",
+      "by": "second reader, geo_v20",
       "day": "2026-12-22"
      }
     }
@@ -3889,11 +4038,23 @@
    "read": "2026-12-22",
    "said": "a commercial EGS facility is being established on leases adjacent to the Utah FORGE facility, Cape Station (Fervo). ... Operations at Cape Station have incorporated larger injected volumes and rates than have been pumped at Utah FORGE and the seismic response has been more significant--more seismic events and larger magnitudes, including M > 2 events (Figure 1). ... The Cape Station TLS uses an Amber threshold of M ≥ 2 and a Red threshold of M ≥ 3, but operational actions differ between operations.",
    "checked": {
-    "by": "second reader, geo_v18",
+    "by": "second reader, geo_v20",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-11-29",
+    "what": "The University of Utah's seismic network measured three earthquakes above magnitude 3 near Milford, Utah, in 2026: 3.13 on 12 September, 3.12 on 7 November and 3.21 on 29 November.",
+    "pages": [
+     "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2023-01-01&endtime=2026-12-22&minmagnitude=3&minlatitude=38.3&maxlatitude=38.7&minlongitude=-113.2&maxlongitude=-112.6&orderby=time"
+    ],
+    "said": "2026-11-29T20:12:52.810Z | 38.516166666667 | -112.92333333333 | 3.94 | 3.21 ... 15 km NNE of Milford, Utah | earthquake ... 2026-11-07T18:10:56.160Z | 38.478333333333 | -112.89516666667 | 3.5 | 3.12 ... 13 km NE of Milford, Utah | earthquake ... 2026-09-12T22:52:29.720Z | 38.514166666667 | -112.8995 | 3.65 | 3.13 ... 16 km NE of Milford, Utah | earthquake",
+    "publisher": "U.S. Geological Survey, with the measurements of the University of Utah Seismograph Stations",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v20",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -3993,6 +4154,104 @@
      "day": "2026-12-22"
     }
    }
+  },
+  {
+   "date": "2024-02-12",
+   "what": "Fervo Energy said that drilling costs fell from USD 9.4 million to USD 4.8 million a well across its first four horizontal wells at Cape Station, Utah. Its fastest well there took 21 days, 70% less than the first horizontal well of Project Red, its earlier project, in 2022.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Fervo Energy",
+   "sources": [
+    {
+     "url": "https://www.dcvc.com/press-releases/fervo-energy-drilling-results-show-rapid-advancement-of-geothermal-performance/",
+     "title": "Fervo Energy Drilling Results Show Rapid Advancement of Geothermal Performance",
+     "page_age": "",
+     "passages": [
+      "Fervo drilled its fastest Cape well in just 21 days, a 70% reduction in drilling time from Fervo’s first horizontal well drilled at Project Red in 2022. This increase in drilling efficiency has translated into significant cost reductions, with drilling costs across the first four horizontal wells at Cape falling from $9.4 million to $4.8 million per well."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, geo_v20",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Fervo drilled its fastest Cape well in just 21 days, a 70% reduction in drilling time from Fervo’s first horizontal well drilled at Project Red in 2022. This increase in drilling efficiency has translated into significant cost reductions, with drilling costs across the first four horizontal wells at Cape falling from $9.4 million to $4.8 million per well.",
+   "checked": {
+    "by": "second reader, geo_v20",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-05-12",
+    "what": "The prospectus of its public offering said that drilling times fell by approximately 75% from 2022 to 2025, and drilling costs per foot by approximately 70%.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm"
+    ],
+    "said": "reducing drilling times by approximately 75% from 2022 to 2025 and lowering per-foot drilling costs by approximately 70% over the same period",
+    "publisher": "Fervo Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v20",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2023-07-13",
+   "what": "Seismologists of the University of Utah published a study of 40 years of earthquakes in central Utah, in which 80% of the sequences were swarms, that is, groups of quakes close in time and place. They suspect that hot water moving through cracks in the rock sets them off. An earlier study had looked at a swarm of hundreds of small quakes around Milford in the spring of 2021.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "University of Utah",
+   "sources": [
+    {
+     "url": "https://attheu.utah.edu/research/what-can-earthquake-swarms-tell-us-about-seismicity-in-the-west/",
+     "title": "What can earthquake 'swarms' tell us about seismicity in the West?",
+     "page_age": "",
+     "passages": [
+      "dozens of earthquake swarms that have been recorded over the past 40 years ... In central Utah, seismic swarms are much more common than any other type of sequence. We looked into all types of sequences, but 80% of the sequences are swarms. ... The researchers suspect the earthquakes are triggered by hot water, powered by geothermal activity, coursing through fissures in Earth’s crust. ... The study greatly expanded on another recent study that focused exclusively on a swarm of hundreds of small quakes around Milford in the spring of 2021."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, geo_v20",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "dozens of earthquake swarms that have been recorded over the past 40 years ... In central Utah, seismic swarms are much more common than any other type of sequence. We looked into all types of sequences, but 80% of the sequences are swarms. ... The researchers suspect the earthquakes are triggered by hot water, powered by geothermal activity, coursing through fissures in Earth’s crust. ... The study greatly expanded on another recent study that focused exclusively on a swarm of hundreds of small quakes around Milford in the spring of 2021.",
+   "checked": {
+    "by": "second reader, geo_v20",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-21",
+    "what": "In 2026 the federal catalog counted 144 earthquakes of magnitude 2 or more within 30 km of Milford, up to 21 December. The catalog gives no cause for them.",
+    "pages": [
+     "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=2&latitude=38.397&longitude=-113.011&maxradiuskm=30&eventtype=earthquake&orderby=time&starttime=2026-01-01&endtime=2026-12-22"
+    ],
+    "said": "\"title\": \"USGS Earthquakes\", \"status\": 200, \"api\": \"2.8.4\", \"count\": 144 ... \"place\": \"14 km NE of Milford, Utah\"",
+    "publisher": "U.S. Geological Survey, with the measurements of the University of Utah Seismograph Stations",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v20",
+     "day": "2026-12-22"
+    }
+   }
   }
  ],
  "leads": [],
@@ -4077,10 +4336,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-08-19 Sage Geosystems announced that it had placed its SMECI: told once, and no later held line says where it stands",
-  "2026-06-17 The Department of the Interior announced a settlement in: told once, and no later held line says where it stands",
-  "2026-02-19 The Energy Information Administration reported that Fervo Energy planned: told once, and no later held line says where it stands",
-  "2025-01-24 The seismologists of Utah FORGE, the research site next: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): Fervo's short report, share collapse and class action are missing (geo_try5 a)",
   "missing or stale (a reader's lead): Fervo's August 2026 share fall is missing (geo_try5 a)",
   "missing or stale (a reader's lead): XGS's DOE selection is not mentioned (geo_try5 a)",

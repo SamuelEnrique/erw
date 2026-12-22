@@ -1,0 +1,12 @@
+{"by": "second reader, geo v19", "day": "2026-12-22",
+ "marks": {
+  "c1.role": {"mark": "wrong", "why": "Only the Nevada sentence fails. The undated projects page does say the Ormat facility will be completed in 2027, but Sage's later announcement of 22 September 2026 (thinkgeoenergy.com, from the company's release, and Sage's words to Canary Media on 19 August 2026) gives first electricity in 2027 and full-scale production by 2028. Right sentence: 'Its first commercial power generation facility, with Ormat at Blue Mountain in Nevada, is due to generate its first electricity in 2027 and to reach full-scale production by 2028.' The 3 MW, the storage label and the 2030 estimate for 150 MW stand. Source: https://www.thinkgeoenergy.com/sage-to-deploy-egs-approach-at-ormats-blue-mountain-geothermal-site-in-nevada/"},
+  "e1": {"mark": "right", "why": ""},
+  "e1.state": {"mark": "right", "why": ""},
+  "e2": {"mark": "right", "why": ""},
+  "e2.state": {"mark": "right", "why": ""},
+  "e3": {"mark": "right", "why": ""},
+  "e3.state": {"mark": "right", "why": ""},
+  "e4": {"mark": "right", "why": ""},
+  "e4.state": {"mark": "right", "why": ""}
+ }}

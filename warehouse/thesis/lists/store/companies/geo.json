@@ -468,15 +468,15 @@
     }
    ],
    "role": {
-    "value": "Develops geothermal power and energy storage. Its first power plant, with Ormat in Nevada, is due to be completed in 2027, and it estimates 2030 for a project of 150 MW east of the Rockies, meant to support data centers.",
+    "value": "Develops geothermal power and energy storage. Its 3 MW facility at San Miguel Electric Cooperative in Christine, Texas, which its projects page lists as energy storage, was completed in 2026. Its first commercial power generation facility is to be built with Ormat in Nevada, and it plans a project of 150 MW east of the Rockies.",
     "pages": [
      "https://www.sagegeosystems.com/projects"
     ],
-    "said": "2027 Sage's first commercial power generation facility ... East of the Rockies Est. Completion: Completed: 2030 Delivering 150MW of geothermal power generation ... Partnering with Ormat for a first-of-its-kind pressure geothermal power generation facility in Nevada, which will be completed in 2027. First 150MW+ Power Generation Project Deploying geothermal power by partnering with Ormat to support data center operations",
+    "said": "2027 Sage's first commercial power generation facility ... Christine, TX Est. Completion: Completed: 2026 Sage's first commercial energy storage facility ... 3MW at San Miguel Electric Cooperative Inc. (SMECI) ... East of the Rockies Est. Completion: Completed: 2030 Delivering 150MW of geothermal power generation ... Partnering with Ormat for a first-of-its-kind pressure geothermal power generation facility in Nevada, which will be completed in 2027.",
     "publisher": "Sage Geosystems",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, geo_v9",
+     "by": "second reader, geo_v21",
      "day": "2026-12-22"
     },
     "as_of": "2026-12-22"
