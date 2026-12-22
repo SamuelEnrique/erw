@@ -81,22 +81,22 @@
     "as": "investors"
    },
    "round": {
-    "value": "Rights offering of new common stock on leaving Chapter 11, 35,834,243 new shares issued, of which Lightship Capital III LP bought 13,070,810 at USD 7.06 a share, USD 92.3 million in all for its part",
+    "value": "New equity on leaving Chapter 11, USD 250 million of new-money equity, beside a new secured credit facility of USD 1.05 billion",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1592057/000110465924128584/tm2430857d1_sc13d.htm"
+     "https://www.davispolk.com/experience/enviva-emerges-chapter-11"
     ],
-    "said": "on December 6, 2024 (the \"Effective Date\"), the Plan became effective ... the Issuer issued an aggregate of 35,834,243 shares of New Common Stock pursuant to the terms of the Rights Offering procedures as filed with the Plan. On the Effective Date, Lightship III purchased an aggregate of 13,070,810 shares of New Common Stock pursuant to its Funding Commitments at a purchase price of $7.06 per share for an aggregate total cash consideration of $92.3 million.",
-    "publisher": "Lightship Capital III LP, Schedule 13D (SEC filing)",
-    "read": "2026-12-21",
+    "said": "Enviva emerges from chapter 11 December 9, 2024 ... members of the ad hoc group backstopped a $500 million debtor-in-possession (DIP) financing and a $250 million new-money equity financing. Davis Polk also separately advised certain members of the ad hoc group in providing a new $1.05 billion secured credit facility to support the restructuring.",
+    "publisher": "Davis Polk, counsel to the group of creditors",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, pellets_v2",
-     "day": "2026-12-21"
+     "by": "second reader, pellets_v15",
+     "day": "2026-12-22"
     },
-    "date": "2024-12-06",
-    "kind": "Rights offering of new common stock on leaving Chapter 11",
-    "amount": "35,834,243 new shares issued, of which Lightship Capital III LP bought 13,070,810 at USD 7.06 a share, USD 92.3 million in all for its part",
-    "investors": "Lightship Capital III LP, a fund vehicle of American Industrial Partners, among others",
-    "class": "public offering"
+    "date": "2024-12",
+    "kind": "New equity on leaving Chapter 11",
+    "amount": "USD 250 million of new-money equity, beside a new secured credit facility of USD 1.05 billion",
+    "investors": "members of an ad hoc group of Enviva's creditors, who backstopped the equity",
+    "class": "investment"
    },
    "gaps": [],
    "leads": [
@@ -199,22 +199,22 @@
     "class": "investment"
    },
    "gaps": [
-    "status: OIC's page, its own site and the Arkansas permits: none says how it is held"
+    "status: OIC's page and the Arkansas permits: none says how it is held"
    ],
    "leads": [],
    "role": {
-    "value": "Runs a pellet mill at Pine Bluff, Arkansas, whose 2026 air permit, 2341-AOP-R8, raises its limit to 900,000 tonnes of pellets in any twelve months and holds a compliance plan made under a consent order of the state",
+    "value": "Makes wood pellets at Pine Bluff, Arkansas, and supplies a major power producer in the UK under a long-term contract",
     "pages": [
-     "https://www.adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2341-AOP-R8-SOB.pdf"
+     "https://oic.com/investments/highland-pellets"
     ],
-    "said": "For the issuance of Air Permit # 2341-AOP-R8 ... Highland Pellets, LLC 5601 Industrial Drive North Pine Bluff, Arkansas ... the facility is increasing the pellets throughput at the facility to 900,000 metric tons per consecutive 12 month period. ... Pursuant to Order and Agreement No. 1 of the Consent Administrative Order (CAO) LIS 23-088 ... These additional information are included in Section V: Compliance Plan and Schedule of this permit.",
-    "publisher": "Arkansas Division of Environmental Quality",
+    "said": "Highland Pellets, LLC (“Highland”) is an Arkansas-based wood pellet producer that supplies sustainably-sourced renewable biomass fuel to a major power producer in the UK under a long-term contract. Highland's first facility, located in Pine Bluff, Arkansas",
+    "publisher": "OIC, its investor",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, pellets_v11",
+     "by": "second reader, pellets_v15",
      "day": "2026-12-22"
     },
-    "as_of": "2026-10-29"
+    "as_of": "2026-12-22"
    }
   },
   {
@@ -599,18 +599,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Was one of the six customers from which Enviva expected substantially all its revenue in 2023. The contracts with the six covered substantially all the pellets that Enviva then expected to sell.",
+    "value": "Japanese trading house that buys the fuel, wood pellets and chips among it, for the 112 MW Sendai Port biomass station in Japan, of which it owns 45 percent",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1592057/000159205723000004/eva-20221231.htm"
+     "https://www.tokyo-gas.co.jp/news/press/20251128-01.html"
     ],
-    "said": "We expect to derive substantially all our revenues from six customers in 2023, four of which are located in Europe. ... Our contracts with Drax, Lynemouth Power, MGT, Ørsted, Sumitomo, and Mitsubishi, four of which are located in Europe, represent substantially all of our expected product sales volumes in 2023",
-    "publisher": "Enviva Inc. (SEC filing)",
+    "said": "発電出力112MW ... 木質バイオマス（ペレットおよびチップ等）を採用しています。燃料の調達は住友商事が担い ... 住友商事：45％",
+    "publisher": "Tokyo Gas, a partner in the station",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, pellets_v13",
+     "by": "second reader, pellets_v15",
      "day": "2026-12-22"
     },
-    "as_of": "2023-03-01"
+    "as_of": "2025-11-28"
    }
   },
   {
@@ -1058,6 +1058,6 @@
   "Fram Renewable Fuels, LLC: status: framfuels.com, Albioma's release, the Sustainable Biomass Program's audit: none tells it; Georgia's register of companies refuses the reader (HTTP 403)",
   "Fram Renewable Fuels, LLC: owner: the same pages: none names an owner",
   "Fram Renewable Fuels, LLC: round: the second reader marked what was found wrong: The page tells of Fram selling 80 percent of its mill, Archer Forest Products, to Albioma: a sale of an asset by Fram, not equity raised by Fram Renewable Fuels, LLC, and the page speaks of no round of Fram.",
-  "Highland Pellets, LLC: status: OIC's page, its own site and the Arkansas permits: none says how it is held"
+  "Highland Pellets, LLC: status: OIC's page and the Arkansas permits: none says how it is held"
  ]
 }

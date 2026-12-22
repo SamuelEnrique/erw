@@ -1,0 +1,13 @@
+{
+ "key": "homesolar",
+ "niche": "Home solar after the federal tax credit",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Maxeon Solar Technologies: what it does in the niche: Solar panel maker under judicial management in Singapore. Its shares were suspended on Nasdaq on 1 May 2026 and moved to the over-the-counter market, and on 2 October 2026 Nasdaq filed the form that takes them off its list (as of 2026-10-02)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1796898/000135445726000941/xslF25X02/primary_doc.xml",
+   "said": "NOTIFICATION OF REMOVAL FROM LISTING ... Issuer: Maxeon Solar Technologies, Ltd. Exchange: Nasdaq Stock Market LLC ... Ordinary Shares ... 2026-10-02"
+  }
+ ]
+}

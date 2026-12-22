@@ -221,6 +221,15 @@ def robots_of(url, get=None):
     return rules, delay, text, why
 
 
+def glyphs(text):
+    """A PDF whose font names no letters gives "(cid:36)(cid:49)" for "AN" (Arkansas' air permits): each glyph number of the
+    plain Windows fonts is its letter's code less 29. Taken only when the letters so read are English; else the text stands."""
+    if text.count("(cid:") < 200:
+        return text
+    out = re.sub(r"\(cid:(\d+)\)", lambda m: chr(int(m.group(1)) + 29) if 3 <= int(m.group(1)) <= 97 else " ", text)
+    return out if len(re.findall(r"\b(?:the|of|and|shall)\b", out)) >= 20 + 2 * len(re.findall(r"\b(?:the|of|and|shall)\b", text)) else text
+
+
 def read(url, again=False, get=None):
     """The page's record: {"url", "final_url", "day", "status", "ok", "why", "sha256", "text", "vendor"}."""
     url = url.strip().split("#", 1)[0]
@@ -230,6 +239,7 @@ def read(url, again=False, get=None):
         with open(path, encoding="utf-8") as f:
             rec = json.load(f)
         if rec["ok"] or rec["day"] == today():
+            rec["text"] = glyphs(rec["text"])
             return rec
     rec = {"url": url, "final_url": url, "day": today(), "status": None, "ok": False, "why": "", "sha256": "", "text": "", "vendor": pg.vendor_of(url) or ""}
     target = url
@@ -272,7 +282,8 @@ def read(url, again=False, get=None):
             text = json_text(body) if "json" in kind.lower() else csv_text(body) if "csv" in kind.lower() else pg.text_of(kind, body)[1]
             rec["links"] = links_of(body, target) if "html" in kind.lower() else []
             rec["sha256"] = hashlib.sha256(body).hexdigest()
-            rec["text"], rec["ok"] = text or "", bool((text or "").strip())
+            text = glyphs(text or "")
+            rec["text"], rec["ok"] = text, bool(text.strip())
             if not rec["ok"]:
                 rec["why"] = "no text on the page (" + (head.get("content-type") or "no type given") + ")"
             break

@@ -10,6 +10,13 @@ import read_page as RP  # noqa: E402
 
 
 class Reader(unittest.TestCase):
+    def test_a_font_with_no_letters_is_read_by_its_glyph_numbers(self):
+        said = "the limit of the plant shall stand and " * 20
+        coded = "".join(f"(cid:{ord(c) - 29})" for c in said)
+        self.assertEqual(RP.glyphs(coded), said)
+        self.assertEqual(RP.glyphs("(cid:200)(cid:201)" * 200), "(cid:200)(cid:201)" * 200)
+        self.assertEqual(RP.glyphs("plain words"), "plain words")
+
     def test_a_list_of_filings_is_one_line_a_filing(self):
         d = {"cik": "0000012345", "name": "Alpha Energy", "tickers": [], "formerNames": [{"name": "Beta"}], "sicDescription": "x",
              "filings": {"recent": {"filingDate": ["2026-03-26"], "form": ["D"], "items": [""], "primaryDocDescription": [""],
