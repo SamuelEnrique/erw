@@ -3828,23 +3828,23 @@
   },
   {
    "date": "2026-09-28",
-   "what": "FTAI Infrastructure's Jefferson unit agreed to buy USD Group's Port Arthur terminal in Texas, built to take about 50,000 barrels a day of crude by rail, with half of a unit in Hardisty, Alberta, for about USD 255 million, the debt it takes over included.",
+   "what": "FTAI Infrastructure announced on 28 September 2026 that a subsidiary of its Jefferson unit had agreed to buy USD Group's Port Arthur terminal in Texas, with half of a unit in Hardisty, Alberta, for about USD 255 million, the debt it takes over included. The terminal is built to take about 50,000 barrels a day of crude by rail and sends it on to refiners in Beaumont, Lake Charles and other Gulf Coast markets.",
    "kind": "acquisition or merger",
-   "rank": 3,
-   "parties": "FTAI Infrastructure, Jefferson Energy Companies, USD Group",
+   "rank": 2,
+   "parties": "FTAI Infrastructure; Jefferson Energy; USD Group",
    "sources": [
     {
      "url": "https://www.sec.gov/Archives/edgar/data/1899883/000114036126037763/ef20082849_ex99-1.htm",
-     "title": "Affiliate of Jefferson Energy Companies Agrees to Acquire Crude Oil Logistics Assets from USD Group",
+     "title": "FTAI Infrastructure release on the purchase of the Port Arthur Terminal",
      "page_age": "",
      "passages": [
-      "to acquire the Port Arthur Terminal in Port Arthur, Texas, and a 50% interest in the Diluent Recovery Unit (\"DRU\") located in Hardisty, Alberta, from a subsidiary of USD Group LLC (“USDG”). The total acquisition consideration is approximately $255 million in cash and will be financed by assuming existing indebtedness of the acquired business and with an acquisition debt facility ... The Port Arthur Terminal is designed to handle approximately 50,000 barrels per day of crude oil arriving by rail"
+      "NEW YORK, September 28, 2026 ... today announced that its subsidiary has entered into a definitive agreement to acquire the Port Arthur Terminal in Port Arthur, Texas, and a 50% interest in the Diluent Recovery Unit (“DRU”) located in Hardisty, Alberta, from a subsidiary of USD Group LLC (“USDG”). The total acquisition consideration is approximately $255 million in cash and will be financed by assuming existing indebtedness of the acquired business and with an acquisition debt facility ... The Port Arthur Terminal is designed to handle approximately 50,000 barrels per day of crude oil arriving by rail ... for distribution to local refiners in Beaumont, Lake Charles and other key Gulf Coast markets"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, crude_v14",
+      "by": "second reader, crude 4b",
       "day": "2026-12-22"
      }
     }
@@ -3854,9 +3854,9 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "to acquire the Port Arthur Terminal in Port Arthur, Texas, and a 50% interest in the Diluent Recovery Unit (\"DRU\") located in Hardisty, Alberta, from a subsidiary of USD Group LLC (“USDG”). The total acquisition consideration is approximately $255 million in cash and will be financed by assuming existing indebtedness of the acquired business and with an acquisition debt facility ... The Port Arthur Terminal is designed to handle approximately 50,000 barrels per day of crude oil arriving by rail",
+   "said": "NEW YORK, September 28, 2026 ... today announced that its subsidiary has entered into a definitive agreement to acquire the Port Arthur Terminal in Port Arthur, Texas, and a 50% interest in the Diluent Recovery Unit (“DRU”) located in Hardisty, Alberta, from a subsidiary of USD Group LLC (“USDG”). The total acquisition consideration is approximately $255 million in cash and will be financed by assuming existing indebtedness of the acquired business and with an acquisition debt facility ... The Port Arthur Terminal is designed to handle approximately 50,000 barrels per day of crude oil arriving by rail ... for distribution to local refiners in Beaumont, Lake Charles and other key Gulf Coast markets",
    "checked": {
-    "by": "second reader, crude_v14",
+    "by": "second reader, crude 4b",
     "day": "2026-12-22"
    },
    "state": {
@@ -3870,7 +3870,7 @@
     "publisher": "FTAI Infrastructure (8-K)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude 4",
+     "by": "second reader, crude 4b",
      "day": "2026-12-22"
     }
    }
@@ -4089,7 +4089,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, crude 4",
+      "by": "second reader, crude 4b",
       "day": "2026-12-22"
      }
     }
@@ -4101,11 +4101,23 @@
    "read": "2026-12-22",
    "said": "In 2025, the Secretary approved Intervenor Texas GulfLink, LLC’s application to construct a deepwater port ... This error was a serious procedural deficiency that the agency could neither correct nor justify on remand. ... The DWPA requires an application area to include a proposed deepwater port’s pipelines. ... Texas GulfLink’s application area, properly drawn, would have intersected with SPOT’s planned pipeline; thus, MARAD’s ROD approving Texas GulfLink’s application violated the DWPA’s requirement that only one deepwater port be approved per application area. Accordingly, we GRANT the petition for review, VACATE the ROD, and REMAND for further proceedings.",
    "checked": {
-    "by": "second reader, crude 4",
+    "by": "second reader, crude 4b",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-12-18",
+    "what": "The Maritime Administration marked out the application area of Texas GulfLink again, now with its offshore pipeline, and called for any rival applications, to be announced to it by 16 February 2027.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25796.htm"
+    ],
+    "said": "a notice of intent to file an application not later than February 16, 2027. ... The designated application area did not include the entirety of the proposed deepwater port's offshore pipeline ... MARAD is designating the application area for Texas GulfLink's application to include its offshore pipeline",
+    "publisher": "Maritime Administration (Federal Register, 91 FR 83951)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 4b",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -4827,7 +4839,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, crude_v1",
+      "by": "second reader, crude 4b",
       "day": "2026-12-22"
      }
     }
@@ -4839,21 +4851,21 @@
    "read": "2026-12-22",
    "said": "Sentinel Midstream LLC (Sentinel) today announced the commencement of its Texas GulfLink deepwater port (Texas GulfLink or the Project), marking a significant milestone enabled by funding received pursuant to the U.S.-Japan Trade Agreement. ... Upon this commencement, Texas GulfLink will immediately begin construction of its deepwater crude oil export terminal",
    "checked": {
-    "by": "second reader, crude_v1",
+    "by": "second reader, crude 4b",
     "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
-    "date": "2026-08-12",
-    "what": "A federal appeals court vacated the decision that had approved the port and sent the application back to the government.",
+    "date": "2026-12-18",
+    "what": "The Maritime Administration marked out the port's application area again, now with its offshore pipeline, which an appeals court had found wrongly left out, and called for rival applications, to be announced to it by 16 February 2027.",
     "pages": [
-     "https://www.ca5.uscourts.gov/opinions/pub/25/25-60202-CV0.pdf"
+     "https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25796.htm"
     ],
-    "said": "FILED August 12, 2026 ... Accordingly, we grant the petition for review, vacate the record of decision (“ROD”) approving Texas GulfLink’s application, and remand for further proceedings.",
-    "publisher": "US Court of Appeals for the Fifth Circuit",
+    "said": "a notice of intent to file an application not later than February 16, 2027. ... The designated application area did not include the entirety of the proposed deepwater port's offshore pipeline ... a methodology that the U.S. Court of Appeals for the Fifth Circuit found was in error ... MARAD is designating the application area for Texas GulfLink's application to include its offshore pipeline",
+    "publisher": "Maritime Administration (Federal Register, 91 FR 83951)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude_v2",
+     "by": "second reader, crude 4b",
      "day": "2026-12-22"
     }
    }
@@ -5905,7 +5917,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, crude_v1",
+      "by": "second reader, crude 4b",
       "day": "2026-12-22"
      }
     },
@@ -5932,21 +5944,21 @@
    "read": "2026-12-22",
    "said": "today announced Texas GulfLink, LLC received a license to own, construct, and operate a deepwater port for the export of crude oil from the United States. ... Export up to 1 million barrels of crude oil per day ... will be located approximately 26.6 nautical miles off the coast of Brazoria County, Texas.",
    "checked": {
-    "by": "second reader, crude_v1",
+    "by": "second reader, crude 4b",
     "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
-    "date": "2026-08-12",
-    "what": "A federal appeals court vacated the decision approving the port's application and sent it back, because the port's area, properly drawn, would cross another deepwater port's pipeline.",
+    "date": "2026-12-18",
+    "what": "The Maritime Administration marked out the port's application area again, now with its offshore pipeline, which an appeals court had found wrongly left out, and called for rival applications, to be announced to it by 16 February 2027.",
     "pages": [
-     "https://www.ca5.uscourts.gov/opinions/pub/25/25-60202-CV0.pdf"
+     "https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25796.htm"
     ],
-    "said": "FILED August 12, 2026 ... Texas GulfLink’s application area, properly drawn, would intersect with another deepwater port’s pipeline, violating the DWPA’s requirement that there be only one deepwater port per application area. Accordingly, we grant the petition for review, vacate the record of decision (“ROD”) approving Texas GulfLink’s application, and remand for further proceedings.",
-    "publisher": "US Court of Appeals for the Fifth Circuit",
+    "said": "a notice of intent to file an application not later than February 16, 2027. ... The designated application area did not include the entirety of the proposed deepwater port's offshore pipeline ... a methodology that the U.S. Court of Appeals for the Fifth Circuit found was in error ... MARAD is designating the application area for Texas GulfLink's application to include its offshore pipeline",
+    "publisher": "Maritime Administration (Federal Register, 91 FR 83951)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude_v2",
+     "by": "second reader, crude 4b",
      "day": "2026-12-22"
     }
    }
@@ -6557,7 +6569,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, crude 4",
+      "by": "second reader, crude 4b",
       "day": "2026-12-22"
      }
     }
@@ -6569,11 +6581,23 @@
    "read": "2026-12-22",
    "said": "Then, on February 14, 2025, MARAD approved Texas GulfLink’s application.",
    "checked": {
-    "by": "second reader, crude 4",
+    "by": "second reader, crude 4b",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-12-18",
+    "what": "After the court had struck the approval down, the Maritime Administration took the application up again: it marked out a new area for the port, with its offshore pipeline, and called for rival applications, to be announced by 16 February 2027.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25796.htm"
+    ],
+    "said": "a notice of intent to file an application not later than February 16, 2027. ... The designated application area did not include the entirety of the proposed deepwater port's offshore pipeline ... MARAD is designating the application area for Texas GulfLink's application to include its offshore pipeline",
+    "publisher": "Maritime Administration (Federal Register, 91 FR 83951)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 4b",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -6727,8 +6751,5 @@
  "leads": [],
  "left_out": [],
  "passes": [],
- "gaps": [
-  "2026-08-12 A federal appeals court vacated the decision by which: told once, and no later held line says where it stands",
-  "2025-02-14 The Maritime Administration approved the application of Texas GulfLink: told once, and no later held line says where it stands"
- ]
+ "gaps": []
 }

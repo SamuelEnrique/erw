@@ -993,14 +993,52 @@
    }
   },
   {
-   "name": "rest25",
-   "figure": "1,093,963",
-   "what": "all other US sites' output in 2025, pounds",
+   "name": "q25",
+   "figure": "2,161,131",
+   "what": "US output in the four quarters of 2025, pounds",
+   "how": "a + b + c + d",
+   "in": {
+    "a": [
+     310533,
+     "S107"
+    ],
+    "b": [
+     477501,
+     "S107"
+    ],
+    "c": [
+     329623,
+     "S107"
+    ],
+    "d": [
+     1043474,
+     "S107"
+    ]
+   }
+  },
+  {
+   "name": "qover",
+   "figure": "52,610",
+   "what": "the four quarters of 2025 less EIA's annual figure, pounds",
    "how": "a - b",
    "in": {
     "a": [
+     "q25"
+    ],
+    "b": [
      "prodlb",
      "2025"
+    ]
+   }
+  },
+  {
+   "name": "rest25",
+   "figure": "1,146,573",
+   "what": "all other US sites' output in the four quarters of 2025, pounds",
+   "how": "a - b",
+   "in": {
+    "a": [
+     "q25"
     ],
     "b": [
      "wm25"
@@ -1009,7 +1047,7 @@
   },
   {
    "name": "isruse",
-   "figure": "8",
+   "figure": "9",
    "what": "that output as a part of the 13.3 million pounds a year the five operating in situ plants could make, percent",
    "how": "100 * a / b / 1000000",
    "in": {
@@ -1508,16 +1546,15 @@
   },
   {
    "name": "wm25p",
-   "figure": "48",
-   "what": "White Mesa's part of 2025's output, percent",
+   "figure": "47",
+   "what": "White Mesa's part of the four quarters of 2025, percent",
    "how": "100 * a / b",
    "in": {
     "a": [
      "wm25"
     ],
     "b": [
-     "prodlb",
-     "2025"
+     "q25"
     ]
    }
   },
