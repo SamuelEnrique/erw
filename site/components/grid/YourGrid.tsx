@@ -402,7 +402,8 @@ function Building({ g, d, reviewer = false }: { g: GridConfig; d: GridData; revi
       <div className="mt-4 text-sm">
         <div className="text-xs text-muted">Datacenter facilities mapped to {g.iso}<Chip tier="model_extracted" /></div>
         <div className="tabular-nums">
-          <Num check={`griddc|${g.slug}|n`} raw={dcN}>{count(dcN)}</Num> facilities; <Num check={`griddc|${g.slug}|mw`} raw={dcMw}>{shown(dcMw)}</Num> MW where a source states it.{" "}
+          {/* session 30054: the words read the same with a figure and with "license needed" (it said "license needed facilities; license needed MW") */}
+          Facilities: <Num check={`griddc|${g.slug}|n`} raw={dcN}>{count(dcN)}</Num>. MW where a source states it: <Num check={`griddc|${g.slug}|mw`} raw={dcMw}>{shown(dcMw)}</Num>.{" "}
           {/* chain 800, hostile read G13, Samuel's word of 4 December 2026: /datacenters is closed to a reviewer, for whom the link would be plain text pointing at nothing */}
           <InternalOnly><Link href="/datacenters" className="underline">All datacenters</Link>.</InternalOnly>
         </div>

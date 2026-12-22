@@ -97,7 +97,7 @@ export default async function PolicyPage({ searchParams }: { searchParams: Promi
             laws={{ laws: ll.laws, held: ll.held_laws, built: ll.built, retrieved: ll.retrieved, searches: ll.law_searches ?? [],
               // session 7204: the utilities' rules and their changes by state, for the laws block's link to the All grids tab
               rules: countByState([...ll.rules, ...ll.held_rules].map((r) => r.state)), changes: countByState(ll.changes.map((c) => c.state)), window: changesInWords(ll) }} />
-          <Cite tables={["policy_actions", "policy_reads"]} note="One row a proceeding: the documents of policy_actions that name it, grouped by warehouse/policy/records.py; body, instrument, status, dates, next step and figure by the written rules of warehouse/policy/fields.py; the impact sentence's clause a model's, kept only when its words stand in the text" />
+          <Cite tables={["policy_actions", "policy_reads"]} note="One row a proceeding: the documents of policy_actions that name it, grouped by the docket or rule number they cite; body, instrument, status, dates, next step and figure by written rules; the impact sentence's clause a model's, kept only when its words stand in the text" />
         </Section>
         {/* session 7019 (done-line request 9): state_large_load_laws is in the Redivis draft but out of release v1 (its license verdict is
             unsettled), so the line would promise a release file that is not there; the laws block's own CSV hands over its rows */}
@@ -184,7 +184,7 @@ export default async function PolicyPage({ searchParams }: { searchParams: Promi
       </Section>
       <Section title="Every action">
         <PolicyTable rows={rows} tags={tagged.topics.map((t) => ({ key: t.key, label: t.label, why: t.why }))} tag={tag} missing={tagged.missing} pausedAgencies={paused.agencies} />
-        <Cite tables={["policy_actions", "policy_reads"]} note="Scores from warehouse/policy/score.py (the news rubric); reads from warehouse/policy/reads.py; the evidence spans are kept in the internal policy_reads_evidence" />
+        <Cite tables={["policy_actions", "policy_reads"]} note="Scored by the rubric the news is scored by; the words each read rests on are kept and not shown" />
       </Section>
       {/* session 332: the two public tables, as CSV with a Python and a Stata reader (session 328's shared line) */}
       <TableDownloads tables={["policy_actions", "policy_reads"]} />

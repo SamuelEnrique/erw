@@ -35,7 +35,7 @@ export function StoredAnswer({ now = new Date() }: { now?: Date }) {
       </ul>
       <p className="m-0 mt-2 text-xs text-muted" data-ask-stored-run={e.file}>
         {/* the run, its file and question in the hover, word for word (a cold read: the path read as plumbing on a first screen) */}
-        Nothing here is sent or asked again. Ask your own at the left.<Tip label="where this answer is stored" id="ask-stored-run">From {runWords(e.run)}: {e.file}, question {e.question_id}.</Tip>
+        Nothing here is sent or asked again. Ask your own in the box.<Tip label="where this answer is stored" id="ask-stored-run">From {runWords(e.run)}: {e.file}, question {e.question_id}.</Tip>
       </p>
     </section>
   );

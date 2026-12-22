@@ -165,7 +165,7 @@ export function Body({ rows, today, children }: { rows: Facility[]; today: strin
       <DatacentersTable rows={rows} />
       <Cite
         tables={["datacenter_facilities"]}
-        note="Built by warehouse/derived/datacenter_facilities.py from datacenter_projects (the news, extracted by warehouse/datacenters/extract.py; the evidence sentences stay in the internal table datacenter_projects_evidence), datacenter_operator_sites (nine operators' public site lists) and the six ISO queues, deduplicated by operator plus location (method: docs/methods/datacenter_facilities.md)"
+        note="Built from datacenter_projects (the news, read by a model; the evidence sentences stay in the internal table datacenter_projects_evidence), datacenter_operator_sites (nine operators' public site lists) and the six ISO queues, deduplicated by operator plus location (method: docs/methods/datacenter_facilities.md)"
       />
     </>
   );

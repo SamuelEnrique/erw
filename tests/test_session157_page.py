@@ -151,7 +151,7 @@ class ThePage(unittest.TestCase):
         # lead is looked for in pieces and the table's element by its opening.
         for said in ("Energy rules, proposed rules and notices of DOE,", "EPA, NRC, BLM and Interior from the Federal Register", "scored for significance", "read for its impact",
                      '<Section title="This week in policy">', '<Section title="Every action">', "<PolicyTable rows={rows} ", "Number(x.significance) >= 5",
-                     'tables={["policy_actions", "policy_reads"]} note="Scores from warehouse/policy/score.py (the news rubric)', '<Related href="/policy" />'):
+                     'tables={["policy_actions", "policy_reads"]} note="Scored by the rubric the news is scored by', '<Related href="/policy" />'):
             self.assertIn(said, page)
         table = src("site", "app", "policy", "PolicyTable.tsx")
         for label in ('sel("Agency"', 'sel("Type"', 'sel("Sector"', 'sel("State"', 'sel("Significance"', 'type="date"', "<Detail r={r} />"):

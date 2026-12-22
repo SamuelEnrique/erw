@@ -175,7 +175,7 @@ export async function EventStudy({ event, grids, primary, price }: { event: stri
         </table>
         </div>
       </details>
-      <Cite tables={[T]} note="Estimated here with lib/eventstudy.ts, the twin of warehouse/derived/event_study.py, whose table event_study_estimates holds the same estimates" />
+      <Cite tables={[T]} note="Estimated on this page; the ERW's table event_study_estimates holds the same estimates" />
       {/* session 332: every event page ends with this block, so the page's tables are offered here, as CSV with a Python and a
           Stata reader (session 328's shared line): the window's rows, and the estimates the block draws */}
       <TableDownloads tables={[T, "event_study_estimates"]} />
