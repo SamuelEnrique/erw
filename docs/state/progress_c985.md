@@ -11,7 +11,11 @@ C, three directions for the home page; D, three for Thesis Builder; E, the next 
 Pictures and recordings: `docs/reviews/design-2026-12-21/`.
 
 **If this window stops here:** fetch, take the worktree `erw-c985` (or `git worktree add ../erw-c985 wip/c985-launch`),
-copy `site/.env.local` from the main checkout, `npm ci` in `site/`, and go on from the last line below.
+copy `site/.env.local` from the main checkout, `npm ci` in `site/`. Part A belongs to chain 990 (the personal laptop) and Part B is done. No
+production build on the old laptop (8 GB, out of memory): run `next dev -p 3985` in `site/` with `NODE_OPTIONS=--max-old-space-size=3072` and open only
+the page being designed. The directions are in `site/app/design/`; films by `docs/state/c985/tools/record10.mjs`, read back by `sheet.mjs`; the
+finished files and the README in `docs/reviews/design-2026-12-21/`. `site/lib/release.ts` holds a local open-pages switch: never commit it.
+Go on from the last line below.
 
 ## Steps
 
@@ -30,3 +34,7 @@ copy `site/.env.local` from the main checkout, `npm ci` in `site/`, and go on fr
 - 21:52 UTC (s33000): Part A. A local production build with every page open (an uncommitted switch in `site/lib/release.ts`, kept
   from git by `skip-worktree`), read with no cookie, so the audit sees what a stranger would; the model key and the service key
   are blank in this worktree, and the usage counter is blocked in the audit browser.
+- 11:36 UTC, 22 December 2026 (s33001): the second window. Part C done as first versions: three home directions as working pages, with pictures at 1280 and 390
+  px and a ten-second film each. Route 1 (the development server) works with 1.3 GB free at the start. The films need nothing installed:
+  the page's clock is held, 300 frames are taken, and the browser codes them. Two faults found by reading the films back and mended: a colour range
+  that washed out the fog panel, and a map label moved onto its neighbour. Next: Part D, three directions for Thesis Builder.

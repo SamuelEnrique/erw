@@ -100,6 +100,7 @@ export function YearBill({ head, years, source }: Props) {
           </p>
           <p className="m-0 text-sm" aria-live={running ? "off" : "polite"}>
             {done ? <>for the year, <span className="tabular-nums">{Y.from}</span> to <span className="tabular-nums">{Y.to}</span>: <span className="font-mono">{n2(S.mean)}</span> USD per MWh on average, at {Y.words}, before delivery and fees.</>
+              : shown === 0 ? <>before the first hour of <span className="tabular-nums">{cal.dateOf(0)}</span>, at {Y.words}, before delivery and fees.</>
               : <>so far, to the end of <span className="tabular-nums">{cal.dateOf(Math.max(0, shown - 1))}</span>, at {Y.words}, before delivery and fees.</>}
           </p>
         </div>

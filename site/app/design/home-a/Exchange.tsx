@@ -17,7 +17,7 @@ const n0 = (v: number) => Math.round(v).toLocaleString("en-US");
 const LABEL: Record<string, { short: string; phone?: string; side: Side; small?: Side }> = {
   CAL: { short: "California", phone: "Calif.", side: "b" }, NW: { short: "Northwest", side: "l", small: "r" }, SW: { short: "Southwest", side: "b" }, TEX: { short: "Texas", side: "l" }, CENT: { short: "Central", side: "r", small: "l" },
   MIDW: { short: "Midwest", side: "l" }, TEN: { short: "Tennessee", phone: "Tenn.", side: "l" }, SE: { short: "Southeast", side: "l" }, FLA: { short: "Florida", side: "l" }, CAR: { short: "Carolinas", side: "r" },
-  MIDA: { short: "Mid-Atlantic", phone: "Mid-Atl.", side: "r" }, NY: { short: "New York", phone: "N.Y.", side: "l" }, NE: { short: "New England", phone: "N. Eng.", side: "b" },
+  MIDA: { short: "Mid-Atlantic", phone: "Mid-Atl.", side: "r" }, NY: { short: "New York", phone: "N.Y.", side: "l" }, NE: { short: "New England", phone: "N. Eng.", side: "r", small: "b" },
 };
 type Side = "l" | "r" | "t" | "b";
 const PLACE: Record<Side, string> = { t: "bottom-full left-1/2 -translate-x-1/2 pb-0.5", b: "top-full left-1/2 -translate-x-1/2 pt-0.5", l: "right-full top-1/2 -translate-y-1/2 pr-0.5", r: "left-full top-1/2 -translate-y-1/2 pl-0.5" };
