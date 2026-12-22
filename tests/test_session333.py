@@ -29,7 +29,7 @@ class TheSupplyDownloads(unittest.TestCase):
 class TheLineWithNoTable(unittest.TestCase):
     def test_a_page_with_no_catalogued_table_names_redivis_and_a_failed_read_names_data(self):
         c = src("site", "components", "tool", "TableDownloads.tsx")
-        self.assertIn('<span data-not-held="catalogue">this page&apos;s tables are not in the site&apos;s live set; every table is on <a href={site.redivis.url}>Redivis</a> (version 1 pending release)</span>', c)
+        self.assertIn('<span data-not-held="catalogue">this page&apos;s tables are not offered as downloads yet</span>', c)
         self.assertIn('{!cat.ok ? (\n        <>every public table is on <Link href="/data">Data and methods</Link></>', c)
 
 

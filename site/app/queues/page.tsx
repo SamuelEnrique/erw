@@ -1,3 +1,4 @@
+import { InReview } from "@/components/tool/InReview";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Brand } from "@/components/Brand";
@@ -315,7 +316,7 @@ export default async function Queues({ searchParams }: { searchParams: Promise<R
           </Fold>
           <DecisionsBlock id="7018-queues" title="Decisions on this page (each with its default and its source on hover)" items={QUEUES_DECISIONS} />
           <SourceLine tables={[TABLE, "lbnl_interconnection_queue"]}
-            note={<>Data: Lawrence Berkeley National Laboratory and GridTracker, Queued Up: 2026 Edition data file, licensed CC BY 4.0; retrieved {file.input_retrieved.slice(0, 10)}, summarized {file.built.slice(0, 10)}. This page is in review and reads the site&apos;s own copy of the summary.</>} />
+            note={<>Data: Lawrence Berkeley National Laboratory and GridTracker, Queued Up: 2026 Edition data file, licensed CC BY 4.0; retrieved {file.input_retrieved.slice(0, 10)}, summarized {file.built.slice(0, 10)}.<InReview page="/queues" copy="the summary" /></>} />
         </div>
       </div>
     </ToolPage>

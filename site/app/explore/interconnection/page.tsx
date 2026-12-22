@@ -1,3 +1,4 @@
+import { InReview } from "@/components/tool/InReview";
 import type { Metadata } from "next";
 import { LineChart, type Line } from "@/components/LineChart";
 import { NoData } from "@/components/NoData";
@@ -99,7 +100,7 @@ export default async function InterconnectionExplorer({ searchParams }: { search
       filters={filters}
       method={{ href: METHOD, label: "Energy projects, Queue statistics" }}
       tables={[TABLE]}
-      sourceNote={<>Derived by the ERW from the six ISOs&apos; queue tables (<code className="font-mono">{iso}_interconnection_queue</code> for this one), as the ERW held them when this table was built{retrieved ? <>: {name}&apos;s as pulled on {longDay(retrieved)}</> : null}. This page is in review.</>}
+      sourceNote={<>Derived by the ERW from the six ISOs&apos; queue tables (<code className="font-mono">{iso}_interconnection_queue</code> for this one), as the ERW held them when this table was built{retrieved ? <>: {name}&apos;s as pulled on {longDay(retrieved)}</> : null}.<InReview page="/explore/interconnection" /></>}
     >
       {body}
       {decisions ? <InterconnectionDecisions /> : null}

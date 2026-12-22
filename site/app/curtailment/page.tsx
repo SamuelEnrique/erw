@@ -1,3 +1,4 @@
+import { InReview } from "@/components/tool/InReview";
 import type { Metadata } from "next";
 import Link from "next/link";
 import type { ReactNode } from "react";
@@ -399,7 +400,7 @@ export default async function CurtailmentPage({ searchParams }: { searchParams: 
             ) : null}
           </div>
           <SourceLine tables={srcTables}
-            note={<>Data: California ISO, Production and curtailments data, the Daily Renewable Report and Today&apos;s Outlook; Southwest Power Pool, VER Curtailments; ERCOT, Wind and Solar Power Production; EIA-930; each grid&apos;s public prices. Credit: California ISO. Built {profile.built.slice(0, 10)} (California by the hour), {shares.built.slice(0, 10)} (shares), {free.built.slice(0, 10)} (prices), {worth.built.slice(0, 10)} (worth), {ercot.built.slice(0, 10)} (Texas). This page is in review.</>} />
+            note={<>Data: California ISO, Production and curtailments data, the Daily Renewable Report and Today&apos;s Outlook; Southwest Power Pool, VER Curtailments; ERCOT, Wind and Solar Power Production; EIA-930; each grid&apos;s public prices. Credit: California ISO. Built {profile.built.slice(0, 10)} (California by the hour), {shares.built.slice(0, 10)} (shares), {free.built.slice(0, 10)} (prices), {worth.built.slice(0, 10)} (worth), {ercot.built.slice(0, 10)} (Texas).<InReview page="/curtailment" /></>} />
           <DecisionsBlock id="7018-curtailment" title="Decisions on this page (each with its default and its source on hover)" items={CURTAILMENT_DECISIONS} />
           {/* session 331: the grid's tables, as CSV with a Python and a Stata reader (session 328's shared line) */}
           <TableDownloads tables={srcTables} />
