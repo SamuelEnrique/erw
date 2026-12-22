@@ -51,6 +51,8 @@ WRITTEN = {
     ("eia_wood_pellets_monthly", "eia_wood_pellets:export:US", "export_price"): ("price of US wood pellet exports", "(EIA)"),
     ("eia_wood_pellets_monthly", "eia_wood_pellets:sales:US-TOTAL", "domestic_price"): ("price of wood pellets sold in the US", "(EIA)"),
     ("eia_wood_pellets_monthly", "eia_wood_pellets:capacity:US-TOTAL", "facilities"): ("wood pellet facilities", "(EIA)"),
+    ("eia_uranium_supply_annual", "eia_uranium_supply:us", "enrichment_from_russia"): ("enrichment services from Russia", "(EIA)"),
+    ("eia_uranium_supply_annual", "eia_uranium_supply:us", "us_production"): ("produced in the United States", "(EIA)"),
     ("eia_uranium_marketing_annual", "eia_uranium:us", "purchased_foreign_origin"): ("foreign-origin uranium bought", "(EIA)"),
     ("eia_uranium_marketing_annual", "eia_uranium:us", "price_purchased_total"): ("weighted-average price of the uranium", "(EIA)"),
     ("eia_uranium_marketing_annual", "eia_uranium:us", "enrichment_foreign_origin"): ("foreign-origin enrichment services bought", "(EIA)"),
@@ -95,7 +97,8 @@ class WrittenTitles(unittest.TestCase):
                 self.assertIn(key, SR.TITLE_WORDS, (entry["key"], key))
                 seen += 1
         # and the pellets sold for export and the utility pellets made, built in chain 975 (session 31002): 12 and 2
-        self.assertEqual(seen, 14)      # the twelve above, the two EV charging series titled before (chain 905), and
+        # and what the US makes and Russia sells it, for uranium (session 31013): 2
+        self.assertEqual(seen, 16)      # the twelve above, the two EV charging series titled before (chain 905), and
         #                                 geothermal's yearly capacity, drawn when the monthly one stands level (chain 930, C12);
         #                                 less the count of all charging locations, now near, not drawn (chain 930, C13), and
         #                                 less the pellet plants and the price at home, now near (chain 930, C38)

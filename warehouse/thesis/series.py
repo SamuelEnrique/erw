@@ -64,6 +64,13 @@ UA = "ERW research project, github.com/SamuelEnrique/erw"
 TIMEOUT = 30
 MAX_REQUESTS_RUN = 20           # one run: 3 robots files and at most 5 series, Census at most 4 requests each
 MIN_POINTS = 8
+# chain 975 (uranium's readers asked for Russia's share of enrichment by name): a yearly count its publisher has given by this
+# name for fewer years, which answers the niche's own question as no longer series does; its chart shows every year there is
+SHORT_YEARLY = {("eia_uranium_supply_annual", "enrichment_from_russia"): 6}
+
+
+def least_points(table, variable):
+    return SHORT_YEARLY.get((table, variable), MIN_POINTS)
 MAX_POINTS = 240                # a long series is drawn from its latest MAX_POINTS values; the cut is stated
 MAX_YEARS = 30                  # an annual series is drawn from its latest MAX_YEARS values (session 169's run 2 drew 89 years from 1936)
 HOST_GAP = 1.0
@@ -555,7 +562,7 @@ DERIVED_OK = {
     "eia_petroleum_snd_monthly": {"exports_per_day": "US exports per day in the month"},
     "eia_petroleum_exports_by_destination": {"exports_per_day": "US exports per day in the month"},
     # chain 975 (session 31013): two of the table's series, named here so that it is offered before the coverage file names it
-    # (docs/methods/eia_uranium_supply.md). Russia's holds six years (2020 to 2025) and is offered from MIN_POINTS years on
+    # (docs/methods/eia_uranium_supply.md). Russia's holds six years (2020 to 2025; SHORT_YEARLY)
     "eia_uranium_supply_annual": {"us_production": "uranium concentrate produced in the United States in the year",
                                   "enrichment_from_russia": "enrichment services from Russia bought by US reactor owners and operators in the year"},
 }
@@ -791,9 +798,9 @@ def warehouse_catalog(table_dir, log=None):
         unit = "unit" in df.columns
         g = df.groupby(["entity", "variable"] + (["unit"] if unit else []))
         for key, part in g:
-            if len(part) < MIN_POINTS:
-                continue
             ent, var = key[0], key[1]
+            if len(part) < least_points(c["table"], var):
+                continue
             allowed = DERIVED_OK.get(c["table"], None) if c["table"] in DERIVED_OK else None
             if isinstance(allowed, dict) and var not in allowed:
                 continue

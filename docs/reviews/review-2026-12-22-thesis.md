@@ -2,10 +2,11 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-**Where it stands at 23:46 UTC, 21 December: not ready.** Ten of the twelve niches have been read by two fresh readers each.
-They gave 4 to 6 of 10, against a bar of 8 and 8. This page changes as each part finishes.
+**Where it stands at 00:16 UTC, 22 December: not ready.** Eleven of the twelve niches have been read by two fresh readers
+each. They gave 4 to 6 of 10, against a bar of 8 and 8. Uranium and EV charging, the first two read a third time, went up
+to 6 and 6. This page changes as each part finishes.
 
-**What twenty readings say, in one line:** the rows are nearly all right, and no reader found a storage title or a
+**What twenty-six readings say, in one line:** the rows are nearly all right, and no reader found a storage title or a
 market-report seller. But the page a report cites often holds a bigger fact than the one the report took. Three examples:
 
 - LNG: the report gave a claim capped at USD 170 million. The same filing holds BP's, of USD 3.7 billion to over 6 billion.
@@ -14,6 +15,10 @@ market-report seller. But the page a report cites often holds a bigger fact than
 
 These are gaps in the store, not in the writing. An agent now reads each of those pages to the end, a second one checks
 every new cell, and the niche is written again.
+
+**Why 6 and not 8 yet:** the readers of the third tries still miss the numbers that size the market, such as today's price or
+how much is being built. The store often held them, and the writer passed over them. Since midnight the tool prints each
+niche's five to eight key figures itself, from checked cells. No report with them has been scored yet.
 
 **What had to be mended first:** the tool was dropping its own checked facts. Uranium lost 13 of 28 events of the year
 because a quoted sentence did not repeat the year. That is mended in code, and the reports read so far already have it.
@@ -30,17 +35,17 @@ that no reader saw.
 
 | Niche | Before | Now | Tries | What holds it down |
 |---|---|---|---|---|
-| Uranium and enrichment | 7 and 7 | 6 and 5 | 2 | Being written again, with 77 more checked facts |
+| Uranium and enrichment | 7 and 7 | 6 and 6 | 3 | Today's prices and Russia's share not told. Both are now in the tool |
 | LNG export terminals | 6 and 7 | 4 and 5 | 2 | Private money and the largest legal claim missed on cited pages |
 | Geothermal | 6 and 6 | 5 and 5 | 2 | Four private rounds incomplete; Fervo's costs and contracts not told |
 | Renewable gas for transport | 6 and 6 | 4 and 5 | 2 | No price of the fuel credit; the largest deal and two others missed |
 | Time to connect to the grid | 6 and 6 | 5 and 4 | 2 | Two federal steps missing. Its page numbers were wrong through my own error, not the tool's |
-| EV fast charging | 5 and 5 | 4 and 4 | 2 | Being written again, with 50 more checked facts |
+| EV fast charging | 5 and 5 | 6 and 6 | 3 | A fall in energy per charger told without its cause; no figure for use or price |
 | Curtailment, California | 5 and 5 | 5 and 4 | 2 | Heat storage plants understated; lenders and buyers not named. Same error of mine in its page numbers |
 | Projects that leave the queue | refused | 6 and 5 | 2 | A title that said the opposite of its chart (mended in code); exemptions left out |
 | Wood pellets | refused | 5.5 and 5 | 2 | Charts stop in May 2026; Drax's contract from April 2027 never sized |
-| US crude oil exports (new) | none | not read yet | 1 | Lists done, first report written |
-| Home solar after the tax credit (new) | none | not read yet | 0 | Lists with their second reader |
+| US crude oil exports (new) | none | 5 and 4 | 1 | A terminal shown as alive that its owner had given up; no buyers by country |
+| Home solar after the tax credit (new) | none | not read yet | 0 | Lists done; first report being written |
 | Renewable diesel and biodiesel (new) | none | 5 and 4 | 1 | Charts count imported fuel; the year's volumes and margins missing |
 
 ## The three new niches, and why
@@ -54,15 +59,15 @@ Each was taken from the news of the last twelve months, and each has current pub
 - **Renewable diesel and biodiesel made in the US.** New federal fuel volumes, the small refinery decisions and the rules of
   the 45Z credit all changed its economics this year.
 
-## What the store holds (23:25 UTC, 21 December)
+## What the store holds (00:14 UTC, 22 December)
 
 A cell counts only when a second reader opened its page and marked it right.
 
 | | Now | Still empty |
 |---|---|---|
-| Companies | 281, of which 252 have a status, an owner and a round, or "no round applies" | 29 |
-| Plants with an owner | 89 of 90 | 1: Rio Grande LNG, whose partners changed in July 2026 |
-| Events of the year | 365, and every one says where it stands now | 0 |
+| Companies | 356, of which 320 have a status, an owner and a round, or "no round applies" | 36 |
+| Plants with an owner | 98 of 99 | 1: Rio Grande LNG, whose partners changed in July 2026 |
+| Events of the year | 571, of which 570 say where they stand now | 1: a federal proposal on renewable gas credits |
 
 Most of the empty cells are rounds or owners that only the press tells, or that no page states.
 
@@ -92,6 +97,7 @@ Most of the empty cells are rounds or owners that only the press tells, or that 
 
 Listed, not fetched: each one's terms or its robots file shuts an automated reader out. The ones that would fill the most:
 
+- **UN Comtrade**, the United Nations' trade counts by country: its terms ask for permission to republish.
 - **businesswire.com and globenewswire.com**: many private companies publish their rounds only there.
 - **Company sites**: fervoenergy.com, zanskar.com, evgo.com, tesla.com, bp.com, energytransfer.com, gridcare.ai, hephaeet.com,
   ameresco.com, laserisotopeseparation.com, graanulinvest.com.

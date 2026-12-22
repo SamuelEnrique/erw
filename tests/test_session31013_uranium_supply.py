@@ -216,12 +216,12 @@ class Offered(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             run_it(d, files())
             cat, got = self.catalog(d)
-            # Russia's six years are fewer than a drawn series needs: production alone is offered
-            self.assertEqual([e["variable"] for e in cat], ["us_production"])
-            self.assertEqual((got[0]["unit"], got[0]["points"][-1]), ("lb", ["2025-01-01", 2108521.0]))
-            self.assertNotIn("2020-01-01", [p[0] for p in got[0]["points"]])
-            with mock.patch.object(SR, "MIN_POINTS", 6):
-                cat, got = self.catalog(d)
+            # Russia's six years are fewer than a drawn series needs, and are let through by name (series.SHORT_YEARLY)
+            made = got[[e["variable"] for e in cat].index("us_production")]
+            self.assertEqual((made["unit"], made["points"][-1]), ("lb", ["2025-01-01", 2108521.0]))
+            self.assertNotIn("2020-01-01", [p[0] for p in made["points"]])
+            with mock.patch.object(SR, "SHORT_YEARLY", {}):
+                self.assertEqual([e["variable"] for e in self.catalog(d)[0]], ["us_production"])
         self.assertEqual({(e["table"], e["entity"], e["variable"]) for e in cat}, set(self.KEYS))
         self.assertEqual({(e["unit"], e["freq"]) for e in cat}, {("lb", "P1Y"), ("SWU", "P1Y")})
 

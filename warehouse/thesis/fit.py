@@ -243,7 +243,10 @@ NICHES = [
     {"key": "uranium_fuel", "name": "Uranium and enrichment for US reactors", "per_table": 4,
      "names": ["uranium and enrichment for us reactors", "uranium supply", "nuclear fuel supply", "uranium enrichment", "haleu"],
      "question": "Where does the uranium and enrichment US reactors buy come from, and at what price?",
-     "own": [own("eia_uranium_marketing_annual", r"eia_uranium:us", r"purchased_foreign_origin", "uranium of foreign origin bought", "uranium of foreign origin bought by US reactor owners and operators (EIA)"),
+     # chain 975: where it comes from is Russia's enrichment by name and what the US makes itself, before the sum of all others
+     "own": [own("eia_uranium_supply_annual", r"eia_uranium_supply:us", r"enrichment_from_russia", "enrichment bought from Russia", "enrichment services from Russia bought by US reactor owners and operators (EIA, SWU)"),
+             own("eia_uranium_supply_annual", r"eia_uranium_supply:us", r"us_production", "US uranium output", "uranium concentrate produced in the United States (EIA)"),
+             own("eia_uranium_marketing_annual", r"eia_uranium:us", r"purchased_foreign_origin", "uranium of foreign origin bought", "uranium of foreign origin bought by US reactor owners and operators (EIA)"),
              own("eia_uranium_marketing_annual", r"eia_uranium:us", r"price_purchased_total", "uranium price paid", "the weighted price US owners and operators paid for uranium (EIA)"),
              own("eia_uranium_marketing_annual", r"eia_uranium:us", r"enrichment_foreign_origin", "enrichment of foreign origin", "enrichment services of foreign origin bought (EIA, SWU)"),
              own("eia_uranium_marketing_annual", r"eia_uranium:us", r"enrichment_price", "enrichment price", "the weighted price of enrichment services bought (EIA)")],
@@ -386,8 +389,9 @@ def check(niche, cat, today=None, table_dir=None):
             for e in hits:
                 pts = _points(e, table_dir)
                 why = ""
-                if pts is not None and len(pts) < MIN_POINTS and e.get("table") not in sr.EVENT_TABLES:
-                    why = f"{len(pts)} values, fewer than {MIN_POINTS}"
+                least = sr.least_points(e.get("table"), e.get("variable"))      # chain 975
+                if pts is not None and len(pts) < least and e.get("table") not in sr.EVENT_TABLES:
+                    why = f"{len(pts)} values, fewer than {least}"
                 if not why:
                     state, why = currency(e, today, pts)
                     why = why if state != "current" else ""
