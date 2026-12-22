@@ -1,0 +1,9 @@
+clean
+LOOK AT
+- a constant: sum 'win60': 2030, the end of the fourth calendar year after 2026
+- a constant: sum 'win60': 2025, the end of 2025
+- a constant: sum 'mwh': 8760, hours in a year
+- a constant: sum 'hlo': 2, two rounds, S5
+- a constant: sum 'hhi': 6, six rounds, S5
+- a constant: sum 'sz': 6, June, the sixth month
+- a constant: sum 'sz': 9, September, the ninth month

@@ -4775,5 +4775,26 @@
   }
  ],
  "counts": [],
- "answers": []
+ "answers": [
+  {
+   "said": "GridUnity | Status not stated; founder Brian Fitzsimons",
+   "why": "Read S23, S104 and S123 and the company's line: they name the founder and chief executive, and no page says private or public or names a shareholder."
+  },
+  {
+   "said": "CTC Global | Status not stated; Endeavour Capital",
+   "why": "Read S144, the one page on CTC Global: it names the two investors and never says whether the company is private or listed."
+  },
+  {
+   "said": "Whether that is the same money as the NOK 79.2 million is not stated",
+   "why": "Read S31 and S136: S31 gives a kroner sum with no series, S136 a USD 25 million Series B with no date in its passage; neither refers to the other."
+  },
+  {
+   "said": "What is not known",
+   "why": "A section title, not a claim."
+  },
+  {
+   "said": "None of the four releases gives a price",
+   "why": "Read S4, S69, S70, S81 and S82: S69 says terms were not disclosed; the other passages hold no amount for the purchase."
+  }
+ ]
 }
