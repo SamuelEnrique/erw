@@ -2687,10 +2687,25 @@
     },
     "as": "investors"
    },
-   "round": null,
-   "gaps": [
-    "round: the second reader marked what was found wrong: The round, the sum and the investors stand, but the day is one late: 15 May 2026 is the day Future Energy Ventures put the text on its own site, and Latitude Media reported the closed round on 14 May 2026 (https://www.latitudemedia.com/news/gridcare-raises-oversubscribed-64-million-series-a/)."
-   ],
+   "round": {
+    "value": "Series A, USD 64 million",
+    "pages": [
+     "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/"
+    ],
+    "said": "15.05.2026 ... today announced the closing of its $64 million oversubscribed Series A financing ... The round was led by Sutter Hill Ventures",
+    "publisher": "Future Energy Ventures, an investor in GridCARE",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 3b",
+     "day": "2026-12-22"
+    },
+    "date": "2026-05",
+    "kind": "Series A",
+    "amount": "USD 64 million",
+    "investors": "led by Sutter Hill Ventures, with John Doerr, National Grid Partners and Future Energy Ventures",
+    "class": "equity round"
+   },
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "Its software models the state of the grid in real time to find spare capacity in the grid already built, so that a data center can connect in months rather than years",
@@ -2824,7 +2839,6 @@
   }
  ],
  "gaps": [
-  "Rune: round: the USD 40 million round of 16 September 2026 is on Rune's Business Wire release (20260916606335), which the reader could not open on three tries; Rune's own site and the sites of Spark, Union Square Ventures, Lowercarbon, Activate and Vestas Ventures give no sum. A Form D of April 2025 shows USD 4,749,999 of equity sold from 27 March 2025",
-  "GridCARE: round: the second reader marked what was found wrong: The round, the sum and the investors stand, but the day is one late: 15 May 2026 is the day Future Energy Ventures put the text on its own site, and Latitude Media reported the closed round on 14 May 2026 (https://www.latitudemedia.com/news/gridcare-raises-oversubscribed-64-million-series-a/)."
+  "Rune: round: the USD 40 million round of 16 September 2026 is on Rune's Business Wire release (20260916606335), which the reader could not open on three tries; Rune's own site and the sites of Spark, Union Square Ventures, Lowercarbon, Activate and Vestas Ventures give no sum. A Form D of April 2025 shows USD 4,749,999 of equity sold from 27 March 2025"
  ]
 }

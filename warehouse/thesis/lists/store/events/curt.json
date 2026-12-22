@@ -375,7 +375,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt 3",
+      "by": "second reader, curt 3b",
       "day": "2026-12-22"
      }
     }
@@ -387,11 +387,23 @@
    "read": "2026-12-22",
    "said": "Soluna can redeploy power from its D2 and K1 operations to AI projects at the same campuses without further approval from Spring Lane. ... Spring Lane, Soluna’s equity partner at both bitcoin sites, will receive $10 million ... $4.0 million was paid at closing and $6.0 million by Dec. 15, 2026. ... Spring Lane will receive its interests once the notice-to-proceed conditions for the applicable project are satisfied, in exchange for its Dorothy 2 and Kati 1 interests, targeting 8.0% in each of Dorothy 3A and Dorothy 3B and 9.5% in Kati 2.",
    "checked": {
-    "by": "second reader, curt 3",
+    "by": "second reader, curt 3b",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "still open",
+    "date": "2026-12-03",
+    "what": "Spring Lane receives its stakes only when each AI project is cleared to be built. Soluna now takes 75% of the free cash flow of the two Bitcoin sites, to recover USD 27.5 million it paid toward debt.",
+    "pages": [
+     "https://www.solunacomputing.com/news/soluna-unlocks-power-for-ai-in-spring-lane-restructuring/"
+    ],
+    "said": "Spring Lane will receive its interests once the notice-to-proceed conditions for the applicable project are satisfied ... SLNH now receives 75% of the free cash flow from Bitcoin mining and hosting at D2 and K1 to recover the $27.5M it paid toward Generate debt in August and October 2026.",
+    "publisher": "Soluna Holdings",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 3b",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -4734,55 +4746,6 @@
    }
   },
   {
-   "date": "2026-05-15",
-   "what": "GridCARE, which finds spare grid capacity for data centers, closed a USD 64 million Series A led by Sutter Hill Ventures, with John Doerr, National Grid Partners and Future Energy Ventures.",
-   "kind": "private round or project finance",
-   "rank": 2,
-   "parties": "GridCARE; Sutter Hill Ventures; John Doerr; National Grid Partners; Future Energy Ventures",
-   "sources": [
-    {
-     "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
-     "title": "FEV participates in GridCARE’s $64M Series A led by Sutter Hill Ventures and John Doerr",
-     "page_age": "",
-     "passages": [
-      "15.05.2026 ... GridCARE, the pioneer of Power Acceleration for Al, today announced the closing of its $64 million oversubscribed Series A financing ... The round was led by Sutter Hill Ventures ... The round also includes John Doerr ... unlocking capacity in the grid we’ve already built.“ ... National Grid Partners and Future Energy Ventures"
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-21",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, curt_events",
-      "day": "2026-12-21"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-21",
-   "law": false,
-   "read": "2026-12-21",
-   "said": "15.05.2026 ... GridCARE, the pioneer of Power Acceleration for Al, today announced the closing of its $64 million oversubscribed Series A financing ... The round was led by Sutter Hill Ventures ... The round also includes John Doerr ... unlocking capacity in the grid we’ve already built.“ ... National Grid Partners and Future Energy Ventures",
-   "checked": {
-    "by": "second reader, curt_events",
-    "day": "2026-12-21"
-   },
-   "state": {
-    "is": "final",
-    "date": "2026-05-15",
-    "what": "The round is closed.",
-    "pages": [
-     "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/"
-    ],
-    "said": "today announced the closing of its $64 million oversubscribed Series A financing",
-    "publisher": "Future Energy Ventures, an investor in the round",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, curt_events",
-     "day": "2026-12-21"
-    }
-   }
-  },
-  {
    "date": "2026-05-06",
    "what": "Black Hills Power and Cheyenne Light, Fuel and Power, two utilities of Black Hills Corporation, entered the Western Energy Imbalance Market.",
    "kind": "market design or grid operator's rule",
@@ -4938,6 +4901,55 @@
     "read": "2026-12-21",
     "checked": {
      "by": "second reader, curt_v3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-05",
+   "what": "GridCARE, which finds spare grid capacity for data centers, closed a USD 64 million Series A led by Sutter Hill Ventures, with John Doerr, National Grid Partners and Future Energy Ventures.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "GridCARE; Sutter Hill Ventures; John Doerr; National Grid Partners; Future Energy Ventures",
+   "sources": [
+    {
+     "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+     "title": "FEV participates in GridCARE’s $64M Series A led by Sutter Hill Ventures and John Doerr",
+     "page_age": "",
+     "passages": [
+      "15.05.2026 ... GridCARE, the pioneer of Power Acceleration for Al, today announced the closing of its $64 million oversubscribed Series A financing ... The round was led by Sutter Hill Ventures ... The round also includes John Doerr ... unlocking capacity in the grid we’ve already built.“ ... National Grid Partners and Future Energy Ventures"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 3b",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "15.05.2026 ... GridCARE, the pioneer of Power Acceleration for Al, today announced the closing of its $64 million oversubscribed Series A financing ... The round was led by Sutter Hill Ventures ... The round also includes John Doerr ... unlocking capacity in the grid we’ve already built.“ ... National Grid Partners and Future Energy Ventures",
+   "checked": {
+    "by": "second reader, curt 3b",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-05",
+    "what": "The round is closed.",
+    "pages": [
+     "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/"
+    ],
+    "said": "today announced the closing of its $64 million oversubscribed Series A financing",
+    "publisher": "Future Energy Ventures, an investor in GridCARE",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 3b",
      "day": "2026-12-22"
     }
    }
@@ -7209,7 +7221,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-12-03 Soluna Holdings won the right to move power from: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): Bonneville's 16 March 2026 proposed decision is missing (curt_try5 a)",
   "missing or stale (a reader's lead): Record April and May 2026 curtailment is not told (curt_try5 a)",
   "missing or stale (a reader's lead): ROWE loan guarantee told only to the request, not FERC's August acceptance (curt_try5 a)",

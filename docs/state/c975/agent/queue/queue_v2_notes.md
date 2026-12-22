@@ -25,9 +25,9 @@ Beyond the readers, from the second reading:
 - The court ruling of 6 June 2026 on the tax notice (finding 7, sections 6 and 9), and Clifford Chance on the appeal, from the gatherer's note, in one sentence without a figure.
 - The Southwest Power Pool's process: accepted subject to a condition; that the charge is published before the requests is given to a commissioner's concurrence.
 - Texas: the 20% and 50% are taken after what the load owes; security of USD 50,000 per MW for studied loads, so USD 10,000 per MW is worked out.
-- Aneden's sale to E Source, the rounds of Critical Loop and Halcyon, BPA's 32 returned requests, PacifiCorp's Cluster 6, and why the August jump in the stock is not new growth.
+- Aneden's sale to E Source, the rounds of Critical Loop and Halcyon, BPA's 32 returned requests, and why the August jump in the stock is not new growth.
 
-Left out for length: the solar plant cost, PJM's fast track, the Texas standard agreement, FERC's June orders on large loads, the federal grid awards, Batch Zero's outside requests, the list of California's withdrawals by year.
+Left out for length: the solar plant cost, PJM's fast track, the Texas standard agreement, FERC's June orders on large loads, the federal grid awards, PacifiCorp's Cluster 6, Batch Zero's outside requests, the list of California's withdrawals by year.
 
 Unsure: the 85% applied to the withdrawn mean is an approximation (the lab says their share is greater); that all later CAISO withdrawals are from the class of 2023 is an assumption the text states. BPA's fall from 71.6 to 47.0 GW is in a verdict but not in a source, so it is not used.
 Still lacking: the size of the market, deposits written off, net cost after repayment, software prices, any rehearing order.

@@ -1850,21 +1850,6 @@
    }
   },
   {
-   "name": "mbs",
-   "figure": "90",
-   "what": "percent, that figure against the whole mean quote of completed projects",
-   "how": "100*a/b",
-   "in": {
-    "a": [
-     "mbd"
-    ],
-    "b": [
-     194,
-     "S65"
-    ]
-   }
-  },
-  {
    "name": "auc",
    "figure": "1.05",
    "what": "USD million, CAISO's auction price on 100 MW",
