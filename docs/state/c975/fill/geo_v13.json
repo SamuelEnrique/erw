@@ -1,0 +1,66 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "by": "session 31008, in the second reader's words",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-06",
+   "what": "California's utilities commission reported that community choice aggregators paid an average of USD 65 per MWh (computed) for geothermal power in 2025, and the large investor-owned utilities USD 82 (computed). The averages are for all geothermal contracts then delivering, old and new, in 2025 dollars. The report warns that the averages of the two groups cannot be directly compared.",
+   "kind": "record or published count",
+   "parties": "California Public Utilities Commission",
+   "law": false,
+   "rank": 1,
+   "url": "https://webproda.cpuc.ca.gov/-/media/cpuc-website/industries-and-topics/documents/energy/rps/2026/2026-padilla-report.pdf",
+   "title": "2026 Padilla Report: Costs and Cost Savings for the RPS Program",
+   "said": "cannot be directly compared ... All figures are in 2025 dollars. ... Weighted Average RPS Procurement Expenditures for IOUs in 2025 (¢/kWh) ... Geothermal Total Only 2 Contracts 6.9 - 8.2 ... Weighted Average RPS Procurement Expenditures for CCAs (Bundled Energy, Index + REC, and REC-Only Transactions) for 2025 (¢/kWh) ... Geothermal Total 6.5 -",
+   "publisher": "California Public Utilities Commission",
+   "computed": [
+    {
+     "figure": "65",
+     "how": "6.5 * 10"
+    },
+    {
+     "figure": "82",
+     "how": "8.2 * 10"
+    }
+   ],
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "The commission lists the report among those it sent to the legislature in June 2026.",
+    "url": "https://webproda.cpuc.ca.gov/about-cpuc/divisions/office-of-governmental-affairs/2026-reports-to-the-legislature",
+    "publisher": "California Public Utilities Commission",
+    "said": "June 2026: 2026 Padilla Report"
+   }
+  },
+  {
+   "gap": "2026-05-12 Fervo Energy told investors in the prospectus of its public offering that its Nevada pilot, Project Red, on line since 2023 with 3 MW of gross output, had given a consistent, stable temperature in line with its models, and had not had premature thermal decline. It gave no measured rate of decline.",
+   "date": "2026-05-12",
+   "what": "Fervo Energy told investors in the prospectus of its public offering that its Nevada pilot, Project Red, on line since 2023 with 3 MW of gross output, had given a consistent, stable temperature in line with its models, and had not had premature thermal decline. It gave no measured rate of decline.",
+   "kind": "other",
+   "parties": "Fervo Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+   "title": "Fervo Energy, prospectus dated May 12, 2026",
+   "said": "Prospectus dated May 12, 2026. ... In 2023, we brought our pilot, Project Red, online. The project quickly demonstrated record 24/7 carbon-free power production, generating three megawatts of gross power production to the Nevada grid ... at our Project Red commercial pilot, we have observed consistent, stable temperature output in line with our modeling and expectations. To date, Project Red has not experienced the kind of premature thermal decline that has long plagued traditional geothermal projects.",
+   "publisher": "Fervo Energy (SEC filing)",
+   "state": {
+    "is": "followed",
+    "date": "2026-10-06",
+    "what": "Morpheus Research, a short seller, disputed it: it said data from the State of Nevada show the pilot's temperature falling at about 24°F a year, and that a former Fervo employee had suggested 1°F to 1.25°F a year is normal for traditional geothermal.",
+    "url": "https://www.morpheus-research.com/fervo/",
+    "publisher": "Morpheus Research, a short seller",
+    "said": "Published on 06 Oct 2026 ... Thermal Decline At Project Red Has Accelerated To ~24°F Per Year, According To Data From The State Of Nevada ... A former Fervo employee suggested that 1°F to 1.25°F per year in declining production temperatures is considered normal for traditional geothermal."
+   }
+  }
+ ],
+ "permission": [],
+ "press_only": [],
+ "not_found_events": []
+}
