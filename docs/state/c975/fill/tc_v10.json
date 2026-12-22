@@ -52,7 +52,7 @@
    "state": {
     "is": "still open",
     "date": "2026-12-03",
-    "what": "The President signed the Act on 3 December 2026. The grid organizations must file their new processes with FERC within two years of the signing. FERC may find that a grid organization's present process already meets the aims of the law.",
+    "what": "The grid organizations must file their new processes with FERC within two years of the Act becoming law. FERC may find that a grid organization's present process already meets the aims of the law.",
     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
     "publisher": "U.S. Government Publishing Office (the bill as enrolled)",
     "said": "filed with the Commission not later than 2 years after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026 ... Nothing in this section prevents the Commission from finding-- ... that the current generator interconnection and regional transmission planning processes are compliant with the rule ... or ... that a Transmission Organization achieves the objectives of this section through comparable processes"
@@ -72,7 +72,7 @@
    "state": {
     "is": "still open",
     "date": "2026-12-03",
-    "what": "The President signed the Act on 3 December 2026, which starts the year that FERC has for its order or rule. Once it applies, FERC must presume that the use of this equipment is prudent and that its costs are just and reasonable when a utility asks to recover them in its rates.",
+    "what": "The year that FERC has for its order or rule runs from the day the Act became law. When a utility asks to recover the cost of this equipment in its rates, FERC must presume that using it is prudent and that its costs are just and reasonable.",
     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
     "publisher": "U.S. Government Publishing Office (the bill as enrolled)",
     "said": "In any filing seeking to recover the cost of a grid-enhancing advanced transmission technology for a covered project ... the Commission shall presume that-- ... the use of a grid-enhancing advanced transmission technology is a prudent practice; ... the costs associated with the use of a grid-enhancing advanced transmission technology are just and reasonable ... Not later than 1 year after the date of enactment of this section, the Commission shall issue an order or rule to implement this section."
@@ -128,7 +128,7 @@
     "what": "FERC issued six show cause orders on how large loads are connected and served, one to each electric market under its jurisdiction. The one to PJM gave it and its transmission owners 60 days to defend their rules or propose changes; it notes that PJM studies new power plants' requests and requests for long-term firm transmission service in a single queue."
    },
    "date": "2026-06-18",
-   "what": "The Federal Energy Regulatory Commission (FERC) issued six orders, one to each electric market under its authority, on how large loads such as data centers are connected and served. The order to the California ISO finds, as a first view, that its rules appear unjust and unreasonable, and gave it and its transmission owners 60 days to defend them or propose changes. One fault it names touches new power plants: the rules offer no connection service suited to a plant that serves a large load close to it. FERC says that without one, plants that are ready to build may face unnecessary delays.",
+   "what": "The Federal Energy Regulatory Commission (FERC) issued six orders, one to each electric market under its authority, on how large loads are connected and served. The order to the California ISO finds, as a first view, that its rules appear unjust and unreasonable, and gave it and its transmission owners 60 days to defend them or propose changes. One fault it names touches new power plants: the rules offer no connection service suited to a plant that serves a large load close to it. FERC says that without one, plants that are ready to build may face unnecessary delays.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "parties": "Federal Energy Regulatory Commission; California ISO; ISO New England; Midcontinent Independent System Operator; New York ISO; PJM Interconnection; Southwest Power Pool",
    "law": false,
@@ -160,7 +160,7 @@
    "state": {
     "is": "final",
     "date": "2026-06",
-    "what": "Berkeley Lab says that for several regions the dates of agreements completed from 2023 to 2025 were not available in a database. A change from one year to the next can therefore come partly from a change in the grids counted.",
+    "what": "Berkeley Lab says that for several regions the dates of agreements completed from 2023 to 2025 were not available in a database. It prints the count for each grid so that its charts can be read beside them.",
     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
     "publisher": "Lawrence Berkeley National Laboratory",
     "said": "date of IA execution for projects with IA agreement completed in 2023-2025 was not accessible in database format from several regions ... This table is included to provide transparency on the data sample with available COD dates and to contextualize the chart at left."
@@ -335,6 +335,36 @@
   "TS Conductor's named backers beyond National Grid Partners and the lead of its 2024 round: its About page shows them as pictures only.",
   "ThinkLabs AI as a spin-off of GE Vernova: its About page says only that its founder was a general manager at GE Vernova.",
   "The court challenge to the fast tracks of the Midcontinent ISO and the Southwest Power Pool: no court or agency page found without a search."
+ ],
+ "key_figures": [
+  {
+   "date": "2026-06",
+   "event": "The median US project that began operating in 2025"
+  },
+  {
+   "date": "2026-06",
+   "event": "Projects that signed an interconnection agreement in 2025"
+  },
+  {
+   "date": "2026-06",
+   "event": "Berkeley Lab's three median waits for 2025 do not rest"
+  },
+  {
+   "date": "2026-02",
+   "event": "Connecting a new power plant was estimated to cost"
+  },
+  {
+   "date": "2026-05",
+   "event": "Berkeley Lab counted about 8,200 projects waiting"
+  },
+  {
+   "date": "2026-06",
+   "event": "About 600 GW of new requests to connect"
+  },
+  {
+   "date": "2026-06",
+   "event": "A signed agreement is no guarantee of a plant"
+  }
  ],
  "press_only": [
   {

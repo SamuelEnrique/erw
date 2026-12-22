@@ -1,0 +1,61 @@
+{
+ "key": "pellets",
+ "niche": "US wood pellet production for export",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "MGT Teesside Ltd: what it does in the niche: Owns the Tees Renewable Energy Plant in England, a 299 MW power station built to burn biomass, which has had its UK contract for difference since 2023 and which px Group has run since 2025 (as of 2026-12)",
+   "url": "https://teesrep.co.uk/who-we-are/",
+   "said": "world’s largest purpose-built biomass power plant with a capacity of 299MW ... TeesREP is owned by MGT Teesside Ltd with px Group as the Operator responsible for the operations and maintenance at site. ... 2023 CfD commences. ... 2025 Remaining commissioning and construction works, px Group appointed as Operator for plant."
+  },
+  {
+   "id": "c2.role",
+   "claim": "Sumitomo Corporation: what it does in the niche: Had long-term contracts to buy pellets from Enviva, at least one of which, known as Kaita, the court let Enviva reject in its 2024 bankruptcy while Enviva renegotiated others with customers in Japan (as of 2024-10-04)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001592057/000110465924106183/tm2424871d1_ex99-2.htm",
+   "said": "evaluate and renegotiate the terms of the Debtors’ existing, long-term take-or-pay offtake contracts with customers in the United Kingdom, the European Union, and Japan ... the Court has authorized the assumption and/or rejection of certain of the Debtors’ Contracts ... Order (I) Authorizing the Debtors to Reject the Sumitomo (Kaita) Contract"
+  },
+  {
+   "id": "c3.role",
+   "claim": "Highland Pellets, LLC: what it does in the niche: Runs a pellet mill at Pine Bluff, Arkansas, whose 2026 air permit, 2341-AOP-R8, raises its limit to 900,000 tonnes of pellets in any twelve months and holds a compliance plan made under a consent order of the state (as of 2026-10-29)",
+   "url": "https://www.adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2341-AOP-R8-SOB.pdf",
+   "said": "For the issuance of Air Permit # 2341-AOP-R8 ... Highland Pellets, LLC 5601 Industrial Drive North Pine Bluff, Arkansas ... the facility is increasing the pellets throughput at the facility to 900,000 metric tons per consecutive 12 month period. ... Pursuant to Order and Agreement No. 1 of the Consent Administrative Order (CAO) LIS 23-088 ... These additional information are included in Section V: Compliance Plan and Schedule of this permit."
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-03: Drax Power Station in England made 14.98 TWh in 2025 from 7,739,645 tonnes of biomass, counted as finished wood pellets, of which all but 210,409 tonnes was wood; 5,812,544 tonnes came from the United States (161,562 of them not wood), 899,351 from Canada and 863,034 from Latvia, and the UK subsidy behind it ends in March 2027.",
+   "url": "https://www.drax.com/wp-content/uploads/2026/03/Drax_AR25_Interactive.pdf",
+   "said": "This is an important measure of the renewable power 2025 14.98 ... Drax Power Station sources of fibre (material used at Drax Power Station) ... Non-woody ... total (t) US 2,608,195 116,112 1,096,284 1,819,805 10,586 161,562 5,812,544 Canada 737,790 74,562 - 77,222 9,777 - 899,351 Latvia 111,997 16,212 9 734,816 - - 863,034 ... Total 3,470,594 207,230 1,127,530 2,698,339 25,543 210,409 7,739,645(1) ... The above tables display tonnages of finished wood pellet equivalents. ... through to the end of the current ... subsidy regime in March 2027."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Drax Power Station in England made 14.98 TWh in 2025 from 7,739,645 tonnes of biomass, counted as finished wood pellets, of which all but 210,409 tonnes was wood; 5,812,544 tonnes came from the United States (161,562 of them not wood), 899,351 from Canada and 863,034 from Latvia, and the UK subsidy behind it ends in March 2027.\" was followed on 2026-11-23: From April 2027 to March 2031 the station needs about 3 million tonnes a year, about 2 million from Drax's own mills and 1 million from other producers, because the new contract supports about 6 TWh of output a year, an average load factor of 27 percent.",
+   "url": "https://www.drax.com/wp-content/uploads/2026/11/Drax-CMD-November-2026-qai-compressed.pdf",
+   "said": "c.6TWh pa 2027-2031 ... Generation collar, flexible ... 27% av. load factor Apr-27 to Mar-31 ... Biomass requirements ... c.3Mt pa ... c.2Mt own-use ... Third-party supply contracted c.1Mt third-party"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2024-12-06: Enviva left bankruptcy owned by its creditors, with a new secured credit facility of USD 1.05 billion and USD 250 million of new equity, having removed about USD 1 billion of debt.",
+   "url": "https://www.davispolk.com/experience/enviva-emerges-chapter-11",
+   "said": "a $250 million new-money equity financing. ... providing a new $1.05 billion secured credit facility to support the restructuring. ... As a result of the plan, creditors will own substantially all of reorganized Enviva's equity of reorganization, and Enviva eliminated approximately $1 billion of debt from its balance sheet."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Enviva left bankruptcy owned by its creditors, with a new secured credit facility of USD 1.05 billion and USD 250 million of new equity, having removed about USD 1 billion of debt.\" is done, and nothing later changed it: The plan took effect on 6 December 2024, when Enviva's shares became interests in Enviva, LLC; funds of American Industrial Partners reported 43.0 percent.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1592057/000110465924128584/tm2430857d1_sc13d.htm",
+   "said": "American Industrial Partners ... AIPCF VIII (Cayman), L.P. ... PERCENT OF CLASS REPRESENTED BY AMOUNT IN ROW (11) 43.0%(1) ... on December 6, 2024 (the \"Effective Date\"), the Plan became effective"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2024-10-04: Enviva told its creditors that it was bound to supply MGT's Tees station in England with about 1 million tonnes of pellets a year to the end of 2034, a contract it called highly profitable to the extent MGT performs, and that the two meant to amend its volume and pricing after MGT fell about USD 13 million behind.",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001592057/000110465924106183/tm2424871d1_ex99-2.htm",
+   "said": "the MGT Agreement continues until the end of December 31, 2034, unless earlier terminated ... approximately 1 million metric tons of wood pellets each year for use at MGT’s biomass power station. The MGT Agreement is a large, and to the extent MGT performs, highly profitable supply contract. ... as of March 1, 2024, owed EWH approximately $13 million. ... EWH and MGT intend to amend the MGT Agreement on terms mutually acceptable to EWH and MGT, including to incorporate certain contemplated provisions regarding volume, pricing, security, and accounts receivable owed by MGT to EWH."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Enviva told its creditors that it was bound to supply MGT's Tees station in England with about 1 million tonnes of pellets a year to the end of 2034, a contract it called highly profitable to the extent MGT performs, and that the two meant to amend its volume and pricing after MGT fell about USD 13 million behind.\" was followed on 2026-12: The Tees station still names Enviva as its long-term supplier of biomass.",
+   "url": "https://teesrep.co.uk/our-responsibilities/",
+   "said": "Our biomass is provided by our long-term supplier, Enviva. The Fuel is certified under the Sustainable Biomass Program (SBP) scheme."
+  }
+ ]
+}

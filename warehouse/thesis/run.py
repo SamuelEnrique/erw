@@ -1812,6 +1812,9 @@ def lead_of_rows(rounds, log):
         if now_:      # both crude readers: Japan's loan led at its first USD 104 million, "raised to about USD 283 million" in its own row
             when += f", since raised to {now_.group(1)}"
         kind = re.sub(r"\s*\(.*?\)", "", str(x["kind"])).split(":")[0].split(",")[0].strip()
+        with_ = re.search(r"\b(?:counted )?together with (an? [^,;()]*\bgrants?\b)", str(x["kind"]), re.I)      # both renewable diesel readers of try 4: USD 47 million of a round and a UK grant, told as the round's
+        if with_:
+            when += f", a sum that also counts {with_.group(1)}"
         # chain 975 (both renewable gas readers: "the largest deal" of USD 180 million above a row of no stated amount, USD 400 million)
         silent = " with its amount stated" if any(not isinstance(y.get("amount"), str) or not usd_amounts(y["amount"]) for y in rounds) else ""
         if re.match(r"(?:acquisition|purchase) of (?:the|its|a|an) ", kind) or re.match(r"acquisition\b", kind, re.I):      # "Tallgrass Energy's crude oil business': acquisition ..., from Enbridge"
@@ -3735,10 +3738,13 @@ def same_months(text, s, log, where):
     if was <= 0 or pts[f"{y - 1}-{m:02d}"] <= 0:
         return text
     year_, month_ = 100 * (now / was - 1), 100 * (pts[last] / pts[f"{y - 1}-{m:02d}"] - 1)
-    if abs(year_ - month_) < 10:
+    # chain 975 (LNG try 4: "sold for somewhat more than a year before", of September alone, in a year whose price stood below the
+    # one before): a month that rose in a year that fell says so whatever the size
+    if abs(year_ - month_) < 10 and not (year_ * month_ < 0 and min(abs(year_), abs(month_)) >= 0.95):
         return text
     how = f"{abs(year_):.0f}% {'above' if year_ > 0 else 'below'}" if abs(year_) >= 0.95 else "level with"
-    add = f"Over {MONTHS[run[0] - 1]} to {MONTHS[m - 1]}, {y} stands {how} the same months of {y - 1}."
+    average = "the average of " if re.match(r"USD", clean(s.get("unit", ""))) else ""      # prices are not added up
+    add = f"Over {MONTHS[run[0] - 1]} to {MONTHS[m - 1]}, {average}{y} stands {how} {'that of ' if average else ''}the same months of {y - 1}."
     log(f"    {where}: {add}")
     return text.rstrip() + " " + add
 

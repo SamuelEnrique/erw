@@ -457,6 +457,17 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
             self.assertEqual([e["what"] for e in got], ["The Strait of Hormuz closed."])
             self.assertEqual(ST.musts("ev", [], d), [])
 
+    def test_a_price_that_rose_in_a_month_of_a_falling_year_and_a_sum_that_counts_a_grant(self):
+        import run as R
+        no = lambda *_: None      # noqa: E731
+        pts = [(f"{y}-{k:02d}-01", v) for y, v in ((2024, 7.0), (2025, 7.0), (2026, 6.8)) for k in range(1, 9)] + [("2025-09-01", 6.33), ("2026-09-01", 6.95)]
+        got = R.same_months("LNG left at USD 6.95 in September 2026.", {"freq": "P1M", "unit": "USD/Mcf", "points": sorted(pts)}, no, "t")
+        self.assertIn("Over January to September, the average of 2026 stands 2% below that of the same months of 2025.", got)
+        row = {"date": "2026-02-19", "company": "LanzaJet", "kind": "equity round, first close, counted together with an earlier UK government grant",
+               "amount": "47 million USD", "investors": "Shell", "sources": ["S1"]}
+        text = R.lead_of_rows([row], no)
+        self.assertIn("a sum that also counts an earlier UK government grant", str(text))
+
     def test_the_bound_and_the_day_of_a_round_stay_with_it(self):
         import run as R
         row = R.round_row("Radiant", "Series D, more than USD 300 million, as announced on 17 December 2025, December 2025, led by Draper Associates", ["S1"])
