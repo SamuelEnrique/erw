@@ -61,7 +61,7 @@ export function LargeLoad({ read }: { read: Read }) {
           : <p className="mb-6 border border-rule bg-paper px-3 py-2 text-sm" role="status">No report held states the three figures, so no number is shown.</p>}
         {s ? (
           <HeadlineRow>
-            <HeadlineNumber label="Approved to energize" value={<span data-load="approved"><Mw f={f} r={s.last} k="approved" /></span>} unit="MW" note={<>ERCOT&apos;s report of {dayWords(s.last.day)}</>} />
+            <HeadlineNumber label="Approved to energize" value={<span data-load="approved"><Mw f={f} r={s.last} k="approved" /></span>} unit="MW" note={<>ERCOT&apos;s report of {dayWords(s.last.day)}, the newest the ERW holds</>} />
             <HeadlineNumber label="Observed running" value={<span data-load="nonsimultaneous"><Mw f={f} r={s.last} k="nonsimultaneous" /></span>} unit="MW" note={<>the sum of each approved load&apos;s own highest hour in the month</>} />
             <HeadlineNumber label="Served at one moment" value={<span data-load="simultaneous"><Mw f={f} r={s.last} k="simultaneous" /></span>} unit="MW" note={<>the highest hour of those loads together</>} />
           </HeadlineRow>
