@@ -43,6 +43,9 @@ Do not edit the audit itself. Push with `bash docs/state/c990/tools/push.sh`, wh
 - 14:43 window 1 (chain 970) has written mends for 28 rows in landings 21 to 30, to land one by one after 16:15. The whole stack
   (`wip/c970-land30`) was built here and 47 pages read again: every mend holds, 9,415 of 9,415 figures match. The site's files
   in this worktree are that branch's, uncommitted: `git restore -- site warehouse docs/methods scripts` puts them back.
+- 15:06 the stack to landing 37 (38 rows) built here and read: every mend holds, C990-38 in part. `tools/after_landings.mjs` says
+  what each page still needs. **When a landing is on main: set its pages' verdicts (`patch_verdicts.mjs`), and its rows to "on
+  main".** The site's files in this worktree are now `wip/c970-land37`'s, uncommitted; the same command puts them back.
 
 ## Settled, so that nobody looks again
 

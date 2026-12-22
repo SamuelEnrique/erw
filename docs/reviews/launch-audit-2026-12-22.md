@@ -43,6 +43,21 @@ are off screen, the first lines are table names and licenses, and few pages say 
 | Games: the battery, `/play/battery` | Ready with mends | On a small phone, in Normal and Hard, the charge and sell buttons are just under the screen while the clock runs. |
 | Games: the EV, `/play/ev` | **Ready now** | It never says yes or no in a sentence, nor that it counts only price and fuel. |
 
+## What each page needs once window 1's mends are on main
+
+Window 1 (chain 970) took this audit's rows the same day and wrote mends for 38 of the 54, in landings 21 to 37. **None was on main
+at 15:06 UTC;** they land one at a time after 16:15 UTC. All of them were built together on this machine and the pages read again:
+every mend does what its row asks (C990-38 in part), no page is wider than a phone, and no figure disagrees with its table. The
+verdicts in this audit stay those of main until each lands. After that:
+
+- **Nothing named left (40):** Grid, the Lower 48; Grid, one grid (ERCOT); Datacenters: what one pays; Policy; Companies; Games: the battery; Home; Power prices; One hub's prices; Where power is cheap; Supply and trade; Datacenters: grid by grid; What Texas's batteries were awarded; What a battery saves a customer; Local impact; Grid: how clean; Flex Alert scorecard; Demand growth; Grid conditions; Explorer: queues; Storage: who owns it; Energy per AI query; Policy: the monitor; Events; Event: Uri; Event: Elliott; Event: California 2020; Event: California 2022; Event: Texas 2023; Event: cold of 2025; Event: heat of 2025; Event: cold of 2026; One company; A problem set on events; Tour; Data and methods; Data faults; Terms; Privacy; The in-review page.
+- **Only your word on downloads left, question 2 (17):** Storage; Curtailment; Project map; ERCOT peak premium; Severance tax; Severance tax for a lease; Consumption by sector; Where and when power is spare; ERW forecast; Every state; Explorer: ERCOT peak premium; Explorer: demand growth; Map: resources; Queues outside the seven grids; Storage: the build-out; Batteries in every place; Industry's energy.
+- **More left (19):** Research (no row: its line says why); Ask (C990-15); Batteries (C990-2, C990-26, C990-49); Generators (C990-2, C990-10); Price board (C990-7, C990-2, C990-26); Queues (C990-52); About (no row: its line says why); Grid: the network (no row: its line says why); Grid: exchange (no row: its line says why); Congestion (no row: its line says why); Map: queues (C990-51); Datacenters: large load by grid (C990-21, C990-26, C990-50); A research card (C990-54); Ask ERCOT (C990-15); Event: COVID (C990-53); A problem set (C990-2); Demo: battery (C990-39); Demo: network (C990-39); Demo: datacenter (C990-39).
+
+"Nothing named left" is not praise: a page's line in the tables may still name a weakness no row was written for. The two that cost the
+most and have no owner yet are the price board's Texas rows, four weeks old (C990-7), and the four mends written since (C990-49, 52, 53
+and 54). The tag that keeps search engines away (C990-4) stays on until you say to open.
+
 ## What needs your word
 
 Each was looked for in your decided rulings and is not answered there.
@@ -56,13 +71,14 @@ Each was looked for in your decided rulings and is not answered there.
    tables; the held ones are already refused by name. This is the widest single
    thing: 111 links on 23 pages are drawn for a visitor and refused, and your yes frees them all at once.
 3. **May the map show its 278 datacenters?** They are rows of the table held for a license, the same reason the Datacenters
-   tracker waits. It was asked on 11 and 16 November and is still open. Recommended: no, take them off the map before it
-   opens (row C990-43); the plants, the queues and the resource layers stay.
+   tracker waits. It was asked on 11 and 16 November. Window 1 has now taken them off the map (landing 34) and they return by
+   themselves when the license is settled. Say so only if you want them shown before that.
 4. **Which reports does Thesis Builder show?** Today it shows none, and it is a form nobody may use. **There is now something to
    choose from:** chain 995 had an agent write four reports from the tool's store (EV fast charging, LNG export terminals, wood
    pellets, geothermal). Two fresh readers read each alone: all eight said show, at 7 or 8, none with a blocking fault. Your bar
-   is 8 and 8, and none has it. LNG and pellets are nearest, at 7 and 8 each. Recommended: finish LNG's four named mends, have it read again,
-   and decide on that report. The page also needs a public kind of viewer: a visitor gets 404 whatever the release line
+   is 8 and 8, and none has it. LNG and pellets came nearest, at 7 and 8 each; mended once and read by
+   four new readers they had 7, 7, 7 and 7. So the choice is yours: show one or two at 7, or keep the bar and leave the tool shut on
+   4 January. Recommended: keep it shut as a tool, and open LNG alone as a sample report if you like it on reading it. The page also needs a public kind of viewer: a visitor gets 404 whatever the release line
    says. Read `docs/reviews/review-2026-12-22-thesis-judgment.md` on `wip/c995-judgment`; this audit did not read the reports.
 5. **More findings for Research.** The 14 you approved ended on 17 December, so on 4 January "Today's finding" would be 18
    days old. Recommended: approve at least 14 more before the day.

@@ -1,0 +1,5 @@
+import fs from "node:fs";
+const ps=fs.readFileSync("docs/state/c990/measure.csv","utf-8").split("\n").slice(1).filter(Boolean).map(l=>l.split(",")[0]);let i=0;const out=[],bad=[];
+await Promise.all(Array.from({length:6},async()=>{while(i<ps.length){const p=ps[i++];const r=await fetch("http://localhost:3990"+p);if(r.status!==200)bad.push(p+" "+r.status);const t=(await r.text()).replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g," ").replace(/<[^>]+>/g," ").replace(/\s+/g," ");
+ const m=[...t.matchAll(/.{0,50}(\b[Ss]ession \d+|(?<!supply )\bchain \d+|owner's ruling|Samuel's|by Samuel|owner&#x27;s ruling).{0,40}/g)].map(x=>x[0]);if(m.length)out.push([p,m.length,m[0]])}}));
+console.log("not 200:",bad.join("; ")||"none");console.log("pages with a session, chain or ruling:",out.length,"of",ps.length);fs.writeFileSync("docs/state/c990/session_words.csv","page,count,first\n"+out.sort((a,b)=>b[1]-a[1]).map(o=>[JSON.stringify(o[0]),o[1],JSON.stringify(o[2].replace(/"/g,"'").replace(/\u2014/g,","))].join(",")).join("\n")+"\n");
