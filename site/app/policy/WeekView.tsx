@@ -86,7 +86,7 @@ function Rows({ rows, topics, caption }: { rows: WeekRow[]; topics: Map<string, 
 
 export type WeekProps = {
   today: string; rows: WeekRow[]; bodies: Body[]; topics: Topic[]; grids: { key: string; name: string; why: string; paused?: { words: string; why: string } }[];
-  dropped: number; droppedWhy: string; missing: { what: string; why: string }[];
+  dropped: number; droppedWhy: string; missing: { what: string; why: string; words?: string }[];
   held: Held;
   chosen: Chosen;
 };
@@ -235,7 +235,7 @@ export function WeekView({ today, rows, bodies, topics, grids, dropped, droppedW
         {held.docketsBuilt ? <>; <span className={dotted} title={`The file of proceedings and orders of FERC and the state commissions was built on ${dayWords(held.docketsBuilt) ?? held.docketsBuilt}; it holds ${held.docketsInFile} rows of every date.`}>dockets held {dayWords(held.docketsBuilt) ?? held.docketsBuilt}</span></> : null}
         {held.ruleVersion ? <>; <span className={dotted} title="The topics of an action are tags given by a written rule that code applies to its title, its summary and the first paragraph of its printed text. No model tags a row.">tag rule version {held.ruleVersion}</span></> : null}
         {dropped ? <>; <span data-week-dropped={dropped}><Missing words={`${dropped} held, not shown`} why={droppedWhy} /></span></> : null}
-        {missing.map((m) => <span key={m.what} data-week-missing={m.what}>; {m.what}: <Missing words="not held yet" why={m.why} /></span>)}
+        {missing.map((m) => <span key={m.what} data-week-missing={m.what}>; {m.what}: <Missing words={m.words ?? "not held yet"} why={m.why} /></span>)}
       </p>
     </div>
   );

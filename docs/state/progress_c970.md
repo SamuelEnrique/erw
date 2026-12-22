@@ -10,6 +10,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
    push it to `task/c970-land-18` after 16:15 UTC, once GitHub's daily run has pushed. The steps are scripts (`runs/c970/`):
    `cycle.sh <gated N>` lands N; `both.sh <N> - 560` waits, takes the after snapshot and compares; `next_gate.sh <gated N> <next X>`
    readies X and starts its gate. Each stops at the first thing not clean.
+   Then landing 19 (session 30027, words on four pages), on top of it.
 2. After it, on the main that holds the daily run's push: the lines of `energy_projects` in `coverage.csv`, `docs/coverage.md`,
    `sources.csv` and `redivis_uploads.csv` (kept in `runs/c970/ep_meta/` on the data machine; the builders write them again).
 3. `python warehouse/metadata/build_status.py --gate` after GitHub's run of 14:00 UTC, 22 December: it should exit 0, by 27 December at the latest.
@@ -184,3 +185,12 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   Its lines in `coverage.csv`, `sources.csv` and the upload record go with the landing after the daily run's own push.
 - Rows C975-10 and C975-11 go with C975-6, which is not asked to land yet. `wip/c985-launch` holds three home pages for Samuel's pick
   and asks for no landing.
+- 12:50 **Every blank of the 194 pages read beside its own stated reason** (`runs/c970/held_scan.mjs`, `blank_scan.mjs`): three said the
+  warehouse lacks what it holds (session 30027, landing 19). The price block of `/grid/isone`, `/grid/nyiso` and `/grid/miso` said "not in
+  the warehouse yet"; it now says "license needed", and MISO's "paused while terms are reviewed". `/policy?view=week` said "not held yet" over
+  two tables held for a license. `/grid/caiso` said it over EIA's generation series, which is held and not drawn on purpose. The other
+  blanks state a real absence.
+- 13:12 **The drive ran short (1.7 GB for a moment, while a site build ran and the page file grew).** Fourteen finished work folders were
+  thinned under ruling 23: each was clean and its last commit is on GitHub, none was in use. Their tracked files are hidden, logs and
+  untracked files stay, and `git sparse-checkout disable` in the folder brings everything back. 29 GB free after. Left alone: three with
+  a changed file, `erw-c940` (its commits are only on this machine since its branch was deleted from GitHub), and every open window's.
