@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The context benchmark, chain 980 part F: 150 questions, each key computed from the public live set, never typed. No model call.
+"""The context benchmark, chain 980 parts F and K: 145 questions, each key computed from the public live set, never typed. No model call.
 
     python docs/benchmark/build.py --pull <folder>     reads the tables a visitor can read (Supabase REST, the anon key, reads only)
     python docs/benchmark/build.py <folder>            computes every key and writes questions.yaml and keys.json beside this file
@@ -52,6 +52,10 @@ def license_of(table, _c={}):
         out.append({"publisher": p, "verdict": v["verdict"] if v else None, "read": r["read_at"][:10] if r else None, "terms": r["url"] if r else None})
     return out
 
+PREAMBLE = ("The figures asked for are those of EIA, CAISO, ERCOT or SPP as they stood on {day}, after any revision, not as first published. US stocks, retail fuel prices and spot prices are EIA's. "
+            "Carbon intensity is EIA's hourly estimate of CO2 emissions over megawatt-hours. California's curtailment counts every reason, economic and ordered by the operator. A percentage change is from the earlier figure.")
+def pd_day(keys): d = dt.date.fromisoformat(max(s["retrieved"] for k in keys.values() for s in k["sources"])[:10]); return f"{d.day} {d:%B %Y}"
+
 def main(argv):
     from questions import Q, Data, TABLES
     check = "--check" in argv; args = [a for a in argv if not a.startswith("--")]; folder = args[0].rstrip("/")
@@ -67,7 +71,8 @@ def main(argv):
         except Exception as e: bad.append(f"{q['id']}: {type(e).__name__} {e}"); continue
         if set(now.used) != set(q["tables"]): bad.append(f"{q['id']}: names {sorted(q['tables'])}, reads {sorted(now.used)}")
         w = isinstance(v, str); k = {"group": q["group"], "key": v if w else float(f"{v:.6g}"), "unit": q["unit"]}
-        if not w: k["tolerance"] = float(f"{max(abs(v) * .005, 10 ** -q['dp'] / 2):.3g}")
+        # half a percent; a percentage always allows an answer given to one decimal; a difference or a preliminary total carries its own (tol)
+        if not w: k["tolerance"] = q["tol"] or float(f"{max(abs(v) * .005, 10 ** -q['dp'] / 2, .05 if q['unit'] == 'pct' else 0):.3g}")
         if q["group"] == "revised":
             b = q["key"](old); k["before_revision"] = b if w else float(f"{b:.6g}")
             if not w: k["tolerance"] = float(f"{min(k['tolerance'], abs(v - b) / 3):.3g}")
@@ -90,7 +95,7 @@ def main(argv):
     json.dump({"computed": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "keys": keys}, open(p, "w", encoding="utf-8", newline="\n"), indent=1)
     J = lambda s: json.dumps(s, ensure_ascii=False)
     with open(os.path.join(HERE, "questions.yaml"), "w", encoding="utf-8", newline="\n") as h:
-        h.write("# The context benchmark: 150 questions. Written by build.py from questions.py; keys.json holds each key's full record. Do not edit here.\nquestions:\n")
+        h.write(f"# The context benchmark: {len(Q)} questions. Written by build.py from questions.py; keys.json holds each key's full record. Do not edit here.\n# preamble: given to every model with every question\npreamble: {J(PREAMBLE.format(day=pd_day(keys)))}\nquestions:\n")
         for q in Q:
             k = keys[q["id"]]; w = isinstance(k["key"], str)
             h.write(f"- id: {q['id']}\n  group: {q['group']}\n  asker: {q['asker']}\n  question: {J(q['q'])}\n  expected: {J([] if w else [k['key']])}\n  text: {J([k['key']] if w else [])}\n  unit: {J(q['unit'])}\n")

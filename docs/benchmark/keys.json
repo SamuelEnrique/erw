@@ -1,5 +1,5 @@
 {
- "computed": "2026-12-22T11:26Z",
+ "computed": "2026-12-22T22:00Z",
  "keys": {
   "r01": {
    "group": "recent",
@@ -51,7 +51,7 @@
    "group": "recent",
    "key": 423.4,
    "unit": "GW",
-   "tolerance": 2.12,
+   "tolerance": 4.3,
    "sources": [
     {
      "table": "eia930_all_demand",
@@ -74,7 +74,7 @@
    "group": "recent",
    "key": 2.36579,
    "unit": "pct",
-   "tolerance": 0.0118,
+   "tolerance": 0.05,
    "sources": [
     {
      "table": "eia930_all_demand",
@@ -118,9 +118,9 @@
   },
   "r06": {
    "group": "recent",
-   "key": 86.1745,
+   "key": 87.3144,
    "unit": "pct",
-   "tolerance": 0.431,
+   "tolerance": 0.437,
    "sources": [
     {
      "table": "eia930_all_demand",
@@ -137,13 +137,13 @@
      "vintage": null
     }
    ],
-   "stands_until": "2027-01-10"
+   "stands_until": "2027-01-17"
   },
   "r07": {
    "group": "recent",
    "key": -0.15,
    "unit": "GW",
-   "tolerance": 0.005,
+   "tolerance": 0.02,
    "sources": [
     {
      "table": "eia930_all_demand",
@@ -166,7 +166,7 @@
    "group": "recent",
    "key": -2.074,
    "unit": "million bbl",
-   "tolerance": 0.0104,
+   "tolerance": 0.05,
    "sources": [
     {
      "table": "eia_petroleum_stocks_weekly",
@@ -212,7 +212,7 @@
    "group": "recent",
    "key": 8.04473,
    "unit": "pct",
-   "tolerance": 0.0402,
+   "tolerance": 0.05,
    "sources": [
     {
      "table": "eia_petroleum_stocks_weekly",
@@ -463,9 +463,9 @@
   },
   "r21": {
    "group": "recent",
-   "key": 36.0695,
+   "key": 29.3059,
    "unit": "pct",
-   "tolerance": 0.18,
+   "tolerance": 0.147,
    "sources": [
     {
      "table": "caiso_curtailment_daily",
@@ -591,7 +591,7 @@
    "group": "recent",
    "key": 7.72763,
    "unit": "pct",
-   "tolerance": 0.0386,
+   "tolerance": 0.05,
    "sources": [
     {
      "table": "ercot_wind_solar_hsl_daily",
@@ -867,7 +867,7 @@
    "group": "recent",
    "key": -3.75902,
    "unit": "pct",
-   "tolerance": 0.0188,
+   "tolerance": 0.2,
    "sources": [
     {
      "table": "carbon_intensity_monthly",
@@ -1262,7 +1262,7 @@
    "group": "join",
    "key": 2.72052,
    "unit": "pct",
-   "tolerance": 0.0136,
+   "tolerance": 0.05,
    "sources": [
     {
      "table": "storage_daily_cycle",
@@ -1305,7 +1305,7 @@
    "group": "join",
    "key": 7.67625,
    "unit": "pct",
-   "tolerance": 0.0384,
+   "tolerance": 0.05,
    "sources": [
     {
      "table": "storage_daily_cycle",
@@ -2433,7 +2433,7 @@
    "group": "join",
    "key": 100.467,
    "unit": "pct",
-   "tolerance": 0.502,
+   "tolerance": 0.2,
    "sources": [
     {
      "table": "state_generation_mix_monthly",
@@ -2470,7 +2470,7 @@
    "group": "join",
    "key": 98.9638,
    "unit": "pct",
-   "tolerance": 0.495,
+   "tolerance": 0.2,
    "sources": [
     {
      "table": "state_generation_mix_monthly",
@@ -2505,9 +2505,9 @@
   },
   "j35": {
    "group": "join",
-   "key": 45.7547,
+   "key": 46.5981,
    "unit": "pct",
-   "tolerance": 0.229,
+   "tolerance": 0.233,
    "sources": [
     {
      "table": "state_generation_mix_monthly",
@@ -2581,7 +2581,7 @@
    "group": "join",
    "key": 1.46166,
    "unit": "pct",
-   "tolerance": 0.00731,
+   "tolerance": 0.05,
    "sources": [
     {
      "table": "eia860m_retired_generators",
@@ -2653,12 +2653,12 @@
   },
   "j39": {
    "group": "join",
-   "key": 6.30938,
+   "key": 6.28787,
    "unit": "pct",
-   "tolerance": 0.0315,
+   "tolerance": 0.05,
    "sources": [
     {
-     "table": "storage_capacity",
+     "table": "eia860m_operating_generators",
      "publishers": [
       {
        "publisher": "EIA",
@@ -2690,9 +2690,9 @@
   },
   "j40": {
    "group": "join",
-   "key": 5.67613,
+   "key": 5.51427,
    "unit": "pct",
-   "tolerance": 0.0284,
+   "tolerance": 0.05,
    "sources": [
     {
      "table": "spp_curtailment_daily",
@@ -2723,7 +2723,7 @@
      "vintage": null
     }
    ],
-   "stands_until": "2027-01-05"
+   "stands_until": "2027-01-14"
   },
   "j41": {
    "group": "join",
@@ -2799,86 +2799,6 @@
    ],
    "stands_until": "2027-01-16"
   },
-  "j43": {
-   "group": "join",
-   "key": -0.304008,
-   "unit": "USD/MWh per GW",
-   "tolerance": 0.005,
-   "sources": [
-    {
-     "table": "ercot_peak_premium_monthly",
-     "publishers": [
-      {
-       "publisher": "ERCOT",
-       "verdict": "may be public",
-       "read": "2026-10-12",
-       "terms": "https://www.ercot.com/help/terms"
-      }
-     ],
-     "license": "public",
-     "retrieved": "2026-12-20T17:55",
-     "vintage": null
-    },
-    {
-     "table": "storage_buildout_monthly",
-     "publishers": [
-      {
-       "publisher": "EIA",
-       "verdict": "may be public",
-       "read": "2026-10-12",
-       "terms": "https://www.eia.gov/about/copyrights_reuse.php"
-      }
-     ],
-     "license": "public",
-     "retrieved": "2026-12-04T15:12",
-     "vintage": null
-    }
-   ],
-   "stands_until": "2027-09-03"
-  },
-  "j44": {
-   "group": "join",
-   "key": 129.981,
-   "unit": "million USD",
-   "tolerance": 0.65,
-   "sources": [
-    {
-     "table": "battery_stack_monthly",
-     "publishers": [
-      {
-       "publisher": "CAISO",
-       "verdict": "may be public",
-       "read": "2026-10-12",
-       "terms": "https://www.caiso.com/privacy-terms-of-use"
-      },
-      {
-       "publisher": "ERCOT",
-       "verdict": "may be public",
-       "read": "2026-10-12",
-       "terms": "https://www.ercot.com/help/terms"
-      }
-     ],
-     "license": "public",
-     "retrieved": "2026-12-21T16:03",
-     "vintage": null
-    },
-    {
-     "table": "storage_buildout_monthly",
-     "publishers": [
-      {
-       "publisher": "EIA",
-       "verdict": "may be public",
-       "read": "2026-10-12",
-       "terms": "https://www.eia.gov/about/copyrights_reuse.php"
-      }
-     ],
-     "license": "public",
-     "retrieved": "2026-12-04T15:12",
-     "vintage": null
-    }
-   ],
-   "stands_until": "2028-09-02"
-  },
   "j45": {
    "group": "join",
    "key": 4.87397,
@@ -2952,43 +2872,6 @@
     }
    ],
    "stands_until": "2029-07-26"
-  },
-  "j47": {
-   "group": "join",
-   "key": 69.4163,
-   "unit": "pct",
-   "tolerance": 0.347,
-   "sources": [
-    {
-     "table": "eia_retail_sales_monthly",
-     "publishers": [
-      {
-       "publisher": "EIA",
-       "verdict": "may be public",
-       "read": "2026-10-12",
-       "terms": "https://www.eia.gov/about/copyrights_reuse.php"
-      }
-     ],
-     "license": "public",
-     "retrieved": "2026-11-28T14:54",
-     "vintage": null
-    },
-    {
-     "table": "eia_sector_energy_consumption_monthly",
-     "publishers": [
-      {
-       "publisher": "EIA",
-       "verdict": "may be public",
-       "read": "2026-10-12",
-       "terms": "https://www.eia.gov/about/copyrights_reuse.php"
-      }
-     ],
-     "license": "public",
-     "retrieved": "2026-12-03T15:13",
-     "vintage": null
-    }
-   ],
-   "stands_until": "2028-10-27"
   },
   "j48": {
    "group": "join",
@@ -3297,7 +3180,7 @@
    "group": "revised",
    "key": 6.97582,
    "unit": "pct",
-   "tolerance": 0.0349,
+   "tolerance": 0.05,
    "before_revision": 2.06345,
    "sources": [
     {
@@ -3321,7 +3204,7 @@
    "group": "revised",
    "key": -1.1027,
    "unit": "pct",
-   "tolerance": 0.00551,
+   "tolerance": 0.05,
    "before_revision": -7.40162,
    "sources": [
     {
@@ -3367,10 +3250,10 @@
   },
   "v12": {
    "group": "revised",
-   "key": 27.76,
+   "key": 32.43,
    "unit": "cents/kWh",
-   "tolerance": 0.139,
-   "before_revision": 33.82,
+   "tolerance": 0.162,
+   "before_revision": 33.59,
    "sources": [
     {
      "table": "eia_retail_electricity_prices",
@@ -3387,7 +3270,7 @@
      "vintage": null
     }
    ],
-   "stands_until": "2028-02-24"
+   "stands_until": "2028-04-25"
   },
   "v13": {
    "group": "revised",
@@ -3653,30 +3536,6 @@
    ],
    "stands_until": "2028-07-26"
   },
-  "v24": {
-   "group": "revised",
-   "key": 138.8,
-   "unit": "USD",
-   "tolerance": 0.694,
-   "before_revision": 169.1,
-   "sources": [
-    {
-     "table": "eia_retail_electricity_prices",
-     "publishers": [
-      {
-       "publisher": "EIA",
-       "verdict": "may be public",
-       "read": "2026-10-12",
-       "terms": "https://www.eia.gov/about/copyrights_reuse.php"
-      }
-     ],
-     "license": "public",
-     "retrieved": "2026-11-25T14:59",
-     "vintage": null
-    }
-   ],
-   "stands_until": "2028-02-24"
-  },
   "v25": {
    "group": "revised",
    "key": 16.7806,
@@ -3703,9 +3562,9 @@
   },
   "v26": {
    "group": "revised",
-   "key": "California",
+   "key": "Connecticut",
    "unit": "name",
-   "before_revision": "Maryland",
+   "before_revision": "California",
    "sources": [
     {
      "table": "eia_retail_electricity_prices",
@@ -3723,30 +3582,6 @@
     }
    ],
    "stands_until": "2029-01-23"
-  },
-  "v27": {
-   "group": "revised",
-   "key": 1.61395,
-   "unit": "ratio",
-   "tolerance": 0.00807,
-   "before_revision": 1.92707,
-   "sources": [
-    {
-     "table": "eia_retail_electricity_prices",
-     "publishers": [
-      {
-       "publisher": "EIA",
-       "verdict": "may be public",
-       "read": "2026-10-12",
-       "terms": "https://www.eia.gov/about/copyrights_reuse.php"
-      }
-     ],
-     "license": "public",
-     "retrieved": "2026-11-25T14:59",
-     "vintage": null
-    }
-   ],
-   "stands_until": "2028-02-24"
   },
   "v28": {
    "group": "revised",
