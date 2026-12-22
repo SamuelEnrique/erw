@@ -1188,7 +1188,7 @@ Figures: The open pages are those of the menu less those the launch audit of 22 
 - Types and lint over every page of `site/app/design`: `tsc` and `eslint`, no error.
 - Hallmark's static lint, on the home and Thesis Builder pages only: its gate on focus rings is waived by the brand, which draws the ring for the whole site (`site/app/tokens.css`).
 - Each film's last frame against its page after the same ten seconds: `docs/state/c985/tools/last_frame.mjs`. It found nothing wrong but one film,
-  Generators B, which stopped a month before its answer; the recorder is mended and that film made again. Home A never stands still, so there only the dots differ. Two more films, stor-a and big-a, differ from their page by 0.178 percent of the pixels, a little over the tool's limit of 0.15; read by eye they are the same picture, and the cause was not looked for.
+  Generators B, which stopped a month before its answer; the recorder is mended and that film made again. Home A never stands still, so there only the dots differ. All 134 films were laid against their pages once more on 22 December, 20:37 to 20:53 UTC, on a fresh stylesheet: every one agrees but Home A, for the reason just given.
 - On a phone the small state tiles of state-b, sales-b and stpol-a are 30 by 32 px; a State list beside them does the same job.
 
 - Not checked: a real phone, a screen reader, a production build (this laptop cannot make one).
@@ -1204,3 +1204,5 @@ Figures: The open pages are those of the menu less those the launch audit of 22 
 4. **The line on who ERW is for** differs on each. It can be moved from one direction to another.
 5. **Storage on Grid A** has a row and the character's line ("A battery is not a power plant"). It is there because leaving it out unsaid is what makes the
    totals look wrong. The same question as 3.
+6. **The in-review page's words.** Both directions open with "This page is not open yet."; today it says "In review". It is still one heading for every closed address, as you ruled on 4 December.
+7. **The one-event direction is drawn for Winter Storm Elliott,** and the tour's for stop 8. The other events and stops would take the same form, each with its own figures; they are not drawn.
