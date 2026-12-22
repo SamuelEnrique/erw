@@ -26,5 +26,10 @@ class Bw13(unittest.TestCase):
         self.assertIn("scenario A&apos;s debt, {plain(a.share)} percent of the cost at {plain(a.rate)} percent over {plain(debtYears(a))} years", src("cost-of-power", "battery", "Scenarios.tsx"))
 
 
+class Bw17(unittest.TestCase):
+    def test_asks_note_says_what_an_answer_can_reach(self):
+        self.assertIn("the daily, monthly and yearly tables go further back", src("ask", "page.tsx"))
+
+
 if __name__ == "__main__":
     unittest.main()
