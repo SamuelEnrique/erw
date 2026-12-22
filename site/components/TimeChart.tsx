@@ -14,6 +14,7 @@
 // Session 161: x "hour_of_day" is the one axis that is not time: the 24 local hours of a day, 0 to 23.
 // What the canvas had and this does not: the range slider and the PNG download; the table stands in for both.
 import { useEffect, useMemo, useRef, useState } from "react";
+import { niceStep, stackLayers } from "@/lib/stacking";
 
 export type TimeSeries = {
   name: string;
@@ -55,8 +56,7 @@ const TICK: Record<string, (t: number, span: number) => string> = {
 
 const num = (v: number) => (Math.abs(v) >= 100 ? Math.round(v).toLocaleString("en-US") : Number(v.toFixed(2)).toLocaleString("en-US", { maximumFractionDigits: 2 }));
 const axisNum = (v: number) => (Math.abs(v) >= 1e6 ? `${+(v / 1e6).toFixed(2)}M` : Math.abs(v) >= 1e4 ? `${+(v / 1e3).toFixed(1)}k` : num(v));
-const STEPS = [0.01, 0.02, 0.05, 0.1, 0.2, 0.25, 0.5, 1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000, 2000, 2500, 5000, 10000, 20000, 25000, 50000, 100000, 200000, 500000, 1e6, 2e6, 5e6, 1e7];
-const nice = (span: number) => STEPS.find((s) => span / s <= 5) ?? 2e7;
+const nice = niceStep;
 /** A series' color as a token: a CSS variable as given, or the token's name ("accent" is var(--color-accent), "series-3" is var(--chart-series-3)). */
 export const tokenColor = (c: string) => (c.startsWith("var(") ? c : c.startsWith("series-") ? `var(--chart-${c})` : `var(--color-${c})`);
 
@@ -141,22 +141,16 @@ export function TimeChart({ series, unit, ariaLabel, height = 260, stack = false
     const xs = [...new Set(series.flatMap((s) => s.points.map((p) => p[0])))].sort((a, b) => a - b);
     const at = series.map((s) => new Map<number, number | null>(s.points.map((p) => [p[0], p[1]])));
     let stacked: (number | null)[][] | null = null;
-    if (stack) {
-      const up = new Array<number>(xs.length).fill(0), down = new Array<number>(xs.length).fill(0);
-      stacked = series.map((_, k) => xs.map((t, i) => {
-        const v = at[k].get(t);
-        if (v === null || v === undefined) return null;
-        if (v >= 0) { up[i] += v; return up[i]; }
-        down[i] += v; return down[i];
-      }));
-    }
+    // what stands above and below zero before a layer is added: a layer is drawn from there, never from the layer named before it
+    let above: number[][] = [], under: number[][] = [];
+    if (stack) ({ stacked, above, under } = stackLayers(at.map((m) => xs.map((t) => m.get(t) ?? null))));
     const vals = (k: number): (number | null)[] => (stacked ? stacked[k] : xs.map((t) => at[k].get(t) ?? null));
     const left = series.flatMap((s, k) => (s.y2 && has2 ? [] : vals(k))).filter((v): v is number => v !== null);
     const right = series.flatMap((s, k) => (s.y2 && has2 ? vals(k) : [])).filter((v): v is number => v !== null);
-    return { xs, at, stacked, b1: bounds(left, stack), b2: bounds(right, false) };
+    return { xs, at, stacked, above, under, b1: bounds(left, stack), b2: bounds(right, false) };
   }, [series, stack, has2]);
 
-  const { xs, at, stacked, b1, b2 } = model;
+  const { xs, at, stacked, above, under, b1, b2 } = model;
   const t0 = hod ? 0 : xs[0] ?? 0, t1 = hod ? 23 : xs[xs.length - 1] ?? 1;
   const px = (t: number) => L + ((t - t0) / (t1 - t0 || 1)) * (plotR - L);
   const py = (v: number, b: Bounds) => TOP + ((b.hi - v) / (b.hi - b.lo || 1)) * (height - TOP - BOT);
@@ -179,19 +173,21 @@ export function TimeChart({ series, unit, ariaLabel, height = 260, stack = false
     }
     let area = "";
     if (stacked) {
-      const below = k === 0 ? null : stacked[k - 1];
       const held = xs.map((_, i) => (stacked[k][i] === null ? -1 : i)).filter((i) => i >= 0);
       if (held.length) {
-        const top = (i: number) => `${px(xs[i]).toFixed(1)},${py(stacked[k][i]!, b).toFixed(1)}`;
-        const base = (i: number) => `${px(xs[i]).toFixed(1)},${py(below && below[i] !== null ? below[i]! : 0, b).toFixed(1)}`;
-        area = `M${base(held[0])} ` + held.map((i) => `L${top(i)}`).join(" ") + " " + [...held].reverse().map((i) => `L${base(i)}`).join(" ") + " Z";
+        // a layer that changes sign (batteries charging) is two areas, one above zero and one below: one area crossed the
+        // whole stack at every change
+        const neg = (i: number) => (at[k].get(xs[i]) ?? 0) < 0;
+        const at2 = (i: number, v: number) => `${px(xs[i]).toFixed(1)},${py(v, b).toFixed(1)}`;
+        const part = (from: number[], mine: (i: number) => boolean) => `M${at2(held[0], from[held[0]])} ` + held.map((i) => `L${at2(i, mine(i) ? stacked[k][i]! : from[i])}`).join(" ") + " " + [...held].reverse().map((i) => `L${at2(i, from[i])}`).join(" ") + " Z";
+        area = [held.some((i) => !neg(i)) ? part(above[k], (i) => !neg(i)) : "", held.some(neg) ? part(under[k], neg) : ""].filter(Boolean).join(" ");
       }
     }
     const lastHeld = [...pts].reverse().find((p) => p[1] !== null);
     let endY: number | null = lastHeld ? py(lastHeld[1]!, b) : null;
     if (stacked && lastHeld && endY !== null) {
       const i = xs.indexOf(lastHeld[0]);
-      const bl = k === 0 ? 0 : stacked[k - 1][i] ?? 0;
+      const bl = ((at[k].get(lastHeld[0]) ?? 0) < 0 ? under : above)[k][i];
       endY = (endY + py(bl, b)) / 2;   // the name at the middle of the band's right edge
     }
     return { s, d: segs.join(" "), area, endY, color: tokenColor(s.color) };
