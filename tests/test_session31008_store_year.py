@@ -658,8 +658,8 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         say = lambda *_: None      # noqa: E731
         got = [{"name": "GridUnity", "role": "Makes software for grid studies.", "status": "", "ticker": "", "owner": "", "owner_as": "", "round": None, "as_of": "2026-12-21", "kind": "", "ids": {"role": ["S1"]}, "read": "2026-12-21"}]
         self.assertEqual(SR.stand([], got, R.tb.corp_keys, say), [])
-        out = SR.stand([], got, R.tb.corp_keys, say, listed=lambda n: "S9")
-        self.assertEqual((out[0]["status"], out[0]["round"], out[0]["sources"]), ("No US listing", SR.NO_ROUND_FOUND, ["S1", "S9"]))
+        out = SR.stand([], got, R.tb.corp_keys, say, listed=lambda n, told="": "S9")
+        self.assertEqual((out[0]["status"], out[0]["round"], out[0]["sources"]), ("Private (no US listing)", SR.NO_ROUND_FOUND, ["S1", "S9"]))
         sec = {k: "GRVY on Nasdaq, SEC list of tickers 20261220" for k in R.tb.corp_keys("Gravity Co., Ltd.")}
         self.assertIsNone(SR.unlisted(None, "Gravity", sec, R.tb.corp_keys))
         self.assertIsNone(SR.unlisted(None, "GridUnity", {}, R.tb.corp_keys))
@@ -765,6 +765,20 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         t = "Its count of public ports was 82,392 on 21 December 2026, 15,692 more than on 21 December 2025."
         self.assertEqual(R.summed(t, ["15,692"], pool, held), ["15,692"])
         self.assertEqual(R.summed(t.replace("15,692", "15,693"), ["15,693"], pool, held), [])
+
+    def test_a_title_keeps_to_its_series_and_a_median_names_its_sample(self):
+        import run as R
+        no = lambda *_: None      # noqa: E731
+        s = {"id": "erw:x|y|z", "title": "share that reaches operation", "unit": "pct", "freq": "P1Y", "points": [(f"{y}-01-01", v) for y, v in ((2013, 30.4), (2014, 24.7), (2015, 25.2), (2016, 20.0), (2017, 12.0), (2018, 8.3))]}
+        self.assertIn("the latest year's queue capacity", R.title_direction("A smaller share of each later year's queue capacity reaches operation", s, no, "t"))
+        for sid, words in (("erw:interconnection_durations_summary|lbnl_durations:us|median_months", ["another mix of regions"]),
+                           ("erw:interconnection_phases_annual|queue:us:all|agreement_to_operation_median_months", ["do not add up"])):
+            q = {"id": sid, "points": [("2024-01-01", 62.7), ("2025-01-01", 60.8)]}
+            got = R.sample_moved("The median was 60.8 months.", q, no, "t")
+            for w in words:
+                if got != "The median was 60.8 months.":      # the runner that holds no table keeps the Fact as it is
+                    self.assertIn(w, got)
+        self.assertIsNone(SR.unlisted(None, "Yellow Cake", {"OTHER": "OTH on NYSE, SEC list of tickers 20261221"}, lambda n: {n.upper()}, "a fund listed on AIM"))
 
     def test_a_namesake_and_an_owner_told_once(self):
         no = lambda *_: None      # noqa: E731

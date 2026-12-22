@@ -3753,6 +3753,7 @@ def relative_span(text, s, log=None, where=""):
 
 
 _UP = re.compile(r"\b(?:ris(?:e|es|ing)|rose|grow(?:s|ing|n)?|grew|climb(?:s|ing|ed)?|increas(?:e|es|ing|ed)|up\b|edg(?:e|es|ing) up|tick(?:s|ing)? up|gain(?:s|ing|ed)?|expand(?:s|ing|ed)?|surg(?:e|es|ing|ed)|jump(?:s|ing|ed)?|recover(?:s|ing|ed)?)", re.I)
+_PUT_DOWN = re.compile(r"\bputs?\b(?:(?! but | while |[;,]).)*?\bdown to\b")      # a cause, not a fall
 _DOWN = re.compile(r"\b(?:fall(?:s|ing)?|fell|declin(?:e|es|ing|ed)|drop(?:s|ping|ped)?|shrink(?:s|ing)?|shrank|down\b|slid(?:e|es|ing)?|eas(?:e|es|ing|ed)|contract(?:s|ing|ed)?|los(?:e|es|ing)|lost)", re.I)
 
 
@@ -3817,6 +3818,40 @@ def says_open(text, s, log, where):
     add = f"Another {left:.1f}% of the {last} MW had neither withdrawn nor begun operating by then, so the share can still rise."
     log(f"    {where}: {add}")
     return text.rstrip() + " " + add
+
+
+def sample_moved(text, s, log, where):
+    """Chain 975 (both readers of time to connect try 6: "eased" and "fell" over medians whose projects came from other regions a year
+    before; and 44.8 + 30.8 months beside a whole of 60.8): a median of Berkeley Lab's projects says when the regions behind its last
+    two years differ by ten points or more in any one, and that the steps' medians, of different projects, do not add up. No region
+    is named and no figure given: most are grids held for a license."""
+    sid = str(s.get("id"))
+    whole = re.search(r"interconnection_durations_summary\|lbnl_durations:us\|median_months$", sid)
+    step = re.search(r"interconnection_phases_annual\|queue:us:all\|(request_to_agreement|agreement_to_operation)_median_months$", sid)
+    if not text or not (whole or step) or len(s.get("points") or []) < 2:
+        return text
+    try:
+        years = [str(p[0])[:4] for p in s["points"][-2:]]
+        d = sr.table_now("interconnection_durations_summary" if whole else "interconnection_phases_annual")
+        if whole:
+            d = d[(d["variable"] == "projects") & (d["entity"] != "lbnl_durations:us")]
+            key = d["entity"].astype(str)
+        else:
+            d = d[(d["entity"] == "queue:us:all") & d["variable"].astype(str).str.startswith(step.group(1) + "_projects_")]
+            key = d["variable"].astype(str)
+        n = [{k: float(v) for k, y, v in zip(key, d["ts_utc"].astype(str).str[:4], d["value"]) if y == year} for year in years]
+        gap = max(abs(100 * n[1].get(k, 0) / sum(n[1].values()) - 100 * n[0].get(k, 0) / sum(n[0].values())) for k in {*n[0], *n[1]})
+    except Exception as exc:      # a table not at hand: the Fact stands as it is
+        log(f"    {where}: the regions behind the median were not read ({type(exc).__name__})")
+        return text
+    add = []
+    if gap >= 10 and not re.search(r"\b(?:sample|mix)\b", text):
+        add.append(f"The projects counted for {years[1]} came from another mix of regions than those of {years[0]}, so part of the change may be the sample's.")
+    if step and step.group(1) == "agreement_to_operation" and "add up" not in text:
+        add.append("The medians of the two steps are of different projects, so they do not add up to the whole wait.")
+    if add:
+        log(f"    {where}: the regions behind its last two years differ by up to {gap:.0f} points; {len(add)} sentence(s) say what the median is")
+    return " ".join([text.rstrip(), *add])
 
 
 def title_says_open(title, fact, told_before, log, where):
@@ -4153,6 +4188,9 @@ def year_so_far(title, fact, s, log, where):
             return title, fact
         fact = f"{fact.rstrip()} In {n_} of the {m} months from {span} {y} it stood {way} than in the same month of {y - 1}."
         log(f"    {where}: the latest month and most of the year so far run opposite ways; the months are counted, their shares not averaged")
+        said_ = _PUT_DOWN.sub("names", title)
+        if not (_UP.search(said_) or _DOWN.search(said_) or re.search(r"\b(?:higher|lower|larger|smaller|more|less|fewer) (?:\w+ ){0,3}than\b", title)):
+            return title, fact      # (curtailment try 6: "puts nearly all ... down to local congestion, though lower in 6 of ...": a level, no direction to turn)
         return f"{title.rstrip('.')}, though {way} in {n_} of the year's {m} months", fact
     if not re.search(r"\bJanuary to\b", fact):
         fact = fact.rstrip() + f" Over {span} {y} it was {abs(year) * 100:,.0f}% {way} than in the same months of {y - 1}."
@@ -4202,7 +4240,7 @@ def title_direction(title, s, log=None, where=""):
             prev = (max if falls else min)(there, key=lambda p: float(p[1]))
     d = float(last[1]) - float(prev[1])
     # (curtailment try 6: "puts nearly all its curtailed solar down to local congestion" read as a fall)
-    plain_ = re.sub(r"\bputs?\b(?:(?! but | while |[;,]).)*?\bdown to\b", "names", title)
+    plain_ = _PUT_DOWN.sub("names", title)
     up, down = bool(_UP.search(plain_)), bool(_DOWN.search(plain_))
     flat = abs(d) <= 1e-9 * max(1.0, abs(float(prev[1])))
     # chain 825 (both verdicts on run 1a6cba): "Uprates have added to the licensed capacity" over the fleet's capacity
@@ -4275,6 +4313,16 @@ def title_direction(title, s, log=None, where=""):
             if log:
                 log(f"    {where}: the title says {every.group(0).strip(' ,')!r} and its series moved the other way in a recent year; written: {trimmed!r}")
             title = trimmed
+    # chain 975 (both readers of queue try 6: "A smaller share of each later year's queue capacity reaches operation" over a share that
+    # rose in five of the ten years drawn): "each later year's" is kept only over a series that never moved the other way
+    later_ = re.search(r"\b(?:each|every) later year(?:'s)?\b", title)
+    if later_:
+        v_ = [float(p[1]) for p in pts]
+        if any(b > a for a, b in zip(v_, v_[1:])) and any(b < a for a, b in zip(v_, v_[1:])):
+            new_ = title[:later_.start()] + ("the latest year's" if later_.group(0).endswith("'s") else "the latest year") + title[later_.end():]
+            if log:
+                log(f"    {where}: the title says {later_.group(0)!r} and its series moved both ways; written: {new_!r}")
+            title = new_
     # chain 905 (both readers of LNG try 1): "rose in September 2026" on a monthly series is read against August
     _mon = str(s.get("freq", "")).lower() in ("p1m", "monthly", "m")
     mom_against = (_mon and len(pts) >= 2 and bool(re.search(r"\bin (?:January|February|March|April|May|June|July|August|September|October|November|December) \d{4}\b", title))
@@ -5243,6 +5291,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             said = window_edge(said, s, log, f"trend {n} fact")
             said = says_gaps(said, s, log, f"trend {n} fact")
             said = says_open(said, s, log, f"trend {n} fact")
+            said = sample_moved(said, s, log, f"trend {n} fact")
             said = says_high(said, s, log, f"trend {n} fact")
             said = low_base(said, s, log, f"trend {n} fact")
             said = same_months(said, s, log, f"trend {n} fact")
@@ -5818,7 +5867,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     for p in [p for p in players if any(set(tb.corp_keys(p["name"])) & set(tb.corp_keys(n_)) for n_ in aside_)]:      # time to connect try 6: Pattern Energy, back from another niche's list
         log(f"    company {p['name']}: left aside for this niche in aside.json; not a row")
         players = [q for q in players if q is not p]
-    players = st_.stand(players, getattr(r, "store_rows", None), tb.corp_keys, log, asked=m2["incumbents"]["players"], said=_SAID_STATUS, listed=lambda n_: st_.unlisted(r, n_, tb.sec_listed(), tb.corp_keys))      # chain 975: a checked cell stands
+    players = st_.stand(players, getattr(r, "store_rows", None), tb.corp_keys, log, asked=m2["incumbents"]["players"], said=_SAID_STATUS, listed=lambda n_, told_="": st_.unlisted(r, n_, tb.sec_listed(), tb.corp_keys, told_))      # chain 975: a checked cell stands
     inc_ids = sorted({i for p in players for i in p["sources"]})
     risks = []
     for x in m2["risks"]["risks"]:

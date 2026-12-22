@@ -518,14 +518,17 @@ def tell_later(trends, later, events, checked_ids, log):
 NO_ROUND_FOUND = "no round found on its own pages"
 
 
-NO_US_LISTING = "No US listing"
+# (all four readers of queue and time to connect try 6: "No US listing" reports a lookup, and the reader wants public or private)
+NO_US_LISTING = "Private (no US listing)"
 
 
-def unlisted(r, name, sec, corp_keys):
+def unlisted(r, name, sec, corp_keys, told=""):
     """Chain 975 (the writers of queue, EV, LNG and wood pellets try 5: GridUnity, Red E Charge, Delfin Midstream and the Fram mills
     without a row, since no page of theirs says public or private): what the SEC's own list of tickers says of such a company, that
     it holds none of its name, and the id of that list's page; None when the list is not at hand or holds the name."""
     if not sec or any(k in sec for k in corp_keys(name)):
+        return None
+    if re.search(r"\b(?:ASX|TSXV?|AIM|LSE|Euronext|Oslo Børs|KOSDAQ|KOSPI|Tokyo Stock|Hong Kong Stock|listed on)\b", told or ""):      # listed abroad: not private
         return None
     day = re.search(r"tickers (\d{4})(\d\d)(\d\d)$", next(iter(sec.values()), ""))
     day = "-".join(day.groups()) if day else ""
@@ -567,7 +570,7 @@ def stand(players, got, corp_keys, log, asked=(), listed=None, said=None):
                 continue
             log(f"    store: {x['name']}: no page states its status, and the list of tickers matched its name alone ({q.get('ticker') or 'no ticker'}); the row is left out")
             continue
-        none_ = listed(x["name"]) if listed and not x["status"] and x["role"] else None
+        none_ = listed(x["name"], f"{x['role']} {x['owner']}") if listed and not x["status"] and x["role"] else None
         if none_:
             q["status"], q["ticker"], q["sources"] = NO_US_LISTING, "", list(dict.fromkeys([*q["sources"], none_]))
         if x["status"] == "Public":
@@ -587,7 +590,7 @@ def stand(players, got, corp_keys, log, asked=(), listed=None, said=None):
         if y is not None:
             kinds.setdefault(y["name"], (n, str(p.get("kind") or "")))
     for x in got:
-        none_ = listed(x["name"]) if listed and x["name"] not in seen and x["role"] and not x["status"] else None
+        none_ = listed(x["name"], f"{x['role']} {x['owner']}") if listed and x["name"] not in seen and x["role"] and not x["status"] else None
         if x["name"] in seen or not (x["role"] and (x["status"] or none_)):
             continue
         log(f"    store: {x['name']}: its row, left out by the assembly's rules for unchecked cells, stands from the store")

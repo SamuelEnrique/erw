@@ -116,7 +116,14 @@
     "why": "the same: a long-distance line"
    }
   ],
-  "ranks": [],
+  "ranks": [
+   {
+    "date": "2026-09",
+    "event": "FERC accepted PJM's plan for a one-time reliability backstop procurement",
+    "rank": 3,
+    "why": "the scope leaves out procurements of capacity to keep supply reliable (both readers of try 6)"
+   }
+  ],
   "neighbors": {
    "names": [
     "AEP Texas",

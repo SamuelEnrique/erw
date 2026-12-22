@@ -2,7 +2,7 @@
 
 **NOT YET. Score 6 out of 10.** Close: the facts hold up well, and no company or capital row states a false round. It is held back by an item the report itself rules out of scope, a leading company left with no status and no money when its own cited page gives both a USD 100 million programme and a federal grant, headline medians a partner will misread, and update sentences that read as machine-made.
 
-How it was checked: web search was refused (the session's allowance was spent). I opened about 60 pages directly: company newsrooms, the Berkeley Lab slides, the Act, PJM, ERCOT, DOE and SEC documents. A newer round announced only in the press could therefore have escaped me; where I say "right" I mean that the cited announcement says it and the company's own news list, where it has one, shows nothing later.
+How it was checked: web search was refused (the session's allowance was spent). I opened some 50 pages directly: company newsrooms, the Berkeley Lab slides, the Act, PJM, ERCOT, DOE and SEC documents. A newer round announced only in the press could therefore have escaped me; where I say "right" I mean that the cited announcement says it and the company's own news list, where it has one, shows nothing later.
 
 ## 1. The bar
 
@@ -44,7 +44,7 @@ How it was checked: web search was refused (the session's allowance was spent). 
 
 8. **Two figures for new requests.** Trend 4 says 549,988 MW; the risk table and Timing say about 600 GW. The explanation (about 50 GW of storage in hybrid plants, estimated) is only in Timing. Trend 4 also sets its lower figure beside "More than 750 GW ... withdrew", which Berkeley Lab compares with 600. And "edged up" rests on 2.5% in a source that calls its values approximate and the requests "relatively stable". Fault: writer; checks. Should be mended.
 
-9. **Capital's opening sentence is hard to read.** "Leaving aside the companies that build the grid's own lines and not a plant's connection (Grid United and AEP Texas), the largest equity round below with its amount stated is LineVision's". Those two are federal loans, not equity, so they needed no setting aside. The last two rows are out of date order. Nothing totals or characterizes the year's venture money. Fault: writer. Minor.
+9. **Capital's opening sentence is hard to read.** "Leaving aside the companies that build the grid's own lines and not a plant's connection (Grid United and AEP Texas), the largest equity round below with its amount stated is LineVision's". Those two are federal loans, not equity, so they needed no setting aside. The last row is out of date order. Nothing totals or characterizes the year's venture money. Fault: writer. Minor.
 
 10. **A shared owner is not noticed.** LineVision's lead, Centaurus Capital, was founded by John Arnold, who is quoted in the release the report cites; he is also co-founder and chairman of Grid United, as the report says. An investor would want the link stated. Fault: writer. Minor.
 
@@ -57,8 +57,8 @@ How it was checked: web search was refused (the session's allowance was spent). 
 Companies:
 - PJM: right (nonprofit by its own fact sheet; a limited liability company owned by its members).
 - MISO: could not verify at its own site (paused, not requested); nonprofit agrees with what I know.
-- SPP: right on what I know; page not opened.
-- ERCOT: right on what I know; page not opened.
+- SPP: right (its own page calls it a nonprofit corporation).
+- ERCOT: right (its market monitor calls it a non-profit corporation).
 - California ISO: right on what I know; Cluster 16 dates confirmed on its notice.
 - Tapestry: right (part of X, Google).
 - GridUnity: incomplete: "No US listing" is not a status, and the USD 100 million programme and USD 45 million federal match are left out.
@@ -71,7 +71,7 @@ Companies:
 - PowerGEM: right (14 May 2026, General Atlantic's BeyondNetZero joins TA).
 - Electric Power Engineers: right (Berkshire Partners, 7 January 2025; management invested; Lime Rock has exited).
 - GridStrong: right (USD 10 million seed, 17 September 2025, Congruent led).
-- Siemens AG: right on what I know. GE Vernova: right on what I know (listed in New York; exchange not stated).
+- Siemens AG: right (traded on Xetra). GE Vernova: right (NYSE: GEV; the row leaves out the exchange).
 - LineVision: right (Series D, up to USD 37.5 million, 17 September 2026).
 - Heimdall Power: right (USD 25 million Series B, July 2024; nothing later on its news page).
 - Smart Wires: right (USD 65 million, 29 January 2025).
@@ -82,7 +82,7 @@ Companies:
 - Grid Growth: right (FirstEnergy Transmission and Transource; awards of 12 February 2026), but marginal to the niche.
 
 Capital:
-- Grid United: could not verify the amount myself (page not opened); the source cited is the Department's own.
+- Grid United: right (conditional commitment of up to USD 2.8 billion, the Department's release).
 - LineVision: right. AEP Texas: right. Piq Energy: right. PowerGEM: right. ThinkLabs AI: right. Telos Energy: right.
 
 Missing companies worth a row: CTC Global (the established advanced conductor maker beside TS Conductor) and NewGrid (topology optimization, which the Act names). The niche can be understood without them.
