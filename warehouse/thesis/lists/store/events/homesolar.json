@@ -1529,7 +1529,7 @@
   },
   {
    "date": "2026-06-24",
-   "what": "Sunrun, Tesla and Renew Home agreed on a framework to offer datacenters and utilities more than 16 GW of flexible power from home batteries, thermostats and cars, much of it on devices already in homes.",
+   "what": "Sunrun, Tesla and Renew Home agreed on a framework to offer datacenters and utilities more than 16 GW of flexible power from home batteries and smart thermostats, much of it on devices already in homes.",
    "kind": "agreement with a buyer or a supplier",
    "rank": 1,
    "parties": "Sunrun; Tesla; Renew Home",
@@ -1545,7 +1545,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar_v1",
+      "by": "second reader, homesolar_v3",
       "day": "2026-12-22"
      }
     }
@@ -1557,7 +1557,7 @@
    "read": "2026-12-22",
    "said": "The nation's largest developers and operators of home battery storage, smart thermostats, and vehicle-to-grid systems can orchestrate more than 16 GW of home energy resources to help meet surging electricity demand from data centers and AI growth ... SAN FRANCISCO, June 24, 2026 ... to hyperscalers and utilities. The agreement establishes a framework for three of the largest players in home energy to aggregate millions of existing demand side and energy exporting devices in states across the country",
    "checked": {
-    "by": "second reader, homesolar_v1",
+    "by": "second reader, homesolar_v3",
     "day": "2026-12-22"
    },
    "state": {
@@ -1571,7 +1571,7 @@
     "publisher": "Sunrun",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v2",
+     "by": "second reader, homesolar_v3",
      "day": "2026-12-22"
     }
    }

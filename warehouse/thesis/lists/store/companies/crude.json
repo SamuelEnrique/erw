@@ -437,19 +437,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Holds 41% of LOOP LLC, which includes the Louisiana Offshore Oil Port, a deepwater port built to unload crude, with its storage.",
+    "value": "Pipeline and terminal owner that held 41% of LOOP LLC on 30 September 2026; its crude oil pipelines carried 3,897 thousand barrels a day in the third quarter of 2026.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1552000/000155200026000009/mplx-20251231.htm"
+     "https://www.sec.gov/Archives/edgar/data/1552000/000155200026000047/mplx-20260930.htm"
     ],
-    "said": "LOOP LLC(3) 48\" 48 41% ... LOOP LLC also includes the Louisiana Offshore Oil Port, a deepwater offloading crude oil port, as well as temporary crude oil storage.",
-    "publisher": "MPLX (10-K)",
-    "read": "2026-12-21",
+    "said": "Ownership as of Carrying value at September 30, September 30, December 31, (In millions, except ownership percentages) VIE 2026 2026 2025 Crude Oil and Products Logistics ... LOOP LLC 41% 309 313 ... Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 Crude Oil and Products Logistics Pipeline throughput (mbpd) Crude oil pipelines 3,897 3,867 3,805 3,929",
+    "publisher": "MPLX (SEC filing)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude 1",
-     "day": "2026-12-21"
+     "by": "second reader, crude_v9",
+     "day": "2026-12-22"
     },
-    "as_of": "2025-12-31",
-    "part": "Deepwater ports"
+    "as_of": "2026-09-30"
    }
   },
   {

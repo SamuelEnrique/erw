@@ -1823,12 +1823,13 @@ def lead_of_rows(rounds, log):
     not_yet = re.compile(r"\b(?:letters? of (?:interest|intent)|no loan signed|conditional|proposed|potential|not closed|offer to|terms not settled|not settled|waiting on|announced national)\b", re.I)
     waits = [x for x in dated if not_yet.search(str(x["kind"]))]
     dated = [x for x in dated if x not in waits]
+    private_payer = re.compile(r"\b(?:CAISO|ERCOT|Independent System Operator)\b")      # curtailment try 4: a grid operator's guarantee is no public money
     payer = re.compile(r"\b(?:loan guarantees?|grants?|awards?|cost-shared?|JBIC|Japan Bank for International Cooperation|DOE|US ?DA|Department of|federal|government|Export-Import Bank)\b")
     # chain 975 (biodiesel try 2: an equity round led as the largest public award, for a ministry among its seven investors; LNG
     # try 3: notes sold by private placement led as the largest private round): shares are private money, paper is not a round
     paper = re.compile(r"\b(?:notes?|bonds?|loans?|facility|debt)\b", re.I)
     shares_ = lambda x: re.search(r"\bseries [a-h]\b|\bseed\b|\bequity (?:round|investment|financing|commitments?|and (?:a )?(?:credit|loan|debt))|\bgrowth investment\b|^investment\b", str(x["kind"]), re.I) is not None      # noqa: E731
-    public = [x for x in dated if not re.search(r"\b(?:amended|reduced|cut)\b", str(x["kind"]), re.I) and not shares_(x) and payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}")]
+    public = [x for x in dated if not re.search(r"\b(?:amended|reduced|cut)\b", str(x["kind"]), re.I) and not shares_(x) and not private_payer.search(str(x["investors"])) and payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}")]
     replaced = re.compile(r"\b(?:refinanc\w*|amend\w*|redemption|redeem\w*|repurchase|repay\w*)\b", re.I)
     private = [x for x in dated if x not in public and not replaced.search(str(x["kind"])) and (shares_(x) or not paper.search(str(x["kind"])) and (tb.VENTURE.search(str(x["kind"])) or re.search(r"\b(?:private placement|equity (?:round|investment|and (?:a )?(?:credit|loan|debt))|growth investment)\b", str(x["kind"]), re.I)))]
     # money that replaces money, or a price paid later, leads nothing (RNG rehearsal: Aemetis Biogas' amended units)

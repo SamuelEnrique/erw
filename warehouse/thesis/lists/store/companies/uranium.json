@@ -1494,18 +1494,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Australian company that invented the SILEX laser enrichment process, owns 51% of Global Laser Enrichment, which holds the only licence to use it for uranium, and is due a royalty of 7% to 12% of GLE's enrichment revenue.",
+    "value": "Licenses its SILEX laser enrichment process for uranium to Global Laser Enrichment (GLE) alone, and owns 51% of it. GLE owes it a royalty of at least 7% of enrichment revenue and USD 20 million in milestone payments: USD 5 million was received in December 2025, and USD 15 million remains, due when engineering and construction of the planned Paducah plant begin (USD 5 million) and when it operates (USD 10 million).",
     "pages": [
-     "https://clients3.weblink.com.au/pdf/SLX/03149163.pdf"
+     "https://www.silex.com.au/silex-technology/global-laser-enrichment/"
     ],
-    "said": "51% owned US-based exclusive licensee, Global Laser Enrichment LLC (GLE) ... Perpetual SILEX royalty: 7% to 12% on GLE's",
+    "said": "Global Laser Enrichment (GLE) is jointly owned by Silex Systems Limited (51%) and Cameco Corporation (49%) ... GLE is the exclusive licensee of the SILEX technology for uranium enrichment ... Perpetual royalty of a minimum of 7%: payable to Silex on GLE’s enrichment (SWU1) revenues ... TRL-6 achievement triggered a US$5m Milestone Payment from GLE to Silex, which was received in December 2025. The Licence Agreement provides for a further US$15m in Milestone Payments. ... The Licence Agreement includes US$20 million in payments to Silex triggered by commercial development milestones: ... Commencement of PLEF Engineering Procurement and Construction (EPC): US$5 million PLEF commercial operations: US$10 million",
     "publisher": "Silex Systems",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v4",
+     "by": "second reader, uranium_v9",
      "day": "2026-12-22"
     },
-    "as_of": "2026-10-16"
+    "as_of": "2026-12-22"
    }
   },
   {

@@ -1010,7 +1010,7 @@
   },
   {
    "date": "2026-09-30",
-   "what": "The National Highway Traffic Safety Administration published a final rule recalibrating the fuel economy standards for cars and light trucks of model years 2022 to 2031.",
+   "what": "The National Highway Traffic Safety Administration published its final rule recalibrating the fuel economy standards for cars and light trucks of model years 2022 to 2031, in force from 30 November 2026.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "rank": 3,
    "parties": "National Highway Traffic Safety Administration",
@@ -1020,26 +1020,26 @@
      "title": "The Safer Affordable Fuel-Efficient (SAFE) Vehicles Rule III for Model Years 2022 to 2031 Passenger Cars and Light Trucks",
      "page_age": "",
      "passages": [
-      "The Safer Affordable Fuel-Efficient (SAFE) Vehicles Rule III for Model Years 2022 to 2031 Passenger Cars and Light Trucks AGENCY: National Highway Traffic Safety Administration (NHTSA). ACTION: Final rule. ... is substantially recalibrating the Corporate Average Fuel Economy (CAFE) program"
+      "Wednesday, September 30, 2026 ... The Safer Affordable Fuel-Efficient (SAFE) Vehicles Rule III for Model Years 2022 to 2031 Passenger Cars and Light Trucks AGENCY: National Highway Traffic Safety Administration (NHTSA). ACTION: Final rule. ... is substantially recalibrating the Corporate Average Fuel Economy (CAFE) program ... This rule is effective November 30, 2026."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, ev_events",
-      "day": "2026-12-21"
+      "by": "second reader, ev_v9",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": true,
-   "read": "2026-12-21",
-   "said": "The Safer Affordable Fuel-Efficient (SAFE) Vehicles Rule III for Model Years 2022 to 2031 Passenger Cars and Light Trucks AGENCY: National Highway Traffic Safety Administration (NHTSA). ACTION: Final rule. ... is substantially recalibrating the Corporate Average Fuel Economy (CAFE) program",
+   "read": "2026-12-22",
+   "said": "Wednesday, September 30, 2026 ... The Safer Affordable Fuel-Efficient (SAFE) Vehicles Rule III for Model Years 2022 to 2031 Passenger Cars and Light Trucks AGENCY: National Highway Traffic Safety Administration (NHTSA). ACTION: Final rule. ... is substantially recalibrating the Corporate Average Fuel Economy (CAFE) program ... This rule is effective November 30, 2026.",
    "checked": {
-    "by": "second reader, ev_events",
-    "day": "2026-12-21"
+    "by": "second reader, ev_v9",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
@@ -1050,10 +1050,10 @@
     ],
     "said": "Friday, October 2, 2026 ... California Attorney General Rob Bonta today led a coalition of 26 states, counties, and cities in filing a lawsuit against the National Highway Traffic Safety Administration (NHTSA) challenging its final rule weakening corporate average fuel economy (CAFE) standards for new passenger cars and light trucks. ... In the lawsuit filed today in the U.S. Court of Appeals for the First Circuit",
     "publisher": "California Department of Justice",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_evmend",
-     "day": "2026-12-21"
+     "by": "second reader, ev_v9",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1564,7 +1564,7 @@
   },
   {
    "date": "2026-06-24",
-   "what": "Terawatt Infrastructure closed a five-year senior secured loan facility of up to USD 300 million to buy and build charging depots for fleets, USD 150 million of it committed and USD 150 million an option for later, led by RBC Capital Markets with SMBC and UBS.",
+   "what": "Terawatt Infrastructure entered into a five-year senior secured loan facility of up to USD 300 million to buy and build charging depots for fleets, USD 150 million of it committed and USD 150 million an option for later, led by RBC Capital Markets with SMBC and UBS.",
    "kind": "private round or project finance",
    "rank": 1,
    "parties": "Terawatt Infrastructure; RBC Capital Markets; SMBC; UBS",
@@ -1574,13 +1574,13 @@
      "title": "Terawatt Infrastructure secures $300M in secured debt financing",
      "page_age": "",
      "passages": [
-      "Up to $300 million five-year senior secured facility, with $150 million committed and $150 million incremental option, provided by a syndicate of top-tier global banks ... to fund acquisition and development of purpose-built AV and EV charging depots across the U.S. ... RBC Capital Markets, LLC served as the sole structuring agent and coordinating lead arranger, with SMBC as coordinating lead arranger, administrative and collateral agent, and UBS Investment Bank as coordinating lead arranger."
+      "Up to $300 million five-year senior secured facility, with $150 million committed and $150 million incremental option, provided by a syndicate of top-tier global banks ... to fund acquisition and development of purpose-built AV and EV charging depots across the U.S. ... SAN FRANCISCO, June 24, 2026 ... has entered into a five-year facility ... RBC Capital Markets, LLC served as the sole structuring agent and coordinating lead arranger, with SMBC as coordinating lead arranger, administrative and collateral agent, and UBS Investment Bank as coordinating lead arranger."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, ev_v4",
+      "by": "second reader, ev_v9",
       "day": "2026-12-22"
      }
     }
@@ -1590,9 +1590,9 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "Up to $300 million five-year senior secured facility, with $150 million committed and $150 million incremental option, provided by a syndicate of top-tier global banks ... to fund acquisition and development of purpose-built AV and EV charging depots across the U.S. ... RBC Capital Markets, LLC served as the sole structuring agent and coordinating lead arranger, with SMBC as coordinating lead arranger, administrative and collateral agent, and UBS Investment Bank as coordinating lead arranger.",
+   "said": "Up to $300 million five-year senior secured facility, with $150 million committed and $150 million incremental option, provided by a syndicate of top-tier global banks ... to fund acquisition and development of purpose-built AV and EV charging depots across the U.S. ... SAN FRANCISCO, June 24, 2026 ... has entered into a five-year facility ... RBC Capital Markets, LLC served as the sole structuring agent and coordinating lead arranger, with SMBC as coordinating lead arranger, administrative and collateral agent, and UBS Investment Bank as coordinating lead arranger.",
    "checked": {
-    "by": "second reader, ev_v4",
+    "by": "second reader, ev_v9",
     "day": "2026-12-22"
    },
    "state": {
@@ -1606,7 +1606,7 @@
     "publisher": "Terawatt Infrastructure",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_v4",
+     "by": "second reader, ev_v9",
      "day": "2026-12-22"
     }
    }
@@ -2309,26 +2309,26 @@
      "title": "L-Charge Raises $10M to Fund New Deployments and Scale",
      "page_age": "",
      "passages": [
-      "L-Charge today announced the close of a $10 million funding round, led by Ultra Capital, with co-investment from Founder Dmitry Lashin, to scale its off-grid EV charging solutions across the United States. ... The new equity capital will be used to"
+      "Redwood City, CA, 19 Jan, 2026 - As commercial fleets accelerate electrification amid growing grid constraints, L-Charge today announced the close of a $10 million funding round, led by Ultra Capital, with co-investment from Founder Dmitry Lashin, to scale its off-grid EV charging solutions across the United States. ... The new equity capital will be used to"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, ev_v2",
-      "day": "2026-12-21"
+      "by": "second reader, ev_v9",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "L-Charge today announced the close of a $10 million funding round, led by Ultra Capital, with co-investment from Founder Dmitry Lashin, to scale its off-grid EV charging solutions across the United States. ... The new equity capital will be used to",
+   "read": "2026-12-22",
+   "said": "Redwood City, CA, 19 Jan, 2026 - As commercial fleets accelerate electrification amid growing grid constraints, L-Charge today announced the close of a $10 million funding round, led by Ultra Capital, with co-investment from Founder Dmitry Lashin, to scale its off-grid EV charging solutions across the United States. ... The new equity capital will be used to",
    "checked": {
-    "by": "second reader, ev_v2",
-    "day": "2026-12-21"
+    "by": "second reader, ev_v9",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
@@ -2339,10 +2339,10 @@
     ],
     "said": "L-Charge today announced that its solutions have delivered more than 10 GWh of energy to fleets and completed over 250,000 charging sessions.",
     "publisher": "L-Charge",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_v2",
-     "day": "2026-12-21"
+     "by": "second reader, ev_v9",
+     "day": "2026-12-22"
     }
    }
   },

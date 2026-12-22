@@ -396,7 +396,10 @@ def figures(key, events, checked_ids, folder=None):
             what = what.rstrip(". ") + f" ({sy.in_words(e['date'])})."
         add = bool(now) and not sy.told(what, now)
         out.append({"text": what + (" " + now if add else ""), "sources": list(dict.fromkeys(list(e["ids"]) + (list((e.get("state") or {}).get("ids") or []) if add else []))), "ev": e})
-    return out
+    # chain 975 (both readers of RNG try 3: EPA's volumes for 2026 and 2027, a key figure under Timing with no day, stood
+    # neither under Policy nor among the year's events): an act of a regulator or a court is told under Policy with its day
+    acts = [x for x in out if sy.is_policy(x["ev"], x["text"])]
+    return [x for x in out if x not in acts] if len(out) - len(acts) >= 3 else out
 
 
 def tell_later(trends, later, events, checked_ids, log):
