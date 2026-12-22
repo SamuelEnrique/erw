@@ -1,0 +1,30 @@
+{
+ "kept": 38,
+ "dropped": [
+  {
+   "id": "c10.role",
+   "claim": "PowerWorld: what it does in the niche: Makes Simulator, a program that solves power flows, and sells it from a public price list (as of 2026-12-22)",
+   "mark": "wrong",
+   "why": "The cited front page shows no public price list: it describes Simulator as a simulation package for high voltage power systems and offers 'Request a Quote'. The list, and the words 'solves fully functional power flows', stand on the pricing page (powerworld.com/download-purchase/how-to-purchase/pricing), which bears the claim out and should be the cited page."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Louisiana's utility commission approved seven gas units of about 5,300 MW and three batteries that Entergy Louisiana will build around its agreement with Meta for a data center in Richland Parish.\" is still open as of 2026-11-02: Before the decision, Entergy gave the seven units as 5,278 MW at about USD 12.9 billion, with start dates in 2030 and 2031.",
+   "mark": "wrong",
+   "why": "The page is older than the event: the quarterly report of 2 November 2026 calls the application 'pending' and expects a decision in December 2026, so it cannot give the state of an approval made on 16 December. Its figures (5,278 MW, about USD 12.9 billion, in service in 2030 and 2031) are quoted correctly; the state today is in Entergy's release of 16 December."
+  },
+  {
+   "id": "e11",
+   "claim": "on 2023-03: What sensors cost on one line: in 2021 PPL put 18 line rating sensors on three 230 kV circuits in Pennsylvania for under USD 1 million in all. Rewiring was put at USD 0.5 million a mile and a second circuit at USD 2 to 3 million a mile, Idaho National Laboratory records.",
+   "mark": "wrong",
+   "why": "The claim opens 'What sensors cost on one line', but the page gives the cost (under USD 1 million in all) for 18 sensors across three circuits and speaks of 'the lines'. The page also labels 2021 an 'approximate study year', and the document shows no date of its own: March 2023 is only in its web address."
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"Fermi America signed the first binding lease at Project Matador, its data center campus in Texas, with TensorWave, an AI cloud provider: 222 MW for 15 years. The company plans about 17 GW of power there, delivered behind the meter on a private grid that it builds and runs on the site.\" was followed on 2026-11-23: On 23 November 2026 Fermi said that a customer's prepayment agreement had been fulfilled and the money paid to it.",
+   "mark": "wrong",
+   "why": "The page says what is quoted, but it is not the state of this event: Fermi's release of 12 November 2026 (SEC filing 0001213900-26-118351, exhibit 99.1) says Fermi and TensorWave 'have terminated' the lease signed in August 2026, and that the prepayment comes from a customer it does not name, which has not yet signed a lease. As written, a reader would take the TensorWave lease as alive and paid for."
+  }
+ ],
+ "pointers": []
+}
