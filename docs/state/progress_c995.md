@@ -66,3 +66,4 @@ session).
 | 14:15 | 36032 | Part A. The LNG report mended once by an agent (196,450 tokens): 37 faults named, 31 mended in full or part |
 | 14:28 | 36033 | Part A. The mended LNG report read alone by two new readers: 7 and 7 (before: 7 and 8) |
 | 14:31 | 36034 | Part A. The mending test written into the page, the evidence file (section 8) and the report; a second pass begun |
+| 14:56 | 36036 | Part D. The launch audit's check of the twenty items added to the strangers' review. Part A: the two second-pass editors still at work |
