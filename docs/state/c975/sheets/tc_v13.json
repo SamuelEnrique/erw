@@ -1,0 +1,31 @@
+{
+ "key": "tc",
+ "niche": "Time to connect new power plants to the grid",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.round",
+   "claim": "GridUnity: its latest funding round is federal matching grant, beside USD 100 million the company says it is investing itself, USD 45 million, 2026-10, from U.S. Department of Energy",
+   "url": "https://www.gridunity.com/resources/gridunity-is-named-clean-energy-company-of-the-year-by-the-alliance-for-climate-transition",
+   "said": "October 13, 2026 ... GridUnity is investing an additional $100 million to accelerate development of the platform, supported by a $45 million matching grant from the U.S. Department of Energy."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"The California ISO closed its window for new requests to connect power plants to its grid, known as Cluster 16. The projects are scored until 13 January 2027 to decide which may go on, and their joint study begins on 14 January 2027.\" was followed on 2026-12-09: The California ISO held an auction for the right to go on to the study in the one zone where the scoring did not settle it: five projects bid, three go on, and the clearing price was USD 10,500 per MW.",
+   "url": "https://www.caiso.com/documents/auction-results.pdf",
+   "said": "Auction Results Cluster Transmission Zone Number of Bids Projects Proceeding Clearing Price 15 None NA NA NA 16 SCE EOP 5 3 $10,500/MW"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-11-16: PJM asked FERC to approve Fast Energization, a new process that would study new power plants and large loads together, once a year, and is meant to be done within a year; today they go through separate ones.",
+   "url": "https://www.pjm.com/-/media/DotCom/committees-groups/workshops/cllsco/2026/20261215/20261215-fast-energization---presentation-synched-to-ferc-filing---informational-only.pdf",
+   "said": "Fast Energization As filed November 16, 2026 Docket No. ER27-531 ... Transmission enhancements are identified through separate processes ... Consolidate generation and merchant transmission interconnection along with long-term firm and Large Load transmission service studies into a singular 12-month process. ... Annual 12-month process that provides developers with an opportunity to quickly assess project viability"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"PJM asked FERC to approve Fast Energization, a new process that would study new power plants and large loads together, once a year, and is meant to be done within a year; today they go through separate ones.\" is still open as of 2026-12-11: The new process cannot start until FERC approves it. On PJM's planned dates it would open in late November 2027, take applications for its first round until August 2028 and finish that round in 2029. The requests in PJM's second cycle would be withdrawn, and their developers could submit them again under the new process.",
+   "url": "https://www.pjm.com/-/media/DotCom/committees-groups/workshops/cllsco/2026/20261215/20261215-fast-energization-stakeholder-faq---informational-only.pdf",
+   "said": "Version: Draft 001, Dec. 11, 2026 ... Fast Energization submission window begins on the next Business Day after the close of Decision Point II of Cycle 01 (expected late November 2027). At that time, Cycle 02 New Service Requests are terminated and withdrawn without prejudice to resubmission ... so a Commission order is needed before that start date ... if events proceed on anticipated timelines, the first Fast Energization Cycle is planned to have a Soft Close in May 2028 and an Application Deadline in August 2028, with the Cycle finishing in 2029."
+  }
+ ]
+}

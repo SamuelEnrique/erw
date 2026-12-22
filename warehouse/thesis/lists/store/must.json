@@ -383,6 +383,10 @@
   {
    "date": "2026-10-15",
    "event": "The California ISO closed its window"
+  },
+  {
+   "date": "2026-12-16",
+   "event": "Enverus, an energy data and"
   }
  ],
  "queue": [
@@ -421,6 +425,14 @@
   {
    "date": "2026-12-10",
    "event": "CAISO posted the result of its Cluster 16"
+  },
+  {
+   "date": "2026-12-03",
+   "event": "The Bipartisan American Affordability"
+  },
+  {
+   "date": "2026-05-21",
+   "event": "FERC denied the complaint of Gaston"
   }
  ],
  "curt": [
