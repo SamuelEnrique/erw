@@ -7,6 +7,23 @@
  "companies": [
   {
    "name": "Enverus",
+   "role": {
+    "value": "Sells energy data and software; its datasets include transmission and interconnection. In December 2026 it took in Grid Strategies, a grid policy consultancy, as part of its power and renewables team.",
+    "url": "https://www.prnewswire.com/news-releases/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software-302969294.html",
+    "said": "Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus ... Enverus' proprietary power, transmission, gas, land, interconnection, and market datasets. Grid Strategies will now be a part of the Power & Renewables team within Enverus.",
+    "publisher": "Enverus",
+    "as_of": "2026-12-16"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.gencap.com/blackstone-announces-agreement-to-acquire-enverus/",
+    "said": "private equity funds affiliated with Blackstone (“Blackstone”) have entered into a definitive agreement to acquire Enverus, a premier data analytics energy intelligence platform, from Hellman & Friedman and Genstar Capital.",
+    "publisher": "Genstar Capital (a seller of Enverus)"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   },
    "owner": {
     "value": "Blackstone, whose private equity funds agreed on 6 August 2025 to buy it from Hellman & Friedman and Genstar Capital",
     "url": "https://www.gencap.com/blackstone-announces-agreement-to-acquire-enverus/",
@@ -294,7 +311,7 @@
   {
    "gap": "",
    "date": "2026-08-04",
-   "what": "RWE gave up three US offshore wind leases, under settlements of 4 August 2026 with the Interior Department. The government was asked to pay USD 1,100,000,000, USD 121,307,692 and USD 4,307,692 for them.",
+   "what": "RWE gave up three US offshore wind leases under settlements of 4 August 2026 with the Interior Department. The government was asked to pay USD 1,100,000,000, USD 121,307,692 and USD 4,307,692 for them.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "parties": "US Department of the Interior; RWE Offshore Wind Holdings; Community Offshore Wind; Canopy Offshore Wind; RWE Offshore US Gulf",
    "law": false,
@@ -373,7 +390,13 @@
     "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20260602-er26-1020-000.pdf",
     "said": "in response to the request for rehearing filed by SunEnergy1, LLC (\"SunEnergy1\") ... the Commission should deny rehearing of its order denying the waiver requested by SE1 Parties. ... Docket No. ER26-1020-001 (May 14, 2026) ... the Commission spoke to this issue in a related complaint, and its analysis there is relevant here. In the Gaston Green Acres Solar proceeding, Gaston Green Acres Solar, LLC (\"Gaston\") and Bethel NC HWY 11 Solar, LLC ... June 2, 2026",
     "publisher": "PJM Interconnection (its answer filed at FERC)"
-   }
+   },
+   "computed": [
+    {
+     "value": "175000",
+     "how": "44.1*1000000/(126+126)"
+    }
+   ]
   },
   {
    "gap": "",
@@ -436,7 +459,29 @@
     "url": "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF",
     "said": "Filed Date - 2026-12-16 ... Excluded Load (321.2 GW, 406 projects)",
     "publisher": "ERCOT, filing with the Public Utility Commission of Texas"
-   }
+   },
+   "computed": [
+    {
+     "value": "344",
+     "how": "51+59+17+9+57+14+1+136"
+    },
+    {
+     "value": "208",
+     "how": "51+59+17+9+57+14+1"
+    },
+    {
+     "value": "24518",
+     "how": "9022+15496"
+    },
+    {
+     "value": "98",
+     "how": "17+9+57+14+1"
+    },
+    {
+     "value": "48258",
+     "how": "6604+3056+31215+6183+1200"
+    }
+   ]
   },
   {
    "gap": "",
@@ -469,14 +514,14 @@
    "rank": 2,
    "url": "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf",
    "title": "Generator Interconnection Costs to the Transmission System in non-ISO Balancing Authorities",
-   "said": "The cost sample analyzed here represents 55% of all recent generators and storage requesting interconnection in 5 BAs (Pacificorp, BPA, Duke Progress/Carolinas/Florida) from 2020 to 2024. ... We rely on mean statistics as they allow for summation of partial data (e.g. POI and Network costs). Most trends presented here also hold when looking at typical (median) projects.",
+   "said": "The cost sample analyzed here represents 55% of all recent generators and storage requesting interconnection in 5 BAs (Pacificorp, BPA, Duke Progress/Carolinas/Florida) from 2020 to 2024. ... We rely on mean statistics ... as they allow for summation of partial data (e.g. POI and Network costs). Most trends presented here also hold when looking at typical (median) projects.",
    "publisher": "Lawrence Berkeley National Laboratory",
    "state": {
     "is": "final",
     "date": "2026-02",
     "what": "Over all requests since 2000 the sample covers 41%, from 18% at Bonneville to 76% at Duke Energy Carolinas.",
     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf",
-    "said": "Aggregate interconnection cost sample has 41% coverage relative to all interconnection requests since 2000, ranging from 18% in BPA to 76% in DEC",
+    "said": "Aggregate interconnection cost sample has 41% coverage relative to all interconnection requests since ... 2000, ranging from 18% in BPA to 76% in DEC",
     "publisher": "Lawrence Berkeley National Laboratory"
    }
   },
