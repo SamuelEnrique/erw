@@ -4931,6 +4931,20 @@ def latest_is(s, word):
     return bool(vals) and vals[-1] == (min if word in ("lowest", "shortest", "least") else max)(vals)
 
 
+def whole_span(text, s):
+    """Chain 975 (both the writer and reader a of geothermal try 4: "the highest of any year from 2013 to 2025", over a chart from 2001
+    whose latest value is the highest of all): the span of a high or a low is the chart's own when it holds over the whole of it."""
+    pts = [p for p in s.get("points") or [] if p[1] is not None]
+    if len(pts) < 3 or str(s.get("freq", "")).upper() != "P1Y":
+        return text
+    first, last = str(pts[0][0])[:4], str(pts[-1][0])[:4]
+
+    def put(m):
+        one = {"highest": max, "largest": max, "most": max, "lowest": min, "smallest": min, "least": min}[m.group(2).lower()](float(p[1]) for p in pts)
+        return f"{m.group(1)}{m.group(2)} of any year from {first} to {last}" if m.group(4) == last and int(m.group(3)) > int(first) and float(pts[-1][1]) == one else m.group(0)
+    return re.sub(r"(\bthe )(highest|largest|most|lowest|smallest|least) of any year from (\d{4}) to (\d{4})\b", put, text or "")
+
+
 def without_far_percent(said):
     """Chain 975 (the writer of geothermal try 4: "USD 17.1 million more than in 2024 ..., though 36% less than in 2008" replaced whole
     by a percent of 16,209): a first sentence that also tells a change from a near year keeps it, and loses only the clause that sets a
@@ -5575,6 +5589,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             # (and geothermal try 4: "3,361 MW more than in 2015, the highest of any year", where the year just told is the highest)
             told_ = re.sub(r"(\bthan (?:in|for) (?:[A-Z][a-z]+ )?(\d{4})), the (highest|lowest|longest|shortest|most|least)\b",
                            lambda m: f"{m.group(1)}, {'and' if latest_is(s, m.group(3)) else 'which was'} the {m.group(3)}", told_)
+            told_ = whole_span(told_, s)
             item["title"] = nearly_all(item["title"], s, log, f"trend {n} title")
             item["title"], told_ = title_says_open(item["title"], told_, [x["fact"]["text"] for x in trends], log, f"trend {n} title")
             item["fact"] = dict(item["fact"], text=told_)

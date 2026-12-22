@@ -977,6 +977,9 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertEqual(R.long_span_lead(said, bids, log, "t"), "Companies paid USD 17.9 million in 2025, USD 17.1 million more than in 2024 and USD 17.8 million more than in 2020. More follows.")
         self.assertIn("in 2025, against 0.1 million USD in 2020.", R.long_span_lead("Companies paid USD 17.9 million in 2025, 36% less than in 2008.", bids, log, "t"))
         self.assertTrue(R.latest_is({"points": [["2024", 1], ["2025", 5]]}, "highest"))
+        years = {"freq": "P1Y", "points": [["2001-01-01", 3], ["2013-01-01", 1], ["2024-01-01", 2], ["2025-01-01", 5]]}
+        self.assertEqual(R.whole_span("5 MW, the highest of any year from 2013 to 2025.", years), "5 MW, the highest of any year from 2001 to 2025.")
+        self.assertEqual(R.whole_span("the lowest of any year from 2013 to 2025", years), "the lowest of any year from 2013 to 2025")
         self.assertFalse(R.latest_is({"points": [["2024", 9], ["2025", 5]]}, "highest"))
         self.assertFalse(R.plant_decision("Energy Department Announces $99 Million for 21 Projects to Advance U.S. Geothermal Energy", R.ev.KINDS[5], [{"name": "Energy Department Partners", "status": "Private"}]))
         got = R.st_.kind_said_once({"kind": "Datacenter operator, buyer of geothermal power", "value": "Buyer: it has partnerships with two developers of geothermal power."})

@@ -243,7 +243,12 @@
   }
  },
  "geo": {
-  "companies": [],
+  "companies": [
+   {
+    "name": "Enel Green Power North America",
+    "why": "sold its US geothermal plants in January 2024 and owns none now (three readers of geothermal tries 3 and 4)"
+   }
+  ],
   "ranks": [
    {
     "date": "2026-09-21",
@@ -274,6 +279,12 @@
     "event": "The Bureau of Land Management's New Mexico",
     "rank": 3,
     "why": "one state's auction, counted in the bureau's running total of the year's geothermal lease sales, which is told"
+   },
+   {
+    "date": "2026-12-15",
+    "event": "Shares of Fervo Energy were sold at USD 12.90",
+    "rank": 3,
+    "why": "an officer's planned sale, which gives a price of the day; no event of the niche"
    }
   ]
  }
