@@ -365,9 +365,9 @@ TITLE_WORDS = {
     ("iso_queue_snapshot_summary", "iso_queue:ercot", "completed_count"): "requests in ERCOT's interconnection queue that reached operation in the year",
     ("iso_queue_snapshot_summary", "iso_queue:ercot", "completed_mw"): "MW of requests in ERCOT's interconnection queue that reached operation in the year",
     ("iso_queue_snapshot_summary", "iso_queue:ercot", "entered_count"): "requests entering ERCOT's interconnection queue in the year",
-    ("afdc_station_counts_annual", "afdc_st:US", "ev_ports_dc_fast"): "public DC fast charging ports in the United States near the end of December",
-    ("afdc_station_counts_annual", "afdc_st:US", "ev_ports_level2"): "public Level 2 charging ports in the United States near the end of December",
-    ("afdc_station_counts_annual", "afdc_st:US", "ev_locations"): "public electric vehicle charging locations in the United States near the end of December",
+    ("afdc_station_counts_annual", "afdc_st:US", "ev_ports_dc_fast"): "DC fast charging ports in the United States, public and private, near the end of December",
+    ("afdc_station_counts_annual", "afdc_st:US", "ev_ports_level2"): "Level 2 charging ports in the United States, public and private, near the end of December",
+    ("afdc_station_counts_annual", "afdc_st:US", "ev_locations"): "electric vehicle charging locations in the United States, public and private, near the end of December",
 }
 # chain 905 (LNG run a50a44: "one US LNG terminal (series code YCAM-Z00)"): EIA's points of exit for LNG, named as EIA's
 # own series names them (the table's header, eia:natural-gas/move/poe2)

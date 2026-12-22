@@ -6416,7 +6416,7 @@ def gone_companies(r, players, rounds, log):
         if p["name"] in gone and tb.corp_keys(p["name"]) & held:
             sid, sent = gone.pop(p["name"])
             e = next((e for e in getattr(r, "year_events", None) or [] if p["name"] in sentences(e["what"])[0] and _GONE.search(sentences(e["what"])[0]) and not re.search(r"\b(?:original|former|old)\b", e["what"])), None)
-            if e is not None and isinstance(p.get("value"), str):
+            if e is not None and isinstance(p.get("value"), str) and not re.search(r"\b(?:Chapter (?:7|11)|bankrupt\w*|liquidat\w*)\b", p["value"]):
                 said_ = sentences(e["what"])[0]
                 p["value"] = f"{p['value'].rstrip()} On {iso_in_words(e['date'])}, {said_[:1].lower() + said_[1:] if re.match(r'(?:The|A|An) ', said_) else said_}"
                 p["sources"] = list(dict.fromkeys(list(p.get("sources") or []) + list(e["ids"])))

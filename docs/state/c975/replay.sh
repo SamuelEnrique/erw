@@ -7,5 +7,6 @@ s=$(ls $d/*_classify-companies-and-events-against-the-scope.json 2>/dev/null | h
 for f in "$d"/*_classify-companies-and-events-against-the-scope.json; do [ -f "$f" ] && mv "$f" "$f.first" && [ -f "$k" ] && cp "$k" "$f"; done
 export THESIS_STORE="$PWD/$(cat $d/root.txt)/warehouse/thesis/lists/store"      # the store its answers were written from: a cell merged since moves the page numbers
 N=$(sed -n "s/^  $1) N=\"\(.*\)\" ;;/\1/p" docs/state/c975/dry.sh)
-$PY warehouse/thesis/standin.py --niche "$N" --geo "United States" --work $d --in-dir $IN --keep > $d.out 2>&1; echo "$1 exit=$? $(tail -1 $d.out | cut -c1-200)"
+$PY warehouse/thesis/standin.py --niche "$N" --geo "United States" --work $d --in-dir $IN --keep > $d.out 2>&1; e=$?; echo "$1 exit=$e $(tail -1 $d.out | cut -c1-200)"
+[ $e = 0 ] || { echo "NOT FINISHED: its report.md is the copy of the try, not a replay"; exit 3; }
 $PY docs/state/c975/refs_same.py runs/c975/dry/$1_t$2/report.md $d/report.md || { echo "PAGE NUMBERS MOVED OR UNREAD: no reader gets this copy"; exit 5; }
