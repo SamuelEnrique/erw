@@ -63,7 +63,44 @@ approved, its own first Fact can take the paragraph's place.
 The series each niche is drawn with was picked by hand from the eighty. The sentences are written by the page from the series' own values, and
 the page says they are not from a report.
 
-## What was checked on all six
+## Research
+
+The audit's complaint: the filter comes before the finding, the finding does not say what changed, and four names stand for one library.
+
+| | A, the answer first | B, where does it end? |
+|---|---|---|
+| Files | `research-a` | `research-b` |
+| It bets on | A reader in a hurry: the sentence, its two figures, its chart, and every other day beside it. No filter: fourteen rows need none | A reader who stays: the first years draw, the reader says where the line ends, the real years answer |
+| The motion | The finding's own chart draws itself (the site's `Stage`, as today) | The hidden years draw to the real figure. Left alone it answers by itself; once a hand is on it, it waits |
+| Who it is for, on the first screen | "For the reporter on deadline and the analyst who has to defend a slide" | "For anyone who talks about energy for a living, and would rather be wrong here than on stage" |
+| Weak at | Quiet: close to today's page, put in order | Only nine of the fourteen findings run over years, and the newest is not the one that opens |
+
+**Recommendation: A for the page, with B's guess offered on the findings that run over years.** A answers in one second; B is what somebody sends to a friend.
+Every sentence, chart and figure is the approved finding's own (`site/data/findings/daily/findings.json`). B's nine questions are new words.
+
+## Ask
+
+The audit's complaint: the sample answer reads like a database log, and nobody can check it in a click.
+
+| | A, twelve rows, one answer | B, how far back can you ask? |
+|---|---|---|
+| Files | `ask-a` | `ask-b` |
+| It bets on | Proof: an answer worked again in front of the reader from the rows it came from | Scope: what there is to ask about, and since when |
+| The motion | Each month's row is read and joins the sum, until it is the figure Ask gave | A year hand moves from 1986 to now, and each subject's bar grows from the first day its table holds |
+| Who it is for, on the first screen | "For people who need one figure on US power or fuel, and will be asked where it came from" | "For anyone with a question about US power or fuel and no afternoon to spend in spreadsheets" |
+| Weak at | Five questions can be shown so, because their answers are twelve rows; most answers are not | It shows no answer |
+
+**Recommendation: A.** It is the same promise as Thesis Builder's C, and the two would read as one house.
+
+| Figure | Source |
+|---|---|
+| The five questions and answers, and the three it turned down | `site/data/grid_ask_examples.json`: answers of a recorded evaluation graded right, word for word; the refusals are shortened to their first sentence or two |
+| The twelve rows of each | `iso_curtailment_monthly`, `carbon_intensity_monthly`. `docs/state/c985/tools/design_ask_data.py` stops if the rows no longer give the stored figure; all five did |
+| How far back each subject goes | `warehouse/metadata/coverage.csv`, first and last time of each table |
+
+No model was called for either. The Ask button is off on both, and says so.
+
+## What was checked on every page
 
 - Stillness with "reduce motion" asked for, a name and a size for every control, one h1, no text under 12 px, no sideways scroll, at 1280 and 390 px:
   `docs/state/c985/tools/still.mjs`, all pass.
