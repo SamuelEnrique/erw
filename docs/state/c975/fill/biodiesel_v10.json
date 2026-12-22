@@ -55,7 +55,7 @@
   {
    "name": "Heartwell Renewables",
    "role": {
-    "value": "Is building a plant at Hastings, Nebraska, to make up to 80 million gallons a year of renewable diesel, which its owner Love's will sell at its own pumps. It was not running on 22 December 2026: Love's still called it under construction, with first output due in the second half of 2026.",
+    "value": "Is building a plant at Hastings, Nebraska, to make up to 80 million gallons a year of renewable diesel, which its owner Love's will sell at its own pumps. On 22 December 2026 Love's still described the plant as under construction, with first output due in the second half of 2026, and had announced no opening.",
     "as_of": "2026-12-22",
     "url": "https://www.loves.com/heartwell-renewables",
     "publisher": "Love's",
@@ -152,7 +152,7 @@
    "said": "Available_RIN Year | Available_Fuel (D Code) | Available_Assignment | Available_Total Generated | Available_Total Retired | Available_Total Locked | Available_Total Unlocked ... 2025 | Biomass-Based Diesel (D4) | Separated | 0 | 5741964150 | 3538063 | 1375381367 ... 2026 | Biomass-Based Diesel (D4) | Assigned | 7649299403 | 5662332 | 7414440 | 439662728",
    "publisher": "EPA",
    "state": {
-    "is": "final",
+    "is": "still open",
     "date": "2026-04-01",
     "what": "EPA requires 9.07 billion of these credits for 2026, so the credits of the first eleven months fall more than a billion short of it. Leftover credits can count too: those of 2025 can meet up to 20 percent of a fuel supplier's requirement for 2026, and expire if they are not used for it.",
     "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-01/html/2026-06275.htm",
@@ -198,7 +198,7 @@
     "date": "2026-10-01",
     "what": "Credits of 2024 could be used only until the deadline for 2025, which was 1 October 2026. Credits of 2025 have taken their place and expire if they are not used for 2026. The deadline for 2026 is 31 March 2027, and EPA's proposal of October 2026 to raise the volumes will move it later.",
     "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-16/html/2026-21155.htm",
-    "said": "the 2025 compliance reporting deadline of October 1, 2026. ... RINs, which can be used to demonstrate compliance for the year in which they are generated and the subsequent compliance year. ... 2025 carryover RINs must be used for compliance in 2026 or they will expire. ... For the 2026 compliance year, the current compliance reporting deadline is March 31, 2027. As a result of this proposed rule, and per the RFS regulations, the 2026 compliance reporting deadline will be extended",
+    "said": "For the 2026 compliance year, the current compliance reporting deadline is March 31, 2027. As a result of this proposed rule, and per the RFS regulations, the 2026 compliance reporting deadline will be extended ... the 2025 compliance reporting deadline of October 1, 2026. ... RINs, which can be used to demonstrate compliance for the year in which they are generated and the subsequent compliance year. ... 2025 carryover RINs must be used for compliance in 2026 or they will expire.",
     "publisher": "EPA"
    },
    "replaces": {
@@ -329,7 +329,7 @@
    "rank": 1,
    "url": "https://www.ers.usda.gov/media/30505/ocs-26l.pdf?v=76541",
    "title": "USDA Oil Crops Outlook, December 2026",
-   "said": "finalized MY 2025/26 at 14.83 billion pounds. ... Biomass-based diesel production in MY 2025/26 reached a record 5.3 billion gallons and utilized nearly 40 billion pounds of feedstocks ... 61 percent in MY 2025/26. ... Marketing year (October-September)",
+   "said": "finalized MY 2025/26 at 14.83 billion pounds. ... Biomass-based diesel production in MY 2025/26 reached a record 5.3 billion gallons and utilized nearly 40 billion pounds of feedstocks ... Marketing year (October-September) ... increased to 61 percent in MY 2025/26.",
    "publisher": "USDA",
    "state": {
     "is": "still open",
@@ -367,7 +367,7 @@
   },
   {
    "gap": "",
-   "date": "2026-12-08",
+   "date": "2026-12",
    "what": "EIA expects US plants to make 0.22 million barrels a day of renewable diesel in 2026 and 0.27 million in 2027, after 0.19 million in 2025. For biodiesel it expects 0.10 million and 0.11 million, after 0.08 million.",
    "kind": "record or published count",
    "parties": "EIA",
@@ -379,7 +379,7 @@
    "publisher": "EIA",
    "state": {
     "is": "still open",
-    "date": "2026-12-08",
+    "date": "2026-12",
     "what": "This is the forecast of December 2026. EIA renews it every month.",
     "url": "https://www.eia.gov/outlooks/steo/tables/pdf/4dtab.pdf",
     "said": "U.S. Energy Information Administration | Short-Term Energy Outlook - December 2026",
@@ -401,7 +401,7 @@
    "state": {
     "is": "still open",
     "date": "2026-10-15",
-    "what": "EPA's own price series measures something else: the average over a week of the trades reported to it, weighted by volume and with outliers left out. Its peak therefore differs, in level and in date, from a price quoted for one day.",
+    "what": "EPA's own price series measures something else: the average over a week of the trades reported to it, weighted by volume and with outliers left out. Its peak can therefore differ, in level and in date, from a price quoted for one day.",
     "url": "https://www.epa.gov/fuels-registration-reporting-and-compliance-help/rin-trades-and-price-information",
     "said": "The RIN Price chart below shows historical, weekly, volume-weighted average RIN price data for separated RINs by transfer date. ... The following price filters are applied to the dataset to remove the outliers ... Last updated on October 15, 2026",
     "publisher": "EPA"
@@ -447,7 +447,7 @@
    "state": {
     "is": "followed",
     "date": "2026-11",
-    "what": "The D4 credits of all fuels together fell to 724,773,492 in November 2026 from 757,877,105 in October.",
+    "what": "The D4 credits earned by all fuels fell to 724,773,492 in November 2026 from 757,877,105 in October.",
     "url": "https://www.epa.gov/system/files/other-files/2026-12/rindata-nov2026.csv",
     "said": "FUEL_CODE | RIN_YEAR | Production Month | RIN_QUANTITY | BATCH_VOLUME ... 4 | 2026 | 10 | 757877105 | 466670328 ... 4 | 2026 | 11 | 724773492 | 446688334",
     "publisher": "EPA"
@@ -498,7 +498,7 @@
    "state": {
     "is": "final",
     "date": "2026-11-04",
-    "what": "Warburg Pincus had paid USD 250.0 million for the units in 2022. If the new ones are still outstanding after 1 December 2030, or 2031 in some cases, it can call for a sale or a public offering; before the exchange that right began in August 2027.",
+    "what": "Warburg Pincus had paid USD 250.0 million for the units in 2022. If the new ones are still outstanding after 1 December 2030, or 2031 in some cases, it can call for a sale or a public offering; before the exchange that right would have begun in August 2027.",
     "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000036/clmt-20260930.htm",
     "said": "issued and sold 12,500,000 preferred units (“Preferred Units”) in MRHL to an affiliate of Warburg Pincus LLC for $250.0 million ... the right of Warburg Pincus to cause MRHL to initiate a change of control transaction or an initial public offering if the ... Preferred Units remain outstanding after December 1, 2030 (extended from August 5, 2027), or December 1, 2031 under certain exceptions",
     "publisher": "Calumet"
@@ -536,7 +536,7 @@
   {
    "gap": "LanzaJet was recapitalized. Future Solution Investments, an ",
    "date": "2026-10-14",
-   "what": "LanzaJet's owners and lenders exchanged part of its debt, its convertible notes, preferred stock and rights to buy its fuel for warrants priced at USD 0.001 a share. LanzaTech, which held about 45.7% of LanzaJet, received a warrant that would lift it to 66.67% if USD 20.0 million of new secured notes is funded, with at least 66.67% of the votes. Future Solution Investments bought the first USD 10.0 million of those notes.",
+   "what": "LanzaJet's owners and lenders exchanged part of its debt, some convertible notes and preferred stock, and rights to buy its fuel for warrants priced at USD 0.001 a share. LanzaTech, which held about 45.7% of LanzaJet, received a warrant that would lift it to 66.67% if USD 20.0 million of new secured notes is funded, with at least 66.67% of the votes. Future Solution Investments bought the first USD 10.0 million of those notes.",
    "kind": "private round or project finance",
    "parties": "LanzaJet; LanzaTech; Future Solution Investments",
    "law": false,
@@ -568,7 +568,7 @@
    "rank": 2,
    "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226053814/ex99-1.htm",
    "title": "XCF Global Advances Renewable Fuels Growth Strategy and Plans OTC Transition Following Nasdaq Delisting Notice",
-   "said": "a U.S.-based producer of renewable diesel and sustainable aviation fuel ... On November 18, 2026, the Company received a notice from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) determining to delist XCF’s Class A common stock ... The Staff’s determination was triggered by the Company’s Class A common stock having a closing bid price of $0.10 or less for ten consecutive trading days ... at Reno, where production increased each month",
+   "said": "a U.S.-based producer of renewable diesel and sustainable aviation fuel ... On November 18, 2026, the Company received a notice from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) determining to delist XCF’s Class A common stock ... at Reno, where production increased each month ... The Staff’s determination was triggered by the Company’s Class A common stock having a closing bid price of $0.10 or less for ten consecutive trading days",
    "publisher": "XCF Global",
    "state": {
     "is": "still open",
@@ -620,7 +620,7 @@
    "rank": 2,
    "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226052518/form10-q.htm",
    "title": "XCF Global quarterly report for the third quarter of 2026",
-   "said": "On March 28, 2025, counsel for GNCU ... provided notice to New Rise Reno asserting that an event of default has occurred with respect to the GNCU Loan ... The Company is currently in default on these notes due to failure to make required minimum monthly payments ... the amount required to bring the GNCU Loan current is approximately $32,500,000, inclusive of principal and interest ... These conditions raise substantial doubt about our ability to continue as a going concern.",
+   "said": "The Company is currently in default on these notes due to failure to make required minimum monthly payments ... On March 28, 2025, counsel for GNCU ... provided notice to New Rise Reno asserting that an event of default has occurred with respect to the GNCU Loan ... the amount required to bring the GNCU Loan current is approximately $32,500,000, inclusive of principal and interest ... These conditions raise substantial doubt about our ability to continue as a going concern.",
    "publisher": "XCF Global",
    "state": {
     "is": "still open",
