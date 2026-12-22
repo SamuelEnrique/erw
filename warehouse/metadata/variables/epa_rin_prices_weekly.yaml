@@ -1,0 +1,205 @@
+# The codebook's metadata of table epa_rin_prices_weekly (warehouse/codebook/build_variables.py; chain 630).
+# Read fields are rewritten from the table by the script; written fields (row, time, vintage_rule,
+# label, unit, missing_meaning, source_name, documented_by, particular) are kept. Shared column names
+# are defined in _shared.yaml.
+table: epa_rin_prices_weekly
+family: ''
+shape: series
+row: One week's average price, or volume traded, of one type of Renewable Fuel Standard credit (RIN).
+time: ts_utc is the Monday the week begins on at 00:00:00Z, as EPA dates it (freq P1W).
+vintage_rule: Rewritten whole by each run (write_snapshot). vintage is the time EPA last refreshed the data.
+keys:
+- entity
+- variable
+- ts_utc
+license: public
+tier: source
+interval: P1W
+source:
+- name: epa:rfs_rin_prices U.S. Environmental Protection Agency, RIN Trades and Price Information (EPA Moderated Transaction
+    System)
+  url: https://www.epa.gov/fuels-registration-reporting-and-compliance-help/rin-trades-and-price-information
+cite: EPA. Via the Energy Research Warehouse (ERW), table `epa_rin_prices_weekly`.
+method: docs/methods/epa_rin_prices_weekly.md
+header_title: EPA's weekly average prices of Renewable Fuel Standard credits (RINs) by D code, and the RINs traded (session
+  31019)
+header_shape: 'Shape: series (docs/datastandard.md v0). entity epa_rin:d<code>, all vintages together, the series to draw,
+  or epa_rin:d<code>:rin<year>:<QAP type>, one vintage and QAP type; variable price_weekly_avg, unit USD, the price of ONE
+  RIN; price_weekly_avg_new_year, the days from 1 January of a week EPA splits there (vintage entities only); volume_separated
+  and volume_assigned, unit count, RINs traded; ts_utc the Monday the week begins on, as EPA dates it; freq P1W; node the
+  D code.'
+read:
+  date: '2026-12-22'
+  rows: 18148
+  key_duplicates: 0
+columns:
+- name: entity
+  shared: true
+  type: text
+  values:
+    distinct: 118
+    examples:
+    - epa_rin:d3
+    - epa_rin:d3:rin2013:unverified
+    - epa_rin:d3:rin2014:q_rin
+    - epa_rin:d3:rin2014:unverified
+    - epa_rin:d3:rin2015:q_rin
+  missing_cells: 0
+  particular: epa_rin:d<code>, all vintages, the series to draw; or epa_rin:d<code>:rin<year>:<QAP type>, one vintage
+- name: variable
+  shared: true
+  type: text
+  values:
+    see: variables
+  missing_cells: 0
+- name: ts_utc
+  shared: true
+  type: utc time
+  values:
+    distinct: 857
+    earliest: '2010-06-28T00:00:00Z'
+    latest: '2026-11-23T00:00:00Z'
+  missing_cells: 0
+- name: value
+  shared: true
+  type: number
+  values:
+    distinct: more than 5000
+    lowest: 0.01
+    highest: 1317302303.0
+  missing_cells: 0
+- name: unit
+  shared: true
+  type: text
+  values:
+    list:
+      USD: 11881
+      count: 6267
+  missing_cells: 0
+- name: freq
+  shared: true
+  type: text
+  values:
+    list:
+      P1W: 18148
+  missing_cells: 0
+- name: geo
+  shared: true
+  type: text
+  values:
+    list:
+      US: 18148
+  missing_cells: 0
+- name: market
+  shared: true
+  type: empty
+  values:
+    note: no cell holds a value
+  missing_cells: 18148
+  particular: 'Not filled: no cell holds a value'
+- name: node
+  shared: true
+  type: text
+  values:
+    list:
+      D3: 3357
+      D4: 5798
+      D5: 3949
+      D6: 5044
+  missing_cells: 0
+  particular: The D code, D3 to D6
+- name: source
+  shared: true
+  type: text
+  values:
+    list:
+      epa:rfs_rin_prices: 18148
+  missing_cells: 0
+- name: source_url
+  shared: true
+  type: text
+  values:
+    list:
+      https://edap.epa.gov/public/single/?appid=73b2b6a5-70c6-4820-b3fa-186ac094f10d&sheet=807da6b7-4d65-48bc-8615-013e01dd61c4: 15015
+      https://edap.epa.gov/public/single/?appid=73b2b6a5-70c6-4820-b3fa-186ac094f10d&sheet=cf371a09-8987-4eff-ae89-48a0d6a434ba: 3133
+  missing_cells: 0
+- name: retrieved_at
+  shared: true
+  type: utc time
+  values:
+    list:
+      '2026-12-22T01:17:33Z': 18148
+  missing_cells: 0
+- name: vintage
+  shared: true
+  type: utc time
+  values:
+    list:
+      '2026-12-17T13:25:42Z': 18148
+  missing_cells: 0
+  particular: The time EPA last refreshed the data behind its dashboard
+- name: x_rin_year
+  label: The RIN's vintage, the year it was generated
+  unit: year
+  type: integer
+  values:
+    list:
+      '2010': 195
+      '2011': 302
+      '2012': 367
+      '2013': 415
+      '2014': 460
+      '2015': 571
+      '2016': 597
+      '2017': 585
+      '2018': 554
+      '2019': 627
+      '2020': 702
+      '2021': 624
+      '2022': 581
+      '2023': 601
+      '2024': 678
+      '2025': 573
+      '2026': 316
+  missing_cells: 9400
+  missing_meaning: The row is of all vintages together, or of traded volume, which is not split
+  source_name: RIN Year
+  documented_by: docs/methods/epa_rin_prices_weekly.md
+- name: x_qap_type
+  label: Whether the RIN was verified under a quality assurance plan (Q-RIN) or not (Unverified)
+  unit: none
+  type: text
+  values:
+    list:
+      Q-RIN: 3096
+      Unverified: 5652
+  missing_cells: 9400
+  missing_meaning: The row is of all vintages together, or of traded volume, which is not split
+  source_name: QAP Service Type
+  documented_by: docs/methods/epa_rin_prices_weekly.md
+variables:
+- name: price_weekly_avg
+  label: EPA's volume-weighted average price of one RIN in the week's trades of separated RINs, USD
+  unit: USD
+  rows: 11820
+  first: '2010-06-28T00:00:00Z'
+  last: '2026-11-23T00:00:00Z'
+- name: price_weekly_avg_new_year
+  label: The same over the days from 1 January of a week EPA splits there, for one vintage, USD
+  unit: USD
+  rows: 61
+  first: '2011-12-26T00:00:00Z'
+  last: '2025-12-29T00:00:00Z'
+- name: volume_assigned
+  label: RINs traded with their fuel in the week, every trade counted
+  unit: count
+  rows: 3063
+  first: '2010-06-28T00:00:00Z'
+  last: '2026-11-23T00:00:00Z'
+- name: volume_separated
+  label: RINs traded on their own in the week, every trade counted
+  unit: count
+  rows: 3204
+  first: '2010-06-28T00:00:00Z'
+  last: '2026-11-23T00:00:00Z'
+second_look: null

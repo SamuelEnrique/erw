@@ -1,0 +1,356 @@
+# The codebook's metadata of table interconnection_phases_annual (warehouse/codebook/build_variables.py; chain 630).
+# Read fields are rewritten from the table by the script; written fields (row, time, vintage_rule,
+# label, unit, missing_meaning, source_name, documented_by, particular) are kept. Shared column names
+# are defined in _shared.yaml.
+table: interconnection_phases_annual
+family: ''
+shape: series
+row: One yearly measure of how long one phase of a grid connection took, for the US, ERCOT or CAISO.
+time: 'ts_utc is 1 January of the year at 00:00:00Z (freq P1Y): the year the agreement was signed (request_to_agreement_...)
+  or operation began (agreement_to_operation_...).'
+vintage_rule: Rewritten whole by each run (write_snapshot). vintage is not filled.
+keys:
+- entity
+- variable
+- ts_utc
+license: public
+tier: derived
+interval: P1Y
+source:
+- name: erw:interconnection_phases_annual ERW derived table (docs/methods/interconnection_phases_annual.md)
+  url: https://github.com/SamuelEnrique/erw/blob/main/docs/methods/interconnection_phases_annual.md
+- name: 'lbnl:queued_up Lawrence Berkeley National Laboratory and GridTracker, Queued Up: 2026 Edition data file'
+  url: https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics
+cite: Berkeley Lab. Via the Energy Research Warehouse (ERW), table `interconnection_phases_annual`.
+method: docs/methods/interconnection_phases_annual.md
+header_title: Months from interconnection request to signed agreement and from agreement to commercial operation, US power
+  projects, by year (session 31017)
+header_shape: 'Shape: series (docs/datastandard.md v0). freq P1Y: ts_utc is 1 January of the year the agreement was signed
+  (request_to_agreement_*) or operation began (agreement_to_operation_*). entity queue:<grid>:all, the us, ercot and caiso.
+  Median, p25 and p75 in months; projects is the sample. Only projects that finished the phase are counted: not those still
+  waiting or withdrawn.'
+read:
+  date: '2026-12-22'
+  rows: 435
+  key_duplicates: 0
+columns:
+- name: entity
+  shared: true
+  type: text
+  values:
+    list:
+      queue:caiso:all: 16
+      queue:ercot:all: 52
+      queue:us:all: 367
+  missing_cells: 0
+  particular: queue:<grid>:all, the grids us, ercot and caiso
+- name: variable
+  shared: true
+  type: text
+  values:
+    see: variables
+  missing_cells: 0
+- name: ts_utc
+  shared: true
+  type: utc time
+  values:
+    list:
+      '2004-01-01T00:00:00Z': 9
+      '2005-01-01T00:00:00Z': 9
+      '2006-01-01T00:00:00Z': 9
+      '2007-01-01T00:00:00Z': 18
+      '2008-01-01T00:00:00Z': 9
+      '2009-01-01T00:00:00Z': 9
+      '2010-01-01T00:00:00Z': 18
+      '2011-01-01T00:00:00Z': 18
+      '2012-01-01T00:00:00Z': 18
+      '2013-01-01T00:00:00Z': 18
+      '2014-01-01T00:00:00Z': 18
+      '2015-01-01T00:00:00Z': 18
+      '2016-01-01T00:00:00Z': 18
+      '2017-01-01T00:00:00Z': 18
+      '2018-01-01T00:00:00Z': 24
+      '2019-01-01T00:00:00Z': 24
+      '2020-01-01T00:00:00Z': 24
+      '2021-01-01T00:00:00Z': 32
+      '2022-01-01T00:00:00Z': 28
+      '2023-01-01T00:00:00Z': 32
+      '2024-01-01T00:00:00Z': 32
+      '2025-01-01T00:00:00Z': 32
+  missing_cells: 0
+- name: value
+  shared: true
+  type: number
+  values:
+    distinct: 281
+    lowest: 0.0
+    highest: 498.0
+  missing_cells: 0
+- name: unit
+  shared: true
+  type: text
+  values:
+    list:
+      count: 251
+      month: 184
+  missing_cells: 0
+- name: freq
+  shared: true
+  type: text
+  values:
+    list:
+      P1Y: 435
+  missing_cells: 0
+- name: geo
+  shared: true
+  type: text
+  values:
+    list:
+      US: 367
+      US-CA: 16
+      US-TX: 52
+  missing_cells: 0
+  particular: US, US-TX for ERCOT, US-CA for CAISO
+- name: market
+  shared: true
+  type: empty
+  values:
+    note: no cell holds a value
+  missing_cells: 435
+  particular: 'Not filled: no cell holds a value'
+- name: node
+  shared: true
+  type: empty
+  values:
+    note: no cell holds a value
+  missing_cells: 435
+  particular: 'Not filled: no cell holds a value'
+- name: source
+  shared: true
+  type: text
+  values:
+    list:
+      erw:interconnection_phases_annual: 279
+      lbnl:queued_up: 156
+  missing_cells: 0
+- name: source_url
+  shared: true
+  type: text
+  values:
+    list:
+      https://eta-publications.lbl.gov/sites/default/files/2026-05/lbnl_ix_queue_data_file_thru2025.xlsx: 156
+      https://github.com/SamuelEnrique/erw/blob/main/docs/methods/interconnection_phases_annual.md: 279
+  missing_cells: 0
+- name: retrieved_at
+  shared: true
+  type: utc time
+  values:
+    list:
+      '2026-12-22T00:02:28Z': 435
+  missing_cells: 0
+- name: vintage
+  shared: true
+  type: empty
+  values:
+    note: no cell holds a value
+  missing_cells: 435
+  particular: 'Not filled: no cell holds a value'
+variables:
+- name: agreement_to_operation_dated_requests_caiso
+  label: Requests of CAISO in the file's rows that give both dates from the signed agreement to commercial operation and finished
+    in the year, a guide to the sample before 2018
+  unit: count
+  rows: 9
+  first: '2007-01-01T00:00:00Z'
+  last: '2017-01-01T00:00:00Z'
+- name: agreement_to_operation_dated_requests_ercot
+  label: Requests of ERCOT in the file's rows that give both dates from the signed agreement to commercial operation and finished
+    in the year, a guide to the sample before 2018
+  unit: count
+  rows: 9
+  first: '2007-01-01T00:00:00Z'
+  last: '2017-01-01T00:00:00Z'
+- name: agreement_to_operation_dated_requests_other_grid_operators
+  label: Requests of the other five grid operators in the file's rows that give both dates from the signed agreement to commercial
+    operation and finished in the year, a guide to the sample before 2018
+  unit: count
+  rows: 9
+  first: '2007-01-01T00:00:00Z'
+  last: '2017-01-01T00:00:00Z'
+- name: agreement_to_operation_dated_requests_southeast
+  label: Requests of the Southeast outside them in the file's rows that give both dates from the signed agreement to commercial
+    operation and finished in the year, a guide to the sample before 2018
+  unit: count
+  rows: 9
+  first: '2007-01-01T00:00:00Z'
+  last: '2017-01-01T00:00:00Z'
+- name: agreement_to_operation_dated_requests_west
+  label: Requests of the West outside them in the file's rows that give both dates from the signed agreement to commercial
+    operation and finished in the year, a guide to the sample before 2018
+  unit: count
+  rows: 9
+  first: '2007-01-01T00:00:00Z'
+  last: '2017-01-01T00:00:00Z'
+- name: agreement_to_operation_median_months
+  label: Median months from the signed agreement to commercial operation, of the projects that finished the phase in the year
+  unit: month
+  rows: 22
+  first: '2007-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: agreement_to_operation_median_months_outside_ercot
+  label: Median months from the signed agreement to commercial operation, the projects outside ERCOT
+  unit: month
+  rows: 8
+  first: '2018-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: agreement_to_operation_p25_months
+  label: 25th percentile of the months from the signed agreement to commercial operation
+  unit: month
+  rows: 22
+  first: '2007-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: agreement_to_operation_p75_months
+  label: 75th percentile of the months from the signed agreement to commercial operation
+  unit: month
+  rows: 22
+  first: '2007-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: agreement_to_operation_projects
+  label: Projects the median from the signed agreement to commercial operation rests on
+  unit: count
+  rows: 22
+  first: '2007-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: agreement_to_operation_projects_caiso
+  label: Of the projects the US median from the signed agreement to commercial operation rests on, those of CAISO
+  unit: count
+  rows: 8
+  first: '2018-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: agreement_to_operation_projects_ercot
+  label: Of the projects the US median from the signed agreement to commercial operation rests on, those of ERCOT
+  unit: count
+  rows: 8
+  first: '2018-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: agreement_to_operation_projects_other_grid_operators
+  label: Of the projects the US median from the signed agreement to commercial operation rests on, those of the other five
+    grid operators
+  unit: count
+  rows: 8
+  first: '2018-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: agreement_to_operation_projects_southeast
+  label: Of the projects the US median from the signed agreement to commercial operation rests on, those of the Southeast
+    outside them
+  unit: count
+  rows: 8
+  first: '2018-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: agreement_to_operation_projects_west
+  label: Of the projects the US median from the signed agreement to commercial operation rests on, those of the West outside
+    them
+  unit: count
+  rows: 8
+  first: '2018-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: request_to_agreement_dated_requests_caiso
+  label: Requests of CAISO in the file's rows that give both dates from the interconnection request to the signed agreement
+    and finished in the year, a guide to the sample before 2018
+  unit: count
+  rows: 14
+  first: '2004-01-01T00:00:00Z'
+  last: '2017-01-01T00:00:00Z'
+- name: request_to_agreement_dated_requests_ercot
+  label: Requests of ERCOT in the file's rows that give both dates from the interconnection request to the signed agreement
+    and finished in the year, a guide to the sample before 2018
+  unit: count
+  rows: 14
+  first: '2004-01-01T00:00:00Z'
+  last: '2017-01-01T00:00:00Z'
+- name: request_to_agreement_dated_requests_other_grid_operators
+  label: Requests of the other five grid operators in the file's rows that give both dates from the interconnection request
+    to the signed agreement and finished in the year, a guide to the sample before 2018
+  unit: count
+  rows: 14
+  first: '2004-01-01T00:00:00Z'
+  last: '2017-01-01T00:00:00Z'
+- name: request_to_agreement_dated_requests_southeast
+  label: Requests of the Southeast outside them in the file's rows that give both dates from the interconnection request to
+    the signed agreement and finished in the year, a guide to the sample before 2018
+  unit: count
+  rows: 14
+  first: '2004-01-01T00:00:00Z'
+  last: '2017-01-01T00:00:00Z'
+- name: request_to_agreement_dated_requests_west
+  label: Requests of the West outside them in the file's rows that give both dates from the interconnection request to the
+    signed agreement and finished in the year, a guide to the sample before 2018
+  unit: count
+  rows: 14
+  first: '2004-01-01T00:00:00Z'
+  last: '2017-01-01T00:00:00Z'
+- name: request_to_agreement_median_months
+  label: Median months from the interconnection request to the signed agreement, of the projects that finished the phase in
+    the year
+  unit: month
+  rows: 34
+  first: '2004-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: request_to_agreement_median_months_outside_ercot
+  label: Median months from the interconnection request to the signed agreement, the projects outside ERCOT
+  unit: month
+  rows: 8
+  first: '2018-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: request_to_agreement_p25_months
+  label: 25th percentile of the months from the interconnection request to the signed agreement
+  unit: month
+  rows: 34
+  first: '2004-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: request_to_agreement_p75_months
+  label: 75th percentile of the months from the interconnection request to the signed agreement
+  unit: month
+  rows: 34
+  first: '2004-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: request_to_agreement_projects
+  label: Projects the median from the interconnection request to the signed agreement rests on
+  unit: count
+  rows: 34
+  first: '2004-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: request_to_agreement_projects_caiso
+  label: Of the projects the US median from the interconnection request to the signed agreement rests on, those of CAISO
+  unit: count
+  rows: 8
+  first: '2018-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: request_to_agreement_projects_ercot
+  label: Of the projects the US median from the interconnection request to the signed agreement rests on, those of ERCOT
+  unit: count
+  rows: 8
+  first: '2018-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: request_to_agreement_projects_other_grid_operators
+  label: Of the projects the US median from the interconnection request to the signed agreement rests on, those of the other
+    five grid operators
+  unit: count
+  rows: 8
+  first: '2018-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: request_to_agreement_projects_southeast
+  label: Of the projects the US median from the interconnection request to the signed agreement rests on, those of the Southeast
+    outside them
+  unit: count
+  rows: 8
+  first: '2018-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: request_to_agreement_projects_west
+  label: Of the projects the US median from the interconnection request to the signed agreement rests on, those of the West
+    outside them
+  unit: count
+  rows: 8
+  first: '2018-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+second_look: null

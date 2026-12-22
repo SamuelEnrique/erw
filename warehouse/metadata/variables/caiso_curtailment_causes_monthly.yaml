@@ -1,0 +1,141 @@
+# The codebook's metadata of table caiso_curtailment_causes_monthly (warehouse/codebook/build_variables.py; chain 630).
+# Read fields are rewritten from the table by the script; written fields (row, time, vintage_rule,
+# label, unit, missing_meaning, source_name, documented_by, particular) are kept. Shared column names
+# are defined in _shared.yaml.
+table: caiso_curtailment_causes_monthly
+family: ''
+shape: series
+row: The local part of CAISO's curtailed solar output in one month, or in the year up to it.
+time: ts_utc is the first day of the month at 00:00:00Z (freq P1M).
+vintage_rule: Rewritten whole by each run (write_snapshot). vintage is not filled.
+keys:
+- entity
+- variable
+- ts_utc
+license: public
+tier: derived
+interval: P1M
+source:
+- name: erw:caiso_curtailment_causes_monthly ERW derived table (docs/methods/caiso_curtailment_causes_monthly.md)
+  url: https://github.com/SamuelEnrique/erw/blob/main/docs/methods/caiso_curtailment_causes_monthly.md
+- name: caiso:renewable_curtailment California ISO, daily renewable reports
+  url: https://www.caiso.com/library/daily-renewable-reports
+cite: CAISO. Via the Energy Research Warehouse (ERW), table `caiso_curtailment_causes_monthly`.
+method: docs/methods/caiso_curtailment_causes_monthly.md
+header_title: the part of CAISO's curtailed solar output put down to local congestion, by month (session 31021)
+header_shape: 'Shape: series (docs/datastandard.md v0). entity caiso:ISO; unit pct; ts_utc is the month''s first day. solar_local_share_pct:
+  local over local and system, the two causes CAISO gives. solar_local_share_ytd_pct: the same over the year''s months up
+  to that one.'
+read:
+  date: '2026-12-22'
+  rows: 103
+  key_duplicates: 0
+columns:
+- name: entity
+  shared: true
+  type: text
+  values:
+    list:
+      caiso:ISO: 103
+  missing_cells: 0
+  particular: caiso:ISO on every row
+- name: variable
+  shared: true
+  type: text
+  values:
+    see: variables
+  missing_cells: 0
+- name: ts_utc
+  shared: true
+  type: utc time
+  values:
+    distinct: 56
+    earliest: '2022-04-01T00:00:00Z'
+    latest: '2026-11-01T00:00:00Z'
+  missing_cells: 0
+- name: value
+  shared: true
+  type: number
+  values:
+    distinct: 96
+    lowest: 31.78
+    highest: 99.95
+  missing_cells: 0
+- name: unit
+  shared: true
+  type: text
+  values:
+    list:
+      pct: 103
+  missing_cells: 0
+- name: freq
+  shared: true
+  type: text
+  values:
+    list:
+      P1M: 103
+  missing_cells: 0
+- name: geo
+  shared: true
+  type: text
+  values:
+    list:
+      US-CA: 103
+  missing_cells: 0
+- name: market
+  shared: true
+  type: text
+  values:
+    list:
+      CAISO: 103
+  missing_cells: 0
+  particular: CAISO on every row
+- name: node
+  shared: true
+  type: empty
+  values:
+    note: no cell holds a value
+  missing_cells: 103
+  particular: 'Not filled: no cell holds a value'
+- name: source
+  shared: true
+  type: text
+  values:
+    list:
+      erw:caiso_curtailment_causes_monthly: 103
+  missing_cells: 0
+- name: source_url
+  shared: true
+  type: text
+  values:
+    list:
+      https://github.com/SamuelEnrique/erw/blob/main/docs/methods/caiso_curtailment_causes_monthly.md: 103
+  missing_cells: 0
+- name: retrieved_at
+  shared: true
+  type: utc time
+  values:
+    list:
+      '2026-12-02T13:47:24Z': 103
+  missing_cells: 0
+- name: vintage
+  shared: true
+  type: empty
+  values:
+    note: no cell holds a value
+  missing_cells: 103
+  particular: 'Not filled: no cell holds a value'
+variables:
+- name: solar_local_share_pct
+  label: Part of the month's curtailed solar output that CAISO puts down to local congestion, percent
+  unit: pct
+  rows: 56
+  first: '2022-04-01T00:00:00Z'
+  last: '2026-11-01T00:00:00Z'
+- name: solar_local_share_ytd_pct
+  label: The same over the months of the year up to that one, weighted by their output, percent
+  unit: pct
+  rows: 47
+  first: '2023-01-01T00:00:00Z'
+  last: '2026-11-01T00:00:00Z'
+second_look: null

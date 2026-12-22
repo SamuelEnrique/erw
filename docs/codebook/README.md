@@ -4,9 +4,9 @@ What every public table of the Energy Research Warehouse holds: what a row is, a
 
 ## The counts
 
-- Public tables with a metadata file: 607; documented in full (what a row is, and every column's label and unit): 607.
-- Columns: 10830; documented: 10830 (a shared column is documented once, below).
-- Variables of the series tables (values of `variable`): 7047; labelled: 7014.
+- Public tables with a metadata file: 615; documented in full (what a row is, and every column's label and unit): 615.
+- Columns: 10937; documented: 10937 (a shared column is documented once, below).
+- Variables of the series tables (values of `variable`): 7113; labelled: 7080.
 - Entries that read "not documented by the source": 1.
 - Column names that two or more tables label differently (names that may mean two things): 314.
 
@@ -52,7 +52,7 @@ What every public table of the Energy Research Warehouse holds: what a row is, a
 | [nyiso](nyiso.md) | 7 | 7 |
 | [onrr](onrr.md) | 3 | 3 |
 | [ornl](ornl.md) | 5 | 5 |
-| [other_sources](other_sources.md) | 113 | 113 |
+| [other_sources](other_sources.md) | 121 | 121 |
 | [policy](policy.md) | 3 | 3 |
 | [predict](predict.md) | 2 | 2 |
 | [price](price.md) | 4 | 4 |
