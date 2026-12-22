@@ -191,7 +191,7 @@ export default async function IndustryPage({ searchParams }: { searchParams: Pro
         <Form anchor="two-industries" keep={keep(["a", "b"])}>
           <AutoSubmitSelect name="a" value={ia} options={choices} label="Industry A" />
           <AutoSubmitSelect name="b" value={ib} options={choices} label="Industry B" />
-          <Hint words="The industries drawn first" why={`Industry A is ${name(usRanked[0].naics)} and Industry B is ${name(usRanked[1].naics)}: the two largest three-digit industries in the nation in ${F.industries.survey_year}. The page's own choice.`} />
+          <Hint words="Why these two first" why={`Industry A is ${name(usRanked[0].naics)} and Industry B is ${name(usRanked[1].naics)}: the two largest three-digit industries in the nation in ${F.industries.survey_year}. The page's own choice.`} />
         </Form>
         <ToolTable
           caption={`Fuel consumption of ${name(ia)} and ${name(ib)}, ${F.industries.survey_year}, ${MECS_REGIONS.find((r) => r.key === region)?.label}`}
