@@ -320,7 +320,7 @@ class WhatTheWritersOfTryThreeListed(unittest.TestCase):
         text = R.lead_of_rows([x("LanzaJet", "first close of an equity round, counted together with a UK government grant", "47 million USD", "IAG, Shell, UK Department for Transport"),
                                x("LanzaJet", "Series A preferred stock, a later closing", "about 1.0 million USD", "LanzaTech"),
                                x("Montana Renewables", "federal loan, its maximum cut by amendment", "up to 815.8 million USD", "US Department of Energy")], lambda *_: None)["text"]
-        self.assertIn("The largest private round below is LanzaJet's: first close of an equity round, USD 47 million", text)
+        self.assertIn("The largest equity round below is LanzaJet's: first close of an equity round, USD 47 million", text)
         self.assertIn("public commitment below, which was cut in the year, is Montana Renewables': federal loan, up to USD 815.8 million", text)
         text = R.lead_of_rows([x("Rio Grande LNG, LLC", "6.72% senior secured notes due December 2047, private placement", "575.0 million USD", "buyers of the notes, none named"),
                                x("Alaska LNG", "announced national investment, terms not settled", "more than 50 billion USD", "South Korea"),
@@ -328,7 +328,7 @@ class WhatTheWritersOfTryThreeListed(unittest.TestCase):
         self.assertNotIn("private round", text)
         text2 = R.lead_of_rows([x("Glenfarne Alaska Partners LLC", "development capital equity investment, for Alaska LNG", "50 million USD", "Danaos Corporation"),
                                 x("Delfin FLNG 1 JVCO LLC", "equity commitments at the final investment decision", "1.41 billion USD", "Global Infrastructure Partners")], lambda *_: None)["text"]
-        self.assertIn("The largest private round below is Delfin FLNG 1 JVCO LLC's: equity commitments", text2)
+        self.assertIn("The largest equity round below is Delfin FLNG 1 JVCO LLC's: equity commitments", text2)
         self.assertIn("Commonwealth LNG's: project financing for construction, USD 9.75 billion", text)
 
 

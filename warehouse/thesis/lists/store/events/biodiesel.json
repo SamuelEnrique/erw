@@ -2340,7 +2340,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, biodiesel_v4",
+      "by": "second reader, biodiesel_v5",
       "day": "2026-12-22"
      }
     }
@@ -2352,11 +2352,23 @@
    "read": "2026-12-22",
    "said": "February 19, 2026 - LanzaJet, Inc., a leading next-gen fuels technology company and fuels producer, today announced the first close of an overall $135 million target equity investment round, at a $650 million pre-money enterprise valuation. The round is co-led by IAG and Shell ... commercial-scale ethanol-to-fuels plant. ... LanzaJet was previously awarded a substantial grant from the UK Department for Transport’s Advanced Fuels Fund (AFF) to accelerate development of its Project Speedbird, a major SAF biorefinery in Teesside, United Kingdom. The first close of the equity round and the grant together provide LanzaJet with $47 million in capital.",
    "checked": {
-    "by": "second reader, biodiesel_v4",
+    "by": "second reader, biodiesel_v5",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-10-14",
+    "what": "LanzaJet was recapitalized on 14 October 2026: an affiliate of a large LanzaTech shareholder bought USD 10 million of its senior secured notes, and LanzaTech received a warrant that would give it 66.67% of LanzaJet if USD 20 million of the notes is funded.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1843724/000162828026066526/amci-20261014.htm"
+    ],
+    "said": "pursuant to which LanzaJet issued $10,000,000 aggregate principal amount of senior secured notes on the Tranche 1 Closing Date ... LanzaTech would own 66.67% of LanzaJet’s fully diluted shares, assuming $20,000,000 of the Senior Secured Notes is funded",
+    "publisher": "LanzaTech (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v5",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -2412,7 +2424,5 @@
  "leads": [],
  "left_out": [],
  "passes": [],
- "gaps": [
-  "2026-02-19 LanzaJet, which makes jet fuel from ethanol, announced the: told once, and no later held line says where it stands"
- ]
+ "gaps": []
 }

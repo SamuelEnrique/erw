@@ -387,7 +387,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, queue_v6",
+      "by": "second reader, queue_v7",
       "day": "2026-12-22"
      }
     }
@@ -399,11 +399,23 @@
    "read": "2026-12-22",
    "said": "equal to or exceeds 75 megawatts (MW) ... effective 10/08/2026 (P-58481) ... $50,000 per MW of the requested peak demand ... Not later than 60 days after ERCOT issues a study report ... must return to the large load customer the remaining balance ... Section 9.2.1.1(1)(e) ... is allocated zero MW across all study years ... 50% of the financial security associated with the transmission capacity allocated by ERCOT to a large load customer that meets the criteria in ERCOT Planning Guide Section 9.2.1.1(1)(f) ... or (ii) 20% of the financial security ... Section 9.2.1.2(1) ... A large load customer that does not withdraw its interconnection request before the deadline to execute a SLLIA and does not execute a SLLIA before the deadline ... may be deemed to have forfeited any financial security",
    "checked": {
-    "by": "second reader, queue_v6",
+    "by": "second reader, queue_v7",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "still open",
+    "date": "2026-12-16",
+    "what": "The rule is in force. By 29 January 2027 utilities must tell ERCOT which loads withdraw or shrink before the Batch Zero study, and those get their security back less what they owe. In ERCOT's proposed schedule the last day to sign and commit after the study would be 7 December 2027. ERCOT counts 14 committed loads, for 6,183 MW.",
+    "pages": [
+     "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF"
+    ],
+    "said": "Committed Large Load - 9.2.1.1(1)(f) 6183 MW, 14 projects ... Financial security is returned for the ... withdrawn or reduced ... less ... amounts owed. ... Jan. 29,2027 Deadline for TSP/DSP to inform ERCOT a Large Load is ... reducing, withdrawing, or changing load composition ... Dec. 7,2027 Large Load commitment deadline 60-day window, PG 9.3.1(2)(c); P. U.C. Subst. R. 25.194",
+    "publisher": "ERCOT, filed at the Public Utility Commission of Texas",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue_v7",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -1967,7 +1979,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-10-08 Texas's interconnection rule for large loads took effect. A: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): PJM's Cycle 01 removals are told as a mailing date, not as removals FERC upheld. (queue_try3 a)",
   "missing or stale (a reader's lead): PJM's removals and FERC's Oklo ruling are told only as a notice date. (queue_try3 b)",
   "missing or stale (a reader's lead): FERC's 2026 action on large-load interconnection is missing. (queue_try3 b)",
