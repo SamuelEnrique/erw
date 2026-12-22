@@ -1,0 +1,137 @@
+# Part A: why the Thesis Builder stays at 6, and what a hand-written report does that the tool's cannot
+
+Chain 995, 22 December 2026. Internal. The page for Samuel is `docs/reviews/review-2026-12-22-thesis-judgment.md`;
+this is the evidence under it.
+
+## 1. What 112 verdicts say
+
+Twelve agents of this session read chain 975's 112 verdicts into one file a niche (`docs/state/c995/tally/`, brief
+`docs/state/c995/tally_brief.md`); `docs/state/c995/tally_count.py` counts them (`tally_count.out`). The classes
+are mine, and each fault was put in one class by an agent, so a count is good to a few points and no better.
+
+| | Try 1 | Try 2 | Try 3 | Try 4 | Try 5 | Try 6 |
+|---|---|---|---|---|---|---|
+| Mean score | 4.67 | 5.17 | 5.83 | 5.98 | 6.11 | 6.30 |
+| Faults a reading | 14.7 | 12.8 | 13.0 | 12.0 | 11.9 | 12.2 |
+| Share of faults that repeat an earlier try's | 0% | 11% | 43% | 57% | 70% | 73% |
+
+- 112 readings: lowest 4, highest 7, mean 5.79. Eleven at 7. None at 8.
+- The score rose 1.6 points in six tries; the number of faults a reading barely moved. Each mend was matched by a
+  new find.
+- By try 6 nearly three faults in four were repeats of a kind already named.
+- The rows are right. In each niche's last try the readers marked 975 company and capital rows right, 38 wrong and
+  76 not verifiable: 3.5% wrong.
+- The faults moved from the store to the writing. Tries 1 to 3: 48% of faults were of the store (a wrong fact, a
+  fact left on a cited page, a fact missing from outside) and 49% of composition (a misreading, a contradiction, a
+  repetition, stilted prose, structure, no synthesis, a chart). In each niche's last try: 35% store, 62% composition.
+- What a principal still wanted, in the readers' own last lines (342 wants): economics 32%, size 19%, a map by
+  position 17%, a missing fact 14%, a comparison 11%. Four in five are things no row can hold: they are sums and
+  arrangements.
+
+So after six tries the tool makes a dossier in which nearly every row is true, and a reader gives a true dossier a 6.
+
+## 2. The experiment
+
+From the same checked store and the same ERW tables I wrote two reports by hand, with every figure from the store or
+a table and none of the tool's assembly rules: `docs/state/c995/hand/rng_hand.md` and
+`docs/state/c995/hand/uranium_hand.md`. Each went to three fresh readers beside the tool's last try, as two unmarked
+files in an order drawn by chance, under chain 975's reader brief (`docs/state/c995/blind_brief.md`; the blind
+copies and which letter is which: `docs/state/c995/blind/`, key below). Each reader searched the web about thirty
+times and wrote three files (`docs/state/c995/verdicts/`).
+
+| Niche | Reader | Read first | Hand-written | The tool's last try |
+|---|---|---|---|---|
+| Renewable gas | 1 | tool | 7.5, show | 6, not yet |
+| Renewable gas | 2 | hand | 7, show | 5, not yet |
+| Renewable gas | 3 | tool | 7.5, show | 6, not yet |
+| Uranium | 1 | hand | 7.5, show | 6, not yet |
+| Uranium | 2 | tool | 8, show | 6, not yet |
+| Uranium | 3 | hand | 7, show | 5.5, not yet |
+| Mean | | | 7.4 | 5.8 |
+
+Key: `rng_x` hand, `rng_y` tool; `uranium_x` tool, `uranium_y` hand.
+
+What to take from the table, and what not to.
+
+- All six readers forwarded the hand-written report and not the tool's. The gap is about a point and a half, the
+  same size as six tries of mending bought.
+- One reading of six reached 8, "a low 8". Samuel's bar is two readers at 8. A hand-written report from this store
+  is a 7 to 7.5, not yet an 8.
+- The tool's two reports had scored 7 and 7 (renewable gas) and 6 and 7 (uranium) with chain 975's readers, read
+  alone. Beside a better report they scored 5 to 6. Part of that is contrast: a reader who has just seen the sum
+  done marks its absence. A score is not an absolute.
+- The author of the hand-written reports had read the verdicts first and knew what readers wanted. Section 5 tests
+  whether a fresh agent with a brief does as well.
+
+The one reason each reader gave, in their words:
+
+- "It shows a partner how the money in this market is made, and the other leaves him to work it out from the same
+  facts."
+- "It puts the facts together, where the other lists the same facts and leaves the reader to do it."
+- "It says what the market is and proves it from figures a reader can redo."
+- "It does the sums a partner would otherwise have to do alone." (twice, in nearly the same words)
+- "It works the facts into the sums a partner would do."
+
+## 3. Line by line: what the hand-written report does, and the rule of the tool that forbids it
+
+The tool's rules are quoted from its own prompt (the rule paragraph of `01_structure-scope-trends-timing.md`, whose
+sentences are numbered here from 0, and the system text above it) and from `warehouse/thesis/run.py`.
+
+| # | What the hand-written report does | The words that show it | What the tool does in that place | The rule or mechanism that forbids it |
+|---|---|---|---|---|
+| 1 | Opens with a page of findings, each setting one fact against another | "Buyers pay yesterday's prices; the market quotes today's" (uranium, finding 2) | Opens on "Scope and definitions". No section says what the report found. All three investors of part B stopped before the tool's best section | The schema has no field for a finding or a summary. Rule 10: "Say a fact once, in the place it belongs; do not repeat a sentence across places" |
+| 2 | Works out what a unit earns and costs | Landfill "about 33" against dairy "about 99" per MMBtu; break-even RIN "about USD 1.11" | The same inputs are spread over Timing and the company rows | System text: "Every number must be written exactly as the cited source gives it." `run.py` line 5552: a sentence "holding a number no source holds" is cut |
+| 3 | States what the market is worth to its buyers | "What they bought in 2025 cost them about USD 4.1 billion; the same amounts at the market prices of late 2026 come to about USD 6.8 billion" | Nothing | Rule 19: "Never write a market size, a growth rate to a future year or any forecast of a market's value, whoever published it" |
+| 4 | Reads a series over its whole length | D3 price by year from 2013; LCFS from 2019 with its high of February 2020; US output by quarter and by facility | Reads the last 240 values and calls the window's first week a high: "29% below the USD 128.17 of the week beginning 9 May 2022" | `run.py` lines 1959, 2720 and 4103 (the 240 values drawn). Rule 33: "Never state a number from this list ... say in words where the latest value stands against them" |
+| 5 | Chooses the series that decide the argument, as many as it needs | Generation against the requirement; stations as the limit on demand; stocks; output by mill | Three or four trends, one for each series the code lists, each alone | Rule 24: "Write 4 trends, each about a subject that one of the series listed below measures"; rule 32: "Use each id once"; "a development no listed series measures belongs in timing's changed events or in the capital rows, not in a trend" |
+| 6 | Gives a section a title that says what was found | "US mining is small, late and one mill" | "The average enrichment price paid rose in 2025 from its 2024 low" | Rule 28: a trend's title "states no figure". Rule 23: "a title gives no cause and no comparison its series cannot show" |
+| 7 | Does the sum that decides the market | "For 2028 the dated US additions are 700,000 SWU. That leaves about 2.6 million SWU of the 2025 Russian volume to come from somewhere else" | Each plant's date sits in its own row. Readers asked for this sum in five tries and never got it | No field holds a comparison across rows. The number check (row 2). Rule 15: "A forecast is never set against a later count of the same thing" |
+| 8 | Reads across facts to say what a series means | "So 2026 is a year of growth. But the growth is one mill's" | "US uranium output rose in 2025, before a third-quarter fall in 2026": the reader who scored it 6 called this the blocking fault | Rule 1: "the claim in one or two sentences as the sources state it". Rule 23: a Fact says "what its series measures and nothing more" |
+| 9 | Arranges the companies by their place in the chain, with status, what each has and its latest money, and a list of where private money can enter | Four tables in renewable gas, four in uranium, then "Where a private investor can enter" | One table of 35 to 45 rows of prose in no order. Two investors of part B stopped at its seventh row | Rule 16: the report "never ranks companies". The Companies section is printed by code from the store's rows, one row a company |
+| 10 | Uses what stands on a cited page beside the fact first taken from it | Tax credits sold at "about 91 cents on the dollar" where the tool wrote "at face value"; OPAL's owner buying at USD 0.69; Ur-Energy putting off 600,000 pounds | A quarter of all faults in 112 readings were facts left on a cited page | Rule 8: "the tool prints the checked events of the year itself". The writer never composes the events, so what an event line omits is never looked for |
+| 11 | Says a thing once | The Russian share is given in section 3.1 and referred to after | "Executive Order 14436 three times"; "the requirement is stated three times" | Rule 10 asks for it, and the assembly defeats it: Trends, Timing, Risks, the key figures and the twelve months are each filled or printed apart and none sees the others |
+| 12 | Writes a computed figure as a figure | "1,268.7 million" | "about twelve hundred and sixty-nine million" | The number check cuts a figure that no cited passage holds, so a sum was spelled in words to pass it (`run.py` line 6782 records readers taking this for "a program avoiding its own number check") |
+| 13 | Says what it leaves out and why | "The store holds no long-term SWU price ... its absence is a gap of this report" | "not disclosed" in a cell | No field |
+
+Rows 2, 3, 4, 7 and 12 are one rule seen five times: a number must stand in a cited passage. It was written to stop
+invented figures, and it does. It also stops arithmetic, and arithmetic is what the readers call analysis.
+
+## 4. What the tool's report does better, and what the hand-written ones got wrong
+
+A mend must keep the first list and stop the second.
+
+The tool's reports, in the readers' words:
+
+- name the investors of every round and date every company row;
+- keep done apart from planned in each entry ("The license is issued, but the plant is not certain");
+- keep status words exact ("agreed and not closed");
+- give each risk its mechanism and what is not known;
+- never speak of their own workings.
+
+The hand-written reports' faults, none of them a false fact:
+
+- a first-page claim stronger than its section ("bought RNG businesses, in deals of up to USD 2.97 billion", of a
+  sale agreed and not closed);
+- a heading its rows contradict ("Listed producers, mostly RNG" with an ethanol company under it; "three" on page
+  one, six rows in the table);
+- a run-rate set in a table of counts;
+- a total that takes in money from before the year (Uranium Energy Corp's year begins in August 2025) or from a
+  buyer of fuel (X-energy's listing);
+- a licence's ceiling counted as a plan; one plant's cost offered as the market's;
+- the words "the store", eleven times, and two lines that only state a rule.
+
+Every one of these is a thing a check can find: page one against the body, a count against its rows, a period
+against the window, a forbidden word. They are the faults of a writer with no editor, and they are fewer and
+cheaper than the faults of an assembly.
+
+What neither can mend. Both reports of each pair share the store's gaps, and every reader found the same ones with
+thirty searches: Uranium Digital's round given as not disclosed (USD 16.5 million, reported 5 November 2026);
+Nusano given no round; General Matter with no amount; a fourth conversion developer missing; the split of one
+closing payment in renewable gas. The distance from 7.5 to 8 is mostly here, in search, not in writing.
+
+## 5. A fresh agent with a brief
+
+See the judgment page for the result: two agents that had seen no verdict were given
+`docs/state/c995/agent_writer_brief.md`, a niche's store (`runs/c995/store/`, cut from the tool's own first prompt
+without its rules) and the tables, and wrote `docs/state/c995/agent/lng_agent.md` and `ev_agent.md`. Their token
+counts are the measure of what an agent-written report costs.
