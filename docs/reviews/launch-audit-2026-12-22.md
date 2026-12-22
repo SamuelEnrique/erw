@@ -192,9 +192,9 @@ here before it was taken.
 |---|---|
 | Research | no row: what it needs is written in its line below, or is a ruling |
 | Ask | C990-15 |
-| Grid, the Lower 48 | C990-1 |
+| Grid, the Lower 48 | C990-1, C990-45 |
 | Grid, one grid (ERCOT) | C990-1 |
-| Datacenters: what one pays | C990-3 |
+| Datacenters: what one pays | C990-3, C990-44 |
 | Batteries | C990-2, C990-5, C990-26 |
 | Generators | C990-2, C990-10 |
 | Price board | C990-7, C990-8, C990-2, C990-26 |
@@ -307,7 +307,7 @@ Ready with mends. It cannot answer before the API key reopens on 1 January; then
 
 Ready with mends. The seven-day mix chart is painted over in red once a day: a drawing fault.
 
-**Loads:** yes, 0.7 s here; 6,124 px long on a phone. **Values:** 25 checked, all match. **License needed:** 0. **Charts:** mouse 3 of 3, finger 3 of 4. **Thirty seconds:** Clear: how much power, from what. **Phone:** The mix table loses Hydro and Other; Ask falls to the bottom. **Unfinished or machine-made:** Prints 176,756,507.01 MWh; five kinds of fold; table names in the notes. **Rows:** C990-1.
+**Loads:** yes, 0.7 s here; 6,124 px long on a phone. **Values:** 25 checked, all match. **License needed:** 0. **Charts:** mouse 3 of 3, finger 3 of 4. **Thirty seconds:** Clear: how much power, from what. **Phone:** The mix table loses Hydro and Other; Ask falls to the bottom. **Unfinished or machine-made:** Prints 176,756,507.01 MWh; five kinds of fold; table names in the notes. **Rows:** C990-1, C990-45.
 
 ### Grid, one grid (ERCOT), `/grid?grid=ercot`
 
@@ -319,7 +319,7 @@ Ready with mends. The same broken chart, and "today", "yesterday" and "newest" n
 
 Ready with mends. On a phone the chart stops at 2021 and the answer is under a screen of inputs.
 
-**Loads:** yes, 1.6 s here; 12,867 px long on a phone. **Values:** 198 checked, all match. **License needed:** 0. **Charts:** mouse 1 of 1, finger 1 of 1. **Thirty seconds:** Clear: 33.93 USD/MWh, USD 29.72 million a year for 100 MW. **Phone:** Years 2022 to 2026 off screen; cost, scarcity and carbon tables cut. **Unfinished or machine-made:** Scenario A and B open identical, so rows read "none" and "No difference". **Rows:** C990-3.
+**Loads:** yes, 1.6 s here; 12,867 px long on a phone. **Values:** 198 checked, all match. **License needed:** 0. **Charts:** mouse 1 of 1, finger 1 of 1. **Thirty seconds:** Clear: 33.93 USD/MWh, USD 29.72 million a year for 100 MW. **Phone:** Years 2022 to 2026 off screen; cost, scarcity and carbon tables cut. **Unfinished or machine-made:** Scenario A and B open identical, so rows read "none" and "No difference". **Rows:** C990-3, C990-44.
 
 ### Datacenters: the tracker, `/datacenters`
 
