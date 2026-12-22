@@ -21,7 +21,7 @@ Every figure is modeled under the record's assumptions. The carbon is at the bal
 ## Where records come from
 
 - **The battery tab** (`/cost-of-power/battery`, internal view): "Record this comparison" keeps scenarios A and B as they are set. The dollars are each scenario's NPV to equity over the life, from the tab's own model. The tons are the CO2 avoided over the tab's last twelve months (`docs/methods/battery_carbon.md`). The record is kept in that browser's `localStorage` under `erw.decisions.v1` and is never sent anywhere. Removing it from the page removes it from the browser.
-- **Three worked records**, built from real rows by `warehouse/derived/decision_records.py` (into `site/data/decisions/worked.json`) and by `site/lib/decisionworked.ts`. No figure is typed by hand. `node --import ./scripts/alias-register.mjs scripts/c820-decisions-print.mjs`, run from `site/`, prints them as the page computes them.
+- **Four worked records**, built from real rows by `warehouse/derived/decision_records.py` (into `site/data/decisions/worked.json`) and by `site/lib/decisionworked.ts`. No figure is typed by hand. `node --import ./scripts/alias-register.mjs scripts/c820-decisions-print.mjs`, run from `site/`, prints them as the page computes them.
 
 ## The worked records
 
