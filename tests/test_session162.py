@@ -284,7 +284,9 @@ class ThePage(unittest.TestCase):
         fetches = re.findall(r"fetch\(([^)]*)\)", code)
         self.assertEqual(len(fetches), 1)                                  # one request: the static price file, by grid and year
         self.assertIn("`/seller/prices/${grid}_${year}.json`", fetches[0])
-        self.assertIn('credentials: "omit"', fetches[0])
+        # session 30025: the files under /seller/ are closed without the site's sign-in (proxy.ts, session 12210), so the request
+        # carries it; the profile is in no request either way (the words above, and the one address below holds a grid and a year)
+        self.assertIn('credentials: "same-origin"', fetches[0])
         self.assertIn("new FileReader()", code)                            # a file is read on the device
 
     def test_no_method_prose_on_the_new_faces(self):

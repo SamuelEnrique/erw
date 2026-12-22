@@ -5,12 +5,12 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
-0. Live, each with 0 differences in 29 pages: landings 1 to 9, 11 and 12 (the last at 07:56 UTC, 22 December).
-1. On GitHub: landing 13 (`d287396978`). In its gate: landing 10 (`a423b1ea78`, second try).
+0. Live, each with 0 differences in 29 pages: landings 1 to 9, 11, 12 and 13 (the last at 08:48 UTC, 22 December).
+1. On GitHub: landing 10 (`a423b1ea78`). Gated clean, next to push: landing 14 (`b370412449`). In its gate: landing 15.
    The steps are scripts (`runs/c970/`): `cycle.sh <gated N>` lands N; `land_after.sh <N> 18` waits, takes the after snapshot
    and compares; `next_gate.sh <gated N> <next X>` readies X and starts its gate. Each stops at the first thing not clean.
 2. Waiting, in this order, each its own gate (`runs/c970/gate.sh`, from a full checkout: it refuses a sparse one) and
-   landing, each branch holding the ones before it: `wip/c970-land14`, `15`, `16`.
+   landing, each branch holding the ones before it: `wip/c970-land16`, `17`.
    The local branches `task/c970-land-N` are merged forward; push each to its `wip/` name before its gate. After gate 13,
    `site/scripts/check-390.mjs` on its own build: the grid pages must read 390/390.
 3. **By 17:00 UTC on 22 December, landings 10, 14, 15 and 16 must be on main**, or these thirteen new tables must be set aside from
@@ -157,3 +157,12 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   (`eia_wood_pellets_monthly`, `eia_capacity_factors_monthly`), by the codebook's own builder; what a row is and what each
   variable means come from the method notes (`runs/c970/codebook_hand.py`). My filter of touched tests had left out the tests that
   read only `coverage.csv`: those 123 files were run on the last branch, 1,633 tests, no failure.
+- 08:30 Gate 10 clean on its second try; 08:48 landing 13 live, 0 differences; 08:59 gate 14 clean.
+- 09:09 **All 194 pages opened in a real browser** (`runs/c970/browser_scan.mjs`, at 1,280 and at 390 px): no script error, no console
+  error, no empty chart, no picture missing, no block left waiting. **Two failed requests, one fault, session 30025, landing 17:** on
+  `/cost-of-power/seller` the box for a reader's own plant said "The prices of 2026 could not be read". The files under `/seller/`
+  were closed to a request without the site's sign-in on 4 December (session 12210), and the page asked without it. It now asks as
+  every other file on the page is asked for. In the browser: 404 before, 200 with the sign-in. What a reader pastes is still in no
+  request. A test now refuses any page that asks our own server without the sign-in.
+- Seen, not mended, a design question: on `/policy?view=monitor` the chart by sector leaves out the name of its last bar, since the
+  shared chart leaves out a name that has no room; its Table button gives them all.
