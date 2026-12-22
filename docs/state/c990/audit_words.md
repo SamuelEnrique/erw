@@ -25,18 +25,26 @@ are off screen, the first lines are table names and licenses, and few pages say 
 
 ## What each page needs once window 1's mends are on main
 
-Window 1 (chain 970) took this audit's rows the same day and wrote mends for 48 of the 54, in landings 21 to 43. **None was on main at
-15:59 UTC;** they land one at a time after 16:15 UTC. All were built together on this machine and the pages read again: each does
-what its row asks, two with a small rest that the row names. No page is wider than a phone, and no figure read disagrees with its table.
-One cannot be proved before it lands: the price board's Texas prices, four weeks old, move the first night after landing 40.
-The verdicts in this audit stay those of main until each lands. After that:
+Window 1 (chain 970) took this audit's rows the same day and wrote mends for 48 of the first 54, in landings 21 to 43; landings 44
+to 53 mend faults the tables name without a row (owners named in words, constraints said in words, the seven big grids named in the
+network picture, whole megawatts). **None was on main at 17:04 UTC;** they land one at a time once GitHub's daily run has pushed.
+All were built together on this machine at 16:53 UTC and every page read again at both widths: no page is wider than a phone, and
+15,680 of 15,708 figures match their tables. The rest have a cause that is not the page: a day of carbon loaded after the build's
+copy, the closed pages of held grids, and five of the paused Roundup's November figures, older than the live set appears to keep.
+One mend cannot be proved before it lands: the price board's Texas prices, four weeks old, move the first night after landing 40.
+The verdicts in this audit stay those of main until each lands.
+
+**Four fresh readers (AI agents) of that build** changed three pages. Congestion: would now stay and send it to a trader. Policy: would
+send it from a desk, but found passed deadlines told as present ones, in 17 of the 50 rows drawn first (C990-55, new). Datacenters:
+would send the signed gigawatts table and warn a colleague to stop there. The network picture: still would not send it (C990-56,
+new). After the landings:
 
 - **Nothing named left (44):** Grid, the Lower 48; Grid, one grid (ERCOT); Datacenters: what one pays; Queues; Policy; Companies; Games: the battery; Home; Power prices; One hub's prices; Where power is cheap; Supply and trade; Datacenters: grid by grid; What Texas's batteries were awarded; What a battery saves a customer; Local impact; Grid: how clean; Flex Alert scorecard; Demand growth; Grid conditions; Explorer: queues; Map: queues; Storage: who owns it; Energy per AI query; A research card; Policy: the monitor; Events; Event: Uri; Event: Elliott; Event: COVID; Event: California 2020; Event: California 2022; Event: Texas 2023; Event: cold of 2025; Event: heat of 2025; Event: cold of 2026; One company; A problem set on events; Tour; Data and methods; Data faults; Terms; Privacy; The in-review page.
 - **Only your word on downloads left, question 2 (18):** Storage; Curtailment; Project map; ERCOT peak premium; Severance tax; Severance tax for a lease; Consumption by sector; Where and when power is spare; ERW forecast; Every state; Explorer: ERCOT peak premium; Explorer: demand growth; Map: resources; Queues outside the seven grids; Datacenters: large load by grid; Storage: the build-out; Batteries in every place; Industry's energy.
 - **More left (14):** Research (no row: its line says why); Ask (C990-15); Batteries (questions 1 and 2); Generators (question 1); Price board (question 2, and closed files, C990-2); About (no row: its line says why); Grid: the network (no row: its line says why); Grid: exchange (no row: its line says why); Congestion (no row: its line says why); Ask ERCOT (C990-15); A problem set (C990-2); Demo: battery (C990-39); Demo: network (C990-39); Demo: datacenter (C990-39).
 
 "Nothing named left" is not praise: a page's line in the tables may still name a weakness no row was written for. **What is left
-after the landings is almost all yours:** questions 1 and 2, your paragraph on About, the Research findings, and the four demo pages,
+after the landings is mostly yours:** questions 1 and 2, your paragraph on About, the Research findings, and the four demo pages,
 which are open now and so wait for your yes (`wip/c970-demos`). The tag that keeps search engines away (C990-4) stays on until you say
 to open.
 
@@ -57,7 +65,8 @@ Each was looked for in your decided rulings and is not answered there.
    themselves when the license is settled. Say so only if you want them shown before that.
 4. **May the LNG report be the one Thesis Builder shows?** Today the tool shows none, and it is a form nobody may use. Chain 995 had
    an agent write four reports from the tool's store. After two passes of mending, **the one on LNG export terminals has met your
-   bar: two fresh readers, each alone, gave it 8 and 8**, and two more with fuller web search gave it 8 and 8 again. All four are AI agents.
+   bar: two fresh readers, each alone, gave it 8 and 8**, two more with fuller web search gave it 8 and 8 again, and so did two of a fourth version, the one to show
+   (`docs/state/c995/agent/lng_agent4.md`). All six are AI agents.
    Wood pellets stayed at 7 and 7; EV charging and geothermal had 7 and 7. Recommended: read the LNG report yourself
    (`docs/state/c995/agent/lng_agent3.md` on `wip/c995-judgment`); if you like it, show that one and keep the button that writes a new
    one shut. The page also needs a public kind of viewer: a visitor gets 404 whatever the release line says. This audit did not
