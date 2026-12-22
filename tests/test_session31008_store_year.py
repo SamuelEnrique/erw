@@ -959,6 +959,8 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
                               row("Beta", "federal selection for two projects, award still to be negotiated", "up to approximately 35 million USD")], lambda *_: None)["text"]
         self.assertIn("Alpha's: conditional commitment for a federal loan, up to USD 4.8 billion", got)
         self.assertNotIn("Beta", got)
+        small = R.lead_of_rows([row("Alpha", "conditional commitment for a federal loan, not closed", "up to 4.8 billion USD"), row("Gamma", "federal research award", "6.3 million USD")], lambda *_: None)["text"]
+        self.assertEqual((small.count("Alpha's"), small.count("Gamma")), (1, 0))      # a sum a hundredth of it leads nothing
         self.assertIn("up to approximately USD 35 million", R.lead_of_rows([row("Beta", "federal award", "up to approximately 35 million USD")], lambda *_: None)["text"])
 
     def test_a_sum_a_page_writes_out_whole_is_the_same_sum(self):
