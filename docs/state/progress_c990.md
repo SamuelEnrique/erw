@@ -33,6 +33,9 @@ Do not edit the audit itself. Push with `bash docs/state/c990/tools/push.sh`, wh
 - 12:52 main read at `a8fe77a3a0` (chain 970, landings 16 and 17). One site file changed since the audit's base
   `578d7259fe`: `SellerProfile.tsx` now sends the site's sign-in with its price request. That mends the own-plant tool for a
   signed-in reader; `proxy.ts` still refuses a visitor every file under `/seller/`, so Generators' verdict stands.
+- 13:25 main unmoved at `a8fe77a3a0`. Read the other windows' branches: chain 995's four agent-written reports (question 4
+  now names them), chain 985's design directions (question 7, new), chain 970's landing 18 (an empty queue's words on a grid
+  page; no verdict moves). None of rows C990-1 to 48 is taken yet.
 
 ## Settled, so that nobody looks again
 

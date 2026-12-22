@@ -38,12 +38,21 @@ Each was looked for in your decided rulings and is not answered there.
 3. **May the map show its 278 datacenters?** They are rows of the table held for a license, the same reason the Datacenters
    tracker waits. It was asked on 11 and 16 November and is still open. Recommended: no, take them off the map before it
    opens (row C990-43); the plants, the queues and the resource layers stay.
-4. **Which reports does Thesis Builder show?** Without one or two finished reports that you approve it is a form nobody may
-   use. (Your launch list of 20 October already leaves it out.) It also needs a public kind of viewer; today a visitor gets 404 whatever the release line says.
+4. **Which reports does Thesis Builder show?** Today it shows none, and it is a form nobody may use. **There is now something to
+   choose from:** chain 995 had an agent write four reports from the tool's store (EV fast charging, LNG export terminals, wood
+   pellets, geothermal). Two fresh readers read each alone: all eight said show, at 7 or 8, none with a blocking fault. Your bar
+   is 8 and 8, and none has it. LNG and pellets are nearest, at 7 and 8 each. Recommended: finish LNG's four named mends, have it read again,
+   and decide on that report. The page also needs a public kind of viewer: a visitor gets 404 whatever the release line
+   says. Read `docs/reviews/review-2026-12-22-thesis-judgment.md` on `wip/c995-judgment`; this audit did not read the reports.
 5. **More findings for Research.** The 14 you approved ended on 17 December, so on 4 January "Today's finding" would be 18
    days old. Recommended: approve at least 14 more before the day.
 6. **Ask's ceiling.** USD 3 a day and USD 30 a month, at about USD 0.043 a question, is about 70 questions a day for
    everybody, and the month's money lasts ten full days. Decide whether launch month gets more.
+
+7. **Pick the designs before the first-screen mends land.** Chain 985 drew directions for the home page, Thesis Builder,
+   Research, Ask, the two Grid views, Datacenters, Batteries, Generators, the price board, Storage, Curtailment and Queues
+   (`docs/reviews/design-2026-12-21/README.md` on `wip/c985-launch`). A direction you pick redraws the first screen, so a mend of
+   that screen made first may be done twice. Mends of figures, charts and downloads hold either way.
 
 ## What is wrong across the whole site
 
