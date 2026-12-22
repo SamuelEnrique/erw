@@ -14,7 +14,8 @@ change the site):
 
 1. The project map says it draws "the datacenters the ERW holds" and one of the launch audit's reads counted 278 of
    them, while `datacenter_facilities` has needed a license since 21 October and the tracker says every row is held.
-   Not seen on a screen from here. `docs/reviews/review-2026-12-22-strangers.md`, item 1.
+   Not seen on a screen from here. `docs/reviews/review-2026-12-22-strangers.md`, item 1. Since confirmed on the
+   running page by the launch audit (its row C990-43 and its question 3).
 2. `/datacenters` and `/cost-of-power` each hold a ready view and a held view at one address, and a page's status is
    read from its path alone. Opening the ready view opens the held one. Same file, item 3.
 
@@ -113,7 +114,12 @@ They are in `docs/state/progress_c995.md`, with the time and the reason for each
 ## For Samuel's ruling
 
 1. The Thesis Builder: the recommendation on the judgment page, and whether 4 January sells reports on niches whose
-   store is built or holds the tool back.
+   store is built or holds the tool back. The report to read first is `docs/state/c995/agent/lng_agent4.md`: six
+   fresh readers of six gave it 8, each alone, over its last two versions.
+1a. The bar. One report meets "two fresh readers at 8, read alone". Every other agent-written report has every reader
+   saying show, no blocking fault, at 7 to 8. Is that enough to sell, or does each wait for its 8 and 8?
+1b. The readers' rule against "a trend or title about batteries or storage", for the home solar niche, where the
+   battery is part of what is sold. Both readers marked one title against it; the editor was told to reword it.
 2. The editor's standard: the proposal's ten survivors, read by you. And whether Thanksgiving and Black Friday are
    "postcards" kept apart from findings.
 3. The NVIDIA post's words, which are not in the repository: does it say how often such a day comes?
@@ -124,9 +130,12 @@ They are in `docs/state/progress_c995.md`, with the time and the reason for each
 
 Nothing is half-landed. If another window takes this up:
 
-- The other eight niches can be written the same way: `runs/c995/store_cut.py <niche>` (outside git, on lab-desktop)
-  cuts a store from chain 975's first prompt; the brief is `docs/state/c995/agent_writer_brief.md`. Geothermal and
-  home solar have no sixth try and need their newest prompt's path.
+- The other six niches (crude, curtailment, the queue, transferable credits, renewable gas and uranium, the last two
+  written only by hand) can be written the same way: `runs/c995/store_cut.py <niche>` or `<niche>:tN` (outside git,
+  on lab-desktop) cuts a store from chain 975's first prompt; the brief is now
+  `docs/state/c995/agent_writer_brief2.md`. The course that reached 8: writer, two readers alone
+  (`solo_brief.md`), an editor under `mend_brief2.md`, two new readers. Curtailment and the queue touch grids whose
+  figures the ERW may not show: check before choosing them.
 - The faults the blind readers found in the four new reports are listed in each `*_compare.md` under
   `docs/state/c995/verdicts/`; none was mended, so that the scores stay the scores of what was read.
 - The launch audit's pictures, when they reach `origin/wip/c990-launch-audit`, should be set against the strangers'
