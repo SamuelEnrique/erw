@@ -3,55 +3,55 @@
   {
    "id": "russia",
    "sentence": "In 2025 Russia enriched more uranium for America's reactors than America did: 26% of the work against 23%.",
-   "title": "Russia enriched more of America's<br>reactor fuel than America did",
+   "title": "Russia enriched more of America's<br>reactor fuel than America in 2025",
    "source": "Source: EIA, uranium marketing annual report, 2025, via ERW. Share of the enrichment work bought by the owners of US reactors, by country.",
    "size": 56
   },
   {
    "id": "offices",
-   "sentence": "America now spends more on building data centers than on building offices. In 2019 it spent eight times as much on offices.",
+   "sentence": "This year America spent more on building data centers than on building offices. In 2019 it spent eight times as much on offices.",
    "title": "America now spends more on new<br>data centers than on new offices",
-   "source": "Source: US Census Bureau, private construction spending, via ERW. Buildings only, not the computers in them. Dollars of each year.",
+   "source": "Source: US Census Bureau, private construction spending, via ERW. Buildings only, not the computers in them. January to August of each year.",
    "size": 55
   },
   {
    "id": "gas2002",
-   "sentence": "America switched on more gas power plants in 2002 alone than in the seven years from 2019 to 2025 together.",
+   "sentence": "By size, America switched on more gas power plants in 2002 alone than in the seven years from 2019 to 2025 together.",
    "title": "More gas power switched on in 2002<br>than in the last seven years",
    "source": "Source: EIA, generator inventory, October 2026, via ERW. By size and by the year a plant started, plants closed since included. The last seven years are 2019 to 2025.",
    "size": 53
   },
   {
    "id": "chinasolar",
-   "sentence": "China added more solar power in 2024 than America had in all by the end of that year.",
+   "sentence": "China added more solar power in 2024 than America had in all by the end of that year, even counting America's the larger Chinese way.",
    "title": "China added more solar in one year<br>than America has in all",
-   "source": "Source: EIA, solar capacity by country, 2024, via ERW. Rooftops included. China counts some panels by a larger measure; counted that way America has about 235.",
+   "source": "Source: EIA, solar capacity by country, 2024, via ERW. Rooftops included. China counts some panels by a larger measure; counted that way America has about 235 gigawatts.",
    "size": 55
   },
   {
    "id": "prompt",
    "sentence": "The average American home uses as much electricity in a day as 120,000 of Google's AI text prompts.",
-   "title": "A home uses as much electricity in a<br>day as 120,000 AI text prompts",
+   "title": "A home uses as much power in a day<br>as 120,000 of Google's AI prompts",
    "source": "Source: Google, its median Gemini text prompt, 2025; EIA, the average home, 2025, via ERW. Pictures, video and the training of the models are not in it.",
    "size": 52
   },
   {
    "id": "microsoft",
    "sentence": "Microsoft uses about as much electricity in a year as Denmark.",
-   "title": "Microsoft uses as much electricity<br>as Denmark",
+   "title": "Microsoft uses about as much<br>electricity as Denmark",
    "source": "Source: Microsoft, its year to June 2025, worldwide; EIA, countries, 2024, via ERW.",
    "size": 56
   },
   {
    "id": "bill",
-   "sentence": "After inflation, the average home's power bill is 8% higher than in 2021 and 5% lower than in 2010.",
-   "title": "After inflation, power bills were<br>higher in 2010 than they are now",
-   "source": "Source: EIA, home electricity sales, prices and customers, and the consumer price index, via ERW. The country's average; states differ widely.",
-   "size": 56
+   "sentence": "After inflation, the average home's power bill is up 8% since 2021. It is still 5% below 2010's, because homes use less.",
+   "title": "After inflation, power bills are up 8%<br>since 2021 but lower than in 2010",
+   "source": "Source: EIA, home electricity sales, prices and customers, and the consumer price index, via ERW. January to September. Homes use 7% less than in 2010; each kilowatt-hour costs 3% more.",
+   "size": 52
   },
   {
    "id": "energy",
-   "sentence": "America used no more energy in 2025 than in 2000.",
+   "sentence": "Inside its own borders, America used no more energy in 2025 than in 2000.",
    "title": "America uses no more energy<br>than it did in 2000",
    "source": "Source: EIA, primary energy consumption, 1973 to 2025, via ERW. All energy, cars and heating included. The energy used abroad to make imported goods is not in it.",
    "size": 58
@@ -66,14 +66,14 @@
   {
    "id": "netoil",
    "sentence": "Counting crude and fuels, America now sells more oil than it buys. In 2005 it bought 12 million barrels a day more than it sold.",
-   "title": "America now sells more oil<br>than it buys",
+   "title": "Counting fuels, America now sells<br>more oil than it buys",
    "source": "Source: EIA, weekly petroleum trade, via ERW. Crude oil and fuels together, 2026 to date. Of crude oil alone America still buys more than it sells.",
-   "size": 58
+   "size": 53
   },
   {
    "id": "eugas",
    "sentence": "In 2021 the EU bought five times as much gas from Russia as from America. In 2025 it bought almost twice as much from America.",
-   "title": "Europe now buys almost twice as<br>much gas from the US as from Russia",
+   "title": "The EU now buys almost twice as<br>much gas from the US as from Russia",
    "source": "Source: Eurostat, imports of natural gas by partner, the 27 countries of the EU, via ERW. By pipe and by ship, as each country reports the origin.",
    "size": 52
   },
@@ -86,7 +86,7 @@
   },
   {
    "id": "worldcoal",
-   "sentence": "In 2024 the world burned more coal, and America less, than in any year since at least 1980.",
+   "sentence": "The world burned more coal in 2024 than in any year since at least 1980. America burned the least.",
    "title": "The world burned record coal in 2024.<br>America burned its least since 1980",
    "source": "Source: EIA, coal consumption by country, 1980 to 2024, via ERW. Each line is set to 100 in 1980. In 2024 the world burned 9.7 billion tons and America 0.4.",
    "size": 51
@@ -107,63 +107,63 @@
   },
   {
    "id": "windy",
-   "sentence": "In the typical state with the most wind and solar power, home electricity prices rose 22% in ten years. In the typical other state, 32%.",
-   "title": "Power prices rose less in the states<br>with the most wind and solar",
+   "sentence": "In the ten states with the most wind and solar, home power prices typically rose 22% in ten years, no faster than elsewhere.",
+   "title": "Power prices rose no faster in the<br>states with the most wind and solar",
    "source": "Source: EIA, home electricity prices, 2015 to 2025, before inflation, and generation by state, 2025, via ERW. Outlined: the ten with the largest share of wind and sun.",
    "size": 55
   },
   {
    "id": "texas",
-   "sentence": "Texas makes almost twice as much electricity from wind and sun as California, rooftops included.",
+   "sentence": "Texas makes almost twice as much electricity from wind and sun as California. As a share of its own power, the two are even.",
    "title": "Texas makes almost twice as much<br>wind and solar power as California",
    "source": "Source: EIA, generation by state, 2025, with its estimate of small rooftop solar, via ERW.",
    "size": 55
   },
   {
    "id": "evs",
-   "sentence": "Only 2 of every 100 cars on American roads are electric.",
+   "sentence": "Only 2 of every 100 cars and light trucks on American roads are electric.",
    "title": "Only 2 of every 100 cars on<br>American roads are electric",
    "source": "Source: US Department of Energy (AFDC), light vehicles registered, 2025, via ERW. Fully electric; plug-in hybrids are less than one more.",
    "size": 58
   },
   {
    "id": "coalplant",
-   "sentence": "America's coal plants made about half the power they could in 2025. Nuclear plants made 91%.",
-   "title": "Coal plants now make about half<br>the power they could",
+   "sentence": "In 2025 America's coal plants made about half the power they could at full output. Nuclear plants made 91%.",
+   "title": "Coal plants made half the power<br>they could at full output in 2025",
    "source": "Source: EIA, capacity factors, 2025, via ERW. Part of the gap is plants running below full power, not standing still.",
    "size": 57
   },
   {
    "id": "reactors",
-   "sentence": "Only three of America's 95 nuclear reactors started up this century.",
+   "sentence": "Only three of America's 95 nuclear reactors started up this century: in 2016, 2023 and 2024.",
    "title": "Only three of America's 95 nuclear<br>reactors started up this century",
    "source": "Source: EIA, generator inventory, October 2026; Nuclear Regulatory Commission, reactors licensed to operate, via ERW.",
    "size": 56
   },
   {
    "id": "gasprice",
-   "sentence": "In 2025 natural gas cost Europe over three times what it cost America. From 2002 to 2005 it cost Europe less.",
+   "sentence": "Natural gas cost Europe less than America from 2002 to 2005. In 2025 it cost Europe over three times as much.",
    "title": "Natural gas costs Europe over three<br>times what it costs America",
    "source": "Source: World Bank, commodity prices, 2000 to 2025, via ERW. Wholesale: the Dutch and the Louisiana prices of today.",
    "size": 55
   },
   {
    "id": "venezuela",
-   "sentence": "In September America bought four times as much oil from Venezuela as from Saudi Arabia.",
+   "sentence": "America has bought more oil from Venezuela than from Saudi Arabia since April. In September it was four times as much.",
    "title": "America now buys more oil from<br>Venezuela than from Saudi Arabia",
    "source": "Source: EIA, crude oil imports by country, to September 2026, via ERW. EIA gives no figure for Saudi Arabia in July 2026.",
    "size": 56
   },
   {
    "id": "uranium",
-   "sentence": "America's mines gave 44 million pounds of uranium in 1980 and 2 million in 2025. Its reactors now buy 93% abroad.",
+   "sentence": "America's reactors bought 93% of their uranium abroad in 2025. American mines gave a twentieth of what they gave in 1980.",
    "title": "America's reactors now buy 93% of<br>their uranium abroad",
    "source": "Source: EIA, uranium production, 1949 to 2025, and marketing, 2025, via ERW. EIA withheld the figure for 2020.",
    "size": 56
   },
   {
    "id": "california",
-   "sentence": "California's grid has declared no power emergency since July 2023. In 2001 it declared one on 70 days.",
+   "sentence": "California's grid has declared no power emergency since July 2023. In 2022 it declared one on six days, in 2001 on 70.",
    "title": "California's grid has had no power<br>emergency since July 2023",
    "source": "Source: California ISO, history of grid emergencies, via ERW. Days with a stage 1 to 3 or an EEA 1 to 3. Emergencies on single lines are not counted.",
    "size": 56
@@ -177,7 +177,7 @@
   },
   {
    "id": "germany",
-   "sentence": "Germany gets more of its electricity from coal than America does: 22% against 17%.",
+   "sentence": "In 2025 Germany got more of its electricity from coal than America did: 22% against 17%.",
    "title": "Germany gets more of its power<br>from coal than America does",
    "source": "Source: Bundesnetzagentur (SMARD), Germany; EIA, United States, 2015 to 2025, via ERW.",
    "size": 57
@@ -191,21 +191,21 @@
   },
   {
    "id": "flare",
-   "sentence": "In 2024 American oil fields burned off or let go as much gas as 5.6 million homes use.",
-   "title": "Oil fields burned off as much gas<br>as 5.6 million homes use",
-   "source": "Source: EIA, natural gas vented and flared, 2024, and home use of gas, via ERW. Gas let go unburned is counted with it. It is 1% of the gas America uses.",
-   "size": 57
+   "sentence": "In 2024 America's oil and gas fields burned off or let go as much gas as 5.6 million homes use.",
+   "title": "Oil and gas fields burn off or let go<br>as much gas as 5.6 million homes use",
+   "source": "Source: EIA, natural gas vented and flared, 2024, and home use of gas, via ERW. The two are counted together. It is 1% of the gas America uses.",
+   "size": 52
   },
   {
    "id": "chips",
-   "sentence": "Spending on building American chip and electronics factories fell by almost half in a year. It is still seven times 2019's.",
-   "title": "Spending on new chip factories<br>has almost halved in a year",
+   "sentence": "Spending on building American chip and electronics factories fell by almost half in a year. After inflation it is still over five times 2019's.",
+   "title": "Spending on new chip and electronics<br>factories has almost halved in a year",
    "source": "Source: US Census Bureau, private construction spending, computer, electronic and electrical factories, via ERW. Buildings only. Dollars of each year.",
-   "size": 57
+   "size": 50
   },
   {
    "id": "texasoil",
-   "sentence": "In 2012 Venezuela pumped more oil than Texas. Texas now pumps six times as much as Venezuela.",
+   "sentence": "In 2012 Venezuela pumped more oil than Texas. In 2025 Texas pumped six times as much as Venezuela.",
    "title": "Texas now pumps six times<br>as much oil as Venezuela",
    "source": "Source: EIA, crude oil production by state and by country, yearly average to 2025, via ERW.",
    "size": 56
