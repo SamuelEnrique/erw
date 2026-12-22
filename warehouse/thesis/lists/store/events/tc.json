@@ -212,7 +212,7 @@
   },
   {
    "date": "2026-12-16",
-   "what": "Louisiana's utility commission approved seven gas units of about 5,300 MW and three batteries that Entergy Louisiana will build around its agreement with Meta for a data center in Richland Parish.",
+   "what": "Louisiana's utility commission approved seven generating units of about 5,300 MW in all and three batteries, tied to Entergy Louisiana's agreement to supply Meta's data center in Richland Parish.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "rank": 1,
    "parties": "Louisiana Public Service Commission; Entergy Louisiana; Meta",
@@ -228,7 +228,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc 4",
+      "by": "second reader, tc 4c",
       "day": "2026-12-22"
      }
     }
@@ -240,7 +240,7 @@
    "read": "2026-12-22",
    "said": "Today, the Louisiana Public Service Commission approved the energy infrastructure associated with Entergy Louisiana’s agreement supporting Meta’s data center investment in Richland Parish ... The Commission’s action approves seven additional generation units and three batteries ... The seven units will provide approximately 5,300 megawatts of new generating capacity",
    "checked": {
-    "by": "second reader, tc 4",
+    "by": "second reader, tc 4c",
     "day": "2026-12-22"
    },
    "state": {
@@ -254,7 +254,7 @@
     "publisher": "Entergy",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc 4b",
+     "by": "second reader, tc 4c",
      "day": "2026-12-22"
     }
    }
@@ -860,55 +860,6 @@
    }
   },
   {
-   "date": "2026-12-01",
-   "what": "Texas now makes the real cost of a connection public. Since January 2026 a transmission company must report, within 90 days of the end of each month, the total cost of connecting each new generator first energized in that month, any contribution the developer paid and any cost above the allowance. The Texas grid operator, ERCOT, publishes its first yearly report from April 2027.",
-   "kind": "market design or grid operator's rule",
-   "rank": 1,
-   "parties": "ERCOT; Texas transmission service providers",
-   "sources": [
-    {
-     "url": "https://www.ercot.com/files/docs/2026/11/30/December-1-2026-Planning-Guide.pdf",
-     "title": "ERCOT Planning Guide, 1 December 2026, section 5.2.8.4",
-     "page_age": "",
-     "passages": [
-      "Beginning in January 2026, within 90 calendar days from the end of each calendar month, a TSP must provide the following information for each new transmission-level generator with an Initial Energization date in that calendar month: ... The total cost of the interconnection incurred by the TSP ... Any contribution in aid of construction (CIAC) paid by the IE ... Any above-allowance costs incurred by the IE ... Beginning in April 2027 and every calendar year thereafter, ERCOT will publish an annual report on the ERCOT website"
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, tc 4",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "Beginning in January 2026, within 90 calendar days from the end of each calendar month, a TSP must provide the following information for each new transmission-level generator with an Initial Energization date in that calendar month: ... The total cost of the interconnection incurred by the TSP ... Any contribution in aid of construction (CIAC) paid by the IE ... Any above-allowance costs incurred by the IE ... Beginning in April 2027 and every calendar year thereafter, ERCOT will publish an annual report on the ERCOT website",
-   "checked": {
-    "by": "second reader, tc 4",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "still open",
-    "date": "2026-12-22",
-    "what": "ERCOT has put a monthly file of these costs beside its queue report since March 2026. It posts none for a month in which the companies report no cost.",
-    "pages": [
-     "https://www.ercot.com/gridinfo/resource"
-    ],
-    "said": "Starting March 2026, the monthly GIS report file series includes the Transmission Interconnection Costs Report. ... Note: If TSPs provide no costs for the previous month, a cost report will not be posted for that month.",
-    "publisher": "ERCOT",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, tc 4",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
    "date": "2026-12",
    "what": "The solar industry's association and Wood Mackenzie estimated that about 240 GW (direct current) of utility-scale solar began construction in time to keep its tax credits, with over 10 GW more of commercial and community solar.",
    "kind": "record or published count",
@@ -1002,6 +953,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, tc 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "what": "Fermi America said that the obligations under a customer's prepayment agreement had been fulfilled.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "Fermi America",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026122877/ea0313210-8k_fermi.htm",
+     "title": "Fermi Inc., Form 8-K of 23 November 2026",
+     "page_age": "",
+     "passages": [
+      "Date of Report (Date of earliest event reported): November 23, 2026 Fermi Inc. ... the obligations under the customer prepay agreement discussed on its previous earnings call have been fulfilled, and the amounts due thereunder have been funded to the Company."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4c",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Date of Report (Date of earliest event reported): November 23, 2026 Fermi Inc. ... the obligations under the customer prepay agreement discussed on its previous earnings call have been fulfilled, and the amounts due thereunder have been funded to the Company.",
+   "checked": {
+    "by": "second reader, tc 4c",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-23",
+    "what": "The amounts due under the agreement have been paid to the company.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2071778/000121390026122877/ea0313210-8k_fermi.htm"
+    ],
+    "said": "Date of Report (Date of earliest event reported): November 23, 2026 Fermi Inc. ... the obligations under the customer prepay agreement discussed on its previous earnings call have been fulfilled, and the amounts due thereunder have been funded to the Company.",
+    "publisher": "Fermi America",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 4c",
      "day": "2026-12-22"
     }
    }
@@ -5698,6 +5698,55 @@
   },
   {
    "date": "2026-01",
+   "what": "Texas now makes the real cost of a connection public. Since January 2026 a transmission company must report, within 90 days of the end of each month, the total cost of connecting each new generator first energized in that month, any contribution the developer paid and any cost above the allowance. The Texas grid operator, ERCOT, publishes its first yearly report from April 2027.",
+   "kind": "market design or grid operator's rule",
+   "rank": 1,
+   "parties": "ERCOT; Texas transmission service providers",
+   "sources": [
+    {
+     "url": "https://www.ercot.com/files/docs/2026/11/30/December-1-2026-Planning-Guide.pdf",
+     "title": "ERCOT Planning Guide, 1 December 2026, section 5.2.8.4",
+     "page_age": "",
+     "passages": [
+      "Beginning in January 2026, within 90 calendar days from the end of each calendar month, a TSP must provide the following information for each new transmission-level generator with an Initial Energization date in that calendar month: ... The total cost of the interconnection incurred by the TSP ... Any contribution in aid of construction (CIAC) paid by the IE ... Any above-allowance costs incurred by the IE ... Beginning in April 2027 and every calendar year thereafter, ERCOT will publish an annual report on the ERCOT website"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4c",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Beginning in January 2026, within 90 calendar days from the end of each calendar month, a TSP must provide the following information for each new transmission-level generator with an Initial Energization date in that calendar month: ... The total cost of the interconnection incurred by the TSP ... Any contribution in aid of construction (CIAC) paid by the IE ... Any above-allowance costs incurred by the IE ... Beginning in April 2027 and every calendar year thereafter, ERCOT will publish an annual report on the ERCOT website",
+   "checked": {
+    "by": "second reader, tc 4c",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-22",
+    "what": "ERCOT has put a monthly file of these costs beside its queue report since March 2026. It posts none for a month in which the companies report no cost.",
+    "pages": [
+     "https://www.ercot.com/gridinfo/resource"
+    ],
+    "said": "Starting March 2026, the monthly GIS report file series includes the Transmission Interconnection Costs Report. ... Note: If TSPs provide no costs for the previous month, a cost report will not be posted for that month.",
+    "publisher": "ERCOT",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 4c",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-01",
    "what": "The Bonneville Power Administration, the federal grid owner of the Northwest, reported the first phase of a study of connection requests in groups: 167 requests for about 61,100 MW. One of them, a 100 MW solar and battery project in Washington State, was given an estimate of USD 107 million to connect, or USD 1,070 per kW (computed).",
    "kind": "record or published count",
    "rank": 1,
@@ -6001,6 +6050,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, tc 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2022-12",
+   "what": "Idaho National Laboratory's guide to case studies of grid enhancing technologies was published.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Idaho National Laboratory",
+   "sources": [
+    {
+     "url": "https://www.osti.gov/api/v1/records?title=Case%20Studies%20Grid%20Enhancing%20Technologies",
+     "title": "A Guide to Case Studies of Grid Enhancing Technologies, record of the Office of Scientific and Technical Information",
+     "page_age": "",
+     "passages": [
+      "\"title\": \"A Guide to Case Studies of Grid Enhancing Technologies\", \"contract_number\": \"AC07-05ID14517; \", \"publication_date\": \"2022-12-01T00:00:00Z\" ... \"research_orgs\": [ \"Idaho National Laboratory (INL), Idaho Falls, ID (United States)\" ]"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4c",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "\"title\": \"A Guide to Case Studies of Grid Enhancing Technologies\", \"contract_number\": \"AC07-05ID14517; \", \"publication_date\": \"2022-12-01T00:00:00Z\" ... \"research_orgs\": [ \"Idaho National Laboratory (INL), Idaho Falls, ID (United States)\" ]",
+   "checked": {
+    "by": "second reader, tc 4c",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2022-12",
+    "what": "One case in it, of about 2021: PPL put 18 line rating sensors on three 230 kV circuits in Pennsylvania for under USD 1 million in all. Rewiring was estimated at USD 0.5 million a mile and a second circuit at USD 2 to 3 million a mile.",
+    "pages": [
+     "https://inl.gov/content/uploads/2023/03/A-Guide-to-Case-Studies-for-Grid-Enhancing-Technologies.pdf"
+    ],
+    "said": "DLR Ampacimon w/PPL ... 2021 ... Deployed 18 sensors across 3 circuits of 230 kV line. ... Pennsylvania ... Reconductor costs were estimated at $0.5 million/mile, double circuit costs were estimated at $2-3 million/mile. The DLR installation is under $1million in total cost.",
+    "publisher": "Idaho National Laboratory",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 4c",
      "day": "2026-12-22"
     }
    }

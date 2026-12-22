@@ -1392,26 +1392,6 @@
    }
   },
   {
-   "name": "defer",
-   "figure": "600,000",
-   "what": "Ur-Energy's 2026 deliveries put off, pounds",
-   "how": "a + b + c",
-   "in": {
-    "a": [
-     150000,
-     "S27"
-    ],
-    "b": [
-     150000,
-     "S27"
-    ],
-    "c": [
-     300000,
-     "S27"
-    ]
-   }
-  },
-  {
    "name": "foreign",
    "figure": "93",
    "what": "uranium of foreign origin in 2025's deliveries, percent",
@@ -1503,26 +1483,6 @@
     "b": [
      185.53,
      "S180"
-    ]
-   }
-  },
-  {
-   "name": "dep",
-   "figure": "17.3",
-   "what": "Ur-Energy's cash deposits for deliveries put off, USD million",
-   "how": "a + b + c",
-   "in": {
-    "a": [
-     4.1,
-     "S27"
-    ],
-    "b": [
-     4.2,
-     "S27"
-    ],
-    "c": [
-     9.0,
-     "S27"
     ]
    }
   },
@@ -1674,7 +1634,7 @@
    "why": "S11, S12, S29, S67, S165, S166 and S180 opened and searched for 'declined', 'share price', 'stock price', 'price of our': only general risk sentences and the prices themselves."
   },
   {
-   "said": "no sum stands on the pages of theirs",
+   "said": "the pages cited here give no sum",
    "why": "S26, S127, S128, S30 and S149 opened and searched for 'million' and 'Series': no sum for these three companies."
   },
   {
