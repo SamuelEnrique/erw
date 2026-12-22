@@ -11,7 +11,7 @@ const LOOK = String.raw`(() => {
   const empty = [];
   for (const s of document.querySelectorAll("svg")) if (seen(s) && s.getBoundingClientRect().width > 120 && !s.querySelector("path,rect,line,circle,polyline,polygon,text,use,image,ellipse")) empty.push("svg " + at(s));
   for (const c of document.querySelectorAll("canvas")) if (seen(c) && c.width > 120) { try { const x = c.getContext("2d"); if (x) { const d = x.getImageData(0, 0, c.width, c.height).data; let k = 0; const first = d[0] + "," + d[1] + "," + d[2] + "," + d[3]; for (let i = 0; i < d.length; i += 404) if (d[i] + "," + d[i + 1] + "," + d[i + 2] + "," + d[i + 3] !== first) k++; if (k < 3) empty.push("canvas " + at(c)); } } catch { /* tainted or webgl */ } }
-  for (const e of document.querySelectorAll("[_echarts_instance_],[data-chart]")) if (seen(e) && !e.querySelector("canvas,svg")) empty.push("chart frame " + at(e));
+  for (const e of document.querySelectorAll("[_echarts_instance_],[data-chart]")) if (seen(e) && !e.matches("canvas,svg") && !e.querySelector("canvas,svg,table")) empty.push("chart frame " + at(e));
   const bare = [...document.querySelectorAll("table")].filter((t) => seen(t) && t.querySelector("thead") && !t.querySelector("tbody tr")).map(at);
   const text = document.body.innerText; const words = [];
   for (const re of [/^\s*(loading|reading|waiting|please wait)[^\n]{0,80}$/gim, /could not (be )?(read|load|reach)[^\n]{0,120}/gi, /\bNaN\b|\bundefined\b|\[object Object\]|Invalid Date|\bInfinity\b/g, /application error[^\n]{0,80}/gi, /something went wrong[^\n]{0,80}/gi, /failed to [^\n]{0,80}/gi, /HTTP [45]\d\d/g])
