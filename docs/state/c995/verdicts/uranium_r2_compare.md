@@ -28,4 +28,4 @@ Is either an 8 or more?
 17. Give X-energy's first day of trading, 24 April 2026, and one date for LIS; retitle "Where a private investor can enter".
 18. Word the two headlines to what the sums hold: 23.8 million SWU includes running capacity and licence ceilings; USD 1,250 a SWU is one plant.
 19. What stands between X and a 7: cut every repeated paragraph, draw at least the 2028 sum, fix the same two rounds, tell enCore's state, and either drop Antares from Capital or add X-energy by the same rule.
-20. A mend should carry over from X to Y the Risks table, the row dates and the investors of each round; and from Y to X nothing by halves: the sums are the report.
+20. A mend of Y should take from X the Risks table, the row dates and the investors of each round, and should not lose Y's sums, which are what make it worth forwarding.
