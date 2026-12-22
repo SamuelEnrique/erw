@@ -3,7 +3,8 @@
 Energy Research Warehouse (ERW), chain 990, 22 December 2026, from the portable laptop. Fourth version, corrected after
 two second readers tried to refute it (section "What the second readers changed"),
 and kept current until the chain ends. Read on `origin/main` at `578d7259fe`, a production build on this machine with every page's release
-line opened, as a visitor with no cookie. Nothing was landed and production was not touched.
+line opened, as a visitor with no cookie. Nothing was landed and production was not touched. Main was read again at
+`a8fe77a3a0`, 12:52 UTC: one site file had changed, for signed-in readers of Generators only, and no verdict moves.
 
 **In one paragraph.** Many tools can open, as you asked. Of the nineteen addresses that make up your sixteen tools,
 ready now: 1; ready once named mends land: 15; to wait: 3, which are Thesis Builder (no report to show),

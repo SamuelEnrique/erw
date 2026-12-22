@@ -30,6 +30,9 @@ Do not edit the audit itself. Push with `bash docs/state/c990/tools/push.sh`, wh
   allows EIA's figures); the mend was written, built here and read: 1,014 of 1,014 figures match. Three more mends tried in
   the same build. All four are patches in `docs/state/c990/patches/`, the site's files are back as main has them.
 - The build in `site/.next` is the one WITH the four patches: build again before measuring main.
+- 12:52 main read at `a8fe77a3a0` (chain 970, landings 16 and 17). One site file changed since the audit's base
+  `578d7259fe`: `SellerProfile.tsx` now sends the site's sign-in with its price request. That mends the own-plant tool for a
+  signed-in reader; `proxy.ts` still refuses a visitor every file under `/seller/`, so Generators' verdict stands.
 
 ## Settled, so that nobody looks again
 
