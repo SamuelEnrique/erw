@@ -99,13 +99,13 @@ They are in `docs/state/progress_c995.md`, with the time and the reason for each
   uranium report uses the table and says so.
 
 - The session's web search allowance ran out at about 12:40 UTC, after ten paired readers' searches of about thirty each.
-  The four solo readers had 13, 12, 5 and 1 searches and read pages directly for the rest. Any reader started later
-  today has no search.
-- **A robots lapse by a writer (16:20 UTC).** The agent that wrote the renewable diesel report sent one request by
+  The four solo readers had 13, 12, 5 and 1 searches and read pages directly for the rest. The allowance came back within about twenty minutes each
+  time it was spent; readers started later had between 1 and 30 searches, and each verdict says how many.
+- **A robots lapse by a writer (between 15:49 and 16:22 UTC).** The agent that wrote the renewable diesel report sent one request by
   mistake to an address of sec.gov under `/cgi-bin/browse-edgar`, which that host's robots file disallows. It
   reported the lapse itself and used nothing from the answer. The brief told it to read robots first and it did
   for each host; the path was the fault. One request, not repeated.
-- **A reader looked at file names it was told not to (15:18 UTC).** One reader of the LNG report's third version
+- **A reader looked at file names it was told not to (between 15:10 and 15:18 UTC).** One reader of the LNG report's third version
   listed the names of the files in the verdicts folder while checking that the folder existed, and says it opened
   none. Later readers were told not to list the folder. Its score (8) agrees with three other readers of the same
   version.
