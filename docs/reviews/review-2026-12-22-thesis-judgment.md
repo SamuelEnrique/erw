@@ -17,7 +17,9 @@ One pass alone stays at 7.** The two nearest reports were then mended twice, eac
 and read alone by new readers after each pass. After one pass: 7, 7, 7, 7. After a second pass, in which the editor
 first reads as the next reader will: wood pellets 7 and 7, **LNG export terminals 8 and 8. That is the first report
 to meet your bar, two fresh readers at 8 who saw it alone** (`docs/state/c995/agent/lng_agent3.md`); two more
-readers, with fuller web search, then gave it 8 and 8 as well. It took a
+readers, with fuller web search, then gave it 8 and 8 as well. That editor's way of reading was then written into
+the writer's brief and tried in one pass on two niches no agent had written: home solar 8 and 7, renewable diesel 8
+and 7.5, where the tool alone had 6 and 6 on each. It took a
 writer, two editors and six readers, about two million tokens, and the same course left pellets at 7.
 
 ## A. Why it stays at 6
@@ -150,12 +152,37 @@ include. Then mend. Two new readers read each result alone.
   added is small and named: a second train's start slipped to 2027 (Reuters, 30 November), two more sales in the
   year's list, November's record exports.
 
+**Written into the writer's brief, the same reading gives 7.5 to 8 in one pass.** The second brief
+(`docs/state/c995/agent_writer_brief2.md`) tells the writer to draft, then be the next reader with 30 to 40
+searches, then rewrite; a page the writer opens and reads may add to the store. Two niches no agent had written,
+each then read alone by two fresh readers:
+
+| Report, one pass | Tokens, minutes | Alone | The tool's own, alone (chain 975, last tries) |
+|---|---|---|---|
+| Home solar after the tax credit | 229,000, 32 | 8, 7 | 6, 6 |
+| Renewable diesel and biodiesel | 247,000, 33 | 8, 7.5 | 6, 6 |
+
+- Under the first brief one pass gave 7, 7, 7, 8, 8, 7, 7, 7 on four niches (mean 7.25). Under the second, 8, 7,
+  8, 7.5 on two (mean 7.6). All four say show; none finds a blocking fault; about 60 and 70 figures were set
+  against their sources by two of the readers and all matched.
+- **It is not yet two 8s.** Each report has one reader at 8 and one below. What the lower readers name is again the
+  first page's reasoning (a title resting on one month; a cost read as a part when the filing gives it as a
+  change), and events of the last three weeks.
+- The renewable diesel writer had 3 searches before the allowance ran out and skipped two of the six checks; it
+  still drew an 8 and a 7.5.
+- One rule of the readers' brief met its niche: "a trend or title about batteries or storage" is barred, and home
+  solar's income now runs partly through the battery. Both readers marked one first-page title against the rule
+  and neither blocked on it. The editor has been told to reword the title. Whether the rule should bend for this
+  niche is yours.
+- An editor's pass on each, then two new readers, is running as this is written; the result is added below.
+
 ## What each costs for one report
 
 | Way | Tokens for the writing, measured | Note |
 |---|---|---|
 | The pipeline's writing calls (4 to 7 calls) | about 73,000 to 154,000 in and 6,000 to 14,000 out, ten niches' last tries, counted at four characters a token | The paid runs of 14 December cost USD 0.77 each on average; the plan with the store is USD 1.00 |
-| An agent with the store and the tables | 158,000 to 353,000, four reports (LNG 158,000; geothermal 208,000; pellets 346,000; EV 353,000), 21 to 43 minutes each, as this session counts an agent's tokens | One pass, no second try |
+| An agent with the store and the tables | 158,000 to 353,000, four reports (LNG 158,000; geothermal 208,000; pellets 346,000; EV 353,000), 21 to 43 minutes each, as this session counts an agent's tokens | One pass, no second try: 7 to 8 alone, mean 7.25 |
+| The same under the second brief (the writer reads as the next reader before it finishes) | 229,000 and 247,000, 32 and 33 minutes | One pass: 8 and 7, 8 and 7.5 alone |
 | One mending pass by an agent, from two to four verdicts | 196,000 and 204,000, 50 and 31 minutes | Did not raise the score |
 | A second pass, the editor reading as the next reader first | 368,000 and 232,000, 40 and 30 minutes | LNG to 8 and 8; pellets stayed at 7 and 7 |
 | One cold reader with thirty searches | 172,000 to 245,000 | Sixteen readers of one report each |
@@ -185,8 +212,10 @@ a report: chain 975 ran each niche six times, with a mend of the code between, t
    ERW's name on the first day, and show the LNG report's third version first. For the rest, decide whether "every
    cold reader shows it, no blocking fault, no fact found wrong" is enough to sell, because that is what an agent
    writer gives on every niche tried, and the 8 is not promised by any course tested here.
-7. **Fold the second editor's reading into the first writer's brief.** Being the next reader first is what moved
-   LNG. It belongs before the first reading, not after the fourth.
+7. **Use the second brief for every first draft.** Being the next reader first is what moved LNG, and written into
+   the writer's brief it lifted one pass from about 7.25 to about 7.6 at no more tokens. The course I would run for
+   each niche is: writer under the second brief, two cold readers, one editor, two cold readers. About 1.3 million
+   tokens and two hours if the editor's pass is enough; that last step is being tested now.
 
 What this gives up: a fixed price near a dollar a run, and the same layout every time. What I am not sure of:
 whether pellets is held at 7 by its thin market or by chance; and whether the course works on the eight

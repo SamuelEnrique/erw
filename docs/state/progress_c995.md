@@ -80,3 +80,4 @@ session).
 | 15:48 | 36047 | Part A. Two check readers of the LNG report's third version with 26 and 21 searches: 8 and 8. Four fresh readers of four at 8, read alone |
 | 15:49 | 36048 | Part A. The writer's brief, second version; writers begun on renewable diesel and home solar; a last narrow mend of the LNG report begun |
 | 16:13 | 36049 | Part A. The two writers and the LNG mender still at work; times of 15:49 corrected to the clock's |
+| 16:36 | 36055 | Part A. One pass under the second brief read alone: home solar 8 and 7, renewable diesel 8 and 7.5. Written into the page and the evidence file (section 10). An editor's pass on each begun |

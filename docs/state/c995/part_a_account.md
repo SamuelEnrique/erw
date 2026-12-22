@@ -297,3 +297,22 @@ readers read each alone (`pellets_solo5.md`, `pellets_solo6.md`, `lng_solo5.md`,
   2027 (Reuters, 30 November 2026), which the report does not have. Eighteen solo readings in all: twelve 7s, six
   8s. The 8s by searches: 19, 1, 13, 1, 26, 21.
 
+## 10. The second writer's brief, one pass, two untried niches
+
+`docs/state/c995/agent_writer_brief2.md`: the first brief, with the hard rule widened by one door (a page the
+writer opened and read may add to the store under a new id), an order of work (draft, be the next reader, rewrite),
+the six things the next reader looks for, and eight faults of reasoning taken from the verdicts. Stores cut from
+chain 975's prompts `biodiesel_t6` and `homesolar_t5`. Reports: `docs/state/c995/agent/homesolar_agent.md` (229,110
+tokens, 32 minutes, 21 searches, 10 pages added) and `biodiesel_agent.md` (246,742 tokens, 33 minutes, 3 searches,
+5 pages added; two of the six checks not done, and one request sent by mistake to a disallowed address of
+sec.gov). Verdicts: `homesolar_solo1.md` (8; 26 searches), `homesolar_solo2.md` (7, "narrowly"; 10 searches),
+`biodiesel_solo1.md` (8; 7 searches), `biodiesel_solo2.md` (7.5; no search, 63 pages read).
+
+- The tool's own, read alone in chain 975: home solar 6 and 6 at its fifth and last try; renewable diesel 6 and 6
+  at its sixth.
+- No reader marks a blocking fault. Both home solar readers mark line 7 failed "by the letter" for a first-page
+  title about the battery, and neither blocks on it.
+- Both renewable diesel readers, apart, name October's imports (USDA, 8 December), year-round E15 in the Farm Bill
+  of 18 December, and LanzaJet carrying a headline outside the niche's own definition.
+- Twenty-two solo readings of agent-written reports in all: thirteen 7s, one 7.5, eight 8s; every one says show.
+
