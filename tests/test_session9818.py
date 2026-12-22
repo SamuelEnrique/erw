@@ -31,9 +31,10 @@ class TheHeadings(unittest.TestCase):
         self.assertIn("export function render(md: string, repoPath: string, opts: { under?: boolean } = {}): string {", m)
         self.assertIn("return opts.under ? headingsUnder(html) : html;", m)
 
-    def test_the_two_pages_with_their_own_title_use_it(self):
+    def test_the_page_with_its_own_title_uses_it(self):
         self.assertIn('render(DOCS.licenses, "docs/licenses.md", { under: true })', src("site", "app", "data", "licenses", "page.tsx"))
-        self.assertIn('render(doc, "docs/methods/resources.md", { under: true })', src("site", "app", "resources", "view.tsx"))
+        # session 30058: the resources map links to its note and no longer prints it
+        self.assertIn('href="/data/methods/resources"', src("site", "app", "resources", "view.tsx"))
         # the method pages themselves draw the note as the page: its h1 is the page's one h1
         self.assertIn("render(md, `docs/methods/${slug}.md`)", src("site", "app", "data", "methods", "[slug]", "page.tsx"))
 

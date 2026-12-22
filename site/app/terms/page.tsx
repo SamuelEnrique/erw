@@ -4,6 +4,7 @@ import { SiteLink as Link } from "@/components/SiteLink";  // session 67: every 
 import { Section } from "@/components/Section";
 import site from "@/data/site.json";
 import { DOCS } from "@/lib/markdown";
+import { publicText } from "@/lib/publicwords";  // session 30058: an import-free module (test 408)
 import { sourceLicense } from "./sourceLicense";
 import { registryListed } from "@/lib/toolheld";  // chain 800: its own module (test 408: /terms reads no live set); session 13516 (LB35): the one rule with /data
 import { fullView } from "@/lib/fullview";   // chain 800, session 13012 (P8): the internal view's form alone (lib/fullpaths.ts)
@@ -94,7 +95,7 @@ export default function Terms() {
               {data.map((s) => (
                 <tr key={s.source} className="border-b border-rule/60 align-top">
                   <td className="py-1 pr-3">{s.publisher}</td>
-                  <td className="py-1 pr-3">{s.report_url && !shutNote(s.report_url) ? (reportHref(s.report_url) ? <a href={reportHref(s.report_url)!}>{s.report}</a> : s.report) : s.report}</td>
+                  <td className="py-1 pr-3">{s.report_url && !shutNote(s.report_url) && reportHref(s.report_url) ? <a href={reportHref(s.report_url)!}>{publicText(s.report)}</a> : publicText(s.report)}</td>
                   <td className="py-1 pr-3">{sourceLicense(s, verdicts)}</td>
                 </tr>
               ))}
