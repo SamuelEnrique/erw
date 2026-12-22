@@ -74,3 +74,4 @@ session).
 | 15:11 | 36040 | Part A. The twice-mended pellets report read alone by two new readers: 7 and 7. No fact found wrong; the faults are now in the reasoning of three first-page findings |
 | 15:21 | 36042 | Part A. The twice-mended LNG report read alone by two new readers: 8 and 8 (13 searches and 1 before the allowance ran out) |
 | 15:25 | 36043 | Part A. The page, the evidence file (section 9) and the report brought to the second pass; the doubt about the readers' searches written down |
+| 15:38 | 36045 | Part A. Two check readers of the LNG report's third version begun, asked to use their full searches |
