@@ -266,6 +266,22 @@ class Course:
             raise Waiting([("mend", rel(report), f"{len(faults)} lines in {rel(self.v(n, '_check.txt'))}; the first: {faults[0][:200]}")])
         put(full, md.rstrip() + "\n\n" + cc.annex(fig, src, self.values))
         self.log(f"write {n}: clean, {len(fig.get('sums') or [])} sums, {len(fig.get('tables') or [])} series")
+        old = self.old_tables(fig)
+        if old:
+            self.log(f"write {n}: its publisher may have a newer release; run the connector again: " + ", ".join(f"{t} (read {d})" for t, d in old))
+
+    def old_tables(self, fig, days=40):
+        """The tables of a report last read over 40 days ago (session 31031, renewable gas 2: EIA's vehicle gas of 2025 was 53.1 billion cubic
+        feet in a table read on 24 October and 64.8 on EIA's page of 30 November, and a reader stopped there)."""
+        out = []
+        for t in sorted({str(x.get("table") or "") for x in fig.get("tables") or []} - {""}):
+            try:
+                d = cc.tab.day_read(t)
+            except (OSError, ValueError):
+                continue
+            if d and (self.today - dt.date.fromisoformat(d)).days > days:
+                out.append((t, d))
+        return out
 
     def proof(self, n):
         """Before two strangers read a version, a third tries its claims against its own tables and passages, and the writer mends it in place

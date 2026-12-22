@@ -255,6 +255,20 @@ class PointerTwice(unittest.TestCase):
         self.assertTrue(old["what"].startswith(got["event"]) and not new["what"].startswith(got["event"]))
 
 
+class OldTables(unittest.TestCase):
+    """Session 31031 (rng, version 2): a table read in October gave 2025 before EIA had finished it."""
+    def test_a_table_read_long_ago_is_named(self):
+        import datetime as dt
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            for name, day in (("old_one", "20261024T010033Z"), ("new_one", "20261221T235010Z")):
+                with open(os.path.join(d, name + ".csv"), "w", encoding="utf-8") as fh:
+                    fh.write(f"# A table\n# Retrieved: {day} (UTC) by a connector\nentity,value\na,1\n")
+            c = co.Course(argparse.Namespace(niche="x", key="zz", work=d), dt.date(2026, 12, 22))
+            with mock.patch.dict(os.environ, {"THESIS_TABLE_OVER": d}):
+                self.assertEqual(c.old_tables({"tables": [{"table": "old_one"}, {"table": "new_one"}, {"table": "no_such"}]}), [("old_one", "2026-10-24")])
+
+
 class Withheld(unittest.TestCase):
     """Session 31029 (uranium, version 2): "no primary page could be read" and "is not used here" read as a number known and kept back."""
     def test_it_is_said_once(self):

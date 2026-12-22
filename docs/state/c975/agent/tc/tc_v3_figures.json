@@ -4203,22 +4203,6 @@
    }
   },
   {
-   "name": "ren",
-   "figure": "83",
-   "what": "Percent of Bonneville's requests that renewed",
-   "how": "100*a/b",
-   "in": {
-    "a": [
-     138,
-     "S65"
-    ],
-    "b": [
-     167,
-     "S65"
-    ]
-   }
-  },
-  {
    "name": "auc",
    "figure": "10.50",
    "what": "USD per kW: California's auction price",
@@ -4372,30 +4356,6 @@
     "b": [
      "add_tx",
      "2025"
-    ]
-   }
-  },
-  {
-   "name": "sz",
-   "figure": "33",
-   "what": "Months from the start of SunZia's construction (September 2023) to full operation (June 2026)",
-   "how": "12*(a-b)+c-d",
-   "in": {
-    "a": [
-     2026,
-     "S59"
-    ],
-    "b": [
-     2023,
-     "S59"
-    ],
-    "c": [
-     6,
-     "June, the sixth month"
-    ],
-    "d": [
-     9,
-     "September, the ninth month"
     ]
    }
   },

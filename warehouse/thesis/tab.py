@@ -50,6 +50,12 @@ def read(name):
     return _KEPT[p]
 
 
+def day_read(name):
+    """The day a table was retrieved, by its own header, or None."""
+    m = re.search(r"(?im)^# *retrieved:? *(20\d\d)-?(\d\d)-?(\d\d)", "\n".join(read(name)[1]))
+    return "-".join(m.groups()) if m else None
+
+
 def values(spec):
     """{period: value} of one series put together by period: table, entity, variable, by (year, month, quarter, day or all), how (one of
     HOWS), from and to (days, both included), times (a plain factor, such as 0.001). "value" wants one row a period and says so."""
