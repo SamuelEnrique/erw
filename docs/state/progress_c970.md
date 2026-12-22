@@ -108,3 +108,8 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   `runs/c970/f9_*.py`. Question 3 of the review page asks for the rebuild.
 - 01:14 Row BW21 (a Research card's large number): mostly mended by chain 860; the rest needs a model call, so it waits for
   January. BW15 is a question of the menu. No other row of the value read is open.
+- 01:18 **Stopped blocks looked for on all 194 pages of the live site** (`runs/c970/stale_scan.mjs`: every date said beside
+  "newest", "latest", "as of" and the like). Four have stopped: the Digest (12 November), `/forecast` (4 December),
+  `/congestion` for CAISO (29 November), `/conditions` for ERCOT (30 November). Landing 3 carries the mend of all four: the
+  Digest block says it is paused, and the three others get the nights' files, which reach 20 and 21 December. The other old
+  dates are of documents or past events. To do after landing 3: run the scan again.
