@@ -1,0 +1,271 @@
+{
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.round",
+   "claim": "Electrify America: its latest funding round is equity investment by its owner Volkswagen and by Siemens, its first outside investor, at a valuation of USD 2.45 billion after the money, USD 450 million, 2022-06-28, from Volkswagen and Siemens (through Siemens Financial Services, for a minority stake)",
+   "url": "https://press.siemens.com/global/en/pressrelease/volkswagen-and-siemens-invest-electrify-americas-ambitious-growth-plan",
+   "said": "Wolfsburg, June 28, 2022 ... Volkswagen together with Siemens, the leading global technology company, is investing $450 million, valuing Electrify America at $2.45 billion. Through its financing arm Siemens Financial Services (SFS), Siemens becomes a minority shareholder in Electrify America with a low triple-digit million USD investment and will hold a seat on the board. ... Siemens is first external investor in Electrify America LLC ... $2.45 billion post-money valuation"
+  },
+  {
+   "id": "c2.role",
+   "claim": "WattUp USA: what it does in the niche: Is building ultra-fast public charging sites in Southern California, of 4 to 16 bays at 310 kW; every site it listed in December 2026 was still under construction. (as of 2026-12-21)",
+   "url": "https://wattupusa.com/about",
+   "said": "Buena Park Orange County310kW Ultra Fast Charging4 charging baysUnder construction Cerritos Los Angeles County310kW Ultra Fast Charging8 charging baysUnder construction Fontana San Bernardino County310kW Ultra Fast Charging12 charging baysUnder construction Gardena Los Angeles County310kW Ultra Fast Charging16 charging baysUnder construction Hesperia San Bernardino County310kW Ultra Fast Charging16 charging baysUnder construction Loma Linda San Bernardino County310kW Ultra Fast Charging8 charging baysUnder construction Los Alamitos Orange County310kW Ultra Fast Charging14 charging baysUnder construction Oceanside San Diego County310kW Ultra Fast Charging2 sites · 30 baysUnder construction"
+  },
+  {
+   "id": "c2.round",
+   "claim": "WattUp USA: its latest funding round is structured capital facility, at least USD 130 million, 2026-03-12, from lender not named; arranged by Founders First Advisory, an adviser to business owners",
+   "url": "https://wattupusa.com/press-release",
+   "said": "On March 12, 2026, WattUp USA announced a minimum $130 million structured capital facility arranged by Founders First Advisory, positioning the company to deploy charging infrastructure at 100 commercial sites in its first phase of expansion. ... the integration of onsite battery storage with the fast chargers ... Founders First Advisory partners with infrastructure providers, operating companies, and advisory professionals to help business owners identify and act on opportunities"
+  },
+  {
+   "id": "c3.role",
+   "claim": "Electric Era Technologies, Inc.: what it does in the niche: Makes battery-backed fast chargers and puts them in for retailers, with 30 deployments active in May 2026; since then it also offers data centers battery systems, under the name CoPower. (as of 2026-05-21)",
+   "url": "https://www.prnewswire.com/news-releases/electric-era-launches-copower-platform-to-unlock-data-center-revenue-growth-constrained-by-grid-power-limits-302778587.html",
+   "said": "today announced the CoPower Platform, enabling data center operators to ... CoPower represents Electric Era's expansion beyond EV charging into broader power infrastructure optimization. ... a leader in battery-backed EV fast charging infrastructure with 30 active deployments today. ... Electric Era, America's leading retail-first EV charging company"
+  },
+  {
+   "id": "c3.round",
+   "claim": "Electric Era Technologies, Inc.: its latest funding round is private sale of debt and of options or warrants, reported to the SEC on Form D, USD 8,879,990 sold of USD 15,000,000 offered, 2025-08-08, from not named",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823119/000182311925000002/xslFormDX01/primary_doc.xml",
+   "said": "Name of Issuer Electric Era Technologies, Inc. ... Date of First Sale 2025-08-08 ... X Debt Tenant-in-Common Securities X Option, Warrant or Other Right to Acquire Another Security ... Total Offering Amount $15,000,000 USD or Indefinite Total Amount Sold $8,879,990 USD"
+  },
+  {
+   "id": "c4.round",
+   "claim": "EnviroSpark: its latest funding round is equity offering by its holding company, EnviroSpark Holdings, Inc., reported to the SEC on Form D, USD 3,013,128 sold of USD 11,500,000 offered, 2026-03-26, from not named",
+   "url": "https://www.sec.gov/Archives/edgar/data/1909649/000190964926000001/xslFormDX01/primary_doc.xml",
+   "said": "Name of Issuer EnviroSpark Holdings, Inc. ... Date of First Sale 2026-03-26 ... X Equity ... Total Offering Amount $11,500,000 USD or Indefinite Total Amount Sold $3,013,128 USD"
+  },
+  {
+   "id": "c5.role",
+   "claim": "SparkCharge: what it does in the niche: Brings batteries, generators and mobile fast charging, at 320 kW and more, to the sites of vehicle fleets and runs them there; it now sells the same on-site power to data centers and industry as well. (as of 2026-12-21)",
+   "url": "https://www.sparkcharge.io/",
+   "said": "SparkCharge deploys intelligent microgrids that deliver grid-scale power in days, not years. Battery storage, PowerHub generation, and 24/7 intelligence in one turnkey system. ... Electric Vehicle Fleets Autonomous Vehicles Data Centers Ports & Logistics Construction & Industrial ... 320+ kW DCFC speeds ... SparkCharge deploys, operates, and manages your mobile EV charging infrastructure."
+  },
+  {
+   "id": "c6.role",
+   "claim": "L-Charge: what it does in the niche: Charges fleets on their own sites without the grid, as a service, from fuel-burning generators with batteries beside them: more than 10 GWh and 250,000 sessions delivered by July 2026. (as of 2026-07-29)",
+   "url": "https://l-charge.net/news/press-release-l-charge-surpasses-10-gwh-delivered-and-250000-charging-sessions-for-fleet-electrification/",
+   "said": "L-Charge today announced that its solutions have delivered more than 10 GWh of energy to fleets and completed over 250,000 charging sessions. ... The power hub coordinates generators, battery energy storage, and charging stations for optimized power use, and can reduce fuel costs by up to 50%. ... Fleets can charge on their own sites"
+  },
+  {
+   "id": "c7.role",
+   "claim": "Kempower: what it does in the niche: Makes and services DC fast charging systems; North America brought 15% of its orders in the first nine months of 2026, against 20% a year earlier. (as of 2026-09-30)",
+   "url": "https://investors.kempower.com/wp-content/uploads/sites/2/2026/11/kempower-q3-2026-interim-report.pdf",
+   "said": "In January-September 2026, Europe outside Nordics accounted for 56 (52) ... percent, the Nordics accounted for 20 (22) percent, North America for 15 ... (20) percent and APAC & MEA for 9 (6) percent of Kempower's order intake. ... Kempower's product portfolio covers DC charging solutions and services."
+  },
+  {
+   "id": "c8.role",
+   "claim": "Blink Energy: what it does in the niche: Sells, owns and operates charging equipment, most of it slower Level 2: of about 45,833 chargers on its network at the end of September 2026 about 2,069 were fast chargers, and it owned about 6,582 of the whole. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1429764/000143774926035322/blnk20260930_10q.htm",
+   "said": "As of September 30, 2026, there were approximately 45,833 chargers connected to the Blink Network. Of those, approximately 42,571 were Level 2 commercial chargers and approximately 2,069 were DCFC commercial chargers. Included on Blink Network are approximately 6,582 chargers owned by us."
+  },
+  {
+   "id": "c9.owner",
+   "claim": "IONNA: is owned by A joint venture of eight automakers: BMW, General Motors, Honda, Hyundai, Kia, Mercedes-Benz, Stellantis and Toyota",
+   "url": "https://www.ionna.com/news/toyota-invests-in-ionnas-ev-charging-network/",
+   "said": "Toyota has joined seven other automakers as an investor in IONNA ... Toyota is the latest manufacturer to join in its support of the EV charging company, with BMW, GM, Honda, Hyundai, Kia, Mercedes-Benz and Stellantis also pledging support."
+  },
+  {
+   "id": "c10.owner",
+   "claim": "Mercedes-Benz High-Power Charging: is owned by A joint venture between subsidiaries of Mercedes-Benz Group and MN8 Energy LLC",
+   "url": "https://group.mercedes-benz.com/company/north-america/mercedes-benz-high-power-charging.html",
+   "said": "Mercedes-Benz High-Power-Charging is a joint venture between subsidiaries of Mercedes-Benz Group and MN8 Energy LLC."
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-12-21: The Department of Energy's station table counted 82,392 public DC fast charging ports in the US.",
+   "url": "https://afdc.energy.gov/stations/states",
+   "said": "Station Access Public Private Total ... Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 2,005 651 4,764 84,959 | 268,584 642 | 185,538 | 82,392 ... Data last updated: 12/21/2026"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"The Department of Energy's station table counted 82,392 public DC fast charging ports in the US.\" is done, and nothing later changed it: The same table stood at 66,700 a year earlier, on 21 December 2025, so the count grew by about a quarter in twelve months.",
+   "url": "https://afdc.energy.gov/stations/states?date=2025-12-21",
+   "said": "Historical Data: You are viewing historical station counts from 12/21/2025. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,334 717 4,823 78,341 | 237,597 735 | 170,140 | 66,700"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2025-12-21: The Department of Energy's station table counted 66,700 public DC fast charging ports in the US.",
+   "url": "https://afdc.energy.gov/stations/states?date=2025-12-21",
+   "said": "Historical Data: You are viewing historical station counts from 12/21/2025. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,334 717 4,823 78,341 | 237,597 735 | 170,140 | 66,700"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"The Department of Energy's station table counted 66,700 public DC fast charging ports in the US.\" is done, and nothing later changed it: The same table had stood at 49,801 a year before that, on 21 December 2024, so the count had grown by about a third in those twelve months, faster than in the twelve months since.",
+   "url": "https://afdc.energy.gov/stations/states?date=2024-12-21",
+   "said": "Historical Data: You are viewing historical station counts from 12/21/2024. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,430 753 4,470 69,554 | 195,592 790 | 144,976 | 49,801"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-11-09: EVgo reported that each of its public stalls sold 283 kWh a day in the third quarter of 2026, down 4% from 295 kWh a year earlier; without the free charging that carmakers give their buyers, which fell to 13 kWh from 42 kWh, the figure rose 7%, to 270 kWh from 253 kWh.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+   "said": "resulting in throughput per stall of 283 kWh in the third quarter of 2026, down 4% from 295 kWh in the third quarter of 2025. Part of the decline reflects the expiration of OEM charging credits, which certain automakers provided to purchasers of their new vehicles as complimentary charging on our network. Those sessions have historically been the lowest-margin part of our charging business, and most of these programs are winding down. Throughput from OEM charging credits fell to 13 kWh per stall per day in the third-quarter of 2026 from 42 kWh in the third quarter of 2025. Excluding these credits, daily throughput per stall rose 7%, to 270 kWh from 253 kWh."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"EVgo reported that each of its public stalls sold 283 kWh a day in the third quarter of 2026, down 4% from 295 kWh a year earlier; without the free charging that carmakers give their buyers, which fell to 13 kWh from 42 kWh, the figure rose 7%, to 270 kWh from 253 kWh.\" is done, and nothing later changed it: EVgo said demand was weaker than it expected late in the summer driving season and that its older low-power stalls and some mature sites were used less; the energy it sold in all rose 8% to 103 GWh, on a larger network.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+   "said": "Total public network throughput increased 8% to 103 GWh in the third quarter of 2026, from 95 GWh in the third quarter of 2025, reflecting our larger network. However, due to unexpected weaker demand that became apparent in the late summer driving season and lower utilization at our lower-power legacy stalls and certain mature sites, throughput was below our expectations"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-11-09: EVgo's charging network revenue rose 29% to USD 71.8 million in the third quarter of 2026, by USD 16.0 million: USD 8.6 million of the rise came from its contracts with carmakers, mainly charging credits that expired unused, USD 4.4 million from retail charging and USD 3.9 million from the sale of regulatory credits.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+   "said": "Any unused charging credits are recognized as breakage ... Total charging network increased $16.0 million, or 29%, to $71.8 million for the three months ended September 30, 2026 compared to $55.8 million for the three months ended September 30, 2025. Period-over-period growth was primarily due to a $8.6 million increase in network revenue, OEM, due to increased breakage revenue, and to a lesser extent, increased marketing revenue, a $4.4 million increase in retail charging revenue, primarily attributable to higher pay-per-use revenue, and to a lesser extent, increased retail charging usage, and a $3.9 million increase in regulatory credit sales"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"EVgo's charging network revenue rose 29% to USD 71.8 million in the third quarter of 2026, by USD 16.0 million: USD 8.6 million of the rise came from its contracts with carmakers, mainly charging credits that expired unused, USD 4.4 million from retail charging and USD 3.9 million from the sale of regulatory credits.\" is done, and nothing later changed it: Its total revenue slipped 1% to USD 91.4 million, its operating loss widened to USD 49.4 million from USD 34.1 million, with USD 13.1 million more of impairment, and its net loss grew by 74%.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+   "said": "Net loss (49,207) (28,356) (20,851) 74 % ... Total revenue for the three months ended September 30, 2026 decreased $0.9 million, or 1%, to $91.4 million ... a $13.1 million increase in impairment expense ... we had an operating loss of $49.4 million, an increase of $15.4 million, or 45%, compared to $34.1 million for the three months ended September 30, 2025."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-11-09: EVgo cut its 2026 outlook for new stalls by about a fifth, to 1,075 to 1,275, and for revenue to USD 375 million to USD 400 million, with adjusted EBITDA between a loss of USD 30 million and a loss of USD 15 million, and said it was putting sites with higher returns first.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000032/exhibit991evgoearningsrele.htm",
+   "said": "we are taking a disciplined approach to capital allocation by prioritizing higher-return sites ... EVgo is updating full year 2026 guidance as follows: •Total new stalls of 1,075 - 1,275 •Total revenue of $375 - $400 million •Adjusted EBITDA* of $(30) million - $(15) million"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"EVgo cut its 2026 outlook for new stalls by about a fifth, to 1,075 to 1,275, and for revenue to USD 375 million to USD 400 million, with adjusted EBITDA between a loss of USD 30 million and a loss of USD 15 million, and said it was putting sites with higher returns first.\" is done, and nothing later changed it: It replaced the outlook of August 2026, which was for 1,350 to 1,625 new stalls and revenue of USD 400 million to USD 430 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000017/exhibit991evgoearningsrele.htm",
+   "said": "EVgo is updating full year 2026 guidance as follows: •Total new stalls of 1,350 - 1,625 •Total revenue of $400 - $430 million"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-12-17: AAA put the national average price of electricity at a public charging station at 42 cents a kWh, a figure for public stations of every kind, not for fast chargers alone.",
+   "url": "https://newsroom.aaa.com/2026/12/as-holiday-road-trips-begin-travelers-find-relief-at-the-pump/",
+   "said": "WASHINGTON, DC (December 17, 2026) ... The national average per kilowatt hour of electricity at a public EV charging station stayed the same this past week at 42 cents."
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"AAA put the national average price of electricity at a public charging station at 42 cents a kWh, a figure for public stations of every kind, not for fast chargers alone.\" is done, and nothing later changed it: The same average was 38 cents a kWh a year earlier, on 18 December 2025.",
+   "url": "https://newsroom.aaa.com/2025/12/holiday-season-delivers-lower-gas-prices-to-end-2025/",
+   "said": "The national average per kilowatt hour of electricity at a public EV charging station stayed the same this past week at 38 cents."
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-09-30: The last of the five fiscal years, 2022 to 2026, for which the infrastructure law of 2021 gave states USD 5 billion in all for charging stations, the National Electric Vehicle Infrastructure (NEVI) formula program, came to its end.",
+   "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ58/html/PLAW-117publ58.htm",
+   "said": "$5,000,000,000, to remain available until expended for amounts made available for each of fiscal years 2022 through 2026, shall be to carry out a National Electric Vehicle Formula Program ... to provide funding to States to strategically deploy electric vehicle charging infrastructure"
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"The last of the five fiscal years, 2022 to 2026, for which the infrastructure law of 2021 gave states USD 5 billion in all for charging stations, the National Electric Vehicle Infrastructure (NEVI) formula program, came to its end.\" is still open as of 2026-10-29: No later year had been funded: Rivian told its investors that the yearly sums to states end with fiscal year 2026 and that it is uncertain whether more will be allocated.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1874178/000187417826000066/rivn-20260930.htm",
+   "said": "NEVI funding allocations to states currently end after Fiscal Year 2026 and it is uncertain whether additional funding will be allocated."
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-06-30: The section 30C tax credit for chargers ended for anything placed in service after 30 June 2026, under Public Law 119-21, the One, Big, Beautiful Bill, which also ended the new clean vehicle credit for vehicles acquired after 30 September 2025.",
+   "url": "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-act-obbb",
+   "said": "under Public Law 119-21, 139 Stat. 72 (July 4, 2025), commonly known as the One, Big, Beautiful Bill (OBBB) ... 30C Alternative fuel vehicle refueling property credit The credit will not be allowed for any property placed in service after June 30, 2026. 30D New clean vehicle credit The credit will not be allowed for any vehicle acquired after September 30, 2025."
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"The section 30C tax credit for chargers ended for anything placed in service after 30 June 2026, under Public Law 119-21, the One, Big, Beautiful Bill, which also ended the new clean vehicle credit for vehicles acquired after 30 September 2025.\" was followed on 2026-11-09: EVgo said it does not expect the end of the credit, worth up to USD 100,000 an item, to have a material direct impact on its financial statements, apart from the law's effect on demand for electric vehicles; it had sold its 2025 credits for USD 7.7 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+   "said": "with a maximum credit amount of $100,000 per item of property ... the Company sold EVgo OpCo's 2025 30C Tax Credits for proceeds, net of transaction costs, of $7.7 million. ... Apart from its effect on EV demand discussed under \"EV Sales,\" we currently do not expect the tax provisions of the OBBBA, including the sunset of the 30C income tax credit for EV charging that took place on June 30, 2026, to have a material direct impact on our condensed consolidated financial statements."
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-06-24: Terawatt Infrastructure closed a five-year senior secured loan facility of up to USD 300 million to buy and build charging depots for fleets, USD 150 million of it committed and USD 150 million an option for later, led by RBC Capital Markets with SMBC and UBS.",
+   "url": "https://www.prnewswire.com/news-releases/terawatt-infrastructure-secures-300m-in-secured-debt-financing-to-expand-its-full-stack-autonomous-vehicle-infrastructure-platform-302808743.html",
+   "said": "Up to $300 million five-year senior secured facility, with $150 million committed and $150 million incremental option, provided by a syndicate of top-tier global banks ... to fund acquisition and development of purpose-built AV and EV charging depots across the U.S. ... RBC Capital Markets, LLC served as the sole structuring agent and coordinating lead arranger, with SMBC as coordinating lead arranger, administrative and collateral agent, and UBS Investment Bank as coordinating lead arranger."
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"Terawatt Infrastructure closed a five-year senior secured loan facility of up to USD 300 million to buy and build charging depots for fleets, USD 150 million of it committed and USD 150 million an option for later, led by RBC Capital Markets with SMBC and UBS.\" was followed on 2026-11-12: Terawatt announced four more depots and had nearly 30 sites in construction or development.",
+   "url": "https://www.terawattinfrastructure.com/blog/terawatt-expands-national-charging-network-with-four-new-fleet-depots",
+   "said": "today announced four new purpose-built charging depots ... These new sites join Terawatt’s network of nearly 30 charging depots in active construction or development across 16 markets throughout the U.S."
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-03-12: WattUp USA announced a structured capital facility of at least USD 130 million, arranged by Founders First Advisory, an adviser to business owners, to put fast chargers with battery storage at 100 commercial sites in its first phase; it named no lender.",
+   "url": "https://wattupusa.com/press-release",
+   "said": "On March 12, 2026, WattUp USA announced a minimum $130 million structured capital facility arranged by Founders First Advisory, positioning the company to deploy charging infrastructure at 100 commercial sites in its first phase of expansion. ... the integration of onsite battery storage with the fast chargers ... Founders First Advisory partners with infrastructure providers, operating companies, and advisory professionals to help business owners identify and act on opportunities"
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"WattUp USA announced a structured capital facility of at least USD 130 million, arranged by Founders First Advisory, an adviser to business owners, to put fast chargers with battery storage at 100 commercial sites in its first phase; it named no lender.\" is still open as of 2026-12-21: Every site WattUp USA listed, in eight cities of Southern California, was still under construction, among them Fontana with 12 bays and Gardena with 16.",
+   "url": "https://wattupusa.com/about",
+   "said": "Buena Park Orange County310kW Ultra Fast Charging4 charging baysUnder construction Cerritos Los Angeles County310kW Ultra Fast Charging8 charging baysUnder construction Fontana San Bernardino County310kW Ultra Fast Charging12 charging baysUnder construction Gardena Los Angeles County310kW Ultra Fast Charging16 charging baysUnder construction Hesperia San Bernardino County310kW Ultra Fast Charging16 charging baysUnder construction Loma Linda San Bernardino County310kW Ultra Fast Charging8 charging baysUnder construction Los Alamitos Orange County310kW Ultra Fast Charging14 charging baysUnder construction Oceanside San Diego County310kW Ultra Fast Charging2 sites · 30 baysUnder construction"
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-05-21: Electric Era, a maker of battery-backed fast chargers, launched CoPower, battery systems that add power at data centers whose grid connection is full, a step beyond charging, and named Macquarie Asset Management as a possible lender for the systems' construction under a term sheet that binds neither side.",
+   "url": "https://www.prnewswire.com/news-releases/electric-era-launches-copower-platform-to-unlock-data-center-revenue-growth-constrained-by-grid-power-limits-302778587.html",
+   "said": "Electric Era, a leader in battery-backed infrastructure solutions, today announced the CoPower Platform ... they've reached the power capacity limits of their facilities ... The platform combines large-scale battery storage with Electric Era's Energy Intelligence Platform ... CoPower represents Electric Era's expansion beyond EV charging into broader power infrastructure optimization. ... Macquarie Asset Management and Electric Era have entered into a non-binding term sheet for a potential construction financing facility to support the build-out of the CoPower systems"
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"Electric Era, a maker of battery-backed fast chargers, launched CoPower, battery systems that add power at data centers whose grid connection is full, a step beyond charging, and named Macquarie Asset Management as a possible lender for the systems' construction under a term sheet that binds neither side.\" was followed on 2026-10-06: Electric Era went on selling fast chargers beside it: it announced charging stations for United Dairy Farmers at six places in Ohio.",
+   "url": "https://electricera.tech/press-releases",
+   "said": "Fueling What's Next: United Dairy Farmers, Inc. Brings Level 3 EV Fast Charging Stations to Six Ohio Locations October 6, 2026"
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-11-03: Kempower, a maker of fast chargers, cut its outlook for revenue growth in 2026 to about 5% from a range of 10% to 25%, saying charging companies were putting the use of their chargers and profit ahead of new capacity; its orders from North America fell 59% in the third quarter, to EUR 6.9 million.",
+   "url": "https://investors.kempower.com/wp-content/uploads/sites/2/2026/11/kempower-q3-2026-interim-report.pdf",
+   "said": "Kempower lowered its outlook on 3 November 2026. ... 2026 revenue is expected to grow approximately 5% compared to year 2025 ... CPOs have continued to prioritize network utilization and ... profitability over new capacity ... Previous outlook: • 2026 revenue is expected to grow between 10%-25% compared to year 2025 ... North America 6.9 16.7 -59%"
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"Kempower, a maker of fast chargers, cut its outlook for revenue growth in 2026 to about 5% from a range of 10% to 25%, saying charging companies were putting the use of their chargers and profit ahead of new capacity; its orders from North America fell 59% in the third quarter, to EUR 6.9 million.\" is done, and nothing later changed it: Kempower put new public fast charging installations in North America 21% lower in the first nine months of 2026 than a year earlier, on EcoMovement's data, and raised its target for yearly cost savings to more than EUR 15 million.",
+   "url": "https://investors.kempower.com/wp-content/uploads/sites/2/2026/11/kempower-q3-2026-interim-report.pdf",
+   "said": "Kempower has increased its target for the fixed cost reduction program and now targets total annual cost savings of more than EUR 15 million ... In North America, the ... public DC fast charging installations down 21% in January-September. ... New public DC charging point installations decreased by 3% in the third ... and by 21% in January-September 2026 compared to the ... Source: EcoMovement, Cox Automotive (Kelly Blue Book)"
+  },
+  {
+   "id": "e13",
+   "claim": "on 2026-01-13: US electric vehicle sales in 2025 came in just short of the 1.30 million of 2024, about 2% lower, after a record third quarter and a fourth of 234,000, down 46% from the third and the lowest since the fourth quarter of 2022, once federal sales incentives had ended at the start of October, Cox Automotive reported.",
+   "url": "https://www.coxautoinc.com/insights/q4-2025-ev-sales-report-commentary/",
+   "said": "Despite Q4 Collapse, 2025 EV Sales Decline Only 2% Versus 2024 ... With government-backed sales incentives revoked at the start of October, total EV sales in Q4 plunged to 234,000 units, down 46% compared to Q3 and 36% lower year over year. Sales in the final quarter of 2025 were at the lowest point since Q4 2022. ... Thanks in part to record volume in Q3, total EV sales last year came in just shy of 2024's 1.30 million."
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"US electric vehicle sales in 2025 came in just short of the 1.30 million of 2024, about 2% lower, after a record third quarter and a fourth of 234,000, down 46% from the third and the lowest since the fourth quarter of 2022, once federal sales incentives had ended at the start of October, Cox Automotive reported.\" was followed on 2026-10-12: Sales recovered to 262,649 in the third quarter of 2026, the most since the record third quarter of 2025, though 39.5% below that record.",
+   "url": "https://www.coxautoinc.com/insights/q3-2026-ev-sales-report-commentary/",
+   "said": "262,649 EVs were sold in Q3, up 6.1% from the second quarter and the highest quarterly total since the record-setting third quarter of 2025. EV sales in Q3 were down 39.5% from a year ago"
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-10-12: US electric vehicle sales were 262,649 in the third quarter of 2026, 39.5% below the third quarter of 2025, the best quarter ever, and 6.4% of all new vehicle sales against more than 10% a year earlier, Cox Automotive reported.",
+   "url": "https://www.coxautoinc.com/insights/q3-2026-ev-sales-report-commentary/",
+   "said": "262,649 EVs were sold in Q3, up 6.1% from the second quarter ... EV sales in Q3 were down 39.5% from a year ago, but that decline was widely expected, as Q3 2025 was the best quarter ever for EV sales in the United States ... EV sales in Q3 accounted for approximately 6.4% of all new-vehicle sales, an increase from 5.8% in Q2 and the strongest share since Q3 2025, when EV share moved above 10% for the first time ever."
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"US electric vehicle sales were 262,649 in the third quarter of 2026, 39.5% below the third quarter of 2025, the best quarter ever, and 6.4% of all new vehicle sales against more than 10% a year earlier, Cox Automotive reported.\" was followed on 2026-12-17: Sales in November 2026 were 76,285, down 0.2% from a year earlier and 6.3% of new vehicle sales, after October had brought the first gain on a year earlier of 2026; sales of used electric vehicles rose 56.3%, to 40,349.",
+   "url": "https://www.coxautoinc.com/insights/ev-market-monitor-november-2026/",
+   "said": "New EV sales totaled an estimated 76,285 units in November, down 0.2% from a year earlier and 8% from the revised October total. The modest year-over-year decline followed an increase in October, the first annual gain of 2026. EVs accounted for 6.3% of new-vehicle sales in November ... Used EV sales totaled an estimated 40,349 units in November, up 56.3% year over year"
+  },
+  {
+   "id": "e15",
+   "claim": "on 2026-07-29: ChargePoint cut its global workforce by about 10% for the second time in four months: about 127 people on 29 July 2026, after about 146 on 31 March.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1777393/000162828026077173/chpt-20261031.htm",
+   "said": "On March 31, 2026, the Company implemented a reorganization of its operations including a reduction of the Company's current global workforce by approximately 146 employees, or 10% of the Company's global workforce at the time ... On July 29, 2026 ... a reduction of the Company's current global workforce of approximately 127 employees, or 10% of the Company's global workforce at the time"
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"ChargePoint cut its global workforce by about 10% for the second time in four months: about 127 people on 29 July 2026, after about 146 on 31 March.\" is done, and nothing later changed it: The July cut had cost USD 5.7 million for staff and USD 0.7 million for facilities by 31 October 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1777393/000162828026077173/chpt-20261031.htm",
+   "said": "a reduction of the Company's current global workforce of approximately 127 employees, or 10% of the Company's global workforce at the time ... during the nine months ended October 31, 2026 the Company incurred $5.7 million of employee severance, termination and employment-related exit costs and $0.7 million of facility exit costs."
+  },
+  {
+   "id": "e16",
+   "claim": "on 2026-05-19: A five-year highway bill, H.R. 8870, was introduced in the House with a federal registration fee of USD 130 a year on each electric vehicle.",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8870ih/html/BILLS-119hr8870ih.htm",
+   "said": "[H.R. 8870 Introduced in House (IH)] ... May 19, 2026 Mr. Graves (for himself, Mr. Larsen of Washington ... introduced the following bill ... shall impose for each year the following registration fee amounts on the owner of a vehicle registered for operation by a State motor vehicle department: ``(1) $130 for a covered electric vehicle."
+  },
+  {
+   "id": "e16.state",
+   "claim": "the event \"A five-year highway bill, H.R. 8870, was introduced in the House with a federal registration fee of USD 130 a year on each electric vehicle.\" is still open as of 2026-09-01: The House transportation committee had approved the bill on 22 May 2026, and its chairman still looked to complete a long-term bill with the Senate; meanwhile a stopgap the House passed on 1 September paid for federal highway programs through 11 December 2026.",
+   "url": "https://transportation.house.gov/news/documentsingle.aspx?DocumentID=410255",
+   "said": "September 1, 2026 ... legislation to continue funding the federal government, including federal surface transportation programs, through December 11th ... The Committee overwhelmingly approved the bipartisan BUILD America 250 Act (H.R. 8870) on May 22nd, and I look forward to moving this bill through the legislative process and working with the Senate to complete a long-term bill"
+  }
+ ]
+}

@@ -2006,12 +2006,14 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         log(f"  the year's events: {len(offered)} of the store's {len(ev_store.get('events') or [])} offered (rank 1: {sum(1 for e in offered if e['rank'] == 1)}); "
             f"store {os.path.relpath(events_from, ROOT) if os.path.isabs(events_from) else events_from}")
     r.year_events = offered
+    r.older_events = []
+    n_events = max(12, min(28, sum(1 for y in offered if y.get("rank") == 1)))      # chain 975
+    comp_block, r.store_rows = st_.notes(r, store_list) if store_list else ("", [])
+    # registered after the companies' pages, so that a page numbered before keeps its number (pellets try 3, re-assembled)
     r.older_events = ev.register(r, ev_store, today, pages=_STAGE_PAGES, older=True) if store_events and events_from == store_events else []
     if r.older_events:
         block += "\n\nFrom before the twelve months, checked, and still in force or running (never an event of the year; the report tells a law of these under Policy):\n" + "\n".join(
             f"- {e['date']}: {sy_.plain(e['what'])} {sy_.stands(e)} [{', '.join(e['ids'])}]" for e in r.older_events)
-    n_events = max(12, min(28, sum(1 for y in offered if y.get("rank") == 1)))      # chain 975
-    comp_block, r.store_rows = st_.notes(r, store_list) if store_list else ("", [])
     r.store_key = str((store_list or {}).get("key") or "")
     st_.newest(r.store_rows, offered, tb.corp_keys)
     figs_ = st_.figures(r.store_key, offered + r.older_events, {x["id"] for x in r.sources.values() if x.get("checked")})
