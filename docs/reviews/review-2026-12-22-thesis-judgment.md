@@ -1,15 +1,16 @@
 # The Thesis Builder: keep mending the pipeline, or let an agent write the report?
 
-Chain 995, 22 December 2026. For Samuel. One page; the evidence is in `docs/state/c995/part_a_account.md`.
+Chain 995, 22 December 2026. For Samuel. If you read one part, read the first: it is the answer. The evidence is in
+`docs/state/c995/part_a_account.md`.
 
 ## What I would do
 
 **Stop mending the assembly. Keep the store. Let an agent with tools write the report from it, and check what it
 writes.** The store is the asset: readers marked 975 of its rows right and 38 wrong. The assembly is what holds the
-score at 6: it prints true rows in fixed boxes, and its rules forbid the sums that readers call analysis. The same
-store, written from by hand, scored a point and a half higher with the same kind of reader, and all six readers
-forwarded it. It is still not two readers at 8. The rest of the distance is in the store's search, not in the
-writing.
+score at 6: it prints true rows in fixed boxes, and its rules forbid the sums that readers call analysis. From the
+same store, four reports written outside the assembly were read blind beside the tool's last try by ten fresh
+readers. All ten forwarded the other report and none the tool's. The two written by agents under one brief scored
+8, 7.5, 8 and 8: the LNG report is the first of this project to have two fresh readers at 8.
 
 ## A. Why it stays at 6
 
@@ -52,15 +53,30 @@ a count that differs from its table, a total that takes in money from before the
 times. Each is a thing a script or a second reader finds. **What neither can mend:** both reports of each pair miss
 the same rounds and the same companies, which every reader found with thirty searches. That is the store's search.
 
-**Can an agent do it without me?** The test is running as this is written (11:50 UTC): two agents that have seen no verdict are
-writing an LNG and an EV charging report from the store under a brief. This paragraph is filled when they end.
+**Can an agent do it without me?** Yes, and better. I had read 112 verdicts before I wrote; that is not a method.
+So two agents that had seen no verdict and no earlier report were each given one written brief
+(`docs/state/c995/agent_writer_brief.md`), a niche's store and the tables, and wrote a report in one pass. The
+brief holds what the first six readers taught: the sections they asked for and the seven faults they found in mine.
+Two fresh readers then read each beside the tool's last try, unmarked.
+
+| | Written by an agent under the brief | The tool's last try |
+|---|---|---|
+| EV fast charging, two readers | 8, 7.5 | 6, 5.5 |
+| LNG export terminals, two readers | 8, 8 | 6.5, 6 |
+| Would forward to a partner | 4 of 4 | 0 of 4 |
+
+Their reason is the one given for mine: "does the sums an investor would do with the facts"; "tells a partner what
+a plant costs, what it earns and when the capacity arrives". The agents checked themselves with a script (every sum
+redone, every source id both ways), which the pipeline's writer cannot do. They were not faultless: one reader found
+a false sentence on the LNG report's first page ("No loan's margin is published", when a cited filing gives one),
+and both found a column wrongly named. A cold reader is still needed before a report is shown.
 
 ## What each costs for one report
 
 | Way | Tokens for the writing, measured | Note |
 |---|---|---|
 | The pipeline's writing calls (4 to 7 calls) | about 73,000 to 154,000 in and 6,000 to 14,000 out, ten niches' last tries, counted at four characters a token | The paid runs of 14 December cost USD 0.77 each on average; the plan with the store is USD 1.00 |
-| An agent with the store and the tables | being measured (see above) | One pass. No second try was needed to reach a 7 |
+| An agent with the store and the tables | 353,000 (EV, 48 tool calls, 21 minutes) and 158,000 (LNG, 98 tool calls, 43 minutes), as this session counts an agent's tokens | One pass, no second try |
 | One cold reader with thirty searches, as a gate | about 110,000 | Half of the 209,000 to 231,000 a reader used for a pair |
 
 Both ways need the store first, and its cost is the same for both. The pipeline's low price a run is not its price
@@ -77,13 +93,16 @@ a report: chain 975 ran each niche six times, with a mend of the code between, t
 3. **One cold reader with web search before any report is shown.** What it finds missing goes back into the store,
    not into the prose.
 4. **Spend the mending on the store's search**: latest rounds, the companies a search finds in a minute, deal
-   prices of earlier years. This is what stands between 7.5 and 8 in every verdict.
-5. **On 4 January, sell reports, not a button.** A report on a niche whose store is built and whose cold reader
-   said 8 can be sold that day. A box that writes any niche in minutes cannot be promised by then: no paid run can
-   be tested before 1 January, and the launch audit already holds the tool back.
+   prices of earlier years. This is what every reader found missing in both reports of a pair.
+5. **On 4 January, sell reports, not a button.** A report on a niche whose store is built, and whose cold readers
+   said 8, can be sold that day; LNG is one mend of a sentence away. A box that writes any niche in minutes cannot
+   be promised by then: no paid run can be tested before 1 January, and the launch audit already holds the tool
+   back.
 
-What this gives up: a fixed price near a dollar a run, and the same layout every time. What I am not sure of: one
-reading of six reached 8, and three readers are three opinions; a score moves a point with what is read beside it.
+What this gives up: a fixed price near a dollar a run, and the same layout every time. What I am not sure of: a
+score moves about a point with what is read beside it (the tool's renewable gas report had 7 and 7 read alone, and
+6, 5 and 6 beside a better one), so the 8s should be confirmed by a reader who sees the report alone. Four niches
+are four niches. And an agent's cost varies more than a pipeline's: the two measured differ by more than two to one.
 
 ## B. The investor's five minutes
 

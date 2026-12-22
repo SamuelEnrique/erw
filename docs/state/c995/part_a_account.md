@@ -131,7 +131,38 @@ closing payment in renewable gas. The distance from 7.5 to 8 is mostly here, in 
 
 ## 5. A fresh agent with a brief
 
-See the judgment page for the result: two agents that had seen no verdict were given
-`docs/state/c995/agent_writer_brief.md`, a niche's store (`runs/c995/store/`, cut from the tool's own first prompt
-without its rules) and the tables, and wrote `docs/state/c995/agent/lng_agent.md` and `ev_agent.md`. Their token
-counts are the measure of what an agent-written report costs.
+The hand-written reports were written by a reader of 112 verdicts. To see whether that knowledge can be handed
+over, two agents that had seen no verdict and no earlier report on their niche were given
+`docs/state/c995/agent_writer_brief.md`, a niche's store (cut from the tool's own first prompt without its rules,
+by `runs/c995/store_cut.py`, outside git) and the ERW tables. Each wrote one report in one pass:
+`docs/state/c995/agent/ev_agent.md` and `lng_agent.md`, with a note beside each. Two fresh readers read each beside
+the tool's last try, unmarked, as before.
+
+| Niche | Reader | Read first | Written by an agent | The tool's last try |
+|---|---|---|---|---|
+| EV fast charging | 1 | tool | 8, show | 6, not yet |
+| EV fast charging | 2 | agent | 7.5, show | 5.5, not yet |
+| LNG export terminals | 1 | tool | 8, show | 6.5, not yet |
+| LNG export terminals | 2 | agent | 8, show | 6, not yet |
+| Mean | | | 7.9 | 6.0 |
+
+Key: `ev_x` agent, `ev_y` tool; `lng_x` agent, `lng_y` tool. Chain 975's own readers had given the same two tool
+reports 6 and 6 (EV) and 6.5 and 6.5 (LNG), read alone.
+
+- All four readers forward the agent's report only. Over the four pairs, ten readers of ten.
+- The LNG report has two fresh readers at 8, the bar Samuel set. It was read beside a weaker report, which lifts a
+  score; a reader who sees it alone should confirm it.
+- The agents' reports scored above the hand-written ones (7.9 against 7.4). The brief lists the faults the first
+  six readers found in the hand-written reports, and the agents ran a script against them. None of the four
+  verdicts reports the words "the store" or a count that differs from its rows. One still found three headings
+  firmer than their footing.
+- What the readers still found in the agents' reports: a false sentence on a first page (LNG: "No loan's margin is
+  published", when a cited filing gives one); a series column wrongly named; a heading firmer than its footing; a
+  bound where a count exists outside the store (Tesla's share); facts missing from the store (the January price
+  spike, a plant's completion, a company's reported raise).
+- What the tool's reports still do better, again: lenders and investors named row by row, a Risks table with a
+  "Not known" column, monthly values shown.
+- Tokens, as this session counts an agent's: 353,133 for the EV report (48 tool calls, 21 minutes) and 157,896 for
+  the LNG report (98 tool calls, 43 minutes). A reader of a pair used 208,819 to 238,924.
+- One fault of the brief: it listed "session" among the words a report may not use, meaning this project's
+  sessions, and the EV writer replaced "charging session" with "a charge" throughout.
