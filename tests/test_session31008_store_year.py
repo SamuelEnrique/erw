@@ -790,6 +790,15 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         row = dict(row, role="Georgia pellet maker, a unit of Albioma of France")
         self.assertNotIn("Owned by", SR._value(row, ""))
 
+    def test_what_is_a_row_of_capital(self):
+        import run as R
+        row = lambda **k: dict({"date": "2026-11-20", "company": "Kpler", "kind": "growth equity investment, completed", "amount": "over 1.5 billion USD", "investors": "Sixth Street", "sources": ["S1"]}, **k)      # noqa: E731
+        held = [{"name": "Kpler", "round_date": "2026-11", "cell": {"kind": "Purchase of shares in the company by a new investor"}}]
+        got = R.settled_rounds([row(), row(company="Glenfarne", kind="South Korean investment, announced; its terms are not settled")], held, lambda *_: None)
+        self.assertEqual([x["kind"] for x in got], ["Purchase of shares in the company by a new investor"])
+        self.assertTrue(R.lead_of_rows(got, lambda *_: None)["text"].startswith("The largest private deal below is Kpler's: purchase of shares"), R.lead_of_rows(got, lambda *_: None))
+        self.assertEqual(R.pages_read_here({"q": ["nothing published since shows why"], "url": "nothing published shows"}), {"q": ["no page read here shows why"], "url": "nothing published shows"})
+
     def test_a_sum_of_two_series_of_notes(self):
         import run as R
         t = "closed the sale of $1 billion aggregate principal amount of Senior Notes due 2036 and $750 million aggregate principal amount due 2056"

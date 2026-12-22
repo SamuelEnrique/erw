@@ -1873,7 +1873,10 @@ def lead_of_rows(rounds, log, neighbors=None):
     reduced = [x for x in dated if x not in public and payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}") and re.search(r"\b(?:reduced|cut|lowered|to a lower)\b", str(x["kind"]), re.I) and not re.search(r"\b(?:first|second|third|last) part\b", str(x["kind"]), re.I)]      # renewable diesel try 5: the second part of a loan, USD 34 million of 815.8, as the largest commitment
     most_ = lambda rows: max((max(usd_amounts(x["amount"]) or [0]) for x in rows), default=0)      # noqa: E731
     cut_ = of(reduced, "public commitment, which was cut in the year,") if reduced and most_(reduced) > 2 * most_(public) else None      # both EV readers: a guarantee of USD 750 million under a lead of USD 150 million
-    said = [y for y in (of(private, "equity round" if private and all(shares_(x) for x in private) else "private round"), cut_ or of(public, "public award or loan") or of([x for x in waits if payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}")], "public commitment, with no money received yet,"), of(other, ("other closed deal" if private or public else "closed deal") if most_(waits) > most_(other) else "other deal" if private or public else "deal")) if y]
+    bought_ = lambda x: re.match(r"Purchase of (?:existing )?shares\b", str(x["kind"])) is not None      # noqa: E731
+    private = private + [x for x in other if bought_(x)]
+    other = [x for x in other if not bought_(x)]
+    said = [y for y in (of(private, "private deal" if any(bought_(x) for x in private) else "equity round" if private and all(shares_(x) for x in private) else "private round"), cut_ or of(public, "public award or loan") or of([x for x in waits if payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}")], "public commitment, with no money received yet,"), of(other, ("other closed deal" if private or public else "closed deal") if most_(waits) > most_(other) else "other deal" if private or public else "deal")) if y]
     if not said:
         return None
     ids = list(dict.fromkeys(i for _, x in said for i in x["sources"][:2]))
@@ -6592,7 +6595,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         if isinstance(a_.get("title"), str):
             a_["title"] = held_figure_out_of_title(a_["title"], a_.get("url") or "", log)
     if getattr(r, "store_rows", None):
-        rounds = [dict(x, amount=one_amount_form(x["amount"])) for x in rounds]
+        rounds = [dict(x, amount=one_amount_form(x["amount"])) for x in settled_rounds(rounds, r.store_rows, log)]
     report = {"version": REPORT_VERSION, "niche": niche, "stage": stage, "geography": geography, "built": ip.utc_iso(dt.datetime.now(dt.timezone.utc)),
               "sources": [], "scope": scope, "trends": trends,
               "landscape": {"fact": {"text": "", "sources": []}, "rule": "", "companies": []}, "funnel": {"stages": [], "companies": []}, "pipeline": {"companies": []},
@@ -6631,7 +6634,34 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         elif i in erw:
             report["sources"].append({"id": i, "kind": "erw", "title": f"ERW table {erw[i]['args'].get('table') or 'query'}", "url": "", "retrieved": dt.date.today().isoformat()})
     report = no_search_talk(report, log)      # chain 930 (C56)
-    return report
+    return pages_read_here(report) if getattr(r, "store_rows", None) else report
+
+
+def pages_read_here(x):
+    """Every string of a report with a claim on all that was ever published cut to the pages it read (reader b of crude try 5, on
+    "nothing published since shows what would bring the trade back": "two data tables cannot support it", and a page of 14 December did)."""
+    if isinstance(x, str):
+        return re.sub(r"\bnothing published (?:since |yet |so far )?(shows|says|tells|gives|names|explains)\b", r"no page read here \1", x)
+    if isinstance(x, list):
+        return [pages_read_here(y) for y in x]
+    return {k: v if k in ("sources", "url") else pages_read_here(v) for k, v in x.items()} if isinstance(x, dict) else x
+
+
+def settled_rounds(rounds, held, log):
+    """The Capital rows of a niche with a checked store: a sum announced whose terms are not settled is no row (reader b of LNG try 6: "the
+    largest number on the page and it is not capital"; the year's list tells it), and shares bought from their holders are called so,
+    as the company's checked cell does (both readers of crude try 5: Kpler, "the largest equity round")."""
+    out = []
+    for x in rounds:
+        if re.search(r"\bterms (?:are |is )?not (?:yet )?settled\b", str(x.get("kind") or ""), re.I):
+            log(f"    capital {x['company']}: announced and its terms not settled; no row of Capital: {str(x['kind'])[:80]!r}")
+            continue
+        c = next(((h.get("cell") or {}) for h in held or [] if h["name"] == x.get("company") and str(h.get("round_date") or "")[:7] == str(x.get("date"))[:7]), {})
+        if re.match(r"Purchase of (?:existing )?shares\b", c.get("kind") or "") and not re.search(r"\bshares\b", str(x["kind"])):
+            log(f"    capital {x['company']}: {str(x['kind'])[:50]!r} is, by its checked cell, {c['kind']!r}")
+            x = dict(x, kind=c["kind"])
+        out.append(x)
+    return out
 
 
 _GONE = re.compile(r"\b(?:ceased (?:all )?operations|wound down|is winding down|winding down (?:its|the company)|entered (?:into )?liquidation|"

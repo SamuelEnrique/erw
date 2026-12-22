@@ -141,7 +141,15 @@
     "rank": 3,
     "why": "the same finding as the line of that day on BP's damages"
    }
-  ]
+  ],
+  "neighbors": {
+   "names": [
+    "MidOcean Energy",
+    "Chart Industries",
+    "GHGSat"
+   ],
+   "as": "which own LNG plants abroad or sell equipment and measuring to the industry"
+  }
  },
  "uranium": {
   "neighbors": {

@@ -64,6 +64,55 @@
    }
   },
   {
+   "date": "2026-12-16",
+   "what": "Enverus, an energy data and software company backed by Blackstone, took in Grid Strategies, a consultancy in transmission planning and interconnection, which becomes part of its power and renewables team.",
+   "kind": "acquisition or merger",
+   "rank": 1,
+   "parties": "Enverus; Grid Strategies; Blackstone",
+   "sources": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software-302969294.html",
+     "title": "Grid Strategies Joins Enverus to Combine Grid Expertise with Data and Software",
+     "page_age": "",
+     "passages": [
+      "AUSTIN, Texas, Dec. 16, 2026 ... Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus ... Grid Strategies will now be a part of the Power & Renewables team within Enverus."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_v12",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "AUSTIN, Texas, Dec. 16, 2026 ... Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus ... Grid Strategies will now be a part of the Power & Renewables team within Enverus.",
+   "checked": {
+    "by": "second reader, tc_v12",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-16",
+    "what": "Grid Strategies is now part of Enverus. Enverus says that acquisitions, with the backing of Blackstone, remain its focus.",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software-302969294.html"
+    ],
+    "said": "Grid Strategies will now be a part of the Power & Renewables team within Enverus. ... with the backing of Blackstone, acquisitions that continue to enhance energy performance across the ecosystem ... remain our dedicated focus for the future.",
+    "publisher": "Enverus",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v12",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-12-10",
    "what": "ERCOT's audit found that 344 large loads, 180,072 MW in all, qualify for its Batch Zero study and disqualified 18 loads, 11,237 MW; of the qualified, 208 loads of 72,776 MW are base loads, which may go on to connect, and 136 loads of 107,296 MW must first be studied. The total includes 110 loads that are already running.",
    "kind": "record or published count",
@@ -163,7 +212,7 @@
   },
   {
    "date": "2026-12-03",
-   "what": "The Bipartisan American Affordability and Jobs Act of 2026 changes how new power plants connect to the grid. Section 2106 gives the Federal Energy Regulatory Commission (FERC) 18 months to order each regional grid organization to join the study of new connections and the planning of transmission lines in one process. That process must publish planned connection locations, each with one upfront fixed fee per megawatt. Requests are to be studied with a single decision point, security that is not refunded, and penalties for withdrawing once the costs are known. The organizations have two years to file it. Section 2110 gives FERC one year to start a rule on the use of artificial intelligence and automation in those studies.",
+   "what": "The Bipartisan American Affordability and Jobs Act of 2026 changes how new power plants connect to the grid. Section 2106 gives the Federal Energy Regulatory Commission (FERC) 18 months to order each regional grid organization to join the study of new connections and the planning of transmission lines in one process. That process must publish planned connection locations, each with one upfront fixed fee per megawatt, and study requests with a single decision point, security that is not refunded, and penalties for withdrawing once the costs are known. The organizations have two years to file it, but FERC may find that a present or comparable process already meets the aim. Section 2110 gives FERC one year to start a rule on the use of artificial intelligence and automation in those studies.",
    "kind": "law, tax guidance or tariff",
    "rank": 1,
    "parties": "U.S. Congress; Federal Energy Regulatory Commission; Transmission Organizations",
@@ -173,13 +222,13 @@
      "title": "H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026, as enrolled: sections 2106 and 2110",
      "page_age": "",
      "passages": [
-      "SEC. 2106. CONSOLIDATED PLANNING PROCESS. ... Not later than 18 months after the date of enactment ... consolidated interconnection and regional transmission planning process ... planned interconnection locations ... an upfront, fixed, subregional, per-megawatt fee ... a single decision point ... meaningful and nonrefundable financial security ... withdrawal penalties after the determination of total costs of interconnection ... filed with the Commission not later than 2 years after the date of enactment ... SEC. 2110. ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission shall initiate a rulemaking ... including artificial intelligence, machine learning, and automation"
+      "SEC. 2106. ... Not later than 18 months after the date of enactment ... consolidated interconnection and regional transmission planning process ... planned interconnection locations ... an upfront, fixed, subregional, per-megawatt fee ... a single decision point; ... meaningful and nonrefundable financial security ... withdrawal penalties after the determination of total costs of interconnection ... not later than 2 years after ... Nothing in this section prevents the Commission from finding-- ... that the current generator interconnection and regional transmission planning processes are compliant ... or ... comparable processes that meet the objectives ... SEC. 2110. ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission shall initiate a rulemaking ... including artificial intelligence, machine learning, and automation"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v11",
+      "by": "second reader, tc_v12",
       "day": "2026-12-22"
      }
     }
@@ -189,15 +238,15 @@
    "day": "2026-12-22",
    "law": true,
    "read": "2026-12-22",
-   "said": "SEC. 2106. CONSOLIDATED PLANNING PROCESS. ... Not later than 18 months after the date of enactment ... consolidated interconnection and regional transmission planning process ... planned interconnection locations ... an upfront, fixed, subregional, per-megawatt fee ... a single decision point ... meaningful and nonrefundable financial security ... withdrawal penalties after the determination of total costs of interconnection ... filed with the Commission not later than 2 years after the date of enactment ... SEC. 2110. ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission shall initiate a rulemaking ... including artificial intelligence, machine learning, and automation",
+   "said": "SEC. 2106. ... Not later than 18 months after the date of enactment ... consolidated interconnection and regional transmission planning process ... planned interconnection locations ... an upfront, fixed, subregional, per-megawatt fee ... a single decision point; ... meaningful and nonrefundable financial security ... withdrawal penalties after the determination of total costs of interconnection ... not later than 2 years after ... Nothing in this section prevents the Commission from finding-- ... that the current generator interconnection and regional transmission planning processes are compliant ... or ... comparable processes that meet the objectives ... SEC. 2110. ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission shall initiate a rulemaking ... including artificial intelligence, machine learning, and automation",
    "checked": {
-    "by": "second reader, tc_v11",
+    "by": "second reader, tc_v12",
     "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-12-03",
-    "what": "The President signed the Act into law on 3 December 2026.",
+    "what": "The President signed the Act into law on 3 December 2026, the day from which its deadlines run.",
     "pages": [
      "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/"
     ],
@@ -205,7 +254,7 @@
     "publisher": "The White House",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v11",
+     "by": "second reader, tc_v12",
      "day": "2026-12-22"
     }
    }
@@ -246,15 +295,15 @@
    "state": {
     "is": "still open",
     "date": "2026-12-03",
-    "what": "The year that FERC has for its order or rule runs from the day the Act became law. When a utility asks to recover the cost of this equipment in its rates, FERC must presume that using it is prudent and that its costs are just and reasonable.",
+    "what": "The President signed the Act into law on 3 December 2026, so the year that FERC has for its order or rule began on that day.",
     "pages": [
-     "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm"
+     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/"
     ],
-    "said": "In any filing seeking to recover the cost of a grid-enhancing advanced transmission technology for a covered project ... the Commission shall presume that-- ... the use of a grid-enhancing advanced transmission technology is a prudent practice; ... the costs associated with the use of a grid-enhancing advanced transmission technology are just and reasonable ... Not later than 1 year after the date of enactment of this section, the Commission shall issue an order or rule to implement this section.",
-    "publisher": "U.S. Government Publishing Office (the bill as enrolled)",
+    "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347",
+    "publisher": "The White House",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v10",
+     "by": "second reader, tc_v12",
      "day": "2026-12-22"
     }
    }
@@ -372,7 +421,7 @@
   },
   {
    "date": "2026-11-16",
-   "what": "PJM asked FERC to approve Fast Energization, a new process that would study new power plants and large loads together in one yearly process; today they go through separate ones.",
+   "what": "PJM asked FERC to approve Fast Energization, a new process that would study new power plants and large loads together, once a year, and is meant to take 12 months; today they go through separate ones.",
    "kind": "market design or grid operator's rule",
    "rank": 1,
    "parties": "PJM Interconnection; Federal Energy Regulatory Commission",
@@ -388,7 +437,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v10",
+      "by": "second reader, tc_v12",
       "day": "2026-12-22"
      }
     }
@@ -400,7 +449,7 @@
    "read": "2026-12-22",
    "said": "Fast Energization As filed November 16, 2026 Docket No. ER27-531 ... Transmission enhancements are identified through separate processes ... Consolidate generation and merchant transmission interconnection along with long-term firm and Large Load transmission service studies into a singular 12-month process. ... Annual 12-month process that provides developers with an opportunity to quickly assess project viability",
    "checked": {
-    "by": "second reader, tc_v10",
+    "by": "second reader, tc_v12",
     "day": "2026-12-22"
    },
    "state": {
@@ -414,7 +463,7 @@
     "publisher": "PJM Interconnection",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v10",
+     "by": "second reader, tc_v12",
      "day": "2026-12-22"
     }
    }
@@ -629,6 +678,55 @@
    }
   },
   {
+   "date": "2026-10-13",
+   "what": "GridUnity, whose software manages requests to connect to the grid, said that it is investing an additional USD 100 million in its platform, supported by a USD 45 million matching grant from the U.S. Department of Energy.",
+   "kind": "loan, guarantee, award or programme",
+   "rank": 2,
+   "parties": "GridUnity; U.S. Department of Energy",
+   "sources": [
+    {
+     "url": "https://www.gridunity.com/resources/gridunity-is-named-clean-energy-company-of-the-year-by-the-alliance-for-climate-transition",
+     "title": "GridUnity is named Clean Energy Company of the Year by the Alliance for Climate Transition",
+     "page_age": "",
+     "passages": [
+      "October 13, 2026 ... GridUnity is investing an additional $100 million to accelerate development of the platform, supported by a $45 million matching grant from the U.S. Department of Energy."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_v12",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "October 13, 2026 ... GridUnity is investing an additional $100 million to accelerate development of the platform, supported by a $45 million matching grant from the U.S. Department of Energy.",
+   "checked": {
+    "by": "second reader, tc_v12",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-10-13",
+    "what": "The spending is under way. GridUnity says that demand for its kind of tool grows as FERC and state commissions set requirements for faster connection.",
+    "pages": [
+     "https://www.gridunity.com/resources/gridunity-is-named-clean-energy-company-of-the-year-by-the-alliance-for-climate-transition"
+    ],
+    "said": "As the Federal Energy Regulatory Commission and state utility commissions roll out requirements for faster time-to-power and responsible cost allocation, demand for proven compliance tools is growing. To meet it, GridUnity is investing an additional $100 million",
+    "publisher": "GridUnity",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v12",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-10-05",
    "what": "ISO New England opened its first full cluster study, in which requests to connect new power plants are studied together. Until recently it studied them one at a time, in the order they came. Developers had until the middle of November to apply.",
    "kind": "market design or grid operator's rule",
@@ -664,7 +762,7 @@
    "state": {
     "is": "still open",
     "date": "2026-12",
-    "what": "The study process that commenced on 5 October 2026 runs on. In December 2026 ISO New England listed the lessons of the transitional cluster before it, whose final report it had issued on 6 August 2026.",
+    "what": "The new study process is under way. ISO New England issued the final report of the transitional group before it on 6 August 2026 and has since published the lessons it took from that group.",
     "pages": [
      "https://www.iso-ne.com/committees/key-projects/order-no-2023-key-project"
     ],
@@ -672,7 +770,7 @@
     "publisher": "ISO New England",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v11",
+     "by": "second reader, tc_v12",
      "day": "2026-12-22"
     }
    }
@@ -762,15 +860,15 @@
    "state": {
     "is": "still open",
     "date": "2026-10-08",
-    "what": "The Department announced its selections in September 2026 and expects to make the awards between October 2026 and January 2027.",
+    "what": "The awards themselves are still to be made: the Department expects to make them between October 2026 and January 2027.",
     "pages": [
      "https://www.energy.gov/oe/speed-power-through-accelerated-reconductoring-and-other-key-advanced-transmission-technology"
     ],
-    "said": "announced its intention to help fund 31 grid-improvement projects across 26 states as part of the Department's SPARK initiative and Speed to Power program. ... DOE Notification Selections September 2026 Expected Award Date October 2026 - January 2027 ... This was last updated October 8, 2026.",
+    "said": "DOE Notification Selections September 2026 Expected Award Date October 2026 - January 2027 ... This was last updated October 8, 2026.",
     "publisher": "U.S. Department of Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v3",
+     "by": "second reader, tc_v12",
      "day": "2026-12-22"
     }
    }
@@ -1021,17 +1119,17 @@
    },
    "state": {
     "is": "followed",
-    "date": "2026-09-01",
-    "what": "CAISO filed the corrected tariff that the order called for, putting back the four articles whose removal FERC had rejected.",
+    "date": "2026-09-30",
+    "what": "FERC accepted the California ISO's corrected tariff, which put back four articles that the operator had wanted to drop, among them those on a plant that fails to reach commercial operation.",
     "pages": [
-     "https://www.caiso.com/documents/sep-01-2026-compliance-filing-interconnection-process-enhancements-er26-2747.pdf"
+     "https://www.caiso.com/documents/sep-30-2026-letter-order-accepting-tariff-revisions-interconnection-process-enhancements-5-er26-2747.pdf"
     ],
-    "said": "September 1, 2026 ... the Commission accepted the tariff provisions as proposed in this processing, but rejected the removal of these four articles without prejudice. ... Therefore the CAISO is submitting this compliance filing to reinstate these four articles as stated in the August 4 Order.",
-    "publisher": "California ISO",
-    "read": "2026-12-21",
+    "said": "Issued: September 30, 2026 ... On September 1, 2026, California Independent System Operator Corporation (CAISO) submitted revisions to reinstate four articles across multiple appendices in CAISO's Tariff, which include text regarding failure to achieve commercial operation ... the submittal is accepted for filing, effective August 5, 2026, as requested.",
+    "publisher": "Federal Energy Regulatory Commission",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v2",
-     "day": "2026-12-21"
+     "by": "second reader, tc_v12",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1615,16 +1713,16 @@
    },
    "state": {
     "is": "still open",
-    "date": "2026-11-23",
-    "what": "The proceedings run on. PJM's answer, filed on 16 November 2026, is open for comment until 15 January 2027.",
+    "date": "2026-12-02",
+    "what": "All six market operators have answered FERC's orders, the Southwest Power Pool last, GridTracker reported on 2 December 2026.",
     "pages": [
-     "https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23765.htm"
+     "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew"
     ],
-    "said": "Docket Numbers: ER27-531-000. Applicants: PJM Interconnection, L.L.C. Description: 205(d) Rate Filing: Proposed Tariff Revisions for Large Loads and Compliance with EL26-67 to be effective 3/16/2027. Filed Date: 11/16/26. Accession Number: 20261116-5340. Comment Date: 5 p.m. ET 1/15/27.",
-    "publisher": "Federal Energy Regulatory Commission (Federal Register)",
+    "said": "Dec 02, 2026 ... SPP files its response to FERC's large-load show cause order. SPP was the last of the six grid operators to respond to FERC's June show cause orders.",
+    "publisher": "GridTracker (Interconnection.fyi)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v10",
+     "by": "second reader, tc_v12",
      "day": "2026-12-22"
     }
    }
@@ -1823,15 +1921,15 @@
    "state": {
     "is": "final",
     "date": "2026-06",
-    "what": "The report says the months after the agreement go largely to things outside the interconnection process: equipment and power sale contracts, permits and the completion of transmission lines. Much of the 2025 sample for the first figure comes from ERCOT, where that step is usually shorter. The two medians are of different projects.",
+    "what": "The two medians do not add up to the 61 months from request to operation, because each rests on a different set of projects: those that signed an agreement in 2025, and those that began operating in 2025. The months after the agreement go largely to things outside the interconnection process, such as equipment and power sale contracts, permits and the completion of transmission lines, Berkeley Lab says.",
     "pages": [
      "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
     ],
-    "said": "A large portion of the 2024 and 2025 data sample for this analysis came from ERCOT, which typically has relatively shorter durations ... Long timelines from IA to COD are largely due to factors outside of the interconnection process, such as procurement / offtake, permitting, and transmission completion ... Data were only available for 1,492 projects across 6 ISO/RTOs and two utilities",
+    "said": "The median project built in 2025 took 61 ... months from the interconnection request to ... Long timelines from IA to COD are largely due to factors outside of the interconnection process, such as procurement / offtake, permitting, and transmission completion",
     "publisher": "Lawrence Berkeley National Laboratory",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v10",
+     "by": "second reader, tc_v12",
      "day": "2026-12-22"
     }
    }
@@ -2132,9 +2230,9 @@
   },
   {
    "date": "2026-06",
-   "what": "Berkeley Lab's yearly median waits do not rest on the same grids from one year to the next. In the latest year, the waits that end with a plant in operation include no project of the Midcontinent ISO, which gave many the year before, and far more of the Southwest Power Pool. The New York ISO gave none in either year. The wait from request to signed agreement includes no project of PJM in its three latest years.",
+   "what": "Berkeley Lab's yearly median waits do not rest on the same grids from one year to the next. The New York ISO gave no finished project in either of the two latest years, and the wait from request to signed agreement includes no project of PJM in its three latest years.",
    "kind": "record or published count",
-   "rank": 1,
+   "rank": 3,
    "parties": "Lawrence Berkeley National Laboratory",
    "sources": [
     {
@@ -2142,13 +2240,13 @@
      "title": "Queued Up: 2026 Edition, the slides",
      "page_age": "",
      "passages": [
-      "June 2026 ... Sample size (# requests) by region and IA year Region 2019 2020 2021 2022 2023 2024 2025 ... date of IA execution for projects with IA agreement completed in 2023-2025 was not accessible in database format from several regions. ... Sample size (# requests) by region and COD year Region 2019 2020 2021 2022 2023 2024 2025 ... Sample size (# requests) by region and COD year Region 2019 2020 2021 2022 2023 2024 2025 ... This table is included to provide transparency on the data sample with available COD dates and to contextualize the chart at left."
+      "Sample size (# requests) by region and IA year Region 2019 2020 2021 2022 2023 2024 2025 ... PJM 29 26 35 10 0 0 0 ... Sample size (# requests) by region and COD year Region 2019 2020 2021 2022 2023 2024 2025 ... NYISO 10 1 4 9 5 0 0"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v11",
+      "by": "second reader, tc_v12",
       "day": "2026-12-22"
      }
     }
@@ -2158,30 +2256,30 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "June 2026 ... Sample size (# requests) by region and IA year Region 2019 2020 2021 2022 2023 2024 2025 ... date of IA execution for projects with IA agreement completed in 2023-2025 was not accessible in database format from several regions. ... Sample size (# requests) by region and COD year Region 2019 2020 2021 2022 2023 2024 2025 ... Sample size (# requests) by region and COD year Region 2019 2020 2021 2022 2023 2024 2025 ... This table is included to provide transparency on the data sample with available COD dates and to contextualize the chart at left.",
+   "said": "Sample size (# requests) by region and IA year Region 2019 2020 2021 2022 2023 2024 2025 ... PJM 29 26 35 10 0 0 0 ... Sample size (# requests) by region and COD year Region 2019 2020 2021 2022 2023 2024 2025 ... NYISO 10 1 4 9 5 0 0",
    "checked": {
-    "by": "second reader, tc_v11",
+    "by": "second reader, tc_v12",
     "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-06",
-    "what": "For several regions the dates of agreements completed from 2023 to 2025 were not available in a database, Berkeley Lab says. It prints the count of projects for each grid beside its charts so that they can be read together.",
+    "what": "For several regions the dates of agreements completed from 2023 to 2025 were not available in a database, Berkeley Lab says.",
     "pages": [
      "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
     ],
-    "said": "date of IA execution for projects with IA agreement completed in 2023-2025 was not accessible in database format from several regions ... This table is included to provide transparency on the data sample with available COD dates and to contextualize the chart at left.",
+    "said": "date of IA execution for projects with IA agreement completed in 2023-2025 was not accessible in database format from several regions",
     "publisher": "Lawrence Berkeley National Laboratory",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v11",
+     "by": "second reader, tc_v12",
      "day": "2026-12-22"
     }
    }
   },
   {
    "date": "2026-06",
-   "what": "The sample behind Berkeley Lab's median waits changed between 2024 and 2025. Texas gave 225 of the projects behind the 2025 wait from request to signed agreement, up from 153 a year before, and that step is usually shorter there. Of the projects behind the wait from request to operation, the utilities of the Southeast gave 19, down from 55, and Texas 74, down from 95.",
+   "what": "The sample behind Berkeley Lab's median waits changed between 2024 and 2025, so a small rise or fall can come from the mix of grids and not from the queues. For the wait from request to operation, which eased slightly in 2025, the Midcontinent ISO gave many projects in 2024 and none in 2025, the Southwest Power Pool gave far more than before, and the utilities of the Southeast gave 19, down from 55. For the wait from request to signed agreement the mix moved less: Texas, where that step is usually shorter, gave 153 projects in 2024 and 225 in 2025, a little under half of the sample in both years.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "Lawrence Berkeley National Laboratory",
@@ -2191,13 +2289,13 @@
      "title": "Queued Up: 2026 Edition, the slides",
      "page_age": "",
      "passages": [
-      "June 2026 ... Sample size (# requests) by region and IA year Region 2019 2020 2021 2022 2023 2024 2025 ... ERCOT 53 93 90 109 148 153 225 ... came from ERCOT, which typically has relatively shorter durations ... Sample size (# requests) by region and COD year Region 2019 2020 2021 2022 2023 2024 2025 ... ERCOT 21 19 54 44 63 95 74 ... Southeast 15 25 23 24 37 55 19"
+      "Sample size (# requests) by region and IA year Region 2019 2020 2021 2022 2023 2024 2025 ... ERCOT 53 93 90 109 148 153 225 ISO-NE 5 19 16 8 19 19 10 MISO 68 57 73 75 76 60 108 ... Southeast 33 12 10 5 1 0 0 West 55 50 35 26 60 12 11 ... came from ERCOT, which typically has relatively shorter durations ... has trended up, but declined slightly in 2025 ... Sample size (# requests) by region and COD year Region 2019 2020 2021 2022 2023 2024 2025 ... MISO 29 36 21 26 27 45 0 ... SPP 12 55 25 18 44 56 139 Southeast 15 25 23 24 37 55 19"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v11",
+      "by": "second reader, tc_v12",
       "day": "2026-12-22"
      }
     }
@@ -2207,9 +2305,9 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "June 2026 ... Sample size (# requests) by region and IA year Region 2019 2020 2021 2022 2023 2024 2025 ... ERCOT 53 93 90 109 148 153 225 ... came from ERCOT, which typically has relatively shorter durations ... Sample size (# requests) by region and COD year Region 2019 2020 2021 2022 2023 2024 2025 ... ERCOT 21 19 54 44 63 95 74 ... Southeast 15 25 23 24 37 55 19",
+   "said": "Sample size (# requests) by region and IA year Region 2019 2020 2021 2022 2023 2024 2025 ... ERCOT 53 93 90 109 148 153 225 ISO-NE 5 19 16 8 19 19 10 MISO 68 57 73 75 76 60 108 ... Southeast 33 12 10 5 1 0 0 West 55 50 35 26 60 12 11 ... came from ERCOT, which typically has relatively shorter durations ... has trended up, but declined slightly in 2025 ... Sample size (# requests) by region and COD year Region 2019 2020 2021 2022 2023 2024 2025 ... MISO 29 36 21 26 27 45 0 ... SPP 12 55 25 18 44 56 139 Southeast 15 25 23 24 37 55 19",
    "checked": {
-    "by": "second reader, tc_v11",
+    "by": "second reader, tc_v12",
     "day": "2026-12-22"
    },
    "state": {
@@ -2223,7 +2321,56 @@
     "publisher": "Lawrence Berkeley National Laboratory",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v11",
+     "by": "second reader, tc_v12",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-06",
+   "what": "About 549 GW of capacity had a draft or signed interconnection agreement at the end of 2025 but was not yet operating, Berkeley Lab counted: 256 GW of solar, 161 GW of storage, 76 GW of wind and 45 GW of gas.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Lawrence Berkeley National Laboratory",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+     "title": "Queued Up: 2026 Edition, the slides",
+     "page_age": "",
+     "passages": [
+      "549 GW of capacity already has a draft or executed interconnection agreement (IA) but has not yet reached commercial operations ... including 256 GW of solar, 161 GW of storage, 76 GW of wind, and 45 GW of gas."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_v12",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "549 GW of capacity already has a draft or executed interconnection agreement (IA) but has not yet reached commercial operations ... including 256 GW of solar, 161 GW of storage, 76 GW of wind, and 45 GW of gas.",
+   "checked": {
+    "by": "second reader, tc_v12",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "What is left for these projects is the second part of the wait: those that began operating in 2025 had taken a median of 31 months from the agreement.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
+    ],
+    "said": "The median IA to COD duration has trended upwards ... The median was 31 months in 2025",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v12",
      "day": "2026-12-22"
     }
    }
@@ -2311,18 +2458,18 @@
     "day": "2026-12-21"
    },
    "state": {
-    "is": "final",
-    "date": "2026-05-14",
-    "what": "The investment was secured and the purchase made.",
+    "is": "followed",
+    "date": "2026-08-19",
+    "what": "PowerGEM went on buying: it acquired Power Info, whose software keeps and exchanges models of the power grid.",
     "pages": [
-     "https://www.ta.com/news/powergem-secures-strategic-growth-investment-from-general-atlantic-and-announces-acquisition-of-telos-energy/"
+     "https://power-gem.co/powergem-llc-acquires-power-info-llc/"
     ],
-    "said": "PowerGEM, LLC, has secured a strategic growth investment from General Atlantic ... PowerGEM also announced its recent acquisition of Telos Energy",
-    "publisher": "TA Associates (an investor in PowerGEM)",
-    "read": "2026-12-21",
+    "said": "August 19, 2026 - PowerGEM, LLC has acquired Power Info, LLC, a provider of software that delivers an accelerated, more reliable way for power system engineers to model the power grid",
+    "publisher": "PowerGEM",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v2",
-     "day": "2026-12-21"
+     "by": "second reader, tc_v12",
+     "day": "2026-12-22"
     }
    }
   },
@@ -2803,16 +2950,65 @@
    "state": {
     "is": "still open",
     "date": "2026-12-21",
-    "what": "The process is in use and its rules are still being changed: its page on the operator's site lists an official posting of the new interconnection rates and a manual with pending tariff changes.",
+    "what": "The process is in use, and the operator has further changes to its tariff pending.",
     "pages": [
      "https://www.spp.org/engineering/consolidated-planning-process/"
     ],
     "said": "Consolidated Planning Process Manual v3.0A (language with pending Tariff changes) GRID-C_Official_Rates_Posting",
     "publisher": "Southwest Power Pool",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_evmend",
-     "day": "2026-12-21"
+     "by": "second reader, tc_v12",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-03-04",
+   "what": "Enverus agreed to buy Spatial Business Systems, whose software automates the design of substations and power lines for utilities, from the private investment firm Peak Rock Capital. The price was not disclosed.",
+   "kind": "acquisition or merger",
+   "rank": 2,
+   "parties": "Enverus; Spatial Business Systems; Peak Rock Capital; Blackstone",
+   "sources": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/peak-rock-capital-affiliate-signs-definitive-agreement-to-sell-spatial-business-systems-to-enverus-a-blackstone-company-302703315.html",
+     "title": "Peak Rock Capital affiliate signs definitive agreement to sell Spatial Business Systems to Enverus, a Blackstone company",
+     "page_age": "",
+     "passages": [
+      "AUSTIN, Texas, March 4, 2026 ... Peak Rock Capital (\"Peak Rock\"), a leading private investment firm focused on the middle-market, announced today that it has signed a definitive agreement for the sale of Spatial Business Systems (\"SBS\" or the \"Company\") to Enverus, a leading energy data analytics platform backed by Blackstone. ... automation platform for electric and gas utilities ... with use cases spanning distribution, substation and protection & controls applications"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_v12",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "AUSTIN, Texas, March 4, 2026 ... Peak Rock Capital (\"Peak Rock\"), a leading private investment firm focused on the middle-market, announced today that it has signed a definitive agreement for the sale of Spatial Business Systems (\"SBS\" or the \"Company\") to Enverus, a leading energy data analytics platform backed by Blackstone. ... automation platform for electric and gas utilities ... with use cases spanning distribution, substation and protection & controls applications",
+   "checked": {
+    "by": "second reader, tc_v12",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-04-17",
+    "what": "The sale was completed on 17 April 2026.",
+    "pages": [
+     "https://peakrockcapital.com/media/Peak-Rock-Capital-affiliate-completes-previously-announced-sale-of-Spatial-Business-Systems-to-Enverus-a-Blackstone-company_vF.pdf"
+    ],
+    "said": "April 17, 2026 ... announced today that it has completed its previously announced sale of Spatial Business Systems (\"SBS\" or the \"Company\") to Enverus, a leading energy data analytics platform backed by Blackstone.",
+    "publisher": "Peak Rock Capital",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v12",
+     "day": "2026-12-22"
     }
    }
   },

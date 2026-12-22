@@ -1,0 +1,18 @@
+{
+ "by": "second reader, rng_v16",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "wrong",
+   "why": "The report gives two figures for California's use in 2024: Table 2.1.2.1-1 has 374.4 (growth 5%, 99% renewable), as the claim says, but Table 2.1.2.1-2 on the next page has '2024 Actual 382.1' for California, which against 355.8 in 2023 is a rise of about 7%, not 5%; the claim states 374.4 and 5% without saying so. The rest stands: 'the total market has been saturated with renewable CNG/LNG', 6% in 2023, 77% in 2019."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

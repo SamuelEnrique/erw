@@ -1,0 +1,235 @@
+{
+ "key": "homesolar",
+ "niche": "Home solar after the federal tax credit",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Maxwell Power: what it does in the niche: Sells homes the power of solar and batteries it installs, watches and maintains, on contracts of 20 years that the household pays for at the start; it serves more than 20,000 homes and was formerly named HDM Renewable Finance (as of 2026-12-22)",
+   "url": "https://www.maxwellpower.com/",
+   "said": "HDM Renewable Finance is now ... 20,000+ ... We deploy solar and battery systems to customers' homes, monitor and maintain those systems, and ensure they deliver power. ... Over eight years, Maxwell has provided power to over 20,000 homes. ... In exchange for a one-time payment, Maxwell provides 20 years of guaranteed power, provided by solar and battery storage equipment that we install, monitor, and maintain."
+  },
+  {
+   "id": "c1.status",
+   "claim": "Maxwell Power: is Private, today",
+   "url": "https://fairtidepartners.com/private-equity-26",
+   "said": "Fairtide Partners' direct private equity investments include the following companies: ... Maxwell Power (formerly HDM) helps consumers and businesses save more with batteries and solar power."
+  },
+  {
+   "id": "c1.owner",
+   "claim": "Maxwell Power: its named investors include Fairtide Partners",
+   "url": "https://fairtidepartners.com/private-equity-26",
+   "said": "Fairtide Partners' direct private equity investments include the following companies: ... Maxwell Power (formerly HDM) helps consumers and businesses save more with batteries and solar power."
+  },
+  {
+   "id": "c1.round",
+   "claim": "Maxwell Power: its latest funding round is commitment to buy the solar and battery projects it develops, USD 800 million, 2026-10-01, from Fairtide Partners, whose commitments now total USD 1.8 billion",
+   "url": "https://www.prnewswire.com/news-releases/maxwell-power-secures-an-additional-800-million-from-fairtide-partners-302896142.html",
+   "said": "SALT LAKE CITY, Oct. 1, 2026 /PRNewswire/ -- Maxwell Power (\"Maxwell\") today announced the successful closing of an investment commitment of $800 million from Fairtide Partners (\"Fairtide\") to purchase battery storage and solar power projects. ... this latest round increases Fairtide's total commitment to $1.8 billion for projects developed by Maxwell."
+  },
+  {
+   "id": "c2.role",
+   "claim": "SolSource Solutions: what it does in the niche: Finances home solar and batteries through Propel: it owns the system, the household pays for the whole agreement at the start with cash or a loan, and can take the system over after five years (as of 2026-12-22)",
+   "url": "https://www.gosolsource.com/",
+   "said": "SolSource is a residential solar and storage finance company focused on reducing complexity in third-party ownership. We do this through Propel, our prepaid financing solution ... Homeowners may prepay using cash or obtain financing through TriBeam Financial with fixed monthly loan payments. ... SolSource serves as the third-party owner during the agreement term ... Customers have the option to transfer ownership of the system from SolSource to themselves after five years"
+  },
+  {
+   "id": "c3.role",
+   "claim": "Terra Energy: what it does in the niche: Puts solar on homes in Florida and Houston for a monthly subscription, with nothing to pay up front and an agreement of 3 years; upkeep and insurance are included (as of 2026-12-22)",
+   "url": "https://terraenergy.io/",
+   "said": "Terra Energy offers a solar subscription with no upfront cost, no long-term contract, and savings of up to 50% on monthly electricity bills. Serving Florida and Houston, TX. ... Homeowners pay $0 upfront, save up to 50% on electricity from day one, and benefit from included maintenance, insurance, and system upgrades. Cancel anytime after 3 years."
+  },
+  {
+   "id": "c4.role",
+   "claim": "PosiGen: what it does in the niche: Home solar company in Chapter 11 since 24 November 2025; an administrator now carries out its bankruptcy plan, and on 10 November 2026 he sued nine people (as of 2026-11-10)",
+   "url": "https://www.inforuptcy.com/browse-filings/texas-southern-bankruptcy-court/4:25-bk-90787/bankruptcy-case-posigen-pbc",
+   "said": "Chapter 11 Voluntary Asset Date filed: 11/24/2025 ... 11/10/2026 758 Docket Text Adversary case 26-03908. ... Complaint by Ephraim Diamond against Thomas Neyhart, Peter Shaper, Benjamin Healey, Adam Daley, Craig Rohr, Jenna Young, Anup Jacob, Mark Bruinooge, Charles Tripp Baird. ... Chapter 11 Post-Confirmation Report for Quarter Ended 6/30/2026 (Filed By Ephraim Diamond, as the Plan Administrator )"
+  },
+  {
+   "id": "c4.status",
+   "claim": "PosiGen: is Private, today",
+   "url": "https://www.prnewswire.com/news-releases/posigen-announces-100-million-preferred-equity-financing-301454657.html",
+   "said": "PosiGen, the nation's leading provider of renewable energy and efficiency solutions for low-to-moderate income (LMI) households, is pleased to announce the close of a $100 million preferred equity financing. ... Existing PosiGen investors, including Emerson Collective, Irradiant Partners, Activate Capital, The Builders Fund, SJF Ventures, and The Kresge Foundation, also participated in the financing."
+  },
+  {
+   "id": "c4.owner",
+   "claim": "PosiGen: its named investors include Magnetar Capital, Emerson Collective, Irradiant Partners, Activate Capital, The Builders Fund, SJF Ventures and The Kresge Foundation",
+   "url": "https://www.prnewswire.com/news-releases/posigen-announces-100-million-preferred-equity-financing-301454657.html",
+   "said": "Magnetar Capital's Energy & Infrastructure group was the lead investor in the financing and will nominate two new directors to join PosiGen's Board of Directors. Existing PosiGen investors, including Emerson Collective, Irradiant Partners, Activate Capital, The Builders Fund, SJF Ventures, and The Kresge Foundation, also participated in the financing."
+  },
+  {
+   "id": "c4.round",
+   "claim": "PosiGen: its latest funding round is preferred equity, USD 100 million, 2022-01-05, from Magnetar Capital (lead), Emerson Collective, Irradiant Partners, Activate Capital, The Builders Fund, SJF Ventures and The Kresge Foundation",
+   "url": "https://www.prnewswire.com/news-releases/posigen-announces-100-million-preferred-equity-financing-301454657.html",
+   "said": "NEW ORLEANS, Jan. 5, 2022 ... is pleased to announce the close of a $100 million preferred equity financing. Magnetar Capital's Energy & Infrastructure group was the lead investor in the financing ... Existing PosiGen investors, including Emerson Collective, Irradiant Partners, Activate Capital, The Builders Fund, SJF Ventures, and The Kresge Foundation, also participated in the financing."
+  },
+  {
+   "id": "c5.role",
+   "claim": "GoodLeap: what it does in the niche: Pays for home solar through contractors in two ways, by loans to homeowners and by leases and power purchase agreements; in December 2025 its partner Tactical Infrastructure Partners sold USD 140.2 million of notes backed only by those leases and agreements, the second such sale, and the two plan to put more than USD 1.5 billion into home solar and storage (as of 2025-12-12)",
+   "url": "https://www.goodleap.com/press-releases/goodleap-and-tactical-infrastructure-partners-announce-closing-of-usd140-2-million-securitization",
+   "said": "SAN FRANCISCO, Dec. 12, 2025 ... a $140.2 million securitization backed exclusively by leases and power purchase agreements (PPAs) originated through GoodLeap's platform. ... This second issuance follows Tactical's inaugural issuance and builds on GoodLeap and Tactical's strategic partnership to acquire more than $1.5 billion of residential solar and storage products. ... Since 2018, GoodLeap has worked with credit unions, insurance companies, banks and asset managers to provide more than $32 billion of solar loans and other home efficiency loans"
+  },
+  {
+   "id": "c6.role",
+   "claim": "HA Sustainable Infrastructure (HASI): what it does in the niche: An investor that lends to the owners of home solar systems, USD 1.7 billion of such loans at 30 September 2026, and owns a share, carried at USD 493 million, of the company that holds home solar projects run by Palmetto (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1561894/000156189426000143/hasi-20260930.htm",
+   "said": "As of September 30, 2026, this category of assets includes $1.7 billion of mezzanine loans made on a non-recourse basis to bankruptcy-remote special purpose subsidiaries of residential solar companies which hold residential solar assets ... As of September 30, 2026, we held the following equity method investments: Investee Carrying Value (in millions) ... Palmetto HASI Holdings LLC 493 ... We have an equity investment in Palmetto HASI Holdings LLC (\"Palmetto\") which owns residential solar projects developed and managed by the project sponsor."
+  },
+  {
+   "id": "c7.role",
+   "claim": "Maxeon Solar Technologies: what it does in the niche: Solar panel maker under judicial management in Singapore; its shares were suspended on Nasdaq on 1 May 2026 and moved to the over-the-counter market, and Nasdaq announced on 17 September 2026 that it would strike them from its list (as of 2026-10-01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1796898/000121390026105443/ea0307313-6k_maxeon.htm",
+   "said": "MAXEON SOLAR TECHNOLOGIES, LTD. (UNDER JUDICIAL MANAGEMENT) ... the Company's securities were suspended at the open of business on May 1, 2026 and moved to the over-the-counter market. ... On September 17, 2026, Nasdaq announced its decision to delist the ordinary shares of the Company. Nasdaq will file a Form 25 Notification of Delisting ... The delisting is expected to become effective ten days after the Form 25 is filed."
+  },
+  {
+   "id": "c8.role",
+   "claim": "SPAN: what it does in the niche: Makes smart electrical panels for homes and XFRA, computing nodes for AI placed in homes; in September 2026 it agreed with Sunrun to place them, beside solar and batteries, in new homes in Texas and other markets (as of 2026-09-23)",
+   "url": "https://investors.sunrun.com/news-events/press-releases/detail/382/sunrun-and-span-expand-partnership-to-accelerate",
+   "said": "SAN FRANCISCO, Sept. 23, 2026 ... Under the partnership, Sunrun will provide home solar and battery storage to help power SPAN's XFRA distributed data center solution ... begin deployments in new construction residential communities in Texas and other specified markets ... The SPAN product portfolio includes five smart electrical panel models, SPAN Edge (the intelligent service point), XFRA (the distributed data center), EV charging solutions, and the SPAN Home App."
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-12-08: The solar trade group counted 870 MW of home solar installed in the third quarter of 2026, 24 percent less than a year before and the least in a quarter since the third quarter of 2020. It measures in dc, the panels' own rating. The group expects 3.8 GW dc in the whole of 2026, 20 percent less than in 2025, and growth again from 2027.",
+   "url": "https://seia.org/research-resources/solar-market-insight-report-q4-2026/",
+   "said": "The residential segment installed 870 MWdc of solar capacity, declining 24% year-over-year and 14% quarter-over-quarter. ... The segment posted its lowest quarter since Q3 2020 ... We expect 843 MWdc of capacity additions in Q4 2026, putting full year 2026 at 3.8 GWdc (down 20% year-over-year, versus -23% in our Q3 forecast). ... The segment will recover and grow at an average annual rate of 6% between 2027 and 2031"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"The solar trade group counted 870 MW of home solar installed in the third quarter of 2026, 24 percent less than a year before and the least in a quarter since the third quarter of 2020. It measures in dc, the panels' own rating. The group expects 3.8 GW dc in the whole of 2026, 20 percent less than in 2025, and growth again from 2027.\" is still open as of 2026-11-24: The federal count of the same quarter agrees: it fell about 20 percent. The Energy Information Administration gives a total for all the solar on homes at each month's end, in net summer capacity and not in dc. The total for the end of September less the total for the end of June is what the quarter added: about seven hundred and eight MW in 2026, against about eight hundred and eighty-one MW in 2025. The figures for 2026 are preliminary.",
+   "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_6_01_b",
+   "said": "Data for September 2026 Release Date: November 24, 2026 ... Estimated Net Summer Solar Photovoltaic Capacity From Small Scale Facilities by Sector (Megawatts) ... June 38,245.0 ... Sept 39,125.8 ... June 42,189.3 ... Sept 42,896.8 ... Values for 2025 are final. Values for 2026 are preliminary."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-11-24: Federal estimates show that the fall in home solar came late in 2026. Homes added about 8 percent more capacity than a year before in the first half, about 20 percent less in the third quarter, and so about 2 percent less over the nine months together. September alone brought about half as much as the September before. Each figure takes one month-end total of the Energy Information Administration from a later one, in each year, and compares the two.",
+   "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_6_01_b",
+   "said": "Estimated Net Summer Solar Photovoltaic Capacity From Small Scale Facilities by Sector (Megawatts) ... December 36,501.8 ... June 38,245.0 ... August 38,820.3 ... Sept 39,125.8 ... December 40,314.2 ... June 42,189.3 ... August 42,735.3 ... Sept 42,896.8"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Federal estimates show that the fall in home solar came late in 2026. Homes added about 8 percent more capacity than a year before in the first half, about 20 percent less in the third quarter, and so about 2 percent less over the nine months together. September alone brought about half as much as the September before. Each figure takes one month-end total of the Energy Information Administration from a later one, in each year, and compares the two.\" is still open as of 2026-11-24: The totals for 2025 are final and those for 2026 are preliminary; the count for October was due on 23 December 2026.",
+   "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_6_01_b",
+   "said": "Data for September 2026 Release Date: November 24, 2026 Next Release Date: December 23, 2026 ... Values for 2025 are final. Values for 2026 are preliminary."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-09-10: Home solar grew 6 percent in the first quarter of 2026 and fell 12 percent in the second, to 995 MW dc, by the solar trade group's count. A rush to buy before the homeowners' credit ended had kept the first quarter strong. In the second quarter the systems that households own themselves, which can no longer earn the credit, fell.",
+   "url": "https://seia.org/research-resources/solar-market-insight-report-q3-2026/",
+   "said": "September 10, 2026 ... 995 MWdc installed in Q2 2026, down 12% from Q2 2025, down 10% from Q1 2026 The residential solar market grew 6% year-over-year in Q1, marking one of its strongest quarters in the past two years other than Q4 2025 Interconnection data now reflects the impact of the Section 25D tax credit elimination for customer-owned systems. Demand pull-forward had sustained a relatively strong Q1 but Q2 reflected a contraction in the customer-owned segment."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Home solar grew 6 percent in the first quarter of 2026 and fell 12 percent in the second, to 995 MW dc, by the solar trade group's count. A rush to buy before the homeowners' credit ended had kept the first quarter strong. In the second quarter the systems that households own themselves, which can no longer earn the credit, fell.\" was followed on 2026-12-08: The fall deepened in the third quarter, to 24 percent on the year. The group expects the fourth quarter to be the lowest before growth returns in 2027.",
+   "url": "https://seia.org/research-resources/solar-market-insight-report-q4-2026/",
+   "said": "December 8, 2026 ... The fourth quarter of 2026 will mark the bottom for residential solar before it resets to growth in 2027 870 MWdc installed in Q3 2026, down 24% from Q3 2025, down 14% from Q2 2026"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-08: Berkeley Lab found that the share of new home systems owned by a company, under a lease or a power purchase agreement, rose slightly in 2025 after a sharp rise in 2024. Households with lower incomes were more likely to choose one. The share of new home systems sold with a battery rose from 25 percent in 2024 to 37 percent in 2025. These years fall before the homeowners' credit ended.",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-08/distributed_solar_storage-2026_data_update_final.pdf",
+   "said": "U.S. Distributed Solar and Storage 2026 Data Update August 2026 ... Residential attachment rates rose throughout the U.S. from 25% of installs in 2024 to 37% in 2025 ... Third-Party Ownership (TPO) Shares TPO Shares: 2023-2025 • Residential TPO shares rose slightly from 2024 to 2025, following the sharp rise in 2024 ... Lower income solar adopters were more likely than higher-income adopters to use TPO, while loans and cash-purchase were more common among higher income adopters"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Berkeley Lab found that the share of new home systems owned by a company, under a lease or a power purchase agreement, rose slightly in 2025 after a sharp rise in 2024. Households with lower incomes were more likely to choose one. The share of new home systems sold with a battery rose from 25 percent in 2024 to 37 percent in 2025. These years fall before the homeowners' credit ended.\" is done, and nothing later changed it: The data cover 93 percent of the US market for these systems in 2025, some 450,000 systems.",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-08/distributed_solar_storage-2026_data_update_final.pdf",
+   "said": "Latest data update includes project-level data for roughly 5.3 million systems, including 450,000 systems installed in 2025 covering 93% of the total U.S. market"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-11-24: Homes paid 18.19 cents for a kilowatt-hour on average in January to September 2026, against 17.14 cents a year before, a rise of about 6 percent. In September alone the price was 18.17 cents, little more than the 18.05 cents of September 2025.",
+   "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+   "said": "Average Price of Electricity to Ultimate Customers: Total by End-Use Sector, 2016 - September 2026 (Cents per Kilowatthour) ... Sept 18.05 ... Sept 18.17 ... Year to Date 2024 16.41 12.79 8.18 12.75 12.99 2025 17.14 13.36 8.54 13.90 13.57 2026 18.19 14.07 9.14 15.57 14.40"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Homes paid 18.19 cents for a kilowatt-hour on average in January to September 2026, against 17.14 cents a year before, a rise of about 6 percent. In September alone the price was 18.17 cents, little more than the 18.05 cents of September 2025.\" is still open as of 2026-11-24: The prices for 2026 are preliminary; the count for October was due on 23 December 2026.",
+   "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+   "said": "Data for September 2026 Release Date: November 24, 2026 Next Release Date: December 23, 2026 ... Values for 2025 and prior years are final. Values for 2026 are preliminary estimates based on a cutoff model sample."
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-08-26: The President signed Executive Order 14421, which lets the Energy Secretary ban purchases of foreign-made equipment for the bulk power system that he finds to be a risk and tied to a barred foreign country. Its list of equipment includes grid-connected inverters and battery storage, while facilities used in the local distribution of power fall outside its definition of that system. The Energy Secretary was to publish rules within 120 days, which is by 24 December 2026.",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/08/declaring-a-national-emergency-to-secure-the-united-states-bulk-power-system/",
+   "said": "August 26, 2026 Executive Order 14421 ... any acquisition, importation, transfer, or installation of any foreign-produced bulk-power system electric equipment ... Within 120 days of the date of this order, the Secretary ... shall publish rules or regulations implementing the authorities delegated to the Secretary by this order as needed. ... does not include facilities used in the local distribution of electric energy. ... \"bulk-power system electric equipment\" means items used in bulk-power system substations, control rooms, or power generating stations, including reactors; capacitors; substation transformers; utility-scale and other grid-connected inverters; battery energy storage systems"
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"The President signed Executive Order 14421, which lets the Energy Secretary ban purchases of foreign-made equipment for the bulk power system that he finds to be a risk and tied to a barred foreign country. Its list of equipment includes grid-connected inverters and battery storage, while facilities used in the local distribution of power fall outside its definition of that system. The Energy Secretary was to publish rules within 120 days, which is by 24 December 2026.\" is still open as of 2026-12-08: The solar trade group said that where inverters and batteries can be bought stays uncertain until the guidance is out, due by 24 December 2026.",
+   "url": "https://seia.org/research-resources/solar-market-insight-report-q4-2026/",
+   "said": "December 8, 2026 ... Executive Order 14421 leaves inverter and storage sourcing uncertain until guidance is released, due by December 24th."
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-07-28: The Federal Communications Commission put certain foreign-made power inverters on its Covered List, so new models of those generally cannot get the approval they need to be imported and sold in the United States. It narrowed the entry on 20 August 2026, leaving out some foreign-made inverters that qualify for the Section 45X credit.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1419612/000117891326005036/zk2636287.htm",
+   "said": "On July 28, 2026, the FCC updated its \"Covered List,\" maintained under the Secure and Trusted Communications Networks Act, to include certain power inverters produced in foreign countries, which generally prevents covered new inverter models from receiving FCC equipment authorizations required for their importation and sale in the United States. ... On August 20, 2026, the FCC modified the Covered List entry for power inverters following an updated national security determination, including to exclude from the applicable restrictions certain foreign-produced power inverters that are eligible for the advanced manufacturing production credit under Section 45X of the Code"
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"The Federal Communications Commission put certain foreign-made power inverters on its Covered List, so new models of those generally cannot get the approval they need to be imported and sold in the United States. It narrowed the entry on 20 August 2026, leaving out some foreign-made inverters that qualify for the Section 45X credit.\" was followed on 2026-12-08: By December 2026 the commission had begun to give some foreign inverter makers conditional approval, the solar trade group said.",
+   "url": "https://seia.org/research-resources/solar-market-insight-report-q4-2026/",
+   "said": "December 8, 2026 ... The FCC has begun granting conditional approvals to foreign inverter makers"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-04-27: California's property tax exclusion for solar ends on 1 January 2027 unless the state extends it. Until then a new system does not raise the taxable value of a home. A bill to extend the exclusion by five years for systems that serve the customer on whose property they stand, AB 2389, came before the Assembly's tax committee on 27 April 2026.",
+   "url": "https://arev.assembly.ca.gov/media/1036",
+   "said": "Date of Hearing: April 27, 2026 ASSEMBLY COMMITTEE ON REVENUE AND TAXATION ... AB 2389 (Irwin) ... Extends the repeal date of the active solar energy system (ASES) property tax exclusion by five years ... Extends, from lien dates occurring before January 1, 2027 to lien dates occurring before January 1, 2032, the operative date of the ASES property tax exclusion. ... Defines \"customer-sited\" as a system that is installed on the property of a customer for the purpose of managing the customer's own electrical needs. ... AB 2389 preserves a critical affordability incentive by ensuring Californians are not penalized with higher property taxes for adopting solar energy."
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"California's property tax exclusion for solar ends on 1 January 2027 unless the state extends it. Until then a new system does not raise the taxable value of a home. A bill to extend the exclusion by five years for systems that serve the customer on whose property they stand, AB 2389, came before the Assembly's tax committee on 27 April 2026.\" is still open as of 2026-12-22: The state's Board of Equalization still gave 1 January 2027 as the day the exclusion ends.",
+   "url": "https://www.boe.ca.gov/proptaxes/active-solar-energy-system/",
+   "said": "the sunset date for the active solar energy system new construction exclusion was extended through 2025-26 fiscal year. The statute is now scheduled to sunset on January 1, 2027."
+  },
+  {
+   "id": "e9",
+   "claim": "on 2025-12-31: The 30 percent federal credit for homeowners who buy solar, Section 25D, ended: no system put in service after 31 December 2025 earns it.",
+   "url": "https://www.irs.gov/credits-deductions/residential-clean-energy-credit",
+   "said": "The Residential Clean Energy Credit equals 30% of the costs of new, qualified clean energy property for your home installed anytime from 2022 through December 31, 2025. The credit is not available for any property placed in service after December 31, 2025."
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"The 30 percent federal credit for homeowners who buy solar, Section 25D, ended: no system put in service after 31 December 2025 earns it.\" is done, and nothing later changed it: The One, Big, Beautiful Bill, a law of 4 July 2025, ended the credit early. A system paid for in 2025 but installed after that year earns nothing.",
+   "url": "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
+   "said": "Public Law 119-21, 139 Stat. 72 (July 4, 2025), commonly known as the One, Big, Beautiful Bill (OBBB) ... OBBB accelerated the termination of several energy credit and deduction provisions. ... can a credit be claimed for property installed after December 31, 2025, or constructed after that date, if a taxpayer pays for the property on or before December 31, 2025? No."
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-02-23: Renewbrook Energy, a Brookfield company, said it had bought most of the rooftop systems and customer contracts of the home solar lessor PosiGen.",
+   "url": "https://omnidian.com/insights/renewbrook-energy-residential-solar",
+   "said": "2/23/2026 - Renewbrook Energy (\"Renewbrook\"), a US residential solar operator, today announced it has acquired the majority of residential rooftop systems and related contracts from PosiGen Solar (\"PosiGen\"). ... Renewbrook is a portfolio company of Brookfield, which operates one of the world's largest publicly traded platforms for renewable power and sustainable solutions."
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"Renewbrook Energy, a Brookfield company, said it had bought most of the rooftop systems and customer contracts of the home solar lessor PosiGen.\" was followed on 2026-11-10: PosiGen, in Chapter 11 since 24 November 2025, has had its bankruptcy plan confirmed by the court in Houston. The administrator who carries out the plan reported for the quarter that ended on 30 June 2026, and on 10 November 2026 he sued nine people.",
+   "url": "https://www.inforuptcy.com/browse-filings/texas-southern-bankruptcy-court/4:25-bk-90787/bankruptcy-case-posigen-pbc",
+   "said": "Chapter 11 Voluntary Asset Date filed: 11/24/2025 ... 11/10/2026 758 Docket Text Adversary case 26-03908. ... Complaint by Ephraim Diamond against Thomas Neyhart, Peter Shaper, Benjamin Healey, Adam Daley, Craig Rohr, Jenna Young, Anup Jacob, Mark Bruinooge, Charles Tripp Baird. ... Chapter 11 Post-Confirmation Report for Quarter Ended 6/30/2026 (Filed By Ephraim Diamond, as the Plan Administrator )"
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-10-01: Maxwell Power, which sells homes the power of solar and batteries on long contracts, closed a commitment of USD 800 million from Fairtide Partners to buy the projects it develops. With USD 250 million in 2024 and USD 750 million in June 2026, Fairtide has now committed USD 1.8 billion.",
+   "url": "https://www.prnewswire.com/news-releases/maxwell-power-secures-an-additional-800-million-from-fairtide-partners-302896142.html",
+   "said": "SALT LAKE CITY, Oct. 1, 2026 /PRNewswire/ -- Maxwell Power (\"Maxwell\") today announced the successful closing of an investment commitment of $800 million from Fairtide Partners (\"Fairtide\") to purchase battery storage and solar power projects. Following investments of $250 million in 2024 and $750 million in June 2026, this latest round increases Fairtide's total commitment to $1.8 billion for projects developed by Maxwell. ... Our customers purchase power on long-term contracts that lock in savings."
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"Maxwell Power, which sells homes the power of solar and batteries on long contracts, closed a commitment of USD 800 million from Fairtide Partners to buy the projects it develops. With USD 250 million in 2024 and USD 750 million in June 2026, Fairtide has now committed USD 1.8 billion.\" is still open as of 2026-10-01: Maxwell is to use the money to take its home power plan to new markets.",
+   "url": "https://www.prnewswire.com/news-releases/maxwell-power-secures-an-additional-800-million-from-fairtide-partners-302896142.html",
+   "said": "With this latest round of funding from Fairtide, Maxwell will expand the Maxwell Power Plan to new markets"
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-06-01: Maxwell Power, until then named HDM Renewable Finance, closed a commitment of USD 750 million from Fairtide Partners to pay for solar and battery projects, which took Fairtide's total to more than USD 1 billion.",
+   "url": "https://www.prnewswire.com/news-releases/maxwell-power-raises-750-million-from-fairtide-partners-302784641.html",
+   "said": "SAN DIEGO, June 1, 2026 /PRNewswire/ -- Maxwell Power (\"Maxwell\"), formerly known as HDM Renewable Finance, today announced the successful closing of an investment commitment of $750 million from Fairtide Partners to finance battery storage and solar power projects. This investment increases Fairtide's total commitment to more than $1 billion for projects developed by Maxwell."
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"Maxwell Power, until then named HDM Renewable Finance, closed a commitment of USD 750 million from Fairtide Partners to pay for solar and battery projects, which took Fairtide's total to more than USD 1 billion.\" was followed on 2026-10-01: Fairtide added a further USD 800 million on 1 October 2026, for a total of USD 1.8 billion.",
+   "url": "https://www.prnewswire.com/news-releases/maxwell-power-secures-an-additional-800-million-from-fairtide-partners-302896142.html",
+   "said": "SALT LAKE CITY, Oct. 1, 2026 ... an investment commitment of $800 million from Fairtide Partners ... this latest round increases Fairtide's total commitment to $1.8 billion for projects developed by Maxwell."
+  }
+ ]
+}

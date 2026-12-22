@@ -1,0 +1,91 @@
+{
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "EVCS: what it does in the niche: Runs a charging network with 2,083 ports, 974 of them DC fast, at 301 locations by its own count (as of 2026-12-22)",
+   "url": "https://www.evcs.com/",
+   "said": "301 LOCATIONS 2,083 PORTS 1,109 L2 PORTS 974 DC FAST PORTS"
+  },
+  {
+   "id": "c1.status",
+   "claim": "EVCS: is Private, today",
+   "url": "https://www.evcs.com/blog",
+   "said": "EVCS, the largest, privately held electric vehicle fast-charging network on the West Coast, today announced the appointment of Eric Danner as Chief Executive Officer, effective January 1, 2026"
+  },
+  {
+   "id": "c1.owner",
+   "claim": "EVCS: its named investors include Abdo Partners, Spring Lane Capital and the Copulos Group",
+   "url": "https://www.prnewswire.com/news-releases/evcs-raises-68-8-million-to-accelerate-expansion-of-west-coast-ev-fast-charging-network-301581099.html",
+   "said": "LOS ANGELES, July 6, 2022 /PRNewswire/ -- EVCS, one of the largest electric vehicle (EV) fast-charging network operators on the West Coast, today announced the completion of a $68.8 million funding raise, comprised of a $50 million debt facility from Spring Lane Capital, and a Series A equity investment of $18.8 million co-led by Abdo Partners, Spring Lane Capital and the Copulos Group"
+  },
+  {
+   "id": "c1.round",
+   "claim": "EVCS: its latest funding round is Series A with a debt facility, USD 18.8 million of equity and a USD 50 million debt facility, 2022-07-06, from Abdo Partners, Spring Lane Capital and the Copulos Group (co-leads); the debt from Spring Lane Capital",
+   "url": "https://www.prnewswire.com/news-releases/evcs-raises-68-8-million-to-accelerate-expansion-of-west-coast-ev-fast-charging-network-301581099.html",
+   "said": "LOS ANGELES, July 6, 2022 /PRNewswire/ -- EVCS, one of the largest electric vehicle (EV) fast-charging network operators on the West Coast, today announced the completion of a $68.8 million funding raise, comprised of a $50 million debt facility from Spring Lane Capital, and a Series A equity investment of $18.8 million co-led by Abdo Partners, Spring Lane Capital and the Copulos Group"
+  },
+  {
+   "id": "c2.round",
+   "claim": "Terawatt Infrastructure: its latest funding round is Five-year senior secured loan facility, up to USD 300 million: USD 150 million committed and USD 150 million optional, 2026-06-24, from RBC Capital Markets (lead), SMBC and UBS Investment Bank",
+   "url": "https://www.prnewswire.com/news-releases/terawatt-infrastructure-secures-300m-in-secured-debt-financing-to-expand-its-full-stack-autonomous-vehicle-infrastructure-platform-302808743.html",
+   "said": "Up to $300 million five-year senior secured facility, with $150 million committed and $150 million incremental option, provided by a syndicate of top-tier global banks ... RBC Capital Markets, LLC served as the sole structuring agent and coordinating lead arranger, with SMBC as coordinating lead arranger, administrative and collateral agent, and UBS Investment Bank as coordinating lead arranger."
+  },
+  {
+   "id": "c3.role",
+   "claim": "General Motors: what it does in the niche: One of the eight carmakers that founded the IONNA fast charging network, with which it works through its business GM Energy (as of 2026-12-22)",
+   "url": "https://www.ionna.com/partner/general-motors/",
+   "said": "Together, through GM Energy, we are helping build a dependable, high speed public charging backbone ... IONNA was founded by eight of the world's leading Automakers"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-12-03: California's utility regulator ordered PG&E, Southern California Edison and San Diego Gas & Electric to offer more flexible grid connections, with which a customer such as a charging site can use the room already on the grid if it accepts a limit on its draw, and to weigh them before certain grid upgrades.",
+   "url": "https://www.cpuc.ca.gov/news-and-updates/all-news/cpuc-expands-electric-grid-connection-options",
+   "said": "today directed Pacific Gas and Electric Company (PG&E), Southern California Edison (SCE), and San Diego Gas & Electric (SDG&E) to expand the availability and use of flexible service connections to the electrical grid ... rather than automatically relying on expensive upgrades that can take months or years to complete. ... by better utilizing available capacity, often with agreed-upon limits on how much electricity they can draw from the grid ... utilities must evaluate flexible connection options before proceeding with certain grid upgrades ... programs designed to help customers connect electric vehicle charging equipment"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"California's utility regulator ordered PG&E, Southern California Edison and San Diego Gas & Electric to offer more flexible grid connections, with which a customer such as a charging site can use the room already on the grid if it accepts a limit on its draw, and to weigh them before certain grid upgrades.\" is done, and nothing later changed it: No customer has to take such a connection: the order has the utilities get the customer's agreement to its terms.",
+   "url": "https://www.cpuc.ca.gov/news-and-updates/all-news/cpuc-expands-electric-grid-connection-options",
+   "said": "Ensures customers agree to the terms of a flexible service connection and are not required to accept a flexible service connection."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2025-07-23: EVgo signed a private bank loan facility of up to USD 300 million to help pay for more than 1,500 new stalls, USD 225 million of it committed, beside its loan from the Department of Energy.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+   "said": "On July 23, 2025 (\"Voyager Closing Date\"), EVgo Voyager Borrower LLC (the \"Voyager Borrower\"), a subsidiary of the Company, entered into a credit agreement ... The Credit Agreement provides for a term facility of up to $300 million, consisting of (i) a $225 million committed term loan facility ... The Loans are expected to support more than 1,900 Stalls nationwide (the \"Project\"), including the buildout of more than 1,500 new Stalls"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"EVgo signed a private bank loan facility of up to USD 300 million to help pay for more than 1,500 new stalls, USD 225 million of it committed, beside its loan from the Department of Energy.\" was followed on 2026-11-09: At the end of September 2026 it owed USD 87.2 million on the loan, at an average interest rate of 7.05%, and could draw USD 136.4 million more.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+   "said": "As of September 30, 2026, the outstanding balance under the Loan was $87.2 million. ... Voyager Borrower had $136.4 million of principal remaining available to borrow under the Commitments ... The weighted average interest rate on the outstanding amounts under the Credit Agreement as of September 30, 2026 was 7.05%."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-11-20: The Transportation Energy Institute reported 36% of the fast chargers put in place in the third quarter of 2026 at 400 kW or more, up from 27.5% in the quarter before.",
+   "url": "https://www.convenience.org/stay-current/News/2026/November/20/U-S-EV-Fast-Charging-Sessions-Surpass-50-Million/",
+   "said": "Thirty-six percent (36%) of newly deployed chargers were rated at 400 kW or higher, up from 27.5% in Q2."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"The Transportation Energy Institute reported 36% of the fast chargers put in place in the third quarter of 2026 at 400 kW or more, up from 27.5% in the quarter before.\" is done, and nothing later changed it: Drivers' first try at a charge worked 94.4% of the time, much as in the quarter before.",
+   "url": "https://www.convenience.org/stay-current/News/2026/November/20/U-S-EV-Fast-Charging-Sessions-Surpass-50-Million/",
+   "said": "The national first-attempt success rate stood at 94.4%, also generally stable (against 94.5% in Q2)."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2024-08-20: How much a fast charger is used decides what its power costs. In sample utility bills of 2021 for eight Mountain West states, by the National Association of State Energy Officials, a charge at a 150 kW fast charger cost its operator USD 399.06 with four charges a month, USD 41.52 with 40 and USD 5.73 with 400, because the demand charge, set by the month's highest draw, is spread over more charges.",
+   "url": "https://driveelectric.gov/files/evse-rate-of-return.pdf",
+   "said": "A demand charge ($/kW), assessed based on the customer’s maximum usage during the month ... NASEO modeled sample bills in Arizona, Colorado, Idaho, Montana, Nevada, New Mexico, Utah, and Wyoming. ... The average “cost per charge” at a 150-kW DCFC drops from $399.06 (Low Use) to $41.52 (Medium Use) to $5.73 (High Use) as utilization increases ... National Association of State Energy Officials. 2021. Demand Charges & Electric Vehicle Fast- Charging: An Intermountain West Assessment. ... Scenarios based on four charges/month (low), 40 charges/month (medium), and 400 charges/month (high)."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"How much a fast charger is used decides what its power costs. In sample utility bills of 2021 for eight Mountain West states, by the National Association of State Energy Officials, a charge at a 150 kW fast charger cost its operator USD 399.06 with four charges a month, USD 41.52 with 40 and USD 5.73 with 400, because the demand charge, set by the month's highest draw, is spread over more charges.\" is done, and nothing later changed it: In a national laboratory's example in the same paper, energy and demand charges together were 45% of all the costs a station's operator must earn back.",
+   "url": "https://driveelectric.gov/files/evse-rate-of-return.pdf",
+   "said": "This analysis shows volumetric electricity costs ($/kWh, green oval) and demand charge costs ($/kW, blue oval) account for 45% of net capital and operating expenditures that must be recouped by station operators."
+  }
+ ]
+}

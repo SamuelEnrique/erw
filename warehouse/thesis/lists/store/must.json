@@ -137,10 +137,6 @@
    "event": "The House of Representatives rejected, by 301 votes to 117, a bill"
   },
   {
-   "date": "2026-10-10",
-   "event": "Aemetis Biogas signed the thirteenth amendment"
-  },
-  {
    "date": "2026-04-01",
    "event": "EPA wrote that RINs from RNG are generated on a new basis"
   },
@@ -149,12 +145,32 @@
    "event": "DTE Energy agreed to sell"
   },
   {
-   "date": "2026-10-06",
-   "event": "BerQ RNG, owned by Lotus"
+   "date": "2026-08-31",
+   "event": "EPA decided 34 small refinery petitions"
   },
   {
-   "date": "2026-05-30",
-   "event": "OPAL Fuels put about USD 8.0 million"
+   "date": "2026-12-07",
+   "event": "Laurel Ridge, a landfill RNG plant"
+  },
+  {
+   "date": "2026-12-07",
+   "event": "Penske Truck Leasing is adding"
+  },
+  {
+   "date": "2026-04-14",
+   "event": "Sagepoint Energy, which makes RNG"
+  },
+  {
+   "date": "2026-03-09",
+   "event": "OPAL Fuels received USD 120 million"
+  },
+  {
+   "date": "2026-12-15",
+   "event": "Divert completed its first sale"
+  },
+  {
+   "date": "2026-05-14",
+   "event": "Constellation, a power producer"
   }
  ],
  "ev": [
@@ -313,6 +329,18 @@
   {
    "date": "2026-01-26",
    "event": "The European Union adopted a regulation that bans"
+  },
+  {
+   "date": "2026-08-28",
+   "event": "Cheniere completed its Corpus Christi Stage 3"
+  },
+  {
+   "date": "2026-11-12",
+   "event": "Sempra completed the sale of 45%"
+  },
+  {
+   "date": "2026-12-15",
+   "event": "Venture Global and PetroChina"
   }
  ],
  "tc": [

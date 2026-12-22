@@ -158,8 +158,8 @@
    },
    "round": null,
    "gaps": [
-    "status: gridunity.com (about, privacy policy, terms, all 39 items of its resources page to October 2026), its releases on prnewswire.com and the Department of Energy's OSTI records do not say how it is held; no filer named GridUnity or Qado at the SEC",
-    "round: the same pages tell of no equity round, only of a matching federal grant"
+    "status: gridunity.com (home, about, transmission, lab, resources to October 2026) and the portfolio pages of Clean Energy Ventures, Constellation and Edison International do not say how it is held",
+    "round: the second reader marked what was found wrong: The October 2024 release does give $49.5 million, but the company's own later pages put the Department of Energy grant at $45 million: the release of October 13, 2026 says 'a $45 million matching grant from the U.S. Department of Energy' and its About page today says '$45 million matching DOE funding and GRIP award recognition'."
    ],
    "leads": [
     {
@@ -199,18 +199,18 @@
     }
    ],
    "role": {
-    "value": "Sells software that manages interconnection requests from start to finish for grid operators, utilities and transmission owners.",
+    "value": "Sells software that manages interconnection requests from start to finish. It says that most US regional grid operators use it, and that it is being deployed to more than 70 transmission owners and utilities.",
     "pages": [
-     "https://www.gridunity.com/about"
+     "https://www.gridunity.com/resources/gridunity-is-named-clean-energy-company-of-the-year-by-the-alliance-for-climate-transition"
     ],
-    "said": "GridUnity is the industry leader in interconnection life cycle management, delivering cutting-edge software solutions that eliminate bottlenecks in the interconnection process ... Adoption by leading ISOs, RTOs, utilities, and transmission owners",
+    "said": "October 13, 2026 ... The GridUnity platform manages generation and load interconnection end-to-end, across both transmission and distribution. ... The platform is used by the majority of U.S. ISOs/RTOs and is being deployed to more than 70 transmission owners and utilities",
     "publisher": "GridUnity",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue_v14",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-12-21"
+    "as_of": "2026-10-13"
    }
   },
   {
@@ -1161,36 +1161,36 @@
     }
    },
    "owner": {
-    "value": "funds managed by CarVal Investors (a minority position since June 2022)",
+    "value": "AB CarVal, a strategic investor since 2022, when the two set up a joint venture that owns and runs the plants",
     "pages": [
-     "https://agilitasenergy.com/agilitas-energy-raises-350-million-to-build-national-renewable-energy-storage-platform-2/"
+     "https://agilitasenergy.com/agilitas-energy-closes-100-million-to-accelerate-growth-of-its-national-renewables-energy-storage-platform-2/"
     ],
-    "said": "June 8, 2022 ... Funds managed by CarVal have assumed a minority position in Agilitas Energy and the companies have established a joint venture to own and operate the energy assets.",
+    "said": "April 25, 2024 ... Once built, the energy assets will be owned and operated by Agilitas Energy and AB CarVal's joint venture which was established in 2022. AB CarVal, an established global alternative investment manager, remains a strategic investor in Agilitas Energy.",
     "publisher": "Agilitas Energy",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_v5",
+     "by": "second reader, queue_v14",
      "day": "2026-12-22"
     },
     "as": "investors"
    },
    "round": {
-    "value": "equity investment, USD 350 million",
+    "value": "debt and tax equity financing, not disclosed",
     "pages": [
-     "https://agilitasenergy.com/agilitas-energy-raises-350-million-to-build-national-renewable-energy-storage-platform-2/"
+     "https://agilitasenergy.com/agilitas-energy-buoys-national-expansion-efforts-with-strategic-financing-from-1st-source-bank-2/"
     ],
-    "said": "June 8, 2022 ... today announced it has raised $350 million of equity in a two-tiered investment from funds managed by CarVal Investors L.P. ... The investment amount may be further upsized to $650 million upon the completion of certain projects.",
+    "said": "November 19, 2024 ... secured financing from 1st Source Bank for national expansion efforts ... a financing package that consists of both construction loan and tax equity financing. ... the revolving credit facility will finance Agilitas Energy's equipment acquisition costs and interconnection deposits for development phase across the country.",
     "publisher": "Agilitas Energy",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_s1",
+     "by": "second reader, queue_v14",
      "day": "2026-12-22"
     },
-    "date": "2022-06-08",
-    "kind": "equity investment",
-    "amount": "USD 350 million",
-    "investors": "funds managed by CarVal Investors",
-    "class": "investment"
+    "date": "2024-11-19",
+    "kind": "debt and tax equity financing",
+    "amount": "not disclosed",
+    "investors": "1st Source Bank",
+    "class": "debt"
    },
    "gaps": [],
    "leads": [],
@@ -1299,25 +1299,36 @@
   },
   {
    "name": "Advantage Capital Renewables",
-   "status": null,
-   "owner": {
-    "value": "Advantage Capital and Perennial Power Holdings (set up by Sumitomo Corporation), the second through Perennial Renewables, its joint venture with Advantage Capital",
+   "status": {
+    "value": "Private",
     "pages": [
      "https://advantagerenew.com/our-partners/"
     ],
-    "said": "Advantage Renewables partners with premiere and longstanding financial institutions to power our growth and build our projects. ... Perennial Power Holdings is unique in the independent power production (IPP) industry. Perennial Power was established in 2002 by Sumitomo Corporation ... Perennial Power invests in Advantage Renewables via Perennial Renewables, a joint venture with Advantage Capital.",
+    "said": "Advantage Renewables partners with premiere and longstanding financial institutions to power our growth and build our projects. ... Perennial Power invests in Advantage Renewables via Perennial Renewables, a joint venture with Advantage Capital.",
     "publisher": "Advantage Renewables",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_s2",
+     "by": "second reader, queue_v14",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Advantage Capital, which sponsors it, and Perennial Power Holdings, set up by Sumitomo Corporation, which invests through Perennial Renewables, a joint venture with Advantage Capital",
+    "pages": [
+     "https://advantagerenew.com/our-partners/"
+    ],
+    "said": "Our Partners ... Advantage Capital is a leading impact investment firm ... Perennial Power was established in 2002 by Sumitomo Corporation ... Perennial Power invests in Advantage Renewables via Perennial Renewables, a joint venture with Advantage Capital.",
+    "publisher": "Advantage Renewables",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue_v14",
      "day": "2026-12-22"
     },
     "as": "investors"
    },
    "round": null,
    "gaps": [
-    "status: the second reader marked what was found wrong: The release, of 21 May 2024, calls Advantage Renewables 'a solar and energy storage development company sponsored by' Advantage Capital and 'the firm's' platform; it does not say that the company is privately held, and at two and a half years old it cannot show the status today.",
-    "round: advantagerenew.com and advantagecap.com give no day or sum for either partner's investment"
+    "round: advantagerenew.com (home, partners, who we are, news to November 2025) and advantagecap.com (home, renewable energy) give no day, sum or share for either partner; perennialpower.net was not reached and sumitomocorp.com refuses the reader"
    ],
    "leads": [],
    "role": {
@@ -1388,8 +1399,8 @@
  ],
  "plants": [],
  "gaps": [
-  "GridUnity: status: gridunity.com (about, privacy policy, terms, all 39 items of its resources page to October 2026), its releases on prnewswire.com and the Department of Energy's OSTI records do not say how it is held; no filer named GridUnity or Qado at the SEC",
-  "GridUnity: round: the same pages tell of no equity round, only of a matching federal grant",
+  "GridUnity: status: gridunity.com (home, about, transmission, lab, resources to October 2026) and the portfolio pages of Clean Energy Ventures, Constellation and Edison International do not say how it is held",
+  "GridUnity: round: the second reader marked what was found wrong: The October 2024 release does give $49.5 million, but the company's own later pages put the Department of Energy grant at $45 million: the release of October 13, 2026 says 'a $45 million matching grant from the U.S. Department of Energy' and its About page today says '$45 million matching DOE funding and GRIP award recognition'.",
   "PowerWorld Corporation: status: powerworld.com (company, history, news, partners, contact), the University of Illinois's Research Park and engineering pages and Professor Overbye's page at Texas A&M name its founders and do not say how it is held; no filer of that name at the SEC",
   "PowerWorld Corporation: round: the same pages name no round",
   "Cleanview: round: the store holds this cell; not one to mend",
@@ -1397,7 +1408,6 @@
   "GridTracker: round: the same pages name no round and no investor",
   "SunEnergy1: status: sunenergy1.com (home, history, team, careers, its releases to 10 September 2026) and FERC's order of 16 April 2026 do not say how it is held; no filer of that name at the SEC",
   "SunEnergy1: round: sunenergy1.com tells only of project sales to Brookfield and names no round",
-  "Advantage Capital Renewables: status: the second reader marked what was found wrong: The release, of 21 May 2024, calls Advantage Renewables 'a solar and energy storage development company sponsored by' Advantage Capital and 'the firm's' platform; it does not say that the company is privately held, and at two and a half years old it cannot show the status today.",
-  "Advantage Capital Renewables: round: advantagerenew.com and advantagecap.com give no day or sum for either partner's investment"
+  "Advantage Capital Renewables: round: advantagerenew.com (home, partners, who we are, news to November 2025) and advantagecap.com (home, renewable energy) give no day, sum or share for either partner; perennialpower.net was not reached and sumitomocorp.com refuses the reader"
  ]
 }

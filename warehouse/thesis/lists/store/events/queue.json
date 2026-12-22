@@ -257,6 +257,55 @@
    }
   },
   {
+   "date": "2026-12-03",
+   "what": "The Bipartisan American Affordability and Jobs Act of 2026 orders penalties for projects that leave the queue of a regional grid organization late. Section 2106 has the Federal Energy Regulatory Commission (FERC) issue a rule within 18 months under which each regional grid organization studies new connections with a single decision point, security that is not refunded, and penalties for withdrawing once the full cost is known that are high enough to deter speculative projects. FERC may find that an organization's present process already complies.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "U.S. Congress; Federal Energy Regulatory Commission",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+     "title": "H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026, as enrolled: section 2106",
+     "page_age": "",
+     "passages": [
+      "SEC. 2106. CONSOLIDATED PLANNING PROCESS. ... Not later than 18 months after the date of enactment ... the Federal Energy Regulatory Commission ... shall issue a rule requiring each Transmission Organization to file ... a single decision point; ... meaningful and nonrefundable financial security; and ... withdrawal penalties after the determination of total costs of interconnection ... that are sufficient to deter speculative projects ... Nothing in this section prevents the Commission from finding-- ... that the current generator interconnection and regional transmission planning processes are compliant with the rule"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "SEC. 2106. CONSOLIDATED PLANNING PROCESS. ... Not later than 18 months after the date of enactment ... the Federal Energy Regulatory Commission ... shall issue a rule requiring each Transmission Organization to file ... a single decision point; ... meaningful and nonrefundable financial security; and ... withdrawal penalties after the determination of total costs of interconnection ... that are sufficient to deter speculative projects ... Nothing in this section prevents the Commission from finding-- ... that the current generator interconnection and regional transmission planning processes are compliant with the rule",
+   "checked": {
+    "by": "second reader, queue_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-03",
+    "what": "The President signed the Act into law on 3 December 2026.",
+    "pages": [
+     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/"
+    ],
+    "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347",
+    "publisher": "The White House",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-11-23",
    "what": "CAISO asked FERC to approve a further set of queue rules. A project that is not given deliverability at its first request could no longer be parked in the queue, but would get more chances to ask, and the groups that compete for deliverability would fall from four to two.",
    "kind": "market design or grid operator's rule",
@@ -399,6 +448,104 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, queue_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-05",
+   "what": "GridTracker counted 35.8 GW of withdrawals in 204 projects over the last two weeks of October 2026, and most of it came from one study group of the Midcontinent Independent System Operator (MISO). That group reached a decision point on 20 October, after a study had set each project's share of the cost of grid upgrades. The higher the cost assigned to a project, the more likely it was to leave, GridTracker found, but cost was not the only reason: some projects with low assigned costs left too, and a few with very high ones stayed.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "GridTracker; Midcontinent Independent System Operator",
+   "sources": [
+    {
+     "url": "https://newsletter.interconnection.fyi/p/queue-update-25-gw-withdraws-from",
+     "title": "Queue Update: 25 GW Withdraws from MISO, Fast-track Gas Grows, and More",
+     "page_age": "",
+     "passages": [
+      "Nov 05, 2026 ... Withdrawals: 35.8 GW (204 projects) ... between October 17 and 30 ... MISO drives nearly all of the activity this period ... DPP-2022, MISO's last legacy queue cycle, reached Decision Point 2 (DP 2) on October 20, after Phase 2 study results had assigned each project its share of network upgrade costs. ... withdrawal rates in DPP-2022 rise steadily with cost. ... However, cost was not the only factor that contributed to developer withdrawal decisions. Even among projects with allocations under $150/kW, about a fifth of capacity withdrew, while seven projects (1.3 GW) remain in the queue despite allocations above $600/kW."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Nov 05, 2026 ... Withdrawals: 35.8 GW (204 projects) ... between October 17 and 30 ... MISO drives nearly all of the activity this period ... DPP-2022, MISO's last legacy queue cycle, reached Decision Point 2 (DP 2) on October 20, after Phase 2 study results had assigned each project its share of network upgrade costs. ... withdrawal rates in DPP-2022 rise steadily with cost. ... However, cost was not the only factor that contributed to developer withdrawal decisions. Even among projects with allocations under $150/kW, about a fifth of capacity withdrew, while seven projects (1.3 GW) remain in the queue despite allocations above $600/kW.",
+   "checked": {
+    "by": "second reader, queue_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "The next weeks were quieter: GridTracker counted 7.1 GW in 42 projects in its report of 2 December 2026.",
+    "pages": [
+     "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew"
+    ],
+    "said": "Dec 02, 2026 ... Withdrawals: 7.1 GW (42 projects)",
+    "publisher": "GridTracker (Interconnection.fyi)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10-13",
+   "what": "GridUnity, whose software manages requests to connect to the grid, said that it is investing an additional USD 100 million in its platform, supported by a USD 45 million matching grant from the U.S. Department of Energy.",
+   "kind": "loan, guarantee, award or programme",
+   "rank": 2,
+   "parties": "GridUnity; U.S. Department of Energy",
+   "sources": [
+    {
+     "url": "https://www.gridunity.com/resources/gridunity-is-named-clean-energy-company-of-the-year-by-the-alliance-for-climate-transition",
+     "title": "GridUnity is named Clean Energy Company of the Year by the Alliance for Climate Transition",
+     "page_age": "",
+     "passages": [
+      "October 13, 2026 ... GridUnity is investing an additional $100 million to accelerate development of the platform, supported by a $45 million matching grant from the U.S. Department of Energy."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "October 13, 2026 ... GridUnity is investing an additional $100 million to accelerate development of the platform, supported by a $45 million matching grant from the U.S. Department of Energy.",
+   "checked": {
+    "by": "second reader, queue_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-10-13",
+    "what": "The spending is under way. GridUnity says that demand for its kind of tool grows as FERC and state commissions set requirements for faster connection.",
+    "pages": [
+     "https://www.gridunity.com/resources/gridunity-is-named-clean-energy-company-of-the-year-by-the-alliance-for-climate-transition"
+    ],
+    "said": "As the Federal Energy Regulatory Commission and state utility commissions roll out requirements for faster time-to-power and responsible cost allocation, demand for proven compliance tools is growing. To meet it, GridUnity is investing an additional $100 million",
+    "publisher": "GridUnity",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue_v14",
      "day": "2026-12-22"
     }
    }
@@ -1008,23 +1155,23 @@
   },
   {
    "date": "2026-07-14",
-   "what": "Withdrawals from US interconnection queues slowed to 245 GW in 1,319 projects in the first half of 2026, from 283 GW a year before, GridTracker reported. New requests added 224 GW. Part of the count was housekeeping, as an old queue was closed and the projects in it had to apply again. The projects that left had spent a median of 21 months in the queue, against 35 months for those that left in 2025 and 40 months in 2024. GridTracker says that earlier exits were the intent of FERC's Order 2023, and that it appears to be working.",
+   "what": "Withdrawals from US interconnection queues slowed to 245 GW in 1,319 projects in the first half of 2026, from 283 GW a year before, GridTracker reported. More than half of it, 144 GW in 807 projects, left in April and May, and most of the May wave was a clean-out and not a choice: PJM closed its old queue, and projects in it had to apply again by 27 April to enter the first cycle of its new process. The other part of the May wave was a study group of the Southwest Power Pool, whose developers left once they saw their results. The projects that left in the half year had spent a median of 21 months in the queue, against 35 months for those that left in 2025 and 40 months in 2024. New requests added 224 GW.",
    "kind": "record or published count",
    "rank": 1,
-   "parties": "GridTracker",
+   "parties": "GridTracker; PJM Interconnection; Southwest Power Pool",
    "sources": [
     {
      "url": "https://newsletter.interconnection.fyi/p/queues-are-healing-whats-happened",
      "title": "Queues Are Healing: What's Happened So Far In 2026",
      "page_age": "",
      "passages": [
-      "Jul 14, 2026 ... Withdrawals slowed to 245 GW across 1,319 projects. New applications nearly matched the withdrawn volume, adding 224 GW. ... Most of that May wave was administrative. ... required all of them to reapply as new projects ... the half-year total of 245 GW runs well behind 2025, when 283 GW exited in the first six months ... Projects that withdrew in the first half had spent a median of 21 months in the queue, down from 35 months for 2025's withdrawals and 40 months in 2024. ... That was the design intent of FERC Order 2023. It appears to be working."
+      "Withdrawals slowed to 245 GW across 1,319 projects. ... adding 224 GW. ... in April and May: 144 GW across 807 projects ... Most of that May wave was administrative. ... PJM required all of them to reapply as new projects for Cycle 1, the first cluster of its reformed process, before the application window closed on April 27. ... The other May driver was organic. SPP's DISIS-2024-001 study cluster reached its Phase 1 decision point ... dropped once they saw their study results. ... 2025, when 283 GW exited in the first six months ... Projects that withdrew in the first half had spent a median of 21 months in the queue, down from 35 months for 2025's withdrawals and 40 months in 2024."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, queue_v12",
+      "by": "second reader, queue_v14",
       "day": "2026-12-22"
      }
     }
@@ -1034,23 +1181,23 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "Jul 14, 2026 ... Withdrawals slowed to 245 GW across 1,319 projects. New applications nearly matched the withdrawn volume, adding 224 GW. ... Most of that May wave was administrative. ... required all of them to reapply as new projects ... the half-year total of 245 GW runs well behind 2025, when 283 GW exited in the first six months ... Projects that withdrew in the first half had spent a median of 21 months in the queue, down from 35 months for 2025's withdrawals and 40 months in 2024. ... That was the design intent of FERC Order 2023. It appears to be working.",
+   "said": "Withdrawals slowed to 245 GW across 1,319 projects. ... adding 224 GW. ... in April and May: 144 GW across 807 projects ... Most of that May wave was administrative. ... PJM required all of them to reapply as new projects for Cycle 1, the first cluster of its reformed process, before the application window closed on April 27. ... The other May driver was organic. SPP's DISIS-2024-001 study cluster reached its Phase 1 decision point ... dropped once they saw their study results. ... 2025, when 283 GW exited in the first six months ... Projects that withdrew in the first half had spent a median of 21 months in the queue, down from 35 months for 2025's withdrawals and 40 months in 2024.",
    "checked": {
-    "by": "second reader, queue_v12",
+    "by": "second reader, queue_v14",
     "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
     "date": "2026-11-05",
-    "what": "Withdrawals went on in the second half of the year. In the last two weeks of October 2026 GridTracker counted 35.8 GW in 204 projects, most of it after a study had set each project's share of grid upgrade costs.",
+    "what": "Withdrawals went on in the second half of the year. In the last two weeks of October 2026 GridTracker counted 35.8 GW in 204 projects, most of it from one study group of the Midcontinent ISO that had just learned its share of upgrade costs.",
     "pages": [
      "https://newsletter.interconnection.fyi/p/queue-update-25-gw-withdraws-from"
     ],
-    "said": "Nov 05, 2026 ... Withdrawals: 35.8 GW (204 projects) ... About 30 GW entered the queues and about 36 GW withdrew between October 17 and 30 ... after Phase 2 study results had assigned each project its share of network upgrade costs.",
+    "said": "Nov 05, 2026 ... Withdrawals: 35.8 GW (204 projects) ... MISO drives nearly all of the activity this period ... DPP-2022, MISO's last legacy queue cycle, reached Decision Point 2 (DP 2) on October 20, after Phase 2 study results had assigned each project its share of network upgrade costs.",
     "publisher": "GridTracker (Interconnection.fyi)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_v12",
+     "by": "second reader, queue_v14",
      "day": "2026-12-22"
     }
    }
@@ -1415,7 +1562,7 @@
   },
   {
    "date": "2026-06",
-   "what": "A signed interconnection agreement does not mean that a project stays: 41% of the capacity that signed one from 2000 to 2022, or 296 GW, had withdrawn by the end of 2025, Berkeley Lab found. Another 43%, or 309 GW, was operating and 15%, or 105 GW, was still active. This is not a rate for the whole country: two regions make up most of the sample. One is ERCOT, with 22% of it. The other is MISO. For most of PJM's agreements the signing date is not known.",
+   "what": "A signed interconnection agreement does not mean that a project stays: 41% of the capacity that signed one from 2000 to 2022, or 296 GW, had withdrawn by the end of 2025, Berkeley Lab found. Another 43%, or 309 GW, was operating and 15%, or 105 GW, was still active. This is not a rate for the whole country: two grids make up more than half of the sample, the Midcontinent Independent System Operator (MISO), which has the larger part, and ERCOT in Texas, which has 22%.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "Lawrence Berkeley National Laboratory",
@@ -1425,13 +1572,13 @@
      "title": "Queued Up: 2026 Edition, slide deck, June 2026",
      "page_age": "",
      "passages": [
-      "Commercial operations ... PJM 2623 249 9% ... Even after signing an interconnection agreement (IA), many requests withdraw. 41% of capacity that signed IAs 2000-2022 had withdrawn by the end of 2025 ... EOY 2025 Operational Active Suspended Withdrawn ... for which IA dates Cap. (GW) 309 105 6 296 could be identified. (3) Overall this data sample is dominated by requests in MISO (31%) and ERCOT (22%) ... Percentage 43% 15% 1% 41%"
+      "Even after signing an interconnection agreement (IA), many requests withdraw. 41% of capacity that signed IAs 2000-2022 had withdrawn by the end of 2025 ... for which IA dates Cap. (GW) 309 105 6 296 could be identified. (3) Overall this data sample is dominated by requests in MISO (31%) and ERCOT (22%) ... Percentage 43% 15% 1% 41%"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, queue_v10",
+      "by": "second reader, queue_v14",
       "day": "2026-12-22"
      }
     }
@@ -1441,9 +1588,9 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "Commercial operations ... PJM 2623 249 9% ... Even after signing an interconnection agreement (IA), many requests withdraw. 41% of capacity that signed IAs 2000-2022 had withdrawn by the end of 2025 ... EOY 2025 Operational Active Suspended Withdrawn ... for which IA dates Cap. (GW) 309 105 6 296 could be identified. (3) Overall this data sample is dominated by requests in MISO (31%) and ERCOT (22%) ... Percentage 43% 15% 1% 41%",
+   "said": "Even after signing an interconnection agreement (IA), many requests withdraw. 41% of capacity that signed IAs 2000-2022 had withdrawn by the end of 2025 ... for which IA dates Cap. (GW) 309 105 6 296 could be identified. (3) Overall this data sample is dominated by requests in MISO (31%) and ERCOT (22%) ... Percentage 43% 15% 1% 41%",
    "checked": {
-    "by": "second reader, queue_v10",
+    "by": "second reader, queue_v14",
     "day": "2026-12-22"
    },
    "state": {
@@ -1457,7 +1604,7 @@
     "publisher": "Lawrence Berkeley National Laboratory",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_v10",
+     "by": "second reader, queue_v14",
      "day": "2026-12-22"
     }
    }
@@ -1577,7 +1724,7 @@
   },
   {
    "date": "2026-06",
-   "what": "Berkeley Lab named the likely reasons why so much capacity left US queues in 2025, without a count for each. Federal tax credits were about to expire for some resources. A lack of transmission capacity made the upgrades that a project must pay for dear. Reformed queues also ask for larger deposits, charge penalties for leaving and set stricter tests to go on.",
+   "what": "Berkeley Lab named the likely reasons why so much capacity left US queues in 2025, without a count for each. Reformed queues ask for larger deposits, charge penalties for leaving and set stricter tests to go on. Market conditions, a lack of transmission capacity, which makes upgrades dear, and barriers to wind permits may also have played a part. So may federal tax credits that were about to expire for some resources.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "Lawrence Berkeley National Laboratory",
@@ -1587,13 +1734,13 @@
      "title": "Queued Up: 2026 Edition",
      "page_age": "",
      "passages": [
-      "Higher at-risk deposits and withdrawal ... stricter readiness criteria to enter and ... withdrawals in 2025, likely due ... The looming expiration of ... federal tax credits for ... certain resources may encourage developers to ... Limited available transmission capacity has ... resulted in high interconnection upgrade costs, ... which contributes to high withdrawals"
+      "Interconnection process reforms, alongside market conditions ... transmission constraints ... wind permitting barriers, and other ... factors may be contributing to this trend ... Higher at-risk deposits and withdrawal ... stricter readiness criteria to enter and ... The looming expiration of ... federal tax credits for ... certain resources may encourage developers to ... Limited available transmission capacity has ... resulted in high interconnection upgrade costs"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, queue_v13",
+      "by": "second reader, queue_v14",
       "day": "2026-12-22"
      }
     }
@@ -1603,9 +1750,9 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "Higher at-risk deposits and withdrawal ... stricter readiness criteria to enter and ... withdrawals in 2025, likely due ... The looming expiration of ... federal tax credits for ... certain resources may encourage developers to ... Limited available transmission capacity has ... resulted in high interconnection upgrade costs, ... which contributes to high withdrawals",
+   "said": "Interconnection process reforms, alongside market conditions ... transmission constraints ... wind permitting barriers, and other ... factors may be contributing to this trend ... Higher at-risk deposits and withdrawal ... stricter readiness criteria to enter and ... The looming expiration of ... federal tax credits for ... certain resources may encourage developers to ... Limited available transmission capacity has ... resulted in high interconnection upgrade costs",
    "checked": {
-    "by": "second reader, queue_v13",
+    "by": "second reader, queue_v14",
     "day": "2026-12-22"
    },
    "state": {
@@ -1619,30 +1766,30 @@
     "publisher": "GridTracker (Interconnection.fyi)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_v13",
+     "by": "second reader, queue_v14",
      "day": "2026-12-22"
     }
    }
   },
   {
    "date": "2026-05-21",
-   "what": "FERC denied the complaint of Gaston Green Acres Solar (23 MW) and Bethel NC Hwy 11 Solar (70 MW), who sought to leave PJM's interconnection queue without penalty after a restudy raised their grid upgrade costs. Gaston's rose 75.3%, from USD 9,145,122 to USD 16,030,381, and Bethel's 57.7%, from USD 24,649,633 to USD 38,874,396. PJM said that the rise came from the exit of other projects. FERC said that the two had earlier chances to leave without penalty and chose to stay.",
+   "what": "FERC denied the complaint of Gaston Green Acres Solar (23 MW) and Bethel NC Hwy 11 Solar (70 MW), two companies of the SunEnergy1 group, who sought to leave PJM's interconnection queue without penalty after a restudy raised their grid upgrade costs. Gaston's rose 75.3%, from USD 9,145,122 to USD 16,030,381, and Bethel's 57.7%, from USD 24,649,633 to USD 38,874,396. PJM said that the rise came from the exit of other projects. FERC said that the two chose to stay, knowing the risks.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "rank": 1,
-   "parties": "FERC; Gaston Green Acres Solar; Bethel NC Hwy 11 Solar; PJM Interconnection",
+   "parties": "FERC; SunEnergy1; Gaston Green Acres Solar; Bethel NC Hwy 11 Solar; PJM Interconnection",
    "sources": [
     {
      "url": "https://www.ferc.gov/sites/default/files/2026-05/EL26-39-000.pdf",
      "title": "Gaston Green Acres Solar, LLC v. PJM Interconnection, L.L.C., Order Denying Complaint, Docket No. EL26-39-000",
      "page_age": "",
      "passages": [
-      "(Issued May 21, 2026) ... Gaston is a 23 MW solar ... Bethel is a 70 MW solar ... Network Upgrade costs of $9,145,122 to Gaston and $24,649,633 to Bethel. ... allocated $16,030,381 of Network Upgrade costs to Gaston, which represents a 75.3% increase ... Bethel to $38,874,396, which represents a 57.7% increase ... PJM explains that these increased cost allocations result from the withdrawal of other projects ... we deny the complaint. ... multiple opportunities for penalty-free withdrawal subject to certain conditions at other stages ... Complainants chose to remain in Transition Cycle No. 1, knowing that there were risks to doing so"
+      "(Issued May 21, 2026) ... Gaston is a 23 MW solar ... Bethel is a 70 MW solar ... Network Upgrade costs of $9,145,122 to Gaston and $24,649,633 to Bethel. ... allocated $16,030,381 of Network Upgrade costs to Gaston, which represents a 75.3% increase ... Gaston and Bethel are each indirect wholly owned subsidiaries of SEI DevCo, LLC. ... Bethel to $38,874,396, which represents a 57.7% increase ... PJM explains that these increased cost allocations result from the withdrawal of other projects ... we deny the complaint. ... Complainants chose to remain in Transition Cycle No. 1, knowing that there were risks to doing so ... the two project developers were wholly owned subsidiaries of the SunEnergy1 group"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, queue_v5",
+      "by": "second reader, queue_v14",
       "day": "2026-12-22"
      }
     }
@@ -1652,9 +1799,9 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "(Issued May 21, 2026) ... Gaston is a 23 MW solar ... Bethel is a 70 MW solar ... Network Upgrade costs of $9,145,122 to Gaston and $24,649,633 to Bethel. ... allocated $16,030,381 of Network Upgrade costs to Gaston, which represents a 75.3% increase ... Bethel to $38,874,396, which represents a 57.7% increase ... PJM explains that these increased cost allocations result from the withdrawal of other projects ... we deny the complaint. ... multiple opportunities for penalty-free withdrawal subject to certain conditions at other stages ... Complainants chose to remain in Transition Cycle No. 1, knowing that there were risks to doing so",
+   "said": "(Issued May 21, 2026) ... Gaston is a 23 MW solar ... Bethel is a 70 MW solar ... Network Upgrade costs of $9,145,122 to Gaston and $24,649,633 to Bethel. ... allocated $16,030,381 of Network Upgrade costs to Gaston, which represents a 75.3% increase ... Gaston and Bethel are each indirect wholly owned subsidiaries of SEI DevCo, LLC. ... Bethel to $38,874,396, which represents a 57.7% increase ... PJM explains that these increased cost allocations result from the withdrawal of other projects ... we deny the complaint. ... Complainants chose to remain in Transition Cycle No. 1, knowing that there were risks to doing so ... the two project developers were wholly owned subsidiaries of the SunEnergy1 group",
    "checked": {
-    "by": "second reader, queue_v5",
+    "by": "second reader, queue_v14",
     "day": "2026-12-22"
    },
    "state": {
@@ -1668,7 +1815,7 @@
     "publisher": "PJM Interconnection",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_v5",
+     "by": "second reader, queue_v14",
      "day": "2026-12-22"
     }
    }
@@ -1756,18 +1903,18 @@
     "day": "2026-12-21"
    },
    "state": {
-    "is": "final",
-    "date": "2026-05-14",
-    "what": "The investment was secured and the purchase made.",
+    "is": "followed",
+    "date": "2026-08-19",
+    "what": "PowerGEM went on buying: it acquired Power Info, whose software keeps and exchanges models of the power grid.",
     "pages": [
-     "https://www.ta.com/news/powergem-secures-strategic-growth-investment-from-general-atlantic-and-announces-acquisition-of-telos-energy/"
+     "https://power-gem.co/powergem-llc-acquires-power-info-llc/"
     ],
-    "said": "PowerGEM, LLC, has secured a strategic growth investment from General Atlantic, a leading global investor, through its BeyondNetZero fund focused on the energy transition. PowerGEM also announced its recent acquisition of Telos Energy",
-    "publisher": "TA Associates (an investor in PowerGEM)",
-    "read": "2026-12-21",
+    "said": "August 19, 2026 - PowerGEM, LLC has acquired Power Info, LLC, a provider of software that delivers an accelerated, more reliable way for power system engineers to model the power grid",
+    "publisher": "PowerGEM",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue_v14",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1969,15 +2116,15 @@
    "state": {
     "is": "still open",
     "date": "2026-06-02",
-    "what": "SunEnergy1 asked FERC for a rehearing on 14 May 2026, and PJM asked FERC to deny it on 2 June 2026; no order on the request was found.",
+    "what": "SunEnergy1 asked FERC for a rehearing on 14 May 2026. PJM asked FERC on 2 June 2026 to deny it, and pointed to the later ruling against the Gaston and Bethel solar projects as a related case; no order on the request was found.",
     "pages": [
      "https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20260602-er26-1020-000.pdf"
     ],
-    "said": "the request for rehearing filed by SunEnergy1, LLC (“SunEnergy1”) and SE1 Devco, LLC ... on behalf of their affiliates Murphy Solar, LLC (“Murphy”) and Bells Solar, LLC ... Docket No. ER26-1020-001 (May 14, 2026) ... PJM requests that the Commission accept this answer and deny the Request for Rehearing ... June 2, 2026",
+    "said": "in response to the request for rehearing filed by SunEnergy1, LLC (\"SunEnergy1\") ... the Commission should deny rehearing of its order denying the waiver requested by SE1 Parties. ... Docket No. ER26-1020-001 (May 14, 2026) ... the Commission spoke to this issue in a related complaint, and its analysis there is relevant here. In the Gaston Green Acres Solar proceeding, Gaston Green Acres Solar, LLC (\"Gaston\") and Bethel NC HWY 11 Solar, LLC ... June 2, 2026",
     "publisher": "PJM Interconnection (its answer filed at FERC)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_v5",
+     "by": "second reader, queue_v14",
      "day": "2026-12-22"
     }
    }

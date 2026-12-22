@@ -958,15 +958,15 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Turns landfill gas and dairy waste into pipeline-quality RNG. Its trucking arm, Sagepoint Logistics, doubled its fleet in September 2026 with 60 trucks that run on RNG.",
+    "value": "Develops and runs plants that make RNG from waste, and burns its own gas in its own trucks: its carrier, Sagepoint Logistics, has 120 heavy trucks since September 2026, when it added 60 with the Cummins X15N engine, and all of them run on RNG from Sagepoint's plants.",
     "pages": [
-     "https://www.sagepointenergy.com/"
+     "https://www.sagepointenergy.com/post/sagepoint-logistics-doubles-its-fleet-with-60-rng-powered-trucks-to-meet-growing-demand"
     ],
-    "said": "Dairy & Landfill RNG Operations ... successfully convert their organic waste into pipeline-quality renewable natural gas (RNG). ... landfill-derived renewable natural gas (RNG) ... Sagepoint Logistics Doubles Its Fleet with 60 RNG-Powered Trucks to Meet Growing Demand September 22, 2026",
+    "said": "September 22, 2026 ... Sagepoint Logistics ... today announced the addition of 60 heavy-duty Renewable Natural Gas (RNG) trucks powered by the Cummins X15N ... engine, doubling its low-carbon fleet to 120 vehicles. ... Every truck in the growing fleet is powered entirely by RNG sourced directly from Sagepoint Energy's production facilities. ... Sagepoint Energy is a resource efficiency platform specializing in the development and operation of waste-to-energy solutions.",
     "publisher": "Sagepoint Energy",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_v11",
+     "by": "second reader, rng_v15",
      "day": "2026-12-22"
     },
     "as_of": "2026-09-22"
@@ -1002,21 +1002,21 @@
     "as": "owner"
    },
    "round": {
-    "value": "Revenue bonds issued by the Michigan Strategic Fund to build four dairy manure RNG plants in Michigan (a later loan, of July 2025, went to a landfill project in Kentucky that it has since sold), USD 110 million",
+    "value": "Credit facility, a term loan and a revolving line, for its Owensboro landfill RNG project in Kentucky, which it announced as sold on 5 September 2025. The round before it was USD 110 million of Michigan revenue bonds in January 2025, for four dairy manure projects, USD 36 million",
     "pages": [
      "https://www.berqrng.com/news"
     ],
-    "said": "it has completed the sale of two landfill-gas-to-RNG projects. ... The first project located at the West Daviess County Landfill in Owensboro, Kentucky ... July 14, 2025 BerQ RNG is proud to announce that its subsidiary, Owensboro RNG, LLC, has closed a $36 million credit facility with Comerica Bank ... January 27, 2025 BerQ RNG, a leading developer of renewable natural gas (RNG) projects, today announced the successful closing of $110 million in Solid Waste Facilities Limited Obligation Revenue Bonds issued by the Michigan Strategic Fund. The proceeds will be used to fund the construction of four dairy manure-to-RNG projects across Michigan. ... The bonds were underwritten by Barclays Capital, Inc.",
+    "said": "September 5, 2025 ... announced it has completed the sale of two landfill-gas-to-RNG projects. ... The first project located at the West Daviess County Landfill in Owensboro, Kentucky ... July 14, 2025 BerQ RNG is proud to announce that its subsidiary, Owensboro RNG, LLC, has closed a $36 million credit facility with Comerica Bank ... The credit facility includes a term loan and revolving line of credit ... January 27, 2025 BerQ RNG, a leading developer of renewable natural gas (RNG) projects, today announced the successful closing of $110 million in Solid Waste Facilities Limited Obligation Revenue Bonds issued by the Michigan Strategic Fund. The proceeds will be used to fund the construction of four dairy manure-to-RNG projects across Michigan.",
     "publisher": "BerQ RNG",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_v13",
+     "by": "second reader, rng_v15",
      "day": "2026-12-22"
     },
-    "date": "2025-01-27",
-    "kind": "Revenue bonds issued by the Michigan Strategic Fund to build four dairy manure RNG plants in Michigan (a later loan, of July 2025, went to a landfill project in Kentucky that it has since sold)",
-    "amount": "USD 110 million",
-    "investors": "bond buyers not named; Barclays Capital underwrote the bonds",
+    "date": "2025-07-14",
+    "kind": "Credit facility, a term loan and a revolving line, for its Owensboro landfill RNG project in Kentucky, which it announced as sold on 5 September 2025. The round before it was USD 110 million of Michigan revenue bonds in January 2025, for four dairy manure projects",
+    "amount": "USD 36 million",
+    "investors": "Comerica Bank",
     "class": "debt"
    },
    "gaps": [],
@@ -1501,16 +1501,16 @@
     "ticker": "Euronext Paris: WAGA"
    },
    "owner": {
-    "value": "EQT, the investment firm, which acquired 85.88% of the shares; the rest stay listed in Paris",
+    "value": "EQT, the investment firm, which holds a majority stake. Waga Energy Management Services, the largest holder on Waga's list of 13 November 2026, had about eighty-six percent of the shares; nearly all the rest float in Paris",
     "pages": [
-     "https://waga-energy.com/wp-content/uploads/2026-01-29_PR_NewBoard.pdf"
+     "https://waga-energy.com/investors/"
     ],
-    "said": "These changes follow the acquisition of 85.88% of the Company's share capital by the leading international investment firm EQT.",
+    "said": "As of November 13, 2026, the Company's share capital and voting rights were distributed as follows ... Waga Energy Management Services ... Floating ... Self-detained ... For information on EQT's majority stake in Waga Energy",
     "publisher": "Waga Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, rng_v15",
+     "day": "2026-12-22"
     },
     "as": "owner"
    },
@@ -1715,20 +1715,20 @@
     "as": "owner"
    },
    "round": {
-    "value": "Purchase of a 30% equity interest at the forming of the joint venture, USD 400.0 million committed, of which USD 233.8 million was paid at closing",
+    "value": "Purchase of a 30% equity interest at the forming of the joint venture with Ameresco, USD 400.0 million committed: USD 233.8 million was paid to Ameresco at closing, and the other USD 166.2 million goes into the venture over time, USD 66.0 million of it on 25 August 2026",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm"
     ],
-    "said": "At closing on May 12, 2026 ... HASI acquired a 30% interest through a $400.0 million cash commitment. Of this amount, (i) $233.8 million was paid to Ameresco at closing",
+    "said": "At closing on May 12, 2026, we contributed our existing biogas operations and related assets and liabilities in exchange for a 70% equity interest, while HASI acquired a 30% interest through a $400.0 million cash commitment. Of this amount, (i) $233.8 million was paid to Ameresco at closing ... and (ii) a portion of the remaining $166.2 million was contributed to the joint venture at closing and the remainder thereof will be contributed over a period of time to fund the joint venture. ... On August 25, 2026, HASI contributed additional capital in the amount of $66.0 million",
     "publisher": "Ameresco (SEC filing)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, rng_v15",
+     "day": "2026-12-22"
     },
     "date": "2026-05-12",
-    "kind": "Purchase of a 30% equity interest at the forming of the joint venture",
-    "amount": "USD 400.0 million committed, of which USD 233.8 million was paid at closing",
+    "kind": "Purchase of a 30% equity interest at the forming of the joint venture with Ameresco",
+    "amount": "USD 400.0 million committed: USD 233.8 million was paid to Ameresco at closing, and the other USD 166.2 million goes into the venture over time, USD 66.0 million of it on 25 August 2026",
     "investors": "HASI (HA Sustainable Infrastructure Capital)",
     "class": "investment"
    },
@@ -1881,15 +1881,15 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Power producer and energy supplier that agreed in May 2026 to buy a minority interest in five RNG plants of Pine Creek RNG. The agreement only creates the framework for the two to develop about 3.0 million MMBtu (million British thermal units) of RNG a year more.",
+    "value": "Power producer and energy supplier that agreed in May 2026 to buy a minority interest in five RNG plants of Pine Creek RNG and will market their gas. It names fuel for fleet vehicles as one use of RNG among others. The two may develop about 3.0 million MMBtu (million British thermal units) a year more.",
     "pages": [
      "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html"
     ],
-    "said": "Constellation's purchase of a minority equity interest in five operating Pine Creek RNG production facilities. ... and the agreement creates the framework for Constellation and Pine Creek to develop approximately 3.0 million MMBtus annually of additional RNG production.",
+    "said": "(May 14, 2026) ... Constellation's purchase of a minority equity interest in five operating Pine Creek RNG production facilities. ... the agreement creates the framework for Constellation and Pine Creek to develop approximately 3.0 million MMBtus annually of additional RNG production. ... expanding sustainable natural gas solutions that help customers decarbonize without compromising reliability ... our ability to market the RNG production and environmental attributes will help Constellation more easily match supply to demand for gas decarbonization products that benefit our customers. ... It can also be used for on-site power consumption or fuel for fleet vehicles.",
     "publisher": "Constellation",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_v10",
+     "by": "second reader, rng_v16",
      "day": "2026-12-22"
     },
     "as_of": "2026-05-14"
@@ -1925,19 +1925,19 @@
     "as": "investors"
    },
    "round": {
-    "value": "Series C, at a valuation of over USD 1 billion, not disclosed",
+    "value": "Series C, at a valuation of over USD 1 billion; the lead investor also received preferred rights to buy its RNG, part of it meant for Japan, not disclosed",
     "pages": [
      "https://divertinc.com/divert-secures-strategic-partnership-with-mitsubishi-to-scale-circular-infrastructure-across-north-america/"
     ],
-    "said": "April 14, 2026 ... Mitsubishi Corporation (MC) serving as the lead investor in Divert’s Series C financing. ... elevating the company to a valuation of over $1 billion.",
+    "said": "April 14, 2026 ... today announced a strategic partnership with Mitsubishi Corporation (MC) serving as the lead investor in Divert's Series C financing. ... elevating the company to a valuation of over $1 billion. ... MC has made an equity investment in Divert and in connection with that investment, has been granted preferred offtake rights for renewable natural gas. Together, Divert and MC are also establishing a new pathway to bring the benefits of renewable natural gas into Japan and other global markets",
     "publisher": "Divert",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, rng_v15",
+     "day": "2026-12-22"
     },
     "date": "2026-04-14",
-    "kind": "Series C, at a valuation of over USD 1 billion",
+    "kind": "Series C, at a valuation of over USD 1 billion; the lead investor also received preferred rights to buy its RNG, part of it meant for Japan",
     "amount": "not disclosed",
     "investors": "led by Mitsubishi Corporation",
     "class": "equity round"
@@ -1945,18 +1945,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Makes RNG from unsold food; its newest plant, in Lexington, North Carolina, opened in November 2026 and can take up to 120,000 tons of food a year at full capacity.",
+    "value": "Makes pipeline-quality RNG from unsold food. Not all of it goes to US vehicles: in December 2026 it announced its first sale abroad, about 25,000 cubic meters shipped as liquefied gas to Tokyo Gas in Japan through Mitsubishi Corporation.",
     "pages": [
-     "https://divertinc.com/divert-opens-north-carolina-facility-expanding-its-circularity-platform-in-the-southeast/"
+     "https://divertinc.com/divert-produced-renewable-natural-gas-reaches-japan-through-mitsubishi-corporation-partnership/"
     ],
-    "said": "The new facility transforms unsold food that can no longer be donated into renewable natural gas (RNG) ... At full capacity, the Lexington facility will be capable of processing up to 120,000 tons of unsold, non-donatable food annually",
+    "said": "Dec. 15, 2026 ... today announced the completion of its first international renewable natural gas (RNG) transaction, under which RNG produced from U.S. food waste was supplied to Tokyo Gas Co., Ltd., one of Japan's largest energy utilities, through Divert's strategic partner Mitsubishi Corporation ... Tokyo Gas received approximately 25,000 cubic meters (gas equivalent) of RNG ... It was shipped through Mitsubishi Corporation Group's existing North American liquefied natural gas (LNG) supply chain ... Divert processes unsold food that can no longer be donated, converting it into pipeline-quality RNG through anaerobic digestion.",
     "publisher": "Divert",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, rng_v15",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-11-10"
+    "as_of": "2026-12-15"
    }
   },
   {
@@ -2015,9 +2015,9 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "status: the release of 19 November 2026 on berqrng.com names Jeff Lucero and Aaron Lay as co-founders and says neither who owns the company nor whether it is privately held; psifuels.com is not used, since its terms of use bar automated extraction",
-    "owner: the release of 19 November 2026 on berqrng.com names Jeff Lucero and Aaron Lay as co-founders and says neither who owns the company nor whether it is privately held; psifuels.com is not used, since its terms of use bar automated extraction",
-    "round: no round on that release"
+    "status: the joint release on berqrng.com of 19 November 2026 names two co-founders and does not say whether the company is private; its own site is on the permission list and was not opened",
+    "owner: the same release names Jeff Lucero and Aaron Lay as co-founders and states no owner; its own site was not opened",
+    "round: the same release says BerQ RNG will invest in its stations through a joint venture and gives no amount and no date of closing"
    ],
    "leads": [],
    "role": {
@@ -2220,35 +2220,35 @@
     "as": "investors"
    },
    "round": {
-    "value": "Project financing for two landfill RNG plants in Ohio: a USD 130 million construction facility and a USD 77 million tax credit bridge loan, USD 207 million",
+    "value": "Laurel Ridge, the landfill RNG plant in Kentucky that it had created, passed to a buyer: one plant, not a stake in the company, not disclosed",
     "pages": [
-     "https://investors.hasi.com/news/press-releases/detail/294/"
+     "https://peaksrenewables.com/news/2026/12/07/peaks-renewables-acquires-laurel-ridge-renewable-natural-gas-facility"
     ],
-    "said": "October 16, 2024 ... Vision RNG (VRNG), a leader in renewable natural gas (RNG) production, has closed on an aggregate $207 million in project financing with HASI ... The financing package includes both a $130 million construction facility and a $77 million investment tax credit (ITC) bridge loan ... at the Ohio landfills of sustainable waste and recycling service provider WIN Waste Innovations.",
-    "publisher": "HASI",
+    "said": "LILY, Ky. (Dec. 7, 2026) ... Peaks Renewables, a subsidiary of Summit Utilities, Inc., announced the acquisition of the Laurel Ridge renewable natural gas (RNG) facility in Lily, Laurel County, Kentucky. The facility captures biogas from the Laurel Ridge Landfill ... We're proud to build on the strong foundation Vision RNG created",
+    "publisher": "Peaks Renewables",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_v13",
+     "by": "second reader, rng_v15",
      "day": "2026-12-22"
     },
-    "date": "2024-10-16",
-    "kind": "Project financing for two landfill RNG plants in Ohio: a USD 130 million construction facility and a USD 77 million tax credit bridge loan",
-    "amount": "USD 207 million",
-    "investors": "HASI (HA Sustainable Infrastructure Capital)",
-    "class": "debt"
+    "date": "2026-12-07",
+    "kind": "Laurel Ridge, the landfill RNG plant in Kentucky that it had created, passed to a buyer: one plant, not a stake in the company",
+    "amount": "not disclosed",
+    "investors": "Peaks Renewables, a subsidiary of Summit Utilities, as the buyer",
+    "class": "investment"
    },
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Builds, owns and runs plants that turn landfill gas into pipeline-grade RNG. It opened one at the Eagle Ridge landfill in Missouri, took USD 207 million in financing from HASI to build two in Ohio, and has agreed projects at landfills in Nebraska, Oklahoma and South Carolina.",
+    "value": "Builds, owns and runs plants that turn landfill gas into pipeline-grade RNG. It launched one in Kentucky with Waste Connections and Delta Gas and sold the tax credit of that project, Laurel Ridge, for USD 28.8 million; opened one at the Eagle Ridge landfill in Missouri; took USD 207 million from HASI to build two in Ohio; and has a 25-year gas agreement in South Carolina.",
     "pages": [
      "https://visionrng.com/news/"
     ],
-    "said": "Vision RNG develops, designs, builds, owns and operates Landfill Gas (LFG) infrastructure to capture and process LFG into pipeline-grade RNG. ... Vision RNG Announces 25 Year Gas Agreement with Greenwood County South Carolina Landfill ... Vision RNG Announces Renewable Natural Gas Agreement at Waste Connections Landfill in Nebraska ... Vision RNG secures $207 million in financing from HASI to construct two LFG-to-RNG projects in Ohio ... Vision RNG to Convert Landfill Gas to Renewable Natural Gas at Waste Connections’ Southern Plains Landfill in Oklahoma with Options on Two Additional Landfills ... Vision RNG Celebrates Grand Opening and Ribbon Cutting of Landfill Gas to Renewable Natural Gas Plant at the Meridian Waste Eagle Ridge Landfill in Bowling Green, Missouri",
+    "said": "Vision RNG develops, designs, builds, owns and operates Landfill Gas (LFG) infrastructure to capture and process LFG into pipeline-grade RNG. ... Vision RNG Closes $28.8 Million Sale of Investment Tax Credit Associated With Laurel Ridge RNG Project ... Vision RNG Announces 25 Year Gas Agreement with Greenwood County South Carolina Landfill ... Vision RNG, Waste Connections, and Delta Gas Launch Landmark Renewable Natural Gas Facility in Kentucky ... Vision RNG secures $207 million in financing from HASI to construct two LFG-to-RNG projects in Ohio ... Vision RNG Celebrates Grand Opening and Ribbon Cutting of Landfill Gas to Renewable Natural Gas Plant at the Meridian Waste Eagle Ridge Landfill in Bowling Green, Missouri ... Vision RNG and Waste Connections Sign Agreement for LFG to RNG Project at the Laurel Ridge Landfill",
     "publisher": "Vision RNG",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_v12",
+     "by": "second reader, rng_v15",
      "day": "2026-12-22"
     },
     "as_of": "2026-12-22"
@@ -2367,6 +2367,56 @@
     },
     "as_of": "2026-12-22"
    }
+  },
+  {
+   "name": "Hexagon Agility",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://hexagonagility.com/news/hexagon-agility-receives-new-wave-of-orders-for-natural-gas-fuel-systems-for-north-american-heavy-duty-trucks"
+    ],
+    "said": "Hexagon Agility, a subsidiary of Hexagon Composites ASA (OSE: HEX.OL)",
+    "publisher": "Hexagon Agility",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v15",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Hexagon Composites, a listed company (OSE: HEX.OL)",
+    "pages": [
+     "https://hexagonagility.com/news/hexagon-agility-receives-new-wave-of-orders-for-natural-gas-fuel-systems-for-north-american-heavy-duty-trucks"
+    ],
+    "said": "Hexagon Agility, a subsidiary of Hexagon Composites ASA (OSE: HEX.OL)",
+    "publisher": "Hexagon Agility",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v15",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Makes the fuel tanks and fuel systems that natural gas trucks carry. In September 2025 it took orders of USD 4.2 million, from more than 10 large fleets in the United States and Canada, for trucks with the Cummins X15N engine.",
+    "pages": [
+     "https://hexagonagility.com/news/hexagon-agility-receives-new-wave-of-orders-for-natural-gas-fuel-systems-for-north-american-heavy-duty-trucks"
+    ],
+    "said": "2 September 2025: Hexagon Agility, a subsidiary of Hexagon Composites ASA (OSE: HEX.OL) and the world's leading provider of natural gas (CNG/RNG) fuel systems, has received a new wave of orders totaling USD 4.2 million ... These orders are for fuel systems installations in trucks powered by Cummins' X15N natural gas engine ... This latest batch of orders have come from over 10 leading Class 8 fleets in the United States and Canada ... lightweight Type 4 composite natural gas cylinders, and (renewable) natural gas fuel systems",
+    "publisher": "Hexagon Agility",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v15",
+     "day": "2026-12-22"
+    },
+    "as_of": "2025-09-02"
+   }
   }
  ],
  "plants": [
@@ -2480,8 +2530,8 @@
   }
  ],
  "gaps": [
-  "PSI Fuels: status: the release of 19 November 2026 on berqrng.com names Jeff Lucero and Aaron Lay as co-founders and says neither who owns the company nor whether it is privately held; psifuels.com is not used, since its terms of use bar automated extraction",
-  "PSI Fuels: owner: the release of 19 November 2026 on berqrng.com names Jeff Lucero and Aaron Lay as co-founders and says neither who owns the company nor whether it is privately held; psifuels.com is not used, since its terms of use bar automated extraction",
-  "PSI Fuels: round: no round on that release"
+  "PSI Fuels: status: the joint release on berqrng.com of 19 November 2026 names two co-founders and does not say whether the company is private; its own site is on the permission list and was not opened",
+  "PSI Fuels: owner: the same release names Jeff Lucero and Aaron Lay as co-founders and states no owner; its own site was not opened",
+  "PSI Fuels: round: the same release says BerQ RNG will invest in its stations through a joint venture and gives no amount and no date of closing"
  ]
 }

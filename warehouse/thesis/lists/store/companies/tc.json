@@ -774,16 +774,16 @@
     }
    },
    "owner": {
-    "value": "Centaurus Capital, New System Ventures and National Grid Partners, among others",
+    "value": "Centaurus Capital, founded by John Arnold, New System Ventures and National Grid Partners, among others",
     "pages": [
      "https://linevisioninc.com/news/linevision-secures-capital-to-accelerate-global-deployment"
     ],
-    "said": "today announced its Series D financing round led by new investors with deep energy-sector experience, Centaurus Capital and New System Ventures, with additional participation from National Grid Partners and other existing investors, for a total of up to $37.5 million.",
+    "said": "led by new investors with deep energy-sector experience, Centaurus Capital and New System Ventures, with additional participation from National Grid Partners and other existing investors ... said John Arnold, Founder of Centaurus Capital.",
     "publisher": "LineVision",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_companies",
-     "day": "2026-12-21"
+     "by": "second reader, tc_v12",
+     "day": "2026-12-22"
     },
     "as": "investors"
    },
@@ -881,8 +881,8 @@
    },
    "round": null,
    "gaps": [
-    "status: its About, careers, terms, privacy and news pages, its releases of 2022 to 2026, its PR Newswire list, MassCEC's portfolio and OSTI say neither private nor public",
-    "round: no equity round on its own pages; the federal grant of 18 October 2024 is an award, told as an event"
+    "status: gridunity.com (home, about, transmission, lab, resources to October 2026) and the portfolio pages of Clean Energy Ventures, Constellation and Edison International do not say how it is held",
+    "round: the second reader marked what was found wrong: The October 2024 release does give $49.5 million, but the company's own later pages put the Department of Energy grant at $45 million: the release of October 13, 2026 says 'a $45 million matching grant from the U.S. Department of Energy' and its About page today says '$45 million matching DOE funding and GRIP award recognition'."
    ],
    "leads": [
     {
@@ -912,15 +912,15 @@
     }
    ],
    "role": {
-    "value": "Makes the software in which most U.S. regional grid operators take in and manage requests to connect power plants and loads, from start to finish; it is being deployed to more than 70 transmission owners and utilities, and its customers cover more than 60% of U.S. electricity users",
+    "value": "Makes the software in which most U.S. regional grid operators take in and manage requests to connect power plants and loads, from start to finish. It is being deployed to more than 70 transmission owners and utilities, and the company is investing an additional USD 100 million in it, supported by a USD 45 million federal matching grant",
     "pages": [
      "https://www.gridunity.com/resources/gridunity-is-named-clean-energy-company-of-the-year-by-the-alliance-for-climate-transition"
     ],
-    "said": "October 13, 2026 ... GridUnity has grown to serve utilities and system operators covering more than 60% of U.S. electricity users. ... The GridUnity platform manages generation and load interconnection end-to-end, across both transmission and distribution. ... The platform is used by the majority of U.S. ISOs/RTOs and is being deployed to more than 70 transmission owners and utilities",
+    "said": "October 13, 2026 ... The GridUnity platform manages generation and load interconnection end-to-end, across both transmission and distribution. ... The platform is used by the majority of U.S. ISOs/RTOs and is being deployed to more than 70 transmission owners and utilities ... GridUnity is investing an additional $100 million to accelerate development of the platform, supported by a $45 million matching grant from the U.S. Department of Energy.",
     "publisher": "GridUnity",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v5",
+     "by": "second reader, tc_v12",
      "day": "2026-12-22"
     },
     "as_of": "2026-10-13"
@@ -1403,15 +1403,15 @@
     }
    },
    "owner": {
-    "value": "Wellington Management, among others",
+    "value": "Wellington Management, which led its Series B in 2024, with National Grid, Quanta Services and NextEra among the others",
     "pages": [
-     "https://www.wellington.com/en/capabilities/private-investing/our-investments"
+     "https://www.wellington.com/en-us/institutional/insights/emerging-tech-for-the-transmission-grid"
     ],
-    "said": "Our investments ... Sector: Climate technology TS Conductor TS Conductor delivers 2-3 times the capacity of traditional ACSR",
-    "publisher": "Wellington Management (its list of private investments)",
+    "said": "In 2024, after monitoring leading incumbents and potential private-market disruptors, we led a Series B raise in TS Conductor, an advanced-conductor company based in California. Also participating in the raise were utility industry strategics, including National Grid, Quanta Services, and NextEra.",
+    "publisher": "Wellington Management",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v11",
+     "by": "second reader, tc_v12",
      "day": "2026-12-22"
     },
     "as": "investors"
@@ -1903,7 +1903,7 @@
  "plants": [],
  "gaps": [
   "Grid United: round: gridunited.com, its founders' pages, its Texas filings and ALLETE's annual report give no equity round; only the press tells of its chairman's money",
-  "GridUnity: status: its About, careers, terms, privacy and news pages, its releases of 2022 to 2026, its PR Newswire list, MassCEC's portfolio and OSTI say neither private nor public",
-  "GridUnity: round: no equity round on its own pages; the federal grant of 18 October 2024 is an award, told as an event"
+  "GridUnity: status: gridunity.com (home, about, transmission, lab, resources to October 2026) and the portfolio pages of Clean Energy Ventures, Constellation and Edison International do not say how it is held",
+  "GridUnity: round: the second reader marked what was found wrong: The October 2024 release does give $49.5 million, but the company's own later pages put the Department of Energy grant at $45 million: the release of October 13, 2026 says 'a $45 million matching grant from the U.S. Department of Energy' and its About page today says '$45 million matching DOE funding and GRIP award recognition'."
  ]
 }
