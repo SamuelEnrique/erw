@@ -31,7 +31,7 @@ or four editor's passes have been made on the report. Versions are `docs/state/c
 |---|---|---|---|---|---|---|
 | EV fast charging | written: 7, 7 | edited 22:06 (`ev_agent2.md`); two readers running since 22:07 | | | | `ev_agent2.md`, readers' copy `blind/ev_p1.md` |
 | Geothermal | written: 7, 7 | edited 22:01 (`geo_agent2.md`); two readers running since 22:02 | | | | `geo_agent2.md`, readers' copy `blind/geo_p1.md` |
-| Home solar | written: 8, 7; pass 1: 7, 7 | (made before) | editor running since 21:24 | | | `homesolar_agent3.md` being written |
+| Home solar | written: 8, 7; pass 1: 7, 7 | (made before) | edited 22:07 (`homesolar_agent3.md`); two readers running since 22:08 | | | `homesolar_agent3.md`, readers' copy `blind/homesolar_p2.md` |
 | Wood pellets | written: 8, 7; pass 1: 7, 7; pass 2: 7, 7 | (made before) | (made before) | editor running since 21:31 | | `pellets_agent4.md` being written |
 | Renewable diesel | written: 8, 7.5; pass 1: 8, 7; pass 2: 7.5, 7 | (made before) | (made before) | editor running since 21:31 | | `biodiesel_agent4.md` being written |
 
@@ -115,3 +115,4 @@ Part F: `docs/reviews/review-2026-12-22-thesis-offer.md`, not yet written. Its t
 | 21:49 | 36073 | Part F. The trial of the offer begun: a writer given only a niche's name (small modular reactors in the US), web search and the ERW tables, no store. Part E: five editors at work |
 | 22:02 | 36074 | Part E. Geothermal's first editor's pass done (163,364 tokens, 37 minutes, 17 searches); two fresh readers started on it |
 | 22:07 | 36075 | Part E. EV fast charging's first editor's pass done (344,524 tokens, 42 minutes, 35 searches); two fresh readers started on it. Three local commits were made again as one at 22:04: two had taken in editors' half-written files (nothing of it was pushed); files are added by name from here |
+| 22:08 | 36076 | Part E. Home solar's second editor's pass done (138,244 tokens, 42 minutes, 29 searches); two fresh readers started on it. Six readers now reading: geothermal, EV fast charging and home solar |
