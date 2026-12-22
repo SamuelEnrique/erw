@@ -1368,22 +1368,6 @@
    }
   },
   {
-   "name": "idx",
-   "figure": "1.33",
-   "what": "The old yearly addition to the pipeline ceiling less the new, percentage points",
-   "how": "a+b",
-   "in": {
-    "a": [
-     0.78,
-     "S71"
-    ],
-    "b": [
-     0.55,
-     "S71"
-    ]
-   }
-  },
-  {
    "name": "tva0",
    "figure": "142.0",
    "what": "Transfers into crude supply and EIA's balancing item, Jan to Sep 2025, million barrels",

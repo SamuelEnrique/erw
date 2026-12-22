@@ -4756,6 +4756,24 @@
    }
   },
   {
+   "name": "noload",
+   "figure": "81",
+   "what": "The same without Voltus",
+   "how": "100*(a-b)/(c-b)",
+   "in": {
+    "a": [
+     "loads"
+    ],
+    "b": [
+     225,
+     "S167"
+    ],
+    "c": [
+     "rounds"
+    ]
+   }
+  },
+  {
    "name": "allow",
    "figure": "200",
    "what": "USD per kW: the higher Texas allowance over a plant of 100 MW",

@@ -64,7 +64,7 @@ The prices below fall on different days, so they are laid side by side and not a
 
 **On land the cost is small.** From Crane to a ship's side at Ingleside, the pipeline and the port's own charge come to between USD 1.51 [a] and USD 2.89 [a] a barrel, before what the terminal asks.
 
-**In October the exported barrel sat between the two prices.** It was worth USD 8.05 [a] more at the port than WTI at Cushing and USD 13.81 [a] less than Brent, all grades together and before the sea freight. To China that USD 13.81 did not reach: Kpler's rates for the largest ships in the Atlantic peaked at USD 40 in the middle of the month [S29]. In December, at USD 15.33, Kpler still called Atlantic crude too dear for Asian refiners [S6].
+**In October the exported barrel sat between the two prices.** It was worth USD 8.05 [a] more at the port than WTI at Cushing and USD 13.81 [a] less than Brent, before the sea freight. To China that USD 13.81 did not reach: Kpler's rates for the largest ships in the Atlantic peaked at USD 40 in the middle of the month [S29]. In December, at USD 15.33, Kpler still called Atlantic crude too dear for Asian refiners [S6].
 
 **For Europe, the sum turns with the day.** On 8 December US crude delivered to Rotterdam traded near USD 7.50 over Dated [S6]. The table holds that premium and the week's freight of USD 19.81 still, takes EIA's Brent spot price for Dated, and lets only the two spot prices move [T6]. It starts at Cushing, for want of a daily price at the coast.
 
@@ -335,7 +335,7 @@ The rise of 103.2 million barrels [a] is less than half of what is owed. It is a
 
 ### How much rival oil is back
 
-Two sources read the autumn differently. EIA put Middle East crude production shut in at 3.2 million barrels a day in November, up from 1.8 million in October and below May's 10.9 million, and expected about as much in December [S9]. Kpler wrote on 11 December that supply from the Middle East outside Iran had stayed close to its level before the war [S140]. The flow through the Strait of Hormuz moves by the week: Kpler counted about 10.3 million barrels a day in early December [S6] and 7.5 million in the week to 12 December, against 13.5 million before the war [S7].
+Two sources read the autumn differently. EIA put Middle East crude production shut in at 3.2 million barrels a day in November, up from 1.8 million in October and below May's 10.9 million [S9]. Kpler wrote on 11 December that supply from the Middle East outside Iran had stayed close to its level before the war [S140]. The flow through the Strait of Hormuz moves by the week: Kpler counted about 10.3 million barrels a day in early December [S6] and 7.5 million in the week to 12 December, against 13.5 million before the war [S7].
 
 Both expect a surplus in 2027. EIA has world stocks growing by 3.4 million barrels a day in the first half [S9]. Kpler puts the year's surplus of crude at 2.13 million a day, down from the 3.33 million it gave a month before [S155]. If they are right, the buyers who turned to US barrels get their old supply back just before the reserve starts to refill.
 
@@ -390,7 +390,7 @@ Status is as each cited page gives it. "Listed" means the company's shares or un
 
 ### Trade, prices, data and tools
 
-| Company | Status | What it has, and its latest money |
+| Company | Status | What it has, and its last funding |
 |---|---|---|
 | Trafigura | Private, owned by employees [S111] | A major share of the barrels released from the reserve, close to USD 3.5 billion of transactions on its balance sheet on 30 September [S10] |
 | S&P Global | Listed [S153] | Through Platts, Dated Brent, the price that around two-thirds of the world's oil trade refers to; it counts WTI Midland since 2023 [S152] |
@@ -399,7 +399,7 @@ Status is as each cited page gives it. "Listed" means the company's shares or un
 | Vortexa | Private | Ship and cargo data; USD 50 million of debt from Oxford Finance, April 2026 [S77]; Series C of USD 34 million, January 2024 [S114] |
 | Voyager Portal | Private | Voyage and demurrage software; funding of July 2025, no sum on the company's own page [S115] |
 | Applied Impact Robotics | Private | A robot that inspects crude tanks in use, still in field trials; Series A of USD 5 million, December 2026 [S18] |
-| Square Robot | Private | Robots that inspect tanks in use; Series B with Marathon Petroleum in it, 15 December 2025, a week before the twelve months of this report. No sum on the company's own page [S129] |
+| Square Robot | Private | Robots that inspect tanks in use; Series B with Marathon Petroleum in it, 15 December 2025. No sum on the company's own page [S129] |
 | CruxOCM | Private | Pump-control software for liquid pipelines [S130]; Series A of USD 17 million, August 2024 [S131] |
 
 Privately held, and raised from outside investors in the twelve months: Kpler (shares sold to Sixth Street, so the page does not show how much, if any, reached the company), Vortexa (debt) and Applied Impact Robotics (Series A).
@@ -444,8 +444,6 @@ Privately held, and raised from outside investors in the twelve months: Kpler (s
 | 6 November 2026 | US port fees on Chinese ships | Suspends the action again, so that no ship owes them when it calls to load [S28] | Through 9 January 2027 |
 | 4 February 2025 | China's extra tariff of 10% on US crude | Runs from 10 February 2025 [S97] | A second order, on US goods in general, keeps another 10% and holds back 24% for now [S98]; see section 10 |
 
-The pipeline ceiling now moves 1.33 points a year [a] less than under the old index.
-
 ## 9. The last twelve months, in order of weight
 
 1. **28 February to 2 March 2026.** War began in the Middle East and Iran closed the Strait of Hormuz. Brent went from USD 71 on 27 February to 104 on 9 March [S85], and tanker rates from the US Gulf to records [S80].
@@ -456,7 +454,7 @@ The pipeline ceiling now moves 1.33 points a year [a] less than under the old in
 6. **January to September.** Imports from Venezuela went from 200 thousand barrels a day in January to 701 thousand in July and 683 thousand in September [S156].
 7. **12 August to 18 December.** Texas GulfLink lost its approval in court [S54]; its area was opened to rivals [S1].
 8. **11 December.** Enterprise's SPOT gave up its federal license, unbuilt [S5].
-9. **16 July to 8 December.** Blue Marlin had its final environmental statement [S55] and draft air permits [S145]; for its license see section 5.
+9. **16 July to 8 December.** Blue Marlin had its final environmental statement [S55] and draft air permits [S145]; see section 5.
 10. **February to November.** Private buyers gathered very large carriers, by DHT's account [S160] [S27].
 11. **17 April to 20 October.** Japan's state bank lent, and twice raised, money for Texas GulfLink [S44] [S43].
 12. **17 June.** The United States and Iran signed a memorandum to reopen the strait [S59]. It broke down [S10].

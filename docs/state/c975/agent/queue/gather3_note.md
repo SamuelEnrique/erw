@@ -26,7 +26,7 @@ Until he says whether dollar sums of single PJM projects may stand, version 3 ca
 
 ## The year to date, for the writer to work out as [a]
 
-Eleven periods from 27 June to 27 November: 14.09, 16.54, 4.36, 55.5, about 5, 5.99, 30.30, 8.00, 35.8, 15.5 and 7.1 GW. That is about 198 GW in 22 weeks, or about 206 if early October is 16 GW as the next issue has it. With 245 GW in the first half it makes about 443 to 451 GW to late November. All of 2025 was 733 GW, and its December alone passed 100 GW, so the like stretch of 2025 was under 633 GW. Pace: about 9 GW a week since June, against 9.4 in the first half and 17.3 in the second half of 2025. Cautions: the first period overlaps June by four days; late records move between issues; the newsletter's sum is not GridTracker's own half-year count. Reader B's 12.4 GW a week comes from six of the eleven periods, the larger ones among them.
+Eleven periods from 27 June to 27 November: 14.09, 16.54, 4.36, 55.5, about 5, 5.99, 30.30, 8.00, 35.8, 15.5 and 7.1 GW. That is about 198 GW in 22 weeks, or about 206 if early October is 16 GW as the next issue has it. With 245 GW in the first half it makes about 443 to 451 GW to late November. All of 2025 was 733 GW, and its December alone passed 100 GW, so the like stretch of 2025 was under 633 GW. Pace: about 9 GW a week since June, against 9.4 in the first half and 17.3 in the second half of 2025. Cautions: the first period overlaps June by four days; late records move between issues; the newsletter's sum is not GridTracker's own half-year count. Reader B's 12.4 GW a week comes from six of the eleven periods, the three largest among them. For late August an earlier issue has 2.11 GW in 11 projects, not 5.
 
 ## Found by my own reading, named by no reader
 
@@ -34,12 +34,12 @@ Eleven periods from 27 June to 27 November: 14.09, 16.54, 4.36, 55.5, about 5, 5
 - California's active queue fell from about 190 to about 105 GW in a year, the steepest of any market (e3).
 - Interior's settlements with RWE, for three leases and some USD 1.23 billion [a], and with Invenergy (e13, e14). RWE is also a developer in our cases.
 - Surplus connection as a way round the queue: 17 of 72 new requests in one period (e4). It answers reader A's "what a developer can do instead of leaving".
-- FERC's two waivers of 22 January 2026 (e18, e19).
+- The two waivers (e18, e19); reader B asked whether any existed and could not look.
 
 ## What only the press tells
 
 - NV Energy asked to let projects leave without penalty and FERC refused, autumn 2025: https://www.utilitydive.com/news/ferc-nv-energy-interconnection-queue/803353/ (403 to the reader; seen in a search result only).
-- The price of Enverus: over USD 6 billion by Bloomberg, August 2025. No notice of the closing was found.
+- The price of Enverus: over USD 6 billion by Bloomberg, August 2025 (seen in a search result only). No notice of the closing was found.
 
 ## What no page gives
 
