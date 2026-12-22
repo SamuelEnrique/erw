@@ -205,8 +205,8 @@ fuels, and Arizona's vote on its largest utility's rates. One round had: Heimdal
    our reader. On 18 November Fervo said it had signed for 105 MW more transmission, 505 MW in all, from 2028, subject to approvals. The report leaves it out,
    and leaves out the older line it overtakes. I suggest: yes, when two copies agree, marked "copy of the release".
 
-   The same holds for crude exports: only the press gives the day (5 November) and the cost (USD 1 billion) of Blue Marlin's license, the one offshore
-   port approved this year. Its government page and its owner's site refuse our reader. Both readers of version 3 put this first.
+   The same holds for crude exports: only the press gives the day (5 November) and the cost (USD 1 billion) of Blue Marlin's license, for an
+   offshore port. Its government page and its owner's site refuse our reader. Both readers of version 3 put this first.
    And for coal: only the press reports that a court approved the sale of the Pleasants plant in November. The reports give such a turn in one
    sentence, with the paper and the month, and no sum.
 
