@@ -1,0 +1,158 @@
+{
+ "by": "second reader, homesolar_v16",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "wrong",
+   "why": "The cited page is of 5 January 2022 and does not say what PosiGen is today; the court docket shows a Chapter 11 case filed 11/24/2025 with a 'Chapter 11 Post-Confirmation Report for Quarter Ended 6/30/2026 (Filed By Ephraim Diamond, as the Plan Administrator)', and posigen.com says its accounts 'will transition to either Renewbrook (serviced by Omnidian) or Sunstrong', so a plain 'Private, today' does not stand on this page."
+  },
+  "c4.owner": {
+   "mark": "wrong",
+   "why": "The seven names are on the page, but as the investors of 5 January 2022; the page is too old to say who holds PosiGen now, and the docket shows a confirmed Chapter 11 plan run by a Plan Administrator since; no page read says these investors still hold anything, so the claim needs its date."
+  },
+  "c4.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "wrong",
+   "why": "The Board's page does say 'now scheduled to sunset on January 1, 2027', but the state leaves out what became of the bill in the event: the Assembly Appropriations Committee's unofficial results of May 14, 2026 give 'Property Tax Exclusion AB 2389 Irwin Hold in committee' (https://apro.assembly.ca.gov/media/556), so the bill was stopped there and is not simply still open."
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

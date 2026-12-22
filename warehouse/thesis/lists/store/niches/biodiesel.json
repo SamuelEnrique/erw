@@ -1,0 +1,72 @@
+{
+ "key": "biodiesel",
+ "name": "Renewable diesel and biodiesel made in the US",
+ "names": [
+  "renewable diesel",
+  "biodiesel",
+  "biomass-based diesel",
+  "bio-based diesel",
+  "renewable diesel and biodiesel plants"
+ ],
+ "question": "Is enough renewable diesel and biodiesel being produced and credited to fill the biomass-based diesel volumes EPA set for 2026 and 2027?",
+ "built": "2026-12-21",
+ "own": [
+  {
+   "id": "erw:eia_biofuels_supply_monthly|eia_biofuels_supply:M_EPOORDO_YNP_NUS_MBBL|biofuels_plant_net_production",
+   "title": "Renewable diesel made at US biofuels plants in the month (EIA)",
+   "measure": "renewable diesel made in the US",
+   "what": "Net output of renewable diesel at US renewable fuels plants in the month, in thousand barrels, from January 2021. Imported fuel is not in it; fuel made here and later exported is. Renewable jet fuel is not in it. It is a volume of fuel in barrels, and cannot be set against EPA's volumes, which are in credits (RINs)."
+  },
+  {
+   "id": "erw:epa_rin_prices_weekly|epa_rin:d4|price_weekly_avg",
+   "title": "Average price of a biomass-based diesel (D4) credit, by week (EPA)",
+   "measure": "what a D4 credit sells for",
+   "what": "The average price, in USD per credit (RIN), of the D4 credits whose sale was reported to EPA in the week, weighted by volume. A maker earns more than one credit on each gallon, so the price is a large part of what it earns. EPA leaves out trades it reads as reporting errors, and dates a sale by the day the credit changed hands."
+  },
+  {
+   "id": "erw:eia_biofuels_supply_monthly|eia_biofuels_supply:M_EPOORDB_YNP_NUS_MBBL|biofuels_plant_net_production",
+   "title": "Biodiesel made at US biofuels plants in the month (EIA)",
+   "measure": "biodiesel made in the US",
+   "what": "Net output of biodiesel at US renewable fuels plants in the month, in thousand barrels, from January 2011. Imported fuel is not in it; fuel made here and later exported is. It is a volume of fuel in barrels, and cannot be set against EPA's volumes, which are in credits (RINs)."
+  },
+  {
+   "id": "erw:epa_rfs_rins_monthly|epa_rfs:d4|rins_generated",
+   "title": "Biomass-based diesel (D4) credits generated under the Renewable Fuel Standard in the month, imports included (EPA)",
+   "measure": "biomass-based diesel credited under the Renewable Fuel Standard",
+   "what": "The D4 credits (RINs) generated in the month for biomass-based diesel, the unit in which EPA sets the biomass-based diesel volume. Nearly all of it is renewable diesel and biodiesel; renewable jet fuel made in the same way is in it too. Fuel made abroad and imported with credits is counted beside fuel made in the United States."
+  },
+  {
+   "id": "erw:eia_retail_fuel_prices|eia:EMD_EPD2D_PTE_NUS_DPG|retail_price",
+   "title": "US retail price of highway diesel, weekly (EIA)",
+   "measure": "the pump price of diesel, the fuel renewable diesel and biodiesel replace",
+   "what": "The average price at US pumps of ultra low sulfur highway diesel, taxes included, in USD per gallon, by week. Renewable diesel and biodiesel are sold as diesel, so this price is the larger part of what their makers earn beside the credits. It is a pump price: a maker is paid the wholesale price, which is lower."
+  }
+ ],
+ "near": [
+  {
+   "id": "erw:carb_lcfs_credit_prices|carb:lcfs_credit|credit_price_weekly_avg",
+   "measure": "The price of a California Low Carbon Fuel Standard credit, one metric ton of CO2 equivalent: part of what a gallon of renewable diesel sold in California earns, but set by every fuel in the programme.",
+   "what": "The price of a California Low Carbon Fuel Standard credit, one metric ton of CO2 equivalent: part of what a gallon of renewable diesel sold in California earns, but set by every fuel in the programme."
+  },
+  {
+   "id": "erw:epa_rfs_fuel_annual|epa_rfs:d4:141|batch_volume",
+   "measure": "Renewable jet fuel credited as biomass-based diesel: it competes for the same fats, oils and plants.",
+   "what": "Renewable jet fuel credited as biomass-based diesel: it competes for the same fats, oils and plants."
+  },
+  {
+   "id": "erw:epa_rfs_fuel_annual|epa_rfs:d4:40|batch_volume",
+   "measure": "renewable diesel volume credited",
+   "what": "Gallons of non-ester renewable diesel for which D4 (biomass-based diesel) credits were generated in the credit year at the equivalence value of 1.7 credits a gallon. It is at least two thirds of the renewable diesel with D4 credits in every year from 2010 to 2025, and all of it only in 2016 to 2018. What EPA reports at lower values in the other years is left out: at 1.6 credits a gallon, under 60 million gallons a year up to 2022, then 555 million gallons in 2023, 525 million in 2024 and 233 million in 2025, and at 1.5, under 1 million gallons a year, in 2011 to 2014 only. EPA's records begin on 1 July 2010, so 2010 is half a year; the credit year still running is not drawn. Imports with credits are counted."
+  },
+  {
+   "id": "erw:epa_rfs_fuel_annual|epa_rfs:d4:20|batch_volume",
+   "measure": "biodiesel volume credited",
+   "what": "Gallons of biodiesel for which D4 credits were generated in the credit year. The latest year is partial, through the last month EPA had published when it was read. Imports with credits are counted."
+  },
+  {
+   "id": "erw:epa_rfs_rins_monthly|epa_rfs:d4|batch_volume",
+   "measure": "biomass-based diesel credited under the Renewable Fuel Standard",
+   "what": "The gallons of fuel behind the month's D4 credits: renewable diesel, biodiesel and a smaller amount of renewable jet fuel, imports with credits included."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "key": "tc",
+ "niche": "Time to connect new power plants to the grid",
+ "geography": "United States",
+ "by": "session, from the second reader's own words",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "GridUnity",
+   "round": {
+    "date": "2024-10-18",
+    "kind": "federal grant award, to be matched in equal share by the company, as announced; its later pages give a somewhat lower sum",
+    "amount": "USD 49.5 million",
+    "investors": "U.S. Department of Energy",
+    "url": "https://www.gridunity.com/resources/gridunitys-digital-project-awarded-49-5-million-in-federal-funding-to-accelerate-grid-interconnection",
+    "said": "October 18, 2024 ... project has been selected for the second round of funding through the U.S. Department of Energy's Grid Resilience and Innovation Partnerships (GRIP) Program. ... The DIGITAL project has been awarded $49.5 million in federal funding, with an equal recipient cost share commitment, for a total project investment of $99 million.",
+    "publisher": "GridUnity"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "role": "not looked at again in this fill: the store's cell stands"
+   }
+  }
+ ],
+ "events": [],
+ "permission": [],
+ "not_found": [
+  "GridUnity's owners and whether it is private.",
+  "The terms on which Grid Strategies joined Enverus."
+ ],
+ "press_only": [],
+ "plants": []
+}

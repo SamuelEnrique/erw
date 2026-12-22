@@ -1,0 +1,19 @@
+{
+ "key": "uranium",
+ "niche": "Uranium and enrichment for US reactors",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.owner",
+   "claim": "Nusano: its named investors include The Wasatch Group, S32, Verily and the American Cancer Society's BrightEdge",
+   "url": "https://nusano.com/series-c/",
+   "said": "The round was led by The Wasatch Group, with additional participation by S32. Previous investors in Nusano include Verily and the American Cancer Society's BrightEdge."
+  },
+  {
+   "id": "c1.round",
+   "claim": "Nusano: its latest funding round is Series C, as funding commitments, over USD 115 million, 2024-10-01, from The Wasatch Group (lead) and S32",
+   "url": "https://nusano.com/series-c/",
+   "said": "Oct. 1, 2024 ... today announced a Series C financing round with funding commitments of over $115 million in total proceeds. ... The round was led by The Wasatch Group, with additional participation by S32."
+  }
+ ]
+}

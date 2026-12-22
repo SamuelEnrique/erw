@@ -1,0 +1,43 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-07-14: Withdrawals from US interconnection queues slowed to 245 GW in 1,319 projects in the first half of 2026, from 283 GW a year before, GridTracker reported, and part of it was housekeeping. PJM closed its old queue, and the projects left in it were withdrawn after it made them apply again for Cycle 1, its first reformed cycle. In SPP the cause was the study: projects left once they saw their results. New requests added 224 GW. The projects that left had spent a median of 21 months in the queue, against 35 months for those that left in 2025.",
+   "url": "https://newsletter.interconnection.fyi/p/queues-are-healing-whats-happened",
+   "said": "Jul 14, 2026 ... Withdrawals slowed to 245 GW across 1,319 projects. New applications nearly matched the withdrawn volume, adding 224 GW. ... Most of that May wave was administrative. PJM accounted for 43.1 GW of it, and every one of those 353 projects came from the RTO's legacy serial queue ... PJM required all of them to reapply as new projects for Cycle 1 ... Whatever did not transition was withdrawn. ... SPP's DISIS-2024-001 study cluster reached its Phase 1 decision point, and 126 projects totaling 28.5 GW dropped once they saw their study results. ... 283 GW exited in the first six months ... a median of 21 months in the queue, down from 35 months for 2025's withdrawals"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Withdrawals from US interconnection queues slowed to 245 GW in 1,319 projects in the first half of 2026, from 283 GW a year before, GridTracker reported, and part of it was housekeeping. PJM closed its old queue, and the projects left in it were withdrawn after it made them apply again for Cycle 1, its first reformed cycle. In SPP the cause was the study: projects left once they saw their results. New requests added 224 GW. The projects that left had spent a median of 21 months in the queue, against 35 months for those that left in 2025.\" was followed on 2026-11-05: Withdrawals went on in the second half of the year. In the last two weeks of October 2026 GridTracker counted 35.8 GW in 204 projects. MISO accounted for most of it, after a study had set each project's share of grid upgrade costs.",
+   "url": "https://newsletter.interconnection.fyi/p/queue-update-25-gw-withdraws-from",
+   "said": "Nov 05, 2026 ... Withdrawals: 35.8 GW (204 projects) MISO: 31.2 GW across 167 projects. 166 are DPP-2022 requests ... About 30 GW entered the queues and about 36 GW withdrew between October 17 and 30 ... after Phase 2 study results had assigned each project its share of network upgrade costs."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-08-27: GridTracker counted 55.5 GW of withdrawals in 179 projects over the two weeks to 21 August 2026, its second largest two-week total of the year to then. The Bonneville Power Administration's queue lost 24.7 GW in 58 projects and that of the Los Angeles Department of Water and Power 14.8 GW in 27. Of all 27 Los Angeles projects the utility itself, not the developer, withdrew 12, which usually means that a project missed a requirement. Part of the count is late record keeping: 24 of the 27 left between February and June.",
+   "url": "https://newsletter.interconnection.fyi/p/big-withdrawals-in-wecc-batch-zero",
+   "said": "Aug 27, 2026 ... Withdrawals: 55.5 GW (179 projects) ... Bonneville Power Administration (BPA) alone saw 24.7 GW of withdrawals across 58 projects. LADWP: 14.8 GW across 27 projects. ... the second largest two-week total we've seen so far in 2026. ... only three of its 27 withdrawals this period include withdrawal dates between August 8th and 21st. The remaining 24 range from February 25th through June 26th, which suggests this is a larger queue data update ... 12 were withdrawn by the transmission provider. Transmission provider-initiated withdrawals usually indicate a project didn't meet queue process milestones or requirements"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"GridTracker counted 55.5 GW of withdrawals in 179 projects over the two weeks to 21 August 2026, its second largest two-week total of the year to then. The Bonneville Power Administration's queue lost 24.7 GW in 58 projects and that of the Los Angeles Department of Water and Power 14.8 GW in 27. Of all 27 Los Angeles projects the utility itself, not the developer, withdrew 12, which usually means that a project missed a requirement. Part of the count is late record keeping: 24 of the 27 left between February and June.\" was followed on 2026-10-07: After two quieter periods of 5 to 6 GW each, about 30 GW left in the two weeks that GridTracker reported on 7 October 2026. PJM's queue accounted for most of it.",
+   "url": "https://newsletter.interconnection.fyi/p/queue-update",
+   "said": "Oct 07, 2026 ... This period saw the most withdrawals since mid-August. About 30 GW left the queues and about 17 GW entered ... The two prior periods each saw only between 5 and 6 GW of withdrawals. ... PJM accounts for about 21 GW of withdrawals"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-07-31: The US Court of Appeals for the District of Columbia Circuit ruled on 31 July 2026 that FERC acted lawfully in Order No. 2023, the rule that overhauled interconnection queues, and denied every petition against it. What stands is study in groups, substantial deposits, fines for leaving that rise at each stage, and late fees for grid operators that miss a study deadline. So does the last way out without a fine, for a developer whose assigned upgrade costs rise by 100 percent or more after the final cluster study.",
+   "url": "https://media.cadc.uscourts.gov/opinions/docs/2026/07/23-1282-2185998.pdf",
+   "said": "Decided July 31, 2026 ... moving from a serial, project-by- project model to clustered studies, requiring substantial deposits, imposing withdrawal fines, setting firm study deadlines, and backing those deadlines with automatic late fees. ... We conclude that FERC acted within its authority and reasonably explained its order. Accordingly, we deny the petitions. ... a tiered schedule of withdrawal fines that increase as a project advances ... withdraw without a fine between the final cluster study and the individual facilities study stages only if the customer's assigned network upgrade costs increase by 100 percent or more over earlier estimates"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"The US Court of Appeals for the District of Columbia Circuit ruled on 31 July 2026 that FERC acted lawfully in Order No. 2023, the rule that overhauled interconnection queues, and denied every petition against it. What stands is study in groups, substantial deposits, fines for leaving that rise at each stage, and late fees for grid operators that miss a study deadline. So does the last way out without a fine, for a developer whose assigned upgrade costs rise by 100 percent or more after the final cluster study.\" is done, and nothing later changed it: FERC narrowed the test for a fine in March 2024, in Order No. 2023-A: a project that leaves owes one only if its exit has a material impact on another request in the same cluster, the group studied together. No fine is owed either where the upgrade costs assigned to it rose 25% from one cluster study report to the next. Where a fine is owed, it is the greater of the project's study deposit or a sum that grows with the stage: 2 times its study costs in the cluster study, 5% of its grid upgrade costs in a restudy, 10% in the facilities study and 20% if its signed agreement ends before it operates.",
+   "url": "https://www.ferc.gov/sites/default/files/2024-03/RM22-14-001.pdf",
+   "said": "have increased 25% compared to the previous cluster study report ... will be calculated as the greater of the study deposit or: (1) two times the study cost if the interconnection customer withdraws during the cluster study ... (2) 5% of the interconnection customer's identified network upgrade costs if the interconnection customer withdraws during the cluster restudy ... (3) 10% of the interconnection ... (4) 20% of the interconnection ... we revise section 3.7.1 such that there will be no withdrawal penalty assessed if the withdrawal does not have a material impact on any interconnection request in the same cluster."
+  }
+ ]
+}

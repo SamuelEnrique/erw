@@ -1,0 +1,180 @@
+{
+ "key": "curt",
+ "niche": "Curtailed wind and solar power and where the surplus goes",
+ "geography": "California, United States",
+ "by": "mender tc curt",
+ "day": "2026-12-21",
+ "companies": [
+  {
+   "name": "Pacific Gas and Electric Company",
+   "role": {
+    "value": "California utility that has power purchase agreements with Avantus for 800 MW of solar and 3,200 MWh of storage, which Avantus is to deliver",
+    "url": "https://avantus.com/news",
+    "said": "Avantus to Deliver Reliable, Affordable Clean Power to PG&E in One of California’s Largest Clean Energy Deals ... Landmark power purchase agreements (PPAs) for 800 MW solar and 3,200 MWh storage to help meet California’s growing electricity demand",
+    "publisher": "Avantus",
+    "as_of": "2026-12-21"
+   },
+   "not_found": {
+    "status": "not mended here: the store's checked cell stands",
+    "owner": "not mended here: the store's checked cell stands",
+    "round": "not mended here: the store's checked cell stands"
+   }
+  },
+  {
+   "name": "Clean Power Alliance",
+   "status": {
+    "value": "Government",
+    "url": "https://cleanpoweralliance.org/about/",
+    "said": "Clean Power Alliance of Southern California was established in 2017 by Los Angeles County and the cities of Rolling Hills Estates and South Pasadena as a California Joint Powers Authority and an administrator of a Community Choice Aggregation (CCA) program. By early 2018, 31 communities across Los Angeles and Ventura Counties joined the new agency.",
+    "publisher": "Clean Power Alliance"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "government"
+   },
+   "not_found": {
+    "role": "not mended here: the store's checked cell stands"
+   }
+  },
+  {
+   "name": "MCE",
+   "role": {
+    "value": "Electricity provider to residents and businesses of Contra Costa, Marin, Napa and Solano counties; has a long-term offtake agreement for Arevon's 250 MW/1,000 MWh Cormorant battery in Daly City, whose construction began in March 2026 and which is due to operate in 2027",
+    "url": "https://arevonenergy.com/news/releases/arevon-begins-construction-on-600-million-cormorant-energy-storage-project-in-california/",
+    "said": "(March 24, 2026) - Arevon Energy, Inc., a leading American energy developer, owner, and operator, today announced the start of construction on its 250 megawatt (MW)/1,000 megawatt-hour (MWh) Cormorant Energy Storage Project in Daly City, California. Once operational in 2027 ... Arevon will own and operate Cormorant Energy Storage, which is under a long-term offtake agreement with MCE, an electricity provider that serves more than 1.8 million residents and businesses across Contra Costa, Marin, Napa, and Solano counties.",
+    "publisher": "Arevon Energy",
+    "as_of": "2026-03-24"
+   },
+   "status": {
+    "value": "Government",
+    "url": "https://mcecleanenergy.org/board-of-directors/",
+    "said": "As a local public agency, MCE is governed by a Board of Directors comprised of one elected Councilmember or Supervisor from each of our member communities.",
+    "publisher": "MCE"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "government"
+   }
+  },
+  {
+   "name": "Arevon Energy",
+   "role": {
+    "value": "Develops, owns and operates energy projects, more than 4 GW of them in operation in California; its Nighthawk battery there has begun operations and its 250 MW/1,000 MWh Cormorant battery in Daly City is under construction",
+    "url": "https://arevonenergy.com/news/releases/arevon-closes-566-million-in-financing-for-its-1000-megawatt-hour-cormorant-energy-storage-project-in-california/",
+    "said": "250 megawatt/1,000 megawatt-hour Cormorant Energy Storage Project, currently under construction in Daly City, California. ... Arevon is one of California’s leading energy developers, owners, and operators, with more than 4 gigawatts of energy projects in operation across the state, representing billions of dollars in capital investment. Recent milestones in California include the commencement of operations at its Nighthawk Energy Storage Project",
+    "publisher": "Arevon Energy",
+    "as_of": "2026-12-15"
+   },
+   "not_found": {
+    "owner": "only its 2022 report, posted in August 2023, names its owners (APG, CalSTRS and a subsidiary of ADIA); its present site (about, team, sustainability, partners) names none, its 2024 report is too large to read, its 2023 and 2025 reports were not at the addresses tried, and CalSTRS's site shuts us out",
+    "round": "its releases of 2026 tell of project loans and tax equity, not of a sale of its own shares; that no round applies needs its owners' page, which was not found",
+    "status": "not mended here: the store's checked cell stands"
+   }
+  },
+  {
+   "name": "Google",
+   "role": {
+    "value": "Announced in June 2026, with Intersect, the construction of a Texas data center beside its own power, more than a gigawatt of wind, solar and battery storage with some gas on site, in Gray and Roberts Counties",
+    "url": "https://www.intersect.com/news/google-and-intersect-deepen-texas-roots-with-new-data-center-and-energy-investments-in-gray-and-roberts-counties",
+    "said": "June 4, 2026-Google and Intersect today announced construction of the Meitner Energy Center, which includes a new data center to be built directly alongside new energy generation in Gray and Roberts Counties, Texas. ... the project includes a data center co-located with more than a gigawatt of wind, solar, and battery storage systems. ... with a minority share of the site’s demand met by firming on-site gas",
+    "publisher": "Intersect (release with Google)",
+    "as_of": "2026-06-04"
+   },
+   "not_found": {
+    "status": "not mended here: the store's checked cell stands",
+    "owner": "not mended here: the store's checked cell stands",
+    "round": "not mended here: the store's checked cell stands"
+   }
+  },
+  {
+   "name": "Black Hills Corp.",
+   "not_found": {
+    "role": "the same company as the store's row Bright Horizon Energy Corporation: it took that name on closing its merger with NorthWestern in November 2026, so this row is a duplicate",
+    "status": "the same company as the store's row Bright Horizon Energy Corporation: it took that name on closing its merger with NorthWestern in November 2026, so this row is a duplicate",
+    "owner": "the same company as the store's row Bright Horizon Energy Corporation: it took that name on closing its merger with NorthWestern in November 2026, so this row is a duplicate",
+    "round": "the same company as the store's row Bright Horizon Energy Corporation: it took that name on closing its merger with NorthWestern in November 2026, so this row is a duplicate"
+   }
+  },
+  {
+   "name": "Bright Horizon Energy Corporation (formerly Black Hills Corporation; EDGAR CIK 1130464)",
+   "role": {
+    "value": "Two of the group's electric utilities, Black Hills Power and Cheyenne Light, Fuel and Power (both doing business as Black Hills Energy), entered CAISO's Western Energy Imbalance Market on 6 May 2026, when the group was still named Black Hills Corporation",
+    "url": "https://www.caiso.com/about/news/news-releases/black-hills-corp-s-south-dakota-and-wyoming-electric-utility-subsidiaries-join-western-energy-imbalance-market",
+    "said": "Two electric utility subsidiaries of Black Hills Corporation, a utility based in Rapid City, South Dakota ... are now participating in the Western Energy Imbalance Market (WEIM). Black Hills Power Inc. and Cheyenne Light, Fuel and Power Company, which both do business as Black Hills Energy, entered the WEIM market on May 6.",
+    "publisher": "California ISO",
+    "as_of": "2026-05-06"
+   },
+   "not_found": {
+    "status": "not mended here: the store's checked cell stands",
+    "owner": "not mended here: the store's checked cell stands",
+    "round": "not mended here: the store's checked cell stands"
+   }
+  },
+  {
+   "name": "Everyday Electric",
+   "role": {
+    "value": "Runs a platform, once named Renew Home, that shifts when home devices use energy, starting with smart thermostats, to times when it is more affordable or cleaner or when the grid is less stressed",
+    "url": "https://www.renewhome.com/",
+    "said": "Renew Home is now Everyday Electric ... Renew Home embeds energy-smart features into home device experiences, starting with smart thermostats. ... Our platform intelligently adjusts how devices use energy. Shifting to when it's more affordable, cleaner, or when the grid is less stressed.",
+    "publisher": "Everyday Electric (its site under its former name, Renew Home)",
+    "as_of": "2026-12-21"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://sidewalkinfra.com/about",
+    "said": "Through our current operating businesses, Everyday Electric and Verrus, SIP is reshaping energy and digital systems ... Launched as an independent infrastructure developer in 2019, SIP works closely with our technology partners at Google and our leading global institutional investors, the StepStone Group and the Ontario Teachers' Pension Plan",
+    "publisher": "Sidewalk Infrastructure Partners"
+   },
+   "owner": {
+    "value": "Sidewalk Infrastructure Partners (SIP), which built it and counts it among its companies",
+    "url": "https://sidewalkinfra.com/companies",
+    "said": "Our companies ... Since our inception, SIP has built businesses at the intersection of technology and infrastructure ... Today, we operate two such businesses, Everyday Electric and Verrus",
+    "publisher": "Sidewalk Infrastructure Partners",
+    "as": "owner"
+   },
+   "round": {
+    "date": "2024-05-09",
+    "kind": "Investment by its majority owner, told at the company's launch as Renew Home",
+    "amount": "USD 100 million",
+    "url": "https://www.renewhome.com/press/press-release/googles-nest-renew-and-ohmconnect-combine-to-form-renew-home-the-nations-largest-residential-virtual-power-plant",
+    "said": "May 9, 2024 ... Backed by a $100M investment from majority owner Sidewalk Infrastructure Partners (SIP), Renew Home will transform residential energy",
+    "publisher": "Renew Home (now Everyday Electric)",
+    "investors": "Sidewalk Infrastructure Partners"
+   },
+   "was": "Renew Home"
+  },
+  {
+   "name": "Tyba",
+   "role": {
+    "value": "Software that forecasts power prices and plans the bidding and dispatch of batteries, some of them beside solar or wind plants, in California's and Texas's markets among others; it counts more than 6 GWh of assets under management",
+    "url": "https://www.tyba.ai/",
+    "said": "all-in-one bidding, dispatch, and optimization platform. ... 6GWh+ Assets under management Operations supported across markets ... AI-powered price forecasts (complete with confidence intervals) for every product in the day-ahead and real-time markets to inform optimal bidding and dispatch. ... Tyba helped a leading IPP improve performance in the CAISO market and produce top revenue for their co-located PV+S facility from day one. ... In H1 2026, Tyba operated energy storage assets ranked in the top 5% of all ERCOT batteries. ... co-located wind+storage project",
+    "publisher": "Tyba",
+    "as_of": "2026-12-21"
+   },
+   "not_found": {
+    "status": "not mended here: the store's checked cell stands",
+    "owner": "not mended here: the store's checked cell stands",
+    "round": "not mended here: the store's checked cell stands"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [],
+ "permission": [
+  {
+   "url": "https://www.calstrs.com/calstrs-and-arevon",
+   "why": "robots.txt shuts claudebot out by name: CalSTRS on Arevon"
+  },
+  {
+   "url": "https://www.blackhillscorp.com/",
+   "why": "robots.txt cannot be read (HTTP 403)"
+  }
+ ]
+}

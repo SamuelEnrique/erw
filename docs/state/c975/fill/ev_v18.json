@@ -1,0 +1,36 @@
+{
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "by": "session, from the second reader's own words",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "EVCS",
+   "round": {
+    "date": "2022-07-06",
+    "kind": "Series A with a debt facility, the last round found on its own pages",
+    "amount": "USD 18.8 million of equity and a USD 50 million debt facility",
+    "investors": "Abdo Partners, Spring Lane Capital and the Copulos Group (co-leads); the debt from Spring Lane Capital",
+    "url": "https://www.prnewswire.com/news-releases/evcs-raises-68-8-million-to-accelerate-expansion-of-west-coast-ev-fast-charging-network-301581099.html",
+    "said": "LOS ANGELES, July 6, 2022 /PRNewswire/ -- EVCS, one of the largest electric vehicle (EV) fast-charging network operators on the West Coast, today announced the completion of a $68.8 million funding raise, comprised of a $50 million debt facility from Spring Lane Capital, and a Series A equity investment of $18.8 million co-led by Abdo Partners, Spring Lane Capital and the Copulos Group",
+    "publisher": "EVCS"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "role": "not looked at again in this fill: the store's cell stands"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [],
+ "not_found": [
+  "Why the Department of Energy's table gave 77,269 fast charging ports at the end of September 2026 and the Transportation Energy Institute 80,547 for the same quarter: neither says how the two counts differ",
+  "Who lends in WattUp USA's facility of March 2026: only its own pages tell of the facility, and they name Founders First Advisory as arranger and no lender; the adviser's own site gave no text to read",
+  "A round of equity in EVCS after July 2022: its releases list one award of public funding, in March 2024, and no round",
+  "General Motors' own words on IONNA: its annual report for 2025 and its quarterly report for September 2026 do not name it"
+ ],
+ "permission": [],
+ "press_only": []
+}

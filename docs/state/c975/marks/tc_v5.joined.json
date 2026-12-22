@@ -1,0 +1,278 @@
+{
+ "by": "second reader, tc_v5",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "wrong",
+   "why": "The page does not say that GridCARE does not serve power plants: it says the platform serves AI factories, utilities, and energy providers bringing new power online, so \"datacenters, not power plants\" says more than the page and leaves the utilities out."
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.round": {
+   "mark": "right",
+   "why": "The page's headline names John Doerr as a co-lead; its text, Latitude Media and SiliconANGLE name Sutter Hill Ventures alone as the lead."
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "wrong",
+   "why": "A later page changes it: the company's own release of 13 October 2026, the page of e1, gives the federal grant as a USD 45 million matching grant beside USD 100 million of its own investment, not the USD 49.5 million and USD 99 million in all of October 2024."
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "wrong",
+   "why": "The report says that several factors \"may have contributed\", not that they are likely reasons, and does not name PJM's pause among them: for PJM it gives withdrawals above new requests, and the pause (from 2022, so before the 2023 peak) is only a note on a map on another slide."
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": "The table of samples bears the counts out (139 of 296 from the Southwest Power Pool in 2025); that the fall rests on it is the writer's reading, the report only gives the table for context."
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": "The report gives 73% twice, and 76% in a note to its conclusions."
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": "The agreement also lets the loan pay for a project the Department has approved as preliminarily eligible, of which it lists none; later filings to 21 December 2026 give no newer state."
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": "The schedule assumes that contested cases are settled by 31 March 2027."
+  },
+  "e20": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e25": {
+   "mark": "right",
+   "why": "The cited page says ERCOT intends to pause and gives no day; ERCOT's report of 10 December 2026 (the page of e25.state) dates the pause to 3 August 2026."
+  },
+  "e25.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26.state": {
+   "mark": "right",
+   "why": "The filing is dated 16 December 2026, for the Commission's meeting of 17 December 2026."
+  },
+  "e27": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e28": {
+   "mark": "right",
+   "why": ""
+  },
+  "e28.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e30": {
+   "mark": "right",
+   "why": ""
+  },
+  "e30.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e31": {
+   "mark": "right",
+   "why": ""
+  },
+  "e31.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

@@ -1,0 +1,306 @@
+{
+ "by": "second reader, curt v2",
+ "day": "2026-12-21",
+ "marks": {
+  "c1.role": {
+   "mark": "wrong",
+   "why": "The cited Pratt page gives the 5 GWh Big Stone City system and the 5.8 GWh Pratt project for 2027, but does not say that Big Stone is at an ethanol plant, that it gives steam, or that it was Antora's first large system; the steam and the ethanol plant are on antora.com/insights/bsesp-first-grant (17 November 2026), so cite that page and drop 'first'."
+  },
+  "c2.role": {
+   "mark": "wrong",
+   "why": "The page gives about 206 MW as the whole company's capacity, not that of data centers beside Texas wind farms: Soluna's own list (solunacomputing.com/data-centers/) counts in it Project Sophie, 25 MW in Kentucky powered by the grid; the Texas wind sites are 98 MW (Dorothy 1 and 2) and 83 MW (Kati 1), 181 MW."
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "wrong",
+   "why": "The cell names a merger and says nothing of what the company does with curtailed wind or solar power, and the page (an 8-K on the merger) says nothing of it either."
+  },
+  "c6.role": {
+   "mark": "wrong",
+   "why": "The page calls Intersect 'a developer of renewable energy' and says the purchase speeds data center capacity; it does not say that Intersect builds power beside data centers (its own site, intersect.com, speaks of co-location, so cite that for the words). The USD 5.9 billion and 10 March 2026 are right."
+  },
+  "c7.round": {
+   "mark": "wrong",
+   "why": "The amount is disclosed: Exhibit 3.1 of the same filing (exhibit31.htm, section 1.6.178) sets the Series A Unit Purchase Price at one dollar a unit, so the 325,000,000 units are USD 325 million; investors, day and class are right, and no later round was seen."
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "wrong",
+   "why": "The cited page is of 17 September 2026 and says only that Portland General Electric is 'on track to begin' on 1 October 2026, so it cannot show that it joined, and the state's day comes before the event it tells; the ISO's release of 1 October 2026 (extended-day-ahead-market-expanded-to-include-portland-general-electric) holds the whole sentence, with the 2027 and 2028 entrants."
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e25": {
+   "mark": "wrong",
+   "why": "The decision counts long-duration storage or CLEAN firm resources (capacity factor of at least 80 percent, not use-limited, as defined in D.21-06-035), not any plant that can run at any hour; without 'clean' the sentence would let in ordinary gas plants. The figures and both days are right."
+  },
+  "e25.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e28": {
+   "mark": "right",
+   "why": ""
+  },
+  "e28.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e30": {
+   "mark": "right",
+   "why": ""
+  },
+  "e30.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e31": {
+   "mark": "right",
+   "why": ""
+  },
+  "e31.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e32": {
+   "mark": "wrong",
+   "why": "The report does not speak of two markets: it says it 'applies to all three markets', CAISO's Extended Day-Ahead Market, SPP's Markets+ and SPP's expanded RTO (and to the real-time Western market); 'their Western markets' would be right."
+  },
+  "e32.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e33": {
+   "mark": "right",
+   "why": ""
+  },
+  "e33.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

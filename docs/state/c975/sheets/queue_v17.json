@@ -1,0 +1,19 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c5.status",
+   "claim": "Cleanview: is Private, today",
+   "url": "https://www.cleanview.co/careers",
+   "said": "Cleanview is a profitable, bootstrapped market intelligence company ... We're a small, profitable, bootstrapped team growing fast. Every hire owns a meaningful part of the company from day one."
+  },
+  {
+   "id": "c5.owner",
+   "claim": "Cleanview: is owned by Founded by Michael Thomas; it calls itself a small, bootstrapped team",
+   "url": "https://www.cleanview.co/about",
+   "said": "Cleanview was founded by Michael Thomas ... We're a small, bootstrapped team based in Colorado."
+  }
+ ]
+}

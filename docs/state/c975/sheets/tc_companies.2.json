@@ -1,0 +1,247 @@
+{
+ "key": "tc",
+ "niche": "Time to connect new power plants to the grid",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c16.status",
+   "claim": "Enverus: is Private, today",
+   "url": "https://www.prnewswire.com/news-releases/peak-rock-capital-affiliate-signs-definitive-agreement-to-sell-spatial-business-systems-to-enverus-a-blackstone-company-302703315.html",
+   "said": "AGREEMENT TO SELL SPATIAL BUSINESS SYSTEMS TO ENVERUS, A BLACKSTONE COMPANY ... to Enverus, a leading energy data analytics platform backed by Blackstone."
+  },
+  {
+   "id": "c16.owner",
+   "claim": "Enverus: is owned by Blackstone",
+   "url": "https://www.prnewswire.com/news-releases/peak-rock-capital-affiliate-signs-definitive-agreement-to-sell-spatial-business-systems-to-enverus-a-blackstone-company-302703315.html",
+   "said": "AGREEMENT TO SELL SPATIAL BUSINESS SYSTEMS TO ENVERUS, A BLACKSTONE COMPANY ... to Enverus, a leading energy data analytics platform backed by Blackstone."
+  },
+  {
+   "id": "c17.role",
+   "claim": "Nira Energy: what it does in the niche: Sells software that estimates grid capacity and upgrade costs at a site the way the grid operators do, so plant developers can choose where to connect; more than 100 developers use it and it has modeled over 700 GW of projects (as of 2026-12-21)",
+   "url": "https://www.niraenergy.com/",
+   "said": "Nira Energy delivers transparent, ISO-accurate capacity and cost data that helps developers and transmission planners avoid false positives, reduce upgrade risks, and get to interconnection faster. ... 100+ Developers Use Nira Energy 700+ GW Projects Modeled"
+  },
+  {
+   "id": "c17.status",
+   "claim": "Nira Energy: is Private, today",
+   "url": "https://energizecap.com/insights/why-we-invested-in-nira-energy",
+   "said": "Energize Capital is proud to lead a strategic growth investment in Nira Energy"
+  },
+  {
+   "id": "c17.owner",
+   "claim": "Nira Energy: its named investors include Energize Capital, among others",
+   "url": "https://energizecap.com/insights/why-we-invested-in-nira-energy",
+   "said": "Energize Capital is proud to lead a strategic growth investment in Nira Energy ... Energize partner Tyler Lancaster and principal Mark Tomasovic will join Nira’s board."
+  },
+  {
+   "id": "c17.round",
+   "claim": "Nira Energy: its latest funding round is strategic growth investment, not disclosed, 2025-05-29, from led by Energize Capital",
+   "url": "https://energizecap.com/insights/why-we-invested-in-nira-energy",
+   "said": "May 29th, 2025 Why We Invested in Nira Energy Energize Capital leads strategic growth investment in grid software platform"
+  },
+  {
+   "id": "c18.role",
+   "claim": "Electric Power Engineers: what it does in the niche: Engineering consultancy that does grid analysis and interconnection work, transmission planning and compliance, and sells software (as of 2026-12-21)",
+   "url": "https://epeconsulting.com/solutions",
+   "said": "we take a holistic approach to energy engineering, from studies and design to implementation, compliance and everything in between. ... Grid Analysis & Interconnection NERC & Regulatory Compliance Software Transmission Planning & Operations"
+  },
+  {
+   "id": "c18.status",
+   "claim": "Electric Power Engineers: is Private, today",
+   "url": "https://epeconsulting.com/epe-intelligence/news/electric-power-engineers-receives-strategic-growth-investment-from-berkshire-partners",
+   "said": "announced today it received a significant strategic growth investment from Boston-based private equity firm Berkshire Partners"
+  },
+  {
+   "id": "c18.owner",
+   "claim": "Electric Power Engineers: its named investors include Berkshire Partners and the company's management",
+   "url": "https://epeconsulting.com/epe-intelligence/news/electric-power-engineers-receives-strategic-growth-investment-from-berkshire-partners",
+   "said": "announced today it received a significant strategic growth investment from Boston-based private equity firm Berkshire Partners ... Ms. Ballouz, Ms. Badr, and the other members of EPE management will continue to lead the company and be significant investors."
+  },
+  {
+   "id": "c18.round",
+   "claim": "Electric Power Engineers: its latest funding round is strategic growth investment, not disclosed, 2025-01-07, from Berkshire Partners",
+   "url": "https://epeconsulting.com/epe-intelligence/news/electric-power-engineers-receives-strategic-growth-investment-from-berkshire-partners",
+   "said": "Jan 7, 2025|News Electric Power Engineers Receives Strategic Growth Investment From Berkshire Partners"
+  },
+  {
+   "id": "c19.role",
+   "claim": "PowerGEM: what it does in the niche: Makes simulation software and gives technical services for transmission planning and interconnection analysis; it serves every U.S. power system operator (as of 2026-05-14)",
+   "url": "https://www.ta.com/news/powergem-secures-strategic-growth-investment-from-general-atlantic-and-announces-acquisition-of-telos-energy/",
+   "said": "the company serves all U.S. power system operators and many of the power industry’s largest utilities, power producers, and energy developers, consultants, and traders ... PowerGEM’s capabilities span transmission planning and operations, resource adequacy, market simulation, demand forecasting and interconnection analysis."
+  },
+  {
+   "id": "c19.status",
+   "claim": "PowerGEM: is Private, today",
+   "url": "https://www.ta.com/news/powergem-secures-strategic-growth-investment-from-general-atlantic-and-announces-acquisition-of-telos-energy/",
+   "said": "The company is backed by General Atlantic and TA Associates"
+  },
+  {
+   "id": "c19.owner",
+   "claim": "PowerGEM: its named investors include General Atlantic (through its BeyondNetZero fund) and TA Associates",
+   "url": "https://www.ta.com/news/powergem-secures-strategic-growth-investment-from-general-atlantic-and-announces-acquisition-of-telos-energy/",
+   "said": "PowerGEM, LLC, has secured a strategic growth investment from General Atlantic, a leading global investor, through its BeyondNetZero fund focused on the energy transition. ... The company is backed by General Atlantic and TA Associates"
+  },
+  {
+   "id": "c19.round",
+   "claim": "PowerGEM: its latest funding round is strategic growth investment, not disclosed, 2026-05-14, from General Atlantic, through its BeyondNetZero fund",
+   "url": "https://www.ta.com/news/powergem-secures-strategic-growth-investment-from-general-atlantic-and-announces-acquisition-of-telos-energy/",
+   "said": "May 14, 2026 ... PowerGEM, LLC, has secured a strategic growth investment from General Atlantic, a leading global investor, through its BeyondNetZero fund focused on the energy transition. ... Financial terms of the transactions were not disclosed."
+  },
+  {
+   "id": "c20.role",
+   "claim": "Siemens AG: what it does in the niche: Makes PSS E, transmission planning software that grid operators and plant developers use to run interconnection studies (as of 2026-12-21)",
+   "url": "https://www.siemens.com/en-us/products/pss-software/gridscale-x-pss-e/",
+   "said": "PSS E is an industry-leading transmission planning and analysis software ... What challenges does PSS E solve for generation planning (IPPs) and generation interconnection studies (ISOs/RTOs)? ... Combine PSS E + PSS®MOD to automate generation interconnection workflows and data submission"
+  },
+  {
+   "id": "c20.status",
+   "claim": "Siemens AG: is Public, listed as XETRA: SIE, today",
+   "url": "https://live.deutsche-boerse.com/equity/siemens-ag",
+   "said": "Siemens AG ISIN: DE0007236101 | WKN: 723610 | Symbol: SIE | Type: Equity ... all prices are from regular Xetra trading"
+  },
+  {
+   "id": "c21.role",
+   "claim": "GE Vernova Inc.: what it does in the niche: Makes PSLF, power flow and stability software built for transmission planners, grid operators and utilities, who model the grid with it (as of 2026-12-21)",
+   "url": "https://www.gevernova.com/consulting/software/pslf",
+   "said": "GE Vernova’s PSLF software delivers power flow and transient stability for systems up to 125,000 buses, built for transmission planners, ISOs, and utilities. ... Positive Sequence Load Flow (PSLF) software empowers energy planners to more accurately simulate network behavior and equipment performance"
+  },
+  {
+   "id": "c21.status",
+   "claim": "GE Vernova Inc.: is Public, listed as NYSE: GEV, today",
+   "url": "https://www.gevernova.com/news/media-hub",
+   "said": "GE Vernova (NYSE: GEV) today announced that its Board of Directors has declared a $1.00 per share quarterly dividend"
+  },
+  {
+   "id": "c22.role",
+   "claim": "Smart Wires: what it does in the niche: Makes power flow control equipment that steers electricity off crowded lines onto lines with room, which can ease the limits on connecting new plants; over 5 GW of capacity delivered worldwide (as of 2026-12-21)",
+   "url": "https://www.smartwires.com/",
+   "said": "Use advanced power flow control to redirect electricity away from constrained circuits and onto paths with available capacity. ... 5+ GW of firm, controllable capacity delivered globally. ... Evaluate thermal headroom and power flow constraints that can limit reliable generation connections."
+  },
+  {
+   "id": "c22.status",
+   "claim": "Smart Wires: is Private, today",
+   "url": "https://www.smartwires.com/2025/01/29/smart-wires-raises-65-million-in-growth-capital-to-unlock-electric-grid-capacity-with-backing-from-bp-energy-partners/",
+   "said": "Smart Wires today announced it has raised $65 million to propel its growth ... The funding includes new investments from BP Energy Partners alongside significant contributions from Keystone Group."
+  },
+  {
+   "id": "c22.owner",
+   "claim": "Smart Wires: its named investors include BP Energy Partners and Keystone Group, among others",
+   "url": "https://www.smartwires.com/2025/01/29/smart-wires-raises-65-million-in-growth-capital-to-unlock-electric-grid-capacity-with-backing-from-bp-energy-partners/",
+   "said": "Smart Wires today announced it has raised $65 million to propel its growth ... The funding includes new investments from BP Energy Partners alongside significant contributions from Keystone Group."
+  },
+  {
+   "id": "c22.round",
+   "claim": "Smart Wires: its latest funding round is growth capital, USD 65 million, 2025-01-29, from BP Energy Partners and Keystone Group",
+   "url": "https://www.smartwires.com/2025/01/29/smart-wires-raises-65-million-in-growth-capital-to-unlock-electric-grid-capacity-with-backing-from-bp-energy-partners/",
+   "said": "January 29, 2025 ... Smart Wires today announced it has raised $65 million to propel its growth ... The funding includes new investments from BP Energy Partners alongside significant contributions from Keystone Group."
+  },
+  {
+   "id": "c23.role",
+   "claim": "TS Conductor: what it does in the niche: Makes an advanced conductor that it says gives a line 2 to 3 times more capacity; Montana-Dakota Utilities used it to reconductor 11 miles of 230 kV line without modifying the towers (as of 2026-12-21)",
+   "url": "https://tsconductor.com/",
+   "said": "TS Conductor is the most capital-efficient path to 2–3× more capacity. ... Montana-Dakota Utilities (MDU) – Napoleon to Heskett DETAILS MDU completed a 11-mile reconductoring project on a 230kV line, avoiding all structure modifications required by ACSS."
+  },
+  {
+   "id": "c23.status",
+   "claim": "TS Conductor: is Private, today",
+   "url": "https://tsconductor.com/news/",
+   "said": "TS Conductor raises $60 million from industry-leading investors to expand US production of high-capacity power lines"
+  },
+  {
+   "id": "c23.owner",
+   "claim": "TS Conductor: its named investors include National Grid Partners (since 2021), among others",
+   "url": "https://tsconductor.com/news/",
+   "said": "11/03/21 National Grid Partners Selects TS Conductor for Investment"
+  },
+  {
+   "id": "c23.round",
+   "claim": "TS Conductor: its latest funding round is funding round, USD 60 million, 2024-07-31",
+   "url": "https://tsconductor.com/news/",
+   "said": "07/31/24 TS Conductor raises $60 million from industry-leading investors to expand US production of high-capacity power lines"
+  },
+  {
+   "id": "c24.role",
+   "claim": "Heimdall Power: what it does in the niche: Makes sensors, installed by drone, that send real-time data on a power line's condition so utilities can rate how much it can carry; in October 2026 it announced North Carolina's first statewide deployment (as of 2026-10-01)",
+   "url": "https://www.heimdallpower.com/resources",
+   "said": "October 1, 2026 • Company news Heimdall Power Supports North Carolina’s First Statewide DLR Deployment ... Heimdall Power drone teams will deploy Neurons across the state ... to capture real-time data on conductor conditions and performance."
+  },
+  {
+   "id": "c24.status",
+   "claim": "Heimdall Power: is Private, today",
+   "url": "https://www.heimdallpower.com/resources",
+   "said": "today announced a $25 million USD capital raise in a Series B financing. The round was co-led by the international energy company Orlen, Nordic cleantech fund NRP Zero, and the Steinsvik Family Office. Existing shareholders, including Investinor, Eviny, Hafslund, Lyse, and Sarsia Seed"
+  },
+  {
+   "id": "c24.owner",
+   "claim": "Heimdall Power: its named investors include Orlen, NRP Zero, the Steinsvik Family Office, Investinor, Eviny, Hafslund, Lyse and Sarsia Seed, among others",
+   "url": "https://www.heimdallpower.com/resources",
+   "said": "today announced a $25 million USD capital raise in a Series B financing. The round was co-led by the international energy company Orlen, Nordic cleantech fund NRP Zero, and the Steinsvik Family Office. Existing shareholders, including Investinor, Eviny, Hafslund, Lyse, and Sarsia Seed"
+  },
+  {
+   "id": "c24.round",
+   "claim": "Heimdall Power: its latest funding round is Series B, USD 25 million, 2024-07-16, from co-led by Orlen, NRP Zero and the Steinsvik Family Office, with Investinor, Eviny, Hafslund, Lyse and Sarsia Seed",
+   "url": "https://www.heimdallpower.com/resources",
+   "said": "July 16, 2024 • Company news Heimdall Power Raises $25 Million USD Series B ... today announced a $25 million USD capital raise in a Series B financing. The round was co-led by the international energy company Orlen, Nordic cleantech fund NRP Zero, and the Steinsvik Family Office. Existing shareholders, including Investinor, Eviny, Hafslund, Lyse, and Sarsia Seed"
+  },
+  {
+   "id": "c25.role",
+   "claim": "Piq Energy: what it does in the niche: Sells software that runs grid studies in minutes, so plant developers can test queue scenarios and upgrade costs and utilities can finish studies sooner (as of 2026-12-21)",
+   "url": "https://www.piqenergy.com/",
+   "said": "Collapse study timelines from months to minutes and accelerate interconnection ... Piq runs power system studies in minutes, so you can move projects through the interconnection queue faster and test more scenarios along the way."
+  },
+  {
+   "id": "c25.status",
+   "claim": "Piq Energy: is Private, today",
+   "url": "https://www.piqenergy.com/article/piq-energy-raises",
+   "said": "Piq raises $5M seed round"
+  },
+  {
+   "id": "c25.owner",
+   "claim": "Piq Energy: its named investors include Active Impact Investments, among others",
+   "url": "https://www.activeimpactinvestments.com/portfolio",
+   "said": "PIQ ENERGY Grid interconnection analysis for clean energy developers"
+  },
+  {
+   "id": "c25.round",
+   "claim": "Piq Energy: its latest funding round is seed, USD 5 million, 2026-07-08",
+   "url": "https://www.piqenergy.com/article/piq-energy-raises",
+   "said": "Piq raises $5M seed round Oversubscribed round to help unlock grid bottleneck ... Jul 8, 2026"
+  },
+  {
+   "id": "c26.role",
+   "claim": "GridStrong: what it does in the niche: Engineering firm with its own software platform that prepares the models, stability studies and compliance records a plant needs from its connection request to operation (as of 2026-12-21)",
+   "url": "https://www.gridstrong.ai/",
+   "said": "One platform. One engineering firm. ... From the interconnection request to operational compliance: application models, model quality testing, PRC and MOD programs, event analysis and the asset record, every plant handled the same way. ... Interconnection model packages, stability assessments and study responses for any ISO, RTO or utility"
+  },
+  {
+   "id": "c26.status",
+   "claim": "GridStrong: is Private, today",
+   "url": "https://www.prnewswire.com/news/gridstrong/",
+   "said": "today announced it has raised an oversubscribed seed"
+  },
+  {
+   "id": "c26.round",
+   "claim": "GridStrong: its latest funding round is seed, USD 10 million, 2025-09-17",
+   "url": "https://www.prnewswire.com/news/gridstrong/",
+   "said": "Sep 17, 2025, 08:00 ET GridStrong Secures $10M in Seed Funding to Automate Grid Compliance and Reliability"
+  },
+  {
+   "id": "c27.role",
+   "claim": "Splight: what it does in the niche: Sells a control system that watches the grid in real time and adjusts connected plants or loads when conditions change, so existing lines can carry more; it runs on more than 4 GW of plants, and the company now focuses on North America (as of 2026-12-21)",
+   "url": "https://www.splight.com/",
+   "said": "It monitors grid conditions in real time, continuously calculates contingency responses, and can regulate connected generation or load when conditions change. ... Splight built its early commercial track record in Latin America and is now focused heavily on North America. ... More than 4 GW of generation capacity deployed across live commercial environments."
+  },
+  {
+   "id": "c27.status",
+   "claim": "Splight: is Private, today",
+   "url": "https://www.prnewswire.com/news/splight/",
+   "said": "Splight Raises $12.4M to Expand Transmission Capacity with Machine Learning Amid Surging Demand from Data Centers and Utilities"
+  },
+  {
+   "id": "c27.round",
+   "claim": "Splight: its latest funding round is funding round, USD 12.4 million, 2025-08-26",
+   "url": "https://www.prnewswire.com/news/splight/",
+   "said": "Aug 26, 2025, 07:00 ET Splight Raises $12.4M to Expand Transmission Capacity with Machine Learning Amid Surging Demand from Data Centers and Utilities"
+  }
+ ]
+}

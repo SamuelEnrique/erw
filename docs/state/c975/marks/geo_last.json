@@ -1,0 +1,18 @@
+{
+ "by": "second reader, geo last",
+ "day": "2026-12-21",
+ "marks": {
+  "c1.round": {
+   "mark": "wrong",
+   "why": "ClimateIC's page is only a dated headline (25 March 2025, additional 13 million dollars) and names no investor; XGS's own release (www.xgsenergy.com/xgs-energy-secures-additional-13-million-to-accelerate/) names four: Aligned Climate Capital, ClearSky, ClimateIC and WovenEarth Ventures, so giving ClimateIC alone is a guess from whose page it was and leaves three out."
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.round": {
+   "mark": "wrong",
+   "why": "The form's figures are read right, but it is not the latest funding round and the form does not say what the claim adds about it: it says nothing of a last equity sale or of convertible notes, while the company's own pages give a Stellantis investment of more than 100 million dollars in 2023 and, on 1 October 2026, about 245 million dollars of convertible notes expected at closing."
+  }
+ }
+}

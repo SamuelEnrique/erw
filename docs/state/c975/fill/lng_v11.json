@@ -1,0 +1,149 @@
+{
+ "key": "lng",
+ "niche": "US LNG export terminals",
+ "geography": "United States",
+ "by": "mender, lng_v11",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "GHGSat Inc.",
+   "role": {
+    "value": "Measures methane from satellites. S&P Global used its readings in a 2025 study of US LNG exports, to set the US LNG sector's emissions beside those of other sources, Russia among them.",
+    "url": "https://www.ghgsat.com/resources/sp-globals-latest-us-lng-impact-study-leverages-ghgsat-data-for-international-oil-gas-benchmarking/",
+    "said": "Mar 13 2025 ... High-resolution satellite methane measurements from GHGSat’s pioneering constellation ensured a robust and comprehensive analysis of the emissions landscape associated with U.S. LNG activities, enabling benchmarking of the U.S. LNG sector to other sources, including countries with opaque methane reporting practices, such as Russia.",
+    "publisher": "GHGSat",
+    "as_of": "2025-03-13"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "The European Union adopted a regulation that bans imports of",
+   "date": "2026-01-26",
+   "what": "The European Union adopted a regulation that bans imports of Russian natural gas in steps. Russian LNG under short-term contracts was shut out from 25 April 2026, and under long-term contracts signed before 17 June 2025 it is shut out from 1 January 2027. Pipeline gas under such long-term contracts may come in until 30 September 2027, or until 1 November 2027 in a country at risk of missing its gas storage target. In a declared supply emergency the European Commission may suspend the ban, for no more than 4 weeks at a time.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "European Union; European Commission",
+   "law": true,
+   "rank": 1,
+   "url": "https://eur-lex.europa.eu/eli/reg/2026/261/oj/eng/pdf",
+   "title": "Regulation (EU) 2026/261 on phasing out Russian natural gas imports",
+   "said": "of 26 January 2026 on phasing out Russian natural gas imports ... the prohibition pursuant to Article 3(2) shall apply as of 25 April 2026 ... The prohibition pursuant to Article 3(1) of this Regulation shall apply as of 30 September 2027 ... the prohibition pursuant to Article 3(1) of this Regulation shall apply only as of 1 November 2027 in that Member State ... The prohibition pursuant to Article 3(2) shall apply as of 1 January 2027, where it can be demonstrated to the authorising authorities that the relevant imports are carried out under a long-term supply contract concluded before 17 June 2025 ... the Commission may, by means of a decision, temporarily suspend the application of Chapter II ... It shall not be granted for more than 4 weeks at a time",
+   "publisher": "Official Journal of the European Union",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "The ban on all Russian LNG begins on 1 January 2027. In November 2026 the EU still imported 2.02 billion cubic feet a day of it, 6% more than a year before, beside 8.8 billion from the United States.",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
+    "said": "Imports from the United States were below 1Q26 levels between May and September before increasing again in November to 8.8 billion cubic feet per day (Bcf/d) ... The EU is scheduled to end all LNG imports from Russia beginning on January 1, 2027. Data from Vortexa indicate that November imports of LNG from Russia increased to 2.02 Bcf/d, up 6% from November 2025.",
+    "publisher": "US Energy Information Administration"
+   },
+   "replaces": {
+    "date": "2026-01-26",
+    "what": "The European Union adopted a regulation that bans imports of Russian natural gas. Russian LNG under long-term contracts signed before 17 June 2025 is shut out from 1 January 2027; under short-term contracts it was shut out from 25 April 2026. In a declared supply emergency the European Commission may suspend the ban, for no more than 4 weeks at a time."
+   }
+  },
+  {
+   "gap": "QatarEnergy declared force majeure on its LNG, days after th",
+   "date": "2026-03-04",
+   "what": "QatarEnergy declared force majeure on its LNG, days after the Strait of Hormuz closed. Asian buyers, who take over 80% of Qatar's gas, had to compete for spot cargoes to replace what their contracts no longer brought.",
+   "kind": "other",
+   "parties": "QatarEnergy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67604",
+   "title": "International LNG prices rise amid Strait of Hormuz closure",
+   "said": "since the February 28 closure of the Strait of Hormuz ... QatarEnergy declared force majeure on March 4, which has forced Asian buyers who import over 80% of Qatari gas to compete for spot cargoes on global markets to replace lost contract volumes.",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "still open",
+    "date": "2026-11",
+    "what": "In November 2026 LNG exports through the Strait of Hormuz were still well below their level before the war, held back by strikes on tankers.",
+    "url": "https://www.eia.gov/outlooks/steo/archives/nov26.pdf",
+    "said": "Tanker strikes and other logistical disruptions have continued to limit LNG exports through the Strait of Hormuz, which remain well below pre-war levels.",
+    "publisher": "US Energy Information Administration"
+   },
+   "replaces": {
+    "date": "2026-03-04",
+    "what": "QatarEnergy declared force majeure on its LNG, days after the Strait of Hormuz closed. Asian buyers, who take over 80% of Qatar's gas, had to compete for spot cargoes to replace what their contracts no longer brought."
+   }
+  },
+  {
+   "gap": "Venture Global took its CP2 LNG plant in Louisiana into its ",
+   "date": "2026-03-13",
+   "what": "Venture Global decided the second phase of its CP2 LNG plant in Louisiana, which is to reach a peak output of 29 million tonnes a year, and closed USD 8.6 billion of project financing for it. The lenders include Bank of America, Goldman Sachs, J.P. Morgan Chase, Mizuho, Royal Bank of Canada, Banco Santander and Wells Fargo; BBVA and MUFG were the lead arrangers. Commitments came to over USD 19 billion, and no outside equity was needed.",
+   "kind": "private round or project finance",
+   "parties": "Venture Global, Inc.; Venture Global CP2 LNG, LLC; BBVA; MUFG Bank",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000018/cp2phase2fidpressrelease.htm",
+   "title": "Venture Global release on CP2 Phase 2",
+   "said": "closing of an $8.6 billion project financing for the second phase ... resulting in over $19 billion of commitments for Phase Two ... required no outside equity investment ... CP2 will have a peak production capacity of 29 MTPA ... The lender group includes: Banco Santander, Bank of America, Bank of China, Barclays, CaixaBank, Canadian Imperial Bank of Commerce, Deutsche Bank, Goldman Sachs, Industrial and Commercial Bank of China, Intesa Sanpaolo, J.P. Morgan Chase, Landesbank Baden-Wuttemberg, Mizuho, National Bank of Canada, National Westminster Bank, Natixis, PNC Bank, Regions Bank, Royal Bank of Canada, Standard Chartered, Sumitomo Mitsui, The Bank of Nova Scotia, The Huntington National Bank, Truist, U.S. Bank National Association, and Wells Fargo. ... (BBVA) and MUFG Bank, Ltd. (MUFG) served as Lead Arrangers",
+   "publisher": "Venture Global, Inc. (release filed with the SEC)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-10",
+    "what": "CP2 is under construction: 24 of its 36 liquefaction modules are on site and first LNG is expected in mid-2027.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000091/vgincq32026earningsrelease.htm",
+    "said": "we are narrowing the timeline for first LNG production to mid-year 2027. We now have 24 of the 36 liquefaction modules on site",
+    "publisher": "Venture Global, Inc. (release filed with the SEC)"
+   },
+   "replaces": {
+    "date": "2026-03-13",
+    "what": "Venture Global took its CP2 LNG plant in Louisiana into its second phase with USD 8.6 billion of new project financing, which brings the project's total financing to USD 20.7 billion for a peak capacity of 29 million tonnes a year."
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-16",
+   "what": "Baker Hughes bought Chart Industries, a maker of equipment for liquefying and handling gas, for USD 14.8 billion, the repayment of its debt included and USD 14.2 billion of it in cash. To get the European Commission's approval it promised to sell one of Chart's businesses, which holds its Integrated Pre-cooled Single Mixed Refrigerant process for liquefying gas and its small-scale LNG process technology.",
+   "kind": "acquisition or merger",
+   "parties": "Baker Hughes Company; Chart Industries, Inc.; European Commission",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/0001701605/000170160526000035/bkr-20260930.htm",
+   "title": "Baker Hughes's report for the third quarter of 2026",
+   "said": "During July 2026, the Company committed to the European Commission to dispose of Chart’s Integrated Pre-cooled Single Mixed Refrigerant and small scale LNG process technology business as a condition of obtaining regulatory approval to complete the acquisition of Chart. ... On July 16, 2026, we completed our previously announced acquisition of Chart Industries (\"Chart\"), for $210 per share. Total consideration paid for Chart was $14.8 billion, including net cash paid for the acquisition of $14.2 billion, which included the cash paid to Chart shareholders, amounts paid to settle Chart's outstanding third-party debt",
+   "publisher": "Baker Hughes Company (Form 10-Q)",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-30",
+    "what": "That business is held for sale; Baker Hughes expects to complete the sale in the first quarter of 2027.",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001701605/000170160526000035/bkr-20260930.htm",
+    "said": "These assets have been classified as held for sale and are included in the table below. The Company expects to complete the sale in the first quarter of 2027.",
+    "publisher": "Baker Hughes Company (Form 10-Q)"
+   }
+  },
+  {
+   "gap": "US developers signed contracts in 2025 to sell 40 million to",
+   "date": "2026-03-03",
+   "what": "US developers signed contracts in 2025 to sell 40 million tonnes a year of LNG from planned plants, equal to 5.2 billion cubic feet a day and the most since 2022. Port Arthur's second phase sold 1.4 billion cubic feet a day, Rio Grande's second phase 1.2, CP2 1.1 and Commonwealth 0.7.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67264",
+   "title": "U.S. LNG developers sign highest volume of sale and purchase contracts since 2022",
+   "said": "U.S. developers signed sale and purchase agreements (SPA) for 40 million tons per annum of liquefied natural gas (LNG) in 2025 from planned export facilities ... This LNG volume equals 5.2 billion cubic feet per day (Bcf/d), the highest volume since 7.0 Bcf/d in 2022. ... Developers of Port Arthur Phase 2 contracted 1.4 Bcf/d of export capacity in 2025, the most nationwide, followed by Rio Grande Phase 2 with 1.2 Bcf/d, CP2 with 1.1 Bcf/d, and Commonwealth LNG with 0.7 Bcf/d.",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-09",
+    "what": "CP2 went on to sign three contracts of 20 years in 2026 for 3.0 million tonnes a year more, which takes it to 29.0 million under contract. Its permits allow 28.0 million; requests to raise them to 35.0 million are pending.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm",
+    "said": "In 2026, the CP2 Project entered into or increased contracted capacity under three 20-year post-COD SPAs for the delivery of a combined 3.0 mtpa from Phase 2, increasing total post-COD capacity contracted from 26.0 mtpa to 29.0 mtpa. ... Our applications with the FERC and DOE to increase the CP2 Project's permitted production and authorized export capacity from 28.0 mtpa to 35.0 mtpa are pending approval.",
+    "publisher": "Venture Global, Inc. (Form 10-Q)"
+   },
+   "replaces": {
+    "date": "2026-03-03",
+    "what": "US developers signed contracts in 2025 to sell 40 million tonnes a year of LNG from planned plants, equal to 5.2 billion cubic feet a day and the most since 2022. Port Arthur's second phase sold 1.4 billion cubic feet a day, Rio Grande's second phase 1.2, CP2 1.1 and Commonwealth 0.7."
+   }
+  }
+ ],
+ "permission": []
+}

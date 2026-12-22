@@ -1,0 +1,206 @@
+{
+ "by": "second reader, queue_all 2",
+ "day": "2026-12-21",
+ "marks": {
+  "c18.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c19.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "wrong",
+   "why": "The order did not end it: SunEnergy1 and SE1 Devco asked FERC for rehearing on 14 May 2026 (docket ER26-1020-001) and PJM answered on 2 June 2026 (pjm.com/-/media/DotCom/documents/ferc/filings/2026/20260602-er26-1020-000.pdf); no order on that request was found."
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "key": "uranium",
+ "niche": "Uranium and enrichment for US reactors",
+ "geography": "United States",
+ "by": "mender, status, owner and round",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Nusano",
+   "owner": {
+    "value": "The Wasatch Group, S32, Verily and the American Cancer Society's BrightEdge",
+    "as": "investors",
+    "url": "https://nusano.com/series-c/",
+    "said": "The round was led by The Wasatch Group, with additional participation by S32. Previous investors in Nusano include Verily and the American Cancer Society's BrightEdge.",
+    "publisher": "Nusano"
+   },
+   "round": {
+    "date": "2024-10-01",
+    "kind": "Series C, as funding commitments",
+    "amount": "over USD 115 million",
+    "investors": "The Wasatch Group (lead) and S32",
+    "url": "https://nusano.com/series-c/",
+    "said": "Oct. 1, 2024 ... today announced a Series C financing round with funding commitments of over $115 million in total proceeds. ... The round was led by The Wasatch Group, with additional participation by S32.",
+    "publisher": "Nusano"
+   },
+   "not_found": {
+    "role": "the store's cell stands",
+    "status": "the store's cell stands"
+   }
+  },
+  {
+   "name": "Uranium Digital",
+   "not_found": {
+    "role": "the store's cell stands",
+    "status": "the store's cell stands",
+    "owner": "the store's cell stands",
+    "round": "uraniumdigital.com names its press alone, and the posts of Blockchain Capital (dated 11.5.2026) and Framework Ventures' portfolio give no round, sum or closing day; the SEC's bulk list of filers of 26 November 2026 has no filer of that name"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [],
+ "not_found": [
+  "Uranium Digital, round: uraniumdigital.com names its press alone, and the posts of Blockchain Capital (dated 11.5.2026) and Framework Ventures' portfolio give no round, sum or closing day; the SEC's bulk list of filers of 26 November 2026 has no filer of that name."
+ ],
+ "press_only": [
+  "Uranium Digital: a raise of USD 6.1 million in March 2025, told by CoinDesk and listed among the press on https://www.uraniumdigital.com/about; a Series A of USD 16.5 million is told by the press alone"
+ ],
+ "permission": []
+}

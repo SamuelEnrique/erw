@@ -1,0 +1,162 @@
+{
+ "by": "second reader, homesolar v19",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": "Right as of 1 October 2026. Newer: Nasdaq filed the Form 25 that removes the shares on 2 October 2026 (https://www.sec.gov/Archives/edgar/data/1796898/000135445726000941/xslF25X02/primary_doc.xml)."
+  },
+  "c3.round": {
+   "mark": "wrong",
+   "why": "Not the latest: Canary Media (9 January 2025, https://www.canarymedia.com/articles/solar/posigen-wins-another-200m-for-lower-income-rooftop-solar) says Brookfield gave PosiGen an additional USD 200 million the month before, December 2024. Right words: a further USD 200 million funding commitment from Brookfield Asset Management, December 2024, after the USD 150 million of 16 May 2024 that made USD 400 million. The company later went bankrupt, and a search result (not opened, robots) tells of up to USD 41 million of bankruptcy financing in December 2025."
+  },
+  "c4.round": {
+   "mark": "wrong",
+   "why": "The size was stated. The lender's news page only lists the headline; the release itself, which quotes Breakwall (https://www.nacleanenergy.com/solar/terra-energy-closes-series-of-fundings-with-green-loan-financing-from-breakwall-capital-to-expand-its-residential-solar-subscription-offering-to-key-us-markets, 29 January 2026), says a USD 35 million green loan from Breakwall Capital closed a series of fundings of USD 105 million, with equity from ARC PE and Azora Capital and credit facilities from Banesco and First Horizon Bank."
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "wrong",
+   "why": "The page says 'some financiers struggle with bridge-loan funding, which has led to delayed payments'; it does not say these are companies that fund leases. Right words: because some financiers struggle to get bridge loans, which has delayed payments."
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "wrong",
+   "why": "The first sentence is not on the page: the EIA page says nothing of the solar trade group's count or of a difference between the two. The rest (monthly sample of utilities, adjustment for non-respondents, 0.8256 from dc to ac, systems under 1 megawatt) is right. Right words: drop the first sentence and open with how the Energy Information Administration makes its count."
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": "All the arithmetic holds (first half +7.6%, April to June +23.9%, third quarter -19.7%, nine months -1.6%, September 161.4 against 305.5 MW). The same table also shows January to March about 6 percent below a year before (907.4 against 962.0 MW, computed), which the cell leaves out."
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": "The page of 30 September says the governor announced that day that he has signed it; it gives no other signing date."
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "wrong",
+   "why": "The governor's page gives SB 905 the one word 'Electricity'; profits, performance and open grid data are not on it, and come from a committee paper on the June text, which the signed text may differ from. Right words: signed SB 905, by Senator Josh Becker, a bill on electricity."
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "wrong",
+   "why": "The 93 percent is of the whole US distributed solar market in 2025, homes and businesses together (450,000 systems), not of the market for home systems. The other sentences are right. Right words: the data cover 93 percent of the US market for solar on homes and businesses (distributed solar) in 2025."
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "wrong",
+   "why": "The cited page is one headline and does not say the subscription is monthly. The word is true by the company's own page (https://terraenergy.io/: 'a simple monthly subscription'). Right words: Terra Energy, which offers home solar by subscription, or cite that page for 'monthly'. The release also gives the sums: a USD 35 million loan closing USD 105 million of fundings."
+  },
+  "e19.state": {
+   "mark": "wrong",
+   "why": "Same words as e19: the cited page does not say 'monthly'; https://terraenergy.io/ does. Right words: Terra Energy, which offers home solar by subscription, or cite that page."
+  }
+ }
+}

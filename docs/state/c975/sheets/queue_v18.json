@@ -1,0 +1,13 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.owner",
+   "claim": "Cleanview: is owned by its staff in part, since every hire owns a part of it; the shares are not published, and it calls itself bootstrapped",
+   "url": "https://www.cleanview.co/careers",
+   "said": "We're a small, profitable, bootstrapped team growing fast. Every hire owns a meaningful part of the company from day one."
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "by": "mender, repair after the second reader of ev_v4",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "WattUp USA",
+   "role": {
+    "value": "Is building public fast charging sites in California with chargers of 310 kW. Its site listed 29 locations in December 2026; the one at Riverside, with 24 chargers, was under construction and marked to open in 2026, and the one at Ontario was still marked as coming soon.",
+    "as_of": "2026-12-22",
+    "url": "https://wattupusa.com/locations/riverside-10170-indiana-ave",
+    "publisher": "WattUp USA",
+    "said": "310kW ultra fast EV charging with 24 chargers at 10170 Indiana Ave, Riverside, CA 92503. Under construction. ... Availability Under construction Opening 2026 ... 16 mi awayComing soonOntario1108 W Mission Blvd Ontario, CA 91762310kW · 8 chargersView ... See all 29 locations"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend",
+    "owner": "wattupusa.com (about, press release, capital partners): it says it is privately held and names no owner, backer or lender"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "WattUp USA announced a structured capital facility of at lea",
+   "date": "2026-03-12",
+   "kind": "private round or project finance",
+   "parties": "WattUp USA; Founders First Advisory",
+   "law": false,
+   "rank": 2,
+   "what": "WattUp USA announced a structured capital facility of at least USD 130 million, arranged by Founders First Advisory, an adviser to business owners, to put fast chargers with battery storage at 100 commercial sites in its first phase; it named no lender.",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-22",
+    "what": "WattUp USA's site listed 29 locations. Those at Los Alamitos, Cerritos and Gardena, California, were under construction, and the one at Long Beach, with 16 chargers, was marked as coming soon, to open in 2027.",
+    "url": "https://wattupusa.com/locations/long-beach-249-e-ocean-blvd",
+    "publisher": "WattUp USA",
+    "said": "310kW ultra fast EV charging with 16 chargers at 249 E Ocean Blvd, Long Beach, CA 90802. Coming soon. ... Availability Coming soon Opening 2027 ... Under constructionLos Alamitos ... Under constructionCerritos ... Under constructionGardena ... See all 29 locations"
+   }
+  },
+  {
+   "gap": "A five-year highway bill, H.R. 8870, was introduced in the H",
+   "date": "2026-05-19",
+   "kind": "law, tax guidance or tariff",
+   "parties": "US House of Representatives; Sam Graves; Rick Larsen",
+   "law": true,
+   "rank": 2,
+   "what": "A five-year highway bill, H.R. 8870, was introduced in the House with a federal registration fee of USD 130 a year on each electric vehicle.",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-12",
+    "what": "In place of a long-term bill Congress passed a second stopgap, H.R. 1520, which carries the federal surface transportation programs and their rules on from 12 December 2026 through 19 March 2027.",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520enr/html/BILLS-119hr1520enr.htm",
+    "publisher": "US Government Publishing Office",
+    "said": "[H.R. 1520 Enrolled Bill (ENR)] ... The term ``extension end date'' means March 19, 2027. ... the period that begins on December 12, 2026, and ends on the extension end date. ... EXTENSION OF FEDERAL SURFACE TRANSPORTATION PROGRAMS. ... the requirements, authorities, conditions, eligibilities, limitations, and other provisions authorized under the covered laws, which would otherwise expire on or cease to apply after December 11, 2026, are incorporated by reference and shall continue in effect through the extension end date."
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-12",
+   "kind": "law, tax guidance or tariff",
+   "parties": "US Congress; The White House",
+   "law": true,
+   "rank": 2,
+   "what": "The President signed H.R. 1520, a stopgap that pays for the federal agencies it does not fund for the whole year through 19 March 2027, and extends various programs that were about to expire.",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+   "title": "Congressional Bill H.R. 1520 Signed into Law",
+   "publisher": "The White House",
+   "said": "On Saturday, December 12, 2026, the President signed into law: H.R. 1520 ... provides continuing Fiscal Year 2027 appropriations to other Federal agencies through March 19, 2027; and extends various expiring programs and authorities.",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-12",
+    "what": "Among the programs it extends through 19 March 2027 are the federal surface transportation programs, each at a share of its 2026 sum for the days covered.",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520enr/html/BILLS-119hr1520enr.htm",
+    "publisher": "US Government Publishing Office",
+    "said": "The term ``extension end date'' means March 19, 2027. ... The term ``extension fraction'' means the quotient, expressed as a fraction, obtained by dividing-- (A) the number of days in the extension period; by (B) 365. ... EXTENSION OF FEDERAL SURFACE TRANSPORTATION PROGRAMS. ... an amount equal to the extension fraction of the amount authorized for appropriation with respect to the program from such account under the covered laws for fiscal year 2026."
+   }
+  }
+ ],
+ "not_found": [
+  "Any later step of H.R. 8870 after the House committee's vote of 22 May 2026: the committee's latest news list names none, and govinfo.gov could not be asked for the bill's later texts (its page of the bill as reported does not open).",
+  "WattUp USA: which, if any, of its 29 locations is open. Twelve site pages were read on 22 December 2026: eight under construction, four coming soon, none open. The other seventeen are not linked from them."
+ ],
+ "press_only": [],
+ "permission": [
+  {
+   "url": "https://www.fhwa.dot.gov/",
+   "why": "robots file cannot be read"
+  },
+  {
+   "url": "https://www.apta.com/",
+   "why": "robots file answers 403"
+  }
+ ]
+}

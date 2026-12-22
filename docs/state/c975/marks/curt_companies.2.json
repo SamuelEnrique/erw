@@ -1,0 +1,194 @@
+{
+ "by": "second reader, curt_companies 2",
+ "day": "2026-12-21",
+ "marks": {
+  "c19.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c19.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c19.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c20.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c20.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c20.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c20.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c21.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c21.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c21.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c21.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c22.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c22.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c22.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c22.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c23.role": {
+   "mark": "wrong",
+   "why": "The company is no longer called Renew Home: its own site says 'Renew Home is now Everyday Electric' (6 October 2026) and that it now covers electric cars, solar and batteries too; the saving of about USD 35 in summer 2025 stands."
+  },
+  "c23.status": {
+   "mark": "right",
+   "why": "Right of the company, which has been called Everyday Electric since 6 October 2026."
+  },
+  "c23.owner": {
+   "mark": "right",
+   "why": "Right of the company, which has been called Everyday Electric since 6 October 2026; Sidewalk's site still names it as one of its two businesses."
+  },
+  "c23.round": {
+   "mark": "right",
+   "why": "Right of the company, which has been called Everyday Electric since 6 October 2026; no later round was found."
+  },
+  "c24.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c24.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c24.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c24.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c25.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c25.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c25.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c25.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c26.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c26.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c26.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c26.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c27.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c27.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c27.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c27.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c28.role": {
+   "mark": "wrong",
+   "why": "The figure is out of date: the page of February 2025 says over 1 GWh in Texas and California, and Tyba's home page today says 6GWh+ of assets under management across markets."
+  },
+  "c28.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c28.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c28.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c29.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c29.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c29.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c29.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "p1": {
+   "mark": "right",
+   "why": ""
+  },
+  "p2": {
+   "mark": "right",
+   "why": ""
+  },
+  "p3": {
+   "mark": "right",
+   "why": ""
+  },
+  "p4": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

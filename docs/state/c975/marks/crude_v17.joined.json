@@ -1,0 +1,174 @@
+{
+ "by": "second reader, crude_v17",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": "All of it is on the page. The page does not mention that a license was issued in February 2026, before the court vacated the approval behind it (Oil and Gas Journal, 24 November 2026)."
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": "The page is of February 2025; Sentinel's release of May 2026 and the Oil and Gas Journal of 24 November 2026 still show Sentinel behind the project."
+  },
+  "c4.owner": {
+   "mark": "right",
+   "why": "The page is of February 2025; Sentinel's release of May 2026 and the Oil and Gas Journal of 24 November 2026 still show Sentinel behind the project."
+  },
+  "c4.round": {
+   "mark": "wrong",
+   "why": "The page gives no amount, but the sum is not undisclosed: the US Commerce Department put the funding at an estimated USD 2.1 billion (Fortune, 8 May 2026). It may also not be the latest: the Japanese bank's page of 13 November 2026 shows more money on 20 October for a crude export project off Texas that it does not name. Right words: project funding under the trade agreement between the United States and Japan, announced 5 May 2026, which the US Commerce Department estimated at USD 2.1 billion; the part paid so far is not disclosed."
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.status": {
+   "mark": "right",
+   "why": "The page as read shows the ticker FRO and not the exchange; Frontline's report of 20 November 2026 speaks of its shares listed on the New York Stock Exchange (and Oslo)."
+  },
+  "e1": {
+   "mark": "right",
+   "why": "The page says '4 VLCC vessels, including newbuildings'; the 10-Q confirms all four are new (one built in 2026, three being built) and the day, 16 October 2026."
+  },
+  "e1.state": {
+   "mark": "wrong",
+   "why": "The page does not say that about 1.1 million more shares were given at the close. It says the company expects to complete the settlement by issuing approximately 1.1 million more, the final number of shares and cash to be determined after settlement (the 8-K of 3 November says 'issuable'). The rest stands. Right words: gave about 1.6 million shares in October and expected to issue about 1.1 million more to settle the purchase."
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "wrong",
+   "why": "The cited page (the Federal Register list) gives only the publication days, 17 and 18 December 2026, and no day on which SPOT's surrender took effect, so 'A week after that took effect' is not on it. The fact is true: the notice at govinfo.gov/content/pkg/FR-2026-12-17/html/2026-25682.htm gives 11 December. Right: cite that notice too, or say 'On 18 December, a day after the notice of the surrender was published'."
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "wrong",
+   "why": "The day is wrong: the order says 'Issued: April 24, 2026', and Energy Transfer's 10-Q gives 24 April too. 28 April is the day the Federal Register printed it. The figures stand. Right: on 2026-04-24 (published 28 April 2026)."
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": "USD 104 is the spot price; the same report says Brent futures settled at USD 94 on 9 March."
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": "The page as read drops empty months; the volume series (4,157 and 4,164 thousand barrels, so 31 and 28 days) confirms the two months are January and February 2025."
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": "The sum is the right one: the rate fell by 12.17 to 17.09, so it was 29.26, and 12.17 of 29.26 is 41.6%."
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": "The 10-Q is of 5 November 2026; the third-quarter figure was first given in the earnings release of 3 November, the nine-month figures were read in the 10-Q."
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

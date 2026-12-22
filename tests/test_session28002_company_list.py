@@ -105,7 +105,10 @@ class TheSchema(unittest.TestCase):
         lst = sound()
         self.assertEqual(lst["companies"][1]["round"], {"applies": False, "why": "subsidiary"})
         lst["companies"][1]["round"] = copy.deepcopy(lst["companies"][0]["round"])
-        self.assertIn("a Subsidiary company carries a round; no round applies", wrong(lst))
+        # chain 975: a project company that took money from outside keeps it (Texas LNG); a listed company still carries none
+        self.assertNotIn("carries a round", wrong(lst))
+        lst["companies"][1]["status"]["value"] = "Government"
+        self.assertIn("a Government company carries a round; no round applies", wrong(lst))
 
     def test_no_round_applies_must_fit_the_status(self):
         lst = sound()

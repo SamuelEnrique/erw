@@ -1,0 +1,19 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-10-08: Texas's interconnection rule for large loads took effect. A customer of 75 megawatts (MW) or more must post security of USD 50,000 per MW. The rule also sets what a load gets back if it withdraws from Batch Zero, the study that the Electric Reliability Council of Texas (ERCOT), the grid operator, requires before such loads can connect. The deadline to withdraw is the deadline to sign a connection agreement, 60 days after the study report. A load that ERCOT classes as advancing gets back all its security less what it owes. A committed load that was allotted capacity also loses 50% of the security tied to that capacity, and one that ERCOT classes as a load to be studied loses 20%. A load to be studied that is allotted nothing loses only what it owes. A load that neither withdraws nor signs may forfeit all its security.",
+   "url": "https://www.puc.texas.gov/agency/rulesnlaws/subrules/electric/25.194/25.194.pdf",
+   "said": "equal to or exceeds 75 megawatts (MW) ... effective 10/08/2026 (P-58481) ... $50,000 per MW of the requested peak demand ... Not later than 60 days after ERCOT issues a study report ... must return to the large load customer the remaining balance ... Section 9.2.1.1(1)(e) ... is allocated zero MW across all study years ... 50% of the financial security associated with the transmission capacity allocated by ERCOT to a large load customer that meets the criteria in ERCOT Planning Guide Section 9.2.1.1(1)(f) ... or (ii) 20% of the financial security ... Section 9.2.1.2(1) ... A large load customer that does not withdraw its interconnection request before the deadline to execute a SLLIA and does not execute a SLLIA before the deadline ... may be deemed to have forfeited any financial security"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Texas's interconnection rule for large loads took effect. A customer of 75 megawatts (MW) or more must post security of USD 50,000 per MW. The rule also sets what a load gets back if it withdraws from Batch Zero, the study that the Electric Reliability Council of Texas (ERCOT), the grid operator, requires before such loads can connect. The deadline to withdraw is the deadline to sign a connection agreement, 60 days after the study report. A load that ERCOT classes as advancing gets back all its security less what it owes. A committed load that was allotted capacity also loses 50% of the security tied to that capacity, and one that ERCOT classes as a load to be studied loses 20%. A load to be studied that is allotted nothing loses only what it owes. A load that neither withdraws nor signs may forfeit all its security.\" is still open as of 2026-12-16: The rule is in force. By 29 January 2027 utilities must tell ERCOT which loads withdraw or shrink before the Batch Zero study, and those get their security back less what they owe. In ERCOT's proposed schedule the last day to sign and commit after the study would be 7 December 2027. ERCOT counts 14 committed loads, for 6,183 MW.",
+   "url": "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF",
+   "said": "Committed Large Load - 9.2.1.1(1)(f) 6183 MW, 14 projects ... Financial security is returned for the ... withdrawn or reduced ... less ... amounts owed. ... Jan. 29,2027 Deadline for TSP/DSP to inform ERCOT a Large Load is ... reducing, withdrawing, or changing load composition ... Dec. 7,2027 Large Load commitment deadline 60-day window, PG 9.3.1(2)(c); P. U.C. Subst. R. 25.194"
+  }
+ ]
+}

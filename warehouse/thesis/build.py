@@ -411,7 +411,9 @@ class Researcher:
     def source_list(self):
         out = []
         for s in self.sources.values():
-            cited = " | ".join(c[:SPAN_CHARS] for c in s["cited"][:MAX_SPANS])  # session 30 (B5): capped
+            # session 30 (B5): capped; chain 975 (all five writers of try 0: "S37 As pa", "Diameter Capital Partners agree"):
+            # a passage is cut at a word, with " ..."; a page a second reader checked is given at twice the length
+            cited = " | ".join(title_cut(" ".join(c.split()), SPAN_CHARS * (2 if s.get("checked") else 1)) for c in s["cited"][:MAX_SPANS])
             out.append(f"{s['id']} | {title_cut(s['title'], 120)} | {s['url']}" + (f" | cited: {cited}" if cited else ""))
         return "\n".join(out)
 
@@ -586,6 +588,20 @@ def capital_checked(r, x, log):
         investors = "; ".join(dict.fromkeys(kept))
     if (x["investors"] or "").strip().lower().startswith(("not disclosed", "not named")):
         investors = "not disclosed"  # a statement that none is named, not a name: kept as the builder's standard phrase
+    # chain 975 (home solar try 3: "Lenders not named; Breakwall is their agent" printed as "Breakwall is their agent", "ARC and
+    # certain co-investors" as "ARC", "Two Fortune 1000 companies, not named" as "not disclosed"): what the page says of holders
+    # it does not name stays with the names
+    given = (x["investors"] or "").strip()
+    unnamed = re.match(r"((?:one|two|three|four|five|six|several|\d+|buyers|lenders|an?)\b[^;]*?),? (?:not|none) named\b", given, re.I)
+    if not spans and unnamed:
+        words = [w for w in re.findall(r"[a-z0-9]{4,}", unnamed.group(1).lower()) if w not in ("buyers", "lenders", "investors", "several")]
+        if all(w.rstrip("s") in pool for w in words):
+            rest = "; ".join(n for n in investors.split("; ") if n and n != "not disclosed" and _norm(n) not in _norm(unnamed.group(1)))
+            investors = f"{unnamed.group(1)}, not named" + (f"; {rest}" if rest else "")
+    elif not spans and investors:
+        more = re.search(r"\band (?:certain |other |its )?(?:existing |new )?(co-investors|others|other investors|existing investors)\b", given, re.I)
+        if more and re.sub(r"s$", "", more.group(1).lower()) in pool and more.group(1).lower() not in investors.lower():
+            investors += f", with {more.group(1).lower()}"
     if x.get("date_span"):
         date = x["date"] if _norm(x["date_span"]) in pool else ""
     else:
@@ -601,7 +617,7 @@ def capital_checked(r, x, log):
 # listed when the report's own incumbents give it a ticker or a kind that says public or listed, or when the SEC's list of
 # tickers (warehouse/raw/sec_edgar/company_tickers_exchange_*.json, the newest, written by connectors/sec_edgar.py) has it
 # on an exchange.
-VENTURE = re.compile(r"\b(pre-?seed|seed|series|venture)\b", re.I)
+VENTURE = re.compile(r"\b(pre-?seed|seed|series|(?<!joint )venture)\b", re.I)
 LISTED_KIND = re.compile(r"\b(public(ly)?|listed|exchange|NASDAQ|NYSE|TSX|LSE)\b", re.I)
 NOT_LISTED = re.compile(r"\b(private(ly)?|not (publicly )?(listed|traded)|unlisted|pre-IPO)\b", re.I)
 TICKER = re.compile(r"(?:[A-Za-z]+\s*:\s*)?[A-Z][A-Z0-9.\-]{0,9}")
@@ -693,7 +709,9 @@ def listed_rounds(rounds, players, log, sec=None):
                 listed.setdefault(k, why)
     kept = []
     for x in rounds or []:
-        if VENTURE.search(x.get("kind") or ""):
+        # chain 975 (RNG: OPAL's USD 180 million preferred stock facility, "partly redeeming Series A Preferred Units", dropped as
+        # a venture round): a facility, notes or a loan is a listed company's own financing, whatever it repays
+        if VENTURE.search(x.get("kind") or "") and not re.match(r"(?:an? )?(?:[\w-]+ ){0,4}(?:facility|notes?|loans?|bonds?)\b", x.get("kind") or "", re.I):
             keys = corp_keys(x.get("company"))
             why = next((listed[k] for k in keys if k in listed), "") or next((sec[k] for k in keys if k in sec), "")
             if why:
@@ -753,6 +771,10 @@ def incumbents_checked(players, log, sec=None, tickers=None):
             if NOT_LISTED.search(kind) or not kind.strip():
                 p["kind"] = f"listed on {ex}" if ex else "listed"
                 log(f"    incumbent {name}: kind {kind!r} -> {p['kind']!r} ({hit})")
+        elif re.match(r"[A-Z]{2,}[A-Za-z ]*:", old) and not re.match(r"(?:NYSE|NASDAQ|OTC|CBOE)", old, re.I):
+            # chain 975 (uranium try 0: "ASX: PEN" blanked as Penumbra's PEN, "ASX: BOE" as a BlackRock trust's): the SEC's
+            # list says nothing of another country's exchange
+            log(f"    incumbent {name}: ticker {old!r} is on an exchange outside the SEC's list; kept as written")
         elif TICKER.fullmatch(old) and old.upper() not in ("NA", "NONE", "TBD"):
             tk = old.split(":", 1)[-1].strip().upper()
             holder = tickers.get(tk, "")
@@ -1041,7 +1063,14 @@ OIL_GAS = re.compile(r"^(gas|oil|lng|pipelines?|petroleum|crude|methane|natural|
 OIL_GAS_TITLE = r"natural gas|crude oil|\boil and gas\b|\bpipeline|petroleum|\bLNG\b|offshore oil|oil and natural gas"
 
 
-def policy_candidates(niche_words):
+# chain 975: words of a niche's name that say nothing of which niche it is (measured on the monitor's 2,261 actions of 21
+# December 2026: public 298, natural gas 99, plants 24 of other fuels, connect 26)
+COMMON_POLICY_WORDS = {"public", "power", "energy", "electric", "electricity", "plant", "plants", "project", "projects", "new", "time", "grid", "gas", "natural", "federal", "tax",
+                       "credit", "after", "from", "that", "the", "where", "goes", "made", "and", "for", "use", "home", "supply", "supplies", "fuel", "production", "year", "leave", "leaving",
+                       "connect", "connecting", "texas", "california", "states", "united", "america", "fast", "market", "markets", "service", "wind", "solar"}
+
+
+def policy_candidates(niche_words, most=40):
     path = os.path.join(TABLE_DIR or ip.OUT_DIR, "policy_actions.csv")
     if not os.path.exists(path):
         return pd.DataFrame()
@@ -1057,7 +1086,7 @@ def policy_candidates(niche_words):
     if not any(OIL_GAS.search(w) for w in niche_words):
         m = m[~m["title"].str.contains(OIL_GAS_TITLE, case=False, regex=True)]
     m = m.assign(sig=pd.to_numeric(m["significance"], errors="coerce").fillna(0)).sort_values("sig", ascending=False)
-    return m.head(40)
+    return m.head(most)
 
 
 def main(argv=None):

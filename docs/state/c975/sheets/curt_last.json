@@ -1,0 +1,37 @@
+{
+ "key": "curt",
+ "niche": "Curtailed wind and solar power and where the surplus goes",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.status",
+   "claim": "Arevon Energy: is Private, today",
+   "url": "https://arevonenergy.com/wp-content/uploads/2023/08/2022-Arevon-Sustainability-Report.pdf",
+   "said": "Arevon Energy, Inc. is owned by three investors: APG, CalSTRS"
+  },
+  {
+   "id": "c1.owner",
+   "claim": "Arevon Energy: is owned by APG, CalSTRS and a wholly owned subsidiary of ADIA, its three institutional investors",
+   "url": "https://arevonenergy.com/wp-content/uploads/2026/07/2025_Sustainability_Report_Arevon.pdf",
+   "said": "The Board of Directors consists of seven members: two Board members appointed by each of Arevon's three institutional investors - APG, CalSTRS, and a wholly owned subsidiary of ADIA."
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-11-17: Avantus announced 20-year power purchase agreements with Pacific Gas and Electric Company for Buttonbush 1A and 1B in Kern County, California: 800 MW of solar and 3,200 MWh of battery storage together.",
+   "url": "https://avantus.com/news/avantus-to-deliver-power-to-PGE",
+   "said": "November 17, 2026 - Avantus, a leading developer, owner and operator of utility-scale solar and storage projects, today announced the signing of 20-year power purchase agreements (PPAs) with Pacific Gas and Electric Company (PG&E)* for Buttonbush 1A and 1B, the initial phases of the Buttonbush Solar Center in western Kern County, California. The projects will provide a combined 800 megawatts (MW) of solar generation and 3,200 megawatt-hours (MWh) of battery storage to the state's grid"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Avantus announced 20-year power purchase agreements with Pacific Gas and Electric Company for Buttonbush 1A and 1B in Kern County, California: 800 MW of solar and 3,200 MWh of battery storage together.\" is still open as of 2026-11-17: The agreements need the approval of the California Public Utilities Commission; building is expected to start in 2027 and commercial operation in 2029.",
+   "url": "https://avantus.com/news/avantus-to-deliver-power-to-PGE",
+   "said": "Construction is expected to start in 2027, with commercial operations in 2029. ... * The Power Purchase Agreements are subject to approval by the California Public Utilities Commission (CPUC)."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"CAISO and Southwest Power Pool submitted a joint report to the Federal Energy Regulatory Commission on the seams between their Western markets.\" is still open as of 2026-10-22: The work goes on: at their fourth joint workshop the two operators asked for written comments by 5 November 2026 and planned to continue the workshops in 2027.",
+   "url": "https://www.caiso.com/documents/presentation-joint-market-seams-workshop-oct-22-2026.pdf",
+   "said": "Joint Market Seams Workshop Western Electricity Coordinating Council (WECC), Salt Lake City, UT Workshop #4 October 22, 2026 ... Written comments are due by end of day Nov. 5, 2026. • Next meeting: The California ISO and Southwest Power Pool are planning to continue the Joint Market Seams Workshops in 2027."
+  }
+ ]
+}

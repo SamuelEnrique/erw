@@ -1,0 +1,235 @@
+{
+ "key": "curt",
+ "niche": "Curtailed wind and solar power and where the surplus goes",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Base Power: what it does in the niche: Texas company that puts batteries in homes, sells the homes their power and runs the batteries as one fleet for the grid; it counts more than 40,000 homes and USD 2.5 billion raised to date (as of 2026-12-22)",
+   "url": "https://www.basepowercompany.com/careers",
+   "said": "Build the future of American power ... 2023 Founded in Austin, TX $2.5B Raised to date ... 40,000+ Homes powered ... Base Power is deploying a network of distributed batteries to protect American families from outages"
+  },
+  {
+   "id": "c1.status",
+   "claim": "Base Power: is Private, today",
+   "url": "https://www.lsvp.com/companies/base-power.md",
+   "said": "# Base Power ... **Status:** Private"
+  },
+  {
+   "id": "c1.owner",
+   "claim": "Base Power: its named investors include Ribbit Capital, Addition, Valor Equity Partners and JPMorganChase's Strategic Investment Group (leads of the Series D), with Andreessen Horowitz, Altimeter, D1, Sands, Coatue, Energy Impact Partners, Thrive, Lightspeed and CapitalG among others",
+   "url": "https://jobs.a16z.com/company/base-power",
+   "said": "3 Aug 2026 Series D Raised $1B Valuation $13B post-money Led by Ribbit, Addition, Valor, and JPMorganChase's Strategic Investment Group; a16z participated. Other investors included Altimeter, D1, Sands, Coatue, Layer Global, Energy Impact Partners, Thrive, Lightspeed, Trust Ventures, and CapitalG."
+  },
+  {
+   "id": "c1.round",
+   "claim": "Base Power: its latest funding round is Series D, USD 1 billion at a valuation of USD 13 billion after the money, 2026-08-03, from led by Ribbit Capital, Addition, Valor Equity Partners and JPMorganChase's Strategic Investment Group",
+   "url": "https://jobs.a16z.com/company/base-power",
+   "said": "3 Aug 2026 Series D Raised $1B Valuation $13B post-money Led by Ribbit, Addition, Valor, and JPMorganChase's Strategic Investment Group; a16z participated. Other investors included Altimeter, D1, Sands, Coatue, Layer Global, Energy Impact Partners, Thrive, Lightspeed, Trust Ventures, and CapitalG."
+  },
+  {
+   "id": "c2.role",
+   "claim": "Pacific Gas and Electric Company: what it does in the niche: California utility that signed 20-year agreements in November 2026 to buy the output of 800 MW of solar and 3,200 MWh of batteries that Avantus is to build in Kern County; the agreements are subject to approval by the California Public Utilities Commission (as of 2026-11-17)",
+   "url": "https://avantus.com/news/avantus-to-deliver-power-to-PGE",
+   "said": "today announced the signing of 20-year power purchase agreements (PPAs) with Pacific Gas and Electric Company (PG&E)* for Buttonbush 1A and 1B ... a combined 800 megawatts (MW) of solar generation and 3,200 megawatt-hours (MWh) of battery storage ... * The Power Purchase Agreements are subject to approval by the California Public Utilities Commission (CPUC)."
+  },
+  {
+   "id": "c2.status",
+   "claim": "Pacific Gas and Electric Company: is Subsidiary, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498026000056/pge-q32026pressrelease.htm",
+   "said": "It is the parent company of Pacific Gas and Electric Company, an energy company that serves 16 million Californians"
+  },
+  {
+   "id": "c2.owner",
+   "claim": "Pacific Gas and Electric Company: is owned by PG&E Corporation",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498026000056/pge-q32026pressrelease.htm",
+   "said": "PG&E Corporation (NYSE: PCG) is a holding company headquartered in Oakland, California. It is the parent company of Pacific Gas and Electric Company"
+  },
+  {
+   "id": "c3.role",
+   "claim": "Crusoe: what it does in the niche: Develops the two AI data centers, of 265 MW and 260 MW, that Texas approved behind the meter of the 265.5 MW Goodnight wind farm in Armstrong County; Ensign Infrastructure is to run them (as of 2026-07-24)",
+   "url": "https://interchange.puc.texas.gov/Documents/59220_69_1668205.PDF",
+   "said": "a generating facility in Armstrong County with two intermittent, non-dispatchable wind generation resources that provide a total of 265.5 megawatts (MW) of generating capacity. ... Crusoe is the current owner and developer of two AI data-center complexes located in Armstrong County: a 265-MW data center complex referred to as \"the Crusoe One Load\" and a 260-MW AI data-center complex referred to as \"the Crusoe Two Load.\" Both the Crusoe One and Crusoe Two loads are co-located with GOODNIT1. ... Ensign is the intended large load customer"
+  },
+  {
+   "id": "c3.status",
+   "claim": "Crusoe: is Private, today",
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+   "said": "today announced the initial closing of its anticipated $3.9 billion Series F funding round, at a $30.9 billion post-money valuation"
+  },
+  {
+   "id": "c3.owner",
+   "claim": "Crusoe: its named investors include Atreides Management, Mubadala Capital, Valor Equity Partners, Founders Fund, GIC, NVIDIA, Qatar Investment Authority, Radical Ventures and TPG, among others",
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+   "said": "The oversubscribed round was co-led by Atreides Management, Mubadala Capital, and Valor Equity Partners, alongside significant backing from new and existing investors including Founders Fund, GIC, NVIDIA, Qatar Investment Authority (QIA), Radical Ventures, and TPG."
+  },
+  {
+   "id": "c3.round",
+   "claim": "Crusoe: its latest funding round is Series F, USD 3.9 billion for the whole round, at a valuation of USD 30.9 billion after the money, 2026-09-17, from Atreides Management, Mubadala Capital and Valor Equity Partners (co-leads), with Founders Fund, GIC, NVIDIA, Qatar Investment Authority, Radical Ventures and TPG among others",
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+   "said": "September 17, 2026 - Crusoe, the industry's first vertically-integrated AI infrastructure provider, today announced the initial closing of its anticipated $3.9 billion Series F funding round, at a $30.9 billion post-money valuation. The oversubscribed round was co-led by Atreides Management, Mubadala Capital, and Valor Equity Partners, alongside significant backing from new and existing investors including Founders Fund, GIC, NVIDIA, Qatar Investment Authority (QIA), Radical Ventures, and TPG."
+  },
+  {
+   "id": "c4.role",
+   "claim": "Bright Horizon Energy Corporation (formerly Black Hills Corporation; EDGAR CIK 1130464): what it does in the niche: Utility group formed on 13 November 2026, when Black Hills Corporation merged with NorthWestern Energy Group and took this name; its NorthWestern Energy plans to raise the power that can flow between Montana and Wyoming without a new line (as of 2026-11-13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1130464/000110465926127601/tm2629827d1_8k.htm",
+   "said": "Bright Horizon Energy Corporation, a South Dakota corporation formerly known as Black Hills Corporation ... completed its previously announced all-stock merger with NorthWestern Energy Group, Inc. ... with NorthWestern continuing as the surviving entity and a direct wholly owned subsidiary of the Company"
+  },
+  {
+   "id": "c4.status",
+   "claim": "Bright Horizon Energy Corporation (formerly Black Hills Corporation; EDGAR CIK 1130464): is Public, listed as NYSE: HZN, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1130464/000110465926127601/tm2629827d1_8k.htm",
+   "said": "Common stock of $1.00 par value HZN The New York Stock Exchange ... Bright Horizon Energy Corporation, a South Dakota corporation formerly known as Black Hills Corporation"
+  },
+  {
+   "id": "c5.role",
+   "claim": "NorthWestern Energy: what it does in the niche: Utility that plans to raise the power that can flow between Montana and Wyoming without a new line; the U.S. Department of Energy selected the project, for which it asked USD 26,500,000 of a total of USD 53,000,000 (as of 2026-09)",
+   "url": "https://www.energy.gov/documents/selected-applications-de-foa-003580-spark",
+   "said": "Prime Applicant: NorthWestern Energy Project Title: Enhancing Inter-State Transfer Capability Between Montana and Wyoming through Advanced Power Flow Control and Dynamic Line Rating ... Federal Funds Requested: $ 26,500,000 Total Project Value: $ 53,000,000"
+  },
+  {
+   "id": "c5.status",
+   "claim": "NorthWestern Energy: is Subsidiary, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1130464/000110465926127601/tm2629827d1_8k.htm",
+   "said": "completed its previously announced all-stock merger with NorthWestern Energy Group, Inc. ... with NorthWestern continuing as the surviving entity and a direct wholly owned subsidiary of the Company"
+  },
+  {
+   "id": "c5.owner",
+   "claim": "NorthWestern Energy: is owned by Bright Horizon Energy Corporation, since the merger of 13 November 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1130464/000110465926127601/tm2629827d1_8k.htm",
+   "said": "Bright Horizon Energy Corporation, a South Dakota corporation formerly known as Black Hills Corporation ... completed its previously announced all-stock merger with NorthWestern Energy Group, Inc. ... with NorthWestern continuing as the surviving entity and a direct wholly owned subsidiary of the Company"
+  },
+  {
+   "id": "c6.role",
+   "claim": "Pattern Energy: what it does in the niche: Built and runs SunZia, about 3,650 MW of wind in New Mexico and the 550-mile line that carries it to Arizona and the western grid, CAISO's included; fully operational since June 2026 (as of 2026-06-18)",
+   "url": "https://patternenergy.com/sunzia-comes-online/",
+   "said": "The approximately 3,650-megawatt (MW) wind project and 550-mile high-voltage direct current (HVDC) transmission line that comprise SunZia are generating and delivering affordable, American-made energy from New Mexico to Arizona and to customers across the western grid."
+  },
+  {
+   "id": "c6.status",
+   "claim": "Pattern Energy: is Private, today",
+   "url": "https://patternenergy.com/sunzia-comes-online/",
+   "said": "Pattern Energy is one of the world's largest privately owned developers and operators of clean energy and transmission infrastructure."
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-08-03: Base Power, which puts batteries on homes and sells them electricity, raised USD 1 billion in a Series D at a valuation of USD 13 billion after the money. Ribbit, Addition, Valor and JPMorganChase's Strategic Investment Group led it.",
+   "url": "https://jobs.a16z.com/company/base-power",
+   "said": "3 Aug 2026 Series D Raised $1B Valuation $13B post-money Led by Ribbit, Addition, Valor, and JPMorganChase's Strategic Investment Group; a16z participated. Other investors included Altimeter, D1, Sands, Coatue, Layer Global, Energy Impact Partners, Thrive, Lightspeed, Trust Ventures, and CapitalG."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Base Power, which puts batteries on homes and sells them electricity, raised USD 1 billion in a Series D at a valuation of USD 13 billion after the money. Ribbit, Addition, Valor and JPMorganChase's Strategic Investment Group led it.\" is done, and nothing later changed it: The round followed a Series C of USD 1 billion in October 2025, which Addition led.",
+   "url": "https://jobs.a16z.com/company/base-power",
+   "said": "8 Oct 2025 Series C Raised $1B ... Led by Addition, with a16z participating."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-11: CAISO curtailed 301,100 MWh of wind and solar power in November 2026, 192,400 MWh of it solar and 108,700 MWh wind, while prices were below zero in only 0.09257% of its five-minute intervals.",
+   "url": "https://www.caiso.com/documents/monthly-renewables-performance-report-nov-2026.html",
+   "said": "192400MWh Nov Solar Energy Curtailed ... 108700MWh Nov Wind Energy Curtailed ... 0.09257% Percent of 5-min Intervals with Negative Prices ... 301100MWh Nov Wind and Solar Energy Curtailed"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"CAISO curtailed 301,100 MWh of wind and solar power in November 2026, 192,400 MWh of it solar and 108,700 MWh wind, while prices were below zero in only 0.09257% of its five-minute intervals.\" is done, and nothing later changed it: In May 2026, when it curtailed 1,447,540 MWh, prices were below zero in 22.03% of the intervals.",
+   "url": "https://www.caiso.com/documents/monthly-renewables-performance-report-may-2026.html",
+   "said": "22.03% Percent of 5-min Intervals with Negative Prices ... 1447540MWh May Wind and Solar Energy Curtailed"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-12: CAISO's Key Statistics sheet counts 310,250 MWh of wind and solar power curtailed in November 2026, a little more than the monthly renewables report of the same operator does.",
+   "url": "https://www.caiso.com/documents/key-statistics-nov-2026.pdf",
+   "said": "Nov. 2026 curtailment: 310,250 MWh"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"CAISO's Key Statistics sheet counts 310,250 MWh of wind and solar power curtailed in November 2026, a little more than the monthly renewables report of the same operator does.\" is done, and nothing later changed it: A year before, the same sheet counted 28,933 MWh for November 2025, about a tenth as much and the lowest month of 2025 to then.",
+   "url": "https://www.caiso.com/documents/key-statistics-nov-2025.pdf",
+   "said": "919,020 curtailment totals November 2025 800,000 738,184 Learn about curtailment and curtailment: managing the evolving grid. 28,933 MWh 502,516 451,683 253,672 256,407 179,640 145,471 130,267 130,117 Feb Mar"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-10-28: Batteries took power equal to about 10 percent of demand in CAISO's Western market between 9 a.m. and 1 p.m. in 2025, when solar output is highest, CAISO's market monitor reported.",
+   "url": "https://www.caiso.com/documents/2025-special-report-on-battery-storage-oct-28-2026.pdf",
+   "said": "From hours-ending 10 to 13, battery charging represented around 10 percent of load in the ISO market footprint in 2025."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Batteries took power equal to about 10 percent of demand in CAISO's Western market between 9 a.m. and 1 p.m. in 2025, when solar output is highest, CAISO's market monitor reported.\" was followed on 2026-11-17: In July to September 2026 batteries in California charged more in the sunny hours than a year before, the monitor reported.",
+   "url": "https://www.caiso.com/documents/2026-third-quarter-report-on-market-issues-and-performance.pdf",
+   "said": "Battery discharging increased during morning and evening hours, and battery charging increased during mid-day solar hours."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-11-17: CAISO's area sent more than 970 MW on average, net, to its neighbors in the sunny hours of July to September 2026 through the real-time Western market, and those are the hours when its exports are highest, its market monitor reported.",
+   "url": "https://www.caiso.com/documents/2026-third-quarter-report-on-market-issues-and-performance.pdf",
+   "said": "November 17, 2026 ... the CAISO balancing area exported on net over 970 MW on average out to neighboring balancing areas during the mid-day hours. These hours typically contain the highest levels of exports out of the CAISO balancing area because of significant solar production."
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"CAISO's area sent more than 970 MW on average, net, to its neighbors in the sunny hours of July to September 2026 through the real-time Western market, and those are the hours when its exports are highest, its market monitor reported.\" is done, and nothing later changed it: In May and June 2026, by the same measure, it was more than 2,300 MW.",
+   "url": "https://www.caiso.com/documents/2026-second-quarter-report-on-market-issues-and-performance.pdf",
+   "said": "Average 5-minute market WEIM exports in mid-day solar hours (May-June 2026) ... the CAISO balancing area exported on net over 2,300 MW on average out to neighboring balancing areas during the mid-day hours."
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-06: The 550-mile SunZia line, designed to bring up to 3,650 MW of New Mexico wind power to Arizona and CAISO's grid, was energized. CAISO can reach 3,167 MW of that power, it says.",
+   "url": "https://www.caiso.com/about/news/energy-matters-blog/california-iso-2026-year-in-review",
+   "said": "In June, the 550-mile SunZia transmission line was energized. It is designed to deliver up to 3,650 MW of New Mexico wind energy to Arizona and the CAISO grid, with the CAISO being able to access 3,167 MW of that power."
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"The 550-mile SunZia line, designed to bring up to 3,650 MW of New Mexico wind power to Arizona and CAISO's grid, was energized. CAISO can reach 3,167 MW of that power, it says.\" was followed on 2026-07-20: The line is in service and under CAISO's operational control. In July 2026 CAISO put its own share of the power at 2,100 MW.",
+   "url": "https://www.caiso.com/about/news/energy-matters-blog/new-sunzia-transmission-line-is-a-plus-for-reliability-and-affordability",
+   "said": "has been energized and put under the ISO's operational control ... The 550-mile line has been designed to deliver up to 3,650 megawatts (MW) of New Mexico wind energy to Arizona and the CAISO grid, and the CAISO's share of that power is 2,100 MW."
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-01-28: Jupiter Power, a battery owner based in Austin, closed a USD 500 million revolving loan and letter of credit facility, up from USD 225 million in September 2024. Barclays, HSBC, ING Capital, Societe Generale and SMBC arranged it.",
+   "url": "https://jupiterpower.io/jupiter-power-secures-500-million-in-upsized-corporate-credit-facility-to-accelerate-portfolio-expansion/",
+   "said": "has closed a $500 million Senior Secured Green Revolving Loan and Letter of Credit Facility (the \"Facility\"), upsizing the company's existing $225 million facility originally closed in September 2024. ... Barclays Bank PLC, HSBC Bank USA, ING Capital LLC, National Association, Societe Generale and SMBC acted as Coordinating Lead Arrangers. HSBC Bank USA, National Association also served as Administrative Agent and Collateral Agent."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"Jupiter Power, a battery owner based in Austin, closed a USD 500 million revolving loan and letter of credit facility, up from USD 225 million in September 2024. Barclays, HSBC, ING Capital, Societe Generale and SMBC arranged it.\" was followed on 2026-11-16: Jupiter Power ordered 16 GWh of batteries, to be made in Indiana, from Samsung SDI for delivery over three years from 2029.",
+   "url": "https://jupiterpower.io/samsung-sdi-secures-16-gwh-lfp-battery-order-from-jupiter-power-in-u-s/",
+   "said": "SAMSUNG SDI will supply a total of 16 GWh of LFP batteries over three years starting in 2029 for Jupiter Power’s large-scale ESS projects in the U.S. ... The LFP batteries for Jupiter Power will be produced in Indiana."
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-09-16: Jupiter Power, a battery owner based in Austin, announced USD 1.4 billion of financing for ten battery projects in Texas and Michigan. It closed in four deals between April and July 2026: project loans, tax equity bridge loans and a private sale of notes.",
+   "url": "https://jupiterpower.io/jupiter-power-secures-1-4-billion-in-project-financing-for-ten-utility-scale-battery-energy-storage-projects/",
+   "said": "Austin, TX - September 16, 2026 - Jupiter Power LLC (“Jupiter Power”) today announced the closing of $1.4 billion in financing across four separate transactions, supporting ten utility-scale battery energy storage system (BESS) projects in Texas and Michigan ... The transactions include senior secured project debt, tax equity bridge loans, and an investment-grade U.S. private placement ... Closing between April and July 2026"
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"Jupiter Power, a battery owner based in Austin, announced USD 1.4 billion of financing for ten battery projects in Texas and Michigan. It closed in four deals between April and July 2026: project loans, tax equity bridge loans and a private sale of notes.\" is done, and nothing later changed it: The largest of the four, USD 536 million lent by HSBC and SMBC, pays for three more batteries in Texas: Tidwell Prairie II, Bee Branch and Barton Branch. AB CarVal and Nuveen bought USD 281 million of notes. ING Capital and Societe Generale lent USD 294 million, and Societe Generale and MUFG arranged USD 258 million.",
+   "url": "https://jupiterpower.io/jupiter-power-secures-1-4-billion-in-project-financing-for-ten-utility-scale-battery-energy-storage-projects/",
+   "said": "a $536 million senior secured facility ... This will finance the construction of three other Texas projects, Tidwell Prairie II, Bee Branch and Barton Branch. HSBC Bank US, N.A. and SMBC served as lenders. ... a $281 million senior secured note issuance ... AB CarVal and Nuveen served as note purchasers ... a $294 million financing package ... ING Capital and Societe Generale served as lenders. ... a $258 million senior secured facility ... Societe Generale and MUFG served as Coordinating Lead Arrangers."
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-12-01: MN8 Energy, an owner of solar plants and batteries with a battery in California, completed its merger with Greenbacker Renewable Energy Company, a deal in cash and equity valued at up to approximately USD 375 million.",
+   "url": "https://mn8.com/mn8-energy-closes-greenbacker-acquisition-creating-a-top-tier-american-power-platform/",
+   "said": "December 1st, 2026 - MN8 Energy Holdings LLC (MN8) ... has completed its acquisition of Greenbacker Renewable Energy Company LLC (Greenbacker) in a cash-and-equity transaction valued at up to approximately $375 million. ... The combined company owns and operates more than 6 gigawatts of solar, battery storage, wind and distributed generation projects ... a 100-megawatt battery online in California."
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"MN8 Energy, an owner of solar plants and batteries with a battery in California, completed its merger with Greenbacker Renewable Energy Company, a deal in cash and equity valued at up to approximately USD 375 million.\" is done, and nothing later changed it: MN8 paid about USD 84.6 million in cash and gave Greenbacker's holders about 243.3 million of its own units. Part of the cash came from a USD 225.0 million loan it took on 24 November 2026, with MUFG Bank as administrative agent.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2136853/000213685326000005/mn8-20261124.htm",
+   "said": "On November 24, 2026, MN8 Energy entered into a Credit Agreement ... the lenders party thereto and MUFG Bank, Ltd., as administrative agent, which provides for a $225.0 million term loan facility ... will be used to fund a portion of the Merger ... MN8 paid approximately $84.6 million in cash and issued approximately 243.3 million MN8 Common Units as closing consideration."
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-09-17: Crusoe, developer of the two data centers beside the Goodnight wind farm in Texas, announced the first closing of a Series F round that it anticipated at USD 3.9 billion in all, at a valuation of USD 30.9 billion after the money. Atreides Management, Mubadala Capital and Valor Equity Partners led it.",
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+   "said": "September 17, 2026 - Crusoe, the industry's first vertically-integrated AI infrastructure provider, today announced the initial closing of its anticipated $3.9 billion Series F funding round, at a $30.9 billion post-money valuation. The oversubscribed round was co-led by Atreides Management, Mubadala Capital, and Valor Equity Partners"
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"Crusoe, developer of the two data centers beside the Goodnight wind farm in Texas, announced the first closing of a Series F round that it anticipated at USD 3.9 billion in all, at a valuation of USD 30.9 billion after the money. Atreides Management, Mubadala Capital and Valor Equity Partners led it.\" was followed on 2026-10-22: Crusoe wrote in October 2026 that the USD 3.9 billion round had closed in September.",
+   "url": "https://www.crusoe.ai/resources/newsroom/neuberger-and-crusoe-announce-700-million-facility",
+   "said": "October 22, 2026 ... following the close of a $3.9 billion Series F round in September 2026 at a $30.9 billion post-money valuation."
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "key": "pellets",
+ "niche": "US wood pellet production for export",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1.state",
+   "claim": "the event \"Alabama proposed a consent order with a USD 40,000 penalty for CM Biomass because its Crossville pellet mill failed particulate tests in July and December 2025; the mill passed a further test on 17 December 2025, before the order was proposed.\" was followed on 2026-08-05: Alabama issued the order to CM Biomass, number 26-069-CAP, with the USD 40,000 penalty.",
+   "url": "https://adem.alabama.gov/sites/default/files/2026-10/2026orders.pdf",
+   "said": "26-069-CAP CM Biomass 08/05/2026 $40,000"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Drax began a consultation in the UK, and told staff in North America of changes, that could cut more than 350 jobs across the group.\" was followed on 2026-11-23: Drax aimed at lasting savings of more than GBP 150 million a year from 2029, measured against 2024.",
+   "url": "https://www.drax.com/wp-content/uploads/2026/11/Drax-CMD-November-2026-qai-compressed.pdf",
+   "said": "Cost reductions delivering structural savings aligned with strategy for growth Targeting annual structural savings of >£150m pa from 2029 vs 2024 base"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-12-15: The European Commission said the deforestation regulation begins to apply on 30 December 2026, to wood among other goods, and that companies which buy from countries it rates low risk may use a simplified due diligence.",
+   "url": "https://environment.ec.europa.eu/news/groundbreaking-eu-deforestation-law-apply-end-year-2026-12-15_en",
+   "said": "The EU Deforestation Regulation (EUDR) will gradually begin to apply from 30 December onwards. ... The Regulation covers seven commodities most linked to deforestation and forest degradation: cattle, oil palm, soy, coffee, cocoa, rubber, and wood, and some products made from them. ... It classifies each country as high, standard, or low risk. Operators sourcing from low-risk countries will be able to benefit from simplified due diligence."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"The European Commission said the deforestation regulation begins to apply on 30 December 2026, to wood among other goods, and that companies which buy from countries it rates low risk may use a simplified due diligence.\" is still open as of 2026-12-21: The United States is in the low risk category on the Commission's list.",
+   "url": "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation/eudr-cooperation-and-partnerships/country-classification-list_en",
+   "said": "Country Classification List The benchmarking system classifies countries according to the level of risk of producing commodities covered by the scope of EUDR that are not deforestation-free. ... United States of America low risk category"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"The European Union's second amendment of its deforestation regulation, which covers wood, put off its start to 30 December 2026 for large and medium-sized companies and 30 June 2027 for small ones not already under the older timber rules, and changed the due diligence duties.\" is still open as of 2026-12-21: A buyer that sources only from low-risk countries is spared the risk assessment and the risk mitigation, but must still gather the information and give the place where the wood was grown; one due diligence statement can cover many shipments over up to a year.",
+   "url": "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation/understand-due-diligence_en",
+   "said": "Operators sourcing relevant products from countries classified as low-risk, do not need to continue to steps 2) risk assessment and 3) risk mitigation. These lighter obligations for sourcing only from low-risk countries is known as simplified due diligence (Article 13). ... A single due diligence statement (DDS) can cover multiple physical batches or shipments of relevant products. For example, where a product is placed on the EU market successively over a period of up to one year. ... There is no exception for sourcing from land in countries classified as low-risk, the place of production must always be provided."
+  }
+ ]
+}

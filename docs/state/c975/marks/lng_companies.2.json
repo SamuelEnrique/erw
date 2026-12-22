@@ -1,0 +1,242 @@
+{
+ "by": "second reader, lng_companies 2",
+ "day": "2026-12-21",
+ "marks": {
+  "c23.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c24.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c24.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c24.round": {
+   "mark": "wrong",
+   "why": "The page does not say the USD 500 million is equity, and it went to the Texas LNG project, not to Glenfarne itself; Latham & Watkins, who acted for Glenfarne, call it a financing with both preferred equity and senior financing work, so it is not shown to be the company's own latest equity round."
+  },
+  "c25.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c26.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c26.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c27.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c28.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c28.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c29.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c29.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c30.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c30.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c31.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c31.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c32.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c33.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c33.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c33.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c34.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c35.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c35.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c36.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c36.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c36.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c37.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c37.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c37.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c38.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c38.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c38.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c39.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c39.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c39.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c40.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c40.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c40.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "p1": {
+   "mark": "right",
+   "why": ""
+  },
+  "p2": {
+   "mark": "right",
+   "why": ""
+  },
+  "p3": {
+   "mark": "right",
+   "why": ""
+  },
+  "p4": {
+   "mark": "right",
+   "why": ""
+  },
+  "p5": {
+   "mark": "right",
+   "why": ""
+  },
+  "p6": {
+   "mark": "right",
+   "why": ""
+  },
+  "p7": {
+   "mark": "wrong",
+   "why": "The owners of Phase 1 (Trains 1 to 3) are missing: the same 10-K says Phase 1 is also held in a joint venture with equity partners, from which NextDecade expects at most about 20.8% of distributions, so the claim reads as if NextDecade held the first three trains alone."
+  },
+  "p8": {
+   "mark": "right",
+   "why": ""
+  },
+  "p9": {
+   "mark": "right",
+   "why": ""
+  },
+  "p10": {
+   "mark": "right",
+   "why": ""
+  },
+  "p11": {
+   "mark": "right",
+   "why": ""
+  },
+  "p12": {
+   "mark": "right",
+   "why": ""
+  },
+  "p13": {
+   "mark": "right",
+   "why": ""
+  },
+  "p14": {
+   "mark": "wrong",
+   "why": "A partner is missing: the same page says Williams holds 10% of Louisiana LNG LLC (Woodside 90%), so that company is not Woodside's alone; its notes also put Stonepeak's holding in the infrastructure company at 57% (56.84%) at 31 December 2025, expected to revert to 40% when revenue starts."
+  },
+  "p15": {
+   "mark": "right",
+   "why": ""
+  },
+  "p16": {
+   "mark": "right",
+   "why": ""
+  },
+  "p17": {
+   "mark": "right",
+   "why": ""
+  },
+  "p18": {
+   "mark": "wrong",
+   "why": "The chain stops short of the owners the page names: it goes on to say Argent LNG Holdings LLC owns a controlling equity interest in Argent LNG HoldCo LLC and Baker Hughes Energy Services LLC owns 5% of it."
+  },
+  "p19": {
+   "mark": "right",
+   "why": ""
+  },
+  "p20": {
+   "mark": "right",
+   "why": ""
+  },
+  "p21": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

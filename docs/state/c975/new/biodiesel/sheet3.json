@@ -1,0 +1,63 @@
+{
+ "key": "biodiesel",
+ "niche": "Renewable diesel and biodiesel made in the US",
+ "geography": "United States",
+ "question": "Is enough renewable diesel and biodiesel being produced and credited to fill the biomass-based diesel volumes EPA set for 2026 and 2027?",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Terviva: what it does in the niche: Grows high-yield pongamia trees, whose oil can be made into renewable diesel and aviation fuel; today it sells certified feedstock from wild-harvested pongamia beans while its planted orchards mature (as of 2026-12-21)",
+   "url": "https://www.terviva.com/energy",
+   "said": "Our high-yield pongamia trees produce substantially more oil per acre than soy, with a low carbon intensity near that of used cooking oil. ... Pongamia is a reliable, drop-in feedstock for both renewable diesel (“RD”) and Sustainable Aviation Fuel (“SAF”). ... Terviva is currently selling ISCC EU and ISCC+ certified feedstock from wild-harvested pongamia beans, while our planted orchards reach maturity."
+  },
+  {
+   "id": "c1.status",
+   "claim": "Terviva: is Private, today",
+   "url": "https://www.terviva.com/news",
+   "said": "8/5/25 Nomura announces investment in Terviva"
+  },
+  {
+   "id": "c1.owner",
+   "claim": "Terviva: its named investors include Nomura among its investors",
+   "url": "https://www.terviva.com/news",
+   "said": "8/5/25 Nomura announces investment in Terviva"
+  },
+  {
+   "id": "c1.round",
+   "claim": "Terviva: its latest funding round is Direct investment by Nomura (the page does not say in what form), not disclosed, 2025-08-04, from Nomura Holdings",
+   "url": "https://www.terviva.com/news/xwff5k6ikrnk17bghup036q56p4yev",
+   "said": "Tokyo, August 4, 2025-Nomura Holdings, Inc. today announced that it has invested in Terviva, Inc., an agricultural and food innovation company based in Alameda, California. This is Nomura’s first investment under its sustainable innovation investment scheme"
+  },
+  {
+   "id": "c2.role",
+   "claim": "NXTClean Fuels (was NEXT Renewable Fuels): what it does in the niche: Plans a renewable diesel and aviation fuel plant of up to 50,000 barrels a day at Port Westward, Oregon; its federal permit is pending and it makes no fuel yet (as of 2026-12-21)",
+   "url": "https://nxtclean.com/projects-facilities/port-westward/",
+   "said": "Our original development project is proposed for Port Westward near Clatskanie, Oregon and adjacent to the Columbia River maritime channel. If all permitting approvals are granted, this site will be the home to a renewable diesel and sustainable aviation fuel hub with production capacity of up to 50,000 barrels of clean fuel per day. ... Federal Facility Permit Pending"
+  },
+  {
+   "id": "c2.status",
+   "claim": "NXTClean Fuels (was NEXT Renewable Fuels): is Private, today",
+   "url": "https://nxtclean.com/next-renewable-fuels-agrees-to-terminate-business-combination-with-industrial-tech-acquisition-ii-inc/",
+   "said": "announced the Company has entered a mutual agreement with Industrial Tech Acquisition II, Inc. (“ITAQ”) to terminate its previously announced business combination. ... While we have made significant progress on our path towards becoming public through the SPAC process with ITAQ, the timeline in which ITAQ is required to consummate a merger has become compressed, and during this period of adverse market conditions we have agreed to terminate our proposed business combination agreement."
+  },
+  {
+   "id": "c2.owner",
+   "claim": "NXTClean Fuels (was NEXT Renewable Fuels): its named investors include Sojitz and United Airlines",
+   "url": "https://nxtclean.com/news-3/",
+   "said": "Sojitz has made a strategic investment in NEXT. ... United Airlines, an existing shareholder and strategic partner"
+  },
+  {
+   "id": "c2.round",
+   "claim": "NXTClean Fuels (was NEXT Renewable Fuels): its latest funding round is Strategic investment by Sojitz, the latest its pages tell of, not disclosed, 2023-05-30, from Sojitz",
+   "url": "https://nxtclean.com/news-3/",
+   "said": "HOUSTON, May 30, 2023 - Sojitz Corporation and its subsidiary, Sojitz Corporation of America (“Sojitz”), and NEXT Renewable Fuels, Inc. (“NEXT”) are pleased to announce that Sojitz and NEXT have entered into a strategic relationship whereby Sojitz has made a strategic investment in NEXT."
+  }
+ ],
+ "series": [
+  {
+   "id": "s2",
+   "claim": "This series measures the niche's own question, and is what its title says: Renewable diesel credited as biomass-based diesel in the year, only the largest of the groups EPA sorts it into by credits a gallon, United States (EPA). It counts: Gallons of non-ester renewable diesel for which D4 (biomass-based diesel) credits were generated in the credit year at the equivalence value of 1.7 credits a gallon. It is at least two thirds of the renewable diesel with D4 credits in every year from 2010 to 2025, and all of it only in 2016 to 2018. What EPA reports at lower values in the other years is left out: at 1.6 credits a gallon, under 60 million gallons a year up to 2022, then 555 million gallons in 2023, 525 million in 2024 and 233 million in 2025, and at 1.5, under 1 million gallons a year, in 2011 to 2014 only. EPA's records begin on 1 July 2010, so 2010 is half a year; the credit year still running is not drawn. Imports with credits are counted. (renewable diesel volume credited)",
+   "series": "erw:epa_rfs_fuel_annual|epa_rfs:d4:40|batch_volume"
+  }
+ ]
+}

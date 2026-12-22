@@ -1,0 +1,102 @@
+{
+ "by": "second reader, queue v14",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.round": {
+   "mark": "wrong",
+   "why": "The October 2024 release does give $49.5 million, but the company's own later pages put the Department of Energy grant at $45 million: the release of October 13, 2026 says 'a $45 million matching grant from the U.S. Department of Energy' and its About page today says '$45 million matching DOE funding and GRIP award recognition'."
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "wrong",
+   "why": "The release names no project: it says 'PJM Interconnection today announced that 715 new generation projects, capable of generating more than 200 GW of electricity, have qualified to be studied in the first Cycle', and that the application window had closed on April 27; the deposit, site control and backlog sentences are right."
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "key": "crude",
+ "niche": "US crude oil exports",
+ "geography": "United States",
+ "by": "session 31008, in the second reader's words",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Texas GulfLink LLC",
+   "round": {
+    "date": "2026-05-05",
+    "kind": "project funding under the trade agreement between the United States and Japan",
+    "amount": "not stated by the company",
+    "investors": "",
+    "url": "https://www.texasgulflink.com/sentinel-midstream-advances-texas-gulflink-deepwater-port/",
+    "publisher": "Sentinel Midstream",
+    "said": "May 5, 2026 ... commencement of its Texas GulfLink deepwater port (Texas GulfLink or the Project), marking a significant milestone enabled by funding received pursuant to the U.S.-Japan Trade Agreement."
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "role": "not looked at again in this fill: the store's cell stands"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "International Seaways completed its purchase of Bruton Limit",
+   "date": "2026-10-16",
+   "what": "International Seaways agreed to buy Bruton Limited, a shipowner listed in Oslo with 4 new very large crude carriers, in deals that value it at about USD 370 million. About 96% of the price was to be paid in some 3.12 million of its own shares, 0.0519 for each Bruton share, and the rest in cash.",
+   "kind": "acquisition or merger",
+   "parties": "International Seaways, Bruton Limited",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926116371/tm2627713d1_ex99-1.htm",
+   "title": "International Seaways Expands VLCC Fleet Through Strategic Combination with Bruton Limited",
+   "said": "the execution of agreements to acquire Bruton Limited (OSL: BRUT) (\"Bruton\"), in a series of transactions that values Bruton at approximately $370 million. The transaction combines Bruton's 4 VLCC vessels, including newbuildings ... in exchange for 0.0519 INSW shares for each Bruton share held ... Seaways expects to issue approximately 3.12 million INSW shares in the Transactions, representing approximately 96% of the aggregate consideration payable in the Transactions, with the remainder settled in cash.",
+   "publisher": "International Seaways (release filed with the SEC)",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-02",
+    "what": "The purchase closed on 2 November 2026. One ship was at sea and 3 were still being built, with USD 279 million left to pay the builders. International Seaways gave about 1.6 million shares in October and expects to give about 1.1 million more for the rest, the final number still to be set, and holders of 10,000 Bruton shares or fewer got USD 6.3044 a share in cash.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123078/insw-20260930x10q.htm",
+    "said": "for 0.05190 shares of INSW’s common stock ... with the issuance of approximately 1.6 million shares of INSW Common Stock. ... on November 2, 2026, Merger Sub merged with and into Bruton ... held by a holder of 10,000 or fewer Bruton Common Shares received cash consideration of $6.3044 per share ... with the issuance of approximately 1.1 million additional shares of INSW Common Stock ... one 2026-built, scrubber-fitted, dual-fuel (LNG) VLCC and three VLCC newbuildings ... The remaining commitments on the contracts for the construction of the three VLCC newbuilds total $279 million",
+    "publisher": "International Seaways (10-Q)"
+   }
+  },
+  {
+   "gap": "A federal appeals court vacated the record of decision by wh",
+   "date": "2026-08-12",
+   "what": "A federal appeals court vacated the record of decision by which the government had approved the Texas GulfLink crude export port in 2025, and sent the application back. The port's pipeline would cross that of another planned port, SPOT, and the law allows only one deepwater port to an area. It would have crossed the line of a third, Texas COLT, whose application had been withdrawn.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "US Court of Appeals for the Fifth Circuit; Citizens for Clean Air & Clean Water in Brazoria County; Maritime Administration; Texas GulfLink (Sentinel Midstream)",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-60202-CV0.pdf",
+   "title": "Citizens for Clean Air & Clean Water in Brazoria County v. US Department of Transportation, No. 25-60202",
+   "said": "In 2025, the Secretary approved Intervenor Texas GulfLink, LLC's application to construct a deepwater port, even though its proposed pipeline would intersect with another deepwater port's pipeline. ... its proposed pipeline would cross both SPOT's and Texas COLT's pipelines ... Texas COLT ultimately withdrew its application ... Texas GulfLink's application area, properly drawn, would have intersected with SPOT's planned pipeline; thus, MARAD's ROD approving Texas GulfLink's application violated the DWPA's requirement that only one deepwater port be approved per application area. Accordingly, we GRANT the petition for review, VACATE the ROD, and REMAND for further proceedings.",
+   "publisher": "US Court of Appeals for the Fifth Circuit",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-11",
+    "what": "SPOT, the port whose pipeline stood in the way, gave up its license with effect from 11 December 2026, and the government withdrew its approval of 2022.",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/html/2026-25682.htm",
+    "publisher": "Maritime Administration (Federal Register, 91 FR 83400)",
+    "said": "The surrender of the license and cancellation of all actions related to the license are effective December 11, 2026. ... MARAD has approved the surrender of the April 8, 2024, deepwater port license and rescinded the November 21, 2022, ROD."
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-04-24",
+   "what": "The Federal Energy Regulatory Commission set how far the ceiling on oil pipeline rates may move each year for 5 years from 1 July 2026: with producer prices for finished goods, minus 0.55%. It had proposed minus 1.42% in November 2025. The index it replaces was producer prices plus 0.78%.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Federal Energy Regulatory Commission",
+   "law": true,
+   "rank": 2,
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-28/html/2026-08264.htm",
+   "title": "Five-Year Review of the Oil Pipeline Index, final rule (91 FR 22920)",
+   "said": "establishes an index level of Producer Price Index for Finished Goods minus 0.55% (PPI-FG-0.55%) for the five-year period beginning July 1, 2026. ... On November 20, 2025, the Commission issued a Notice of Proposed Rulemaking ... proposal to adopt an index level of Producer Price Index for Finished Goods minus 1.42% ... In the 2020 review, the Commission established an index level of PPI-FG + 0.78% for the five-year period beginning July 1, 2021. ... Five-Year Review of the Oil Pipeline Index Docket No. RM26-6-000 (Issued April 24, 2026)",
+   "publisher": "Federal Energy Regulatory Commission (Federal Register, 91 FR 22920)",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-05",
+    "what": "Shippers and others have asked the federal appeals court in Washington to review the order, and their petitions are pending.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000070/et-20260930.htm",
+    "said": "On April 24, 2026, the FERC issued an order setting the indexed rate at PPI-FG minus 0.55% ... shippers and other parties filed petitions for review with the D.C. Circuit challenging the Index Order. Those petitions are pending.",
+    "publisher": "Energy Transfer (10-Q for the third quarter of 2026)"
+   }
+  }
+ ],
+ "not_found": [],
+ "press_only": [],
+ "permission": [
+  {
+   "url": "https://www.mofa.go.jp/press/release/pressite_000001_02095.html",
+   "why": "Japan's Foreign Ministry on the first projects under the investment initiative, with a cost of about USD 2.1 billion for the crude export project by a search result: robots.txt answers 403, not read"
+  },
+  {
+   "url": "https://www.commerce.gov/node/7236",
+   "why": "the Commerce Department's sheet that names Texas GulfLink and USD 2.1 billion by a search result: the host is on the permission list, not asked"
+  },
+  {
+   "url": "https://ir.enterpriseproducts.com/news-releases",
+   "why": "Enterprise's releases, for its own word on the dropped port: robots.txt answers 403, not read"
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "by": "second reader, lng 1",
+ "day": "2026-12-21",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.owner": {
+   "mark": "wrong",
+   "why": "The email gives 52.6%, 24.1%, 22.8% and 0.5% as ownership interests in Commonwealth LNG, not in Caturus LLC, which it does not name; Caturus's own release of 15 May 2026 puts CPP Investments' total stake in the Caturus platform at 31%, not 22.8%."
+  },
+  "c3.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "wrong",
+   "why": "The release names some of Delfin's investors but nowhere says the company is private or unlisted, and Delfin's own company page does not say it either."
+  },
+  "c4.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.round": {
+   "mark": "wrong",
+   "why": "The page says the group agreed to invest in the first phase of the Delfin LNG project, so it is project money and not shown to be Delfin Midstream's own equity round; the only investment in the company the page mentions is Diameter's of the year before and MOL's from 2023."
+  },
+  "c5.role": {
+   "mark": "wrong",
+   "why": "The dates and trains are right, but the page does not say the terminal is in Texas: Texas appears only in the Houston office address and in a gas supplier's name."
+  },
+  "c5.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.status": {
+   "mark": "right",
+   "why": "The page's owner table is for Cameron LNG JV, which it defines as Cameron LNG Holdings, LLC; it does not name Cameron LNG, LLC. cameronlng.com names the same partners for Cameron LNG."
+  },
+  "c9.owner": {
+   "mark": "right",
+   "why": "The page's owner table is for Cameron LNG JV, which it defines as Cameron LNG Holdings, LLC; it does not name Cameron LNG, LLC. cameronlng.com names the same partners for Cameron LNG."
+  },
+  "c10.role": {
+   "mark": "wrong",
+   "why": "The 32% and 2029 are right, but the cited quarterly report never says the site is near Lake Charles (Woodside's 2025 annual report does)."
+  },
+  "c10.status": {
+   "mark": "wrong",
+   "why": "The same annual report calls Louisiana LNG Infrastructure LLC a subsidiary controlled by the Woodside Group, so its status is Subsidiary, not Private."
+  },
+  "c10.owner": {
+   "mark": "wrong",
+   "why": "The same page's notes say Stonepeak held 57% (56.84%) of the shares at 31 December 2025 and Woodside 43%, a share that moves with contributions during construction and is expected to revert to 40% once the project earns revenue; 60/40 is the agreed split, not the holding at that date."
+  },
+  "c11.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.status": {
+   "mark": "wrong",
+   "why": "The page speaks of the Bechtel group in its 2024 report ('Bechtel is a private company') and does not name Bechtel Energy Inc.; it says nothing of that company's own status, and it is more than a year old."
+  },
+  "c13.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c13.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c13.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c14.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c14.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c15.role": {
+   "mark": "wrong",
+   "why": "The page says the expansion of up to about 20 million tonnes is only being developed, before a final investment decision; the claim lists it as something the partnership owns and does not say it is unbuilt."
+  },
+  "c15.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c16.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c16.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c16.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c17.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c17.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c18.role": {
+   "mark": "wrong",
+   "why": "The stakes, the 32% and 2029 are on the page, but it never says the site is near Lake Charles (the 2025 annual report does, and that report also gives Woodside 43% of Louisiana LNG Infrastructure LLC's shares at the end of 2025 while Stonepeak funds construction)."
+  },
+  "c18.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c19.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c19.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c20.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c20.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c20.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c21.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c21.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c21.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c22.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c22.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c22.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c23.role": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

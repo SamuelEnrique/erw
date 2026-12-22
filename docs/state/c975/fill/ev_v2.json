@@ -1,0 +1,554 @@
+{
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "by": "mender, after try 2",
+ "day": "2026-12-21",
+ "companies": [
+  {
+   "name": "Electrify America",
+   "role": {
+    "value": "Operates a public network of fast chargers open to all EVs, more than 6,200 chargers at over 1,200 stations in the US and Canada; it adds about 700 chargers and 140 stations a year and expects a similar pace in 2027.",
+    "url": "https://www.prnewswire.com/news-releases/electrify-america-unveils-plans-for-continued-growth-new-flagship-station-and-next-generation-chargers-302950817.html",
+    "said": "The company currently adds about 700 chargers and 140 new stations each year and anticipates a similar pace of expansion in 2027. ... building a coast-to-coast DC fast charging network open to all EV drivers. Today, that network is one of the largest in North America, with more than 6,200 chargers at over 1,200 stations across the U.S. and Canada.",
+    "publisher": "Electrify America (PR Newswire)",
+    "as_of": "2026-11-30"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "bp pulse",
+   "role": {
+    "value": "bp's EV charging network, with 892 charging ports in the US in the Department of Energy's count of 21 December 2026.",
+    "url": "https://afdc.energy.gov/stations/charging-networks",
+    "said": "This table summarizes the EV charging networks in the Station Locator and their last import date. ... bp pulse 10/30/2023 API 12/21/2026 892 United States",
+    "publisher": "US Department of Energy, Alternative Fuels Data Center",
+    "as_of": "2026-12-21"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Blink Energy",
+   "was": "Blink Charging",
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1429764/000149315226055775/form8-k.htm",
+    "said": "Blink Energy Co., previously known as Blink Charging Co. ... will begin trading under its new name, Blink Energy Co., on The Nasdaq Stock Market LLC effective December 9, 2026. The Common Stock continues to trade on The Nasdaq Stock Market LLC under the symbol \"BLNK.\"",
+    "publisher": "Blink Energy (SEC filing)",
+    "ticker": "Nasdaq: BLNK"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "SparkCharge",
+   "round": {
+    "date": "2025-05-21",
+    "kind": "Series A-1, with a venture loan facility beside it",
+    "amount": "USD 15.5 million of equity and a USD 15 million loan",
+    "investors": "equity: Monte's Fam (lead), Collab Capital, Cleveland Avenue, Non-sibi Ventures, Elemental Impact and MarcyPen; loan: Horizon Technology Finance",
+    "url": "https://www.sparkcharge.io/post/sparkcharge-raises-30-5-million-in-capital-to-accelerate-mobile-ev-charging-expansion",
+    "said": "today announced the close of a $15.5 million Series A-1 funding round led by Monte’s Fam and $15 million venture loan facility provided by Horizon Technology Finance Corporation, totaling $30.5 million. Venture capital and strategic investment firms participated in the Series A-1, including Collab Capital, Cleveland Avenue, Non-sibi Ventures, Elemental Impact, and MarcyPen.",
+    "publisher": "SparkCharge"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "EV Realty",
+   "role": {
+    "value": "Builds and runs charging hubs shared by truck fleets: a 9 MW hub in San Bernardino, California, open since April 2026, and a second in Torrance, 9 MW with 50 ports, under construction and due to open in mid-2027.",
+    "url": "https://evrealtyus.com/2026/11/ev-realty-breaks-ground-on-9-mw-truck-charging-hub-in-torrance/",
+    "said": "today announced it has broken ground and begun construction on a Powered Properties® truck charging hub at 18715 S. Western Avenue in Torrance, California. ... The 9 MW charging hub will have 50 high-power charging ports ... is scheduled to open for commercial fleet charging in mid-2027 ... The company opened a 9 MW fleet charging hub in San Bernardino in April 2026",
+    "publisher": "EV Realty",
+    "as_of": "2026-11-17"
+   },
+   "owner": {
+    "value": "NGP, which committed a further USD 75 million of growth equity in September 2025",
+    "url": "https://evrealtyus.com/2025/09/ev-realty-raises-75-million-from-ngp-to-scale-fleet-charging-breaks-ground-on-major-charging-hub-in-san-bernardino/",
+    "said": "SAN FRANCISCO, Sept. 18, 2025 (GLOBE NEWSWIRE) - EV Realty today announced that it has secured an additional $75 million growth equity commitment from private equity investor NGP alongside contributions from EV Realty’s management team.",
+    "publisher": "EV Realty",
+    "as": "investors"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "EnviroSpark",
+   "owner": {
+    "value": "funds advised by Basalt Infrastructure Partners, which invested USD 50 million in May 2024, and Ultra Capital, which led a USD 15 million round in 2022",
+    "url": "https://www.prnewswire.com/news-releases/ev-charging-company-envirospark-secures-50-million-investment-from-basalt-infrastructure-partners-302134720.html",
+    "said": "ATLANTA, May 1, 2024 /PRNewswire/ ... announced it has secured a $50 million investment by funds advised by Basalt Infrastructure Partners LLP ... Building upon the momentum of its $15M funding round led by Ultra Capital in 2022",
+    "publisher": "EnviroSpark (PR Newswire)",
+    "as": "investors"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Terawatt Infrastructure",
+   "role": {
+    "value": "Builds, owns and runs charging depots for robotaxi, ride-hail and truck fleets, with nearly 30 sites in construction or development across 16 US markets in November 2026.",
+    "url": "https://www.terawattinfrastructure.com/blog/terawatt-expands-national-charging-network-with-four-new-fleet-depots",
+    "said": "Serving the largest industry fleet operators, including Waymo and Flexdrive by Lyft, Terawatt acquires, develops, and operates purpose-built depots for autonomous vehicles, heavy-duty logistics, and commercial electric fleets ... including nearly 30 sites in active construction or development across 16 markets",
+    "publisher": "Terawatt Infrastructure",
+    "as_of": "2026-11-12"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.terawattinfrastructure.com/blog/terawatt-raises-over-1-billion-to-scale-commercial-ev-charging-centers-across-america",
+    "said": "it has secured more than $1 billion of institutional capital ... Funds managed by Vision Ridge Partners have invested in TeraWatt alongside existing investors Keyframe Capital and Cyrus Capital, both of which have increased their commitments to the Company.",
+    "publisher": "Terawatt Infrastructure"
+   },
+   "owner": {
+    "value": "funds managed by Vision Ridge Partners, Keyframe Capital and Cyrus Capital",
+    "url": "https://www.terawattinfrastructure.com/blog/terawatt-raises-over-1-billion-to-scale-commercial-ev-charging-centers-across-america",
+    "said": "Funds managed by Vision Ridge Partners have invested in TeraWatt alongside existing investors Keyframe Capital and Cyrus Capital, both of which have increased their commitments to the Company.",
+    "publisher": "Terawatt Infrastructure",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2022-09-13",
+    "kind": "equity commitment from institutional investors",
+    "amount": "more than USD 1 billion",
+    "investors": "funds managed by Vision Ridge Partners, Keyframe Capital and Cyrus Capital",
+    "url": "https://www.terawattinfrastructure.com/blog/terawatt-raises-over-1-billion-to-scale-commercial-ev-charging-centers-across-america",
+    "said": "today announced that it has secured more than $1 billion of institutional capital to support the buildout of its fleet-focused charging centers and operations. Funds managed by Vision Ridge Partners have invested in TeraWatt alongside existing investors Keyframe Capital and Cyrus Capital, both of which have increased their commitments to the Company.",
+    "publisher": "Terawatt Infrastructure"
+   }
+  },
+  {
+   "name": "WattUp USA",
+   "role": {
+    "value": "Develops public fast charging with battery storage at shops and restaurants; its first sites, in Southern California, were under construction in December 2026, with 310 kW chargers.",
+    "url": "https://wattupusa.com/about",
+    "said": "Buena Park Orange County310kW Ultra Fast Charging4 charging baysUnder construction ... Fontana San Bernardino County310kW Ultra Fast Charging12 charging baysUnder construction ... Oceanside San Diego County310kW Ultra Fast Charging2 sites · 30 baysUnder construction",
+    "publisher": "WattUp USA",
+    "as_of": "2026-12-21"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://wattupusa.com/press-release",
+    "said": "WattUp USA is a privately held electric vehicle charging infrastructure company building a national network of ultra-fast charging stations at high-traffic retail and commercial properties.",
+    "publisher": "WattUp USA"
+   },
+   "round": {
+    "date": "2026-03-12",
+    "kind": "structured capital facility",
+    "amount": "at least USD 130 million",
+    "investors": "arranged by Founders First Advisory",
+    "url": "https://wattupusa.com/press-release",
+    "said": "On March 12, 2026, WattUp USA announced a minimum $130 million structured capital facility arranged by Founders First Advisory, positioning the company to deploy charging infrastructure at 100 commercial sites in its first phase of expansion.",
+    "publisher": "WattUp USA"
+   },
+   "not_found": {
+    "owner": "wattupusa.com (about, press release, capital partners): it says it is privately held and names no owner, backer or lender"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-12-21",
+   "what": "The Department of Energy's station table counted 82,392 public DC fast charging ports in the US.",
+   "kind": "record or published count",
+   "parties": "US Department of Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://afdc.energy.gov/stations/states",
+   "title": "Alternative Fueling Station Counts by State",
+   "said": "Station Access Public Private Total ... Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 2,005 651 4,764 84,959 | 268,584 642 | 185,538 | 82,392 ... Data last updated: 12/21/2026",
+   "publisher": "US Department of Energy, Alternative Fuels Data Center",
+   "state": {
+    "is": "final",
+    "date": "2026-12-21",
+    "what": "The same table stood at 66,700 public DC fast charging ports a year earlier, on 21 December 2025.",
+    "url": "https://afdc.energy.gov/stations/states?date=2025-12-21",
+    "said": "Historical Data: You are viewing historical station counts from 12/21/2025. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,334 717 4,823 78,341 | 237,597 735 | 170,140 | 66,700",
+    "publisher": "US Department of Energy, Alternative Fuels Data Center"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-12-21",
+   "what": "The Department of Energy's station table counted 66,700 public DC fast charging ports in the US.",
+   "kind": "record or published count",
+   "parties": "US Department of Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://afdc.energy.gov/stations/states?date=2025-12-21",
+   "title": "Alternative Fueling Station Counts by State, 21 December 2025",
+   "said": "Historical Data: You are viewing historical station counts from 12/21/2025. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,334 717 4,823 78,341 | 237,597 735 | 170,140 | 66,700",
+   "publisher": "US Department of Energy, Alternative Fuels Data Center",
+   "state": {
+    "is": "final",
+    "date": "2025-12-21",
+    "what": "The same table had stood at 49,801 a year before that, on 21 December 2024.",
+    "url": "https://afdc.energy.gov/stations/states?date=2024-12-21",
+    "said": "Historical Data: You are viewing historical station counts from 12/21/2024. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,430 753 4,470 69,554 | 195,592 790 | 144,976 | 49,801",
+    "publisher": "US Department of Energy, Alternative Fuels Data Center"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-21",
+   "what": "The Department of Energy listed 44,604 Tesla Supercharger ports in the US and Canada, against 6,459 ports of all speeds for Electrify America, 5,360 for EVgo, 2,010 for IONNA, 1,381 for Walmart and 1,261 for the Rivian Adventure Network, all in the US.",
+   "kind": "record or published count",
+   "parties": "Tesla; Electrify America; EVgo; IONNA; Walmart; Rivian",
+   "law": false,
+   "rank": 1,
+   "url": "https://afdc.energy.gov/stations/charging-networks",
+   "title": "Electric Vehicle Charging Networks",
+   "said": "Name Date Added Import Type Last Import Charging Ports Country ... Electrify America 07/13/2018 API 12/21/2026 6,459 United States ... EVgo 01/01/2013 API 12/21/2026 5,360 United States ... IONNA 04/17/2025 API 12/21/2026 2,010 United States ... Rivian Adventure Network 01/11/2022 API 12/21/2026 1,261 United States ... Tesla Supercharger 01/20/2015 CSV 12/11/2026 44,604 Canada, United States ... Walmart 10/10/2025 CSV 12/11/2026 1,381 United States",
+   "publisher": "US Department of Energy, Alternative Fuels Data Center",
+   "state": {
+    "is": "final",
+    "date": "2026-12-21",
+    "what": "The counts are of 21 December 2026, except those of Tesla and Walmart, which are of 11 December.",
+    "url": "https://afdc.energy.gov/stations/charging-networks",
+    "said": "EVgo 01/01/2013 API 12/21/2026 5,360 United States ... Tesla Supercharger 01/20/2015 CSV 12/11/2026 44,604 Canada, United States ... Walmart 10/10/2025 CSV 12/11/2026 1,381 United States",
+    "publisher": "US Department of Energy, Alternative Fuels Data Center"
+   }
+  },
+  {
+   "gap": "Electrify America's 10-year, USD 2 billion investment plan for US charging",
+   "date": "2026-12",
+   "what": "The last of the four cycles of Electrify America's 10-year, USD 2 billion plan for US charging and related programs ends with December 2026.",
+   "kind": "other",
+   "parties": "Electrify America; Volkswagen",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.electrifyamerica.com/our-plan/",
+   "title": "Our Investment Plan",
+   "said": "Over a 10-year period (made up of four 30-month \"cycles\"), Electrify America plans to invest $2 billion in Zero Emission Vehicle (ZEV) infrastructure, access, and education programs in the United States. ... Cycle 4 (July 2024-December 2026)",
+   "publisher": "Electrify America",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-30",
+    "what": "Electrify America plans to go on building in its next decade: it adds about 700 chargers and 140 stations a year and expects a similar pace in 2027.",
+    "url": "https://www.prnewswire.com/news-releases/electrify-america-unveils-plans-for-continued-growth-new-flagship-station-and-next-generation-chargers-302950817.html",
+    "said": "As we enter our next decade, we're building on that success with an established brand, a growing community of customers and a sustainable business that enables us to keep investing ... The company currently adds about 700 chargers and 140 new stations each year and anticipates a similar pace of expansion in 2027.",
+    "publisher": "Electrify America (PR Newswire)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-30",
+   "what": "Electrify America said it would try out new chargers of up to 800 kW in the field in 2027 and open an indoor station with 20 chargers in Brooklyn, New York, its first flagship on the East Coast, early in that year.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Electrify America",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.prnewswire.com/news-releases/electrify-america-unveils-plans-for-continued-growth-new-flagship-station-and-next-generation-chargers-302950817.html",
+   "title": "Electrify America Unveils Plans for Continued Growth, New Flagship Station and Next-Generation Chargers",
+   "said": "The company will open its first East Coast flagship, an indoor large-format station with 20 chargers, in Brooklyn, New York, in early 2027. Electrify America is also planning for its next generation of charging hardware, which it will pilot in the field in 2027. ... the company anticipates the hardware will be capable of peak charging speeds up to 800 kW.",
+   "publisher": "Electrify America (PR Newswire)",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-30",
+    "what": "Both are plans for 2027. New stations are to be larger, with 10 or more chargers; the largest so far, in Orlando, has 24.",
+    "url": "https://www.prnewswire.com/news-releases/electrify-america-unveils-plans-for-continued-growth-new-flagship-station-and-next-generation-chargers-302950817.html",
+    "said": "A key focus will be the deployment of large-format charging stations with 10 or more chargers. ... Electrify America recently opened its latest large-format station in Orlando with 24 chargers, the largest on its network to date.",
+    "publisher": "Electrify America (PR Newswire)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-09",
+   "what": "EVgo cut its 2026 outlook to 1,075 to 1,275 new stalls and revenue of USD 375 million to USD 400 million, with adjusted EBITDA between a loss of USD 30 million and a loss of USD 15 million.",
+   "kind": "other",
+   "parties": "EVgo",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000032/exhibit991evgoearningsrele.htm",
+   "title": "EVgo Inc. Reports Third Quarter 2026 Results",
+   "said": "EVgo is updating full year 2026 guidance as follows: •Total new stalls of 1,075 - 1,275 •Total revenue of $375 - $400 million •Adjusted EBITDA* of $(30) million - $(15) million",
+   "publisher": "EVgo (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-09",
+    "what": "It replaced the outlook of August 2026, which was for 1,350 to 1,625 new stalls and revenue of USD 400 million to USD 430 million.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000017/exhibit991evgoearningsrele.htm",
+    "said": "EVgo is updating full year 2026 guidance as follows: •Total new stalls of 1,350 - 1,625 •Total revenue of $400 - $430 million",
+    "publisher": "EVgo (SEC filing)"
+   }
+  },
+  {
+   "gap": "EVgo set its 2026 outlook at 1,350 to 1,625 new stalls and rev",
+   "date": "2026-08-05",
+   "what": "EVgo set its 2026 outlook at 1,350 to 1,625 new stalls and revenue of USD 400 million to USD 430 million.",
+   "kind": "other",
+   "parties": "EVgo",
+   "law": false,
+   "rank": 3,
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000017/exhibit991evgoearningsrele.htm",
+   "title": "EVgo Inc. Reports Second Quarter 2026 Results",
+   "said": "EVgo is updating full year 2026 guidance as follows: •Total new stalls of 1,350 - 1,625 •Total revenue of $400 - $430 million",
+   "publisher": "EVgo (SEC filing)",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-09",
+    "what": "EVgo cut the outlook to 1,075 to 1,275 new stalls and revenue of USD 375 million to USD 400 million.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000032/exhibit991evgoearningsrele.htm",
+    "said": "EVgo is updating full year 2026 guidance as follows: •Total new stalls of 1,075 - 1,275 •Total revenue of $375 - $400 million",
+    "publisher": "EVgo (SEC filing)"
+   }
+  },
+  {
+   "gap": "EVgo reported its third quarter: charging network revenue ro",
+   "date": "2026-11-09",
+   "what": "EVgo reported its third quarter: charging network revenue rose 29% to USD 72 million on 8% more energy sold, 103 GWh, while total revenue slipped 1%; it added 160 fast charging stalls, and energy sold per public stall fell to 283 kWh a day from 295 a year earlier.",
+   "kind": "record or published count",
+   "parties": "EVgo",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000032/exhibit991evgoearningsrele.htm",
+   "title": "EVgo Inc. Reports Third Quarter 2026 Results",
+   "said": "Charging network revenue totaled $72 million in the third quarter, an increase of 29% year-over-year ... Network throughput reached 103 gigawatt-hours (\"GWh\") in the third quarter, an increase of 8% year-over-year. ... EVgo added 160 new DC fast charging stalls during the quarter. ... 283 kilowatt hours per day in the third quarter of 2026, compared to 295 kilowatt hours per day in the third quarter of 2025 ... Revenue $ 91,417 $ 92,299 (1)%",
+   "publisher": "EVgo (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-09",
+    "what": "The network ended September with 5,530 stalls: 4,020 public ones that EVgo owns, 120 it owns for autonomous fleets only, and 1,390 built with partners for the partners' customers.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000032/exhibit991evgoearningsrele.htm",
+    "said": "Stalls in operation: EVgo public network1 4,020 3,570 13% EVgo AV network2 120 140 (14)% EVgo eXtend™ 3 1,390 880 58% Total stalls in operation 5,530 4,590 20% ... 1 Stalls at publicly available charging stations that we own and operate on our network. 2 Stalls at charging stations that we own and operate on our network that are only available to AV fleet customers. 3 Stalls at eXtend sites are EV charging stations built via partnerships for use by their customers",
+    "publisher": "EVgo (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-05",
+   "what": "Blink reported its first quarter of positive adjusted EBITDA, USD 0.2 million, on revenue down 32.0% from a year earlier to USD 18.4 million, and ended it with about USD 30.5 million of cash and no debt.",
+   "kind": "record or published count",
+   "parties": "Blink Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1429764/000149315226050225/ex99-1.htm",
+   "title": "Blink Charging Announces Third Quarter 2026 Financial Results",
+   "said": "Achieved first-ever positive quarterly Adjusted EBITDA of $0.2 million ... Ended the quarter with approximately $30.5 million in cash and cash equivalents and no debt. ... revenue for the third quarter was approximately $18.4 million, a 15.1% sequential decrease from $21.7 million in the second quarter of 2026 and a 32.0% decrease from $27.1 million in the third quarter of 2025.",
+   "publisher": "Blink Energy (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-05",
+    "what": "Its operating loss under GAAP was USD 6.9 million, and it expected adjusted EBITDA to stay positive in the fourth quarter.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1429764/000149315226050225/ex99-1.htm",
+    "said": "GAAP operating loss of $6.9 million, compared with $6.2 million in the prior quarter. ... We expect to maintain positive adjusted EBITDA through the fourth quarter of 2026.",
+    "publisher": "Blink Energy (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-12",
+   "what": "Terawatt Infrastructure announced four fleet charging depots, in South San Francisco, Nashville, Miami and Dallas, with 22 MW between them.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Terawatt Infrastructure",
+   "law": false,
+   "rank": 3,
+   "url": "https://www.terawattinfrastructure.com/blog/terawatt-expands-national-charging-network-with-four-new-fleet-depots",
+   "title": "Terawatt Infrastructure Expands National Charging Network With Four New Fleet Depots",
+   "said": "today announced four new purpose-built charging depots supporting leading customers in key U.S. markets. The new sites in South San Francisco, Nashville, Miami, and Dallas together deliver 22 megawatts (MW) of dedicated charging capacity",
+   "publisher": "Terawatt Infrastructure",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-12",
+    "what": "The Miami and Dallas depots were still to open, by the end of 2026.",
+    "url": "https://www.terawattinfrastructure.com/blog/terawatt-expands-national-charging-network-with-four-new-fleet-depots",
+    "said": "Miami, Florida - Located in the Design District/Wynwood area and opening this quarter ... Dallas, Texas - Located near Dallas/Fort Worth International Airport, this 7 MW site supports a commercial fleet operator and will go live this quarter.",
+    "publisher": "Terawatt Infrastructure"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06-24",
+   "what": "Terawatt Infrastructure closed a five-year senior secured loan facility led by RBC Capital Markets to buy and build charging depots: USD 150 million committed, with an option for up to USD 150 million more.",
+   "kind": "private round or project finance",
+   "parties": "Terawatt Infrastructure; RBC Capital Markets; SMBC; UBS",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.prnewswire.com/news-releases/terawatt-infrastructure-secures-300m-in-secured-debt-financing-to-expand-its-full-stack-autonomous-vehicle-infrastructure-platform-302808743.html",
+   "title": "Terawatt Infrastructure secures $300M in secured debt financing",
+   "said": "has entered into a five-year facility for up to $150 million in committed senior secured financing, with an option for an incremental financing of up to $150 million, provided by a syndicate of top-tier global banks led by RBC Capital Markets. The proceeds will support the acquisition and development of charging depots",
+   "publisher": "Terawatt Infrastructure (PR Newswire)",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-12",
+    "what": "Terawatt announced four more depots and had nearly 30 sites in construction or development.",
+    "url": "https://www.terawattinfrastructure.com/blog/terawatt-expands-national-charging-network-with-four-new-fleet-depots",
+    "said": "today announced four new purpose-built charging depots ... These new sites join Terawatt’s network of nearly 30 charging depots in active construction or development across 16 markets throughout the U.S.",
+    "publisher": "Terawatt Infrastructure"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03-26",
+   "what": "EnviroSpark's holding company began selling new shares to investors, USD 3,013,128 so far of USD 11,500,000 on offer.",
+   "kind": "private round or project finance",
+   "parties": "EnviroSpark",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1909649/000190964926000001/xslFormDX01/primary_doc.xml",
+   "title": "Form D, EnviroSpark Holdings, Inc.",
+   "said": "Name of Issuer EnviroSpark Holdings, Inc. ... Date of First Sale 2026-03-26 ... X Equity ... Total Offering Amount $11,500,000 USD or Indefinite Total Amount Sold $3,013,128 USD",
+   "publisher": "EnviroSpark Holdings (SEC Form D)",
+   "state": {
+    "is": "still open",
+    "date": "2026-04-10",
+    "what": "The rest of the offering, USD 8,486,872, was still to be sold.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1909649/000190964926000001/xslFormDX01/primary_doc.xml",
+    "said": "Total Offering Amount $11,500,000 USD or Indefinite Total Amount Sold $3,013,128 USD Total Remaining to be Sold $8,486,872 USD",
+    "publisher": "EnviroSpark Holdings (SEC Form D)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03-12",
+   "what": "WattUp USA announced a structured capital facility of at least USD 130 million, arranged by Founders First Advisory, to put fast chargers with battery storage at 100 commercial sites in its first phase.",
+   "kind": "private round or project finance",
+   "parties": "WattUp USA; Founders First Advisory",
+   "law": false,
+   "rank": 1,
+   "url": "https://wattupusa.com/press-release",
+   "title": "WattUp USA Secures $130 Million in Funding to Deploy Retail-Focused Ultra-Fast EV Charging Network",
+   "said": "On March 12, 2026, WattUp USA announced a minimum $130 million structured capital facility arranged by Founders First Advisory, positioning the company to deploy charging infrastructure at 100 commercial sites in its first phase of expansion. ... the integration of onsite battery storage with the fast chargers",
+   "publisher": "WattUp USA",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "Its first sites were under construction in Southern California, among them Fontana with 12 bays and Gardena with 16.",
+    "url": "https://wattupusa.com/about",
+    "said": "Fontana San Bernardino County310kW Ultra Fast Charging12 charging baysUnder construction Gardena Los Angeles County310kW Ultra Fast Charging16 charging baysUnder construction",
+    "publisher": "WattUp USA"
+   }
+  },
+  {
+   "gap": "IONNA and Circle K announced a partnership with the ambition",
+   "date": "2026-04-14",
+   "what": "IONNA and Circle K agreed that IONNA will run Circle K's existing US charging sites, converting about 85 of them, and build new ones, with the ambition of more than 350 sites.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "IONNA; Circle K",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.ionna.com/news/ionna-and-circle-k-enter-partnership-to-expand-access-to-ev-charging-in-the-u-s-at-ionna-rechargeries-circle-k/",
+   "title": "IONNA and Circle K Enter Partnership to Expand Access to EV Charging in the U.S.",
+   "said": "The collaboration is centered around a strategic ambition to expand to more than 350 sites featuring Rechargeries @ Circle K ... IONNA, which will assume operation of sites across Circle K's existing U.S. charging portfolio, will rapidly convert and upgrade approximately 85 existing Circle K charging sites. Additionally, IONNA will accelerate new deployments at premium, high-traffic Circle K locations where no chargers currently exist.",
+   "publisher": "IONNA",
+   "state": {
+    "is": "followed",
+    "date": "2026-09-30",
+    "what": "IONNA had brought over 40 Circle K locations online, and use of them had doubled after the upgrade.",
+    "url": "https://www.ionna.com/news/ionna-ranked-1-in-jd-power-study-as-network-more-than-doubles-size-during-2026/",
+    "said": "IONNA has already brought over 40 Circle K charging locations online, rapidly expanding charging options across one of America's largest convenience retail networks and doubling the usage of locations following upgrades to IONNA operations.",
+    "publisher": "IONNA"
+   }
+  },
+  {
+   "gap": "IONNA is to take over the running of Circle K's existing US",
+   "date": "2026-04-14",
+   "what": "IONNA is to take over the running of Circle K's existing US charging sites and convert about 85 of them.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "IONNA; Circle K",
+   "law": false,
+   "rank": 3,
+   "url": "https://www.ionna.com/news/ionna-and-circle-k-enter-partnership-to-expand-access-to-ev-charging-in-the-u-s-at-ionna-rechargeries-circle-k/",
+   "title": "IONNA and Circle K Enter Partnership to Expand Access to EV Charging in the U.S.",
+   "said": "IONNA, which will assume operation of sites across Circle K's existing U.S. charging portfolio, will rapidly convert and upgrade approximately 85 existing Circle K charging sites.",
+   "publisher": "IONNA",
+   "state": {
+    "is": "followed",
+    "date": "2026-09-30",
+    "what": "IONNA had brought over 40 Circle K locations online.",
+    "url": "https://www.ionna.com/news/ionna-ranked-1-in-jd-power-study-as-network-more-than-doubles-size-during-2026/",
+    "said": "IONNA has already brought over 40 Circle K charging locations online",
+    "publisher": "IONNA"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-01-19",
+   "what": "L-Charge, which charges fleets off the grid, closed a USD 10 million equity round led by Ultra Capital, with its founder Dmitry Lashin investing beside it.",
+   "kind": "private round or project finance",
+   "parties": "L-Charge; Ultra Capital",
+   "law": false,
+   "rank": 1,
+   "url": "https://l-charge.net/news/press-release-l-charge-raises-10m-to-fund-new-deployments-and-scale/",
+   "title": "L-Charge Raises $10M to Fund New Deployments and Scale",
+   "said": "L-Charge today announced the close of a $10 million funding round, led by Ultra Capital, with co-investment from Founder Dmitry Lashin, to scale its off-grid EV charging solutions across the United States. ... The new equity capital will be used to",
+   "publisher": "L-Charge",
+   "state": {
+    "is": "followed",
+    "date": "2026-07-29",
+    "what": "L-Charge had delivered more than 10 GWh to fleets in over 250,000 charging sessions.",
+    "url": "https://l-charge.net/news/press-release-l-charge-surpasses-10-gwh-delivered-and-250000-charging-sessions-for-fleet-electrification/",
+    "said": "L-Charge today announced that its solutions have delivered more than 10 GWh of energy to fleets and completed over 250,000 charging sessions.",
+    "publisher": "L-Charge"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.bppulse.com/en-us",
+   "why": "robots file answers 403: bp pulse's own US site and news"
+  },
+  {
+   "url": "https://www.bp.com/en_us/united-states/home/news/press-releases.html",
+   "why": "robots file answers 403: bp America's releases, the Waffle House agreement among them"
+  },
+  {
+   "url": "https://investors.simon.com/news-releases",
+   "why": "robots file answers 403: Simon's releases on the bp pulse sites"
+  },
+  {
+   "url": "https://www.fhwa.dot.gov/environment/nevi/",
+   "why": "robots file cannot be read: the federal NEVI guidance of 2026"
+  },
+  {
+   "url": "https://highways.dot.gov/laws-regulations/directives/notices/n-4510913",
+   "why": "robots file answers 403: the notice that takes back NEVI money state by state"
+  },
+  {
+   "url": "https://www.congress.gov/crs-product/R48996",
+   "why": "robots file shuts ClaudeBot out by name: the Congressional Research Service's report of 16 June 2026 on NEVI and CFI"
+  },
+  {
+   "url": "https://www.businesswire.com/",
+   "why": "robots file times out: newswire releases of rounds"
+  }
+ ],
+ "press_only": [
+  {
+   "what": "Florida asked to spend its NEVI allocation, USD 198 million, on air taxi landing sites in place of road chargers, July 2026",
+   "url": "https://www.wlrn.org/light/environment/2026-07-30/florida-wants-to-use-cash-meant-for-electric-car-chargers-on-flying-cars-instead",
+   "looked": "fdot.gov: the EV program's plan, funding, about, RFA and reference pages (the newest plan there is of 2024), the air mobility page and three releases of 2026: none tells it"
+  },
+  {
+   "what": "National use, price per kWh, sessions, openings and share by network for the third quarter of 2026",
+   "url": "https://www.paren.app/reports/us-ev-fast-charging-q3-2026",
+   "looked": "a data vendor's report, not a primary page; the Department of Energy gives counts of ports only"
+  },
+  {
+   "what": "Gravity's seed round led by Google Ventures, amount undisclosed, November 2023",
+   "url": "https://www.citybiz.co/",
+   "looked": "gravitytechnologies.com and GV's portfolio page"
+  }
+ ]
+}

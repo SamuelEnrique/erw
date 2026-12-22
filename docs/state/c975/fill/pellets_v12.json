@@ -1,0 +1,70 @@
+{
+ "key": "pellets",
+ "niche": "US wood pellet production for export",
+ "geography": "United States",
+ "by": "filler of the cells a second look found poor or out of date (v12)",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Fram Renewable Fuels, LLC",
+   "role": {
+    "value": "Operates wood pellet mills in southeast Georgia: Appling County Pellets at Baxley, Hazlehurst Wood Pellets, Telfair Forest Products at Lumber City and Ideal Pellets at Oglethorpe, with Archer Forest Products at Nahunta the fifth.",
+    "url": "https://portal.sbp-cert.org/FileHandler.ashx?id=47016A31-A6C6-422B-9549-51C8E5C95B24",
+    "said": "FramRenewableFuels,LLCoperatesfivewoodpelletmillsinSoutheastGeorgia,USA,eachwiththeirownSBPcertificate: ApplingCountyPellets,LLC(BaxleyGA),HazlehurstWoodPellets,LLC(Hazlehurst,GA),TelfairForestProducts,LLC(Lumber City,GA),IdealPellets,LLC(Oglethorpe,GA),andArcherForestProducts,LLC(Nahunta,GA).",
+    "publisher": "SCS Global Services, for the Sustainable Biomass Program",
+    "as_of": "2026-09-29"
+   },
+   "not_found": {
+    "status": "every page of framfuels.com that opens, Albioma's release of 2 July 2026 and the Sustainable Biomass Program's 2026 audit reports of its mills: none says how it is held",
+    "owner": "the same pages name no owner",
+    "round": "the same pages give no round"
+   }
+  },
+  {
+   "name": "Highland Pellets, LLC",
+   "status": {
+    "value": "Private",
+    "url": "https://oic.com/investments/highland-pellets",
+    "said": "Highland Pellets is a company OIC has funded. ... The investment is current. ... Highland Pellets Closes $135 Million Capital Partnership with Orion Energy Partners",
+    "publisher": "OIC"
+   },
+   "not_found": {
+    "role": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "Northflare Energy",
+   "role": {
+    "value": "Makes wood pellets at its own plants, some of them in the United States, with close to one million tonnes of installed capacity, and trades biomass, delivering more than 3 million tonnes a year. It was CM Biomass until 2026.",
+    "url": "https://northflare-energy.com/about-us/",
+    "said": "take a major step into wood pellet production at our own plants ... We add production capacity in the US ... we combine international trading with close to one million tonnes of installed production capacity ... CM Biomass becomes Northflare Energy ... 3 .1M tonnes of biomass delivered annually",
+    "publisher": "Northflare Energy",
+    "as_of": "2026-12-21"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "Enviva, LLC",
+   "role": {
+    "value": "Makes wood pellets at ten mills across the US South: Ahoskie, Cottondale, Epes, Greenwood, Hamlet, Lucedale, Northampton, Sampson, Southampton and Waycross. They can make up to 5,500,000 tonnes a year, shipped from six ports.",
+    "url": "https://www.envivabiomass.com/wp-content/uploads/Enviva-LLC_Supply-Base-Report_2026.pdf",
+    "said": "Enviva Ahoskie ... Enviva Cottondale ... Enviva Epes ... Enviva Greenwood ... Enviva Hamlet ... Enviva Lucedale ... Enviva Northampton ... Enviva Sampson ... Enviva Southampton ... Enviva Pellets Waycross ... Enviva operates 10 pellet producing mills across the south. Enviva ships pellets from 6 port locations across the south. ... Annual maximum production capacity (metric tonnes): 5500000",
+    "publisher": "Enviva",
+    "as_of": "2026-04-24"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  }
+ ],
+ "events": [],
+ "plants": []
+}

@@ -1,0 +1,35 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "by": "session, from the second reader's own words",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "GridUnity",
+   "round": {
+    "date": "2026-10",
+    "kind": "federal matching grant, beside USD 100 million the company says it is investing itself",
+    "amount": "USD 45 million",
+    "investors": "U.S. Department of Energy",
+    "url": "https://www.gridunity.com/resources/gridunity-is-named-clean-energy-company-of-the-year-by-the-alliance-for-climate-transition",
+    "said": "October 13, 2026 ... GridUnity is investing an additional $100 million to accelerate development of the platform, supported by a $45 million matching grant from the U.S. Department of Energy.",
+    "publisher": "GridUnity"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "role": "not looked at again in this fill: the store's cell stands"
+   }
+  }
+ ],
+ "events": [],
+ "permission": [],
+ "not_found": [
+  "An order on Current Hydro's complaint (EL26-102-000): not in PJM's regulatory reports of October, November and December 2026, not at ferc.gov's file addresses for October to December. So no page bears out that FERC denied every complaint over a removal from the first cycle: five are ruled on and denied (Oklo, Advantage, RWE, Agilitas, Lanyard), the sixth has no order found, and no order or report names all five.",
+  "GridUnity's owners and whether it is private.",
+  "SunEnergy1's shareholders and status: sunenergy1.com does not say."
+ ],
+ "press_only": [],
+ "plants": []
+}

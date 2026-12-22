@@ -1,0 +1,55 @@
+{
+ "key": "curt",
+ "niche": "Curtailed wind and solar power and where the surplus goes",
+ "geography": "United States",
+ "by": "mender of the cell of curt_v11 marked wrong (v12)",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "CAISO curtailed 301,100 MWh of wind and solar power in Novem",
+   "date": "2026-11",
+   "what": "CAISO curtailed 301,100 MWh of wind and solar power in November 2026, 192,400 MWh of it solar and 108,700 MWh wind.",
+   "kind": "record or published count",
+   "parties": "California ISO",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.caiso.com/documents/monthly-renewables-performance-report-nov-2026.html",
+   "title": "Monthly Renewables Performance Report, November 2026",
+   "said": "192400MWh Nov Solar Energy Curtailed ... 108700MWh Nov Wind Energy Curtailed ... 301100MWh Nov Wind and Solar Energy Curtailed ... Monthly Economic Curtailment in the 5-minute Market (RTD) by Resource Type",
+   "publisher": "California ISO",
+   "state": {
+    "is": "final",
+    "date": "2026-11",
+    "what": "A year before, in November 2025, the count was 28,933 MWh, about a tenth as much. That was the lowest month of 2025 to then.",
+    "url": "https://www.caiso.com/documents/key-statistics-nov-2025.pdf",
+    "said": "919,020 curtailment totals November 2025 800,000 738,184 Learn about curtailment and curtailment: managing the evolving grid. 28,933 MWh 502,516 451,683 253,672 256,407 179,640 145,471 130,267 130,117 Feb Mar",
+    "publisher": "California ISO"
+   }
+  },
+  {
+   "gap": "CAISO curtailed 147,408 MWh of wind and solar power in Novem",
+   "date": "2024-11",
+   "what": "CAISO curtailed 147,408 MWh of wind and solar power in November 2024, 142,080 MWh of it solar, and prices were below zero in 1.736% of its five-minute intervals.",
+   "kind": "record or published count",
+   "parties": "California ISO",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.caiso.com/documents/monthly-renewables-performance-report-november-2024.html",
+   "title": "Monthly Renewables Performance Report, November 2024",
+   "said": "142080MWh Nov Solar Energy Curtailed ... 1.736% Percent of 5-min Intervals with Negative Prices ... 147408MWh Nov Wind and Solar Energy Curtailed",
+   "publisher": "California ISO",
+   "state": {
+    "is": "followed",
+    "date": "2026-12",
+    "what": "Two years later the count was about twice as much: CAISO's Key Statistics sheet puts November 2026 at 310,250 MWh.",
+    "url": "https://www.caiso.com/documents/key-statistics-nov-2026.pdf",
+    "said": "Nov. 2026 curtailment: 310,250 MWh",
+    "publisher": "California ISO"
+   }
+  }
+ ],
+ "permission": [],
+ "press_only": []
+}

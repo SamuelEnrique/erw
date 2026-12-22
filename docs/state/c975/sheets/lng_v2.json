@@ -1,0 +1,547 @@
+{
+ "key": "lng",
+ "niche": "US LNG export terminals",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Texas LNG Brownsville LLC: what it does in the niche: Plans an LNG export terminal at the Port of Brownsville, Texas. A USD 500 million investment led by HPS Investment Partners, part of BlackRock, was announced on 13 July 2026 for its development and early construction. The final investment decision is not taken: its owner expects it in the first quarter of 2027. (as of 2026-12-16)",
+   "url": "https://www.texaslng.com/companynews/news-and-announcements.html",
+   "said": "Glenfarne expects to reach Final Investment Decision on Texas LNG in the first quarter of 2027. ... July 13, 2026: ... Glenfarne Group, LLC (“Glenfarne”) today announced a $500 million investment with lead investors being investment funds and accounts managed by global investment firm, HPS Investment Partners, a part of BlackRock. The investment, which is subject to usual and customary conditions, will support the continued development and early construction works of Texas LNG"
+  },
+  {
+   "id": "c1.round",
+   "claim": "Texas LNG Brownsville LLC: its latest funding round is investment for development and early construction, whether equity or debt is not said, USD 500 million, 2026-07-13, from Funds and accounts managed by HPS Investment Partners, part of BlackRock, as lead investors",
+   "url": "https://www.texaslng.com/companynews/news-and-announcements.html",
+   "said": "July 13, 2026: ... Glenfarne Group, LLC (“Glenfarne”) today announced a $500 million investment with lead investors being investment funds and accounts managed by global investment firm, HPS Investment Partners, a part of BlackRock. The investment, which is subject to usual and customary conditions, will support the continued development and early construction works of Texas LNG"
+  },
+  {
+   "id": "c2.role",
+   "claim": "Glenfarne: what it does in the niche: Develops LNG export projects in Alaska, Louisiana and Texas, 34 million tonnes a year in all, and owns 75% of Alaska LNG. (as of 2026-09-30)",
+   "url": "https://alaska-lng.com/wp-content/uploads/2026/09/2026-09-30-Glenfarne-Commerce-Press-Release-vf-web.pdf",
+   "said": "Glenfarne owns 75% of Alaska LNG and the State of Alaska, through the Alaska Gasline Development Corporation, owns 25%. ... Glenfarne’s permitted North American LNG portfolio totals 34 MTPA of capacity under ... Alaska, Louisiana, and Texas."
+  },
+  {
+   "id": "c2.round",
+   "claim": "Glenfarne: its latest funding round is development capital equity investment in its affiliate Glenfarne Alaska Partners LLC, for Alaska LNG, USD 50 million, 2026-01-20, from Danaos Corporation",
+   "url": "https://www.prnewswire.com/news-releases/danaos-corporation-announces-strategic-partnership-with-glenfarne-group-to-advance-the-alaska-lng-project-302665871.html",
+   "said": "Danaos Corporation will make a $50 million development capital equity investment in Glenfarne Alaska Partners LLC while it will also be the preferred tonnage provider to construct and operate at least six LNG carriers to deliver LNG to global customers for Glenfarne Alaska LNG, LLC, majority owner and developer of the Alaska LNG Project."
+  },
+  {
+   "id": "c3.role",
+   "claim": "Glenfarne Alaska LNG, LLC: what it does in the niche: Majority owner and developer of Alaska LNG: a gas pipeline from the North Slope and a terminal to export 20 million tonnes a year from Nikiski. The project is not decided: agreements covered 13 of the 16 million tonnes a year sought first, and the terms of a South Korean investment announced on 30 September 2026 were still to be settled. (as of 2026-09-30)",
+   "url": "https://alaska-lng.com/wp-content/uploads/2026/09/2026-09-30-Glenfarne-Commerce-Press-Release-vf-web.pdf",
+   "said": "Glenfarne will work with the U.S. and Korean governments to finalize the investment structure and complete the remaining steps required to reach FID. ... Commercial agreements now represent 13 million tonnes per annum of the 16 million tonnes per annum Glenfarne is targeting to support final investment decision. ... a 20 MTPA LNG terminal in Nikiski, Alaska. Glenfarne owns 75% of Alaska LNG"
+  },
+  {
+   "id": "c4.role",
+   "claim": "Delfin FLNG 1 JVCO LLC: what it does in the niche: Joint venture that owns Delfin FLNG 1, the first of Delfin's floating LNG export vessels off Louisiana, since the final investment decision of 3 June 2026. (as of 2026-07-01)",
+   "url": "https://www.energy.gov/sites/default/files/2026-07/Delfin%20DOE%20filing%20re.%20FLNG%201%20JV%20ownership%20%28070126%20Final%29_Structure%20Chart.pdf",
+   "said": "DMI announced on June 3, 2026, the positive FID for its first FLNGV ... FLNG 1 is now owned indirectly, through intermediary subsidiaries, by a joint venture, Delfin FLNG 1 JVCO LLC (“FLNG 1 JVCO”), with new investors"
+  },
+  {
+   "id": "c4.status",
+   "claim": "Delfin FLNG 1 JVCO LLC: is Private, today",
+   "url": "https://www.energy.gov/sites/default/files/2026-07/Delfin%20DOE%20filing%20re.%20FLNG%201%20JV%20ownership%20%28070126%20Final%29_Structure%20Chart.pdf",
+   "said": "FLNG 1 is now owned indirectly, through intermediary subsidiaries, by a joint venture, Delfin FLNG 1 JVCO LLC (“FLNG 1 JVCO”), with new investors and governed by a new Amended and Restated Limited Liability Company Agreement."
+  },
+  {
+   "id": "c4.owner",
+   "claim": "Delfin FLNG 1 JVCO LLC: is owned by A Global Infrastructure Partners subsidiary (35.76%) and a second vehicle it controls for co-investors (15.38%), Delfin Midstream (18.5% through one class of units and 4.88% through the other), Mitsui O.S.K. Lines through its subsidiary Pegasus (18.25%) and Vitol (7.22%)",
+   "url": "https://www.energy.gov/sites/default/files/2026-07/Delfin%20DOE%20filing%20re.%20FLNG%201%20JV%20ownership%20%28070126%20Final%29_Structure%20Chart.pdf",
+   "said": "equating to an 18.5% equity interest in FLNG 1 JVCO ... (equating to a 4.88% equity in FLNG 1 JVCO) ... is 7.22% ... constituting an 18.25% equity ownership of FLNG 1 JVCO ... GIP’s subsidiary, GMF V Delfin, owns 44.7% of the Class B shares, for a 35.76% equity interest in FLNG 1 JVCO. ... (or 15.38% of the joint venture ownership) as a co-investment vehicle through which various third party financial investors participate"
+  },
+  {
+   "id": "c4.round",
+   "claim": "Delfin FLNG 1 JVCO LLC: its latest funding round is equity commitments at the final investment decision, with about USD 3.55 billion of project-financed debt beside them, about USD 1.41 billion, 2026-06-03, from Global Infrastructure Partners and co-investors through a vehicle it controls, Mitsui O.S.K. Lines, Vitol and Delfin Midstream",
+   "url": "https://www.energy.gov/sites/default/files/2026-07/Delfin%20DOE%20filing%20re.%20FLNG%201%20JV%20ownership%20%28070126%20Final%29_Structure%20Chart.pdf",
+   "said": "DMI announced on June 3, 2026, the positive FID for its first FLNGV ... The transaction involved equity commitments of approximately $1.41 billion and about $3.55 billion of project-financed debt. As part of that process, FLNG 1 is now owned indirectly, through intermediary subsidiaries, by a joint venture, Delfin FLNG 1 JVCO LLC (“FLNG 1 JVCO”), with new investors ... DMI, through its wholly-owned subsidiary Delfin FLNG HoldCo, owns 92.5% of the Class A units ... held by Vitol B.V. ... MOL subsidiary Pegasus ... Global Infrastructure Partners (“GIP”), which is part of BlackRock, Inc."
+  },
+  {
+   "id": "c5.role",
+   "claim": "Delfin Midstream Inc.: what it does in the niche: Develops up to three floating LNG export vessels off Louisiana. The first was given its USD 5 billion final investment decision on 3 June 2026 and is due in commercial operation in the first half of 2031; MidOcean Energy may take up to half of the second, which is not yet decided. (as of 2026-10-01)",
+   "url": "https://www.energy.gov/sites/default/files/2026-10/Delfin%20October%201%202026%20DOE%20Progress%20Report%20%28final%29.pdf",
+   "said": "announced the $5 billion Final Investment Decision (“FID”) on the Project’s first FLNG vessel ... MidOcean can acquire up to a 50% equity interest in Delfin’s second FLNGV ... Delfin expects to make FID in the coming months. ... As a modular project consisting of three separate FLNGVs ... Delfin expects to start commercial operations of its first FLNGV in the first half of 2031"
+  },
+  {
+   "id": "c6.role",
+   "claim": "Caturus LLC: what it does in the niche: Builds the 9.5 million tonnes a year Commonwealth LNG export terminal in Cameron Parish, Louisiana, a USD 13 billion project with USD 9.75 billion of project financing, due to operate in 2030, and produces natural gas. (as of 2026-05-15)",
+   "url": "https://www.prnewswire.com/news-releases/caturus-announces-final-investment-decision-for-9-5-mtpa-commonwealth-lng-export-facility-in-cameron-la-302773264.html",
+   "said": "$13 billion project realizes Caturus' ambitions to build the nation's leading independent integrated natural gas and LNG company ... successful closing of $9.75 billion in project financing for construction of the 9.5 million tonnes per annum (Mtpa) liquefied natural gas (LNG) export facility in Cameron Parish, Louisiana. ... when operations commence in 2030."
+  },
+  {
+   "id": "c6.owner",
+   "claim": "Caturus LLC: is owned by Kimmeridge (52.6%), Mubadala Energy (24.1%), CPP Investments (22.8%) and a holding company of the management team (0.5%)",
+   "url": "https://www.energy.gov/documents/commonwealth-follow-questions",
+   "said": "Kimmeridge’s ownership interest is more accurately rounded down to 52.6%, which when combined with Mubadala’s 24.1% ownership interest, CPP’s 22.8% ownership interest, and the 0.5% ownership interest of Caturus Management HoldCo, equals 100.0%."
+  },
+  {
+   "id": "c6.round",
+   "claim": "Caturus LLC: its latest funding round is equity financing at the final investment decision on Commonwealth LNG, beside USD 9.75 billion of project financing, USD 1.2 billion from CPP Investments; the sums from the other holders are not said, 2026-05-15, from CPP Investments, with Kimmeridge and Mubadala Energy also taking part",
+   "url": "https://www.prnewswire.com/news-releases/caturus-announces-final-investment-decision-for-9-5-mtpa-commonwealth-lng-export-facility-in-cameron-la-302773264.html",
+   "said": "successful closing of $9.75 billion in project financing ... Mubadala Energy, which already holds a 24.1% stake in the Caturus platform that includes Commonwealth LNG and Caturus' upstream operations, is also an equity participant in the project's financing. ... Canada Pension Plan Investment Board (CPP Investments) will contribute $1.2 billion in financing to increase its total stake in the Caturus platform"
+  },
+  {
+   "id": "c7.role",
+   "claim": "CPP Investments: what it does in the niche: Bought 22.8% of Caturus, the owner of Commonwealth LNG in Louisiana, on 14 May 2026. Counting what it holds through Kimmeridge's funds, its stake is 33.1%. (as of 2026-06-15)",
+   "url": "https://www.energy.gov/sites/default/files/2026-06/Commonwealth%20LNG%20DOE%20Notice%20of%20Change%20in%20Control%20%28CPP%29.pdf",
+   "said": "the successful closing of $9.75 billion in project financing on May 14, 2026 (the “Transaction”), Canada Pension Plan Investment Board (“CPP Investments”) acquired a 22.8% equity interest in Caturus Holdco, LLC (“Caturus”), the corporate parent of Commonwealth. As CPP Investments previously held an indirect interest in Caturus through the Kimmeridge Energy Management Company, LLC (“Kimmeridge”) funds in which it invests ... CPP’s total stake in the Caturus platform to 33.1%."
+  },
+  {
+   "id": "c7.owner",
+   "claim": "CPP Investments: is owned by The Government of Canada, as a Crown corporation that is managed at arm's length from it",
+   "url": "https://www.energy.gov/sites/default/files/2026-06/Commonwealth%20LNG%20DOE%20Notice%20of%20Change%20in%20Control%20%28CPP%29.pdf",
+   "said": "CPP Investments is a federal Crown corporation that is owned by the Government of Canada but that is governed and managed independently of the Canada Pension Plan and at an arm’s length from the government."
+  },
+  {
+   "id": "c8.role",
+   "claim": "Kimmeridge: what it does in the niche: Largest owner of Caturus, the builder of Commonwealth LNG in Louisiana, with 52.6%. CPP Investments has a further 10.3% interest through Kimmeridge's funds, with no control or governance rights. (as of 2026-06-24)",
+   "url": "https://www.energy.gov/documents/commonwealth-follow-questions",
+   "said": "Kimmeridge’s ownership interest is more accurately rounded down to 52.6%, which when combined with Mubadala’s 24.1% ownership interest, CPP’s 22.8% ownership interest, and the 0.5% ownership interest of Caturus Management HoldCo, equals 100.0%. ... The additional 10.3% referenced in footnote 1 to Attachment A is solely in connection with CPP’s investment in Kimmeridge’s investment funds and is strictly an economic interest and does not grant CPP any additional control or governance rights"
+  },
+  {
+   "id": "c9.role",
+   "claim": "Sempra: what it does in the niche: Keeps 25% of Sempra Infrastructure Partners, which it no longer controls. It sold 45% on 12 November 2026 for USD 4.56 billion in cash at closing, USD 4.14 billion due by the end of 2027 and USD 1.20 billion in notes due in 2034, before interest and adjustments. (as of 2026-11-12)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000057/sempra-20261112.htm",
+   "said": "On November 12, 2026, Sempra completed the sale of a 45% equity interest in Sempra Infrastructure Partners, LP (“SI Partners”) ... Sempra received $4.56 billion in cash proceeds as part of the purchase price, subject to post-closing adjustments. ... The remainder of the purchase price will be paid to Sempra under promissory notes and other instruments ... $4.14 billion plus interest ... through maturity on December 31, 2027 ... $1.20 billion plus interest ... through maturity on February 11, 2034 ... under promissory notes ... As a result of Sempra’s loss of a controlling financial interest in SI Partners ... its 25% interest in SI Partners"
+  },
+  {
+   "id": "c10.role",
+   "claim": "Cheniere Energy Partners, L.P.: what it does in the niche: Owns the Sabine Pass LNG export terminal in Louisiana, whose first expansion phase was given its final investment decision on 30 November 2026: it adds about 6.5 to 7.0 million tonnes a year and is to bring the terminal to about 36 to 38 million. (as of 2026-11-30)",
+   "url": "https://lngir.cheniere.com/news-events/press-releases/detail/354/cheniere-announces-positive-final-investment-decision-on",
+   "said": "November 30, 2026 ... has made a positive Final Investment Decision (“FID”) with respect to the first phase of the SPL Expansion Project ... approximately 6.5 to 7.0 million tonnes per annum ... a wholly-owned subsidiary of Cheniere Energy Partners, L.P. ... the Sabine Pass LNG terminal is expected to reach approximately 36 to 38 mtpa in total liquefaction capacity"
+  },
+  {
+   "id": "c11.role",
+   "claim": "NextDecade Corporation: what it does in the niche: Builds the Rio Grande LNG export terminal near Brownsville, Texas. It shares Trains 1 to 3, 4 and 5 with equity partners and expects up to about 20.8%, 40% and 50% of their distributions, more from Trains 4 and 5 later; it still owns the planned Trains 6 to 8 whole. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000062/next-20260930.htm",
+   "said": "joint venture agreement with equity partners for ownership of Phase 1 at the Rio Grande LNG Facility, we expect to receive up to approximately 20.8% of distributions ... we expect to receive 40% of distributions of available cash generated from Train 4 operations, which will increase to 60% ... we expect to receive 50% of distributions of available cash generated from Train 5 operations, which will increase to 70% ... These trains are currently wholly owned by NextDecade"
+  },
+  {
+   "id": "c12.role",
+   "claim": "TotalEnergies SE: what it does in the niche: Agreed on 17 December 2026 to buy about USD 121 million of NextDecade's shares, which would raise its interest to about 22.8%, and to become a 25% partner in Rio Grande LNG's Train 6 and second phase in Texas. The purchase had not closed. (as of 2026-12-17)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000066/a20261217pressrelease.htm",
+   "said": "in which TotalEnergies would become a 25% equity partner, to enter into a joint venture for RG2, in which TotalEnergies would become a 25% equity partner ... TotalEnergies will purchase approximately $121 million of NextDecade common stock, raising its interest in NextDecade to approximately 22.8%. ... Closing is expected in the first quarter of 2027"
+  },
+  {
+   "id": "c12.status",
+   "claim": "TotalEnergies SE: is Public, listed as NYSE: TTE, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000066/a20261217pressrelease.htm",
+   "said": "(NYSE: TTE)"
+  },
+  {
+   "id": "c13.role",
+   "claim": "Global Infrastructure Partners: what it does in the niche: Infrastructure investor, part of BlackRock: the largest holder of the joint venture behind Delfin's first floating LNG vessel, with 35.76% of its own, and it controls a further 15.38% held for co-investors. (as of 2026-07-01)",
+   "url": "https://www.energy.gov/sites/default/files/2026-07/Delfin%20DOE%20filing%20re.%20FLNG%201%20JV%20ownership%20%28070126%20Final%29_Structure%20Chart.pdf",
+   "said": "Global Infrastructure Partners (“GIP”), which is part of BlackRock, Inc. (“BlackRock”). ... GIP’s subsidiary, GMF V Delfin, owns 44.7% of the Class B shares, for a 35.76% equity interest in FLNG 1 JVCO. ... another GIP-controlled entity, GMF V Delfin Alternative (US) LLC (“GMF”) ... (or 15.38% of the joint venture ownership) as a co-investment vehicle through which various third party financial investors participate"
+  },
+  {
+   "id": "c14.role",
+   "claim": "Golden Pass LNG: what it does in the niche: Runs the Golden Pass LNG export terminal in Texas. Train 1 started in April 2026 and exported less than expected for months; its gas intake was rising again by November 2026. (as of 2026-11)",
+   "url": "https://www.eia.gov/outlooks/steo/archives/nov26.pdf",
+   "said": "Golden Pass LNG has reported a sustained increase in feedgas demand in recent weeks following months of slower-than-expected exports from Train 1 since its April 2026 startup."
+  },
+  {
+   "id": "c15.owner",
+   "claim": "Louisiana LNG Infrastructure LLC: is owned by Woodside Energy Group Ltd (60%) and Stonepeak (40%)",
+   "url": "https://www.sec.gov/Archives/edgar/data/844551/000162828026010858/exhibit152-2025annualrep.htm",
+   "said": "we completed the sales of an equity interest in Louisiana LNG Infrastructure LLC to Stonepeak (40%) ... 60% Louisiana LNG Infrastructure LLC"
+  },
+  {
+   "id": "p1",
+   "claim": "plant Rio Grande LNG terminal: is owned by NextDecade, which operates it, with equity partners. XRG has an indirect 11.7% of Trains 1, 2 and 3, held through Global Infrastructure Partners, and since 2 July 2026 a 7.6% equity interest in Trains 4 and 5, bought from a vehicle of Global Infrastructure Partners",
+   "url": "https://www.xrg.com/en/news/XRG-Strengthens-US-LNG-Position-with-Second-Rio-Grande-LNG-Transaction-Completion",
+   "said": "July 2, 2026 ... XRG increased its overall participation in Rio Grande LNG, which is operated by NextDecade, by acquiring an additional 7.6% equity interest in Trains 4 and 5 of the project from an acquisition vehicle of Global Infrastructure Partners (GIP), a part of BlackRock. ... the company acquired an indirect 11.7% stake in Phase 1 of the project, including Trains 1, 2, and 3, also through GIP."
+  },
+  {
+   "id": "p2",
+   "claim": "plant Delfin FLNG 1: is owned by Delfin FLNG 1 JVCO LLC, a joint venture: a Global Infrastructure Partners subsidiary (35.76%) and a second vehicle it controls for co-investors (15.38%), Delfin Midstream (18.5% through one class of units and 4.88% through the other), Mitsui O.S.K. Lines through its subsidiary Pegasus (18.25%) and Vitol (7.22%)",
+   "url": "https://www.energy.gov/sites/default/files/2026-07/Delfin%20DOE%20filing%20re.%20FLNG%201%20JV%20ownership%20%28070126%20Final%29_Structure%20Chart.pdf",
+   "said": "a joint venture, Delfin FLNG 1 JVCO LLC (“FLNG 1 JVCO”), with new investors ... equating to an 18.5% equity interest in FLNG 1 JVCO ... (equating to a 4.88% equity in FLNG 1 JVCO) ... is 7.22% ... constituting an 18.25% equity ownership of FLNG 1 JVCO ... GIP’s subsidiary, GMF V Delfin, owns 44.7% of the Class B shares, for a 35.76% equity interest in FLNG 1 JVCO. ... (or 15.38% of the joint venture ownership) as a co-investment vehicle through which various third party financial investors participate"
+  },
+  {
+   "id": "p3",
+   "claim": "plant Commonwealth LNG project: is owned by Caturus, held by Kimmeridge (52.6%), Mubadala Energy (24.1%), CPP Investments (22.8%) and a holding company of the management team (0.5%)",
+   "url": "https://www.energy.gov/documents/commonwealth-follow-questions",
+   "said": "Kimmeridge’s ownership interest is more accurately rounded down to 52.6%, which when combined with Mubadala’s 24.1% ownership interest, CPP’s 22.8% ownership interest, and the 0.5% ownership interest of Caturus Management HoldCo, equals 100.0%."
+  },
+  {
+   "id": "p4",
+   "claim": "plant Louisiana LNG: is owned by Louisiana LNG Infrastructure LLC: Woodside (60%) and Stonepeak (40%). Woodside holds its part through Louisiana LNG LLC, in which Williams has 10%",
+   "url": "https://www.sec.gov/Archives/edgar/data/844551/000162828026010858/exhibit152-2025annualrep.htm",
+   "said": "we completed the sales of an equity interest in Louisiana LNG Infrastructure LLC to Stonepeak (40%) and equity interests in Louisiana LNG LLC (10%) and Driftwood Pipeline LLC (80%) to Williams ... Louisiana LNG (90% Louisiana LNG LLC, 60% Louisiana LNG Infrastructure LLC and 20% Driftwood Pipeline LLC)"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-07-13: Glenfarne announced a USD 500 million investment in its Texas LNG project at Brownsville, led by funds and accounts of HPS Investment Partners, part of BlackRock, for further development and early construction.",
+   "url": "https://www.texaslng.com/companynews/news-and-announcements.html",
+   "said": "July 13, 2026: ... Glenfarne Group, LLC (“Glenfarne”) today announced a $500 million investment with lead investors being investment funds and accounts managed by global investment firm, HPS Investment Partners, a part of BlackRock. The investment, which is subject to usual and customary conditions, will support the continued development and early construction works of Texas LNG"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Glenfarne announced a USD 500 million investment in its Texas LNG project at Brownsville, led by funds and accounts of HPS Investment Partners, part of BlackRock, for further development and early construction.\" is still open as of 2026-12-16: The final investment decision that the money leads to is not taken: Glenfarne expects it in the first quarter of 2027.",
+   "url": "https://www.texaslng.com/companynews/news-and-announcements.html",
+   "said": "December 16, 2026: ... Glenfarne expects to reach Final Investment Decision on Texas LNG in the first quarter of 2027."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-02-04: Texas LNG put together a group of banks for its construction debt: each lead bank would underwrite USD 750 million of a USD 5.7 billion senior facility, once conditions are met.",
+   "url": "https://www.texaslng.com/companynews/news-and-announcements.html",
+   "said": "February 4, 2026: ... These institutions will lead the financing upon satisfaction of certain conditions, with Initial Coordinating Lead Arrangers (“ICLAs”) underwriting $750 million each, for a total senior facility of $5.7 billion ... The project financing effort is being led by CIBC and Mizuho as financial advisors."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Texas LNG put together a group of banks for its construction debt: each lead bank would underwrite USD 750 million of a USD 5.7 billion senior facility, once conditions are met.\" is still open as of 2026-12-16: The loan waits on the final investment decision, then expected in early 2026 and now in the first quarter of 2027.",
+   "url": "https://www.texaslng.com/companynews/news-and-announcements.html",
+   "said": "Glenfarne expects to reach Final Investment Decision on Texas LNG in the first quarter of 2027. ... The project remains on schedule for an early 2026 Final Investment Decision (“FID”)."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-12-16: Centalion agreed to buy a further 1 million tonnes of LNG a year from Texas LNG for 20 years, which takes its purchases to 1.5 million tonnes a year.",
+   "url": "https://www.texaslng.com/companynews/news-and-announcements.html",
+   "said": "December 16, 2026: ... has agreed to purchase an additional 1 million tonnes per annum (\"MTPA\") of LNG from Texas LNG over 20 years, bringing its total long-term purchases from Texas LNG to 1.5 MTPA. The agreement is subject to customary conditions, including regulatory approvals."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Centalion agreed to buy a further 1 million tonnes of LNG a year from Texas LNG for 20 years, which takes its purchases to 1.5 million tonnes a year.\" is still open as of 2026-12-16: The plant is not decided: the final investment decision is expected in the first quarter of 2027.",
+   "url": "https://www.texaslng.com/companynews/news-and-announcements.html",
+   "said": "Glenfarne expects to reach Final Investment Decision on Texas LNG in the first quarter of 2027."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-01-20: Danaos agreed to put USD 50 million of equity into Glenfarne Alaska Partners for the development of Alaska LNG, and became the preferred provider of at least six LNG carriers.",
+   "url": "https://www.prnewswire.com/news-releases/danaos-corporation-announces-strategic-partnership-with-glenfarne-group-to-advance-the-alaska-lng-project-302665871.html",
+   "said": "ATHENS, Greece, Jan. 20, 2026 /PRNewswire/ ... Danaos Corporation will make a $50 million development capital equity investment in Glenfarne Alaska Partners LLC while it will also be the preferred tonnage provider to construct and operate at least six LNG carriers"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Danaos agreed to put USD 50 million of equity into Glenfarne Alaska Partners for the development of Alaska LNG, and became the preferred provider of at least six LNG carriers.\" is done, and nothing later changed it: Danaos has counted its share of Glenfarne Alaska Partners' expenses in its accounts of the nine months to 30 September 2026.",
+   "url": "https://www.prnewswire.com/news-releases/danaos-corporation-reports-third-quarter-and-nine-months-results-for-the-period-ended-september-30-2026-302948556.html",
+   "said": "For the nine months ended September 30, 2026, loss on equity investments comprised ... relating to our share of expenses of Glenfarne Alaska Partners LLC, in connection with the development of the Alaska LNG project."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-09-30: President Trump announced a South Korean investment of more than USD 50 billion in Alaska LNG, a pipeline and export terminal that has no final investment decision.",
+   "url": "https://alaska-lng.com/wp-content/uploads/2026/09/2026-09-30-Glenfarne-Commerce-Press-Release-vf-web.pdf",
+   "said": "September 30, 2026 ... Trump’s announcement of a $50 billion-plus South Korean investment in Alaska LNG. ... providing the foundation to advance the project toward final investment decision (“FID”) and construction."
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"President Trump announced a South Korean investment of more than USD 50 billion in Alaska LNG, a pipeline and export terminal that has no final investment decision.\" is still open as of 2026-10-13: The terms are not settled: the state's gas corporation says it still works with Glenfarne, the federal agencies and allies toward the final commercial structure.",
+   "url": "https://agdc.us/wp-content/uploads/2026/10/AGDC-Press-Release_AGDC-Applauds-Federal-Support_10132026.pdf",
+   "said": "Tuesday, October 13, 2026 ... AGDC continues to work closely with Glenfarne, federal agency partners, international allies, and key regional stakeholders to advance the Alaska LNG Project toward final commercial structuring and construction."
+  },
+  {
+   "id": "e6",
+   "claim": "on 2025-10-08: Venture Global Calcasieu Pass was told that a tribunal had found it broke its duties to BP over the start of commercial operation. BP seeks damages of USD 3.7 billion to possibly more than USD 6.0 billion, and Venture Global expects no contract cap to apply.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm",
+   "said": "On October 8, 2025, the ICC informed VGCP that a partial final award had been issued in the previously disclosed arbitration proceedings with BP ... found that VGCP had breached its obligations to declare COD of the Calcasieu Project in a timely manner ... the Company does not anticipate that the final award will be subject to the seller aggregate liability limitation in the BP post-COD SPA. The remedies sought by BP include damages ranging from $3.7 billion to potentially in excess of $6.0 billion"
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Venture Global Calcasieu Pass was told that a tribunal had found it broke its duties to BP over the start of commercial operation. BP seeks damages of USD 3.7 billion to possibly more than USD 6.0 billion, and Venture Global expects no contract cap to apply.\" is still open as of 2026-11-09: The sum is still to be set at a hearing due in May 2027. Venture Global says BP's claim is without merit and not recoverable under the contract.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm",
+   "said": "will be determined in a separate damages hearing which is scheduled to occur in May 2027. ... We believe BP’s theory and calculations of damages are without merit and that the magnitude of damages sought by BP is not recoverable under the express terms of the post-COD SPA"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-11-09: Venture Global reported that a third long-term customer of Calcasieu Pass, not named, seeks more than USD 2.0 billion in arbitration. The company says a cap of USD 255 million applies, which the customer disputes.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm",
+   "said": "The remedies sought by the remaining Calcasieu Project post-COD SPA customer in arbitration proceedings include damages in excess of $2.0 billion, rather than the termination of the post-COD SPA. We believe this dispute is subject to the $255 million seller aggregate liability limitation under the post-COD SPA. However, this customer is also disputing whether the liability limitation in such post-COD SPA is applicable."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"Venture Global reported that a third long-term customer of Calcasieu Pass, not named, seeks more than USD 2.0 billion in arbitration. The company says a cap of USD 255 million applies, which the customer disputes.\" is still open as of 2026-11-09: The case is undecided, one of three arbitrations with customers of the plant that are still open.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm",
+   "said": "the Calcasieu Project remains involved in arbitration proceedings with three of its post-COD SPA customers."
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-11-12: Sempra completed the sale of 45% of Sempra Infrastructure Partners to KKR and Canada Pension Plan Investment Board. Before interest and adjustments the price is USD 4.56 billion in cash at closing, USD 4.14 billion due by the end of 2027 and USD 1.20 billion in notes due in 2034.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000057/sempra-20261112.htm",
+   "said": "On November 12, 2026, Sempra completed the sale of a 45% equity interest in Sempra Infrastructure Partners, LP (“SI Partners”) to entities owned by affiliates of Kohlberg Kravis Roberts & Co. L.P. and indirect co-investor Canada Pension Plan Investment Board ... Sempra received $4.56 billion in cash proceeds as part of the purchase price, subject to post-closing adjustments. ... The remainder of the purchase price will be paid to Sempra under promissory notes and other instruments ... $4.14 billion plus interest ... through maturity on December 31, 2027 ... $1.20 billion plus interest ... through maturity on February 11, 2034 ... under promissory notes"
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"Sempra completed the sale of 45% of Sempra Infrastructure Partners to KKR and Canada Pension Plan Investment Board. Before interest and adjustments the price is USD 4.56 billion in cash at closing, USD 4.14 billion due by the end of 2027 and USD 1.20 billion in notes due in 2034.\" is done, and nothing later changed it: The sale is closed: the KKR partners own 65%, Sempra keeps 25% and ADIA 10%, and Sempra no longer controls the company.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000057/sempra-20261112.htm",
+   "said": "Following the sale, the KKR Partners own 65% of SI Partners, Sempra retained a 25% interest and ADIA retained a 10% interest. As a result of Sempra’s loss of a controlling financial interest in SI Partners, it has deconsolidated SI Partners effective November 12, 2026"
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-06-03: Delfin Midstream took a USD 5 billion final investment decision on its first floating LNG vessel, off Louisiana. A joint venture whose largest holder is Global Infrastructure Partners now owns the vessel, with about USD 1.41 billion of equity commitments and about USD 3.55 billion of project debt.",
+   "url": "https://www.energy.gov/sites/default/files/2026-07/Delfin%20DOE%20filing%20re.%20FLNG%201%20JV%20ownership%20%28070126%20Final%29_Structure%20Chart.pdf",
+   "said": "Louisiana ... DMI announced on June 3, 2026, the positive FID for its first FLNGV ... The transaction involved equity commitments of approximately $1.41 billion and about $3.55 billion of project-financed debt. As part of that process, FLNG 1 is now owned indirectly, through intermediary subsidiaries, by a joint venture, Delfin FLNG 1 JVCO LLC (“FLNG 1 JVCO”), with new investors ... The largest holder of Class B shares is GMF V Delfin Holdings LP (“GMF V Delfin”), which is a wholly-owned subsidiary of Global Infrastructure Partners (“GIP”)"
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"Delfin Midstream took a USD 5 billion final investment decision on its first floating LNG vessel, off Louisiana. A joint venture whose largest holder is Global Infrastructure Partners now owns the vessel, with about USD 1.41 billion of equity commitments and about USD 3.55 billion of project debt.\" is done, and nothing later changed it: The decision stands: commercial operation of the first vessel is expected in the first half of 2031.",
+   "url": "https://www.energy.gov/sites/default/files/2026-10/Delfin%20October%201%202026%20DOE%20Progress%20Report%20%28final%29.pdf",
+   "said": "announced the $5 billion Final Investment Decision (“FID”) on the Project’s first FLNG vessel ... Delfin expects to start commercial operations of its first FLNGV in the first half of 2031"
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-07-15: MidOcean Energy, an LNG company formed and managed by EIG, agreed that it can take up to 50% of Delfin's second floating LNG vessel and the matching share of its output, if the vessel gets its final investment decision.",
+   "url": "https://www.energy.gov/sites/default/files/2026-10/Delfin%20October%201%202026%20DOE%20Progress%20Report%20%28final%29.pdf",
+   "said": "On July 15, 2026, DMI and MidOcean Energy (\"MidOcean\"), an LNG company formed and managed by EIG, announced their agreement pursuant to which MidOcean can acquire up to a 50% equity interest in Delfin’s second FLNGV and receive a corresponding share of its LNG production, subject to a positive FID and the satisfaction of customary conditions precedent."
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"MidOcean Energy, an LNG company formed and managed by EIG, agreed that it can take up to 50% of Delfin's second floating LNG vessel and the matching share of its output, if the vessel gets its final investment decision.\" is still open as of 2026-10-01: The two were still negotiating the agreements, and Delfin expected the final investment decision in the coming months.",
+   "url": "https://www.energy.gov/sites/default/files/2026-10/Delfin%20October%201%202026%20DOE%20Progress%20Report%20%28final%29.pdf",
+   "said": "Delfin and MidOcean continue to progress negotiations to finalize all agreements related to the second FLNGV, and Delfin expects to make FID in the coming months."
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-07-07: The US Court of Appeals for the Fifth Circuit denied the petitions of environmental groups against the federal deepwater port licence of Delfin's floating LNG project.",
+   "url": "https://www.energy.gov/sites/default/files/2026-10/Delfin%20October%201%202026%20DOE%20Progress%20Report%20%28final%29.pdf",
+   "said": "Certain environmental organizations petitioned for review of MARAD’s issuance of Delfin’s DWPA license in the U.S. Court of Appeals for the Fifth Circuit. The Court denied the petitions for review in decision Center for Biological Diversity, et al. v. U.S. Department of Transportation issued in its Case No. 25-60282 on July 7, 2026."
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"The US Court of Appeals for the Fifth Circuit denied the petitions of environmental groups against the federal deepwater port licence of Delfin's floating LNG project.\" is done, and nothing later changed it: The licence stands and is fully in effect.",
+   "url": "https://www.energy.gov/sites/default/files/2026-10/Delfin%20October%201%202026%20DOE%20Progress%20Report%20%28final%29.pdf",
+   "said": "the license is now fully effective."
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"The Pipeline and Hazardous Materials Safety Administration ordered Delfin to take corrective action after its pipeline ruptured.\" is still open as of 2026-10-01: Delfin is still working to comply with the order.",
+   "url": "https://www.energy.gov/sites/default/files/2026-10/Delfin%20October%201%202026%20DOE%20Progress%20Report%20%28final%29.pdf",
+   "said": "issued by the Pipeline and Hazardous Materials Safety Administration of the Department of Transportation (“PHMSA”) on February 6, 2026. Delfin remains in the process of complying with the terms of the PHMSA order."
+  },
+  {
+   "id": "e13",
+   "claim": "on 2026-05-15: Caturus took the final investment decision on Commonwealth LNG, a USD 13 billion plant of 9.5 million tonnes a year in Cameron Parish, Louisiana, and closed USD 9.75 billion of project financing.",
+   "url": "https://www.prnewswire.com/news-releases/caturus-announces-final-investment-decision-for-9-5-mtpa-commonwealth-lng-export-facility-in-cameron-la-302773264.html",
+   "said": "$13 billion project realizes Caturus' ambitions ... HOUSTON, May 15, 2026 /PRNewswire/ ... successful closing of $9.75 billion in project financing for construction of the 9.5 million tonnes per annum (Mtpa) liquefied natural gas (LNG) export facility in Cameron Parish, Louisiana."
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"Caturus took the final investment decision on Commonwealth LNG, a USD 13 billion plant of 9.5 million tonnes a year in Cameron Parish, Louisiana, and closed USD 9.75 billion of project financing.\" is done, and nothing later changed it: The plant is being built on schedule for operation in 2030, with about 8.5 of its 9.5 million tonnes a year sold under long-term contracts.",
+   "url": "https://caturus.com/caturus-to-nearly-double-planned-commonwealth-lng-capacity-to-17-25-mtpa-with-7-75-mtpa-expansion-project/",
+   "said": "Base project construction is progressing safely and on schedule with operations targeted for 2030, with approximately 8.5 Mtpa of its 9.5 Mtpa capacity subscribed under long-term sale and purchase agreements."
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-10: Gas futures abroad averaged USD 28.51 per million British thermal units in Europe (TTF) and USD 28.59 in East Asia (JKM) in October 2026, against USD 11.27 and USD 10.82 in February, before the conflict with Iran.",
+   "url": "https://www.eia.gov/outlooks/steo/archives/nov26.pdf",
+   "said": "Since the U.S.-Iran conflict began on February 28, the monthly near-month futures price at the European benchmark Dutch Title Transfer ... Facility rose from an average of $11.27/MMBtu in February 2026 to an average of $28.51/MMBtu in October ... the Japan-Korea Marker near-month futures price in East Asia rose from an average of $10.82/MMBtu in February to $28.59/MMBtu in October."
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"Gas futures abroad averaged USD 28.51 per million British thermal units in Europe (TTF) and USD 28.59 in East Asia (JKM) in October 2026, against USD 11.27 and USD 10.82 in February, before the conflict with Iran.\" is still open as of 2026-11: The prices were the highest since December 2022, and shipments through the Strait of Hormuz were still well below their level before the war.",
+   "url": "https://www.eia.gov/outlooks/steo/archives/nov26.pdf",
+   "said": "international natural gas prices have risen to the highest levels since December 2022, supporting U.S. liquefied natural gas (LNG) export economics. ... Tanker strikes and other logistical disruptions have continued to limit LNG exports through the Strait of Hormuz, which remain well below pre-war levels."
+  },
+  {
+   "id": "e15",
+   "claim": "on 2026-11-10: Venture Global raised its 2026 profit guidance (adjusted EBITDA) to USD 10.0 to 10.3 billion from USD 8.7 to 9.1 billion, on liquefaction fees of USD 21.00 to 22.00 per million British thermal units for its unsold cargoes; the 99% already contracted average USD 6.46.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000091/vgincq32026earningsrelease.htm",
+   "said": "Increased Consolidated Adjusted EBITDA guidance to $10.0 - $10.3 billion1, up from $8.7 - $9.1 billion, which assumes a weighted average liquefaction fee of $21.00/MMBtu - $22.00/MMBtu for our remaining unsold cargos, in line with current forward curves. ... Increased contracted 2026 cargos to 99% of available cargos at a weighted average liquefaction fee of $6.46/MMBtu."
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"Venture Global raised its 2026 profit guidance (adjusted EBITDA) to USD 10.0 to 10.3 billion from USD 8.7 to 9.1 billion, on liquefaction fees of USD 21.00 to 22.00 per million British thermal units for its unsold cargoes; the 99% already contracted average USD 6.46.\" is still open as of 2026-11-10: The guidance is for the whole of 2026 and rests on forward prices for the last unsold cargoes.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000091/vgincq32026earningsrelease.htm",
+   "said": "for our remaining unsold cargos, in line with current forward curves."
+  },
+  {
+   "id": "e16",
+   "claim": "on 2026-12-08: EIA forecast US LNG exports of 19.2 billion cubic feet a day in 2027, 27% above 2025, with Henry Hub gas at USD 2.91 per million British thermal units against USD 3.42 in 2026, and three new Gulf Coast terminals starting in 2027.",
+   "url": "https://www.eia.gov/outlooks/steo/archives/dec26.pdf",
+   "said": "Natural gas price at Henry Hub (dollars per million British thermal units) $3.53 $3.42 $2.91 ... forecast U.S. liquefied natural gas (LNG) exports total 19.2 Bcf/d in 2027, up 4.1 Bcf/d (27%) from 2025. Three new Gulf Coast terminals are expected to start in 2027."
+  },
+  {
+   "id": "e16.state",
+   "claim": "the event \"EIA forecast US LNG exports of 19.2 billion cubic feet a day in 2027, 27% above 2025, with Henry Hub gas at USD 2.91 per million British thermal units against USD 3.42 in 2026, and three new Gulf Coast terminals starting in 2027.\" is still open as of 2026-12: First LNG is expected at Rio Grande in the second quarter of 2027, at CP2 around July and at Port Arthur near the end of the year.",
+   "url": "https://www.eia.gov/outlooks/steo/archives/dec26.pdf",
+   "said": "NextDecade expects its first train at Rio Grande LNG to begin producing LNG in the second quarter of 2027. Venture Global expects first production at CP2 LNG around July 2027. Sempra expects the first train at Port Arthur LNG in Texas to begin producing near the end of next year."
+  },
+  {
+   "id": "e17",
+   "claim": "on 2026-10-29: NextDecade put the whole cost of Rio Grande LNG at about USD 18.0 billion for Trains 1 to 3 and about USD 6.7 billion each for Trains 4 and 5, with construction, owner's, contingency and financing costs counted.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000062/next-20260930.htm",
+   "said": "Total expected capital costs for Phase 1 are estimated to be approximately $18.0 billion, including estimated EPC costs, owner’s costs, contingencies, and financing costs ... Total expected capital costs for Train 4 are estimated to be approximately $6.7 billion ... Total expected capital costs for Train 5 are estimated to be approximately $6.7 billion"
+  },
+  {
+   "id": "e17.state",
+   "claim": "the event \"NextDecade put the whole cost of Rio Grande LNG at about USD 18.0 billion for Trains 1 to 3 and about USD 6.7 billion each for Trains 4 and 5, with construction, owner's, contingency and financing costs counted.\" is still open as of 2026-10-29: All five trains are under construction.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000062/next-20260930.htm",
+   "said": "The first five liquefaction trains and related infrastructure (together, “Phase 1”, “Train 4”, and “Train 5”) at the Rio Grande LNG Facility are currently under construction."
+  },
+  {
+   "id": "e18",
+   "claim": "on 2026-11: Sempra put the cost of Port Arthur LNG in Texas at about USD 13 billion for Phase 1 and about USD 14 billion for Phase 2. Bechtel's contract for Phase 2 rose to about USD 10 billion from USD 9.2 billion in October 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/86521/000103220826000054/sre-20260930.htm",
+   "said": "with capital expenditures for the project of approximately $13 billion including capitalized interest at the project level and project contingency. ... to construct the PA LNG Phase 2 project, which has an estimated price of approximately $10 billion, an increase from $9.2 billion following a change order in October 2026 ... We estimate total capital expenditures for the PA LNG Phase 2 project to remain at approximately $14 billion, including, among other items, project contingency and a $1.9 billion true-up payment to the PA LNG Phase 1 project"
+  },
+  {
+   "id": "e18.state",
+   "claim": "the event \"Sempra put the cost of Port Arthur LNG in Texas at about USD 13 billion for Phase 1 and about USD 14 billion for Phase 2. Bechtel's contract for Phase 2 rose to about USD 10 billion from USD 9.2 billion in October 2026.\" is still open as of 2026-11: The first train is on schedule for commercial operation at or near the end of 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/86521/000103220826000054/sre-20260930.htm",
+   "said": "The first train of the Port Arthur LNG liquefaction project remains on schedule, and we continue to expect the first and second trains to commence commercial operations at or near the end of 2027 and in 2028, respectively."
+  },
+  {
+   "id": "e19",
+   "claim": "on 2026-02-24: Woodside put the cost of its Louisiana LNG project, three trains of 16.5 million tonnes a year in all, at USD 17.5 billion, of which its own share is USD 9.9 billion.",
+   "url": "https://www.sec.gov/Archives/edgar/data/844551/000162828026010858/exhibit152-2025annualrep.htm",
+   "said": "Woodside’s total capital expenditure for the Louisiana LNG Project is expected to be $9.9 billion against total project cost announced at FID of $17.5 billion. ... 24 February 2026 ... three trains with a combined capacity of 16.5 Mtpa."
+  },
+  {
+   "id": "e19.state",
+   "claim": "the event \"Woodside put the cost of its Louisiana LNG project, three trains of 16.5 million tonnes a year in all, at USD 17.5 billion, of which its own share is USD 9.9 billion.\" is still open as of 2026-02-24: The project is under construction, with a first LNG cargo aimed at for 2029.",
+   "url": "https://www.sec.gov/Archives/edgar/data/844551/000162828026010858/exhibit152-2025annualrep.htm",
+   "said": "first LNG cargo in 2029 for Louisiana LNG."
+  },
+  {
+   "id": "e20",
+   "claim": "on 2026-03-13: Venture Global took its CP2 LNG plant in Louisiana into its second phase with USD 8.6 billion of new project financing, which brings the project's total financing to USD 20.7 billion for a peak capacity of 29 million tonnes a year.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000018/cp2phase2fidpressrelease.htm",
+   "said": "$8.6 billion project financing for CP2 Phase 2 brings project’s total financing to $20.7 billion ... peak production capacity of 29 MTPA"
+  },
+  {
+   "id": "e20.state",
+   "claim": "the event \"Venture Global took its CP2 LNG plant in Louisiana into its second phase with USD 8.6 billion of new project financing, which brings the project's total financing to USD 20.7 billion for a peak capacity of 29 million tonnes a year.\" is done, and nothing later changed it: CP2 is under construction: 24 of its 36 liquefaction modules are on site and first LNG is expected in mid-2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000091/vgincq32026earningsrelease.htm",
+   "said": "we are narrowing the timeline for first LNG production to mid-year 2027. We now have 24 of the 36 liquefaction modules on site"
+  },
+  {
+   "id": "e21",
+   "claim": "on 2026-04: Venture Global's Calcasieu companies raised USD 1.75 billion in a term loan due 2033, which redeemed USD 1.6 billion of preferred units, and USD 750 million of 6.000% notes due 2036, which repaid the plant's construction loan.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm",
+   "said": "In April 2026, Calcasieu Funding, a wholly owned indirect subsidiary of the Company, entered into a $1.75 billion variable rate senior secured term loan B facility due April 2033 ... used to redeem in full the $1.6 billion CP Funding Redeemable Preferred Units ... In April 2026, VGCP issued $750 million aggregate principal amount of 6.000% senior secured notes due May 2036 ... outstanding under the Calcasieu Pass Construction Term Loan"
+  },
+  {
+   "id": "e21.state",
+   "claim": "the event \"Venture Global's Calcasieu companies raised USD 1.75 billion in a term loan due 2033, which redeemed USD 1.6 billion of preferred units, and USD 750 million of 6.000% notes due 2036, which repaid the plant's construction loan.\" is done, and nothing later changed it: The preferred units are fully redeemed with the money of the term loan.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm",
+   "said": "In April 2026, Calcasieu Funding fully redeemed the CP Funding Redeemable Preferred Units for $1.6 billion with proceeds from the issuance of the Calcasieu Funding TLB Facility."
+  },
+  {
+   "id": "e22",
+   "claim": "on 2026-06: Venture Global LNG issued USD 2.25 billion of senior secured notes, half at 6.375% due 2034 and half at 6.625% due 2036, to redeem its 8.125% notes due 2028; its shipping subsidiary took a USD 1.5 billion term loan due 2032.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm",
+   "said": "In June 2026, VGLNG issued $2.25 billion aggregate principal amount of senior secured notes in two series: (i) $1.125 billion of 6.375% senior secured notes due December 2034 ... $1.125 billion of 6.625% senior secured notes due June 2036 ... used to redeem in full the $2.25 billion outstanding 8.125% senior secured notes due 2028 ... In June 2026, VGSH, a wholly owned indirect subsidiary of the Company, entered into a $1.5 billion variable rate senior secured term loan facility due June 2032"
+  },
+  {
+   "id": "e22.state",
+   "claim": "the event \"Venture Global LNG issued USD 2.25 billion of senior secured notes, half at 6.375% due 2034 and half at 6.625% due 2036, to redeem its 8.125% notes due 2028; its shipping subsidiary took a USD 1.5 billion term loan due 2032.\" is done, and nothing later changed it: The notes are sold and the older notes redeemed.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm",
+   "said": "The redemption was accounted for as a debt extinguishment"
+  },
+  {
+   "id": "e23",
+   "claim": "on 2026-09-03: Venture Global LNG closed a USD 3 billion senior secured revolving credit facility that runs for 364 days, for general corporate purposes, arranged by Bank of America.",
+   "url": "https://ventureglobal.com/2026/09/03/venture-global-announces-closing-of-3000000000-364-day-senior-secured-revolving-credit-facility/",
+   "said": "September 3, 2026 ... Venture Global Announces Closing of $3,000,000,000 364-Day Senior Secured Revolving Credit Facility ... for general corporate purposes of VGLNG and its subsidiaries ... Bank of America, N.A. served as Coordinating Lead Arranger and Sole Bookrunner"
+  },
+  {
+   "id": "e23.state",
+   "claim": "the event \"Venture Global LNG closed a USD 3 billion senior secured revolving credit facility that runs for 364 days, for general corporate purposes, arranged by Bank of America.\" is done, and nothing later changed it: It falls due in September 2027, with two options to extend it by a further 364 days each if the lenders agree.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm",
+   "said": "due September 2027 ... VGLNG has two options to extend the maturity date of the VGLNG Short-Term Revolver by an additional 364 days per option, subject to the approval of the lenders."
+  },
+  {
+   "id": "e24",
+   "claim": "on 2026-06-17: The holding company over Rio Grande LNG's Trains 1 to 3 took a USD 1.0 billion term loan at 7.05% a year, due in June 2033, to pay down the project's credit facilities.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000039/next-20260617.htm",
+   "said": "the entity that owns the first three trains of the Rio Grande LNG Facility ... in an amount of $1.0 billion ... which contribution RGLNG will use to reduce outstanding borrowings under its credit facilities ... The RGLNG HoldCo Loans will mature on June 17, 2033. Interest will accrue on the RGLNG HoldCo Loans at a rate equal to 7.05% per annum"
+  },
+  {
+   "id": "e24.state",
+   "claim": "the event \"The holding company over Rio Grande LNG's Trains 1 to 3 took a USD 1.0 billion term loan at 7.05% a year, due in June 2033, to pay down the project's credit facilities.\" is done, and nothing later changed it: The loan is drawn: it stood on NextDecade's books at 30 September 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000062/next-20260930.htm",
+   "said": "7.05% Phase 1 HoldCo Borrower Term Loan due 2033"
+  },
+  {
+   "id": "e25",
+   "claim": "on 2026-09: Rio Grande LNG sold USD 575.0 million of 6.72% senior secured notes in a private placement, due in December 2047, to reduce its bank borrowings.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000062/next-20260930.htm",
+   "said": "In September 2026, Phase 1 LLC issued $575.0 million of senior secured notes in a private placement, which bear interest at 6.72% and will amortize over a period of approximately 18.5 years beginning in June 2029, with a final maturity in December 2047. Proceeds were used to reduce outstanding borrowings under the Phase 1 LLC credit facilities"
+  },
+  {
+   "id": "e25.state",
+   "claim": "the event \"Rio Grande LNG sold USD 575.0 million of 6.72% senior secured notes in a private placement, due in December 2047, to reduce its bank borrowings.\" is done, and nothing later changed it: The notes are sold; with those of July they make about USD 4.1 billion of notes in the quarter.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000062/next-20260930.htm",
+   "said": "In the third quarter of 2026, Phase 1 LLC completed offerings of approximately $4.1 billion of aggregate principal amount of senior secured notes."
+  },
+  {
+   "id": "e26",
+   "claim": "on 2026-11-02: Cheniere Energy priced USD 1.2 billion of 5.800% senior notes due 2037, for general corporate purposes that may include repaying debt.",
+   "url": "https://lngir.cheniere.com/news-events/press-releases/detail/351/cheniere-announces-pricing-of-1-2-billion-of-senior-notes",
+   "said": "Cheniere Announces Pricing of $1.2 Billion of Senior Notes due 2037 ... November 02, 2026 ... The Notes will bear interest at a rate of 5.800% per annum ... for general corporate purposes, which may include, among other things, the repayment, refinancing or redemption"
+  },
+  {
+   "id": "e26.state",
+   "claim": "the event \"Cheniere Energy priced USD 1.2 billion of 5.800% senior notes due 2037, for general corporate purposes that may include repaying debt.\" is still open as of 2026-11-02: The sale was due to close on 17 November 2026; no later word on the closing was found.",
+   "url": "https://lngir.cheniere.com/news-events/press-releases/detail/351/cheniere-announces-pricing-of-1-2-billion-of-senior-notes",
+   "said": "The closing of the offering is expected to occur on November 17, 2026."
+  },
+  {
+   "id": "e27",
+   "claim": "on 2026-11-24: Sabine Pass Liquefaction closed a USD 3.25 billion senior secured term loan for Train 7, with Sumitomo Mitsui Banking Corporation as agent, MUFG Bank as lead arranger and Société Générale as security trustee.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1383650/000119312526482174/d175087d8k.htm",
+   "said": "November 24, 2026 ... entered into a $3.25 billion Term Loan Credit and Guaranty Agreement ... Sumitomo Mitsui Banking Corporation, as administrative agent (the “SPL Term Loan Agent”), and Société Générale, as common security trustee (the “SPL Common Security Trustee”), MUFG Bank, Ltd., as coordinating lead arranger ... one natural gas liquefaction train (“Train 7”)"
+  },
+  {
+   "id": "e27.state",
+   "claim": "the event \"Sabine Pass Liquefaction closed a USD 3.25 billion senior secured term loan for Train 7, with Sumitomo Mitsui Banking Corporation as agent, MUFG Bank as lead arranger and Société Générale as security trustee.\" is done, and nothing later changed it: The loan is closed and pays for about half of the first phase; the rest is to come from Cheniere Partners' cash flows.",
+   "url": "https://lngir.cheniere.com/news-events/press-releases/detail/354/cheniere-announces-positive-final-investment-decision-on",
+   "said": "Borrowings under the SPL Term Loan will be used to fund approximately half of the total expected cost to develop, construct and place into service Phase 1 ... The remaining costs are expected to be funded with cash flows from Cheniere Partners."
+  },
+  {
+   "id": "e28",
+   "claim": "on 2026-12-17: TotalEnergies agreed to buy about USD 121 million of NextDecade's shares, which would raise its interest to about 22.8%, to become a 25% partner in Rio Grande LNG's Train 6 and second phase, and to buy about 1.5 million tonnes of LNG a year for 20 years.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000066/a20261217pressrelease.htm",
+   "said": "the companies have agreed to form a joint venture for Train 6, in which TotalEnergies would become a 25% equity partner, to enter into a joint venture for RG2, in which TotalEnergies would become a 25% equity partner ... signed a 20-year LNG sale and purchase agreement (SPA) on a free-on-board basis for approximately 1.5 MTPA ... TotalEnergies will purchase approximately $121 million of NextDecade common stock, raising its interest in NextDecade to approximately 22.8%."
+  },
+  {
+   "id": "e28.state",
+   "claim": "the event \"TotalEnergies agreed to buy about USD 121 million of NextDecade's shares, which would raise its interest to about 22.8%, to become a 25% partner in Rio Grande LNG's Train 6 and second phase, and to buy about 1.5 million tonnes of LNG a year for 20 years.\" is still open as of 2026-12-17: The share purchase is due to close in the first quarter of 2027, and the final investment decision on Train 6 is aimed at for the second half of 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000066/a20261217pressrelease.htm",
+   "said": "Closing is expected in the first quarter of 2027 ... NextDecade is targeting closing of the Train 6 joint venture and achieving a positive FID on Train 6 in the second half of 2027"
+  },
+  {
+   "id": "e29",
+   "claim": "on 2025-12: Intervenors asked the US Court of Appeals for the D.C. Circuit to review FERC's renewed authorization of the first five trains of Rio Grande LNG.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000062/next-20260930.htm",
+   "said": "reaffirmed its authorization for the first five liquefaction trains ... In December 2025, the same intervenors petitioned the D.C. Circuit Court to review the Remand Order"
+  },
+  {
+   "id": "e29.state",
+   "claim": "the event \"Intervenors asked the US Court of Appeals for the D.C. Circuit to review FERC's renewed authorization of the first five trains of Rio Grande LNG.\" is still open as of 2026-10-29: The appeal is undecided; FERC upheld its order again in March 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000062/next-20260930.htm",
+   "said": "issued a substantive order on rehearing in March 2026 that reaffirmed its authorization for the first five liquefaction trains ... that appeal remains pending."
+  },
+  {
+   "id": "e30.state",
+   "claim": "the event \"QatarEnergy declared force majeure after the closure of the Strait of Hormuz.\" is still open as of 2026-12-21: The disruption goes on: over 10 billion cubic feet a day of Qatari exports are cut off, and the EU's gas stores are the lowest for the time of year since 2012.",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
+   "said": "EU natural gas inventories are the lowest they’ve been at this time of year since 2012. ... the ongoing disruption of vessel traffic through the Strait of Hormuz has significantly restricted Qatari LNG exports. Over 10 Bcf/d of Qatari exports, which were mostly sent to Asian destinations, have been disrupted"
+  },
+  {
+   "id": "e31",
+   "claim": "on 2026-08-12: FERC opened the environmental scoping of Venture Global's CP2 LNG Expansion Project, which would raise CP2's peak capacity by 11.7 million tonnes a year.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-08-17/html/2026-16739.htm",
+   "said": "Notice of Scoping Period Requesting Comments on Environmental Issues for the Proposed CP2 LNG Expansion Project, and Notice of Public Scoping Sessions ... increase the maximum peak liquefaction capacity by 11.7 million metric tonnes per annum. ... Dated: August 12, 2026."
+  },
+  {
+   "id": "e31.state",
+   "claim": "the event \"FERC opened the environmental scoping of Venture Global's CP2 LNG Expansion Project, which would raise CP2's peak capacity by 11.7 million tonnes a year.\" is still open as of 2026-11-09: Venture Global's quarterly report says the FERC and DOE applications for the CP2 expansion are both pending.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm",
+   "said": "In May 2026, we filed an application with the FERC for an 11.7 mtpa expansion of the CP2 Project, or the CP2 Expansion Project. ... Both applications with the FERC and DOE are pending approval."
+  },
+  {
+   "id": "e32",
+   "claim": "on 2026-07-29: FERC gave notice that it will write an environmental impact statement on NextDecade's Rio Grande LNG Expansion Project, its sixth train and a third berth in Cameron County, Texas.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-08-03/html/2026-15695.htm",
+   "said": "will prepare an environmental impact statement (EIS) that will discuss the environmental effects of the Rio Grande LNG Expansion Project (Project) involving construction and operation of facilities by Rio Grande LNG Train 6, LLC (Rio Grande LNG) in Cameron County, Texas. ... (Train 6, Berth 3, and associated infrastructure) ... Dated: July 29, 2026."
+  },
+  {
+   "id": "e32.state",
+   "claim": "the event \"FERC gave notice that it will write an environmental impact statement on NextDecade's Rio Grande LNG Expansion Project, its sixth train and a third berth in Cameron County, Texas.\" is still open as of 2026-10-28: The review runs on: NextDecade expects the final statement in June 2027, and the Army Corps gave its permit for Train 6 in September 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000062/next-20260930.htm",
+   "said": "In July 2026, FERC issued its schedule of environmental review for Train 6 at the Rio Grande LNG Facility, and the final Environmental Impact Statement is expected in June 2027. •In September 2026, we received permit authorization from the U.S. Army Corps of Engineers (“USACE”) for Train 6"
+  }
+ ]
+}

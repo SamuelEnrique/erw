@@ -1,0 +1,74 @@
+{
+ "by": "second reader, tc evmend",
+ "day": "2026-12-21",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "wrong",
+   "why": "The two rules and their deadlines are as the page says, but the Act does not set FERC only two duties on interconnection: section 2111 of the same page also has FERC issue, within 1 year, a rule or order on the grid data needed for generation and load interconnection studies, and publish with the Energy Secretary, within 1 year, a specification for automating interconnection studies."
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": "The cited paper was filed on 16 December 2026 for the meeting of the 17th; item 110 of the same docket confirms that ERCOT presented it, with these dates, on the 17th. Only base loads that met the energization conditions and the checklist resume."
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": "The page does not itself say 'in use'; SPP's release of 16 March 2026 says the process took effect on 1 March 2026 and that GRID-C is the new interconnection rate."
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "wrong",
+   "why": "Out of date: the project is no longer short of commercial operation. The Wikipedia page Revolution_Wind gives its status as Operational and says it became fully operational in November 2026, citing WBUR of 6 November 2026 (WBUR itself refuses our reader); the cited filing covers the period to 30 September 2026 and says only what Fitch expected on 14 August."
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

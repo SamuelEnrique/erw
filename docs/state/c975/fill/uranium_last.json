@@ -1,0 +1,30 @@
+{
+ "key": "uranium",
+ "niche": "Uranium and enrichment for US reactors",
+ "geography": "United States",
+ "by": "last pass",
+ "day": "2026-12-21",
+ "companies": [
+  {
+   "name": "General Matter",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "generalmatter.com (home, news), Founders Fund and Anti Fund pages tell of no round with a day or a sum; no Form D under its name; only the press gives figures"
+   }
+  },
+  {
+   "name": "FluxPoint Energy",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "fluxpointenergy.com's investors page says it is privately held and names no holder; its releases of March and November 2026 name no investor; no Form D",
+    "round": "the store holds this cell; not one to mend"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [],
+ "permission": []
+}

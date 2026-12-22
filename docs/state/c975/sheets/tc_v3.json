@@ -1,0 +1,25 @@
+{
+ "key": "tc",
+ "niche": "Time to connect new power plants to the grid",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1.state",
+   "claim": "the event \"FERC issued six show cause orders on how large loads are connected and served, one to each electric market under its jurisdiction; its Chairman said they find that the status quo across much of the country is not good enough. The one to PJM gave it and its transmission owners 60 days to defend their rules or propose changes, and suggested counting a new commercial or industrial customer of 50 MW or more as a large load.\" is still open as of 2026-11-23: PJM's answer is before FERC: its proposed rules for large loads, filed on 16 November 2026, are open for comment until 15 January 2027.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23765.htm",
+   "said": "Docket Numbers: ER27-531-000. Applicants: PJM Interconnection, L.L.C. Description: 205(d) Rate Filing: Proposed Tariff Revisions for Large Loads and Compliance with EL26-67 to be effective 3/16/2027. Filed Date: 11/16/26. Accession Number: 20261116-5340. Comment Date: 5 p.m. ET 1/15/27."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"The U.S. Department of Energy announced that it intends to help fund 31 grid projects in 26 states, USD 5.25 billion of work in all, with USD 1.9 billion of federal money and USD 3.35 billion from the recipients; it says the rebuilt lines and grid-enhancing technology will free over 23 GW of capacity.\" is still open as of 2026-10-08: The Department announced its selections in September 2026 and expects to make the awards between October 2026 and January 2027.",
+   "url": "https://www.energy.gov/oe/speed-power-through-accelerated-reconductoring-and-other-key-advanced-transmission-technology",
+   "said": "announced its intention to help fund 31 grid-improvement projects across 26 states as part of the Department's SPARK initiative and Speed to Power program. ... DOE Notification Selections September 2026 Expected Award Date October 2026 - January 2027 ... This was last updated October 8, 2026."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"FERC accepted PJM's plan for a one-time reliability backstop procurement but suspended it until 28 February 2027, subject to a paper hearing, and encouraged PJM to file an updated plan instead.\" was followed on 2026-11-09: PJM filed revised rules on 9 November 2026, the same in substance as its filing of 29 October 2026, which it said it would withdraw. It asked FERC to rule by 29 January 2027 and expects the procurement to begin on 1 March 2027 if FERC accepts the rules.",
+   "url": "https://www.pjm.com/pjmfiles/directory/etariff/FercDockets/9977/20261109%20er27-454-000.pdf",
+   "said": "substantively identical to the October 29, 2026 filing submitted in Docket No. ER27-330- 000 ... PJM is also requesting that the Commission issue an order on all aspects of this filing no later than January 29, 2027 ... PJM will withdraw the filing in Docket No. ... PJM now anticipates commencing the RBP on March 1, 2027, provided the Commission accepts the Tariff revisions proposed herein."
+  }
+ ]
+}

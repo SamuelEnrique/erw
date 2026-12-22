@@ -116,7 +116,7 @@ def refinancing_in(texts, row):
     if not fig:
         return ""
     for t in texts or ():
-        for s in re.split(r"(?<=[.!?])\s+", t or ""):
+        for s in re.split(r"(?<=[.!?;])\s+", t or ""):      # chain 975: one clause, one financing (LNG: a shipping loan read as the redemption told before its semicolon)
             if re.search(fig, s, re.I) and _REFI.search(s) and not _MAY.search(s):
                 return "part refinancing" if _PART.search(s) else "refinancing"
     return ""
@@ -287,7 +287,7 @@ _UNSAID = {"refinancing": ("A refinancing, not new money", r"refinanc|repa(?:y|i
            "project cost": ("A project's cost, not money raised", r"\bcosts?\b|\bvalued at\b|\bdecided at\b")}
 
 
-def by_rule(capital, players=None, looked="", texts_of=None, today=None, log=None):
+def by_rule(capital, players=None, looked="", texts_of=None, today=None, log=None, led=False):
     """The money section by the rule: rows classed, labelled and ordered, the lead led by new money, and where no venture
     round of the twelve months stands, the sentence that says so and where the tool looked. Returns (section, done):
     `done` lists each thing the rule did as {"what", "text", "because"}. `texts_of(ids)` gives a row's cited passages in
@@ -314,7 +314,9 @@ def by_rule(capital, players=None, looked="", texts_of=None, today=None, log=Non
     # 2. new money leads, in the table
     lead_rows = [i for i, c in enumerate(classes) if is_new(c) and inside[i]]
     order = lead_rows + [i for i in range(len(rounds)) if i not in lead_rows]
-    if order != list(range(len(rounds))):
+    # chain 975 (six readers of six reports: "The Capital table is not in date order", "no visible order"): beside a checked
+    # store the lead names the largest of each kind of money and each row's kind says what it is, so the table keeps its dates
+    if order != list(range(len(rounds))) and not led:
         first_other = next(i for i in range(len(rounds)) if i not in lead_rows)
         moved = [i for i in lead_rows if i > first_other]
         did("rows ordered", f"{len(moved)} row(s) of new money moved above {_name(rounds[first_other])}'s row ({shown[first_other]})",
@@ -325,7 +327,7 @@ def by_rule(capital, players=None, looked="", texts_of=None, today=None, log=Non
     named = [named_rows(s, rounds) for s in sents]
     kind_of = ["new" if n and n[0] in lead_rows else "other" if n else "none" for n in named]
     added = []
-    if sents and lead_rows and kind_of[0] != "new" and not (kind_of[0] == "none" and "other" not in kind_of and "new" not in kind_of):
+    if sents and lead_rows and not led and kind_of[0] != "new" and not (kind_of[0] == "none" and "other" not in kind_of and "new" not in kind_of):
         can = next((j for j, k in enumerate(kind_of) if k == "new" and not _LEANS.match(sents[j])), None)
         opened = f"{_name(rounds[named[0][0]])}'s row ({shown[named[0][0]]})" if named[0] else "a sentence that names no row"
         if can is not None:
@@ -344,7 +346,9 @@ def by_rule(capital, players=None, looked="", texts_of=None, today=None, log=Non
         if kinds == [OLDER]:
             line = "No money of the twelve months was found: every sum below is older."
         else:
-            line = f"No {'wholly ' if 'part refinancing' in kinds else ''}new money of the twelve months was found: the sums below are {_list([_PLURAL.get(k, k) for k in kinds])}."
+            line = f"No {'wholly ' if 'part refinancing' in kinds else ''}new money of the twelve months was found: the {'sums' if any(usd(x.get('amount')) for x in rounds) else 'deals'} below are {_list([_PLURAL.get(k, k) for k in kinds])}."
+            if len(rounds) == 1 and _PLURAL.get(kinds[0], kinds[0]) != kinds[0]:      # wood pellets try 6: "the deals below are changes of owner" over one row
+                line = f"No {'wholly ' if 'part refinancing' in kinds else ''}new money of the twelve months was found: the one {'sum' if usd(rounds[0].get('amount')) else 'deal'} below is a {kinds[0]}."
         did("lead sentence written", line, "no row is new money of the twelve months and the lead did not say so")
         sents.insert(0, line)
         named.insert(0, [])
@@ -369,7 +373,12 @@ def by_rule(capital, players=None, looked="", texts_of=None, today=None, log=Non
             added += [s_ for i in unsaid[c] for s_ in rounds[i].get("sources") or []]
     # 4. no venture round found: say so, and where the tool looked. A sentence on the money, never on the rows (chain
     # 905: "The rows hold no public money" reads as a machine's). A section with no row at all is the writer's (C98)
-    if rounds and not any(ok and is_venture(x) for x, ok in zip(rounds, inside)) and not any(_round_told(s, today) for s in sents):
+    # chain 975 (both crude readers: "No venture or growth round ... was found" two lines above Sixth Street's purchase of over
+    # USD 1.5 billion of Kpler's shares): money for a private company's own shares is told by its row, whatever it is called
+    # (LNG try 5: "No venture or growth round ... was found" after "The largest equity round below is MidOcean Energy's", and over a
+    # row of GHGSat's convertible notes: a private company's equity raise or convertible paper is a round of its own)
+    shares_ = re.compile(r"\bshares? by (?:a |an )?new investors?\b|^equity raise\b|^convertible notes?\b|^series [a-h]\d?\b", re.I)      # (renewable diesel try 6: LanzaJet's "Series A preferred stock ... and an earlier UK government grant", read as a grant)
+    if rounds and not any(re.match(r"No (?:wholly )?(?:new )?money of the twelve months was found: the one ", s) for s in sents) and not any(ok and (is_venture(x) or shares_.search(str(x.get("kind") or ""))) for x, ok in zip(rounds, inside)) and not any(_round_told(s, today) for s in sents):
         at = next((j for j, s in enumerate(sents) if _NONE_FOUND.search(s)), None)
         if at is None:
             line = "No venture or growth round of the twelve months was found." + (f" {looked}" if looked else "")

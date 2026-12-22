@@ -1,0 +1,19 @@
+{
+ "key": "curt",
+ "niche": "Curtailed wind and solar power and where the surplus goes",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Bright Horizon Energy Corporation (formerly Black Hills Corporation; EDGAR CIK 1130464): what it does in the niche: An electric and natural gas utility group serving 2.2 million customers across eight states, Montana and Wyoming among them, formed when Black Hills Corporation and NorthWestern Energy Group merged in November 2026; its operations include power plants and power lines (as of 2026-11-16)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1130464/000110465926127601/tm2629827d1_ex99-1.htm",
+   "said": "Black Hills Corp. and NorthWestern Energy Complete Merger, Forming Bright Horizon Energy Corporation ... serves 2.2 million electric and natural gas utility customers across eight states ... doing business as Black Hills Energy and NorthWestern Energy, the company's operations include electric generation, natural gas production and storage, and electric and natural gas transmission and distribution across Arkansas, Colorado, Iowa, Kansas, Montana, Nebraska, South Dakota, and Wyoming."
+  },
+  {
+   "id": "c1.status",
+   "claim": "Bright Horizon Energy Corporation (formerly Black Hills Corporation; EDGAR CIK 1130464): is Public, listed as NYSE: HZN, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1130464/000110465926127601/tm2629827d1_8k.htm",
+   "said": "Common stock of $1.00 par value HZN The New York Stock Exchange ... Bright Horizon Energy Corporation, a South Dakota corporation formerly known as Black Hills Corporation"
+  }
+ ]
+}

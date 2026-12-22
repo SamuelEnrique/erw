@@ -1,0 +1,218 @@
+{
+ "by": "second reader, biodiesel_v3",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.role": {
+   "mark": "wrong",
+   "why": "July 2024 was not the first date: Love's own release of 20 April 2021 (loves.com, Heartwell Renewables News) said operations should start in the spring of 2023, and the release of 3 November 2022 moved it to the summer of 2024; the plant is more than three years late, not two. The cited page does call July 2024 the original date. The rest stands."
+  },
+  "c7.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "wrong",
+   "why": "The cited page's own headline and first sentence are that seaborne diesel flows recovered in October and November 2026, with flows south through Hormuz up to 450,000 barrels a day in November from 40,000 in March; the claim gives only the 11 percent shortfall of March to September and leaves the recovery out, so it is not the latest state the page gives."
+  },
+  "e2": {
+   "mark": "wrong",
+   "why": "USD 6.29 was the record only until the next week: EIA's weekly series (LeafHandler EMD_EPD2D_PTE_NUS_DPG, weekly) gives 6.529 on 21 September 2026, 6.382 on 28 September and 6.352 on 26 October, against 6.285 on 14 September. The cited page is dated 18 September and could not know it; the claim reads as if 6.29 were still the highest."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "wrong",
+   "why": "The claim says Valero sized two of the four reasons, but dearer feedstocks are not one of the four (volume, tax credits, RINs, diesel prices); Valero's filing sizes only product prices (about USD 2.6 billion) and, against them, feedstock costs (about USD 1.1 billion). The two amounts are right."
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "wrong",
+   "why": "Table 10.4b's footnote says that beginning in 2025 the exports column also includes renewable jet fuel, so the 9,989 thousand barrels are not renewable diesel alone and the 19 percent sets exports with jet fuel in them against output of renewable diesel only. The figures themselves are copied right."
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "wrong",
+   "why": "The day is wrong: CHS announced the plant on 14 September 2026 (chsinc.com, 'CHS to build soybean processing facility in Wisconsin'); the cited earnings release of 4 November only says it had 'recently announced' it, after ground was broken in October. The amount, the two-thirds and the opening dates are right."
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "wrong",
+   "why": "Leaves out the point that matters: Clean Fuels' release of 30 November 2026, which the cited list page points to, says imported renewable diesel remains exempt from the proposed tariffs and that the group is disappointed by it. The claim's own words stand on the page, but read as if the gap were being closed."
+  },
+  "e15": {
+   "mark": "wrong",
+   "why": "The day is wrong: LanzaTech's 10-Q (lnza-20260930.htm, the page of e15.state) says the initial closing took effect on 11 February 2026; 19 February is only the day LanzaJet announced it. The amounts and the grant are right."
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

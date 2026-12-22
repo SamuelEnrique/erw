@@ -1,0 +1,14 @@
+{
+ "by": "second reader, geo_s2",
+ "day": "2026-12-22",
+ "marks": {
+  "c2.status": {
+   "mark": "wrong",
+   "why": "The SEC's list holds one filing, a Form D of 10 June 2015, and no ticker: that shows an exempt offering eleven years ago, not that the company is privately held today; the company's own site could not be read (its robots file answers 403)."
+  },
+  "c3.round": {
+   "mark": "wrong",
+   "why": "The page holds two separate lines, 'nabs $22M' and MaC's 'investment into Critical', and does not say that the USD 22 million came from MaC. The Next Web gives the USD 22 million as a USD 19 million seed co-led by Susa Ventures and Upfront Ventures plus USD 3 million of venture debt from Silicon Valley Bank; ThinkGeoEnergy names the same two leads, with MaC only a participant. So the equity is not USD 22 million and the leads are missing."
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "by": "second reader, lng s1",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.status": {
+   "mark": "wrong",
+   "why": "The page (DOE filing of 1 July 2026) says Delfin LNG is wholly owned by Delfin Midstream and that a MOL subsidiary took 3.18% of Delfin Midstream; it does not say that Delfin Midstream itself is privately held."
+  },
+  "c2.owner": {
+   "mark": "wrong",
+   "why": "The page is an annual report for 2021, filed in 2022, and its title for Duval is old: Glenfarne's release of 30 September 2026 (alaska-lng.com/wp-content/uploads/2026/09/2026-09-30-Glenfarne-Commerce-Press-Release-vf-web.pdf) calls him 'CEO and Founder of Glenfarne', not managing partner. The founding in 2011 stands."
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "wrong",
+   "why": "The page says Kimmeridge is a Delaware limited liability company run by a board of managers; it does not say that it is privately held, and the form of the company is no proof."
+  },
+  "c4.owner": {
+   "mark": "wrong",
+   "why": "The page says the seven named people manage the company and that each is 'a Managing Member'; it does not say that they own it, alone or in what shares, nor that there are no other members."
+  }
+ }
+}

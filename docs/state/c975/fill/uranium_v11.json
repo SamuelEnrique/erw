@@ -1,0 +1,259 @@
+{
+ "key": "uranium",
+ "niche": "Uranium and enrichment for US reactors",
+ "geography": "United States",
+ "by": "mender of the cells the second reader marked wrong in uranium_v10 (v11)",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Centrus Energy",
+   "role": {
+    "value": "Sells enriched uranium to electric utilities, with Russia's TENEX a major supplier, and plans to build large new capacity at Piketon, Ohio. The first new centrifuges are due there in 2029, helped by a federal contract of USD 900.0 million. Its orders stood at USD 7.0 billion on 30 September 2026. Of these USD 6.2 billion are for enriched uranium, and USD 5.4 billion of that depends on the new capacity. Its lease at Piketon ends on 1 October 2027.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+    "said": "Company’s current lease at Piketon expires on October 1, 2027. ... The Russian government-owned entity TENEX is a major supplier of SWU to the Company. ... establishes a firm fixed price of $900.0 million to be paid incrementally ... with the first new centrifuges expected to come online in Ohio in 2029. ... backlog is $7.0 billion and $3.8 billion as of September 30, 2026 and December 31, 2025, respectively ... Our backlog in the LEU segment extends to 2040. As of September 30, 2026 and December 31, 2025, our backlog was approximately $6.2 billion ... Of the $6.2 billion, approximately $5.4 billion represents contingent LEU and HALEU sales contracts and commitments ... in support of potential construction of LEU and HALEU production capacity at Piketon",
+    "publisher": "Centrus Energy (SEC filing)",
+    "as_of": "2026-11-05"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "Uranium Energy Corp",
+   "role": {
+    "value": "Produces uranium by in situ recovery. In the quarter to 31 October 2026 it made 47,964 pounds at Christensen Ranch, Wyoming, at a total cost of USD 42.31 a pound, and 32,435 pounds at Burke Hollow, Texas, at USD 30.28 a pound. It also plans a US conversion plant, and is working with Fluor toward a Class 4 cost estimate for it.",
+    "url": "https://www.uraniumenergy.com/news/releases/index.php?content_id=1147",
+    "said": "UR&C and Fluor Enterprises, Inc. (“Fluor”) advanced technology development, defined U.S. Nuclear Regulatory Commission (“NRC”) safety analysis requirements and awarded key subcontracts toward a Class 4 cost estimate. ... first fiscal quarter ended October 31, 2026 ... Christensen Ranch produced 47,964 pounds of precipitated uranium and dried and drummed U3O8, at a Total Cash Cost per Pound of $32.80 and a Total Cost per Pound of $42.31 ... Burke Hollow produced 32,435 pounds of precipitated uranium and dried and drummed U3O8 ... Total Cash Cost per Pound was $28.12 and Total Cost per Pound was $30.28.",
+    "publisher": "Uranium Energy Corp",
+    "as_of": "2026-12-10"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "Uranium Digital",
+   "not_found": {
+    "role": "not looked at again in this fill: the store's cell stands",
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "the only first-hand page found that tells of it, Blockchain Capital's post of 5 November 2026, gives neither the round, its amount nor its closing day; a Series A of USD 16.5 million is told by the press alone"
+   }
+  },
+  {
+   "name": "Sprott Physical Uranium Trust",
+   "role": {
+    "value": "The largest fund that holds uranium itself: 81,697,348 pounds of U3O8 on 21 December 2026, stored with Cameco in Canada, ConverDyn in the United States and Orano in France.",
+    "url": "https://sprott.com/investment-strategies/physical-commodity-funds/uranium/",
+    "said": "Data last updated Monday, December 21, 2026 6:00 PM EST ... Total Pounds. of U308 held within Trust* 81,697,348 ... The Sprott Physical Uranium Trust invests and holds substantially all of its assets in uranium in the form of U3O8. ... The World's Largest Physical Uranium Fund* ... Storage Providers & Locations Cameco (Canada); ConverDyn (U.S.); Orano (France)",
+    "publisher": "Sprott",
+    "as_of": "2026-12-21"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "Reactor owners paid an average USD 58.46 a pound",
+   "date": "2026-07-29",
+   "what": "Reactor owners paid an average USD 58.46 a pound for the uranium delivered to them in 2025, up from USD 52.71 in 2024, EIA reported. They bought 13% of it under spot contracts and 87% under long-term contracts, which averaged USD 55.91. Purchase contracts signed during 2025 averaged USD 70.46.",
+   "kind": "record or published count",
+   "parties": "EIA",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/uranium/marketing/",
+   "title": "EIA's 2025 Uranium Marketing Annual Report",
+   "said": "The 2025 weighted-average price U3O8e of $58.46 per pound U3O8e was 11% higher than the 2024 weighted-average price of $52.71 per pound ... During 2025, 13% of the uranium delivered was purchased under spot contracts ... The remaining 87% was purchased under long-term contracts at a weighted-average price of $55.91 per pound ... In 2025, COOs signed 22 new purchase contracts with deliveries in 2025 of 4 million pounds U3O8e at a weighted-average price of $70.46 per pound",
+   "publisher": "EIA",
+   "state": {
+    "is": "final",
+    "date": "2026-08-13",
+    "what": "Uranium bought under spot contracts averaged USD 75.83 a pound in 2025, up from USD 71.92 in 2024. The average of all purchases, USD 58.46, is the highest of any year from 2003 to 2025, not adjusted for inflation; the highest before it was USD 55.64, in 2011.",
+    "url": "https://www.eia.gov/uranium/marketing/summarytable1b.php",
+    "said": "Weighted-average price of uranium purchased by owners and operators of U.S. civilian nuclear power reactors, 2003-2025 dollars per pound U3O8 equivalent ... Spot contractsb (weighted-average price) ... 2003 10.81 ... 2011 55.64 ... 2012 54.99 ... 2024 52.71 W W W 52.99 42.17 53.60 71.92 50.36 2025 58.46 W W W 58.48 44.97 59.51 75.83 55.91 ... Weighted-average prices are not adjusted for inflation.",
+    "publisher": "EIA"
+   },
+   "replaces": {
+    "date": "2026-07-29",
+    "what": "Reactor owners paid an average USD 58.46 a pound for the uranium delivered to them in 2025, up from USD 52.71 in 2024, EIA reported: USD 76.01 for the 13% bought on the spot market, USD 55.91 for the 87% under long-term contracts, and USD 70.46 under the purchase contracts signed during 2025."
+   }
+  },
+  {
+   "gap": "Centrus told investors that the world market for enrichment ",
+   "date": "2026-11-05",
+   "what": "Centrus told investors that the world market for enrichment has too much supply when Russia is counted and too little without it. It said it is not clear that the United States holds enough enriched uranium in stock to make up for losing Russian supply until new capacity is built, which will take years.",
+   "kind": "record or published count",
+   "parties": "Centrus Energy",
+   "law": false,
+   "rank": 1,
+   "state": {
+    "is": "still open",
+    "date": "2026-12-17",
+    "what": "New US capacity has begun to come: Urenco USA started the seventh of eight new cascades at its New Mexico plant on 15 December 2026, and the four it started in 2026 added 350,000 separative work units (SWU). It counts 4.3 million SWU a year at the plant, about a third of current US demand.",
+    "url": "https://urencousa.com/news/sustainability/2026/urenco-usa-expands-us-uranium-enrichment-capacity-by-350000-swu-in-2026",
+    "said": "17 December 2026 ... the startup of the seventh cascade of new U.S. uranium enrichment capacity at its National Enrichment Facility in New Mexico. The cascade began production on December 15 ... The four cascades that started operating in 2026 added 350,000 separative work units (SWU) of production capacity to the plant. ... through the installation of eight centrifuge cascades ... The facility's existing annual capacity of 4.3 million SWU can meet approximately one-third of current U.S. demand for low enriched uranium.",
+    "publisher": "Urenco USA"
+   }
+  },
+  {
+   "gap": "DOE awarded enrichment task orders totaling USD 2.7 billion",
+   "date": "2026-01-05",
+   "what": "The Department of Energy awarded USD 2.7 billion over ten years to build uranium enrichment in the United States, as three equal task orders of USD 900 million: to American Centrifuge Operating and to General Matter for HALEU, and to Orano Federal Services for LEU. The money is paid out as each company meets its milestones. The Department gave Global Laser Enrichment a further USD 28 million for its laser technology.",
+   "kind": "loan, guarantee, award or programme",
+   "parties": "US Department of Energy; American Centrifuge Operating; General Matter; Orano Federal Services; Global Laser Enrichment",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.energy.gov/articles/us-department-energy-awards-27-billion-restore-american-uranium-enrichment",
+   "title": "U.S. Department of Energy Awards $2.7 Billion to Restore American Uranium Enrichment",
+   "said": "announced $2.7 billion to strengthen domestic enrichment services over the next ten years. ... these awards will be distributed to the companies under a strict milestone approach. The following companies were awarded task orders totaling $2.7 billion to provide enrichment services for LEU and HALEU: • American Centrifuge Operating ($900 million) to create domestic HALEU enrichment capacity • General Matter ($900 million) to create domestic HALEU enrichment capacity • Orano Federal Services ($900 million) to expand U.S. domestic LEU enrichment capacity ... DOE also awarded an additional $28 million today to Global Laser Enrichment to continue advancing next generation uranium enrichment technology",
+   "publisher": "US Department of Energy",
+   "state": {
+    "is": "followed",
+    "date": "2026-07-01",
+    "what": "American Centrifuge Operating, a subsidiary of Centrus, signed the contract for its award on 1 July 2026: it must build the capacity and deliver one metric ton of HALEU by July 2032. About 40% of the money is to be paid in 2028 and about 30% when the first phase ends in 2031. The Department may also buy up to 10 metric tons more, in two lots of USD 85.0 million.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+    "said": "ACO American Centrifuge Operating LLC, a subsidiary of Centrus ... On July 1, 2026, ACO signed a contract with the DOE governing ACO’s performance of the task order. This contract establishes a firm fixed price of $900.0 million ... as performance-based milestones are met, to deploy a specified amount of enrichment capacity and deliver, by July 2032, one metric ton of uranium (MTU) enriched as HALEU UF6 ... first and second options, exercisable by the DOE in its sole discretion, each for delivery over a maximum twelve-month period, of five MTUs ... $85.0 million ... with relatively larger portions of the overall funding being paid in 2028 and upon completion of the initial phase of performance in 2031 (roughly 40 and 30 percent, respectively).",
+    "publisher": "Centrus Energy (SEC filing)"
+   },
+   "replaces": {
+    "date": "2026-01-05",
+    "what": "DOE awarded enrichment task orders totaling USD 2.7 billion, USD 900 million each to American Centrifuge Operating (Centrus) and General Matter for HALEU and to Orano Federal Services for LEU, and a further USD 28 million to Global Laser Enrichment."
+   }
+  },
+  {
+   "gap": "Centrus Energy said it targets deploying its potential 96 ce",
+   "date": "2026-12-07",
+   "what": "Centrus Energy said it targets deploying its potential 96 centrifuge cascades at Piketon, Ohio, by 2033, 13 years ahead of prior conceptual estimates.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Centrus Energy Corp.",
+   "law": false,
+   "rank": 1,
+   "state": {
+    "is": "still open",
+    "date": "2026-12-08",
+    "what": "The plant's NRC license was issued in 2007 for about 11,500 centrifuges making 3.8 million SWU a year, enriched to at most 10%. It was since amended so that a cascade of 16 machines there makes HALEU enriched to 19.75%. The NRC is reviewing two requests that support the expansion, both on security plans.",
+    "url": "https://www.nrc.gov/materials/fuel-cycle-fac/usecfacility.html",
+    "said": "ACO’s active license (SNM-2011), issued in 2007 for a period of 30 years, is for the commercial production facility known as the American Centrifuge Plant (ACP) involving about 11,500 centrifuges. ... a capacity of 3.8 million separative work units (SWU) per year, with an upper U-235 enrichment limit of 10 weight percent. ... the 16 operating centrifuge cascade for production of HALEU enriched to 19.75 weight percent U-235. ... was authorized in Amendment 13 to License SNM-2011 ... Currently, NRC is reviewing two amendment requests from ACO to support the planned expansion ... proposed changes to its security plan ... a new temporary security plan to support expanding the facility in Piketon, Ohio (ML26140A247). These amendments are under review. ... Page Last Reviewed/Updated Tuesday, December 08, 2026",
+    "publisher": "US Nuclear Regulatory Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-30",
+   "what": "Global Laser Enrichment still aims to begin operating by 2030, reported Cameco, which is to market all it makes. That is subject to licensing, a feasibility assessment, the market and a final investment decision. Global Laser Enrichment is still working to show that its SILEX laser enrichment reaches Technology Readiness Level 7.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Global Laser Enrichment; Cameco",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526439858/d106072dex992.htm",
+   "title": "Cameco, management's discussion and analysis for the third quarter of 2026",
+   "said": "Global Laser Enrichment, LLC. (GLE) and Cameco executed an exclusive offtake agreement under which Cameco will market all future GLE production. GLE remains focused on demonstrating and achieving Technology Readiness Level 7 for ... the SILEX laser enrichment technology and continues to target initial operations by 2030, subject to licensing, feasibility assessment, market conditions and a final investment decision.",
+   "publisher": "Cameco (SEC filing)",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-30",
+    "what": "The NRC issued the license to build and operate its plant, the Paducah Laser Enrichment Facility in McCracken County, Kentucky.",
+    "url": "https://www.nrc.gov/about-nrc/news-releases/2026/26-085",
+    "said": "The Nuclear Regulatory Commission has issued a license to Global Laser Enrichment to build and operate the Paducah Laser Enrichment Facility in McCracken County, Kentucky.",
+    "publisher": "US Nuclear Regulatory Commission"
+   }
+  },
+  {
+   "gap": "By Executive Order 14436 the President waived the duties",
+   "date": "2026-10-16",
+   "what": "By Executive Order 14436 the President waived the main penalties of the Lindsey O. Graham Sanctioning Russia and Iran Act of 2026, the law of 18 September 2026 that orders sanctions, restrictions and duties over Russia. He waived its duties on goods, and its sanctions and restrictions under a list of its sections. The waivers last until he or the Secretary of State decides that more is needed.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "The White House; US Department of Energy; US Department of State",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/10/implementing-the-lindsey-o-graham-sanctioning-russia-and-iran-act-of-2026/",
+   "title": "Implementing the Lindsey O. Graham Sanctioning Russia and Iran Act of 2026",
+   "said": "October 16, 2026 Executive Order 14436 ... On September 18, 2026, I signed the Graham Act into law. The Graham Act provides for the imposition of certain sanctions with respect to foreign persons, restrictions with respect to persons, and duties with respect to goods imported into the United States from the Russian Federation ... I hereby waive the application of any duties provided for in sections 112 and 113 of the Graham Act or this order. ... sections 102(a), 102(e), 103, 104, 105, 106, 107, 108, 109, 110, 111, and 117 of the Graham Act. ... shall remain in effect until such time as the President or the Secretary of State",
+   "publisher": "The White House",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-05",
+    "what": "For Russian uranium the import ban of 2024 still holds, and Centrus reported that it still needs waivers of it from the Department of Energy. If the President's waiver is withdrawn, duties of up to 500% on Russian goods could follow. The Graham Act leaves uranium out of them, but they could fall on the goods that must travel with it, and so on what its shipping costs.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+    "said": "The “Prohibiting Russian Uranium Imports Act” enacted in May 2024 that bans imports of LEU from Russia into the U.S. ... The U.S. ban on imports of Russian LEU, without the grant of additional timely waivers, would have a negative material impact on our business. ... should the waiver be subsequently removed, this could lead to the imposition of duties of up to 500% on goods being imported from Russia. While the Graham Act excludes uranium from the scope of such duties, application of such duties to the ancillary goods that are necessarily transported together with uranium could impact the cost or availability of uranium shipping services.",
+    "publisher": "Centrus Energy (SEC filing)"
+   },
+   "replaces": {
+    "date": "2026-10-16",
+    "what": "By Executive Order 14436 the President waived the duties of the Graham Act and most of its sanctions and restrictions, its section 111 on Russian uranium among them, until he or the Secretary of State decides that more is needed. He handed the duty in section 111(a), to carry out the import ban of 2024, to the Secretary of Energy. The waivers are of the Graham Act only, not of the ban of 2024."
+   }
+  },
+  {
+   "gap": "EIA reported that US facilities produced about 2.1 million p",
+   "date": "2026-06-23",
+   "what": "EIA reported that US facilities produced about 2.1 million pounds of uranium concentrate in 2025, up from 657,000 pounds in 2024. The five in situ recovery plants at work at the end of 2025 could make 13.3 million pounds a year, down from 14.1 million in 2024 and several times what the whole country made. Five more, on standby, could make 8.8 million.",
+   "kind": "record or published count",
+   "parties": "EIA",
+   "law": false,
+   "rank": 1,
+   "state": {
+    "is": "followed",
+    "date": "2026-11-20",
+    "what": "Output then fell: EIA put the third quarter of 2026 at 243,673 pounds, 78% less than the second, mainly because the White Mesa mill said it would stop processing in June to rebuild its stock of ore. The figure may change: EIA is reviewing that report's data for inconsistencies and will post it again.",
+    "url": "https://www.eia.gov/uranium/production/quarterly/",
+    "said": "We are reviewing the report’s data for inconsistencies and will repost it when the review is complete. ... U.S. production of uranium concentrate (U3O8) in the third quarter of 2026 totaled 243,673 pounds U3O8, a 78% decrease from the second quarter of 2026 (1,087,504 pounds U3O8). The third quarter production decrease is primarily attributable to the White Mesa mill, which announced it would stop processing in June to rebuild its ore inventory.",
+    "publisher": "EIA"
+   }
+  },
+  {
+   "gap": "Ur-Energy said it expects to deliver 700,000 pounds of urani",
+   "date": "2026-11-09",
+   "what": "Ur-Energy said it expects to deliver 700,000 pounds of uranium in 2026 at an average USD 67 a pound, 300,000 pounds less than it had forecast. It took in USD 28.7 million in the first nine months of the year from holders of warrants who bought 19.1 million new shares at USD 1.50 each.",
+   "kind": "record or published count",
+   "parties": "Ur-Energy",
+   "law": false,
+   "rank": 2,
+   "state": {
+    "is": "final",
+    "date": "2026-11-09",
+    "what": "The company put off 150,000 pounds of its 2026 deliveries to 2027 and 150,000 to 2029 in the third quarter, and in October another 300,000 pounds to 2029. It gave lower output than expected as the reason, and put down USD 9.0 million in cash as security for the October deferral.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1375205/000110465926124585/urg-20260930x10q.htm",
+    "said": "in the third quarter of 2026, we entered into transactions to defer delivery of 150,000 pounds of U3O8 from 2026 to 2027 and defer delivery of 150,000 pounds from 2026 to 2029. ... In October 2026, we entered into a transaction to defer delivery of an additional 300,000 pounds of U3O8 from the fourth quarter of 2026 to 2029. The Company posted a refundable cash collateral deposit for this transaction of $9.0 million. Due to lower than expected production in 2026, we entered into these transactions",
+    "publisher": "Ur-Energy (SEC filing)"
+   }
+  },
+  {
+   "gap": "X-energy, a reactor and fuel developer, priced its initial public",
+   "date": "2026-04-27",
+   "what": "X-energy, a reactor and fuel developer, closed its initial public offering of 50,892,857 shares at USD 23.00 each, for about USD 1.1 billion after costs.",
+   "kind": "listing or filing to list",
+   "parties": "X-energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/xe-20260930.htm",
+   "title": "X-energy, Form 10-Q for the third quarter of 2026",
+   "said": "On April 27, 2026, X-energy successfully closed an initial public offering (“IPO”) of its Class A common stock in which it issued and sold 50,892,857 shares ... at a public offering price of $23.00 per share for proceeds aggregating approximately $1.1 billion, net of underwriting discounts and issuance costs of $67.3 million and $13.5 million, respectively",
+   "publisher": "X-energy (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-04-27",
+    "what": "The sale closed; the underwriters used their option to buy more shares, which the total counts.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/xe-20260930.htm",
+    "said": "In April 2026, we completed our initial public offering (“IPO”), in which we issued and sold an aggregate of approximately 50.9 million shares of our Class A Common Stock, which includes the exercise of the underwriters’ over-allotment option",
+    "publisher": "X-energy (SEC filing)"
+   },
+   "replaces": {
+    "date": "2026-04-23",
+    "what": "X-energy, a reactor and fuel developer, priced its initial public offering of 44,254,659 shares at USD 23 each, for trading on Nasdaq as XE."
+   }
+  }
+ ],
+ "permission": [],
+ "not_found": [
+  "Uranium Digital's round: the only first-hand page found that tells of it, Blockchain Capital's post of 5 November 2026, gives neither the round, its amount nor its closing day; a Series A of USD 16.5 million is told by the press alone."
+ ]
+}

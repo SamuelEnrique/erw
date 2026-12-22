@@ -1,0 +1,134 @@
+{
+ "by": "second reader, pellets v14",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.round": {
+   "mark": "wrong",
+   "why": "The page tells of a sale, not a round of TTEP: EPH gave TotalEnergies half of the partnership and EPH itself was issued the 95.4 million TotalEnergies shares, so no money or equity went into TTEP; the amounts and the day are as the page gives them."
+  },
+  "c2.round": {
+   "mark": "wrong",
+   "why": "The page gives the USD 250 million new-money equity, the backstop and the USD 1.05 billion facility, but not the day 2024-12-06: its only dates are 9 December 2024 (its own), 13 November 2024 (plan confirmed) and 12 March 2024 (filing); Enviva's own newsroom page is the one that dates the emergence 6 December 2024."
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "wrong",
+   "why": "The page has only the words 'Sumitomo (Kaita) Contract' in a footnote and never names Sumitomo Corporation; and the role tells only the ended contract, while Argus of 22 October 2024 says Enviva renegotiated another long-term pellet contract with the trading house Sumitomo (Fukushima, first signed for about 400,000 tonnes a year), after rejecting two, Kaita and Sendai."
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.round": {
+   "mark": "wrong",
+   "why": "The page tells of Fram selling 80 percent of its mill, Archer Forest Products, to Albioma: a sale of an asset by Fram, not equity raised by Fram Renewable Fuels, LLC, and the page speaks of no round of Fram."
+  },
+  "c8.role": {
+   "mark": "wrong",
+   "why": "The page is undated and its line that the 2017 mill 'is undergoing equipment upgrades' belongs to the investment it dates 2020 (reports of December 2020 carry the same words, with the work to end in 2021), so it does not show upgrades under way on 2026-12-22."
+  },
+  "e1": {
+   "mark": "wrong",
+   "why": "The claim puts gas and biomass plants in all five countries and leaves out the batteries: the page says such plants 'alongside Battery Energy Storage Systems' across the five, and EPH's release of 17 November 2025 says the activities in France are battery storage only."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "wrong",
+   "why": "The day is wrong: the page is dated 17 November 2025 but says the agreement was signed on 16 November 2025; the other figures are as the page gives them."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "wrong",
+   "why": "The page gives the 74 makers, the 13.2 million tons and the 10,000 ton line, but compares no counts and gives no reason why counts differ; the reason claimed also does not hold, since EIA's wider set of mills (13.2 million tons) comes out smaller than the 14 million metric tons Forisk gives for export mills alone."
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

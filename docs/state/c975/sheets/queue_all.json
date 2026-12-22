@@ -1,0 +1,613 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Piq Energy: what it does in the niche: Sells software that runs power system studies, and lets project developers model withdrawal and cluster scenarios to see how their share of grid costs moves from one study round to the next. (as of 2026-12-21)",
+   "url": "https://www.piqenergy.com/",
+   "said": "Model hundreds of withdrawal and cluster scenarios to see how your cost allocation shifts across study rounds, so you can identify the best path to interconnection - potentially saving millions in queue deposits."
+  },
+  {
+   "id": "c1.status",
+   "claim": "Piq Energy: is Private, today",
+   "url": "https://claivc.substack.com/p/clai-ventures-invests-in-piq-energy",
+   "said": "Today, we are pleased to announce our investment in PIQ Energy, a San Francisco-based company building an agentic grid planning platform that automates the power system studies needed to connect new energy and large load projects to the grid. ... The seed round was led by Active Impact Investments, with participation from Cisco Foundation, New Climate Ventures, and others, and we are glad to be investing alongside them."
+  },
+  {
+   "id": "c1.owner",
+   "claim": "Piq Energy: its named investors include Active Impact Investments (lead of the seed round), Cisco Foundation, New Climate Ventures and CLAI Ventures",
+   "url": "https://claivc.substack.com/p/clai-ventures-invests-in-piq-energy",
+   "said": "Today, we are pleased to announce our investment in PIQ Energy, a San Francisco-based company building an agentic grid planning platform that automates the power system studies needed to connect new energy and large load projects to the grid. ... The seed round was led by Active Impact Investments, with participation from Cisco Foundation, New Climate Ventures, and others, and we are glad to be investing alongside them."
+  },
+  {
+   "id": "c1.round",
+   "claim": "Piq Energy: its latest funding round is Seed, USD 5 million, 2026-07-08",
+   "url": "https://www.piqenergy.com/article/piq-energy-raises",
+   "said": "Piq raises $5M seed round Oversubscribed round to help unlock grid bottleneck Seed fundraising announcement Author: Date: Jul 8, 2026"
+  },
+  {
+   "id": "c2.role",
+   "claim": "ThinkLabs AI: what it does in the niche: Sells AI models of the grid that run interconnection studies for utilities; it reports about 4 GW of large load flexibility and interconnection studies run in minutes at one large North American utility. (as of 2026-12-21)",
+   "url": "https://thinklabs.ai/resources",
+   "said": "Interconnection studies that took months now run in minutes Major North American investor-owned utility · Transmission Planning ~4 GW of large load flexibility and interconnection studies run in minutes. Previously months."
+  },
+  {
+   "id": "c2.status",
+   "claim": "ThinkLabs AI: is Private, today",
+   "url": "https://thinklabs.ai/about",
+   "said": "We're backed by a $28 million Series A led by Energy Impact Partners, with Southern California Edison among our first customers. Backed by Energy Impact Partners led our $28 million Series A, with participation from NVentures, NVIDIA's venture capital arm, and Edison International."
+  },
+  {
+   "id": "c2.owner",
+   "claim": "ThinkLabs AI: its named investors include Energy Impact Partners (lead of the Series A), NVentures (NVIDIA's venture capital arm) and Edison International",
+   "url": "https://thinklabs.ai/about",
+   "said": "We're backed by a $28 million Series A led by Energy Impact Partners, with Southern California Edison among our first customers. Backed by Energy Impact Partners led our $28 million Series A, with participation from NVentures, NVIDIA's venture capital arm, and Edison International."
+  },
+  {
+   "id": "c2.round",
+   "claim": "ThinkLabs AI: its latest funding round is Series A, USD 28 million, 2026-03, from led by Energy Impact Partners",
+   "url": "https://www.activeimpactinvestments.com/insights/aint-no-mountain-high-enough-3h3pj-dlyml-cerzg-wkwga-dtp7n-wc6br-fjwla-emcs7-ck2zn-efhy9-xagsp",
+   "said": "Mar 4 Written by Kelley MacDonald Three Fund III companies recently closed significant Series A rounds. ThinkLabs raised $28M USD led by Energy Impact Partners"
+  },
+  {
+   "id": "c3.role",
+   "claim": "GridUnity: what it does in the niche: Sells software that manages interconnection requests from start to finish for grid operators, utilities and transmission owners. (as of 2026-12-21)",
+   "url": "https://www.gridunity.com/about",
+   "said": "GridUnity is the industry leader in interconnection life cycle management, delivering cutting-edge software solutions that eliminate bottlenecks in the interconnection process ... Adoption by leading ISOs, RTOs, utilities, and transmission owners"
+  },
+  {
+   "id": "c4.role",
+   "claim": "Pearl Street Technologies: what it does in the niche: Sells software that automates interconnection studies for grid operators and developers; it says operators have contracted it for more than 500 GW and that it has modeled more than 2000 generation and storage projects. (as of 2026-12-21)",
+   "url": "https://pearlstreettechnologies.com/",
+   "said": "500+ GW contracted by ISOs to automate interconnection processes 2000+ Projects Modeled more than 2000 generation and storage projects"
+  },
+  {
+   "id": "c4.status",
+   "claim": "Pearl Street Technologies: is Subsidiary, today",
+   "url": "https://pearlstreettechnologies.com/",
+   "said": "By Pearl Street Technologies, a Part of Enverus"
+  },
+  {
+   "id": "c4.owner",
+   "claim": "Pearl Street Technologies: is owned by Enverus",
+   "url": "https://www.prnewswire.com/news-releases/undo-the-queue-enverus-acquires-pearl-street-technologies-to-solve-for-a-more-reliable-resilient-grid-302401156.html",
+   "said": "AUSTIN, Texas, March 13, 2025 /PRNewswire/ -- Enverus, the most trusted energy-dedicated SaaS company announced today that it has acquired Pearl Street Technologies, a leading provider of automation solutions that streamline interconnection studies for transmission providers, utilities and energy developers."
+  },
+  {
+   "id": "c5.role",
+   "claim": "Clearway Energy Group: what it does in the niche: Develops, owns and operates clean power projects that must pass through interconnection queues; it reports 14 GW of gross operating capacity, of which it owns 11 GW, and projects developed or operated in 35 states. (as of 2026-12-21)",
+   "url": "https://www.clearwayenergygroup.com/",
+   "said": "35 States where we develop or operate projects Impact 14 GW Gross operating capacity (we own 11 GW)"
+  },
+  {
+   "id": "c5.status",
+   "claim": "Clearway Energy Group: is Private, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1567683/000110465926033918/tm261444-3_def14a.htm",
+   "said": "CEG, which is equally owned by TotalEnergies SE (\"TotalEnergies\") and funds comprising Global Infrastructure Partners III (\"GIP\") (an indirect subsidiary of BlackRock, Inc.), controls more than 50% of the combined voting power of our common stock"
+  },
+  {
+   "id": "c5.owner",
+   "claim": "Clearway Energy Group: is owned by TotalEnergies SE and funds of Global Infrastructure Partners III (part of BlackRock), in equal shares",
+   "url": "https://www.sec.gov/Archives/edgar/data/1567683/000110465926033918/tm261444-3_def14a.htm",
+   "said": "CEG, which is equally owned by TotalEnergies SE (\"TotalEnergies\") and funds comprising Global Infrastructure Partners III (\"GIP\") (an indirect subsidiary of BlackRock, Inc.), controls more than 50% of the combined voting power of our common stock"
+  },
+  {
+   "id": "c6.role",
+   "claim": "Nira Energy: what it does in the niche: Sells software that developers use to choose sites and make queue decisions before and during interconnection studies; it reports more than 100 developers as users and more than 700 GW of projects modeled. (as of 2026-12-21)",
+   "url": "https://www.niraenergy.com/",
+   "said": "100+ Developers Use Nira Energy 700+ GW Projects Modeled ... Enable Generation Developers to make smarter siting and queue decisions"
+  },
+  {
+   "id": "c6.status",
+   "claim": "Nira Energy: is Private, today",
+   "url": "https://www.prnewswire.com/news-releases/nira-energy-partners-with-energize-capital-to-scale-transmission-automation-software-302467710.html",
+   "said": "DENVER, May 29, 2025 /PRNewswire/ -- Nira Energy, a leader in transmission automation software, and Energize Capital, a leading climate-focused investment firm, today announced a strategic partnership to scale Nira's platform to meet rising operational demands of the transmission industry. ... As part of the partnership, Energize's Tyler Lancaster and Mark Tomasovic have joined Nira's Board of Directors"
+  },
+  {
+   "id": "c6.owner",
+   "claim": "Nira Energy: its named investors include Energize Capital (two seats on the board)",
+   "url": "https://www.prnewswire.com/news-releases/nira-energy-partners-with-energize-capital-to-scale-transmission-automation-software-302467710.html",
+   "said": "DENVER, May 29, 2025 /PRNewswire/ -- Nira Energy, a leader in transmission automation software, and Energize Capital, a leading climate-focused investment firm, today announced a strategic partnership to scale Nira's platform to meet rising operational demands of the transmission industry. ... As part of the partnership, Energize's Tyler Lancaster and Mark Tomasovic have joined Nira's Board of Directors"
+  },
+  {
+   "id": "c6.round",
+   "claim": "Nira Energy: its latest funding round is Strategic partnership with Energize Capital, which took two board seats, not disclosed, 2025-05-29, from Energize Capital",
+   "url": "https://www.prnewswire.com/news-releases/nira-energy-partners-with-energize-capital-to-scale-transmission-automation-software-302467710.html",
+   "said": "DENVER, May 29, 2025 /PRNewswire/ -- Nira Energy, a leader in transmission automation software, and Energize Capital, a leading climate-focused investment firm, today announced a strategic partnership to scale Nira's platform to meet rising operational demands of the transmission industry. ... As part of the partnership, Energize's Tyler Lancaster and Mark Tomasovic have joined Nira's Board of Directors"
+  },
+  {
+   "id": "c7.role",
+   "claim": "Tapestry: what it does in the niche: Makes HyperQ, an AI tool that PJM uses to review the large volume of applications in its interconnection process. (as of 2026-08-03)",
+   "url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20260803-over-700-new-generation-projects-accepted-into-first-cycle-of-reformed-interconnection-process.pdf",
+   "said": "This includes HyperQ, an AI-enabled tool developed by Google's Tapestry to help review large volumes of application data."
+  },
+  {
+   "id": "c7.status",
+   "claim": "Tapestry: is Subsidiary, today",
+   "url": "https://x.company/projects/tapestry/",
+   "said": "Tapestry is Google X's moonshot for the electric grid."
+  },
+  {
+   "id": "c7.owner",
+   "claim": "Tapestry: is owned by Google X",
+   "url": "https://x.company/projects/tapestry/",
+   "said": "Tapestry is Google X's moonshot for the electric grid."
+  },
+  {
+   "id": "c8.role",
+   "claim": "Siemens AG: what it does in the niche: Makes PSS E, planning software used for interconnection studies, which it sells to project developers and grid operators to vet requests before they enter the queue. (as of 2026-12-21)",
+   "url": "https://www.siemens.com/global/en/products/energy/grid-software/planning/pss-software/pss-e.html",
+   "said": "IPPs can match results of ISO/RTO interconnection evaluations to improve proposal vetting & chance of success ... ISO/RTOs can reduce quantity and maximize quality of received proposals"
+  },
+  {
+   "id": "c8.status",
+   "claim": "Siemens AG: is Public, listed as Frankfurt (Xetra): SIE, today",
+   "url": "https://www.siemens.com/en-us/company/investor-relations/share-bonds-rating/basic-data-key-share-figures/",
+   "said": "Today, Siemens shares are listed on the stock exchange in Frankfurt am Main in the regulated market (Prime Standard) and traded on the Xetra platform. ... Stock exchange member code SIE"
+  },
+  {
+   "id": "c9.role",
+   "claim": "GE Vernova: what it does in the niche: Makes PSLF, software for power flow and stability studies used by transmission planners, grid operators and utilities, for systems of up to 125,000 buses. (as of 2026-12-21)",
+   "url": "https://www.gevernova.com/consulting/pslf",
+   "said": "GE Vernova's PSLF software delivers power flow and transient stability for systems up to 125,000 buses, built for transmission planners, ISOs, and utilities."
+  },
+  {
+   "id": "c9.status",
+   "claim": "GE Vernova: is Public, listed as NYSE: GEV, today",
+   "url": "https://www.gevernova.com/news/press-releases/ge-vernova-declares-fourth-quarter-2026-dividend",
+   "said": "CAMBRIDGE, Mass. (September 30, 2026) - GE Vernova (NYSE: GEV) today announced that its Board of Directors has declared a $0.50 per share quarterly dividend."
+  },
+  {
+   "id": "c10.role",
+   "claim": "PowerWorld Corporation: what it does in the niche: Sells power system simulation software; it reports more than 1,000 customers in 70 countries, among them utilities, grid operators and generation developers. (as of 2026-12-21)",
+   "url": "https://www.powerworld.com/company/history",
+   "said": "We now have over 1,000 customers in 70 countries, representing electric utilities, independent system operators, government agencies, generation and transmission developers, power marketers and traders, legal and policy consultants, and academia."
+  },
+  {
+   "id": "c11.role",
+   "claim": "California Independent System Operator (CAISO): what it does in the niche: Runs California's interconnection queue: it scores each request, decides which may go on to study, and starts its Cluster 16 study on 14 January 2027. (as of 2026-10-16)",
+   "url": "https://www.caiso.com/notices/preliminary-cluster-16-interconnection-queue-posted",
+   "said": "During this window, projects will be scored to determine which will be eligible to proceed to validation and ultimately participate in the Cluster 16 cluster study which begins on Jan. 14, 2027."
+  },
+  {
+   "id": "c11.status",
+   "claim": "California Independent System Operator (CAISO): is Nonprofit, today",
+   "url": "https://www.caiso.com/legal-regulatory/legal-policies",
+   "said": "The ISO is a nonprofit public benefit corporation operating under these bylaws, incorporation documents and enabling legislation."
+  },
+  {
+   "id": "c12.role",
+   "claim": "Electric Reliability Council of Texas (ERCOT): what it does in the niche: Runs the Texas grid and its Batch Zero study of large loads, from which it disqualified 18 requests of 11,237 MW after checking them, leaving 344 of 180,072 MW. (as of 2026-12-16)",
+   "url": "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF",
+   "said": "Total qualified (including energized Large Loads): 344 Large Loads, 180,072 Peak MW Disqualified following verification: 18 Large Loads, 11,237 Peak MW (12 Base, 6 Studied)"
+  },
+  {
+   "id": "c12.status",
+   "claim": "Electric Reliability Council of Texas (ERCOT): is Nonprofit, today",
+   "url": "https://interchange.puc.texas.gov/Documents/27706_331_879033.PDF",
+   "said": "ERCOT is a membership-based 501(c)(4) nonprofit corporation, governed by a board of directors and subject to oversight by the Public Utility Commission of Texas and the Texas Legislature."
+  },
+  {
+   "id": "c13.role",
+   "claim": "PowerGEM: what it does in the niche: Sells grid simulation software and studies used to test whether a new project's power can be delivered, which it offers as a way to clear interconnection queues; it says all US system operators use it. (as of 2026-12-21)",
+   "url": "https://www.power-gem.com/",
+   "said": "Trusted by all U.S. system operators and the industry's largest utilities, power producers, developers, consultants and traders ... Evaluate the deliverability and economic viability of new development projects to de-clutter interconnection queues."
+  },
+  {
+   "id": "c13.status",
+   "claim": "PowerGEM: is Private, today",
+   "url": "https://www.ta.com/news/powergem-secures-strategic-growth-investment-from-general-atlantic-and-announces-acquisition-of-telos-energy/",
+   "said": "PowerGEM, LLC, has secured a strategic growth investment from General Atlantic, a leading global investor, through its BeyondNetZero fund focused on the energy transition. ... General Atlantic's BeyondNetZero will join TA Associates (TA), a PowerGEM investor since 2024, in supporting the company's mission"
+  },
+  {
+   "id": "c13.owner",
+   "claim": "PowerGEM: its named investors include TA Associates (since 2024) and General Atlantic, through its BeyondNetZero fund",
+   "url": "https://www.ta.com/news/powergem-secures-strategic-growth-investment-from-general-atlantic-and-announces-acquisition-of-telos-energy/",
+   "said": "PowerGEM, LLC, has secured a strategic growth investment from General Atlantic, a leading global investor, through its BeyondNetZero fund focused on the energy transition. ... General Atlantic's BeyondNetZero will join TA Associates (TA), a PowerGEM investor since 2024, in supporting the company's mission"
+  },
+  {
+   "id": "c13.round",
+   "claim": "PowerGEM: its latest funding round is Strategic growth investment, not disclosed, 2026-05-14, from General Atlantic, through its BeyondNetZero fund",
+   "url": "https://www.ta.com/news/powergem-secures-strategic-growth-investment-from-general-atlantic-and-announces-acquisition-of-telos-energy/",
+   "said": "Date May 14, 2026 PowerGEM Secures Strategic Growth Investment from General Atlantic ... PowerGEM, LLC, has secured a strategic growth investment from General Atlantic, a leading global investor, through its BeyondNetZero fund focused on the energy transition. ... General Atlantic's BeyondNetZero will join TA Associates (TA), a PowerGEM investor since 2024, in supporting the company's mission"
+  },
+  {
+   "id": "c14.role",
+   "claim": "Paces: what it does in the niche: Helps power and data center developers decide which sites to pursue from data on power, permitting and land; it says nearly 200 developers rely on it. (as of 2026-12-21)",
+   "url": "https://www.paces.com/",
+   "said": "Paces helps power developers decide which projects to pursue. Its power, permitting and land analysis draws on 300+ datasets and proprietary insights, is reviewed by in-house experts and arrives in days. Nearly 200 renewable energy, independent power and data center developers rely on Paces to find, evaluate and diligence their projects."
+  },
+  {
+   "id": "c14.status",
+   "claim": "Paces: is Private, today",
+   "url": "https://www.paces.com/news/paces-raises-11-million-to-accelerate-clean-energy-development",
+   "said": "BROOKLYN, N.Y., July 24, 2024 - Paces, the leading GIS and data platform accelerating renewable energy project development, today announced the successful completion of its Series A funding round, raising $11 million. This round, led by Navitas Capital, with participation from Suffolk Technologies and MCJ Collective, and existing investors Resolute Ventures, Soma Capital, and Y Combinator"
+  },
+  {
+   "id": "c14.owner",
+   "claim": "Paces: its named investors include Navitas Capital (lead of the Series A), Suffolk Technologies, MCJ Collective, Resolute Ventures, Soma Capital and Y Combinator",
+   "url": "https://www.paces.com/news/paces-raises-11-million-to-accelerate-clean-energy-development",
+   "said": "BROOKLYN, N.Y., July 24, 2024 - Paces, the leading GIS and data platform accelerating renewable energy project development, today announced the successful completion of its Series A funding round, raising $11 million. This round, led by Navitas Capital, with participation from Suffolk Technologies and MCJ Collective, and existing investors Resolute Ventures, Soma Capital, and Y Combinator"
+  },
+  {
+   "id": "c14.round",
+   "claim": "Paces: its latest funding round is Series A, USD 11 million, 2024-07-24, from led by Navitas Capital",
+   "url": "https://www.paces.com/news/paces-raises-11-million-to-accelerate-clean-energy-development",
+   "said": "BROOKLYN, N.Y., July 24, 2024 - Paces, the leading GIS and data platform accelerating renewable energy project development, today announced the successful completion of its Series A funding round, raising $11 million. This round, led by Navitas Capital, with participation from Suffolk Technologies and MCJ Collective, and existing investors Resolute Ventures, Soma Capital, and Y Combinator"
+  },
+  {
+   "id": "c15.role",
+   "claim": "GridCARE: what it does in the niche: Sells software that looks for spare capacity in the existing grid which ordinary interconnection studies miss, so that data centers can connect sooner; it reports work on more than 2 GW of new AI computing load. (as of 2026-05-15)",
+   "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+   "said": "identify capacity that traditional interconnection processes cannot see. The platform compresses interconnection timelines from years to months ... GridCARE is now engaged in Al factory power acceleration projects spanning more than a dozen markets and over 2 GW of new Al compute capacity."
+  },
+  {
+   "id": "c15.status",
+   "claim": "GridCARE: is Private, today",
+   "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+   "said": "GridCARE, the pioneer of Power Acceleration for Al, today announced the closing of its $64 million oversubscribed Series A financing"
+  },
+  {
+   "id": "c15.owner",
+   "claim": "GridCARE: its named investors include Sutter Hill Ventures and John Doerr (leads of the Series A), National Grid Partners, Future Energy Ventures, Emerson Collective, Stanford University, Xora, Aina Ventures, Overture, Acclimate Ventures and Clearvision Ventures",
+   "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+   "said": "The oversubscribed round led by Sutter Hill Ventures and John Doerr ... Additional participants include utility strategics National Grid Partners and Future Energy Ventures; Laurene Powell Jobs' Emerson Collective; Stanford University; and existing investors Xora, Aina Ventures, Overture, Acclimate Ventures, and Clearvision Ventures"
+  },
+  {
+   "id": "c15.round",
+   "claim": "GridCARE: its latest funding round is Series A, USD 64 million, 2026-05, from led by Sutter Hill Ventures and John Doerr",
+   "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+   "said": "15.05.2026 Share: FEV participates in GridCARE's $64 Million Series A with Leading Al and Energy Investors. The oversubscribed round led by Sutter Hill Ventures and John Doerr ... GridCARE, the pioneer of Power Acceleration for Al, today announced the closing of its $64 million oversubscribed Series A financing"
+  },
+  {
+   "id": "c16.role",
+   "claim": "GridStrong: what it does in the niche: Sells software that tests the models project owners must hand in, across an operator's whole interconnection queue, and reports pass or fail against that operator's rules. (as of 2026-12-21)",
+   "url": "https://www.gridstrong.ai/",
+   "said": "Automated model quality testing across the interconnection queue, tested against the operator's own rulebook, with pass or fail and the evidence delivered into the operator's systems."
+  },
+  {
+   "id": "c16.status",
+   "claim": "GridStrong: is Private, today",
+   "url": "https://www.prnewswire.com/news-releases/gridstrong-secures-10m-in-seed-funding-to-automate-grid-compliance-and-reliability-302558254.html",
+   "said": "NEW YORK, Sept. 17, 2025 /PRNewswire/ -- GridStrong, the all-in-one platform for automating electric grid compliance and operations, today announced it has raised an oversubscribed seed funding round ... The $10 million round was led by Congruent Ventures with participation from Energize Capital, along with strategic investments from Engie Renewables North America and other major utilities."
+  },
+  {
+   "id": "c16.owner",
+   "claim": "GridStrong: its named investors include Congruent Ventures (lead of the seed round), Energize Capital and Engie Renewables North America",
+   "url": "https://www.prnewswire.com/news-releases/gridstrong-secures-10m-in-seed-funding-to-automate-grid-compliance-and-reliability-302558254.html",
+   "said": "NEW YORK, Sept. 17, 2025 /PRNewswire/ -- GridStrong, the all-in-one platform for automating electric grid compliance and operations, today announced it has raised an oversubscribed seed funding round ... The $10 million round was led by Congruent Ventures with participation from Energize Capital, along with strategic investments from Engie Renewables North America and other major utilities."
+  },
+  {
+   "id": "c16.round",
+   "claim": "GridStrong: its latest funding round is Seed, USD 10 million, 2025-09-17, from led by Congruent Ventures",
+   "url": "https://www.prnewswire.com/news-releases/gridstrong-secures-10m-in-seed-funding-to-automate-grid-compliance-and-reliability-302558254.html",
+   "said": "NEW YORK, Sept. 17, 2025 /PRNewswire/ -- GridStrong, the all-in-one platform for automating electric grid compliance and operations, today announced it has raised an oversubscribed seed funding round ... The $10 million round was led by Congruent Ventures with participation from Energize Capital, along with strategic investments from Engie Renewables North America and other major utilities."
+  },
+  {
+   "id": "c17.role",
+   "claim": "LandGate: what it does in the niche: Sells site selection data for energy projects, with its own studies of how much power can be taken at more than 21,000 US grid connection points. (as of 2026-12-21)",
+   "url": "https://www.landgate.com/",
+   "said": "Proprietary offtake capacity studies at 21,000+ Points of Interconnection across the US."
+  },
+  {
+   "id": "c17.status",
+   "claim": "LandGate: is Subsidiary, today",
+   "url": "https://www.landgate.com/about-us",
+   "said": "LandGate, a Wood Mackenzie business, is the leading provider of data solutions for site selection, origination, development, financing, and market analysis of energy and infrastructure projects"
+  },
+  {
+   "id": "c17.owner",
+   "claim": "LandGate: is owned by Wood Mackenzie",
+   "url": "https://www.landgate.com/about-us",
+   "said": "LandGate, a Wood Mackenzie business, is the leading provider of data solutions for site selection, origination, development, financing, and market analysis of energy and infrastructure projects"
+  },
+  {
+   "id": "c18.role",
+   "claim": "Cleanview: what it does in the niche: Sells data on planned solar, wind and battery projects in the major interconnection queues and names the developer behind each; it counts 403 developers so far. (as of 2026-12-21)",
+   "url": "https://cleanview.co/",
+   "said": "Every planned solar, wind and battery project in the major interconnection queues, with the developer behind each one. 403 developers identified and counting."
+  },
+  {
+   "id": "c18.status",
+   "claim": "Cleanview: is Private, today",
+   "url": "https://cleanview.co/about",
+   "said": "We're a small, bootstrapped team based in Colorado."
+  },
+  {
+   "id": "c19.role",
+   "claim": "GridTracker: what it does in the niche: Collects and standardizes interconnection queue records from more than 50 US grid operators and utilities each day, publishes them free as Interconnection.fyi, and supplies the data behind Berkeley Lab's Queued Up report. (as of 2026-12-21)",
+   "url": "https://www.interconnection.fyi/",
+   "said": "Interconnection.fyi is a free public resource by GridTracker, the research firm behind the interconnection data in LBNL's Queued Up (2025 and 2026 editions). Our researchers compile, clean, and standardize interconnection queue data from 50+ ISOs and utilities across the United States, with daily updates."
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-10-01: CAISO opened the window for completed applications to Cluster 16, its next group of interconnection requests.",
+   "url": "https://www.caiso.com/notices/grip-portal-now-available-for-interconnection-customers-to-apply-for-cluster-16-user-guide-updated",
+   "said": "customers will not be able to submit a completed application until Oct. 1, 2026. Submissions will be blocked until the window opens on Oct. 1, 2026."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"CAISO opened the window for completed applications to Cluster 16, its next group of interconnection requests.\" was followed on 2026-10-16: CAISO closed the window on 15 October 2026 and is scoring the projects until 13 January 2027 to decide which go on to the study that begins on 14 January 2027.",
+   "url": "https://www.caiso.com/notices/preliminary-cluster-16-interconnection-queue-posted",
+   "said": "closed on Oct. 15, 2026. ... Projects that successfully completed the application completeness review will now enter the Customer Engagement Window, which runs from Oct. 16, 2026, through Jan. 13, 2027. During this window, projects will be scored to determine which will be eligible to proceed to validation and ultimately participate in the Cluster 16 cluster study which begins on Jan. 14, 2027."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-08-04: FERC accepted in part and rejected in part CAISO's queue changes, which extend its commercial viability test to energy-only projects that ask to stay in the queue beyond seven years.",
+   "url": "https://www.caiso.com/documents/aug-4-2026-order-on-tariff-revisions-interconnection-process-enhancements-5-er26-2747.pdf",
+   "said": "(Issued August 4, 2026) ... In this order, we accept in part and reject in part CAISO's proposed Tariff revisions, effective August 5, 2026, as requested. ... D. Applying CAISO's commercial viability criteria to all projects requesting to remain in queue beyond seven years ... CAISO's proposed revisions extend the application of the existing commercial viability criteria to energy-only projects"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"FERC accepted in part and rejected in part CAISO's queue changes, which extend its commercial viability test to energy-only projects that ask to stay in the queue beyond seven years.\" was followed on 2026-09-01: CAISO filed the corrected tariff that the order called for, putting back the four articles whose removal FERC had rejected.",
+   "url": "https://www.caiso.com/documents/sep-01-2026-compliance-filing-interconnection-process-enhancements-er26-2747.pdf",
+   "said": "September 1, 2026 ... the Commission accepted the tariff provisions as proposed in this processing, but rejected the removal of these four articles without prejudice. ... Therefore the CAISO is submitting this compliance filing to reinstate these four articles as stated in the August 4 Order."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-07-31: The US Court of Appeals for the District of Columbia Circuit denied the petitions against FERC's Order No. 2023, the rule that overhauled interconnection queues, and so left the rule standing.",
+   "url": "https://media.cadc.uscourts.gov/opinions/docs/2026/07/23-1282-2185998.pdf",
+   "said": "Decided July 31, 2026 No. 23-1282 ADVANCED ENERGY UNITED, ET AL., PETITIONERS v. FEDERAL ENERGY REGULATORY COMMISSION ... We conclude that FERC acted within its authority and reasonably explained its order. Accordingly, we deny the petitions. ... Improvements to Generator Interconnection Procedures and Agreements, Order No. 2023"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"The US Court of Appeals for the District of Columbia Circuit denied the petitions against FERC's Order No. 2023, the rule that overhauled interconnection queues, and so left the rule standing.\" is done, and nothing later changed it: The court denied the petitions for review.",
+   "url": "https://media.cadc.uscourts.gov/opinions/docs/2026/07/23-1282-2185998.pdf",
+   "said": "We conclude that FERC acted within its authority and reasonably explained its order. Accordingly, we deny the petitions."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-07-04: The construction deadline that Public Law 119-21 set for wind and solar projects passed: one that begins construction later earns the clean electricity credits only if it is in service by the end of 2027.",
+   "url": "https://www.irs.gov/pub/irs-drop/n-25-42.pdf",
+   "said": "added to §§ 45Y and 48E of the Internal Revenue Code (Code)1 by §§ 70512 and 70513 of Public Law 119-21 ... The credit termination date applies to applicable wind and solar facilities the construction of which begins after July 4, 2026 (beginning of construction deadline), the date that is 12 months after the date of enactment of the OBBBA. ... terminate the § 45Y credit and the § 48E credit, respectively, for applicable wind and solar facilities placed in service after December 31, 2027."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"The construction deadline that Public Law 119-21 set for wind and solar projects passed: one that begins construction later earns the clean electricity credits only if it is in service by the end of 2027.\" is done, and nothing later changed it: The deadline is in the statute; the Internal Revenue Service's Notice 2025-42 says construction begins with physical work of a significant nature.",
+   "url": "https://www.irs.gov/pub/irs-drop/n-25-42.pdf",
+   "said": "The credit termination date applies to applicable wind and solar facilities the construction of which begins after July 4, 2026 (beginning of construction deadline), the date that is 12 months after the date of enactment of the OBBBA. ... Construction of an applicable wind or solar facility begins when physical work of a significant nature begins."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-05: Berkeley Lab published the 2026 edition of Queued Up, which found that 75% of the capacity that asked to connect from 2000 to 2020 had withdrawn by the end of 2025 and that active queue volume fell 10% in a year.",
+   "url": "https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics",
+   "said": "Date Published 05/2026 ... High withdrawal rates alongside relatively fewer new requests resulted in a 10% decrease in total active queue volume compared to the prior year. ... Only 13% of capacity that submitted interconnection requests from 2000-2020 had reached commercial operations by the end of 2025; 75% of that capacity had been withdrawn and 10% was still active."
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Berkeley Lab published the 2026 edition of Queued Up, which found that 75% of the capacity that asked to connect from 2000 to 2020 had withdrawn by the end of 2025 and that active queue volume fell 10% in a year.\" is done, and nothing later changed it: The report is published; it counts the queues as of the end of 2025.",
+   "url": "https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics",
+   "said": "Queued Up: 2026 Edition, Characteristics of Power Plants Seeking Transmission Interconnection As of the End of 2025 Date Published 05/2026"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-05: CAISO held meetings on the results of its Cluster 15 restudy and told developers what leaving before the next study, expected to begin on 3 July 2026, would cost: the greater of the study deposit or 5% of their estimated network upgrades.",
+   "url": "https://www.caiso.com/documents/presentation-2025-reassessment-and-cluster-15-restudy-results-meetings-may-2026.pdf",
+   "said": "2025 Reassessment Cluster 15 Restudy Report Meetings by Study Area May 2026 ... Withdrawal Penalty Information - After Restudy and Prior to Facilities Study Prior to Interconnection Facilities Study commencement (anticipated date 7/3/26) • Greater of: Study Deposit or 5% of estimated NU"
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"CAISO held meetings on the results of its Cluster 15 restudy and told developers what leaving before the next study, expected to begin on 3 July 2026, would cost: the greater of the study deposit or 5% of their estimated network upgrades.\" is still open as of 2026-05: The study work runs on: CAISO's schedule puts the final facilities study report meetings between 13 January and 11 February 2027.",
+   "url": "https://www.caiso.com/documents/presentation-2025-reassessment-and-cluster-15-restudy-results-meetings-may-2026.pdf",
+   "said": "Final Interconnection Interconnection Facilities Study Agmt incl Interconnection Readiness Deposit and Facilities Study Report ... 1/13/2027 6/2/2026 7/2/2026 10/30/2026 11/29/2026 1/12/2027 2/11/2027 RIS Interconnection Study Timeline"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-04-16: FERC accepted in part and rejected in part PJM's second Order No. 2023 compliance filing, in which PJM said it expects the withdrawal of projects at the end of the first study phase of each cycle to be significant.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-04/ER24-2045-004.pdf",
+   "said": "(Issued April 16, 2026) ... Accordingly, we accept in part and reject in part PJM's Second Compliance Filing ... PJM explains that based on its experience, it expects the withdrawal of projects at the end of Phase I of each Cycle to be significant"
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"FERC accepted in part and rejected in part PJM's second Order No. 2023 compliance filing, in which PJM said it expects the withdrawal of projects at the end of the first study phase of each cycle to be significant.\" was followed on 2026-10-15: FERC partly accepted PJM's next filing and told it to file again within 60 days.",
+   "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/mc/2026/20261028/20261028-item-05c---pjm-regulatory-report.pdf",
+   "said": "On October 15, 2026, in Docket No. ER24-2045-005, the Commission issued an order partially accepting a compliance filing in response to the Commission's directives in its April 16, 2026 order. ... The Commission directed PJM to submit a compliance filing that addresses the directives in this order within 60 days"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2025-12-17: CAISO announced that Cluster 15 must be studied again and updated its queue report.",
+   "url": "https://www.caiso.com/notices/cluster-15-restudy-and-queue-report",
+   "said": "12/17/2025 REQUESTED ACTION Information only CATEGORIES Legal and regulatory Planning Cluster 15 Restudy and Queue Report A Cluster Restudy is required for Cluster 15 and the Queue Report has been updated."
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"CAISO announced that Cluster 15 must be studied again and updated its queue report.\" was followed on 2026-05: CAISO held meetings on the results of the restudy, area by area.",
+   "url": "https://www.caiso.com/documents/presentation-2025-reassessment-and-cluster-15-restudy-results-meetings-may-2026.pdf",
+   "said": "2025 Reassessment Cluster 15 Restudy Report Meetings by Study Area May 2026"
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-08-03: PJM sent withdrawal notices on one day to all the developers whose applications it removed from Cycle 01 of its new interconnection process, it told FERC.",
+   "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260924-el26-101-000.PDF",
+   "said": "unjustifiably withdrew the Project from Cycle 01 ... in the interest of efficiency and to prevent undue discrimination, it issued withdrawal notices for all project developers at the same time on August 3, 2026."
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"PJM sent withdrawal notices on one day to all the developers whose applications it removed from Cycle 01 of its new interconnection process, it told FERC.\" was followed on 2026-12-17: FERC denied RWE Americas' complaint against the removal of five of its projects.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/EL26-106-000.pdf",
+   "said": "ORDER DENYING COMPLAINT (Issued December 17, 2026) ... RWE asserts that PJM's termination and withdrawal of the York River BESS 1, York River BESS 2, Meade BESS, Kendell County BESS, and Livingston Wind 2 projects ... In this order, we deny the complaint"
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-09-24: FERC denied Oklo's complaint against the removal of its project from PJM's Cycle 01, finding that an applicant has only one chance to cure the faults PJM first finds in its application.",
+   "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260924-el26-101-000.PDF",
+   "said": "ORDER DENYING COMPLAINT (Issued September 24, 2026) ... unjustifiably withdrew the Project from Cycle 01 ... In this order, we deny the complaint and dismiss as moot the waiver request ... entitle the Applicant to only one opportunity to cure PJM's initial deficiency notice"
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"FERC denied Oklo's complaint against the removal of its project from PJM's Cycle 01, finding that an applicant has only one chance to cure the faults PJM first finds in its application.\" is done, and nothing later changed it: FERC denied the complaint.",
+   "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260924-el26-101-000.PDF",
+   "said": "We find that Oklo failed to meet its burden to show that PJM violated the Tariff during the interconnection process for the Project."
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-10-01: FERC denied Advantage Capital Renewables' complaint against the removal of its Freshwater Dune Project from PJM's Cycle 01.",
+   "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20261001-el26-99-000.PDF",
+   "said": "ORDER DENYING COMPLAINT (Issued October 1, 2026) ... Advantage Renewables asserts that PJM's termination and withdrawal of the Freshwater Dune Project (Project) from the Cycle 01 interconnection queue violated section 403 ... In this order, we deny the complaint"
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"FERC denied Advantage Capital Renewables' complaint against the removal of its Freshwater Dune Project from PJM's Cycle 01.\" is done, and nothing later changed it: FERC denied the complaint.",
+   "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20261001-el26-99-000.PDF",
+   "said": "In this order, we deny the complaint, as discussed below."
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-12-17: FERC denied RWE Americas' complaint against PJM's removal of five of its projects, four batteries and a wind farm, from the interconnection process.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/EL26-106-000.pdf",
+   "said": "ORDER DENYING COMPLAINT (Issued December 17, 2026) ... RWE asserts that PJM's termination and withdrawal of the York River BESS 1, York River BESS 2, Meade BESS, Kendell County BESS, and Livingston Wind 2 projects ... In this order, we deny the complaint"
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"FERC denied RWE Americas' complaint against PJM's removal of five of its projects, four batteries and a wind farm, from the interconnection process.\" is done, and nothing later changed it: FERC denied the complaint.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/EL26-106-000.pdf",
+   "said": "In this order, we deny the complaint, as discussed below."
+  },
+  {
+   "id": "e13",
+   "claim": "on 2026-12-17: FERC denied Agilitas Energy's complaint against PJM's removal of its Tygart hydroelectric project from Cycle 01.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/EL26-105-000.pdf",
+   "said": "ORDER DENYING COMPLAINT (Issued December 17, 2026) ... In this order, we deny the Complaint ... Agilitas contests PJM's withdrawal of the Tygart Project from Cycle 01 of the PJM interconnection study process"
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"FERC denied Agilitas Energy's complaint against PJM's removal of its Tygart hydroelectric project from Cycle 01.\" is done, and nothing later changed it: FERC denied the complaint.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/EL26-105-000.pdf",
+   "said": "In this order, we deny the Complaint, as discussed below."
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-12-17: FERC denied Lanyard Power Holdings' complaint over PJM's removal of its Morgantown Battery Project, and its request for a waiver.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/EL26-107-000.pdf",
+   "said": "ORDER DENYING COMPLAINT AND WAIVER REQUEST (Issued December 17, 2026) ... Lanyard alleges that PJM's withdrawal of the Morgantown Battery Project ... In this order, we deny the complaint and deny the waiver request"
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"FERC denied Lanyard Power Holdings' complaint over PJM's removal of its Morgantown Battery Project, and its request for a waiver.\" is done, and nothing later changed it: FERC denied the complaint and the waiver.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/EL26-107-000.pdf",
+   "said": "In this order, we deny the complaint and deny the waiver request, as discussed below."
+  },
+  {
+   "id": "e15",
+   "claim": "on 2026-05-21: FERC denied the complaint of Gaston Green Acres Solar and Bethel NC Hwy 11 Solar, who sought the right to leave PJM's queue without penalty after a restudy sharply raised their grid upgrade costs.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-05/EL26-39-000.pdf",
+   "said": "Gaston Green Acres Solar, LLC Docket No. EL26-39-000 Bethel NC Hwy 11 Solar, LLC v. PJM Interconnection, L.L.C. ORDER DENYING COMPLAINT (Issued May 21, 2026) ... it does not afford developers, including Complainants, the opportunity to withdraw their projects from Transition Cycle No. 1 without penalty after a restudy that results in an extreme increase in allocated Network Upgrade costs ... As discussed below, we deny the complaint."
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"FERC denied the complaint of Gaston Green Acres Solar and Bethel NC Hwy 11 Solar, who sought the right to leave PJM's queue without penalty after a restudy sharply raised their grid upgrade costs.\" is still open as of 2026-07-07: The two companies asked FERC on 22 June 2026 to hear the case again, and PJM asked it to refuse; no order on the request was found.",
+   "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20260707-el26-39-001.pdf",
+   "said": "in response to the request for rehearing filed by Gaston Green Acres Solar, LLC (\"Gaston\") and Bethel NC Hwy 11 Solar, LLC ... (June 22, 2026) (\"Rehearing Request\") ... The Commission should continue to reject Complainants' arguments and deny the Rehearing Request."
+  },
+  {
+   "id": "e16",
+   "claim": "on 2026-04-16: FERC refused to let PJM return the readiness deposits of Murphy Solar and Bells Solar, two affiliates of SunEnergy1, which had asked for a waiver of the rule that keeps them.",
+   "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260416-er26-1020-000.PDF",
+   "said": "ORDER DENYING WAIVER REQUEST (Issued April 16, 2026) ... SunEnergy1, LLC and SE1 Devco, LLC (collectively, SE1 Parties) on behalf of their affiliates Murphy Solar, LLC and Bells Solar, LLC ... We deny SE1 Parties' request for waiver of section 301(A)(3)(b)(iii) of the Tariff to permit PJM to return Murphy and Bells' Readiness Deposits that would otherwise be non-refundable."
+  },
+  {
+   "id": "e16.state",
+   "claim": "the event \"FERC refused to let PJM return the readiness deposits of Murphy Solar and Bells Solar, two affiliates of SunEnergy1, which had asked for a waiver of the rule that keeps them.\" is done, and nothing later changed it: FERC denied the request.",
+   "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260416-er26-1020-000.PDF",
+   "said": "As discussed below, we deny SE1 Parties' waiver request."
+  },
+  {
+   "id": "e17",
+   "claim": "on 2026-06-09: FERC accepted PJM's Expedited Interconnection Track for generating facilities, finding its projects less likely to be speculative and withdraw because of its enhanced commercial readiness requirements.",
+   "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260609-er26-1563-000.PDF",
+   "said": "ORDER ACCEPTING TARIFF REVISIONS (Issued June 9, 2026) ... establish an Expedited Interconnection Track (EIT) for Generating Facilities ... In this order, we accept PJM's proposed Tariff revisions, effective June 10, 2026 and July 31, 2026, as requested. ... EIT Projects are less likely to be speculative and withdraw due to the enhanced commercial readiness requirements."
+  },
+  {
+   "id": "e17.state",
+   "claim": "the event \"FERC accepted PJM's Expedited Interconnection Track for generating facilities, finding its projects less likely to be speculative and withdraw because of its enhanced commercial readiness requirements.\" is done, and nothing later changed it: FERC accepted the rules, which took effect on 10 June and 31 July 2026.",
+   "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260609-er26-1563-000.PDF",
+   "said": "In this order, we accept PJM's proposed Tariff revisions, effective June 10, 2026 and July 31, 2026, as requested."
+  },
+  {
+   "id": "e18",
+   "claim": "on 2026-06-18: FERC ordered CAISO to show why its tariff is still fair without rules for studying and serving large loads such as data centers, or to say how it would change it.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-06/EL26-71-000.pdf",
+   "said": "(Issued June 18, 2026) ... we direct CAISO and the Participating Transmission Owners, within 60 days of the date of this order, to either: (1) show cause as to why their tariffs remain just and reasonable and not unduly discriminatory or preferential without provisions addressing: (a) the application process, study procedures, and ongoing operational requirements that apply to Eligible Customers seeking transmission service on behalf of large loads"
+  },
+  {
+   "id": "e18.state",
+   "claim": "the event \"FERC ordered CAISO to show why its tariff is still fair without rules for studying and serving large loads such as data centers, or to say how it would change it.\" is still open as of 2026-12-09: The grid operators' answers to FERC's show cause orders on large loads have been filed; no final order was found.",
+   "url": "https://halcyon.io/blog",
+   "said": "On Non-Firm Ground By Jacob Grindal December 09, 2026 With the grid operators' responses toFERC's large load show cause orders now filed"
+  },
+  {
+   "id": "e19",
+   "claim": "on 2026-12-10: ERCOT reported the results of its check of the large loads in its Batch Zero study: 344 requests of 180,072 MW qualified, and 18 of 11,237 MW were disqualified.",
+   "url": "https://interchange.puc.texas.gov/Documents/59142_100_1708798.PDF",
+   "said": "Electric Reliability Council of Texas, Inc. (ERCOT) today issued the attached Batch Zero Eligibility Verification and Audit Report. ... SUMMARY OF BATCH ZERO VERIFICATION RESULTS AS OF DECEMBER 10, 2026 Pathway Qualified Qualified Disqualified Disqualified MW MW ... Total 344 180,072 18 11,237"
+  },
+  {
+   "id": "e19.state",
+   "claim": "the event \"ERCOT reported the results of its check of the large loads in its Batch Zero study: 344 requests of 180,072 MW qualified, and 18 of 11,237 MW were disqualified.\" is still open as of 2026-12-16: The study has yet to run: requests may still be cut or withdrawn until 29 January 2027, disputes are expected to be decided by 31 March 2027 and the study report is due on 8 October 2027.",
+   "url": "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF",
+   "said": "Withdrawals and reductions: Allowed until Jan. 29,2027 ... Mar. 31, 2027 Anticipated PUC decisions on contested cases ... Oct. 8,2027 Batch Zero study report posted"
+  },
+  {
+   "id": "e20",
+   "claim": "on 2026-03-12: The U.S. Department of Energy announced nearly USD 2 billion under SPARK, the third funding opportunity of its GRIP grid grant programme, for replacing the conductors of transmission lines and other key upgrades.",
+   "url": "https://www.energy.gov/oe/grid-resilience-and-innovation-partnerships-grip-program",
+   "said": "Third Funding Opportunity On March 12, 2026, the U.S. Department of Energy (DOE) announced nearly $2 billion in federal investment to the Speed to Power through Accelerated Reconductoring and other Key Advanced Transmission Technology Upgrades (SPARK) funding opportunity."
+  },
+  {
+   "id": "e20.state",
+   "claim": "the event \"The U.S. Department of Energy announced nearly USD 2 billion under SPARK, the third funding opportunity of its GRIP grid grant programme, for replacing the conductors of transmission lines and other key upgrades.\" was followed on 2026-09-24: The Department chose 31 grid projects across 26 states, for USD 1.9 billion of federal money.",
+   "url": "https://www.energy.gov/articles/energy-department-announces-speed-power-investments-across-26-states-lower-electricity",
+   "said": "September 24, 2026 ... today announced its intention to help fund 31 grid-improvement projects across 26 states ... The projects will receive $5.25 billion in total, $1.9 billion in federal funding from DOE and $3.35 billion in recipient cost-share funding"
+  },
+  {
+   "id": "e21",
+   "claim": "on 2026-02: GridTracker, which supplies queue data to Berkeley Lab, reported that 733 GW of proposed generation in 4,061 projects withdrew from US interconnection queues in 2025, which it called a record.",
+   "url": "https://www.interconnection.fyi/blog/2024-to-2025-queue-changes",
+   "said": "In 2025, 733 GW of proposed generation withdrew from U.S. interconnection queues across 4,061 projects. ... By Steven Zhang, and Chris Talley February 2026 ... The queue absorbed 733 GW in withdrawals, a record-shattering number. ... Interconnection.fyi is a free public resource by GridTracker, the research firm behind the interconnection data in LBNL's Queued Up."
+  },
+  {
+   "id": "e21.state",
+   "claim": "the event \"GridTracker, which supplies queue data to Berkeley Lab, reported that 733 GW of proposed generation in 4,061 projects withdrew from US interconnection queues in 2025, which it called a record.\" is done, and nothing later changed it: The count for 2025 is published.",
+   "url": "https://www.interconnection.fyi/blog/2024-to-2025-queue-changes",
+   "said": "In 2025, 733 GW of proposed generation withdrew from U.S. interconnection queues across 4,061 projects."
+  },
+  {
+   "id": "e22",
+   "claim": "on 2026-07-08: Piq Energy, whose software runs the grid studies needed to connect new projects, announced a USD 5 million seed round.",
+   "url": "https://www.piqenergy.com/article/piq-energy-raises",
+   "said": "Piq raises $5M seed round Oversubscribed round to help unlock grid bottleneck Seed fundraising announcement Author: Date: Jul 8, 2026"
+  },
+  {
+   "id": "e22.state",
+   "claim": "the event \"Piq Energy, whose software runs the grid studies needed to connect new projects, announced a USD 5 million seed round.\" is done, and nothing later changed it: The round is raised.",
+   "url": "https://www.piqenergy.com/article/piq-energy-raises",
+   "said": "Piq raises $5M seed round Oversubscribed round to help unlock grid bottleneck Seed fundraising announcement Author: Date: Jul 8, 2026"
+  },
+  {
+   "id": "e23",
+   "claim": "on 2026-03: ThinkLabs AI, a maker of grid study software, raised USD 28 million in a Series A led by Energy Impact Partners, its investor Active Impact Investments reported.",
+   "url": "https://www.activeimpactinvestments.com/insights/aint-no-mountain-high-enough-3h3pj-dlyml-cerzg-wkwga-dtp7n-wc6br-fjwla-emcs7-ck2zn-efhy9-xagsp",
+   "said": "Mar 4 Written by Kelley MacDonald Three Fund III companies recently closed significant Series A rounds. ThinkLabs raised $28M USD led by Energy Impact Partners"
+  },
+  {
+   "id": "e23.state",
+   "claim": "the event \"ThinkLabs AI, a maker of grid study software, raised USD 28 million in a Series A led by Energy Impact Partners, its investor Active Impact Investments reported.\" is done, and nothing later changed it: The round is closed.",
+   "url": "https://thinklabs.ai/about",
+   "said": "We're backed by a $28 million Series A led by Energy Impact Partners, with Southern California Edison among our first customers. Backed by Energy Impact Partners led our $28 million Series A, with participation from NVentures, NVIDIA's venture capital arm, and Edison International."
+  },
+  {
+   "id": "e24",
+   "claim": "on 2026-05-14: PowerGEM, whose software grid operators use for interconnection analysis, took a growth investment from General Atlantic's BeyondNetZero fund and said it had bought Telos Energy.",
+   "url": "https://www.ta.com/news/powergem-secures-strategic-growth-investment-from-general-atlantic-and-announces-acquisition-of-telos-energy/",
+   "said": "Date May 14, 2026 PowerGEM Secures Strategic Growth Investment from General Atlantic and Announces Acquisition of Telos Energy ... The company serves all U.S. power system operators ... PowerGEM's capabilities span transmission planning and operations, resource adequacy, market simulation, demand forecasting and interconnection analysis."
+  },
+  {
+   "id": "e24.state",
+   "claim": "the event \"PowerGEM, whose software grid operators use for interconnection analysis, took a growth investment from General Atlantic's BeyondNetZero fund and said it had bought Telos Energy.\" is done, and nothing later changed it: The investment was secured and the purchase made.",
+   "url": "https://www.ta.com/news/powergem-secures-strategic-growth-investment-from-general-atlantic-and-announces-acquisition-of-telos-energy/",
+   "said": "PowerGEM, LLC, has secured a strategic growth investment from General Atlantic, a leading global investor, through its BeyondNetZero fund focused on the energy transition. PowerGEM also announced its recent acquisition of Telos Energy"
+  }
+ ]
+}

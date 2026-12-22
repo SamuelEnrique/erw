@@ -1,0 +1,3169 @@
+{
+ "version": 1,
+ "key": "pellets",
+ "niche": "US wood pellet production for export",
+ "geography": "United States",
+ "built": "2026-12-22",
+ "built_from": [
+  "docs/state/c930/reports/pellets_try1.md",
+  "docs/state/c930/reports/pellets_try2.md",
+  "docs/state/c950/event_faults_c945.json"
+ ],
+ "events": [
+  {
+   "date": "2026-12-17",
+   "what": "The US Department of Agriculture published a report against the European Union's deforestation rule. It said the rule threatens to disrupt about USD 7.5 billion a year of US agricultural exports to the European Union, and called it an unjustified trade barrier to US farmers and foresters.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "US Department of Agriculture; European Union",
+   "sources": [
+    {
+     "url": "https://content.govdelivery.com/accounts/USDAOC/bulletins/436d7e5",
+     "title": "USDA Releases Investigative Report on the European Union's Unjustified Trade Barrier to American Agriculture",
+     "page_age": "",
+     "passages": [
+      "Washington, D.C., December 17, 2026 - Today, the U.S. Department of Agriculture released an investigative report detailing the detrimental economic and trade impacts of the European Union's Deforestation Regulation on American farmers, ranchers, and foresters. Set to take effect on December 30, 2026, the European Union's Deforestation Regulation threatens to disrupt approximately $7.5 billion in annual U.S. agricultural exports to the European Union (EU) ... an unjustified trade barrier"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Washington, D.C., December 17, 2026 - Today, the U.S. Department of Agriculture released an investigative report detailing the detrimental economic and trade impacts of the European Union's Deforestation Regulation on American farmers, ranchers, and foresters. Set to take effect on December 30, 2026, the European Union's Deforestation Regulation threatens to disrupt approximately $7.5 billion in annual U.S. agricultural exports to the European Union (EU) ... an unjustified trade barrier",
+   "checked": {
+    "by": "second reader, pellets_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "The United States is in the low risk category on the Commission's list.",
+    "pages": [
+     "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation/eudr-cooperation-and-partnerships/country-classification-list_en"
+    ],
+    "said": "Country Classification List The benchmarking system classifies countries according to the level of risk of producing commodities covered by the scope of EUDR that are not deforestation-free. ... United States of America low risk category",
+    "publisher": "European Commission",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "what": "The European Commission said the deforestation regulation begins to apply on 30 December 2026, to wood among other goods, and that companies which buy from countries it rates low risk may use a simplified due diligence.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "European Commission",
+   "sources": [
+    {
+     "url": "https://environment.ec.europa.eu/news/groundbreaking-eu-deforestation-law-apply-end-year-2026-12-15_en",
+     "title": "Groundbreaking EU deforestation law to apply from end of year",
+     "page_age": "",
+     "passages": [
+      "The EU Deforestation Regulation (EUDR) will gradually begin to apply from 30 December onwards. ... The Regulation covers seven commodities most linked to deforestation and forest degradation: cattle, oil palm, soy, coffee, cocoa, rubber, and wood, and some products made from them. ... It classifies each country as high, standard, or low risk. Operators sourcing from low-risk countries will be able to benefit from simplified due diligence."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v3",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "The EU Deforestation Regulation (EUDR) will gradually begin to apply from 30 December onwards. ... The Regulation covers seven commodities most linked to deforestation and forest degradation: cattle, oil palm, soy, coffee, cocoa, rubber, and wood, and some products made from them. ... It classifies each country as high, standard, or low risk. Operators sourcing from low-risk countries will be able to benefit from simplified due diligence.",
+   "checked": {
+    "by": "second reader, pellets_v3",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "The United States is in the low risk category on the Commission's list.",
+    "pages": [
+     "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation/eudr-cooperation-and-partnerships/country-classification-list_en"
+    ],
+    "said": "Country Classification List The benchmarking system classifies countries according to the level of risk of producing commodities covered by the scope of EUDR that are not deforestation-free. ... United States of America low risk category",
+    "publisher": "European Commission",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_v3",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "what": "Forisk Consulting counted ten US export pellet mills that have ceased operations. They averaged 118 thousand tons a year of capacity, against 433 thousand for the mills still open, and were older and farther from port.",
+   "kind": "failure, fire or closure",
+   "rank": 1,
+   "parties": "Forisk Consulting; Drax",
+   "sources": [
+    {
+     "url": "https://forisk.com/closed-export-pellet-mill-competitiveness/",
+     "title": "Closed Export Pellet Mill Competitiveness",
+     "page_age": "",
+     "passages": [
+      "Posted on December 15, 2026 ... we analyzed the ten export-oriented pellet facilities that have ceased operations. ... The ten closed facilities shared similarities in being small (average capacity of 118 M tons/year vs 433 M tons/year for open facilities), older (average age of 13 years vs 8.5 years for open facilities), and further from port facilities (225 miles to port vs 146 miles to port for open facilities)."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Posted on December 15, 2026 ... we analyzed the ten export-oriented pellet facilities that have ceased operations. ... The ten closed facilities shared similarities in being small (average capacity of 118 M tons/year vs 433 M tons/year for open facilities), older (average age of 13 years vs 8.5 years for open facilities), and further from port facilities (225 miles to port vs 146 miles to port for open facilities).",
+   "checked": {
+    "by": "second reader, pellets_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-15",
+    "what": "Two of the ten are small mills of Drax in Arkansas, which closed because of operational challenges.",
+    "pages": [
+     "https://forisk.com/closed-export-pellet-mill-competitiveness/"
+    ],
+    "said": "The two facilities that scored well but are no longer operational, are Drax's small shavings-only “satellite” mills in Arkansas, closed due to operational challenges.",
+    "publisher": "Forisk Consulting",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "what": "EIA counted 74 operating US makers of wood pellets and other densified biomass fuel, with 13.2 million tons a year of capacity; in September 2026 they exported 0.86 million tons at an average of USD 203.47 a ton and sold 0.17 million tons at home at USD 255.31. The price is average revenue per ton over the export sales reported, not the price of new contracts. Makers able to make 10,000 tons a year or more must report every month; smaller ones report their capacity once a year.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/biofuels/biomass/?year=2026&month=09",
+     "title": "Monthly Densified Biomass Fuel Report",
+     "page_age": "",
+     "passages": [
+      "As of September 2026, the monthly data collection included 74 operating manufacturers of densified biomass fuel. These manufacturers had a total production capacity of 13.2 million tons per year ... Domestic sales of densified biomass fuel in September 2026 were 0.17 million tons and averaged $255.31 per ton. Exports in September 2026 were 0.86 million tons and averaged $203.47 per ton. ... Facilities with an annual capacity of 10,000 tons or more per year are required to report monthly. Smaller facilities (those with a capacity of less than 10,000 tons per year) report their production capacity annually. ... Displays U.S. export sales and average price (revenue per ton) of primarily utility-grade pellets to global markets."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v15",
+      "day": "2026-12-22"
+     }
+    },
+    {
+     "url": "https://www.eia.gov/biofuels/biomass/",
+     "title": "Monthly Densified Biomass Fuel Report",
+     "page_age": "",
+     "passages": [
+      "As of September 2026, the monthly data collection included 74 operating manufacturers of densified biomass fuel. These manufacturers had a total production capacity of 13.2 million tons per year ... Exports in September 2026 were 0.86 million tons and averaged $203.47 per ton."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "As of September 2026, the monthly data collection included 74 operating manufacturers of densified biomass fuel. These manufacturers had a total production capacity of 13.2 million tons per year ... Domestic sales of densified biomass fuel in September 2026 were 0.17 million tons and averaged $255.31 per ton. Exports in September 2026 were 0.86 million tons and averaged $203.47 per ton. ... Facilities with an annual capacity of 10,000 tons or more per year are required to report monthly. Smaller facilities (those with a capacity of less than 10,000 tons per year) report their production capacity annually. ... Displays U.S. export sales and average price (revenue per ton) of primarily utility-grade pellets to global markets.",
+   "checked": {
+    "by": "second reader, pellets_v15",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-14",
+    "what": "A year earlier, in September 2025, the count was also 74 makers, and they exported 0.76 million tons at an average of USD 212.82 a ton.",
+    "pages": [
+     "https://www.eia.gov/biofuels/biomass/?month=09&year=2025"
+    ],
+    "said": "As of September 2025, the monthly data collection included 74 operating manufacturers of densified biomass fuel. ... Exports in September 2025 were 0.76 million tons and averaged $212.82 per ton.",
+    "publisher": "US Energy Information Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v15",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "what": "Ofgem published the independent audit of Drax's biomass reporting: materially correct in five of six countries, with a misstatement for Latvia that Drax had corrected in 2024.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Drax Group plc; Ofgem; Forvis Mazars",
+   "sources": [
+    {
+     "url": "https://www.ofgem.gov.uk/compliance-action/conclusion-independent-global-audit-drax-annual-profiling-data",
+     "title": "Conclusion of independent global audit of Drax annual profiling data",
+     "page_age": "",
+     "passages": [
+      "Drax’s annual profiling data reporting was materially correct across five of six countries reviewed. A material misstatement related to data from Latvia which Drax identified, corrected and resubmitted to Ofgem in 2024."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Drax’s annual profiling data reporting was materially correct across five of six countries reviewed. A material misstatement related to data from Latvia which Drax identified, corrected and resubmitted to Ofgem in 2024.",
+   "checked": {
+    "by": "second reader, pellets_all",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-09",
+    "what": "Ofgem considers the matter closed.",
+    "pages": [
+     "https://www.ofgem.gov.uk/compliance-action/conclusion-independent-global-audit-drax-annual-profiling-data"
+    ],
+    "said": "Given Drax had corrected and resubmitted the data in October 2024 following the conclusion of Ofgem’s investigation, Ofgem considers the matter closed.",
+    "publisher": "Ofgem",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_all",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-12",
+   "what": "UK customs counted 6,822,397,943 kilograms of wood pellets from the United States in January to October 2026, close to 7 million tonnes, worth GBP 1,170,860,389.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "HM Revenue and Customs",
+   "sources": [
+    {
+     "url": "https://api.uktradeinfo.com/OTS?$apply=filter(CommodityId%20eq%2044013100%20and%20FlowTypeId%20eq%203%20and%20CountryId%20eq%20400%20and%20MonthId%20ge%20202601)/groupby((CountryId),aggregate(NetMass%20with%20sum%20as%20NetMass,Value%20with%20sum%20as%20Value))",
+     "title": "UK overseas trade statistics: imports of wood pellets (code 44013100) from the United States (country 400), January 2026 to the newest month, October 2026",
+     "page_age": "",
+     "passages": [
+      "\"CountryId\": 400, \"Value\": 1170860389 ... \"NetMass\": 6822397943"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "\"CountryId\": 400, \"Value\": 1170860389 ... \"NetMass\": 6822397943",
+   "checked": {
+    "by": "second reader, pellets_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12",
+    "what": "The count for the same ten months of 2025 was 6,072,377,228 kilograms, about 6 million tonnes.",
+    "pages": [
+     "https://api.uktradeinfo.com/OTS?$apply=filter(CommodityId%20eq%2044013100%20and%20FlowTypeId%20eq%203%20and%20CountryId%20eq%20400%20and%20MonthId%20ge%20202501%20and%20MonthId%20le%20202510)/groupby((CountryId),aggregate(NetMass%20with%20sum%20as%20NetMass,Value%20with%20sum%20as%20Value))"
+    ],
+    "said": "\"CountryId\": 400, \"Value\": 1121821778.0, \"NetMass\": 6072377228",
+    "publisher": "HM Revenue and Customs (UK Trade Info)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "what": "Drax said its position includes about 2 TWh of merchant biomass generation in summer 2027, above the level its new contract for difference specifies.",
+   "kind": "other",
+   "rank": 2,
+   "parties": "Drax Group plc",
+   "sources": [
+    {
+     "url": "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/",
+     "title": "Trading update and capital markets day with earnings upgrades",
+     "page_age": "",
+     "passages": [
+      "This includes c.2TWh of merchant biomass generation in summer 2027, which reflects additional volume above the level specified in the new low-carbon dispatchable CfD agreement."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "This includes c.2TWh of merchant biomass generation in summer 2027, which reflects additional volume above the level specified in the new low-carbon dispatchable CfD agreement.",
+   "checked": {
+    "by": "second reader, pellets_all",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-23",
+    "what": "Drax's own update of 23 November 2026 is its latest word on the volume.",
+    "pages": [
+     "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/"
+    ],
+    "said": "This includes c.2TWh of merchant biomass generation in summer 2027, which reflects additional volume above the level specified in the new low-carbon dispatchable CfD agreement.",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_all",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "what": "Drax put its US South pellet mills and biomass generation at Drax Power Station into one Biomass Operations reporting segment and called biomass an important but smaller part of the group.",
+   "kind": "other",
+   "rank": 3,
+   "parties": "Drax Group plc",
+   "sources": [
+    {
+     "url": "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/",
+     "title": "Trading update and capital markets day with earnings upgrades",
+     "page_age": "",
+     "passages": [
+      "Drax has a broad portfolio of UK-focused flexible and renewable generation assets, of which biomass remains an important but smaller part of the Group. ... Reflecting the integrated nature of its operations in the US South and biomass generation at Drax Power Station, the Group is combining these activities into a Biomass Operations reporting segment. This segment also includes the Group’s Canadian operations, which are currently under a strategic review."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Drax has a broad portfolio of UK-focused flexible and renewable generation assets, of which biomass remains an important but smaller part of the Group. ... Reflecting the integrated nature of its operations in the US South and biomass generation at Drax Power Station, the Group is combining these activities into a Biomass Operations reporting segment. This segment also includes the Group’s Canadian operations, which are currently under a strategic review.",
+   "checked": {
+    "by": "second reader, pellets_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-23",
+    "what": "Announced in the same update.",
+    "pages": [
+     "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/"
+    ],
+    "said": "Reflecting the integrated nature of its operations in the US South and biomass generation at Drax Power Station, the Group is combining these activities into a Biomass Operations reporting segment. This segment also includes the Group’s Canadian operations, which are currently under a strategic review.",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "what": "Drax said its power station will need about 3 million tonnes of pellets a year under the contract that starts in April 2027: about 2 million from its own mills, whose US output all goes to the station, and about 1 million from other producers, already contracted. Power that it makes and sells on the market comes on top of the 6 TWh a year that the contract covers.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "Drax Group plc",
+   "sources": [
+    {
+     "url": "https://www.drax.com/wp-content/uploads/2026/11/Drax-CMD-November-2026-qai-compressed.pdf",
+     "title": "Capital Markets Day presentation, November 2026",
+     "page_age": "",
+     "passages": [
+      "US output sold directly to Drax ... Biomass requirements Strategic review ongoing c.3Mt pa FX hedged Secured c.2Mt own-use Full four-year term Third-party supply contracted c.1Mt third-party ... Upside from merchant generation above 6TWh CfD"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "US output sold directly to Drax ... Biomass requirements Strategic review ongoing c.3Mt pa FX hedged Secured c.2Mt own-use Full four-year term Third-party supply contracted c.1Mt third-party ... Upside from merchant generation above 6TWh CfD",
+   "checked": {
+    "by": "second reader, pellets_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-23",
+    "what": "The figures cover the contract's four years, to March 2031.",
+    "pages": [
+     "https://www.drax.com/wp-content/uploads/2026/11/Drax-CMD-November-2026-qai-compressed.pdf"
+    ],
+    "said": "Contract period: Mills in BC and Alberta Mills in LA, MS and AL operation,27% av. load factor Apr-27 to Mar-31 ... c.3Mt pa",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "what": "Drax said the output of its Canadian mills, 1.8 million tonnes in 2025, is sold to others, mostly in Japan, under long-term contracts tied to an index, while its US mills, 2.3 million tonnes in 2025, sell straight to its own power station.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "Drax Group plc",
+   "sources": [
+    {
+     "url": "https://www.drax.com/wp-content/uploads/2026/11/Drax-CMD-November-2026-qai-compressed.pdf",
+     "title": "Capital Markets Day presentation, November 2026",
+     "page_age": "",
+     "passages": [
+      "US output sold directly to Drax ... Canadian outputsold ... to thirdparties ... Primarily to Japan, ... under long-term ... index-linked contracts ... 1.8Mt(1) 2.3Mt(1) ... 1) 2025 output."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "US output sold directly to Drax ... Canadian outputsold ... to thirdparties ... Primarily to Japan, ... under long-term ... index-linked contracts ... 1.8Mt(1) 2.3Mt(1) ... 1) 2025 output.",
+   "checked": {
+    "by": "second reader, pellets_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-23",
+    "what": "Drax was reviewing what to do with its Canadian business.",
+    "pages": [
+     "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/"
+    ],
+    "said": "This segment also includes the Group’s Canadian operations, which are currently under a strategic review.",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "what": "Drax issued a EUR 1 billion bond of five and a half years in November 2026, a month after closing a five-year loan of GBP 0.3 billion. The money repaid the bridging loan that had paid for its purchase of BSIF, and other term loans.",
+   "kind": "loan, guarantee, award or programme",
+   "rank": 2,
+   "parties": "Drax Group plc",
+   "sources": [
+    {
+     "url": "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/",
+     "title": "Trading update and capital markets day with earnings upgrades",
+     "page_age": "",
+     "passages": [
+      "In October 2026, Drax completed a £0.3 billion five-year term-loan facility and in November 2026, the Group issued a €1 billion five-and-a-half-year euro denominated bond, which extends the Group's maturity profile to 2032. The proceeds from these facilities have been used to repay a bridging facility used to fund the acquisition of BSIF, and other term-loan facilities."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v15",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "In October 2026, Drax completed a £0.3 billion five-year term-loan facility and in November 2026, the Group issued a €1 billion five-and-a-half-year euro denominated bond, which extends the Group's maturity profile to 2032. The proceeds from these facilities have been used to repay a bridging facility used to fund the acquisition of BSIF, and other term-loan facilities.",
+   "checked": {
+    "by": "second reader, pellets_v15",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-17",
+    "what": "BSIF is Bluefield Solar Income Fund, an owner of solar and wind farms that Drax bought on 31 July 2026 for GBP 561 million, an enterprise value of GBP 1,082 million.",
+    "pages": [
+     "https://www.drax.com/financial-news/trading-update-upgraded-outlook-for-2026-ebitda/"
+    ],
+    "said": "Successful completion of Bluefield Solar Income Fund (BSIF) acquisition ... 0.9GW of operational solar and wind ... On 31 July 2026 the Group completed the acquisition of BSIF for £561 million, with an enterprise value of £1,082 million.",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v15",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-11",
+   "what": "RWE made 2,203 GWh of power from biomass in the Netherlands from January to September 2026, against 2,034 GWh a year before, and agreed in October to keep its biomass station there, Amer, for the grid operator TenneT alone from May 2027.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "RWE AG; TenneT",
+   "sources": [
+    {
+     "url": "https://www.rwe.com/-/media/RWE/documents/05-investor-relations/finanzkalendar-und-veroeffentlichungen/2026-Q3/rwe-interim-statement-q1-q3-2026.pdf",
+     "title": "Interim statement on the first three quarters of 2026",
+     "page_age": "",
+     "passages": [
+      "Starting in ... May 2027, our biomass-fired power station Amercentrale in the Netherlands will be ... exclusively available to the Dutch electricity transmission system operator TenneT. ... contractually agreed in October 2026. ... Netherlands - - 593 566 25 24 19 16 2,203 2,034 2,840 2,640"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Starting in ... May 2027, our biomass-fired power station Amercentrale in the Netherlands will be ... exclusively available to the Dutch electricity transmission system operator TenneT. ... contractually agreed in October 2026. ... Netherlands - - 593 566 25 24 19 16 2,203 2,034 2,840 2,640",
+   "checked": {
+    "by": "second reader, pellets_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-11",
+    "what": "The contract runs to 31 December 2028 and can be extended; the station is to support voltage and ease grid congestion.",
+    "pages": [
+     "https://benelux.rwe.com/en/locations-and-projects/amer-power-plant/"
+    ],
+    "said": "help prevent or alleviate grid congestion in the province of Noord-Brabant. From 1 May 2027 to 31 December 2028, the plant will be exclusively available to TenneT for these purposes, with the option to extend.",
+    "publisher": "RWE",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-03",
+   "what": "Drax, Brookfield, Radiant and Qai announced a partnership to build data centres at Drax Power Station, which could exceed GBP 20 billion in all, with GBP 2.5 billion for a first phase of up to 100 MW from early 2028. They aim at up to 500 MW between 2028 and 2031 and at more after 2031, and Drax said the plan can help give the station a long-term future. The first phase still needs planning, regulatory and network approvals and a tenant.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "Drax Group plc; Brookfield; Radiant; Qai",
+   "sources": [
+    {
+     "url": "https://www.drax.com/news/drax-brookfield-and-radiant-announce-20bn-partnership-to-deliver-gw-scale-data-centre-capacity-at-drax-power-station/",
+     "title": "Drax, Brookfield, Radiant and Qai announce partnership at Drax Power Station",
+     "page_age": "",
+     "passages": [
+      "total investment in the development could potentially exceed £20bn, including an initial £2.5bn as part of the first phase. ... it can help deliver a long-term future for the power station. ... Phase 1: targeting up to 100MW, operational from Q1 2028 ... Phase 2: ambition to ramp up to 500MW of capacity between 2028 and 2031 ... Phase 3: ambition to develop additional capacity post 2031 ... Progression of the first phase is subject to the timely progression of the necessary planning, as well as receiving the required regulatory and network approvals from Government and the system operator, in addition to securing a suitable tenant for the project."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "total investment in the development could potentially exceed £20bn, including an initial £2.5bn as part of the first phase. ... it can help deliver a long-term future for the power station. ... Phase 1: targeting up to 100MW, operational from Q1 2028 ... Phase 2: ambition to ramp up to 500MW of capacity between 2028 and 2031 ... Phase 3: ambition to develop additional capacity post 2031 ... Progression of the first phase is subject to the timely progression of the necessary planning, as well as receiving the required regulatory and network approvals from Government and the system operator, in addition to securing a suitable tenant for the project.",
+   "checked": {
+    "by": "second reader, pellets_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-23",
+    "what": "Drax told investors that supplying data centres beside its services to the grid strengthens the long-term need for the station to run beyond 2031. The second and third phases are to take power straight from the station.",
+    "pages": [
+     "https://www.drax.com/wp-content/uploads/2026/11/Drax-CMD-November-2026-qai-compressed.pdf"
+    ],
+    "said": "Combining system services with data centre supply strengthens long-term need for operation beyond 2031 ... up to 100MW From 2028 Front-of-the-meter Phase 2: ... 500MW 2028-2031 Behind-the-meter Phase 3: ... Additional capacity 2031+ Behind-the-meter",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10-06",
+   "what": "Forisk Consulting scored 34 export pellet mills in the US South by their risk of closure, as it expected an imbalance of supply and demand, at least in the near term.",
+   "kind": "other",
+   "rank": 2,
+   "parties": "Forisk Consulting",
+   "sources": [
+    {
+     "url": "https://forisk.com/pellet-mill-risk-factor-analysis/",
+     "title": "Pellet Mill Risk Factor Analysis",
+     "page_age": "",
+     "passages": [
+      "Posted on October 6, 2026 ... there will be a supply and demand imbalance, at least in the near term. ... we analyzed six weighted risk factors to help assess the risk of closure for 34 export-oriented U.S. South pellet facilities."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Posted on October 6, 2026 ... there will be a supply and demand imbalance, at least in the near term. ... we analyzed six weighted risk factors to help assess the risk of closure for 34 export-oriented U.S. South pellet facilities.",
+   "checked": {
+    "by": "second reader, pellets_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-15",
+    "what": "Counting the mills still open, five of the seven that scored as most at risk are already closed.",
+    "pages": [
+     "https://forisk.com/closed-export-pellet-mill-competitiveness/"
+    ],
+    "said": "Including open mills, five of the top seven scoring facilities (12+) are currently closed.",
+    "publisher": "Forisk Consulting",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10",
+   "what": "Japan's customs counted 653,417 tonnes of wood pellets from the United States in January to October 2026, against 5,084,600 tonnes from Vietnam and 963,697 from Canada.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Japan Customs, Ministry of Finance",
+   "sources": [
+    {
+     "url": "https://www.e-stat.go.jp/en/stat-search/file-download?statInfId=000040532720&fileKind=1",
+     "title": "Trade statistics of Japan, imports by commodity and country, 2026 to October: wood pellets are code 440131000; country 304 is the United States, 302 Canada and 110 Vietnam; Quantity2-Year is metric tons (MT)",
+     "page_age": "",
+     "passages": [
+      "Exp or Imp | Year | HS | Country | Unit1 | Unit2 | Quantity1-Year | Quantity2-Year ... 2 | 2026 | '440131000' | 110 |  | MT | 0 | 5084600 ... 2 | 2026 | '440131000' | 302 |  | MT | 0 | 963697 ... 2 | 2026 | '440131000' | 304 |  | MT | 0 | 653417"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v14",
+      "day": "2026-12-22"
+     }
+    },
+    {
+     "url": "https://www.e-stat.go.jp/en/stat-search/file-download?statInfId=000040524648&fileKind=1",
+     "title": "Trade statistics of Japan, imports by commodity and country, 2025: wood pellets are code 440131000; country 304 is the United States, 302 Canada and 110 Vietnam; Quantity2-Year is metric tons (MT)",
+     "page_age": "",
+     "passages": [
+      "Exp or Imp | Year | HS | Country | Unit1 | Unit2 | Quantity1-Year | Quantity2-Year ... 2 | 2025 | '440131000' | 110 |  | MT | 0 | 5682157 ... 2 | 2025 | '440131000' | 302 |  | MT | 0 | 1292701 ... 2 | 2025 | '440131000' | 304 |  | MT | 0 | 676477"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Exp or Imp | Year | HS | Country | Unit1 | Unit2 | Quantity1-Year | Quantity2-Year ... 2 | 2026 | '440131000' | 110 |  | MT | 0 | 5084600 ... 2 | 2026 | '440131000' | 302 |  | MT | 0 | 963697 ... 2 | 2026 | '440131000' | 304 |  | MT | 0 | 653417",
+   "checked": {
+    "by": "second reader, pellets_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10",
+    "what": "In all of 2025 it counted 676,477 tonnes from the United States, all but 254 of them by the end of October, so 2026 has run slightly below 2025.",
+    "pages": [
+     "https://www.e-stat.go.jp/en/stat-search/file-download?statInfId=000040524648&fileKind=1"
+    ],
+    "said": "2 | 2025 | '440131000' | 304 |  | MT | 0 | 676477 | 23715060 | 0 | 279 | 14059 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28818 | 990051 | 0 | 132986 | 4435169 | 0 | 122515 | 4308085 | 0 | 94710 | 3114182 | 0 | 49435 | 1797368 | 0 | 73376 | 2792782 | 0 | 174104 | 6250817 | 0 | 254 | 12547 | 0 | 0 | 0",
+    "publisher": "Japan Customs, Ministry of Finance (e-Stat)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-29",
+   "what": "CM Biomass, which trades more than 3.1 million tonnes of pellets a year, changed its name to Northflare Energy.",
+   "kind": "other",
+   "rank": 3,
+   "parties": "Northflare Energy; USTC",
+   "sources": [
+    {
+     "url": "https://ustc.dk/news/cm-biomass-becomes-northflare-energy/",
+     "title": "CM Biomass becomes Northflare Energy",
+     "page_age": "",
+     "passages": [
+      "The world’s largest independent wood pellet trader, CM Biomass, has changed its name to Northflare Energy and launched a new visual identity. ... trades more than 3.1 million tonnes annually"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "The world’s largest independent wood pellet trader, CM Biomass, has changed its name to Northflare Energy and launched a new visual identity. ... trades more than 3.1 million tonnes annually",
+   "checked": {
+    "by": "second reader, pellets_all",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-29",
+    "what": "The new name is in use.",
+    "pages": [
+     "https://northflare-energy.com/ownership/"
+    ],
+    "said": "Northflare Energy is fully owned by United Shipping & Trading Company (USTC)",
+    "publisher": "Northflare Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_all",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-09-17",
+   "what": "Drax said it had substantively contracted all the external biomass volumes Drax Power Station needs for its new contract for difference, April 2027 to March 2031.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "Drax Group plc",
+   "sources": [
+    {
+     "url": "https://www.drax.com/financial-news/trading-update-upgraded-outlook-for-2026-ebitda/",
+     "title": "Trading Update: upgraded outlook for 2026 EBITDA",
+     "page_age": "",
+     "passages": [
+      "The Group has now substantively contracted all external volumes required for Drax Power Station during the period of the new low carbon CfD agreement (April 2027 to March 2031)."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v15",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The Group has now substantively contracted all external volumes required for Drax Power Station during the period of the new low carbon CfD agreement (April 2027 to March 2031).",
+   "checked": {
+    "by": "second reader, pellets_v15",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-23",
+    "what": "Drax put those volumes at about 1 million tonnes a year for the full four years, beside about 2 million from its own mills. What stays open to other makers is fuel for power made beyond the 6 TWh a year that the contract covers.",
+    "pages": [
+     "https://www.drax.com/wp-content/uploads/2026/11/Drax-CMD-November-2026-qai-compressed.pdf"
+    ],
+    "said": "1.8Mt(1) 2.3Mt(1) c.£110/MWh c.6TWh pa 2027-2031 ... Biomass requirements Strategic review ongoing c.3Mt pa FX hedged Secured c.2Mt own-use Full four-year term Third-party supply contracted c.1Mt third-party ... Upside from merchant generation above 6TWh CfD ... 1) 2025 output.",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v15",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-07-30",
+   "what": "Drax said it made 1.9 million tonnes of pellets in the first half of 2026, against 2.1 million a year earlier, after closing its Williams Lake plant in Canada.",
+   "kind": "failure, fire or closure",
+   "rank": 2,
+   "parties": "Drax Group plc",
+   "sources": [
+    {
+     "url": "https://www.drax.com/financial-news/half-year-results-for-the-six-months-ended-30-june-2026/",
+     "title": "Half year results for the six months ended 30 June 2026",
+     "page_age": "",
+     "passages": [
+      "Production of 1.9Mt (H1-25: 2.1Mt) reflects closure of Williams Lake in Canada and H2 weighted production aligned to Drax Power Station generation"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Production of 1.9Mt (H1-25: 2.1Mt) reflects closure of Williams Lake in Canada and H2 weighted production aligned to Drax Power Station generation",
+   "checked": {
+    "by": "second reader, pellets_all",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-07-30",
+    "what": "The plant is closed.",
+    "pages": [
+     "https://www.drax.com/financial-news/half-year-results-for-the-six-months-ended-30-june-2026/"
+    ],
+    "said": "Production of 1.9Mt (H1-25: 2.1Mt) reflects closure of Williams Lake in Canada",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_all",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-07-08",
+   "what": "The UK signed a contract that supports the Lynemouth power station from 1 April 2027 to 31 March 2031, at GBP 154 per MWh in 2024 prices, which is GBP 110.46 in 2012 prices. It pays for no more than 27 percent of the station's possible output. Every tonne must be sustainably sourced, the supply chain limit falls from 55.6 to 36.6 grams of CO2 equivalent per megajoule, and wood from primary or old growth forest earns no payment.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "EP Lynemouth Ltd (now TTEP Lynemouth Power Ltd); Low Carbon Contracts Company; Department for Energy Security and Net Zero",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/government/publications/lynemouth-power-station-signature-of-low-carbon-dispatchable-contract-for-difference/lynemouth-power-station-signature-of-low-carbon-dispatchable-contract-for-difference-lcd-cfd-summary",
+     "title": "Lynemouth Power Station: signature of low-carbon dispatchable Contract for Difference (LCD CfD) - summary",
+     "page_age": "",
+     "passages": [
+      "The contract will run from 1 April 2027 to 31 March 2031. ... Strike price £154/MWh in 2024 prices (£110.46/MWh in 2012 prices) ... The contract includes a ‘generation collar’ that caps the annual load factor eligible for subsidy at 27%. ... an increase in the proportion of biomass that must be sustainably sourced from 70% to 100% a reduction in the supply chain emission threshold from 55.6 gCO2e/MJ to 36.6 gCO2e/MJ ... provisions to exclude material harvested in primary forest and old growth areas from receiving support payments"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The contract will run from 1 April 2027 to 31 March 2031. ... Strike price £154/MWh in 2024 prices (£110.46/MWh in 2012 prices) ... The contract includes a ‘generation collar’ that caps the annual load factor eligible for subsidy at 27%. ... an increase in the proportion of biomass that must be sustainably sourced from 70% to 100% a reduction in the supply chain emission threshold from 55.6 gCO2e/MJ to 36.6 gCO2e/MJ ... provisions to exclude material harvested in primary forest and old growth areas from receiving support payments",
+   "checked": {
+    "by": "second reader, pellets_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-07-08",
+    "what": "The UK said it will not extend the subsidy for Lynemouth to burn biomass without carbon capture after 2031.",
+    "pages": [
+     "https://www.gov.uk/government/publications/lynemouth-power-station-signature-of-low-carbon-dispatchable-contract-for-difference/lynemouth-power-station-signature-of-low-carbon-dispatchable-contract-for-difference-lcd-cfd-summary"
+    ],
+    "said": "Announcing the contract with a clear end point gives notice that we won’t be extending subsidy to Lynemouth to run unabated after 2031.",
+    "publisher": "Department for Energy Security and Net Zero",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-07-07",
+   "what": "The Netherlands imported 463 thousand tonnes of US wood pellets in 2025, against 758 thousand in 2024. France took 418 thousand, against 259 thousand, and Denmark, the largest of the three, 691 thousand, against 703 thousand. The European Union as a whole took 1,781 thousand tonnes from the United States, against 1,904 thousand.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Department of Agriculture, Foreign Agricultural Service",
+   "sources": [
+    {
+     "url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Wood%20Pellets%20Annual_The%20Hague_European%20Union_E42026-0048",
+     "title": "European Union: Wood Pellets Annual, E42026-0048",
+     "page_age": "",
+     "passages": [
+      "Main EU27 Importers of Wood Pellets (1,000 MT) Total Importsa Imports from U.S. Calendar Year 2024 2025 2024 2025 ... Netherlands 1,542 1,877 758 463 France 1,374 1,612 259 418 Denmark 2,508 2,657 703 691 ... Total EU - - 1,904 1,781"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v15",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Main EU27 Importers of Wood Pellets (1,000 MT) Total Importsa Imports from U.S. Calendar Year 2024 2025 2024 2025 ... Netherlands 1,542 1,877 758 463 France 1,374 1,612 259 418 Denmark 2,508 2,657 703 691 ... Total EU - - 1,904 1,781",
+   "checked": {
+    "by": "second reader, pellets_v15",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-07-07",
+    "what": "The Department of Agriculture forecast that Dutch use and imports would hold steady in 2026, and that use would fall in 2027, because the grants for burning pellets with coal end during that year.",
+    "pages": [
+     "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Wood%20Pellets%20Annual_The%20Hague_European%20Union_E42026-0048"
+    ],
+    "said": "In 2026, consumption and imports are forecast to stabilize. In 2027, Dutch wood pellet use is forecast to fall because the grants for co-firing will end during the year.",
+    "publisher": "US Department of Agriculture, Foreign Agricultural Service",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v15",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-07-02",
+   "what": "Albioma bought 80 percent of Archer Forest Products, a pellet mill in Georgia that can make about 180,000 tonnes a year, from Fram Renewable Fuels, which keeps 20 percent.",
+   "kind": "acquisition or merger",
+   "rank": 1,
+   "parties": "Albioma; Archer Forest Products; Fram Renewable Fuels, LLC",
+   "sources": [
+    {
+     "url": "https://albioma.com/app/uploads/2026/07/Albioma_CP_20260702_ENG.pdf",
+     "title": "Albioma expands into the United States with the acquisition of a wood pellet production facility in Georgia",
+     "page_age": "",
+     "passages": [
+      "Albioma has announced the acquisition of an 80% stake in Archer Forest Products, a wood pellet production facility located in the state of Georgia, USA, from Fram Renewable Fuels, a recognised pioneer in the sector, which will retain a 20% minority interest. ... The Archer facility has an annual production capacity of approximately 180,000 tonnes of wood pellets"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v2",
+      "day": "2026-12-21"
+     }
+    },
+    {
+     "url": "https://albioma.com/en/press/",
+     "title": "Albioma expands into the United States with the acquisition of a wood pellet production facility in Georgia",
+     "page_age": "",
+     "passages": [
+      "Albioma expands into the United States with the acquisition of a wood pellet production facility in Georgia (pdf) 2 July 2026"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Albioma has announced the acquisition of an 80% stake in Archer Forest Products, a wood pellet production facility located in the state of Georgia, USA, from Fram Renewable Fuels, a recognised pioneer in the sector, which will retain a 20% minority interest. ... The Archer facility has an annual production capacity of approximately 180,000 tonnes of wood pellets",
+   "checked": {
+    "by": "second reader, pellets_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-07-02",
+    "what": "Albioma holds 80 percent of Archer Forest Products.",
+    "pages": [
+     "https://albioma.com/en/site/united-states/archer-forest-products/"
+    ],
+    "said": "Albioma acquired an 80% stake in Archer Forest Products, a wood pellet production facility located in the state of Georgia, USA, in 2026.",
+    "publisher": "Albioma",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-07-01",
+   "what": "Forisk Consulting, a US forest research firm, put US capacity to make pellets for export at 14 million metric tons a year, and 9.0 million of it as potentially affected by the UK's new contracts. The 9.0 million is capacity, which Forisk reckons from the UK's share of US pellet exports, an average of 67 percent from 2020 to 2025. It is not a count of tonnes that will stop: Forisk put the cut in demand at 62 percent for Drax and 73 percent for Lynemouth, and the Tees station keeps its contract to September 2038.",
+   "kind": "other",
+   "rank": 1,
+   "parties": "Forisk Consulting; Drax Group plc; TTEP Lynemouth Power Ltd",
+   "sources": [
+    {
+     "url": "https://forisk.com/u-k-wood-pellet-demand-post-2027/",
+     "title": "U.K. Wood Pellet Demand Post 2027",
+     "page_age": "",
+     "passages": [
+      "Drax Group and Lynemouth power stations have subsidized power contracts that expire in April 2027, while the Teeside contract expires in September 2038 due to delays in construction. ... The bridge agreements reduce the amount of demand from Drax Group by 62% and Lynemouth by 73%. ... Between 2020 and 2025, the U.K. purchased an average of 67% of U.S. pellet exports. U.S. export pellet capacity is 14 million metric tons per year. This implies that 9.0 million metric tons is potentially impacted by these policy changes."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v15",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Drax Group and Lynemouth power stations have subsidized power contracts that expire in April 2027, while the Teeside contract expires in September 2038 due to delays in construction. ... The bridge agreements reduce the amount of demand from Drax Group by 62% and Lynemouth by 73%. ... Between 2020 and 2025, the U.K. purchased an average of 67% of U.S. pellet exports. U.S. export pellet capacity is 14 million metric tons per year. This implies that 9.0 million metric tons is potentially impacted by these policy changes.",
+   "checked": {
+    "by": "second reader, pellets_v15",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-10-06",
+    "what": "Forisk expected an imbalance of supply and demand, at least in the near term, and scored 34 export mills in the US South by their risk of closure.",
+    "pages": [
+     "https://forisk.com/pellet-mill-risk-factor-analysis/"
+    ],
+    "said": "there will be a supply and demand imbalance, at least in the near term. ... we analyzed six weighted risk factors to help assess the risk of closure for 34 export-oriented U.S. South pellet facilities.",
+    "publisher": "Forisk Consulting",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v15",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-07-01",
+   "what": "Of the three large UK stations that burn pellets, only Drax and Lynemouth lose their present contracts in April 2027 and move to bridge agreements that run to 2031. The Tees station's contract runs to September 2038, because its construction was late.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "MGT Teesside Ltd; Drax Group plc; TTEP Lynemouth Power Ltd",
+   "sources": [
+    {
+     "url": "https://forisk.com/u-k-wood-pellet-demand-post-2027/",
+     "title": "U.K. wood pellet demand post-2027",
+     "page_age": "",
+     "passages": [
+      "Drax Group and Lynemouth power stations have subsidized power contracts that expire in April 2027, while the Teeside contract expires in September 2038 due to delays in construction. ... they have signed “bridge agreements” between when the current contracts end in 2027 and 2031"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Drax Group and Lynemouth power stations have subsidized power contracts that expire in April 2027, while the Teeside contract expires in September 2038 due to delays in construction. ... they have signed “bridge agreements” between when the current contracts end in 2027 and 2031",
+   "checked": {
+    "by": "second reader, pellets_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2024-01",
+    "what": "UK consumers pay for the Tees contract: it gives the station a fixed price for its power, and top-up payments collected through energy bills support that price. The station began to generate under it in September 2023.",
+    "pages": [
+     "https://www.nao.org.uk/wp-content/uploads/2024/01/Report-the-governments-support-for-biomass.pdf"
+    ],
+    "said": "A third large biomass station, MGT Teesside, began generating electricity under a CfD in September 2023. These contracts mean generators receive a fixed price for the electricity they generate, supported by consumer-funded top up payments collected through energy bills",
+    "publisher": "UK National Audit Office",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-06-18",
+   "what": "The UK's Financial Conduct Authority closed its investigation of Drax's annual reports for 2021, 2022 and 2023 and what they said on biomass, and found nothing that justified further action.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "Drax Group plc; Financial Conduct Authority",
+   "sources": [
+    {
+     "url": "https://www.fca.org.uk/news/statements/fca-closes-investigation-drax-group-plc",
+     "title": "FCA closes investigation into Drax Group PLC",
+     "page_age": "",
+     "passages": [
+      "FCA closes investigation into Drax Group PLC ... First published: 18/06/2026 ... regarding disclosures to the market about the sustainability of Drax's Canadian biomass. We did not find evidence that justified any further action. ... The FCA investigation's scope was limited to examining Annual Reports and Accounts for 2021, 2022 and 2023."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v2",
+      "day": "2026-12-21"
+     }
+    },
+    {
+     "url": "https://www.drax.com/financial-news/half-year-results-for-the-six-months-ended-30-june-2026/",
+     "title": "Half year results for the six months ended 30 June 2026",
+     "page_age": "",
+     "passages": [
+      "Closure of FCA investigation related to certain historical statements regarding Drax’s biomass sourcing and the compliance of Drax’s 2021, 2022 and 2023 Annual Reports – no action taken"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "FCA closes investigation into Drax Group PLC ... First published: 18/06/2026 ... regarding disclosures to the market about the sustainability of Drax's Canadian biomass. We did not find evidence that justified any further action. ... The FCA investigation's scope was limited to examining Annual Reports and Accounts for 2021, 2022 and 2023.",
+   "checked": {
+    "by": "second reader, pellets_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06-18",
+    "what": "The case is closed with no action taken.",
+    "pages": [
+     "https://www.fca.org.uk/news/statements/fca-closes-investigation-drax-group-plc"
+    ],
+    "said": "We did not find evidence that justified any further action.",
+    "publisher": "Financial Conduct Authority",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-06-01",
+   "what": "Louisiana's governor signed Act 664, a law to support wood pellet manufacturing in the state.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "State of Louisiana; Louisiana Economic Development",
+   "sources": [
+    {
+     "url": "https://www.legis.la.gov/legis/BillInfo.aspx?s=26RS&b=HB670&sbi=y",
+     "title": "HB670, 2026 Regular Session, Act 664",
+     "page_age": "",
+     "passages": [
+      "HB670 ... ECONOMIC DEVELOPMENT: Provides relative to wood pellet manufacturing ... Current Status: Signed by the Governor - Act 664 ... 06/01 H Signed by the Governor. Becomes Act No. 664."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "HB670 ... ECONOMIC DEVELOPMENT: Provides relative to wood pellet manufacturing ... Current Status: Signed by the Governor - Act 664 ... 06/01 H Signed by the Governor. Becomes Act No. 664.",
+   "checked": {
+    "by": "second reader, pellets_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-08-01",
+    "what": "Since 1 August 2026 the state's development agency may support new and larger pellet mills through job incentives, worker training, clearer permitting and priority for pellet cargo at state ports, within its present powers and funds.",
+    "pages": [
+     "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1486851"
+    ],
+    "said": "New law allows Louisiana Economic Development to support the recruitment, retention, and expansion of wood pellet manufacturing facilities in this state within existing statutory authority and subject to the availability of funds ... (1) Prioritizing and enhancing job creation incentives ... (2) Establishing workforce development and training initiatives ... (5) Providing clear regulatory pathways ... (6) Prioritizing wood pellet and wood-derived fuel cargo for loading, docking, and processing at state ports. Effective August 1, 2026.",
+    "publisher": "Louisiana State Legislature",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-06",
+   "what": "Alabama proposed a consent order with a USD 40,000 penalty for CM Biomass because the dryers of its Crossville pellet mill broke their air permit's limit on particulates. A test in July 2025 found 42.82 pounds an hour against a limit of 25.53, and a second in December 2025 also failed. The mill passed a further test on 17 December 2025, before the order was proposed.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "CM Biomass (now Northflare Energy); Alabama Department of Environmental Management",
+   "sources": [
+    {
+     "url": "https://adem.alabama.gov/sites/default/files/2026-06/07-26cmbiomass.pdf",
+     "title": "Proposed consent order, CM Biomass",
+     "page_age": "",
+     "passages": [
+      "Test results indicated a PM average of 42.82 lbs/hr, in violation of the applicable emission limit of 25.53 lbs/hr ... On January 20, 2026, the Department received the results of stack tests performed at the Facility on December 17, 2025. ... The Permittee failed to comply with the Particulate Matter emission standard set forth by Air Permit No. XO 16 for the Drying System by failing stack testing on July 23, 2025, and December 2, 2025. ... The Perrnittee agrees to pay the Department a civil penalty in the amount of $40,000"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Test results indicated a PM average of 42.82 lbs/hr, in violation of the applicable emission limit of 25.53 lbs/hr ... On January 20, 2026, the Department received the results of stack tests performed at the Facility on December 17, 2025. ... The Permittee failed to comply with the Particulate Matter emission standard set forth by Air Permit No. XO 16 for the Drying System by failing stack testing on July 23, 2025, and December 2, 2025. ... The Perrnittee agrees to pay the Department a civil penalty in the amount of $40,000",
+   "checked": {
+    "by": "second reader, pellets_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-08-05",
+    "what": "Alabama issued the order to CM Biomass, number 26-069-CAP, with the USD 40,000 penalty.",
+    "pages": [
+     "https://adem.alabama.gov/sites/default/files/2026-10/2026orders.pdf"
+    ],
+    "said": "26-069-CAP CM Biomass 08/05/2026 $40,000",
+    "publisher": "Alabama Department of Environmental Management",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-05-29",
+   "what": "The UK competition authority's subsidy unit reported on the support planned for Lynemouth, which the government puts at about GBP 260 million in 2024 prices over four years, with a share of profit above GBP 18 million a year paid back.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "Competition and Markets Authority, Subsidy Advice Unit; Department for Energy Security and Net Zero; Lynemouth Power",
+   "sources": [
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/6a195bcac7335e2ca6daacfd/Final_report.pdf",
+     "title": "Subsidy Advice Unit report on the proposed subsidy to Lynemouth Power",
+     "page_age": "",
+     "passages": [
+      "The total value of the Subsidy is estimated to be around £260 million (2024 prices) and will run for four years between 1 April 2027 and 31 March 2031. ... The lower threshold will be £18 million per annum and requires a 30% share of profits above that level to be returned to LCCC."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The total value of the Subsidy is estimated to be around £260 million (2024 prices) and will run for four years between 1 April 2027 and 31 March 2031. ... The lower threshold will be £18 million per annum and requires a 30% share of profits above that level to be returned to LCCC.",
+   "checked": {
+    "by": "second reader, pellets_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-07-08",
+    "what": "The contract was signed on 8 July 2026.",
+    "pages": [
+     "https://www.gov.uk/government/publications/lynemouth-power-station-signature-of-low-carbon-dispatchable-contract-for-difference"
+    ],
+    "said": "On 8 July 2026, the final terms of the LCD CfD were signed by EP Lynemouth Ltd. and the Low Carbon Contracts Company",
+    "publisher": "Department for Energy Security and Net Zero",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-05-13",
+   "what": "Highland FR asked Arkansas to raise the output limit in the air permit of its Pine Bluff pellet mill from 150,000 to 180,000 tonnes of pellets a year.",
+   "kind": "licence or permit",
+   "rank": 3,
+   "parties": "Highland FR, LLC; Arkansas Division of Environmental Quality",
+   "sources": [
+    {
+     "url": "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/0684-AOP-R1-SOB.pdf",
+     "title": "Statement of basis, air permit 0684-AOP-R1",
+     "page_age": "",
+     "passages": [
+      "05/13/2026 Significant Modification Increase throughput limits ... Highland FR, LLC (formerly Fiber Resources, Inc.), located at 1609 Celia Road, Pine Bluff ... Revise the production limit from 150,000 to 180,000 metric tons of finished pellets per consecutive 12-month period."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "05/13/2026 Significant Modification Increase throughput limits ... Highland FR, LLC (formerly Fiber Resources, Inc.), located at 1609 Celia Road, Pine Bluff ... Revise the production limit from 150,000 to 180,000 metric tons of finished pellets per consecutive 12-month period.",
+   "checked": {
+    "by": "second reader, pellets_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-09-15",
+    "what": "Arkansas approved the permit, 0684-AOP-R1, and it is active.",
+    "pages": [
+     "https://www.adeq.state.ar.us/home/pdssql/p_permit_details_air.aspx?PmtNbr=0684-AOP-R1"
+    ],
+    "said": "Details for Permit Number: 0684-AOP-R1 ... Permit Status Code: A - Active ... Facility Name: Highland FR LLC ... Date Approved: 9/15/2026",
+    "publisher": "Arkansas Division of Environmental Quality",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-05-04",
+   "what": "The European Commission published its simplification review of the deforestation regulation, with further measures to put it into effect.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 3,
+   "parties": "European Commission",
+   "sources": [
+    {
+     "url": "https://environment.ec.europa.eu/topics/forests/eu-deforestation-regulation-eudr_en",
+     "title": "EU Deforestation Regulation",
+     "page_age": "",
+     "passages": [
+      "4 May 2026 Publication of Simplification Review See Simplification Review, further measures for effective EUDR implementation"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "4 May 2026 Publication of Simplification Review See Simplification Review, further measures for effective EUDR implementation",
+   "checked": {
+    "by": "second reader, pellets_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-09-17",
+    "what": "The Commission adopted an act that updates the list of products the regulation covers.",
+    "pages": [
+     "https://environment.ec.europa.eu/topics/forests/eu-deforestation-regulation-eudr_en"
+    ],
+    "said": "17 September 2026 Adoption of Delegated Act updating product scope of Annex I of Regulation",
+    "publisher": "European Commission",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-04-29",
+   "what": "EPH and TotalEnergies set up TTEP, a 50/50 partnership that took over EPH's gas and biomass power plants and batteries in Western Europe. EPH was paid in shares: the board of TotalEnergies approved about 95.4 million of them for it, about 4.2 percent of that company's capital.",
+   "kind": "acquisition or merger",
+   "rank": 1,
+   "parties": "EPH; TotalEnergies; TTEP, owner of the Lynemouth station",
+   "sources": [
+    {
+     "url": "https://www.epuki.co.uk/press-release/",
+     "title": "TTEP is Created by EPH and TotalEnergies",
+     "page_age": "",
+     "passages": [
+      "TTEP is pleased to announce its successful establishment by EPH and TotalEnergies, a 50/50 partnership headquartered in Amsterdam. This strategic partnership follows the contribution of EPH's flexible power generation platform in Western Europe in exchange for shares in TotalEnergies. ... The company owns and operates, through its subsidiaries, flexible natural gas and biomass-based power plants, as well as BESS (Battery Energy Storage Systems) assets ... The transaction becomes effective on April 29, 2026. ... the TotalEnergies SE Board of Directors has approved the issuance of approximately 95.4 million shares to EPH, representing approximately 4.2% of TotalEnergies' share capital"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v15",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "TTEP is pleased to announce its successful establishment by EPH and TotalEnergies, a 50/50 partnership headquartered in Amsterdam. This strategic partnership follows the contribution of EPH's flexible power generation platform in Western Europe in exchange for shares in TotalEnergies. ... The company owns and operates, through its subsidiaries, flexible natural gas and biomass-based power plants, as well as BESS (Battery Energy Storage Systems) assets ... The transaction becomes effective on April 29, 2026. ... the TotalEnergies SE Board of Directors has approved the issuance of approximately 95.4 million shares to EPH, representing approximately 4.2% of TotalEnergies' share capital",
+   "checked": {
+    "by": "second reader, pellets_v15",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-04-29",
+    "what": "The deal took effect on 29 April 2026, and EPH received the shares.",
+    "pages": [
+     "https://www.epholding.cz/en/press-releases/ttep-is-created-by-eph-and-totalenergies-a-leading-flexible-power-generation-company-in-europe"
+    ],
+    "said": "The transaction becomes effective on April 29, 2026. Following the approval by the TotalEnergies SE Board of Directors, EPH has been issued approximately 95.4 million shares",
+    "publisher": "EPH",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v15",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-04",
+   "what": "Japan stopped admitting new power plants that burn imported biomass to its feed-in tariff and premium from its fiscal year 2026, while plants already admitted may keep that support.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "Government of Japan",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-08/imported_biomass_for_power_generation.pdf",
+     "title": "Imported biomass for power generation in Japan, Lawrence Berkeley National Laboratory",
+     "page_age": "",
+     "passages": [
+      "imported biomass will no longer be eligible for FIT/FIP certification starting in FY2026, although power plants already certified under FIT/FIP may continue to operate with FIT/FIP support."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "imported biomass will no longer be eligible for FIT/FIP certification starting in FY2026, although power plants already certified under FIT/FIP may continue to operate with FIT/FIP support.",
+   "checked": {
+    "by": "second reader, pellets_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-04",
+    "what": "A mandatory trading system for emissions starts in the same fiscal year and sets biomass power against other low-carbon sources.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-08/imported_biomass_for_power_generation.pdf"
+    ],
+    "said": "Instead, beginning in FY2026, a mandatory emissions trading system will be introduced, placing biomass power in direct competition with other low-carbon energy technologies.",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-03-04",
+   "what": "A procedural review found that the UK National Contact Point had materially breached procedure in handling a group of NGOs' complaint about Drax, and recommended that it reconsider the complaint.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 3,
+   "parties": "Drax Group plc; UK National Contact Point",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/government/publications/group-of-ngos-complaint-to-the-uk-ncp-about-drax-group-plc/procedural-review-of-group-of-ngos-complaint-to-the-uk-ncp-about-drax-group-plc",
+     "title": "Procedural Review of Group of NGOs complaint to the UK NCP about Drax Group PLC",
+     "page_age": "",
+     "passages": [
+      "We consider this a material breach, and we recommend that the complaint be remitted to the NCP for reconsideration."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "We consider this a material breach, and we recommend that the complaint be remitted to the NCP for reconsideration.",
+   "checked": {
+    "by": "second reader, pellets_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-10",
+    "what": "The review was corrected on 10 December 2026 with its recommendation unchanged, and no new decision on the complaint had been published.",
+    "pages": [
+     "https://www.gov.uk/government/publications/group-of-ngos-complaint-to-the-uk-ncp-about-drax-group-plc"
+    ],
+    "said": "10 December 2026 Four incorrect references to the UK NCP's published procedures have been corrected in sections 2 and 4 of this report. These corrections do not affect the findings or recommendations. 4 March 2026 'Procedural Review of Group of NGOs complaint to the UK NCP about Drax Group PLC' added as an attachment.",
+    "publisher": "UK Department for Business and Trade",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-03",
+   "what": "Drax Power Station in England made 14.98 TWh in 2025 from 7,739,645 tonnes of biomass, counted as finished wood pellets, of which all but 210,409 tonnes was wood; 5,812,544 tonnes came from the United States (161,562 of them not wood), 899,351 from Canada and 863,034 from Latvia, and the UK subsidy behind it ends in March 2027.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Drax Group plc",
+   "sources": [
+    {
+     "url": "https://www.drax.com/wp-content/uploads/2026/03/Drax_AR25_Interactive.pdf",
+     "title": "Annual report and accounts 2025",
+     "page_age": "",
+     "passages": [
+      "This is an important measure of the renewable power 2025 14.98 ... Drax Power Station sources of fibre (material used at Drax Power Station) ... Non-woody ... total (t) US 2,608,195 116,112 1,096,284 1,819,805 10,586 161,562 5,812,544 Canada 737,790 74,562 - 77,222 9,777 - 899,351 Latvia 111,997 16,212 9 734,816 - - 863,034 ... Total 3,470,594 207,230 1,127,530 2,698,339 25,543 210,409 7,739,645(1) ... The above tables display tonnages of finished wood pellet equivalents. ... through to the end of the current ... subsidy regime in March 2027."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "This is an important measure of the renewable power 2025 14.98 ... Drax Power Station sources of fibre (material used at Drax Power Station) ... Non-woody ... total (t) US 2,608,195 116,112 1,096,284 1,819,805 10,586 161,562 5,812,544 Canada 737,790 74,562 - 77,222 9,777 - 899,351 Latvia 111,997 16,212 9 734,816 - - 863,034 ... Total 3,470,594 207,230 1,127,530 2,698,339 25,543 210,409 7,739,645(1) ... The above tables display tonnages of finished wood pellet equivalents. ... through to the end of the current ... subsidy regime in March 2027.",
+   "checked": {
+    "by": "second reader, pellets_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-23",
+    "what": "From April 2027 to March 2031 the station needs about 3 million tonnes a year, about 2 million from Drax's own mills and 1 million from other producers, which is more than four and a half million tonnes a year less than it burned in 2025. The new contract supports about 6 TWh of output a year; power made for the market beyond that would need more pellets.",
+    "pages": [
+     "https://www.drax.com/wp-content/uploads/2026/11/Drax-CMD-November-2026-qai-compressed.pdf"
+    ],
+    "said": "c.6TWh pa 2027-2031 ... Generation collar, flexible ... Biomass requirements ... c.3Mt pa ... c.2Mt own-use ... Third-party supply contracted c.1Mt third-party ... Upside from merchant generation above 6TWh CfD",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-03",
+   "what": "Drax tested its finances against a rise of USD 7 a tonne in the cost of its pellets, which it puts at 4 percent; its pellet business made adjusted EBITDA of GBP 129 million in 2025, against GBP 143 million in 2024.",
+   "kind": "other",
+   "rank": 1,
+   "parties": "Drax Group plc",
+   "sources": [
+    {
+     "url": "https://www.drax.com/wp-content/uploads/2026/03/Drax_AR25_Interactive.pdf",
+     "title": "Annual report and accounts 2025",
+     "page_age": "",
+     "passages": [
+      "Adjusted EBITDA of £129 million was below 2024 (£143 million). ... Decreased pellet sales margin/tonne in all years, based ... on $7 per tonne cost increase, equivalent to 4%, over"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Adjusted EBITDA of £129 million was below 2024 (£143 million). ... Decreased pellet sales margin/tonne in all years, based ... on $7 per tonne cost increase, equivalent to 4%, over",
+   "checked": {
+    "by": "second reader, pellets_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-03",
+    "what": "Drax said its US pellet business had record output and margins in line with its long-term targets in 2025, while old contracts kept profit lower in Canada.",
+    "pages": [
+     "https://www.drax.com/wp-content/uploads/2026/03/Drax_AR25_Interactive.pdf"
+    ],
+    "said": "The US business has performed well, with record production ... volumes and margins commensurate with our long-term targets. ... The legacy contracts in the Canadian business mean profitability ... here is lower",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-03",
+   "what": "Drax's accounts assume that Drax Power Station runs until 2039, and that from April 2031 it earns about as much as under the contract that ends in March 2031. The accounts give 2039 as the station's end date, and say that data centres or carbon capture there could put it later.",
+   "kind": "other",
+   "rank": 1,
+   "parties": "Drax Group plc",
+   "sources": [
+    {
+     "url": "https://www.drax.com/wp-content/uploads/2026/03/Drax_AR25_Interactive.pdf",
+     "title": "Annual report and accounts 2025",
+     "page_age": "",
+     "passages": [
+      "Post-March 2031 biomass generation income is based on the assumption that the levels of income forecast under the low carbon dispatchable CfD agreement for the period April 2027 to March 2031 will continue at a similar level of value up to 2039 ... If options, such as UK BECCS or data ... centres, are deployed at Drax Power Station this could result in an extension of the end of station ... life beyond the current assumed end date of 2039."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Post-March 2031 biomass generation income is based on the assumption that the levels of income forecast under the low carbon dispatchable CfD agreement for the period April 2027 to March 2031 will continue at a similar level of value up to 2039 ... If options, such as UK BECCS or data ... centres, are deployed at Drax Power Station this could result in an extension of the end of station ... life beyond the current assumed end date of 2039.",
+   "checked": {
+    "by": "second reader, pellets_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-23",
+    "what": "Drax pointed to the grid's need for its services and to a planned data centre as grounds for running the station beyond 2031.",
+    "pages": [
+     "https://www.drax.com/wp-content/uploads/2026/11/Drax-CMD-November-2026-qai-compressed.pdf"
+    ],
+    "said": "Combining system services with data centre supply strengthens long-term need for operation beyond 2031",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-03",
+   "what": "US pellet makers other than Drax supplied at least two and a half million tonnes of the wood pellets that Drax Power Station in England used in 2025. The station used 5,812,544 tonnes from the United States, of which 161,562 was not wood. Drax's own group shipped 3.1 million tonnes to it from all its sources, and other makers supplied the rest.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Drax Group plc; other US pellet makers",
+   "sources": [
+    {
+     "url": "https://www.drax.com/wp-content/uploads/2026/03/Drax_AR25_Interactive.pdf",
+     "title": "Annual report and accounts 2025",
+     "page_age": "",
+     "passages": [
+      "Of the 5.1Mt shipped, 3.1Mt was to ... Drax Power Station (2024: 3.0Mt). During the period, 1.0Mt of ... pellets were acquired from third parties (2024: 1.1Mt). ... Drax Power Station sources of fibre (material used at Drax Power Station) ... Non-woody ... total (t) US 2,608,195 116,112 1,096,284 1,819,805 10,586 161,562 5,812,544"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v15",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Of the 5.1Mt shipped, 3.1Mt was to ... Drax Power Station (2024: 3.0Mt). During the period, 1.0Mt of ... pellets were acquired from third parties (2024: 1.1Mt). ... Drax Power Station sources of fibre (material used at Drax Power Station) ... Non-woody ... total (t) US 2,608,195 116,112 1,096,284 1,819,805 10,586 161,562 5,812,544",
+   "checked": {
+    "by": "second reader, pellets_v15",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-23",
+    "what": "Drax put its own US mills' output at 2.3 million tonnes in 2025, all of it sold to the station, which leaves more than three million tonnes that year for other US makers. From April 2027 to March 2031 it has about 1 million tonnes a year contracted from outside producers. So the other US makers stand to lose more than two million tonnes a year there, unless the station burns more to sell power on the market.",
+    "pages": [
+     "https://www.drax.com/wp-content/uploads/2026/11/Drax-CMD-November-2026-qai-compressed.pdf"
+    ],
+    "said": "US output sold directly to Drax ... US Pellets Biomass Generation: UK's largest power station ... 1.8Mt(1) 2.3Mt(1) c.£110/MWh c.6TWh pa 2027-2031 ... Apr-27 to Mar-31 ... Biomass requirements Strategic review ongoing c.3Mt pa FX hedged Secured c.2Mt own-use Full four-year term Third-party supply contracted c.1Mt third-party ... Upside from merchant generation above 6TWh CfD ... 1) 2025 output.",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v15",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-02-27",
+   "what": "The UK closed its consultation on one set of sustainability rules for biomass across its support schemes, opened on 2 December 2025, which would strengthen the present rules and the checks on them.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "Department for Energy Security and Net Zero",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/government/consultations/common-biomass-sustainability-framework",
+     "title": "Common biomass sustainability framework",
+     "page_age": "",
+     "passages": [
+      "This consultation ran from 11am on 2 December 2025 to 11:59pm on 27 February 2026 ... includes proposals for strengthening existing biomass sustainability criteria in line with latest evidence as well as improvements to current monitoring, reporting and verification practices"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "This consultation ran from 11am on 2 December 2025 to 11:59pm on 27 February 2026 ... includes proposals for strengthening existing biomass sustainability criteria in line with latest evidence as well as improvements to current monitoring, reporting and verification practices",
+   "checked": {
+    "by": "second reader, pellets_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "The government was still studying the replies and had published no decision.",
+    "pages": [
+     "https://www.gov.uk/government/consultations/common-biomass-sustainability-framework"
+    ],
+    "said": "We are analysing your feedback Visit this page again soon to download the outcome to this public feedback.",
+    "publisher": "Department for Energy Security and Net Zero",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-02-26",
+   "what": "Drax said future demand from Drax Power Station is covered by its US Pellet Production business, as it took a GBP 337 million impairment on its Canadian pellet business and its paused Longview pellet project.",
+   "kind": "other",
+   "rank": 2,
+   "parties": "Drax Group plc",
+   "sources": [
+    {
+     "url": "https://www.drax.com/financial-news/full-year-results-for-the-twelve-months-ended-31-december-2025/",
+     "title": "Full year results for the twelve months ended 31 December 2025",
+     "page_age": "",
+     "passages": [
+      "Canadian pellet business and paused Longview pellet project (£337 million) - lower expected margins, constrained Canadian fibre market and future demand from Drax Power Station covered by US Pellet Production business"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v15",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Canadian pellet business and paused Longview pellet project (£337 million) - lower expected margins, constrained Canadian fibre market and future demand from Drax Power Station covered by US Pellet Production business",
+   "checked": {
+    "by": "second reader, pellets_v15",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-23",
+    "what": "Drax later put the station's need at about 3 million tonnes a year: about 2 million from its own mills and about 1 million from other producers, already contracted.",
+    "pages": [
+     "https://www.drax.com/wp-content/uploads/2026/11/Drax-CMD-November-2026-qai-compressed.pdf"
+    ],
+    "said": "Biomass requirements Strategic review ongoing c.3Mt pa FX hedged Secured c.2Mt own-use Full four-year term Third-party supply contracted c.1Mt third-party ... Upside from merchant generation above 6TWh CfD ... 1) 2025 output.",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v15",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-02-26",
+   "what": "Drax began a strategic review of its Canadian pellet operations, citing a constrained fibre market and lower margins.",
+   "kind": "other",
+   "rank": 2,
+   "parties": "Drax Group plc",
+   "sources": [
+    {
+     "url": "https://www.drax.com/financial-news/full-year-results-for-the-twelve-months-ended-31-december-2025/",
+     "title": "Full year results for the twelve months ended 31 December 2025",
+     "page_age": "",
+     "passages": [
+      "Canadian operations – constrained Canadian fibre market, lower margins – commencing strategic review of options"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Canadian operations – constrained Canadian fibre market, lower margins – commencing strategic review of options",
+   "checked": {
+    "by": "second reader, pellets_all",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-23",
+    "what": "The review was still running on 23 November 2026.",
+    "pages": [
+     "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/"
+    ],
+    "said": "This segment also includes the Group’s Canadian operations, which are currently under a strategic review.",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_all",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-02-26",
+   "what": "Drax reported a record 4.2 million tonnes of pellets made in 2025 at its mills in the United States and Canada, against 4.0 million in 2024.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Drax Group plc",
+   "sources": [
+    {
+     "url": "https://www.drax.com/financial-news/full-year-results-for-the-twelve-months-ended-31-december-2025/",
+     "title": "Full year results for the twelve months ended 31 December 2025",
+     "page_age": "",
+     "passages": [
+      "Pellet Production - North American supply chain supporting UK energy security and sales to third parties Record year for production - 4.2Mt (2024: 4.0Mt) - 5% increase"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Pellet Production - North American supply chain supporting UK energy security and sales to third parties Record year for production - 4.2Mt (2024: 4.0Mt) - 5% increase",
+   "checked": {
+    "by": "second reader, pellets_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-07-30",
+    "what": "Drax made 1.9 million tonnes in the first half of 2026, against 2.1 million a year earlier.",
+    "pages": [
+     "https://www.drax.com/financial-news/half-year-results-for-the-six-months-ended-30-june-2026/"
+    ],
+    "said": "Production of 1.9Mt (H1-25: 2.1Mt) reflects closure of Williams Lake in Canada",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-02-26",
+   "what": "Drax's pellet business earned GBP 129 million in 2025 on Drax's adjusted measure, before interest, tax, depreciation and amortization, against GBP 143 million in 2024, in a year of record output.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Drax Group plc",
+   "sources": [
+    {
+     "url": "https://www.drax.com/financial-news/full-year-results-for-the-twelve-months-ended-31-december-2025/",
+     "title": "Full year results for the twelve months ended 31 December 2025",
+     "page_age": "",
+     "passages": [
+      "£ million 2025 2024 Adj. EBITDA 947 1,064 Pellet Production 129 143 ... Record year for production - 4.2Mt (2024: 4.0Mt) - 5% increase ... Reduction in Pellet Production Adj. EBITDA"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v15",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "£ million 2025 2024 Adj. EBITDA 947 1,064 Pellet Production 129 143 ... Record year for production - 4.2Mt (2024: 4.0Mt) - 5% increase ... Reduction in Pellet Production Adj. EBITDA",
+   "checked": {
+    "by": "second reader, pellets_v15",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-07-30",
+    "what": "It earned GBP 64 million in the first half of 2026, against GBP 74 million a year earlier.",
+    "pages": [
+     "https://www.drax.com/financial-news/half-year-results-for-the-six-months-ended-30-june-2026/"
+    ],
+    "said": "Six months ended 30 June (£ million) 2026 2025 Adjusted EBITDA 279 460 Pellet Production 64 74",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v15",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-02-06",
+   "what": "The UK government agreed heads of terms with Lynemouth Power Station for a contract for difference from 2027 to 2031.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "parties": "EP Lynemouth Ltd; Department for Energy Security and Net Zero",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/government/publications/lynemouth-power-station-agreement-between-desnz-and-ep-lynemouth-ltd",
+     "title": "Lynemouth Power Station: agreement between DESNZ and EP Lynemouth Ltd",
+     "page_age": "",
+     "passages": [
+      "Government has agreed Heads of Terms with Lynemouth Power Station. Notice of the agreement of a time-limited Heads of Terms for a low-carbon dispatchable Contract for Difference (CfD) with Lynemouth Power Station from 2027 to 2031."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Government has agreed Heads of Terms with Lynemouth Power Station. Notice of the agreement of a time-limited Heads of Terms for a low-carbon dispatchable Contract for Difference (CfD) with Lynemouth Power Station from 2027 to 2031.",
+   "checked": {
+    "by": "second reader, pellets_all",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-07-08",
+    "what": "The final contract was signed on 8 July 2026.",
+    "pages": [
+     "https://www.gov.uk/government/publications/lynemouth-power-station-signature-of-low-carbon-dispatchable-contract-for-difference"
+    ],
+    "said": "On 8 July 2026, the final terms of the LCD CfD were signed by EP Lynemouth Ltd. and the Low Carbon Contracts Company",
+    "publisher": "Department for Energy Security and Net Zero",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_all",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-02-03",
+   "what": "Drax began a consultation in the UK, and told staff in North America of changes, that could cut more than 350 jobs across the group.",
+   "kind": "other",
+   "rank": 3,
+   "parties": "Drax Group plc",
+   "sources": [
+    {
+     "url": "https://www.drax.com/press_release/structuring-the-drax-group-for-growth/",
+     "title": "Structuring the Drax Group for growth",
+     "page_age": "",
+     "passages": [
+      "we are commencing a consultation process in the UK, and will be briefing colleagues in North America on changes that could result in a reduction of more than 350 roles across the Drax Group."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "we are commencing a consultation process in the UK, and will be briefing colleagues in North America on changes that could result in a reduction of more than 350 roles across the Drax Group.",
+   "checked": {
+    "by": "second reader, pellets_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-23",
+    "what": "Drax aimed at lasting savings of more than GBP 150 million a year from 2029, measured against 2024.",
+    "pages": [
+     "https://www.drax.com/wp-content/uploads/2026/11/Drax-CMD-November-2026-qai-compressed.pdf"
+    ],
+    "said": "Cost reductions delivering structural savings aligned with strategy for growth Targeting annual structural savings of >£150m pa from 2029 vs 2024 base",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-01-20",
+   "what": "Highland Pellets asked Arkansas to let its Pine Bluff mill make up to 900,000 tonnes of pellets in any twelve months.",
+   "kind": "licence or permit",
+   "rank": 1,
+   "parties": "Highland Pellets, LLC; Arkansas Division of Environmental Quality",
+   "sources": [
+    {
+     "url": "https://www.adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2341-AOP-R8-SOB.pdf",
+     "title": "Statement of basis, draft air permit 2341-AOP-R8",
+     "page_age": "",
+     "passages": [
+      "Highland Pellets, LLC 5601 Industrial Drive North Pine Bluff, Arkansas ... 1/20/2026 Modification Increased pellet throughput ... With this modification, the facility is increasing the pellets throughput at the facility to 900,000 metric tons per consecutive 12 month period."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Highland Pellets, LLC 5601 Industrial Drive North Pine Bluff, Arkansas ... 1/20/2026 Modification Increased pellet throughput ... With this modification, the facility is increasing the pellets throughput at the facility to 900,000 metric tons per consecutive 12 month period.",
+   "checked": {
+    "by": "second reader, pellets_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-10-29",
+    "what": "Arkansas approved the permit, 2341-AOP-R8, and it is active.",
+    "pages": [
+     "https://www.adeq.state.ar.us/home/pdssql/p_permit_details_air.aspx?PmtNbr=2341-AOP-R8"
+    ],
+    "said": "Details for Permit Number: 2341-AOP-R8 ... Permit Status Code: A - Active ... Facility Name: Highland Pellets, LLC ... Date Approved: 10/29/2026",
+    "publisher": "Arkansas Division of Environmental Quality",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-01-01",
+   "what": "The Netherlands began to require every plant that burns pellets with its SDE subsidy to prove them sustainable through certification schemes that meet the European Union's renewable energy directive.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "Netherlands Enterprise Agency; Ministry of Economic Affairs and Climate Policy",
+   "sources": [
+    {
+     "url": "https://english.rvo.nl/subsidies-programmes/sde/sustainability-criteria",
+     "title": "Sustainability criteria for solid biomass under the SDE subsidy",
+     "page_age": "",
+     "passages": [
+      "From 1 January 2026, all pellet installations with an SDE subsidy must prove the sustainability of the pellets they use with certification schemes that comply with the requirements of the European Renewable Energy Directive (RED). This also applies if you applied for your subsidy in 2024 or earlier."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "From 1 January 2026, all pellet installations with an SDE subsidy must prove the sustainability of the pellets they use with certification schemes that comply with the requirements of the European Renewable Energy Directive (RED). This also applies if you applied for your subsidy in 2024 or earlier.",
+   "checked": {
+    "by": "second reader, pellets_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-01-01",
+    "what": "The rule is in force; coal plants that burn biomass have not been able to apply for new subsidy since 2018.",
+    "pages": [
+     "https://english.rvo.nl/subsidies-programmes/sde/sustainability-criteria"
+    ],
+    "said": "Coal-fired power plants (≥ 100 MW) that co-fire or mainly fire biomass* * Since 2018, it has no longer been possible to apply for subsidy for this.",
+    "publisher": "Netherlands Enterprise Agency",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-01-01",
+   "what": "A step of the European Union's 2023 renewable energy directive became due from this day at the earliest: plants of 10 MW or more that started before 2021 must cut greenhouse gases by at least 80 percent once they have run for 15 years; the directive also bars direct support for burning saw logs, veneer logs, industrial grade roundwood, stumps and roots.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "European Union",
+   "sources": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2023/2413/oj/eng",
+     "title": "Directive (EU) 2023/2413",
+     "page_age": "",
+     "passages": [
+      "Member States shall not grant direct financial support for: (a) the use of saw logs, veneer logs, industrial grade roundwood, stumps and roots to produce energy ... equal to or exceeding 10 MW that started operating before 1 January 2021, at least 80 % after they have been operating for 15 years, at the earliest from 1 January 2026 and at the latest from 31 December 2029"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "Member States shall not grant direct financial support for: (a) the use of saw logs, veneer logs, industrial grade roundwood, stumps and roots to produce energy ... equal to or exceeding 10 MW that started operating before 1 January 2021, at least 80 % after they have been operating for 15 years, at the earliest from 1 January 2026 and at the latest from 31 December 2029",
+   "checked": {
+    "by": "second reader, pellets_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-01-01",
+    "what": "Member states may not grant or renew support for power from forest biomass in plants that make only electricity, outside coal regions in transition, plants that capture their carbon and the outermost regions; by 2027 the Commission is to report on whether to limit support further.",
+    "pages": [
+     "https://eur-lex.europa.eu/eli/dir/2023/2413/oj/eng"
+    ],
+    "said": "Member States shall not grant new support or renew any support for the production of electricity from forest biomass in electricity-only installations, unless such electricity meets at least one of the following conditions ... territorial just transition plan ... biomass CO2 capture and storage ... outermost region ... By 2027, the Commission shall publish a report on the impact of the Member States’ support schemes for biomass ... and shall assess the possibility for further limitations regarding support schemes for forest biomass.",
+    "publisher": "European Union, Official Journal",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2025-12-19",
+   "what": "The European Union's second amendment of its deforestation regulation, which covers wood, put off its start to 30 December 2026 for large and medium-sized companies and 30 June 2027 for small ones not already under the older timber rules, and changed the due diligence duties.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "European Union",
+   "sources": [
+    {
+     "url": "https://environment.ec.europa.eu/topics/forests/eu-deforestation-regulation-eudr_en",
+     "title": "EU Deforestation Regulation",
+     "page_age": "",
+     "passages": [
+      "The Regulation covers the seven commodities most associated with deforestation or forest degradation: cattle, cocoa, coffee, oil palm, rubber, soy, wood, and certain products made from these. ... Large and medium-sized companies, as well as micro and small companies covered by the EU Timber Regulation (EUTR): 30 December 2026. ... Date of application for micro & small enterprises (SMEs), 30 June 2027 ... 19 December 2025 Second EUDR amendment Postponement of application date and amendment of due diligence requirements"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "The Regulation covers the seven commodities most associated with deforestation or forest degradation: cattle, cocoa, coffee, oil palm, rubber, soy, wood, and certain products made from these. ... Large and medium-sized companies, as well as micro and small companies covered by the EU Timber Regulation (EUTR): 30 December 2026. ... Date of application for micro & small enterprises (SMEs), 30 June 2027 ... 19 December 2025 Second EUDR amendment Postponement of application date and amendment of due diligence requirements",
+   "checked": {
+    "by": "second reader, pellets_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "A buyer that sources only from low-risk countries is spared the risk assessment and the risk mitigation, but must still gather the information and give the place where the wood was grown; one due diligence statement can cover many shipments over up to a year.",
+    "pages": [
+     "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation/understand-due-diligence_en"
+    ],
+    "said": "Operators sourcing relevant products from countries classified as low-risk, do not need to continue to steps 2) risk assessment and 3) risk mitigation. These lighter obligations for sourcing only from low-risk countries is known as simplified due diligence (Article 13). ... A single due diligence statement (DDS) can cover multiple physical batches or shipments of relevant products. For example, where a product is placed on the EU market successively over a period of up to one year. ... There is no exception for sourcing from land in countries classified as low-risk, the place of production must always be provided.",
+    "publisher": "European Commission",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_v3",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2025-12",
+   "what": "Drax closed two of its seven US pellet plants by the end of 2025, small satellite plants whose volumes it moved into larger mills in the region.",
+   "kind": "failure, fire or closure",
+   "rank": 2,
+   "parties": "Drax Group plc",
+   "sources": [
+    {
+     "url": "https://www.drax.com/wp-content/uploads/2026/03/Drax_AR25_Interactive.pdf",
+     "title": "Annual report and accounts 2025",
+     "page_age": "",
+     "passages": [
+      "we closed two small satellite plants in the US, with ... volumes consolidated into larger plants in the region. ... Drax operated seven wood pellet production facilities across ... the US South in 2025, with two of these facilities closing by the ... end of the year."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "we closed two small satellite plants in the US, with ... volumes consolidated into larger plants in the region. ... Drax operated seven wood pellet production facilities across ... the US South in 2025, with two of these facilities closing by the ... end of the year.",
+   "checked": {
+    "by": "second reader, pellets_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2025-12",
+    "what": "The two plants are closed.",
+    "pages": [
+     "https://www.drax.com/wp-content/uploads/2026/03/Drax_AR25_Interactive.pdf"
+    ],
+    "said": "we closed two small satellite plants in the US",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2025-12",
+   "what": "UK customs counted 7,230,934,669 kilograms of wood pellets from the United States in 2025, about 7 million tonnes, worth GBP 1,322,268,444.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "HM Revenue and Customs",
+   "sources": [
+    {
+     "url": "https://api.uktradeinfo.com/OTS?$apply=filter(CommodityId%20eq%2044013100%20and%20FlowTypeId%20eq%203%20and%20CountryId%20eq%20400%20and%20MonthId%20ge%20202501%20and%20MonthId%20le%20202512)/groupby((CountryId),aggregate(NetMass%20with%20sum%20as%20NetMass,Value%20with%20sum%20as%20Value))",
+     "title": "UK overseas trade statistics: imports of wood pellets (code 44013100) from the United States (country 400), January to December 2025",
+     "page_age": "",
+     "passages": [
+      "\"CountryId\": 400, \"Value\": 1322268444 ... \"NetMass\": 7230934669"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "\"CountryId\": 400, \"Value\": 1322268444 ... \"NetMass\": 7230934669",
+   "checked": {
+    "by": "second reader, pellets_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2025-12",
+    "what": "The count covers the whole of 2025.",
+    "pages": [
+     "https://api.uktradeinfo.com/OTS?$apply=filter(CommodityId%20eq%2044013100%20and%20FlowTypeId%20eq%203%20and%20CountryId%20eq%20400%20and%20MonthId%20ge%20202501%20and%20MonthId%20le%20202512)/groupby((CountryId),aggregate(NetMass%20with%20sum%20as%20NetMass,Value%20with%20sum%20as%20Value))"
+    ],
+    "said": "\"CountryId\": 400, \"Value\": 1322268444 ... \"NetMass\": 7230934669",
+    "publisher": "HM Revenue and Customs (UK Trade Info)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2025-11-28",
+   "what": "Sumitomo and three partners said their 112 MW Sendai Port station in Japan, which burns only biomass, had begun commercial operation in November 2025. Sumitomo owns 45 percent and buys the fuel: pellets, chips and other wood from certified forests.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "Sumitomo Corporation; Tokyo Gas; Hokuriku Electric Power; Sumitomo Corporation Tohoku",
+   "sources": [
+    {
+     "url": "https://www.tokyo-gas.co.jp/news/press/20251128-01.html",
+     "title": "Sendai Port Biomass Power Plant begins commercial operation (in Japanese)",
+     "page_age": "",
+     "passages": [
+      "2025年11月28日 ... 2025年11月から商業運転を開始しました。 ... 発電出力112MW ... 森林認証（注1）取得済みの木質バイオマス（ペレットおよびチップ等）を採用しています。燃料の調達は住友商事が担い ... 住友商事：45％"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "2025年11月28日 ... 2025年11月から商業運転を開始しました。 ... 発電出力112MW ... 森林認証（注1）取得済みの木質バイオマス（ペレットおよびチップ等）を採用しています。燃料の調達は住友商事が担い ... 住友商事：45％",
+   "checked": {
+    "by": "second reader, pellets_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2025-11-28",
+    "what": "The station is in commercial operation.",
+    "pages": [
+     "https://www.tokyo-gas.co.jp/news/press/20251128-01.html"
+    ],
+    "said": "仙台港バイオマスパワー発電所（以下「本発電所」）は、2025年11月から商業運転を開始しました。",
+    "publisher": "Tokyo Gas, with Sumitomo Corporation",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2025-11-16",
+   "what": "EPH agreed to give TotalEnergies half of a new company holding its power plants in Western Europe, for a 4.1 percent stake in TotalEnergies. The terms put the whole company's enterprise value at EUR 10.6 billion. Its plants include a 0.4 GW biomass station in the United Kingdom with a contract for difference.",
+   "kind": "acquisition or merger",
+   "rank": 1,
+   "parties": "EPH; TotalEnergies; TTEP, owner of the Lynemouth station",
+   "sources": [
+    {
+     "url": "https://www.epholding.cz/en/press-releases/totalenergies-and-eph-establish-a-joint-venture-to-operate-and-develop-flexible-power-generation-assets-in-selected-european-countries",
+     "title": "TotalEnergies and EPH establish a joint venture",
+     "page_age": "",
+     "passages": [
+      "Under the agreement signed on 16 November 2025, EPH will contribute a 50% stake in the newly created JV to TotalEnergies. In exchange, EPH will receive a 4.1% equity stake in TotalEnergies SE, implying a JV enterprise value (EV) of €10.6 billion. ... EPH will contribute to the future JV its existing flexible power generation assets ... as well as a 0.4 GW biomass plant backed by a Contract for Difference"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v15",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Under the agreement signed on 16 November 2025, EPH will contribute a 50% stake in the newly created JV to TotalEnergies. In exchange, EPH will receive a 4.1% equity stake in TotalEnergies SE, implying a JV enterprise value (EV) of €10.6 billion. ... EPH will contribute to the future JV its existing flexible power generation assets ... as well as a 0.4 GW biomass plant backed by a Contract for Difference",
+   "checked": {
+    "by": "second reader, pellets_v15",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-04-29",
+    "what": "The deal took effect on 29 April 2026, and EPH was issued about 4.2 percent of TotalEnergies' share capital.",
+    "pages": [
+     "https://www.epholding.cz/en/press-releases/ttep-is-created-by-eph-and-totalenergies-a-leading-flexible-power-generation-company-in-europe"
+    ],
+    "said": "The transaction becomes effective on April 29, 2026. Following the approval by the TotalEnergies SE Board of Directors, EPH has been issued approximately 95.4 million shares, representing approximately 4.2% of TotalEnergies' share capital.",
+    "publisher": "EPH",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v15",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2025-11",
+   "what": "Drax signed a contract for difference with the UK government that supports about 6 TWh a year of biomass power at Drax Power Station from April 2027 to March 2031, about 30 percent of baseload output, at a strike price of GBP 109.90 per MWh in 2012 money; Drax may sell more output on the market, and may ask to supply up to 500 MW to a data centre.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "Drax Group plc; UK government; Low Carbon Contracts Company",
+   "sources": [
+    {
+     "url": "https://www.drax.com/financial-news/trading-update-strong-performance-and-options-to-invest/",
+     "title": "Trading Update - Strong performance and options to invest, 11 December 2025",
+     "page_age": "",
+     "passages": [
+      "In November 2025, Drax signed a CfD agreement with the UK Government to provide c.6TWh of biomass generation pa between April 2027 and March 2031 - equivalent to c.30% of baseload output - with a strike price of £109.90/MWh (2012 real). In addition to the option to produce additional merchant generation above the cap and for system support and ancillary services, the agreement includes a mechanism for Drax to request up to 500MW to power a data centre during this period."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "In November 2025, Drax signed a CfD agreement with the UK Government to provide c.6TWh of biomass generation pa between April 2027 and March 2031 - equivalent to c.30% of baseload output - with a strike price of £109.90/MWh (2012 real). In addition to the option to produce additional merchant generation above the cap and for system support and ancillary services, the agreement includes a mechanism for Drax to request up to 500MW to power a data centre during this period.",
+   "checked": {
+    "by": "second reader, pellets_v2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-23",
+    "what": "Drax put the strike price for the contract's first year, April 2027 to March 2028, at about GBP 163 per MWh.",
+    "pages": [
+     "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/"
+    ],
+    "said": "Low-carbon dispatchable CfD strike price, c.£163/MWh (Apr-27 to Mar-28).",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_v2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2025-10",
+   "what": "Mississippi's environmental regulator approved a changed construction permit and a first Title V air permit for Drax's Amite pellet mill at Gloster, reversing a decision of April 2025. A two-day public hearing came first.",
+   "kind": "licence or permit",
+   "rank": 2,
+   "parties": "Drax Group plc; Mississippi Department of Environmental Quality",
+   "sources": [
+    {
+     "url": "https://www.drax.com/wp-content/uploads/2026/03/Drax_AR25_Interactive.pdf",
+     "title": "Annual report and accounts 2025",
+     "page_age": "",
+     "passages": [
+      "In October 2025, the Amite facility in Gloster, Mississippi ... received unanimous approval from Mississippi Department of ... Environmental Quality for both a modified construction permit ... and an initial Title V operating permit. This reversed an earlier ... decision from April 2025. The approval followed a two-day ... public hearing"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "In October 2025, the Amite facility in Gloster, Mississippi ... received unanimous approval from Mississippi Department of ... Environmental Quality for both a modified construction permit ... and an initial Title V operating permit. This reversed an earlier ... decision from April 2025. The approval followed a two-day ... public hearing",
+   "checked": {
+    "by": "second reader, pellets_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-03",
+    "what": "Drax expected the permits to be formally issued in the first half of 2026.",
+    "pages": [
+     "https://www.drax.com/wp-content/uploads/2026/03/Drax_AR25_Interactive.pdf"
+    ],
+    "said": "Although the final administrative steps ... are still underway, we anticipate that the permits will be formally ... issued in the first half of 2026.",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2025-09",
+   "what": "Enviva's Epes, Alabama plant began production; Enviva calls it the highest-capacity wood pellet plant in the world.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "Enviva, LLC",
+   "sources": [
+    {
+     "url": "https://www.envivabiomass.com/facility/epes-al/",
+     "title": "Epes, AL",
+     "page_age": "",
+     "passages": [
+      "The Epes plant began production in September 2025 and employs over 100 full-time employees. It is the world’s highest production-capacity wood pellet plant."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_all",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "The Epes plant began production in September 2025 and employs over 100 full-time employees. It is the world’s highest production-capacity wood pellet plant.",
+   "checked": {
+    "by": "second reader, pellets_all",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2025-09",
+    "what": "The plant is on Enviva's list of plants that operate.",
+    "pages": [
+     "https://www.envivabiomass.com/our-process/locations/plants/"
+    ],
+    "said": "Our manufacturing facilities operate 24/7 across the U.S. Southeast ... Epes, AL",
+    "publisher": "Enviva, LLC",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, pellets_all",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2025-07-10",
+   "what": "The UK's subsidy adviser, citing the government's own assessment, put the pellets that Drax needs at about 3.3 million tonnes for some 6 TWh of power, the most its contract from 2027 supports in a year.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Subsidy Advice Unit; Drax Group plc",
+   "sources": [
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/68c1461feeb238b20672a912/Final_report.pdf",
+     "title": "Subsidy Advice Unit, final report on the proposed subsidy to Drax",
+     "page_age": "",
+     "passages": [
+      "The Assessment sets out that Drax operating at a maximum load factor of 27%, would generate approximately 6TWh, requiring about 3.3 million tonnes of pellets imported primarily from the US, Canada, and Baltic states."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The Assessment sets out that Drax operating at a maximum load factor of 27%, would generate approximately 6TWh, requiring about 3.3 million tonnes of pellets imported primarily from the US, Canada, and Baltic states.",
+   "checked": {
+    "by": "second reader, pellets_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-23",
+    "what": "Drax said its position includes about 2 TWh of power sold on the market in summer 2027, above the level that the contract specifies.",
+    "pages": [
+     "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/"
+    ],
+    "said": "This includes c.2TWh of merchant biomass generation in summer 2027, which reflects additional volume above the level specified in the new low-carbon dispatchable CfD agreement.",
+    "publisher": "Drax Group plc",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2025-03-03",
+   "what": "Highland Pellets asked Arkansas to renew the air permit of its Pine Bluff mill. The permit limited output to 685,000 tonnes of pellets a year, on a mix of 80 percent softwood and 20 percent hardwood.",
+   "kind": "licence or permit",
+   "rank": 2,
+   "parties": "Highland Pellets, LLC; Arkansas Division of Environmental Quality",
+   "sources": [
+    {
+     "url": "https://www.adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2341-AOP-R7-SOB.pdf",
+     "title": "Statement of basis, air permit 2341-AOP-R7",
+     "page_age": "",
+     "passages": [
+      "Highland Pellets, LLC 5601 Industrial Drive North Pine Bluff, Arkansas ... 3/3/2025 Renewal ... 685,000 MTPY ... based on 80%/20% ... softwood/hardwood mix"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v16",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Highland Pellets, LLC 5601 Industrial Drive North Pine Bluff, Arkansas ... 3/3/2025 Renewal ... 685,000 MTPY ... based on 80%/20% ... softwood/hardwood mix",
+   "checked": {
+    "by": "second reader, pellets_v16",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10-29",
+    "what": "Arkansas raised the limit in its final permit of 29 October 2026: 900,000 tonnes of pellets in any twelve months.",
+    "pages": [
+     "https://www.adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2341-AOP-R8.pdf"
+    ],
+    "said": "shall not exceed a production limit of 900,000 metric tons of pellets at the facility per consecutive 12-month period",
+    "publisher": "Arkansas Division of Environmental Quality",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v16",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2024-12-06",
+   "what": "Enviva left bankruptcy owned by its creditors, with a new secured credit facility of USD 1.05 billion and USD 250 million of new equity, having removed about USD 1 billion of debt.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Enviva, LLC; ad hoc group of creditors",
+   "sources": [
+    {
+     "url": "https://www.davispolk.com/experience/enviva-emerges-chapter-11",
+     "title": "Enviva emerges from chapter 11",
+     "page_age": "",
+     "passages": [
+      "a $250 million new-money equity financing. ... providing a new $1.05 billion secured credit facility to support the restructuring. ... As a result of the plan, creditors will own substantially all of reorganized Enviva's equity of reorganization, and Enviva eliminated approximately $1 billion of debt from its balance sheet."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v15",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "a $250 million new-money equity financing. ... providing a new $1.05 billion secured credit facility to support the restructuring. ... As a result of the plan, creditors will own substantially all of reorganized Enviva's equity of reorganization, and Enviva eliminated approximately $1 billion of debt from its balance sheet.",
+   "checked": {
+    "by": "second reader, pellets_v15",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2024-12-06",
+    "what": "Enviva sold 35,834,243 new shares in a rights offering when the plan took effect on 6 December 2024, and issued 34,987,287 more in place of repaying part of its bankruptcy loan. A fund of American Industrial Partners paid USD 7.06 a share for 13,070,810 of those sold, and its group reported 43.0 percent of the company.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1592057/000110465924128584/tm2430857d1_sc13d.htm"
+    ],
+    "said": "PERCENT OF CLASS REPRESENTED BY AMOUNT IN ROW (11) 43.0%(1) ... pursuant to the Rights Offering, the Issuer issued an aggregate of 35,834,243 shares of New Common Stock ... On the Effective Date, Lightship III purchased an aggregate of 13,070,810 shares of New Common Stock pursuant to its Funding Commitments at a purchase price of $7.06 per share for an aggregate total cash consideration of $92.3 million. ... On the Effective Date, in accordance with the Plan, the Issuer issued 34,987,287 shares of New Common Stock (the \"DIP Tranche A Conversion\")",
+    "publisher": "American Industrial Partners, Schedule 13D, SEC",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v15",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2024-10-04",
+   "what": "Enviva told its creditors that it was bound to supply MGT's Tees station in England with about 1 million tonnes of pellets a year to the end of 2034, a contract it called highly profitable to the extent MGT performs, and that the two meant to amend its volume and pricing. In March 2024 it had lent MGT about USD 20 million: about USD 13 million in cash, with which MGT paid off its debt for earlier pellets, and a shipment of pellets worth about USD 10 million.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "Enviva Inc.; MGT Teesside Ltd",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/0001592057/000110465924106183/tm2424871d1_ex99-2.htm",
+     "title": "Disclosure statement for the joint chapter 11 plan of Enviva Inc.",
+     "page_age": "",
+     "passages": [
+      "the MGT Agreement continues until the end of December 31, 2034 ... approximately 1 million metric tons of wood pellets each year ... to the extent MGT performs, highly profitable supply contract. ... On March 7, 2024 ... approximately $20 million working capital loan ... Enviva provided MGT with (a) approximately $13 million in cash, which MGT used to pay off the remainder of its accounts receivable balance with EWH; and (b) a shipment of wood pellets from Enviva’s inventory-not EWH’s-the price of which would otherwise equal approximately $10 million. ... EWH and MGT intend to amend the MGT Agreement on terms mutually acceptable to EWH and MGT, including to incorporate certain contemplated provisions regarding volume, pricing"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v15",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "the MGT Agreement continues until the end of December 31, 2034 ... approximately 1 million metric tons of wood pellets each year ... to the extent MGT performs, highly profitable supply contract. ... On March 7, 2024 ... approximately $20 million working capital loan ... Enviva provided MGT with (a) approximately $13 million in cash, which MGT used to pay off the remainder of its accounts receivable balance with EWH; and (b) a shipment of wood pellets from Enviva’s inventory-not EWH’s-the price of which would otherwise equal approximately $10 million. ... EWH and MGT intend to amend the MGT Agreement on terms mutually acceptable to EWH and MGT, including to incorporate certain contemplated provisions regarding volume, pricing",
+   "checked": {
+    "by": "second reader, pellets_v15",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "The Tees station still names Enviva as its long-term supplier of biomass.",
+    "pages": [
+     "https://teesrep.co.uk/our-responsibilities/"
+    ],
+    "said": "Our biomass is provided by our long-term supplier, Enviva.",
+    "publisher": "MGT Teesside Ltd",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v15",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2024-10-03",
+   "what": "Enviva reported a gross loss of USD 35.55 on each tonne of pellets it sold in 2023, after a gain of USD 11.58 in 2022, on 5,327 thousand tonnes sold, with its long-term contracts priced at roughly USD 200 to 220 a tonne.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Enviva Inc.",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1592057/000159205724000036/eva-20231231.htm",
+     "title": "Annual report for 2023, Form 10-K",
+     "page_age": "",
+     "passages": [
+      "the current long-term contracted pricing of roughly $200 to $220 per MT across Enviva’s weighed average portfolio ... Metric tons sold 5,327 4,654 673 Gross margin per metric ton $ (35.55) $ 11.58"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "the current long-term contracted pricing of roughly $200 to $220 per MT across Enviva’s weighed average portfolio ... Metric tons sold 5,327 4,654 673 Gross margin per metric ton $ (35.55) $ 11.58",
+   "checked": {
+    "by": "second reader, pellets_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2024-10-04",
+    "what": "By the time it filed for bankruptcy in March 2024, about 25 percent of its proposals to customers had become firm agreements on higher long-term prices.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/0001592057/000110465924106183/tm2424871d1_ex99-2.htm"
+    ],
+    "said": "as of the Petition Date, approximately 25% of such proposals and counterproposals have materialized into firm commitments to long-term price increases across a large portion of the Company’s portfolio.",
+    "publisher": "Enviva Inc., disclosure statement, SEC",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2023-03-01",
+   "what": "Enviva expected substantially all its revenue in 2023 from six customers: Drax, Lynemouth Power, MGT, Orsted, Sumitomo and Mitsubishi.",
+   "kind": "other",
+   "rank": 2,
+   "parties": "Enviva; Drax; Lynemouth Power; MGT; Orsted; Sumitomo; Mitsubishi",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1592057/000159205723000004/eva-20221231.htm",
+     "title": "Annual report for 2022, Form 10-K",
+     "page_age": "",
+     "passages": [
+      "We expect to derive substantially all our revenues from six customers in 2023, four of which are located in Europe. ... Our contracts with Drax, Lynemouth Power, MGT, Ørsted, Sumitomo, and Mitsubishi, four of which are located in Europe, represent substantially all of our expected product sales volumes in 2023"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "We expect to derive substantially all our revenues from six customers in 2023, four of which are located in Europe. ... Our contracts with Drax, Lynemouth Power, MGT, Ørsted, Sumitomo, and Mitsubishi, four of which are located in Europe, represent substantially all of our expected product sales volumes in 2023",
+   "checked": {
+    "by": "second reader, pellets_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2024-10-03",
+    "what": "For 2024 Enviva expected most of its revenue from four customers, three in Europe and one in Japan.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1592057/000159205724000036/eva-20231231.htm"
+    ],
+    "said": "We expect to derive the majority of our revenues from four customers in 2024, three of which are located in Europe. ... Our contracts with four customers, three of which are located in Europe and one of which is located in Japan",
+    "publisher": "Enviva Inc. (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2023-03-01",
+   "what": "Enviva had about USD 23.5 billion of pellet sales under contract, firm and contingent, on 1 January 2023, with an average of 13.7 years left to run.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Enviva",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1592057/000159205723000004/eva-20221231.htm",
+     "title": "Annual report for 2022, Form 10-K",
+     "page_age": "",
+     "passages": [
+      "As of January 1, 2023, we had approximately $23.5 billion of product sales backlog for firm and contingent contracted product sales to our long-term off-take customers and our long-term contracts have a total weighted-average remaining term of 13.7 years"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "As of January 1, 2023, we had approximately $23.5 billion of product sales backlog for firm and contingent contracted product sales to our long-term off-take customers and our long-term contracts have a total weighted-average remaining term of 13.7 years",
+   "checked": {
+    "by": "second reader, pellets_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2024-10-04",
+    "what": "For August 2024 Enviva put its contracted sales at about USD 12 billion, with an average of about 12 years left.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/0001592057/000110465924106183/tm2424871d1_ex99-2.htm"
+    ],
+    "said": "As of August 2024, the total weighted-average remaining term of the Company's long-term take-or-pay offtake contracts was approximately 12 years, with a total contracted revenue backlog of approximately $12 billion.",
+    "publisher": "Enviva Inc., disclosure statement (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2019-03-04",
+   "what": "Enviva listed its long-term contracts at the end of 2018. Drax had three: 1,000,000 tonnes a year to 2022, 500,000 from 2015 to 2025 and 650,000 from 2022 to 2026. Lynemouth had 800,000 a year from 2023 to 2027, Orsted 420,000 from 2016 to 2026, and Mitsubishi 180,000 from 2022 to 2037. Sumitomo had agreed with Enviva's sponsor on 250,000 a year for 15 years from 2021.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "Enviva Partners; Drax; Lynemouth Power; Orsted; Mitsubishi Corporation; Sumitomo Corporation",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1592057/000159205719000003/eva-20181231x10k.htm",
+     "title": "Annual report for 2018, Form 10-K",
+     "page_age": "",
+     "passages": [
+      "The following table provides an overview of our off-take contracts ... Customer Market Commencement Year Ending Year MTPY Enviva Partners, LP Drax Power Limited Europe 2013 2022 1,000,000 2015 2025 500,000 2022 2026 650,000 Ørsted Bioenergy & Thermal Power A/S Europe 2016 2026 420,000 ... Lynemouth Power Limited Europe 2017 2019 800,000 2020 2022 1,000,000 2023 2027 800,000 ... Mitsubishi Corporation Japan 2022 2037 180,000 ... A 15-year, 250,000 MTPY contact with Sumitomo Corporation commencing in 2021"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v15",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The following table provides an overview of our off-take contracts ... Customer Market Commencement Year Ending Year MTPY Enviva Partners, LP Drax Power Limited Europe 2013 2022 1,000,000 2015 2025 500,000 2022 2026 650,000 Ørsted Bioenergy & Thermal Power A/S Europe 2016 2026 420,000 ... Lynemouth Power Limited Europe 2017 2019 800,000 2020 2022 1,000,000 2023 2027 800,000 ... Mitsubishi Corporation Japan 2022 2037 180,000 ... A 15-year, 250,000 MTPY contact with Sumitomo Corporation commencing in 2021",
+   "checked": {
+    "by": "second reader, pellets_v15",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2024-10-04",
+    "what": "In its bankruptcy Enviva renegotiated its contracts with customers in the United Kingdom, the European Union and Japan. The court authorized it to keep or to reject certain of them. One order let it reject what it calls the Sumitomo (Kaita) Contract.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/0001592057/000110465924106183/tm2424871d1_ex99-2.htm"
+    ],
+    "said": "the Debtors have worked with their advisors to evaluate and renegotiate the terms of the Debtors' existing, long-term take-or-pay offtake contracts with customers in the United Kingdom, the European Union, and Japan ... the Court has authorized the assumption and/or rejection of certain of the Debtors' Contracts ... Order (I) Authorizing the Debtors to Reject the Sumitomo (Kaita) Contract",
+    "publisher": "Enviva Inc., disclosure statement (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v15",
+     "day": "2026-12-22"
+    }
+   }
+  }
+ ],
+ "leads": [],
+ "left_out": [
+  {
+   "date": "2026-03-04",
+   "what": "The UK National Contact Point for the Guidelines for Multinational Enterprises of the Organisation for Economic Co-operation and Development added to its page on a group of NGOs' complaint about Drax Group PLC a procedural review that upheld breaches in its handling and recommended the complaint be remitted for reconsideration.",
+   "reason": "no primary page among www.gov.uk",
+   "pages": [
+    "https://www.gov.uk/government/publications/group-of-ngos-complaint-to-the-uk-ncp-about-drax-group-plc/procedural-review-of-group-of-ngos-complaint-to-the-uk-ncp-about-drax-group-plc",
+    "https://www.gov.uk/government/publications/group-of-ngos-complaint-to-the-uk-ncp-about-drax-group-plc"
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/pellets_try2.md"
+  },
+  {
+   "date": "2026-07-09",
+   "what": "Lynemouth Power Station: signature of low-carbon dispatchable Contract for Difference (LCD CfD) - summary (Department for Energy Security and Net Zero): requires all Lynemouth biomass sustainably sourced and caps its subsidised load factor at 27%.",
+   "reason": "no primary page among www.gov.uk",
+   "pages": [
+    "https://www.gov.uk/government/publications/lynemouth-power-station-signature-of-low-carbon-dispatchable-contract-for-difference/lynemouth-power-station-signature-of-low-carbon-dispatchable-contract-for-difference-lcd-cfd-summary"
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/pellets_try2.md"
+  },
+  {
+   "date": "2025-12-19",
+   "what": "Second EUDR amendment (European Union): postponed the deforestation rules' start and changed due diligence for sellers of wood and other commodities.",
+   "reason": "no primary page among environment.ec.europa.eu",
+   "pages": [
+    "https://environment.ec.europa.eu/topics/forests/deforestation/regulation-deforestation-free-products_en"
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/pellets_try2.md"
+  }
+ ],
+ "passes": [],
+ "gaps": [
+  "missing or stale (a reader's lead): The twelve months hold only Drax events (pellets_try2 a)",
+  "missing or stale (a reader's lead): Ofgem's December 2026 audit of Drax is missing (pellets_try2 a)",
+  "missing or stale (a reader's lead): Drax's Canadian review and closure are missing (pellets_try2 a)",
+  "missing or stale (a reader's lead): Drax calling biomass a smaller part of the group is left out (pellets_try2 a)",
+  "missing or stale (a reader's lead): Lynemouth's contract is missing from the twelve months (pellets_try2 a)",
+  "missing or stale (a reader's lead): Enviva's Epes plant opening is missing from its row (pellets_try2 a)",
+  "missing or stale (a reader's lead): The EUDR start is missing from the twelve months (pellets_try2 a)",
+  "missing or stale (a reader's lead): EU's EUDR simplification review is missing (pellets_try2 a)",
+  "missing or stale (a reader's lead): Export price chart is four months old, and its title reverses on EIA's newest month (pellets_try2 a)",
+  "missing or stale (a reader's lead): Plant count title, down slightly, fails on the latest month (pellets_try2 a)",
+  "missing or stale (a reader's lead): Drax's segment change is missing though in source S114 (pellets_try2 b)",
+  "missing or stale (a reader's lead): Drax's paused Longview project is barely told (pellets_try2 b)",
+  "missing or stale (a reader's lead): EU's EUDR simplification review is missing (pellets_try2 b)",
+  "missing or stale (a reader's lead): Export price is stale; EIA's September 2026 figure reverses the title (pellets_try2 b)",
+  "missing or stale (a reader's lead): EUDR risk rests on an outdated Enviva filing (pellets_try2 b)",
+  "missing or stale (a reader's lead): Enviva's 2023 output and customers stand in for 2026 (pellets_try2 b)"
+ ],
+ "by_hand": []
+}

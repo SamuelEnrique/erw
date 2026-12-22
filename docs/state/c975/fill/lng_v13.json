@@ -1,0 +1,570 @@
+{
+ "key": "lng",
+ "niche": "US LNG export terminals",
+ "geography": "United States",
+ "by": "mender, lng_v13",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Glenfarne",
+   "round": {
+    "date": "2026-07-13",
+    "kind": "investment in its Texas LNG project, not in the group itself, announced subject to closing conditions; whether equity or debt is not said",
+    "amount": "USD 500 million",
+    "investors": "Funds and accounts managed by HPS Investment Partners, part of BlackRock, as lead investors",
+    "url": "https://www.texaslng.com/companynews/news-and-announcements.html",
+    "publisher": "Texas LNG Brownsville LLC (Glenfarne releases)",
+    "said": "Glenfarne Group, LLC (“Glenfarne”) today announced a $500 million investment with lead investors being investment funds and accounts managed by global investment firm, HPS Investment Partners, a part of BlackRock. The investment, which is subject to usual and customary conditions, will support the continued development and early construction works of Texas LNG"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Glenfarne Alaska LNG, LLC",
+   "round": {
+    "date": "2026-01-20",
+    "kind": "equity for the development of Alaska LNG, put into Glenfarne Alaska Partners LLC",
+    "amount": "USD 50 million",
+    "investors": "Danaos Corporation",
+    "url": "https://www.prnewswire.com/news-releases/danaos-corporation-announces-strategic-partnership-with-glenfarne-group-to-advance-the-alaska-lng-project-302665871.html",
+    "publisher": "Danaos Corporation (PR Newswire)",
+    "said": "Danaos Corporation will make a $50 million development capital equity investment in Glenfarne Alaska Partners LLC while it will also be the preferred tonnage provider to construct and operate at least six LNG carriers to deliver LNG to global customers for Glenfarne Alaska LNG, LLC, majority owner and developer of the Alaska LNG Project."
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "TotalEnergies SE",
+   "role": {
+    "value": "Holds 16.7% of NextDecade, the developer of Rio Grande LNG in Texas. A share purchase agreed on 17 December 2026, not yet closed, is to raise that to about 22.8%, and TotalEnergies is to take 25% of the plant's planned sixth train.",
+    "as_of": "2026-12-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/1612720/000110465926139104/xslSCHEDULE_13D_X02/primary_doc.xml",
+    "publisher": "TotalEnergies SE (Schedule 13D filed with the SEC)",
+    "said": "Percent of class represented by amount in Row (11) 16.7 % ... Train 6 at the Issuer's Rio Grande LNG Facility ... GLNG NA will have a 25% equity interest in Train 6 JVCo ... GLNG NA beneficially owning, immediately after giving effect to such purchase, approximately 22.8% of the Issuer's outstanding shares of Common Stock and voting power ... is subject to the satisfaction or waiver of certain closing conditions"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Sempra Infrastructure Partners, LP",
+   "role": {
+    "value": "Holds 50.2% of Cameron LNG in Louisiana, 50.1% of Phase 2 of Port Arthur LNG in Texas, and 40% of the company that has 70% of Port Arthur's Phase 1. KKR has controlled it, with 65% of the votes, since 12 November 2026.",
+    "as_of": "2026-11-20",
+    "url": "https://www.energy.gov/sites/default/files/2026-11/Sempra%20Statement%20of%20Change%20in%20Control%20%2811.20.2026%29.pdf",
+    "publisher": "Sempra Infrastructure (filing with the US Department of Energy)",
+    "said": "The Transaction occurred on November 12, 2026. ... KKR Pinnacle owns and controls 65% of voting interests in SI Partners ... Sempra LNG Holdings II, LLC (“Sempra LNG Holdings”) (50.2% interest) ... 70% owned by Sempra Energy PALNG Holdings, LLC, which in turn is 60% owned by KKR Denali HoldCo LLC, which is wholly controlled by KKR-managed vehicles, and 40% owned by Sempra LNG Holding, LP, which in turn is wholly owned by Sempra Global Holdings, LP, which in turn is wholly owned by SI Partners ... 50.1% of the shares of Phase II JVCo are held by Port Arthur Liquefaction Holdings Phase II, LLC"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Cameron LNG, LLC",
+   "role": {
+    "value": "Runs the Cameron LNG export terminal in Louisiana: three liquefaction trains with a combined nameplate capacity of 13.9 million tonnes a year. All of it is sold for 20 years to affiliates of TotalEnergies, Mitsubishi and Mitsui, who pay for the use of the plant.",
+    "as_of": "2026-02-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000010/sre-20251231.htm",
+    "publisher": "Sempra (Form 10-K)",
+    "said": "The three liquefaction trains have a combined nameplate capacity of 13.9 Mtpa of LNG with an export capacity of 12 Mtpa of LNG, or approximately 1.7 Bcf of natural gas per day. The Cameron LNG Phase 1 facility has 20-year liquefaction and regasification tolling capacity agreements in place with affiliates of TotalEnergies SE, Mitsubishi Corporation and Mitsui & Co., Ltd., which collectively subscribe for the full nameplate capacity"
+   },
+   "owner": {
+    "value": "Sempra Infrastructure Partners (50.2%), and TotalEnergies, Mitsui & Co. and Japan LNG Investment through a company each (16.6% each)",
+    "url": "https://www.energy.gov/sites/default/files/2026-11/Sempra%20Statement%20of%20Change%20in%20Control%20%2811.20.2026%29.pdf",
+    "said": "Cameron LNG, LLC is wholly owned by Cameron LNG Holdings LLC (“Cameron LNG Holdings”). Cameron LNG Holdings, in turn, is directly owned by Sempra LNG Holdings II, LLC (“Sempra LNG Holdings”) (50.2% interest); and by Global LNG North America Corp.;6 Mitsui & Co. Cameron LNG Investment LLC;7 and Japan LNG Investment, LLC8(each of which holds a 16.6% interest). As is relevant here, Sempra LNG Holdings is wholly owned by Sempra LNG Holdings I, LLC, which in turn is wholly owned by Sempra LNG Holding, LP, which in turn is wholly owned by Sempra Global Holdings, LP, which in turn is wholly owned by SI Partners",
+    "publisher": "Sempra Infrastructure (filing with the US Department of Energy)",
+    "as": "owner"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Port Arthur LNG, LLC",
+   "role": {
+    "value": "Builds Phase 1 of Port Arthur LNG in Texas: two trains with a nameplate capacity of about 13 million tonnes a year. About 10.5 million is sold: 5 to ConocoPhillips, 2.25 to RWE, 1.4 to INEOS, 1 to Orlen and 0.875 to ENGIE, for 15 or 20 years.",
+    "as_of": "2026-02-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000010/sre-20251231.htm",
+    "publisher": "Sempra (Form 10-K)",
+    "said": "two liquefaction trains ... a nameplate capacity of approximately 13 Mtpa and an initial offtake capacity of approximately 10.5 Mtpa. The PA LNG Phase 1 project has definitive SPAs for LNG offtake with: ▪an affiliate of ConocoPhillips for a 20-year term for 5 Mtpa of LNG ... ▪RWE Supply & Trading GmbH, a subsidiary of RWE AG, for a 15-year term for 2.25 Mtpa of LNG ▪INEOS Energy Trading Limited, a subsidiary of INEOS Limited, for a 20-year term for approximately 1.4 Mtpa of LNG ▪Polski Koncern Naftowy Orlen S.A. for a 20-year term for approximately 1 Mtpa of LNG ▪ENGIE S.A. for a 15-year term for approximately 0.875 Mtpa of LNG"
+   },
+   "owner": {
+    "value": "KKR-managed vehicles and Sempra Infrastructure Partners through a shared company (70%, which they split 60% and 40%), and ConocoPhillips (30%)",
+    "url": "https://www.energy.gov/sites/default/files/2026-11/Sempra%20Statement%20of%20Change%20in%20Control%20%2811.20.2026%29.pdf",
+    "said": "Port Arthur LNG, LLC is wholly owned by Port Arthur Liquefaction Holdings, LLC, which in turn is 30% owned by ConocoPhillips Port Arthur LNG LLC, a wholly owned indirect subsidiary of ConocoPhillips Company, and 70% owned by Sempra Energy PALNG Holdings, LLC, which in turn is 60% owned by KKR Denali HoldCo LLC, which is wholly controlled by KKR-managed vehicles, and 40% owned by Sempra LNG Holding, LP, which in turn is wholly owned by Sempra Global Holdings, LP, which in turn is wholly owned by SI Partners",
+    "publisher": "Sempra Infrastructure (filing with the US Department of Energy)",
+    "as": "owner"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Port Arthur LNG Phase II, LLC",
+   "owner": {
+    "value": "Sempra Infrastructure Partners (50.1%), a company controlled 50.1% by Blackstone and 49.9% by KKR-managed vehicles, Apollo and Goldman Sachs Asset Management (40.0%), and Blackstone Private Credit Fund (9.9%)",
+    "url": "https://www.energy.gov/sites/default/files/2026-11/Sempra%20Statement%20of%20Change%20in%20Control%20%2811.20.2026%29.pdf",
+    "said": "which in turn is 40.0% owned by BX Frontier Member I LLC, which in turn is wholly owned by BX Frontier Member I Holdings LLC, which is 50.1% indirectly controlled by Blackstone Inc. and is 49.9% controlled by KKR-managed vehicles, Apollo Global Management, Inc., and Goldman Sachs Asset Management. Additionally, 9.9% of the shares of Phase II JVCo are held by BX Frontier Member II LLC, which in turn is wholly owned by Blackstone Private Credit Fund, which is indirectly controlled by Blackstone Inc. In addition, 50.1% of the shares of Phase II JVCo are held by Port Arthur Liquefaction Holdings Phase II, LLC ... which in turn is wholly owned by Sempra Global Holdings, LP, which in turn is wholly owned by SI Partners",
+    "publisher": "Sempra Infrastructure (filing with the US Department of Energy)",
+    "as": "owner"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Delfin Midstream Inc.",
+   "status": {
+    "value": "Private",
+    "url": "https://www.energy.gov/sites/default/files/2026-07/Delfin%20DOE%20filing%20re.%20FLNG%201%20JV%20ownership%20%28070126%20Final%29_Structure%20Chart.pdf",
+    "publisher": "Delfin LNG LLC (filing with the US Department of Energy)",
+    "said": "Delfin LNG has been, and remains, a wholly-owned subsidiary of Delfin Midstream, Inc. (“DMI”). The ownership of DMI was detailed in a notice submitted to DOE/FE pursuant to the CIC Procedures on July 10, 2018.8 Since that time, there have been no changes in the ownership of Delfin LNG or DMI that constituted a change of control ... MOL through its subsidiary Pegasus Investment, US, LLC (“Pegasus”) acquired a 3.18% ownership interest in DMI."
+   },
+   "owner": {
+    "value": "Two funds, Talisman Global Alternative Master and Talisman Global Capital Master, which have controlled and largely owned it since July 2018",
+    "as": "owner",
+    "url": "https://www.energy.gov/sites/default/files/2024-03/Delfin%20DOE%20Extension%20request%20%28030124%20FINAL%29.pdf",
+    "publisher": "Delfin LNG LLC (letter of 1 March 2024 to the US Department of Energy)",
+    "said": "In July 2018, Delfin filed with DOE/FECM a notice of change in control explaining changes in ownership of the company resulting in it being controlled and largely owned by two funds, Talisman Global Alternative Master, L.P. and Talisman Global Capital Master, L.P."
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Samsung Heavy Industries",
+   "role": {
+    "value": "South Korean shipbuilder that builds Delfin's first floating LNG export vessel, a contract of about USD 2.9 billion disclosed on 2 June 2026. It was negotiating contracts with Delfin for the second and third.",
+    "as_of": "2026-06-10",
+    "url": "https://www.samsungshi.com/En/Notice_news_view.aspx?no=149",
+    "publisher": "Samsung Heavy Industries",
+    "said": "officially marked the launch of the construction of Delfin FLNG Unit 1, an approximately USD 2.9 billion (KRW 4.3 trillion) project disclosed by Samsung Heavy Industries on June 2. ... SHI is currently engaged in contract negotiations with Delfin for Units 2 and 3"
+   },
+   "owner": {
+    "value": "Samsung Electronics (15.2% of the shares)",
+    "as": "investors",
+    "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_3Q_Interim_Report.pdf",
+    "publisher": "Samsung Electronics (interim report, third quarter of 2026)",
+    "said": "Details of listed equity securities of financial assets at fair value as of September 30, 2026 and December 31, 2025 are as follows ... Samsung Heavy Industries Co., Ltd. 134,027,281 15.2"
+   },
+   "not_found": {
+    "status": "a listed company: Samsung Electronics' report for the third quarter of 2026 counts it among its listed holdings. A page that can be read with its ticker was not found: the investor files on samsungshi.com cannot be read, its share page is empty, and global.krx.co.kr answers 403",
+    "round": "a listed company, so no round applies; see status"
+   }
+  },
+  {
+   "name": "Baker Hughes Company",
+   "role": {
+    "value": "Makes the compressor trains of LNG plants, a market in which the European Commission found it dominant in July 2026. With Chart Industries, the maker of liquefaction equipment whose purchase the Commission then approved on conditions, it would offer all the key components of a liquefaction plant.",
+    "as_of": "2026-07-10",
+    "url": "https://ec.europa.eu/commission/presscorner/api/documents?reference=IP/26/1573&language=en",
+    "publisher": "European Commission",
+    "said": "The approval is conditional upon full compliance with the commitments offered by Baker Hughes and Chart. ... Both companies are active in the global supply of equipment and technology for the liquefaction of natural gas. ... Together, Baker Hughes and Chart would offer all of the key components needed to set up and operate an LNG liquefaction plant. ... the Commission's investigation found that Baker Hughes holds a dominant position in the market for LNG compressor trains"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "MidOcean Energy",
+   "role": {
+    "value": "LNG company formed and managed by EIG, an energy investor. It agreed in July 2026 that it can take up to 50% of Delfin's second floating LNG vessel off Louisiana, with the matching share of its LNG, if that vessel gets a final investment decision.",
+    "as_of": "2026-10-01",
+    "url": "https://www.energy.gov/sites/default/files/2026-10/Delfin%20October%201%202026%20DOE%20Progress%20Report%20%28final%29.pdf",
+    "publisher": "Delfin LNG LLC (report to the US Department of Energy)",
+    "said": "On July 15, 2026, DMI and MidOcean Energy (\"MidOcean\"), an LNG company formed and managed by EIG, announced their agreement pursuant to which MidOcean can acquire up to a 50% equity interest in Delfin’s second FLNGV and receive a corresponding share of its LNG production, subject to a positive FID and the satisfaction of customary conditions precedent."
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  }
+ ],
+ "plants": [
+  {
+   "plant": "Cameron LNG terminal",
+   "owner": "Cameron LNG: Sempra Infrastructure Partners (50.2%), and TotalEnergies, Mitsui & Co. and Japan LNG Investment through a company each (16.6% each)",
+   "url": "https://www.energy.gov/sites/default/files/2026-11/Sempra%20Statement%20of%20Change%20in%20Control%20%2811.20.2026%29.pdf",
+   "said": "Cameron LNG, LLC is wholly owned by Cameron LNG Holdings LLC (“Cameron LNG Holdings”). Cameron LNG Holdings, in turn, is directly owned by Sempra LNG Holdings II, LLC (“Sempra LNG Holdings”) (50.2% interest); and by Global LNG North America Corp.;6 Mitsui & Co. Cameron LNG Investment LLC;7 and Japan LNG Investment, LLC8(each of which holds a 16.6% interest). As is relevant here, Sempra LNG Holdings is wholly owned by Sempra LNG Holdings I, LLC, which in turn is wholly owned by Sempra LNG Holding, LP, which in turn is wholly owned by Sempra Global Holdings, LP, which in turn is wholly owned by SI Partners",
+   "publisher": "Sempra Infrastructure (filing with the US Department of Energy)",
+   "counted": "chain 975"
+  },
+  {
+   "plant": "Port Arthur LNG Phase 1",
+   "owner": "KKR-managed vehicles and Sempra Infrastructure Partners through a shared company (70%, which they split 60% and 40%), and ConocoPhillips (30%)",
+   "url": "https://www.energy.gov/sites/default/files/2026-11/Sempra%20Statement%20of%20Change%20in%20Control%20%2811.20.2026%29.pdf",
+   "said": "Port Arthur LNG, LLC is wholly owned by Port Arthur Liquefaction Holdings, LLC, which in turn is 30% owned by ConocoPhillips Port Arthur LNG LLC, a wholly owned indirect subsidiary of ConocoPhillips Company, and 70% owned by Sempra Energy PALNG Holdings, LLC, which in turn is 60% owned by KKR Denali HoldCo LLC, which is wholly controlled by KKR-managed vehicles, and 40% owned by Sempra LNG Holding, LP, which in turn is wholly owned by Sempra Global Holdings, LP, which in turn is wholly owned by SI Partners",
+   "publisher": "Sempra Infrastructure (filing with the US Department of Energy)",
+   "counted": "chain 975"
+  },
+  {
+   "plant": "Port Arthur LNG Phase 2",
+   "owner": "Sempra Infrastructure Partners (50.1%), a company controlled 50.1% by Blackstone and 49.9% by KKR-managed vehicles, Apollo and Goldman Sachs Asset Management (40.0%), and Blackstone Private Credit Fund (9.9%)",
+   "url": "https://www.energy.gov/sites/default/files/2026-11/Sempra%20Statement%20of%20Change%20in%20Control%20%2811.20.2026%29.pdf",
+   "said": "which in turn is 40.0% owned by BX Frontier Member I LLC, which in turn is wholly owned by BX Frontier Member I Holdings LLC, which is 50.1% indirectly controlled by Blackstone Inc. and is 49.9% controlled by KKR-managed vehicles, Apollo Global Management, Inc., and Goldman Sachs Asset Management. Additionally, 9.9% of the shares of Phase II JVCo are held by BX Frontier Member II LLC, which in turn is wholly owned by Blackstone Private Credit Fund, which is indirectly controlled by Blackstone Inc. In addition, 50.1% of the shares of Phase II JVCo are held by Port Arthur Liquefaction Holdings Phase II, LLC ... which in turn is wholly owned by Sempra Global Holdings, LP, which in turn is wholly owned by SI Partners",
+   "publisher": "Sempra Infrastructure (filing with the US Department of Energy)",
+   "counted": "chain 975"
+  },
+  {
+   "plant": "Rio Grande LNG terminal",
+   "owner": "Trains 1 to 3, by the share of the economic interest agreed in July 2023: Global Infrastructure Partners (at least 46.1%), NextDecade (up to 20.8%), TotalEnergies (16.67%), Devonshire, an affiliate of GIC (at least 9.9%), and MIC, a subsidiary of Mubadala (at least 6.6%)",
+   "url": "https://www.energy.gov/sites/default/files/2023-08/15-190-LNG_RGLNG%20Statement%20and%20Notice%20of%20Change%20in%20Control%2008.08.2023.pdf",
+   "said": "ownership of RGIH (which indirectly owns 100% of RGLNG) will be as follows: • NextDecade LNG (up to 20.8% economic interest);11 • GIP (a minimum of 46.1% economic interest);12 • Devonshire (a minimum of 9.9% economic interest);13 • TotalEnergies (16.67% economic interest);14 and • MIC (a minimum of 6.6% economic interest). ... Devonshire is an affiliate of GIC ... MIC, which will indirectly own a minimum of 6.6% of RGIH, is an indirect wholly owned subsidiary of Mubadala Investment Company PJSC",
+   "publisher": "NextDecade (filing with the US Department of Energy)",
+   "counted": "chain 975"
+  },
+  {
+   "plant": "Rio Grande LNG Train 4",
+   "owner": "A vehicle managed by Global Infrastructure Partners (50%), NextDecade (40%) and TotalEnergies (10%)",
+   "url": "https://www.energy.gov/sites/default/files/2026-01/Rio%20Grande%20LNG%202026%20CIC%20Response%20Letter%20-%20FINAL.pdf",
+   "said": "GIP V Velocity Aggregator T4, L.P. (GIP V Velocity T4), a limited partnership managed by a controlled affiliate of Global Infrastructure Management, LLC, and Global LNG North America Corp., a subsidiary of TotalEnergies SE, acquired 50% and 10% membership interests, respectively, in Rio Grande LNG Train 4 Intermediate Holdings, LLC (RGIH 4) which, in turn, indirectly owns 100% of RGLNG4.16 RGLNG4 states that, following consummation of Transaction I, NextDecade LNG remains the owner of a 40% membership interest in RGIH 4",
+   "publisher": "US Department of Energy",
+   "counted": "chain 975"
+  },
+  {
+   "plant": "Rio Grande LNG Train 5",
+   "owner": "A vehicle managed by Global Infrastructure Partners (50%) and NextDecade (50%)",
+   "url": "https://www.energy.gov/sites/default/files/2026-01/Rio%20Grande%20LNG%202026%20CIC%20Response%20Letter%20-%20FINAL.pdf",
+   "said": "GIP V Velocity Aggregator T5, L.P. (GIP V Velocity T5), a limited partnership managed by a controlled affiliate of Global Infrastructure Management, LLC, acquired a 50% membership interest in Rio Grande LNG Train 5 Intermediate Holdings, LLC (RGIH 5), which, in turn, indirectly owns 100% of RGLNG5.27 RGLNG5 further states that NextDecade LNG remains the owner of a 50% membership interest in RGIH 5",
+   "publisher": "US Department of Energy",
+   "counted": "chain 975"
+  }
+ ],
+ "events": [
+  {
+   "gap": "NextDecade and TotalEnergies signed a framework for 18 milli",
+   "date": "2026-12-17",
+   "what": "NextDecade and TotalEnergies signed a framework for 18 million tonnes a year of new LNG capacity at Brownsville, Texas: the sixth train of Rio Grande LNG, and RG2, a new two-train project of 12 million beside it. TotalEnergies would own 25% of each and help NextDecade raise its share of the equity. It is to buy about USD 121 million of NextDecade's stock, which would lift its holding to about 22.8%. It also signed for about 1.5 million tonnes a year for 20 years, 1.25 million of it priced on Henry Hub gas plus a fixed fee, and is to buy 3 million more from RG2.",
+   "kind": "acquisition or merger",
+   "parties": "TotalEnergies; NextDecade Corporation",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000066/a20261217pressrelease.htm",
+   "title": "NextDecade release on its agreements with TotalEnergies, 17 December 2026",
+   "said": "RG2, a two-train, 12 million tonnes per annum (MTPA) development project ... a joint venture for Train 6, in which TotalEnergies would become a 25% equity partner, to enter into a joint venture for RG2, in which TotalEnergies would become a 25% equity partner, and that TotalEnergies will support NextDecade in securing its equity financing ... signed a 20-year LNG sale and purchase agreement (SPA) on a free-on-board basis for approximately 1.5 MTPA, including 1.25 MTPA at a price indexed to Henry Hub plus a fixed fee ... agreed to enter into a 3 MTPA SPA for RG2 ... TotalEnergies will purchase approximately $121 million of NextDecade common stock, raising its interest in NextDecade to approximately 22.8%. ... development of 18 MTPA of new competitive capacities",
+   "publisher": "NextDecade Corporation (release filed with the SEC)",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-18",
+    "what": "TotalEnergies still held 16.7% of NextDecade the day after. The new shares, at USD 5.70 each, await antitrust clearance, and the final investment decision on the sixth train still needs permits, a construction contract and financing.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1612720/000110465926139104/xslSCHEDULE_13D_X02/primary_doc.xml",
+    "said": "Percent of class represented by amount in Row (11) 16.7 % ... taking a final investment decision on the Train 6 Project is subject to obtaining necessary permits and approvals, executing an EPC contract in respect of the Train 6 Project, obtaining sufficient commercial support, obtaining adequate financing for the Train 6 Project ... GLNG NA will purchase the 2026 SPA Shares at a purchase price of $5.70 per share. ... is subject to the satisfaction or waiver of certain closing conditions, including expiration or termination of the applicable waiting period under the Hart-Scott-Rodino Antitrust Improvements Act of 1976",
+    "publisher": "TotalEnergies SE (Schedule 13D filed with the SEC)"
+   },
+   "replaces": {
+    "date": "2026-12-17",
+    "what": "NextDecade and TotalEnergies signed a framework for 18 million tonnes a year of new LNG capacity at Brownsville, Texas: the sixth train of Rio Grande LNG, and RG2, a new two-train project of 12 million beside it. TotalEnergies would own 25% of each and help NextDecade raise its share of the equity. It buys about USD 121 million of NextDecade's stock, which lifts its stake to about 22.8%. It also signed for about 1.5 million tonnes a year for 20 years, 1.25 million of it priced on Henry Hub gas plus a fixed fee, and is to buy 3 million more from RG2."
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-14",
+   "what": "QatarEnergy will deliver a third less LNG in 2027 than its contract with Petronet LNG of India provides, because its plants are damaged. Petronet reported it to the stock exchanges and said that the force majeure QatarEnergy declared in March goes on, with the Strait of Hormuz still blocked.",
+   "kind": "other",
+   "parties": "QatarEnergy; Petronet LNG Limited",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.petronetlng.in/documents/d/pertonetlng/dec2026forcemajeuresi",
+   "title": "Petronet LNG, update on force majeure, 14 December 2026",
+   "said": "issuance of Force Majeure notice by its LNG Supplier QatarEnergy ... Due to continuing hostilities in the region and blockage of Strait of Hormuz, the Force Majeure situation is persisting. It is further informed that QatarEnergy has issued Annual Delivery Program for Contract year 2027 by applying 1/3rd cut on Annual Contract Quantity due to damage to their production facilities.",
+   "publisher": "Petronet LNG Limited (notice to the Indian stock exchanges)",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-14",
+    "what": "No end date is given. Petronet has asked QatarEnergy for the full contracted volumes once ships can pass the Strait of Hormuz normally again.",
+    "url": "https://www.petronetlng.in/documents/d/pertonetlng/dec2026forcemajeuresi",
+    "said": "Petronet has taken-up with QatarEnergy for restoration of full contracted volumes under the Agreement, when the passage through Strait of Hormuz normalizes. ... The material impact of these ongoing events cannot be estimated at this point of time.",
+    "publisher": "Petronet LNG Limited (notice to the Indian stock exchanges)"
+   }
+  },
+  {
+   "gap": "EIA forecast US LNG exports of 19.2 billion cubic feet a day",
+   "date": "2026-12-08",
+   "what": "EIA forecast US LNG exports of 17.7 billion cubic feet a day in 2026 and 19.2 in 2027, against 15.1 in 2025, with three new Gulf Coast plants starting in 2027. It put Henry Hub gas at USD 2.91 per million British thermal units in 2027, against USD 3.42 in 2026.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration; NextDecade; Venture Global; Sempra",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/outlooks/steo/archives/dec26.pdf",
+   "title": "Short-Term Energy Outlook, December 2026",
+   "said": "Natural gas price at Henry Hub (dollars per million British thermal units) $3.53 $3.42 $2.91 U.S. liquefied natural gas gross exports (billion cubic feet per day) 15.1 17.7 19.2 ... forecast U.S. liquefied natural gas (LNG) exports total 19.2 Bcf/d in 2027, up 4.1 Bcf/d (27%) from 2025. Three new Gulf Coast terminals are expected to start in 2027.",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "still open",
+    "date": "2026-12",
+    "what": "First LNG is expected at Rio Grande in the second quarter of 2027, at CP2 around July and at Port Arthur near the end of the year.",
+    "url": "https://www.eia.gov/outlooks/steo/archives/dec26.pdf",
+    "said": "NextDecade expects its first train at Rio Grande LNG to begin producing LNG in the second quarter of 2027. Venture Global expects first production at CP2 LNG around July 2027. Sempra expects the first train at Port Arthur LNG in Texas to begin producing near the end of next year.",
+    "publisher": "US Energy Information Administration"
+   },
+   "replaces": {
+    "date": "2026-12-08",
+    "what": "EIA forecast US LNG exports of 19.2 billion cubic feet a day in 2027, 27% above 2025, with Henry Hub gas at USD 2.91 per million British thermal units against USD 3.42 in 2026, and three new Gulf Coast terminals starting in 2027."
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-30",
+   "what": "Cheniere counts on a margin of USD 2.50 to 3.00 per million British thermal units for the LNG it has not yet sold, and says that this is the level at which long-term contracts are being signed now.",
+   "kind": "record or published count",
+   "parties": "Cheniere Energy, Inc.",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526482241/d149491dex992.htm",
+   "title": "Cheniere presentation on the Sabine Pass expansion, 30 November 2026",
+   "said": "CMI open capacity sales at marketing margin of $2.50 - $3.00 / MMBtu, indicative of current contracting levels on a long-term ... basis before lifting margin",
+   "publisher": "Cheniere Energy, Inc. (presentation filed with the SEC)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-30",
+    "what": "The margin is an assumption behind the company's long-run earnings, set beside a Henry Hub gas price of USD 3.50 to 4.00.",
+    "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526482241/d149491dex992.htm",
+    "said": "Henry Hub range of ... $3.50 - $4.00 / MMBtu, and CMI open capacity sales at marketing margin of $2.50 - $3.00 / MMBtu",
+    "publisher": "Cheniere Energy, Inc. (presentation filed with the SEC)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-19",
+   "what": "The European Parliament and the Council provisionally agreed to put off by 2 years some duties of the EU methane regulation for importers of natural gas, crude oil and coal.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "European Parliament; Council of the European Union; European Commission",
+   "law": true,
+   "rank": 2,
+   "url": "https://energy.ec.europa.eu/topics/carbon-management-and-fossil-fuels/methane-emissions_en",
+   "title": "Methane emissions, European Commission",
+   "said": "On 19 November 2026, the European Parliament and the Council reached a provisional agreement on the amendment of the regulation, postponing by 2 years the application of certain requirements for natural gas, crude oil and coal importers and EU operators.",
+   "publisher": "European Commission",
+   "state": {
+    "is": "still open",
+    "date": "2026-12",
+    "what": "Parliament and Council must still adopt the change formally before it is published and takes effect.",
+    "url": "https://energy.ec.europa.eu/topics/carbon-management-and-fossil-fuels/methane-emissions_en",
+    "said": "The co-legislators need to formally adopt the agreement before it is published in the EU’s Official Journal and enter into force.",
+    "publisher": "European Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-30",
+   "what": "Cheniere had sold about 95% of the LNG that its Sabine Pass and Corpus Christi plants are expected to make through the mid-2030s, under long-term contracts with about 15 years left to run on average. Contracts of less than 10 years are not counted.",
+   "kind": "record or published count",
+   "parties": "Cheniere Energy, Inc.; Sabine Pass Liquefaction, LLC; Corpus Christi Liquefaction, LLC",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000038/lng-20260930.htm",
+   "title": "Cheniere Energy report for the third quarter of 2026",
+   "said": "with approximately 15 years of weighted average remaining life as of September 30, 2026, we have contracted approximately 95% of the total anticipated production from the SPL Project and the CCL Project (collectively, the “Liquefaction Projects”) through the mid-2030s, excluding volumes from contracts with terms less than 10 years",
+   "publisher": "Cheniere Energy, Inc. (Form 10-Q)",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-30",
+    "what": "When it decided the first phase of the Sabine Pass expansion, Cheniere said that creditworthy buyers had signed for more than 95% of that phase's capacity.",
+    "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526482241/d149491dex992.htm",
+    "said": "SPL Phase 1 Fully Commercialized with Creditworthy Counterparties ... Creditworthy SPAs ... for >95% of Capacity",
+    "publisher": "Cheniere Energy, Inc. (presentation filed with the SEC)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-30",
+   "what": "NextDecade had sold about 25.3 million tonnes a year of the 30 million that the five trains being built at Rio Grande LNG are to make, to 14 buyers, for 19.5 years on average. Of that, 23.75 million is priced on Henry Hub gas and is to bring about USD 3.0 billion a year in fixed fees, before inflation.",
+   "kind": "record or published count",
+   "parties": "NextDecade Corporation; Rio Grande LNG",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000062/next-20260930.htm",
+   "title": "NextDecade report for the third quarter of 2026",
+   "said": "five liquefaction trains with a total expected LNG production capacity of 30 MTPA ... We have entered into long-term LNG SPAs with 14 creditworthy counterparties for aggregate volumes of approximately 25.3 MTPA of LNG from Trains 1 through 5 at the Rio Grande LNG Facility. The SPAs have a weighted average term of 19.5 years. ... Of the approximately 25.3 MTPA of SPAs for Trains 1 through 5, 23.75 MTPA are linked to Henry Hub and have average fixed fees, unadjusted for inflation, totaling approximately $3.0 billion expected to be paid annually.",
+   "publisher": "NextDecade Corporation (Form 10-Q)",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-17",
+    "what": "TotalEnergies signed for about 1.5 million tonnes a year for 20 years beside the framework for the planned sixth train.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000066/a20261217pressrelease.htm",
+    "said": "Concurrently with the Strategic Framework Agreement, TotalEnergies and NextDecade signed a 20-year LNG sale and purchase agreement (SPA) on a free-on-board basis for approximately 1.5 MTPA",
+    "publisher": "NextDecade Corporation (release filed with the SEC)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-30",
+   "what": "Port Arthur LNG in Texas has long-term buyers for the whole output it plans to sell at the start, by Sempra's report. A part of Phase 2 is sold to Sempra Infrastructure Partners, its majority owner, which means to sell it on.",
+   "kind": "record or published count",
+   "parties": "Sempra; Sempra Infrastructure Partners, LP; Port Arthur LNG, LLC; Port Arthur LNG Phase II, LLC",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/86521/000103220826000054/sre-20260930.htm",
+   "title": "Sempra report for the third quarter of 2026",
+   "said": "With respect to each project described below that has reached a positive FID, long-term definitive offtake agreements have been secured with third parties for the full initial offtake or generation capacity of the applicable project, other than an SPA with SI Partners for a portion of the offtake from the PA LNG Phase 2 project, which SI Partners intends to resell to third parties",
+   "publisher": "Sempra (Form 10-Q)",
+   "state": {
+    "is": "final",
+    "date": "2026-02-26",
+    "what": "Phase 2, of about 13 million tonnes a year, has contracts of 20 years with ConocoPhillips for 4 million, EQT for 2 million, JERA for 1.5 million and Sempra Infrastructure Partners for 2.5 million.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000010/sre-20251231.htm",
+    "said": "a nameplate capacity of approximately 13 Mtpa. The PA LNG Phase 2 project has definitive SPAs for LNG offtake with: ▪ConocoPhillips for a 20-year term for 4 Mtpa of LNG on a free-on-board basis ▪EQT Corporation for a 20-year term for 2 Mtpa of LNG on a free-on-board basis ▪JERA Co. Inc. for a 20-year term for 1.5 Mtpa of LNG on a free-on-board basis In addition, SI Partners has a definitive SPA with the PA LNG Phase 2 project for a 20-year term for 2.5 Mtpa of LNG",
+    "publisher": "Sempra (Form 10-K)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-10",
+   "what": "The European Commission approved Baker Hughes's purchase of Chart Industries on conditions. Baker Hughes must sell Chart's IPSMR process for liquefying gas and its small-scale process technology business to a buyer the Commission approves, and must keep its equipment working with other makers' LNG equipment. The duties run for ten years. The Commission found Baker Hughes dominant in LNG compressor trains.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "European Commission; Baker Hughes Company; Chart Industries, Inc.",
+   "law": false,
+   "rank": 1,
+   "url": "https://ec.europa.eu/commission/presscorner/api/documents?reference=IP/26/1573&language=en",
+   "title": "European Commission release IP/26/1573, 10 July 2026",
+   "said": "The approval is conditional upon full compliance with the commitments offered by Baker Hughes and Chart. ... Baker Hughes holds a dominant position in the market for LNG compressor trains ... to divest Chart's proprietary process technology ... and its small-scale process technology business to a suitable third-party purchaser to be approved by the Commission; and ... to ensure the interoperability of their equipment with third parties' LNG equipment. ... These obligations will run for a ten-year period.",
+   "publisher": "European Commission",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-30",
+    "what": "Baker Hughes closed the purchase on 16 July 2026. The business it must sell is held for sale, and the sale is expected in the first quarter of 2027.",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001701605/000170160526000035/bkr-20260930.htm",
+    "said": "On July 16, 2026, the Company acquired 100% of the equity interests of Chart ... These assets have been classified as held for sale and are included in the table below. The Company expects to complete the sale in the first quarter of 2027.",
+    "publisher": "Baker Hughes Company (Form 10-Q)"
+   }
+  },
+  {
+   "gap": "An attack on Qatar's Ras Laffan LNG plant damaged two liquef",
+   "date": "2026-03-18",
+   "what": "An attack on Qatar's Ras Laffan LNG plant damaged two liquefaction trains, 17% of Qatar's export capacity; QatarEnergy put the repairs at up to five years. The price gap between Europe and the US averaged USD 14.89 per million British thermal units in March, 83% more than in February.",
+   "kind": "failure, fire or closure",
+   "parties": "QatarEnergy; US Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/outlooks/steo/archives/apr26.pdf",
+   "title": "Short-Term Energy Outlook, April 2026",
+   "said": "averaged $14.89 per million British thermal units (MMBtu), according to data from Bloomberg, L.P. That spread was up 83% compared with February. ... An attack on the Ras Laffan LNG export facility in Qatar on March 18 damaged two liquefaction trains, representing 17% of Qatari export capacity. ... As of March 19, QatarEnergy estimates repairs on those trains to take up to five years.",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-14",
+    "what": "The damage still cuts supply: QatarEnergy's plan for 2027 gives Petronet LNG of India a third less than its contract.",
+    "url": "https://www.petronetlng.in/documents/d/pertonetlng/dec2026forcemajeuresi",
+    "said": "QatarEnergy has issued Annual Delivery Program for Contract year 2027 by applying 1/3rd cut on Annual Contract Quantity due to damage to their production facilities.",
+    "publisher": "Petronet LNG Limited (notice to the Indian stock exchanges)"
+   },
+   "replaces": {
+    "date": "2026-03-18",
+    "what": "An attack on Qatar's Ras Laffan LNG plant damaged two liquefaction trains, 17% of Qatar's export capacity; QatarEnergy put the repairs at up to five years. With LNG through the Strait of Hormuz disrupted as well, the US Energy Information Administration raised its forecast of US exports in 2027 by 0.5 to 18.6 billion cubic feet a day. The price gap between Europe and the US averaged USD 14.89 per million British thermal units in March, 83% more than in February."
+   }
+  },
+  {
+   "gap": "QatarEnergy declared force majeure on its LNG, days after th",
+   "date": "2026-03-04",
+   "what": "QatarEnergy declared force majeure on its LNG, days after the Strait of Hormuz closed. Asian buyers, who take over 80% of Qatar's gas, had to compete for spot cargoes to replace what their contracts no longer brought.",
+   "kind": "other",
+   "parties": "QatarEnergy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67604",
+   "title": "International LNG prices rise amid Strait of Hormuz closure",
+   "said": "since the February 28 closure of the Strait of Hormuz ... QatarEnergy declared force majeure on March 4, which has forced Asian buyers who import over 80% of Qatari gas to compete for spot cargoes on global markets to replace lost contract volumes.",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-14",
+    "what": "The force majeure was still in force, by a notice of its Indian buyer Petronet LNG.",
+    "url": "https://www.petronetlng.in/documents/d/pertonetlng/dec2026forcemajeuresi",
+    "said": "issuance of Force Majeure notice by its LNG Supplier QatarEnergy ... Due to continuing hostilities in the region and blockage of Strait of Hormuz, the Force Majeure situation is persisting.",
+    "publisher": "Petronet LNG Limited (notice to the Indian stock exchanges)"
+   },
+   "replaces": {
+    "date": "2026-03-04",
+    "what": "QatarEnergy declared force majeure on its LNG, days after the Strait of Hormuz closed. Asian buyers, who take over 80% of Qatar's gas, had to compete for spot cargoes to replace what their contracts no longer brought."
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03-03",
+   "what": "US developers took final investment decisions on four LNG projects in 2025, 7.2 billion cubic feet a day of nominal export capacity in all, by EIA's count: Louisiana LNG, the first phase of CP2, and the second phases of Rio Grande and Port Arthur. They are due to start between 2029 and 2031.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration; Woodside; Venture Global; NextDecade; Sempra",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67264",
+   "title": "U.S. LNG developers sign highest volume of sale and purchase contracts since 2022",
+   "said": "Developers reached FID on four LNG projects in 2025, bringing a combined 7.2 Bcf/d in nominal LNG export capacity under construction, according to our Liquefaction Capacity File. The planned in-service date of these projects ranges from 2029-31: Woodside Louisiana LNG Phase 1 (2029) CP2 Phase 1 (2029) Rio Grande Phase 2 (2030-31) Port Arthur Phase 2 (2031)",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "final",
+    "date": "2026-02-26",
+    "what": "Cheniere had also decided two smaller units in 2025, Midscale Trains 8 and 9 at Corpus Christi, on 24 June.",
+    "url": "https://www.energy.gov/sites/default/files/2026-02/ord5391.pdf",
+    "said": "Cheniere Energy announced a positive final investment decision of the Corpus Christi Midscale Trains 8 & 9 Project on June 24, 2025",
+    "publisher": "US Department of Energy (Order 5391)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-12-31",
+   "what": "Venture Global had sold the whole nameplate output of its two running plants in Louisiana. At Calcasieu Pass, 8.5 million tonnes a year go to buyers under contracts of 20 years and 1.5 million under shorter ones. At Plaquemines, 13.0 million of the first phase and 6.7 million of the second are sold for 20 years, and 0.3 million for 3 years. What the plants make above nameplate goes to its own trading arm.",
+   "kind": "record or published count",
+   "parties": "Venture Global, Inc.",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000013/vg-20251231.htm",
+   "title": "Venture Global report for 2025",
+   "said": "Contracted, post-COD SPAs-Long-term(1) 8.5 FOB 20 years Contracted, post-COD SPAs-Medium-term 1.5 FOB 3 to 5 years ... in excess of the 10.0 mtpa nameplate capacity of the facility ... Phase 1 Contracted, post-COD SPAs-Long-term(1) 13.0 FOB, DPU 20 years Contracted, post-COD SPAs-Medium-term 0.3 FOB 3 years Phase 2 Contracted, post-COD SPAs-Long-term(1) 6.7 FOB 20 years ... in excess of the 20.0 mtpa (Phase 1 - 13.3 mtpa; Phase 2 - 6.7 mtpa) nameplate capacity of the facility. ... Any LNG produced in excess of nameplate capacity is sold under the respective intercompany excess capacity SPA between VGPL and VG Commodities.",
+   "publisher": "Venture Global, Inc. (Form 10-K)",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-09",
+    "what": "At CP2, the plant it is building, new or larger contracts of 20 years added 3.0 million tonnes a year in 2026, which took the volume under contract from 26.0 to 29.0 million.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm",
+    "said": "In 2026, the CP2 Project entered into or increased contracted capacity under three 20-year post-COD SPAs for the delivery of a combined 3.0 mtpa from Phase 2, increasing total post-COD capacity contracted from 26.0 mtpa to 29.0 mtpa.",
+    "publisher": "Venture Global, Inc. (Form 10-Q)"
+   }
+  }
+ ],
+ "press_only": [
+  {
+   "what": "Four US LNG projects of about 4 Bcf a day reached a final investment decision in 2026, against seven of about 9 Bcf a day in 2025, by ClearView's count of 17 December 2026. EIA counts four of 7.2 Bcf a day in 2025; no agency's or company's count for 2026 was found.",
+   "url": "https://www.ogj.com/pipelines-transportation/lng/news/55426288/us-lng-capacity-reaching-fid-fell-by-more-than-half-in-2026"
+  },
+  {
+   "what": "Edison of Italy said that QatarEnergy had extended its force majeure to it until early May 2027.",
+   "url": "https://lngprime.com/middle-east/edison-says-qatarenergy-extends-force-majeure-until-early-may-2027/201903/"
+  },
+  {
+   "what": "Qatar's LNG was recovering in December 2026: 11 of Ras Laffan's 12 operable trains showed activity on 14 December, about two cargoes a day left against three before the war, and repairs to the two damaged trains were put at about 3 years.",
+   "url": "https://www.ogj.com/general-interest/economics-markets/news/55425289/qatar-lng-recovery-strong-european-imports-improve-gas-supply-outlook"
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.qatarenergy.qa/en/",
+   "why": "its robots file shuts Claude's reader out by name; it would hold QatarEnergy's own force majeure notices"
+  },
+  {
+   "url": "https://www.edisonmediacenter.it/",
+   "why": "its robots file cannot be read; it would hold Edison's notice of the force majeure's end date"
+  },
+  {
+   "url": "https://www.eia.gov/naturalgas/weekly/archivenew_ngwu/2026/12_17/",
+   "why": "robots.txt disallows the weekly archive; it would hold December's gas prices in Europe and Asia"
+  }
+ ]
+}

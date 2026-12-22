@@ -1,0 +1,35 @@
+{
+ "key": "biodiesel",
+ "niche": "Renewable diesel and biodiesel made in the US",
+ "geography": "United States",
+ "by": "session, from the second reader's own words",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "Two lenders arranged by CFDD gave commitment letters for XCF",
+   "date": "2026-12-10",
+   "what": "A lender committed to pay for the Paramount plant that XCF Global is buying from Air Products. The letter was given to XCF's largest stockholder, EEME Energy SPV I, which acts as a go-between, and XCF accepted it on 10 December 2026. This is money for that one purchase, not a second deal. A bridge loan of USD 12,240,000 covers the USD 10,000,000 due at closing. Up to USD 110,000,000 would follow, of which up to USD 45,250,000 is a sale and leaseback of the plant that repays USD 10,000,000 of the bridge loan and pays Air Products the rest, and USD 59,750,000 a loan to restart it.",
+   "kind": "private round or project finance",
+   "parties": "XCF Global; Paramount CFO SPV 1; CFDD Advisory Group; Air Products",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/form8-k.htm",
+   "title": "XCF Global report of December 14, 2026",
+   "said": "The Commitment Letters are issued to EEME, the Company’s largest stockholder, which acts solely as an intermediary and pass-through party ... a single advance of a $12,240,000 senior secured Bridge Loan ... to fund the $10,000,000 closing payment under the Asset Purchase and Sale Agreement with Air Products Manufacturing LLC ... up to $110,000,000 in Take Out Financing ... up to $45,250,000 in acquisition funding by an owner entity, which will acquire the Paramount Facility from the Paramount Borrower and lease it back ... with the proceeds applied to repay $10,000,000 of the Bridge Loan and pay the deferred payment amount under the Air Products Purchase Agreement ... $59,750,000 senior secured restart loan",
+   "publisher": "XCF Global",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-14",
+    "what": "The company is not a party to the commitment letters and cannot enforce them. A separate letter covers up to USD 191,000,000 for its plant at Reno.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/form8-k.htm",
+    "said": "issued by New Rise CFO SPV 1 LLC ... for an up to $191,000,000 New Rise Reno Acquisition, Lease Continuation and Reinstatement Facility ... The Company is not a party to the Commitment Letters and may not rely on or enforce them; its rights will arise only under the Mirror Agreement, which has not yet been entered into. ... Dated: December 14, 2026",
+    "publisher": "XCF Global"
+   }
+  }
+ ],
+ "not_found": [],
+ "press_only": [],
+ "permission": []
+}

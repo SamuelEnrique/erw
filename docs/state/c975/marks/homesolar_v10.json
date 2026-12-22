@@ -1,0 +1,246 @@
+{
+ "by": "second reader, homesolar v10",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "wrong",
+   "why": "The 10-Q says only that home and business solar and batteries were its primary business before the third quarter of 2025 and that it is 'continuing to develop this business': solar and battery sales were USD 19.4 million in the first nine months of 2026, up 16.9 percent, the larger part of its USD 31.8 million revenue, while its one commercial battery project under way is on hold for lack of funding and brought no revenue in the third quarter; so it did not stop selling to homes in 2025 and has not 'mainly built' battery projects since."
+  },
+  "c3.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "wrong",
+   "why": "The page is from March 2024 and speaks of retail installment contracts, and it names no local installers; EverBright's own site today (goeverbright.com and its faq) offers homeowners a lease or a power purchase agreement with nothing up front, in which EverBright owns the system, and names no installment contract or loan."
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.round": {
+   "mark": "wrong",
+   "why": "A later round exists: Base Power announced a Series D of USD 1 billion on 3 August 2026 at a USD 13 billion post-money valuation, led by Ribbit, Addition, Valor Equity Partners and JPMorganChase's Strategic Investment Group, with Lightspeed among the existing investors re-investing (nacleanenergy.com, 3 August 2026; evertiq.com, 5 August 2026); the Series C of October 2025 is not the latest."
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "wrong",
+   "why": "The megawatt figures and dates are right, but the EIA page nowhere says its figures are in ac power: it says only 'Estimated Net Summer Solar Photovoltaic Capacity', so 'in ac power' and the statement built on it are not on the page cited."
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "wrong",
+   "why": "The shares (7 percent in 2026, 28 percent by 2028) are right, but the credit is not the same one: the page says homeowners lost the 25D credit while systems owned by a third party stay eligible for the ITC through 2030, so the owning company claims another federal credit, not 'the federal credit that a homeowner who buys has lost'."
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

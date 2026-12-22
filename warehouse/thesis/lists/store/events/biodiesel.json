@@ -1,0 +1,3517 @@
+{
+ "version": 1,
+ "key": "biodiesel",
+ "niche": "Renewable diesel and biodiesel made in the US",
+ "geography": "United States",
+ "built": "2026-12-22",
+ "built_from": [
+  "primary pages, each named in its line"
+ ],
+ "events": [
+  {
+   "date": "2026-12-14",
+   "what": "US makers of biodiesel, renewable diesel and like fuels used nearly 40 billion pounds of fats and oils in the year to September 2026, of which 61 percent was vegetable oil, and made a record 5.3 billion gallons. Soybean oil gave 14.8 billion pounds, tallow 8.1 billion, corn oil 4.8 billion and canola oil 3.6 billion.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "USDA Economic Research Service",
+   "sources": [
+    {
+     "url": "https://www.ers.usda.gov/media/30505/ocs-26l.pdf?v=76541",
+     "title": "USDA Oil Crops Outlook, December 2026",
+     "page_age": "",
+     "passages": [
+      "Biomass-based diesel production in MY 2025/26 reached a record 5.3 billion gallons and utilized nearly 40 billion pounds of feedstocks ... Marketing year (October-September) ... increased to 61 percent in MY 2025/26 ... Both soybean oil and canola oil use in biofuels finished higher than last year at 14.8 billion pounds and 3.6 billion pounds, respectively. In addition, corn oil biofuel use increased to 4.8 billion pounds. The decline in animal fat usage is largely a result of lower tallow use at 8.1 billion pounds."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v15",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Biomass-based diesel production in MY 2025/26 reached a record 5.3 billion gallons and utilized nearly 40 billion pounds of feedstocks ... Marketing year (October-September) ... increased to 61 percent in MY 2025/26 ... Both soybean oil and canola oil use in biofuels finished higher than last year at 14.8 billion pounds and 3.6 billion pounds, respectively. In addition, corn oil biofuel use increased to 4.8 billion pounds. The decline in animal fat usage is largely a result of lower tallow use at 8.1 billion pounds.",
+   "checked": {
+    "by": "second reader, biodiesel_v15",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-14",
+    "what": "USDA forecasts that biofuels will take 17.8 billion pounds of soybean oil in the year to September 2027, at an average price of 68 cents a pound.",
+    "pages": [
+     "https://www.ers.usda.gov/media/30505/ocs-26l.pdf?v=76541"
+    ],
+    "said": "The forecast for soybean oil use in biofuel production for MY 2026/27 is unchanged this month at 17.8 billion pounds ... The MY 2026/27 average price for soybean oil is unchanged at 68 cents per pound.",
+    "publisher": "USDA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v15",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "what": "California's Low Carbon Fuel Standard credits changed hands at an average of USD 90.93 a tonne in the week of 7 to 13 December 2026.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "California Air Resources Board",
+   "sources": [
+    {
+     "url": "https://ww2.arb.ca.gov/resources/documents/weekly-lcfs-credit-transfer-activity-reports",
+     "title": "Weekly LCFS Credit Transfer Activity Reports",
+     "page_age": "",
+     "passages": [
+      "LCFS Weekly Snapshot December 7, 2026 - December 13, 2026 ... Average Price3 ($/MT) $90.93"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v15",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "LCFS Weekly Snapshot December 7, 2026 - December 13, 2026 ... Average Price3 ($/MT) $90.93",
+   "checked": {
+    "by": "second reader, biodiesel_v15",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10-22",
+    "what": "The credit averaged USD 80.60 a tonne in the third quarter of 2026, against USD 53.36 a year before, and USD 71.43 in the first nine months, against USD 57.30.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1035002/000162828026066795/a9302026exh9901earningsrel.htm"
+    ],
+    "said": "Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 ... California Low-Carbon Fuel Standard carbon credit (dollars per metric ton) 80.60 53.36 71.43 57.30",
+    "publisher": "Valero Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v15",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "what": "Two lenders arranged by CFDD gave commitment letters for XCF Global's plants: New Rise CFO SPV 1 for up to USD 191,000,000 at Reno, and Paramount CFO SPV 1 for up to USD 110,000,000 at Paramount and a bridge loan of USD 12,240,000 to buy it.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "XCF Global; EEME Energy; New Rise CFO SPV 1; Paramount CFO SPV 1; CFDD Advisory Group",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/form8-k.htm",
+     "title": "XCF Global report of December 14, 2026",
+     "page_age": "",
+     "passages": [
+      "each dated December 10, 2026 and amending and restating commitment letters entered into on December 7, 2026 ... issued by Paramount CFO SPV 1 LLC ... with CFDD as arranger, for a $12,240,000 bridge loan (the “Bridge Loan”) for the acquisition of the renewable fuels facility at 14700 Downey Avenue, Paramount, California (the “Paramount Facility”), and an up to $110,000,000 take-out sale-leaseback and restart facility ... issued by New Rise CFO SPV 1 LLC (the “New Rise Lender”), with CFDD Advisory Group Inc. (“CFDD”) as arranger, for an up to $191,000,000 New Rise Reno Acquisition, Lease Continuation and Reinstatement Facility"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v2",
+      "day": "2026-12-22"
+     }
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/ex99-1.htm",
+     "title": "XCF Global release of December 14, 2026",
+     "page_age": "",
+     "passages": [
+      "today announced that two commitment letters addressed to EEME Energy SPV I LLC, XCF’s largest shareholder, outline up to $301 million in proposed financing"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "each dated December 10, 2026 and amending and restating commitment letters entered into on December 7, 2026 ... issued by Paramount CFO SPV 1 LLC ... with CFDD as arranger, for a $12,240,000 bridge loan (the “Bridge Loan”) for the acquisition of the renewable fuels facility at 14700 Downey Avenue, Paramount, California (the “Paramount Facility”), and an up to $110,000,000 take-out sale-leaseback and restart facility ... issued by New Rise CFO SPV 1 LLC (the “New Rise Lender”), with CFDD Advisory Group Inc. (“CFDD”) as arranger, for an up to $191,000,000 New Rise Reno Acquisition, Lease Continuation and Reinstatement Facility",
+   "checked": {
+    "by": "second reader, biodiesel_v2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-14",
+    "what": "The company is not a party to the commitment letters and cannot enforce them. A separate letter covers up to USD 191,000,000 for its plant at Reno.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/form8-k.htm"
+    ],
+    "said": "issued by New Rise CFO SPV 1 LLC ... for an up to $191,000,000 New Rise Reno Acquisition, Lease Continuation and Reinstatement Facility ... The Company is not a party to the Commitment Letters and may not rely on or enforce them; its rights will arise only under the Mirror Agreement, which has not yet been entered into. ... Dated: December 14, 2026",
+    "publisher": "XCF Global",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v16",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "what": "AGP said it will spend USD 48 million to add 20 million gallons a year of biodiesel capacity in Iowa and Missouri.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "Ag Processing (AGP)",
+   "sources": [
+    {
+     "url": "https://www.agp.com/press_release/agp-to-expand-and-modernize-biodiesel-facilities-amid-strong-renewable-fuels-demand/",
+     "title": "AGP to Expand and Modernize Biodiesel Facilities Amid Strong Renewable Fuels Demand",
+     "page_age": "",
+     "passages": [
+      "today announced a $48 million investment to expand biodiesel production and modernize its facilities in Algona, Iowa, and St. Joseph, Missouri. The projects will add a combined 20 million gallons of annual biodiesel production capacity"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "today announced a $48 million investment to expand biodiesel production and modernize its facilities in Algona, Iowa, and St. Joseph, Missouri. The projects will add a combined 20 million gallons of annual biodiesel production capacity",
+   "checked": {
+    "by": "second reader, biodiesel 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-07",
+    "what": "AGP expects the new capacity in early 2028.",
+    "pages": [
+     "https://www.agp.com/press_release/agp-to-expand-and-modernize-biodiesel-facilities-amid-strong-renewable-fuels-demand/"
+    ],
+    "said": "AGP expects the additional capacity to come online in early 2028.",
+    "publisher": "AGP",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-12",
+   "what": "EIA expects US plants to make 0.22 million barrels a day of renewable diesel in 2026 and 0.27 million in 2027, after 0.19 million in 2025. For biodiesel it expects 0.10 million and 0.11 million, after 0.08 million.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "EIA",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/outlooks/steo/tables/pdf/4dtab.pdf",
+     "title": "EIA Short-Term Energy Outlook, December 2026, Table 4d",
+     "page_age": "",
+     "passages": [
+      "Short-Term Energy Outlook - December 2026 ... Biodiesel production ........................................................................ 0.07 0.08 0.08 0.07 0.08 0.10 0.11 0.11 0.10 0.11 0.12 0.11 0.08 0.10 0.11 Renewable diesel production .......................................................... 0.17 0.20 0.20 0.20 0.18 0.24 0.23 0.25 0.26 0.27 0.27 0.27 0.19 0.22 0.27"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Short-Term Energy Outlook - December 2026 ... Biodiesel production ........................................................................ 0.07 0.08 0.08 0.07 0.08 0.10 0.11 0.11 0.10 0.11 0.12 0.11 0.08 0.10 0.11 Renewable diesel production .......................................................... 0.17 0.20 0.20 0.20 0.18 0.24 0.23 0.25 0.26 0.27 0.27 0.27 0.19 0.22 0.27",
+   "checked": {
+    "by": "second reader, biodiesel_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12",
+    "what": "This is the forecast of December 2026. EIA renews it every month.",
+    "pages": [
+     "https://www.eia.gov/outlooks/steo/tables/pdf/4dtab.pdf"
+    ],
+    "said": "U.S. Energy Information Administration | Short-Term Energy Outlook - December 2026",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "what": "US plants could make 5,033 million gallons a year of renewable diesel and other biofuels and 1,895 million of biodiesel in September 2026.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "EIA; USDA",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/dnav/pet/pet_pnp_capbio_dcu_nus_m.htm",
+     "title": "EIA Biofuels Operable Production Capacity",
+     "page_age": "",
+     "passages": [
+      "Biofuels Operable Production Capacity (Million Gallons per Year) ... Biodiesel 1,955 1,955 1,955 1,955 1,890 1,895 ... Renewable Diesel and Other Biofuels 4,969 4,969 4,969 4,972 4,972 5,033 ... Release Date: 11/30/2026"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Biofuels Operable Production Capacity (Million Gallons per Year) ... Biodiesel 1,955 1,955 1,955 1,955 1,890 1,895 ... Renewable Diesel and Other Biofuels 4,969 4,969 4,969 4,972 4,972 5,033 ... Release Date: 11/30/2026",
+   "checked": {
+    "by": "second reader, biodiesel_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-14",
+    "what": "The industry used about three quarters of its capacity in the year to September 2026: by USDA's figures it made 5.3 billion gallons and could have made around 7 billion.",
+    "pages": [
+     "https://www.ers.usda.gov/media/30505/ocs-26l.pdf?v=76541"
+    ],
+    "said": "Biomass-based diesel production in MY 2025/26 reached a record 5.3 billion gallons ... greater utilization of both biodiesel and renewable diesel capacity, which remained nearly the same as MY 2024/25 at around 7 billion gallons annually.",
+    "publisher": "USDA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "what": "Biodiesel imports returned in the summer of 2026: 191 thousand barrels in June, 199 thousand in July, 198 thousand in August and 131 thousand in September, after 40 thousand in May and 6 thousand in March. Germany sent 190 thousand of June's barrels; Spain, Belgium, France and South Korea sent cargoes later.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "EIA",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/dnav/pet/PET_MOVE_IMPCUS_A2_NUS_EPOORDB_im0_mbbl_m.htm",
+     "title": "EIA, U.S. Imports by Country of Origin, Biodiesel",
+     "page_age": "",
+     "passages": [
+      "Mar-26 May-26 Jun-26 Jul-26 Aug-26 Sep-26 View History All Countries 6 40 191 199 198 131 ... Belgium 50 ... France 37 ... Germany 40 190 160 54 47 ... Korea, South 36 ... Spain 92 42 ... Release Date: 11/30/2026"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Mar-26 May-26 Jun-26 Jul-26 Aug-26 Sep-26 View History All Countries 6 40 191 199 198 131 ... Belgium 50 ... France 37 ... Germany 40 190 160 54 47 ... Korea, South 36 ... Spain 92 42 ... Release Date: 11/30/2026",
+   "checked": {
+    "by": "second reader, biodiesel_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-30",
+    "what": "The months from June to September brought in more than four fifths of what the whole of 2025 did, 821 thousand barrels, but far less than the 10,231 thousand of 2024.",
+    "pages": [
+     "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=M_EPOORDB_IM0_NUS-Z00_MBBL&f=A"
+    ],
+    "said": "U.S. Imports of Biodiesel (Thousand Barrels) ... 2020's 4,684 5,005 5,950 11,929 10,231 821 ... Release Date: 11/30/2026",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "what": "US plants made 7,335 thousand barrels of renewable diesel and 1,179 thousand barrels of other biofuels in September 2026. At forty-two gallons a barrel that is about three hundred and fifty-eight million gallons, or about eighty-six percent of what the Energy Information Administration says they could have made that month.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/dnav/pet/pet_sum_snd_d_nus_mbbl_m_cur.htm",
+     "title": "EIA Supply and Disposition, September 2026",
+     "page_age": "",
+     "passages": [
+      "Biofuels Plant Net Production ... Renewable Diesel Fuel - - 7,335 ... Other Biofuels - - 1,179 ... Release Date: 11/30/2026"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v15",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Biofuels Plant Net Production ... Renewable Diesel Fuel - - 7,335 ... Other Biofuels - - 1,179 ... Release Date: 11/30/2026",
+   "checked": {
+    "by": "second reader, biodiesel_v15",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-30",
+    "what": "The plants could make 5,033 million gallons a year of renewable diesel and other biofuels, which is about four hundred and fourteen million gallons in a month of 30 days.",
+    "pages": [
+     "https://www.eia.gov/dnav/pet/pet_pnp_capbio_dcu_nus_m.htm"
+    ],
+    "said": "Biofuels Operable Production Capacity (Million Gallons per Year) ... Sep-26 ... Renewable Diesel and Other Biofuels 4,969 4,969 4,969 4,972 4,972 5,033 ... Release Date: 11/30/2026",
+    "publisher": "US Energy Information Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v15",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "what": "US biofuel makers used 1,413 million pounds of soybean oil in September 2026, 758 million of tallow, 619 million of yellow grease, which includes used cooking oil, 427 million of corn oil and 293 million of canola oil.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/dnav/pet/pet_pnp_feedbiofuel_dcu_nus_m.htm",
+     "title": "EIA Feedstocks Consumed for Production of Biofuels",
+     "page_age": "",
+     "passages": [
+      "Feedstocks Consumed for Production of Biofuels (Million Pounds) ... Sep-26 ... Tallow 660 796 754 771 511 758 ... Yellow Grease 471 605 689 610 607 619 ... Total Canola Oil 365 293 320 330 381 293 ... Total Corn Oil 477 457 365 453 373 427 ... Total Soybean Oil 1,224 1,434 1,556 1,687 1,400 1,413 ... Yellow grease includes used cooking oil. ... Release Date: 11/30/2026"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v15",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Feedstocks Consumed for Production of Biofuels (Million Pounds) ... Sep-26 ... Tallow 660 796 754 771 511 758 ... Yellow Grease 471 605 689 610 607 619 ... Total Canola Oil 365 293 320 330 381 293 ... Total Corn Oil 477 457 365 453 373 427 ... Total Soybean Oil 1,224 1,434 1,556 1,687 1,400 1,413 ... Yellow grease includes used cooking oil. ... Release Date: 11/30/2026",
+   "checked": {
+    "by": "second reader, biodiesel_v15",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-30",
+    "what": "More than half of the soybean oil, 779 million pounds, went to biodiesel plants and 634 million to renewable diesel plants. Renewable diesel plants took most of the corn oil, 388 million pounds.",
+    "pages": [
+     "https://www.eia.gov/dnav/pet/pet_pnp_feedbiofuel_dcu_nus_m.htm"
+    ],
+    "said": "Total Corn Oil 477 457 365 453 373 427 ... Renewable Diesel Plants 438 406 330 411 340 388 ... Total Soybean Oil 1,224 1,434 1,556 1,687 1,400 1,413 2021-2026 Biodiesel Plants 686 747 790 816 775 779 2021-2026 Renewable Diesel Plants 537 687 766 871 625 634",
+    "publisher": "US Energy Information Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v15",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "what": "The US Trade Representative proposed tariffs on goods from 14 economies: among them 15 percent on goods of the European Union, up to 18 percent on those of Indonesia and Malaysia, and up to 20 percent on those of Singapore, each net of certain tariffs already in force and with exemptions for certain goods.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "USTR; Clean Fuels Alliance America",
+   "sources": [
+    {
+     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+     "title": "USTR Makes Determinations and Proposes Actions in 14 Section 301 Investigations",
+     "page_age": "",
+     "passages": [
+      "The 14 economies covered by today’s determinations are China, the European Union, Singapore ... on all goods of the EU a tariff rate of 15 percent, net of MFN rates and existing Section 301 tariffs, with exemptions for certain goods ... tariffs on all goods of Indonesia of up to 18 percent, net of existing Section 301 tariffs, with exemptions for certain goods ... tariffs on all goods of Malaysia of up to 18 percent, net of existing Section 301 tariffs, with exemptions for certain goods ... tariffs of up to 20 percent, net of existing Section 301 tariffs, on all goods of Singapore, with exemptions for certain goods"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v15",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "The 14 economies covered by today’s determinations are China, the European Union, Singapore ... on all goods of the EU a tariff rate of 15 percent, net of MFN rates and existing Section 301 tariffs, with exemptions for certain goods ... tariffs on all goods of Indonesia of up to 18 percent, net of existing Section 301 tariffs, with exemptions for certain goods ... tariffs on all goods of Malaysia of up to 18 percent, net of existing Section 301 tariffs, with exemptions for certain goods ... tariffs of up to 20 percent, net of existing Section 301 tariffs, on all goods of Singapore, with exemptions for certain goods",
+   "checked": {
+    "by": "second reader, biodiesel_v15",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-30",
+    "what": "Imported renewable diesel stays exempt from the proposed tariffs, says Clean Fuels Alliance America, the trade association of US makers, because it has the same customs code as petroleum diesel. US makers pay tariffs on the raw materials they import, while makers abroad get them at a relatively lower cost.",
+    "pages": [
+     "https://cleanfuels.org/clean_fuels_welcomes_ustr_section_301_investigation_report/"
+    ],
+    "said": "expressed disappointment that imported renewable diesel remains exempt from the proposed tariffs. Under current tariff policies - including existing Section 301 tariffs - distillate fuels are exempt. Since renewable diesel is classified under the same Harmonized Tariff Schedule code as petroleum diesel, imports are also exempt. While U.S. biodiesel, renewable diesel and SAF producers pay tariffs on imported feedstocks, overseas producers access them at a relative reduced cost.",
+    "publisher": "Clean Fuels Alliance America",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v15",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "what": "US plants made more than 154 million gallons of biodiesel in October 2026 and ran at more than 90 percent of capacity, the producers' association said; the credits they earned, 231.5 million, were the most in a month since December 2024.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Clean Fuels Alliance America; EPA; EIA",
+   "sources": [
+    {
+     "url": "https://cleanfuels.org/clean-fuels-celebrates-u-s-biodiesel-production-rebound/",
+     "title": "Clean Fuels Celebrates U.S. Biodiesel Production Rebound",
+     "page_age": "",
+     "passages": [
+      "U.S. companies produced more than 154 million gallons of biodiesel in October, generating 231.5 million RINs - the most in a single month since December 2024. The U.S. biodiesel industry has about 157.5 million gallons of operable monthly capacity, according to the Energy Information Administration, meaning the biodiesel industry ran at more than 90% of operable capacity."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "U.S. companies produced more than 154 million gallons of biodiesel in October, generating 231.5 million RINs - the most in a single month since December 2024. The U.S. biodiesel industry has about 157.5 million gallons of operable monthly capacity, according to the Energy Information Administration, meaning the biodiesel industry ran at more than 90% of operable capacity.",
+   "checked": {
+    "by": "second reader, biodiesel_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11",
+    "what": "The D4 credits earned by all fuels fell to 724,773,492 in November 2026 from 757,877,105 in October.",
+    "pages": [
+     "https://www.epa.gov/system/files/other-files/2026-12/rindata-nov2026.csv"
+    ],
+    "said": "FUEL_CODE | RIN_YEAR | Production Month | RIN_QUANTITY | BATCH_VOLUME ... 4 | 2026 | 10 | 757877105 | 466670328 ... 4 | 2026 | 11 | 724773492 | 446688334",
+    "publisher": "EPA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-18",
+   "what": "Nasdaq decided to delist XCF Global, which makes renewable diesel at Reno, Nevada, after its shares closed at USD 0.10 or less for ten trading days in a row.",
+   "kind": "listing or filing to list",
+   "rank": 2,
+   "parties": "Nasdaq; XCF Global",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226053814/ex99-1.htm",
+     "title": "XCF Global Advances Renewable Fuels Growth Strategy and Plans OTC Transition Following Nasdaq Delisting Notice",
+     "page_age": "",
+     "passages": [
+      "a U.S.-based producer of renewable diesel and sustainable aviation fuel ... On November 18, 2026, the Company received a notice from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) determining to delist XCF’s Class A common stock ... at Reno, where production increased each month ... The Staff’s determination was triggered by the Company’s Class A common stock having a closing bid price of $0.10 or less for ten consecutive trading days"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v10",
+      "day": "2026-12-22"
+     }
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/form8-k.htm",
+     "title": "XCF Global Form 8-K of December 2026",
+     "page_age": "",
+     "passages": [
+      "On November 18, 2026, the Company received a letter from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) notifying it that Nasdaq had determined to delist the Company’s Class A Common Stock"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "a U.S.-based producer of renewable diesel and sustainable aviation fuel ... On November 18, 2026, the Company received a notice from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) determining to delist XCF’s Class A common stock ... at Reno, where production increased each month ... The Staff’s determination was triggered by the Company’s Class A common stock having a closing bid price of $0.10 or less for ten consecutive trading days",
+   "checked": {
+    "by": "second reader, biodiesel_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-16",
+    "what": "Trading on Nasdaq stopped on 25 November 2026, and the shares now trade over the counter as SAFX. Nasdaq has not yet filed the form that ends the listing.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056961/form8-k.htm"
+    ],
+    "said": "Trading in the Class A Common Stock on Nasdaq was suspended at the opening of business on November 25, 2026. The Class A Common Stock is currently quoted on the Pink Limited Market operated by OTC Markets Group Inc. under the symbol “SAFX.” As of the date of this report, Nasdaq has not filed a Form 25",
+    "publisher": "XCF Global",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-16",
+   "what": "XCF Global said its Reno plant is still in default on its loan from Greater Nevada Credit Union, whose lawyers gave notice of the default on 28 March 2025. Bringing the loan current would take about USD 32,500,000, and there is substantial doubt that the company can continue as a going concern.",
+   "kind": "failure, fire or closure",
+   "rank": 2,
+   "parties": "XCF Global; Greater Nevada Credit Union",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226052518/form10-q.htm",
+     "title": "XCF Global quarterly report for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "The Company is currently in default on these notes due to failure to make required minimum monthly payments ... On March 28, 2025, counsel for GNCU ... provided notice to New Rise Reno asserting that an event of default has occurred with respect to the GNCU Loan ... the amount required to bring the GNCU Loan current is approximately $32,500,000, inclusive of principal and interest ... These conditions raise substantial doubt about our ability to continue as a going concern."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The Company is currently in default on these notes due to failure to make required minimum monthly payments ... On March 28, 2025, counsel for GNCU ... provided notice to New Rise Reno asserting that an event of default has occurred with respect to the GNCU Loan ... the amount required to bring the GNCU Loan current is approximately $32,500,000, inclusive of principal and interest ... These conditions raise substantial doubt about our ability to continue as a going concern.",
+   "checked": {
+    "by": "second reader, biodiesel_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-14",
+    "what": "The financing proposed in December 2026 is meant to bring the plant's senior debt current; it has not closed.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/ex99-1.htm"
+    ],
+    "said": "The proposed $191 million Reno transaction is intended to allow XCF’s operating subsidiary to continue leasing the land beneath the plant and bring the facility’s senior debt current.",
+    "publisher": "XCF Global",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-12",
+   "what": "Chevron said it will restart its idle biodiesel plant at Ralston, Iowa, able to make nearly 42 million gallons a year, with the farmer-owned Landus Cooperative.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "Chevron; Landus Cooperative",
+   "sources": [
+    {
+     "url": "https://www.iowabiodiesel.org/the-newsroom/ibb-news-releases/iowa-biodiesel-comeback-continues-as-chevron-announces-restart-of-ralston-plant/",
+     "title": "Iowa Biodiesel Comeback Continues as Chevron Announces Restart of Ralston Plant",
+     "page_age": "",
+     "passages": [
+      "applauded today’s announcement from Chevron U.S.A. Inc. that it will restart its biodiesel plant in Ralston, Iowa. The restart is supported by a commercial and operational agreement with farmer-owned Landus Cooperative. Chevron idled the Ralston plant in 2024 after a market downturn. The company says the restart will happen in stages, and that the plant can make nearly 42 million gallons of biodiesel a year."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "applauded today’s announcement from Chevron U.S.A. Inc. that it will restart its biodiesel plant in Ralston, Iowa. The restart is supported by a commercial and operational agreement with farmer-owned Landus Cooperative. Chevron idled the Ralston plant in 2024 after a market downturn. The company says the restart will happen in stages, and that the plant can make nearly 42 million gallons of biodiesel a year.",
+   "checked": {
+    "by": "second reader, biodiesel_v1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-23",
+    "what": "The restart is planned and is to come in stages.",
+    "pages": [
+     "https://cleanfuels.org/clean-fuels-celebrates-u-s-biodiesel-production-rebound/"
+    ],
+    "said": "In November, Chevron announced plans to reopen a 42-million-gallon-per-year biodiesel facility in Ralston, Iowa",
+    "publisher": "Clean Fuels Alliance America",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel_v1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-11-10",
+   "what": "Darling Ingredients, Valero's partner in Diamond Green Diesel, said its fuel segment earned USD 709.8 million more in nine months of 2026 than a year before, for four reasons, all at the venture: more volume, federal tax credits for production, dearer RINs after EPA's rule for 2026 and 2027, and higher diesel prices. The venture booked about USD 503.0 million of the tax credits, against USD 392.1 million a year before.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Darling Ingredients; Valero Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/916540/000091654026000029/dar-20261003.htm",
+     "title": "Darling Ingredients quarterly report for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "the DGD Joint Venture recorded approximately $503.0 million and $392.1 million of production tax credits ... was $674.3 million, an increase of $709.8 million or 1,999.4% as compared to the same period in fiscal 2025. The increase in operating income was due to a combination of factors, including an increase in production and sales volumes and production tax credits recognized at the DGD Joint Venture, increases in RINs values in connection with the EPA finalizing the rulemaking process for renewable volume obligations for 2026-27 and an increase in diesel prices which resulted in higher sales prices and margins for the DGD Joint Venture as compared to the same period in fiscal 2025."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "the DGD Joint Venture recorded approximately $503.0 million and $392.1 million of production tax credits ... was $674.3 million, an increase of $709.8 million or 1,999.4% as compared to the same period in fiscal 2025. The increase in operating income was due to a combination of factors, including an increase in production and sales volumes and production tax credits recognized at the DGD Joint Venture, increases in RINs values in connection with the EPA finalizing the rulemaking process for renewable volume obligations for 2026-27 and an increase in diesel prices which resulted in higher sales prices and margins for the DGD Joint Venture as compared to the same period in fiscal 2025.",
+   "checked": {
+    "by": "second reader, biodiesel_v3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10-28",
+    "what": "Valero, the other partner, gave amounts for prices and raw materials in its own Renewable Diesel segment. In the first nine months of 2026, against a year before, higher product prices, chiefly for renewable diesel, added about USD 2.6 billion, and dearer raw materials took away about USD 1.1 billion. The segment had operating income of USD 1,209 million, after a loss of USD 248 million.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1035002/000162828026067679/vlo-20260930.htm"
+    ],
+    "said": "Nine Months Ended September 30, 2026 2025 Change Operating income (loss) $ 1,209 $ (248) $ 1,457 Renewable Diesel margin ... An increase in product prices, primarily renewable diesel, had a favorable impact of approximately $2.6 billion. ... An increase in the cost of the feedstocks that we process had an unfavorable impact of approximately $1.1 billion.",
+    "publisher": "Valero Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-09",
+   "what": "The governors of Alabama and Louisiana asked EPA to waive part of the 2027 renewable fuel volumes.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Governors of Alabama and Louisiana; EPA",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/system/files/documents/2026-11/fuel-waiver-request-gov-al-la-2026-1109.pdf",
+     "title": "Request for a partial waiver of the 2027 Renewable Fuel Standard volumes",
+     "page_age": "",
+     "passages": [
+      "The Governors of Alabama and Louisiana (the “Petitioning States”) respectfully petition the Administrator under Clean Air Act section 211(o)(7)(A)(i) for a partial waiver of the Renewable Fuel Standard (“RFS”) volume requirements for the 2027 compliance year."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "The Governors of Alabama and Louisiana (the “Petitioning States”) respectfully petition the Administrator under Clean Air Act section 211(o)(7)(A)(i) for a partial waiver of the Renewable Fuel Standard (“RFS”) volume requirements for the 2027 compliance year.",
+   "checked": {
+    "by": "second reader, biodiesel_v1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-08",
+    "what": "EPA had not ruled, and on 7 December 2026 the governors of Nebraska, Iowa and South Dakota asked it to refuse.",
+    "pages": [
+     "https://ethanolrfa.org/media-and-news/category/news-releases/article/2026/12/rfa-thanks-iowa-nebraska-and-south-dakota-governors-for-defending-rfs"
+    ],
+    "said": "commended the governors of Iowa, Nebraska, and South Dakota for encouraging EPA Administrator Lee Zeldin to uphold the integrity of the Renewable Fuel Standard and deny a recent request from the governors of Louisiana and Alabama to waive RFS requirements for 2027. ... Govs. Jim Pillen (NE), Kim Reynolds (IA), and Larry Rhoden (SD) wrote in a Dec. 7 letter to Zeldin.",
+    "publisher": "Renewable Fuels Association",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel_v1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-11-09",
+   "what": "FutureFuel, a small biodiesel maker in Arkansas, reported a gross loss of USD 9,829 thousand on biofuel for the third quarter of 2026, against USD 2,419 thousand a year before. It names two main causes: a net loss of USD 8,695 thousand on derivatives, and USD 7,900 thousand of added plant costs after the restart.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "FutureFuel",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1337298/000143774926035902/ff20260930_10q.htm",
+     "title": "FutureFuel quarterly report for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "Biofuel gross widened by $7,410 to $9,829 for the three months ended September 30, 2026, compared to a loss of $2,419 in the prior-year period. ... Facility Restart and Operating Fixed Costs: ... resulting in an additional $7,900 in plant operating and fixed manufacturing expenses ... Unfavorable Derivative Activity: Net derivative losses totaled $8,695"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Biofuel gross widened by $7,410 to $9,829 for the three months ended September 30, 2026, compared to a loss of $2,419 in the prior-year period. ... Facility Restart and Operating Fixed Costs: ... resulting in an additional $7,900 in plant operating and fixed manufacturing expenses ... Unfavorable Derivative Activity: Net derivative losses totaled $8,695",
+   "checked": {
+    "by": "second reader, biodiesel_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-09",
+    "what": "FutureFuel says most of the loss on derivatives is one of timing, which it expects to win back when the fuel they hedge is delivered. Over nine months its gross loss on biofuel narrowed to USD 13,083 thousand from USD 25,098 thousand.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1337298/000143774926035902/ff20260930_10q.htm"
+    ],
+    "said": "gross loss narrowed by $12,015 to $13,083 compared to $25,098 in the prior-year period. ... These risk management contracts hedge commercial production; the realized losses reflect temporary timing differences that are expected to economically offset and benefit subsequent periods when the physical inventory is delivered.",
+    "publisher": "FutureFuel",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-04",
+   "what": "Warburg Pincus exchanged its preferred units in the parent of Montana Renewables for new ones and paid in no new cash. Its preferred return rose from 8.0% to 11.5%, and rises further with time. It gave up its 13.17% of the equity for a warrant on up to 8.0% of the common units, which has value only if the common equity is worth more than USD 750 million. The new units rank behind a note of about USD 124.2 million that Montana Renewables owes inside the Calumet group.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Calumet; Montana Renewables; Warburg Pincus",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000036/clmt-20260930.htm",
+     "title": "Calumet quarterly report for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "the 12,500,000 preferred units of MRHL held by Warburg Pincus, were exchanged for 12,500,000 newly issued preferred units ... the right to acquire up to 8.0% of the common units of MRHL ... at an exercise price based on a $750 million common equity value of MRHL ... Warburg Pincus relinquished its 13.17% equity ownership interest in MRHL ... The Preferred Units rank (i) junior to an 11.0% intercompany promissory note of approximately $124.2 million owed by MRL ... a preferred return based on an internal rate of return of 11.5% (increased from 8.0%), subject to upward adjustment based on the passage of time. ... No cash was contributed by Warburg Pincus in connection with the transaction."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "the 12,500,000 preferred units of MRHL held by Warburg Pincus, were exchanged for 12,500,000 newly issued preferred units ... the right to acquire up to 8.0% of the common units of MRHL ... at an exercise price based on a $750 million common equity value of MRHL ... Warburg Pincus relinquished its 13.17% equity ownership interest in MRHL ... The Preferred Units rank (i) junior to an 11.0% intercompany promissory note of approximately $124.2 million owed by MRL ... a preferred return based on an internal rate of return of 11.5% (increased from 8.0%), subject to upward adjustment based on the passage of time. ... No cash was contributed by Warburg Pincus in connection with the transaction.",
+   "checked": {
+    "by": "second reader, biodiesel_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-04",
+    "what": "Warburg Pincus had paid USD 250.0 million for the units in 2022. If the new ones are still outstanding after 1 December 2030, or 2031 in some cases, it can call for a sale or a public offering; before the exchange that right would have begun in August 2027.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000036/clmt-20260930.htm"
+    ],
+    "said": "issued and sold 12,500,000 preferred units (“Preferred Units”) in MRHL to an affiliate of Warburg Pincus LLC for $250.0 million ... the right of Warburg Pincus to cause MRHL to initiate a change of control transaction or an initial public offering if the ... Preferred Units remain outstanding after December 1, 2030 (extended from August 5, 2027), or December 1, 2031 under certain exceptions",
+    "publisher": "Calumet",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-03",
+   "what": "Marathon Petroleum's Renewable Diesel segment made USD 254 million of adjusted EBITDA in the third quarter of 2026 and USD 550 million over nine months, after minus USD 56 million and minus USD 117 million a year before.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Marathon Petroleum",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000069/mpcq32026earningsrelease.htm",
+     "title": "Marathon Petroleum results for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "Three Months Ended September 30, Nine Months Ended September 30, (In millions) 2026 2025 2026 2025 ... Renewable Diesel segment adjusted EBITDA 254 (56) 550 (117) ... The results reflect a stronger margin environment, improved regulatory credit values, and higher throughputs."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Three Months Ended September 30, Nine Months Ended September 30, (In millions) 2026 2025 2026 2025 ... Renewable Diesel segment adjusted EBITDA 254 (56) 550 (117) ... The results reflect a stronger margin environment, improved regulatory credit values, and higher throughputs.",
+   "checked": {
+    "by": "second reader, biodiesel_v1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-03",
+    "what": "Marathon Petroleum's Renewable Diesel segment made USD 254 million of adjusted EBITDA in the third quarter of 2026 and USD 550 million over nine months, after minus USD 56 million and minus USD 117 million a year before.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000069/mpcq32026earningsrelease.htm"
+    ],
+    "said": "Three Months Ended September 30, Nine Months Ended September 30, (In millions) 2026 2025 2026 2025 ... Renewable Diesel segment adjusted EBITDA 254 (56) 550 (117) ... The results reflect a stronger margin environment, improved regulatory credit values, and higher throughputs.",
+    "publisher": "Marathon Petroleum",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel_v1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-11",
+   "what": "US plants made 971 million gallons of biodiesel in the first eight months of 2026, up from 775 million a year before but still below the 1,099 million of 2024. The whole of 2025 brought 1,151 million gallons, after 1,671 million in 2024.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "EIA",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/totalenergy/data/monthly/pdf/sec10_8.pdf",
+     "title": "EIA Monthly Energy Review, November 2026, Table 10.4a",
+     "page_age": "",
+     "passages": [
+      "Table 10.4a Biodiesel Overview ... 216 3 39,795 1,671 213 ... 149 2 27,402 1,151 147 ... 8-Month Total ..... 126 2 23,119 971 124 ... 2025 8-Month Total ..... 100 1 18,457 775 99 ... 2024 8-Month Total ..... 142 2 26,158 1,099 140"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Table 10.4a Biodiesel Overview ... 216 3 39,795 1,671 213 ... 149 2 27,402 1,151 147 ... 8-Month Total ..... 126 2 23,119 971 124 ... 2025 8-Month Total ..... 100 1 18,457 775 99 ... 2024 8-Month Total ..... 142 2 26,158 1,099 140",
+   "checked": {
+    "by": "second reader, biodiesel_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-30",
+    "what": "In September 2026 US plants made 3,242 thousand barrels, against 2,468 thousand in September 2025 and 3,361 thousand in September 2024.",
+    "pages": [
+     "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=M_EPOORDB_YNP_NUS_MBBL&f=M"
+    ],
+    "said": "2024 3,026 2,987 3,232 3,178 3,407 3,370 3,477 3,482 3,361 3,449 3,446 3,381 2025 1,861 1,936 2,371 2,479 2,384 2,351 2,492 2,582 2,468 2,371 2,085 2,022 2026 2,157 2,342 2,726 2,861 3,082 3,330 3,397 3,225 3,242",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11",
+   "what": "US plants made 2,186 million gallons of renewable diesel in the first eight months of 2026, up from 1,895 million a year before and above the 2,067 million of 2024. The whole of 2025 brought 2,946 million gallons, after 3,194 million in 2024.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "EIA",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/totalenergy/data/monthly/pdf/sec10_9.pdf",
+     "title": "EIA Monthly Energy Review, November 2026, Table 10.4b",
+     "page_age": "",
+     "passages": [
+      "Table 10.4b Renewable Diesel Fuel Overview ... NA NA 76,054 3,194 418 ... NA NA 70,147 2,946 385 ... 8-Month Total ..... NA NA 52,038 2,186 286 ... 2025 8-Month Total ..... NA NA 45,119 1,895 248 ... 2024 8-Month Total ..... NA NA 49,212 2,067 270"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Table 10.4b Renewable Diesel Fuel Overview ... NA NA 76,054 3,194 418 ... NA NA 70,147 2,946 385 ... 8-Month Total ..... NA NA 52,038 2,186 286 ... 2025 8-Month Total ..... NA NA 45,119 1,895 248 ... 2024 8-Month Total ..... NA NA 49,212 2,067 270",
+   "checked": {
+    "by": "second reader, biodiesel_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-30",
+    "what": "September 2026 was above both years: 7,335 thousand barrels, against 6,464 thousand in September 2025 and 6,385 thousand in September 2024.",
+    "pages": [
+     "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=M_EPOORDO_YNP_NUS_MBBL&f=M"
+    ],
+    "said": "2024 5,707 5,624 5,688 6,222 5,468 7,020 6,835 6,648 6,385 6,770 6,797 6,889 2025 5,416 4,449 5,551 5,332 6,248 6,232 6,221 5,670 6,464 6,420 6,067 6,076 2026 4,682 4,703 6,413 6,803 7,587 7,746 7,894 6,209 7,335",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11",
+   "what": "The US exported 9,989 thousand barrels of renewable diesel and renewable jet fuel together in the first eight months of 2026, against 8,681 thousand in the same months of 2025. US plants made 52,038 thousand barrels of renewable diesel, a count without the jet fuel, against 45,119 thousand a year before. Imports of renewable diesel fell to 475 thousand barrels from 1,559 thousand. The counts are from the U.S. Energy Information Administration (EIA).",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "EIA",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/totalenergy/data/monthly/pdf/sec10_9.pdf",
+     "title": "EIA Monthly Energy Review, November 2026, Table 10.4b",
+     "page_age": "",
+     "passages": [
+      "Table 10.4b Renewable Diesel Fuel Overview ... Productiona,d Imports Exports ... 8-Month Total ..... NA NA 52,038 2,186 286 475 9,989 ... 2025 8-Month Total ..... NA NA 45,119 1,895 248 1,559 8,681 ... Data are for \"renewable diesel fuel,\" ... Beginning in 2025, exports data also include renewable jet fuel ... (sustainable aviation fuel) ... Monthly Energy Review November 2026"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Table 10.4b Renewable Diesel Fuel Overview ... Productiona,d Imports Exports ... 8-Month Total ..... NA NA 52,038 2,186 286 475 9,989 ... 2025 8-Month Total ..... NA NA 45,119 1,895 248 1,559 8,681 ... Data are for \"renewable diesel fuel,\" ... Beginning in 2025, exports data also include renewable jet fuel ... (sustainable aviation fuel) ... Monthly Energy Review November 2026",
+   "checked": {
+    "by": "second reader, biodiesel_v4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-30",
+    "what": "The same monthly count of exports dropped to 333 thousand barrels in September 2026, from 1,122 thousand in August 2026 and 1,532 thousand in September 2025.",
+    "pages": [
+     "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=M_EPOORDO_EEX_NUS-Z00_MBBL&f=M"
+    ],
+    "said": "U.S. Exports of Renewable Diesel Fuel (Thousand Barrels) ... 2025 760 543 642 1,264 1,009 1,524 1,599 1,339 1,532 1,769 1,567 1,339 2026 566 1,410 1,017 1,078 1,865 1,288 1,644 1,122 333 ... Release Date: 11/30/2026",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11",
+   "what": "Makers and importers generated 724,773,492 D4 credits in November 2026, against 613,534,875 in November 2025. The largest month on record is December 2024, with 912,830,955, and the largest of 2026 is June, with 840,521,877. No month has reached one billion.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "EPA",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/system/files/other-files/2026-12/rindata-nov2026.csv",
+     "title": "EPA, RIN generation and renewable fuel volume production by month, November 2026",
+     "page_age": "",
+     "passages": [
+      "FUEL_CODE | RIN_YEAR | Production Month | RIN_QUANTITY | BATCH_VOLUME ... 4 | 2024 | 12 | 912830955 ... 4 | 2025 | 11 | 613534875 | 374220391 ... 4 | 2026 | 6 | 840521877 | 513555078 ... 4 | 2026 | 11 | 724773492 | 446688334"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "FUEL_CODE | RIN_YEAR | Production Month | RIN_QUANTITY | BATCH_VOLUME ... 4 | 2024 | 12 | 912830955 ... 4 | 2025 | 11 | 613534875 | 374220391 ... 4 | 2026 | 6 | 840521877 | 513555078 ... 4 | 2026 | 11 | 724773492 | 446688334",
+   "checked": {
+    "by": "second reader, biodiesel_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-03-27",
+    "what": "EPA's count of credits generated includes the credits for fuel that is later exported.",
+    "pages": [
+     "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf"
+    ],
+    "said": "The total number of RINs generated includes those RINs generated for exported fuel.",
+    "publisher": "EPA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11",
+   "what": "Imported fuel earned few of the D4 credits of 2026: importers generated 177,786,371 and foreign makers 90,408,386 from January to November, against 7,381,104,646 for fuel made in the US.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "EPA",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/system/files/other-files/2026-12/generationbreakout-nov2026.csv",
+     "title": "EPA, RIN generation breakout, November 2026",
+     "page_age": "",
+     "passages": [
+      "RIN_YEAR | Fuel Code | DOMESTIC | IMPORTER | Foreign Generation | Total RINs ... 2026 | 4 | 7381104646 | 177786371 | 90408386 | 7649299403"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "RIN_YEAR | Fuel Code | DOMESTIC | IMPORTER | Foreign Generation | Total RINs ... 2026 | 4 | 7381104646 | 177786371 | 90408386 | 7649299403",
+   "checked": {
+    "by": "second reader, biodiesel_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09",
+    "what": "By the end of September importers had generated 79,026,956 and foreign makers 73,433,253, so more than half of what importers generated in the eleven months was added in October and November.",
+    "pages": [
+     "https://www.epa.gov/system/files/other-files/2026-10/generationbreakout_sep2026.csv"
+    ],
+    "said": "RIN_YEAR | Fuel Code | DOMESTIC | IMPORTER | Foreign Generation | Total RINs ... 2026 | 4 | 6009043512 | 79026956 | 73433253 | 6161503721",
+    "publisher": "EPA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11",
+   "what": "Makers and importers generated 7,649,299,403 D4 credits in the first eleven months of 2026. That is more than in the whole of 2025, 7,134,724,229, and less than in the whole of 2024, 9,182,032,867.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "EPA",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/system/files/other-files/2026-12/generationbreakout-nov2026.csv",
+     "title": "EPA, RIN generation breakout, November 2026",
+     "page_age": "",
+     "passages": [
+      "RIN_YEAR | Fuel Code | DOMESTIC | IMPORTER | Foreign Generation | Total RINs ... 2024 | 4 | 7731829300 | 799686689 | 650516878 | 9182032867 ... 2025 | 4 | 6830060695 | 201192679 | 103470855 | 7134724229 ... 2026 | 4 | 7381104646 | 177786371 | 90408386 | 7649299403"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v13",
+      "day": "2026-12-22"
+     }
+    },
+    {
+     "url": "https://www.epa.gov/system/files/other-files/2026-12/availablerins-nov2026.csv",
+     "title": "EPA, Available RINs to date, November 2026",
+     "page_age": "",
+     "passages": [
+      "Available_RIN Year | Available_Fuel (D Code) | Available_Assignment | Available_Total Generated | Available_Total Retired | Available_Total Locked | Available_Total Unlocked ... 2025 | Biomass-Based Diesel (D4) | Separated | 0 | 5741964150 | 3538063 | 1375381367 ... 2026 | Biomass-Based Diesel (D4) | Assigned | 7649299403 | 5662332 | 7414440 | 439662728"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v12",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "RIN_YEAR | Fuel Code | DOMESTIC | IMPORTER | Foreign Generation | Total RINs ... 2024 | 4 | 7731829300 | 799686689 | 650516878 | 9182032867 ... 2025 | 4 | 6830060695 | 201192679 | 103470855 | 7134724229 ... 2026 | 4 | 7381104646 | 177786371 | 90408386 | 7649299403",
+   "checked": {
+    "by": "second reader, biodiesel_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-04-01",
+    "what": "EPA requires 9.07 billion credits of biomass-based diesel for the whole of 2026, and 9.20 billion for 2027.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-04-01/html/2026-06275.htm"
+    ],
+    "said": "we are establishing 2026 and 2027 BBD applicable volumes of 9.07 and 9.20 billion RINs, respectively.",
+    "publisher": "EPA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11",
+   "what": "At the end of November 2026, 1,375,381,367 D4 credits made in 2025 were still unused, already separated from their fuel and not locked.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "EPA",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/system/files/other-files/2026-12/availablerins-nov2026.csv",
+     "title": "EPA, Available RINs to date, November 2026",
+     "page_age": "",
+     "passages": [
+      "Available_RIN Year | Available_Fuel (D Code) | Available_Assignment | Available_Total Generated | Available_Total Retired | Available_Total Locked | Available_Total Unlocked ... 2025 | Biomass-Based Diesel (D4) | Separated | 0 | 5741964150 | 3538063 | 1375381367"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Available_RIN Year | Available_Fuel (D Code) | Available_Assignment | Available_Total Generated | Available_Total Retired | Available_Total Locked | Available_Total Unlocked ... 2025 | Biomass-Based Diesel (D4) | Separated | 0 | 5741964150 | 3538063 | 1375381367",
+   "checked": {
+    "by": "second reader, biodiesel_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-04-01",
+    "what": "Credits of 2025 that are left over can go toward the volumes of 2026 and then expire. They may cover at most 20 percent of a company's obligation.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-04-01/html/2026-06275.htm"
+    ],
+    "said": "the RFS regulations limit the use of these carryover RINs to 20 percent of the obligated party’s RVO ... vintage 2025 carryover RINs must be used for compliance with 2026 compliance year obligations, or they will expire.",
+    "publisher": "EPA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11",
+   "what": "EPA's count of fuel that earned D4 credits runs to November. For biodiesel it reached 1,460,202,476 gallons in the first eleven months of 2026, already above the 1,140,671,883 of all 2025 but below the 2,064,657,326 of all 2024. For the main class of renewable diesel it reached 2,931,050,878 gallons, against 2,700,565,368 and 2,979,576,155. The count takes in imported fuel.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "EPA",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/system/files/other-files/2026-12/fuelproduction-nov2026.csv",
+     "title": "EPA, RIN generation and volume by fuel, November 2026",
+     "page_age": "",
+     "passages": [
+      "RIN Year | Fuel | Fuel Code | Fuel Category | Fuel Category Code | RIN Quantity | Batch Volume ... 2024 | Biomass-Based Diesel | 4 | Biodiesel (EV 1.5) | 20 | 3097016968 | 2064657326 ... 2025 | Biomass-Based Diesel | 4 | Biodiesel (EV 1.5) | 20 | 1711028784 | 1140671883 ... 2026 | Biomass-Based Diesel | 4 | Biodiesel (EV 1.5) | 20 | 2190331255 | 1460202476 ... 2024 | Biomass-Based Diesel | 4 | Non-ester Renewable Diesel (EV 1.7) | 40 | 5065280985 | 2979576155 ... 2025 | Biomass-Based Diesel | 4 | Non-ester Renewable Diesel (EV 1.7) | 40 | 4590962299 | 2700565368 ... 2026 | Biomass-Based Diesel | 4 | Non-ester Renewable Diesel (EV 1.7) | 40 | 4982787377 | 2931050878"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "RIN Year | Fuel | Fuel Code | Fuel Category | Fuel Category Code | RIN Quantity | Batch Volume ... 2024 | Biomass-Based Diesel | 4 | Biodiesel (EV 1.5) | 20 | 3097016968 | 2064657326 ... 2025 | Biomass-Based Diesel | 4 | Biodiesel (EV 1.5) | 20 | 1711028784 | 1140671883 ... 2026 | Biomass-Based Diesel | 4 | Biodiesel (EV 1.5) | 20 | 2190331255 | 1460202476 ... 2024 | Biomass-Based Diesel | 4 | Non-ester Renewable Diesel (EV 1.7) | 40 | 5065280985 | 2979576155 ... 2025 | Biomass-Based Diesel | 4 | Non-ester Renewable Diesel (EV 1.7) | 40 | 4590962299 | 2700565368 ... 2026 | Biomass-Based Diesel | 4 | Non-ester Renewable Diesel (EV 1.7) | 40 | 4982787377 | 2931050878",
+   "checked": {
+    "by": "second reader, biodiesel_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11",
+    "what": "A smaller class of renewable diesel, which earns 1.6 credits a gallon in place of 1.7, came to 232,729,703 gallons in 2025 and 525,408,710 in 2024.",
+    "pages": [
+     "https://www.epa.gov/system/files/other-files/2026-12/fuelproduction-nov2026.csv"
+    ],
+    "said": "2024 | Biomass-Based Diesel | 4 | Non-ester Renewable Diesel (EV 1.6) | 41 | 840653936 | 525408710 ... 2025 | Biomass-Based Diesel | 4 | Non-ester Renewable Diesel (EV 1.6) | 41 | 372367523 | 232729703 ... 2026 | Biomass-Based Diesel | 4 | Non-ester Renewable Diesel (EV 1.7)",
+    "publisher": "EPA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11",
+   "what": "EIA recorded 475 thousand barrels of renewable diesel imports in the first eight months of 2026, all of them in February and March, against 1,559 thousand a year before and 9,572 thousand in the same months of 2024.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "EIA",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/totalenergy/data/monthly/pdf/sec10_9.pdf",
+     "title": "EIA Monthly Energy Review, November 2026, Table 10.4b",
+     "page_age": "",
+     "passages": [
+      "Table 10.4b Renewable Diesel Fuel Overview ... NA NA 4,682 197 26 - 566 ... NA NA 4,703 198 26 225 1,410 ... NA NA 6,413 269 35 250 1,017 ... NA NA 6,803 286 37 - 1,078 ... 8-Month Total ..... NA NA 52,038 2,186 286 475 9,989 ... 2025 8-Month Total ..... NA NA 45,119 1,895 248 1,559 8,681 ... 2024 8-Month Total ..... NA NA 49,212 2,067 270 9,572"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Table 10.4b Renewable Diesel Fuel Overview ... NA NA 4,682 197 26 - 566 ... NA NA 4,703 198 26 225 1,410 ... NA NA 6,413 269 35 250 1,017 ... NA NA 6,803 286 37 - 1,078 ... 8-Month Total ..... NA NA 52,038 2,186 286 475 9,989 ... 2025 8-Month Total ..... NA NA 45,119 1,895 248 1,559 8,681 ... 2024 8-Month Total ..... NA NA 49,212 2,067 270 9,572",
+   "checked": {
+    "by": "second reader, biodiesel_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-30",
+    "what": "EIA's monthly count still shows no import after March 2026. It runs to September, and October is due on 31 December 2026.",
+    "pages": [
+     "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=M_EPOORDO_IM0_NUS-Z00_MBBL&f=M"
+    ],
+    "said": "2026 225 250 - = No Data Reported ... Release Date: 11/30/2026 Next Release Date: 12/31/2026",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10-28",
+   "what": "Soybean oil on the Chicago market averaged USD 0.70 a pound in the third quarter of 2026, against USD 0.53 a year before.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Phillips 66; Valero Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000037/psx-20260930.htm",
+     "title": "Phillips 66 quarterly report for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "Three Months Ended September 30 Nine Months Ended September 30 2026 2025 2026 2025 ... Chicago Board of Trade (CBOT) soybean oil (dollars per pound) $ 0.70 0.53 0.67 0.49"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Three Months Ended September 30 Nine Months Ended September 30 2026 2025 2026 2025 ... Chicago Board of Trade (CBOT) soybean oil (dollars per pound) $ 0.70 0.53 0.67 0.49",
+   "checked": {
+    "by": "second reader, biodiesel_v3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10-22",
+    "what": "Waste fats rose as well: used cooking oil on the Gulf Coast averaged USD 0.76 a pound in the quarter against USD 0.62, and tallow USD 0.75 against USD 0.62.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1035002/000162828026066795/a9302026exh9901earningsrel.htm"
+    ],
+    "said": "Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 ... U.S. Gulf Coast (USGC) used cooking oil (dollars per pound) 0.76 0.62 0.74 0.56 ... USGC fancy bleachable tallow (dollars per pound) 0.75 0.62 0.73 0.56",
+    "publisher": "Valero Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10-22",
+   "what": "Diamond Green Diesel, Valero's renewable diesel venture, made an operating profit of USD 353 million in the third quarter of 2026 after a loss of USD 28 million a year before. Its margin was USD 1.62 a gallon against USD 0.50; after running costs and depreciation USD 1.12 a gallon was left, against a loss of USD 0.11. In nine months it made USD 1,209 million after a loss of USD 248 million.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Valero Energy; Darling Ingredients",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026066795/a9302026exh9901earningsrel.htm",
+     "title": "Valero Energy results for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "The Renewable Diesel segment, which consists of the Diamond Green Diesel joint venture (DGD) ... Renewable Diesel operating income (loss) (from Table Page 5) $ 353 $ (28) $ 1,209 $ (248) ... Renewable Diesel margin per gallon of sales $ 1.62 $ 0.50 $ 1.81 $ 0.26 ... Renewable Diesel operating income (loss) per gallon of sales $ 1.12 $ (0.11) $ 1.29 $ (0.34)"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v15",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The Renewable Diesel segment, which consists of the Diamond Green Diesel joint venture (DGD) ... Renewable Diesel operating income (loss) (from Table Page 5) $ 353 $ (28) $ 1,209 $ (248) ... Renewable Diesel margin per gallon of sales $ 1.62 $ 0.50 $ 1.81 $ 0.26 ... Renewable Diesel operating income (loss) per gallon of sales $ 1.12 $ (0.11) $ 1.29 $ (0.34)",
+   "checked": {
+    "by": "second reader, biodiesel_v15",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10-22",
+    "what": "Its raw materials cost more in the quarter than a year before: used cooking oil USD 0.76 a pound against USD 0.62, distillers corn oil USD 0.77 against USD 0.64, and tallow USD 0.75 against USD 0.62, all on the Gulf Coast.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1035002/000162828026066795/a9302026exh9901earningsrel.htm"
+    ],
+    "said": "U.S. Gulf Coast (USGC) used cooking oil (dollars per pound) 0.76 0.62 0.74 0.56 USGC distillers corn oil (dollars per pound) 0.77 0.64 0.76 0.58 USGC fancy bleachable tallow (dollars per pound) 0.75 0.62 0.73 0.56",
+    "publisher": "Valero Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v15",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10-22",
+   "what": "Wholesale diesel, on the New York futures market, averaged USD 4.33 a gallon in the third quarter of 2026, against USD 2.35 a year before.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Valero Energy; EIA",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026066795/a9302026exh9901earningsrel.htm",
+     "title": "Valero Energy results for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 Renewable Diesel New York Mercantile Exchange ULS diesel (dollars per gallon) $ 4.33 $ 2.35 $ 3.66 $ 2.30"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 Renewable Diesel New York Mercantile Exchange ULS diesel (dollars per gallon) $ 4.33 $ 2.35 $ 3.66 $ 2.30",
+   "checked": {
+    "by": "second reader, biodiesel_v3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-17",
+    "what": "World shipments of diesel by sea recovered in October and November 2026, the U.S. Energy Information Administration (EIA) says, after running 11% below the year before from March to September. Shipments south through the Strait of Hormuz were up to 450,000 barrels a day in November, from 40,000 in March; the 2025 average was 840,000. Refineries in the Middle East and Russia still run at low rates. EIA expects US diesel refining margins to decrease in 2027.",
+    "pages": [
+     "https://www.eia.gov/todayinenergy/detail.php?id=68624"
+    ],
+    "said": "Global seaborne diesel flows increased in October and November following disruptions in the Middle East and Russia that kept diesel flows 11% lower from March to September of this year compared with the same period in 2025. ... Refineries in the Middle East are operating at low utilization rates ... Russia’s refineries are operating at low utilization rates ... Diesel flows through the Strait of Hormuz averaged 840,000 barrels per day (b/d) in 2025 ... Exports fell to 40,000 b/d in March 2026 and increased to 450,000 b/d in November. ... we expect U.S. net exports of diesel and U.S. diesel refining margins to decrease in 2027",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10-22",
+   "what": "The D4 credit averaged USD 2.23 on the market in the third quarter of 2026, against USD 1.13 a year before, and USD 1.93 over the first nine months, against USD 1.00.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Valero Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026066795/a9302026exh9901earningsrel.htm",
+     "title": "Valero Energy results for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 ... Biodiesel Renewable Identification Number (RIN) (dollars per RIN) 2.23 1.13 1.93 1.00"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 ... Biodiesel Renewable Identification Number (RIN) (dollars per RIN) 2.23 1.13 1.93 1.00",
+   "checked": {
+    "by": "second reader, biodiesel_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10-22",
+    "what": "California's low-carbon fuel credit rose as well, to USD 80.60 a metric ton in the quarter from USD 53.36.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1035002/000162828026066795/a9302026exh9901earningsrel.htm"
+    ],
+    "said": "California Low-Carbon Fuel Standard carbon credit (dollars per metric ton) 80.60 53.36 71.43 57.30",
+    "publisher": "Valero Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10-20",
+   "what": "XCF Global agreed to buy the idle Paramount, California, plant from Air Products for USD 10,000,000 at closing and a further USD 50,000,000 within three years, less if it pays early. XCF puts the size of the plant at about 50 million gallons a year.",
+   "kind": "acquisition or merger",
+   "rank": 2,
+   "parties": "XCF Global; Air Products; Paramount CFO SPV 1",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226052518/form10-q.htm",
+     "title": "XCF Global quarterly report for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "entered into an Asset Purchase and Sale Agreement ... with Air Products Manufacturing LLC ... The purchase price consists of (i) $10,000,000 in cash payable at closing, subject to customary prorations and adjustments, and (ii) an additional payment with a base amount of $50,000,000, which may be prepaid at any time without premium or penalty, with payments made within twenty-four months after closing reducing the base amount by a specified factor that declines over time. ... final payment is due thirty-six months after closing. ... Management estimates that the facility has the potential to contribute approximately 50 million gallons of annual renewable fuel production capacity"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v15",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "entered into an Asset Purchase and Sale Agreement ... with Air Products Manufacturing LLC ... The purchase price consists of (i) $10,000,000 in cash payable at closing, subject to customary prorations and adjustments, and (ii) an additional payment with a base amount of $50,000,000, which may be prepaid at any time without premium or penalty, with payments made within twenty-four months after closing reducing the base amount by a specified factor that declines over time. ... final payment is due thirty-six months after closing. ... Management estimates that the facility has the potential to contribute approximately 50 million gallons of annual renewable fuel production capacity",
+   "checked": {
+    "by": "second reader, biodiesel_v15",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "The purchase had not closed: on 15 December 2026 buyer and seller moved the date after which either may walk away to 31 December 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2019793/000149315226057657/form8-k.htm"
+    ],
+    "said": "The Purchase Agreement provided that either party may terminate the Purchase Agreement if closing has not occurred by 5:00 p.m. (Central Time) on December 15, 2026 (the “Outside Date”) ... extends the Outside Date to December 31, 2026. ... Dated: December 21, 2026",
+    "publisher": "XCF Global",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v15",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10-20",
+   "what": "XCF Global completed its all-stock merger with Southern Energy Renewables, four days after the one with DevvStream took effect. It issued 119,397,857 shares to the holders of Southern, about 20% of its shares after the two mergers.",
+   "kind": "acquisition or merger",
+   "rank": 2,
+   "parties": "XCF Global; Southern Energy Renewables; DevvStream",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2019793/000121390026111746/ea0309265-8k_xcfglobal.htm",
+     "title": "XCF Global Form 8-K, completion of the business combination",
+     "page_age": "",
+     "passages": [
+      "consummated on October 16, 2026, and (iii) Southern Merger Sub merging with and into Southern Energy ... consummated on October 20, 2026 ... were converted into 119,397,857 XCF Global Common Shares ... the former holders of Southern Energy shares hold approximately 20% of the XCF Global Common Shares following consummation of the Mergers"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v15",
+      "day": "2026-12-22"
+     }
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2019793/000121390026111746/ea030926501ex99-1.htm",
+     "title": "XCF Global Completes Business Combination with Southern Energy Renewables and DevvStream",
+     "page_age": "",
+     "passages": [
+      "today announced the completion of its previously announced all-stock business combination with Southern Energy Renewables Inc. (“Southern”) and DevvStream Corp. (“DevvStream”)"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "consummated on October 16, 2026, and (iii) Southern Merger Sub merging with and into Southern Energy ... consummated on October 20, 2026 ... were converted into 119,397,857 XCF Global Common Shares ... the former holders of Southern Energy shares hold approximately 20% of the XCF Global Common Shares following consummation of the Mergers",
+   "checked": {
+    "by": "second reader, biodiesel_v15",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-18",
+    "what": "A month later Nasdaq decided to delist XCF's shares.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2019793/000149315226053814/ex99-1.htm"
+    ],
+    "said": "On November 18, 2026, the Company received a notice from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) determining to delist XCF’s Class A common stock",
+    "publisher": "XCF Global",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v15",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10-16",
+   "what": "EPA has set no renewable fuel volumes for any year after 2027. It wrote in October 2026 that it had not yet established the standards for 2028.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "EPA",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-16/html/2026-21155.htm",
+     "title": "EPA, Proposed Reallocation of Additional 2025 Small Refinery Exemptions",
+     "page_age": "",
+     "passages": [
+      "For the 2027 compliance year, there is currently no established compliance reporting deadline because the EPA has not yet established the 2028 RFS standards."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "For the 2027 compliance year, there is currently no established compliance reporting deadline because the EPA has not yet established the 2028 RFS standards.",
+   "checked": {
+    "by": "second reader, biodiesel_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-18",
+    "what": "The law asks EPA to set each year's volumes at least 14 months before the year begins. For 2028 that point passed at the end of October 2026.",
+    "pages": [
+     "https://www.epa.gov/renewable-fuel-standard/renewable-fuel-annual-standards"
+    ],
+    "said": "After 2022, EPA must determine the applicable volumes at least 14 months prior to the year in which the volume will be required. ... Last updated on November 18, 2026",
+    "publisher": "EPA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10-14",
+   "what": "LanzaJet's owners and lenders exchanged part of its debt, some convertible notes and preferred stock, and rights to buy its fuel for warrants on new senior preferred stock, priced at USD 0.001 a share. LanzaTech, which held about 45.7% of LanzaJet, received a warrant that would lift it to 66.67% if USD 20.0 million of new secured notes is funded. Future Solution Investments, a company tied to a large existing stockholder of LanzaTech, bought the first USD 10.0 million of those notes.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "LanzaJet; LanzaTech; Future Solution Investments",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1843724/000162828026074002/lnza-20260930.htm",
+     "title": "LanzaTech quarterly report for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "FSI, an entity affiliated with a large existing stockholder of the Company, as purchaser and collateral agent ... LanzaJet issued $10.0 million aggregate principal amount of senior secured notes ... ownership interest to approximately 45.7% ... with an exercise price of $0.001 per share, to purchase shares of newly created tranches of preferred stock ... (ii) certain convertible notes and preferred stock of LanzaJet and (iii) the relinquishment of certain offtake rights ... LanzaTech, Inc. would own 66.67% of LanzaJet’s fully diluted shares, assuming $20.0 million of FSI Senior Secured Notes is funded"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v15",
+      "day": "2026-12-22"
+     }
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1843724/000162828026066526/amci-20261014.htm",
+     "title": "LanzaTech report of October 14, 2026",
+     "page_age": "",
+     "passages": [
+      "Future Solution Investments LLC (“FSI”), an entity affiliated with a large existing stockholder of the Company, as purchaser ... pursuant to which LanzaJet issued $10,000,000 aggregate principal amount of senior secured notes on the Tranche 1 Closing Date ... LanzaTech would own 66.67% of LanzaJet’s fully diluted shares, assuming $20,000,000 of the Senior Secured Notes is funded ... If less than $20,000,000 of the Senior Secured Notes has been funded, the number of shares of Class Y Stock issuable upon LanzaTech’s exercise of the Class Y Warrant will be reduced ... Jennifer Holmgren, the Company’s Chief Executive Officer, was appointed interim Chief Executive Officer of LanzaJet"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v2",
+      "day": "2026-12-22"
+     }
+    },
+    {
+     "url": "https://www.lanzajet.com/news-insights/lanzajet-secures-financing-to-scale-saf-production-and-supply-global-customers-from-first-of-a-kind-to-commercial-growth",
+     "title": "LanzaJet Secures Financing to Scale SAF Production and Supply Global Customers",
+     "page_age": "",
+     "passages": [
+      "fully committed new financing of at least $20 million ... LanzaTech will significantly increase its ownership of LanzaJet"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "FSI, an entity affiliated with a large existing stockholder of the Company, as purchaser and collateral agent ... LanzaJet issued $10.0 million aggregate principal amount of senior secured notes ... ownership interest to approximately 45.7% ... with an exercise price of $0.001 per share, to purchase shares of newly created tranches of preferred stock ... (ii) certain convertible notes and preferred stock of LanzaJet and (iii) the relinquishment of certain offtake rights ... LanzaTech, Inc. would own 66.67% of LanzaJet’s fully diluted shares, assuming $20.0 million of FSI Senior Secured Notes is funded",
+   "checked": {
+    "by": "second reader, biodiesel_v15",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-16",
+    "what": "On 16 November 2026 the second USD 10.0 million of the notes was still a commitment, on conditions, to be bought by 1 December 2026, and up to USD 5.0 million more could be sold with it. The warrants had not yet changed who owns LanzaJet.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1843724/000162828026074002/lnza-20260930.htm"
+    ],
+    "said": "to purchase an additional $10.0 million aggregate principal amount of FSI Senior Secured Notes at a subsequent closing to occur on or before December 1, 2026 ... may purchase up to an additional $5.0 million aggregate principal amount of FSI Senior Secured Notes on the Tranche 2 Closing Date. ... The issuance of the LanzaJet Warrants had no immediate effect on the Company’s ownership of LanzaJet.",
+    "publisher": "LanzaTech",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v15",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10-13",
+   "what": "EPA proposed two ways to put back the 770 million RINs exempted beyond its forecast: half in 2026 and half in 2027, or all of it in 2027, and took comments until 4 December 2026.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "EPA",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/node/301440",
+     "title": "Administrator Zeldin proposes full reallocation of the additional 2025 small refinery exemptions",
+     "page_age": "",
+     "passages": [
+      "an additional 770 million renewable identification numbers (RINs) worth of renewable fuels were exempted from RFS obligations. EPA is now proposing to fully reallocate this volume ... Proposed approach one: EPA would divide the additional 2025 SRE volume equally between the 2026 and 2027 compliance years. ... Proposed approach two: EPA would reallocate all the additional 2025 SRE volume to the 2027 compliance year ... EPA will take public comments on the proposal until December 4, 2026."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "an additional 770 million renewable identification numbers (RINs) worth of renewable fuels were exempted from RFS obligations. EPA is now proposing to fully reallocate this volume ... Proposed approach one: EPA would divide the additional 2025 SRE volume equally between the 2026 and 2027 compliance years. ... Proposed approach two: EPA would reallocate all the additional 2025 SRE volume to the 2027 compliance year ... EPA will take public comments on the proposal until December 4, 2026.",
+   "checked": {
+    "by": "second reader, biodiesel_v1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-08",
+    "what": "The rule was not final: on 7 December 2026 the governors of Iowa, Nebraska and South Dakota asked EPA to finish it without delay.",
+    "pages": [
+     "https://ethanolrfa.org/media-and-news/category/news-releases/article/2026/12/rfa-thanks-iowa-nebraska-and-south-dakota-governors-for-defending-rfs"
+    ],
+    "said": "December 8, 2026 ... Govs. Jim Pillen (NE), Kim Reynolds (IA), and Larry Rhoden (SD) wrote in a Dec. 7 letter to Zeldin. ... We strongly urge EPA to deny the unsupported waiver request, finalize full reallocation without delay",
+    "publisher": "Renewable Fuels Association",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel_v1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-10",
+   "what": "Bunge Chevron Ag Renewables started its new oilseed line at Destrehan, Louisiana.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "Bunge; Chevron",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026068051/epr09302026.htm",
+     "title": "Bunge third quarter 2026 results",
+     "page_age": "",
+     "passages": [
+      "following quarter-end, started production at Bunge Chevron Ag Renewables' new oilseed processing line in Destrehan, La."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "following quarter-end, started production at Bunge Chevron Ag Renewables' new oilseed processing line in Destrehan, La.",
+   "checked": {
+    "by": "second reader, biodiesel 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10",
+    "what": "Bunge Chevron Ag Renewables started its new oilseed line at Destrehan, Louisiana.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1996862/000162828026068051/epr09302026.htm"
+    ],
+    "said": "following quarter-end, started production at Bunge Chevron Ag Renewables' new oilseed processing line in Destrehan, La.",
+    "publisher": "Bunge",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-09-29",
+   "what": "Senators Grassley and Klobuchar proposed (S. 5583) to extend through 2029 a federal credit for small makers of biodiesel. It pays USD 0.20 a gallon on the first 15 million gallons a year of a company that makes up to 60 million.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "Chuck Grassley; Amy Klobuchar; FutureFuel",
+   "sources": [
+    {
+     "url": "https://www.iowabiodiesel.org/the-newsroom/ibb-news-releases/iowa-biodiesel-producers-and-soybean-farmers-welcome-credit-extension-legislation/",
+     "title": "Iowa Biodiesel Producers and Soybean Farmers Welcome Credit Extension Legislation",
+     "page_age": "",
+     "passages": [
+      "September 29, 2026 ... Today, Sens. Chuck Grassley (R-IA) and Amy Klobuchar (D-MN) introduced bipartisan legislation (S. 5583) to extend the Small Agri-Biodiesel Producer Credit through 2029. U.S. companies that produce up to 60 million gallons of biodiesel per year using domestic agricultural feedstocks can claim this income tax credit of $0.20 per gallon on the first 15 million gallons of production."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "September 29, 2026 ... Today, Sens. Chuck Grassley (R-IA) and Amy Klobuchar (D-MN) introduced bipartisan legislation (S. 5583) to extend the Small Agri-Biodiesel Producer Credit through 2029. U.S. companies that produce up to 60 million gallons of biodiesel per year using domestic agricultural feedstocks can claim this income tax credit of $0.20 per gallon on the first 15 million gallons of production.",
+   "checked": {
+    "by": "second reader, biodiesel_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-09",
+    "what": "The credit ends on 31 December 2026 unless Congress extends it. FutureFuel, one of the small makers, booked USD 795 thousand of it in the third quarter of 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1337298/000143774926035902/ff20260930_10q.htm"
+    ],
+    "said": "On July 4, 2025, the Budget Reconciliation Act of 2025 officially reinstated and extended the SPTC through December 31, 2026. ... The Company recognized $795 and $2,640 in the three and nine months ended September 30, 2026, respectively.",
+    "publisher": "FutureFuel",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-24",
+   "what": "EIA's yearly count found 19 US plants for renewable diesel and other biofuels able to make 324 thousand barrels a day on 1 January 2026, and 45 biodiesel plants able to make 128 thousand.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "EIA; Clean Fuels Alliance America",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/biofuels/capacity/",
+     "title": "EIA U.S. Biofuels Plant Production Capacity Report",
+     "page_age": "",
+     "passages": [
+      "With Data for January 1, 2026 Release Date: September 24, 2026 ... PAD District Fuel Ethanol Biodiesel Renewable Diesel Fuel and Other Biofuels Number of Plants Production Capacity (Mb/d) Number of Plants Production Capacity (Mb/d) Number of Plants Production Capacity (Mb/d) ... U.S. Total 189 1,202 45 128 19 324"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "With Data for January 1, 2026 Release Date: September 24, 2026 ... PAD District Fuel Ethanol Biodiesel Renewable Diesel Fuel and Other Biofuels Number of Plants Production Capacity (Mb/d) Number of Plants Production Capacity (Mb/d) Number of Plants Production Capacity (Mb/d) ... U.S. Total 189 1,202 45 128 19 324",
+   "checked": {
+    "by": "second reader, biodiesel_v3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-09-25",
+    "what": "Clean Fuels Alliance America, the producers' association, said plants across the industry ran above 85 percent of capacity in June and July 2026.",
+    "pages": [
+     "https://cleanfuels.org/rfs-volumes-are-driving-rural-investment-securing-americas-energy-future/"
+    ],
+    "said": "In June and July this year, producers generated the largest and third-largest domestic volumes in the RFS program's history, exceeding 85% capacity utilization rates across the industry.",
+    "publisher": "Clean Fuels Alliance America",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-21",
+   "what": "US retail diesel reached USD 6.529 a gallon on 21 September 2026, the highest price in the weekly record of the U.S. Energy Information Administration (EIA), which starts in March 1994. The record is not adjusted for inflation. By 14 December 2026 the price had fallen to USD 5.015 a gallon.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "EIA",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMD_EPD2D_PTE_NUS_DPG&f=W",
+     "title": "EIA, Weekly U.S. No 2 Diesel Retail Prices, released 15 December 2026",
+     "page_age": "",
+     "passages": [
+      "Weekly U.S. No 2 Diesel Retail Prices (Dollars per Gallon) ... 1994-Mar 03/21 1.106 ... 2026-Sep 09/07 5.967 09/14 6.285 09/21 6.529 09/28 6.382 ... 2026-Dec 12/07 5.286 12/14 5.015 ... Release Date: 12/15/2026"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Weekly U.S. No 2 Diesel Retail Prices (Dollars per Gallon) ... 1994-Mar 03/21 1.106 ... 2026-Sep 09/07 5.967 09/14 6.285 09/21 6.529 09/28 6.382 ... 2026-Dec 12/07 5.286 12/14 5.015 ... Release Date: 12/15/2026",
+   "checked": {
+    "by": "second reader, biodiesel_v4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-08",
+    "what": "EIA expects retail diesel to average USD 5.21 a gallon in 2026 and USD 4.66 in 2027, after USD 3.66 in 2025.",
+    "pages": [
+     "https://www.eia.gov/outlooks/steo/report/petro_prod.php"
+    ],
+    "said": "Release Date: December 8, 2026 ... Petroleum Products 2024 2025 2026projected 2027projected ... Retail diesel fuel price (dollars per gallon) 3.76 3.66 5.21 4.66",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-14",
+   "what": "CHS, the largest farmer-owned cooperative in the US, announced plans for a soybean processing plant near Evansville, Wisconsin, at a cost of about USD 700 million. The plant is to process 80 million bushels of soybeans a year into about 1 billion pounds of oil and 2 million tons of meal, and to raise the company's soybean processing capacity by more than two-thirds. CHS names renewable fuel among the markets behind the demand. CHS then aimed to finish the plant in fall 2028.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "CHS",
+   "sources": [
+    {
+     "url": "https://www.chsinc.com/news/chs-to-build-soybean-processing-facility-in-wisconsin/",
+     "title": "CHS to build soybean processing facility in Wisconsin",
+     "page_age": "",
+     "passages": [
+      "September 14, 2026 CHS, a global agribusiness and the nation’s largest farmer-owned cooperative, today announced plans to construct a soybean processing facility near Evansville, Wisconsin, representing an investment of approximately $700 million. The facility will have the capacity to process 80 million bushels of U.S.-grown soybeans annually ... with completion targeted for fall 2028. ... Strong demand across food, feed and renewable fuel markets ... produce approximately 1 billion pounds of oil and 2 million tons of meal annually. ... when the Evansville facility becomes operational, the company’s soybean processing capacity will increase by more than two-thirds."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "September 14, 2026 CHS, a global agribusiness and the nation’s largest farmer-owned cooperative, today announced plans to construct a soybean processing facility near Evansville, Wisconsin, representing an investment of approximately $700 million. The facility will have the capacity to process 80 million bushels of U.S.-grown soybeans annually ... with completion targeted for fall 2028. ... Strong demand across food, feed and renewable fuel markets ... produce approximately 1 billion pounds of oil and 2 million tons of meal annually. ... when the Evansville facility becomes operational, the company’s soybean processing capacity will increase by more than two-thirds.",
+   "checked": {
+    "by": "second reader, biodiesel_v4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11",
+    "what": "Construction began in early November 2026. CHS now expects to finish the plant in late 2028 or 2029.",
+    "pages": [
+     "https://www.chsinc.com/evansville-soy-processing"
+    ],
+    "said": "November 2026 Construction begins at Evansville soybean processing facility Construction began in early November on the new $700 million CHS soybean processing facility in Evansville, Wis. ... Completion is expected in late 2028 or 2029.",
+    "publisher": "CHS",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-08",
+   "what": "The IRS published the 2026 emissions rate table for the 45Z credit, with a safe harbor for fuel made in 2025.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "IRS; Treasury",
+   "sources": [
+    {
+     "url": "https://www.irs.gov/newsroom/irs-issues-notice-on-45z-clean-fuel-production-tax-credit-to-support-domestic-biofuel-production-and-american-agriculture",
+     "title": "IRS issues notice on 45Z Clean Fuel Production Tax Credit",
+     "page_age": "",
+     "passages": [
+      "provides the 2026 emissions rate table used to calculate the clean fuel production credit ... The section 45Z proposed regulations ... This notice provides a safe harbor that will be available for 2025 clean fuel production."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "provides the 2026 emissions rate table used to calculate the clean fuel production credit ... The section 45Z proposed regulations ... This notice provides a safe harbor that will be available for 2025 clean fuel production.",
+   "checked": {
+    "by": "second reader, biodiesel 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-09-08",
+    "what": "The Department of Energy is still updating the emissions model that the credit uses.",
+    "pages": [
+     "https://www.irs.gov/newsroom/irs-issues-notice-on-45z-clean-fuel-production-tax-credit-to-support-domestic-biofuel-production-and-american-agriculture"
+    ],
+    "said": "The DOE is developing corresponding updates to the 45ZCF-GREET model.",
+    "publisher": "IRS",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-09-01",
+   "what": "Calumet set out a smaller plan to expand Montana Renewables at Great Falls: USD 137 million is left to spend, in place of the USD 1.2 billion first planned, to reach about 200 million gallons a year of aviation fuel by the end of 2028.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "Calumet; Montana Renewables; US Department of Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000029/montanarenewablesannounces.htm",
+     "title": "Montana Renewables announces its expansion plan",
+     "page_age": "",
+     "passages": [
+      "September 1, 2026 ... The total remaining project capital spend for this expansion is $137 million, compared to the $1.2 billion megaproject contemplated in the original loan ... and reach approximately 200 million gallons by year-end 2028"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v15",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "September 1, 2026 ... The total remaining project capital spend for this expansion is $137 million, compared to the $1.2 billion megaproject contemplated in the original loan ... and reach approximately 200 million gallons by year-end 2028",
+   "checked": {
+    "by": "second reader, biodiesel_v15",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-09-01",
+    "what": "The plant was making 60 million gallons of aviation fuel a year and expected to pass 80 million by the end of 2026 and 120 million by spring 2027. The money is to come from its own earnings and a last USD 34 million of the federal loan, with no outside equity.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000029/montanarenewablesannounces.htm"
+    ],
+    "said": "Phase 2 DOE funding is reduced from up to $658 million to a single, final draw of $34 million, with the balance of the expansion self-funded from MRL earnings. ... The amended structure requires no third-party equity ... Montana Renewables is currently producing at a run-rate of 60 million gallons of SAF per year; expects to exceed an 80 million gallon run-rate by year-end 2026; surpass 120 million gallons by Spring 2027",
+    "publisher": "Calumet",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v15",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-08-31",
+   "what": "EPA decided 34 small refinery petitions for 2025 and exempted 29 small refineries, 18 in full and 11 by half, from 1.76 billion RINs across all renewable fuels, where it had expected 990 million.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "EPA; 34 small refineries",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/newsreleases/epa-announces-action-2025-small-refinery-exemptions-and-related-actions",
+     "title": "EPA Announces Action on 2025 Small Refinery Exemptions and Related Actions",
+     "page_age": "",
+     "passages": [
+      "announced decisions for 34 small refinery exemption (SRE) petitions under the Renewable Fuel Standards (RFS) program for 2025. ... Based on that analysis, EPA is exempting 1.76 billion RFS compliance credits, known as Renewable Identification Numbers (RINs), for 29 small refineries. ... Full (100%) 18 Partial (50%) 11 Denial (0%) 3 Ineligible (0%) 2 ... the agency estimated that 990 million RINs would be exempted in 2025"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "announced decisions for 34 small refinery exemption (SRE) petitions under the Renewable Fuel Standards (RFS) program for 2025. ... Based on that analysis, EPA is exempting 1.76 billion RFS compliance credits, known as Renewable Identification Numbers (RINs), for 29 small refineries. ... Full (100%) 18 Partial (50%) 11 Denial (0%) 3 Ineligible (0%) 2 ... the agency estimated that 990 million RINs would be exempted in 2025",
+   "checked": {
+    "by": "second reader, biodiesel_v1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-10-13",
+    "what": "EPA proposed to put back the 770 million RINs exempted beyond its forecast, either half in 2026 and half in 2027 or all of it in 2027.",
+    "pages": [
+     "https://www.epa.gov/node/301440"
+    ],
+    "said": "an additional 770 million renewable identification numbers (RINs) worth of renewable fuels were exempted from RFS obligations. EPA is now proposing to fully reallocate this volume ... Proposed approach one: EPA would divide the additional 2025 SRE volume equally between the 2026 and 2027 compliance years. ... Proposed approach two: EPA would reallocate all the additional 2025 SRE volume to the 2027 compliance year",
+    "publisher": "EPA",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel_v1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-08-28",
+   "what": "The Department of Energy's loan to Montana Renewables, agreed at up to USD 1.44 billion in January 2025, was cut to at most USD 815.8 million, and all of that has been paid out: about USD 781.8 million in February 2025, and USD 34.0 million after the change of August 2026, in place of a second part of up to USD 658.0 million.",
+   "kind": "loan, guarantee, award or programme",
+   "rank": 1,
+   "parties": "Montana Renewables; US Department of Energy; Calumet",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000036/clmt-20260930.htm",
+     "title": "Calumet quarterly report for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "executed a Loan Guarantee Agreement (the “DOE Loan”) for a $1.44 billion guaranteed loan facility ... the first tranche of approximately $781.8 million disbursed on February 18, 2025 ... On August 28, 2026, MRL and the DOE entered into the First Amendment to the DOE Loan ... which reduced the amount available under the second tranche from $658.0 million to $34.0 million ... the Company and DOE reduced the maximum principal amount under the DOE Loan to $815.8 million. The Company received proceeds of $34.0 million upon completion of the First Amendment to DOE Loan."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "executed a Loan Guarantee Agreement (the “DOE Loan”) for a $1.44 billion guaranteed loan facility ... the first tranche of approximately $781.8 million disbursed on February 18, 2025 ... On August 28, 2026, MRL and the DOE entered into the First Amendment to the DOE Loan ... which reduced the amount available under the second tranche from $658.0 million to $34.0 million ... the Company and DOE reduced the maximum principal amount under the DOE Loan to $815.8 million. The Company received proceeds of $34.0 million upon completion of the First Amendment to DOE Loan.",
+   "checked": {
+    "by": "second reader, biodiesel_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-01",
+    "what": "The loan shrank because the project did: USD 137 million is left to spend on the plant's expansion, in place of the USD 1.2 billion first planned, since it reuses equipment of the refinery next door. The expansion no longer needs equity from outside investors.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000029/montanarenewablesannounces.htm"
+    ],
+    "said": "Remaining project capital for this expansion reduced to $137 million from the $1.2 billion contemplated in the original Phase 2 plan, driven by the repurposing of proven equipment from the adjacent Calumet Montana Refining asphalt facility ... The amended structure requires no third-party equity",
+    "publisher": "Calumet",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-08-03",
+   "what": "EPA decided six small refinery petitions for 2023 and 2024, with one full and two half exemptions.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 3,
+   "parties": "EPA; four small refineries",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/renewable-fuel-standard/august-3-2026-decisions-petitions-rfs-small-refinery-exemptions",
+     "title": "August 3, 2026 Decisions on Petitions for RFS Small Refinery Exemptions",
+     "page_age": "",
+     "passages": [
+      "On August 3, 2026, EPA announced its decisions on six individual small refinery exemption petitions from four refineries ... for the 2023 and 2024 compliance years. ... granting full (100 percent) exemptions to one petition, granting partial (50 percent) exemptions to two petitions"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "On August 3, 2026, EPA announced its decisions on six individual small refinery exemption petitions from four refineries ... for the 2023 and 2024 compliance years. ... granting full (100 percent) exemptions to one petition, granting partial (50 percent) exemptions to two petitions",
+   "checked": {
+    "by": "second reader, biodiesel_v1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-08-31",
+    "what": "EPA reissued one of the partial exemptions for 2024.",
+    "pages": [
+     "https://www.epa.gov/renewable-fuel-standard/august-31-2026-decisions-petitions-rfs-small-refinery-exemptions"
+    ],
+    "said": "EPA is also reissuing a partial exemption for one petition for the 2024 compliance year that was originally issued in the August 3, 2026 SRE Decisions Action.",
+    "publisher": "EPA",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel_v1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-07-14",
+   "what": "EPA let Chevron's Geismar plant earn credits on fuels made from CoverCress oil: D4 credits for renewable diesel and jet fuel, and D5 credits only for renewable naphtha and LPG.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 3,
+   "parties": "EPA; Chevron; CoverCress",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/system/files/documents/2026-07/reg-chevron-geismar-covercress-renewable-fuel-determination-ltr-2026-07.pdf",
+     "title": "EPA determination letter on the Chevron Geismar CoverCress pathways",
+     "page_age": "",
+     "passages": [
+      "July 14, 2026 ... renewable diesel and jet fuel produced through the Chevron Geismar CoverCress Pathways qualify under the Clean Air Act (CAA) for D code 4 RINs, and renewable naphtha and LPG produced through the Chevron Geismar CoverCress Pathways qualify under the CAA for D code 5 RINs, assuming the fuel meets the definitional and other criteria for renewable fuel"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v2",
+      "day": "2026-12-22"
+     }
+    },
+    {
+     "url": "https://www.epa.gov/renewable-fuel-standard/approved-pathways-renewable-fuel",
+     "title": "Approved Pathways for Renewable Fuel",
+     "page_age": "",
+     "passages": [
+      "Chevron Geismar (pdf) (870.27 KB, July 14, 2026) Renewable Diesel, Jet Fuel, Naphtha, LPG CoverCress Oil 4/5 7/14/2026"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "July 14, 2026 ... renewable diesel and jet fuel produced through the Chevron Geismar CoverCress Pathways qualify under the Clean Air Act (CAA) for D code 4 RINs, and renewable naphtha and LPG produced through the Chevron Geismar CoverCress Pathways qualify under the CAA for D code 5 RINs, assuming the fuel meets the definitional and other criteria for renewable fuel",
+   "checked": {
+    "by": "second reader, biodiesel_v2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-07-14",
+    "what": "EPA let Chevron's Geismar plant earn credits on fuels made from CoverCress oil: D4 credits for renewable diesel and jet fuel, and D5 credits only for renewable naphtha and LPG.",
+    "pages": [
+     "https://www.epa.gov/system/files/documents/2026-07/reg-chevron-geismar-covercress-renewable-fuel-determination-ltr-2026-07.pdf"
+    ],
+    "said": "July 14, 2026 ... renewable diesel and jet fuel produced through the Chevron Geismar CoverCress Pathways qualify under the Clean Air Act (CAA) for D code 4 RINs, and renewable naphtha and LPG produced through the Chevron Geismar CoverCress Pathways qualify under the CAA for D code 5 RINs, assuming the fuel meets the definitional and other criteria for renewable fuel",
+    "publisher": "EPA",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel_v2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-07-10",
+   "what": "The IRS raised the most a gallon can earn under the 45Z clean fuel credit to USD 1.09 for 2026, from USD 1.00, for a plant that meets its wage and apprentice rules.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "IRS; Darling Ingredients",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/916540/000091654026000029/dar-20261003.htm",
+     "title": "Darling Ingredients quarterly report for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "on July 10, 2026, the Internal Revenue Service released Notice 2026-41, announcing the 2026 calendar year inflation adjustment factor ... Specifically, the base credit for on-road transportation fuel is increased to $1.09 per gallon (from $1.00 per gallon) and SAF is $1.09 per gallon for amounts produced in 2026 ... provided the fuel is produced at a qualified facility meeting the prevailing wage and apprenticeship requirements. ... the IR Act's 45Z"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "on July 10, 2026, the Internal Revenue Service released Notice 2026-41, announcing the 2026 calendar year inflation adjustment factor ... Specifically, the base credit for on-road transportation fuel is increased to $1.09 per gallon (from $1.00 per gallon) and SAF is $1.09 per gallon for amounts produced in 2026 ... provided the fuel is produced at a qualified facility meeting the prevailing wage and apprenticeship requirements. ... the IR Act's 45Z",
+   "checked": {
+    "by": "second reader, biodiesel_v3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "The credit goes to the maker of the fuel and is scaled by an emissions factor for each fuel. It covers fuel made in the US and sold by 31 December 2029, and since 2026 only from feedstock of the US, Mexico or Canada.",
+    "pages": [
+     "https://www.irs.gov/credits-deductions/clean-fuel-production-credit"
+    ],
+    "said": "The credit is for clean transportation fuel produced domestically and sold between January 1, 2025 and December 31, 2029. ... any clean transportation fuel produced after December 31, 2025 must be exclusively derived from feedstocks either produced or grown in the United States, Mexico, or Canada. ... The credit is equal to the product of: the applicable amount per gallon (or gallon equivalent) for any transportation fuel that is produced by the taxpayer at a qualified facility, and sold by the taxpayer in a qualified sale during the taxable year, and the emissions factor for such fuel",
+    "publisher": "IRS",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-07",
+   "what": "XCF Global restarted its New Rise Reno plant in Nevada after a stop.",
+   "kind": "construction, first operation or restart step",
+   "rank": 3,
+   "parties": "XCF Global",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226053814/ex99-1.htm",
+     "title": "XCF Global Advances Renewable Fuels Growth Strategy and Plans OTC Transition Following Nasdaq Delisting Notice",
+     "page_age": "",
+     "passages": [
+      "Following the July restart at New Rise Renewables Reno, monthly renewable diesel production increased from approximately 0.55 million gallons in July to 1.01 million gallons in August and 1.35 million gallons in September."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Following the July restart at New Rise Renewables Reno, monthly renewable diesel production increased from approximately 0.55 million gallons in July to 1.01 million gallons in August and 1.35 million gallons in September.",
+   "checked": {
+    "by": "second reader, biodiesel_v3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-14",
+    "what": "The plant is running and had made more than 4.4 million gallons since the restart.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/ex99-1.htm"
+    ],
+    "said": "Since restarting Reno in July, our team has produced more than 4.4 million gallons of renewable fuel.",
+    "publisher": "XCF Global",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-07",
+   "what": "Hawaii became the fifth state with a clean fuel standard, after California, Oregon, Washington and New Mexico, to cut transport emissions 10 percent from their 2019 level by 2035.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "State of Hawaii",
+   "sources": [
+    {
+     "url": "https://cleanfuels.org/clean-fuels-welcomes-hawaii-clean-fuel-standard-for-alternative-fuels/",
+     "title": "Clean Fuels Welcomes Hawaii Clean Fuel Standard for Alternative Fuels",
+     "page_age": "",
+     "passages": [
+      "applauds Hawaii Governor Josh Green, M.D., for signing legislation to create a clean fuel standard for the State of Hawaii. ... develop regulations to reduce transportation emissions by 10% from 2019 levels by 2035 and no less than 50% by 2045. ... Hawaii becomes the fifth state to pass a clean fuel standard, alongside California, Oregon, Washington and New Mexico."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "applauds Hawaii Governor Josh Green, M.D., for signing legislation to create a clean fuel standard for the State of Hawaii. ... develop regulations to reduce transportation emissions by 10% from 2019 levels by 2035 and no less than 50% by 2045. ... Hawaii becomes the fifth state to pass a clean fuel standard, alongside California, Oregon, Washington and New Mexico.",
+   "checked": {
+    "by": "second reader, biodiesel_v1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-07-16",
+    "what": "The state must adopt the programme's rules by 1 January 2028, and it starts on 1 January 2029.",
+    "pages": [
+     "https://cleanfuels.org/clean-fuels-welcomes-hawaii-clean-fuel-standard-for-alternative-fuels/"
+    ],
+    "said": "HDOT must adopt program rules by Jan. 1, 2028, with implementation beginning Jan. 1, 2029.",
+    "publisher": "Clean Fuels Alliance America",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel_v1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-06-10",
+   "what": "The D4 credit, which biomass-based diesel earns whether made in the US or imported, traded at USD 2.41 on 4 June 2026, close to its record of 2021 and about twice its value at the start of the year. That is a market price for one day, from Bloomberg. At 1.5 credits a gallon of biodiesel and 1.6 to 1.7 a gallon of renewable diesel, the credits were worth more than USD 3.50 a gallon.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "EIA",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=67765",
+     "title": "EIA Today in Energy, 10 June 2026",
+     "page_age": "",
+     "passages": [
+      "Data source: Bloomberg L.P. ... Compliance credits for biomass-based diesel and ethanol have doubled in value since the start of this year. ... RINs are credits generated when biofuels are produced or imported ... As of June 4, biomass-based diesel (D4) RINs traded at $2.41 and ethanol (D6) RINs traded at $2.37, both close to their all-time highs set in 2021. Because one gallon (gal) generates 1.5 RINs for biodiesel and 1.6 RINs to 1.7 RINs for renewable diesel, these fuels currently generate more than $3.50/gal of credits."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Data source: Bloomberg L.P. ... Compliance credits for biomass-based diesel and ethanol have doubled in value since the start of this year. ... RINs are credits generated when biofuels are produced or imported ... As of June 4, biomass-based diesel (D4) RINs traded at $2.41 and ethanol (D6) RINs traded at $2.37, both close to their all-time highs set in 2021. Because one gallon (gal) generates 1.5 RINs for biodiesel and 1.6 RINs to 1.7 RINs for renewable diesel, these fuels currently generate more than $3.50/gal of credits.",
+   "checked": {
+    "by": "second reader, biodiesel_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-10-15",
+    "what": "EPA's own price series measures something else: the average over a week of the trades reported to it, weighted by volume and with outliers left out. Its peak can therefore differ, in level and in date, from a price quoted for one day.",
+    "pages": [
+     "https://www.epa.gov/fuels-registration-reporting-and-compliance-help/rin-trades-and-price-information"
+    ],
+    "said": "The RIN Price chart below shows historical, weekly, volume-weighted average RIN price data for separated RINs by transfer date. ... The following price filters are applied to the dataset to remove the outliers ... Last updated on October 15, 2026",
+    "publisher": "EPA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-05-07",
+   "what": "The US exported nearly 50,000 barrels a day of renewable diesel and other biofuels in the second half of 2025, about 20 percent of what it made of them, half of it to Canada.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "EIA",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=67665",
+     "title": "EIA Today in Energy, 7 May 2026",
+     "page_age": "",
+     "passages": [
+      "The United States exported nearly 50,000 barrels per day (b/d) of renewable diesel and other biofuels-a category which includes sustainable aviation fuel (SAF)-in the second half of 2025 (2H25), about 20% of the combined production for those fuels. About half of these exports went to Canada, with the rest mostly going to Europe."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The United States exported nearly 50,000 barrels per day (b/d) of renewable diesel and other biofuels-a category which includes sustainable aviation fuel (SAF)-in the second half of 2025 (2H25), about 20% of the combined production for those fuels. About half of these exports went to Canada, with the rest mostly going to Europe.",
+   "checked": {
+    "by": "second reader, biodiesel_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-03-27",
+    "what": "EPA's count of D4 credits generated includes those for exported fuel, and the companies that export it must turn in credits of their own, so the count is larger than what is left for fuel suppliers in the US.",
+    "pages": [
+     "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf"
+    ],
+    "said": "RINs include those retired by companies with a renewable volume obligation (RVO) as a gasoline/diesel fuel importer or refiner, as well as RINs retired by companies with an RVO as renewable fuel exporters. ... The total number of RINs generated includes those RINs generated for exported fuel.",
+    "publisher": "EPA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-04-02",
+   "what": "Phillips 66 gave notice to end its supply and offtake agreement with XCF Global's Reno plant.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 3,
+   "parties": "Phillips 66; XCF Global",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226052518/form10-q.htm",
+     "title": "XCF Global quarterly report for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "In May 2025, New Rise Reno began selling renewable diesel under its Supply and Offtake Agreement with Phillips 66 (the “P66 Agreement”). On April 2, 2026, P66 delivered notice to New Rise Reno of termination of the P66 Agreement"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "In May 2025, New Rise Reno began selling renewable diesel under its Supply and Offtake Agreement with Phillips 66 (the “P66 Agreement”). On April 2, 2026, P66 delivered notice to New Rise Reno of termination of the P66 Agreement",
+   "checked": {
+    "by": "second reader, biodiesel_v3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-16",
+    "what": "The agreement ended on 1 May 2026. The two sides still disagree over who owns the feedstock and how much Phillips 66 is owed for it, and are in settlement talks.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2019793/000149315226052518/form10-q.htm"
+    ],
+    "said": "the P66 Agreement was terminated as of May 1, 2026. ... The parties disagree over whether title to the feedstock has transferred to New Rise Renewables and over the amount that Phillips 66 is owed in connection with the feedstock. As of the date of this filing, New Rise Renewables and Phillips 66 continue to discuss the settlement of this matter. ... Date: November 16, 2026",
+    "publisher": "XCF Global",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-04-01",
+   "what": "EPA's rule for 2026 and 2027, published on 1 April 2026, cut the default credit for a gallon of renewable diesel from 1.7 RINs to 1.5, the same as biodiesel, from 1 January 2027. EPA expects most renewable diesel to earn 1.6 in 2027 all the same, since a maker can apply for a higher value.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "EPA",
+   "sources": [
+    {
+     "url": "https://www.federalregister.gov/documents/full_text/text/2026/04/01/2026-06275.txt",
+     "title": "Renewable Fuel Standard (RFS) Program: Standards for 2026 and 2027",
+     "page_age": "",
+     "passages": [
+      "[Federal Register Volume 91, Number 62 (Wednesday, April 1, 2026)] ... we expect most renewable diesel will generate 1.6 RINs/gallon in 2027 through the equivalence value application process. ... we are reducing the equivalence value for renewable diesel specified in 40 CFR 80.1415(b) from 1.7 to 1.5 ... We are therefore delaying the effective date for the new equivalence values in this action for renewable diesel (1.5), renewable jet fuel (1.5), and renewable naphtha (1.4) to January 1, 2027. ... an equivalence value of 1.5 for biodiesel"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v2",
+      "day": "2026-12-22"
+     }
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1337298/000143774926035902/ff20260930_10q.htm",
+     "title": "FutureFuel quarterly report for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "On March 27, 2026, the EPA finalized the “Set 2” RFS volumes ... The rule reduced the RIN equivalency factor for renewable diesel from 1.7 to 1.5 (from a revenue advantage on every gallon sold of 13% to 6%) (the same as biodiesel) effective January 1, 2027"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "[Federal Register Volume 91, Number 62 (Wednesday, April 1, 2026)] ... we expect most renewable diesel will generate 1.6 RINs/gallon in 2027 through the equivalence value application process. ... we are reducing the equivalence value for renewable diesel specified in 40 CFR 80.1415(b) from 1.7 to 1.5 ... We are therefore delaying the effective date for the new equivalence values in this action for renewable diesel (1.5), renewable jet fuel (1.5), and renewable naphtha (1.4) to January 1, 2027. ... an equivalence value of 1.5 for biodiesel",
+   "checked": {
+    "by": "second reader, biodiesel_v2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-04-01",
+    "what": "EPA's rule for 2026 and 2027, published on 1 April 2026, cut the default credit for a gallon of renewable diesel from 1.7 RINs to 1.5, the same as biodiesel, from 1 January 2027. EPA expects most renewable diesel to earn 1.6 in 2027 all the same, since a maker can apply for a higher value.",
+    "pages": [
+     "https://www.federalregister.gov/documents/full_text/text/2026/04/01/2026-06275.txt"
+    ],
+    "said": "[Federal Register Volume 91, Number 62 (Wednesday, April 1, 2026)] ... we expect most renewable diesel will generate 1.6 RINs/gallon in 2027 through the equivalence value application process. ... we are reducing the equivalence value for renewable diesel specified in 40 CFR 80.1415(b) from 1.7 to 1.5 ... We are therefore delaying the effective date for the new equivalence values in this action for renewable diesel (1.5), renewable jet fuel (1.5), and renewable naphtha (1.4) to January 1, 2027. ... an equivalence value of 1.5 for biodiesel",
+    "publisher": "EPA (Federal Register)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel_v2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-04",
+   "what": "Hawaii Renewables began commercial operations at its new plant beside Par Pacific's Hawaii refinery.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "Par Pacific; Mitsubishi; ENEOS",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/821483/000082148326000022/parr-20260930.htm",
+     "title": "Par Pacific Form 10-Q for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "In April 2026, Hawaii Renewables, LLC (“Hawaii Renewables”), our joint venture with Alohi Renewable Energy LLC (“Alohi”), an entity owned by Mitsubishi Corporation and ENEOS Corporation, commenced operations at the new renewable fuels facility co-located with our Hawaii refinery (“Renewable Fuels Facility”). The Renewable Fuels Facility is designed to produce approximately 61 million gallons annually of renewable diesel, sustainable aviation fuel, renewable naphtha, and low-carbon liquefied petroleum gas"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "In April 2026, Hawaii Renewables, LLC (“Hawaii Renewables”), our joint venture with Alohi Renewable Energy LLC (“Alohi”), an entity owned by Mitsubishi Corporation and ENEOS Corporation, commenced operations at the new renewable fuels facility co-located with our Hawaii refinery (“Renewable Fuels Facility”). The Renewable Fuels Facility is designed to produce approximately 61 million gallons annually of renewable diesel, sustainable aviation fuel, renewable naphtha, and low-carbon liquefied petroleum gas",
+   "checked": {
+    "by": "second reader, biodiesel 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-04",
+    "what": "Hawaii Renewables began commercial operations at its new plant beside Par Pacific's Hawaii refinery.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/821483/000082148326000022/parr-20260930.htm"
+    ],
+    "said": "In April 2026, Hawaii Renewables, LLC (“Hawaii Renewables”), our joint venture with Alohi Renewable Energy LLC (“Alohi”), an entity owned by Mitsubishi Corporation and ENEOS Corporation, commenced operations at the new renewable fuels facility co-located with our Hawaii refinery (“Renewable Fuels Facility”). The Renewable Fuels Facility is designed to produce approximately 61 million gallons annually of renewable diesel, sustainable aviation fuel, renewable naphtha, and low-carbon liquefied petroleum gas",
+    "publisher": "Par Pacific",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-03-27",
+   "what": "EPA required 9.07 billion RINs of biomass-based diesel for 2026 and 9.20 billion for 2027, and spread 70 percent of the 2023 to 2025 small refinery exemptions over the two years; a RIN is a credit for one ethanol-equivalent gallon.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "EPA",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/renewable-fuel-standard/final-renewable-fuel-standards-2026-and-2027",
+     "title": "Final Renewable Fuel Standards for 2026 and 2027",
+     "page_age": "",
+     "passages": [
+      "On March 27, 2026, EPA announces a final rule to establish required Renewable Fuel Standard volumes and percentage standards for 2026 and 2027, which include 70 percent reallocation of small refinery exemptions granted for 2023-2025. ... Biomass-based diesel n/a 8.86 8.95 0.21 0.25 9.07 9.20 ... Note: All volumes in billion RINs. One RIN is equivalent to one ethanol-equivalent gallon of renewable fuel."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "On March 27, 2026, EPA announces a final rule to establish required Renewable Fuel Standard volumes and percentage standards for 2026 and 2027, which include 70 percent reallocation of small refinery exemptions granted for 2023-2025. ... Biomass-based diesel n/a 8.86 8.95 0.21 0.25 9.07 9.20 ... Note: All volumes in billion RINs. One RIN is equivalent to one ethanol-equivalent gallon of renewable fuel.",
+   "checked": {
+    "by": "second reader, biodiesel_v1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-03",
+    "what": "Refiners and biofuel groups are challenging the rule in the D.C. Circuit, where their petitions remain pending.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000043/cvi-20260930.htm"
+    ],
+    "said": "Numerous refiners, including Coffeyville Resources Refining & Marketing, LLC and WRC, biofuels groups and others filed petitions for review of the 2026/2027 RFS Final Rule in the D.C. Circuit, which petitions remain pending and in their early stages.",
+    "publisher": "CVR Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel_v1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-03-27",
+   "what": "EPA chose not to cut credits for imported biofuel and feedstock in 2026 and 2027, and said they are to earn half the credit from 2028.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "EPA",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/system/files/documents/2026-03/set-2-detailed-fact-sheet.pdf",
+     "title": "Renewable Fuel Standard Set 2 detailed fact sheet",
+     "page_age": "",
+     "passages": [
+      "Additionally, starting in 2028 in “Set 3,” imported feedstock and biofuels will receive half the renewable fuel credit relative to domestically produced biofuels using domestic feedstock. ... In this rule, EPA is not finalizing the proposed provisions to reduce the number of RINs generated for imported biofuels and biofuels produced from imported feedstocks."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "Additionally, starting in 2028 in “Set 3,” imported feedstock and biofuels will receive half the renewable fuel credit relative to domestically produced biofuels using domestic feedstock. ... In this rule, EPA is not finalizing the proposed provisions to reduce the number of RINs generated for imported biofuels and biofuels produced from imported feedstocks.",
+   "checked": {
+    "by": "second reader, biodiesel_v1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-03-27",
+    "what": "The cut from 2028 needs a further rule.",
+    "pages": [
+     "https://www.epa.gov/system/files/documents/2026-03/set-2-detailed-fact-sheet.pdf"
+    ],
+    "said": "EPA intends to finalize regulatory provisions that will reduce the number of RINs generated for imported biofuels and biofuels produced from imported feedstocks beginning in 2028 in a future action.",
+    "publisher": "EPA",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel_v1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-03-27",
+   "what": "EPA counted 2,513,591,893 D4 and D5 credits left over from 2024 that could be used toward the volumes of 2025, up from 1,012 million a year before. EPA could not work out how many would be left for 2026 and 2027, and assumed the same number would carry over again.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "EPA",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf",
+     "title": "EPA Regulatory Impact Analysis for the 2026 and 2027 renewable fuel standards",
+     "page_age": "",
+     "passages": [
+      "Non-cellulosic advanced biofuelc D4+D5 2,513,591,893 0 2,513,591,893 ... Represents the effective number of 2024 carryover RINs that are available for compliance with the 2025 standards ... we are unable to provide a quantitative analysis of the number of carryover RINs that may be available for compliance with the 2026 and 2027 standards.54 However, if we assume that the uncertainties result in neither a net gain nor net loss of excess RINs for 2025 ... 2023 70 13 1,124 1,012"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Non-cellulosic advanced biofuelc D4+D5 2,513,591,893 0 2,513,591,893 ... Represents the effective number of 2024 carryover RINs that are available for compliance with the 2025 standards ... we are unable to provide a quantitative analysis of the number of carryover RINs that may be available for compliance with the 2026 and 2027 standards.54 However, if we assume that the uncertainties result in neither a net gain nor net loss of excess RINs for 2025 ... 2023 70 13 1,124 1,012",
+   "checked": {
+    "by": "second reader, biodiesel_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-10-01",
+    "what": "Credits of 2024 could be used only until the deadline for 2025, which was 1 October 2026. Credits of 2025 have taken their place and expire if they are not used for 2026. The deadline for 2026 is 31 March 2027, and EPA's proposal of October 2026 to raise the volumes will move it later.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-10-16/html/2026-21155.htm"
+    ],
+    "said": "For the 2026 compliance year, the current compliance reporting deadline is March 31, 2027. As a result of this proposed rule, and per the RFS regulations, the 2026 compliance reporting deadline will be extended ... the 2025 compliance reporting deadline of October 1, 2026. ... RINs, which can be used to demonstrate compliance for the year in which they are generated and the subsequent compliance year. ... 2025 carryover RINs must be used for compliance in 2026 or they will expire.",
+    "publisher": "EPA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-03-27",
+   "what": "EPA projected what a gallon would cost at the plant gate in 2026, by raw material and before tax credits. For renewable diesel it put USD 4.37 from soybean oil, USD 3.80 from corn oil and USD 3.56 from waste fats and used cooking oil. For biodiesel it put USD 3.64, USD 3.10 and USD 2.88.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "EPA",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf",
+     "title": "EPA Regulatory Impact Analysis for the 2026 and 2027 renewable fuel standards",
+     "page_age": "",
+     "passages": [
+      "Table 2.1.3.1-1: Projected Biodiesel Plant Gate Prices (nominal $/gal) Projected Production Cost 2026 2027 Soybean Oil 3.64 3.49 Corn Oil 3.10 2.99 FOG 2.88 2.78 ... Table 2.1.3.2-1: Projected Renewable Diesel Plant Gate Prices (nominal $/gal) Feedstock 2026 2027 Soybean Oil 4.37 4.22 Corn Oil 3.80 3.68 FOG 3.56 3.46 ... the production costs must be considered along with the Federal subsidy amounts"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Table 2.1.3.1-1: Projected Biodiesel Plant Gate Prices (nominal $/gal) Projected Production Cost 2026 2027 Soybean Oil 3.64 3.49 Corn Oil 3.10 2.99 FOG 2.88 2.78 ... Table 2.1.3.2-1: Projected Renewable Diesel Plant Gate Prices (nominal $/gal) Feedstock 2026 2027 Soybean Oil 4.37 4.22 Corn Oil 3.80 3.68 FOG 3.56 3.46 ... the production costs must be considered along with the Federal subsidy amounts",
+   "checked": {
+    "by": "second reader, biodiesel_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-10-28",
+    "what": "Soybean oil averaged USD 0.67 a pound on the Chicago market in the first nine months of 2026, against USD 0.49 a year before.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000037/psx-20260930.htm"
+    ],
+    "said": "Nine Months Ended September 30 2026 2025 2026 2025 ... Chicago Board of Trade (CBOT) soybean oil (dollars per pound) $ 0.70 0.53 0.67 0.49",
+    "publisher": "Phillips 66",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-03-27",
+   "what": "EPA estimated what the 45Z tax credit is worth a gallon by raw material, for its own analysis and in 2024 dollars. Renewable diesel would earn USD 0.52 from soybean oil, USD 0.29 from canola oil, USD 0.65 from tallow, USD 0.66 from used cooking oil and USD 0.75 from distillers corn oil. Biodiesel would earn USD 0.62, USD 0.35, USD 0.63, USD 0.80 and USD 0.80. What a maker is paid differs from plant to plant.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "EPA",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf",
+     "title": "EPA Regulatory Impact Analysis for the 2026 and 2027 renewable fuel standards",
+     "page_age": "",
+     "passages": [
+      "We estimate the tax credits in 2024 dollars. ... Table 2.1-2: 45Z Carbon Intensity and Tax Credit Estimates Used in This Analysis ... Soybean Oil Biodiesel 19 $0.62 Soybean Oil Renewable Diesel 24 $0.52 Canola Oil Biodiesel 32 $0.35 Canola Oil Renewable Diesel 35 $0.29 Tallow Biodiesel 19 $0.63 Tallow Renewable Diesel 17 $0.65 Used Cooking Oil Biodiesel 10 $0.80 Used Cooking Oil Renewable Diesel 17 $0.66 Distillers Corn Oil Biodiesel 10 $0.80 Distillers Corn Oil Renewable Diesel 12 $0.75 ... the actual credit values will differ for individual taxpayers"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "We estimate the tax credits in 2024 dollars. ... Table 2.1-2: 45Z Carbon Intensity and Tax Credit Estimates Used in This Analysis ... Soybean Oil Biodiesel 19 $0.62 Soybean Oil Renewable Diesel 24 $0.52 Canola Oil Biodiesel 32 $0.35 Canola Oil Renewable Diesel 35 $0.29 Tallow Biodiesel 19 $0.63 Tallow Renewable Diesel 17 $0.65 Used Cooking Oil Biodiesel 10 $0.80 Used Cooking Oil Renewable Diesel 17 $0.66 Distillers Corn Oil Biodiesel 10 $0.80 Distillers Corn Oil Renewable Diesel 12 $0.75 ... the actual credit values will differ for individual taxpayers",
+   "checked": {
+    "by": "second reader, biodiesel_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-09",
+    "what": "FutureFuel, a biodiesel maker in Arkansas, booked USD 11,167 thousand of the credit in the first nine months of 2026 and sold 23.0 million gallons, so the credit came to about half a dollar a gallon.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1337298/000143774926035902/ff20260930_10q.htm"
+    ],
+    "said": "The Company recognized CFPC of $6,279 and $0 for the three months ended, and $11,167 and $2,483 for the nine months ended, September 30, 2026 and 2025, respectively. ... sales volume increased 14.0 million gallons to 23.0 million.",
+    "publisher": "FutureFuel",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-03-27",
+   "what": "Biodiesel and renewable diesel are two fuels: they are made from the same fats and oils, but by a much different process.",
+   "kind": "other",
+   "rank": 2,
+   "parties": "EPA; EIA",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf",
+     "title": "EPA Regulatory Impact Analysis for the 2026 and 2027 renewable fuel standards",
+     "page_age": "",
+     "passages": [
+      "While renewable diesel is produced using a much different process than biodiesel, it uses the same feedstocks"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "While renewable diesel is produced using a much different process than biodiesel, it uses the same feedstocks",
+   "checked": {
+    "by": "second reader, biodiesel_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2025-06-04",
+    "what": "Renewable diesel is chemically equivalent to petroleum diesel, so an engine can run on it at any concentration. Biodiesel differs from it, and is typically blended into petroleum diesel at 20% or less for vehicles.",
+    "pages": [
+     "https://www.eia.gov/todayinenergy/detail.php?id=65424"
+    ],
+    "said": "Renewable diesel can be used in diesel engines in any concentration because it is chemically equivalent to petroleum-based distillate fuel, and biodiesel is typically blended with petroleum distillate at concentrations of 20% or less for vehicle consumption because of some chemical differences.",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-03-02",
+   "what": "Iran closed the Strait of Hormuz, and tanker rates from the Middle East to Asia rose that month to the highest since at least November 2005.",
+   "kind": "other",
+   "rank": 1,
+   "parties": "Iran; EIA",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=67386",
+     "title": "EIA Today in Energy, 26 March 2026",
+     "page_age": "",
+     "passages": [
+      "In March 2026, tanker rates for Very Large Crude Carriers (VLCCs) leaving the Middle East to Asia were the highest since at least November 2005, when data were first recorded. The price increase followed Iran's closure of the Strait of Hormuz on March 2."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "In March 2026, tanker rates for Very Large Crude Carriers (VLCCs) leaving the Middle East to Asia were the highest since at least November 2005, when data were first recorded. The price increase followed Iran's closure of the Strait of Hormuz on March 2.",
+   "checked": {
+    "by": "second reader, biodiesel_v3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-15",
+    "what": "US retail diesel rose from USD 3.722 a gallon in February 2026 to USD 5.501 in April and USD 6.291 in September, and averaged USD 5.905 in November.",
+    "pages": [
+     "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMD_EPD2D_PTE_NUS_DPG&f=M"
+    ],
+    "said": "2026 3.523 3.722 4.921 5.501 5.600 5.024 4.955 5.462 6.291 6.252 5.905 ... Release Date: 12/15/2026",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-02-27",
+   "what": "Delek US reported that its three biodiesel plants, at Crossett, Arkansas, Cleburne, Texas, and New Albany, Mississippi, stayed idle, as they had been since the second quarter of 2024. Together they can make 40 million gallons a year.",
+   "kind": "failure, fire or closure",
+   "rank": 2,
+   "parties": "Delek US",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1694426/000162828026012664/dk-20251231.htm",
+     "title": "Delek US annual report for 2025",
+     "page_age": "",
+     "passages": [
+      "three biodiesel facilities we own that are engaged in the production of biodiesel fuels and related activities, located in Crossett, Arkansas, Cleburne, Texas and New Albany, Mississippi. Our biodiesel facilities have 40 million gallons of annual capacity. During the second quarter of 2024, we made the decision to idle these biodiesel facilities, while exploring viable and sustainable alternatives."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "three biodiesel facilities we own that are engaged in the production of biodiesel fuels and related activities, located in Crossett, Arkansas, Cleburne, Texas and New Albany, Mississippi. Our biodiesel facilities have 40 million gallons of annual capacity. During the second quarter of 2024, we made the decision to idle these biodiesel facilities, while exploring viable and sustainable alternatives.",
+   "checked": {
+    "by": "second reader, biodiesel_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11",
+    "what": "Delek has sold the Cleburne plant. It still owns the other two and describes them as idled, with no date for a restart.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1694426/000162828026071515/dk-20260930.htm"
+    ],
+    "said": "Our refining segment also owns two biodiesel facilities involved in the production of biodiesel fuels and related activities, located in Crossett, Arkansas and New Albany, Mississippi. During the second quarter of 2024, we made the decision to idle the biodiesel facilities, while exploring viable and sustainable alternatives. In the fourth quarter of 2025, we sold our Cleburne, Texas facility.",
+    "publisher": "Delek US",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-02-20",
+   "what": "NXTClean Fuels, which still files as NEXT Renewable Fuels, reported that it had sold USD 499,000 of promissory notes with warrants to buy its common stock, out of USD 500,000 offered. One investor bought them, and the first sale was on 29 December 2025.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "NXTClean Fuels (NEXT Renewable Fuels); Lakeview RNG",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1755471/000110465926017631/xslFormDX01/primary_doc.xml",
+     "title": "NEXT Renewable Fuels, amended notice of an exempt offering (Form D/A)",
+     "page_age": "",
+     "passages": [
+      "NEXT Renewable Fuels, Inc. ... Date of First Sale 2025-12-29 ... promissory notes + warrants to purchase common stock ... Total Offering Amount $500,000 ... Total Amount Sold $499,000 ... Total Remaining to be Sold $1,000 ... enter the total number of investors who already have invested in the offering: 1"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "NEXT Renewable Fuels, Inc. ... Date of First Sale 2025-12-29 ... promissory notes + warrants to purchase common stock ... Total Offering Amount $500,000 ... Total Amount Sold $499,000 ... Total Remaining to be Sold $1,000 ... enter the total number of investors who already have invested in the offering: 1",
+   "checked": {
+    "by": "second reader, biodiesel_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "The renewable diesel and aviation fuel plant it plans at Port Westward, Oregon, has its local and state permits and still waits for the federal one.",
+    "pages": [
+     "https://nxtclean.com/projects-facilities/port-westward/"
+    ],
+    "said": "Local Facility Permits Approved ... State Facility Permits Approved ... Federal Facility Permit Pending",
+    "publisher": "NXTClean Fuels",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-02-19",
+   "what": "Montana Renewables and World Energy signed an agreement on aviation fuel deliveries.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 3,
+   "parties": "Montana Renewables; World Energy",
+   "sources": [
+    {
+     "url": "https://worldenergy.net/news-events/",
+     "title": "Montana Renewables and World Energy Join Forces to Drive Efficiency and Scale in Sustainable Aviation Fuel (SAF) Deliveries",
+     "page_age": "",
+     "passages": [
+      "Montana Renewables, LLC (MRL) and World Energy Clean Fuels LLC (World Energy) today announced a Sustainable Aviation Fuel (SAF) agreement"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Montana Renewables, LLC (MRL) and World Energy Clean Fuels LLC (World Energy) today announced a Sustainable Aviation Fuel (SAF) agreement",
+   "checked": {
+    "by": "second reader, biodiesel 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-02-19",
+    "what": "Montana Renewables and World Energy signed an agreement on aviation fuel deliveries.",
+    "pages": [
+     "https://worldenergy.net/news-events/"
+    ],
+    "said": "Montana Renewables, LLC (MRL) and World Energy Clean Fuels LLC (World Energy) today announced a Sustainable Aviation Fuel (SAF) agreement",
+    "publisher": "World Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-02-19",
+   "what": "LanzaJet, which makes jet fuel from ethanol, announced the first close of an equity round with a USD 135 million target, at a value of USD 650 million before the new money. International Airlines Group (IAG) and Shell led it, and Groupe ADP, LanzaTech and Mitsui took part. The shares sold in this close and an earlier UK government grant for a plant planned at Teesside come to USD 47 million together, and LanzaJet has not said how that divides.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "LanzaJet; IAG; Shell; Groupe ADP; LanzaTech; Mitsui; UK Department for Transport",
+   "sources": [
+    {
+     "url": "https://www.lanzajet.com/news-insights/lanzajet-announces-47m-in-new-capital-and-first-close-of-equity-round-at-650m-pre-money-valuation",
+     "title": "LanzaJet Announces $47M in New Capital and First Close of Equity Round at $650M Pre-Money Valuation",
+     "page_age": "",
+     "passages": [
+      "today announced the first close of an overall $135 million target equity investment round, at a $650 million pre-money enterprise valuation. The round is co-led by IAG and Shell, with participation from Groupe ADP, LanzaTech, and Mitsui ... LanzaJet was previously awarded a substantial grant from the UK Department for Transport’s Advanced Fuels Fund (AFF) to accelerate development of its Project Speedbird, a major SAF biorefinery in Teesside, United Kingdom. The first close of the equity round and the grant together provide LanzaJet with $47 million in capital."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "today announced the first close of an overall $135 million target equity investment round, at a $650 million pre-money enterprise valuation. The round is co-led by IAG and Shell, with participation from Groupe ADP, LanzaTech, and Mitsui ... LanzaJet was previously awarded a substantial grant from the UK Department for Transport’s Advanced Fuels Fund (AFF) to accelerate development of its Project Speedbird, a major SAF biorefinery in Teesside, United Kingdom. The first close of the equity round and the grant together provide LanzaJet with $47 million in capital.",
+   "checked": {
+    "by": "second reader, biodiesel_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-10-14",
+    "what": "The shares sold were Series A preferred stock. LanzaTech bought USD 2.0 million of them in February and about USD 1.0 million more in June 2026. In October LanzaJet was recapitalized, and LanzaTech received a warrant that would give it 66.67% of LanzaJet if USD 20.0 million of new secured notes is funded.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1843724/000162828026074002/lnza-20260930.htm"
+    ],
+    "said": "At the Initial Closing, the Company purchased 455,522 shares of Series A Preferred Stock from LanzaJet at a purchase price of $4.390563 per share, for an aggregate purchase price of $2.0 million ... On June 23, 2026, the Company purchased 227,761 additional shares ... approximately $1.0 million ... Upon exercise by LanzaTech, Inc. of the Class Y Warrant, LanzaTech, Inc. would own 66.67% of LanzaJet’s fully diluted shares, assuming $20.0 million of FSI Senior Secured Notes is funded",
+    "publisher": "LanzaTech",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-02-03",
+   "what": "Treasury and the IRS proposed the rules that carry out the changed clean fuel production credit, known as 45Z: the 2025 law runs it to the end of 2029, limits feedstock to the US, Mexico and Canada, and ends the higher rate for aviation fuel.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "Treasury; IRS",
+   "sources": [
+    {
+     "url": "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-the-clean-fuel-production-credit-under-the-one-big-beautiful-bill",
+     "title": "Treasury, IRS issue proposed regulations on the clean fuel production credit under the One, Big, Beautiful Bill",
+     "page_age": "",
+     "passages": [
+      "The new law made important changes to what is often referred to as the 45Z credit. ... OBBB changed the clean fuel production credit to: Extend the credit to Dec. 31, 2029; Limit feedstocks to those grown or produced in the US, Mexico, or Canada; ... Eliminate the special rate for sustainable aviation fuel;"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "The new law made important changes to what is often referred to as the 45Z credit. ... OBBB changed the clean fuel production credit to: Extend the credit to Dec. 31, 2029; Limit feedstocks to those grown or produced in the US, Mexico, or Canada; ... Eliminate the special rate for sustainable aviation fuel;",
+   "checked": {
+    "by": "second reader, biodiesel_v1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-09-08",
+    "what": "The proposed rules were still under final consideration at the IRS and Treasury.",
+    "pages": [
+     "https://www.irs.gov/newsroom/irs-issues-notice-on-45z-clean-fuel-production-tax-credit-to-support-domestic-biofuel-production-and-american-agriculture"
+    ],
+    "said": "The section 45Z proposed regulations, which were issued February 4, 2026 and are under final consideration by the IRS and Treasury Department",
+    "publisher": "IRS",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel_v1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2025-12",
+   "what": "CVR Energy turned the renewable diesel unit at its Wynnewood, Oklahoma, refinery back to making petroleum products, because the renewables business did not pay. The unit had been able to make about 80 million gallons a year.",
+   "kind": "failure, fire or closure",
+   "rank": 1,
+   "parties": "CVR Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000014/cvi-20251231.htm",
+     "title": "CVR Energy annual report for 2025",
+     "page_age": "",
+     "passages": [
+      "In December 2025, the Company reverted the renewable diesel unit (“RDU”) at the Wynnewood Refinery (defined below) back to hydrocarbon processing service, considering the unfavorable economics of the renewables business ... a RDU capable of producing approximately 80 million gallons of renewable diesel per year."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "In December 2025, the Company reverted the renewable diesel unit (“RDU”) at the Wynnewood Refinery (defined below) back to hydrocarbon processing service, considering the unfavorable economics of the renewables business ... a RDU capable of producing approximately 80 million gallons of renewable diesel per year.",
+   "checked": {
+    "by": "second reader, biodiesel_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-03",
+    "what": "In November 2026 the refinery still processed no soybean or corn oil. CVR keeps the option to switch the unit back.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000043/cvi-20260930.htm"
+    ],
+    "said": "While the Company maintains the option to switch back to renewable diesel service if incentivized to do so, it no longer refines renewable feedstocks, such as soybean oil, corn oil",
+    "publisher": "CVR Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v13",
+     "day": "2026-12-22"
+    }
+   }
+  }
+ ],
+ "leads": [],
+ "left_out": [],
+ "passes": [],
+ "gaps": []
+}

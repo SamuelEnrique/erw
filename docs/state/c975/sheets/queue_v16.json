@@ -1,0 +1,13 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.round",
+   "claim": "GridUnity: its latest funding round is federal grant award, to be matched in equal share by the company, as announced; its later pages give a somewhat lower sum, USD 49.5 million, 2024-10-18, from U.S. Department of Energy",
+   "url": "https://www.gridunity.com/resources/gridunitys-digital-project-awarded-49-5-million-in-federal-funding-to-accelerate-grid-interconnection",
+   "said": "October 18, 2024 ... project has been selected for the second round of funding through the U.S. Department of Energy's Grid Resilience and Innovation Partnerships (GRIP) Program. ... The DIGITAL project has been awarded $49.5 million in federal funding, with an equal recipient cost share commitment, for a total project investment of $99 million."
+  }
+ ]
+}

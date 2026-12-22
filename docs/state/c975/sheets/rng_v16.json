@@ -1,0 +1,25 @@
+{
+ "key": "rng",
+ "niche": "Renewable natural gas for transport (D3 RINs)",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Constellation: what it does in the niche: Power producer and energy supplier that agreed in May 2026 to buy a minority interest in five RNG plants of Pine Creek RNG and will market their gas. It names fuel for fleet vehicles as one use of RNG among others. The two may develop about 3.0 million MMBtu (million British thermal units) a year more. (as of 2026-05-14)",
+   "url": "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html",
+   "said": "(May 14, 2026) ... Constellation's purchase of a minority equity interest in five operating Pine Creek RNG production facilities. ... the agreement creates the framework for Constellation and Pine Creek to develop approximately 3.0 million MMBtus annually of additional RNG production. ... expanding sustainable natural gas solutions that help customers decarbonize without compromising reliability ... our ability to market the RNG production and environmental attributes will help Constellation more easily match supply to demand for gas decarbonization products that benefit our customers. ... It can also be used for on-site power consumption or fuel for fleet vehicles."
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-03: Almost all the natural gas that vehicles burn in California is already renewable, so RNG can grow there only as the use of gas in vehicles grows, and that rose by 5% in 2024 and 6% in 2023. EPA's table puts California's use of 2024 at 374.4 million ethanol-equivalent gallons, 99% of it renewable, against 77% in 2019.",
+   "url": "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf",
+   "said": "meaning that the total market has been saturated with renewable CNG/LNG. Table 2.1.2.1-1: CNG/LNG Usage in California and Oregon (million ethanol-equivalent gallons) 2019 2020 2021 2022 2023 2024 Total CNG/LNG 305.0 278.0 302.6 335.4 355.8 374.4 Year-over-year growth 7% -9% 9% 11% 6% 5% California Renewable CNG/LNG 236.1 256.9 295.9 323.3 344.2 370.6 Blend Rate 77% 92% 98% 96% 97% 99% ... Despite this saturation, volumes of renewable CNG/LNG can continue to rise as the overall CNG/LNG market grows."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Almost all the natural gas that vehicles burn in California is already renewable, so RNG can grow there only as the use of gas in vehicles grows, and that rose by 5% in 2024 and 6% in 2023. EPA's table puts California's use of 2024 at 374.4 million ethanol-equivalent gallons, 99% of it renewable, against 77% in 2019.\" is done, and nothing later changed it: EPA published the figures in March 2026, in the analysis beside its final rule for 2026 and 2027; 2024 is the latest year in them.",
+   "url": "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf",
+   "said": "CNG/LNG Usage in California and Oregon (million ethanol-equivalent gallons) 2019 2020 2021 2022 2023 2024"
+  }
+ ]
+}

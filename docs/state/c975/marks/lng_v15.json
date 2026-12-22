@@ -1,0 +1,46 @@
+{
+ "by": "second reader, lng v15",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.round": {
+   "mark": "wrong",
+   "why": "The page puts the $50 million into Glenfarne Alaska Partners LLC, not into Glenfarne Alaska LNG, LLC, which it names apart as the project's majority owner and developer; and the project's own newsroom has a later financing, of 30 September 2026: a South Korean investment of more than $50 billion in Alaska LNG was announced, its structure still to be settled (alaska-lng.com/newsroom)."
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "p1": {
+   "mark": "wrong",
+   "why": "The page does not say Rio Grande LNG, LLC owns the terminal, only that it holds the export permits with two sister companies; it gives Train 4 to Rio Grande LNG Train 4, LLC (GIP 50%, TotalEnergies 10%, NextDecade 40%) and Train 5 to Rio Grande LNG Train 5, LLC (GIP 50%, NextDecade 50%), and the claim leaves these owners out."
+  },
+  "e1": {
+   "mark": "wrong",
+   "why": "20.71 is the table's Operating column, not the permits of the nine plants: their Authorized column adds up to 24.56 (Freeport 3.10 authorized against 2.38 operating, Cameron 3.07 against 2.12, Golden Pass 2.57 against 0.86, Corpus Christi 4.46 against 3.99). The count of nine, the eleven and the 17.71 are as the page has them."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

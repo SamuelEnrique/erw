@@ -1,0 +1,182 @@
+{
+ "by": "second reader, rng_companies 2",
+ "day": "2026-12-21",
+ "marks": {
+  "c18.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c19.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c19.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c19.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c20.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c20.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c20.owner": {
+   "mark": "wrong",
+   "why": "the page says only that Novilla 'has been sponsored by' ERA Partners LLC, not that ERA owns it; the December 2021 release says a fund ERA advises, ERA Infra Fund I LP, made a majority equity investment, so it is a majority and not the whole"
+  },
+  "c20.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c21.role": {
+   "mark": "wrong",
+   "why": "the 17 biogas plants stand, but the page does not call biogas 'the raw form of RNG': it says RNG is 'also known as biogas or biomethane', gas processed until it is interchangeable with natural gas"
+  },
+  "c21.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c22.role": {
+   "mark": "wrong",
+   "why": "the page says only that the 'natural gas X15N' was shown on the 2026 tour beside the X15 and X10; it does not say that it is Cummins's natural gas engine, as if the only one, and says nothing of RNG"
+  },
+  "c22.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c23.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c23.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c23.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c24.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c24.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c25.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c25.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c25.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c26.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c26.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c26.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c27.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c27.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c27.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c27.round": {
+   "mark": "wrong",
+   "why": "the page says HASI's structured equity went into the Marathon project, so it is not a round of Viridi Energy itself, whose own equity on these pages is the USD 300+ million commitment led by Warburg Pincus"
+  },
+  "c28.role": {
+   "mark": "wrong",
+   "why": "the page gives the five plants, the four states and 1.5 million MMBtu, but does not say Pine Creek's plants run on landfill and digester gas (it names those only as sources of biogas in general); the company's home page (https://www.pinecreekrng.com/) does say it"
+  },
+  "c28.round": {
+   "mark": "wrong",
+   "why": "the page says Constellation agreed to buy a minority interest in five plants, which is a sale of part of the plants and not a funding round of Pine Creek RNG itself"
+  },
+  "c29.role": {
+   "mark": "wrong",
+   "why": "the page gives the 61 units, 38 operating, and the US work, but does not say that Waga Energy is a French company; it only lists France among its countries"
+  },
+  "c29.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c30.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c30.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c30.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c31.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c31.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c31.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c32.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "p1": {
+   "mark": "right",
+   "why": ""
+  },
+  "p2": {
+   "mark": "right",
+   "why": ""
+  },
+  "p3": {
+   "mark": "right",
+   "why": ""
+  },
+  "p4": {
+   "mark": "right",
+   "why": ""
+  },
+  "p5": {
+   "mark": "right",
+   "why": ""
+  },
+  "p6": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

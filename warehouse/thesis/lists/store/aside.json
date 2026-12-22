@@ -1,0 +1,245 @@
+{
+ "note": "Chain 975. Companies and events of the checked store that a niche's report leaves aside, each with its reason, by the readers' verdicts. Nothing is deleted: the store keeps the cells, and another niche may use them.",
+ "curt": {
+  "companies": [
+   {
+    "name": "PG&E Corporation",
+    "why": "the holding company of Pacific Gas and Electric Company, which has its own row; nothing on surplus power"
+   },
+   {
+    "name": "Vistra",
+    "why": "its row tells of a battery site that burned, not of surplus power"
+   },
+   {
+    "name": "Black Hills Corp.",
+    "why": "the former name of Bright Horizon Energy, which has its own row"
+   },
+   {
+    "name": "Leap",
+    "why": "its cited work is relief at the evening peak, when the solar surplus is gone"
+   },
+   {
+    "name": "Emerald AI",
+    "why": "its cited work cut use at the evening peak, when the solar surplus is gone"
+   }
+  ],
+  "ranks": [
+   {
+    "date": "2026-04-21",
+    "event": "Chief Judge Denise Casper",
+    "rank": 3,
+    "why": "permits of wind and solar projects at large, not surplus power"
+   },
+   {
+    "date": "2026-04-27",
+    "event": "The U.S. Department of the Interior announced an agreement under which Golden State Wind",
+    "rank": 3,
+    "why": "an offshore lease given up; it bears on no surplus of today"
+   },
+   {
+    "date": "2026-01-22",
+    "event": "The U.S. Department of Energy announced that its Office of Energy Dominance Financing",
+    "rank": 3,
+    "why": "federal loans at large"
+   },
+   {
+    "date": "2026-12-03",
+    "event": "The President signed H.R. 2347",
+    "rank": 2,
+    "why": "a law on affordability at large, below the events of the surplus itself"
+   },
+   {
+    "date": "2026-04",
+    "event": "CAISO curtailed 1,415,500 MWh",
+    "rank": 2,
+    "why": "the month before May, which leads"
+   },
+   {
+    "date": "2025-05-31",
+    "event": "CAISO's curtailment report put the wind and solar power",
+    "rank": 2,
+    "why": "the year before, told as background"
+   },
+   {
+    "date": "2026-03-05",
+    "event": "The California Public Utilities Commission issued Decision 26-02-057",
+    "rank": 3,
+    "why": "the same decision as the line of 26 February 2026"
+   },
+   {
+    "date": "2026-09-08",
+    "event": "The U.S. Environmental Protection Agency announced the last phase of the battery",
+    "rank": 3,
+    "why": "a fire's cleanup, not surplus power"
+   },
+   {
+    "date": "2026-12-01",
+    "event": "MN8 Energy, an owner of solar plants and batteries with a ba",
+    "rank": 3,
+    "why": "the purchase of a fund, not surplus power"
+   }
+  ],
+  "neighbors": {
+   "names": [
+    "Crusoe",
+    "Lunar Energy",
+    "Emerald AI",
+    "Base Power"
+   ],
+   "as": "which run computing sites or home devices, for which surplus power is one source among several"
+  }
+ },
+ "tc": {
+  "companies": [
+   {
+    "name": "California ISO",
+    "why": "the same operator as California Independent System Operator Corporation (CAISO), which has its own row"
+   },
+   {
+    "name": "Emerald AI",
+    "why": "serves datacenters, not power plants"
+   },
+   {
+    "name": "Critical Loop",
+    "why": "serves industrial power users, not power plants"
+   },
+   {
+    "name": "GridCARE",
+    "why": "it finds power for datacenters, which connect as load; the niche is power plants (both readers of time to connect try 4)"
+   },
+   {
+    "name": "Avangrid",
+    "why": "its cited work is a long-distance line, which the scope leaves out (both readers of time to connect try 5)"
+   },
+   {
+    "name": "Pattern Energy",
+    "why": "the same: a long-distance line"
+   }
+  ],
+  "ranks": [
+   {
+    "date": "2026-09",
+    "event": "FERC accepted PJM's plan for a one-time reliability backstop procurement",
+    "rank": 3,
+    "why": "the scope leaves out procurements of capacity to keep supply reliable (both readers of try 6)"
+   }
+  ],
+  "neighbors": {
+   "names": [
+    "AEP Texas",
+    "Grid United"
+   ],
+   "as": "which build the grid's own lines and not a plant's connection"
+  }
+ },
+ "lng": {
+  "companies": [],
+  "ranks": [
+   {
+    "date": "2025-10-08",
+    "event": "Venture Global Calcasieu Pass was told that an ICC tribunal had found it breached its duties",
+    "rank": 3,
+    "why": "the same finding as the line of that day on BP's damages"
+   }
+  ],
+  "neighbors": {
+   "names": [
+    "MidOcean Energy",
+    "Chart Industries",
+    "GHGSat"
+   ],
+   "as": "which own LNG plants abroad or sell equipment and measuring to the industry"
+  }
+ },
+ "uranium": {
+  "neighbors": {
+   "names": [
+    "Oklo",
+    "X-energy",
+    "Antares",
+    "Radiant",
+    "NANO Nuclear Energy",
+    "Constellation Energy"
+   ],
+   "as": "which build or run reactors and buy the fuel"
+  },
+  "companies": [],
+  "ranks": []
+ },
+ "ev": {
+  "neighbors": {
+   "names": [
+    "Mitra EV",
+    "L-Charge",
+    "SparkCharge",
+    "EV Realty",
+    "Terawatt Infrastructure"
+   ],
+   "as": "which charge vehicle fleets and not the public"
+  },
+  "companies": [],
+  "ranks": [],
+  "offers": {
+   "EVgo": {
+    "millions": 270,
+    "note": "; it is not binding",
+    "why": "the checked event of 2 November 2026: 141,715,720 Class A shares less the 5,882,352 it holds, at USD 2.00"
+   }
+  }
+ },
+ "queue": {
+  "companies": [
+   {
+    "name": "Current Hydro",
+    "why": "its complaint is about one plant's place in line, not about leaving it (reader b of queue try 4)"
+   },
+   {
+    "name": "Clearway Energy Group",
+    "why": "its cited pages tell of plants it builds, not of leaving a queue (reader b of queue try 4)"
+   },
+   {
+    "name": "Lanyard Power Holdings",
+    "why": "its cited order is a review of its sellers' market rates; nothing ties it to a queue (both readers of queue try 5)"
+   }
+  ],
+  "ranks": []
+ },
+ "biodiesel": {
+  "companies": [],
+  "ranks": [
+   {
+    "date": "2026-03-27",
+    "event": "Biodiesel and renewable diesel are two fuels",
+    "rank": 3,
+    "why": "a definition, told in the scope; no event of the year (both readers of try 6)"
+   }
+  ],
+  "neighbors": {
+   "names": [
+    "LanzaJet"
+   ],
+   "as": "which make jet fuel from ethanol and not from fats and oils"
+  }
+ },
+ "crude": {
+  "companies": [
+   {
+    "name": "STAX Engineering",
+    "why": "cleans the exhaust of ships at berth in California; its page ties it to no crude leaving the country (both readers of try 4)"
+   }
+  ],
+  "ranks": []
+ },
+ "homesolar": {
+  "companies": [],
+  "ranks": [],
+  "neighbors": {
+   "names": [
+    "Base Power",
+    "Lunar Energy",
+    "SPAN"
+   ],
+   "as": "which sell home batteries or electric panels, with solar or without it"
+  }
+ }
+}

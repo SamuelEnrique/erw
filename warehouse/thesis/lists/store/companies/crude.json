@@ -1,0 +1,1944 @@
+{
+ "version": 1,
+ "key": "crude",
+ "niche": "US crude oil exports",
+ "geography": "United States",
+ "built": "2026-12-22",
+ "built_from": [
+  "primary pages, each named in its cell"
+ ],
+ "companies": [
+  {
+   "name": "Enbridge",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/enbridge-reports-strong-third-quarter-results-places-over-3-billion-of-gas-transmission-projects-into-service-and-reaffirms-2026-financial-guidance-302931417.html"
+    ],
+    "said": "Enbridge Inc. (Enbridge or the Company) (TSX: ENB) (NYSE: ENB)",
+    "publisher": "Enbridge",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: ENB"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Owns the Enbridge Ingleside Energy Center near Corpus Christi, the largest crude export terminal by volume in North America, which loads about 25% of the crude exported from the US Gulf Coast. It can export 2.4 million barrels a day over 4 berths, 2 of which take very large crude carriers. Enbridge also runs the Gray Oak pipeline, which can carry 1,020,000 barrels a day to Corpus Christi, and holds 68.5% of it, with 30% of the Cactus II pipeline.",
+    "pages": [
+     "https://www.enbridge.com/~/media/enb/documents/factsheets/fs_energyinfrastructureassets.pdf"
+    ],
+    "said": "Last Updated: July 28, 2026 ... Enbridge has a 30% ownership interest in the pipeline. ... The 850-mile Gray Oak crude oil pipeline, operated by Enbridge ... Average annual capacity: 1,020,000 bpd to Corpus Christi ... Ownership: Enbridge (68.5%). ... EIEC is the largest crude oil export terminal by volume in the North America, loading an average of 25% of all U.S. Gulf Coast crude exports every year. ... Export capacity: 2.4 million barrels per day ... 4 deep-water vessel berths, 2 of which can handle Very Large Crude Carriers (VLCCs)",
+    "publisher": "Enbridge",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v17",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-07-28"
+   }
+  },
+  {
+   "name": "Gibson Energy",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.gibsonenergy.com/press-releases/gibson-energy-reports-third-quarter-2026-results-highlighted-by-record-consolidated-and-infrastructure-adjusted-ebitda-and-sanctions-the-chauvin-pipeline-expansion-project/"
+    ],
+    "said": "Gibson Energy Inc. (TSX:GEI)",
+    "publisher": "Gibson Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "ticker": "TSX: GEI"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Owns the Gateway terminal at Ingleside, Texas, whose two deep-water docks can load two very large crude carriers at once, with a permitted 1 million barrels a day.",
+    "pages": [
+     "https://www.gibsonenergy.com/operations/south-texas-gateway-terminal/"
+    ],
+    "said": "With two deep-water docks that enable the simultaneous loading of two VLCCs (Very Large Crude Carriers) and a permitted throughput capacity of 1 mmbbl/d, STGT is the second largest U.S. crude oil export terminal by capacity",
+    "publisher": "Gibson Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21",
+    "part": "Marine terminals"
+   }
+  },
+  {
+   "name": "Enterprise Products Partners",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000031/epd-20260930.htm"
+    ],
+    "said": "We are a publicly traded Delaware limited partnership, the common units of which are listed on the New York Stock Exchange (“NYSE”) under the ticker symbol “EPD.”",
+    "publisher": "Enterprise Products Partners (10-Q)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: EPD"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Moves crude oil by pipeline and through its marine terminals, which handled 926 thousand barrels a day in the third quarter of 2026, against 720 thousand a year before, and 974 thousand over the first nine months, against 757 thousand.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000031/epd-20260930.htm"
+    ],
+    "said": "Crude oil pipeline transportation volumes (MBPD) 2,679 2,631 2,785 2,581 Crude oil marine terminal volumes (MBPD) 926 720 974 757",
+    "publisher": "Enterprise Products Partners (10-Q)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v17",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-30"
+   }
+  },
+  {
+   "name": "Energy Transfer",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000066/ex991eterq32026.htm"
+    ],
+    "said": "Energy Transfer LP (TXSE:ET) (“Energy Transfer” or the “Partnership”) today reported financial results",
+    "publisher": "Energy Transfer",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-21"
+    },
+    "ticker": "TXSE: ET"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Owns the Nederland terminal in Texas, with over 30 million barrels of storage, three ship docks and three barge berths that can load crude for other countries, and a Houston terminal with five deep-water docks on the Ship Channel that can load Suezmax tankers.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et-20251231.htm"
+    ],
+    "said": "The terminal currently has a total storage capacity of over 30 MMBbls ... The Nederland Terminal can deliver crude oil and other petroleum products via pipeline, barge and ship. The terminal has three ship docks and three barge berths that are capable of delivering crude oils for international transport. ... The Houston Terminal consists of storage tanks located on the Houston Ship Channel ... This facility has five deep-water ship docks on the Houston Ship Channel capable of loading and unloading Suezmax cargo vessels",
+    "publisher": "Energy Transfer",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v12",
+     "day": "2026-12-22"
+    },
+    "as_of": "2025-12-31"
+   }
+  },
+  {
+   "name": "Eagle Ford Terminals Corpus Christi",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/paa-20251231.htm"
+    ],
+    "said": "We own a 50% interest in the entity that owns the Eagle Ford Corpus Christi terminal through a joint venture with a subsidiary of Enterprise Products.",
+    "publisher": "Plains All American (10-K)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Plains All American (50%) and Enterprise Products Partners (50%)",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/paa-20251231.htm"
+    ],
+    "said": "We own a 50% interest in the entity that owns the Eagle Ford Corpus Christi terminal through a joint venture with a subsidiary of Enterprise Products.",
+    "publisher": "Plains All American (10-K)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Owns the Eagle Ford Corpus Christi terminal, a crude terminal on the Corpus Christi waterfront in which Plains All American and Enterprise Products each hold half.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/paa-20251231.htm"
+    ],
+    "said": "We own a 50% interest in the entity that owns the Eagle Ford Corpus Christi terminal through a joint venture with a subsidiary of Enterprise Products.",
+    "publisher": "Plains All American (10-K)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "as_of": "2025-12-31",
+    "part": "Marine terminals"
+   }
+  },
+  {
+   "name": "Plains All American Pipeline",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/paa-20251231.htm"
+    ],
+    "said": "Our common units are listed on the Nasdaq Global Select Market (“Nasdaq”) under the ticker symbol “PAA.”",
+    "publisher": "Plains All American (10-K)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "ticker": "Nasdaq: PAA"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Operates the Cactus II and Cactus III pipelines, which carry Permian crude to Corpus Christi: about 670,000 and over 600,000 barrels a day.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/paa-20251231.htm"
+    ],
+    "said": "The Cactus II Pipeline is a Permian mainline system that extends directly to the Corpus Christi market and has a capacity of approximately 670,000 barrels per day. ... We own and operate the Cactus III Pipeline (formerly the EPIC Crude Oil Pipeline), which we acquired from EPIC Crude Holdings, LP (“EPIC”) in the fourth quarter of 2025. The Cactus III Pipeline has a capacity of over 600,000 barrels per day",
+    "publisher": "Plains All American (10-K)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "as_of": "2025-12-31",
+    "part": "Pipelines to the coast"
+   }
+  },
+  {
+   "name": "Cactus II Pipeline",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/paa-20251231.htm"
+    ],
+    "said": "We operate the Cactus II Pipeline and own a 70% interest in Cactus II, the entity that owns the Cactus II Pipeline, through a joint venture with Enbridge Inc.",
+    "publisher": "Plains All American (10-K)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Plains All American (70%) and Enbridge, its partner in the joint venture",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/paa-20251231.htm"
+    ],
+    "said": "We operate the Cactus II Pipeline and own a 70% interest in Cactus II, the entity that owns the Cactus II Pipeline, through a joint venture with Enbridge Inc.",
+    "publisher": "Plains All American (10-K)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Owns the pipeline that carries about 670,000 barrels a day of Permian crude to the Corpus Christi market.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/paa-20251231.htm"
+    ],
+    "said": "The Cactus II Pipeline is a Permian mainline system that extends directly to the Corpus Christi market and has a capacity of approximately 670,000 barrels per day.",
+    "publisher": "Plains All American (10-K)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "as_of": "2025-12-31",
+    "part": "Pipelines to the coast"
+   }
+  },
+  {
+   "name": "Sentinel Midstream",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.crestafunds.com/cresta-closes-a-new-investment-vehicle-to-support-the-growth-of-sentinel-midstreams-enercoast-platform/"
+    ],
+    "said": "today announced the completion of a new investment vehicle for Sentinel Midstream (Sentinel), a liquids pipeline platform across the Gulf Coast. The new vehicle, managed by Cresta and backed by investor Endurance Investment Partners (Endurance)",
+    "publisher": "Cresta Fund Management",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 3",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Cresta Fund Management, through a vehicle it manages and Endurance Investment Partners backs",
+    "pages": [
+     "https://www.crestafunds.com/cresta-closes-a-new-investment-vehicle-to-support-the-growth-of-sentinel-midstreams-enercoast-platform/"
+    ],
+    "said": "today announced the completion of a new investment vehicle for Sentinel Midstream (Sentinel), a liquids pipeline platform across the Gulf Coast. The new vehicle, managed by Cresta and backed by investor Endurance Investment Partners (Endurance), will provide liquidity to existing investors while enabling Cresta to remain a long-term partner in Sentinel's growth strategy.",
+    "publisher": "Cresta Fund Management",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Leads the development of Texas GulfLink, a crude export port planned about 30 miles off Freeport, Texas, that would fill very large crude carriers at sea. It announced the start of construction in May 2026, with money from the trade agreement between the United States and Japan.",
+    "pages": [
+     "https://www.texasgulflink.com/sentinel-midstream-advances-texas-gulflink-deepwater-port/"
+    ],
+    "said": "today announced the commencement of its Texas GulfLink deepwater port (Texas GulfLink or the Project), marking a significant milestone enabled by funding received pursuant to the U.S.-Japan Trade Agreement. ... Sentinel will lead the development of Texas GulfLink, overseeing construction, commercial operations, and long-term management of the terminal. ... Upon this commencement, Texas GulfLink will immediately begin construction of its deepwater crude oil export terminal ... will be located approximately 30 miles off the coast west of Freeport, Texas, in the Gulf of America. Once complete, it will have the capability to fully load Very Large Crude Carriers (VLCCs) offshore",
+    "publisher": "Sentinel Midstream",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v13",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-05-05"
+   }
+  },
+  {
+   "name": "Port of Corpus Christi Authority",
+   "status": {
+    "value": "Government",
+    "pages": [
+     "https://portofcc.com/port-of-corpus-christi-commission/"
+    ],
+    "said": "The Authority is governed by a Port Commission composed of seven commissioners who serve without pay. ... Three commissioners are appointed by the Corpus Christi City Council",
+    "publisher": "Port of Corpus Christi",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "applies": false,
+    "why": "government"
+   },
+   "round": {
+    "applies": false,
+    "why": "government"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Runs the port and ship channel through which more US crude is exported than through any other: it calls itself the largest crude export gateway in the country, with a channel 54 feet deep.",
+    "pages": [
+     "https://portofcc.com/about/"
+    ],
+    "said": "ranking #1 largest crude oil export gateway in the US, and third largest in the world. With a 54-foot-deep channel",
+    "publisher": "Port of Corpus Christi",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21",
+    "part": "Deepwater ports"
+   }
+  },
+  {
+   "name": "MPLX",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1552000/000155200026000045/mplxq32026earningsrelease.htm"
+    ],
+    "said": "MPLX LP (NYSE: MPLX) today reported",
+    "publisher": "MPLX",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: MPLX"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Pipeline and terminal owner that held 41% of LOOP LLC on 30 September 2026; its crude oil pipelines carried 3,897 thousand barrels a day in the third quarter of 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1552000/000155200026000047/mplx-20260930.htm"
+    ],
+    "said": "Ownership as of Carrying value at September 30, September 30, December 31, (In millions, except ownership percentages) VIE 2026 2026 2025 Crude Oil and Products Logistics ... LOOP LLC 41% 309 313 ... Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 Crude Oil and Products Logistics Pipeline throughput (mbpd) Crude oil pipelines 3,897 3,867 3,805 3,929",
+    "publisher": "MPLX (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v9",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-30"
+   }
+  },
+  {
+   "name": "EOG Resources",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/821189/000082118926000054/eog-20251231.htm"
+    ],
+    "said": "Common Stock, par value $0.01 per share EOG New York Stock Exchange",
+    "publisher": "EOG Resources (10-K)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: EOG"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "An oil producer that sold some of its crude at the Port of Corpus Christi for export in 2025.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/821189/000082118926000054/eog-20251231.htm"
+    ],
+    "said": "In 2025, EOG also sold crude oil at the Port of Corpus Christi for export to foreign destinations.",
+    "publisher": "EOG Resources (10-K)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "as_of": "2025-12-31",
+    "part": "Producers, exporters and traders"
+   }
+  },
+  {
+   "name": "Occidental",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/797468/000162828026072193/oxyex9919-30x26earningsrel.htm"
+    ],
+    "said": "Occidental (NYSE: OXY) today announced results for the third quarter of 2026",
+    "publisher": "Occidental",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: OXY"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "An oil producer with contracted pipeline capacity of about 750 thousand barrels a day of crude to the Gulf Coast, and capacity of about 525 thousand barrels a day at the crude terminal there.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/797468/000162828026009059/oxy-20251231.htm"
+    ],
+    "said": "The Company has crude pipeline take-or-pay capacity of approximately 750 Mbbl/d to the Gulf Coast, leased crude storage capacity of approximately 9 MMbbl and capacity at the crude terminal of approximately 525 Mbbl/d.",
+    "publisher": "Occidental (10-K)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2025-12-31"
+   }
+  },
+  {
+   "name": "Trafigura",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.trafigura.com/news-and-insights/press-releases/2026/trafigura-publishes-2026-annual-results/"
+    ],
+    "said": "Founded over 30 years ago and owned by its employees",
+    "publisher": "Trafigura",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Its employees: more than 1,400 are shareholders",
+    "pages": [
+     "https://www.trafigura.com/news-and-insights/press-releases/2026/trafigura-publishes-2026-annual-results/"
+    ],
+    "said": "Founded over 30 years ago and owned by its employees ... The Group employs approximately 14,500 people, of which more than 1,400 are shareholders",
+    "publisher": "Trafigura",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "closely held"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "A commodity trading house that ships US crude to Europe and Asia. In its year to September 2026 it was awarded a major share of the barrels released from the US Strategic Petroleum Reserve, close to USD 3.5 billion of transactions on its balance sheet.",
+    "pages": [
+     "https://www.trafigura.com/media/miadal41/2026_trafigura_annual_report.pdf"
+    ],
+    "said": "We were also awarded a major allocation of barrels ... released from the US Strategic Petroleum Reserve, ... representing close to USD3.5 billion in transaction ... value on our balance sheet as of 30 September 2026. ... the US market to increase exports to Europe and Asia",
+    "publisher": "Trafigura (2026 annual report)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-30"
+   }
+  },
+  {
+   "name": "Teekay Tankers",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1419945/000141994526000070/tnkq3-26erdocument.htm"
+    ],
+    "said": "Teekay Tankers' Class A common shares trade on the New York Stock Exchange under the symbol “TNK.”",
+    "publisher": "Teekay Tankers",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: TNK"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Owns crude tankers and a ship-to-ship transfer business that lighters cargoes in the US Gulf and the Caribbean.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1419945/000141994526000070/tnkq3-26erdocument.htm"
+    ],
+    "said": "owns a ship-to-ship transfer business that performs full service lightering and lightering support operations in the U.S. Gulf and Caribbean",
+    "publisher": "Teekay Tankers",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-09-30",
+    "part": "Tankers and lightering"
+   }
+  },
+  {
+   "name": "International Seaways",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123058/tm2629068d1_ex99-1.htm"
+    ],
+    "said": "International Seaways, Inc. (NYSE: INSW)",
+    "publisher": "International Seaways",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: INSW"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Owns crude tankers up to the largest class and a business that lighters crude from ship to ship in the US Gulf.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1679049/000110465926020113/insw-20251231x10k.htm"
+    ],
+    "said": "Our Crude Tankers reportable business segment is made up of a fleet of VLCCs, Suezmaxes, and Aframaxes engaged in the worldwide transportation of crude oil. ... This segment also includes our Crude Tankers Lightering business through which we provide ship-to-ship (or “STS”) lightering support services and full-service STS lightering to customers in the U.S. Gulf (“USG”)",
+    "publisher": "International Seaways (10-K)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "as_of": "2025-12-31",
+    "part": "Tankers and lightering"
+   }
+  },
+  {
+   "name": "Kpler",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.kpler.com/blog/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth"
+    ],
+    "said": "Insight Partners, an investor since 2022, remains a shareholder alongside Kpler's founders",
+    "publisher": "Kpler",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Its management, which holds the majority, with Sixth Street and Insight Partners as shareholders",
+    "pages": [
+     "https://www.sixthstreet.com/newsroom/kpler-announces-strategic-growth-equity-investment-from-sixth-street"
+    ],
+    "said": "it has secured a minority strategic growth equity investment of over $1 billion from Sixth Street, a leading global investment firm. As part of the transaction, management will remain majority owners of the business, Insight Partners will remain a shareholder and roll a portion of its original investment, and Five Arrows will exit its position in the company.",
+    "publisher": "Sixth Street (release)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v1",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "value": "Purchase of shares in the company by a new investor, over USD 1.5 billion",
+    "pages": [
+     "https://www.kpler.com/blog/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth"
+    ],
+    "said": "London, 20 November 2026 ... today announced the completion of a previously announced investment by Sixth Street, which has acquired over $1.5bn worth of shares in the company. ... The investment brings Sixth Street on board as a partner for Kpler's next phase of growth",
+    "publisher": "Kpler",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v2",
+     "day": "2026-12-22"
+    },
+    "date": "2026-11-20",
+    "kind": "Purchase of shares in the company by a new investor",
+    "amount": "over USD 1.5 billion",
+    "investors": "Sixth Street",
+    "class": "investment"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Sells data on the ships, cargoes and stocks of crude and other commodities, tracking crude exports by grade.",
+    "pages": [
+     "https://www.kpler.com/solutions/fundamental-intelligence/oils-chemicals"
+    ],
+    "said": "Leverage Kpler's coverage of 720+ grades to gain clarity into shifts in the global oil & chemicals markets.",
+    "publisher": "Kpler",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21",
+    "part": "Software, data and prices"
+   }
+  },
+  {
+   "name": "Vortexa",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://assets.ctfassets.net/flb0vcva9nx7/6hpLHzSx3XCIXpQOXqbvCq/c8266b156edebc4623bd4341cb5ff826/Vortexa_Oxford_-_Press_Release_-_April_14th_2026.pdf"
+    ],
+    "said": "today announced a $50m strategic debt financing with Oxford Finance LLC, complementing its Series C financing led by Morgan Stanley",
+    "publisher": "Vortexa",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Morgan Stanley Expansion Capital, Notion Capital, Monashees, Metaplanet, FJ Labs and Communitas Capital",
+    "pages": [
+     "https://assets.ctfassets.net/flb0vcva9nx7/5XOHq2p3y9smvhsGZ73KCR/c123b88ac48197a4e6c30dea2a292377/CRC6178910-FINAL-Vortexa-x-Expansion-Capital-Series-C.pdf"
+    ],
+    "said": "Investment funds managed by Morgan Stanley Expansion Capital spearheaded the funding, with strong participation from existing investors Notion Capital, Monashees, Metaplanet, FJ Labs and Communitas Capital.",
+    "publisher": "Vortexa",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series C, $34 million",
+    "pages": [
+     "https://assets.ctfassets.net/flb0vcva9nx7/5XOHq2p3y9smvhsGZ73KCR/c123b88ac48197a4e6c30dea2a292377/CRC6178910-FINAL-Vortexa-x-Expansion-Capital-Series-C.pdf"
+    ],
+    "said": "London, UK, January 8, 2024 - Vortexa, the leading real-time global analytics platform for energy and freight markets, is excited to announce the successful completion of its $34 million Series C funding round. Investment funds managed by Morgan Stanley Expansion Capital spearheaded the funding, with strong participation from existing investors Notion Capital, Monashees, Metaplanet, FJ Labs and Communitas Capital.",
+    "publisher": "Vortexa",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-21"
+    },
+    "date": "2024-01-08",
+    "kind": "Series C",
+    "amount": "$34 million",
+    "investors": "Morgan Stanley Expansion Capital (lead), Notion Capital, Monashees, Metaplanet, FJ Labs, Communitas Capital",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Sells live data on crude, fuels, LNG and freight at sea to traders, charterers and shipping firms. In April 2026 it borrowed USD 50 million from Oxford Finance to pay for new products and expansion abroad.",
+    "pages": [
+     "https://assets.ctfassets.net/flb0vcva9nx7/6hpLHzSx3XCIXpQOXqbvCq/c8266b156edebc4623bd4341cb5ff826/Vortexa_Oxford_-_Press_Release_-_April_14th_2026.pdf"
+    ],
+    "said": "London, UK - 14th April, 2026 - Vortexa, a leading provider of real-time global energy and freight analytics, today announced a $50m strategic debt financing with Oxford Finance LLC ... This financing will accelerate investment in product innovation and global expansion ... Vortexa gives traders, analysts, charterers and shipping professionals the clarity to act confidently in complex, opaque markets. Its intuitive web-based platform, powerful API and SDK deliver the most complete view of global crude, refined products, LNG and freight movements.",
+    "publisher": "Vortexa",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v13",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-04-14"
+   }
+  },
+  {
+   "name": "Voyager Portal",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.voyagerportal.com/resources/voyager-portal-funding-motion-ventures/"
+    ],
+    "said": "Maritime software company Voyager Portal has secured strategic funding from Singapore-based venture capital firm Motion Ventures",
+    "publisher": "Voyager Portal",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Motion Ventures, Phaze Ventures and ScOp Venture Capital, among others",
+    "pages": [
+     "https://www.voyagerportal.com/company/"
+    ],
+    "said": "This includes the support of leading venture capital funds as founding partners, including Motion Ventures, Phaze Ventures, ScOp Venture Capital, and more.",
+    "publisher": "Voyager Portal",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v1",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Strategic funding, not disclosed",
+    "pages": [
+     "https://www.voyagerportal.com/resources/voyager-portal-funding-motion-ventures/"
+    ],
+    "said": "Maritime software company Voyager Portal has secured strategic funding from Singapore-based venture capital firm Motion Ventures to accelerate development of its AI-powered platform",
+    "publisher": "Voyager Portal",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "date": "2025-07-31",
+    "kind": "Strategic funding",
+    "amount": "not disclosed",
+    "investors": "Motion Ventures",
+    "class": "investment"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Sells software with which charterers, traders and brokers run voyages and settle demurrage, the charge for a ship kept waiting.",
+    "pages": [
+     "https://www.voyagerportal.com/resources/voyager-portal-funding-motion-ventures/"
+    ],
+    "said": "Voyager is a software platform that helps commodity charterers, traders and brokers manage complex maritime workflows by digitising and automating voyage operations and demurrage processes.",
+    "publisher": "Voyager Portal",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "as_of": "2025-07-31",
+    "part": "Software, data and prices"
+   }
+  },
+  {
+   "name": "Argus Media",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.argusmedia.com/en/about-argus"
+    ],
+    "said": "Argus remains a privately held UK-registered company owned by employee shareholders and global growth equity firm General Atlantic.",
+    "publisher": "Argus Media",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Adrian Binks, who leads it, as majority owner since 2024; General Atlantic holds a large minority and Argus management are also shareholders",
+    "pages": [
+     "https://www.argusmedia.com/en/about-argus/media-centre/press-releases/argus-announces-strategic-agreement-to-support-next-phase-of-growth"
+    ],
+    "said": "Adrian Binks, who has built the Company since taking management control in 1984, will continue to lead Argus and as a result of the transaction, will become the majority owner of the Company ... General Atlantic will own a large minority of the Company, with Argus management also remaining as shareholders.",
+    "publisher": "Argus Media",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v1",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "closely held"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Publishes the prices US crude is sold on: its WTI assessments at Midland and Houston are physical benchmarks for US crude.",
+    "pages": [
+     "https://www.argusmedia.com/en/commodities/crude"
+    ],
+    "said": "For more than two decades Argus WTI assessments at Midland and Houston have been the standard physical benchmarks for US crude",
+    "publisher": "Argus Media",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21",
+    "part": "Software, data and prices"
+   }
+  },
+  {
+   "name": "ONEOK",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1039684/000103968426000039/oke-20260930.htm"
+    ],
+    "said": "Common stock, par value of $0.01 OKE New York Stock Exchange",
+    "publisher": "ONEOK (10-Q)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: OKE"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Owns 60% of the BridgeTex pipeline, which can carry up to 440 thousand barrels a day of Permian crude to its East Houston terminal, which its Houston system links to crude export facilities.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1039684/000103968426000006/oke-20251231.htm"
+    ],
+    "said": "Our Houston distribution system connects our East Houston terminal through several interchanges to various points, including multiple refineries throughout the Houston area and crude oil import and export facilities. ... a 60% ownership interest in BridgeTex, which owns an approximately 400-mile crude oil pipeline with transport capacity of up to 440 MBbl/d that connects Permian Basin crude oil to our East Houston terminal",
+    "publisher": "ONEOK (10-K)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2025-12-31",
+    "part": "Pipelines to the coast"
+   }
+  },
+  {
+   "name": "Kinder Morgan",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1506307/000150630726000132/kmi-20260930.htm"
+    ],
+    "said": "Class P Common Stock KMI New York Stock Exchange",
+    "publisher": "Kinder Morgan (10-Q)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: KMI"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Owns the Kinder Morgan Crude & Condensate pipeline, which can carry 350,000 barrels a day from the Eagle Ford to Houston terminals with access to refineries and docks, and links to Gray Oak for Permian crude.",
+    "pages": [
+     "https://www.kindermorgan.com/Operations/Products/Index"
+    ],
+    "said": "Kinder Morgan Crude & Condensate pipeline (KMCC) originates in the Eagle Ford shale and delivers crude/condensate to multiple terminals with access to refineries, petrochemical plants and docks on the Texas Gulf Coast. ... The 266-mile KMCC pipeline was expanded to 350,000 BPD capacity in 2019 in conjunction with its connection to the Gray Oak pipeline, which provides Permian producers and marketers with access to the Houston market.",
+    "publisher": "Kinder Morgan",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21",
+    "part": "Pipelines to the coast"
+   }
+  },
+  {
+   "name": "Phillips 66",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000037/psx-20260930.htm"
+    ],
+    "said": "Our common stock trades on the New York Stock Exchange under the symbol PSX.",
+    "publisher": "Phillips 66 (10-Q)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: PSX"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Owns the Beaumont terminal in Texas, which stores 16,800 thousand barrels of crude and products and whose docks can load 85 thousand barrels an hour, and 7% of the Gray Oak crude pipeline.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000006/psx-20251231.htm"
+    ],
+    "said": "Gray Oak Pipeline Texas 7 862 900 ... Beaumont Texas Crude Oil, Refined Petroleum Products 100 16,800 8 ... Marine Beaumont Texas Crude Oil, Refined Petroleum Products 100 % 85 ... * Marine facilities in thousands of barrels per hour (MB/h)",
+    "publisher": "Phillips 66 (10-K)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2025-12-31",
+    "part": "Marine terminals"
+   }
+  },
+  {
+   "name": "Shell",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/shel-20251231.htm"
+    ],
+    "said": "SHEL New York Stock Exchange",
+    "publisher": "Shell (20-F)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: SHEL"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Holds 46% of LOOP LLC, the company of the Louisiana Offshore Oil Port.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/a2025exhibits-81.htm"
+    ],
+    "said": "Shell’s percentage of share capital is shown to the nearest whole number. ... LOOP LLC THE CORPORATION TRUST COMPANY, CORPORATION TRUST CENTRE, 1209 ORANGE STREET, WILMINGTON, 19801 46",
+    "publisher": "Shell (20-F, exhibit 8.1)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2025-12-31",
+    "part": "Deepwater ports"
+   }
+  },
+  {
+   "name": "LOOP LLC",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000009/mpc-20251231.htm"
+    ],
+    "said": "As of December 31, 2025, we had partial ownership interests in the following pipeline companies. ... LOOP(a) 48” 48 10 % No ... (a) Represents interest retained by MPC and excludes MPLX’s 41 percent ownership interest in LOOP.",
+    "publisher": "Marathon Petroleum (10-K)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Shell (46%), MPLX (41%) and Marathon Petroleum (10%) at the end of 2025, among others",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000009/mpc-20251231.htm",
+     "https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/a2025exhibits-81.htm"
+    ],
+    "said": "As of December 31, 2025, we had partial ownership interests in the following pipeline companies. ... LOOP(a) 48” 48 10 % No ... (a) Represents interest retained by MPC and excludes MPLX’s 41 percent ownership interest in LOOP. ... Shell’s percentage of share capital is shown to the nearest whole number. ... LOOP LLC THE CORPORATION TRUST COMPANY, CORPORATION TRUST CENTRE, 1209 ORANGE STREET, WILMINGTON, 19801 46",
+    "publisher": "Marathon Petroleum",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v12",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Runs the Louisiana Offshore Oil Port, about eighteen miles off Grand Isle, the only deepwater crude port at work in North America, which both imports and exports crude and has storage for more than eighty million barrels.",
+    "pages": [
+     "https://www.dotd.la.gov/about/office-of-multimodal-commerce/loop"
+    ],
+    "said": "the Louisiana Offshore Oil Port (LOOP), the first and so far only operational deepwater crude oil export and import terminal in North America ... approximately eighteen miles offshore of Grand Isle, LA. LOOP provides crude oil importing and exporting services ... capacities in excess of eighty million barrels",
+    "publisher": "Louisiana Offshore Terminal Authority",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21",
+    "part": "Deepwater ports"
+   }
+  },
+  {
+   "name": "Seaway Crude Pipeline Company",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.enbridge.com/~/media/enb/documents/factsheets/fs_energyinfrastructureassets.pdf"
+    ],
+    "said": "Enbridge has a 50% ownership interest in the pipeline, a joint venture with the operator, Enterprise Products Partners L.P. ... Ownership: Enbridge (50%), Enterprise Products (50%)",
+    "publisher": "Enbridge (fact sheet, last updated 28 July 2026)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 3",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Enterprise Products Partners (50%), the operator, and Enbridge (50%)",
+    "pages": [
+     "https://www.enbridge.com/~/media/enb/documents/factsheets/fs_energyinfrastructureassets.pdf"
+    ],
+    "said": "Enbridge has a 50% ownership interest in the pipeline, a joint venture with the operator, Enterprise Products Partners L.P. ... Ownership: Enbridge (50%), Enterprise Products (50%)",
+    "publisher": "Enbridge (fact sheet, last updated 28 July 2026)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 3",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Carries about 950 thousand barrels a day of crude from Cushing, Oklahoma, to the Texas coast, and has marine terminals at Freeport and Texas City; the Freeport one loads crude for export.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231.htm"
+    ],
+    "said": "The aggregate transportation capacity of the Longhaul System is approximately 950 MBPD ... The Freeport System consists of a marine terminal that facilitates both crude oil imports and exports, along with pipelines that transport crude oil to and from Freeport, Texas and the Jones Creek terminal. The Texas City System consists of a marine terminal and storage tanks",
+    "publisher": "Enterprise Products Partners (10-K)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2025-12-31",
+    "part": "Pipelines to the coast"
+   }
+  },
+  {
+   "name": "Bluewater Texas Terminal LLC",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.trafigura.com/news-and-insights/press-releases/2020/phillips-66-and-trafigura-form-joint-venture-to-develop-deepwater-port/"
+    ],
+    "said": "announce they have formed a 50/50 joint venture, Bluewater Texas Terminal LLC",
+    "publisher": "Trafigura (release)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v1",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Phillips 66 (50%) and Trafigura (50%), as formed in February 2020",
+    "pages": [
+     "https://www.trafigura.com/news-and-insights/press-releases/2020/phillips-66-and-trafigura-form-joint-venture-to-develop-deepwater-port/"
+    ],
+    "said": "Houston, February 28, 2020 - Phillips 66 (NYSE:PSX) and Trafigura Group Pte. Ltd announce they have formed a 50/50 joint venture, Bluewater Texas Terminal LLC",
+    "publisher": "Trafigura (release)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v1",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Has applied for a license to build and run a deepwater port off Corpus Christi, Texas, that would export domestic crude.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-01-23/html/2026-01255.htm"
+    ],
+    "said": "Deepwater Port License Application: Bluewater Texas Terminal LLC--Supplemental Draft Environmental Impact Statement ... The Bluewater application proposes the construction and operation of a deepwater port terminal in the Gulf of America off the coast of Corpus Christi, Texas, and near Aransas and San Patricio Counties to export domestically produced crude oil.",
+    "publisher": "Maritime Administration (Federal Register)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-01-23"
+   }
+  },
+  {
+   "name": "Applied Impact Robotics",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.appliedimpactrobotics.com/post/applied-impact-robotics-raises-5-million-to-tackle-one-of-oil-and-gas-inspection-s-toughest-challen"
+    ],
+    "said": "Applied Impact Robotics today announced it has completed a $5 million Series A funding round to advance field trials and commercialization of its Oil Tank Inspection Robot, or OTIR (pronounced \"otter\"), which is designed to perform in-service inspections of aboveground crude oil storage tanks. ... The funding round was led by Chrysalix Venture Capital, with participation from Cottonwood Technology Fund, a new investor in Applied Impact Robotics. ... Additional investors in the round include the Virginia Innovation Partnership Corporation, SoundBoard Venture Fund, and the Charlottesville Angel Network.",
+    "publisher": "Applied Impact Robotics",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Chrysalix Venture Capital (lead), Cottonwood Technology Fund, Virginia Innovation Partnership Corporation, SoundBoard Venture Fund and the Charlottesville Angel Network",
+    "pages": [
+     "https://www.appliedimpactrobotics.com/post/applied-impact-robotics-raises-5-million-to-tackle-one-of-oil-and-gas-inspection-s-toughest-challen"
+    ],
+    "said": "Applied Impact Robotics today announced it has completed a $5 million Series A funding round to advance field trials and commercialization of its Oil Tank Inspection Robot, or OTIR (pronounced \"otter\"), which is designed to perform in-service inspections of aboveground crude oil storage tanks. ... The funding round was led by Chrysalix Venture Capital, with participation from Cottonwood Technology Fund, a new investor in Applied Impact Robotics. ... Additional investors in the round include the Virginia Innovation Partnership Corporation, SoundBoard Venture Fund, and the Charlottesville Angel Network.",
+    "publisher": "Applied Impact Robotics",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series A, $5 million",
+    "pages": [
+     "https://www.appliedimpactrobotics.com/post/applied-impact-robotics-raises-5-million-to-tackle-one-of-oil-and-gas-inspection-s-toughest-challen"
+    ],
+    "said": "Applied Impact Robotics today announced it has completed a $5 million Series A funding round to advance field trials and commercialization of its Oil Tank Inspection Robot, or OTIR (pronounced \"otter\"), which is designed to perform in-service inspections of aboveground crude oil storage tanks. ... The funding round was led by Chrysalix Venture Capital, with participation from Cottonwood Technology Fund, a new investor in Applied Impact Robotics. ... Additional investors in the round include the Virginia Innovation Partnership Corporation, SoundBoard Venture Fund, and the Charlottesville Angel Network.",
+    "publisher": "Applied Impact Robotics",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    },
+    "date": "2026-12-01",
+    "kind": "Series A",
+    "amount": "$5 million",
+    "investors": "Chrysalix Venture Capital (lead), Cottonwood Technology Fund, Virginia Innovation Partnership Corporation, SoundBoard Venture Fund and the Charlottesville Angel Network",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Makes a robot that inspects the floors of crude oil storage tanks while the tanks stay in use; it was still in field trials in December 2026.",
+    "pages": [
+     "https://www.appliedimpactrobotics.com/post/applied-impact-robotics-raises-5-million-to-tackle-one-of-oil-and-gas-inspection-s-toughest-challen"
+    ],
+    "said": "to advance field trials and commercialization of its Oil Tank Inspection Robot, or OTIR (pronounced \"otter\"), which is designed to perform in-service inspections of aboveground crude oil storage tanks. ... Proceeds from the Series A round will accelerate robot and software development, fund completion of field trials",
+    "publisher": "Applied Impact Robotics",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-01"
+   }
+  },
+  {
+   "name": "Square Robot",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://squarerobot.com/resources/news/square-robot-inc.-announces-new-funding-and-collaboration"
+    ],
+    "said": "announced the completion of a new funding and collaboration with Marathon Petroleum Corp.(NYSE: MPC) ... Marathon will participate in the Series B funding round alongside several other investors.",
+    "publisher": "Square Robot",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Marathon Petroleum, with several others that are not named",
+    "pages": [
+     "https://squarerobot.com/resources/news/square-robot-inc.-announces-new-funding-and-collaboration"
+    ],
+    "said": "announced the completion of a new funding and collaboration with Marathon Petroleum Corp.(NYSE: MPC) ... Marathon will participate in the Series B funding round alongside several other investors.",
+    "publisher": "Square Robot",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series B, not disclosed",
+    "pages": [
+     "https://squarerobot.com/resources/news/square-robot-inc.-announces-new-funding-and-collaboration"
+    ],
+    "said": "December 15, 2025 ... announced the completion of a new funding and collaboration with Marathon Petroleum Corp.(NYSE: MPC) ... Marathon will participate in the Series B funding round alongside several other investors.",
+    "publisher": "Square Robot",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    },
+    "date": "2025-12-15",
+    "kind": "Series B",
+    "amount": "not disclosed",
+    "investors": "Marathon Petroleum and several others",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Inspects above-ground storage tanks with robots that go into the tank while it stays in use; Marathon Petroleum, one of its investors, uses them at its terminals and refineries.",
+    "pages": [
+     "https://squarerobot.com/resources/news/square-robot-inc.-announces-new-funding-and-collaboration"
+    ],
+    "said": "Marathon will participate in the Series B funding round ... while continuing to deploy Square Robot's existing fleet to conduct critical tank inspections across its nationwide network of terminals and refineries. ... a US-based robotics technology company specializing in submersible robotic inspections of above-ground storage tanks. With a mission to keep tanks online, eliminate confined space entry",
+    "publisher": "Square Robot",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    },
+    "as_of": "2025-12-15"
+   }
+  },
+  {
+   "name": "CruxOCM",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://cruxocm.com/resources/cruxocm-featured-by-m12-meet-the-founders-automating-energy"
+    ],
+    "said": "In August 2024, CruxOCM announced their Series A funding round of $17M, proudly led by M12. ... This investment was made alongside ONEOK, Raven Indigenous Capital Partners and EIC Rose Rock Fund and with continued support from existing investors Angular Ventures, Bullpen Capital, Root Ventures, Industry Ventures, Cendana Capital, Pipeline Capital Partners, and Golden Ventures.",
+    "publisher": "CruxOCM",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "M12 (lead), ONEOK, Raven Indigenous Capital Partners, EIC Rose Rock Fund, Angular Ventures, Bullpen Capital, Root Ventures, Industry Ventures, Cendana Capital, Pipeline Capital Partners and Golden Ventures",
+    "pages": [
+     "https://cruxocm.com/resources/cruxocm-featured-by-m12-meet-the-founders-automating-energy"
+    ],
+    "said": "In August 2024, CruxOCM announced their Series A funding round of $17M, proudly led by M12. ... This investment was made alongside ONEOK, Raven Indigenous Capital Partners and EIC Rose Rock Fund and with continued support from existing investors Angular Ventures, Bullpen Capital, Root Ventures, Industry Ventures, Cendana Capital, Pipeline Capital Partners, and Golden Ventures.",
+    "publisher": "CruxOCM",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series A, $17 million",
+    "pages": [
+     "https://cruxocm.com/resources/cruxocm-featured-by-m12-meet-the-founders-automating-energy"
+    ],
+    "said": "In August 2024, CruxOCM announced their Series A funding round of $17M, proudly led by M12. ... This investment was made alongside ONEOK, Raven Indigenous Capital Partners and EIC Rose Rock Fund and with continued support from existing investors Angular Ventures, Bullpen Capital, Root Ventures, Industry Ventures, Cendana Capital, Pipeline Capital Partners, and Golden Ventures.",
+    "publisher": "CruxOCM",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    },
+    "date": "2024-08",
+    "kind": "Series A",
+    "amount": "$17 million",
+    "investors": "M12 (lead), ONEOK, Raven Indigenous Capital Partners, EIC Rose Rock Fund, Angular Ventures, Bullpen Capital, Root Ventures, Industry Ventures, Cendana Capital, Pipeline Capital Partners and Golden Ventures",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Sells software that controls the pumps and pressure of liquid pipelines, through the control system a pipeline already has. In its customers' use it cut the commands typed by hand by up to 85%. Human controllers supervise it and can override it at any time.",
+    "pages": [
+     "https://cruxocm.com/products/pipebot"
+    ],
+    "said": "so your controllers supervise instead of execute. ... Up to 85%Fewer manual commands ... Every command passes through your SCADA/DCS, and operators can override at any time. ... pipeBOT™ is CruxOCM’s closed-loop control software for liquid pipelines. It reads real-time data, executes control actions ... discharge pressure setpoints at mainline pumps ... pump starts and stops",
+    "publisher": "CruxOCM",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v11",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-22"
+   }
+  },
+  {
+   "name": "STAX Engineering",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.staxengineering.com/stax-hub/stax-engineering-150m-financing-bain-capital-maritime-emissions-capture-carb-2027/"
+    ],
+    "said": "today announced a $150 million financing commitment from Bain Capital's Private Capital Group to fund contracted builds through 2027 ... Bain Capital is serving as the sole financing partner on the transaction, which refinances STAX's existing debt and provides new capital investment to complete contracted builds through 2027.",
+    "publisher": "STAX Engineering",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": null,
+   "round": {
+    "value": "financing commitment, part of it to refinance debt, $150 million",
+    "pages": [
+     "https://www.staxengineering.com/stax-hub/stax-engineering-150m-financing-bain-capital-maritime-emissions-capture-carb-2027/"
+    ],
+    "said": "June 30, 2026 ... today announced a $150 million financing commitment from Bain Capital's Private Capital Group to fund contracted builds through 2027 ... Bain Capital is serving as the sole financing partner on the transaction, which refinances STAX's existing debt and provides new capital investment to complete contracted builds through 2027.",
+    "publisher": "STAX Engineering",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    },
+    "date": "2026-06-30",
+    "kind": "financing commitment, part of it to refinance debt",
+    "amount": "$150 million",
+    "investors": "Bain Capital's Private Capital Group",
+    "class": "part refinancing"
+   },
+   "gaps": [
+    "owner: not looked at again in this fill: the store's cell stands"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Captures the exhaust of ships at berth from barges in California, tankers among them. In June 2026 Bain Capital committed USD 150 million of financing for its next barges, part of it to refinance the debt it had, before California's rule for tankers of 1 January 2027.",
+    "pages": [
+     "https://www.staxengineering.com/stax-hub/stax-engineering-150m-financing-bain-capital-maritime-emissions-capture-carb-2027/"
+    ],
+    "said": "June 30, 2026 - STAX Engineering, a pioneer in maritime emissions capture and control, today announced a $150 million financing commitment from Bain Capital’s Private Capital Group to fund contracted builds through 2027 ... ahead of the January 1, 2027 tanker compliance deadline under the California Air Resources Board’s (CARB) At-Berth Regulation. ... Bain Capital is serving as the sole financing partner on the transaction, which refinances STAX’s existing debt and provides new capital investment to complete contracted builds through 2027. ... STAX’s barge-based system was built for these operational realities",
+    "publisher": "STAX Engineering",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v13",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-06-30"
+   }
+  },
+  {
+   "name": "Japan Invest 2 LLC",
+   "status": null,
+   "owner": {
+    "value": "Japan Bank for International Cooperation (JBIC), which put equity into it",
+    "pages": [
+     "https://www.jbic.go.jp/en/information/press/press-2026/press_00100.html"
+    ],
+    "said": "The Japan Bank for International Cooperation (JBIC; Governor: AMAKAWA Kazuhiko) increased on October 20 the maximum amount of financing available under its loan agreement with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC",
+    "publisher": "Japan Bank for International Cooperation",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v12",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "increase of a co-financed loan for its investment in a US crude export project, about USD 850 million in all, about USD 283 million of it from the Japan Bank for International Cooperation",
+    "pages": [
+     "https://www.jbic.go.jp/en/information/press/press-2026/press_00100.html"
+    ],
+    "said": "November 13, 2026 ... increased on October 20 the maximum amount of financing available under its loan agreement with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC, to approximately USD283 million (from approximately USD138 million*1). The loan is co-financed with private financial institutions, bringing the total co-financing amount to approximately USD850 million. Nippon Export and Investment Insurance (NEXI) will provide the insurance for the loan by the private financial institutions.",
+    "publisher": "Japan Bank for International Cooperation",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v16",
+     "day": "2026-12-22"
+    },
+    "date": "2026-10-20",
+    "kind": "increase of a co-financed loan for its investment in a US crude export project",
+    "amount": "about USD 850 million in all, about USD 283 million of it from the Japan Bank for International Cooperation",
+    "investors": "Japan Bank for International Cooperation and private financial institutions, whose loan Nippon Export and Investment Insurance insures",
+    "class": "debt"
+   },
+   "gaps": [
+    "status: the bank calls it a US company set up with its equity and does not say who holds the rest"
+   ],
+   "leads": [],
+   "role": {
+    "value": "A US company set up with equity from the Japan Bank for International Cooperation. It puts money into a crude export terminal to be built in deep water off Texas, where very large crude carriers could berth and load directly: one of the first projects under the strategic investment initiative of the United States and Japan. The bank does not name the terminal.",
+    "pages": [
+     "https://www.jbic.go.jp/en/information/press/press-2026/press_00016.html"
+    ],
+    "said": "May 1, 2026 ... Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC. ... The loan is intended to provide the funds necessary for JI2 to invest in a crude oil transportation and export infrastructure project for industrial use. This project constitutes one of the first batch of projects under the Strategic Investment Initiative ... This project will develop a crude oil export terminal in deep waters off the coast of Texas, capable of directly berthing and loading very large crude carriers (VLCCs).",
+    "publisher": "Japan Bank for International Cooperation",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v17",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-05-01"
+   }
+  },
+  {
+   "name": "Tallgrass Energy",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.tallgrass.com/newsroom/press-releases/national-park-service-yellowstone-forever-and-blackstone-infrastructures-tallgrass-announce-105-million-fund-for-yellowstone-national-park"
+    ],
+    "said": "Blackstone Infrastructure portfolio company Tallgrass ... Backed by Blackstone, one of the world’s leading investment firms, alongside CPP Investments, GIC and USS",
+    "publisher": "Tallgrass",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v12",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Blackstone Infrastructure, alongside CPP Investments, GIC and USS",
+    "pages": [
+     "https://www.tallgrass.com/newsroom/press-releases/national-park-service-yellowstone-forever-and-blackstone-infrastructures-tallgrass-announce-105-million-fund-for-yellowstone-national-park"
+    ],
+    "said": "Blackstone Infrastructure portfolio company Tallgrass ... Backed by Blackstone, one of the world’s leading investment firms, alongside CPP Investments, GIC and USS",
+    "publisher": "Tallgrass",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v12",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Pipeline company that agreed in September 2026 to sell its crude business to Enbridge for USD 2.55 billion: 75% of the Pony Express line from the Rockies to Cushing, Oklahoma, 51% of Powder River Gateway, and about 8.4 million barrels of storage.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/895728/000110465926106344/tm2624881d6_ex99-1.htm"
+    ],
+    "said": "September 9, 2026 ... it has entered into a definitive agreement with wholly-owned subsidiaries of Tallgrass Energy, LP (“Tallgrass”) to acquire its crude oil business which includes: · 75% of Pony Express Pipeline (Pony Express), a 1,050-mile, ~460 kbpd crude system connecting Rockies production to Cushing, OK ... · 51% of Powder River Gateway system ... · ~8.4 million barrels of storage capacity ... Under the agreement, Enbridge will acquire the business for cash consideration of U.S.$2.55 billion",
+    "publisher": "Enbridge",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v12",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-09"
+   }
+  },
+  {
+   "name": "SPOT Terminal Services LLC",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231xexx211.htm"
+    ],
+    "said": "LIST OF SUBSIDIARIES ... SPOT Terminal Services LLC Texas Enterprise Products Operating LLC - 100%",
+    "publisher": "Enterprise Products Partners (10-K for 2025, Exhibit 21.1)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v17",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Enterprise Products Partners",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231xexx211.htm"
+    ],
+    "said": "LIST OF SUBSIDIARIES ... SPOT Terminal Services LLC Texas Enterprise Products Operating LLC - 100%",
+    "publisher": "Enterprise Products Partners (10-K for 2025, Exhibit 21.1)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v17",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Held the federal license of April 2024 for the Sea Port Oil Terminal, a crude export port planned off Brazoria County, Texas. It told the government on 30 November 2026 that it would not go ahead, and the license ended on 11 December 2026. Nothing was built.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-12-17/html/2026-25682.htm"
+    ],
+    "said": "The surrender of the license and cancellation of all actions related to the license are effective December 11, 2026. ... On November 30, 2026, MARAD received written notification from the licensee, SPOT, of its decision not to proceed with the project and its request to surrender its license to own, construct, and operate the Sea Port Oil Terminal deepwater port--a crude oil export deepwater port ... off the coast of Brazoria County, Texas. Construction and operation of the deepwater port never commenced. MARAD has approved the surrender of the April 8, 2024, deepwater port license",
+    "publisher": "Maritime Administration (Federal Register, 91 FR 83400)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v17",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-17"
+   }
+  },
+  {
+   "name": "Texas GulfLink LLC",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.crestafunds.com/sentinel-midstreams-texas-gulflink-deepwater-port-receives-approval-from-u-s-maritime-administration/"
+    ],
+    "said": "Sentinel is the parent company of the deepwater port license applicant, Texas GulfLink, LLC.",
+    "publisher": "Sentinel Midstream (release on Cresta Fund Management's site)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v17",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Sentinel Midstream",
+    "pages": [
+     "https://www.crestafunds.com/sentinel-midstreams-texas-gulflink-deepwater-port-receives-approval-from-u-s-maritime-administration/"
+    ],
+    "said": "Sentinel is the parent company of the deepwater port license applicant, Texas GulfLink, LLC.",
+    "publisher": "Sentinel Midstream (release on Cresta Fund Management's site)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v17",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "value": "project funding under the trade agreement between the United States and Japan, not stated by the company",
+    "pages": [
+     "https://www.texasgulflink.com/sentinel-midstream-advances-texas-gulflink-deepwater-port/"
+    ],
+    "said": "May 5, 2026 ... commencement of its Texas GulfLink deepwater port (Texas GulfLink or the Project), marking a significant milestone enabled by funding received pursuant to the U.S.-Japan Trade Agreement.",
+    "publisher": "Sentinel Midstream",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v18",
+     "day": "2026-12-22"
+    },
+    "date": "2026-05-05",
+    "kind": "project funding under the trade agreement between the United States and Japan",
+    "amount": "not stated by the company",
+    "investors": "",
+    "class": "investment"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Applied in 2019 for a federal license for a deepwater port off Brazoria County, Texas, that would export oil. In 2026 an appeals court found that the government had wrongly left the port's offshore pipeline out of the area it set for the application. On 18 December 2026 the Maritime Administration marked the area out again, with the pipeline in it, and called for rival applications, which must be announced by 16 February 2027.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25796.htm"
+    ],
+    "said": "must file with MARAD a notice of intent to file an application not later than February 16, 2027. ... On May 30, 2019, MARAD and the U.S. Coast Guard (USCG) received an application from Texas GulfLink ... for the export of oil ... did not include the entirety of the proposed deepwater port's offshore pipeline ... a methodology that the U.S. Court of Appeals for the Fifth Circuit found was in error ... MARAD is designating the application area for Texas GulfLink's application to include its offshore pipeline ... off the coast of Brazoria County",
+    "publisher": "Maritime Administration (Federal Register, 91 FR 83951)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v17",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-18"
+   }
+  },
+  {
+   "name": "Frontline",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://data.sec.gov/submissions/CIK0000913290.json"
+    ],
+    "said": "Frontline plc, CIK 913290 ... tickers: FRO",
+    "publisher": "US Securities and Exchange Commission",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v17",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE: FRO"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Owns very large crude carriers and smaller tankers. On the spot market its very large crude carriers earned USD 148,500 a day in the third quarter of 2026, and it had 68% of their spot days of the fourth quarter booked at USD 562,600 a day by 20 November.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/913290/000091957426008221/p15160196_exh-1.htm"
+    ],
+    "said": "20 November 2026 ... Achieved average daily spot time charter equivalent earnings (\"TCEs\")2 for VLCCs, Suezmax tankers and LR2/Aframax tankers in the third quarter of 2026 of $148,500 ... TCE currently contracted % Covered ... Q4 2026 ... VLCC - Spot TCE 131,500 148,500 152,700 562,600 68%",
+    "publisher": "Frontline (release for the third quarter of 2026)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v17",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-11-20"
+   }
+  }
+ ],
+ "plants": [
+  {
+   "plant": "Enbridge Ingleside Energy Center, Texas",
+   "counted": "US crude loaded for export, or capacity to load it",
+   "owner": {
+    "value": "Enbridge (100%)",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/895728/000119312526049810/enb-20251231.htm"
+    ],
+    "said": "We own 100% of the EIEC, the largest crude oil export terminal by volume in North America.",
+    "publisher": "Enbridge (10-K)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Gateway Terminal (South Texas Gateway), Ingleside, Texas",
+   "counted": "US crude loaded for export, or capacity to load it",
+   "owner": {
+    "value": "Gibson Energy (100%)",
+    "pages": [
+     "https://www.gibsonenergy.com/press-releases/gibson-energy-announces-closing-of-acquisition-of-south-texas-gateway-terminal-and-exchange-of-subscription-receipts-into-common-shares/"
+    ],
+    "said": "is pleased to announce the closing of the acquisition of 100% of the membership interests of South Texas Gateway Terminal LLC",
+    "publisher": "Gibson Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Enterprise Hydrocarbons Terminal, Houston Ship Channel, Texas",
+   "counted": "US crude loaded for export, or capacity to load it",
+   "owner": {
+    "value": "Enterprise Products Partners (100%)",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231.htm"
+    ],
+    "said": "Description of Asset Location Ownership Interest ... EHT (crude oil) Texas 100.0 %",
+    "publisher": "Enterprise Products Partners (10-K)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Beaumont Marine West, Texas",
+   "counted": "US crude loaded for export, or capacity to load it",
+   "owner": {
+    "value": "Enterprise Products Partners (100%)",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231.htm"
+    ],
+    "said": "Description of Asset Location Ownership Interest ... Beaumont Marine West Texas 100.0 %",
+    "publisher": "Enterprise Products Partners (10-K)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Nederland Terminal, Texas",
+   "counted": "US crude loaded for export, or capacity to load it",
+   "owner": {
+    "value": "Energy Transfer (100%)",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et-20251231.htm"
+    ],
+    "said": "Nederland Terminal 100 %",
+    "publisher": "Energy Transfer (10-K)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Houston Terminal, Texas",
+   "counted": "US crude loaded for export, or capacity to load it",
+   "owner": {
+    "value": "Energy Transfer (100%)",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et-20251231.htm"
+    ],
+    "said": "Houston Terminal 100 %",
+    "publisher": "Energy Transfer (10-K)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Seaway's Freeport and Texas City marine terminals, Texas",
+   "counted": "US crude loaded for export, or capacity to load it",
+   "owner": {
+    "value": "Enterprise Products Partners and Enbridge, 50/50, through Seaway Crude Pipeline Company",
+    "pages": [
+     "https://www.enbridge.com/media-center/news/details?id=122666"
+    ],
+    "said": "Seaway Crude Pipeline Company LLC is a 50/50 joint venture owned by affiliates of Enterprise Products Partners (NYSE:EPD) and Enbridge Inc. (NYSE:ENB) (TSX:ENB). ... The Seaway system also includes dock facilities at Freeport and Texas City.",
+    "publisher": "Enbridge",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Louisiana Offshore Oil Port (LOOP), Louisiana",
+   "counted": "US crude loaded for export, or capacity to load it",
+   "owner": {
+    "value": "LOOP LLC, held by Shell (19.5% and 26.6%, through two companies), MPL Louisiana Holdings (40.7%), Marathon Petroleum (10.0%) and Valero (3.2%), by its accounts for 2016, the latest full list found",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1552000/000155200017000067/mplxex99-5lpauditedfinanci.htm"
+    ],
+    "said": "LOOP LLC (LOOP), headquartered in Covington, Louisiana, owns and operates midstream crude oil infrastructure, including a deep water oil port offshore of Louisiana ... At December 31, 2016, 2015 and 2014 the ownership of LOOP and the associated T&D obligations were as follows: Ownership T&D Obligation Marathon Petroleum Company LP 10.0 % 50.7 % MPL Louisiana Holdings LLC 40.7 * Valero Terminaling and Distribution Company 3.2 3.2 Shell Oil Company 19.5 46.1 Shell Pipeline Company LP 26.6 ** 100.0 % 100.0 %",
+    "publisher": "LOOP LLC accounts, filed by MPLX (8-K)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 3",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Eagle Ford Corpus Christi terminal, Texas",
+   "counted": "US crude loaded for export, or capacity to load it",
+   "owner": {
+    "value": "Plains All American (50%) and Enterprise Products Partners (50%)",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/paa-20251231.htm"
+    ],
+    "said": "We own a 50% interest in the entity that owns the Eagle Ford Corpus Christi terminal through a joint venture with a subsidiary of Enterprise Products.",
+    "publisher": "Plains All American (10-K)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, crude 1",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Sea Port Oil Terminal (SPOT), planned off Brazoria County, Texas, license given up in December 2026",
+   "counted": "a crude export port planned at sea, not built",
+   "owner": {
+    "value": "Enterprise Products Operating, the operating company of Enterprise Products Partners (100% of SPOT Terminal Services)",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231xexx211.htm"
+    ],
+    "said": "SPOT Terminal Services LLC Texas Enterprise Products Operating LLC - 100%",
+    "publisher": "Enterprise Products Partners (10-K for 2025, Exhibit 21.1)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Blue Marlin Offshore Port, planned off Cameron Parish, Louisiana",
+   "counted": "a crude export port planned at sea, not built",
+   "owner": {
+    "value": "Energy Transfer, through its subsidiary Blue Marlin Offshore Port LLC",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et12312025ex211.htm"
+    ],
+    "said": "SUBSIDIARIES OF ENERGY TRANSFER LP, a Delaware limited partnership ... Blue Marlin Offshore Port LLC Delaware",
+    "publisher": "Energy Transfer (10-K for 2025, Exhibit 21.1)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    },
+    "role": "owner"
+   }
+  }
+ ],
+ "gaps": [
+  "STAX Engineering: owner: not looked at again in this fill: the store's cell stands",
+  "Japan Invest 2 LLC: status: the bank calls it a US company set up with its equity and does not say who holds the rest"
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "by": "second reader, homesolar 3",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "wrong",
+   "why": "The cited page says only that Dividend joined Fifth Third Bank in 2022, not that it is a subsidiary; the site's own terms (https://www.dividendfinance.com/terms-of-use/) call it 'Fifth Third Bank, National Association, dba Dividend', so today it is a trade name of the bank, not a company of its own."
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "wrong",
+   "why": "Out of date: 'in restructuring' is what the February 2026 notice says, but PosiGen filed for chapter 11 on 24 November 2025 (S.D. Tex., 25-90787), sold substantially all remaining assets to its lenders and its liquidating plan took effect on 26 February 2026 (https://elevenflo.com/cases/posigen-pbc-76/analysis; Law360 of 23 February 2026 also calls it a wind-down plan, https://www.law360.com/articles/2444877). The transfers to Renewbrook, SunStrong and GoodLeap are as the notice says."
+  },
+  "c6.status": {
+   "mark": "wrong",
+   "why": "The page is of January 2022 and does not hold today: PosiGen filed for chapter 11 on 24 November 2025 and its liquidating plan took effect on 26 February 2026, with a plan administrator winding it down (https://elevenflo.com/cases/posigen-pbc-76/analysis; https://www.law360.com/articles/2444877). It is bankrupt and being wound up, not an operating private company."
+  },
+  "c6.owner": {
+   "mark": "wrong",
+   "why": "The names and the 2022 date are as the release gives them, but they are not the owners or backers today: since 26 February 2026 what is left of the estate is in a plan trust run by an administrator that Brookfield and the creditors' committee chose, for lenders, former employees and creditors (https://elevenflo.com/cases/posigen-pbc-76/analysis)."
+  },
+  "c6.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "key": "biodiesel",
+ "niche": "Renewable diesel and biodiesel made in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Neste: what it does in the niche: Finnish refiner that calls itself the world's leading producer of renewable diesel and aviation fuel. It makes them in Finland, the Netherlands, Singapore and, in a joint operation with Marathon Petroleum, at Martinez, California, with a capacity of about 5.5 million tons a year in all. (as of 2026-12-22)",
+   "url": "https://www.neste.com/about-neste/who-we-are",
+   "said": "the world’s leading producer of renewable diesel and sustainable aviation fuel (SAF). ... at our refineries in Finland, the Netherlands and Singapore as well as through our joint operation with Marathon Petroleum in Martinez, California, from renewable raw materials with an annual nameplate capacity of approximately 5.5 million tons."
+  },
+  {
+   "id": "c1.status",
+   "claim": "Neste: is Public, listed as Nasdaq Helsinki: NESTE, today",
+   "url": "https://www.neste.com/investors",
+   "said": "Neste (NESTE, Nasdaq Helsinki)"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-11: Makers and importers generated 7,649,299,403 D4 credits in the first eleven months of 2026. Another 1,375,381,367 D4 credits from 2025, already separated from their fuel and not locked, were still unused at the end of November.",
+   "url": "https://www.epa.gov/system/files/other-files/2026-12/availablerins-nov2026.csv",
+   "said": "Available_RIN Year | Available_Fuel (D Code) | Available_Assignment | Available_Total Generated | Available_Total Retired | Available_Total Locked | Available_Total Unlocked ... 2025 | Biomass-Based Diesel (D4) | Separated | 0 | 5741964150 | 3538063 | 1375381367 ... 2026 | Biomass-Based Diesel (D4) | Assigned | 7649299403 | 5662332 | 7414440 | 439662728"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Makers and importers generated 7,649,299,403 D4 credits in the first eleven months of 2026. Another 1,375,381,367 D4 credits from 2025, already separated from their fuel and not locked, were still unused at the end of November.\" is done, and nothing later changed it: Of the D4 credits of 2026, 5,662,332 had been retired by the end of November.",
+   "url": "https://www.epa.gov/system/files/other-files/2026-12/availablerins-nov2026.csv",
+   "said": "2026 | Biomass-Based Diesel (D4) | Assigned | 7649299403 | 5662332 | 7414440 | 439662728"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-10-20: XCF Global completed its all-stock merger with Southern Energy Renewables, four days after the one with DevvStream took effect.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2019793/000121390026111746/ea0309265-8k_xcfglobal.htm",
+   "said": "consummated on October 16, 2026, and (iii) Southern Merger Sub merging with and into Southern Energy ... consummated on October 20, 2026"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"XCF Global completed its all-stock merger with Southern Energy Renewables, four days after the one with DevvStream took effect.\" was followed on 2026-11-18: A month later Nasdaq decided to delist XCF's shares.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226053814/ex99-1.htm",
+   "said": "On November 18, 2026, the Company received a notice from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) determining to delist XCF’s Class A common stock"
+  }
+ ]
+}

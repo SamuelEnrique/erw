@@ -1,0 +1,246 @@
+{
+ "by": "second reader, rng_v10",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "wrong",
+   "why": "The 10-K lists two non-utility operations, DTE Vantage and Energy Trading, so DTE Vantage is one of DTE Energy's businesses outside its utilities, not the business outside them; the twenty-two sites, ten states and the credits are right."
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "wrong",
+   "why": "The page gives 91,729 and 92,396 MMBtu, but not where the plant stands: neither Iowa nor northwest Iowa is on it, nor on Gevo's release of 19 November 2026."
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "wrong",
+   "why": "The cited Peaks page says only that Peaks acquired Laurel Ridge and builds on 'the strong foundation Vision RNG created'; it does not say what Vision RNG does. That sentence is true on visionrng.com, which should be cited for it."
+  },
+  "c5.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.role": {
+   "mark": "wrong",
+   "why": "The cited page gives the 60 trucks and the fleet of 120, but never says Sagepoint makes RNG from landfill gas and dairy waste; it says 'waste-to-energy' only. The landfill and dairy sources are on sagepointenergy.com/who-we-are, which should be cited for them."
+  },
+  "c7.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.round": {
+   "mark": "wrong",
+   "why": "The page describes a senior secured loan to the subsidiary Sagepoint Logistics for its trucks, not a round of Sagepoint Energy itself."
+  },
+  "c8.round": {
+   "mark": "right",
+   "why": "Note: it is debt, as the claim says; 29 June 2026 is the day of the release, which says the financing 'recently closed'."
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "wrong",
+   "why": "The day is wrong: the 8-K says DTE entered into the Purchase and Sale Agreement on 1 November 2026; 5 November 2026 is the day it was reported. DTE Vantage is also one of two non-utility businesses, beside Energy Trading. The price and the buyer are right."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": "Note: the release says the first half of 2027; the 8-K of the same day says mid-2027."
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "wrong",
+   "why": "The cited PDF gives the crediting periods and the 2040 end as claimed, but only 'the effective date of the regulation', never 1 July 2025. That date is on CARB's rulemaking page (cited at e4.state), which should be cited here too."
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "wrong",
+   "why": "The page does not say the monthly counts cannot be compared directly across 1 January 2025, nor that December 2024 was the last month counted the old way. It says early 2025 departed from the usual seasonal pattern, likely due to the new biogas rules, and EPA itself derives a 24 percent growth rate from calendar-year data. The change of rule and its date are right."
+  },
+  "e5.state": {
+   "mark": "wrong",
+   "why": "The cited analysis says RNG RINs are 'now generated prior to use as a transportation fuel' but gives no date for the change; 1 January 2025 is in note 62 of the Federal Register rule cited at e5."
+  },
+  "e6": {
+   "mark": "wrong",
+   "why": "The figures are all on the page (93%, 33 million, over 1 billion), but the text of the analysis gives no day, so 27 March 2026 does not stand on it; EPA's final rule page (cited at e7) gives that day and lists the analysis."
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "wrong",
+   "why": "The Federal Register notice of 16 October 2026 gives 0.79% and 0.84% unchanged, but not the day 13 October 2026; that day is on EPA's page cited at e18.state, which should be cited here too."
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": "Note: 5 August 2026 is the day the closing was announced."
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": "Note: the page's words are 'the strong foundation Vision RNG created'; Vision RNG's own news list also names Laurel Ridge as its project."
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": "Note: 7 December 2026 is the day of the release; the page gives no separate day of signing."
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "wrong",
+   "why": "The page says the first sentence (published 5 June 2026, the firm represented Pine Creek), but nothing on it says that neither company has published a closing date; that is a claim about everything both companies have published, which no page read here shows."
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": "Note: EPA's list of waiver requests shows the request of 9 November 2026 and no decision beside it."
+  },
+  "e20": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "wrong",
+   "why": "The three counts are right, but the file holds no date and does not say its last month is incomplete. EPA's data page says a file holds transactions reported through the last day of the previous month, closes on the 10th and is posted on the third Thursday (17 December 2026), and calls no month incomplete."
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": "Note: the 1.36 billion and 27 March 2026 are on the page; the as-of day of 10 December 2026 is not."
+  },
+  "e22": {
+   "mark": "wrong",
+   "why": "The count of 69,538,532 is right, but the file holds no date, so 10 December 2026 does not stand on it (EPA's data page gives only the general rule: closed on the 10th, posted on the third Thursday). The reason code also reads 'used or designated to be used', not only used."
+  },
+  "e22.state": {
+   "mark": "right",
+   "why": "Note: EPA's list of files, read on 22 December 2026, shows November 2026 as the latest."
+  },
+  "e23": {
+   "mark": "wrong",
+   "why": "The two counts are right, but the file holds no date, so 10 December 2026 does not stand on it; EPA's data page gives only the general rule: closed on the 10th, posted on the third Thursday, 17 December 2026."
+  },
+  "e23.state": {
+   "mark": "right",
+   "why": "Note: EPA's list of files, read on 22 December 2026, shows November 2026 as the latest."
+  }
+ }
+}

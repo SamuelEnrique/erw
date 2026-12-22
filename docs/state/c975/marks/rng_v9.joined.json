@@ -1,0 +1,162 @@
+{
+ "by": "second reader, rng_v9",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": "Right as worded; the same page also names a stake in a third US biogas project, Gypsum, which it does not say makes RNG."
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c13.role": {
+   "mark": "right",
+   "why": "Right by the release of 3 June 2026; OPAL's 10-Q of 9 November 2026 prints 100% beside both plants, but its share of capacity there (920,000 MMBtu) is half of the nearly 2 million, which fits 50 percent each."
+  },
+  "c14.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c15.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c16.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c17.role": {
+   "mark": "wrong",
+   "why": "The page says the agreement 'creates the framework' for the two to develop about 3.0 million MMBtu a year more; the cell says Constellation agreed to develop it, which is more than the page says (e10 words it rightly)."
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "wrong",
+   "why": "The state is seven months old and a later page casts doubt on 'still open': Pine Creek's law firm, Husch Blackwell, wrote on 5 June 2026 that it represented Pine Creek in the disposition of the interest to Constellation and speaks of the transaction as past; no page read gives a closing date, and Constellation's 10-Q of 9 November 2026 does not name the deal."
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

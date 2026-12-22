@@ -1,0 +1,55 @@
+{
+ "key": "crude",
+ "niche": "US crude oil exports",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Enterprise Products Partners: what it does in the niche: Loads crude for export at its terminal on the Houston Ship Channel, at up to 2.9 million barrels a day, and at Beaumont Marine West on the Neches River, both in Texas. It also owns half of a terminal at Corpus Christi that loads crude onto ocean-going ships. (as of 2025-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231.htm",
+   "said": "Our 50% ownership interest in the terminal is held indirectly through our equity method investment in Eagle Ford Terminals Corpus Christi LLC. ... The EHT marine terminal located on the Houston Ship Channel includes export assets capable of loading up to 2.9 MMBPD of crude oil. ... The Beaumont Marine West marine terminal is located on the Neches River near Beaumont, Texas. This terminal includes three deep-water docks and one barge dock that facilitate the exporting and importing of crude oil and related products. ... The Corpus Christi marine terminal, located in Corpus Christi, Texas, is capable of loading ocean-going vessels with either crude oil or condensate. The terminal includes one deep-water ship dock"
+  },
+  {
+   "id": "c2.role",
+   "claim": "Energy Transfer: what it does in the niche: Owns the Nederland terminal in Texas, with over 30 million barrels of storage, three ship docks and three barge berths that can load crude for other countries, and a Houston terminal with five deep-water docks on the Ship Channel that can load Suezmax tankers. (as of 2025-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et-20251231.htm",
+   "said": "The terminal currently has a total storage capacity of over 30 MMBbls ... The Nederland Terminal can deliver crude oil and other petroleum products via pipeline, barge and ship. The terminal has three ship docks and three barge berths that are capable of delivering crude oils for international transport. ... The Houston Terminal consists of storage tanks located on the Houston Ship Channel ... This facility has five deep-water ship docks on the Houston Ship Channel capable of loading and unloading Suezmax cargo vessels"
+  },
+  {
+   "id": "c3.owner",
+   "claim": "LOOP LLC: is owned by MPLX, with 41 percent, and Marathon Petroleum, with 10 percent, at the end of 2025, among others",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000009/mpc-20251231.htm",
+   "said": "As of December 31, 2025, we had partial ownership interests in the following pipeline companies. ... LOOP(a) 48” 48 10 % No ... (a) Represents interest retained by MPC and excludes MPLX’s 41 percent ownership interest in LOOP."
+  },
+  {
+   "id": "c4.role",
+   "claim": "Japan Invest 2 LLC: what it does in the niche: Invests in a crude oil export terminal planned in deep water off the Texas coast, built to load the largest tankers directly. JBIC and private banks lent it about USD 313 million for the first investment, in April 2026. (as of 2026-05-01)",
+   "url": "https://www.jbic.go.jp/en/information/press/press-2026/press_00016.html",
+   "said": "signed on April 17 a loan agreement amounting to approximately USD104 million with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC. The loan is co-financed with private financial institutions, bringing the total co-financing amount to approximately USD313 million. ... The loan is intended to provide the funds necessary for JI2 to invest in a crude oil transportation and export infrastructure project ... This loan corresponds to the initial investment for this project. This project will develop a crude oil export terminal in deep waters off the coast of Texas, capable of directly berthing and loading very large crude carriers (VLCCs)."
+  },
+  {
+   "id": "c4.owner",
+   "claim": "Japan Invest 2 LLC: its named investors include Japan Bank for International Cooperation (JBIC), which put equity into it",
+   "url": "https://www.jbic.go.jp/en/information/press/press-2026/press_00100.html",
+   "said": "The Japan Bank for International Cooperation (JBIC; Governor: AMAKAWA Kazuhiko) increased on October 20 the maximum amount of financing available under its loan agreement with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC"
+  },
+  {
+   "id": "c5.role",
+   "claim": "Tallgrass Energy: what it does in the niche: Pipeline company that agreed in September 2026 to sell its crude business to Enbridge for USD 2.55 billion: 75% of the Pony Express line from the Rockies to Cushing, Oklahoma, 51% of Powder River Gateway, and about 8.4 million barrels of storage. (as of 2026-09-09)",
+   "url": "https://www.sec.gov/Archives/edgar/data/895728/000110465926106344/tm2624881d6_ex99-1.htm",
+   "said": "September 9, 2026 ... it has entered into a definitive agreement with wholly-owned subsidiaries of Tallgrass Energy, LP (“Tallgrass”) to acquire its crude oil business which includes: · 75% of Pony Express Pipeline (Pony Express), a 1,050-mile, ~460 kbpd crude system connecting Rockies production to Cushing, OK ... · 51% of Powder River Gateway system ... · ~8.4 million barrels of storage capacity ... Under the agreement, Enbridge will acquire the business for cash consideration of U.S.$2.55 billion"
+  },
+  {
+   "id": "c5.status",
+   "claim": "Tallgrass Energy: is Private, today",
+   "url": "https://www.tallgrass.com/newsroom/press-releases/national-park-service-yellowstone-forever-and-blackstone-infrastructures-tallgrass-announce-105-million-fund-for-yellowstone-national-park",
+   "said": "Blackstone Infrastructure portfolio company Tallgrass ... Backed by Blackstone, one of the world’s leading investment firms, alongside CPP Investments, GIC and USS"
+  },
+  {
+   "id": "c5.owner",
+   "claim": "Tallgrass Energy: is owned by Blackstone Infrastructure, alongside CPP Investments, GIC and USS",
+   "url": "https://www.tallgrass.com/newsroom/press-releases/national-park-service-yellowstone-forever-and-blackstone-infrastructures-tallgrass-announce-105-million-fund-for-yellowstone-national-park",
+   "said": "Blackstone Infrastructure portfolio company Tallgrass ... Backed by Blackstone, one of the world’s leading investment firms, alongside CPP Investments, GIC and USS"
+  }
+ ]
+}

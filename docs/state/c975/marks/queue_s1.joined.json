@@ -1,0 +1,82 @@
+{
+ "by": "second reader, queue_s1",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.status": {
+   "mark": "wrong",
+   "why": "The page is a privacy policy that only names 'GridUnity, Inc., a New Jersey company'; it says nothing of being privately held, and 'Inc.' is no proof. No later page read says otherwise."
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "wrong",
+   "why": "The page tells who founded the company in 1996 and who is president; it never says the company is privately held or who owns it, so the status is only inferred."
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.owner": {
+   "mark": "wrong",
+   "why": "The page says 'founded by Michael Thomas' and 'a small, bootstrapped team'; it does not say that he owns the company. It supports only: founded by Michael Thomas, bootstrapped, shareholders not published."
+  },
+  "c5.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.status": {
+   "mark": "wrong",
+   "why": "The page only names 'SunEnergy1, LLC (SE1)' and what it builds; it says nothing of being privately held, and 'LLC' is no proof."
+  },
+  "c8.owner": {
+   "mark": "wrong",
+   "why": "The founding by Kenny Habul stands, but 'its chief executive' is not safe today: the company's own team page (sunenergy1.com/about/team/) lists Larry Ostema as CEO and does not list Habul, while a release of 18 August 2026 still calls Habul CEO."
+  },
+  "c9.status": {
+   "mark": "wrong",
+   "why": "The page describes two partners of Advantage Renewables and never says that the company is privately held or whose company it is; the status is only inferred."
+  },
+  "c9.owner": {
+   "mark": "wrong",
+   "why": "The page calls Advantage Capital and Perennial Power Holdings partners and says that Perennial Power 'invests in Advantage Renewables via Perennial Renewables, a joint venture with Advantage Capital'; it does not say that the two own the company, gives no shares and does not say there is no other holder. It supports named investors, not owners."
+  },
+  "c10.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.owner": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

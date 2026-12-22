@@ -1,0 +1,277 @@
+{
+ "key": "rng",
+ "niche": "Renewable natural gas for transport (D3 RINs)",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "OPAL Fuels Inc.: what it does in the niche: Makes RNG from landfill and dairy gas and sells it as truck fuel through CNG stations: it produced 1.3 million MMBtu of RNG in the third quarter of 2026, and its station business sold, dispensed and serviced 40.0 million gallons equivalent. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026071902/opalfuelsq326earningsrelea.htm",
+   "said": "OPAL Fuels (Nasdaq: OPAL), a vertically integrated and nationwide leader in the production and distribution of renewable and compressed natural gas (RNG and CNG) used as transportation fuel for heavy-duty trucking ... RNG produced was 1.3 million and 3.8 million MMBtu for the three and nine months ended September 30, 2026 ... The Fuel Station Services segment sold, dispensed, and serviced an aggregate of 40.0 and 117.9 million GGEs of transportation fuel for the three and nine months ended September 30, 2026"
+  },
+  {
+   "id": "c1.status",
+   "claim": "OPAL Fuels Inc.: is Public, listed as Nasdaq: OPAL, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026071902/opalfuelsq326earningsrelea.htm",
+   "said": "OPAL Fuels (Nasdaq: OPAL)"
+  },
+  {
+   "id": "c2.role",
+   "claim": "Clean Energy Fuels Corp.: what it does in the niche: Sells RNG as vehicle fuel through over 570 stations it owns, operates or supplies in 43 states and the District of Columbia, and develops and owns dairy RNG plants. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+   "said": "develop and own dairy ADG RNG production facilities ... As of September 30, 2026, we deliver RNG to the transportation market through over 570 fueling stations we own, operate or supply in 43 states and the District of Columbia in the U.S., including over 200 stations in California."
+  },
+  {
+   "id": "c2.status",
+   "claim": "Clean Energy Fuels Corp.: is Public, listed as Nasdaq: CLNE, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123341/clne-ex99d1.htm",
+   "said": "Clean Energy Fuels Corp. (NASDAQ: CLNE)"
+  },
+  {
+   "id": "c3.role",
+   "claim": "Montauk Renewables, Inc.: what it does in the niche: Turns biogas, mostly from landfills, into RNG and power at 13 operating projects; it produced 1.5 million MMBtu of RNG in the third quarter of 2026. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462117/mntk-ex99_1.htm",
+   "said": "We produced 1.5 million Metric Million British Thermal Units (“MMBtu”) of RNG during the third quarter of 2026 ... develops, operates and manages landfill methane-fueled renewable energy projects. The Company has current operations at 13 operating projects"
+  },
+  {
+   "id": "c3.status",
+   "claim": "Montauk Renewables, Inc.: is Public, listed as Nasdaq: MNTK, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462117/mntk-ex99_1.htm",
+   "said": "Montauk Renewables, Inc. (“Montauk” or “the Company”) (NASDAQ: MNTK)"
+  },
+  {
+   "id": "c4.role",
+   "claim": "Aemetis: what it does in the niche: Makes dairy RNG in California from 14 digesters that take waste from 17 dairies; it sold 158,200 MMBtu in the third quarter of 2026. (as of 2026-11-05)",
+   "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035092/ex_1037901.htm",
+   "said": "Aemetis Biogas RNG sales volume grew 39% to 158,200 MMBtu, compared with 114,000 MMBtu in the third quarter of 2025 ... Two new dairy digesters began operating in October 2026, bringing the Aemetis Biogas network to 14 digesters receiving waste from 17 dairies ... Aemetis is operating and expanding a California biogas digester network and pipeline system to convert dairy waste gas into Renewable Natural Gas."
+  },
+  {
+   "id": "c4.status",
+   "claim": "Aemetis: is Public, listed as Nasdaq: AMTX, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035092/ex_1037901.htm",
+   "said": "Aemetis, Inc. (NASDAQ: AMTX), a renewable natural gas and renewable fuels company"
+  },
+  {
+   "id": "c5.role",
+   "claim": "WM: what it does in the niche: Waste company that builds and runs RNG plants: the one it started in New York in the third quarter of 2026 is the eighteenth new facility it has completed since 2022. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465926119188/tm2628322d1_ex99-1.htm",
+   "said": "During the quarter, the Company began operations at a new renewable natural gas facility in New York, marking its eighteenth new facility completed since 2022."
+  },
+  {
+   "id": "c5.status",
+   "claim": "WM: is Public, listed as NYSE: WM, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465926119188/tm2628322d1_ex99-1.htm",
+   "said": "WM (NYSE: WM) today announced financial results for the quarter ended September 30, 2026."
+  },
+  {
+   "id": "c6.role",
+   "claim": "Archaea Energy: what it does in the niche: bp's biogas business in the US; bp said on 4 August 2026 that it was launching a process to market it for a potential sale. (as of 2026-08-04)",
+   "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000016/bp-20260630.htm",
+   "said": "Today, we announced our intention to sell Archaea, our biogas business in the US. ... bp today announced that it is launching a process to market Archaea Energy for a potential sale."
+  },
+  {
+   "id": "c6.status",
+   "claim": "Archaea Energy: is Subsidiary, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000018/a30092026bp6kq3.htm",
+   "said": "Our gas business includes regions with upstream activities that predominantly produce natural gas, gas trading and our Archaea Energy business. ... the Archaea business and other bp businesses and assets subject to disposal or divestment"
+  },
+  {
+   "id": "c6.owner",
+   "claim": "Archaea Energy: is owned by bp p.l.c.",
+   "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000018/a30092026bp6kq3.htm",
+   "said": "Our gas business includes regions with upstream activities that predominantly produce natural gas, gas trading and our Archaea Energy business."
+  },
+  {
+   "id": "c7.role",
+   "claim": "CalBio: what it does in the niche: Develops and runs dairy digesters that turn manure gas into RNG for vehicles and into power: over 120 projects operating or in development and over 5.1 million MMBtu a year of RNG and electricity, by its own count. (as of 2026-12-21)",
+   "url": "https://www.calbioenergy.com/",
+   "said": "At CalBio, we partner with dairy families to capture methane-rich biogas in a dairy digester. We then harness this gas to produce energy – powering vehicles and generating electricity ... 120+ Projects either operational or in development 5.1M+ MMBtus of RNG & Electricity produced annually"
+  },
+  {
+   "id": "c7.status",
+   "claim": "CalBio: is Private, today",
+   "url": "https://www.treasurer.ca.gov/caeatfa/meeting/2024/0716/4a6.pdf",
+   "said": "CalBio HoldCo LLC (100%) N. Ross Buckenham, CEO David DeGroot, COO Owners of CalBio HoldCo LLC are: Abdulla Kagalwalla, CFO JRBM Renewables, LLC (27.51%) Unigy Holdings, LLC (26.46%) Go Ventures Inc. (21.76%) BGTF Citrus Common Holdings LLC (10%)"
+  },
+  {
+   "id": "c7.owner",
+   "claim": "CalBio: its named investors include JRBM Renewables, LLC (27.51%), Unigy Holdings, LLC (26.46%), Go Ventures Inc. (21.76%) and BGTF Citrus Common Holdings LLC (10%), the owners of 10% or more of its holding company, CalBio HoldCo LLC, in July 2024",
+   "url": "https://www.treasurer.ca.gov/caeatfa/meeting/2024/0716/4a6.pdf",
+   "said": "Tuesday, July 16, 2024 ... The major shareholders (10.0% or greater) of ... CalBio HoldCo LLC (100%) ... Owners of CalBio HoldCo LLC are: Abdulla Kagalwalla, CFO JRBM Renewables, LLC (27.51%) Unigy Holdings, LLC (26.46%) Go Ventures Inc. (21.76%) BGTF Citrus Common Holdings LLC (10%)"
+  },
+  {
+   "id": "c7.round",
+   "claim": "CalBio: its latest funding round is Minority equity investment (10% interest), USD 150 million, with an option on up to about USD 350 million more, 2022-12-21, from Brookfield Renewable and its institutional partners",
+   "url": "https://www.sec.gov/Archives/edgar/data/1533232/000153323223000008/bep2022annualreport.htm",
+   "said": "California Bioenergy (“Calbio”) On December 21, 2022, Brookfield Renewable, together with its institutional partners, closed its purchase of a 10% interest in a developer, operator and owner of renewable natural gas assets in the U.S. with an initial equity commitment of $150 million ($30 million net to Brookfield Renewable) and secured the option to invest up to approximately $350 million ($70 million net to Brookfield Renewable) of follow-on equity capital"
+  },
+  {
+   "id": "c8.role",
+   "claim": "Ameresco: what it does in the niche: Holds 70% of Neogenyx Fuels, the joint venture into which it put its biogas business, RNG plants included, on 12 May 2026; HASI holds the other 30%. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm",
+   "said": "At closing on May 12, 2026, we contributed our existing biogas operations and related assets and liabilities in exchange for a 70% equity interest, while HASI acquired a 30% interest"
+  },
+  {
+   "id": "c8.status",
+   "claim": "Ameresco: is Public, listed as NYSE: AMRC, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072159/amrc_20260930x8-kxexx991.htm",
+   "said": "Ameresco, Inc. (NYSE:AMRC), a leading energy infrastructure company"
+  },
+  {
+   "id": "c9.role",
+   "claim": "Neogenyx Fuels: what it does in the niche: Develops, owns and runs plants that make RNG and power from biogas; it counts 11.9 million MMBtu of energy supply and 141 MW of electric generation developed. (as of 2026-12-21)",
+   "url": "https://neogenyxfuels.com/portfolio/",
+   "said": "Neogenyx Fuels delivers a diversified set of solutions ... We have developed a total capacity of 11.9 million MMBtu of energy supply and 141 MW of electric generation. As a leading RNG developer in the U.S."
+  },
+  {
+   "id": "c9.status",
+   "claim": "Neogenyx Fuels: is Private, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm",
+   "said": "to form a new joint venture, Neogenyx Fuels LLC, a Delaware limited liability company"
+  },
+  {
+   "id": "c9.owner",
+   "claim": "Neogenyx Fuels: is owned by Ameresco (70%) and HA Sustainable Infrastructure Capital, HASI (30%)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm",
+   "said": "to combine our biogas business into a new joint venture, Neogenyx Fuels LLC (“Neogenyx Transaction”). At closing on May 12, 2026, we contributed our existing biogas operations and related assets and liabilities in exchange for a 70% equity interest, while HASI acquired a 30% interest"
+  },
+  {
+   "id": "c9.round",
+   "claim": "Neogenyx Fuels: its latest funding round is Joint venture equity (30% interest), USD 400 million commitment, at a post-money enterprise value of USD 1.8 billion, 2026-05, from HASI",
+   "url": "https://investors.hasi.com/news/press-releases/detail/325/ameresco-and-hasi-announce-formation-of-neogenyx-fuels-a-joint-venture-to-accelerate-growth-of-advanced-biofuels",
+   "said": "May 04, 2026 ... Neogenyx Fuels will be owned 70% by Ameresco and 30% by HASI. ... HASI will commit to invest $400 million to support the growth of Neogenyx Fuels. ... representing a $1.8 billion post-money enterprise value."
+  },
+  {
+   "id": "c10.role",
+   "claim": "Kinder Morgan, Inc.: what it does in the niche: Pipeline company that also makes RNG: about 6.9 Bcf a year of gross RNG generation capacity. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1506307/000150630726000132/kmi-20260930.htm",
+   "said": "We own an interest in or operate approximately 78,000 miles of pipelines, more than 130 terminals, over 700 Bcf of working natural gas storage capacity, and RNG generation capacity of approximately 6.9 Bcf per year of gross production."
+  },
+  {
+   "id": "c10.status",
+   "claim": "Kinder Morgan, Inc.: is Public, listed as NYSE: KMI, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1506307/000150630726000132/R1.htm",
+   "said": "Entity Registrant Name KINDER MORGAN, INC. ... Trading Symbol KMI Security Exchange Name NYSE"
+  },
+  {
+   "id": "c11.role",
+   "claim": "Republic Services, Inc.: what it does in the niche: Landfill owner with a non-controlling stake in a joint venture, begun in 2022 with a landfill gas developer, that builds RNG plants at its landfills; it carried the stake at about USD 300 million at 30 September 2026. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1060391/000106039126000327/R9.htm",
+   "said": "In 2022, we acquired a non-controlling equity interest in a joint venture with a landfill gas-to-energy developer to construct renewable natural gas projects at our landfills across the United States. ... As of September 30, 2026 and December 31, 2025, our carrying value in the joint venture was approximately $300 million and $314 million, respectively."
+  },
+  {
+   "id": "c11.status",
+   "claim": "Republic Services, Inc.: is Public, listed as NYSE: RSG, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1060391/000106039126000327/R1.htm",
+   "said": "Entity Registrant Name REPUBLIC SERVICES, INC. ... Trading Symbol RSG Security Exchange Name NYSE"
+  },
+  {
+   "id": "c12.role",
+   "claim": "Chevron Corporation: what it does in the niche: Owns and operates 26 dairy digester plants (25 operating, one under construction) in nine states, holds investments in 29 CalBioGas digester projects in California, and sells RNG to third parties and through 67 CNG stations. (as of 2025-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm",
+   "said": "Chevron’s wholly-owned and operated renewable gas assets include 26 anaerobic digester facilities (25 operational, one under construction) in nine U.S. states that capture methane from manure at dairy farms and process it into natural gas. CalBioGas investments have 29 anaerobic digester projects at dairy farms in California producing natural gas or directly supplying electricity. Chevron sells RNG to third parties and through Chevron’s network of 67 compressed natural gas (CNG) stations under the Chevron and Beyond6 brands."
+  },
+  {
+   "id": "c12.status",
+   "claim": "Chevron Corporation: is Public, listed as NYSE: CVX, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000200/R1.htm",
+   "said": "Entity Registrant Name Chevron Corp ... Trading Symbol CVX Security Exchange Name NYSE"
+  },
+  {
+   "id": "c13.role",
+   "claim": "MBL Bioenergy: what it does in the niche: Joint venture that develops dairy RNG projects in South Dakota: three dairy waste digester systems. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/884614/000088461426000070/ugi-20260930.htm",
+   "said": "The sole purpose of MBL Bioenergy is the development of RNG projects in South Dakota comprising three dairy waste anaerobic digester systems."
+  },
+  {
+   "id": "c13.status",
+   "claim": "MBL Bioenergy: is Private, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/884614/000088461426000070/ugi-20260930.htm",
+   "said": "MBL Bioenergy is a company jointly owned by UGI Dakota, LLC (a wholly-owned subsidiary of Energy Services), Sevana Bioenergy and a subsidiary of California Bioenergy."
+  },
+  {
+   "id": "c13.owner",
+   "claim": "MBL Bioenergy: is owned by UGI Energy Services, through UGI Dakota, LLC (99.99% ownership interest), and a subsidiary of California Bioenergy; UGI's annual report to 30 September 2026 also names Sevana Bioenergy",
+   "url": "https://www.sec.gov/Archives/edgar/data/884614/000088461426000070/ugi-20260930.htm",
+   "said": "Ownership Interest Investees 2026 2025 2026 2025 ... MBL Bioenergy 226 222 99.99% 99.99% ... MBL Bioenergy is a company jointly owned by UGI Dakota, LLC (a wholly-owned subsidiary of Energy Services), Sevana Bioenergy and a subsidiary of California Bioenergy."
+  },
+  {
+   "id": "c14.role",
+   "claim": "CE bp Renew Co, LLC (the Clean Energy and bp joint venture): what it does in the niche: Joint venture of Clean Energy and bp that owns six dairy RNG plants, estimated to produce up to 8.2 million gallons equivalent a year. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+   "said": "On April 13, 2021, the Company entered into an agreement (the “bp JV Agreement”) with BP Products North America, Inc. (“bp”) that created a 50-50 joint venture (the “bpJV”) to develop, own and operate new ADG RNG production facilities in the U.S. ... The six projects under the bp JV are estimated to produce up to 8.2 million GGEs of RNG annually."
+  },
+  {
+   "id": "c14.status",
+   "claim": "CE bp Renew Co, LLC (the Clean Energy and bp joint venture): is Private, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+   "said": "On April 13, 2021, the Company entered into an agreement (the “bp JV Agreement”) with BP Products North America, Inc. (“bp”) that created a 50-50 joint venture (the “bpJV”) to develop, own and operate new ADG RNG production facilities in the U.S."
+  },
+  {
+   "id": "c14.owner",
+   "claim": "CE bp Renew Co, LLC (the Clean Energy and bp joint venture): is owned by Clean Energy Fuels Corp. (50%) and bp, through BP Products North America, Inc. (50%)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+   "said": "On April 13, 2021, the Company entered into an agreement (the “bp JV Agreement”) with BP Products North America, Inc. (“bp”) that created a 50-50 joint venture (the “bpJV”) to develop, own and operate new ADG RNG production facilities in the U.S. ... As of September 30, 2026, the Company and bp each own 50% of the bpJV"
+  },
+  {
+   "id": "c15.role",
+   "claim": "UGI Energy Services: what it does in the niche: Delivers RNG to vehicle fleets through its subsidiary GHI, which earns federal and California fuel credits, and develops, owns and operates RNG plants. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/884614/000088461426000070/ugi-20260930.htm",
+   "said": "(v) develop, own and operate RNG production facilities ... Through our wholly owned subsidiary, GHI, Energy Services has the capability to source and deliver RNG to customers throughout the U.S. GHI currently delivers RNG to transportation fleets for utilization in their compressed natural gas and LNG fueled vehicles, resulting in the creation and monetization of California Low Carbon Fuel Standard credits and Renewable Fuel Standard Renewable Identification Number credits."
+  },
+  {
+   "id": "c15.status",
+   "claim": "UGI Energy Services: is Subsidiary, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/884614/000088461426000070/ugi-20260930.htm",
+   "said": "energy-related businesses conducted by our indirect, wholly owned subsidiary, Energy Services"
+  },
+  {
+   "id": "c15.owner",
+   "claim": "UGI Energy Services: is owned by UGI Corporation",
+   "url": "https://www.sec.gov/Archives/edgar/data/884614/000088461426000070/ugi-20260930.htm",
+   "said": "UGI Corporation is a holding company that, through subsidiaries and affiliates, distributes, stores, transports and markets energy products and related services. ... energy-related businesses conducted by our indirect, wholly owned subsidiary, Energy Services"
+  },
+  {
+   "id": "c16.role",
+   "claim": "TotalEnergies SE: what it does in the niche: Partner of Clean Energy Fuels in 50-50 joint ventures for dairy RNG plants in the US; one project is running and is expected to make up to 0.8 million gallons equivalent a year. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+   "said": "the Company entered into an agreement (the “TotalEnergies JV Agreement”) with TotalEnergies S.E. (“TotalEnergies”) to create 50-50 joint ventures to develop anaerobic digester gas (“ADG”) RNG production facilities in the United States. ... The TotalEnergies JV project was placed into operation during 2023 and is expected to produce up to 0.8 million GGEs of RNG annually."
+  },
+  {
+   "id": "c16.status",
+   "claim": "TotalEnergies SE: is Public, listed as NYSE: TTE, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/R1.htm",
+   "said": "Entity Registrant Name TotalEnergies SE ... Trading Symbol TTE Security Exchange Name NYSE"
+  },
+  {
+   "id": "c17.role",
+   "claim": "CalBioGas Hilmar LLC: what it does in the niche: Runs the Hilmar cluster in California: gas from eight family dairy farms is cleaned at one central plant and put into the pipeline as fuel for trucks and buses; about 250,000 MMBtu of RNG produced since December 2024. (as of 2026-02-02)",
+   "url": "https://blogs.cdfa.ca.gov/Oars-blog/index.php/2026/02/02/hilmar-cluster-making-a-real-difference/",
+   "said": "Comprised of eight (8) family farms (5 funded through DDRDP) and a strategic relationship with California Bioenergy (CalBio) and Chevron USA ... injected directly into the nearby PG&E utility line and marketed as an alternative renewable fuel for trucks and buses. ... Since the commissioning of all the Hilmar cluster projects in December of 2024, the projects have produced approximately 250,000 MMBtu of ultra-negative carbon intensity RNG"
+  },
+  {
+   "id": "c17.status",
+   "claim": "CalBioGas Hilmar LLC: is Private, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm",
+   "said": "Chevron continues to advance its dairy biomethane activities through Chevron RNG and investments in CalBioGas LLC and CalBioGas Hilmar LLC (collectively, CalBioGas investments)."
+  },
+  {
+   "id": "c17.owner",
+   "claim": "CalBioGas Hilmar LLC: its named investors include Chevron",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm",
+   "said": "Chevron continues to advance its dairy biomethane activities through Chevron RNG and investments in CalBioGas LLC and CalBioGas Hilmar LLC (collectively, CalBioGas investments)."
+  },
+  {
+   "id": "c18.role",
+   "claim": "Sagepoint Energy: what it does in the niche: Develops and runs landfill and dairy RNG plants and an RNG trucking fleet; it closed USD 85 million of senior secured debt in February 2026 to expand its landfill plants. (as of 2026-02-24)",
+   "url": "https://powersustainable.com/en/news/power-sustainable-infrastructure-credit-closes-senior-secured-financing-for-sagepoint-energy-landfill-rng-platform/",
+   "said": "recently closed an $85M senior secured financing for Sagepoint Energy (“Sagepoint”), a vertically integrated renewable natural gas (“RNG”) platform, operating across landfill operations, dairy operations, and RNG logistics. The financing will support the expansion of Sagepoint’s landfill RNG asset base"
+  },
+  {
+   "id": "c18.status",
+   "claim": "Sagepoint Energy: is Private, today",
+   "url": "https://www.sagepointenergy.com/media",
+   "said": "US renewables businesses combine to form Ares-backed Sagepoint Energy"
+  }
+ ]
+}

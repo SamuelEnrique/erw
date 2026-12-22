@@ -1,0 +1,11 @@
+{"by": "second reader, homesolar v20", "day": "2026-12-21",
+ "marks": {
+  "e1": {"mark": "right", "why": ""},
+  "e1.state": {"mark": "right", "why": ""},
+  "e2": {"mark": "right", "why": ""},
+  "e2.state": {"mark": "wrong", "why": "The state is dated 2026-09-10, before the event it follows (2026-11-24), and is not the latest: the same report's Q4 2026 edition of 8 December 2026 (https://seia.org/research-resources/solar-market-insight-report-q4-2026/) gives 870 MW dc for the third quarter, down 24 percent from a year earlier and the lowest quarter since Q3 2020; the Q3 page does say the second quarter fell 12 percent."},
+  "e3": {"mark": "right", "why": ""},
+  "e3.state": {"mark": "wrong", "why": "The 2024 report does say 27 percent for 2023 and about 60 percent in 2012, but it is over two years old and the Lab's August 2026 update restates 2023: Mercom's summary of that update (https://www.mercomindia.com/us-residential-solar-storage-adoption-jumps-to-37-in-2025) gives 21 percent in 2023, 39 percent in 2024 and about 40 percent in 2025, so 27 percent is not the figure before the rise that the event describes."},
+  "e4": {"mark": "right", "why": ""},
+  "e4.state": {"mark": "right", "why": ""}
+ }}

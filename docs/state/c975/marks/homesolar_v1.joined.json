@@ -1,0 +1,278 @@
+{
+ "by": "second reader, homesolar_v1",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": "True as of its date; the company has been in Chapter 7 liquidation since 7 August 2026."
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": "Still privately held, but the page is of August 2025; the Delaware docket shows the company in Chapter 7 liquidation under a trustee since 7 August 2026, which should stand beside this word."
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.round": {
+   "mark": "right",
+   "why": "No later equity round was found in the company's news list of April to December 2026; earlier months could not be read."
+  },
+  "c7.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.owner": {
+   "mark": "right",
+   "why": "True of the April 2023 round; Eaton, with about 7 percent since January 2026, is missing from the list."
+  },
+  "c7.round": {
+   "mark": "wrong",
+   "why": "Eaton's USD 75 million is one investor's stake, not the round. SPAN's own Form D of 27 January 2026 (sec.gov/Archives/edgar/data/1763476/000176347626000001/xslFormDX01/primary_doc.xml) gives an equity offering with its first sale on 15 January 2026: USD 163,252,859 sold of USD 175,842,412, to 15 investors, none named and no lead given."
+  },
+  "c8.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.owner": {
+   "mark": "right",
+   "why": "The page is of October 2021; the two firms joined in 2023 as BDT & MSD Partners. No later change of holders was found."
+  },
+  "c10.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c13.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c14.owner": {
+   "mark": "right",
+   "why": "The page says a controlling stake, not the whole; EnergySage's privacy policy of October 2026 still says it is part of Schneider Electric."
+  },
+  "c15.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c16.owner": {
+   "mark": "right",
+   "why": "The page is of March 2024; EverBright's privacy policy, updated January 2025 and still served, names NextEra Energy, Inc. as an affiliate. No later change was found."
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "wrong",
+   "why": "The docket shows one order approving one stipulation that resolves two law firms' claims (Nos. 11860 and 11894); nothing on the page shows an earlier settlement, so 'another' is more than it says. The page also gives 'Plan confirmed: 10/18/2024', which the sentence leaves out."
+  },
+  "e3.state": {
+   "mark": "wrong",
+   "why": "The docket shows one order approving one stipulation that resolves two law firms' claims (Nos. 11860 and 11894); nothing on the page shows an earlier settlement, so 'another' is more than it says. The page also gives 'Plan confirmed: 10/18/2024', which the sentence leaves out."
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "wrong",
+   "why": "The USD 120 million is what is owed at the date of the court record in December 2026. It includes USD 20 million that ARC lent in September under the waivers, after the notice (paragraphs 58, 59, 61 and 86), so on 16 August 2026 the loans were about USD 100 million."
+  },
+  "e6.state": {
+   "mark": "wrong",
+   "why": "The same page goes further. The waivers were limited: through 3 December 2026, then extended to 22 December 2026. After that the bank lenders asked to be repaid, the term lenders would fund only inside court proceedings, and Silfab sought protection from its creditors on 21 December 2026."
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": "The page's unit is MWdc."
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": "The page's unit is dollars per Wdc, a modelled national average."
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "wrong",
+   "why": "SUNation alone filed the Form S-4 of 17 December 2026: the 8-K says 'our Registration Statement' and the S-4 names SUNation Energy, Inc. as its only registrant, not Suniva. The date and the approvals still to come are right."
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20": {
+   "mark": "right",
+   "why": "The money is authorized by the law, not yet appropriated. The White House page confirms the signing on 3 December 2026."
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "wrong",
+   "why": "The Voltus release calls the 16 GW framework a 'recent and separate initiative', so the Voltus deal is Sunrun's own and not what followed the framework. Sunrun's release of 14 October 2026 gives a later step by the three companies: in September 2026 they announced plans to enroll nearly 21,000 devices in a Google-funded plant with PG&E."
+  },
+  "e22": {
+   "mark": "wrong",
+   "why": "The page says deployments begin in new communities 'in Texas and other specified markets'; it does not put Texas first."
+  },
+  "e22.state": {
+   "mark": "wrong",
+   "why": "The page says deployments begin in new communities 'in Texas and other specified markets'; it does not put Texas first. Those deployments were also still to begin."
+  },
+  "e23": {
+   "mark": "right",
+   "why": "The record it beat was 669 MW the evening before, 5 October 2026; the page names 580 MW as the record before the two evenings."
+  },
+  "e23.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "key": "lng",
+ "niche": "US LNG export terminals",
+ "geography": "United States",
+ "by": "mender of the cells the second reader of lng_v5 marked wrong",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Delfin FLNG 1 JVCO LLC",
+   "round": {
+    "date": "2026-06-03",
+    "kind": "equity commitments at the final investment decision; about USD 3.55 billion of project debt stands beside them, from lenders the filing does not name",
+    "amount": "about USD 1.41 billion",
+    "investors": "Global Infrastructure Partners, Mitsui O.S.K. Lines (through its subsidiary Pegasus), Vitol and Delfin Midstream, and, through a second vehicle that Global Infrastructure Partners controls, Diameter Master Fund, three Hanwha funds and Korea's National Pension Service",
+    "url": "https://www.energy.gov/sites/default/files/2026-07/Delfin%20DOE%20filing%20re.%20FLNG%201%20JV%20ownership%20%28070126%20Final%29_Structure%20Chart.pdf",
+    "said": "The transaction involved equity commitments of approximately $1.41 billion and about $3.55 billion of project-financed debt. ... DMI, through its wholly-owned subsidiary Delfin FLNG HoldCo, owns 92.5% of the Class A units ... held by Vitol B.V. ... MOL subsidiary Pegasus ... Global Infrastructure Partners (“GIP”), which is part of BlackRock, Inc. ... another GIP-controlled entity, GMF V Delfin Alternative (US) LLC ... as a co-investment vehicle through which various third party financial investors participate, including Hanwha Green ESG Export Fund 1, Hanwha U.S. Floating Gas Infrastructure 1, Hanwha U.S. Louisiana FLNG Export Terminal Fund 1, Korea National Pension Service, and Diameter Master Fund, LP.",
+    "publisher": "Delfin LNG LLC (filing with the US Department of Energy)"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Golden Pass LNG",
+   "role": {
+    "value": "Is building the Golden Pass LNG export terminal and starting it up. The first of its three production lines (Train 1) made its first LNG on 30 March 2026 and shipped its first cargo on 22 April. The company's report of 1 October 2026 still has Train 1 in commissioning and startup, with one cargo a month from April to June, and Trains 2 and 3 under construction. The terminal may export up to 937 billion cubic feet of gas a year to countries without a free trade agreement with the United States.",
+    "url": "https://www.energy.gov/sites/default/files/2026-10/DOE%20Semi-Annual%20Report%201012026_Final_Golden%20Pass%20LNG.pdf",
+    "said": "increasing GPLNG’s approved export volume to 937 billion cubic feet per year (Bcf/yr) of natural gas and amending Golden Pass’s long-term authorization to export LNG to non-free trade countries ... GPLNG has commenced commissioning and startup of Train 1, with first LNG production achieved on March 30, 2026. Construction on Trains 2 and 3 is ongoing. ... The first export of LNG occurred on April 22, 2026 ... Reported Completed Cargoes Month Completed and Reported Cargoes January 0 February 0 March 0 April 1 May 1 June 1",
+    "publisher": "Golden Pass LNG Terminal LLC (report to the US Department of Energy)",
+    "as_of": "2026-10-01"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "KKR & Co. Inc.",
+   "role": {
+    "value": "Has controlled Sempra Infrastructure Partners since 12 November 2026, with 65% of its voting interests; that company owns 50.1% of Phase 2 of the Port Arthur LNG export terminal. Separately, a company controlled by investment vehicles that KKR manages owns 60% of the holding company that has 70% of Port Arthur LNG, LLC, the terminal's first phase.",
+    "url": "https://www.energy.gov/sites/default/files/2026-11/Sempra%20Statement%20of%20Change%20in%20Control%20%2811.20.2026%29.pdf",
+    "said": "KKR Pinnacle Investor L.P. (“KKR Pinnacle”), a vehicle managed and advised by affiliates of KKR & Co. Inc. ... The Transaction occurred on November 12, 2026. ... KKR Pinnacle owns and controls 65% of voting interests in SI Partners ... Port Arthur LNG, LLC is wholly owned by Port Arthur Liquefaction Holdings, LLC, which in turn is 30% owned by ConocoPhillips Port Arthur LNG LLC ... and 70% owned by Sempra Energy PALNG Holdings, LLC, which in turn is 60% owned by KKR Denali HoldCo LLC, which is wholly controlled by KKR-managed vehicles ... 50.1% of the shares of Phase II JVCo are held by Port Arthur Liquefaction Holdings Phase II, LLC ... which in turn is wholly owned by SI Partners",
+    "publisher": "Port Arthur LNG, Cameron LNG and others (filing of 20 November 2026 with the US Department of Energy)",
+    "as_of": "2026-11-20"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Stonepeak",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend",
+    "owner": "No primary page read names its owners. Looked at stonepeak.com (home, about, team, terms of use), its SEC filings of 2019, July 2023, October 2024 and October 2025 (they say Michael Dorrell is the sole member of the company at the head of its general partners, which is control, not ownership) and Louisiana LNG's filing of May 2025 with the Department of Energy. The SEC's register of investment advisers could not be read: its robots file is refused."
+   }
+  },
+  {
+   "name": "Argent LNG, LLC",
+   "owner": {
+    "value": "Jonathan Bass, the sole member of Argent LNG Holdings LLC, which has the controlling interest, and Baker Hughes Energy Services LLC (5%). Both interests are held through Argent LNG HoldCo LLC, the sole member of Argent LNG.",
+    "url": "https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf",
+    "said": "Argent LNG HoldCo LLC (HoldCo), a Delaware limited liability company, is the sole member of Argent LNG.17 Argent LNG adds that Argent LNG Holdings LLC, a Delaware limited liability company (Argent Holdings), owns a controlling equity interest in HoldCo, while Baker Hughes Energy Services LLC, a Delaware limited liability company, owns a minority percentage (5%) of the equity of HoldCo. ... represents that Jonathan Bass is the sole member of Argent Holdings.",
+    "publisher": "US Department of Energy",
+    "as": "owner"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2025-12-23",
+   "what": "The Department of Energy gave notice that ST LNG asks to export about 460 Bcf of gas a year as LNG, from a planned deepwater port off Matagorda, Texas, to nations without a free trade agreement.",
+   "kind": "licence or permit",
+   "parties": "Department of Energy; ST LNG, LLC",
+   "law": true,
+   "rank": 3,
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-23/html/2025-23763.htm",
+   "title": "ST LNG, LLC; Application for Long-Term Authorization To Export Liquefied Natural Gas to Non-Free Trade Agreement Nations",
+   "said": "ST LNG requests long-term, multi-contract authorization to export domestically produced liquefied natural gas (LNG) in a volume equivalent to approximately 460 billion cubic feet (Bcf) of natural gas per year (Bcf/yr). ST LNG seeks to export this LNG from its proposed deepwater port (DWP) export terminal project, the ST LNG DWP Development Project (Project), to be located off the southeast coast of Matagorda, Texas",
+   "publisher": "US Department of Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-30",
+    "what": "The Department of Energy still had this request under review on 30 September 2026. By then it had approved ST LNG's other request, to export to nations that have a free trade agreement with the United States.",
+    "url": "https://www.energy.gov/sites/default/files/2026-09/Summary%20of%20LNG%20Export%20Applications_9.30.26_1.pdf",
+    "said": "Long Term Applications Received by DOE to Export Domestically Produced LNG, CNG, CGL from the Lower-48 States (as of September 30, 2026) ... FTA Applications (b) Non-FTA Applications (c) ... ST LNG, LLC 1.26 Bcf/d Approved (25-155-LNG) Under DOE Review (25-155-LNG)",
+    "publisher": "US Department of Energy"
+   }
+  }
+ ],
+ "press_only": [],
+ "permission": [
+  {
+   "url": "https://api.adviserinfo.sec.gov/",
+   "why": "the robots file cannot be read (HTTP 403); Stonepeak's adviser registration, which would list its owners, was not fetched"
+  },
+  {
+   "url": "https://cms.doe.gov/",
+   "why": "the robots file cannot be read (no answer); the same filing was read at www.energy.gov, where the department's docket page 20-23-LNG links it"
+  }
+ ]
+}

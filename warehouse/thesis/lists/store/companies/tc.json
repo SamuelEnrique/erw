@@ -1,0 +1,1924 @@
+{
+ "version": 1,
+ "key": "tc",
+ "niche": "Time to connect new power plants to the grid",
+ "geography": "United States",
+ "built": "2026-12-22",
+ "built_from": [
+  "docs/state/c930/reports/tc_try1.md",
+  "docs/state/c930/reports/tc_try2.md",
+  "docs/state/c930/reports/tc_try3.md",
+  "docs/state/c930/reports/tc_try4.md",
+  "docs/state/c930/reports/tc_try5.md",
+  "docs/state/c950/company_faults_c945.json"
+ ],
+ "companies": [
+  {
+   "name": "PJM Interconnection, L.L.C.",
+   "status": {
+    "value": "Nonprofit",
+    "pages": [
+     "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/fact-sheets/pjm-at-a-glance.ashx"
+    ],
+    "said": "PJM operates as a nonprofit. It is an independent, federally regulated organization headquartered near Valley Forge, Pennsylvania.",
+    "publisher": "PJM Interconnection",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_s1",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Its members, utilities and other companies in power generation and transmission; it has no parent company",
+    "pages": [
+     "https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2024/20240717-case-no-24-1045.ashx"
+    ],
+    "said": "PJM has no parent companies. Under Delaware law, the members of an L.L.C. have an “interest” in the L.L.C. ... PJM’s members-utilities and other related entities in the business of power generation and transmission-do not pur- chase their interests or otherwise provide capital to obtain their interests.",
+    "publisher": "PJM Interconnection (its corporate disclosure statement to the U.S. Court of Appeals for the Third Circuit, 17 July 2024)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v10",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "tc_try2 a",
+     "says": "PJM's and MISO's status is Not stated."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try2 b",
+     "says": "PJM's and MISO's status is Not stated."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try3 b",
+     "says": "PJM is labelled Private; it is a nonstock, cost-recovered company."
+    }
+   ],
+   "role": {
+    "value": "Grid operator that studies new power plants for connection in groups called cycles; in August 2026 it accepted projects into the first cycle of a reformed process meant to cut speculative projects and speed up connection",
+    "pages": [
+     "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20260803-over-700-new-generation-projects-accepted-into-first-cycle-of-reformed-interconnection-process.pdf"
+    ],
+    "said": "This marks the first group of proposed generation resources to be processed under a new approach designed to reduce speculative projects, improve predictability and increase the overall pace of interconnection.",
+    "publisher": "PJM Interconnection",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-08-03"
+   }
+  },
+  {
+   "name": "Midcontinent Independent System Operator, Inc. (MISO)",
+   "status": {
+    "value": "Nonprofit",
+    "pages": [
+     "https://www.potomaceconomics.com/markets-monitored/miso/"
+    ],
+    "said": "Potomac Economics serves as the Independent Market Monitor (IMM) for the Midcontinent ISO (MISO). ... MISO is a non-profit company that provides transmission service in the Midwest region of the U.S. and operates wholesale markets for electricity and related services.",
+    "publisher": "Potomac Economics, the independent market monitor for MISO",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "round": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "tc_try2 a",
+     "says": "PJM's and MISO's status is Not stated."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try2 b",
+     "says": "PJM's and MISO's status is Not stated."
+    }
+   ],
+   "role": {
+    "value": "Grid operator that takes requests from new power plants and studies them in clusters through a three-phase process, with a separate Expedited Resource Addition Study track",
+    "pages": [
+     "https://www.ferc.gov/sites/default/files/2026-06/EL26-70-000.pdf"
+    ],
+    "said": "MISO processes generator interconnection requests under Attachment X (Generator Interconnection Procedures) of its Tariff.98 MISO administers a three-phase Definitive Planning Phase (DPP) process that facilitates the structured study and restudy, in clusters, of interconnection requests for proposed generating facilities. ... MISO’s Expedited Resource Addition Study process and Joint Targeted Interconnection Queue with SPP have provided pathways for more efficient interconnection for generation.",
+    "publisher": "Federal Energy Regulatory Commission",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-06-18"
+   }
+  },
+  {
+   "name": "Southwest Power Pool, Inc. (SPP)",
+   "status": {
+    "value": "Nonprofit",
+    "pages": [
+     "https://www.spp.org/about-us/"
+    ],
+    "said": "SPP is a regional transmission organization (RTO): a nonprofit corporation mandated by the Federal Energy Regulatory Commission to ensure reliable supplies of power, adequate transmission infrastructure and competitive wholesale electricity prices on behalf of its members.",
+    "publisher": "Southwest Power Pool",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "round": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Grid operator that studies new power plants for connection; its Consolidated Planning Process, approved by FERC on 13 March 2026, joins those studies with its yearly transmission plan and sets a standard rate for a developer's share of upgrades",
+    "pages": [
+     "https://www.spp.org/news-list/ferc-approves-spp-s-groundbreaking-transmission-planning-proposal/"
+    ],
+    "said": "SPP’s Consolidated Planning Process (CPP) - approved by FERC on March 13, 2026, and effective March 1, 2026 - streamlines SPP’s transmission planning and GI study processes ... Currently, SPP handles GI requests and its annual Integrated Transmission Plan (ITP) separately. ... a new, standardized rate for system upgrade contributions that gives developers far greater upfront cost certainty before they commit to interconnection.",
+    "publisher": "Southwest Power Pool",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-03-16"
+   }
+  },
+  {
+   "name": "Electric Reliability Council of Texas, Inc. (ERCOT)",
+   "status": {
+    "value": "Nonprofit",
+    "pages": [
+     "https://www.potomaceconomics.com/markets-monitored/ercot/"
+    ],
+    "said": "Potomac Economics serves as the Independent Market Monitor for the wholesale electricity markets operated by the Electric Reliability Council of Texas (ERCOT). ... ERCOT is a non-profit corporation",
+    "publisher": "Potomac Economics, the independent market monitor for ERCOT",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "round": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Grid operator that every new power plant of 1 MW or more must go through to connect to its Texas grid: it does a first screening study of each project and coordinates the later studies, which the transmission companies do",
+    "pages": [
+     "https://interchange.puc.texas.gov/Documents/55999_204_1574413.PDF"
+    ],
+    "said": "All newly proposed generation projects 1 MW and larger that connect to the ERCOT System are required to go through the ERCOT generation interconnection process ... ERCOT's Resource Integration Department performs feasibility studies (i.e., security screening studies) for each new generation project as required under 16 TAC § 25.198. The Resource Integration Department also coordinates subsequent studies by TSPs as the interconnection process progresses for each generation project.",
+    "publisher": "ERCOT (its 2025 Operations Report and Plan, filed with the Public Utility Commission of Texas on 14 January 2026)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_mend",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-01-14"
+   }
+  },
+  {
+   "name": "California ISO",
+   "status": {
+    "value": "Nonprofit",
+    "pages": [
+     "https://www.caiso.com/about/news/news-releases/iso-board-of-governors-approves-2025-2026-transmission-plan"
+    ],
+    "said": "The California Independent System Operator (ISO) is a nonprofit public-benefit corporation",
+    "publisher": "California ISO",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_s1",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "round": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Grid operator that studies new power plants in clusters before they connect to its grid; it told FERC in June 2026 that 301 projects were active in its queue",
+    "pages": [
+     "https://www.caiso.com/documents/jun-5-2026-tariff-amendment-interconnection-process-enhancements-5-er26-2747.pdf"
+    ],
+    "said": "The California Independent System Operator Corporation (CAISO) submits these tariff amendments to enhance its interconnection procedures. ... Of the 301 active projects in queue, 45 are currently subject to the commercial viability criteria. ... because of the nature of the cluster study process",
+    "publisher": "California ISO (its filing to FERC)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_s1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-06-05"
+   }
+  },
+  {
+   "name": "Tapestry",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.tapestryenergy.com/en"
+    ],
+    "said": "From X, Alphabet's innovation lab ... Tapestry is a group within Google applying AI to the electric grid.",
+    "publisher": "Tapestry",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_s1",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Google, through X, its Moonshot Factory",
+    "pages": [
+     "https://x.company/projects/tapestry/"
+    ],
+    "said": "Tapestry is Google X's moonshot for the electric grid. We’re a Moonshot Factory.",
+    "publisher": "X, the Moonshot Factory",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "tc_try1 a",
+     "says": "Tapestry is called a Google-backed company; it is an Alphabet X project."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try1 b",
+     "says": "Tapestry's kind is wrong: an X (Alphabet) project, not a company."
+    }
+   ],
+   "role": {
+    "value": "Makes HyperQ, an AI tool that PJM uses to review large volumes of application data from new power plants asking to connect",
+    "pages": [
+     "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20260803-over-700-new-generation-projects-accepted-into-first-cycle-of-reformed-interconnection-process.pdf"
+    ],
+    "said": "This includes HyperQ, an AI-enabled tool developed by Google’s Tapestry to help review large volumes of application data. PJM will be evaluating the tool’s impact throughout Cycle 1.",
+    "publisher": "PJM Interconnection",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-08-03"
+   }
+  },
+  {
+   "name": "Grid United",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm"
+    ],
+    "said": "Grid United (energy infrastructure company) Co-founder & Chairman (2021-present) ... Other Current Public Company Directorships: •None",
+    "publisher": "Meta Platforms, proxy statement of 16 April 2026 (the biography of its director John Arnold, chairman of Grid United, who sits on the board of no other public company)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v11",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Co-founded by John Arnold, its chairman; its shareholders are not published",
+    "pages": [
+     "https://www.arnoldventures.org/people/john-arnold"
+    ],
+    "said": "John is co-founder and chairman of Grid United, a developer of interregional, high-voltage transmission projects",
+    "publisher": "Arnold Ventures (the page of Grid United's chairman)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_s1",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": null,
+   "gaps": [
+    "round: gridunited.com, its founders' pages, its Texas filings and ALLETE's annual report give no equity round; only the press tells of its chairman's money"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "tc_try4 a",
+     "says": "GridUnity and Grid United have status Not stated though both are private."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try4 b",
+     "says": "GridUnity and Grid United have status Not stated though both are private."
+    },
+    {
+     "cell": "round",
+     "reader": "tc_try5 b",
+     "says": "John Arnold's commitment to Grid United is public but its round reads not disclosed."
+    }
+   ],
+   "role": {
+    "value": "Develops transmission lines; its Wyoming Intertie, about 1.8 GW between two regional grids, has a conditional federal loan commitment of up to USD 2.8 billion",
+    "pages": [
+     "https://www.energy.gov/articles/energy-department-announces-28-billion-loan-strengthen-grid-reliability-and-help-lower"
+    ],
+    "said": "today announced a conditional loan commitment of up to $2.8 billion for Grid United's Wyoming Intertie project to lower electricity costs and strengthen grid reliability in Wyoming. The project will add approximately 1.8 gigawatts (GW) of electricity transfer capacity ... transfer capacity between the SPP and WECC regions",
+    "publisher": "U.S. Department of Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-11-17"
+   }
+  },
+  {
+   "name": "AEP Texas",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.aep.com/news/stories/view/12063/"
+    ],
+    "said": "AEP Texas, a subsidiary of American Electric Power (Nasdaq: AEP), has entered into an agreement for a loan of up to $3.26 billion",
+    "publisher": "American Electric Power",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "American Electric Power",
+    "pages": [
+     "https://www.aep.com/news/stories/view/12063/"
+    ],
+    "said": "AEP Texas, a subsidiary of American Electric Power (Nasdaq: AEP)",
+    "publisher": "American Electric Power",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "tc_try4 b",
+     "says": "AEP Texas's ticker cell is blank though its parent is listed."
+    }
+   ],
+   "role": {
+    "value": "Texas transmission utility that will rebuild, reconductor or build over 2,800 miles of lines with help from a federal loan of up to USD 3.26 billion, work meant to let new power plants meet demand",
+    "pages": [
+     "https://www.energy.gov/edf/aep-texas"
+    ],
+    "said": "AEP Texas will rebuild, reconductor, or build over 2,800 miles of transmission lines ... In July 2026, EDF closed a loan of up to $3.26 billion to AEP Texas ... build critical infrastructure, allowing new sources of baseload power to meet demand",
+    "publisher": "U.S. Department of Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-07"
+   }
+  },
+  {
+   "name": "Pattern Energy",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://patternenergy.com/pattern-energy-announces-completion-of-acquisition-of-cordelio-power/"
+    ],
+    "said": "Pattern Energy is one of the world’s largest privately owned developers and operators of clean energy and transmission infrastructure.",
+    "publisher": "Pattern Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "CPP Investments, a consortium headed by APG and Australian Retirement Trust, and Pattern's management",
+    "pages": [
+     "https://patternenergy.com/pattern-energy-announces-closing-of-equity-investment-from-consortium-headed-by-apg-and-art/"
+    ],
+    "said": "a consortium headed by APG Asset Management N.V. (APG), on behalf of the largest Dutch pension fund, ABP, and Australian Retirement Trust (ART) closed on Riverstone Holdings LLC’s (Riverstone) equity stake in the company. ... the consortium is now an owner in Pattern Energy alongside Canada Pension Plan Investment Board (CPP Investments) and Pattern management.",
+    "publisher": "Pattern Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "tc_try4 a",
+     "says": "Pattern Energy is wholly owned by CPP Investments, so no round applies."
+    },
+    {
+     "cell": "round",
+     "reader": "tc_try4 b",
+     "says": "Pattern Energy's latest round reads not disclosed where none applies."
+    }
+   ],
+   "role": {
+    "value": "Owns and operates wind, solar, storage and transmission; its SunZia project, fully operational in June 2026, joins an approximately 3,650 MW wind project to its own 550-mile line from New Mexico to Arizona",
+    "pages": [
+     "https://patternenergy.com/sunzia-comes-online/"
+    ],
+    "said": "today announced that SunZia, the largest renewable energy infrastructure project in U.S. history is fully operational. ... The approximately 3,650-megawatt (MW) wind project and 550-mile high-voltage direct current (HVDC) transmission line that comprise SunZia are generating and delivering affordable, American-made energy from New Mexico to Arizona",
+    "publisher": "Pattern Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-06-18"
+   }
+  },
+  {
+   "name": "Avangrid",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1634997/000119312524284174/d784430d8k.htm"
+    ],
+    "said": "Merger Sub merged with and into Avangrid (the “Merger”), with Avangrid surviving the Merger as the surviving corporation (the “Surviving Corporation”) and as a wholly-owned subsidiary of Parent.",
+    "publisher": "Avangrid (Form 8-K, 23 December 2024)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Iberdrola, S.A.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1634997/000119312524284174/d784430d8k.htm"
+    ],
+    "said": "by and among Iberdrola, S.A., a corporation organized under the laws of Spain (“Parent”) ... with Avangrid surviving the Merger as the surviving corporation (the “Surviving Corporation”) and as a wholly-owned subsidiary of Parent.",
+    "publisher": "Avangrid (Form 8-K, 23 December 2024)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Energy company whose New England Clean Energy Connect is a direct current line from the Quebec-Maine border to Lewiston, Maine; in commercial operation since 16 January 2026, it brings 1,200 MW of hydropower to New England",
+    "pages": [
+     "https://media.wbur.org/wp/2026/01/AGR-NECEC-Completion.pdf"
+    ],
+    "said": "1,200 MW of low-cost, baseload power is now connected to New England ... Avangrid, Inc., a leading energy company and member of the Iberdrola Group, announced today that the New England Clean Energy Connect (NECEC) project is complete and energized. ... The project’s commercial operation date is January 16, 2026. ... With the introduction of 1,200 MW of new hydropower ... high voltage direct current (HVDC) transmission line from the Quebec-Maine border to the new Merrill Road converter substation located in Lewiston",
+    "publisher": "Avangrid (its own release of 16 January 2026, the PDF as posted by WBUR)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_mend",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-01-16"
+   }
+  },
+  {
+   "name": "Pearl Street Technologies",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://pearlstreettechnologies.com/"
+    ],
+    "said": "By Pearl Street Technologies, a Part of Enverus",
+    "publisher": "Pearl Street Technologies",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Enverus",
+    "pages": [
+     "https://pearlstreettechnologies.com/"
+    ],
+    "said": "By Pearl Street Technologies, a Part of Enverus",
+    "publisher": "Pearl Street Technologies",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "tc_try2 b",
+     "says": "Enverus's March 2025 purchase of Pearl Street is not dated."
+    }
+   ],
+   "role": {
+    "value": "Makes SUGAR and Interconnect, software that automates the studies grid operators and developers run before a plant connects; it has modeled more than 2,000 generation and storage projects",
+    "pages": [
+     "https://pearlstreettechnologies.com/"
+    ],
+    "said": "Pearl Street’s software solutions SUGAR™ and Interconnect® empower transmission providers, project developers, and other stakeholders to overcome the interconnection backlog. ... 500+ GW contracted by ISOs to automate interconnection processes ... Modeled more than 2000 generation and storage projects",
+    "publisher": "Pearl Street Technologies",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "ThinkLabs AI",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://thinklabs.ai/about"
+    ],
+    "said": "We're backed by a $28 million Series A led by Energy Impact Partners",
+    "publisher": "ThinkLabs AI",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Energy Impact Partners, NVentures (NVIDIA) and Edison International",
+    "pages": [
+     "https://thinklabs.ai/about"
+    ],
+    "said": "Energy Impact Partners led our $28 million Series A, with participation from NVentures, NVIDIA's venture capital arm, and Edison International.",
+    "publisher": "ThinkLabs AI",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series A, USD 28 million",
+    "pages": [
+     "https://thinklabs.ai/news?58806ce6_page=2"
+    ],
+    "said": "March 31, 2026 Nvidia-backed ThinkLabs AI raises $28 million to tackle a growing power grid crunch ... announced today that it has closed a $28 million Series A financing round led by Energy Impact Partners (EIP)",
+    "publisher": "ThinkLabs AI",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_v2",
+     "day": "2026-12-21"
+    },
+    "date": "2026-03-31",
+    "kind": "Series A",
+    "amount": "USD 28 million",
+    "investors": "led by Energy Impact Partners",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "tc_try2 a",
+     "says": "ThinkLabs AI's origin as a GE Vernova spinout is not stated."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try2 b",
+     "says": "ThinkLabs AI's GE Vernova origin is not stated."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try3 a",
+     "says": "ThinkLabs AI's GE Vernova origin is not stated."
+    },
+    {
+     "cell": "round",
+     "reader": "tc_try4 a",
+     "says": "ThinkLabs AI's row omits Edison International and names Nvidia, not NVentures."
+    },
+    {
+     "cell": "round",
+     "reader": "tc_try5 a",
+     "says": "ThinkLabs AI's Series A omits GE Vernova and other returning investors."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try5 b",
+     "says": "Enverus's owners and ThinkLabs's GE Vernova origin are not described."
+    }
+   ],
+   "role": {
+    "value": "Sells utilities AI models of their transmission network that run a full interconnection assessment in minutes; it counts more than 15 investor-owned utilities served",
+    "pages": [
+     "https://thinklabs.ai/transmission-planning"
+    ],
+    "said": "Physics-informed AI that trains from your transmission network, locates the headroom already on your system, and runs a full interconnection assessment in minutes ... >15 IOUs served",
+    "publisher": "ThinkLabs AI",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "Paces",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.paces.com/news/paces-raises-11-million-to-accelerate-clean-energy-development"
+    ],
+    "said": "today announced the successful completion of its Series A funding round, raising $11 million. This round, led by Navitas Capital, with participation from Suffolk Technologies and MCJ Collective, and existing investors Resolute Ventures, Soma Capital, and Y Combinator",
+    "publisher": "Paces",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Navitas Capital, Suffolk Technologies, MCJ Collective, Resolute Ventures, Soma Capital and Y Combinator",
+    "pages": [
+     "https://www.paces.com/news/paces-raises-11-million-to-accelerate-clean-energy-development"
+    ],
+    "said": "raising $11 million. This round, led by Navitas Capital, with participation from Suffolk Technologies and MCJ Collective, and existing investors Resolute Ventures, Soma Capital, and Y Combinator",
+    "publisher": "Paces",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series A, USD 11 million",
+    "pages": [
+     "https://www.paces.com/news/paces-raises-11-million-to-accelerate-clean-energy-development"
+    ],
+    "said": "BROOKLYN, N.Y., July 24, 2024 ... today announced the successful completion of its Series A funding round, raising $11 million. This round, led by Navitas Capital, with participation from Suffolk Technologies and MCJ Collective, and existing investors Resolute Ventures, Soma Capital, and Y Combinator",
+    "publisher": "Paces",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "date": "2024-07-24",
+    "kind": "Series A",
+    "amount": "USD 11 million",
+    "investors": "led by Navitas Capital, with Suffolk Technologies, MCJ Collective, Resolute Ventures, Soma Capital and Y Combinator",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Sells power, permitting and land analysis that helps developers choose sites and find grid limits early; nearly 200 renewable, independent power and data center developers use it",
+    "pages": [
+     "https://www.paces.com/"
+    ],
+    "said": "Its power, permitting and land analysis draws on 300+ datasets and proprietary insights ... Nearly 200 renewable energy, independent power and data center developers rely on Paces to find, evaluate and diligence their projects. ... Catch grid, environmental, and permitting risks before investing time and resources.",
+    "publisher": "Paces",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "LineVision",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://linevisioninc.com/news/linevision-secures-capital-to-accelerate-global-deployment"
+    ],
+    "said": "today announced its Series D financing round led by new investors with deep energy-sector experience, Centaurus Capital and New System Ventures, with additional participation from National Grid Partners and other existing investors, for a total of up to $37.5 million.",
+    "publisher": "LineVision",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Centaurus Capital, founded by John Arnold, New System Ventures and National Grid Partners, among others",
+    "pages": [
+     "https://linevisioninc.com/news/linevision-secures-capital-to-accelerate-global-deployment"
+    ],
+    "said": "led by new investors with deep energy-sector experience, Centaurus Capital and New System Ventures, with additional participation from National Grid Partners and other existing investors ... said John Arnold, Founder of Centaurus Capital.",
+    "publisher": "LineVision",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v12",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series D, up to USD 37.5 million",
+    "pages": [
+     "https://linevisioninc.com/news/linevision-secures-capital-to-accelerate-global-deployment"
+    ],
+    "said": "BOSTON, September 17, 2026 ... today announced its Series D financing round led by new investors with deep energy-sector experience, Centaurus Capital and New System Ventures, with additional participation from National Grid Partners and other existing investors, for a total of up to $37.5 million.",
+    "publisher": "LineVision",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "date": "2026-09-17",
+    "kind": "Series D",
+    "amount": "up to USD 37.5 million",
+    "investors": "led by Centaurus Capital and New System Ventures, with National Grid Partners and other existing investors",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Sells field sensors and software that rate how much power a transmission line can carry (dynamic line ratings), so utilities can use more of the grid they have",
+    "pages": [
+     "https://linevisioninc.com/news/linevision-secures-capital-to-accelerate-global-deployment"
+    ],
+    "said": "including its Dynamic Line Ratings (DLR) solution, and enables the accelerated deployment of the company’s platform to help utilities around the world optimize and expand transmission grid capacity. ... Combining advanced physics-based modeling with data from field-deployed sensors",
+    "publisher": "LineVision",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-09-17"
+   }
+  },
+  {
+   "name": "California Independent System Operator Corporation (CAISO)",
+   "status": {
+    "value": "Nonprofit",
+    "pages": [
+     "https://www.caiso.com/about/news/news-releases/iso-board-of-governors-approves-2025-2026-transmission-plan"
+    ],
+    "said": "The California Independent System Operator (ISO) is a nonprofit public-benefit corporation dedicated with its partners to continuous improvement and secure operation of a reliable grid operated for the benefit of electricity consumers.",
+    "publisher": "California ISO",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "round": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Grid operator that studies new power plants in clusters before they connect to its grid; it told FERC in June 2026 that 301 projects were active in its queue",
+    "pages": [
+     "https://www.caiso.com/documents/jun-5-2026-tariff-amendment-interconnection-process-enhancements-5-er26-2747.pdf"
+    ],
+    "said": "The California Independent System Operator Corporation (CAISO) submits these tariff amendments to enhance its interconnection procedures. ... Of the 301 active projects in queue, 45 are currently subject to the commercial viability criteria. ... because of the nature of the cluster study process",
+    "publisher": "California ISO (its filing to FERC)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-06-05"
+   }
+  },
+  {
+   "name": "GridUnity",
+   "status": null,
+   "owner": {
+    "value": "Founded by Brian Fitzsimons, its chief executive; its shareholders are not published",
+    "pages": [
+     "https://www.gridunity.com/resources/canary-media-this-doe-backed-software-is-helping-to-unclog-the-grid"
+    ],
+    "said": "GridUnity and Founder/CEO Brian Fitzsimons",
+    "publisher": "GridUnity",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_s1",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "value": "federal grant award, to be matched in equal share by the company, as announced; its later pages give a somewhat lower sum, USD 49.5 million",
+    "pages": [
+     "https://www.gridunity.com/resources/gridunitys-digital-project-awarded-49-5-million-in-federal-funding-to-accelerate-grid-interconnection"
+    ],
+    "said": "October 18, 2024 ... project has been selected for the second round of funding through the U.S. Department of Energy's Grid Resilience and Innovation Partnerships (GRIP) Program. ... The DIGITAL project has been awarded $49.5 million in federal funding, with an equal recipient cost share commitment, for a total project investment of $99 million.",
+    "publisher": "GridUnity",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v14",
+     "day": "2026-12-22"
+    },
+    "date": "2024-10-18",
+    "kind": "federal grant award, to be matched in equal share by the company, as announced; its later pages give a somewhat lower sum",
+    "amount": "USD 49.5 million",
+    "investors": "U.S. Department of Energy",
+    "class": "grant or award"
+   },
+   "gaps": [
+    "status: not looked at again in this fill: the store's cell stands"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "tc_try3 a",
+     "says": "GridUnity, Enverus, Nira Energy and Electric Power Engineers have status Not stated."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try3 b",
+     "says": "GridUnity, Enverus, Nira Energy and Electric Power Engineers have status Not stated."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try4 a",
+     "says": "GridUnity and Grid United have status Not stated though both are private."
+    },
+    {
+     "cell": "round",
+     "reader": "tc_try4 a",
+     "says": "GridUnity's latest round reads not disclosed, dated by a 2024 federal grant."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try4 b",
+     "says": "GridUnity and Grid United have status Not stated though both are private."
+    }
+   ],
+   "role": {
+    "value": "Makes the software in which most U.S. regional grid operators take in and manage requests to connect power plants and loads, from start to finish. It is being deployed to more than 70 transmission owners and utilities, and the company is investing an additional USD 100 million in it, supported by a USD 45 million federal matching grant",
+    "pages": [
+     "https://www.gridunity.com/resources/gridunity-is-named-clean-energy-company-of-the-year-by-the-alliance-for-climate-transition"
+    ],
+    "said": "October 13, 2026 ... The GridUnity platform manages generation and load interconnection end-to-end, across both transmission and distribution. ... The platform is used by the majority of U.S. ISOs/RTOs and is being deployed to more than 70 transmission owners and utilities ... GridUnity is investing an additional $100 million to accelerate development of the platform, supported by a $45 million matching grant from the U.S. Department of Energy.",
+    "publisher": "GridUnity",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v12",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-10-13"
+   }
+  },
+  {
+   "name": "Enverus",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/peak-rock-capital-affiliate-signs-definitive-agreement-to-sell-spatial-business-systems-to-enverus-a-blackstone-company-302703315.html"
+    ],
+    "said": "AGREEMENT TO SELL SPATIAL BUSINESS SYSTEMS TO ENVERUS, A BLACKSTONE COMPANY ... to Enverus, a leading energy data analytics platform backed by Blackstone.",
+    "publisher": "Peak Rock Capital (its release on PR Newswire, 4 March 2026)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Blackstone",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/peak-rock-capital-affiliate-signs-definitive-agreement-to-sell-spatial-business-systems-to-enverus-a-blackstone-company-302703315.html"
+    ],
+    "said": "AGREEMENT TO SELL SPATIAL BUSINESS SYSTEMS TO ENVERUS, A BLACKSTONE COMPANY ... to Enverus, a leading energy data analytics platform backed by Blackstone.",
+    "publisher": "Peak Rock Capital (its release on PR Newswire, 4 March 2026)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "tc_try2 b",
+     "says": "Enverus's March 2025 purchase of Pearl Street is not dated."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try3 a",
+     "says": "GridUnity, Enverus, Nira Energy and Electric Power Engineers have status Not stated."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try3 a",
+     "says": "Enverus's private equity owners and Blackstone's agreed purchase are missing."
+    },
+    {
+     "cell": "round",
+     "reader": "tc_try3 a",
+     "says": "Enverus's latest round reads not disclosed instead of the Blackstone buyout."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try3 b",
+     "says": "GridUnity, Enverus, Nira Energy and Electric Power Engineers have status Not stated."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try4 a",
+     "says": "Whether Blackstone's purchase of Enverus closed is not said sixteen months later."
+    },
+    {
+     "cell": "round",
+     "reader": "tc_try4 a",
+     "says": "Enverus's buyout by Blackstone is treated as an undisclosed round."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try4 b",
+     "says": "Whether Blackstone's purchase of Enverus closed is not said."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try5 b",
+     "says": "Enverus's owners and ThinkLabs's GE Vernova origin are not described."
+    }
+   ],
+   "role": {
+    "value": "Energy data company that owns Pearl Street Technologies, whose SUGAR and Interconnect software automates interconnection studies for transmission providers and developers",
+    "pages": [
+     "https://pearlstreettechnologies.com/"
+    ],
+    "said": "Pearl Street’s software solutions SUGAR™ and Interconnect® empower transmission providers, project developers, and other stakeholders to overcome the interconnection backlog. ... By Pearl Street Technologies, a Part of Enverus",
+    "publisher": "Pearl Street Technologies, a part of Enverus",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "Nira Energy",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://energizecap.com/insights/why-we-invested-in-nira-energy"
+    ],
+    "said": "Energize Capital is proud to lead a strategic growth investment in Nira Energy",
+    "publisher": "Energize Capital",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Energize Capital, among others",
+    "pages": [
+     "https://energizecap.com/insights/why-we-invested-in-nira-energy"
+    ],
+    "said": "Energize Capital is proud to lead a strategic growth investment in Nira Energy ... Energize partner Tyler Lancaster and principal Mark Tomasovic will join Nira’s board.",
+    "publisher": "Energize Capital",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "strategic growth investment, not disclosed",
+    "pages": [
+     "https://energizecap.com/insights/why-we-invested-in-nira-energy"
+    ],
+    "said": "May 29th, 2025 Why We Invested in Nira Energy Energize Capital leads strategic growth investment in grid software platform",
+    "publisher": "Energize Capital",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "date": "2025-05-29",
+    "kind": "strategic growth investment",
+    "amount": "not disclosed",
+    "investors": "led by Energize Capital",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "tc_try3 a",
+     "says": "GridUnity, Enverus, Nira Energy and Electric Power Engineers have status Not stated."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try3 b",
+     "says": "GridUnity, Enverus, Nira Energy and Electric Power Engineers have status Not stated."
+    }
+   ],
+   "role": {
+    "value": "Sells software that estimates grid capacity and upgrade costs at a site the way the grid operators do, so plant developers can choose where to connect; more than 100 developers use it and it has modeled over 700 GW of projects",
+    "pages": [
+     "https://www.niraenergy.com/"
+    ],
+    "said": "Nira Energy delivers transparent, ISO-accurate capacity and cost data that helps developers and transmission planners avoid false positives, reduce upgrade risks, and get to interconnection faster. ... 100+ Developers Use Nira Energy 700+ GW Projects Modeled",
+    "publisher": "Nira Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "Electric Power Engineers",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://epeconsulting.com/epe-intelligence/news/electric-power-engineers-receives-strategic-growth-investment-from-berkshire-partners"
+    ],
+    "said": "announced today it received a significant strategic growth investment from Boston-based private equity firm Berkshire Partners",
+    "publisher": "Electric Power Engineers",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Berkshire Partners and the company's management",
+    "pages": [
+     "https://epeconsulting.com/epe-intelligence/news/electric-power-engineers-receives-strategic-growth-investment-from-berkshire-partners"
+    ],
+    "said": "announced today it received a significant strategic growth investment from Boston-based private equity firm Berkshire Partners ... Ms. Ballouz, Ms. Badr, and the other members of EPE management will continue to lead the company and be significant investors.",
+    "publisher": "Electric Power Engineers",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "strategic growth investment, not disclosed",
+    "pages": [
+     "https://epeconsulting.com/epe-intelligence/news/electric-power-engineers-receives-strategic-growth-investment-from-berkshire-partners"
+    ],
+    "said": "Jan 7, 2025|News Electric Power Engineers Receives Strategic Growth Investment From Berkshire Partners",
+    "publisher": "Electric Power Engineers",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "date": "2025-01-07",
+    "kind": "strategic growth investment",
+    "amount": "not disclosed",
+    "investors": "Berkshire Partners",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "tc_try3 a",
+     "says": "GridUnity, Enverus, Nira Energy and Electric Power Engineers have status Not stated."
+    },
+    {
+     "cell": "status or owner",
+     "reader": "tc_try3 b",
+     "says": "GridUnity, Enverus, Nira Energy and Electric Power Engineers have status Not stated."
+    },
+    {
+     "cell": "round",
+     "reader": "tc_try3 b",
+     "says": "Electric Power Engineers' Berkshire Partners investment is public but given as not disclosed."
+    }
+   ],
+   "role": {
+    "value": "Engineering consultancy that does grid analysis and interconnection work, transmission planning and compliance, and sells software",
+    "pages": [
+     "https://epeconsulting.com/solutions"
+    ],
+    "said": "we take a holistic approach to energy engineering, from studies and design to implementation, compliance and everything in between. ... Grid Analysis & Interconnection NERC & Regulatory Compliance Software Transmission Planning & Operations",
+    "publisher": "Electric Power Engineers",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "PowerGEM",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.ta.com/news/powergem-secures-strategic-growth-investment-from-general-atlantic-and-announces-acquisition-of-telos-energy/"
+    ],
+    "said": "The company is backed by General Atlantic and TA Associates",
+    "publisher": "PowerGEM (its release, carried by TA Associates)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "General Atlantic (through its BeyondNetZero fund) and TA Associates",
+    "pages": [
+     "https://www.ta.com/news/powergem-secures-strategic-growth-investment-from-general-atlantic-and-announces-acquisition-of-telos-energy/"
+    ],
+    "said": "PowerGEM, LLC, has secured a strategic growth investment from General Atlantic, a leading global investor, through its BeyondNetZero fund focused on the energy transition. ... The company is backed by General Atlantic and TA Associates",
+    "publisher": "PowerGEM (its release, carried by TA Associates)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "strategic growth investment, not disclosed",
+    "pages": [
+     "https://www.ta.com/news/powergem-secures-strategic-growth-investment-from-general-atlantic-and-announces-acquisition-of-telos-energy/"
+    ],
+    "said": "Date May 14, 2026 ... PowerGEM, LLC, has secured a strategic growth investment from General Atlantic, a leading global investor, through its BeyondNetZero fund ... will join TA Associates (TA), a PowerGEM investor since 2024 ... Financial terms of the transactions were not disclosed.",
+    "publisher": "TA Associates (an investor in PowerGEM)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_v2",
+     "day": "2026-12-21"
+    },
+    "date": "2026-05-14",
+    "kind": "strategic growth investment",
+    "amount": "not disclosed",
+    "investors": "General Atlantic, through its BeyondNetZero fund, which joins TA Associates",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Makes simulation software and gives technical services for transmission planning and interconnection analysis; it serves every U.S. power system operator, and in 2026 it bought Telos Energy, an engineering consultancy for power system studies",
+    "pages": [
+     "https://www.ta.com/news/powergem-secures-strategic-growth-investment-from-general-atlantic-and-announces-acquisition-of-telos-energy/"
+    ],
+    "said": "PowerGEM also announced its recent acquisition of Telos Energy (Telos), an engineering consulting company that specializes in complex power system analysis ... The company serves all U.S. power system operators ... PowerGEM's capabilities span transmission planning and operations, resource adequacy, market simulation, demand forecasting and interconnection analysis.",
+    "publisher": "TA Associates (an investor in PowerGEM)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_v2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-05-14"
+   }
+  },
+  {
+   "name": "Siemens AG",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://live.deutsche-boerse.com/equity/siemens-ag"
+    ],
+    "said": "Siemens AG ISIN: DE0007236101 | WKN: 723610 | Symbol: SIE | Type: Equity ... all prices are from regular Xetra trading",
+    "publisher": "Deutsche Börse",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "ticker": "XETRA: SIE"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Makes PSS E, transmission planning software that grid operators and plant developers use to run interconnection studies",
+    "pages": [
+     "https://www.siemens.com/en-us/products/pss-software/gridscale-x-pss-e/"
+    ],
+    "said": "PSS E is an industry-leading transmission planning and analysis software ... What challenges does PSS E solve for generation planning (IPPs) and generation interconnection studies (ISOs/RTOs)? ... Combine PSS E + PSS®MOD to automate generation interconnection workflows and data submission",
+    "publisher": "Siemens",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "GE Vernova Inc.",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.gevernova.com/news/media-hub"
+    ],
+    "said": "GE Vernova (NYSE: GEV) today announced that its Board of Directors has declared a $1.00 per share quarterly dividend",
+    "publisher": "GE Vernova",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: GEV"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Makes PSLF, power flow and stability software built for transmission planners, grid operators and utilities, who model the grid with it",
+    "pages": [
+     "https://www.gevernova.com/consulting/software/pslf"
+    ],
+    "said": "GE Vernova’s PSLF software delivers power flow and transient stability for systems up to 125,000 buses, built for transmission planners, ISOs, and utilities. ... Positive Sequence Load Flow (PSLF) software empowers energy planners to more accurately simulate network behavior and equipment performance",
+    "publisher": "GE Vernova",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "Smart Wires",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.smartwires.com/2025/01/29/smart-wires-raises-65-million-in-growth-capital-to-unlock-electric-grid-capacity-with-backing-from-bp-energy-partners/"
+    ],
+    "said": "Smart Wires today announced it has raised $65 million to propel its growth ... The funding includes new investments from BP Energy Partners alongside significant contributions from Keystone Group.",
+    "publisher": "Smart Wires",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "BP Energy Partners and Keystone Group, among others",
+    "pages": [
+     "https://www.smartwires.com/2025/01/29/smart-wires-raises-65-million-in-growth-capital-to-unlock-electric-grid-capacity-with-backing-from-bp-energy-partners/"
+    ],
+    "said": "Smart Wires today announced it has raised $65 million to propel its growth ... The funding includes new investments from BP Energy Partners alongside significant contributions from Keystone Group.",
+    "publisher": "Smart Wires",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "growth capital, USD 65 million",
+    "pages": [
+     "https://www.smartwires.com/2025/01/29/smart-wires-raises-65-million-in-growth-capital-to-unlock-electric-grid-capacity-with-backing-from-bp-energy-partners/"
+    ],
+    "said": "January 29, 2025 ... Smart Wires today announced it has raised $65 million to propel its growth ... The funding includes new investments from BP Energy Partners alongside significant contributions from Keystone Group.",
+    "publisher": "Smart Wires",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "date": "2025-01-29",
+    "kind": "growth capital",
+    "amount": "USD 65 million",
+    "investors": "BP Energy Partners and Keystone Group",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Makes power flow control equipment that steers electricity off crowded lines onto lines with room, which can ease the limits on connecting new plants; over 5 GW of capacity delivered worldwide",
+    "pages": [
+     "https://www.smartwires.com/"
+    ],
+    "said": "Use advanced power flow control to redirect electricity away from constrained circuits and onto paths with available capacity. ... 5+ GW of firm, controllable capacity delivered globally. ... Evaluate thermal headroom and power flow constraints that can limit reliable generation connections.",
+    "publisher": "Smart Wires",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "TS Conductor",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://tsconductor.com/news/"
+    ],
+    "said": "TS Conductor raises $60 million from industry-leading investors to expand US production of high-capacity power lines",
+    "publisher": "TS Conductor",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Wellington Management, which led its Series B in 2024, with National Grid, Quanta Services and NextEra among the others",
+    "pages": [
+     "https://www.wellington.com/en-us/institutional/insights/emerging-tech-for-the-transmission-grid"
+    ],
+    "said": "In 2024, after monitoring leading incumbents and potential private-market disruptors, we led a Series B raise in TS Conductor, an advanced-conductor company based in California. Also participating in the raise were utility industry strategics, including National Grid, Quanta Services, and NextEra.",
+    "publisher": "Wellington Management",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v12",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "funding round, USD 60 million",
+    "pages": [
+     "https://tsconductor.com/news/"
+    ],
+    "said": "07/31/24 TS Conductor raises $60 million from industry-leading investors to expand US production of high-capacity power lines",
+    "publisher": "TS Conductor",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "date": "2024-07-31",
+    "kind": "funding round",
+    "amount": "USD 60 million",
+    "investors": "",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Makes an advanced conductor that it says gives a line 2 to 3 times more capacity; Montana-Dakota Utilities used it to reconductor 11 miles of 230 kV line without modifying the towers",
+    "pages": [
+     "https://tsconductor.com/"
+    ],
+    "said": "TS Conductor is the most capital-efficient path to 2–3× more capacity. ... Montana-Dakota Utilities (MDU) – Napoleon to Heskett DETAILS MDU completed a 11-mile reconductoring project on a 230kV line, avoiding all structure modifications required by ACSS.",
+    "publisher": "TS Conductor",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "Heimdall Power",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.heimdallpower.com/resources"
+    ],
+    "said": "today announced a $25 million USD capital raise in a Series B financing. The round was co-led by the international energy company Orlen, Nordic cleantech fund NRP Zero, and the Steinsvik Family Office. Existing shareholders, including Investinor, Eviny, Hafslund, Lyse, and Sarsia Seed",
+    "publisher": "Heimdall Power",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Orlen, NRP Zero, the Steinsvik Family Office, Investinor, Eviny, Hafslund, Lyse and Sarsia Seed, among others",
+    "pages": [
+     "https://www.heimdallpower.com/resources"
+    ],
+    "said": "today announced a $25 million USD capital raise in a Series B financing. The round was co-led by the international energy company Orlen, Nordic cleantech fund NRP Zero, and the Steinsvik Family Office. Existing shareholders, including Investinor, Eviny, Hafslund, Lyse, and Sarsia Seed",
+    "publisher": "Heimdall Power",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series B, USD 25 million",
+    "pages": [
+     "https://www.heimdallpower.com/resources"
+    ],
+    "said": "July 16, 2024 • Company news Heimdall Power Raises $25 Million USD Series B ... today announced a $25 million USD capital raise in a Series B financing. The round was co-led by the international energy company Orlen, Nordic cleantech fund NRP Zero, and the Steinsvik Family Office. Existing shareholders, including Investinor, Eviny, Hafslund, Lyse, and Sarsia Seed",
+    "publisher": "Heimdall Power",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "date": "2024-07-16",
+    "kind": "Series B",
+    "amount": "USD 25 million",
+    "investors": "co-led by Orlen, NRP Zero and the Steinsvik Family Office, with Investinor, Eviny, Hafslund, Lyse and Sarsia Seed",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Makes sensors, installed by drone, that send real-time data on a power line's condition so utilities can rate how much it can carry; in October 2026 it announced North Carolina's first statewide deployment",
+    "pages": [
+     "https://www.heimdallpower.com/resources"
+    ],
+    "said": "October 1, 2026 • Company news Heimdall Power Supports North Carolina’s First Statewide DLR Deployment ... Heimdall Power drone teams will deploy Neurons across the state ... to capture real-time data on conductor conditions and performance.",
+    "publisher": "Heimdall Power",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-10-01"
+   }
+  },
+  {
+   "name": "Piq Energy",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.piqenergy.com/article/piq-energy-raises"
+    ],
+    "said": "Piq raises $5M seed round",
+    "publisher": "Piq Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Active Impact Investments, Cisco Foundation, New Climate Ventures and CLAI Ventures, among others",
+    "pages": [
+     "https://claivc.substack.com/p/clai-ventures-invests-in-piq-energy"
+    ],
+    "said": "CLAI Ventures Invests in PIQ Energy ... The seed round was led by Active Impact Investments, with participation from Cisco Foundation, New Climate Ventures, and others, and we are glad to be investing alongside them.",
+    "publisher": "CLAI Ventures (an investor in the round)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "seed, USD 5 million",
+    "pages": [
+     "https://www.piqenergy.com/article/piq-energy-raises"
+    ],
+    "said": "Piq raises $5M seed round Oversubscribed round to help unlock grid bottleneck ... Jul 8, 2026",
+    "publisher": "Piq Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "date": "2026-07-08",
+    "kind": "seed",
+    "amount": "USD 5 million",
+    "investors": "",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Sells software that runs grid studies in minutes, so plant developers can test queue scenarios and upgrade costs and utilities can finish studies sooner",
+    "pages": [
+     "https://www.piqenergy.com/"
+    ],
+    "said": "Collapse study timelines from months to minutes and accelerate interconnection ... Piq runs power system studies in minutes, so you can move projects through the interconnection queue faster and test more scenarios along the way.",
+    "publisher": "Piq Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "GridStrong",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.prnewswire.com/news/gridstrong/"
+    ],
+    "said": "today announced it has raised an oversubscribed seed",
+    "publisher": "GridStrong (its release on PR Newswire)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Congruent Ventures, Energize Capital and Engie Renewables North America, among others",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/gridstrong-secures-10m-in-seed-funding-to-automate-grid-compliance-and-reliability-302558254.html"
+    ],
+    "said": "The $10 million round was led by Congruent Ventures with participation from Energize Capital, along with strategic investments from Engie Renewables North America and other major utilities.",
+    "publisher": "GridStrong (its release on PR Newswire, 17 September 2025)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_mend",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "seed, USD 10 million",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/gridstrong-secures-10m-in-seed-funding-to-automate-grid-compliance-and-reliability-302558254.html"
+    ],
+    "said": "Sep 17, 2025 ... today announced it has raised an oversubscribed seed funding round ... The $10 million round was led by Congruent Ventures with participation from Energize Capital, along with strategic investments from Engie Renewables North America and other major utilities.",
+    "publisher": "GridStrong (PR Newswire)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_v2",
+     "day": "2026-12-21"
+    },
+    "date": "2025-09-17",
+    "kind": "seed",
+    "amount": "USD 10 million",
+    "investors": "led by Congruent Ventures, with Energize Capital and Engie Renewables North America",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Engineering firm with its own software platform that prepares the models, stability studies and compliance records a plant needs from its connection request to operation",
+    "pages": [
+     "https://www.gridstrong.ai/"
+    ],
+    "said": "One platform. One engineering firm. ... From the interconnection request to operational compliance: application models, model quality testing, PRC and MOD programs, event analysis and the asset record, every plant handled the same way. ... Interconnection model packages, stability assessments and study responses for any ISO, RTO or utility",
+    "publisher": "GridStrong",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "Splight",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.prnewswire.com/news/splight/"
+    ],
+    "said": "Splight Raises $12.4M to Expand Transmission Capacity with Machine Learning Amid Surging Demand from Data Centers and Utilities",
+    "publisher": "Splight (its release on PR Newswire)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Blue Bear Capital and ZOMA Capital",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/splight-raises-12-4m-to-expand-transmission-capacity-with-machine-learning-amid-surging-demand-from-data-centers-and-utilities-302538185.html"
+    ],
+    "said": "today announced a $12.4 million SAFE funding round led by Blue Bear Capital, with participation from ZOMA Capital.",
+    "publisher": "Splight (its release on PR Newswire, 26 August 2025)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_mend",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "SAFE funding round, USD 12.4 million",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/splight-raises-12-4m-to-expand-transmission-capacity-with-machine-learning-amid-surging-demand-from-data-centers-and-utilities-302538185.html"
+    ],
+    "said": "Aug. 26, 2025 ... today announced a $12.4 million SAFE funding round led by Blue Bear Capital, with participation from ZOMA Capital.",
+    "publisher": "Splight (PR Newswire)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_v2",
+     "day": "2026-12-21"
+    },
+    "date": "2025-08-26",
+    "kind": "SAFE funding round",
+    "amount": "USD 12.4 million",
+    "investors": "led by Blue Bear Capital, with ZOMA Capital",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Sells a control system that watches the grid in real time and adjusts connected plants or loads when conditions change, so existing lines can carry more; it runs on more than 4 GW of plants, and the company now focuses on North America",
+    "pages": [
+     "https://www.splight.com/"
+    ],
+    "said": "It monitors grid conditions in real time, continuously calculates contingency responses, and can regulate connected generation or load when conditions change. ... Splight built its early commercial track record in Latin America and is now focused heavily on North America. ... More than 4 GW of generation capacity deployed across live commercial environments.",
+    "publisher": "Splight",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "Critical Loop",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection"
+    ],
+    "said": "Critical Loop, an industrial power solutions company, today announced a $26 million Series A round",
+    "publisher": "Critical Loop",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_v2",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Conifer Infrastructure Partners, Hanover, Better Ventures, Climate Capital, Adapt Nation Capital and Cyrus Ventures, among others",
+    "pages": [
+     "https://criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection"
+    ],
+    "said": "led by Conifer Infrastructure Partners and Hanover, with participation from Better Ventures, Climate Capital, Adapt Nation Capital, and Cyrus Ventures.",
+    "publisher": "Critical Loop",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_v2",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series A, USD 26 million",
+    "pages": [
+     "https://criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection"
+    ],
+    "said": "(April 13, 2026) - Critical Loop, an industrial power solutions company, today announced a $26 million Series A round led by Conifer Infrastructure Partners and Hanover, with participation from Better Ventures, Climate Capital, Adapt Nation Capital, and Cyrus Ventures.",
+    "publisher": "Critical Loop",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_v2",
+     "day": "2026-12-21"
+    },
+    "date": "2026-04-13",
+    "kind": "Series A",
+    "amount": "USD 26 million",
+    "investors": "led by Conifer Infrastructure Partners and Hanover, with Better Ventures, Climate Capital, Adapt Nation Capital and Cyrus Ventures",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Serves power users, not power plants: it supplies 1 MW battery systems, on-site generation and its own controller, Cygnus, so that industrial sites can run while they wait for permanent grid upgrades; it operates across California",
+    "pages": [
+     "https://criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection"
+    ],
+    "said": "Businesses and utilities across the United States routinely wait for years for permanent grid infrastructure upgrades before they can connect or expand. ... The company combines battery storage, generation, and Cygnus, its software-defined power controller, into a single deployable platform. ... Critical Loop's CLB-5100 is a scalable, integrated 1 MW battery system ... allowing utilities to connect customers while permanent upgrades proceed in the background. ... Critical Loop is currently operating across California",
+    "publisher": "Critical Loop",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_v2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-04-13"
+   }
+  },
+  {
+   "name": "Emerald AI",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.emeraldai.co/blog/emerald-ai-raises-150-million-series-a"
+    ],
+    "said": "today announced it has raised $150 million in an oversubscribed Series A financing",
+    "publisher": "Emerald AI",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_v2",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Energize Capital, DCVC, NVIDIA, Siemens, GE Vernova, RWE, Aramco Ventures and Salesforce Ventures, among others",
+    "pages": [
+     "https://www.emeraldai.co/blog/emerald-ai-raises-150-million-series-a"
+    ],
+    "said": "The Series A round was co-led by Energize Capital and DCVC. ... participated, including NVIDIA, Samsung Ventures, Siemens, Aramco Ventures, Salesforce Ventures, GE Vernova, RWE",
+    "publisher": "Emerald AI",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_v2",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series A, USD 150 million",
+    "pages": [
+     "https://www.emeraldai.co/blog/emerald-ai-raises-150-million-series-a"
+    ],
+    "said": "August 25, 2026 - Emerald AI, the company transforming data centers into flexible assets for the power grid, today announced it has raised $150 million in an oversubscribed Series A financing at a valuation of $1.05 billion. ... The Series A round was co-led by Energize Capital and DCVC. ... participated, including NVIDIA, Samsung Ventures, Siemens, Aramco Ventures, Salesforce Ventures, GE Vernova, RWE",
+    "publisher": "Emerald AI",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_v2",
+     "day": "2026-12-21"
+    },
+    "date": "2026-08-25",
+    "kind": "Series A",
+    "amount": "USD 150 million",
+    "investors": "co-led by Energize Capital and DCVC, with NVIDIA, Siemens, GE Vernova, RWE, Aramco Ventures and Salesforce Ventures among others",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Serves data centers, not power plants: its software cuts a data center's power draw when the grid is under strain, which it says lets the data center connect sooner and at larger scale",
+    "pages": [
+     "https://www.emeraldai.co/blog/emerald-ai-raises-150-million-series-a"
+    ],
+    "said": "The Emerald Conductor software platform dynamically orchestrates AI computational workloads and onsite energy resources to control a facility's power draw when the grid is stressed while protecting the performance of critical AI workloads. ... Data centers running Emerald AI's software can connect to the grid faster and at larger scale",
+    "publisher": "Emerald AI",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_v2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-08-25"
+   }
+  },
+  {
+   "name": "GridCARE",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://fev.vc/?p=4658"
+    ],
+    "said": "today announced the closing of its $64 million oversubscribed Series A financing, representing a significant step-up in valuation from its previous round less than a year ago.",
+    "publisher": "Future Energy Ventures (an investor in the round, carrying the company's release)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Sutter Hill Ventures, John Doerr, National Grid Partners, Future Energy Ventures, Emerson Collective, Stanford University, Xora, Aina Ventures, Overture, Acclimate Ventures and Clearvision Ventures, among others",
+    "pages": [
+     "https://fev.vc/?p=4658"
+    ],
+    "said": "The round was led by Sutter Hill Ventures ... The round also includes John Doerr ... Additional participants include utility strategics National Grid Partners and Future Energy Ventures; Laurene Powell Jobs' Emerson Collective; Stanford University; and existing investors Xora, Aina Ventures, Overture, Acclimate Ventures, and Clearvision Ventures, alongside several prominent individuals and family offices",
+    "publisher": "Future Energy Ventures (an investor in the round, carrying the company's release)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series A, USD 64 million",
+    "pages": [
+     "https://fev.vc/?p=4658"
+    ],
+    "said": "15.05.2026 ... today announced the closing of its $64 million oversubscribed Series A financing ... The round was led by Sutter Hill Ventures ... The round also includes John Doerr ... Additional participants include utility strategics National Grid Partners and Future Energy Ventures; Laurene Powell Jobs' Emerson Collective; Stanford University",
+    "publisher": "Future Energy Ventures (an investor in the round, carrying the company's release)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
+    },
+    "date": "2026-05",
+    "kind": "Series A",
+    "amount": "USD 64 million",
+    "investors": "led by Sutter Hill Ventures, with John Doerr, National Grid Partners, Future Energy Ventures, Emerson Collective and Stanford University among others",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Makes software that finds unused capacity on the power grid for new data centers built for artificial intelligence (AI). It models a grid under many conditions, such as congestion, outages and weather, to show capacity that the usual process for connecting does not. GridCARE says this cuts the time to connect from years to months for data centers, utilities and energy providers. Its projects cover more than a dozen markets",
+    "pages": [
+     "https://fev.vc/?p=4658"
+    ],
+    "said": "the company’s physics-based Al platform for data center energy activation and operations. GridCare Energize ™ evaluates quadrillions of grid conditions in real time, modeling congestion, outages, weather, and demand variability simultaneously to identify capacity that traditional interconnection processes cannot see. The platform compresses interconnection timelines from years to months, enabling Al factories, utilities, and energy providers to bring gigawatts of new power online ... GridCARE is now engaged in Al factory power acceleration projects spanning more than a dozen markets",
+    "publisher": "Future Energy Ventures (an investor in the round, carrying the company's release)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v6",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-05"
+   }
+  }
+ ],
+ "plants": [],
+ "gaps": [
+  "Grid United: round: gridunited.com, its founders' pages, its Texas filings and ALLETE's annual report give no equity round; only the press tells of its chairman's money",
+  "GridUnity: status: not looked at again in this fill: the store's cell stands"
+ ]
+}

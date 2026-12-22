@@ -1,0 +1,235 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e20",
+   "claim": "on 2026-08-19: The Bureau of Land Management's Utah geothermal lease sale took USD 24,706,280 in total receipts on 32 parcels, the second largest lease sale in total dollars in its history, and set its records for the highest parcel bid, USD 4,168,725, and the highest per-acre bid, USD 1,207.",
+   "url": "https://www.doi.gov/pressreleases/record-24m-winning-bids-utah-geothermal-leases",
+   "said": "the Bureau of Land Management set records for the bureau’s highest parcel bid at $4,168,725 and highest per-acre bid at $1,207 and was the second largest lease sale in total dollars in the Bureau’s history. The Bureau accepted winning bids on 32 parcels in Utah totaling 72,398 acres for $24,706,280 in total receipts for a geothermal lease sale."
+  },
+  {
+   "id": "e20.state",
+   "claim": "the event \"The Bureau of Land Management's Utah geothermal lease sale took USD 24,706,280 in total receipts on 32 parcels, the second largest lease sale in total dollars in its history, and set its records for the highest parcel bid, USD 4,168,725, and the highest per-acre bid, USD 1,207.\" is done, and nothing later changed it: The bureau counted the sale and its receipts in its third quarter results.",
+   "url": "https://www.blm.gov/press-release/blms-third-quarter-oil-gas-and-geothermal-sales-generate-nearly-400-million-revenue",
+   "said": "The BLM accepted winning bids on 32 parcels in Utah totaling 72,398 acres for $24,706,280 in total receipts for a geothermal lease sale."
+  },
+  {
+   "id": "e21",
+   "claim": "on 2026-06-16: The Bureau of Land Management's New Mexico geothermal lease sale took USD 16,581,926 in total receipts on 47 parcels totaling 152,381.49 acres.",
+   "url": "https://www.blm.gov/press-release/blm-geothermal-lease-sale-new-mexico-nets-over-165-million",
+   "said": "The Bureau of Land Management accepted winning bids on 47 parcels in New Mexico totaling 152,381.49 acres for $16,581,926 in total receipts for a geothermal lease sale."
+  },
+  {
+   "id": "e21.state",
+   "claim": "the event \"The Bureau of Land Management's New Mexico geothermal lease sale took USD 16,581,926 in total receipts on 47 parcels totaling 152,381.49 acres.\" is done, and nothing later changed it: The bureau counted the sale in its receipts of the year so far, at USD 16.6 million.",
+   "url": "https://www.blm.gov/press-release/blms-third-quarter-oil-gas-and-geothermal-sales-generate-nearly-400-million-revenue",
+   "said": "This includes another successful sale in June in New Mexico that generated $16.6 million on 47 parcels"
+  },
+  {
+   "id": "e22",
+   "claim": "on 2026-06-08: Calpine, a business unit of Constellation, announced the completion of a 25 MW expansion at The Geysers geothermal complex in Sonoma County, California, with 18 MW going to Clean Power Alliance and 7 MW to MCE.",
+   "url": "https://www.constellationenergy.com/news/2026/06/the-geysers-geothermal-complex-completes-25-megawatt-expansion-project-strengthening-california-grid-reliability.html",
+   "said": "Calpine, a business unit of Constellation, has announced the completion of a 25-megawatt (MW) expansion project at The Geysers geothermal complex located in Sonoma County, California. ... Of the 25 MW expansion, 18 MW will be directed to Clean Power Alliance (CPA) ... The remaining 7 MW, which were brought online last year, are being supplied to MCE"
+  },
+  {
+   "id": "e22.state",
+   "claim": "the event \"Calpine, a business unit of Constellation, announced the completion of a 25 MW expansion at The Geysers geothermal complex in Sonoma County, California, with 18 MW going to Clean Power Alliance and 7 MW to MCE.\" is done, and nothing later changed it: The expansion is complete.",
+   "url": "https://www.constellationenergy.com/news/2026/06/the-geysers-geothermal-complex-completes-25-megawatt-expansion-project-strengthening-california-grid-reliability.html",
+   "said": "Calpine, a business unit of Constellation, has announced the completion of a 25-megawatt (MW) expansion project at The Geysers geothermal complex"
+  },
+  {
+   "id": "e23",
+   "claim": "on 2026-06-01: The Internal Revenue Service set the 2026 inflation adjustment factor for the section 45 renewable electricity credit at 2.0570 and said the credit's phaseout does not apply to electricity from geothermal energy sold in 2026.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-01/html/2026-10906.htm",
+   "said": "The inflation adjustment factor for calendar year 2026 for qualified energy resources is 2.0570. ... For electricity produced from closed-loop biomass, open-loop biomass, geothermal energy, solar energy, municipal solid waste, qualified hydropower production, and marine and hydrokinetic renewable energy, the phaseout of the credit provided in section 45(b)(1) does not apply to such electricity sold during calendar year 2026."
+  },
+  {
+   "id": "e23.state",
+   "claim": "the event \"The Internal Revenue Service set the 2026 inflation adjustment factor for the section 45 renewable electricity credit at 2.0570 and said the credit's phaseout does not apply to electricity from geothermal energy sold in 2026.\" is done, and nothing later changed it: The factor applies to electricity sold in calendar year 2026.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-01/html/2026-10906.htm",
+   "said": "The 2026 inflation adjustment factor and reference price apply to calendar year 2026 sales of kilowatt hours of electricity produced in the United States or a possession thereof from qualified energy resources."
+  },
+  {
+   "id": "e24",
+   "claim": "on 2026-05-12: Fervo Energy priced its initial public offering of 70,000,000 Class A shares at USD 27.00 a share, for a total of USD 1,890,000,000, and was approved to list them on Nasdaq as FRVO.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+   "said": "We are offering 70,000,000 shares of our Class A common stock. ... We have been approved to list our Class A common stock on the NASDAQ under the symbol “FRVO.” ... Initial public offering price .............................................................................................................................................................. $27.00 $1,890,000,000 ... Prospectus dated May 12, 2026."
+  },
+  {
+   "id": "e24.state",
+   "claim": "the event \"Fervo Energy priced its initial public offering of 70,000,000 Class A shares at USD 27.00 a share, for a total of USD 1,890,000,000, and was approved to list them on Nasdaq as FRVO.\" was followed on 2026-08-12: The offering was completed in May with the underwriters' extra shares sold in full, for gross proceeds of approximately USD 2.2 billion.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026055942/exhibit991earningsrelease8.htm",
+   "said": "In May 2026, Fervo completed its initial public offering (IPO) and listed on Nasdaq. The IPO was significantly upsized and priced well above the initial range, resulting in gross proceeds of approximately $2.2 billion, including the full exercise of the underwriters' over-allotment option."
+  },
+  {
+   "id": "e25",
+   "claim": "on 2026-05-08: Zanskar announced a 20-year power purchase agreement to deliver 100 MW of geothermal power from multiple projects to NV Energy by 2030, upon approval of NV Energy's 2026 Integrated Resource Plan by the Public Utilities Commission of Nevada.",
+   "url": "https://zanskargeothermal.substack.com/p/zanskar-inks-100-mw-power-purchase",
+   "said": "today announced that it has entered a 20-year Power Purchase Agreement (PPA) with NV Energy to deliver 100MW of reliable, baseload geothermal power upon approval of NV Energy’s 2026 Integrated Resource Plan filed with the Public Utilities Commission of Nevada (PUCN). ... Zanskar will deliver 100 MW of geothermal power to NV Energy by 2030. The PPA, which runs through 2050, encompasses multiple projects"
+  },
+  {
+   "id": "e25.state",
+   "claim": "the event \"Zanskar announced a 20-year power purchase agreement to deliver 100 MW of geothermal power from multiple projects to NV Energy by 2030, upon approval of NV Energy's 2026 Integrated Resource Plan by the Public Utilities Commission of Nevada.\" is still open as of 2026-11-17: The commission's decision on the resource plan was still to come, in December 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/71180/000110465926128853/tm2629719-1_424b5.htm",
+   "said": "a PUCN decision on these agreements is anticipated in the first quarter of 2027, following a PUCN decision on the companies’ joint integrated resource plan filing in December 2026."
+  },
+  {
+   "id": "e26",
+   "claim": "on 2026-04-28: The Department of the Interior added a categorical exclusion under the National Environmental Policy Act for geothermal exploration approved by the Bureau of Land Management that disturbs no more than 10 acres.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-28/html/2026-08235.htm",
+   "said": "The revision adds a new categorical exclusion (CE) for geothermal resource exploration operations to the DOI Handbook of NEPA Implementing Procedures, Appendix 2: Bureau Categorical Exclusions. ... Does not exceed 10 acres of total (contiguous or noncontiguous) surface disturbance"
+  },
+  {
+   "id": "e26.state",
+   "claim": "the event \"The Department of the Interior added a categorical exclusion under the National Environmental Policy Act for geothermal exploration approved by the Bureau of Land Management that disturbs no more than 10 acres.\" is done, and nothing later changed it: The exclusion took effect on 28 April 2026.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-28/html/2026-08235.htm",
+   "said": "The CE is effective April 28, 2026."
+  },
+  {
+   "id": "e27",
+   "claim": "on 2026-04-16: Zanskar closed USD 40 million in a non-recourse Development Capital Facility co-led by Just Climate and Spring Lane Capital, structured to grow to USD 100 million, for the pre-construction work of its geothermal projects.",
+   "url": "https://zanskargeothermal.substack.com/p/zanskar-closes-40m-in-novel-development",
+   "said": "today announced the closing of $40 million in a Development Capital Facility, co-led by Just Climate and Spring Lane Capital. ... The non-recourse facility covers key pre-construction activities, bridging projects to traditional bank project financing, and is structured to upsize to $100M as the portfolio scales."
+  },
+  {
+   "id": "e27.state",
+   "claim": "the event \"Zanskar closed USD 40 million in a non-recourse Development Capital Facility co-led by Just Climate and Spring Lane Capital, structured to grow to USD 100 million, for the pre-construction work of its geothermal projects.\" is done, and nothing later changed it: Zanskar's later release counts the facility as closed.",
+   "url": "https://zanskargeothermal.substack.com/p/zanskar-inks-100-mw-power-purchase",
+   "said": "Within this year alone, Zanskar raised $115M in Series C funding, closed $40M in novel development capital, and signed a GEODE agreement with CC Power."
+  },
+  {
+   "id": "e28",
+   "claim": "on 2026-04-11: XGS Energy and California Community Power, which represents nine community choice aggregators, announced a Geothermal Exploration, Offtake, and Development Engagement (GEODE) agreement to support 115 MW of next-generation geothermal development in California.",
+   "url": "https://www.xgsenergy.com/xgs-energy-and-cc-power-partner-on-115-mw-next-generation-geothermal-development-agreement/",
+   "said": "today announced the execution of a Geothermal Exploration, Offtake, and Development Engagement (GEODE) Agreement to support the development of 115 megawatts (MW) of next-generation geothermal energy in California ... collectively representing more than 2.7 million customers across nine California Community Choice Aggregators (CCAs)."
+  },
+  {
+   "id": "e28.state",
+   "claim": "the event \"XGS Energy and California Community Power, which represents nine community choice aggregators, announced a Geothermal Exploration, Offtake, and Development Engagement (GEODE) agreement to support 115 MW of next-generation geothermal development in California.\" is still open as of 2026-04-11: No project is named under it yet: XGS says it is developing multiple project sites in California.",
+   "url": "https://www.xgsenergy.com/xgs-energy-and-cc-power-partner-on-115-mw-next-generation-geothermal-development-agreement/",
+   "said": "XGS is actively developing multiple California project sites."
+  },
+  {
+   "id": "e29",
+   "claim": "on 2026-03-20: Ormat Technologies completed an offering of USD 1 billion of convertible senior notes due 2031, USD 825 million of 1.50% Series A notes and USD 175 million of 0.00% Series B notes.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000121390026032467/ea0282703-8k_ormat.htm",
+   "said": "completed its previously announced offering of $1 billion aggregate principal amount of convertible senior notes, consisting of (i) $825 million aggregate principal amount of 1.50% Series A Convertible Senior Notes due 2031 (the “Series A Notes”) and (ii) $175 million aggregate principal amount of 0.00% Series B Convertible Senior Notes due 2031"
+  },
+  {
+   "id": "e29.state",
+   "claim": "the event \"Ormat Technologies completed an offering of USD 1 billion of convertible senior notes due 2031, USD 825 million of 1.50% Series A notes and USD 175 million of 0.00% Series B notes.\" is done, and nothing later changed it: The offering closed, and Ormat used part of the proceeds to buy back some of its convertible notes due 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000143774926015235/ex_958050.htm",
+   "said": "In March 2026, Ormat announced the closing of a $1 billion convertible senior notes offering at attractive terms, including the full exercise of initial purchasers’ options to purchase additional notes. The Company used a portion of the net proceeds to repurchase a portion of its outstanding 2027 convertible senior notes"
+  },
+  {
+   "id": "e30",
+   "claim": "on 2026-03-19: Fervo Energy and Google signed a Geothermal Framework Agreement of 3 GW to advance and structure potential power purchases for current and planned data centers.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+   "said": "“GFA” means the Geothermal Framework Agreement, dated March 19, 2026, with Google Energy LLC. ... we have also entered into a 3-gigawatt framework agreement with Google (the “Geothermal Framework Agreement” or “GFA”) to advance and structure potential power offtake opportunities for current and planned data centers"
+  },
+  {
+   "id": "e30.state",
+   "claim": "the event \"Fervo Energy and Google signed a Geothermal Framework Agreement of 3 GW to advance and structure potential power purchases for current and planned data centers.\" is still open as of 2026-11-09: It runs through 2033 and has no qualifying project yet: the 600 MW expansion offered to Google at Cape Station, if Google accepts it, would be the first.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026071911/exhibit991earningsrelease1.htm",
+   "said": "The 600-megawatt expansion, if accepted by Google, would be the first qualifying project under the Geothermal Framework Agreement that Fervo executed in March 2026, which establishes a development framework for up to 3 gigawatts of geothermal capacity through 2033."
+  },
+  {
+   "id": "e31",
+   "claim": "on 2026-03-09: Controlled Thermal Resources, developer of the Hell's Kitchen geothermal and critical minerals project in California's Imperial Valley, agreed to go public by merging with Plum Acquisition Corp. IV, at a pro forma enterprise value of approximately USD 4.7 billion.",
+   "url": "https://www.cthermal.com/latest-news/controlled-thermal-resources-and-plum-acquisition-corp-iv-announce-definitive-business-combination-agreement-to-advance-us-critical-minerals-and-energy",
+   "said": "Transaction values Controlled Thermal Resources at a pro forma enterprise value of approximately $4.7 billion. ... today announced that they have entered into a definitive business combination agreement (the “Business Combination Agreement”) that will result in CTR becoming a publicly traded company in the United States. ... CTR is developing its flagship Hell’s Kitchen Project in California’s Imperial Valley, widely regarded as one of the largest and most advanced geothermal energy and critical minerals developments in the United States."
+  },
+  {
+   "id": "e31.state",
+   "claim": "the event \"Controlled Thermal Resources, developer of the Hell's Kitchen geothermal and critical minerals project in California's Imperial Valley, agreed to go public by merging with Plum Acquisition Corp. IV, at a pro forma enterprise value of approximately USD 4.7 billion.\" is still open as of 2026-11-27: The merger has not closed, and the two companies still said they intended to file the registration statement that comes before the shareholders' vote.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030482/000121390026124399/ea0313729-425_plum4.htm",
+   "said": "Plum IV and CTR intend to file with the SEC a registration statement on Form S-4 ... After the Registration Statement is declared effective, a definitive proxy statement and other relevant documents will be mailed to shareholders of Plum IV as of the record date to be established for voting on the Proposed Transactions"
+  },
+  {
+   "id": "e32",
+   "claim": "on 2026-03-06: Subsidiaries of Fervo Energy signed the Granite Credit Agreement, about USD 421.4 million of senior secured commitments from lenders led by MUFG Bank and HSBC Bank USA, to finance Cape Station Phase I.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm",
+   "said": "entered into a senior secured credit agreement (the “Granite Credit Agreement”) with a syndicate of lenders led by MUFG Bank, Ltd., as administrative agent, and HSBC Bank USA, National Association, as collateral agent ... The Granite Credit Agreement provides for aggregate commitments of approximately $421.4 million ... the Cape Station Phase I geothermal facility ... the Granite Credit Agreement dated March 6, 2026."
+  },
+  {
+   "id": "e32.state",
+   "claim": "the event \"Subsidiaries of Fervo Energy signed the Granite Credit Agreement, about USD 421.4 million of senior secured commitments from lenders led by MUFG Bank and HSBC Bank USA, to finance Cape Station Phase I.\" is still open as of 2026-11-10: The loan is being drawn: approximately USD 287.5 million was outstanding as of 30 September 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm",
+   "said": "As of September 30, 2026, total outstanding borrowings under the Project Granite Facility were approximately $287.5 million"
+  },
+  {
+   "id": "e33",
+   "claim": "on 2026-02-17: Ormat Technologies signed a portfolio agreement with NV Energy for up to 150 MW of new geothermal capacity to support Google's operations in Nevada through the Clean Transition Tariff, with projects online from 2028 to 2030 and a term of 15 years after the last project's commercial operation.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000143774926004369/ex_921781.htm",
+   "said": "it has entered into a long-term geothermal Power Purchase Agreement (PPA) with NV Energy to support Google’s operations in Nevada with up to 150MW of new geothermal capacity. The PPA, which will cover a multi-project portfolio, is enabled through NV Energy’s Clean Transition Tariff (CTT) ... which are expected to come online from 2028 to 2030. ... extends 15 years beyond the final project’s commercial operations date"
+  },
+  {
+   "id": "e33.state",
+   "claim": "the event \"Ormat Technologies signed a portfolio agreement with NV Energy for up to 150 MW of new geothermal capacity to support Google's operations in Nevada through the Clean Transition Tariff, with projects online from 2028 to 2030 and a term of 15 years after the last project's commercial operation.\" is still open as of 2026-11-05: It still needs the approval of Nevada's utility commission, expected at the end of 2026 or early 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000129644526000017/ora-20260930.htm",
+   "said": "The agreement and related energy supply arrangements are subject to approval by the Nevada PUC, at the end of 2026 or early 2027."
+  },
+  {
+   "id": "e34",
+   "claim": "on 2026-02-12: The Treasury Department and the Internal Revenue Service issued Notice 2026-15, interim rules for telling whether a power plant that begins construction after 2025 has too much material assistance from a prohibited foreign entity to earn the clean electricity credits under sections 45Y and 48E.",
+   "url": "https://www.irs.gov/newsroom/treasury-irs-provide-guidance-for-certain-energy-tax-credits-regarding-material-assistance-provided-by-prohibited-foreign-entities-under-the-one-big-beautiful-bill",
+   "said": "The Department of the Treasury and the Internal Revenue Service today issued a notice providing guidance for determining whether electricity-producing qualified facilities, energy storage technologies, or eligible components are receiving material assistance from a prohibited foreign entity (PFE) and would be ineligible for certain energy tax credits. ... Notice 2026-15 PDF provides that Treasury and IRS intend to propose regulations ... The notice also details how to use interim safe harbors ... any Section 45Y or 48E qualified facility or energy storage technology the construction of which begins after Dec. 31, 2025"
+  },
+  {
+   "id": "e34.state",
+   "claim": "the event \"The Treasury Department and the Internal Revenue Service issued Notice 2026-15, interim rules for telling whether a power plant that begins construction after 2025 has too much material assistance from a prohibited foreign entity to earn the clean electricity credits under sections 45Y and 48E.\" is still open as of 2026-02-12: The rules are interim: Treasury and the service intend to propose regulations.",
+   "url": "https://www.irs.gov/pub/irs-drop/n-26-15.pdf",
+   "said": "The Treasury Department and the IRS intend to issue more comprehensive proposed regulations and other guidance with respect to the definitions of a PFE and material assistance from a PFE."
+  },
+  {
+   "id": "e35",
+   "claim": "on 2026-01-21: Zanskar raised a USD 115 million Series C led by Spring Lane Capital, which brings its total equity funding to USD 180 million, to build geothermal plants at sites it has discovered.",
+   "url": "https://zanskargeothermal.substack.com/p/zanskar-raises-115m-series-c-following",
+   "said": "to begin building geothermal power plants at sites it has discovered within its multi-gigawatt geothermal pipeline ... today announced a $115 million Series C funding round led by Spring Lane Capital. ... brings Zanskar’s total equity funding to date to $180 million."
+  },
+  {
+   "id": "e35.state",
+   "claim": "the event \"Zanskar raised a USD 115 million Series C led by Spring Lane Capital, which brings its total equity funding to USD 180 million, to build geothermal plants at sites it has discovered.\" is done, and nothing later changed it: Zanskar's later release counts the round as raised.",
+   "url": "https://zanskargeothermal.substack.com/p/zanskar-inks-100-mw-power-purchase",
+   "said": "Within this year alone, Zanskar raised $115M in Series C funding"
+  },
+  {
+   "id": "e36",
+   "claim": "on 2026-01-21: Sage Geosystems raised over USD 97 million in a Series B co-led by Ormat Technologies, which put in USD 25 million, and Carbon Direct Capital.",
+   "url": "https://investor.ormat.com/news-events/news/news-details/2026/Ormat-Technologies-Announces-Co-Lead-of-Series-B-Investment-in-Sage-Geosystems-to-Advance-Next-Generation-Geothermal-Technology/default.aspx",
+   "said": "today announced a $25 million equity investment in an over $97 million Series B funding round for Sage Geosystems Inc. (“Sage”), a pioneer in next-generation geothermal and energy storage technology. Ormat and Carbon Direct Capital co-led the Series B financing"
+  },
+  {
+   "id": "e36.state",
+   "claim": "the event \"Sage Geosystems raised over USD 97 million in a Series B co-led by Ormat Technologies, which put in USD 25 million, and Carbon Direct Capital.\" was followed on 2026-11-04: The pilot of Sage's technology with Ormat was being prepared, with drilling expected to begin in late 2026 or early 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000143774926034968/ex_1038582.htm",
+   "said": "Ormat continues to advance the two EGS pilot programs with SLB and Sage, with drilling expected to commence late 2026 or early 2027 in both locations."
+  },
+  {
+   "id": "e37",
+   "claim": "on 2026-01-07: Constellation Energy completed its purchase of Calpine, whose fleet is natural gas and geothermal, from Energy Capital Partners.",
+   "url": "https://www.constellationenergy.com/news/2026/01/constellation-completes-calpine-transaction-powering-americas-clean-energy-future.html",
+   "said": "today announced it has completed its acquisition of Calpine Corporation from Energy Capital Partners (ECP) ... By uniting Constellation's zero-emission nuclear fleet with Calpine's industry-leading natural gas and geothermal generation"
+  },
+  {
+   "id": "e37.state",
+   "claim": "the event \"Constellation Energy completed its purchase of Calpine, whose fleet is natural gas and geothermal, from Energy Capital Partners.\" is done, and nothing later changed it: Calpine became a wholly owned subsidiary of Constellation, for 50,000,000 new shares and USD 4.50 billion in cash minus company expenses.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1168165/000110465926001780/tm2532248d1_8k.htm",
+   "said": "Calpine became a wholly owned subsidiary of Constellation. The merger consideration consisted of (i) an aggregate of 50,000,000 newly issued shares of common stock, no par value, of CEG Parent (the “Stock Consideration”) and (ii) $4.50 billion in cash minus the amount of Company Expenses."
+  },
+  {
+   "id": "e38",
+   "claim": "on 2026-01: Ormat Technologies signed a 20-year power purchase agreement with Switch for approximately 13 MW from its Salt Wells power plant.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000143774926005680/ex_925292.htm",
+   "said": "In January 2026, we signed a 20-year PPA with Switch for approximately 13MW from the Salt Wells power plant."
+  },
+  {
+   "id": "e38.state",
+   "claim": "the event \"Ormat Technologies signed a 20-year power purchase agreement with Switch for approximately 13 MW from its Salt Wells power plant.\" is done, and nothing later changed it: Ormat's first quarter release lists the agreement as signed.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000143774926015235/ex_958050.htm",
+   "said": "In January 2026, we signed a 20-year PPA with Switch for approximately 13MW from our Salt Wells power plant."
+  }
+ ]
+}

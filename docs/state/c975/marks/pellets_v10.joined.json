@@ -1,0 +1,198 @@
+{
+ "by": "second reader, pellets_v10",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "wrong",
+   "why": "The 2024 page itself says Enviva's unit and MGT intended to amend this agreement, volume and pricing included, as part of a settlement, so 1 million tonnes a year to 2034 does not stand as today's obligation; and px Group, not MGT, has operated the plant since 2025 (teesrep.co.uk/who-we-are). What can be said today is that MGT owns the plant and calls Enviva its long-term supplier (teesrep.co.uk/our-responsibilities)."
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "wrong",
+   "why": "The page has only the title of the order to reject the 'Sumitomo (Kaita) Contract', with no more on who Sumitomo is, and it is out of date: Argus of 22 October 2024 says Enviva had rejected two Sumitomo contracts (Kaita and Sendai) and had renegotiated another long-term one for a Fukushima plant (argusmedia.com, 2620610), so the cell leaves out the contract that was kept."
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "wrong",
+   "why": "The cited page is the statement of basis of the DRAFT permit: it does not say the state raised the limit, and it does not hold 29 October 2026. The final permit does (approval notice of 29 October 2026: adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2341-AOP-R8.pdf, and its statement of basis, Air/2341-AOP-R8-SOB.pdf, holds the 900,000 tonnes and the consent order), so the cell needs that address."
+  },
+  "e1": {
+   "mark": "wrong",
+   "why": "The 7,739,645 tonnes are all biomass used, in 'finished wood pellet equivalents', and 210,409 of them are non-woody biomass (161,562 of the 5,812,544 from the United States), so they are not all wood pellets; the figures, countries and year are otherwise as the page gives them."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "wrong",
+   "why": "The day is wrong: the plan took effect and Enviva left bankruptcy on 6 December 2024 (Schedule 13D, sec.gov 000110465924128584; Enviva's own newsroom has the same day); 9 December is only the day of the law firm's page. The amounts are as the page gives them."
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "wrong",
+   "why": "The page calls the MGT contract highly profitable only 'to the extent MGT performs', and goes on to MGT's cash troubles, about USD 13 million it owed in March 2024, and a settlement under which volume and pricing were to be amended; the cell drops the condition and the planned amendment."
+  },
+  "e14.state": {
+   "mark": "wrong",
+   "why": "Not the state today: the sentence is a general one from a report filed on 3 October 2024 and names neither MGT nor Sumitomo, and later pages move it on (a Sumitomo contract renegotiated on 21 October 2024, Argus 2620610; Enviva out of bankruptcy on 6 December 2024)."
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

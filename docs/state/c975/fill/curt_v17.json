@@ -1,0 +1,34 @@
+{
+ "key": "curt",
+ "niche": "Curtailed wind and solar power and where the surplus goes",
+ "geography": "United States",
+ "by": "session, from the second reader's own words",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Pattern Energy",
+   "owner": {
+    "value": "CPP Investments (Canada Pension Plan Investment Board), a consortium headed by APG, for the Dutch pension fund ABP, and Australian Retirement Trust, and Pattern's management",
+    "url": "https://patternenergy.com/pattern-energy-announces-closing-of-equity-investment-from-consortium-headed-by-apg-and-art/",
+    "said": "the consortium is now an owner in Pattern Energy alongside Canada Pension Plan Investment Board (CPP Investments) and Pattern management",
+    "publisher": "Pattern Energy",
+    "as": "owner"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands",
+    "role": "not looked at again in this fill: the store's cell stands"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [],
+ "not_found": [
+  "A stated cause of the rise in curtailment in 2026: the market monitor's reports on the first three quarters, CAISO's forum papers of July and October 2026 and its monthly renewables reports state none",
+  "A signed agreement for NorthWestern Energy's federal award: the department's programme page says awards were expected between October 2026 and January 2027, and NorthWestern's quarterly report of November 2026 does not name the programme",
+  "The size of each holder's share of Pattern Energy: its own releases say only that CPP Investments is the majority shareholder",
+  "What NVIDIA put into Lancium: neither the release nor Lancium's other news states it"
+ ],
+ "permission": [],
+ "press_only": []
+}

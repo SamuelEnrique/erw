@@ -1,0 +1,42 @@
+{
+ "by": "second reader, pellets v11",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "wrong",
+   "why": "The page names one Sumitomo contract only, in the title of the order that let Enviva reject the Sumitomo (Kaita) contract; it does not say that Sumitomo had several contracts, does not name Sumitomo Corporation, and does not say what that contract was for or how long it ran."
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": "The statement of basis is undated; the final permit 2341-AOP-R8 on the same site gives 29 October 2026."
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": "The page, dated 9 December 2024, does not print the day of emergence; the Schedule 13D of e2.state gives 6 December 2024."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

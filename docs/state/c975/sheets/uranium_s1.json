@@ -1,0 +1,19 @@
+{
+ "key": "uranium",
+ "niche": "Uranium and enrichment for US reactors",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.round",
+   "claim": "General Matter: its latest funding round is growth investment, not disclosed, 2026, from Anti Fund",
+   "url": "https://antifund.com/",
+   "said": "General Matter Nuclear fuel infrastructure. Invested 2026·Growth"
+  },
+  {
+   "id": "c2.owner",
+   "claim": "FluxPoint Energy: is owned by Founded by Mike Chilton, its chief executive; its shareholders are not published",
+   "url": "https://www.fluxpointenergy.com/",
+   "said": "said Mike Chilton, Founder & CEO of FluxPoint Energy."
+  }
+ ]
+}

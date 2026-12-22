@@ -31,6 +31,7 @@ WHAT IT CHECKS
 
 import argparse
 import datetime as dt
+import json
 import os
 import re
 import sys
@@ -116,8 +117,12 @@ NICHES = [
                "curtailment and where surplus goes", "curtailed wind and solar power and where the surplus goes", "curtailment"],
      "question": "How much wind and solar output do the grids curtail, and what takes up the surplus (batteries charging, exports, flexible load)?",
      "own": [own("iso_curtailment_monthly", r"caiso:ISO", r"curtailed_solar_mwh", "CAISO solar curtailed", "CAISO's solar output curtailed in the month, MWh"),
-             own("iso_curtailment_monthly", r"caiso:ISO", r"share_curtailed_pct", "CAISO share curtailed", "the share of CAISO's wind and solar output curtailed in the month"),
+             # chain 975 (curtailment try 3, reader A: both charts were CAISO solar and nearly one number, 192,592 and 192,495 MWh
+             # in November 2026): wind stands second, the local part of solar after it
+             # chain 975 (session 31021, both readers of curtailment try 4: "use the local and system split as a trend")
+             own("caiso_curtailment_causes_monthly", r"caiso:ISO", r"solar_local_share_pct", "local congestion's share of curtailed solar", "the share of CAISO's curtailed solar output put down to local congestion, lines too full to carry it, in the month; the rest is a surplus of the whole area"),
              own("iso_curtailment_monthly", r"caiso:ISO", r"curtailed_wind_mwh", "CAISO wind curtailed", "CAISO's wind output curtailed in the month, MWh"),
+             own("iso_curtailment_monthly", r"caiso:ISO", r"share_curtailed_pct", "CAISO share curtailed", "the share of CAISO's wind and solar output curtailed in the month"),
              own("caiso_curtailment_profile", r"caiso:ISO", r"battery_charging_mwh", "CAISO battery charging", "the energy CAISO's batteries charged in the month: where midday surplus goes")],
      "near": [own("storage_buildout_monthly", r"iso:caiso", r"battery_operating_mw", "CAISO battery power", "battery storage operating in CAISO")]},
     {"key": "queue_withdrawals", "name": "Projects that leave the interconnection queue",
@@ -135,7 +140,11 @@ NICHES = [
      # many requests, so a sum by date leaves them out of every year, and the readers' arithmetic (the active queue's fall
      # plus the MW entering) agrees with the publisher. Until a table holds Berkeley Lab's yearly withdrawn total, the dated
      # sums are near, not the niche's own; the sample of projects that reached operation is a sample's size, near too)
-     "own": [own("interconnection_queue_summary", r"queue:us:all", r"mw_entered", "US MW entering", "MW of requests entering US queues in the year (Berkeley Lab)")],
+     # chain 975 (session 31002): the table C32 asked for: every request of Berkeley Lab's file by the year it entered and
+     # what became of it, so the share that withdrew and the share that reached operation, the niche's two halves, lead
+     "own": [own("queue_outcomes_annual", r"queue:us:all", r"cohort_withdrawn_mw_pct", "share withdrawn", "share of the MW that entered US queues in each year and had withdrawn by the end of 2025, to the last settled year (Berkeley Lab)"),
+             own("queue_outcomes_annual", r"queue:us:all", r"cohort_operating_mw_pct", "share reaching operation", "share of the MW that entered US queues in each year and had reached operation by the end of 2025, to the last settled year (Berkeley Lab)"),
+             own("interconnection_queue_summary", r"queue:us:all", r"mw_entered", "US MW entering", "MW of requests entering US queues in the year (Berkeley Lab)")],
      "near": [own("lbnl_interconnection_queue", r"lbnl_withdrawn:US", r"withdrawn_mw", "US requests withdrawn (dated only)", "MW withdrawn from US queues in the year, requests with a withdrawal date only (Berkeley Lab's file dates many withdrawals not at all)"),
               own("lbnl_interconnection_queue", r"lbnl_withdrawn:US", r"withdrawn_count", "US requests withdrawn (dated only)", "requests withdrawn from US queues in the year, requests with a withdrawal date only"),
               own("interconnection_durations_summary", r"lbnl_durations:us", r"projects", "projects in Berkeley Lab's sample", "projects that began operating in the year in Berkeley Lab's sample, US (a sample's size)"),
@@ -148,7 +157,11 @@ NICHES = [
      # chain 905 (both readers of time to connect try 1): the nation's series, not one grid's (California's median of 110
      # months stood beside the nation's 61 unnamed); and not Berkeley Lab's withdrawals by withdrawal date, which count
      # only the requests that carry one (429 GW in 2025, where Berkeley Lab's report says more than 750)
+     # chain 975 (all four readers of tries 2 and 3: "the wait is never split into study time and building time, though the cited
+     # report gives both"): Berkeley Lab's own yearly medians of the two parts, after the whole; ERCOT's stays below
      "own": [own("interconnection_durations_summary", r"lbnl_durations:us", r"median_months", "median months to operation", "median months from interconnection request to operation, US, by the year projects began operating (Berkeley Lab)"),
+             own("interconnection_phases_annual", r"queue:us:all", r"request_to_agreement_median_months", "median months from request to agreement", "median months from interconnection request to signed interconnection agreement, US, by the year of the agreement (Berkeley Lab): the studies' part of the wait"),
+             own("interconnection_phases_annual", r"queue:us:all", r"agreement_to_operation_median_months", "median months from agreement to operation", "median months from signed interconnection agreement to operation, US, by the year operation began (Berkeley Lab): the building part of the wait"),
              own("interconnection_queue_summary", r"queue:us:all", r"mw_entered", "MW entering the queue", "MW of requests entering US interconnection queues in the year"),
              # chain 930 (C36, both readers of time to connect try 1 of chain 930: "the wait by region, ERCOT and CAISO at
              # least", "ERCOT and CAISO durations against the national median"): ERCOT's own median, named as ERCOT's, after
@@ -187,7 +200,9 @@ NICHES = [
     {"key": "rng_transport", "name": "Renewable natural gas for transport (D3 RINs)",
      "names": ["renewable natural gas for transport", "renewable natural gas", "rng for transport", "biogas for transport", "renewable natural gas for transport (d3 rins)"],
      "question": "How much biogas-based fuel is produced for transport under the Renewable Fuel Standard, and what credits does it earn?",
-     "own": [own("epa_rfs_rins_monthly", r"epa_rfs:d3", r"rins_generated", "D3 RINs generated", "cellulosic (D3) RINs generated each month (EPA EMTS); in 2025, 1,206 million of the 1,291 million were from renewable natural gas, CNG or LNG"),
+     # chain 975 (session 31019, both readers of RNG try 3: the price of the credit, which decides what a project earns, is not drawn)
+     "own": [own("epa_rin_prices_weekly", r"epa_rin:d3", r"price_weekly_avg", "D3 RIN price", "the week's average price of a cellulosic (D3) RIN, USD per RIN, from the trades reported to EPA"),
+             own("epa_rfs_rins_monthly", r"epa_rfs:d3", r"rins_generated", "D3 RINs generated", "cellulosic (D3) RINs generated each month (EPA EMTS); since 1 January 2025 a RIN is generated when the gas enters the pipeline, before its use as fuel is proven, so the months before and after that day are not counted alike; in 2025, 1,206 million of the 1,291 million were from renewable natural gas, CNG or LNG"),
              # not the yearly rows by EPA's fuel category: EPA moved renewable natural gas from category 190 (688 million D3 RINs
              # in 2023, 1.9 million in 2025) to 215 (1,204 million in 2025), so each category's series breaks where the code changed
              own("carb_lcfs_credit_prices", r"carb:lcfs_credit", r"credit_price_weekly_avg", "LCFS credit price", "California's Low Carbon Fuel Standard credit price, weekly (a second credit RNG earns)")],
@@ -196,6 +211,8 @@ NICHES = [
      "names": ["us lng export terminals", "lng exports", "us lng exports", "lng export terminals"],
      "question": "How much liquefied natural gas do US terminals export, and at what price?",
      "own": [own("eia_gas_trade_monthly", r"eia:N9133US2", r"export_volume", "US LNG exports", "US LNG exports in the month, all terminals (EIA)"),
+             # chain 975 (both readers of LNG try 3: "the report never says how much US capacity runs"): from EIA's own list of trains
+             own("us_lng_capacity_annual", r"lng_capacity:us", r"baseload_shipping", "US LNG capacity", "how much LNG the US plants that have begun shipping could make in normal running, at each year's end (EIA)"),
              # chain 905 (both readers of LNG try 1: two trends on "Cameron, LA", a terminal whose owner the report never
              # named, picked as the catalog's first): the terminal series are Sabine Pass's, the first US export terminal
              # and Cheniere's, a company every LNG report names
@@ -209,39 +226,55 @@ NICHES = [
     {"key": "ev_fast_charging", "name": "Public EV fast charging in the US",
      "names": ["public ev fast charging in the us", "public ev fast charging", "ev fast charging", "electric vehicle fast charging", "ev charging networks"],
      "question": "How many public fast-charging ports does the US have each year, and how many electric vehicles do they serve?",
-     "own": [own("afdc_station_counts_annual", r"afdc_st:US", r"ev_ports_dc_fast", "US DC fast ports", "public DC fast charging ports in the US near each year's end (DOE AFDC)"),
+     "own": [own("afdc_station_counts_annual", r"afdc_st:US", r"ev_ports_dc_fast", "US DC fast ports", "DC fast charging ports in the US near each year's end, public ones and the few private ones outside homes that DOE lists (DOE AFDC): its own count of public ports alone is a little lower"),
              own("afdc_vehicle_registrations_annual", r"afdc_reg:US", r"registrations_ev", "US EV registrations", "battery electric vehicles registered in the US (DOE AFDC)")],
      # chain 930 (both readers of EV try 2 of chain 930: trend 2 counted every public charging location, mostly Level 2,
      # which the report's own scope leaves out; AFDC's table gives no count of fast charging locations): near, not drawn
-     "near": [own("afdc_station_counts_annual", r"afdc_st:US", r"ev_ports_level2", "US Level 2 ports", "public Level 2 ports"),
-              own("afdc_station_counts_annual", r"afdc_st:US", r"ev_locations", "US charging locations", "public EV charging locations in the US, Level 2 among them")]},
+     "near": [own("afdc_station_counts_annual", r"afdc_st:US", r"ev_ports_level2", "US Level 2 ports", "Level 2 ports, public and private outside homes"),
+              own("afdc_station_counts_annual", r"afdc_st:US", r"ev_locations", "US charging locations", "EV charging locations in the US, public and private outside homes, Level 2 among them")]},
     {"key": "wood_pellets", "name": "US wood pellet production for export",
      "names": ["us wood pellet production for export", "wood pellets", "wood pellet exports", "us wood pellets"],
-     "question": "How much wood pellet capacity operates in the US, and what do pellets sell for at home and abroad?",
-     "own": [own("eia_wood_pellets_monthly", r"eia_wood_pellets:export:US", r"export_price", "pellet export price", "the price of US wood pellet exports (EIA)"),
+     "question": "How much wood pellet do US mills sell abroad, and at what price?",
+     # chain 975: the export tonnage C38 asked for, and the output of the grade power plants burn (EIA's utility pellets)
+     # chain 975 (session 31014, both readers of pellets try 3: "to whom the pellets go is never drawn", charts to May 2026): the
+     # customs record, to October 2026, the whole and the United Kingdom's part; EIA's own count of export sales, in short
+     # tons and lower, is near and not drawn beside it, so that one quantity does not stand at two levels
+     "per_table": 2,
+     "own": [own("census_wood_pellet_exports_monthly", r"census_wood_pellets:all", r"export_quantity", "pellet exports", "wood pellets exported from the US in the month, tonnes, by the customs record (US Census Bureau)"),
+             own("census_wood_pellet_exports_monthly", r"census_wood_pellets:4120", r"export_quantity", "pellet exports to the United Kingdom", "wood pellets exported from the US to the United Kingdom, the largest buyer, in the month, tonnes, by the customs record (US Census Bureau)"),
+             own("eia_wood_pellets_monthly", r"eia_wood_pellets:production:US-TOTAL:WPU", r"production", "utility pellet output", "utility wood pellets, the grade power plants burn, made in the US in the month, short tons (EIA)"),
+             own("eia_wood_pellets_monthly", r"eia_wood_pellets:export:US", r"export_price", "pellet export price", "the price of US wood pellet exports (EIA)"),
              ],
      # chain 930 (wood pellets try 1 of chain 930, the agent writer: the plants operating, the niche's own production, not
      # drawn, since at most two charts come from one table and the domestic price stood before it: C20 put the plants
      # second); C38 (both readers of wood pellets try 2 of chain 930, 5 and 4: "Trend 2 is off the niche", the plants
      # counted are every US pellet plant, mostly mills of heating pellets for the home market, and export tonnage, the
      # niche's measure, is not a series the warehouse holds): the plants and the price at home are near, not drawn
-     "near": [own("eia_wood_pellets_monthly", r"eia_wood_pellets:capacity:US-TOTAL", r"facilities", "pellet plants", "US wood pellet plants operating, every plant (EIA)"),
+     "near": [own("eia_wood_pellets_monthly", r"eia_wood_pellets:export:US", r"export_quantity", "pellet export sales", "wood pellets US manufacturers sold for export in the month, short tons (EIA)"),
+              own("census_wood_pellet_exports_monthly", r"census_wood_pellets:5880", r"export_quantity", "pellet exports to Japan", "wood pellets exported from the US to Japan in the month, tonnes (US Census Bureau)"),
+              own("eia_wood_pellets_monthly", r"eia_wood_pellets:capacity:US-TOTAL", r"facilities", "pellet plants", "US wood pellet plants operating, every plant (EIA)"),
               own("eia_wood_pellets_monthly", r"eia_wood_pellets:sales:US-TOTAL", r"domestic_price", "pellet domestic price", "the price of wood pellets sold in the US (EIA)")]},
     # chain 930 (uranium try 1 of chain 930, the agent writer: enrichment, half the niche, never drawn: its two series sit
     # in the one table that holds the uranium series, and at most two charts came from one table): every series of this
     # niche's own is in EIA's one Uranium Marketing Annual table, so three charts may come from it
-    {"key": "uranium_fuel", "name": "Uranium and enrichment for US reactors", "per_table": 3,
+    {"key": "uranium_fuel", "name": "Uranium and enrichment for US reactors", "per_table": 4,
      "names": ["uranium and enrichment for us reactors", "uranium supply", "nuclear fuel supply", "uranium enrichment", "haleu"],
      "question": "Where does the uranium and enrichment US reactors buy come from, and at what price?",
-     "own": [own("eia_uranium_marketing_annual", r"eia_uranium:us", r"purchased_foreign_origin", "uranium of foreign origin bought", "uranium of foreign origin bought by US reactor owners and operators (EIA)"),
+     # chain 975: where it comes from is Russia's enrichment by name and what the US makes itself, before the sum of all others
+     "own": [own("eia_uranium_supply_annual", r"eia_uranium_supply:us", r"enrichment_from_russia", "enrichment bought from Russia", "enrichment services from Russia bought by US reactor owners and operators (EIA, SWU)"),
+             own("eia_uranium_supply_annual", r"eia_uranium_supply:us", r"us_production", "US uranium output", "uranium concentrate produced in the United States (EIA)"),
+             # both readers of uranium try 5: the price of enrichment, the half of the question no chart measured
+             own("eia_uranium_marketing_annual", r"eia_uranium:us", r"enrichment_price", "enrichment price", "the weighted price of enrichment services bought (EIA)"),
              own("eia_uranium_marketing_annual", r"eia_uranium:us", r"price_purchased_total", "uranium price paid", "the weighted price US owners and operators paid for uranium (EIA)"),
-             own("eia_uranium_marketing_annual", r"eia_uranium:us", r"enrichment_foreign_origin", "enrichment of foreign origin", "enrichment services of foreign origin bought (EIA, SWU)"),
-             own("eia_uranium_marketing_annual", r"eia_uranium:us", r"enrichment_price", "enrichment price", "the weighted price of enrichment services bought (EIA)")],
+             own("eia_uranium_marketing_annual", r"eia_uranium:us", r"purchased_foreign_origin", "uranium of foreign origin bought", "uranium of foreign origin bought by US reactor owners and operators (EIA)"),
+             own("eia_uranium_marketing_annual", r"eia_uranium:us", r"enrichment_foreign_origin", "enrichment of foreign origin", "enrichment services of foreign origin bought (EIA, SWU)")],
      "near": []},
     {"key": "geothermal_power", "name": "Geothermal power in the US",
      "names": ["geothermal power in the us", "geothermal power", "geothermal", "next-generation geothermal", "enhanced geothermal"],
      "question": "How much geothermal power does the US generate and have in operation, and is it growing?",
-     "own": [outside("eia:generation:GEO", "US geothermal generation", "US net generation from geothermal, all sectors (EIA)"),
+     # chain 975 (session 31022, both readers of geothermal try 2: "all three trends describe the old conventional fleet"): what is newly built
+     "own": [own("geothermal_additions_annual", r"geothermal_additions:US", r"added_mw", "new geothermal capacity", "capacity of the geothermal units that started in each year (EIA)"),
+             outside("eia:generation:GEO", "US geothermal generation", "US net generation from geothermal, all sectors (EIA)"),
              own("eia_capacity_factors_monthly", r"eia_epa_cf:geothermal:all", r"time_adjusted_capacity", "US geothermal capacity", "US geothermal capacity in operation, monthly (EIA)"),
              # chain 930 (geothermal try 1 of chain 930, the agent writer: "call A asks for three trends where the list allows;
              # the list holds the capacity in operation, but the packet gives no values for it"): the monthly capacity stands
@@ -259,11 +292,23 @@ def _norm(text):
     return re.sub(r"[^a-z0-9]+", " ", str(text or "").lower().replace("-", " ")).strip()
 
 
+def stored(folder=None):
+    """Chain 975: the niches the stage for a new one framed (new_niche.py), each series marked by a second reader as a
+    measure of the niche's own question: lists/store/niches/."""
+    folder = folder or os.path.join(os.path.dirname(os.path.abspath(__file__)), "lists", "store", "niches")
+    out = []
+    for name in sorted(os.listdir(folder)) if os.path.isdir(folder) else ():
+        if name.endswith(".json"):
+            with open(os.path.join(folder, name), encoding="utf-8") as f:
+                out.append(json.load(f))
+    return out
+
+
 def match(niche):
     """The listed niche a niche's name names (its name or one of its other names, letter case and punctuation aside),
     or None."""
     want = _norm(niche)
-    for n in NICHES:
+    for n in NICHES + stored():
         if want in {_norm(n["name"])} | {_norm(x) for x in n["names"]}:
             return n
     return None
@@ -290,6 +335,8 @@ def currency(e, today, points=None):
     if not last:
         return ("current", "") if e.get("source") != "ERW" or e.get("table") in sr.EVENT_TABLES else ("stale", "no last value")
     y, m = int(last[:4]), int(last[5:7])
+    if e.get("table") in sr.SETTLED_TO:      # chain 975: drawn to its last settled entry year, by design some years back
+        return ("current", "") if y >= sr.SETTLED_TO[e["table"]] else ("stale", f"its last value is for {y}")
     if freq in ("P1Y", "annual"):
         if y < today.year - 2:
             return ("stale", f"its last value is for {y}")
@@ -362,8 +409,9 @@ def check(niche, cat, today=None, table_dir=None):
             for e in hits:
                 pts = _points(e, table_dir)
                 why = ""
-                if pts is not None and len(pts) < MIN_POINTS and e.get("table") not in sr.EVENT_TABLES:
-                    why = f"{len(pts)} values, fewer than {MIN_POINTS}"
+                least = sr.least_points(e.get("table"), e.get("variable"))      # chain 975
+                if pts is not None and len(pts) < least and e.get("table") not in sr.EVENT_TABLES:
+                    why = f"{len(pts)} values, fewer than {least}"
                 if not why:
                     state, why = currency(e, today, pts)
                     why = why if state != "current" else ""

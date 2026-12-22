@@ -1,0 +1,31 @@
+{
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c2.role",
+   "claim": "L-Charge: what it does in the niche: Charges electric fleets on their own sites without the grid, from generators with batteries beside them, and had delivered more than 10 GWh in over 250,000 sessions by July 2026. It works with ride-hail operators, delivery fleets and real estate site hosts, among others. (as of 2026-07-29)",
+   "url": "https://l-charge.net/news/press-release-l-charge-surpasses-10-gwh-delivered-and-250000-charging-sessions-for-fleet-electrification/",
+   "said": "L-Charge today announced that its solutions have delivered more than 10 GWh of energy to fleets and completed over 250,000 charging sessions. ... intelligent off-grid EV charging and microgrid solutions ... The power hub coordinates generators, battery energy storage, and charging stations ... Fleets can charge on their own sites ... working with rideshare operators, logistics and delivery fleets, real estate site hosts, and more."
+  },
+  {
+   "id": "c3.role",
+   "claim": "Francis Energy: what it does in the niche: Runs a public fast charging network across the middle of the country, with 200 stations. (as of 2026-12-22)",
+   "url": "https://francisenergy.com/",
+   "said": "Francis Energy is creating a contiguous electric vehicle direct-current fast charging (DCFC) network every 50 miles across Middle America. ... 200 stations available ... public charging stations across America"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-08-27: IONNA said that a charge at its stations never costs more than USD 0.39 a kWh plus tax, with no paid membership needed: the ceiling of one network, not an average of the market.",
+   "url": "https://www.ionna.com/blog/public-ev-charging-prices/",
+   "said": "August 27, 2026 ... Today, across the IONNA network, the price per kilowatt is never more than $0.39, plus applicable taxes. ... no paid monthly membership required to access our $0.39 pricing."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"IONNA said that a charge at its stations never costs more than USD 0.39 a kWh plus tax, with no paid membership needed: the ceiling of one network, not an average of the market.\" is done, and nothing later changed it: Prices differ from station to station, and some stations are trying prices that change with the time of day.",
+   "url": "https://www.ionna.com/ev-charging-cost/",
+   "said": "Prices vary by Rechargery with some piloting 'time of use' dynamic pricing. The live price always appears on the dispenser before a session starts."
+  }
+ ]
+}

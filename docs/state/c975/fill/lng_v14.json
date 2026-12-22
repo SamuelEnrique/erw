@@ -1,0 +1,105 @@
+{
+ "key": "lng",
+ "niche": "US LNG export terminals",
+ "geography": "United States",
+ "by": "mender, lng_v14",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Glenfarne",
+   "round": {
+    "date": "2026-07-13",
+    "kind": "investment in its Texas LNG project, not in the group itself; announced subject to the usual conditions, and neither its closing nor its form, equity or debt, is said; the South Korean investment of more than USD 50 billion in Alaska LNG announced on 30 September 2026 is not counted, because its structure is still to be settled",
+    "amount": "USD 500 million",
+    "investors": "Funds and accounts managed by HPS Investment Partners, part of BlackRock, as lead investors",
+    "url": "https://www.texaslng.com/companynews/news-and-announcements.html",
+    "publisher": "Texas LNG Brownsville LLC (Glenfarne releases)",
+    "said": "Glenfarne Group, LLC (“Glenfarne”) today announced a $500 million investment with lead investors being investment funds and accounts managed by global investment firm, HPS Investment Partners, a part of BlackRock. The investment, which is subject to usual and customary conditions, will support the continued development and early construction works of Texas LNG"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Glenfarne Alaska LNG, LLC",
+   "round": {
+    "date": "2026-01-20",
+    "kind": "equity for the development of Alaska LNG, agreed with Glenfarne Group and put into Glenfarne Alaska Partners LLC, the latest money signed; the South Korean investment of more than USD 50 billion in Alaska LNG announced on 30 September 2026 is not counted, because its structure is still to be settled",
+    "amount": "USD 50 million",
+    "investors": "Danaos Corporation",
+    "url": "https://www.sec.gov/Archives/edgar/data/1369241/000110465926021574/dac-20251231x20f.htm",
+    "publisher": "Danaos Corporation (Form 20-F)",
+    "said": "In January 2026, we entered into a strategic partnership with Glenfarne Group LLC (“Glenfarne Group”) to advance the Alaska LNG Project, which consists of (1) a $50 million development capital equity investment by us in Glenfarne Alaska Partners LLC"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Delfin Midstream Inc.",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend",
+    "status": "no page read says that it is privately held or unlisted: Delfin's release of 3 June 2026, its site, its letter of March 2024 and its filings of July and October 2026 with the Department of Energy",
+    "owner": "no page read says who holds it today. Its notice of 10 July 2018 to the Department of Energy gives the holders since June 2018: Fairwood Peninsula Energy 30.7%, two Talisman funds 25.5% and 20.1%, and Frederick Jones 9.3%. Its filing of 1 July 2026 says that control has not changed since, and that a subsidiary of Mitsui O.S.K. Lines bought 3.18% under an agreement of June 2023"
+   }
+  },
+  {
+   "name": "Baker Hughes Company",
+   "role": {
+    "value": "Makes compression, mechanical-drive and power equipment used at LNG plants. Since 16 July 2026 it has owned Chart Industries, a maker of process technology and equipment for handling gases and liquids. To win the European Commission's approval it must sell Chart's process for liquefying gas and its small-scale LNG technology business, which it expects to do in the first quarter of 2027.",
+    "as_of": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001701605/000170160526000035/bkr-20260930.htm",
+    "publisher": "Baker Hughes Company (Form 10-Q)",
+    "said": "On July 16, 2026, the Company acquired 100% of the equity interests of Chart, a global leader in the design, engineering, and manufacturing of process technologies and equipment for gas and liquid molecule handling ... IET provides technology solutions and services for mechanical-drive, compression and power-generation applications across the energy industry, including oil and gas, liquefied natural gas (\"LNG\") operations ... the Company committed to the European Commission to dispose of Chart’s Integrated Pre-cooled Single Mixed Refrigerant and small scale LNG process technology business as a condition of obtaining regulatory approval to complete the acquisition of Chart. ... The Company expects to complete the sale in the first quarter of 2027."
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  }
+ ],
+ "plants": [
+  {
+   "plant": "Rio Grande LNG terminal",
+   "counted": "chain 975",
+   "owner": "Trains 1 to 3, in part: a vehicle managed by Global Infrastructure Partners has at least 46.12% of the economic interest, and an affiliate of ADNOC, which bought 22.79% of that vehicle on 22 September 2025, has 11.7% of Rio Grande LNG, LLC through it",
+   "url": "https://www.energy.gov/sites/default/files/2026-01/Rio%20Grande%20LNG%202026%20CIC%20Response%20Letter%20-%20FINAL.pdf",
+   "publisher": "US Department of Energy",
+   "said": "a transaction that closed on September 22, 2025 (Transaction II).19 RGLNG states that, through this Transaction II, Raven Holding Company LLC, a Delaware limited liability company and an affiliate of the Abu Dhabi National Oil Company (ADNOC), acquired a 22.79% interest in GIP V Velocity Acquisition Partners, L.P. (GIP V Velocity).20 GIP V Velocity is “an indirect upstream owner of a minimum of 46.12% economic interest in Rio Grande LNG Intermediate Holdings, LLC” (RGIH), which, in turn, is the upstream owner of RGLNG.21 According to RGLNG, Transaction II resulted in ADNOC, through its affiliates, acquiring an 11.7% equity stake in RGLNG."
+  }
+ ],
+ "events": [
+  {
+   "gap": "Port Arthur LNG in Texas has long-term buyers for the whole ",
+   "date": "2026-09-30",
+   "what": "Port Arthur LNG in Texas has long-term buyers for the whole output it plans to sell at the start, by Sempra's report. A part of Phase 2 is sold to Sempra Infrastructure Partners, its majority owner, which means to sell it on.",
+   "kind": "record or published count",
+   "parties": "Sempra; Sempra Infrastructure Partners, LP; Port Arthur LNG, LLC; Port Arthur LNG Phase II, LLC",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/86521/000103220826000054/sre-20260930.htm",
+   "title": "Sempra report for the third quarter of 2026",
+   "said": "With respect to each project described below that has reached a positive FID, long-term definitive offtake agreements have been secured with third parties for the full initial offtake or generation capacity of the applicable project, other than an SPA with SI Partners for a portion of the offtake from the PA LNG Phase 2 project, which SI Partners intends to resell to third parties",
+   "publisher": "Sempra (Form 10-Q)",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/86521/000103220826000054/sre-20260930.htm",
+    "publisher": "Sempra (Form 10-Q)",
+    "what": "Sempra Infrastructure Partners means to sell its part on over time. In September 2026 Sempra Infrastructure signed a contract of 20 years with Petrobras of Brazil for 0.8 million tonnes a year from Phase 2.",
+    "said": "an SPA with SI Partners for a portion of the offtake from the PA LNG Phase 2 project, which SI Partners intends to resell to third parties under offtake arrangements it plans to establish from time to time. ... In September 2026, Sempra Infrastructure entered into a definitive, 20-year SPA with Petrobras, a Brazilian energy company, for the offtake of 0.8 Mtpa of LNG from the PA LNG Phase 2 project."
+   },
+   "replaces": {
+    "date": "2026-09-30",
+    "what": "Port Arthur LNG in Texas has long-term buyers for the whole output it plans to sell at the start, by Sempra's report. A part of Phase 2 is sold to Sempra Infrastructure Partners, its majority owner, which means to sell it on."
+   }
+  }
+ ],
+ "permission": []
+}

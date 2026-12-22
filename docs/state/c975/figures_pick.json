@@ -1,0 +1,274 @@
+{
+ "lng": [
+  {
+   "date": "2026-10",
+   "event": "Gas futures abroad averaged USD 28.51 per million British thermal"
+  },
+  {
+   "date": "2026-11-10",
+   "event": "Venture Global raised its 2026 profit guidance (adjusted EBITDA) to"
+  },
+  {
+   "date": "2026-09",
+   "event": "The United States exported 17.77 Bcf a day of LNG to 34 countries in"
+  },
+  {
+   "date": "2026-12-08",
+   "event": "EIA forecast US LNG exports of 19.2 billion cubic feet a day in 2027,"
+  },
+  {
+   "date": "2026-03-04",
+   "event": "QatarEnergy declared force majeure after the closure of the Strait of"
+  },
+  {
+   "date": "2026-05-15",
+   "event": "Caturus took the final investment decision on Commonwealth LNG, a USD"
+  },
+  {
+   "date": "2026-12-15",
+   "event": "Venture Global and PetroChina International signed a 20-year agreement"
+  }
+ ],
+ "geo": [
+  {
+   "date": "2026-09-01",
+   "event": "Fervo Energy and Google announced a 396 MW power purchase agreement"
+  },
+  {
+   "date": "2026-09-30",
+   "event": "Fervo Energy declared commercial operation of the first 33 MW GeoBlock"
+  },
+  {
+   "date": "2026-12-16",
+   "event": "The Department of Energy's Office of Energy Dominance Financing issued"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "Ormat Technologies announced an agreement to acquire from affiliates"
+  },
+  {
+   "date": "2026-03-19",
+   "event": "Fervo Energy and Google signed a Geothermal Framework Agreement of 3"
+  },
+  {
+   "date": "2026-05-08",
+   "event": "Zanskar announced a 20-year power purchase agreement to deliver 100 MW"
+  },
+  {
+   "date": "2026-10-08",
+   "event": "The Bureau of Land Management reported USD 42.4 million in geothermal"
+  }
+ ],
+ "rng": [
+  {
+   "date": "2026-11-09",
+   "event": "A D3 RIN was worth USD 2.26 on 30 September 2026, by OPAL Fuels'"
+  },
+  {
+   "date": "2026-11-16",
+   "event": "Making RNG cost Montauk Renewables USD 15.98 of operating expenses per"
+  },
+  {
+   "date": "2026-11-05",
+   "event": "Aemetis said the update of 8 September 2026 to the government's"
+  },
+  {
+   "date": "2026-03-27",
+   "event": "EPA announced its final Renewable Fuel Standard volumes for 2026 and"
+  },
+  {
+   "date": "2026-04-01",
+   "event": "EPA's final rule for 2026 and 2027 found that the supply of RNG"
+  },
+  {
+   "date": "2026-12-13",
+   "event": "California's Low Carbon Fuel Standard credits changed hands at an"
+  }
+ ],
+ "tc": [
+  {
+   "date": "2026-05",
+   "event": "Berkeley Lab counted about 8,200 projects waiting to connect to the US"
+  },
+  {
+   "date": "2026-06-01",
+   "event": "ERCOT reported tracking 438 GW of Large Load Interconnection requests"
+  },
+  {
+   "date": "2026-09-24",
+   "event": "The U.S. Department of Energy announced that it intends to help fund"
+  },
+  {
+   "date": "2026-05-19",
+   "event": "The California ISO's Board of Governors approved the 2025-2026"
+  },
+  {
+   "date": "2026-10-13",
+   "event": "GridUnity, whose software manages requests to connect to the grid,"
+  }
+ ],
+ "ev": [
+  {
+   "date": "2026-12-21",
+   "event": "The Department of Energy's station table counted 82,392 public DC fast"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "The Department of Energy listed 44,604 Tesla Supercharger ports in the"
+  },
+  {
+   "date": "2026-11-09",
+   "event": "EVgo reported its third quarter: charging network revenue rose 29% to"
+  },
+  {
+   "date": "2026-05-28",
+   "event": "The California Energy Commission announced USD 55.2 million for public"
+  },
+  {
+   "date": "2026-02-03",
+   "event": "The Consolidated Appropriations Act, 2026 (Public Law 119-75) took"
+  },
+  {
+   "date": "2026-01-13",
+   "event": "US electric vehicle sales fell to 234,000 in the fourth quarter of"
+  }
+ ],
+ "curt": [
+  {
+   "date": "2026-11",
+   "event": "CAISO curtailed 301,100 MWh of wind and solar power in November 2026,"
+  },
+  {
+   "date": "2026-10",
+   "event": "CAISO's market monitor reported that prices were below zero in 22"
+  },
+  {
+   "date": "2026-05",
+   "event": "ERCOT's independent market monitor reported that 4.7% of wind"
+  },
+  {
+   "date": "2026-10-29",
+   "event": "CAISO reported that sales to its neighbors in the real-time Western"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "Governor Newsom announced that more than 8,000 MW of new utility-scale"
+  },
+  {
+   "date": "2026-04-02",
+   "event": "Soluna Holdings, which runs data centers on surplus wind power, bought"
+  },
+  {
+   "date": "2026-09-08",
+   "event": "Soluna Holdings completed Project Kati 1, an 83 MW Bitcoin data center"
+  }
+ ],
+ "queue": [
+  {
+   "date": "2026-05",
+   "event": "Berkeley Lab published the 2026 edition of Queued Up. Of the capacity"
+  },
+  {
+   "date": "2026-02",
+   "event": "GridTracker, which supplies queue data to Berkeley Lab, reported that"
+  },
+  {
+   "date": "2026-12-10",
+   "event": "ERCOT reported which large loads qualify for its Batch Zero study. The"
+  },
+  {
+   "date": "2026-12-10",
+   "event": "CAISO posted the result of its Cluster 16 auction for the right to go"
+  },
+  {
+   "date": "2026-05",
+   "event": "CAISO held meetings on the results of its Cluster 15 restudy and told"
+  },
+  {
+   "date": "2026-10-08",
+   "event": "Texas's interconnection rule for large loads took effect. A customer"
+  },
+  {
+   "date": "2026-07-31",
+   "event": "The US Court of Appeals for the District of Columbia Circuit denied"
+  }
+ ],
+ "pellets": [
+  {
+   "date": "2026-12-14",
+   "event": "EIA counted 74 operating makers of densified biomass fuel with 13.2"
+  },
+  {
+   "date": "2026-12",
+   "event": "UK customs counted 6,822,397,943 kilograms of wood pellets from the"
+  },
+  {
+   "date": "2026-11-23",
+   "event": "Drax said its power station will need about 3 million tonnes of"
+  },
+  {
+   "date": "2026-07-08",
+   "event": "The UK signed a low-carbon dispatchable contract for difference with"
+  },
+  {
+   "date": "2026-03",
+   "event": "Drax's annual report gave 14.98 TWh of biomass power from Drax Power"
+  }
+ ],
+ "biodiesel": [
+  {
+   "date": "2026-06-10",
+   "event": "The D4 credit, which home-made and imported biomass-based diesel both"
+  },
+  {
+   "date": "2026-10-22",
+   "event": "Diamond Green Diesel, Valero's renewable diesel venture, returned to"
+  },
+  {
+   "date": "2026-03-27",
+   "event": "EPA required 9.07 billion RINs of biomass-based diesel for 2026 and"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "US plants could make 5,033 million gallons a year of renewable diesel"
+  },
+  {
+   "date": "2026-11-23",
+   "event": "US plants made more than 154 million gallons of biodiesel in October"
+  },
+  {
+   "date": "2026-11",
+   "event": "US plants made 2,946 million gallons of renewable diesel in 2025, down"
+  },
+  {
+   "date": "2026-12-07",
+   "event": "AGP said it will spend USD 48 million to add 20 million gallons a year"
+  },
+  {
+   "date": "2026-05-07",
+   "event": "The US exported nearly 50,000 barrels a day of renewable diesel and"
+  }
+ ],
+ "crude": [
+  {
+   "date": "2026-07-08",
+   "event": "The Energy Information Administration reported that crude exports"
+  },
+  {
+   "date": "2026-03-10",
+   "event": "The Energy Information Administration reported that US crude exports"
+  },
+  {
+   "date": "2026-10-29",
+   "event": "The Energy Department awarded contracts for more than 40 million"
+  },
+  {
+   "date": "2026-04",
+   "event": "Crude exports through the Port of Corpus Christi averaged 2,518,931"
+  },
+  {
+   "date": "2026-10-29",
+   "event": "Enterprise Products reported crude volumes at its marine terminals of"
+  }
+ ]
+}

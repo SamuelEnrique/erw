@@ -1,0 +1,26 @@
+{
+ "key": "biodiesel",
+ "niche": "Renewable diesel and biodiesel made in the US",
+ "geography": "United States",
+ "by": "filler s2, the cells the second reader of s1 marked wrong",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "NXTClean Fuels (was NEXT Renewable Fuels)",
+   "status": {
+    "value": "Private",
+    "url": "https://data.sec.gov/submissions/CIK0001755471.json",
+    "said": "NEXT Renewable Fuels, Inc., CIK 1755471; former names: Next Energy Group, Inc.; tickers: none ... 2026-02-20 | D/A | ... 2026-01-14 | D | ... 2024-02-29 | D | ... 2018-10-10 | D |",
+    "publisher": "U.S. Securities and Exchange Commission (its record of the company, under the name it still files by: no ticker, and only Forms D)"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [],
+ "permission": []
+}

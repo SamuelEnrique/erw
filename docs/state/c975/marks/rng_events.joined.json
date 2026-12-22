@@ -1,0 +1,334 @@
+{
+ "by": "second reader, rng_events",
+ "day": "2026-12-21",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "wrong",
+   "why": "The page speaks of \"three new RNG projects representing approximately 2.0 million MMBtu\" beginning operations over 2027 but names none of them, so it does not say Stones Throw and Grady Road are among them; OPAL's 10-Q of the same day (https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm) lists eight projects in construction, both landfills included, and gives them no start date."
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24.state": {
+   "mark": "wrong",
+   "why": "The close on 1 October 2026 and the 19 facilities are right, but 2.3 Bcf is capacity, not output: the page says the deal creates \"a platform capable of processing approximately 1.34 million tons of organic waste and producing 2.3 Bcf of renewable natural gas annually\"."
+  },
+  "e25": {
+   "mark": "right",
+   "why": ""
+  },
+  "e25.state": {
+   "mark": "wrong",
+   "why": "The close is right, but not all the bought sites trade as Mobius: the page says GreenGasUSA and the acquired portfolio \"will operate under one brand\" and that the company \"will retain the Redo Biosolutions strategy and brand\", the bought business in Norway and Sweden (51 percent)."
+  },
+  "e26": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e28": {
+   "mark": "right",
+   "why": ""
+  },
+  "e28.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e30": {
+   "mark": "right",
+   "why": ""
+  },
+  "e30.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e31": {
+   "mark": "right",
+   "why": ""
+  },
+  "e31.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e32": {
+   "mark": "right",
+   "why": ""
+  },
+  "e32.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e33": {
+   "mark": "right",
+   "why": ""
+  },
+  "e33.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e34": {
+   "mark": "right",
+   "why": ""
+  },
+  "e34.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e35": {
+   "mark": "right",
+   "why": ""
+  },
+  "e35.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e36": {
+   "mark": "right",
+   "why": ""
+  },
+  "e36.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e37": {
+   "mark": "right",
+   "why": ""
+  },
+  "e37.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e38": {
+   "mark": "right",
+   "why": ""
+  },
+  "e38.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e39": {
+   "mark": "right",
+   "why": ""
+  },
+  "e39.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e40": {
+   "mark": "right",
+   "why": ""
+  },
+  "e40.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e41": {
+   "mark": "right",
+   "why": ""
+  },
+  "e41.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

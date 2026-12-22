@@ -1,0 +1,325 @@
+{
+ "key": "biodiesel",
+ "niche": "Renewable diesel and biodiesel made in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "LanzaJet: what it does in the niche: Turns ethanol into aviation fuel and renewable diesel at Freedom Pines in Soperton, Georgia, a plant of 10 million gallons a year (as of 2026-10-15)",
+   "url": "https://www.lanzajet.com/news-insights/lanzajet-secures-financing-to-scale-saf-production-and-supply-global-customers-from-first-of-a-kind-to-commercial-growth",
+   "said": "Freedom Pines Fuels is the world’s first commercial-scale alcohol-to-jet production facility, with a production capacity of 10 million gallons per year and has already produced SAF and Renewable Diesel that meet ASTM specifications."
+  },
+  {
+   "id": "c1.status",
+   "claim": "LanzaJet: is Private, today",
+   "url": "https://www.lanzajet.com/news-insights/lanzajet-announces-47m-in-new-capital-and-first-close-of-equity-round-at-650m-pre-money-valuation",
+   "said": "all existing shareholders who are expanding their investment in LanzaJet’s growth and operations"
+  },
+  {
+   "id": "c1.owner",
+   "claim": "LanzaJet: its named investors include LanzaTech (about 45.7 percent in June 2026, with a warrant since October 2026 that could lift it to 66.67 percent), British Airways, Mitsui and Shell",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843724/000162828026074002/lnza-20260930.htm",
+   "said": "LanzaJet, British Airways PLC (“British Airways”), Mitsui & Co., Ltd. (“Mitsui”), Shell Ventures LLC (“Shell”) and Suncor Energy Inc. (“Suncor”) (collectively, the “LanzaJet Investment Parties”) ... In March and June 2026, LanzaJet issued additional Series A Preferred Stock to a third party, reducing the Company’s ownership interest to approximately 45.7%. ... Upon exercise by LanzaTech, Inc. of the Class Y Warrant, LanzaTech, Inc. would own 66.67% of LanzaJet’s fully diluted shares"
+  },
+  {
+   "id": "c1.round",
+   "claim": "LanzaJet: its latest funding round is Senior secured notes, first of two closings, USD 10.0 million issued and a further USD 10.0 million committed on conditions, of up to USD 25.0 million, 2026-10-14, from Future Solution Investments",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843724/000162828026074002/lnza-20260930.htm",
+   "said": "LanzaJet issued $10.0 million aggregate principal amount of senior secured notes (the “FSI Senior Secured Notes”) to FSI on the Tranche 1 Closing Date and may issue up to $25.0 million aggregate principal amount of FSI Senior Secured Notes in total. FSI has committed, subject to certain conditions ... to purchase an additional $10.0 million aggregate principal amount of FSI Senior Secured Notes at a subsequent closing to occur on or before December 1, 2026"
+  },
+  {
+   "id": "c2.role",
+   "claim": "NXTClean Fuels (was NEXT Renewable Fuels): what it does in the niche: Plans a renewable diesel and aviation fuel plant of up to 50,000 barrels a day at Port Westward, Oregon; its federal permit is pending and it makes no fuel yet (as of 2026-12-21)",
+   "url": "https://nxtclean.com/projects-facilities/port-westward/",
+   "said": "Our original development project is proposed for Port Westward near Clatskanie, Oregon and adjacent to the Columbia River maritime channel. If all permitting approvals are granted, this site will be the home to a renewable diesel and sustainable aviation fuel hub with production capacity of up to 50,000 barrels of clean fuel per day. ... Federal Facility Permit Pending"
+  },
+  {
+   "id": "c2.status",
+   "claim": "NXTClean Fuels (was NEXT Renewable Fuels): is Private, today",
+   "url": "https://data.sec.gov/submissions/CIK0001755471.json",
+   "said": "NEXT Renewable Fuels, Inc., CIK 1755471; former names: Next Energy Group, Inc.; tickers: none ... 2026-02-20 | D/A | ... 2026-01-14 | D | ... 2024-02-29 | D | ... 2018-10-10 | D |"
+  },
+  {
+   "id": "c2.owner",
+   "claim": "NXTClean Fuels (was NEXT Renewable Fuels): its named investors include Sojitz and United Airlines",
+   "url": "https://nxtclean.com/news-3/",
+   "said": "Sojitz has made a strategic investment in NEXT. ... United Airlines, an existing shareholder and strategic partner"
+  },
+  {
+   "id": "c2.round",
+   "claim": "NXTClean Fuels (was NEXT Renewable Fuels): its latest funding round is Promissory notes with warrants to buy common stock, USD 499,000 sold by February 2026, of USD 500,000 offered, 2025-12-29, from one investor, not named",
+   "url": "https://www.sec.gov/Archives/edgar/data/1755471/000110465926017631/xslFormDX01/primary_doc.xml",
+   "said": "Date of First Sale 2025-12-29 ... promissory notes + warrants to purchase common stock ... Total Offering Amount $500,000 ... Total Amount Sold $499,000 ... enter the total number of investors who already have invested in the offering: 1"
+  },
+  {
+   "id": "c3.role",
+   "claim": "Montana Renewables: what it does in the niche: Makes sustainable aviation fuel and renewable diesel at Great Falls, Montana. It was making aviation fuel at a rate of 60 million gallons a year in September 2026 and plans about 200 million gallons a year by the end of 2028, for USD 137 million more of spending in place of the USD 1.2 billion project first planned. (as of 2026-09-01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000029/montanarenewablesannounces.htm",
+   "said": "The total remaining project capital spend for this expansion is $137 million, compared to the $1.2 billion megaproject contemplated in the original loan ... Montana Renewables is currently producing at a run-rate of 60 million gallons of SAF per year ... and reach approximately 200 million gallons by year-end 2028"
+  },
+  {
+   "id": "c3.status",
+   "claim": "Montana Renewables: is Subsidiary, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000029/montanarenewablesannounces.htm",
+   "said": "Montana Renewables, LLC (“Montana Renewables” or “MRL”), an unrestricted subsidiary of Calumet"
+  },
+  {
+   "id": "c3.owner",
+   "claim": "Montana Renewables: is owned by Calumet",
+   "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000029/montanarenewablesannounces.htm",
+   "said": "Montana Renewables, LLC (“Montana Renewables” or “MRL”), an unrestricted subsidiary of Calumet"
+  },
+  {
+   "id": "c3.round",
+   "claim": "Montana Renewables: its latest funding round is Exchange of preferred units held since 2022 for new units with a preferred return of 11.5% and a warrant on up to 8.0% of the common units, no new cash, 2026-11-04, from Warburg Pincus",
+   "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000036/clmt-20260930.htm",
+   "said": "the 12,500,000 preferred units of MRHL held by Warburg Pincus, were exchanged for 12,500,000 newly issued preferred units ... the right to acquire up to 8.0% of the common units of MRHL ... a preferred return based on an internal rate of return of 11.5% (increased from 8.0%) ... No cash was contributed by Warburg Pincus in connection with the transaction."
+  },
+  {
+   "id": "c4.role",
+   "claim": "CHS: what it does in the niche: Crushes soybeans into oil and meal for food, feed and renewable fuel. Its plants at Fairmont and Mankato, Minnesota, process about 119 million bushels a year. In November 2026 it began to build a USD 700 million plant at Evansville, Wisconsin, for 80 million bushels more. (as of 2026-11)",
+   "url": "https://www.chsinc.com/evansville-soy-processing",
+   "said": "Construction began in early November on the new $700 million CHS soybean processing facility in Evansville, Wis. The new plant will process 80 million bushels of U.S.-grown soybeans annually ... help meet growing demand across food, feed and renewable fuel ... existing soy processing operations at Fairmont and Mankato, Minnesota. Together, those two facilities currently process approximately 119 million bushels of soybeans annually."
+  },
+  {
+   "id": "c4.status",
+   "claim": "CHS: is Private, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/823277/000082327726000039/chscp-20260831.htm",
+   "said": "The Registrant has no voting or non-voting common equity (the Registrant is a member cooperative). ... The Registrant has no common stock outstanding."
+  },
+  {
+   "id": "c4.owner",
+   "claim": "CHS: is owned by Its members: farmers, ranchers and member cooperatives. Only its five series of preferred stock trade, on Nasdaq.",
+   "url": "https://www.sec.gov/Archives/edgar/data/823277/000082327726000039/chscp-20260831.htm",
+   "said": "As a cooperative, we are owned by farmers, ranchers and member cooperatives (referred to herein as “members”) across the United States. We also have preferred shareholders who own shares of our five series of preferred stock, which are listed and traded on the Global Select Market of The Nasdaq Stock Market"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-02-19: LanzaJet, which makes jet fuel from ethanol, announced the first close of an equity round with a USD 135 million target, at a value of USD 650 million before the new money. International Airlines Group (IAG) and Shell led it, and Groupe ADP, LanzaTech and Mitsui took part. The shares sold in this close and an earlier UK government grant for a plant planned at Teesside come to USD 47 million together, and LanzaJet has not said how that divides.",
+   "url": "https://www.lanzajet.com/news-insights/lanzajet-announces-47m-in-new-capital-and-first-close-of-equity-round-at-650m-pre-money-valuation",
+   "said": "today announced the first close of an overall $135 million target equity investment round, at a $650 million pre-money enterprise valuation. The round is co-led by IAG and Shell, with participation from Groupe ADP, LanzaTech, and Mitsui ... LanzaJet was previously awarded a substantial grant from the UK Department for Transport’s Advanced Fuels Fund (AFF) to accelerate development of its Project Speedbird, a major SAF biorefinery in Teesside, United Kingdom. The first close of the equity round and the grant together provide LanzaJet with $47 million in capital."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"LanzaJet, which makes jet fuel from ethanol, announced the first close of an equity round with a USD 135 million target, at a value of USD 650 million before the new money. International Airlines Group (IAG) and Shell led it, and Groupe ADP, LanzaTech and Mitsui took part. The shares sold in this close and an earlier UK government grant for a plant planned at Teesside come to USD 47 million together, and LanzaJet has not said how that divides.\" was followed on 2026-10-14: The shares sold were Series A preferred stock. LanzaTech bought USD 2.0 million of them in February and about USD 1.0 million more in June 2026. In October LanzaJet was recapitalized, and LanzaTech received a warrant that would give it 66.67% of LanzaJet if USD 20.0 million of new secured notes is funded.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843724/000162828026074002/lnza-20260930.htm",
+   "said": "At the Initial Closing, the Company purchased 455,522 shares of Series A Preferred Stock from LanzaJet at a purchase price of $4.390563 per share, for an aggregate purchase price of $2.0 million ... On June 23, 2026, the Company purchased 227,761 additional shares ... approximately $1.0 million ... Upon exercise by LanzaTech, Inc. of the Class Y Warrant, LanzaTech, Inc. would own 66.67% of LanzaJet’s fully diluted shares, assuming $20.0 million of FSI Senior Secured Notes is funded"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-10-14: LanzaJet's owners and lenders exchanged part of its debt, some convertible notes and preferred stock, and rights to buy its fuel for warrants on new senior preferred stock, priced at USD 0.001 a share. LanzaTech, which held about 45.7% of LanzaJet, received a warrant that would lift it to 66.67% if USD 20.0 million of new secured notes is funded. Future Solution Investments bought the first USD 10.0 million of those notes. LanzaTech's chief executive, Jennifer Holmgren, became LanzaJet's interim chief executive.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843724/000162828026074002/lnza-20260930.htm",
+   "said": "ownership interest to approximately 45.7% ... LanzaJet issued $10.0 million aggregate principal amount of senior secured notes ... with an exercise price of $0.001 per share, to purchase shares of newly created tranches of preferred stock ... in exchange for (i) a portion of the outstanding indebtedness of FPF ... (ii) certain convertible notes and preferred stock of LanzaJet and (iii) the relinquishment of certain offtake rights ... LanzaTech, Inc. would own 66.67% of LanzaJet’s fully diluted shares, assuming $20.0 million of FSI Senior Secured Notes is funded ... In connection with the LanzaJet Transactions, Jennifer Holmgren was appointed interim Chief Executive Officer of LanzaJet."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"LanzaJet's owners and lenders exchanged part of its debt, some convertible notes and preferred stock, and rights to buy its fuel for warrants on new senior preferred stock, priced at USD 0.001 a share. LanzaTech, which held about 45.7% of LanzaJet, received a warrant that would lift it to 66.67% if USD 20.0 million of new secured notes is funded. Future Solution Investments bought the first USD 10.0 million of those notes. LanzaTech's chief executive, Jennifer Holmgren, became LanzaJet's interim chief executive.\" is still open as of 2026-11-16: On 16 November 2026 the second USD 10.0 million of the notes was still a commitment, on conditions, to be bought by 1 December 2026, and up to USD 5.0 million more could be sold with it. The warrants had not yet changed who owns LanzaJet.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843724/000162828026074002/lnza-20260930.htm",
+   "said": "to purchase an additional $10.0 million aggregate principal amount of FSI Senior Secured Notes at a subsequent closing to occur on or before December 1, 2026 ... may purchase up to an additional $5.0 million aggregate principal amount of FSI Senior Secured Notes on the Tranche 2 Closing Date. ... The issuance of the LanzaJet Warrants had no immediate effect on the Company’s ownership of LanzaJet."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-02-20: NXTClean Fuels, which still files as NEXT Renewable Fuels, reported that it had sold USD 499,000 of promissory notes with warrants to buy its common stock, out of USD 500,000 offered. One investor bought them, and the first sale was on 29 December 2025.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1755471/000110465926017631/xslFormDX01/primary_doc.xml",
+   "said": "NEXT Renewable Fuels, Inc. ... Date of First Sale 2025-12-29 ... promissory notes + warrants to purchase common stock ... Total Offering Amount $500,000 ... Total Amount Sold $499,000 ... Total Remaining to be Sold $1,000 ... enter the total number of investors who already have invested in the offering: 1"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"NXTClean Fuels, which still files as NEXT Renewable Fuels, reported that it had sold USD 499,000 of promissory notes with warrants to buy its common stock, out of USD 500,000 offered. One investor bought them, and the first sale was on 29 December 2025.\" is still open as of 2026-12-21: The renewable diesel and aviation fuel plant it plans at Port Westward, Oregon, has its local and state permits and still waits for the federal one.",
+   "url": "https://nxtclean.com/projects-facilities/port-westward/",
+   "said": "Local Facility Permits Approved ... State Facility Permits Approved ... Federal Facility Permit Pending"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-08-28: The Department of Energy's loan to Montana Renewables, agreed at up to USD 1.44 billion in January 2025, was cut to at most USD 815.8 million, and all of that has been paid out: about USD 781.8 million in February 2025, and USD 34.0 million after the change of August 2026, in place of a second part of up to USD 658.0 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000036/clmt-20260930.htm",
+   "said": "executed a Loan Guarantee Agreement (the “DOE Loan”) for a $1.44 billion guaranteed loan facility ... the first tranche of approximately $781.8 million disbursed on February 18, 2025 ... On August 28, 2026, MRL and the DOE entered into the First Amendment to the DOE Loan ... which reduced the amount available under the second tranche from $658.0 million to $34.0 million ... the Company and DOE reduced the maximum principal amount under the DOE Loan to $815.8 million. The Company received proceeds of $34.0 million upon completion of the First Amendment to DOE Loan."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"The Department of Energy's loan to Montana Renewables, agreed at up to USD 1.44 billion in January 2025, was cut to at most USD 815.8 million, and all of that has been paid out: about USD 781.8 million in February 2025, and USD 34.0 million after the change of August 2026, in place of a second part of up to USD 658.0 million.\" is done, and nothing later changed it: The loan shrank because the project did: USD 137 million is left to spend on the plant's expansion, in place of the USD 1.2 billion first planned, since it reuses equipment of the refinery next door. The expansion no longer needs equity from outside investors.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000029/montanarenewablesannounces.htm",
+   "said": "Remaining project capital for this expansion reduced to $137 million from the $1.2 billion contemplated in the original Phase 2 plan, driven by the repurposing of proven equipment from the adjacent Calumet Montana Refining asphalt facility ... The amended structure requires no third-party equity"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-11-04: Warburg Pincus exchanged its preferred units in the parent of Montana Renewables for new ones and paid in no new cash. Its preferred return rose from 8.0% to 11.5%, and rises further with time. It gave up its 13.17% of the equity for a warrant on up to 8.0% of the common units, which has value only if the common equity is worth more than USD 750 million. The new units rank behind a note of about USD 124.2 million that Montana Renewables owes inside the Calumet group.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000036/clmt-20260930.htm",
+   "said": "the 12,500,000 preferred units of MRHL held by Warburg Pincus, were exchanged for 12,500,000 newly issued preferred units ... the right to acquire up to 8.0% of the common units of MRHL ... at an exercise price based on a $750 million common equity value of MRHL ... Warburg Pincus relinquished its 13.17% equity ownership interest in MRHL ... The Preferred Units rank (i) junior to an 11.0% intercompany promissory note of approximately $124.2 million owed by MRL ... a preferred return based on an internal rate of return of 11.5% (increased from 8.0%), subject to upward adjustment based on the passage of time. ... No cash was contributed by Warburg Pincus in connection with the transaction."
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Warburg Pincus exchanged its preferred units in the parent of Montana Renewables for new ones and paid in no new cash. Its preferred return rose from 8.0% to 11.5%, and rises further with time. It gave up its 13.17% of the equity for a warrant on up to 8.0% of the common units, which has value only if the common equity is worth more than USD 750 million. The new units rank behind a note of about USD 124.2 million that Montana Renewables owes inside the Calumet group.\" is done, and nothing later changed it: Warburg Pincus had paid USD 250.0 million for the units in 2022. If the new ones are still outstanding after 1 December 2030, or 2031 in some cases, it can call for a sale or a public offering; before the exchange that right would have begun in August 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000036/clmt-20260930.htm",
+   "said": "issued and sold 12,500,000 preferred units (“Preferred Units”) in MRHL to an affiliate of Warburg Pincus LLC for $250.0 million ... the right of Warburg Pincus to cause MRHL to initiate a change of control transaction or an initial public offering if the ... Preferred Units remain outstanding after December 1, 2030 (extended from August 5, 2027), or December 1, 2031 under certain exceptions"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-11: US plants made 2,186 million gallons of renewable diesel in the first eight months of 2026, up from 1,895 million a year before and above the 2,067 million of 2024. The whole of 2025 brought 2,946 million gallons, after 3,194 million in 2024.",
+   "url": "https://www.eia.gov/totalenergy/data/monthly/pdf/sec10_9.pdf",
+   "said": "Table 10.4b Renewable Diesel Fuel Overview ... NA NA 76,054 3,194 418 ... NA NA 70,147 2,946 385 ... 8-Month Total ..... NA NA 52,038 2,186 286 ... 2025 8-Month Total ..... NA NA 45,119 1,895 248 ... 2024 8-Month Total ..... NA NA 49,212 2,067 270"
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"US plants made 2,186 million gallons of renewable diesel in the first eight months of 2026, up from 1,895 million a year before and above the 2,067 million of 2024. The whole of 2025 brought 2,946 million gallons, after 3,194 million in 2024.\" is done, and nothing later changed it: September 2026 was above both years: 7,335 thousand barrels, against 6,464 thousand in September 2025 and 6,385 thousand in September 2024.",
+   "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=M_EPOORDO_YNP_NUS_MBBL&f=M",
+   "said": "2024 5,707 5,624 5,688 6,222 5,468 7,020 6,835 6,648 6,385 6,770 6,797 6,889 2025 5,416 4,449 5,551 5,332 6,248 6,232 6,221 5,670 6,464 6,420 6,067 6,076 2026 4,682 4,703 6,413 6,803 7,587 7,746 7,894 6,209 7,335"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-11: US plants made 971 million gallons of biodiesel in the first eight months of 2026, up from 775 million a year before but still below the 1,099 million of 2024. The whole of 2025 brought 1,151 million gallons, after 1,671 million in 2024.",
+   "url": "https://www.eia.gov/totalenergy/data/monthly/pdf/sec10_8.pdf",
+   "said": "Table 10.4a Biodiesel Overview ... 216 3 39,795 1,671 213 ... 149 2 27,402 1,151 147 ... 8-Month Total ..... 126 2 23,119 971 124 ... 2025 8-Month Total ..... 100 1 18,457 775 99 ... 2024 8-Month Total ..... 142 2 26,158 1,099 140"
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"US plants made 971 million gallons of biodiesel in the first eight months of 2026, up from 775 million a year before but still below the 1,099 million of 2024. The whole of 2025 brought 1,151 million gallons, after 1,671 million in 2024.\" is done, and nothing later changed it: By September 2026 the gap to 2024 had nearly closed: 3,242 thousand barrels, against 2,468 thousand in September 2025 and 3,361 thousand in September 2024.",
+   "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=M_EPOORDB_YNP_NUS_MBBL&f=M",
+   "said": "2024 3,026 2,987 3,232 3,178 3,407 3,370 3,477 3,482 3,361 3,449 3,446 3,381 2025 1,861 1,936 2,371 2,479 2,384 2,351 2,492 2,582 2,468 2,371 2,085 2,022 2026 2,157 2,342 2,726 2,861 3,082 3,330 3,397 3,225 3,242"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-11: Makers and importers generated 7,649,299,403 D4 credits in the first eleven months of 2026. That is more than in the whole of 2025, 7,134,724,229, and less than in the whole of 2024, 9,182,032,867.",
+   "url": "https://www.epa.gov/system/files/other-files/2026-12/generationbreakout-nov2026.csv",
+   "said": "RIN_YEAR | Fuel Code | DOMESTIC | IMPORTER | Foreign Generation | Total RINs ... 2024 | 4 | 7731829300 | 799686689 | 650516878 | 9182032867 ... 2025 | 4 | 6830060695 | 201192679 | 103470855 | 7134724229 ... 2026 | 4 | 7381104646 | 177786371 | 90408386 | 7649299403"
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"Makers and importers generated 7,649,299,403 D4 credits in the first eleven months of 2026. That is more than in the whole of 2025, 7,134,724,229, and less than in the whole of 2024, 9,182,032,867.\" is done, and nothing later changed it: EPA requires 9.07 billion credits of biomass-based diesel for the whole of 2026, and 9.20 billion for 2027.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-01/html/2026-06275.htm",
+   "said": "we are establishing 2026 and 2027 BBD applicable volumes of 9.07 and 9.20 billion RINs, respectively."
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-11: At the end of November 2026, 1,375,381,367 D4 credits made in 2025 were still unused, already separated from their fuel and not locked.",
+   "url": "https://www.epa.gov/system/files/other-files/2026-12/availablerins-nov2026.csv",
+   "said": "Available_RIN Year | Available_Fuel (D Code) | Available_Assignment | Available_Total Generated | Available_Total Retired | Available_Total Locked | Available_Total Unlocked ... 2025 | Biomass-Based Diesel (D4) | Separated | 0 | 5741964150 | 3538063 | 1375381367"
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"At the end of November 2026, 1,375,381,367 D4 credits made in 2025 were still unused, already separated from their fuel and not locked.\" is still open as of 2026-04-01: Credits of 2025 that are left over can go toward the volumes of 2026 and then expire. They may cover at most 20 percent of a company's obligation.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-01/html/2026-06275.htm",
+   "said": "the RFS regulations limit the use of these carryover RINs to 20 percent of the obligated party’s RVO ... vintage 2025 carryover RINs must be used for compliance with 2026 compliance year obligations, or they will expire."
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-11: EPA's count of fuel that earned D4 credits runs to November. For biodiesel it reached 1,460,202,476 gallons in the first eleven months of 2026, already above the 1,140,671,883 of all 2025 but below the 2,064,657,326 of all 2024. For the main class of renewable diesel it reached 2,931,050,878 gallons, against 2,700,565,368 and 2,979,576,155. The count takes in imported fuel.",
+   "url": "https://www.epa.gov/system/files/other-files/2026-12/fuelproduction-nov2026.csv",
+   "said": "RIN Year | Fuel | Fuel Code | Fuel Category | Fuel Category Code | RIN Quantity | Batch Volume ... 2024 | Biomass-Based Diesel | 4 | Biodiesel (EV 1.5) | 20 | 3097016968 | 2064657326 ... 2025 | Biomass-Based Diesel | 4 | Biodiesel (EV 1.5) | 20 | 1711028784 | 1140671883 ... 2026 | Biomass-Based Diesel | 4 | Biodiesel (EV 1.5) | 20 | 2190331255 | 1460202476 ... 2024 | Biomass-Based Diesel | 4 | Non-ester Renewable Diesel (EV 1.7) | 40 | 5065280985 | 2979576155 ... 2025 | Biomass-Based Diesel | 4 | Non-ester Renewable Diesel (EV 1.7) | 40 | 4590962299 | 2700565368 ... 2026 | Biomass-Based Diesel | 4 | Non-ester Renewable Diesel (EV 1.7) | 40 | 4982787377 | 2931050878"
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"EPA's count of fuel that earned D4 credits runs to November. For biodiesel it reached 1,460,202,476 gallons in the first eleven months of 2026, already above the 1,140,671,883 of all 2025 but below the 2,064,657,326 of all 2024. For the main class of renewable diesel it reached 2,931,050,878 gallons, against 2,700,565,368 and 2,979,576,155. The count takes in imported fuel.\" is done, and nothing later changed it: A smaller class of renewable diesel, which earns 1.6 credits a gallon in place of 1.7, came to 232,729,703 gallons in 2025 and 525,408,710 in 2024.",
+   "url": "https://www.epa.gov/system/files/other-files/2026-12/fuelproduction-nov2026.csv",
+   "said": "2024 | Biomass-Based Diesel | 4 | Non-ester Renewable Diesel (EV 1.6) | 41 | 840653936 | 525408710 ... 2025 | Biomass-Based Diesel | 4 | Non-ester Renewable Diesel (EV 1.6) | 41 | 372367523 | 232729703 ... 2026 | Biomass-Based Diesel | 4 | Non-ester Renewable Diesel (EV 1.7)"
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-11: Imported fuel earned few of the D4 credits of 2026: importers generated 177,786,371 and foreign makers 90,408,386 from January to November, against 7,381,104,646 for fuel made in the US.",
+   "url": "https://www.epa.gov/system/files/other-files/2026-12/generationbreakout-nov2026.csv",
+   "said": "RIN_YEAR | Fuel Code | DOMESTIC | IMPORTER | Foreign Generation | Total RINs ... 2026 | 4 | 7381104646 | 177786371 | 90408386 | 7649299403"
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"Imported fuel earned few of the D4 credits of 2026: importers generated 177,786,371 and foreign makers 90,408,386 from January to November, against 7,381,104,646 for fuel made in the US.\" is done, and nothing later changed it: By the end of September importers had generated 79,026,956 and foreign makers 73,433,253, so more than half of what importers generated in the eleven months was added in October and November.",
+   "url": "https://www.epa.gov/system/files/other-files/2026-10/generationbreakout_sep2026.csv",
+   "said": "RIN_YEAR | Fuel Code | DOMESTIC | IMPORTER | Foreign Generation | Total RINs ... 2026 | 4 | 6009043512 | 79026956 | 73433253 | 6161503721"
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-11: EIA recorded 475 thousand barrels of renewable diesel imports in the first eight months of 2026, all of them in February and March, against 1,559 thousand a year before and 9,572 thousand in the same months of 2024.",
+   "url": "https://www.eia.gov/totalenergy/data/monthly/pdf/sec10_9.pdf",
+   "said": "Table 10.4b Renewable Diesel Fuel Overview ... NA NA 4,682 197 26 - 566 ... NA NA 4,703 198 26 225 1,410 ... NA NA 6,413 269 35 250 1,017 ... NA NA 6,803 286 37 - 1,078 ... 8-Month Total ..... NA NA 52,038 2,186 286 475 9,989 ... 2025 8-Month Total ..... NA NA 45,119 1,895 248 1,559 8,681 ... 2024 8-Month Total ..... NA NA 49,212 2,067 270 9,572"
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"EIA recorded 475 thousand barrels of renewable diesel imports in the first eight months of 2026, all of them in February and March, against 1,559 thousand a year before and 9,572 thousand in the same months of 2024.\" is still open as of 2026-11-30: EIA's monthly count still shows no import after March 2026. It runs to September, and October is due on 31 December 2026.",
+   "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=M_EPOORDO_IM0_NUS-Z00_MBBL&f=M",
+   "said": "2026 225 250 - = No Data Reported ... Release Date: 11/30/2026 Next Release Date: 12/31/2026"
+  },
+  {
+   "id": "e13",
+   "claim": "on 2026-10-22: Diamond Green Diesel, Valero's renewable diesel venture, returned to profit: USD 1,209 million of operating income in the first nine months of 2026 after a loss of USD 248 million a year before, on a margin of USD 1.81 a gallon against USD 0.26. Running costs took USD 0.28 of that margin and depreciation USD 0.24, which left operating income of USD 1.29 a gallon, against a loss of USD 0.34.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026066795/a9302026exh9901earningsrel.htm",
+   "said": "The Renewable Diesel segment, which consists of the Diamond Green Diesel joint venture (DGD) ... Renewable Diesel operating income (loss) (from Table Page 5) $ 353 $ (28) $ 1,209 $ (248) ... Renewable Diesel margin per gallon of sales $ 1.62 $ 0.50 $ 1.81 $ 0.26 Less: Operating expenses (excluding depreciation and amortization expense reflected below) per gallon of sales 0.28 0.31 0.28 0.32 Depreciation and amortization expense per gallon of sales 0.22 0.30 0.24 0.28 Renewable Diesel operating income (loss) per gallon of sales $ 1.12 $ (0.11) $ 1.29 $ (0.34)"
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"Diamond Green Diesel, Valero's renewable diesel venture, returned to profit: USD 1,209 million of operating income in the first nine months of 2026 after a loss of USD 248 million a year before, on a margin of USD 1.81 a gallon against USD 0.26. Running costs took USD 0.28 of that margin and depreciation USD 0.24, which left operating income of USD 1.29 a gallon, against a loss of USD 0.34.\" is done, and nothing later changed it: Its raw materials cost more in the nine months than a year before: used cooking oil USD 0.74 a pound against USD 0.56, distillers corn oil USD 0.76 against USD 0.58, and tallow USD 0.73 against USD 0.56, all on the Gulf Coast.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026066795/a9302026exh9901earningsrel.htm",
+   "said": "U.S. Gulf Coast (USGC) used cooking oil (dollars per pound) 0.76 0.62 0.74 0.56 USGC distillers corn oil (dollars per pound) 0.77 0.64 0.76 0.58 USGC fancy bleachable tallow (dollars per pound) 0.75 0.62 0.73 0.56"
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-03-27: EPA projected what a gallon would cost at the plant gate in 2026, by raw material and before tax credits. For renewable diesel it put USD 4.37 from soybean oil, USD 3.80 from corn oil and USD 3.56 from waste fats and used cooking oil. For biodiesel it put USD 3.64, USD 3.10 and USD 2.88.",
+   "url": "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf",
+   "said": "Table 2.1.3.1-1: Projected Biodiesel Plant Gate Prices (nominal $/gal) Projected Production Cost 2026 2027 Soybean Oil 3.64 3.49 Corn Oil 3.10 2.99 FOG 2.88 2.78 ... Table 2.1.3.2-1: Projected Renewable Diesel Plant Gate Prices (nominal $/gal) Feedstock 2026 2027 Soybean Oil 4.37 4.22 Corn Oil 3.80 3.68 FOG 3.56 3.46 ... the production costs must be considered along with the Federal subsidy amounts"
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"EPA projected what a gallon would cost at the plant gate in 2026, by raw material and before tax credits. For renewable diesel it put USD 4.37 from soybean oil, USD 3.80 from corn oil and USD 3.56 from waste fats and used cooking oil. For biodiesel it put USD 3.64, USD 3.10 and USD 2.88.\" was followed on 2026-10-28: Soybean oil averaged USD 0.67 a pound on the Chicago market in the first nine months of 2026, against USD 0.49 a year before.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000037/psx-20260930.htm",
+   "said": "Nine Months Ended September 30 2026 2025 2026 2025 ... Chicago Board of Trade (CBOT) soybean oil (dollars per pound) $ 0.70 0.53 0.67 0.49"
+  },
+  {
+   "id": "e15",
+   "claim": "on 2026-03-27: EPA estimated what the 45Z tax credit is worth a gallon by raw material, for its own analysis and in 2024 dollars. Renewable diesel would earn USD 0.52 from soybean oil, USD 0.29 from canola oil, USD 0.65 from tallow, USD 0.66 from used cooking oil and USD 0.75 from distillers corn oil. Biodiesel would earn USD 0.62, USD 0.35, USD 0.63, USD 0.80 and USD 0.80. What a maker is paid differs from plant to plant.",
+   "url": "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf",
+   "said": "We estimate the tax credits in 2024 dollars. ... Table 2.1-2: 45Z Carbon Intensity and Tax Credit Estimates Used in This Analysis ... Soybean Oil Biodiesel 19 $0.62 Soybean Oil Renewable Diesel 24 $0.52 Canola Oil Biodiesel 32 $0.35 Canola Oil Renewable Diesel 35 $0.29 Tallow Biodiesel 19 $0.63 Tallow Renewable Diesel 17 $0.65 Used Cooking Oil Biodiesel 10 $0.80 Used Cooking Oil Renewable Diesel 17 $0.66 Distillers Corn Oil Biodiesel 10 $0.80 Distillers Corn Oil Renewable Diesel 12 $0.75 ... the actual credit values will differ for individual taxpayers"
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"EPA estimated what the 45Z tax credit is worth a gallon by raw material, for its own analysis and in 2024 dollars. Renewable diesel would earn USD 0.52 from soybean oil, USD 0.29 from canola oil, USD 0.65 from tallow, USD 0.66 from used cooking oil and USD 0.75 from distillers corn oil. Biodiesel would earn USD 0.62, USD 0.35, USD 0.63, USD 0.80 and USD 0.80. What a maker is paid differs from plant to plant.\" is done, and nothing later changed it: FutureFuel, a biodiesel maker in Arkansas, booked USD 11,167 thousand of the credit in the first nine months of 2026 and sold 23.0 million gallons, so the credit came to about half a dollar a gallon.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337298/000143774926035902/ff20260930_10q.htm",
+   "said": "The Company recognized CFPC of $6,279 and $0 for the three months ended, and $11,167 and $2,483 for the nine months ended, September 30, 2026 and 2025, respectively. ... sales volume increased 14.0 million gallons to 23.0 million."
+  },
+  {
+   "id": "e16",
+   "claim": "on 2025-12: CVR Energy turned the renewable diesel unit at its Wynnewood, Oklahoma, refinery back to making petroleum products, because the renewables business did not pay. The unit had been able to make about 80 million gallons a year.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000014/cvi-20251231.htm",
+   "said": "In December 2025, the Company reverted the renewable diesel unit (“RDU”) at the Wynnewood Refinery (defined below) back to hydrocarbon processing service, considering the unfavorable economics of the renewables business ... a RDU capable of producing approximately 80 million gallons of renewable diesel per year."
+  },
+  {
+   "id": "e16.state",
+   "claim": "the event \"CVR Energy turned the renewable diesel unit at its Wynnewood, Oklahoma, refinery back to making petroleum products, because the renewables business did not pay. The unit had been able to make about 80 million gallons a year.\" is still open as of 2026-11-03: In November 2026 the refinery still processed no soybean or corn oil. CVR keeps the option to switch the unit back.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000043/cvi-20260930.htm",
+   "said": "While the Company maintains the option to switch back to renewable diesel service if incentivized to do so, it no longer refines renewable feedstocks, such as soybean oil, corn oil"
+  },
+  {
+   "id": "e17",
+   "claim": "on 2026-02-27: Delek US reported that its three biodiesel plants, at Crossett, Arkansas, Cleburne, Texas, and New Albany, Mississippi, stayed idle, as they had been since the second quarter of 2024. Together they can make 40 million gallons a year.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1694426/000162828026012664/dk-20251231.htm",
+   "said": "three biodiesel facilities we own that are engaged in the production of biodiesel fuels and related activities, located in Crossett, Arkansas, Cleburne, Texas and New Albany, Mississippi. Our biodiesel facilities have 40 million gallons of annual capacity. During the second quarter of 2024, we made the decision to idle these biodiesel facilities, while exploring viable and sustainable alternatives."
+  },
+  {
+   "id": "e17.state",
+   "claim": "the event \"Delek US reported that its three biodiesel plants, at Crossett, Arkansas, Cleburne, Texas, and New Albany, Mississippi, stayed idle, as they had been since the second quarter of 2024. Together they can make 40 million gallons a year.\" is still open as of 2026-11: Delek has sold the Cleburne plant. It still owns the other two and describes them as idled, with no date for a restart.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1694426/000162828026071515/dk-20260930.htm",
+   "said": "Our refining segment also owns two biodiesel facilities involved in the production of biodiesel fuels and related activities, located in Crossett, Arkansas and New Albany, Mississippi. During the second quarter of 2024, we made the decision to idle the biodiesel facilities, while exploring viable and sustainable alternatives. In the fourth quarter of 2025, we sold our Cleburne, Texas facility."
+  },
+  {
+   "id": "e18",
+   "claim": "on 2026-10-20: XCF Global agreed to buy the idle Paramount, California, plant from Air Products for USD 10,000,000 at closing and a further USD 50,000,000 within three years, less if it pays early. XCF puts the size of the plant at about 50 million gallons a year.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226052518/form10-q.htm",
+   "said": "entered into an Asset Purchase and Sale Agreement ... with Air Products Manufacturing LLC ... The purchase price consists of (i) $10,000,000 in cash payable at closing, subject to customary prorations and adjustments, and (ii) an additional payment with a base amount of $50,000,000, which may be prepaid at any time without premium or penalty, with payments made within twenty-four months after closing reducing the base amount by a specified factor that declines over time. ... final payment is due thirty-six months after closing. ... Management estimates that the facility has the potential to contribute approximately 50 million gallons of annual renewable fuel production capacity"
+  },
+  {
+   "id": "e18.state",
+   "claim": "the event \"XCF Global agreed to buy the idle Paramount, California, plant from Air Products for USD 10,000,000 at closing and a further USD 50,000,000 within three years, less if it pays early. XCF puts the size of the plant at about 50 million gallons a year.\" is still open as of 2026-12-21: The purchase had not closed: on 15 December 2026 buyer and seller moved the date after which either may walk away to 31 December 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226057657/form8-k.htm",
+   "said": "The Purchase Agreement provided that either party may terminate the Purchase Agreement if closing has not occurred by 5:00 p.m. (Central Time) on December 15, 2026 (the “Outside Date”) ... On December 15, 2026, the Buyer and the Seller entered into an amendment to the Purchase Agreement ... extends the Outside Date to December 31, 2026. ... Dated: December 21, 2026"
+  },
+  {
+   "id": "e19",
+   "claim": "on 2026-03-27: Biodiesel and renewable diesel are two fuels: they are made from the same fats and oils, but by a much different process.",
+   "url": "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf",
+   "said": "While renewable diesel is produced using a much different process than biodiesel, it uses the same feedstocks"
+  },
+  {
+   "id": "e19.state",
+   "claim": "the event \"Biodiesel and renewable diesel are two fuels: they are made from the same fats and oils, but by a much different process.\" is done, and nothing later changed it: Renewable diesel is chemically equivalent to petroleum diesel, so an engine can run on it at any concentration. Biodiesel differs from it, and is typically blended into petroleum diesel at 20% or less for vehicles.",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=65424",
+   "said": "Renewable diesel can be used in diesel engines in any concentration because it is chemically equivalent to petroleum-based distillate fuel, and biodiesel is typically blended with petroleum distillate at concentrations of 20% or less for vehicle consumption because of some chemical differences."
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "key": "rng",
+ "niche": "Renewable natural gas for transport (D3 RINs)",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "DTE Vantage: what it does in the niche: One of DTE Energy's two non-utility businesses, beside Energy Trading. It has stakes in, and runs, twenty-two gas recovery sites in ten states that take methane from landfills and farms: the gas makes power or replaces fossil fuel in industry, and certain sites refine it into RNG that earns federal and California credits. It also sells energy services to industry. (as of 2025-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634026000054/dte-20251231.htm",
+   "said": "Non-utility Operations •The DTE Vantage segment is comprised primarily of renewable energy projects that sell electricity and pipeline-quality gas and projects that deliver custom energy solutions to industrial, commercial, and institutional customers. •The Energy Trading segment consists of energy marketing and trading operations. ... DTE Vantage has ownership interests in, and operates, twenty-two gas recovery sites in ten states. The sites recover methane from landfills and agricultural businesses and convert the gas to generate electricity and replace fossil fuels in industrial and manufacturing operations. Certain sites also refine the methane to produce pipeline-quality gas and generate environmental attributes, including environmental credits from California's Low Carbon Fuel Standard (LCFS) and the federal Renewable Fuel Standard (RFS)"
+  },
+  {
+   "id": "c2.role",
+   "claim": "Gevo: what it does in the niche: Ethanol producer that also makes RNG in northwest Iowa from the manure of three dairies: 91,729 MMBtu (million British thermal units) in the third quarter of 2026, against 92,396 a year before. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1392380/000162828026072816/gevo-20260930.htm",
+   "said": "The Company also operates a renewable natural gas (“RNG”) facility in Northwest Iowa (“NW Iowa RNG”). NW Iowa RNG produces RNG from dairy cow manure, which is supplied by three local dairies. ... Three Months Ended September 30, 2026 2025 Change Change % Production of RNG (MMBtu) 91,729 92,396"
+  },
+  {
+   "id": "c3.role",
+   "claim": "Vision RNG: what it does in the niche: Develops, builds, owns and runs plants that turn landfill gas into RNG, and others that burn landfill gas for power. (as of 2026-12-22)",
+   "url": "https://visionrng.com/",
+   "said": "Vision RNG develops, builds, owns, and operates LFG to Renewable Natural Gas (“RNG”) facilities, Landfill Gas to Energy (“LFGTE”) power production facilities"
+  },
+  {
+   "id": "c4.role",
+   "claim": "Sagepoint Energy: what it does in the niche: Turns landfill gas and dairy waste into pipeline-quality RNG. Its trucking arm, Sagepoint Logistics, doubled its fleet in September 2026 with 60 trucks that run on RNG. (as of 2026-09-22)",
+   "url": "https://www.sagepointenergy.com/",
+   "said": "Dairy & Landfill RNG Operations ... successfully convert their organic waste into pipeline-quality renewable natural gas (RNG). ... landfill-derived renewable natural gas (RNG) ... Sagepoint Logistics Doubles Its Fleet with 60 RNG-Powered Trucks to Meet Growing Demand September 22, 2026"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-11-01: DTE Energy agreed to sell its subsidiary DTE Vantage for USD 2,970,672,573 before adjustments, to a company owned by institutional investors whom J.P. Morgan Asset Management's infrastructure group advises. The price covers more than RNG: DTE Vantage also sells electricity and energy services to industry.",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000119312526448536/d143691d8k.htm",
+   "said": "On November 1, 2026, DTE Energy Company (“DTE”) entered into a Purchase and Sale Agreement ... Buyer has agreed to acquire from DTE all of the issued and outstanding equity interests in DTE Energy Resources, LLC (d/b/a DTE Vantage), a Delaware limited liability company and wholly owned subsidiary of DTE ... for a purchase price of $2,970,672,573, subject to certain adjustments ... DTE Vantage is comprised primarily of renewable energy projects that sell electricity and pipeline-quality gas and projects that deliver custom energy solutions to industrial, commercial and institutional customers. Buyer is owned by institutional investors advised by the Global Infrastructure group at J.P. Morgan Asset Management."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"DTE Energy agreed to sell its subsidiary DTE Vantage for USD 2,970,672,573 before adjustments, to a company owned by institutional investors whom J.P. Morgan Asset Management's infrastructure group advises. The price covers more than RNG: DTE Vantage also sells electricity and energy services to industry.\" is still open as of 2026-11-05: DTE expects the sale to close in the first half of 2027.",
+   "url": "https://www.dteenergy.com/us/en/newsroom/2026/DTE-Energy-reports-third-quarter-2026-accomplishments,-investments-and-earnings-.html",
+   "said": "Nov. 5, 2026 ... has entered into an agreement to sell its non-utility DTE Vantage business1 for approximately $3 billion ... with the sale expected to close in the first half of 2027"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2025-07-01: California's amended Low Carbon Fuel Standard took effect, with an end to the extra credits that dairy and swine manure projects earn for methane kept out of the air. For a project that breaks ground after 31 December 2029 they stop on 31 December 2040 where the RNG fuels trucks. Pathways certified before the rule took effect may have three ten-year periods; those certified after it and before 1 January 2030 may have two.",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/2025-07/atta1_finalcomparison_070125.pdf",
+   "said": "The effective date of the approved amendments is July 1, 2025. ... Avoided methane crediting for dairy and swine manure pathways ... certified before July 1, 2025, is limited to three consecutive 10 -years crediting periods ... certified on or after July 1, 2025, and before January 1, 2030, is limited to two consecutive 10-year crediting periods ... For pathways for bio-CNG, bio-LNG, and bio-L-CNG used in CNG vehicles associated with projects that break ground after December 31, 2029, the Executive Officer shall only approve avoided methane crediting through December 31, 2040."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"California's amended Low Carbon Fuel Standard took effect, with an end to the extra credits that dairy and swine manure projects earn for methane kept out of the air. For a project that breaks ground after 31 December 2029 they stop on 31 December 2040 where the RNG fuels trucks. Pathways certified before the rule took effect may have three ten-year periods; those certified after it and before 1 January 2030 may have two.\" is done, and nothing later changed it: The regulation has been in force since 1 July 2025.",
+   "url": "https://ww2.arb.ca.gov/rulemaking/2024/lcfs2024",
+   "said": "The effective date of the regulation is July 1, 2025."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-04-01: EPA wrote that RINs from RNG are generated on a new basis since 1 January 2025. They are now generally generated when the gas enters a commercial pipeline; before, they could not be generated until the gas was shown to have been used as transport fuel. They still count for compliance only once it has been so used. RIN generation usually slows early in the year and surges at year-end, and early 2025 departed from that pattern, likely because of the new rules.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-01/pdf/2026-06275.pdf",
+   "said": "RIN generation typically ... slows early in the year and surges at ... year-end. Early 2025 departed from this ... pattern, likely due to new biogas ... regulatory reform regulations ... for renewable CNG/LNG are generally ... generated when the RNG is injected into ... a commercial pipeline ... separated and available for compliance ... only once the gas is used as ... Prior to these regulatory changes, which went ... into effect on January 1, 2025, RINs for CNG/LNG ... derived from biogas could not be generated until ... parties demonstrated that the CNG/LNG had been ... used as transportation fuel"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"EPA wrote that RINs from RNG are generated on a new basis since 1 January 2025. They are now generally generated when the gas enters a commercial pipeline; before, they could not be generated until the gas was shown to have been used as transport fuel. They still count for compliance only once it has been so used. RIN generation usually slows early in the year and surges at year-end, and early 2025 departed from that pattern, likely because of the new rules.\" is done, and nothing later changed it: The new basis has applied since 1 January 2025.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-01/pdf/2026-06275.pdf",
+   "said": "Prior to these regulatory changes, which went ... into effect on January 1, 2025, RINs for CNG/LNG ... derived from biogas could not be generated until"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2025-12-31: About 93% of the cellulosic (D3) RINs generated in 2025 came from RNG and other renewable natural gas used in vehicles, by EPA's count. Ethanol made from the fiber of corn kernels supplied relatively small volumes beside it. All D3 RINs rose from about 33 million in 2014 to more than one billion in 2025.",
+   "url": "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf",
+   "said": "increasing from approximately 33 million RINs in 2014 to over 1 billion RINs in 2025 ... with around 93% of all cellulosic RINs generated under the RFS program in 2025 attributed to renewable CNG/LNG. ... relatively smaller volumes of cellulosic ethanol produced from corn kernel fiber"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"About 93% of the cellulosic (D3) RINs generated in 2025 came from RNG and other renewable natural gas used in vehicles, by EPA's count. Ethanol made from the fiber of corn kernels supplied relatively small volumes beside it. All D3 RINs rose from about 33 million in 2014 to more than one billion in 2025.\" is done, and nothing later changed it: EPA published the figures in March 2026, in the analysis beside its final rule for 2026 and 2027.",
+   "url": "https://www.epa.gov/renewable-fuel-standard/final-renewable-fuel-standards-2026-and-2027",
+   "said": "On March 27, 2026, EPA announces a final rule to establish required Renewable Fuel Standard volumes and percentage standards for 2026 and 2027 ... Regulatory Impact Analysis (pdf) (5.18 MB, March 2026, EPA-420-R-26-011)"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"EPA announced its final Renewable Fuel Standard volumes for 2026 and 2027: 1.36 billion cellulosic RINs for 2026 and 1.43 billion for 2027, with nothing added to the cellulosic volumes for exempted small refineries. The same rule cut the 2025 cellulosic requirement to 1.21 billion because too little was produced. It also ended the standing of renewable electricity as a fuel that can qualify, the so-called eRINs.\" was followed on 2026-10-16: EPA published a proposal to revise other volumes of the rule for exempted small refineries. The cellulosic standards stay at 0.79% for 2026 and 0.84% for 2027 in it.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-16/pdf/2026-21155.pdf",
+   "said": "Federal Register/Vol. 91, No. 199/Friday, October 16, 2026/Proposed Rules ... Existing RFS standards Equal reallocation 2027 reallocation ... Percentage Standard: Cellulosic biofuel ... 0.79% 0.84% 0.79% 0.84% 0.79% 0.84%"
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Constellation agreed to buy a minority equity interest in five operating RNG plants of Pine Creek RNG, in Washington, Utah, Iowa and Illinois, which make about 1.5 million MMBtu (million British thermal units) a year. The agreement also sets a framework for the two to develop about 3.0 million MMBtu a year more. No price was given.\" was followed on 2026-06-05: Pine Creek's law firm wrote on 5 June 2026 of having represented it in the sale of the stake to Constellation.",
+   "url": "https://www.huschblackwell.com/inthenews/husch-blackwell-advises-pine-creek-rng-in-sale-of-minority-equity-interest-in-rng-portfolio",
+   "said": "Published: June 05, 2026 ... represented Pine Creek RNG, an independent developer, owner, and operator of renewable natural gas (RNG) production assets, in the disposition of a minority equity interest in five operating RNG production facilities located in Illinois, Iowa, Utah, and Washington to Constellation"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-11-30: EPA counted 1,290,777,387 cellulosic (D3) RINs generated in 2026, in its file of November 2026: 1,244,390,333 from fuel made in the United States and 46,387,054 from imports.",
+   "url": "https://www.epa.gov/system/files/other-files/2026-12/generationbreakout-nov2026.csv",
+   "said": "2026 | 3 | 1244390333 | 46387054 | 0 | 1290777387"
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"EPA counted 1,290,777,387 cellulosic (D3) RINs generated in 2026, in its file of November 2026: 1,244,390,333 from fuel made in the United States and 46,387,054 from imports.\" is still open as of 2026-11-30: The year requires 1.36 billion, by EPA's rule of 27 March 2026; the count of the whole year is not out.",
+   "url": "https://www.epa.gov/renewable-fuel-standard/final-renewable-fuel-standards-2026-and-2027",
+   "said": "On March 27, 2026, EPA announces a final rule to establish required Renewable Fuel Standard volumes ... Cellulosic biofuel 1.21 1.36 1.43"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-11-30: Not every RIN generated counts toward the year's requirement. By EPA's file of November 2026, 69,538,532 cellulosic (D3) RINs of 2026 had been retired because the fuel was used, or was meant to be used, for something other than transport, heating oil or jet fuel.",
+   "url": "https://www.epa.gov/system/files/other-files/2026-12/retiretransaction-nov2026.csv",
+   "said": "2026 | 3 | Cellulosic Biofuel | 90 | Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel | 69538532"
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"Not every RIN generated counts toward the year's requirement. By EPA's file of November 2026, 69,538,532 cellulosic (D3) RINs of 2026 had been retired because the fuel was used, or was meant to be used, for something other than transport, heating oil or jet fuel.\" is done, and nothing later changed it: This is EPA's latest count; the next month's is not out.",
+   "url": "https://www.epa.gov/system/files/other-files/2026-12/retiretransaction-nov2026.csv",
+   "said": "2026 | 3 | Cellulosic Biofuel | 90 | Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel | 69538532"
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-11-30: Not all cellulosic (D3) RINs come from RNG: of those of 2026 in EPA's file of November 2026, RNG made 1,198,177,550 and cellulosic ethanol 91,865,359.",
+   "url": "https://www.epa.gov/system/files/other-files/2026-12/fuelproduction-nov2026.csv",
+   "said": "2026 | Cellulosic Biofuel | 3 | Cellulosic Ethanol (EV 1.0) | 60 | 91865359 | 91865359 ... 2026 | Cellulosic Biofuel | 3 | Renewable Natural Gas - RNG | 215 | 1198177550 | 1198177550"
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"Not all cellulosic (D3) RINs come from RNG: of those of 2026 in EPA's file of November 2026, RNG made 1,198,177,550 and cellulosic ethanol 91,865,359.\" is done, and nothing later changed it: This is EPA's latest count; the next month's is not out.",
+   "url": "https://www.epa.gov/system/files/other-files/2026-12/fuelproduction-nov2026.csv",
+   "said": "2026 | Cellulosic Biofuel | 3 | Cellulosic Ethanol (EV 1.0) | 60 | 91865359 | 91865359 ... 2026 | Cellulosic Biofuel | 3 | Renewable Natural Gas - RNG | 215 | 1198177550 | 1198177550"
+  }
+ ]
+}

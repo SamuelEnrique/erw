@@ -1,0 +1,30 @@
+{
+ "by": "second reader, crude v2",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "wrong",
+   "why": "The 41% and the words on the port are on the page, but the cell is meant to say what MPLX does in US crude exports, and the page calls the Louisiana Offshore Oil Port only a port for offloading crude, that is, taking it in from ships; neither the page's words on LOOP nor the cell says that it loads or exports crude, so no role in this niche is shown."
+  },
+  "c2.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": "The vacatur is still the approval's state; later steps, the mandate of 30 October 2026 and MARAD's new application area of 18 December 2026 (Federal Register 2026-25796), carry it on and do not undo it."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": "The vacatur is still the approval's state; later steps, the mandate of 30 October 2026 and MARAD's new application area of 18 December 2026 (Federal Register 2026-25796), carry it on and do not undo it."
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

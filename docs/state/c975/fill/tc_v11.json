@@ -1,0 +1,345 @@
+{
+ "key": "tc",
+ "niche": "Time to connect new power plants to the grid",
+ "geography": "United States",
+ "by": "filler, after the two readers of tc_t5b",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Grid United",
+   "status": {
+    "value": "Private",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm",
+    "said": "Grid United (energy infrastructure company) Co-founder & Chairman (2021-present) ... Other Current Public Company Directorships: •None",
+    "publisher": "Meta Platforms, proxy statement of 16 April 2026 (the biography of its director John Arnold, chairman of Grid United, who sits on the board of no other public company)"
+   },
+   "not_found": {
+    "round": "gridunited.com, its founders' pages, its Texas filings and ALLETE's annual report give no equity round; only the press tells of its chairman's money",
+    "owner": "the store holds this cell; not one to mend",
+    "role": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "TS Conductor",
+   "owner": {
+    "value": "Wellington Management, among others",
+    "url": "https://www.wellington.com/en/capabilities/private-investing/our-investments",
+    "said": "Our investments ... Sector: Climate technology TS Conductor TS Conductor delivers 2-3 times the capacity of traditional ACSR",
+    "publisher": "Wellington Management (its list of private investments)",
+    "as": "investors"
+   },
+   "not_found": {
+    "round": "the store holds the round of July 2024; that it was a Series B led by Wellington Management stands only in the press",
+    "status": "the store holds this cell; not one to mend",
+    "role": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "GridUnity",
+   "not_found": {
+    "status": "its About, careers, terms, privacy and news pages, its releases of 2022 to 2026, its PR Newswire list, MassCEC's portfolio and OSTI say neither private nor public",
+    "owner": "the store holds this cell; not one to mend (its founder; no investor or parent is named on any page read)",
+    "round": "no equity round on its own pages; the federal grant of 18 October 2024 is an award, told as an event",
+    "role": "the store holds this cell; not one to mend"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "GridUnity, whose software manages requests to connect to the grid, said that it ",
+   "date": "2024-10-18",
+   "what": "GridUnity, whose software manages requests to connect to the grid, was selected for USD 49.5 million of federal money from the U.S. Department of Energy for a five-year project to speed up that process. The company is to put in an equal share, which makes USD 99 million in all.",
+   "kind": "loan, guarantee, award or programme",
+   "parties": "GridUnity; U.S. Department of Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.gridunity.com/resources/gridunitys-digital-project-awarded-49-5-million-in-federal-funding-to-accelerate-grid-interconnection",
+   "title": "GridUnity's DIGITAL Project Awarded $49.5 Million in Federal Funding to Accelerate Grid Interconnection",
+   "said": "October 18, 2024 ... project has been selected for the second round of funding through the U.S. Department of Energy's Grid Resilience and Innovation Partnerships (GRIP) Program. ... The DIGITAL project has been awarded $49.5 million in federal funding, with an equal recipient cost share commitment, for a total project investment of $99 million. ... significantly accelerating the approval and commissioning of new generation projects. ... Over the five-year term",
+   "publisher": "GridUnity",
+   "state": {
+    "is": "followed",
+    "date": "2026-10-13",
+    "what": "GridUnity now gives the matching grant as USD 45 million, and said in October 2026 that it is investing an additional USD 100 million in its platform. Most U.S. regional grid operators use it, the company says, and it is being deployed to more than 70 transmission owners and utilities.",
+    "url": "https://www.gridunity.com/resources/gridunity-is-named-clean-energy-company-of-the-year-by-the-alliance-for-climate-transition",
+    "said": "October 13, 2026 ... The platform is used by the majority of U.S. ISOs/RTOs and is being deployed to more than 70 transmission owners and utilities ... GridUnity is investing an additional $100 million to accelerate development of the platform, supported by a $45 million matching grant from the U.S. Department of Energy.",
+    "publisher": "GridUnity"
+   },
+   "replaces": {
+    "date": "2026-10-13",
+    "what": "GridUnity, whose software manages requests to connect to the grid, said that it is investing an additional USD 100 million to develop its platform faster, supported by a matching grant of USD 45 million from the U.S. Department of Energy."
+   }
+  },
+  {
+   "gap": "FERC accepted PJM's Expedited Interconnection Track, a separate and faster route",
+   "date": "2026-06-09",
+   "what": "FERC accepted PJM's Expedited Interconnection Track, a separate and faster route to a grid connection for large new power plants and large additions to existing ones, of any technology. PJM will take up to ten requests a calendar year, and the track closes after its second. A state authority must commit to support a request for faster siting. The developer must hold all the land rights and pay for every grid upgrade the plant needs, and the plant must be running within three years of the request. PJM expects an agreement in under a year.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Federal Energy Regulatory Commission; PJM Interconnection",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260609-er26-1563-000.PDF",
+   "title": "Order accepting tariff revisions, Expedited Interconnection Track, docket ER26-1563",
+   "said": "(Issued June 9, 2026) ... we accept PJM's proposed Tariff revisions ... up to 10 interconnection requests per calendar year for large new or uprated capacity resources that have, among other requirements, a commitment from the relevant state authority or authorities to support a request to expedite siting. ... roughly 10 months after they submit a complete EIT Request. ... EIT is resource, ownership, and technology neutral ... will achieve commercial operation within 36 months of submission of the application ... must demonstrate 100% Site Control ... will be responsible for 100% of the Network Upgrade costs ... 10 projects in the next calendar year, after which EIT will sunset",
+   "publisher": "Federal Energy Regulatory Commission",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-14",
+    "what": "PJM has approved the first requests, from both energy storage and natural gas plants. A request sent in by 31 December 2026 counts toward 2026, and one begun on 1 January 2027 or later counts toward 2027.",
+    "url": "https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/ips/2026/20261214/20261214-item-04---eit-update.pdf",
+    "said": "December 14, 2026 ... Approved requests ... Resource type Energy storage Natural gas ... EIT Requests submitted to PJM for review before 11:59:59 12/31/2026 will be considered a 2026 calendar year submission ... New EIT Requests created in NextGen on 1/1/2027 will be assigned an ET27-#### Project ID and will be considered for the 2027 calendar year submission window",
+    "publisher": "PJM Interconnection"
+   },
+   "replaces": {
+    "date": "2026-06-09",
+    "what": "FERC accepted PJM's Expedited Interconnection Track, a separate and faster route for a few large new or enlarged power plants a year. A plant must hold all its land rights, bring a state authority's promise to speed its siting, pay a study deposit it cannot get back once the request is accepted as valid, and be in service within three years of asking; PJM expects an agreement in under a year."
+   }
+  },
+  {
+   "gap": "PJM announced which new generation projects qualified for study in the first cyc",
+   "date": "2026-08-03",
+   "what": "PJM announced which new generation projects qualified for study in the first cycle of its reformed interconnection process, the first group of plants to go through it; applications had closed in April. The new process takes the projects that are most ready first. A developer must put down money and prove control of its site before entering. PJM said that no backlog from its earlier queues remains.",
+   "kind": "market design or grid operator's rule",
+   "parties": "PJM Interconnection",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20260803-over-700-new-generation-projects-accepted-into-first-cycle-of-reformed-interconnection-process.pdf",
+   "title": "PJM news release on the first cycle of the reformed interconnection process",
+   "said": "Aug. 3, 2026 ... have qualified to be studied in the first Cycle of PJM's reformed interconnection process. ... This marks the first group of proposed generation resources to be processed under a new approach ... There is no remaining backlog from prior queues. ... The application window closed April 27 ... PJM's new first-ready, first- served approach requires projects to demonstrate viability before entering the Cycle study process, including meaningful up-front financial commitments and proof of site control.",
+   "publisher": "PJM Interconnection",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-14",
+    "what": "The first of the cycle's study phases began on 28 September 2026 and is to end on 26 March 2027, when its results are to be posted.",
+    "url": "https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/ips/2026/20261214/20261214-item-03---cycle-schedule-update.pdf",
+    "said": "December 14, 2026 ... Cycle 1 Phase I start/end: September 28, 2026 - March 26, 2027 ... Phase I SIS post: ... March 26",
+    "publisher": "PJM Interconnection"
+   },
+   "replaces": {
+    "date": "2026-08-03",
+    "what": "PJM announced which new generation projects qualified for study in the first cycle of its reformed interconnection process, and said that no backlog from its earlier queues remains."
+   }
+  },
+  {
+   "gap": "Lawrence Berkeley National Laboratory (Berkeley Lab) said that several factors m",
+   "date": "2026-06",
+   "what": "Several grid operators took no new requests to connect power plants in the latest year that Berkeley Lab counted: the California ISO, ISO New England and the New York ISO. The Midcontinent ISO had a cap on its queue, and PJM had paused its review of new requests. Berkeley Lab gives these pauses and caps as one of several factors that may have shrunk the queue, beside higher deposits, stricter entry rules and the high cost of grid upgrades. It said that the New York ISO was to take requests again from the end of July, and the California ISO and ISO New England in October.",
+   "kind": "record or published count",
+   "parties": "Lawrence Berkeley National Laboratory; California ISO; ISO New England; New York ISO; Midcontinent Independent System Operator; PJM Interconnection",
+   "law": false,
+   "rank": 1,
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+   "title": "Queued Up: 2026 Edition, the slides",
+   "said": "June 2026 ... Cluster 16 opens in October 2026. ... First cluster opens October 2026. ... Cluster application window opens July 31, 2026. ... Several factors may have contributed to the reduction in cumulative active queue capacity in 2025 ... Request Pauses ... Queue Caps ... Higher at-risk deposits and withdrawal ... stricter readiness criteria to enter ... MISO: Cap on total queue capacity ... in effect in 2025 ... ISO-NE: No new requests ... resulted in high interconnection upgrade costs ... accepted in 2025 as they transition ... NYISO: No new requests accepted ... in 2025 as they complete first ... CAISO did not accept any new ... 2024 or 2025 ... In 2022, PJM paused review of new requests until 2026.",
+   "publisher": "Lawrence Berkeley National Laboratory",
+   "state": {
+    "is": "followed",
+    "date": "2026-10-16",
+    "what": "The California ISO took requests again: its window closed on 15 October 2026, and the joint study of the projects that qualify begins on 14 January 2027.",
+    "url": "https://www.caiso.com/notices/preliminary-cluster-16-interconnection-queue-posted",
+    "said": "10/16/2026 ... application submission window for interconnection requests (IR) seeking to participate in the CAISO's Resource Interconnection Standards cluster 16 study process closed on Oct. 15, 2026. ... projects will be scored to determine which will be eligible to proceed to validation and ultimately participate in the Cluster 16 cluster study which begins on Jan. 14, 2027.",
+    "publisher": "California ISO"
+   },
+   "replaces": {
+    "date": "2026-06",
+    "what": "Lawrence Berkeley National Laboratory (Berkeley Lab) said that several factors may have contributed to two falls: less capacity waiting to connect to the grid in 2025, and fewer new requests a year than in 2023. One is that some grids stopped or limited new requests: ISO New England and the New York Independent System Operator (ISO) accepted none in 2025, the California ISO accepted none in 2024 or 2025, and the Midcontinent ISO had a cap on its queue in 2025. Others are higher deposits, stricter rules for entering a queue, and the high cost of grid upgrades."
+   }
+  },
+  {
+   "gap": "Berkeley Lab's three median waits for 2025 do not rest on the same grids. The 61",
+   "date": "2026-06",
+   "what": "Berkeley Lab's yearly median waits do not rest on the same grids from one year to the next. In the latest year, the waits that end with a plant in operation include no project of the Midcontinent ISO, which gave many the year before, and far more of the Southwest Power Pool. The New York ISO gave none in either year. The wait from request to signed agreement includes no project of PJM in its three latest years.",
+   "kind": "record or published count",
+   "parties": "Lawrence Berkeley National Laboratory",
+   "law": false,
+   "rank": 1,
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+   "title": "Queued Up: 2026 Edition, the slides",
+   "said": "June 2026 ... Sample size (# requests) by region and IA year Region 2019 2020 2021 2022 2023 2024 2025 ... date of IA execution for projects with IA agreement completed in 2023-2025 was not accessible in database format from several regions. ... Sample size (# requests) by region and COD year Region 2019 2020 2021 2022 2023 2024 2025 ... Sample size (# requests) by region and COD year Region 2019 2020 2021 2022 2023 2024 2025 ... This table is included to provide transparency on the data sample with available COD dates and to contextualize the chart at left.",
+   "publisher": "Lawrence Berkeley National Laboratory",
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "For several regions the dates of agreements completed from 2023 to 2025 were not available in a database, Berkeley Lab says. It prints the count of projects for each grid beside its charts so that they can be read together.",
+    "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+    "said": "date of IA execution for projects with IA agreement completed in 2023-2025 was not accessible in database format from several regions ... This table is included to provide transparency on the data sample with available COD dates and to contextualize the chart at left.",
+    "publisher": "Lawrence Berkeley National Laboratory"
+   },
+   "replaces": {
+    "date": "2026-06",
+    "what": "Berkeley Lab's three median waits for 2025 do not rest on the same grids. The 61 months from request to operation and the 31 months from agreement to operation include no project of the Midcontinent ISO, which had some in 2024, and none of the New York ISO. The 45 months from request to signed agreement include no project of PJM, which has had none since 2022, and none of the New York ISO or of utilities in the Southeast. The Texas grid, where that step is usually shorter, gives 225 of its projects."
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06",
+   "what": "The sample behind Berkeley Lab's median waits changed between 2024 and 2025. Texas gave 225 of the projects behind the 2025 wait from request to signed agreement, up from 153 a year before, and that step is usually shorter there. Of the projects behind the wait from request to operation, the utilities of the Southeast gave 19, down from 55, and Texas 74, down from 95.",
+   "kind": "record or published count",
+   "parties": "Lawrence Berkeley National Laboratory",
+   "law": false,
+   "rank": 1,
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+   "title": "Queued Up: 2026 Edition, the slides",
+   "said": "June 2026 ... Sample size (# requests) by region and IA year Region 2019 2020 2021 2022 2023 2024 2025 ... ERCOT 53 93 90 109 148 153 225 ... came from ERCOT, which typically has relatively shorter durations ... Sample size (# requests) by region and COD year Region 2019 2020 2021 2022 2023 2024 2025 ... ERCOT 21 19 54 44 63 95 74 ... Southeast 15 25 23 24 37 55 19",
+   "publisher": "Lawrence Berkeley National Laboratory",
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "Berkeley Lab prints these counts to make plain what its medians rest on. Not all of the data behind them are public.",
+    "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+    "said": "This table is included to provide transparency on the data sample with available IA dates and to contextualize the chart at left. ... Not all data used in this analysis are publicly available.",
+    "publisher": "Lawrence Berkeley National Laboratory"
+   }
+  },
+  {
+   "gap": "The median US project that began operating in 2025 had waited 61 months since it",
+   "date": "2026-06",
+   "what": "The median US project that began operating in 2025 had waited 61 months since its request to connect, against 22 months in 2008, Berkeley Lab found. The slight fall from the year before comes with a changed mix of grids in the sample, and the wait has trended up over time.",
+   "kind": "record or published count",
+   "parties": "Lawrence Berkeley National Laboratory",
+   "law": false,
+   "rank": 1,
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+   "title": "Queued Up: 2026 Edition, the slides",
+   "said": "June 2026 ... The median project built in 2025 took 61 ... months from the interconnection request to ... commercial operations ... and 22 months in 2008 ... The median duration from interconnection request (IR) to commercial operations date (COD) has trended up, but declined slightly in 2025: 61 mo. for projects completed in 2025 ... Sample size (# requests) by region and COD year Region 2019 2020 2021 2022 2023 2024 2025 ... ERCOT 21 19 54 44 63 95 74 ... Southeast 15 25 23 24 37 55 19",
+   "publisher": "Lawrence Berkeley National Laboratory",
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "The report still says that the time from request to operation is increasing. It speaks only for the regions with data, and has a valid operating date for 73% of the projects in operation.",
+    "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+    "said": "Valid in-service date was only available for 73% of all operational projects. ... The time projects spend in queues before reaching COD is increasing. For the regions with available data",
+    "publisher": "Lawrence Berkeley National Laboratory"
+   },
+   "replaces": {
+    "date": "2026-06",
+    "what": "The median US project that began operating in 2025 had waited 61 months since its request to connect, against 22 months in 2008, Berkeley Lab found; the slight fall from 2024 rests on a changed sample, with no project from the Midcontinent ISO, which had some in 2024, none from the New York ISO in either year, and nearly half from the Southwest Power Pool."
+   }
+  },
+  {
+   "gap": "The Bipartisan American Affordability and Jobs Act of 2026 changes how new power",
+   "date": "2026-12-03",
+   "what": "The Bipartisan American Affordability and Jobs Act of 2026 changes how new power plants connect to the grid. Section 2106 gives the Federal Energy Regulatory Commission (FERC) 18 months to order each regional grid organization to join the study of new connections and the planning of transmission lines in one process. That process must publish planned connection locations, each with one upfront fixed fee per megawatt. Requests are to be studied with a single decision point, security that is not refunded, and penalties for withdrawing once the costs are known. The organizations have two years to file it. Section 2110 gives FERC one year to start a rule on the use of artificial intelligence and automation in those studies.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "U.S. Congress; Federal Energy Regulatory Commission; Transmission Organizations",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+   "title": "H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026, as enrolled: sections 2106 and 2110",
+   "said": "SEC. 2106. CONSOLIDATED PLANNING PROCESS. ... Not later than 18 months after the date of enactment ... consolidated interconnection and regional transmission planning process ... planned interconnection locations ... an upfront, fixed, subregional, per-megawatt fee ... a single decision point ... meaningful and nonrefundable financial security ... withdrawal penalties after the determination of total costs of interconnection ... filed with the Commission not later than 2 years after the date of enactment ... SEC. 2110. ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission shall initiate a rulemaking ... including artificial intelligence, machine learning, and automation",
+   "publisher": "U.S. Government Publishing Office (the bill as enrolled)",
+   "state": {
+    "is": "final",
+    "date": "2026-12-03",
+    "what": "The President signed the Act into law on 3 December 2026.",
+    "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+    "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347",
+    "publisher": "The White House"
+   },
+   "replaces": {
+    "date": "2026-12-03",
+    "what": "The Bipartisan American Affordability and Jobs Act of 2026 changes how new power plants connect to the grid. Section 2106 gives the Federal Energy Regulatory Commission (FERC) 18 months to order each grid organization to publish planned connection locations, with one upfront fixed fee per megawatt for each. Requests are then to be studied with a single decision point, security that is not refunded, and penalties for withdrawing once the costs are known. Section 2110 gives FERC one year to start a rule on the use of artificial intelligence and automation in those studies. Section 2111 gives grid owners and operators 15 days to hand over the data that a study needs."
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-15",
+   "what": "The California ISO closed its window for new requests to connect power plants to its grid, known as Cluster 16. The projects are scored until 13 January 2027 to decide which may go on, and their joint study begins on 14 January 2027.",
+   "kind": "market design or grid operator's rule",
+   "parties": "California ISO",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.caiso.com/notices/preliminary-cluster-16-interconnection-queue-posted",
+   "title": "Preliminary Cluster 16 Interconnection Queue posted",
+   "said": "10/16/2026 ... cluster 16 study process closed on Oct. 15, 2026. ... Customer Engagement Window, which runs from Oct. 16, 2026, through Jan. 13, 2027. During this window, projects will be scored to determine which will be eligible to proceed to validation and ultimately participate in the Cluster 16 cluster study which begins on Jan. 14, 2027.",
+   "publisher": "California ISO",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-10",
+    "what": "The California ISO posted the results of an auction that its rules required after the scoring; the projects that qualified for it had to bid by 4 December 2026.",
+    "url": "https://www.caiso.com/notices/cluster-16-auction-results-posted",
+    "said": "12/10/2026 ... Cluster 16 required an auction process following the points assessment and distribution factor analysis. ... Projects that qualified for the auction were required to submit confidential bids no later than Dec. 4, 2026.",
+    "publisher": "California ISO"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-05",
+   "what": "ISO New England opened its first full cluster study, in which requests to connect new power plants are studied together. Until recently it studied them one at a time, in the order they came. Developers had until the middle of November to apply.",
+   "kind": "market design or grid operator's rule",
+   "parties": "ISO New England",
+   "law": false,
+   "rank": 2,
+   "url": "https://isonewswire.com/2026/10/02/interactive-heatmap-provides-insights-into-what-areas-of-the-new-england-grid-might-best-support-new-capacity/",
+   "title": "Interactive heatmap provides insights into what areas of the New England grid might best support new capacity",
+   "said": "October 2, 2026 ... Until recently, the ISO conducted interconnection studies one at a time, on a \"first-come, first-served\" basis. Beginning with 2025's Transitional Cluster Study, the ISO studies new resources under a collective cluster process. Developers can submit proposals for the first full cluster study between Oct. 5 and Nov. 19.",
+   "publisher": "ISO New England",
+   "state": {
+    "is": "still open",
+    "date": "2026-12",
+    "what": "The study process that commenced on 5 October 2026 runs on. In December 2026 ISO New England listed the lessons of the transitional cluster before it, whose final report it had issued on 6 August 2026.",
+    "url": "https://www.iso-ne.com/committees/key-projects/order-no-2023-key-project",
+    "said": "the regular Cluster Study process that commenced October 5, 2026 ... Final Transitional Cluster Study (TCS) Report issued August 6, 2026 ... December 2026 TCS Lessons Learned",
+    "publisher": "ISO New England"
+   }
+  }
+ ],
+ "not_found": [
+  "GridUnity's status, investors and equity round: no page read states any.",
+  "TS Conductor's Series B and its lead on a primary page: its news page gives only the amount and the day; its release on prweb.com answers 403; Wellington lists the company with no round; Energy & Environment Investments (ee-investment.jp/5173/) says only that it invested, on 4 September 2024.",
+  "Grid United's equity round.",
+  "FERC's answer to the request for rehearing of the Expedited Interconnection Track order (docket ER26-1563-002): PJM's regulatory reports of September to December 2026 name none.",
+  "The New York ISO's own page on the opening of its 2026 cluster window: its interconnection page still calls the study upcoming."
+ ],
+ "key_figures": [
+  {
+   "date": "2026-06",
+   "event": "The median US project that began operating in 2025"
+  },
+  {
+   "date": "2026-06",
+   "event": "Projects that signed an interconnection agreement in 2025"
+  },
+  {
+   "date": "2026-06",
+   "event": "The sample behind Berkeley Lab's median waits changed"
+  },
+  {
+   "date": "2026-06",
+   "event": "A signed agreement is no guarantee of a plant"
+  },
+  {
+   "date": "2026-06",
+   "event": "About 600 GW of new requests to connect"
+  },
+  {
+   "date": "2026-05",
+   "event": "Berkeley Lab counted about 8,200 projects waiting"
+  },
+  {
+   "date": "2026-02",
+   "event": "Connecting a new power plant was estimated to cost"
+  }
+ ],
+ "press_only": [
+  {
+   "what": "TS Conductor's USD 60 million round of 31 July 2024 was a Series B led by Wellington Management, with Breakthrough Energy Ventures, National Grid's venture arm, Edison International, a NextEra subsidiary and Quanta Services.",
+   "url": "https://www.canarymedia.com/articles/transmission/startup-nabs-60m-for-high-tech-cables-to-help-speed-clean-energy-rollout"
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.prweb.com/releases/ts-conductor-raises-60-million-from-industry-leading-investors-to-expand-us-production-of-high-capacity-power-lines-302207238.html",
+   "why": "HTTP 403: TS Conductor's release on its 2024 round"
+  },
+  {
+   "url": "https://www.nationalgrid.com/new/national-grid-partners-driving-clean-energy-future-24-million-new-startup-investments",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://greentownlabs.com/members/gridunity/",
+   "why": "its robots file shuts ClaudeBot out by name"
+  }
+ ]
+}

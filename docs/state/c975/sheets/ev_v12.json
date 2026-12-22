@@ -1,0 +1,97 @@
+{
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Francis Energy: what it does in the niche: Runs a public fast charging network and is extending it across the middle of the country, with the aim of a station every 50 miles. Businesses can have its stations on their own sites. (as of 2026-12-22)",
+   "url": "https://francisenergy.com/",
+   "said": "Francis Energy is creating a contiguous electric vehicle direct-current fast charging (DCFC) network every 50 miles across Middle America. ... Hosting a station with us means you’re more than just a pin on the map ... public charging stations across America"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-11-20: The advertised price of a kWh at US public fast chargers averaged USD 0.545 in the third quarter of 2026 for drivers with no membership, up 2.8% from a year earlier, by the count of the Transportation Energy Institute.",
+   "url": "https://www.convenience.org/stay-current/News/2026/November/20/U-S-EV-Fast-Charging-Sessions-Surpass-50-Million/",
+   "said": "The Transportation Energy Institute (TEI) released its Q3 2026 EV Fast Charging Industry Pulse Check ... a quarterly analysis of the state and evolution of the U.S.’s public fast charging infrastructure deployment. ... Average advertised non-member pricing remained steady at $0.545/kWh, up 2.8% from a year earlier but below headline CPI inflation for the same period."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"The advertised price of a kWh at US public fast chargers averaged USD 0.545 in the third quarter of 2026 for drivers with no membership, up 2.8% from a year earlier, by the count of the Transportation Energy Institute.\" is done, and nothing later changed it: The institute found that 26% of stations charged prices that change with the time of day, against 19% in the fourth quarter of 2025.",
+   "url": "https://www.convenience.org/stay-current/News/2026/November/20/U-S-EV-Fast-Charging-Sessions-Surpass-50-Million/",
+   "said": "The national share of stations offering time-of-use pricing increased to 26%, from 19% in Q4 2025"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-11-20: Public fast chargers in the US gave 50.3 million charging sessions in the third quarter of 2026, up 26% from a year earlier, while the number of ports grew 25%, to 80,547, by the count of the Transportation Energy Institute.",
+   "url": "https://www.convenience.org/stay-current/News/2026/November/20/U-S-EV-Fast-Charging-Sessions-Surpass-50-Million/",
+   "said": "The Transportation Energy Institute (TEI) released its Q3 2026 EV Fast Charging Industry Pulse Check ... Public fast-charging sessions reached 50.3 million, up 26% year-over-year. ... The U.S. fast-charging network grew to 80,547 ports at 14,565 stations, up 25% and 19% year-over-year, respectively."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Public fast chargers in the US gave 50.3 million charging sessions in the third quarter of 2026, up 26% from a year earlier, while the number of ports grew 25%, to 80,547, by the count of the Transportation Energy Institute.\" is done, and nothing later changed it: Stations grew more slowly than ports, by 19%, to 14,565, as new sites are larger: they averaged 6.2 ports, up from 5.3 a year earlier.",
+   "url": "https://www.convenience.org/stay-current/News/2026/November/20/U-S-EV-Fast-Charging-Sessions-Surpass-50-Million/",
+   "said": "The U.S. fast-charging network grew to 80,547 ports at 14,565 stations, up 25% and 19% year-over-year, respectively. ... New charging stations averaged 6.2 ports per site, up from 5.3 a year earlier, reflecting a trend toward larger deployments."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-11-03: Kempower, a maker of fast chargers, reported that new public fast charging points in North America were 3% fewer than a year earlier in the third quarter of 2026 and 21% fewer in January to September. It cut its outlook for its own revenue growth in 2026 to about 5% from a range of 10% to 25%, saying charging companies were putting the use of their chargers and profit ahead of new capacity, and its orders from North America fell 59% in the third quarter, to EUR 6.9 million.",
+   "url": "https://investors.kempower.com/wp-content/uploads/sites/2/2026/11/kempower-q3-2026-interim-report.pdf",
+   "said": "Kempower lowered its outlook on 3 November 2026. ... 2026 revenue is expected to grow approximately 5% compared to year 2025 ... CPOs have continued to prioritize network utilization and ... profitability over new capacity ... Previous outlook: • 2026 revenue is expected to grow between 10%-25% compared to year 2025 ... North America ... New public DC charging point installations decreased by 3% in the third ... quarter of 2026 and by 21% in January-September 2026 compared to the ... North America 6.9 16.7 -59%"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Kempower, a maker of fast chargers, reported that new public fast charging points in North America were 3% fewer than a year earlier in the third quarter of 2026 and 21% fewer in January to September. It cut its outlook for its own revenue growth in 2026 to about 5% from a range of 10% to 25%, saying charging companies were putting the use of their chargers and profit ahead of new capacity, and its orders from North America fell 59% in the third quarter, to EUR 6.9 million.\" is done, and nothing later changed it: Kempower took the count of charging points from the data firm EcoMovement. It expects hard market conditions to last in the near term.",
+   "url": "https://investors.kempower.com/wp-content/uploads/sites/2/2026/11/kempower-q3-2026-interim-report.pdf",
+   "said": "Kempower expects Cash flow ... challenging market conditions to persist in the near term. ... New public DC charging point installations decreased by 3% in the third ... Source: EcoMovement, Cox Automotive (Kelly Blue Book)"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-11-09: EVgo's charging network brought in USD 71.8 million in the third quarter of 2026, USD 16.0 million more than a year earlier. Its five lines, in thousands of USD, were retail charging, 39,725 against 35,296; commercial charging, for ride-hail and delivery fleets, 11,520 against 9,070; charging paid for by carmakers, 3,091 against 6,417; network fees from carmakers, 10,808 against 2,249; and regulatory credits, 6,644 against 2,753.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+   "said": "Three Months Ended September 30, Nine Months Ended September 30, (in thousands) 2026 2025 2026 2025 Revenue Charging, retail $ 39,725 $ 35,296 $ 111,294 $ 98,090 Charging, commercial 11,520 9,070 31,154 25,426 Charging, OEM 3,091 6,417 11,252 19,583 Regulatory credit sales 6,644 2,753 14,614 7,989 Network, OEM 10,808 2,249 20,612 3,623 Total charging network 71,788 55,785 ... High volume fleet customers, such as transportation networking companies or delivery services and rideshare ... Total charging network increased $16.0 million, or 29%, to $71.8 million"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"EVgo's charging network brought in USD 71.8 million in the third quarter of 2026, USD 16.0 million more than a year earlier. Its five lines, in thousands of USD, were retail charging, 39,725 against 35,296; commercial charging, for ride-hail and delivery fleets, 11,520 against 9,070; charging paid for by carmakers, 3,091 against 6,417; network fees from carmakers, 10,808 against 2,249; and regulatory credits, 6,644 against 2,753.\" is done, and nothing later changed it: Retail and commercial charging together gave more than two fifths of the rise, the two carmaker lines together about a third, and regulatory credits about a quarter. Network fees from carmakers rose mainly because more of the charging credits they had paid for went unused.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+   "said": "(in thousands) 2026 2025 2026 2025 Revenue Charging, retail $ 39,725 $ 35,296 $ 111,294 $ 98,090 Charging, commercial 11,520 9,070 31,154 25,426 Charging, OEM 3,091 6,417 11,252 19,583 Regulatory credit sales 6,644 2,753 14,614 7,989 Network, OEM 10,808 2,249 20,612 3,623 Total charging network 71,788 55,785 ... Any unused charging credits are recognized as breakage ... a $8.6 million increase in network revenue, OEM, due to increased breakage revenue, and to a lesser extent, increased marketing revenue"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-11-09: EVgo's total revenue slipped 1% to USD 91.4 million in the third quarter of 2026: eXtend, its business of building and running stations for others, brought in USD 15.7 million less than a year earlier, at USD 16.2 million, and ancillary services USD 1.2 million less, which outweighed USD 16.0 million more from its charging network.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+   "said": "Total revenue for the three months ended September 30, 2026 decreased $0.9 million, or 1%, to $91.4 million compared to $92.3 million for the three months ended September 30, 2025. As further discussed below, the decrease in total revenue was primarily due to a $15.7 million decrease in eXtend revenue and a $1.2 million decrease in AV and ancillary revenue, partially offset by a $16.0 million increase in charging network revenue. ... eXtend revenue for the three months ended September 30, 2026 decreased $15.7 million, or 49%, to $16.2 million compared to $31.9 million"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"EVgo's total revenue slipped 1% to USD 91.4 million in the third quarter of 2026: eXtend, its business of building and running stations for others, brought in USD 15.7 million less than a year earlier, at USD 16.2 million, and ancillary services USD 1.2 million less, which outweighed USD 16.0 million more from its charging network.\" is done, and nothing later changed it: eXtend fell mainly because it had fewer stations to build: its construction revenue was USD 13.8 million lower. EVgo's operating loss widened to USD 49.4 million from USD 34.1 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+   "said": "The decrease was primarily due to a $13.8 million decrease in construction revenue, due to lower construction project activity ... we had an operating loss of $49.4 million, an increase of $15.4 million, or 45%, compared to $34.1 million"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-12-21: The Department of Energy's station table counted 82,392 public DC fast charging ports in the US.",
+   "url": "https://afdc.energy.gov/stations/states",
+   "said": "Station Access Public Private Total ... Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 2,005 651 4,764 84,959 | 268,584 642 | 185,538 | 82,392 ... Data last updated: 12/21/2026"
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"The Department of Energy's station table counted 82,392 public DC fast charging ports in the US.\" is done, and nothing later changed it: The same table, counted the same way, stood at 66,700 on 21 December 2025. The nearly sixteen thousand ports added in the twelve months since are about 7% fewer than the nearly seventeen thousand added in the twelve months before.",
+   "url": "https://afdc.energy.gov/stations/states?date=2025-12-21",
+   "said": "Historical Data: You are viewing historical station counts from 12/21/2025. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,334 717 4,823 78,341 | 237,597 735 | 170,140 | 66,700"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-04: The President's budget for 2027 asked Congress to cancel the federal charging money not yet committed to a project with a signed agreement, which it put at USD 2,665 million in the NEVI program for states and USD 1,558 million in the Charging and Fueling Infrastructure grants.",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/04/dot_fy2027.pdf",
+   "said": "The 2027 Budget proposes to cancel un- Identificationcode069-0548-0-1-401 2025actual 2026est. 2027est. obligated balances provided by IIJA for the National Electric Vehicle Formula Program. ... reduced......................................................................... ................. ................. -2,665 ... permanentlyreduced..................................... ................. ................. -1,558 ... for Charging and Fueling Infrastructure Grants, are hereby ... no such amounts may be cancelled from any funds provided in fiscal years 2022 through 2026 for which a project has an executed ... grant agreement regardless of whether that agreement is fully obligated"
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"The President's budget for 2027 asked Congress to cancel the federal charging money not yet committed to a project with a signed agreement, which it put at USD 2,665 million in the NEVI program for states and USD 1,558 million in the Charging and Fueling Infrastructure grants.\" is still open as of 2026-12-12: No full-year budget for transportation is in force: a stopgap law pays for the agencies that have none through 19 March 2027.",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+   "said": "provides continuing Fiscal Year 2027 appropriations to other Federal agencies through March 19, 2027; and extends various expiring programs and authorities."
+  }
+ ]
+}

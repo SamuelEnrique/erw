@@ -1,0 +1,38 @@
+{
+ "key": "homesolar",
+ "niche": "Home solar after the federal tax credit",
+ "geography": "United States",
+ "by": "mender of one state of homesolar (v15)",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "Prepaid leases, in which the home pays for the lease at the ",
+   "date": "2026-12-08",
+   "what": "Prepaid leases, in which the home pays for the lease at the start and not by the month, had a market share of 7 percent in 2026, and the solar trade group expects 28 percent by 2028. Homeowners who buy lost their own credit, Section 25D. A company that owns the panels on a home can still claim another one, the investment tax credit, through 2030, but only for capacity safe-harbored in time, that is, by a start of construction before the deadline of 4 July 2026. Projects that missed it must be in service by 31 December 2027.",
+   "kind": "record or published count",
+   "parties": "Solar Energy Industries Association; Wood Mackenzie",
+   "law": false,
+   "rank": 1,
+   "url": "https://seia.org/research-resources/solar-market-insight-report-q4-2026/",
+   "title": "Solar Market Insight Report Q4 2026",
+   "said": "The July 4, 2026, begin-construction deadline has passed, locking in a safe-harbored pipeline ... Projects that missed the begin construction deadline now face a December 31, 2027, placed-in-service cliff. ... lower customer urgency after the expiration of the 25D tax credit. ... Continued third-party-ownership (TPO) eligibility for the ITC through 2030 supports the recovery. The TPO market is expanding as new OEMs, installers and traditional financiers launch or expand TPO products and prepaid leases gain market share (7% in 2026, 28% by 2028). There is also shared confidence among leading financiers that safe-harbor capacity will be able to safely meet demand through 2030.",
+   "publisher": "Solar Energy Industries Association and Wood Mackenzie",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-08",
+    "what": "Prepaid leases are gaining share, the trade group says. New equipment makers, installers and lenders are also starting or widening products in which a company, and not the home, owns the panels.",
+    "url": "https://seia.org/research-resources/solar-market-insight-report-q4-2026/",
+    "said": "The TPO market is expanding as new OEMs, installers and traditional financiers launch or expand TPO products and prepaid leases gain market share (7% in 2026, 28% by 2028).",
+    "publisher": "Solar Energy Industries Association and Wood Mackenzie"
+   },
+   "replaces": {
+    "date": "2026-12-08",
+    "what": "Prepaid leases, in which the home pays for the lease at the start and not by the month, had a market share of 7 percent in 2026, and the solar trade group expects 28 percent by 2028. Homeowners who buy lost their own credit, Section 25D. A company that owns the panels on a home can still claim another one, the investment tax credit, through 2030, but only for capacity safe-harbored in time, that is, by a start of construction before the deadline of 4 July 2026. Projects that missed it must be in service by 31 December 2027."
+   }
+  }
+ ],
+ "permission": [],
+ "press_only": []
+}

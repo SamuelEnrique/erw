@@ -1,0 +1,64 @@
+{
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "by": "filler s1, the last empty company cells",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Gravity",
+   "status": {
+    "value": "Private",
+    "url": "https://www.gv.com/portfolio/",
+    "said": "Gravity Website Investors Erik Nordlander",
+    "publisher": "GV (an investor in Gravity; the entry links to gravitytechnologies.com)"
+   },
+   "owner": {
+    "value": "GV",
+    "url": "https://www.gv.com/portfolio/",
+    "said": "Gravity Website Investors Erik Nordlander",
+    "publisher": "GV (an investor in Gravity; the entry links to gravitytechnologies.com)",
+    "as": "investors"
+   },
+   "not_found": {
+    "round": "gravitytechnologies.com (home, press room, terms) and GV's portfolio page give no day or sum; no Form D under its name; only the press tells of a seed round led by GV in November 2023",
+    "role": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Terawatt Infrastructure",
+   "status": {
+    "value": "Private",
+    "url": "https://vision-ridge.com/investments/",
+    "said": "TeraWatt Electric Vehicle Fleet Charging ... The Company develops, owns and operates electric vehicle charging centers for fleet operations",
+    "publisher": "Vision Ridge Partners (an owner; its list of investments marks those it has left, and this is not one)"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "WattUp USA",
+   "owner": {
+    "value": "Founded by Harshil Goel, its chief executive, and Ken Cheng, its chief operating officer; its shareholders are not published",
+    "url": "https://wattupusa.com/press-release",
+    "said": "said Harshil Goel, Co-Founder and CEO of WattUp USA. ... said Ken Cheng, Co-Founder and COO of WattUp USA. ... WattUp USA is a privately held electric vehicle charging infrastructure company",
+    "publisher": "WattUp USA",
+    "as": "owner"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [],
+ "permission": [],
+ "press_only": [
+  "Gravity: a seed round led by GV, sum not told, November 2023: https://www.citybiz.co/article/490929/google-ventures-leads-seed-funding-round-in-gravity/"
+ ]
+}

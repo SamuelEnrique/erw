@@ -1,0 +1,92 @@
+{
+ "key": "lng",
+ "niche": "US LNG export terminals",
+ "geography": "United States",
+ "by": "filler s1, the last empty company cells",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Delfin Midstream Inc.",
+   "status": {
+    "value": "Private",
+    "url": "https://www.energy.gov/sites/default/files/2026-07/Delfin%20DOE%20filing%20re.%20FLNG%201%20JV%20ownership%20%28070126%20Final%29_Structure%20Chart.pdf",
+    "said": "Delfin LNG has been, and remains, a wholly-owned subsidiary of Delfin Midstream, Inc. (\"DMI\"). ... MOL through its subsidiary Pegasus Investment, US, LLC (\"Pegasus\") acquired a 3.18% ownership interest in DMI.",
+    "publisher": "Delfin LNG (its filing of 1 July 2026 to the Department of Energy)"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Glenfarne",
+   "owner": {
+    "value": "Founded in 2011 by Brendan Duval, its managing partner; its shareholders are not published",
+    "url": "https://www.sec.gov/Archives/edgar/data/1818880/000121390022015165/f10k2021_glenfarnemerger.htm",
+    "said": "The Company is an affiliate of Glenfarne Group, LLC (\"Glenfarne\"). ... Brendan Duval is the founder and Managing Partner of Glenfarne ... Brendan founded Glenfarne in 2011 and is responsible for the strategic direction of the firm.",
+    "publisher": "Glenfarne Merger Corp. (an affiliate), annual report for 2021",
+    "as": "owner"
+   },
+   "not_found": {
+    "round": "glenfarnegroup.com refuses the reader (robots file, HTTP 403); its releases of 2026, the Department of Energy's dockets of Magnolia LNG and Alaska LNG and the SEC filings of its affiliates tell of no equity raised by the group itself",
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Stonepeak",
+   "status": {
+    "value": "Private",
+    "url": "https://www.sec.gov/Archives/edgar/data/1984149/000110465924109644/tm2426418d1_sc13da.htm",
+    "said": "Stonepeak GP Investors Holdings Manager LLC is the general partner of Stonepeak GP Investors Upper Holdings LP. Mr. Dorrell serves as the sole member of Stonepeak GP Investors Holdings Manager LLC.",
+    "publisher": "Stonepeak (its filing of 17 October 2024 to the SEC)"
+   },
+   "owner": {
+    "value": "Controlled by Michael Dorrell, its co-founder, chairman and chief executive, as sole member of the company at the head of its general partners",
+    "url": "https://www.sec.gov/Archives/edgar/data/1984146/000114036123033518/brhc20055610_sc13d.htm",
+    "said": "Stonepeak GP Investors Holdings Manager LLC is the general partner of Stonepeak GP Investors Upper Holdings LP. Mr. Michael B. Dorrell is the Chairman, Chief Executive Officer, co-founder and sole member of Stonepeak GP Investors Holdings Manager LLC.",
+    "publisher": "Stonepeak (its filing of July 2023 to the SEC)",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "closely held"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Kimmeridge",
+   "status": {
+    "value": "Private",
+    "url": "https://www.sec.gov/Archives/edgar/data/1706220/000090266425004824/xslSCHEDULE_13D_X01/primary_doc.xml",
+    "said": "The Reporting Person is managed by a board of managers, each of whom is a Managing Member of the Reporting Person, consisting of Benjamin Dell, Henry Makansi, Neil McMahon, Noam Lockshin, Alexander Inkster, Neda Jafar and Emily Mills ... The Reporting Person is a Delaware limited liability company.",
+    "publisher": "Kimmeridge Energy Management Company, LLC (its filing of 10 November 2025 to the SEC)"
+   },
+   "owner": {
+    "value": "Its managing members: Benjamin Dell, Henry Makansi, Neil McMahon, Noam Lockshin, Alexander Inkster, Neda Jafar and Emily Mills",
+    "url": "https://www.sec.gov/Archives/edgar/data/1706220/000090266425004824/xslSCHEDULE_13D_X01/primary_doc.xml",
+    "said": "The Reporting Person is managed by a board of managers, each of whom is a Managing Member of the Reporting Person, consisting of Benjamin Dell, Henry Makansi, Neil McMahon, Noam Lockshin, Alexander Inkster, Neda Jafar and Emily Mills ... The Reporting Person is a Delaware limited liability company.",
+    "publisher": "Kimmeridge Energy Management Company, LLC (its filing of 10 November 2025 to the SEC)",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "closely held"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [],
+ "permission": [
+  {
+   "url": "https://glenfarnegroup.com/",
+   "why": "its robots file answers HTTP 403"
+  }
+ ]
+}

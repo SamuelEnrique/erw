@@ -461,7 +461,13 @@ def load_store(path, niche="", geography=""):
         held, st["events"] = st.get("events") or [], []
         for e in held:
             e["what"] = tidy_cut(e.get("what"))
-            if whole_sentence(e.get("what") or ""):
+            if e.get("checked") and any(s.get("checked") for s in e.get("sources") or []):
+                # chain 975 (uranium try 4: a license of 30 November 2026 on Cameco's page of prices of the same day): an event
+                # a second reader went through on its own page is one event, whatever else stands on that day or that page.
+                # 40 of 679 were lost here, Berkeley Lab's own counts nearly all, and 17 others took a page not theirs
+                if not any(_key(x) == _key(e) for x in st["events"]):
+                    st["events"].append(e)
+            elif whole_sentence(e.get("what") or ""):
                 add_event(st, e)
         return st
     return {"version": VERSION, "niche": niche, "geography": geography, "events": [], "leads": [], "left_out": [], "passes": []}
@@ -1633,21 +1639,54 @@ def page_title(title, text, what=""):
     return words or title
 
 
-def register(r, store, today=None, pages=None):
+_A_DAY = re.compile(r"\b(?:\d{1,2} )?(?:January|February|March|April|May|June|July|August|September|October|November|December)(?: \d{1,2},)?(?: (?:19|20)\d\d)?\b"
+                    r"|\b(?:19|20)\d\d\b|\bwithin \d+ days\b|\bOrder No\. \d+(?:-[A-Z])?|\bMarkets\+")
+
+
+# a ruling of the federal regulator or a court on one project: its size and its deposit are the company's, in the regulator's docket
+RULING = re.compile(r"^(?:FERC|The Federal Energy Regulatory Commission|The (?:US|U\.S\.) Court)\b[^.]*\b(?:denied|refused|rejected|granted|vacated|held)\b")
+
+
+def without_held(what, read=False):
+    """The event's words with nothing a held grid measures, "" when nothing is left to tell. A date, a year and an order's number are
+    no figures of a grid. Chain 975 (the mender of time to connect v11): of the store's checked events thirteen vanished with no word,
+    since a grid held for a license stood anywhere beside any digit: FERC's refusal of USD 44.1 million to two solar projects, Berkeley
+    Lab's 41 percent of signed capacity that left, two public utilities that joined Markets+ in 2028. For an event a second reader
+    went through, only the sentence that holds both the grid and a figure goes, and a ruling of the federal regulator or a court on one
+    project keeps that project's own size."""
+    fig = lambda t: re.search(r"\d", _NAME_NUMBER.sub("", _A_DAY.sub(" ", t))) is not None      # noqa: E731
+    if not _HELD_NAME.search(what) or not fig(what):
+        return what
+    if not read:
+        return ""
+    parts = re.split(r"(?<=[.!?]) (?=[A-Z])", what)
+    kept = [p for p in parts if not (_HELD_NAME.search(p) and fig(p)) or RULING.search(p)]
+    return " ".join(kept) if kept and kept[0] == parts[0] else ""
+
+
+def register(r, store, today=None, pages=None, older=False):
     """The store's events as this run's sources: each page is a source of the run with its passages (a blocked host as
     the list stands today is not carried, and an event left with no primary page is not offered). Returns the events
     offered: [{date, what, kind, rank, ids}]. With pages ({url: text}, load_pages), a page whose dateline is the event's
     month carries the words around it as one more passage."""
     today = today or dt.date.today()
     out = []
+    # chain 975: a list a second reader went through offers only the events whose page he marked right
+    read_ = any(s.get("checked") for e in store.get("events") or [] for s in e.get("sources") or [])
     for e in store.get("events") or []:
-        if not in_span(e["date"], today):
+        # chain 975 (both uranium readers: "once the waivers end" with no date, while the store held the Act of 2024 that ends
+        # them; pellets: Drax's contract of November 2025, the EU's new start of 19 December 2025): with older=True, the
+        # checked events of the first rank from before the span, which still govern the market
+        if older and (in_span(e["date"], today) or int(e.get("rank") or 3) != 1 or not (e.get("state") or {}).get("checked")):
             continue
-        what = place_only(e["what"], e.get("parties", ""))
+        if (not older and not in_span(e["date"], today)) or (read_ and not any(s.get("checked") for s in e.get("sources") or [])):
+            continue
+        what = re.sub(r"\b([Dd])ata (center)", r"\1ata\2", place_only(e["what"], e.get("parties", "")))      # chain 975: the house's spelling
         # chain 905 (time to connect try 3: "PJM Interconnection's Cycle 1 interconnection review", a name's number, kept
         # Tapestry's HyperQ event out as a held grid's figure): a name's own number (Cycle 1, Order No. 2023, Section 2110)
         # is not a figure
-        if _HELD_NAME.search(what) and re.search(r"\d", _NAME_NUMBER.sub("", what)):
+        what = without_held(what, any(s.get("checked") for s in e.get("sources") or []))
+        if not what:
             # a held grid's own figure (an auction's megawatts): the writer would cut the sentence, and its page would
             # stand among the references with the figure in its title or address (a reader of nuclear try 4)
             continue
@@ -1658,13 +1697,17 @@ def register(r, store, today=None, pages=None):
         owners, owner_ids = "", []
         names_ = [p.strip() for p in str(e.get("parties") or "").split(";") if p.strip()] or [actor_of(what, e.get("parties", ""))]
         for s in e["sources"]:
-            if not primary_kind(s["url"], e.get("parties", "")):      # primary by the rule as it stands today
+            # chain 975: a page a second reader marked right as the event's own primary page is one, whatever its host
+            if not s.get("checked") and not primary_kind(s["url"], e.get("parties", "")):      # primary by the rule as it stands today
                 continue
             # chain 930: the words of an event of money that name who pays, from its passages or its page
             who = payer_passage("\n".join(list(s.get("passages") or []) + [(pages or {}).get(s["url"], "")])) if money_event(e) else ""
             if holds and s not in holds and not who:      # a page that does not hold the event's amount is not its source
                 continue
-            if _HELD_HOST.search(host_of(s["url"])) and re.search(r"\d{3}", s["url"].split("/", 3)[-1] + " " + (s.get("title") or "")):
+            # (chain 975: a federal order kept on a grid's own site, "20260924-el26-101-000.PDF", held no figure but its day and its docket,
+            # and seven checked events of the queue and the time to connect went with it)
+            address = re.sub(r"(?i)\b20\d\d(?:[01]\d(?:[0-3]\d)?)?\b|\b(?:er|el|rm|ad)\d\d-\d+(?:-\d{3})*", " ", (s["url"].split("/", 3)[-1] + " " + (s.get("title") or "")).replace("_", " "))
+            if _HELD_HOST.search(host_of(s["url"])) and re.search(r"\d{3}", address if s.get("checked") else s["url"].split("/", 3)[-1] + " " + (s.get("title") or "")):
                 continue      # a held grid's own page whose address or title carries a figure is not made a reference
             sid = None
             if holds and s not in holds:      # chain 930: a page kept for the names of who pays alone
@@ -1674,10 +1717,13 @@ def register(r, store, today=None, pages=None):
                 passages = (s.get("passages") or [None]) + ([said] if said else [])
             title_ = page_title(s.get("title", ""), (pages or {}).get(s["url"], ""), what)      # chain 930
             for passage in passages:
+                passage = re.sub(r"\bc\.(\d[\d.]*)(Mt|bn|m|GW|MW|TWh)\b", r"c. \1 \2", passage) if passage else passage      # "c.3Mt" read as no 3 (pellets try 3)
                 sid = r.source(s["url"], title_, s.get("page_age", ""), passage)
             if sid:
                 r.sources[s["url"]]["retrieved"] = s.get("retrieved") or r.sources[s["url"]]["retrieved"]
                 ids.append(sid)
+                if s.get("checked"):
+                    claim(r, s["url"], e["date"], e["what"])
                 if who and not payers:
                     payers, payer_ids = who, [sid]
                     # the passage that names who pays is read first: a source shows three passages to the writer
@@ -1704,8 +1750,34 @@ def register(r, store, today=None, pages=None):
         if ids:
             out.append({"date": e["date"], "what": what, "kind": e["kind"], "rank": int(e.get("rank") or 3),
                         "ids": list(dict.fromkeys(ids)), "actor": actor_of(what, e.get("parties", "")),
-                        "payers": payers, "payer_ids": payer_ids, "owners": owners, "owner_ids": owner_ids})
+                        "payers": payers, "payer_ids": payer_ids, "owners": owners, "owner_ids": owner_ids, **_state(r, e)})
     return out
+
+
+def claim(r, url, date, what):
+    """Chain 975 (all five writers of try 0: 6 to 25 of the year's checked events lost a run, "the date is in no cited
+    passage", "dated by its year alone"): the second reader opened the page and marked the whole claim right, its date
+    with it, while the passage kept is a sentence of the page that often writes no year. The claim as it was checked is
+    one more text of its source, after the page's own words, so that every later check of a date or a figure reads it."""
+    m = re.fullmatch(r"(\d{4})-(\d{2})(?:-(\d{2}))?", str(date or ""))
+    when = ""
+    if m:
+        when = f"{int(m.group(3))} " if m.group(3) else ""
+        when = f"{when}{dt.date(int(m.group(1)), int(m.group(2)), 1):%B} {m.group(1)} ({date}): "
+    r.source(url, "", "", f"Checked on this page by a second reader: {when}{what}")
+    r.sources[url]["checked"] = True
+
+
+def _state(r, e):
+    """Chain 975: the present state of an event of the checked store, its page a source of the run: {} when the store has none."""
+    s = e.get("state")
+    if not isinstance(s, dict) or not s.get("checked") or s.get("is") not in ("final", "followed", "still open") or not s.get("what"):
+        return {}
+    ids = [i for i in (r.source(u, s.get("publisher") or "", "", s.get("said") or None) for u in s.get("pages") or []) if i]
+    for u in (s.get("pages") or []) if ids else []:
+        if u in r.sources:
+            claim(r, u, s.get("date"), s["what"])
+    return {"state": {"is": s["is"], "date": s.get("date") or "", "what": s["what"], "ids": ids}} if ids else {}
 
 
 def notes_block(offered, store):
@@ -1719,6 +1791,7 @@ def notes_block(offered, store):
     lines = "\n".join(f"- {e['date']} | rank {e['rank']} | {e['kind']} | {e['what']} [{', '.join(e['ids'])}]"
                       + (f" Who pays, in its page's words: \"{e['payers']}\" [{', '.join(e.get('payer_ids') or [])}]" if e.get("payers") else "")
                       + (f" Who owns, in its page's words: \"{e['owners']}\" [{', '.join(e.get('owner_ids') or [])}]" if e.get("owners") else "")
+                      + (f" Where it stands now ({e['state']['is']}, {e['state']['date']}): {e['state']['what']} [{', '.join(e['state']['ids'])}]" if (e.get("state") or {}).get("is") in ("followed", "still open") else "")
                       for e in order)
     return (f"The year's events ({len(offered)}, found by the events stage" + (f" on {', '.join(days)}" if days else "") + "). Each line was read on the "
             "primary page it cites: a company's own release, an agency's, a regulator's or a grid operator's own page, an SEC filing or the established "
@@ -1785,13 +1858,26 @@ def effective_rank(e, today=None):
     return int(e.get("rank") or 3)
 
 
-def keep_first_rank(changed, offered, n=12, rounds=None, weighty=None):
+def quarter(date):
+    """The quarter a day of the year's list falls in; a day given by its year alone is a group of its own."""
+    return date[:4] + (f"Q{(int(date[5:7]) + 2) // 3}" if len(date) >= 7 else "")
+
+
+def keep_first_rank(changed, offered, n=12, rounds=None, weighty=None, must=None, light=None):
     """The list of the last twelve months, cut to n by weight and not by recency (the verdicts of 10 December: "the list
     is chosen by recency, not weight"). An event of the report is ranked by the stage's event of the same month that
     shares a source with it; one the stage did not find ranks between the second and the third. A line that is a row of
     the Capital table (its month and a source of the row) ranks just under the first: both readers of nuclear try 5
-    missed the report's one private round in the list. Newest first."""
+    missed the report's one private round in the list. Newest first.
+
+    `must` (chain 975, a niche with a checked store: both readers of LNG try 4, whose sixteen lines of the first rank were the newest
+    sixteen, so that the year began on 13 July and the closing of the Strait of Hormuz was not in it): the texts the store says the
+    year cannot be told without; they stand, and the places left go to the first rank a quarter at a time. `light` says of a text that
+    it is a measurement and no act: it is weighed after the acts of its rank."""
     def rank(x):
+        return weight(x) + (0.25 if light is not None and light(x["text"].get("text")) else 0)
+
+    def weight(x):
         ids = set(x["text"].get("sources") or [])
         hit = [effective_rank(e) for e in offered if e["date"][:7] == x["date"][:7] and ids & set(e["ids"])]
         if any(isinstance(row.get("date"), str) and row["date"][:7] == x["date"][:7] and ids & set(row.get("sources") or []) for row in rounds or []):
@@ -1799,7 +1885,21 @@ def keep_first_rank(changed, offered, n=12, rounds=None, weighty=None):
         if (x["date"], x["text"].get("text")) in (weighty or ()):      # a dated sentence of a Risk, or a Capital row in its own words
             hit.append(1.5)
         return min(hit) if hit else 2.5
-    order = sorted(changed, key=lambda x: (rank(x), [-ord(c) for c in x["date"]]))[:n]
+    order = sorted(changed, key=lambda x: (rank(x), [-ord(c) for c in x["date"]]))
+    if must is not None:
+        named = [x for x in order if x["text"].get("text") in must]
+        held = {}
+        for x in named:
+            held[quarter(x["date"])] = held.get(quarter(x["date"]), 0) + 1
+        rest = [x for x in order if x["text"].get("text") not in must]
+        while rest and len(named) < n:
+            top = [x for x in rest if rank(x) == rank(rest[0])]
+            x = min(top, key=lambda y: held.get(quarter(y["date"]), 0))      # the first of the least told quarter; ties keep the newest
+            held[quarter(x["date"])] = held.get(quarter(x["date"]), 0) + 1
+            named.append(x)
+            rest.remove(x)
+        order = named
+    order = order[:n]
     return sorted(order, key=lambda x: x["date"] + "-00" * (2 - x["date"].count("-")), reverse=True)
 
 

@@ -1,0 +1,37 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.round",
+   "claim": "Eavor: its latest funding round is additional investment by its shareholder, whether equity or debt not stated, up to about 138 million Canadian dollars, about 89 million of it on financial close, 2025-06-03, from Canada Growth Fund",
+   "url": "https://eavor.com/press-releases/canada-growth-fund-announces-additional-investment-in-eavor-technologies-a-calgary-based-advanced-geothermal-technology-company/",
+   "said": "CALGARY, JUNE 3, 2025 ... announced today a financing commitment by CGF of up to ~C$138 million ... CGF executed a definitive agreement committing it to invest up to ~C$138 million: ~C$89 million on financial close and ~C$48 million upon the achievement of certain milestones. ... CGF first invested C$90 million in Eavor in October 2023, through a direct commitment in its Series B preferred equity fundraise."
+  },
+  {
+   "id": "c2.round",
+   "claim": "Hephae Energy Technology: its latest funding round is equity round, its stage not named in the filing (the date is that of the first sale), USD 17,800,464 sold, of which USD 6,300,469.75 came from the conversion of SAFEs, 2026-06-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/2039556/000203955626000003/xslFormDX01/primary_doc.xml",
+   "said": "Name of Issuer Hephae Energy Technology Corp ... Date of First Sale 2026-06-30 ... Total Amount Sold $17,800,464 USD ... Total Offering Amount and Total Amount Sold includes $6,300,469.75 from the conversion of SAFEs."
+  },
+  {
+   "id": "c3.round",
+   "claim": "Critical Energy: its latest funding round is venture round, its stage not given, USD 22 million, as the headline of a press story the company lists puts it, 2026-06-18, from MaC Venture Capital, the only backer the page names",
+   "url": "https://criticalenergy.com/",
+   "said": "06.18.26 TechCrunch: SpaceX alum nabs $22M to turn rocket engines into geothermal power plants ... 06.18.26 MaC Venture Capital is excited to announce investment into Critical"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Zanskar raised a USD 115 million Series C led by Spring Lane Capital, which brings its total equity funding to USD 180 million, to build geothermal plants at sites it has discovered.\" was followed on 2026-04-16: Zanskar said the round had since been expanded with a further investment from Just Climate.",
+   "url": "https://zanskargeothermal.substack.com/p/zanskar-closes-40m-in-novel-development",
+   "said": "April 16, 2026 ... This announcement follows Zanskar's recent $115 million Series C raise in January 2026, which has since been expanded with an additional investment from Just Climate."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Constellation Energy completed its purchase of Calpine, whose fleet is natural gas and geothermal, from Energy Capital Partners.\" was followed on 2026-11-25: Constellation announced that it had completed the sale to LS Power of the last Calpine plants it was required to sell because of the purchase.",
+   "url": "https://constellationenergy.com/news/2026/11/constellation-completes-divestiture-of-legacy-calpine-pjm-generation-assets-to-ls-power.html",
+   "said": "Constellation Completes Divestiture of Legacy Calpine PJM Generation Assets to LS Power ... NOV. 25, 2026 ... The transaction completes the required divestitures related to Constellation's acquisition of Calpine, which closed in January 2026."
+  }
+ ]
+}

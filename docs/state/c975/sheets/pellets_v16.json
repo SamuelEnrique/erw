@@ -1,0 +1,19 @@
+{
+ "key": "pellets",
+ "niche": "US wood pellet production for export",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2025-03-03: Highland Pellets asked Arkansas to renew the air permit of its Pine Bluff mill. The permit limited output to 685,000 tonnes of pellets a year, on a mix of 80 percent softwood and 20 percent hardwood.",
+   "url": "https://www.adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2341-AOP-R7-SOB.pdf",
+   "said": "Highland Pellets, LLC 5601 Industrial Drive North Pine Bluff, Arkansas ... 3/3/2025 Renewal ... 685,000 MTPY ... based on 80%/20% ... softwood/hardwood mix"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Highland Pellets asked Arkansas to renew the air permit of its Pine Bluff mill. The permit limited output to 685,000 tonnes of pellets a year, on a mix of 80 percent softwood and 20 percent hardwood.\" is done, and nothing later changed it: Arkansas raised the limit in its final permit of 29 October 2026: 900,000 tonnes of pellets in any twelve months.",
+   "url": "https://www.adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2341-AOP-R8.pdf",
+   "said": "shall not exceed a production limit of 900,000 metric tons of pellets at the facility per consecutive 12-month period"
+  }
+ ]
+}

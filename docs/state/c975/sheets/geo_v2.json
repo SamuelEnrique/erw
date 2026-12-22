@@ -1,0 +1,209 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Fervo Energy: what it does in the niche: Develops and runs enhanced geothermal plants, chiefly Cape Station in Utah: it has 36 MW in operation and 466 MW under construction, and has sold 1,054 MW under binding contracts, for approximately USD 11.9 billion of contracted revenue. (as of 2026-11-09)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026071911/exhibit991earningsrelease1.htm",
+   "said": "Fervo now has 1,054 megawatts of capacity under binding power purchase agreements, representing approximately $11.9 billion in contracted revenue ... On September 30, Fervo declared commercial operation for GeoBlock 1 ... This is the first of three 33-megawatt GeoBlocks that make up Cape Station Phase I ... Capacity in operation reached 36 megawatts, up from 3 megawatts at the end of Q2, while capacity under construction now stands at 466 megawatts, encompassing GeoBlocks 2 through 11."
+  },
+  {
+   "id": "c2.role",
+   "claim": "Southern California Edison: what it does in the niche: California utility that signed two contracts with Fervo totaling 320 MW, for power from an expansion that was planned for 2028 when the Energy Information Administration reported it in February 2026. (as of 2026-02-19)",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67204",
+   "said": "The company is planning further expansion in 2028 after signing two power purchase agreements totaling 320 MW with Southern California Edison."
+  },
+  {
+   "id": "c3.round",
+   "claim": "XGS Energy: its latest funding round is new financing (dated by the news page of its investor ClimateIC, climateic.com/news), USD 13 million, 2025-03, from Aligned Climate Capital, ClearSky, ClimateIC and WovenEarth Ventures",
+   "url": "https://www.xgsenergy.com/xgs-energy-secures-additional-13-million-to-accelerate/",
+   "said": "XGS Energy has secured $13 million in new financing from Aligned Climate Capital, ClearSky, ClimateIC, and WovenEarth Ventures to accelerate its next-generation geothermal power projects across the Western U.S."
+  },
+  {
+   "id": "c4.round",
+   "claim": "Controlled Thermal Resources: its latest funding round is strategic investment, more than USD 100 million, 2023, from Stellantis",
+   "url": "https://www.cthermal.com/ctr",
+   "said": "2021 General Motors Strategic Investment and Collaboration Agreement 2022 Strategic Agreement executed with Stellantis 2023 Stellantis invests $100+MM in CTR"
+  },
+  {
+   "id": "c5.role",
+   "claim": "Hephae Energy Technology: what it does in the niche: Builds high-temperature drilling tools for geothermal developers: its measurement-while-drilling system works at up to 210°C, against 175°C for older systems, and it is developing tools for more than 300°C. (as of 2026-07-09)",
+   "url": "https://natlawreview.com/press-releases/hephae-energy-technology-raises-178-million-commercial-deployment-superhot",
+   "said": "The financing will support the commercial deployment of Hephae's Pandora210® Measurement-While-Drilling (MWD) system that can operate at temperatures up to 210°C, exceeding commercial benchmarks of 175°C for legacy MWD systems, and fund R&D into the next generation of drilling technology that can exceed 300°C."
+  },
+  {
+   "id": "c5.owner",
+   "claim": "Hephae Energy Technology: its named investors include Backed by Susquehanna Sustainable Investments, Underground Ventures, Nabors Industries, Centaurus Capital, Elemental Impact, Exa Ventures, Future Ventures and the Grantham Foundation, among others",
+   "url": "https://natlawreview.com/press-releases/hephae-energy-technology-raises-178-million-commercial-deployment-superhot",
+   "said": "The financing round was co-led by Susquehanna Sustainable Investments and Underground Ventures, with participation from alfa8, Baruch Future Ventures, Centaurus Capital LP, Elemental Impact, Exa Ventures, Future Ventures, Grantham Foundation for The Protection of the Environment, New System Ventures, and True North Institute, joining existing investor Nabors Industries."
+  },
+  {
+   "id": "c5.round",
+   "claim": "Hephae Energy Technology: its latest funding round is Series A, USD 17.8 million, 2026-07-09, from Susquehanna Sustainable Investments and Underground Ventures (co-led), Nabors Industries, alfa8, Baruch Future Ventures, Centaurus Capital, Elemental Impact, Exa Ventures, Future Ventures, Grantham Foundation, New System Ventures, True North Institute",
+   "url": "https://natlawreview.com/press-releases/hephae-energy-technology-raises-178-million-commercial-deployment-superhot",
+   "said": "July 9, 2026 ... today announced the successful completion of a $17.8 million Series A financing round ... The financing round was co-led by Susquehanna Sustainable Investments and Underground Ventures, with participation from alfa8, Baruch Future Ventures, Centaurus Capital LP, Elemental Impact, Exa Ventures, Future Ventures, Grantham Foundation for The Protection of the Environment, New System Ventures, and True North Institute, joining existing investor Nabors Industries."
+  },
+  {
+   "id": "c6.round",
+   "claim": "TerraWave Energy: its latest funding round is funding round, USD 22 million, 2026-12-03",
+   "url": "https://www.terrawave.energy/newsroom",
+   "said": "Dec 6, 2026 TerraWave Raises $22 Million to Drill for Deep Geothermal Energy with Lasers ... Dec 3, 2026 By: Sophie Shulman Drilling with a laser to generate electricity for AI: The Israeli startup that raised $22 million (in Hebrew)"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-11-09: Fervo Energy reported an expected total cost of approximately USD 7,000 per kilowatt for the first three 33 MW GeoBlocks of Cape Station, a target of USD 5,500 per kilowatt for the blocks that serve Google, and a long-term target of USD 3,000 per kilowatt.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026071911/exhibit991earningsrelease1.htm",
+   "said": "Expected total cost for GeoBlocks 1 through 3 remains approximately $7,000 per kilowatt. ... This is the first of three 33-megawatt GeoBlocks that make up Cape Station Phase I ... Fervo continues to target an installed cost of $5,500 per kilowatt for Cape Google 400, on the path to its long-term target of $3,000 per kilowatt."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Fervo Energy reported an expected total cost of approximately USD 7,000 per kilowatt for the first three 33 MW GeoBlocks of Cape Station, a target of USD 5,500 per kilowatt for the blocks that serve Google, and a long-term target of USD 3,000 per kilowatt.\" is still open as of 2026-11-09: The two lower figures are targets: GeoBlocks 2 through 11 were still under construction.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026071911/exhibit991earningsrelease1.htm",
+   "said": "capacity under construction now stands at 466 megawatts, encompassing GeoBlocks 2 through 11"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-11-09: Fervo Energy reported 1,054 MW under binding power purchase agreements, representing approximately USD 11.9 billion of contracted revenue, up from 658 MW and approximately USD 7.2 billion at the end of June 2026; the increase of 396 MW and about USD 4.7 billion (computed) came with the signing of the Google contract.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026071911/exhibit991earningsrelease1.htm",
+   "said": "With the signing of the Google agreement, Fervo now has 1,054 megawatts of capacity under binding power purchase agreements, representing approximately $11.9 billion in contracted revenue, compared to 658 megawatts and approximately $7.2 billion at the end of the second quarter of 2026.",
+   "computed": [
+    {
+     "figure": "396",
+     "how": "1054 - 658"
+    },
+    {
+     "figure": "4.7",
+     "how": "11.9 - 7.2"
+    }
+   ]
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Fervo Energy reported 1,054 MW under binding power purchase agreements, representing approximately USD 11.9 billion of contracted revenue, up from 658 MW and approximately USD 7.2 billion at the end of June 2026; the increase of 396 MW and about USD 4.7 billion (computed) came with the signing of the Google contract.\" is still open as of 2026-11-10: The sum assumes full output over the whole term of each contract, and Fervo says it may change with the timing of its projects, with lower production, or with contracts amended or ended.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm",
+   "said": "Backlog is calculated using expected energy output, as defined in each PPA, over the entire term of each PPA and reflects contracted pricing (including any escalators or indexation) and full counterparty performance ... Backlog is an operating metric and may change based on project timing, production variability or curtailment, and potential contract amendments or termination."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-11-10: Fervo Energy said it is renegotiating the delivery timing under certain of its existing power purchase agreements for Phase II of Cape Station, and expects those deliveries in the early 2030s.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm",
+   "said": "Separately, we are currently renegotiating the delivery timing under certain of our existing Cape Station Phase II PPAs, with delivery expected to occur in the early 2030s."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Fervo Energy said it is renegotiating the delivery timing under certain of its existing power purchase agreements for Phase II of Cape Station, and expects those deliveries in the early 2030s.\" is still open as of 2026-11-10: The talks were still under way.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm",
+   "said": "we are currently renegotiating the delivery timing under certain of our existing Cape Station Phase II PPAs"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-11-10: Fervo Energy said it holds approximately 300 MW of interconnection and transmission rights for its next project at Cape Station, not enough for the 396 MW contracted under its Google agreement.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm",
+   "said": "for our next project at Cape Station, we currently have approximately 300 megawatts of interconnection and transmission rights, which is insufficient to support the 396 megawatts of capacity contracted under our Google PPA."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Fervo Energy said it holds approximately 300 MW of interconnection and transmission rights for its next project at Cape Station, not enough for the 396 MW contracted under its Google agreement.\" is still open as of 2026-11-10: The additional capacity was still to be secured; without it, Fervo says it may be unable to deliver the additional contracted megawatts.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm",
+   "said": "If we are unable to secure additional interconnection and transmission capacity or alternative delivery arrangements on a timely basis or at all, our original PPAs would remain in effect; however, we may be unable to deliver the additional megawatts of contracted capacity"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-12-03: The President signed into law the Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347), which reforms federal permitting.",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+   "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the “Bipartisan American Affordability and Jobs Act of 2026,” which reforms the Federal permitting process"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"The President signed into law the Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347), which reforms federal permitting.\" is done, and nothing later changed it: For geothermal power, the act makes federal lease sales yearly instead of every 2 years, sets 30-day steps for deciding a drilling permit, orders a categorical exclusion for observation test projects within 1 year, and creates a Geothermal Ombudsman within 60 days.",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+   "said": "Not later than 1 year after the date of enactment of this section, the Secretary concerned shall develop a categorical exclusion for geothermal observation test projects. ... (a) Annual Leasing. ... by striking ``2 years'' and inserting ``year'' ... Not later than 30 days after the Secretary has provided written notice to an applicant for a geothermal drilling permit that the application for such permit is complete ... Not later than 60 days after the date of enactment of this Act, the Secretary of the Interior shall appoint from within the Bureau an individual to serve as Geothermal Ombudsman."
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-12-07: Ormat Technologies and Oriah Geothermal signed a joint development agreement that gives Ormat exclusive access to evaluate approximately 185,000 acres, with an option on up to 20,000 acres, for up to two next-generation geothermal projects of up to 1 GW in total.",
+   "url": "https://investor.ormat.com/news-events/news/news-details/2026/Ormat-Technologies-Signs-Strategic-Joint-Development-Agreement-with-Oriah-Geothermal-to-Advance-Up-to-1-GW-of-Next-Generation-Geothermal-Power/default.aspx",
+   "said": "Under the agreement, Ormat will have exclusive access to evaluate approximately 185,000 acres of land and geothermal rights held by Oriah and its affiliates, with the option to select up to 20,000 acres of geothermal rights for development. The agreement contemplates the potential development of up to two geothermal power projects with aggregate generating capacity of up to 1 GW"
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Ormat Technologies and Oriah Geothermal signed a joint development agreement that gives Ormat exclusive access to evaluate approximately 185,000 acres, with an option on up to 20,000 acres, for up to two next-generation geothermal projects of up to 1 GW in total.\" is still open as of 2026-12-07: Nothing is built or chosen yet: the projects depend on the evaluation of the resource.",
+   "url": "https://investor.ormat.com/news-events/news/news-details/2026/Ormat-Technologies-Signs-Strategic-Joint-Development-Agreement-with-Oriah-Geothermal-to-Advance-Up-to-1-GW-of-Next-Generation-Geothermal-Power/default.aspx",
+   "said": "subject to successful resource evaluation and project development"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-01: Ormat Technologies signed a 20-year power purchase agreement with Switch, a data center company, for approximately 13 MW from its Salt Wells geothermal plant in Nevada, with deliveries to start in the first quarter of 2030.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000129644526000017/ora-20260930.htm",
+   "said": "In January 2026, we entered into a new 20-year PPA with Switch, Inc., a leading provider of data center infrastructure, pursuant to which Switch will purchase approximately 13MW of carbon-free geothermal capacity from our Salt Wells geothermal power plant located near Fallon, Nevada. Under the agreement, energy deliveries are scheduled to commence in the first quarter of 2030, following the completion of a planned major upgrade to the Salt Wells facility."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"Ormat Technologies signed a 20-year power purchase agreement with Switch, a data center company, for approximately 13 MW from its Salt Wells geothermal plant in Nevada, with deliveries to start in the first quarter of 2030.\" is still open as of 2026-11-05: Deliveries wait for a major upgrade of the plant.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000129644526000017/ora-20260930.htm",
+   "said": "energy deliveries are scheduled to commence in the first quarter of 2030, following the completion of a planned major upgrade to the Salt Wells facility"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-04-13: Zanskar and California Community Power, which represents nine community choice aggregators, announced an agreement under which Zanskar looks for new geothermal fields in California and the aggregators may buy power from them.",
+   "url": "https://zanskargeothermal.substack.com/p/zanskar-and-cc-power-sign-geode-agreement",
+   "said": "April 13, 2026 - Zanskar, the first AI-native geothermal energy company, has signed a Geothermal Exploration, Offtake and Development Engagement (GEODE) Agreement with California Community Power (CC Power). CC Power is a joint powers authority representing nine California CCAs ... CC Power and its CCA members will have the opportunity to support the development of Zanskar’s greenfield geothermal projects and procure power from them."
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"Zanskar and California Community Power, which represents nine community choice aggregators, announced an agreement under which Zanskar looks for new geothermal fields in California and the aggregators may buy power from them.\" is still open as of 2026-04-13: It gives the aggregators an opportunity to buy, not a contract to buy: Zanskar must first find the fields.",
+   "url": "https://zanskargeothermal.substack.com/p/zanskar-and-cc-power-sign-geode-agreement",
+   "said": "Zanskar will use its market-leading prospecting toolkit to locate new utility-scale geothermal resources across California ISO’s balancing authority area, and through the GEODE agreement, CC Power and its CCA members will have the opportunity to support the development"
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-11-30: Ormat Technologies said the Coso geothermal complex in California, which it has agreed to buy, had revenue of USD 60.7 million and EBITDA of USD 14 million in 2025, and that its long-term contracts are priced significantly below current market levels.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000143774926038675/ex_1053597.htm",
+   "said": "The Coso geothermal complex is currently operating below its potential generating capacity and the pricing under the existing long-term PPAs is significantly below current market levels. In 2025, the Coso geothermal complex generated revenue of $60.7 million and EBITDA of $14 million."
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"Ormat Technologies said the Coso geothermal complex in California, which it has agreed to buy, had revenue of USD 60.7 million and EBITDA of USD 14 million in 2025, and that its long-term contracts are priced significantly below current market levels.\" is still open as of 2026-11-30: The contracts run to December 2036, for about 60% of the output, and to December 2041 for the rest.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000143774926038675/ex_1053597.htm",
+   "said": "approximately 60% of the complex’s production sold under power purchase agreements (“PPAs”) with Silicon Valley Clean Energy and Central Coast Community Energy, both expiring in December 2036. The remaining 40% of production is sold under a PPA with the Southern California Public Power Authority, which expires in December 2041."
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-07-09: Hephae Energy Technology completed a USD 17.8 million Series A co-led by Susquehanna Sustainable Investments and Underground Ventures, with Nabors Industries among the other investors, to bring its high-temperature drilling systems to market; its total capital raised is USD 24.7 million.",
+   "url": "https://natlawreview.com/press-releases/hephae-energy-technology-raises-178-million-commercial-deployment-superhot",
+   "said": "today announced the successful completion of a $17.8 million Series A financing round to accelerate the commercial deployment of its advanced drilling systems to expand the frontier of depth, heat, and drilling speed. This new round brings total capital raised to $24.7M. ... The financing round was co-led by Susquehanna Sustainable Investments and Underground Ventures, with participation from alfa8, Baruch Future Ventures, Centaurus Capital LP, Elemental Impact, Exa Ventures, Future Ventures, Grantham Foundation for The Protection of the Environment, New System Ventures, and True North Institute, joining existing investor Nabors Industries."
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"Hephae Energy Technology completed a USD 17.8 million Series A co-led by Susquehanna Sustainable Investments and Underground Ventures, with Nabors Industries among the other investors, to bring its high-temperature drilling systems to market; its total capital raised is USD 24.7 million.\" is done, and nothing later changed it: The round is complete.",
+   "url": "https://natlawreview.com/press-releases/hephae-energy-technology-raises-178-million-commercial-deployment-superhot",
+   "said": "today announced the successful completion of a $17.8 million Series A financing round"
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-10-01: Controlled Thermal Resources and Plum Acquisition Corp. IV announced agreements under which convertible notes expected to total approximately USD 245 million would leave the developer's debt when their merger closes: approximately USD 205 million would convert to equity and approximately USD 40 million into a new share placement.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030482/000121390026105490/ea030732501ex99-1.htm",
+   "said": "The Company’s outstanding convertible notes, expected to total approximately $245 million at closing, are currently held by strategic investors. Based on the recently signed agreements, at closing approximately $205 million is expected to convert to equity and approximately $40 million is expected to convert into the new planned PIPE structure."
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"Controlled Thermal Resources and Plum Acquisition Corp. IV announced agreements under which convertible notes expected to total approximately USD 245 million would leave the developer's debt when their merger closes: approximately USD 205 million would convert to equity and approximately USD 40 million into a new share placement.\" is still open as of 2026-11-27: The merger, on which the conversion depends, had not closed, and its registration statement was still to be filed.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030482/000121390026124399/ea0313729-425_plum4.htm",
+   "said": "Plum IV and CTR intend to file with the SEC a registration statement on Form S-4"
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-08-27: Quaise Energy closed its Series B at USD 180 million, with USD 35 million from Nabors Industries, after a first close in July 2026 led by Prelude Ventures with JERA and Idemitsu Kosan; its total funding is USD 280 million.",
+   "url": "https://www.quaise.com/news/quaise-energy-closes-180-million-series-b-with-35-million-investment-by-nabors-industries",
+   "said": "today announced the final close of its Series B, raising a total of $180 million in equity financing, including a $35 million investment from Nabors Industries (NYSE: NBR) ... The Series B brings Quaise’s total funding to date to $280 million. ... The Series B round's first close, announced in July 2026, was led by Prelude Ventures, with strategic investments from JERA Co., Inc. and Idemitsu Kosan"
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"Quaise Energy closed its Series B at USD 180 million, with USD 35 million from Nabors Industries, after a first close in July 2026 led by Prelude Ventures with JERA and Idemitsu Kosan; its total funding is USD 280 million.\" is done, and nothing later changed it: The company's review of the year counts the round as closed.",
+   "url": "https://www.quaise.com/news/looking-back-on-2026",
+   "said": "we closed a $180M Series B"
+  }
+ ]
+}

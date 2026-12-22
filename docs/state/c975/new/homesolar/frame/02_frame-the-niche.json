@@ -1,0 +1,126 @@
+{
+ "question": "How many US homes add solar in a year, in the country and in its largest states, up to the last year of the homeowner's own credit?",
+ "names": [
+  "residential solar",
+  "rooftop solar for homes",
+  "home solar after 25D",
+  "residential solar without the 25D credit"
+ ],
+ "definition": "Solar panels on US homes, sold for cash or a loan, or owned by a third party under a lease or power purchase agreement, after the homeowner's own credit (Section 25D) ended for spending after 31 December 2025.",
+ "out_of_scope": [
+  "utility-scale solar farms",
+  "commercial, industrial and community solar",
+  "home batteries sold on their own and grid-scale batteries",
+  "solar cell and polysilicon trade beyond the panels sold to homes",
+  "solar outside the United States"
+ ],
+ "parts": [
+  {
+   "name": "Installers",
+   "who": "companies that sell and install systems on homes, national, regional and franchised"
+  },
+  {
+   "name": "Lessors and loan funders",
+   "who": "companies that own systems under leases and power purchase agreements, and lenders that fund homeowners' solar loans"
+  },
+  {
+   "name": "Panels and inverters",
+   "who": "makers of the panels, inverters, microinverters and roof equipment sold to homes"
+  },
+  {
+   "name": "Software and marketplaces",
+   "who": "design, sales, permitting and marketplace software that installers and homeowners use"
+  }
+ ],
+ "series": [
+  {
+   "id": "erw:home_solar_net_metering_annual|home_solar:US|systems_added",
+   "title": "Homes that added solar in the year, net, United States (EIA, net metering)",
+   "measure": "homes that add solar in a year",
+   "what": "US homes with solar panels on net metering added in the year, from what utilities report to EIA on Form EIA-861. The count is the change from the end of the year before, so homes that left net metering are taken off, and a home whose utility does not offer or report net metering is not in it. The credit for homeowners (Section 25D) ended for spending after 31 December 2025: every year drawn is before that end."
+  },
+  {
+   "id": "erw:home_solar_net_metering_annual|home_solar:US-CA|systems_added",
+   "title": "Homes that added solar in the year, net, California (EIA, net metering)",
+   "measure": "homes that add solar in a year",
+   "what": "California homes with solar panels on net metering added in the year, from what utilities report to EIA on Form EIA-861; California is the state that adds the most in every year drawn. The count is the change from the end of the year before, so homes that left net metering are taken off, and a home whose utility does not offer or report net metering is not in it. The credit for homeowners (Section 25D) ended for spending after 31 December 2025: every year drawn is before that end."
+  },
+  {
+   "id": "erw:home_solar_net_metering_annual|home_solar:US-FL|systems_added",
+   "title": "Homes that added solar in the year, net, Florida (EIA, net metering)",
+   "measure": "homes that add solar in a year",
+   "what": "Florida homes with solar panels on net metering added in the year, from what utilities report to EIA on Form EIA-861. The count is the change from the end of the year before, so homes that left net metering are taken off, and a home whose utility does not offer or report net metering is not in it. The credit for homeowners (Section 25D) ended for spending after 31 December 2025: every year drawn is before that end."
+  },
+  {
+   "id": "erw:home_solar_net_metering_annual|home_solar:US|systems",
+   "title": "Homes with solar at the end of the year, United States (EIA, net metering)",
+   "measure": "homes with solar at the end of a year",
+   "what": "US homes with solar panels on net metering at the end of the year, from what utilities report to EIA on Form EIA-861: the installed base that installers, lessors and service companies serve. A home whose utility does not offer or report net metering is not in it."
+  }
+ ],
+ "near": [
+  {
+   "id": "erw:eia_primary_energy_monthly|eia:SOTCBUS|consumption_production",
+   "what": "US solar energy produced and used in the month, all sectors: solar electricity and solar heat together, homes not singled out."
+  },
+  {
+   "id": "erw:eia_seds_state_energy|eia_seds:ESRCD:US|value",
+   "what": "The average price US households pay for electricity, a year, which sets what a home system saves; it ends in 2024."
+  }
+ ],
+ "companies_to_find": [
+  "Sunrun",
+  "SunPower (formerly Complete Solaria)",
+  "Freedom Forever",
+  "Tesla",
+  "Palmetto",
+  "GoodLeap",
+  "Sunnova",
+  "Mosaic",
+  "Posigen",
+  "Enphase",
+  "SolarEdge",
+  "Qcells",
+  "REC",
+  "Maxeon",
+  "Aurora Solar",
+  "OpenSolar",
+  "EnergySage",
+  "Solar Insure",
+  "Trinity Solar",
+  "Momentum Solar",
+  "Sunlight Financial",
+  "LightReach",
+  "Dividend Finance",
+  "Lumio",
+  "Zeo Energy",
+  "Solar Landscape",
+  "Haven Energy",
+  "Lunar Energy",
+  "Span"
+ ],
+ "events_to_find": [
+  "the end of the 25D credit and the IRS guidance on it",
+  "foreign entity rules for leased systems under Section 48E",
+  "the end of 48E for leased solar water heating and small wind, and the start and placed-in-service dates of Section 48E solar",
+  "tariffs and trade cases on imported panels and cells",
+  "California's net billing rulings and the state supreme court case",
+  "state rules and credits that answer the end of 25D",
+  "bankruptcies of installers, lenders and lessors",
+  "mergers and purchases",
+  "financings of leased systems",
+  "attorney general actions on solar sales"
+ ],
+ "where_to_look": [
+  "irs.gov",
+  "treasury.gov",
+  "federalregister.gov",
+  "cpuc.ca.gov",
+  "courts.ca.gov",
+  "usitc.gov",
+  "sec.gov filings",
+  "the claims agents of the bankruptcy cases (Kroll, Epiq, Stretto, Verita)",
+  "company newsrooms and the wires that carry their releases",
+  "state attorneys general"
+ ]
+}

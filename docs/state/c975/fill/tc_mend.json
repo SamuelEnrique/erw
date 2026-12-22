@@ -1,0 +1,130 @@
+{
+ "key": "tc",
+ "niche": "Time to connect new power plants to the grid",
+ "geography": "United States",
+ "by": "mender tc curt",
+ "day": "2026-12-21",
+ "companies": [
+  {
+   "name": "PJM Interconnection, L.L.C.",
+   "not_found": {
+    "round": "PJM is a nonstock company whose members do not buy their interests (its 2025 financial report and its July 2024 court disclosure), so there is no equity round to give, and none of the kinds a private company may give fits it",
+    "role": "not mended here: the store's checked cell stands",
+    "status": "not mended here: the store's checked cell stands",
+    "owner": "not mended here: the store's checked cell stands"
+   }
+  },
+  {
+   "name": "Electric Reliability Council of Texas, Inc. (ERCOT)",
+   "role": {
+    "value": "Grid operator that every new power plant of 1 MW or more must go through to connect to its Texas grid: it does a first screening study of each project and coordinates the later studies, which the transmission companies do",
+    "url": "https://interchange.puc.texas.gov/Documents/55999_204_1574413.PDF",
+    "said": "All newly proposed generation projects 1 MW and larger that connect to the ERCOT System are required to go through the ERCOT generation interconnection process ... ERCOT's Resource Integration Department performs feasibility studies (i.e., security screening studies) for each new generation project as required under 16 TAC § 25.198. The Resource Integration Department also coordinates subsequent studies by TSPs as the interconnection process progresses for each generation project.",
+    "publisher": "ERCOT (its 2025 Operations Report and Plan, filed with the Public Utility Commission of Texas on 14 January 2026)",
+    "as_of": "2026-01-14"
+   },
+   "not_found": {
+    "status": "not mended here: the store's checked cell stands",
+    "owner": "not mended here: the store's checked cell stands",
+    "round": "not mended here: the store's checked cell stands"
+   }
+  },
+  {
+   "name": "California ISO",
+   "not_found": {
+    "role": "the same body as the store's row California Independent System Operator Corporation (CAISO), whose cells are filled and checked: this row is a duplicate",
+    "status": "the same body as the store's row California Independent System Operator Corporation (CAISO), whose cells are filled and checked: this row is a duplicate",
+    "owner": "the same body as the store's row California Independent System Operator Corporation (CAISO), whose cells are filled and checked: this row is a duplicate",
+    "round": "the same body as the store's row California Independent System Operator Corporation (CAISO), whose cells are filled and checked: this row is a duplicate"
+   }
+  },
+  {
+   "name": "Tapestry",
+   "not_found": {
+    "status": "its own site (tapestryenergy.com) says it is 'a group within Google', so it is an in-house group and not a company: none of the statuses fits it",
+    "round": "an in-house group of Google raises no equity of its own; no page says so in those words",
+    "role": "not mended here: the store's checked cell stands",
+    "owner": "not mended here: the store's checked cell stands"
+   }
+  },
+  {
+   "name": "Grid United",
+   "not_found": {
+    "status": "its own site (home, about, releases, FERC filings page), the Department of Energy's release of 17 November 2026, its project sites and its CEO's 2022 testimony to the Public Utility Commission of Texas (Project 53758) do not say it is privately held; the testimony calls only its subsidiary Grid United Texas 'privately funded'",
+    "owner": "the same pages name no owner; the 2022 testimony says only 'a company with Texas-based financial backing'",
+    "round": "no equity round on the same pages or on PR Newswire",
+    "role": "not mended here: the store's checked cell stands"
+   }
+  },
+  {
+   "name": "Avangrid",
+   "role": {
+    "value": "Energy company whose New England Clean Energy Connect is a direct current line from the Quebec-Maine border to Lewiston, Maine; in commercial operation since 16 January 2026, it brings 1,200 MW of hydropower to New England",
+    "url": "https://media.wbur.org/wp/2026/01/AGR-NECEC-Completion.pdf",
+    "said": "1,200 MW of low-cost, baseload power is now connected to New England ... Avangrid, Inc., a leading energy company and member of the Iberdrola Group, announced today that the New England Clean Energy Connect (NECEC) project is complete and energized. ... The project’s commercial operation date is January 16, 2026. ... With the introduction of 1,200 MW of new hydropower ... high voltage direct current (HVDC) transmission line from the Quebec-Maine border to the new Merrill Road converter substation located in Lewiston",
+    "publisher": "Avangrid (its own release of 16 January 2026, the PDF as posted by WBUR)",
+    "as_of": "2026-01-16"
+   },
+   "not_found": {
+    "status": "not mended here: the store's checked cell stands",
+    "owner": "not mended here: the store's checked cell stands",
+    "round": "not mended here: the store's checked cell stands"
+   }
+  },
+  {
+   "name": "GridUnity",
+   "not_found": {
+    "status": "its own site (home, about, careers, resources, releases to October 2026) and its releases on PR Newswire from 2017 to 2026 do not say whether it is privately held",
+    "owner": "the same pages name no owner and no investor",
+    "round": "the same pages give no equity round, only a federal grant, which is not equity",
+    "role": "not mended here: the store's checked cell stands"
+   }
+  },
+  {
+   "name": "GridStrong",
+   "owner": {
+    "value": "Congruent Ventures, Energize Capital and Engie Renewables North America, among others",
+    "url": "https://www.prnewswire.com/news-releases/gridstrong-secures-10m-in-seed-funding-to-automate-grid-compliance-and-reliability-302558254.html",
+    "said": "The $10 million round was led by Congruent Ventures with participation from Energize Capital, along with strategic investments from Engie Renewables North America and other major utilities.",
+    "publisher": "GridStrong (its release on PR Newswire, 17 September 2025)",
+    "as": "investors"
+   },
+   "not_found": {
+    "role": "not mended here: the store's checked cell stands",
+    "status": "not mended here: the store's checked cell stands",
+    "round": "not mended here: the store's checked cell stands"
+   }
+  },
+  {
+   "name": "Splight",
+   "owner": {
+    "value": "Blue Bear Capital and ZOMA Capital",
+    "url": "https://www.prnewswire.com/news-releases/splight-raises-12-4m-to-expand-transmission-capacity-with-machine-learning-amid-surging-demand-from-data-centers-and-utilities-302538185.html",
+    "said": "today announced a $12.4 million SAFE funding round led by Blue Bear Capital, with participation from ZOMA Capital.",
+    "publisher": "Splight (its release on PR Newswire, 26 August 2025)",
+    "as": "investors"
+   },
+   "not_found": {
+    "role": "not mended here: the store's checked cell stands",
+    "status": "not mended here: the store's checked cell stands",
+    "round": "not mended here: the store's checked cell stands"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [],
+ "permission": [
+  {
+   "url": "https://www.avangrid.com/",
+   "why": "robots.txt cannot be read (it timed out on every try): Avangrid's own copy of its release of 16 January 2026"
+  },
+  {
+   "url": "https://www.ercot.com/",
+   "why": "robots.txt cannot be read (no connection on every try)"
+  },
+  {
+   "url": "https://www.maine.gov/mpuc/",
+   "why": "robots.txt cannot be read (HTTP 403)"
+  }
+ ]
+}

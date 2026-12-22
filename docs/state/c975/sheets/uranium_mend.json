@@ -1,0 +1,19 @@
+{
+ "key": "uranium",
+ "niche": "Uranium and enrichment for US reactors",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c3.role",
+   "claim": "LIS Technologies: what it does in the niche: Is developing a laser enrichment process at Oak Ridge, Tennessee. It plans a pilot plant of about 0.5 million SWU a year around 2030 and a larger plant to begin around 2033 at about 3.0 million SWU a year, which it may later expand to about 5.0 million; it has no revenue yet. (as of 2026-12-15)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001973276/000149315226057152/form424b4.htm",
+   "said": "As of the date of this prospectus, we have not generated any revenues. ... serves as our Oak Ridge Test Demonstration Facility for our CRISLA laser enrichment process ... (“Pilot Plant”) toward operational readiness in or around 2030, with a planned annual production capacity of approximately 50 metric tons of LEU and approximately 0.5 million separative work units ... our LEU-3 Facility will commence operations in or around 2033 and be developed in phases. The initial phase is expected to have a planned enrichment capacity of approximately 3.0 million SWU per year. ... we may subsequently expand the LEU-3 Facility to a planned enrichment capacity of approximately 5.0 million SWU per year."
+  },
+  {
+   "id": "c4.role",
+   "claim": "Fluxnium: what it does in the niche: Is developing a new US supply of uranium drawn from seawater with its own adsorbent fibre; money from its seed round of September 2026 is to go to further development, pilot testing and scale-up. (as of 2026-09-21)",
+   "url": "https://www.prnewswire.com/news-releases/fluxnium-secures-7-million-seed-round-to-build-a-new-domestic-supply-of-uranium-302883764.html",
+   "said": "Proceeds will go towards further development, pilot testing and scale-up of Fluxnium's technology platform. ... Fluxnium addresses this challenge through its proprietary high-surface-area fiber, recently developed with a leading U.S. national laboratory, that passively adsorbs uranium as seawater moves past it. ... Fluxnium is developing a new domestic and sustainable supply of uranium"
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "by": "mender events",
+ "day": "2026-12-21",
+ "companies": [
+  {
+   "name": "ThinkLabs AI",
+   "round": {
+    "date": "2026",
+    "kind": "Series A",
+    "amount": "USD 28 million",
+    "investors": "",
+    "url": "https://www.prnewswire.com/news-releases/thinklabs-ai-expands-leadership-bench-to-meet-ais-speed-to-power-challenge-302933946.html",
+    "said": "Nov. 10, 2026 ... These appointments follow a period of strong momentum for ThinkLabs, including the recent addition of Dragos co-founder and CEO Robert M. Lee to its board of directors, and a $28 million Series A funding round earlier this year.",
+    "publisher": "ThinkLabs AI (PR Newswire)"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Tapestry",
+   "owner": {
+    "value": "Google, of which it is a group",
+    "as": "owner",
+    "url": "https://www.tapestryenergy.com/en",
+    "said": "Tapestry is a group within Google applying AI to the electric grid.",
+    "publisher": "Tapestry"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "It is a group inside Google, not a company of its own, on its own site; no page read calls it a subsidiary.",
+    "round": "A group inside Google: no page read gives a round, and none is expected."
+   }
+  },
+  {
+   "name": "GE Vernova",
+   "role": {
+    "value": "Makes PSLF, software for power flow and transient stability studies of transmission systems, built for transmission planners, ISOs and utilities.",
+    "as_of": "2026-12-21",
+    "url": "https://www.gevernova.com/consulting/pslf",
+    "said": "GE Vernova's PSLF software delivers power flow and transient stability for systems up to 125,000 buses, built for transmission planners, ISOs, and utilities. ... Simulate transmission systems up to 150,000 buses with the scale and detail required for power flow studies.",
+    "publisher": "GE Vernova"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "GridUnity",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "Its own site and releases to October 2026 do not say how it is held; the SEC has no filer of that name.",
+    "owner": "Its own site and releases to October 2026 name no owner or investor.",
+    "round": "The money it reports is a federal award of October 2024, not equity; the SEC has no Form D under its name."
+   }
+  },
+  {
+   "name": "PowerWorld Corporation",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "powerworld.com (home, company, history, contact) and the University of Illinois Research Park's page do not say how it is held; the SEC has no filer of that name.",
+    "owner": "They name the founders of 1996, not today's owners.",
+    "round": "No primary page read gives a round."
+   }
+  },
+  {
+   "name": "Cleanview",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "cleanview.co names its founder, Michael Thomas, and calls the team bootstrapped; it does not say who owns it.",
+    "round": "Its page calls it bootstrapped and names no round."
+   }
+  },
+  {
+   "name": "GridTracker",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "interconnection.fyi and Berkeley Lab's page do not say how it is held; gridtracker.com cannot be read (its server answers 522); the SEC has no filer of that name.",
+    "owner": "No primary page read names its owner.",
+    "round": "No primary page read gives a round."
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-04-16",
+   "what": "FERC refused to let PJM return the readiness deposits of Murphy Solar and Bells Solar, two affiliates of SunEnergy1, which had asked for a waiver of the rule that keeps them.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "FERC; SunEnergy1; Murphy Solar; Bells Solar; PJM Interconnection",
+   "law": false,
+   "rank": 1,
+   "state": {
+    "is": "still open",
+    "date": "2026-06-02",
+    "what": "SunEnergy1 asked FERC for a rehearing on 14 May 2026, and PJM asked FERC to deny it on 2 June 2026; no order on the request was found.",
+    "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20260602-er26-1020-000.pdf",
+    "said": "the request for rehearing filed by SunEnergy1, LLC (“SunEnergy1”) and SE1 Devco, LLC ... on behalf of their affiliates Murphy Solar, LLC (“Murphy”) and Bells Solar, LLC ... Docket No. ER26-1020-001 (May 14, 2026) ... PJM requests that the Commission accept this answer and deny the Request for Rehearing ... June 2, 2026",
+    "publisher": "PJM Interconnection (its answer filed at FERC)"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.gridtracker.com/",
+   "why": "its robots file answers 522"
+  },
+  {
+   "url": "https://www.globenewswire.com/news-release/2026/03/31/3265239/",
+   "why": "its robots file answers 403: ThinkLabs AI's release on its Series A"
+  }
+ ]
+}

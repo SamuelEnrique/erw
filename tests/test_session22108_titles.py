@@ -51,6 +51,8 @@ WRITTEN = {
     ("eia_wood_pellets_monthly", "eia_wood_pellets:export:US", "export_price"): ("price of US wood pellet exports", "(EIA)"),
     ("eia_wood_pellets_monthly", "eia_wood_pellets:sales:US-TOTAL", "domestic_price"): ("price of wood pellets sold in the US", "(EIA)"),
     ("eia_wood_pellets_monthly", "eia_wood_pellets:capacity:US-TOTAL", "facilities"): ("wood pellet facilities", "(EIA)"),
+    ("eia_uranium_supply_annual", "eia_uranium_supply:us", "enrichment_from_russia"): ("enrichment services from Russia", "(EIA)"),
+    ("eia_uranium_supply_annual", "eia_uranium_supply:us", "us_production"): ("produced in the United States", "(EIA)"),
     ("eia_uranium_marketing_annual", "eia_uranium:us", "purchased_foreign_origin"): ("foreign-origin uranium bought", "(EIA)"),
     ("eia_uranium_marketing_annual", "eia_uranium:us", "price_purchased_total"): ("weighted-average price of the uranium", "(EIA)"),
     ("eia_uranium_marketing_annual", "eia_uranium:us", "enrichment_foreign_origin"): ("foreign-origin enrichment services bought", "(EIA)"),
@@ -94,7 +96,12 @@ class WrittenTitles(unittest.TestCase):
                        rule["variable"].pattern if hasattr(rule["variable"], "pattern") else rule["variable"])
                 self.assertIn(key, SR.TITLE_WORDS, (entry["key"], key))
                 seen += 1
-        self.assertEqual(seen, 12)      # the twelve above, the two EV charging series titled before (chain 905), and
+        # and the pellets sold for export and the utility pellets made, built in chain 975 (session 31002): 12 and 2
+        # and what the US makes and Russia sells it, for uranium (session 31013): 2
+        # and the weekly price of the D3 credit (session 31019): 1
+        # and the customs record of the pellets sent to the United Kingdom, beside the whole (session 31014): 1
+        # and the geothermal units started in each year (session 31022): 1
+        self.assertEqual(seen, 19)      # the twelve above, the two EV charging series titled before (chain 905), and
         #                                 geothermal's yearly capacity, drawn when the monthly one stands level (chain 930, C12);
         #                                 less the count of all charging locations, now near, not drawn (chain 930, C13), and
         #                                 less the pellet plants and the price at home, now near (chain 930, C38)
@@ -120,8 +127,8 @@ class SentencesWrittenInCode(unittest.TestCase):
     def test_a_unit_written_as_a_code_is_written_in_words(self):
         share = {"title": "share of CAISO's wind and solar output curtailed in the month", "unit": "pct", "freq": "P1M",
                  "points": [["2025-10-01", 4.018], ["2026-10-01", 2.7344]]}
-        self.assertEqual(R.series_sentence(share), "Share of CAISO's wind and solar output curtailed in the month: 2.734 percent in "
-                                                   "October 2026, against 4.018 in October 2025.")
+        self.assertEqual(R.series_sentence(share), "Share of CAISO's wind and solar output curtailed in the month: 2.7 percent in "
+                                                   "October 2026, against 4.0 in October 2025.")      # chain 975: a percent to one decimal
         price = {"title": "price of US wood pellet exports in the month (EIA)", "unit": "USD/short_ton", "freq": "P1M",
                  "points": [["2025-05-01", 203.4], ["2026-05-01", 205.7]]}
         self.assertEqual(R.series_sentence(price), "Price of US wood pellet exports in the month (EIA): 206 USD/short ton in May 2026, "

@@ -1,0 +1,70 @@
+{
+ "key": "tc",
+ "niche": "Time to connect new power plants to the grid",
+ "geography": "United States",
+ "by": "filler, the cells the second reader of tc_v5 marked wrong",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "GridCARE",
+   "role": {
+    "value": "Makes software that finds unused capacity on the power grid for new data centers built for artificial intelligence (AI). It models a grid under many conditions, such as congestion, outages and weather, to show capacity that the usual process for connecting does not. GridCARE says this cuts the time to connect from years to months for data centers, utilities and energy providers. Its projects cover more than a dozen markets",
+    "as_of": "2026-05",
+    "url": "https://fev.vc/?p=4658",
+    "publisher": "Future Energy Ventures (an investor in the round, carrying the company's release)",
+    "said": "the company’s physics-based Al platform for data center energy activation and operations. GridCare Energize ™ evaluates quadrillions of grid conditions in real time, modeling congestion, outages, weather, and demand variability simultaneously to identify capacity that traditional interconnection processes cannot see. The platform compresses interconnection timelines from years to months, enabling Al factories, utilities, and energy providers to bring gigawatts of new power online ... GridCARE is now engaged in Al factory power acceleration projects spanning more than a dozen markets"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "GridUnity, whose software manages requests to connect to the grid, announced an industry a",
+   "date": "2026-10-13",
+   "what": "GridUnity, whose software manages requests to connect to the grid, announced an industry award, and said that most U.S. regional grid operators use its platform and that it is being deployed to more than 70 transmission owners and utilities.",
+   "kind": "other",
+   "parties": "GridUnity",
+   "law": false,
+   "rank": 3,
+   "state": {
+    "is": "still open",
+    "date": "2026-10-13",
+    "what": "GridUnity said the same day that it is investing an additional USD 100 million to develop its platform faster, supported by a matching grant of USD 45 million from the U.S. Department of Energy.",
+    "url": "https://www.gridunity.com/resources/gridunity-is-named-clean-energy-company-of-the-year-by-the-alliance-for-climate-transition",
+    "publisher": "GridUnity",
+    "said": "October 13, 2026 ... GridUnity is investing an additional $100 million to accelerate development of the platform, supported by a $45 million matching grant from the U.S. Department of Energy."
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06",
+   "what": "Lawrence Berkeley National Laboratory (Berkeley Lab) said that several factors may have contributed to two falls: less capacity waiting to connect to the grid in 2025, and fewer new requests a year than in 2023. One is that some grids stopped or limited new requests: ISO New England and the New York Independent System Operator (ISO) accepted none in 2025, the California ISO accepted none in 2024 or 2025, and the Midcontinent ISO had a cap on its queue in 2025. Others are higher deposits, stricter rules for entering a queue, and the high cost of grid upgrades.",
+   "kind": "record or published count",
+   "parties": "Lawrence Berkeley National Laboratory; California ISO; ISO New England; New York ISO; Midcontinent Independent System Operator",
+   "law": false,
+   "rank": 1,
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+   "title": "Queued Up: 2026 Edition, the slides",
+   "said": "June 2026 ... Several factors may have contributed to the reduction in cumulative active queue capacity in 2025 (and reduction in annual requests relative to 2023) ... Request Pauses ... Queue Caps ... Higher at-risk deposits and withdrawal ... penalties; stricter readiness criteria to enter ... MISO: Cap on total queue capacity ... in effect in 2025 ... ISO-NE: No new requests ... resulted in high interconnection upgrade costs ... accepted in 2025 as they transition ... deter developers from submitting new requests ... NYISO: No new requests accepted ... in 2025 as they complete first ... CAISO did not accept any new ... requests in ... 2024 or 2025",
+   "publisher": "Lawrence Berkeley National Laboratory",
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "The report gives the dates on which three of these grids were to take requests again: 31 July 2026 for the New York ISO and October 2026 for the California ISO and ISO New England.",
+    "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+    "said": "Cluster 16 opens in October 2026. ... ISO-NE Focus on Order 2023 compliance; moving to cluster study process. First cluster opens October 2026. ... NYISO Focus on Order 2023 compliance; moving to cluster study process. Cluster application window opens July 31, 2026.",
+    "publisher": "Lawrence Berkeley National Laboratory"
+   }
+  }
+ ],
+ "not_found": [
+  "Why GridUnity's federal grant is USD 45 million in its release of 13 October 2026 and USD 49.5 million in its release of 18 October 2024: neither page says."
+ ],
+ "press_only": [],
+ "permission": []
+}

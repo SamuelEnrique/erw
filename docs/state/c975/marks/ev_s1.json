@@ -1,0 +1,22 @@
+{
+ "by": "second reader, ev s1",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.status": {
+   "mark": "wrong",
+   "why": "The page is GV's list of 'active and past investments' with the name Gravity; it does not say that Gravity is privately held today."
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "wrong",
+   "why": "The page is Vision Ridge's list of investments, where TeraWatt is not marked exited; it does not say that the company is privately held or who owns it."
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

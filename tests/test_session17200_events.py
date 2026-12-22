@@ -680,7 +680,8 @@ class TrySeven(unittest.TestCase):
 
     def test_an_untitled_action_is_not_repeated_under_policy(self):
         src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
-        self.assertIn('"title": named, "why": ""', src)
+        # chain 975: a titled act says under Policy where it stands now, the year's list what happened
+        self.assertIn('"title": named, "why": stands', src)
         self.assertIn("has no document's name on its page; it stays in the year's list only", src)
 
     def test_the_stage_lines_are_cut_by_weight_after_the_checks(self):

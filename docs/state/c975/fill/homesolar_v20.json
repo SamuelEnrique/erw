@@ -1,0 +1,136 @@
+{
+ "key": "homesolar",
+ "niche": "Home solar after the federal tax credit",
+ "geography": "United States",
+ "by": "session 31008, in the second reader's words",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "The solar trade group said home installers face high interes",
+   "date": "2026-12-08",
+   "what": "The solar trade group said home installers face high interest rates and a shortage of cash, because some financiers struggle to get bridge loans, which has delayed payments. The report is that of the Solar Energy Industries Association (SEIA) and Wood Mackenzie.",
+   "kind": "record or published count",
+   "parties": "Solar Energy Industries Association; Wood Mackenzie",
+   "law": false,
+   "rank": 1,
+   "url": "https://seia.org/research-resources/solar-market-insight-report-q4-2026/",
+   "title": "Solar Market Insight Report Q4 2026",
+   "said": "Installers are navigating a difficult year, characterized by high interest rates and cash flow pressure as some financiers struggle with bridge-loan funding, which has led to delayed payments, along with lower customer urgency after the expiration of the 25D tax credit.",
+   "publisher": "Solar Energy Industries Association and Wood Mackenzie",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-08",
+    "what": "SEIA and Wood Mackenzie expect the fourth quarter of 2026 to be the lowest point, at 843 MW dc, before the market grows again in 2027.",
+    "url": "https://seia.org/research-resources/solar-market-insight-report-q4-2026/",
+    "said": "The fourth quarter of 2026 will mark the bottom for residential solar before it resets to growth in 2027 ... We expect 843 MWdc of capacity additions in Q4 2026",
+    "publisher": "Solar Energy Industries Association and Wood Mackenzie"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-24",
+   "what": "The Energy Information Administration asks a sample of utilities each month how much solar their customers have. It then estimates the capacity of those that did not answer and turns dc figures into ac by a factor of 0.8256. Its total covers systems smaller than 1 megawatt.",
+   "kind": "record or published count",
+   "parties": "Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/electricity/data/eia861m/",
+   "title": "Form EIA-861M detailed data",
+   "said": "Monthly Release Date: November 24, 2026 for September 2026 data ... collects data from distribution utilities and power marketers of electricity from a statistically chosen sample of electric utilities in the United States. ... We make a state-level adjustment for capacity of non-respondents of PV systems and to convert state total capacity to AC units for those respondents who report data in DC units. We use 0.8256 as a conversion factor to change DC to AC. ... The data contain capacity (in AC) and estimated generation from PV solar systems less than 1 megawatt in size. ... Data are created from net-metering and non-net-metering distributed PV data using formulas and adjustments",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-10",
+    "url": "https://seia.org/research-resources/solar-market-insight-report-q3-2026/",
+    "publisher": "Solar Energy Industries Association and Wood Mackenzie",
+    "what": "The Solar Energy Industries Association (SEIA) and Wood Mackenzie count in dc. They read the fall of 12 percent in the second quarter of 2026 from interconnection data, the records of systems joined to the grid, and laid it to households that no longer earn the credit.",
+    "said": "September 10, 2026 ... 995 MWdc installed in Q2 2026, down 12% from Q2 2025 ... Interconnection data now reflects the impact of the Section 25D tax credit elimination for customer-owned systems. Demand pull-forward had sustained a relatively strong Q1 but Q2 reflected a contraction in the customer-owned segment."
+   }
+  },
+  {
+   "gap": "Berkeley Lab found that the share of new home systems owned ",
+   "date": "2026-08",
+   "what": "Berkeley Lab found that the share of new home systems owned by a company, under a lease or a power purchase agreement, rose slightly in 2025 after a sharp rise in 2024. Households with lower incomes were more likely to choose one. The share of new home systems sold with a battery rose from 25 percent in 2024 to 37 percent in 2025. The data cover 93 percent of the US market for solar on homes and businesses in 2025. These years fall before the homeowners' credit ended.",
+   "kind": "record or published count",
+   "parties": "Lawrence Berkeley National Laboratory",
+   "law": false,
+   "rank": 1,
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-08/distributed_solar_storage-2026_data_update_final.pdf",
+   "title": "U.S. Distributed Solar and Storage, 2026 Data Update",
+   "said": "U.S. Distributed Solar and Storage 2026 Data Update August 2026 ... including 450,000 systems installed in 2025 covering 93% of the total U.S. market ... Residential attachment rates rose throughout the U.S. from 25% of installs in 2024 to 37% in 2025 ... Residential TPO shares rose slightly from 2024 to 2025, following the sharp rise in 2024 ... Lower income solar adopters were more likely than higher-income adopters to use TPO, while loans and cash-purchase were more common among higher income adopters",
+   "publisher": "Lawrence Berkeley National Laboratory",
+   "state": {
+    "is": "final",
+    "date": "2026-08",
+    "what": "Before that rise, companies owned 27 percent of the new home systems of 2023 in the Lab's sample, against about 60 percent at the height of leasing in 2012.",
+    "url": "https://eta-publications.lbl.gov/sites/default/files/2024-08/tracking_the_sun_2024_report.pdf",
+    "said": "Third-party ownership (TPO) in the residential sample remains well below its historical high of ~60% in 2012 - Slight uptick in 2023 to 27%, as interest rates on solar loans rose",
+    "publisher": "Lawrence Berkeley National Laboratory"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-01-29",
+   "what": "Terra Energy, which offers home solar by subscription, closed a series of fundings with a green loan from the lender Breakwall Capital, to take the offer to more US markets.",
+   "kind": "private round or project finance",
+   "parties": "Terra Energy; Breakwall Capital",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.breakwallcap.com/news/",
+   "title": "Breakwall Capital, news",
+   "said": "01/29/26 Terra Energy Closes Series of Fundings With Green Loan Financing from Breakwall Capital to Expand Its Residential Solar Subscription Offering to Key US Markets",
+   "publisher": "Breakwall Capital",
+   "state": {
+    "is": "final",
+    "date": "2026-01-29",
+    "what": "Terra Energy, which offers home solar by subscription, closed a series of fundings with a green loan from the lender Breakwall Capital, to take the offer to more US markets.",
+    "url": "https://www.breakwallcap.com/news/",
+    "said": "01/29/26 Terra Energy Closes Series of Fundings With Green Loan Financing from Breakwall Capital to Expand Its Residential Solar Subscription Offering to Key US Markets",
+    "publisher": "Breakwall Capital"
+   }
+  }
+ ],
+ "not_found": [],
+ "press_only": [
+  {
+   "what": "SolSource Solutions closed USD 300 million of tax credit and warehouse financing for Propel, 1 October 2026; active in 13 states",
+   "url": "https://dealroom.co/news/158299-solsource-lands-300m-in-debt-to-fuel-seven-state-solar-push/"
+  },
+  {
+   "what": "Terra Energy's green loan from Breakwall Capital was USD 35 million and closed USD 105 million in all, with equity from ARC PE and Azora Capital and credit from Banesco and First Horizon, 29 January 2026",
+   "url": "https://www.nacleanenergy.com/solar/terra-energy-closes-series-of-fundings-with-green-loan-financing-from-breakwall-capital-to-expand-its-residential-solar-subscription-offering-to-key-us-markets"
+  },
+  {
+   "what": "Brookfield's third commitment to PosiGen, USD 200 million in December 2024, for USD 600 million in all since 2023; it is later than the round written in this fill",
+   "url": "https://www.canarymedia.com/articles/solar/posigen-wins-another-200m-for-lower-income-rooftop-solar"
+  },
+  {
+   "what": "TIP Solar ABS 2026-1 raised USD 179.7 million on 7,812 leases and power agreements that GoodLeap originated, February 2026",
+   "url": "https://asreport.americanbanker.com/news/tip-solar-raises-179-7-million-in-abs-from-residential-solar-ppa-leases"
+  },
+  {
+   "what": "California's SB 913 and SB 905 together allow virtual power plants across the state, reported 1 October 2026",
+   "url": "https://www.solarpowerworldonline.com/2026/10/california-governor-signs-bills-approving-virtual-power-plants/"
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.businesswire.com/news/home/20260129715955/en/",
+   "why": "Terra Energy's own release of 29 January 2026; businesswire.com refuses automated reading"
+  },
+  {
+   "url": "https://www.globenewswire.com/",
+   "why": "SolSource's own release of 1 October 2026; globenewswire.com refuses automated reading"
+  },
+  {
+   "url": "https://www.businesswire.com/",
+   "why": "PosiGen's own release of 19 December 2024 on Brookfield's third commitment"
+  },
+  {
+   "url": "https://leginfo.legislature.ca.gov/",
+   "why": "the chaptered text of SB 913 and SB 905"
+  }
+ ]
+}

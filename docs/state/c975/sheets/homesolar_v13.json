@@ -1,0 +1,181 @@
+{
+ "key": "homesolar",
+ "niche": "Home solar after the federal tax credit",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Base Power: what it does in the niche: A home energy company in Texas and Illinois that puts batteries on homes, with or without solar, and sells them electricity; more than 40,000 homes use it (as of 2026-12-22)",
+   "url": "https://www.basepowercompany.com/",
+   "said": "Base Power is a home energy company serving Texas and Illinois that pairs a home battery with retail electricity service. ... Solar is not required, and it also works with existing solar. ... Trusted by 40,000+ homeowners across Texas and Illinois"
+  },
+  {
+   "id": "c1.status",
+   "claim": "Base Power: is Private, today",
+   "url": "https://www.lsvp.com/companies/base-power.md",
+   "said": "# Base Power ... **Status:** Private"
+  },
+  {
+   "id": "c1.owner",
+   "claim": "Base Power: its named investors include Ribbit Capital, Addition, Valor Equity Partners and JPMorganChase's Strategic Investment Group (leads of the Series D), with Andreessen Horowitz, Altimeter, D1, Sands, Coatue, Energy Impact Partners, Thrive, Lightspeed and CapitalG among others",
+   "url": "https://jobs.a16z.com/company/base-power",
+   "said": "3 Aug 2026 Series D Raised $1B Valuation $13B post-money Led by Ribbit, Addition, Valor, and JPMorganChase's Strategic Investment Group; a16z participated. Other investors included Altimeter, D1, Sands, Coatue, Layer Global, Energy Impact Partners, Thrive, Lightspeed, Trust Ventures, and CapitalG."
+  },
+  {
+   "id": "c1.round",
+   "claim": "Base Power: its latest funding round is Series D, USD 1 billion at a valuation of USD 13 billion after the money, 2026-08-03, from led by Ribbit Capital, Addition, Valor Equity Partners and JPMorganChase's Strategic Investment Group",
+   "url": "https://jobs.a16z.com/company/base-power",
+   "said": "3 Aug 2026 Series D Raised $1B Valuation $13B post-money Led by Ribbit, Addition, Valor, and JPMorganChase's Strategic Investment Group; a16z participated. Other investors included Altimeter, D1, Sands, Coatue, Layer Global, Energy Impact Partners, Thrive, Lightspeed, Trust Ventures, and CapitalG."
+  },
+  {
+   "id": "c2.role",
+   "claim": "Suniva: what it does in the niche: Makes solar cells at Norcross, Georgia, in a plant it restarted in November 2024 and rates at 971 MW a year, of which about 760 MW can be reached; it plans a second plant of about 4.5 GW a year in South Carolina, and has agreed to merge with the home solar installer SUNation Energy (as of 2026-12-17)",
+   "url": "https://www.sec.gov/Archives/edgar/data/22701/000114036126048492/ny20075765x5_s4.htm",
+   "said": "Suniva manufactures monocrystalline PERC solar cells at its Norcross, Georgia facility, which it restarted in November 2024 (nameplate capacity of approximately 971 MW per year and maximum rated effective capacity of approximately 760 MW per year), and has entered into a long-term lease for a second facility in Laurens County, South Carolina, which Suniva intends to develop into approximately 4.5 GW"
+  },
+  {
+   "id": "c2.status",
+   "claim": "Suniva: is Private, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/22701/000114036126048492/ny20075765x5_s4.htm",
+   "said": "Suniva is a private company, and its shares of common stock and preferred stock are not publicly traded."
+  },
+  {
+   "id": "c2.owner",
+   "claim": "Suniva: is owned by Lion Point Capital, LP and its affiliates, which hold a majority of the common stock and about 90% of the preferred stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/22701/000114036126048492/ny20075765x5_s4.htm",
+   "said": "which, together with its affiliates, holds a majority of Suniva's outstanding common stock and approximately 90% of its outstanding preferred stock"
+  },
+  {
+   "id": "c3.role",
+   "claim": "PosiGen: what it does in the niche: Home solar company in a restructuring: in February 2026 it was to hand the service and billing of its active systems to Renewbrook and SunStrong (as of 2026-02-16)",
+   "url": "https://www.posigen.com",
+   "said": "We are currently undergoing a business restructuring and transitioning customer support services to third party providers. During the week of February 16th, 2026, servicing, monitoring, and billing for active systems will be transitioning to a new service provider. For active accounts, your account will transition to either Renewbrook (serviced by Omnidian) or Sunstrong."
+  },
+  {
+   "id": "c4.role",
+   "claim": "Attyx: what it does in the niche: Sells home solar across the United States; formerly SUNco. New York's attorney general puts its sales in that state at nearly USD 275 million and sued it in March 2026 (as of 2026-03-17)",
+   "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-sues-home-solar-power-company-and-lenders-cheating-new",
+   "said": "today sued Attyx, formerly known as SUNco ... generated nearly $275 million for Attyx in New York alone. ... Attyx is a major home improvement company with operations across the United States."
+  },
+  {
+   "id": "c4.status",
+   "claim": "Attyx: is Private, today",
+   "url": "https://ag.ny.gov/sites/default/files/court-filings/new-york-v-attyx-llc-complaint-2026.pdf",
+   "said": "Defendant Attyx, LLC is a domestic limited liability company formed on August 1, 2019 ... Grant Young is a co-founder, co-owner"
+  },
+  {
+   "id": "c4.owner",
+   "claim": "Attyx: is owned by Grant Young and Benson Payne, its co-founders and co-chief executives",
+   "url": "https://ag.ny.gov/sites/default/files/court-filings/new-york-v-attyx-llc-complaint-2026.pdf",
+   "said": "Grant Young is a co-founder, co-owner ... Benson Payne is a co-founder, co-owner"
+  },
+  {
+   "id": "c5.role",
+   "claim": "Haven Energy: what it does in the niche: Leases batteries and solar to homes, on its own, through local installers and with utilities and community power agencies; in December 2025 it had installed more than 10 MW and had over 50 MW in development for 2026 (as of 2025-12-09)",
+   "url": "https://havenenergy.com/blog/raising-new-funds-to-speed-distributed-power",
+   "said": "expand our leasing model and Channel Partner Program for local installers ... we're partnering directly with utilities and community choice aggregators (CCAs) to deploy home solar and battery systems to their customers. ... installed more than 10 MW of distributed capacity, have over 50 MW in development for 2026"
+  },
+  {
+   "id": "c5.status",
+   "claim": "Haven Energy: is Private, today",
+   "url": "https://havenenergy.com/about",
+   "said": "Haven Energy is a well-funded, venture-backed climate technology company"
+  },
+  {
+   "id": "c5.owner",
+   "claim": "Haven Energy: its named investors include Giant Ventures (lead), California Infrastructure Bank, Carnrite Ventures, Chaac Ventures, Comcast Ventures and Lerer Hippeau",
+   "url": "https://havenenergy.com/blog/raising-new-funds-to-speed-distributed-power",
+   "said": "The raise includes equity led by Giant Ventures and a debt facility from Turtle Hill, with additional equity participation from California Infrastructure Bank, Carnrite Ventures, Chaac Ventures, Comcast Ventures, and Lerer Hippeau."
+  },
+  {
+   "id": "c5.round",
+   "claim": "Haven Energy: its latest funding round is Equity and a debt facility together, series not named, USD 40 million, equity and debt together, 2025-12-09, from equity led by Giant Ventures; debt from Turtle Hill",
+   "url": "https://havenenergy.com/blog/raising-new-funds-to-speed-distributed-power",
+   "said": "Haven has raised $40 million in new funding ... The raise includes equity led by Giant Ventures and a debt facility from Turtle Hill, with additional equity participation from California Infrastructure Bank, Carnrite Ventures, Chaac Ventures, Comcast Ventures, and Lerer Hippeau."
+  },
+  {
+   "id": "c6.role",
+   "claim": "Sunrun: what it does in the niche: Puts solar and batteries on homes with no upfront cost, for a subscription, and has 1,057,695 subscribers; in the third quarter of 2026 its installations fell 15 percent on the year to 204 MW of solar while those of its own direct business rose 9 percent, and 75 percent of its new customers took a battery (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070143/exhibit991q326.htm",
+   "said": "Sunrun has returned its direct business to growth, with installations increasing 9% year-over-year. ... As of September 30, 2026, Sunrun had 1,057,695 Subscribers. ... Solar Capacity Installed was 204 megawatts in the third quarter of 2026, a 15% decrease from the third quarter of 2025. ... Storage Attachment Rate was 75% in the third quarter of 2026 ... no-upfront-cost subscription model"
+  },
+  {
+   "id": "c6.status",
+   "claim": "Sunrun: is Public, listed as Nasdaq: RUN, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070143/exhibit991q326.htm",
+   "said": "Sunrun (Nasdaq: RUN), America's largest provider of home battery storage, solar, and home-to-grid power plants"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-08-03: Base Power, which puts batteries on homes and sells them electricity, raised USD 1 billion in a Series D at a valuation of USD 13 billion after the money. Ribbit, Addition, Valor and JPMorganChase's Strategic Investment Group led it.",
+   "url": "https://jobs.a16z.com/company/base-power",
+   "said": "3 Aug 2026 Series D Raised $1B Valuation $13B post-money Led by Ribbit, Addition, Valor, and JPMorganChase's Strategic Investment Group; a16z participated. Other investors included Altimeter, D1, Sands, Coatue, Layer Global, Energy Impact Partners, Thrive, Lightspeed, Trust Ventures, and CapitalG."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Base Power, which puts batteries on homes and sells them electricity, raised USD 1 billion in a Series D at a valuation of USD 13 billion after the money. Ribbit, Addition, Valor and JPMorganChase's Strategic Investment Group led it.\" is done, and nothing later changed it: The round followed a Series C of USD 1 billion in October 2025, which Addition led.",
+   "url": "https://jobs.a16z.com/company/base-power",
+   "said": "8 Oct 2025 Series C Raised $1B ... Led by Addition, with a16z participating."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-11-04: Sunrun added 22,957 subscribers in the third quarter of 2026, 24 percent fewer than a year before, and installed 204 MW of solar, 15 percent less. Its own direct business grew: installations there rose 9 percent on the year, and 75 percent of its new customers took a battery, the highest share yet. Its cost of project capital went from 7.3 percent a year before to 6.3 percent in the first quarter of 2026 and 8.4 percent in the third. The net value it put on each new subscriber fell 28 percent to USD 9,462, while the part of that value it gets at the start, after its costs, rose from USD 3,522 to USD 3,718.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070143/exhibit991q326.htm",
+   "said": "Sunrun has returned its direct business to growth, with installations increasing 9% year-over-year. ... We hit a 75% attachment rate of storage assets, the highest in our history. ... Subscriber Additions were 22,957, a 24% decrease compared to the third quarter of 2025. ... Solar Capacity Installed was 204 megawatts in the third quarter of 2026, a 15% decrease ... Net Subscriber Value was $9,462 in the third quarter of 2026, a 28% decrease ... Discount rate (observed project-level capital costs) 7.3 % 7.1 % 6.3 % 7.3 % 8.4 % ... Upfront Net Subscriber Value $3,522 $2,692 $5,136 $2,016 $3,718"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Sunrun added 22,957 subscribers in the third quarter of 2026, 24 percent fewer than a year before, and installed 204 MW of solar, 15 percent less. Its own direct business grew: installations there rose 9 percent on the year, and 75 percent of its new customers took a battery, the highest share yet. Its cost of project capital went from 7.3 percent a year before to 6.3 percent in the first quarter of 2026 and 8.4 percent in the third. The net value it put on each new subscriber fell 28 percent to USD 9,462, while the part of that value it gets at the start, after its costs, rose from USD 3,522 to USD 3,718.\" is still open as of 2026-11-04: Sunrun expects to generate about USD 200 million of cash in the whole of 2026 before what it spends on equipment to secure the tax credit; it had expected USD 200 million to USD 375 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070143/exhibit991q326.htm",
+   "said": "Cash Generation1,2 is now expected to be approximately $200 million for the full-year 2026, excluding investments related to equipment safe harboring, compared to the company's prior guidance of $200 million to $375 million."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-08-04: Sunrun priced USD 267 million of notes that refinance an older pool of 37,595 home systems, at 6.28 percent interest and a yield of 6.33 percent. The notes equal 74.2 percent of the value Sunrun puts on the payments from those leases and power agreements, discounted at 7.5 percent a year.",
+   "url": "https://investors.sunrun.com/news-events/press-releases/detail/377/sunrun-prices-267-million-securitization-of-residential",
+   "said": "SAN FRANCISCO, Aug. 04, 2026 ... This $267 million public securitization involves refinancing a seasoned portfolio of residential solar assets. ... The Class A Notes were priced with a coupon of 6.28%. The pricing of the Class A Notes reflects a spread of 200 basis points and a 6.33% yield. The initial balance of the Class A Notes represents a 74.2% advance rate on ADSAB (present value using a 7.5% discount rate). ... The notes are backed by a diversified portfolio of 37,595 systems"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Sunrun priced USD 267 million of notes that refinance an older pool of 37,595 home systems, at 6.28 percent interest and a yield of 6.33 percent. The notes equal 74.2 percent of the value Sunrun puts on the payments from those leases and power agreements, discounted at 7.5 percent a year.\" is still open as of 2026-08-04: The margin over the market rate was 200 basis points, 20 less than in its sale of April 2026. The sale was priced, with closing expected by the end of August.",
+   "url": "https://investors.sunrun.com/news-events/press-releases/detail/377/sunrun-prices-267-million-securitization-of-residential",
+   "said": "priced at a 200 basis point credit spread, a 20 basis point improvement from the public Class A-1 Notes in Sunrun's April 2026 securitization. ... The transaction is expected to close by the end of August."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-04-28: Sunrun priced a USD 584 million sale of notes backed by the leases and power agreements of 38,706 home systems, its first of the year, at 6.30 percent interest and, for the part sold to the public, a yield of 6.353 percent. The notes equal 79.3 percent of the value Sunrun puts on its share of those payments, discounted at 7.5 percent a year.",
+   "url": "https://investors.sunrun.com/news-events/press-releases/detail/367/sunrun-prices-584-million-securitization-of-residential",
+   "said": "SAN FRANCISCO, April 28, 2026 ... first issuance in 2026. ... This $584 million securitization transaction ... The Class A Notes were priced with a coupon of 6.30%. The pricing of the Class A-1 Notes reflects a spread of 220 basis points and a 6.353% yield. The initial balance of the Class A Notes represents a 79.3% advance rate on the Securitization Share of ADSAB (present value using a 7.5% discount rate). ... The notes are backed by a diversified portfolio of 38,706 systems"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Sunrun priced a USD 584 million sale of notes backed by the leases and power agreements of 38,706 home systems, its first of the year, at 6.30 percent interest and, for the part sold to the public, a yield of 6.353 percent. The notes equal 79.3 percent of the value Sunrun puts on its share of those payments, discounted at 7.5 percent a year.\" was followed on 2026-08-04: Sunrun priced its second sale of the year, USD 267 million, on 4 August 2026 at 6.28 percent. That one refinanced an older pool of systems, so the share it lent against them, 74.2 percent, is not a like measure.",
+   "url": "https://investors.sunrun.com/news-events/press-releases/detail/377/sunrun-prices-267-million-securitization-of-residential",
+   "said": "SAN FRANCISCO, Aug. 04, 2026 ... second issuance in 2026. ... This $267 million public securitization involves refinancing a seasoned portfolio of residential solar assets. ... The Class A Notes were priced with a coupon of 6.28%. ... represents a 74.2% advance rate"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-12-08: Prepaid leases, in which the home pays for the lease at the start and not by the month, had a market share of 7 percent in 2026, and the solar trade group expects 28 percent by 2028. Homeowners who buy lost their own credit, Section 25D. A company that owns the panels on a home can still claim another one, the investment tax credit, through 2030, but only for capacity safe-harbored in time, that is, by a start of construction before the deadline of 4 July 2026. Projects that missed it must be in service by 31 December 2027.",
+   "url": "https://seia.org/research-resources/solar-market-insight-report-q4-2026/",
+   "said": "The July 4, 2026, begin-construction deadline has passed, locking in a safe-harbored pipeline ... Projects that missed the begin construction deadline now face a December 31, 2027, placed-in-service cliff. ... lower customer urgency after the expiration of the 25D tax credit. ... Continued third-party-ownership (TPO) eligibility for the ITC through 2030 supports the recovery. The TPO market is expanding as new OEMs, installers and traditional financiers launch or expand TPO products and prepaid leases gain market share (7% in 2026, 28% by 2028). There is also shared confidence among leading financiers that safe-harbor capacity will be able to safely meet demand through 2030."
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Prepaid leases, in which the home pays for the lease at the start and not by the month, had a market share of 7 percent in 2026, and the solar trade group expects 28 percent by 2028. Homeowners who buy lost their own credit, Section 25D. A company that owns the panels on a home can still claim another one, the investment tax credit, through 2030, but only for capacity safe-harbored in time, that is, by a start of construction before the deadline of 4 July 2026. Projects that missed it must be in service by 31 December 2027.\" is still open as of 2026-12-08: The share is rising: new equipment makers, installers and lenders are starting or widening such offers, the trade group says.",
+   "url": "https://seia.org/research-resources/solar-market-insight-report-q4-2026/",
+   "said": "The TPO market is expanding as new OEMs, installers and traditional financiers launch or expand TPO products and prepaid leases gain market share (7% in 2026, 28% by 2028)."
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-01-15: Eaton, the electrical equipment maker, invested USD 75 million in SPAN, the maker of smart panels for homes, for about 7 percent of it.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000040/etn-20260930.htm",
+   "said": "On January 15, 2026, Eaton invested $75 million in SPAN for a stake of approximately 7 percent. SPAN is a manufacturer of smart panel and power controls technology to further enable affordable home electrification at scale."
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Eaton, the electrical equipment maker, invested USD 75 million in SPAN, the maker of smart panels for homes, for about 7 percent of it.\" was followed on 2026-03-09: SPAN announced the partnership on 9 March 2026: Eaton is to widen the sale of its panels, and joint products could be ordered from the second quarter of 2026.",
+   "url": "https://www.span.io/blog/announcing-our-collaboration-with-eaton",
+   "said": "The partnership includes a $75 million investment from Eaton and a plan to increase distribution and to co-develop innovative products. ... The joint solutions will be available to order starting in Q2 of 2026"
+  }
+ ]
+}

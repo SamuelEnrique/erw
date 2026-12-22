@@ -1,0 +1,127 @@
+{
+ "key": "rng",
+ "niche": "Renewable natural gas for transport (D3 RINs)",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "OPAL Fuels Inc.: what it does in the niche: Makes RNG from landfill gas and dairy manure and supplies it to trucking fleets through fuelling stations: 1.3 million MMBtu of RNG produced and 40.0 million gallons equivalent of fuel delivered in all in the third quarter of 2026. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm",
+   "said": "Our principal sources of biogas are (i) LFG, which is produced by the decomposition of organic waste at landfills, and (ii) dairy manure, which is processed through anaerobic digesters to produce the biogas. We also design, develop, construct, operate and service Fueling Stations for trucking fleets across the country ... established an expanding network of Fueling Stations for dispensing RNG ... Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 RNG Fuel volume produced (Million MMBtus) 1.3 1.3 3.8 3.5 ... Total volume delivered (Million GGEs) 40.0 38.9 117.9 120.4"
+  },
+  {
+   "id": "c2.role",
+   "claim": "Neogenyx Fuels: what it does in the niche: Develops, owns and operates plants that turn raw biogas from waste into fuel and energy, RNG among them. (as of 2026-12-21)",
+   "url": "https://neogenyxfuels.com/",
+   "said": "Premier developer, owner, and operator of advanced fuel solutions ... Neogenyx Fuels develops, owns, and operates advanced energy infrastructure - converting raw biogas from waste into usable forms of energy, fuel, and biogenic gases ... achieved commercial operation - the second Illinois RNG facility to come online in a matter of months"
+  },
+  {
+   "id": "c2.status",
+   "claim": "Neogenyx Fuels: is Subsidiary, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm",
+   "said": "we contributed our existing biogas operations and related assets and liabilities in exchange for a 70% equity interest, while HASI acquired a 30% interest ... Accordingly, following the formation, Ameresco retains control over Neogenyx."
+  },
+  {
+   "id": "c2.owner",
+   "claim": "Neogenyx Fuels: is owned by Ameresco, which keeps control (70%), with HA Sustainable Infrastructure Capital, HASI, holding 30%",
+   "url": "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm",
+   "said": "an affiliate of HA Sustainable Infrastructure Capital and an affiliate thereof (“HASI”) to combine our biogas business into a new joint venture, Neogenyx Fuels LLC (“Neogenyx Transaction”). At closing on May 12, 2026, we contributed our existing biogas operations and related assets and liabilities in exchange for a 70% equity interest, while HASI acquired a 30% interest ... Ameresco retains control over Neogenyx."
+  },
+  {
+   "id": "c3.role",
+   "claim": "CE bp Renew Co, LLC: what it does in the niche: The RNG joint venture of Clean Energy and bp (CE Renewco, LLC in Clean Energy's filings): at the end of 2025 it had five plants running on digester gas in operation and a sixth under construction, the six estimated to produce up to 8.2 million gallons equivalent a year. (as of 2025-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926019215/clne-20251231x10k.htm",
+   "said": "we entered into an agreement (“bp JV Agreement”) with bp that created a 50-50 joint venture (the “bpJV”) to develop, own and operate new ADG RNG production facilities in the U.S. ... Currently, there are five ADG RNG projects in operation and one large ADG RNG project under construction, which is planned to be completed in 2026. Collectively, the six ADG RNG projects in the bpJV are currently estimated to produce up to 8.2 million GGEs of RNG annually ... Limited Liability Company Agreement of CE Renewco, LLC between Clean Energy and BP Products North America Inc."
+  },
+  {
+   "id": "c3.status",
+   "claim": "CE bp Renew Co, LLC: is Private, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926019215/clne-20251231x10k.htm",
+   "said": "we entered into an agreement (“bp JV Agreement”) with bp that created a 50-50 joint venture (the “bpJV”) to develop, own and operate new ADG RNG production facilities in the U.S. ... Limited Liability Company Agreement of CE Renewco, LLC between Clean Energy and BP Products North America Inc."
+  },
+  {
+   "id": "c3.owner",
+   "claim": "CE bp Renew Co, LLC: is owned by Clean Energy (50%) and bp (50%): a 50-50 joint venture, whose agreement Clean Energy files as that of CE Renewco, LLC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926019215/clne-20251231x10k.htm",
+   "said": "we entered into an agreement (“bp JV Agreement”) with bp that created a 50-50 joint venture (the “bpJV”) to develop, own and operate new ADG RNG production facilities in the U.S. ... our 50-50 joint venture with BP (the “bpJV”) ... Limited Liability Company Agreement of CE Renewco, LLC between Clean Energy and BP Products North America Inc."
+  },
+  {
+   "id": "c4.status",
+   "claim": "CalBioGas Hilmar LLC: is Private, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341025000009/cvx-20241231.htm",
+   "said": "CalBioGas Hilmar LLC, the company’s newest partnership with California Bioenergy LLC"
+  },
+  {
+   "id": "c4.owner",
+   "claim": "CalBioGas Hilmar LLC: is owned by Chevron and California Bioenergy LLC, as partners (shares not given)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341025000009/cvx-20241231.htm",
+   "said": "The company continues to advance its dairy biomethane activities through Brightmark RNG Holdings LLC (Brightmark), CalBioGas LLC, and CalBioGas Hilmar LLC. ... commercial operations began in 2024 at the central gas processing facility for CalBioGas Hilmar LLC, the company’s newest partnership with California Bioenergy LLC"
+  },
+  {
+   "id": "c5.role",
+   "claim": "Sagepoint Energy: what it does in the niche: Turns landfill gas and dairy waste into pipeline-quality RNG, and runs a trucking arm, Sagepoint Logistics, which said in September 2026 that it had doubled its fleet with 60 RNG-powered trucks. (as of 2026-09-22)",
+   "url": "https://www.sagepointenergy.com/",
+   "said": "Sagepoint Energy’s team partners with dairy farm owners to successfully convert their organic waste into pipeline-quality renewable natural gas (RNG). ... With comprehensive, full-service expertise in landfill-derived renewable natural gas (RNG), we make your transition to RNG seamless and efficient. From project development to gas production and delivery, we manage every step of the process ... Sagepoint Logistics Doubles Its Fleet with 60 RNG-Powered Trucks to Meet Growing Demand September 22, 2026"
+  },
+  {
+   "id": "c5.status",
+   "claim": "Sagepoint Energy: is Private, today",
+   "url": "https://www.sagepointenergy.com/who-we-are",
+   "said": "Sagepoint Energy is a portfolio company of funds managed by Ares Management’s Infrastructure Opportunities strategy (“Ares”)"
+  },
+  {
+   "id": "c5.owner",
+   "claim": "Sagepoint Energy: is owned by Funds managed by Ares Management's Infrastructure Opportunities strategy (majority owner), with an unregulated affiliate of NorthWestern Energy as a minority investor",
+   "url": "https://www.sagepointenergy.com/who-we-are",
+   "said": "Sagepoint Energy is a portfolio company of funds managed by Ares Management’s Infrastructure Opportunities strategy (“Ares”), a leading alternative investment manager across the infrastructure value chain. Ares serves as majority owner of the platform. In addition, an unregulated affiliate of NorthWestern Energy (“NorthWestern”) executed a minority investment in Sagepoint Energy."
+  },
+  {
+   "id": "c6.owner",
+   "claim": "Novilla RNG, LLC: is owned by ERA Infra Fund I LP, advised by ERA Partners LLC, which made a majority equity investment in December 2021",
+   "url": "https://www.erapartners.com/era-completes-strategic-investment-in-novilla-rng/",
+   "said": "December 22, 2021 - ERA Infra Fund I LP, advised by ERA Partners LLC (“ERA”), has completed a majority equity investment in Novilla Investment Holdings, LLC (“Novilla RNG”)."
+  },
+  {
+   "id": "c7.role",
+   "claim": "Shell plc: what it does in the niche: Shell Biogas, built on Nature Energy, which Shell acquired in 2023, is one of Europe's largest producers of RNG; by 2025 Shell operated 17 biogas plants across Europe and the USA. (as of 2025-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/shel-20251231.htm",
+   "said": "Shell Biogas is one of Europe's largest producers of RNG following the acquisition of Nature Energy in 2023. ... In 2023, Shell acquired Nature Energy, one of Europe's largest biogas producers, and by 2025 operated 17 biogas plants, across Europe and the USA."
+  },
+  {
+   "id": "c8.role",
+   "claim": "Cummins Inc.: what it does in the niche: Engine maker: it makes natural gas engines for heavy-duty trucks, medium-duty trucks and buses, and sells on-site power systems that can use renewable natural gas. (as of 2025-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/26172/000002617226000009/cmi-20251231.htm",
+   "said": "Heavy-duty truck - We manufacture diesel and natural gas engines that range from 310 to 615 horsepower ... Medium-duty truck and bus - We manufacture diesel, natural gas and gasoline engines ... We also provide turnkey solutions for distributed generation and energy management applications using diesel, natural gas, battery energy storage systems and newer alternative sustainable fuels such as hydrotreated vegetable oil and renewable natural gas."
+  },
+  {
+   "id": "c9.round",
+   "claim": "Viridi Energy: its latest funding round is line of equity commitment, about USD 320 million, 2022-06-02, from led by Warburg Pincus",
+   "url": "https://www.prnewswire.com/news-releases/veteran-renewable-natural-gas-management-team-forms-viridi-energy-with-equity-commitment-from-warburg-pincus-301560125.html",
+   "said": "NEW YORK, June 2, 2022 /PRNewswire/ -- Viridi Energy (\"Viridi\"), a full-service renewable natural gas (\"RNG\") platform, today announced an approximately $320 million line of equity commitment led by Warburg Pincus, a leading global growth investor."
+  },
+  {
+   "id": "c10.role",
+   "claim": "Pine Creek RNG: what it does in the niche: Develops, owns and operates RNG plants: five operating in Washington, Utah, Iowa and Illinois, producing about 1.5 million MMBtu a year. (as of 2026-05-14)",
+   "url": "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html",
+   "said": "Pine Creek RNG, an independent developer, owner, and operator of renewable natural gas (RNG) production assets ... five operating Pine Creek RNG production facilities. The portfolio of facilities, located in Washington, Utah, Iowa and Illinois, currently produces approximately 1.5 million MMBtus of RNG per year"
+  },
+  {
+   "id": "c10.status",
+   "claim": "Pine Creek RNG: is Private, today",
+   "url": "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html",
+   "said": "Pine Creek is a privately held independent developer, owner, and operator of Renewable Natural Gas (\"RNG\") production facilities across the U.S."
+  },
+  {
+   "id": "c10.owner",
+   "claim": "Pine Creek RNG: is owned by Pine Creek Renewables, of which it is a division",
+   "url": "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html",
+   "said": "Pine Creek RNG, LLC (\"Pine Creek\") is a division of Pine Creek Renewables."
+  },
+  {
+   "id": "c11.role",
+   "claim": "Waga Energy: what it does in the niche: Builds, owns and operates units that upgrade landfill gas into biomethane for the gas grid, in the US among other countries: 61 units worldwide, 38 of them operating and 23 under construction. (as of 2026-12-21)",
+   "url": "https://waga-energy.com/",
+   "said": "Waga Energy builds, owns, and operates high-performance facilities that upgrade landfill gas into grid-compliant biomethane. ... 61 WAGABOX® units worldwide 23 under construction and 38 operational ... Old Dixie Landfill becomes the first WAGABOX® project in Georgia"
+  }
+ ]
+}

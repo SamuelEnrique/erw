@@ -1,0 +1,30 @@
+{
+ "by": "second reader, biodiesel_v11",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "wrong",
+   "why": "5,662,332 is only the assigned row; the next row of the same file shows 656,940,761 separated D4 credits of 2026 retired too, so 662,603,093 had been retired by the end of November."
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

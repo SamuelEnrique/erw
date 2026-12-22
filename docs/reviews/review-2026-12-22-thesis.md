@@ -1,0 +1,159 @@
+# Thesis Builder: is it ready for you and the VCs you know?
+
+Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
+
+**Where it stands at 04:09 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
+of them four or five times. No niche has reached the bar of 8 and 8. The best is renewable gas (7 and 7). Crude exports, uranium and time
+to connect have 7 and 6. Eleven niches have used their five tries without reaching the bar. Only geothermal has tries left: four. One reader in two said
+"show it", narrowly, of uranium's last two tries, of time to connect's last and of crude's last; both readers said it of renewable
+gas tries 5 and 6 (7 and 7 each time), the only niche where both would show it. The scores have stood near 6 since the third try: each round mends what the last readers named, and new readers name
+other gaps. This page changes as each part finishes.
+
+**What 112 readings say, in one line:** the rows are nearly all right, and no reader found a storage title or a
+market-report seller. But the page a report cites often holds a bigger fact than the one the report took. Three examples:
+
+- LNG: the report gave a claim capped at USD 170 million. The same filing holds BP's, of USD 3.7 billion to over 6 billion.
+- Renewable gas: a deal was marked "not disclosed". The cited filing gives USD 400 million.
+- Uranium: no spot price of enrichment, though Centrus's cited filing gives it.
+
+These are gaps in the store, not in the writing. An agent now reads each of those pages to the end, a second one checks
+every new cell, and the niche is written again.
+
+**Why 6 and not 8 yet.** The last twelve readers opened 50 to 95 pages each and found almost no wrong fact. Five things cost the
+points, nearly the same in every niche:
+
+1. **A chart that misses the question.** Home solar's two charts stop on the day the tax credit ended. Curtailment had two charts
+   of almost one number, and none of wind, which rose 24 times in a year. Both are being mended with new or other series.
+2. **The publisher's own headline is absent.** Berkeley Lab says over 750 GW left the queues in 2025. The report gave another
+   firm's 733 GW.
+3. **A fact told by half.** Sunrun's fall of 24 percent was told, and its rise of 16 percent on the quarter was not.
+4. **The same fact told several times.** The law's section on grid connection stood in one report four to six times, and a funding
+   round stood both in the money table and in the year's list. Mended in code at 01:33: a deal is told once, unless the line says
+   something the table cannot, and the year's list holds 16 events instead of 28. My first version of that cut kept the newest 16, so
+   LNG's year began in July and lost the closing of the Strait of Hormuz. Both of its readers saw it. The list is now spread over the
+   year, and each niche names the events it cannot be told without.
+5. **The money section's first sentence was wrong for LNG.** It named a deal of USD 9.75 billion above one of 9.90 billion. That is
+   mended in code.
+
+**The tool was losing its own checked facts, twice.**
+
+- First, uranium lost 13 of 28 events of the year because a quoted sentence did not repeat the year. Mended in code.
+- Then I found the larger fault, at about 00:50. The loader joined checked events that looked alike: 40 of 679 vanished with no
+  notice, and 17 took a page that was not theirs. Berkeley Lab's totals and Cameco's uranium prices were among them, and
+  readers had marked both as missing. Mended, with a test. Reports written before about 00:50 suffer from it.
+
+**A third loss, found at 02:46 by an agent that asked why its own cells did not show.** The tool dropped any event that named a grid
+whose data we may not republish beside any digit, even a year. Fourteen checked events went that way with no notice, among them Berkeley Lab's finding that 41
+percent of signed capacity still left the queue. The rule now looks at the sentence, not the whole event. A small check
+(`docs/state/c975/reach.py`) names every checked event a run is not offered: four now, none of them needed.
+
+**A false label of ours, found by an agent that read the source's note.** The tool called DOE's count of fast charging ports "public".
+It counts public and private ones: 68,599, against 66,985 public ones by DOE's own page. The chart now says so.
+
+**What is new since 03:33: the tool reads its own report once more before you do.** Most of what cost points at the end was a line that
+another line, or its own cited page, spoke against. One more step now lays the finished report beside its pages and names such lines. The
+tool changes a line only when it can prove the fault, and every change is in the run's log. In its first use it took nine corrections of
+renewable gas; eight were right. One was wrong: it wrote "California and Oregon" for a count of California alone, because our store
+had cut the table short. No reader noticed. The store's passage is whole now. It would add about USD 0.10 to a paid run.
+
+**The bar you set:** two fresh readers give 8 of 10 on the tool's own material. No empty line. Every company has a status,
+an owner and a latest round from a cited page, or "no round applies". Every chart measures the niche's own question. A
+niche the tool has never seen runs from start to end without a person.
+
+## Score of each niche
+
+The readers are agents, not people. "Before" is chain 930's best of five tries or fewer. Those reports did not pass
+through the tool's own assembly, so the "Now" scores are the first true ones, and lower. The "Tries" column counts the reports that two
+readers read. The rehearsals no reader saw, and two reports set aside because a chart changed under their text, are not in it. By
+that count each niche may have five.
+
+| Niche | Before | Now | Tries | What holds it down |
+|---|---|---|---|---|
+| Uranium and enrichment | 7 and 7 | 6 and 7 | 5, the last | Output of 2026 read as a fall, though nine months already passed the whole of 2025; owners' stocks of enriched uranium called "not known", though the cited page gives them; Centrus's plan of 7 December missing |
+| LNG export terminals | 6 and 7 | 6.5 and 6.5 | 5, the last | "Eleven large terminals" counts two in Mexico (being corrected in the store); a South Korean plan with no settled terms stood in the money table (taken out in code since); plants run above the capacity drawn, and the report did not say so |
+| Geothermal | 6 and 6 | 5 and 5 | 1 | Its store is being mended: Fervo's costs and contracts, four private rounds |
+| Renewable gas for transport | 6 and 6 | 7 and 7 | 5, the last | No wrong row. It asks what plants are worth and leaves out what bp paid for Archaea; Divert's purchase of two plants is missing (both being mended); figures spelled in words (mended in code since) |
+| Time to connect to the grid | 6 and 6 | 6 and 7 | 5, the last | The projects behind each median came from other regions a year before, and the trends did not say so (mended in code since); GridUnity's row lacks money its own cited page gives (being mended) |
+| EV fast charging | 5 and 5 | 6 and 6 | 5, the last | LS Power's offer for the whole of EVgo was left out of the money lead, being priced by the share (mended in code since); no use rate for the whole country: see the question below |
+| Curtailment, California | 5 and 5 | 6 and 6 | 5, the last | Form Energy, an obvious company, missing (its store is being mended); "nearly all" said of a share that was half in January (mended in code since) |
+| Projects that leave the queue | refused | 6 and 6 | 5, the last | A title its own chart contradicts (mended in code since); no chart of capacity leaving by year; how much of the exits was a clean-out of old requests called "not known", though a cited page says it (being mended) |
+| Wood pellets | refused | 6 and 6 | 5, the last | 9.0 million tonnes of mills that sell to the UK read as tonnes the UK stops buying; three buyers described from 2018 contracts, while Enviva's larger ones are left out (being mended) |
+| US crude oil exports (new) | none | 7 and 6 | 5, the last | The value of a tanker deal given as "not disclosed", though the buyer's release says about USD 370 million; the port that gave up its license and the port it had blocked never joined; oil through all of one company's terminals set beside exports. All being mended in the store |
+| Home solar after the tax credit (new) | none | 6 and 6 | 5, the last | The federal count rose 24 percent in the second quarter and the trade group's fell 12, and the report never says they disagree; two lenders shown with no round, though both raised money in 2026 (being mended); a merger paid in shares shown as USD 700 million raised (mended in code since) |
+| Renewable diesel and biodiesel (new) | none | 6 and 6 | 5, the last | Six events of one day run together in one long block (mended in code since); California's credit price, the tariffs proposed in November and how full the plants run are missing (being mended) |
+
+## The three new niches, and why
+
+Each was taken from the news of the last twelve months, and each has current public figures of its own.
+
+- **US crude oil exports.** The Strait of Hormuz closed on 28 February 2026. It is the year's largest energy event, with 285
+  stories in our news table.
+- **Home solar after the federal tax credit.** The credit for a household's own system ended on 31 December 2025. This is the
+  first full year without it.
+- **Renewable diesel and biodiesel made in the US.** New federal fuel volumes, the small refinery decisions and the rules of
+  the 45Z credit all changed its economics this year.
+
+## What the store holds (04:08 UTC, 22 December)
+
+A cell counts only when a second reader opened its page and marked it right.
+
+| | Now | Still empty |
+|---|---|---|
+| Companies | 416, of which 383 have a status, an owner and a round, or "no round applies" | 33 |
+| Plants with an owner | 102 of 103 | 1: Rio Grande LNG, whose partners changed in July 2026 |
+| Events of the year | 911, of which 907 say where they stand now | 4 |
+
+Among the 383, seven private companies publish no owner. Their cell names the founder and says the shareholders are not
+published. Whether that meets your bar is yours to say.
+
+Most of the empty cells are rounds or owners that only the press tells, or that no page states.
+
+## What is built
+
+1. **A cell gets into the store only from its own page.** An agent finds the page and copies its words. Code checks that the
+   words stand on the page. A second agent, who has not seen the first one's work, opens the page and marks the cell right,
+   wrong or not found. Only "right" is kept.
+2. **The checked cells reach the report and stay there.** The writer starts from them. A company it forgets gets its row
+   anyway, and no later rule can change a checked cell.
+3. **A whole run at no cost.** An agent answers the calls the tool would make to a model, and the tool's own code does the rest.
+
+## What the paid run of 1 January should test first
+
+1. One niche with a full store, once, beside the free try of the same niche. It answers one question: does the paid model
+   write as well from the store as the agents did?
+2. The same run's log, for any checked cell that did not reach the report.
+3. One new niche, only when the first passes.
+
+## What it would cost, for your yes
+
+- Fifteen paid runs of 14 December cost USD 0.55 to 0.90 each, USD 0.77 on average.
+- The store makes the writer's notes longer, so I plan on USD 1.00 a run, which is also the tool's own hard stop.
+- **First test: one run, at most USD 1.00. All three steps: at most USD 3.00.** Nothing is spent before you say yes.
+
+## Four questions for you
+
+1. **Paren's free quarterly report on EV charging.** It gives the country's use rate, which every EV reader asks for. Its terms
+   need permission to reuse the figures. Shall we ask for it? The country's price no longer waits on it: an agent found it in another
+   institute's count (USD 0.545 a kWh, up 2.8 percent), on a page we may cite.
+2. **Two figures from a federal docket about projects in PJM** (USD 44.1 million and 126 MW, in the queue niche). They are a company's own
+   words to the regulator, not PJM's data. I left them in. If your rule on PJM's figures covers them, say so and they go.
+3. **What grid upgrades cost the projects that left, against those that stayed.** GridTracker, a research firm, gives it for three grids
+   whose data we may not show. It is the best answer to why projects leave. I left it out: taking the grid's name off would not
+   change whose figure it is. If GridTracker's own count is outside your rule, say so and it goes in.
+
+4. **May the niches go on past five tries?** You set five, and eleven niches have used them. Their stores and the tool have been mended
+   since their last reading, but no reader has scored those mends, so I cannot say what they are worth. I would rather spend the next
+   readings on the paid run's own report than on a sixth free try.
+
+## Sources that need permission
+
+Listed, not fetched: each one's terms or its robots file shuts an automated reader out. The ones that would fill the most:
+
+- **UN Comtrade**, the United Nations' trade counts by country: its terms ask for permission to republish.
+- **businesswire.com and globenewswire.com**: many private companies publish their rounds only there.
+- **Company sites**: fervoenergy.com, zanskar.com, evgo.com, tesla.com, bp.com, energytransfer.com, gridcare.ai, hephaeet.com,
+  ameresco.com, laserisotopeseparation.com, graanulinvest.com.
+- **Public bodies**: ferc.gov's news pages, ercot.com, federalregister.gov's pages (its open data service is read instead),
+  congress.gov, eur-lex.europa.eu, leginfo.legislature.ca.gov, gov.texas.gov.
+
+The whole list, about 100 sites, is in `docs/state/c975/permission.md`.

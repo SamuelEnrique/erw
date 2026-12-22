@@ -1,0 +1,35 @@
+{
+ "key": "lng",
+ "niche": "US LNG export terminals",
+ "geography": "United States",
+ "by": "session, from the second reader's own words",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "Large US LNG plants in operation held permits to export 20.71",
+   "date": "2026-09-30",
+   "what": "Nine large US LNG plants were running on 30 September 2026, with 20.71 billion cubic feet a day of export volume in operation, by the table of the Department of Energy. The department counts eleven large plants that use its permits to export US gas, because two of them are in Mexico. US plants under construction after a final investment decision held 17.71 billion more. These are volumes the department authorizes, not what the plants make in normal running.",
+   "kind": "record or published count",
+   "parties": "US Department of Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.energy.gov/sites/default/files/2026-09/LNG%20Snapshot%20September%2030%202026.pdf",
+   "title": "LNG Snapshot, 30 September 2026",
+   "said": "Eleven large-scale LNG facilities are using authorizations to export U.S.-sourced natural gas. ... NORTH AMERICAN LARGE-SCALE LNG EXPORT PROJECTS WITH NON-FTA EXPORT AUTHORITY FROM DOE TO EXPORT U.S.-SOURCED NATURAL GAS Volume (Bcf/d) ... U.S. TOTAL 49.81 17.71 20.71 ... Phase 1 July operating 21 Energia Costa Azul | Ensenada, Mexico 2.18 0 0.44 2026 ... 24 NFE Altamira FLNG | Tamaulipas , Mexico 0.40 0 0.40 Aug. 2024 Operating",
+   "publisher": "US Department of Energy",
+   "state": {
+    "is": "final",
+    "date": "2026-09-30",
+    "what": "The two in Mexico are Energia Costa Azul, with 0.44 billion cubic feet a day running, and Altamira, with 0.40. The largest US plants were Sabine Pass at 4.55, Corpus Christi at 3.99 and Plaquemines at 3.85.",
+    "url": "https://www.energy.gov/sites/default/files/2026-09/LNG%20Snapshot%20September%2030%202026.pdf",
+    "said": "1 Sabine Pass | Cameron, LA 4.55 0 4.55 Operating ... 4 Corpus Christi | Corpus Christi, TX 4.46 0.47 3.99 ... Venture Global Plaquemines | Plaquemines 14 3.85 0 3.85 Dec. 2024 Operating ... 21 Energia Costa Azul | Ensenada, Mexico 2.18 0 0.44 2026 ... 24 NFE Altamira FLNG | Tamaulipas , Mexico 0.40 0 0.40 Aug. 2024 Operating",
+    "publisher": "US Department of Energy"
+   }
+  }
+ ],
+ "not_found": [],
+ "press_only": [],
+ "permission": []
+}

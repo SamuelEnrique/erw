@@ -1,0 +1,93 @@
+{
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "by": "mender of four reports' faults (v9)",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "L-Charge",
+   "round": {
+    "date": "2026-01-19",
+    "kind": "equity round",
+    "amount": "USD 10 million",
+    "investors": "Ultra Capital (lead), founder Dmitry Lashin",
+    "url": "https://l-charge.net/news/press-release-l-charge-raises-10m-to-fund-new-deployments-and-scale/",
+    "said": "Redwood City, CA, 19 Jan, 2026 - As commercial fleets accelerate electrification amid growing grid constraints, L-Charge today announced the close of a $10 million funding round, led by Ultra Capital, with co-investment from Founder Dmitry Lashin, to scale its off-grid EV charging solutions across the United States. ... The new equity capital will be used to",
+    "publisher": "L-Charge"
+   },
+   "not_found": {
+    "role": "not looked at again in this fill: the store's cell stands",
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "L-Charge, which charges fleets off the grid, closed a USD 10",
+   "date": "2026-01-19",
+   "what": "L-Charge, which charges fleets off the grid, closed a USD 10 million equity round led by Ultra Capital, with its founder Dmitry Lashin investing beside it.",
+   "kind": "private round or project finance",
+   "parties": "L-Charge; Ultra Capital",
+   "law": false,
+   "rank": 1,
+   "url": "https://l-charge.net/news/press-release-l-charge-raises-10m-to-fund-new-deployments-and-scale/",
+   "title": "L-Charge Raises $10M to Fund New Deployments and Scale",
+   "said": "Redwood City, CA, 19 Jan, 2026 - As commercial fleets accelerate electrification amid growing grid constraints, L-Charge today announced the close of a $10 million funding round, led by Ultra Capital, with co-investment from Founder Dmitry Lashin, to scale its off-grid EV charging solutions across the United States. ... The new equity capital will be used to",
+   "publisher": "L-Charge",
+   "state": {
+    "is": "followed",
+    "date": "2026-07-29",
+    "what": "L-Charge had delivered more than 10 GWh to fleets in over 250,000 charging sessions.",
+    "url": "https://l-charge.net/news/press-release-l-charge-surpasses-10-gwh-delivered-and-250000-charging-sessions-for-fleet-electrification/",
+    "said": "L-Charge today announced that its solutions have delivered more than 10 GWh of energy to fleets and completed over 250,000 charging sessions.",
+    "publisher": "L-Charge"
+   }
+  },
+  {
+   "gap": "Terawatt Infrastructure closed a five-year senior secured lo",
+   "date": "2026-06-24",
+   "what": "Terawatt Infrastructure entered into a five-year senior secured loan facility of up to USD 300 million to buy and build charging depots for fleets, USD 150 million of it committed and USD 150 million an option for later, led by RBC Capital Markets with SMBC and UBS.",
+   "kind": "private round or project finance",
+   "parties": "Terawatt Infrastructure; RBC Capital Markets; SMBC; UBS",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.prnewswire.com/news-releases/terawatt-infrastructure-secures-300m-in-secured-debt-financing-to-expand-its-full-stack-autonomous-vehicle-infrastructure-platform-302808743.html",
+   "title": "Terawatt Infrastructure secures $300M in secured debt financing",
+   "said": "Up to $300 million five-year senior secured facility, with $150 million committed and $150 million incremental option, provided by a syndicate of top-tier global banks ... to fund acquisition and development of purpose-built AV and EV charging depots across the U.S. ... SAN FRANCISCO, June 24, 2026 ... has entered into a five-year facility ... RBC Capital Markets, LLC served as the sole structuring agent and coordinating lead arranger, with SMBC as coordinating lead arranger, administrative and collateral agent, and UBS Investment Bank as coordinating lead arranger.",
+   "publisher": "Terawatt Infrastructure (release on PR Newswire)",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-12",
+    "what": "Terawatt announced four more depots and had nearly 30 sites in construction or development.",
+    "url": "https://www.terawattinfrastructure.com/blog/terawatt-expands-national-charging-network-with-four-new-fleet-depots",
+    "said": "today announced four new purpose-built charging depots ... These new sites join Terawatt’s network of nearly 30 charging depots in active construction or development across 16 markets throughout the U.S.",
+    "publisher": "Terawatt Infrastructure"
+   }
+  },
+  {
+   "gap": "The National Highway Traffic Safety Administration published",
+   "date": "2026-09-30",
+   "what": "The National Highway Traffic Safety Administration published its final rule recalibrating the fuel economy standards for cars and light trucks of model years 2022 to 2031, in force from 30 November 2026.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "National Highway Traffic Safety Administration",
+   "law": true,
+   "rank": 3,
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-19964.htm",
+   "title": "The Safer Affordable Fuel-Efficient (SAFE) Vehicles Rule III for Model Years 2022 to 2031 Passenger Cars and Light Trucks",
+   "said": "Wednesday, September 30, 2026 ... The Safer Affordable Fuel-Efficient (SAFE) Vehicles Rule III for Model Years 2022 to 2031 Passenger Cars and Light Trucks AGENCY: National Highway Traffic Safety Administration (NHTSA). ACTION: Final rule. ... is substantially recalibrating the Corporate Average Fuel Economy (CAFE) program ... This rule is effective November 30, 2026.",
+   "publisher": "National Highway Traffic Safety Administration (Federal Register, 91 FR 61988)",
+   "state": {
+    "is": "followed",
+    "date": "2026-10-02",
+    "what": "California led a coalition of 26 states, counties and cities in a suit against the rule in the U.S. Court of Appeals for the First Circuit.",
+    "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-files-lawsuit-challenging-trump-administration%E2%80%99s-rollback",
+    "said": "Friday, October 2, 2026 ... California Attorney General Rob Bonta today led a coalition of 26 states, counties, and cities in filing a lawsuit against the National Highway Traffic Safety Administration (NHTSA) challenging its final rule weakening corporate average fuel economy (CAFE) standards for new passenger cars and light trucks. ... In the lawsuit filed today in the U.S. Court of Appeals for the First Circuit",
+    "publisher": "California Department of Justice"
+   }
+  }
+ ],
+ "permission": []
+}

@@ -1,0 +1,398 @@
+{
+ "uranium": [
+  {
+   "date": "2026-11-30",
+   "event": "The uranium spot price ended November"
+  },
+  {
+   "date": "2026-09-30",
+   "event": "The spot price of enrichment stood at USD 203"
+  },
+  {
+   "date": "2026-10-16",
+   "event": "Silex Systems, which owns 51%"
+  },
+  {
+   "date": "2026-07-29",
+   "event": "US reactor owners bought more enrichment from Russia"
+  },
+  {
+   "date": "2026-07-29",
+   "event": "US reactor owners held 51,818 thousand pounds"
+  },
+  {
+   "date": "2026-11-20",
+   "event": "EIA reported that the United States made 243,673"
+  },
+  {
+   "date": "2026-07-29",
+   "event": "Most of the uranium delivered"
+  }
+ ],
+ "lng": [
+  {
+   "date": "2026-12-08",
+   "event": "EIA forecast US LNG exports of 17.7"
+  },
+  {
+   "date": "2026-09-30",
+   "event": "Eight US LNG export projects made up the 17.71"
+  },
+  {
+   "date": "2026-09-30",
+   "event": "Nine large US LNG plants were running"
+  },
+  {
+   "date": "2026-10",
+   "event": "Gas futures abroad averaged USD 28.51 per million British thermal"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "Cheniere counts on a margin of USD 2.50"
+  },
+  {
+   "date": "2026-09-30",
+   "event": "Cheniere had sold about 95%"
+  },
+  {
+   "date": "2026-11-10",
+   "event": "Venture Global has sold 99% of its 2026 LNG cargoes"
+  },
+  {
+   "date": "2026-04-23",
+   "event": "LNG export plants often run above"
+  }
+ ],
+ "geo": [
+  {
+   "date": "2026-09-01",
+   "event": "Fervo Energy and Google announced a 396 MW power purchase agreement"
+  },
+  {
+   "date": "2026-09-30",
+   "event": "Fervo Energy declared commercial operation of the first 33 MW GeoBlock"
+  },
+  {
+   "date": "2026-12-16",
+   "event": "The Department of Energy's Office of Energy Dominance Financing issued"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "Ormat Technologies announced an agreement to acquire from affiliates"
+  },
+  {
+   "date": "2026-03-19",
+   "event": "Fervo Energy and Google signed a Geothermal Framework Agreement of 3"
+  },
+  {
+   "date": "2026-05-08",
+   "event": "Zanskar announced a 20-year power purchase agreement to deliver 100 MW"
+  },
+  {
+   "date": "2026-10-08",
+   "event": "The Bureau of Land Management reported USD 42.4 million in geothermal"
+  }
+ ],
+ "rng": [
+  {
+   "date": "2026-11-16",
+   "event": "The D3 RIN index price averaged USD 2.47"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "Cellulosic (D3) RINs generated in January to October 2026"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "Not every RIN generated counts"
+  },
+  {
+   "date": "2026-03",
+   "event": "Almost all the natural gas that vehicles"
+  },
+  {
+   "date": "2026-11-16",
+   "event": "Making RNG cost Montauk"
+  },
+  {
+   "date": "2026-11-05",
+   "event": "Aemetis said the update of 8 September"
+  },
+  {
+   "date": "2026-11-05",
+   "event": "Clean Energy Fuels, which runs fuelling stations"
+  },
+  {
+   "date": "2026-11-16",
+   "event": "Montauk Renewables, whose RNG comes mostly from landfills, took in"
+  },
+  {
+   "date": "2026-11-05",
+   "event": "Aemetis took in USD 5,872 thousand"
+  }
+ ],
+ "tc": [
+  {
+   "date": "2026-06",
+   "event": "The median US project that began operating in 2025"
+  },
+  {
+   "date": "2026-06",
+   "event": "About 549 GW of capacity had"
+  },
+  {
+   "date": "2026-06",
+   "event": "Projects that signed an interconnection agreement in 2025"
+  },
+  {
+   "date": "2026-06",
+   "event": "The sample behind Berkeley Lab's median waits changed"
+  },
+  {
+   "date": "2026-02",
+   "event": "Connecting a new power plant was estimated to cost"
+  },
+  {
+   "date": "2026-05",
+   "event": "Berkeley Lab counted about 8,200 projects waiting"
+  },
+  {
+   "date": "2026-06",
+   "event": "About 600 GW of new requests to connect"
+  },
+  {
+   "date": "2026-06",
+   "event": "A signed agreement is no guarantee of a plant"
+  }
+ ],
+ "ev": [
+  {
+   "date": "2026-11-20",
+   "event": "The advertised price of a kWh at US public"
+  },
+  {
+   "date": "2026-11-20",
+   "event": "Public fast chargers in the US gave 50.3 million"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "The Department of Energy's station table counted 82,392"
+  },
+  {
+   "date": "2026-11-09",
+   "event": "EVgo's charging network brought in USD 71.8 million"
+  },
+  {
+   "date": "2026-11-09",
+   "event": "EVgo reported that each of its public stalls sold"
+  },
+  {
+   "date": "2023-06",
+   "event": "The national laboratory now called"
+  },
+  {
+   "date": "2024-08-20",
+   "event": "How much a fast charger is used"
+  }
+ ],
+ "curt": [
+  {
+   "date": "2026-11",
+   "event": "CAISO curtailed 301,100 MWh"
+  },
+  {
+   "date": "2026-10",
+   "event": "In April to June 2026 a megawatt-hour in Southern"
+  },
+  {
+   "date": "2026-12",
+   "event": "CAISO's monthly counts of curtailed wind"
+  },
+  {
+   "date": "2026-05",
+   "event": "ERCOT's independent market monitor reported that 4.7%"
+  },
+  {
+   "date": "2026-11-17",
+   "event": "CAISO's area sent more than 970 MW"
+  },
+  {
+   "date": "2026-10-28",
+   "event": "Batteries took power equal to about 10 percent"
+  },
+  {
+   "date": "2026-08-27",
+   "event": "CAISO's updated transmission plan models"
+  }
+ ],
+ "queue": [
+  {
+   "date": "2026-07-14",
+   "event": "Withdrawals from US interconnection queues slowed to 245 GW"
+  },
+  {
+   "date": "2026-06",
+   "event": "Over 750 GW of capacity withdrew"
+  },
+  {
+   "date": "2026-06",
+   "event": "A signed interconnection agreement does not mean"
+  },
+  {
+   "date": "2026-08-05",
+   "event": "CAISO's interconnection rules, in the form"
+  },
+  {
+   "date": "2026-06",
+   "event": "The capacity still active in US"
+  },
+  {
+   "date": "2026-12-10",
+   "event": "The large load in ERCOT's Batch Zero fell"
+  },
+  {
+   "date": "2026-09",
+   "event": "Under CAISO's present interconnection rules"
+  }
+ ],
+ "pellets": [
+  {
+   "date": "2026-03",
+   "event": "Drax Power Station in England made 14.98 TWh"
+  },
+  {
+   "date": "2026-07-01",
+   "event": "Forisk Consulting, a US forest research firm, put US capacity"
+  },
+  {
+   "date": "2026-12",
+   "event": "UK customs counted"
+  },
+  {
+   "date": "2024-10-03",
+   "event": "Enviva reported a gross loss"
+  },
+  {
+   "date": "2026-07-07",
+   "event": "The Netherlands imported 463"
+  },
+  {
+   "date": "2026-10",
+   "event": "Japan's customs counted 653,417"
+  },
+  {
+   "date": "2026-12-14",
+   "event": "EIA counted 74"
+  },
+  {
+   "date": "2026-03",
+   "event": "US pellet makers other than Drax supplied"
+  }
+ ],
+ "biodiesel": [
+  {
+   "date": "2026-11",
+   "event": "US plants made 2,186 million gallons of renewable diesel"
+  },
+  {
+   "date": "2026-11",
+   "event": "US plants made 971 million gallons of biodiesel"
+  },
+  {
+   "date": "2026-11",
+   "event": "Makers and importers generated 7,649,299,403 D4 credits"
+  },
+  {
+   "date": "2026-10-22",
+   "event": "The D4 credit averaged USD 2.23"
+  },
+  {
+   "date": "2026-10-28",
+   "event": "Soybean oil on the Chicago market averaged"
+  },
+  {
+   "date": "2026-10-22",
+   "event": "Diamond Green Diesel, Valero's"
+  },
+  {
+   "date": "2026-03-27",
+   "event": "EPA projected what a gallon would cost"
+  },
+  {
+   "date": "2026-12-13",
+   "event": "California's Low Carbon Fuel"
+  },
+  {
+   "date": "2026-12-14",
+   "event": "US makers of biodiesel, renewable"
+  }
+ ],
+ "crude": [
+  {
+   "date": "2026-11-30",
+   "event": "US crude exports were 4,098 thousand"
+  },
+  {
+   "date": "2026-03-10",
+   "event": "The Energy Information Administration reported"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "The Netherlands took 638 thousand"
+  },
+  {
+   "date": "2026-11",
+   "event": "The Port of Corpus Christi counted"
+  },
+  {
+   "date": "2026-05-08",
+   "event": "Enbridge said its Ingleside terminal"
+  },
+  {
+   "date": "2026-11-09",
+   "event": "DHT Holdings said"
+  },
+  {
+   "date": "2026-12-08",
+   "event": "Trafigura said in its annual report"
+  },
+  {
+   "date": "2026-04",
+   "event": "US crude exports rose from 4,043"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "Sending crude from the US Gulf"
+  }
+ ],
+ "homesolar": [
+  {
+   "date": "2026-12-08",
+   "event": "The solar trade group counted 870 MW"
+  },
+  {
+   "date": "2026-11-24",
+   "event": "Federal estimates show that the fall"
+  },
+  {
+   "date": "2026-12-08",
+   "event": "A home solar system cost USD 3.38"
+  },
+  {
+   "date": "2026-11-24",
+   "event": "Homes paid 18.19 cents"
+  },
+  {
+   "date": "2026-11-04",
+   "event": "Sunrun added 22,957 subscribers"
+  },
+  {
+   "date": "2026-09-30",
+   "event": "Paying at the start for a system"
+  },
+  {
+   "date": "2026-12-08",
+   "event": "Prepaid leases, in which the home"
+  }
+ ]
+}

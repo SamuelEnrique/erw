@@ -219,8 +219,10 @@ class FitPicks(unittest.TestCase):
     def test_lng_draws_no_two_trends_on_one_terminal(self):
         entry = FIT.match("US LNG export terminals")
         rules = entry["own"]
-        self.assertEqual(rules[1].get("order"), "grew_most")
-        self.assertTrue(FIT.rule_matches(rules[1], {"source": "ERW", "table": "eia_lng_exports_monthly", "entity": "eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF", "variable": "export_volume"}))
+        # chain 975 (session 31016): what the plants can make stands second, before the terminals
+        self.assertEqual(rules[1]["table"], "us_lng_capacity_annual")
+        self.assertEqual(rules[2].get("order"), "grew_most")
+        self.assertTrue(FIT.rule_matches(rules[2], {"source": "ERW", "table": "eia_lng_exports_monthly", "entity": "eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF", "variable": "export_volume"}))
 
     def test_the_queue_draws_the_nation_s_flows_not_caiso_s_counts(self):
         """C8, queue try 2 of chain 930 (all four readers): CAISO's withdrawn count fell while its screening cut requests."""
@@ -228,7 +230,8 @@ class FitPicks(unittest.TestCase):
         tables = [r["table"] for r in entry["own"]]
         self.assertNotIn("iso_queue_snapshot_summary", tables)
         # C32 (queue try 3 of chain 930) took the dated withdrawal sums and the sample's size out of the niche's own series
-        self.assertEqual([r["measure"] for r in entry["own"]], ["US MW entering"])
+        # chain 975 (session 31002): the table C32 waited for, what became of the requests by the year they entered, leads
+        self.assertEqual([r["measure"] for r in entry["own"]], ["share withdrawn", "share reaching operation", "US MW entering"])
 
     def test_geothermal_draws_the_yearly_capacity_when_the_monthly_stands_level(self):
         """C12, geothermal try 1 of chain 930 (the agent writer): two trends, the capacity in operation listed with no values."""
@@ -256,9 +259,12 @@ class FitPicks(unittest.TestCase):
     def test_pellets_draw_the_plants_before_the_domestic_price(self):
         """C20, wood pellets try 1 of chain 930 (the agent writer): the plants operating not drawn."""
         entry = FIT.match("US wood pellet production for export")
-        # C38 (both readers of wood pellets try 2): the plants and the price at home are near; the export price alone is drawn
-        self.assertEqual([r["variable"] for r in entry["own"]], ["export_price"])
-        self.assertEqual([r["variable"] for r in entry["near"]], ["facilities", "domestic_price"])
+        # C38 (both readers of wood pellets try 2): the plants and the price at home are near; the export price alone was drawn,
+        # until chain 975 (session 31002) built the export tonnage C38 asked for, and the output of the grade power plants burn
+        self.assertEqual([r["variable"] for r in entry["own"]], ["export_quantity", "export_quantity", "production", "export_price"])
+        # chain 975 (session 31014): the customs record, whole and to the United Kingdom, leads; EIA's export sales are near
+        self.assertEqual([r["table"] for r in entry["own"]][:2], ["census_wood_pellet_exports_monthly"] * 2)
+        self.assertEqual([r["variable"] for r in entry["near"]], ["export_quantity", "export_quantity", "facilities", "domestic_price"])
 
     def test_the_queue_does_not_lead_with_a_dated_sum(self):
         """C32, both readers of queue try 3 of chain 930: 429,419 MW by withdrawal date against Berkeley Lab's >750 GW."""
@@ -268,7 +274,7 @@ class FitPicks(unittest.TestCase):
         self.assertNotIn("withdrawn_mw", own_vars)
         self.assertNotIn("withdrawn_count", own_vars)
         self.assertIn("withdrawn_mw", near_vars)
-        self.assertEqual(own_vars, ["mw_entered"])
+        self.assertEqual(own_vars, ["cohort_withdrawn_mw_pct", "cohort_operating_mw_pct", "mw_entered"])
 
     def test_time_to_connect_draws_ercot_s_wait_named_as_ercot_s(self):
         """C36 and C37, both readers of time to connect try 1 of chain 930: the wait in ERCOT against the nation's."""
@@ -282,7 +288,8 @@ class FitPicks(unittest.TestCase):
 
     def test_uranium_draws_three_charts_from_its_one_table(self):
         """C21, uranium try 1 of chain 930 (the agent writer): enrichment never drawn, two charts a table."""
-        self.assertEqual(FIT.match("Uranium and enrichment for US reactors").get("per_table"), 3)
+        # chain 975: four, so that the price of enrichment, the niche's own question, is drawn too (it stood fourth and was dropped)
+        self.assertEqual(FIT.match("Uranium and enrichment for US reactors").get("per_table"), 4)
         fits = [{"id": f"u{i}", "table": "eia_uranium_marketing_annual", "measure": m} for i, m in enumerate(["a", "b", "c", "d"])]
         self.assertEqual([f["id"] for f in FIT._count(fits, 3)], ["u0", "u1", "u2"])
         self.assertEqual([f["id"] for f in FIT._count(fits)], ["u0", "u1"])
@@ -726,7 +733,7 @@ class YearToDateOfFlows(unittest.TestCase):
         return [(f"{y}-{m:02d}-01", 10.0 * m + (y - 2024)) for y in (2024, 2025) for m in range(1, 13)] + [(f"2026-{m:02d}-01", 12.0 * m) for m in range(1, 9)]
 
     def test_a_count_generated_in_the_month_is_summed(self):
-        got = R.sr.year_to_date(self.vals(), "count", str, "cellulosic biofuel (D3) RINs generated in the month, United States (EPA)")
+        got = R.sr.year_to_date(self.vals(), "count", str, "cellulosic biofuel (D3) RINs generated in the month, imports included (EPA)")
         self.assertEqual(len(got), 1)
         self.assertIn("sum of January to August 2026: 432.0", got[0])
         self.assertIn("sum of January to August 2025: 368.0", got[0])
@@ -862,7 +869,8 @@ class PublicOfferingNotPrivate(unittest.TestCase):
 
     def test_the_assembly_calls_it(self):
         src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
-        self.assertIn('"capital": {"fact": public_offering_not_private(financings_word(', src)
+        # chain 975: with a checked store the lead is written from the table's own rows; without one, as before
+        self.assertIn('or public_offering_not_private(financings_word(', src)
 
 
 class HeldFigureOutOfTitle(unittest.TestCase):

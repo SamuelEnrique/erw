@@ -1,0 +1,31 @@
+{
+ "key": "rng",
+ "niche": "Renewable natural gas for transport (D3 RINs)",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.round",
+   "claim": "Sagepoint Energy: its latest funding round is Senior secured credit facility for its trucking business, Sagepoint Logistics, to buy heavy trucks and fueling equipment, not disclosed, 2026-08-05, from Power Sustainable Infrastructure Credit, which had earlier financed the expansion of its landfill RNG plants",
+   "url": "https://powersustainable.com/en/news/power-sustainable-infrastructure-credit-closes-financing-for-sagepoints-rng-fueled-logistics-platform/",
+   "said": "August 5, 2026 ... Power Sustainable Infrastructure Credit Manager L.P. (“PSIC”) recently closed a senior secured financing to support the launch and expansion of Sagepoint Logistics, the for-hire trucking business of Sagepoint Energy LLC (“Sagepoint”). The financing will fund the acquisition of a dedicated fleet of Class 8 heavy-duty trucks and related fueling infrastructure ... The transaction follows PSIC’s previously announced credit facility supporting the expansion of Sagepoint’s landfill RNG asset base. ... the PSIC facility provides additional capacity to expand the fleet"
+  },
+  {
+   "id": "c2.round",
+   "claim": "Neogenyx Fuels: its latest funding round is Purchase of a 30% equity interest at the forming of the joint venture with Ameresco, USD 400.0 million committed: USD 233.8 million was paid to Ameresco at closing, USD 57.9 million of it used to repay project debt, and the other USD 166.2 million goes into the venture, part at closing and the rest over time, 2026-05-12, from HASI (HA Sustainable Infrastructure Capital)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm",
+   "said": "At closing on May 12, 2026, we contributed our existing biogas operations and related assets and liabilities in exchange for a 70% equity interest, while HASI acquired a 30% interest through a $400.0 million cash commitment. Of this amount, (i) $233.8 million was paid to Ameresco at closing, of which $57.9 million, was used to pay existing project-level debt and approximately $5.4 million was used to pay fees, and (ii) a portion of the remaining $166.2 million was contributed to the joint venture at closing and the remainder thereof will be contributed over a period of time to fund the joint venture."
+  },
+  {
+   "id": "e1",
+   "claim": "on 2025-07-01: California's amended Low Carbon Fuel Standard took effect and set end dates for the extra credits that projects earn for methane kept out of the air. For projects that break ground after 31 December 2029, those credits end on 31 December 2040 where the gas is used in compressed gas vehicles, and on 31 December 2045 where the biomethane is made into hydrogen or electricity. For dairy and swine manure, pathways certified before 1 July 2025 may have three ten-year periods of them, and pathways certified from then to the end of 2029 may have two.",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/2025-07/atta1_finalcomparison_070125.pdf",
+   "said": "The effective date of the approved amendments is July 1, 2025. ... Avoided methane crediting for dairy and swine manure pathways ... certified before July 1, 2025, is limited to three consecutive 10 -years crediting periods ... certified on or after July 1, 2025, and before January 1, 2030, is limited to two consecutive 10-year crediting periods ... For pathways for bio-CNG, bio-LNG, and bio-L-CNG used in CNG vehicles associated with projects that break ground after December 31, 2029, the Executive Officer shall only approve avoided methane crediting through December 31, 2040. For pathways for biomethane used to produce hydrogen or electricity that break ground after December 31, 2029, the Executive Officer shall only approve avoided methane crediting through December 31, 2045."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"California's amended Low Carbon Fuel Standard took effect and set end dates for the extra credits that projects earn for methane kept out of the air. For projects that break ground after 31 December 2029, those credits end on 31 December 2040 where the gas is used in compressed gas vehicles, and on 31 December 2045 where the biomethane is made into hydrogen or electricity. For dairy and swine manure, pathways certified before 1 July 2025 may have three ten-year periods of them, and pathways certified from then to the end of 2029 may have two.\" is done, and nothing later changed it: The end dates stand. The Board's later amendment of the Fuel Standard, approved on 25 September 2025, concerns only the credits that hydrogen refueling stations earn for unused capacity.",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2025/acf_lcfs/uid.pdf",
+   "said": "The derating factors for LMD-HRI crediting within the LCFS regulation were modified. Hydrogen refueling stations approved for hydrogen refueling infrastructure (HRI) crediting receive credits for their unused refueling capacity ... at the public hearing held on September 25, 2025. ... At the conclusion of the hearing, Resolution 25-9 was approved ... and amending Cal. Code Regs., title 17, section 95486.3."
+  }
+ ]
+}

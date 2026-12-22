@@ -1,0 +1,199 @@
+{
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e17",
+   "claim": "on 2026-04-14: IONNA is to take over the running of Circle K's existing US charging sites and convert about 85 of them.",
+   "url": "https://www.ionna.com/news/ionna-and-circle-k-enter-partnership-to-expand-access-to-ev-charging-in-the-u-s-at-ionna-rechargeries-circle-k/",
+   "said": "IONNA, which will assume operation of sites across Circle K's existing U.S. charging portfolio, will rapidly convert and upgrade approximately 85 existing Circle K charging sites."
+  },
+  {
+   "id": "e17.state",
+   "claim": "the event \"IONNA is to take over the running of Circle K's existing US charging sites and convert about 85 of them.\" was followed on 2026-09-30: Over 40 Circle K locations were online with IONNA, and use of them had doubled after the upgrade.",
+   "url": "https://www.ionna.com/news/ionna-ranked-1-in-jd-power-study-as-network-more-than-doubles-size-during-2026/",
+   "said": "IONNA has already brought over 40 Circle K charging locations online, rapidly expanding charging options across one of America's largest convenience retail networks and doubling the usage of locations following upgrades to IONNA operations."
+  },
+  {
+   "id": "e18",
+   "claim": "on 2026-08-21: Walmart opened its 100th company-owned and operated fast charging site, at its store in Monument, Colorado, which put its chargers in 20 states.",
+   "url": "https://corporate.walmart.com/news/2026/08/21/walmart-energizes-100th-store-with-ev-fast-charging-in-monument-co",
+   "said": "Walmart celebrated the opening of its 100th company-owned and operated electric vehicle (EV) fast-charging site at the Walmart Supercenter ... Walmart EV Chargers are now available at 100 stores across 20 states."
+  },
+  {
+   "id": "e18.state",
+   "claim": "the event \"Walmart opened its 100th company-owned and operated fast charging site, at its store in Monument, Colorado, which put its chargers in 20 states.\" is done, and nothing later changed it: The site is open, and Walmart said it will go on adding more.",
+   "url": "https://corporate.walmart.com/news/2026/08/21/walmart-energizes-100th-store-with-ev-fast-charging-in-monument-co",
+   "said": "Walmart will continue expanding its network in markets where customers need greater access to convenient, dependable fast charging"
+  },
+  {
+   "id": "e19",
+   "claim": "on 2026-10-21: Tesla said its program that sells Superchargers to other owners, Supercharger for Business, had passed 600 stalls; its network had 84,465 Supercharger connectors at 8,904 stations worldwide at the end of September 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
+   "said": "Supercharger stations 7,753 8,182 8,463 8,704 8,904 Supercharger connectors 73,817 77,682 79,918 82,357 84,465 ... Our Supercharger for Business program also grew to over 600 stalls."
+  },
+  {
+   "id": "e19.state",
+   "claim": "the event \"Tesla said its program that sells Superchargers to other owners, Supercharger for Business, had passed 600 stalls; its network had 84,465 Supercharger connectors at 8,904 stations worldwide at the end of September 2026.\" is done, and nothing later changed it: The count is published, and Tesla said the customer-owned chargers let it grow the network further.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
+   "said": "These customer- owned chargers allow us to further scale the charging network"
+  },
+  {
+   "id": "e20",
+   "claim": "on 2026-12-03: ChargePoint reported its first quarter of positive adjusted EBITDA, USD 1.3 million against a loss of USD 19.4 million a year earlier, on revenue up 14% to USD 121 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1777393/000162828026077081/chpt8-kerfy2027q3exx991.htm",
+   "said": "Achieved first-ever positive quarterly non-GAAP adjusted EBITDA of $1.3 million, an improvement from a loss of $19.4 million year-over-year •Revenue grew 14% year-over-year to $121 million, above the guidance range"
+  },
+  {
+   "id": "e20.state",
+   "claim": "the event \"ChargePoint reported its first quarter of positive adjusted EBITDA, USD 1.3 million against a loss of USD 19.4 million a year earlier, on revenue up 14% to USD 121 million.\" is done, and nothing later changed it: The quarter is reported; under GAAP ChargePoint still lost USD 25.2 million in it, and it expects revenue of USD 110 million to USD 120 million in the next one.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1777393/000162828026077081/chpt8-kerfy2027q3exx991.htm",
+   "said": "Third quarter GAAP net loss was $25.2 million ... For the fourth fiscal quarter ending January 31, 2027, ChargePoint expects revenue of $110 million to $120 million."
+  },
+  {
+   "id": "e21",
+   "claim": "on 2026-07-29: ChargePoint reorganized its operations and cut its global workforce by about 10%, at a cost it put at about USD 6 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1777393/000177739326000057/chpt-20260728.htm",
+   "said": "On July 29, 2026, ChargePoint Holdings, Inc. (the \"Company\") implemented a reorganization of its operations including a reduction of the Company's current global workforce by approximately 10% (the \"Reorganization\"). The Company estimates the aggregate restructuring costs associated with the Reorganization to be approximately $6 million"
+  },
+  {
+   "id": "e21.state",
+   "claim": "the event \"ChargePoint reorganized its operations and cut its global workforce by about 10%, at a cost it put at about USD 6 million.\" was followed on 2026-12-03: About 127 people had gone, and the charges had come to USD 5.7 million for staff and USD 0.7 million for facilities by 31 October 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1777393/000162828026077173/chpt-20261031.htm",
+   "said": "a reduction of the Company's current global workforce of approximately 127 employees, or 10% of the Company's global workforce at the time ... during the nine months ended October 31, 2026 the Company incurred $5.7 million of employee severance, termination and employment-related exit costs and $0.7 million of facility exit costs."
+  },
+  {
+   "id": "e22",
+   "claim": "on 2026-09-28: ChargePoint agreed to pay USD 11,000,000 in cash to settle the securities class action over its past statements to investors.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1777393/000162828026063975/chpt-20260928.htm",
+   "said": "entered into a Settlement Term Sheet (the \"Term Sheet\") to settle the securities class action ... the Company will cause to be paid a total cash settlement payment of $11,000,000"
+  },
+  {
+   "id": "e22.state",
+   "claim": "the event \"ChargePoint agreed to pay USD 11,000,000 in cash to settle the securities class action over its past statements to investors.\" is still open as of 2026-12-03: The court has yet to approve it: the hearing on preliminary approval is set for 24 February 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1777393/000162828026077173/chpt-20261031.htm",
+   "said": "On October 29, 2026, Lead Plaintiffs moved for preliminary approval of the settlement, and the motion is set for hearing on February 24, 2027. The settlement remains subject to the NorCal Court's approval."
+  },
+  {
+   "id": "e23",
+   "claim": "on 2026-06-30: Revel, which runs fast charging sites in dense cities, became part of Voltera.",
+   "url": "https://gorevel.com/",
+   "said": "June 30th, 2026 Revel is now part of Voltera Together, we're building a scaled infrastructure platform to support the future of fleet and autonomous mobility."
+  },
+  {
+   "id": "e23.state",
+   "claim": "the event \"Revel, which runs fast charging sites in dense cities, became part of Voltera.\" was followed on 2026-12-10: The merged Voltera had 26 operating sites with 822 charging stalls, after opening 12 hubs in 2026, and is backed by EQT and Global Infrastructure Partners.",
+   "url": "https://www.volterapower.com/post/voltera-opens-12-charging-hubs-for-electric-ride-hail-robotaxi-fleets-in-2026",
+   "said": "Expansion brings Voltera's portfolio to 26 operating sites, with 822 charging stalls ... it opened 12 hubs in 2026 ... Voltera's expansion follows its merger with Revel earlier this year ... Backed by long-term partners EQT and Global Infrastructure Partners"
+  },
+  {
+   "id": "e24",
+   "claim": "on 2026-09-14: The North Carolina Department of Transportation awarded USD 14.4 million of its NEVI money to eight businesses to build and run charging stations in 14 locations.",
+   "url": "https://www.ncdot.gov/news/press-releases/Pages/2026/2026-09-11-ncdot-round-2-nevi-awards.aspx",
+   "said": "NCDOT awarded $14.4 million from North Carolina's share of the National Electric Vehicle Charging Infrastructure (NEVI) Program to eight businesses. Those businesses will construct and operate charging stations in 14 locations"
+  },
+  {
+   "id": "e24.state",
+   "claim": "the event \"The North Carolina Department of Transportation awarded USD 14.4 million of its NEVI money to eight businesses to build and run charging stations in 14 locations.\" is done, and nothing later changed it: The awards are made; the state expects its full NEVI network to be complete in three years.",
+   "url": "https://www.ncdot.gov/news/press-releases/Pages/2026/2026-09-11-ncdot-round-2-nevi-awards.aspx",
+   "said": "The full electric vehicle charging network funded through this program is expected to be complete in three years."
+  },
+  {
+   "id": "e25",
+   "claim": "on 2026-04-30: The Texas Transportation Commission authorized a competitive round of grants for fast charging stations in county seats and metropolitan areas, from the USD 323.08 million of federal formula money Texas was allocated over five years.",
+   "url": "https://www.txdot.gov/content/dam/docs/commission/2026/0430/7.pdf",
+   "said": "Texas was allocated $323.08 million in formula funds over five years to develop electric vehicle charging. ... the department is authorized to issue one or more RFGAs substantially in the form attached as Exhibit A to construct electric vehicle charging stations in county seats and metropolitan areas, and to award one or more grants"
+  },
+  {
+   "id": "e25.state",
+   "claim": "the event \"The Texas Transportation Commission authorized a competitive round of grants for fast charging stations in county seats and metropolitan areas, from the USD 323.08 million of federal formula money Texas was allocated over five years.\" is done, and nothing later changed it: The order passed on 30 April 2026.",
+   "url": "https://www.txdot.gov/content/dam/docs/commission/2026/0430/7.pdf",
+   "said": "Minute Order Number and Date Passed 117164 April 30, 2026"
+  },
+  {
+   "id": "e26",
+   "claim": "on 2026-01: The Washington State Department of Transportation awarded five companies USD 12.16 million of federal NEVI money for charging stations.",
+   "url": "https://wsdot.wa.gov/about/news/2026/wsdot-announces-1216-million-awards-expand-electric-vehicle-charging-across-washington",
+   "said": "The Washington State Department of Transportation has awarded five companies a total of $12.16 million in federal funding under the National Electric Vehicle Infrastructure Program to improve charging station access."
+  },
+  {
+   "id": "e26.state",
+   "claim": "the event \"The Washington State Department of Transportation awarded five companies USD 12.16 million of federal NEVI money for charging stations.\" was followed on 2026-10-20: The state opened a second round for all the money it had left, about USD 69 million of its roughly USD 71 million, with applications open until 19 October 2027.",
+   "url": "https://wsdot.wa.gov/sites/default/files/2026-10/WSDOT-NEVI-Round2-NOFO-RFP.pdf",
+   "said": "Washington State was allocated approximately $71 million in NEVI Formula Program funding ... NEVI Round 1 awards were announced in January 2026 ... WSDOT will award approximately $69 million (all remaining funding) in Round 2 NEVI. ... The window will open on October 20, 2026 and close a year later, on October 19, 2027."
+  },
+  {
+   "id": "e27",
+   "claim": "on 2026-05-28: The California Energy Commission announced USD 55.2 million for public fast chargers, in two application windows, paying up to USD 100,000 a port in the first.",
+   "url": "https://www.energy.ca.gov/news/2026-05/california-energy-commission-announces-over-55m-expand-public-ev-fast-charging",
+   "said": "today announced $55.2 million in new funding through the California Electric Vehicle Infrastructure Project (CALeVIP) to accelerate the installation of publicly available fast chargers ... The Oct. 7, 2026 to Jan. 14, 2027 window will offer incentives covering up to 100% of eligible installation costs for DC fast chargers, up to $100,000 per charging port. The Feb. 24, 2027 to May 27, 2027 window"
+  },
+  {
+   "id": "e27.state",
+   "claim": "the event \"The California Energy Commission announced USD 55.2 million for public fast chargers, in two application windows, paying up to USD 100,000 a port in the first.\" was followed on 2026-10-07: The first window opened with at least USD 28 million and takes applications through 14 January 2027.",
+   "url": "https://www.energy.ca.gov/news/2026-10/california-opens-28m-electric-vehicle-fast-charger-incentives",
+   "said": "is offering at least $28 million for direct-current fast chargers, with awards of up to $100,000 per charging port. Applications will be accepted Oct. 7, 2026, through Jan. 14, 2027."
+  },
+  {
+   "id": "e28",
+   "claim": "on 2026-10-01: The US Department of Agriculture's final rule for the Rural Energy for America Program (REAP) made electric vehicle chargers and charging stations ineligible.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-01/html/2026-20178.htm",
+   "said": "Rural Energy for America Program (REAP) AGENCY: Rural Business-Cooperative Service, USDA. ACTION: Final rule with comment period. ... flexible fuel pumps, electric vehicles, electric vehicle chargers and charging stations are identified as not eligible."
+  },
+  {
+   "id": "e28.state",
+   "claim": "the event \"The US Department of Agriculture's final rule for the Rural Energy for America Program (REAP) made electric vehicle chargers and charging stations ineligible.\" is done, and nothing later changed it: The rule took effect on 16 October 2026.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-01/html/2026-20178.htm",
+   "said": "This final rule is effective October 16, 2026."
+  },
+  {
+   "id": "e29",
+   "claim": "on 2026-02-18: The Environmental Protection Agency published its final rule rescinding the 2009 greenhouse gas endangerment finding and repealing all greenhouse gas standards for light-, medium- and heavy-duty vehicles.",
+   "url": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/final-rule-rescission-greenhouse-gas-endangerment",
+   "said": "finalized its rescission of the 2009 Greenhouse Gas Endangerment Finding ... EPA also finalized the repeal of all subsequent GHG emission standards from its regulations for light-, medium-, and heavy-duty on-highway vehicles and engines. ... (pdf) (1.88 MB, published February 18, 2026)"
+  },
+  {
+   "id": "e29.state",
+   "claim": "the event \"The Environmental Protection Agency published its final rule rescinding the 2009 greenhouse gas endangerment finding and repealing all greenhouse gas standards for light-, medium- and heavy-duty vehicles.\" was followed on 2026-03-19: California and a coalition of 25 attorneys general, with cities and counties, challenged the rule in the US Court of Appeals for the D.C. Circuit.",
+   "url": "https://oag.ca.gov/news/press-releases/president-trump-ignores-climate-science-law-will-hold-him-accountable-california",
+   "said": "today co-led a coalition of 25 attorneys general, the Governor of Pennsylvania,10 cities and counties in filing a petition challenging the U.S. Environmental Protection Agency's (EPA) rescission of the Endangerment Finding in the U.S. Court of Appeals for the D.C. Circuit."
+  },
+  {
+   "id": "e30",
+   "claim": "on 2026-09-30: The National Highway Traffic Safety Administration published a final rule recalibrating the fuel economy standards for cars and light trucks of model years 2022 to 2031.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-19964.htm",
+   "said": "The Safer Affordable Fuel-Efficient (SAFE) Vehicles Rule III for Model Years 2022 to 2031 Passenger Cars and Light Trucks AGENCY: National Highway Traffic Safety Administration (NHTSA). ACTION: Final rule. ... is substantially recalibrating the Corporate Average Fuel Economy (CAFE) program"
+  },
+  {
+   "id": "e30.state",
+   "claim": "the event \"The National Highway Traffic Safety Administration published a final rule recalibrating the fuel economy standards for cars and light trucks of model years 2022 to 2031.\" is done, and nothing later changed it: The rule took effect on 30 November 2026.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-19964.htm",
+   "said": "DATES: This rule is effective November 30, 2026."
+  },
+  {
+   "id": "e31",
+   "claim": "on 2026-11-18: Alpitronic Americas chose Fort Mill, South Carolina, for a USD 33.94 million factory for its Hypercharger fast chargers, with 70 new jobs.",
+   "url": "https://www.sccommerce.com/newsroom/alpitronic-americas-selects-york-county-first-south-carolina-operation",
+   "said": "The company's $33.94 million investment will create 70 new jobs. ... located at 3560 Stateview Blvd. in Fort Mill, Alpitronic will manufacture various chargers in its Hypercharger line"
+  },
+  {
+   "id": "e31.state",
+   "claim": "the event \"Alpitronic Americas chose Fort Mill, South Carolina, for a USD 33.94 million factory for its Hypercharger fast chargers, with 70 new jobs.\" is still open as of 2026-11-18: The factory is not yet running: first operations are expected in February 2027.",
+   "url": "https://www.sccommerce.com/newsroom/alpitronic-americas-selects-york-county-first-south-carolina-operation",
+   "said": "Initial operations are expected to be online in February 2027."
+  },
+  {
+   "id": "e32",
+   "claim": "on 2026-07-28: Nasdaq told Blink Charging that its shares still closed below the USD 1.00 minimum bid and gave it until 25 January 2027 to put that right.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1429764/000149315226034964/form8-k.htm",
+   "said": "had closed below the minimum $1.00 per share requirement for continued inclusion ... On July 28, 2026, the Company received a second notice (the \"Second Notice\") from Nasdaq indicating that, while the Company has not yet regained compliance with the Bid Price Rule, the Staff has determined that the Company is eligible for an additional 180 calendar day period, or until January 25, 2027"
+  },
+  {
+   "id": "e32.state",
+   "claim": "the event \"Nasdaq told Blink Charging that its shares still closed below the USD 1.00 minimum bid and gave it until 25 January 2027 to put that right.\" was followed on 2026-12-11: The company, now named Blink Energy, merged every 30 shares into one.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1429764/000149315226056447/form8-k.htm",
+   "said": "Blink Energy Co. (the \"Company\") filed a Certificate of Change ... to effectuate a 1-for-30 reverse stock split ... The Reverse Stock Split became effective at 12:01 a.m., Eastern Time, on Friday, December 11, 2026"
+  }
+ ]
+}

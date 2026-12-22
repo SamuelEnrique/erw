@@ -1,0 +1,127 @@
+{
+ "key": "uranium",
+ "niche": "Uranium and enrichment for US reactors",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c2.role",
+   "claim": "ConverDyn: what it does in the niche: Sells all the uranium hexafluoride made at the Metropolis, Illinois, conversion plant, the only one in the United States. In February 2026 the plant was projected to make more than 10 thousand tonnes of uranium hexafluoride in 2026, about 20% more than its planned output in 2024. Its NRC licence is valid until 2060. (as of 2026-02-10)",
+   "url": "https://prnewswire.com/news-releases/solstice-advanced-materials-announces-expansion-of-uranium-conversion-production-to-support-strong-nuclear-industry-customer-demand-302684108.html",
+   "said": "its Metropolis Works, Ill., facility is projected to produce over 10 kilotonnes (10 kt) of uranium hexafluoride (UF6) in 2026, which represents about a 20% increase from its planned output in 2024. ... Metropolis Works is the only UF6 conversion facility in the United States. ... ConverDyn, a partnership between Solstice and General Atomics, serves as the exclusive marketing agent for all UF₆ produced at the Metropolis Works facility, which holds a license from the U.S. Nuclear Regulatory Commission that is valid until 2060."
+  },
+  {
+   "id": "c3.role",
+   "claim": "Peninsula Energy: what it does in the niche: Owns the Lance uranium operation in Wyoming, which a cyber security incident reported on 23 November 2026 stopped. On 30 November it was preparing a staged restart: extraction within 3 to 5 days and full operations over the next 4 to 6 weeks, if the checks succeed. It kept its guidance of 500,000 to 600,000 pounds for 2027. (as of 2026-11-30)",
+   "url": "https://announcements.asx.com.au/asxpdf/20261130/pdf/0777cc8n2rjqp7.pdf",
+   "said": "its 100%-owned Lance Uranium Project in Wyoming, USA following the cyber security incident reported on 23 November 2026 ... is preparing to commence the staged start-up and re-commissioning of the Central Process Plant (CPP) and wellfield operations ... the Company expects to restart wellfield uranium extraction operations and the ion exchange uranium capture circuit within the next 3-5 days and progressively return to full operations over the next 4-6 weeks, subject to the successful completion of re-commissioning and operating system verification activities. ... previously stated production guidance for CY2027 of 500,000 - 600,000 pounds"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-02-10: Solstice Advanced Materials projected that its Metropolis, Illinois, plant would make more than 10 thousand tonnes of uranium hexafluoride in 2026, about 20% more than its planned output in 2024. It is the only plant in the United States that makes it.",
+   "url": "https://prnewswire.com/news-releases/solstice-advanced-materials-announces-expansion-of-uranium-conversion-production-to-support-strong-nuclear-industry-customer-demand-302684108.html",
+   "said": "its Metropolis Works, Ill., facility is projected to produce over 10 kilotonnes (10 kt) of uranium hexafluoride (UF6) in 2026, which represents about a 20% increase from its planned output in 2024. ... Metropolis Works is the only UF6 conversion facility in the United States."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Solstice Advanced Materials projected that its Metropolis, Illinois, plant would make more than 10 thousand tonnes of uranium hexafluoride in 2026, about 20% more than its planned output in 2024. It is the only plant in the United States that makes it.\" is still open as of 2026-12-22: The plant's nameplate is 17,600 tonnes of uranium a year, counted by the uranium in the product, while the projected output is counted as hexafluoride. It was shut from 2017 because of poor market conditions and restarted in July 2023.",
+   "url": "https://converdyn.com/facility/",
+   "said": "Expansion completed to raise nameplate capacity to 17,600 mtU as UF6 ... Temporary shutdown from 2017 to 2023 due to poor market conditions 2023 Successful restart of MTW in July 2023"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-06-02: Urenco USA announced that it will build a new enrichment plant at its site in Eunice, New Mexico, with 2.1 million SWU of capacity. That expands the only commercial enrichment plant in the United States by nearly 50%. The first cascades are to produce in 2032 and the last are to be installed through 2036. Urenco said that customers' new long-term contracts support the decision.",
+   "url": "https://www.urenco.com/news/usa/2026/urenco-usa-plans-significant-expansion-of-us-uranium-enrichment-capacity",
+   "said": "it will expand the capacity of the United States' only commercial uranium enrichment facility by nearly 50% ... This strategic, multi-billion-dollar investment will fund the construction of a new enrichment plant at Urenco USA's National Enrichment Facility, located in Eunice, New Mexico ... Urenco will install 2.1 million separative work units (SWU) of new enrichment capacity ... with the initial cascades starting production in 2032 and additional cascades installed through 2036 ... Their commitments through new long-term contracts support our investment decision"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Urenco USA announced that it will build a new enrichment plant at its site in Eunice, New Mexico, with 2.1 million SWU of capacity. That expands the only commercial enrichment plant in the United States by nearly 50%. The first cascades are to produce in 2032 and the last are to be installed through 2036. Urenco said that customers' new long-term contracts support the decision.\" was followed on 2026-08-18: Urenco held a groundbreaking ceremony with the US Secretary of Energy. It said its investment at the site will come to substantially more than USD 8 billion, and that the plant was developed without any public funding.",
+   "url": "https://urencousa.com/news/events/2026/urenco-usa-celebrates-future-expansion-with-us-secretary-of-energy",
+   "said": "groundbreaking ceremony attended by U.S. Secretary of Energy Chris Wright ... It is a commercial, world-class facility developed without any public funding. Our investment will now increase to substantially more than $8 billion at the site."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-06-23: EIA reported that US facilities produced about 2.1 million pounds of uranium concentrate in 2025, up from 657,000 pounds in 2024.",
+   "url": "https://www.eia.gov/uranium/production/annual/",
+   "said": "U.S. uranium production facilities produced about 2.1 million pounds of triuranium octoxide (U3O8) concentrate in 2025, a significant increase from the 657,000 pounds produced in 2024."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"EIA reported that US facilities produced about 2.1 million pounds of uranium concentrate in 2025, up from 657,000 pounds in 2024.\" was followed on 2026-11-20: Output then fell: EIA put the third quarter of 2026 at 243,673 pounds, 78% less than the second, mainly because the White Mesa mill said it would stop processing in June to rebuild its stock of ore. The figure may change: EIA is reviewing that report's data for inconsistencies and will post it again.",
+   "url": "https://www.eia.gov/uranium/production/quarterly/",
+   "said": "We are reviewing the report’s data for inconsistencies and will repost it when the review is complete. ... U.S. production of uranium concentrate (U3O8) in the third quarter of 2026 totaled 243,673 pounds U3O8, a 78% decrease from the second quarter of 2026 (1,087,504 pounds U3O8). The third quarter production decrease is primarily attributable to the White Mesa mill, which announced it would stop processing in June to rebuild its ore inventory."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-06-23: EIA listed five in situ recovery plants as operating at the end of 2025: Smith Ranch-Highland, of 5,500,000 pounds a year, Ross, of 3,000,000, Lost Creek, of 2,000,000, Alta Mesa, of 1,500,000, and Willow Creek, of 1,300,000.",
+   "url": "https://www.eia.gov/uranium/production/annual/uisl.php",
+   "said": "Alta Mesa Project Brooks, Texas 1,500,000 standby standby standby operating operating ... Lost Creek Project Sweetwater, Wyoming 2,000,000 operating operating operating operating Operating ... Smith Ranch-Highland Operation Converse, Wyoming 5,500,000 operating operating operating operating Operating ... Ross CPP Crook, Wyoming 3,000,000 standby standby standby operating Operating ... Willow Creek Project (Christensen Ranch and Irigaray) Campbell and Johnson, Wyoming 1,300,000 standby standby standby operating Operating"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"EIA listed five in situ recovery plants as operating at the end of 2025: Smith Ranch-Highland, of 5,500,000 pounds a year, Ross, of 3,000,000, Lost Creek, of 2,000,000, Alta Mesa, of 1,500,000, and Willow Creek, of 1,300,000.\" is still open as of 2026-12-22: Cameco says that commercial production at the largest of the five, Smith Ranch-Highland, has ceased, after its decision of 2016 to curtail it.",
+   "url": "https://www.cameco.com/businesses/uranium-operations/suspended/smith-ranch-highland",
+   "said": "As a result of our 2016 curtailment decision, commercial production has ceased."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-07-29: US reactor owners paid an average USD 108.70 per SWU for enrichment in 2025, up 11% from USD 97.66 in 2024, EIA reported. They bought 13 million SWU: 23% of it was of US origin and 77% foreign, with 26% from Russia, 18% from France, 14% from the United Kingdom and 8% from the Netherlands.",
+   "url": "https://www.eia.gov/uranium/marketing/",
+   "said": "The average price paid by the COOs for the 13 million SWU was $108.70 per SWU in 2025, up 11% from the $97.66 per SWU paid in 2024. In 2025, the U.S.-origin SWU share was 23%, and the foreign-origin SWU accounted for the remaining 77%. Foreign-origin SWU included 26% from Russia, 18% from France, 14% from the United Kingdom, and 8% from the Netherlands"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"US reactor owners paid an average USD 108.70 per SWU for enrichment in 2025, up 11% from USD 97.66 in 2024, EIA reported. They bought 13 million SWU: 23% of it was of US origin and 77% foreign, with 26% from Russia, 18% from France, 14% from the United Kingdom and 8% from the Netherlands.\" was followed on 2026-09-30: The spot price stood far above that average, at USD 203 per SWU on 30 September 2026. Contracts signed in earlier years are why the price Centrus bills typically lags the published prices by several years.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+   "said": "As of September 30, 2026, spot prices remained steady at $203 per SWU. ... Since our backlog includes contracts awarded to us in previous years, the average SWU price billed to customers typically lags published price indicators by several years."
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-10-30: Peninsula Energy reported that its Lance operation in Wyoming drummed 15,588 pounds of uranium in the quarter to 30 September 2026, against 17,385 pounds in its whole year to June 2026. It had withdrawn its guidance of 400,000 to 500,000 pounds for 2026 because output rose more slowly than expected, and wrote USD 50.1 million off its assets.",
+   "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/07601fk0319q7j.pdf",
+   "said": "No production guidance in place for CY2026. ... Non-cash impairment expense of US$50.1 million recognised for FY2026 ... the Company's previously announced CY2026 production guidance of 400,000 to 500,000 pounds of U O was withdrawn due to the slower-than- 3 8 expected ramp-up over the first half of the year. ... 1Q27 YTD 4Q26 3Q26 2Q26 1Q26 FY26 Sep-26 FY27 Jun-26 Mar-26 Dec-25 Sep-25 ... Pounds drummed 15,588 15,588 11,482 2,067 3,000 836 17,385"
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Peninsula Energy reported that its Lance operation in Wyoming drummed 15,588 pounds of uranium in the quarter to 30 September 2026, against 17,385 pounds in its whole year to June 2026. It had withdrawn its guidance of 400,000 to 500,000 pounds for 2026 because output rose more slowly than expected, and wrote USD 50.1 million off its assets.\" was followed on 2026-11-30: A cyber security incident reported on 23 November 2026 stopped Lance. A week later Peninsula expected to restart extraction within 3 to 5 days and to return to full operations over 4 to 6 weeks.",
+   "url": "https://announcements.asx.com.au/asxpdf/20261130/pdf/0777cc8n2rjqp7.pdf",
+   "said": "its 100%-owned Lance Uranium Project in Wyoming, USA following the cyber security incident reported on 23 November 2026 ... the Company expects to restart wellfield uranium extraction operations and the ion exchange uranium capture circuit within the next 3-5 days and progressively return to full operations over the next 4-6 weeks"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-11-02: Urenco USA said it had produced its first cylinder of LEU+ at its plant in New Mexico, which it calls the first commercial production of LEU+ in the Western world. LEU+ is uranium enriched to between 5% and 10%, against 3% to 5% in the fuel of most reactors today. Urenco plans more than 7 million SWU a year of capacity there over the next decade.",
+   "url": "https://www.urenco.com/news/uusa/2026/urenco-usa-produces-first-commercial-cylinder-of-leu-plus",
+   "said": "it has successfully completed production of its first product cylinder of low-enriched uranium plus (LEU+). This is the first commercial production of LEU+ in the Western world ... to expand its domestic enrichment production capacity to more than 7 million separative work units (SWU) over the next decade. ... Most commercial nuclear reactors operating today use fuel fabricated with low-enriched uranium (LEU), where the level of U-235 is raised to between 3-5%. In LEU+, the level of U-235 will be between 5-10%."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"Urenco USA said it had produced its first cylinder of LEU+ at its plant in New Mexico, which it calls the first commercial production of LEU+ in the Western world. LEU+ is uranium enriched to between 5% and 10%, against 3% to 5% in the fuel of most reactors today. Urenco plans more than 7 million SWU a year of capacity there over the next decade.\" is still open as of 2026-12-17: The first cylinder is made; the new plant is a plan, which Urenco restated on 17 December 2026 with construction from 2029.",
+   "url": "https://www.urenco.com/news/uusa/2026/urenco-usa-expands-us-uranium-enrichment-capacity-by-350000-swu-in-2026",
+   "said": "In 2029, Urenco USA will begin construction of a new enrichment plant at the facility and will install 2.1 million SWU of new enrichment capacity, with the initial cascades starting production in 2032 and additional cascades installed through 2036."
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-11-05: Centrus said that in the third quarter of 2026 it announced long-term contracts to supply HALEU to X-energy, Radiant and Antares, and LEU as well to X-energy. All three contracts include prepayments, to support the enrichment plants that Centrus is developing.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+   "said": "In the third quarter of 2026, Centrus announced additional commercial HALEU partnerships. The Company executed long-term supply agreements with X-energy to supply both LEU and HALEU, with Radiant to provide HALEU, and with Antares to provide HALEU. All three of these multi-year agreements include prepayments to Centrus to support the development of our domestic commercial enrichment facilities"
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"Centrus said that in the third quarter of 2026 it announced long-term contracts to supply HALEU to X-energy, Radiant and Antares, and LEU as well to X-energy. All three contracts include prepayments, to support the enrichment plants that Centrus is developing.\" was followed on 2026-11-12: Oklo signed definitive contracts to buy HALEU for up to five powerhouses.",
+   "url": "https://www.centrusenergy.com/news/oklo-centrus-secure-fuel-supply-for-aurora-powerhouse-deployment-in-ohio/",
+   "said": "FOR IMMEDIATE RELEASE: November 12, 2026 ... it has signed multiple definitive, multi-year contracts with Centrus Energy Corp. ... Oklo will make prepayments for future HALEU deliveries ... include enough HALEU to support up to five Aurora powerhouses for multiple years, with fuel deliveries from Centrus' American Centrifuge Plant in Pike County, Ohio, scheduled to begin in 2029. The HALEU purchase is supported by Meta's prepayment for future Oklo power production"
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-11-25: The NRC issued for public comment its draft environmental impact statement for Orano's planned enrichment plant near Oak Ridge, Tennessee. Its staff's preliminary recommendation is to issue the licence, unless safety issues require otherwise.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-24019.htm",
+   "said": "The U.S. Nuclear Regulatory Commission (NRC) is issuing for public comment a draft Environmental Impact Statement (EIS) regarding a license application from Orano Enrichment USA, LLC (Orano) to construct and operate a gaseous centrifuge uranium enrichment facility in Roane County, Tennessee. ... southwest of Oak Ridge, Tennessee ... The NRC staff's preliminary recommendation, unless safety issues mandate otherwise, is that the NRC issue the license to construct and operate the proposed enrichment facility to Orano."
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"The NRC issued for public comment its draft environmental impact statement for Orano's planned enrichment plant near Oak Ridge, Tennessee. Its staff's preliminary recommendation is to issue the licence, unless safety issues require otherwise.\" is still open as of 2026-12-10: The licence is not issued: Orano said the staff's preliminary recommendation is to issue it, subject to the separate safety review, and expected the NRC's review to conclude in mid-2027.",
+   "url": "https://www.orano.group/usa/en/our-news/news-releases/2026/orano-welcomes-nrc-staff-licensing-recommendation-included-in-draft-eis-for-project-ike",
+   "said": "the staff's preliminary recommendation is that the NRC issue Orano a license to construct and operate the Project IKE uranium enrichment facility, unless the NRC's ongoing separate Safety Review mandates otherwise. The NRC's accelerated licensing review process is expected to conclude in mid-2027."
+  }
+ ]
+}

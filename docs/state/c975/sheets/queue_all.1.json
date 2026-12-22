@@ -1,0 +1,313 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Piq Energy: what it does in the niche: Sells software that runs power system studies, and lets project developers model withdrawal and cluster scenarios to see how their share of grid costs moves from one study round to the next. (as of 2026-12-21)",
+   "url": "https://www.piqenergy.com/",
+   "said": "Model hundreds of withdrawal and cluster scenarios to see how your cost allocation shifts across study rounds, so you can identify the best path to interconnection - potentially saving millions in queue deposits."
+  },
+  {
+   "id": "c1.status",
+   "claim": "Piq Energy: is Private, today",
+   "url": "https://claivc.substack.com/p/clai-ventures-invests-in-piq-energy",
+   "said": "Today, we are pleased to announce our investment in PIQ Energy, a San Francisco-based company building an agentic grid planning platform that automates the power system studies needed to connect new energy and large load projects to the grid. ... The seed round was led by Active Impact Investments, with participation from Cisco Foundation, New Climate Ventures, and others, and we are glad to be investing alongside them."
+  },
+  {
+   "id": "c1.owner",
+   "claim": "Piq Energy: its named investors include Active Impact Investments (lead of the seed round), Cisco Foundation, New Climate Ventures and CLAI Ventures",
+   "url": "https://claivc.substack.com/p/clai-ventures-invests-in-piq-energy",
+   "said": "Today, we are pleased to announce our investment in PIQ Energy, a San Francisco-based company building an agentic grid planning platform that automates the power system studies needed to connect new energy and large load projects to the grid. ... The seed round was led by Active Impact Investments, with participation from Cisco Foundation, New Climate Ventures, and others, and we are glad to be investing alongside them."
+  },
+  {
+   "id": "c1.round",
+   "claim": "Piq Energy: its latest funding round is Seed, USD 5 million, 2026-07-08",
+   "url": "https://www.piqenergy.com/article/piq-energy-raises",
+   "said": "Piq raises $5M seed round Oversubscribed round to help unlock grid bottleneck Seed fundraising announcement Author: Date: Jul 8, 2026"
+  },
+  {
+   "id": "c2.role",
+   "claim": "ThinkLabs AI: what it does in the niche: Sells AI models of the grid that run interconnection studies for utilities; it reports about 4 GW of large load flexibility and interconnection studies run in minutes at one large North American utility. (as of 2026-12-21)",
+   "url": "https://thinklabs.ai/resources",
+   "said": "Interconnection studies that took months now run in minutes Major North American investor-owned utility · Transmission Planning ~4 GW of large load flexibility and interconnection studies run in minutes. Previously months."
+  },
+  {
+   "id": "c2.status",
+   "claim": "ThinkLabs AI: is Private, today",
+   "url": "https://thinklabs.ai/about",
+   "said": "We're backed by a $28 million Series A led by Energy Impact Partners, with Southern California Edison among our first customers. Backed by Energy Impact Partners led our $28 million Series A, with participation from NVentures, NVIDIA's venture capital arm, and Edison International."
+  },
+  {
+   "id": "c2.owner",
+   "claim": "ThinkLabs AI: its named investors include Energy Impact Partners (lead of the Series A), NVentures (NVIDIA's venture capital arm) and Edison International",
+   "url": "https://thinklabs.ai/about",
+   "said": "We're backed by a $28 million Series A led by Energy Impact Partners, with Southern California Edison among our first customers. Backed by Energy Impact Partners led our $28 million Series A, with participation from NVentures, NVIDIA's venture capital arm, and Edison International."
+  },
+  {
+   "id": "c2.round",
+   "claim": "ThinkLabs AI: its latest funding round is Series A, USD 28 million, 2026-03, from led by Energy Impact Partners",
+   "url": "https://www.activeimpactinvestments.com/insights/aint-no-mountain-high-enough-3h3pj-dlyml-cerzg-wkwga-dtp7n-wc6br-fjwla-emcs7-ck2zn-efhy9-xagsp",
+   "said": "Mar 4 Written by Kelley MacDonald Three Fund III companies recently closed significant Series A rounds. ThinkLabs raised $28M USD led by Energy Impact Partners"
+  },
+  {
+   "id": "c3.role",
+   "claim": "GridUnity: what it does in the niche: Sells software that manages interconnection requests from start to finish for grid operators, utilities and transmission owners. (as of 2026-12-21)",
+   "url": "https://www.gridunity.com/about",
+   "said": "GridUnity is the industry leader in interconnection life cycle management, delivering cutting-edge software solutions that eliminate bottlenecks in the interconnection process ... Adoption by leading ISOs, RTOs, utilities, and transmission owners"
+  },
+  {
+   "id": "c4.role",
+   "claim": "Pearl Street Technologies: what it does in the niche: Sells software that automates interconnection studies for grid operators and developers; it says operators have contracted it for more than 500 GW and that it has modeled more than 2000 generation and storage projects. (as of 2026-12-21)",
+   "url": "https://pearlstreettechnologies.com/",
+   "said": "500+ GW contracted by ISOs to automate interconnection processes 2000+ Projects Modeled more than 2000 generation and storage projects"
+  },
+  {
+   "id": "c4.status",
+   "claim": "Pearl Street Technologies: is Subsidiary, today",
+   "url": "https://pearlstreettechnologies.com/",
+   "said": "By Pearl Street Technologies, a Part of Enverus"
+  },
+  {
+   "id": "c4.owner",
+   "claim": "Pearl Street Technologies: is owned by Enverus",
+   "url": "https://www.prnewswire.com/news-releases/undo-the-queue-enverus-acquires-pearl-street-technologies-to-solve-for-a-more-reliable-resilient-grid-302401156.html",
+   "said": "AUSTIN, Texas, March 13, 2025 /PRNewswire/ -- Enverus, the most trusted energy-dedicated SaaS company announced today that it has acquired Pearl Street Technologies, a leading provider of automation solutions that streamline interconnection studies for transmission providers, utilities and energy developers."
+  },
+  {
+   "id": "c5.role",
+   "claim": "Clearway Energy Group: what it does in the niche: Develops, owns and operates clean power projects that must pass through interconnection queues; it reports 14 GW of gross operating capacity, of which it owns 11 GW, and projects developed or operated in 35 states. (as of 2026-12-21)",
+   "url": "https://www.clearwayenergygroup.com/",
+   "said": "35 States where we develop or operate projects Impact 14 GW Gross operating capacity (we own 11 GW)"
+  },
+  {
+   "id": "c5.status",
+   "claim": "Clearway Energy Group: is Private, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1567683/000110465926033918/tm261444-3_def14a.htm",
+   "said": "CEG, which is equally owned by TotalEnergies SE (\"TotalEnergies\") and funds comprising Global Infrastructure Partners III (\"GIP\") (an indirect subsidiary of BlackRock, Inc.), controls more than 50% of the combined voting power of our common stock"
+  },
+  {
+   "id": "c5.owner",
+   "claim": "Clearway Energy Group: is owned by TotalEnergies SE and funds of Global Infrastructure Partners III (part of BlackRock), in equal shares",
+   "url": "https://www.sec.gov/Archives/edgar/data/1567683/000110465926033918/tm261444-3_def14a.htm",
+   "said": "CEG, which is equally owned by TotalEnergies SE (\"TotalEnergies\") and funds comprising Global Infrastructure Partners III (\"GIP\") (an indirect subsidiary of BlackRock, Inc.), controls more than 50% of the combined voting power of our common stock"
+  },
+  {
+   "id": "c6.role",
+   "claim": "Nira Energy: what it does in the niche: Sells software that developers use to choose sites and make queue decisions before and during interconnection studies; it reports more than 100 developers as users and more than 700 GW of projects modeled. (as of 2026-12-21)",
+   "url": "https://www.niraenergy.com/",
+   "said": "100+ Developers Use Nira Energy 700+ GW Projects Modeled ... Enable Generation Developers to make smarter siting and queue decisions"
+  },
+  {
+   "id": "c6.status",
+   "claim": "Nira Energy: is Private, today",
+   "url": "https://www.prnewswire.com/news-releases/nira-energy-partners-with-energize-capital-to-scale-transmission-automation-software-302467710.html",
+   "said": "DENVER, May 29, 2025 /PRNewswire/ -- Nira Energy, a leader in transmission automation software, and Energize Capital, a leading climate-focused investment firm, today announced a strategic partnership to scale Nira's platform to meet rising operational demands of the transmission industry. ... As part of the partnership, Energize's Tyler Lancaster and Mark Tomasovic have joined Nira's Board of Directors"
+  },
+  {
+   "id": "c6.owner",
+   "claim": "Nira Energy: its named investors include Energize Capital (two seats on the board)",
+   "url": "https://www.prnewswire.com/news-releases/nira-energy-partners-with-energize-capital-to-scale-transmission-automation-software-302467710.html",
+   "said": "DENVER, May 29, 2025 /PRNewswire/ -- Nira Energy, a leader in transmission automation software, and Energize Capital, a leading climate-focused investment firm, today announced a strategic partnership to scale Nira's platform to meet rising operational demands of the transmission industry. ... As part of the partnership, Energize's Tyler Lancaster and Mark Tomasovic have joined Nira's Board of Directors"
+  },
+  {
+   "id": "c6.round",
+   "claim": "Nira Energy: its latest funding round is Strategic partnership with Energize Capital, which took two board seats, not disclosed, 2025-05-29, from Energize Capital",
+   "url": "https://www.prnewswire.com/news-releases/nira-energy-partners-with-energize-capital-to-scale-transmission-automation-software-302467710.html",
+   "said": "DENVER, May 29, 2025 /PRNewswire/ -- Nira Energy, a leader in transmission automation software, and Energize Capital, a leading climate-focused investment firm, today announced a strategic partnership to scale Nira's platform to meet rising operational demands of the transmission industry. ... As part of the partnership, Energize's Tyler Lancaster and Mark Tomasovic have joined Nira's Board of Directors"
+  },
+  {
+   "id": "c7.role",
+   "claim": "Tapestry: what it does in the niche: Makes HyperQ, an AI tool that PJM uses to review the large volume of applications in its interconnection process. (as of 2026-08-03)",
+   "url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20260803-over-700-new-generation-projects-accepted-into-first-cycle-of-reformed-interconnection-process.pdf",
+   "said": "This includes HyperQ, an AI-enabled tool developed by Google's Tapestry to help review large volumes of application data."
+  },
+  {
+   "id": "c7.status",
+   "claim": "Tapestry: is Subsidiary, today",
+   "url": "https://x.company/projects/tapestry/",
+   "said": "Tapestry is Google X's moonshot for the electric grid."
+  },
+  {
+   "id": "c7.owner",
+   "claim": "Tapestry: is owned by Google X",
+   "url": "https://x.company/projects/tapestry/",
+   "said": "Tapestry is Google X's moonshot for the electric grid."
+  },
+  {
+   "id": "c8.role",
+   "claim": "Siemens AG: what it does in the niche: Makes PSS E, planning software used for interconnection studies, which it sells to project developers and grid operators to vet requests before they enter the queue. (as of 2026-12-21)",
+   "url": "https://www.siemens.com/global/en/products/energy/grid-software/planning/pss-software/pss-e.html",
+   "said": "IPPs can match results of ISO/RTO interconnection evaluations to improve proposal vetting & chance of success ... ISO/RTOs can reduce quantity and maximize quality of received proposals"
+  },
+  {
+   "id": "c8.status",
+   "claim": "Siemens AG: is Public, listed as Frankfurt (Xetra): SIE, today",
+   "url": "https://www.siemens.com/en-us/company/investor-relations/share-bonds-rating/basic-data-key-share-figures/",
+   "said": "Today, Siemens shares are listed on the stock exchange in Frankfurt am Main in the regulated market (Prime Standard) and traded on the Xetra platform. ... Stock exchange member code SIE"
+  },
+  {
+   "id": "c9.role",
+   "claim": "GE Vernova: what it does in the niche: Makes PSLF, software for power flow and stability studies used by transmission planners, grid operators and utilities, for systems of up to 125,000 buses. (as of 2026-12-21)",
+   "url": "https://www.gevernova.com/consulting/pslf",
+   "said": "GE Vernova's PSLF software delivers power flow and transient stability for systems up to 125,000 buses, built for transmission planners, ISOs, and utilities."
+  },
+  {
+   "id": "c9.status",
+   "claim": "GE Vernova: is Public, listed as NYSE: GEV, today",
+   "url": "https://www.gevernova.com/news/press-releases/ge-vernova-declares-fourth-quarter-2026-dividend",
+   "said": "CAMBRIDGE, Mass. (September 30, 2026) - GE Vernova (NYSE: GEV) today announced that its Board of Directors has declared a $0.50 per share quarterly dividend."
+  },
+  {
+   "id": "c10.role",
+   "claim": "PowerWorld Corporation: what it does in the niche: Sells power system simulation software; it reports more than 1,000 customers in 70 countries, among them utilities, grid operators and generation developers. (as of 2026-12-21)",
+   "url": "https://www.powerworld.com/company/history",
+   "said": "We now have over 1,000 customers in 70 countries, representing electric utilities, independent system operators, government agencies, generation and transmission developers, power marketers and traders, legal and policy consultants, and academia."
+  },
+  {
+   "id": "c11.role",
+   "claim": "California Independent System Operator (CAISO): what it does in the niche: Runs California's interconnection queue: it scores each request, decides which may go on to study, and starts its Cluster 16 study on 14 January 2027. (as of 2026-10-16)",
+   "url": "https://www.caiso.com/notices/preliminary-cluster-16-interconnection-queue-posted",
+   "said": "During this window, projects will be scored to determine which will be eligible to proceed to validation and ultimately participate in the Cluster 16 cluster study which begins on Jan. 14, 2027."
+  },
+  {
+   "id": "c11.status",
+   "claim": "California Independent System Operator (CAISO): is Nonprofit, today",
+   "url": "https://www.caiso.com/legal-regulatory/legal-policies",
+   "said": "The ISO is a nonprofit public benefit corporation operating under these bylaws, incorporation documents and enabling legislation."
+  },
+  {
+   "id": "c12.role",
+   "claim": "Electric Reliability Council of Texas (ERCOT): what it does in the niche: Runs the Texas grid and its Batch Zero study of large loads, from which it disqualified 18 requests of 11,237 MW after checking them, leaving 344 of 180,072 MW. (as of 2026-12-16)",
+   "url": "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF",
+   "said": "Total qualified (including energized Large Loads): 344 Large Loads, 180,072 Peak MW Disqualified following verification: 18 Large Loads, 11,237 Peak MW (12 Base, 6 Studied)"
+  },
+  {
+   "id": "c12.status",
+   "claim": "Electric Reliability Council of Texas (ERCOT): is Nonprofit, today",
+   "url": "https://interchange.puc.texas.gov/Documents/27706_331_879033.PDF",
+   "said": "ERCOT is a membership-based 501(c)(4) nonprofit corporation, governed by a board of directors and subject to oversight by the Public Utility Commission of Texas and the Texas Legislature."
+  },
+  {
+   "id": "c13.role",
+   "claim": "PowerGEM: what it does in the niche: Sells grid simulation software and studies used to test whether a new project's power can be delivered, which it offers as a way to clear interconnection queues; it says all US system operators use it. (as of 2026-12-21)",
+   "url": "https://www.power-gem.com/",
+   "said": "Trusted by all U.S. system operators and the industry's largest utilities, power producers, developers, consultants and traders ... Evaluate the deliverability and economic viability of new development projects to de-clutter interconnection queues."
+  },
+  {
+   "id": "c13.status",
+   "claim": "PowerGEM: is Private, today",
+   "url": "https://www.ta.com/news/powergem-secures-strategic-growth-investment-from-general-atlantic-and-announces-acquisition-of-telos-energy/",
+   "said": "PowerGEM, LLC, has secured a strategic growth investment from General Atlantic, a leading global investor, through its BeyondNetZero fund focused on the energy transition. ... General Atlantic's BeyondNetZero will join TA Associates (TA), a PowerGEM investor since 2024, in supporting the company's mission"
+  },
+  {
+   "id": "c13.owner",
+   "claim": "PowerGEM: its named investors include TA Associates (since 2024) and General Atlantic, through its BeyondNetZero fund",
+   "url": "https://www.ta.com/news/powergem-secures-strategic-growth-investment-from-general-atlantic-and-announces-acquisition-of-telos-energy/",
+   "said": "PowerGEM, LLC, has secured a strategic growth investment from General Atlantic, a leading global investor, through its BeyondNetZero fund focused on the energy transition. ... General Atlantic's BeyondNetZero will join TA Associates (TA), a PowerGEM investor since 2024, in supporting the company's mission"
+  },
+  {
+   "id": "c13.round",
+   "claim": "PowerGEM: its latest funding round is Strategic growth investment, not disclosed, 2026-05-14, from General Atlantic, through its BeyondNetZero fund",
+   "url": "https://www.ta.com/news/powergem-secures-strategic-growth-investment-from-general-atlantic-and-announces-acquisition-of-telos-energy/",
+   "said": "Date May 14, 2026 PowerGEM Secures Strategic Growth Investment from General Atlantic ... PowerGEM, LLC, has secured a strategic growth investment from General Atlantic, a leading global investor, through its BeyondNetZero fund focused on the energy transition. ... General Atlantic's BeyondNetZero will join TA Associates (TA), a PowerGEM investor since 2024, in supporting the company's mission"
+  },
+  {
+   "id": "c14.role",
+   "claim": "Paces: what it does in the niche: Helps power and data center developers decide which sites to pursue from data on power, permitting and land; it says nearly 200 developers rely on it. (as of 2026-12-21)",
+   "url": "https://www.paces.com/",
+   "said": "Paces helps power developers decide which projects to pursue. Its power, permitting and land analysis draws on 300+ datasets and proprietary insights, is reviewed by in-house experts and arrives in days. Nearly 200 renewable energy, independent power and data center developers rely on Paces to find, evaluate and diligence their projects."
+  },
+  {
+   "id": "c14.status",
+   "claim": "Paces: is Private, today",
+   "url": "https://www.paces.com/news/paces-raises-11-million-to-accelerate-clean-energy-development",
+   "said": "BROOKLYN, N.Y., July 24, 2024 - Paces, the leading GIS and data platform accelerating renewable energy project development, today announced the successful completion of its Series A funding round, raising $11 million. This round, led by Navitas Capital, with participation from Suffolk Technologies and MCJ Collective, and existing investors Resolute Ventures, Soma Capital, and Y Combinator"
+  },
+  {
+   "id": "c14.owner",
+   "claim": "Paces: its named investors include Navitas Capital (lead of the Series A), Suffolk Technologies, MCJ Collective, Resolute Ventures, Soma Capital and Y Combinator",
+   "url": "https://www.paces.com/news/paces-raises-11-million-to-accelerate-clean-energy-development",
+   "said": "BROOKLYN, N.Y., July 24, 2024 - Paces, the leading GIS and data platform accelerating renewable energy project development, today announced the successful completion of its Series A funding round, raising $11 million. This round, led by Navitas Capital, with participation from Suffolk Technologies and MCJ Collective, and existing investors Resolute Ventures, Soma Capital, and Y Combinator"
+  },
+  {
+   "id": "c14.round",
+   "claim": "Paces: its latest funding round is Series A, USD 11 million, 2024-07-24, from led by Navitas Capital",
+   "url": "https://www.paces.com/news/paces-raises-11-million-to-accelerate-clean-energy-development",
+   "said": "BROOKLYN, N.Y., July 24, 2024 - Paces, the leading GIS and data platform accelerating renewable energy project development, today announced the successful completion of its Series A funding round, raising $11 million. This round, led by Navitas Capital, with participation from Suffolk Technologies and MCJ Collective, and existing investors Resolute Ventures, Soma Capital, and Y Combinator"
+  },
+  {
+   "id": "c15.role",
+   "claim": "GridCARE: what it does in the niche: Sells software that looks for spare capacity in the existing grid which ordinary interconnection studies miss, so that data centers can connect sooner; it reports work on more than 2 GW of new AI computing load. (as of 2026-05-15)",
+   "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+   "said": "identify capacity that traditional interconnection processes cannot see. The platform compresses interconnection timelines from years to months ... GridCARE is now engaged in Al factory power acceleration projects spanning more than a dozen markets and over 2 GW of new Al compute capacity."
+  },
+  {
+   "id": "c15.status",
+   "claim": "GridCARE: is Private, today",
+   "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+   "said": "GridCARE, the pioneer of Power Acceleration for Al, today announced the closing of its $64 million oversubscribed Series A financing"
+  },
+  {
+   "id": "c15.owner",
+   "claim": "GridCARE: its named investors include Sutter Hill Ventures and John Doerr (leads of the Series A), National Grid Partners, Future Energy Ventures, Emerson Collective, Stanford University, Xora, Aina Ventures, Overture, Acclimate Ventures and Clearvision Ventures",
+   "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+   "said": "The oversubscribed round led by Sutter Hill Ventures and John Doerr ... Additional participants include utility strategics National Grid Partners and Future Energy Ventures; Laurene Powell Jobs' Emerson Collective; Stanford University; and existing investors Xora, Aina Ventures, Overture, Acclimate Ventures, and Clearvision Ventures"
+  },
+  {
+   "id": "c15.round",
+   "claim": "GridCARE: its latest funding round is Series A, USD 64 million, 2026-05, from led by Sutter Hill Ventures and John Doerr",
+   "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+   "said": "15.05.2026 Share: FEV participates in GridCARE's $64 Million Series A with Leading Al and Energy Investors. The oversubscribed round led by Sutter Hill Ventures and John Doerr ... GridCARE, the pioneer of Power Acceleration for Al, today announced the closing of its $64 million oversubscribed Series A financing"
+  },
+  {
+   "id": "c16.role",
+   "claim": "GridStrong: what it does in the niche: Sells software that tests the models project owners must hand in, across an operator's whole interconnection queue, and reports pass or fail against that operator's rules. (as of 2026-12-21)",
+   "url": "https://www.gridstrong.ai/",
+   "said": "Automated model quality testing across the interconnection queue, tested against the operator's own rulebook, with pass or fail and the evidence delivered into the operator's systems."
+  },
+  {
+   "id": "c16.status",
+   "claim": "GridStrong: is Private, today",
+   "url": "https://www.prnewswire.com/news-releases/gridstrong-secures-10m-in-seed-funding-to-automate-grid-compliance-and-reliability-302558254.html",
+   "said": "NEW YORK, Sept. 17, 2025 /PRNewswire/ -- GridStrong, the all-in-one platform for automating electric grid compliance and operations, today announced it has raised an oversubscribed seed funding round ... The $10 million round was led by Congruent Ventures with participation from Energize Capital, along with strategic investments from Engie Renewables North America and other major utilities."
+  },
+  {
+   "id": "c16.owner",
+   "claim": "GridStrong: its named investors include Congruent Ventures (lead of the seed round), Energize Capital and Engie Renewables North America",
+   "url": "https://www.prnewswire.com/news-releases/gridstrong-secures-10m-in-seed-funding-to-automate-grid-compliance-and-reliability-302558254.html",
+   "said": "NEW YORK, Sept. 17, 2025 /PRNewswire/ -- GridStrong, the all-in-one platform for automating electric grid compliance and operations, today announced it has raised an oversubscribed seed funding round ... The $10 million round was led by Congruent Ventures with participation from Energize Capital, along with strategic investments from Engie Renewables North America and other major utilities."
+  },
+  {
+   "id": "c16.round",
+   "claim": "GridStrong: its latest funding round is Seed, USD 10 million, 2025-09-17, from led by Congruent Ventures",
+   "url": "https://www.prnewswire.com/news-releases/gridstrong-secures-10m-in-seed-funding-to-automate-grid-compliance-and-reliability-302558254.html",
+   "said": "NEW YORK, Sept. 17, 2025 /PRNewswire/ -- GridStrong, the all-in-one platform for automating electric grid compliance and operations, today announced it has raised an oversubscribed seed funding round ... The $10 million round was led by Congruent Ventures with participation from Energize Capital, along with strategic investments from Engie Renewables North America and other major utilities."
+  },
+  {
+   "id": "c17.role",
+   "claim": "LandGate: what it does in the niche: Sells site selection data for energy projects, with its own studies of how much power can be taken at more than 21,000 US grid connection points. (as of 2026-12-21)",
+   "url": "https://www.landgate.com/",
+   "said": "Proprietary offtake capacity studies at 21,000+ Points of Interconnection across the US."
+  },
+  {
+   "id": "c17.status",
+   "claim": "LandGate: is Subsidiary, today",
+   "url": "https://www.landgate.com/about-us",
+   "said": "LandGate, a Wood Mackenzie business, is the leading provider of data solutions for site selection, origination, development, financing, and market analysis of energy and infrastructure projects"
+  },
+  {
+   "id": "c17.owner",
+   "claim": "LandGate: is owned by Wood Mackenzie",
+   "url": "https://www.landgate.com/about-us",
+   "said": "LandGate, a Wood Mackenzie business, is the leading provider of data solutions for site selection, origination, development, financing, and market analysis of energy and infrastructure projects"
+  },
+  {
+   "id": "c18.role",
+   "claim": "Cleanview: what it does in the niche: Sells data on planned solar, wind and battery projects in the major interconnection queues and names the developer behind each; it counts 403 developers so far. (as of 2026-12-21)",
+   "url": "https://cleanview.co/",
+   "said": "Every planned solar, wind and battery project in the major interconnection queues, with the developer behind each one. 403 developers identified and counting."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "key": "pellets",
+ "niche": "US wood pellet production for export",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.owner",
+   "claim": "Highland Pellets, LLC: its named investors include OIC, formerly Orion Energy Partners, which funded it in 2020 and calls the investment current; the page names no other backer",
+   "url": "https://oic.com/investments/highland-pellets",
+   "said": "Highland Pellets is a company OIC has funded. Focus subsector: Renewable Fuels. Investment date: 2020. The investment is current. ... Highland Pellets Closes $135 Million Capital Partnership with Orion Energy Partners"
+  },
+  {
+   "id": "c2.status",
+   "claim": "Mitsubishi Corporation: is Public, listed as Tokyo: 8058, today",
+   "url": "https://indexes.nikkei.co.jp/en/nkave/index/component",
+   "said": "Components:Nikkei Stock Average (Nikkei 225) ... Trading Companies Code Company Name ... 8058 MITSUBISHI CORP."
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "key": "pellets",
+ "niche": "US wood pellet production for export",
+ "geography": "United States",
+ "by": "mender lng pellets",
+ "day": "2026-12-21",
+ "companies": [
+  {
+   "name": "Enviva, LLC",
+   "owner": {
+    "value": "A-ENV Funding LP, a vehicle of the private equity firm American Industrial Partners, with 43.0% of the units at 6 December 2024; the page does not name the other holders",
+    "url": "https://www.sec.gov/Archives/edgar/data/1592057/000110465924128584/tm2430857d1_sc13d.htm",
+    "said": "AIP VIII Cayman GP is a private equity fund affiliated with the private equity firm commonly known as American Industrial Partners. ... Immediately prior to the effectiveness of the LLC Conversion, Lightship III directly held 32,230,491 shares of Common Stock representing 43.0% of the outstanding Common Stock ... Lightship III transferred all of the Common Units that it held to A-ENV Funding ... A-ENV Funding directly holds 32,230,491 Common Units and each of (1) A-ENV Funding; (2) A-ENV GP, as general partner of A-ENV Funding; (3) Global Corp Holding, as sole member of A-ENV GP; (4) AIP VIII Cayman GP, as general partner of Global Corp Holding",
+    "publisher": "A-ENV Funding LP and American Industrial Partners (SEC filing)",
+    "as": "investors"
+   },
+   "not_found": {
+    "role": "not looked up again: the store holds this cell",
+    "status": "not looked up again: the store holds this cell",
+    "round": "not looked up again: the store holds this cell"
+   }
+  },
+  {
+   "name": "Fram Renewable Fuels, LLC",
+   "not_found": {
+    "role": "not looked up again: the store holds this cell",
+    "status": "framfuels.com pages, the SEC filings of Enviva and the pages of sbp-cert.org: none says who owns it or whether it is private",
+    "owner": "framfuels.com pages, the SEC filings of Enviva and the pages of sbp-cert.org: none says who owns it or whether it is private",
+    "round": "framfuels.com pages, the SEC filings of Enviva and the pages of sbp-cert.org: none says who owns it or whether it is private"
+   }
+  },
+  {
+   "name": "Highland Pellets, LLC",
+   "not_found": {
+    "role": "not looked up again: the store holds this cell",
+    "status": "highland-pellets.com and highlandllcgroup.com do not serve their robots file to the reader (HTTP 202); the Sustainable Biomass Program audit report of 2021 and the Arkansas air permit name no owner and do not say it is private",
+    "owner": "highland-pellets.com and highlandllcgroup.com do not serve their robots file to the reader (HTTP 202); the Sustainable Biomass Program audit report of 2021 and the Arkansas air permit name no owner and do not say it is private",
+    "round": "not looked up again: the store holds this cell"
+   }
+  },
+  {
+   "name": "RWE AG",
+   "not_found": {
+    "role": "Enviva's annual reports for 2020 and 2021 name a customer only as RWE, not which RWE company; RWE's own biomass pages and its Amer plant page do not say where the pellets come from; sbp-cert.org lists RWE companies without origins",
+    "status": "not looked up again: the store holds this cell",
+    "owner": "not looked up again: the store holds this cell",
+    "round": "not looked up again: the store holds this cell"
+   }
+  },
+  {
+   "name": "Sumitomo Corporation",
+   "role": {
+    "value": "Contracted with Enviva's sponsor to take 250,000 tonnes of wood pellets a year for 15 years from 2021, for new biomass power plants in Japan",
+    "url": "https://www.sec.gov/Archives/edgar/data/1592057/000159205719000003/eva-20181231x10k.htm",
+    "said": "Our sponsor has executed the following take-or-pay off-take contacts to supply new biomass power plants in Japan: ... A 15-year, 250,000 MTPY contact with Sumitomo Corporation commencing in 2021",
+    "publisher": "Enviva Partners, LP (SEC filing)",
+    "as_of": "2018-12-31"
+   },
+   "not_found": {
+    "status": "not looked up again: the store holds this cell",
+    "owner": "not looked up again: the store holds this cell",
+    "round": "not looked up again: the store holds this cell"
+   }
+  },
+  {
+   "name": "Mitsubishi Corporation",
+   "role": {
+    "value": "Contracted with Enviva in 2018 to take 180,000 tonnes of wood pellets a year for 15 years from 2022",
+    "url": "https://www.sec.gov/Archives/edgar/data/1592057/000159205719000003/eva-20181231x10k.htm",
+    "said": "During the year ended December 31, 2018, we have executed the following new take-or-pay off-take contracts: ... A 15-year, 180,000 MTPY contract with Mitsubishi Corporation commencing in 2022",
+    "publisher": "Enviva Partners, LP (SEC filing)",
+    "as_of": "2018-12-31"
+   },
+   "not_found": {
+    "status": "mitsubishicorp.com refused the reader (robots file, HTTP 403); no other primary page read says it",
+    "owner": "mitsubishicorp.com refused the reader (robots file, HTTP 403); no other primary page read says it",
+    "round": "mitsubishicorp.com refused the reader (robots file, HTTP 403); no other primary page read says it"
+   }
+  },
+  {
+   "name": "Orsted",
+   "status": {
+    "value": "Public",
+    "url": "https://via.ritzau.dk/ir-files/13560592/15149012/29185/Orsted%20CA%20No.%2009.pdf",
+    "said": "Ørsted's shares are listed on Nasdaq Copenhagen (Orsted).",
+    "publisher": "Orsted A/S (company announcement, Ritzau)",
+    "ticker": "Nasdaq Copenhagen: ORSTED"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "not_found": {
+    "role": "not looked up again: the store holds this cell"
+   }
+  }
+ ],
+ "plants": [
+  {
+   "plant": "Greenwood, South Carolina",
+   "owner": "Enviva, LLC",
+   "url": "https://www.envivabiomass.com/our-process/locations/plants/",
+   "said": "Our Plants Our manufacturing facilities operate 24/7 across the U.S. Southeast ... Greenwood, SC",
+   "publisher": "Enviva, LLC",
+   "counted": 1
+  }
+ ],
+ "events": [
+  {
+   "gap": "Highland FR asked Arkansas to raise the output limit in the air permit",
+   "date": "2026-05-13",
+   "what": "Highland FR asked Arkansas to raise the output limit in the air permit of its Pine Bluff pellet mill from 150,000 to 180,000 tonnes of pellets a year.",
+   "kind": "licence or permit",
+   "parties": "Highland FR, LLC; Arkansas Division of Environmental Quality",
+   "law": "",
+   "rank": 2,
+   "state": {
+    "is": "followed",
+    "date": "2026-09-15",
+    "what": "Arkansas approved Highland FR's air permit 0684-AOP-R1, the revision asked for, and lists it as active.",
+    "url": "https://www.adeq.state.ar.us/home/pdssql/p_permit_details_air.aspx?PmtNbr=0684-AOP-R1",
+    "said": "Details for Permit Number: 0684-AOP-R1 ... Permit Status Code: A - Active ... Facility Name: Highland FR LLC ... Date Approved: 9/15/2026",
+    "publisher": "Arkansas Division of Environmental Quality"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.highland-pellets.com/",
+   "why": "the robots file answers HTTP 202: Highland Pellets' status and owner"
+  },
+  {
+   "url": "https://www.highlandllcgroup.com/",
+   "why": "the robots file answers HTTP 202: the group Highland Pellets may belong to"
+  },
+  {
+   "url": "https://www.mitsubishicorp.com/",
+   "why": "the robots file answers HTTP 403: Mitsubishi Corporation's listing"
+  }
+ ]
+}

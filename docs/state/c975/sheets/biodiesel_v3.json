@@ -1,0 +1,325 @@
+{
+ "key": "biodiesel",
+ "niche": "Renewable diesel and biodiesel made in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.owner",
+   "claim": "Grapevine Energy Holdings (was Global Clean Energy Holdings): is owned by Its former term loan lenders and CTCI",
+   "url": "https://www.sec.gov/Archives/edgar/data/748790/000121390025074670/ea0251950-8k_global.htm",
+   "said": "(a) 4/9ths (44.4%) to Holders of Allowed Term Loan Claims; and (b) 5/9ths (55.6%) to CTCI; and (ii) 100% of common units (the “New Common Equity,” and together with the New Preferred Equity, the “New Equity”) to Holders of Allowed Term Loan Claims"
+  },
+  {
+   "id": "c2.owner",
+   "claim": "Western Dubuque Biodiesel: is owned by Its unit holders",
+   "url": "https://www.wdbiodiesel.net/investor-materials/",
+   "said": "Since the nature of the material is confidential to Western Dubuque Biodiesel LLC., and its Unit Holders, the quarterly letters and financials will not be posted for public view. ... has implemented a Qualified Matching Service or trading platform to assist investors in buying or selling WDB Units ... The Board of Directors will need to approve the transfer consistent with the operating agreement before any transfer is allowed."
+  },
+  {
+   "id": "c3.owner",
+   "claim": "Terviva: its named investors include Nomura",
+   "url": "https://www.terviva.com/news",
+   "said": "8/5/25 Nomura announces investment in Terviva"
+  },
+  {
+   "id": "c4.owner",
+   "claim": "Topsoe: is owned by Topsøe Holding of the Topsøe family (about 68 percent), Dahlia Investment (about 29 percent) and employees (about 2 percent)",
+   "url": "https://www.topsoe.com/about/corporate-governance",
+   "said": "Topsoe A/S is owned by Topsøe Holding A/S (~68%), Dahlia Investment Pte. Ltd. (~29%), and company employees through the Employee Share Program (~2%). ... Topsøe Holding A/S is wholly owned by the Topsøe family."
+  },
+  {
+   "id": "c5.owner",
+   "claim": "Hawaii Renewables: is owned by Par Pacific (63.5 percent), and Mitsubishi and ENEOS through Alohi Renewable Energy (36.5 percent)",
+   "url": "https://www.sec.gov/Archives/edgar/data/821483/000082148326000022/parr-20260930.htm",
+   "said": "Hawaii Renewables, LLC (“Hawaii Renewables”), our joint venture with Alohi Renewable Energy LLC (“Alohi”), an entity owned by Mitsubishi Corporation and ENEOS Corporation ... we held a 63.5% ownership interest in Hawaii Renewables, and Alohi held the remaining 36.5% ownership interest"
+  },
+  {
+   "id": "c6.owner",
+   "claim": "St. Bernard Renewables: is owned by PBF Energy and Enilive US, a subsidiary of Eni (half each)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000041/pbf-20260930.htm",
+   "said": "our 50-50 equity method investment, St. Bernard Renewables LLC (“SBR”), which owns the biorefinery co-located with our Chalmette refinery in Louisiana (the “Renewable Diesel Facility”), together with our partner, Enilive US Inc., a subsidiary of Eni SpA"
+  },
+  {
+   "id": "c7.role",
+   "claim": "Heartwell Renewables: what it does in the niche: Building a plant at Hastings, Nebraska, to make 80 million gallons a year of renewable diesel from tallow supplied by Cargill. In October 2025 Love's put its opening in the second half of 2026, two years after the first date of July 2024. (as of 2025-10-16)",
+   "url": "https://www.loves.com/heartwell-renewables/heartwell-renewables-news/2025/october/heartwell-renewables-expected-to-open-next-year",
+   "said": "Despite construction delays, a cutting-edge renewable diesel refinery being built east of Hastings is expected to open in the second half of 2026. ... Cargill remains part of the project as the provider of the primary feedstock, tallow. ... The plant originally was scheduled to open in July 2024 ... Once open, the renewable diesel processing facility is expected to initially produce 80 million gallons per year."
+  },
+  {
+   "id": "c7.owner",
+   "claim": "Heartwell Renewables: is owned by The Love's Family of Companies",
+   "url": "https://www.loves.com/heartwell-renewables/heartwell-renewables-news/2025/october/heartwell-renewables-expected-to-open-next-year",
+   "said": "The Love’s Family of Companies has taken full ownership of the Heartwell Renewables project ... Originally part of a joint venture, Cargill remains part of the project as the provider of the primary feedstock, tallow."
+  },
+  {
+   "id": "c8.role",
+   "claim": "Bunge Chevron Ag Renewables: what it does in the niche: Makes soybean oil at Destrehan, Louisiana, and Cairo, Illinois, that can be turned into renewable diesel, biodiesel and aviation fuel. (as of 2025-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm",
+   "said": "Chevron holds a 50 percent working interest in Bunge Chevron Ag Renewables LLC, which produces soybean oil from processing facilities in Destrehan, Louisiana, and Cairo, Illinois. Soybean oil can be used as a renewable feedstock to make renewable diesel, biodiesel and sustainable aviation fuel."
+  },
+  {
+   "id": "c8.owner",
+   "claim": "Bunge Chevron Ag Renewables: is owned by Chevron (50 percent) and Bunge",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm",
+   "said": "Chevron holds a 50 percent working interest in Bunge Chevron Ag Renewables LLC, which produces soybean oil from processing facilities in Destrehan, Louisiana, and Cairo, Illinois."
+  },
+  {
+   "id": "c9.role",
+   "claim": "FutureFuel: what it does in the niche: Makes biodiesel beside its chemicals at Batesville, Arkansas. The plant, idle a year before, sold 12.5 million gallons in the third quarter of 2026, and still lost money on them: the biofuel segment's gross loss was USD 9,829 thousand, against USD 2,419 thousand. Across the company, derivatives cost a net USD 8,695 thousand in the quarter. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337298/000143774926035902/ff20260930_10q.htm",
+   "said": "Total gains and losses on derivative instruments ... amounted to a net loss of $8,695 (including loss settlements of $8,253) ... Biofuel Segment ... (in thousands, except percentages) Three Months Ended September 30, ... Gross loss $ (9,829 ) $ (2,419 ) ... During the third quarter of 2025, the facility was idled ... sales volume increased by 11.3 million gallons to 12.5 million gallons in the third quarter of 2026"
+  },
+  {
+   "id": "c10.role",
+   "claim": "Archer-Daniels-Midland (ADM): what it does in the niche: Oilseed crusher that also makes biodiesel. In the third quarter of 2026 its crushing profit rose by USD 298 million on a year before, and profit in refined products rose 82 percent, largely on North American biodiesel margins. ADM credits both to demand from the federal blending rule and to higher global energy prices. (as of 2026-11-03)",
+   "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708426000054/adm-ex991_20260930xq3.htm",
+   "said": "Crushing operating profit increased by $298 million compared to the prior year quarter ... The constructive margin environment continued to be driven by higher domestic demand resulting from the Renewable Volume Obligation (RVO) policy finalized in March of this year, combined with higher global energy prices. ... Refined Products and Other operating profit was 82% higher compared to the prior year quarter. The year-over-year increase was largely attributable to favorable North American biodiesel margins, including mark-to-market and timing impacts, driven by higher domestic demand resulting from the RVO policy finalization, combined with higher global energy prices."
+  },
+  {
+   "id": "c11.role",
+   "claim": "HF Sinclair: what it does in the niche: Refiner that makes renewable diesel at two sites in Wyoming and one in New Mexico. Its Renewables segment sold 63 million gallons in the third quarter of 2026 and earned USD 123 million before interest and tax, after a loss of USD 55 million a year before; USD 30 million of that came from a higher value put on its stocks. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1915657/000191565726000071/dinoex99109-30x2026.htm",
+   "said": "Renewables segment income before interest and income taxes was $123 million for the third quarter of 2026 compared to a loss of $55 million for the third quarter of 2025. Excluding the Lower of cost or market inventory valuation adjustment benefit of $30 million, the segment reported Adjusted EBITDA of $109 million in the third quarter of 2026 ... Total sales volumes were 63 million gallons for the third quarter of 2026 ... HF Sinclair produces renewable diesel at two of its facilities in Wyoming and also at its facility in New Mexico."
+  },
+  {
+   "id": "c12.owner",
+   "claim": "LanzaJet: its named investors include IAG, Shell, Groupe ADP, LanzaTech and Mitsui",
+   "url": "https://www.lanzajet.com/news-insights/lanzajet-announces-47m-in-new-capital-and-first-close-of-equity-round-at-650m-pre-money-valuation",
+   "said": "The round is co-led by IAG and Shell, with participation from Groupe ADP, LanzaTech, and Mitsui - all existing shareholders"
+  },
+  {
+   "id": "c12.round",
+   "claim": "LanzaJet: its latest funding round is Senior secured notes, first closing, USD 10,000,000 of up to USD 25,000,000, 2026-10-14, from Future Solution Investments",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843724/000162828026066526/amci-20261014.htm",
+   "said": "Future Solution Investments LLC (\"FSI\"), an entity affiliated with a large existing stockholder of the Company, as purchaser and collateral agent, pursuant to which LanzaJet issued $10,000,000 aggregate principal amount of senior secured notes on the Tranche 1 Closing Date and may issue up to $25,000,000 aggregate principal amount of senior secured notes in total"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-10-22: Wholesale diesel, on the New York futures market, averaged USD 4.33 a gallon in the third quarter of 2026, against USD 2.35 a year before.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026066795/a9302026exh9901earningsrel.htm",
+   "said": "Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 Renewable Diesel New York Mercantile Exchange ULS diesel (dollars per gallon) $ 4.33 $ 2.35 $ 3.66 $ 2.30"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Wholesale diesel, on the New York futures market, averaged USD 4.33 a gallon in the third quarter of 2026, against USD 2.35 a year before.\" is still open as of 2026-12-17: Supply was cut in the Middle East and Russia, EIA says: seaborne diesel flows ran 11 percent below 2025 from March to September, and Gulf refineries still run low because of attacks in the conflict with Iran and limits on shipping through the Strait of Hormuz. EIA expects US diesel refining margins to fall in 2027.",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
+   "said": "Global seaborne diesel flows increased in October and November following disruptions in the Middle East and Russia that kept diesel flows 11% lower from March to September of this year compared with the same period in 2025. ... Refineries in the Middle East are operating at low utilization rates because of attacks in the conflict with Iran and shipping constraints through the Strait of Hormuz, a key chokepoint for global oil trade. ... we expect U.S. net exports of diesel and U.S. diesel refining margins to decrease in 2027"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-09-14: US retail diesel averaged USD 6.29 a gallon on 14 September 2026, the highest since EIA began the series in 1994, before inflation.",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68164",
+   "said": "As of Monday, September 14, U.S. retail diesel prices averaged $6.29 per gallon (gal) ... the number is the highest on record in nominal price terms since EIA started publishing this series in 1994."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"US retail diesel averaged USD 6.29 a gallon on 14 September 2026, the highest since EIA began the series in 1994, before inflation.\" is still open as of 2026-12-08: EIA expects retail diesel to average USD 5.21 a gallon in 2026 and USD 4.66 in 2027, after USD 3.66 in 2025.",
+   "url": "https://www.eia.gov/outlooks/steo/report/petro_prod.php",
+   "said": "Release Date: December 8, 2026 ... Petroleum Products 2024 2025 2026projected 2027projected ... Retail diesel fuel price (dollars per gallon) 3.76 3.66 5.21 4.66"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-03-02: Iran closed the Strait of Hormuz, and tanker rates from the Middle East to Asia rose that month to the highest since at least November 2005.",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67386",
+   "said": "In March 2026, tanker rates for Very Large Crude Carriers (VLCCs) leaving the Middle East to Asia were the highest since at least November 2005, when data were first recorded. The price increase followed Iran's closure of the Strait of Hormuz on March 2."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Iran closed the Strait of Hormuz, and tanker rates from the Middle East to Asia rose that month to the highest since at least November 2005.\" was followed on 2026-12-15: US retail diesel rose from USD 3.722 a gallon in February 2026 to USD 5.501 in April and USD 6.291 in September, and averaged USD 5.905 in November.",
+   "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMD_EPD2D_PTE_NUS_DPG&f=M",
+   "said": "2026 3.523 3.722 4.921 5.501 5.600 5.024 4.955 5.462 6.291 6.252 5.905 ... Release Date: 12/15/2026"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-11-10: Darling Ingredients, Valero's partner in Diamond Green Diesel, said its fuel segment earned USD 709.8 million more in nine months of 2026 than a year before, for four reasons, all at the venture: more volume, federal tax credits for production, dearer RINs after EPA's rule for 2026 and 2027, and higher diesel prices. The venture booked about USD 503.0 million of the tax credits, against USD 392.1 million a year before.",
+   "url": "https://www.sec.gov/Archives/edgar/data/916540/000091654026000029/dar-20261003.htm",
+   "said": "the DGD Joint Venture recorded approximately $503.0 million and $392.1 million of production tax credits ... was $674.3 million, an increase of $709.8 million or 1,999.4% as compared to the same period in fiscal 2025. The increase in operating income was due to a combination of factors, including an increase in production and sales volumes and production tax credits recognized at the DGD Joint Venture, increases in RINs values in connection with the EPA finalizing the rulemaking process for renewable volume obligations for 2026-27 and an increase in diesel prices which resulted in higher sales prices and margins for the DGD Joint Venture as compared to the same period in fiscal 2025."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Darling Ingredients, Valero's partner in Diamond Green Diesel, said its fuel segment earned USD 709.8 million more in nine months of 2026 than a year before, for four reasons, all at the venture: more volume, federal tax credits for production, dearer RINs after EPA's rule for 2026 and 2027, and higher diesel prices. The venture booked about USD 503.0 million of the tax credits, against USD 392.1 million a year before.\" is done, and nothing later changed it: Valero put a size on two of them for its Renewable Diesel segment over the same nine months: dearer products, chiefly renewable diesel, added about USD 2.6 billion, and dearer feedstocks took away about USD 1.1 billion.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026067679/vlo-20260930.htm",
+   "said": "An increase in product prices, primarily renewable diesel, had a favorable impact of approximately $2.6 billion. ... An increase in the cost of the feedstocks that we process had an unfavorable impact of approximately $1.1 billion."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-03-27: EPA counted about 2,514 million D4 and D5 credits left over from 2024 that fuel suppliers can still use, up from 1,012 million a year before, and took the same number as its projection for 2026 and 2027.",
+   "url": "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf",
+   "said": "Projected Effective RFS Standard RIN Type Carryover RINsa ... Non-cellulosic advanced biofuelb D4+D5 2,513,591,893 ... Table 1.8.3-1: Number of Available Carryover RINs History (million RINs) ... 2023 70 13 1,124 1,012 1,278 341 2,472 1,366 2024 72 17 2,514 2,514 1,296 1,067 3,882 3,602"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"EPA counted about 2,514 million D4 and D5 credits left over from 2024 that fuel suppliers can still use, up from 1,012 million a year before, and took the same number as its projection for 2026 and 2027.\" is still open as of 2026-10-16: Exemptions for small refineries have since freed 770 million more credits of all kinds, which refiners can use in 2026 and after. EPA has proposed to take them back through higher requirements.",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/10/16/2026-21155.txt",
+   "said": "For the 2025 compliance year, the number of RINs that need to be retired to meet the 2025 RFS obligations is 770 million RINs fewer than the EPA projected in the Set 2 Rule. ... obligated parties will be able to use the RFS program's carryover RIN provisions to roll these RINs forward to the 2026 compliance year and beyond. ... The EPA is therefore proposing to remedy that disruption through the required retirement of the 770 million RINs"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-07-10: The IRS raised the most a gallon can earn under the 45Z clean fuel credit to USD 1.09 for 2026, from USD 1.00, for a plant that meets its wage and apprentice rules.",
+   "url": "https://www.sec.gov/Archives/edgar/data/916540/000091654026000029/dar-20261003.htm",
+   "said": "on July 10, 2026, the Internal Revenue Service released Notice 2026-41, announcing the 2026 calendar year inflation adjustment factor ... Specifically, the base credit for on-road transportation fuel is increased to $1.09 per gallon (from $1.00 per gallon) and SAF is $1.09 per gallon for amounts produced in 2026 ... provided the fuel is produced at a qualified facility meeting the prevailing wage and apprenticeship requirements. ... the IR Act's 45Z"
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"The IRS raised the most a gallon can earn under the 45Z clean fuel credit to USD 1.09 for 2026, from USD 1.00, for a plant that meets its wage and apprentice rules.\" is still open as of 2026-12-21: The credit goes to the maker of the fuel and is scaled by an emissions factor for each fuel. It covers fuel made in the US and sold by 31 December 2029, and since 2026 only from feedstock of the US, Mexico or Canada.",
+   "url": "https://www.irs.gov/credits-deductions/clean-fuel-production-credit",
+   "said": "The credit is for clean transportation fuel produced domestically and sold between January 1, 2025 and December 31, 2029. ... any clean transportation fuel produced after December 31, 2025 must be exclusively derived from feedstocks either produced or grown in the United States, Mexico, or Canada. ... The credit is equal to the product of: the applicable amount per gallon (or gallon equivalent) for any transportation fuel that is produced by the taxpayer at a qualified facility, and sold by the taxpayer in a qualified sale during the taxable year, and the emissions factor for such fuel"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-12-13: California's Low Carbon Fuel Standard credits changed hands at an average of USD 90.93 a tonne in the week of 7 to 13 December 2026.",
+   "url": "https://ww2.arb.ca.gov/resources/documents/weekly-lcfs-credit-transfer-activity-reports",
+   "said": "LCFS Weekly Snapshot December 7, 2026 - December 13, 2026 ... Average Price3 ($/MT) $90.93"
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"California's Low Carbon Fuel Standard credits changed hands at an average of USD 90.93 a tonne in the week of 7 to 13 December 2026.\" is done, and nothing later changed it: The credit averaged USD 80.60 a tonne in the third quarter of 2026, against USD 53.36 a year before.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026066795/a9302026exh9901earningsrel.htm",
+   "said": "Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 ... California Low-Carbon Fuel Standard carbon credit (dollars per metric ton) 80.60 53.36 71.43 57.30"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-10-28: Soybean oil on the Chicago market averaged USD 0.70 a pound in the third quarter of 2026, against USD 0.53 a year before.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000037/psx-20260930.htm",
+   "said": "Three Months Ended September 30 Nine Months Ended September 30 2026 2025 2026 2025 ... Chicago Board of Trade (CBOT) soybean oil (dollars per pound) $ 0.70 0.53 0.67 0.49"
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"Soybean oil on the Chicago market averaged USD 0.70 a pound in the third quarter of 2026, against USD 0.53 a year before.\" is done, and nothing later changed it: Waste fats rose as well: used cooking oil on the Gulf Coast averaged USD 0.76 a pound in the quarter against USD 0.62, and tallow USD 0.75 against USD 0.62.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026066795/a9302026exh9901earningsrel.htm",
+   "said": "Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 ... U.S. Gulf Coast (USGC) used cooking oil (dollars per pound) 0.76 0.62 0.74 0.56 ... USGC fancy bleachable tallow (dollars per pound) 0.75 0.62 0.73 0.56"
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-11: US plants made 2,186 million gallons of renewable diesel in the first eight months of 2026, up from 1,895 million a year before and above the 2,067 million of 2024.",
+   "url": "https://www.eia.gov/totalenergy/data/monthly/pdf/sec10_9.pdf",
+   "said": "Table 10.4b Renewable Diesel Fuel Overview ... Productiona,d Imports Exports ... 8-Month Total ..... NA NA 52,038 2,186 286 475 9,989 ... 2025 8-Month Total ..... NA NA 45,119 1,895 248 1,559 8,681 ... 2024 8-Month Total ..... NA NA 49,212 2,067 270 9,572"
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"US plants made 2,186 million gallons of renewable diesel in the first eight months of 2026, up from 1,895 million a year before and above the 2,067 million of 2024.\" is done, and nothing later changed it: The year 2025 was a fall: output of 2,946 million gallons after 3,194 million in 2024, and imports of 3,393 thousand barrels after 12,394 thousand.",
+   "url": "https://www.eia.gov/totalenergy/data/monthly/pdf/sec10_9.pdf",
+   "said": "Table 10.4b Renewable Diesel Fuel Overview ... Productiona,d Imports Exports ... 76,054 3,194 418 12,394 ... 70,147 2,946 385 3,393 14,888"
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-11: US plants made 971 million gallons of biodiesel in the first eight months of 2026, up from 775 million a year before but still below the 1,099 million of 2024.",
+   "url": "https://www.eia.gov/totalenergy/data/monthly/pdf/sec10_8.pdf",
+   "said": "Table 10.4a Biodiesel Overview ... Productiona Imports Exports ... 8-Month Total ..... 126 2 23,119 971 124 663 1,208 ... 2025 8-Month Total ..... 100 1 18,457 775 99 414 1,553 ... 2024 8-Month Total ..... 142 2 26,158 1,099 140 7,808 3,255"
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"US plants made 971 million gallons of biodiesel in the first eight months of 2026, up from 775 million a year before but still below the 1,099 million of 2024.\" is done, and nothing later changed it: The year 2025 was a fall: output of 1,151 million gallons after 1,671 million in 2024, and imports of 821 thousand barrels after 10,231 thousand.",
+   "url": "https://www.eia.gov/totalenergy/data/monthly/pdf/sec10_8.pdf",
+   "said": "Table 10.4a Biodiesel Overview ... Productiona Imports Exports ... 216 3 39,795 1,671 213 10,231 4,303 5,928 ... 149 2 27,402 1,151 147 821 1,868 -1,047"
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-11: The US exported 9,989 thousand barrels of renewable diesel in the first eight months of 2026, about 19 percent of the 52,038 thousand it made, the same share as a year before. It imported 475 thousand barrels.",
+   "url": "https://www.eia.gov/totalenergy/data/monthly/pdf/sec10_9.pdf",
+   "said": "Table 10.4b Renewable Diesel Fuel Overview ... Productiona,d Imports Exports ... 8-Month Total ..... NA NA 52,038 2,186 286 475 9,989 ... 2025 8-Month Total ..... NA NA 45,119 1,895 248 1,559 8,681"
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"The US exported 9,989 thousand barrels of renewable diesel in the first eight months of 2026, about 19 percent of the 52,038 thousand it made, the same share as a year before. It imported 475 thousand barrels.\" is still open as of 2026-11-30: Exports dropped to 333 thousand barrels in September 2026, from 1,532 thousand in September 2025.",
+   "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=M_EPOORDO_EEX_NUS-Z00_MBBL&f=M",
+   "said": "U.S. Exports of Renewable Diesel Fuel (Thousand Barrels) ... 2025 760 543 642 1,264 1,009 1,524 1,599 1,339 1,532 1,769 1,567 1,339 2026 566 1,410 1,017 1,078 1,865 1,288 1,644 1,122 333 ... Release Date: 11/30/2026"
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-09-24: EIA's yearly count found 19 US plants for renewable diesel and other biofuels able to make 324 thousand barrels a day on 1 January 2026, and 45 biodiesel plants able to make 128 thousand.",
+   "url": "https://www.eia.gov/biofuels/capacity/",
+   "said": "With Data for January 1, 2026 Release Date: September 24, 2026 ... PAD District Fuel Ethanol Biodiesel Renewable Diesel Fuel and Other Biofuels Number of Plants Production Capacity (Mb/d) Number of Plants Production Capacity (Mb/d) Number of Plants Production Capacity (Mb/d) ... U.S. Total 189 1,202 45 128 19 324"
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"EIA's yearly count found 19 US plants for renewable diesel and other biofuels able to make 324 thousand barrels a day on 1 January 2026, and 45 biodiesel plants able to make 128 thousand.\" is still open as of 2026-09-25: Clean Fuels Alliance America, the producers' association, said plants across the industry ran above 85 percent of capacity in June and July 2026.",
+   "url": "https://cleanfuels.org/rfs-volumes-are-driving-rural-investment-securing-americas-energy-future/",
+   "said": "In June and July this year, producers generated the largest and third-largest domestic volumes in the RFS program's history, exceeding 85% capacity utilization rates across the industry."
+  },
+  {
+   "id": "e13",
+   "claim": "on 2026-11-04: CHS, an agricultural cooperative, said it will build a soybean plant at Evansville, Wisconsin, for about USD 700 million, raising its soybean processing capacity by two-thirds. It is to open in late 2028 or 2029, once approvals are in hand.",
+   "url": "https://www.chsinc.com/news/chs-reports-fiscal-year-2026-earnings/",
+   "said": "a new approximately $700 million soybean processing facility in Evansville, Wisconsin, which would increase CHS soy processing capacity by two-thirds. Pending project-related approvals, both facilities are expected to be operational in late 2028 or 2029."
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"CHS, an agricultural cooperative, said it will build a soybean plant at Evansville, Wisconsin, for about USD 700 million, raising its soybean processing capacity by two-thirds. It is to open in late 2028 or 2029, once approvals are in hand.\" is still open as of 2026-11-23: CHS broke ground in October 2026. The plant is to process 80 million bushels of soybeans a year into about 1 billion pounds of oil.",
+   "url": "https://cleanfuels.org/clean-fuels-celebrates-u-s-biodiesel-production-rebound/",
+   "said": "Earlier in October, CHS broke ground on a new soybean processing facility in Evansville, Wisconsin, capable of processing 80 million bushels of soybeans annually, producing approximately 1 billion pounds of soybean oil."
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-11-25: The US Trade Representative proposed tariffs of up to 20 percent on goods from Singapore, with exemptions for certain goods, among measures against 14 economies.",
+   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+   "said": "November 25, 2026 ... The 14 economies covered by today's determinations are China, the European Union, Singapore ... Singapore: The Trade Representative proposes that appropriate action to obtain the elimination of the acts, policies, and practices includes to consider applying tariffs of up to 20 percent, net of existing Section 301 tariffs, on all goods of Singapore, with exemptions for certain goods."
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"The US Trade Representative proposed tariffs of up to 20 percent on goods from Singapore, with exemptions for certain goods, among measures against 14 economies.\" is still open as of 2026-11-30: US makers of clean fuels had told the inquiry that a gap in the present tariffs lets foreign renewable diesel undercut them at home, and the report on Singapore takes note of it.",
+   "url": "https://cleanfuels.org/media/news-featured-stories/",
+   "said": "Nov 30, 2026 Clean Fuels welcomed the U.S. Trade Representative's Section 301 Investigation Report on Singapore's Structural Excess Capacity and Production in Manufacturing Sectors. The report acknowledges Clean Fuels' public comments on the investigation, which highlight a loophole in current tariff policies that allows foreign renewable diesel producers to outcompete U.S. clean fuels producers in their own market."
+  },
+  {
+   "id": "e15",
+   "claim": "on 2026-02-19: LanzaJet closed the first part of an equity round with a USD 135 million target, at USD 650 million before the money. The USD 47 million of capital it announced counts that first part together with a UK government grant awarded earlier for a plant in Teesside.",
+   "url": "https://www.lanzajet.com/news-insights/lanzajet-announces-47m-in-new-capital-and-first-close-of-equity-round-at-650m-pre-money-valuation",
+   "said": "today announced the first close of an overall $135 million target equity investment round, at a $650 million pre-money enterprise valuation. The round is co-led by IAG and Shell ... Separately, LanzaJet was previously awarded a substantial grant from the UK Department for Transport's Advanced Fuels Fund (AFF) to accelerate development of its Project Speedbird, a major SAF biorefinery in Teesside, United Kingdom. The first close of the equity round and the grant together provide LanzaJet with $47 million in capital."
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"LanzaJet closed the first part of an equity round with a USD 135 million target, at USD 650 million before the money. The USD 47 million of capital it announced counts that first part together with a UK government grant awarded earlier for a plant in Teesside.\" was followed on 2026-06-23: LanzaTech put about USD 2.0 million into the first closing and about USD 1.0 million more on 23 June 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843724/000162828026074002/lnza-20260930.htm",
+   "said": "At the Initial Closing, the Company purchased 455,522 shares of Series A Preferred Stock for an aggregate purchase price of $2.0 million ... On June 23, 2026, the Company purchased 227,761 additional shares of LanzaJet Series A Preferred Stock for aggregate consideration of approximately $1.0 million"
+  },
+  {
+   "id": "e16",
+   "claim": "on 2026-11-18: Nasdaq decided to delist XCF Global, and its shares now trade over the counter.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/form8-k.htm",
+   "said": "On November 18, 2026, the Company received a letter from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) notifying it that Nasdaq had determined to delist the Company’s Class A Common Stock"
+  },
+  {
+   "id": "e16.state",
+   "claim": "the event \"Nasdaq decided to delist XCF Global, and its shares now trade over the counter.\" is still open as of 2026-12-14: Trading on Nasdaq stopped on 25 November 2026, and Nasdaq has not yet filed the form that ends the listing.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/form8-k.htm",
+   "said": "Trading in the Class A Common Stock on Nasdaq was suspended at the opening of business on November 25, 2026. ... As of the date of this report, Nasdaq has not filed a Form 25 with the Securities and Exchange Commission"
+  },
+  {
+   "id": "e17",
+   "claim": "on 2026-10-20: XCF Global agreed to buy the idle Paramount, California, plant from Air Products for USD 10,000,000 at closing and a further USD 50,000,000 within three years, less if it pays early.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226052518/form10-q.htm",
+   "said": "On October 20, 2026, New Rise Renewables Paramount, LLC (the “Buyer”), a wholly owned indirect subsidiary of the Company, entered into an Asset Purchase and Sale Agreement ... with Air Products Manufacturing LLC ... The purchase price consists of (i) $10,000,000 in cash payable at closing, subject to customary prorations and adjustments, and (ii) an additional payment with a base amount of $50,000,000, which may be prepaid at any time without premium or penalty, with payments made within twenty-four months after closing reducing the base amount by a specified factor that declines over time. ... final payment is due thirty-six months after closing."
+  },
+  {
+   "id": "e17.state",
+   "claim": "the event \"XCF Global agreed to buy the idle Paramount, California, plant from Air Products for USD 10,000,000 at closing and a further USD 50,000,000 within three years, less if it pays early.\" is still open as of 2026-12-21: The purchase had not closed: on 15 December 2026 buyer and seller moved the date after which either may walk away to 31 December 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226057657/form8-k.htm",
+   "said": "The Purchase Agreement provided that either party may terminate the Purchase Agreement if closing has not occurred by 5:00 p.m. (Central Time) on December 15, 2026 (the “Outside Date”) ... On December 15, 2026, the Buyer and the Seller entered into an amendment to the Purchase Agreement ... extends the Outside Date to December 31, 2026. ... Dated: December 21, 2026"
+  },
+  {
+   "id": "e18",
+   "claim": "on 2026-07: XCF Global restarted its New Rise Reno plant in Nevada after a stop.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226053814/ex99-1.htm",
+   "said": "Following the July restart at New Rise Renewables Reno, monthly renewable diesel production increased from approximately 0.55 million gallons in July to 1.01 million gallons in August and 1.35 million gallons in September."
+  },
+  {
+   "id": "e18.state",
+   "claim": "the event \"XCF Global restarted its New Rise Reno plant in Nevada after a stop.\" is still open as of 2026-12-14: The plant is running and had made more than 4.4 million gallons since the restart.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/ex99-1.htm",
+   "said": "Since restarting Reno in July, our team has produced more than 4.4 million gallons of renewable fuel."
+  },
+  {
+   "id": "e19",
+   "claim": "on 2026-04-02: Phillips 66 gave notice to end its supply and offtake agreement with XCF Global's Reno plant.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226052518/form10-q.htm",
+   "said": "In May 2025, New Rise Reno began selling renewable diesel under its Supply and Offtake Agreement with Phillips 66 (the “P66 Agreement”). On April 2, 2026, P66 delivered notice to New Rise Reno of termination of the P66 Agreement"
+  },
+  {
+   "id": "e19.state",
+   "claim": "the event \"Phillips 66 gave notice to end its supply and offtake agreement with XCF Global's Reno plant.\" is still open as of 2026-11-16: The agreement ended on 1 May 2026. The two sides still disagree over who owns the feedstock and how much Phillips 66 is owed for it, and are in settlement talks.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226052518/form10-q.htm",
+   "said": "the P66 Agreement was terminated as of May 1, 2026. ... The parties disagree over whether title to the feedstock has transferred to New Rise Renewables and over the amount that Phillips 66 is owed in connection with the feedstock. As of the date of this filing, New Rise Renewables and Phillips 66 continue to discuss the settlement of this matter. ... Date: November 16, 2026"
+  }
+ ]
+}

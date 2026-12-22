@@ -1,0 +1,218 @@
+{
+ "by": "second reader, biodiesel v10",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.role": {
+   "mark": "wrong",
+   "why": "The page calls Martinez only 'our joint operation with Marathon Petroleum' and gives no share, so 'It owns half' does not stand on it; the rest of the claim does."
+  },
+  "c8.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "wrong",
+   "why": "The 1,375,381,367 is only the separated and unlocked part of the 2025 D4 credits: the same file also shows 1,291,010 assigned and unlocked and 5,971,299 locked (EPA counts locked credits as available), so the credits of 2025 not yet retired were 1,382,643,676; the 7,649,299,403 generated in 2026 is right."
+  },
+  "e1.state": {
+   "mark": "wrong",
+   "why": "It says a count of November 2026 is open 'as of 2026-04-01', a date seven months before the event, from a page that cannot speak of it; the 9.07 billion, the 20 percent and the expiry do stand, but EPA's later proposal of 16 October 2026 (2026-21155), one option of which raises the D4 volume of 2026 by about 0.09 billion, is left out."
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": "The day is not in the PDF; EPA's page of the final rule gives 27 March 2026."
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": "The average is Valero's own table of market reference prices; the claim does not name whose count it is."
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": "No later filing or LanzaJet release read says whether the second notes were bought by 1 December 2026."
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20": {
+   "mark": "wrong",
+   "why": "XCF announced completion on 16 October 2026, but its 8-K of 22 October 2026 (000121390026111746/ea0309265-8k_xcfglobal.htm) and its 10-Q say only the DevvStream merger took effect that day and the merger with Southern on 20 October 2026; the shares of 20.0% and 10.43% are right."
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": "The sum leaves out about USD 2,800,000 of penalties and late charges, which the page gives apart."
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

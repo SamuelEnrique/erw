@@ -1,0 +1,318 @@
+{
+ "by": "second reader, crude v1",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": "True as dated; the court vacated the port's approval on 12 August 2026, which this role does not say."
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": "The page is of 2020; the LLC is still the applicant in the Federal Register of 23 January 2026 and no later change was found."
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": "The page is of 2020; no later page found that changes the shares, but Phillips 66's 10-K for 2025 and Trafigura's 2026 report do not name the venture, so keep 'as formed in February 2020'."
+  },
+  "c4.role": {
+   "mark": "wrong",
+   "why": "The page calls LOOP's port 'a deepwater offloading crude oil port'; the claim drops 'offloading' and nothing on the page says the port loads or exports crude, so it does not show a role in US crude exports. The 41% itself is on the page."
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": "The page's words are 'a major allocation of barrels', which is safer than 'a major share'."
+  },
+  "c7.owner": {
+   "mark": "right",
+   "why": "The majority is stated in the 3 June 2026 release; the 20 November release (over $1.5bn) does not repeat it and does not contradict it."
+  },
+  "c7.round": {
+   "mark": "wrong",
+   "why": "The cited page says only that Sixth Street 'has acquired over $1.5bn worth of shares in the company'; it does not say the shares were existing ones, nor that the holding is a minority (that word is only in the 3 June 2026 release). The amount, date and investor are right."
+  },
+  "c8.owner": {
+   "mark": "right",
+   "why": "The page says 'will become'; Companies House shows Mark Adrian Binks with 75% or more of Fleet Finco Limited, a holding company above Argus Media Limited, from 21 February 2024, still active."
+  },
+  "c9.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": "The judgment itself is an image in the file; the opinion on the court's own site grants the petition and vacates the approval."
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "wrong",
+   "why": "The cited notice says the Fifth Circuit found the method of drawing the application area in error; it does not say the approval was vacated. That is true but stands on another page, the opinion of 12 August 2026 (ca5.uscourts.gov/opinions/pub/25/25-60202-CV0.pdf: 'vacate the record of decision')."
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "wrong",
+   "why": "The cited notice does not say the approval was vacated and gives no August date, only that the court found the method in error. Both are in the opinion of 12 August 2026 (ca5.uscourts.gov/opinions/pub/25/25-60202-CV0.pdf), which should be the source."
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": "The page has no date; the site's news list gives 5 January 2026."
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24": {
+   "mark": "wrong",
+   "why": "The day is wrong: 5 November 2026 is the day of the results release. The company's 8-K filed 3 November 2026 (0001104659-26-121663) says the acquisition of Bruton was completed on 2 November 2026. The price, ships and hire rate are right."
+  },
+  "e24.state": {
+   "mark": "wrong",
+   "why": "Not open: the 8-K filed 3 November 2026 says the acquisition was completed on 2 November 2026, and this page speaks of 'the completion of the Bruton transaction'. Only the payout was pending on 5 November, and its expected day, about 11 November, has passed."
+  },
+  "e25": {
+   "mark": "right",
+   "why": "The report is signed 7 December 2026; Trafigura's site dates its publication 8 December 2026."
+  },
+  "e25.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e28": {
+   "mark": "right",
+   "why": ""
+  },
+  "e28.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e30": {
+   "mark": "right",
+   "why": ""
+  },
+  "e30.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e31": {
+   "mark": "right",
+   "why": ""
+  },
+  "e31.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e32": {
+   "mark": "right",
+   "why": "The file is the Federal Register of 10 November 2026; the USTR's page dates the notice 6 November 2026."
+  },
+  "e32.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e33": {
+   "mark": "right",
+   "why": ""
+  },
+  "e33.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

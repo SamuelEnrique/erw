@@ -1,0 +1,55 @@
+{
+ "key": "tc",
+ "niche": "Time to connect new power plants to the grid",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.status",
+   "claim": "PJM Interconnection, L.L.C.: is Nonprofit, today",
+   "url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/fact-sheets/pjm-at-a-glance.ashx",
+   "said": "PJM operates as a nonprofit. It is an independent, federally regulated organization headquartered near Valley Forge, Pennsylvania."
+  },
+  {
+   "id": "c2.role",
+   "claim": "California ISO: what it does in the niche: Grid operator that studies new power plants in clusters before they connect to its grid; it told FERC in June 2026 that 301 projects were active in its queue (as of 2026-06-05)",
+   "url": "https://www.caiso.com/documents/jun-5-2026-tariff-amendment-interconnection-process-enhancements-5-er26-2747.pdf",
+   "said": "The California Independent System Operator Corporation (CAISO) submits these tariff amendments to enhance its interconnection procedures. ... Of the 301 active projects in queue, 45 are currently subject to the commercial viability criteria. ... because of the nature of the cluster study process"
+  },
+  {
+   "id": "c2.status",
+   "claim": "California ISO: is Nonprofit, today",
+   "url": "https://www.caiso.com/about/news/news-releases/iso-board-of-governors-approves-2025-2026-transmission-plan",
+   "said": "The California Independent System Operator (ISO) is a nonprofit public-benefit corporation"
+  },
+  {
+   "id": "c3.status",
+   "claim": "Tapestry: is Subsidiary, today",
+   "url": "https://www.tapestryenergy.com/en",
+   "said": "From X, Alphabet's innovation lab ... Tapestry is a group within Google applying AI to the electric grid."
+  },
+  {
+   "id": "c4.status",
+   "claim": "Grid United: is Private, today",
+   "url": "https://www.arnoldventures.org/people/john-arnold",
+   "said": "John is co-founder and chairman of Grid United, a developer of interregional, high-voltage transmission projects"
+  },
+  {
+   "id": "c4.owner",
+   "claim": "Grid United: is owned by Co-founded by John Arnold, its chairman; its shareholders are not published",
+   "url": "https://www.arnoldventures.org/people/john-arnold",
+   "said": "John is co-founder and chairman of Grid United, a developer of interregional, high-voltage transmission projects"
+  },
+  {
+   "id": "c5.status",
+   "claim": "GridUnity: is Private, today",
+   "url": "https://www.gridunity.com/privacy",
+   "said": "GridUnity, Inc., a New Jersey company, on its own behalf, and on behalf of each its subsidiaries (collectively, \"GridUnity,\""
+  },
+  {
+   "id": "c5.owner",
+   "claim": "GridUnity: is owned by Founded by Brian Fitzsimons, its chief executive; its shareholders are not published",
+   "url": "https://www.gridunity.com/resources/canary-media-this-doe-backed-software-is-helping-to-unclog-the-grid",
+   "said": "GridUnity and Founder/CEO Brian Fitzsimons"
+  }
+ ]
+}

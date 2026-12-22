@@ -1,0 +1,31 @@
+{
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.status",
+   "claim": "Gravity: is Private, today",
+   "url": "https://www.gv.com/portfolio/",
+   "said": "GV (formerly Google Ventures) is the venture capital arm of Alphabet Inc. ... GV Portfolio ... Gravity Website Investors Erik Nordlander"
+  },
+  {
+   "id": "c2.status",
+   "claim": "Terawatt Infrastructure: is Private, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1944328/000194432822000003/xslFormDX01/primary_doc.xml",
+   "said": "Notice of Exempt Offering of Securities ... Name of Issuer Terawatt Infrastructure, Inc. ... X Rule 506(b) ... X Equity ... Total Amount Sold $5,000,000 USD"
+  },
+  {
+   "id": "c3.round",
+   "claim": "Francis Energy: its latest funding round is debt facility to build stations, its second, repaid from federal charging grants (grant anticipation notes), over USD 30 million, 2024-09-05, from Foundation Infrastructure Opportunities, a significant investor; Truist Securities was sole manager",
+   "url": "https://www.newswire.com/news/francis-energy-secures-an-additional-30m-construction-financing-for-22419581",
+   "said": "TULSA, OK, September 5, 2024 (Newswire.com) - Francis Energy, the largest awardee of National Electric Vehicle Infrastructure (NEVI) Formula Program funds, closed its second grant anticipation notes (GANs) debt facility in the municipal market to finance electric vehicle (EV) charging infrastructure with NEVI grants. Truist Securities (\"Truist\") served as Sole Manager on the transaction. ... this second GANs facility will provide over $30 million in additional proceeds ... Foundation Infrastructure Opportunities (\"Foundation\") was a significant investor in both the initial GANs and the latest round of financing"
+  },
+  {
+   "id": "c5.round",
+   "claim": "EVCS: its latest funding round is private sale of equity; the date is that of the first sale, USD 9,236,050 sold by 3 January 2024, of USD 20,000,000 offered, 2023-12-06, from 40 investors, not named",
+   "url": "https://www.sec.gov/Archives/edgar/data/1936659/000193665924000001/xslFormDX01/primary_doc.xml",
+   "said": "Notice of Exempt Offering of Securities ... Name of Issuer EVCS Holdings, Inc. ... Date of First Sale 2023-12-06 ... X Amendment ... X Equity ... Total Offering Amount $20,000,000 USD ... Total Amount Sold $9,236,050 USD ... enter the total number of investors who already have invested in the offering: 40"
+  }
+ ]
+}

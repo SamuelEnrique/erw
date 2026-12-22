@@ -1,0 +1,2619 @@
+{
+ "version": 1,
+ "key": "rng",
+ "niche": "Renewable natural gas for transport (D3 RINs)",
+ "geography": "United States",
+ "built": "2026-12-22",
+ "built_from": [
+  "docs/state/c930/reports/rng_try1.md",
+  "docs/state/c930/reports/rng_try2.md",
+  "docs/state/c930/reports/rng_try3.md",
+  "docs/state/c930/reports/rng_try4.md",
+  "docs/state/c930/reports/rng_try5.md",
+  "docs/state/c950/company_faults_c945.json"
+ ],
+ "companies": [
+  {
+   "name": "OPAL Fuels Inc.",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1842279/000162828026071902/opalfuelsq326earningsrelea.htm"
+    ],
+    "said": "OPAL Fuels (Nasdaq: OPAL)",
+    "publisher": "OPAL Fuels",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "ticker": "Nasdaq: OPAL"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "rng_try3 a",
+     "says": "OPAL's preferred facility lacks its cost terms"
+    },
+    {
+     "cell": "round",
+     "reader": "rng_try4 a",
+     "says": "OPAL's USD 180 million preferred facility is missing"
+    }
+   ],
+   "role": {
+    "value": "Makes RNG from landfill gas and dairy manure and supplies it to trucking fleets through fuelling stations: 1.3 million MMBtu (million British thermal units) of RNG produced and 40.0 million gallons equivalent of fuel delivered in all in the third quarter of 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm"
+    ],
+    "said": "Our principal sources of biogas are (i) LFG, which is produced by the decomposition of organic waste at landfills, and (ii) dairy manure, which is processed through anaerobic digesters to produce the biogas. We also design, develop, construct, operate and service Fueling Stations for trucking fleets across the country ... established an expanding network of Fueling Stations for dispensing RNG ... Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 RNG Fuel volume produced (Million MMBtus) 1.3 1.3 3.8 3.5 ... Total volume delivered (Million GGEs) 40.0 38.9 117.9 120.4",
+    "publisher": "OPAL Fuels",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v9",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-30"
+   }
+  },
+  {
+   "name": "Clean Energy Fuels Corp.",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123341/clne-ex99d1.htm"
+    ],
+    "said": "Clean Energy Fuels Corp. (NASDAQ: CLNE)",
+    "publisher": "Clean Energy Fuels",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "ticker": "Nasdaq: CLNE"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Sells RNG as vehicle fuel through over 570 stations it owns, operates or supplies in 43 states and the District of Columbia, and develops and owns dairy RNG plants.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm"
+    ],
+    "said": "develop and own dairy ADG RNG production facilities ... As of September 30, 2026, we deliver RNG to the transportation market through over 570 fueling stations we own, operate or supply in 43 states and the District of Columbia in the U.S., including over 200 stations in California.",
+    "publisher": "Clean Energy Fuels",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-09-30"
+   }
+  },
+  {
+   "name": "Montauk Renewables, Inc.",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462117/mntk-ex99_1.htm"
+    ],
+    "said": "Montauk Renewables, Inc. (“Montauk” or “the Company”) (NASDAQ: MNTK)",
+    "publisher": "Montauk Renewables",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "ticker": "Nasdaq: MNTK"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "rng_try2 a",
+     "says": "Montauk's facility, the largest 2026 financing, is missing from Capital"
+    },
+    {
+     "cell": "round",
+     "reader": "rng_try3 a",
+     "says": "Montauk's lender not identified as HASI"
+    },
+    {
+     "cell": "round",
+     "reader": "rng_try4 b",
+     "says": "Montauk's lender named only by its shell company"
+    }
+   ],
+   "role": {
+    "value": "Turns biogas, mostly from landfills, into RNG and power at 13 operating projects; it produced 1.5 million MMBtu (million British thermal units) of RNG in the third quarter of 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462117/mntk-ex99_1.htm"
+    ],
+    "said": "We produced 1.5 million Metric Million British Thermal Units (“MMBtu”) of RNG during the third quarter of 2026 ... develops, operates and manages landfill methane-fueled renewable energy projects. The Company has current operations at 13 operating projects",
+    "publisher": "Montauk Renewables",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v9",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-30"
+   }
+  },
+  {
+   "name": "Aemetis",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/738214/000143774926035092/ex_1037901.htm"
+    ],
+    "said": "Aemetis, Inc. (NASDAQ: AMTX), a renewable natural gas and renewable fuels company",
+    "publisher": "Aemetis",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "ticker": "Nasdaq: AMTX"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "rng_try2 b",
+     "says": "Aemetis's August 2026 preferred unit amendment is missing"
+    }
+   ],
+   "role": {
+    "value": "Makes dairy RNG in California from 14 digesters that take waste from 17 dairies, and has agreements with over fifty; its report of November 2026 says there is substantial doubt that it can continue as a going concern over the next twelve months.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/738214/000143774926035093/amtx20260930_10q.htm"
+    ],
+    "said": "We currently have fourteen anaerobic digesters that produce biogas from dairy waste received from seventeen dairies. ... We have agreements with over fifty dairies. ... based on the extent of our debt and reliance on our senior secured lender, substantial doubt exists about our ability to continue as a going concern over the next twelve months.",
+    "publisher": "Aemetis (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-11-05"
+   }
+  },
+  {
+   "name": "WM",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/823768/000110465926119188/tm2628322d1_ex99-1.htm"
+    ],
+    "said": "WM (NYSE: WM) today announced financial results for the quarter ended September 30, 2026.",
+    "publisher": "WM",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: WM"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Builds and runs RNG plants at landfills: the one it started in New York in the third quarter of 2026 is its eighteenth new facility since 2022. Its federal fuel credits sold at an average of USD 2.32 in that quarter.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/823768/000110465926119188/tm2628322d1_ex99-1.htm"
+    ],
+    "said": "During the quarter, the Company began operations at a new renewable natural gas facility in New York, marking its eighteenth new facility completed since 2022. ... The average price received for Renewable Fuel Standard credits was $2.32 during the quarter compared to $2.56 in the prior year period.",
+    "publisher": "WM (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-09-30"
+   }
+  },
+  {
+   "name": "Archaea Energy",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/313807/000031380726000018/a30092026bp6kq3.htm"
+    ],
+    "said": "Our gas business includes regions with upstream activities that predominantly produce natural gas, gas trading and our Archaea Energy business. ... the Archaea business and other bp businesses and assets subject to disposal or divestment",
+    "publisher": "bp",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "bp p.l.c.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/313807/000031380726000018/a30092026bp6kq3.htm"
+    ],
+    "said": "Our gas business includes regions with upstream activities that predominantly produce natural gas, gas trading and our Archaea Energy business.",
+    "publisher": "bp",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "rng_try2 a",
+     "says": "Archaea's round should read not applicable"
+    },
+    {
+     "cell": "round",
+     "reader": "rng_try2 b",
+     "says": "Archaea's round should read not applicable"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try4 a",
+     "says": "Republic's joint venture partner, likely Archaea, is unnamed"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try5 a",
+     "says": "Republic's joint venture partner, Archaea, is unnamed"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try5 b",
+     "says": "Republic's joint venture partner, Archaea, is unnamed"
+    }
+   ],
+   "role": {
+    "value": "bp's biogas business in the US; bp said on 4 August 2026 that it intends to sell it, and began a process to find a buyer.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/313807/000031380726000016/bp-20260630.htm"
+    ],
+    "said": "Today, we announced our intention to sell Archaea, our biogas business in the US. ... bp today announced that it is launching a process to market Archaea Energy for a potential sale.",
+    "publisher": "bp (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v19",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-08-04"
+   }
+  },
+  {
+   "name": "CalBio",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.treasurer.ca.gov/caeatfa/meeting/2024/0716/4a6.pdf"
+    ],
+    "said": "CalBio HoldCo LLC (100%) N. Ross Buckenham, CEO David DeGroot, COO Owners of CalBio HoldCo LLC are: Abdulla Kagalwalla, CFO JRBM Renewables, LLC (27.51%) Unigy Holdings, LLC (26.46%) Go Ventures Inc. (21.76%) BGTF Citrus Common Holdings LLC (10%)",
+    "publisher": "California State Treasurer (CAEATFA)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "JRBM Renewables, LLC (27.51%), Unigy Holdings, LLC (26.46%), Go Ventures Inc. (21.76%) and BGTF Citrus Common Holdings LLC (10%), the owners of 10% or more of its holding company, CalBio HoldCo LLC, in July 2024",
+    "pages": [
+     "https://www.treasurer.ca.gov/caeatfa/meeting/2024/0716/4a6.pdf"
+    ],
+    "said": "Tuesday, July 16, 2024 ... The major shareholders (10.0% or greater) of ... CalBio HoldCo LLC (100%) ... Owners of CalBio HoldCo LLC are: Abdulla Kagalwalla, CFO JRBM Renewables, LLC (27.51%) Unigy Holdings, LLC (26.46%) Go Ventures Inc. (21.76%) BGTF Citrus Common Holdings LLC (10%)",
+    "publisher": "California State Treasurer (CAEATFA)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Convertible investment with protection against loss, for a 10% interest, USD 150 million, with an option on up to USD 350 million more",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1533232/000153323223000008/bep2022annualreport.htm"
+    ],
+    "said": "We have invested an initial $150 million ($30 million net to Brookfield Renewable) into the business in a downside protected convertible structure and have a priority right to invest up to an additional $350 million ... On December 21, 2022, Brookfield Renewable, together with its institutional partners, closed its purchase of a 10% interest",
+    "publisher": "Brookfield Renewable (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    },
+    "date": "2022-12-21",
+    "kind": "Convertible investment with protection against loss, for a 10% interest",
+    "amount": "USD 150 million, with an option on up to USD 350 million more",
+    "investors": "Brookfield Renewable and its institutional partners",
+    "class": "investment"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "rng_try2 a",
+     "says": "California Bioenergy has no status and its Chevron venture is missing"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try2 b",
+     "says": "California Bioenergy has status Not stated"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try2 b",
+     "says": "California Bioenergy's venture with Chevron is missing"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try5 a",
+     "says": "Novilla RNG and CalBio have status Not stated"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try5 a",
+     "says": "CalBio's venture with Chevron is missing"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try5 b",
+     "says": "Novilla RNG and CalBio have status Not stated"
+    }
+   ],
+   "role": {
+    "value": "Develops and runs dairy digesters that turn manure gas into RNG for vehicles and into power: over 120 projects operating or in development and over 5.1 million MMBtu (million British thermal units) a year of RNG and electricity, by its own count.",
+    "pages": [
+     "https://www.calbioenergy.com/"
+    ],
+    "said": "At CalBio, we partner with dairy families to capture methane-rich biogas in a dairy digester. We then harness this gas to produce energy - powering vehicles and generating electricity ... 120+ Projects either operational or in development 5.1M+ MMBtus of RNG & Electricity produced annually",
+    "publisher": "CalBio",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v9",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "Ameresco",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072159/amrc_20260930x8-kxexx991.htm"
+    ],
+    "said": "Ameresco, Inc. (NYSE:AMRC), a leading energy infrastructure company",
+    "publisher": "Ameresco",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: AMRC"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Put its biogas business, RNG plants included, into the joint venture Neogenyx Fuels on 12 May 2026 and holds 70% of it; HASI committed USD 400.0 million for the other 30%, of which USD 233.8 million was paid to Ameresco at closing.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm"
+    ],
+    "said": "At closing on May 12, 2026, we contributed our existing biogas operations and related assets and liabilities in exchange for a 70% equity interest, while HASI acquired a 30% interest through a $400.0 million cash commitment. Of this amount, (i) $233.8 million was paid to Ameresco at closing",
+    "publisher": "Ameresco (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-09-30"
+   }
+  },
+  {
+   "name": "Kinder Morgan, Inc.",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1506307/000150630726000132/R1.htm"
+    ],
+    "said": "Entity Registrant Name KINDER MORGAN, INC. ... Trading Symbol KMI Security Exchange Name NYSE",
+    "publisher": "Kinder Morgan",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: KMI"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "rng_try3 b",
+     "says": "Kinder Morgan's kind is given as RNG producer"
+    }
+   ],
+   "role": {
+    "value": "Makes RNG beside its pipeline business, with about 6.9 billion cubic feet (Bcf) a year of gross RNG generation capacity.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1506307/000150630726000132/kmi-20260930.htm"
+    ],
+    "said": "We own an interest in or operate approximately 78,000 miles of pipelines, more than 130 terminals, over 700 Bcf of working natural gas storage capacity, and RNG generation capacity of approximately 6.9 Bcf per year of gross production.",
+    "publisher": "Kinder Morgan",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v9",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-30"
+   }
+  },
+  {
+   "name": "Republic Services, Inc.",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1060391/000106039126000327/R1.htm"
+    ],
+    "said": "Entity Registrant Name REPUBLIC SERVICES, INC. ... Trading Symbol RSG Security Exchange Name NYSE",
+    "publisher": "Republic Services",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: RSG"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "rng_try3 a",
+     "says": "Republic Services' joint venture partner is left unnamed"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try4 a",
+     "says": "Republic's joint venture partner, likely Archaea, is unnamed"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try4 b",
+     "says": "Republic's joint venture partner is unnamed"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try5 a",
+     "says": "Republic's joint venture partner, Archaea, is unnamed"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try5 b",
+     "says": "Republic's joint venture partner, Archaea, is unnamed"
+    }
+   ],
+   "role": {
+    "value": "Holds a non-controlling stake in a joint venture, begun in 2022 with a landfill gas developer, that builds RNG plants at its landfills; it carried the stake at about USD 300 million at 30 September 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1060391/000106039126000327/R9.htm"
+    ],
+    "said": "In 2022, we acquired a non-controlling equity interest in a joint venture with a landfill gas-to-energy developer to construct renewable natural gas projects at our landfills across the United States. ... As of September 30, 2026 and December 31, 2025, our carrying value in the joint venture was approximately $300 million and $314 million, respectively.",
+    "publisher": "Republic Services",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-09-30"
+   }
+  },
+  {
+   "name": "Chevron Corporation",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/93410/000009341026000200/R1.htm"
+    ],
+    "said": "Entity Registrant Name Chevron Corp ... Trading Symbol CVX Security Exchange Name NYSE",
+    "publisher": "Chevron",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: CVX"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "rng_try2 a",
+     "says": "California Bioenergy has no status and its Chevron venture is missing"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try2 b",
+     "says": "California Bioenergy's venture with Chevron is missing"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try5 a",
+     "says": "CalBio's venture with Chevron is missing"
+    }
+   ],
+   "role": {
+    "value": "Owns and operates 26 dairy digester plants (25 operating, one under construction) in nine states, holds investments in 29 CalBioGas digester projects in California, and sells RNG to third parties and through 67 compressed natural gas (CNG) stations.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm"
+    ],
+    "said": "Chevron’s wholly-owned and operated renewable gas assets include 26 anaerobic digester facilities (25 operational, one under construction) in nine U.S. states that capture methane from manure at dairy farms and process it into natural gas. CalBioGas investments have 29 anaerobic digester projects at dairy farms in California producing natural gas or directly supplying electricity. Chevron sells RNG to third parties and through Chevron’s network of 67 compressed natural gas (CNG) stations under the Chevron and Beyond6 brands.",
+    "publisher": "Chevron",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v9",
+     "day": "2026-12-22"
+    },
+    "as_of": "2025-12-31"
+   }
+  },
+  {
+   "name": "MBL Bioenergy",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/884614/000088461426000070/ugi-20260930.htm"
+    ],
+    "said": "MBL Bioenergy is a company jointly owned by UGI Dakota, LLC (a wholly-owned subsidiary of Energy Services), Sevana Bioenergy and a subsidiary of California Bioenergy.",
+    "publisher": "UGI Corporation",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "UGI Energy Services holds 99.99%, through UGI Dakota, LLC; the other owners, Sevana Bioenergy and a subsidiary of California Bioenergy, manage the projects day to day",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/884614/000088461426000070/ugi-20260930.htm"
+    ],
+    "said": "Ownership Interest Investees 2026 2025 2026 2025 ... MBL Bioenergy 226 222 99.99% 99.99% ... MBL Bioenergy is a company jointly owned by UGI Dakota, LLC (a wholly-owned subsidiary of Energy Services), Sevana Bioenergy and a subsidiary of California Bioenergy. ... our partners manage the day-to-day project management and operations for MBL Bioenergy and its subsidiaries.",
+    "publisher": "UGI Corporation (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v9",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "rng_try3 a",
+     "says": "MBL Bioenergy's status Private is imprecise"
+    },
+    {
+     "cell": "round",
+     "reader": "rng_try3 a",
+     "says": "MBL Bioenergy given an undisclosed round"
+    }
+   ],
+   "role": {
+    "value": "Joint venture that develops dairy RNG projects in South Dakota: three dairy waste digester systems.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/884614/000088461426000070/ugi-20260930.htm"
+    ],
+    "said": "The sole purpose of MBL Bioenergy is the development of RNG projects in South Dakota comprising three dairy waste anaerobic digester systems.",
+    "publisher": "UGI Corporation",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-09-30"
+   }
+  },
+  {
+   "name": "CE bp Renew Co, LLC",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1368265/000110465926019215/clne-20251231x10k.htm"
+    ],
+    "said": "we entered into an agreement (“bp JV Agreement”) with bp that created a 50-50 joint venture (the “bpJV”) to develop, own and operate new ADG RNG production facilities in the U.S. ... Limited Liability Company Agreement of CE Renewco, LLC between Clean Energy and BP Products North America Inc.",
+    "publisher": "Clean Energy Fuels",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_mend",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Clean Energy (50%) and bp (50%): a 50-50 joint venture, whose agreement Clean Energy files as that of CE Renewco, LLC",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1368265/000110465926019215/clne-20251231x10k.htm"
+    ],
+    "said": "we entered into an agreement (“bp JV Agreement”) with bp that created a 50-50 joint venture (the “bpJV”) to develop, own and operate new ADG RNG production facilities in the U.S. ... our 50-50 joint venture with BP (the “bpJV”) ... Limited Liability Company Agreement of CE Renewco, LLC between Clean Energy and BP Products North America Inc.",
+    "publisher": "Clean Energy Fuels",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_mend",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "rng_try4 a",
+     "says": "CE bp Renew's status label misfits"
+    },
+    {
+     "cell": "round",
+     "reader": "rng_try5 a",
+     "says": "CE bp Renew given an undisclosed round"
+    }
+   ],
+   "role": {
+    "value": "The 50-50 joint venture of Clean Energy and bp that develops, owns and runs RNG plants fed by digester gas. All six of its plants are now running: the sixth, East Valley in Jerome, Idaho, has begun producing. Together they are estimated to make up to 8.2 million gallons equivalent a year.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm"
+    ],
+    "said": "created a 50-50 joint venture (the “bpJV”) to develop, own and operate new ADG RNG production facilities in the U.S. ... Five of six projects under the bpJV were in operation during 2025. The six projects under the bp JV are estimated to produce up to 8.2 million GGEs of RNG annually. ... In the first quarter of 2026, we announced that the East Valley RNG facility in Jerome, Idaho had begun producing and injecting negative carbon-intensity RNG into the interstate pipeline for use as transportation fuel. ... The project is financed through the bpJV.",
+    "publisher": "Clean Energy Fuels (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v9",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-30"
+   }
+  },
+  {
+   "name": "UGI Energy Services",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/884614/000088461426000070/ugi-20260930.htm"
+    ],
+    "said": "energy-related businesses conducted by our indirect, wholly owned subsidiary, Energy Services",
+    "publisher": "UGI Corporation",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "UGI Corporation",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/884614/000088461426000070/ugi-20260930.htm"
+    ],
+    "said": "UGI Corporation is a holding company that, through subsidiaries and affiliates, distributes, stores, transports and markets energy products and related services. ... energy-related businesses conducted by our indirect, wholly owned subsidiary, Energy Services",
+    "publisher": "UGI Corporation",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Delivers RNG to vehicle fleets through its subsidiary GHI, which earns federal and California fuel credits, and develops, owns and operates RNG plants.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/884614/000088461426000070/ugi-20260930.htm"
+    ],
+    "said": "(v) develop, own and operate RNG production facilities ... Through our wholly owned subsidiary, GHI, Energy Services has the capability to source and deliver RNG to customers throughout the U.S. GHI currently delivers RNG to transportation fleets for utilization in their compressed natural gas and LNG fueled vehicles, resulting in the creation and monetization of California Low Carbon Fuel Standard credits and Renewable Fuel Standard Renewable Identification Number credits.",
+    "publisher": "UGI Corporation",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-09-30"
+   }
+  },
+  {
+   "name": "TotalEnergies SE",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/R1.htm"
+    ],
+    "said": "Entity Registrant Name TotalEnergies SE ... Trading Symbol TTE Security Exchange Name NYSE",
+    "publisher": "TotalEnergies",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: TTE"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Builds RNG plants in the US through two joint ventures: a 50/50 one with Vanguard Renewables, agreed in April 2024 for ten plants on farms that take organic waste, the first three in Wisconsin and Virginia; and one with Clean Energy Fuels, of which it held 19.42% at the end of 2025, whose Del Rio plant in Texas opened in March 2023.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231xex15d1.htm"
+    ],
+    "said": "TotalEnergies and Vanguard Renewables, a U.S. company, subsidiary of BlackRock, active in the production of biomethane from organic waste, signed an agreement in April 2024 to create a 50/50 joint-venture in order to develop, build and operate farm-based organics-to-renewable natural gas projects in the United States. The agreement provides for the development of ten renewable natural gas projects ... the first three projects ... produce or have entered the construction phase in the states of Wisconsin and Virginia. ... As part of their joint-venture, TotalEnergies and its US partner NASDAQ-listed Clean Energy Fuels Corp., in which TotalEnergies had a 19.42% interest at December 31, 2025, commissioned the 40 GWh/y Del Rio methanization unit in Texas in March 2023.",
+    "publisher": "TotalEnergies (Universal Registration Document 2025, filed with the SEC)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v9",
+     "day": "2026-12-22"
+    },
+    "as_of": "2025-12-31"
+   }
+  },
+  {
+   "name": "CalBioGas Hilmar LLC",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/93410/000009341025000009/cvx-20241231.htm"
+    ],
+    "said": "CalBioGas Hilmar LLC, the company’s newest partnership with California Bioenergy LLC",
+    "publisher": "Chevron",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_mend",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Chevron and California Bioenergy LLC, as partners (shares not given)",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/93410/000009341025000009/cvx-20241231.htm"
+    ],
+    "said": "The company continues to advance its dairy biomethane activities through Brightmark RNG Holdings LLC (Brightmark), CalBioGas LLC, and CalBioGas Hilmar LLC. ... commercial operations began in 2024 at the central gas processing facility for CalBioGas Hilmar LLC, the company’s newest partnership with California Bioenergy LLC",
+    "publisher": "Chevron",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_mend",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "rng_try4 a",
+     "says": "CalBioGas Hilmar has status Not stated"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try4 b",
+     "says": "CalBioGas Hilmar has status Not stated"
+    }
+   ],
+   "role": {
+    "value": "Runs the Hilmar cluster in California: gas from eight family dairy farms is cleaned at one central plant and put into the pipeline as fuel for trucks and buses; about 250,000 MMBtu (million British thermal units) of RNG produced since December 2024.",
+    "pages": [
+     "https://blogs.cdfa.ca.gov/Oars-blog/index.php/2026/02/02/hilmar-cluster-making-a-real-difference/"
+    ],
+    "said": "Comprised of eight (8) family farms (5 funded through DDRDP) and a strategic relationship with California Bioenergy (CalBio) and Chevron USA ... injected directly into the nearby PG&E utility line and marketed as an alternative renewable fuel for trucks and buses. ... Since the commissioning of all the Hilmar cluster projects in December of 2024, the projects have produced approximately 250,000 MMBtu of ultra-negative carbon intensity RNG",
+    "publisher": "California Department of Food and Agriculture",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v9",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-02-02"
+   }
+  },
+  {
+   "name": "Sagepoint Energy",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sagepointenergy.com/who-we-are"
+    ],
+    "said": "Sagepoint Energy is a portfolio company of funds managed by Ares Management's Infrastructure Opportunities strategy (\"Ares\")",
+    "publisher": "Sagepoint Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Funds managed by Ares Management's Infrastructure Opportunities strategy (majority owner), with an unregulated affiliate of NorthWestern Energy as a minority investor",
+    "pages": [
+     "https://www.sagepointenergy.com/who-we-are"
+    ],
+    "said": "Ares serves as majority owner of the platform. In addition, an unregulated affiliate of NorthWestern Energy (\"NorthWestern\") executed a minority investment in Sagepoint Energy.",
+    "publisher": "Sagepoint Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "value": "Senior secured credit facility for its trucking business, Sagepoint Logistics, to buy heavy trucks and fueling equipment, not disclosed",
+    "pages": [
+     "https://powersustainable.com/en/news/power-sustainable-infrastructure-credit-closes-financing-for-sagepoints-rng-fueled-logistics-platform/"
+    ],
+    "said": "August 5, 2026 ... Power Sustainable Infrastructure Credit Manager L.P. (“PSIC”) recently closed a senior secured financing to support the launch and expansion of Sagepoint Logistics, the for-hire trucking business of Sagepoint Energy LLC (“Sagepoint”). The financing will fund the acquisition of a dedicated fleet of Class 8 heavy-duty trucks and related fueling infrastructure ... The transaction follows PSIC’s previously announced credit facility supporting the expansion of Sagepoint’s landfill RNG asset base. ... the PSIC facility provides additional capacity to expand the fleet",
+    "publisher": "Power Sustainable",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v14",
+     "day": "2026-12-22"
+    },
+    "date": "2026-08-05",
+    "kind": "Senior secured credit facility for its trucking business, Sagepoint Logistics, to buy heavy trucks and fueling equipment",
+    "amount": "not disclosed",
+    "investors": "Power Sustainable Infrastructure Credit, which had earlier financed the expansion of its landfill RNG plants",
+    "class": "debt"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Develops and runs plants that make RNG from waste, and burns its own gas in its own trucks: its carrier, Sagepoint Logistics, has 120 heavy trucks since September 2026, when it added 60 with the Cummins X15N engine, and all of them run on RNG from Sagepoint's plants.",
+    "pages": [
+     "https://www.sagepointenergy.com/post/sagepoint-logistics-doubles-its-fleet-with-60-rng-powered-trucks-to-meet-growing-demand"
+    ],
+    "said": "September 22, 2026 ... Sagepoint Logistics ... today announced the addition of 60 heavy-duty Renewable Natural Gas (RNG) trucks powered by the Cummins X15N ... engine, doubling its low-carbon fleet to 120 vehicles. ... Every truck in the growing fleet is powered entirely by RNG sourced directly from Sagepoint Energy's production facilities. ... Sagepoint Energy is a resource efficiency platform specializing in the development and operation of waste-to-energy solutions.",
+    "publisher": "Sagepoint Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v15",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-22"
+   }
+  },
+  {
+   "name": "BerQ RNG",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.berqrng.com/news"
+    ],
+    "said": "BerQ RNG is a portfolio company of Lotus Infrastructure Partners, a private equity investment firm based in Greenwich, CT",
+    "publisher": "BerQ RNG",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Lotus Infrastructure Partners (a controlling stake)",
+    "pages": [
+     "https://www.lotusinfrastructure.com/our-investments/"
+    ],
+    "said": "In August 2021, Lotus acquired a controlling stake in BerQ RNG (BerQ) along with its assets, operations, and intellectual property.",
+    "publisher": "Lotus Infrastructure Partners",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "value": "Credit facility, a term loan and a revolving line, for its Owensboro landfill RNG project in Kentucky, which it announced as sold on 5 September 2025. The round before it was USD 110 million of Michigan revenue bonds in January 2025, for four dairy manure projects, USD 36 million",
+    "pages": [
+     "https://www.berqrng.com/news"
+    ],
+    "said": "September 5, 2025 ... announced it has completed the sale of two landfill-gas-to-RNG projects. ... The first project located at the West Daviess County Landfill in Owensboro, Kentucky ... July 14, 2025 BerQ RNG is proud to announce that its subsidiary, Owensboro RNG, LLC, has closed a $36 million credit facility with Comerica Bank ... The credit facility includes a term loan and revolving line of credit ... January 27, 2025 BerQ RNG, a leading developer of renewable natural gas (RNG) projects, today announced the successful closing of $110 million in Solid Waste Facilities Limited Obligation Revenue Bonds issued by the Michigan Strategic Fund. The proceeds will be used to fund the construction of four dairy manure-to-RNG projects across Michigan.",
+    "publisher": "BerQ RNG",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v15",
+     "day": "2026-12-22"
+    },
+    "date": "2025-07-14",
+    "kind": "Credit facility, a term loan and a revolving line, for its Owensboro landfill RNG project in Kentucky, which it announced as sold on 5 September 2025. The round before it was USD 110 million of Michigan revenue bonds in January 2025, for four dairy manure projects",
+    "amount": "USD 36 million",
+    "investors": "Comerica Bank",
+    "class": "debt"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "rng_try4 a",
+     "says": "BerQ RNG has status Not stated though its source names its owner"
+    },
+    {
+     "cell": "round",
+     "reader": "rng_try4 a",
+     "says": "BerQ's round not disclosed, contradicting the Capital table"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try4 b",
+     "says": "BerQ RNG has status Not stated though its source names its owner"
+    },
+    {
+     "cell": "round",
+     "reader": "rng_try5 b",
+     "says": "BerQ's USD 36 million Comerica facility of July 2025 missed"
+    }
+   ],
+   "role": {
+    "value": "Develops, owns and runs RNG plants. On 6 October 2026 it completed the purchase of a portfolio from Sevana Bioenergy: the Rialto food waste plant in California, which can produce up to 1 million MMBtu (million British thermal units) of RNG a year, and dairy and swine manure projects in development in Idaho, California and Kansas.",
+    "pages": [
+     "https://www.berqrng.com/news"
+    ],
+    "said": "(October 6, 2026) ... BerQ RNG, an innovative developer, owner and operator of renewable natural gas (\"RNG\") facilities headquartered in Burlington, Ontario, announced today that it has completed the acquisition of a portfolio of assets from Sevana Bioenergy. The transaction includes the Rialto Bioenergy Facility, an organic waste anaerobic digestion to RNG facility located in Rialto, California, together with a pipeline of dairy and swine manure RNG development projects in Idaho, California and Kansas. ... designed to process up to 1,000 tons per day of food waste ... has the capacity to produce up to 1 million MMBtu of RNG annually",
+    "publisher": "BerQ RNG",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v13",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-10-06"
+   }
+  },
+  {
+   "name": "Novilla RNG, LLC",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://powersustainable.com/en/news/power-sustainable-infrastructure-credit-closes-senior-secured-financing-for-novilla-rngs-dairy-renewable-natural-gas-platform/"
+    ],
+    "said": "Novilla has been sponsored by ERA Partners LLC, a value-add infrastructure investment firm",
+    "publisher": "Power Sustainable",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "ERA Infra Fund I LP, advised by ERA Partners LLC, which made a majority equity investment in December 2021",
+    "pages": [
+     "https://www.erapartners.com/era-completes-strategic-investment-in-novilla-rng/"
+    ],
+    "said": "December 22, 2021 - ERA Infra Fund I LP, advised by ERA Partners LLC (“ERA”), has completed a majority equity investment in Novilla Investment Holdings, LLC (“Novilla RNG”).",
+    "publisher": "ERA Partners",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_mend",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "value": "Senior secured financing, USD 45 million",
+    "pages": [
+     "https://powersustainable.com/en/news/power-sustainable-infrastructure-credit-closes-senior-secured-financing-for-novilla-rngs-dairy-renewable-natural-gas-platform/"
+    ],
+    "said": "June 29, 2026 - Power Sustainable Infrastructure Credit (\"PSIC\") recently closed a US$45 million senior secured financing for Novilla RNG",
+    "publisher": "Power Sustainable",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
+    },
+    "date": "2026-06-29",
+    "kind": "Senior secured financing",
+    "amount": "USD 45 million",
+    "investors": "Power Sustainable Infrastructure Credit",
+    "class": "investment"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "rng_try4 a",
+     "says": "Novilla's round not disclosed, contradicting the Capital table"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try4 b",
+     "says": "Novilla RNG has status Not stated"
+    },
+    {
+     "cell": "round",
+     "reader": "rng_try4 b",
+     "says": "Novilla RNG's USD 45 million has no kind or investors"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try5 a",
+     "says": "Novilla RNG and CalBio have status Not stated"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "rng_try5 b",
+     "says": "Novilla RNG and CalBio have status Not stated"
+    }
+   ],
+   "role": {
+    "value": "Designs, builds, owns and runs dairy RNG projects, five of them operating in June 2026; Power Sustainable Infrastructure Credit lent it USD 45 million, which helps to build two more in South Dakota.",
+    "pages": [
+     "https://powersustainable.com/en/news/power-sustainable-infrastructure-credit-closes-senior-secured-financing-for-novilla-rngs-dairy-renewable-natural-gas-platform/"
+    ],
+    "said": "Power Sustainable Infrastructure Credit (“PSIC”) recently closed a US$45 million senior secured financing for Novilla RNG ... including the construction of two greenfield dairy RNG projects in South Dakota ... Novilla designs, permits, constructs, owns and operates dairy RNG projects across the United States with five projects operating as of June 2026.",
+    "publisher": "Power Sustainable",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-06-29"
+   }
+  },
+  {
+   "name": "Shell plc",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/R1.htm"
+    ],
+    "said": "Entity Registrant Name Shell plc ... Trading Symbol SHEL Security Exchange Name NYSE",
+    "publisher": "Shell",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: SHEL"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Shell Biogas, built on Nature Energy, which Shell acquired in 2023, is one of Europe's largest producers of RNG; by 2025 Shell operated 17 biogas plants across Europe and the USA.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/shel-20251231.htm"
+    ],
+    "said": "Shell Biogas is one of Europe's largest producers of RNG following the acquisition of Nature Energy in 2023. ... In 2023, Shell acquired Nature Energy, one of Europe's largest biogas producers, and by 2025 operated 17 biogas plants, across Europe and the USA.",
+    "publisher": "Shell",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_mend",
+     "day": "2026-12-21"
+    },
+    "as_of": "2025-12-31"
+   }
+  },
+  {
+   "name": "Cummins Inc.",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/26172/000002617226000035/cmi2026q38-kex99.htm"
+    ],
+    "said": "Cummins Inc. (NYSE: CMI) today reported results for the third quarter of 2026.",
+    "publisher": "Cummins",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: CMI"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Makes the X15N, a natural gas engine for heavy-duty trucks introduced in 2024 and the first of 15 liters sold in the United States and Canada. It gives up to 500 horsepower and is designed for long hauls, where trucks can run on RNG.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1368265/000110465926019215/clne-20251231x10k.htm"
+    ],
+    "said": "In 2024, Cummins Inc., a global engine manufacturer, introduced the X15N, a 15-liter natural gas engine designed for the heavy-duty truck market. ... The X15N engine is the first 15-liter natural gas engine to come to market, in the United States and Canada ... The X15N engine has power ratings up to 500hp, torque up to 1850 lb-ft, and a 700+ mile range and is designed to suit the needs of long-haul applications. ... increase the take-up of RNG as a fueling solution in the long-haul transportation space.",
+    "publisher": "Clean Energy Fuels",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v12",
+     "day": "2026-12-22"
+    },
+    "as_of": "2025-12-31"
+   }
+  },
+  {
+   "name": "U.S. Energy (U.S. Gain)",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.us-energy.com/who-we-are/"
+    ],
+    "said": "At U.S. Energy ®, we’re a part of something bigger. For over 75 years, our parent company, U.S. Venture, Inc.",
+    "publisher": "U.S. Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "U.S. Venture, Inc.",
+    "pages": [
+     "https://www.us-energy.com/who-we-are/"
+    ],
+    "said": "At U.S. Energy ®, we’re a part of something bigger. For over 75 years, our parent company, U.S. Venture, Inc.",
+    "publisher": "U.S. Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Buys, markets and supplies RNG, for vehicle fleets among others, and handles compliance: over 55 projects and over 140 transport distribution points, by its own count.",
+    "pages": [
+     "https://www.us-energy.com/alternative-energy/renewable-natural-gas/"
+    ],
+    "said": "Renewable natural gas (RNG) supply, offtake, and marketing from U.S. Energy. 55+ projects, 140+ transportation distribution points, in-house compliance.",
+    "publisher": "U.S. Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "GFL Environmental Inc.",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1780232/000110465926135446/tm2631487d1_ex99-1.htm"
+    ],
+    "said": "GFL Environmental Inc. (NYSE: GFL) (TSX: GFL)",
+    "publisher": "GFL Environmental",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: GFL"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Owns half of two landfill RNG plants under construction with OPAL Fuels at its landfills in Alabama and Georgia, with nearly 2 million MMBtu (million British thermal units) of design capacity together.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1842279/000162828026040255/gradyroadandstonesthrowcon.htm"
+    ],
+    "said": "announced today the advancement of construction for two new RNG facilities at the Stones Throw Landfill in Tallapoosa County, Alabama and the Grady Road Landfill in Polk County, Georgia. The projects together represent nearly 2 million MMBTU of plant design capacity and are owned jointly, 50 percent each, by GFL and OPAL Fuels.",
+    "publisher": "OPAL Fuels and GFL Environmental",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v9",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-06-03"
+   }
+  },
+  {
+   "name": "Vanguard Renewables",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.vanguardrenewables.com/news"
+    ],
+    "said": "Vanguard Renewables is a portfolio company of Global Infrastructure Partners (GIP), a part of BlackRock.",
+    "publisher": "Vanguard Renewables",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Global Infrastructure Partners (GIP), a part of BlackRock",
+    "pages": [
+     "https://www.vanguardrenewables.com/news"
+    ],
+    "said": "Vanguard Renewables is a portfolio company of Global Infrastructure Partners (GIP), a part of BlackRock.",
+    "publisher": "Vanguard Renewables",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Turns food waste into RNG; in 2026 it bought Generate Upcycle's North American operations.",
+    "pages": [
+     "https://www.vanguardrenewables.com/news"
+    ],
+    "said": "Vanguard Renewables has acquired Generate Upcycle’s North American operations, merging two industry leaders to create the leading food waste-to-renewable natural gas platform.",
+    "publisher": "Vanguard Renewables",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-09-21"
+   }
+  },
+  {
+   "name": "Mobius Renewables (GreenGasUSA)",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://americanbiogascouncil.org/mobius-renewables-acquires-air-liquides-biogas-production-activities-in-the-united-states-france-norway-and-sweden/"
+    ],
+    "said": "Mobius Renewables is owned by funds managed by IFM Investors",
+    "publisher": "Mobius Renewables (its release, on the American Biogas Council's site)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Funds managed by IFM Investors",
+    "pages": [
+     "https://americanbiogascouncil.org/mobius-renewables-acquires-air-liquides-biogas-production-activities-in-the-united-states-france-norway-and-sweden/"
+    ],
+    "said": "Mobius Renewables is owned by funds managed by IFM Investors",
+    "publisher": "Mobius Renewables (its release, on the American Biogas Council's site)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Develops, owns and runs RNG plants; with the six US landfill gas plants it bought from Air Liquide in May 2026 and GreenGasUSA it generates and distributes over 5.5 million MMBtu (million British thermal units) a year in North America and Europe.",
+    "pages": [
+     "https://americanbiogascouncil.org/mobius-renewables-acquires-air-liquides-biogas-production-activities-in-the-united-states-france-norway-and-sweden/"
+    ],
+    "said": "The acquisition includes six operating landfill gas-to-RNG (Renewable Natural Gas) sites in the U.S. ... GreenGasUSA and the acquired portfolio will operate under one brand ... Generating and distributing over 5.5 million MMBtu of renewable natural gas each year from landfill gas and anaerobic digestion",
+    "publisher": "Mobius Renewables (its release, on the American Biogas Council's site)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v9",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-05-04"
+   }
+  },
+  {
+   "name": "Viridi Energy",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://viridirng.com/"
+    ],
+    "said": "Launched with a $300+ million equity commitment led by Warburg Pincus and additional funding from Green Rock Energy Partners",
+    "publisher": "Viridi Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Warburg Pincus and Green Rock Energy Partners",
+    "pages": [
+     "https://viridirng.com/article/viridi_closes_structured_equity_investment_with_hasi_to_advance_marathon_rng_facility"
+    ],
+    "said": "Viridi Energy (\"Viridi\"), a portfolio company of Warburg Pincus and Green Rock Energy Partners",
+    "publisher": "Viridi Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "value": "Structured equity investment in one project, its Marathon landfill RNG plant, not in the company itself, not disclosed",
+    "pages": [
+     "https://viridirng.com/article/viridi_closes_structured_equity_investment_with_hasi_to_advance_marathon_rng_facility"
+    ],
+    "said": "Mar 11, 2026 ... the successful closing of a structured equity investment by HASI into Viridi’s Marathon landfill gas (“LFG”) to renewable natural gas (“RNG”) project.",
+    "publisher": "Viridi Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    },
+    "date": "2026-03-11",
+    "kind": "Structured equity investment in one project, its Marathon landfill RNG plant, not in the company itself",
+    "amount": "not disclosed",
+    "investors": "HASI (HA Sustainable Infrastructure Capital)",
+    "class": "investment"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Develops and runs landfill RNG plants: its plant in Baldwin County, Alabama began operating in April 2025, and it started building one at the City of Lincoln's landfill in July 2026.",
+    "pages": [
+     "https://viridirng.com/news"
+    ],
+    "said": "Jul 14, 2026 ... Viridi Energy announced the start of construction on a transformative renewable natural gas (RNG) facility at the City of Lincoln’s Bluff Road Landfill ... Apr 28, 2025 ... today announced it has begun operations at its new RNG facility in Summerdale, Alabama. Developed in partnership with the Solid Waste Disposal Authority of Baldwin County",
+    "publisher": "Viridi Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-07-14"
+   }
+  },
+  {
+   "name": "Waga Energy",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://waga-energy.com/investors/"
+    ],
+    "said": "Name: WAGA ENERGY ISIN Code: FR0012532810 Symbol: WAGA Market: Euronext Paris Compartment B",
+    "publisher": "Waga Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "ticker": "Euronext Paris: WAGA"
+   },
+   "owner": {
+    "value": "EQT, the investment firm, which holds a majority stake; nearly all the other shares float in Paris",
+    "pages": [
+     "https://waga-energy.com/investors/"
+    ],
+    "said": "As of November 13, 2026, the Company's share capital and voting rights were distributed as follows ... Waga Energy Management Services ... Floating ... Self-detained ... For information on EQT's majority stake in Waga Energy",
+    "publisher": "Waga Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v18",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Builds, owns and operates units that upgrade landfill gas into biomethane for the gas grid, in the US among other countries: 61 units worldwide, 38 of them operating and 23 under construction.",
+    "pages": [
+     "https://waga-energy.com/"
+    ],
+    "said": "Waga Energy builds, owns, and operates high-performance facilities that upgrade landfill gas into grid-compliant biomethane. ... 61 WAGABOX® units worldwide 23 under construction and 38 operational ... Old Dixie Landfill becomes the first WAGABOX® project in Georgia",
+    "publisher": "Waga Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_mend",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "Terreva Renewables",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.terrevarenewables.com/"
+    ],
+    "said": "Terreva Renewables, LLC is owned by CIM Group",
+    "publisher": "Terreva Renewables",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "CIM Group",
+    "pages": [
+     "https://www.terrevarenewables.com/"
+    ],
+    "said": "Terreva Renewables, LLC is owned by CIM Group",
+    "publisher": "Terreva Renewables",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Develops, owns and runs RNG projects with capacity to produce more than 3.9 million MMBtu (million British thermal units) a year, by its own count.",
+    "pages": [
+     "https://www.terrevarenewables.com/"
+    ],
+    "said": "Terreva is an industry-leading developer, owner and operator of renewable natural gas projects. ... Terreva's current portfolio has the capacity to produce more than 3.9 million MMBtu annually.",
+    "publisher": "Terreva Renewables",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v9",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "Anew Climate",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.anewclimate.com/about"
+    ],
+    "said": "Anew Climate, a TPG Rise Climate portfolio company",
+    "publisher": "Anew Climate",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "TPG Rise, the impact investing platform of the investment firm TPG, which holds the majority",
+    "pages": [
+     "https://www.anewclimate.com/news/anew-climate-appoints-bhagyesh-dash-to-lead-international-compliance-carbon-business-from-singapore"
+    ],
+    "said": "Anew is majority owned by TPG Rise, TPG's global impact investing platform.",
+    "publisher": "Anew Climate",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v18",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Works in carbon credits and RNG, RNG compliance included: over 400 projects across the two, by its own count.",
+    "pages": [
+     "https://www.anewclimate.com/"
+    ],
+    "said": "400 + projects across our carbon & RNG portfolio ... Compliance expertise Navigate RNG compliance with trusted experts.",
+    "publisher": "Anew Climate",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "Maas Energy Works",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.maasenergy.com/press-kit"
+    ],
+    "said": "Maas Energy Works is a family-owned renewable energy business with headquarters in Redding, California.",
+    "publisher": "Maas Energy Works",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_last",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "its founding family; the founders are Daryl and Christianna Maas",
+    "pages": [
+     "https://www.maasenergy.com/press-kit"
+    ],
+    "said": "Maas Energy Works is a family-owned renewable energy business with headquarters in Redding, California. ... Our founders Daryl and Christianna Maas",
+    "publisher": "Maas Energy Works",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "closely held"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Develops, owns and runs dairy digester and RNG projects in nine states, with over 90 digester facilities developed.",
+    "pages": [
+     "https://www.maasenergy.com/about"
+    ],
+    "said": "MEW has since developed 90+ new or upgraded dairy digester facilities across nine states ... Maas Energy Works (MEW) develops, owns, and operates dairy-based anaerobic digester and renewable natural gas (RNG) projects",
+    "publisher": "Maas Energy Works",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "Neogenyx Fuels",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm"
+    ],
+    "said": "we concluded that Neogenyx Fuels LLC is a variable interest entity, and we are the primary beneficiary. Accordingly, following the formation, Ameresco retains control over Neogenyx.",
+    "publisher": "Ameresco (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v18",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Ameresco, which holds 70% and controls it; HASI, HA Sustainable Infrastructure Capital, holds the other 30%",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm"
+    ],
+    "said": "Accordingly, following the formation, Ameresco retains control over Neogenyx. ... we contributed our existing biogas operations and related assets and liabilities in exchange for a 70% equity interest, while HASI acquired a 30% interest through a $400.0 million cash commitment.",
+    "publisher": "Ameresco (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v18",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "value": "Purchase of a 30% equity interest at the forming of the joint venture with Ameresco, USD 400.0 million committed: USD 233.8 million was paid to Ameresco at closing, and the other USD 166.2 million goes into the venture over time, USD 66.0 million of it on 25 August 2026",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm"
+    ],
+    "said": "At closing on May 12, 2026, we contributed our existing biogas operations and related assets and liabilities in exchange for a 70% equity interest, while HASI acquired a 30% interest through a $400.0 million cash commitment. Of this amount, (i) $233.8 million was paid to Ameresco at closing ... and (ii) a portion of the remaining $166.2 million was contributed to the joint venture at closing and the remainder thereof will be contributed over a period of time to fund the joint venture. ... On August 25, 2026, HASI contributed additional capital in the amount of $66.0 million",
+    "publisher": "Ameresco (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v15",
+     "day": "2026-12-22"
+    },
+    "date": "2026-05-12",
+    "kind": "Purchase of a 30% equity interest at the forming of the joint venture with Ameresco",
+    "amount": "USD 400.0 million committed: USD 233.8 million was paid to Ameresco at closing, and the other USD 166.2 million goes into the venture over time, USD 66.0 million of it on 25 August 2026",
+    "investors": "HASI (HA Sustainable Infrastructure Capital)",
+    "class": "investment"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Develops, owns and operates plants that turn raw biogas from waste into fuel and energy, RNG among them.",
+    "pages": [
+     "https://neogenyxfuels.com/"
+    ],
+    "said": "Premier developer, owner, and operator of advanced fuel solutions ... Neogenyx Fuels develops, owns, and operates advanced energy infrastructure - converting raw biogas from waste into usable forms of energy, fuel, and biogenic gases ... achieved commercial operation - the second Illinois RNG facility to come online in a matter of months",
+    "publisher": "Neogenyx Fuels",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_mend",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "Pine Creek RNG",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html"
+    ],
+    "said": "Pine Creek is a privately held independent developer, owner, and operator of Renewable Natural Gas (\"RNG\") production facilities across the U.S.",
+    "publisher": "Constellation (joint release with Pine Creek RNG)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_mend",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Pine Creek Renewables, of which it is a division",
+    "pages": [
+     "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html"
+    ],
+    "said": "Pine Creek RNG, LLC (\"Pine Creek\") is a division of Pine Creek Renewables.",
+    "publisher": "Constellation (joint release with Pine Creek RNG)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_mend",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "value": "Agreement, announced on 14 May 2026, to sell a minority equity interest in five of its operating plants, not in the company itself, not disclosed",
+    "pages": [
+     "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html"
+    ],
+    "said": "May 14, 2026 ... today announced a long-term agreement that includes Constellation's purchase of a minority equity interest in five operating Pine Creek RNG production facilities.",
+    "publisher": "Constellation",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v3",
+     "day": "2026-12-22"
+    },
+    "date": "2026-05-14",
+    "kind": "Agreement, announced on 14 May 2026, to sell a minority equity interest in five of its operating plants, not in the company itself",
+    "amount": "not disclosed",
+    "investors": "Constellation",
+    "class": "investment"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Develops, owns and operates RNG plants: five operating in Washington, Utah, Iowa and Illinois, producing about 1.5 million MMBtu (million British thermal units) a year.",
+    "pages": [
+     "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html"
+    ],
+    "said": "Pine Creek RNG, an independent developer, owner, and operator of renewable natural gas (RNG) production assets ... five operating Pine Creek RNG production facilities. The portfolio of facilities, located in Washington, Utah, Iowa and Illinois, currently produces approximately 1.5 million MMBtus of RNG per year",
+    "publisher": "Constellation",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v9",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-05-14"
+   }
+  },
+  {
+   "name": "HASI (HA Sustainable Infrastructure Capital)",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1488139/000162828026029811/exhibit_993neogenyxfuelsjv.htm"
+    ],
+    "said": "HA Sustainable Infrastructure Capital, Inc. (NYSE: HASI), a leading investor in sustainable infrastructure assets",
+    "publisher": "Ameresco and HASI (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: HASI"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Investor in energy infrastructure; it committed USD 400.0 million for 30% of Neogenyx Fuels, Ameresco's former biogas business, and contributed USD 66.0 million after the closing, on 25 August 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm"
+    ],
+    "said": "HASI acquired a 30% interest through a $400.0 million cash commitment. ... On August 25, 2026, HASI contributed additional capital in the amount of $66.0 million",
+    "publisher": "Ameresco (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-09-30"
+   }
+  },
+  {
+   "name": "Constellation",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html"
+    ],
+    "said": "Constellation (Nasdaq: CEG)",
+    "publisher": "Constellation",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    },
+    "ticker": "Nasdaq: CEG"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Power producer and energy supplier that agreed in May 2026 to buy a minority interest in five RNG plants of Pine Creek RNG and will market their gas. It names fuel for fleet vehicles as one use of RNG among others. The two may develop about 3.0 million MMBtu (million British thermal units) a year more.",
+    "pages": [
+     "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html"
+    ],
+    "said": "(May 14, 2026) ... Constellation's purchase of a minority equity interest in five operating Pine Creek RNG production facilities. ... the agreement creates the framework for Constellation and Pine Creek to develop approximately 3.0 million MMBtus annually of additional RNG production. ... expanding sustainable natural gas solutions that help customers decarbonize without compromising reliability ... our ability to market the RNG production and environmental attributes will help Constellation more easily match supply to demand for gas decarbonization products that benefit our customers. ... It can also be used for on-site power consumption or fuel for fleet vehicles.",
+    "publisher": "Constellation",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v16",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-05-14"
+   }
+  },
+  {
+   "name": "Divert",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://divertinc.com/divert-produced-renewable-natural-gas-reaches-japan-through-mitsubishi-corporation-partnership/"
+    ],
+    "said": "Divert is a portfolio company of Ara Partners, a global private equity, infrastructure and energy firm",
+    "publisher": "Divert",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Ara Partners, of which it is a portfolio company, and Mitsubishi Corporation, which led its Series C financing",
+    "pages": [
+     "https://divertinc.com/divert-produced-renewable-natural-gas-reaches-japan-through-mitsubishi-corporation-partnership/"
+    ],
+    "said": "Mitsubishi served as the lead investor in Divert’s Series C financing. ... Divert is a portfolio company of Ara Partners, a global private equity, infrastructure and energy firm",
+    "publisher": "Divert",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series C, at a valuation of over USD 1 billion; the lead investor also received preferred rights to buy its RNG, part of it meant for Japan, not disclosed",
+    "pages": [
+     "https://divertinc.com/divert-secures-strategic-partnership-with-mitsubishi-to-scale-circular-infrastructure-across-north-america/"
+    ],
+    "said": "April 14, 2026 ... today announced a strategic partnership with Mitsubishi Corporation (MC) serving as the lead investor in Divert's Series C financing. ... elevating the company to a valuation of over $1 billion. ... MC has made an equity investment in Divert and in connection with that investment, has been granted preferred offtake rights for renewable natural gas. Together, Divert and MC are also establishing a new pathway to bring the benefits of renewable natural gas into Japan and other global markets",
+    "publisher": "Divert",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v15",
+     "day": "2026-12-22"
+    },
+    "date": "2026-04-14",
+    "kind": "Series C, at a valuation of over USD 1 billion; the lead investor also received preferred rights to buy its RNG, part of it meant for Japan",
+    "amount": "not disclosed",
+    "investors": "led by Mitsubishi Corporation",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Makes pipeline-quality RNG from unsold food. Not all of it goes to US vehicles: in December 2026 it announced its first sale abroad, about 25,000 cubic meters shipped as liquefied gas to Tokyo Gas in Japan through Mitsubishi Corporation.",
+    "pages": [
+     "https://divertinc.com/divert-produced-renewable-natural-gas-reaches-japan-through-mitsubishi-corporation-partnership/"
+    ],
+    "said": "Dec. 15, 2026 ... today announced the completion of its first international renewable natural gas (RNG) transaction, under which RNG produced from U.S. food waste was supplied to Tokyo Gas Co., Ltd., one of Japan's largest energy utilities, through Divert's strategic partner Mitsubishi Corporation ... Tokyo Gas received approximately 25,000 cubic meters (gas equivalent) of RNG ... It was shipped through Mitsubishi Corporation Group's existing North American liquefied natural gas (LNG) supply chain ... Divert processes unsold food that can no longer be donated, converting it into pipeline-quality RNG through anaerobic digestion.",
+    "publisher": "Divert",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v15",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-15"
+   }
+  },
+  {
+   "name": "Aurum Renewables LLC",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/884614/000088461426000070/ugi-20260930.htm"
+    ],
+    "said": "The primary purpose of the joint venture, Aurum Renewables LLC",
+    "publisher": "UGI Corporation (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Archaea Holdings, LLC and UGI Corporation (40%)",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/884614/000088461426000070/ugi-20260930.htm"
+    ],
+    "said": "entered into a joint venture agreement with a third party Archaea Holdings, LLC (“Archaea”). ... in return for a 40% equity interest in the joint venture.",
+    "publisher": "UGI Corporation (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Joint venture that upgrades gas from the landfill in Hegins, Pennsylvania to pipeline-quality RNG.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/884614/000088461426000070/ugi-20260930.htm"
+    ],
+    "said": "The primary purpose of the joint venture, Aurum Renewables LLC, is to upgrade landfill gas from the Commonwealth Environmental Systems landfill located in Hegins, Pennsylvania to pipeline-quality RNG.",
+    "publisher": "UGI Corporation (SEC filing)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-09-30"
+   }
+  },
+  {
+   "name": "PSI Fuels",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: the joint release on berqrng.com of 19 November 2026 names two co-founders and does not say whether the company is private; its own site is on the permission list and was not opened",
+    "owner: the same release names Jeff Lucero and Aaron Lay as co-founders and states no owner; its own site was not opened",
+    "round: the same release says BerQ RNG will invest in its stations through a joint venture and gives no amount and no date of closing"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Develops, builds and services compressed natural gas (CNG) fuelling stations for truck and municipal fleets in North America and buys RNG for them; BerQ RNG is to invest in its stations through a joint venture announced on 19 November 2026.",
+    "pages": [
+     "https://www.berqrng.com/news"
+    ],
+    "said": "November 19, 2026 ... announced the development of a joint venture under which BerQ RNG will invest in PSI Fuels’ development of compressed natural gas (CNG) fueling infrastructure throughout North America. ... PSI Fuels provides integrated CNG and RNG fueling solutions for commercial and municipal fleets throughout North America. The company supports customers across the fueling lifecycle, including feasibility analysis, engineering and design, CNG station development and construction, operations and maintenance, station optimization, RNG procurement",
+    "publisher": "BerQ RNG and PSI Fuels (their joint release)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v9",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-11-19"
+   }
+  },
+  {
+   "name": "DTE Vantage",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/936340/000119312526448536/d143691d8k.htm"
+    ],
+    "said": "DTE Energy Resources, LLC (d/b/a DTE Vantage), a Delaware limited liability company and wholly owned subsidiary of DTE",
+    "publisher": "DTE Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "DTE Energy (NYSE: DTE), which has agreed to sell it to a company owned by institutional investors advised by J.P. Morgan Asset Management's infrastructure group",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/936340/000119312526448536/d143691d8k.htm"
+    ],
+    "said": "to acquire from DTE all of the issued and outstanding equity interests in DTE Energy Resources, LLC (d/b/a DTE Vantage), a Delaware limited liability company and wholly owned subsidiary of DTE ... Buyer is owned by institutional investors advised by the Global Infrastructure group at J.P. Morgan Asset Management.",
+    "publisher": "DTE Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "One of DTE Energy's two non-utility businesses, beside Energy Trading. It has stakes in, and runs, 22 gas recovery sites in 10 states that take methane from landfills and farms: the gas makes power or replaces fossil fuel in industry, and certain sites refine it into RNG that earns federal and California credits. It also sells energy services to industry.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/936340/000093634026000054/dte-20251231.htm"
+    ],
+    "said": "Non-utility Operations •The DTE Vantage segment is comprised primarily of renewable energy projects that sell electricity and pipeline-quality gas and projects that deliver custom energy solutions to industrial, commercial, and institutional customers. •The Energy Trading segment consists of energy marketing and trading operations. ... DTE Vantage has ownership interests in, and operates, twenty-two gas recovery sites in ten states. The sites recover methane from landfills and agricultural businesses and convert the gas to generate electricity and replace fossil fuels in industrial and manufacturing operations. Certain sites also refine the methane to produce pipeline-quality gas and generate environmental attributes, including environmental credits from California's Low Carbon Fuel Standard (LCFS) and the federal Renewable Fuel Standard (RFS)",
+    "publisher": "DTE Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v18",
+     "day": "2026-12-22"
+    },
+    "as_of": "2025-12-31"
+   }
+  },
+  {
+   "name": "Gevo",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1392380/000162828026074966/gevo_rngxcixscorex2027xout.htm"
+    ],
+    "said": "Gevo, Inc. (NASDAQ: GEVO)",
+    "publisher": "Gevo (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
+    },
+    "ticker": "Nasdaq: GEVO"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Ethanol producer that also makes RNG in northwest Iowa from the manure of three dairies: 91,729 MMBtu (million British thermal units) in the third quarter of 2026, against 92,396 a year before.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1392380/000162828026072816/gevo-20260930.htm"
+    ],
+    "said": "The Company also operates a renewable natural gas (“RNG”) facility in Northwest Iowa (“NW Iowa RNG”). NW Iowa RNG produces RNG from dairy cow manure, which is supplied by three local dairies. ... Three Months Ended September 30, 2026 2025 Change Change % Production of RNG (MMBtu) 91,729 92,396",
+    "publisher": "Gevo (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v11",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-30"
+   }
+  },
+  {
+   "name": "Amp Americas",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.ampamericas.com/our-team"
+    ],
+    "said": "its capital sponsors EIV Capital and Generate Capital ... EIV Capital, LLC is a Houston-based private equity firm",
+    "publisher": "Amp Americas",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "EIV Capital and Generate Capital, its capital sponsors",
+    "pages": [
+     "https://www.ampamericas.com/our-team"
+    ],
+    "said": "Amp Americas secured a new $400M commitment from its capital sponsors EIV Capital and Generate Capital",
+    "publisher": "Amp Americas",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Commitment from its existing sponsors for more dairy RNG, USD 400 million",
+    "pages": [
+     "https://www.ampamericas.com/our-team"
+    ],
+    "said": "2023 Amp Americas secured a new $400M commitment from its capital sponsors EIV Capital and Generate Capital to continue investing in dairy RNG operations",
+    "publisher": "Amp Americas",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
+    },
+    "date": "2023",
+    "kind": "Commitment from its existing sponsors for more dairy RNG",
+    "amount": "USD 400 million",
+    "investors": "EIV Capital and Generate Capital",
+    "class": "investment"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Develops and runs RNG plants on dairy farms, and also sources and markets RNG: eight facilities take the waste of more than 150,000 cows at 12 dairies.",
+    "pages": [
+     "https://www.ampamericas.com/"
+    ],
+    "said": "Eight facilities across a broad geographic range ... 12 dairies Processing waste from over 150,000 cows ... Amp Americas develops and operates on-farm dairy RNG projects, sources and markets RNG",
+    "publisher": "Amp Americas",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "Vision RNG",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://visionrng.com/"
+    ],
+    "said": "We are backed by Vision Ridge Partners, a leading investment firm",
+    "publisher": "Vision RNG",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Vision Ridge Partners, an investment firm that backs it",
+    "pages": [
+     "https://visionrng.com/"
+    ],
+    "said": "We are backed by Vision Ridge Partners, a leading investment firm",
+    "publisher": "Vision RNG",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Laurel Ridge, the landfill RNG plant in Kentucky that it had created, passed to a buyer: one plant, not a stake in the company, not disclosed",
+    "pages": [
+     "https://peaksrenewables.com/news/2026/12/07/peaks-renewables-acquires-laurel-ridge-renewable-natural-gas-facility"
+    ],
+    "said": "LILY, Ky. (Dec. 7, 2026) ... Peaks Renewables, a subsidiary of Summit Utilities, Inc., announced the acquisition of the Laurel Ridge renewable natural gas (RNG) facility in Lily, Laurel County, Kentucky. The facility captures biogas from the Laurel Ridge Landfill ... We're proud to build on the strong foundation Vision RNG created",
+    "publisher": "Peaks Renewables",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v15",
+     "day": "2026-12-22"
+    },
+    "date": "2026-12-07",
+    "kind": "Laurel Ridge, the landfill RNG plant in Kentucky that it had created, passed to a buyer: one plant, not a stake in the company",
+    "amount": "not disclosed",
+    "investors": "Peaks Renewables, a subsidiary of Summit Utilities, as the buyer",
+    "class": "investment"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Builds, owns and runs plants that turn landfill gas into pipeline-grade RNG. It launched one in Kentucky with Waste Connections and Delta Gas and sold the tax credit of that project, Laurel Ridge, for USD 28.8 million; opened one at the Eagle Ridge landfill in Missouri; took USD 207 million from HASI to build two in Ohio; and has a 25-year gas agreement in South Carolina.",
+    "pages": [
+     "https://visionrng.com/news/"
+    ],
+    "said": "Vision RNG develops, designs, builds, owns and operates Landfill Gas (LFG) infrastructure to capture and process LFG into pipeline-grade RNG. ... Vision RNG Closes $28.8 Million Sale of Investment Tax Credit Associated With Laurel Ridge RNG Project ... Vision RNG Announces 25 Year Gas Agreement with Greenwood County South Carolina Landfill ... Vision RNG, Waste Connections, and Delta Gas Launch Landmark Renewable Natural Gas Facility in Kentucky ... Vision RNG secures $207 million in financing from HASI to construct two LFG-to-RNG projects in Ohio ... Vision RNG Celebrates Grand Opening and Ribbon Cutting of Landfill Gas to Renewable Natural Gas Plant at the Meridian Waste Eagle Ridge Landfill in Bowling Green, Missouri ... Vision RNG and Waste Connections Sign Agreement for LFG to RNG Project at the Laurel Ridge Landfill",
+    "publisher": "Vision RNG",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v15",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-22"
+   }
+  },
+  {
+   "name": "LoCI Controls, Inc.",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://locicontrols.com/loci-news/loci-controls-inc.-completes-series-c-funding-round"
+    ],
+    "said": "announced today the completion of its Series C funding round. ... The funding round was led by a strategic investor with participation from existing investors, including Turnbridge Capital Partners.",
+    "publisher": "LoCI Controls",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v13",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Turnbridge Capital Partners, an investor since 2017, and the strategic investor, not named, that led its Series C round",
+    "pages": [
+     "https://locicontrols.com/loci-news/loci-controls-inc.-completes-series-c-funding-round"
+    ],
+    "said": "The funding round was led by a strategic investor with participation from existing investors, including Turnbridge Capital Partners. ... Turnbridge has been invested in LoCI since 2017",
+    "publisher": "LoCI Controls",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v13",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series C, not disclosed",
+    "pages": [
+     "https://locicontrols.com/loci-news/loci-controls-inc.-completes-series-c-funding-round"
+    ],
+    "said": "November 18, 2022 - LoCI Controls, Inc., the leader in real-time data and control technology used to increase methane capture and reduce emissions at landfills, announced today the completion of its Series C funding round. ... The funding round was led by a strategic investor with participation from existing investors, including Turnbridge Capital Partners.",
+    "publisher": "LoCI Controls",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v13",
+     "day": "2026-12-22"
+    },
+    "date": "2022-11-18",
+    "kind": "Series C",
+    "amount": "not disclosed",
+    "investors": "a strategic investor, not named, as lead; Turnbridge Capital Partners",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Sells measuring devices and software that watch and tune the gas wells of landfills, so that RNG plants and landfill operators collect more methane: more than 6,000 devices in place, across more than 35 states. RNG producers are among its customers: its review of 2026 covered 19 of their projects.",
+    "pages": [
+     "https://locicontrols.com/loci-news/renewable-natural-gas-producers-see-24-million-in-annualized-earning-gains-with-loci-controls"
+    ],
+    "said": "Dec. 10, 2026 ... across 19 qualifying RNG customer projects ... With more than 6,000 measurement devices deployed and its recent expansion into Canada, LoCI is bringing advanced wellfield automation to a growing number of landfill projects across North America. ... LoCI combines on-site measurement hardware with cloud-based analytics through its WellWatcher® platform to continuously optimize landfill gas collection. With deployments across 35+ U.S. States",
+    "publisher": "LoCI Controls",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v13",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-10"
+   }
+  },
+  {
+   "name": "Align RNG",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://alignrng.com/about-us.aspx"
+    ],
+    "said": "Align RNG is an industry-leading, $500 million joint venture between Dominion Energy and Smithfield Foods",
+    "publisher": "Align RNG",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v13",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Dominion Energy and Smithfield Foods, as partners in a joint venture (shares not given)",
+    "pages": [
+     "https://alignrng.com/about-us.aspx"
+    ],
+    "said": "Align RNG is an industry-leading, $500 million joint venture between Dominion Energy and Smithfield Foods that is turning methane from our nation's hog farms into clean energy for U.S. consumers.",
+    "publisher": "Align RNG",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v13",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Makes RNG from hog manure. Its first project was completed in Utah in 2020, and it lists four more, in North Carolina, Virginia and Arizona; the largest, in Sampson and Duplin counties, North Carolina, is to take gas from 19 farms and make 321,456 dekatherms of RNG a year.",
+    "pages": [
+     "https://alignrng.com/projects.aspx"
+    ],
+    "said": "Align RNG is actively developing projects across the country, with the first completed in Utah in 2020. Additional projects are under development in North Carolina, Virginia, and Arizona. ... Sampson and Duplin Counties, North Carolina ... Farms: 19 Annual RNG Production: 321,456 Dth ... Waverly, Virginia ... Snowflake, Arizona ... Duplin County, North Carolina",
+    "publisher": "Align RNG",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v13",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-22"
+   }
+  },
+  {
+   "name": "Hexagon Agility",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://hexagonagility.com/news/hexagon-agility-receives-new-wave-of-orders-for-natural-gas-fuel-systems-for-north-american-heavy-duty-trucks"
+    ],
+    "said": "Hexagon Agility, a subsidiary of Hexagon Composites ASA (OSE: HEX.OL)",
+    "publisher": "Hexagon Agility",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v15",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Hexagon Composites, a listed company (OSE: HEX.OL)",
+    "pages": [
+     "https://hexagonagility.com/news/hexagon-agility-receives-new-wave-of-orders-for-natural-gas-fuel-systems-for-north-american-heavy-duty-trucks"
+    ],
+    "said": "Hexagon Agility, a subsidiary of Hexagon Composites ASA (OSE: HEX.OL)",
+    "publisher": "Hexagon Agility",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v15",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Makes the fuel tanks and fuel systems that natural gas trucks carry. In September 2025 it took orders of USD 4.2 million, from more than 10 large fleets in the United States and Canada, for trucks with the Cummins X15N engine.",
+    "pages": [
+     "https://hexagonagility.com/news/hexagon-agility-receives-new-wave-of-orders-for-natural-gas-fuel-systems-for-north-american-heavy-duty-trucks"
+    ],
+    "said": "2 September 2025: Hexagon Agility, a subsidiary of Hexagon Composites ASA (OSE: HEX.OL) and the world's leading provider of natural gas (CNG/RNG) fuel systems, has received a new wave of orders totaling USD 4.2 million ... These orders are for fuel systems installations in trucks powered by Cummins' X15N natural gas engine ... This latest batch of orders have come from over 10 leading Class 8 fleets in the United States and Canada ... lightweight Type 4 composite natural gas cylinders, and (renewable) natural gas fuel systems",
+    "publisher": "Hexagon Agility",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v15",
+     "day": "2026-12-22"
+    },
+    "as_of": "2025-09-02"
+   }
+  },
+  {
+   "name": "Enbridge Inc.",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/895728/000119312526049810/enb-20251231.htm"
+    ],
+    "said": "Enbridge is a public company, with common shares that trade on the Toronto Stock Exchange (TSX) and New York Stock Exchange (NYSE) under the symbol ENB.",
+    "publisher": "Enbridge (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v18",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE: ENB; TSX: ENB"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Pipeline and utility company that owns Tomorrow RNG: 6 plants in Texas and Arkansas that turn landfill gas into RNG, bought from Morrow Renewables on 2 January 2024. It also holds 10% of Divert, with an option to invest up to USD 1.0 billion in projects that make RNG from food waste across the US.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/895728/000119312526049810/enb-20251231.htm"
+    ],
+    "said": "In 2023, Enbridge acquired a 10% cost investment in Divert Inc., a RNG infrastructure company, which provides Enbridge with an option to invest up to $1.3 billion (US$1.0 billion) in food waste to RNG projects across the US. On January 2, 2024, we acquired six operating landfill gas-to-RNG production facilities from Morrow Renewables located in Texas and Arkansas. These assets are operated under Tomorrow RNG, a wholly owned subsidiary of Enbridge",
+    "publisher": "Enbridge (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v18",
+     "day": "2026-12-22"
+    },
+    "as_of": "2025-12-31"
+   }
+  },
+  {
+   "name": "Anaergia Inc.",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://investors.anaergia.com/media-center/news/news-details/2026/Anaergia-Signs-Definitive-Agreement-to-Divest-Non-Core-Assets-Charlotte-and-Rhode-Island-Bioenergy-Facilities/default.aspx"
+    ],
+    "said": "Anaergia Inc. (\"Anaergia\" or the \"Company\") (TSX: ANRG; OTCQX: ANRGF)",
+    "publisher": "Anaergia",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v18",
+     "day": "2026-12-22"
+    },
+    "ticker": "TSX: ANRG; OTCQX: ANRGF"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Supplies the technology that turns organic waste into RNG, fertilizer and clean water, and builds such plants. On 1 October 2026 it announced that it had given up Charlotte Bioenergy in North Carolina and its interest in Rhode Island Bioenergy in Johnston, for shares in the buyer.",
+    "pages": [
+     "https://investors.anaergia.com/media-center/news/news-details/2026/Anaergia-Signs-Definitive-Agreement-to-Divest-Non-Core-Assets-Charlotte-and-Rhode-Island-Bioenergy-Facilities/default.aspx"
+    ],
+    "said": "the buyer has acquired the assets of Charlotte Bioenergy Facility (\"CBF\") in Charlotte, North Carolina, and 100% interests in the Rhode Island Bioenergy Facility HoldCo, LLC and Rhode Island Bioenergy Facility, LLC (\"RIBF\") in Johnston, Rhode Island ... Anaergia has received approximately C$9 million of equity in the buyer, a privately held company. ... Anaergia Inc. is a global technology and project delivery company focused on converting organic waste into renewable natural gas, fertilizer, and clean water.",
+    "publisher": "Anaergia",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v19",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-10-01"
+   }
+  }
+ ],
+ "plants": [
+  {
+   "plant": "South Fork Dairy RNG facility",
+   "counted": "rng_try5, the money section",
+   "owner": {
+    "value": "Clean Energy Fuels Corp., which consolidates it, beside a noncontrolling interest the page does not name",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm"
+    ],
+    "said": "related to the Company’s consolidated ADG RNG project (“South Fork” or “the Company’s consolidated RNG project”) ... the Company recorded $4.0 million of income allocated, and distributed, to the noncontrolling interest in the consolidated South Fork entity.",
+    "publisher": "Clean Energy Fuels",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Turkey, North Carolina facility",
+   "counted": "rng_try5, the risks",
+   "owner": {
+    "value": "Montauk Renewables, Inc.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462117/mntk-ex99_1.htm"
+    ],
+    "said": "In July 2026, we began generating power for sale from our Turkey, North Carolina facility",
+    "publisher": "Montauk Renewables",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Rialto Bioenergy Facility",
+   "counted": "rng_try5, the year's changes",
+   "owner": {
+    "value": "BerQ RNG",
+    "pages": [
+     "https://www.berqrng.com/news"
+    ],
+    "said": "it has completed the acquisition of a portfolio of assets from Sevana Bioenergy. The transaction includes the Rialto Bioenergy Facility",
+    "publisher": "BerQ RNG",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Stones Throw Landfill RNG plant, Tallapoosa County, Alabama (under construction)",
+   "counted": "chain 975",
+   "owner": {
+    "value": "OPAL Fuels (50%) and GFL Environmental (50%)",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1842279/000162828026040255/gradyroadandstonesthrowcon.htm"
+    ],
+    "said": "Stones Throw Landfill in Tallapoosa County, Alabama ... are owned jointly, 50 percent each, by GFL and OPAL Fuels.",
+    "publisher": "OPAL Fuels and GFL Environmental",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Grady Road Landfill RNG plant, Polk County, Georgia (under construction)",
+   "counted": "chain 975",
+   "owner": {
+    "value": "OPAL Fuels (50%) and GFL Environmental (50%)",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1842279/000162828026040255/gradyroadandstonesthrowcon.htm"
+    ],
+    "said": "Grady Road Landfill in Polk County, Georgia. The projects together represent nearly 2 million MMBTU of plant design capacity and are owned jointly, 50 percent each, by GFL and OPAL Fuels.",
+    "publisher": "OPAL Fuels and GFL Environmental",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Aurum Renewables landfill gas plant, Hegins, Pennsylvania",
+   "counted": "chain 975",
+   "owner": {
+    "value": "Aurum Renewables LLC, a joint venture of Archaea Holdings, LLC and UGI Corporation (40%)",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/884614/000088461426000070/ugi-20260930.htm"
+    ],
+    "said": "entered into a joint venture agreement with a third party Archaea Holdings, LLC (“Archaea”). The primary purpose of the joint venture, Aurum Renewables LLC, is to upgrade landfill gas from the Commonwealth Environmental Systems landfill located in Hegins, Pennsylvania to pipeline-quality RNG. ... in return for a 40% equity interest in the joint venture.",
+    "publisher": "UGI Corporation",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_companies",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  }
+ ],
+ "gaps": [
+  "PSI Fuels: status: the joint release on berqrng.com of 19 November 2026 names two co-founders and does not say whether the company is private; its own site is on the permission list and was not opened",
+  "PSI Fuels: owner: the same release names Jeff Lucero and Aaron Lay as co-founders and states no owner; its own site was not opened",
+  "PSI Fuels: round: the same release says BerQ RNG will invest in its stations through a joint venture and gives no amount and no date of closing"
+ ]
+}

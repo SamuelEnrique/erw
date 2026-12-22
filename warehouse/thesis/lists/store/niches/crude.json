@@ -1,0 +1,103 @@
+{
+ "key": "crude",
+ "name": "US crude oil exports",
+ "names": [
+  "crude oil exports",
+  "US Gulf Coast crude exports",
+  "crude export terminals",
+  "deepwater crude ports",
+  "WTI exports"
+ ],
+ "question": "How much crude oil is the United States sending abroad each week, and does that cover the crude it brings in?",
+ "built": "2026-12-21",
+ "own": [
+  {
+   "id": "erw:eia_petroleum_snd_monthly|eia_petroleum_snd:MCREXUS2|exports_per_day",
+   "title": "US exports of crude oil, monthly (EIA)",
+   "measure": "crude oil exports, thousand barrels a day",
+   "what": "the crude oil shipped out of the United States to all countries, averaged over the month, in thousand barrels a day"
+  },
+  {
+   "id": "erw:eia_petroleum_trade_weekly|eia:WCRNTUS2|flow",
+   "title": "US net imports of crude oil, weekly (EIA)",
+   "measure": "crude oil net imports, thousand barrels a day",
+   "what": "crude oil imports less crude oil exports for the whole country, averaged over the week, in thousand barrels a day; below zero, the country sent out more crude than it took in"
+  },
+  {
+   "id": "erw:crude_price_gap_monthly|crude_price_gap:brent_wti|brent_over_wti",
+   "title": "What a barrel of Brent crude cost above US crude (WTI at Cushing), monthly average (EIA)",
+   "measure": "Brent over US crude",
+   "what": "The mean of the days' differences between EIA's two daily spot prices, Brent less West Texas Intermediate at Cushing, Oklahoma: what US crude sells for below the price most of its foreign buyers compare it with, before freight. A wide gap makes US crude cheap abroad; it is not a margin, since freight and loading are not taken off."
+  },
+  {
+   "id": "erw:eia_petroleum_exports_by_destination|eia_petroleum_exports:NUS-NJA:EPC0|exports_per_day",
+   "title": "US crude oil exported to Japan, monthly (EIA)",
+   "measure": "crude oil exports to Japan, thousand barrels a day",
+   "what": "the crude oil shipped from the United States to Japan, averaged over the month, in thousand barrels a day"
+  },
+  {
+   "id": "erw:eia_petroleum_exports_by_destination|eia_petroleum_exports:NUS-NNL:EPC0|exports_per_day",
+   "title": "US crude oil exported to the Netherlands, monthly (EIA)",
+   "measure": "crude oil exports to the Netherlands, thousand barrels a day",
+   "what": "the crude oil shipped from the United States to the Netherlands, averaged over the month, in thousand barrels a day"
+  },
+  {
+   "id": "erw:eia_petroleum_exports_by_destination|eia_petroleum_exports:NUS-NKS:EPC0|exports_per_day",
+   "title": "US crude oil exported to South Korea, monthly (EIA)",
+   "measure": "crude oil exports to South Korea, thousand barrels a day",
+   "what": "the crude oil shipped from the United States to South Korea, averaged over the month, in thousand barrels a day"
+  }
+ ],
+ "near": [
+  {
+   "id": "erw:eia_petroleum_trade_weekly|eia:WCREXUS2|flow",
+   "measure": "crude oil exports, thousand barrels a day",
+   "what": "the crude oil shipped out of the United States to all countries, averaged over the week, in thousand barrels a day"
+  },
+  {
+   "id": "erw:eia_petroleum_trade_weekly|eia:WCRIMUS2|flow",
+   "measure": "US imports of crude oil, weekly, thousand barrels a day",
+   "what": "US imports of crude oil, weekly, thousand barrels a day"
+  },
+  {
+   "id": "erw:wb_commodity_prices_monthly|wb_pink:crude_oil_brent|price",
+   "measure": "the world price of Brent crude oil, monthly, USD a barrel",
+   "what": "the world price of Brent crude oil, monthly, USD a barrel"
+  },
+  {
+   "id": "erw:wb_commodity_prices_monthly|wb_pink:crude_oil_wti|price",
+   "measure": "the price of West Texas Intermediate crude oil, monthly, USD a barrel",
+   "what": "the price of West Texas Intermediate crude oil, monthly, USD a barrel"
+  },
+  {
+   "id": "erw:eia_petroleum_supply_weekly|eia:W_EPC0_FPF_R48_MBBLD|production",
+   "measure": "crude oil production of the lower 48 states, weekly, thousand barrels a day",
+   "what": "crude oil production of the lower 48 states, weekly, thousand barrels a day"
+  },
+  {
+   "id": "erw:eia_basin_production_monthly|eia:COPRPM|crude_production",
+   "measure": "crude oil production of the Permian region, monthly, thousand barrels a day",
+   "what": "crude oil production of the Permian region, monthly, thousand barrels a day"
+  },
+  {
+   "id": "erw:eia_petroleum_supply_weekly|eia:WCRRIUS2|crude_input",
+   "measure": "the crude oil US refiners put through their plants, weekly, thousand barrels a day",
+   "what": "the crude oil US refiners put through their plants, weekly, thousand barrels a day"
+  },
+  {
+   "id": "erw:eia_petroleum_stocks_weekly|eia:WCESTUS1|stocks",
+   "measure": "US commercial crude oil stocks, outside the Strategic Petroleum Reserve, weekly, thousand barrels",
+   "what": "US commercial crude oil stocks, outside the Strategic Petroleum Reserve, weekly, thousand barrels"
+  },
+  {
+   "id": "erw:eia_petroleum_stocks_weekly|eia:WCSSTUS1|stocks",
+   "measure": "crude oil in the Strategic Petroleum Reserve, weekly, thousand barrels",
+   "what": "crude oil in the Strategic Petroleum Reserve, weekly, thousand barrels"
+  },
+  {
+   "id": "erw:eia_padd_crude_pipeline_flows|eia:MCRMPP3P21|pipeline_receipts",
+   "measure": "crude oil the Gulf Coast received by pipeline from the Midwest, monthly, thousand barrels",
+   "what": "crude oil the Gulf Coast received by pipeline from the Midwest, monthly, thousand barrels"
+  }
+ ]
+}

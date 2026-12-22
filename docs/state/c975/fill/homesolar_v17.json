@@ -1,0 +1,67 @@
+{
+ "key": "homesolar",
+ "niche": "Home solar after the federal tax credit",
+ "geography": "United States",
+ "by": "session, from the second reader's own words",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "PosiGen",
+   "role": {
+    "value": "Home solar company in Chapter 11 since 24 November 2025. A plan administrator now carries out its bankruptcy plan, and on 10 November 2026 the administrator sued nine people",
+    "url": "https://www.inforuptcy.com/browse-filings/texas-southern-bankruptcy-court/4:25-bk-90787/bankruptcy-case-posigen-pbc",
+    "said": "Chapter 11 Voluntary Asset Date filed: 11/24/2025 ... 11/10/2026 758 Docket Text Adversary case 26-03908. ... Complaint by Ephraim Diamond against Thomas Neyhart, Peter Shaper, Benjamin Healey, Adam Daley, Craig Rohr, Jenna Young, Anup Jacob, Mark Bruinooge, Charles Tripp Baird. ... Chapter 11 Post-Confirmation Report for Quarter Ended 6/30/2026 (Filed By Ephraim Diamond, as the Plan Administrator )",
+    "publisher": "Southern Texas Bankruptcy Court docket, as copied by Inforuptcy",
+    "as_of": "2026-11-10"
+   },
+   "owner": {
+    "value": "Investors named at its round of January 2022, before its bankruptcy: Magnetar Capital, Emerson Collective, Irradiant Partners, Activate Capital, The Builders Fund, SJF Ventures and The Kresge Foundation",
+    "url": "https://www.prnewswire.com/news-releases/posigen-announces-100-million-preferred-equity-financing-301454657.html",
+    "said": "Magnetar Capital's Energy & Infrastructure group was the lead investor in the financing and will nominate two new directors to join PosiGen's Board of Directors. Existing PosiGen investors, including Emerson Collective, Irradiant Partners, Activate Capital, The Builders Fund, SJF Ventures, and The Kresge Foundation, also participated in the financing.",
+    "publisher": "PosiGen",
+    "as": "investors"
+   },
+   "not_found": {
+    "round": "not looked at again in this fill: the store's cell stands",
+    "status": "its page of 2022 is too old and the court's docket does not say it"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "California's property tax exclusion for solar is due to end on",
+   "date": "2026-04-27",
+   "what": "California's property tax exclusion for solar ends on 1 January 2027 unless the state extends it. Until then a new system does not raise the taxable value of a home. A bill to extend the exclusion by five years for systems that serve the customer on whose property they stand, AB 2389, came before the Assembly's tax committee on 27 April 2026.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "State of California; Assemblymember Irwin",
+   "law": true,
+   "rank": 1,
+   "url": "https://arev.assembly.ca.gov/media/1036",
+   "title": "Assembly Committee on Revenue and Taxation, analysis of AB 2389",
+   "said": "Date of Hearing: April 27, 2026 ASSEMBLY COMMITTEE ON REVENUE AND TAXATION ... AB 2389 (Irwin) ... Extends the repeal date of the active solar energy system (ASES) property tax exclusion by five years ... Extends, from lien dates occurring before January 1, 2027 to lien dates occurring before January 1, 2032, the operative date of the ASES property tax exclusion. ... Defines \"customer-sited\" as a system that is installed on the property of a customer for the purpose of managing the customer's own electrical needs. ... AB 2389 preserves a critical affordability incentive by ensuring Californians are not penalized with higher property taxes for adopting solar energy.",
+   "publisher": "California State Assembly",
+   "state": {
+    "is": "followed",
+    "date": "2026-05-14",
+    "what": "The bill to extend it, AB 2389, was held in the Assembly Appropriations Committee on 14 May 2026.",
+    "url": "https://apro.assembly.ca.gov/media/556",
+    "said": "May 14, 2026 Assembly Appropriations Committee ... Property Tax H AB 2389 Irwin Hold in committee. Exclusion",
+    "publisher": "California State Assembly, Appropriations Committee (unofficial results)"
+   },
+   "replaces": {
+    "date": "2026-04-27",
+    "what": "California's property tax exclusion for solar ends on 1 January 2027 unless the state extends it. Until then a new system does not raise the taxable value of a home. A bill to extend the exclusion by five years for systems that serve the customer on whose property they stand, AB 2389, came before the Assembly's tax committee on 27 April 2026."
+   }
+  }
+ ],
+ "permission": [],
+ "press_only": [],
+ "not_found": [
+  "Terra Energy's USD 105 million of January 2026: no page of the company, an investor or a newswire found; seen only in a reader's search summary",
+  "the share of new home systems that are leased or under power agreements after 2025, as a number: SEIA's four reports of 2026, Berkeley Lab's update of August 2026 (words only), California's statistics page (charts only) and Sunrun's filings give none",
+  "a round or an owner of SolSource Solutions and of Terra Energy on their own pages",
+  "the date of the order that confirmed PosiGen's plan: the docket copy shows only its ten newest entries",
+  "a GoodLeap securitization of 2026 backed by solar: its two newest releases are of home improvement loans (October 2026) and of leases (December 2025)"
+ ]
+}

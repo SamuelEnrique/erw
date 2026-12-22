@@ -1,0 +1,210 @@
+{
+ "key": "crude",
+ "niche": "US crude oil exports",
+ "geography": "United States",
+ "by": "mender, crude_v14",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Enterprise Products Partners",
+   "role": {
+    "value": "Moves crude oil by pipeline and through its marine terminals, which handled 926 thousand barrels a day in the third quarter of 2026, against 720 thousand a year before. Volumes at the terminal it calls EHT rose by 163 thousand barrels a day.",
+    "as_of": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000028/epd-20261029xex991q.htm",
+    "publisher": "Enterprise Products Partners (release)",
+    "said": "Total crude oil pipeline volumes were 2.7 MMBPD in the third quarter of 2026 ... Total crude oil marine terminal volumes were 926 MBPD in the third quarter of 2026 compared to 720 MBPD in the third quarter of 2025. ... Crude oil marine terminal volumes at EHT increased 163 MBPD."
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Tallgrass Energy",
+   "role": {
+    "value": "Energy infrastructure company with more than 10,000 miles of pipelines in operations across 14 states. It operates the Pony Express line, and in August 2026 it asked shippers to commit crude oil to that line for 30 days.",
+    "as_of": "2026-08-21",
+    "url": "https://www.tallgrass.com/newsroom/press-releases/tallgrass-announces-open-season-for-the-pony-express-pipeline-082126",
+    "publisher": "Tallgrass",
+    "said": "Tallgrass Pony Express Pipeline, LLC, operated by Tallgrass ... for shipper commitments for crude oil transportation from Bridger's Guernsey Hub. This open season will run for 30 days, commencing August 21, 2026. ... Tallgrass is an established, industry-leading operator with large-scale, multicommodity infrastructure across 14 states, including more than 10,000 miles of pipelines."
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Energy Transfer",
+   "not_found": {
+    "role": "the store cell stands. The Federal Register page 2026-14336 names Blue Marlin Offshore Port but not Energy Transfer; the only page read that ties them is the list of subsidiaries, Exhibit 21.1 of the 10-K for 2025, and it does not say what the port is",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "LOOP LLC",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store cell stands. No page read names all the partners: Shell is on its own annual report, MPLX and Marathon Petroleum on Marathon's. The new event of 2025-12-31 sets them side by side. loopllc.com gives no text",
+    "round": "the store holds this cell; not one to mend"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2025-12-31",
+   "what": "Enterprise Products still held the federal license for the Sea Port Oil Terminal, its planned crude export port off Texas, at the end of 2025. It had taken no final investment decision and was watching what customers wanted.",
+   "kind": "record or published count",
+   "parties": "Enterprise Products Partners; SPOT Terminal Services LLC",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231.htm",
+   "title": "Enterprise Products annual report for 2025",
+   "said": "The Sea Port Oil Terminal (“SPOT”) is a proposed deepwater crude oil export facility ... While we have not made a final investment decision, we continue to hold the license and monitor customer demand for this project.",
+   "publisher": "Enterprise Products Partners (10-K for 2025)",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-11",
+    "what": "SPOT Terminal Services, which held the license, gave it up with effect from 11 December 2026. Nothing had been built.",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/html/2026-25682.htm",
+    "said": "the surrender of the license to own, construct, and operate a deepwater port issued to SPOT Terminal Services LLC (SPOT) on April 8, 2024 ... The surrender of the license and cancellation of all actions related to the license are effective December 11, 2026. ... Construction and operation of the deepwater port never commenced.",
+    "publisher": "Maritime Administration (Federal Register)"
+   }
+  },
+  {
+   "gap": "International Seaways completed its purchase of Bruton Limite",
+   "date": "2026-11-02",
+   "what": "International Seaways completed its purchase of Bruton Limited, which brought it one very large crude carrier at sea and three being built. It gave 0.05190 of its own shares for each Bruton share, and USD 6.3044 in cash a share to holders of 10,000 shares or fewer. That took about 1.6 million of its shares in October, with about 1.1 million more to come. USD 279 million was still to be paid to the builders of the three ships.",
+   "kind": "acquisition or merger",
+   "parties": "International Seaways, Bruton Limited",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123078/insw-20260930x10q.htm",
+   "title": "International Seaways' quarterly report for the three months to 30 September 2026",
+   "said": "for 0.05190 shares of INSW’s common stock ... with the issuance of approximately 1.6 million shares of INSW Common Stock. ... on November 2, 2026, Merger Sub merged with and into Bruton ... held by a holder of 10,000 or fewer Bruton Common Shares received cash consideration of $6.3044 per share ... with the issuance of approximately 1.1 million additional shares of INSW Common Stock ... one 2026-built, scrubber-fitted, dual-fuel (LNG) VLCC and three VLCC newbuildings ... The remaining commitments on the contracts for the construction of the three VLCC newbuilds total $279 million",
+   "publisher": "International Seaways",
+   "state": {
+    "is": "final",
+    "date": "2026-11-05",
+    "what": "The purchase is complete. The ship at sea is hired out at USD 95,000 a day until April 2027, and the one due in November 2026 at USD 107,000 a day for 12 months.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123058/tm2629068d1_ex99-1.htm",
+    "said": "The completion of the Bruton transaction demonstrates our disciplined approach to deploying capital ... The VLCC currently on the water is contracted at $95,000 per day for a firm period ending April 2027. The second scrubber-fitted, dual-fuel (LNG) VLCC scheduled for delivery in November 2026 has secured a 12 month time charter at a rate of $107,000 per day.",
+    "publisher": "International Seaways"
+   }
+  },
+  {
+   "gap": "FTAI Infrastructure's Jefferson unit agreed to buy USD Group'",
+   "date": "2026-09-28",
+   "what": "FTAI Infrastructure's Jefferson unit agreed to buy USD Group's Port Arthur terminal in Texas, built to take about 50,000 barrels a day of crude by rail, with half of a unit in Hardisty, Alberta, for about USD 255 million, the debt it takes over included.",
+   "kind": "acquisition or merger",
+   "parties": "FTAI Infrastructure, Jefferson Energy Companies, USD Group",
+   "law": false,
+   "rank": 3,
+   "url": "https://www.sec.gov/Archives/edgar/data/1899883/000114036126037763/ef20082849_ex99-1.htm",
+   "title": "Affiliate of Jefferson Energy Companies Agrees to Acquire Crude Oil Logistics Assets from USD Group",
+   "said": "to acquire the Port Arthur Terminal in Port Arthur, Texas, and a 50% interest in the Diluent Recovery Unit (\"DRU\") located in Hardisty, Alberta, from a subsidiary of USD Group LLC (“USDG”). The total acquisition consideration is approximately $255 million in cash and will be financed by assuming existing indebtedness of the acquired business and with an acquisition debt facility ... The Port Arthur Terminal is designed to handle approximately 50,000 barrels per day of crude oil arriving by rail",
+   "publisher": "FTAI Infrastructure",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-16",
+    "what": "The purchase closed on 16 November 2026. The cash paid was based on an enterprise value of USD 255 million, less what was owed under a loan that stayed with the business.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1899883/000114036126044328/ef20085704_8k.htm",
+    "said": "On November 16, 2026 (the “Closing Date”) ... The aggregate cash consideration paid by Buyer in exchange for the Interests at the closing was based on an enterprise value of $255 million, subject to certain customary adjustments ... the purchase price was reduced by the outstanding amount owed under the Assumed Credit Agreement as of the closing",
+    "publisher": "FTAI Infrastructure (8-K)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-11",
+   "what": "Sending crude from the US Gulf to China in a very large tanker cost USD 15.33 a barrel in the week to 11 December 2026, USD 0.89 less than the week before, by the count of Kpler, a data company. US crude had become too dear for refiners in Asia, so fewer cargoes were being booked.",
+   "kind": "record or published count",
+   "parties": "Kpler",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.kpler.com/blog/vlcc-rates-search-for-a-floor-as-mrs-surge",
+   "title": "VLCC rates search for a floor as MRs surge",
+   "said": "December 11, 2026 ... USG to China VLCC rates fell $0.89/bbl w/w to $15.33/bbl from $16.22/bbl, a 5.5% decline. The move reflects a closed arbitrage: Atlantic crude has become too expensive for Asian refiners, so fewer VLCC cargoes are being fixed from the US Gulf to China.",
+   "publisher": "Kpler",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-14",
+    "what": "In early December rates for very large tankers on routes outside the Middle East were about 64% below their highs of mid-October, Kpler said, and those from the Middle East to China about 26% below.",
+    "url": "https://www.kpler.com/blog/mideast-gulf-freight-a-correction-not-a-collapse",
+    "said": "in early December MEG-China was down about 26% from mid-October highs, against 64% for non-MEG routes",
+    "publisher": "Kpler"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-04",
+   "what": "US crude exports rose from 4,043 thousand barrels a day in March 2026 to 5,593 thousand in April, about one and a half million more in a month.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration; Port of Corpus Christi",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCREXUS2&f=M",
+   "title": "EIA US Exports of Crude Oil, monthly",
+   "said": "2026 3,922 4,345 4,043 5,593 5,728 4,735 3,556 3,992 4,098 ... Release Date: 11/30/2026",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "final",
+    "date": "2026-04",
+    "what": "The port of Corpus Christi, which ships a large part of them, added little of the rise: its exports went from 2,462,665 barrels a day in March to 2,518,931 in April, about fifty-six thousand more.",
+    "url": "https://portofcc.com/transparency/by-the-numbers/outbound-crude-oil-domestic-and-export-markets/",
+    "said": "Outbound Crude Oil - Domestic and Export Markets 2026 BPD ... Exports 2,125,295 2,167,672 2,462,665 2,518,931 2,402,899",
+    "publisher": "Port of Corpus Christi"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-12-31",
+   "what": "Shell held 46 percent of LOOP LLC at the end of 2025, to the nearest whole number.",
+   "kind": "record or published count",
+   "parties": "Shell; LOOP LLC; MPLX; Marathon Petroleum",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/a2025exhibits-81.htm",
+   "title": "Shell annual report for 2025, Exhibit 8.1",
+   "said": "Significant subsidiaries and other related undertakings at December 31, 2025, are set out below. ... Shell’s percentage of share capital is shown to the nearest whole number. ... LOOP LLC THE CORPORATION TRUST COMPANY, CORPORATION TRUST CENTRE, 1209 ORANGE STREET, WILMINGTON, 19801 46",
+   "publisher": "Shell",
+   "state": {
+    "is": "final",
+    "date": "2025-12-31",
+    "what": "On the same day MPLX held 41 percent and Marathon Petroleum 10 percent. That leaves about three percent.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000009/mpc-20251231.htm",
+    "said": "As of December 31, 2025, we had partial ownership interests in the following pipeline companies. ... LOOP(a) 48” 48 10 % No ... (a) Represents interest retained by MPC and excludes MPLX’s 41 percent ownership interest in LOOP.",
+    "publisher": "Marathon Petroleum"
+   }
+  }
+ ],
+ "not_found": [
+  "A primary page for the Maritime Administration's approval of the Blue Marlin license on 5 November 2026: maritime.dot.gov is on the list of hosts not to request, and Energy Transfer's 10-Q, release and other filings of November 2026 do not mention the port.",
+  "Why Enterprise Products gave up the Sea Port Oil Terminal: its filings do not say.",
+  "The Commerce Department's page on USD 2.1 billion of Japanese money for Texas GulfLink: commerce.gov cannot be read. The bank's own page of 1 May 2026 describes the port and does not name it; the store's event of 17 April 2026 says so already."
+ ],
+ "press_only": [
+  {
+   "what": "The Maritime Administration approved Energy Transfer's application for a license for the Blue Marlin crude export port on 5 November 2026: about USD 1 billion, up to 2 million barrels a day, off Cameron Parish, Louisiana. Final air permits were still to come.",
+   "url": "https://www.ogj.com/general-interest/government/news/55418858/marad-approves-energy-transfers-1-billion-blue-marlin-crude-oil-export-port"
+  },
+  {
+   "what": "Sentinel Midstream still aims to start Texas GulfLink in the fourth quarter of 2028. It works on land at Jones Creek, has bought major equipment and pipe, and is asking the Maritime Administration how to settle the ruling. The group that won the case says the agency must now suspend or revoke the license.",
+   "url": "https://www.ogj.com/pipelines-transportation/news/55421365/sentinel-midstream-calls-texas-gulflink-offshore-port-progress-business-as-usual"
+  },
+  {
+   "what": "Texas GulfLink is put at USD 2.1 billion.",
+   "url": "https://gcaptain.com/court-ruling-threatens-license-for-2-1-billion-texas-offshore-oil-export-project/"
+  },
+  {
+   "what": "Enterprise Products said it had not found enough customers for the Sea Port Oil Terminal, which is why it gave up the license.",
+   "url": "https://maritime-executive.com/article/enterprise-withdraws-its-marad-license-for-offshore-vlcc-terminal"
+  }
+ ],
+ "permission": []
+}

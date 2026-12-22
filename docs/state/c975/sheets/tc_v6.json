@@ -1,0 +1,31 @@
+{
+ "key": "tc",
+ "niche": "Time to connect new power plants to the grid",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "GridCARE: what it does in the niche: Makes software that finds unused capacity on the power grid for new data centers built for artificial intelligence (AI). It models a grid under many conditions, such as congestion, outages and weather, to show capacity that the usual process for connecting does not. GridCARE says this cuts the time to connect from years to months for data centers, utilities and energy providers. Its projects cover more than a dozen markets (as of 2026-05)",
+   "url": "https://fev.vc/?p=4658",
+   "said": "the company’s physics-based Al platform for data center energy activation and operations. GridCare Energize ™ evaluates quadrillions of grid conditions in real time, modeling congestion, outages, weather, and demand variability simultaneously to identify capacity that traditional interconnection processes cannot see. The platform compresses interconnection timelines from years to months, enabling Al factories, utilities, and energy providers to bring gigawatts of new power online ... GridCARE is now engaged in Al factory power acceleration projects spanning more than a dozen markets"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"GridUnity, whose software manages requests to connect to the grid, announced an industry award, and said that most U.S. regional grid operators use its platform and that it is being deployed to more than 70 transmission owners and utilities.\" is still open as of 2026-10-13: GridUnity said the same day that it is investing an additional USD 100 million to develop its platform faster, supported by a matching grant of USD 45 million from the U.S. Department of Energy.",
+   "url": "https://www.gridunity.com/resources/gridunity-is-named-clean-energy-company-of-the-year-by-the-alliance-for-climate-transition",
+   "said": "October 13, 2026 ... GridUnity is investing an additional $100 million to accelerate development of the platform, supported by a $45 million matching grant from the U.S. Department of Energy."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-06: Lawrence Berkeley National Laboratory (Berkeley Lab) said that several factors may have contributed to two falls: less capacity waiting to connect to the grid in 2025, and fewer new requests a year than in 2023. One is that some grids stopped or limited new requests: ISO New England and the New York Independent System Operator (ISO) accepted none in 2025, the California ISO accepted none in 2024 or 2025, and the Midcontinent ISO had a cap on its queue in 2025. Others are higher deposits, stricter rules for entering a queue, and the high cost of grid upgrades.",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+   "said": "June 2026 ... Several factors may have contributed to the reduction in cumulative active queue capacity in 2025 (and reduction in annual requests relative to 2023) ... Request Pauses ... Queue Caps ... Higher at-risk deposits and withdrawal ... penalties; stricter readiness criteria to enter ... MISO: Cap on total queue capacity ... in effect in 2025 ... ISO-NE: No new requests ... resulted in high interconnection upgrade costs ... accepted in 2025 as they transition ... deter developers from submitting new requests ... NYISO: No new requests accepted ... in 2025 as they complete first ... CAISO did not accept any new ... requests in ... 2024 or 2025"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Lawrence Berkeley National Laboratory (Berkeley Lab) said that several factors may have contributed to two falls: less capacity waiting to connect to the grid in 2025, and fewer new requests a year than in 2023. One is that some grids stopped or limited new requests: ISO New England and the New York Independent System Operator (ISO) accepted none in 2025, the California ISO accepted none in 2024 or 2025, and the Midcontinent ISO had a cap on its queue in 2025. Others are higher deposits, stricter rules for entering a queue, and the high cost of grid upgrades.\" is done, and nothing later changed it: The report gives the dates on which three of these grids were to take requests again: 31 July 2026 for the New York ISO and October 2026 for the California ISO and ISO New England.",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+   "said": "Cluster 16 opens in October 2026. ... ISO-NE Focus on Order 2023 compliance; moving to cluster study process. First cluster opens October 2026. ... NYISO Focus on Order 2023 compliance; moving to cluster study process. Cluster application window opens July 31, 2026."
+  }
+ ]
+}

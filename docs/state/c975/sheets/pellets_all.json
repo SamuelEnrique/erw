@@ -1,0 +1,547 @@
+{
+ "key": "pellets",
+ "niche": "US wood pellet production for export",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Drax Group plc: what it does in the niche: Makes wood pellets for its own Drax Power Station in England and for buyers in Asia and Europe; about 5 million tonnes a year of capacity at 14 plants in the United States and Canada (as of 2026-06)",
+   "url": "https://www.drax.com/us/about-us/",
+   "said": "A vertically integrated producer, user, buyer, and seller of sustainable biomass. Producing wood pellets for use for generation at Drax Power Station and for contracted sales to third parties in Asia and Europe. ... c.5Mt p.a. of capacity ... Across 14 plants in the USA and Canada"
+  },
+  {
+   "id": "c1.status",
+   "claim": "Drax Group plc: is Public, listed as LSE: DRX, today",
+   "url": "https://www.drax.com/investors/shareholder-information/equity-investors-faqs/",
+   "said": "Drax Group plc shares are listed on the London Stock Exchange (LSE). ... The stock symbol for Drax Group plc on the LSE is DRX."
+  },
+  {
+   "id": "c2.role",
+   "claim": "Enviva, LLC: what it does in the niche: Makes industrial wood pellets at plants across the US Southeast and sells most of them under long-term take-or-pay contracts to customers in the United Kingdom, the European Union and Japan",
+   "url": "https://americanindustrial.com/portfolio/enviva/",
+   "said": "Enviva, LLC is a leading producer of industrial wood pellets ... Enviva owns and operates plants across the Southeast U.S. and sells most of its wood pellets through long-term, take-or-pay off-take contracts with customers in the U.K., EU, and Japan"
+  },
+  {
+   "id": "c2.status",
+   "claim": "Enviva, LLC: is Private, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1592057/000110465924128584/tm2430857d1_sc13d.htm",
+   "said": "were converted into limited liability company interests in Enviva, LLC on a one-for-one basis. ... On October 21, 2024, the Issuer filed on Form 15 with the SEC a certification and notice of termination of registration of the Common Stock under Section 12(g) of the Exchange Act"
+  },
+  {
+   "id": "c2.owner",
+   "claim": "Enviva, LLC: its named investors include Lightship Capital III LP, a fund of American Industrial Partners, held 43.0 percent of the stock at 6 December 2024; the other holders are not named on the page",
+   "url": "https://www.sec.gov/Archives/edgar/data/1592057/000110465924128584/tm2430857d1_sc13d.htm",
+   "said": "Lightship Capital III LP, a Delaware limited partnership (“Lightship III”) ... AIP VIII Cayman GP is a private equity fund affiliated with the private equity firm commonly known as American Industrial Partners. ... Lightship III directly held 32,230,491 shares of Common Stock representing 43.0% of the outstanding Common Stock"
+  },
+  {
+   "id": "c2.round",
+   "claim": "Enviva, LLC: its latest funding round is Rights offering of new common stock on leaving Chapter 11, USD 92.3 million for the shares Lightship Capital III LP bought under its commitments; the page gives no total for the offering, 2024-12-06, from Lightship Capital III LP (American Industrial Partners) and other holders",
+   "url": "https://www.sec.gov/Archives/edgar/data/1592057/000110465924128584/tm2430857d1_sc13d.htm",
+   "said": "pursuant to the Rights Offering, the Issuer issued an aggregate of 35,834,243 shares of New Common Stock ... On the Effective Date, Lightship III purchased an aggregate of 13,070,810 shares of New Common Stock pursuant to its Funding Commitments at a purchase price of $7.06 per share for an aggregate total cash consideration of $92.3 million."
+  },
+  {
+   "id": "c3.role",
+   "claim": "Fram Renewable Fuels, LLC: what it does in the niche: Georgia pellet maker; its wholly owned Appling County and Hazlehurst mills are given as 200,000 and up to 500,000 tonnes a year on its site, whose figures are of about 2020",
+   "url": "https://framfuels.com/mills",
+   "said": "Appling County Pellets, LLC (ACP) is the wholly owned subsidiary of Fram Renewable Fuels L.L.C. ... 200,000 MT annually starting in 2012 ... Hazlehurst Wood Pellets, LLC (HWP) is the wholly own subsidiary of Fram Renewable Fuels L.L.C. ... full capacity in 2020 producing up to 500,000 MT per year"
+  },
+  {
+   "id": "c4.role",
+   "claim": "Highland Pellets, LLC: what it does in the niche: Arkansas pellet maker that supplies a major power producer in the United Kingdom under a long-term contract",
+   "url": "https://oic.com/investments/highland-pellets",
+   "said": "Highland Pellets, LLC (“Highland”) is an Arkansas-based wood pellet producer that supplies sustainably-sourced renewable biomass fuel to a major power producer in the UK under a long-term contract."
+  },
+  {
+   "id": "c4.round",
+   "claim": "Highland Pellets, LLC: its latest funding round is Capital partnership (the page does not say how much of it is equity), USD 135 million, 2020, from Orion Energy Partners, now OIC",
+   "url": "https://oic.com/investments/highland-pellets",
+   "said": "Highland Pellets is a company OIC has funded. ... Investment date: 2020. ... Highland Pellets Closes $135 Million Capital Partnership with Orion Energy Partners"
+  },
+  {
+   "id": "c5.role",
+   "claim": "Woodville Pellets LLC: what it does in the niche: Makes pellets at Woodville, Texas (496 thousand short tons a year of capacity) and ships them through its own terminal at Port Arthur, Texas",
+   "url": "https://woodvillepellets.com/about/",
+   "said": "The company has a manufacturing facility in Woodville, Texas and a pellet storage and shipping terminal in Port Arthur, Texas. ... Woodville Pellets pellet plant has a production capacity of 496 000 short tons per year"
+  },
+  {
+   "id": "c5.status",
+   "claim": "Woodville Pellets LLC: is Subsidiary, today",
+   "url": "https://woodvillepellets.com/",
+   "said": "Woodville Pellets belongs to Graanul Invest Group"
+  },
+  {
+   "id": "c5.owner",
+   "claim": "Woodville Pellets LLC: is owned by Graanul Invest Group",
+   "url": "https://woodvillepellets.com/about/",
+   "said": "Woodville Pellets was purchased by Graanul Invest Group in June 2019."
+  },
+  {
+   "id": "c6.role",
+   "claim": "Northflare Energy: what it does in the niche: Pellet trader, named CM Biomass until September 2026, that trades more than 3.1 million tonnes a year and calls itself the largest independent one (as of 2026-09-29)",
+   "url": "https://ustc.dk/news/cm-biomass-becomes-northflare-energy/",
+   "said": "The world’s largest independent wood pellet trader, CM Biomass, has changed its name to Northflare Energy and launched a new visual identity. ... trades more than 3.1 million tonnes annually"
+  },
+  {
+   "id": "c6.status",
+   "claim": "Northflare Energy: is Subsidiary, today",
+   "url": "https://northflare-energy.com/ownership/",
+   "said": "Northflare Energy is fully owned by United Shipping & Trading Company (USTC)"
+  },
+  {
+   "id": "c6.owner",
+   "claim": "Northflare Energy: is owned by United Shipping & Trading Company (USTC), a Danish family-owned group",
+   "url": "https://northflare-energy.com/ownership/",
+   "said": "Northflare Energy is fully owned by United Shipping & Trading Company (USTC), a long-established Danish family-owned group founded in 1876."
+  },
+  {
+   "id": "c7.role",
+   "claim": "Archer Forest Products: what it does in the niche: Georgia pellet maker near the Port of Brunswick, 180 thousand tonnes a year, set to feed Albioma's power plants in the French West Indies",
+   "url": "https://albioma.com/en/site/united-states/archer-forest-products/",
+   "said": "Annual production: 180 000 tonnes ... Located close to the Port of Brunswick, the facility benefits from logistics infrastructure well suited to exporting wood pellets to Albioma’s assets, particularly those in the French West Indies."
+  },
+  {
+   "id": "c7.status",
+   "claim": "Archer Forest Products: is Subsidiary, today",
+   "url": "https://albioma.com/en/site/united-states/archer-forest-products/",
+   "said": "Albioma acquired an 80% stake in Archer Forest Products, a wood pellet production facility located in the state of Georgia, USA, in 2026."
+  },
+  {
+   "id": "c7.owner",
+   "claim": "Archer Forest Products: is owned by Albioma (80 percent; the page does not name the holder of the rest)",
+   "url": "https://albioma.com/en/site/united-states/archer-forest-products/",
+   "said": "Albioma acquired an 80% stake in Archer Forest Products, a wood pellet production facility located in the state of Georgia, USA, in 2026."
+  },
+  {
+   "id": "c8.role",
+   "claim": "TTEP Lynemouth Power Ltd: what it does in the niche: Runs Lynemouth Power Station in England, 420 MW burning wood pellets, under a contract for difference to March 2027 and a new one to March 2031",
+   "url": "https://www.epuki.co.uk/about/our-power-stations/lynemouth/",
+   "said": "Fuel: Biomass Wood Pellets Capacity: 420 MW ... Lynemouth has operated under a Contract for Difference (CfD) since 2018, which ends in March 2027. It will then operate under a new Low Carbon Dispatchable CfD from April 2027 to March 2031"
+  },
+  {
+   "id": "c8.status",
+   "claim": "TTEP Lynemouth Power Ltd: is Subsidiary, today",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/07866585/persons-with-significant-control",
+   "said": "TTEP LYNEMOUTH POWER LTD ... Ttep Uk&I Investments Ltd Active ... Ownership of shares – 75% or more"
+  },
+  {
+   "id": "c8.owner",
+   "claim": "TTEP Lynemouth Power Ltd: is owned by TTEP UK&I Investments Ltd (75 percent or more of the shares)",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/07866585/persons-with-significant-control",
+   "said": "Persons with significant control: 1 active person with significant control ... Ttep Uk&I Investments Ltd Active ... Ownership of shares – 75% or more"
+  },
+  {
+   "id": "c9.role",
+   "claim": "TTEP: what it does in the niche: Partnership of TotalEnergies and EPH whose UK and Ireland arm operates Lynemouth, a station that burns wood pellets, among others",
+   "url": "https://www.epuki.co.uk/",
+   "said": "TTEP UK&I Investments Ltd (TTEP UK&I) is the UK and Ireland division of TTEP, a strategic and equal partnership between TotalEnergies and EPH. ... We operate a number of power stations including Ballylumford, Corby, Kilroot, Tynagh, Langage, Lynemouth, and South Humber Bank."
+  },
+  {
+   "id": "c9.status",
+   "claim": "TTEP: is Private, today",
+   "url": "https://www.epuki.co.uk/press-release/",
+   "said": "TTEP is pleased to announce its successful establishment by EPH and TotalEnergies, a 50/50 partnership headquartered in Amsterdam."
+  },
+  {
+   "id": "c9.owner",
+   "claim": "TTEP: is owned by EPH and TotalEnergies, 50 percent each",
+   "url": "https://www.epuki.co.uk/press-release/",
+   "said": "TTEP is pleased to announce its successful establishment by EPH and TotalEnergies, a 50/50 partnership headquartered in Amsterdam."
+  },
+  {
+   "id": "c10.role",
+   "claim": "MGT Teesside Ltd: what it does in the niche: Company behind the Tees Renewable Energy Plant in England, which takes its biomass from its long-term supplier Enviva",
+   "url": "https://teesrep.co.uk/our-responsibilities/",
+   "said": "Our biomass is provided by our long-term supplier, Enviva. ... Registered Address MGT Teesside Ltd"
+  },
+  {
+   "id": "c10.status",
+   "claim": "MGT Teesside Ltd: is Subsidiary, today",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/06574235/persons-with-significant-control",
+   "said": "Chaptre Holdings Limited Active ... Ownership of shares – 75% or more"
+  },
+  {
+   "id": "c10.owner",
+   "claim": "MGT Teesside Ltd: is owned by Chaptre Holdings Limited (75 percent or more of the shares)",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/06574235/persons-with-significant-control",
+   "said": "Chaptre Holdings Limited Active ... Ownership of shares – 75% or more"
+  },
+  {
+   "id": "c11.role",
+   "claim": "RWE AG: what it does in the niche: Burns wood pellets at its Amer power plant in the Netherlands, which has run only on biomass since the start of 2025; the page does not say where the pellets come from",
+   "url": "https://benelux.rwe.com/en/locations-and-projects/amer-power-plant/",
+   "said": "the power plant has been running entirely on sustainable biomass since the beginning of 2025. ... The biomass arrives in the form of wood pellets"
+  },
+  {
+   "id": "c11.status",
+   "claim": "RWE AG: is Public, listed as Xetra: RWE, today",
+   "url": "https://www.rwe.com/en/investor-relations/rwe-share/share-at-a-glance/",
+   "said": "The statutory share capital of RWE AG ... In Germany, RWE shares are traded on the Frankfurt am Main and Düsseldorf Stock Exchanges as well as via the electronic platform Xetra. ... Bloomberg: Xetra RWE GY"
+  },
+  {
+   "id": "c12.role",
+   "claim": "Sumitomo Corporation: what it does in the niche: Japanese trading house, one of the six customers Enviva expected to take substantially all its pellets in 2023 (as of 2023)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1592057/000159205723000004/eva-20221231.htm",
+   "said": "We expect to derive substantially all our revenues from six customers in 2023 ... Our contracts with Drax, Lynemouth Power, MGT, Ørsted, Sumitomo, and Mitsubishi, four of which are located in Europe, represent substantially all of our expected product sales volumes in 2023"
+  },
+  {
+   "id": "c12.status",
+   "claim": "Sumitomo Corporation: is Public, listed as TSE: 8053, today",
+   "url": "https://www.sumitomocorp.com/en/jp/ir/faq",
+   "said": "What is Sumitomo Corporation's stock code? It's 8053. ... We are listed on Tokyo Stock Exchange Prime Market."
+  },
+  {
+   "id": "c13.role",
+   "claim": "Orsted: what it does in the niche: European buyer, one of the six customers Enviva expected to take substantially all its pellets in 2023 (as of 2023)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1592057/000159205723000004/eva-20221231.htm",
+   "said": "We expect to derive substantially all our revenues from six customers in 2023 ... Our contracts with Drax, Lynemouth Power, MGT, Ørsted, Sumitomo, and Mitsubishi, four of which are located in Europe, represent substantially all of our expected product sales volumes in 2023"
+  },
+  {
+   "id": "c14.role",
+   "claim": "Mitsubishi Corporation: what it does in the niche: Buyer named only as Mitsubishi, one of the six customers Enviva expected to take substantially all its pellets in 2023 (as of 2023)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1592057/000159205723000004/eva-20221231.htm",
+   "said": "We expect to derive substantially all our revenues from six customers in 2023 ... Our contracts with Drax, Lynemouth Power, MGT, Ørsted, Sumitomo, and Mitsubishi, four of which are located in Europe, represent substantially all of our expected product sales volumes in 2023"
+  },
+  {
+   "id": "p1",
+   "claim": "plant LaSalle BioEnergy, Amite, Morehouse, Aliceville and Demopolis pellet plants: is owned by Drax Group plc",
+   "url": "https://www.drax.com/about-us/where-we-operate/",
+   "said": "LaSalle Overview ... Drax pellet plant Commissioned: 2017 ... Amite ... Drax pellet plant Commissioned: 2015 ... Demopolis ... Drax pellet plant Commissioned: 2022 ... Morehouse ... Drax pellet plant Commissioned: 2015 ... Aliceville ... Drax pellet plant Commissioned: 2022"
+  },
+  {
+   "id": "p2",
+   "claim": "plant Appling County Pellets and Hazlehurst Wood Pellets: is owned by Fram Renewable Fuels, LLC",
+   "url": "https://framfuels.com/mills",
+   "said": "Appling County Pellets, LLC (ACP) is the wholly owned subsidiary of Fram Renewable Fuels L.L.C. ... Hazlehurst Wood Pellets, LLC (HWP) is the wholly own subsidiary of Fram Renewable Fuels L.L.C."
+  },
+  {
+   "id": "p3",
+   "claim": "plant Enviva's ten plants: is owned by Enviva, LLC",
+   "url": "https://www.envivabiomass.com/our-process/locations/plants/",
+   "said": "Our Plants Our manufacturing facilities operate 24/7 across the U.S. Southeast ... Ahoskie, NC ... Cottondale, FL ... Epes, AL ... Greenwood, SC ... Hamlet, NC ... Lucedale, MS ... Northampton County, NC ... Sampson County, NC ... Southampton County, VA ... Waycross, GA"
+  },
+  {
+   "id": "p4",
+   "claim": "plant Ahoskie, North Carolina: is owned by Enviva, LLC",
+   "url": "https://www.envivabiomass.com/facility/ahoskie-nc/",
+   "said": "our first Enviva-built wood pellet production plant"
+  },
+  {
+   "id": "p5",
+   "claim": "plant Cottondale, Florida: is owned by Enviva, LLC",
+   "url": "https://www.envivabiomass.com/facility/cottondale-fl/",
+   "said": "The Cottondale plant began production in 2008 and was acquired by Enviva in 2015."
+  },
+  {
+   "id": "p6",
+   "claim": "plant Epes, Alabama: is owned by Enviva, LLC",
+   "url": "https://www.envivabiomass.com/facility/epes-al/",
+   "said": "Enviva’s newest wood pellet production plant and the first plant built by Enviva in Alabama ... The Epes plant began production in September 2025"
+  },
+  {
+   "id": "p7",
+   "claim": "plant Greenwood, South Carolina: is owned by Enviva, LLC",
+   "url": "https://www.envivabiomass.com/facility/greenwood-sc/",
+   "said": "The Greenwood plant joined the Enviva family of companies when it was acquired in 2018 by Enviva JV Development Company, LLC"
+  },
+  {
+   "id": "p8",
+   "claim": "plant Hamlet, North Carolina: is owned by Enviva, LLC",
+   "url": "https://www.envivabiomass.com/facility/hamlet-nc/",
+   "said": "Enviva’s wood pellet production plant in Richmond County employs at least 80 full-time associates"
+  },
+  {
+   "id": "p9",
+   "claim": "plant Lucedale, Mississippi: is owned by Enviva, LLC",
+   "url": "https://www.envivabiomass.com/facility/lucedale-ms/",
+   "said": "Enviva Lucedale ... The Lucedale plant, located in George County, began its ramp in production at the beginning of 2022."
+  },
+  {
+   "id": "p10",
+   "claim": "plant Northampton County, North Carolina: is owned by Enviva, LLC",
+   "url": "https://www.envivabiomass.com/facility/northampton-county-nc/",
+   "said": "is our second wood pellet plant in the state of North Carolina and began operations in 2013"
+  },
+  {
+   "id": "p11",
+   "claim": "plant Sampson County, North Carolina: is owned by Enviva, LLC",
+   "url": "https://www.envivabiomass.com/facility/sampson-county-nc/",
+   "said": "was the third plant built by Enviva in North Carolina."
+  },
+  {
+   "id": "p12",
+   "claim": "plant Southampton County, Virginia: is owned by Enviva, LLC",
+   "url": "https://www.envivabiomass.com/facility/southampton-county-va/",
+   "said": "Enviva Southampton ... The Southampton plant, announced in 2011"
+  },
+  {
+   "id": "p13",
+   "claim": "plant Waycross, Georgia: is owned by Enviva, LLC",
+   "url": "https://www.envivabiomass.com/facility/waycross-ga/",
+   "said": "Enviva’s Waycross plant is our first wood pellet plant in the state of Georgia and was acquired in 2020."
+  },
+  {
+   "id": "p14",
+   "claim": "plant Woodville, Texas: is owned by Woodville Pellets LLC (Graanul Invest Group)",
+   "url": "https://woodvillepellets.com/about/",
+   "said": "The company has a manufacturing facility in Woodville, Texas ... Woodville Pellets was purchased by Graanul Invest Group in June 2019."
+  },
+  {
+   "id": "p15",
+   "claim": "plant Archer Forest Products, Georgia: is owned by Albioma (80 percent)",
+   "url": "https://albioma.com/en/site/united-states/archer-forest-products/",
+   "said": "Albioma acquired an 80% stake in Archer Forest Products, a wood pellet production facility located in the state of Georgia, USA, in 2026."
+  },
+  {
+   "id": "p16",
+   "claim": "plant Crossville Pellets, Alabama: is owned by CM Biomass",
+   "url": "https://adem.alabama.gov/sites/default/files/2026-06/07-26cmbiomass.pdf",
+   "said": "The Permittee owns and operates Crossville Pellets, LLC, a pellet mill"
+  },
+  {
+   "id": "p17",
+   "claim": "plant Highland FR, Pine Bluff, Arkansas: is owned by Highland FR, LLC",
+   "url": "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/0684-AOP-R1-SOB.pdf",
+   "said": "Highland FR, LLC (formerly Fiber Resources, Inc.), located at 1609 Celia Road, Pine Bluff, AR 71611, is a pellet mill which processes green wood fiber to produce wood pellets."
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-11-23: Drax said its position includes about 2 TWh of merchant biomass generation in summer 2027, above the level its new contract for difference specifies.",
+   "url": "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/",
+   "said": "This includes c.2TWh of merchant biomass generation in summer 2027, which reflects additional volume above the level specified in the new low-carbon dispatchable CfD agreement."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Drax said its position includes about 2 TWh of merchant biomass generation in summer 2027, above the level its new contract for difference specifies.\" is done, and nothing later changed it: Drax's own update of 23 November 2026 is its latest word on the volume.",
+   "url": "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/",
+   "said": "This includes c.2TWh of merchant biomass generation in summer 2027, which reflects additional volume above the level specified in the new low-carbon dispatchable CfD agreement."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-11-23: Drax put its US South pellet mills and biomass generation at Drax Power Station into one Biomass Operations reporting segment and called biomass an important but smaller part of the group.",
+   "url": "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/",
+   "said": "Drax has a broad portfolio of UK-focused flexible and renewable generation assets, of which biomass remains an important but smaller part of the Group. ... Reflecting the integrated nature of its operations in the US South and biomass generation at Drax Power Station, the Group is combining these activities into a Biomass Operations reporting segment. This segment also includes the Group’s Canadian operations, which are currently under a strategic review."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Drax put its US South pellet mills and biomass generation at Drax Power Station into one Biomass Operations reporting segment and called biomass an important but smaller part of the group.\" is done, and nothing later changed it: Announced in the same update.",
+   "url": "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/",
+   "said": "Reflecting the integrated nature of its operations in the US South and biomass generation at Drax Power Station, the Group is combining these activities into a Biomass Operations reporting segment. This segment also includes the Group’s Canadian operations, which are currently under a strategic review."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-09-17: Drax said it had substantively contracted all the external biomass volumes Drax Power Station needs for its new contract for difference, April 2027 to March 2031.",
+   "url": "https://www.drax.com/financial-news/trading-update-upgraded-outlook-for-2026-ebitda/",
+   "said": "The Group has now substantively contracted all external volumes required for Drax Power Station during the period of the new low carbon CfD agreement (April 2027 to March 2031)."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Drax said it had substantively contracted all the external biomass volumes Drax Power Station needs for its new contract for difference, April 2027 to March 2031.\" is done, and nothing later changed it: The volumes are contracted; the page names no supplier.",
+   "url": "https://www.drax.com/financial-news/trading-update-upgraded-outlook-for-2026-ebitda/",
+   "said": "The Group has now substantively contracted all external volumes required for Drax Power Station during the period of the new low carbon CfD agreement (April 2027 to March 2031)."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-07-30: Drax reported that the Financial Conduct Authority had closed its investigation of Drax's past statements on biomass sourcing and its 2021, 2022 and 2023 annual reports, with no action taken.",
+   "url": "https://www.drax.com/financial-news/half-year-results-for-the-six-months-ended-30-june-2026/",
+   "said": "Closure of FCA investigation related to certain historical statements regarding Drax’s biomass sourcing and the compliance of Drax’s 2021, 2022 and 2023 Annual Reports – no action taken"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Drax reported that the Financial Conduct Authority had closed its investigation of Drax's past statements on biomass sourcing and its 2021, 2022 and 2023 annual reports, with no action taken.\" is done, and nothing later changed it: The regulator's own statement of 18 June 2026 says it found no evidence that justified further action.",
+   "url": "https://www.fca.org.uk/news/statements/fca-closes-investigation-drax-group-plc",
+   "said": "Drax Group PLC (Drax) has announced the FCA has closed its investigation into the company. ... We did not find evidence that justified any further action."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-02-26: Drax said future demand from Drax Power Station is covered by its US Pellet Production business, as it took a GBP 337 million impairment on its Canadian pellet business and its paused Longview pellet project.",
+   "url": "https://www.drax.com/financial-news/full-year-results-for-the-twelve-months-ended-31-december-2025/",
+   "said": "Canadian pellet business and paused Longview pellet project (£337 million) – lower expected margins, constrained Canadian fibre market and future demand from Drax Power Station covered by US Pellet Production business"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Drax said future demand from Drax Power Station is covered by its US Pellet Production business, as it took a GBP 337 million impairment on its Canadian pellet business and its paused Longview pellet project.\" is still open as of 2026-11-23: Drax still had its Canadian operations under strategic review on 23 November 2026; the update read says nothing new of Longview.",
+   "url": "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/",
+   "said": "This segment also includes the Group’s Canadian operations, which are currently under a strategic review."
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-02-26: Drax began a strategic review of its Canadian pellet operations, citing a constrained fibre market and lower margins.",
+   "url": "https://www.drax.com/financial-news/full-year-results-for-the-twelve-months-ended-31-december-2025/",
+   "said": "Canadian operations – constrained Canadian fibre market, lower margins – commencing strategic review of options"
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Drax began a strategic review of its Canadian pellet operations, citing a constrained fibre market and lower margins.\" is still open as of 2026-11-23: The review was still running on 23 November 2026.",
+   "url": "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/",
+   "said": "This segment also includes the Group’s Canadian operations, which are currently under a strategic review."
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-07-30: Drax said it made 1.9 million tonnes of pellets in the first half of 2026, against 2.1 million a year earlier, after closing its Williams Lake plant in Canada.",
+   "url": "https://www.drax.com/financial-news/half-year-results-for-the-six-months-ended-30-june-2026/",
+   "said": "Production of 1.9Mt (H1-25: 2.1Mt) reflects closure of Williams Lake in Canada and H2 weighted production aligned to Drax Power Station generation"
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"Drax said it made 1.9 million tonnes of pellets in the first half of 2026, against 2.1 million a year earlier, after closing its Williams Lake plant in Canada.\" is done, and nothing later changed it: The plant is closed.",
+   "url": "https://www.drax.com/financial-news/half-year-results-for-the-six-months-ended-30-june-2026/",
+   "said": "Production of 1.9Mt (H1-25: 2.1Mt) reflects closure of Williams Lake in Canada"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-12-09: Ofgem published the independent audit of Drax's biomass reporting: materially correct in five of six countries, with a misstatement for Latvia that Drax had corrected in 2024.",
+   "url": "https://www.ofgem.gov.uk/compliance-action/conclusion-independent-global-audit-drax-annual-profiling-data",
+   "said": "Drax’s annual profiling data reporting was materially correct across five of six countries reviewed. A material misstatement related to data from Latvia which Drax identified, corrected and resubmitted to Ofgem in 2024."
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"Ofgem published the independent audit of Drax's biomass reporting: materially correct in five of six countries, with a misstatement for Latvia that Drax had corrected in 2024.\" is done, and nothing later changed it: Ofgem considers the matter closed.",
+   "url": "https://www.ofgem.gov.uk/compliance-action/conclusion-independent-global-audit-drax-annual-profiling-data",
+   "said": "Given Drax had corrected and resubmitted the data in October 2024 following the conclusion of Ofgem’s investigation, Ofgem considers the matter closed."
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-03-04: A procedural review found that the UK National Contact Point had materially breached procedure in handling a group of NGOs' complaint about Drax, and recommended that it reconsider the complaint.",
+   "url": "https://www.gov.uk/government/publications/group-of-ngos-complaint-to-the-uk-ncp-about-drax-group-plc/procedural-review-of-group-of-ngos-complaint-to-the-uk-ncp-about-drax-group-plc",
+   "said": "We consider this a material breach, and we recommend that the complaint be remitted to the NCP for reconsideration."
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"A procedural review found that the UK National Contact Point had materially breached procedure in handling a group of NGOs' complaint about Drax, and recommended that it reconsider the complaint.\" is still open as of 2026-12-10: The review was corrected on 10 December 2026 with its recommendation unchanged; no new decision on the complaint is on the page.",
+   "url": "https://www.gov.uk/government/publications/group-of-ngos-complaint-to-the-uk-ncp-about-drax-group-plc",
+   "said": "10 December 2026 Four incorrect references to the UK NCP's published procedures have been corrected in sections 2 and 4 of this report. These corrections do not affect the findings or recommendations. 4 March 2026 'Procedural Review of Group of NGOs complaint to the UK NCP about Drax Group PLC' added as an attachment."
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-07-08: The UK signed a low-carbon dispatchable contract for difference with Lynemouth Power Station from 1 April 2027 to 31 March 2031, at GBP 154 per MWh in 2024 prices, with subsidy capped at a 27 percent load factor and all biomass to be sustainably sourced.",
+   "url": "https://www.gov.uk/government/publications/lynemouth-power-station-signature-of-low-carbon-dispatchable-contract-for-difference/lynemouth-power-station-signature-of-low-carbon-dispatchable-contract-for-difference-lcd-cfd-summary",
+   "said": "The contract will run from 1 April 2027 to 31 March 2031. ... £154/MWh in 2024 prices ... The contract includes a ‘generation collar’ that caps the annual load factor eligible for subsidy at 27%. ... an increase in the proportion of biomass that must be sustainably sourced from 70% to 100% ... we have now signed the low-carbon dispatchable Contract for Difference with Lynemouth"
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"The UK signed a low-carbon dispatchable contract for difference with Lynemouth Power Station from 1 April 2027 to 31 March 2031, at GBP 154 per MWh in 2024 prices, with subsidy capped at a 27 percent load factor and all biomass to be sustainably sourced.\" is done, and nothing later changed it: The final terms were signed on 8 July 2026.",
+   "url": "https://www.gov.uk/government/publications/lynemouth-power-station-signature-of-low-carbon-dispatchable-contract-for-difference",
+   "said": "On 8 July 2026, the final terms of the LCD CfD were signed by EP Lynemouth Ltd. and the Low Carbon Contracts Company, following direction by the Secretary of State for Energy Security and Net Zero."
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-02-06: The UK government agreed heads of terms with Lynemouth Power Station for a contract for difference from 2027 to 2031.",
+   "url": "https://www.gov.uk/government/publications/lynemouth-power-station-agreement-between-desnz-and-ep-lynemouth-ltd",
+   "said": "Government has agreed Heads of Terms with Lynemouth Power Station. Notice of the agreement of a time-limited Heads of Terms for a low-carbon dispatchable Contract for Difference (CfD) with Lynemouth Power Station from 2027 to 2031."
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"The UK government agreed heads of terms with Lynemouth Power Station for a contract for difference from 2027 to 2031.\" was followed on 2026-07-08: The final contract was signed on 8 July 2026.",
+   "url": "https://www.gov.uk/government/publications/lynemouth-power-station-signature-of-low-carbon-dispatchable-contract-for-difference",
+   "said": "On 8 July 2026, the final terms of the LCD CfD were signed by EP Lynemouth Ltd. and the Low Carbon Contracts Company"
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-04-29: EPH and TotalEnergies set up TTEP, a 50/50 partnership that took in EPH's flexible power plants in Western Europe; its UK arm operates the Lynemouth station.",
+   "url": "https://www.epuki.co.uk/press-release/",
+   "said": "TTEP is pleased to announce its successful establishment by EPH and TotalEnergies, a 50/50 partnership headquartered in Amsterdam. This strategic partnership follows the contribution of EPH’s flexible power generation platform in Western Europe in exchange for shares in TotalEnergies. ... The transaction becomes effective on April 29, 2026."
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"EPH and TotalEnergies set up TTEP, a 50/50 partnership that took in EPH's flexible power plants in Western Europe; its UK arm operates the Lynemouth station.\" is done, and nothing later changed it: The deal took effect on 29 April 2026.",
+   "url": "https://www.epuki.co.uk/press-release/",
+   "said": "The transaction becomes effective on April 29, 2026."
+  },
+  {
+   "id": "e13",
+   "claim": "on 2026-07-02: Albioma announced that it had bought a wood pellet plant in Georgia, its entry into the United States.",
+   "url": "https://albioma.com/en/press/",
+   "said": "Albioma expands into the United States with the acquisition of a wood pellet production facility in Georgia (pdf) 2 July 2026"
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"Albioma announced that it had bought a wood pellet plant in Georgia, its entry into the United States.\" is done, and nothing later changed it: Albioma holds 80 percent of Archer Forest Products.",
+   "url": "https://albioma.com/en/site/united-states/archer-forest-products/",
+   "said": "Albioma acquired an 80% stake in Archer Forest Products, a wood pellet production facility located in the state of Georgia, USA, in 2026."
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-09-29: CM Biomass, which trades more than 3.1 million tonnes of pellets a year, changed its name to Northflare Energy.",
+   "url": "https://ustc.dk/news/cm-biomass-becomes-northflare-energy/",
+   "said": "The world’s largest independent wood pellet trader, CM Biomass, has changed its name to Northflare Energy and launched a new visual identity. ... trades more than 3.1 million tonnes annually"
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"CM Biomass, which trades more than 3.1 million tonnes of pellets a year, changed its name to Northflare Energy.\" is done, and nothing later changed it: The new name is in use.",
+   "url": "https://northflare-energy.com/ownership/",
+   "said": "Northflare Energy is fully owned by United Shipping & Trading Company (USTC)"
+  },
+  {
+   "id": "e15",
+   "claim": "on 2026-06: Alabama's environmental department proposed a consent order with a USD 40,000.00 penalty for the Crossville Pellets mill, which failed stack tests in July and December 2025.",
+   "url": "https://adem.alabama.gov/sites/default/files/2026-06/07-26cmbiomass.pdf",
+   "said": "The Permittee owns and operates Crossville Pellets, LLC, a pellet mill ... by failing stack testing on July 23, 2025, and December 2, 2025 ... The Perrnittee agrees to pay the Department a civil penalty in the amount of $40,000.00"
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"Alabama's environmental department proposed a consent order with a USD 40,000.00 penalty for the Crossville Pellets mill, which failed stack tests in July and December 2025.\" is still open as of 2026-06: The order was a proposal open to public comment; no signed order was found.",
+   "url": "https://adem.alabama.gov/sites/default/files/2026-06/07-26cmbiomass.pdf",
+   "said": "final approval and entry into this Order are subject to the requirements that the Department give notice of proposed Orders to the public"
+  },
+  {
+   "id": "e16",
+   "claim": "on 2026-05-13: Highland FR asked Arkansas to raise the output limit in the air permit of its Pine Bluff pellet mill from 150,000 to 180,000 tonnes of pellets a year.",
+   "url": "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/0684-AOP-R1-SOB.pdf",
+   "said": "05/13/2026 Significant Modification Increase throughput limits ... SC-43: Revise the production limit from 150,000 to 180,000 metric tons of finished pellets per consecutive 12-month period."
+  },
+  {
+   "id": "e16.state",
+   "claim": "the event \"Highland FR asked Arkansas to raise the output limit in the air permit of its Pine Bluff pellet mill from 150,000 to 180,000 tonnes of pellets a year.\" is still open as of 2026-05-13: The state wrote a draft permit with the higher limits; no page read gives the day a final permit was issued.",
+   "url": "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/0684-AOP-R1-SOB.pdf",
+   "said": "The facility submitted an application to increase throughput limits and permitted emission limits based on those increased throughput limits."
+  },
+  {
+   "id": "e17",
+   "claim": "on 2025-12-19: The European Union published a second amendment of its deforestation regulation, putting off its start and changing the due diligence duties.",
+   "url": "https://environment.ec.europa.eu/topics/forests/eu-deforestation-regulation-eudr_en",
+   "said": "19 December 2025 Second EUDR amendment Postponement of application date and amendment of due diligence requirements"
+  },
+  {
+   "id": "e17.state",
+   "claim": "the event \"The European Union published a second amendment of its deforestation regulation, putting off its start and changing the due diligence duties.\" is still open as of 2026-12-15: On 15 December 2026 the Commission said the rules begin to apply from 30 December 2026.",
+   "url": "https://environment.ec.europa.eu/news/groundbreaking-eu-deforestation-law-apply-end-year-2026-12-15_en",
+   "said": "The EU Deforestation Regulation (EUDR) will gradually begin to apply from 30 December onwards."
+  },
+  {
+   "id": "e18",
+   "claim": "on 2026-05-04: The European Commission published its simplification review of the deforestation regulation, with further measures to put it into effect.",
+   "url": "https://environment.ec.europa.eu/topics/forests/eu-deforestation-regulation-eudr_en",
+   "said": "4 May 2026 Publication of Simplification Review"
+  },
+  {
+   "id": "e18.state",
+   "claim": "the event \"The European Commission published its simplification review of the deforestation regulation, with further measures to put it into effect.\" was followed on 2026-09-17: The act updating the regulation's product scope was adopted on 17 September 2026.",
+   "url": "https://environment.ec.europa.eu/topics/forests/eu-deforestation-regulation-eudr_en",
+   "said": "17 September 2026 Adoption of Delegated Act updating product scope of Annex I of Regulation"
+  },
+  {
+   "id": "e19",
+   "claim": "on 2026-12-14: EIA counted 74 operating makers of densified biomass fuel with 13.2 million tons a year of capacity, and exports of 0.86 million tons in September 2026 at an average of USD 203.47 per ton.",
+   "url": "https://www.eia.gov/biofuels/biomass/",
+   "said": "As of September 2026, the monthly data collection included 74 operating manufacturers of densified biomass fuel. These manufacturers had a total production capacity of 13.2 million tons per year ... Exports in September 2026 were 0.86 million tons and averaged $203.47 per ton."
+  },
+  {
+   "id": "e19.state",
+   "claim": "the event \"EIA counted 74 operating makers of densified biomass fuel with 13.2 million tons a year of capacity, and exports of 0.86 million tons in September 2026 at an average of USD 203.47 per ton.\" is done, and nothing later changed it: September 2026 is the newest month; the next release is due in January 2027.",
+   "url": "https://www.eia.gov/biofuels/biomass/",
+   "said": "Release date: December 14, 2026 | Next release date: January 2027"
+  },
+  {
+   "id": "e20",
+   "claim": "on 2025-09: Enviva's Epes, Alabama plant began production; Enviva calls it the highest-capacity wood pellet plant in the world.",
+   "url": "https://www.envivabiomass.com/facility/epes-al/",
+   "said": "The Epes plant began production in September 2025 and employs over 100 full-time employees. It is the world’s highest production-capacity wood pellet plant."
+  },
+  {
+   "id": "e20.state",
+   "claim": "the event \"Enviva's Epes, Alabama plant began production; Enviva calls it the highest-capacity wood pellet plant in the world.\" is done, and nothing later changed it: The plant is on Enviva's list of plants that operate.",
+   "url": "https://www.envivabiomass.com/our-process/locations/plants/",
+   "said": "Our manufacturing facilities operate 24/7 across the U.S. Southeast ... Epes, AL"
+  }
+ ]
+}

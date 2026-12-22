@@ -1,0 +1,42 @@
+{
+ "by": "second reader, ev v16",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.round": {
+   "mark": "wrong",
+   "why": "The page says only that GoodFinch, an asset manager, provided capital for the upgrade of one charging site in Norman; it names no funding round and no equity or stake in Francis Energy, so this is money for a site and not the company's latest round."
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

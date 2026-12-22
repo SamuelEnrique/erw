@@ -1,0 +1,66 @@
+{
+ "key": "lng",
+ "niche": "US LNG export terminals",
+ "geography": "United States",
+ "by": "filler s2, the cells the second reader of s1 marked wrong",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Delfin Midstream Inc.",
+   "status": {
+    "value": "Private",
+    "url": "https://www.energy.gov/sites/default/files/2024-03/Delfin%20DOE%20Extension%20request%20%28030124%20FINAL%29.pdf",
+    "said": "In July 2018, Delfin filed with DOE/FECM a notice of change in control explaining changes in ownership of the company resulting in it being controlled and largely owned by two funds, Talisman Global Alternative Master, L.P. and Talisman Global Capital Master, L.P.",
+    "publisher": "Delfin LNG (its filing of 1 March 2024 to the Department of Energy)"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Glenfarne",
+   "owner": {
+    "value": "Founded by Brendan Duval, its chief executive; its shareholders are not published",
+    "url": "https://alaska-lng.com/wp-content/uploads/2026/09/2026-09-30-Glenfarne-Commerce-Press-Release-vf-web.pdf",
+    "said": "ANCHORAGE, Alaska, September 30, 2026 - Glenfarne Group, LLC (\"Glenfarne\"), the lead developer and majority owner of Alaska LNG ... Brendan Duval, CEO and Founder of Glenfarne",
+    "publisher": "Glenfarne (its release of 30 September 2026, on the site of Alaska LNG)",
+    "as": "owner"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "round": "its releases of 2026 on alaska-lng.com, the Department of Energy's dockets and its affiliates' SEC filings tell of no equity raised by the group itself"
+   }
+  },
+  {
+   "name": "Kimmeridge",
+   "status": {
+    "value": "Private",
+    "url": "https://www.prnewswire.com/news-releases/time-for-action-kimmeridge-releases-letter-to-the-future-board-of-devon-energy-302755651.html",
+    "said": "NEW YORK, April 28, 2026 /PRNewswire/ -- Kimmeridge, a private investment firm focused on the energy sector",
+    "publisher": "Kimmeridge (its release of 28 April 2026)"
+   },
+   "owner": {
+    "value": "Run by a board of managers, each a managing member of the firm: Benjamin Dell, Henry Makansi, Neil McMahon, Noam Lockshin, Alexander Inkster, Neda Jafar and Emily Mills; how its ownership is divided is not published",
+    "url": "https://www.sec.gov/Archives/edgar/data/1706220/000090266425004824/xslSCHEDULE_13D_X01/primary_doc.xml",
+    "said": "The Reporting Person is managed by a board of managers, each of whom is a Managing Member of the Reporting Person, consisting of Benjamin Dell, Henry Makansi, Neil McMahon, Noam Lockshin, Alexander Inkster, Neda Jafar and Emily Mills",
+    "publisher": "Kimmeridge Energy Management Company, LLC (its filing of 10 November 2025 to the SEC)",
+    "as": "owner"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "round": "kimmeridge.com, its releases and its SEC filings name no round of the firm itself, only of its funds and companies"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [],
+ "permission": [
+  {
+   "url": "https://glenfarnegroup.com/",
+   "why": "its robots file answers HTTP 403"
+  }
+ ]
+}

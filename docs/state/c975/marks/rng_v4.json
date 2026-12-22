@@ -1,0 +1,42 @@
+{
+ "by": "second reader, rng v4",
+ "day": "2026-12-21",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "wrong",
+   "why": "The counts are the page's (135 farm and 102 landfill projects in 2023, 109 and 84 in 2022), but 22 January 2026 is only the day the page was last updated: the archived page last updated on 29 January 2025 already held the chart for 2005 to 2023, so EPA did not make this count on 22 January 2026."
+  },
+  "e4.state": {
+   "mark": "wrong",
+   "why": "The page's table ends at 2023, but EPA gives newer counts elsewhere: AgSTAR Data and Trends (epa.gov/agstar/agstar-data-and-trends) counts livestock digesters by end use for 2024, as of June 2024 (134 CNG and 57 pipeline, against 132 and 53 in 2023), and LMOP's list of operating landfill projects is of September 2024, so 2023 is not the newest EPA gives."
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

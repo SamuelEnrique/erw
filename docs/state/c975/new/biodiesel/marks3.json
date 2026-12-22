@@ -1,0 +1,12 @@
+{"by": "second reader, biodiesel 3", "day": "2026-12-21",
+ "marks": {
+  "c1.role": {"mark": "right", "why": ""},
+  "c1.status": {"mark": "right", "why": ""},
+  "c1.owner": {"mark": "right", "why": ""},
+  "c1.round": {"mark": "right", "why": ""},
+  "c2.role": {"mark": "wrong", "why": "The page (last changed 27 June 2025 by the site's own record, still showing construction in 2025-2027) is too old for a sentence as of 21 December 2026: a later page, columbiariverkeeper.org of 5 October 2026 with the filings linked, confirms the federal permit was still pending but says Delaware lists NEXT Renewable Fuels, Inc. as void since 1 March 2024 for unpaid taxes and that its 25 acres at Port Westward were in foreclosure, with a sale set for 20 November 2026, so a plain 'plans a plant, permit pending' is not the state today."},
+  "c2.status": {"mark": "wrong", "why": "The page is of 31 October 2023 and says only that the merger with ITAQ was ended; a later page (columbiariverkeeper.org, 5 October 2026, citing Delaware's corporate record) says NEXT Renewable Fuels, Inc. has been void in Delaware since 1 March 2024, with its Port Westward land in foreclosure and lenders and a contractor suing it, so a plain 'Private, today' leaves out its true state; no page shows it listed on an exchange."},
+  "c2.owner": {"mark": "right", "why": ""},
+  "c2.round": {"mark": "right", "why": ""},
+  "s2": {"mark": "right", "why": ""}
+ }}

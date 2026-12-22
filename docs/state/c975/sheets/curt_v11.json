@@ -1,0 +1,91 @@
+{
+ "key": "curt",
+ "niche": "Curtailed wind and solar power and where the surplus goes",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "LineVision: what it does in the niche: Sensors and software that rate how much power a transmission line can carry at a given time, so that utilities can use more of it; its customers are utilities and owners of transmission lines (as of 2026-09-17)",
+   "url": "https://www.linevisioninc.com/news/linevision-secures-capital-to-accelerate-global-deployment",
+   "said": "its Dynamic Line Ratings (DLR) solution, and enables the accelerated deployment of the company’s platform to help utilities around the world optimize and expand transmission grid capacity. ... data from field sensors ... LineVision works with some of the largest utilities and transmission owners across the US and UK"
+  },
+  {
+   "id": "c2.role",
+   "claim": "Voltus: what it does in the niche: Runs virtual power plants, which link batteries and flexible users of power to electricity markets; it announced in November 2026 a deal to buy Athena, Stem's battery software, in use at more than 800 sites (as of 2026-11-16)",
+   "url": "https://www.voltus.co/press/voltus-to-acquire-stems-athena-platform",
+   "said": "November 16, 2026 - Voltus, Inc., a leading distributed energy resource platform, today announced its acquisition of Athena®, the distributed battery optimization and management platform built by Stem, Inc. (NYSE: STEM). ... more than 800 BESS sites in North America ... Voltus is a leading DER technology platform and virtual power plant operator connecting distributed energy resources to electricity markets"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-11: CAISO curtailed 301,100 MWh of wind and solar power in November 2026, 192,400 MWh of it solar and 108,700 MWh wind. That is about twice as much as in November 2024. November 2025, with about a tenth as much, was an unusually low month.",
+   "url": "https://www.caiso.com/documents/monthly-renewables-performance-report-nov-2026.html",
+   "said": "192400MWh Nov Solar Energy Curtailed ... 108700MWh Nov Wind Energy Curtailed ... 301100MWh Nov Wind and Solar Energy Curtailed ... Monthly Economic Curtailment in the 5-minute Market (RTD) by Resource Type"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"CAISO curtailed 301,100 MWh of wind and solar power in November 2026, 192,400 MWh of it solar and 108,700 MWh wind. That is about twice as much as in November 2024. November 2025, with about a tenth as much, was an unusually low month.\" is done, and nothing later changed it: CAISO's Key Statistics sheet puts the same month at 310,250 MWh, about 3% more.",
+   "url": "https://www.caiso.com/documents/key-statistics-nov-2026.pdf",
+   "said": "Nov. 2026 curtailment: 310,250 MWh"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-02-26: LS Power Grid California announced that it had recently begun construction of the Manning substation in Fresno County, a project of more than USD 200 million with a 12-mile, 230 kV line, meant to give the San Joaquin region access to lower-cost power.",
+   "url": "https://www.lspower.com/news/ls-power-grid-california-begins-construction-of-the-manning-substation/",
+   "said": "ST. LOUIS, Feb. 26, 2026 - LS Power Grid California (LSPGC), an affiliate of LS Power and its transmission subsidiary, LS Power Grid, announced that it recently began construction of the Manning Substation (Manning) in Fresno County, Calif. Manning will reinforce the Central Valley electric grid with a new 500/230-kV substation and approximately a 12-mile, 230-kV double-circuit transmission line. The project will invest more than $200 million ... Once energized, Manning will enhance grid reliability and increase access to lower-cost and diverse generation resources for the San Joaquin region."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"LS Power Grid California announced that it had recently begun construction of the Manning substation in Fresno County, a project of more than USD 200 million with a 12-mile, 230 kV line, meant to give the San Joaquin region access to lower-cost power.\" is still open as of 2026-07-29: LS Power told CAISO that physical work at the site started in March 2026. The substation is due in service in June 2028, if the line outages needed to connect it to the existing grid are approved, and work on its 230 kV line is to start in early 2027.",
+   "url": "https://www.caiso.com/documents/iso-response-to-comments-matrix-transmission-development-forum-jul-29-2026.pdf",
+   "said": "LS POWER RESPONSE: The 2021-2022 LSPGC New 500/230 kV Substation project is 1. Physical construction at the substation site started in listed as under construction, with an expected in-service date of March 2026. Physical construction for the 230kV line June 2028. is expected to start in early 2027. ... between companies supports a June 2028 in-service data assuming the proper outage/clearance windows are approved."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-09-17: LineVision, whose sensors and software show how much power a line can carry at a given time, announced a Series D round of up to USD 37.5 million led by Centaurus Capital and New System Ventures, with National Grid Partners. It counts the owner of a heavily curtailed plant among those whose needs its team understands.",
+   "url": "https://www.linevisioninc.com/news/linevision-secures-capital-to-accelerate-global-deployment",
+   "said": "BOSTON, September 17, 2026 - LineVision, Inc. (“LineVision”) today announced its Series D financing round led by new investors with deep energy-sector experience, Centaurus Capital and New System Ventures, with additional participation from National Grid Partners and other existing investors, for a total of up to $37.5 million. ... LineVision's team understands how the power system works and what each stakeholder needs ... the asset owner facing outsized curtailment"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"LineVision, whose sensors and software show how much power a line can carry at a given time, announced a Series D round of up to USD 37.5 million led by Centaurus Capital and New System Ventures, with National Grid Partners. It counts the owner of a heavily curtailed plant among those whose needs its team understands.\" is done, and nothing later changed it: National Grid says its Western New York control room has the largest use of such line ratings in the United States.",
+   "url": "https://www.linevisioninc.com/news/linevision-secures-capital-to-accelerate-global-deployment",
+   "said": "our Western New York control room has seen the largest operationalization of DLR in the United States"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-11-16: Voltus agreed to buy Athena, Stem's software for running many small batteries at once, for USD 10.0 million in cash.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1758766/000175876626000095/stem-20260930.htm",
+   "said": "On November 16, 2026, the Company announced the sale of the intellectual property associated with Athena (recently rebranded to PowerTrack Optimizer), its distributed battery optimization platform, to Voltus, Inc., a leading distributed energy resource solution provider. ... The deal is subject to customary closing conditions and is valued at $10.0 million in cash."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Voltus agreed to buy Athena, Stem's software for running many small batteries at once, for USD 10.0 million in cash.\" is still open as of 2026-11-16: The sale was still subject to closing conditions that day, and Stem expected it to close in the fourth quarter of 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1758766/000175876626000095/stem-20260930.htm",
+   "said": "The deal is subject to customary closing conditions and is valued at $10.0 million in cash. The Company expects the deal to close in the fourth quarter of 2026."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-09: The U.S. Department of Energy selected a NorthWestern Energy project to raise the transfer of power between Montana and Wyoming without a new line, by steering power flow and rating the line as conditions change. NorthWestern asked for USD 26,500,000 of federal money, half of the USD 53,000,000 total; the award is not final until an agreement is signed.",
+   "url": "https://www.energy.gov/documents/selected-applications-de-foa-003580-spark",
+   "said": "SELECTED APPLICATIONS FOR DE-FOA-0003580 ... September 2026 ... Prime Applicant: NorthWestern Energy Project Title: Enhancing Inter-State Transfer Capability Between Montana and Wyoming through Advanced Power Flow Control and Dynamic Line Rating ... Federal Funds Requested: $ 26,500,000 Total Project Value: $ 53,000,000 ... without the significant cost and time required for new powerline construction or major substation rebuilds. The project details summarized in this document are derived from application materials and are subject to change pending finalization of formal financial assistance agreements."
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"The U.S. Department of Energy selected a NorthWestern Energy project to raise the transfer of power between Montana and Wyoming without a new line, by steering power flow and rating the line as conditions change. NorthWestern asked for USD 26,500,000 of federal money, half of the USD 53,000,000 total; the award is not final until an agreement is signed.\" was followed on 2026-10-05: NorthWestern Energy and Smart Wires announced the selection; Smart Wires' SmartValve devices are to steer the flow of power on the line.",
+   "url": "https://www.smartwires.com/2026/10/05/northwestern-energy-and-smart-wires-to-deploy-advanced-transmission-technologies-on-montana-wyoming-transmission-corridor/",
+   "said": "BUTTE, Mont. - Oct. 5, 2026 - NorthWestern Energy and Smart Wires are selected for grant funding ... By deploying SmartValve™ advanced power flow control to address the corridor’s limiting element, NorthWestern Energy will unlock additional capacity on the path"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-12-01: MN8 Energy, an owner of solar plants and batteries with a battery in California, completed its merger with Greenbacker Renewable Energy Company, a deal in cash and equity valued at up to approximately USD 375 million.",
+   "url": "https://mn8.com/mn8-energy-closes-greenbacker-acquisition-creating-a-top-tier-american-power-platform/",
+   "said": "December 1st, 2026 - MN8 Energy Holdings LLC (MN8) ... has completed its acquisition of Greenbacker Renewable Energy Company LLC (Greenbacker) in a cash-and-equity transaction valued at up to approximately $375 million. ... The combined company owns and operates more than 6 gigawatts of solar, battery storage, wind and distributed generation projects ... a 100-megawatt battery online in California."
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"MN8 Energy, an owner of solar plants and batteries with a battery in California, completed its merger with Greenbacker Renewable Energy Company, a deal in cash and equity valued at up to approximately USD 375 million.\" is done, and nothing later changed it: MN8 paid about USD 84.6 million in cash and gave Greenbacker's holders about 243.3 million of its own units. Part of the cash came from a USD 225.0 million loan it took on 24 November 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2136853/000213685326000005/mn8-20261124.htm",
+   "said": "On November 24, 2026, MN8 Energy entered into a Credit Agreement ... which provides for a $225.0 million term loan facility ... will be used to fund a portion of the Merger ... MN8 paid approximately $84.6 million in cash and issued approximately 243.3 million MN8 Common Units as closing consideration."
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "by": "last pass",
+ "day": "2026-12-21",
+ "companies": [
+  {
+   "name": "Electric Era Technologies, Inc.",
+   "round": {
+    "date": "2025-08-08",
+    "kind": "securities sold, Form D: the boxes ticked are Debt and Option, Warrant or Other Right to Acquire Another Security, not Equity",
+    "amount": "USD 8,879,990 sold of USD 15,000,000 offered",
+    "investors": "not named on the form",
+    "url": "https://www.sec.gov/Archives/edgar/data/1823119/000182311925000002/xslFormDX01/primary_doc.xml",
+    "said": "Name of Issuer Electric Era Technologies, Inc. ... Date of First Sale 2025-08-08 ... X Debt Tenant-in-Common Securities X Option, Warrant or Other Right to Acquire Another Security ... Total Offering Amount $15,000,000 USD or Indefinite Total Amount Sold $8,879,990 USD",
+    "publisher": "Electric Era Technologies, Inc. (Form D, SEC)"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Mitra EV",
+   "round": {
+    "date": "2026-02-03",
+    "kind": "equity and a credit facility in one financing; the release does not split the sum",
+    "amount": "USD 27 million",
+    "investors": "Ultra Capital (lead investor of the equity) and S2G Investments (credit facility)",
+    "url": "https://www.vcaonline.com/news/2026020305/mitra-ev-raises-27-million-to-scale-capital-efficient-fleet-electrification/",
+    "said": "LOS ANGELES, February 3, 2026-- Mitra EV, a commercial fleet electrification platform focused on delivering immediate operating cost savings to fleet operators without upfront costs, today announced a $27 million financing including equity funding from lead investor Ultra Capital and a credit facility from S2G Investments.",
+    "publisher": "Mitra EV (its release, carried whole by vcaonline.com)"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Gravity",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "gravitytechnologies.com (home, press room) and GV's portfolio page: neither says how it is held; SEC filer Gravity Platform I LLC is another body",
+    "owner": "GV's portfolio page gives only the name Gravity, with no business or address to tie it to this company; gravitytechnologies.com names no backer",
+    "round": "no release of a round in its press room, no Form D under its name at the SEC; web search gave only the press"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [],
+ "permission": [
+  {
+   "url": "https://www.businesswire.com/",
+   "why": "robots file times out: Mitra EV's own release of 3 February 2026 stands there"
+  }
+ ]
+}

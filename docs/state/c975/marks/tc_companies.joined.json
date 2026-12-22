@@ -1,0 +1,330 @@
+{
+ "by": "second reader, tc_companies",
+ "day": "2026-12-21",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "wrong",
+   "why": "True of ERCOT but not about this niche: the page and the claim speak of the wholesale markets and the size of the grid, and neither says anything of how ERCOT studies or connects new power plants."
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.status": {
+   "mark": "wrong",
+   "why": "The page calls Tapestry a current project of X and never a company or a subsidiary; Tapestry's own site (tapestryenergy.com, read today) says it is 'a group within Google', so it is an in-house group, not a subsidiary."
+  },
+  "c6.owner": {
+   "mark": "right",
+   "why": "The cited page says it today; Tapestry's own site says both 'a team at X' and 'a group within Google', incubated at X, so Google is sure and X is the looser part."
+  },
+  "c7.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.role": {
+   "mark": "wrong",
+   "why": "Out of date: the page is of September 2024 and the line is no longer being built; Avangrid's release of 16 January 2026 (media.wbur.org/wp/2026/01/AGR-NECEC-Completion.pdf) says the project is complete and energized, with commercial operation from that day."
+  },
+  "c10.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.owner": {
+   "mark": "right",
+   "why": "Avangrid's release of 16 January 2026 still calls it a member of the Iberdrola Group."
+  },
+  "c11.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c13.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c13.status": {
+   "mark": "right",
+   "why": "The page is of July 2024; Y Combinator's page and the company's terms of 31 July 2026, read today, show it active under its own name."
+  },
+  "c13.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c13.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c14.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c14.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c14.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c14.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c15.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c16.role": {
+   "mark": "right",
+   "why": "The cited page holds the Pearl Street part; 'energy data company' stands on the release cited in c16.status, not on this page."
+  },
+  "c16.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c16.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c17.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c17.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c17.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c17.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c18.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c18.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c18.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c18.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c19.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c19.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c19.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c19.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c20.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c20.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c21.role": {
+   "mark": "right",
+   "why": "The page does not mention connection studies; the claim does not say it does."
+  },
+  "c21.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c22.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c22.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c22.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c22.round": {
+   "mark": "right",
+   "why": "The company's press page lists no items to a reader, so a later round could not be ruled out there."
+  },
+  "c23.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c23.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c23.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c23.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c24.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c24.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c24.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c24.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c25.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c25.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c25.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c25.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c26.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c26.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c26.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c27.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c27.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c27.round": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

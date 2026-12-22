@@ -1,0 +1,121 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.status",
+   "claim": "GridUnity: is Private, today",
+   "url": "https://www.gridunity.com/privacy",
+   "said": "GridUnity, Inc., a New Jersey company, on its own behalf, and on behalf of each its subsidiaries (collectively, \"GridUnity,\""
+  },
+  {
+   "id": "c1.owner",
+   "claim": "GridUnity: is owned by Founded by Brian Fitzsimons, its chief executive; its shareholders are not published",
+   "url": "https://www.gridunity.com/resources/canary-media-this-doe-backed-software-is-helping-to-unclog-the-grid",
+   "said": "GridUnity and Founder/CEO Brian Fitzsimons"
+  },
+  {
+   "id": "c2.status",
+   "claim": "Tapestry: is Subsidiary, today",
+   "url": "https://www.tapestryenergy.com/en",
+   "said": "From X, Alphabet's innovation lab ... Tapestry is a group within Google applying AI to the electric grid."
+  },
+  {
+   "id": "c3.status",
+   "claim": "PowerWorld Corporation: is Private, today",
+   "url": "https://www.powerworld.com/company/history",
+   "said": "PowerWorld Corporation was founded in 1996 by Professor Overbye, two of his colleagues, and a doctoral student in the University's Power and Energy Systems research area. ... The erstwhile doctoral student, Mark Laufenberg, PhD, still serves as our president."
+  },
+  {
+   "id": "c3.owner",
+   "claim": "PowerWorld Corporation: is owned by Founded in 1996 by Professor Thomas Overbye, two colleagues and Mark Laufenberg, now its president; its shareholders are not published",
+   "url": "https://www.powerworld.com/company/history",
+   "said": "Professor Thomas Overbye of the University of Illinois ... PowerWorld Corporation was founded in 1996 by Professor Overbye, two of his colleagues, and a doctoral student in the University's Power and Energy Systems research area. ... The erstwhile doctoral student, Mark Laufenberg, PhD, still serves as our president."
+  },
+  {
+   "id": "c4.status",
+   "claim": "Cleanview: is Private, today",
+   "url": "https://www.cleanview.co/about",
+   "said": "Cleanview was founded by Michael Thomas ... We're a small, bootstrapped team based in Colorado."
+  },
+  {
+   "id": "c4.owner",
+   "claim": "Cleanview: is owned by Its founder, Michael Thomas; the company is bootstrapped, with no outside investor",
+   "url": "https://www.cleanview.co/about",
+   "said": "Cleanview was founded by Michael Thomas ... We're a small, bootstrapped team based in Colorado."
+  },
+  {
+   "id": "c5.owner",
+   "claim": "GridTracker: is owned by Built by Steven Zhang and Chris Talley of Interconnection.fyi; its shareholders are not published",
+   "url": "https://newsletter.interconnection.fyi/p/announcing-gridtracker",
+   "said": "Interconnection.fyi, Steven Zhang, and Chris Talley ... So we built something to solve that. ... Introducing GridTracker"
+  },
+  {
+   "id": "c6.status",
+   "claim": "Agilitas Energy: is Private, today",
+   "url": "https://agilitasenergy.com/agilitas-energy-listed-as-one-of-the-regions-fastest-growing-private-companies/",
+   "said": "Agilitas Energy ranks in Inc. Magazine's 2022 list of the Northeast's Economic All-Stars as one of the region's fastest growing private companies."
+  },
+  {
+   "id": "c6.owner",
+   "claim": "Agilitas Energy: its named investors include Funds managed by CarVal Investors, which took a minority position in June 2022",
+   "url": "https://agilitasenergy.com/agilitas-energy-raises-350-million-to-build-national-renewable-energy-storage-platform-2/",
+   "said": "June 8, 2022 ... Funds managed by CarVal have assumed a minority position in Agilitas Energy and the companies have established a joint venture to own and operate the energy assets."
+  },
+  {
+   "id": "c6.round",
+   "claim": "Agilitas Energy: its latest funding round is equity investment, USD 350 million, 2022-06-08, from funds managed by CarVal Investors",
+   "url": "https://agilitasenergy.com/agilitas-energy-raises-350-million-to-build-national-renewable-energy-storage-platform-2/",
+   "said": "June 8, 2022 ... today announced it has raised $350 million of equity in a two-tiered investment from funds managed by CarVal Investors L.P. ... The investment amount may be further upsized to $650 million upon the completion of certain projects."
+  },
+  {
+   "id": "c7.status",
+   "claim": "Lanyard Power Holdings: is Subsidiary, today",
+   "url": "https://www.ferc.gov/sites/default/files/2025-12/ER11-2508-028.pdf",
+   "said": "The GenOn Northeast Sellers state that they are each an indirect subsidiary of GenOn Holdings, Inc. (GenOn Holdings). ... The GenOn Northeast Sellers represent that each of the GenOn Northeast Sellers ... Lanyard Power Holdings, LLC (Lanyard Power) owns and operates four oil-fired generating facilities"
+  },
+  {
+   "id": "c7.owner",
+   "claim": "Lanyard Power Holdings: is owned by GenOn Holdings, Inc.",
+   "url": "https://www.ferc.gov/sites/default/files/2025-12/ER11-2508-028.pdf",
+   "said": "The GenOn Northeast Sellers state that they are each an indirect subsidiary of GenOn Holdings, Inc. (GenOn Holdings). ... The GenOn Northeast Sellers represent that each of the GenOn Northeast Sellers ... Lanyard Power Holdings, LLC (Lanyard Power) owns and operates four oil-fired generating facilities"
+  },
+  {
+   "id": "c8.status",
+   "claim": "SunEnergy1: is Private, today",
+   "url": "https://www.sunenergy1.com/",
+   "said": "SunEnergy1, LLC (SE1) originates, finances, engineers and builds the energy infrastructure the grid needs most"
+  },
+  {
+   "id": "c8.owner",
+   "claim": "SunEnergy1: is owned by Founded by Kenny Habul, its chief executive; its shareholders are not published",
+   "url": "https://www.sunenergy1.com/about/history/",
+   "said": "2009 Founded by CEO Kenny Habul"
+  },
+  {
+   "id": "c9.status",
+   "claim": "Advantage Capital Renewables: is Private, today",
+   "url": "https://advantagerenew.com/our-partners/",
+   "said": "Perennial Power was established in 2002 by Sumitomo Corporation ... Perennial Power invests in Advantage Renewables via Perennial Renewables, a joint venture with Advantage Capital."
+  },
+  {
+   "id": "c9.owner",
+   "claim": "Advantage Capital Renewables: is owned by Advantage Capital and Perennial Power Holdings (of Sumitomo Corporation), which invest in it through their joint venture Perennial Renewables",
+   "url": "https://advantagerenew.com/our-partners/",
+   "said": "Perennial Power was established in 2002 by Sumitomo Corporation ... Perennial Power invests in Advantage Renewables via Perennial Renewables, a joint venture with Advantage Capital."
+  },
+  {
+   "id": "c10.status",
+   "claim": "Current Hydro: is Private, today",
+   "url": "https://www.currenthydro.com/news-blog/tom-salter-vice-president-construction",
+   "said": "Current Hydro is wholly owned by Conifer Infrastructure Partners, a U.S.-based infrastructure investment firm."
+  },
+  {
+   "id": "c10.owner",
+   "claim": "Current Hydro: is owned by Conifer Infrastructure Partners, an infrastructure investment firm",
+   "url": "https://www.currenthydro.com/news-blog/tom-salter-vice-president-construction",
+   "said": "Current Hydro is wholly owned by Conifer Infrastructure Partners, a U.S.-based infrastructure investment firm."
+  }
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Terawatt Infrastructure: what it does in the niche: Serves only vehicle fleets, not the public: it builds, owns and runs charging depots for robotaxi, ride-hail and truck fleets, with nearly 30 sites in construction or development across 16 US markets in November 2026. (as of 2026-11-12)",
+   "url": "https://www.terawattinfrastructure.com/blog/terawatt-expands-national-charging-network-with-four-new-fleet-depots",
+   "said": "Serving the largest industry fleet operators, including Waymo and Flexdrive by Lyft, Terawatt acquires, develops, and operates purpose-built depots for autonomous vehicles, heavy-duty logistics, and commercial electric fleets ... including nearly 30 sites in active construction or development across 16 markets"
+  },
+  {
+   "id": "c1.status",
+   "claim": "Terawatt Infrastructure: is Private, today",
+   "url": "https://www.terawattinfrastructure.com/about",
+   "said": "Backed by leading climate and infrastructure investors"
+  },
+  {
+   "id": "c2.role",
+   "claim": "L-Charge: what it does in the niche: Serves only vehicle fleets, not the public: it charges them on their own sites without the grid, as a service, from generators with batteries beside them, and had delivered more than 10 GWh in over 250,000 sessions by July 2026. (as of 2026-07-29)",
+   "url": "https://l-charge.net/news/press-release-l-charge-surpasses-10-gwh-delivered-and-250000-charging-sessions-for-fleet-electrification/",
+   "said": "L-Charge today announced that its solutions have delivered more than 10 GWh of energy to fleets and completed over 250,000 charging sessions. ... The power hub coordinates generators, battery energy storage, and charging stations for optimized power use, and can reduce fuel costs by up to 50%. ... Fleets can charge on their own sites"
+  },
+  {
+   "id": "c3.role",
+   "claim": "EV Realty: what it does in the niche: Serves only vehicle fleets, not the public: it builds and runs charging hubs that truck fleets share, a 9 MW hub in San Bernardino, California, open since April 2026, and one of 9 MW and 50 ports under construction in Torrance, due to open in mid-2027. (as of 2026-11-17)",
+   "url": "https://evrealtyus.com/2026/11/ev-realty-breaks-ground-on-9-mw-truck-charging-hub-in-torrance/",
+   "said": "a leader in the development and operation of high-power fleet charging hubs, today announced it has broken ground and begun construction on a Powered Properties® truck charging hub at 18715 S. Western Avenue in Torrance, California. ... The 9 MW charging hub will have 50 high-power charging ports ... is scheduled to open for commercial fleet charging in mid-2027 ... The company opened a 9 MW fleet charging hub in San Bernardino in April 2026"
+  },
+  {
+   "id": "c4.role",
+   "claim": "Mitra EV: what it does in the niche: Serves only vehicle fleets, not the public: it leases electric vehicles to small and mid-sized businesses and larger fleets, with overnight charging and a growing network of fast charging hubs that those fleets share. (as of 2026-02-03)",
+   "url": "https://www.vcaonline.com/news/2026020305/mitra-ev-raises-27-million-to-scale-capital-efficient-fleet-electrification/",
+   "said": "Mitra EV solves this challenge with a fully managed electrification model that serves SMBs as well as larger fleets. By combining no-upfront-cost EV leasing of vehicles from top-tier OEMs including GM, Ford, and Mercedes-Benz, dedicated overnight charging, and access to a growing network of shared DC fast-charging hubs"
+  },
+  {
+   "id": "c5.role",
+   "claim": "SparkCharge: what it does in the niche: Serves vehicle fleets and other businesses on their own sites: it brings batteries, generators and mobile fast charging, at 320 kW and more, and now sells the same on-site power to data centers and industry. (as of 2026-12-21)",
+   "url": "https://www.sparkcharge.io/",
+   "said": "SparkCharge is the nation's leading distributed energy network delivering immediate, intelligent, on-site power to enterprises that can't wait for the grid. ... Electric Vehicle Fleets Autonomous Vehicles Data Centers Ports & Logistics Construction & Industrial ... 320+ kW DCFC speeds ... SparkCharge deploys, operates, and manages your mobile EV charging infrastructure."
+  },
+  {
+   "id": "c6.role",
+   "claim": "Francis Energy: what it does in the niche: Runs a public fast charging network across the middle of the country, with 200 stations in 12 states. (as of 2026-12-22)",
+   "url": "https://francisenergy.com/",
+   "said": "Francis Energy is creating a contiguous electric vehicle direct-current fast charging (DCFC) network every 50 miles across Middle America. ... 200 stations available ... 12 States active"
+  },
+  {
+   "id": "c6.status",
+   "claim": "Francis Energy: is Private, today",
+   "url": "https://francisenergy.com/about-us/",
+   "said": "Operating one of the largest privately held EV charging networks in the U.S., Francis Energy is expanding"
+  },
+  {
+   "id": "c6.owner",
+   "claim": "Francis Energy: its named investors include Alliance Resource Partners, with about 15.2% of its equity",
+   "url": "https://www.sec.gov/Archives/edgar/data/1086600/000110465926020468/arlp-20251231x10k.htm",
+   "said": "Our convertible note matured on April 1, 2023 and was converted into a preferred equity interest in Francis. As of December 31, 2025, we held approximately 15.2% of Francis’ equity."
+  },
+  {
+   "id": "c7.role",
+   "claim": "Red E Charge: what it does in the niche: Sells, installs and runs chargers, fast ones among them, for businesses that host them, as one public network of more than 1,500 locations across the US. (as of 2026-12-22)",
+   "url": "https://www.redecharge.com/about",
+   "said": "DC Fast Stellar 40kW ... we build, manage, and support EV charging infrastructure for businesses and drivers across the United States. With 1,500+ charging locations nationwide and a headquarters in Detroit, Michigan"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-11-09: EVgo's total revenue slipped 1% to USD 91.4 million in the third quarter of 2026: its charging network brought in USD 16.0 million more than a year earlier, at USD 71.8 million, while eXtend, its business of building and running stations for others, brought in USD 15.7 million less, at USD 16.2 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+   "said": "Total revenue for the three months ended September 30, 2026 decreased $0.9 million, or 1%, to $91.4 million compared to $92.3 million for the three months ended September 30, 2025. As further discussed below, the decrease in total revenue was primarily due to a $15.7 million decrease in eXtend revenue and a $1.2 million decrease in AV and ancillary revenue, partially offset by a $16.0 million increase in charging network revenue. ... Total charging network increased $16.0 million, or 29%, to $71.8 million ... eXtend revenue for the three months ended September 30, 2026 decreased $15.7 million, or 49%, to $16.2 million compared to $31.9 million"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"EVgo's total revenue slipped 1% to USD 91.4 million in the third quarter of 2026: its charging network brought in USD 16.0 million more than a year earlier, at USD 71.8 million, while eXtend, its business of building and running stations for others, brought in USD 15.7 million less, at USD 16.2 million.\" is done, and nothing later changed it: Of the charging network's rise, USD 8.6 million was network fees from carmakers, mainly charging credits that expired unused, USD 4.4 million retail charging and USD 3.9 million regulatory credits, while charging paid for by carmakers fell by about half; the operating loss widened to USD 49.4 million from USD 34.1 million and the net loss grew by 74%.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+   "said": "Charging, OEM 3,091 6,417 11,252 19,583 ... unused charging credits are recognized as breakage ... Net loss (49,207) (28,356) (20,851) 74 % ... Period-over-period growth was primarily due to a $8.6 million increase in network revenue, OEM, due to increased breakage revenue, and to a lesser extent, increased marketing revenue, a $4.4 million increase in retail charging revenue ... and a $3.9 million increase in regulatory credit sales ... we had an operating loss of $49.4 million, an increase of $15.4 million, or 45%, compared to $34.1 million"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-12-03: ChargePoint's revenue grew 14% to USD 120.7 million in the quarter to 31 October 2026, with charger sales up 12% to USD 63.0 million and subscriptions up 7% to USD 44.8 million, and it reported its first quarter of positive adjusted EBITDA, USD 1.3 million against a loss of USD 19.4 million a year earlier.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1777393/000162828026077081/chpt8-kerfy2027q3exx991.htm",
+   "said": "third quarter of fiscal year 2027, which ended October 31, 2026. ... Achieving positive adjusted EBITDA for the first time ... Third quarter revenue was $120.7 million, up 14% from $105.7 million in the prior year’s same quarter. Networked charging systems revenue for the third quarter was $63.0 million, up 12% from $56.4 million in the prior year’s same quarter. Subscription revenue was $44.8 million, up 7% from $42.0 million ... non-GAAP adjusted EBITDA income was $1.3 million, an improvement from non-GAAP adjusted EBITDA loss of $19.4 million"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"ChargePoint's revenue grew 14% to USD 120.7 million in the quarter to 31 October 2026, with charger sales up 12% to USD 63.0 million and subscriptions up 7% to USD 44.8 million, and it reported its first quarter of positive adjusted EBITDA, USD 1.3 million against a loss of USD 19.4 million a year earlier.\" is done, and nothing later changed it: Under GAAP it still lost USD 25.2 million in the quarter, about half the USD 52.5 million of a year earlier, and it expects revenue of USD 110 million to USD 120 million in the next one.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1777393/000162828026077081/chpt8-kerfy2027q3exx991.htm",
+   "said": "Third quarter GAAP net loss was $25.2 million, improved 52% from $52.5 million in the prior year's same quarter. ... For the fourth fiscal quarter ending January 31, 2027, ChargePoint expects revenue of $110 million to $120 million."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-11-03: Kempower, a maker of fast chargers, cut its outlook for revenue growth in 2026 to about 5% from a range of 10% to 25%, saying charging companies were putting the use of their chargers and profit ahead of new capacity; its orders from North America fell 59% in the third quarter, to EUR 6.9 million.",
+   "url": "https://investors.kempower.com/wp-content/uploads/sites/2/2026/11/kempower-q3-2026-interim-report.pdf",
+   "said": "Kempower lowered its outlook on 3 November 2026. ... 2026 revenue is expected to grow approximately 5% compared to year 2025 ... CPOs have continued to prioritize network utilization and ... profitability over new capacity ... Previous outlook: • 2026 revenue is expected to grow between 10%-25% compared to year 2025 ... North America 6.9 16.7 -59%"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Kempower, a maker of fast chargers, cut its outlook for revenue growth in 2026 to about 5% from a range of 10% to 25%, saying charging companies were putting the use of their chargers and profit ahead of new capacity; its orders from North America fell 59% in the third quarter, to EUR 6.9 million.\" is done, and nothing later changed it: New public fast charging points put in across North America were 3% fewer than a year earlier in the third quarter of 2026 and 21% fewer in the first nine months, on EcoMovement's data.",
+   "url": "https://investors.kempower.com/wp-content/uploads/sites/2/2026/11/kempower-q3-2026-interim-report.pdf",
+   "said": "In North America, the ... public DC fast charging installations down 21% in January-September. ... New public DC charging point installations decreased by 3% in the third ... and by 21% in January-September 2026 compared to the ... Source: EcoMovement, Cox Automotive (Kelly Blue Book)"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2025-12-21: The Department of Energy's station table counted 66,700 public DC fast charging ports in the US.",
+   "url": "https://afdc.energy.gov/stations/states?date=2025-12-21",
+   "said": "Historical Data: You are viewing historical station counts from 12/21/2025. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,334 717 4,823 78,341 | 237,597 735 | 170,140 | 66,700"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"The Department of Energy's station table counted 66,700 public DC fast charging ports in the US.\" is done, and nothing later changed it: The same table had stood at 49,801 a year before that, on 21 December 2024, so the count grew by about a third in those twelve months; about 7% fewer ports were added in the twelve months to 21 December 2026.",
+   "url": "https://afdc.energy.gov/stations/states?date=2024-12-21",
+   "said": "Historical Data: You are viewing historical station counts from 12/21/2024. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,430 753 4,470 69,554 | 195,592 790 | 144,976 | 49,801"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-09-30: The Department of Energy's station table counted 77,269 public DC fast charging ports in the US at the end of September 2026.",
+   "url": "https://afdc.energy.gov/stations/states?date=2026-09-30",
+   "said": "Historical Data: You are viewing historical station counts from 9/30/2026. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,996 697 4,804 82,511 | 260,097 698 | 182,118 | 77,269"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"The Department of Energy's station table counted 77,269 public DC fast charging ports in the US at the end of September 2026.\" is done, and nothing later changed it: The same table stood at 73,060 at the end of June 2026, so the count grew by about 6% in the third quarter.",
+   "url": "https://afdc.energy.gov/stations/states?date=2026-06-30",
+   "said": "Historical Data: You are viewing historical station counts from 6/30/2026. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,998 710 4,993 80,883 | 250,928 710 | 177,139 | 73,060"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-12-22: IONNA promised that a charge at its stations never costs more than USD 0.39 a kWh plus tax, with no subscription, membership or session fee: the ceiling of one network, not an average of the market.",
+   "url": "https://www.ionna.com/ev-charging-cost/",
+   "said": "Charging an EV at IONNA never costs you more than $0.39 per kWh plus tax. No subscription, no membership, no session fees."
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"IONNA promised that a charge at its stations never costs more than USD 0.39 a kWh plus tax, with no subscription, membership or session fee: the ceiling of one network, not an average of the market.\" is done, and nothing later changed it: Prices differ from station to station, and some stations are trying prices that change with the time of day.",
+   "url": "https://www.ionna.com/ev-charging-cost/",
+   "said": "Prices vary by Rechargery with some piloting 'time of use' dynamic pricing. The live price always appears on the dispenser before a session starts."
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-10-21: Tesla counted 84,465 Supercharger connectors at 8,904 stations worldwide at the end of September 2026, against 73,817 at 7,753 stations a year earlier, and said its program that sells Superchargers to other owners had passed 600 stalls.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
+   "said": "Supercharger stations 7,753 8,182 8,463 8,704 8,904 Supercharger connectors 73,817 77,682 79,918 82,357 84,465 ... Our Supercharger for Business program also grew to over 600 stalls."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"Tesla counted 84,465 Supercharger connectors at 8,904 stations worldwide at the end of September 2026, against 73,817 at 7,753 stations a year earlier, and said its program that sells Superchargers to other owners had passed 600 stalls.\" is done, and nothing later changed it: The count is published, and Tesla said the chargers other owners buy let it grow the network further.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
+   "said": "These customer- owned chargers allow us to further scale the charging network"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-09-30: Charging stations paid for by the federal charger program (NEVI) in Pennsylvania gave 49,378 charging sessions and 1,928,079 kWh in the third quarter of 2026.",
+   "url": "https://www.pa.gov/agencies/penndot/research-planning-and-innovation/electric-vehicles-and-alternative-fuels/national-electric-vehicle-infrastructure-nevi-formula-program",
+   "said": "3rd Quarter 2026 PennDOT NEVI Usage Information 7/1/26 to 9/30/26 EV Charging Sessions Electricity Dispensed ... 49,378 1,928,079 kWh"
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"Charging stations paid for by the federal charger program (NEVI) in Pennsylvania gave 49,378 charging sessions and 1,928,079 kWh in the third quarter of 2026.\" was followed on 2026-12-15: The state had more than 50 NEVI stations open, by its own account the most of any state, and 159 active projects in 46 counties with USD 93.7 million of federal money in them.",
+   "url": "https://www.pa.gov/agencies/penndot/research-planning-and-innovation/electric-vehicles-and-alternative-fuels/national-electric-vehicle-infrastructure-nevi-formula-program",
+   "said": "A total of 159 active NEVI projects in 46 counties are now in varying stages of implementation, and include a total federal investment of $93.7 million. Pennsylvania has the most operational NEVI-funded charging stations of any state, with more than 50 operational stations. ... Updated 12.15.26"
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-06-05: The House Appropriations Committee reported H.R. 9170, the 2027 transportation spending bill, which would move unspent money of the infrastructure law's charger program (NEVI, paragraph (2) of its Highway Infrastructure Programs) to other uses: USD 1,000,000,000 to the Federal Aviation Administration and USD 900,000,000 to other highway and tribal road projects.",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9170rh/html/BILLS-119hr9170rh.htm",
+   "said": "[H.R. 9170 Reported in House (RH)] ... June 5, 2026 Mr. Womack, from the Committee on Appropriations, reported the following bill ... employees of the Federal Aviation Administration (FAA) stationed at remote localities ... $1,000,000,000 shall be derived by transfer from the unobligated balances of amounts previously appropriated for apportionment in fiscal years 2022 through 2026 under paragraph (2) of the heading ``Highway Infrastructure Programs'' in division J of the Infrastructure Investment and Jobs Act ... $900,000,000 from amounts previously appropriated in paragraph (2) of such title VIII"
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"The House Appropriations Committee reported H.R. 9170, the 2027 transportation spending bill, which would move unspent money of the infrastructure law's charger program (NEVI, paragraph (2) of its Highway Infrastructure Programs) to other uses: USD 1,000,000,000 to the Federal Aviation Administration and USD 900,000,000 to other highway and tribal road projects.\" is still open as of 2026-11-16: The Senate committee's own text of the bill would move USD 1,071,937,936 of the same unspent money to other highway programs.",
+   "url": "https://www.appropriations.senate.gov/wp-content/uploads/media/doc/thudfy2027.pdf",
+   "said": "November 16, 2026 ... $1,071,937,936 shall be derived by transfer from the un- 7 obligated balances of amounts previously appropriated for 8 apportionment in fiscal years 2022 through 2026 under 9 paragraph (2) of the heading"
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-04: The President's budget for 2027 asked Congress to cancel USD 4.2 billion of charging money not yet committed under the NEVI program and the Charging and Fueling Infrastructure grants.",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/04/budget_fy2027.pdf",
+   "said": "Terminates Unnecessary Subsidies for Electric Vehicle Chargers (-$4.2 billion). The Budget safeguards taxpayer dollars by canceling unobligated funding provided by the Infrastructure Investment and Jobs Act for the unnecessary and inefective National Electric Vehicle Infrastructure and Charging and Fueling Infrastructure grant programs."
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"The President's budget for 2027 asked Congress to cancel USD 4.2 billion of charging money not yet committed under the NEVI program and the Charging and Fueling Infrastructure grants.\" is still open as of 2026-12-12: A stopgap law pays for the agencies that have no full-year budget through 19 March 2027.",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+   "said": "provides continuing Fiscal Year 2027 appropriations to other Federal agencies through March 19, 2027; and extends various expiring programs and authorities."
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-05-19: A five-year highway bill, H.R. 8870, was introduced in the House: it would make states spend at least 10% of their federal clean-air road money (CMAQ) in 2027, falling to 7% in 2030, on public charging and other alternative fuel stations, and would charge each electric vehicle a federal fee of USD 130 a year.",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8870ih/html/BILLS-119hr8870ih.htm",
+   "said": "[H.R. 8870 Introduced in House (IH)] ... May 19, 2026 Mr. Graves (for himself, Mr. Larsen of Washington ... SEC. 1118. CMAQ PROGRAM. ... for projects described in section 151(f)(6) or section 151(f)(8)(D) ... ``(C) shall obligate not less than the following amounts of such funds for such projects: ``(i) 10 percent of funds in fiscal year 2027. ... ``(iv) 7 percent of funds in fiscal year 2030. ... shall impose for each year the following registration fee amounts on the owner of a vehicle registered for operation by a State motor vehicle department: ``(1) $130 for a covered electric vehicle."
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"A five-year highway bill, H.R. 8870, was introduced in the House: it would make states spend at least 10% of their federal clean-air road money (CMAQ) in 2027, falling to 7% in 2030, on public charging and other alternative fuel stations, and would charge each electric vehicle a federal fee of USD 130 a year.\" is still open as of 2026-12-12: In place of a long-term bill Congress passed a second stopgap, H.R. 1520, which carries the federal surface transportation programs and their rules on from 12 December 2026 through 19 March 2027.",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520enr/html/BILLS-119hr1520enr.htm",
+   "said": "[H.R. 1520 Enrolled Bill (ENR)] ... The term ``extension end date'' means March 19, 2027. ... the period that begins on December 12, 2026, and ends on the extension end date. ... EXTENSION OF FEDERAL SURFACE TRANSPORTATION PROGRAMS. ... the requirements, authorities, conditions, eligibilities, limitations, and other provisions authorized under the covered laws, which would otherwise expire on or cease to apply after December 11, 2026, are incorporated by reference and shall continue in effect through the extension end date."
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-11-16: The Senate Appropriations Committee counted 147 federal grants worth USD 1,779,000,000 awarded over three rounds of the Charging and Fueling Infrastructure program, and said many of them were still under review by the Department of Transportation.",
+   "url": "https://www.appropriations.senate.gov/wp-content/uploads/media/doc/thud_explanatory_stmt.pdf",
+   "said": "across three grant rounds, the FHWA awarded 147 grants totaling $1,779,000,000 to recipients in 44 States, D.C., and Puerto Rico. The Committee is concerned that a significant number of the more than 300 previously awarded competitive grants that remain under review by the Department are these CFI grants."
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"The Senate Appropriations Committee counted 147 federal grants worth USD 1,779,000,000 awarded over three rounds of the Charging and Fueling Infrastructure program, and said many of them were still under review by the Department of Transportation.\" is still open as of 2026-11-16: The committee said the department kept delaying the signing of grant agreements, and would have it report on every award within 30 days of the bill becoming law.",
+   "url": "https://www.appropriations.senate.gov/wp-content/uploads/media/doc/thud_explanatory_stmt.pdf",
+   "said": "the Department continues to delay executing grant agreements and obligating these grant awards. The Committee directs the FHWA to provide a briefing to the House and Senate Committees on Appropriations not later than 30 days after the date of enactment of this act on the status of all previously awarded CFI grants"
+  }
+ ]
+}

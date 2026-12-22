@@ -1,0 +1,31 @@
+{
+ "key": "rng",
+ "niche": "Renewable natural gas for transport (D3 RINs)",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.round",
+   "claim": "Pine Creek RNG: its latest funding round is Agreement, announced on 14 May 2026, to sell a minority equity interest in five of its operating plants, not in the company itself, not disclosed, 2026-05-14, from Constellation",
+   "url": "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html",
+   "said": "May 14, 2026 ... today announced a long-term agreement that includes Constellation's purchase of a minority equity interest in five operating Pine Creek RNG production facilities."
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-10-13: EPA proposed to add 770 million RINs to the requirements of 2026 and 2027, equally or all in 2027: the part of the 2025 volume exempted for small refineries that is beyond the 990 million RINs it had projected. Nothing is added for cellulosic biofuel, whose standard stays at 0.79% for 2026 and 0.84% for 2027 under both options.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-16/html/2026-21155.htm",
+   "said": "reallocate an additional 770 million RINs as a result of this significant increase in the actual 2025 exempted RVO as compared to the projected 2025 exempted RVO. ... (i.e., the volume beyond the 990 million RINs originally projected for 2025) ... The EPA did not establish SRE reallocation volumes for cellulosic biofuel ... the additional 770 million RINs would be reallocated equally between the 2026 and 2027 compliance years. Under the 2027 reallocation approach, the additional 770 million RINs would be reallocated only to the 2027 compliance year ... Cellulosic biofuel................ 0.79% 0.84% 0.79% 0.84% 0.79% 0.84%"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"EPA proposed to add 770 million RINs to the requirements of 2026 and 2027, equally or all in 2027: the part of the 2025 volume exempted for small refineries that is beyond the 990 million RINs it had projected. Nothing is added for cellulosic biofuel, whose standard stays at 0.79% for 2026 and 0.84% for 2027 under both options.\" is still open as of 2026-12-04: Still a proposal. The Renewable Fuels Association, an ethanol trade body, asked EPA on 4 December 2026 to finalize it in full: 770 million RINs, counted over all renewable fuel and not cellulosic.",
+   "url": "https://ethanolrfa.org/media-and-news/category/news-releases/article/2026/12/rfa-urges-epa-to-fully-reallocate-newly-waived-rfs-volumes",
+   "said": "December 4, 2026 ... “RFA urges EPA to act promptly to finalize 100 percent reallocation of the additional 770 million RINs and recommends that the Agency reallocate that entire volume onto the 2027 RVO,”"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"EPA decided 34 small refinery petitions for the 2025 compliance year of the Renewable Fuel Standard: 18 full exemptions, 11 half exemptions, three denied and two ineligible.\" was followed on 2026-10-13: EPA proposed to add to the requirements of 2026 and 2027 only the additional 770 million RINs, the part of the exempted 2025 volume beyond the 990 million RINs it had projected. It set no such volume for cellulosic biofuel.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-16/html/2026-21155.htm",
+   "said": "reallocate an additional 770 million RINs as a result of this significant increase in the actual 2025 exempted RVO as compared to the projected 2025 exempted RVO. ... (i.e., the volume beyond the 990 million RINs originally projected for 2025) ... The EPA did not establish SRE reallocation volumes for cellulosic biofuel"
+  }
+ ]
+}

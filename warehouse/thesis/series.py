@@ -64,6 +64,13 @@ UA = "ERW research project, github.com/SamuelEnrique/erw"
 TIMEOUT = 30
 MAX_REQUESTS_RUN = 20           # one run: 3 robots files and at most 5 series, Census at most 4 requests each
 MIN_POINTS = 8
+# chain 975 (uranium's readers asked for Russia's share of enrichment by name): a yearly count its publisher has given by this
+# name for fewer years, which answers the niche's own question as no longer series does; its chart shows every year there is
+SHORT_YEARLY = {("eia_uranium_supply_annual", "enrichment_from_russia"): 6}
+
+
+def least_points(table, variable):
+    return SHORT_YEARLY.get((table, variable), MIN_POINTS)
 MAX_POINTS = 240                # a long series is drawn from its latest MAX_POINTS values; the cut is stated
 MAX_YEARS = 30                  # an annual series is drawn from its latest MAX_YEARS values (session 169's run 2 drew 89 years from 1936)
 HOST_GAP = 1.0
@@ -332,6 +339,8 @@ TITLE_WORDS = {
     # run 148211: "Time adjusted capacity, nuclear, all rose in 2025"
     ("eia_capacity_factors_annual", "eia_epa_cf:nuclear:all", "time_adjusted_capacity"): "US nuclear capacity in operation (the year's monthly average)",
     ("iso_curtailment_monthly", "caiso:ISO", "curtailed_solar_mwh"): "CAISO solar output curtailed in the month",
+    # chain 975 (both curtailment readers: nothing said why the power is curtailed): the part CAISO puts down to local congestion
+    ("iso_curtailment_monthly", "caiso:ISO", "curtailed_solar_local_mwh"): "CAISO solar output curtailed because of local congestion in the month",
     ("iso_curtailment_monthly", "caiso:ISO", "curtailed_wind_mwh"): "CAISO wind output curtailed in the month",
     ("iso_curtailment_monthly", "spp:SPP", "curtailed_solar_mwh"): "SPP solar output curtailed in the month",
     ("iso_curtailment_monthly", "spp:SPP", "curtailed_wind_mwh"): "SPP wind output curtailed in the month",
@@ -356,9 +365,9 @@ TITLE_WORDS = {
     ("iso_queue_snapshot_summary", "iso_queue:ercot", "completed_count"): "requests in ERCOT's interconnection queue that reached operation in the year",
     ("iso_queue_snapshot_summary", "iso_queue:ercot", "completed_mw"): "MW of requests in ERCOT's interconnection queue that reached operation in the year",
     ("iso_queue_snapshot_summary", "iso_queue:ercot", "entered_count"): "requests entering ERCOT's interconnection queue in the year",
-    ("afdc_station_counts_annual", "afdc_st:US", "ev_ports_dc_fast"): "public DC fast charging ports in the United States near the end of December",
-    ("afdc_station_counts_annual", "afdc_st:US", "ev_ports_level2"): "public Level 2 charging ports in the United States near the end of December",
-    ("afdc_station_counts_annual", "afdc_st:US", "ev_locations"): "public electric vehicle charging locations in the United States near the end of December",
+    ("afdc_station_counts_annual", "afdc_st:US", "ev_ports_dc_fast"): "DC fast charging ports in the United States, public and private, near the end of December",
+    ("afdc_station_counts_annual", "afdc_st:US", "ev_ports_level2"): "Level 2 charging ports in the United States, public and private, near the end of December",
+    ("afdc_station_counts_annual", "afdc_st:US", "ev_locations"): "electric vehicle charging locations in the United States, public and private, near the end of December",
 }
 # chain 905 (LNG run a50a44: "one US LNG terminal (series code YCAM-Z00)"): EIA's points of exit for LNG, named as EIA's
 # own series names them (the table's header, eia:natural-gas/move/poe2)
@@ -378,14 +387,39 @@ for _c, _n in _LNG_EXIT.items():
 # check passes, in the publisher's own words (each row's node: "Cellulosic Biofuel", "Electric (EV)", "Foreign-origin
 # uranium", "Total purchased (weighted-average price)", ...; each table's header for the rest)
 TITLE_WORDS.update({
-    ("epa_rfs_rins_monthly", "epa_rfs:d3", "rins_generated"): "cellulosic biofuel (D3) RINs generated in the month, United States (EPA)",
+    ("home_solar_net_metering_annual", "home_solar:US", "systems"): "homes with solar panels on net metering at the end of the year, United States (EIA)",
+    ("home_solar_net_metering_annual", "home_solar:US", "systems_added"): "homes with solar panels on net metering added in the year, net, United States (EIA)",
+    ("epa_rfs_rins_monthly", "epa_rfs:d3", "rins_generated"): "cellulosic biofuel (D3) RINs generated in the month, imports included (EPA)",
     ("carb_lcfs_credit_prices", "carb:lcfs_credit", "credit_price_weekly_avg"):
         "California's Low Carbon Fuel Standard credit price, the week's volume-weighted average of credit transfers (CARB)",
     ("afdc_vehicle_registrations_annual", "afdc_reg:US", "registrations_ev"):
         "light-duty electric vehicles (EV, not plug-in hybrids) registered in the United States (DOE AFDC)",
+    ("eia_small_scale_solar_monthly", "small_scale_solar:US", "residential_capacity_added"): "home solar capacity added in the month in the United States, net (EIA's estimate)",
+    ("eia_retail_electricity_prices", "eia:retail_price:US:RES", "retail_price"): "average price US homes pay for electricity, by month (EIA)",
+    ("eia_net_metering_monthly", "home_solar_monthly:US", "third_party_homes_added_steps_out"):
+        "homes with solar owned by a company that files as an owner with EIA, added in the month, net (one large correction left out)",
+    ("eia_small_scale_solar_monthly", "small_scale_solar:US", "residential_capacity"): "home solar capacity in place in the United States at the end of the month (EIA's estimate)",
+    ("caiso_curtailment_causes_monthly", "caiso:ISO", "solar_local_share_pct"): "share of CAISO's curtailed solar output put down to local congestion, by month",
+    ("epa_rin_prices_weekly", "epa_rin:d3", "price_weekly_avg"): "average price of a cellulosic (D3) fuel credit, by week (EPA)",
+    ("epa_rin_prices_weekly", "epa_rin:d4", "price_weekly_avg"): "average price of a biomass-based diesel (D4) fuel credit, by week (EPA)",
+    ("geothermal_additions_annual", "geothermal_additions:US", "added_mw"): "nameplate capacity of the US geothermal generating units that started in the year (EIA)",
+    ("crude_price_gap_monthly", "crude_price_gap:brent_wti", "brent_over_wti"): "what a barrel of Brent crude cost above US crude (WTI at Cushing), averaged over the days of the month that have both prices (EIA)",
+    ("us_lng_capacity_annual", "lng_capacity:us", "baseload_shipping"): "liquefaction capacity of the US LNG plants that had begun shipping by the end of the year, in normal running (EIA)",
+    ("interconnection_phases_annual", "queue:us:all", "request_to_agreement_median_months"): "median months from interconnection request to signed agreement, US power projects by the year they signed (Berkeley Lab)",
+    ("interconnection_phases_annual", "queue:us:all", "agreement_to_operation_median_months"): "median months from signed interconnection agreement to operation, US power projects by the year they began operating (Berkeley Lab)",
+    ("queue_outcomes_annual", "queue:us:all", "cohort_withdrawn_mw_pct"): "share of the MW entering US queues in each year that had withdrawn by the end of 2025 (Berkeley Lab)",
+    ("queue_outcomes_annual", "queue:us:all", "cohort_operating_mw_pct"): "share of the MW entering US queues in each year that had reached operation by the end of 2025 (Berkeley Lab)",
+    ("eia_wood_pellets_monthly", "eia_wood_pellets:export:US", "export_quantity"): "wood pellets US manufacturers sold for export in the month (EIA)",
+    ("eia_wood_pellets_monthly", "eia_wood_pellets:production:US-TOTAL:WPU", "production"): "utility wood pellets made in the US in the month (EIA)",
     ("eia_wood_pellets_monthly", "eia_wood_pellets:export:US", "export_price"): "price of US wood pellet exports in the month (EIA)",
     ("eia_wood_pellets_monthly", "eia_wood_pellets:sales:US-TOTAL", "domestic_price"): "price of wood pellets sold in the US in the month (EIA)",
     ("eia_wood_pellets_monthly", "eia_wood_pellets:capacity:US-TOTAL", "facilities"): "wood pellet facilities in the US in the month (EIA)",
+    # chain 975 (session 31010; both verdicts on biodiesel try 1: EPA's credits count imported fuel under "made in the US"):
+    # what US plants made and what was imported, apart, each by EIA's own series
+    ("eia_biofuels_supply_monthly", "eia_biofuels_supply:M_EPOORDO_YNP_NUS_MBBL", "biofuels_plant_net_production"): "renewable diesel made at US biofuels plants in the month (EIA)",
+    ("eia_biofuels_supply_monthly", "eia_biofuels_supply:M_EPOORDB_YNP_NUS_MBBL", "biofuels_plant_net_production"): "biodiesel made at US biofuels plants in the month (EIA)",
+    ("eia_biofuels_supply_monthly", "eia_biofuels_supply:M_EPOORDO_IM0_NUS-Z00_MBBL", "imports"): "US imports of renewable diesel in the month (EIA)",
+    ("eia_biofuels_supply_monthly", "eia_biofuels_supply:M_EPOORDB_IM0_NUS-Z00_MBBL", "imports"): "US imports of biodiesel in the month (EIA)",
     ("eia_uranium_marketing_annual", "eia_uranium:us", "purchased_foreign_origin"):
         "foreign-origin uranium bought by US reactor owners and operators in the year (EIA)",
     ("eia_uranium_marketing_annual", "eia_uranium:us", "price_purchased_total"):
@@ -394,11 +428,32 @@ TITLE_WORDS.update({
         "foreign-origin enrichment services bought by US reactor owners and operators in the year (EIA)",
     ("eia_uranium_marketing_annual", "eia_uranium:us", "enrichment_price"):
         "average price of the enrichment services US reactor owners and operators bought in the year (EIA)",
+    # chain 975 (session 31013): where the uranium and the enrichment come from: what the US makes itself, and Russia by name
+    ("eia_uranium_supply_annual", "eia_uranium_supply:us", "us_production"): "uranium concentrate (U3O8) produced in the United States in the year (EIA)",
+    ("eia_uranium_supply_annual", "eia_uranium_supply:us", "enrichment_total"): "all enrichment services bought by US reactor owners and operators in the year (EIA)",
+    ("eia_uranium_supply_annual", "eia_uranium_supply:us", "enrichment_from_russia"):
+        "enrichment services from Russia bought by US reactor owners and operators in the year (EIA)",
     ("eia_capacity_factors_monthly", "eia_epa_cf:geothermal:all", "capacity_factor"): "US geothermal capacity factor in the month (EIA)",
     ("eia_capacity_factors_monthly", "eia_epa_cf:geothermal:all", "time_adjusted_capacity"): "US geothermal capacity in operation in the month (EIA)",
     # chain 930 (C12): drawn when the monthly capacity stands level
     ("eia_capacity_factors_annual", "eia_epa_cf:geothermal:all", "time_adjusted_capacity"): "US geothermal capacity in operation (the year's monthly average, EIA)",
 })
+# chain 975 (session 31012, the crude oil export niche): US exports of crude oil a month, and where they went. The table of
+# destinations holds nine products and about 200 places; the crude oil sent to these seven countries alone is offered (EIA's
+# destination codes; EPC0 is crude oil). EIA lists no record for a month without a shipment (China since March 2025): the
+# series then has no value for that month, which is not written as a zero
+_CRUDE_TO = {"NNL": "the Netherlands", "NKS": "South Korea", "NJA": "Japan", "NIN": "India", "NUK": "the United Kingdom", "NCH": "China", "NCA": "Canada"}
+TITLE_WORDS[("eia_petroleum_snd_monthly", "eia_petroleum_snd:MCREXUS2", "exports_per_day")] = "US exports of crude oil, monthly (EIA)"
+for _c, _n in _CRUDE_TO.items():
+    TITLE_WORDS[("eia_petroleum_exports_by_destination", f"eia_petroleum_exports:NUS-{_c}:EPC0", "exports_per_day")] = f"US crude oil exported to {_n}, monthly (EIA)"
+# chain 975 (session 31014, the wood pellet niche): the customs record of wood pellets leaving the US, in all and to the three
+# buyers named here (the Census Bureau's country codes). It is not EIA's count of what US manufacturers sold for export, and is
+# in tonnes where EIA's is in short tons: the titles say whose each is. A month in which a file lists no record for a country
+# has no value, and is not written as a zero
+_PELLETS_TO = {"4120": "the United Kingdom", "4210": "the Netherlands", "5880": "Japan"}
+TITLE_WORDS[("census_wood_pellet_exports_monthly", "census_wood_pellets:all", "export_quantity")] = "wood pellets exported from the US in the month, customs record (US Census Bureau)"
+for _c, _n in _PELLETS_TO.items():
+    TITLE_WORDS[("census_wood_pellet_exports_monthly", f"census_wood_pellets:{_c}", "export_quantity")] = f"wood pellets exported from the US to {_n} in the month, customs record (US Census Bureau)"
 # chain 825 (both verdicts on nuclear try 2, 6 and 6 of 10: "none of the charts measures the niche ... such as the NRC's
 # approved uprates by year"): series computed from an events table of the warehouse, each from its rows as they stand.
 # The NRC's list of approved power uprates (nrc_license_actions, read 23 October 2026) holds every approval to date; the
@@ -514,11 +569,68 @@ DERIVED_OK = {
     "iso_queue_snapshot_summary": {"withdrawn_count": "requests withdrawn in the year", "withdrawn_mw": "MW withdrawn in the year",
                                    "completed_count": "requests that reached operation in the year", "completed_mw": "MW that reached operation in the year",
                                    "entered_count": "requests entering the queue in the year"},
+    # chain 975 (session 31002): what became of the requests, by the year they entered, from Berkeley Lab's file whole
+    # (docs/methods/queue_outcomes.md); the withdrawals by date are not offered (C32: two thirds of them are dated)
+    "queue_outcomes_annual": {"cohort_withdrawn_mw_pct": "share of the MW that entered the queue in the year and has since withdrawn",
+                              "cohort_operating_mw_pct": "share of the MW that entered the queue in the year and has since reached operation"},
+    # chain 975 (session 31021): why CAISO's solar output is curtailed (docs/methods/caiso_curtailment_causes_monthly.md)
+    "caiso_curtailment_causes_monthly": {"solar_local_share_pct": "local congestion's share of CAISO's curtailed solar output in the month"},
+    # chain 975 (session 31019): EPA's own weekly average of the prices of fuel credits (docs/methods/epa_rin_prices_weekly.md)
+    "epa_rin_prices_weekly": {"price_weekly_avg": "the average price of the credit in the week"},
+    # chain 975 (session 31022): new geothermal units by the year they started (docs/methods/geothermal_additions_annual.md)
+    "geothermal_additions_annual": {"added_mw": "capacity of the geothermal units that started in the year"},
+    # chain 975 (session 31020): what Brent costs above US crude (docs/methods/crude_price_gap_monthly.md)
+    "crude_price_gap_monthly": {"brent_over_wti": "what Brent crude cost above US crude (WTI) in the month"},
+    # chain 975 (session 31018): home solar by month, EIA's estimate for every utility (docs/methods/eia_small_scale_solar_monthly.md)
+    # chain 975 (session 31015): homes whose panels a company owns, the companies that file with EIA only (docs/methods/eia_net_metering_monthly.md)
+    "eia_net_metering_monthly": {"third_party_homes_added_steps_out": "homes with solar owned by a company that files as an owner with EIA, added in the month, net"},
+    "eia_small_scale_solar_monthly": {"residential_capacity_added": "home solar capacity added in the month, net", "residential_capacity": "home solar capacity in place at the end of the month"},
+    # chain 975 (sessions 31016, 31017): what the US LNG plants can make, from EIA's list of trains; the two parts of the wait to
+    # connect, Berkeley Lab's own yearly medians (docs/methods/us_lng_capacity_annual.md, interconnection_phases_annual.md)
+    "us_lng_capacity_annual": {"baseload_shipping": "liquefaction capacity of the US LNG plants that had begun shipping by the end of the year"},
+    "interconnection_phases_annual": {"request_to_agreement_median_months": "median months from interconnection request to signed agreement, by the year of the agreement",
+                                      "agreement_to_operation_median_months": "median months from signed agreement to operation, by the year operation began"},
+    # chain 975 (session 31005): homes with solar on net metering, equal to EIA's published total (docs/methods/home_solar_net_metering.md)
+    "home_solar_net_metering_annual": {"systems": "homes with solar panels on net metering at the end of the year",
+                                       "systems_added": "homes with solar panels on net metering added in the year, net"},
+    # chain 975 (session 31010): a source table, named here so that it is offered before the coverage file names it
+    # (docs/methods/eia_biofuels_supply.md)
+    "eia_biofuels_supply_monthly": {"biofuels_plant_net_production": "fuel made at US biofuels plants in the month", "imports": "US imports in the month"},
+    # chain 975 (session 31012): two source tables of more places than the catalog takes whole (warehouse_catalog's 40),
+    # offered for the crude oil exports named in ENTITY_ONLY and nothing else
+    "eia_petroleum_snd_monthly": {"exports_per_day": "US exports per day in the month"},
+    "eia_petroleum_exports_by_destination": {"exports_per_day": "US exports per day in the month"},
+    # chain 975 (session 31013): two of the table's series, named here so that it is offered before the coverage file names it
+    # (docs/methods/eia_uranium_supply.md). Russia's holds six years (2020 to 2025; SHORT_YEARLY)
+    "eia_uranium_supply_annual": {"us_production": "uranium concentrate produced in the United States in the year",
+                                  "enrichment_total": "all enrichment services bought by US reactor owners and operators in the year",
+                                  "enrichment_from_russia": "enrichment services from Russia bought by US reactor owners and operators in the year"},
+    # chain 975 (session 31014): the customs record of wood pellets, the tonnage alone, for the places named in ENTITY_ONLY
+    # (docs/methods/census_wood_pellet_exports.md)
+    "census_wood_pellet_exports_monthly": {"export_quantity": "wood pellets exported from the US in the month"},
+    # chain 975: 372 states and sectors, more than the catalog takes whole; the price US homes pay, which both home solar readers of try 4 missed
+    "eia_retail_electricity_prices": {"retail_price": "average price paid for electricity, by month"},
 }
+# chain 975 (session 31010): a unit's code in a table, and the words a report prints for it (the same figure)
+UNIT_WORDS = {"kbbl": "thousand barrels", "kbbl/d": "thousand barrels a day", "t": "tonnes"}
 # chain 905: tables whose coverage interval names snapshot rows beside yearly ones; only the yearly rows are offered
-YEARLY_ROWS_ONLY = {"iso_queue_snapshot_summary"}
+YEARLY_ROWS_ONLY = {"iso_queue_snapshot_summary", "us_lng_capacity_annual"}
+# Chain 975 (session 31002): a series by the year requests ENTERED a queue is settled only some years later: a request of 2023
+# has had two years to withdraw, one of 2010 fifteen, so the last years always seem to fall. The last entry year drawn is the
+# one the method note calls settled (docs/methods/queue_outcomes.md, "Recent years are not settled"), and such a series is
+# current by its publisher's edition, not by its last year (fit.currency)
+SETTLED_TO = {"queue_outcomes_annual": 2018}
+# Chain 975 (session 31005, the stage's own trial on home solar): Tracking the Sun's last year is a stub (California 83 systems
+# in 2024 after 280,412 in 2023), drawn as a collapse and, by its date, taken for current. Its last whole year is where it is
+# read to, and it is as old as that year says
+FULL_YEARS_ONLY.add("epa_rfs_fuel_annual")      # EPA's credit year in progress is part of a year
+LAST_WHOLE = {"lbnl_tracking_the_sun": 2023}
 # chain 905: a derived table offered for some of its entities only
-ENTITY_ONLY = {"ercot_storage_dam_awards_monthly": {"ercot:esr_fleet"}}
+ENTITY_ONLY = {"ercot_storage_dam_awards_monthly": {"ercot:esr_fleet"},
+               "eia_retail_electricity_prices": {"eia:retail_price:US:RES"},
+               "eia_petroleum_snd_monthly": {"eia_petroleum_snd:MCREXUS2"},      # chain 975 (session 31012): crude oil alone
+               "eia_petroleum_exports_by_destination": {f"eia_petroleum_exports:NUS-{c}:EPC0" for c in _CRUDE_TO},
+               "census_wood_pellet_exports_monthly": {f"census_wood_pellets:{c}" for c in ("all", *_PELLETS_TO)}}
 FULL_YEARS_ONLY.add("iso_queue_snapshot_summary")      # the queues' snapshots of October 2026 hold part of 2026
 # chain 905 (storage try 1, run 402deb: "USD 50 per MW in September 2026, down 90%", a month of which the table held two
 # days): a table whose monthly sums count the days it held is drawn for whole months only, by its own day counts
@@ -620,10 +732,31 @@ def one_chart_a_measure(picks, by_id, log=None, per_table=2):
     return out
 
 
+_STORED = None
+
+
+def stored_titles(folder=None):
+    """Chain 975: the titles of the series a new niche's frame named, each read by a second reader against what the series
+    counts (lists/store/niches/, new_niche.py): {id: title}. Read once."""
+    global _STORED
+    if _STORED is None or folder:
+        got, base = {}, folder or os.path.join(os.path.dirname(os.path.abspath(__file__)), "lists", "store", "niches")
+        for name in sorted(os.listdir(base)) if os.path.isdir(base) else ():
+            if name.endswith(".json"):
+                with open(os.path.join(base, name), encoding="utf-8") as f:
+                    got.update({x["id"]: x["title"] for x in json.load(f).get("own") or [] if x.get("title")})
+        if folder:
+            return got
+        _STORED = got
+    return _STORED
+
+
 def title_of(table, entity, variable):
     """A series' title as a chart shows it: what it measures, then where, without the warehouse's codes."""
     if (table, entity, variable) in TITLE_WORDS:      # chain 905: the words written for one series stand first
         return TITLE_WORDS[(table, entity, variable)]
+    if f"erw:{table}|{entity}|{variable}" in stored_titles():
+        return stored_titles()[f"erw:{table}|{entity}|{variable}"]
     words = (DERIVED_OK.get(table) or {}).get(variable) if isinstance(DERIVED_OK.get(table), dict) else None
     own = TITLE_WORDS.get((table, entity, variable)) or TITLE_WORDS.get((table, variable)) or next((e["title"] for e in EVENT_SERIES if (e["table"], e["entity"], e["variable"]) == (table, entity, variable)), None)
     if not words and own:
@@ -655,6 +788,13 @@ def part_months(df, table, entity):
             if held_.get(str(t)[:10]) is None or full_.get(str(t)[:10]) is None or held_[str(t)[:10]] < full_[str(t)[:10]]}
 
 
+def _freq_of(path):
+    """The one interval a table's freq column holds, "" for a mixed or a missing one."""
+    df, _ = _read(path)
+    got = set(df["freq"]) if "freq" in df.columns else set()
+    return got.pop() if len(got) == 1 else ""
+
+
 def warehouse_catalog(table_dir, log=None):
     """[entry] for each entity and variable of the warehouse's public series tables of a monthly, weekly or annual
     interval held on this machine. An entry's id is erw:<table>|<entity>|<variable>."""
@@ -670,9 +810,19 @@ def warehouse_catalog(table_dir, log=None):
     # its yearly rows alone (YEARLY_ROWS_ONLY)
     keep = cov[(cov["license"] == "public") & (cov["interval"].isin(["P1M", "P1Y", "P1W"]) | cov["table"].isin(list(YEARLY_ROWS_ONLY)))
                & (((cov["derived"] == "no") & (pd.to_numeric(cov["n_nodes"], errors="coerce").fillna(999) <= 40)) | cov["table"].isin(list(DERIVED_OK)))]
+    # chain 975: a corrected or a new table kept while it waits to land (THESIS_TABLE_OVER, as in pull) is read in place of the
+    # warehouse's own; one the coverage file does not name yet is offered only when it is named in DERIVED_OK, here in code
+    over = os.environ.get("THESIS_TABLE_OVER", "")
+    waiting = [t for t in DERIVED_OK if over and t not in set(cov["table"]) and os.path.exists(os.path.join(over, t + ".csv"))]
+    if waiting:
+        keep = pd.concat([keep, pd.DataFrame([{"table": t, "interval": _freq_of(os.path.join(over, t + ".csv")), "license": "public"} for t in waiting])], ignore_index=True)
+        if log:
+            log(f"    warehouse catalog: {', '.join(waiting)} read from {over} (THESIS_TABLE_OVER): not in the coverage file yet")
     out = []
     for _, c in keep.iterrows():
         path = os.path.join(table_dir, c["table"] + ".csv")
+        if over and os.path.exists(os.path.join(over, c["table"] + ".csv")):
+            path = os.path.join(over, c["table"] + ".csv")
         if not os.path.exists(path):
             continue
         try:
@@ -685,15 +835,19 @@ def warehouse_catalog(table_dir, log=None):
             continue
         if c["table"] in YEARLY_ROWS_ONLY and "freq" in df.columns:
             df = df[df["freq"] == "P1Y"]
+        if c["table"] in LAST_WHOLE:
+            df = df[df["ts_utc"].str[:4].astype(int) <= LAST_WHOLE[c["table"]]]
+        if c["table"] in SETTLED_TO:
+            df = df[df["ts_utc"].str[:4].astype(int) <= SETTLED_TO[c["table"]]]
         if c["table"] in WHOLE_MONTHS_ONLY:      # chain 905: a month held in part is no value of the catalog's span
             part_ = {(e, t) for e in df["entity"].unique() for t in part_months(df, c["table"], e)}
             df = df[[(e, t[:10]) not in part_ for e, t in zip(df["entity"], df["ts_utc"])]]
         unit = "unit" in df.columns
         g = df.groupby(["entity", "variable"] + (["unit"] if unit else []))
         for key, part in g:
-            if len(part) < MIN_POINTS:
-                continue
             ent, var = key[0], key[1]
+            if len(part) < least_points(c["table"], var):
+                continue
             allowed = DERIVED_OK.get(c["table"], None) if c["table"] in DERIVED_OK else None
             if isinstance(allowed, dict) and var not in allowed:
                 continue
@@ -756,7 +910,7 @@ def file_catalog(path=CATALOG_FILE):
 
 # The tables of US publishers, by the first word of the table's name (the coverage file holds no country). A table not
 # named here is offered after them when the run's geography is the United States or not given.
-US_PREFIXES = {"eia", "eia930", "eia861", "eia860", "eia860m", "eia923", "eia411", "eia861m", "ercot", "caiso", "nyiso", "isone", "spp", "pjm",
+US_PREFIXES = {"home", "eia", "eia930", "eia861", "eia860", "eia860m", "eia923", "eia411", "eia861m", "ercot", "caiso", "nyiso", "isone", "spp", "pjm",
                "miso", "ferc", "ferc714", "epa", "egrid", "lbnl", "nrc", "census", "ornl", "doe", "usgs", "usbr", "onrr", "boem", "bsee", "afdc",
                "frb", "wapa", "bpa", "cftc", "msha", "blm", "carb", "cec", "noaa", "nrel", "nlr", "usace", "usaspending", "uswtdb", "uspvdb",
                "usdm", "treasury", "fhwa", "fema", "irs", "hifld", "rggi", "rrc", "texas", "nhc", "ntd", "wfigs", "nrcs", "dbedt"}
@@ -903,6 +1057,15 @@ def still_reported(entry, pts, head, log=None):
     return pts
 
 
+def table_now(table):
+    """A whole table as a run reads it: the copy that waits to land (THESIS_TABLE_OVER), else the warehouse's own."""
+    over = os.environ.get("THESIS_TABLE_OVER", "")
+    for folder in ([over] if over else []) + [os.path.join(ROOT, "warehouse", "output"), os.path.join(ROOT, "runs", "thesis_tables")]:
+        if os.path.exists(os.path.join(folder, table + ".csv")):
+            return _read(os.path.join(folder, table + ".csv"))[0]
+    raise FileNotFoundError(f"{table}: no copy at hand")
+
+
 def pull(entry, count, table_dir=None, log=None, raw_dir=None):
     """{id, source, title, unit, freq, url, retrieved, points: [[period, value]], cut, note}. Raises on a failure."""
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
@@ -928,6 +1091,13 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
         part = df[(df["entity"] == entry["entity"]) & (df["variable"] == entry["variable"])]
         if entry["table"] in YEARLY_ROWS_ONLY and "freq" in part.columns:      # chain 905: the yearly rows alone
             part = part[part["freq"] == "P1Y"]
+        if entry["table"] in LAST_WHOLE:
+            part = part[part["ts_utc"].str[:4].astype(int) <= LAST_WHOLE[entry["table"]]]
+        if entry["table"] in SETTLED_TO:
+            late = sorted({t[:4] for t in part["ts_utc"] if int(t[:4]) > SETTLED_TO[entry["table"]]})
+            if log and late:
+                log(f"    {entry['id']}: {', '.join(late)} not drawn: requests that entered so late are not settled")
+            part = part[part["ts_utc"].str[:4].astype(int) <= SETTLED_TO[entry["table"]]]
         if entry["table"] in WHOLE_MONTHS_ONLY:      # chain 905: months the table held in part are not drawn
             part_ = part_months(df, entry["table"], entry["entity"])
             if log and set(part["ts_utc"].str[:10]) & part_:
@@ -940,6 +1110,9 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
         if entry.get("unit") and "unit" in df.columns:
             if entry["unit"] == "percent" and not (part["unit"] == "percent").any():      # a saved run's series, shown in percent from the table's ratio
                 entry = dict(entry, unit="ratio")
+            code = next((c for c, w in UNIT_WORDS.items() if w == entry["unit"]), None)      # a saved run's series, its unit in words
+            if code and not (part["unit"] == entry["unit"]).any():
+                entry = dict(entry, unit=code)
             part = part[part["unit"] == entry["unit"]]
         pts = sorted((r["ts_utc"][:10], _num(r["value"])) for _, r in part.iterrows())
         if entry["table"] in FULL_YEARS_ONLY and pts and pts[-1][0][:4] == now[:4]:
@@ -1034,6 +1207,9 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
         raise RuntimeError(f"{len(pts)} values: too few to draw")
     keep = MAX_YEARS if entry.get("freq") in ("annual", "P1Y") else MAX_POINTS
     cut = len(pts) > keep
+    # chain 975 (both crude readers: April 2026's 6,438, the highest week since the count began in 1991, told as "the highest
+    # of any week from May 2022", where the drawn span opens): what the whole of a cut series holds
+    record = {"from": str(pts[0][0]), "high": max(pts, key=lambda p: p[1]), "low": min(pts, key=lambda p: p[1])} if cut else None
     pts = pts[-keep:]
     if counts is not None:      # session 12410 (T9): after the cut, so the first year drawn is never a thin one
         pts = thin_ends(pts, counts, log, entry["id"])
@@ -1041,8 +1217,9 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
             raise RuntimeError(f"{len(pts)} values counting {MIN_COUNT} or more: too few to draw")
     unit = entry.get("unit") or ""
     pts, unit, note = ratio_as_percent(pts, unit, note)
+    unit = UNIT_WORDS.get(unit, unit)
     return {"id": entry["id"], "source": src, "title": entry["title"], "unit": unit, "freq": entry["freq"], "url": redact(url),
-            "retrieved": retrieved, "points": pts, "cut": cut, "note": note}
+            "retrieved": retrieved, "points": pts, "cut": cut, "note": note, **({"record": record} if record and unit == UNIT_WORDS.get(entry.get("unit") or "", entry.get("unit") or "") else {})}
 
 
 def ratio_as_percent(pts, unit, note=""):
@@ -1113,6 +1290,17 @@ def year_to_date(vals, unit, plain=str, title=""):
 MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 
 
+def clean_unit(s):
+    return str(s.get("unit") or "").strip()
+
+
+def metric_ton(s):
+    """The latest value of a price per short ton, per metric ton; else None. Chain 975 (reader a of pellets try 4: USD 203.47 a
+    short ton set against contracts of USD 200 to 220 a metric ton, which turns the comparison round)."""
+    vals = [p[1] for p in s.get("points") or [] if p[1] is not None]
+    return vals[-1] / 0.90718474 if vals and clean_unit(s) == "USD/short_ton" else None
+
+
 def describe(s, for_writer=False):
     """The series' numbers as text, for the literal-number check of the sentence written about it: every value with
     its period, then the first and the latest value and the change between them, as the sentence may state them."""
@@ -1135,6 +1323,9 @@ def describe(s, for_writer=False):
             left = f"; the latest is {abs(b[1] / a[1]) * 100:.2g}% of it, say \"less than 1% of\"" if round(c) <= -99 and abs(b[1] / a[1]) < 0.01 else ""
             extra.append(f"{words} {a[0]} to {b[0]}: {c:.0f}% ({c:.1f}%), a difference of {plain(round(b[1] - a[1], 6))}{left}")
     vals = [p for p in pts if p[1] is not None]
+    if s.get("record"):
+        rec = s["record"]
+        extra.append(f"the values above are the latest of a longer series, held from {rec['from'][:10]}; of all of it the highest is {plain(rec['high'][1])} ({str(rec['high'][0])[:10]}) and the lowest {plain(rec['low'][1])} ({str(rec['low'][0])[:10]})")
     recent = annual = False
     if len(vals) >= 3:
         # within the year (monthly, weekly) the period before is a season away: only the year-earlier change is given
@@ -1156,6 +1347,13 @@ def describe(s, for_writer=False):
                 if then is not None and then[0] != first[0]:
                     change(then, last, words)
                     recent = True
+        elif dated:      # chain 975 (pellets try 4: a month of a series from 2016, and its doubling since told nowhere)
+            for n, words in ((5, "change over five years, the same month,"), (10, "change over ten years, the same month,")):
+                then = back(n)
+                if then is not None:
+                    change(then, last, words)
+        if metric_ton(s) is not None:
+            extra.append(f"the latest in metric tons: {metric_ton(s):.2f} ({metric_ton(s):.0f}) {clean_unit(s).replace('short_ton', 'metric ton')}")
         extra += year_to_date(vals, s.get("unit") or "", plain, s.get("title") or "") if not annual else []
         hi, lo = max(vals, key=lambda p: p[1]), min(vals, key=lambda p: p[1])
         extra.append(f"highest value {plain(hi[1])} in {hi[0]}; lowest value {plain(lo[1])} in {lo[0]}")

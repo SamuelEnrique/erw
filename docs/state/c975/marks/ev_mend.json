@@ -1,0 +1,50 @@
+{
+ "by": "second reader, ev mend",
+ "day": "2026-12-21",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.round": {
+   "mark": "wrong",
+   "why": "The amounts, the date and the debt are on the form, but it does not say warrants: the box ticked is 'Option, Warrant or Other Right to Acquire Another Security', which may be any of the three."
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.owner": {
+   "mark": "right",
+   "why": "The page is from 2024; bp's results for the third quarter of 2026 still list bp pulse among the bp group's trade marks. bp has agreed to sell the Austrian business; no sale of the US one was seen."
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": "Right as of 5 November 2026; the company's 8-K on its December 2026 reverse split names it Blink Energy Co."
+  },
+  "c6.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.status": {
+   "mark": "not found",
+   "why": "The page lists only 'Gravity, Website, Investors Erik Nordlander' under active and past investments; it does not say the company is private, nor in its text which Gravity it is."
+  },
+  "c8.owner": {
+   "mark": "not found",
+   "why": "The page's text gives only the name Gravity, with no business and no web address, so the link to gravitytechnologies.com could not be checked, and Gravity's own home page names no investor."
+  }
+ }
+}

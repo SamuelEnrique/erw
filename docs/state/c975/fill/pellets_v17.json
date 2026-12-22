@@ -1,0 +1,39 @@
+{
+ "key": "pellets",
+ "niche": "US wood pellet production for export",
+ "geography": "United States",
+ "by": "mender, status, owner and round",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Fram Renewable Fuels, LLC",
+   "not_found": {
+    "role": "the store's cell stands",
+    "status": "framfuels.com, Albioma's release of July 2026, the Sustainable Biomass Program's audits, a Georgia air permit and Enviva's SEC filings name no owner, holder or round of Fram; the SEC's bulk list of filers of 26 November 2026 has no filer of that name",
+    "owner": "framfuels.com, Albioma's release of July 2026, the Sustainable Biomass Program's audits, a Georgia air permit and Enviva's SEC filings name no owner, holder or round of Fram; the SEC's bulk list of filers of 26 November 2026 has no filer of that name",
+    "round": "framfuels.com, Albioma's release of July 2026, the Sustainable Biomass Program's audits, a Georgia air permit and Enviva's SEC filings name no owner, holder or round of Fram; the SEC's bulk list of filers of 26 November 2026 has no filer of that name"
+   }
+  },
+  {
+   "name": "Highland Pellets, LLC",
+   "status": {
+    "value": "Private",
+    "url": "https://oic.com/investments/highland-pellets",
+    "said": "Highland Pellets is a company OIC has funded. Focus subsector: Renewable Fuels. Investment date: 2020. The investment is current. ... Highland Pellets, LLC",
+    "publisher": "OIC (an investor in Highland Pellets)"
+   },
+   "not_found": {
+    "role": "the store's cell stands",
+    "owner": "the store's cell stands",
+    "round": "the store's cell stands"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [],
+ "not_found": [
+  "Fram Renewable Fuels, status, owner and round: framfuels.com, Albioma's release of July 2026, the Sustainable Biomass Program's audits, a Georgia air permit and Enviva's SEC filings name no owner, holder or round of Fram; the SEC's bulk list of filers of 26 November 2026 has no filer of that name."
+ ],
+ "press_only": [],
+ "permission": []
+}

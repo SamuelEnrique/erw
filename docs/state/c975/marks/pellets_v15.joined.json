@@ -1,0 +1,130 @@
+{
+ "by": "second reader, pellets_v15",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": "Sum done again: 5,812,544 less 161,562 non-woody is 5,650,982; less 3.1 million shipped by Drax's group is 2,550,982, and still above 2.5 million if 3.1 is 3.15 unrounded."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": "Sum done again: 5,650,982 less 2.3 million is about 3.35 million; less about 1 million contracted from outside is about 2.35 million. The 5.65 million is in the 2025 annual report, not in this deck."
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "wrong",
+   "why": "Not the state today: Arkansas granted the request in final permit 2341-AOP-R8, served 29 October 2026 (https://www.adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2341-AOP-R8.pdf): 'The permittee shall not exceed a production limit of 900,000 metric tons of pellets at the facility per consecutive 12-month period.' The cell cites the earlier draft and says only that Highland asked."
+  },
+  "e12": {
+   "mark": "right",
+   "why": "The cited page gives the terms; the day, 6 December 2024, is in the Schedule 13D cited for e12.state, not on this page."
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

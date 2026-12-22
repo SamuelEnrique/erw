@@ -157,7 +157,9 @@ def niche_words(report):
 def linked(action, own, firms):
     """Whether a Policy line names the niche: a word of the niche in its title or its why (a longer word may hold it:
     connect in interconnection), or a company of the table."""
-    text = f"{action.get('title', '')} {action.get('why', '')} {action.get('read', '')}"
+    if action.get("checked"):      # chain 975: an act of the niche's checked store is the niche's
+        return True
+    text = f"{action.get('title', '')} {action.get('why', '')} {action.get('read', '')} {action.get('event', '')}"
     got = set(words(text))
     if got & own or any(len(o) >= 5 and o in g for o in own for g in got):
         return True
@@ -199,6 +201,10 @@ def one_act(action, event, url_of):
     if (action.get("date") or "")[:7] != (event.get("date") or "")[:7]:
         return False
     text = (event.get("text") or {}).get("text", "")
+    # chain 975 (time to connect try 5: Section 2102 taken out for a line on Section 2106 of the same bill, on the same page)
+    own_, its_ = (set(re.findall(r"\bSections? (\d+[A-Za-z]?)", t_)) for t_ in (action.get("title", ""), text))
+    if own_ and its_ and not own_ & its_:
+        return False
     if action.get("url") and any(url_of.get(i) == action["url"] for i in (event.get("text") or {}).get("sources") or []):
         return True
     if designators(action.get("title", "")) & designators(text):
@@ -261,6 +267,15 @@ def take_out(report, url_of=None, log=None):
         if told is not None:
             said = (told.get("text") or {}).get("text", "")
             if not (a.get("why") or "").strip():
+                # chain 975 (queue try 4: ERCOT's list of the loads that qualify, 180,072 MW, left out for another line of the same day
+                # and page that gives none of its figures): a line whose own words the other does not hold stays
+                figs = lambda x: set(re.findall(r"\d[\d,.]*\d|\d", re.sub(r"\b20\d\d\b", " ", x)))      # noqa: E731
+                # (renewable gas try 6: EPA's finding that use in vehicles holds the supply back, left out for another line on the same rule)
+                share_ = covered(a.get("title", ""), said)
+                if share_ < 0.4 or share_ < 0.6 and len(figs(a.get("title", "")) - figs(said)) >= 2:
+                    kept_actions.append(a)
+                    seen.append(a)
+                    continue
                 out(RULES[3], "Policy", _line(a), f"the last twelve months tell this act on {told.get('date')}, and the line adds no word of its own")
                 continue
             if covered(a["why"], said) >= 0.6:

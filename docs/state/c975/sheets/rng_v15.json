@@ -1,0 +1,295 @@
+{
+ "key": "rng",
+ "niche": "Renewable natural gas for transport (D3 RINs)",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Vision RNG: what it does in the niche: Builds, owns and runs plants that turn landfill gas into pipeline-grade RNG. It launched one in Kentucky with Waste Connections and Delta Gas and sold the tax credit of that project, Laurel Ridge, for USD 28.8 million; opened one at the Eagle Ridge landfill in Missouri; took USD 207 million from HASI to build two in Ohio; and has a 25-year gas agreement in South Carolina. (as of 2026-12-22)",
+   "url": "https://visionrng.com/news/",
+   "said": "Vision RNG develops, designs, builds, owns and operates Landfill Gas (LFG) infrastructure to capture and process LFG into pipeline-grade RNG. ... Vision RNG Closes $28.8 Million Sale of Investment Tax Credit Associated With Laurel Ridge RNG Project ... Vision RNG Announces 25 Year Gas Agreement with Greenwood County South Carolina Landfill ... Vision RNG, Waste Connections, and Delta Gas Launch Landmark Renewable Natural Gas Facility in Kentucky ... Vision RNG secures $207 million in financing from HASI to construct two LFG-to-RNG projects in Ohio ... Vision RNG Celebrates Grand Opening and Ribbon Cutting of Landfill Gas to Renewable Natural Gas Plant at the Meridian Waste Eagle Ridge Landfill in Bowling Green, Missouri ... Vision RNG and Waste Connections Sign Agreement for LFG to RNG Project at the Laurel Ridge Landfill"
+  },
+  {
+   "id": "c1.round",
+   "claim": "Vision RNG: its latest funding round is Laurel Ridge, the landfill RNG plant in Kentucky that it had created, passed to a buyer: one plant, not a stake in the company, not disclosed, 2026-12-07, from Peaks Renewables, a subsidiary of Summit Utilities, as the buyer",
+   "url": "https://peaksrenewables.com/news/2026/12/07/peaks-renewables-acquires-laurel-ridge-renewable-natural-gas-facility",
+   "said": "LILY, Ky. (Dec. 7, 2026) ... Peaks Renewables, a subsidiary of Summit Utilities, Inc., announced the acquisition of the Laurel Ridge renewable natural gas (RNG) facility in Lily, Laurel County, Kentucky. The facility captures biogas from the Laurel Ridge Landfill ... We're proud to build on the strong foundation Vision RNG created"
+  },
+  {
+   "id": "c2.round",
+   "claim": "BerQ RNG: its latest funding round is Credit facility, a term loan and a revolving line, for its Owensboro landfill RNG project in Kentucky, which it announced as sold on 5 September 2025. The round before it was USD 110 million of Michigan revenue bonds in January 2025, for four dairy manure projects, USD 36 million, 2025-07-14, from Comerica Bank",
+   "url": "https://www.berqrng.com/news",
+   "said": "September 5, 2025 ... announced it has completed the sale of two landfill-gas-to-RNG projects. ... The first project located at the West Daviess County Landfill in Owensboro, Kentucky ... July 14, 2025 BerQ RNG is proud to announce that its subsidiary, Owensboro RNG, LLC, has closed a $36 million credit facility with Comerica Bank ... The credit facility includes a term loan and revolving line of credit ... January 27, 2025 BerQ RNG, a leading developer of renewable natural gas (RNG) projects, today announced the successful closing of $110 million in Solid Waste Facilities Limited Obligation Revenue Bonds issued by the Michigan Strategic Fund. The proceeds will be used to fund the construction of four dairy manure-to-RNG projects across Michigan."
+  },
+  {
+   "id": "c3.round",
+   "claim": "Neogenyx Fuels: its latest funding round is Purchase of a 30% equity interest at the forming of the joint venture with Ameresco, USD 400.0 million committed: USD 233.8 million was paid to Ameresco at closing, and the other USD 166.2 million goes into the venture over time, USD 66.0 million of it on 25 August 2026, 2026-05-12, from HASI (HA Sustainable Infrastructure Capital)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm",
+   "said": "At closing on May 12, 2026, we contributed our existing biogas operations and related assets and liabilities in exchange for a 70% equity interest, while HASI acquired a 30% interest through a $400.0 million cash commitment. Of this amount, (i) $233.8 million was paid to Ameresco at closing ... and (ii) a portion of the remaining $166.2 million was contributed to the joint venture at closing and the remainder thereof will be contributed over a period of time to fund the joint venture. ... On August 25, 2026, HASI contributed additional capital in the amount of $66.0 million"
+  },
+  {
+   "id": "c4.owner",
+   "claim": "Waga Energy: is owned by EQT, the investment firm, which holds a majority stake. Waga Energy Management Services, the largest holder on Waga's list of 13 November 2026, had about eighty-six percent of the shares; nearly all the rest float in Paris",
+   "url": "https://waga-energy.com/investors/",
+   "said": "As of November 13, 2026, the Company's share capital and voting rights were distributed as follows ... Waga Energy Management Services ... Floating ... Self-detained ... For information on EQT's majority stake in Waga Energy"
+  },
+  {
+   "id": "c5.role",
+   "claim": "Sagepoint Energy: what it does in the niche: Develops and runs plants that make RNG from waste, and burns its own gas in its own trucks: its carrier, Sagepoint Logistics, has 120 heavy trucks since September 2026, when it added 60 with the Cummins X15N engine, and all of them run on RNG from Sagepoint's plants. (as of 2026-09-22)",
+   "url": "https://www.sagepointenergy.com/post/sagepoint-logistics-doubles-its-fleet-with-60-rng-powered-trucks-to-meet-growing-demand",
+   "said": "September 22, 2026 ... Sagepoint Logistics ... today announced the addition of 60 heavy-duty Renewable Natural Gas (RNG) trucks powered by the Cummins X15N ... engine, doubling its low-carbon fleet to 120 vehicles. ... Every truck in the growing fleet is powered entirely by RNG sourced directly from Sagepoint Energy's production facilities. ... Sagepoint Energy is a resource efficiency platform specializing in the development and operation of waste-to-energy solutions."
+  },
+  {
+   "id": "c6.role",
+   "claim": "Divert: what it does in the niche: Makes pipeline-quality RNG from unsold food. Not all of it goes to US vehicles: in December 2026 it announced its first sale abroad, about 25,000 cubic meters shipped as liquefied gas to Tokyo Gas in Japan through Mitsubishi Corporation. (as of 2026-12-15)",
+   "url": "https://divertinc.com/divert-produced-renewable-natural-gas-reaches-japan-through-mitsubishi-corporation-partnership/",
+   "said": "Dec. 15, 2026 ... today announced the completion of its first international renewable natural gas (RNG) transaction, under which RNG produced from U.S. food waste was supplied to Tokyo Gas Co., Ltd., one of Japan's largest energy utilities, through Divert's strategic partner Mitsubishi Corporation ... Tokyo Gas received approximately 25,000 cubic meters (gas equivalent) of RNG ... It was shipped through Mitsubishi Corporation Group's existing North American liquefied natural gas (LNG) supply chain ... Divert processes unsold food that can no longer be donated, converting it into pipeline-quality RNG through anaerobic digestion."
+  },
+  {
+   "id": "c6.round",
+   "claim": "Divert: its latest funding round is Series C, at a valuation of over USD 1 billion; the lead investor also received preferred rights to buy its RNG, part of it meant for Japan, not disclosed, 2026-04-14, from led by Mitsubishi Corporation",
+   "url": "https://divertinc.com/divert-secures-strategic-partnership-with-mitsubishi-to-scale-circular-infrastructure-across-north-america/",
+   "said": "April 14, 2026 ... today announced a strategic partnership with Mitsubishi Corporation (MC) serving as the lead investor in Divert's Series C financing. ... elevating the company to a valuation of over $1 billion. ... MC has made an equity investment in Divert and in connection with that investment, has been granted preferred offtake rights for renewable natural gas. Together, Divert and MC are also establishing a new pathway to bring the benefits of renewable natural gas into Japan and other global markets"
+  },
+  {
+   "id": "c7.role",
+   "claim": "Constellation: what it does in the niche: Power producer and energy supplier that agreed in May 2026 to buy a minority interest in five RNG plants of Pine Creek RNG and will market their gas. It speaks of customers who want to cut the emissions of the gas they use, not of vehicles. The two may develop about 3.0 million MMBtu (million British thermal units) a year more. (as of 2026-05-14)",
+   "url": "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html",
+   "said": "(May 14, 2026) ... Constellation's purchase of a minority equity interest in five operating Pine Creek RNG production facilities. ... the agreement creates the framework for Constellation and Pine Creek to develop approximately 3.0 million MMBtus annually of additional RNG production. ... expanding sustainable natural gas solutions that help customers decarbonize without compromising reliability ... our ability to market the RNG production and environmental attributes will help Constellation more easily match supply to demand for gas decarbonization products that benefit our customers."
+  },
+  {
+   "id": "c8.role",
+   "claim": "Hexagon Agility: what it does in the niche: Makes the fuel tanks and fuel systems that natural gas trucks carry. In September 2025 it took orders of USD 4.2 million, from more than 10 large fleets in the United States and Canada, for trucks with the Cummins X15N engine. (as of 2025-09-02)",
+   "url": "https://hexagonagility.com/news/hexagon-agility-receives-new-wave-of-orders-for-natural-gas-fuel-systems-for-north-american-heavy-duty-trucks",
+   "said": "2 September 2025: Hexagon Agility, a subsidiary of Hexagon Composites ASA (OSE: HEX.OL) and the world's leading provider of natural gas (CNG/RNG) fuel systems, has received a new wave of orders totaling USD 4.2 million ... These orders are for fuel systems installations in trucks powered by Cummins' X15N natural gas engine ... This latest batch of orders have come from over 10 leading Class 8 fleets in the United States and Canada ... lightweight Type 4 composite natural gas cylinders, and (renewable) natural gas fuel systems"
+  },
+  {
+   "id": "c8.status",
+   "claim": "Hexagon Agility: is Subsidiary, today",
+   "url": "https://hexagonagility.com/news/hexagon-agility-receives-new-wave-of-orders-for-natural-gas-fuel-systems-for-north-american-heavy-duty-trucks",
+   "said": "Hexagon Agility, a subsidiary of Hexagon Composites ASA (OSE: HEX.OL)"
+  },
+  {
+   "id": "c8.owner",
+   "claim": "Hexagon Agility: is owned by Hexagon Composites, a listed company (OSE: HEX.OL)",
+   "url": "https://hexagonagility.com/news/hexagon-agility-receives-new-wave-of-orders-for-natural-gas-fuel-systems-for-north-american-heavy-duty-trucks",
+   "said": "Hexagon Agility, a subsidiary of Hexagon Composites ASA (OSE: HEX.OL)"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-04-14: Sagepoint Energy, which makes RNG, and its trucking arm Sagepoint Logistics announced the purchase of 60 heavy Freightliner trucks with Cummins' X15N, the first 15-liter natural gas engine built for heavy-duty and long-haul work, to carry freight on their own gas.",
+   "url": "https://www.sagepointenergy.com/post/fueling-the-future-sagepoint-acquires-60-cummins-powered-rng-trucks-to-deliver-fully-integrated-su",
+   "said": "April 14,2026 ... Sagepoint Energy and its subsidiary, Sagepoint Logistics, today announced the acquisition of 60 heavy-duty Renewable Natural Gas (RNG) Freightliner trucks powered by the Cummins X15N ... engine ... The Cummins X15N is the industry's first 15-liter natural gas engine purpose-built for heavy-duty and long-haul applications."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Sagepoint Energy, which makes RNG, and its trucking arm Sagepoint Logistics announced the purchase of 60 heavy Freightliner trucks with Cummins' X15N, the first 15-liter natural gas engine built for heavy-duty and long-haul work, to carry freight on their own gas.\" was followed on 2026-09-22: Sagepoint Logistics added 60 more trucks with the same engine, which doubled its fleet to 120, and said every truck in the fleet runs on RNG from Sagepoint's own plants.",
+   "url": "https://www.sagepointenergy.com/post/sagepoint-logistics-doubles-its-fleet-with-60-rng-powered-trucks-to-meet-growing-demand",
+   "said": "September 22, 2026 ... addition of 60 heavy-duty Renewable Natural Gas (RNG) trucks powered by the Cummins X15N ... engine, doubling its low-carbon fleet to 120 vehicles. ... Every truck in the growing fleet is powered entirely by RNG sourced directly from Sagepoint Energy's production facilities."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-12-07: Penske Truck Leasing is adding heavy trucks with Cummins' 15-liter X15N natural gas engine to the fleet it leases to carriers, and Clean Energy Fuels will supply its customers with RNG at more than 100 stations. Penske has four such trucks, on trial with large carriers and shippers. The number it will buy was not given.",
+   "url": "https://cleanenergyfuels.com/press-room/clean-energy-to-provide-nationwide-rng-fueling-for-penske-truck-leasings-new-x15n-fleet-offering",
+   "said": "December 7, 2026 ... it will supply low-carbon RNG and nationwide fueling access for Penske Truck Leasing customers as the company adds Class 8 trucks equipped with the Cummins X15N 15-liter natural gas engine to its full-service leasing portfolio ... access across Clean Energy's network of more than 100 tractor-trailer-friendly fueling stations nationwide ... Penske has added four demo trucks equipped with the X15N to its nationwide fleet, which are successfully being trialed by major carriers and shippers"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Penske Truck Leasing is adding heavy trucks with Cummins' 15-liter X15N natural gas engine to the fleet it leases to carriers, and Clean Energy Fuels will supply its customers with RNG at more than 100 stations. Penske has four such trucks, on trial with large carriers and shippers. The number it will buy was not given.\" is still open as of 2026-12-07: Four trucks are on trial, and no order for a larger number was announced.",
+   "url": "https://cleanenergyfuels.com/press-room/clean-energy-to-provide-nationwide-rng-fueling-for-penske-truck-leasings-new-x15n-fleet-offering",
+   "said": "December 7, 2026 ... Penske has added four demo trucks equipped with the X15N to its nationwide fleet, which are successfully being trialed"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-11-05: Clean Energy Fuels, which runs fuelling stations for trucks, buses and refuse trucks, sold 197.4 million gallon equivalents of RNG in the first nine months of 2026, against 173.2 million a year before, about fourteen percent more. With conventional natural gas it sold 251.6 million, against 219.5 million. In the third quarter RNG grew by 9.0%.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123341/clne-ex99d1.htm",
+   "said": "November 5, 2026 ... RNG gallons sold of 66.8 million gallons in Q3 2026, a 9.0% increase compared to Q3 2025. ... Three Months Ended Nine Months Ended Fuel volume, GGEs(1) sold (in millions), September 30, September 30, correlating to total volume-related product revenue 2025 2026 2025 2026 RNG 61.3 66.8 173.2 197.4 Conventional natural gas 15.3 18.3 46.3 54.2 Total fuel volume 76.6 85.1 219.5 251.6"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Clean Energy Fuels, which runs fuelling stations for trucks, buses and refuse trucks, sold 197.4 million gallon equivalents of RNG in the first nine months of 2026, against 173.2 million a year before, about fourteen percent more. With conventional natural gas it sold 251.6 million, against 219.5 million. In the third quarter RNG grew by 9.0%.\" is still open as of 2026-11-05: Clean Energy's quarterly report of the same day said that heavy trucks and other vehicles are turning to natural gas more slowly than it had expected.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+   "said": "to date, adoption and deployment of natural gas vehicles, both in general and in certain of our key customer markets, including heavy-duty trucking, have been slower than we anticipated."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-11-06: Hexagon Composites, whose unit Hexagon Agility makes the fuel systems of natural gas trucks, said the revenue of that segment rose by 41% in the third quarter of 2026 to NOK 526 million, mainly on heavy trucks for Mexico and more demand in the US. It expects truck volumes to improve into 2027 and to stay moderate, as buyers take diesel trucks ahead of EPA's 2027 rules on nitrogen oxides.",
+   "url": "https://cdn.craft.cloud/019eca08-c95c-72b6-9736-9e4591d230e4/assets/HEX-Q3-2026-Report.pdf",
+   "said": "the Fuel Systems segment recorded revenues of NOK 526 (372) million ... increase of 41% compared to the same period last year ... deliveries to Mexico and a general uptick in demand in ... the US. ... Truck volumes are expected to improve moving into 2027 ... although remaining at moderate levels due to expected continued diesel pre -buy activity alongside the implementation of the EPA 2027 NOx regulations"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Hexagon Composites, whose unit Hexagon Agility makes the fuel systems of natural gas trucks, said the revenue of that segment rose by 41% in the third quarter of 2026 to NOK 526 million, mainly on heavy trucks for Mexico and more demand in the US. It expects truck volumes to improve into 2027 and to stay moderate, as buyers take diesel trucks ahead of EPA's 2027 rules on nitrogen oxides.\" is done, and nothing later changed it: It is the latest quarter Hexagon has reported.",
+   "url": "https://hexagongroup.com/news/hexagon-composites-asa-third-quarter-2026",
+   "said": "6 November 2026: Hexagon Composites (OSE: HEX.OL), world leader in composite cylinder technology and related systems for storage and transportation of gaseous energy, reported revenues of NOK 929 million for third quarter 2026"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-02-24: Clean Energy Fuels said that in 2025 its customers contracted no trucks under its California Fleet Fund, which pays a fleet up to USD 50,000 for each truck with Cummins' X15N natural gas engine. It expected 50 to be ordered in 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926019215/clne-20251231x10k.htm",
+   "said": "Fleets can receive up to $50,000 for a Freightliner or Peterbilt truck equipped with an X15N engine. ... In 2025, customers did not contract any trucks under the California Fleet Fund, however we expect 50 trucks to be ordered under the California Fleet Fund in 2026. ... February 24, 2026"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Clean Energy Fuels said that in 2025 its customers contracted no trucks under its California Fleet Fund, which pays a fleet up to USD 50,000 for each truck with Cummins' X15N natural gas engine. It expected 50 to be ordered in 2026.\" is still open as of 2026-02-24: The 50 trucks were an expectation for the year, not orders.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926019215/clne-20251231x10k.htm",
+   "said": "we expect 50 trucks to be ordered under the California Fleet Fund in 2026"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-03: Almost all the natural gas that vehicles burn in California is already renewable, so RNG can grow there only as the use of gas in vehicles grows, and that rose by 5% in 2024 and 6% in 2023. EPA's table, which takes California and Oregon together, puts the use of 2024 at 374.4 million ethanol-equivalent gallons, 99% of it renewable, against 77% in 2019.",
+   "url": "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf",
+   "said": "meaning that the total market has been saturated with renewable CNG/LNG. Table 2.1.2.1-1: CNG/LNG Usage in California and Oregon (million ethanol-equivalent gallons) 2019 2020 2021 2022 2023 2024 Total CNG/LNG 305.0 278.0 302.6 335.4 355.8 374.4 Year-over-year growth 7% -9% 9% 11% 6% 5% California Renewable CNG/LNG 236.1 256.9 295.9 323.3 344.2 370.6 Blend Rate 77% 92% 98% 96% 97% 99% ... Despite this saturation, volumes of renewable CNG/LNG can continue to rise as the overall CNG/LNG market grows."
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Almost all the natural gas that vehicles burn in California is already renewable, so RNG can grow there only as the use of gas in vehicles grows, and that rose by 5% in 2024 and 6% in 2023. EPA's table, which takes California and Oregon together, puts the use of 2024 at 374.4 million ethanol-equivalent gallons, 99% of it renewable, against 77% in 2019.\" is done, and nothing later changed it: EPA published the figures in March 2026, in the analysis beside its final rule for 2026 and 2027; 2024 is the latest year in them.",
+   "url": "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf",
+   "said": "CNG/LNG Usage in California and Oregon (million ethanol-equivalent gallons) 2019 2020 2021 2022 2023 2024"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-11-30: Cellulosic (D3) RINs generated in January to October 2026, imports included, come to about twelve hundred and sixty-nine million, the sum of EPA's ten monthly counts. Less the seventy million or so of 2026 that EPA's file of retired RINs shows as used outside transport, that is about twelve hundred million, or eighty-eight percent of the year's requirement of thirteen hundred and sixty million. Two more months at October's 136,750,637 would bring it to about fourteen hundred and seventy-three million: arithmetic, not a forecast, and before any further RINs are retired.",
+   "url": "https://www.epa.gov/system/files/other-files/2026-12/rindata-nov2026.csv",
+   "said": "FUEL_CODE | RIN_YEAR | Production Month | RIN_QUANTITY | BATCH_VOLUME ... 3 | 2026 | 1 | 112099496 ... 3 | 2026 | 2 | 108619229 ... 3 | 2026 | 3 | 118442205 ... 3 | 2026 | 4 | 123938762 ... 3 | 2026 | 5 | 130805538 ... 3 | 2026 | 6 | 130714570 ... 3 | 2026 | 7 | 134055032 ... 3 | 2026 | 8 | 136116115 ... 3 | 2026 | 9 | 137128161 ... 3 | 2026 | 10 | 136750637 ... 3 | 2026 | 11 | 22107642"
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"Cellulosic (D3) RINs generated in January to October 2026, imports included, come to about twelve hundred and sixty-nine million, the sum of EPA's ten monthly counts. Less the seventy million or so of 2026 that EPA's file of retired RINs shows as used outside transport, that is about twelve hundred million, or eighty-eight percent of the year's requirement of thirteen hundred and sixty million. Two more months at October's 136,750,637 would bring it to about fourteen hundred and seventy-three million: arithmetic, not a forecast, and before any further RINs are retired.\" is still open as of 2026-11-30: The requirement for 2026 is 1.36 billion RINs, set by the final rule of 27 March 2026 together with a percentage standard, and the count of the year is not finished.",
+   "url": "https://www.epa.gov/renewable-fuel-standard/final-renewable-fuel-standards-2026-and-2027",
+   "said": "On March 27, 2026, EPA announces a final rule to establish required Renewable Fuel Standard volumes and percentage standards for 2026 and 2027 ... Cellulosic biofuel 1.21 1.36 1.43"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-11-30: Not every RIN generated counts toward the year's requirement. By the end of November 2026, 69,538,532 cellulosic (D3) RINs of 2026 had been retired because the fuel was used, or was meant to be used, for something other than transport, heating oil or jet fuel: more than five of every hundred in EPA's monthly counts for January to October. The same count was 80,767,594 for all of 2025 and 420,102 for 2024.",
+   "url": "https://www.epa.gov/system/files/other-files/2026-12/retiretransaction-nov2026.csv",
+   "said": "2024 | 3 | Cellulosic Biofuel | 90 | Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel | 420102 ... 2025 | 3 | Cellulosic Biofuel | 90 | Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel | 80767594 ... 2026 | 3 | Cellulosic Biofuel | 90 | Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel | 69538532"
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"Not every RIN generated counts toward the year's requirement. By the end of November 2026, 69,538,532 cellulosic (D3) RINs of 2026 had been retired because the fuel was used, or was meant to be used, for something other than transport, heating oil or jet fuel: more than five of every hundred in EPA's monthly counts for January to October. The same count was 80,767,594 for all of 2025 and 420,102 for 2024.\" is still open as of 2026-11-30: The count of 2026 holds what was reported by the end of November. EPA updates it each month, and earlier figures can change too.",
+   "url": "https://www.epa.gov/fuels-registration-reporting-and-compliance-help/public-data-renewable-fuel-standard",
+   "said": "The data in these reports may change due to reasons such as remedial actions or updated/resubmitted reports. Monthly updates to RFS program data will be posted publicly on the third Thursday of each month. EMTS data will include transactions such as RIN generation and RIN retirement reported through the last day of the previous month."
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-03: The cellulosic (D3) RINs needed to comply for 2025, 1.21 billion of them, carried a total cost of approximately USD 2.9 billion by EPA's estimate. EPA used USD 2.40, the average price of 2025 in the trades reported to its own system, which is neither an index nor one maker's price. EPA put the effect at about 1.5 cents a gallon of gasoline and diesel.",
+   "url": "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf",
+   "said": "according to EMTS RIN price data, the average cellulosic RIN price was $2.40 in 2025; thus, the total cost associated with the 1.21 billion cellulosic RINs required for compliance in 2025 was approximately $2.9 billion and the cellulosic biofuel requirement likely increased the price of gasoline and diesel sold in the U.S. in 2025 by approximately 1.5"
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"The cellulosic (D3) RINs needed to comply for 2025, 1.21 billion of them, carried a total cost of approximately USD 2.9 billion by EPA's estimate. EPA used USD 2.40, the average price of 2025 in the trades reported to its own system, which is neither an index nor one maker's price. EPA put the effect at about 1.5 cents a gallon of gasoline and diesel.\" is done, and nothing later changed it: EPA expected such transfers to grow through 2027, as the required volumes grow.",
+   "url": "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf",
+   "said": "These transfers are expected to increase through 2027 as a result of the higher cellulosic biofuel volumes we are finalizing in this rule."
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-11-16: The D3 RIN index price averaged USD 2.47 in the third quarter of 2026, against USD 2.19 a year before, and USD 2.47 over the first nine months, against USD 2.32. This is the market index that Montauk Renewables quotes beside its own sales, not what a maker was paid: Montauk's own RINs sold at an average of USD 2.58 in the quarter, against USD 2.29, and can differ from the index because Montauk sells ahead.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+   "said": "Realized prices for Environmental Attributes monetized in a year may not correspond directly to index prices due to the forward selling of commitments. ... Average pricing realized on RIN sales during the third quarter of 2026 was $2.58 as compared to $2.29 in the third quarter of 2025, an increase of 12.7%. Average D3 RIN index price for the third quarter of 2026 was $2.47 compared to $2.19 in the third quarter of 2025 ... The average D3 RIN index price for the first nine months of 2026 was $2.47 as compared to $2.32 for the first nine months of 2025"
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"The D3 RIN index price averaged USD 2.47 in the third quarter of 2026, against USD 2.19 a year before, and USD 2.47 over the first nine months, against USD 2.32. This is the market index that Montauk Renewables quotes beside its own sales, not what a maker was paid: Montauk's own RINs sold at an average of USD 2.58 in the quarter, against USD 2.29, and can differ from the index because Montauk sells ahead.\" is done, and nothing later changed it: It is the latest quarter Montauk has reported.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+   "said": "The average D3 RIN index price for the third quarter of 2026 was approximately $2.47."
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-11-16: Making RNG cost Montauk Renewables USD 15.98 of operating expenses per MMBtu (million British thermal units) in the third quarter of 2026, against USD 15.16 a year before. Natural gas itself averaged USD 2.95. One MMBtu used as vehicle fuel can also earn 11.6935 RINs; at the USD 2.58 Montauk was paid on average for each, those are worth about thirty dollars. Over nine months the cost was flat, at USD 16.19 against USD 16.18.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+   "said": "Average Realized RIN price $ 2.58 $ 2.29 $ 0.29 12.7 % ... Operating Expenses per MMBtu (actual) $ 15.98 $ 15.16 ... One MMBtu of RNG has the same energy content as 11.6935 gallons of ethanol, and thus may generate 11.6935 RINs under the RFS program. ... Average commodity pricing for natural gas for the third quarter of 2026 was $2.95 per MMBtu ... For the nine months ended September 30, Change 2026 2025 ... Operating Expenses per MMBtu (actual) $ 16.19 $ 16.18"
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"Making RNG cost Montauk Renewables USD 15.98 of operating expenses per MMBtu (million British thermal units) in the third quarter of 2026, against USD 15.16 a year before. Natural gas itself averaged USD 2.95. One MMBtu used as vehicle fuel can also earn 11.6935 RINs; at the USD 2.58 Montauk was paid on average for each, those are worth about thirty dollars. Over nine months the cost was flat, at USD 16.19 against USD 16.18.\" is done, and nothing later changed it: It is the latest quarter Montauk has reported.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+   "said": "For the three months ended September 30, Change 2026 2025 ... Operating Expenses per MMBtu (actual) $ 15.98 $ 15.16"
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-11-09: OPAL Fuels put the price of a D3 RIN at USD 2.26 on 30 September 2026. That is one day's price at the end of the quarter, below the USD 2.47 at which OPAL sold its own RINs on average over the three months.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026071902/opalfuelsq326earningsrelea.htm",
+   "said": "September 30, 2026 ... D3 price per RIN at quarter end $ 2.26 ... Average realized sales price during quarter - RIN $ 2.47"
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"OPAL Fuels put the price of a D3 RIN at USD 2.26 on 30 September 2026. That is one day's price at the end of the quarter, below the USD 2.47 at which OPAL sold its own RINs on average over the three months.\" is done, and nothing later changed it: A year before, on 30 September 2025, OPAL gave USD 2.23.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828025050443/opalfuels3q25earningsrelea.htm",
+   "said": "September 30, 2025 ... D3 price per RIN at quarter end $ 2.23"
+  },
+  {
+   "id": "e13",
+   "claim": "on 2026-08-10: OPAL Fuels put the price of a D3 RIN at USD 2.68 on 30 June 2026, one day's price at the end of the quarter. It sold its own RINs at an average of USD 2.50 over the three months.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026054993/opalfuelsq226earningsrelea.htm",
+   "said": "June 30, 2026 ... D3 price per RIN at quarter end $ 2.68 ... Average realized sales price during quarter - RIN $ 2.50"
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"OPAL Fuels put the price of a D3 RIN at USD 2.68 on 30 June 2026, one day's price at the end of the quarter. It sold its own RINs at an average of USD 2.50 over the three months.\" was followed on 2026-11-09: OPAL's price for the last day of the next quarter, 30 September 2026, was USD 2.26.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026071902/opalfuelsq326earningsrelea.htm",
+   "said": "September 30, 2026 ... D3 price per RIN at quarter end $ 2.26"
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-12-07: Laurel Ridge, a landfill RNG plant in Laurel County, Kentucky, that Vision RNG had created, was bought by Peaks Renewables, a subsidiary of Summit Utilities. It can make about 525,000 MMBtu (million British thermal units) a year. Its gas goes into the regional pipeline system for homes, businesses and industries; transport is not named as a use. No price was given.",
+   "url": "https://peaksrenewables.com/news/2026/12/07/peaks-renewables-acquires-laurel-ridge-renewable-natural-gas-facility",
+   "said": "LILY, Ky. (Dec. 7, 2026) ... Peaks Renewables, a subsidiary of Summit Utilities, Inc., announced the acquisition of the Laurel Ridge renewable natural gas (RNG) facility in Lily, Laurel County, Kentucky. ... clean energy source to heat homes, and fuel communities. ... produce roughly 525,000 MMBtu of RNG each year ... We're proud to build on the strong foundation Vision RNG created ... delivers renewable natural gas to the regional pipeline system where it serves homes, businesses and industries"
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"Laurel Ridge, a landfill RNG plant in Laurel County, Kentucky, that Vision RNG had created, was bought by Peaks Renewables, a subsidiary of Summit Utilities. It can make about 525,000 MMBtu (million British thermal units) a year. Its gas goes into the regional pipeline system for homes, businesses and industries; transport is not named as a use. No price was given.\" is done, and nothing later changed it: The purchase was announced as made.",
+   "url": "https://peaksrenewables.com/news/2026/12/07/peaks-renewables-acquires-laurel-ridge-renewable-natural-gas-facility",
+   "said": "announced the acquisition of the Laurel Ridge renewable natural gas (RNG) facility"
+  },
+  {
+   "id": "e15",
+   "claim": "on 2026-03-09: OPAL Fuels received USD 120 million at the closing of a preferred stock facility of up to USD 180 million with an affiliate of Fortistar, its majority shareholder. About USD 100 million of it redeemed the Series A Preferred Units of Mendocino Capital, so most of the money replaced an earlier investor. The other USD 60 million was left to be drawn later.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026016131/a991closingof180millionpre.htm",
+   "said": "March 9, 2026 ... it has closed a new $180 million preferred stock facility with an affiliate of its majority shareholder, Fortistar. At closing, $120 million was issued from the facility, of which approximately $100 million was used to fully redeem the Series A Preferred Units previously owned by Mendocino Capital, LLC. The remaining $60 million of the facility will be available for future draw-downs."
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"OPAL Fuels received USD 120 million at the closing of a preferred stock facility of up to USD 180 million with an affiliate of Fortistar, its majority shareholder. About USD 100 million of it redeemed the Series A Preferred Units of Mendocino Capital, so most of the money replaced an earlier investor. The other USD 60 million was left to be drawn later.\" was followed on 2026-11-09: OPAL has drawn more since: USD 25.2 million of the facility was left undrawn on 30 September 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026071902/opalfuelsq326earningsrelea.htm",
+   "said": "November 9, 2026 ... As of September 30, 2026, our liquidity was $122.0 million, consisting of $86.0 million of cash and cash equivalents, $10.8 million of unused capacity under the revolver and $25.2 million of undrawn preferred stock facility."
+  },
+  {
+   "id": "e16",
+   "claim": "on 2026-12-15: Divert completed its first sale of RNG abroad: about 25,000 cubic meters, made from US food waste, reached Tokyo Gas in Japan as liquefied natural gas through Mitsubishi Corporation, the lead investor in Divert's Series C. The gas went to a Japanese utility, not to US vehicles.",
+   "url": "https://divertinc.com/divert-produced-renewable-natural-gas-reaches-japan-through-mitsubishi-corporation-partnership/",
+   "said": "Dec. 15, 2026 ... the completion of its first international renewable natural gas (RNG) transaction, under which RNG produced from U.S. food waste was supplied to Tokyo Gas Co., Ltd., one of Japan's largest energy utilities, through Divert's strategic partner Mitsubishi Corporation ... Tokyo Gas received approximately 25,000 cubic meters (gas equivalent) of RNG, also known as biomethane, at its Hitachi LNG Terminal. ... It was shipped through Mitsubishi Corporation Group's existing North American liquefied natural gas (LNG) supply chain ... Mitsubishi served as the lead investor in Divert's Series C financing."
+  },
+  {
+   "id": "e16.state",
+   "claim": "the event \"Divert completed its first sale of RNG abroad: about 25,000 cubic meters, made from US food waste, reached Tokyo Gas in Japan as liquefied natural gas through Mitsubishi Corporation, the lead investor in Divert's Series C. The gas went to a Japanese utility, not to US vehicles.\" is done, and nothing later changed it: The sale was announced as completed.",
+   "url": "https://divertinc.com/divert-produced-renewable-natural-gas-reaches-japan-through-mitsubishi-corporation-partnership/",
+   "said": "today announced the completion of its first international renewable natural gas (RNG) transaction"
+  },
+  {
+   "id": "e17",
+   "claim": "on 2026-05-14: Constellation, a power producer and energy supplier, agreed to buy a minority equity interest in five operating RNG plants of Pine Creek RNG, in Washington, Utah, Iowa and Illinois, which make about 1.5 million MMBtu (million British thermal units) a year. It will market the gas to customers who want to cut the emissions of the gas they use, and vehicle fleets are only one possible use of it. The two may develop about 3.0 million MMBtu a year more. No price was given.",
+   "url": "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html",
+   "said": "(May 14, 2026) ... Constellation's purchase of a minority equity interest in five operating Pine Creek RNG production facilities. The portfolio of facilities, located in Washington, Utah, Iowa and Illinois, currently produces approximately 1.5 million MMBtus of RNG per year, and the agreement creates the framework for Constellation and Pine Creek to develop approximately 3.0 million MMBtus annually ... our ability to market the RNG production and environmental attributes will help Constellation more easily match supply to demand for gas decarbonization products that benefit our customers. ... used like regular natural gas. It can also be used for on-site power consumption or fuel for fleet vehicles."
+  },
+  {
+   "id": "e17.state",
+   "claim": "the event \"Constellation, a power producer and energy supplier, agreed to buy a minority equity interest in five operating RNG plants of Pine Creek RNG, in Washington, Utah, Iowa and Illinois, which make about 1.5 million MMBtu (million British thermal units) a year. It will market the gas to customers who want to cut the emissions of the gas they use, and vehicle fleets are only one possible use of it. The two may develop about 3.0 million MMBtu a year more. No price was given.\" was followed on 2026-06-05: Pine Creek's law firm wrote on 5 June 2026 of having represented it in the sale of the stake to Constellation.",
+   "url": "https://www.huschblackwell.com/inthenews/husch-blackwell-advises-pine-creek-rng-in-sale-of-minority-equity-interest-in-rng-portfolio",
+   "said": "Published: June 05, 2026 ... represented Pine Creek RNG, an independent developer, owner, and operator of renewable natural gas (RNG) production assets, in the disposition of a minority equity interest in five operating RNG production facilities located in Illinois, Iowa, Utah, and Washington to Constellation"
+  },
+  {
+   "id": "e18",
+   "claim": "on 2026-08-31: EPA decided 34 small refinery petitions for the 2025 compliance year, with 18 full and 11 half exemptions. The exempt refiners need not retire 1.76 billion RINs of all kinds, 770 million more than EPA had projected, and EPA wrote that this could lower RIN prices and demand. It proposes to add the excess back to 2026 and 2027, but set no such added volume for cellulosic biofuel, the D3 kind.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-16/html/2026-21155.htm",
+   "said": "The EPA did not establish SRE reallocation volumes for cellulosic biofuel ... On August 31, 2026, the EPA issued decisions on 34 SRE petitions for the 2025 compliance year ... the Agency granted full (100 percent) exemptions to 18 petitions, granted partial (50 percent) exemptions to 11 petitions, denied three petitions, and determined two petitions to be ineligible. ... equaled an actual 2025 exempted RVO of 1.76 billion RINs. ... This is 770 million RINs greater than the projected 2025 exempted RVO ... These RINs represent renewable fuel produced and used in 2025 that exempt small refineries no longer need to retire for compliance ... could reduce RIN prices and demand for renewable fuel and RINs in future years"
+  },
+  {
+   "id": "e18.state",
+   "claim": "the event \"EPA decided 34 small refinery petitions for the 2025 compliance year, with 18 full and 11 half exemptions. The exempt refiners need not retire 1.76 billion RINs of all kinds, 770 million more than EPA had projected, and EPA wrote that this could lower RIN prices and demand. It proposes to add the excess back to 2026 and 2027, but set no such added volume for cellulosic biofuel, the D3 kind.\" was followed on 2026-10-13: EPA announced on 13 October 2026 a proposed rule to add the exemptions of 2025 beyond what it had projected to the volumes of 2026 and 2027, either equally between the two years or all in 2027.",
+   "url": "https://www.epa.gov/renewable-fuel-standard/proposed-reallocation-additional-2025-small-refinery-exemptions",
+   "said": "On October 13, 2026, EPA announced a proposed rule to revise the existing 2026 and 2027 small refinery exemption reallocation volumes under the Renewable Fuel Standard program in response to a higher volume of 2025 SREs than previously projected ... One approach would reallocate the additional 2025 SRE volume equally between the 2026 and 2027 SRE reallocation volumes, while the other approach would reallocate all the additional 2025 SRE volume to the 2027 SRE reallocation volume."
+  }
+ ]
+}

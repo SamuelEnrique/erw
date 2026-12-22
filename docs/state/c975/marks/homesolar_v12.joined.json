@@ -1,0 +1,14 @@
+{
+ "by": "second reader, homesolar_v12",
+ "day": "2026-12-22",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "wrong",
+   "why": "The page's figures are right (first half of 2026, prepaid leases 39% and prepaid power purchase agreements 57% cheaper than cash, the biggest savings of any financing type), but it is dated 30 September 2026, ten weeks before the event of 8 December 2026, so it cannot say that the event is still open or what followed it."
+  }
+ }
+}

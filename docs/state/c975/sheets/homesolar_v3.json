@@ -1,0 +1,19 @@
+{
+ "key": "homesolar",
+ "niche": "Home solar after the federal tax credit",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-06-24: Sunrun, Tesla and Renew Home agreed on a framework to offer datacenters and utilities more than 16 GW of flexible power from home batteries and smart thermostats, much of it on devices already in homes.",
+   "url": "https://investors.sunrun.com/news-events/press-releases/detail/372/sunrun-renew-home-and-tesla-team-up-to-deliver-more-than",
+   "said": "The nation's largest developers and operators of home battery storage, smart thermostats, and vehicle-to-grid systems can orchestrate more than 16 GW of home energy resources to help meet surging electricity demand from data centers and AI growth ... SAN FRANCISCO, June 24, 2026 ... to hyperscalers and utilities. The agreement establishes a framework for three of the largest players in home energy to aggregate millions of existing demand side and energy exporting devices in states across the country"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Sunrun, Tesla and Renew Home agreed on a framework to offer datacenters and utilities more than 16 GW of flexible power from home batteries and smart thermostats, much of it on devices already in homes.\" is still open as of 2026-10-14: In October 2026 the framework still rested on a non-binding letter of intent; in September the three companies had announced plans to enroll nearly 21,000 home devices in a programme with the Californian utility PG&E that Google pays for.",
+   "url": "https://investors.sunrun.com/news-events/press-releases/detail/384/sunrun-leads-record-grid-dispatch-delivering-enough-energy",
+   "said": "SAN FRANCISCO, Oct. 14, 2026 ... Last month, Sunrun, Tesla, and Everyday Electric (formerly Renew Home) announced plans to enroll nearly 21,000 existing flexible energy devices in a new Google-funded distributed power plant with PG&E. Focused on the San Jose area ... the initiative with Tesla and Everyday Electric to provide flexible capacity to utilities and hyperscalers, which is subject to a non-binding letter of intent."
+  }
+ ]
+}

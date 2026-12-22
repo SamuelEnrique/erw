@@ -1,0 +1,660 @@
+{
+ "uranium": [
+  {
+   "date": "2026-06-30",
+   "event": "The Department of Energy stopped paying for new HALEU from the"
+  },
+  {
+   "date": "2026-09-09",
+   "event": "Centrus priced a public offering of Class A stock and warrants at USD"
+  },
+  {
+   "date": "2026-09-18",
+   "event": "The Lindsey O. Graham Sanctioning Russia and Iran Act of 2026 became"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "The NRC issued Global Laser Enrichment a licence to build and operate"
+  },
+  {
+   "date": "2026-12-17",
+   "event": "Urenco USA announced the startup, on 15 December 2026, of the seventh"
+  },
+  {
+   "date": "2026-11-05",
+   "event": "Centrus reported that its orders for enriched uranium"
+  },
+  {
+   "date": "2026-10-16",
+   "event": "By Executive Order 14436"
+  },
+  {
+   "date": "2026-11-25",
+   "event": "The NRC issued for public comment its draft environmental"
+  },
+  {
+   "date": "2026-12-07",
+   "event": "Centrus Energy said it targets having"
+  },
+  {
+   "date": "2026-12-07",
+   "event": "Planned US enrichment, Centrus"
+  },
+  {
+   "date": "2026-11",
+   "event": "Planned US enrichment, Orano"
+  },
+  {
+   "date": "2026-10",
+   "event": "Planned US enrichment, Global Laser"
+  },
+  {
+   "date": "2026-09-27",
+   "event": "Planned US enrichment, General Matter"
+  },
+  {
+   "date": "2026-06-02",
+   "event": "Planned US enrichment, Urenco"
+  }
+ ],
+ "crude": [
+  {
+   "date": "2026-03-02",
+   "event": "Iran closed the Strait of Hormuz, and tanker rates from the US Gulf"
+  },
+  {
+   "date": "2026-03-11",
+   "event": "The President authorized the release of 172 million barrels from the"
+  },
+  {
+   "date": "2026-04-07",
+   "event": "The Energy Information Administration said Brent cost USD 11 a barrel"
+  },
+  {
+   "date": "2026-07-08",
+   "event": "The Energy Information Administration reported that US crude exports"
+  },
+  {
+   "date": "2026-08-12",
+   "event": "A federal appeals court vacated the record of decision"
+  },
+  {
+   "date": "2026-12-08",
+   "event": "Brent, the world crude price, averaged USD 96 a barrel on the spot"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "SPOT Terminal Services gave up its federal license"
+  },
+  {
+   "date": "2026-10-01",
+   "event": "The Environmental Protection Agency proposed air permits for the Blue Marlin"
+  },
+  {
+   "date": "2026-12-18",
+   "event": "The Maritime Administration designated"
+  },
+  {
+   "date": "2026-10-20",
+   "event": "The Japan Bank for International Cooperation"
+  },
+  {
+   "date": "2026-06-17",
+   "event": "The United States and Iran signed"
+  },
+  {
+   "date": "2026-09-09",
+   "event": "Enbridge agreed to buy"
+  },
+  {
+   "date": "2026-04-24",
+   "event": "US crude exports reached 6,438"
+  },
+  {
+   "date": "2026-04-24",
+   "event": "The United States sent out more crude than it brought in"
+  },
+  {
+   "date": "2026-02-28",
+   "event": "Military action in the Middle East began"
+  },
+  {
+   "date": "2026-11-19",
+   "event": "Brent, the world crude price, averaged USD 124"
+  }
+ ],
+ "rng": [
+  {
+   "date": "2026-02-03",
+   "event": "The Treasury Department and the IRS proposed regulations on the 45Z"
+  },
+  {
+   "date": "2026-03-27",
+   "event": "EPA announced its final Renewable Fuel Standard volumes for 2026 and"
+  },
+  {
+   "date": "2026-05-12",
+   "event": "HASI (HA Sustainable Infrastructure Capital) took 30% of Neogenyx"
+  },
+  {
+   "date": "2026-08-04",
+   "event": "The oil company bp announced its intention to sell Archaea Energy, its"
+  },
+  {
+   "date": "2026-09-08",
+   "event": "Treasury and the IRS issued Notice 2026-53, whose 2026 table of 45Z"
+  },
+  {
+   "date": "2026-11-16",
+   "event": "Montauk Renewables reported its third quarter without the going"
+  },
+  {
+   "date": "2026-12-16",
+   "event": "The House of Representatives rejected, by 301 votes to 117, a bill"
+  },
+  {
+   "date": "2026-04-01",
+   "event": "EPA wrote that RINs from RNG are generated on a new basis"
+  },
+  {
+   "date": "2026-11-01",
+   "event": "DTE Energy agreed to sell"
+  },
+  {
+   "date": "2026-08-31",
+   "event": "EPA decided 34 small refinery petitions"
+  },
+  {
+   "date": "2026-12-07",
+   "event": "Laurel Ridge, a landfill RNG plant"
+  },
+  {
+   "date": "2026-12-07",
+   "event": "Penske Truck Leasing is adding"
+  },
+  {
+   "date": "2026-04-14",
+   "event": "Sagepoint Energy, which makes RNG"
+  },
+  {
+   "date": "2026-03-09",
+   "event": "OPAL Fuels received USD 120 million"
+  },
+  {
+   "date": "2026-12-15",
+   "event": "Divert completed its first sale"
+  },
+  {
+   "date": "2026-05-14",
+   "event": "Constellation, a power producer"
+  }
+ ],
+ "ev": [
+  {
+   "date": "2026-01-13",
+   "event": "US electric vehicle sales in 2025 came in just short of the 1.30"
+  },
+  {
+   "date": "2026-01-23",
+   "event": "The US District Court for the Western District of Washington gave its"
+  },
+  {
+   "date": "2026-02-03",
+   "event": "The Consolidated Appropriations Act, 2026 (Public Law 119-75) took"
+  },
+  {
+   "date": "2026-04-14",
+   "event": "IONNA and Circle K agreed that IONNA will run Circle K's existing US"
+  },
+  {
+   "date": "2026-06-30",
+   "event": "The section 30C tax credit for chargers ended for anything placed in"
+  },
+  {
+   "date": "2026-08-21",
+   "event": "Walmart opened its 100th company-owned and operated fast charging"
+  },
+  {
+   "date": "2026-09-30",
+   "event": "The last of the five fiscal years, 2022 to 2026, for which the"
+  },
+  {
+   "date": "2026-11-02",
+   "event": "LS Power Equity Advisors, which owns about 56% of EVgo's voting"
+  },
+  {
+   "date": "2026-11-09",
+   "event": "EVgo cut its 2026 outlook for new stalls by about a fifth, to 1,075 to"
+  },
+  {
+   "date": "2026-11-02",
+   "event": "LS Power's offer for EVgo adds up"
+  },
+  {
+   "date": "2026-07-28",
+   "event": "Nasdaq gave Blink Charging"
+  },
+  {
+   "date": "2026-10-12",
+   "event": "US electric vehicle sales were 262,649"
+  },
+  {
+   "date": "2026-05-28",
+   "event": "The California Energy Commission announced USD 55.2"
+  },
+  {
+   "date": "2026-08",
+   "event": "EVgo agreed with Tesla to put"
+  },
+  {
+   "date": "2026-12-03",
+   "event": "California's utility regulator ordered PG&E"
+  },
+  {
+   "date": "2026-12-03",
+   "event": "ChargePoint's revenue grew 14%"
+  }
+ ],
+ "pellets": [
+  {
+   "date": "2026-01-01",
+   "event": "A step of the European Union's 2023 renewable energy directive became"
+  },
+  {
+   "date": "2026-04",
+   "event": "Japan stopped admitting new power plants that burn imported biomass to"
+  },
+  {
+   "date": "2026-07-02",
+   "event": "Albioma bought 80 percent of Archer Forest Products, a pellet mill in"
+  },
+  {
+   "date": "2026-07-08",
+   "event": "The UK signed a contract that supports the Lynemouth power station"
+  },
+  {
+   "date": "2026-12-15",
+   "event": "The European Commission said the deforestation regulation begins to"
+  },
+  {
+   "date": "2026-11-23",
+   "event": "Drax said its power station will need"
+  },
+  {
+   "date": "2026-12-15",
+   "event": "Forisk Consulting counted ten US export pellet mills"
+  },
+  {
+   "date": "2026-07-01",
+   "event": "Of the three large UK stations"
+  },
+  {
+   "date": "2026-11-03",
+   "event": "Drax, Brookfield, Radiant and Qai"
+  },
+  {
+   "date": "2026-03",
+   "event": "Drax's accounts assume that"
+  },
+  {
+   "date": "2024-10-04",
+   "event": "Enviva told its creditors"
+  },
+  {
+   "date": "2026-02-26",
+   "event": "Drax said future demand from Drax Power Station"
+  },
+  {
+   "date": "2026-09-17",
+   "event": "Drax said it had substantively contracted"
+  },
+  {
+   "date": "2024-12-06",
+   "event": "Enviva left bankruptcy"
+  },
+  {
+   "date": "2026-04-29",
+   "event": "EPH and TotalEnergies set up TTEP"
+  }
+ ],
+ "lng": [
+  {
+   "date": "2026-03-18",
+   "event": "An attack on Qatar's Ras Laffan"
+  },
+  {
+   "date": "2026-03-13",
+   "event": "Venture Global decided the second phase of its CP2"
+  },
+  {
+   "date": "2026-04-22",
+   "event": "Golden Pass LNG, the ninth US LNG export terminal"
+  },
+  {
+   "date": "2026-05-15",
+   "event": "Caturus took the final investment decision on Commonwealth LNG"
+  },
+  {
+   "date": "2026-06-03",
+   "event": "Delfin Midstream took a final investment decision"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "Cheniere Energy announced a positive final investment decision on the first phase"
+  },
+  {
+   "date": "2026-11-09",
+   "event": "Venture Global reported three arbitrations still open"
+  },
+  {
+   "date": "2026-10-31",
+   "event": "Venture Global's Plaquemines LNG began commercial operation"
+  },
+  {
+   "date": "2026-10-22",
+   "event": "Cheniere signed agreements to sell QatarEnergy"
+  },
+  {
+   "date": "2026-02-28",
+   "event": "The Strait of Hormuz closed to LNG ships"
+  },
+  {
+   "date": "2026-12-17",
+   "event": "NextDecade and TotalEnergies signed a framework"
+  },
+  {
+   "date": "2026-01-26",
+   "event": "The European Union adopted a regulation that bans"
+  },
+  {
+   "date": "2026-08-28",
+   "event": "Cheniere completed its Corpus Christi Stage 3"
+  },
+  {
+   "date": "2026-11-12",
+   "event": "Sempra completed the sale of 45%"
+  },
+  {
+   "date": "2026-12-15",
+   "event": "Venture Global and PetroChina"
+  }
+ ],
+ "tc": [
+  {
+   "date": "2026-01-14",
+   "event": "FERC accepted the Southwest Power Pool's study process"
+  },
+  {
+   "date": "2026-03-13",
+   "event": "FERC approved the Southwest Power Pool's Consolidated"
+  },
+  {
+   "date": "2026-06-09",
+   "event": "FERC accepted PJM's Expedited"
+  },
+  {
+   "date": "2026-06-18",
+   "event": "The Federal Energy Regulatory Commission (FERC) issued six orders"
+  },
+  {
+   "date": "2026-07-31",
+   "event": "The U.S. Court of Appeals for the D.C. Circuit upheld"
+  },
+  {
+   "date": "2026-08-04",
+   "event": "FERC accepted in part and rejected in part the California ISO"
+  },
+  {
+   "date": "2026-11-16",
+   "event": "PJM asked FERC to approve Fast Energization"
+  },
+  {
+   "date": "2026-12-03",
+   "event": "The Bipartisan American Affordability and Jobs Act of 2026 changes"
+  },
+  {
+   "date": "2026-06",
+   "event": "Several grid operators took no new requests"
+  },
+  {
+   "date": "2026-10-15",
+   "event": "The California ISO closed its window"
+  },
+  {
+   "date": "2026-12-16",
+   "event": "Enverus, an energy data and"
+  }
+ ],
+ "queue": [
+  {
+   "date": "2026-04-16",
+   "event": "FERC refused to let PJM return"
+  },
+  {
+   "date": "2026-05-21",
+   "event": "The rule for leaving a queue without penalty"
+  },
+  {
+   "date": "2026-06-18",
+   "event": "FERC found that CAISO's rules for connecting large loads"
+  },
+  {
+   "date": "2026-07-04",
+   "event": "The construction deadline that Public Law 119-21"
+  },
+  {
+   "date": "2026-07-31",
+   "event": "The US Court of Appeals"
+  },
+  {
+   "date": "2026-08-03",
+   "event": "PJM sent withdrawal notices"
+  },
+  {
+   "date": "2026-09-28",
+   "event": "PJM began the first study phase"
+  },
+  {
+   "date": "2026-10-08",
+   "event": "The Public Utility Commission of Texas's interconnection rule"
+  },
+  {
+   "date": "2026-12-10",
+   "event": "CAISO posted the result of its Cluster 16"
+  },
+  {
+   "date": "2026-12-03",
+   "event": "The Bipartisan American Affordability"
+  },
+  {
+   "date": "2026-05-21",
+   "event": "FERC denied the complaint of Gaston"
+  }
+ ],
+ "curt": [
+  {
+   "date": "2026-03-10",
+   "event": "Alphabet, Google's parent"
+  },
+  {
+   "date": "2026-05-01",
+   "event": "The California Independent System Operator and PacifiCorp"
+  },
+  {
+   "date": "2026-05",
+   "event": "CAISO curtailed 1,447,540 MWh"
+  },
+  {
+   "date": "2026-05-19",
+   "event": "CAISO's Board approved a USD 150 million"
+  },
+  {
+   "date": "2026-07-04",
+   "event": "The 12 months that Public Law 119-21"
+  },
+  {
+   "date": "2026-10",
+   "event": "CAISO's market monitor named the lines"
+  },
+  {
+   "date": "2026-10-01",
+   "event": "Portland General Electric"
+  },
+  {
+   "date": "2026-12-01",
+   "event": "The Regional Organization for Western Energy"
+  },
+  {
+   "date": "2026-04-02",
+   "event": "Soluna Holdings, which runs data centers"
+  },
+  {
+   "date": "2026-10-29",
+   "event": "CAISO reported that sales to its neighbors"
+  },
+  {
+   "date": "2026-10",
+   "event": "CAISO's market monitor reported that prices were below zero"
+  },
+  {
+   "date": "2026-04-27",
+   "event": "CAISO reported that the wind and solar output"
+  },
+  {
+   "date": "2026-12-10",
+   "event": "ERCOT's audit found that 344"
+  },
+  {
+   "date": "2026-08",
+   "event": "Form Energy, which makes iron-air batteries"
+  }
+ ],
+ "homesolar": [
+  {
+   "date": "2025-12-31",
+   "event": "The 30 percent federal credit for homeowners"
+  },
+  {
+   "date": "2026-02-23",
+   "event": "Renewbrook Energy"
+  },
+  {
+   "date": "2026-04-15",
+   "event": "The home solar installer Freedom Forever"
+  },
+  {
+   "date": "2026-06-06",
+   "event": "A federal court in Washington threw out"
+  },
+  {
+   "date": "2026-07-04",
+   "event": "The last day to begin building solar"
+  },
+  {
+   "date": "2026-08-06",
+   "event": "The President set minimum import prices"
+  },
+  {
+   "date": "2026-11-20",
+   "event": "Enphase Energy said it would cut"
+  },
+  {
+   "date": "2026-11-19",
+   "event": "SunPower reported an operating loss"
+  },
+  {
+   "date": "2026-04-27",
+   "event": "California's property tax exclusion"
+  },
+  {
+   "date": "2026-10-06",
+   "event": "Home batteries run by Sunrun and Tesla sent 745 MW"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "The panel maker Silfab Solar won"
+  },
+  {
+   "date": "2026-08-26",
+   "event": "The President signed Executive Order 14421"
+  },
+  {
+   "date": "2026-10-01",
+   "event": "Maxwell Power, which sells homes"
+  },
+  {
+   "date": "2026-08",
+   "event": "Berkeley Lab found that the share"
+  },
+  {
+   "date": "2026-09-10",
+   "event": "Home solar grew 6 percent"
+  }
+ ],
+ "biodiesel": [
+  {
+   "date": "2026-02-03",
+   "event": "Treasury and the IRS proposed the rules"
+  },
+  {
+   "date": "2026-03-27",
+   "event": "EPA required 9.07 billion RINs"
+  },
+  {
+   "date": "2026-04",
+   "event": "Hawaii Renewables began commercial operations"
+  },
+  {
+   "date": "2026-08-31",
+   "event": "EPA decided 34 small refinery petitions"
+  },
+  {
+   "date": "2026-10-13",
+   "event": "EPA proposed two ways to put back"
+  },
+  {
+   "date": "2026-10",
+   "event": "Bunge Chevron Ag Renewables started"
+  },
+  {
+   "date": "2026-11-12",
+   "event": "Chevron said it will restart"
+  },
+  {
+   "date": "2026-06-10",
+   "event": "The D4 credit, which biomass-based diesel earns"
+  },
+  {
+   "date": "2026-08-28",
+   "event": "The Department of Energy's loan to Montana Renewables"
+  },
+  {
+   "date": "2025-12",
+   "event": "CVR Energy turned"
+  },
+  {
+   "date": "2026-11",
+   "event": "At the end of November 2026, 1,375,381,367"
+  },
+  {
+   "date": "2026-12-07",
+   "event": "AGP said it will spend USD 48"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "US plants could make 5,033"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "Biodiesel imports returned"
+  },
+  {
+   "date": "2026-11-25",
+   "event": "The US Trade Representative proposed"
+  },
+  {
+   "date": "2026-09-01",
+   "event": "Calumet set out a smaller plan"
+  }
+ ]
+}

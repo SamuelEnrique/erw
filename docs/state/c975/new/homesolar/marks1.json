@@ -1,0 +1,446 @@
+{
+ "by": "second reader, homesolar, cells and series",
+ "day": "2026-12-21",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.owner": {
+   "mark": "wrong",
+   "why": "Not all the backers Palmetto names: its release of 20 April 2022 (prnewswire.com, 301529142) says Main Street Advisors, for clients including LeBron James and Arnold Schwarzenegger, has invested in the company, after the Series C."
+  },
+  "c6.round": {
+   "mark": "wrong",
+   "why": "Not the latest: Palmetto's release of 20 April 2022 (prnewswire.com, 301529142) announces a later investment, by Main Street Advisors, amount not given, and says the Series C was completed in 2021, so 24 February 2022 is only the day it was announced."
+  },
+  "c7.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.role": {
+   "mark": "wrong",
+   "why": "The notice says only what would happen in the week of 16 February 2026, and that GoodLeap takes projects installed but not yet activated, not customers' accounts; a later page (omnidian.com/insights/renewbrook-energy-residential-solar, 23 February 2026) says Renewbrook bought the majority of PosiGen's rooftop systems and their contracts, so it is a sale of the fleet and not only a move of accounts."
+  },
+  "c13.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c13.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c14.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c14.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c15.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c15.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c16.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c16.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c16.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c17.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c17.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c17.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c18.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c18.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c18.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c18.round": {
+   "mark": "wrong",
+   "why": "The cited post gives no date, so 2022-02-28 does not stand on it; the date is true but is on another page (prnewswire.com/news/aurora-solar/, Feb 28, 2022: 'closed a $200 million Series D funding round'), which should be the page cited."
+  },
+  "c19.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c19.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c19.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c19.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c20.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c20.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c20.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "wrong",
+   "why": "The page does not say it happened on 16 February: it says that during the week of 16 February 2026 services 'will be transitioning', customers to be contacted in the coming days; on 23 February Omnidian still wrote of customers to be moved once a transition period is complete."
+  },
+  "e3.state": {
+   "mark": "wrong",
+   "why": "A later page can be read and says more: on 23 February 2026 Renewbrook, a Brookfield company, announced it had acquired the majority of PosiGen's residential rooftop systems and related contracts (omnidian.com/insights/renewbrook-energy-residential-solar), so 16 February is not the latest."
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "wrong",
+   "why": "The transfer was to two Fortune 1000 partners, not to a buyer, as Palmetto's full release of 8 April 2026 says (prnewswire.com, 302737364); the cited list page breaks off before the buyers."
+  },
+  "e7.state": {
+   "mark": "wrong",
+   "why": "It repeats 'to a buyer'; the full release of 8 April 2026 says the transfer went to two Fortune 1000 partners."
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": "Still so: the public Form S-4 was filed on 17 December 2026."
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": "Still so; a later page (SUNation's Form S-4, 17 December 2026) adds that the government filed no appeal in time and that the ruling restores the 5 percent safe harbor."
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "wrong",
+   "why": "The page says less: the FCC added 'certain power inverters produced in foreign countries', which 'generally prevents covered new inverter models' from being authorized; the claim makes it all foreign-made inverters and every new foreign model."
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "wrong",
+   "why": "Not the latest the page gives: the same CBP list shows, under Section 232 Polysilicon, a Federal Register notice of 7 December 2026 (91 FR 79933) clarifying the tariff schedule for the duties of Proclamation 11052, after the guidance of 3 December."
+  },
+  "e14": {
+   "mark": "right",
+   "why": "The company's 8-K adds that the agreements were signed on 2 September, closing was expected on 4 September, and the sum includes money funded earlier under simple agreements for future equity."
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "wrong",
+   "why": "A later step has come: the antidumping orders, with an amended final dumping determination for Laos, and the countervailing duty orders on all three countries were published in the Federal Register on 9 November 2026 (2026-22825 and 2026-22824), so orders no longer 'follow'."
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "wrong",
+   "why": "Not home solar money: the full release of 2 October 2026 (prnewswire.com, 302897282) says the securitization is backed solely by home improvement loans, GoodLeap's sixth of that kind; the claim, by naming home solar, leaves that out."
+  },
+  "e18.state": {
+   "mark": "wrong",
+   "why": "It repeats the event, whose full release says the loans behind it are solely home improvement loans, not solar loans."
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e25": {
+   "mark": "right",
+   "why": ""
+  },
+  "e25.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "s1": {
+   "mark": "right",
+   "why": ""
+  },
+  "s2": {
+   "mark": "wrong",
+   "why": "The series is what its title says and measures the niche's price question, but the note is false: its 2024 row shows a rise, not a fall (USD 4,150 a kW in 2023 to 5,665.90 in 2024, on 77 priced systems); the note must say rise."
+  },
+  "s3": {
+   "mark": "right",
+   "why": ""
+  },
+  "s4": {
+   "mark": "right",
+   "why": ""
+  },
+  "s5": {
+   "mark": "wrong",
+   "why": "It is not all home systems of the state: it holds 18,174 for 2023 and 12,375 for 2022, where EIA's net-metered homes in New York grew by 27,664 and 22,300 (the warehouse's own eia_net_metering_state_annual), so it counts some 55 to 66 percent; title and note do not say so."
+  },
+  "s6": {
+   "mark": "right",
+   "why": ""
+  },
+  "s7": {
+   "mark": "right",
+   "why": "The price of the recorded systems only: 8,648 Texas homes in 2023, about a third of the 25,154 that EIA's net-metered homes grew by."
+  }
+ }
+}

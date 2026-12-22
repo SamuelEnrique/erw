@@ -1,0 +1,76 @@
+{
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "by": "mender of the cells the second reader marked wrong in ev_v10 (v11)",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Terawatt Infrastructure",
+   "not_found": {
+    "role": "not looked at again in this fill: the store's cell stands",
+    "status": "no page of the company or of its investors read here says that it is private or privately held: its home page, its about page, its blog, its release of 2022 on raising more than USD 1 billion and its privacy page were read",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "L-Charge",
+   "role": {
+    "value": "Charges electric fleets on their own sites without the grid, from generators with batteries beside them, and had delivered more than 10 GWh in over 250,000 sessions by July 2026. It works with ride-hail operators, delivery fleets and real estate site hosts, among others.",
+    "url": "https://l-charge.net/news/press-release-l-charge-surpasses-10-gwh-delivered-and-250000-charging-sessions-for-fleet-electrification/",
+    "said": "L-Charge today announced that its solutions have delivered more than 10 GWh of energy to fleets and completed over 250,000 charging sessions. ... intelligent off-grid EV charging and microgrid solutions ... The power hub coordinates generators, battery energy storage, and charging stations ... Fleets can charge on their own sites ... working with rideshare operators, logistics and delivery fleets, real estate site hosts, and more.",
+    "publisher": "L-Charge",
+    "as_of": "2026-07-29"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "Francis Energy",
+   "role": {
+    "value": "Runs a public fast charging network across the middle of the country, with 200 stations.",
+    "url": "https://francisenergy.com/",
+    "said": "Francis Energy is creating a contiguous electric vehicle direct-current fast charging (DCFC) network every 50 miles across Middle America. ... 200 stations available ... public charging stations across America",
+    "publisher": "Francis Energy",
+    "as_of": "2026-12-22"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "no round of the last years was found on Francis Energy's own pages; Alliance Resource Partners' filing names one note of USD 20 million, since turned into equity, with no date of its signing beside it"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-08-27",
+   "what": "IONNA said that a charge at its stations never costs more than USD 0.39 a kWh plus tax, with no paid membership needed: the ceiling of one network, not an average of the market.",
+   "kind": "record or published count",
+   "parties": "IONNA",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.ionna.com/blog/public-ev-charging-prices/",
+   "title": "Public EV Charging Prices Shouldn't Be a Guessing Game",
+   "said": "August 27, 2026 ... Today, across the IONNA network, the price per kilowatt is never more than $0.39, plus applicable taxes. ... no paid monthly membership required to access our $0.39 pricing.",
+   "publisher": "IONNA",
+   "state": {
+    "is": "final",
+    "date": "2026-12-22",
+    "what": "Prices differ from station to station, and some stations are trying prices that change with the time of day.",
+    "url": "https://www.ionna.com/ev-charging-cost/",
+    "said": "Prices vary by Rechargery with some piloting 'time of use' dynamic pricing. The live price always appears on the dispenser before a session starts.",
+    "publisher": "IONNA"
+   }
+  }
+ ],
+ "permission": [],
+ "not_found": [
+  "Terawatt Infrastructure's status: no page of the company or of its investors read here says that it is private or privately held: its home page, its about page, its blog, its release of 2022 on raising more than USD 1 billion and its privacy page were read."
+ ]
+}

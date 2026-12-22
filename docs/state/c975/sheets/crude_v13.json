@@ -1,0 +1,229 @@
+{
+ "key": "crude",
+ "niche": "US crude oil exports",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Enterprise Products Partners: what it does in the niche: Loads crude for export at its terminal on the Houston Ship Channel, at up to 2.9 million barrels a day, and at Beaumont, Texas. The Sea Port Oil Terminal (SPOT), a crude port about 30 nautical miles off Texas, was its project: it received the federal license in April 2024, and at the end of 2025 had made no final investment decision. (as of 2025-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231.htm",
+   "said": "The EHT marine terminal located on the Houston Ship Channel includes export assets capable of loading up to 2.9 MMBPD of crude oil. ... The Beaumont Marine West marine terminal is located on the Neches River near Beaumont, Texas. This terminal includes three deep-water docks and one barge dock that facilitate the exporting and importing of crude oil ... The Sea Port Oil Terminal (“SPOT”) is a proposed deepwater crude oil export facility ... a fixed platform located approximately 30 nautical miles off the Texas coast ... In April 2024, we received the deepwater port license for SPOT from the U.S. Department of Transportation’s Maritime Administration. While we have not made a final investment decision, we continue to hold the license"
+  },
+  {
+   "id": "c2.role",
+   "claim": "Energy Transfer: what it does in the niche: Owns the Nederland terminal in Texas, with three ship docks and three barge berths that can send crude abroad, and a Houston terminal with five deep-water docks that load Suezmax tankers. Blue Marlin Offshore Port LLC, the company of the planned Blue Marlin crude export port, is its subsidiary. (as of 2025-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/0001276187-26-000013.txt",
+   "said": "The terminal has three ship docks and three barge berths that are capable of delivering crude oils for international transport. ... This facility has five deep-water ship docks on the Houston Ship Channel capable of loading and unloading Suezmax cargo vessels ... SUBSIDIARIES OF ENERGY TRANSFER LP, a Delaware limited partnership ... Blue Marlin Offshore Port LLC"
+  },
+  {
+   "id": "c3.role",
+   "claim": "Sentinel Midstream: what it does in the niche: Leads the development of Texas GulfLink, a crude export port planned about 30 miles off Freeport, Texas, that would fill very large crude carriers at sea. It announced the start of construction in May 2026, with money from the trade agreement between the United States and Japan. (as of 2026-05-05)",
+   "url": "https://www.texasgulflink.com/sentinel-midstream-advances-texas-gulflink-deepwater-port/",
+   "said": "today announced the commencement of its Texas GulfLink deepwater port (Texas GulfLink or the Project), marking a significant milestone enabled by funding received pursuant to the U.S.-Japan Trade Agreement. ... Sentinel will lead the development of Texas GulfLink, overseeing construction, commercial operations, and long-term management of the terminal. ... Upon this commencement, Texas GulfLink will immediately begin construction of its deepwater crude oil export terminal ... will be located approximately 30 miles off the coast west of Freeport, Texas, in the Gulf of America. Once complete, it will have the capability to fully load Very Large Crude Carriers (VLCCs) offshore"
+  },
+  {
+   "id": "c4.role",
+   "claim": "Japan Invest 2 LLC: what it does in the niche: A US company set up with equity from the Japan Bank for International Cooperation to invest in a US crude transport and export project. The bank raised the ceiling of its loan to it in October 2026, from about USD 138 million to about USD 283 million; with private banks beside it the whole is about USD 850 million. (as of 2026-11-13)",
+   "url": "https://www.jbic.go.jp/en/information/press/press-2026/press_00100.html",
+   "said": "increased on October 20 the maximum amount of financing available under its loan agreement with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC, to approximately USD283 million (from approximately USD138 million*1). The loan is co-financed with private financial institutions, bringing the total co-financing amount to approximately USD850 million. ... The loan is intended to provide the funds necessary for JI2 to invest in a crude oil transportation and export infrastructure project"
+  },
+  {
+   "id": "c5.role",
+   "claim": "Tallgrass Energy: what it does in the niche: Pipeline company selling its crude oil business to Enbridge. The Federal Trade Commission asked for more information on the sale on 23 November 2026, and the two now expect it to close late in the first quarter of 2027 or early in the second. (as of 2026-12-02)",
+   "url": "https://www.prnewswire.com/news-releases/enbridge-declares-3-dividend-increase-announces-2027-financial-guidance-302954676.html",
+   "said": "On November 23, the U.S. Federal Trade Commission (FTC) issued a request to Enbridge for additional information in connection with FTC's review of Enbridge's proposed acquisition of Tallgrass Energy LP's (Tallgrass) crude oil business. ... Enbridge and Tallgrass now expect the proposed transaction to close in late Q1/27 or early Q2/27, subject to clearance from the FTC"
+  },
+  {
+   "id": "c6.role",
+   "claim": "Vortexa: what it does in the niche: Sells live data on crude, fuels, LNG and freight at sea to traders, charterers and shipping firms. In April 2026 it borrowed USD 50 million from Oxford Finance to pay for new products and expansion abroad. (as of 2026-04-14)",
+   "url": "https://assets.ctfassets.net/flb0vcva9nx7/6hpLHzSx3XCIXpQOXqbvCq/c8266b156edebc4623bd4341cb5ff826/Vortexa_Oxford_-_Press_Release_-_April_14th_2026.pdf",
+   "said": "London, UK - 14th April, 2026 - Vortexa, a leading provider of real-time global energy and freight analytics, today announced a $50m strategic debt financing with Oxford Finance LLC ... This financing will accelerate investment in product innovation and global expansion ... Vortexa gives traders, analysts, charterers and shipping professionals the clarity to act confidently in complex, opaque markets. Its intuitive web-based platform, powerful API and SDK deliver the most complete view of global crude, refined products, LNG and freight movements."
+  },
+  {
+   "id": "c7.role",
+   "claim": "STAX Engineering: what it does in the niche: Captures the exhaust of ships at berth from barges in California, tankers among them. In June 2026 Bain Capital committed USD 150 million of financing for its next barges, part of it to refinance the debt it had, before California's rule for tankers of 1 January 2027. (as of 2026-06-30)",
+   "url": "https://www.staxengineering.com/stax-hub/stax-engineering-150m-financing-bain-capital-maritime-emissions-capture-carb-2027/",
+   "said": "June 30, 2026 - STAX Engineering, a pioneer in maritime emissions capture and control, today announced a $150 million financing commitment from Bain Capital’s Private Capital Group to fund contracted builds through 2027 ... ahead of the January 1, 2027 tanker compliance deadline under the California Air Resources Board’s (CARB) At-Berth Regulation. ... Bain Capital is serving as the sole financing partner on the transaction, which refinances STAX’s existing debt and provides new capital investment to complete contracted builds through 2027. ... STAX’s barge-based system was built for these operational realities"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-08-12: A federal appeals court vacated the record of decision by which the government had approved the Texas GulfLink crude export port in 2025, and sent the application back. The port's pipeline would cross that of another deepwater port, SPOT, and the law allows only one such port to an area. No one may build such a port without a federal license.",
+   "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-60202-CV0.pdf",
+   "said": "In 2025, the Secretary approved Intervenor Texas GulfLink, LLC’s application to construct a deepwater port, even though its proposed pipeline would intersect with another deepwater port’s pipeline. ... no person may own, construct, or operate a deepwater port without a license issued by the Secretary of Transportation ... Texas GulfLink’s application area, properly drawn, would have intersected with SPOT’s planned pipeline; thus, MARAD’s ROD approving Texas GulfLink’s application violated the DWPA’s requirement that only one deepwater port be approved per application area. Accordingly, we GRANT the petition for review, VACATE the ROD, and REMAND for further proceedings."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"A federal appeals court vacated the record of decision by which the government had approved the Texas GulfLink crude export port in 2025, and sent the application back. The port's pipeline would cross that of another deepwater port, SPOT, and the law allows only one such port to an area. No one may build such a port without a federal license.\" was followed on 2026-12-18: The Maritime Administration marked out the area of Texas GulfLink's application again, now with the pipeline in it, and called for rival applications; anyone who means to file one must say so by 16 February 2027.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25796.htm",
+   "said": "calls for submission of any applications for licenses for the ownership, construction, and operation of a deepwater port within the designated application area. ... a notice of intent to file an application not later than February 16, 2027. ... MARAD is designating the application area for Texas GulfLink's application to include its offshore pipeline"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-12-11: SPOT Terminal Services gave up its federal license of April 2024 for the Sea Port Oil Terminal, a crude export port planned off Brazoria County, Texas, after telling the Maritime Administration on 30 November that it would not go ahead. Nothing was ever built, and the agency also withdrew its approval of 2022.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/html/2026-25682.htm",
+   "said": "announces the surrender of the license to own, construct, and operate a deepwater port issued to SPOT Terminal Services LLC (SPOT) on April 8, 2024 ... On November 30, 2026, MARAD received written notification from the licensee, SPOT, of its decision not to proceed with the project and its request to surrender its license to own, construct, and operate the Sea Port Oil Terminal deepwater port--a crude oil export deepwater port located in Outer Continental Shelf Lease Block 463, approximately 27.2 to 30.8 nautical miles off the coast of Brazoria County, Texas. Construction and operation of the deepwater port never commenced. MARAD has approved the surrender of the April 8, 2024, deepwater port license and rescinded the November 21, 2022, ROD."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"SPOT Terminal Services gave up its federal license of April 2024 for the Sea Port Oil Terminal, a crude export port planned off Brazoria County, Texas, after telling the Maritime Administration on 30 November that it would not go ahead. Nothing was ever built, and the agency also withdrew its approval of 2022.\" is done, and nothing later changed it: The surrender was approved and published, with effect from 11 December 2026.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/html/2026-25682.htm",
+   "said": "Thursday, December 17, 2026 ... The surrender of the license and cancellation of all actions related to the license are effective December 11, 2026. ... MARAD has approved the surrender of the April 8, 2024, deepwater port license"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-10-20: The Japan Bank for International Cooperation, Japan's state bank, raised the ceiling of its loan to Japan Invest 2 LLC, a US company set up with the bank's equity, from about USD 138 million to about USD 283 million. With private banks lending beside it the whole comes to about USD 850 million. It pays for the company's further investment in a US crude transport and export project, which the bank does not name.",
+   "url": "https://www.jbic.go.jp/en/information/press/press-2026/press_00100.html",
+   "said": "increased on October 20 the maximum amount of financing available under its loan agreement with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC, to approximately USD283 million (from approximately USD138 million*1). The loan is co-financed with private financial institutions, bringing the total co-financing amount to approximately USD850 million. ... The loan is intended to provide the funds necessary for JI2 to invest in a crude oil transportation and export infrastructure project*2 for industrial use ... This loan corresponds to the additional investment for this project."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"The Japan Bank for International Cooperation, Japan's state bank, raised the ceiling of its loan to Japan Invest 2 LLC, a US company set up with the bank's equity, from about USD 138 million to about USD 283 million. With private banks lending beside it the whole comes to about USD 850 million. It pays for the company's further investment in a US crude transport and export project, which the bank does not name.\" is still open as of 2026-11-13: The bank says the loan is raised in step with the project's progress.",
+   "url": "https://www.jbic.go.jp/en/information/press/press-2026/press_00100.html",
+   "said": "November 13, 2026 ... The loan amount will be increased in line with the progress of the project."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-06-17: The United States and Iran signed a memorandum of understanding that sought, among other things, to bring ships back through the Strait of Hormuz. More crude tankers then passed and the price of Brent, the world benchmark, mostly fell to the end of June; in the first two weeks of July new military strikes and doubt about the deal pushed it up again.",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67865",
+   "said": "On June 17, the United States and Iran signed a Memorandum of Understanding (MOU) that, among other things, sought to resume traffic through the Strait of Hormuz. Following the signing of the MOU and an increase in crude oil tanker movements through the strait, Brent crude oil prices generally declined in the remainder of the quarter. In the first two weeks of the third quarter, prices increased following renewed military strikes and uncertainty over the agreement."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"The United States and Iran signed a memorandum of understanding that sought, among other things, to bring ships back through the Strait of Hormuz. More crude tankers then passed and the price of Brent, the world benchmark, mostly fell to the end of June; in the first two weeks of July new military strikes and doubt about the deal pushed it up again.\" was followed on 2026-12-08: The memorandum broke down. Trafigura says attacks on ships in the strait go on, and that oil flows have still recovered, passing their level from before the war on some days while the average stays below it.",
+   "url": "https://www.trafigura.com/media/miadal41/2026_trafigura_annual_report.pdf",
+   "said": "In June 2026, the US and Iran signed a Memorandum ... of Understanding, which eased the impact briefly, ... before it broke down. ... continued attacks on shipping in the Strait of Hormuz. ... Oil flows have nonetheless rebounded, exceeding ... pre-war levels on some days, although average ... volumes remain lower"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-11-30: The Netherlands took 638 thousand barrels a day of US crude in September 2026, South Korea 629, Japan 379, India 223 and the United Kingdom 160. In May, the peak month, they took 1,174, 829, 1,084, 129 and 155. No crude to China is recorded in any month from April to September.",
+   "url": "https://www.eia.gov/dnav/pet/pet_move_expc_a_EPC0_EEX_mbblpd_m.htm",
+   "said": "Apr-26 May-26 Jun-26 Jul-26 Aug-26 Sep-26 ... China 1996-2025 ... India 126 129 129 85 67 223 ... Japan 660 1,084 846 484 389 379 ... Korea, South 840 829 672 432 388 629 ... Netherlands 1,210 1,174 686 825 993 638 ... United Kingdom 159 155 208 187 188 160"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"The Netherlands took 638 thousand barrels a day of US crude in September 2026, South Korea 629, Japan 379, India 223 and the United Kingdom 160. In May, the peak month, they took 1,174, 829, 1,084, 129 and 155. No crude to China is recorded in any month from April to September.\" is done, and nothing later changed it: September is the latest month published. The last month with US crude recorded to China is February 2025, at 149 thousand barrels a day.",
+   "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCREXCH2&f=M",
+   "said": "U.S. Exports to China of Crude Oil (Thousand Barrels per Day) ... 2025 134 149 - = No Data Reported ... Release Date: 11/30/2026"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-03-10: The Energy Information Administration reported that US crude exports fell 3% in 2025 to 4.0 million barrels a day, the first yearly fall since 2021. Exports to China fell 89%, to Singapore 75% and to Europe 7%, while India and Japan took more.",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67324",
+   "said": "Annual U.S. crude oil exports in 2025 decreased 3% from 2024, the first annual decrease since 2021. ... In 2025, the United States exported 4.0 million b/d of crude oil ... In 2025, U.S. crude oil exports to Europe decreased by 7% ... Compared with 2024, exports declined by 75% to Singapore and 89% to China. ... India and Japan increased imports of crude oil from the United States by about 90,000 b/d and 80,000 b/d, respectively."
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"The Energy Information Administration reported that US crude exports fell 3% in 2025 to 4.0 million barrels a day, the first yearly fall since 2021. Exports to China fell 89%, to Singapore 75% and to Europe 7%, while India and Japan took more.\" is done, and nothing later changed it: The count for the whole of 2025 is 3,961 thousand barrels a day, against 4,093 in 2024. The Netherlands took 862 against 790, South Korea 505 against 474, India 317 against 222 and China 23 against 216.",
+   "url": "https://www.eia.gov/dnav/pet/pet_move_expc_a_EPC0_EEX_mbblpd_a.htm",
+   "said": "2020 2021 2022 2023 2024 2025 View History Total All Countries 3,206 2,963 3,576 4,082 4,093 3,961 ... China 481 256 217 459 216 23 ... India 281 420 311 168 222 317 ... Korea, South 269 349 369 403 474 505 ... Netherlands 298 286 359 624 790 862 ... Release Date: 11/30/2026"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-07-08: The Energy Information Administration reported that US crude exports averaged a record 5.6 million barrels a day in April, 21% above the record of December 2023, as the disruption of oil flows through the Strait of Hormuz raised world demand for US exports.",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67825",
+   "said": "July 8, 2026 ... U.S. petroleum exports reached a record in April as disruptions to international crude oil and refined product flows through the Strait of Hormuz increased global demand for U.S. exports. ... Crude oil exports made up the largest share of total petroleum exports, averaging 5.6 million b/d in April, 21% more than the previous record set in December 2023."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"The Energy Information Administration reported that US crude exports averaged a record 5.6 million barrels a day in April, 21% above the record of December 2023, as the disruption of oil flows through the Strait of Hormuz raised world demand for US exports.\" was followed on 2026-11-30: Exports went on to 5,728 thousand barrels a day in May, fell to 3,556 in July and stood at 4,098 in September, the latest month published.",
+   "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCREXUS2&f=M",
+   "said": "2026 3,922 4,345 4,043 5,593 5,728 4,735 3,556 3,992 4,098 ... Release Date: 11/30/2026"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-11: The Port of Corpus Christi counted crude exports of 2,144,680 barrels a day in November 2026, against 2,218,791 a year before. October was 2,296,922, and April, the highest month of the year so far, 2,518,931.",
+   "url": "https://portofcc.com/transparency/by-the-numbers/outbound-crude-oil-domestic-and-export-markets/",
+   "said": "Outbound Crude Oil - Domestic and Export Markets 2026 BPD Jan’26 Feb’26 Mar’26 Apr’26 May’26 Jun’26 Jul’26 Aug’26 Sep’26 Oct’26 Nov’26 Dec’26 ... Exports 2,125,295 2,167,672 2,462,665 2,518,931 2,402,899 2,230,426 1,924,566 2,011,175 2,178,429 2,296,922 2,144,680 ... Outbound Crude Oil - Domestic and Export Markets 2025 BPD ... Exports 2,410,546 2,341,867 2,342,595 2,181,462 2,156,680 2,239,314 2,022,517 2,228,194 2,254,031 2,227,433 2,218,791 2,088,258"
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"The Port of Corpus Christi counted crude exports of 2,144,680 barrels a day in November 2026, against 2,218,791 a year before. October was 2,296,922, and April, the highest month of the year so far, 2,518,931.\" is done, and nothing later changed it: November is the latest month the port has published.",
+   "url": "https://portofcc.com/transparency/by-the-numbers/outbound-crude-oil-domestic-and-export-markets/",
+   "said": "Sep’26 Oct’26 Nov’26 Dec’26 ... Exports 2,125,295 2,167,672 2,462,665 2,518,931 2,402,899 2,230,426 1,924,566 2,011,175 2,178,429 2,296,922 2,144,680"
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-11-09: DHT Holdings said its very large crude carriers earned USD 167,100 a day on the spot market in the third quarter of 2026, against 38,700 a year before, and that 68% of its spot days in the fourth quarter were booked at an average of USD 579,900 a day.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1331284/000114036126042813/ef20080524_ex99-1.htm",
+   "said": "DHT Holdings, Inc. (NYSE: DHT) (“DHT” or the “Company”) today announced ... Q3 2026 Q2 2026 Q1 2026 Q4 2025 Q3 2025 2025 2024 ... VLCC spot rate per day $ 167,100 $ 162,600 $ 91,700 $ 69,500 $ 38,700 ... Thus far in the fourth quarter of 2026, 68% of the available VLCC spot days have been booked at an average rate of $579,900 per day on a discharge-to-discharge basis."
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"DHT Holdings said its very large crude carriers earned USD 167,100 a day on the spot market in the third quarter of 2026, against 38,700 a year before, and that 68% of its spot days in the fourth quarter were booked at an average of USD 579,900 a day.\" is still open as of 2026-11-09: The fourth quarter was still running: 630 of its 930 spot days were booked.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1331284/000114036126042813/ef20080524_ex99-1.htm",
+   "said": "Total spot days for the quarter 930 Spot days booked to date 630 Average spot rate booked to date ($/day) $ 579,900"
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-05-08: Enbridge said its Ingleside terminal near Corpus Christi loaded 415,420,684 barrels of crude in 2025, about 1.13 million barrels a day, and was shipping 25% of the crude that leaves the US Gulf Coast.",
+   "url": "https://www.enbridge.com/stories/2026/may/enbridge-ingleside-energy-center-more-exports-extra-storage-larger-import-volumes",
+   "said": "currently shipping 25% of crude from the USGC ... In 2025, EIEC loaded 415,420,684 barrels of crude, an average of about 1.13 million barrels per day."
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"Enbridge said its Ingleside terminal near Corpus Christi loaded 415,420,684 barrels of crude in 2025, about 1.13 million barrels a day, and was shipping 25% of the crude that leaves the US Gulf Coast.\" was followed on 2026-07-28: Enbridge gave the terminal's export capacity as 2.4 million barrels a day, so the pace of 2025 would fill a little under half of it.",
+   "url": "https://www.enbridge.com/~/media/enb/documents/factsheets/fs_energyinfrastructureassets.pdf",
+   "said": "Last Updated: July 28, 2026 ... Export capacity: 2.4 million barrels per day"
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-10-29: Enterprise Products reported crude volumes at its marine terminals of 926 thousand barrels a day in the third quarter, against 720 thousand a year before.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000028/epd-20261029xex991q.htm",
+   "said": "Total crude oil marine terminal volumes were 926 MBPD in the third quarter of 2026 compared to 720 MBPD in the third quarter of 2025."
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"Enterprise Products reported crude volumes at its marine terminals of 926 thousand barrels a day in the third quarter, against 720 thousand a year before.\" is done, and nothing later changed it: Over the nine months the count was 974 thousand barrels a day against 757 thousand. Most of the third quarter's rise, 163 thousand, came at its terminal on the Houston Ship Channel, where loading and other revenue rose.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000031/epd-20260930.htm",
+   "said": "Crude oil marine terminal volumes (MBPD) 926 720 974 757 ... Gross operating margin from crude oil activities at EHT increased $6 million quarter-to-quarter primarily due to higher loading and other revenues. Crude oil marine terminal volumes at EHT increased 163 MBPD quarter-to-quarter."
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-11-05: Energy Transfer reported 4,167 thousand barrels a day of crude through all its terminals in the third quarter of 2026, against 4,262 thousand a year before, as its customers on the Gulf Coast moved less. Over the nine months it was 4,533 against 4,500, helped by oil from the strategic reserve and demand for crude exports.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000070/et-20260930.htm",
+   "said": "Crude oil terminal volumes (MBbls/d) 4,167 4,262 (95) 4,533 4,500 33 ... Crude terminal volumes were lower for the three-month period due to lower customer throughput at our Gulf Coast Terminals, but higher for the nine-month period due to higher customer throughput related to strategic petroleum reserve releases and crude export demand at our Gulf Coast terminals."
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"Energy Transfer reported 4,167 thousand barrels a day of crude through all its terminals in the third quarter of 2026, against 4,262 thousand a year before, as its customers on the Gulf Coast moved less. Over the nine months it was 4,533 against 4,500, helped by oil from the strategic reserve and demand for crude exports.\" is done, and nothing later changed it: The third quarter is the latest published.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000070/et-20260930.htm",
+   "said": "Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 Change 2026 2025 Change ... Crude oil terminal volumes (MBbls/d) 4,167 4,262 (95) 4,533 4,500 33"
+  },
+  {
+   "id": "e13",
+   "claim": "on 2026-06-30: STAX Engineering, which captures the exhaust of ships at berth, took a USD 150 million financing commitment from Bain Capital to build for tankers in California; part of it refinances existing debt.",
+   "url": "https://www.staxengineering.com/stax-hub/stax-engineering-150m-financing-bain-capital-maritime-emissions-capture-carb-2027/",
+   "said": "today announced a $150 million financing commitment from Bain Capital's Private Capital Group to fund contracted builds through 2027 ... With this financing, we can build the capacity needed to serve our Northern California tanker customers ... Bain Capital is serving as the sole financing partner on the transaction, which refinances STAX's existing debt and provides new capital investment"
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"STAX Engineering, which captures the exhaust of ships at berth, took a USD 150 million financing commitment from Bain Capital to build for tankers in California; part of it refinances existing debt.\" is done, and nothing later changed it: The commitment was announced as made, for builds through 2027.",
+   "url": "https://www.staxengineering.com/stax-hub/stax-engineering-150m-financing-bain-capital-maritime-emissions-capture-carb-2027/",
+   "said": "today announced a $150 million financing commitment from Bain Capital's Private Capital Group to fund contracted builds through 2027"
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-10-01: The Environmental Protection Agency proposed air permits for the Blue Marlin crude export port off Cameron Parish, Louisiana, which could load about 80,000 barrels an hour, about 605 million barrels a year. The agency called its own review one part of the port's permitting.",
+   "url": "https://www.epa.gov/newsreleases/epa-proposes-action-unleash-american-energy-gulf-america",
+   "said": "EPA) proposed air permits to allow for construction on the Blue Marlin Offshore Port in the Gulf of America off the coast of Cameron Parish, Louisiana. If finalized as proposed, EPA’s actions will enable Blue Marlin to export around 80,000 barrels of crude oil per hour resulting in around 605 million barrels per year. ... EPA’s review and issuance of air permits is just one part of the overall permitting process for the Blue Marlin Deepwater Port."
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"The Environmental Protection Agency proposed air permits for the Blue Marlin crude export port off Cameron Parish, Louisiana, which could load about 80,000 barrels an hour, about 605 million barrels a year. The agency called its own review one part of the port's permitting.\" is still open as of 2026-10-01: The two air permits were drafts, open to public comment for 30 days once published.",
+   "url": "https://www.epa.gov/newsreleases/epa-proposes-action-unleash-american-energy-gulf-america",
+   "said": "EPA is proposing two draft permits: a Prevention of Significant Deterioration preconstruction permit and a title V federal operating permit. ... EPA will accept public comments for 30 days following publication of the proposal."
+  },
+  {
+   "id": "e15",
+   "claim": "on 2026-07-16: The Maritime Administration and the Coast Guard published the final environmental statement for the Blue Marlin crude export port, about 99 miles off Louisiana and able to load about 2 million barrels a day.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-16/html/2026-14336.htm",
+   "said": "announce the availability of the Final Environmental Impact Statement (FEIS) for the Blue Marlin Offshore Port (BMOP) Deepwater Port license application for the export of oil from the United States to nations abroad. ... approximately 99 statute miles off the coast of Cameron Parish, Louisiana ... The maximum volume of loading VLCCs or other crude oil carriers would be approximately 2 million barrels per day, 365 days per year."
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"The Maritime Administration and the Coast Guard published the final environmental statement for the Blue Marlin crude export port, about 99 miles off Louisiana and able to load about 2 million barrels a day.\" was followed on 2026-10-01: The Environmental Protection Agency proposed the port's air permits.",
+   "url": "https://www.epa.gov/newsreleases/epa-proposes-action-unleash-american-energy-gulf-america",
+   "said": "EPA) proposed air permits to allow for construction on the Blue Marlin Offshore Port in the Gulf of America off the coast of Cameron Parish, Louisiana."
+  }
+ ]
+}

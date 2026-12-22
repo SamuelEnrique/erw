@@ -1,0 +1,38 @@
+{
+ "by": "second reader, tc_s1",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "wrong",
+   "why": "The page is John Arnold's biography: co-founder and chairman of Grid United, a developer; it does not say the company is privately held."
+  },
+  "c4.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.status": {
+   "mark": "wrong",
+   "why": "The page is a privacy policy that only names 'GridUnity, Inc., a New Jersey company'; it says nothing of being privately held, and 'Inc.' is no proof. No later page read says otherwise."
+  },
+  "c5.owner": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

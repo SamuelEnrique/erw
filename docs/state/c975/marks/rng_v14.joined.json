@@ -1,0 +1,22 @@
+{
+ "by": "second reader, rng_v14",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.round": {
+   "mark": "wrong",
+   "why": "Only the words 'part at closing' fail: the filing's management discussion says a portion of the USD 166.2 million went in at closing, but Note 13 of the same filing says the remaining USD 166.2 million will be contributed over a period of time, and the cash received to 30 September (USD 294.4 million net of fees, USD 66.0 million of it on 25 August 2026) leaves USD 228.4 million for the closing, which is the USD 233.8 million less the USD 5.4 million of fees and nothing more; the USD 400 million, 30%, USD 233.8 million, USD 57.9 million, the date and HASI are all right, and the cell stands if it says the other USD 166.2 million goes in over time, USD 66.0 million of it on 25 August 2026."
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

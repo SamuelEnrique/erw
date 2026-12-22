@@ -1,0 +1,238 @@
+{
+ "by": "second reader, uranium_v10",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "wrong",
+   "why": "The page gives the company's backlog as $7.0 billion on 30 September 2026; $6.2 billion is the LEU segment alone (Technical Solutions holds $0.8 billion more), so 'its orders stood at USD 6.2 billion' is not the company's figure. The rest of the cell stands."
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": "Right as the company's own dated timetable; the NRC's letter of 29 October 2026 (e9.state) now estimates April 2028 for the license, later than the 2027 it counts on."
+  },
+  "c5.role": {
+   "mark": "wrong",
+   "why": "The page says Fluor and the subsidiary worked 'toward a Class 4 cost estimate'; it does not say it is the first estimate, and the company's 10-K says a conceptual study was already completed. The production and cost figures stand."
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.round": {
+   "mark": "wrong",
+   "why": "The amount is disclosed: two pages opened on 22 December 2026 (thesaasnews.com and techflowpost.com, the second citing Fortune) give a $16.5 million Series A led by Blockchain Capital, with Portal Ventures and Apeiron Investment Group, announced 5 November 2026 and completed in October 2026. The cited post gives only its own date and 'we invested', no round, amount or closing day."
+  },
+  "c9.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.role": {
+   "mark": "wrong",
+   "why": "The page lists 'Storage Providers & Locations: Cameco (Canada); ConverDyn (U.S.); Orano (France)' and nowhere says the uranium is kept at conversion plants. The pounds, the day, the countries and 'largest' stand."
+  },
+  "c10.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "wrong",
+   "why": "The page's text does say $76.01 for the 13% bought under spot contracts, but the table it cites (Table 7) gives $75.83 for all spot purchases (5,998 thousand pounds, the 13%) and $76.01 only for the part delivered as U3O8; Table S1b, the page cited in e2.state, also gives $75.83. The other figures stand."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "wrong",
+   "why": "The page says Centrus's first new centrifuges are expected in 2029, not that the new US capacity is not built: Urenco USA's release of 17 December 2026, on this same sheet, says seven new cascades have started at its New Mexico plant, 350,000 SWU of them in 2026."
+  },
+  "e4": {
+   "mark": "wrong",
+   "why": "The page names American Centrifuge Operating but never names Centrus, so 'Centrus's subsidiary' is an owner this page does not give (the Centrus 10-Q cited in e4.state does give it). The rest of the cell stands."
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "wrong",
+   "why": "The 10% limit is the page's description of the commercial plant as licensed in 2007; the same page says that same license, SNM-2011, was later amended to allow HALEU enriched to 19.75% in the 16-machine cascade, so the license is not for at most 10% today. The page also says the two requests under review are about security plans, which the cell leaves out."
+  },
+  "e11": {
+   "mark": "wrong",
+   "why": "The page makes the 2030 target subject to licensing, feasibility assessment, market conditions and a final investment decision; showing Technology Readiness Level 7 is given as what GLE is focused on, not as a condition of the target. The page also does not name Paducah or Kentucky (the NRC release in e11.state does)."
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "wrong",
+   "why": "The order lists section 111 among the waived provisions but never says what it covers, and the word uranium is not on the page, so 'its section 111, on Russian uranium' is not given there. The rest of the cell stands."
+  },
+  "e13.state": {
+   "mark": "wrong",
+   "why": "In a cell about Russian uranium it says duties of up to 500% on Russian goods could follow, but the next sentence of the page says the Graham Act excludes uranium from those duties; only ancillary goods shipped with it could be hit."
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "wrong",
+   "why": "The figures are as the page gives them, but the page opens with EIA's notice that it is reviewing the report's data for inconsistencies and will repost it, which the cell leaves out, so 243,673 pounds and 78% are not settled. The page also does not say the White Mesa mill is in Utah (the annual report does)."
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "wrong",
+   "why": "The page gives a third, larger deferral that the cell leaves out: in October 2026 the company put off another 300,000 pounds from the fourth quarter of 2026 to 2029, so 600,000 pounds were deferred in all, 150,000 to 2027 and 450,000 to 2029."
+  },
+  "e20": {
+   "mark": "wrong",
+   "why": "The cited 10-Q never names Centrus, so 'buys enrichment from Centrus' is not on this page (the Centrus release of 6 August 2026 in e8 gives a signed supply contract). The IPO's day, shares, price and proceeds stand."
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "by": "second reader, curt_v15",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "wrong",
+   "why": "The page holds every fact given (2.2 million customers, eight states, the merger, electric generation and transmission), but the line and the page say nothing of curtailed or surplus wind or solar power, so it is not what the company does in this niche."
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

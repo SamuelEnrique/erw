@@ -1,0 +1,367 @@
+{
+ "key": "rng",
+ "niche": "Renewable natural gas for transport (D3 RINs)",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Constellation: what it does in the niche: Power producer and energy supplier that agreed in May 2026 to buy a minority interest in five RNG plants of Pine Creek RNG. The agreement only creates the framework for the two to develop about 3.0 million MMBtu (million British thermal units) of RNG a year more. (as of 2026-05-14)",
+   "url": "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html",
+   "said": "Constellation's purchase of a minority equity interest in five operating Pine Creek RNG production facilities. ... and the agreement creates the framework for Constellation and Pine Creek to develop approximately 3.0 million MMBtus annually of additional RNG production."
+  },
+  {
+   "id": "c2.role",
+   "claim": "DTE Vantage: what it does in the niche: DTE Energy's business outside its utilities. It has stakes in, and runs, twenty-two gas recovery sites in ten states that take methane from landfills and farms: the gas makes power or replaces fossil fuel in industry, and certain sites refine it into RNG that earns federal and California credits. It also sells energy services to industry. (as of 2025-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634026000054/dte-20251231.htm",
+   "said": "DTE Vantage has ownership interests in, and operates, twenty-two gas recovery sites in ten states. The sites recover methane from landfills and agricultural businesses and convert the gas to generate electricity and replace fossil fuels in industrial and manufacturing operations. Certain sites also refine the methane to produce pipeline-quality gas and generate environmental attributes ... (LCFS) and the federal Renewable Fuel Standard (RFS)"
+  },
+  {
+   "id": "c2.status",
+   "claim": "DTE Vantage: is Subsidiary, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000119312526448536/d143691d8k.htm",
+   "said": "DTE Energy Resources, LLC (d/b/a DTE Vantage), a Delaware limited liability company and wholly owned subsidiary of DTE"
+  },
+  {
+   "id": "c2.owner",
+   "claim": "DTE Vantage: is owned by DTE Energy (NYSE: DTE), which has agreed to sell it to a company owned by institutional investors advised by J.P. Morgan Asset Management's infrastructure group",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000119312526448536/d143691d8k.htm",
+   "said": "to acquire from DTE all of the issued and outstanding equity interests in DTE Energy Resources, LLC (d/b/a DTE Vantage), a Delaware limited liability company and wholly owned subsidiary of DTE ... Buyer is owned by institutional investors advised by the Global Infrastructure group at J.P. Morgan Asset Management."
+  },
+  {
+   "id": "c3.role",
+   "claim": "Gevo: what it does in the niche: Ethanol and jet fuel company that also makes RNG from the manure of dairy cows in northwest Iowa: 91,729 MMBtu (million British thermal units) in the third quarter of 2026, against 92,396 a year before. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1392380/000162828026072717/gevo_q3x2026-ex991x8k.htm",
+   "said": "Gevo produced 91,729 MMBtu of RNG during the third quarter of 2026, compared to 92,396 MMBtu in the same quarter last year."
+  },
+  {
+   "id": "c3.status",
+   "claim": "Gevo: is Public, listed as Nasdaq: GEVO, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1392380/000162828026074966/gevo_rngxcixscorex2027xout.htm",
+   "said": "Gevo, Inc. (NASDAQ: GEVO)"
+  },
+  {
+   "id": "c4.role",
+   "claim": "Amp Americas: what it does in the niche: Develops and runs RNG plants on dairy farms, and also sources and markets RNG: eight facilities take the waste of more than 150,000 cows at 12 dairies. (as of 2026-12-21)",
+   "url": "https://www.ampamericas.com/",
+   "said": "Eight facilities across a broad geographic range ... 12 dairies Processing waste from over 150,000 cows ... Amp Americas develops and operates on-farm dairy RNG projects, sources and markets RNG"
+  },
+  {
+   "id": "c4.status",
+   "claim": "Amp Americas: is Private, today",
+   "url": "https://www.ampamericas.com/our-team",
+   "said": "its capital sponsors EIV Capital and Generate Capital ... EIV Capital, LLC is a Houston-based private equity firm"
+  },
+  {
+   "id": "c4.owner",
+   "claim": "Amp Americas: its named investors include EIV Capital and Generate Capital, its capital sponsors",
+   "url": "https://www.ampamericas.com/our-team",
+   "said": "Amp Americas secured a new $400M commitment from its capital sponsors EIV Capital and Generate Capital"
+  },
+  {
+   "id": "c4.round",
+   "claim": "Amp Americas: its latest funding round is Commitment from its existing sponsors for more dairy RNG, USD 400 million, 2023, from EIV Capital and Generate Capital",
+   "url": "https://www.ampamericas.com/our-team",
+   "said": "2023 Amp Americas secured a new $400M commitment from its capital sponsors EIV Capital and Generate Capital to continue investing in dairy RNG operations"
+  },
+  {
+   "id": "c5.role",
+   "claim": "Vision RNG: what it does in the niche: Develops, builds, owns and runs plants that turn landfill gas into RNG. Peaks Renewables bought the Laurel Ridge plant in Kentucky, which Vision RNG had created, in December 2026. (as of 2026-12-07)",
+   "url": "https://peaksrenewables.com/news/2026/12/07/peaks-renewables-acquires-laurel-ridge-renewable-natural-gas-facility",
+   "said": "announced the acquisition of the Laurel Ridge renewable natural gas (RNG) facility in Lily, Laurel County, Kentucky ... the strong foundation Vision RNG created"
+  },
+  {
+   "id": "c5.status",
+   "claim": "Vision RNG: is Private, today",
+   "url": "https://visionrng.com/",
+   "said": "We are backed by Vision Ridge Partners, a leading investment firm"
+  },
+  {
+   "id": "c5.owner",
+   "claim": "Vision RNG: its named investors include Vision Ridge Partners, an investment firm that backs it",
+   "url": "https://visionrng.com/",
+   "said": "We are backed by Vision Ridge Partners, a leading investment firm"
+  },
+  {
+   "id": "c6.owner",
+   "claim": "Viridi Energy: is owned by Warburg Pincus and Green Rock Energy Partners",
+   "url": "https://viridirng.com/article/viridi_closes_structured_equity_investment_with_hasi_to_advance_marathon_rng_facility",
+   "said": "Viridi Energy (\"Viridi\"), a portfolio company of Warburg Pincus and Green Rock Energy Partners"
+  },
+  {
+   "id": "c7.role",
+   "claim": "Sagepoint Energy: what it does in the niche: Turns landfill gas and dairy waste into pipeline-quality RNG, and runs a trucking arm, Sagepoint Logistics, that burns it: 60 more RNG trucks doubled the fleet to 120 in September 2026. (as of 2026-09-22)",
+   "url": "https://www.sagepointenergy.com/post/sagepoint-logistics-doubles-its-fleet-with-60-rng-powered-trucks-to-meet-growing-demand",
+   "said": "addition of 60 heavy-duty Renewable Natural Gas (RNG) trucks powered by the Cummins X15N ... engine, doubling its low-carbon fleet to 120 vehicles"
+  },
+  {
+   "id": "c7.status",
+   "claim": "Sagepoint Energy: is Private, today",
+   "url": "https://www.sagepointenergy.com/who-we-are",
+   "said": "Sagepoint Energy is a portfolio company of funds managed by Ares Management's Infrastructure Opportunities strategy (\"Ares\")"
+  },
+  {
+   "id": "c7.owner",
+   "claim": "Sagepoint Energy: is owned by Funds managed by Ares Management's Infrastructure Opportunities strategy (majority owner), with an unregulated affiliate of NorthWestern Energy as a minority investor",
+   "url": "https://www.sagepointenergy.com/who-we-are",
+   "said": "Ares serves as majority owner of the platform. In addition, an unregulated affiliate of NorthWestern Energy (\"NorthWestern\") executed a minority investment in Sagepoint Energy."
+  },
+  {
+   "id": "c7.round",
+   "claim": "Sagepoint Energy: its latest funding round is Senior secured financing of its trucking arm, Sagepoint Logistics, not disclosed, 2026-08-05, from Power Sustainable Infrastructure Credit",
+   "url": "https://www.sagepointenergy.com/post/sagepoint-logistics-closes-financing-to-expand-rng-fueled-logistics-platform",
+   "said": "August 5, 2026 ... Sagepoint Logistics (\"Sagepoint\"), a subsidiary of Sagepoint Energy, announced today it has closed a senior secured financing with Power Sustainable Infrastructure Credit Manager L.P."
+  },
+  {
+   "id": "c8.round",
+   "claim": "Novilla RNG, LLC: its latest funding round is Senior secured financing, USD 45 million, 2026-06-29, from Power Sustainable Infrastructure Credit",
+   "url": "https://powersustainable.com/en/news/power-sustainable-infrastructure-credit-closes-senior-secured-financing-for-novilla-rngs-dairy-renewable-natural-gas-platform/",
+   "said": "June 29, 2026 - Power Sustainable Infrastructure Credit (\"PSIC\") recently closed a US$45 million senior secured financing for Novilla RNG"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-12-16: The House of Representatives rejected, by 301 votes to 117, a bill against the place of corn ethanol in the Renewable Fuel Standard, H.R. 11115. Its first version would have ended the whole standard, on which D3 credits rest, by 2034.",
+   "url": "https://www.rngcoalition.com/news",
+   "said": "The U.S. House of Representatives on Dec. 16 rejected a bill that aimed to prevent corn ethanol from participating in the Renewable Fuel Standard by a vote of 117 to 301. ... H.R. 11115, was introduced on Nov. 19 ... The initial version of the bill aimed to completely phase out and terminate the RFS by 2034"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"The House of Representatives rejected, by 301 votes to 117, a bill against the place of corn ethanol in the Renewable Fuel Standard, H.R. 11115. Its first version would have ended the whole standard, on which D3 credits rest, by 2034.\" is done, and nothing later changed it: The bill failed in the House.",
+   "url": "https://ethanolrfa.org/media-and-news/category/news-releases/article/2026/12/rfa-thanks-house-for-rejecting-attack-on-renewable-fuel-standard",
+   "said": "overwhelmingly failed on a bipartisan basis in the House on a vote of 117-301"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-11-05: DTE Energy agreed to sell DTE Vantage, its business outside the utilities, for USD 2,970,672,573 before adjustments, to a company owned by institutional investors whom J.P. Morgan Asset Management's infrastructure group advises. The price covers more than RNG: DTE Vantage also sells electricity and energy services to industry, and the filing gives no separate price for the gas.",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000119312526448536/d143691d8k.htm",
+   "said": "Buyer has agreed to acquire from DTE all of the issued and outstanding equity interests in DTE Energy Resources, LLC (d/b/a DTE Vantage) ... for a purchase price of $2,970,672,573, subject to certain adjustments ... DTE Vantage is comprised primarily of renewable energy projects that sell electricity and pipeline-quality gas and projects that deliver custom energy solutions to industrial, commercial and institutional customers. Buyer is owned by institutional investors advised by the Global Infrastructure group at J.P. Morgan Asset Management."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"DTE Energy agreed to sell DTE Vantage, its business outside the utilities, for USD 2,970,672,573 before adjustments, to a company owned by institutional investors whom J.P. Morgan Asset Management's infrastructure group advises. The price covers more than RNG: DTE Vantage also sells electricity and energy services to industry, and the filing gives no separate price for the gas.\" is still open as of 2026-11-05: DTE expects the sale to close in the first half of 2027.",
+   "url": "https://www.dteenergy.com/us/en/newsroom/2026/DTE-Energy-reports-third-quarter-2026-accomplishments,-investments-and-earnings-.html",
+   "said": "Nov. 5, 2026 ... has entered into an agreement to sell its non-utility DTE Vantage business1 for approximately $3 billion ... with the sale expected to close in the first half of 2027"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-12-14: Fortistar, the controlling owner of OPAL Fuels, bought 28,281 of OPAL's Class A shares in the open market at an average of USD 0.69 each, in trades between USD 0.60 and USD 0.85. On 11 December 2026 it had paid an average of USD 0.91.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000121390026129834/xslSCHEDULE_13D_X02/primary_doc.xml",
+   "said": "83.4 % ... On December 11, 2026, Fortistar LLC purchased 25,000 shares of Class A common stock in open-market transactions at a weighted average purchase price of $0.91 per share. ... On December 14, 2026, Fortistar LLC purchased 28,281 shares of Class A common stock in open-market transactions at a weighted average purchase price of $0.69 per share. The shares were purchased in multiple transactions at prices ranging from $0.60 to $0.85 per share, inclusive."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Fortistar, the controlling owner of OPAL Fuels, bought 28,281 of OPAL's Class A shares in the open market at an average of USD 0.69 each, in trades between USD 0.60 and USD 0.85. On 11 December 2026 it had paid an average of USD 0.91.\" is done, and nothing later changed it: Fortistar's own holding of Class A shares stood at 991,806 after the purchase.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026079454/xslF345X06/wk-form4_1797423204.xml",
+   "said": "12/14/2026 P 28,281 A $0.69(1) 991806 I Through Fortistar LLC"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2025-07-01: California's amended Low Carbon Fuel Standard took effect, with an end to the extra credits that dairy and swine manure projects earn for methane kept out of the air. For a project that breaks ground after 31 December 2029 they stop on 31 December 2040 where the RNG fuels trucks. Pathways certified before the rule took effect may have three ten-year periods; those certified after it and before 1 January 2030 may have two.",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2024/lcfs2024/fro_atta-1.pdf",
+   "said": "certified before the effective date of the regulation, is limited to three consecutive ... certified on or after the effective date of the regulation and before January 1, 2030, is limited to two consecutive 10-year crediting periods ... For pathways for bio-CNG, bio-LNG, and bio-L-CNG used in CNG vehicles associated with projects that break ground after December 31, 2029, the Executive Officer shall only approve avoided methane crediting through December 31, 2040."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"California's amended Low Carbon Fuel Standard took effect, with an end to the extra credits that dairy and swine manure projects earn for methane kept out of the air. For a project that breaks ground after 31 December 2029 they stop on 31 December 2040 where the RNG fuels trucks. Pathways certified before the rule took effect may have three ten-year periods; those certified after it and before 1 January 2030 may have two.\" is done, and nothing later changed it: The regulation has been in force since 1 July 2025.",
+   "url": "https://ww2.arb.ca.gov/rulemaking/2024/lcfs2024",
+   "said": "The effective date of the regulation is July 1, 2025."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-04-01: EPA's monthly count of cellulosic (D3) RINs cannot be compared directly across 1 January 2025, when a change of rule took effect. RINs for RNG are now generated when the gas enters a commercial pipeline; before, they had to wait until the gas was shown to have been used as transport fuel, and they surged at year-end. December 2024 was the last month counted the old way. A RIN can still be used for compliance only once the gas has served as transport fuel.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-01/pdf/2026-06275.pdf",
+   "said": "RIN generation typically ... slows early in the year and surges at ... year-end. Early 2025 departed from this ... a commercial pipeline ... only once the gas is used as ... Prior to these regulatory changes, which went ... into effect on January 1, 2025, RINs for CNG/LNG ... derived from biogas could not be generated until ... used as transportation fuel"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"EPA's monthly count of cellulosic (D3) RINs cannot be compared directly across 1 January 2025, when a change of rule took effect. RINs for RNG are now generated when the gas enters a commercial pipeline; before, they had to wait until the gas was shown to have been used as transport fuel, and they surged at year-end. December 2024 was the last month counted the old way. A RIN can still be used for compliance only once the gas has served as transport fuel.\" is done, and nothing later changed it: The new way of counting has applied since 1 January 2025.",
+   "url": "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf",
+   "said": "RNG RINs are now generated prior to use as a transportation fuel, and such RINs are not separated"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-03-27: About 93% of the cellulosic (D3) RINs generated in 2025 came from RNG and other renewable natural gas used in vehicles, by EPA's analysis for its final rule. Ethanol made from the fiber of corn kernels supplied relatively small volumes beside it. All D3 RINs rose from about 33 million in 2014 to more than one billion in 2025.",
+   "url": "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf",
+   "said": "increasing from approximately 33 million RINs in 2014 to over 1 billion RINs in 2025 ... with around 93% of all cellulosic RINs generated under the RFS program in 2025 attributed to renewable CNG/LNG. ... relatively smaller volumes of cellulosic ethanol produced from corn kernel fiber"
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"About 93% of the cellulosic (D3) RINs generated in 2025 came from RNG and other renewable natural gas used in vehicles, by EPA's analysis for its final rule. Ethanol made from the fiber of corn kernels supplied relatively small volumes beside it. All D3 RINs rose from about 33 million in 2014 to more than one billion in 2025.\" is done, and nothing later changed it: It is the analysis published with the final rule.",
+   "url": "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf",
+   "said": "with around 93% of all cellulosic RINs generated under the RFS program in 2025 attributed to renewable CNG/LNG"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-03-27: EPA announced its final Renewable Fuel Standard volumes for 2026 and 2027: 1.36 billion cellulosic RINs for 2026 and 1.43 billion for 2027, with nothing added to the cellulosic volumes for exempted small refineries. The same rule cut the 2025 cellulosic requirement to 1.21 billion because too little was produced. It also ended the standing of renewable electricity as a fuel that can qualify, the so-called eRINs.",
+   "url": "https://www.epa.gov/renewable-fuel-standard/final-renewable-fuel-standards-2026-and-2027",
+   "said": "On March 27, 2026, EPA announces a final rule to establish required Renewable Fuel Standard volumes and percentage standards for 2026 and 2027 ... This rule also partially waives the 2025 cellulosic biofuel volume requirement and revises the associated percentage standard due to a shortfall in cellulosic biofuel production. ... Cellulosic biofuel 1.21 1.36 1.43 0 0 1.36 1.43 ... All volumes in billion RINs. ... removing renewable electricity as a qualifying renewable fuel under the RFS program (eRINs)"
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"EPA announced its final Renewable Fuel Standard volumes for 2026 and 2027: 1.36 billion cellulosic RINs for 2026 and 1.43 billion for 2027, with nothing added to the cellulosic volumes for exempted small refineries. The same rule cut the 2025 cellulosic requirement to 1.21 billion because too little was produced. It also ended the standing of renewable electricity as a fuel that can qualify, the so-called eRINs.\" was followed on 2026-10-13: EPA proposed to revise other volumes of the rule for exempted small refineries; the cellulosic standards stay at 0.79% for 2026 and 0.84% for 2027 in the proposal.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-16/pdf/2026-21155.pdf",
+   "said": "The EPA did not establish SRE reallocation ... volumes for cellulosic biofuel for the reasons ... Percentage Standard: Cellulosic biofuel ... 0.79% 0.84% 0.79% 0.84% 0.79% 0.84%"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-05-30: OPAL Fuels put about USD 8.0 million into the company that borrows under its credit facility, so that the borrower would keep to certain financial covenants.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm",
+   "said": "On May 30, 2026, OPAL Fuels Inc. exercised its right ... to contribute approximately $8.0 million to the Borrower in order for the Borrower to maintain compliance with certain financial covenants under its credit facility."
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"OPAL Fuels put about USD 8.0 million into the company that borrows under its credit facility, so that the borrower would keep to certain financial covenants.\" was followed on 2026-09-30: OPAL met the loan's financial covenants at 30 September 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm",
+   "said": "As of September 30, 2026, we are in compliance with the financial covenants under the OPAL Term Loan."
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-11-09: OPAL Fuels said the Section 45Z tax credit was the main reason its cost of making RNG fell in 2026. The credit took USD 7.9 million off the cost in the third quarter, net of some certificate and transaction costs, and USD 18 million over the first nine months.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm",
+   "said": "The decrease was primarily attributable to $7.9 million 45z (net of RECs and transaction costs) ... for the nine months ended September 30, 2026 ... The decrease was primarily attributable to $18 million of 45z"
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"OPAL Fuels said the Section 45Z tax credit was the main reason its cost of making RNG fell in 2026. The credit took USD 7.9 million off the cost in the third quarter, net of some certificate and transaction costs, and USD 18 million over the first nine months.\" is done, and nothing later changed it: It is the latest quarter OPAL has reported.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm",
+   "said": "for the three months ended September 30, 2026"
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-08-05: Sagepoint Logistics, the trucking arm of the RNG producer Sagepoint Energy, closed a senior secured financing with Power Sustainable Infrastructure Credit to buy 60 heavy trucks for its fleet, which runs on RNG, and the equipment to fuel them. The amount was not disclosed.",
+   "url": "https://www.sagepointenergy.com/post/sagepoint-logistics-closes-financing-to-expand-rng-fueled-logistics-platform",
+   "said": "August 5, 2026 ... Sagepoint Logistics (\"Sagepoint\"), a subsidiary of Sagepoint Energy, announced today it has closed a senior secured financing with Power Sustainable Infrastructure Credit Manager L.P. ... The financing funds the acquisition of a dedicated fleet of 60 Class 8 heavy-duty trucks and related fueling infrastructure"
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"Sagepoint Logistics, the trucking arm of the RNG producer Sagepoint Energy, closed a senior secured financing with Power Sustainable Infrastructure Credit to buy 60 heavy trucks for its fleet, which runs on RNG, and the equipment to fuel them. The amount was not disclosed.\" was followed on 2026-09-22: Sagepoint Logistics announced the addition of 60 RNG trucks, which doubled its fleet to 120 vehicles.",
+   "url": "https://www.sagepointenergy.com/post/sagepoint-logistics-doubles-its-fleet-with-60-rng-powered-trucks-to-meet-growing-demand",
+   "said": "September 22, 2026 ... addition of 60 heavy-duty Renewable Natural Gas (RNG) trucks powered by the Cummins X15N ... engine, doubling its low-carbon fleet to 120 vehicles"
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-12-07: Peaks Renewables, a subsidiary of Summit Utilities, announced that it had bought the Laurel Ridge landfill RNG facility in Laurel County, Kentucky, which can make about 525,000 MMBtu (million British thermal units) of RNG a year. Vision RNG had created the plant. No price was given.",
+   "url": "https://peaksrenewables.com/news/2026/12/07/peaks-renewables-acquires-laurel-ridge-renewable-natural-gas-facility",
+   "said": "announced the acquisition of the Laurel Ridge renewable natural gas (RNG) facility in Lily, Laurel County, Kentucky ... produce roughly 525,000 MMBtu of RNG each year ... the strong foundation Vision RNG created"
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"Peaks Renewables, a subsidiary of Summit Utilities, announced that it had bought the Laurel Ridge landfill RNG facility in Laurel County, Kentucky, which can make about 525,000 MMBtu (million British thermal units) of RNG a year. Vision RNG had created the plant. No price was given.\" is done, and nothing later changed it: The purchase was announced as made.",
+   "url": "https://peaksrenewables.com/news/2026/12/07/peaks-renewables-acquires-laurel-ridge-renewable-natural-gas-facility",
+   "said": "announced the acquisition of the Laurel Ridge renewable natural gas (RNG) facility"
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-12-07: Waga Energy and the Dalton-Whitfield Solid Waste Authority signed an agreement for an RNG plant at the Old Dixie landfill in Dalton, Georgia, of up to 203,000 MMBtu (million British thermal units) a year. Waga finances the plant and sells the gas under an initial agreement of 20 years; the authority takes a share of the sales.",
+   "url": "https://waga-energy.com/wp-content/uploads/2026-12-07_PR-Old-Dixie_WagaEnergy_EN.pdf",
+   "said": "have signed an agreement to build an RNG production facility in Dalton, Georgia. ... designed to produce up to 203,000 MMBtu (60 GWh) of RNG per year at full capacity. ... Under an initial 20-year agreement, Waga Energy will finance the facility and market the RNG it produces; in return, the Authority will receive a share of the revenue generated by these sales."
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"Waga Energy and the Dalton-Whitfield Solid Waste Authority signed an agreement for an RNG plant at the Old Dixie landfill in Dalton, Georgia, of up to 203,000 MMBtu (million British thermal units) a year. Waga finances the plant and sells the gas under an initial agreement of 20 years; the authority takes a share of the sales.\" is still open as of 2026-12-07: The plant is not built: it is expected to start in 2028.",
+   "url": "https://waga-energy.com/wp-content/uploads/2026-12-07_PR-Old-Dixie_WagaEnergy_EN.pdf",
+   "said": "Commercial operations are expected in 2028."
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"Montauk Renewables reported its third quarter without the going concern qualification it had warned of six days earlier. It has signed a non-binding term sheet with the lender of its senior credit facility to borrow more and to put off certain debt covenant tests.\" is still open as of 2026-11-16: Montauk said it expects to win an amendment that puts off certain covenant tests for twelve months, and more shareholder money. It met its covenants at 30 September 2026; without relief from the lender it expects to be in default as of 31 December 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+   "said": "We are in compliance with the financial covenants under our New Senior Credit Facility as of September 30, 2026. ... If we are unsuccessful in obtaining relief from the Lender under our New Senior Credit Facility, we expect to be in default of the covenants thereunder as of December 31, 2026. ... we expect to be successful in obtaining an amendment to our New Senior Credit Facility to forbear and standstill certain debt covenant requirements for a period of twelve months"
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"Montauk Renewables entered a five-year senior credit facility of up to USD 200.0 million with a company of HASI, of which it had drawn USD 155.0 million by 11 March 2026, and used the proceeds to repay all its outstanding debt.\" is still open as of 2026-11-16: Montauk met its covenants at 30 September 2026. It is negotiating an amendment with the lender, on the basis of a non-binding term sheet, to borrow more and put off certain covenant tests.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+   "said": "As of September 30, 2026, the Company was in compliance with all applicable financial covenants under the New Senior Credit Facility. ... the Company is in active negotiations with the Lender of our New Senior Credit Facility and executed a non-binding term sheet for an amendment to borrow additional debt ... of which $155,000 is outstanding as of September 30, 2026."
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"The American Fuel & Petrochemical Manufacturers sued in the D.C. Circuit to challenge EPA's Renewable Fuel Standard volumes for 2026 and 2027.\" is still open as of 2026-11-16: The D.C. Circuit has joined the challenges to the rule into one case, among them suits by small refiners, refining companies, environmental groups and the RNG industry's own coalition.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+   "said": "The D.C. Circuit Court of Appeals has consolidated legal challenges of the RFS \"Set 2\" rule, including those filed by the Center for Biological Diversity, Sierra Club, Small Refineries of America, the Coalition for Renewable Natural Gas, Biogas Works for America LLC and Biogas Works Coalition, and several refining companies. On May 29, 2026, the American Fuel & Petrochemical Manufacturers (AFPM) filed a lawsuit"
+  },
+  {
+   "id": "e16.state",
+   "claim": "the event \"EPA's final rule for 2026 and 2027 found that the supply of RNG credits is held back by how much natural gas trucks and buses burn, not by how much RNG plants can make: it expects production to exceed use as transport fuel in both years. Cellulosic RINs retired because the gas went to other uses rose from 0.4 million in 2024 to 74.5 million in 2025.\" is still open as of 2026-11-16: The rule is challenged from both sides in the D.C. Circuit: by refiners, and by the RNG industry's own coalition. The court has joined the cases into one.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+   "said": "The D.C. Circuit Court of Appeals has consolidated legal challenges of the RFS \"Set 2\" rule, including those filed by the Center for Biological Diversity, Sierra Club, Small Refineries of America, the Coalition for Renewable Natural Gas, Biogas Works for America LLC and Biogas Works Coalition, and several refining companies."
+  },
+  {
+   "id": "e17.state",
+   "claim": "the event \"Constellation agreed to buy a minority equity interest in five operating RNG plants of Pine Creek RNG, in Washington, Utah, Iowa and Illinois, which make about 1.5 million MMBtu (million British thermal units) a year. The agreement also sets a framework for the two to develop about 3.0 million MMBtu a year more. No price was given.\" was followed on 2026-06-05: Pine Creek's law firm wrote on 5 June 2026 of having represented it in the sale. Neither company has published a closing date.",
+   "url": "https://www.huschblackwell.com/inthenews/husch-blackwell-advises-pine-creek-rng-in-sale-of-minority-equity-interest-in-rng-portfolio",
+   "said": "Published: June 05, 2026 ... represented Pine Creek RNG, an independent developer, owner, and operator of renewable natural gas (RNG) production assets, in the disposition of a minority equity interest in five operating RNG production facilities"
+  },
+  {
+   "id": "e18",
+   "claim": "on 2026-08-31: EPA decided 34 small refinery petitions for the 2025 compliance year of the Renewable Fuel Standard: 18 full exemptions, 11 half exemptions, three denied and two ineligible.",
+   "url": "https://www.epa.gov/renewable-fuel-standard/august-31-2026-decisions-petitions-rfs-small-refinery-exemptions",
+   "said": "On August 31, 2026, EPA announced its decisions on 34 individual small refinery exemption petitions from 34 refineries seeking an exemption from their Renewable Fuel Standard obligations for the 2025 compliance year. ... EPA is granting full (100 percent) exemptions to 18 petitions, granting partial (50 percent) exemptions to 11 petitions, denying three petitions, and determining two petitions to be ineligible."
+  },
+  {
+   "id": "e18.state",
+   "claim": "the event \"EPA decided 34 small refinery petitions for the 2025 compliance year of the Renewable Fuel Standard: 18 full exemptions, 11 half exemptions, three denied and two ineligible.\" was followed on 2026-10-13: EPA announced on 13 October 2026 a proposed rule to add the 2025 exemptions beyond what it had projected to the volumes of 2026 and 2027, either equally between the two years or all in 2027.",
+   "url": "https://www.epa.gov/renewable-fuel-standard/proposed-reallocation-additional-2025-small-refinery-exemptions",
+   "said": "On October 13, 2026, EPA announced a proposed rule to revise the existing 2026 and 2027 small refinery exemption reallocation volumes under the Renewable Fuel Standard program in response to a higher volume of 2025 SREs than previously projected when the Agency set the renewable fuel volumes and percentage standards on April 1, 2026. One approach would reallocate the additional 2025 SRE volume equally between the 2026 and 2027 SRE reallocation volumes, while the other approach would reallocate all the additional 2025 SRE volume to the 2027 SRE reallocation volume."
+  },
+  {
+   "id": "e19",
+   "claim": "on 2026-11-13: The Renewable Fuels Association urged EPA to deny a request from the governors of Alabama and Louisiana for a general waiver of the 2027 Renewable Fuel Standard requirements.",
+   "url": "https://ethanolrfa.org/media-and-news/category/news-releases/article/2026/11/rfa-to-zeldin-epa-should-promptly-deny-rfs-waiver-requests",
+   "said": "November 13, 2026 ... urged the agency to “promptly deny” a recent request from the governors of Alabama and Louisiana for a general waiver of the 2027 Renewable Fuel Standard (RFS) blending requirements."
+  },
+  {
+   "id": "e19.state",
+   "claim": "the event \"The Renewable Fuels Association urged EPA to deny a request from the governors of Alabama and Louisiana for a general waiver of the 2027 Renewable Fuel Standard requirements.\" is still open as of 2026-12-08: EPA had not ruled: on 7 December 2026 the governors of Iowa, Nebraska and South Dakota wrote to ask it to refuse.",
+   "url": "https://ethanolrfa.org/media-and-news/category/news-releases/article/2026/12/rfa-thanks-iowa-nebraska-and-south-dakota-governors-for-defending-rfs",
+   "said": "December 8, 2026 ... commended the governors of Iowa, Nebraska, and South Dakota for encouraging EPA Administrator Lee Zeldin to uphold the integrity of the Renewable Fuel Standard and deny a recent request from the governors of Louisiana and Alabama to waive RFS requirements for 2027. ... wrote in a Dec. 7 letter to Zeldin."
+  },
+  {
+   "id": "e20",
+   "claim": "on 2026-01-20: Washington's Department of Ecology opened a rulemaking on its Clean Fuels Program to carry out its 2025 law, which sets a cut of 45 percent below 2017 levels by 2038 in the life cycle greenhouse gases of transport fuels, with adoption planned for fall 2027.",
+   "url": "https://ecology.wa.gov/regulations-permits/laws-rules-rulemaking/rulemaking/wac-173-424-455-clean-fuels-program",
+   "said": "which was signed into law on May 17, 2025. ... Now, the CFS will reduce the life cycle greenhouse gas emissions from transportation fuels by 45% below 2017 levels by 2038 ... January 20 2026 Announce rulemaking (file the CR-101 form) ... Fall 2027 Adopt rule (file the CR-103 form)"
+  },
+  {
+   "id": "e20.state",
+   "claim": "the event \"Washington's Department of Ecology opened a rulemaking on its Clean Fuels Program to carry out its 2025 law, which sets a cut of 45 percent below 2017 levels by 2038 in the life cycle greenhouse gases of transport fuels, with adoption planned for fall 2027.\" is still open as of 2026-11-04: No rule is proposed yet: that is planned for spring 2027. The latest comment period, on the fuel model update, closed on 4 November 2026.",
+   "url": "https://ecology.wa.gov/regulations-permits/laws-rules-rulemaking/rulemaking/wac-173-424-455-clean-fuels-program",
+   "said": "Spring 2027 Propose rule (file the CR-102 form) ... Closed: October 14, 2026 at 12 a.m. - November 4, 2026 at 11:59 p.m. View comments submitted to Ecology on the Washington GREET model update to WA-GREET 4.0."
+  },
+  {
+   "id": "e21",
+   "claim": "on 2026-12-10: EPA counted 1,290,777,387 cellulosic (D3) RINs generated in 2026 up to its file of November 2026, whose last month is incomplete: 1,244,390,333 from fuel made in the United States and 46,387,054 from imports.",
+   "url": "https://www.epa.gov/system/files/other-files/2026-12/generationbreakout-nov2026.csv",
+   "said": "2026 | 3 | 1244390333 | 46387054 | 0 | 1290777387"
+  },
+  {
+   "id": "e21.state",
+   "claim": "the event \"EPA counted 1,290,777,387 cellulosic (D3) RINs generated in 2026 up to its file of November 2026, whose last month is incomplete: 1,244,390,333 from fuel made in the United States and 46,387,054 from imports.\" is still open as of 2026-12-10: The year requires 1.36 billion, by EPA's rule of 27 March 2026; the count of the whole year is not out.",
+   "url": "https://www.epa.gov/renewable-fuel-standard/final-renewable-fuel-standards-2026-and-2027",
+   "said": "On March 27, 2026, EPA announces a final rule to establish required Renewable Fuel Standard volumes ... Cellulosic biofuel 1.21 1.36 1.43"
+  },
+  {
+   "id": "e22",
+   "claim": "on 2026-12-10: Not every RIN generated counts toward the year's requirement: up to EPA's file of November 2026, 69,538,532 cellulosic (D3) RINs of 2026 had been retired because the fuel was used for something other than transport, heating oil or jet fuel.",
+   "url": "https://www.epa.gov/system/files/other-files/2026-12/retiretransaction-nov2026.csv",
+   "said": "2026 | 3 | Cellulosic Biofuel | 90 | Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel | 69538532"
+  },
+  {
+   "id": "e22.state",
+   "claim": "the event \"Not every RIN generated counts toward the year's requirement: up to EPA's file of November 2026, 69,538,532 cellulosic (D3) RINs of 2026 had been retired because the fuel was used for something other than transport, heating oil or jet fuel.\" is done, and nothing later changed it: This is EPA's latest count; the next month's is not out.",
+   "url": "https://www.epa.gov/system/files/other-files/2026-12/retiretransaction-nov2026.csv",
+   "said": "2026 | 3 | Cellulosic Biofuel | 90 | Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel | 69538532"
+  },
+  {
+   "id": "e23",
+   "claim": "on 2026-12-10: Not all cellulosic (D3) RINs come from RNG: in 2026, up to EPA's file of November, RNG made 1,198,177,550 of them and cellulosic ethanol 91,865,359.",
+   "url": "https://www.epa.gov/system/files/other-files/2026-12/fuelproduction-nov2026.csv",
+   "said": "2026 | Cellulosic Biofuel | 3 | Cellulosic Ethanol (EV 1.0) | 60 | 91865359 | 91865359 ... 2026 | Cellulosic Biofuel | 3 | Renewable Natural Gas - RNG | 215 | 1198177550 | 1198177550"
+  },
+  {
+   "id": "e23.state",
+   "claim": "the event \"Not all cellulosic (D3) RINs come from RNG: in 2026, up to EPA's file of November, RNG made 1,198,177,550 of them and cellulosic ethanol 91,865,359.\" is done, and nothing later changed it: This is EPA's latest count; the next month's is not out.",
+   "url": "https://www.epa.gov/system/files/other-files/2026-12/fuelproduction-nov2026.csv",
+   "said": "2026 | Cellulosic Biofuel | 3 | Cellulosic Ethanol (EV 1.0) | 60 | 91865359 | 91865359 ... 2026 | Cellulosic Biofuel | 3 | Renewable Natural Gas - RNG | 215 | 1198177550 | 1198177550"
+  }
+ ]
+}

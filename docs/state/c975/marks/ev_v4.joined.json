@@ -1,0 +1,182 @@
+{
+ "by": "second reader, ev_v4",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.round": {
+   "mark": "right",
+   "why": "The page is of 2022; no later round was found on the company's own pages or in its encyclopedia entry, but its newsroom could not be read."
+  },
+  "c2.role": {
+   "mark": "wrong",
+   "why": "WattUp's own site pages, read 22 December 2026, list 29 locations, not only the eight cities of the About page: Riverside has 24 bays (more than 16), and Long Beach, Ontario, Montclair and Highland are 'Coming soon' (Long Beach opening 2027), not under construction; so '4 to 16 bays' and 'every site it listed was still under construction' are both false."
+  },
+  "c2.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": "Dated July 2026 and true of that day; the home page now gives 14.3 GWh and 352,895 sessions."
+  },
+  "c7.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.owner": {
+   "mark": "right",
+   "why": "The page is of July 2024; IONNA's founding partners page, read 22 December 2026, still names the same eight. No page gives the shares."
+  },
+  "c10.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": "AAA's price page says its average covers all commercial and public charging, Level 1, Level 2 and DC fast."
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": "The law's page gives the five fiscal years and the USD 5 billion for the program; the day is the end of the federal fiscal year, not on the page. The same page lets up to USD 300 million go to the federal Joint Office first, so 'for a program of state charging stations' would be more exact than 'gave states'."
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": "True on its day and still so: the continuing resolution of 11 December 2026 again left the NEVI program without new funds (https://aashtojournal.transportation.org/congress-pushes-cr-that-sustains-transportation-funding/), a later and stronger source."
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "wrong",
+   "why": "The About page shows a selection; WattUp's own site pages say 'See all 29 locations' and also list Riverside and Redlands (under construction) and Long Beach, Ontario, Montclair and Highland as 'Coming soon', so it is not true that every site listed was under construction or that they lie in eight cities. No open site was seen on the pages read (https://wattupusa.com/locations/long-beach-249-e-ocean-blvd, https://wattupusa.com/locations/riverside-10170-indiana-ave)."
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": "Kempower's release of 7 December 2026 leaves the savings target unchanged and adds about 90 roles to be cut."
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "wrong",
+   "why": "Overtaken: the state stops at 1 September 2026 and a stopgap to 11 December. On 11 December 2026 the Senate passed, after the House on 9 December, a further continuing resolution that carries surface transportation programs through 19 March 2027 (https://aashtojournal.transportation.org/congress-pushes-cr-that-sustains-transportation-funding/); Eno wrote on 4 December that H.R. 8870 had had no floor time and was highly unlikely to pass in 2026. The cited page also reports only the House's passage of the first stopgap, not that it became law."
+  }
+ }
+}

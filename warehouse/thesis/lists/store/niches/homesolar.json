@@ -1,0 +1,62 @@
+{
+ "key": "homesolar",
+ "name": "Home solar after the federal tax credit",
+ "names": [
+  "residential solar",
+  "rooftop solar for homes",
+  "home solar after 25D",
+  "residential solar without the 25D credit"
+ ],
+ "question": "How much solar do US homes add, by month through the end of the homeowner's own credit, how much of it do companies that own the panels add, what do homes pay for the power a system saves, and how many homes add solar in a year?",
+ "built": "2026-12-22",
+ "own": [
+  {
+   "id": "erw:eia_small_scale_solar_monthly|small_scale_solar:US|residential_capacity_added",
+   "title": "Home solar capacity added in the month in the United States, net (EIA's estimate)",
+   "measure": "home solar capacity added in a month",
+   "what": "Home solar capacity added in the month across the United States, EIA's own estimate for every utility, on net metering or not, net of what was taken off. The credit for homeowners (Section 25D) ended for spending after 31 December 2025, so the months of 2026 are the first after it; those months are preliminary and can still be revised. January is left empty each year, because the estimate's yearly base changes then."
+  },
+  {
+   "id": "erw:eia_net_metering_monthly|home_solar_monthly:US|third_party_homes_added_steps_out",
+   "title": "Homes with solar owned by a company that files as an owner with EIA, added in the month, net",
+   "measure": "homes with panels owned by a company, added in a month",
+   "what": "The homes that leases and power purchase agreements added in the month, as far as EIA sees them: homes whose panels belong to a company that files Form EIA-861M as a third party owner. Seven such companies report homes in 2026: Sunrun, Tesla, Palmetto, SunStrong, EverBright, Spruce and Greenbacker. An owner that does not file is missing, so this is a count of theirs, not of every lease, and it is never to be given as a share of all homes. It is net: homes less those that left. EverBright's July report, a correction of 22,536 homes across many states at once, is left out. EIA opens the months of 2026 only, so there is no year before to compare with."
+  },
+  {
+   "id": "erw:eia_retail_electricity_prices|eia:retail_price:US:RES|retail_price",
+   "title": "Average price US homes pay for electricity, by month (EIA)",
+   "measure": "price homes pay for electricity",
+   "what": "The average price US homes paid for electricity in the month, in USD per MWh (10 USD per MWh is 1 cent per kWh), from EIA's Electric Power Monthly. It is what a home system saves for each unit it makes that the home would have bought, so it sets how the sale stands without the credit. Months differ by season: compare a month with the same month a year before."
+  },
+  {
+   "id": "erw:home_solar_net_metering_annual|home_solar:US|systems_added",
+   "title": "Homes that added solar in the year, net, United States (EIA, net metering)",
+   "measure": "homes that add solar in a year",
+   "what": "US homes with solar panels on net metering added in the year, from what utilities report to EIA on Form EIA-861. The count is the change from the end of the year before, so homes that left net metering are taken off, and a home whose utility does not offer or report net metering is not in it. The credit for homeowners (Section 25D) ended for spending after 31 December 2025: every year drawn is before that end."
+  },
+  {
+   "id": "erw:home_solar_net_metering_annual|home_solar:US-CA|systems_added",
+   "title": "Homes that added solar in the year, net, California (EIA, net metering)",
+   "measure": "homes that add solar in a year",
+   "what": "California homes with solar panels on net metering added in the year, from what utilities report to EIA on Form EIA-861; California is the state that adds the most in every year drawn. The count is the change from the end of the year before, so homes that left net metering are taken off, and a home whose utility does not offer or report net metering is not in it. The credit for homeowners (Section 25D) ended for spending after 31 December 2025: every year drawn is before that end."
+  },
+  {
+   "id": "erw:home_solar_net_metering_annual|home_solar:US-FL|systems_added",
+   "title": "Homes that added solar in the year, net, Florida (EIA, net metering)",
+   "measure": "homes that add solar in a year",
+   "what": "Florida homes with solar panels on net metering added in the year, from what utilities report to EIA on Form EIA-861. The count is the change from the end of the year before, so homes that left net metering are taken off, and a home whose utility does not offer or report net metering is not in it. The credit for homeowners (Section 25D) ended for spending after 31 December 2025: every year drawn is before that end."
+  }
+ ],
+ "near": [
+  {
+   "id": "erw:eia_primary_energy_monthly|eia:SOTCBUS|consumption_production",
+   "measure": "US solar energy produced and used in the month, all sectors: solar electricity and solar heat together, homes not singled out.",
+   "what": "US solar energy produced and used in the month, all sectors: solar electricity and solar heat together, homes not singled out."
+  },
+  {
+   "id": "erw:eia_seds_state_energy|eia_seds:ESRCD:US|value",
+   "measure": "The average price US households pay for electricity, a year, which sets what a home system saves; it ends in 2024.",
+   "what": "The average price US households pay for electricity, a year, which sets what a home system saves; it ends in 2024."
+  }
+ ]
+}

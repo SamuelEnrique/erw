@@ -1,0 +1,598 @@
+{
+ "by": "second reader, biodiesel 1",
+ "day": "2026-12-21",
+ "marks": {
+  "c1.role": {
+   "mark": "wrong",
+   "why": "The cited page gives the two plants and 1.2 billion gallons but names only renewable diesel, not aviation fuel; the Darling page cited for c1.status says both, so the fact holds there."
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "wrong",
+   "why": "The segment is all of Diamond Green Diesel, not Valero's half: the release says Valero is a 50 percent member and consolidates DGD, and USD 353 million is before the other member's share (USD 161 million of net income goes to noncontrolling interests)."
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "wrong",
+   "why": "The cited release gives USD 254 million but never names Dickinson and gives no share of Martinez Renewables; the 2025 10-K (https://www.sec.gov/Archives/edgar/data/1510295/000151029526000009/mpc-20251231.htm) has both (Dickinson wholly owned, Martinez 50/50)."
+  },
+  "c5.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "wrong",
+   "why": "The cited page gives the 50/50 venture and 730 million gallons but nothing on a converted refinery."
+  },
+  "c6.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c13.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c13.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c13.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c14.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c14.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c15.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c15.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c16.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c16.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c17.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c17.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c17.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c18.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c18.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c19.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c19.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c19.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c20.role": {
+   "mark": "wrong",
+   "why": "The cited page says only that AGP markets soy methyl ester from the three plants; that it is a cooperative and crushes soybeans is on AGP's release of 7 December 2026, not here."
+  },
+  "c20.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c20.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c21.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c21.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c21.owner": {
+   "mark": "wrong",
+   "why": "The page says who formed the company, not who owns it; its investor page says it is held by unit holders whose units trade through a matching service, and names none of them."
+  },
+  "c22.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c22.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c22.owner": {
+   "mark": "wrong",
+   "why": "The page calls Heartwell a Love's affiliate and a project of Love's; it does not say Love's owns it, gives no share and does not say whether there is another partner."
+  },
+  "c23.role": {
+   "mark": "wrong",
+   "why": "The cited release says only that production started at the venture's new line; that Bunge runs the venture is not on it (Bunge's 10-Q, cited for c23.status, says Bunge makes its day-to-day operating decisions)."
+  },
+  "c23.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c24.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c25.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c25.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c26.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c26.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c26.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c27.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c27.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c27.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c28.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c28.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c28.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c28.round": {
+   "mark": "wrong",
+   "why": "Not the latest: LanzaTech's 10-Q of 16 November 2026 (https://www.sec.gov/Archives/edgar/data/1843724/000162828026074002/lnza-20260930.htm) says more Series A stock was issued in March and on 23 June 2026, and LanzaJet's own release gives a further financing with a first close on 14 October 2026."
+  },
+  "c29.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c29.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c29.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c29.round": {
+   "mark": "wrong",
+   "why": "The page holds one headline, \"Nomura announces investment in Terviva\", posted 8/5/25: no amount, no kind, nothing that says it was equity in the company or a funding round; the article itself could not be opened."
+  },
+  "c30.role": {
+   "mark": "wrong",
+   "why": "The page says initial supply is scheduled to begin in 2027, so Etlas does not turn cover crops into feedstock today; it plans to."
+  },
+  "c30.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c30.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c31.role": {
+   "mark": "wrong",
+   "why": "Not of the niche: the page shows a maker of fuel systems for heavy trucks, which neither makes, feeds, licenses nor owns renewable diesel or biodiesel plants."
+  },
+  "c31.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c31.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c31.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "p1": {
+   "mark": "wrong",
+   "why": "The cited page names the plant and speaks of Valero and Darling but gives no half shares; the Darling page cited for c1.owner gives 50/50."
+  },
+  "p2": {
+   "mark": "wrong",
+   "why": "The cited page names the plant and speaks of Valero and Darling but gives no half shares; the Darling page cited for c1.owner gives 50/50."
+  },
+  "p3": {
+   "mark": "right",
+   "why": ""
+  },
+  "p4": {
+   "mark": "right",
+   "why": ""
+  },
+  "p5": {
+   "mark": "wrong",
+   "why": "The cited 10-Q has only a table note, \"Includes Dickinson facility production\", and does not say who owns it; the 2025 10-K says it is wholly owned (https://www.sec.gov/Archives/edgar/data/1510295/000151029526000009/mpc-20251231.htm)."
+  },
+  "p6": {
+   "mark": "right",
+   "why": ""
+  },
+  "p7": {
+   "mark": "right",
+   "why": ""
+  },
+  "p8": {
+   "mark": "right",
+   "why": ""
+  },
+  "p9": {
+   "mark": "right",
+   "why": ""
+  },
+  "p10": {
+   "mark": "right",
+   "why": ""
+  },
+  "p11": {
+   "mark": "right",
+   "why": ""
+  },
+  "p12": {
+   "mark": "right",
+   "why": ""
+  },
+  "p13": {
+   "mark": "right",
+   "why": ""
+  },
+  "p14": {
+   "mark": "right",
+   "why": ""
+  },
+  "p15": {
+   "mark": "right",
+   "why": ""
+  },
+  "p16": {
+   "mark": "wrong",
+   "why": "The cited release is datelined Batesville and calls FutureFuel a maker of chemicals and biofuels; it names no plant there. FutureFuel's 10-Q cited for c18.role names the Batesville plant."
+  },
+  "p17": {
+   "mark": "right",
+   "why": ""
+  },
+  "p18": {
+   "mark": "right",
+   "why": ""
+  },
+  "p19": {
+   "mark": "right",
+   "why": ""
+  },
+  "p20": {
+   "mark": "right",
+   "why": ""
+  },
+  "p21": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "wrong",
+   "why": "EPA proposed two options: half to 2026 and half to 2027, or all of it to 2027. The cell tells only the first, and whether 2026 rises at all is open."
+  },
+  "e6": {
+   "mark": "wrong",
+   "why": "EPA proposed two options: half to 2026 and half to 2027, or all of the 770 million RINs to 2027. The cell tells only the first, and whether 2026 rises at all is open."
+  },
+  "e6.state": {
+   "mark": "wrong",
+   "why": "The cited page shows the association filing comments on 4 December and asking for a final rule; it does not say the comment period closed that day. EPA's page of 13 October does."
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "wrong",
+   "why": "The cited page speaks of proposed financing and names no bridge loan (the 8-K of the same day does, subject to conditions), and it is not the latest: XCF's 8-K of 21 December 2026 (https://www.sec.gov/Archives/edgar/data/2019793/000149315226057657/form8-k.htm) says the closing deadline was moved on 15 December to 31 December 2026."
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "wrong",
+   "why": "19 February is the day it was announced; LanzaTech's 10-Q of 16 November 2026 says the initial closing took effect on 11 February 2026."
+  },
+  "e19.state": {
+   "mark": "wrong",
+   "why": "The page says USD 20 million was committed, with a first close on 14 October and the full close expected by December, not taken; LanzaTech's 8-K of 20 October 2026 says USD 10 million of notes was issued at that first close."
+  },
+  "e20": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "s1": {
+   "mark": "right",
+   "why": ""
+  },
+  "s2": {
+   "mark": "wrong",
+   "why": "The title says all renewable diesel but the series is the 1.7 equivalence value only. The one left out (1.6) is not small: 555 million gallons in 2023, 525 million in 2024 and 233 million in 2025, beside 2,221, 2,980 and 2,701 million, and none in 2026, so the fall after 2024 is misread. Add the two or name the value in the title."
+  },
+  "s3": {
+   "mark": "right",
+   "why": ""
+  },
+  "s4": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

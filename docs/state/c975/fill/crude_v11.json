@@ -1,0 +1,65 @@
+{
+ "key": "crude",
+ "niche": "US crude oil exports",
+ "geography": "United States",
+ "by": "mender of the cells the second reader marked wrong in crude_v10 (v11)",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "CruxOCM",
+   "role": {
+    "value": "Sells software that controls the pumps and pressure of liquid pipelines, through the control system a pipeline already has. In its customers' use it cut the commands typed by hand by up to 85%. Human controllers supervise it and can override it at any time.",
+    "url": "https://cruxocm.com/products/pipebot",
+    "said": "so your controllers supervise instead of execute. ... Up to 85%Fewer manual commands ... Every command passes through your SCADA/DCS, and operators can override at any time. ... pipeBOT™ is CruxOCM’s closed-loop control software for liquid pipelines. It reads real-time data, executes control actions ... discharge pressure setpoints at mainline pumps ... pump starts and stops",
+    "publisher": "CruxOCM",
+    "as_of": "2026-12-22"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "STAX Engineering",
+   "role": {
+    "value": "Captures the exhaust of ships at berth from barges, tankers among them. In April 2026 it already served tankers in Southern California for Olympus, Shell and MOL Chemical, and agreed to serve TransMontaigne's Martinez and Richmond terminals in Northern California, where the state's rule reaches tankers on 1 January 2027.",
+    "url": "https://www.staxengineering.com/stax-hub/stax-engineering-transmontaigne-exclusive-agreement/",
+    "said": "Agreement helps advance tanker compliance ahead of CARB’s Jan. 1, 2027 Northern California at-berth deadline ... STAX will service vessels calling at TransMontaigne’s Martinez and Richmond facilities, ensuring compliance with the Jan. 1, 2027 deadline for tanker vessels under the California Air Resources Board’s (CARB) At-Berth Regulation. ... STAX’s signature green barges have become a familiar presence across California ports, capturing emissions from vessels at berth. ... STAX already services tankers in Southern California for partners such as Olympus, Shell, and MOL Chemical",
+    "publisher": "STAX Engineering",
+    "as_of": "2026-04-16"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2025-04-17",
+   "what": "The US Trade Representative set port fees on Chinese ships, at USD 0 for the first 180 days, and left out of the fee on Chinese-built ships any that arrive empty. Ships owned or run by Chinese companies pay under a separate fee.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Office of the US Trade Representative; China",
+   "law": true,
+   "rank": 2,
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-04-23/html/2025-06927.htm",
+   "title": "Notice of Action, China's Targeting of the Maritime, Logistics, and Shipbuilding Sectors (90 FR 17114)",
+   "said": "Certain Chinese-built vessels are not subject to the fee, including: ... vessels arriving empty or in ballast ... with the initial fee set at $0 for the first 180 days from the date of determination (that is, until October 14, 2025). ... a vessel operated by a Chinese entity or owned by a Chinese entity, will be subject to the fee imposed under Annex I. (4) A vessel may be subject to Annex II when Annex I and Annex III do not apply. ... Effective as of April 17, 2025, a fee in the amount of $0 per net ton for the arriving vessel.",
+   "publisher": "Office of the US Trade Representative (Federal Register)",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-06",
+    "what": "All the fees are suspended through 9 January 2027, and no one owes them meanwhile.",
+    "url": "https://ustr.gov/sites/default/files/files/Issue_Areas/Enforcement/Section%20301/USTR%20Section%20301%20Ships%20FRN%20Further%20Suspension.pdf",
+    "said": "taken in this investigation are further ... suspended through 11:59 p.m. Eastern ... Time on January 9, 2027. ... During the suspension period, no ... party will accrue liability for or be ... required to pay the fees on maritime ... transport services under Annexes I, II",
+    "publisher": "Office of the US Trade Representative (Federal Register)"
+   }
+  }
+ ],
+ "permission": [],
+ "not_found": []
+}

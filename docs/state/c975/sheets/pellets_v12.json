@@ -1,0 +1,31 @@
+{
+ "key": "pellets",
+ "niche": "US wood pellet production for export",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Fram Renewable Fuels, LLC: what it does in the niche: Operates wood pellet mills in southeast Georgia: Appling County Pellets at Baxley, Hazlehurst Wood Pellets, Telfair Forest Products at Lumber City and Ideal Pellets at Oglethorpe, with Archer Forest Products at Nahunta the fifth. (as of 2026-09-29)",
+   "url": "https://portal.sbp-cert.org/FileHandler.ashx?id=47016A31-A6C6-422B-9549-51C8E5C95B24",
+   "said": "FramRenewableFuels,LLCoperatesfivewoodpelletmillsinSoutheastGeorgia,USA,eachwiththeirownSBPcertificate: ApplingCountyPellets,LLC(BaxleyGA),HazlehurstWoodPellets,LLC(Hazlehurst,GA),TelfairForestProducts,LLC(Lumber City,GA),IdealPellets,LLC(Oglethorpe,GA),andArcherForestProducts,LLC(Nahunta,GA)."
+  },
+  {
+   "id": "c2.status",
+   "claim": "Highland Pellets, LLC: is Private, today",
+   "url": "https://oic.com/investments/highland-pellets",
+   "said": "Highland Pellets is a company OIC has funded. ... The investment is current. ... Highland Pellets Closes $135 Million Capital Partnership with Orion Energy Partners"
+  },
+  {
+   "id": "c3.role",
+   "claim": "Northflare Energy: what it does in the niche: Makes wood pellets at its own plants, some of them in the United States, with close to one million tonnes of installed capacity, and trades biomass, delivering more than 3 million tonnes a year. It was CM Biomass until 2026. (as of 2026-12-21)",
+   "url": "https://northflare-energy.com/about-us/",
+   "said": "take a major step into wood pellet production at our own plants ... We add production capacity in the US ... we combine international trading with close to one million tonnes of installed production capacity ... CM Biomass becomes Northflare Energy ... 3 .1M tonnes of biomass delivered annually"
+  },
+  {
+   "id": "c4.role",
+   "claim": "Enviva, LLC: what it does in the niche: Makes wood pellets at ten mills across the US South: Ahoskie, Cottondale, Epes, Greenwood, Hamlet, Lucedale, Northampton, Sampson, Southampton and Waycross. They can make up to 5,500,000 tonnes a year, shipped from six ports. (as of 2026-04-24)",
+   "url": "https://www.envivabiomass.com/wp-content/uploads/Enviva-LLC_Supply-Base-Report_2026.pdf",
+   "said": "Enviva Ahoskie ... Enviva Cottondale ... Enviva Epes ... Enviva Greenwood ... Enviva Hamlet ... Enviva Lucedale ... Enviva Northampton ... Enviva Sampson ... Enviva Southampton ... Enviva Pellets Waycross ... Enviva operates 10 pellet producing mills across the south. Enviva ships pellets from 6 port locations across the south. ... Annual maximum production capacity (metric tonnes): 5500000"
+  }
+ ]
+}

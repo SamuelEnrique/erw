@@ -1,0 +1,133 @@
+{
+ "key": "crude",
+ "niche": "US crude oil exports",
+ "geography": "United States",
+ "by": "mender of four reports' faults (v9)",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "MPLX",
+   "role": {
+    "value": "Pipeline and terminal owner that held 41% of LOOP LLC on 30 September 2026; its crude oil pipelines carried 3,897 thousand barrels a day in the third quarter of 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1552000/000155200026000047/mplx-20260930.htm",
+    "said": "Ownership as of Carrying value at September 30, September 30, December 31, (In millions, except ownership percentages) VIE 2026 2026 2025 Crude Oil and Products Logistics ... LOOP LLC 41% 309 313 ... Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 Crude Oil and Products Logistics Pipeline throughput (mbpd) Crude oil pipelines 3,897 3,867 3,805 3,929",
+    "publisher": "MPLX (SEC filing)",
+    "as_of": "2026-09-30"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "Japan's state bank raised its loan for a US crude transport ",
+   "date": "2026-10-20",
+   "what": "The Japan Bank for International Cooperation, Japan's state bank, raised the ceiling of its loan to Japan Invest 2 LLC, a US company set up with the bank's equity, from about USD 138 million to about USD 283 million. The loan pays for the company's investment in a US crude transport and export project; with private banks lending beside it the whole comes to about USD 850 million.",
+   "kind": "private round or project finance",
+   "parties": "Japan Bank for International Cooperation, Japan Invest 2 LLC, Nippon Export and Investment Insurance",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.jbic.go.jp/en/information/press/press-2026/press_00100.html",
+   "title": "Financing for Crude Oil Transportation and Export Infrastructure Project in United States, 13 November 2026",
+   "said": "increased on October 20 the maximum amount of financing available under its loan agreement with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC, to approximately USD283 million (from approximately USD138 million*1). The loan is co-financed with private financial institutions, bringing the total co-financing amount to approximately USD850 million. ... The loan is intended to provide the funds necessary for JI2 to invest in a crude oil transportation and export infrastructure project",
+   "publisher": "Japan Bank for International Cooperation",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-13",
+    "what": "USD 283 million is the ceiling in the bank's latest release, of 13 November 2026, which says the loan is raised as the project moves forward.",
+    "url": "https://www.jbic.go.jp/en/information/press/press-2026/press_00100.html",
+    "said": "November 13, 2026 ... increased on October 20 the maximum amount of financing available under its loan agreement with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC, to approximately USD283 million ... The loan amount will be increased in line with the progress of the project.",
+    "publisher": "Japan Bank for International Cooperation"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-16",
+   "what": "The Japan Bank for International Cooperation raised the ceiling of its loan to Japan Invest 2 LLC, for a US crude transport and export project, from about USD 104 million to about USD 138 million, for the project's second investment; with private banks' lending the whole came to about USD 415 million.",
+   "kind": "private round or project finance",
+   "parties": "Japan Bank for International Cooperation, Japan Invest 2 LLC, Nippon Export and Investment Insurance",
+   "law": false,
+   "rank": 3,
+   "url": "https://www.jbic.go.jp/en/information/press/press-2026/press_00053.html",
+   "title": "Financing for Crude Oil Transportation and Export Infrastructure Project in United States, 14 August 2026",
+   "said": "signed on July 16 an amendment agreement to increase the maximum amount of a loan (from approximately USD104 million) to approximately USD138 million with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC. The loan is co-financed with private financial institutions, bringing the total co-financing amount to approximately USD415 million following the amendment. ... to invest in an industrial crude oil transportation and export infrastructure project ... This loan corresponds to the second investment for this project.",
+   "publisher": "Japan Bank for International Cooperation",
+   "state": {
+    "is": "followed",
+    "date": "2026-10-20",
+    "what": "The bank raised the ceiling again, to about USD 283 million, and the co-financing to about USD 850 million.",
+    "url": "https://www.jbic.go.jp/en/information/press/press-2026/press_00100.html",
+    "said": "increased on October 20 the maximum amount of financing available under its loan agreement with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC, to approximately USD283 million (from approximately USD138 million*1). The loan is co-financed with private financial institutions, bringing the total co-financing amount to approximately USD850 million.",
+    "publisher": "Japan Bank for International Cooperation"
+   }
+  },
+  {
+   "gap": "Japan's state bank signed the first step of its loan to a US",
+   "date": "2026-04-17",
+   "what": "The Japan Bank for International Cooperation, Japan's state bank, signed a loan of about USD 104 million to Japan Invest 2 LLC, a US company set up with the bank's equity, for its first investment in a crude export terminal to be built in deep water off Texas, able to load very large crude carriers; with private banks' lending the whole came to about USD 313 million. The bank does not name the terminal.",
+   "kind": "private round or project finance",
+   "parties": "Japan Bank for International Cooperation, Japan Invest 2 LLC, Nippon Export and Investment Insurance",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.jbic.go.jp/en/information/press/press-2026/press_00016.html",
+   "title": "Financing for Crude Oil Transportation and Export Infrastructure Project in United States, 1 May 2026",
+   "said": "signed on April 17 a loan agreement amounting to approximately USD104 million with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC. The loan is co-financed with private financial institutions, bringing the total co-financing amount to approximately USD313 million. ... This loan corresponds to the initial investment for this project. ... This project will develop a crude oil export terminal in deep waters off the coast of Texas, capable of directly berthing and loading very large crude carriers (VLCCs).",
+   "publisher": "Japan Bank for International Cooperation",
+   "state": {
+    "is": "followed",
+    "date": "2026-10-20",
+    "what": "The loan's ceiling was raised in steps, last on 20 October 2026, from about USD 138 million to about USD 283 million, and the co-financing to about USD 850 million.",
+    "url": "https://www.jbic.go.jp/en/information/press/press-2026/press_00100.html",
+    "said": "increased on October 20 the maximum amount of financing available under its loan agreement with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC, to approximately USD283 million (from approximately USD138 million*1). The loan is co-financed with private financial institutions, bringing the total co-financing amount to approximately USD850 million.",
+    "publisher": "Japan Bank for International Cooperation"
+   }
+  },
+  {
+   "gap": "The Energy Information Administration reported that crude ex",
+   "date": "2026-07-08",
+   "what": "The Energy Information Administration reported that US crude exports averaged a record 5.6 million barrels a day in April, 21% above the record of December 2023, as the disruption of oil flows through the Strait of Hormuz raised world demand for US exports.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67825",
+   "title": "Today in Energy, 8 July 2026",
+   "said": "July 8, 2026 ... U.S. petroleum exports reached a record in April as disruptions to international crude oil and refined product flows through the Strait of Hormuz increased global demand for U.S. exports. ... Crude oil exports made up the largest share of total petroleum exports, averaging 5.6 million b/d in April, 21% more than the previous record set in December 2023.",
+   "publisher": "EIA",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-30",
+    "what": "May was higher still, at 5,728 thousand barrels a day, and by July exports were down to 3,556, about where they stood in July 2025, at 3,499.",
+    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCREXUS2&f=M",
+    "said": "2025 3,968 4,263 3,985 3,835 3,610 3,761 3,499 3,998 4,356 4,401 3,818 4,068 2026 3,922 4,345 4,043 5,593 5,728 4,735 3,556 3,992 4,098",
+    "publisher": "EIA"
+   }
+  },
+  {
+   "gap": "Iran closed the Strait of Hormuz, and tanker rates from the ",
+   "date": "2026-03-02",
+   "what": "Iran closed the Strait of Hormuz, and tanker rates from the US Gulf Coast rose to record highs as demand for crude rose and ships ran short.",
+   "kind": "failure, fire or closure",
+   "parties": "Iran",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67386",
+   "title": "Today in Energy, 26 March 2026",
+   "said": "The price increase followed Iran's closure of the Strait of Hormuz on March 2. ... Crude oil tanker rates from the Americas, especially the U.S. Gulf Coast, also rose to record highs because of high demand for crude oil and fewer vessels available for shipment.",
+   "publisher": "EIA",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-08",
+    "what": "The strait is not freely open: the Energy Information Administration's outlook of 8 December 2026 calls the flow of oil through it constrained, and assumes that exports there still need transfers from ship to ship.",
+    "url": "https://www.eia.gov/outlooks/steo/report/global_oil.php",
+    "said": "Release Date: December 8, 2026 ... constrained oil flows through the Strait of Hormuz helped push Brent spot prices back above the November average during the first week of December. ... we assume oil flows from the Middle East remain constrained due to limited tanker availability and the need for ship-to-ship transfers to route exports through the Strait of Hormuz.",
+    "publisher": "EIA"
+   }
+  }
+ ],
+ "permission": []
+}

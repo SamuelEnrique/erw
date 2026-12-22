@@ -1,0 +1,93 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "by": "mender, status, owner and round",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "GridUnity",
+   "not_found": {
+    "role": "the store's cell stands",
+    "status": "gridunity.com (home, about, careers, innovation, privacy, terms, resources) names GridUnity, Inc. and no shareholder or outside investor; the SEC's bulk list of filers of 26 November 2026 has no filer of that name",
+    "owner": "the store's cell stands",
+    "round": "the store's cell stands"
+   }
+  },
+  {
+   "name": "PowerWorld Corporation",
+   "not_found": {
+    "role": "the store's cell stands",
+    "status": "powerworld.com, the University of Illinois's Research Park page and Professor Overbye's page at Texas A&M name its founders, not who holds it today; the SEC's bulk list of filers of 26 November 2026 has no filer of that name",
+    "owner": "the store's cell stands",
+    "round": "powerworld.com, the University of Illinois's Research Park page and Professor Overbye's page at Texas A&M name its founders, not who holds it today; the SEC's bulk list of filers of 26 November 2026 has no filer of that name"
+   }
+  },
+  {
+   "name": "GridTracker",
+   "not_found": {
+    "role": "the store's cell stands",
+    "status": "gridtracker.io (home, terms, privacy policy, MCP page) and interconnection.fyi name CS Technology Ventures, LLC and not who holds it; the SEC's bulk list of filers of 26 November 2026 has no filer of that name",
+    "owner": "the store's cell stands",
+    "round": "gridtracker.io (home, terms, privacy policy, MCP page) and interconnection.fyi name CS Technology Ventures, LLC and not who holds it; the SEC's bulk list of filers of 26 November 2026 has no filer of that name"
+   }
+  },
+  {
+   "name": "SunEnergy1",
+   "not_found": {
+    "role": "the store's cell stands",
+    "status": "sunenergy1.com (home, history, team, projects, development, careers, news to 10 September 2026) names its founder and not who holds it; North Carolina's company register answers 403; the SEC's bulk list of filers of 26 November 2026 has no filer of that name",
+    "owner": "the store's cell stands",
+    "round": "sunenergy1.com (home, history, team, projects, development, careers, news to 10 September 2026) names its founder and not who holds it; North Carolina's company register answers 403; the SEC's bulk list of filers of 26 November 2026 has no filer of that name"
+   }
+  },
+  {
+   "name": "Cleanview",
+   "status": {
+    "value": "Private",
+    "url": "https://www.cleanview.co/careers",
+    "said": "Cleanview is a profitable, bootstrapped market intelligence company ... We're a small, profitable, bootstrapped team growing fast. Every hire owns a meaningful part of the company from day one.",
+    "publisher": "Cleanview"
+   },
+   "owner": {
+    "value": "Founded by Michael Thomas; it calls itself a small, bootstrapped team",
+    "as": "owner",
+    "url": "https://www.cleanview.co/about",
+    "said": "Cleanview was founded by Michael Thomas ... We're a small, bootstrapped team based in Colorado.",
+    "publisher": "Cleanview"
+   },
+   "round": {
+    "applies": false,
+    "why": "closely held"
+   },
+   "not_found": {
+    "role": "the store's cell stands"
+   }
+  },
+  {
+   "name": "Advantage Capital Renewables",
+   "not_found": {
+    "role": "the store's cell stands",
+    "status": "the store's cell stands",
+    "owner": "the store's cell stands",
+    "round": "advantagerenew.com and advantagecap.com say that Perennial Power invests through a joint venture with Advantage Capital and give no day or sum; Perennial Power's sites were not reached; the SEC's bulk list of filers of 26 November 2026 has no filer of that name"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [],
+ "not_found": [
+  "GridUnity, status: gridunity.com (home, about, careers, innovation, privacy, terms, resources) names GridUnity, Inc. and no shareholder or outside investor; the SEC's bulk list of filers of 26 November 2026 has no filer of that name.",
+  "PowerWorld Corporation, status and round: powerworld.com, the University of Illinois's Research Park page and Professor Overbye's page at Texas A&M name its founders, not who holds it today; the SEC's bulk list of filers of 26 November 2026 has no filer of that name.",
+  "GridTracker, status and round: gridtracker.io (home, terms, privacy policy, MCP page) and interconnection.fyi name CS Technology Ventures, LLC and not who holds it; the SEC's bulk list of filers of 26 November 2026 has no filer of that name.",
+  "SunEnergy1, status and round: sunenergy1.com (home, history, team, projects, development, careers, news to 10 September 2026) names its founder and not who holds it; North Carolina's company register answers 403; the SEC's bulk list of filers of 26 November 2026 has no filer of that name.",
+  "Advantage Capital Renewables, round: advantagerenew.com and advantagecap.com say that Perennial Power invests through a joint venture with Advantage Capital and give no day or sum; Perennial Power's sites were not reached; the SEC's bulk list of filers of 26 November 2026 has no filer of that name."
+ ],
+ "press_only": [],
+ "permission": [
+  {
+   "url": "https://sosnc.gov/online_services/search/Business_Registration_profile/9657633",
+   "why": "HTTP 403; North Carolina's register of companies may name SunEnergy1's members"
+  }
+ ]
+}

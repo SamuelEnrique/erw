@@ -1,0 +1,170 @@
+{
+ "by": "second reader, uranium 2",
+ "day": "2026-12-21",
+ "marks": {
+  "c18.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c18.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c18.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c19.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c19.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c19.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c20.role": {
+   "mark": "wrong",
+   "why": "The prospectus says the first phase of the LEU-3 plant, in or around 2033, is planned at about 3.0 million SWU a year, and that the company may later expand it to about 5.0 million, subject to market, money and approvals; the claim gives 5.0 million around 2033 as the plan."
+  },
+  "c20.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c21.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c21.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c22.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c22.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c22.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c23.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c23.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c23.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c23.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c24.role": {
+   "mark": "wrong",
+   "why": "The page does not say that the company is at the pilot-testing stage: it says the seed money will go towards further development, pilot testing and scale-up, so pilot testing is still ahead."
+  },
+  "c24.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c24.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c24.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c25.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c25.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c25.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c26.role": {
+   "mark": "right",
+   "why": "Right for its date, 17 February 2026; the parent's 10-Q for 30 September 2026 does not name Fermi America and places the uranium work at Pelindaba, South Africa."
+  },
+  "c26.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c26.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "p1": {
+   "mark": "right",
+   "why": ""
+  },
+  "p2": {
+   "mark": "right",
+   "why": ""
+  },
+  "p3": {
+   "mark": "right",
+   "why": ""
+  },
+  "p4": {
+   "mark": "right",
+   "why": ""
+  },
+  "p5": {
+   "mark": "right",
+   "why": ""
+  },
+  "p6": {
+   "mark": "right",
+   "why": ""
+  },
+  "p7": {
+   "mark": "right",
+   "why": ""
+  },
+  "p8": {
+   "mark": "right",
+   "why": ""
+  },
+  "p9": {
+   "mark": "right",
+   "why": ""
+  },
+  "p10": {
+   "mark": "right",
+   "why": ""
+  },
+  "p11": {
+   "mark": "right",
+   "why": ""
+  },
+  "p12": {
+   "mark": "right",
+   "why": ""
+  },
+  "p13": {
+   "mark": "right",
+   "why": ""
+  },
+  "p14": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}
