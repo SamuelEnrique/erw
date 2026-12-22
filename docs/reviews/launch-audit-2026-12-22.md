@@ -59,9 +59,9 @@ send it from a desk, but found passed deadlines told as present ones, in 17 of t
 would send the signed gigawatts table and warn a colleague to stop there. The network picture: still would not send it (C990-56,
 new). After the landings:
 
-- **Nothing named left (44):** Grid, the Lower 48; Grid, one grid (ERCOT); Datacenters: what one pays; Queues; Policy; Companies; Games: the battery; Home; Power prices; One hub's prices; Where power is cheap; Supply and trade; Datacenters: grid by grid; What Texas's batteries were awarded; What a battery saves a customer; Local impact; Grid: how clean; Flex Alert scorecard; Demand growth; Grid conditions; Explorer: queues; Map: queues; Storage: who owns it; Energy per AI query; A research card; Policy: the monitor; Events; Event: Uri; Event: Elliott; Event: COVID; Event: California 2020; Event: California 2022; Event: Texas 2023; Event: cold of 2025; Event: heat of 2025; Event: cold of 2026; One company; A problem set on events; Tour; Data and methods; Data faults; Terms; Privacy; The in-review page.
+- **Nothing named left (42):** Grid, the Lower 48; Grid, one grid (ERCOT); Datacenters: what one pays; Queues; Companies; Games: the battery; Home; Power prices; One hub's prices; Where power is cheap; Supply and trade; Datacenters: grid by grid; What Texas's batteries were awarded; What a battery saves a customer; Local impact; Grid: how clean; Flex Alert scorecard; Demand growth; Grid conditions; Explorer: queues; Map: queues; Storage: who owns it; Energy per AI query; A research card; Events; Event: Uri; Event: Elliott; Event: COVID; Event: California 2020; Event: California 2022; Event: Texas 2023; Event: cold of 2025; Event: heat of 2025; Event: cold of 2026; One company; A problem set on events; Tour; Data and methods; Data faults; Terms; Privacy; The in-review page.
 - **Only your word on downloads left, question 2 (18):** Storage; Curtailment; Project map; ERCOT peak premium; Severance tax; Severance tax for a lease; Consumption by sector; Where and when power is spare; ERW forecast; Every state; Explorer: ERCOT peak premium; Explorer: demand growth; Map: resources; Queues outside the seven grids; Datacenters: large load by grid; Storage: the build-out; Batteries in every place; Industry's energy.
-- **More left (14):** Research (no row: its line says why); Ask (C990-15); Batteries (questions 1 and 2); Generators (question 1); Price board (question 2, and closed files, C990-2); About (no row: its line says why); Grid: the network (no row: its line says why); Grid: exchange (no row: its line says why); Congestion (no row: its line says why); Ask ERCOT (C990-15); A problem set (C990-2); Demo: battery (C990-39); Demo: network (C990-39); Demo: datacenter (C990-39).
+- **More left (16):** Research (no row: its line says why); Ask (C990-15); Batteries (questions 1 and 2); Generators (question 1); Price board (question 2, and closed files, C990-2); Policy (C990-55); About (no row: its line says why); Grid: the network (C990-56); Grid: exchange (no row: its line says why); Congestion (C990-57); Ask ERCOT (C990-15); Policy: the monitor (C990-55); A problem set (C990-2); Demo: battery (C990-39); Demo: network (C990-39); Demo: datacenter (C990-39).
 
 "Nothing named left" is not praise: a page's line in the tables may still name a weakness no row was written for. **What is left
 after the landings is mostly yours:** questions 1 and 2, your paragraph on About, the Research findings, and the four demo pages,
@@ -270,7 +270,7 @@ the rows; the others give the same result with and without the patches. The whol
 | Storage | C990-26 |
 | Curtailment | C990-5, C990-14, C990-26 |
 | Queues | C990-3, C990-5, C990-6, C990-52 |
-| Policy | C990-11 |
+| Policy | C990-11, C990-55 |
 | Project map | C990-43, C990-5, C990-26 |
 | Companies | C990-13 |
 | Games: the battery | C990-31 |
@@ -287,14 +287,14 @@ the rows; the others give the same result with and without the patches. The whol
 | Severance tax | C990-26 |
 | Severance tax for a lease | C990-26 |
 | Local impact | C990-17 |
-| Grid: the network | no row: what it needs is written in its line below, or is a ruling |
+| Grid: the network | C990-56 |
 | Grid: how clean | C990-18 |
 | Grid: exchange | no row: what it needs is written in its line below, or is a ruling |
 | Flex Alert scorecard | C990-46, C990-38 |
 | Demand growth | C990-5 |
 | Consumption by sector | C990-26 |
 | Where and when power is spare | C990-3, C990-26 |
-| Congestion | no row: what it needs is written in its line below, or is a ruling |
+| Congestion | C990-57 |
 | Grid conditions | C990-47 |
 | ERW forecast | C990-19, C990-26 |
 | Every state | C990-20, C990-26 |
@@ -312,7 +312,7 @@ the rows; the others give the same result with and without the patches. The whol
 | Energy per AI query | C990-22 |
 | A research card | C990-54 |
 | Ask ERCOT | C990-15 |
-| Policy: the monitor | C990-11, C990-34 |
+| Policy: the monitor | C990-11, C990-34, C990-55 |
 | Events | C990-33, C990-38 |
 | Event: Uri | C990-33, C990-38 |
 | Event: Elliott | C990-33, C990-38 |
@@ -452,7 +452,7 @@ Ready with mends. On a phone all three charts stop near 2013, so the story (2025
 
 Ready with mends. It opens on the one view that cannot be shown; the monitor, one click away, works.
 
-**Loads:** yes, 0.1 s here; 844 px long on a phone. **Values:** no checked figure. **License needed:** 1. **Charts:** mouse none drawn, finger none drawn. **Thirty seconds:** Nothing, from the address the menu opens. The monitor: clear. **Phone:** The monitor's table is cut at Status; titles one or two words a line. **Unfinished or machine-made:** "27 laws and bills", then "2 of 28 shown"; file names of the code. **Rows:** C990-11.
+**Loads:** yes, 0.1 s here; 844 px long on a phone. **Values:** no checked figure. **License needed:** 1. **Charts:** mouse none drawn, finger none drawn. **Thirty seconds:** Nothing, from the address the menu opens. The monitor: clear. **Phone:** The monitor's table is cut at Status; titles one or two words a line. **Unfinished or machine-made:** "27 laws and bills", then "2 of 28 shown"; file names of the code. **Rows:** C990-11, C990-55.
 
 ### Project map, `/map`
 
@@ -596,7 +596,7 @@ Ready with mends. The tax total leaves out property tax and does not say so besi
 
 Ready with mends. No dot is named, so the picture cannot be read without clicking.
 
-**Loads:** yes, 0.4 s here; 3,307 px long on a phone. **Values:** no checked figure. **License needed:** 0. **Charts:** mouse 1 of 1, finger 0 of 1. **Thirty seconds:** Half: who trades power with whom. **Phone:** "Right-click: pan" on a touch screen. **Unfinished or machine-made:** "began 54 hours before this week's latest hourly refresh".
+**Loads:** yes, 0.4 s here; 3,307 px long on a phone. **Values:** no checked figure. **License needed:** 0. **Charts:** mouse 1 of 1, finger 0 of 1. **Thirty seconds:** Half: who trades power with whom. **Phone:** "Right-click: pan" on a touch screen. **Unfinished or machine-made:** "began 54 hours before this week's latest hourly refresh". **Rows:** C990-56.
 
 ### Grid: how clean, `/grid?grid=ercot&view=clean`
 
@@ -638,7 +638,7 @@ Ready with mends. On a phone the heat map shows midnight to 9 am, nearly all bla
 
 Ready with mends. The ranking is of codes (TMP128_29363) with no line name or place.
 
-**Loads:** yes, 0.8 s here; 8,103 px long on a phone. **Values:** 197 checked, all match. **License needed:** 3. **Charts:** mouse 3 of 3, finger 3 of 3. **Thirty seconds:** Half: only a specialist would stay. **Phone:** The ranked figure is off screen. **Unfinished or machine-made:** "Download the tables: none yet"; a file path.
+**Loads:** yes, 0.8 s here; 8,103 px long on a phone. **Values:** 197 checked, all match. **License needed:** 3. **Charts:** mouse 3 of 3, finger 3 of 3. **Thirty seconds:** Half: only a specialist would stay. **Phone:** The ranked figure is off screen. **Unfinished or machine-made:** "Download the tables: none yet"; a file path. **Rows:** C990-57.
 
 ### Grid conditions, `/conditions`
 
@@ -764,7 +764,7 @@ Ready with mends. It shows no answer and no question to click, and cannot answer
 
 Ready with mends. Opened for one state, its charts and its long figures table stay national and do not say so.
 
-**Loads:** yes, 1.2 s here; 13,048 px long on a phone. **Values:** 9 checked, all match. **License needed:** 2. **Charts:** mouse 2 of 2, finger 2 of 2. **Thirty seconds:** Clear what it is, not that it is Maryland's view. **Phone:** The table is cut at Status; one column of the figures table is a few letters wide. **Unfinished or machine-made:** "27 laws and bills" whose parts add to 28; "The file's last week"; "warehouse/policy/records.py". **Rows:** C990-11, C990-34.
+**Loads:** yes, 1.2 s here; 13,048 px long on a phone. **Values:** 9 checked, all match. **License needed:** 2. **Charts:** mouse 2 of 2, finger 2 of 2. **Thirty seconds:** Clear what it is, not that it is Maryland's view. **Phone:** The table is cut at Status; one column of the figures table is a few letters wide. **Unfinished or machine-made:** "27 laws and bills" whose parts add to 28; "The file's last week"; "warehouse/policy/records.py". **Rows:** C990-11, C990-34, C990-55.
 
 ### Attention, `/attention`
 
