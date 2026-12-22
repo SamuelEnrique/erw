@@ -76,19 +76,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Owns the Gateway terminal at Ingleside, Texas, whose two deep-water docks can load two very large crude carriers at once, with a permitted 1 million barrels a day.",
+    "value": "Owns the Gateway terminal at Ingleside, Texas, the second largest US crude export terminal by capacity. Its two deep-water docks can load two very large crude carriers at once, it has about 8.6 million barrels of storage, and it handled about 670,000 barrels a day in 2025.",
     "pages": [
-     "https://www.gibsonenergy.com/operations/south-texas-gateway-terminal/"
+     "https://www.gibsonenergy.com/wp-content/uploads/2026/02/GEI-2025-AIF-SEDAR.pdf"
     ],
-    "said": "With two deep-water docks that enable the simultaneous loading of two VLCCs (Very Large Crude Carriers) and a permitted throughput capacity of 1 mmbbl/d, STGT is the second largest U.S. crude oil export terminal by capacity",
-    "publisher": "Gibson Energy",
-    "read": "2026-12-21",
+    "said": "The Gateway Terminal includes approximately 8.6 million barrels of storage and has averaged approximately 670,000 barrels per day of throughput in 2025. With two deep-water docks that enable the simultaneous loading of VLCCs, the Gateway Terminal is the second largest U.S. crude oil export terminal by capacity.",
+    "publisher": "Gibson Energy (annual information form for 2025)",
+    "read": "2026-12-22",
     "checked": {
      "by": "second reader, crude 1",
-     "day": "2026-12-21"
+     "day": "2026-12-22"
     },
-    "as_of": "2026-12-21",
-    "part": "Marine terminals"
+    "as_of": "2025-12-31"
    }
   },
   {

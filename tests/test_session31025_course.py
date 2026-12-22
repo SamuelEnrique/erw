@@ -218,5 +218,22 @@ class TheMeter(unittest.TestCase):
         self.assertEqual((mend["at the end"], mend["hours"]), (305, 0.5))
 
 
+class PointerTwice(unittest.TestCase):
+    """Session 31027 (crude, 22 December): a new event of the day opened with a key figure's words, and the pointer named two."""
+    def test_a_pointer_keeps_the_event_it_named(self):
+        import tempfile
+        old = {"date": "2026-12-11", "what": "Sending crude from the Gulf to China cost USD 15.33 a barrel."}
+        new = {"date": "2026-12-11", "what": "Sending crude from the Gulf to Britain cost USD 19.81 a barrel."}
+        with tempfile.TemporaryDirectory() as d:
+            p = os.path.join(d, "figures.json")
+            with open(p, "w", encoding="utf-8") as fh:
+                json.dump({"k": [{"date": "2026-12-11", "event": "Sending crude from the Gulf"}]}, fh)
+            lost = co.repoint("k", {"events": []}, {"events": [old]}, {"events": [old, new]}, d)
+            with open(p, encoding="utf-8") as fh:
+                got = json.load(fh)["k"][0]
+        self.assertEqual(lost, [])
+        self.assertTrue(old["what"].startswith(got["event"]) and not new["what"].startswith(got["event"]))
+
+
 if __name__ == "__main__":
     unittest.main()

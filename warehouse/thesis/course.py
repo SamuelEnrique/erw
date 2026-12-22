@@ -92,8 +92,12 @@ def repoint(key, fill, before, year, folder):
             if names(x) == 1:
                 continue
             hit = next((n for o, n in moved if o["date"] == x["date"] and o["what"].startswith(x["event"])), None)
+            was = [o for o in (before or {}).get("events") or [] if o["date"] == x["date"] and o["what"].startswith(x["event"])]
             if hit:
                 x["date"], x["event"], changed = hit["date"], first(hit), True
+            elif names(x) > 1 and len(was) == 1:      # a new event of the day opens with the same words: the pointer keeps the one it named
+                words = was[0]["what"].split()
+                x["event"], changed = next((s for s in (" ".join(words[:i]) for i in range(len(x["event"].split()), len(words) + 1)) if names({"date": x["date"], "event": s}) == 1), was[0]["what"]), True
             else:
                 lost.append(f"{name}: {x['date']} {x['event']}")
         if name == "figures" and not held and fill.get("key_figures"):

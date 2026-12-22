@@ -1,0 +1,27 @@
+{
+ "kept": 46,
+ "dropped": [
+  {
+   "id": "e2.state",
+   "claim": "the event \"US crude exports were 4,098 thousand barrels a day in September 2026, against 4,356 a year before. They had peaked at 5,728 in May and fallen to 3,556 by July, below every month from January to April.\" was followed on 2026-12-08: The Census Bureau, whose count comes out a month sooner, put October at 4,145 thousand barrels a day, and September at 4,079 thousand by its own measure.",
+   "mark": "wrong",
+   "why": "The October and September figures are on the page, but the Census count does not come out a month sooner: Census gave October on 8 December 2026 and EIA's own page puts its next release, October, at 31 December 2026, about three weeks later; the Census page says nothing of the lag."
+  },
+  {
+   "id": "e22.state",
+   "claim": "the event \"The Environmental Protection Agency proposed air permits for the Blue Marlin crude export port off Cameron Parish, Louisiana, which could load about 80,000 barrels an hour, about 605 million barrels a year. The agency called its own review one part of the port's permitting.\" is still open as of 2026-10-29: Public comment on the two draft air permits closed on 29 October 2026.",
+   "mark": "wrong",
+   "why": "The page is out of date for the port's state: on 5 November 2026 the Maritime Administration approved Blue Marlin's deepwater port license application (https://gcaptain.com/marad-approves-1-billion-offshore-crude-oil-export-port-off-louisiana/); on 13 November the final EPA air permits and some state approvals were still outstanding (https://www.ogj.com/general-interest/government/news/55418858/marad-approves-energy-transfers-1-billion-blue-marlin-crude-oil-export-port). The close of comment on 29 October is as the page says."
+  },
+  {
+   "id": "e24",
+   "claim": "on 2026-10-29: Enterprise Products reported crude volumes at its marine terminals of 926 thousand barrels a day in the third quarter, against 720 thousand a year before. Its whole crude business earned no more for it: a gross operating margin of USD 367 million, against 371 million.",
+   "mark": "wrong",
+   "why": "The figures are right, but the page cited is the 10-Q, signed 4 November 2026, and does not give 29 October; that day belongs to the earnings release, which holds the same four figures (https://www.financialcontent.com/article/bizwire-2026-10-29-enterprise-reports-third-quarter-2026-earnings): cite that page, or date the event 4 November."
+  }
+ ],
+ "pointers": [
+  "figures: 2026-11-09 DHT Holdings said",
+  "figures: 2026-12-11 Sending crude from the US Gulf"
+ ]
+}
