@@ -2,15 +2,15 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-**Where it stands at 03:22 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
-of them four or five times. No niche has reached the bar of 8 and 8. The best is renewable gas (7 and 7). Crude exports had 7 and 6.5 on its second try and 6 and 5 on its latest.
-Six niches have used their five tries without reaching the bar: uranium, queue withdrawals, time to connect, EV charging,
-curtailment and renewable diesel. One reader in two said
+**Where it stands at 03:33 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
+of them four or five times. No niche has reached the bar of 8 and 8. The best is renewable gas (7 and 7). Crude exports has 7 and 6, and LNG 6.5 and 6.5.
+Eight niches have used their five tries without reaching the bar: uranium, LNG, queue withdrawals, time to connect,
+EV charging, curtailment, wood pellets and renewable diesel. One reader in two said
 "show it", narrowly, of uranium's last two tries and of time to connect's last; both readers said it of renewable
 gas try 5 (7 and 7), the first niche where both would show it; it has one try left. The scores have stood near 6 since the third try: each round mends what the last readers named, and new readers name
 other gaps. This page changes as each part finishes.
 
-**What 98 readings say, in one line:** the rows are nearly all right, and no reader found a storage title or a
+**What 104 readings say, in one line:** the rows are nearly all right, and no reader found a storage title or a
 market-report seller. But the page a report cites often holds a bigger fact than the one the report took. Three examples:
 
 - LNG: the report gave a claim capped at USD 170 million. The same filing holds BP's, of USD 3.7 billion to over 6 billion.
@@ -65,15 +65,15 @@ that count each niche may have five.
 | Niche | Before | Now | Tries | What holds it down |
 |---|---|---|---|---|
 | Uranium and enrichment | 7 and 7 | 6 and 7 | 5, the last | Output of 2026 read as a fall, though nine months already passed the whole of 2025; owners' stocks of enriched uranium called "not known", though the cited page gives them; Centrus's plan of 7 December missing |
-| LNG export terminals | 6 and 7 | 6 and 6 | 4 | Facts on pages it already cites are left out. Its store is being mended for the last try |
+| LNG export terminals | 6 and 7 | 6.5 and 6.5 | 5, the last | "Eleven large terminals" counts two in Mexico (being corrected in the store); a South Korean plan with no settled terms stood in the money table (taken out in code since); plants run above the capacity drawn, and the report did not say so |
 | Geothermal | 6 and 6 | 5 and 5 | 1 | Its store is being mended: Fervo's costs and contracts, four private rounds |
 | Renewable gas for transport | 6 and 6 | 7 and 7 | 4 | The credit surplus of 2026 left as "not known", though the report's own monthly figures give it; one plant sale without its seller; two prices of the same credit with no word on whose each is |
 | Time to connect to the grid | 6 and 6 | 6 and 7 | 5, the last | The projects behind each median came from other regions a year before, and the trends did not say so (mended in code since); GridUnity's row lacks money its own cited page gives (being mended) |
 | EV fast charging | 5 and 5 | 6 and 6 | 5, the last | LS Power's offer for the whole of EVgo was left out of the money lead, being priced by the share (mended in code since); no use rate for the whole country: see the question below |
 | Curtailment, California | 5 and 5 | 6 and 6 | 5, the last | Form Energy, an obvious company, missing (its store is being mended); "nearly all" said of a share that was half in January (mended in code since) |
 | Projects that leave the queue | refused | 6 and 6 | 5, the last | A title its own chart contradicts (mended in code since); no chart of capacity leaving by year; how much of the exits was a clean-out of old requests called "not known", though a cited page says it (being mended) |
-| Wood pellets | refused | 6 and 6 | 4 | TTEP's price called "not disclosed", though a cited page gives it in shares; the Tees station's contract to 2038 missing; three buyers described from 2023 |
-| US crude oil exports (new) | none | 6 and 5 (7 and 6.5 before) | 3 | The story of the port projects: who owns two of them, one approved in November and not told, one whose license a court voided but whose builder goes on. The Japanese loan told at three sizes. The store is being mended |
+| Wood pellets | refused | 6 and 6 | 5, the last | 9.0 million tonnes of mills that sell to the UK read as tonnes the UK stops buying; three buyers described from 2018 contracts, while Enviva's larger ones are left out (being mended) |
+| US crude oil exports (new) | none | 7 and 6 | 4 | The federal approval of the Blue Marlin port on 5 November is missing: only the press and a page that refuses us tell it; the Enterprise row still described a port given up on 11 December (being mended for the last try) |
 | Home solar after the tax credit (new) | none | 6 and 6 | 4 | Sunrun's sentence quoted for a ruling it does not speak of; the growth of prepaid leases, which a cited page gives, left out; two of the charts miss the question. Being mended for the last try |
 | Renewable diesel and biodiesel (new) | none | 6 and 6 | 5, the last | Six events of one day run together in one long block (mended in code since); California's credit price, the tariffs proposed in November and how full the plants run are missing (being mended) |
 
@@ -88,17 +88,17 @@ Each was taken from the news of the last twelve months, and each has current pub
 - **Renewable diesel and biodiesel made in the US.** New federal fuel volumes, the small refinery decisions and the rules of
   the 45Z credit all changed its economics this year.
 
-## What the store holds (02:51 UTC, 22 December)
+## What the store holds (03:33 UTC, 22 December)
 
 A cell counts only when a second reader opened its page and marked it right.
 
 | | Now | Still empty |
 |---|---|---|
-| Companies | 405, of which 374 have a status, an owner and a round, or "no round applies" | 31 |
-| Plants with an owner | 100 of 101 | 1: Rio Grande LNG, whose partners changed in July 2026 |
-| Events of the year | 826, of which 821 say where they stand now | 5 |
+| Companies | 414, of which 380 have a status, an owner and a round, or "no round applies" | 34 |
+| Plants with an owner | 102 of 103 | 1: Rio Grande LNG, whose partners changed in July 2026 |
+| Events of the year | 884, of which 882 say where they stand now | 2 |
 
-Among the 374, seven private companies publish no owner. Their cell names the founder and says the shareholders are not
+Among the 380, seven private companies publish no owner. Their cell names the founder and says the shareholders are not
 published. Whether that meets your bar is yours to say.
 
 Most of the empty cells are rounds or owners that only the press tells, or that no page states.
