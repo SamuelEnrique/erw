@@ -44,13 +44,13 @@ This is a careful and unusually accurate report. Nearly every Fervo, Ormat, Quai
 7. **Controlled Thermal Resources' main risks are absent.** In August 2026 the California Court of Appeal partly overturned the ruling that upheld Hell's Kitchen's environmental review (air quality and water) and sent the case back. Read: thinkgeoenergy.com, 12 August 2026. The first stage also slipped from "commercial operation in 2028" (S28, 1 October) to the first quarter of 2029 (S119, 17 November): both pages are cited, the slip is not noted.
    At fault: search (the ruling), writer (the slip). Should be mended.
 
-8. **"The last twelve months" omits the year's largest events.** The list has no entry for the first commercial block at Cape Station (30 September), the USD 4.3 billion conditional loan (16 December), the Coso purchase or the December permitting law; they sit under Evidence, Capital or Policy. It gives room to a count of earthquakes "as of 21 December", which is not an event. Missing from the whole report: Ormat's first enhanced geothermal targets, 100 MW by 2030 to 2031 and 1 GW by 2033 to 2035, with 280 MW planned at Dixie Valley (September); Sage's Texas site selling its first electricity in the second quarter and being placed in service after 120 days (August); BHE Renewables' 86 MW, 10-year contract with Imperial Irrigation District (October); XGS starting its New Mexico well (reported 17 December); ARPA-E's USD 30 million superhot program (12 November). All read at thinkgeoenergy.com, the last at energytech.com.
+8. **"The last twelve months" omits the year's largest events.** The list has no entry for the first commercial block at Cape Station (30 September), the USD 4.3 billion conditional loan (16 December), the Coso purchase or the December permitting law; they sit under Evidence, Capital or Policy. It gives an entry to a count of earthquakes "from 1 January to 21 December 2026", which is not an event. Missing from the whole report: Ormat's first enhanced geothermal targets, 100 MW by 2030 to 2031 and 1 GW by 2033 to 2035, with 280 MW planned at Dixie Valley (September); Sage's Texas site selling its first electricity in the second quarter and being placed in service after 120 days (August); BHE Renewables' 86 MW, 10-year contract with Imperial Irrigation District (October); XGS starting its New Mexico well (reported 17 December); ARPA-E's USD 30 million superhot program (12 November). All read at thinkgeoenergy.com, the last at energytech.com.
    At fault: writer (selection), search. Should be mended.
 
 9. **Capacity figures that do not reconcile.** "Calpine completed a 25 MW expansion at The Geysers in June 2026" stands as 2026 capacity. Its source (S63) says 7 of the 25 MW came online in 2025. And the EIA count in Timing shows a net change of 30.0 MW over twelve months, all of it in September, so the Geysers addition does not appear in it. The report does not say so.
    At fault: checks. Minor.
 
-10. **Repetition and filler.** Fervo is named on 48 occasions. The USD 7.79 low, the 19 January deadline, the class action, the 144 earthquakes, the conditional loan, the early 2030s renegotiation and the transmission shortfall are each told two to four times. The transmission shortfall appears as 290 of 384 MW in Risks and 300 of 396 MW in Open questions: both are true, for different buyers and dates, but nothing tells the reader they are different. In the loan risk, "by 30 September 2027" is in both cells. Filler, quoted: "It did not name the buyers concerned."; "The talks were still under way."; "which its projects page lists as energy storage".
+10. **Repetition and filler.** The word Fervo appears 48 times, references included. The USD 7.79 low, the 19 January deadline, the class action, the 144 earthquakes, the conditional loan, the early 2030s renegotiation and the transmission shortfall are each told two to five times. The transmission shortfall appears as 290 of 384 MW in Risks and 300 of 396 MW in Open questions: both are true, for different buyers and dates, but nothing tells the reader they are different. In the loan risk, "by 30 September 2027" is in both cells. Filler, quoted: "It did not name the buyers concerned."; "The talks were still under way."; "which its projects page lists as energy storage".
     At fault: writer, checks. Minor each, tiring together.
 
 11. **Stilted or uneven cells.** Zanskar: "Series C, expanded after its first announcement, USD 115 million in January 2026, before a further investment whose sum is not disclosed, April 2026, from Spring Lane Capital, Just Climate (the expansion)". Status is "Private" for most and "Private (no US listing)" for three. Invenergy, a developer of all kinds of power plant, is labelled only "Enhanced geothermal developer". Critical Energy's investor list opens with MaC Venture Capital, the author of the blog post cited, and does not name the leads.
@@ -66,7 +66,7 @@ Policy section: it helps. The permitting law's date, name and geothermal subtitl
 | Ormat, share offering, 8 Dec | Right. USD 592.9 million net estimate; USD 681.9 million if the option is used (8-K read) |
 | TerraWave, 3 Dec | WRONG. Seed round, led by Square One Labs, investors announced |
 | Atlantica (Coso), 30 Nov | Right. Announced 30 November, signed 25 November by the report |
-| Quaise, DOE selection, 22 Sep | Could not verify the sum (page not opened) |
+| Quaise, DOE selection, 22 Sep | Right, up to USD 25 million (release read) |
 | Fervo, DOE selections, 21 Sep | Right (10-Q read) |
 | Mazama, 17 Sep | Right (company release read) |
 | Quaise, Series B, 27 Aug | Right (release read). First close led by Prelude, July |
@@ -81,7 +81,7 @@ Policy section: it helps. The permitting law's date, name and geothermal subtitl
 | Zanskar, Series C, 21 Jan | Right |
 | Sage, Series B, 21 Jan | Right |
 
-Missing rows: Endurance Energy; Controlled Thermal Resources with Plum (merger, notes and PIPE).
+Missing rows: Endurance Energy; Controlled Thermal Resources with Plum (merger, notes and PIPE). Uneven: the federal selections of Fervo and Quaise have rows, while Ormat's of September 2026 (up to USD 35 million, in the report's own S39) has none.
 
 ## 4. Company rows
 
@@ -89,9 +89,9 @@ Missing rows: Endurance Energy; Controlled Thermal Resources with Plum (merger, 
 |---|---|
 | Fervo Energy | Right (Nasdaq FRVO) |
 | Ormat Technologies | Right (NYSE ORA); lacks its 1 GW target |
-| Calpine | Right on role and owner; closing date not opened |
+| Calpine | Right on role, owner and the 7 January 2026 closing (release read) |
 | BHE Renewables | Right; lacks the 86 MW contract |
-| Atlantica | Right on Coso; owner not opened |
+| Atlantica | Right on Coso and owner (Energy Capital Partners vehicle, 6-K read) |
 | Cyrq Energy | Right on plants and sale; the Macquarie ownership page is from 2023, and the report says so |
 | Quaise Energy | Right |
 | Mazama Energy | Right |
@@ -102,17 +102,18 @@ Missing rows: Endurance Energy; Controlled Thermal Resources with Plum (merger, 
 | Eavor | Right |
 | Power Planet | Right |
 | AlterG Resources | Right on the DOE selection and founders; ownership could not verify |
-| GreenFire Energy | DOE selection right; round could not verify (its own site cannot be read). Lacks its February 2026 datacenter partnership with Iron Mountain |
+| GreenFire Energy | Right: DOE selection, and a Series A led by Baker Hughes (its release read); whether a later round exists could not verify (its own site cannot be read). Lacks its February 2026 datacenter partnership with Iron Mountain |
 | Controlled Thermal Resources | WRONG on latest round; listing agreement missing |
-| Invenergy | Right on geothermal; the 2023 Blackstone round not opened |
+| Invenergy | Right on geothermal and on the June 2023 Blackstone investment (release read) |
 | Oriah Geothermal | Right |
 | TerraWave Energy | WRONG on round and investors |
 | Hephae Energy Technology | Right |
 | Critical Energy | Right on the sum, leads missing |
 | Turboden | Right |
-| Baker Hughes, SLB | Public status right; details could not verify |
+| Baker Hughes | Right (Nasdaq BKR; five 60 MW units, about 300 MW, release read) |
+| SLB | Right on the pilot with Ormat and Dixie Valley West |
 | Nabors Industries | Right (14%, largest shareholder, release read) |
-| University of Utah | Could not verify the USD 35 million |
+| University of Utah | Right, up to about USD 35 million for two projects (its page read). "Government" is an odd status for a university |
 | NV Energy | Right on the contracts |
 | Southern California Edison | Right on its Fervo contract |
 | Google | Right |
@@ -120,7 +121,7 @@ Missing rows: Endurance Energy; Controlled Thermal Resources with Plum (merger, 
 | Meta Platforms | Right |
 | Constellation Energy | Right (Nasdaq CEG) |
 | Berkshire Hathaway Energy | Right on the 345 MW; ownership not opened |
-| Open Mountain Energy | Could not verify (page not opened) |
+| Open Mountain Energy | Right, a wholly owned Kaishan subsidiary (exchange filing read) |
 | 400C Energy | Right on the DOE selection; ownership could not verify |
 
 ## 5. What a principal would still want
