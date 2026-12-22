@@ -21,7 +21,7 @@ export default function Page() {
           <Tanks tanks={use.tanks as unknown as Tank[]} />
         </div>
         <section className="grid items-end gap-x-14 gap-y-6 border-t border-rule pt-8 lg:grid-cols-2">
-          <Character size={96}><p className="m-0 text-sm"><strong>Six tanks, one country.</strong> Five stay near their usual. Watch the last one.</p></Character>
+          <Character size={96}><p className="m-0 text-sm"><strong>Six tanks, one country.</strong> Keep an eye on the last one.</p></Character>
           <p className="m-0 max-w-[62ch] text-sm">Every series, the trade figures and the next releases: <Link href="/supply">the full supply page</Link>.</p>
         </section>
       </div>

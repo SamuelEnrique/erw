@@ -5,7 +5,7 @@ import { useRef } from "react";
 import { Note, Say, Slide, useRun } from "../_lib/stage";
 import { FULL, monthOf, type Award } from "../_lib/money";
 
-const PART = ["Selling power", "Filling in at once, up", "Soaking up at once", "Ready in seconds", "Ready in 10 minutes", "Ready in 30 minutes"], TONE = ["var(--color-ink)", "#D9A9A0", "#EBD6CF", "var(--color-accent)", "#A5403C", "#C4776F"];
+const PART = ["Selling power", "Filling gaps second by second", "Soaking up surplus second by second", "Ready in seconds", "Ready in 10 minutes", "Ready in 30 minutes"], TONE = ["var(--color-ink)", "#D9A9A0", "#EBD6CF", "var(--color-accent)", "#A5403C", "#C4776F"];
 export function Paid({ months }: { months: Award[] }) {
   const N = months.length - 1, box = useRef<HTMLDivElement>(null), run = useRun(box, N, 8400), i = run.at, j = Math.min(N, Math.floor(run.x)), f = run.calm || run.ended ? 0 : Math.max(0, (run.x - j - 0.5) * 2), e = f * f * (3 - 2 * f), a = months[i], ready = Math.round((100 * (a.fleet - a.parts[0])) / a.fleet), top = Math.max(...months.map((m) => m.fleet));
   const mix = (k: number) => { const p = months[run.calm || run.ended ? i : j], q = months[Math.min(N, j + 1)], s = (m: Award) => (100 * m.parts[k]) / m.fleet; return run.calm || run.ended ? s(p) : s(p) + (s(q) - s(p)) * e; };

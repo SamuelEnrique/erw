@@ -2,7 +2,7 @@
 /** month, mean price, days of prices */
 export type Month = [string, number, number];
 export type Award = { m: string; fleet: number; model: number; parts: number[]; mw: number; usd: number; n: number };
-/** technology, state, then jobs a MW: construction on site, supply chain, induced; operations the same three */
+/** technology, state, then the jobs of 100 MW: construction on site, supply chain, induced; operations the same three */
 export type Jobs = Record<string, Record<string, number[]>>;
 export const FULL = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 export const monthOf = (m: string) => `${FULL[Number(m.slice(5, 7)) - 1]} ${m.slice(0, 4)}`;

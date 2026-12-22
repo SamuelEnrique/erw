@@ -7,7 +7,7 @@ Everything is read from the public live set (table series), as the pages read it
           data/severance_rules.json, worked by lib/severance.ts in the page
   awards  Texas batteries' day-ahead awards a month, USD a kW of the fleet (ercot_storage_dam_awards_monthly), whole months only, beside the model's
           two-hour battery at the hub average (battery_stack_monthly, dayahead_2h)
-  jobs    NLR's JEDI models: jobs a MW, by technology, state, phase and effect (nlr_jedi_multipliers)
+  jobs    written by design_jobs_data.mjs, which runs the live tool's own function; kept here as it stands
 Writes site/data/design985/money.json.
 """
 import json, os, statistics, sys, urllib.parse, urllib.request
@@ -34,7 +34,6 @@ for r in live("eia_fuel_spot_prices", entity="eq.eia:wti_cushing", ts_utc="gte.2
 newest = max(months)
 oil = [[m, round(statistics.fmean(v), 2), len(v)] for m, v in sorted(months.items()) if m < newest]
 print("oil", oil[0], oil[-1], "low", min(oil, key=lambda x: x[1]), "high", max(oil, key=lambda x: x[1]), "left out, not whole:", newest, len(months[newest]))
-want = {"01": 1}
 gaps = [m for m, _, n in oil if n < 17]
 print("months with under 17 days", gaps)
 
@@ -54,15 +53,7 @@ for m in sorted(F):
     awards.append({"m": m, "fleet": round(f["revenue_total_usd_per_mw"] / 1000, 4), "model": round(g["revenue_total_usd_per_mw"] / 1000, 4), "parts": parts, "mw": round(f["mw"]), "usd": round(f["revenue_total_usd"]), "n": round(f["resources"])})
 print("awards", awards[0]["m"], awards[-1]["m"], round(sum(a["fleet"] for a in awards), 2), "model", round(sum(a["model"] for a in awards), 2), "energy share", [round(a["parts"][0] / a["fleet"], 2) for a in awards])
 
-jobs = {}
-for e in ("onsite", "supply_chain", "induced"):
-    for ph in ("construction", "operations"):
-        for r in live("nlr_jedi_multipliers", entity=f"like.nlr_jedi:*:{ph}:{e}", variable="eq.jobs"):
-            _, t, s, _, _ = r["entity"].split(":")
-            jobs.setdefault(t, {}).setdefault(s, [None] * 6)[(0 if ph == "construction" else 3) + ("onsite", "supply_chain", "induced").index(e)] = round(float(r["value"]), 5)
-for t, v in jobs.items():
-    assert all(None not in x for x in v.values()), t
-    print(t, len(v), "tx", [round(sum(v["tx"][:3]) * 100), round(sum(v["tx"][3:]) * 100, 1)] if "tx" in v else None)
 p = os.path.join(ROOT, "site", "data", "design985", "money.json")
-json.dump({"_about": "Written by docs/state/c985/tools/design_money_data.py", "oil": oil, "awards": awards, "jobs": jobs}, open(p, "w", encoding="utf-8", newline="\n"), separators=(",", ":"))
+out = {"_about": "Written by docs/state/c985/tools/design_money_data.py", "oil": oil, "awards": awards, "jobs": json.load(open(p, encoding="utf-8"))["jobs"]}
+json.dump(out, open(p, "w", encoding="utf-8", newline="\n"), separators=(",", ":"))
 print("bytes", os.path.getsize(p))

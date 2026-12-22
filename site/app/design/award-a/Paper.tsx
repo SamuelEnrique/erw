@@ -14,8 +14,8 @@ export function Paper({ months }: { months: Award[] }) {
       <p className="m-0 text-3xl font-semibold tabular-nums sm:text-right" style={{ color: red ? "var(--color-accent)" : undefined }}>{usd(total)}</p></div>);
   return (
     <div ref={box}>
-      <div className="min-h-[152px] sm:min-h-[90px]"><Say wide={58}>{at === 1 ? "In January 2026" : `From January to ${monthOf(last.m)}`}, Texas&apos;s batteries were awarded <span className="whitespace-nowrap tabular-nums text-accent">{usd(fleet)}</span> a kilowatt. A perfect plan on paper made {usd(model)}: {(model / fleet).toFixed(1)} times as much.</Say></div>
-      <div className="mt-4 grid gap-6 border-t border-ink pt-6">{pile("Awarded", `${last.n} batteries, ${Math.round(last.mw / 1000)} GW`, (a) => a.fleet, fleet, true)}{pile("On paper", "a two-hour battery that knows the day's prices", (a) => a.model, model, false)}</div>
+      <div className="min-h-[152px] sm:min-h-[90px]"><Say wide={58}>{at === 1 ? "In January 2026" : `From January to ${monthOf(last.m)}`}, Texas&apos;s batteries were awarded <span className="whitespace-nowrap tabular-nums text-accent">{usd(fleet)}</span> a kilowatt. A perfect plan made {usd(model)}.</Say></div>
+      <div className="mt-4 grid gap-6 border-t border-ink pt-6">{pile("Awarded", `${last.n} batteries, ${Math.round(last.mw / 1000)} GW`, (a) => a.fleet, fleet, true)}{pile("On paper", `a two-hour battery that knows the day's prices: ${(model / fleet).toFixed(1)} times as much`, (a) => a.model, model, false)}</div>
       <Slide run={run} now={monthOf(last.m)}><strong>{monthOf(last.m)}</strong></Slide>
       <Note>USD for each kW of power, all batteries together. Awards are those of ERCOT&apos;s day-ahead market only: what a battery earned in real time or under a contract is not in them, so they are not its income. The paper battery trades at the average Texas hub, sees each day&apos;s day-ahead prices before it acts and is never out of order. ERCOT publishes each battery&apos;s awards 60 days later; August is the newest whole month held. Sources: ERCOT 60-day disclosure; tables ercot_storage_dam_awards_monthly and battery_stack_monthly.</Note>
     </div>

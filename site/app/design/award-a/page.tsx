@@ -1,4 +1,4 @@
-// Chain 985 (session 33023): Battery awards, direction A, "On paper and in the bank.". Design only; it lands only if Samuel picks it.
+// Chain 985 (session 33023): Battery awards, direction A, "On paper and in Texas.". Design only; it lands only if Samuel picks it.
 import type { Metadata } from "next";
 import { Brand } from "@/components/Brand";
 import { SiteLink as Link } from "@/components/SiteLink";
@@ -15,7 +15,7 @@ export default function Page() {
       <div className="flex flex-col gap-12" data-design="award-a">
         <div className="flex flex-col gap-6">
           <header className="flex flex-wrap items-end justify-between gap-x-14 gap-y-3 border-b border-rule pb-4">
-            <h1 className="m-0">On paper and in the bank.</h1>
+            <h1 className="m-0">On paper and in Texas.</h1>
             <p className="m-0 max-w-[58ch] text-base">For whoever lends to a battery, owns one or models one: what Texas&apos;s batteries were awarded, against a perfect plan.</p>
           </header>
           <Paper months={money.awards as Award[]} />

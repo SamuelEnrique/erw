@@ -9,7 +9,7 @@ import { monthOf, type Month } from "../_lib/money";
 
 const R = rules as unknown as Rules, money = (v: number) => `$${Math.round(v).toLocaleString("en-US")}`;
 const PLAIN: Record<string, [string, string]> = {
-  tx_eor: ["Pushed out with water or gas", "certified enhanced recovery"], tx_eor_co2: ["Pushed out with captured carbon", "enhanced recovery, most of the break"], tx_oil_inactive: ["Brought back after two years idle", "certified, for five years"],
+  tx_eor: ["Pushed out with water or gas", "certified enhanced recovery"], tx_eor_co2: ["Pushed out with captured carbon", "enhanced recovery, the most it can fall"], tx_oil_inactive: ["Brought back after two years idle", "certified, for five years"],
   tx_hcg: ["A costly well", "at the median cost, for ten years"], tx_restim: ["Fractured again", "certified, up to three years"], tx_gas_inactive: ["Brought back after two years idle", "certified, for five years"], tx_would_flare: ["Used on site instead of flared", "within 1,000 feet of the well"],
   la_incapable: ["A small well", "25 barrels a day or less"], la_stripper: ["A very small well", "10 barrels a day or less"], la_oil_inactive: ["Brought back after two years idle", "for ten years"], la_oil_orphan: ["Adopted from the orphan list", "for ten years"], la_oil_horizontal: ["A horizontal well", "until it has paid for itself, two years at most"], la_oil_deep: ["Deeper than 15,000 feet", "until it has paid for itself, two years at most"] };
 const SETS = [["TX|oil", "Texas oil", "barrels"], ["TX|gas", "Texas gas", "thousand cubic feet"], ["LA|oil", "Louisiana oil", "barrels"]] as const;

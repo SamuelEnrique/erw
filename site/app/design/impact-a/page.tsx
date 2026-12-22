@@ -16,7 +16,7 @@ export default function Page() {
         <div className="flex flex-col gap-6">
           <header className="flex flex-wrap items-end justify-between gap-x-14 gap-y-3 border-b border-rule pb-4">
             <h1 className="m-0">Who builds it, who stays.</h1>
-            <p className="m-0 max-w-[58ch] text-base">For a county, a developer or a neighbour: the jobs a power plant brings, and the ones it keeps.</p>
+            <p className="m-0 max-w-[58ch] text-base">For a county, a developer or a neighbor: the jobs a power plant brings, and the ones it keeps.</p>
           </header>
           <Crew jobs={money.jobs as unknown as Jobs} />
         </div>

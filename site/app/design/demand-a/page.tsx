@@ -21,7 +21,7 @@ export default function Page() {
           <Grew areas={use.demand.areas as unknown as Area[]} />
         </div>
         <section className="grid items-end gap-x-14 gap-y-6 border-t border-rule pt-8 lg:grid-cols-2">
-          <Character size={96}><p className="m-0 text-sm"><strong>Everybody talks about growth.</strong> One grid did most of it, and two went the other way.</p></Character>
+          <Character size={96}><p className="m-0 text-sm"><strong>Everybody talks about growth.</strong> One grid did more than a third of it, and two went the other way.</p></Character>
           <p className="m-0 max-w-[62ch] text-sm">Every year, every hour and the weather behind it: <Link href="/demand">the full demand page</Link>. How it is counted: <Link href="/data/methods/demand_growth">the method note</Link>.</p>
         </section>
       </div>
