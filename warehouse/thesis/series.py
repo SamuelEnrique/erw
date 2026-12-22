@@ -402,6 +402,7 @@ TITLE_WORDS.update({
     ("caiso_curtailment_causes_monthly", "caiso:ISO", "solar_local_share_pct"): "share of CAISO's curtailed solar output put down to local congestion, by month",
     ("epa_rin_prices_weekly", "epa_rin:d3", "price_weekly_avg"): "average price of a cellulosic (D3) fuel credit, by week (EPA)",
     ("epa_rin_prices_weekly", "epa_rin:d4", "price_weekly_avg"): "average price of a biomass-based diesel (D4) fuel credit, by week (EPA)",
+    ("lbnl_interconnection_queue", "lbnl_geothermal:US", "geothermal_requested_mw"): "geothermal capacity that asked for a grid connection in the year, United States (Berkeley Lab)",
     ("geothermal_additions_annual", "geothermal_additions:US", "added_mw"): "nameplate capacity of the US geothermal generating units that started in the year (EIA)",
     ("crude_price_gap_monthly", "crude_price_gap:brent_wti", "brent_over_wti"): "what a barrel of Brent crude cost above US crude (WTI at Cushing), averaged over the days of the month that have both prices (EIA)",
     ("us_lng_capacity_annual", "lng_capacity:us", "baseload_shipping"): "liquefaction capacity of the US LNG plants that had begun shipping by the end of the year, in normal running (EIA)",
@@ -484,8 +485,15 @@ EVENT_SERIES = [
      "entity": "lbnl_withdrawn:US", "variable": "withdrawn_mw", "unit": "MW", "freq": "P1Y",
      "title": "MW of interconnection requests withdrawn in the year, United States (Berkeley Lab's Queued Up file, by withdrawal date)",
      "how": "the capacity of the requests Berkeley Lab's Queued Up file marks withdrawn, summed by the year of their withdrawal date; a withdrawn request with no withdrawal date is counted in no year"},
+    # chain 975 (session 31023, both readers of geothermal try 2: "all three trends describe the old conventional fleet"): what developers ask
+    # to build, by the year they asked. A held grid's request is left out (one of 2007), and the words say so
+    {"id": "erw:lbnl_interconnection_queue|lbnl_geothermal:US|geothermal_requested_mw", "source": "ERW", "table": "lbnl_interconnection_queue",
+     "entity": "lbnl_geothermal:US", "variable": "geothermal_requested_mw", "unit": "MW", "freq": "P1Y",
+     "title": "geothermal capacity that asked for a grid connection in the year, United States (Berkeley Lab's Queued Up file)",
+     "how": "the geothermal capacity of the requests in Berkeley Lab's Queued Up file, summed by the year of the request, whatever became of them since; one developer may file several requests for one field, and most requests of earlier years were withdrawn"},
 ]
 EVENT_TABLES = {e["table"] for e in EVENT_SERIES}
+HELD_REGIONS = {"PJM", "MISO", "NYISO", "ISO-NE", "SPP"}      # no figure of these grids is given out, alone or inside a small sum
 
 
 def event_points(table, variable, df, now):
@@ -505,6 +513,14 @@ def event_points(table, variable, df, now):
                 n, mwt = n + int(by.loc[y, "n"]), mwt + float(by.loc[y, "mwt"])
             out.append((f"{y}-01-01", round(mwt, 1) if variable == "approved_mwt_cumulative" else float(n)))
         return out
+    if table == "lbnl_interconnection_queue" and variable == "geothermal_requested_mw":
+        g = df[~df["region"].isin(HELD_REGIONS)]
+        year, last = pd.to_numeric(g["q_year"], errors="coerce"), pd.to_numeric(df["q_year"], errors="coerce").max()
+        mw = sum(pd.to_numeric(g[f"mw_{i}"], errors="coerce").fillna(0).where(g[f"type_{i}"] == "Geothermal", 0) for i in (1, 2, 3))
+        if not mw.sum():
+            return []
+        first = max(int(year[mw > 0].min()), 2000)
+        return [(f"{y}-01-01", round(float(mw[year == y].sum()), 1)) for y in range(first, min(int(last), int(now[:4]) - 1) + 1)]
     if table == "lbnl_interconnection_queue":
         # chain 905: the withdrawn requests by the year of their withdrawal date, to the file's own last year (its header's
         # "requests through the end of YYYY") and to the last ended year, whichever is earlier

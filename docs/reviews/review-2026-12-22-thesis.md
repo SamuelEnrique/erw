@@ -2,7 +2,7 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-**Where it stands at 04:09 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
+**Where it stands at 10:56 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
 of them four or five times. No niche has reached the bar of 8 and 8. The best is renewable gas (7 and 7). Crude exports, uranium and time
 to connect have 7 and 6. Eleven niches have used their five tries without reaching the bar. Only geothermal has tries left: four. One reader in two said
 "show it", narrowly, of uranium's last two tries, of time to connect's last and of crude's last; both readers said it of renewable
@@ -93,17 +93,17 @@ Each was taken from the news of the last twelve months, and each has current pub
 - **Renewable diesel and biodiesel made in the US.** New federal fuel volumes, the small refinery decisions and the rules of
   the 45Z credit all changed its economics this year.
 
-## What the store holds (04:08 UTC, 22 December)
+## What the store holds (10:56 UTC, 22 December)
 
 A cell counts only when a second reader opened its page and marked it right.
 
 | | Now | Still empty |
 |---|---|---|
-| Companies | 416, of which 383 have a status, an owner and a round, or "no round applies" | 33 |
+| Companies | 419, of which 393 have a status, an owner and a round, or "no round applies" | 26 |
 | Plants with an owner | 102 of 103 | 1: Rio Grande LNG, whose partners changed in July 2026 |
-| Events of the year | 911, of which 907 say where they stand now | 4 |
+| Events of the year | 929, of which 924 say where they stand now | 5 |
 
-Among the 383, seven private companies publish no owner. Their cell names the founder and says the shareholders are not
+Among the 393, seven private companies publish no owner. Their cell names the founder and says the shareholders are not
 published. Whether that meets your bar is yours to say.
 
 Most of the empty cells are rounds or owners that only the press tells, or that no page states.

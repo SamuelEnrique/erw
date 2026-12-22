@@ -4964,7 +4964,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, rng_v20",
+      "by": "second reader, rng_v21",
       "day": "2026-12-22"
      }
     }
@@ -4976,11 +4976,23 @@
    "read": "2026-12-22",
    "said": "Archaea Energy Inc. (\"Archaea\") (NYSE: LFG), an industry-leading renewable natural gas (\"RNG\") company, today announced that it has agreed to be acquired by bp (NYSE: BP) for $26 per Archaea Class A and Class B share in cash, or a total enterprise value of approximately $4.1 billion, including approximately $800 million of net debt.",
    "checked": {
-    "by": "second reader, rng_v20",
+    "by": "second reader, rng_v21",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-10-30",
+    "what": "bp bought the business and now plans to sell it: on 30 October 2026 it said it had announced plans to market its Archaea business.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/313807/000165495426009265/a0767b.htm"
+    ],
+    "said": "announced plans to market our North Sea and Archaea businesses",
+    "publisher": "bp (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v21",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -5094,7 +5106,6 @@
  "passes": [],
  "gaps": [
   "2022-12-28 bp completed its purchase of Archaea Energy, a maker: told once, and no later held line says where it stands",
-  "2022-10-17 bp agreed to buy Archaea Energy, a listed maker: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): BerQ's PSI Fuels partnership of November 2026 is missing (rng_try5 a)",
   "missing or stale (a reader's lead): Montauk's late filing and going concern warning are missing (rng_try5 a)",
   "missing or stale (a reader's lead): The February 2026 proposed 45Z regulations are missing (rng_try5 a)",
