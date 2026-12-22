@@ -117,16 +117,16 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Owns and runs geothermal plants in the United States and abroad: its geothermal and solar portfolio is 1,358 MW of a 1,853 MW total that includes storage. It is preparing two enhanced geothermal pilots with SLB and Sage.",
+    "value": "Owns and runs geothermal plants in the United States and abroad: its geothermal and solar portfolio is 1,358 MW of a 1,853 MW total that includes storage. It is preparing two enhanced geothermal pilots with SLB and Sage, and it is negotiating contracts to sell power from Dixie Valley, Nevada, its first planned commercial enhanced geothermal project.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1296445/000143774926034968/ex_1038582.htm"
     ],
-    "said": "Ormat continues to advance the two EGS pilot programs with SLB and Sage ... Ormat's current total generating portfolio is 1,853MW with a 1,358MW geothermal and solar generation portfolio that is spread globally in the U.S., Kenya, Guatemala, Indonesia, Honduras, Guadeloupe, and Dominica, and a 495MW energy storage portfolio that is located in the U.S.",
+    "said": "Ormat continues to advance the two EGS pilot programs with SLB and Sage ... Ormat is negotiating PPAs for Dixie Valley, Nevada, its first planned commercial EGS project ... Ormat's current total generating portfolio is 1,853MW with a 1,358MW geothermal and solar generation portfolio that is spread globally in the U.S., Kenya, Guatemala, Indonesia, Honduras, Guadeloupe, and Dominica, and a 495MW energy storage portfolio that is located in the U.S.",
     "publisher": "Ormat Technologies (SEC filing)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, geo_companies",
-     "day": "2026-12-21"
+     "by": "second reader, geo_v24",
+     "day": "2026-12-22"
     },
     "as_of": "2026-11-04"
    }
@@ -1490,16 +1490,16 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Plans the Hell's Kitchen plant at the Salton Sea in California: a first stage of 50 MW targeted for the first quarter of 2029, then 600 MW more. It is arranging about USD 420 million of debt for the first stage.",
+    "value": "Plans the Hell's Kitchen plant at the Salton Sea in California: a first stage of 50 MW targeted for the first quarter of 2029, then 600 MW more. It is arranging about USD 420 million of debt for the first stage. It has agreed to go public by merging with Plum Acquisition Corp. IV, and the merger has not closed.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/2030482/000121390026121345/ea0312653-425_plum4.htm"
     ],
-    "said": "structuring, arranging and syndicating the approximately $420 million debt financing for Stage 1 Power at its Hell's Kitchen project in Imperial County, California. Stage 1 Power is a planned 50 MW baseload geothermal power facility on the northern extension of the Salton Sea Known Geothermal Resource Area ... targeted for commercial operation in the first quarter of 2029. Stage 1 Power is planned to be followed by a further 600 MW",
+    "said": "structuring, arranging and syndicating the approximately $420 million debt financing for Stage 1 Power at its Hell's Kitchen project in Imperial County, California. Stage 1 Power is a planned 50 MW baseload geothermal power facility on the northern extension of the Salton Sea Known Geothermal Resource Area ... targeted for commercial operation in the first quarter of 2029. Stage 1 Power is planned to be followed by a further 600 MW ... CTR advances its proposed business combination with Plum Acquisition Corp. IV (Nasdaq: PLMK) ... The proposed business combination is subject to shareholder approval, regulatory approvals and other customary closing conditions.",
     "publisher": "Controlled Thermal Resources (SEC filing)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, geo_companies",
-     "day": "2026-12-21"
+     "by": "second reader, geo_v24",
+     "day": "2026-12-22"
     },
     "as_of": "2026-11-17"
    }
@@ -2093,6 +2093,70 @@
      "day": "2026-12-22"
     },
     "as_of": "2026-04-07"
+   }
+  },
+  {
+   "name": "Endurance Energy",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/endurance-energy-drills-worlds-first-subsea-geothermal-well-and-runs-first-net-positive-power-plant-302912079.html"
+    ],
+    "said": "Endurance Energy is a Seattle-based company developing the first commercial subsea geothermal power systems. ... The company has raised $63M to date, including a $54M Series A led by Founders Fund.",
+    "publisher": "Endurance Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v24",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Backed by Founders Fund, Construct Capital, Point72 and Riot, among the investors in its Series A",
+    "pages": [
+     "https://www.constructcap.com/articles/investing-in-endurance-the-ocean-floor-is-the-next-energy-frontier"
+    ],
+    "said": "Construct Capital is an early stage venture capital firm ... we're proud to announce our investment in their Series A alongside Founders Fund, Point72, Riot, and others.",
+    "publisher": "Construct Capital (investor)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v24",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series A, USD 54 million",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/endurance-energy-drills-worlds-first-subsea-geothermal-well-and-runs-first-net-positive-power-plant-302912079.html"
+    ],
+    "said": "The company has raised $63M to date, including a $54M Series A led by Founders Fund.",
+    "publisher": "Endurance Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v24",
+     "day": "2026-12-22"
+    },
+    "date": "2026-06",
+    "kind": "Series A",
+    "amount": "USD 54 million",
+    "investors": "Founders Fund (lead)",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Develops geothermal power systems that sit on the seafloor, from Seattle. It has a test plant and no commercial one: the test plant made more power than it used for 8.7 seconds in September 2026, off the Oregon coast. Its first commercial project is in Tonga, with first power targeted for 2027.",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/endurance-energy-drills-worlds-first-subsea-geothermal-well-and-runs-first-net-positive-power-plant-302912079.html"
+    ],
+    "said": "During a three-week deployment at Axial Seamount, 300 miles off the Oregon coast ... \"On Sept. 27, we put a power plant on an active underwater volcano and made power,\" ... For 8.7 seconds, the system generated more electricity than it consumed ... Adélie was a test article, not a commercial-scale power plant. ... Endurance's first commercial project is in development in the Kingdom of Tonga, targeting first power in 2027. ... Endurance Energy is a Seattle-based company developing the first commercial subsea geothermal power systems.",
+    "publisher": "Endurance Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v24",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-10-19"
    }
   }
  ],

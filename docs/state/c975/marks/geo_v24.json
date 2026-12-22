@@ -1,0 +1,86 @@
+{
+ "by": "second reader, geo v24",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.round": {
+   "mark": "right",
+   "why": "The amount and the lead are on the page; the month is not. It is on Construct Capital's page (11 June 2026) and ThinkGeoEnergy's (15 June 2026, led by Founders Fund), so June 2026 stands."
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": "Fervo's 8-K of 16 December 2026 still has the 600 MW phase subject to a power purchase agreement."
+  },
+  "e2": {
+   "mark": "right",
+   "why": "150 MW is the ceiling: the contract asks for at least 50 MW, and the six plants named come to about 42 MW net. Recovery through the customers' contracts is proposed, as the cell says."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": "No decision was found by 22 December 2026. The large customers' own agreements are a separate decision, expected in the first quarter of 2027."
+  },
+  "e3": {
+   "mark": "wrong",
+   "why": "The ruling is told right (Courthouse News, 11 August 2026, and a CEQA lawyer's note of 8 September 2026 agree on water, air and the tribes), but the cell's page is a release by Earthworks, one of the two groups that sued, and the cell does not say so. Right: \"Earthworks, which brought the case with Comite Civico del Valle, said a California Court of Appeal ruled that Imperial County must revise its environmental review of Controlled Thermal Resources' Hell's Kitchen geothermal and lithium project, on water and air, and found that the county had consulted the affected tribes as state law requires.\""
+  },
+  "e3.state": {
+   "mark": "wrong",
+   "why": "The state is a party's account with no name on it, and later and fuller pages go further: the panel sent the case back to the Superior Court (Courthouse News, 11 August 2026) and the opinion was ordered partly published on 2 September 2026 (ceqadevelopments.com, 8 September 2026). Right: \"The Court of Appeal partly reversed the Superior Court's ruling and sent the case back to it, and the county must address the faults found on water and air; the opinion was ordered partly published on 2 September 2026. No later step was found.\""
+  },
+  "e4": {
+   "mark": "right",
+   "why": "The filing says \"valuation used to calculate the merger consideration\"; it does not call it an enterprise or an equity value, and the cell does not either."
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

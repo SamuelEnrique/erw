@@ -105,3 +105,4 @@ No connection at all: proezaventures.com, sqmlithiumventures.com.
 - renewbrook.com
 - emma.msrb.org
 - finviz.com, webull.com, greenstocknews.com (copies of releases whose own host refuses; Fervo and Longroad of 18 November 2026, TerraWave of 3 December 2026)
+- www.courts.ca.gov, www4.courts.ca.gov: the opinions' PDF files (their robots file answers 403); courts.ca.gov's own opinion pages are read
