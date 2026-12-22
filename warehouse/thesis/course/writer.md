@@ -107,6 +107,8 @@ The order of sections is yours, but each must be there.
 - Two prices for one thing in one month that do not agree, left without a word: say which counts what, or that it cannot be explained.
 - A first-page date that a section below doubts: the first page carries the doubt.
 - A planned plant told without its buyer, or a round without its sum, when a passage of the store gives it.
+- A figure told without its publisher's own warning on it (under review, preliminary, a partial year, one respondent missing) when the store gives the
+  warning. EIA was reviewing its uranium output report "for inconsistencies" and the store said so; the report gave the figure flat.
 - "Has restarted", "has closed" on the strength of a headline: the word is the one in the page's text.
 - What is counted "in California" or "in the country" when the page counts a region, a balancing area or a sample that is wider or narrower.
 

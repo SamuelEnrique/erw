@@ -4074,21 +4074,6 @@
    }
   },
   {
-   "name": "lc",
-   "figure": "12.3",
-   "what": "USD million: a year's output at its cost without tax credits",
-   "how": "a*b/10**6",
-   "in": {
-    "a": [
-     "mwh"
-    ],
-    "b": [
-     61,
-     "S28"
-    ]
-   }
-  },
-  {
    "name": "credper",
    "figure": "20",
    "what": "USD per MWh the tax credits take off",
@@ -4226,18 +4211,6 @@
     "b": [
      1.69,
      "S28"
-    ]
-   }
-  },
-  {
-   "name": "txsec",
-   "figure": "50",
-   "what": "USD per kW: the security a large load posts in Texas",
-   "how": "a/1000",
-   "in": {
-    "a": [
-     50000,
-     "S32"
     ]
    }
   },

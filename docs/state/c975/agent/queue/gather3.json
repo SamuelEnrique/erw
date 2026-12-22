@@ -1,0 +1,519 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "by": "editor, queue 3",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Enverus",
+   "owner": {
+    "value": "Blackstone, whose private equity funds agreed on 6 August 2025 to buy it from Hellman & Friedman and Genstar Capital",
+    "url": "https://www.gencap.com/blackstone-announces-agreement-to-acquire-enverus/",
+    "said": "AUGUST 6, 2025 ... private equity funds affiliated with Blackstone (\"Blackstone\") have entered into a definitive agreement to acquire Enverus, a premier data analytics energy intelligence platform, from Hellman & Friedman and Genstar Capital.",
+    "publisher": "Genstar Capital (a seller of Enverus)",
+    "as": "owner"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-07-16",
+   "what": "GridTracker counted 14.09 GW of withdrawals in 54 projects in its issue of 16 July 2026, which covers about two weeks. California's grid operator accounted for 7.44 GW of it, mostly batteries from Cluster 15.",
+   "kind": "record or published count",
+   "parties": "GridTracker; California Independent System Operator (CAISO)",
+   "law": false,
+   "rank": 2,
+   "url": "https://newsletter.interconnection.fyi/p/colocation-in-ercot-evolves-virginia",
+   "title": "Queue update of 16 July 2026",
+   "said": "Here's what happened in the past 2 weeks ... Jul 16, 2026 ... Withdrawals: 14.09 GW (54 projects) ... CAISO: 7.44 GW of mostly Cluster 15 battery project exits.",
+   "publisher": "GridTracker (Interconnection.fyi)",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "The latest issue found, of 2 December 2026, counts 7.1 GW of withdrawals in 42 projects for its period.",
+    "url": "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew",
+    "said": "Dec 02, 2026 ... Withdrawals: 7.1 GW (42 projects)",
+    "publisher": "GridTracker (Interconnection.fyi)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-29",
+   "what": "GridTracker counted 16.54 GW of withdrawals in 67 projects in its issue of 29 July 2026, which covers about two weeks. More than three quarters of what left included storage.",
+   "kind": "record or published count",
+   "parties": "GridTracker",
+   "law": false,
+   "rank": 2,
+   "url": "https://newsletter.interconnection.fyi/p/queue-update-load-cluster-studies",
+   "title": "Queue Update, 29 July 2026",
+   "said": "Here's what happened in the past 2 weeks ... Jul 29, 2026 ... Withdrawals: 16.54 GW (67 projects) ... more than three quarters of everything that left the queue included storage.",
+   "publisher": "GridTracker (Interconnection.fyi)",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "The latest issue found, of 2 December 2026, counts 7.1 GW of withdrawals in 42 projects for its period.",
+    "url": "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew",
+    "said": "Dec 02, 2026 ... Withdrawals: 7.1 GW (42 projects)",
+    "publisher": "GridTracker (Interconnection.fyi)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-29",
+   "what": "California's active queue fell from roughly 190 GW in August 2025 to about 105 GW in late July 2026, the steepest sustained decline of any market, GridTracker reported. About 11.6 GW of it left Cluster 15 in the four weeks before.",
+   "kind": "record or published count",
+   "parties": "GridTracker; California Independent System Operator (CAISO)",
+   "law": false,
+   "rank": 1,
+   "url": "https://newsletter.interconnection.fyi/p/queue-update-load-cluster-studies",
+   "title": "Queue Update, 29 July 2026",
+   "said": "Jul 29, 2026 ... CAISO shed an additional 4.16 GW this period, extending the Cluster 15 attrition tracked earlier this month. Combined with the 7.44 GW flagged two weeks ago, that puts cumulative exits from the cohort at roughly 11.6 GW across two periods. CAISO's active queue has fallen from roughly 190 GW last August to about 105 GW today, the steepest sustained decline of any market.",
+   "publisher": "GridTracker (Interconnection.fyi)",
+   "state": {
+    "is": "followed",
+    "date": "2026-08-12",
+    "what": "The exits then slowed: GridTracker's next issue records one California withdrawal, of 250 MW.",
+    "url": "https://newsletter.interconnection.fyi/p/queue-update-pjms-cycle-1-is-in-large",
+    "said": "Aug 12, 2026 ... CAISO: 250 MW, a single project and a reprieve from the substantial Cluster 15 queue attrition observed over the last month.",
+    "publisher": "GridTracker (Interconnection.fyi)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-29",
+   "what": "Some developers may be going around the queue. Requests for surplus interconnection service, which add a project where service has already been secured, were 17 of 72 new requests, for 1.76 GW, in GridTracker's issue of 29 July 2026. PacifiCorp also signed four surplus agreements in Utah. GridTracker reads this as a possible sign that developers want to avoid long cluster studies and the grid upgrade costs that come with them.",
+   "kind": "record or published count",
+   "parties": "GridTracker; PacifiCorp; Duke Energy Florida",
+   "law": false,
+   "rank": 2,
+   "url": "https://newsletter.interconnection.fyi/p/queue-update-load-cluster-studies",
+   "title": "Queue Update, 29 July 2026",
+   "said": "Jul 29, 2026 ... surplus interconnection requests accounted for 17 of the 72 new requests (1.76 GW), roughly a fifth of added capacity, including eight Duke Energy Florida battery projects and four SPP requests. PacifiCorp also executed four surplus agreements in Utah. This may be a sign that developers are looking for ways around lengthy cluster studies and the network upgrade costs that come with them by adding storage at points where interconnection service has already been secured.",
+   "publisher": "GridTracker (Interconnection.fyi)",
+   "state": {
+    "is": "followed",
+    "date": "2026-09-23",
+    "what": "GridTracker wrote in September 2026 that existing power plants and their interconnection rights continue to be a viable and faster path for new capacity.",
+    "url": "https://newsletter.interconnection.fyi/p/queue-update-nyiso-c26-misos-zero",
+    "said": "Sep 23, 2026 ... Existing power plants and interconnection rights continue to be a viable, and faster, path for new capacity seeking interconnection.",
+    "publisher": "GridTracker (Interconnection.fyi)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-08-12",
+   "what": "GridTracker counted 4.36 GW of withdrawals in 24 projects between 25 July and 6 August 2026, a fall of 73.7% from the period before.",
+   "kind": "record or published count",
+   "parties": "GridTracker",
+   "law": false,
+   "rank": 2,
+   "url": "https://newsletter.interconnection.fyi/p/queue-update-pjms-cycle-1-is-in-large",
+   "title": "Queue Update, 12 August 2026",
+   "said": "Aug 12, 2026 ... Withdrawals: 4.36 GW (24 projects) ... between July 25th and Aug 6th ... Withdrawals fell 73.7% to 4.36 GW compared to last period",
+   "publisher": "GridTracker (Interconnection.fyi)",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "The latest issue found, of 2 December 2026, counts 7.1 GW of withdrawals in 42 projects for its period.",
+    "url": "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew",
+    "said": "Dec 02, 2026 ... Withdrawals: 7.1 GW (42 projects)",
+    "publisher": "GridTracker (Interconnection.fyi)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-23",
+   "what": "Withdrawals were low for two periods running: about 5 GW from 22 August to 4 September 2026, and 5.99 GW in 33 projects in the two weeks after, GridTracker reported.",
+   "kind": "record or published count",
+   "parties": "GridTracker",
+   "law": false,
+   "rank": 2,
+   "url": "https://newsletter.interconnection.fyi/p/queue-update-nyiso-c26-misos-zero",
+   "title": "Queue Update, 23 September 2026",
+   "said": "Sep 23, 2026 ... Withdrawals: 5.99 GW (33 projects) ... This was the second consecutive quiet period for the queues. ... the Aug 22nd - Sep 4th period landed closer to 10 GW and 5 GW of new additions and withdrawals, respectively.",
+   "publisher": "GridTracker (Interconnection.fyi)",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "The latest issue found, of 2 December 2026, counts 7.1 GW of withdrawals in 42 projects for its period.",
+    "url": "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew",
+    "said": "Dec 02, 2026 ... Withdrawals: 7.1 GW (42 projects)",
+    "publisher": "GridTracker (Interconnection.fyi)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-07",
+   "what": "GridTracker counted 30.30 GW of withdrawals in 164 projects in its issue of 7 October 2026, after two periods of between 5 and 6 GW each. A few data releases drive the total, it says.",
+   "kind": "record or published count",
+   "parties": "GridTracker",
+   "law": false,
+   "rank": 1,
+   "url": "https://newsletter.interconnection.fyi/p/queue-update",
+   "title": "Queue Update: Big Withdrawals in PJM, Air Permits Paused in Texas, and More",
+   "said": "Oct 07, 2026 ... Withdrawals: 30.30 GW (164 projects) ... The two prior periods each saw only between 5 and 6 GW of withdrawals. As is typical for our bi-weekly updates, a few data releases drive the totals",
+   "publisher": "GridTracker (Interconnection.fyi)",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "The latest issue found, of 2 December 2026, counts 7.1 GW of withdrawals in 42 projects for its period.",
+    "url": "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew",
+    "said": "Dec 02, 2026 ... Withdrawals: 7.1 GW (42 projects)",
+    "publisher": "GridTracker (Interconnection.fyi)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-23",
+   "what": "GridTracker counted 8.00 GW of withdrawals in 38 projects in early October 2026. Its next issue gives 16 GW for the same period.",
+   "kind": "record or published count",
+   "parties": "GridTracker",
+   "law": false,
+   "rank": 2,
+   "url": "https://newsletter.interconnection.fyi/p/queue-update-nyisos-new-cluster-a",
+   "title": "Queue Update, 23 October 2026",
+   "said": "Oct 23, 2026 ... Withdrawals: 8.00 GW (38 projects) ... about 8 GW withdrew in early October",
+   "publisher": "GridTracker (Interconnection.fyi)",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-05",
+    "what": "GridTracker's issue of 5 November 2026 gives 16 GW of withdrawals for the period before 17 October.",
+    "url": "https://newsletter.interconnection.fyi/p/queue-update-25-gw-withdraws-from",
+    "said": "Nov 05, 2026 ... about 36 GW withdrew between October 17 and 30 ... In the prior period, we saw 43 GW of additions and 16 GW of withdrawals",
+    "publisher": "GridTracker (Interconnection.fyi)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-18",
+   "what": "GridTracker counted 15.5 GW of withdrawals in 95 projects in its issue of 18 November 2026, which covers about two weeks. New requests were roughly 51 GW, the largest two-week total since early August.",
+   "kind": "record or published count",
+   "parties": "GridTracker",
+   "law": false,
+   "rank": 2,
+   "url": "https://newsletter.interconnection.fyi/p/large-load-reform-on-the-horizon",
+   "title": "Queue Update, 18 November 2026",
+   "said": "Here's what happened in the past 2 weeks ... Nov 18, 2026 ... Withdrawals: 15.5 GW (95 projects) ... roughly 51 GW of new requests against 16 GW of withdrawals. ... represent the largest two-week total since early August.",
+   "publisher": "GridTracker (Interconnection.fyi)",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "The latest issue found, of 2 December 2026, counts 7.1 GW of withdrawals in 42 projects for its period.",
+    "url": "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew",
+    "said": "Dec 02, 2026 ... Withdrawals: 7.1 GW (42 projects)",
+    "publisher": "GridTracker (Interconnection.fyi)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-02",
+   "what": "GridTracker counted 7.1 GW of withdrawals in 42 projects in its issue of 2 December 2026, down from 16 GW two weeks before. New requests were about 11 GW. No gas project withdrew. Active gas capacity stood at about 421 GW, up roughly 70% in a year, while solar, alone and with storage, was down about 20%.",
+   "kind": "record or published count",
+   "parties": "GridTracker",
+   "law": false,
+   "rank": 1,
+   "url": "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew",
+   "title": "A Huge Offshore Wind Project Withdrew in NYISO, Georgia is Growing Gas Capacity, and More",
+   "said": "Dec 02, 2026 ... Withdrawals: 7.1 GW (42 projects) ... No gas withdrawals. ... New requests totaled about 11 GW this period, down from roughly 51 GW two weeks ago. Withdrawals fell to about 7 GW from 16 GW ... gas (about 421 GW, up roughly 70% year over year) still lead, while solar and solar+storage are each down about 20% from a year ago.",
+   "publisher": "GridTracker (Interconnection.fyi)",
+   "state": {
+    "is": "final",
+    "date": "2026-12-02",
+    "what": "It is the latest issue found on 22 December 2026.",
+    "url": "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew",
+    "said": "Dec 02, 2026",
+    "publisher": "GridTracker (Interconnection.fyi)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-14",
+   "what": "Offshore wind has all but left US queues. Its capacity was cut nearly in half in 2025 and fell another 58% in the first half of 2026, to 6.9 GW nationwide, GridTracker reported.",
+   "kind": "record or published count",
+   "parties": "GridTracker",
+   "law": false,
+   "rank": 1,
+   "url": "https://newsletter.interconnection.fyi/p/queues-are-healing-whats-happened",
+   "title": "Queues Are Healing: What's Happened So Far In 2026",
+   "said": "Offshore wind, already cut nearly in half last year, fell another 58% and now totals 6.9 GW nationwide.",
+   "publisher": "GridTracker (Interconnection.fyi)",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "The largest withdrawal in GridTracker's issue of 2 December 2026 was an offshore wind project, Bluepoint Wind, whose developer had agreed in April to give up its federal lease in exchange for reimbursement.",
+    "url": "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew",
+    "said": "Dec 02, 2026 ... The largest withdrawal this period was Bluepoint Wind (1.3 GW) in NYISO. In April, the project developer agreed to give up its federal offshore lease in exchange for reimbursement.",
+    "publisher": "GridTracker (Interconnection.fyi)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-04-27",
+   "what": "The Interior Department agreed with two offshore wind developers to end their federal leases. Global Infrastructure Partners, part of BlackRock, is to be repaid its bid for the Bluepoint Wind lease, up to USD 765 million, as it invests that much in a US gas export plant. Golden State Wind, off California, can recover approximately USD 120 million in lease fees after investing the same amount in US oil and gas assets, energy infrastructure or gas export projects.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "US Department of the Interior; Global Infrastructure Partners; Bluepoint Wind; Golden State Wind",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.doi.gov/pressreleases/interior-announces-two-historic-agreements-promote-affordable-reliable-energy",
+   "title": "Interior Announces Two Historic Agreements to Promote Affordable, Reliable Energy",
+   "said": "Global Infrastructure Partners, a part of BlackRock, has committed to invest up to $765 million, the original bid amount for the Bluepoint Wind offshore wind project (Lease No. OCS-A 0537), into a U.S.-based liquefied natural gas (LNG) facility. Following this accelerated investment, Interior will cancel the lease and reimburse the company's bid payment in the amount invested in the LNG project. ... Golden State Wind will be eligible to recover approximately $120 million in lease fees after an investment has been made of an equal amount in the development of U.S. oil and gas assets, energy infrastructure, and/or LNG projects along the Gulf Coast.",
+   "publisher": "US Department of the Interior",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "Bluepoint Wind has since left the interconnection queue: GridTracker names it the largest withdrawal of its issue of 2 December 2026.",
+    "url": "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew",
+    "said": "Dec 02, 2026 ... The largest withdrawal this period was Bluepoint Wind (1.3 GW) in NYISO.",
+    "publisher": "GridTracker (Interconnection.fyi)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06-17",
+   "what": "Invenergy agreed with the Interior Department to end four offshore wind leases, in the New York Bight, off central California and in the Gulf of Maine, totaling USD 765 million. It is to put that amount into gas-fired power plants in five Midwestern states and geothermal projects in the West.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "US Department of the Interior; Invenergy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.doi.gov/node/67131",
+   "title": "Interior Announces New Energy Agreement to Strengthen American Energy Security and Lower Costs",
+   "said": "06/17/2026 ... Invenergy will voluntarily terminate its affiliates' four offshore wind leases located in the New York Bight, Central Coast of California and the Gulf of Maine totaling $765 million, and redirect that amount towards other domestic energy sources ... natural gas-fired power plants in Indiana, Wisconsin, Iowa, Kansas, and Missouri and geothermal power generation projects in the Western U.S.",
+   "publisher": "US Department of the Interior",
+   "state": {
+    "is": "final",
+    "date": "2026-06-17",
+    "what": "The department announced it as a settlement agreement.",
+    "url": "https://www.doi.gov/node/67131",
+    "said": "06/17/2026 ... the Department of the Interior announced a settlement agreement with affiliates of Invenergy",
+    "publisher": "US Department of the Interior"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-08-04",
+   "what": "RWE gave up three US offshore wind leases, under settlements of 4 August 2026 with the Interior Department. The government was asked to pay USD 1,100,000,000, USD 121,307,692 and USD 4,307,692 for them.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "US Department of the Interior; RWE Offshore Wind Holdings; Community Offshore Wind; Canopy Offshore Wind; RWE Offshore US Gulf",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.data.boem.gov/PDFDocs/Scan/RENLEASES/2/2161.pdf",
+   "title": "Letter of the Marine Minerals Administration to RWE Offshore Wind Holdings on Leases OCS-A 0539, OCS-P 0561 and OCS-G 37334",
+   "said": "After lease issuance and negotiations with RWE for each of the three lessees, three settlement agreements were executed on August 4, 2026, between the United States, through the Department of the Interior (DOI), and COSW, Canopy, and RWE Gulf. ... DOI subsequently submitted requests for payment in the amounts of $1,100,000,000 (COSW), $121,307,692 (Canopy), and $4,307,692 (RWE Gulf) to the Judgment Fund Branch",
+   "publisher": "US Department of the Interior",
+   "state": {
+    "is": "final",
+    "date": "2026-08-04",
+    "what": "The leases are given up and canceled. The letter carries no date in the text that was read; the agreements are of 4 August 2026.",
+    "url": "https://www.data.boem.gov/PDFDocs/Scan/RENLEASES/2/2161.pdf",
+    "said": "three settlement agreements were executed on August 4, 2026 ... DOI is hereby canceling Leases No. OCS-A 0539, OCS-P 0561, and OCS-G-37334. ... DOI has received and has hereby processed the relinquishments",
+    "publisher": "US Department of the Interior"
+   }
+  },
+  {
+   "gap": "FERC found that CAISO's rules for connecting large loads appear to be unjus",
+   "date": "2026-06-18",
+   "what": "FERC found that CAISO's rules for connecting large loads appear to be unjust or unreasonable, and gave it and California's transmission owners 60 days to defend them or to explain what they would change. It would count a load of 50 MW or more as large. FERC sent an order of the same kind to the other regional grid operators it regulates.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "FERC; CAISO",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.ferc.gov/sites/default/files/2026-06/EL26-71-000.pdf",
+   "title": "Order to show cause, Docket EL26-71-000, 195 FERC 61,214",
+   "said": "Issued June 18, 2026 ... appear to be unjust, unreasonable, or unduly discriminatory or preferential. ... we direct CAISO and the Participating Transmission Owners, within 60 days of the date of this order, to either: (1) show cause as to why their tariffs remain just and reasonable ... or (2) explain what changes to their tariffs would remedy the identified concerns ... that has a peak load of 50 MW or greater",
+   "publisher": "Federal Energy Regulatory Commission",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "All six grid operators have responded, the Southwest Power Pool last. No FERC decision on the proposals was found by 22 December 2026.",
+    "url": "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew",
+    "said": "Dec 02, 2026 ... SPP files its response to FERC's large-load show cause order. SPP was the last of the six grid operators to respond to FERC's June show cause orders.",
+    "publisher": "GridTracker (Interconnection.fyi)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-18",
+   "what": "The grid operators' proposals for large loads, which answer FERC's orders of June 2026, had been filed by mid-November. PJM proposed one shared study of load and generation requests. The Midcontinent operator proposed a review process for large load projects and agreements that keep costs off existing customers. California proposed services for loads that can cut their use, and New England would have large loads bring new capacity of their own.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "FERC; PJM Interconnection; Midcontinent Independent System Operator; California Independent System Operator (CAISO); ISO New England",
+   "law": false,
+   "rank": 1,
+   "url": "https://newsletter.interconnection.fyi/p/large-load-reform-on-the-horizon",
+   "title": "Queue Update, 18 November 2026",
+   "said": "Nov 18, 2026 ... Proposals from grid operators in response to FERC's June 2026 show cause orders have landed. ... that would study large load and generation requests in a single one-year process ... MISO proposed a Large Load Project Review process, new transmission service options, and cost recovery agreements to prevent cost shifts to existing customers. CAISO proposed new service options for flexible large loads that can cut their use when transmission capability is unavailable. ISO-NE would require large loads to bring their own new capacity.",
+   "publisher": "GridTracker (Interconnection.fyi)",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-02",
+    "what": "The Southwest Power Pool's answer came last. It proposes a service for flexible loads that does not trigger grid upgrades.",
+    "url": "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew",
+    "said": "Dec 02, 2026 ... SPP was the last of the six grid operators to respond to FERC's June show cause orders. ... Under PALS, a load's consumption follows price-sensitive bids capped at $25/MWh, and the service doesn't require supporting generation or trigger network upgrades.",
+    "publisher": "GridTracker (Interconnection.fyi)"
+   }
+  },
+  {
+   "gap": "FERC refused to let PJM return approximately USD 44.1 million of readiness deposits",
+   "date": "2026-04-16",
+   "what": "FERC refused to let PJM return approximately USD 44.1 million of readiness deposits to Murphy Solar and Bells Solar, two projects of 126 MW each by affiliates of SunEnergy1. That is about USD 175,000 per MW (computed). The sum was at risk and is not a loss already fixed: under the tariff the deposits of those that leave first pay for grid upgrades left short of money, and what remains is refunded pro rata. FERC noted that 20 upgrades the two had helped to pay for still had to be funded.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "FERC; SunEnergy1; Murphy Solar; Bells Solar; PJM Interconnection",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.ferc.gov/sites/default/files/2026-04/ER26-1020-000.pdf",
+   "title": "Murphy Solar, LLC and Bells Solar, LLC, Order Denying Waiver Request, Docket No. ER26-1020-000",
+   "said": "(Issued April 16, 2026) ... SunEnergy1, LLC and SE1 Devco, LLC ... Readiness Deposit funds will be applied to underfunded network upgrades on a pro-rata share ... If all underfunded network upgrades are made whole relative to the withdrawn New Service Requests, remaining Readiness Deposits will be refunded on a pro-rata share. ... two separate proposed 126 MW solar generating facilities ... Murphy and Bells are at risk of losing approximately $44.1 million in Readiness Deposits. ... 20 network upgrades to which those projects had previously contributed still remain and must be funded. ... Accordingly, we deny SE1 Parties' requested waiver.",
+   "publisher": "Federal Energy Regulatory Commission",
+   "state": {
+    "is": "still open",
+    "date": "2026-06-02",
+    "what": "SunEnergy1 asked FERC for a rehearing on 14 May 2026. PJM asked FERC on 2 June 2026 to deny it, and pointed to the later ruling against the Gaston and Bethel solar projects as a related case; no order on the request was found.",
+    "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20260602-er26-1020-000.pdf",
+    "said": "in response to the request for rehearing filed by SunEnergy1, LLC (\"SunEnergy1\") ... the Commission should deny rehearing of its order denying the waiver requested by SE1 Parties. ... Docket No. ER26-1020-001 (May 14, 2026) ... the Commission spoke to this issue in a related complaint, and its analysis there is relevant here. In the Gaston Green Acres Solar proceeding, Gaston Green Acres Solar, LLC (\"Gaston\") and Bethel NC HWY 11 Solar, LLC ... June 2, 2026",
+    "publisher": "PJM Interconnection (its answer filed at FERC)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-01-22",
+   "what": "FERC gave Greenswitch Wind, a wind project in Macon County, Illinois, 16 more months to start commercial operation, from 15 December 2027 to 15 April 2029. Without the waiver the grid operator would have had to end its interconnection agreement at the first date. FERC found good faith, a limited request and no harm to others. The waiver lifts no financial duty.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "FERC; Greenswitch Wind; Midcontinent Independent System Operator",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.ferc.gov/sites/default/files/2026-01/ER26-535-000.pdf",
+   "title": "Greenswitch Wind, LLC, Order Granting Waiver Request, Docket No. ER26-535-000",
+   "said": "ORDER GRANTING WAIVER REQUEST (Issued January 22, 2026) ... wind generating facility located in Macon County, Illinois ... we find that Greenswitch acted in good faith ... we find that the requested waiver is of limited scope ... to allow for a 16-month extension of the commercial operation deadline for the Project, from December 15, 2027 to April 15, 2029. The limited waiver applies only to this deadline and does not relieve Greenswitch of any financial obligations in the Greenswitch GIA. ... Absent waiver, MISO must terminate the Greenswitch GIA ... we find that granting waiver will not have undesirable consequences, such as harming third parties.",
+   "publisher": "Federal Energy Regulatory Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-01-22",
+    "what": "The waiver was granted. If the project is not running by 15 April 2029, the agreement can again be ended.",
+    "url": "https://www.ferc.gov/sites/default/files/2026-01/ER26-535-000.pdf",
+    "said": "if the Project does not achieve commercial operation by April 15, 2029, the Greenswitch GIA will be subject to termination by MISO.",
+    "publisher": "Federal Energy Regulatory Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-01-22",
+   "what": "FERC gave Byron Solar, a solar project in Minnesota, two more years to start commercial operation, from 1 September 2027 to 1 September 2029. Without the waiver the grid operator would have had to end its interconnection agreement. Byron Solar said that it had invested over USD 5,323,000 and had already posted security for its grid upgrades.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "FERC; Byron Solar; Midcontinent Independent System Operator",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.ferc.gov/sites/default/files/2026-01/ER26-498-000.pdf",
+   "title": "Byron Solar, LLC, Order Granting Waiver Request, Docket No. ER26-498-000",
+   "said": "ORDER GRANTING WAIVER REQUEST (Issued January 22, 2026) ... solar generating facility located in Dodge and Olmsted Counties in Minnesota ... it has invested over $5,323,000 in development budget for the Project to date. ... it has already posted security for the costs of the network upgrades ... to allow a two-year extension of the commercial operation deadline for the Project, from September 1, 2027 to September 1, 2029. ... Absent waiver, MISO must terminate the Byron Solar GIA",
+   "publisher": "Federal Energy Regulatory Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-01-22",
+    "what": "The waiver was granted. If the project is not running by 1 September 2029, the agreement can again be ended.",
+    "url": "https://www.ferc.gov/sites/default/files/2026-01/ER26-498-000.pdf",
+    "said": "if the Project does not achieve commercial operation by September 1, 2029, the Byron Solar GIA will be subject to termination by MISO.",
+    "publisher": "Federal Energy Regulatory Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-10",
+   "what": "Of the 344 large loads in ERCOT's Batch Zero, 208 are base loads, which need no further study: they already run, or have been studied enough. Of these, 110 loads for 24,518 MW already run. The other 98, for 48,258 MW, do not yet run (computed from ERCOT's table by class). The remaining 136 loads, for 107,296 MW, are the ones to be studied.",
+   "kind": "record or published count",
+   "parties": "ERCOT; Public Utility Commission of Texas",
+   "law": false,
+   "rank": 1,
+   "url": "https://interchange.puc.texas.gov/Documents/59142_100_1708798.PDF",
+   "title": "ERCOT, Batch Zero Eligibility Verification and Audit Report, 10 December 2026, Project No. 59142",
+   "said": "Base load - 9.2.1.1(1)(a) 51 9,022 0 0 Base load - 9.2.1.1(1)(b) 59 15,496 0 0 Base load - 9.2.1.1(1)(c) 17 6,604 0 0 Base load - 9.2.1.1(1)(d) 9 3,056 0 0 Base load - 9.2.1.1(1)(e) 57 31,215 12 7,589 ... 14 6,183 0 0 Base load - 9.2.1.1(1)(g) 1 1,200 0 0 Studied load - 9.2.1.2(1) 136 107,296 6 3,648 ... the 110 Batch Zero Large Loads that achieved Initial Energization ... (1) base load, which has either already energized or already been sufficiently studied for interconnection and therefore requires no further study by ERCOT",
+   "publisher": "ERCOT, filing with the Public Utility Commission of Texas",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-16",
+    "what": "A further 406 projects, for 321.2 GW, stand outside Batch Zero as excluded load.",
+    "url": "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF",
+    "said": "Filed Date - 2026-12-16 ... Excluded Load (321.2 GW, 406 projects)",
+    "publisher": "ERCOT, filing with the Public Utility Commission of Texas"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-10",
+   "what": "The loads that ERCOT leaves out of Batch Zero have grown. They were 373 projects for 302.2 GW in the classification of 3 September 2026. A load that does not meet the criteria could be studied in a future interconnection process, if it complies with ERCOT's later requirements.",
+   "kind": "record or published count",
+   "parties": "ERCOT; Public Utility Commission of Texas",
+   "law": false,
+   "rank": 2,
+   "url": "https://interchange.puc.texas.gov/Documents/59142_100_1708798.PDF",
+   "title": "ERCOT, Batch Zero Eligibility Verification and Audit Report, 10 December 2026, Project No. 59142",
+   "said": "(3) load that has not met the eligibility criteria to be included in Batch Zero but, depending the load's compliance with future ERCOT requirements, could be studied in a future interconnection process. ... Conditional Classification (Sept. 3,2026) ... Excluded from Batch Zero 373 302.2",
+   "publisher": "ERCOT, filing with the Public Utility Commission of Texas",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-16",
+    "what": "The excluded load stood at 321.2 GW in 406 projects in ERCOT's filing of 16 December 2026.",
+    "url": "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF",
+    "said": "Filed Date - 2026-12-16 ... Excluded Load (321.2 GW, 406 projects)",
+    "publisher": "ERCOT, filing with the Public Utility Commission of Texas"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02",
+   "what": "Berkeley Lab's cost figures by project status rest on a sample. It holds 55% of the recent generation and storage requests, those of 2020 to 2024, in five areas: PacifiCorp, the Bonneville Power Administration and three Duke Energy areas. The lab uses means because its data are partly incomplete, and says that most of the trends also hold for the median project.",
+   "kind": "record or published count",
+   "parties": "Lawrence Berkeley National Laboratory",
+   "law": false,
+   "rank": 2,
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf",
+   "title": "Generator Interconnection Costs to the Transmission System in non-ISO Balancing Authorities",
+   "said": "The cost sample analyzed here represents 55% of all recent generators and storage requesting interconnection in 5 BAs (Pacificorp, BPA, Duke Progress/Carolinas/Florida) from 2020 to 2024. ... We rely on mean statistics as they allow for summation of partial data (e.g. POI and Network costs). Most trends presented here also hold when looking at typical (median) projects.",
+   "publisher": "Lawrence Berkeley National Laboratory",
+   "state": {
+    "is": "final",
+    "date": "2026-02",
+    "what": "Over all requests since 2000 the sample covers 41%, from 18% at Bonneville to 76% at Duke Energy Carolinas.",
+    "url": "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf",
+    "said": "Aggregate interconnection cost sample has 41% coverage relative to all interconnection requests since 2000, ranging from 18% in BPA to 76% in DEC",
+    "publisher": "Lawrence Berkeley National Laboratory"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-08-06",
+   "what": "Blackstone's private equity funds agreed to buy Enverus, an energy data company, from Hellman & Friedman and Genstar Capital.",
+   "kind": "acquisition or merger",
+   "parties": "Blackstone; Enverus; Hellman & Friedman; Genstar Capital",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.gencap.com/blackstone-announces-agreement-to-acquire-enverus/",
+   "title": "Blackstone Announces Agreement to Acquire Enverus",
+   "said": "NEW YORK, NY, AUGUST 6, 2025 ... private equity funds affiliated with Blackstone (\"Blackstone\") have entered into a definitive agreement to acquire Enverus, a premier data analytics energy intelligence platform, from Hellman & Friedman and Genstar Capital.",
+   "publisher": "Genstar Capital (a seller of Enverus)",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-16",
+    "what": "Enverus's chief executive spoke in December 2026 of the last year with the backing of Blackstone. No notice of the closing was found.",
+    "url": "https://www.prnewswire.com/news-releases/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software-302969294.html",
+    "said": "specifically in the last year with the backing of Blackstone",
+    "publisher": "Enverus"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://ferc.gov/news-events/news/commissioner-sees-dissent-regarding-pacificorps-transitional-withdrawal-penalty",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.ferc.gov/cost-transparency-customer-protection",
+   "why": "HTTP 403; by the search it gives the dates by which the six grid operators had to answer"
+  },
+  {
+   "url": "https://www.utilitydive.com/news/ferc-nv-energy-interconnection-queue/803353/",
+   "why": "HTTP 403; press"
+  }
+ ]
+}

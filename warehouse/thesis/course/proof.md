@@ -17,6 +17,7 @@ You have the report, its figures file and the store, which holds the passages. N
    - **What it is made of.** Promised or paid, agreed or closed, asked or granted, a plan or a plant, output delivered or output possible, the whole of a
      bundle or a part, a region or the state, one spring or a trend.
    - **What the page says next.** Read the whole passage in the store and every other passage of the same source, not the quoted words alone.
+   - **The publisher's own warning.** Under review, preliminary, partial, estimated, withheld in part: a figure whose passage carries one carries it too.
    - **Another cause.** Of a "because", "does not explain", "explains little": what else in the store bears on it?
    - **The section's own doubt.** Whatever a section below calls uncertain, late or estimated, the first page may not state flat.
 2. Then the same for the bold claims of the other sections, the words around each table, and the last section's questions: is one of them answered in the store?

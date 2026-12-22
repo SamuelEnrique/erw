@@ -179,7 +179,7 @@ That wind and water from outside took room from California's solar power is this
 
 SunZia is about 3,650 MW as a whole [S191], of which the monitor counted 3,500 MW in spring [S21]. CAISO put its own part at 2,100 MW in July [S92] and 3,167 MW in December [S31]; Salt River Project in Arizona is to take 600 MW by summer 2027 [S79].
 
-November stands apart. The cut was 301 thousand MWh against 27 thousand a year before, 109 thousand of it wind [T1]. Nearly all of the solar part was filed as local, and prices were below zero in fewer than 0.1 percent of five-minute intervals [S27]. No cited page says why.
+November stands apart. The cut was 301 thousand MWh against 27 thousand a year before; 109 thousand of the 301 was wind [T1]. Nearly all of the solar part was filed as local, and prices were below zero in fewer than 0.1 percent of five-minute intervals [S27]. No cited page says why.
 
 ### 4.3 The midday surplus that was taken, and the part that was cut
 
@@ -256,7 +256,7 @@ Source for the planned MW: the federal inventory of October 2026 [T4]. It gives 
 
 - **The whole list does not cover one spring day of 2026.** All planned batteries come to 11,378 MW, about 39,401 MWh [a], under half of it, 18,904 MWh [a], under construction. The spring day's cut was 47,688 MWh [a].
 - **In 2026 April and May stood far above the other months.** March lost 24,981 MWh [a] a day, June 20,003 [a], July to October 6,058 [a] and November 10,042 [a]. In 2025 March was the highest month.
-- **Most of the cut, as filed, is a matter of place.** A new store helps where it sits behind the full line. The Manning substation and the SWIP-North line are due in 2028; the approved upgrade for Path 15, the main north-south path, is nine years off.
+- **Most of the cut, as filed, is a matter of place.** A new store helps only behind the full line. The Manning substation and the SWIP-North line are due in 2028; the approved upgrade for Path 15, the main north-south path, is nine years off [S134] [S31] [S99].
 
 **2026 against the plan for 2035.** January to November 2026 stands 21 percent [a] above the plan's 4,634 GWh, or 4.6 million MWh. Without the 1,315 GWh of offshore wind, which is not built, the plan has 3,319 GWh [a], and 2026 stands 69 percent [a] above. Nor is that wind sure: in April 2026 one developer agreed to give up its lease in the Morro Bay area, a deal California has asked a court to strike down [S107] [S109]. The plan's plants could make far more power, 220,862 GWh a year [S59], so the rates differ more: 2.10 percent there, 6.5 percent [a] in January to October 2026. The plan models a later grid with other lines, so none of this proves it wrong.
 
