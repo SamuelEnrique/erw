@@ -545,6 +545,30 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertEqual(R.credits_made("The United States generated 5 RINs.", {"id": "erw:epa_rfs_rins_monthly|epa_rfs:d3|rins_generated"}), "Makers and importers generated 5 RINs.")
         self.assertEqual(R.credits_made("The United States generated 5 MWh.", {"id": "erw:x"}), "The United States generated 5 MWh.")
 
+    def test_what_the_writer_of_home_solar_three_listed(self):
+        import run as R
+        say = lambda *_: None      # noqa: E731
+        s = {"unit": "MW", "title": "capacity added", "points": [("2025-09-01", 305.5), ("2026-09-01", 161.5)]}
+        text = "It was 162 MW in September 2026, 47 percent (144 MW) less than in September 2025."
+        self.assertEqual(R.series_checked(text, s, say, "t"), text)
+        rows = [{"date": "2026-04-28", "company": "Sunrun", "kind": "notes backed by the leases of 38,706 home systems", "amount": "584 million USD", "investors": "buyers of the notes, none named", "sources": ["S1"]},
+                {"date": "2026-01-06", "company": "Joint venture of Sunrun and HASI", "kind": "structured equity investment", "amount": "up to 500 million USD", "investors": "HASI", "sources": ["S2"]}]
+        lead = R.lead_of_rows(rows, say)["text"]
+        self.assertIn("38,706 home systems", lead)
+        self.assertIn("is that of the joint venture of Sunrun and HASI: ", lead)
+        texts = {"S1": ["a facility of up to $50 million ... with Breakwall as agent; ARC lent $20 million in September"], "S2": ["Funds managed by ARC lent $20 million"]}
+        two = [{"date": "2026-12-21", "company": "Silfab Solar", "amount": "up to 50 million USD", "investors": "lenders, not named; Breakwall Credit is their agent", "sources": ["S1"]},
+               {"date": "2026-09", "company": "Silfab Solar", "amount": "20 million USD", "investors": "Funds managed by ARC", "sources": ["S2"]}]
+        self.assertEqual(len(R.part_of_larger(two, lambda ids: [t for i in ids for t in texts[i]], say)), 2)
+        self.assertIsNone(R.PROJECTION.search("Nasdaq said the market value of its shares was below USD 35.0 million"))
+        self.assertIsNotNone(R.PROJECTION.search("the market value is USD 35 billion"))
+        run_ = SimpleNamespace(texts_of=lambda ids: ["Breakwall Credit Management is their agent. ARC and certain co-investors committed. Sold to two Fortune 1000 companies. Lenders in December 2026"])
+        inv = lambda who: R.tb.capital_checked(run_, {"company": "x", "date": "2026-12", "investors": who, "sources": []}, say)[1]      # noqa: E731
+        self.assertEqual(inv("Lenders not named; Breakwall Credit Management is their agent"), "Lenders, not named; Breakwall Credit Management is their agent")
+        self.assertEqual(inv("ARC and certain co-investors"), "ARC, with co-investors")
+        self.assertEqual(inv("Two Fortune 1000 companies, not named"), "Two Fortune 1000 companies, not named")
+        self.assertEqual(inv("Not named"), "not disclosed")
+
     def test_the_bound_and_the_day_of_a_round_stay_with_it(self):
         import run as R
         row = R.round_row("Radiant", "Series D, more than USD 300 million, as announced on 17 December 2025, December 2025, led by Draper Associates", ["S1"])

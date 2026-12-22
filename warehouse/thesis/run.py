@@ -1821,7 +1821,8 @@ def lead_of_rows(rounds, log, neighbors=None):
         now_ = re.search(r"\b(?:raised|enlarged|increased) to ((?:about |up to |more than )?USD [\d.,]+ (?:million|billion))(?: on (\d{1,2} [A-Z][a-z]+ \d{4}))?", str(x["kind"]))
         if now_:      # both crude readers: Japan's loan led at its first USD 104 million, "raised to about USD 283 million" in its own row
             when += f", since raised to {now_.group(1)}"
-        kind = re.sub(r"\s*\(.*?\)", "", str(x["kind"])).split(":")[0].split(",")[0].strip()
+        kind = re.sub(r"\s*\(.*?\)", "", str(x["kind"])).split(":")[0]
+        kind = re.split(r",(?!\d{3})", kind)[0].strip()      # home solar try 3: "agreements of 38," for 38,706
         with_ = re.search(r"\b(?:counted )?together with (an? [^,;()]*\bgrants?\b)", str(x["kind"]), re.I)      # both renewable diesel readers of try 4: USD 47 million of a round and a UK grant, told as the round's
         if with_:
             when += f", a sum that also counts {with_.group(1)}"
@@ -1830,7 +1831,7 @@ def lead_of_rows(rounds, log, neighbors=None):
         if re.match(r"(?:acquisition|purchase) of (?:the|its|a|an) ", kind) or re.match(r"acquisition\b", kind, re.I):      # "Tallgrass Energy's crude oil business': acquisition ..., from Enbridge"
             part_ = re.match(r"acquisition of (an? [^,;]*?(?:interest|stake|share))\b", kind, re.I)      # "the acquisition of Sempra Infrastructure Partners", of 45% of it
             return (f"The largest {name.split(',')[0]} below{silent} is the acquisition of {part_.group(1) + ' in ' if part_ else ''}{x['company']}{who.replace(', from ', ' by ')}, {amount} in {when}.", x)
-        return (f"The largest {name.split(',')[0]} below{silent}{', w' + name.split(', w', 1)[1] if ', w' in name else ''} is {x['company']}{"'" if x['company'].endswith('s') else "'s"}: {kind if kind[:6] in ('Series',) or kind.isupper() else kind[:1].lower() + kind[1:]}, "
+        return (f"The largest {name.split(',')[0]} below{silent}{', w' + name.split(', w', 1)[1] if ', w' in name else ''} is {'that of the j' + x['company'][1:] if x['company'].startswith('Joint venture') else x['company'] + ("'" if x['company'].endswith('s') else "'s")}: {kind if kind[:6] in ('Series',) or kind.isupper() else kind[:1].lower() + kind[1:]}, "
                 f"{amount} in {when}{who}.", x)
     dated = [x for x in rounds if isinstance(x.get("amount"), str) and isinstance(x.get("date"), str)]
     not_yet = re.compile(r"\b(?:letters? of (?:interest|intent)|no loan signed|conditional|proposed|potential|not closed|offer to|terms not settled|not settled|waiting on|announced national|possible|no firm offer|in (?:advanced )?talks)\b", re.I)
@@ -2814,7 +2815,7 @@ MEASURED = re.compile(r"\d[\d,.]*\s*-?\s*(?:%|percent|[kMGT]W\b|[kMGT]Wh\b|kV\b|
                       r"|\d[\d,.]*\s+(?:[A-Za-z-]+\s+){1,2}(?:projects|requests|plants|units|applications|generators)\b"
                       r"|(?:USD|US\$|\$)\s*\d", re.I)
 # a market size or a forecast of one (the report mills' figure, whoever repeats it) is never written
-PROJECTION = re.compile(r"\bCAGR\b|\bcompound annual\b|\bmarket (?:size|value|is valued|was valued|is worth)\b|\bmarket\b[^.;]{0,60}\b(?:valued at|worth|reach|grow to)\b[^.;]{0,30}\d"
+PROJECTION = re.compile(r"\bCAGR\b|\bcompound annual\b|\bmarket (?:size|value(?! of (?:its|the|their|all)\b[^.;]{0,30}\b(?:shares|stock|securities|equity)\b)|is valued|was valued|is worth)\b|\bmarket\b[^.;]{0,60}\b(?:valued at|worth|reach|grow to)\b[^.;]{0,30}\d"
                         r"|\b(?:projected|forecast|forecasted|expected|estimated|anticipated|poised|set) to (?:reach|grow to|hit|exceed|surpass)\b[^.;]{0,40}(?:billion|million|trillion)"
                         r"|(?:billion|million|trillion)\b[^.;]{0,40}\bby 20(?:2[7-9]|[3-9]\d)\b[^.;]{0,40}\b(?:market|forecast|CAGR)"
                         # chain 905 (storage run cd5f81: "USD 17 per kW projected for 2025" in a trend's Fact)
@@ -4736,6 +4737,11 @@ def part_of_larger(rounds, texts_of, log):
             small = re.escape(re.search(r"[\d.,]+", x["amount"]).group(0)) + r"\s*(?:million|m\b)"
             large = re.escape(re.search(r"[\d.,]+", y["amount"]).group(0)) + r"\s*(?:million|billion|bn\b|m\b)"
             # the larger's passages give the smaller as a part, or the smaller's own passages stand in the larger's account
+            # two rows that name different holders are two loans (home solar try 3: ARC's USD 20 million to Silfab in September, and
+            # the lenders' facility of up to USD 50 million in December, whose papers tell of both)
+            names = [set(re.findall(r"\b[A-Z][A-Za-z]{2,}\b", z["investors"])) - {"Lenders", "Buyers", "Funds", "Not", "Capital", "Management", "Partners", "The"} if isinstance(z.get("investors"), str) else set() for z in (x, y)]
+            if all(names) and not names[0] & names[1]:
+                continue
             if (re.search(small, " ".join(texts_of(y.get("sources") or [])), re.I)
                     or re.search(large, " ".join(texts_of(x.get("sources") or [])), re.I)):
                 whole = y
@@ -7019,7 +7025,8 @@ def series_checked(t, s, log, where):
             continue
         # chain 975 (time to connect: "1.9 months shorter than in 2024" written "62.7 months shorter than in 2024"): a change
         # against a year is no level of that year; it is held against the difference by relative_span and the number check
-        if re.match(r"\s*(?:more|fewer|less|higher|lower|longer|shorter|above|below|later|earlier)\b", t[m.end():], re.I):
+        # (home solar try 3: "47 percent (144 MW) less than in September 2025" printed as 306 MW, the level: the bracket hid it)
+        if re.match(r"\s*\)?\s*(?:more|fewer|less|higher|lower|longer|shorter|above|below|later|earlier)\b", t[m.end():], re.I):
             continue
         num = m.group(1)
         d = len(num.split(".")[1]) if "." in num else 0

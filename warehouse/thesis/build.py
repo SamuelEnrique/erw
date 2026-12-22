@@ -588,6 +588,20 @@ def capital_checked(r, x, log):
         investors = "; ".join(dict.fromkeys(kept))
     if (x["investors"] or "").strip().lower().startswith(("not disclosed", "not named")):
         investors = "not disclosed"  # a statement that none is named, not a name: kept as the builder's standard phrase
+    # chain 975 (home solar try 3: "Lenders not named; Breakwall is their agent" printed as "Breakwall is their agent", "ARC and
+    # certain co-investors" as "ARC", "Two Fortune 1000 companies, not named" as "not disclosed"): what the page says of holders
+    # it does not name stays with the names
+    given = (x["investors"] or "").strip()
+    unnamed = re.match(r"((?:one|two|three|four|five|six|several|\d+|buyers|lenders|an?)\b[^;]*?),? (?:not|none) named\b", given, re.I)
+    if not spans and unnamed:
+        words = [w for w in re.findall(r"[a-z0-9]{4,}", unnamed.group(1).lower()) if w not in ("buyers", "lenders", "investors", "several")]
+        if all(w.rstrip("s") in pool for w in words):
+            rest = "; ".join(n for n in investors.split("; ") if n and n != "not disclosed" and _norm(n) not in _norm(unnamed.group(1)))
+            investors = f"{unnamed.group(1)}, not named" + (f"; {rest}" if rest else "")
+    elif not spans and investors:
+        more = re.search(r"\band (?:certain |other |its )?(?:existing |new )?(co-investors|others|other investors|existing investors)\b", given, re.I)
+        if more and re.sub(r"s$", "", more.group(1).lower()) in pool and more.group(1).lower() not in investors.lower():
+            investors += f", with {more.group(1).lower()}"
     if x.get("date_span"):
         date = x["date"] if _norm(x["date_span"]) in pool else ""
     else:

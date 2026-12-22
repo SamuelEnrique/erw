@@ -498,6 +498,8 @@ def stand(players, got, corp_keys, log, asked=()):
             continue
         if x["status"] == "Public":
             q.pop("round", None)
+        elif not x["round"] and isinstance(p.get("round"), str) and re.search(r"\bSeries [A-H]\b|\bseed\b", p["round"]) and re.search(r"\d", p["round"]):
+            pass      # home solar try 3: Base Power's Series C, from a page of the run, written over as "no round found on its own pages"
         elif not x["round"] and x["status"] == "Private":      # "not disclosed" was false of rounds the press had told
             q["round"] = NO_ROUND_FOUND
         elif x["round"]:
