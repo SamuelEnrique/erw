@@ -3,7 +3,7 @@
  "key": "lng",
  "niche": "US LNG export terminals",
  "geography": "United States",
- "built": "2026-12-21",
+ "built": "2026-12-22",
  "built_from": [
   "docs/state/c930/reports/lng_try1.md",
   "docs/state/c930/reports/lng_try2.md",
@@ -1410,7 +1410,7 @@
    "round": null,
    "gaps": [
     "owner: the releases of 20 January, 13 July and 30 September 2026 call it privately held and name no holder; its own site's robots file could not be read (HTTP 403)",
-    "round: the second reader marked what was found wrong: Not the latest and not Glenfarne's own: the Danaos money of 20 January 2026 goes into its affiliate Glenfarne Alaska Partners LLC, and if a project's money counts, Glenfarne announced a later and larger one on 13 July 2026, USD 500 million led by HPS Investment Partners for Texas LNG (texaslng.com news page)."
+    "round: the second reader marked what was found wrong: The page holds the USD 500 million led by HPS for Texas LNG on 13 July 2026, but not that it is the latest: on 30 September 2026 Glenfarne itself announced a USD 50 billion-plus South Korean investment in Alaska LNG, of which it owns 75% (structure still to be finalized; https://alaska-lng.com/wp-content/uploads/2026/09/2026-09-30-Glenfarne-Commerce-Press-Release-vf-web.pdf)."
    ],
    "leads": [],
    "role": {
@@ -2675,7 +2675,7 @@
  "gaps": [
   "Delfin Midstream Inc.: status: its own releases and site, and its filings with the Department of Energy of 2018, 2024, 2025, 1 July and 1 October 2026: they name holders and never say whether it is private or listed. The SEC's company and full-text searches are shut to automated reading. A news story calls it closely held: see press_only",
   "Glenfarne: owner: the releases of 20 January, 13 July and 30 September 2026 call it privately held and name no holder; its own site's robots file could not be read (HTTP 403)",
-  "Glenfarne: round: the second reader marked what was found wrong: Not the latest and not Glenfarne's own: the Danaos money of 20 January 2026 goes into its affiliate Glenfarne Alaska Partners LLC, and if a project's money counts, Glenfarne announced a later and larger one on 13 July 2026, USD 500 million led by HPS Investment Partners for Texas LNG (texaslng.com news page).",
+  "Glenfarne: round: the second reader marked what was found wrong: The page holds the USD 500 million led by HPS for Texas LNG on 13 July 2026, but not that it is the latest: on 30 September 2026 Glenfarne itself announced a USD 50 billion-plus South Korean investment in Alaska LNG, of which it owns 75% (structure still to be finalized; https://alaska-lng.com/wp-content/uploads/2026/09/2026-09-30-Glenfarne-Commerce-Press-Release-vf-web.pdf).",
   "Stonepeak: status: stonepeak.com, its SEC ownership filings and Louisiana LNG's filing of May 2025 to the Department of Energy: none says how the firm is held",
   "Stonepeak: owner: the same pages name funds and general partners, not the firm's owners; the SEC's adviser register refuses the reader",
   "Stonepeak: round: the same pages: none",

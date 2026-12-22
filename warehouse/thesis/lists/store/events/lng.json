@@ -3,7 +3,7 @@
  "key": "lng",
  "niche": "US LNG export terminals",
  "geography": "United States",
- "built": "2026-12-21",
+ "built": "2026-12-22",
  "built_from": [
   "docs/state/c930/packets/final/lng.md",
   "docs/state/c930/reports/lng_try1.md",
@@ -692,7 +692,19 @@
     "day": "2026-12-21"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-11-17",
+    "what": "Cheniere closed the sale of the USD 1.2 billion of notes, issued at 99.313% of par.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/3570/000119312526465510/d169303d8k.htm"
+    ],
+    "said": "On November 17, 2026 (the “Issue Date”), Cheniere Energy, Inc. (“Cheniere”) closed the sale of its previously announced offering of $1.2 billion aggregate principal amount of 5.800% Senior Notes due 2037 (the “Notes”). The Notes were issued at 99.313% of par.",
+    "publisher": "Cheniere Energy, Inc. (Form 8-K)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, lng_v3",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -839,6 +851,55 @@
     "checked": {
      "by": "second reader, lng_events",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-10-28",
+   "what": "NextDecade's report for the third quarter of 2026 puts the whole cost of Rio Grande LNG at about USD 18.0 billion for Trains 1 to 3 and about USD 6.7 billion each for Trains 4 and 5, with construction, owner's, contingency and financing costs counted.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "NextDecade Corporation",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000062/next-20260930.htm",
+     "title": "NextDecade Form 10-Q for the quarter ended 30 September 2026",
+     "page_age": "",
+     "passages": [
+      "Total expected capital costs for Phase 1 are estimated to be approximately $18.0 billion, including estimated EPC costs, owner’s costs, contingencies, and financing costs ... Total expected capital costs for Train 4 are estimated to be approximately $6.7 billion ... Total expected capital costs for Train 5 are estimated to be approximately $6.7 billion ... Date: October 28, 2026"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, lng_v3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Total expected capital costs for Phase 1 are estimated to be approximately $18.0 billion, including estimated EPC costs, owner’s costs, contingencies, and financing costs ... Total expected capital costs for Train 4 are estimated to be approximately $6.7 billion ... Total expected capital costs for Train 5 are estimated to be approximately $6.7 billion ... Date: October 28, 2026",
+   "checked": {
+    "by": "second reader, lng_v3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-10-28",
+    "what": "All five trains are under construction.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000062/next-20260930.htm"
+    ],
+    "said": "The first five liquefaction trains and related infrastructure (together, “Phase 1”, “Train 4”, and “Train 5”) at the Rio Grande LNG Facility are currently under construction. ... Date: October 28, 2026",
+    "publisher": "NextDecade Corporation (Form 10-Q)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, lng_v3",
+     "day": "2026-12-22"
     }
    }
   },
@@ -3727,17 +3788,17 @@
    },
    "state": {
     "is": "still open",
-    "date": "2026-10-29",
+    "date": "2026-10-28",
     "what": "The appeal is undecided; FERC upheld its order again in March 2026.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000062/next-20260930.htm"
     ],
-    "said": "issued a substantive order on rehearing in March 2026 that reaffirmed its authorization for the first five liquefaction trains ... that appeal remains pending.",
+    "said": "issued a substantive order on rehearing in March 2026 that reaffirmed its authorization for the first five liquefaction trains ... that appeal remains pending. ... Date: October 28, 2026",
     "publisher": "NextDecade Corporation (Form 10-Q)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, lng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v3",
+     "day": "2026-12-22"
     }
    }
   },
@@ -3933,7 +3994,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-11-02 Cheniere Energy priced USD 1.2 billion of 5.800% senior: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): XRG's Rio Grande deal told only to its January announcement (lng_try5 a)",
   "missing or stale (a reader's lead): Lake Charles suspension, QatarEnergy agreements and Plaquemines commercial operation missing from timeline (lng_try5 a)",
   "missing or stale (a reader's lead): Texas LNG's RWE and Kiewit contracts missing (lng_try5 a)",
