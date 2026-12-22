@@ -2,7 +2,7 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-**Where it stands at 03:14 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
+**Where it stands at 03:12 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
 of them four or five times. No niche has reached the bar of 8 and 8. The best is renewable gas (7 and 7). Crude exports had 7 and 6.5 on its second try and 6 and 5 on its latest.
 Uranium, queue withdrawals and time to connect have used their five tries without reaching the bar. One reader in two said
 "show it", narrowly, of uranium's last two tries and of time to connect's last; both readers said it of renewable

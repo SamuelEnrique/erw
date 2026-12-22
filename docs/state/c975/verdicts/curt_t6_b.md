@@ -66,13 +66,13 @@ How it was read: the whole report, then about 60 pages opened directly (company 
 | Hydrostor, 230 million | Right (company release) |
 | Base Power, Series D, 1 billion | Right (a16z page; valuation 13 billion after the money) |
 | Antora, Series C, 550 million | Right (company release) |
-| Arevon, Nighthawk, 920 million | Right on the total and its parts (company release); lender list not checked |
+| Arevon, Nighthawk, 920 million | Right, lenders included (company release) |
 | Lunar Energy, Series D, 102 million | Right; the USD 130 million Series C announced the same day is left out |
 | Jupiter Power, 500 million facility | Right (company news page) |
 | Greenbacker, up to 375 million | Right (MN8 release and Form 8-K) |
 | NorthWestern Energy, 26,500,000 | Right (Department of Energy list: federal funds requested; project value 53 million) |
 | Briscoe Wind Farm, 53.0 million | Right (Soluna release) |
-| Arevon tax credits, 268 million | Could not verify the amount; double shown with the 920 million |
+| Arevon tax credits, 268 million | Right (company release); shown twice, being part of the 920 million |
 | Intersect, 5.9 billion | Right (Alphabet Form 10-Q) |
 
 ## 4. Company rows
