@@ -47,9 +47,11 @@ No model call. Exit 0 clean, 1 something is wrong, 2 bad input.
 """
 
 import argparse
+import ast
 import datetime as dt
 import importlib.util
 import json
+import operator
 import os
 import re
 import sys
@@ -259,16 +261,57 @@ def check(fill, read=None):
         if len(said) > 900:
             errors.append(f"{w}: its passage is {len(said)} characters: at most 900, the sentences that bear the claim")
         claimed = _numbers(re.sub(r"\b\d{4}-\d\d(?:-\d\d)?\b", " ", " ".join(str(x.get(k) or "") for k in ("value", "amount", "what"))))
-        lost = sorted(v for v in claimed if v not in _numbers(said) and not re.fullmatch(r"(?:19|20)\d\d|[1-9]|[12]\d|3[01]", v))
+        shown = worked(x.get("computed"), said, w, errors)
+        if shown and "computed" not in str(x.get("what") or x.get("value") or ""):
+            errors.append(f"{w}: a figure is worked out from the page's and the claim does not say (computed)")
+        lost = sorted(v for v in claimed if v not in _numbers(said) and v not in shown and not re.fullmatch(r"(?:19|20)\d\d|[1-9]|[12]\d|3[01]", v))
         if lost:
             errors.append(f"{w}: its passage does not hold {', '.join(lost)}")
     return errors
 
 
+def worked(computed, said, w, errors):
+    """The figures a cell works out from its own passage, {"figure": "37", "how": "5872 / 158.2"}: each number of the sum stands in
+    the passage (or is a plain power of ten), and the sum, done again here, gives the figure to its own last digit."""
+    out = set()
+    for c in computed or []:
+        how, figure = str(c.get("how") or ""), str(c.get("figure") or "")
+        parts = re.findall(r"\d[\d,]*(?:\.\d+)?", how)
+        strange = [p for p in parts if not (_numbers(p) & _numbers(said)) and not re.fullmatch(r"10+", p)]
+        if not parts or strange or not re.fullmatch(r"[\d.,()+\-*/ ]+", how):
+            errors.append(f"{w}: the sum {how!r} uses {', '.join(strange) or 'more than plain arithmetic'}, which its passage does not hold")
+            continue
+        try:
+            value = _sum(ast.parse(how.replace(",", "").strip(), mode="eval").body)
+            want = float(figure.replace(",", ""))
+        except (SyntaxError, ValueError, ZeroDivisionError):
+            errors.append(f"{w}: the sum {how!r} or its figure {figure!r} cannot be read")
+            continue
+        places = len(figure.partition(".")[2])
+        if abs(value - want) > 0.5 * 10 ** -places + 1e-9:
+            errors.append(f"{w}: {how} is {value:,.4g}, not {figure}")
+            continue
+        out |= _numbers(figure)
+    return out
+
+
+def _sum(n):
+    """Plain arithmetic of a parsed expression, and nothing else."""
+    if isinstance(n, ast.Constant) and isinstance(n.value, (int, float)):
+        return float(n.value)
+    if isinstance(n, ast.BinOp) and type(n.op) in _DO:
+        return _DO[type(n.op)](_sum(n.left), _sum(n.right))
+    raise ValueError("not plain arithmetic")
+
+
+_DO = {ast.Add: operator.add, ast.Sub: operator.sub, ast.Mult: operator.mul, ast.Div: operator.truediv}
+
+
 def sheet(fill):
     """The second reader's work list: the claim, the page and the page's words, and nothing of how the filler found it."""
     return {"key": fill["key"], "niche": fill["niche"], "geography": fill["geography"],
-            "cells": [{"id": cid, "claim": claim, "url": x["url"], "said": x["said"]} for cid, claim, x in cells(fill)]}
+            "cells": [dict({"id": cid, "claim": claim, "url": x["url"], "said": x["said"]}, **({"computed": x["computed"]} if x.get("computed") else {}))
+                      for cid, claim, x in cells(fill)]}
 
 
 def hyphens(t):

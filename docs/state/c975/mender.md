@@ -49,3 +49,7 @@ figures, in the order an investor would read them.
 
 Never start Python on an empty here-document (`python - <<E` with nothing in it): it does not end, and holds a processor. Put a script
 in a file of your own and run that with `$PY`.
+
+A figure you work out from the page's own (a sum, a share, a price for each unit) goes in the cell with the word "(computed)" beside it
+and with `"computed": [{"figure": "37", "how": "5872 / 158.2"}]` in the cell: every number of `how` stands in `said`, only + - * / and
+brackets, and `fill.py check` does the sum again. Figures are written in digits, never in words to pass the check.

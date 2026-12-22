@@ -157,7 +157,7 @@
   },
   {
    "date": "2026-12-08",
-   "what": "The solar trade group counted 870 MW of home solar installed in the third quarter of 2026, 24 percent less than a year before and the least in a quarter since the third quarter of 2020. It measures in dc, the panels' own rating. The group expects 3.8 GW dc in the whole of 2026, 20 percent less than in 2025, and growth again from 2027.",
+   "what": "The solar trade group counted 870 MW of home solar installed in the third quarter of 2026, 24 percent less than a year before and the least in a quarter since the third quarter of 2020. The count is made by the Solar Energy Industries Association (SEIA) with the research firm Wood Mackenzie, in dc, the panels' own rating. They expect 3.8 GW dc in the whole of 2026, 20 percent less than in 2025, and growth again from 2027.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "Solar Energy Industries Association; Wood Mackenzie",
@@ -173,7 +173,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar_v16",
+      "by": "second reader, homesolar_v19",
       "day": "2026-12-22"
      }
     }
@@ -185,13 +185,13 @@
    "read": "2026-12-22",
    "said": "The residential segment installed 870 MWdc of solar capacity, declining 24% year-over-year and 14% quarter-over-quarter. ... The segment posted its lowest quarter since Q3 2020 ... We expect 843 MWdc of capacity additions in Q4 2026, putting full year 2026 at 3.8 GWdc (down 20% year-over-year, versus -23% in our Q3 forecast). ... The segment will recover and grow at an average annual rate of 6% between 2027 and 2031",
    "checked": {
-    "by": "second reader, homesolar_v16",
+    "by": "second reader, homesolar_v19",
     "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
     "date": "2026-11-24",
-    "what": "The federal count of the same quarter agrees: it fell about 20 percent. The Energy Information Administration gives a total for all the solar on homes at each month's end, in net summer capacity and not in dc. The total for the end of September less the total for the end of June is what the quarter added: about seven hundred and eight MW in 2026, against about eight hundred and eighty-one MW in 2025. The figures for 2026 are preliminary.",
+    "what": "The federal count fell in the same quarter too, by about 20 percent (computed). The Energy Information Administration's total for solar on homes, in net summer capacity and not in dc, went from 42,189.3 MW at the end of June 2026 to 42,896.8 MW at the end of September. A year before it went from 38,245.0 MW to 39,125.8 MW. The figures for 2026 are preliminary.",
     "pages": [
      "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_6_01_b"
     ],
@@ -199,17 +199,17 @@
     "publisher": "US Energy Information Administration",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v16",
+     "by": "second reader, homesolar_v19",
      "day": "2026-12-22"
     }
    }
   },
   {
    "date": "2026-12-08",
-   "what": "A home solar system cost USD 3.38 per watt in the third quarter of 2026, 0.6 percent more than a year before, by the solar trade group's count.",
+   "what": "A home solar system cost USD 3.38 per watt in the third quarter of 2026, 0.6 percent more than a year before, by the count of the Solar Energy Industries Association (SEIA) and Wood Mackenzie.",
    "kind": "record or published count",
    "rank": 1,
-   "parties": "SEIA",
+   "parties": "Solar Energy Industries Association; Wood Mackenzie",
    "sources": [
     {
      "url": "https://seia.org/research-resources/solar-market-insight-report-q4-2026/",
@@ -222,7 +222,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar_v1",
+      "by": "second reader, homesolar_v19",
       "day": "2026-12-22"
      }
     }
@@ -234,21 +234,21 @@
    "read": "2026-12-22",
    "said": "December 8, 2026 ... PV system prices rose across all segments in Q3 2026 Residential system pricing rose 0.6% to $3.38/Wdc year-over-year.",
    "checked": {
-    "by": "second reader, homesolar_v1",
+    "by": "second reader, homesolar_v19",
     "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-12-08",
-    "what": "A home solar system cost USD 3.38 per watt in the third quarter of 2026, 0.6 percent more than a year before, by the solar trade group's count.",
+    "what": "A home solar system cost USD 3.38 per watt in the third quarter of 2026, 0.6 percent more than a year before, by the count of the Solar Energy Industries Association (SEIA) and Wood Mackenzie.",
     "pages": [
      "https://seia.org/research-resources/solar-market-insight-report-q4-2026/"
     ],
     "said": "December 8, 2026 ... PV system prices rose across all segments in Q3 2026 Residential system pricing rose 0.6% to $3.38/Wdc year-over-year.",
-    "publisher": "SEIA, the solar trade group",
+    "publisher": "Solar Energy Industries Association and Wood Mackenzie",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v1",
+     "by": "second reader, homesolar_v19",
      "day": "2026-12-22"
     }
    }
@@ -304,7 +304,7 @@
   },
   {
    "date": "2026-12-08",
-   "what": "Panels for homes and businesses cost USD 0.39 per watt in the third quarter of 2026, 6.9 percent more than in the quarter before, by the solar trade group's count. Suppliers had raised their prices as soon as the President announced the import price floors and the 15 percent duty on 6 August 2026, four months before either took effect.",
+   "what": "Panels for homes and businesses cost USD 0.39 per watt in the third quarter of 2026, 6.9 percent more than in the quarter before, by the count of the Solar Energy Industries Association (SEIA) and Wood Mackenzie. Suppliers had raised their prices as soon as the President announced the import price floors and the 15 percent duty on 6 August 2026, four months before either took effect.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "Solar Energy Industries Association; Wood Mackenzie",
@@ -320,7 +320,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar_v10",
+      "by": "second reader, homesolar_v19",
       "day": "2026-12-22"
      }
     }
@@ -332,7 +332,7 @@
    "read": "2026-12-22",
    "said": "President Trump signed a Section 232 proclamation announcing minimum import prices (MIPs) on imports of polysilicon and derivative products and a 15% ad valorem tariff on derivatives on August 6, 2026. ... Although these trade measures don't take effect until December 4, suppliers began increasing module prices immediately after the proclamation was released. Distributed module prices rose by an average of 6.9%, to $0.39/W, quarter-over-quarter",
    "checked": {
-    "by": "second reader, homesolar_v10",
+    "by": "second reader, homesolar_v19",
     "day": "2026-12-22"
    },
    "state": {
@@ -343,17 +343,17 @@
      "https://seia.org/research-resources/solar-market-insight-report-q4-2026/"
     ],
     "said": "PV system prices rose across all segments in Q3 2026 ... Residential system pricing rose 0.6% to $3.38/Wdc year-over-year. ... Although these trade measures don't take effect until December 4",
-    "publisher": "SEIA, the solar trade group",
+    "publisher": "Solar Energy Industries Association and Wood Mackenzie",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v10",
+     "by": "second reader, homesolar_v19",
      "day": "2026-12-22"
     }
    }
   },
   {
    "date": "2026-12-08",
-   "what": "The solar trade group said home installers face high interest rates and a shortage of cash, because some of the companies that fund leases struggle to get bridge loans and pay the installers late.",
+   "what": "The solar trade group said home installers face high interest rates and a shortage of cash, because some financiers struggle to get bridge loans, which has delayed payments. The report is that of the Solar Energy Industries Association (SEIA) and Wood Mackenzie.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "Solar Energy Industries Association; Wood Mackenzie",
@@ -369,8 +369,8 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar_v10",
-      "day": "2026-12-22"
+      "by": "second reader, homesolar_v20",
+      "day": "2026-12-21"
      }
     }
    ],
@@ -381,28 +381,28 @@
    "read": "2026-12-22",
    "said": "Installers are navigating a difficult year, characterized by high interest rates and cash flow pressure as some financiers struggle with bridge-loan funding, which has led to delayed payments, along with lower customer urgency after the expiration of the 25D tax credit.",
    "checked": {
-    "by": "second reader, homesolar_v10",
-    "day": "2026-12-22"
+    "by": "second reader, homesolar_v20",
+    "day": "2026-12-21"
    },
    "state": {
     "is": "still open",
     "date": "2026-12-08",
-    "what": "The group expects the fourth quarter of 2026 to be the lowest point, at 843 MW dc, before the market grows again in 2027.",
+    "what": "SEIA and Wood Mackenzie expect the fourth quarter of 2026 to be the lowest point, at 843 MW dc, before the market grows again in 2027.",
     "pages": [
      "https://seia.org/research-resources/solar-market-insight-report-q4-2026/"
     ],
     "said": "The fourth quarter of 2026 will mark the bottom for residential solar before it resets to growth in 2027 ... We expect 843 MWdc of capacity additions in Q4 2026",
-    "publisher": "SEIA, the solar trade group",
+    "publisher": "Solar Energy Industries Association and Wood Mackenzie",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v10",
-     "day": "2026-12-22"
+     "by": "second reader, homesolar_v20",
+     "day": "2026-12-21"
     }
    }
   },
   {
    "date": "2026-12-08",
-   "what": "Prepaid leases, in which the home pays for the lease at the start and not by the month, had a market share of 7 percent in 2026, and the solar trade group expects 28 percent by 2028. Homeowners who buy lost their own credit, Section 25D. A company that owns the panels on a home can still claim another one, the investment tax credit, through 2030, but only for capacity safe-harbored in time, that is, by a start of construction before the deadline of 4 July 2026. Projects that missed it must be in service by 31 December 2027.",
+   "what": "Prepaid leases, in which the home pays for the lease at the start and not by the month, had a market share of 7 percent in 2026, and the Solar Energy Industries Association (SEIA) and Wood Mackenzie expect 28 percent by 2028. Homeowners who buy lost their own credit, Section 25D. A company that owns the panels on a home can still claim another one, the investment tax credit, through 2030, but only for capacity safe-harbored in time, that is, by a start of construction before the deadline of 4 July 2026. Projects that missed it must be in service by 31 December 2027.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "Solar Energy Industries Association; Wood Mackenzie",
@@ -418,7 +418,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar_v15",
+      "by": "second reader, homesolar_v19",
       "day": "2026-12-22"
      }
     }
@@ -430,13 +430,13 @@
    "read": "2026-12-22",
    "said": "The July 4, 2026, begin-construction deadline has passed, locking in a safe-harbored pipeline ... Projects that missed the begin construction deadline now face a December 31, 2027, placed-in-service cliff. ... lower customer urgency after the expiration of the 25D tax credit. ... Continued third-party-ownership (TPO) eligibility for the ITC through 2030 supports the recovery. The TPO market is expanding as new OEMs, installers and traditional financiers launch or expand TPO products and prepaid leases gain market share (7% in 2026, 28% by 2028). There is also shared confidence among leading financiers that safe-harbor capacity will be able to safely meet demand through 2030.",
    "checked": {
-    "by": "second reader, homesolar_v15",
+    "by": "second reader, homesolar_v19",
     "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
     "date": "2026-12-08",
-    "what": "Prepaid leases are gaining share, the trade group says. New equipment makers, installers and lenders are also starting or widening products in which a company, and not the home, owns the panels.",
+    "what": "Prepaid leases are gaining share, SEIA and Wood Mackenzie say. New equipment makers, installers and lenders are also starting or widening products in which a company, and not the home, owns the panels.",
     "pages": [
      "https://seia.org/research-resources/solar-market-insight-report-q4-2026/"
     ],
@@ -444,7 +444,7 @@
     "publisher": "Solar Energy Industries Association and Wood Mackenzie",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v15",
+     "by": "second reader, homesolar_v19",
      "day": "2026-12-22"
     }
    }
@@ -598,7 +598,7 @@
   },
   {
    "date": "2026-11-24",
-   "what": "Federal estimates show that the fall in home solar came late in 2026. Homes added about 8 percent more capacity than a year before in the first half, about 20 percent less in the third quarter, and so about 2 percent less over the nine months together. September alone brought about half as much as the September before. Each figure takes one month-end total of the Energy Information Administration from a later one, in each year, and compares the two.",
+   "what": "Federal estimates show that the fall in home solar came late in 2026. Homes added about 8 percent more capacity than a year before in the first half, with April to June alone up 24 percent. They added about 20 percent less in the third quarter, and so about 2 percent less over the nine months together. September alone brought about half as much as the September before. The percentages are computed from the Energy Information Administration's month-end totals, which stood at 42,896.8 MW in September 2026 and 39,125.8 MW a year before.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "Energy Information Administration",
@@ -608,13 +608,13 @@
      "title": "Electric Power Monthly, table 6.1.B",
      "page_age": "",
      "passages": [
-      "Estimated Net Summer Solar Photovoltaic Capacity From Small Scale Facilities by Sector (Megawatts) ... December 36,501.8 ... June 38,245.0 ... August 38,820.3 ... Sept 39,125.8 ... December 40,314.2 ... June 42,189.3 ... August 42,735.3 ... Sept 42,896.8"
+      "Estimated Net Summer Solar Photovoltaic Capacity From Small Scale Facilities by Sector (Megawatts) ... December 36,501.8 ... March 37,463.8 ... June 38,245.0 ... August 38,820.3 ... Sept 39,125.8 ... December 40,314.2 ... March 41,221.6 ... June 42,189.3 ... August 42,735.3 ... Sept 42,896.8"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar_v16",
+      "by": "second reader, homesolar_v19",
       "day": "2026-12-22"
      }
     }
@@ -624,9 +624,9 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "Estimated Net Summer Solar Photovoltaic Capacity From Small Scale Facilities by Sector (Megawatts) ... December 36,501.8 ... June 38,245.0 ... August 38,820.3 ... Sept 39,125.8 ... December 40,314.2 ... June 42,189.3 ... August 42,735.3 ... Sept 42,896.8",
+   "said": "Estimated Net Summer Solar Photovoltaic Capacity From Small Scale Facilities by Sector (Megawatts) ... December 36,501.8 ... March 37,463.8 ... June 38,245.0 ... August 38,820.3 ... Sept 39,125.8 ... December 40,314.2 ... March 41,221.6 ... June 42,189.3 ... August 42,735.3 ... Sept 42,896.8",
    "checked": {
-    "by": "second reader, homesolar_v16",
+    "by": "second reader, homesolar_v19",
     "day": "2026-12-22"
    },
    "state": {
@@ -640,7 +640,7 @@
     "publisher": "US Energy Information Administration",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v16",
+     "by": "second reader, homesolar_v19",
      "day": "2026-12-22"
     }
    }
@@ -692,6 +692,43 @@
      "by": "second reader, homesolar_v16",
      "day": "2026-12-22"
     }
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "what": "The Energy Information Administration asks a sample of utilities each month how much solar their customers have. It then estimates the capacity of those that did not answer and turns dc figures into ac by a factor of 0.8256. Its total covers systems smaller than 1 megawatt.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia861m/",
+     "title": "Form EIA-861M detailed data",
+     "page_age": "",
+     "passages": [
+      "Monthly Release Date: November 24, 2026 for September 2026 data ... collects data from distribution utilities and power marketers of electricity from a statistically chosen sample of electric utilities in the United States. ... We make a state-level adjustment for capacity of non-respondents of PV systems and to convert state total capacity to AC units for those respondents who report data in DC units. We use 0.8256 as a conversion factor to change DC to AC. ... The data contain capacity (in AC) and estimated generation from PV solar systems less than 1 megawatt in size. ... Data are created from net-metering and non-net-metering distributed PV data using formulas and adjustments"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar_v20",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Monthly Release Date: November 24, 2026 for September 2026 data ... collects data from distribution utilities and power marketers of electricity from a statistically chosen sample of electric utilities in the United States. ... We make a state-level adjustment for capacity of non-respondents of PV systems and to convert state total capacity to AC units for those respondents who report data in DC units. We use 0.8256 as a conversion factor to change DC to AC. ... The data contain capacity (in AC) and estimated generation from PV solar systems less than 1 megawatt in size. ... Data are created from net-metering and non-net-metering distributed PV data using formulas and adjustments",
+   "checked": {
+    "by": "second reader, homesolar_v20",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "not known"
    }
   },
   {
@@ -984,6 +1021,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, homesolar_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-04",
+   "what": "Sunrun has added more subscribers in each quarter since the homeowners' credit ended: 17,665 in the first quarter of 2026, 19,793 in the second and 22,957 in the third. The third was still 24 percent below a year before, and below the 25,475 of the last quarter of 2025.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Sunrun",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070143/exhibit991q326.htm",
+     "title": "Sunrun, results for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "In the third quarter of 2026, Subscriber Additions were 22,957, a 24% decrease compared to the third quarter of 2025. ... Unit Economics in Period 3Q25 4Q25 1Q26 2Q26 3Q26 $ per Subscriber Addition, unless otherwise noted Subscriber Additions in period 30,104 25,475 17,665 19,793 22,957"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar_v19",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "In the third quarter of 2026, Subscriber Additions were 22,957, a 24% decrease compared to the third quarter of 2025. ... Unit Economics in Period 3Q25 4Q25 1Q26 2Q26 3Q26 $ per Subscriber Addition, unless otherwise noted Subscriber Additions in period 30,104 25,475 17,665 19,793 22,957",
+   "checked": {
+    "by": "second reader, homesolar_v19",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-04",
+    "what": "Sunrun has added more subscribers in each quarter since the homeowners' credit ended: 17,665 in the first quarter of 2026, 19,793 in the second and 22,957 in the third. The third was still 24 percent below a year before, and below the 25,475 of the last quarter of 2025.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070143/exhibit991q326.htm"
+    ],
+    "said": "In the third quarter of 2026, Subscriber Additions were 22,957, a 24% decrease compared to the third quarter of 2025. ... Unit Economics in Period 3Q25 4Q25 1Q26 2Q26 3Q26 $ per Subscriber Addition, unless otherwise noted Subscriber Additions in period 30,104 25,475 17,665 19,793 22,957",
+    "publisher": "Sunrun",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v19",
      "day": "2026-12-22"
     }
    }
@@ -1332,6 +1418,104 @@
    }
   },
   {
+   "date": "2026-09-30",
+   "what": "California's governor signed SB 913, by Senator Josh Becker, on counting groups of home batteries and other customer devices toward the power capacity that the state's electricity suppliers must line up.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "State of California; Senator Josh Becker",
+   "sources": [
+    {
+     "url": "https://www.gov.ca.gov/2026/09/30/governor-newsom-issues-legislative-update-9-30-2026/",
+     "title": "Governor Newsom issues legislative update 9.30.2026",
+     "page_age": "",
+     "passages": [
+      "Sep 30, 2026 ... Governor Gavin Newsom today announced that he has signed the following bills: ... SB 913 by Senator Josh Becker (D-Menlo Park) - Resource adequacy: aggregated distributed energy resources."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar_v19",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "Sep 30, 2026 ... Governor Gavin Newsom today announced that he has signed the following bills: ... SB 913 by Senator Josh Becker (D-Menlo Park) - Resource adequacy: aggregated distributed energy resources.",
+   "checked": {
+    "by": "second reader, homesolar_v19",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-30",
+    "what": "The bill as the Assembly's energy committee heard it on 24 June 2026 told the state's utility regulator to give such groups full credit for their capacity by 30 June 2027, the power they send to the grid included, and to let suppliers count them. The text that was signed may differ.",
+    "pages": [
+     "https://autl.assembly.ca.gov/media/1521"
+    ],
+    "said": "SB 913 Page 1 Date of Hearing: June 24, 2026 ... Requires the California Public Utilities Commission (CPUC) ... on or before June 30, 2027, to enhance existing market-integrated pathways for aggregated distributed capacity resources, as defined, to qualify as RA capacity. ... Aggregated distributed capacity resources receive full RA credit for their entire capacity, including energy they export to the grid beyond the customer's meter. ... to include aggregated distributed capacity resources in RA filings",
+    "publisher": "California State Assembly, Committee on Utilities and Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v19",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-30",
+   "what": "Paying at the start for a system a company owns cost a home less than buying one with cash, by EnergySage's figures for its marketplace in the first half of 2026: prepaid power purchase agreements were 57 percent cheaper and prepaid leases 39 percent cheaper.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "EnergySage",
+   "sources": [
+    {
+     "url": "https://www.energysage.com/press/energysage-intel-home-electrification-marketplace-report-23/",
+     "title": "EnergySage Marketplace Report, 23rd edition",
+     "page_age": "",
+     "passages": [
+      "Sep 30, 2026 ... homeowners shopping on EnergySage.com between January 1 and June 30, 2026 ... Pre-paid \"lease-to-own\" options delivered the biggest savings of any financing type: compared with a cash purchase, pre-paid PPAs and leases were 57% and 39% cheaper, respectively."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar_v19",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Sep 30, 2026 ... homeowners shopping on EnergySage.com between January 1 and June 30, 2026 ... Pre-paid \"lease-to-own\" options delivered the biggest savings of any financing type: compared with a cash purchase, pre-paid PPAs and leases were 57% and 39% cheaper, respectively.",
+   "checked": {
+    "by": "second reader, homesolar_v19",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-10-16",
+    "what": "The lower price rests on the commercial tax credit, which the company that owns the system claims and can pass on. The home can take ownership later.",
+    "pages": [
+     "https://www.energysage.com/solar/pre-paid-solar-leases-and-ppas/"
+    ],
+    "said": "Updated Oct 16, 2026 ... Because the financing company owns the system, these projects still qualify for the commercial solar tax credit, which can be passed on to you through lower payments. ... These hybrid financing arrangements let you pay upfront for a lease or PPA at a discounted rate (thanks to that same commercial tax credit the provider claims), then take ownership of the system down the road.",
+    "publisher": "EnergySage",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v19",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-09-23",
    "what": "Sunrun agreed to put solar and batteries on new homes, in Texas and other markets, to help power the AI computing nodes that SPAN places in them.",
    "kind": "agreement with a buyer or a supplier",
@@ -1431,7 +1615,7 @@
   },
   {
    "date": "2026-09-10",
-   "what": "Home solar grew 6 percent in the first quarter of 2026 and fell 12 percent in the second, to 995 MW dc, by the solar trade group's count. A rush to buy before the homeowners' credit ended had kept the first quarter strong. In the second quarter the systems that households own themselves, which can no longer earn the credit, fell.",
+   "what": "Home solar grew 6 percent in the first quarter of 2026 and fell 12 percent in the second, to 995 MW dc, by the count of the Solar Energy Industries Association (SEIA) and Wood Mackenzie. A rush to buy before the homeowners' credit ended had kept the first quarter strong. In the second quarter the systems that households own themselves, which can no longer earn the credit, fell.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "Solar Energy Industries Association; Wood Mackenzie",
@@ -1447,7 +1631,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar_v16",
+      "by": "second reader, homesolar_v19",
       "day": "2026-12-22"
      }
     }
@@ -1459,21 +1643,21 @@
    "read": "2026-12-22",
    "said": "September 10, 2026 ... 995 MWdc installed in Q2 2026, down 12% from Q2 2025, down 10% from Q1 2026 The residential solar market grew 6% year-over-year in Q1, marking one of its strongest quarters in the past two years other than Q4 2025 Interconnection data now reflects the impact of the Section 25D tax credit elimination for customer-owned systems. Demand pull-forward had sustained a relatively strong Q1 but Q2 reflected a contraction in the customer-owned segment.",
    "checked": {
-    "by": "second reader, homesolar_v16",
+    "by": "second reader, homesolar_v19",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "followed",
-    "date": "2026-12-08",
-    "what": "The fall deepened in the third quarter, to 24 percent on the year. The group expects the fourth quarter to be the lowest before growth returns in 2027.",
+    "is": "still open",
+    "date": "2026-11-24",
+    "what": "The federal count of the same quarter went the other way: homes added 24 percent more from April to June 2026 than a year before (computed), where SEIA has a fall of 12 percent. The Energy Information Administration's total for solar on homes went from 41,221.6 MW at the end of March 2026 to 42,189.3 MW at the end of June, against 37,463.8 MW to 38,245.0 MW a year before. That total is in net summer capacity and not in dc, rests in part on estimates, and is preliminary for 2026.",
     "pages": [
-     "https://seia.org/research-resources/solar-market-insight-report-q4-2026/"
+     "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_6_01_b"
     ],
-    "said": "December 8, 2026 ... The fourth quarter of 2026 will mark the bottom for residential solar before it resets to growth in 2027 870 MWdc installed in Q3 2026, down 24% from Q3 2025, down 14% from Q2 2026",
-    "publisher": "Solar Energy Industries Association and Wood Mackenzie",
+    "said": "Data for September 2026 Release Date: November 24, 2026 ... Estimated Net Summer Solar Photovoltaic Capacity From Small Scale Facilities by Sector (Megawatts) ... March 37,463.8 ... June 38,245.0 ... March 41,221.6 ... June 42,189.3 ... Values for 2025 are final. Values for 2026 are preliminary. ... Estimated small scale solar photovoltaic capacity is based on data from Form EIA-861M, Form EIA-861, and from estimation methods described in the technical notes.",
+    "publisher": "US Energy Information Administration",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v16",
+     "by": "second reader, homesolar_v19",
      "day": "2026-12-22"
     }
    }
@@ -1612,7 +1796,7 @@
    "state": {
     "is": "still open",
     "date": "2026-12-08",
-    "what": "The solar trade group said that where inverters and batteries can be bought stays uncertain until the guidance is out, due by 24 December 2026.",
+    "what": "The rules were still awaited: where inverters and batteries can be bought stays uncertain until they are out, the Solar Energy Industries Association (SEIA) and Wood Mackenzie said.",
     "pages": [
      "https://seia.org/research-resources/solar-market-insight-report-q4-2026/"
     ],
@@ -1620,7 +1804,7 @@
     "publisher": "Solar Energy Industries Association and Wood Mackenzie",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v16",
+     "by": "second reader, homesolar_v19",
      "day": "2026-12-22"
     }
    }
@@ -1872,7 +2056,7 @@
   },
   {
    "date": "2026-08",
-   "what": "Berkeley Lab found that the share of new home systems owned by a company, under a lease or a power purchase agreement, rose slightly in 2025 after a sharp rise in 2024. Households with lower incomes were more likely to choose one. The share of new home systems sold with a battery rose from 25 percent in 2024 to 37 percent in 2025. These years fall before the homeowners' credit ended.",
+   "what": "Berkeley Lab found that the share of new home systems owned by a company, under a lease or a power purchase agreement, rose slightly in 2025 after a sharp rise in 2024. Households with lower incomes were more likely to choose one. The share of new home systems sold with a battery rose from 25 percent in 2024 to 37 percent in 2025. The data cover 93 percent of the US market for solar on homes and businesses in 2025. These years fall before the homeowners' credit ended.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "Lawrence Berkeley National Laboratory",
@@ -1882,14 +2066,14 @@
      "title": "U.S. Distributed Solar and Storage, 2026 Data Update",
      "page_age": "",
      "passages": [
-      "U.S. Distributed Solar and Storage 2026 Data Update August 2026 ... Residential attachment rates rose throughout the U.S. from 25% of installs in 2024 to 37% in 2025 ... Third-Party Ownership (TPO) Shares TPO Shares: 2023-2025 • Residential TPO shares rose slightly from 2024 to 2025, following the sharp rise in 2024 ... Lower income solar adopters were more likely than higher-income adopters to use TPO, while loans and cash-purchase were more common among higher income adopters"
+      "U.S. Distributed Solar and Storage 2026 Data Update August 2026 ... including 450,000 systems installed in 2025 covering 93% of the total U.S. market ... Residential attachment rates rose throughout the U.S. from 25% of installs in 2024 to 37% in 2025 ... Residential TPO shares rose slightly from 2024 to 2025, following the sharp rise in 2024 ... Lower income solar adopters were more likely than higher-income adopters to use TPO, while loans and cash-purchase were more common among higher income adopters"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar_v16",
-      "day": "2026-12-22"
+      "by": "second reader, homesolar_v20",
+      "day": "2026-12-21"
      }
     }
    ],
@@ -1898,25 +2082,13 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "U.S. Distributed Solar and Storage 2026 Data Update August 2026 ... Residential attachment rates rose throughout the U.S. from 25% of installs in 2024 to 37% in 2025 ... Third-Party Ownership (TPO) Shares TPO Shares: 2023-2025 • Residential TPO shares rose slightly from 2024 to 2025, following the sharp rise in 2024 ... Lower income solar adopters were more likely than higher-income adopters to use TPO, while loans and cash-purchase were more common among higher income adopters",
+   "said": "U.S. Distributed Solar and Storage 2026 Data Update August 2026 ... including 450,000 systems installed in 2025 covering 93% of the total U.S. market ... Residential attachment rates rose throughout the U.S. from 25% of installs in 2024 to 37% in 2025 ... Residential TPO shares rose slightly from 2024 to 2025, following the sharp rise in 2024 ... Lower income solar adopters were more likely than higher-income adopters to use TPO, while loans and cash-purchase were more common among higher income adopters",
    "checked": {
-    "by": "second reader, homesolar_v16",
-    "day": "2026-12-22"
+    "by": "second reader, homesolar_v20",
+    "day": "2026-12-21"
    },
    "state": {
-    "is": "final",
-    "date": "2026-08",
-    "what": "The data cover 93 percent of the US market for these systems in 2025, some 450,000 systems.",
-    "pages": [
-     "https://eta-publications.lbl.gov/sites/default/files/2026-08/distributed_solar_storage-2026_data_update_final.pdf"
-    ],
-    "said": "Latest data update includes project-level data for roughly 5.3 million systems, including 450,000 systems installed in 2025 covering 93% of the total U.S. market",
-    "publisher": "Lawrence Berkeley National Laboratory",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, homesolar_v16",
-     "day": "2026-12-22"
-    }
+    "is": "not known"
    }
   },
   {
@@ -2165,6 +2337,55 @@
    }
   },
   {
+   "date": "2026-06-16",
+   "what": "The Arizona Court of Appeals struck down an extra charge on homes with rooftop solar served by the utility Arizona Public Service, since it was adopted without proper notice, and sent the matter back to the state's utility commission.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Arizona Court of Appeals; Arizona Corporation Commission; Arizona Public Service; Arizona Attorney General",
+   "sources": [
+    {
+     "url": "https://www.azag.gov/index%2Ephp/press-release/court-appeals-sides-attorney-general-mayes-vacates-corporation-commissions-solar",
+     "title": "Court of Appeals Sides with Attorney General Mayes, Vacates Corporation Commission's Solar Surcharge on APS Customers",
+     "page_age": "",
+     "passages": [
+      "Tuesday, June 16, 2026 ... the Arizona Court of Appeals has vacated the Arizona Corporation Commission's decision authorizing Arizona Public Service Company (APS) to impose a special surcharge on residential customers with rooftop solar, ruling that the charge was adopted without proper notice and that a later rehearing failed to cure the violation. ... The Court vacated the Commission's December 2024 Rehearing Decision and the underlying charges, and remanded to the Commission for further proceedings."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar_v19",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Tuesday, June 16, 2026 ... the Arizona Court of Appeals has vacated the Arizona Corporation Commission's decision authorizing Arizona Public Service Company (APS) to impose a special surcharge on residential customers with rooftop solar, ruling that the charge was adopted without proper notice and that a later rehearing failed to cure the violation. ... The Court vacated the Commission's December 2024 Rehearing Decision and the underlying charges, and remanded to the Commission for further proceedings.",
+   "checked": {
+    "by": "second reader, homesolar_v19",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-03",
+    "what": "The court refused on 29 October 2026 to reconsider, and Arizona Public Service plans to ask the Arizona Supreme Court to review the ruling.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/764622/000076462226000050/pnw-20260930.htm"
+    ],
+    "said": "On June 16, 2026, the Arizona Court of Appeals found that the GAC and related increases for residential solar customers were imposed by the ACC without adequate notice or opportunity to be heard. ... Appeals denied those motions on October 29, 2026. APS now plans to file a petition for review with the Arizona Supreme Court.",
+    "publisher": "Pinnacle West Capital, parent of Arizona Public Service",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v19",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-06-09",
    "what": "Qcells began making solar cells at its factory in Cartersville, Georgia.",
    "kind": "construction, first operation or restart step",
@@ -2264,7 +2485,7 @@
   },
   {
    "date": "2026-06-05",
-   "what": "The installer SUNation Energy and the solar cell maker Suniva signed an agreement to merge, for which SUNation is to pay USD 700.0 million in its own shares. Suniva's owners would hold about 98.3 percent of the joined company, which is to take the name Suniva.",
+   "what": "The installer SUNation Energy and the solar cell maker Suniva signed an agreement for a merger that hands the listed company to Suniva's owners. SUNation is to pay USD 700.0 million in its own shares. Suniva's owners would hold about 98.3 percent of the joined company and SUNation's about 1.7 percent. It is to take the name Suniva.",
    "kind": "acquisition or merger",
    "rank": 1,
    "parties": "SUNation Energy; Suniva",
@@ -2274,13 +2495,13 @@
      "title": "SUNation Energy, Form S-4",
      "page_age": "",
      "passages": [
-      "On June 5, 2026, SUNation Energy, Inc. ... entered into an Agreement and Plan of Merger ... SUNation will change its corporate name to \"Suniva Inc.\" ... pre-Merger Suniva stockholders are expected to own approximately 98.3% of the combined company ... will be fully vested and converted into shares of SUNation Common Stock at the Exchange Ratio ... the Merger Consideration of $700.0 million to be paid by SUNation was fair"
+      "On June 5, 2026, SUNation Energy, Inc. ... entered into an Agreement and Plan of Merger ... SUNation will change its corporate name to \"Suniva Inc.\" ... pre-Merger Suniva stockholders are expected to own approximately 98.3% of the combined company and pre-Merger SUNation stockholders are expected to own approximately 1.7% of the combined company. ... will be fully vested and converted into shares of SUNation Common Stock at the Exchange Ratio ... the Merger Consideration of $700.0 million to be paid by SUNation was fair"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar_v10",
+      "by": "second reader, homesolar_v19",
       "day": "2026-12-22"
      }
     },
@@ -2305,23 +2526,23 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "On June 5, 2026, SUNation Energy, Inc. ... entered into an Agreement and Plan of Merger ... SUNation will change its corporate name to \"Suniva Inc.\" ... pre-Merger Suniva stockholders are expected to own approximately 98.3% of the combined company ... will be fully vested and converted into shares of SUNation Common Stock at the Exchange Ratio ... the Merger Consideration of $700.0 million to be paid by SUNation was fair",
+   "said": "On June 5, 2026, SUNation Energy, Inc. ... entered into an Agreement and Plan of Merger ... SUNation will change its corporate name to \"Suniva Inc.\" ... pre-Merger Suniva stockholders are expected to own approximately 98.3% of the combined company and pre-Merger SUNation stockholders are expected to own approximately 1.7% of the combined company. ... will be fully vested and converted into shares of SUNation Common Stock at the Exchange Ratio ... the Merger Consideration of $700.0 million to be paid by SUNation was fair",
    "checked": {
-    "by": "second reader, homesolar_v10",
+    "by": "second reader, homesolar_v19",
     "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
     "date": "2026-12-17",
-    "what": "SUNation filed the merger's registration statement (Form S-4) with the US securities regulator on 17 December 2026; its stockholders had still to approve the merger, which was expected to close in the first quarter of 2027.",
+    "what": "SUNation filed the merger's registration statement (Form S-4) on 17 December 2026. After the merger, entities tied to Lion Point Capital are expected to hold 35.9 percent of the joined company, OIC's funds 16.1 percent, Electron Capital Partners 6.5 percent, Rubric Capital's funds 5.9 percent and HBC Financing Partners 5.6 percent, shares due under warrants included. SUNation's stockholders had still to approve the merger, which was expected to close in the first quarter of 2027.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/22701/000114036126048492/ny20075765x5_s4.htm"
     ],
-    "said": "As filed with the Securities and Exchange Commission on December 17, 2026 ... Form S-4 REGISTRATION STATEMENT ... SUNation Energy, Inc. (Exact name of registrant as specified in its charter) ... in order to obtain the stockholder approvals necessary to complete the Merger ... The Merger is currently anticipated to close in the first quarter of 2027, but the exact timing cannot be predicted.",
+    "said": "As filed with the Securities and Exchange Commission on December 17, 2026 ... The Merger is currently anticipated to close in the first quarter of 2027, but the exact timing cannot be predicted. ... stockholders who are anticipated to beneficially own 5% or more of the combined company following the Closing. ... Lion Point-affiliated entities(1) 16,112,402 35.9% OIC affiliated funds(2) 7,427,209 16.1% Electron Capital Partners, LLC(3) 2,933,110 6.5% Funds managed by Rubric Capital Management LP(4) 2,666,462 5.9% HBC Financing Partners Blocker LLC(5) 2,544,406 5.6%",
     "publisher": "SUNation Energy, Form S-4",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v10",
+     "by": "second reader, homesolar_v19",
      "day": "2026-12-22"
     }
    }
@@ -2622,7 +2843,7 @@
    "state": {
     "is": "followed",
     "date": "2026-05-14",
-    "what": "The bill to extend it, AB 2389, was held in the Assembly Appropriations Committee on 14 May 2026.",
+    "what": "The Assembly Appropriations Committee held the bill on 14 May 2026.",
     "pages": [
      "https://apro.assembly.ca.gov/media/556"
     ],
@@ -2630,7 +2851,7 @@
     "publisher": "California State Assembly, Appropriations Committee (unofficial results)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v17",
+     "by": "second reader, homesolar_v19",
      "day": "2026-12-22"
     }
    }
@@ -3224,6 +3445,55 @@
    }
   },
   {
+   "date": "2026-01-29",
+   "what": "Terra Energy, which offers home solar by subscription, closed a series of fundings with a green loan from the lender Breakwall Capital, to take the offer to more US markets.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Terra Energy; Breakwall Capital",
+   "sources": [
+    {
+     "url": "https://www.breakwallcap.com/news/",
+     "title": "Breakwall Capital, news",
+     "page_age": "",
+     "passages": [
+      "01/29/26 Terra Energy Closes Series of Fundings With Green Loan Financing from Breakwall Capital to Expand Its Residential Solar Subscription Offering to Key US Markets"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar_v20",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "01/29/26 Terra Energy Closes Series of Fundings With Green Loan Financing from Breakwall Capital to Expand Its Residential Solar Subscription Offering to Key US Markets",
+   "checked": {
+    "by": "second reader, homesolar_v20",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-01-29",
+    "what": "Terra Energy, which offers home solar by subscription, closed a series of fundings with a green loan from the lender Breakwall Capital, to take the offer to more US markets.",
+    "pages": [
+     "https://www.breakwallcap.com/news/"
+    ],
+    "said": "01/29/26 Terra Energy Closes Series of Fundings With Green Loan Financing from Breakwall Capital to Expand Its Residential Solar Subscription Offering to Key US Markets",
+    "publisher": "Breakwall Capital",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v20",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
    "date": "2026-01-20",
    "what": "Enphase Energy said it would cut some 160 jobs, less than 6 percent of its staff.",
    "kind": "failure, fire or closure",
@@ -3455,7 +3725,7 @@
    "state": {
     "is": "final",
     "date": "2025-12-31",
-    "what": "The One, Big, Beautiful Bill, a law of 4 July 2025, ended the credit early. A system paid for in 2025 but installed after that year earns nothing.",
+    "what": "The law that ended the credit early is the One, Big, Beautiful Bill, Public Law 119-21 of 4 July 2025. A system paid for in 2025 but installed after that year earns nothing.",
     "pages": [
      "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb"
     ],
@@ -3463,7 +3733,7 @@
     "publisher": "Internal Revenue Service",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v16",
+     "by": "second reader, homesolar_v19",
      "day": "2026-12-22"
     }
    }
@@ -3472,5 +3742,8 @@
  "leads": [],
  "left_out": [],
  "passes": [],
- "gaps": []
+ "gaps": [
+  "2026-11-24 The Energy Information Administration asks a sample of utilities: told once, and no later held line says where it stands",
+  "2026-08 Berkeley Lab found that the share of new home: told once, and no later held line says where it stands"
+ ]
 }
