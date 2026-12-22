@@ -95,6 +95,13 @@ The order of sections is yours, but each must be there.
 - "Not given", "none" or "the only" of a thing that a page the report cites gives. This was found in every report but one. Search the store's
   passages before each such sentence.
 - A title resting on one month.
+- Two clocks or two margins that do not start in the same place: a tax date set against the wait since the request when only the wait since the agreement
+  is left; a margin before depreciation beside one after it. Say what each starts from and what it leaves out, on the first page too.
+- A charge worked out on the wrong base (a fee on part of a cost, applied to the whole of it), or a cost told without the repayment, refund or credit that
+  its own page names in the next line.
+- A company's trouble, or its gain, told without the cause its own filing gives.
+- A price between two companies one of which controls the other, given as what the market pays.
+- What is counted "in California" or "in the country" when the page counts a region, a balancing area or a sample that is wider or narrower.
 
 ## The figures file
 
