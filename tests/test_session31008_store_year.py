@@ -294,6 +294,9 @@ class WhatTheWritersOfTryThreeListed(unittest.TestCase):
                                x("Alaska LNG", "announced national investment, terms not settled", "more than 50 billion USD", "South Korea"),
                                x("Commonwealth LNG", "project financing for construction", "9.75 billion USD", "a bank group")], lambda *_: None)["text"]
         self.assertNotIn("private round", text)
+        text2 = R.lead_of_rows([x("Glenfarne Alaska Partners LLC", "development capital equity investment, for Alaska LNG", "50 million USD", "Danaos Corporation"),
+                                x("Delfin FLNG 1 JVCO LLC", "equity commitments at the final investment decision", "1.41 billion USD", "Global Infrastructure Partners")], lambda *_: None)["text"]
+        self.assertIn("The largest private round below is Delfin FLNG 1 JVCO LLC's: equity commitments", text2)
         self.assertIn("Commonwealth LNG's: project financing for construction, USD 9.75 billion", text)
 
 

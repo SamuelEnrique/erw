@@ -1798,10 +1798,10 @@ def lead_of_rows(rounds, log):
     # chain 975 (biodiesel try 2: an equity round led as the largest public award, for a ministry among its seven investors; LNG
     # try 3: notes sold by private placement led as the largest private round): shares are private money, paper is not a round
     paper = re.compile(r"\b(?:notes?|bonds?|loans?|facility|debt)\b", re.I)
-    shares_ = lambda x: re.search(r"\bseries [a-h]\b|\bseed\b|\bequity (?:round|investment|and (?:a )?(?:credit|loan|debt))|\bgrowth investment\b", str(x["kind"]), re.I) is not None      # noqa: E731
+    shares_ = lambda x: re.search(r"\bseries [a-h]\b|\bseed\b|\bequity (?:round|investment|financing|commitments?|and (?:a )?(?:credit|loan|debt))|\bgrowth investment\b|^investment\b", str(x["kind"]), re.I) is not None      # noqa: E731
     public = [x for x in dated if not re.search(r"\b(?:amended|reduced|cut)\b", str(x["kind"]), re.I) and not shares_(x) and payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}")]
     replaced = re.compile(r"\b(?:refinanc\w*|amend\w*|redemption|redeem\w*|repurchase|repay\w*)\b", re.I)
-    private = [x for x in dated if x not in public and not replaced.search(str(x["kind"])) and (shares_(x) or not paper.search(str(x["kind"]))) and (tb.VENTURE.search(str(x["kind"])) or re.search(r"\b(?:private placement|equity (?:round|investment|and (?:a )?(?:credit|loan|debt))|growth investment)\b", str(x["kind"]), re.I))]
+    private = [x for x in dated if x not in public and not replaced.search(str(x["kind"])) and (shares_(x) or not paper.search(str(x["kind"])) and (tb.VENTURE.search(str(x["kind"])) or re.search(r"\b(?:private placement|equity (?:round|investment|and (?:a )?(?:credit|loan|debt))|growth investment)\b", str(x["kind"]), re.I)))]
     # money that replaces money, or a price paid later, leads nothing (RNG rehearsal: Aemetis Biogas' amended units)
     old_ = re.compile(r"\b(?:refinanc\w*|amend\w*|redemption|redeem\w*|repurchase|repay\w*|extension|extended)\b", re.I)
     other = [x for x in dated if x not in public and x not in private and (not old_.search(str(x["kind"])) or re.search(r"\bpart(?:ly)?\b", str(x["kind"]), re.I))]

@@ -1,6 +1,10 @@
 {
  "uranium": [
   {
+   "date": "2026-11-30",
+   "event": "The uranium spot price ended November"
+  },
+  {
    "date": "2026-09-30",
    "event": "The spot price of enrichment stood at USD 203"
   },
@@ -9,20 +13,20 @@
    "event": "EIA reported that US reactor owners bought 13 million SWU"
   },
   {
+   "date": "2026-07-29",
+   "event": "US reactor owners bought more enrichment from Russia"
+  },
+  {
    "date": "2026-06-23",
    "event": "EIA reported that US facilities produced about 2.1 million"
   },
   {
-   "date": "2026-11-20",
-   "event": "EIA reported that the United States produced 243,673"
+   "date": "2026-09-30",
+   "event": "The price of turning uranium into hexafluoride"
   },
   {
-   "date": "2026-01-31",
-   "event": "The uranium spot price ended January 2026"
-  },
-  {
-   "date": "2026-11-05",
-   "event": "Centrus reported that its waivers"
+   "date": "2026-07-29",
+   "event": "US reactor owners had yet to contract"
   }
  ],
  "lng": [
@@ -139,24 +143,24 @@
    "event": "The Department of Energy's station table counted 82,392 public DC fast"
   },
   {
-   "date": "2026-12-21",
-   "event": "The Department of Energy listed 44,604 Tesla Supercharger ports in the"
+   "date": "2025-12-21",
+   "event": "The Department of Energy's station table counted 66,700"
   },
   {
    "date": "2026-11-09",
-   "event": "EVgo reported its third quarter: charging network revenue rose 29% to"
+   "event": "EVgo reported that each of its public stalls sold"
   },
   {
-   "date": "2026-05-28",
-   "event": "The California Energy Commission announced USD 55.2 million for public"
+   "date": "2026-12-17",
+   "event": "AAA put the national average price"
   },
   {
-   "date": "2026-02-03",
-   "event": "The Consolidated Appropriations Act, 2026 (Public Law 119-75) took"
+   "date": "2026-10-12",
+   "event": "US electric vehicle sales were 262,649"
   },
   {
-   "date": "2026-01-13",
-   "event": "US electric vehicle sales fell to 234,000 in the fourth quarter of"
+   "date": "2026-12-21",
+   "event": "The Department of Energy listed 44,604 Tesla Supercharger ports in the"
   }
  ],
  "curt": [
@@ -277,24 +281,32 @@
  ],
  "crude": [
   {
-   "date": "2026-07-08",
-   "event": "The Energy Information Administration reported that crude exports"
+   "date": "2026-11-30",
+   "event": "US crude exports were 4,098 thousand"
   },
   {
-   "date": "2026-03-10",
-   "event": "The Energy Information Administration reported that US crude exports"
+   "date": "2026-11-30",
+   "event": "Japan took 1,084 thousand"
   },
   {
-   "date": "2026-10-29",
-   "event": "The Energy Department awarded contracts for more than 40 million"
-  },
-  {
-   "date": "2026-04",
-   "event": "Crude exports through the Port of Corpus Christi averaged 2,518,931"
+   "date": "2026-05-08",
+   "event": "Enbridge said its Ingleside terminal"
   },
   {
    "date": "2026-10-29",
    "event": "Enterprise Products reported crude volumes at its marine terminals of"
+  },
+  {
+   "date": "2026-12-08",
+   "event": "Brent, the world crude price"
+  },
+  {
+   "date": "2026-11-11",
+   "event": "Teekay Tankers said its Suezmax"
+  },
+  {
+   "date": "2026-12-08",
+   "event": "Trafigura said in its annual report"
   }
  ]
 }

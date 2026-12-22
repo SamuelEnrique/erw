@@ -80,6 +80,7 @@ def plain(t):
     t = re.sub(r",? beside a noncontrolling interest the page does not name", ", beside a noncontrolling interest", t)
     t = re.sub(r"(?:^|(?<=[.!?]))\s*[^.!?]*\b(?:no (?:later|further|newer) [^.!?]* (?:was|were|is) found|stands? on [^.!?]* page)\b[^.!?]*[.!?]", "", t, flags=re.I)
     t = re.sub(r",? of which [^,;]*conversion of SAFEs", "", t)
+    t = re.sub(r"[;,] (?:and )?no [^.;]*\bread here\b", "", t)      # home solar: "no finding stands among the Federal Register's later notices ... read here"
     t = re.sub(r",? (?:is|are) (?:its|the)(?: only)?(?: named)? (?:backers?|investors?|owners?)(?: it names| it named| named)?(?: in its latest round)?(?=[.,;]|$)", "", t)      # "Backed by TSG ..., is its named backer"
     return "" if re.fullmatch(r"\s*not named on the (?:page|form)\.?\s*", t, re.I) else re.sub(r"\s{2,}", " ", t).strip()
 
