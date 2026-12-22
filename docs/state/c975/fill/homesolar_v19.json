@@ -14,16 +14,10 @@
     "as_of": "2026-12-21",
     "said": "500K+ assets under management across residential, commercial and utility scale. ... Commercial and Utility ~2 GW ... ~6GW Under management ... Q3 2024 SunPower assets join SunStrong portfolio SunStrong assumes management of 110k+ former SunPower customers & assets. ... Q3 2025 ... SunStrong assumes management of 400k+ former Sunnova customers & assets. ... Q1 2026 ... SunStrong assumes management of a portion of former PosiGen customers & assets."
    },
-   "owner": {
-    "value": "HASI (Hannon Armstrong Sustainable Infrastructure Capital) and funds managed by GoodFinch Management",
-    "as": "owner",
-    "url": "https://www.kbra.com/publications/FHhdwysX",
-    "publisher": "KBRA, the rating agency of SunStrong's notes",
-    "said": "are currently managed by SunStrong Management, LLC (\"SunStrong Management\"), a separately capitalized but affiliated entity to SunStrong Capital. Both entities are owned by Hannon Armstrong Sustainable Infrastructure Capital Inc and certain funds managed by GoodFinch Management, LLC."
-   },
    "not_found": {
     "status": "not looked at again in this fill: the store's cell stands",
-    "round": "not looked at again in this fill: the store's cell stands"
+    "round": "not looked at again in this fill: the store's cell stands",
+    "owner": "HASI as co-owner stands only on KBRA's page, a rating agency's (https://www.kbra.com/publications/FHhdwysX), which is no primary page; the store keeps GoodFinch's own words"
    }
   },
   {
@@ -472,27 +466,6 @@
     "url": "https://www.breakwallcap.com/news/",
     "said": "01/29/26 Terra Energy Closes Series of Fundings With Green Loan Financing from Breakwall Capital to Expand Its Residential Solar Subscription Offering to Key US Markets",
     "publisher": "Breakwall Capital"
-   }
-  },
-  {
-   "gap": "",
-   "date": "2026-02-26",
-   "what": "The rating agency KBRA rated 2 classes of notes of TIP Solar ABS 2026-1, which rest on 7,812 leases and power purchase agreements for solar on homes. The payments due under them are put at about USD 226.6 million, discounted at 7.5 percent a year.",
-   "kind": "private round or project finance",
-   "parties": "TIP Solar ABS 2026-1 Issuer; KBRA",
-   "law": false,
-   "rank": 2,
-   "url": "https://www.kbra.com/publications/BHKQmwRq",
-   "title": "KBRA Assigns Ratings to TIP Solar ABS 2026-1 Issuer LLC",
-   "said": "26 Feb 2026 ... KBRA assigns ratings to two classes of notes issued by TIP Solar ABS 2026-1 Issuer LLC. The transaction is collateralized by a diversified pool of 7,812 leases and power purchase agreements (PPAs) associated with residential solar photovoltaic installations (PV Systems). The total Aggregate Discounted Solar Asset Balance (ADSAB) based on a discount rate of 7.5%, consisting of the discounted payments of the leases and PPAs, is approximately $226.6 million.",
-   "publisher": "KBRA",
-   "state": {
-    "is": "final",
-    "date": "2026-02-26",
-    "what": "The rating agency KBRA rated 2 classes of notes of TIP Solar ABS 2026-1, which rest on 7,812 leases and power purchase agreements for solar on homes. The payments due under them are put at about USD 226.6 million, discounted at 7.5 percent a year.",
-    "url": "https://www.kbra.com/publications/BHKQmwRq",
-    "said": "26 Feb 2026 ... KBRA assigns ratings to two classes of notes issued by TIP Solar ABS 2026-1 Issuer LLC. The transaction is collateralized by a diversified pool of 7,812 leases and power purchase agreements (PPAs) associated with residential solar photovoltaic installations (PV Systems). The total Aggregate Discounted Solar Asset Balance (ADSAB) based on a discount rate of 7.5%, consisting of the discounted payments of the leases and PPAs, is approximately $226.6 million.",
-    "publisher": "KBRA"
    }
   }
  ],

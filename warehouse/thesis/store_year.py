@@ -236,9 +236,10 @@ def policy(changed, actions, fact, by_src, log, most=14):
         if len(out) >= 4:      # biodiesel: four laws of the store, each told again under its Federal Register title
             # (the writer of crude try 6: the rule on oil pipelines' yearly rates, told by no line of the store, went without a word)
             again = lambda a: any(abs((_day(a["date"]) - _day(b["date"])).days) <= 60 and share(b["title"], a["title"]) >= 0.2 for b in out)      # noqa: E731
-            gone = [a for a in actions if "federalregister.gov" in str(a.get("url")) and (len(a["date"]) < 7 or again(a))]
+            gone = [a for a in actions if "federalregister.gov" in str(a.get("url")) and (len(a["date"]) < 7 or again(a) or _ONE_FIRM.search(str(a["title"])))]
             for a in gone:
-                log(f"    policy: a document of the Federal Register whose act the store's own lines tell; not listed again: {a['title'][:90]!r}")
+                why_ = "a notice on one company's project" if _ONE_FIRM.search(str(a["title"])) else "its act the store's own lines tell"
+                log(f"    policy: a document of the Federal Register, {why_}; not listed: {a['title'][:90]!r}")
             actions = [a for a in actions if a not in gone]
         rest = [a for a in actions if not any(len(a["date"]) >= 7 and abs((_day(a["date"]) - _day(b["date"])).days) <= 45 and share(b["title"], a["title"]) >= 0.4 for b in out)]
         log(f"    policy: {len(out)} law(s), order(s) and rule(s) of the checked store told under Policy, once, and not in the year's list")
@@ -246,6 +247,8 @@ def policy(changed, actions, fact, by_src, log, most=14):
     return actions, keep
 
 
+# (LNG replayed: "Longboard TerminalCo, LLC; Notice of Scoping Period Requesting Comments on ..." is a filing on one plant, not policy)
+_ONE_FIRM = re.compile(r"(?:\b(?:LLC|Inc|L\.?P|Corp|Corporation|Company|Co|Partners|Ltd)\b\.?|\bet al\.?);|^Notice of (?:Scoping|Intent|Application|Request|Filing|Availability)\b", re.I)
 _MEASURED = re.compile(r"\b(?:counted|averaged|found that the (?:share|number|cost|price)|came from|carried a|made [\d,.]+ [GMT]Wh|rose|fell|grew|stood at|estimated|assume"
                        r"|(?:said|reported|wrote) (?:that )?[^.]*\b(?:averaged|rose|fell|cost))\b")
 _ACTED = re.compile(r"\b(?:agree|b[ou]+ght|buy|s[eo]ld|sell|clos|sign|filed|sued|announce|beg[au]n|open|issue|approv|vacat|complet|start|raise|cut|launch|took|pric(?:ed|ing) an?|merge|acqui|won\b|lost|reject|grant"

@@ -927,6 +927,18 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertEqual([x["date"] for x in EV.keep_first_rank(got, offered, 1, must=set(), light=SY.is_count)], ["2026-03-01"])
         self.assertEqual([x["date"] for x in EV.keep_first_rank(got, offered, 1, must={"Customs counted 7 million tonnes."}, light=SY.is_count)], ["2026-03-02"])
 
+    def test_a_rule_no_store_line_tells_stays_and_a_notice_on_one_plant_does_not(self):
+        import events as EV
+        src = {f"S{i}": {"id": f"S{i}", "checked": True, "url": f"https://x.gov/{i}", "title": "FERC: order"} for i in range(4)}
+        acts = ["FERC approved the budget of the reliability body", "EPA adopted limits on mercury from coal plants", "Treasury proposed rules on the credit for clean fuel", "The Department of Energy ended its loans for ships"]
+        rows = [{"date": f"2026-0{i + 1}-10", "text": {"text": a + ".", "sources": [f"S{i}"]}, "ev": {"ids": [f"S{i}"], "what": a + ".", "date": f"2026-0{i + 1}-10", "kind": EV.POLICY_KINDS[-1], "law": True, "rank": 1, "actor": a.split()[0]}} for i, a in enumerate(acts)]
+        fr = lambda d, t: {"date": d, "agency": "FERC", "title": t, "why": "", "url": "https://www.federalregister.gov/d/1", "read": ""}      # noqa: E731
+        logs = []
+        got, _ = SY.policy(rows, [fr("2026-09-01", "Five-Year Review of the Oil Pipeline Index"), fr("2026-10-30", "Longboard TerminalCo, LLC; Notice of Scoping Period")], "", src, logs.append)
+        self.assertEqual(len([a for a in got if a.get("checked")]), 4, got)
+        self.assertEqual([a["title"] for a in got if not a.get("checked")], ["Five-Year Review of the Oil Pipeline Index"])
+        self.assertTrue(any("one company's project" in x for x in logs))
+
     def test_a_sum_of_two_series_of_notes(self):
         import run as R
         t = "closed the sale of $1 billion aggregate principal amount of Senior Notes due 2036 and $750 million aggregate principal amount due 2056"
