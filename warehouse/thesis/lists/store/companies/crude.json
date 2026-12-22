@@ -118,18 +118,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Loads crude for export at its terminal on the Houston Ship Channel, at up to 2.9 million barrels a day, and at Beaumont, Texas. The Sea Port Oil Terminal (SPOT), a crude port about 30 nautical miles off Texas, was its project: it received the federal license in April 2024, and at the end of 2025 had made no final investment decision.",
+    "value": "Moves crude oil by pipeline and through its marine terminals, which handled 926 thousand barrels a day in the third quarter of 2026, against 720 thousand a year before. Volumes at the terminal it calls EHT rose by 163 thousand barrels a day.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231.htm"
+     "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000028/epd-20261029xex991q.htm"
     ],
-    "said": "The EHT marine terminal located on the Houston Ship Channel includes export assets capable of loading up to 2.9 MMBPD of crude oil. ... The Beaumont Marine West marine terminal is located on the Neches River near Beaumont, Texas. This terminal includes three deep-water docks and one barge dock that facilitate the exporting and importing of crude oil ... The Sea Port Oil Terminal (“SPOT”) is a proposed deepwater crude oil export facility ... a fixed platform located approximately 30 nautical miles off the Texas coast ... In April 2024, we received the deepwater port license for SPOT from the U.S. Department of Transportation’s Maritime Administration. While we have not made a final investment decision, we continue to hold the license",
-    "publisher": "Enterprise Products Partners (10-K for 2025)",
+    "said": "Total crude oil pipeline volumes were 2.7 MMBPD in the third quarter of 2026 ... Total crude oil marine terminal volumes were 926 MBPD in the third quarter of 2026 compared to 720 MBPD in the third quarter of 2025. ... Crude oil marine terminal volumes at EHT increased 163 MBPD.",
+    "publisher": "Enterprise Products Partners (release)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude_v13",
+     "by": "second reader, crude_v14",
      "day": "2026-12-22"
     },
-    "as_of": "2025-12-31"
+    "as_of": "2026-09-30"
    }
   },
   {

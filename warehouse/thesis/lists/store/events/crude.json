@@ -156,6 +156,43 @@
    }
   },
   {
+   "date": "2026-12-11",
+   "what": "Sending crude from the US Gulf to China in a very large tanker cost USD 15.33 a barrel in the week to 11 December 2026, USD 0.89 less than the week before, by the count of Kpler, a data company. US crude had become too dear for refiners in Asia, so fewer cargoes were being booked.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Kpler",
+   "sources": [
+    {
+     "url": "https://www.kpler.com/blog/vlcc-rates-search-for-a-floor-as-mrs-surge",
+     "title": "VLCC rates search for a floor as MRs surge",
+     "page_age": "",
+     "passages": [
+      "December 11, 2026 ... USG to China VLCC rates fell $0.89/bbl w/w to $15.33/bbl from $16.22/bbl, a 5.5% decline. The move reflects a closed arbitrage: Atlantic crude has become too expensive for Asian refiners, so fewer VLCC cargoes are being fixed from the US Gulf to China."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "December 11, 2026 ... USG to China VLCC rates fell $0.89/bbl w/w to $15.33/bbl from $16.22/bbl, a 5.5% decline. The move reflects a closed arbitrage: Atlantic crude has become too expensive for Asian refiners, so fewer VLCC cargoes are being fixed from the US Gulf to China.",
+   "checked": {
+    "by": "second reader, crude_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "not known"
+   }
+  },
+  {
    "date": "2026-12-08",
    "what": "Port Houston's commission approved a user fee by which industry would pay half of the local cost of Project 11, the widening and deepening of the Houston Ship Channel.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
@@ -843,7 +880,7 @@
   },
   {
    "date": "2026-11-02",
-   "what": "International Seaways completed its purchase of Bruton Limited, which brought it one very large crude carrier at sea and three being built. It issued about 1.6 million of its shares in October for part of Bruton and expected to issue about 1.1 million more and pay some cash. USD 279 million was still to be paid to the builders of the three ships.",
+   "what": "International Seaways completed its purchase of Bruton Limited, which brought it one very large crude carrier at sea and three being built. It gave 0.05190 of its own shares for each Bruton share, and USD 6.3044 in cash a share to holders of 10,000 shares or fewer. That took about 1.6 million of its shares in October, with about 1.1 million more to come. USD 279 million was still to be paid to the builders of the three ships.",
    "kind": "acquisition or merger",
    "rank": 2,
    "parties": "International Seaways, Bruton Limited",
@@ -853,13 +890,13 @@
      "title": "International Seaways' quarterly report for the three months to 30 September 2026",
      "page_age": "",
      "passages": [
-      "The Exchanges closed on October 20 and 21, 2026 with the issuance of approximately 1.6 million shares of INSW Common Stock. ... on November 2, 2026, Merger Sub merged with and into Bruton, with Bruton surviving the merger as an indirect wholly owned subsidiary of INSW ... with the issuance of approximately 1.1 million additional shares of INSW Common Stock and the payment of cash ... one 2026-built, scrubber-fitted, dual-fuel (LNG) VLCC and three VLCC newbuildings ... The remaining commitments on the contracts for the construction of the three VLCC newbuilds total $279 million"
+      "for 0.05190 shares of INSW’s common stock ... with the issuance of approximately 1.6 million shares of INSW Common Stock. ... on November 2, 2026, Merger Sub merged with and into Bruton ... held by a holder of 10,000 or fewer Bruton Common Shares received cash consideration of $6.3044 per share ... with the issuance of approximately 1.1 million additional shares of INSW Common Stock ... one 2026-built, scrubber-fitted, dual-fuel (LNG) VLCC and three VLCC newbuildings ... The remaining commitments on the contracts for the construction of the three VLCC newbuilds total $279 million"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, crude_v2",
+      "by": "second reader, crude_v14",
       "day": "2026-12-22"
      }
     }
@@ -869,9 +906,9 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "The Exchanges closed on October 20 and 21, 2026 with the issuance of approximately 1.6 million shares of INSW Common Stock. ... on November 2, 2026, Merger Sub merged with and into Bruton, with Bruton surviving the merger as an indirect wholly owned subsidiary of INSW ... with the issuance of approximately 1.1 million additional shares of INSW Common Stock and the payment of cash ... one 2026-built, scrubber-fitted, dual-fuel (LNG) VLCC and three VLCC newbuildings ... The remaining commitments on the contracts for the construction of the three VLCC newbuilds total $279 million",
+   "said": "for 0.05190 shares of INSW’s common stock ... with the issuance of approximately 1.6 million shares of INSW Common Stock. ... on November 2, 2026, Merger Sub merged with and into Bruton ... held by a holder of 10,000 or fewer Bruton Common Shares received cash consideration of $6.3044 per share ... with the issuance of approximately 1.1 million additional shares of INSW Common Stock ... one 2026-built, scrubber-fitted, dual-fuel (LNG) VLCC and three VLCC newbuildings ... The remaining commitments on the contracts for the construction of the three VLCC newbuilds total $279 million",
    "checked": {
-    "by": "second reader, crude_v2",
+    "by": "second reader, crude_v14",
     "day": "2026-12-22"
    },
    "state": {
@@ -885,7 +922,7 @@
     "publisher": "International Seaways",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude_v2",
+     "by": "second reader, crude_v14",
      "day": "2026-12-22"
     }
    }
@@ -1284,7 +1321,7 @@
   },
   {
    "date": "2026-09-28",
-   "what": "FTAI Infrastructure's Jefferson unit agreed to buy USD Group's Port Arthur terminal in Texas, built to take about 50,000 barrels a day of crude by rail, with half of a unit in Hardisty, Alberta, for about USD 255 million.",
+   "what": "FTAI Infrastructure's Jefferson unit agreed to buy USD Group's Port Arthur terminal in Texas, built to take about 50,000 barrels a day of crude by rail, with half of a unit in Hardisty, Alberta, for about USD 255 million, the debt it takes over included.",
    "kind": "acquisition or merger",
    "rank": 3,
    "parties": "FTAI Infrastructure, Jefferson Energy Companies, USD Group",
@@ -1294,13 +1331,13 @@
      "title": "Affiliate of Jefferson Energy Companies Agrees to Acquire Crude Oil Logistics Assets from USD Group",
      "page_age": "",
      "passages": [
-      "its subsidiary has entered into a definitive agreement to acquire the Port Arthur Terminal in Port Arthur, Texas, and a 50% interest in the Diluent Recovery Unit (\"DRU\") located in Hardisty, Alberta, from a subsidiary of USD Group LLC (“USDG”). The total acquisition consideration is approximately $255 million in cash ... The Port Arthur Terminal is designed to handle approximately 50,000 barrels per day of crude oil arriving by rail"
+      "to acquire the Port Arthur Terminal in Port Arthur, Texas, and a 50% interest in the Diluent Recovery Unit (\"DRU\") located in Hardisty, Alberta, from a subsidiary of USD Group LLC (“USDG”). The total acquisition consideration is approximately $255 million in cash and will be financed by assuming existing indebtedness of the acquired business and with an acquisition debt facility ... The Port Arthur Terminal is designed to handle approximately 50,000 barrels per day of crude oil arriving by rail"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, crude_v1",
+      "by": "second reader, crude_v14",
       "day": "2026-12-22"
      }
     }
@@ -1310,23 +1347,23 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "its subsidiary has entered into a definitive agreement to acquire the Port Arthur Terminal in Port Arthur, Texas, and a 50% interest in the Diluent Recovery Unit (\"DRU\") located in Hardisty, Alberta, from a subsidiary of USD Group LLC (“USDG”). The total acquisition consideration is approximately $255 million in cash ... The Port Arthur Terminal is designed to handle approximately 50,000 barrels per day of crude oil arriving by rail",
+   "said": "to acquire the Port Arthur Terminal in Port Arthur, Texas, and a 50% interest in the Diluent Recovery Unit (\"DRU\") located in Hardisty, Alberta, from a subsidiary of USD Group LLC (“USDG”). The total acquisition consideration is approximately $255 million in cash and will be financed by assuming existing indebtedness of the acquired business and with an acquisition debt facility ... The Port Arthur Terminal is designed to handle approximately 50,000 barrels per day of crude oil arriving by rail",
    "checked": {
-    "by": "second reader, crude_v1",
+    "by": "second reader, crude_v14",
     "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
     "date": "2026-11-16",
-    "what": "The purchase closed on 16 November 2026.",
+    "what": "The purchase closed on 16 November 2026. The cash paid was based on an enterprise value of USD 255 million, less what was owed under a loan that stayed with the business.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1899883/000114036126044328/ef20085704_8k.htm"
     ],
-    "said": "On November 16, 2026 (the “Closing Date”), Drub LLC (“Buyer”), a Delaware limited liability company and an indirect subsidiary of FTAI Infrastructure Inc. (the “Company”), closed the previously announced acquisition",
+    "said": "On November 16, 2026 (the “Closing Date”) ... The aggregate cash consideration paid by Buyer in exchange for the Interests at the closing was based on an enterprise value of $255 million, subject to certain customary adjustments ... the purchase price was reduced by the outstanding amount owed under the Assumed Credit Agreement as of the closing",
     "publisher": "FTAI Infrastructure (8-K)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude_v1",
+     "by": "second reader, crude_v14",
      "day": "2026-12-22"
     }
    }
@@ -2425,6 +2462,55 @@
    }
   },
   {
+   "date": "2026-04",
+   "what": "US crude exports rose from 4,043 thousand barrels a day in March 2026 to 5,593 thousand in April, about one and a half million more in a month.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "US Energy Information Administration; Port of Corpus Christi",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCREXUS2&f=M",
+     "title": "EIA US Exports of Crude Oil, monthly",
+     "page_age": "",
+     "passages": [
+      "2026 3,922 4,345 4,043 5,593 5,728 4,735 3,556 3,992 4,098 ... Release Date: 11/30/2026"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "2026 3,922 4,345 4,043 5,593 5,728 4,735 3,556 3,992 4,098 ... Release Date: 11/30/2026",
+   "checked": {
+    "by": "second reader, crude_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-04",
+    "what": "The port of Corpus Christi, which ships a large part of them, added little of the rise: its exports went from 2,462,665 barrels a day in March to 2,518,931 in April, about fifty-six thousand more.",
+    "pages": [
+     "https://portofcc.com/transparency/by-the-numbers/outbound-crude-oil-domestic-and-export-markets/"
+    ],
+    "said": "Outbound Crude Oil - Domestic and Export Markets 2026 BPD ... Exports 2,125,295 2,167,672 2,462,665 2,518,931 2,402,899",
+    "publisher": "Port of Corpus Christi",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-03-17",
    "what": "The Department of Homeland Security waived the Jones Act, the law on ships that carry cargo between US ports, for a time.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
@@ -2881,6 +2967,104 @@
    }
   },
   {
+   "date": "2025-12-31",
+   "what": "Enterprise Products still held the federal license for the Sea Port Oil Terminal, its planned crude export port off Texas, at the end of 2025. It had taken no final investment decision and was watching what customers wanted.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Enterprise Products Partners; SPOT Terminal Services LLC",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231.htm",
+     "title": "Enterprise Products annual report for 2025",
+     "page_age": "",
+     "passages": [
+      "The Sea Port Oil Terminal (“SPOT”) is a proposed deepwater crude oil export facility ... While we have not made a final investment decision, we continue to hold the license and monitor customer demand for this project."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The Sea Port Oil Terminal (“SPOT”) is a proposed deepwater crude oil export facility ... While we have not made a final investment decision, we continue to hold the license and monitor customer demand for this project.",
+   "checked": {
+    "by": "second reader, crude_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-11",
+    "what": "SPOT Terminal Services, which held the license, gave it up with effect from 11 December 2026. Nothing had been built.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-12-17/html/2026-25682.htm"
+    ],
+    "said": "the surrender of the license to own, construct, and operate a deepwater port issued to SPOT Terminal Services LLC (SPOT) on April 8, 2024 ... The surrender of the license and cancellation of all actions related to the license are effective December 11, 2026. ... Construction and operation of the deepwater port never commenced.",
+    "publisher": "Maritime Administration (Federal Register)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2025-12-31",
+   "what": "Shell held 46 percent of LOOP LLC at the end of 2025, to the nearest whole number.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Shell; LOOP LLC; MPLX; Marathon Petroleum",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/a2025exhibits-81.htm",
+     "title": "Shell annual report for 2025, Exhibit 8.1",
+     "page_age": "",
+     "passages": [
+      "Significant subsidiaries and other related undertakings at December 31, 2025, are set out below. ... Shell’s percentage of share capital is shown to the nearest whole number. ... LOOP LLC THE CORPORATION TRUST COMPANY, CORPORATION TRUST CENTRE, 1209 ORANGE STREET, WILMINGTON, 19801 46"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Significant subsidiaries and other related undertakings at December 31, 2025, are set out below. ... Shell’s percentage of share capital is shown to the nearest whole number. ... LOOP LLC THE CORPORATION TRUST COMPANY, CORPORATION TRUST CENTRE, 1209 ORANGE STREET, WILMINGTON, 19801 46",
+   "checked": {
+    "by": "second reader, crude_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2025-12-31",
+    "what": "On the same day MPLX held 41 percent and Marathon Petroleum 10 percent. That leaves about three percent.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000009/mpc-20251231.htm"
+    ],
+    "said": "As of December 31, 2025, we had partial ownership interests in the following pipeline companies. ... LOOP(a) 48” 48 10 % No ... (a) Represents interest retained by MPC and excludes MPLX’s 41 percent ownership interest in LOOP.",
+    "publisher": "Marathon Petroleum",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2025-04-17",
    "what": "The US Trade Representative set port fees on Chinese ships, at USD 0 for the first 180 days, and left out of the fee on Chinese-built ships any that arrive empty. Ships owned or run by Chinese companies pay under a separate fee.",
    "kind": "law, tax guidance or tariff",
@@ -2933,5 +3117,7 @@
  "leads": [],
  "left_out": [],
  "passes": [],
- "gaps": []
+ "gaps": [
+  "2026-12-11 Sending crude from the US Gulf to China in: told once, and no later held line says where it stands"
+ ]
 }

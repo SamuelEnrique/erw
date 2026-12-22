@@ -855,15 +855,15 @@
     }
    ],
    "role": {
-    "value": "Holds 50% each of Trains 4 and 5 of Rio Grande LNG in Texas through vehicles it manages. Another, in which ADNOC took 22.79% in September 2025, has at least 46.12% of the economic interest in Trains 1 to 3.",
+    "value": "Partnerships it manages took 50% of the holding companies of Trains 4 and 5 of Rio Grande LNG in Texas. Another partnership, GIP V Velocity, is an indirect owner of at least 46.12% of the economic interest in the holding company above Rio Grande LNG, LLC. An affiliate of ADNOC took 22.79% of that partnership in September 2025.",
     "pages": [
      "https://www.energy.gov/sites/default/files/2026-01/Rio%20Grande%20LNG%202026%20CIC%20Response%20Letter%20-%20FINAL.pdf"
     ],
-    "said": "GIP V Velocity Aggregator T4, L.P. (GIP V Velocity T4), a limited partnership managed by a controlled affiliate of Global Infrastructure Management, LLC, and Global LNG North America Corp., a subsidiary of TotalEnergies SE, acquired 50% and 10% membership interests, respectively ... an affiliate of the Abu Dhabi National Oil Company (ADNOC), acquired a 22.79% interest in GIP V Velocity Acquisition Partners, L.P. (GIP V Velocity).20 GIP V Velocity is “an indirect upstream owner of a minimum of 46.12% economic interest in Rio Grande LNG Intermediate Holdings, LLC” ... GIP V Velocity Aggregator T5, L.P. (GIP V Velocity T5), a limited partnership managed by a controlled affiliate of Global Infrastructure Management, LLC, acquired a 50% membership interest in Rio Grande LNG Train 5 Intermediate Holdings, LLC",
+    "said": "GIP V Velocity Aggregator T4, L.P. (GIP V Velocity T4), a limited partnership managed by a controlled affiliate of Global Infrastructure Management, LLC, and Global LNG North America Corp., a subsidiary of TotalEnergies SE, acquired 50% and 10% membership interests, respectively ... an affiliate of the Abu Dhabi National Oil Company (ADNOC), acquired a 22.79% interest in GIP V Velocity Acquisition Partners, L.P. ... “an indirect upstream owner of a minimum of 46.12% economic interest in Rio Grande LNG Intermediate Holdings, LLC” ... GIP V Velocity Aggregator T5, L.P. (GIP V Velocity T5), a limited partnership managed by a controlled affiliate of Global Infrastructure Management, LLC, acquired a 50% membership interest",
     "publisher": "US Department of Energy",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v5",
+     "by": "second reader, lng_v15",
      "day": "2026-12-22"
     },
     "as_of": "2026-01-26"
@@ -1420,10 +1420,25 @@
     },
     "as": "owner"
    },
-   "round": null,
-   "gaps": [
-    "round: the second reader marked what was found wrong: The page supports the round itself (13 July 2026, USD 500 million, HPS funds as lead investors, usual and customary conditions, for Texas LNG), but it says nothing of a South Korean investment of more than USD 50 billion in Alaska LNG or of its structure; those words stand on another page, Glenfarne's release of 30 September 2026 at alaska-lng.com, which the cell does not cite."
-   ],
+   "round": {
+    "value": "investment for the development and early construction of its Texas LNG project, announced subject to the usual conditions, USD 500 million",
+    "pages": [
+     "https://www.texaslng.com/companynews/news-and-announcements.html"
+    ],
+    "said": "Glenfarne Group, LLC (“Glenfarne”) today announced a $500 million investment with lead investors being investment funds and accounts managed by global investment firm, HPS Investment Partners, a part of BlackRock. The investment, which is subject to usual and customary conditions, will support the continued development and early construction works of Texas LNG",
+    "publisher": "Texas LNG Brownsville LLC (Glenfarne releases)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v15",
+     "day": "2026-12-22"
+    },
+    "date": "2026-07-13",
+    "kind": "investment for the development and early construction of its Texas LNG project, announced subject to the usual conditions",
+    "amount": "USD 500 million",
+    "investors": "Funds and accounts managed by HPS Investment Partners, part of BlackRock, as lead investors",
+    "class": "investment"
+   },
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "Develops LNG export projects in Alaska, Louisiana and Texas, 34 million tonnes a year in all, and owns 75% of Alaska LNG.",
@@ -2761,8 +2776,8 @@
    },
    "round": null,
    "gaps": [
-    "status: a listed company: Samsung Electronics' report for the third quarter of 2026 counts it among its listed holdings. A page that can be read with its ticker was not found: the investor files on samsungshi.com cannot be read, its share page is empty, and global.krx.co.kr answers 403",
-    "round: a listed company, so no round applies; see status"
+    "status: its investor pages give no text (samsungshi.com/En/ir_stock.aspx), its news pages do not say it is listed, kind.krx.co.kr gives no text, global.krx.co.kr answers 403 and the regulator's company page (englishdart.fss.or.kr) returns an error. Samsung Electronics' interim report counts it among listed equity securities but gives no exchange or ticker",
+    "round: follows from the status, which is not filled"
    ],
    "leads": [],
    "role": {
@@ -3195,10 +3210,9 @@
  ],
  "gaps": [
   "Delfin Midstream Inc.: status: no page read says that it is privately held or unlisted: Delfin's release of 3 June 2026, its site, its letter of March 2024 and its filings of July and October 2026 with the Department of Energy",
-  "Glenfarne: round: the second reader marked what was found wrong: The page supports the round itself (13 July 2026, USD 500 million, HPS funds as lead investors, usual and customary conditions, for Texas LNG), but it says nothing of a South Korean investment of more than USD 50 billion in Alaska LNG or of its structure; those words stand on another page, Glenfarne's release of 30 September 2026 at alaska-lng.com, which the cell does not cite.",
   "Kimmeridge: round: kimmeridge.com, its releases and its SEC filings name no round of the firm itself, only of its funds and companies",
-  "Samsung Heavy Industries: status: a listed company: Samsung Electronics' report for the third quarter of 2026 counts it among its listed holdings. A page that can be read with its ticker was not found: the investor files on samsungshi.com cannot be read, its share page is empty, and global.krx.co.kr answers 403",
-  "Samsung Heavy Industries: round: a listed company, so no round applies; see status",
+  "Samsung Heavy Industries: status: its investor pages give no text (samsungshi.com/En/ir_stock.aspx), its news pages do not say it is listed, kind.krx.co.kr gives no text, global.krx.co.kr answers 403 and the regulator's company page (englishdart.fss.or.kr) returns an error. Samsung Electronics' interim report counts it among listed equity securities but gives no exchange or ticker",
+  "Samsung Heavy Industries: round: follows from the status, which is not filled",
   "plant Rio Grande LNG terminal: who owns it was not found on a primary page"
  ]
 }

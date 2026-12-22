@@ -809,6 +809,42 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         s["points"][-1][1] = 285.0
         self.assertEqual(R.last_quarter("Homes added less", "x", s, lambda *_: None, "t"), ("Homes added less", "x"))
 
+    def test_what_the_writer_of_renewable_gas_try_6_lost(self):
+        import run as R
+        self.assertEqual(R.in_digits("came to about eighty-eight percent of the year's requirement"), "88 percent")
+        self.assertEqual(R.in_digits("nothing spelled, and one thing"), "")
+        s = {"points": [["2022-05-16", 3.1], ["2026-11-30", 2.5]], "cut": True}
+        t = "The highest of the weeks drawn was in 2022."
+        self.assertEqual(R.window_edge(t, s, lambda *_: None, "t"), t)
+        self.assertIn("The series begins in 2022.", R.window_edge(t, dict(s, cut=False), lambda *_: None, "t"))
+        c = {"kind": "Credit facility for its Owensboro project. The round before it was USD 110 million of bonds", "amount": "USD 36 million", "date": "2025-07", "investors": "Comerica Bank"}
+        self.assertEqual(SR.round_words(c), "Credit facility for its Owensboro project, USD 36 million, July 2025, from Comerica Bank. The round before it was USD 110 million of bonds.")
+        c = {"kind": "Purchase of a 30% interest", "amount": "USD 400.0 million committed: USD 233.8 million was paid at closing, and the other USD 166.2 million goes in over time", "date": "2026-05-12", "investors": "HASI"}
+        self.assertEqual(SR.round_words(c), "Purchase of a 30% interest, USD 400.0 million committed, May 2026, from HASI. USD 233.8 million was paid at closing, and the other USD 166.2 million goes in over time.")
+
+    def test_the_last_read_changes_only_what_it_proves(self):
+        import run as R
+        lr = R.lr
+        src = [{"id": "S1", "title": "DOE", "cited": ["eleven facilities, two of them in Mexico, are exporting; nine are US plants"], "url": "https://energy.gov/x"},
+               {"id": "S2", "title": "EIA", "cited": ["Golden Pass is the 9th terminal; 12 more are planned"], "url": "https://eia.gov/x"}]
+        rep = lambda: {"niche": "LNG", "trends": [], "timing": {"text": {"text": "Eleven US terminals were exporting. Six more are being built.", "sources": ["S1"]}, "changed": []},      # noqa: E731
+                       "capital": {"fact": {"text": "The largest is X.", "sources": ["S2"]}, "rounds": []}, "incumbents": {"players": []}, "risks": [], "open_questions": [], "policy": {}}
+        class Run:
+            sources = {s["url"]: s for s in src}
+            erw = []
+            def texts_of(self, ids):
+                return [t for s in src if s["id"] in ids for t in s["cited"]]
+        f = {"line": "L1", "words": "Eleven US terminals were exporting", "kind": lr.KINDS[0], "where": "S1", "other": "nine are US plants", "replacement": "Nine US terminals were exporting.", "sources": ["S1"]}
+        go = lambda **k: lr.mend(rep(), {"faults": [dict(f, **k)]}, Run(), R.only_confirmed, R.sentences, lambda *_: None)      # noqa: E731
+        got, n = go()
+        self.assertEqual((got["timing"]["text"]["text"], n), ("Nine US terminals were exporting. Six more are being built.", 1))
+        self.assertEqual(go(other="ten are US plants")[1], 0)                      # a proof that stands nowhere
+        self.assertEqual(go(words="Twelve terminals")[1], 0)                       # words the report does not hold
+        self.assertEqual(go(words="The largest is X.")[1], 0)                      # a line the store and the table own
+        got, n = go(replacement="About 77 US terminals were exporting.")           # a number no page holds: the sentence goes, not the number stands
+        self.assertEqual((got["timing"]["text"]["text"], n), ("Six more are being built.", 1))
+        self.assertIn("L1 [timing, stage] Eleven US terminals", lr.message(rep(), src, [{"date": "2026-01", "what": "x", "ids": ["S1"]}]))
+
     def test_a_sum_of_two_series_of_notes(self):
         import run as R
         t = "closed the sale of $1 billion aggregate principal amount of Senior Notes due 2036 and $750 million aggregate principal amount due 2056"

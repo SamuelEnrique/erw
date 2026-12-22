@@ -1,0 +1,62 @@
+{
+ "by": "second reader, crude v14",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "wrong",
+   "why": "The page says the open season, the time in which shippers may sign up, runs for 30 days from 21 August 2026; it does not say crude is committed to the line for 30 days, as the claim reads, and it gives no length for the commitments. It also says nothing of exports."
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "wrong",
+   "why": "The figures of 26% and 64% are for early December, so they do not follow the event of 11 December, and they are not the page's latest: it opens with Middle East to China at $22.31 a barrel on Monday 14 December, down $6.50 in a week and the lowest since 9 September."
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

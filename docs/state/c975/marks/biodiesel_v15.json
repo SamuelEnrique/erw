@@ -1,0 +1,98 @@
+{
+ "by": "second reader, biodiesel v15",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": "True as of 1 September 2026; the company's 10-Q of 6 November 2026 says the last $34.0 million of the federal loan has since been received."
+  },
+  "e7": {
+   "mark": "right",
+   "why": "The page does not use the word idle; it speaks of a planned restart period of about nine to twelve months."
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "wrong",
+   "why": "The commitment letter was not given to XCF Global: the page says the letters are issued to EEME Energy SPV I LLC, XCF's largest stockholder, as intermediary, and that 'The Company is not a party to the Commitment Letters'; XCF only accepted them in a letter to EEME. The dollar figures are as the page has them, but the $110,000,000 also holds a $5,000,000 advance the claim leaves out."
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

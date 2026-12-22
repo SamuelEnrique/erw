@@ -3,7 +3,7 @@
 # Exit 3: a call waits, its prompt and the file its answer goes in are printed. Exit 0: the report stands and is copied to
 # docs/state/c975/reports/KEY_tTRY.md. The prompts, answers and state are in runs/c975/dry/KEY_tTRY (outside git).
 cd C:/Users/Shared/Documents/erw-c975 || exit 9
-export THESIS_TABLE_OVER=C:/Users/Shared/Documents/erw-c975/runs/c975/over OPENBLAS_NUM_THREADS=1 PYTHONIOENCODING=utf-8
+export THESIS_LAST_READ=0 THESIS_TABLE_OVER=C:/Users/Shared/Documents/erw-c975/runs/c975/over OPENBLAS_NUM_THREADS=1 PYTHONIOENCODING=utf-8      # the last read is asked of a fresh agent, by last.sh
 [ -f C:/Users/Shared/Documents/erw/.env ] && export EIA_API_KEY=$(grep '^EIA_API_KEY=' C:/Users/Shared/Documents/erw/.env | cut -d= -f2- | tr -d '\r"')
 case "$1" in
   curt) N="Curtailed wind and solar power and where the surplus goes" ;;

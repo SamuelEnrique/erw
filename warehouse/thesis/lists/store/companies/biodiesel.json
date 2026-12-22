@@ -1301,17 +1301,17 @@
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1843724/000162828026074002/lnza-20260930.htm"
     ],
-    "said": "LanzaJet issued $10.0 million aggregate principal amount of senior secured notes (the “FSI Senior Secured Notes”) to FSI on the Tranche 1 Closing Date and may issue up to $25.0 million aggregate principal amount of FSI Senior Secured Notes in total. FSI has committed, subject to certain conditions ... to purchase an additional $10.0 million aggregate principal amount of FSI Senior Secured Notes at a subsequent closing to occur on or before December 1, 2026",
+    "said": "FSI, an entity affiliated with a large existing stockholder of the Company, as purchaser and collateral agent ... LanzaJet issued $10.0 million aggregate principal amount of senior secured notes (the “FSI Senior Secured Notes”) to FSI on the Tranche 1 Closing Date and may issue up to $25.0 million aggregate principal amount of FSI Senior Secured Notes in total. ... to purchase an additional $10.0 million aggregate principal amount of FSI Senior Secured Notes at a subsequent closing to occur on or before December 1, 2026",
     "publisher": "LanzaTech",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel_v13",
+     "by": "second reader, biodiesel_v15",
      "day": "2026-12-22"
     },
     "date": "2026-10-14",
     "kind": "Senior secured notes, first of two closings",
     "amount": "USD 10.0 million issued and a further USD 10.0 million committed on conditions, of up to USD 25.0 million",
-    "investors": "Future Solution Investments",
+    "investors": "Future Solution Investments, a company tied to a large existing stockholder of LanzaTech",
     "class": "debt"
    },
    "gaps": [],

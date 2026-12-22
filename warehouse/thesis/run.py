@@ -83,6 +83,7 @@ sr = _load("erw_thesis_series", os.path.join(HERE, "series.py"))     # session 1
 ev = _load("erw_thesis_events", os.path.join(HERE, "events.py"))     # chain 845: the year's events, found before the writer
 ft = _load("erw_thesis_fit", os.path.join(HERE, "fit.py"))          # chain 905: the niche's own series, checked before the writer
 el = _load("erw_thesis_empty_lines", os.path.join(HERE, "empty_lines.py"))   # chain 950: the lines that say nothing, taken out in code
+lr = _load("erw_thesis_last_read", os.path.join(HERE, "last_read.py"))   # chain 975: the finished report beside its own pages
 mn = _load("erw_thesis_money", os.path.join(HERE, "money.py"))      # chain 950: the rule for the money section (mend 5 of the diagnosis of 17 December)
 import iso_prices as ip  # noqa: E402
 st_ = _load("erw_thesis_store_run", os.path.join(HERE, "store_run.py"))      # chain 975: the niche's checked store in a run
@@ -2820,6 +2821,16 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
                               f"{x['event_id']} | {x['agency']} {x['action_type']} {x['event_date']} | {cut_words(x['title'], 200)}" for x in pol.to_dict("records")),
                           SCHEMA_POLICY, max_tokens=2000)      # session 14500: on the run's model (the small one picked reactor permits for a datacenter niche)
     report = market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts, w, chosen, pol, log)
+    last = {}
+    if getattr(r, "store_rows", None) and os.environ.get("THESIS_LAST_READ", "1") != "0":
+        # chain 975: the finished report beside its own pages and the checked facts, read once more (last_read.py says why)
+        try:
+            r.guard("last read")
+            last = ask_json(r, "last read: the report against its pages", lr.SYSTEM + " " + NEUTRAL, lr.message(report, list(r.sources.values()) + list(r.erw), getattr(r, "year_events", None)), lr.SCHEMA, max_tokens=6000)
+        except (RuntimeError, ValueError) as exc:      # the report stands without it
+            log(f"  last read: not made ({exc})")
+    if last:
+        report = read_last(report, last, r, log)
     key = secrets.token_urlsafe(32)
     request = pitchbook_request(run_id, niche, geography, [], [{"search_phrases": [t["title"]]} for t in m1["trends"]], key)
     state = {"run_id": run_id, "niche": niche, "stage": stage, "geography": geography, "model": r.model, "small_model": SMALL, "cost": r.cost, "calls": r.calls,
@@ -2829,6 +2840,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
              "fit": {k: fit.get(k) for k in ("key", "name", "how", "question", "ok")} | {"drawable": [f["id"] for f in fit["drawable"]], "fits": [f["id"] for f in fit["fits"]]}}
     state["store_key"] = r.store_key
     state["store_rows"] = r.store_rows      # chain 975: the checked companies, by this run's own source ids
+    state["last_read"] = last
     if events_from:      # chain 845: the events offered, by this run's own source ids, for a later assembly with no model
         state["year_events"], state["events_from"] = r.year_events, str(events_from)      # not "offered": the series pick reuses that name
     if research_from:
@@ -3010,6 +3022,20 @@ def summed(sentence, bad, pool, held):
     return out
 
 
+_TENS = {w: 10 * i for i, w in enumerate(["twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety"], 2)}
+_ONES = {w: i for i, w in enumerate("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split())}
+
+
+def in_digits(text):
+    """The numbers a text spells out, ten and over, in digits with the word after each ("eighty-eight percent" as "88 percent"); "" when it
+    spells none. For the number check alone: no report prints it."""
+    out = []
+    for m in re.finditer(rf"\b(?:({'|'.join(_TENS)})(?:[- ]({'|'.join(list(_ONES)[1:10])}))?|({'|'.join(list(_ONES)[10:])}))\b(?!\s+hundred)(?: (percent|million|billion|thousand|[a-z]+))?", text or "", re.I):
+        n = _TENS[m.group(1).lower()] + (_ONES[m.group(2).lower()] if m.group(2) else 0) if m.group(1) else _ONES[m.group(3).lower()]
+        out.append(f"{n} {m.group(4) or ''}".strip())
+    return "; ".join(out)
+
+
 def only_confirmed(r, t, ids, log, where):
     """(the text without the sentences that hold a number no cited source holds, how many were cut). `ids` is the row's
     own list of sources: a source added because it holds a sentence's figures is appended to it."""
@@ -3033,6 +3059,7 @@ def only_confirmed(r, t, ids, log, where):
     if not t or not re.search(r"\d", t):
         return t, 0
     pool = [re.sub(r"\b(USD|US\$|EUR|GBP|CAD|AUD)(?=\d)", r"\1 ", t) for t in r.texts_of(ids)]      # chain 975: "USD138 million" on JBIC's page was not read as 138
+    pool += [d for d in (in_digits(t) for t in pool) if d]      # (renewable gas try 6: "88 percent" cut, "eighty-eight percent" in the checked fact)
     kept, cut = [], 0
     # a sentence is read clause by clause (a semicolon ends a clause): a later clause that fails is cut alone; when the
     # first clause fails, the sentence's own statement is gone and the whole sentence is cut
@@ -4057,6 +4084,8 @@ def window_edge(text, s, log, where):
     if not first.isdigit() or re.search(rf"\b(?:begins?|starts?|since|from) (?:in )?(?:(?:\d{{1,2}} )?(?:{'|'.join(MONTHS)}) )?{first}\b", text):
         return text
     if re.search(rf"\bfrom (?:\d{{1,2}} )?(?:[A-Z][a-z]+ )?{first} (?:to|on)\b", text):      # (renewable gas try 5: "from 25 April 2022 to ... . The series begins in 2022.", of a series held from 2013)      # (crude try 4: "of the weeks from May 2022 on. The series begins in 2022.")      # chain 930 (C110): a span stated says where it begins
+        return text
+    if s.get("cut"):      # (renewable gas try 6: "The series begins in 2022.", of a price held since 2013 and drawn for its last 240 weeks)
         return text
     out, added = [], False
     for sent in sentences(text):
@@ -7699,6 +7728,21 @@ def one(conn, run_id, niche, stage, geography, args, log):
     return usd
 
 
+def read_last(report, answer, r, log):
+    """The report with the mends of the last read (last_read.mend), and its references read off it again."""
+    report, done = lr.mend(report, answer, r, only_confirmed, sentences, log, events=getattr(r, "year_events", None))
+    if done:
+        cited, by_id = cited_ids(report), {s["id"]: s for s in r.sources.values()}
+        report["sources"] = [s for s in report["sources"] if s["id"] in cited]
+        have = {s["id"] for s in report["sources"]}
+        for i in sorted(cited - have, key=lambda i: int(i[1:])):
+            if i in by_id:
+                s = by_id[i]
+                report["sources"].append({"id": i, "kind": "web", "title": held_figure_out_of_title(page_title(clean(s["title"])[:200], s["url"]), s["url"], log), "url": s["url"], "retrieved": s.get("retrieved", "")})
+        report["sources"].sort(key=lambda s: (s["id"][0], int(s["id"][1:])))
+    return report
+
+
 def assemble_again(path, log, repull=False):
     """Session 14500: a saved run's report assembled again by this checkout's checks, with no call to a model and no
     search. The research, the structured rows and the writing are the saved run's own, word for word; each drawn series
@@ -7761,6 +7805,8 @@ def assemble_again(path, log, repull=False):
     pol = tb.policy_candidates(tb.policy_words(head_of(st["niche"]), {"merchant", "operators", "software", "mapping", "sensing"}) or [st["niche"]])
     report = market_report(st["niche"], st.get("stage", ""), st.get("geography", ""), r, st["m1"], st["m2"], series, series_ids,
                            {x["n"]: x["fact"] for x in st["write"].get("trends") or []}, st["write"], st["policy"], pol if len(pol) else None, log)
+    if st.get("last_read"):
+        report = read_last(report, st["last_read"], r, log)
     report["assembled_from"] = st["run_id"]
     if st.get("research_from"):
         report["research_from"] = st["research_from"]

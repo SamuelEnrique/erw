@@ -270,7 +270,9 @@ def take_out(report, url_of=None, log=None):
                 # chain 975 (queue try 4: ERCOT's list of the loads that qualify, 180,072 MW, left out for another line of the same day
                 # and page that gives none of its figures): a line whose own words the other does not hold stays
                 figs = lambda x: set(re.findall(r"\d[\d,.]*\d|\d", re.sub(r"\b20\d\d\b", " ", x)))      # noqa: E731
-                if covered(a.get("title", ""), said) < 0.6 and len(figs(a.get("title", "")) - figs(said)) >= 2:
+                # (renewable gas try 6: EPA's finding that use in vehicles holds the supply back, left out for another line on the same rule)
+                share_ = covered(a.get("title", ""), said)
+                if share_ < 0.4 or share_ < 0.6 and len(figs(a.get("title", "")) - figs(said)) >= 2:
                     kept_actions.append(a)
                     seen.append(a)
                     continue

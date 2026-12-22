@@ -107,7 +107,20 @@ def round_words(cell):
         amount, when = f"{amount} {month[1]}", ""
     elif month and " ".join(month) in f"{kind} {amount}":
         when = ""
-    return ", ".join(x for x in (kind, amount, when, who) if x)
+    # (renewable gas try 6: BerQ's round, "... which it announced as sold on 5 September 2025. The round before it was USD 110 million of
+    # ..., for four dairy manure projects, USD 36 million, July 2025, from Comerica Bank"; Neogenyx's sum with its parts before its month):
+    # the round in its short form first, what more the cell says of it after
+    first = sentences_of(kind)
+    head, more = (first[0].rstrip("."), first[1:]) if len(first) > 1 else (kind, [])
+    if len(amount.split()) > 12 and re.search(r"[:;]", amount):
+        amount, tail = re.split(r"[:;]\s*", amount, maxsplit=1)
+        more = [tail[:1].upper() + tail[1:].rstrip(".") + "."] + more
+    line = ", ".join(x for x in (head, amount, when, who) if x)
+    return line + (". " + " ".join(x.rstrip(".") + "." for x in more) if more else "")
+
+
+def sentences_of(text):
+    return [x for x in re.split(r"(?<=[a-z0-9)]\.) (?=[A-Z])", text or "") if x]
 
 
 def rounds_of_table(players, rounds, corp_keys, log, texts_of=None):

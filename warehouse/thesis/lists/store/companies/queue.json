@@ -156,10 +156,26 @@
     },
     "as": "owner"
    },
-   "round": null,
+   "round": {
+    "value": "federal grant award, to be matched in equal share by the company, as announced; its later pages give a somewhat lower sum, USD 49.5 million",
+    "pages": [
+     "https://www.gridunity.com/resources/gridunitys-digital-project-awarded-49-5-million-in-federal-funding-to-accelerate-grid-interconnection"
+    ],
+    "said": "October 18, 2024 ... project has been selected for the second round of funding through the U.S. Department of Energy's Grid Resilience and Innovation Partnerships (GRIP) Program. ... The DIGITAL project has been awarded $49.5 million in federal funding, with an equal recipient cost share commitment, for a total project investment of $99 million.",
+    "publisher": "GridUnity",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue_v16",
+     "day": "2026-12-22"
+    },
+    "date": "2024-10-18",
+    "kind": "federal grant award, to be matched in equal share by the company, as announced; its later pages give a somewhat lower sum",
+    "amount": "USD 49.5 million",
+    "investors": "U.S. Department of Energy",
+    "class": "grant or award"
+   },
    "gaps": [
-    "status: not looked at again in this fill: the store's cell stands",
-    "round: the second reader marked what was found wrong: The date is not the grant's: October 13, 2026 is the day of the award press release, which says only that GridUnity is investing an additional $100 million \"supported by a $45 million matching grant from the U.S. Department of Energy\" and gives no date for the grant; GridUnity's own release of October 18, 2024 gives it as the DIGITAL project's award (then $49.5 million, with an equal cost share), and the federal grant record DEGD0001020 (highergov.com) says it was awarded on 1/1/25, with a federal obligation now of $45,231,415."
+    "status: not looked at again in this fill: the store's cell stands"
    ],
    "leads": [
     {
@@ -1400,7 +1416,6 @@
  "plants": [],
  "gaps": [
   "GridUnity: status: not looked at again in this fill: the store's cell stands",
-  "GridUnity: round: the second reader marked what was found wrong: The date is not the grant's: October 13, 2026 is the day of the award press release, which says only that GridUnity is investing an additional $100 million \"supported by a $45 million matching grant from the U.S. Department of Energy\" and gives no date for the grant; GridUnity's own release of October 18, 2024 gives it as the DIGITAL project's award (then $49.5 million, with an equal cost share), and the federal grant record DEGD0001020 (highergov.com) says it was awarded on 1/1/25, with a federal obligation now of $45,231,415.",
   "PowerWorld Corporation: status: powerworld.com (company, history, news, partners, contact), the University of Illinois's Research Park and engineering pages and Professor Overbye's page at Texas A&M name its founders and do not say how it is held; no filer of that name at the SEC",
   "PowerWorld Corporation: round: the same pages name no round",
   "Cleanview: round: the store holds this cell; not one to mend",
