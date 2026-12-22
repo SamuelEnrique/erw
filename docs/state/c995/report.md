@@ -1,6 +1,6 @@
 # Chain 995, sessions 36000 to 36066: report
 
-Lab-desktop, a fourth window, 22 December 2026, 10:53 to 17:35 UTC. Branch `wip/c995-judgment`, worktree `erw-c995`.
+Lab-desktop, a fourth window, 22 December 2026, 10:53 to 17:32 UTC. Branch `wip/c995-judgment`, worktree `erw-c995`.
 Nothing landed. No file under `site/` or `warehouse/` was changed. No npm install, no build, no whole test suite.
 Model spend USD 0: every reader and writer was an agent of this session. Every push went through
 `docs/state/c995/push.sh` (held_public over `docs/`: 30 finds, 0 new, each time).
@@ -58,7 +58,7 @@ change the site):
   says show and none marks a blocking fault. Leaving out the LNG report's last two versions, five 8s in twenty-two.
 - The whole course for one report (writer, two editors, six readers): about 2.0 million tokens, about three hours.
 - Tokens, as the session counts an agent's: an agent writer 353,133 (EV), 157,896 (LNG), 345,684 (pellets) and
-  208,420 (geothermal); 208,420 (geothermal), and under the second brief 229,110 (home solar) and 246,742 (renewable diesel); an
+  208,420 (geothermal), and under the second brief 229,110 (home solar) and 246,742 (renewable diesel); an
   editor's pass 140,979 to 368,187; a reader of one report 172,488 to 273,174; a blind reader of a
   pair 208,819 to 238,924; the pipeline's writing calls, counted from chain 975's prompt files at four characters a
   token, about 73,000 to 154,000 in and 6,000 to 14,000 out a report.
