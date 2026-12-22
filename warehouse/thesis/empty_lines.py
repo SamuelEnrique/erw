@@ -167,9 +167,14 @@ def linked(action, own, firms):
     return any(re.search(rf"\b{re.escape(f)}\b", low) for f in firms)
 
 
+_CARRIERS = {"make", "makes", "made", "available", "across", "country", "nation", "nationwide", "usd", "united", "states", "announces", "announced", "says", "said"}
+
+
 def why_is_title(action):
-    """A why line whose every content word its title already holds."""
-    why, title = set(words(action.get("why", ""))), set(words(action.get("title", "")))
+    """A why line whose every content word its title already holds. Chain 975 (both readers of geothermal try 6: "The Department of
+    Energy makes USD 99 million available to 21 geothermal projects across the country" under a title of the same award): the words
+    that only carry such a sentence are not counted."""
+    why, title = set(words(action.get("why", ""))) - _CARRIERS, set(words(action.get("title", "")))
     return len(why) >= 3 and len(why & title) / len(why) >= 0.8
 
 

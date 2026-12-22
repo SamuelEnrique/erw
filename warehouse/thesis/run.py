@@ -4952,6 +4952,37 @@ def since_first(title, s):
     return re.sub(r"\bthan ever(?: before)?\b", f"than in any {per} since {str(pts[0][0])[:4]}", title, flags=re.I)
 
 
+def still_below(title, fact, s):
+    """Chain 975 (both readers of geothermal try 6: "jumped in 2025, still below 2008" over a Fact that tells USD 42.4 million for 2026
+    against USD 28.0 million in 2008): the title does not say "still" below a year when its own Fact gives a later year more."""
+    m = re.search(r",? (?:but |though |and )?still (?:well |far )?(?:below|under) (?:its |the |that of )?((?:19|20)\d\d)\b[^,]*$", title or "")
+    pts = [p for p in s.get("points") or [] if p[1] is not None]
+    if not m or not pts:
+        return title
+    last, amount = int(str(pts[-1][0])[:4]), r"(\d[\d,]*(?:\.\d+)?) (million|billion|thousand)?"
+    size = lambda x: float(x.group(1).replace(",", "")) * {"thousand": 1e3, "million": 1e6, "billion": 1e9}.get(x.group(2), 1)      # noqa: E731
+    then = re.search(amount + rf"[^.;\d]{{0,30}} in {m.group(1)}\b", fact or "")
+    # the later figure must be of the same kind: money beside money, and told for a year after the chart's last
+    later = [x for sent in sentences(fact or "") for x in re.finditer(r"USD " + amount, sent)
+             if any(int(y) > last for y in re.findall(r"\b(20\d\d)\b", sent)) and str(last) not in sent]
+    if then and "USD " + then.group(1) in fact and any(size(x) > size(then) for x in later):
+        return title[:m.start()].rstrip(" ,")
+    return title
+
+
+def sale_under_plan(text, told):
+    """Chain 975 (both readers of geothermal try 6: "an officer of the company sold shares at USD 12.90", with no word of the plan the
+    filing names): an officer's sale that a checked fact tells as made under a trading plan is told with it."""
+    m = re.search(r"\b(?:officer|director|executive|insider)\b[^.;]{0,60}\bsold\b[^.;]{0,40}?(USD \d[\d,]*\.\d+)(?: each| a share)?(?: (?:in|on) (?:\d{1,2} )?[A-Z][a-z]+ \d{4})?", text or "", re.I)
+    if not m or re.search(r"\bplan\b", re.split(r"(?<=[a-z\d])[.;] ", text[m.start():])[0]):
+        return text
+    for fact in told:
+        plan = re.search(r"\bunder a trading plan(?: (?:set|adopted|made) in (?:[A-Z][a-z]+(?: \d{4})?|\d{4}|advance))?", fact or "")
+        if plan and m.group(1) in fact:
+            return text[:m.end()] + " " + plan.group(0) + text[m.end():]
+    return text
+
+
 def bids_and_receipts(text, s):
     """Chain 975 (both readers of geothermal tries 4 and 5: the chart's bonus bids set beside "USD 42.4 million in geothermal lease
     sales"): the Bureau of Land Management tells a sale's total receipts, a wider count than the bonus bids alone, and the Fact says so."""
@@ -5637,6 +5668,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             told_ = re.sub(r"(\bthan (?:in|for) (?:[A-Z][a-z]+ )?(\d{4})), the (highest|lowest|longest|shortest|most|least)\b",
                            lambda m: f"{m.group(1)}, {'and' if latest_is(s, m.group(3)) else 'which was'} the {m.group(3)}", told_)
             told_ = bids_and_receipts(whole_span(told_, s), s)
+            item["title"] = still_below(item["title"], told_, s)
             item["title"] = nearly_all(item["title"], s, log, f"trend {n} title")
             item["title"], told_ = title_says_open(item["title"], told_, [x["fact"]["text"] for x in trends], log, f"trend {n} title")
             item["fact"] = dict(item["fact"], text=told_)
@@ -7962,6 +7994,11 @@ def one(conn, run_id, niche, stage, geography, args, log):
 def read_last(report, answer, r, log):
     """The report with the mends of the last read (last_read.mend), and its references read off it again."""
     report, done = lr.mend(report, answer, r, only_confirmed, sentences, log, events=getattr(r, "year_events", None))
+    told = [words for _, words, _ in lr.facts_of(getattr(r, "year_events", None))]
+    for _, holder, key, _, free in lr.slots(report):
+        if free and holder[key] != sale_under_plan(holder[key], told):
+            holder[key] = sale_under_plan(holder[key], told)
+            log("    an officer's sale of shares is told with the trading plan its filing names")
     if done:
         cited, by_id = cited_ids(report), {s["id"]: s for s in r.sources.values()}
         report["sources"] = [s for s in report["sources"] if s["id"] in cited]

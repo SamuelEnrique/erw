@@ -1155,6 +1155,23 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertEqual(B.capital_checked(Run(), x, lambda *_: None)[1], "not disclosed; BBVA is the arranger")
         self.assertEqual(B.capital_checked(Run(), dict(x, investors="not disclosed; HSBC is the arranger"), lambda *_: None)[1], "not disclosed")
 
+    def test_what_the_readers_of_geothermal_try_6_found(self):
+        import run as R
+        s = {"freq": "P1Y", "unit": "million USD", "points": [["2008-01-01", 28.0], ["2024-01-01", 0.8], ["2025-01-01", 17.9]]}
+        fact = "Companies paid USD 17.9 million in 2025, against USD 0.8 million in 2024 and a high of USD 28.0 million in 2008. The bureau reported USD 42.4 million in 2026."
+        self.assertEqual(R.still_below("Bids jumped in 2025, still below 2008", fact, s), "Bids jumped in 2025")
+        less = fact.replace("42.4", "12.4")
+        self.assertEqual(R.still_below("Bids jumped in 2025, still below 2008", less, s), "Bids jumped in 2025, still below 2008")
+        self.assertEqual(R.still_below("Bids jumped in 2025", fact, s), "Bids jumped in 2025")
+        told = ["2026-12-15: Shares were sold at USD 12.90 each, in a sale of 27,767 shares that an officer of the company made under a trading plan set in September."]
+        said = "The price was USD 27.00, an officer of the company sold shares at USD 12.90 in December 2026, and buyers have sued."
+        self.assertEqual(R.sale_under_plan(said, told), "The price was USD 27.00, an officer of the company sold shares at USD 12.90 in December 2026 under a trading plan set in September, and buyers have sued.")
+        self.assertEqual(R.sale_under_plan(said, ["An officer sold shares at USD 12.90."]), said)
+        import empty_lines as EL
+        title = "Energy Department Announces $99 Million for 21 Projects to Advance U.S. Geothermal Energy Development"
+        self.assertTrue(EL.why_is_title({"title": title, "why": "The Department of Energy makes USD 99 million available to 21 geothermal projects across the country."}))
+        self.assertFalse(EL.why_is_title({"title": title, "why": "It pays for wells hotter than 375 degrees, and the awards are still to be negotiated."}))
+
     def test_an_owner_is_told_once(self):
         row = {"role": "", "owner": "Its employees: more than 1,400 are shareholders", "owner_as": "owner", "newer": True}
         said = SR._value(row, "Ships US crude to Europe and Asia, and was awarded barrels of the reserve. Owned by more than 1,400 of its employees.")

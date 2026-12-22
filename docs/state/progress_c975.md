@@ -5,10 +5,11 @@ by 4 January 2027. Branch `wip/c975-thesis-store` only, worktree `erw-c975`, fro
 `origin/wip/c950-thesis` merged in. Nothing lands from this window and no file under `site/` is changed. Model spend:
 USD 0 (no model API called, no paid report run; the fillers, readers and writers are agents of this session).
 
-**If this window stops here:** (12:32, 22 December) Part A: a mender writes `docs/state/c975/fill/KEY_vN.json` (`mender.md`), a
+**If this window stops here:** (13:14, 22 December) Part A: a mender writes `docs/state/c975/fill/KEY_vN.json` (`mender.md`), a
 fresh second reader marks it (`marks/KEY_vN.json`), `pass.py merge KEY_vN` keeps the right cells; then key figures go in
-`figures.json`, the events a year cannot be told without in `must.json`, and `reach.py` must exit 0. Out now: the
-writer of geothermal 6, on the frozen copy r30, the last try. Next: `last.sh geo 6`, two fresh readers, then the review page and a landing row C975-13 for the code since C975-12. Part B: done. Part C: only geothermal has tries left (three, this one included). 
+`figures.json`, the events a year cannot be told without in `must.json`, and `reach.py` must exit 0. Out now: a
+mender of geothermal's gaps after try 6 (`fill/geo_v24.json`); then a second reader, merge, `reach.py`, tests, commit, push. Part B: done. Part C: done, every niche
+has had its five tries; none reached 8 and 8. Before any paid run: `fill.py again KEY` for its niche. 
 For a further try: mend what they name, `freeze.sh`, a writer (`writer.md`),
 `last.sh geo N` twice with a fresh agent between (`last_reader.md`), then two fresh readers (`reader_brief.md`) on `geo_tNb.md`.
 
@@ -20,7 +21,7 @@ A try counts toward the five when two readers read it: a rehearsal and a report 
 |---|---|---|---|---|---|
 | uranium | rehearsal | 6, 5 | 6, 6 | 6.5, 7 | 6, 7 (SHOW) | t6: 6, 7 (SHOW) |
 | lng | rehearsal | 4, 5 | 6, 6 | 6, 6 | 6, 6; t6: 6.5, 6.5 |
-| geo | rehearsal | 5, 5 | 6, 6 | |
+| geo | rehearsal | 5, 5 | 6, 6 | 6.5, 6 | t5: 6, 6; t6: 7 (SHOW), 6 |
 | rng | rehearsal | 4, 5 | 6, 6 | 6, 6 | t5: 7, 7 (both SHOW); t6: 7, 7 (both SHOW) |
 | tc | rehearsal | 5, 4 (page numbers wrong by my re-assembly) | 6, 6 | 6, 5 | 6, 6 | t6: 6, 7 (SHOW) |
 | ev | rehearsal | 4, 4 | 6, 6 | 6.5, 6 | 6, 5.5; t6: 6, 6 |
@@ -70,3 +71,4 @@ A try counts toward the five when two readers read it: a rehearsal and a report 
 | 12:32 | 31008 | Geothermal 5 written on r29, its writer's list mended in assembly (row C975-12 covers the try before; these go into the next row), last-read (15 faults named, 14 mended) and with its two readers. The lease trend now tells 2026 beside 2025, and the capacity trend the two plants that started this year |
 | 12:39 | 31008 | Geothermal 5 scored 6 and 6. In code since: plain words for two stock phrases, the year named in a title, a sentence that lease receipts are a wider count than bonus bids. The mender's fill geo_v22 is being written (Fervo's transmission of 18 November, XGS's round, the loan's two parts) |
 | 12:46 | 31008 | 14 cells for geothermal merged (geo_v22, geo_v23): XGS's Series B, the two parts of the federal loan, Fervo's 36 MW by plant, Sage's facility. Left out, since only copies of the release can be read: Fervo's 105 MW of transmission of 18 November; the older 300 MW line it overtakes is no longer offered. Frozen copy r30; the writer of geothermal 6, the last try, is out |
+| 13:13 | 31008 | Geothermal 6, its last try: 7 (SHOW) and 6. All twelve niches have used their five tries. The look-again pass over all twelve: ten events rewritten and six added, one round changed (Heimdall Power), each checked by a second reader; four cells marked wrong were reworded until marked right, one was left out. In code, with tests: a decimal comma, an officer's sale told with its trading plan, a title that says "still below", a policy reason that repeats its title. Landing row C975-13 |

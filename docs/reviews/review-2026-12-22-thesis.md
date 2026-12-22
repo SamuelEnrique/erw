@@ -2,14 +2,13 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-**Where it stands at 12:39 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
-of them four or five times. No niche has reached the bar of 8 and 8. The best is renewable gas (7 and 7). Crude exports, uranium and time
-to connect have 7 and 6. Eleven niches have used their five tries without reaching the bar. Only geothermal has a try left: one, after 6 and 6 on its fifth. One reader in two said
-"show it", narrowly, of uranium's last two tries, of time to connect's last and of crude's last; both readers said it of renewable
+**Where it stands at 13:13 UTC, 22 December: not ready.** All twelve niches have used their five tries, and none has
+reached the bar of 8 and 8. The best is renewable gas (7 and 7). Crude exports, uranium, time to connect and geothermal have 7 and 6.
+One reader in two said "show it", narrowly, of uranium's last two tries and of the last tries of time to connect, crude and geothermal; both readers said it of renewable
 gas tries 5 and 6 (7 and 7 each time), the only niche where both would show it. The scores have stood near 6 since the third try: each round mends what the last readers named, and new readers name
 other gaps. This page changes as each part finishes.
 
-**What 118 readings say, in one line:** the rows are nearly all right, and no reader found a storage title or a
+**What 120 readings say, in one line:** the rows are nearly all right, and no reader found a storage title or a
 market-report seller. But the page a report cites often holds a bigger fact than the one the report took. Three examples:
 
 - LNG: the report gave a claim capped at USD 170 million. The same filing holds BP's, of USD 3.7 billion to over 6 billion.
@@ -71,7 +70,7 @@ that count each niche may have five.
 |---|---|---|---|---|
 | Uranium and enrichment | 7 and 7 | 6 and 7 | 5, the last | Output of 2026 read as a fall, though nine months already passed the whole of 2025; owners' stocks of enriched uranium called "not known", though the cited page gives them; Centrus's plan of 7 December missing |
 | LNG export terminals | 6 and 7 | 6.5 and 6.5 | 5, the last | "Eleven large terminals" counts two in Mexico (being corrected in the store); a South Korean plan with no settled terms stood in the money table (taken out in code since); plants run above the capacity drawn, and the report did not say so |
-| Geothermal | 6.5 and 6 | 6 and 6 | 4 | Its figures held. It missed news after a filing (105 MW of transmission Fervo is said to have secured on 18 November, a February round of XGS), gave one officer's sale as the share price, and set lease receipts beside bonus bids without saying they differ (mended in code since). Who led two rounds, and that Sage's Texas plant sells power, are told by the press only |
+| Geothermal | 6.5 and 6 | 7 and 6 | 5, the last | Its figures held. Both readers marked down TerraWave's round, whose investors only the press names (question 5). Also: a pending merger missing from its company's row and a company with a round of USD 54 million missing (an agent is on both now); an officer's share sale told without its trading plan, and a title that said "still below 2008" though 2026 is higher (both mended in code since) |
 | Renewable gas for transport | 6 and 6 | 7 and 7 | 5, the last | No wrong row. It asks what plants are worth and leaves out what bp paid for Archaea; Divert's purchase of two plants is missing (what bp paid is in the store since; Divert's purchase is told by the press only); figures spelled in words (mended in code since) |
 | Time to connect to the grid | 6 and 6 | 6 and 7 | 5, the last | The projects behind each median came from other regions a year before, and the trends did not say so (mended in code since); GridUnity's row lacks money its own cited page gives (in the store since) |
 | EV fast charging | 5 and 5 | 6 and 6 | 5, the last | LS Power's offer for the whole of EVgo was left out of the money lead, being priced by the share (mended in code since); no use rate for the whole country: see the question below |
@@ -93,7 +92,7 @@ Each was taken from the news of the last twelve months, and each has current pub
 - **Renewable diesel and biodiesel made in the US.** New federal fuel volumes, the small refinery decisions and the rules of
   the 45Z credit all changed its economics this year.
 
-## What the store holds (12:46 UTC, 22 December)
+## What the store holds (13:13 UTC, 22 December)
 
 A cell counts only when a second reader opened its page and marked it right.
 
@@ -101,12 +100,18 @@ A cell counts only when a second reader opened its page and marked it right.
 |---|---|---|
 | Companies | 422, of which 397 have a status, an owner and a round, or "no round applies" | 25 |
 | Plants with an owner | 102 of 103 | 1: Rio Grande LNG, whose partners changed in July 2026 |
-| Events of the year | 973, of which 969 say where they stand now | 4 |
+| Events of the year | 980, of which 976 say where they stand now | 4 |
 
 Among the 397, seven private companies publish no owner. Their cell names the founder and says the shareholders are not
 published. Whether that meets your bar is yours to say.
 
 Most of the empty cells are rounds or owners that only the press tells, or that no page states.
+
+**Looked at again on 22 December.** A checked cell grows old. For every niche an agent opened the pages behind the rounds older than 300 days
+and the open events older than 30, and looked for something later. A second reader checked what it found. Ten events
+had moved and six were new, among them the Strategic Petroleum Reserve (263.1 million barrels on 11 December), the EU's draft rules on certifying renewable
+fuels, and Arizona's vote on its largest utility's rates. One round had: Heimdall Power's, by its investor's report. The tool now lists such cells itself
+(`fill.py again`), so the store can be looked over before any paid run.
 
 ## What is built
 
@@ -141,7 +146,7 @@ Most of the empty cells are rounds or owners that only the press tells, or that 
    whose data we may not show. It is the best answer to why projects leave. I left it out: taking the grid's name off would not
    change whose figure it is. If GridTracker's own count is outside your rule, say so and it goes in.
 
-4. **May the niches go on past five tries?** You set five, and eleven niches have used them. Their stores and the tool have been mended
+4. **May the niches go on past five tries?** You set five, and all twelve have used them. Their stores and the tool have been mended
    since their last reading, but no reader has scored those mends, so I cannot say what they are worth. I would rather spend the next
    readings on the paid run's own report than on a sixth free try.
 
