@@ -2004,6 +2004,55 @@
    }
   },
   {
+   "date": "2026-10-01",
+   "what": "Anaergia announced that it had sold its Charlotte Bioenergy plant in North Carolina and given up its interest in the Rhode Island Bioenergy plant in Johnston, to a privately held company it did not name, for about CAD 9 million of shares in the buyer. Charlotte had not been running, and Rhode Island ran below its expected capacity.",
+   "kind": "acquisition or merger",
+   "rank": 1,
+   "parties": "Anaergia; Charlotte Bioenergy Facility; Rhode Island Bioenergy Facility",
+   "sources": [
+    {
+     "url": "https://investors.anaergia.com/media-center/news/news-details/2026/Anaergia-Signs-Definitive-Agreement-to-Divest-Non-Core-Assets-Charlotte-and-Rhode-Island-Bioenergy-Facilities/default.aspx",
+     "title": "Anaergia Signs Definitive Agreement to Divest Non-Core Assets, 1 October 2026",
+     "page_age": "",
+     "passages": [
+      "as CBF has not been operating and RIBF has been operating below its expected capacity. ... Under the Transaction, Anaergia sold CBF and deconsolidated its interest in RIBF. Approximately C$20 million of project-level debt will be removed from Anaergia's balance sheet. In exchange, Anaergia has received approximately C$9 million of equity in the buyer, a privately held company."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v19",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "as CBF has not been operating and RIBF has been operating below its expected capacity. ... Under the Transaction, Anaergia sold CBF and deconsolidated its interest in RIBF. Approximately C$20 million of project-level debt will be removed from Anaergia's balance sheet. In exchange, Anaergia has received approximately C$9 million of equity in the buyer, a privately held company.",
+   "checked": {
+    "by": "second reader, rng_v19",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-11",
+    "what": "Anaergia booked the sale at the end of the third quarter of 2026, with a gain of CAD 21.9 million, and says it took USD 20 million off its debt.",
+    "pages": [
+     "https://investors.anaergia.com/media-center/news/news-details/2026/Anaergia-Reports-30-Revenue-Growth-and-Expands-Revenue-Backlog-to-303-million-in-Third-Quarter/default.aspx"
+    ],
+    "said": "Recognized a $21.9 million gain and reduced debt by US$20 million on the divestiture of its Charlotte Bioenergy Facility (\"CBF\") and the Company's interests in the Rhode Island Bioenergy Facility HoldCo, LLC (\"RIBF\"), at the end of Q3 2026.",
+    "publisher": "Anaergia",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v19",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-10",
    "what": "Two new dairy digesters of Aemetis Biogas began operating, giving it 14 digesters that take waste from 17 dairies.",
    "kind": "construction, first operation or restart step",
@@ -4896,6 +4945,92 @@
    "state": {
     "is": "not known"
    }
+  },
+  {
+   "date": "2022-10-17",
+   "what": "bp agreed to buy Archaea Energy, a listed maker of RNG, for USD 26 a share in cash: a total enterprise value of about USD 4.1 billion, about USD 800 million of net debt included.",
+   "kind": "acquisition or merger",
+   "rank": 2,
+   "parties": "bp; Archaea Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1823766/000121390022064373/ea167189ex99-1_archaea.htm",
+     "title": "Archaea Energy release, 17 October 2022",
+     "page_age": "",
+     "passages": [
+      "Archaea Energy Inc. (\"Archaea\") (NYSE: LFG), an industry-leading renewable natural gas (\"RNG\") company, today announced that it has agreed to be acquired by bp (NYSE: BP) for $26 per Archaea Class A and Class B share in cash, or a total enterprise value of approximately $4.1 billion, including approximately $800 million of net debt."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v19",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Archaea Energy Inc. (\"Archaea\") (NYSE: LFG), an industry-leading renewable natural gas (\"RNG\") company, today announced that it has agreed to be acquired by bp (NYSE: BP) for $26 per Archaea Class A and Class B share in cash, or a total enterprise value of approximately $4.1 billion, including approximately $800 million of net debt.",
+   "checked": {
+    "by": "second reader, rng_v19",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "not known"
+   }
+  },
+  {
+   "date": "2022-09-30",
+   "what": "Archaea Energy, in its last quarterly report before bp bought it, owned 46 landfill gas projects in 20 states, wholly or through joint ventures: 13 that it ran made pipeline-quality RNG, and 33 were power plants, one of them not working.",
+   "kind": "record or published count",
+   "rank": 3,
+   "parties": "Archaea Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1823766/000182376622000025/lfg-20220930.htm",
+     "title": "Archaea Energy Form 10-Q, third quarter 2022",
+     "page_age": "",
+     "passages": [
+      "Archaea owns, through wholly-owned entities or joint ventures, a diversified portfolio of 46 LFG recovery and processing facilities across 20 states, including 13 operated facilities that produce pipeline-quality RNG and 33 LFG to renewable electricity production facilities, including one non-operated facility and one facility that is not operational."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v19",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Archaea owns, through wholly-owned entities or joint ventures, a diversified portfolio of 46 LFG recovery and processing facilities across 20 states, including 13 operated facilities that produce pipeline-quality RNG and 33 LFG to renewable electricity production facilities, including one non-operated facility and one facility that is not operational.",
+   "checked": {
+    "by": "second reader, rng_v19",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2022-12-28",
+    "what": "bp bought the company.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/313807/000031380723000009/bp-20221231.htm"
+    ],
+    "said": "On 28 December 2022, bp acquired 100% of the issued common stock of Archaea Energy Inc.",
+    "publisher": "bp (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v19",
+     "day": "2026-12-22"
+    }
+   }
   }
  ],
  "leads": [],
@@ -4959,6 +5094,7 @@
  "passes": [],
  "gaps": [
   "2022-12-28 bp completed its purchase of Archaea Energy, a maker: told once, and no later held line says where it stands",
+  "2022-10-17 bp agreed to buy Archaea Energy, a listed maker: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): BerQ's PSI Fuels partnership of November 2026 is missing (rng_try5 a)",
   "missing or stale (a reader's lead): Montauk's late filing and going concern warning are missing (rng_try5 a)",
   "missing or stale (a reader's lead): The February 2026 proposed 45Z regulations are missing (rng_try5 a)",

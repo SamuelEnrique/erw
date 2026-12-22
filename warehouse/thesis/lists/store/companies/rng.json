@@ -313,15 +313,15 @@
     }
    ],
    "role": {
-    "value": "The US biogas business of bp, which said on 4 August 2026 that it was launching a process to market it for a potential sale.",
+    "value": "bp's biogas business in the US; bp said on 4 August 2026 that it intends to sell it, and began a process to find a buyer.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/313807/000031380726000016/bp-20260630.htm"
     ],
     "said": "Today, we announced our intention to sell Archaea, our biogas business in the US. ... bp today announced that it is launching a process to market Archaea Energy for a potential sale.",
-    "publisher": "bp",
+    "publisher": "bp (SEC filing)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_v9",
+     "by": "second reader, rng_v19",
      "day": "2026-12-22"
     },
     "as_of": "2026-08-04"
@@ -2484,7 +2484,21 @@
     "why": "listed"
    },
    "gaps": [],
-   "leads": []
+   "leads": [],
+   "role": {
+    "value": "Supplies the technology that turns organic waste into RNG, fertilizer and clean water, and builds such plants. On 1 October 2026 it announced that it had given up Charlotte Bioenergy in North Carolina and its interest in Rhode Island Bioenergy in Johnston, for shares in the buyer.",
+    "pages": [
+     "https://investors.anaergia.com/media-center/news/news-details/2026/Anaergia-Signs-Definitive-Agreement-to-Divest-Non-Core-Assets-Charlotte-and-Rhode-Island-Bioenergy-Facilities/default.aspx"
+    ],
+    "said": "the buyer has acquired the assets of Charlotte Bioenergy Facility (\"CBF\") in Charlotte, North Carolina, and 100% interests in the Rhode Island Bioenergy Facility HoldCo, LLC and Rhode Island Bioenergy Facility, LLC (\"RIBF\") in Johnston, Rhode Island ... Anaergia has received approximately C$9 million of equity in the buyer, a privately held company. ... Anaergia Inc. is a global technology and project delivery company focused on converting organic waste into renewable natural gas, fertilizer, and clean water.",
+    "publisher": "Anaergia",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v19",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-10-01"
+   }
   }
  ],
  "plants": [

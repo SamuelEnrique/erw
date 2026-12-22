@@ -1,0 +1,38 @@
+{
+ "by": "second reader, rng_v19",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "wrong",
+   "why": "The page does say the 3,537 million dollars (Note on impairments, report of 6 March 2026), but this is no longer the state: bp's second quarter report of 4 August 2026 says it intends to sell Archaea and is launching a process to market it (https://www.sec.gov/Archives/edgar/data/313807/000031380726000016/bp-20260630.htm)."
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

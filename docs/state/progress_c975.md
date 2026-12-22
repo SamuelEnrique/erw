@@ -5,13 +5,12 @@ by 4 January 2027. Branch `wip/c975-thesis-store` only, worktree `erw-c975`, fro
 `origin/wip/c950-thesis` merged in. Nothing lands from this window and no file under `site/` is changed. Model spend:
 USD 0 (no model API called, no paid report run; the fillers, readers and writers are agents of this session).
 
-**If this window stops here:** (03:55, 22 December) Part A: a mender writes `docs/state/c975/fill/KEY_vN.json` (`mender.md`), a
+**If this window stops here:** (04:09, 22 December) Part A: a mender writes `docs/state/c975/fill/KEY_vN.json` (`mender.md`), a
 fresh second reader marks it (`marks/KEY_vN.json`), `pass.py merge KEY_vN` keeps the right cells; then key figures go in
 `figures.json`, the events a year cannot be told without in `must.json`, and `reach.py` must exit 0. Out now: menders on `geo_v2`,
-`rng_v18`, `homesolar_v19` and the empty statuses and rounds (`ev_v19`, `lng_v17`, `queue_v17`, `tc_v15`, `pellets_v17`, `uranium_v15`,
-`crude_v16`). Part B: done. Part C: a try now has one more step, the last read: `last.sh KEY TRY` writes the prompt, a fresh agent answers
-it by `last_reader.md`, `last.sh KEY TRY` again takes the mends and saves `KEY_tNb.md` for two fresh readers. Crude 6 is at that step; it is its
-last. Only geothermal has tries left (four), once `geo_v2` is merged and a new copy is frozen (`freeze.sh`).
+`crude_v17` and the empty statuses and rounds (`ev_v19`, `lng_v17`, `queue_v17`, `tc_v15`, `pellets_v17`, `uranium_v15`, `crude_v16`); a second
+reader on `rng_v19`. Part B: done. Part C: only geothermal has tries left (four). When `geo_v2` is merged: `freeze.sh`, a writer (`writer.md`),
+`last.sh geo N` twice with a fresh agent between (`last_reader.md`), then two fresh readers (`reader_brief.md`) on `geo_tNb.md`.
 
 **Tries and scores** (readers a and b, of 10)
 
@@ -29,7 +28,7 @@ A try counts toward the five when two readers read it: a rehearsal and a report 
 | queue | rehearsal | 6, 5 | 6, 6 | 6, 6 | 6, 6 | t6: 6, 6 |
 | pellets | rehearsal | 5.5, 5 | 5, 5 (page numbers from S40 wrong by my re-assembly) | 6, 6 | 6, 6; t6: 6, 6 |
 | biodiesel | 5, 4 | 6, 6 | written, not read | 6, 6 | 6, 6; t6: 6, 6 |
-| crude | 5, 4 | 7, 6.5 | written, not read (its charts changed under it) | 6, 5 | 7 (SHOW), 6 |
+| crude | 5, 4 | 7, 6.5 | written, not read (its charts changed under it) | 6, 5 | t5: 7 (SHOW), 6; t6: 7 (SHOW), 6 |
 | homesolar | 5, 5 | 6, 6 | 6, 5 | 6, 6 | 6, 6 |
 
 | UTC | Session | Step |
@@ -59,3 +58,4 @@ A try counts toward the five when two readers read it: a rehearsal and a report 
 | 03:22 | 31008 | Verdicts: EV 6, curtailment 6, renewable diesel 6 and home solar 4: 6 and 6 each. LNG 6, crude 5 and wood pellets 6 written and with their readers. Mended in code with tests: an offer priced by the share leads the money, at the size the store gives it; one day's events are joined only up to 60 words; "nearly all" must hold in every month; a title that tells a level is not turned by another span; a Capital amount takes its source only from a page on its own company; two amounts in one passage may stand as their sum, marked computed; a company listed abroad is no longer called private. Found: two events of crude's must list no longer matched after a mender rewrote them, so the end of the Sea Port terminal was cut from the year; `reach.py` now stops on that |
 | 03:33 | 31008 | Verdicts: LNG 6: 6.5 and 6.5; crude 5: 7 (SHOW) and 6; wood pellets 6: 6 and 6. Checked and merged: renewable gas 48, queue 21, time to connect 30, curtailment 35, EV 13, home solar 39. Mended in code with tests, from those six readers: an announcement whose terms are not settled is no row of the money table; shares bought from their holders are called so; "nothing published since shows" becomes "no page read here shows"; a sum of two amounts in one passage may stand, marked computed; an owner named only as a buyer is told; a month that fell far more than its quarter is told by the quarter. Home solar's own series gain the price homes pay for electricity, a table the warehouse already holds. Copies r23 (21d9cc2599), r24 and r25 (a2ec5ab1e2) |
 | 03:55 | 31008 | Verdicts: renewable gas 6: 7 and 7 (both SHOW), home solar 5: 6 and 6; each its last. New in code, with tests: **the last read** (`last_read.py`): one more call lays the finished report beside its own pages and the checked facts and names faults; the code takes a mend only when the words, the proof and every number stand. On renewable gas it took 9 of 12, one of them wrong: a passage in the store held a table's title without its Oregon rows, so California's count was called both states'. The passage now has them. Also mended: figures in digits, a share merger is no money raised, a commitment is called one, a price measured from the first week drawn says so, a true title is no longer written over. Checked and merged: wood pellets 32, renewable diesel 23, crude 14, LNG 9, queue 1, time to connect 1 |
+| 04:09 | 31008, 31022 | Verdicts: crude 6: 7 (SHOW) and 6, its last. Its last read named 16 faults, 14 mended. Kept: home solar 37 (10 wrong left out), renewable gas 31 (5 wrong left out). New table for geothermal, new units by the year they started (session 31022, row C975-9): its three charts showed the old plants only. In code, with tests: a true title that names a month's turn stands; a measurement is weighed after the acts of its rank; a rule of the Federal Register no store line tells stays under Policy; a cell may carry a figure worked out from its page's numbers, done again by the code |

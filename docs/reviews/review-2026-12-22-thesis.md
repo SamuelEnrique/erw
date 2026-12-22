@@ -2,15 +2,14 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-**Where it stands at 03:55 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
-of them four or five times. No niche has reached the bar of 8 and 8. The best is renewable gas (7 and 7). Crude exports has 7 and 6, and LNG 6.5 and 6.5.
-Ten niches have used their five tries without reaching the bar. Crude exports has one more report on its way to readers, and geothermal
-has four tries left. One reader in two said
-"show it", narrowly, of uranium's last two tries and of time to connect's last; both readers said it of renewable
+**Where it stands at 04:09 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
+of them four or five times. No niche has reached the bar of 8 and 8. The best is renewable gas (7 and 7). Crude exports, uranium and time
+to connect have 7 and 6. Eleven niches have used their five tries without reaching the bar. Only geothermal has tries left: four. One reader in two said
+"show it", narrowly, of uranium's last two tries, of time to connect's last and of crude's last; both readers said it of renewable
 gas tries 5 and 6 (7 and 7 each time), the only niche where both would show it. The scores have stood near 6 since the third try: each round mends what the last readers named, and new readers name
 other gaps. This page changes as each part finishes.
 
-**What 110 readings say, in one line:** the rows are nearly all right, and no reader found a storage title or a
+**What 112 readings say, in one line:** the rows are nearly all right, and no reader found a storage title or a
 market-report seller. But the page a report cites often holds a bigger fact than the one the report took. Three examples:
 
 - LNG: the report gave a claim capped at USD 170 million. The same filing holds BP's, of USD 3.7 billion to over 6 billion.
@@ -79,7 +78,7 @@ that count each niche may have five.
 | Curtailment, California | 5 and 5 | 6 and 6 | 5, the last | Form Energy, an obvious company, missing (its store is being mended); "nearly all" said of a share that was half in January (mended in code since) |
 | Projects that leave the queue | refused | 6 and 6 | 5, the last | A title its own chart contradicts (mended in code since); no chart of capacity leaving by year; how much of the exits was a clean-out of old requests called "not known", though a cited page says it (being mended) |
 | Wood pellets | refused | 6 and 6 | 5, the last | 9.0 million tonnes of mills that sell to the UK read as tonnes the UK stops buying; three buyers described from 2018 contracts, while Enviva's larger ones are left out (being mended) |
-| US crude oil exports (new) | none | 7 and 6 | 4 | The federal approval of the Blue Marlin port on 5 November is missing: only the press and a page that refuses us tell it; the Enterprise row still described a port given up on 11 December (being mended for the last try) |
+| US crude oil exports (new) | none | 7 and 6 | 5, the last | The value of a tanker deal given as "not disclosed", though the buyer's release says about USD 370 million; the port that gave up its license and the port it had blocked never joined; oil through all of one company's terminals set beside exports. All being mended in the store |
 | Home solar after the tax credit (new) | none | 6 and 6 | 5, the last | The federal count rose 24 percent in the second quarter and the trade group's fell 12, and the report never says they disagree; two lenders shown with no round, though both raised money in 2026 (being mended); a merger paid in shares shown as USD 700 million raised (mended in code since) |
 | Renewable diesel and biodiesel (new) | none | 6 and 6 | 5, the last | Six events of one day run together in one long block (mended in code since); California's credit price, the tariffs proposed in November and how full the plants run are missing (being mended) |
 
@@ -94,17 +93,17 @@ Each was taken from the news of the last twelve months, and each has current pub
 - **Renewable diesel and biodiesel made in the US.** New federal fuel volumes, the small refinery decisions and the rules of
   the 45Z credit all changed its economics this year.
 
-## What the store holds (03:33 UTC, 22 December)
+## What the store holds (04:08 UTC, 22 December)
 
 A cell counts only when a second reader opened its page and marked it right.
 
 | | Now | Still empty |
 |---|---|---|
-| Companies | 414, of which 380 have a status, an owner and a round, or "no round applies" | 34 |
+| Companies | 416, of which 383 have a status, an owner and a round, or "no round applies" | 33 |
 | Plants with an owner | 102 of 103 | 1: Rio Grande LNG, whose partners changed in July 2026 |
-| Events of the year | 884, of which 882 say where they stand now | 2 |
+| Events of the year | 911, of which 907 say where they stand now | 4 |
 
-Among the 380, seven private companies publish no owner. Their cell names the founder and says the shareholders are not
+Among the 383, seven private companies publish no owner. Their cell names the founder and says the shareholders are not
 published. Whether that meets your bar is yours to say.
 
 Most of the empty cells are rounds or owners that only the press tells, or that no page states.
@@ -131,7 +130,7 @@ Most of the empty cells are rounds or owners that only the press tells, or that 
 - The store makes the writer's notes longer, so I plan on USD 1.00 a run, which is also the tool's own hard stop.
 - **First test: one run, at most USD 1.00. All three steps: at most USD 3.00.** Nothing is spent before you say yes.
 
-## Three questions for you
+## Four questions for you
 
 1. **Paren's free quarterly report on EV charging.** It gives the country's use rate, which every EV reader asks for. Its terms
    need permission to reuse the figures. Shall we ask for it? The country's price no longer waits on it: an agent found it in another
@@ -141,6 +140,10 @@ Most of the empty cells are rounds or owners that only the press tells, or that 
 3. **What grid upgrades cost the projects that left, against those that stayed.** GridTracker, a research firm, gives it for three grids
    whose data we may not show. It is the best answer to why projects leave. I left it out: taking the grid's name off would not
    change whose figure it is. If GridTracker's own count is outside your rule, say so and it goes in.
+
+4. **May the niches go on past five tries?** You set five, and eleven niches have used them. Their stores and the tool have been mended
+   since their last reading, but no reader has scored those mends, so I cannot say what they are worth. I would rather spend the next
+   readings on the paid run's own report than on a sixth free try.
 
 ## Sources that need permission
 
