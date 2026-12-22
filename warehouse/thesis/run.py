@@ -1814,7 +1814,7 @@ def lead_of_rows(rounds, log, neighbors=None):
             return (f"The largest {name.split(',')[0].replace('award or loan', 'awards or loans').replace('commitment', 'commitments')} below are of {re.sub('^(.*) USD$', 'USD ' + chr(92) + '1', x['amount'])} each, "
                     f"in {' and '.join(months_)}: {', '.join(y['company'] for y in same_[:-1])} and {same_[-1]['company']}.", dict(x, sources=list(dict.fromkeys(i for y in same_ for i in y["sources"][:1]))))
         whole_ = whole_price(x["amount"])
-        amount = f"USD {whole_ / 1000:.2f} billion in all" if whole_ and whole_ >= 1000 else f"USD {whole_:g} million in all" if whole_ else re.sub(r"^((?:up to|more than|over|about|nearly|almost|at least|approximately) )?(.*) USD$", r"\1USD \2", x["amount"])
+        amount = f"USD {whole_ / 1000:.2f} billion in all" if whole_ and whole_ >= 1000 else f"USD {whole_:g} million in all" if whole_ else re.sub(r"^((?:(?:up to|more than|over|about|nearly|almost|at least|approximately) )*)(.*) USD$", r"\1USD \2", x["amount"])
         when = iso_in_words(str(x["date"]))
         when = when.split(" ", 1)[1] if re.match(r"\d{1,2} [A-Z]", when) else when
         who = x["investors"] if isinstance(x["investors"], str) and not re.search(r"not (?:named|disclosed|stated)|none named", x["investors"]) else ""
@@ -1854,7 +1854,7 @@ def lead_of_rows(rounds, log, neighbors=None):
         return (f"The largest {name.split(',')[0]} below{silent}{', w' + name.split(', w', 1)[1] if ', w' in name else ''} is {'that of the j' + x['company'][1:] if x['company'].startswith('Joint venture') else x['company'] + ("'" if x['company'].endswith('s') else "'s")}: {kind if kind[:6] in ('Series',) or kind.isupper() else kind[:1].lower() + kind[1:]}, "
                 f"{amount} in {when}{who}.", x)
     dated = [x for x in rounds if isinstance(x.get("amount"), str) and isinstance(x.get("date"), str)]
-    not_yet = re.compile(r"\b(?:letters? of (?:interest|intent)|no loan signed|conditional|proposed|potential|not closed|offer to|terms not settled|not settled|not (?:yet )?final|waiting on|announced national|possible|no firm offer|in (?:advanced )?talks)\b", re.I)
+    not_yet = re.compile(r"\b(?:letters? of (?:interest|intent)|no loan signed|conditional|proposed|potential|not closed|(?:still )?to be negotiated|offer to|terms not settled|not settled|not (?:yet )?final|waiting on|announced national|possible|no firm offer|in (?:advanced )?talks)\b", re.I)
     waits = [x for x in dated if not_yet.search(str(x["kind"]))]
     dated = [x for x in dated if x not in waits]
     private_payer = re.compile(r"\b(?:CAISO|ERCOT|Independent System Operator)\b")      # curtailment try 4: a grid operator's guarantee is no public money
@@ -1882,7 +1882,10 @@ def lead_of_rows(rounds, log, neighbors=None):
     bought_ = lambda x: re.match(r"Purchase of (?:existing )?shares\b", str(x["kind"])) is not None      # noqa: E731
     private = private + [x for x in other if bought_(x)]
     other = [x for x in other if not bought_(x)]
-    said = [y for y in (of(private, "private deal" if any(bought_(x) for x in private) else "equity round" if private and all(shares_(x) for x in private) else "private round"), cut_ or of(public, "public award or loan") or of([x for x in waits if payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}")], "public commitment, with no money received yet,"), of(other, ("other closed deal" if private or public else "closed deal") if most_(waits) > most_(other) else "other deal" if private or public else "deal")) if y]
+    # (the writer of geothermal try 3: an award of USD 35 million led as the largest public money above a conditional commitment of USD 4.8 billion)
+    public_waits = [x for x in waits if payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}") and not re.search(r"\bletters? of\b", str(x["kind"]), re.I)]
+    waiting_ = of(public_waits, "public commitment, with no money received yet,") if public and not cut_ and most_(public_waits) > most_(public) else None
+    said = [y for y in (of(private, "private deal" if any(bought_(x) for x in private) else "equity round" if private and all(shares_(x) for x in private) else "private round"), waiting_, cut_ or of(public, "public award or loan") or of([x for x in waits if payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}")], "public commitment, with no money received yet,"), of(other, ("other closed deal" if private or public else "closed deal") if most_(waits) > most_(other) else "other deal" if private or public else "deal")) if y]
     if not said:
         return None
     ids = list(dict.fromkeys(i for _, x in said for i in x["sources"][:2]))
@@ -1926,7 +1929,7 @@ def buyers_words(row):
         who = "buyers of the notes, none named"
     elif re.search(r"\b(?:term loan|loan|credit (?:facility|agreement)|project financing)\b", kind):
         who = "lenders, none named"
-    elif re.search(r"\bpublic offering\b|\b(?:new )?shares sold on the market\b|\bipo\b|\bat.the.market\b|\bregistered direct\b", kind):
+    elif re.search(r"\bpublic (?:share |stock )?offering\b|\b(?:new )?shares sold on the market\b|\bipo\b|\bat.the.market\b|\bregistered direct\b", kind):
         who = "buyers in a public offering"
     else:
         return row
@@ -3453,6 +3456,9 @@ def scaled_twin(text, s, log, where):
         twin = None
         # (the writers of queue and time to connect try 6: "over 750 GW withdrew" cut as another count of the requests that came in)
         for m in re.finditer(r"(?<![\w.,-])(\d[\d,]*(?:\.\d+)?)\s*(kW|MW|GW|kWh|MWh|GWh|TWh)\b", sent) if i and (of_leaving or not leaving.search(sent)) else ():
+            # (the writer of geothermal try 3: Fervo's 396 MW sold to Google, cut as another count of the requests of 2002 to 2025)
+            if re.match(r"[^.;]{0,30}\b(?:contract\w*|sold|agreement)\b", sent[m.end():]) and not re.search(r"\bcontract|\bagreement|\bsold\b", str(s.get("title")), re.I):
+                continue
             k = scales.get(m.group(2).lower())
             if k is None:
                 continue
@@ -4055,7 +4061,7 @@ def says_high(text, s, log, where):
     elif unit == " lb":
         unit = " pounds"
     noun = "count" if clean(s["unit"]).lower() in ("count", "number") else "value"
-    add = f"The highest {noun} from {pts[0][0]} on was {num}{unit}, for {y}."
+    add = f"The highest {noun} from {pts[0][0]} on was {num}{unit}, in {y}."
     log(f"    {where}: {add}")
     return text.rstrip() + " " + add
 
@@ -5984,7 +5990,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         mine.sort(key=lambda row: row["date"] if isinstance(row["date"], str) else "", reverse=True)
         if mine:
             row = mine[0]
-            amount = re.sub(r"^((?:up to|more than|over|about|nearly|almost|at least|approximately) )?(.*) USD$", r"\1USD \2", row["amount"])
+            amount = re.sub(r"^((?:(?:up to|more than|over|about|nearly|almost|at least|approximately) )*)(.*) USD$", r"\1USD \2", row["amount"])
             p["round"] = ", ".join(x for x in (row["kind"], amount, iso_in_words(row["date"][:7]) if isinstance(row["date"], str) else "") if x)
             p["sources"] = list(dict.fromkeys(p["sources"] + row["sources"]))
             log(f"    company {p['name']}: its latest round from its own Capital row: {p['round'][:100]!r}")
@@ -6098,6 +6104,9 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
                 log(f"    risk {clean(x['risk'])[:60]!r}: kept up to the figure no cited passage holds: {how[:100]!r}")
         if ids and how:
             not_known, _ = only_confirmed(r, x["not_known"], ids, log, "risk, not known")      # session 14500: held to the same check
+            if not not_known:      # chain 975 (geothermal try 3: ", about 96 MW (computed)," left the cell empty): the question without its aside
+                plain_ = re.sub(r", (?:about |some |approximately )?(?:USD )?\d[\d,.]*[^,]{0,40},(?= )", "", str(x["not_known"] or ""))
+                not_known = only_confirmed(r, plain_, ids, log, "risk, not known")[0] if plain_ != str(x["not_known"] or "") else ""
             # chain 825 (session 15201, the verdict on run b8277f: "Which companies will fail." stood as a risk's Not known):
             # a Not known that names nothing a reader could look for is not written
             if not_known and (len(not_known.split()) < 5 or re.fullmatch(r"(?:which|what|how many|whether)\b[^.?]{0,30}\b(?:companies|firms|players|projects)\b[^.?]{0,30}\b(?:fail|succeed|survive|win|lose)\w*[.?]?", not_known.strip(), re.I)):
@@ -6118,7 +6127,10 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             log(f"    open question: none of its pages is read today; left out: {ask_[:100]!r}")
             continue
         if re.search(r"\d", ask_):      # a question that states a figure is held to the same check
-            ask_, _ = only_confirmed(r, ask_, keep(q.get("sources")), log, "open question")
+            whole_, (ask_, _) = ask_, only_confirmed(r, ask_, keep(q.get("sources")), log, "open question")
+            if not ask_:      # chain 975 (geothermal try 3: "... over a contract of 15 years or more?" lost whole for its last words)
+                short_ = re.sub(r",? (?:over|for|across|during|within|by|after) [^,?]*\d[^,?]*\?$", "?", whole_)
+                ask_ = only_confirmed(r, short_, keep(q.get("sources")), log, "open question")[0] if short_ != whole_ and len(short_.split()) >= 6 else ""
         if not ask_:
             continue
         why = T(q.get("why_open", ""), q.get("sources"), "open question")
@@ -6420,7 +6432,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             continue      # the store's line of that month tells it
         if any(re.search(rf"\b{w}", f"{row['kind']} {row['company']}", re.I) for w in outside):
             continue
-        amount = re.sub(r"^((?:up to|more than|over|about|nearly|almost|at least|approximately) )?(.*) USD$", r"\1USD \2", row["amount"])
+        amount = re.sub(r"^((?:(?:up to|more than|over|about|nearly|almost|at least|approximately) )*)(.*) USD$", r"\1USD \2", row["amount"])
         lead = f", led by {row['investors']}" if isinstance(row["investors"], str) and row["investors"] and "Department of Energy" not in row["investors"] else ""
         if re.search(r"\bnot (?:named|disclosed|given|stated)\b|none named|buyers in a", lead):      # chain 975: "led by not named on the form"
             lead = ""

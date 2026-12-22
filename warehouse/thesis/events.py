@@ -1749,7 +1749,7 @@ def register(r, store, today=None, pages=None, older=False):
                     cited.insert(1 if who and cited and cited[0] == who else 0, owns)
         if ids:
             out.append({"date": e["date"], "what": what, "kind": e["kind"], "rank": int(e.get("rank") or 3),
-                        "ids": list(dict.fromkeys(ids)), "actor": actor_of(what, e.get("parties", "")),
+                        "ids": list(dict.fromkeys(ids)), "actor": actor_of(what, e.get("parties", "")), "law": bool(e.get("law")),
                         "payers": payers, "payer_ids": payer_ids, "owners": owners, "owner_ids": owner_ids, **_state(r, e)})
     return out
 

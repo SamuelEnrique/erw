@@ -126,7 +126,7 @@ class AfterTheReaders(unittest.TestCase):
         import run as R
         no = lambda *_: None      # noqa: E731
         s = {"points": [[f"{2003 + i}-01-01", v] for i, v in enumerate([72, 92.2, 80, 78, 70, 66, 65, 64, 69.9])], "freq": "P1Y", "unit": "percent", "id": "x"}
-        self.assertEqual(R.says_high("It was 69.9% in 2011.", s, no, "t"), "It was 69.9% in 2011. The highest value from 2003 on was 92.2%, for 2004.")
+        self.assertEqual(R.says_high("It was 69.9% in 2011.", s, no, "t"), "It was 69.9% in 2011. The highest value from 2003 on was 92.2%, in 2004.")
         self.assertEqual(R.says_high("It was 69.9% in 2011, below its peak.", s, no, "t"), "It was 69.9% in 2011, below its peak.")
         import pandas as pd
         table = pd.DataFrame([dict(entity="queue:us:all", variable=v, ts_utc="2011-01-01T00:00:00Z", value=x) for v, x in (("cohort_operating_mw_pct", 8.3), ("cohort_withdrawn_mw_pct", 69.9))])
@@ -632,7 +632,7 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertEqual(R.title_says_open("Less operates", f"8.3% operated. {open_}", [fact], say, "t")[1], "8.3% operated.")
         s = {"unit": "percent", "freq": "annual", "points": [(str(y), v) for y, v in zip(range(2008, 2019), (92.227, 83, 84, 85, 78, 66, 70, 64, 70, 65, 69.9))]}
         self.assertEqual(R.says_high("In 2018 it was 69.9%, against 92.2% in 2008.", s, say, "t"), "In 2018 it was 69.9%, against 92.2% in 2008.")
-        self.assertIn("The highest value from 2008 on was 92.2%, for 2008.", R.says_high("In 2018 it was 69.9%.", s, say, "t"))
+        self.assertIn("The highest value from 2008 on was 92.2%, in 2008.", R.says_high("In 2018 it was 69.9%.", s, say, "t"))
 
     def test_no_round_found_is_not_said_over_an_equity_raise(self):
         import datetime as dt
@@ -943,6 +943,37 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         got = [{"name": n, "owner": "Enbridge, in part", "owner_as": "owner", "role": "x", "status": "Private"} for n in ("Cactus II Pipeline", "Seaway Crude Pipeline Company", "Gray Oak Pipeline")]
         out = SR.named_as_owner([{"name": "Enbridge", "value": "Owns the Ingleside dock and part of the Seaway and Cactus II pipelines."}], got, set(), lambda *_: None)
         self.assertEqual(out[0]["value"], "Owns the Ingleside dock and part of the Seaway and Cactus II pipelines. Also a part owner of Gray Oak Pipeline.")
+
+    def test_a_finished_law_tells_what_it_sets(self):
+        """The writer of geothermal try 3: H.R. 2347 "reforms federal permitting", its terms in the event's own state."""
+        law = {"date": "2026-12-03", "what": "The President signed H.R. 2347, which reforms federal permitting.", "law": True,
+               "state": {"is": "final", "date": "2026-12-03", "what": "It makes lease sales yearly instead of every 2 years and sets 30-day steps for a permit."}}
+        self.assertIn("30-day steps", SY.stands(law))
+        self.assertEqual(SY.stands(dict(law, state=dict(law["state"], what="The Act became law on 3 December 2026."))), "")      # nothing the line lacks
+        self.assertEqual(SY.stands(dict(law, law=False)), "")
+
+    def test_a_loan_not_closed_leads_over_a_smaller_award(self):
+        import run as R
+        row = lambda c, k, a: {"company": c, "kind": k, "amount": a, "date": "2026-12-16", "investors": "U.S. Department of Energy", "sources": ["S1"]}      # noqa: E731
+        got = R.lead_of_rows([row("Alpha", "conditional commitment for a federal loan, not closed", "up to 4.8 billion USD"),
+                              row("Beta", "federal selection for two projects, award still to be negotiated", "up to approximately 35 million USD")], lambda *_: None)["text"]
+        self.assertIn("Alpha's: conditional commitment for a federal loan, up to USD 4.8 billion", got)
+        self.assertNotIn("Beta", got)
+        self.assertIn("up to approximately USD 35 million", R.lead_of_rows([row("Beta", "federal award", "up to approximately 35 million USD")], lambda *_: None)["text"])
+
+    def test_a_role_does_not_say_its_kind_twice(self):
+        f = lambda k, v: SR.kind_said_once({"kind": k, "value": v})["value"]      # noqa: E731
+        self.assertEqual(f("Buyer", "Buyer: its datacenters in New Mexico take the power."), "Its datacenters in New Mexico take the power.")
+        self.assertEqual(f("Oilfield services company", "Oilfield services company that works with Ormat on one pilot."), "Works with Ormat on one pilot.")
+        self.assertEqual(f("Developer", "Developer of the plant."), "Developer of the plant.")
+        self.assertEqual(f("Grid operator", "Grid operator that every new power plant must go through."), "Grid operator that every new power plant must go through.")
+
+    def test_a_contract_s_size_is_no_second_count_of_the_series(self):
+        import run as R
+        s = {"title": "capacity that asked for a connection", "unit": "MW", "id": "x", "points": [("2006-01-01", 391.0), ("2025-01-01", 3451.2)]}
+        kept_ = "It was 3,451 MW in 2025. One developer holds rights for 300 MW, not enough for the 396 MW contracted by its buyer."
+        self.assertEqual(R.scaled_twin(kept_, s, lambda *_: None, "t"), kept_)
+        self.assertEqual(R.scaled_twin("It was 3,451 MW in 2025. Another count gives 396 MW.", s, lambda *_: None, "t"), "It was 3,451 MW in 2025.")
 
     def test_a_sum_of_two_series_of_notes(self):
         import run as R

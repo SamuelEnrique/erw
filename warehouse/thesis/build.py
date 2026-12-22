@@ -809,8 +809,11 @@ def amount_in_currency(r, x, log):
     pool = re.sub(r"(?<=\d),(?=\d{3})", "", " ".join(r.texts_of(x.get("sources"))))
     for n in dict.fromkeys(re.findall(r"\d[\d,]*(?:\.\d+)?", amt)):
         n = n.replace(",", "")
+        # chain 975 (the writer of geothermal try 3: "6.3 million" cut beside a page's "$6,300,000"): the sum written out whole is the same sum
+        size = re.search(rf"(?<![\d.]){re.escape(n)}\s*(million|billion)\b", amt.replace(",", ""), re.I)
+        whole = f"{float(n) * (1e6 if size.group(1).lower() == 'million' else 1e9):.0f}" if size else ""
         near = any(rx.search(pool[max(0, m.start() - CURRENCY_NEAR):m.end() + CURRENCY_NEAR])
-                   for m in re.finditer(rf"(?<![\d.]){re.escape(n)}(?!\d|\.\d)", pool))
+                   for w in filter(None, (n, whole)) for m in re.finditer(rf"(?<![\d.]){re.escape(w)}(?!\d|\.\d)", pool))
         if not near:
             log(f"    capital {x.get('company')}: {n} of {amt!r} is not written beside {code} in a cited passage; written as not disclosed")
             return "not disclosed"
