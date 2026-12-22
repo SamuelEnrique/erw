@@ -139,7 +139,9 @@ def lines(events, checked_ids, since, most_rank=2):
     for z in out:
         s, now = z["ev"].get("state") or {}, stands(z["ev"])
         # a license since vacated, an outlook since cut: a reader of the older line must see it there too (crude try 1)
-        if now and z["what"].endswith(now) and not _TURNED.search(now) and any(y is not z and y["date"] == s.get("date") and share(y["what"], s.get("what")) >= 0.6 for y in out):
+        # (nor does a law lose it: the order that waived the Graham Act was then left out by weight, and its duties of 500% stood
+        # as in force: uranium try 5, its writer and reader b)
+        if now and z["what"].endswith(now) and not z["ev"].get("law") and not _TURNED.search(now) and any(y is not z and y["date"] == s.get("date") and share(y["what"], s.get("what")) >= 0.6 for y in out):
             z["what"] = z["what"][:-len(now)].rstrip()
             z["sources"] = list(z["ev"]["ids"])
     return out
@@ -163,7 +165,7 @@ def agency(e, line, publisher):
     return m.group(1) if m else ""
 
 
-_TURNED = re.compile(r"\b(?:vacat|cut\b|lower|revers|withdr|cancel|closed\b|replac|overturn|postpon|delay|den(?:y|ied)|block|paus|stopp|fell|struck|revok|sued|expired|bankrupt)", re.I)
+_TURNED = re.compile(r"\b(?:vacat|waiv|suspend|cut\b|lower|revers|withdr|cancel|closed\b|replac|overturn|postpon|delay|den(?:y|ied)|block|paus|stopp|fell|struck|revok|sued|expired|bankrupt)", re.I)
 
 
 def still_worth(why, title, today=None):

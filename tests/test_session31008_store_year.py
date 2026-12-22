@@ -517,6 +517,23 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertIn("change over five years, the same month, 2021-09-01 to 2026-09-01", said)
         self.assertIn("change over ten years, the same month, 2016-09-01 to 2026-09-01", said)
 
+    def test_a_law_keeps_what_became_of_it_when_the_order_is_its_own_event(self):
+        order = "By Order 5 the President put aside the Act's duties and its sanctions on uranium."
+        law = event("2026-09-18", "The Alpha Act became law: it orders duties of up to 500% on goods from Russia.", 7, **{"is": "followed", "date": "2026-10-16", "what": order, "ids": ["S2"]})
+        law["law"] = True
+        got = SY.lines([law, event("2026-10-16", order, 7, pages=("S2",))], {"S1", "S2"}, SINCE)
+        self.assertIn(order.rstrip("."), next(x for x in got if x["date"] == "2026-09-18")["what"])
+
+    def test_a_fact_told_from_its_series_cites_no_page_beside_it(self):
+        import run as R
+        r = SimpleNamespace(sources={"a": {"id": "S1", "cited": ["The plant makes 1,100,000 tons."]}, "b": {"id": "S2", "cited": ["Its cost was USD 555 a ton."]}},
+                            erw=[{"id": "E1", "result": "output: 2026-09-01: 827128; 2025-09-01: 740500; change: 12% (11.7%)"}])
+        row = lambda text: [{"n": 1, "fact": {"text": text, "sources": ["S1", "S2", "E1"]}, "sources": ["S1", "S2", "E1"]}]      # noqa: E731
+        said = lambda text: R.pages_of_the_fact(row(text), {1: "E1"}, r, lambda *_: None)[0]["sources"]      # noqa: E731
+        self.assertEqual(said("Output was 827,128 tons in September 2026, 11.7% more than a year before."), ["E1"])
+        self.assertEqual(said("Output was 827,128 tons in September 2026, at a cost of USD 555 a ton."), ["S2", "E1"])
+        self.assertEqual(said("Output was 827,128 tons in September 2026. New mills opened."), ["S1", "S2", "E1"])
+
     def test_the_bound_and_the_day_of_a_round_stay_with_it(self):
         import run as R
         row = R.round_row("Radiant", "Series D, more than USD 300 million, as announced on 17 December 2025, December 2025, led by Draper Associates", ["S1"])

@@ -3444,6 +3444,29 @@ def lead_confirmed(r, raw, ids, log, where, min_words=5):
     return ""
 
 
+def pages_of_the_fact(trends, series_ids, r, log):
+    """Chain 975 (reader b of pellets try 4: a trend of US output citing Enviva's plant page, and one of customs figures citing two
+    EIA pages): a drawn trend whose Fact stands on its series alone cites the series alone. A page stays when it holds a figure of
+    the Fact that the series does not; every page stays when a sentence of the Fact gives no figure, or one that neither holds."""
+    by_id, erw = {x["id"]: x for x in r.sources.values()}, {x["id"]: x for x in r.erw}
+    figures = lambda t: {f.rstrip(".,").replace(",", "") for f in re.findall(r"(?<![\w.])\d[\d,.]*", t)} - {str(y) for y in range(1900, 2100)}      # noqa: E731
+    for item in trends:
+        own, ids, text = series_ids.get(item["n"]), item["fact"]["sources"], item["fact"]["text"]
+        if own not in erw or own not in ids or len(ids) < 2 or not re.search(r"\d", text):
+            continue
+        held = figures(erw[own]["result"])
+        whole = {str(round(float(h))) for h in held if re.fullmatch(r"\d+(?:\.\d+)?", h)} | {f"{float(h):.{p}f}" for h in held if re.fullmatch(r"\d+(?:\.\d+)?", h) for p in (1, 2, 3)}
+        others = [{f for f in figures(sent) if len(f) >= 3 and f not in held and f not in whole} for sent in sentences(text)]
+        if any(not re.search(r"\d", sent) for sent in sentences(text)):
+            continue
+        want = set().union(*others) if others else set()
+        keep_ = [i for i in ids if i == own or i not in by_id or want & figures(" ".join(by_id[i]["cited"]))]
+        if len(keep_) < len(ids) and want <= set().union(*[figures(" ".join(by_id[i]["cited"])) for i in keep_ if i in by_id], set()):
+            log(f"    trend {item['n']}: its Fact stands on its series; {len(ids) - len(keep_)} page(s) that hold none of its figures are not cited")
+            item["fact"], item["sources"] = dict(item["fact"], sources=keep_), keep_
+    return trends
+
+
 def other_figure(r, s, ids, log, where):
     """Session 14500 (the verdict on run d29458: a chart of 95 reactors stood above a cited page that writes 94, and the
     report said nothing of it). When a passage the trend cites gives another figure for the series' own measure (the
@@ -5070,6 +5093,8 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
                 still = f"{head_} {still}".strip() if head_ else still
                 if still != item["fact"]["text"]:
                     item["fact"] = dict(item["fact"], text=still or "not confirmed")
+    if getattr(r, "store_rows", None):
+        trends = pages_of_the_fact(trends, series_ids, r, log)
     trends = st_.tell_later(trends, st_.later_figures((getattr(r, "store_key", "") or "")), getattr(r, "year_events", None) or [], {x["id"] for x in r.sources.values() if x.get("checked")}, log)
     log(f"  the literal-number check: {checked['facts']} trend facts, {checked['unconfirmed']} written with a sentence holding a number no source holds (cut)")
     r.checked = checked

@@ -263,10 +263,11 @@ NICHES = [
      # chain 975: where it comes from is Russia's enrichment by name and what the US makes itself, before the sum of all others
      "own": [own("eia_uranium_supply_annual", r"eia_uranium_supply:us", r"enrichment_from_russia", "enrichment bought from Russia", "enrichment services from Russia bought by US reactor owners and operators (EIA, SWU)"),
              own("eia_uranium_supply_annual", r"eia_uranium_supply:us", r"us_production", "US uranium output", "uranium concentrate produced in the United States (EIA)"),
-             own("eia_uranium_marketing_annual", r"eia_uranium:us", r"purchased_foreign_origin", "uranium of foreign origin bought", "uranium of foreign origin bought by US reactor owners and operators (EIA)"),
+             # both readers of uranium try 5: the price of enrichment, the half of the question no chart measured
+             own("eia_uranium_marketing_annual", r"eia_uranium:us", r"enrichment_price", "enrichment price", "the weighted price of enrichment services bought (EIA)"),
              own("eia_uranium_marketing_annual", r"eia_uranium:us", r"price_purchased_total", "uranium price paid", "the weighted price US owners and operators paid for uranium (EIA)"),
-             own("eia_uranium_marketing_annual", r"eia_uranium:us", r"enrichment_foreign_origin", "enrichment of foreign origin", "enrichment services of foreign origin bought (EIA, SWU)"),
-             own("eia_uranium_marketing_annual", r"eia_uranium:us", r"enrichment_price", "enrichment price", "the weighted price of enrichment services bought (EIA)")],
+             own("eia_uranium_marketing_annual", r"eia_uranium:us", r"purchased_foreign_origin", "uranium of foreign origin bought", "uranium of foreign origin bought by US reactor owners and operators (EIA)"),
+             own("eia_uranium_marketing_annual", r"eia_uranium:us", r"enrichment_foreign_origin", "enrichment of foreign origin", "enrichment services of foreign origin bought (EIA, SWU)")],
      "near": []},
     {"key": "geothermal_power", "name": "Geothermal power in the US",
      "names": ["geothermal power in the us", "geothermal power", "geothermal", "next-generation geothermal", "enhanced geothermal"],
