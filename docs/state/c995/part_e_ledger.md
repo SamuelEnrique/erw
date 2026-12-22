@@ -7,3 +7,4 @@ what it changed. Files are under `docs/state/c995/` (`agent/`, `blind/`, `verdic
 | Done (UTC) | Niche | Step | File | Tokens | Minutes | Searches | Result |
 |---|---|---|---|---|---|---|---|
 | 22:01 | Geothermal | editor, pass 1 | `agent/geo_agent2.md`, `agent/geo_mend_notes.md` | 163,364 | 37 | 17 | 25 faults named, 23 mended; 19 of 29 company rows changed, 3 added, 5 removed; about 60 facts from 35 new pages; the 505 MW of transmission found |
+| 22:06 | EV fast charging | editor, pass 1 | `agent/ev_agent2.md`, `agent/ev_mend_notes.md` | 344,524 | 42 | 35 | 26 faults named, 22 mended, 3 in part; 11 company rows and 2 capital rows changed; about 50 figures from 15 new pages; Tesla's sites in use 20.6% of the time against 8.8% elsewhere |
