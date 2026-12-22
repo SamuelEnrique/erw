@@ -1,0 +1,14 @@
+# A fresh reader on `/events/covid-2020` (chain 990, 22 December 2026)
+
+A subagent's own words, from four pictures of the local build and the page's text. Not checked: a reader can misread.
+
+**Written from the first desk screen only:** US electricity demand in spring 2020 against 2018-19, for seven grids and the lower 48, aimed at analysts and reporters. I could read a chart or switch to a table. Most lines sit below zero, but no sentence says how much COVID cut demand.
+1. **Thirty seconds:** The topic and reader are clear after reading the whole page, but not the answer. The two intro paragraphs are mostly dates and caveats.
+2. **Takeaway:** The chart suggests the Lower 48 ran about 5-10% below 2019. I wouldn't quote it: no weather control, and the sentence meant to state it reads "license needed below what its baseline days predict". The only estimate shown is ERCOT price, -4.33 USD/MWh.
+3. **Lost the thread:** "Deepest weekly drop against the baseline: license needed in the week of 2020-04-12." After that, the tables switch from seven grids to "thirteen regions", and "A region hour by hour" appears.
+4. **Broken:** "license needed" fills every grid's drop line, the headline estimate ("(95 percent interval license needed to license needed), license needed of the license needed expected. The interval excludes zero") and nearly the whole estimates table. The downloads say "held: license needed". It looks like a failed template or a paywall, with no explanation or way to get one.
+4b. **Figures that look wrong:** Mid-Atlantic "Highest hour" 215,682 MW against a baseline of 74,655, and Tennessee 43,225 against 15,803. Northwest shows "+0.6" from "48 of 2,210" hours. The interval chart's title starts lower case ("the Lower 48") and its axis reads "1,998,229 / -292,110 / -2,582,449".
+5. **Insider language:** "ERW table event_window_daily (source report erw:event_window)", "variable demand_pct_vs_baseline_week", "lib/eventstudy.ts, the twin of warehouse/derived/event_study.py", "HB_HUBAVG", "Six regions are new to the site", "Demand here is demand served", "Decisions on this page (15)".
+6. **Phone:** The menu wraps to three rows, and the first screen is nearly all text. The estimates and region tables are cut at the right edge and need sideways scrolling. The estimates table's "Outcome" column stacks one or two words a line. The weekly chart's end labels crowd together, and source lines and the interval chart are very small.
+7. **Stay or send:** No. The repeated "license needed" makes the key results unreadable, and I'd worry a colleague would think the site is broken.
+8. **Biggest change:** Put one plain sentence under the title giving the answer (the percent drop by grid), and replace every "license needed" with a publishable figure, or remove those blocks with a single short explanation.

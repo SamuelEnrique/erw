@@ -4,9 +4,9 @@ Energy Research Warehouse (ERW). Branch `wip/c990-launch-audit`, worktree `erw-c
 `578d7259fe`. Started 10:51 UTC, unattended, to about 20:51 UTC. Model spend USD 0. Nothing lands; production is not touched.
 
 **If this window stops here:** the audit is `docs/reviews/launch-audit-2026-12-22.md` and its mends are rows C990-1 to
-C990-30 in `docs/state/landing_request_window1.md`. Both are on this branch and complete as a first version. To go on:
-read the pages that have no stranger's read yet (`read: null` in `docs/state/c990/verdicts.mjs`), change that file, and run
-`node docs/state/c990/tools/build_audit.mjs`, which rebuilds the audit from it, the measurements and `audit_words.md`.
+C990-39 in `docs/state/landing_request_window1.md`. Both are on this branch. Every page a visitor could open has been read by a stranger. To
+go on: fetch origin/main, see what landed of the rows, change `docs/state/c990/verdicts.mjs` (or `patch_verdicts.mjs` with a
+file of changes) and `audit_words.md`, and run `bash docs/state/c990/tools/refresh.sh`, which keeps the reads and rebuilds the audit.
 Do not edit the audit itself. Push with `bash docs/state/c990/tools/push.sh`, which runs held_public first.
 
 ## What was done, by the clock (UTC)
@@ -18,9 +18,14 @@ Do not edit the audit itself. Push with `bash docs/state/c990/tools/push.sh`, wh
 - to 11:14 106 addresses opened at 1280 and 390 px; `check-values` over 192 addresses; 531 links followed.
 - 11:19 to 11:25 the reads of strangers, 72 pages; the verdicts; the rows; the audit's first version.
 
+- 11:24 the first version pushed (`796bd5766a`).
+- 11:25 to 11:32 the other 26 reads; the game replayed at a phone's true width; four faults that no check sees (rows C990-32,
+  33, 25 and 1); rows C990-31 to C990-39.
+
 ## Settled, so that nobody looks again
 
-- The battery game plays to its end on a phone in all three modes. A first run could not find the button in Normal and
-  Hard: the script looked for "Charge" and the button says "Hold to charge (buy)". The script's fault, not the page's.
+- The battery game ends properly on a phone in all three modes. The first two runs were not at phone width (Chrome's window is
+  never under 500 px: set the device metrics), so their "390 px" was wrong; the third was, and found row C990-31.
+- `check-holds.mjs` lists 23 figures (Texas's and California's bills, a load the reader types): none is of a held grid.
 - `check-values` fails 18 pages and no figure: `/policy` has none, and 17 addresses of held grids answer 404.
 - The board's strip does not compare different days: it falls back to the last day all its grids hold.

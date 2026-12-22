@@ -21,6 +21,7 @@ await Promise.all(["Easy", "Normal", "Hard"].map((mode) => withBrowser(async (h)
   try {
     await h.send("Network.enable");
     await h.send("Network.setBlockedURLs", { urls: ["*/api/*"] });
+    await h.send("Emulation.setDeviceMetricsOverride", { width: 390, height: Number(process.env.H ?? 844), deviceScaleFactor: 1, mobile: true });   // the window alone is never under 500 px wide
     await h.send("Emulation.setTouchEmulationEnabled", { enabled: true, maxTouchPoints: 1 });
     await h.go(`${base}/play/battery`);
     await h.sleep(2500);
@@ -32,7 +33,7 @@ await Promise.all(["Easy", "Normal", "Hard"].map((mode) => withBrowser(async (h)
     await h.sleep(1500);
     await shot(h, `play_${mode}_a.jpg`);
     const box = await h.evaluate("(() => { const b=[...document.querySelectorAll('button')].find((e)=>/charge/i.test(e.innerText.trim())); if(!b) return null; const r=b.getBoundingClientRect(); return {x:r.x+r.width/2,y:r.y+r.height/2,vis:r.top>=0&&r.bottom<=innerHeight,t:b.innerText}; })()");
-    log.push(`charge button ${JSON.stringify(box)}`);
+    log.push(`charge button ${JSON.stringify(box)} at ${await h.evaluate("innerWidth+' x '+innerHeight+', price at y '+Math.round([...document.querySelectorAll('div,span')].find((e)=>/USD\\/MWh now$/.test(e.innerText?.trim()??''))?.getBoundingClientRect().top)")}`);
     if (box) {
       await h.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x: box.x, y: box.y }] });
       await h.sleep(2500);

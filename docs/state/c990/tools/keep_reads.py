@@ -30,7 +30,7 @@ for f in glob.glob(os.path.join(tasks, "agent-*.jsonl")):
                 first = text
             if m.get("role") == "assistant" and text.strip():
                 last = text.strip()
-    a = re.search(r"\(address: ([^)\s]+)\)", first or "")
+    a = re.search(r"\(address: ([^),\s]+)[^)]*\)", first or "")
     if not a or not last:
         continue
     page = a[1]
