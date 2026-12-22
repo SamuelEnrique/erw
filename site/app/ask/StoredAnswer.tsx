@@ -4,7 +4,7 @@
 // with the table and filter behind each figure and the day it was asked. No model is called and nothing is sent; the
 // figures are the stored text's, as of that day, so they carry no data-check key (as components/grid/AskExamples.tsx).
 // An answer whose table is held for the grid today is never chosen; with none left, nothing is drawn.
-import { gridAskExamples, type ShownExample } from "@/lib/gridask";
+import { gridAskExamples, runWords, type ShownExample } from "@/lib/gridask";
 import { Tip } from "@/components/tool/ToolPage";
 
 const PREFER = "s302:q02";   // the load-weighted real-time price at HB_HUBAVG: the figure the Datacenters page computes
@@ -35,7 +35,7 @@ export function StoredAnswer({ now = new Date() }: { now?: Date }) {
       </ul>
       <p className="m-0 mt-2 text-xs text-muted" data-ask-stored-run={e.file}>
         {/* the run, its file and question in the hover, word for word (a cold read: the path read as plumbing on a first screen) */}
-        Nothing here is sent or asked again. Ask your own at the left.<Tip label="where this answer is stored" id="ask-stored-run">From {e.run}: {e.file}, question {e.question_id}.</Tip>
+        Nothing here is sent or asked again. Ask your own at the left.<Tip label="where this answer is stored" id="ask-stored-run">From {runWords(e.run)}: {e.file}, question {e.question_id}.</Tip>
       </p>
     </section>
   );

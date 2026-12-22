@@ -5,7 +5,7 @@
 // edited on other branches), and is drawn with the same marks, so a test reads it as it reads the others. Words only:
 // no figure of the page reads it. docs/methods/map.md, section 14, carries the same list;
 // tests/test_session7601_map.py holds the two to one list.
-import { InternalOnly } from "@/components/Internal";
+import { InternalOnly, Said } from "@/components/Internal";
 import { Tip } from "@/components/tool/ToolPage";
 
 export type MapDecision = { key: string; text: string; session: string; def: string; source: string };
@@ -68,10 +68,10 @@ export function MapDecisions() {
       <ul className="mt-2 max-w-3xl list-disc space-y-1 pl-5 text-sm" data-decision-count={MAP_DECISIONS.length}>
         {MAP_DECISIONS.map((d) => (
           <li key={d.key} data-decision={d.key}>
-            {d.text}
+            <Said text={d.text} />
             <Tip id={`decision-map-${d.key}`} label="this choice's default and source">
-              <span className="block" data-decision-default={d.key}><strong>Default:</strong> {d.def}</span>
-              <span className="block" data-decision-source={d.key}><strong>Source:</strong> {d.source}</span>
+              <span className="block" data-decision-default={d.key}><strong>Default:</strong> <Said text={d.def} /></span>
+              <span className="block" data-decision-source={d.key}><strong>Source:</strong> <Said text={d.source} source /></span>
               <span className="block" data-decision-session={d.key}><InternalOnly><strong>Made in:</strong> {d.session}.</InternalOnly></span>
             </Tip>
           </li>

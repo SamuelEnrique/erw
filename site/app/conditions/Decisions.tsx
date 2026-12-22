@@ -1,7 +1,7 @@
 // Energy Research Warehouse (ERW) site, session 9000 (chain 601, part G): the decisions of the grid conditions page, in
 // the form of the congestion page's (app/congestion/Decisions.tsx). docs/methods/grid_conditions.md carries the same
 // reasoning; tests/test_session9000_conditions.py holds the page to its files.
-import { InternalOnly } from "@/components/Internal";
+import { InternalOnly, Said } from "@/components/Internal";
 import { Tip } from "@/components/tool/ToolPage";
 
 export type ConditionsDecision = { key: string; text: string; session: string; def: string; source: string };
@@ -48,10 +48,10 @@ export function ConditionsDecisions() {
       <ul className="mt-2 max-w-3xl list-disc space-y-1 pl-5 text-sm" data-decision-count={CONDITIONS_DECISIONS.length}>
         {CONDITIONS_DECISIONS.map((d) => (
           <li key={d.key} data-decision={d.key}>
-            {d.text}
+            <Said text={d.text} />
             <Tip id={`decision-conditions-${d.key}`} label="this choice's default and source">
-              <span className="block" data-decision-default={d.key}><strong>Default:</strong> {d.def}</span>
-              <span className="block" data-decision-source={d.key}><strong>Source:</strong> {d.source}</span>
+              <span className="block" data-decision-default={d.key}><strong>Default:</strong> <Said text={d.def} /></span>
+              <span className="block" data-decision-source={d.key}><strong>Source:</strong> <Said text={d.source} source /></span>
               <span className="block" data-decision-session={d.key}><InternalOnly><strong>Made in:</strong> {d.session}.</InternalOnly></span>
             </Tip>
           </li>

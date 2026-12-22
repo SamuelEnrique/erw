@@ -24,6 +24,7 @@ import { DEMAND_DECISIONS } from "@/lib/decisions";
 import { ConsumptionView } from "../consumption/view";
 import { DEMAND_GROWTH_DECISIONS } from "../explore/demand-growth/Decisions";
 import faultsJson from "@/data/data_faults.json";
+import { publicSource, publicText } from "@/lib/publicwords";
 import { demandGrowth } from "@/lib/siting";
 
 // Session 7543 (chain 304, part C: the read of /demand as a utility planner reads it,
@@ -31,7 +32,7 @@ import { demandGrowth } from "@/lib/siting";
 // on another page, so the two pages cannot say different things: the explorer's line on demand against retail sales
 // (app/explore/demand-growth/Decisions.tsx, "against-sales"), the register's entry on California's early 2019
 // (data/data_faults.json), and how an hour is named (the explorer's "local-time" line, in this page's words).
-const AGAINST_SALES = (() => { const d = DEMAND_GROWTH_DECISIONS.find((x) => x.key === "against-sales")!; return `${d.text} ${d.def} Source: ${d.source}`; })();
+const AGAINST_SALES = (() => { const d = DEMAND_GROWTH_DECISIONS.find((x) => x.key === "against-sales")!; return `${publicText(d.text)} ${publicText(d.def)} Source: ${publicSource(d.source)}`; })();
 const faults = faultsJson as unknown as { rows: Fault[]; status_words: Record<string, string> };
 /** Session 7543 (the read, row 12): the All grids tab of the datacenter cost page computes its own demand growth from
  *  this file (lib/siting.ts, demandGrowth: the last twelve months over the twelve before), another period from this

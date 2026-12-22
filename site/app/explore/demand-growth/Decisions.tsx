@@ -1,3 +1,4 @@
+import { Said } from "@/components/Internal";
 import { Tip } from "@/components/tool/ToolPage";
 
 // Session 7508 (chain 304): the choices the demand growth explorer's figures rest on, in the form of the tools at the
@@ -83,10 +84,10 @@ export function DemandGrowthDecisions() {
       <ul className="mt-2 max-w-3xl list-disc space-y-1 pl-5 text-sm" data-decision-count={DEMAND_GROWTH_DECISIONS.length}>
         {DEMAND_GROWTH_DECISIONS.map((d) => (
           <li key={d.key} data-decision={d.key}>
-            {d.text}
+            <Said text={d.text} />
             <Tip id={`decision-7508-${d.key}`} label="this choice's default and source">
-              <span className="block" data-decision-default={d.key}><strong>Default:</strong> {d.def}</span>
-              <span className="block" data-decision-source={d.key}><strong>Source:</strong> {d.source}</span>
+              <span className="block" data-decision-default={d.key}><strong>Default:</strong> <Said text={d.def} /></span>
+              <span className="block" data-decision-source={d.key}><strong>Source:</strong> <Said text={d.source} source /></span>
             </Tip>
           </li>
         ))}

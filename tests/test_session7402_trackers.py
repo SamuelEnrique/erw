@@ -44,8 +44,8 @@ class TheSharedBlock(unittest.TestCase):
         self.assertIn('import { Tip } from "@/components/tool/ToolPage";', b)
         self.assertIn("{d.def || d.source ? (", b)
         self.assertIn("<Tip id={`decision-${id}-${d.key}`} label=\"this choice's default and source\">", b)
-        self.assertIn("<strong>Default:</strong> {d.def}", b)
-        self.assertIn("<strong>Source:</strong> {d.source}", b)
+        self.assertIn("<strong>Default:</strong> <Said text={d.def} />", b)
+        self.assertIn("<strong>Source:</strong> <Said text={d.source} source />", b)
         # the line itself is as the five tools' pages draw it
         self.assertIn('{d.text} <InternalOnly><span className="text-xs text-muted">({d.session}{d.ruling ? `; ${d.ruling}` : ""})</span></InternalOnly>', b)
         self.assertIn("def?: string; source?: string", src("site", "lib", "decisions.ts"))

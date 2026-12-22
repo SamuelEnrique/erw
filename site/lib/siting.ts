@@ -489,7 +489,7 @@ export function tariffWords(f: Files, r: Row): { why: string; words: string } | 
   const uc = utilityCell(f, r);
   if ("why" in uc || !uc.u || !f.tariffs) return null;
   const num = uc.u.number;
-  if (f.tariffs.held.includes(num)) return { why: `${uc.u.utility}'s filed large-load schedule is held for a license: its only readable copy is on a host whose terms ask written permission (the owner's ruling 4 of 6 November 2026), so its figures are not shown (${f.tariffs.table}).`, words: "licensed source needed" };
+  if (f.tariffs.held.includes(num)) return { why: `${uc.u.utility}'s filed large-load schedule is held for a license: its only readable copy is on a host whose terms ask written permission, so its figures are not shown (${f.tariffs.table}).`, words: "licensed source needed" };
   const ts = (f.tariffs.utilities[num] ?? []).filter((x) => x.figures?.length);
   if (!ts.length) return null;
   // the adopted schedule first, newest first within a status (the file is newest first)
