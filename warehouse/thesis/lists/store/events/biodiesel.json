@@ -253,7 +253,19 @@
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "still open",
+    "date": "2026-11-30",
+    "what": "Imported renewable diesel remains exempt from the proposed tariffs, says Clean Fuels Alliance America, the trade association for US biodiesel and renewable diesel, which called this disappointing. Renewable diesel has the same customs code as petroleum diesel, which present tariffs also exempt. US makers of these fuels pay tariffs on the raw materials they import.",
+    "pages": [
+     "https://cleanfuels.org/clean_fuels_welcomes_ustr_section_301_investigation_report/"
+    ],
+    "said": "Nov 30, 2026 ... expressed disappointment that imported renewable diesel remains exempt from the proposed tariffs. Under current tariff policies - including existing Section 301 tariffs - distillate fuels are exempt. Since renewable diesel is classified under the same Harmonized Tariff Schedule code as petroleum diesel, imports are also exempt. While U.S. biodiesel, renewable diesel and SAF producers pay tariffs on imported feedstocks ... Clean Fuels Alliance America is the U.S. trade association representing the entire biodiesel, renewable diesel and sustainable aviation fuel supply chain",
+    "publisher": "Clean Fuels Alliance America",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v4",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -486,7 +498,19 @@
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "final",
+    "date": "2026-10-28",
+    "what": "Valero, the other partner, gave amounts for prices and raw materials in its own Renewable Diesel segment. In the first nine months of 2026, against a year before, higher product prices, chiefly for renewable diesel, added about USD 2.6 billion, and dearer raw materials took away about USD 1.1 billion. The segment had operating income of USD 1,209 million, after a loss of USD 248 million.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1035002/000162828026067679/vlo-20260930.htm"
+    ],
+    "said": "Nine Months Ended September 30, 2026 2025 Change Operating income (loss) $ 1,209 $ (248) $ 1,457 Renewable Diesel margin ... An increase in product prices, primarily renewable diesel, had a favorable impact of approximately $2.6 billion. ... An increase in the cost of the feedstocks that we process had an unfavorable impact of approximately $1.1 billion.",
+    "publisher": "Valero Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v4",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -735,6 +759,55 @@
    }
   },
   {
+   "date": "2026-11",
+   "what": "The US exported 9,989 thousand barrels of renewable diesel and renewable jet fuel together in the first eight months of 2026, against 8,681 thousand in the same months of 2025. US plants made 52,038 thousand barrels of renewable diesel, a count without the jet fuel, against 45,119 thousand a year before. Imports of renewable diesel fell to 475 thousand barrels from 1,559 thousand. The counts are from the U.S. Energy Information Administration (EIA).",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "EIA",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/totalenergy/data/monthly/pdf/sec10_9.pdf",
+     "title": "EIA Monthly Energy Review, November 2026, Table 10.4b",
+     "page_age": "",
+     "passages": [
+      "Table 10.4b Renewable Diesel Fuel Overview ... Productiona,d Imports Exports ... 8-Month Total ..... NA NA 52,038 2,186 286 475 9,989 ... 2025 8-Month Total ..... NA NA 45,119 1,895 248 1,559 8,681 ... Data are for \"renewable diesel fuel,\" ... Beginning in 2025, exports data also include renewable jet fuel ... (sustainable aviation fuel) ... Monthly Energy Review November 2026"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Table 10.4b Renewable Diesel Fuel Overview ... Productiona,d Imports Exports ... 8-Month Total ..... NA NA 52,038 2,186 286 475 9,989 ... 2025 8-Month Total ..... NA NA 45,119 1,895 248 1,559 8,681 ... Data are for \"renewable diesel fuel,\" ... Beginning in 2025, exports data also include renewable jet fuel ... (sustainable aviation fuel) ... Monthly Energy Review November 2026",
+   "checked": {
+    "by": "second reader, biodiesel_v4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-30",
+    "what": "The same monthly count of exports dropped to 333 thousand barrels in September 2026, from 1,122 thousand in August 2026 and 1,532 thousand in September 2025.",
+    "pages": [
+     "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=M_EPOORDO_EEX_NUS-Z00_MBBL&f=M"
+    ],
+    "said": "U.S. Exports of Renewable Diesel Fuel (Thousand Barrels) ... 2025 760 543 642 1,264 1,009 1,524 1,599 1,339 1,532 1,769 1,567 1,339 2026 566 1,410 1,017 1,078 1,865 1,288 1,644 1,122 333 ... Release Date: 11/30/2026",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-10-28",
    "what": "Soybean oil on the Chicago market averaged USD 0.70 a pound in the third quarter of 2026, against USD 0.53 a year before.",
    "kind": "record or published count",
@@ -866,7 +939,19 @@
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "still open",
+    "date": "2026-12-17",
+    "what": "World shipments of diesel by sea recovered in October and November 2026, the U.S. Energy Information Administration (EIA) says, after running 11% below the year before from March to September. Shipments south through the Strait of Hormuz were up to 450,000 barrels a day in November, from 40,000 in March; the 2025 average was 840,000. Refineries in the Middle East and Russia still run at low rates. EIA expects US diesel refining margins to decrease in 2027.",
+    "pages": [
+     "https://www.eia.gov/todayinenergy/detail.php?id=68624"
+    ],
+    "said": "Global seaborne diesel flows increased in October and November following disruptions in the Middle East and Russia that kept diesel flows 11% lower from March to September of this year compared with the same period in 2025. ... Refineries in the Middle East are operating at low utilization rates ... Russia’s refineries are operating at low utilization rates ... Diesel flows through the Strait of Hormuz averaged 840,000 barrels per day (b/d) in 2025 ... Exports fell to 40,000 b/d in March 2026 and increased to 450,000 b/d in November. ... we expect U.S. net exports of diesel and U.S. diesel refining margins to decrease in 2027",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v4",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -1223,6 +1308,104 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, biodiesel_v3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-21",
+   "what": "US retail diesel reached USD 6.529 a gallon on 21 September 2026, the highest price in the weekly record of the U.S. Energy Information Administration (EIA), which starts in March 1994. The record is not adjusted for inflation. By 14 December 2026 the price had fallen to USD 5.015 a gallon.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "EIA",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMD_EPD2D_PTE_NUS_DPG&f=W",
+     "title": "EIA, Weekly U.S. No 2 Diesel Retail Prices, released 15 December 2026",
+     "page_age": "",
+     "passages": [
+      "Weekly U.S. No 2 Diesel Retail Prices (Dollars per Gallon) ... 1994-Mar 03/21 1.106 ... 2026-Sep 09/07 5.967 09/14 6.285 09/21 6.529 09/28 6.382 ... 2026-Dec 12/07 5.286 12/14 5.015 ... Release Date: 12/15/2026"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Weekly U.S. No 2 Diesel Retail Prices (Dollars per Gallon) ... 1994-Mar 03/21 1.106 ... 2026-Sep 09/07 5.967 09/14 6.285 09/21 6.529 09/28 6.382 ... 2026-Dec 12/07 5.286 12/14 5.015 ... Release Date: 12/15/2026",
+   "checked": {
+    "by": "second reader, biodiesel_v4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-08",
+    "what": "EIA expects retail diesel to average USD 5.21 a gallon in 2026 and USD 4.66 in 2027, after USD 3.66 in 2025.",
+    "pages": [
+     "https://www.eia.gov/outlooks/steo/report/petro_prod.php"
+    ],
+    "said": "Release Date: December 8, 2026 ... Petroleum Products 2024 2025 2026projected 2027projected ... Retail diesel fuel price (dollars per gallon) 3.76 3.66 5.21 4.66",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-14",
+   "what": "CHS, the largest farmer-owned cooperative in the US, announced plans for a soybean processing plant near Evansville, Wisconsin, at a cost of about USD 700 million. The plant is to process 80 million bushels of soybeans a year into about 1 billion pounds of oil and 2 million tons of meal, and to raise the company's soybean processing capacity by more than two-thirds. CHS names renewable fuel among the markets behind the demand. CHS then aimed to finish the plant in fall 2028.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "CHS",
+   "sources": [
+    {
+     "url": "https://www.chsinc.com/news/chs-to-build-soybean-processing-facility-in-wisconsin/",
+     "title": "CHS to build soybean processing facility in Wisconsin",
+     "page_age": "",
+     "passages": [
+      "September 14, 2026 CHS, a global agribusiness and the nation’s largest farmer-owned cooperative, today announced plans to construct a soybean processing facility near Evansville, Wisconsin, representing an investment of approximately $700 million. The facility will have the capacity to process 80 million bushels of U.S.-grown soybeans annually ... with completion targeted for fall 2028. ... Strong demand across food, feed and renewable fuel markets ... produce approximately 1 billion pounds of oil and 2 million tons of meal annually. ... when the Evansville facility becomes operational, the company’s soybean processing capacity will increase by more than two-thirds."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "September 14, 2026 CHS, a global agribusiness and the nation’s largest farmer-owned cooperative, today announced plans to construct a soybean processing facility near Evansville, Wisconsin, representing an investment of approximately $700 million. The facility will have the capacity to process 80 million bushels of U.S.-grown soybeans annually ... with completion targeted for fall 2028. ... Strong demand across food, feed and renewable fuel markets ... produce approximately 1 billion pounds of oil and 2 million tons of meal annually. ... when the Evansville facility becomes operational, the company’s soybean processing capacity will increase by more than two-thirds.",
+   "checked": {
+    "by": "second reader, biodiesel_v4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11",
+    "what": "Construction began in early November 2026. CHS now expects to finish the plant in late 2028 or 2029.",
+    "pages": [
+     "https://www.chsinc.com/evansville-soy-processing"
+    ],
+    "said": "November 2026 Construction begins at Evansville soybean processing facility Construction began in early November on the new $700 million CHS soybean processing facility in Evansville, Wis. ... Completion is expected in late 2028 or 2029.",
+    "publisher": "CHS",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v4",
      "day": "2026-12-22"
     }
    }
@@ -2141,51 +2324,39 @@
   },
   {
    "date": "2026-02-19",
-   "what": "LanzaJet closed the first part of an equity round with a USD 135 million target, at USD 650 million before the money; with a UK government grant for a plant in Teesside it came to USD 47 million.",
+   "what": "LanzaJet, which makes jet fuel from ethanol, announced the first close of an equity round with a USD 135 million target, led by International Airlines Group (IAG) and Shell. The round values LanzaJet at USD 650 million before the new money. The first close and a UK government grant awarded earlier, for a plant in Teesside, together provide USD 47 million.",
    "kind": "private round or project finance",
    "rank": 2,
    "parties": "LanzaJet; IAG; Shell; Groupe ADP; LanzaTech; Mitsui; UK Department for Transport",
    "sources": [
     {
      "url": "https://www.lanzajet.com/news-insights/lanzajet-announces-47m-in-new-capital-and-first-close-of-equity-round-at-650m-pre-money-valuation",
-     "title": "LanzaJet Announces $47M in New Capital and First Close of Equity Round",
+     "title": "LanzaJet Announces $47M in New Capital and First Close of Equity Round at $650M Pre-Money Valuation",
      "page_age": "",
      "passages": [
-      "today announced the first close of an overall $135 million target equity investment round, at a $650 million pre-money enterprise valuation. The round is co-led by IAG and Shell, with participation from Groupe ADP, LanzaTech, and Mitsui ... grant from the UK Department for Transport’s Advanced Fuels Fund (AFF) to accelerate development of its Project Speedbird, a major SAF biorefinery in Teesside, United Kingdom. The first close of the equity round and the grant together provide LanzaJet with $47 million in capital."
+      "February 19, 2026 - LanzaJet, Inc., a leading next-gen fuels technology company and fuels producer, today announced the first close of an overall $135 million target equity investment round, at a $650 million pre-money enterprise valuation. The round is co-led by IAG and Shell ... commercial-scale ethanol-to-fuels plant. ... LanzaJet was previously awarded a substantial grant from the UK Department for Transport’s Advanced Fuels Fund (AFF) to accelerate development of its Project Speedbird, a major SAF biorefinery in Teesside, United Kingdom. The first close of the equity round and the grant together provide LanzaJet with $47 million in capital."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, biodiesel_v1",
-      "day": "2026-12-21"
+      "by": "second reader, biodiesel_v4",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "today announced the first close of an overall $135 million target equity investment round, at a $650 million pre-money enterprise valuation. The round is co-led by IAG and Shell, with participation from Groupe ADP, LanzaTech, and Mitsui ... grant from the UK Department for Transport’s Advanced Fuels Fund (AFF) to accelerate development of its Project Speedbird, a major SAF biorefinery in Teesside, United Kingdom. The first close of the equity round and the grant together provide LanzaJet with $47 million in capital.",
+   "read": "2026-12-22",
+   "said": "February 19, 2026 - LanzaJet, Inc., a leading next-gen fuels technology company and fuels producer, today announced the first close of an overall $135 million target equity investment round, at a $650 million pre-money enterprise valuation. The round is co-led by IAG and Shell ... commercial-scale ethanol-to-fuels plant. ... LanzaJet was previously awarded a substantial grant from the UK Department for Transport’s Advanced Fuels Fund (AFF) to accelerate development of its Project Speedbird, a major SAF biorefinery in Teesside, United Kingdom. The first close of the equity round and the grant together provide LanzaJet with $47 million in capital.",
    "checked": {
-    "by": "second reader, biodiesel_v1",
-    "day": "2026-12-21"
+    "by": "second reader, biodiesel_v4",
+    "day": "2026-12-22"
    },
    "state": {
-    "is": "followed",
-    "date": "2026-06-23",
-    "what": "LanzaTech put about USD 2.0 million into the first closing and about USD 1.0 million more on 23 June 2026.",
-    "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1843724/000162828026074002/lnza-20260930.htm"
-    ],
-    "said": "At the Initial Closing, the Company purchased 455,522 shares of Series A Preferred Stock for an aggregate purchase price of $2.0 million ... On June 23, 2026, the Company purchased 227,761 additional shares of LanzaJet Series A Preferred Stock for aggregate consideration of approximately $1.0 million",
-    "publisher": "LanzaTech",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, biodiesel_v3",
-     "day": "2026-12-22"
-    }
+    "is": "not known"
    }
   },
   {
@@ -2242,8 +2413,6 @@
  "left_out": [],
  "passes": [],
  "gaps": [
-  "2026-11-25 The US Trade Representative proposed tariffs of up to: told once, and no later held line says where it stands",
-  "2026-11-10 Darling Ingredients, Valero's partner in Diamond Green Diesel, said: told once, and no later held line says where it stands",
-  "2026-10-22 Wholesale diesel, on the New York futures market, averaged: told once, and no later held line says where it stands"
+  "2026-02-19 LanzaJet, which makes jet fuel from ethanol, announced the: told once, and no later held line says where it stands"
  ]
 }

@@ -1,0 +1,50 @@
+{
+ "by": "second reader, homesolar_v2",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "wrong",
+   "why": "The page does not count cars in the 16 GW: it says the combined 16-gigawatt resource draws on the home batteries of Sunrun and Tesla and the smart thermostats and devices of Renew Home, and its footnote builds the figure from battery and HVAC capacity only; cars are named only as part of the wider idea, so the claim holds once cars are taken out of the figure."
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

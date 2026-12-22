@@ -58,6 +58,55 @@
    }
   },
   {
+   "date": "2026-12-21",
+   "what": "A Delaware court approved an agreement between the creditors' trustee and two law firms, Levi & Korsinsky and Robbins, that settles two claims in the bankruptcy of the original SunPower, SunPower Corporation, which filed for Chapter 11 on 5 August 2024 and had its plan confirmed by the court on 18 October 2024.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 3,
+   "parties": "SunPower Corporation (the original); its creditor trustee; Levi & Korsinsky; Robbins",
+   "sources": [
+    {
+     "url": "https://www.inforuptcy.com/browse-filings/delaware-bankruptcy-court/1:24-bk-11649/bankruptcy-case-sunpower-corporation",
+     "title": "Docket of case 24-11649, Delaware Bankruptcy Court",
+     "page_age": "",
+     "passages": [
+      "SunPower Corporation ... Chapter 11 Voluntary Asset Date filed: 08/05/2024 Plan confirmed: 10/18/2024 ... Order Approving the Stipulation by and Between the Creditor Trustee and Levi & Korsinsky, LLP and Robbins LLP Resolving Proof of Claim Nos. 11860 and 11894 (related document(s) 1888, 1889, 1912) Signed on 12/21/2026."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar_v2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "SunPower Corporation ... Chapter 11 Voluntary Asset Date filed: 08/05/2024 Plan confirmed: 10/18/2024 ... Order Approving the Stipulation by and Between the Creditor Trustee and Levi & Korsinsky, LLP and Robbins LLP Resolving Proof of Claim Nos. 11860 and 11894 (related document(s) 1888, 1889, 1912) Signed on 12/21/2026.",
+   "checked": {
+    "by": "second reader, homesolar_v2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-21",
+    "what": "A Delaware court approved an agreement between the creditors' trustee and two law firms, Levi & Korsinsky and Robbins, that settles two claims in the bankruptcy of the original SunPower, SunPower Corporation, which filed for Chapter 11 on 5 August 2024 and had its plan confirmed by the court on 18 October 2024.",
+    "pages": [
+     "https://www.inforuptcy.com/browse-filings/delaware-bankruptcy-court/1:24-bk-11649/bankruptcy-case-sunpower-corporation"
+    ],
+    "said": "SunPower Corporation ... Chapter 11 Voluntary Asset Date filed: 08/05/2024 Plan confirmed: 10/18/2024 ... Order Approving the Stipulation by and Between the Creditor Trustee and Levi & Korsinsky, LLP and Robbins LLP Resolving Proof of Claim Nos. 11860 and 11894 (related document(s) 1888, 1889, 1912) Signed on 12/21/2026.",
+    "publisher": "Delaware Bankruptcy Court docket, as copied by Inforuptcy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-12-08",
    "what": "Nasdaq told Tigo Energy that its shares had closed below USD 1.00 for 30 business days, short of the listing rule.",
    "kind": "other",
@@ -940,6 +989,55 @@
    }
   },
   {
+   "date": "2026-09-23",
+   "what": "Sunrun agreed to put solar and batteries on new homes, in Texas and other markets, to help power the AI computing nodes that SPAN places in them.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "parties": "Sunrun; SPAN",
+   "sources": [
+    {
+     "url": "https://investors.sunrun.com/news-events/press-releases/detail/382/sunrun-and-span-expand-partnership-to-accelerate",
+     "title": "Sunrun release of 23 September 2026",
+     "page_age": "",
+     "passages": [
+      "SAN FRANCISCO, Sept. 23, 2026 ... Under the partnership, Sunrun will provide home solar and battery storage to help power SPAN's XFRA distributed data center solution ... SPAN and Sunrun will partner with leading homebuilders and begin deployments in new construction residential communities in Texas and other specified markets"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar_v2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "SAN FRANCISCO, Sept. 23, 2026 ... Under the partnership, Sunrun will provide home solar and battery storage to help power SPAN's XFRA distributed data center solution ... SPAN and Sunrun will partner with leading homebuilders and begin deployments in new construction residential communities in Texas and other specified markets",
+   "checked": {
+    "by": "second reader, homesolar_v2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-09-23",
+    "what": "The release of 23 September 2026 speaks of the first homes as still to come: the two companies will begin in new housing developments in Texas and other markets, with no day given.",
+    "pages": [
+     "https://investors.sunrun.com/news-events/press-releases/detail/382/sunrun-and-span-expand-partnership-to-accelerate"
+    ],
+    "said": "SAN FRANCISCO, Sept. 23, 2026 ... Under the partnership, Sunrun will provide home solar and battery storage to help power SPAN's XFRA distributed data center solution ... SPAN and Sunrun will partner with leading homebuilders and begin deployments in new construction residential communities in Texas and other specified markets",
+    "publisher": "Sunrun",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-09-11",
    "what": "The Commerce Department found that solar cells and panels from India, Indonesia and Laos were dumped and subsidized, with dumping margins of 123.04 percent, 94.36 percent and 65.43 percent.",
    "kind": "law, tax guidance or tariff",
@@ -1083,6 +1181,55 @@
     "checked": {
      "by": "second reader, homesolar, cells and series",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-08-16",
+   "what": "Breakwall Credit Management, agent for a group of lenders to the solar panel maker Silfab Solar, gave Silfab notice that it had defaulted on its term loans.",
+   "kind": "failure, fire or closure",
+   "rank": 2,
+   "parties": "Silfab Solar; Breakwall Credit Management",
+   "sources": [
+    {
+     "url": "https://cfcanada.fticonsulting.com/SilfabSolar/docs/app%20record.pdf",
+     "title": "Silfab Solar application record, December 2026",
+     "page_age": "",
+     "passages": [
+      "Breakwall, as administrative agent and collateral agent (in such capacities, the \"Term Loan Agent\") ... On August 16, 2026, Breakwall delivered a notice of default under the Term Loan Credit Agreement. ... The Company subsequently missed scheduled interest payments due under that facility."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar_v2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Breakwall, as administrative agent and collateral agent (in such capacities, the \"Term Loan Agent\") ... On August 16, 2026, Breakwall delivered a notice of default under the Term Loan Credit Agreement. ... The Company subsequently missed scheduled interest payments due under that facility.",
+   "checked": {
+    "by": "second reader, homesolar_v2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-21",
+    "what": "At Silfab's request, an Ontario court barred its creditors from acting against it until 31 December 2026, under Canada's law for companies that must settle with their creditors, and set the next hearing for 30 December 2026.",
+    "pages": [
+     "https://cfcanada.fticonsulting.com/SilfabSolar/docs/InitalOrder.pdf"
+    ],
+    "said": "ONTARIO SUPERIOR COURT OF JUSTICE ... MONDAY, THE 21ST ... DAY OF DECEMBER, 2026 ... INITIAL ORDER THIS APPLICATION, made by the Applicants, pursuant to the Companies' Creditors Arrangement Act, R.S.C. 1985, c. C-36, as amended ... THIS COURT ORDERS that until and including December 31, 2026, or such later date as this Court may order (the \"Stay Period\"), no proceeding or enforcement process in any court or tribunal (each, a \"Proceeding\") shall be commenced or continued against or in respect of the Applicants ... THIS COURT ORDERS that the comeback hearing shall be heard on December 30, 2026",
+    "publisher": "Ontario Superior Court of Justice, its order, on the monitor FTI Consulting's site",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v2",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1414,7 +1561,19 @@
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "still open",
+    "date": "2026-10-14",
+    "what": "In October 2026 the framework still rested on a non-binding letter of intent; in September the three companies had announced plans to enroll nearly 21,000 home devices in a programme with the Californian utility PG&E that Google pays for.",
+    "pages": [
+     "https://investors.sunrun.com/news-events/press-releases/detail/384/sunrun-leads-record-grid-dispatch-delivering-enough-energy"
+    ],
+    "said": "SAN FRANCISCO, Oct. 14, 2026 ... Last month, Sunrun, Tesla, and Everyday Electric (formerly Renew Home) announced plans to enroll nearly 21,000 existing flexible energy devices in a new Google-funded distributed power plant with PG&E. Focused on the San Jose area ... the initiative with Tesla and Everyday Electric to provide flexible capacity to utilities and hyperscalers, which is subject to a non-binding letter of intent.",
+    "publisher": "Sunrun",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v2",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -1582,7 +1741,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar_v1",
+      "by": "second reader, homesolar_v2",
       "day": "2026-12-22"
      }
     }
@@ -1594,11 +1753,23 @@
    "read": "2026-12-22",
    "said": "On June 5, 2026, the Company entered into an Agreement and Plan of Merger (the \"Merger Agreement\") with SUNation Merger Sub, Inc., a Delaware corporation and a wholly-owned subsidiary of the Company (the \"Merger Sub\"), and Suniva, Inc., a Delaware corporation (\"Suniva\")",
    "checked": {
-    "by": "second reader, homesolar_v1",
+    "by": "second reader, homesolar_v2",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "still open",
+    "date": "2026-12-17",
+    "what": "SUNation filed the merger's registration statement (Form S-4) with the US securities regulator on 17 December 2026; its stockholders had still to approve the merger, which was expected to close in the first quarter of 2027.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/22701/000114036126048492/ny20075765x5_s4.htm"
+    ],
+    "said": "As filed with the Securities and Exchange Commission on December 17, 2026 ... Form S-4 REGISTRATION STATEMENT ... SUNation Energy, Inc. (Exact name of registrant as specified in its charter) ... in order to obtain the stockholder approvals necessary to complete the Merger ... The Merger is currently anticipated to close in the first quarter of 2027, but the exact timing cannot be predicted.",
+    "publisher": "SUNation Energy, Form S-4",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v2",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -2585,8 +2756,5 @@
  "leads": [],
  "left_out": [],
  "passes": [],
- "gaps": [
-  "2026-06-24 Sunrun, Tesla and Renew Home agreed on a framework: told once, and no later held line says where it stands",
-  "2026-06-05 The installer SUNation Energy and the solar cell maker: told once, and no later held line says where it stands"
- ]
+ "gaps": []
 }

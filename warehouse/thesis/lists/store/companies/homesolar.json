@@ -1450,21 +1450,21 @@
     "as": "investors"
    },
    "round": {
-    "value": "Series B2, USD 96 million",
+    "value": "equity round, series not named, USD 163,252,859 sold of USD 175,842,412 offered",
     "pages": [
-     "https://www.span.io/blog/b2-funding"
+     "https://www.sec.gov/Archives/edgar/data/1763476/000176347626000001/xslFormDX01/primary_doc.xml"
     ],
-    "said": "4/24/2023 ... today announced a Series B2 fundraise of $96 million, bringing the company's total funding to $231 million. The round was led by Wellington Management and included investors such as Congruent Ventures, Capricorn Investment Group, Qualcomm Ventures, Fifth Wall, Munich Re Ventures, A/O PropTech, Amazon's Alexa Fund, among others.",
-    "publisher": "SPAN",
-    "read": "2026-12-21",
+    "said": "Name of Issuer Span.IO, Inc. ... Date of First Sale 2026-01-15 ... Type(s) of Securities Offered (select all that apply) X Equity ... Total Offering Amount $175,842,412 USD ... Total Amount Sold $163,252,859 USD ... enter the total number of investors who already have invested in the offering: 15",
+    "publisher": "SPAN (Span.IO, Inc.), Form D of 27 January 2026",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar 2",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v2",
+     "day": "2026-12-22"
     },
-    "date": "2023-04-24",
-    "kind": "Series B2",
-    "amount": "USD 96 million",
-    "investors": "Wellington Management (lead), Congruent Ventures, Capricorn Investment Group, Qualcomm Ventures, Fifth Wall, Munich Re Ventures, A/O PropTech, Amazon's Alexa Fund",
+    "date": "2026-01-15",
+    "kind": "equity round, series not named",
+    "amount": "USD 163,252,859 sold of USD 175,842,412 offered",
+    "investors": "15 investors, none named in the filing",
     "class": "equity round"
    },
    "gaps": [],

@@ -1,0 +1,26 @@
+{
+ "by": "second reader, queue v6",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "wrong",
+   "why": "7 December 2027 is a date in ERCOT's proposed schedule, told here as a fixed deadline: the cited filing says the schedule assumes contested cases resolve by 31 March 2027 and that a good cause exception (February 2027) is still needed to move the 9 April deadline for posting allocations; a public commenter's recap of the 17 December open meeting (59142 item 110) says the extension was discussed and not granted. The rule itself sets only 60 days after the study report. The 29 January date, the return of security less what is owed, and 14 committed loads for 6,183 MW stand."
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

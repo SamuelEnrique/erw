@@ -461,7 +461,13 @@ def load_store(path, niche="", geography=""):
         held, st["events"] = st.get("events") or [], []
         for e in held:
             e["what"] = tidy_cut(e.get("what"))
-            if whole_sentence(e.get("what") or ""):
+            if e.get("checked") and any(s.get("checked") for s in e.get("sources") or []):
+                # chain 975 (uranium try 4: a license of 30 November 2026 on Cameco's page of prices of the same day): an event
+                # a second reader went through on its own page is one event, whatever else stands on that day or that page.
+                # 40 of 679 were lost here, Berkeley Lab's own counts nearly all, and 17 others took a page not theirs
+                if not any(_key(x) == _key(e) for x in st["events"]):
+                    st["events"].append(e)
+            elif whole_sentence(e.get("what") or ""):
                 add_event(st, e)
         return st
     return {"version": VERSION, "niche": niche, "geography": geography, "events": [], "leads": [], "left_out": [], "passes": []}

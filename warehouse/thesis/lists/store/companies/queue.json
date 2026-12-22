@@ -998,20 +998,20 @@
    },
    "round": null,
    "gaps": [
-    "round: cleanview.co calls the team bootstrapped and names no round"
+    "round: the store holds this cell; not one to mend"
    ],
    "leads": [],
    "role": {
-    "value": "Sells data on planned solar, wind and battery projects in the major interconnection queues and names the developer behind each; it counts 403 developers so far.",
+    "value": "Sells data on US power projects and data centers. Its clean energy tracker covers planned projects in the major interconnection queues, which are the lists of projects waiting to connect to a grid: it counts 2,857 solar, 2,064 battery and 550 wind projects. For each kind it gives the share with a signed interconnection agreement, and it names the developers behind the projects",
     "pages": [
-     "https://cleanview.co/"
+     "https://www.cleanview.co/"
     ],
-    "said": "Every planned solar, wind and battery project in the major interconnection queues, with the developer behind each one. 403 developers identified and counting.",
+    "said": "Track every data center and power project in the US ... Contact salesSee pricing ... Every planned solar, wind and battery project in the major interconnection queues, with the developer behind each one. 403 developers identified and counting. Solar 2,857 planned projects ... Signed interconnection agreement 54% ... Battery storage 2,064 planned projects ... Signed interconnection agreement 35% ... Wind 550 planned projects ... Signed interconnection agreement 56%",
     "publisher": "Cleanview",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue_v6",
+     "day": "2026-12-22"
     },
     "as_of": "2026-12-21"
    }
@@ -1392,7 +1392,7 @@
   "GridUnity: round: the same pages tell of no equity round, only of a matching federal grant",
   "PowerWorld Corporation: status: powerworld.com (company, history, news, partners, contact), the University of Illinois's Research Park and engineering pages and Professor Overbye's page at Texas A&M name its founders and do not say how it is held; no filer of that name at the SEC",
   "PowerWorld Corporation: round: the same pages name no round",
-  "Cleanview: round: cleanview.co calls the team bootstrapped and names no round",
+  "Cleanview: round: the store holds this cell; not one to mend",
   "GridTracker: status: interconnection.fyi (home, about, terms of January 2026) and its newsletter do not say what kind of company it is or how it is held; gridtracker.com is now another firm's site; no filer of that name at the SEC",
   "GridTracker: round: the same pages name no round",
   "SunEnergy1: status: sunenergy1.com (home, history, team, careers, its releases to 10 September 2026) and FERC's order of 16 April 2026 do not say how it is held; no filer of that name at the SEC",

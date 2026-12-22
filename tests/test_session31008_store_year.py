@@ -365,6 +365,15 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
                 self.assertEqual(sum(e["date"] == r["date"] and e["what"].startswith(r["event"]) for e in events), 1, r)
                 self.assertTrue(r["why"])
 
+    def test_the_loader_keeps_every_event_a_second_reader_marked_right_on_its_own_page(self):
+        base = os.path.join(SR.STORE, "events")
+        for name in sorted(os.listdir(base)):
+            with open(os.path.join(base, name), encoding="utf-8") as f:
+                held = [e for e in json.load(f)["events"] if e.get("checked") and any(s.get("checked") for s in e["sources"])]
+            read = {(e["date"], e["what"]): [s["url"] for s in e["sources"]] for e in ev.load_store(os.path.join(base, name))["events"]}
+            for e in held:
+                self.assertEqual(read.get((e["date"], ev.tidy_cut(e["what"]))), [s["url"] for s in e["sources"]], (name, e["date"], e["what"][:80]))
+
     def test_the_bound_and_the_day_of_a_round_stay_with_it(self):
         import run as R
         row = R.round_row("Radiant", "Series D, more than USD 300 million, as announced on 17 December 2025, December 2025, led by Draper Associates", ["S1"])

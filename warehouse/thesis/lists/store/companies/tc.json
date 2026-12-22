@@ -1872,7 +1872,21 @@
     "class": "equity round"
    },
    "gaps": [],
-   "leads": []
+   "leads": [],
+   "role": {
+    "value": "Makes software that finds unused capacity on the power grid for new data centers built for artificial intelligence (AI). It models a grid under many conditions, such as congestion, outages and weather, to show capacity that the usual process for connecting does not. GridCARE says this cuts the time to connect from years to months for data centers, utilities and energy providers. Its projects cover more than a dozen markets",
+    "pages": [
+     "https://fev.vc/?p=4658"
+    ],
+    "said": "the company’s physics-based Al platform for data center energy activation and operations. GridCare Energize ™ evaluates quadrillions of grid conditions in real time, modeling congestion, outages, weather, and demand variability simultaneously to identify capacity that traditional interconnection processes cannot see. The platform compresses interconnection timelines from years to months, enabling Al factories, utilities, and energy providers to bring gigawatts of new power online ... GridCARE is now engaged in Al factory power acceleration projects spanning more than a dozen markets",
+    "publisher": "Future Energy Ventures (an investor in the round, carrying the company's release)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v6",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-05"
+   }
   }
  ],
  "plants": [],

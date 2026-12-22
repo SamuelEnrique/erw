@@ -1,0 +1,54 @@
+{
+ "by": "second reader, biodiesel v4",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "wrong",
+   "why": "Not the latest: the same LanzaTech filing (Note 16) and LanzaJet's release of 15 October 2026 say that on 14 October 2026 LanzaJet closed a recapitalization with USD 10.0 million of senior secured notes, out of at least USD 20 million committed, in which certain notes and preferred stock were exchanged for warrants, LanzaTech got a warrant that would give it 66.67% of LanzaJet, and Jennifer Holmgren became interim CEO. The February closing and the 23 June purchase are as the filing says."
+  }
+ }
+}

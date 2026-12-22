@@ -671,7 +671,19 @@
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "still open",
+    "date": "2026-10-13",
+    "what": "GridUnity said the same day that it is investing an additional USD 100 million to develop its platform faster, supported by a matching grant of USD 45 million from the U.S. Department of Energy.",
+    "pages": [
+     "https://www.gridunity.com/resources/gridunity-is-named-clean-energy-company-of-the-year-by-the-alliance-for-climate-transition"
+    ],
+    "said": "October 13, 2026 ... GridUnity is investing an additional $100 million to accelerate development of the platform, supported by a $45 million matching grant from the U.S. Department of Energy.",
+    "publisher": "GridUnity",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v6",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -2064,6 +2076,55 @@
    }
   },
   {
+   "date": "2026-06",
+   "what": "Lawrence Berkeley National Laboratory (Berkeley Lab) said that several factors may have contributed to two falls: less capacity waiting to connect to the grid in 2025, and fewer new requests a year than in 2023. One is that some grids stopped or limited new requests: ISO New England and the New York Independent System Operator (ISO) accepted none in 2025, the California ISO accepted none in 2024 or 2025, and the Midcontinent ISO had a cap on its queue in 2025. Others are higher deposits, stricter rules for entering a queue, and the high cost of grid upgrades.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Lawrence Berkeley National Laboratory; California ISO; ISO New England; New York ISO; Midcontinent Independent System Operator",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+     "title": "Queued Up: 2026 Edition, the slides",
+     "page_age": "",
+     "passages": [
+      "June 2026 ... Several factors may have contributed to the reduction in cumulative active queue capacity in 2025 (and reduction in annual requests relative to 2023) ... Request Pauses ... Queue Caps ... Higher at-risk deposits and withdrawal ... penalties; stricter readiness criteria to enter ... MISO: Cap on total queue capacity ... in effect in 2025 ... ISO-NE: No new requests ... resulted in high interconnection upgrade costs ... accepted in 2025 as they transition ... deter developers from submitting new requests ... NYISO: No new requests accepted ... in 2025 as they complete first ... CAISO did not accept any new ... requests in ... 2024 or 2025"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_v6",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "June 2026 ... Several factors may have contributed to the reduction in cumulative active queue capacity in 2025 (and reduction in annual requests relative to 2023) ... Request Pauses ... Queue Caps ... Higher at-risk deposits and withdrawal ... penalties; stricter readiness criteria to enter ... MISO: Cap on total queue capacity ... in effect in 2025 ... ISO-NE: No new requests ... resulted in high interconnection upgrade costs ... accepted in 2025 as they transition ... deter developers from submitting new requests ... NYISO: No new requests accepted ... in 2025 as they complete first ... CAISO did not accept any new ... requests in ... 2024 or 2025",
+   "checked": {
+    "by": "second reader, tc_v6",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "The report gives the dates on which three of these grids were to take requests again: 31 July 2026 for the New York ISO and October 2026 for the California ISO and ISO New England.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
+    ],
+    "said": "Cluster 16 opens in October 2026. ... ISO-NE Focus on Order 2023 compliance; moving to cluster study process. First cluster opens October 2026. ... NYISO Focus on Order 2023 compliance; moving to cluster study process. Cluster application window opens July 31, 2026.",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v6",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-05-19",
    "what": "The California ISO's Board of Governors approved the 2025-2026 transmission plan on 19 May 2026: 38 projects at an estimated USD 6.7 billion, more than half of them driven by forecast load growth and most of the others needed to reach areas where new power plants are to be built or to keep supply reliable.",
    "kind": "market design or grid operator's rule",
@@ -3267,7 +3328,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-10-13 GridUnity, whose software manages requests to connect to the: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): PJM's fourth expedited-track acceptance is in the cited source but not reported. (tc_try5 a)",
   "missing or stale (a reader's lead): Policy is padded with PJM co-location orders and omits FERC's MISO and fast-track rulings. (tc_try5 a)",
   "missing or stale (a reader's lead): FERC's 16 April and 18 June 2026 large-load orders are missing from the timeline. (tc_try5 b)",
