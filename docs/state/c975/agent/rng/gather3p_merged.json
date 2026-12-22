@@ -1,0 +1,18 @@
+{
+ "kept": 15,
+ "dropped": [
+  {
+   "id": "e4.state",
+   "claim": "the event \"EPA's percentage standards for 2026 and 2027 do allow for exempted small refineries. They take out the average of 2022 to 2024, 4.35 billion gallons of gasoline and 3.20 billion gallons of diesel, as the exempt fuel of each year. EPA does not plan to revise the percentages if the exemptions turn out otherwise.\" is done, and nothing later changed it: The rule was published on 1 April 2026.",
+   "mark": "wrong",
+   "why": "Something later bears on it: EPA's proposed rule in the Federal Register of 16 October 2026 (2026-21155) quotes this very sentence in its footnote 37 and proposes revised percentage standards for 2026 and 2027 because the 2025 exemptions came out higher; it is a proposal and not yet final, but 'nothing later changed it' does not give the state today."
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-11-09: OPAL Fuels' result for the third quarter of 2026 carries costs of earlier quarters: it booked in that quarter the expense for renewable energy certificates (RECs) tied to the Section 45Z output of the first and second quarters. It names this in the note to a line it adds back in its adjusted earnings and does not state the amount apart.",
+   "mark": "wrong",
+   "why": "The note on REC expense tied to Q1/Q2 45Z output stands under the table for the three and nine months ended 30 September 2025, so it speaks of the third quarter of 2025; the table for 2026 has a line 'Impairment, fair value changes and certain financing charges' with no such note, and the release says nothing of REC expense in 2026."
+  }
+ ],
+ "pointers": []
+}

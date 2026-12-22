@@ -18,6 +18,21 @@
    "Waga's own list of projects shows the plant as under construction, with a start in the fourth quarter of 2027."
   ]
  },
+ "S170": {
+  "url": "https://visionrng.com/news/",
+  "title": "Vision RNG news page",
+  "publisher": "Vision RNG",
+  "read": "2026-12-22",
+  "said": [
+   "The Blade $100M methane-reuse project dedicated at WIN Waste Innovations near Fostoria",
+   "Vision RNG develops, designs, builds, owns and operates Landfill Gas (LFG) infrastructure to capture and process LFG into pipeline-grade RNG. ... Vision RNG Closes $28.8 Million Sale of Investment Tax Credit Associated With Laurel Ridge RNG Project ... Vision RNG Announces 25 Year Gas Agreement with Greenwood County South Carolina Landfill ... Vision RNG, Waste Connections, and Delta Gas Launch Landmark Renewable Natural Gas Facility in Kentucky ... Vision RNG secures $207 million in financing from HASI to construct two LFG-to-RNG projects in Ohio ... Vision RNG Celebrates Grand Opening and Ribbon Cutting of Landfill Gas to Renewable Natural Gas Plant at the Meridian Waste Eagle Ridge Landfill in Bowling Green, Missouri ... Vision RNG and Waste Connections Sign Agreement for LFG to RNG Project at the Laurel Ridge Landfill"
+  ],
+  "claims": [
+   "Vision RNG's news page lists the headline that a USD 100 million methane-reuse project was dedicated at the WIN Waste Innovations site near Fostoria. The page gives no date for it and does not say whether the plant sells gas.",
+   "The headline stood on the page when it was read.",
+   "Vision RNG, role: Builds, owns and runs plants that turn landfill gas into pipeline-grade RNG. It launched one in Kentucky with Waste Connections and Delta Gas and sold the tax credit of that project, Laurel Ridge, for USD 28.8 million; opened one at the Eagle Ridge landfill in Missouri; took USD 207 million from HASI to build two in Ohio; and has a 25-year gas agreement in South Carolina. (as of 2026-12-22)"
+  ]
+ },
  "S177": {
   "url": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/final-rule-amendments-and-nonconformance-penalties-model",
   "title": "Final Rule: Amendments and Nonconformance Penalties for Model Year 2027 and Later",
@@ -772,10 +787,10 @@
   "publisher": "",
   "read": "2026-12-22",
   "said": [
-   "the Fuel Systems segment recorded revenues of NOK 526 (372) million ... increase of 41% compared to the same period last year ... deliveries to Mexico and a general uptick in demand in ... the US. ... For natural gas vehicle adoption, t ightening emission regulations, attractive fuel spread s and shorter payback supports a positive medium - to long -term outlook as well. Truck volumes are expected to improve moving into 2027 , although remaining at moderate levels due to expected continued diesel pre -buy activity alongside the implementation of the EPA 2027 NOx regulations"
+   "despite volumes remaining below 2024 levels ... the Fuel Systems segment recorded revenues of NOK 526 (372) million ... increase of 41% compared to the same period last year ... deliveries to Mexico and a general uptick in demand in ... the US. ... For natural gas vehicle adoption, t ightening emission regulations, attractive fuel spread s and shorter payback supports a positive medium - to long -term outlook as well. Truck volumes are expected to improve moving into 2027 , although remaining at moderate levels due to expected continued diesel pre -buy activity alongside the implementation of the EPA 2027 NOx regulations"
   ],
   "claims": [
-   "Hexagon Composites, whose unit Hexagon Agility makes the fuel systems of natural gas trucks, said the revenue of that segment rose by 41% in the third quarter of 2026 to NOK 526 million, mainly on heavy trucks for Mexico and more demand in the US. It counts tighter emission rules, the price gap between gas and diesel and a shorter payback as support for later years. It expects truck volumes to improve into 2027 and to stay moderate, as buyers take diesel trucks ahead of EPA's 2027 rules on nitrogen oxides."
+   "Hexagon Composites, whose unit Hexagon Agility makes the fuel systems of natural gas trucks, said the revenue of that segment rose by 41% in the third quarter of 2026 to NOK 526 million, mainly on heavy trucks for Mexico and more demand in the US. It counts tighter emission rules, the price gap between gas and diesel and a shorter payback as support for later years. It expects truck volumes to improve into 2027 and to stay moderate, as buyers take diesel trucks ahead of EPA's 2027 rules on nitrogen oxides. The report adds that volumes remained below 2024 levels, in a passage on the group that does not name the segment."
   ]
  },
  "S37": {
@@ -1012,15 +1027,17 @@
  "S47": {
   "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-16/html/2026-21155.htm",
   "title": "Proposed Reallocation of Additional 2025 Small Refinery Exemptions, 91 FR, 16 October 2026",
-  "publisher": "",
+  "publisher": "Environmental Protection Agency (Federal Register)",
   "read": "2026-12-22",
   "said": [
    "(Friday, October 16, 2026) ... reallocate an additional 770 million RINs as a result of this significant increase in the actual 2025 exempted RVO as compared to the projected 2025 exempted RVO. ... (i.e., the volume beyond the 990 million RINs originally projected for 2025) ... The EPA did not establish SRE reallocation volumes for cellulosic biofuel ... the additional 770 million RINs would be reallocated equally between the 2026 and 2027 compliance years. Under the 2027 reallocation approach, the additional 770 million RINs would be reallocated only to the 2027 compliance year ... Cellulosic biofuel................ 0.79% 0.84% 0.79% 0.84% 0.79% 0.84%",
-   "The EPA did not establish SRE reallocation volumes for cellulosic biofuel ... On August 31, 2026, the EPA issued decisions on 34 SRE petitions for the 2025 compliance year ... the Agency granted full (100 percent) exemptions to 18 petitions, granted partial (50 percent) exemptions to 11 petitions, denied three petitions, and determined two petitions to be ineligible. ... equaled an actual 2025 exempted RVO of 1.76 billion RINs. ... This is 770 million RINs greater than the projected 2025 exempted RVO ... These RINs represent renewable fuel produced and used in 2025 that exempt small refineries no longer need to retire for compliance ... could reduce RIN prices and demand for renewable fuel and RINs in future years"
+   "The EPA did not establish SRE reallocation volumes for cellulosic biofuel ... projected 7.55 billion gallons of exempted fuel volume in 2025 ... On August 31, 2026, the EPA issued decisions on 34 SRE petitions for the 2025 compliance year ... full (100 percent) exemptions to 18 petitions, granted partial (50 percent) exemptions to 11 petitions ... a 2025 exempted fuel volume of 13.38 billion gallons, which, using the previously established percentage standards for 2025, equaled an actual 2025 exempted RVO of 1.76 billion RINs. ... used estimated gasoline and diesel production volumes from 2025 SRE petitions ... they directly increase the supply of RINs available for other obligated parties to use for compliance. ... roll these RINs forward to the 2026 compliance year and beyond.",
+   "On August 31, 2026, the EPA issued decisions on 34 SRE petitions for the 2025 compliance year ... The 2025 SREs resulted in a 2025 exempted fuel volume of 13.38 billion gallons"
   ],
   "claims": [
    "EPA's proposal to add 770 million RINs to the requirements of 2026 and 2027, equally or all in 2027, was published in the Federal Register on 16 October 2026. They are the part of the 2025 volume exempted for small refineries that is beyond the 990 million RINs EPA had projected. Nothing is added for cellulosic biofuel, whose standard stays at 0.79% for 2026 and 0.84% for 2027 under both options.",
-   "EPA decided 34 small refinery petitions for the 2025 compliance year, with 18 full and 11 half exemptions. The exempt refiners need not retire 1.76 billion RINs of all kinds, 770 million more than EPA had projected, and EPA wrote that this could lower RIN prices and demand. It proposes to add the excess back to 2026 and 2027, but set no such added volume for cellulosic biofuel, the D3 kind."
+   "EPA decided 34 small refinery petitions for the 2025 compliance year, with 18 full and 11 half exemptions. They free 13.38 billion gallons of fuel from the 2025 requirements, where EPA had projected 7.55 billion, and 1.76 billion RINs of all kinds. The figures rest on volumes estimated from the petitions. EPA wrote that this directly increases the supply of RINs other refiners can use, and that those RINs can be rolled forward to 2026 and beyond. It set no added volume for cellulosic biofuel, the D3 kind, to make up for exemptions.",
+   "EPA decided the 2025 petitions on 31 August 2026 and exempted 13.38 billion gallons of fuel."
   ]
  },
  "S48": {
@@ -1352,7 +1369,7 @@
    "On August 31, 2026, EPA announced its decisions on 34 individual small refinery exemption petitions from 34 refineries seeking an exemption from their Renewable Fuel Standard obligations for the 2025 compliance year. ... EPA is granting full (100 percent) exemptions to 18 petitions, granting partial (50 percent) exemptions to 11 petitions, denying three petitions, and determining two petitions to be ineligible."
   ],
   "claims": [
-   "EPA decided 34 small refinery petitions for the 2025 compliance year, with 18 full and 11 half exemptions. The exempt refiners need not retire 1.76 billion RINs of all kinds, 770 million more than EPA had projected, and EPA wrote that this could lower RIN prices and demand. It proposes to add the excess back to 2026 and 2027, but set no such added volume for cellulosic biofuel, the D3 kind."
+   "EPA decided 34 small refinery petitions for the 2025 compliance year, with 18 full and 11 half exemptions. They free 13.38 billion gallons of fuel from the 2025 requirements, where EPA had projected 7.55 billion, and 1.76 billion RINs of all kinds. The figures rest on volumes estimated from the petitions. EPA wrote that this directly increases the supply of RINs other refiners can use, and that those RINs can be rolled forward to 2026 and beyond. It set no added volume for cellulosic biofuel, the D3 kind, to make up for exemptions."
   ]
  },
  "S66": {
@@ -1838,13 +1855,26 @@
   "said": [
    "we are also now seeing a rapid increase in cellulosic RINs retired for non-transportation purposes, which provides further evidence that consumption, rather than production capacity, is increasingly the binding constraint. Specifically, retirements of cellulosic RINs for non-transportation use increased from 0.4 million RINs in 2024 to 74.5 million RINs in 2025",
    "Because cellulosic RINs can only be separated and made available to demonstrate compliance if the CNG/LNG is used as transportation fuel, EPA decided it was appropriate to consider constraints related to the use of CNG/LNG as transportation fuel in determining the Analyzed Volumes.",
-   "in 2026 and 2027, cellulosic volumes from renewable CNG/LNG are constrained by total CNG/LNG transportation usage."
+   "in 2026 and 2027, cellulosic volumes from renewable CNG/LNG are constrained by total CNG/LNG transportation usage.",
+   "whereas the 2023-2025 cellulosic biofuel exempted RVOs total 140 million RINs ... partially waive the 2025 cellulosic biofuel volume requirement from 1.38 billion RINs to 1.21 billion RINs. ... Using the same values from the Set 1 Rule for the variables in this formula other than RFVCB (the cellulosic biofuel volume),\\271\\ we have calculated the revised cellulosic biofuel percentage standard for 2025 to be 0.71 percent, down from 0.81 percent.",
+   "a three-year average of the actual exempted gasoline and diesel volumes from 2022-2024 (4.35 billion gallons of gasoline and 3.20 billion gallons of diesel). We believe this projection is an appropriate estimate of exempted gasoline and diesel for 2026 and 2027 as well ... we do not plan to revise the percentage standards for 2026 and 2027 to account for any subsequent changes to our approach to evaluating SRE petitions or other inaccuracies in the projection of exempt volumes of gasoline and diesel.",
+   "until the RNG RIN separator obtains documentation demonstrating that the volume of renewable CNG/LNG was used as transportation fuel. ... For example, an RNG RIN generated on January 1, 2025, can be separated until December 31, 2026. ... An assigned RIN for RNG must be separated by December 31 of the subsequent calendar year after the RIN for RNG was generated. Any RINs for RNG not separated by this date are expired",
+   "An assigned RIN for RNG must be separated by December 31 of the subsequent calendar year after the RIN for RNG was generated. Any RINs for RNG not separated by this date are expired",
+   "Unlike cellulosic RINs--which apply towards an obligated party's cellulosic biofuel, advanced biofuel, and total renewable fuel obligations--CWCs only apply towards an obligated party's cellulosic biofuel obligation and not toward their nested advanced biofuel and total renewable fuel obligation. Obligated parties that satisfy their cellulosic biofuel obligations with CWCs would therefore also have to purchase additional BBD or advanced RINs to meet their associated advanced biofuel and total renewable fuel obligations.",
+   "CWCs only apply towards an obligated party's cellulosic biofuel obligation",
+   "Using the same values from the Set 1 Rule for the variables in this formula other than RFVCB (the cellulosic biofuel volume)"
   ],
   "claims": [
    "More RNG credits are being cancelled because the gas did not go into vehicles. Cellulosic RINs retired because the gas was not used in transport rose from 0.4 million in 2024 to 74.5 million in 2025, by EPA's final rule for 2026 and 2027. EPA takes it as a sign that the use of gas in vehicles, not the output of plants, sets the limit.",
    "It is the count for 2025 in the final rule.",
    "EPA wrote in its final rule for 2026 and 2027 that cellulosic RINs from compressed or liquefied renewable gas can be separated, and so used to meet the requirement, only if the gas is used as transportation fuel. It therefore set its volumes by how much gas vehicles use.",
-   "The rule was published on 1 April 2026."
+   "The rule was published on 1 April 2026.",
+   "EPA cut the 2025 percentage standard for cellulosic biofuel, the D3 kind, from 0.81% to 0.71%, with the volume cut from 1.38 to 1.21 billion RINs. It changed only that volume in the sum and kept every other value of its 2023 rule. EPA put the cellulosic RINs that exempted small refineries need not retire for 2023 to 2025 at 140 million in all, counted before the 2025 petitions were decided.",
+   "EPA's percentage standards for 2026 and 2027 do allow for exempted small refineries. They take out the average of 2022 to 2024, 4.35 billion gallons of gasoline and 3.20 billion gallons of diesel, as the exempt fuel of each year. EPA does not plan to revise the percentages if the exemptions turn out otherwise.",
+   "A D3 RIN made for RNG has a deadline: it must be separated by 31 December of the year after the one it was made in, or it expires. It can be separated only once papers show that the gas was used as transportation fuel. EPA's example is a RIN made on 1 January 2025, which can be separated until 31 December 2026. By the same rule a RIN of 2026 can be separated until 31 December 2027 (computed).",
+   "The deadline stands in the text of the regulation.",
+   "A cellulosic waiver credit does less than a D3 RIN. The credit counts only toward the cellulosic requirement, while a D3 RIN also counts toward the advanced and the total requirement. A refiner that uses credits must therefore also buy other advanced RINs or biomass-based diesel RINs.",
+   "The rule of 1 April 2026 revised the 2025 cellulosic percentage for a lower volume only, and kept the other values of the 2023 rule."
   ]
  },
  "S205": {
@@ -2427,6 +2457,18 @@
    "The page was last updated on 22 January 2026, and 2023 is still the latest year in the count."
   ]
  },
+ "S215": {
+  "url": "https://www.govinfo.gov/content/pkg/FR-2023-07-12/html/2023-13462.htm",
+  "title": "Renewable Fuel Standard: standards for 2023 to 2025, final rule, 88 FR, 12 July 2023",
+  "publisher": "",
+  "read": "2026-12-22",
+  "said": [
+   "The annual percentage standards herein are based on our projection that no gasoline or diesel produced by small refineries will be exempt from RFS requirements ... we project that the exempt volumes from SREs to be included in the calculation specified by 40 CFR 80.1405(c) for 2023, 2024, and 2025 will be zero ... Even were EPA to grant an SRE in the future for 2023-2025, we do not plan to revise the percentage standards to account for such an exemption."
+  ],
+  "claims": [
+   "EPA's rule for 2023 to 2025 worked out its percentage standards as if no small refinery would be exempt: it put the exempt volumes for 2023, 2024 and 2025 at zero. It added that it did not plan to revise the percentages if it granted an exemption later. An exemption for those years therefore lowers the number of RINs that must be retired."
+  ]
+ },
  "S214": {
   "url": "https://www.enbridge.com/stories/2023/march/enbridge-and-divert-inc-collaboration-to-grow-rng-supply-from-wasted-food",
   "title": "Collaboration between Enbridge, Divert aims to grow RNG supply",
@@ -2992,18 +3034,6 @@
    "Amp Americas, status: Private",
    "Amp Americas, owner: named investors: EIV Capital and Generate Capital, its capital sponsors",
    "Amp Americas, round: Commitment from its existing sponsors for more dairy RNG, USD 400 million, 2023, from EIV Capital and Generate Capital (dated 2023)"
-  ]
- },
- "S170": {
-  "url": "https://visionrng.com/news/",
-  "title": "",
-  "publisher": "Vision RNG",
-  "read": "2026-12-22",
-  "said": [
-   "Vision RNG develops, designs, builds, owns and operates Landfill Gas (LFG) infrastructure to capture and process LFG into pipeline-grade RNG. ... Vision RNG Closes $28.8 Million Sale of Investment Tax Credit Associated With Laurel Ridge RNG Project ... Vision RNG Announces 25 Year Gas Agreement with Greenwood County South Carolina Landfill ... Vision RNG, Waste Connections, and Delta Gas Launch Landmark Renewable Natural Gas Facility in Kentucky ... Vision RNG secures $207 million in financing from HASI to construct two LFG-to-RNG projects in Ohio ... Vision RNG Celebrates Grand Opening and Ribbon Cutting of Landfill Gas to Renewable Natural Gas Plant at the Meridian Waste Eagle Ridge Landfill in Bowling Green, Missouri ... Vision RNG and Waste Connections Sign Agreement for LFG to RNG Project at the Laurel Ridge Landfill"
-  ],
-  "claims": [
-   "Vision RNG, role: Builds, owns and runs plants that turn landfill gas into pipeline-grade RNG. It launched one in Kentucky with Waste Connections and Delta Gas and sold the tax credit of that project, Laurel Ridge, for USD 28.8 million; opened one at the Eagle Ridge landfill in Missouri; took USD 207 million from HASI to build two in Ohio; and has a 25-year gas agreement in South Carolina. (as of 2026-12-22)"
   ]
  },
  "S171": {
