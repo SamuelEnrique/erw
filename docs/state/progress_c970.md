@@ -5,21 +5,20 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
-0. Live, each with 0 differences in 29 pages: landings 1 (23:33 UTC), 2 (00:20 UTC, 22 December), 3 (02:20), 4 (03:29),
-   5 (04:06), 6 (04:36) and 7 (05:21).
-1. On GitHub: landing 8 (`3e11caa189`). Gated clean and next to push: landing 9 (`ae219e9c0a`). In its gate: landing 11.
+0. Live, each with 0 differences in 29 pages: landings 1 to 9 and 11 (the last at 07:12 UTC, 22 December).
+1. On GitHub: landing 12 (`2b7826934a`). In its gate: landing 13 (`d287396978`).
    The steps are scripts (`runs/c970/`): `cycle.sh <gated N>` lands N; `land_after.sh <N> 18` waits, takes the after snapshot
    and compares; `next_gate.sh <gated N> <next X>` readies X and starts its gate. Each stops at the first thing not clean.
 2. Waiting, in this order, each its own gate (`runs/c970/gate.sh`, from a full checkout: it refuses a sparse one) and
-   landing, each branch holding the ones before it: `wip/c970-land12`, `13`, `10`, `14`, `15`.
+   landing, each branch holding the ones before it: `wip/c970-land10`, `14`, `15`, `16`.
    The local branches `task/c970-land-N` are merged forward; push each to its `wip/` name before its gate. After gate 13,
    `site/scripts/check-390.mjs` on its own build: the grid pages must read 390/390.
-3. **By 17:00 UTC on 22 December, landings 10, 14 and 15 must be on main**, or these twelve new tables must be set aside from
+3. **By 17:00 UTC on 22 December, landings 10, 14, 15 and 16 must be on main**, or these thirteen new tables must be set aside from
    `warehouse/output` of the main checkout first: `queue_outcomes_annual`, `home_solar_net_metering_annual`,
    `eia_uranium_supply_annual`, `eia_biofuels_supply_monthly`, and landing 15's eight: `eia_net_metering_monthly`,
    `eia_small_scale_solar_monthly`, `interconnection_phases_annual`, `caiso_curtailment_causes_monthly`,
-   `census_wood_pellet_exports_monthly`, `us_lng_capacity_annual`, `crude_price_gap_monthly`, `epa_rin_prices_weekly`. A table the coverage rules do not know stops the nightly run.
-4. After landing 15: pull the main checkout; then the live-set load with the IEA prune (`load.py --prune --dry-run` first: it refuses while this machine's
+   `census_wood_pellet_exports_monthly`, `us_lng_capacity_annual`, `crude_price_gap_monthly`, `epa_rin_prices_weekly`, and landing 16's `geothermal_additions_annual`. A table the coverage rules do not know stops the nightly run.
+4. After landing 16: pull the main checkout; then the live-set load with the IEA prune (`load.py --prune --dry-run` first: it refuses while this machine's
    tables are not the ones coverage describes; `runs/c900/sources_diff.py` must show the IEA row as the only extra); then
    `warehouse/thesis/warehouse_catalog.csv.gz` (`runs/c905/dump_catalog.py`).
 5. The oil reserve (Part 1, item 1) on or after 23 December.
@@ -139,3 +138,14 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 05:24 **Every link and download of the 194 pages followed** (`runs/c970/link_scan.mjs`: 1,310 links; 286 addresses asked, up to
   six variants of a page): none answers an error. Four places on `/research` are missing from the plain page only: they are
   internal cards, which the browser adds for a signed-in reader.
+- 06:05 Landing 8 live, 06:41 landing 9, 07:12 landing 11: 0 differences each.
+- 06:10 **Gate 11's first try was not clean and was run again whole.** One number of 15,084 had no answer from the check: PJM's
+  demand at 04:00 UTC on `/grid/pjm` (97,757 MW). The hourly network file had been rewritten at 06:06:38, while the values
+  were being read (06:03 to 06:10); read by hand after, it held the same 97,757 the page showed. The likely cause is an older
+  copy of the file answering that one read; not proven. The second run was clean (0, 0, 0). First try kept in
+  `runs/c970/gate11_try1` on this machine.
+- 07:28 **Row C975-9** (landing 16, session 30024): `geothermal_additions_annual`, 50 rows from two tables the warehouse holds,
+  no request to a publisher; validator 0, every value equals window 2's trial, draft count on Redivis equal, nothing released.
+  One mend: the header named its two inputs with a comma, which coverage does not read; now a semicolon. 534 test files that
+  name a changed file: the one failure is the old local copy named above.
+- Rows C975-6 and C975-8 (the tool itself) say they are not asked to land yet; C975-3 is held by its window.

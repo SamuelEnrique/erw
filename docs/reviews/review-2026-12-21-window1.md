@@ -86,3 +86,5 @@ Each can be undone with one commit, or as said.
     The credit prices are read from EPA's public dashboard as any visitor sees it: EPA publishes them nowhere else, offers them
     for export there, and the host has no robots file. Undo: revert session 30023.
 18. **The nightly run may take 20 hours and waits 4 hours for its turn** (your ruling 24). It still starts at 09:00.
+19. **One more table for the Thesis Builder:** geothermal units by the year they started, from EIA lists the warehouse holds. Undo:
+    revert session 30024.

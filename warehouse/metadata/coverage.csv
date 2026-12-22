@@ -476,6 +476,7 @@ generation_mix_hourly_profile,generation,,7,P1M,2019-01-01T00:00:00Z,2026-10-01T
 generation_mix_records,generation,,7,PT1H,2019-01-14T05:00:00Z,2026-10-31T06:00:00Z,306,erw:generation_mix_hourly;erw:generation_mix_hourly_caiso,2026-11-16T18:22:33Z,pass,public,power;carbon,yes,derived
 generation_outages_hourly,generation,,4,PT1H,2016-10-07T05:00:00Z,2026-12-21T05:00:00Z,1199892,caiso:CURTAILED-NONOP-GEN;spp:CAP-GEN-OUTAGE,2026-12-21T07:24:51Z,pass,public,power,no,source
 generator_pipeline_by_grid,generator,,924,P1M,2026-08-01T00:00:00Z,2026-09-01T00:00:00Z,5147,erw:generator_pipeline_by_grid,2026-11-06T08:20:13Z,"pass, 1 warnings",public,power,yes,derived
+geothermal_additions_annual,geothermal,,1,P1Y,2001-01-01T00:00:00Z,2025-01-01T00:00:00Z,50,erw:geothermal_additions_annual,,"pass, 1 warnings",public,power,yes,derived
 gfz_kp_index_3h,gfz,,1,PT3H,1932-01-01T00:00:00Z,2026-10-22T21:00:00Z,277032,gfz:kp_ap_since_1932,2026-10-23T23:18:55Z,pass,public,power,no,source
 grenada_cso_electricity_annual,grenada,,6,P1Y,2000-01-01T00:00:00Z,2023-01-01T00:00:00Z,144,grenada_cso:electricity_by_category,2026-10-24T16:29:52Z,pass,internal,power,no,source
 grid_all_alerts,none,,4,event,1998-05-30T00:00:00Z,2026-10-15T00:00:00Z,5397,4 outlets,2026-12-21T07:26:16Z,pass,public,power,no,source
