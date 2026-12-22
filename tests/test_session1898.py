@@ -45,8 +45,11 @@ class Fault2WaitsForTheOwnersRuling(unittest.TestCase):
         row = next(ln for ln in src("docs", "reviews", "datacenter-faults-2026-11-11.md").splitlines() if ln.startswith("| 4 |"))
         self.assertTrue(row.rstrip().rstrip("|").rstrip().endswith("ruling"), row[-200:])
 
+    # Session 30030: session 7603 (chain 305) gave a grid's peak, capacity and reserve margin their own public tables in
+    # both files, as the owner's recommendation was; this test still wanted them held, and was skipped wherever
+    # site/node_modules was not there, so nobody saw it fail. A count of the held facilities stays held.
     @unittest.skipUnless(node_ok(), "node or site/node_modules is not on this machine")
-    def test_check_holds_judges_every_grid_cell_held(self):
+    def test_check_holds_judges_the_facilities_held_and_the_grids_own_free(self):
         script = (
             "import { judgeKey } from './scripts/check-holds.mjs';"
             "const held = new Map([['datacenter_facilities', { byGrid: false, grids: new Set() }]]);"
@@ -58,7 +61,21 @@ class Fault2WaitsForTheOwnersRuling(unittest.TestCase):
         r = subprocess.run(["node", "--input-type=module", "-e", script], cwd=SITE, capture_output=True, text=True, timeout=120)
         self.assertEqual(r.returncode, 0, r.stderr[-2000:])
         got = json.loads(r.stdout.strip().splitlines()[-1])
-        self.assertEqual(set(got.values()), {"held"}, got)
+        self.assertEqual(got, {"dcgrid|peak_mw|ERCOT": "free", "dcgrid|capacity_mw|PJM": "free", "dcgrid|reserve_margin|ERCOT": "free",
+                               "dcgrid|planned|ERCOT": "held"})
+
+    @unittest.skipUnless(node_ok(), "node or site/node_modules is not on this machine")
+    def test_check_holds_lets_eias_own_rows_of_a_table_held_by_grid_show(self):
+        script = (
+            "import { judgeKey } from './scripts/check-holds.mjs';"
+            "const held = new Map([['event_window_daily', { byGrid: true, grids: new Set(['miso', 'nyiso', 'isone']) }], ['x', { byGrid: false, grids: new Set() }]]);"
+            "const j = (k) => (judgeKey(k, held, new Set()) ? 'held' : 'free');"
+            "console.log(JSON.stringify(['series|event_window_daily|eia930:MISO|demand_max_mw|2022-12-23|elliott_2022',"
+            " 'series|event_window_daily|miso:INDIANA.HUB|rt_max|2026-01-25|cold_2026', 'series|x|eia930:PJM|v|2026-01-25'].map(j)));"
+        )
+        r = subprocess.run(["node", "--input-type=module", "-e", script], cwd=SITE, capture_output=True, text=True, timeout=120)
+        self.assertEqual(r.returncode, 0, r.stderr[-2000:])
+        self.assertEqual(json.loads(r.stdout.strip().splitlines()[-1]), ["free", "held", "held"])
 
 
 class Fault3TheNetExportCardHasNoUnitWithoutAFigure(unittest.TestCase):
