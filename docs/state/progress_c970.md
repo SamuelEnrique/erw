@@ -5,12 +5,12 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
-0. Live, each with 0 differences in 29 pages: landings 1 to 9 and 11 (the last at 07:12 UTC, 22 December).
-1. On GitHub: landing 12 (`2b7826934a`). In its gate: landing 13 (`d287396978`).
+0. Live, each with 0 differences in 29 pages: landings 1 to 9, 11 and 12 (the last at 07:56 UTC, 22 December).
+1. On GitHub: landing 13 (`d287396978`). In its gate: landing 10 (`a423b1ea78`, second try).
    The steps are scripts (`runs/c970/`): `cycle.sh <gated N>` lands N; `land_after.sh <N> 18` waits, takes the after snapshot
    and compares; `next_gate.sh <gated N> <next X>` readies X and starts its gate. Each stops at the first thing not clean.
 2. Waiting, in this order, each its own gate (`runs/c970/gate.sh`, from a full checkout: it refuses a sparse one) and
-   landing, each branch holding the ones before it: `wip/c970-land10`, `14`, `15`, `16`.
+   landing, each branch holding the ones before it: `wip/c970-land14`, `15`, `16`.
    The local branches `task/c970-land-N` are merged forward; push each to its `wip/` name before its gate. After gate 13,
    `site/scripts/check-390.mjs` on its own build: the grid pages must read 390/390.
 3. **By 17:00 UTC on 22 December, landings 10, 14, 15 and 16 must be on main**, or these thirteen new tables must be set aside from
@@ -149,3 +149,11 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   One mend: the header named its two inputs with a comma, which coverage does not read; now a semicolon. 534 test files that
   name a changed file: the one failure is the old local copy named above.
 - Rows C975-6 and C975-8 (the tool itself) say they are not asked to land yet; C975-3 is held by its window.
+- 07:47 **Every page at 390 px on gate 13's own build: 194 of 194 scroll 390 of 390, nothing wide.** The check still names 18 pages
+  whose tables have no scroll bar of their own; each of those tables fits its frame, so there is nothing to mend.
+- 07:56 Landing 12 live, 0 differences.
+- 07:57 **Gate 10's first try failed one test: a public table needs a codebook file** (`warehouse/metadata/variables/`), and the 13
+  new tables of landings 10, 14, 15 and 16 had none. Written for all 13, and rebuilt for the two that grew
+  (`eia_wood_pellets_monthly`, `eia_capacity_factors_monthly`), by the codebook's own builder; what a row is and what each
+  variable means come from the method notes (`runs/c970/codebook_hand.py`). My filter of touched tests had left out the tests that
+  read only `coverage.csv`: those 123 files were run on the last branch, 1,633 tests, no failure.
