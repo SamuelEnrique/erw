@@ -1,6 +1,6 @@
-# Chain 995, sessions 36000 to 36034: report
+# Chain 995, sessions 36000 to 36043: report
 
-Lab-desktop, a fourth window, 22 December 2026, 10:53 to 14:31 UTC. Branch `wip/c995-judgment`, worktree `erw-c995`.
+Lab-desktop, a fourth window, 22 December 2026, 10:53 to 15:25 UTC. Branch `wip/c995-judgment`, worktree `erw-c995`.
 Nothing landed. No file under `site/` or `warehouse/` was changed. No npm install, no build, no whole test suite.
 Model spend USD 0: every reader and writer was an agent of this session. Every push went through
 `docs/state/c995/push.sh` (held_public over `docs/`: 30 finds, 0 new, each time).
@@ -44,7 +44,12 @@ change the site):
   geothermal 7 and 7 (the tool's own, alone, in chain 975: 6 and 6, 6.5 and 6.5, 6 and 6, 5 and 5). Eight of eight
   say show, none finds a blocking fault, and no report has two readers at 8.
 - One mending pass on the two nearest (LNG, wood pellets), then two new readers of each alone: 7, 7, 7, 7 (before:
-  7 and 8, 8 and 7). The new readers found new things, not the old ones. Twelve solo readings in all: ten 7s, two 8s.
+  7 and 8, 8 and 7). The new readers found new things, not the old ones.
+- A second pass of another kind (the editor reads as the next reader first), then two new readers of each alone: LNG 8
+  and 8, the first report with two fresh readers at 8 who saw it alone; wood pellets 7 and 7. Sixteen solo readings in
+  all: twelve 7s, four 8s, all show. The two LNG readers had 13 searches and 1 (the allowance was spent); a check
+  reader with a fuller allowance is owed and named in To finish if it is not in.
+- The whole course for one report (writer, two editors, six readers): about 2.0 million tokens, about three hours.
 - Tokens, as the session counts an agent's: an agent writer 353,133 (EV), 157,896 (LNG), 345,684 (pellets) and
   208,420 (geothermal); a reader of one report 172,488 to 211,888; a blind reader of a
   pair 208,819 to 238,924; the pipeline's writing calls, counted from chain 975's prompt files at four characters a
