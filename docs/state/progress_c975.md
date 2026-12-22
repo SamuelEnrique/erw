@@ -20,17 +20,17 @@ and geo and rng try 3 after their merges, uranium and ev try 4. `freeze.sh` make
 | Niche | t1 | t2 | t3 |
 |---|---|---|---|
 | uranium | rehearsal | 6, 5 | 6, 6 |
-| lng | rehearsal | 4, 5 | |
+| lng | rehearsal | 4, 5 | 6, 6 |
 | geo | rehearsal | 5, 5 | |
 | rng | rehearsal | 4, 5 | |
-| tc | rehearsal | 5, 4 (page numbers wrong by my re-assembly) | |
+| tc | rehearsal | 5, 4 (page numbers wrong by my re-assembly) | 6, 6 |
 | ev | rehearsal | 4, 4 | 6, 6 |
-| curt | rehearsal | 5, 4 (the same) | |
-| queue | rehearsal | 6, 5 | |
+| curt | rehearsal | 5, 4 (the same) | 6, 6 |
+| queue | rehearsal | 6, 5 | 6, 6 |
 | pellets | rehearsal | 5.5, 5 | 5, 5 (page numbers from S40 wrong by my re-assembly) |
-| biodiesel | 5, 4 | | |
+| biodiesel | 5, 4 | 6, 6 | |
 | crude | 5, 4 | | |
-| homesolar | with its readers | | |
+| homesolar | 5, 5 | | |
 
 | UTC | Session | Step |
 |---|---|---|
@@ -43,3 +43,4 @@ and geo and rng try 3 after their merges, uranium and ev try 4. `freeze.sh` make
 | 23:46 | 31008 to 31010 | Verdicts of all nine second tries and of biodiesel's first: 4 to 6. **An error of mine:** curt and tc were re-assembled after the store had grown, so their page numbers pointed at other pages (75 and 74 of them; rng 2); both readers of each saw it. The tool's own first assembly had them right. `replay.sh` now pins the store. Common root of the faults: the cited page holds a larger fact than the cell. Menders sent for all ten niches, brief extended ("the larger fact on the same page"). Assembly mended from the verdicts, with tests: no ticker by a shared name, no false "not disclosed", gaps in a series said, a title no wider than its Fact, a month against its year, a series' high, requests still open, a publisher's later figure, a checked round's own Capital row, titles of references, one form of money |
 | 00:17 | 31008 to 31013 | Third tries of uranium and EV charging: 6 and 6 each. Their readers still miss the numbers that size the market, which the store often held: `figures.json` names each niche's five to eight checked key figures and the assembly prints them itself (11 niches). Laws from before the twelve months that still govern a market are told under Policy with their own day (the Russian uranium ban, the EU's deforestation rule). Home solar's third fill: 27 of 31 kept; its reader found PosiGen, filled as private, in liquidation. New tables outside git: EIA's crude exports by destination read again (Japan five times its buying of the year before), US uranium output and enrichment by country (Russia 26% of 2025). Four empty Python processes of finished helpers held a processor each for two hours; the landing window told me, I read their command lines and stopped those four; the briefs now warn of the form. Thesis tests: four parts, all exit 0; `test_session147` failed once more in one run and passed 3 of 3 alone |
 | 00:30 | 31008, 31013 | **The same error of mine again:** pellets try 3 went to its readers re-assembled by code that numbered new pages in the middle, so 18 of its page numbers moved (56 stood right in the tool's own assembly). The new pages are now numbered last, and `replay.sh` compares every page number with the try's own and refuses a copy where one moved (`refs_same.py`); all six copies now with readers passed it. Six writers' lists mended at the root with tests: the Capital lead names the right largest round of each kind, a checked page keeps its row's buyer, two measures of one table are two charts, a law's present state is part of its line, key figures carry their day, evidence is not told twice, figures in a present state are news, and the writer is no longer asked to retell a year's list the tool prints. Merged after second readers: crude_v1 72 of 78, ev_v4 41 of 44, uranium_v4 63 of 68. The uranium reader found Executive Order 14436 of 16 October 2026, which bears on Russian uranium: with its filler |
+| 00:46 | 31008 to 31017 | **Twelve verdicts:** LNG, time to connect, queue and curtailment (try 3) and renewable diesel (try 2) 6 and 6 each; home solar (try 1) 5 and 5. Hardly a wrong fact; the points go to charts that miss the question, the publisher's own headline number absent, facts told by half, and LNG's first money sentence. Mended in code with tests: a deal told in parts leads by its whole price, the capital table keeps its dates, a holder's row points to what it owns, broken owner sentences, a ruling that names Order No. 2023 gets its day, wind as curtailment's second chart. Merged after second readers: uranium_v5 15 of 16, ev_v5 5 of 5, crude_v2 5 of 6, rng_v4 7 of 9, pellets_v4 6 of 7, statuses 32 of 51 (19 were "Private" inferred from "Inc." or "LLC": out until a page proves them). Out now: menders of curt, homesolar, biodiesel, lng, tc, queue and geo; proof of 19 statuses; tables of pellet customs, homes with solar by month, LNG capacity and the parts of the wait; writers of uranium 4, ev 4, rng 3, crude 2 on frozen copy r10 |
