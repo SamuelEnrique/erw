@@ -936,18 +936,18 @@
     }
    ],
    "role": {
-    "value": "Montana power producer and grid operator that joined CAISO's real-time market in May 2026 and has committed to its day-ahead market for 2028",
+    "value": "Montana power producer and grid operator with about 400 MW of wind and 75 MW of batteries, in CAISO's real-time market since 6 May 2026; CAISO's market monitor now calls it Power Watch",
     "pages": [
-     "https://www.caiso.com/about/news/news-releases/bhe-montana-becomes-eighth-utility-to-commit-to-the-extended-day-ahead-market"
+     "https://www.caiso.com/documents/2026-second-quarter-report-on-market-issues-and-performance.pdf"
     ],
-    "said": "BHE Montana, an energy producer, operator and services provider that began participating in the Western Energy Imbalance Market (WEIM) in 2026, has formally committed to joining the California ISO-managed Extended Day-Ahead Market (EDAM) in 2028.",
-    "publisher": "California ISO",
-    "read": "2026-12-21",
+    "said": "Black Hills Energy and Power Watch (formerly BHE Montana) joined the WEIM on May 6, 2026. Power Watch joined with roughly 260 MW of dynamic transfer capacity with NorthWestern Energy, on average. Its generation capacity consists of about 400 MW of wind and 75 MW of batteries. ... Intermountain West includes AVA, IPCO, NWMT, PACE, Black Hills, and Power Watch.",
+    "publisher": "California ISO, Department of Market Monitoring",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_companies",
-     "day": "2026-12-21"
+     "by": "second reader, curt_v16",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-08-10"
+    "as_of": "2026-10"
    }
   },
   {
@@ -1058,18 +1058,18 @@
     }
    ],
    "role": {
-    "value": "Software with which utilities manage when electric cars charge; an agreement with Enphase in December 2026 adds home batteries",
+    "value": "Software with which utilities steer when electric cars and home batteries charge, so that they fill up when wind and solar power is plentiful",
     "pages": [
-     "https://www.weavegrid.com/news"
+     "https://www.weavegrid.com/"
     ],
-    "said": "December 10, 2026 WeaveGrid and Enphase Energy Collaborate to Expand Utility Orchestration Across Residential Battery Systems ... Potomac Edison EV drivers can start earning rewards or saving on their electric bill simply by charging smarter.",
+    "said": "By sending individualized signals to EVs, home batteries, and other flexible loads, DISCO automatically optimizes device charging schedules for transformer, feeder, and bulk-system limits. ... Our software supports renewable energy integration by ensuring EVs and other flexible loads charge when renewable sources are plentiful. ... Trusted by leading utilities",
     "publisher": "WeaveGrid",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_companies",
-     "day": "2026-12-21"
+     "by": "second reader, curt_v16",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-12-10"
+    "as_of": "2026-12-22"
    }
   },
   {
@@ -1819,18 +1819,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Maker of electrolyzers for hydrogen from electricity, with a factory in Newark, California and a 2 megawatt plant in Moss Landing, California",
+    "value": "Maker of electrolyzers for hydrogen that follow a varying supply of wind and solar power as it comes; its 2 megawatt electrolyzer is running",
     "pages": [
-     "https://verdagy.com/company/"
+     "https://verdagy.com/"
     ],
-    "said": "The newly opened factory is in Newark, California ... 2 Megawatt Dynamic Alkaline Electrolyzer Plant in Moss Landing, California",
+    "said": "dynamic electrolyzer's single-cell architecture pairs in real-time with variable energy sources for the production of clean hydrogen. ... 2 Megawatt Electrolyzer in Operation ... Real-time matching to renewable energy.",
     "publisher": "Verdagy",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_companies",
-     "day": "2026-12-21"
+     "by": "second reader, curt_v16",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-12-21"
+    "as_of": "2026-12-22"
    }
   },
   {
@@ -2351,10 +2351,26 @@
     }
    },
    "owner": null,
-   "round": null,
+   "round": {
+    "value": "Purchase of Riverstone's equity stake, with growth capital, not disclosed",
+    "pages": [
+     "https://patternenergy.com/pattern-energy-announces-closing-of-equity-investment-from-consortium-headed-by-apg-and-art/"
+    ],
+    "said": "a consortium headed by APG Asset Management N.V. (APG), on behalf of the largest Dutch pension fund, ABP, and Australian Retirement Trust (ART) closed on Riverstone Holdings LLC's (Riverstone) equity stake in the company. The previously announced investment has received all required approvals, and the consortium is now an owner in Pattern Energy alongside Canada Pension Plan Investment Board (CPP Investments) and Pattern management. Financial details were not disclosed. ... supplemental growth capital",
+    "publisher": "Pattern Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v16",
+     "day": "2026-12-22"
+    },
+    "date": "2025-06-09",
+    "kind": "Purchase of Riverstone's equity stake, with growth capital",
+    "amount": "not disclosed",
+    "investors": "a consortium headed by APG, for the Dutch pension fund ABP, and Australian Retirement Trust, which became an owner beside CPP Investments and Pattern's management",
+    "class": "equity round"
+   },
    "gaps": [
-    "owner: patternenergy.com (about, news and SunZia pages) says it is privately owned and does not name the holders",
-    "round: the same pages name no equity round; CPP Investments, whose site is refused to this reader, was not asked"
+    "owner: the second reader marked what was found wrong: The page calls CPP Investments only the majority shareholder, and Pattern's release of 9 June 2025 names the other owners the claim leaves out: a consortium headed by APG (for the Dutch pension fund ABP) and Australian Retirement Trust, and Pattern management."
    ],
    "leads": [],
    "role": {
@@ -2370,6 +2386,134 @@
      "day": "2026-12-22"
     },
     "as_of": "2026-06-18"
+   }
+  },
+  {
+   "name": "Form Energy",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.davispolk.com/experience/form-energy-750-million-series-g-financing"
+    ],
+    "said": "Form Energy $750 million Series G financing August 7, 2026 ... Davis Polk advised Form Energy, Inc. in connection with its $750 million Series G preferred stock financing round led by T. Rowe Price that included participation from Sequoia Capital, Engine Ventures, Capricorn's Technology Impact Funds, Dustin Moskovitz and Cari Tuna and Janus Henderson, among others.",
+    "publisher": "Davis Polk (counsel to Form Energy)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v16",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "T. Rowe Price, Sequoia Capital, Engine Ventures, Capricorn's Technology Impact Funds, Dustin Moskovitz and Cari Tuna, and Janus Henderson, among others",
+    "pages": [
+     "https://www.davispolk.com/experience/form-energy-750-million-series-g-financing"
+    ],
+    "said": "Form Energy $750 million Series G financing August 7, 2026 ... Davis Polk advised Form Energy, Inc. in connection with its $750 million Series G preferred stock financing round led by T. Rowe Price that included participation from Sequoia Capital, Engine Ventures, Capricorn's Technology Impact Funds, Dustin Moskovitz and Cari Tuna and Janus Henderson, among others.",
+    "publisher": "Davis Polk (counsel to Form Energy)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v16",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series G, USD 750 million",
+    "pages": [
+     "https://www.davispolk.com/experience/form-energy-750-million-series-g-financing"
+    ],
+    "said": "Form Energy $750 million Series G financing August 7, 2026 ... Davis Polk advised Form Energy, Inc. in connection with its $750 million Series G preferred stock financing round led by T. Rowe Price that included participation from Sequoia Capital, Engine Ventures, Capricorn's Technology Impact Funds, Dustin Moskovitz and Cari Tuna and Janus Henderson, among others.",
+    "publisher": "Davis Polk (counsel to Form Energy)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v16",
+     "day": "2026-12-22"
+    },
+    "date": "2026-08",
+    "kind": "Series G",
+    "amount": "USD 750 million",
+    "investors": "T. Rowe Price (lead), Sequoia Capital, Engine Ventures, Capricorn's Technology Impact Funds, Dustin Moskovitz and Cari Tuna, and Janus Henderson, among others",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Makes iron-air batteries that store and discharge power for up to 100 hours, at a factory in Weirton, West Virginia; it had more than 75 GWh of projects under agreement in March 2026",
+    "pages": [
+     "https://www.crusoe.ai/resources/newsroom/form-energy-crusoe-announce-agreement-for-12-gigawatt-hours-of-iron-air-batteries-for-ai-data-centers"
+    ],
+    "said": "Form Energy has launched production at its first high-volume manufacturing facility in Weirton, West Virginia and commenced delivery of its first commercial pilot system in Minnesota, with the full project expected to come online in 2026. The company has over 75 GWh of commercial projects under agreement ... Form Energy's first commercial product is an iron-air battery system that can cost-effectively store and discharge energy for up to 100 hours.",
+    "publisher": "Crusoe and Form Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v16",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-03-24"
+   }
+  },
+  {
+   "name": "Lancium",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://lancium.com/2026/08/24/lancium-announces-partnership-with-nvidia-to-advance-gigawatt-scale-ai-factory-development-across-its-15-gw-portfolio/"
+    ],
+    "said": "made a strategic investment in Lancium, a Blackstone portfolio company backed by significant investments from funds managed by Blackstone Energy Transition Partners (BETP) and Blackstone Multi-Asset Investing (BXMA)",
+    "publisher": "Lancium",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v16",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Funds managed by Blackstone Energy Transition Partners and Blackstone Multi-Asset Investing",
+    "pages": [
+     "https://lancium.com/2026/08/24/lancium-announces-partnership-with-nvidia-to-advance-gigawatt-scale-ai-factory-development-across-its-15-gw-portfolio/"
+    ],
+    "said": "made a strategic investment in Lancium, a Blackstone portfolio company backed by significant investments from funds managed by Blackstone Energy Transition Partners (BETP) and Blackstone Multi-Asset Investing (BXMA)",
+    "publisher": "Lancium",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v16",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Strategic investment, not given in the release",
+    "pages": [
+     "https://lancium.com/2026/08/24/lancium-announces-partnership-with-nvidia-to-advance-gigawatt-scale-ai-factory-development-across-its-15-gw-portfolio/"
+    ],
+    "said": "NVIDIA has made a strategic investment in Lancium, a Blackstone portfolio company backed by significant investments from funds managed by Blackstone Energy Transition Partners (BETP) and Blackstone Multi-Asset Investing (BXMA)",
+    "publisher": "Lancium",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v16",
+     "day": "2026-12-22"
+    },
+    "date": "2026-08-24",
+    "kind": "Strategic investment",
+    "amount": "not given in the release",
+    "investors": "NVIDIA",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Develops large campuses for AI data centers, with 4 GW leased and more than 15 GW in development, and is to use NVIDIA's software to adjust their power use with the grid",
+    "pages": [
+     "https://lancium.com/2026/08/24/lancium-announces-partnership-with-nvidia-to-advance-gigawatt-scale-ai-factory-development-across-its-15-gw-portfolio/"
+    ],
+    "said": "Lancium's AI factory campuses, representing 4 gigawatts of leased capacity and a development pipeline exceeding 15 gigawatts of powered land ... DSX Flex to adjust AI factory power consumption with the grid",
+    "publisher": "Lancium",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v16",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-08-24"
    }
   }
  ],
@@ -2448,7 +2592,6 @@
   }
  ],
  "gaps": [
-  "Pattern Energy: owner: patternenergy.com (about, news and SunZia pages) says it is privately owned and does not name the holders",
-  "Pattern Energy: round: the same pages name no equity round; CPP Investments, whose site is refused to this reader, was not asked"
+  "Pattern Energy: owner: the second reader marked what was found wrong: The page calls CPP Investments only the majority shareholder, and Pattern's release of 9 June 2025 names the other owners the claim leaves out: a consortium headed by APG (for the Dutch pension fund ABP) and Australian Retirement Trust, and Pattern management."
  ]
 }

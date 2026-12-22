@@ -229,6 +229,14 @@
   {
    "date": "2026-08",
    "event": "EVgo agreed with Tesla to put"
+  },
+  {
+   "date": "2026-12-03",
+   "event": "California's utility regulator ordered PG&E"
+  },
+  {
+   "date": "2026-12-03",
+   "event": "ChargePoint's revenue grew 14%"
   }
  ],
  "pellets": [
@@ -487,6 +495,10 @@
   {
    "date": "2026-12-10",
    "event": "ERCOT's audit found that 344"
+  },
+  {
+   "date": "2026-08",
+   "event": "Form Energy, which makes iron-air batteries"
   }
  ],
  "homesolar": [
@@ -523,7 +535,7 @@
    "event": "SunPower reported an operating loss"
   },
   {
-   "date": "2026-11-04",
+   "date": "2026-04-27",
    "event": "California's property tax exclusion"
   },
   {
@@ -535,8 +547,20 @@
    "event": "The panel maker Silfab Solar won"
   },
   {
-   "date": "2026-10-30",
-   "event": "Spruce Power signed a term sheet"
+   "date": "2026-08-26",
+   "event": "The President signed Executive Order 14421"
+  },
+  {
+   "date": "2026-10-01",
+   "event": "Maxwell Power, which sells homes"
+  },
+  {
+   "date": "2026-08",
+   "event": "Berkeley Lab found that the share"
+  },
+  {
+   "date": "2026-09-10",
+   "event": "Home solar grew 6 percent"
   }
  ],
  "biodiesel": [

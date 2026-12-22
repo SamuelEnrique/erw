@@ -357,6 +357,55 @@
    }
   },
   {
+   "date": "2026-12-03",
+   "what": "California's utility regulator ordered PG&E, Southern California Edison and San Diego Gas & Electric to offer more flexible grid connections, with which a customer such as a charging site can use the room already on the grid if it accepts a limit on its draw, and to weigh them before certain grid upgrades.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "California Public Utilities Commission; Pacific Gas and Electric; Southern California Edison; San Diego Gas & Electric",
+   "sources": [
+    {
+     "url": "https://www.cpuc.ca.gov/news-and-updates/all-news/cpuc-expands-electric-grid-connection-options",
+     "title": "CPUC Expands Electric Grid Connection Options",
+     "page_age": "",
+     "passages": [
+      "today directed Pacific Gas and Electric Company (PG&E), Southern California Edison (SCE), and San Diego Gas & Electric (SDG&E) to expand the availability and use of flexible service connections to the electrical grid ... rather than automatically relying on expensive upgrades that can take months or years to complete. ... by better utilizing available capacity, often with agreed-upon limits on how much electricity they can draw from the grid ... utilities must evaluate flexible connection options before proceeding with certain grid upgrades ... programs designed to help customers connect electric vehicle charging equipment"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, ev_v17",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "today directed Pacific Gas and Electric Company (PG&E), Southern California Edison (SCE), and San Diego Gas & Electric (SDG&E) to expand the availability and use of flexible service connections to the electrical grid ... rather than automatically relying on expensive upgrades that can take months or years to complete. ... by better utilizing available capacity, often with agreed-upon limits on how much electricity they can draw from the grid ... utilities must evaluate flexible connection options before proceeding with certain grid upgrades ... programs designed to help customers connect electric vehicle charging equipment",
+   "checked": {
+    "by": "second reader, ev_v17",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-03",
+    "what": "No customer has to take such a connection: the order has the utilities get the customer's agreement to its terms.",
+    "pages": [
+     "https://www.cpuc.ca.gov/news-and-updates/all-news/cpuc-expands-electric-grid-connection-options"
+    ],
+    "said": "Ensures customers agree to the terms of a flexible service connection and are not required to accept a flexible service connection.",
+    "publisher": "California Public Utilities Commission",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, ev_v17",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-12",
    "what": "The last of the four cycles of Electrify America's 10-year, USD 2 billion plan for US charging and related programs ends with December 2026.",
    "kind": "other",
@@ -548,6 +597,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, ev_v12",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-20",
+   "what": "The Transportation Energy Institute reported 36% of the fast chargers put in place in the third quarter of 2026 at 400 kW or more, up from 27.5% in the quarter before.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Transportation Energy Institute; NACS",
+   "sources": [
+    {
+     "url": "https://www.convenience.org/stay-current/News/2026/November/20/U-S-EV-Fast-Charging-Sessions-Surpass-50-Million/",
+     "title": "U.S. EV Fast-Charging Sessions Surpass 50 Million",
+     "page_age": "",
+     "passages": [
+      "Thirty-six percent (36%) of newly deployed chargers were rated at 400 kW or higher, up from 27.5% in Q2."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, ev_v17",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Thirty-six percent (36%) of newly deployed chargers were rated at 400 kW or higher, up from 27.5% in Q2.",
+   "checked": {
+    "by": "second reader, ev_v17",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-20",
+    "what": "Drivers' first try at a charge worked 94.4% of the time, much as in the quarter before.",
+    "pages": [
+     "https://www.convenience.org/stay-current/News/2026/November/20/U-S-EV-Fast-Charging-Sessions-Surpass-50-Million/"
+    ],
+    "said": "The national first-attempt success rate stood at 94.4%, also generally stable (against 94.5% in Q2).",
+    "publisher": "NACS (convenience retail association, home of the Transportation Energy Institute)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, ev_v17",
      "day": "2026-12-22"
     }
    }
@@ -3538,24 +3636,24 @@
    }
   },
   {
-   "date": "2024-08-20",
-   "what": "How much a fast charger is used decides what its power costs. In sample utility bills for eight Mountain West states, a charge at a 150 kW fast charger cost its operator USD 399.06 with four charges a month, USD 41.52 with 40 and USD 5.73 with 400, because the demand charge, set by the month's highest draw, is spread over more charges.",
-   "kind": "record or published count",
+   "date": "2025-07-23",
+   "what": "EVgo signed a private bank loan facility of up to USD 300 million to help pay for more than 1,500 new stalls, USD 225 million of it committed, beside its loan from the Department of Energy.",
+   "kind": "private round or project finance",
    "rank": 1,
-   "parties": "Joint Office of Energy and Transportation",
+   "parties": "EVgo; Sumitomo Mitsui Banking Corporation",
    "sources": [
     {
-     "url": "https://driveelectric.gov/files/evse-rate-of-return.pdf",
-     "title": "Electric Vehicle Supply Equipment and Considerations for a Reasonable Rate of Return",
+     "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+     "title": "Form 10-Q for the quarter to 30 September 2026",
      "page_age": "",
      "passages": [
-      "A demand charge ($/kW), assessed based on the customer’s maximum usage during the month ... NASEO modeled sample bills in Arizona, Colorado, Idaho, Montana, Nevada, New Mexico, Utah, and Wyoming. ... The average “cost per charge” at a 150-kW DCFC drops from $399.06 (Low Use) to $41.52 (Medium Use) to $5.73 (High Use) as utilization increases ... Scenarios based on four charges/month (low), 40 charges/month (medium), and 400 charges/month (high)."
+      "On July 23, 2025 (\"Voyager Closing Date\"), EVgo Voyager Borrower LLC (the \"Voyager Borrower\"), a subsidiary of the Company, entered into a credit agreement ... The Credit Agreement provides for a term facility of up to $300 million, consisting of (i) a $225 million committed term loan facility ... The Loans are expected to support more than 1,900 Stalls nationwide (the \"Project\"), including the buildout of more than 1,500 new Stalls"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, ev_v15",
+      "by": "second reader, ev_v17",
       "day": "2026-12-22"
      }
     }
@@ -3565,9 +3663,58 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "A demand charge ($/kW), assessed based on the customer’s maximum usage during the month ... NASEO modeled sample bills in Arizona, Colorado, Idaho, Montana, Nevada, New Mexico, Utah, and Wyoming. ... The average “cost per charge” at a 150-kW DCFC drops from $399.06 (Low Use) to $41.52 (Medium Use) to $5.73 (High Use) as utilization increases ... Scenarios based on four charges/month (low), 40 charges/month (medium), and 400 charges/month (high).",
+   "said": "On July 23, 2025 (\"Voyager Closing Date\"), EVgo Voyager Borrower LLC (the \"Voyager Borrower\"), a subsidiary of the Company, entered into a credit agreement ... The Credit Agreement provides for a term facility of up to $300 million, consisting of (i) a $225 million committed term loan facility ... The Loans are expected to support more than 1,900 Stalls nationwide (the \"Project\"), including the buildout of more than 1,500 new Stalls",
    "checked": {
-    "by": "second reader, ev_v15",
+    "by": "second reader, ev_v17",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-09",
+    "what": "At the end of September 2026 it owed USD 87.2 million on the loan, at an average interest rate of 7.05%, and could draw USD 136.4 million more.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm"
+    ],
+    "said": "As of September 30, 2026, the outstanding balance under the Loan was $87.2 million. ... Voyager Borrower had $136.4 million of principal remaining available to borrow under the Commitments ... The weighted average interest rate on the outstanding amounts under the Credit Agreement as of September 30, 2026 was 7.05%.",
+    "publisher": "EVgo (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, ev_v17",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2024-08-20",
+   "what": "How much a fast charger is used decides what its power costs. In sample utility bills of 2021 for eight Mountain West states, by the National Association of State Energy Officials, a charge at a 150 kW fast charger cost its operator USD 399.06 with four charges a month, USD 41.52 with 40 and USD 5.73 with 400, because the demand charge, set by the month's highest draw, is spread over more charges.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Joint Office of Energy and Transportation; National Association of State Energy Officials",
+   "sources": [
+    {
+     "url": "https://driveelectric.gov/files/evse-rate-of-return.pdf",
+     "title": "Electric Vehicle Supply Equipment and Considerations for a Reasonable Rate of Return",
+     "page_age": "",
+     "passages": [
+      "A demand charge ($/kW), assessed based on the customer’s maximum usage during the month ... NASEO modeled sample bills in Arizona, Colorado, Idaho, Montana, Nevada, New Mexico, Utah, and Wyoming. ... The average “cost per charge” at a 150-kW DCFC drops from $399.06 (Low Use) to $41.52 (Medium Use) to $5.73 (High Use) as utilization increases ... National Association of State Energy Officials. 2021. Demand Charges & Electric Vehicle Fast- Charging: An Intermountain West Assessment. ... Scenarios based on four charges/month (low), 40 charges/month (medium), and 400 charges/month (high)."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, ev_v17",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "A demand charge ($/kW), assessed based on the customer’s maximum usage during the month ... NASEO modeled sample bills in Arizona, Colorado, Idaho, Montana, Nevada, New Mexico, Utah, and Wyoming. ... The average “cost per charge” at a 150-kW DCFC drops from $399.06 (Low Use) to $41.52 (Medium Use) to $5.73 (High Use) as utilization increases ... National Association of State Energy Officials. 2021. Demand Charges & Electric Vehicle Fast- Charging: An Intermountain West Assessment. ... Scenarios based on four charges/month (low), 40 charges/month (medium), and 400 charges/month (high).",
+   "checked": {
+    "by": "second reader, ev_v17",
     "day": "2026-12-22"
    },
    "state": {
@@ -3581,7 +3728,7 @@
     "publisher": "Joint Office of Energy and Transportation",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_v15",
+     "by": "second reader, ev_v17",
      "day": "2026-12-22"
     }
    }

@@ -163,7 +163,7 @@
   },
   {
    "date": "2026-12-15",
-   "what": "Arevon Energy closed approximately USD 566 million of financing for its 250 MW/1,000 MWh Cormorant battery in Daly City, California, arranged by CIBC, Credit Agricole CIB, Intesa Sanpaolo and National Bank of Canada: a USD 202.5 million construction and term loan, two bridge loans of USD 149.4 million and USD 174.8 million, and a USD 39.5 million letter of credit facility.",
+   "what": "Arevon Energy closed approximately USD 566 million of financing for its 250 MW/1,000 MWh Cormorant battery in Daly City, California, arranged by CIBC, Credit Agricole CIB, Intesa Sanpaolo and National Bank of Canada: a USD 202.5 million construction and term loan, a USD 149.4 million tax equity bridge loan, a USD 174.8 million tax credit bridge loan and a USD 39.5 million letter of credit facility.",
    "kind": "private round or project finance",
    "rank": 1,
    "parties": "Arevon Energy; CIBC; Credit Agricole CIB; Intesa Sanpaolo; National Bank of Canada",
@@ -176,23 +176,23 @@
       "announced the closing of approximately $566 million in financing for its 250 megawatt/1,000 megawatt-hour Cormorant Energy Storage Project, currently under construction in Daly City, California. The financing package funds construction through completion and includes a $202.5 million construction-to-term loan, a $149.4 million tax equity bridge loan, a $174.8 million tax credit bridge loan, and a $39.5 million letter of credit facility. ... Canadian Imperial Bank of Commerce (CIBC), Crédit Agricole CIB, Intesa Sanpaolo, and National Bank of Canada served as Coordinating Lead Arrangers."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_v2",
-      "day": "2026-12-21"
+      "by": "second reader, curt_v16",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "announced the closing of approximately $566 million in financing for its 250 megawatt/1,000 megawatt-hour Cormorant Energy Storage Project, currently under construction in Daly City, California. The financing package funds construction through completion and includes a $202.5 million construction-to-term loan, a $149.4 million tax equity bridge loan, a $174.8 million tax credit bridge loan, and a $39.5 million letter of credit facility. ... Canadian Imperial Bank of Commerce (CIBC), Crédit Agricole CIB, Intesa Sanpaolo, and National Bank of Canada served as Coordinating Lead Arrangers.",
    "checked": {
-    "by": "second reader, curt_v2",
-    "day": "2026-12-21"
+    "by": "second reader, curt_v16",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
@@ -203,10 +203,10 @@
     ],
     "said": "The financing package funds construction through completion ... Cormorant is under a long-term offtake agreement with MCE.",
     "publisher": "Arevon Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v2",
-     "day": "2026-12-21"
+     "by": "second reader, curt_v16",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1056,6 +1056,55 @@
    }
   },
   {
+   "date": "2026-10-28",
+   "what": "A battery on CAISO's grid earned about USD 45 per kW in the markets in 2025, down from USD 53 in 2024 and USD 78 in 2023, because prices in the peak hours were lower, CAISO's market monitor reported.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "California ISO, Department of Market Monitoring",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/documents/2025-special-report-on-battery-storage-oct-28-2026.pdf",
+     "title": "2025 Special Report on Battery Storage",
+     "page_age": "",
+     "passages": [
+      "However, net annual revenues per kW of battery capacity decreased due to lower peak hour prices in 2025. ... Net market revenue for these resources was $45/kW-yr in 2025, compared to $53/kW-yr in 2024, and $78/kW-yr in 2023."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_v16",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "However, net annual revenues per kW of battery capacity decreased due to lower peak hour prices in 2025. ... Net market revenue for these resources was $45/kW-yr in 2025, compared to $53/kW-yr in 2024, and $78/kW-yr in 2023.",
+   "checked": {
+    "by": "second reader, curt_v16",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10-28",
+    "what": "All the batteries together earned about 2% more than in 2024, because there were more of them.",
+    "pages": [
+     "https://www.caiso.com/documents/2025-special-report-on-battery-storage-oct-28-2026.pdf"
+    ],
+    "said": "In 2025, total net market revenue for CAISO balancing area batteries increased by around 2 percent as the result of increases to the battery fleet.",
+    "publisher": "California ISO, Department of Market Monitoring",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v16",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-10-08",
    "what": "Voltus, which pays businesses and homes to shift or cut their power use, raised a USD 225 million Series D led by Generation Investment Management with Activate Capital and Vitol.",
    "kind": "private round or project finance",
@@ -1406,6 +1455,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, curt_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10",
+   "what": "Wind plants in California made 31% more power in April to June 2026 than a year earlier, while solar made 2% less and hydropower 11% less, CAISO's market monitor reported.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "California ISO, Department of Market Monitoring",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/documents/2026-second-quarter-report-on-market-issues-and-performance.pdf",
+     "title": "2026 Second Quarter Report on Market Issues and Performance",
+     "page_age": "",
+     "passages": [
+      "Generation from solar resources made up 46 percent of all renewable output in the California region and decreased by 170 MW (2 percent) compared to the second quarter of 2025. Hydroelectric generation decreased by about 450 MW (11 percent), while wind generation increased by about 1,050 MW (31 percent), year-over-year"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_v16",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Generation from solar resources made up 46 percent of all renewable output in the California region and decreased by 170 MW (2 percent) compared to the second quarter of 2025. Hydroelectric generation decreased by about 450 MW (11 percent), while wind generation increased by about 1,050 MW (31 percent), year-over-year",
+   "checked": {
+    "by": "second reader, curt_v16",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11",
+    "what": "In July to September wind was up 25% on a year earlier and solar 6%.",
+    "pages": [
+     "https://www.caiso.com/documents/2026-third-quarter-report-on-market-issues-and-performance.pdf"
+    ],
+    "said": "Generation from solar resources made up 50 percent of all renewable output in the California region and increased by 440 MW (6 percent) compared to the third quarter of 2025. Wind generation increased by about 700 MW (25 percent), year-over-year.",
+    "publisher": "California ISO, Department of Market Monitoring",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v16",
      "day": "2026-12-22"
     }
    }
@@ -1820,7 +1918,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_v11",
+      "by": "second reader, curt_v16",
       "day": "2026-12-22"
      }
     }
@@ -1832,21 +1930,70 @@
    "read": "2026-12-22",
    "said": "SELECTED APPLICATIONS FOR DE-FOA-0003580 ... September 2026 ... Prime Applicant: NorthWestern Energy Project Title: Enhancing Inter-State Transfer Capability Between Montana and Wyoming through Advanced Power Flow Control and Dynamic Line Rating ... Federal Funds Requested: $ 26,500,000 Total Project Value: $ 53,000,000 ... without the significant cost and time required for new powerline construction or major substation rebuilds. The project details summarized in this document are derived from application materials and are subject to change pending finalization of formal financial assistance agreements.",
    "checked": {
-    "by": "second reader, curt_v11",
+    "by": "second reader, curt_v16",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-10-08",
+    "what": "The department expected to make its awards between October 2026 and January 2027.",
+    "pages": [
+     "https://www.energy.gov/oe/speed-power-through-accelerated-reconductoring-and-other-key-advanced-transmission-technology"
+    ],
+    "said": "DOE Notification Selections September 2026 Expected Award Date October 2026 - January 2027 ... This was last updated October 8, 2026.",
+    "publisher": "US Department of Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v16",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-08-27",
+   "what": "CAISO's updated transmission plan models 4,634 GWh of wind and solar power curtailed in 2035, 2.10% of what the plants could make, mainly where the lines are congested.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "California ISO",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/documents/board-approved-2025-2026-transmission-plan.pdf",
+     "title": "2025-2026 Transmission Plan, updated 27 August 2026",
+     "page_age": "",
+     "passages": [
+      "Table 4-2 shows wind and solar generation curtailment in the ISO system in the base portfolio PCM cases. ... Renewable curtailment in this planning cycle's PCM results was mainly observed in the areas where transmission congestion occurred. ... Table 4-2: Wind and solar curtailment summary in the base portfolio PCM 2035 Base Portfolio 2040 Base Portfolio ... Total 216,228 4,634 220,862 2.10% 277,408 18,177 295,585 6.15%"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_v16",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Table 4-2 shows wind and solar generation curtailment in the ISO system in the base portfolio PCM cases. ... Renewable curtailment in this planning cycle's PCM results was mainly observed in the areas where transmission congestion occurred. ... Table 4-2: Wind and solar curtailment summary in the base portfolio PCM 2035 Base Portfolio 2040 Base Portfolio ... Total 216,228 4,634 220,862 2.10% 277,408 18,177 295,585 6.15%",
+   "checked": {
+    "by": "second reader, curt_v16",
     "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
-    "date": "2026-10-05",
-    "what": "NorthWestern Energy and Smart Wires announced the selection; Smart Wires' SmartValve devices are to steer the flow of power on the line.",
+    "date": "2026-12",
+    "what": "CAISO's own counts for January to November 2026 already add up to more than that: over five and a half thousand GWh, nine years before the year the plan models.",
     "pages": [
-     "https://www.smartwires.com/2026/10/05/northwestern-energy-and-smart-wires-to-deploy-advanced-transmission-technologies-on-montana-wyoming-transmission-corridor/"
+     "https://www.caiso.com/documents/key-statistics-nov-2026.pdf"
     ],
-    "said": "BUTTE, Mont. - Oct. 5, 2026 - NorthWestern Energy and Smart Wires are selected for grant funding ... By deploying SmartValve™ advanced power flow control to address the corridor’s limiting element, NorthWestern Energy will unlock additional capacity on the path",
-    "publisher": "Smart Wires",
+    "said": "Wind and solar 1,500,000 1,460,0051,448,995 curtailment totals 1,200,000 Learn about curtailment and managing the evolving grid. 774,415 600,081 Nov. 2026 curtailment: 310,250 MWh 242,714 241,073 154,939166,629182,465 26,572 Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec",
+    "publisher": "California ISO",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v11",
+     "by": "second reader, curt_v16",
      "day": "2026-12-22"
     }
    }
@@ -2342,6 +2489,55 @@
    }
   },
   {
+   "date": "2026-08",
+   "what": "Form Energy, which makes iron-air batteries that hold power for days, raised USD 750 million in a Series G round led by T. Rowe Price.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Form Energy; T. Rowe Price; Sequoia Capital; Engine Ventures; Capricorn; Janus Henderson",
+   "sources": [
+    {
+     "url": "https://www.davispolk.com/experience/form-energy-750-million-series-g-financing",
+     "title": "Form Energy $750 million Series G financing",
+     "page_age": "",
+     "passages": [
+      "Form Energy $750 million Series G financing August 7, 2026 ... Davis Polk advised Form Energy, Inc. in connection with its $750 million Series G preferred stock financing round led by T. Rowe Price that included participation from Sequoia Capital, Engine Ventures, Capricorn's Technology Impact Funds, Dustin Moskovitz and Cari Tuna and Janus Henderson, among others. Form Energy is an American technology company developing and commercializing a new class of cost-effective, multi-day energy storage systems."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_v16",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Form Energy $750 million Series G financing August 7, 2026 ... Davis Polk advised Form Energy, Inc. in connection with its $750 million Series G preferred stock financing round led by T. Rowe Price that included participation from Sequoia Capital, Engine Ventures, Capricorn's Technology Impact Funds, Dustin Moskovitz and Cari Tuna and Janus Henderson, among others. Form Energy is an American technology company developing and commercializing a new class of cost-effective, multi-day energy storage systems.",
+   "checked": {
+    "by": "second reader, curt_v16",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-09-01",
+    "what": "Sequoia Capital, one of the investors, said that it had put USD 100 million into the company.",
+    "pages": [
+     "https://sequoiacap.com/article/partnering-with-form-energy/"
+    ],
+    "said": "Announcing Sequoia's investment of $100M in Form Energy ... Published September 1, 2026",
+    "publisher": "Sequoia Capital",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v16",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-07-30",
    "what": "CAISO reported that transfers in its real-time Western market avoided 197,404 MWh of renewable curtailment in its area in April to June 2026, against 112,712 MWh a year earlier.",
    "kind": "record or published count",
@@ -2484,6 +2680,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, curt_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-07-15",
+   "what": "Crusoe and Lancium announced a 1 GW AI data center campus in Childress, Texas, connected to the grid, with solar power and batteries of its own on the site.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "parties": "Crusoe; Lancium",
+   "sources": [
+    {
+     "url": "https://lancium.com/2026/07/15/crusoe-and-lancium-announce-1-0-gigawatt-ai-data-center-campus-in-childress-texas/",
+     "title": "Crusoe and Lancium Announce 1.0 Gigawatt AI Data Center Campus in Childress, Texas",
+     "page_age": "",
+     "passages": [
+      "today announced a 1.0 gigawatt (GW) AI data center campus in Childress, Texas. The grid-connected campus spans 270 acres owned by Lancium ... Behind-the-meter solar and energy storage resources will enhance grid reliability"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_v16",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "today announced a 1.0 gigawatt (GW) AI data center campus in Childress, Texas. The grid-connected campus spans 270 acres owned by Lancium ... Behind-the-meter solar and energy storage resources will enhance grid reliability",
+   "checked": {
+    "by": "second reader, curt_v16",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-07-15",
+    "what": "Building was expected to begin in the third quarter of 2026.",
+    "pages": [
+     "https://lancium.com/2026/07/15/crusoe-and-lancium-announce-1-0-gigawatt-ai-data-center-campus-in-childress-texas/"
+    ],
+    "said": "Construction is expected to begin in Q3 2026",
+    "publisher": "Lancium",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v16",
      "day": "2026-12-22"
     }
    }
@@ -2809,11 +3054,26 @@
   },
   {
    "date": "2026-06-16",
-   "what": "The U.S. Energy Information Administration reported that solar generation in CAISO surpassed natural gas in the first five months of 2026.",
+   "what": "The U.S. Energy Information Administration reported that solar plants in CAISO made more power than natural gas in the first five months of 2026: solar was up 21% from the same months of 2024 and gas down 60%, while imports doubled as cheap power from new plants nearby came to market.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "U.S. Energy Information Administration; California ISO",
    "sources": [
+    {
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=67784",
+     "title": "Solar generation in CAISO surpassed natural gas in the first five months of 2026",
+     "page_age": "",
+     "passages": [
+      "In the first five months of 2026, utility-scale solar generation surpassed natural gas generation in CAISO. Solar electricity generation in the California Independent System Operator (CAISO) over the first five months of 2026 increased 21% compared with the same period in 2024, and natural gas generation decreased by 60% ... electricity imports from nearby systems doubled in CAISO. The increase in imports was driven by relatively inexpensive electricity generation coming online and available for import."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_v16",
+      "day": "2026-12-22"
+     }
+    },
     {
      "url": "https://www.eia.gov/todayinenergy/archive.php",
      "title": "Today in Energy, article archive",
@@ -2832,13 +3092,13 @@
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "June 16, 2026 Solar generation in CAISO surpassed natural gas in the first five months of 2026",
+   "read": "2026-12-22",
+   "said": "In the first five months of 2026, utility-scale solar generation surpassed natural gas generation in CAISO. Solar electricity generation in the California Independent System Operator (CAISO) over the first five months of 2026 increased 21% compared with the same period in 2024, and natural gas generation decreased by 60% ... electricity imports from nearby systems doubled in CAISO. The increase in imports was driven by relatively inexpensive electricity generation coming online and available for import.",
    "checked": {
-    "by": "second reader, curt_events",
-    "day": "2026-12-21"
+    "by": "second reader, curt_v16",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
@@ -2849,10 +3109,10 @@
     ],
     "said": "For Immediate Release: August 7, 2026 ... its solar use, which has surpassed natural gas use for the first half of 2026",
     "publisher": "California Energy Commission",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_events",
-     "day": "2026-12-21"
+     "by": "second reader, curt_v16",
+     "day": "2026-12-22"
     }
    }
   },
@@ -2909,7 +3169,7 @@
    "date": "2026-06",
    "what": "Batteries on CAISO's grid earned about USD 35 per kW from energy trading and USD 9 per kW from regulation, a grid service, over the year 2025, CAISO's market monitor reported.",
    "kind": "record or published count",
-   "rank": 1,
+   "rank": 3,
    "parties": "California ISO, Department of Market Monitoring",
    "sources": [
     {
@@ -2923,7 +3183,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_v10",
+      "by": "second reader, curt_v16",
       "day": "2026-12-22"
      }
     }
@@ -2935,7 +3195,7 @@
    "read": "2026-12-22",
    "said": "Actual batteries in the CAISO balancing area earned approximately $35/kW-yr in energy revenues and $9/kW-yr for regulation in 2025.",
    "checked": {
-    "by": "second reader, curt_v10",
+    "by": "second reader, curt_v16",
     "day": "2026-12-22"
    },
    "state": {
@@ -2949,7 +3209,7 @@
     "publisher": "California ISO, Department of Market Monitoring",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v10",
+     "by": "second reader, curt_v16",
      "day": "2026-12-22"
     }
    }
@@ -3787,6 +4047,55 @@
    }
   },
   {
+   "date": "2026-04-02",
+   "what": "Pattern Energy completed its purchase of Cordelio Power, which adds about 1,550 MW of wind, solar and storage projects, running or being built, in the United States and Canada.",
+   "kind": "acquisition or merger",
+   "rank": 3,
+   "parties": "Pattern Energy; Cordelio Power; CPP Investments",
+   "sources": [
+    {
+     "url": "https://patternenergy.com/pattern-energy-announces-completion-of-acquisition-of-cordelio-power/",
+     "title": "Pattern Energy Announces Completion of Acquisition of Cordelio Power",
+     "page_age": "",
+     "passages": [
+      "today announced the completion of its acquisition of Cordelio Power ... Pattern Energy adds approximately 1,550 megawatts of operating and in-construction assets, including 16 wind, solar, and energy storage projects across the United States and Canada."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_v16",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "today announced the completion of its acquisition of Cordelio Power ... Pattern Energy adds approximately 1,550 megawatts of operating and in-construction assets, including 16 wind, solar, and energy storage projects across the United States and Canada.",
+   "checked": {
+    "by": "second reader, curt_v16",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-04-02",
+    "what": "The purchase was paid in shares, which raised the stake of CPP Investments, Cordelio's owner and Pattern's majority shareholder.",
+    "pages": [
+     "https://patternenergy.com/pattern-energy-announces-agreement-to-acquire-cordelio-power/"
+    ],
+    "said": "Cordelio Power is wholly owned by CPP Investments, the majority shareholder of Pattern Energy. This share-based transaction will increase CPP Investments' ownership stake in Pattern Energy upon closing.",
+    "publisher": "Pattern Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v16",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-04",
    "what": "CAISO curtailed 1,415,500 MWh of wind and solar power in April 2026, 1,305,200 MWh of it solar, and prices were below zero in 28.26% of its five-minute intervals that month.",
    "kind": "record or published count",
@@ -3945,6 +4254,55 @@
     "checked": {
      "by": "second reader, curt_events",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-03-24",
+   "what": "Form Energy and Crusoe agreed on 12 GWh of iron-air batteries to help power Crusoe's AI data centers, with deliveries starting in 2027.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "parties": "Form Energy; Crusoe",
+   "sources": [
+    {
+     "url": "https://www.crusoe.ai/resources/newsroom/form-energy-crusoe-announce-agreement-for-12-gigawatt-hours-of-iron-air-batteries-for-ai-data-centers",
+     "title": "Form Energy and Crusoe Announce Agreement for 12 Gigawatt-Hours of Iron-Air Batteries for AI Data Centers",
+     "page_age": "",
+     "passages": [
+      "today announced a strategic capacity agreement to deliver 12 gigawatt-hours of multi-day energy storage systems to support the rapidly growing power needs of AI data centers starting in 2027. ... Crusoe has secured reserved volume, pricing, and delivery terms, ensuring access to Form Energy's iron-air battery technology"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_v16",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "today announced a strategic capacity agreement to deliver 12 gigawatt-hours of multi-day energy storage systems to support the rapidly growing power needs of AI data centers starting in 2027. ... Crusoe has secured reserved volume, pricing, and delivery terms, ensuring access to Form Energy's iron-air battery technology",
+   "checked": {
+    "by": "second reader, curt_v16",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-03-24",
+    "what": "The batteries are all to be made in Weirton, West Virginia, and none was due before 2027.",
+    "pages": [
+     "https://www.crusoe.ai/resources/newsroom/form-energy-crusoe-announce-agreement-for-12-gigawatt-hours-of-iron-air-batteries-for-ai-data-centers"
+    ],
+    "said": "starting in 2027 ... All battery systems will be manufactured at Form Energy's Form Factory 1 in Weirton, West Virginia",
+    "publisher": "Crusoe and Form Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v16",
+     "day": "2026-12-22"
     }
    }
   },

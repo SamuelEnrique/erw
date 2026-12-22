@@ -352,19 +352,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Lends to homeowners for solar panels, batteries and other home work, through contractors; more than USD 69 billion funded to date",
+    "value": "Pays for home solar through contractors in two ways, by loans to homeowners and by leases and power purchase agreements; in December 2025 its partner Tactical Infrastructure Partners sold USD 140.2 million of notes backed only by those leases and agreements, the second such sale, and the two plan to put more than USD 1.5 billion into home solar and storage",
     "pages": [
-     "https://www.goodleap.com/about-us"
+     "https://www.goodleap.com/press-releases/goodleap-and-tactical-infrastructure-partners-announce-closing-of-usd140-2-million-securitization"
     ],
-    "said": "GoodLeap is a technology company delivering best-in-class financing and software products for sustainable solutions, from solar panels and batteries to energy-efficient HVAC, heat pumps, roofing, windows, and more. ... Our platform has led to more than $69 billion in financing for sustainable solutions.",
+    "said": "SAN FRANCISCO, Dec. 12, 2025 ... a $140.2 million securitization backed exclusively by leases and power purchase agreements (PPAs) originated through GoodLeap's platform. ... This second issuance follows Tactical's inaugural issuance and builds on GoodLeap and Tactical's strategic partnership to acquire more than $1.5 billion of residential solar and storage products. ... Since 2018, GoodLeap has worked with credit unions, insurance companies, banks and asset managers to provide more than $32 billion of solar loans and other home efficiency loans",
     "publisher": "GoodLeap",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar 2",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v16",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-12-21",
-    "part": "Lessors and loan funders"
+    "as_of": "2025-12-12"
    }
   },
   {
@@ -436,19 +435,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "An investor that lends to the owners of home solar systems, USD 1.7 billion of such loans at 30 September 2026, and holds about USD 179 million of the equity in Palmetto's projects",
+    "value": "An investor that lends to the owners of home solar systems, USD 1.7 billion of such loans at 30 September 2026, and owns a share, carried at USD 493 million, of the company that holds home solar projects run by Palmetto",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1561894/000156189426000143/hasi-20260930.htm"
     ],
-    "said": "As of September 30, 2026, this category of assets includes $1.7 billion of mezzanine loans made on a non-recourse basis to bankruptcy-remote special purpose subsidiaries of residential solar companies which hold residential solar assets ... We have an equity investment in Palmetto HASI Holdings LLC (\"Palmetto\") which owns residential solar projects developed and managed by the project sponsor. We have made investments in the sponsor equity interests of Palmetto of approximately $179 million through September 30, 2026.",
+    "said": "As of September 30, 2026, this category of assets includes $1.7 billion of mezzanine loans made on a non-recourse basis to bankruptcy-remote special purpose subsidiaries of residential solar companies which hold residential solar assets ... As of September 30, 2026, we held the following equity method investments: Investee Carrying Value (in millions) ... Palmetto HASI Holdings LLC 493 ... We have an equity investment in Palmetto HASI Holdings LLC (\"Palmetto\") which owns residential solar projects developed and managed by the project sponsor.",
     "publisher": "HASI",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar, cells and series",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v16",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-09-30",
-    "part": "Lessors and loan funders"
+    "as_of": "2026-09-30"
    }
   },
   {
@@ -1269,19 +1267,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Solar panel maker under judicial management in Singapore; Nasdaq decided in September 2026 to delist its shares",
+    "value": "Solar panel maker under judicial management in Singapore; its shares were suspended on Nasdaq on 1 May 2026 and moved to the over-the-counter market, and Nasdaq announced on 17 September 2026 that it would strike them from its list",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1796898/000121390026105443/ea0307313-6k_maxeon.htm"
     ],
-    "said": "MAXEON SOLAR TECHNOLOGIES, LTD. (UNDER JUDICIAL MANAGEMENT) ... On September 17, 2026, Nasdaq announced its decision to delist the ordinary shares of the Company.",
+    "said": "MAXEON SOLAR TECHNOLOGIES, LTD. (UNDER JUDICIAL MANAGEMENT) ... the Company's securities were suspended at the open of business on May 1, 2026 and moved to the over-the-counter market. ... On September 17, 2026, Nasdaq announced its decision to delist the ordinary shares of the Company. Nasdaq will file a Form 25 Notification of Delisting ... The delisting is expected to become effective ten days after the Form 25 is filed.",
     "publisher": "Maxeon Solar Technologies",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar 2",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v16",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-10-01",
-    "part": "Panels and inverters"
+    "as_of": "2026-10-01"
    }
   },
   {
@@ -1469,18 +1466,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Makes a smart electrical panel for homes with solar and batteries, and since April 2026 offers XFRA, computing nodes for AI placed in homes",
+    "value": "Makes smart electrical panels for homes and XFRA, computing nodes for AI placed in homes; in September 2026 it agreed with Sunrun to place them, beside solar and batteries, in new homes in Texas and other markets",
     "pages": [
-     "https://www.span.io/blog/span-announces-xfra-a-distributed-data-center-solution-to-close-the-speed-to-power-gap-for-ai-compute-demand"
+     "https://investors.sunrun.com/news-events/press-releases/detail/382/sunrun-and-span-expand-partnership-to-accelerate"
     ],
-    "said": "Adding or existing home battery systems ... Solar Installers ... Today SPAN announced the launch of XFRA ... Comprising a distributed network of compute nodes located in residential and small commercial spaces, XFRA enables both the immediate and future compute needs of hyperscalers, neoscalers and AI cloud providers. ... We have successfully deployed this capability to accelerate home electrification",
-    "publisher": "SPAN",
+    "said": "SAN FRANCISCO, Sept. 23, 2026 ... Under the partnership, Sunrun will provide home solar and battery storage to help power SPAN's XFRA distributed data center solution ... begin deployments in new construction residential communities in Texas and other specified markets ... The SPAN product portfolio includes five smart electrical panel models, SPAN Edge (the intelligent service point), XFRA (the distributed data center), EV charging solutions, and the SPAN Home App.",
+    "publisher": "Sunrun and SPAN",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v1",
+     "by": "second reader, homesolar_v16",
      "day": "2026-12-22"
     },
-    "as_of": "2026-04-13"
+    "as_of": "2026-09-23"
    }
   },
   {
@@ -1702,26 +1699,42 @@
    "name": "PosiGen",
    "status": null,
    "owner": null,
-   "round": null,
-   "gaps": [
-    "status: its own site (posigen.com), the court docket 25-90787, Renewbrook's release and the SEC tell of the bankruptcy and do not say how its shares are held",
-    "owner: the same pages name its lenders and the administrator of its bankruptcy plan and no owner",
-    "round: the same pages tell of no equity round; since November 2025 it is in Chapter 11"
-   ],
-   "leads": [],
-   "role": {
-    "value": "Home solar company in a restructuring: in February 2026 it was to hand the service and billing of its active systems to Renewbrook and SunStrong",
+   "round": {
+    "value": "preferred equity, USD 100 million",
     "pages": [
-     "https://www.posigen.com"
+     "https://www.prnewswire.com/news-releases/posigen-announces-100-million-preferred-equity-financing-301454657.html"
     ],
-    "said": "We are currently undergoing a business restructuring and transitioning customer support services to third party providers. During the week of February 16th, 2026, servicing, monitoring, and billing for active systems will be transitioning to a new service provider. For active accounts, your account will transition to either Renewbrook (serviced by Omnidian) or Sunstrong.",
+    "said": "NEW ORLEANS, Jan. 5, 2022 ... is pleased to announce the close of a $100 million preferred equity financing. Magnetar Capital's Energy & Infrastructure group was the lead investor in the financing ... Existing PosiGen investors, including Emerson Collective, Irradiant Partners, Activate Capital, The Builders Fund, SJF Ventures, and The Kresge Foundation, also participated in the financing.",
     "publisher": "PosiGen",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v13",
+     "by": "second reader, homesolar_v16",
      "day": "2026-12-22"
     },
-    "as_of": "2026-02-16"
+    "date": "2022-01-05",
+    "kind": "preferred equity",
+    "amount": "USD 100 million",
+    "investors": "Magnetar Capital (lead), Emerson Collective, Irradiant Partners, Activate Capital, The Builders Fund, SJF Ventures and The Kresge Foundation",
+    "class": "investment"
+   },
+   "gaps": [
+    "status: the second reader marked what was found wrong: The cited page is of 5 January 2022 and does not say what PosiGen is today; the court docket shows a Chapter 11 case filed 11/24/2025 with a 'Chapter 11 Post-Confirmation Report for Quarter Ended 6/30/2026 (Filed By Ephraim Diamond, as the Plan Administrator)', and posigen.com says its accounts 'will transition to either Renewbrook (serviced by Omnidian) or Sunstrong', so a plain 'Private, today' does not stand on this page.",
+    "owner: the second reader marked what was found wrong: The seven names are on the page, but as the investors of 5 January 2022; the page is too old to say who holds PosiGen now, and the docket shows a confirmed Chapter 11 plan run by a Plan Administrator since; no page read says these investors still hold anything, so the claim needs its date."
+   ],
+   "leads": [],
+   "role": {
+    "value": "Home solar company in Chapter 11 since 24 November 2025; an administrator now carries out its bankruptcy plan, and on 10 November 2026 he sued nine people",
+    "pages": [
+     "https://www.inforuptcy.com/browse-filings/texas-southern-bankruptcy-court/4:25-bk-90787/bankruptcy-case-posigen-pbc"
+    ],
+    "said": "Chapter 11 Voluntary Asset Date filed: 11/24/2025 ... 11/10/2026 758 Docket Text Adversary case 26-03908. ... Complaint by Ephraim Diamond against Thomas Neyhart, Peter Shaper, Benjamin Healey, Adam Daley, Craig Rohr, Jenna Young, Anup Jacob, Mark Bruinooge, Charles Tripp Baird. ... Chapter 11 Post-Confirmation Report for Quarter Ended 6/30/2026 (Filed By Ephraim Diamond, as the Plan Administrator )",
+    "publisher": "Southern Texas Bankruptcy Court docket, as copied by Inforuptcy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v16",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-11-10"
    }
   },
   {
@@ -1837,14 +1850,135 @@
     },
     "as_of": "2025-12-09"
    }
+  },
+  {
+   "name": "Maxwell Power",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://fairtidepartners.com/private-equity-26"
+    ],
+    "said": "Fairtide Partners' direct private equity investments include the following companies: ... Maxwell Power (formerly HDM) helps consumers and businesses save more with batteries and solar power.",
+    "publisher": "Fairtide Partners",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v16",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Fairtide Partners",
+    "pages": [
+     "https://fairtidepartners.com/private-equity-26"
+    ],
+    "said": "Fairtide Partners' direct private equity investments include the following companies: ... Maxwell Power (formerly HDM) helps consumers and businesses save more with batteries and solar power.",
+    "publisher": "Fairtide Partners",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v16",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "commitment to buy the solar and battery projects it develops, USD 800 million",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/maxwell-power-secures-an-additional-800-million-from-fairtide-partners-302896142.html"
+    ],
+    "said": "SALT LAKE CITY, Oct. 1, 2026 /PRNewswire/ -- Maxwell Power (\"Maxwell\") today announced the successful closing of an investment commitment of $800 million from Fairtide Partners (\"Fairtide\") to purchase battery storage and solar power projects. ... this latest round increases Fairtide's total commitment to $1.8 billion for projects developed by Maxwell.",
+    "publisher": "Maxwell Power",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v16",
+     "day": "2026-12-22"
+    },
+    "date": "2026-10-01",
+    "kind": "commitment to buy the solar and battery projects it develops",
+    "amount": "USD 800 million",
+    "investors": "Fairtide Partners, whose commitments now total USD 1.8 billion",
+    "class": "investment"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Sells homes the power of solar and batteries it installs, watches and maintains, on contracts of 20 years that the household pays for at the start; it serves more than 20,000 homes and was formerly named HDM Renewable Finance",
+    "pages": [
+     "https://www.maxwellpower.com/"
+    ],
+    "said": "HDM Renewable Finance is now ... 20,000+ ... We deploy solar and battery systems to customers' homes, monitor and maintain those systems, and ensure they deliver power. ... Over eight years, Maxwell has provided power to over 20,000 homes. ... In exchange for a one-time payment, Maxwell provides 20 years of guaranteed power, provided by solar and battery storage equipment that we install, monitor, and maintain.",
+    "publisher": "Maxwell Power",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v16",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-22"
+   }
+  },
+  {
+   "name": "SolSource Solutions",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: its own site (gosolsource.com, front page and installer page) does not say how the company is held",
+    "owner: its own site speaks of a renewable energy investment firm that supports it, without a name in its text",
+    "round: its own release of 1 October 2026 on USD 300 million of tax credit and warehouse financing stands on globenewswire.com, which refuses automated reading; its own site does not carry it"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Finances home solar and batteries through Propel: it owns the system, the household pays for the whole agreement at the start with cash or a loan, and can take the system over after five years",
+    "pages": [
+     "https://www.gosolsource.com/"
+    ],
+    "said": "SolSource is a residential solar and storage finance company focused on reducing complexity in third-party ownership. We do this through Propel, our prepaid financing solution ... Homeowners may prepay using cash or obtain financing through TriBeam Financial with fixed monthly loan payments. ... SolSource serves as the third-party owner during the agreement term ... Customers have the option to transfer ownership of the system from SolSource to themselves after five years",
+    "publisher": "SolSource Solutions",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v16",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-22"
+   }
+  },
+  {
+   "name": "Terra Energy",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: its own site (front page, about page, blog, partner page) does not say how the company is held",
+    "owner: the same pages name no investor",
+    "round: the same pages tell of no round; no release of the USD 105 million of January 2026 was found on its site or on PR Newswire"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Puts solar on homes in Florida and Houston for a monthly subscription, with nothing to pay up front and an agreement of 3 years; upkeep and insurance are included",
+    "pages": [
+     "https://terraenergy.io/"
+    ],
+    "said": "Terra Energy offers a solar subscription with no upfront cost, no long-term contract, and savings of up to 50% on monthly electricity bills. Serving Florida and Houston, TX. ... Homeowners pay $0 upfront, save up to 50% on electricity from day one, and benefit from included maintenance, insurance, and system upgrades. Cancel anytime after 3 years.",
+    "publisher": "Terra Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v16",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-22"
+   }
   }
  ],
  "plants": [],
  "gaps": [
   "Freedom Forever: owner: neither the court docket nor the company's own releases read here name its owners; the claims agent's site refuses automated reading",
   "Freedom Forever: round: no release, filing or docket entry read here tells of an outside round",
-  "PosiGen: status: its own site (posigen.com), the court docket 25-90787, Renewbrook's release and the SEC tell of the bankruptcy and do not say how its shares are held",
-  "PosiGen: owner: the same pages name its lenders and the administrator of its bankruptcy plan and no owner",
-  "PosiGen: round: the same pages tell of no equity round; since November 2025 it is in Chapter 11"
+  "PosiGen: status: the second reader marked what was found wrong: The cited page is of 5 January 2022 and does not say what PosiGen is today; the court docket shows a Chapter 11 case filed 11/24/2025 with a 'Chapter 11 Post-Confirmation Report for Quarter Ended 6/30/2026 (Filed By Ephraim Diamond, as the Plan Administrator)', and posigen.com says its accounts 'will transition to either Renewbrook (serviced by Omnidian) or Sunstrong', so a plain 'Private, today' does not stand on this page.",
+  "PosiGen: owner: the second reader marked what was found wrong: The seven names are on the page, but as the investors of 5 January 2022; the page is too old to say who holds PosiGen now, and the docket shows a confirmed Chapter 11 plan run by a Plan Administrator since; no page read says these investors still hold anything, so the claim needs its date.",
+  "SolSource Solutions: status: its own site (gosolsource.com, front page and installer page) does not say how the company is held",
+  "SolSource Solutions: owner: its own site speaks of a renewable energy investment firm that supports it, without a name in its text",
+  "SolSource Solutions: round: its own release of 1 October 2026 on USD 300 million of tax credit and warehouse financing stands on globenewswire.com, which refuses automated reading; its own site does not carry it",
+  "Terra Energy: status: its own site (front page, about page, blog, partner page) does not say how the company is held",
+  "Terra Energy: owner: the same pages name no investor",
+  "Terra Energy: round: the same pages tell of no round; no release of the USD 105 million of January 2026 was found on its site or on PR Newswire"
  ]
 }

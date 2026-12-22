@@ -1068,18 +1068,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Partner of Pilot and EVgo in a network of up to 2,000 fast charging stalls at Pilot sites, which Pilot owns.",
+    "value": "One of the eight carmakers that founded the IONNA fast charging network, with which it works through its business GM Energy",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm"
+     "https://www.ionna.com/partner/general-motors/"
     ],
-    "said": "with Pilot Travel Centers LLC (the “Pilot Company”) and General Motors LLC (“GM”) to build, operate, and maintain up to 2,000 stalls served by DC chargers that the Pilot Company will own. The stalls will be located at the Pilot Company sites across the U.S.",
-    "publisher": "EVgo (SEC filing)",
-    "read": "2026-12-21",
+    "said": "Together, through GM Energy, we are helping build a dependable, high speed public charging backbone ... IONNA was founded by eight of the world's leading Automakers",
+    "publisher": "IONNA",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_companies",
-     "day": "2026-12-21"
+     "by": "second reader, ev_v17",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-09-30"
+    "as_of": "2026-12-22"
    }
   },
   {
@@ -1526,8 +1526,8 @@
    },
    "round": null,
    "gaps": [
-    "status: gravitytechnologies.com (home, press room, careers, terms) does not say how it is held, and GV's portfolio lists active and past investments alike; no filer of that name at the SEC",
-    "round: the same pages give no day or sum; only the press tells of a seed round led by GV in 2023"
+    "status: gravitytechnologies.com does not say how it is held, and GV's portfolio lists active and past investments alike; no filer of that name at the SEC",
+    "round: gravitytechnologies.com, its press room and GV's portfolio give neither the day nor the sum; only the press tells of a seed round led by GV in 2023, its sum undisclosed"
    ],
    "leads": [],
    "role": {
@@ -1563,25 +1563,25 @@
     "as": "investors"
    },
    "round": {
-    "value": "capital raise, more than USD 1 billion",
+    "value": "Five-year senior secured loan facility, up to USD 300 million: USD 150 million committed and USD 150 million optional",
     "pages": [
-     "https://vision-ridge.com/news/"
+     "https://www.prnewswire.com/news-releases/terawatt-infrastructure-secures-300m-in-secured-debt-financing-to-expand-its-full-stack-autonomous-vehicle-infrastructure-platform-302808743.html"
     ],
-    "said": "09/13/22 Business Wire TeraWatt Raises Over $1 Billion to Scale Commercial EV Charging Centers Across America",
-    "publisher": "Vision Ridge Partners",
-    "read": "2026-12-21",
+    "said": "Up to $300 million five-year senior secured facility, with $150 million committed and $150 million incremental option, provided by a syndicate of top-tier global banks ... RBC Capital Markets, LLC served as the sole structuring agent and coordinating lead arranger, with SMBC as coordinating lead arranger, administrative and collateral agent, and UBS Investment Bank as coordinating lead arranger.",
+    "publisher": "Terawatt Infrastructure",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_v3",
-     "day": "2026-12-21"
+     "by": "second reader, ev_v17",
+     "day": "2026-12-22"
     },
-    "date": "2022-09-13",
-    "kind": "capital raise",
-    "amount": "more than USD 1 billion",
-    "investors": "",
-    "class": "investment"
+    "date": "2026-06-24",
+    "kind": "Five-year senior secured loan facility",
+    "amount": "up to USD 300 million: USD 150 million committed and USD 150 million optional",
+    "investors": "RBC Capital Markets (lead), SMBC and UBS Investment Bank",
+    "class": "debt"
    },
    "gaps": [
-    "status: no page of the company or of its investors read here says that it is private or privately held: its home page, its about page, its blog, its release of 2022 on raising more than USD 1 billion and its privacy page were read"
+    "status: no page of the company or of its investors says that it is private or privately held: its home page, about page, blog, its releases of 2022 and of June 2026 and its privacy page were read"
    ],
    "leads": [],
    "role": {
@@ -1737,16 +1737,66 @@
     },
     "as_of": "2026-12-22"
    }
+  },
+  {
+   "name": "EVCS",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.evcs.com/blog"
+    ],
+    "said": "EVCS, the largest, privately held electric vehicle fast-charging network on the West Coast, today announced the appointment of Eric Danner as Chief Executive Officer, effective January 1, 2026",
+    "publisher": "EVCS",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, ev_v17",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Abdo Partners, Spring Lane Capital and the Copulos Group",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/evcs-raises-68-8-million-to-accelerate-expansion-of-west-coast-ev-fast-charging-network-301581099.html"
+    ],
+    "said": "LOS ANGELES, July 6, 2022 /PRNewswire/ -- EVCS, one of the largest electric vehicle (EV) fast-charging network operators on the West Coast, today announced the completion of a $68.8 million funding raise, comprised of a $50 million debt facility from Spring Lane Capital, and a Series A equity investment of $18.8 million co-led by Abdo Partners, Spring Lane Capital and the Copulos Group",
+    "publisher": "EVCS",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, ev_v17",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": null,
+   "gaps": [
+    "round: the second reader marked what was found wrong: The page of July 2022 says the amounts and names, but it is not the latest round: Dealroom's page on EVCS (https://dealroom.co/companies/evcs/, a vendor page) lists a later 'EARLY VC, Equity / VC, Dec 2023, $7.5M, $94M valuation, Undisclosed' investors, and a TechCrunch headline of 21 December 2023 (page refused to an automated reader) is on an EVCS fundraising."
+   ],
+   "leads": [],
+   "role": {
+    "value": "Runs a charging network with 2,083 ports, 974 of them DC fast, at 301 locations by its own count",
+    "pages": [
+     "https://www.evcs.com/"
+    ],
+    "said": "301 LOCATIONS 2,083 PORTS 1,109 L2 PORTS 974 DC FAST PORTS",
+    "publisher": "EVCS",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, ev_v17",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-22"
+   }
   }
  ],
  "plants": [],
  "gaps": [
-  "Gravity: status: gravitytechnologies.com (home, press room, careers, terms) does not say how it is held, and GV's portfolio lists active and past investments alike; no filer of that name at the SEC",
-  "Gravity: round: the same pages give no day or sum; only the press tells of a seed round led by GV in 2023",
-  "Terawatt Infrastructure: status: no page of the company or of its investors read here says that it is private or privately held: its home page, its about page, its blog, its release of 2022 on raising more than USD 1 billion and its privacy page were read",
+  "Gravity: status: gravitytechnologies.com does not say how it is held, and GV's portfolio lists active and past investments alike; no filer of that name at the SEC",
+  "Gravity: round: gravitytechnologies.com, its press room and GV's portfolio give neither the day nor the sum; only the press tells of a seed round led by GV in 2023, its sum undisclosed",
+  "Terawatt Infrastructure: status: no page of the company or of its investors says that it is private or privately held: its home page, about page, blog, its releases of 2022 and of June 2026 and its privacy page were read",
   "Francis Energy: round: the second reader marked what was found wrong: The page says only that GoodFinch, an asset manager, provided capital for the upgrade of one charging site in Norman; it names no funding round and no equity or stake in Francis Energy, so this is money for a site and not the company's latest round.",
   "Red E Charge: status: its privacy policy names Red E Charging LLC, a Michigan limited liability company, and nothing of whether it is privately held; home, about, terms and careers pages and the California Energy Commission's grant papers of November 2025 and December 2026 were read",
   "Red E Charge: owner: the same pages name no owner, parent or investor; its founder is Abass El-Hage",
-  "Red E Charge: round: the same pages and its list of news name no round"
+  "Red E Charge: round: the same pages and its list of news name no round",
+  "EVCS: round: the second reader marked what was found wrong: The page of July 2022 says the amounts and names, but it is not the latest round: Dealroom's page on EVCS (https://dealroom.co/companies/evcs/, a vendor page) lists a later 'EARLY VC, Equity / VC, Dec 2023, $7.5M, $94M valuation, Undisclosed' investors, and a TechCrunch headline of 21 December 2023 (page refused to an automated reader) is on an EVCS fundraising."
  ]
 }
