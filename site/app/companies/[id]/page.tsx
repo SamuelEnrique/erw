@@ -4,6 +4,7 @@
 // row and column (data-n; scripts/check-companies.mjs reads them back) with its source as the hover. The company's
 // facts on the left, what it holds on the right; what a figure means is a hover tip. A table held for a license
 // (energy_deals, the datacenter tables, the NYISO queue) shows the count of its rows, never a row or a figure.
+import { stateName } from "@/lib/impact";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Brand } from "@/components/Brand";
@@ -85,6 +86,10 @@ function rowsTable(c: Company, table: string, rows: Row[], ix: CompanyIndex) {
   );
 }
 
+/** Session 30040: the kind as the sentence's subject. */
+const KIND_WORDS: Record<string, string> = { IPP: "An independent power producer", OEM: "An equipment maker", other: "A company", "lab or hyperscaler": "An AI lab or cloud operator", "lender or investor": "A lender or investor" };
+const kindWords = (k: string) => KIND_WORDS[k] ?? `${/^[aeio]/i.test(k) ? "An" : "A"} ${k}`;
+
 export default async function CompanyPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   let ix: CompanyIndex;
@@ -118,6 +123,12 @@ export default async function CompanyPage({ params }: { params: Promise<{ id: st
     queue: { name: "ERCOT queue", tone: "muted" as const, legend: "ERCOT queue, by queue date", color: "var(--color-muted)", words: "in the ERCOT queue" },
   };
   const fuels = FUEL_ORDER.filter((k) => (c.fuel[k] ?? 0) > 0);
+  // session 30040 (row C990-41): the line under the name as a sentence; it was raw values run together ("utility, gas, in FL, TX")
+  const top = fuels.reduce<string | null>((a, k) => (a === null || c.fuel[k] > c.fuel[a] ? k : a), null);
+  const mainFuel = top && f.plants_mw > 0 ? (fuels.length === 1 ? `all ${top}` : `${c.fuel[top] / f.plants_mw >= 0.5 ? "most of it" : "the largest part"} ${top}`) : "";
+  const opMonth = /as of ([A-Z][a-z]+ \d{4})/.exec(ix.sources.eia860m_operating_generators ?? "")?.[1] ?? "";
+  // one line a name, the rows that spell it so after it: a name stood once for each table and role ("NextEra" seven times)
+  const names = [...c.names.reduce((m, [n, ...rest]) => m.set(n, [...(m.get(n) ?? []), rest]), new Map<string, [string, string, number, string][]>())];
   const dealsHeld = ix.held_tables.includes("energy_deals");
   const heads: { label: string; col: string; v: number; unit?: string; t: string; tip: string }[] = [
     { label: "Operating", col: "plants_mw", v: f.plants_mw, unit: "MW", t: "eia860m_operating_generators", tip: `Nameplate MW of the ${plural(f.n_generators, "operating generator", "operating generators")} at ${plural(f.n_plants, "plant", "plants")} it operates (EIA-860M).` },
@@ -133,7 +144,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ id: st
       <ToolHeader
         title={c.name}
         crumb={<><Link href="/companies">Companies</Link> <span aria-hidden="true">/</span> {c.kind}</>}
-        lead={<>{c.kind}{c.segment ? `, ${c.segment}` : ""}{c.states.length ? `, in ${c.states.slice(0, 6).join(", ")}${c.states.length > 6 ? ` and ${plural(c.states.length - 6, "more state", "more states")}` : ""}` : ""}. {leadRows(links.length, byTable.size, held.reduce((s, [, n]) => s + n, 0))}</>}
+        lead={<><span data-company-line="1">{kindWords(c.kind)}{f.plants_mw > 0 ? <> that operates <K c={c} col="plants_mw" raw={f.plants_mw} source={fromRows("plants_mw", "eia860m_operating_generators")}>{mw(f.plants_mw)}</K> MW of power plants{mainFuel ? `, ${mainFuel}` : ""}{f.planned_mw > 0 ? <>, and plans <K c={c} col="planned_mw" raw={f.planned_mw} source={fromRows("planned_mw", "eia860m_planned_generators")}>{mw(f.planned_mw)}</K> MW more</> : null}{opMonth ? ` (EIA, ${opMonth})` : ""}</> : null}.{c.states.length ? ` Its rows name ${c.states.slice(0, 6).map((s) => stateName(s.toLowerCase())).join(", ")}${c.states.length > 6 ? ` and ${plural(c.states.length - 6, "more state", "more states")}` : ""}.` : ""}</span> {leadRows(links.length, byTable.size, held.reduce((s, [, n]) => s + n, 0))}</>}
       />
       <div className="grid gap-8 lg:grid-cols-[260px_minmax(0,1fr)]">
         <aside className="min-w-0">
@@ -207,10 +218,10 @@ export default async function CompanyPage({ params }: { params: Promise<{ id: st
           <ToolSection title="Its rows">
             {Array.from(byTable.entries()).map(([t, r]) => rowsTable(c, t, r, ix))}
           </ToolSection>
-          {c.names.length > 1 ? (
+          {names.length > 1 ? (
             <ToolSection title="Its names">
-              <ul className="text-sm" data-names={c.names.length}>
-                {c.names.map(([n, t, role, k, rule]) => <li key={`${n}|${t}|${role}`}>{n} <span className="text-xs text-muted">{TABLE_WORDS[t] ?? t}, {ROLE_WORDS[role] ?? role}, {plural(k, "row", "rows")}, {ruleWords(rule)}</span></li>)}
+              <ul className="text-sm" data-names={names.length}>
+                {names.map(([n, uses]) => <li key={n}>{n} <span className="text-xs text-muted">{uses.map(([t, role, k, rule]) => `${TABLE_WORDS[t] ?? t}, ${ROLE_WORDS[role] ?? role}, ${plural(k, "row", "rows")}, ${ruleWords(rule)}`).join("; ")}</span></li>)}
               </ul>
             </ToolSection>
           ) : null}
