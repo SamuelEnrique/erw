@@ -21,5 +21,10 @@ class Bw11(unittest.TestCase):
             self.assertIn('href="/cost-of-power/battery"', src(*p, "page.tsx"))
 
 
+class Bw13(unittest.TestCase):
+    def test_the_coverage_card_names_its_debt(self):
+        self.assertIn("scenario A&apos;s debt, {plain(a.share)} percent of the cost at {plain(a.rate)} percent over {plain(debtYears(a))} years", src("cost-of-power", "battery", "Scenarios.tsx"))
+
+
 if __name__ == "__main__":
     unittest.main()
