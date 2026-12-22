@@ -11,6 +11,7 @@ import type { Shape } from "@/lib/networkMap";
 import { HOURLY, attempt } from "@/lib/supabase";
 import { Network, type Snapshot } from "@/app/network/Network";
 import { ISO_BA, liveExtras, supplyRows } from "@/app/network/data";
+import { GRAVITY_GRIDS } from "@/lib/networkGravity";
 import { GravityFigures, NetworkFigures } from "@/components/grid/NetworkFigures";
 import type { GridChoice } from "@/lib/gridtool";
 import { shownHour } from "@/lib/gridKeys";
@@ -88,7 +89,15 @@ export async function NetworkView({ keep, node, shape, grid }: { /** the page's 
   const at = shownHour(snap, complete);
   const ties = grid && grid.slug !== "us48" ? tiesAt(snap, grid.ba, at) : [];
   const net = ties.reduce((a, t) => a + (t.mw || 0), 0) || 0;
-  const lead = grid && ties.length ? (
+  // session 30068 (row C990-56): the Lower 48's sentence, of the seven big grids: which took in the most and which sent out the most
+  const seven = GRAVITY_GRIDS.map((g) => ({ ...g, ties: tiesAt(snap, g.id, at) })).filter((g) => g.ties.length).map((g) => ({ ...g, net: g.ties.reduce((a, t) => a + t.mw, 0) }))
+    .sort((a, b) => a.net - b.net);
+  const [taker, sender] = [seven[0], seven[seven.length - 1]];
+  const lead = grid?.slug === "us48" && seven.length === GRAVITY_GRIDS.length && taker.net < 0 ? (
+    <p className="mb-2 max-w-3xl text-base leading-relaxed" data-network-lead="US48">
+      Of the seven big grids, <strong>{taker.label} took in the most: <Num check={`net|import|${taker.id}|${at}`} raw={-taker.net}>{shown(-taker.net)}</Num> MW more than it sent out</strong>
+      {sender.net > 0 ? <>, and {sender.label} sent out the most, <Num check={`net|export|${sender.id}|${at}`} raw={sender.net}>{shown(sender.net)}</Num> MW more than it took in</> : null}, in the hour starting {hourName(at)}, the newest that every reporting pair holds.
+    </p>) : grid && ties.length ? (
     <p className="mb-2 max-w-3xl text-base leading-relaxed" data-network-lead={grid.ba}>
       {net === 0 ? <>{grid.label} sent out as much power as it took in in the hour starting {hourName(at)}.</>
         : <><strong>{grid.label} {net > 0 ? "sent out" : "took in"} <Num check={`net|${net > 0 ? "export" : "import"}|${grid.ba}|${at}`} raw={Math.abs(net)}>{shown(Math.abs(net))}</Num> MW more than it {net > 0 ? "took in" : "sent out"}</strong> in the hour starting {hourName(at)}, the newest that every reporting pair holds.</>}

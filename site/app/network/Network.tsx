@@ -654,6 +654,11 @@ export function Network({ snap, supply, live, v3, page }: { snap: Snapshot; supp
           </span>
         ) : null}
       </div>
+      {/* session 30068 (row C990-56 of the launch audit): what a ball, its color and a line are, before the picture; the full key is under it */}
+      {shape === "network" && !noGl ? (
+        <p className="mb-2 max-w-3xl text-sm" data-network-key="1">Each ball is one balancing authority: larger where more power is used or traded, green where its power carries less CO2 and red where it carries more. A
+          line is a trade between two, and the dots on it run from the one sending power to the one taking it.</p>
+      ) : null}
       {/* session 8013 (chain 505, part E3): the map's areas by carbon (as it opens) or by price, in the Grid tool only */}
       {shape === "map" && baRegions ? <PriceControls on={mapPrice} setOn={setMapPrice} measure={priceMeasure} setMeasure={setPriceMeasure} m={pricesFile} /> : null}
       <div className={`grid grid-cols-[minmax(0,1fr)] gap-3 ${pick ? "lg:grid-cols-[minmax(0,1fr)_340px]" : ""}`}>
