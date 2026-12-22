@@ -25,6 +25,7 @@ fs.mkdirSync(out, { recursive: true });
 async function withChrome(run) {
   const profile = fs.mkdtempSync(path.join(os.tmpdir(), "erw-rec-profile-"));
   const child = spawn(browserPath(), ["--headless=new", "--remote-debugging-port=0", `--user-data-dir=${profile}`, `--window-size=${W},${H}`, "--no-first-run", "--no-default-browser-check", "--disable-background-networking", "--disable-component-update", "--disable-sync", "--disable-extensions", "--hide-scrollbars", "about:blank"], { stdio: ["ignore", "ignore", "pipe"] });
+  let bye = () => {};  // the browser is asked to close itself: a kill of its first process leaves the others alive, and this script waiting for them
   try {
     const port = await new Promise((ok, no) => { let b = ""; const t = setTimeout(() => no(new Error("no DevTools port in 30 s")), 30000); child.stderr.on("data", (d) => { b += d; const m = /ws:\/\/[^:]+:(\d+)\//.exec(b); if (m) { clearTimeout(t); ok(m[1]); } }); });
     const tab = await (await fetch(`http://127.0.0.1:${port}/json/new?about:blank`, { method: "PUT" })).json(), ws = new WebSocket(tab.webSocketDebuggerUrl);
@@ -37,11 +38,12 @@ async function withChrome(run) {
       else if (d.method === "Page.screencastFrame") { seen.data = d.params.data; seen.n += 1; send("Page.screencastFrameAck", { sessionId: d.params.sessionId }).catch(() => {}); }
     };
     const send = (method, params = {}) => new Promise((ok, no) => { id += 1; wait.set(id, { ok, no }); ws.send(JSON.stringify({ id, method, params })); });
+    bye = () => { send("Browser.close").catch(() => {}); };
     const evaluate = async (expression) => { const x = await send("Runtime.evaluate", { expression, returnByValue: true, awaitPromise: true }); if (x.exceptionDetails) throw new Error(x.exceptionDetails.exception?.description ?? x.exceptionDetails.text); return x.result.value; };
     const go = async (url) => { const n = loads; await send("Page.navigate", { url }); for (let i = 0; i < 600 && loads === n; i += 1) await sleep(100); if (loads === n) throw new Error(`${url} did not load in 60 s`); };
     await send("Page.enable"); await send("Network.enable"); await send("Runtime.enable");
     return await run({ send, evaluate, go, seen });
-  } finally { child.kill(); await sleep(400); try { fs.rmSync(profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 300 }); } catch { /* still held by the browser */ } }
+  } finally { const gone = new Promise((ok) => child.once("exit", ok)); bye(); await Promise.race([gone, sleep(2500)]); child.kill(); child.stderr.destroy(); child.unref(); const t = Date.now(); try { await fs.promises.rm(profile, { recursive: true, force: true }); } catch { /* still held by the browser */ } if (process.env.REC_TIMES) console.log(`closed; the profile took ${Date.now() - t} ms`); }
 }
 
 // ---- the encoder page: fetches the pictures one at a time, answers with the coded frames
@@ -131,6 +133,7 @@ for (const a of args) {
     console.log(`${name}.mp4: ${n} frames, ${(fs.statSync(path.join(out, `${name}.mp4`)).size / 1e6).toFixed(2)} MB; pictures ${((shot - t0) / 1000).toFixed(0)} s, coded ${((Date.now() - shot) / 1000).toFixed(0)} s`);
     return 0;
   });
-  srv.close();
+  srv.close(); srv.closeAllConnections();
   fs.rmSync(dir, { recursive: true, force: true });
 }
+if (process.env.REC_TIMES) console.log("at the end; still open:", process.getActiveResourcesInfo().join(" "));
