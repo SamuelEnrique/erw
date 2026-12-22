@@ -149,6 +149,21 @@ class Course:
         self.log(f"lists: {len(comp['companies'])} companies, {len(year['events'])} events, {len(entry['own'])} series; {len(missing)} things lacking")
 
     def gather(self, n):
+        """Stage n's fill, then once more the cells its second reader refused, written right (session 31029, uranium: the law of 3 December fell
+        out of the store because its page was the signing notice and not the bill). A stage whose store is written is past."""
+        if os.path.exists(self.w(f"store{n}.md")):
+            return
+        self.take(n)
+        dropped = load(self.w(f"gather{n}_merged.json"))["dropped"]
+        if dropped:
+            self.take(f"{n}b", dropped)
+
+    def last_dropped(self, n):
+        """The list of a stage's cells that no reader found right: after the round that writes them right, when there was one."""
+        b = self.w(f"gather{n}b_merged.json")
+        return b if os.path.exists(b) else self.w(f"gather{n}_merged.json")
+
+    def take(self, n, refused=()):
         k, fill_p, note = self.a.key, self.w(f"gather{n}.json"), self.w(f"gather{n}_note.md")
         done = self.w(f"gather{n}_merged.json")
         if os.path.exists(done):
@@ -156,7 +171,16 @@ class Course:
         if not os.path.exists(fill_p):
             where = (f"- key `{k}`, niche `{self.a.niche}`, geography `{self.a.geo}`\n- the store: `{rel(self.folder)}/companies/{k}.json` and `{rel(self.folder)}/events/{k}.json`; its key figures: `{rel(self.folder)}/figures.json` "
                      f"(\"{k}\"; when it has none, name them in the fill as `\"key_figures\": [{{\"date\", \"event\": the event's first words}}]`)\n")
-            if n == 1:
+            if refused:
+                m = str(n)[:-1]
+                t = self.task(f"right{m}.md", fill_p, f"A second reader opened the page of every cell of your fill `{rel(self.w(f'gather{m}.json'))}` and refused {len(refused)}. The right ones are in the store. Write the "
+                              f"refused ones right, and nothing else.\n\n{where}- the refused cells and why: `{rel(self.w(f'gather{m}_merged.json'))}` (\"dropped\")\n"
+                              f"- write the fill: `{rel(fill_p)}` (\"by\": \"gatherer, {k} {n}\"), in the form at the top of `warehouse/thesis/fill.py` and by `docs/state/c975/fill_instructions.md`\n\n"
+                              "Open the page the reason names, or the one that says it, and write the cell with that page's address and words. An event whose own line was refused left the store with its state: write "
+                              "both. An event whose state alone was refused is in the store: write it whole again with `gap` set to its first eight to twelve words. A company is written under its own name with the "
+                              "refused cells only. When the reason is a judgment you cannot answer from a page, leave the cell out. `fill.py check` says clean; with nothing to write, a fill with empty lists. No new "
+                              "finds here, at most 6 searches, about 15 minutes, no commit. Reply in at most five lines.")
+            elif n == 1:
                 again = fl.look_again(fl.store_companies(k), fl.store_events(k), self.today)
                 put(self.w(f"again{n}.txt"), "\n".join("- " + x for x in again) + "\n")
                 t = self.task(f"gather{n}.md", fill_p, f"Follow `{BRIEFS}/gather.md` whole.\n\n{where}- cells time may have overtaken: `{rel(self.w(f'again{n}.txt'))}`\n- write the fill: `{rel(fill_p)}` (\"by\": \"gatherer, {k} {n}\")\n"
@@ -164,7 +188,7 @@ class Course:
             else:
                 m = n - 1
                 t = self.task(f"look{n}.md", fill_p, f"Follow `{BRIEFS}/look.md` whole.\n\n{where}- the report: `{rel(self.v(m, '.md'))}`; its writer's note: `{rel(self.v(m, '_notes.md'))}`; the store as its writer had it: `{rel(self.w(f'store{m}.md'))}`\n"
-                              f"- the verdicts: `{rel(self.v(m, '_a.md'))}` and `{rel(self.v(m, '_b.md'))}`\n- the cells the second reader refused last time: `{rel(self.w(f'gather{m}_merged.json'))}` (\"dropped\")\n- write the fill: `{rel(fill_p)}` (\"by\": \"editor, {k} {n}\")\n- write the note: `{rel(note)}`")
+                              f"- the verdicts: `{rel(self.v(m, '_a.md'))}` and `{rel(self.v(m, '_b.md'))}`\n- the cells the second reader refused last time: `{rel(self.last_dropped(m))}` (\"dropped\")\n- write the fill: `{rel(fill_p)}` (\"by\": \"editor, {k} {n}\")\n- write the note: `{rel(note)}`")
             raise Waiting([t])
         try:
             fill = load(fill_p)
@@ -222,14 +246,14 @@ class Course:
             return
         if not (os.path.exists(report) and os.path.exists(figures)):
             give = (f"- the store: `{rel(self.w(f'store{n}.md'))}`; its sources, for the check: `{rel(self.w(f'sources{n}.json'))}`\n" + "".join(f"- the note of gathering {i}: `{rel(self.w(f'gather{i}_note.md'))}`\n" for i in range(1, n + 1) if n == 1 or i < n)
-                    + (f"- the cells the second reader refused, and why: `{rel(self.w('gather1_merged.json'))}` (\"dropped\")\n" if n == 1 else "")
+                    + (f"- the cells the second reader refused, and why: `{rel(self.last_dropped(1))}` (\"dropped\")\n" if n == 1 else "")
                     + f"- write the report: `{rel(report)}`\n- the figures file: `{rel(figures)}`\n- the note: `{rel(note)}`\n"
                     f"- the check: `python {BRIEFS.rsplit('/', 1)[0]}/course_check.py {rel(report)} {rel(figures)} {rel(self.w(f'sources{n}.json'))}`")
             if n == 1:
                 raise Waiting([self.task(f"write{n}.md", report, f"Follow `{BRIEFS}/writer.md` whole.\n\n- niche: {self.a.niche}; geography: {self.a.geo}\n{give}")])
             m = n - 1
             raise Waiting([self.task(f"mend{n}.md", report, f"Follow `{BRIEFS}/mend.md` whole.\n\n- the report to mend: `{rel(self.v(m, '.md'))}`, its figures file `{rel(self.v(m, '_figures.json'))}`\n- the verdicts: `{rel(self.v(m, '_a.md'))}` and `{rel(self.v(m, '_b.md'))}`\n"
-                                     f"- the first half's note: `{rel(self.w(f'gather{n}_note.md'))}`; the cells not kept: `{rel(self.w(f'gather{n}_merged.json'))}` (\"dropped\")\n{give}")])
+                                     f"- the first half's note: `{rel(self.w(f'gather{n}_note.md'))}`; the cells not kept: `{rel(self.last_dropped(n))}` (\"dropped\")\n{give}")])
         try:
             fig = load(figures)
         except ValueError as exc:

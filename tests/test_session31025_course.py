@@ -189,7 +189,16 @@ class TheCourse(unittest.TestCase):
                 for t, score in zip(two, ("SHOW, 8 of 10", "SHOW, 7 of 10")):
                     put(t[1], f"{score}\n\nfaults\n")
                 self.assertIn("look2.md", self.step(c)[0][0])
-                put(at("gather2.json"), dict(fill, by="editor", events=[]))
+                again = json.loads(json.dumps(fill["events"][0]))
+                again["gap"] = "On 2 May the agency approved the Baytown plant,"
+                put(at("gather2.json"), dict(fill, by="editor", events=[again]))
+                self.assertIn("mark2.md", self.step(c)[0][0])
+                put(at("gather2_marks.json"), {"by": "second reader", "day": "2026-12-22", "marks": {"e1": {"mark": "right"}, "e1.state": {"mark": "wrong", "why": "it was appealed"}}})
+                self.assertIn("right2.md", self.step(c)[0][0])      # the refused cell goes back once, to be written right
+                self.assertIn("gather2_merged.json", open(at("right2.md"), encoding="utf-8").read())
+                put(at("gather2b.json"), dict(fill, by="editor", events=[again]))
+                self.assertIn("mark2b.md", self.step(c)[0][0])
+                put(at("gather2b_marks.json"), {"by": "second reader", "day": "2026-12-22", "marks": {"e1": {"mark": "right"}, "e1.state": {"mark": "right"}}})
                 self.assertIn("mend2.md", self.step(c)[0][0])
                 put(at("zz_v2.md"), report("It sold 120 MW [S1]."))
                 put(at("zz_v2_figures.json"), FIG)

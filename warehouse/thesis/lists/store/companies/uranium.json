@@ -1864,7 +1864,7 @@
     "publisher": "BWX Technologies (SEC filing)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium 1",
+     "by": "second reader, uranium 2",
      "day": "2026-12-22"
     },
     "ticker": "NYSE: BWXT"
@@ -1878,7 +1878,70 @@
     "why": "listed"
    },
    "gaps": [],
-   "leads": []
+   "leads": [],
+   "role": {
+    "value": "Holds a sole-source contract from the National Nuclear Security Administration, worth up to USD 1.5 billion as separate orders are placed, to license, build and run a pilot centrifuge enrichment plant for defence. Its uranium will not go to commercial nuclear power.",
+    "pages": [
+     "https://www.energy.gov/nnsa/articles/nnsa-selects-bwxt-duece-pilot-plant-award"
+    ],
+    "said": "sole-source contract to BWXT Enrichment Operations, LLC for the licensing, manufacturing development, facility construction, and operations of a Domestic Uranium Enrichment Centrifuge Experiment (DUECE) pilot plant. ... The pilot plant scope will take place through an Indefinite Delivery, Indefinite Quantity (IDIQ) contract vehicle valued at $1.5 billion, utilizing discrete task orders. ... The DUECE technology will not be used to produce enriched uranium for the commercial nuclear power industry.",
+    "publisher": "US National Nuclear Security Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 2",
+     "day": "2026-12-22"
+    },
+    "as_of": "2025-09-16"
+   }
+  },
+  {
+   "name": "TerraPower",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.terrapower.com/terrapower-announces-650-million-fundraise"
+    ],
+    "said": "announced today the close of a $650 million fundraise. ... This fundraise was comprised of both new investors, including NVentures, the venture capital arm of NVIDIA, and current investors, including TerraPower-founder Bill Gates and HD Hyundai",
+    "publisher": "TerraPower",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 2",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Bill Gates (founder), NVentures (NVIDIA's venture arm) and HD Hyundai",
+    "pages": [
+     "https://www.terrapower.com/terrapower-announces-650-million-fundraise"
+    ],
+    "said": "both new investors, including NVentures, the venture capital arm of NVIDIA, and current investors, including TerraPower-founder Bill Gates and HD Hyundai",
+    "publisher": "TerraPower",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 2",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": null,
+   "gaps": [
+    "round: the second reader marked what was found wrong: The page says KHNP's investment is made \"through SK's previously announced $250 million investment into TerraPower\", and World Nuclear News (2026-01-21) says SK Innovation transferred part of its own stake to KHNP: it is a sale of an existing holding, not a new funding round of the company; the latest round seen on the company's own pages is the USD 650 million closed on 2025-06-18."
+   ],
+   "leads": [],
+   "role": {
+    "value": "Reactor developer that needs HALEU for its first Natrium plant, in Wyoming. It has two agreements to buy it from the plant that ASP Isotopes plans in South Africa, one of them for up to 150 metric tons over ten years from 2028, and has promised that plant a conditional loan of USD 22.0 million, none of it drawn by 30 September 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1921865/000119312526463698/aspi-20260930.htm"
+    ],
+    "said": "conditional commitments from TerraPower to the Company through one of its wholly-owned U.S.-based subsidiaries (\"Borrower\") for a multiple advance term loan totaling $22.0 million for the purpose of partially funding the construction of a proposed new uranium enrichment facility in South Africa. ... No drawdowns have been requested as of September 30, 2026. ... The initial core supply agreement is intended to support the supply of the required first fuel cores for the initial loading of TerraPower's Natrium project in Wyoming. The long-term supply agreement is a 10-year supply agreement of up to a total of 150 metric tons of HALEU, commencing in 2028 through end of 2037.",
+    "publisher": "ASP Isotopes (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 2",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-30"
+   }
   }
  ],
  "plants": [
@@ -2136,6 +2199,7 @@
   }
  ],
  "gaps": [
-  "Uranium Digital: round: uraniumdigital.com names its press alone, and the posts of Blockchain Capital (dated 11.5.2026) and Framework Ventures' portfolio give no round, sum or closing day; the SEC's bulk list of filers of 26 November 2026 has no filer of that name"
+  "Uranium Digital: round: uraniumdigital.com names its press alone, and the posts of Blockchain Capital (dated 11.5.2026) and Framework Ventures' portfolio give no round, sum or closing day; the SEC's bulk list of filers of 26 November 2026 has no filer of that name",
+  "TerraPower: round: the second reader marked what was found wrong: The page says KHNP's investment is made \"through SK's previously announced $250 million investment into TerraPower\", and World Nuclear News (2026-01-21) says SK Innovation transferred part of its own stake to KHNP: it is a sale of an existing holding, not a new funding round of the company; the latest round seen on the company's own pages is the USD 650 million closed on 2025-06-18."
  ]
 }

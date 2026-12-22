@@ -1,0 +1,1535 @@
+{
+ "version": 1,
+ "key": "diesel",
+ "niche": "US diesel exports",
+ "geography": "United States",
+ "built": "2026-12-22",
+ "built_from": [
+  "primary pages, each named in its line"
+ ],
+ "events": [
+  {
+   "date": "2026-12-21",
+   "what": "The Department of Energy announced more than USD 26 million under the Defense Production Act to upgrade seven refineries in five states, beside USD 104 million of private money. It expects about 40,000 barrels a day more output.",
+   "kind": "loan, guarantee, award or programme",
+   "rank": 1,
+   "parties": "US Department of Energy; the owners of seven refineries",
+   "sources": [
+    {
+     "url": "https://www.energy.gov/articles/energy-department-use-defense-production-act-funding-expand-capacity-seven-refineries",
+     "title": "Energy Department to use Defense Production Act funding to expand capacity at seven refineries",
+     "page_age": "",
+     "passages": [
+      "December 21, 2026 ... the seven projects combine more than $26 million in DPA funding with $104 million in private-sector cost sharing ... Once operational, the projects are expected to increase U.S. refining output by approximately 40,000 barrels per day."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "December 21, 2026 ... the seven projects combine more than $26 million in DPA funding with $104 million in private-sector cost sharing ... Once operational, the projects are expected to increase U.S. refining output by approximately 40,000 barrels per day.",
+   "checked": {
+    "by": "second reader, diesel 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "The projects are chosen and still to be built.",
+    "pages": [
+     "https://www.energy.gov/articles/energy-department-use-defense-production-act-funding-expand-capacity-seven-refineries"
+    ],
+    "said": "The selected projects will upgrade existing refinery infrastructure, address production bottlenecks, improve operational efficiency, and return idled processing equipment to service",
+    "publisher": "US Department of Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "what": "The US Energy Information Administration reported that the United States, the largest seaborne exporter of diesel, shipped 1.4 million barrels a day from March to November 2026, 22% more than in the same months of 2025.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
+     "title": "Today in Energy, 17 December 2026",
+     "page_age": "",
+     "passages": [
+      "The United States, the world's largest seaborne exporter of diesel, exported 1.4 million b/d between March and November 2026, 22% (260,000 b/d) more than over the same period in 2025."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The United States, the world's largest seaborne exporter of diesel, exported 1.4 million b/d between March and November 2026, 22% (260,000 b/d) more than over the same period in 2025.",
+   "checked": {
+    "by": "second reader, diesel 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-17",
+    "what": "A published count. The agency expects US net exports of diesel and the refining margin on it to fall in 2027.",
+    "pages": [
+     "https://www.eia.gov/todayinenergy/detail.php?id=68624"
+    ],
+    "said": "we expect U.S. net exports of diesel and U.S. diesel refining margins to decrease in 2027",
+    "publisher": "US Energy Information Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "what": "The European Union, in its 22nd set of sanctions on Russia, banned the import of fuels that other countries refine from Russian fuel oil or vacuum gas oil.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "European Union member states; European Commission",
+   "sources": [
+    {
+     "url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en",
+     "title": "EU adopts 22nd package of sanctions against Russia",
+     "page_age": "",
+     "passages": [
+      "17 December 2026 ... The European Commission welcomes the adoption by EU Member States of the 22nd package of sanctions against Russia. ... The import or purchase of refined petroleum obtained in a third country from Russian fuel oil or vacuum gas oil is also prohibited"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "17 December 2026 ... The European Commission welcomes the adoption by EU Member States of the 22nd package of sanctions against Russia. ... The import or purchase of refined petroleum obtained in a third country from Russian fuel oil or vacuum gas oil is also prohibited",
+   "checked": {
+    "by": "second reader, diesel 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-17",
+    "what": "Adopted. The Commission now lists it beside the ban on fuels made from Russian crude.",
+    "pages": [
+     "https://commission.europa.eu/topics/eu-solidarity-ukraine/eu-sanctions-against-russia-following-invasion-ukraine/sanctions-energy_en"
+    ],
+    "said": "an import ban on refined oil products derived from Russian crude a ban on the import or purchase of refined petroleum obtained in a third country from Russian fuel oil or vacuum gas oil",
+    "publisher": "European Commission",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "what": "The United States shipped 1,751 thousand barrels a day of diesel and other distillates abroad in the week ending 11 December 2026, up from 1,299 thousand two weeks before.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WDIEXUS2&f=W",
+     "title": "Weekly U.S. Exports of Total Distillate (Thousand Barrels per Day)",
+     "page_age": "",
+     "passages": [
+      "Weekly U.S. Exports of Total Distillate (Thousand Barrels per Day) ... 2026-Nov 11/06 1,198 11/13 1,354 11/20 1,302 11/27 1,299 2026-Dec 12/04 1,591 12/11 1,751 ... Release Date: 12/16/2026"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Weekly U.S. Exports of Total Distillate (Thousand Barrels per Day) ... 2026-Nov 11/06 1,198 11/13 1,354 11/20 1,302 11/27 1,299 2026-Dec 12/04 1,591 12/11 1,751 ... Release Date: 12/16/2026",
+   "checked": {
+    "by": "second reader, diesel 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-16",
+    "what": "The agency's latest weekly count, released on 16 December 2026; the next is due on 23 December.",
+    "pages": [
+     "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WDIEXUS2&f=W"
+    ],
+    "said": "2026-Dec 12/04 1,591 12/11 1,751 ... Release Date: 12/16/2026 Next Release Date: 12/23/2026",
+    "publisher": "US Energy Information Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "what": "The cost of shipping fuel from the US Gulf Coast to northern Europe jumped by USD 4.42 to USD 16.16 a barrel, by Kpler's count, as ship loadings on the Gulf Coast hit a record.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Kpler",
+   "sources": [
+    {
+     "url": "https://www.kpler.com/blog/vlcc-rates-search-for-a-floor-as-mrs-surge",
+     "title": "VLCC rates search for a floor as MRs surge",
+     "page_age": "",
+     "passages": [
+      "USG-UKC (TC14): Neutral | Rates jumped $4.42/bbl to $16.16/bbl on record PADD 3 MR loadings and rising long-haul naphtha flows to Asia"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "USG-UKC (TC14): Neutral | Rates jumped $4.42/bbl to $16.16/bbl on record PADD 3 MR loadings and rising long-haul naphtha flows to Asia",
+   "checked": {
+    "by": "second reader, diesel 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-11",
+    "what": "A published price. Kpler expected it to level off before the holidays.",
+    "pages": [
+     "https://www.kpler.com/blog/vlcc-rates-search-for-a-floor-as-mrs-surge"
+    ],
+    "said": "though fading pre-holiday demand should see rates plateau over the forecast",
+    "publisher": "Kpler",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-18",
+   "what": "The board of TORM turned down Hafnia's offers to merge the two fuel tanker owners in exchange for shares, and Hafnia said it would hand its 19.8% stake in TORM to its own shareholders.",
+   "kind": "acquisition or merger",
+   "rank": 2,
+   "parties": "TORM, Hafnia",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1655891/000091957426008184/p15157214_exh99-1.htm",
+     "title": "Response to Hafnia's Intention to Exit its Shareholding in TORM",
+     "page_age": "",
+     "passages": [
+      "regarding the proposed distribution of its approximately 19.8% shareholding in TORM to their shareholders. ... made a number of conditional, all-share proposals to effect a combination between Hafnia and TORM ... informed Hafnia that it had unanimously rejected its proposal"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "regarding the proposed distribution of its approximately 19.8% shareholding in TORM to their shareholders. ... made a number of conditional, all-share proposals to effect a combination between Hafnia and TORM ... informed Hafnia that it had unanimously rejected its proposal",
+   "checked": {
+    "by": "second reader, diesel 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-17",
+    "what": "Hafnia's shares began to trade without the right to the 20,356,061 TORM shares it is handing out.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1815779/000114036126048395/ef20087911_ex99-1.htm"
+    ],
+    "said": "ex-dividend of the distribution of 20,356,061 Class A shares in TORM plc (\"TORM\") on the Oslo Stock Exchange from today, 17 December 2026",
+    "publisher": "Hafnia",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-09",
+   "what": "The US Trade Representative put off for two more months, until 10 January 2027, the fees on ships in its case against China's shipping and shipbuilding. The delay took effect on 9 November 2026.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "Office of the US Trade Representative",
+   "sources": [
+    {
+     "url": "https://ustr.gov/sites/default/files/files/Issue_Areas/Enforcement/Section%20301/USTR%20Section%20301%20Ships%20FRN%20Further%20Suspension.pdf",
+     "title": "Notice of Modification of Section 301 Action: China's Targeting of the Maritime, Logistics, and Shipbuilding Sectors for Dominance",
+     "page_age": "",
+     "passages": [
+      "Notice of Modification of Section 301 ... Action: China's Targeting of the ... suspended for two months, until ... January 10, 2027. ... Therefore, effective on November 9, ... further suspending the responsive ... required to pay the fees on maritime ... transport services under Annexes I, II"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "Notice of Modification of Section 301 ... Action: China's Targeting of the ... suspended for two months, until ... January 10, 2027. ... Therefore, effective on November 9, ... further suspending the responsive ... required to pay the fees on maritime ... transport services under Annexes I, II",
+   "checked": {
+    "by": "second reader, diesel 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-10",
+    "what": "The fees stay off through 9 January 2027.",
+    "pages": [
+     "https://ustr.gov/sites/default/files/files/Issue_Areas/Enforcement/Section%20301/USTR%20Section%20301%20Ships%20FRN%20Further%20Suspension.pdf"
+    ],
+    "said": "72608 Federal Register/Vol. 91, No. 216/Tuesday, November 10, 2026 ... taken in this investigation are further ... suspended through 11:59 p.m. Eastern ... Time on January 9, 2027.",
+    "publisher": "Office of the US Trade Representative",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-04",
+   "what": "The Department of Energy lent 300,000 barrels of ultra-low sulfur fuel oil from the Northeast Home Heating Oil Reserve, to be returned with a premium before the winter of 2027 to 2028.",
+   "kind": "loan, guarantee, award or programme",
+   "rank": 2,
+   "parties": "US Department of Energy",
+   "sources": [
+    {
+     "url": "https://www.energy.gov/hgeo/opr/articles/energy-department-awards-contracts-northeast-home-heating-oil-reserve",
+     "title": "Energy Department awards contracts from the Northeast Home Heating Oil Reserve",
+     "page_age": "",
+     "passages": [
+      "November 4, 2026 ... announced contract awards for the exchange of 300,000 barrels of ultra-low sulfur distillate (fuel oil) from the Northeast Home Heating Oil Reserve (NEHHOR) ... exchange recipients will return the same volume of fuel oil plus a premium, ensuring that NEHHOR is refilled ahead of the 2027-2028 heating season"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "November 4, 2026 ... announced contract awards for the exchange of 300,000 barrels of ultra-low sulfur distillate (fuel oil) from the Northeast Home Heating Oil Reserve (NEHHOR) ... exchange recipients will return the same volume of fuel oil plus a premium, ensuring that NEHHOR is refilled ahead of the 2027-2028 heating season",
+   "checked": {
+    "by": "second reader, diesel 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-04",
+    "what": "The fuel left the tanks by 3 November 2026. It is still to be returned.",
+    "pages": [
+     "https://www.energy.gov/hgeo/opr/nehhor-releases"
+    ],
+    "said": "Fuel transfers were completed by November 3, 2026. Under the awarded contracts, exchange recipients will return equivalent volumes of fuel oil, plus a premium",
+    "publisher": "US Department of Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-03",
+   "what": "Marathon Petroleum reported that its exports of refined products rose to 531 thousand barrels a day in the third quarter of 2026, from 397 thousand a year before. It earned a margin of USD 45.70 on each barrel, against USD 17.60, and paid USD 5.60 to refine it and USD 5.98 to distribute it.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Marathon Petroleum",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000071/mpc-20260930.htm",
+     "title": "Marathon Petroleum, report for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "Refining & Marketing margin per barrel(a)(b) $ 45.70 $ 17.60 $ 33.81 $ 16.26 Less: Refining operating costs per barrel(c) 5.60 5.59 5.84 5.55 Distribution costs per barrel(d) 5.98 5.69 6.01 5.66 ... Refined product export sales volumes (mbpd)(b) 531 397 444 394"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Refining & Marketing margin per barrel(a)(b) $ 45.70 $ 17.60 $ 33.81 $ 16.26 Less: Refining operating costs per barrel(c) 5.60 5.59 5.84 5.55 Distribution costs per barrel(d) 5.98 5.69 6.01 5.66 ... Refined product export sales volumes (mbpd)(b) 531 397 444 394",
+   "checked": {
+    "by": "second reader, diesel 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-03",
+    "what": "A quarter's result.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000069/mpcq32026earningsrelease.htm"
+    ],
+    "said": "R&M margin was $45.70 per barrel for the third quarter of 2026, versus $17.60 per barrel for the third quarter of 2025.",
+    "publisher": "Marathon Petroleum",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10-30",
+   "what": "US stocks of distillate fuel, mostly diesel, fell to 99,259 thousand barrels in the week ending 30 October 2026, the lowest since May 2003.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WDISTUS1&f=W",
+     "title": "Weekly U.S. Ending Stocks of Distillate Fuel Oil (Thousand Barrels)",
+     "page_age": "",
+     "passages": [
+      "Weekly U.S. Ending Stocks of Distillate Fuel Oil (Thousand Barrels) ... 2003-May 05/02 97,303 ... 2026-Oct 10/02 105,138 10/09 102,611 10/16 104,286 10/23 102,824 10/30 99,259"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Weekly U.S. Ending Stocks of Distillate Fuel Oil (Thousand Barrels) ... 2003-May 05/02 97,303 ... 2026-Oct 10/02 105,138 10/09 102,611 10/16 104,286 10/23 102,824 10/30 99,259",
+   "checked": {
+    "by": "second reader, diesel 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-11",
+    "what": "They were back to 113,340 thousand barrels on 11 December 2026, against 118,500 thousand a year before.",
+    "pages": [
+     "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WDISTUS1&f=W"
+    ],
+    "said": "2025-Dec 12/05 116,788 12/12 118,500 ... 2026-Dec 12/04 112,703 12/11 113,340",
+    "publisher": "US Energy Information Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10-30",
+   "what": "Valero agreed to buy the shut Houston refinery of LyondellBasell for USD 320.5 million and plans to restart 165,000 barrels a day of it by the end of 2027.",
+   "kind": "acquisition or merger",
+   "rank": 1,
+   "parties": "Valero Energy (buyer), LyondellBasell (seller)",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026068387/a10302026exh9901pressrelea.htm",
+     "title": "Valero to Acquire Former Houston Refinery from LyondellBasell",
+     "page_age": "",
+     "passages": [
+      "from a subsidiary of LyondellBasell Industries N.V. (\"Lyondell\") for a purchase price of $320.5 million, subject to closing adjustments. ... Valero currently expects to initially restart 165,000 BPD of light sweet crude processing capacity by year-end 2027."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "from a subsidiary of LyondellBasell Industries N.V. (\"Lyondell\") for a purchase price of $320.5 million, subject to closing adjustments. ... Valero currently expects to initially restart 165,000 BPD of light sweet crude processing capacity by year-end 2027.",
+   "checked": {
+    "by": "second reader, diesel 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-04",
+    "what": "The sale closed at USD 320.5 million, and Valero now owns the site.",
+    "pages": [
+     "https://www.lyondellbasell.com/en/who-we-are/updates-events/corporate--financial-news/lyondellbasell-completes-sale-of-former-houston-refinery-site/"
+    ],
+    "said": "Dec. 04, 2026 (GLOBE NEWSWIRE) -- LyondellBasell (NYSE: LYB) today announced it has completed the sale of the former Houston Refinery site and related assets to Valero Refining-Texas, L.P. ... for a total purchase price of $320.5 million. With closing complete, Valero has assumed ownership of the site",
+    "publisher": "LyondellBasell",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10-28",
+   "what": "Scorpio Tankers reported net income of USD 224.3 million for the third quarter of 2026, against USD 84.5 million a year before. The quarter includes a gain of USD 152.6 million on ships it sold. Its medium-size tankers earned USD 31,183 a day on the spot market.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Scorpio Tankers",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1483934/000162828026067899/q32026earnings-exhibit991.htm",
+     "title": "Scorpio Tankers, third quarter 2026 results",
+     "page_age": "",
+     "passages": [
+      "the Company had net income of $224.3 million ... a $152.6 million gain on sales of vessels ... MR $ 31,183 $ 27,551 $ 12,986 ... compared to net income of $84.5 million for the three months ended September 30, 2025"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "the Company had net income of $224.3 million ... a $152.6 million gain on sales of vessels ... MR $ 31,183 $ 27,551 $ 12,986 ... compared to net income of $84.5 million for the three months ended September 30, 2025",
+   "checked": {
+    "by": "second reader, diesel 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "Ships of that size were earning about USD 58,000 a day so far in the fourth quarter, with 80% of the days fixed.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1483934/000162828026076750/stngexhibit991-12022026.htm"
+    ],
+    "said": "December 2, 2026 ... MR $ 58,000 2,925 80 %",
+    "publisher": "Scorpio Tankers",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10-22",
+   "what": "Valero reported net income of USD 6.8 billion in the third quarter of 2026. On the US Gulf Coast its market guide for diesel was USD 72.27 a barrel over Brent crude, against USD 21.05 a year before. With Brent at USD 91.61, that puts a barrel of diesel near USD 163.88 (computed), after the cost of renewable fuel credits.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Valero Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026066795/a9302026exh9901earningsrel.htm",
+     "title": "Valero Energy, third quarter 2026 results",
+     "page_age": "",
+     "passages": [
+      "Reported net income attributable to Valero stockholders of $6.8 billion ... Brent crude oil $ 91.61 $ 68.14 ... Product margins (RVO adjusted unless otherwise noted) (dollars per barrel) ... Ultra-low-sulfur (ULS) diesel less Brent 72.27 21.05 47.80 17.51"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Reported net income attributable to Valero stockholders of $6.8 billion ... Brent crude oil $ 91.61 $ 68.14 ... Product margins (RVO adjusted unless otherwise noted) (dollars per barrel) ... Ultra-low-sulfur (ULS) diesel less Brent 72.27 21.05 47.80 17.51",
+   "checked": {
+    "by": "second reader, diesel 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10-28",
+    "what": "A quarter's result. Its later report put the gain from diesel margins at about USD 5.5 billion.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1035002/000162828026067679/vlo-20260930.htm"
+    ],
+    "said": "An increase in distillate margins had a favorable impact of approximately $5.5 billion.",
+    "publisher": "Valero Energy (10-Q)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10-21",
+   "what": "Kpler reported that the cost of the ship, not the price of the fuel, had stopped US Gulf Coast diesel from selling at a profit in Europe: a cargo due in Rotterdam in November stood to lose about USD 1 a barrel. European diesel futures stood close to USD 200 a barrel, against just under USD 110 for Brent crude.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Kpler",
+   "sources": [
+    {
+     "url": "https://www.kpler.com/blog/diesel-arbitrage-why-freight-has-shut-the-europe-import-window",
+     "title": "Diesel arbitrage: why freight has shut the Europe import window",
+     "page_age": "",
+     "passages": [
+      "Freight, not relative diesel prices, has closed the US arbitrage into Europe. Rates for prompt US Gulf Coast cargoes have climbed from around 250 to over 400 worldscale ... US Gulf Coast, around $1/bbl closed ... Brent for December trades just under $110/bbl, while November ICE gasoil is around $1,477/t, close to $200/bbl."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Freight, not relative diesel prices, has closed the US arbitrage into Europe. Rates for prompt US Gulf Coast cargoes have climbed from around 250 to over 400 worldscale ... US Gulf Coast, around $1/bbl closed ... Brent for December trades just under $110/bbl, while November ICE gasoil is around $1,477/t, close to $200/bbl.",
+   "checked": {
+    "by": "second reader, diesel 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-10-26",
+    "what": "US diesel exports to Europe averaged about 160 thousand barrels a day so far in October, against 298 thousand in September, while those to Latin America rose to about 970 thousand.",
+    "pages": [
+     "https://www.kpler.com/blog/economics-improve-but-arbs-remain-closed-into-europe"
+    ],
+    "said": "Oct 26, 2026 ... US exports to Europe have averaged around 160kbd so far in October, almost half September's 298kbd, while flows to Latin America have edged up to around 970kbd from 925kbd.",
+    "publisher": "Kpler",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10-02",
+   "what": "The leaders of the G7 agreed to release 100 million barrels of oil from emergency stocks over four months, with a large release of diesel in the first 20 days, and to keep energy exports between their countries free of limits.",
+   "kind": "other",
+   "rank": 1,
+   "parties": "G7 leaders; International Energy Agency",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/government/news/g7-leaders-statement-on-global-energy-security-and-market-stability",
+     "title": "G7 Leaders' Statement on global energy security and market stability",
+     "page_age": "",
+     "passages": [
+      "a coordinated release through the IEA of 100 million barrels (MB) to begin immediately over 4 months, including a frontloaded substantial diesel release within the first 20 days by G7 members and partners. ... We reaffirm our commitment to refrain from export restrictions on energy and energy products between G7 countries"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "a coordinated release through the IEA of 100 million barrels (MB) to begin immediately over 4 months, including a frontloaded substantial diesel release within the first 20 days by G7 members and partners. ... We reaffirm our commitment to refrain from export restrictions on energy and energy products between G7 countries",
+   "checked": {
+    "by": "second reader, diesel 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-10-15",
+    "what": "The International Energy Agency said its members would deliver the rest of the oil they had promised, some of it diesel.",
+    "pages": [
+     "https://www.eia.gov/todayinenergy/detail.php?id=68624"
+    ],
+    "said": "On October 15, the International Energy Agency announced its members would deliver remaining committed oil volumes to market, some of which will be diesel.",
+    "publisher": "US Energy Information Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10-02",
+   "what": "The trading house Gunvor announced that it is changing its name to Centalion and intends to move its head office from Cyprus to Singapore. The employees who own it had voted on the new name in July 2026.",
+   "kind": "other",
+   "rank": 3,
+   "parties": "Centalion (formerly Gunvor)",
+   "sources": [
+    {
+     "url": "https://centalion.com/news/gunvor-becomes-centalion/",
+     "title": "Gunvor becomes Centalion",
+     "page_age": "",
+     "passages": [
+      "GENEVA (2 October 2026) - The employee partnership that owns Gunvor Group Ltd (the \"Company\") has voted to change the name of the Company to Centalion Group Ltd ... The Company concurrently announces its intention to redomicile its corporate headquarters from Cyprus to Singapore. ... The decision to rename and rebrand followed a full partnership referendum held in July 2026"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "GENEVA (2 October 2026) - The employee partnership that owns Gunvor Group Ltd (the \"Company\") has voted to change the name of the Company to Centalion Group Ltd ... The Company concurrently announces its intention to redomicile its corporate headquarters from Cyprus to Singapore. ... The decision to rename and rebrand followed a full partnership referendum held in July 2026",
+   "checked": {
+    "by": "second reader, diesel 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-22",
+    "what": "The company now uses the new name. It still says it intends to move.",
+    "pages": [
+     "https://centalion.com/"
+    ],
+    "said": "We also intend to relocate our parent holding company from Cyprus to Singapore. ... Centalion is a privately-held partnership",
+    "publisher": "Centalion",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-22",
+   "what": "The American Petroleum Institute, the oil companies' trade body, came out against limits on US diesel exports after news that the administration was considering them. It said Gulf Coast refineries make more diesel than their region uses and could be forced to cut output.",
+   "kind": "other",
+   "rank": 1,
+   "parties": "American Petroleum Institute; US administration",
+   "sources": [
+    {
+     "url": "https://www.api.org/news-policy-and-issues/news/2026/09/22/api-statement-on-potential-us-diesel-export-ban",
+     "title": "API statement on potential US diesel export ban",
+     "page_age": "",
+     "passages": [
+      "on news that the administration is considering restrictions on U.S. diesel exports. ... Gulf Coast refineries produce more diesel than the region consumes ... Limiting access to global markets could force refiners to cut runs"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "on news that the administration is considering restrictions on U.S. diesel exports. ... Gulf Coast refineries produce more diesel than the region consumes ... Limiting access to global markets could force refiners to cut runs",
+   "checked": {
+    "by": "second reader, diesel 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-10-02",
+    "what": "The leaders of the G7 countries said again that they would not restrict energy exports between G7 countries.",
+    "pages": [
+     "https://www.gov.uk/government/news/g7-leaders-statement-on-global-energy-security-and-market-stability"
+    ],
+    "said": "We reaffirm our commitment to refrain from export restrictions on energy and energy products between G7 countries",
+    "publisher": "G7 leaders, on GOV.UK",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-21",
+   "what": "The average US retail price of diesel reached USD 6.529 a gallon on 21 September 2026, the highest in a weekly series that began in 1994.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMD_EPD2D_PTE_NUS_DPG&f=W",
+     "title": "Weekly U.S. No 2 Diesel Retail Prices (Dollars per Gallon)",
+     "page_age": "",
+     "passages": [
+      "Weekly U.S. No 2 Diesel Retail Prices (Dollars per Gallon) ... 1994-Mar ... 2026-Sep 09/07 5.967 09/14 6.285 09/21 6.529 09/28 6.382"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Weekly U.S. No 2 Diesel Retail Prices (Dollars per Gallon) ... 1994-Mar ... 2026-Sep 09/07 5.967 09/14 6.285 09/21 6.529 09/28 6.382",
+   "checked": {
+    "by": "second reader, diesel 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-21",
+    "what": "It has come down to USD 4.786 a gallon.",
+    "pages": [
+     "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMD_EPD2D_PTE_NUS_DPG&f=W"
+    ],
+    "said": "2026-Dec 12/07 5.286 12/14 5.015 12/21 4.786",
+    "publisher": "US Energy Information Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-16",
+   "what": "Two members of the House, Mr. Burchett and Mr. Fuller, introduced a bill that would ban all exports of diesel once the average US retail price had stayed above USD 5 a gallon for fourteen days, until it had been below USD 4.50 for thirty.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "Mr. Burchett and Mr. Fuller, US House of Representatives",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10422ih/html/BILLS-119hr10422ih.htm",
+     "title": "H.R. 10422, Diesel Price Reduction Act of 2026",
+     "page_age": "",
+     "passages": [
+      "September 16, 2026 Mr. Burchett (for himself and Mr. Fuller) introduced the following bill ... the Secretary of Commerce shall prohibit the export of diesel fuel to any country ... begins on the date that is the fourteenth consecutive day on which the average retail price of diesel fuel in the United States is greater than $5 per gallon; and (2) ends on the first day after the date described in paragraph (1) that is the thirtieth consecutive day on which such price is less than $4.50 per gallon."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "September 16, 2026 Mr. Burchett (for himself and Mr. Fuller) introduced the following bill ... the Secretary of Commerce shall prohibit the export of diesel fuel to any country ... begins on the date that is the fourteenth consecutive day on which the average retail price of diesel fuel in the United States is greater than $5 per gallon; and (2) ends on the first day after the date described in paragraph (1) that is the thirtieth consecutive day on which such price is less than $4.50 per gallon.",
+   "checked": {
+    "by": "second reader, diesel 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-09-16",
+    "what": "The bill was sent to the Committee on Foreign Affairs. No page read shows a later step.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/BILLS-119hr10422ih/html/BILLS-119hr10422ih.htm"
+    ],
+    "said": "which was referred to the Committee on Foreign Affairs",
+    "publisher": "US Congress",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09",
+   "what": "Mexico, Brazil and the Netherlands bought almost the same amount of US distillate fuel in September 2026: 191, 188 and 187 thousand barrels a day. Since April, Brazil had gone up from 53 thousand and the Netherlands down from 267 thousand.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Energy Information Administration; buyers in Mexico, Brazil and the Netherlands",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/dnav/pet/pet_move_expc_a_EPD0_EEX_mbblpd_m.htm",
+     "title": "Exports of distillate fuel oil by destination",
+     "page_age": "",
+     "passages": [
+      "Apr-26 May-26 Jun-26 Jul-26 Aug-26 Sep-26 ... Brazil 53 108 146 217 166 188 ... Mexico 192 268 288 199 170 191 ... Netherlands 267 253 143 255 214 187"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Apr-26 May-26 Jun-26 Jul-26 Aug-26 Sep-26 ... Brazil 53 108 146 217 166 188 ... Mexico 192 268 288 199 170 191 ... Netherlands 267 253 143 255 214 187",
+   "checked": {
+    "by": "second reader, diesel 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-30",
+    "what": "September is the latest month the agency has counted by buyer.",
+    "pages": [
+     "https://www.eia.gov/dnav/pet/pet_move_expc_a_EPD0_EEX_mbblpd_m.htm"
+    ],
+    "said": "Apr-26 May-26 Jun-26 Jul-26 Aug-26 Sep-26 ... Release Date: 11/30/2026",
+    "publisher": "US Energy Information Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09",
+   "what": "Diesel sold for an average of USD 4.886 a gallon at the US Gulf Coast in September 2026, the highest month in the series, against USD 2.275 a year before. This is the price before freight.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EER_EPD2DXL0_PF4_RGC_DPG&f=M",
+     "title": "U.S. Gulf Coast Ultra-Low Sulfur No 2 Diesel Spot Price (Dollars per Gallon)",
+     "page_age": "",
+     "passages": [
+      "U.S. Gulf Coast Ultra-Low Sulfur No 2 Diesel Spot Price (Dollars per Gallon) ... 2025 2.401 2.359 2.177 2.069 2.015 2.209 2.359 2.200 2.275 2.209 2.366 2.072 2026 2.111 2.302 3.832 3.915 3.862 3.357 3.873 4.208 4.886 4.780 4.023"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "U.S. Gulf Coast Ultra-Low Sulfur No 2 Diesel Spot Price (Dollars per Gallon) ... 2025 2.401 2.359 2.177 2.069 2.015 2.209 2.359 2.200 2.275 2.209 2.366 2.072 2026 2.111 2.302 3.832 3.915 3.862 3.357 3.873 4.208 4.886 4.780 4.023",
+   "checked": {
+    "by": "second reader, diesel 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11",
+    "what": "It averaged USD 4.023 in November 2026, against USD 2.366 in November 2025.",
+    "pages": [
+     "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EER_EPD2DXL0_PF4_RGC_DPG&f=M"
+    ],
+    "said": "2025 2.401 2.359 2.177 2.069 2.015 2.209 2.359 2.200 2.275 2.209 2.366 2.072 2026 2.111 2.302 3.832 3.915 3.862 3.357 3.873 4.208 4.886 4.780 4.023",
+    "publisher": "US Energy Information Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09",
+   "what": "The refiner's share of the pump price of diesel was 44.0% in September 2026, or USD 2.77 of the USD 6.291 a gallon (computed), more than the 36.0% that went to crude oil.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/petroleum/gasdiesel/dieselpump_hist.php",
+     "title": "What we pay for in a gallon of diesel fuel",
+     "page_age": "",
+     "passages": [
+      "Mon-yr Retail Price (Dollars per gallon) Refining (percentage) Distribution & Marketing (percentage) Taxes (percentage) Crude Oil (percentage) Sep-26 6.291 44.0 10.4 9.6 36.0"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Mon-yr Retail Price (Dollars per gallon) Refining (percentage) Distribution & Marketing (percentage) Taxes (percentage) Crude Oil (percentage) Sep-26 6.291 44.0 10.4 9.6 36.0",
+   "checked": {
+    "by": "second reader, diesel 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09",
+    "what": "A published count for the month, the latest on the page.",
+    "pages": [
+     "https://www.eia.gov/petroleum/gasdiesel/dieselpump_hist.php"
+    ],
+    "said": "WHAT WE PAY FOR IN A GALLON OF DIESEL FUEL Mon-yr Retail Price (Dollars per gallon) Refining (percentage) Distribution & Marketing (percentage) Taxes (percentage) Crude Oil (percentage) Sep-26 6.291",
+    "publisher": "US Energy Information Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-08-11",
+   "what": "Phillips 66, Kinder Morgan and HF Sinclair decided to build Western Gateway, a 1,300-mile pipeline system for refined fuels that would carry 230,000 barrels a day from the Midwest and the Gulf Coast to Arizona and California. The project is worth about USD 5.0 billion.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "Phillips 66 (49.9%), Kinder Morgan (35.1%), HF Sinclair (15%)",
+   "sources": [
+    {
+     "url": "https://investor.phillips66.com/financial-information/news-releases/news-release-details/2026/Phillips-66-Kinder-Morgan-and-HF-Sinclair-Announce-Final-Investment-Decision-for-Western-Gateway-Pipeline/default.aspx",
+     "title": "Final investment decision for Western Gateway Pipeline",
+     "page_age": "",
+     "passages": [
+      "Phillips 66 (NYSE: PSX), Kinder Morgan, Inc. (NYSE: KMI) and HF Sinclair Corporation ... finalized a joint venture agreement and made a final investment decision ... Western Gateway is a proposed 1,300-mile refined products pipeline system that would create a new fuel supply path from St. Louis, Missouri, and expanded Gulf Coast origin points to Arizona and California. With a design capacity of 230,000 barrels per day ... The project's enterprise value is approximately $5.0 billion."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Phillips 66 (NYSE: PSX), Kinder Morgan, Inc. (NYSE: KMI) and HF Sinclair Corporation ... finalized a joint venture agreement and made a final investment decision ... Western Gateway is a proposed 1,300-mile refined products pipeline system that would create a new fuel supply path from St. Louis, Missouri, and expanded Gulf Coast origin points to Arizona and California. With a design capacity of 230,000 barrels per day ... The project's enterprise value is approximately $5.0 billion.",
+   "checked": {
+    "by": "second reader, diesel 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-16",
+    "what": "The Bureau of Land Management began the environmental review the pipeline needs to cross public land in Arizona and New Mexico, and took comments until 17 December.",
+    "pages": [
+     "https://www.blm.gov/press-release/blm-initiates-environmental-review-proposed-western-gateway-fuel-pipeline"
+    ],
+    "said": "Nov 16, 2026 ... initiating the development of an environmental impact statement to evaluate the proposed Western Gateway Pipeline. The new-build, 887-mile fuel pipeline and ancillary facilities would run from Texas to Arizona, crossing public lands in Arizona and New Mexico. ... Comments will be accepted until Dec. 17, 2026.",
+    "publisher": "US Bureau of Land Management",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-08-07",
+   "what": "US exports of diesel and other distillates reached 1,935 thousand barrels a day in the week ending 7 August 2026, the most in any week since the count began in June 2010.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WDIEXUS2&f=W",
+     "title": "Weekly U.S. Exports of Total Distillate (Thousand Barrels per Day)",
+     "page_age": "",
+     "passages": [
+      "Weekly U.S. Exports of Total Distillate (Thousand Barrels per Day) ... 2010-Jun 06/04 450 ... 2026-Aug 08/07 1,935 08/14 1,601"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Weekly U.S. Exports of Total Distillate (Thousand Barrels per Day) ... 2010-Jun 06/04 450 ... 2026-Aug 08/07 1,935 08/14 1,601",
+   "checked": {
+    "by": "second reader, diesel 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-11",
+    "what": "No week since has matched it: the count fell to 1,198 thousand barrels a day in early November and was back at 1,751 thousand in the week ending 11 December.",
+    "pages": [
+     "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WDIEXUS2&f=W"
+    ],
+    "said": "2026-Aug 08/07 1,935 08/14 1,601 08/21 1,790 08/28 1,735 2026-Sep 09/04 1,556 09/11 1,614 09/18 1,331 09/25 1,529 2026-Oct 10/02 1,764 10/09 1,373 10/16 1,379 10/23 1,320 10/30 1,341 2026-Nov 11/06 1,198 11/13 1,354 11/20 1,302 11/27 1,299 2026-Dec 12/04 1,591 12/11 1,751",
+    "publisher": "US Energy Information Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-07",
+   "what": "US exports of distillate fuel, mostly diesel, averaged 1,745 thousand barrels a day in July 2026, the most in any month since July 2017, when they were 1,750 thousand.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MDIEXUS2&f=M",
+     "title": "U.S. Exports of Distillate Fuel Oil (Thousand Barrels per Day)",
+     "page_age": "",
+     "passages": [
+      "U.S. Exports of Distillate Fuel Oil (Thousand Barrels per Day) ... 2017 1,156 1,237 1,192 1,355 1,510 1,604 1,750 1,380 1,196 1,413 1,358 1,408 ... 2026 1,232 1,141 1,341 1,597 1,655 1,432 1,745 1,733 1,529"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "U.S. Exports of Distillate Fuel Oil (Thousand Barrels per Day) ... 2017 1,156 1,237 1,192 1,355 1,510 1,604 1,750 1,380 1,196 1,413 1,358 1,408 ... 2026 1,232 1,141 1,341 1,597 1,655 1,432 1,745 1,733 1,529",
+   "checked": {
+    "by": "second reader, diesel 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-09",
+    "what": "They stayed near that in August, at 1,733 thousand barrels a day, and fell to 1,529 thousand in September, the latest month counted.",
+    "pages": [
+     "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MDIEXUS2&f=M"
+    ],
+    "said": "2026 1,232 1,141 1,341 1,597 1,655 1,432 1,745 1,733 1,529",
+    "publisher": "US Energy Information Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-07",
+   "what": "Russia began to curb its exports of refined fuels to limit shortages at home. Its seaborne diesel exports, 900,000 barrels a day in 2025, fell below 170,000 in September.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "Government of Russia; US Energy Information Administration (the count)",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
+     "title": "Today in Energy, 17 December 2026",
+     "page_age": "",
+     "passages": [
+      "Russia was the world's second-largest source of seaborne diesel exports in 2025, averaging 900,000 b/d ... In July 2026, Russia began curbing exports of refined petroleum products to limit domestic shortfalls, and seaborne diesel exports fell below 170,000 b/d in September."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "Russia was the world's second-largest source of seaborne diesel exports in 2025, averaging 900,000 b/d ... In July 2026, Russia began curbing exports of refined petroleum products to limit domestic shortfalls, and seaborne diesel exports fell below 170,000 b/d in September.",
+   "checked": {
+    "by": "second reader, diesel 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11",
+    "what": "After some exemptions in October, Russian seaborne diesel exports rose to 410,000 barrels a day in November.",
+    "pages": [
+     "https://www.eia.gov/todayinenergy/detail.php?id=68624"
+    ],
+    "said": "Russian seaborne exports increased to 410,000 b/d in November after some exemptions to its export bans were passed in October.",
+    "publisher": "US Energy Information Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-05",
+   "what": "PBF Energy's refinery at Martinez, California returned to full operations after a fire.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "PBF Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000039/a991pressreleaseq3-26.htm",
+     "title": "PBF Energy, third quarter 2026 results",
+     "page_age": "",
+     "passages": [
+      "The Martinez refinery returned to full operations in May 2026. As previously disclosed, the company expects the fire-related cost of restoring the refinery to full operational status will largely be covered by insurance"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The Martinez refinery returned to full operations in May 2026. As previously disclosed, the company expects the fire-related cost of restoring the refinery to full operational status will largely be covered by insurance",
+   "checked": {
+    "by": "second reader, diesel 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10-29",
+    "what": "Planned maintenance there began in September and was finished in October.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000039/a991pressreleaseq3-26.htm"
+    ],
+    "said": "The scheduled turnarounds at both Martinez and Paulsboro commenced in September and were completed in October.",
+    "publisher": "PBF Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-04",
+   "what": "Valero finished shutting its refinery at Benicia, California, which had stopped making fuel earlier in the year.",
+   "kind": "failure, fire or closure",
+   "rank": 2,
+   "parties": "Valero Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026067679/vlo-20260930.htm",
+     "title": "Valero Energy, report for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "we began idling the processing units through a phased approach and ceased operation of the fuel production units at our Benicia Refinery. In accordance with our plan, full idling of all processing units was completed in April 2026."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "we began idling the processing units through a phased approach and ceased operation of the fuel production units at our Benicia Refinery. In accordance with our plan, full idling of all processing units was completed in April 2026.",
+   "checked": {
+    "by": "second reader, diesel 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10-28",
+    "what": "The plant stays shut while the company looks at other uses for the land.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1035002/000162828026067679/vlo-20260930.htm"
+    ],
+    "said": "While we continue to evaluate potential redevelopment options for the future use of the refinery property, we plan to maintain all required operating permits and keep the facilities in a safe, clean, and idled condition.",
+    "publisher": "Valero Energy (10-Q)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-03-23",
+   "what": "A fire in a unit that cleans diesel at Valero's refinery in Port Arthur, Texas shut the whole plant.",
+   "kind": "failure, fire or closure",
+   "rank": 2,
+   "parties": "Valero Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026067679/vlo-20260930.htm",
+     "title": "Valero Energy, report for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "On March 23, 2026, our Port Arthur Refinery experienced a fire in one of the refinery's distillate hydrotreater units that prompted a full shut-down of the refinery."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "On March 23, 2026, our Port Arthur Refinery experienced a fire in one of the refinery's distillate hydrotreater units that prompted a full shut-down of the refinery.",
+   "checked": {
+    "by": "second reader, diesel 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-04",
+    "what": "The plant restarted in April at lower rates and was back to normal during the second quarter of 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1035002/000162828026067679/vlo-20260930.htm"
+    ],
+    "said": "The refinery resumed operations in April 2026 at reduced throughput rates and returned to normal throughput rates during the second quarter.",
+    "publisher": "Valero Energy (10-Q)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-03-17",
+   "what": "The Department of Homeland Security waived the Jones Act, the law on shipping between US ports, for a time. The US Energy Information Administration said this may add to shifts in world shipping and in the supply of tankers.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "US Department of Homeland Security",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=67386",
+     "title": "Today in Energy, 26 March 2026",
+     "page_age": "",
+     "passages": [
+      "On March 17, the U.S. Department of Homeland Security issued a temporary waiver for compliance with the Jones Act, which may contribute to additional shifts in global shipping and tanker availability."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "On March 17, the U.S. Department of Homeland Security issued a temporary waiver for compliance with the Jones Act, which may contribute to additional shifts in global shipping and tanker availability.",
+   "checked": {
+    "by": "second reader, diesel 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-13",
+    "what": "A third extension: another 90 days from 16 November 2026, for listed cargoes loaded by 14 February 2027.",
+    "pages": [
+     "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/432c16c"
+    ],
+    "said": "11/13/2026 ... the Department of Homeland Security (DHS) has approved a third extension of the waiver, dated March 17, 2026, at the request of the Department of War (DOW). The waiver will be extended for an additional 90-day period commencing on November 16, 2026 ... any covered product must be loaded onboard the relevant vessel before the deadline expires at 11:59 pm Eastern Time on Sunday, February 14, 2027.",
+    "publisher": "US Customs and Border Protection",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-03-02",
+   "what": "Iran closed the Strait of Hormuz, and the cost of hiring tankers rose, those that carry refined fuels among them.",
+   "kind": "other",
+   "rank": 1,
+   "parties": "Iran",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=67386",
+     "title": "Middle East crude oil tanker rates reached a multi-decade high in March",
+     "page_age": "",
+     "passages": [
+      "The price increase followed Iran's closure of the Strait of Hormuz on March 2. ... Clean tanker (used for petroleum products) and natural gas carrier rates have also increased."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The price increase followed Iran's closure of the Strait of Hormuz on March 2. ... Clean tanker (used for petroleum products) and natural gas carrier rates have also increased.",
+   "checked": {
+    "by": "second reader, diesel 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-17",
+    "what": "Diesel passing out through the strait fell to 40,000 barrels a day in March, from an average of 840,000 in 2025, and was back to 450,000 in November. US exports made up part of the loss.",
+    "pages": [
+     "https://www.eia.gov/todayinenergy/detail.php?id=68624"
+    ],
+    "said": "Diesel flows through the Strait of Hormuz averaged 840,000 barrels per day (b/d) in 2025 ... Exports fell to 40,000 b/d in March 2026 and increased to 450,000 b/d in November. ... Offsetting some of these losses were increased diesel exports from the United States",
+    "publisher": "US Energy Information Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   }
+  }
+ ],
+ "leads": [],
+ "left_out": [],
+ "passes": [],
+ "gaps": []
+}

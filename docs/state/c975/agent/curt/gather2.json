@@ -94,14 +94,14 @@
   {
    "gap": "",
    "date": "2025-06-20",
-   "what": "The Governor of Texas signed Senate Bill 6, the law on connecting large users of power to the grid, and it took effect the same day.",
+   "what": "The Governor of Texas signed Senate Bill 6, sent to him on 1 June 2025, and it took effect the same day.",
    "kind": "law, tax guidance or tariff",
    "parties": "Governor of Texas; Texas Legislature",
    "law": true,
    "rank": 1,
    "url": "https://capitol.texas.gov/billlookup/Actions.aspx?Bill=SB6&LegSess=89R",
    "title": "SB 6, 89th Legislature, actions",
-   "said": "SB 6 by King ... Effective immediately ... 06/20/2025 ... Signed by the Governor ... 06/20/2025",
+   "said": "SB 6 by King ... Effective immediately ... 06/20/2025 ... Signed by the Governor ... 06/20/2025 ... Sent to the Governor ... 06/01/2025",
    "publisher": "Texas Legislature Online",
    "state": {
     "is": "followed",
@@ -178,14 +178,14 @@
   {
    "gap": "",
    "date": "2026-06-06",
-   "what": "A federal court in Washington threw out the tax agency's Notice 2025-42 in full. The notice had ended, for wind and solar projects seeking the last tax credits, the older way to show that building had begun: spending 5% of a plant's cost before the deadline.",
+   "what": "A federal court in Washington threw out the tax agency's Notice 2025-42 in full. The notice had ended an old way for wind plants, and solar plants above 1.5 MW, to show for the last tax credits that building had begun: spending 5% of the cost before the deadline.",
    "kind": "law, tax guidance or tariff",
    "parties": "U.S. District Court for the District of Columbia; Internal Revenue Service; Oregon Environmental Council; Natural Resources Defense Council",
    "law": true,
    "rank": 1,
    "url": "https://earthjustice.org/wp-content/uploads/2026/06/oregon-envtl-council-v.-internal-revenue-serv.pdf",
    "title": "Oregon Environmental Council v. Internal Revenue Service, Civil Action No. 25-4400, memorandum opinion of June 6, 2026",
-   "said": "UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA ... MEMORANDUM OPINION (June 6, 2026) ... the Notice is arbitrary and capricious, and that the appropriate remedy is to vacate the Notice in full and remand the matter to the agency for further consideration. ... five percent or more of the total cost of the facility ... Notice 2025-42’s elimination of that option",
+   "said": "UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA ... MEMORANDUM OPINION (June 6, 2026) ... the Notice is arbitrary and capricious, and that the appropriate remedy is to vacate the Notice in full and remand the matter to the agency for further consideration. ... five percent or more of the total cost of the facility ... Under the Notice, the Five Percent Safe Harbor will remain available only for relatively small solar projects-those with a maximum net output of no more than 1.5 megawatts.",
    "publisher": "U.S. District Court for the District of Columbia (copy on the site of Earthjustice)",
    "state": {
     "is": "final",
