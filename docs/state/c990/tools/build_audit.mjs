@@ -20,7 +20,7 @@ const V = new Map(read("values_by_page.tsv").trim().split("\n").map((l) => { con
 
 // pages measured that a visitor cannot reach or that repeat another: said in the words, not given a line
 const LEFT = new Set((process.env.LEFT ?? "").split(",").filter(Boolean).concat([
-  "/thesis?as=reviewer", "/severance/lease/real", "/reports/draft/shape-premium", "/tour/1", "/data/methods", "/prices/ercot%3AHB_HUBAVG", "/grid?grid=us48&view=mix"]));
+  "/thesis?as=reviewer", "/severance/lease/real", "/reports/draft/shape-premium", "/tour/1", "/data/methods", "/grid?grid=us48&view=mix"]));
 const all = [...TOOLS, ...PAGES], bad = [];
 for (const r of all) if (!M.has(r.p)) bad.push(`no measurement: ${r.p}`);
 for (const p of M.keys()) if (!all.some((r) => r.p === p) && !LEFT.has(p)) bad.push(`no judgement: ${p}`);

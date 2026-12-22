@@ -82,6 +82,7 @@ log to every reader who noticed it, and a phone has no hover; ERW, ERCOT, CAISO 
 | Start (the reviewer's page), `/start` | Not for 4 January | It is the reviewer's landing page: "Your review link works until the end of 17 December 2026". |
 | Power prices, `/prices` | Ready with mends | From midnight to about 11 am Central every day, every day-ahead price reads "no data". |
 | ERCOT peak premium, `/prices?tab=ercot` | Ready with mends | A visitor sees four download links and each answers 403. |
+| One hub's prices, `/prices/ercot%3AHB_HUBAVG` | Ready with mends | The latest price is 29 hours newer than the chart under it, and the page does not say why. |
 | Where power is cheap, `/prices/compare` | Ready with mends | "Held, not shown" is about thirty rows of refusals, longer than the answer. |
 | Supply and trade, `/supply` | Ready with mends | It is six weeks old: stocks of 6 November, built 17 November. |
 | Energy equities, `/equities` | Not for 4 January | No share price can be shown: 327 "license needed" on one page. |
@@ -165,7 +166,7 @@ log to every reader who noticed it, and a phone has no hover; ERW, ERCOT, CAISO 
 
 **Ready now (12).** Storage; Games: the EV; Consumption by sector; Map: resources; Storage: the build-out; Batteries in every place; Industry's energy; The bill; Problem sets; One stop of the tour; Demos; Demo: network.
 
-**Ready with mends (54).** The rows named are in `docs/state/landing_request_window1.md`, one landing each; those that serve the whole site (C990-3, C990-5) are named only where they decide it.
+**Ready with mends (55).** The rows named are in `docs/state/landing_request_window1.md`, one landing each; those that serve the whole site (C990-3, C990-5) are named only where they decide it.
 
 | Page | Its rows |
 |---|---|
@@ -187,6 +188,7 @@ log to every reader who noticed it, and a phone has no hover; ERW, ERCOT, CAISO 
 | About | no row: what it needs is written in its line below, or is a ruling |
 | Power prices | C990-12 |
 | ERCOT peak premium | C990-26 |
+| One hub's prices | C990-42 |
 | Where power is cheap | C990-5 |
 | Supply and trade | C990-24 |
 | Datacenters: grid by grid | C990-25 |
@@ -228,7 +230,7 @@ log to every reader who noticed it, and a phone has no hover; ERW, ERCOT, CAISO 
 
 ## How it was read
 
-- **Pages.** 102 addresses, each opened at 1280 and 390 px in a real Chrome (a finger at 390). Not judged on their own:
+- **Pages.** 103 addresses, each opened at 1280 and 390 px in a real Chrome (a finger at 390). Not judged on their own:
   the second draft report, the tour's first stop, `/data/methods` (the index of the notes), one price hub's page, a second
   address of the Lower 48's mix, and the real leases (internal).
 - **Values.** The site's own `check-values.mjs` over 192 addresses. 18 pages failed it, none for a figure: `/policy` has no
@@ -396,6 +398,12 @@ Ready with mends. From midnight to about 11 am Central every day, every day-ahea
 Ready with mends. A visitor sees four download links and each answers 403.
 
 **Loads:** yes, 1.1 s here; 3,187 px long on a phone. **Values:** 28 checked, all match. **License needed:** 0. **Charts:** mouse 3 of 3, finger 3 of 3. **Thirty seconds:** Clear to a trader. **Phone:** "Ask ERCOT about this view" covers a line of text. **Unfinished or machine-made:** Never says its own finding in a sentence. **Rows:** C990-26.
+
+### One hub's prices, `/prices/ercot%3AHB_HUBAVG`
+
+Ready with mends. The latest price is 29 hours newer than the chart under it, and the page does not say why.
+
+**Loads:** yes, 0.3 s here; 1,715 px long on a phone. **Values:** no checked figure. **License needed:** 0. **Charts:** mouse 1 of 1, finger 1 of 1. **Thirty seconds:** Clear to a trader; the name HB_HUBAVG says nothing to anyone else. **Phone:** The chart is squeezed to half the width; mean, max and dates are off screen. **Unfinished or machine-made:** California's, MISO's and SPP's source codes on a Texas page; "No second hub". **Rows:** C990-42.
 
 ### Where power is cheap, `/prices/compare`
 
