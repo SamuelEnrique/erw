@@ -1,0 +1,42 @@
+{
+ "kept": 30,
+ "dropped": [
+  {
+   "id": "c2.round",
+   "claim": "DISA Uranium: its latest funding round is private placement, more than USD 150 million in commitments, of which USD 105 million closed on 19 August 2026 and more than USD 45 million was added in December, 2026-12-14, from IsoEnergy, Tembo Capital, BHP, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs, Veriten, Constellation, two pension funds and Tribeca Nuclear Energy Opportunities Fund",
+   "mark": "wrong",
+   "why": "The page ties only Constellation, two pension funds and Tribeca to the USD 45 million added in December, and says of IsoEnergy, Tembo, BHP, Galvanize, Valor, Evok, Halliburton Labs and Veriten only that they back the company, not that they paid into this placement. That they did (the USD 105 million close) stands in another release, of 19 August 2026 (prnewswire 302855666, IsoEnergy USD 33 million): cite that for them, or name only the December investors."
+  },
+  {
+   "id": "c3.round",
+   "claim": "General Matter: its latest funding round is growth investment, not disclosed, 2026, from Anti Fund",
+   "mark": "wrong",
+   "why": "The page is one investor's own list and says only 'Invested 2026, Growth' beside General Matter: it does not say this was a funding round of the company, that it is the latest, or who else was in it."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"How much enrichment the United States will need is wide open: LIS Technologies, which wants to sell it, told investors that the need in 2045 ranges from about 11 million SWU in a low case to about 39 million SWU in a case in which nuclear capacity about triples by 2050. It put today's US capacity at less than 5 million SWU a year.\" is still open as of 2026-12-15: These are scenarios, not orders. The low case has about 114 GWe of reactors running in 2045 and the high case about 135 GWe, against about 99 GWe on 31 March 2026.",
+   "mark": "wrong",
+   "why": "The page gives three cases, not two: 114 GWe goes with the low case, but the 39 million SWU of the event goes with 'a high-growth scenario in which U.S. nuclear capacity approximately triples by 2050', while 135 GWe in 2045 is given for 'the high-case scenario', which is far from a tripling of 99 GWe; calling 135 GWe 'the high case' beside the 39 million pairs figures the page does not pair."
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-05: Antares signed a multi-year contract with Urenco for HALEU for its microreactors, which Urenco calls its first of the kind. The fuel is not to come from Urenco's plant in New Mexico: Urenco plans its HALEU plant at Capenhurst in the United Kingdom, with fuel by 2031.",
+   "mark": "wrong",
+   "why": "The page says the May 2026 contract is for Antares' microreactors and, apart from that, that the Capenhurst plant is to make HALEU by 2031; it does not say where the Antares fuel will be made, so 'not to come from Urenco's plant in New Mexico' is an inference. Only the later Blykalla release names Capenhurst, and for Blykalla's fuel."
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-12: Urenco says its new US plant, once it runs from 2032, will let it supply more than 45% of US demand for enriched uranium. In Europe it is adding 1.5 million SWU a year at Almelo in the Netherlands, the later part from 2030 on, and about 20% to its plant in Germany.",
+   "mark": "wrong",
+   "why": "The figures are on the page, but the page bears no date and December 2026 is only the day it was read: it says the 700,000 SWU project is 'over half way', which Urenco's own releases put between April and October 2026 (75% done on 8 October), and the US plant was announced on 2 June 2026."
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"DISA Uranium said it plans to build a uranium processing facility at the Lisbon Valley Mill site in San Juan County, Utah, owned by a BHP subsidiary, and signed a memorandum of understanding with Utah.\" is still open as of 2026-12-14: The papers signed for the mill are memorandums that bind nobody. DISA is still weighing whether to buy the site.",
+   "mark": "wrong",
+   "why": "The page names a memorandum of understanding and a site access agreement for the mill site, and calls only the memorandums non-binding, so 'the papers signed for the mill are memorandums that bind nobody' leaves out the access agreement; that DISA is still weighing whether to buy the site is right."
+  }
+ ],
+ "pointers": []
+}

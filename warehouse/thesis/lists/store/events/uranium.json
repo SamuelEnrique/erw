@@ -404,6 +404,43 @@
    }
   },
   {
+   "date": "2026-12-15",
+   "what": "How much enrichment the United States will need is wide open: LIS Technologies, which wants to sell it, told investors that the need in 2045 ranges from about 11 million SWU in a low case to about 39 million SWU in a case in which nuclear capacity about triples by 2050. It put today's US capacity at less than 5 million SWU a year.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "LIS Technologies",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226057152/form424b4.htm",
+     "title": "LIS Technologies, prospectus of December 2026 (Form 424B4)",
+     "page_age": "",
+     "passages": [
+      "projected U.S. separative work unit (“SWU”) requirements range from approximately 11 million SWU in 2045 under the low-case scenario to approximately 39 million SWU in 2045 under a high-growth scenario in which U.S. nuclear capacity approximately triples by 2050. By comparison, current U.S. domestic enrichment capacity is less than 5 million SWU per year"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "projected U.S. separative work unit (“SWU”) requirements range from approximately 11 million SWU in 2045 under the low-case scenario to approximately 39 million SWU in 2045 under a high-growth scenario in which U.S. nuclear capacity approximately triples by 2050. By comparison, current U.S. domestic enrichment capacity is less than 5 million SWU per year",
+   "checked": {
+    "by": "second reader, uranium 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "not known"
+   }
+  },
+  {
    "date": "2026-12-14",
    "what": "DISA Uranium said it had secured more than USD 45 million of further commitments from Constellation, two pension funds and the Tribeca Nuclear Energy Opportunities Fund, on top of the USD 105 million its private placement raised at its first closing on 19 August 2026.",
    "kind": "private round or project finance",
@@ -712,38 +749,26 @@
       "Signs Utah MOU to Advance Facility and Mine Waste Cleanup ... today announced that it plans to build its Critical Mineral Recycling Facility at the Lisbon Valley Mill site in San Juan County, Utah. The site is owned by Rio Algom Mining LLC, a BHP subsidiary"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, uranium_events",
-      "day": "2026-12-21"
+      "by": "second reader, uranium 4",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "Signs Utah MOU to Advance Facility and Mine Waste Cleanup ... today announced that it plans to build its Critical Mineral Recycling Facility at the Lisbon Valley Mill site in San Juan County, Utah. The site is owned by Rio Algom Mining LLC, a BHP subsidiary",
    "checked": {
-    "by": "second reader, uranium_events",
-    "day": "2026-12-21"
+    "by": "second reader, uranium 4",
+    "day": "2026-12-22"
    },
    "state": {
-    "is": "still open",
-    "date": "2026-12-03",
-    "what": "It is a plan: DISA is still to assess whether to buy and redevelop the site.",
-    "pages": [
-     "https://disauranium.com/news/"
-    ],
-    "said": "has entered into arrangements with DISA Uranium for DISA to assess a potential acquisition and redevelopment of the site.",
-    "publisher": "DISA Uranium",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, uranium_events",
-     "day": "2026-12-21"
-    }
+    "is": "not known"
    }
   },
   {
@@ -1252,6 +1277,55 @@
    }
   },
   {
+   "date": "2026-11-12",
+   "what": "Urenco signed its third HALEU contract, with Blykalla of Sweden, for that company's first reactor in the United States. The fuel is to be enriched at Capenhurst in the United Kingdom, not in New Mexico, and delivered in the early 2030s.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "parties": "Urenco; Blykalla",
+   "sources": [
+    {
+     "url": "https://www.urenco.com/news/global/2026/urenco-signs-haleu-deal-with-swedish-amr-company",
+     "title": "Urenco signs HALEU deal with Swedish AMR company",
+     "page_age": "",
+     "passages": [
+      "Our third HALEU supply agreement ... Urenco has signed a HALEU supply agreement with Swedish advanced reactor developer, Blykalla, which will fuel its first reactor in the United States. We signed the contract on Thursday, November 12 ... we will make HALEU deliveries to the company during the early 2030s. ... The fuel will be enriched at our Advanced Fuels Facility in Capenhurst, which is planned to come online in 2031."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Our third HALEU supply agreement ... Urenco has signed a HALEU supply agreement with Swedish advanced reactor developer, Blykalla, which will fuel its first reactor in the United States. We signed the contract on Thursday, November 12 ... we will make HALEU deliveries to the company during the early 2030s. ... The fuel will be enriched at our Advanced Fuels Facility in Capenhurst, which is planned to come online in 2031.",
+   "checked": {
+    "by": "second reader, uranium 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-16",
+    "what": "The contract is signed; the plant that is to fill it is planned to come online in 2031.",
+    "pages": [
+     "https://www.urenco.com/news/global/2026/urenco-signs-haleu-deal-with-swedish-amr-company"
+    ],
+    "said": "The fuel will be enriched at our Advanced Fuels Facility in Capenhurst, which is planned to come online in 2031.",
+    "publisher": "Urenco",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-11-11",
    "what": "Oklo's contract with Centrus binds it to take or pay for enrichment delivered from 2029 through 2031, with two prepayments of USD 35 million together. One falls due on a set date, the other when Centrus reaches a set commercial milestone. Oklo's filing does not give the price or the amounts.",
    "kind": "agreement with a buyer or a supplier",
@@ -1742,6 +1816,55 @@
    }
   },
   {
+   "date": "2026-11-05",
+   "what": "Centrus reported cash of USD 2,236.1 million on 30 September 2026, against USD 1,957.2 million at the end of 2025.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Centrus Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+     "title": "Centrus Energy, Form 10-Q for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "September 30, 2026 December 31, 2025 ASSETS Current assets: Cash and cash equivalents $ 2,236.1 $ 1,957.2"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "September 30, 2026 December 31, 2025 ASSETS Current assets: Cash and cash equivalents $ 2,236.1 $ 1,957.2",
+   "checked": {
+    "by": "second reader, uranium 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-07",
+    "what": "Centrus told investors that the 96 cascades it is aiming for depend on additional investments.",
+    "pages": [
+     "https://www.centrusenergy.com/news/centrus-accelerates-uranium-enrichment-buildout-targets-deployment-of-cascades-13-years-ahead-of-schedule/"
+    ],
+    "said": "Deployment of 96 cascades is subject to additional investments",
+    "publisher": "Centrus Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-11-03",
    "what": "Kazatomprom, Kazakhstan's national uranium company, expects a full cost of USD 39.00 to 40.50 a pound in 2026, new mine work included. It sold at an average USD 73.51 a pound in the first nine months, below the average spot price of USD 87.41.",
    "kind": "record or published count",
@@ -1890,7 +2013,7 @@
   },
   {
    "date": "2026-11",
-   "what": "Planned US enrichment, Orano at Oak Ridge, Tennessee: the plant would make 6 million SWU a year in normal running and 7.4 million at most, with operation to begin by January 2032, the NRC's draft environmental statement says.",
+   "what": "Planned US enrichment, Orano at Oak Ridge, Tennessee: the plant would start in early 2032, reach its full capacity in 2036 and go on being built through 2039, the NRC's draft environmental statement says. At full capacity it would make 6 million SWU a year in normal running and 7.4 million at most. Work that needs the license would begin in 2028.",
    "kind": "licence or permit",
    "rank": 1,
    "parties": "Orano; US Nuclear Regulatory Commission",
@@ -1900,13 +2023,13 @@
      "title": "NRC, draft environmental impact statement for the Project IKE enrichment facility",
      "page_age": "",
      "passages": [
-      "Draft Report for Comment Docket Number: 070-7038 Issued: NOVEMBER 2026 ... If the requested license is granted, Orano anticipates beginning construction in 2027 and commencing operation by January 2032 ... with a nominal capacity of 6 million and maximum of 7.4 million SWUs per year."
+      "Preconstruction (i.e., site preparation) activities at the site would begin in 2027; if the license is approved, Orano would begin NRC-authorized construction of the IKE facility in 2028. Operation is expected to begin in early 2032, with a multi-year startup period running concurrently with construction activities that would continue through 2039. The facility is projected to reach full production capacity in 2036. ... with a nominal capacity of 6 million and maximum of 7.4 million SWUs per year."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, uranium_v14",
+      "by": "second reader, uranium 4",
       "day": "2026-12-22"
      }
     }
@@ -1916,9 +2039,9 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "Draft Report for Comment Docket Number: 070-7038 Issued: NOVEMBER 2026 ... If the requested license is granted, Orano anticipates beginning construction in 2027 and commencing operation by January 2032 ... with a nominal capacity of 6 million and maximum of 7.4 million SWUs per year.",
+   "said": "Preconstruction (i.e., site preparation) activities at the site would begin in 2027; if the license is approved, Orano would begin NRC-authorized construction of the IKE facility in 2028. Operation is expected to begin in early 2032, with a multi-year startup period running concurrently with construction activities that would continue through 2039. The facility is projected to reach full production capacity in 2036. ... with a nominal capacity of 6 million and maximum of 7.4 million SWUs per year.",
    "checked": {
-    "by": "second reader, uranium_v14",
+    "by": "second reader, uranium 4",
     "day": "2026-12-22"
    },
    "state": {
@@ -1932,7 +2055,7 @@
     "publisher": "Orano USA",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v14",
+     "by": "second reader, uranium 4",
      "day": "2026-12-22"
     }
    }
@@ -3256,6 +3379,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, uranium 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-30",
+   "what": "Oklo signed a first contract to buy HALEU from Centrus, for the reactors that are to serve Meta's data centers. It is subject to conditions, and the filing gives neither the amount of fuel nor the price.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "Oklo; Centrus Energy; Meta",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000162828026071319/oklo-20260930.htm",
+     "title": "Oklo quarterly report (10-Q) to 30 September 2026",
+     "page_age": "",
+     "passages": [
+      "On September 30, 2026, in connection with the Prepayment Agreement, we entered into a HALEU supply agreement with Centrus to support the deployment of powerhouses for Meta, subject to certain conditions."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "On September 30, 2026, in connection with the Prepayment Agreement, we entered into a HALEU supply agreement with Centrus to support the deployment of powerhouses for Meta, subject to certain conditions.",
+   "checked": {
+    "by": "second reader, uranium 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-02",
+    "what": "A first sum from Meta was released from escrow and paid straight to Centrus as a credit towards fuel.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1849056/000162828026071319/oklo-20260930.htm"
+    ],
+    "said": "On November 2, 2026, an initial funding amount from Meta was released from escrow and paid directly to Centrus as a credit towards fuel orders.",
+    "publisher": "Oklo (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 4",
      "day": "2026-12-22"
     }
    }
@@ -5105,7 +5277,7 @@
   },
   {
    "date": "2026-07-29",
-   "what": "US reactor owners expect to send less uranium to enrichers than they expected a year earlier: 39,399 thousand pounds in 2026, 36,345 thousand in 2028 and 37,093 thousand in 2030, against 44,235, 41,111 and 42,673 thousand in the plans of a year before, EIA reported.",
+   "what": "The plans of US reactor owners show no growth to 2035 in the uranium they send to enrichers, EIA reported. In thousand pounds, their plans at the end of 2025 were 39,399 for 2026, 40,355 for 2027, 36,345 for 2028, 36,549 for 2029, 37,093 for 2030, 37,163 for 2031, 33,149 for 2032, 35,619 for 2033, 29,352 for 2034 and 31,382 for 2035. For the years 2026 to 2033 together that is 30,201 thousand less than they had planned a year earlier; for 2034 it is 9,114 thousand more.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "US Energy Information Administration",
@@ -5115,13 +5287,13 @@
      "title": "EIA, Uranium Marketing Annual Report, table 15",
      "page_age": "",
      "passages": [
-      "Shipments of uranium feed by owners and operators of U.S. civilian nuclear power reactors to domestic and foreign enrichment suppliers, 2026-2035 thousand pounds U3O8 equivalent ... As of December 31, 2024 As of December 31, 2025 ... 2026 44,235 39,399 ... 2028 41,111 36,345 ... 2030 42,673 37,093"
+      "Amount of feed to be shipped Change from 2024 to 2025 Year of shipment As of December 31, 2024 As of December 31, 2025 Annual Cumulative 2026 44,235 39,399 -4,836 -4,836 2027 44,719 40,355 -4,364 -9,200 2028 41,111 36,345 -4,766 -13,966 2029 38,376 36,549 -1,827 -15,793 2030 42,673 37,093 -5,580 -21,373 2031 38,623 37,163 -1,460 -22,833 2032 38,734 33,149 -5,585 -28,418 2033 37,402 35,619 -1,783 -30,201 2034 20,238 29,352 9,114 -21,087 2035 - 31,382"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, uranium 2",
+      "by": "second reader, uranium 4",
       "day": "2026-12-22"
      }
     }
@@ -5131,23 +5303,23 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "Shipments of uranium feed by owners and operators of U.S. civilian nuclear power reactors to domestic and foreign enrichment suppliers, 2026-2035 thousand pounds U3O8 equivalent ... As of December 31, 2024 As of December 31, 2025 ... 2026 44,235 39,399 ... 2028 41,111 36,345 ... 2030 42,673 37,093",
+   "said": "Amount of feed to be shipped Change from 2024 to 2025 Year of shipment As of December 31, 2024 As of December 31, 2025 Annual Cumulative 2026 44,235 39,399 -4,836 -4,836 2027 44,719 40,355 -4,364 -9,200 2028 41,111 36,345 -4,766 -13,966 2029 38,376 36,549 -1,827 -15,793 2030 42,673 37,093 -5,580 -21,373 2031 38,623 37,163 -1,460 -22,833 2032 38,734 33,149 -5,585 -28,418 2033 37,402 35,619 -1,783 -30,201 2034 20,238 29,352 9,114 -21,087 2035 - 31,382",
    "checked": {
-    "by": "second reader, uranium 2",
+    "by": "second reader, uranium 4",
     "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-07-29",
-    "what": "These are the owners' plans at the end of 2025.",
+    "what": "In 2025 the owners delivered 32 million pounds to enrichers. The plans count feed, not enrichment work, and only what owners of today's reactors expect.",
     "pages": [
-     "https://www.eia.gov/uranium/marketing/table15.php"
+     "https://www.eia.gov/uranium/marketing/"
     ],
-    "said": "As of December 31, 2025",
-    "publisher": "EIA",
+    "said": "In 2025, COOs delivered 32 million pounds U3O8e of natural uranium feed to U.S. and foreign enrichers.",
+    "publisher": "US Energy Information Administration",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium 2",
+     "by": "second reader, uranium 4",
      "day": "2026-12-22"
     }
    }
@@ -6246,6 +6418,55 @@
    }
   },
   {
+   "date": "2026-04",
+   "what": "Ur-Energy began mining at Shirley Basin in Wyoming, its second mine there.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "Ur-Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1375205/000110465926124585/urg-20260930x10q.htm",
+     "title": "Ur-Energy, Form 10-Q for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "Our second ISR operation in Wyoming, Shirley Basin is a satellite mine and facility ... We commenced initial operations to extract and capture U3O8 at Shirley Basin in April 2026"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Our second ISR operation in Wyoming, Shirley Basin is a satellite mine and facility ... We commenced initial operations to extract and capture U3O8 at Shirley Basin in April 2026",
+   "checked": {
+    "by": "second reader, uranium 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-09",
+    "what": "The first uranium left for Lost Creek in August, but in the third quarter the start-up went more slowly than Ur-Energy had expected.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1375205/000110465926124585/urg-20260930x10q.htm"
+    ],
+    "said": "The ramp up of production operations at Shirley Basin and optimization of the transfer system from Shirley Basin to Lost Creek proceeded slower than expected during the third quarter of 2026.",
+    "publisher": "Ur-Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-03-31",
    "what": "US plants made 1,039,075 pounds of uranium concentrate in the first quarter of 2026, against 310,533 pounds a year before, EIA counted. One mill, White Mesa in Utah, made 788,404 pounds of it. In the four quarters of 2025 the country made 310,533, then 477,501, 329,623 and 1,043,474 pounds, of which White Mesa made 148,856, then 180,755, none and 684,947.",
    "kind": "record or published count",
@@ -6604,6 +6825,55 @@
    }
   },
   {
+   "date": "2026-03-04",
+   "what": "The NRC's commissioners voted to give TerraPower a construction permit for its first Natrium reactor, Kemmerer Unit 1 in Wyoming, which needs HALEU. TerraPower says no commercial-scale advanced nuclear plant had ever had one.",
+   "kind": "licence or permit",
+   "rank": 1,
+   "parties": "TerraPower; US Nuclear Regulatory Commission",
+   "sources": [
+    {
+     "url": "https://www.terrapower.com/NRC-Approves-Natrium-Reactor-Construction-Permit",
+     "title": "NRC Approves Natrium Reactor Construction Permit",
+     "page_age": "",
+     "passages": [
+      "Bellevue, WA - March 4, 2026 - TerraPower, a nuclear innovation company, received notification from the U.S. Nuclear Regulatory Commission (NRC) that the Commissioners have voted to award the first Natrium plant, Kemmerer Unit 1, with a construction permit. This is the first commercial-scale, advanced nuclear power plant to ever receive this permit."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Bellevue, WA - March 4, 2026 - TerraPower, a nuclear innovation company, received notification from the U.S. Nuclear Regulatory Commission (NRC) that the Commissioners have voted to award the first Natrium plant, Kemmerer Unit 1, with a construction permit. This is the first commercial-scale, advanced nuclear power plant to ever receive this permit.",
+   "checked": {
+    "by": "second reader, uranium 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-04-23",
+    "what": "TerraPower announced that construction had officially started.",
+    "pages": [
+     "https://www.terrapower.com/TerraPower-Commences-Construction-on-Americas-First-Utility-Scale-Advanced-Nuclear-Power-Plant"
+    ],
+    "said": "Kemmerer, Wyo. - April 23, 2026 - TerraPower, a nuclear innovation company, today, announced the official start of construction on its flagship Natrium® plant1, Kemmerer Unit 1.",
+    "publisher": "TerraPower",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-03",
    "what": "LIS Technologies raised about USD 7 million in its Series C, selling 1,781,945 shares at USD 4.00 each in a private placement.",
    "kind": "private round or project finance",
@@ -6795,6 +7065,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, uranium_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-02-10",
+   "what": "Solstice Advanced Materials, whose Metropolis, Illinois, plant is the only one in the United States that turns uranium into UF6, said it had hired an engineering firm to make a first study of new capacity, and had begun talks with customers on long-term supply.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "Solstice Advanced Materials; ConverDyn",
+   "sources": [
+    {
+     "url": "https://prnewswire.com/news-releases/solstice-advanced-materials-announces-expansion-of-uranium-conversion-production-to-support-strong-nuclear-industry-customer-demand-302684108.html",
+     "title": "Solstice Advanced Materials Announces Expansion of Uranium Conversion Production",
+     "page_age": "",
+     "passages": [
+      "Metropolis Works is the only UF6 conversion facility in the United States. ... Solstice has also retained a leading engineering, procurement and construction firm to conduct an initial engineering analysis for new capacity expansion investments and, at the same time, has initiated long-term supply discussions with customers."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Metropolis Works is the only UF6 conversion facility in the United States. ... Solstice has also retained a leading engineering, procurement and construction firm to conduct an initial engineering analysis for new capacity expansion investments and, at the same time, has initiated long-term supply discussions with customers.",
+   "checked": {
+    "by": "second reader, uranium 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-04",
+    "what": "Solstice put its nuclear orders at USD 2.6 billion and called demand for conversion robust.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2064953/000206495326000098/exhibit991-earningsrelease.htm"
+    ],
+    "said": "Demand for the Company’s conversion services continues to be robust, with the backlog for Nuclear now at $2.6 billion.",
+    "publisher": "Solstice Advanced Materials (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 4",
      "day": "2026-12-22"
     }
    }
@@ -7094,6 +7413,55 @@
    }
   },
   {
+   "date": "2026-01-05",
+   "what": "Meta agreed to pay Oklo in advance for power from a planned campus of 1.2 gigawatts in Pike County, Ohio, and to help pay for its reactors.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "Oklo; Meta",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000162828026071319/oklo-20260930.htm",
+     "title": "Oklo quarterly report (10-Q) to 30 September 2026",
+     "page_age": "",
+     "passages": [
+      "On January 5, 2026, we entered into a prepayment agreement (the \"Prepayment Agreement\") with Meta Platforms, Inc. (\"Meta\") that advances plans to develop a 1.2 gigawatt power campus in Pike County, Ohio, to support Meta’s data centers. The Prepayment Agreement provides a framework for Meta to prepay for power and provide funding to advance powerhouse deployment."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "On January 5, 2026, we entered into a prepayment agreement (the \"Prepayment Agreement\") with Meta Platforms, Inc. (\"Meta\") that advances plans to develop a 1.2 gigawatt power campus in Pike County, Ohio, to support Meta’s data centers. The Prepayment Agreement provides a framework for Meta to prepay for power and provide funding to advance powerhouse deployment.",
+   "checked": {
+    "by": "second reader, uranium 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-09-30",
+    "what": "In connection with it Oklo signed a contract with Centrus for the HALEU.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1849056/000162828026071319/oklo-20260930.htm"
+    ],
+    "said": "On September 30, 2026, in connection with the Prepayment Agreement, we entered into a HALEU supply agreement with Centrus to support the deployment of powerhouses for Meta, subject to certain conditions.",
+    "publisher": "Oklo (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-01",
    "what": "LIS Technologies raised about USD 17 million in its Series B, selling 4,885,396 shares at USD 3.50 each in a private placement.",
    "kind": "private round or project finance",
@@ -7285,6 +7653,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, uranium 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2025-10-03",
+   "what": "Energy Fuels, which owns the White Mesa mill in Utah, closed the sale of USD 700.00 million of notes that pay 0.75% a year, fall due in 2031 and can be turned into shares. It received about USD 674.67 million.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "Energy Fuels",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm",
+     "title": "Energy Fuels, Form 10-Q for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "On October 1, 2025, the Company issued $700.00 million aggregate principal amount of 0.75% Convertible Senior Notes due 2031 (the “Notes”) under a purchase agreement with the initial purchasers (the “Purchasers”). The offering closed on October 3, 2025. Net proceeds from the offering were approximately $674.67 million"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "On October 1, 2025, the Company issued $700.00 million aggregate principal amount of 0.75% Convertible Senior Notes due 2031 (the “Notes”) under a purchase agreement with the initial purchasers (the “Purchasers”). The offering closed on October 3, 2025. Net proceeds from the offering were approximately $674.67 million",
+   "checked": {
+    "by": "second reader, uranium 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-30",
+    "what": "The whole sum was still owed on 30 September 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm"
+    ],
+    "said": "September 30, 2026 December 31, 2025 2025 convertible senior notes - principal $ 700,000 $ 700,000",
+    "publisher": "Energy Fuels (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 4",
      "day": "2026-12-22"
     }
    }
@@ -7601,6 +8018,8 @@
  ],
  "passes": [],
  "gaps": [
+  "2026-12-15 How much enrichment the United States will need is: told once, and no later held line says where it stands",
+  "2026-12-03 DISA Uranium said it plans to build a uranium: told once, and no later held line says where it stands",
   "2017-05-09 The Department of Energy recorded that the Metropolis, Illinois: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): Orano's licence steps missing from the timeline (uranium_try3 a)",
   "missing or stale (a reader's lead): DOE's USD 2.7 billion awards missing from the timeline (uranium_try3 a)",

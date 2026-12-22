@@ -233,10 +233,10 @@
     ],
     "said": "General Matter Nuclear fuel infrastructure. Invested 2026·Growth",
     "publisher": "Anti Fund (an investor)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_companies",
-     "day": "2026-12-21"
+     "by": "second reader, uranium 4",
+     "day": "2026-12-22"
     }
    },
    "owner": {
@@ -246,10 +246,10 @@
     ],
     "said": "Founders Fund continues to invest in revolutionary technologies ... Varda General Matter Impulse",
     "publisher": "Founders Fund",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_companies",
-     "day": "2026-12-21"
+     "by": "second reader, uranium 4",
+     "day": "2026-12-22"
     },
     "as": "investors"
    },
@@ -285,18 +285,18 @@
     }
    ],
    "role": {
-    "value": "Plans an enrichment plant at Paducah, Kentucky, on land leased from the Department of Energy, to make LEU and HALEU: two halls of several million SWU a year together, which its own timetable has starting up in 2028 and 2029. It applied to the NRC for a license in 2026, and that timetable counts on having it in 2027.",
+    "value": "Plans an enrichment plant at Paducah, Kentucky. Its NRC application of September 2026 does not yet cover HALEU, for which it means to submit an amendment in 2027. It says it will make LEU, LEU+ and HALEU by 2030, and that clearing, grading and utility work on the site has been under way for months.",
     "pages": [
-     "https://www.nrc.gov/docs/ML2627/ML26273A150.pdf"
+     "https://generalmatter.com/news/submitted-our-first-nrc-license/"
     ],
-    "said": "produce both LEU (up to 5 percent uranium-235 [U-235]) and HALEU (up to 20 percent U-235) ... As part of the lease signed in 2025, GeM entered into an agreement with DOE ... Two Production Halls (Production Halls A and B) with a production capacity of several million Separative Work Units (SWUs) that could be used in any combination of enrichment configurations ... 2026 - Submit NRC Part 70 license application • 2027 - NRC license issuance • 2028 - Initial Construction Completion • 2028 - Commissioning of Production Hall A • 2029 - Commissioning of Production Hall B",
-    "publisher": "General Matter (its environmental report to the NRC)",
+    "said": "September 28, 2026 ... This first license application was filed under 10 CFR Part 70, the standard federal process for uranium enrichment licenses, to produce special nuclear material at our facility in Paducah, Kentucky. Next year, we intend to submit an amendment to produce High-Assay Low-Enriched Uranium (HALEU). ... This approach is how we will produce LEU, LEU+, and HALEU by 2030. ... Our pre-construction work in Paducah has been underway for months. With the authorization of the NRC and U.S. Department of Energy, our teams have undertaken clearing, soil improvement, grading, and utilities installation.",
+    "publisher": "General Matter",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v10",
+     "by": "second reader, uranium 4",
      "day": "2026-12-22"
     },
-    "as_of": "2026-09-27"
+    "as_of": "2026-09-28"
    }
   },
   {
@@ -692,10 +692,10 @@
     ],
     "said": "Oklo Inc. (NYSE: OKLO)",
     "publisher": "Oklo",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_companies",
-     "day": "2026-12-21"
+     "by": "second reader, uranium 4",
+     "day": "2026-12-22"
     },
     "ticker": "NYSE: OKLO"
    },
@@ -710,18 +710,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Reactor developer that has signed contracts to buy HALEU from Centrus for up to five Aurora powerhouses, with deliveries due from 2029, and pays in advance.",
+    "value": "Reactor developer that has contracts to buy HALEU from Centrus. One, of 30 September 2026, is for the reactors that are to serve Meta's data centers from Pike County, Ohio. Meta prepays for power, and a first sum of its money went straight to Centrus on 2 November 2026 as a credit towards fuel.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1065059/000162828026073175/oklo_metasecurefuelfromc.htm"
+     "https://www.sec.gov/Archives/edgar/data/1849056/000162828026071319/oklo-20260930.htm"
     ],
-    "said": "Under the agreements, Oklo will make prepayments for future HALEU deliveries to support construction of new U.S. uranium enrichment capacity with Centrus. ... include enough HALEU to support up to five Aurora powerhouses for multiple years, with fuel deliveries from Centrus' American Centrifuge Plant in Pike County, Ohio, scheduled to begin in 2029.",
-    "publisher": "Oklo",
-    "read": "2026-12-21",
+    "said": "a prepayment agreement (the \"Prepayment Agreement\") with Meta Platforms, Inc. (\"Meta\") that advances plans to develop a 1.2 gigawatt power campus in Pike County, Ohio, to support Meta’s data centers. The Prepayment Agreement provides a framework for Meta to prepay for power ... On September 30, 2026, in connection with the Prepayment Agreement, we entered into a HALEU supply agreement with Centrus to support the deployment of powerhouses for Meta, subject to certain conditions. On November 2, 2026, an initial funding amount from Meta was released from escrow and paid directly to Centrus as a credit towards fuel orders.",
+    "publisher": "Oklo (SEC filing)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_companies",
-     "day": "2026-12-21"
+     "by": "second reader, uranium 4",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-11-12"
+    "as_of": "2026-11-02"
    }
   },
   {
@@ -1092,10 +1092,10 @@
     ],
     "said": "has upsized its oversubscribed private placement financing to more than US$150 million",
     "publisher": "IsoEnergy (SEC filing)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_companies",
-     "day": "2026-12-21"
+     "by": "second reader, uranium 4",
+     "day": "2026-12-22"
     }
    },
    "owner": {
@@ -1105,10 +1105,10 @@
     ],
     "said": "Constellation, two major pension funds and Tribeca Nuclear Energy Opportunities Fund ... As its largest shareholder, we are very pleased with the progress the team has made ... DISA Uranium is backed by a broad consortium of strategic and institutional investors with expertise across nuclear energy, mining and technology including, IsoEnergy, Tembo Capital, BHP, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs and Veriten",
     "publisher": "IsoEnergy (SEC filing)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_companies",
-     "day": "2026-12-21"
+     "by": "second reader, uranium 4",
+     "day": "2026-12-22"
     },
     "as": "investors"
    },
@@ -1133,16 +1133,16 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Recovers uranium from abandoned mine waste under the only NRC licence for that work at many sites, and plans a uranium mill at Lisbon Valley, Utah, the first new conventional one in the United States in over four decades.",
+    "value": "Holds the only NRC license to recover uranium from abandoned mine waste at many sites. It plans a uranium mill at Lisbon Valley, Utah, on a BHP site that it does not own: it has a memorandum of understanding and access to the site, and is still weighing whether to buy it. Its memorandums are not binding.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/0001997377/000127956926001147/ex991.htm"
     ],
-    "said": "plans to develop its Critical Mineral Recycling Facility at the BHP-owned Lisbon Valley Mill site in San Juan County, Utah ... The proposed facility would be the first new conventional uranium processing facility in the United States in more than four decades ... DISA Uranium holds the only U.S. Nuclear Regulatory Commission (NRC) license to treat and recover AUM waste across multiple sites",
+    "said": "plans to develop its Critical Mineral Recycling Facility at the BHP-owned Lisbon Valley Mill site in San Juan County, Utah. Under a Memorandum of Understanding (MOU) and site access agreement with BHP Legacy Assets and Rio Algom Mining LLC, DISA Uranium is evaluating a potential acquisition and redevelopment of the site. ... DISA Uranium holds the only U.S. Nuclear Regulatory Commission (NRC) license to treat and recover AUM waste across multiple sites ... the non-binding nature of the MOUs",
     "publisher": "IsoEnergy (SEC filing)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_companies",
-     "day": "2026-12-21"
+     "by": "second reader, uranium 4",
+     "day": "2026-12-22"
     },
     "as_of": "2026-12-14"
    }

@@ -1189,54 +1189,6 @@
    }
   },
   {
-   "name": "wk26",
-   "figure": "3,703",
-   "what": "Weekly exports, mean of the four weeks to 11 December 2026, thousand barrels a day",
-   "how": "(a+b+c+d)/4",
-   "in": {
-    "a": [
-     "wex",
-     "2026-11-20"
-    ],
-    "b": [
-     "wex",
-     "2026-11-27"
-    ],
-    "c": [
-     "wex",
-     "2026-12-04"
-    ],
-    "d": [
-     "wex",
-     "2026-12-11"
-    ]
-   }
-  },
-  {
-   "name": "wk25",
-   "figure": "3,971",
-   "what": "Weekly exports, mean of the four weeks to 12 December 2025, thousand barrels a day",
-   "how": "(a+b+c+d)/4",
-   "in": {
-    "a": [
-     "wex",
-     "2025-11-21"
-    ],
-    "b": [
-     "wex",
-     "2025-11-28"
-    ],
-    "c": [
-     "wex",
-     "2025-12-05"
-    ],
-    "d": [
-     "wex",
-     "2025-12-12"
-    ]
-   }
-  },
-  {
    "name": "sprytd",
    "figure": "150.1",
    "what": "Fall in the strategic reserve, 26 December 2025 to 11 December 2026, million barrels",
@@ -2202,6 +2154,215 @@
      "all"
     ]
    }
+  },
+  {
+   "name": "suez7",
+   "figure": "8.60",
+   "what": "The same for 7 December 2026 with the freight USD 9.30 lower, for a Suezmax, USD a barrel",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "left7"
+    ],
+    "b": [
+     9.3,
+     "S16"
+    ]
+   }
+  },
+  {
+   "name": "suez8",
+   "figure": "14.14",
+   "what": "The same for 8 December 2026 with the freight USD 9.30 lower, for a Suezmax, USD a barrel",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "left8"
+    ],
+    "b": [
+     9.3,
+     "S16"
+    ]
+   }
+  },
+  {
+   "name": "suez9",
+   "figure": "8.76",
+   "what": "The same for 9 December 2026 with the freight USD 9.30 lower, for a Suezmax, USD a barrel",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "left9"
+    ],
+    "b": [
+     9.3,
+     "S16"
+    ]
+   }
+  },
+  {
+   "name": "suez10",
+   "figure": "4.07",
+   "what": "The same for 10 December 2026 with the freight USD 9.30 lower, for a Suezmax, USD a barrel",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "left10"
+    ],
+    "b": [
+     9.3,
+     "S16"
+    ]
+   }
+  },
+  {
+   "name": "suez11",
+   "figure": "2.36",
+   "what": "The same for 11 December 2026 with the freight USD 9.30 lower, for a Suezmax, USD a barrel",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "left11"
+    ],
+    "b": [
+     9.3,
+     "S16"
+    ]
+   }
+  },
+  {
+   "name": "suezh",
+   "figure": "0.95",
+   "what": "The least of the five Suezmax days, 11 December, if the crude is bought at Houston, USD a barrel",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "suez11"
+    ],
+    "b": [
+     "hou"
+    ]
+   }
+  },
+  {
+   "name": "apr",
+   "figure": "1,505",
+   "what": "Gulf Coast exports, April less September 2026, thousand barrels a day",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "exg",
+     "2026-04"
+    ],
+    "b": [
+     "exg",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "name": "overe",
+   "figure": "12",
+   "what": "What firms expect at the end of 2027 over the price a new well needs, USD a barrel",
+   "how": "a-b",
+   "in": {
+    "a": [
+     79,
+     "S4"
+    ],
+    "b": [
+     67,
+     "S79"
+    ]
+   }
+  },
+  {
+   "name": "spro",
+   "figure": "2.4",
+   "what": "Smaller loans outside the 172 million: BP America's part of the hurricane loan and the Lake Charles refinery's, at most, million barrels",
+   "how": "a+b/1000000",
+   "in": {
+    "a": [
+     2,
+     "S143"
+    ],
+    "b": [
+     400000,
+     "S144"
+    ]
+   }
+  },
+  {
+   "name": "as9",
+   "figure": "1,544",
+   "what": "South Korea, Japan, Thailand and India together, September 2026, thousand barrels a day",
+   "how": "a+b+c+d",
+   "in": {
+    "a": [
+     629,
+     "S20"
+    ],
+    "b": [
+     379,
+     "S20"
+    ],
+    "c": [
+     313,
+     "S20"
+    ],
+    "d": [
+     223,
+     "S20"
+    ]
+   }
+  },
+  {
+   "name": "as8",
+   "figure": "1,028",
+   "what": "South Korea, Japan, Thailand and India together, August 2026, thousand barrels a day",
+   "how": "a+b+c+d",
+   "in": {
+    "a": [
+     388,
+     "S20"
+    ],
+    "b": [
+     389,
+     "S20"
+    ],
+    "c": [
+     184,
+     "S20"
+    ],
+    "d": [
+     67,
+     "S20"
+    ]
+   }
+  },
+  {
+   "name": "as5",
+   "figure": "2,212",
+   "what": "South Korea, Japan, Thailand and India together, May 2026, thousand barrels a day",
+   "how": "a+b+c+d",
+   "in": {
+    "a": [
+     829,
+     "S20"
+    ],
+    "b": [
+     1084,
+     "S20"
+    ],
+    "c": [
+     170,
+     "S20"
+    ],
+    "d": [
+     129,
+     "S20"
+    ]
+   }
   }
  ],
  "counts": [],
@@ -2235,10 +2396,6 @@
    "why": "No claim of absence; the sentence names the paper."
   },
   {
-   "said": "The bank's releases do not name the port",
-   "why": "S43, S44 and S56 say a crude oil export terminal in deep waters off the coast of Texas and give no name; S146, the bank's review, names Texas GulfLink."
-  },
-  {
    "said": "LOOP LLC | Private; Shell 46%",
    "why": "S127, the state's authority, says in its own words: the first and so far only operational deepwater crude oil export and import terminal in North America. S94 gives 46%, S95 41% and 10%; no passage names another holder."
   },
@@ -2253,10 +2410,6 @@
   {
    "said": "The releases of the Japanese bank do not name the port",
    "why": "S43, S44 and S56 say a crude oil export terminal in deep waters off the coast of Texas and give no name; S146, the bank's review, names Texas GulfLink."
-  },
-  {
-   "said": "No page cited gives what any of them earns",
-   "why": "S18, S77, S114, S115, S116, S129, S130 and S131 searched for revenue, sales, turnover and export: funding rounds, products and kinds of customer only."
   },
   {
    "said": "Neither Blue Marlin's nor Texas GulfLink's customers",
