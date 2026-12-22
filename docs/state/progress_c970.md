@@ -5,7 +5,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
-0. Live, each with 0 differences in 29 pages: landings 1 to 22 (the last at 22:20 UTC, 22 December).
+0. Live, each with 0 differences in 29 pages: landings 1 to 22 (the last at 22:20 UTC, 22 December); 23 merged at 22:49.
 0a. **The driver** (`runs/c970/drive.sh <in flight> <gate running> <last>`, log `runs/c970/drive.log`) does steps 1 by itself since 20:19 UTC on
    22 December and stops, with the reason, at the first thing not clean. It pushes nothing from 13:10 to 16:15 UTC. Start it again after a stop.
 0b. **In order: 23 to 61,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land61` holds the
@@ -19,7 +19,9 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 3. **The health gate is open** since GitHub's run of 22 December (0 failed tables; `python warehouse/metadata/build_status.py --gate`
    exit 0 at 18:09 UTC). Look again after each day's push, about 18:10 UTC.
 4. `warehouse/thesis/warehouse_catalog.csv.gz` (`runs/c905/dump_catalog.py`).
-5. The oil reserve (Part 1, item 1): no fetch by hand is needed (below); read the table again before the post of 30 December.
+5. **Register the nightly task again after a run has ended** (session 30071, normal priority): from the data machine,
+   `powershell -ExecutionPolicy Bypass -File <this branch's checkout>/scripts/register_data_machine_daily.ps1 -Root <the main checkout>`.
+6. The oil reserve (Part 1, item 1): no fetch by hand is needed (below); read the table again before the post of 30 December.
 
 ## 21 December
 
@@ -289,3 +291,8 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 22:40 30070, landing 61: session 30047 stopped telling a total for a region that holds under nine tenths of an event's hours, and the public
   replication of those pages still told it. The method note now states the rule and the replication follows it: every figure agrees
   again. The gate cannot see this one: its tests run before the site's packages are installed.
+- 22:47 30071, landing 61: **a second reason the nightly run is slow.** Task Scheduler's default priority gives the run and all it starts low
+  disk and memory priority. Beside this chain's gate and three other windows, the archive step of one table read 712 MB in 55 minutes; set to
+  normal while it ran (`runs/c970/prio.ps1`, nothing stopped), it read 753 MB in the next 15 seconds. The script that registers the task now
+  asks for normal priority. Still to do: register it once tonight's run has ended.
+- 23:00 Redivis: `eia_nuclear_outages_generator_daily` was archived and not uploaded, its free 10 GB being full. As on earlier nights; Samuel's to settle.
