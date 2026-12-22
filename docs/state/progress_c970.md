@@ -5,18 +5,17 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
-0. Live: landing 1 (23:33 UTC) and landing 2 (00:20 UTC, 22 December), each 0 differences in 29 pages.
-1. In its gate: landing 3 (`wip/c970-land3`, checked out in `erw-c970b`): the Digest block, and the three nights' page files
-   of 18 to 20 December that the main checkout holds. When it lands, `git pull --rebase` there leaves nothing to push.
+0. Live: landings 1 (23:33 UTC), 2 (00:20 UTC, 22 December) and 3 (02:20 UTC), each 0 differences in 29 pages. The main
+   checkout is at main and has nothing to push.
+1. In its gate: landing 4 (`wip/c970-land4` at `094ecd9252`, checked out in `erw-c970b`; log `runs/c970/gate4.log`).
 2. Waiting, in this order, each its own gate (`runs/c970/gate.sh`, from a full checkout: it refuses a sparse one) and
-   landing, each branch holding the ones before it: `wip/c970-land4`, `5`, `6`, `7`, `8`, `9`, `11`, `12`, `13`, `10`, `14`.
+   landing, each branch holding the ones before it: `wip/c970-land5`, `6`, `7`, `8`, `9`, `11`, `12`, `13`, `10`, `14`.
    The local branches `task/c970-land-N` are merged forward; push each to its `wip/` name before its gate. After gate 13,
    `site/scripts/check-390.mjs` on its own build: the grid pages must read 390/390.
 3. **By 17:00 UTC on 22 December, landings 10 and 14 must be on main**, or these four new tables must be set aside from
    `warehouse/output` of the main checkout first: `queue_outcomes_annual`, `home_solar_net_metering_annual`,
    `eia_uranium_supply_annual`, `eia_biofuels_supply_monthly`. A table the coverage rules do not know stops the nightly run.
-4. After landing 14: pull the main checkout; `scripts/register_data_machine_daily.ps1` again (20 hours, `--wait 240`; before
-   17:00 UTC); then the live-set load with the IEA prune (`load.py --prune --dry-run` first: it refuses while this machine's
+4. After landing 14: pull the main checkout; then the live-set load with the IEA prune (`load.py --prune --dry-run` first: it refuses while this machine's
    tables are not the ones coverage describes; `runs/c900/sources_diff.py` must show the IEA row as the only extra); then
    `warehouse/thesis/warehouse_catalog.csv.gz` (`runs/c905/dump_catalog.py`).
 5. The oil reserve (Part 1, item 1) on or after 23 December.
@@ -113,3 +112,12 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   `/congestion` for CAISO (29 November), `/conditions` for ERCOT (30 November). Landing 3 carries the mend of all four: the
   Digest block says it is paused, and the three others get the nights' files, which reach 20 and 21 December. The other old
   dates are of documents or past events. To do after landing 3: run the scan again.
+- 01:38 Gate 3 passed (gate 0, values 0, hand checks 0). 02:17 **Landing 3 merged** (`59d2dd4599`, run 50946551966), Vercel
+  `success` 02:20:47, after snapshot 02:20:55: **0 differences in 29 pages**. The scan for stopped blocks run again: the
+  Digest says it is paused, `/forecast`, `/congestion` and `/conditions` are current.
+- 01:58 Gate 4's first try stopped on one test: only named modules may read `large_load_rules.json`, and the utilities'
+  filings block (a server component) was not named. Named, with a check that it stays on the server; merged forward to
+  every later branch. The 107 test files that walk the tree were run on the last branch: no other failure.
+- 02:22 **The nightly task registered again** (ruling 24): stopped after 20 hours, waits 4 hours for the data lock, not 1.
+  Its start stays 09:00 local, 17:00 UTC: the script's own default is 10:00, so it was run with `-At 09:00`. The task as it
+  was is kept on this machine (`runs/c970/task_before.xml`).
