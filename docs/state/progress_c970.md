@@ -6,9 +6,9 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 ## If this window stops here (kept current)
 
 0. Live, each with 0 differences in 29 pages: landings 1 to 17 (the last at 12:17 UTC, 22 December).
-0b. **In order after 16:15 UTC on 22 December, once GitHub's daily run has pushed:** 18 to 24 (gated clean),
-   then 25 to 53, the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land53` holds the commits of all; each is gated
-   in its turn from its own branch (`task/c970-land-25` to `-53` on the data machine; the session numbers are below).
+0b. **In order after 16:15 UTC on 22 December, once GitHub's daily run has pushed:** 18 to 25 (gated clean),
+   then 26 to 56, the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land56` holds the commits of all; each is gated
+   in its turn from its own branch (`task/c970-land-26` to `-56` on the data machine; the session numbers are below).
 1. The steps are scripts (`runs/c970/` on the data machine): `cycle.sh <gated N>` lands N; `both.sh <N> - 560` waits, takes the after snapshot and
    compares; `next_gate.sh <gated N> <next X>` merges N into X, pushes X and starts its gate. Each stops at the first thing not clean.
 2. After it, on the main that holds the daily run's push: the lines of `energy_projects` in `coverage.csv`, `docs/coverage.md`,
@@ -246,6 +246,11 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   - 52 (30060): the seven big grids named in the network picture; a chosen grid's own figure first on its exchange view. The names were
     tried in a small page with the site's own library, at 748 and 358 px: all seven can be read at both.
   - 53 (30061): a scale under the demand heat map; no column of zeros on `/companies`; "603 tables, 177,250,145 rows".
+  - 54 (30062): the names at the ends of two lines that end together stand apart (`/map?tab=queues`).
+  - 55 (30063): no page names the master plan's numbering, a server's setting or a to-do; the deals tracker draws no form while held.
+  - 56 (30065): the car game answers first, in a sentence ("Yes, on the cars' prices and their fuel alone. ... $3,887 better off").
+- **Written and not to be landed before question 4 is answered: `wip/c970-search-tag`** (session 30064, row C990-4): a page's "stay away" tag
+  for search engines follows its release line; the four open demos keep theirs. No `robots.txt` or site map in it yet.
 - Row FW18 (one verb for the two CO2 rows) is closed by its own default: asked on 10 December, "the words stay as they are".
 - Row 39 (the demos) is built on `wip/c970-demos` and **not** landed: those four pages are open, and a landing may move nothing on an open
   page. Question 5 of the review page.
