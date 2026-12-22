@@ -913,6 +913,20 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertFalse(R.title_of_a_moment("Net crude imports fell below zero for one week in April 2026", s))
         self.assertFalse(R.title_of_a_moment("Net crude imports fell", s))
 
+    def test_a_measurement_is_weighed_after_the_acts_of_its_rank(self):
+        import events as EV
+        self.assertTrue(SY.is_count("UK customs counted 7.23 million tonnes of wood pellets from the United States in 2025, worth GBP 1.32 billion."))
+        self.assertTrue(SY.is_count("The D3 RIN index price averaged USD 2.34 in 2025, down from USD 3.12 in 2024."))
+        for act in ("Drax closed two of its seven US pellet plants by the end of 2025.", "Centrus reported that its orders had more than doubled; it signed contracts.", "FERC found that CAISO's rules appear to be unjust or unreasonable.",
+                    "Enphase Energy said it would cut about 12 percent of its staff, some 320 people."):
+            self.assertFalse(SY.is_count(act), act)
+        row = lambda d, t, i: {"date": d, "text": {"text": t, "sources": [i]}}      # noqa: E731
+        got = [row("2026-03-02", "Customs counted 7 million tonnes.", "S1"), row("2026-03-01", "Drax closed two plants.", "S2")]
+        offered = [{"date": "2026-03-02", "rank": 1, "ids": ["S1"]}, {"date": "2026-03-01", "rank": 1, "ids": ["S2"]}]
+        self.assertEqual([x["date"] for x in EV.keep_first_rank(got, offered, 1, must=set())], ["2026-03-02"])
+        self.assertEqual([x["date"] for x in EV.keep_first_rank(got, offered, 1, must=set(), light=SY.is_count)], ["2026-03-01"])
+        self.assertEqual([x["date"] for x in EV.keep_first_rank(got, offered, 1, must={"Customs counted 7 million tonnes."}, light=SY.is_count)], ["2026-03-02"])
+
     def test_a_sum_of_two_series_of_notes(self):
         import run as R
         t = "closed the sale of $1 billion aggregate principal amount of Senior Notes due 2036 and $750 million aggregate principal amount due 2056"

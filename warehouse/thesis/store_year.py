@@ -246,5 +246,19 @@ def policy(changed, actions, fact, by_src, log, most=14):
     return actions, keep
 
 
+_MEASURED = re.compile(r"\b(?:counted|averaged|found that the (?:share|number|cost|price)|came from|carried a|made [\d,.]+ [GMT]Wh|rose|fell|grew|stood at|estimated|assume"
+                       r"|(?:said|reported|wrote) (?:that )?[^.]*\b(?:averaged|rose|fell|cost))\b")
+_ACTED = re.compile(r"\b(?:agree|b[ou]+ght|buy|s[eo]ld|sell|clos|sign|filed|sued|announce|beg[au]n|open|issue|approv|vacat|complet|start|raise|cut|launch|took|pric(?:ed|ing) an?|merge|acqui|won\b|lost|reject|grant"
+                    r"|propos|authoriz|designat|end(?:ed|s)\b|stop|purchas|buil[dt]|licen[sc]|export(?:ed)? its first|contract|commit|invest|bankrupt|adding|execut|gave up|waive|ask|set\b|sent\b|join|put into|in service"
+                    r"|enter|plac|order|default|dumped|unjust|qualify|record\b)")
+
+
+def is_count(what):
+    """Is a line of the year a measurement (a customs count, a price averaged over a quarter) and no act of anyone? Six readers of the last
+    tries: "a statistic, not an event". It is weighed after the acts of its own rank, so that it stands where there is room."""
+    first = re.split(r"(?<=[a-z\d)])\. (?=[A-Z])", str(what or ""))[0]
+    return bool(_MEASURED.search(first)) and not _ACTED.search(first)
+
+
 def _day(d):
     return dt.date.fromisoformat((d + "-15" if len(d) == 7 else d)[:10])

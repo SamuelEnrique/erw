@@ -1863,7 +1863,7 @@ def quarter(date):
     return date[:4] + (f"Q{(int(date[5:7]) + 2) // 3}" if len(date) >= 7 else "")
 
 
-def keep_first_rank(changed, offered, n=12, rounds=None, weighty=None, must=None):
+def keep_first_rank(changed, offered, n=12, rounds=None, weighty=None, must=None, light=None):
     """The list of the last twelve months, cut to n by weight and not by recency (the verdicts of 10 December: "the list
     is chosen by recency, not weight"). An event of the report is ranked by the stage's event of the same month that
     shares a source with it; one the stage did not find ranks between the second and the third. A line that is a row of
@@ -1872,8 +1872,12 @@ def keep_first_rank(changed, offered, n=12, rounds=None, weighty=None, must=None
 
     `must` (chain 975, a niche with a checked store: both readers of LNG try 4, whose sixteen lines of the first rank were the newest
     sixteen, so that the year began on 13 July and the closing of the Strait of Hormuz was not in it): the texts the store says the
-    year cannot be told without; they stand, and the places left go to the first rank a quarter at a time."""
+    year cannot be told without; they stand, and the places left go to the first rank a quarter at a time. `light` says of a text that
+    it is a measurement and no act: it is weighed after the acts of its rank."""
     def rank(x):
+        return weight(x) + (0.25 if light is not None and light(x["text"].get("text")) else 0)
+
+    def weight(x):
         ids = set(x["text"].get("sources") or [])
         hit = [effective_rank(e) for e in offered if e["date"][:7] == x["date"][:7] and ids & set(e["ids"])]
         if any(isinstance(row.get("date"), str) and row["date"][:7] == x["date"][:7] and ids & set(row.get("sources") or []) for row in rounds or []):

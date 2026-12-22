@@ -6574,7 +6574,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
               # chain 845: with the stage's events the list is cut by weight, not by recency (events.keep_first_rank);
               # chain 875 (cause B of docs/state/c875/missing_year.md: with 25 events of the niche's first and second rank
               # standing, the cut at 14 left out events the report's own Policy and Risks name): at most 20
-              "changed": ev.keep_first_rank(told_in_capital(changed, rounds, log, must_) if owned else changed, r.year_events, OWNED_YEAR_MOST if owned else YEAR_MOST, rounds, weighty, must_ if owned else None) if getattr(r, "year_events", None) else changed[:10]}
+              "changed": ev.keep_first_rank(told_in_capital(changed, rounds, log, must_) if owned else changed, r.year_events, OWNED_YEAR_MOST if owned else YEAR_MOST, rounds, weighty, must_ if owned else None, sy_.is_count if owned else None) if getattr(r, "year_events", None) else changed[:10]}
     told_twice = sentences(timing["text"]["text"]) if owned and timing["evidence"] else []
     if told_twice:
         # chain 975 (geothermal, EV and pellets: the stage's paragraph said again in the evidence under it, nearly word for
