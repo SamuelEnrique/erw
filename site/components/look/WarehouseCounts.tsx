@@ -36,8 +36,8 @@ export function WarehouseCounts({ status, site, more, size = "lg" }: WarehouseCo
             <dd className="m-0 font-mono text-[22px] leading-tight text-ink tabular-nums">{n(status.all.tables)}</dd>
           </div>
           <div className="flex flex-col" data-warehouse-count="public">
-            <dt className="text-xs text-muted">Public: tables, rows</dt>
-            <dd className="m-0 font-mono text-[22px] leading-tight text-ink tabular-nums">{n(status.public.tables)}, {n(status.public.rows)}</dd>
+            <dt className="text-xs text-muted">Public</dt>
+            <dd className="m-0 font-mono text-[22px] leading-tight text-ink tabular-nums">{n(status.public.tables)} <span className="font-sans text-sm text-muted">tables,</span> {n(status.public.rows)} <span className="font-sans text-sm text-muted">rows</span></dd>
           </div>
         </dl>
       ) : (
