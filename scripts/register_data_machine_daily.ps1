@@ -5,7 +5,7 @@
 #   powershell -ExecutionPolicy Bypass -File scripts\register_data_machine_daily.ps1 -Disabled   registers it switched off
 #
 # What it registers: one task, "ERW data machine daily", that runs, every day at 10:00 local time,
-#   warehouse/run_data_machine.sh under warehouse/lock.py run (the data lock, waiting up to 60 minutes for it)
+#   warehouse/run_data_machine.sh under warehouse/lock.py run (the data lock, waiting up to 4 hours for it: GitHub's daily run ended between 17:42 and 18:58 UTC in the week to 21 December 2026)
 # from the checkout that holds the tables and the saved workbooks, its output appended to runs\data_machine_daily.out.
 # It is the command of docs/machines.md, "The data machine's daily run" (session 149): 10:00 Pacific is 17:00 UTC in
 # summer and 18:00 UTC in winter, both after the GitHub runner's daily run (14:00 UTC, the lock held until about 16:00).
@@ -61,7 +61,7 @@ if (-not $counted -and -not $Disabled) {
 
 # Git Bash paths: C:\Users\x\erw -> /c/Users/x/erw
 $unixRoot = "/" + $Root.Substring(0, 1).ToLower() + ($Root.Substring(2) -replace "\\", "/")
-$inner = "cd '$unixRoot' && GCM_INTERACTIVE=never GIT_TERMINAL_PROMPT=0 .venv/Scripts/python.exe warehouse/lock.py run --task 'data machine daily' --wait 60 -- bash warehouse/run_data_machine.sh >> runs/data_machine_daily.out 2>&1"
+$inner = "cd '$unixRoot' && GCM_INTERACTIVE=never GIT_TERMINAL_PROMPT=0 .venv/Scripts/python.exe warehouse/lock.py run --task 'data machine daily' --wait 240 -- bash warehouse/run_data_machine.sh >> runs/data_machine_daily.out 2>&1"
 $argument = '-lc "' + $inner + '"'
 
 $user = [Security.Principal.WindowsIdentity]::GetCurrent().Name

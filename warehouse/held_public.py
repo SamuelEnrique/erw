@@ -42,6 +42,7 @@ import io
 import json
 import os
 import re
+import subprocess
 import sys
 import zipfile
 
@@ -206,7 +207,12 @@ def csv_sequences(text):
 # ----------------------------------------------------------------------------------------------------- the public files
 
 def public_files(root=ROOT, only=None):
-    """Every file a visitor can reach or download, as paths from the root."""
+    """Every file a visitor can reach or download, as paths from the root. The repository is public, so what git holds of
+    runs/ is public too: it is read when `only` names it (session 30008), as git lists it, since the folder on a machine
+    holds far more than was ever committed."""
+    if only and any(o.split("/")[0] == "runs" for o in only):
+        got = subprocess.run(["git", "ls-files", "-z", "--", "runs"], cwd=root, capture_output=True, check=True).stdout.decode("utf-8")
+        yield from (p for p in got.split("\0") if p.lower().endswith(DOC_EXT) and any(o in p for o in only) and os.path.exists(os.path.join(root, p)))
     for top in PUBLIC:
         for base, dirs, files in os.walk(os.path.join(root, *top.split("/"))):
             dirs[:] = [d for d in dirs if d not in ("node_modules", "__pycache__", ".venv", "tests", "dist", "build") and not d.endswith(".egg-info")]
@@ -427,12 +433,16 @@ def is_known(f, lines):
 def check(root=ROOT, tables=None, only=None, log=print, live=True):
     """Every find: [{where, table, held, how, figures, example}]. `tables`: the folder of the warehouse's tables, or None."""
     held = held_tables(root)
+    # session 30008 (chain 970, row C980-3): the tables of analysis_internal/ stand in no coverage file, so they were never
+    # looked for. Each is internal, whoever wrote it.
+    for path in sorted(glob.glob(os.path.join(tables, "analysis_internal", "*.csv"))) if tables else ():
+        held["analysis_internal/" + os.path.basename(path)[:-4]] = "internal"
     pubs = publishers(root)
     finds = []
     pub = Public(root, only)
     for name, head in pub.headers.items():
         for t, kind in held.items():
-            if re.search(rf"(?<![A-Za-z0-9_]){re.escape(t)}(?![A-Za-z0-9_])", head.split("\n")[0]) and whole_table(kind, pubs.get(t)):
+            if re.search(rf"(?<![A-Za-z0-9_]){re.escape(t.split("/")[-1])}(?![A-Za-z0-9_])", head.split("\n")[0]) and whole_table(kind, pubs.get(t)):
                 finds.append(dict(where=name.split(":")[0], table=t, held=kind, how="named", figures=1, example=head.split("\n")[0][:160]))
     read = skipped = 0
     log(f"held_public: the public files read ({pub.files})")
@@ -467,7 +477,11 @@ def main(argv=None):
     ap.add_argument("--list", action="store_true")
     a = ap.parse_args(argv)
     tables = a.tables if os.path.isdir(a.tables) and glob.glob(os.path.join(a.tables, "*.csv")) else None
-    finds = check(ROOT, tables, [x for x in a.only.split(",") if x] or None)
+    only = [x for x in a.only.split(",") if x] or None
+    if only and next(iter(public_files(ROOT, only)), None) is None:      # session 30008: "0 public files read" passed as an answer
+        print(f"held_public: --only {a.only} names no public file; nothing was checked")
+        return 2
+    finds = check(ROOT, tables, only)
     if a.write_known:
         for x in finds if a.list else ():
             print(f"NEW   {x['where']} | {x['table']} ({x['held']}) | {x['how']} {x['figures']} | {x['example']}")

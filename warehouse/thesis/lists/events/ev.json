@@ -1,0 +1,877 @@
+{
+ "version": 1,
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "built": "2026-12-18",
+ "built_from": [
+  "docs/state/c930/reports/ev_try1.md",
+  "docs/state/c930/reports/ev_try2.md",
+  "docs/state/c930/reports/ev_try3.md",
+  "docs/state/c930/reports/ev_try4.md",
+  "docs/state/c930/reports/ev_try5.md",
+  "docs/state/c950/event_faults_c945.json"
+ ],
+ "events": [
+  {
+   "date": "2026-12-08",
+   "what": "Electrify America said Volkswagen's 10-year, USD 2 billion investment commitment under its 2016 diesel settlement has ended and that it will keep expanding, with a 24-charger site planned in Orlando.",
+   "kind": "other",
+   "rank": 3,
+   "parties": "Electrify America",
+   "sources": [
+    {
+     "url": "https://www.utilitydive.com/news/electrify-america-confirms-life-beyond-vws-10-year-funding-commitment/876707/",
+     "title": "Electrify America confirms life beyond VW's 10-year funding commitment",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/ev_try5.md",
+   "said": "Electrify America said Volkswagen's 10-year, USD 2 billion investment commitment under its 2016 diesel settlement has ended and that it will keep expanding, with a 24-charger site planned in Orlando.",
+   "told_in": [
+    "docs/state/c930/reports/ev_try5.md",
+    "docs/state/c930/reports/ev_try2.md"
+   ],
+   "state": {
+    "is": "open",
+    "by": "planned"
+   }
+  },
+  {
+   "date": "2026-11-18",
+   "what": "IONNA had over 220 locations and offered Tesla drivers Autocharge at up to 400 kW, with a 22-bay Rechargery in Westminster, California.",
+   "kind": "other",
+   "rank": 3,
+   "parties": "IONNA; Tesla",
+   "sources": [
+    {
+     "url": "https://www.ionna.com/news/ionna-and-automaker-partners-prove-network-scale-with-multiple-cross-country-road-trips/",
+     "title": "IONNA and Automaker Partners Prove Network Scale with Multiple Cross-Country Road Trips, IONNA, 18 November 2026",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try2.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "company release"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/ev_try2.md",
+   "said": "IONNA had over 220 locations and offered Tesla drivers Autocharge at up to 400 kW, with a 22-bay Rechargery in Westminster, California.",
+   "told_in": [
+    "docs/state/c930/reports/ev_try2.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "had"
+   }
+  },
+  {
+   "date": "2026-11-09",
+   "what": "EVgo's third quarter: network throughput rose 8% to 103 GWh and it added 160 DC fast charging stalls, while average daily throughput per stall on its public network fell to 283 kWh from 295 kWh a year earlier and revenue was USD 91.4 million against USD 92.3 million; it gave 2026 revenue of USD 375 million to USD 400 million and 1,075 to 1,275 new stalls.",
+   "kind": "other",
+   "rank": 3,
+   "parties": "EVgo",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000032/exhibit991evgoearningsrele.htm",
+     "title": "EVgo Inc. Reports Third Quarter 2026 Results",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "SEC filing"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/ev_try5.md",
+   "said": "EVgo's third quarter: network throughput rose 8% to 103 GWh and it added 160 DC fast charging stalls, while average daily throughput per stall on its public network fell to 283 kWh from 295 kWh a year earlier and revenue was USD 91.4 million against USD 92.3 million; it gave 2026 revenue of USD 375 million to USD 400 million and 1,075 to 1,275 new stalls.",
+   "told_in": [
+    "docs/state/c930/reports/ev_try5.md",
+    "docs/state/c930/reports/ev_try4.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "rose"
+   }
+  },
+  {
+   "date": "2026-11-02",
+   "what": "LS Power Equity Advisors, which holds about 56% of EVgo's combined voting power, proposed in a non-binding letter to buy the Class A shares it does not own for USD 2.00 a share in cash; EVgo's board set up a special committee of independent directors and has made no decision.",
+   "kind": "acquisition or merger",
+   "rank": 3,
+   "parties": "LS Power Equity Advisors; EVgo",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000027/exhibit991pressrelease2026.htm",
+     "title": "EVGO CONFIRMS RECEIPT OF UNSOLICITED AND NON-BINDING TAKE PRIVATE PROPOSAL",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "SEC filing"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000027/lspower-proposalletter.htm",
+     "title": "LS Power proposal letter to the Board of Directors of EVgo Inc., November 2, 2026 (Form 8-K Exhibit 99.2)",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try4.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "SEC filing"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000032/exhibit991evgoearningsrele.htm",
+     "title": "EVgo Inc., Form 8-K Exhibit 99.1, EVgo Inc. Reports Third Quarter 2026 Results (9 November 2026)",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try3.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "SEC filing"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/ev_try5.md",
+   "said": "LS Power Equity Advisors, which holds about 56% of EVgo's combined voting power, proposed in a non-binding letter to buy the Class A shares it does not own for USD 2.00 a share in cash; EVgo's board set up a special committee of independent directors and has made no decision.",
+   "told_in": [
+    "docs/state/c930/reports/ev_try5.md",
+    "docs/state/c930/reports/ev_try4.md",
+    "docs/state/c930/reports/ev_try3.md",
+    "docs/state/c930/reports/ev_try2.md"
+   ],
+   "state": {
+    "is": "open",
+    "by": "proposed"
+   }
+  },
+  {
+   "date": "2026-10-01",
+   "what": "Unleashing American Energy and Economic Prosperity; Rural Energy for America Program (REAP) (Rural Business-Cooperative Service, Department of Agriculture): Final rule makes electric vehicle chargers and charging stations ineligible for REAP projects.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 3,
+   "parties": "Rural Business-Cooperative Service, Department of Agriculture",
+   "sources": [
+    {
+     "url": "https://www.federalregister.gov/documents/2026/10/01/2026-20178/unleashing-american-energy-and-economic-prosperity-rural-energy-for-america-program-reap",
+     "title": "Unleashing American Energy and Economic Prosperity; Rural Energy for America Program (REAP)",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try2.md; its passage is not held here",
+     "retrieved": "",
+     "primary": "agency or regulator"
+    },
+    {
+     "url": "https://www.federalregister.gov/api/v1/documents/2026-20178.json",
+     "title": "Federal Register, Unleashing American Energy and Economic Prosperity; Rural Energy for America Program (REAP) (2026-20178), Rural Business-Cooperative Service, 1 October 2026",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try2.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    },
+    {
+     "url": "https://www.federalregister.gov/documents/full_text/text/2026/10/01/2026-20178.txt",
+     "title": "Federal Register full text of 2026-20178, Rural Energy for America Program (REAP) final rule",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try2.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": true,
+   "from": "docs/state/c930/reports/ev_try2.md",
+   "said": "2026-10-01 Rural Business-Cooperative Service, Department of Agriculture: Unleashing American Energy and Economic Prosperity; Rural Energy for America Program (REAP) | why: Final rule makes electric vehicle chargers and charging stations ineligible for REAP projects",
+   "told_in": [
+    "docs/state/c930/reports/ev_try2.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "Final rule"
+   }
+  },
+  {
+   "date": "2026-09",
+   "what": "The North Carolina Department of Transportation awarded USD 14.4 million from the state's NEVI share to eight businesses to build and run charging stations at 14 locations.",
+   "kind": "loan, guarantee, award or programme",
+   "rank": 3,
+   "parties": "",
+   "sources": [
+    {
+     "url": "https://www.ncdot.gov/news/press-releases/Pages/2026/2026-09-11-ncdot-round-2-nevi-awards.aspx",
+     "title": "North Carolina Department of Transportation, NCDOT Awards Funds for Electric Vehicle Charging Stations Along Major Travel Corridors",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try3.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/ev_try3.md",
+   "said": "The North Carolina Department of Transportation awarded USD 14.4 million from the state's NEVI share to eight businesses to build and run charging stations at 14 locations.",
+   "told_in": [
+    "docs/state/c930/reports/ev_try3.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "awarded"
+   }
+  },
+  {
+   "date": "2026-09-30",
+   "what": "IONNA surpassed 180 live charging sites nationwide and took the top ranking among DC fast chargers in the JD Power 2026 U.S. Electric Vehicle Experience (EVX) Public Charging Study.",
+   "kind": "other",
+   "rank": 3,
+   "parties": "IONNA",
+   "sources": [
+    {
+     "url": "https://www.ionna.com/news/ionna-ranked-1-in-jd-power-study-as-network-more-than-doubles-size-during-2026/",
+     "title": "IONNA Ranked #1 in JD Power Study as Network More than Doubles Size During 2026",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try4.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "company release"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/ev_try4.md",
+   "said": "IONNA surpassed 180 live charging sites nationwide and took the top ranking among DC fast chargers in the JD Power 2026 U.S. Electric Vehicle Experience (EVX) Public Charging Study.",
+   "told_in": [
+    "docs/state/c930/reports/ev_try4.md",
+    "docs/state/c930/reports/ev_try3.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "surpassed"
+   }
+  },
+  {
+   "date": "2026-08-21",
+   "what": "Walmart opened its 100th company-owned and operated EV fast-charging site, at its Supercenter in Monument, Colorado, with its chargers now at 100 stores across 20 states.",
+   "kind": "other",
+   "rank": 3,
+   "parties": "Walmart",
+   "sources": [
+    {
+     "url": "https://corporate.walmart.com/news/2026/08/21/walmart-energizes-100th-store-with-ev-fast-charging-in-monument-co",
+     "title": "Walmart Energizes 100th Store with EV Fast Charging in Monument, CO",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "company release"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/ev_try5.md",
+   "said": "Walmart opened its 100th company-owned and operated EV fast-charging site, at its Supercenter in Monument, Colorado, with its chargers now at 100 stores across 20 states.",
+   "told_in": [
+    "docs/state/c930/reports/ev_try5.md",
+    "docs/state/c930/reports/ev_try2.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "opened"
+   }
+  },
+  {
+   "date": "2026-07-29",
+   "what": "ChargePoint reorganized its operations, cutting its global workforce by approximately 10% at an estimated cost of approximately USD 6 million.",
+   "kind": "other",
+   "rank": 3,
+   "parties": "ChargePoint",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1777393/000177739326000057/chpt-20260728.htm",
+     "title": "ChargePoint Holdings, Inc., Form 8-K (cover page and Item 2.05, reorganization of 29 July 2026)",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try3.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "SEC filing"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/ev_try3.md",
+   "said": "ChargePoint reorganized its operations, cutting its global workforce by approximately 10% at an estimated cost of approximately USD 6 million.",
+   "told_in": [
+    "docs/state/c930/reports/ev_try3.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "reorganized"
+   }
+  },
+  {
+   "date": "2026-06-30",
+   "what": "Revel became part of Voltera, under the combination the two agreed on 26 May 2026, which was to give more than 1,000 charging stalls operational and under development across 11 US metro markets.",
+   "kind": "other",
+   "rank": 3,
+   "parties": "Revel; Voltera",
+   "sources": [
+    {
+     "url": "https://www.volterapower.com/post/voltera-and-revel-announce-combination-to-create-scaled-ev-infrastructure-platform-for-fleet-and-autonomous-mobility",
+     "title": "Voltera and Revel Announce Combination to Create Scaled EV Infrastructure Platform for Fleet and Autonomous Mobility | Voltera Power",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "company release"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/ev_try5.md",
+   "said": "Revel became part of Voltera, under the combination the two agreed on 26 May 2026, which was to give more than 1,000 charging stalls operational and under development across 11 US metro markets.",
+   "told_in": [
+    "docs/state/c930/reports/ev_try5.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "became"
+   }
+  },
+  {
+   "date": "2026-06-30",
+   "what": "The last day on which a charging port could be placed in service and earn the section 30C credit, as the Internal Revenue Service gives the credit's window, 1 January 2023 to 30 June 2026.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 3,
+   "parties": "",
+   "sources": [
+    {
+     "url": "https://www.irs.gov/credits-deductions/alternative-fuel-vehicle-refueling-property-credit",
+     "title": "Alternative Fuel Vehicle Refueling Property Credit | Internal Revenue Service",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    },
+    {
+     "url": "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-act-obbb",
+     "title": "FAQs for modification of sections 25C, 25D, 25E, 30C, 30D, 45L, 45W, AND 179D under Public Law 119-21, 139 Stat. 72 (July 4, 2025), commonly known as the One, Big, Beautiful Bill (OBBB)",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try4.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000032/exhibit991evgoearningsrele.htm",
+     "title": "EVgo Inc. Reports Third Quarter 2026 Results",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try4.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "SEC filing"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+     "title": "EVgo Inc. Form 10-Q for the quarter ended 30 September 2026",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try2.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "SEC filing"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": true,
+   "from": "docs/state/c930/reports/ev_try5.md",
+   "said": "The last day on which a charging port could be placed in service and earn the section 30C credit, as the Internal Revenue Service gives the credit's window, 1 January 2023 to 30 June 2026.",
+   "told_in": [
+    "docs/state/c930/reports/ev_try5.md",
+    "docs/state/c930/reports/ev_try4.md",
+    "docs/state/c930/reports/ev_try2.md"
+   ],
+   "state": {
+    "is": "not known"
+   }
+  },
+  {
+   "date": "2026-04-30",
+   "what": "The Texas Transportation Commission authorized grants for DC fast charging stations in county seats and metropolitan areas under Phase 2 of the state's Electric Vehicle Infrastructure Plan, Texas having been allocated USD 323.08 million in formula funds over five years (minute order 117164).",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 3,
+   "parties": "",
+   "sources": [
+    {
+     "url": "https://www.txdot.gov/content/dam/docs/commission/2026/0430/7.pdf",
+     "title": "Texas Transportation Commission Minute Order 117164, 30 April 2026, with its NEVI Phase 2 DC fast charging request for grant applications",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try2.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": true,
+   "from": "docs/state/c930/reports/ev_try2.md",
+   "said": "The Texas Transportation Commission authorized grants for DC fast charging stations in county seats and metropolitan areas under Phase 2 of the state's Electric Vehicle Infrastructure Plan, Texas having been allocated USD 323.08 million in formula funds over five years (minute order 117164).",
+   "told_in": [
+    "docs/state/c930/reports/ev_try2.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "authorized"
+   }
+  },
+  {
+   "date": "2026-04-14",
+   "what": "IONNA and Circle K agreed to open IONNA Rechargeries at Circle K stores, and more than 40 such locations were online by 30 September 2026.",
+   "kind": "other",
+   "rank": 3,
+   "parties": "IONNA and Circle K",
+   "sources": [
+    {
+     "url": "https://www.ionna.com/news",
+     "title": "EV Charging News, Press and Announcements | IONNA",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "company release"
+    },
+    {
+     "url": "https://www.ionna.com/news/ionna-ranked-1-in-jd-power-study-as-network-more-than-doubles-size-during-2026/",
+     "title": "IONNA Ranked #1 in JD Power Study as Network More than Doubles Size During 2026 | IONNA",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "company release"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/ev_try5.md",
+   "said": "IONNA and Circle K agreed to open IONNA Rechargeries at Circle K stores, and more than 40 such locations were online by 30 September 2026.",
+   "told_in": [
+    "docs/state/c930/reports/ev_try5.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "agreed"
+   }
+  },
+  {
+   "date": "2026-04-14",
+   "what": "IONNA and Circle K agreed that IONNA will take over Circle K's US charging portfolio and convert about 85 existing Circle K charging sites.",
+   "kind": "other",
+   "rank": 3,
+   "parties": "IONNA and Circle K",
+   "sources": [
+    {
+     "url": "https://www.ionna.com/news/ionna-and-circle-k-enter-partnership-to-expand-access-to-ev-charging-in-the-u-s-at-ionna-rechargeries-circle-k/",
+     "title": "IONNA and Circle K Enter Partnership to Expand Access to EV Charging in the U.S. at IONNA Rechargeries @ Circle K, IONNA, 14 April 2026",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try2.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "company release"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/ev_try2.md",
+   "said": "IONNA and Circle K agreed that IONNA will take over Circle K's US charging portfolio and convert about 85 existing Circle K charging sites.",
+   "told_in": [
+    "docs/state/c930/reports/ev_try2.md"
+   ],
+   "state": {
+    "is": "open",
+    "by": "will take over"
+   }
+  },
+  {
+   "date": "2026-02-18",
+   "what": "Rescission of the Greenhouse Gas Endangerment Finding and Motor Vehicle Greenhouse Gas Emission Standards Under the Clean Air Act (Environmental Protection Agency): Rescinds the 2009 endangerment finding and repeals all light-, medium- and heavy-duty vehicle greenhouse gas standards.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 3,
+   "parties": "Environmental Protection Agency",
+   "sources": [
+    {
+     "url": "https://www.federalregister.gov/documents/2026/02/18/2026-03157/rescission-of-the-greenhouse-gas-endangerment-finding-and-motor-vehicle-greenhouse-gas-emission",
+     "title": "Rescission of the Greenhouse Gas Endangerment Finding and Motor Vehicle Greenhouse Gas Emission Standards Under the Clean Air Act",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    },
+    {
+     "url": "https://www.federalregister.gov/d/2026-03157",
+     "title": "Rescission of the Greenhouse Gas Endangerment Finding and Motor Vehicle Greenhouse Gas Emission Standards Under the Clean Air Act",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try3.md; its passage is not held here",
+     "retrieved": "",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": true,
+   "from": "docs/state/c930/reports/ev_try5.md",
+   "said": "2026-02-18 Environmental Protection Agency: Rescission of the Greenhouse Gas Endangerment Finding and Motor Vehicle Greenhouse Gas Emission Standards Under the Clean Air Act | why: Rescinds the 2009 endangerment finding and repeals all light-, medium- and heavy-duty vehicle greenhouse gas standards",
+   "told_in": [
+    "docs/state/c930/reports/ev_try5.md",
+    "docs/state/c930/reports/ev_try3.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "Act"
+   }
+  },
+  {
+   "date": "2026-02-12",
+   "what": "Notice of Proposed Modification of the Waiver of Buy America Requirements for Electric Vehicle Chargers (Federal Highway Administration): Asks whether chargers in federal-aid highway projects need up to 100 percent US-made components.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 3,
+   "parties": "Federal Highway Administration",
+   "sources": [
+    {
+     "url": "https://www.federalregister.gov/documents/2026/02/12/2026-02825/notice-of-proposed-modification-of-the-waiver-of-buy-america-requirements-for-electric-vehicle",
+     "title": "Notice of Proposed Modification of the Waiver of Buy America Requirements for Electric Vehicle Chargers",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try2.md; its passage is not held here",
+     "retrieved": "",
+     "primary": "agency or regulator"
+    },
+    {
+     "url": "https://www.federalregister.gov/api/v1/documents/2026-02825.json",
+     "title": "Federal Register, Notice of Proposed Modification of the Waiver of Buy America Requirements for Electric Vehicle Chargers (2026-02825), Federal Highway Administration, 12 February 2026",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try2.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": true,
+   "from": "docs/state/c930/reports/ev_try2.md",
+   "said": "2026-02-12 Federal Highway Administration: Notice of Proposed Modification of the Waiver of Buy America Requirements for Electric Vehicle Chargers | why: Asks whether chargers in federal-aid highway projects need up to 100 percent US-made components",
+   "told_in": [
+    "docs/state/c930/reports/ev_try2.md"
+   ],
+   "state": {
+    "is": "open",
+    "by": "Notice of Proposed"
+   }
+  },
+  {
+   "date": "2026-02-03",
+   "what": "Consolidated Appropriations Act, 2026 (Public Law 119-75) (Congress): Moves USD 503,756,000 of states' unobligated NEVI formula funds to other highway programs.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 3,
+   "parties": "Congress",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ75/html/PLAW-119publ75.htm",
+     "title": "Consolidated Appropriations Act, 2026 (Public Law 119-75)",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    },
+    {
+     "url": "https://www.congress.gov/crs_external_products/R/HTML/R48996.html",
+     "title": "Implementation of Electric Vehicle Charging Infrastructure Programs: CFI and NEVI",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": true,
+   "from": "docs/state/c930/reports/ev_try5.md",
+   "said": "2026-02-03 Congress: Consolidated Appropriations Act, 2026 (Public Law 119-75) | why: Moves USD 503,756,000 of states' unobligated NEVI formula funds to other highway programs",
+   "told_in": [
+    "docs/state/c930/reports/ev_try5.md",
+    "docs/state/c930/reports/ev_try4.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "Public Law"
+   }
+  },
+  {
+   "date": "2026-01-29",
+   "what": "The Washington State Department of Transportation proposed USD 12.16 million in federal NEVI awards to Electric Era, Energy Northwest, EV Gateway, EVgo and Tesla for 14 stations; only Tesla's two sites have gone ahead to construction.",
+   "kind": "loan, guarantee, award or programme",
+   "rank": 3,
+   "parties": "Tesla; EVgo; Electric Era Technologies, Inc.",
+   "sources": [
+    {
+     "url": "https://wsdot.wa.gov/about/news/2026/wsdot-announces-1216-million-awards-expand-electric-vehicle-charging-across-washington",
+     "title": "Washington State Department of Transportation, WSDOT announces $12.16 million in awards to expand electric vehicle charging across Washington (29 January 2026)",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try3.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    },
+    {
+     "url": "https://wsdot.wa.gov/business-wsdot/grants/zero-emission-vehicle-grants/national-electric-vehicle-infrastructure-grant",
+     "title": "Washington State Department of Transportation, National Electric Vehicle Infrastructure Grant",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try3.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/ev_try3.md",
+   "said": "The Washington State Department of Transportation proposed USD 12.16 million in federal NEVI awards to Electric Era, Energy Northwest, EV Gateway, EVgo and Tesla for 14 stations; only Tesla's two sites have gone ahead to construction.",
+   "told_in": [
+    "docs/state/c930/reports/ev_try3.md"
+   ],
+   "state": {
+    "is": "open",
+    "by": "proposed"
+   }
+  },
+  {
+   "date": "2026-01-23",
+   "what": "A federal court in Seattle entered judgment for 20 states and the District of Columbia, restoring their approved state plans for NEVI money to the standing they had before the Federal Highway Administration's letter of 6 February 2025.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 3,
+   "parties": "",
+   "sources": [
+    {
+     "url": "https://www.wisdoj.gov/PressReleases/NEVI-175-Order-granting-SJ.pdf",
+     "title": "U.S. District Court for the Western District of Washington, State of Washington et al. v. U.S. Department of Transportation et al., No. 2:25-cv-00848-TL, Order on Motions for Summary Judgment (23 January 2026), as posted by the Wisconsin Department of Justice",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try3.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    },
+    {
+     "url": "https://www.congress.gov/crs_external_products/R/HTML/R48996.html",
+     "title": "Implementation of Electric Vehicle Charging Infrastructure Programs: CFI and NEVI",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/ev_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": true,
+   "from": "docs/state/c930/reports/ev_try3.md",
+   "said": "A federal court in Seattle entered judgment for 20 states and the District of Columbia, restoring their approved state plans for NEVI money to the standing they had before the Federal Highway Administration's letter of 6 February 2025.",
+   "told_in": [
+    "docs/state/c930/reports/ev_try3.md",
+    "docs/state/c930/reports/ev_try5.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "approved"
+   }
+  }
+ ],
+ "leads": [],
+ "left_out": [
+  {
+   "date": "2026-11-18",
+   "what": "Alpitronic Americas chose Fort Mill, South Carolina, for a USD 33.94 million, 173,315-square-foot facility to make Hypercharger models including the HYC400 and HYC1000, with 70 new jobs and initial operations expected in February 2027.",
+   "reason": "no primary page among www.sccommerce.com",
+   "pages": [
+    "https://www.sccommerce.com/newsroom/alpitronic-americas-selects-york-county-first-south-carolina-operation"
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/ev_try4.md"
+  },
+  {
+   "date": "2026-01-23",
+   "what": "The US District Court for the Western District of Washington entered judgment for 20 states, the District of Columbia and the Sierra Club and other intervenors, setting aside the FHWA's 6 February 2025 suspension of state NEVI plans and barring the withholding of NEVI funds for any reason not set out in the Infrastructure Investment and Jobs Act or FHWA regulations.",
+   "reason": "no primary page among storage.courtlistener.com",
+   "pages": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.wawd.347944/gov.uscourts.wawd.347944.176.0.pdf"
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/ev_try4.md"
+  },
+  {
+   "date": "2026-01-23",
+   "what": "Judgment in a Civil Case, State of Washington et al. v. U.S. Department of Transportation et al. (2:25-cv-00848-TL) (U.S. District Court for the Western District of Washington): Sets aside FHWA's February 2025 suspension of state NEVI plans and bars withholding their funds.",
+   "reason": "no primary page among storage.courtlistener.com",
+   "pages": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.wawd.347944/gov.uscourts.wawd.347944.176.0.pdf"
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/ev_try4.md"
+  },
+  {
+   "date": "2026-05-26",
+   "what": "Voltera and Revel agreed to combine their charging businesses under the Voltera name, expected to hold more than 1,000 charging stalls across 11 major US markets.",
+   "reason": "no primary page among www.ttnews.com",
+   "pages": [
+    "https://www.ttnews.com/articles/voltera-merge-revel-charging"
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/ev_try3.md"
+  },
+  {
+   "date": "2026-01-13",
+   "what": "Kelley Blue Book estimated 234,000 EVs sold in the fourth quarter of 2025, the lowest quarter since the fourth quarter of 2022, after government-backed sales incentives were revoked at the start of October 2025.",
+   "reason": "no primary page among www.coxautoinc.com",
+   "pages": [
+    "https://www.coxautoinc.com/market-insights/q4-2025-ev-sales/"
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/ev_try3.md"
+  },
+  {
+   "date": "2026-02",
+   "what": "Consolidated Appropriations Act, 2026 (Public Law 119-75) (Congress): Moves USD 503,756,000 of unobligated NEVI formula funds to other highway programs.",
+   "reason": "no primary page among www.everycrsreport.com",
+   "pages": [
+    "https://www.everycrsreport.com/files/2026-06-16_R48996_52bb1b6b928811184d758c79df0b2f46db84ff4c.html"
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/ev_try3.md"
+  },
+  {
+   "date": "2026-02",
+   "what": "The Consolidated Appropriations Act, 2026 (Public Law 119-75) transferred USD 503,756,000 of unobligated NEVI formula funds, USD 75 million meant for the Joint Office of Energy and Transportation and USD 300 million of NEVI's set-aside to other programs.",
+   "reason": "no primary page among www.everycrsreport.com",
+   "pages": [
+    "https://www.everycrsreport.com/files/2026-06-16_R48996_01dffb6c55b8708569e3e10c4df6d7c23d047c09.pdf"
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/ev_try2.md"
+  },
+  {
+   "date": "2026-01",
+   "what": "A federal district court entered a final judgment barring the administration from suspending or revoking approved state NEVI plans or withholding NEVI funds for any reason the Infrastructure Investment and Jobs Act or its regulations do not set out.",
+   "reason": "no primary page among www.everycrsreport.com",
+   "pages": [
+    "https://www.everycrsreport.com/files/2026-06-16_R48996_01dffb6c55b8708569e3e10c4df6d7c23d047c09.pdf"
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/ev_try2.md"
+  },
+  {
+   "date": "2025-12-16",
+   "what": "A coalition of states sued the Department of Transportation over the pause on CFI payments, saying FHWA had approved no new CFI obligations since the pause began.",
+   "reason": "no primary page among www.everycrsreport.com",
+   "pages": [
+    "https://www.everycrsreport.com/files/2026-06-16_R48996_01dffb6c55b8708569e3e10c4df6d7c23d047c09.pdf"
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/ev_try2.md"
+  }
+ ],
+ "passes": [],
+ "gaps": [
+  "2026-12-08 Electrify America said Volkswagen's 10-year, USD 2 billion investment: left open by its own words (planned), and no later held line says what became of it",
+  "2026-11-02 LS Power Equity Advisors, which holds about 56% of: left open by its own words (proposed), and no later held line says what became of it",
+  "2026-06-30 The last day on which a charging port could: told once, and no later held line says where it stands",
+  "2026-04-14 IONNA and Circle K agreed that IONNA will take: left open by its own words (will take over), and no later held line says what became of it",
+  "2026-02-12 Notice of Proposed Modification of the Waiver of Buy: left open by its own words (Notice of Proposed), and no later held line says what became of it",
+  "2026-01-29 The Washington State Department of Transportation proposed USD 12.16: left open by its own words (proposed), and no later held line says what became of it",
+  "missing or stale (a reader's lead): EVgo's third quarter told without the 29% rise in charging revenue (ev_try5 a)",
+  "missing or stale (a reader's lead): Tesla's Supercharger for Business passing 600 stalls missing (ev_try5 a)",
+  "missing or stale (a reader's lead): ChargePoint's first positive EBITDA quarter missing (ev_try5 a)",
+  "missing or stale (a reader's lead): Electrify America's shift to NACS missing (ev_try5 a)",
+  "missing or stale (a reader's lead): IONNA's milestones missing (ev_try5 a)",
+  "missing or stale (a reader's lead): IONNA and Circle K plan missing (ev_try5 a)",
+  "missing or stale (a reader's lead): LS Power's bid told without EVgo's share price (ev_try5 a)",
+  "missing or stale (a reader's lead): EV demand after the purchase credit ended missing (ev_try5 a)",
+  "missing or stale (a reader's lead): 30C credit described as live; the law that ended it not named (ev_try5 a)",
+  "missing or stale (a reader's lead): Federal status not checked after June 2026 (ev_try5 a)",
+  "missing or stale (a reader's lead): NEVI obligation figure is a year old (ev_try5 a)",
+  "missing or stale (a reader's lead): EVgo's 2026 outlook cut and its cause missing (ev_try5 b)",
+  "missing or stale (a reader's lead): The networks' shift to NACS missing (ev_try5 b)",
+  "missing or stale (a reader's lead): IONNA's J.D. Power ranking missing (ev_try5 b)",
+  "missing or stale (a reader's lead): Costco's own fast charging missing (ev_try5 b)",
+  "missing or stale (a reader's lead): Tesla's sales of Superchargers to others missing (ev_try5 b)",
+  "missing or stale (a reader's lead): End of the federal EV purchase credit in September 2025 missing (ev_try5 b)",
+  "missing or stale (a reader's lead): 30C credit described as live; the law that ended it not named (ev_try5 b)",
+  "missing or stale (a reader's lead): Other NEVI transfers of the 2026 act left out (ev_try5 b)"
+ ],
+ "by_hand": [
+  {
+   "same": [
+    "2026-01-23",
+    "A federal court in Seattle entered judgment for 20 states"
+   ],
+   "joined": [
+    "2026-01-23",
+    "Order on Motion for Summary Judgement, State of Washington"
+   ],
+   "why": "one judgment of 23 January 2026 on the states' NEVI plans, told by a sentence and by the order's title"
+  }
+ ]
+}

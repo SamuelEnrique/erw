@@ -5,6 +5,8 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
+0. The order, each its own gate and landing, each branch holding the ones before it: `wip/c970-land1` (pushed at 23:00 UTC,
+   21 December), `wip/c970-land2`, `wip/c970-land3` (the Digest block), `wip/c970-land4` (row C980-2), `wip/c970-land5` (BW13, BW17).
 1. Landing 1 (`task/c970-land-1` in `erw-c970`, saved `wip/c970-land1`): the health gate's mends, the nightly run's
    resolver and its 20-hour limit. Gate, snapshot, push, after snapshot, compare. After it lands, on the data machine:
    `powershell -ExecutionPolicy Bypass -File scripts/register_data_machine_daily.ps1` (the task itself still says six
@@ -49,3 +51,18 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 21:53 **Why the run takes 15 hours:** on Sunday 20 December the forecast took about 12 of 16: `ahead --more` 4.4 h
   (Sundays), `ahead` 2.9 h, the long backtest 2.5 h (Sundays), `run.py` 2.1 h. Each reads its places one after another in one
   process, on a machine of 20 processors. Next landing.
+- 22:20 **Part C built** (`wip/c970-land2`, on landing 1): `wip/c950-thesis` merged; a run now reads its niche's company
+  list and is held against both lists in its log (`warehouse/thesis/run_lists.py`; 957 thesis tests passed).
+- 22:24 **Why the nightly run takes 15 hours: 20 threads fighting over tiny sums.** Each least squares fit of the forecast
+  took 1.08 ms on 20 threads and 0.29 ms on one, with the same coefficients to the last bit. The run now uses one.
+  About 12 of Sunday's 15 hours were these steps. The next nightly run shows the true gain.
+- 22:29 **Part D built** on the same branch: AF10, AF11, AF13, AF14 and AF15, as Part 2 decided; Alberta's megawatts are
+  the sum of a request's phases (the table is rebuilt after the landing, under the data lock).
+- 22:35 The trial rebuild of `large_load_waits` with phases summed, from the saved copies: 2 size classes move, 16
+  megawatt figures change, nothing else. The table itself is rebuilt after landing 2, under the data lock.
+- 22:36 **Row C980-3 mended** (landing 2): the held check now reads `analysis_internal/` and `runs/`. It found rows of the
+  large-load table in 592 files already on main, all from SEC filings (the review's question 1).
+- 22:36 Landing 3 waits on `wip/c970-land3`: the home page says the Digest is paused.
+- 23:00 **Landing 1 pushed** as `task/c970-land-1` (`bc90fdac0`): gate 0, value comparison 0, hand checks 0; 15,041 of
+  15,041 values match. The suite ran in 23 minutes, four batches at a time (81 minutes of tests).
+- 22:50 Row C980-2 is built, on `wip/c970-land4` (session 30010). Rows BW13 and BW17 are being mended on landing 5.

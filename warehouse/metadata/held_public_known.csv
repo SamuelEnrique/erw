@@ -55,3 +55,8 @@ site/public/attention/stories/*.json,news_stories,internal,rows,any,stands until
 the live set,api_cost_ledger,internal,loaded,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
 the live set,ferc_eqr_contracts,internal,loaded,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
 the live set,price_board_carbon,internal,loaded,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
+docs/state/c940/coverage_large_load_utility_filings.csv,analysis_internal/large_load_utility_filings,internal,rows,any,every row of this table is from a public SEC filing; the owner's ruling Q1 of 21 December 2026 makes them public; on main since 18 December (session 30008)
+docs/state/c940/part_f_check_sheet.csv,analysis_internal/large_load_utility_filings,internal,rows,any,every row of this table is from a public SEC filing; the owner's ruling Q1 of 21 December 2026 makes them public; on main since 18 December (session 30008)
+docs/state/c940/settled_verdicts.csv,analysis_internal/large_load_utility_filings,internal,rows,any,every row of this table is from a public SEC filing; the owner's ruling Q1 of 21 December 2026 makes them public; on main since 18 December (session 30008)
+runs/c925/*,analysis_internal/large_load_utility_filings,internal,rows,any,every row of this table is from a public SEC filing; the owner's ruling Q1 of 21 December 2026 makes them public; on main since 18 December (session 30008)
+runs/c940/*,analysis_internal/large_load_utility_filings,internal,rows,any,every row of this table is from a public SEC filing; the owner's ruling Q1 of 21 December 2026 makes them public; on main since 18 December (session 30008)

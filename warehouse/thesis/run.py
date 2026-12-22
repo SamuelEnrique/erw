@@ -81,7 +81,10 @@ es = _load("erw_thesis_store", os.path.join(HERE, "store.py"))      # session 14
 pv = _load("erw_thesis_providers", os.path.join(HERE, "providers.py"))   # session 150: the data providers of the fetch stage
 sr = _load("erw_thesis_series", os.path.join(HERE, "series.py"))     # session 169: the real series a trend is drawn with
 ev = _load("erw_thesis_events", os.path.join(HERE, "events.py"))     # chain 845: the year's events, found before the writer
+rl = _load("erw_thesis_run_lists", os.path.join(HERE, "run_lists.py"))     # session 30003: the niche's two lists
 ft = _load("erw_thesis_fit", os.path.join(HERE, "fit.py"))          # chain 905: the niche's own series, checked before the writer
+el = _load("erw_thesis_empty_lines", os.path.join(HERE, "empty_lines.py"))   # chain 950: the lines that say nothing, taken out in code
+mn = _load("erw_thesis_money", os.path.join(HERE, "money.py"))      # chain 950: the rule for the money section (mend 5 of the diagnosis of 17 December)
 import iso_prices as ip  # noqa: E402
 
 TABLE_DIR = None                # --in-dir: read the warehouse's tables from another folder (a working copy has few of them)
@@ -1790,7 +1793,7 @@ def own_subject(m1, near, named, log):
         t_["claim"] = ""
 
 
-def execute_market(r, run_id, niche, stage, geography, log, series_count=None, raw_dir=None, research_from=(), events_from=None):
+def execute_market(r, run_id, niche, stage, geography, log, series_count=None, raw_dir=None, research_from=(), events_from=None, companies_from=None):
     """The run since session 169. Returns (report, pitchbook_request, key, state). Chain 845: events_from names the
     events store of the niche (events.py): its events, each read on a primary page, head the notes."""
     log(f"run {run_id}: niche {niche!r}; stage {stage or 'any'}; geography {geography or 'any'}; the market research (no company search); "
@@ -1877,6 +1880,13 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         log(f"  the year's events: {len(offered)} of the store's {len(ev_store.get('events') or [])} offered (rank 1: {sum(1 for e in offered if e['rank'] == 1)}); "
             f"store {os.path.relpath(events_from, ROOT) if os.path.isabs(events_from) else events_from}")
     r.year_events = offered
+    # session 30003 (chain 970, the owner's yes to docs/state/c950/mends.md, Part C point 1): the niche's company list, read
+    # after the year's events; the pass that asks after the companies reads it too, for the cells marked not held
+    clist = rl.list_for(niche, companies_from)
+    companies = rl.companies_block(r, clist)
+    if companies:
+        log(f"  the niche's companies: {len(clist['companies'])} from the list {clist['key']} of {clist['built']}")
+        block = (block + "\n\n" if block else "") + companies
     if research_from:
         # session 14500: the report is written from the research earlier runs of this niche kept (pooled_research), and
         # one short pass of searches looks only for what that research lacks; no search is paid for twice
@@ -1904,7 +1914,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # session 14500: the second pass (the companies' status and latest round, the last twelve months, the open questions)
         r.guard("market research companies")
         notes2 = r.research("research: companies, the last twelve months, open questions", sysm,
-                            MARKET_RESEARCH_2.format(today=day_words(today.isoformat()), since=day_words(since.isoformat()), notes=notes[:6000]),
+                            MARKET_RESEARCH_2.format(today=day_words(today.isoformat()), since=day_words(since.isoformat()), notes=notes[:6000] + ("\n\n" + companies if companies else "")),
                             8, erw_tools=False, model=SMALL)
         notes = notes + "\n\nSecond pass (companies, the last twelve months, open questions):\n" + notes2
         r.partial["notes"] = notes
@@ -5454,8 +5464,18 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
               "incumbents": {"fact": gone_from_lead(named_have_rows(F(T(w.get("incumbents", "") or m2["incumbents"]["fact"], inc_ids or m2["incumbents"]["fact_sources"], "incumbents fact")), players, log), players, log), "players": players},
               "risks": risks, "policy": policy, "timing": timing, "open_questions": questions,
               "connector_tabs": {"note": CONNECTOR_NOTE, "columns": CONNECTOR_TABS}}
+    # chain 950 (mend 2 of docs/reviews/thesis-diagnosis-2026-12-17.md: a line that says nothing was named in 62 of chain
+    # 930's 64 verdicts and held the score down in 46): a lead that only counts its table, a Policy line with no link to
+    # the niche and a second telling of one act are taken out here, before the references are read off the report
+    report, _, _ = el.take_out(report, {s["id"]: s["url"] for s in r.sources.values()}, log)
     by_id = {s["id"]: s for s in r.sources.values()}
     erw = {e["id"]: e for e in r.erw}
+    # chain 950 (mend 5 of the same diagnosis: the money section was named thin or holding the wrong things in 57 of the
+    # 64 verdicts and held the score down in 29): the rule the writer was told is kept here whatever it wrote. New money
+    # of the twelve months leads the table and the lead; a refinancing, a grant or a project's cost is labelled as such;
+    # where no venture round is among the rows the lead says so and says where the tool looked, in the report's own sources
+    report["capital"], _ = mn.by_rule(report["capital"], players, mn.where_looked([by_id[i] for i in cited_ids(report) if i in by_id], players),
+                                      lambda ids: [t for i in ids if i in by_id for t in (by_id[i].get("cited") or [])], dt.date.today(), log)
     # chain 845 (both readers of nuclear try 5: "64 sources cited" over eleven references no line cites, three of them
     # about a deal the scope check had cut, and S85 cited by a line and not listed): the references are the sources the
     # finished report cites, read off the report itself, no more and no fewer
@@ -6323,7 +6343,8 @@ def one(conn, run_id, niche, stage, geography, args, log):
             report, request, key, state = execute_market(r, run_id, niche, stage, geography, log,
                                                          series_count=sr.Count(getattr(args, "series_count_file", None), getattr(args, "series_cap", None) or sr.MAX_REQUESTS_RUN),
                                                          raw_dir=getattr(args, "raw_dir", None), research_from=pooled,
-                                                         events_from=getattr(args, "events_from", None))
+                                                         events_from=getattr(args, "events_from", None),
+                                                         companies_from=getattr(args, "companies_from", None))
         else:
             report, request, key, state = execute(r, run_id, niche, stage, geography, log, searches=args.searches, landscape_from=landscape_from, retrend=args.retrend, landscape_only=args.landscape_only,
                                                   evidence_path=handle, fetch=fetch)
@@ -6339,6 +6360,8 @@ def one(conn, run_id, niche, stage, geography, args, log):
         json.dump(dict(state, report=report), open(path, "w", encoding="utf-8"), default=str)
         log(f"state saved: {os.path.relpath(path, ROOT)}")
         keep_in_bucket(handle, in_bucket, f"{slug}_{run_id}", dict(state, report=report), log)
+        if market:      # session 30003: what the niche's two lists hold that the report does not tell
+            rl.after(report, niche, path, log, getattr(args, "companies_from", None))
         if conn is not None:
             finish(conn, run_id, report, request, key, usd)
         f = report["funnel"]["stages"]
@@ -6492,6 +6515,8 @@ def main(argv=None):
                     help="session 14500: write the report from the research these saved runs of the niche kept, and search only for what it lacks")
     ap.add_argument("--events-from", metavar="EVENTS.json",
                     help="chain 845: the niche's events store (warehouse/thesis/events.py): its events, each read on a primary page, head the notes")
+    ap.add_argument("--companies-from", metavar="KEY",
+                    help="session 30003: the niche's company list (warehouse/thesis/lists/companies): its key or file, or none; by default the list whose niche is this run's")
     ap.add_argument("--assemble-from", metavar="STATE.json",
                     help="session 14500: assemble a saved run's report again by this checkout's checks (no model call); with --store it is kept as a new run")
     ap.add_argument("--status-pass", metavar="STATE.json",

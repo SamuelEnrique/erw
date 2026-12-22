@@ -4,7 +4,13 @@ For Samuel. Internal. Newest facts first in each section. Progress, a line a ste
 
 ## What waits for you
 
-Nothing yet.
+**1. Rows of the large-load table are already public. Leave them?**
+
+- 592 files on GitHub carry rows of the table of utilities' filings, which was marked internal. 583 are chain 940's
+  reading sheets, 6 chain 925's, 3 are in `docs/state/c940/`. They came with the landing of 18 December.
+- Every one of the table's 989 rows is from a public SEC filing, and your answer to Q1 today makes those rows public.
+- The check missed them because it never compared this folder of tables. It does now.
+- **My default: yes, leave them.** Taking them out would not take them out of the history.
 
 ## Part A: the two branches, and what the other two hold
 
@@ -32,3 +38,14 @@ Each can be undone with one commit, or as said.
    run counts and is named. GitHub still runs the whole suite in one piece before anything lands.
 5. **Five finished landing folders of chain 900 were thinned** on the data machine: 13 GB freed, nothing lost, each can
    be brought back with one command (ruling 23).
+6. **The nightly run does its sums on one thread.** It is about four times faster at them, and the results are the same to
+   the last digit. (`warehouse/run_data_machine.sh`)
+7. **A Thesis Builder run takes its niche's company list by itself.** The writer reads it after the year's events, and the
+   run's log says what the report leaves out. `--companies-from none` turns it off. (`warehouse/thesis/run_lists.py`)
+8. **The testing note loses eight battery-model passages, not only the two bullets:** the same model stood in other
+   sentences. One older line that names "the battery tab" was on the page before and stays.
+   (`docs/methods/research_typed_questions.md`)
+9. **The nightly run waits four hours for its turn, not one.** GitHub's daily run has been ending as late as 18:58 UTC, and
+   the nightly run gave up at 18:00: it was skipped on 17 and 21 December. (`scripts/register_data_machine_daily.ps1`)
+10. **The held-data check reads two places it missed:** the internal analysis tables, and `runs/` when it is named. A check
+    that reads no file is no longer a pass. (`warehouse/held_public.py`)
