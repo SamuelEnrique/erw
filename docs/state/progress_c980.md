@@ -8,7 +8,7 @@ are subagents of this session. This window lands nothing: each finished part is 
 **If this window stops here:** take the worktree `erw-c980` (or make it again from `origin/wip/c980-map-load`) and go on
 with the first part below not marked done. **Samuel's Christmas pick comes first**: look for it on
 `docs/reviews/review-2026-12-22-christmas.md` (this branch and main) or in a message; then the 10-second film (motion from the
-first frame), square and 9:16, and a thumbnail. Until then go on with H.
+first frame), square and 9:16, and a thumbnail. Every part of the brief, A to H, is done; only the film waits.
 
 | Part | State |
 |---|---|
@@ -20,9 +20,14 @@ first frame), square and 9:16, and a thumbnail. Until then go on with H.
 | E. What "where can a gigawatt go" needs | done: in landing row C980-2 |
 | F. The benchmark, 150 questions, `docs/benchmark/` | done (C980-5): 150 keys, all agreed by a second reader; no model asked |
 | G. The ERW connector, `connector/` | first version done (C980-6): four tools, 16 tests, ten benchmark questions answered |
-| H. Twelve January posts, `docs/reviews/review-2026-12-22-posts.md` | started: state maps computed in `runs/c980/h1.py` to `h3.py`; no reader asked yet |
+| H. Twelve January posts, `docs/reviews/review-2026-12-22-posts.md` | done (C980-7): twelve stills, seven rounds of readers; six are advised, six are reserves |
 
 ## State, newest first
+
+- Session 32007, part H, 22 December: `docs/reviews/review-2026-12-22-posts.md`. Showing readers the finished pictures, not only
+  the titles, found faults the titles hid: two overlapping coal maps, equal percentages in different colors, parts that did not
+  add up. Dropped after reading: CO2 (true for 2024, about 37% by my estimate in 2025), solar homes (undercounts Texas), China's
+  coal. Scripts, titles and the readers' answers: `docs/state/c980/january/`.
 
 - Session 32005, part A2, 22 December: `docs/reviews/review-2026-12-22-christmas.md` with three stills. The finding is the evening:
   from 5 to 9 pm Christmas uses 9.2% less than an ordinary Sunday at the same temperature, in every year from 2019 to 2025. Gas is second. Flows
