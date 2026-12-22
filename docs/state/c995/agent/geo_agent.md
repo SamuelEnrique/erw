@@ -1,5 +1,5 @@
 # Geothermal power in the US
-Geography United States | written 22 December 2026 | 108 sources cited | every figure is from a cited page or an ERW table; a figure marked "arithmetic" is worked out here from cited figures
+Geography United States | written 22 December 2026 | 106 sources cited | every figure is from a cited page or an ERW table; a figure marked "arithmetic" is worked out here from cited figures
 
 ## 1. The market on one page
 
@@ -68,7 +68,6 @@ Coso's contracts, whose prices Ormat calls significantly below current market le
 | Federal loan for 1,000 MW of expansions at Cape Station | 4,300 of loan (arithmetic) | USD 4.3 billion for eligible project costs; the cost of the expansions is not stated | S1 |
 | Controlled Thermal Resources, Stage 1 (50 MW), debt alone | 8,400 (arithmetic) | about USD 420 million of debt, still to be raised | S12 |
 | Coso, price per kW of 2025 average output | 3,238 (arithmetic) | base price USD 340 million, which also buys 2 battery projects and leases | S7 |
-| Coso, price per kW of net summer capacity | 1,483 (arithmetic) | the same price over 229.3 MW | S7, T9 |
 | NLR baseline 2026, conventional flash | 6,943 | capital cost, moderate case, dollars of 2023 | T8 |
 | NLR baseline 2026, near-field EGS binary | 10,962 | the same | T8 |
 | NLR baseline 2026, deep EGS binary | 13,544 | the same | T8 |
@@ -81,17 +80,17 @@ Missing for a full account, and not on the pages read: Fervo's operating cost, t
 
 **4.1 Capacity in operation, 1990 to 2024** (net summer MW; 9 of the 35 years)
 
-| Year | US | California | Nevada | Utah |
-|---|---|---|---|---|
-| 1990 | 2,574.0 | 2,402.0 | 150.0 | 21.0 |
-| 1995 | 2,968.0 | 2,672.0 | 228.0 | 35.0 |
-| 2001 | 2,216.0 | 2,003.0 | 148.0 | 33.0 |
-| 2010 | 2,404.6 | 2,003.5 | 318.5 | 41.6 |
-| 2015 | 2,541.5 | 1,934.2 | 460.2 | 73.0 |
-| 2018 | 2,444.3 | 1,736.2 | 554.0 | 73.0 |
-| 2020 | 2,571.9 | 1,849.9 | 570.2 | 70.7 |
-| 2023 | 2,695.8 | 1,885.0 | 659.0 | 70.7 |
-| 2024 | 2,695.5 | 1,881.2 | 662.5 | 70.7 |
+| Year | US | California | Nevada |
+|---|---|---|---|
+| 1990 | 2,574.0 | 2,402.0 | 150.0 |
+| 1995 | 2,968.0 | 2,672.0 | 228.0 |
+| 2001 | 2,216.0 | 2,003.0 | 148.0 |
+| 2010 | 2,404.6 | 2,003.5 | 318.5 |
+| 2015 | 2,541.5 | 1,934.2 | 460.2 |
+| 2018 | 2,444.3 | 1,736.2 | 554.0 |
+| 2020 | 2,571.9 | 1,849.9 | 570.2 |
+| 2023 | 2,695.8 | 1,885.0 | 659.0 |
+| 2024 | 2,695.5 | 1,881.2 | 662.5 |
 
 Source: T2, EIA state electricity profiles. The US fleet peaked at 2,968.0 MW in 1995 and stood at 2,695.5 MW in 2024. California lost 520.8 MW between 1990 and 2024 while Nevada gained 512.5 MW (arithmetic). The series does not show output, and it ends before Cape Station's first block.
 
@@ -240,7 +239,7 @@ On EIA's October 2026 list the fleet is 164 units under 30 operator names. The 4
 | NV Energy | Subsidiary; owned by Berkshire Hathaway Energy | Nevada utility; contract with Ormat for up to 150 MW for Google, subject to the state regulator | S50, S77 |
 | Southern California Edison | Subsidiary; owned by Edison International | 2 contracts with Fervo totaling 320 MW | S78, S79 |
 
-Privately held, and raised from outside investors in the 12 months (7 of the 15 private companies above): Zanskar, Sage Geosystems, Critical Energy, Hephae Energy Technology, Quaise Energy, Mazama Energy and TerraWave Energy. The other 8, Atlantica, Cyrq, XGS, Rodatherm, Controlled Thermal Resources, Eavor, Invenergy and Oriah, show no round in the 12 months on the pages read.
+Privately held, and raised from outside investors in the 12 months (7 of the 15 private companies above): Zanskar, Sage Geosystems, Critical Energy, Hephae Energy Technology, Quaise Energy, Mazama Energy and TerraWave Energy. The other 8 show no round in the 12 months on the pages read.
 
 ## 7. Capital in the twelve months
 
@@ -267,7 +266,7 @@ Privately held, and raised from outside investors in the 12 months (7 of the 15 
 What the table shows:
 
 - **Who provided the money.** Closed or priced: USD 4,828.2 million (arithmetic: 2,200 + 1,000 + 600.0 + 421.4 + 40 + 566.8), with the loan at its commitment and without Critical Energy's sum. Fervo took 54.3% of it and Ormat 33.1%, together 87.4% (arithmetic). The 2 companies' listed issues, USD 3,800 million, are 6.7 times the 6 private rounds (arithmetic). Part of Ormat's convertible issue replaced older debt [S48], so not all of it is new money. The federal commitment, up to USD 4,800 million, is 0.99 times the whole sum (arithmetic).
-- **Who stands behind the private rounds.** Drilling and oil companies: Nabors in Quaise and Hephae, ConocoPhillips and Shell Ventures in Mazama [S31, S33, S64]. An operator: Ormat in Sage [S55]. Japanese energy companies, JERA and Idemitsu Kosan, in Quaise [S31]. Centaurus Capital is in Mazama and in the project-level preferred equity of Cape Station Phase I [S64, S13].
+- **Who stands behind the private rounds.** Drilling and oil companies: Nabors in Quaise and Hephae, ConocoPhillips and Shell Ventures in Mazama [S31, S33, S64]. Japanese energy companies, JERA and Idemitsu Kosan, in Quaise [S31]. Centaurus Capital is in Mazama and in the project-level preferred equity of Cape Station Phase I [S64, S13].
 - **Prices that exist.** USD 27.00 a share for Fervo and a low close of USD 7.79, 71.1% lower (arithmetic) [S37, S17]; USD 84.30 a share for Ormat [S3]; USD 340 million for Coso, 24.3 times 2025 EBITDA and 5.6 times 2025 revenue (arithmetic) [S7].
 - **What has no price.** No private round states a valuation; Nabors's 14% of Quaise is the only stake given [S73]. The interest rates of the Granite loan and the federal loan, the terms of Cape Station's preferred equity, the price of Calpine and the price of every power contract are not given.
 
@@ -280,21 +279,20 @@ What the table shows:
 | 28 April 2026 | Categorical exclusion, Department of the Interior [S43] | Exempts from fuller environmental review geothermal exploration that disturbs no more than 10 acres | In effect |
 | 1 June 2026 | IRS notice on the section 45 credit [S36] | Inflation adjustment factor of 2.0570 for 2026; no phaseout for geothermal electricity sold in 2026 | Applies to 2026 sales |
 | 21 September 2026 | Department of Energy selections [S27, S28] | 5 EGS field tests and 16 exploration drilling projects, up to USD 99 million for the first budget period | A selection is not an award; Fervo, selected for about USD 20.0 million, had no agreement and no funds on 30 September 2026 [S13] |
-| November 2026 | ARPA-E SUPERHOT program [S15, S16] | 8 projects, up to USD 30 million combined, XGS Energy among them with USD 3,000,000 | Selected |
-| 3 December 2026 | H.R. 2347, a federal permitting act [S5, S6] | For geothermal: leasing changed from "2 years" to "year" under the heading Annual Leasing; a decision within 30 days of notice that a drilling permit application is complete; a categorical exclusion for observation test projects within 1 year; a geothermal post in the bureau within 60 days | Law. The 60 days end on 1 February 2027 (arithmetic) |
+| 3 December 2026 | Bipartisan American Affordability and Jobs Act of 2026, H.R. 2347 [S5, S6] | Reforms federal permitting. For geothermal: leasing changed from "2 years" to "year" under the heading Annual Leasing; a decision within 30 days of notice that a drilling permit application is complete; a categorical exclusion for observation test projects within 1 year; a geothermal post in the bureau within 60 days | Law. The 60 days end on 1 February 2027 (arithmetic) |
 | 16 December 2026 | Conditional commitment, Office of Energy Dominance Financing [S1, S2] | A loan to Fervo of up to USD 4.8 billion for 1,000 MW at Cape Station | Not closed: conditions come first |
 | December 2026 and the first quarter of 2027 | Public Utilities Commission of Nevada [S40, S42, S51] | Decides NV Energy's resource plan, on which Zanskar's 100 MW depends, then its agreements with large customers; Ormat's up to 150 MW needs its approval too | The decisions are not on the pages read |
 
 Federal lease sales of 2026:
 
-| Date in 2026 | State | Parcels | Acres | Receipts, USD | USD per acre (arithmetic) | Source |
-|---|---|---|---|---|---|---|
-| 16 June | New Mexico | 47 | 152,381.49 | 16,581,926 | 108.8 | S34 |
-| August | Oregon | 2 | more than 9,500 | more than 1.1 million | not worked out | S22 |
-| 19 August | Utah | 32 | 72,398 | 24,706,280 | 341.3 | S32 |
-| 20 October | Nevada | 60 | 186,641 | 4.83 million | 25.9 | S20 |
-| 28 October | California | 16 | 33,362 | about 3.7 million | 110.9 | S19 |
-| 17 November | Idaho | 23 | nearly 71,411 | 7,924,129 | 111.0 | S11 |
+| Date in 2026 | State | Acres | Receipts, USD | USD per acre (arithmetic) | Source |
+|---|---|---|---|---|---|
+| 16 June | New Mexico | 152,381.49 | 16,581,926 | 108.8 | S34 |
+| August | Oregon | more than 9,500 | more than 1.1 million | not worked out | S22 |
+| 19 August | Utah | 72,398 | 24,706,280 | 341.3 | S32 |
+| 20 October | Nevada | 186,641 | 4.83 million | 25.9 | S20 |
+| 28 October | California | 33,362 | about 3.7 million | 110.9 | S19 |
+| 17 November | Idaho | nearly 71,411 | 7,924,129 | 111.0 | S11 |
 
 Each date is that of the bureau's release, but for Oregon the month of the sale. BLM reported USD 42.4 million for 2026 to the end of September [S22]; with the 3 later sales the year stands at about USD 58.9 million (arithmetic). Utah, where Cape Station is, took 42.0% of that on 72,398 acres, at 13.2 times Nevada's price per acre (arithmetic); its sale set the bureau's records for a parcel bid, USD 4,168,725, and for a bid per acre, USD 1,207 [S32]. Ormat took about 16,000 acres of Nevada's [S21].
 
@@ -317,12 +315,12 @@ Each date is that of the bureau's release, but for Oregon the month of the sale.
 
 ## 10. What is not known
 
-1. **Whether the federal loan closes, and when.** The commitment gives no date. USD 4,300 of loan per kW (section 3) is below Fervo's USD 5,500 target for its next blocks and above its long-term target.
+1. **Whether the federal loan closes, and when.** The commitment gives no date.
 2. **Whether Fervo finds 96 MW more of grid rights before the middle of 2028.** Without them it says it may be unable to deliver the additional contracted megawatts [S13].
 3. **Which Phase II contracts move to the early 2030s, and how many MW.** The pages read do not say whether Southern California Edison's 320 MW are among them.
 4. **Whether Cape Station holds its temperature, its water and its cost.** These are the short seller's allegations and the complaint's; the deadline to ask to be lead plaintiff is 19 January 2027 [S18]. No table yet holds the first block's output.
 5. **What Nevada's commission decided.** Its decision on NV Energy's resource plan was due in December 2026 and on the large-customer agreements in the first quarter of 2027 [S40, S42].
-6. **Whether Coso closes by 10 March 2027**, or by 9 April 2027 with the 30-day extension (arithmetic) [S8], and what output and prices Ormat reaches after contracts that run to 2036 and 2041.
+6. **Whether Coso closes by 10 March 2027**, or by 9 April 2027 with the 30-day extension (arithmetic) [S8].
 7. **Whether Controlled Thermal Resources lists and borrows.** The merger was expected to close in the fourth quarter of 2026 [S24]; on 27 November 2026 its registration statement was still to be filed [S25].
 8. **Whether superhot rock flows.** Quaise plans its first flow test in 2027 [S10] for a plant promised as early as 2030; Mazama is still drilling its second well [S64].
 9. **How many of 2025's 3,431.2 MW of open grid requests are real projects** (section 4.3).
@@ -332,7 +330,6 @@ Each date is that of the bureau's release, but for Oregon the month of the sale.
 
 - The price of every power contract: the pages read state none, and the USD 90.3 per MWh is a floor worked out from revenue.
 - Fervo's and Ormat's accounts beyond the figures cited: revenue, cash, debt in all, shares outstanding and market value.
-- The price Constellation paid for Calpine, and what share of it is geothermal.
 - Operating cost and well decline at any plant, and plant output after 2024.
 - The companies' answers to the short seller and to the complaint; the allegations are reported as allegations.
 - The buyers of Fervo's earlier 658 MW other than Southern California Edison.
@@ -370,8 +367,6 @@ Pages:
 - S12 | Controlled Thermal Resources Appoints BBVA to Lead $420 Million Stage 1 Power Project Debt Financing | https://www.cthermal.com/latest-news/controlled-thermal-resources-appoints-bbva-to-lead-420-million-stage-1-power-project-debt-financing
 - S13 | Fervo Energy, Form 10-Q for the quarter ended 30 September 2026 | https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm
 - S14 | Fervo Energy Reports Third Quarter 2026 Results | https://www.sec.gov/Archives/edgar/data/1853868/000162828026071911/exhibit991earningsrelease1.htm
-- S15 | DOE's ARPA-E Announces $30 Million to Advance Superhot Geothermal Baseload Power | https://arpa-e.energy.gov/news-and-events/news-and-insights/does-arpa-e-announces-30-million-advance-superhot-geothermal-baseload-power
-- S16 | ARPA-E, U.S. Department of Energy | https://arpa-e.energy.gov/sites/default/files/2026-11/SUPERHOT_Project_Descriptions_v2.pdf
 - S17 | Fervo Energy Company Class Action Lawsuit - FRVO | https://www.rgrdlaw.com/cases-fervo-energy-company-class-action-lawsuit-frvo.html
 - S18 | Bronstein, Gewirtz & Grossman, LLC, a plaintiffs' law firm | https://www.bgandg.com/frvo
 - S19 | BLM Strengthens U.S. Energy Security with Successful California Geothermal Lease Sale | https://www.blm.gov/press-release/blm-strengthens-us-energy-security-successful-california-geothermal-lease-sale
