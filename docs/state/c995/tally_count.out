@@ -1,0 +1,149 @@
+verdicts: 112 in 12 niches
+scores: min 4.0 max 7.0 mean 5.79 | 8 or more: 0 | 7 or more: 11 | SHOW: 11
+
+by try: readings, mean score, faults a reading, share of faults that repeat an earlier try
+  try 1:   6 readings, mean 4.67, 14.7 faults a reading, 0% repeats
+  try 2:  24 readings, mean 5.17, 12.8 faults a reading, 11% repeats
+  try 3:  18 readings, mean 5.83, 13.0 faults a reading, 43% repeats
+  try 4:  22 readings, mean 5.98, 12.0 faults a reading, 57% repeats
+  try 5:  22 readings, mean 6.11, 11.9 faults a reading, 70% repeats
+  try 6:  20 readings, mean 6.30, 12.2 faults a reading, 73% repeats
+
+bar lines failed (of all readings):
+  line 1: 2 of 112; in tries 5 and 6: 2 of 42
+  line 2: 35 of 112; in tries 5 and 6: 6 of 42
+  line 3: 58 of 112; in tries 5 and 6: 22 of 42
+  line 4: 50 of 112; in tries 5 and 6: 12 of 42
+  line 5: 11 of 112; in tries 5 and 6: 3 of 42
+  line 6: 0 of 112; in tries 5 and 6: 0 of 42
+  line 7: 19 of 112; in tries 5 and 6: 4 of 42
+
+fault classes, all tries: 1398 faults in 112 readings
+  B left on a cited page      346    25%
+  E misread                   203    15%
+  C missing from outside      179    13%
+  H prose                     134    10%
+  F contradiction             129     9%
+  J structure                  74     5%
+  A wrong fact                 66     5%
+  D chart                      62     4%
+  G repetition                 56     4%
+  I no synthesis               54     4%
+  L scope                      44     3%
+  N other                      43     3%
+  K forbidden                   5     0%
+  M generic questions           3     0%
+  by root: {'composition': '759 (54%)', 'store': '591 (42%)', 'other': '48 (3%)'}
+  by seriousness: {'mend': 778, 'minor': 379, 'blocks': 241}
+  blocking faults by root: {'store': 140, 'composition': 95, 'other': 6} | by class: {'B': 78, 'E': 46, 'C': 40, 'A': 22, 'F': 21, 'D': 13, 'J': 8, 'N': 6, 'I': 4, 'L': 2, 'G': 1}
+  by part blamed: {'several': 679, 'writer': 386, 'checks': 136, 'search': 123, 'none': 38, 'store': 28, 'chart': 8}
+
+fault classes, tries 1 to 3: 630 faults in 48 readings
+  B left on a cited page      186    30%
+  E misread                    87    14%
+  C missing from outside       85    13%
+  H prose                      62    10%
+  F contradiction              45     7%
+  D chart                      37     6%
+  J structure                  35     6%
+  A wrong fact                 30     5%
+  N other                      19     3%
+  G repetition                 14     2%
+  I no synthesis               14     2%
+  L scope                      13     2%
+  M generic questions           2     0%
+  K forbidden                   1     0%
+  by root: {'composition': '309 (49%)', 'store': '301 (48%)', 'other': '20 (3%)'}
+  by seriousness: {'mend': 342, 'minor': 160, 'blocks': 128}
+  blocking faults by root: {'store': 78, 'composition': 44, 'other': 6} | by class: {'B': 46, 'E': 21, 'C': 19, 'A': 13, 'D': 11, 'F': 7, 'N': 6, 'J': 3, 'I': 2}
+  by part blamed: {'several': 318, 'writer': 162, 'search': 53, 'checks': 47, 'store': 28, 'none': 15, 'chart': 7}
+
+fault classes, tries 5 and 6: 505 faults in 42 readings
+  B left on a cited page      105    21%
+  E misread                    67    13%
+  C missing from outside       59    12%
+  F contradiction              57    11%
+  H prose                      53    10%
+  G repetition                 30     6%
+  J structure                  29     6%
+  I no synthesis               25     5%
+  A wrong fact                 23     5%
+  L scope                      20     4%
+  D chart                      18     4%
+  N other                      16     3%
+  K forbidden                   3     1%
+  by root: {'composition': '299 (59%)', 'store': '187 (37%)', 'other': '19 (4%)'}
+  by seriousness: {'mend': 285, 'minor': 149, 'blocks': 71}
+  blocking faults by root: {'store': 41, 'composition': 30} | by class: {'B': 21, 'E': 13, 'C': 13, 'F': 10, 'A': 7, 'J': 3, 'L': 2, 'G': 1, 'D': 1}
+  by part blamed: {'several': 232, 'writer': 158, 'checks': 59, 'search': 45, 'none': 10, 'chart': 1}
+
+fault classes, each niche's last try: 295 faults in 24 readings
+  B left on a cited page       49    17%
+  E misread                    39    13%
+  C missing from outside       36    12%
+  H prose                      33    11%
+  F contradiction              29    10%
+  G repetition                 23     8%
+  J structure                  21     7%
+  A wrong fact                 17     6%
+  I no synthesis               16     5%
+  D chart                      13     4%
+  L scope                      10     3%
+  N other                       7     2%
+  K forbidden                   2     1%
+  by root: {'composition': '184 (62%)', 'store': '102 (35%)', 'other': '9 (3%)'}
+  by seriousness: {'mend': 159, 'minor': 91, 'blocks': 45}
+  blocking faults by root: {'composition': 24, 'store': 21} | by class: {'E': 10, 'B': 9, 'A': 6, 'C': 6, 'F': 6, 'J': 3, 'D': 2, 'L': 2, 'G': 1}
+  by part blamed: {'several': 154, 'writer': 78, 'checks': 30, 'search': 28, 'none': 4, 'chart': 1}
+  new in the last try (named in no earlier try): 96 of 295 (33%)
+  new ones by root: {'composition': 49, 'store': 45, 'other': 2}
+
+rows in each niche's last try (company and capital rows the readers marked):
+  {'company_right': 707, 'company_wrong': 25, 'company_unverified': 65, 'capital_right': 268, 'capital_wrong': 13, 'capital_unverified': 11}
+  right 975, wrong 38, could not verify 76: 3.5% wrong
+
+what a principal would still want, all readings: 342 wants
+  economics     109    32%
+  size           64    19%
+  map            58    17%
+  fact           47    14%
+  comparison     37    11%
+  forward        14     4%
+  cause          10     3%
+  other           3     1%
+
+what a principal would still want, each niche's last try: 72 wants
+  economics      24    33%
+  fact           12    17%
+  map            12    17%
+  size           11    15%
+  comparison      6     8%
+  cause           4     6%
+  other           2     3%
+  forward         1     1%
+
+last try of each niche: score, faults, and how many are of the store
+  biodiesel  t6a   6.0  NOT YET  faults 14  store  3  composition 11  other  0
+  biodiesel  t6b   6.0  NOT YET  faults 14  store  4  composition  9  other  1
+  crude      t6a   7.0  SHOW     faults 11  store  3  composition  8  other  0
+  crude      t6b   6.0  NOT YET  faults  9  store  3  composition  5  other  1
+  curt       t6a   6.0  NOT YET  faults 12  store  6  composition  6  other  0
+  curt       t6b   6.0  NOT YET  faults 13  store  2  composition 11  other  0
+  ev         t6a   6.0  NOT YET  faults 13  store  3  composition  8  other  2
+  ev         t6b   6.0  NOT YET  faults 10  store  2  composition  7  other  1
+  geo        t2a   5.0  NOT YET  faults 14  store  9  composition  5  other  0
+  geo        t2b   5.0  NOT YET  faults 15  store  9  composition  5  other  1
+  homesolar  t5a   6.0  NOT YET  faults 10  store  4  composition  6  other  0
+  homesolar  t5b   6.0  NOT YET  faults 12  store  2  composition 10  other  0
+  lng        t6a   6.5  NOT YET  faults 13  store  6  composition  7  other  0
+  lng        t6b   6.5  NOT YET  faults 13  store  4  composition  9  other  0
+  pellets    t6a   6.0  NOT YET  faults 11  store  6  composition  5  other  0
+  pellets    t6b   6.0  NOT YET  faults 10  store  5  composition  5  other  0
+  queue      t6a   6.0  NOT YET  faults 15  store  5  composition  9  other  1
+  queue      t6b   6.0  NOT YET  faults 12  store  4  composition  8  other  0
+  rng        t6a   7.0  SHOW     faults 14  store  3  composition 10  other  1
+  rng        t6b   7.0  SHOW     faults 14  store  4  composition 10  other  0
+  tc         t6a   6.0  NOT YET  faults 12  store  2  composition 10  other  0
+  tc         t6b   7.0  SHOW     faults 12  store  3  composition  9  other  0
+  uranium    t6a   6.0  NOT YET  faults 10  store  4  composition  5  other  1
+  uranium    t6b   7.0  SHOW     faults 12  store  6  composition  6  other  0
