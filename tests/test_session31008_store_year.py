@@ -939,6 +939,11 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertEqual([a["title"] for a in got if not a.get("checked")], ["Five-Year Review of the Oil Pipeline Index"])
         self.assertTrue(any("one company's project" in x for x in logs))
 
+    def test_a_part_already_named_in_the_role_is_not_said_again(self):
+        got = [{"name": n, "owner": "Enbridge, in part", "owner_as": "owner", "role": "x", "status": "Private"} for n in ("Cactus II Pipeline", "Seaway Crude Pipeline Company", "Gray Oak Pipeline")]
+        out = SR.named_as_owner([{"name": "Enbridge", "value": "Owns the Ingleside dock and part of the Seaway and Cactus II pipelines."}], got, set(), lambda *_: None)
+        self.assertEqual(out[0]["value"], "Owns the Ingleside dock and part of the Seaway and Cactus II pipelines. Also a part owner of Gray Oak Pipeline.")
+
     def test_a_sum_of_two_series_of_notes(self):
         import run as R
         t = "closed the sale of $1 billion aggregate principal amount of Senior Notes due 2036 and $750 million aggregate principal amount due 2056"

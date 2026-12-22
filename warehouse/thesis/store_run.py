@@ -650,7 +650,10 @@ def named_as_owner(players, got, corp_keys, log):
             if len(core) < 3 or x["name"] == p["name"] or not x["owner"] or not (x["role"] and x["status"]) or core.lower() in x["name"].lower():
                 continue
             if re.search(rf"(?<![\w-]){re.escape(core)}(?![\w-])", x["owner"]) and re.sub(r",? (?:LLC|Inc\.?|L\.P\.|LP)$", "", x["name"]) not in value:
-                if " ".join(x["name"].split()[:1]) in value.split() and len(x["name"].split()[0]) >= 7:      # crude try 6: "holds half of the planned Bluewater Texas port. Also an owner or a backer of Bluewater Texas Terminal LLC"
+                # crude try 6: "holds half of the planned Bluewater Texas port. Also an owner or a backer of Bluewater Texas Terminal LLC"; and
+                # "part of the Seaway and Cactus II pipelines. Also a part owner of Cactus II Pipeline and Seaway Crude Pipeline Company"
+                own_ = re.split(r" (?:Crude|Pipeline|Pipe|Terminals?|Company|Energy|Holdings|Partners|Power|LNG|LLC|Inc|Texas|Corpus)\b", x["name"])[0].strip()
+                if len(own_) >= 5 and re.search(rf"(?<![\w-]){re.escape(own_)}(?![\w-])", value):
                     continue
                 rows_.append(x["name"])
                 if x["owner_as"] == "investors":
@@ -662,7 +665,7 @@ def named_as_owner(players, got, corp_keys, log):
             log(f"    store: {p['name']}: the owner of {len(sole)} other row(s), and its own row says so")
         elif rows_ and value:
             said = ", ".join(rows_[:-1]) + (" and " if len(rows_) > 1 else "") + rows_[-1] if len(rows_) <= 5 else ", ".join(rows_[:4]) + f" and {len(rows_) - 4} more"
-            p = dict(p, value=value.rstrip() + f" Also {'a backer of' if backs == rows_ else 'an owner or a backer of' if backs else 'a part owner of'} {said}.")      # ("as that row says", nine times in LNG try 5: a machine's words)
+            p = dict(p, value=value.rstrip() + f" Also {'a backer of' if backs == rows_ else 'an owner or a backer of' if backs else 'a part owner of'} {said.rstrip(chr(46))}.")      # ("as that row says", nine times in LNG try 5: a machine's words)
             log(f"    store: {p['name']}: named as an owner in {len(rows_)} other row(s), and its own row says so")
         out.append(p)
     return out
