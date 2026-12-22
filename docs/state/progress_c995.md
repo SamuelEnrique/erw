@@ -35,7 +35,7 @@ or four editor's passes have been made on the report. Versions are `docs/state/c
 | Wood pellets | written: 8, 7; pass 1: 7, 7; pass 2: 7, 7 | (made before) | (made before) | edited 22:17 (`pellets_agent4.md`): **8, 8** (26 searches each); two confirming readers running since 22:26 | editor running since 22:26 (`pellets_agent5.md`) | `pellets_agent4.md`, readers' copy `blind/pellets_p3.md` |
 | Renewable diesel | written: 8, 7.5; pass 1: 8, 7; pass 2: 7.5, 7 | (made before) | (made before) | edited 22:18 (`biodiesel_agent4.md`): 8, 7 (30 searches each) | editor running since 22:28 (`biodiesel_agent5.md`) | `biodiesel_agent4.md`, readers' copy `blind/biodiesel_p3.md` |
 
-Part F: `docs/reviews/review-2026-12-22-thesis-offer.md`, not yet written. Its trial: a writer with no store, on small modular reactors in the US (`docs/state/c995/agent_writer_brief3.md`), running since 21:49; it writes `docs/state/c995/agent/smr_agent.md`, a note beside it and a store at `runs/c995/store/smr_store.md` (outside git).
+Part F: `docs/reviews/review-2026-12-22-thesis-offer.md`, not yet written. Its trial: a writer with no store, on small modular reactors in the US (`docs/state/c995/agent_writer_brief3.md`), written 22:31 (337,865 tokens, 42 minutes, 60 searches), two fresh readers on it since 22:32; it wrote `docs/state/c995/agent/smr_agent.md`, a note beside it and a store at `runs/c995/store/smr_store.md` (outside git).
 <!-- part E table ends -->
 
 ## Decisions made without a person
@@ -125,3 +125,4 @@ Part F: `docs/reviews/review-2026-12-22-thesis-offer.md`, not yet written. Its t
 | 22:18 | 36082 | Part E. Renewable diesel's third editor's pass done (108,797 tokens, 47 minutes, 13 searches); two fresh readers started on it |
 | 22:26 | 36083 | Part E. Wood pellets after its third editor's pass, two readers alone with 26 searches each: 8 and 8, no blocking fault, no wrong row. Two confirming readers started on the same version, and its fourth and last editor on what the two named. Renewable diesel after its third pass: the first reader 7 |
 | 22:28 | 36084 | Part E. Renewable diesel after its third editor's pass, two readers alone with 30 searches each: 8 and 7, no blocking fault, no wrong row. Its fourth and last editor started |
+| 22:32 | 36085 | Part F. The trial report written from nothing in 42 minutes (small modular reactors: 337,865 tokens, 60 searches, about 100 pages read, 86 sources); two fresh readers started on it |
