@@ -212,6 +212,7 @@ eia_annual_crosscheck_ba,none,,8,P1Y,2023-01-01T00:00:00Z,2025-01-01T00:00:00Z,1
 eia_annual_generation_ba,none,,68,P1Y,2023-01-01T00:00:00Z,2025-01-01T00:00:00Z,515,eia:eia923_annual,2026-10-19T22:59:37Z,pass,public,power,no,source
 eia_basin_production_monthly,none,,12,P1M,2015-01-01T00:00:00Z,2026-09-01T00:00:00Z,1692,eia:steo:basin_production,2026-12-19T15:31:19Z,pass,public,oil;gas,no,source
 eia_biofuel_plants,none,,511,snapshot,2026-10-23T18:54:11Z,2026-10-23T18:54:53Z,511,eia:biofuels_capacity,2026-10-23T18:57:42Z,pass,public,products,no,source
+eia_biofuels_supply_monthly,none,,4,P1M,2009-01-01T00:00:00Z,2026-09-01T00:00:00Z,629,eia:petroleum/sum/snd,2026-12-22T00:46:13Z,pass,public,products,no,source
 eia_capacity_factors_annual,none,,17,P1Y,2015-01-01T00:00:00Z,2025-01-01T00:00:00Z,374,eia:electric_power_annual,2026-10-23T14:09:41Z,pass,public,power,no,source
 eia_capacity_factors_monthly,none,,17,P1M,2023-01-01T00:00:00Z,2025-12-01T00:00:00Z,1224,eia:electric_power_annual,2026-10-23T14:09:50Z,pass,public,power,no,source
 eia_cbecs_commercial_buildings,none,,231,P1Y,2018-01-01T00:00:00Z,2018-01-01T00:00:00Z,5944,eia:cbecs_2018,2026-10-23T19:27:40Z,pass,public,power;gas;oil,no,source
@@ -312,6 +313,7 @@ eia_steo_forecasts,none,,55,P1M;P1Y,1990-01-01T00:00:00Z,2027-12-01T00:00:00Z,10
 eia_uranium_facilities,none,,24,snapshot,2026-10-23T12:52:16Z,2026-10-23T12:52:16Z,24,eia:uranium_production_quarterly,2026-10-23T12:55:03Z,pass,public,uranium,no,source
 eia_uranium_marketing_annual,none,,31,P1Y,2003-01-01T00:00:00Z,2025-01-01T00:00:00Z,763,eia:uranium_marketing_annual,2026-10-23T07:01:36Z,pass,public,power;uranium,no,source
 eia_uranium_production_quarterly,none,,144,P1Y;P3M,2000-01-01T00:00:00Z,2026-04-01T00:00:00Z,171,eia:uranium_production_quarterly,2026-10-23T12:54:55Z,pass,public,uranium,no,source
+eia_uranium_supply_annual,none,,10,P1Y,1949-01-01T00:00:00Z,2025-01-01T00:00:00Z,120,eia:total_energy_table_8_2;eia:uranium_marketing_table_16;eia:uranium_production_annual,2026-12-22T00:46:21Z,pass,public,power;uranium,no,source
 eia_wood_pellets_monthly,none,,21,P1M,2016-01-01T00:00:00Z,2026-05-01T00:00:00Z,3703,eia:densified-biomass,2026-12-22T00:02:01Z,pass,public,power,no,source
 eia_world_coal_annual,none,,1798,P1Y,1980-01-01T00:00:00Z,2024-01-01T00:00:00Z,317307,eia:international_bulk,2026-10-23T11:02:08Z,pass,public,coal,no,source
 eia_world_electricity_annual,none,,4285,P1Y,1980-01-01T00:00:00Z,2024-01-01T00:00:00Z,332254,eia:international_bulk,2026-10-23T07:57:52Z,pass,public,power,no,source
@@ -341,8 +343,8 @@ epa_ghgrp_facility_emissions,epa,,9721,P1Y,2015-01-01T00:00:00Z,2023-01-01T00:00
 epa_ghgrp_power_co2,epa,,1509,P1Y,2010-01-01T00:00:00Z,2023-01-01T00:00:00Z,17035,epa:ghgrp,2026-10-21T18:32:52Z,pass,public,power;carbon,no,source
 epa_lmop_landfill_projects,epa,,3399,snapshot,2026-10-23T23:11:19Z,2026-10-23T23:11:19Z,3399,epa:lmop,2026-10-23T23:13:39Z,pass,public,power;gas,no,source
 epa_needs_units,epa,,38030,snapshot,2026-10-24T01:59:08Z,2026-10-24T01:59:08Z,38030,epa:needs_2025_reference_case,2026-10-24T02:04:06Z,pass,public,power,no,source
-epa_rfs_fuel_annual,epa,,23,P1Y,2010-01-01T00:00:00Z,2026-01-01T00:00:00Z,568,epa:rfs_emts,2026-10-23T18:46:31Z,pass,public,products;carbon,no,source
-epa_rfs_rins_monthly,epa,,5,P1M,2010-07-01T00:00:00Z,2026-09-01T00:00:00Z,1632,epa:rfs_emts,2026-10-23T18:46:31Z,pass,public,products;carbon,no,source
+epa_rfs_fuel_annual,epa,,23,P1Y,2010-01-01T00:00:00Z,2026-01-01T00:00:00Z,568,epa:rfs_emts,2026-12-22T00:46:28Z,pass,public,products;carbon,no,source
+epa_rfs_rins_monthly,epa,,5,P1M,2010-07-01T00:00:00Z,2026-11-01T00:00:00Z,1648,epa:rfs_emts,2026-12-22T00:46:28Z,pass,public,products;carbon,no,source
 epa_tri_energy_releases_annual,epa,,2624,P1Y,2015-01-01T00:00:00Z,2023-01-01T00:00:00Z,384483,epa:tri_basic,2026-10-23T23:30:41Z,pass,public,power;oil;gas;coal,no,source
 epe_brazil_consumption_monthly,epe,,354,P1M,2011-01-01T00:00:00Z,2025-12-01T00:00:00Z,105032,epe:anuario_dados_brutos,2026-10-24T11:56:20Z,pass,public,power,no,source
 epra_kenya_electricity_annual,epra,,1,P1Y,2023-07-01T00:00:00Z,2025-07-01T00:00:00Z,129,epra:energy_petroleum_statistics_report,2026-10-24T07:39:47Z,pass,public,power,no,source
@@ -479,6 +481,7 @@ grid_stress_yearly,grid,,7,P1Y,2019-01-01T00:00:00Z,2026-01-01T00:00:00Z,2394,er
 hagstofa_iceland_power_annual,hagstofa,,2,P1Y,1976-01-01T00:00:00Z,2019-01-01T00:00:00Z,88,hagstofa:IDN02101,2026-10-24T10:21:27Z,pass,public,power,no,source
 hagstova_faroe_electricity_annual,hagstova,,16,P1Y,1990-01-01T00:00:00Z,2025-01-01T00:00:00Z,421,hagstova:UO03,2026-10-24T16:30:10Z,pass,public,power,no,source
 hifld_transmission_lines,none,,10692,snapshot,2026-11-20T02:48:53Z,2026-11-20T02:48:53Z,10692,hifld:transmission_lines,2026-11-20T02:48:53Z,pass,public,power,no,source
+home_solar_net_metering_annual,home,,51,P1Y,2015-01-01T00:00:00Z,2025-01-01T00:00:00Z,1071,erw:home_solar_net_metering_annual,,pass,public,power,yes,derived
 hops_croatia_annual,hops,,14,P1Y,2017-01-01T00:00:00Z,2025-01-01T00:00:00Z,126,hops:elektroenergetski_podaci,2026-10-26T06:50:52Z,pass,internal,power,no,source
 hub_price_comparison,hub,,39,P1M;P1Y,2025-11-01T00:00:00Z,2026-10-01T00:00:00Z,934,erw:hub_price_comparison,2026-11-30T06:26:13Z,pass,public,power;carbon,yes,derived
 ieso_generation_fuel_hourly,ieso,,8,PT1H,2020-01-01T05:00:00Z,2026-10-23T04:00:00Z,371781,ieso:gen_output_by_fuel_hourly,2026-10-24T02:01:32Z,pass,public,power,no,source
@@ -531,8 +534,8 @@ large_load_rule_reads,none,,1,event,2024-01-25T00:00:00Z,2026-10-07T00:00:00Z,87
 large_load_rules,none,,5,event,2024-01-25T00:00:00Z,2026-10-28T00:00:00Z,44,5 outlets,2026-10-08T05:09:36Z,pass,public,power;datacenters,no,model_extracted
 large_load_rules_internal,none,,6,event,2024-05-13T00:00:00Z,2026-12-17T00:00:00Z,79,6 outlets,2026-10-08T05:09:36Z,pass,internal,power;datacenters,no,model_extracted
 large_load_statements,none,,1,event,2024-05-01T00:00:00Z,2026-10-08T00:00:00Z,798,1 outlets,2026-10-19T09:42:07Z,pass,internal,power,no,model_extracted
-large_load_wait_summary,large,,30,,2026-08-26T00:00:00Z,2026-12-14T00:00:00Z,150,erw:large_load_wait_summary,2026-12-14T13:23:23Z,pass,internal,power;datacenters,yes,derived
-large_load_waits,none,,4,event,2010-05-27T00:00:00Z,2026-12-14T00:00:00Z,2819,4 outlets,2026-12-14T13:23:23Z,pass,internal,power;datacenters,no,derived
+large_load_wait_summary,large,,30,,2026-08-26T00:00:00Z,2026-12-14T00:00:00Z,150,erw:large_load_wait_summary,2026-12-22T00:34:28Z,pass,internal,power;datacenters,yes,derived
+large_load_waits,none,,4,event,2010-05-27T00:00:00Z,2026-12-14T00:00:00Z,2819,4 outlets,2026-12-22T00:34:28Z,pass,internal,power;datacenters,no,derived
 lbnl_hybrid_plants,lbnl,,1068,snapshot,2026-10-23T13:49:06Z,2026-10-23T13:49:06Z,1068,lbnl:hybrid_plants,2026-10-23T13:51:53Z,pass,internal,power,no,source
 lbnl_hybrid_ppa_prices,none,,1,event,2015-09-09T00:00:00Z,2025-06-13T00:00:00Z,113,1 outlets,2026-10-23T11:14:25Z,pass,public,power,no,source
 lbnl_interconnection_queue,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,38201,snapshot,2026-10-02T09:16:25Z,2026-10-02T09:16:25Z,38201,lbnl:queued_up,,pass,public,power,no,source

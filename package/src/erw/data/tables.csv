@@ -212,6 +212,7 @@ eia_annual_crosscheck_ba,public,,,,EIA,"Public: every publisher's terms the ERW 
 eia_annual_generation_ba,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_basin_production_monthly,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_biofuel_plants,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
+eia_biofuels_supply_monthly,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",whole
 eia_capacity_factors_annual,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_capacity_factors_monthly,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_cbecs_commercial_buildings,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
@@ -312,6 +313,7 @@ eia_steo_forecasts,public,,,,EIA,"Public: every publisher's terms the ERW read a
 eia_uranium_facilities,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_uranium_marketing_annual,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_uranium_production_quarterly,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
+eia_uranium_supply_annual,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",whole
 eia_wood_pellets_monthly,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_world_coal_annual,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_world_electricity_annual,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
@@ -479,6 +481,7 @@ grid_stress_yearly,public,,,,CAISO; EIA,"Public: every publisher's terms the ERW
 hagstofa_iceland_power_annual,public,,,,Statistics Iceland (Hagstofa Islands),"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 hagstova_faroe_electricity_annual,public,,,,Statistics Faroe Islands (Hagstova Foroya),"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 hifld_transmission_lines,public,,,,"Homeland Infrastructure Foundation-Level Data (HIFLD), served by Penn State PASDA","Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
+home_solar_net_metering_annual,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",whole
 hops_croatia_annual,internal,,,HOPS (the Croatian transmission system operator),HOPS (the Croatian transmission system operator),The ERW holds it for its own use only (needs written permission); it is never redistributed.,none
 hub_price_comparison,unsettled,license needed,2026-10-21,ISO-NE; MISO; NYISO,CAISO; EIA; ERCOT; ISO-NE; MISO; NYISO; SPP,"ISO-NE; MISO; NYISO's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21).",none
 ieso_generation_fuel_hourly,public,,,,"Independent Electricity System Operator (IESO), Ontario","Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none

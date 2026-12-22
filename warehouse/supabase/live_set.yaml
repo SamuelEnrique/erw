@@ -187,6 +187,10 @@ full:
   - '^iso_queue_statistics$'
   # session 30016 (chain 975): what became of the queue requests of each entry year, 1,917 rows; the Thesis Builder reads it
   - '^queue_outcomes_annual$'
+  # session 30020 (chain 975): the Thesis Builder reads them; 1,071, 120 and 629 rows
+  - '^home_solar_net_metering_annual$'
+  - '^eia_uranium_supply_annual$'
+  - '^eia_biofuels_supply_monthly$'
   # session 3984 (chain 279, docs/state/data_requests_ask.md rows 1 and 2): the forecast tool's parameters (768 rows: EIA's
   # overnight cost, JEDI's construction cost and taxable share, the gas defaults) and the ISOs' reserve margin reports
   # (5 rows), whole, so the chat's catalogue lists them and its tools read them; no page reads them: under review_hold
