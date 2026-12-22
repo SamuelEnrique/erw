@@ -1,0 +1,210 @@
+# The codebook's metadata of table eia_uranium_supply_annual (warehouse/codebook/build_variables.py; chain 630).
+# Read fields are rewritten from the table by the script; written fields (row, time, vintage_rule,
+# label, unit, missing_meaning, source_name, documented_by, particular) are kept. Shared column names
+# are defined in _shared.yaml.
+table: eia_uranium_supply_annual
+family: ''
+shape: series
+row: 'One yearly figure of US uranium supply: concentrate produced, or enrichment services bought by US reactors from one
+  country.'
+time: ts_utc is 1 January of the year at 00:00:00Z (freq P1Y).
+vintage_rule: Rewritten whole by each run (write_snapshot). vintage is the time EIA last saved the file a row was read from;
+  empty on the rows of the Monthly Energy Review.
+keys:
+- entity
+- variable
+- ts_utc
+license: public
+tier: source
+interval: P1Y
+source:
+- name: eia:uranium_production_annual U.S. Energy Information Administration, Domestic Uranium Production Report (Annual),
+    Table 3
+  url: https://www.eia.gov/uranium/production/annual/
+- name: eia:total_energy_table_8_2 U.S. Energy Information Administration, Monthly Energy Review, Table 8.2, Uranium Overview
+  url: https://www.eia.gov/totalenergy/data/monthly/
+- name: eia:uranium_marketing_table_16 U.S. Energy Information Administration, Uranium Marketing Annual Report, Table 16
+  url: https://www.eia.gov/uranium/marketing/
+cite: EIA. Via the Energy Research Warehouse (ERW), table `eia_uranium_supply_annual`.
+method: docs/methods/eia_uranium_supply.md
+header_title: EIA, uranium concentrate made in the U.S., and enrichment services bought by U.S. reactor owners and operators
+  by country of enrichment, a year (session 31013)
+header_shape: 'Shape: series (docs/datastandard.md v0). entity eia_uranium_supply:us; variable us_production, unit lb (pounds
+  of U3O8), and enrichment_from_<country>, enrichment_foreign_total, enrichment_total, unit SWU (separative work units); ts_utc
+  the year''s 1 January; freq P1Y; geo US; node EIA''s row name.'
+read:
+  date: '2026-12-22'
+  rows: 120
+  key_duplicates: 0
+columns:
+- name: entity
+  shared: true
+  type: text
+  values:
+    list:
+      eia_uranium_supply:us: 120
+  missing_cells: 0
+  particular: eia_uranium_supply:us on every row
+- name: variable
+  shared: true
+  type: text
+  values:
+    see: variables
+  missing_cells: 0
+- name: ts_utc
+  shared: true
+  type: utc time
+  values:
+    distinct: 77
+    earliest: '1949-01-01T00:00:00Z'
+    latest: '2025-01-01T00:00:00Z'
+  missing_cells: 0
+- name: value
+  shared: true
+  type: number
+  values:
+    distinct: 120
+    lowest: 21000.0
+    highest: 43700000.0
+  missing_cells: 0
+- name: unit
+  shared: true
+  type: text
+  values:
+    list:
+      SWU: 44
+      lb: 76
+  missing_cells: 0
+- name: freq
+  shared: true
+  type: text
+  values:
+    list:
+      P1Y: 120
+  missing_cells: 0
+- name: geo
+  shared: true
+  type: text
+  values:
+    list:
+      US: 120
+  missing_cells: 0
+- name: market
+  shared: true
+  type: empty
+  values:
+    note: no cell holds a value
+  missing_cells: 120
+  particular: 'Not filled: no cell holds a value'
+- name: node
+  shared: true
+  type: text
+  values:
+    list:
+      Domestic Concentrate Production: 62
+      Foreign total: 6
+      France: 3
+      Germany: 5
+      Netherlands: 6
+      Russia: 6
+      Total: 6
+      Total uranium concentrate production: 14
+      United Kingdom: 6
+      United States: 6
+  missing_cells: 0
+  particular: EIA's row name in the publication
+- name: source
+  shared: true
+  type: text
+  values:
+    list:
+      eia:total_energy_table_8_2: 62
+      eia:uranium_marketing_table_16: 44
+      eia:uranium_production_annual: 14
+  missing_cells: 0
+- name: source_url
+  shared: true
+  type: text
+  values:
+    list:
+      https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T08.02: 62
+      https://www.eia.gov/uranium/marketing/xls/umartable16figure15.xls: 7
+      https://www.eia.gov/uranium/marketing/xls/umartable16figure15.xlsx: 37
+      https://www.eia.gov/uranium/production/annual/xls/uprodshiptbl3.xlsx: 14
+  missing_cells: 0
+- name: retrieved_at
+  shared: true
+  type: utc time
+  values:
+    list:
+      '2026-12-22T00:45:21Z': 14
+      '2026-12-22T00:45:24Z': 62
+      '2026-12-22T00:45:26Z': 37
+      '2026-12-22T00:45:29Z': 7
+  missing_cells: 0
+- name: vintage
+  shared: true
+  type: utc time
+  values:
+    list:
+      '2025-09-22T12:31:58Z': 7
+      '2026-06-23T13:28:28Z': 14
+      '2026-07-29T14:20:48Z': 37
+  missing_cells: 62
+  particular: The file's last-modified time from EIA's server
+variables:
+- name: enrichment_foreign_total
+  label: The same, enriched outside the United States, as EIA totals it, SWU
+  unit: SWU
+  rows: 6
+  first: '2020-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: enrichment_from_france
+  label: Enrichment services bought in the year by owners and operators of US reactors, enriched in France, SWU
+  unit: SWU
+  rows: 3
+  first: '2023-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: enrichment_from_germany
+  label: Enrichment services bought in the year by owners and operators of US reactors, enriched in Germany, SWU
+  unit: SWU
+  rows: 5
+  first: '2020-01-01T00:00:00Z'
+  last: '2024-01-01T00:00:00Z'
+- name: enrichment_from_netherlands
+  label: Enrichment services bought in the year by owners and operators of US reactors, enriched in the Netherlands, SWU
+  unit: SWU
+  rows: 6
+  first: '2020-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: enrichment_from_russia
+  label: Enrichment services bought in the year by owners and operators of US reactors, enriched in Russia, SWU
+  unit: SWU
+  rows: 6
+  first: '2020-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: enrichment_from_united_kingdom
+  label: Enrichment services bought in the year by owners and operators of US reactors, enriched in the United Kingdom, SWU
+  unit: SWU
+  rows: 6
+  first: '2020-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: enrichment_from_united_states
+  label: Enrichment services bought in the year by owners and operators of US reactors, enriched in the United States, SWU
+  unit: SWU
+  rows: 6
+  first: '2020-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: enrichment_total
+  label: Enrichment services bought in the year by owners and operators of US reactors, all countries, SWU
+  unit: SWU
+  rows: 6
+  first: '2020-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: us_production
+  label: Uranium concentrate (U3O8) produced at US mills and in-situ plants in the year, pounds
+  unit: lb
+  rows: 76
+  first: '1949-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+second_look: null

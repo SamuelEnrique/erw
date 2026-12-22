@@ -1,0 +1,148 @@
+# The codebook's metadata of table eia_biofuels_supply_monthly (warehouse/codebook/build_variables.py; chain 630).
+# Read fields are rewritten from the table by the script; written fields (row, time, vintage_rule,
+# label, unit, missing_meaning, source_name, documented_by, particular) are kept. Shared column names
+# are defined in _shared.yaml.
+table: eia_biofuels_supply_monthly
+family: ''
+shape: series
+row: One month's net production, or imports, of biodiesel or of renewable diesel fuel in the United States.
+time: ts_utc is the first day of the month at 00:00:00Z (freq P1M).
+vintage_rule: Rewritten whole by each run (write_snapshot). vintage is not filled.
+keys:
+- entity
+- variable
+- ts_utc
+license: public
+tier: source
+interval: P1M
+source:
+- name: eia:petroleum/sum/snd U.S. Energy Information Administration, Petroleum Supply Monthly, supply and disposition (API
+    v2, route petroleum/sum/snd)
+  url: https://www.eia.gov/petroleum/supply/monthly/
+cite: EIA. Via the Energy Research Warehouse (ERW), table `eia_biofuels_supply_monthly`.
+method: docs/methods/eia_biofuels_supply.md
+header_title: 'EIA, biodiesel and renewable diesel fuel, the U.S.: net production of the biofuels plants, and imports, a month
+  (session 31010)'
+header_shape: 'Shape: series (docs/datastandard.md v0). entity eia_biofuels_supply:<EIA''s series id>; variable biofuels_plant_net_production
+  or imports; unit kbbl (EIA''s MBBL: thousand barrels in the month); ts_utc the month''s first day; freq P1M; geo US; node
+  EIA''s name of the series, word for word.'
+read:
+  date: '2026-12-22'
+  rows: 629
+  key_duplicates: 0
+columns:
+- name: entity
+  shared: true
+  type: text
+  values:
+    list:
+      eia_biofuels_supply:M_EPOORDB_IM0_NUS-Z00_MBBL: 208
+      eia_biofuels_supply:M_EPOORDB_YNP_NUS_MBBL: 189
+      eia_biofuels_supply:M_EPOORDO_IM0_NUS-Z00_MBBL: 163
+      eia_biofuels_supply:M_EPOORDO_YNP_NUS_MBBL: 69
+  missing_cells: 0
+  particular: eia_biofuels_supply:<EIA's series id>
+- name: variable
+  shared: true
+  type: text
+  values:
+    see: variables
+  missing_cells: 0
+- name: ts_utc
+  shared: true
+  type: utc time
+  values:
+    distinct: 211
+    earliest: '2009-01-01T00:00:00Z'
+    latest: '2026-09-01T00:00:00Z'
+  missing_cells: 0
+- name: value
+  shared: true
+  type: number
+  values:
+    distinct: 545
+    lowest: 1.0
+    highest: 7894.0
+  missing_cells: 0
+- name: unit
+  shared: true
+  type: text
+  values:
+    list:
+      kbbl: 629
+  missing_cells: 0
+- name: freq
+  shared: true
+  type: text
+  values:
+    list:
+      P1M: 629
+  missing_cells: 0
+- name: geo
+  shared: true
+  type: text
+  values:
+    list:
+      US: 629
+  missing_cells: 0
+- name: market
+  shared: true
+  type: empty
+  values:
+    note: no cell holds a value
+  missing_cells: 629
+  particular: 'Not filled: no cell holds a value'
+- name: node
+  shared: true
+  type: text
+  values:
+    list:
+      U.S. Biofuels Plant Net Production of Biodiesel (Thousand Barrels): 189
+      U.S. Biofuels Plant Net Production of Renewable Diesel Fuel (Thousand Barrels): 69
+      U.S. Imports of Biodiesel (Thousand Barrels): 208
+      U.S. Imports of Renewable Diesel Fuel (Thousand Barrels): 163
+  missing_cells: 0
+  particular: EIA's name of the series, word for word
+- name: source
+  shared: true
+  type: text
+  values:
+    list:
+      eia:petroleum/sum/snd: 629
+  missing_cells: 0
+- name: source_url
+  shared: true
+  type: text
+  values:
+    list:
+      ? https://api.eia.gov/v2/petroleum/sum/snd/data/?api_key=REDACTED&frequency=monthly&data%5B%5D=value&facets%5Bseries%5D%5B%5D=M_EPOORDB_YNP_NUS_MBBL&facets%5Bseries%5D%5B%5D=M_EPOORDO_YNP_NUS_MBBL&facets%5Bseries%5D%5B%5D=M_EPOORDB_IM0_NUS-Z00_MBBL&facets%5Bseries%5D%5B%5D=M_EPOORDO_IM0_NUS-Z00_MBBL&offset=0&length=5000&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=asc
+      : 629
+  missing_cells: 0
+- name: retrieved_at
+  shared: true
+  type: utc time
+  values:
+    list:
+      '2026-12-22T00:45:18Z': 629
+  missing_cells: 0
+- name: vintage
+  shared: true
+  type: empty
+  values:
+    note: no cell holds a value
+  missing_cells: 629
+  particular: 'Not filled: no cell holds a value'
+variables:
+- name: biofuels_plant_net_production
+  label: Net production of the fuel by US biofuels plants in the month, thousand barrels; node says which fuel
+  unit: kbbl
+  rows: 258
+  first: '2011-01-01T00:00:00Z'
+  last: '2026-09-01T00:00:00Z'
+- name: imports
+  label: Imports of the fuel in the month, thousand barrels; node says which fuel
+  unit: kbbl
+  rows: 371
+  first: '2009-01-01T00:00:00Z'
+  last: '2026-09-01T00:00:00Z'
+second_look: null
