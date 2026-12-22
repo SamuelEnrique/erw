@@ -83,3 +83,4 @@ session).
 | 16:36 | 36055 | Part A. One pass under the second brief read alone: home solar 8 and 7, renewable diesel 8 and 7.5. Written into the page and the evidence file (section 10). An editor's pass on each begun |
 | 16:50 | 36058 | Part A. The LNG report's fourth version read alone by two confirming readers: 8 and 8. Six readers of six at 8 over two versions; the fourth is the one to show |
 | 17:29 | 36066 | Part A. An editor's pass on the two reports of the second brief, read alone: home solar 7 and 7, renewable diesel 8 and 7. The page's first part rewritten as the whole answer with one table; a second editor begun on renewable diesel |
+| 17:52 | 36067 | Part A. The session report brought current; the second editor of the renewable diesel report still at work |
