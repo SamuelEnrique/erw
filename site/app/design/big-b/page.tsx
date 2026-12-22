@@ -16,7 +16,7 @@ export default function Page() {
         <div className="flex flex-col gap-6">
           <header className="flex flex-wrap items-end justify-between gap-x-14 gap-y-3 border-b border-rule pb-4">
             <h1 className="m-0">Who has signed?</h1>
-            <p className="m-0 max-w-[58ch] text-base">For a planner or an investor: every large-load figure a utility has filed as under agreement.</p>
+            <p className="m-0 max-w-[58ch] text-base">For a planner or an investor: the largest loads utilities have filed as under agreement.</p>
           </header>
           <Signed load={more.load as unknown as Load[]} />
         </div>
