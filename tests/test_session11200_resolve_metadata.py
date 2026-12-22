@@ -4,6 +4,7 @@ A temporary repository: main and the data machine's commit both rewrite coverage
 both sides with different runs); the rebase stops; scripts/resolve_metadata.py keeps each table's row from the side
 with the later last_run, stages the file, and the rebase continues. A conflict in any other file is left (exit 1).
 """
+import json
 import os
 import shutil
 import subprocess
@@ -137,6 +138,53 @@ class TheBuilds(TheResolver):
         r = self.stopped("no stamp", "2026-12-20T00:00:00Z")
         self.assertNotEqual(r.returncode, 0)
         self.g("rebase", "--abort")
+
+
+class TheBoardsRows(TheResolver):
+    """Session 30048 (chain 970, row C990-7): GitHub's later build holds ERCOT as of November; the data machine's holds it today."""
+
+    @staticmethod
+    def r(rid, day, group="power", **more):
+        return dict({"id": rid, "group": group, "freq": "daily", "status": "ok", "source": 0, "last": {"t": day, "v": 1}}, **more)
+
+    def side(self, stamp, rows, lengths, hours):
+        for p in ("site/public/board/s", "site/public/board/h", "site/data"):
+            os.makedirs(os.path.join(self.d, p), exist_ok=True)
+        self.write("site/data/board.json", json.dumps({"built": stamp, "sources": ["x"], "groups": [{"id": "power"}], "rows": rows}))
+        for rid, n in lengths.items():
+            self.write(f"site/public/board/s/{rid}.json", json.dumps({"id": rid, "by": stamp, "v": [1] * n}))
+        for name, (t0, n) in hours.items():
+            self.write(f"site/public/board/h/{name}.json", json.dumps({"by": stamp, "t0": t0, "n": n}))
+
+    def test_a_current_row_of_the_earlier_build_is_kept_with_its_files(self):
+        for p in ("warehouse/derived/page_keep.py", "warehouse/metadata/license_status.py"):
+            os.makedirs(os.path.dirname(os.path.join(self.d, p)), exist_ok=True)
+        shutil.copy(os.path.join(ROOT, "warehouse", "derived", "page_keep.py"), os.path.join(self.d, "warehouse", "derived"))
+        self.write("warehouse/metadata/license_status.py", "def held_grids():\n    return ['NYISO']\n")
+        r = self.r
+        self.side("2026-12-18T00:00:00Z", [r("ercot-a", "2026-11-28"), r("caiso-a", "2026-12-17")], {"ercot-a": 100, "caiso-a": 50}, {"ercot-a": (0, 10)})
+        self.g("add", "-A"), self.g("commit", "-qm", "both"), self.g("checkout", "-q", "-b", "dm")
+        self.side("2026-12-19T09:00:00Z", [r("ercot-a", "2026-12-19"), r("caiso-a", "2026-12-18")], {"ercot-a": 121, "caiso-a": 51}, {"ercot-a": (0, 31)})
+        self.g("add", "-A"), self.g("commit", "-qm", "data machine"), self.g("checkout", "-q", "main")
+        held = {"since": "2026-11-28", "newest": "2026-12-19", "why": "the new build's history is shorter"}
+        self.side("2026-12-19T16:00:00Z", [r("ercot-a", "2026-11-28", held=held), r("caiso-a", "2026-12-19"), r("spp-a", "2026-11-01", held=dict(held, since="2026-11-01"))],
+                  {"ercot-a": 100, "caiso-a": 52, "spp-a": 9}, {"ercot-a": (0, 12)})
+        self.g("add", "-A"), self.g("commit", "-qm", "GitHub"), self.g("checkout", "-q", "dm")
+        self.assertNotEqual(self.g("rebase", "main", check=False).returncode, 0)
+        out = self.resolver()
+        self.assertEqual(out.returncode, 0, out.stdout + out.stderr)
+        self.assertEqual(self.g("diff", "--name-only", "--diff-filter=U").stdout, "")
+        self.assertEqual(self.g("diff", "--name-only").stdout, "")                        # everything written is staged
+        b = json.loads(self.read("site/data/board.json"))
+        by = {x["id"]: x for x in b["rows"]}
+        self.assertEqual(b["built"], "2026-12-19T16:00:00Z")
+        self.assertEqual(by["ercot-a"]["last"]["t"], "2026-12-19")                        # the data machine's row
+        self.assertNotIn("held", by["ercot-a"])
+        self.assertEqual(by["caiso-a"]["last"]["t"], "2026-12-19")                        # GitHub's row
+        self.assertEqual(by["spp-a"]["held"]["since"], "2026-11-01")                      # a row GitHub had to hold stays marked
+        size = lambda rid: len(json.loads(self.read(f"site/public/board/s/{rid}.json"))["v"])
+        self.assertEqual((size("ercot-a"), size("caiso-a")), (121, 52))                   # each row's history with its row
+        self.assertEqual(json.loads(self.read("site/public/board/h/ercot-a.json"))["n"], 31)
 
 
 if __name__ == "__main__":

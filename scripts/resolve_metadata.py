@@ -21,6 +21,10 @@ build is taken from the side that built it later (as sessions did by hand), neve
 the other:
 
   site/data/board.json, site/public/board/**                       the stamp of site/data/board.json
+      Session 30048 (row C990-7): then the rows of the earlier build that page_keep.py would keep are put back, each with
+      its series file, by its own rule (a later last day, or the longer history). GitHub's runner holds no ERCOT history,
+      so its build kept ERCOT's rows of 28 November, and being the later build it replaced the data machine's current
+      ones every night: 91 rows stood still for three weeks.
   site/data/datacenter/index.json, site/data/datacenter/*_YYYY.json   the stamp of index.json (the folder's other files
                                                                    have builders of their own and are left)
 
@@ -37,6 +41,7 @@ import os
 import re
 import subprocess
 import sys
+import zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CSV_KINDS = {
@@ -52,11 +57,21 @@ KNOWN = set(CSV_KINDS) | {MD, LLMS}
 BUILDS = [("site/data/board.json", ["site/data/board.json", "site/public/board"], re.compile(r"^site/(data/board\.json|public/board/.+)$")),
           ("site/data/datacenter/index.json", ["site/data/datacenter/index.json", ":(glob)site/data/datacenter/*_[0-9][0-9][0-9][0-9].json"],
            re.compile(r"^site/data/datacenter/(index|[a-z]+_\d{4})\.json$"))]
+BOARD = "site/data/board.json"
 TABLE_LINE = re.compile(r"^\| `([^`]+)` \|")
 
 
 def git(*args):
     return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
+
+
+def tree(ref, folder):
+    """{path: bytes} of the files a side holds under a folder; {} when it holds none."""
+    r = subprocess.run(["git", "archive", "--format=zip", "-0", ref, "--", folder], cwd=ROOT, capture_output=True)
+    if r.returncode != 0:
+        return {}
+    with zipfile.ZipFile(io.BytesIO(r.stdout)) as z:
+        return {n: z.read(n) for n in z.namelist() if not n.endswith("/")}
 
 
 def hunks(lines):
@@ -168,6 +183,51 @@ def resolve_build(stamp_file, paths):
     if r.returncode != 0:
         raise ValueError(f"{stamp_file}: git restore from {side}: {r.stderr.strip()[-200:]}")
     print(f"{stamp_file}: the build of {built(side, stamp_file)} kept, from {side}")
+    if stamp_file == BOARD:
+        join_board(side, "HEAD" if side == ref else ref)
+
+
+def join_board(later, earlier):
+    """The rows of the earlier board that are no worse than the later build's, by page_keep.py's own rule (choose()), with their files.
+    The later build is in the worktree when this runs. A board without rows is left as it is."""
+    new, old = (json.loads(git("show", f"{r}:{BOARD}").stdout) for r in (later, earlier))
+    if not new.get("rows") or not old.get("rows"):
+        return
+    sys.path.insert(0, os.path.join(ROOT, "warehouse", "derived"))
+    import page_keep as pk
+    s_new, s_old = tree(later, "site/public/board"), tree(earlier, "site/public/board")
+
+    def points(files):
+        def f(rid):
+            body = files.get(f"site/public/board/s/{rid}.json")
+            return len(json.loads(body).get("v") or []) if body else None
+        return f
+    rows, sources, kept, _ = pk.merge_rows(old, new, points(s_old), points(s_new), lambda s: None, together=pk.board_together)
+    # a row its own side had to hold (page_keep marked it in that side's run) keeps the mark and its reason; no other row gets one
+    back = {i for i, _ in kept}
+    pk.mark_held(rows, {r["id"]: r["held"]["why"] for b in (old, new) for r in b["rows"] if r.get("held") and (r["id"] in back) == (b is old)})
+    changed = []
+
+    def put(path, body):
+        full = os.path.join(ROOT, path)
+        os.makedirs(os.path.dirname(full), exist_ok=True)
+        with open(full, "wb") as fh:
+            fh.write(body)
+        changed.append(path)
+    for rid, _ in kept:
+        path = f"site/public/board/s/{rid}.json"
+        if path in s_old and s_old[path] != s_new.get(path):
+            put(path, s_old[path])
+    for path, body in s_old.items():
+        if path.startswith("site/public/board/h/") and path in s_new:      # an hourly file only one side holds follows the later build
+            a, b = json.loads(body), json.loads(s_new[path])
+            if a.get("t0", 0) + a.get("n", 0) > b.get("t0", 0) + b.get("n", 0) and a.get("t0", 0) <= b.get("t0", 0):
+                put(path, body)
+    pk.dump(os.path.join(ROOT, BOARD), dict(new, sources=sources, rows=rows))
+    r = git("add", "--", BOARD, *([] if not changed else ["site/public/board"]))
+    if r.returncode != 0:
+        raise ValueError(f"{BOARD}: git add: {r.stderr.strip()[-200:]}")
+    print(f"{BOARD}: {len(kept)} rows of the earlier build kept beside it ({built(earlier, BOARD)}), {len(changed)} files with them")
 
 
 def main():
