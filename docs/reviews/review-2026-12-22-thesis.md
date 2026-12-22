@@ -2,15 +2,15 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-**Where it stands at 03:33 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
+**Where it stands at 03:55 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
 of them four or five times. No niche has reached the bar of 8 and 8. The best is renewable gas (7 and 7). Crude exports has 7 and 6, and LNG 6.5 and 6.5.
-Eight niches have used their five tries without reaching the bar: uranium, LNG, queue withdrawals, time to connect,
-EV charging, curtailment, wood pellets and renewable diesel. One reader in two said
+Ten niches have used their five tries without reaching the bar. Crude exports has one more report on its way to readers, and geothermal
+has four tries left. One reader in two said
 "show it", narrowly, of uranium's last two tries and of time to connect's last; both readers said it of renewable
-gas try 5 (7 and 7), the first niche where both would show it; it has one try left. The scores have stood near 6 since the third try: each round mends what the last readers named, and new readers name
+gas tries 5 and 6 (7 and 7 each time), the only niche where both would show it. The scores have stood near 6 since the third try: each round mends what the last readers named, and new readers name
 other gaps. This page changes as each part finishes.
 
-**What 104 readings say, in one line:** the rows are nearly all right, and no reader found a storage title or a
+**What 108 readings say, in one line:** the rows are nearly all right, and no reader found a storage title or a
 market-report seller. But the page a report cites often holds a bigger fact than the one the report took. Three examples:
 
 - LNG: the report gave a claim capped at USD 170 million. The same filing holds BP's, of USD 3.7 billion to over 6 billion.
@@ -51,6 +51,12 @@ percent of signed capacity still left the queue. The rule now looks at the sente
 **A false label of ours, found by an agent that read the source's note.** The tool called DOE's count of fast charging ports "public".
 It counts public and private ones: 68,599, against 66,985 public ones by DOE's own page. The chart now says so.
 
+**What is new since 03:33: the tool reads its own report once more before you do.** Most of what cost points at the end was a line that
+another line, or its own cited page, spoke against. One more step now lays the finished report beside its pages and names such lines. The
+tool changes a line only when it can prove the fault, and every change is in the run's log. In its first use it took nine corrections of
+renewable gas; eight were right. One was wrong: it wrote "California and Oregon" for a count of California alone, because our store
+had cut the table short. No reader noticed. The store's passage is whole now. It would add about USD 0.10 to a paid run.
+
 **The bar you set:** two fresh readers give 8 of 10 on the tool's own material. No empty line. Every company has a status,
 an owner and a latest round from a cited page, or "no round applies". Every chart measures the niche's own question. A
 niche the tool has never seen runs from start to end without a person.
@@ -67,14 +73,14 @@ that count each niche may have five.
 | Uranium and enrichment | 7 and 7 | 6 and 7 | 5, the last | Output of 2026 read as a fall, though nine months already passed the whole of 2025; owners' stocks of enriched uranium called "not known", though the cited page gives them; Centrus's plan of 7 December missing |
 | LNG export terminals | 6 and 7 | 6.5 and 6.5 | 5, the last | "Eleven large terminals" counts two in Mexico (being corrected in the store); a South Korean plan with no settled terms stood in the money table (taken out in code since); plants run above the capacity drawn, and the report did not say so |
 | Geothermal | 6 and 6 | 5 and 5 | 1 | Its store is being mended: Fervo's costs and contracts, four private rounds |
-| Renewable gas for transport | 6 and 6 | 7 and 7 | 4 | The credit surplus of 2026 left as "not known", though the report's own monthly figures give it; one plant sale without its seller; two prices of the same credit with no word on whose each is |
+| Renewable gas for transport | 6 and 6 | 7 and 7 | 5, the last | No wrong row. It asks what plants are worth and leaves out what bp paid for Archaea; Divert's purchase of two plants is missing (both being mended); figures spelled in words (mended in code since) |
 | Time to connect to the grid | 6 and 6 | 6 and 7 | 5, the last | The projects behind each median came from other regions a year before, and the trends did not say so (mended in code since); GridUnity's row lacks money its own cited page gives (being mended) |
 | EV fast charging | 5 and 5 | 6 and 6 | 5, the last | LS Power's offer for the whole of EVgo was left out of the money lead, being priced by the share (mended in code since); no use rate for the whole country: see the question below |
 | Curtailment, California | 5 and 5 | 6 and 6 | 5, the last | Form Energy, an obvious company, missing (its store is being mended); "nearly all" said of a share that was half in January (mended in code since) |
 | Projects that leave the queue | refused | 6 and 6 | 5, the last | A title its own chart contradicts (mended in code since); no chart of capacity leaving by year; how much of the exits was a clean-out of old requests called "not known", though a cited page says it (being mended) |
 | Wood pellets | refused | 6 and 6 | 5, the last | 9.0 million tonnes of mills that sell to the UK read as tonnes the UK stops buying; three buyers described from 2018 contracts, while Enviva's larger ones are left out (being mended) |
 | US crude oil exports (new) | none | 7 and 6 | 4 | The federal approval of the Blue Marlin port on 5 November is missing: only the press and a page that refuses us tell it; the Enterprise row still described a port given up on 11 December (being mended for the last try) |
-| Home solar after the tax credit (new) | none | 6 and 6 | 4 | Sunrun's sentence quoted for a ruling it does not speak of; the growth of prepaid leases, which a cited page gives, left out; two of the charts miss the question. Being mended for the last try |
+| Home solar after the tax credit (new) | none | 6 and 6 | 5, the last | The federal count rose 24 percent in the second quarter and the trade group's fell 12, and the report never says they disagree; two lenders shown with no round, though both raised money in 2026 (being mended); a merger paid in shares shown as USD 700 million raised (mended in code since) |
 | Renewable diesel and biodiesel (new) | none | 6 and 6 | 5, the last | Six events of one day run together in one long block (mended in code since); California's credit price, the tariffs proposed in November and how full the plants run are missing (being mended) |
 
 ## The three new niches, and why
