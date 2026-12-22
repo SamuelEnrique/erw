@@ -1,0 +1,19 @@
+{
+ "key": "homesolar",
+ "niche": "Home solar after the federal tax credit",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-11-27: A judge of Arizona's utility commission recommended rejecting the plan of the utility Arizona Public Service to more than double its extra charge on homes with rooftop solar, says Vote Solar, a group that opposed the plan in the case.",
+   "url": "https://votesolar.org/aps-rate-case-draft-decision-proposes-rejecting-solar-fee-increase",
+   "said": "In a recommended decision on Arizona Public Service’s (APS) latest rate case on November 27, an Administrative Law Judge of the Arizona Corporation Commission (ACC) recommended rejecting APS’s proposal to more than double the Grid Access Charge (GAC), marking another step toward ending the discriminatory charge imposed on Arizona customers with rooftop solar."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"A judge of Arizona's utility commission recommended rejecting the plan of the utility Arizona Public Service to more than double its extra charge on homes with rooftop solar, says Vote Solar, a group that opposed the plan in the case.\" was followed on 2026-12-17: The commission approved the judge's order on 17 December 2026 with amendments, and the utility expects its new rates from 1 January 2027. Its filing of the vote does not say what the amended order did with the charge on solar homes.",
+   "url": "https://www.sec.gov/Archives/edgar/data/764622/000076462226000059/pnw-20261217.htm",
+   "said": "On November 27, 2026, an Administrative Law Judge issued a Recommended Opinion and Order (the “2025 Rate Case ROO”), which was approved by the ACC on December 17, 2026 with various amendments. In summary, the 2025 Rate Case ROO, as amended and approved, included the following: ... APS expects the new rates to become effective on and after January 1, 2027."
+  }
+ ]
+}
