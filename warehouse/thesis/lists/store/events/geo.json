@@ -2102,6 +2102,55 @@
    }
   },
   {
+   "date": "2026-06",
+   "what": "California's utilities commission reported the average cost of geothermal power under contracts of a fixed price, old and new, in 2025: USD 65 per MWh (computed) for community choice aggregators and USD 82 (computed) for the large investor-owned utilities, in 2025 dollars. Contracts tied to a market index are left out, and the report warns that the two averages cannot be directly compared.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "California Public Utilities Commission",
+   "sources": [
+    {
+     "url": "https://webproda.cpuc.ca.gov/-/media/cpuc-website/industries-and-topics/documents/energy/rps/2026/2026-padilla-report.pdf",
+     "title": "2026 Padilla Report: Costs and Cost Savings for the RPS Program",
+     "page_age": "",
+     "passages": [
+      "do not incorporate the Index + REC contracts; they only detail costs from fixed-price contracts which include both energy and RECs. ... cannot be directly compared to the IOUs’ RPS procurement expenditures ... These “bundled all-in” contracts make up the entirety of the IOUs’ ... All figures are in 2025 dollars. ... Weighted Average RPS Procurement Expenditures for IOUs in 2025 (¢/kWh) ... Geothermal Total Only 2 Contracts 6.9 - 8.2 ... Weighted Average RPS Procurement Expenditures for CCAs (Bundled Energy, Index + REC, and REC-Only Transactions) for 2025 (¢/kWh) ... Geothermal Total 6.5 -"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, geo_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "do not incorporate the Index + REC contracts; they only detail costs from fixed-price contracts which include both energy and RECs. ... cannot be directly compared to the IOUs’ RPS procurement expenditures ... These “bundled all-in” contracts make up the entirety of the IOUs’ ... All figures are in 2025 dollars. ... Weighted Average RPS Procurement Expenditures for IOUs in 2025 (¢/kWh) ... Geothermal Total Only 2 Contracts 6.9 - 8.2 ... Weighted Average RPS Procurement Expenditures for CCAs (Bundled Energy, Index + REC, and REC-Only Transactions) for 2025 (¢/kWh) ... Geothermal Total 6.5 -",
+   "checked": {
+    "by": "second reader, geo_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "The commission lists the report among those it sent to the legislature in June 2026.",
+    "pages": [
+     "https://webproda.cpuc.ca.gov/about-cpuc/divisions/office-of-governmental-affairs/2026-reports-to-the-legislature"
+    ],
+    "said": "June 2026: 2026 Padilla Report",
+    "publisher": "California Public Utilities Commission",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-05-21",
    "what": "Eavor said the first loop of its closed-loop plant at Geretsried, Germany, makes about 8.5 MW of heat with four working pairs of horizontal wells, where 12 were designed. Since start-up it averaged 11.8 MW of heat, turned into electricity at roughly 4.3%, or about 0.5 MW (computed); the plant was designed for 8.2 MW of electricity from four loops.",
    "kind": "record or published count",
