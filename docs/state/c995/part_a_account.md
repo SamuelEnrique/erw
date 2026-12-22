@@ -150,8 +150,8 @@ Key: `ev_x` agent, `ev_y` tool; `lng_x` agent, `lng_y` tool. Chain 975's own rea
 reports 6 and 6 (EV) and 6.5 and 6.5 (LNG), read alone.
 
 - All four readers forward the agent's report only. Over the four pairs, ten readers of ten.
-- The LNG report has two fresh readers at 8, the bar Samuel set. It was read beside a weaker report, which lifts a
-  score; a reader who sees it alone should confirm it.
+- The LNG report had two readers at 8 beside the tool's. Read alone it has 7 and 8 (section 6): pairing lifts a
+  score, and the bar is of a report read alone.
 - The agents' reports scored above the hand-written ones (7.9 against 7.4). The brief lists the faults the first
   six readers found in the hand-written reports, and the agents ran a script against them. None of the four
   verdicts reports the words "the store" or a count that differs from its rows. One still found three headings

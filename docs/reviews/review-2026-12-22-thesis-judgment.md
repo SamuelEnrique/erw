@@ -124,7 +124,7 @@ a report: chain 975 ran each niche six times, with a mend of the code between, t
 4. **Spend the mending on the store's search**: latest rounds, the companies a search finds in a minute, deal
    prices of earlier years. This is what every reader found missing in both reports of a pair.
 5. **On 4 January, sell reports, not a button.** A report on a niche whose store is built, and whose cold readers
-   said 8 reading it alone, can be sold that day. LNG is the nearest: 7 and 8 alone, with four named mends. A box
+   said 8 reading it alone, can be sold that day. LNG and wood pellets are the nearest: each has a 7 and an 8 alone, with its mends named. A box
    that writes any niche in minutes cannot be promised by then: no paid run can be tested before 1 January, and the
    launch audit already holds the tool back.
 
