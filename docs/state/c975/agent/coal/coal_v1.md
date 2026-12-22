@@ -398,7 +398,7 @@ E&E News has reported doubts about whether the Alaska plant stands on firm groun
 What it shows:
 
 - **Federal programmes are the largest source, up to USD 950 million together [a]; the largest single sum is KOREIT's USD 500 million, a commitment.** Two of the three programmes are limits [S37, S39], and none is shown here as paid out. The four jobs whose own federal sum is on a cited page come to USD 253 million [a]. The federal part is half at Warrior Run, 27 percent at Mitchell [a] and 19 percent at Ghent [a]; the rest is for the owners to find. At Mitchell, Kentucky's approval depends on the federal money arriving [S32].
-- **The money mends and designs; it does not yet build.** The Alaska award is for engineering and design [S38]. At the federal cost assumption for a new coal plant with capture, 1,250 MW would cost USD 6.9 billion to USD 9.7 billion before interest, and before what it costs to build in Alaska [a] [S44]. It goes to Terra Energy Center Corporation [S38], whose plant KOREIT's USD 500 million is for [S98].
+- **The money mends and designs; it does not yet build.** The Alaska award, to Terra Energy Center Corporation, is for engineering and design [S38]. At the federal cost assumption for a new coal plant with capture, 1,250 MW would cost USD 6.9 billion to USD 9.7 billion before interest, and before what it costs to build in Alaska [a] [S44]. KOREIT's USD 500 million is for the same company's plant [S98].
 - **Two trades have a price.** Keystone's share came to USD 348 a kW [a]; Colstrip's shares went for nothing. At Colstrip the taker took on the operating cost [S56].
 - **Venture money is thin.** The one round, USD 18 million, went to a maker of carbon capture.
 
@@ -418,7 +418,7 @@ What it shows:
 | 8 December 2026 | Ohio, Senate Bill 151 | A coal plant that agreed in a settlement to shut must run on, if certain conditions are met; covers earlier settlements and plants of cooperatives, by the bill's analysis [S12] | Takes effect on 9 March 2027 [S13] |
 | 4 June 2026 | Colorado, act on units held open by federal order | A utility with a unit held open by federal order must report its cost and output after 150 days, then every 90 [S40] | Law |
 
-The states pull in two directions. Ohio's law can hold a plant past the date its owner agreed to; the one Ohio unit with a date in the federal list is Cardinal 3, 620 MW, December 2028 [T4], which Buckeye Power owns [T11]. Miami Fort, 1,020 MW, also in Ohio, is to stop burning coal by early 2028 by its owner's word [S29]; the pages do not say that a settlement binds either. The EPA repeals and the delay on ash water cut what a plant must spend to stay; they bring no revenue to a unit that seldom runs.
+Ohio's law can hold a plant past the date its owner agreed to; the one Ohio unit with a date in the federal list is Cardinal 3, 620 MW, December 2028 [T4], which Buckeye Power owns [T11]. Miami Fort, 1,020 MW, also in Ohio, is to stop burning coal by early 2028 by its owner's word [S29]; the pages do not say that a settlement binds either. The EPA repeals and the delay on ash water cut what a plant must spend to stay; they bring no revenue to a unit that seldom runs.
 
 ## 9. The last twelve months, in order of weight
 

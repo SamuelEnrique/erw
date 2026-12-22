@@ -2,11 +2,13 @@ clean
 LOOK AT
 - a constant: sum 'days_orders': 16, days from 12 to 28 February 2027
 - a constant: sum 'days_orders': 31, days of March 2027
-- a constant: sum 'camp7_cf25': 5088, hours of January to July
-- a constant: sum 'camp7_cf26': 5088, hours of January to July
 - a constant: sum 'craig_cf': 6552, hours of January to September
+- a constant: sum 'camp_cf26': 7296, hours of January to October
+- a constant: sum 'camp_cf25': 7296, hours of January to October
+- a constant: sum 'cul_max': 7296, hours of January to October
 - a constant: sum 'sch_q1': 90, days of the first quarter
 - a constant: sum 'sch_q2': 91, days of the second quarter
+- a constant: sum 'sch_q3': 92, days of the third quarter
 - a constant: sum 'camp_lo': 518, days from 1 May 2025 to 30 September 2026
 - a constant: sum 'camp_hi': 488, days from 31 May 2025 to 30 September 2026
 - a constant: sum 'cen_total': 9.6, USD million, half of the claim: the USD 9,600,000 of S41
