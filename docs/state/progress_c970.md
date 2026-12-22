@@ -6,9 +6,9 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 ## If this window stops here (kept current)
 
 0. Live, each with 0 differences in 29 pages: landings 1 to 17 (the last at 12:17 UTC, 22 December).
-0b. **In order after 16:15 UTC on 22 December, once GitHub's daily run has pushed:** 18, 19, 20 (gated clean at 13:23, 13:52 and 14:22 UTC),
-   then 21 to 48, the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land48` holds the commits of all; each is gated
-   in its turn from its own branch (`task/c970-land-21` to `-43` on the data machine; the session numbers are below).
+0b. **In order after 16:15 UTC on 22 December, once GitHub's daily run has pushed:** 18 to 24 (gated clean),
+   then 25 to 53, the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land53` holds the commits of all; each is gated
+   in its turn from its own branch (`task/c970-land-25` to `-53` on the data machine; the session numbers are below).
 1. The steps are scripts (`runs/c970/` on the data machine): `cycle.sh <gated N>` lands N; `both.sh <N> - 560` waits, takes the after snapshot and
    compares; `next_gate.sh <gated N> <next X>` merges N into X, pushes X and starts its gate. Each stops at the first thing not clean.
 2. After it, on the main that holds the daily run's push: the lines of `energy_projects` in `coverage.csv`, `docs/coverage.md`,
@@ -239,6 +239,14 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   - 47 (30055, rows CA1, C910-F4, F5, F7): what the license record counts (requests, not publishers); the tool list as the tools stand.
   - 48 (30056, row C910-F3): a facility outside the US keeps the country its story states (16 rows). The US count stays 278. The table
     takes it up at the first daily run after the landing. Row C910-F2 needs nothing: 0 of 2,271 policy rows are bare today.
+  - 49 (30057): megawatts and megawatt-hours whole from 100 up (EIA gives one decimal; "56,772.20 MW" said more); hourly charts
+    labelled on whole hours, not 03:50 and 07:40.
+  - 50 (30058, the rest of row C990-38): the resources map links to its method note, where it printed it whole, session log and all.
+  - 51 (30059): `/congestion` says what each constraint is ("Line from DOUBLTTP to FRIARS, 138 kV"), from the operator's own words.
+  - 52 (30060): the seven big grids named in the network picture; a chosen grid's own figure first on its exchange view. The names were
+    tried in a small page with the site's own library, at 748 and 358 px: all seven can be read at both.
+  - 53 (30061): a scale under the demand heat map; no column of zeros on `/companies`; "603 tables, 177,250,145 rows".
+- Row FW18 (one verb for the two CO2 rows) is closed by its own default: asked on 10 December, "the words stay as they are".
 - Row 39 (the demos) is built on `wip/c970-demos` and **not** landed: those four pages are open, and a landing may move nothing on an open
   page. Question 5 of the review page.
 - Eleven older tests fail where `site/node_modules` exists and skip in the gate, where it does not yet (sessions 148, 7534, 8901, 7601,
