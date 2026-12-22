@@ -20,7 +20,9 @@ never a guess; to rewrite an event of the store, `gap` is its first eight to twe
 4. **The year's deals, agreements or rounds** the report lacks, those the verdicts name first.
 5. **Every "not given", "none" and "the only"** of the report: the store's passages first, then the cited page itself, then one search.
 6. **Every figure made by dividing**: what the page says its top includes and its bottom leaves out.
-7. **Everything the verdicts name as missing or wrong in fact.** Never take a figure from a verdict: open the page. What only the press tells is listed in
+7. **Every cell the second reader refused last time.** The reason says what the page really says or what came later: open the page and write the cell right,
+   with its passage, or leave it out and say why in your note.
+8. **Everything the verdicts name as missing or wrong in fact.** Never take a figure from a verdict: open the page. What only the press tells is listed in
    your note with its address, and stays out.
 
 About 30 web searches at most (when they are refused, go to pages directly and say how many you had), about 60 minutes.

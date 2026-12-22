@@ -2526,6 +2526,33 @@
     },
     "as_of": "2026-08-24"
    }
+  },
+  {
+   "name": "Clearway Energy",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1567683/000162828026072177/exhibit991-clearwayenergyi.htm"
+    ],
+    "said": "Clearway Energy, Inc. (NYSE: CWEN) (the “Company”) today reported third quarter 2026 financial results",
+    "publisher": "Clearway Energy, Inc.",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 1",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE: CWEN"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
   }
  ],
  "plants": [

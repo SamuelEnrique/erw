@@ -1811,6 +1811,74 @@
     },
     "as_of": "2026-11-24"
    }
+  },
+  {
+   "name": "Anfield Energy",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://anfieldenergy.com/anfield-energy-inc-provides-corporate-update-for-the-second-half-of-2026/"
+    ],
+    "said": "Anfield Energy Inc. (NASDAQ: AEC; TSX.V: AEC; FRANKFURT: 0AD)",
+    "publisher": "Anfield Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 1",
+     "day": "2026-12-22"
+    },
+    "ticker": "NASDAQ: AEC"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Miner and mill owner: owns the Shootaring Canyon uranium mill in Utah and plans to produce uranium in early 2028",
+    "pages": [
+     "https://anfieldenergy.com/anfield-energy-inc-provides-corporate-update-for-the-second-half-of-2026/"
+    ],
+    "said": "Since that time, the Company has reviewed both documents and provided feedback to the State of Utah ... The Company continues to execute on its plan to reach uranium production in early 2028. ... leveraging the fully permitted Shootaring Canyon Mill in Utah alongside its high-quality uranium-vanadium assets in Utah and Colorado.",
+    "publisher": "Anfield Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-16"
+   }
+  },
+  {
+   "name": "BWX Technologies",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1486957/000148695726000051/bwxt-20260930.htm"
+    ],
+    "said": "Common Stock, $0.01 par value BWXT New York Stock Exchange",
+    "publisher": "BWX Technologies (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 1",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE: BWXT"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
   }
  ],
  "plants": [

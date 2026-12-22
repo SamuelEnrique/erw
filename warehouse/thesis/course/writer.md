@@ -19,6 +19,13 @@ read.
    a series, not its last rows. The store's last parts list the series chosen for this niche and the other tables; any table that bears on the niche may
    be used, except that no price or figure of the grids PJM, MISO, NYISO, ISO-NE or SPP may appear in the report (ERCOT and CAISO may).
 
+3. **The gatherer's note**: what was looked for and not found, and what only the press tells. No figure of it may enter the report. When it says that the
+   press reports a later turn of a thing the store tells, do not write that the thing still stands: give the store's line with its day, and say in the last
+   section, in one plain line, that a later turn is reported in the press and was not read on a primary page.
+
+4. **The cells the second reader refused**, with why. None of them is in the store and no figure of them or of the reader's reason may enter the report.
+   They are a warning: where the reason says that a thing has moved on or was counted wrongly, write nothing that the reason contradicts.
+
 ## The one hard rule
 
 **Every figure in the report comes from the store or from an ERW table.** Not from memory, not from the web: do not search. A figure you work out from

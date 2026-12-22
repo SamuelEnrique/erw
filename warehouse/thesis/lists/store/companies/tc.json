@@ -808,18 +808,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Sells field sensors and software that rate how much power a transmission line can carry (dynamic line ratings), so utilities can use more of the grid they have",
+    "value": "Sells sensors and software that rate how much power a transmission line can carry (dynamic line ratings), so utilities can use more of the grid they have; in December 2026 it announced a project with Idaho Power",
     "pages": [
-     "https://linevisioninc.com/news/linevision-secures-capital-to-accelerate-global-deployment"
+     "https://www.linevisioninc.com/news/linevision-and-idaho-power-bring-dynamic-line-ratings-to-critical-circuits"
     ],
-    "said": "including its Dynamic Line Ratings (DLR) solution, and enables the accelerated deployment of the company’s platform to help utilities around the world optimize and expand transmission grid capacity. ... Combining advanced physics-based modeling with data from field-deployed sensors",
+    "said": "LineVision partners with utilities to build digital infrastructure that unlocks grid capacity and resilience through noncontact sensors and analytics. ... December 1, 2026 ... today announced a Dynamic Line Rating (DLR) project with Idaho Power in southern Idaho.",
     "publisher": "LineVision",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_companies",
-     "day": "2026-12-21"
+     "by": "second reader, tc 1",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-09-17"
+    "as_of": "2026-12-01"
    }
   },
   {
@@ -1645,18 +1645,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Engineering firm with its own software platform that prepares the models, stability studies and compliance records a plant needs from its connection request to operation",
+    "value": "Sells software that tests the computer models a plant or data center must hand in with its request to connect, before a grid operator does; one of four winners of federal awards for faster connection in December 2026",
     "pages": [
-     "https://www.gridstrong.ai/"
+     "https://www.gridstrong.ai/resources/doe-si4ix-automated-model-quality-testing"
     ],
-    "said": "One platform. One engineering firm. ... From the interconnection request to operational compliance: application models, model quality testing, PRC and MOD programs, event analysis and the asset record, every plant handled the same way. ... Interconnection model packages, stability assessments and study responses for any ISO, RTO or utility",
+    "said": "GridStrong is one of four organizations leading projects under the DOE Office of Electricity's SI4Ix initiative. Its Automated Model Quality Testing Platform is in production for data center and power plant interconnection applications. ... Published December 15, 2026 ... Developers and asset owners run the tests before they submit. Regional transmission operators run the same test suites on the applications they receive",
     "publisher": "GridStrong",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_companies",
-     "day": "2026-12-21"
+     "by": "second reader, tc 1",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-12-21"
+    "as_of": "2026-12-15"
    }
   },
   {
@@ -1914,11 +1914,66 @@
     },
     "as_of": "2026-05"
    }
+  },
+  {
+   "name": "CTC Global",
+   "status": null,
+   "owner": {
+    "value": "Endeavour Capital and Greenbelt Capital Partners",
+    "pages": [
+     "https://www.greenbeltcapital.com/news/ctc-global-strategic-investment.html"
+    ],
+    "said": "Endeavour Capital (“Endeavour”) and Greenbelt Capital Partners (“Greenbelt”) (collectively, the “Investors”) are pleased to announce the close of a strategic investment in CTC Global Corporation",
+    "publisher": "Greenbelt Capital Partners",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 1",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "strategic investment, not disclosed",
+    "pages": [
+     "https://www.greenbeltcapital.com/news/ctc-global-strategic-investment.html"
+    ],
+    "said": "Irvine, Calif. · February 12, 2024 ... Endeavour Capital (“Endeavour”) and Greenbelt Capital Partners (“Greenbelt”) (collectively, the “Investors”) are pleased to announce the close of a strategic investment in CTC Global Corporation",
+    "publisher": "Greenbelt Capital Partners",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 1",
+     "day": "2026-12-22"
+    },
+    "date": "2024-02-12",
+    "kind": "strategic investment",
+    "amount": "not disclosed",
+    "investors": "Endeavour Capital and Greenbelt Capital Partners",
+    "class": "equity round"
+   },
+   "gaps": [
+    "status: its own site (its robots file cannot be read) and its investor's pages: neither says private or listed in words"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Makes the ACCC advanced conductor, a wire with a composite core that lets utilities raise the capacity of the lines they have; its investor says this can help projects past the wait to connect",
+    "pages": [
+     "https://www.greenbeltcapital.com/news/ctc-global-strategic-investment.html"
+    ],
+    "said": "CTC specializes in engineering and manufacturing advanced conductor cores for high-voltage transmission cables. ... CTC's advanced conductor technology is well positioned to help mitigate U.S. transmission congestion and interconnect queues by enabling utilities to increase the transmission capacity across their existing assets. ... developed, tested and produces the composite core used in ACCC® Bare Overhead Conductors",
+    "publisher": "Greenbelt Capital Partners",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2024-02-12"
+   }
   }
  ],
  "plants": [],
  "gaps": [
   "Grid United: round: gridunited.com, its founders' pages, its Texas filings and ALLETE's annual report give no equity round; only the press tells of its chairman's money",
-  "GridUnity: status: not looked at again in this fill: the store's cell stands"
+  "GridUnity: status: not looked at again in this fill: the store's cell stands",
+  "CTC Global: status: its own site (its robots file cannot be read) and its investor's pages: neither says private or listed in words"
  ]
 }

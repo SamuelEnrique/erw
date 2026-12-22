@@ -62,7 +62,7 @@
   },
   {
    "date": "2026-12-18",
-   "what": "The Sprott Physical Uranium Trust and Yellow Cake plc, two listed funds that hold uranium, said they were in advanced talks for the trust to buy Yellow Cake with its own units. That would value Yellow Cake at about GBP 1,461 million and make a fund of about USD 10 billion.",
+   "what": "The Sprott Physical Uranium Trust and Yellow Cake plc, two listed funds that hold uranium, said they were in advanced talks for the trust to buy Yellow Cake with its own units, at about GBP 5.81 a share. That is 11% above the last price (computed) but below the GBP 6.93 its uranium and cash are worth. It would value Yellow Cake at about GBP 1,461 million and make a fund of about USD 10 billion.",
    "kind": "acquisition or merger",
    "rank": 1,
    "parties": "Sprott Physical Uranium Trust; Yellow Cake; Sprott",
@@ -72,13 +72,13 @@
      "title": "Sprott Physical Uranium Trust and Yellow Cake PLC Confirm They Are in Advanced Discussions Regarding a Possible Combination",
      "page_age": "",
      "passages": [
-      "are in advanced discussions regarding a possible recommended all-share-for-unit combination of Yellow Cake and SPUT ... Under the Possible Combination, SPUT would acquire the entire issued and to be issued ordinary share capital of Yellow Cake. ... bring together the physical uranium holdings of two investment vehicles, creating a larger, more liquid fund with pro forma assets under management of approximately US$10 billion on a combined basis ... Yellow Cake’s existing issued and to be issued ordinary share capital at approximately £1,461 million."
+      "are in advanced discussions regarding a possible recommended all-share-for-unit combination of Yellow Cake and SPUT ... with pro forma assets under management of approximately US$10 billion on a combined basis ... the Closing Price of a Yellow Cake Share and Yellow Cake’s NAV per Yellow Cake Share of £5.25 and £6.93 respectively, in each case on December 17, 2026 (being the last business day before this announcement), the Possible Combination would value each Yellow Cake Share at approximately £5.81 and Yellow Cake’s existing issued and to be issued ordinary share capital at approximately £1,461 million."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, uranium_v10",
+      "by": "second reader, uranium 1",
       "day": "2026-12-22"
      }
     }
@@ -88,9 +88,9 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "are in advanced discussions regarding a possible recommended all-share-for-unit combination of Yellow Cake and SPUT ... Under the Possible Combination, SPUT would acquire the entire issued and to be issued ordinary share capital of Yellow Cake. ... bring together the physical uranium holdings of two investment vehicles, creating a larger, more liquid fund with pro forma assets under management of approximately US$10 billion on a combined basis ... Yellow Cake’s existing issued and to be issued ordinary share capital at approximately £1,461 million.",
+   "said": "are in advanced discussions regarding a possible recommended all-share-for-unit combination of Yellow Cake and SPUT ... with pro forma assets under management of approximately US$10 billion on a combined basis ... the Closing Price of a Yellow Cake Share and Yellow Cake’s NAV per Yellow Cake Share of £5.25 and £6.93 respectively, in each case on December 17, 2026 (being the last business day before this announcement), the Possible Combination would value each Yellow Cake Share at approximately £5.81 and Yellow Cake’s existing issued and to be issued ordinary share capital at approximately £1,461 million.",
    "checked": {
-    "by": "second reader, uranium_v10",
+    "by": "second reader, uranium 1",
     "day": "2026-12-22"
    },
    "state": {
@@ -104,7 +104,7 @@
     "publisher": "Sprott",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v10",
+     "by": "second reader, uranium 1",
      "day": "2026-12-22"
     }
    }
@@ -404,6 +404,55 @@
    }
   },
   {
+   "date": "2026-12-10",
+   "what": "General Matter said it will build a USD 215.6 million factory in Paducah, Kentucky, with 450 jobs, to do manufacturing for its enrichment site there. That takes its planned spending in the county to over USD 1.7 billion. It plans to enrich uranium at the site by 2030.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "General Matter; Commonwealth of Kentucky",
+   "sources": [
+    {
+     "url": "https://newkentuckyhome.ky.gov/Newsroom/NewsPage/20261210_GeneralMatter",
+     "title": "Gov. Beshear: General Matter Announces New Manufacturing Facility in Paducah, Creating 450 New Jobs and Increasing Total Investment to Over $1.7 Billion",
+     "page_age": "",
+     "passages": [
+      "General Matter, an American uranium enrichment company, announced plans to build a $215.6 million manufacturing facility in Paducah, creating 450 good-paying jobs. The project will bring the company’s total investment in McCracken County to over $1.7 billion. ... The facility will support manufacturing and fabrication activities for General Matter’s operations at the Paducah site. ... plans to enrich uranium at the Paducah site by 2030"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "General Matter, an American uranium enrichment company, announced plans to build a $215.6 million manufacturing facility in Paducah, creating 450 good-paying jobs. The project will bring the company’s total investment in McCracken County to over $1.7 billion. ... The facility will support manufacturing and fabrication activities for General Matter’s operations at the Paducah site. ... plans to enrich uranium at the Paducah site by 2030",
+   "checked": {
+    "by": "second reader, uranium 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-10",
+    "what": "The factory is announced, not built. Kentucky gave first approval to up to USD 23.8 million of tax incentives, paid only as spending and job targets are met.",
+    "pages": [
+     "https://newkentuckyhome.ky.gov/Newsroom/NewsPage/20261210_GeneralMatter"
+    ],
+    "said": "today preliminarily approved a 15-year incentive agreement with the company under the Kentucky Business Investment program. The performance-based agreement can provide up to $23.8 million in tax incentives based on the company’s investment of $215.6 million and annual targets of",
+    "publisher": "Kentucky Cabinet for Economic Development",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-12-07",
    "what": "Centrus Energy said it targets having its potential 96 centrifuge cascades at Piketon, Ohio, in place by 2033, 13 years ahead of its earlier estimate. All 96 depend on additional investment. It raised the capital it expects to deploy in 2026 to USD 500 million to USD 650 million, from USD 350 million to USD 500 million, and the revenue it expects to USD 500 million to USD 550 million, from USD 450 million to USD 500 million.",
    "kind": "construction, first operation or restart step",
@@ -497,6 +546,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, uranium_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "what": "Centrus told investors it has about USD 3.1 billion secured in the near term for its enrichment build: about USD 2.2 billion of cash and a USD 900 million award from the Department of Energy. It aims for a build cost per SWU about 35% lower by 2032, and gives no figure in dollars per SWU.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Centrus Energy Corp.; US Department of Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/ex991_investordaypresent.htm",
+     "title": "Centrus Energy investor day presentation, December 2026",
+     "page_age": "",
+     "passages": [
+      "~35% lower capex/SWU by 2032; up to ~45% with uprates ... ~$2.2 billion cash balance + $900 million DOE Enrichment award, assuming the warrants are exercised and paid incrementally as performance based milestones are met ... Near term secured capital ~ $3.1B"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "~35% lower capex/SWU by 2032; up to ~45% with uprates ... ~$2.2 billion cash balance + $900 million DOE Enrichment award, assuming the warrants are exercised and paid incrementally as performance based milestones are met ... Near term secured capital ~ $3.1B",
+   "checked": {
+    "by": "second reader, uranium 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-07",
+    "what": "Building began in November 2026. The award is paid step by step as goals are met, and the larger sum Centrus names, USD 5.1 billion, needs its warrants to be exercised.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/ex991_investordaypresent.htm"
+    ],
+    "said": "construction started Nov 2026; ~150 on site ... Contingent on warrants being exercised ... Total line of site capital $5.1 billion",
+    "publisher": "Centrus Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 1",
      "day": "2026-12-22"
     }
    }
@@ -860,6 +958,55 @@
    }
   },
   {
+   "date": "2026-11-23",
+   "what": "Energy Fuels expects to sell 1,110,000 pounds of uranium to utilities under its long-term contracts in 2027, 35% more than the 820,000 pounds of 2026.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "parties": "Energy Fuels Inc.",
+   "sources": [
+    {
+     "url": "https://investors.energyfuels.com/2026-11-23-Energy-Fuels-Targets-Additional-One-Million-Pounds-of-Low-Cost-U-S-Uranium-Production-in-Upcoming-Processing-Campaign-Advances-Additional-Uranium-Ramp-Ups",
+     "title": "Energy Fuels Targets Additional One Million Pounds of Low-Cost U.S. Uranium Production in Upcoming Processing Campaign",
+     "page_age": "",
+     "passages": [
+      "the Company expects to sell 1,110,000 pounds of U3O8 to utility customers under existing long-term contracts in 2027 ... This represents a 35% increase over the 820,000 pounds sold under long-term contracts in 2026. ... The Company's six long-term utility contracts"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "the Company expects to sell 1,110,000 pounds of U3O8 to utility customers under existing long-term contracts in 2027 ... This represents a 35% increase over the 820,000 pounds sold under long-term contracts in 2026. ... The Company's six long-term utility contracts",
+   "checked": {
+    "by": "second reader, uranium 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-23",
+    "what": "It is a forecast from the delivery schedules buyers have sent so far, some of them not binding.",
+    "pages": [
+     "https://investors.energyfuels.com/2026-11-23-Energy-Fuels-Targets-Additional-One-Million-Pounds-of-Low-Cost-U-S-Uranium-Production-in-Upcoming-Processing-Campaign-Advances-Additional-Uranium-Ramp-Ups"
+    ],
+    "said": "Based on binding and non-binding delivery schedules received to date, the Company expects to sell 1,110,000 pounds",
+    "publisher": "Energy Fuels",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-11-20",
    "what": "EIA reported that the United States made 243,673 pounds of uranium concentrate in the third quarter of 2026, 78% less than the 1,087,504 pounds of the second. The main cause was one plant: the White Mesa mill in Utah had said it would stop processing in June to rebuild its stock of ore, and it is not among the eight sites that produced in the quarter.",
    "kind": "record or published count",
@@ -954,6 +1101,55 @@
     "checked": {
      "by": "second reader, uranium_evmend",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-11-11",
+   "what": "Oklo's contract with Centrus binds it to take or pay for enrichment delivered from 2029 through 2031, with two prepayments of USD 35 million together. One falls due on a set date, the other when Centrus reaches a set commercial milestone. Oklo's filing does not give the price or the amounts.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "Oklo; Centrus Energy Corp.",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000184905626000055/oklo-20261111.htm",
+     "title": "Oklo current report (8-K) on the HALEU Supply Agreement of 11 November 2026",
+     "page_age": "",
+     "passages": [
+      "On November 11, 2026, Oklo Power SODI LLC, a wholly owned subsidiary of Oklo Inc. (the “Company”), entered into a HALEU Supply Agreement ... Oklo has committed, subject to certain conditions, to purchase specified quantities of enrichment services for deliveries during 2029 through 2031 on a take-or-pay basis. The Fuel Supply Agreement requires Oklo to make two prepayments to Centrus in an aggregate amount of $35 million, with one prepayment due on a specified date and the other upon Centrus achieving a specified commercial milestone."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "On November 11, 2026, Oklo Power SODI LLC, a wholly owned subsidiary of Oklo Inc. (the “Company”), entered into a HALEU Supply Agreement ... Oklo has committed, subject to certain conditions, to purchase specified quantities of enrichment services for deliveries during 2029 through 2031 on a take-or-pay basis. The Fuel Supply Agreement requires Oklo to make two prepayments to Centrus in an aggregate amount of $35 million, with one prepayment due on a specified date and the other upon Centrus achieving a specified commercial milestone.",
+   "checked": {
+    "by": "second reader, uranium 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-11",
+    "what": "The contract is signed. It stands apart from the one of 30 September 2026 that serves Meta's power deal.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1849056/000184905626000055/oklo-20261111.htm"
+    ],
+    "said": "This Fuel Supply Agreement is separate from the HALEU supply agreement entered into with Centrus on September 30, 2026, in connection with the Company’s previously announced January 2026 agreement with Meta Platforms, Inc.",
+    "publisher": "Oklo (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 1",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1204,55 +1400,6 @@
   },
   {
    "date": "2026-11-05",
-   "what": "The National Nuclear Security Administration has outlined a need for 4 million pounds a year of US-origin uranium free of peaceful-use limits, with deliveries as soon as 2030, Uranium Energy Corp said.",
-   "kind": "record or published count",
-   "rank": 2,
-   "parties": "National Nuclear Security Administration, Uranium Energy Corp",
-   "sources": [
-    {
-     "url": "https://www.uraniumenergy.com/news/releases/2026/index.php?content_id=1143",
-     "title": "Uranium Energy Corp release of 5 November 2026 on two sales contracts with US utilities",
-     "page_age": "",
-     "passages": [
-      "The National Nuclear Security Administration has outlined a need for 4 million pounds per year of unobligated U.S.-origin uranium, with deliveries as soon as 2030"
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, uranium_v4",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "The National Nuclear Security Administration has outlined a need for 4 million pounds per year of unobligated U.S.-origin uranium, with deliveries as soon as 2030",
-   "checked": {
-    "by": "second reader, uranium_v4",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "still open",
-    "date": "2026-11-05",
-    "what": "It is a need outlined, not an order.",
-    "pages": [
-     "https://www.uraniumenergy.com/news/releases/2026/index.php?content_id=1143"
-    ],
-    "said": "has outlined a need for 4 million pounds per year of unobligated U.S.-origin uranium",
-    "publisher": "Uranium Energy Corp",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, uranium_v4",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
-   "date": "2026-11-05",
    "what": "The venture capital firm Blockchain Capital said it had invested in Uranium Digital, which is building a platform where miners, utilities and financial investors would trade physical uranium.",
    "kind": "private round or project finance",
    "rank": 2,
@@ -1399,6 +1546,55 @@
    }
   },
   {
+   "date": "2026-11-03",
+   "what": "Kazatomprom, Kazakhstan's national uranium company, expects a full cost of USD 39.00 to 40.50 a pound in 2026, new mine work included. It sold at an average USD 73.51 a pound in the first nine months, below the average spot price of USD 87.41.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Kazatomprom",
+   "sources": [
+    {
+     "url": "https://www.kazatomprom.kz/en/media/view/operatsionnie_rezultati_deyatelnosti_ao_nak_kazatomprom_za_3i_kvartal_2026_goda",
+     "title": "Kazatomprom 3Q26 Operations and Trading Update",
+     "page_age": "",
+     "passages": [
+      "Group average realized price6 USD/lb U3O8 81.50 68.78 18% 73.51 62.97 17% ... Average month-end spot price8 USD/lb U3O8 88.56 76.28 16% 87.41 71.68 22% ... All-in sustaining cash cost (attributable C1 + capital cost)* USD/lb 39.00 - 40.50"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Group average realized price6 USD/lb U3O8 81.50 68.78 18% 73.51 62.97 17% ... Average month-end spot price8 USD/lb U3O8 88.56 76.28 16% 87.41 71.68 22% ... All-in sustaining cash cost (attributable C1 + capital cost)* USD/lb 39.00 - 40.50",
+   "checked": {
+    "by": "second reader, uranium 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-03",
+    "what": "The cost is guidance for the year 2026, which was not over.",
+    "pages": [
+     "https://www.kazatomprom.kz/en/media/view/operatsionnie_rezultati_deyatelnosti_ao_nak_kazatomprom_za_3i_kvartal_2026_goda"
+    ],
+    "said": "All 2026 guidance metrics remain unchanged. However, Revenue, C1 cash cost (attributable basis), and All-in Sustaining cash cost (attributable C1 + capital cost) may vary",
+    "publisher": "Kazatomprom",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-11-02",
    "what": "Urenco USA said it had produced its first cylinder of LEU+ at its plant in New Mexico, which it calls the first commercial production of LEU+ in the Western world. LEU+ is uranium enriched to between 5% and 10%, against 3% to 5% in the fuel of most reactors today. Urenco plans more than 7 million SWU a year of capacity there over the next decade.",
    "kind": "construction, first operation or restart step",
@@ -1448,6 +1644,55 @@
    }
   },
   {
+   "date": "2026-11-02",
+   "what": "A first sum from Meta was released from escrow and paid straight to Centrus as a credit towards fuel orders for Oklo's reactors that are to serve Meta. Oklo's filing does not give the amount.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "Meta; Centrus Energy Corp.; Oklo",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000162828026071319/oklo-20260930.htm",
+     "title": "Oklo quarterly report (10-Q) to 30 September 2026",
+     "page_age": "",
+     "passages": [
+      "On September 30, 2026, in connection with the Prepayment Agreement, we entered into a HALEU supply agreement with Centrus to support the deployment of powerhouses for Meta, subject to certain conditions. On November 2, 2026, an initial funding amount from Meta was released from escrow and paid directly to Centrus as a credit towards fuel orders."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "On September 30, 2026, in connection with the Prepayment Agreement, we entered into a HALEU supply agreement with Centrus to support the deployment of powerhouses for Meta, subject to certain conditions. On November 2, 2026, an initial funding amount from Meta was released from escrow and paid directly to Centrus as a credit towards fuel orders.",
+   "checked": {
+    "by": "second reader, uranium 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-02",
+    "what": "The first payment is made.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1849056/000162828026071319/oklo-20260930.htm"
+    ],
+    "said": "On November 2, 2026, an initial funding amount from Meta was released from escrow and paid directly to Centrus as a credit towards fuel orders.",
+    "publisher": "Oklo (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-11",
    "what": "Planned US enrichment, Orano at Oak Ridge, Tennessee: the plant would make 6 million SWU a year in normal running and 7.4 million at most, with operation to begin by January 2032, the NRC's draft environmental statement says.",
    "kind": "licence or permit",
@@ -1492,6 +1737,104 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, uranium_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11",
+   "what": "Orano puts the cost of building its planned enrichment plant at Oak Ridge, Tennessee, at USD 5 billion, site work included. For a plant of 7.4 million SWU a year at most, that is about USD 676 for each SWU of yearly capacity (computed).",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Orano; US Nuclear Regulatory Commission",
+   "sources": [
+    {
+     "url": "https://www.nrc.gov/docs/ML2631/ML26317A254.pdf",
+     "title": "NRC, draft environmental impact statement for the Project IKE enrichment facility",
+     "page_age": "",
+     "passages": [
+      "with a nominal capacity of 6 million and maximum of 7.4 million SWUs per year. ... Orano estimates the total cost to construct the IKE facility (including site preparation) would be $5 billion"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "with a nominal capacity of 6 million and maximum of 7.4 million SWUs per year. ... Orano estimates the total cost to construct the IKE facility (including site preparation) would be $5 billion",
+   "checked": {
+    "by": "second reader, uranium 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "The plant has no licence yet: Orano expects the NRC's review to end by April 2027 and building to begin in September 2027.",
+    "pages": [
+     "https://www.orano.group/usa/en/our-portfolio-expertise/project-ike-enrichment"
+    ],
+    "said": "the NRC license application review is targeted for completion by April 2027, construction begins September 2027",
+    "publisher": "Orano USA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10-31",
+   "what": "Uranium Energy Corp put its cost of mining in the quarter to October 2026 at USD 37.45 a pound, against USD 34.35 a year before. The figure leaves out the cost of building new wellfields, which the company books as spent when it is paid.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Uranium Energy Corp",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926039279/uec20261031_10q.htm",
+     "title": "Uranium Energy Corp quarterly report (10-Q) to 31 October 2026",
+     "page_age": "",
+     "passages": [
+      "Expenditures relating to pre-extraction activities, such as the construction of mine wellfields and disposal wells, are expensed as incurred ... Three Months Ended October 31, ... 2026 ... 2025 ... Total Cost Per Pound ... $ 37.45 ... $ 34.35"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Expenditures relating to pre-extraction activities, such as the construction of mine wellfields and disposal wells, are expensed as incurred ... Three Months Ended October 31, ... 2026 ... 2025 ... Total Cost Per Pound ... $ 37.45 ... $ 34.35",
+   "checked": {
+    "by": "second reader, uranium 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-10-31",
+    "what": "Output is still ramping up, and the company says this cost need not show what later pounds will cost.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1334933/000143774926039279/uec20261031_10q.htm"
+    ],
+    "said": "Total Cost per Pound incurred during the ramp-up phase is not necessarily indicative of the results that may be achieved once the operation attains a steady-state level of production.",
+    "publisher": "Uranium Energy Corp (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 1",
      "day": "2026-12-22"
     }
    }
@@ -1693,6 +2036,92 @@
    }
   },
   {
+   "date": "2026-10-21",
+   "what": "Fuel cost the nuclear plants of the large investor-owned US utilities USD 6.64 per MWh in 2025, up from USD 6.30 in 2024. That was 28% of their whole running cost of USD 23.89 (computed). For their steam plants burning coal, oil or gas, fuel was USD 30.62 per MWh.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/electricity/annual/html/epa_08_04.html",
+     "title": "EIA Electric Power Annual, Table 8.4, Average Power Plant Operating Expenses for Major U.S. Investor-Owned Electric Utilities",
+     "page_age": "",
+     "passages": [
+      "Average Power Plant Operating Expenses for Major U.S. Investor-Owned Electric Utilities, 2015 through 2025 (Mills per Kilowatthour) ... Fuel Total Year Nuclear Fossil Steam Hydro-electric Gas Turbine and Small Scale Nuclear Fossil Steam Hydro-electric Gas Turbine and Small Scale ... 2024 6.30 28.52 ... 2025 6.64 30.62 -- 24.61 23.89 42.12 16.43 28.22"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Average Power Plant Operating Expenses for Major U.S. Investor-Owned Electric Utilities, 2015 through 2025 (Mills per Kilowatthour) ... Fuel Total Year Nuclear Fossil Steam Hydro-electric Gas Turbine and Small Scale Nuclear Fossil Steam Hydro-electric Gas Turbine and Small Scale ... 2024 6.30 28.52 ... 2025 6.64 30.62 -- 24.61 23.89 42.12 16.43 28.22",
+   "checked": {
+    "by": "second reader, uranium 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10-21",
+    "what": "The yearly report is out, with data for 2025.",
+    "pages": [
+     "https://www.eia.gov/electricity/annual/"
+    ],
+    "said": "Electric Power Annual With Data for 2025 Release Date: October 21, 2026",
+    "publisher": "US Energy Information Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10-21",
+   "what": "Utah gave Anfield Energy draft copies of the renewed radioactive materials licence and the groundwater permit for its Shootaring Canyon mill, one of three licensed and built conventional uranium mills in the United States. The drafts would let it make up to 3 million pounds of yellowcake a year.",
+   "kind": "licence or permit",
+   "rank": 1,
+   "parties": "Anfield Energy; Utah Division of Waste Management and Radiation Control",
+   "sources": [
+    {
+     "url": "https://anfieldenergy.com/anfield-energy-receives-draft-renewed-radioactive-materials-license-and-draft-groundwater-discharge-permit-for-shootaring-canyon-mill-from-utah-dwmrc/",
+     "title": "Anfield Energy Receives Draft Renewed Radioactive Materials License and Draft Groundwater Discharge Permit for Shootaring Canyon Mill from Utah DWMRC",
+     "page_age": "",
+     "passages": [
+      "On October 21, 2026, the Utah ... provided the Company with draft copies of both the proposed renewed radioactive materials license for the Mill (the “Draft License”) and the proposed groundwater discharge permit for the Mill (the “Draft Permit”). Shootaring is one of only three licensed, permitted, and constructed conventional uranium mills in the United States ... the mill production rate shall not exceed 1,500 tons - that is, 3 million pounds - of yellowcake per year"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "On October 21, 2026, the Utah ... provided the Company with draft copies of both the proposed renewed radioactive materials license for the Mill (the “Draft License”) and the proposed groundwater discharge permit for the Mill (the “Draft Permit”). Shootaring is one of only three licensed, permitted, and constructed conventional uranium mills in the United States ... the mill production rate shall not exceed 1,500 tons - that is, 3 million pounds - of yellowcake per year",
+   "checked": {
+    "by": "second reader, uranium 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "not known"
+   }
+  },
+  {
    "date": "2026-10-19",
    "what": "Centrus Energy said it had acquired Westerman Holdings, a maker of centrifuge casings and UF6 cylinders with facilities in Ohio, Oklahoma and Wyoming, for about USD 116 million, paid with about USD 95 million of cash on hand and USD 21 million of equity.",
    "kind": "acquisition or merger",
@@ -1884,6 +2313,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, uranium_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10-16",
+   "what": "Silex Systems put the yearly sales of the planned Paducah laser enrichment plant at up to USD 500 million from 5 million pounds of uranium at USD 95 a pound, USD 110 million from conversion at USD 55 per kilogram, and USD 360 million from 2 million SWU at USD 180. Those are its own estimates at that day's long-term prices.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Silex Systems; Global Laser Enrichment",
+   "sources": [
+    {
+     "url": "https://clients3.weblink.com.au/pdf/SLX/03149163.pdf",
+     "title": "Silex Systems Limited 2026 Annual General Meeting",
+     "page_age": "",
+     "passages": [
+      "Production of up to 5 million pounds natural grade ... Potential initial LEU production of 2 million ... At today’s long-term SWU price of US ~$180/SWU, market price yet to be established ... At today’s long-term uranium price of ~US$95/lb, up potential revenue of up to ~US$360m/yr high-value fuel to ~US$500m/yr potential revenue for 5 million lbs ... long-term conversion price of ~US$55/kgU, up to use of nuclear energy gathers pace ~US$110m/yr potential revenue"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Production of up to 5 million pounds natural grade ... Potential initial LEU production of 2 million ... At today’s long-term SWU price of US ~$180/SWU, market price yet to be established ... At today’s long-term uranium price of ~US$95/lb, up potential revenue of up to ~US$360m/yr high-value fuel to ~US$500m/yr potential revenue for 5 million lbs ... long-term conversion price of ~US$55/kgU, up to use of nuclear energy gathers pace ~US$110m/yr potential revenue",
+   "checked": {
+    "by": "second reader, uranium 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-10-16",
+    "what": "These are estimates, not sales: Silex says they depend on the technology, market prices and the licence.",
+    "pages": [
+     "https://clients3.weblink.com.au/pdf/SLX/03149163.pdf"
+    ],
+    "said": "All estimates are subject to technology maturation outcomes, market conditions including market pricing, licensing",
+    "publisher": "Silex Systems",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 1",
      "day": "2026-12-22"
     }
    }
@@ -2129,6 +2607,251 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, uranium_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-30",
+   "what": "Energy Fuels sold 1,140,000 pounds of uranium in the first nine months of 2026 at an average USD 78.18 a pound, against a cost of USD 37.75 on its books: a margin of USD 40.43 a pound (computed). Ore from its Pinyon Plain mine in Arizona costs it about USD 23 a pound to mine, haul and mill.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Energy Fuels Inc.",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm",
+     "title": "Energy Fuels quarterly report (10-Q) to 30 September 2026",
+     "page_age": "",
+     "passages": [
+      "average mining and transportation costs to the Mill for Pinyon Plain ore was approximately $14 per pound of recovered U3O8, which together with milling cost of approximately $9 per pound U3O8, resulted in a total weighted average cost of approximately $23 per pound of U3O8 recovered. ... Nine Months Ended September 30, Increase 2026 2025 (Decrease) Percent Volumes sold Uranium (lbs.) 1,140,000 290,000 ... Realized sales price Uranium ($/lb.) $ 78.18 $ 73.17 ... Costs applicable to revenues Uranium ($/lb.) $ 37.75 $ 53.21"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "average mining and transportation costs to the Mill for Pinyon Plain ore was approximately $14 per pound of recovered U3O8, which together with milling cost of approximately $9 per pound U3O8, resulted in a total weighted average cost of approximately $23 per pound of U3O8 recovered. ... Nine Months Ended September 30, Increase 2026 2025 (Decrease) Percent Volumes sold Uranium (lbs.) 1,140,000 290,000 ... Realized sales price Uranium ($/lb.) $ 78.18 $ 73.17 ... Costs applicable to revenues Uranium ($/lb.) $ 37.75 $ 53.21",
+   "checked": {
+    "by": "second reader, uranium 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-30",
+    "what": "The nine months are booked. The uranium it still held in stock had cost it about USD 34 a pound on average.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm"
+    ],
+    "said": "The Company’s inventories of finished U3O8 had a weighted average cost of approximately $34 per pound U3O8 as of September 30, 2026",
+    "publisher": "Energy Fuels (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-30",
+   "what": "Ur-Energy sold 460,000 pounds of uranium in the first nine months of 2026 at an average USD 66.56 a pound. Half of it, 230,000 pounds, came from its own Wyoming mining at USD 52.08 a pound; the other half was bought in at USD 71.06, above the price it was sold for.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Ur-Energy Inc.",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1375205/000110465926124585/urg-20260930x10q.htm",
+     "title": "Ur-Energy quarterly report (10-Q) to 30 September 2026",
+     "page_age": "",
+     "passages": [
+      "In the nine months ended September 30, 2026, we sold 460,000 pounds of U3O8 at an average price of $66.56 per pound for revenues of $30.6 million. ... In the nine months ended September 30, 2026, we delivered 230,000 produced pounds at an average cost per pound sold of $52.08. ... In the nine months ended September 30, 2026, we delivered 230,000 non-produced pounds at an average cost per pound sold of $71.06."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "In the nine months ended September 30, 2026, we sold 460,000 pounds of U3O8 at an average price of $66.56 per pound for revenues of $30.6 million. ... In the nine months ended September 30, 2026, we delivered 230,000 produced pounds at an average cost per pound sold of $52.08. ... In the nine months ended September 30, 2026, we delivered 230,000 non-produced pounds at an average cost per pound sold of $71.06.",
+   "checked": {
+    "by": "second reader, uranium 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-30",
+    "what": "These are the nine months' booked figures. Some of its contracts were priced in 2022 and 2023, when uranium was cheaper.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1375205/000110465926124585/urg-20260930x10q.htm"
+    ],
+    "said": "490,000 pounds were negotiated as base-escalated contracts in 2022 and 2023 when the long-term price was between $43 and $57",
+    "publisher": "Ur-Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-30",
+   "what": "enCore Energy sold 685,000 pounds of uranium in the first nine months of 2026 at an average USD 74.00 a pound, below its average cost of USD 78.95. It had bought 560,000 of those pounds at USD 83.01; the 125,000 it mined itself cost USD 60.74.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "enCore Energy Corp.",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1500881/000162828026073447/encr-20260930.htm",
+     "title": "enCore Energy quarterly report (10-Q) to 30 September 2026",
+     "page_age": "",
+     "passages": [
+      "During the nine months ended September 30, 2026, the Company completed uranium sales totaling 685,000 pounds of U3O8, not including converter and transaction costs, for an average sales price of $74.00 per pound of U3O8. ... the Company continued its uranium extraction activities at Alta Mesa. ... Total Cost of Pounds 685,000 $54,080 $78.95 480,000 $25,781 $53.71 Purchased inventory (1) 560,000 $46,486 $83.01 225,000 $15,433 $68.59 Extracted total 125,000 $7,594 $60.74 255,000 $10,348 $40.58"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "During the nine months ended September 30, 2026, the Company completed uranium sales totaling 685,000 pounds of U3O8, not including converter and transaction costs, for an average sales price of $74.00 per pound of U3O8. ... the Company continued its uranium extraction activities at Alta Mesa. ... Total Cost of Pounds 685,000 $54,080 $78.95 480,000 $25,781 $53.71 Purchased inventory (1) 560,000 $46,486 $83.01 225,000 $15,433 $68.59 Extracted total 125,000 $7,594 $60.74 255,000 $10,348 $40.58",
+   "checked": {
+    "by": "second reader, uranium 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-09-30",
+    "what": "enCore says slow permits for its South Texas sites have cut what it expects to produce in 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1500881/000162828026073447/encr-20260930.htm"
+    ],
+    "said": "The Company continues to be impacted by delays in the permitting approval process associated with its assets in South Texas, including Alta Mesa and Upper Spring Creek. These delays have resulted in reduced overall production estimates for the year ending December 31, 2026.",
+    "publisher": "enCore Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-30",
+   "what": "Centrus's enriched uranium business kept USD 72.6 million of gross profit on sales of USD 229.8 million in the first nine months of 2026, a margin of 32% (computed). It sold 26% less enrichment by volume than a year before, at an average price 12% higher.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Centrus Energy Corp.",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+     "title": "Centrus Energy quarterly report (10-Q) to 30 September 2026",
+     "page_age": "",
+     "passages": [
+      "Nine Months Ended September 30, 2026 Compared with Nine Months Ended September 30, 2025 ... Total 229.8 221.8 8.0 4 % Cost of sales 157.2 147.7 9.5 6 % Gross profit $ 72.6 $ 74.1 ... SWU revenue decreased by $32.0 million as a result of a 26% decrease in the volume of SWU sold, partially offset by a 12% increase in the average price of SWU sold."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Nine Months Ended September 30, 2026 Compared with Nine Months Ended September 30, 2025 ... Total 229.8 221.8 8.0 4 % Cost of sales 157.2 147.7 9.5 6 % Gross profit $ 72.6 $ 74.1 ... SWU revenue decreased by $32.0 million as a result of a 26% decrease in the volume of SWU sold, partially offset by a 12% increase in the average price of SWU sold.",
+   "checked": {
+    "by": "second reader, uranium 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-30",
+    "what": "The nine months are booked. The third quarter alone was a gross loss of USD 6.9 million.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm"
+    ],
+    "said": "Cost of sales 38.7 52.6 (13.9) (26) % Gross loss $ (6.9) $ (7.8)",
+    "publisher": "Centrus Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-30",
+   "what": "Solstice Advanced Materials, whose Metropolis, Illinois, plant converts uranium for enrichment, sold USD 297 million of nuclear services in the first nine months of 2026, up from USD 245 million a year before.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Solstice Advanced Materials",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2064953/000206495326000100/sols-20260930.htm",
+     "title": "Solstice Advanced Materials quarterly report (10-Q) to 30 September 2026",
+     "page_age": "",
+     "passages": [
+      "For The Three Months Ended September 30, For The Nine Months Ended September 30, 2026 2025 2026 2025 ... Nuclear1 66 63 297 245"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "For The Three Months Ended September 30, For The Nine Months Ended September 30, 2026 2025 2026 2025 ... Nuclear1 66 63 297 245",
+   "checked": {
+    "by": "second reader, uranium 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-04",
+    "what": "The company put its nuclear orders still to be served at USD 2.6 billion.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2064953/000206495326000098/exhibit991-earningsrelease.htm"
+    ],
+    "said": "November 4, 2026 ... Demand for the Company’s conversion services continues to be robust, with the backlog for Nuclear now at $2.6 billion.",
+    "publisher": "Solstice Advanced Materials (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 1",
      "day": "2026-12-22"
     }
    }
@@ -2624,6 +3347,70 @@
    }
   },
   {
+   "date": "2026-09-08",
+   "what": "The Department of Energy asked suppliers how they could meet the National Nuclear Security Administration's need for 4 million pounds a year of US-origin uranium free of peaceful-use limits, 1,500 tonnes as uranium hexafluoride, with deliveries from as early as 2030, Uranium Energy Corp's filing says.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Department of Energy; National Nuclear Security Administration; Uranium Energy Corp",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926039279/uec20261031_10q.htm",
+     "title": "Uranium Energy Corp quarterly report (10-Q) to 31 October 2026",
+     "page_age": "",
+     "passages": [
+      "a Request for Information (the “RFI”) issued by the U.S. Department of Energy for the NNSA. The RFI was issued on September 8, 2026, to ascertain domestic company capabilities to supply unobligated U.S.-origin uranium and conversion services in support of NNSA needs through the 2040s. The RFI outlined NNSA requirements for unobligated U.S.-origin uranium at 4 million pounds of U3O8 / 1,500 metric tonnes of uranium as uranium hexafluoride per year with deliveries commencing as early as 2030."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 1",
+      "day": "2026-12-22"
+     }
+    },
+    {
+     "url": "https://www.uraniumenergy.com/news/releases/2026/index.php?content_id=1143",
+     "title": "Uranium Energy Corp release of 5 November 2026 on two sales contracts with US utilities",
+     "page_age": "",
+     "passages": [
+      "The National Nuclear Security Administration has outlined a need for 4 million pounds per year of unobligated U.S.-origin uranium, with deliveries as soon as 2030"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_v4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "a Request for Information (the “RFI”) issued by the U.S. Department of Energy for the NNSA. The RFI was issued on September 8, 2026, to ascertain domestic company capabilities to supply unobligated U.S.-origin uranium and conversion services in support of NNSA needs through the 2040s. The RFI outlined NNSA requirements for unobligated U.S.-origin uranium at 4 million pounds of U3O8 / 1,500 metric tonnes of uranium as uranium hexafluoride per year with deliveries commencing as early as 2030.",
+   "checked": {
+    "by": "second reader, uranium 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-10-31",
+    "what": "It is a request for information, not an order.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1334933/000143774926039279/uec20261031_10q.htm"
+    ],
+    "said": "a Request for Information (the “RFI”) issued by the U.S. Department of Energy for the NNSA.",
+    "publisher": "Uranium Energy Corp (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-09",
    "what": "Global Laser Enrichment and Cameco executed an offtake agreement under which Cameco will buy all of GLE's future production at market pricing, GLE's majority owner Silex says.",
    "kind": "agreement with a buyer or a supplier",
@@ -2933,6 +3720,55 @@
    }
   },
   {
+   "date": "2026-08-13",
+   "what": "Urenco's order book reached EUR 27.3 billion at the middle of 2026, up from EUR 21.3 billion at the end of 2025. It is adding 4.6 million SWU of yearly capacity worldwide until 2036, a new plant at its US site among it that lifts output there by nearly 50%.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Urenco",
+   "sources": [
+    {
+     "url": "https://www.urenco.com/news/global/2026/half-year-2026-unaudited-financial-results",
+     "title": "Urenco half-year 2026 unaudited financial results",
+     "page_age": "",
+     "passages": [
+      "Significant Order Book growth to €27.3 billion, up from €21.3 billion at the end of 2025 ... In June, we were pleased to announce our investment in a new enrichment plant at our site in the USA. This will increase the site’s production by nearly 50%, and as a result means we are now adding 4.6 million of new SWU globally until 2036."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Significant Order Book growth to €27.3 billion, up from €21.3 billion at the end of 2025 ... In June, we were pleased to announce our investment in a new enrichment plant at our site in the USA. This will increase the site’s production by nearly 50%, and as a result means we are now adding 4.6 million of new SWU globally until 2036.",
+   "checked": {
+    "by": "second reader, uranium 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-08-13",
+    "what": "The half year is reported. Sales fell to EUR 645.4 million because of when deliveries fell, Urenco said.",
+    "pages": [
+     "https://www.urenco.com/news/global/2026/half-year-2026-unaudited-financial-results"
+    ],
+    "said": "Revenue down at €645.4 million (2025: €830.4 million), which is largely driven by the timing of deliveries",
+    "publisher": "Urenco",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-08-12",
    "what": "The NRC gave notice that it had received Orano's application to build and operate the Project IKE enrichment facility in Oak Ridge, Tennessee, enriching to at most 8 percent uranium-235, and offered an opportunity to request a contested hearing.",
    "kind": "licence or permit",
@@ -3129,6 +3965,55 @@
    }
   },
   {
+   "date": "2026-08",
+   "what": "X-energy signed two long-term contracts with US enrichers, mainly for HALEU, with minimum purchases and prepayments that help pay for new US enrichment capacity. Its filing does not name the two.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "X-energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/xe-20260930.htm",
+     "title": "X-energy quarterly report (10-Q) to 30 September 2026",
+     "page_age": "",
+     "passages": [
+      "In August 2026, we entered into two long-term enrichment services agreements with domestic enrichment providers primarily to provide HALEU. Both provide for phased, multi-year minimum purchase commitments and prepayments by us to support the providers’ development of new domestic enrichment capacity."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "In August 2026, we entered into two long-term enrichment services agreements with domestic enrichment providers primarily to provide HALEU. Both provide for phased, multi-year minimum purchase commitments and prepayments by us to support the providers’ development of new domestic enrichment capacity.",
+   "checked": {
+    "by": "second reader, uranium 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-30",
+    "what": "The contracts are signed. X-energy's binding purchases, these prepayments and other supplies together, stood at USD 312.2 million.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/xe-20260930.htm"
+    ],
+    "said": "These obligations include unconditional purchase obligations of $312.2 million as of September 30, 2026, of which $24.3 million is expected to be paid during the remainder of 2026 and $35.0 million in 2027, which include prepayments under our HALEU enrichment services agreements.",
+    "publisher": "X-energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-07-31",
    "what": "Uranium Energy Corp took in USD 529.96 million net in its year to 31 July 2026 from all its sales of shares and from options that were used. Before costs, sales on the market brought USD 101.97 million under an older programme and USD 190.64 million under one opened in November 2025, and a public offering in October 2025 brought USD 203.83 million and then USD 30.57 million more.",
    "kind": "private round or project finance",
@@ -3173,6 +4058,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, uranium_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-07-31",
+   "what": "Uranium Energy Corp's sales in its year to July 2026 were of uranium it had bought, not mined: 400,000 pounds at an average USD 93.13 a pound, for USD 37.25 million. The year before it sold 810,000 pounds at USD 82.52.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Uranium Energy Corp",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926031414/uec20260731_10k.htm",
+     "title": "Uranium Energy Corp yearly report (10-K) to 31 July 2026",
+     "page_age": "",
+     "passages": [
+      "During Fiscal 2026, we generated revenue of $37.25 million and had gross profit of $16.90 million from sales of 400,000 pounds of purchased uranium inventory at a weighted average price of $93.13 per pound, compared to revenue of $66.84 million and gross profit of $24.48 million from sales of 810,000 pounds of purchased uranium inventory at a weighted average price of $82.52 per pound in Fiscal 2025."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "During Fiscal 2026, we generated revenue of $37.25 million and had gross profit of $16.90 million from sales of 400,000 pounds of purchased uranium inventory at a weighted average price of $93.13 per pound, compared to revenue of $66.84 million and gross profit of $24.48 million from sales of 810,000 pounds of purchased uranium inventory at a weighted average price of $82.52 per pound in Fiscal 2025.",
+   "checked": {
+    "by": "second reader, uranium 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-07-31",
+    "what": "The year's figures are booked.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1334933/000143774926031414/uec20260731_10k.htm"
+    ],
+    "said": "gross profit of $16.90 million from sales of 400,000 pounds of purchased uranium inventory",
+    "publisher": "Uranium Energy Corp (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 1",
      "day": "2026-12-22"
     }
    }
@@ -3565,6 +4499,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, uranium_v4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-07-27",
+   "what": "Uranium Royalty Corp completed its merger with Sweetwater Royalties. It now holds about 850,000 acres of land and 4.5 million acres of mineral rights, much of it in Wyoming, though today's income from that land is from soda ash and not uranium.",
+   "kind": "acquisition or merger",
+   "rank": 3,
+   "parties": "Uranium Royalty Corp.; Sweetwater Royalties; Orion Resource Partners; Ontario Teachers' Pension Plan",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1711570/000149315226034770/ex99-1.htm",
+     "title": "Uranium Royalty Completes Landmark Sweetwater Transaction Creating Leading Uranium and Land Royalty Company",
+     "page_age": "",
+     "passages": [
+      "July 27, 2026 ... New URC (as defined below) is the second largest public-company landowner in the United States, excluding real estate investment trusts, and the largest in Wyoming, with approximately 850,000 acres of fee surface rights and approximately 4.5 million acres of mineral rights in fee. ... Our extensive land ownership, encompassing one of the world’s largest known trona (soda ash) resources, and including five currently operating mines ... is expected to provide steady cash flows to advance our uranium aspirations"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "July 27, 2026 ... New URC (as defined below) is the second largest public-company landowner in the United States, excluding real estate investment trusts, and the largest in Wyoming, with approximately 850,000 acres of fee surface rights and approximately 4.5 million acres of mineral rights in fee. ... Our extensive land ownership, encompassing one of the world’s largest known trona (soda ash) resources, and including five currently operating mines ... is expected to provide steady cash flows to advance our uranium aspirations",
+   "checked": {
+    "by": "second reader, uranium 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-07-27",
+    "what": "The merger is complete.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1711570/000149315226034770/ex99-1.htm"
+    ],
+    "said": "is pleased to announce that it has completed its previously announced plan of arrangement transaction",
+    "publisher": "Uranium Royalty Corp. (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 1",
      "day": "2026-12-22"
     }
    }
@@ -4006,6 +4989,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, uranium_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-06-23",
+   "what": "US uranium producers spent USD 234.7 million on land, exploration, drilling, production and clean-up in 2025, up from USD 160.0 million in 2024 and the most since 2014, EIA reported. They employed 711 full-time workers, against 506.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/uranium/production/annual/",
+     "title": "EIA Domestic Uranium Production Report, Annual, with data for 2025",
+     "page_age": "",
+     "passages": [
+      "Total employment in the U.S. uranium production industry was 711 full-time person-years (one person-year is equal to full-time employment for one person) in 2025, a 41% increase from the 506 full-time person-years in 2024 ... Expenditures for land, exploration, drilling, production, and reclamation totaled $234.7 million in 2025, up from $160.0 million in 2024 and the highest total expenditures since 2014."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Total employment in the U.S. uranium production industry was 711 full-time person-years (one person-year is equal to full-time employment for one person) in 2025, a 41% increase from the 506 full-time person-years in 2024 ... Expenditures for land, exploration, drilling, production, and reclamation totaled $234.7 million in 2025, up from $160.0 million in 2024 and the highest total expenditures since 2014.",
+   "checked": {
+    "by": "second reader, uranium 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-08-27",
+    "what": "EIA issued the report again with a revision on 27 August 2026; these are the figures it shows now.",
+    "pages": [
+     "https://www.eia.gov/uranium/production/annual/"
+    ],
+    "said": "Release Date: June 23, 2026 Next Release Date: May 2027 full reportPDF Re-release date August 27, 2026 (Revision Notice)",
+    "publisher": "US Energy Information Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 1",
      "day": "2026-12-22"
     }
    }
@@ -4512,6 +5544,55 @@
     "checked": {
      "by": "second reader, uranium_v2",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-03-26",
+   "what": "Global Laser Enrichment put the cost of its planned laser enrichment plant at Paducah, Kentucky, at USD 1.76 billion, with 240 jobs. The plant is to work through more than 200,000 metric tons of the government's depleted uranium under a 2016 contract.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "Global Laser Enrichment; Commonwealth of Kentucky",
+   "sources": [
+    {
+     "url": "https://newkentuckyhome.ky.gov/Newsroom/NewsPage/20260326_GLE",
+     "title": "Kentucky Cabinet for Economic Development release of 26 March 2026 on Global Laser Enrichment",
+     "page_age": "",
+     "passages": [
+      "Global Laser Enrichment (GLE) announced plans to develop the Paducah Laser Enrichment Facility (PLEF), a $1.76 billion project that will create 240 new high-wage positions in McCracken County. ... re-enrich over 200,000 metric tons of high-assay depleted uranium under a 2016 contract with the U.S. Department of Energy"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Global Laser Enrichment (GLE) announced plans to develop the Paducah Laser Enrichment Facility (PLEF), a $1.76 billion project that will create 240 new high-wage positions in McCracken County. ... re-enrich over 200,000 metric tons of high-assay depleted uranium under a 2016 contract with the U.S. Department of Energy",
+   "checked": {
+    "by": "second reader, uranium 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-30",
+    "what": "The NRC issued the licence to build and operate the plant. Global Laser Enrichment said it was still working towards a final investment decision.",
+    "pages": [
+     "https://www.gle-us.com/wp-content/uploads/2026/11/NRC-Issues-PLEF-License.pdf"
+    ],
+    "said": "November 30, 2026 ... has issued a special nuclear material license under 10 CFR Part 70 authorizing the construction and operation of the planned Paducah Laser Enrichment Facility ... achieving the key milestones needed to support a final investment decision and commencement of commercial operations.",
+    "publisher": "Global Laser Enrichment",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 1",
+     "day": "2026-12-22"
     }
    }
   },
@@ -5153,6 +6234,55 @@
    }
   },
   {
+   "date": "2023-10",
+   "what": "Orano's board approved nearly EUR 1.7 billion to add 2.5 million SWU a year to its Georges Besse II enrichment plant in France, about EUR 680 for each SWU of yearly capacity (computed).",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "Orano",
+   "sources": [
+    {
+     "url": "https://www.orano.group/finance-raa/2025/en/39/",
+     "title": "Orano Annual Activity Report 2025, page 39",
+     "page_age": "",
+     "passages": [
+      "In October 2023, the Board of directors of Orano approved the investment of nearly 1.7 billion euros for the project to extend the production capacity of the Georges Besse II uranium enrichment plant ... Orano will increase its production capacity by more than 30%, i.e. 2.5 million SWUs, with first production scheduled for 2028 and full commissioning in 2030."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "In October 2023, the Board of directors of Orano approved the investment of nearly 1.7 billion euros for the project to extend the production capacity of the Georges Besse II uranium enrichment plant ... Orano will increase its production capacity by more than 30%, i.e. 2.5 million SWUs, with first production scheduled for 2028 and full commissioning in 2030.",
+   "checked": {
+    "by": "second reader, uranium 1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2025-12",
+    "what": "It is being built: Orano says work is on schedule, with first output due in 2028 and all of it in 2030.",
+    "pages": [
+     "https://www.orano.group/finance-raa/2025/en/39/"
+    ],
+    "said": "with first production scheduled for 2028 and full commissioning in 2030. ... construction is progressing according to schedule.",
+    "publisher": "Orano",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2017-05-09",
    "what": "The Department of Energy recorded that the Metropolis, Illinois, conversion plant, rated until then at 15 million kilograms of uranium a year, was to be permanently cut to 7 million, and took that as its likely upper limit in the coming years.",
    "kind": "record or published count",
@@ -5268,6 +6398,7 @@
  ],
  "passes": [],
  "gaps": [
+  "2026-10-21 Utah gave Anfield Energy draft copies of the renewed: told once, and no later held line says where it stands",
   "2017-05-09 The Department of Energy recorded that the Metropolis, Illinois: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): Orano's licence steps missing from the timeline (uranium_try3 a)",
   "missing or stale (a reader's lead): DOE's USD 2.7 billion awards missing from the timeline (uranium_try3 a)",

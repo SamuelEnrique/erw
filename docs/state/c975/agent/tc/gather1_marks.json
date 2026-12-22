@@ -1,0 +1,170 @@
+{
+ "by": "second reader, tc 1",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "wrong",
+   "why": "The page lists only \"Tapestry: $5.8 million\" and names neither Google nor Alphabet, so \"Google's Tapestry\" is not on it; the date, the total and the four sums are as the page gives them."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "wrong",
+   "why": "The deposits and the USD 1,000 a day are on the page, but the total is not: the page puts what a 250 MW plant tenders to enter the queue at $755,000, with the non-refundable $5,000 application fee, not USD 750,000 in all."
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "wrong",
+   "why": "The page is a September 2026 report on one cluster area (South 1) that lists 17 requests as withdrawn and 3 left with 980 MW, but gives no date for the withdrawals; BPA's February revision still had all 20, so some may be among the 29 of 167 that did not renew by the June count, and the page does not show that the 17 followed it."
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "wrong",
+   "why": "The 24 and 37 months are on the page, but not \"the same light form of connection\": it says ERCOT's connect and manage is similar in theory to ERIS but often differs in practice, and that ERCOT is outside FERC's ERIS rules."
+  },
+  "e18.state": {
+   "mark": "wrong",
+   "why": "The page gives connect and manage as a likely reason for the higher rate of signed agreements in ERCOT (the share of requests, and the volume against peak load), not for the shorter time to sign one."
+  }
+ }
+}

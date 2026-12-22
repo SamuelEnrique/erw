@@ -1,0 +1,42 @@
+{
+ "kept": 40,
+ "dropped": [
+  {
+   "id": "c1.role",
+   "claim": "Clearway Energy: what it does in the niche: Owns about 11.1 GW of wind, solar and battery plants in the U.S., and reports how many megawatt-hours it loses to curtailment: 1,099 thousand MWh in the first nine months of 2026 (as of 2026-11-09)",
+   "mark": "wrong",
+   "why": "The page does not say Clearway loses these megawatt-hours: it counts the 1,099 thousand MWh \"associated with curtailment activities\" inside its MWh generated/sold, and 11.1 GW is the gross capacity of its portfolio, not all owned by it."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Adding a battery to a U.S. solar plant can lift the wholesale value of its power from USD 37 to USD 79 per MWh, if the battery is always run at the best hours, Berkeley Lab found for 2025. Solar and battery together cost USD 95 per MWh without tax credits and USD 63 with them.\" is done, and nothing later changed it: Most of the added value came from being paid for capacity, at USD 43 per MWh.",
+   "mark": "wrong",
+   "why": "USD 43 per MWh is the whole capacity value of solar with a battery (2.8 times that of solar alone, so about USD 15 of it was there before), not the added part; the whole gain is only USD 42 (37 to 79), so the sentence misstates what capacity added."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"The 150 MW Briscoe Wind Farm in West Texas took in USD 8,950,927 in 2025 and lost USD 14,773,838, the audited accounts filed by its new owner Soluna show. Running and maintaining it cost USD 7,024,449 and interest USD 8,427,902.\" was followed on 2026-11-16: Under Soluna the wind farm took in about USD 5.2 million in the nine months to September 2026, USD 4.3 million of it from Soluna's own data centers.",
+   "mark": "wrong",
+   "why": "Soluna has owned the wind farm only since 1 April 2026 (same 10-Q), so the USD 5.2 million is six months of its ownership, not nine: the farm's own first-quarter accounts (8-K of 7 December 2026) show a further USD 2,921,458 before the purchase."
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-04-02: Soluna Holdings, which runs data centers on surplus wind power, bought the 150 MW Briscoe Wind Farm in West Texas, beside its Project Dorothy campus, for USD 53.0 million, paid with cash and USD 12.5 million of debt from Generate Capital. It projected revenue of USD 20 million to USD 24.4 million a year from it.",
+   "mark": "wrong",
+   "why": "The purchase closed on 1 April 2026, not 2 April: the 10-Q of 16 November 2026 and the 8-K of 7 December 2026 both give 1 April; 2 April is the day of the press release, which says the company \"has closed\" it."
+  },
+  {
+   "id": "e16.state",
+   "claim": "the event \"The Public Utility Commission of Texas approved two of Oncor's 765-kilovolt power lines to the Permian Basin in West Texas, part of a plan of such lines across ERCOT.\" is still open as of 2026-12-11: The approval was open to rehearing and appeal when Oncor last described it. Its plan to 2030 holds about USD 8 billion for the Permian lines, which are due in service by the end of 2030.",
+   "mark": "wrong",
+   "why": "Out of date on 11 December 2026: the S-4 itself says motions for rehearing had been filed, with 6 December as the last day to act, and a petition filed in the Travis County court over docket 59029 (texasscorecard.com, file dated 11 December 2026) says the commission overruled its motion on 12 November and appeals the order."
+  },
+  {
+   "id": "e18.state",
+   "claim": "the event \"Google and Xcel Energy agreed to add 1,400 MW of wind, 200 MW of solar and 300 MW of Form Energy's iron-air batteries to Xcel's grid for a new Google data center in Pine Island, Minnesota. Google pays all the costs of its electric service.\" is still open as of 2026-02-24: Google also gives USD 50 million to an Xcel program of smaller batteries spread over its system.",
+   "mark": "wrong",
+   "why": "Later pages change the state: the agreement was filed with Minnesota's utility commission on 14 April 2026 and awaits its decision (mn.gov/puc data centers page), and on 1 October 2026 the Attorney General's office said Xcel has not shown that Google will pay all the costs."
+  }
+ ],
+ "pointers": []
+}

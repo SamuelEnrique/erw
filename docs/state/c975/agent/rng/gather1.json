@@ -10,7 +10,7 @@
    "owner": {
     "value": "UGI Energy Services and South Dakota Biogas LLC. CalBio bought Sevana Bioenergy's interest in South Dakota Biogas in August 2026",
     "url": "https://americanbiogascouncil.org/california-bioenergy-increases-stake-in-south-dakota-dairy-rng-projects/",
-    "said": "September 23, 2026 — California Bioenergy LLC (“CalBio”) completed its acquisition last month of Sevana Bioenergy’s interest in South Dakota Biogas LLC, a joint venture previously held by the two companies. South Dakota Biogas LLC and UGI Energy Services (“UGIES”) hold ownership interests in MBL Bioenergy",
+    "said": "September 23, 2026 ... California Bioenergy LLC (“CalBio”) completed its acquisition last month of Sevana Bioenergy’s interest in South Dakota Biogas LLC, a joint venture previously held by the two companies. South Dakota Biogas LLC and UGI Energy Services (“UGIES”) hold ownership interests in MBL Bioenergy",
     "publisher": "CalBio, by the American Biogas Council",
     "as": "owner"
    },
@@ -124,21 +124,21 @@
   {
    "gap": "",
    "date": "2025-12",
-   "what": "The American Biogas Council, a trade association, counted 659 plants in the United States that make RNG in December 2025, against 217 in 2020. Together they can make 226 million MMBtu (million British thermal units) a year: 67% of that at landfills and 25% on farms. It is what the plants can make, not what they made, and not all of the gas goes to vehicles.",
+   "what": "The American Biogas Council, a trade association, counted 659 plants in the United States that make RNG in December 2025, against 217 in 2020. Together they can make 226 million MMBtu (million British thermal units) a year: 67% of that at landfills and 25% on farms. It is what the plants can make in a year, not what they made.",
    "kind": "record or published count",
    "parties": "American Biogas Council",
    "law": false,
    "rank": 1,
    "url": "https://americanbiogascouncil.org/wp-content/uploads/2026/02/ABC-Biogas-in-America-2026-Report.pdf",
    "title": "Biogas in America 2026",
-   "said": "Operational Biogas Capture Systems: 2,585 January 2025 • 659 RNG ... 3X increase in RNG facilities: 2020 to 2025. ... 217 ... upgrading their biogas to RNG in 2020 ... as of Dec. 2025 ... Agriculture 25% Total current annual Landfill RNG output capacity 67% = 226 million MMBtu per year",
+   "said": "Operational Biogas Capture Systems: 2,585 January 2025 • 659 RNG ... 3X increase in RNG facilities: 2020 to 2025. 2025 2020 Landfill 35% 76 Landfill 659 biogas 24% capture 217 biogas ... as of Dec. 2025 ... Agriculture 25% Total current annual Landfill RNG output capacity 67% = 226 million MMBtu per year",
    "publisher": "American Biogas Council",
    "state": {
     "is": "final",
     "date": "2025-12",
     "what": "It is the count at the end of 2025, published in February 2026.",
     "url": "https://americanbiogascouncil.org/wp-content/uploads/2026/02/ABC-Biogas-in-America-2026-Report.pdf",
-    "said": "Operational Biogas Capture Systems: 2,585 January 2025 • 659 RNG ... 3X increase in RNG facilities: 2020 to 2025. ... 217 ... upgrading their biogas to RNG in 2020 ... as of Dec. 2025 ... Agriculture 25% Total current annual Landfill RNG output capacity 67% = 226 million MMBtu per year",
+    "said": "Operational Biogas Capture Systems: 2,585 January 2025 • 659 RNG ... 3X increase in RNG facilities: 2020 to 2025. 2025 2020 Landfill 35% 76 Landfill 659 biogas 24% capture 217 biogas ... as of Dec. 2025 ... Agriculture 25% Total current annual Landfill RNG output capacity 67% = 226 million MMBtu per year",
     "publisher": "American Biogas Council"
    }
   },
@@ -187,7 +187,7 @@
   {
    "gap": "",
    "date": "2026-04-01",
-   "what": "More RNG is going to uses that earn no lasting credit. Cellulosic RINs retired because the gas was not used in transport rose from 0.4 million in 2024 to 74.5 million in 2025, by EPA's final rule for 2026 and 2027. EPA takes it as a sign that the use of gas in vehicles, not the output of plants, sets the limit.",
+   "what": "More RNG credits are being cancelled because the gas did not go into vehicles. Cellulosic RINs retired because the gas was not used in transport rose from 0.4 million in 2024 to 74.5 million in 2025, by EPA's final rule for 2026 and 2027. EPA takes it as a sign that the use of gas in vehicles, not the output of plants, sets the limit.",
    "kind": "record or published count",
    "parties": "Environmental Protection Agency",
    "law": false,
@@ -229,7 +229,7 @@
   {
    "gap": "",
    "date": "2026-11-16",
-   "what": "Montauk Renewables priced its next landfill RNG plants. Bowerman: USD 85 million to USD 95 million for 3,600 MMBtu (million British thermal units) a day, or about USD 23,600 to USD 26,400 for each MMBtu a day (computed). Tulsa: USD 25 million to USD 35 million for 1,500 a day. Moving the Rumpke plant: USD 70 million to USD 90 million for 7,500 a day. All three are due in 2029.",
+   "what": "Montauk Renewables priced its next landfill RNG plants. Bowerman: USD 85 million to USD 95 million for 3,600 MMBtu (million British thermal units) a day, or about USD 23,611 to USD 26,389 for each MMBtu a day (computed). Tulsa: USD 25 million to USD 35 million for 1,500 a day. Moving the Rumpke plant: USD 70 million to USD 90 million for 7,500 a day. All three are due in 2029.",
    "kind": "record or published count",
    "parties": "Montauk Renewables",
    "law": false,
@@ -240,12 +240,32 @@
    "publisher": "Montauk Renewables",
    "computed": [
     {
-     "figure": "23,600",
+     "figure": "23,611",
      "how": "85000 * 1000 / 3600"
     },
     {
-     "figure": "26,400",
+     "figure": "26,389",
      "how": "95000 * 1000 / 3600"
+    },
+    {
+     "figure": "85",
+     "how": "85000 / 1000"
+    },
+    {
+     "figure": "95",
+     "how": "95000 / 1000"
+    },
+    {
+     "figure": "35",
+     "how": "35000 / 1000"
+    },
+    {
+     "figure": "70",
+     "how": "70000 / 1000"
+    },
+    {
+     "figure": "90",
+     "how": "90000 / 1000"
     }
    ],
    "state": {
@@ -401,7 +421,7 @@
   {
    "gap": "",
    "date": "2025-12-01",
-   "what": "Clean Energy Fuels completed the South Fork Dairy RNG plant in Dimmitt, Texas, for USD 85 million, all its own money. The herd of 16,000 cows can give about 2.6 million gallons of RNG a year, so the plant cost about USD 33 for each gallon a year (computed), or about USD 5,300 a cow (computed). Building took from July 2024.",
+   "what": "Clean Energy Fuels completed the South Fork Dairy RNG plant in Dimmitt, Texas, for USD 85 million, all its own money. The herd of 16,000 cows can give about 2.6 million gallons of RNG a year, so the plant cost about USD 33 for each gallon a year (computed), or about USD 5,312 a cow (computed). It broke ground in July 2024.",
    "kind": "construction, first operation or restart step",
    "parties": "Clean Energy Fuels",
    "law": false,
@@ -416,7 +436,7 @@
      "how": "85 / 2.6"
     },
     {
-     "figure": "5,300",
+     "figure": "5,312",
      "how": "85 * 1000000 / 16000"
     }
    ],
@@ -474,21 +494,21 @@
   {
    "gap": "",
    "date": "2026-11-05",
-   "what": "Heavy trucks are the market RNG has hardly reached. Clean Energy Fuels puts about 4.1 million Class 8 trucks on US roads, burning over 40 billion gallons of fuel a year. It served over 50,000 vehicles of all kinds itself at the end of September 2026.",
+   "what": "Clean Energy Fuels calls heavy trucks the most attractive market for RNG. It puts about 4.1 million Class 8 trucks on US roads, burning over 40 billion gallons of fuel a year. It served over 50,000 vehicles of all kinds itself at the end of September 2026.",
    "kind": "record or published count",
    "parties": "Clean Energy Fuels",
    "law": false,
    "rank": 1,
    "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
    "title": "Quarterly report, third quarter of 2026",
-   "said": "we believe there are approximately 4.1 million Class 8 heavy-duty trucks operating in the U.S. that use over 40 billion gallons of fuel per year. ... As of September 30, 2026, we served over 900 fleet customers operating over 50,000 vehicles on our fuels.",
+   "said": "We believe the most attractive market for RNG is U.S. heavy-duty Class 8 trucking ... we believe there are approximately 4.1 million Class 8 heavy-duty trucks operating in the U.S. that use over 40 billion gallons of fuel per year. ... As of September 30, 2026, we served over 900 fleet customers operating over 50,000 vehicles on our fuels.",
    "publisher": "Clean Energy Fuels (SEC filing)",
    "state": {
     "is": "final",
     "date": "2026-11-05",
     "what": "It is the estimate in its latest quarterly report.",
     "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
-    "said": "we believe there are approximately 4.1 million Class 8 heavy-duty trucks operating in the U.S. that use over 40 billion gallons of fuel per year. ... As of September 30, 2026, we served over 900 fleet customers operating over 50,000 vehicles on our fuels.",
+    "said": "We believe the most attractive market for RNG is U.S. heavy-duty Class 8 trucking ... we believe there are approximately 4.1 million Class 8 heavy-duty trucks operating in the U.S. that use over 40 billion gallons of fuel per year. ... As of September 30, 2026, we served over 900 fleet customers operating over 50,000 vehicles on our fuels.",
     "publisher": "Clean Energy Fuels (SEC filing)"
    }
   },
@@ -544,7 +564,7 @@
    "rank": 1,
    "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035093/amtx20260930_10q.htm",
    "title": "Quarterly report, third quarter of 2026",
-   "said": "California Dairy Renewable Natural Gas 20,639 1,300 19,339 ... The RNG segment also recorded $20.1 million of Section 45Z PTC income during the three months ended September 30, 2026. ... we recorded a cumulative true-up adjustment of approximately $11.0 million related to the period January 1, 2026, through June 30, 2026",
+   "said": "The RNG segment also recorded $20.1 million of Section 45Z PTC income during the three months ended September 30, 2026. ... we recorded a cumulative true-up adjustment of approximately $11.0 million related to the period January 1, 2026, through June 30, 2026 ... Gross Profit (Loss) 2026 2025 ... California Dairy Renewable Natural Gas 20,639 1,300 19,339",
    "publisher": "Aemetis (SEC filing)",
    "computed": [
     {
@@ -565,7 +585,7 @@
     "date": "2026-11-05",
     "what": "It is the latest quarter Aemetis has reported.",
     "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035093/amtx20260930_10q.htm",
-    "said": "California Dairy Renewable Natural Gas 20,639 1,300 19,339 ... The RNG segment also recorded $20.1 million of Section 45Z PTC income during the three months ended September 30, 2026. ... we recorded a cumulative true-up adjustment of approximately $11.0 million related to the period January 1, 2026, through June 30, 2026",
+    "said": "The RNG segment also recorded $20.1 million of Section 45Z PTC income during the three months ended September 30, 2026. ... we recorded a cumulative true-up adjustment of approximately $11.0 million related to the period January 1, 2026, through June 30, 2026 ... Gross Profit (Loss) 2026 2025 ... California Dairy Renewable Natural Gas 20,639 1,300 19,339",
     "publisher": "Aemetis (SEC filing)"
    }
   },
@@ -593,7 +613,7 @@
   {
    "gap": "",
    "date": "2026-11-09",
-   "what": "Ameresco counts on far lower prices than today's when it adds up what its running RNG plants will earn over 20 years: USD 1.50 for a RIN, USD 3.50 per MMBtu (million British thermal units) for the gas and, on certain projects, USD 3.00 per MMBtu for California-type credits. The prices are stated in its third-quarter results.",
+   "what": "Ameresco adds up what its running RNG plants will earn over 20 years at set prices: USD 1.50 for a RIN, USD 3.50 per MMBtu (million British thermal units) for the gas and, on certain projects, USD 3.00 per MMBtu for Low Carbon Fuel Standard credits. They are its assumptions, not market prices.",
    "kind": "record or published count",
    "parties": "Ameresco; Neogenyx Fuels",
    "law": false,
@@ -649,14 +669,14 @@
   {
    "gap": "",
    "date": "2026-03-06",
-   "what": "bp wrote down USD 3,537 million on its transition businesses in 2025, principally Archaea Energy, its RNG company, and the solar developer Lightsource bp. Another USD 1,082 million came through part-owned businesses, principally Archaea and offshore wind. bp gives no figure for Archaea alone, but says that 10% less revenue there would have added USD 0.5 billion.",
+   "what": "bp wrote down USD 3,537 million on its transition businesses in 2025, principally Archaea Energy, its RNG company, and Lightsource bp. Another USD 1,082 million came through part-owned businesses, principally Archaea and offshore wind. The report splits out no figure for Archaea, but says that 10% less revenue there would have added USD 0.5 billion to the write-down.",
    "kind": "record or published count",
    "parties": "bp; Archaea Energy",
    "law": false,
    "rank": 1,
    "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000006/bp-20251231.htm",
    "title": "Annual report and Form 20-F 2025",
-   "said": "The 2025 impairment loss of $4,146 million includes $3,537 million relating to the transition businesses, principally Archaea Energy and Lightsource bp ... of which $1,082 million charge ... The 2025 charges in the gas and low carbon energy segment principally relate to Archaea Energy and offshore wind. ... a reduction in revenue across all Archaea Energy assets of 10% would have resulted in an additional impairment charge of $0.5 billion.",
+   "said": "a reduction in revenue across all Archaea Energy assets of 10% would have resulted in an additional impairment charge of $0.5 billion. ... The 2025 impairment loss of $4,146 million includes $3,537 million relating to the transition businesses, principally Archaea Energy and Lightsource bp ... of which $1,082 million charge ... The 2025 charges in the gas and low carbon energy segment principally relate to Archaea Energy and offshore wind.",
    "publisher": "bp (SEC filing)",
    "state": {
     "is": "followed",
@@ -704,7 +724,7 @@
    "rank": 1,
    "url": "https://americanbiogascouncil.org/california-bioenergy-increases-stake-in-south-dakota-dairy-rng-projects/",
    "title": "California Bioenergy Increases Stake in South Dakota Dairy RNG Projects",
-   "said": "September 23, 2026 — California Bioenergy LLC (“CalBio”) completed its acquisition last month of Sevana Bioenergy’s interest in South Dakota Biogas LLC ... South Dakota Biogas LLC and UGI Energy Services (“UGIES”) hold ownership interests in MBL Bioenergy, a joint venture partnership formed to develop and operate eight dairy renewable natural gas (“RNG”) projects in South Dakota ... CalBio has acquired sole ownership of SD OpCo LLC, the entity that operates the digester projects. ... or approximately 5,500,000 GGEs annually.",
+   "said": "September 23, 2026 ... California Bioenergy LLC (“CalBio”) completed its acquisition last month of Sevana Bioenergy’s interest in South Dakota Biogas LLC ... South Dakota Biogas LLC and UGI Energy Services (“UGIES”) hold ownership interests in MBL Bioenergy, a joint venture partnership formed to develop and operate eight dairy renewable natural gas (“RNG”) projects in South Dakota ... CalBio has acquired sole ownership of SD OpCo LLC, the entity that operates the digester projects. ... or approximately 5,500,000 GGEs annually.",
    "publisher": "CalBio, by the American Biogas Council",
    "computed": [
     {
@@ -717,7 +737,7 @@
     "date": "2026-09-23",
     "what": "The purchase was complete when it was announced.",
     "url": "https://americanbiogascouncil.org/california-bioenergy-increases-stake-in-south-dakota-dairy-rng-projects/",
-    "said": "September 23, 2026 — California Bioenergy LLC (“CalBio”) completed its acquisition last month of Sevana Bioenergy’s interest in South Dakota Biogas LLC ... South Dakota Biogas LLC and UGI Energy Services (“UGIES”) hold ownership interests in MBL Bioenergy, a joint venture partnership formed to develop and operate eight dairy renewable natural gas (“RNG”) projects in South Dakota ... CalBio has acquired sole ownership of SD OpCo LLC, the entity that operates the digester projects. ... or approximately 5,500,000 GGEs annually.",
+    "said": "September 23, 2026 ... California Bioenergy LLC (“CalBio”) completed its acquisition last month of Sevana Bioenergy’s interest in South Dakota Biogas LLC ... South Dakota Biogas LLC and UGI Energy Services (“UGIES”) hold ownership interests in MBL Bioenergy, a joint venture partnership formed to develop and operate eight dairy renewable natural gas (“RNG”) projects in South Dakota ... CalBio has acquired sole ownership of SD OpCo LLC, the entity that operates the digester projects. ... or approximately 5,500,000 GGEs annually.",
     "publisher": "CalBio, by the American Biogas Council"
    }
   },
@@ -825,14 +845,14 @@
    "rank": 3,
    "url": "https://americanbiogascouncil.org/ag-grid-energy-starts-construction-on-waste-to-rng-project-in-michigan/",
    "title": "Ag-Grid Energy Starts Construction on Waste to RNG Project in Michigan",
-   "said": "December 7, 2026 — Meadowbrook Ag-Grid, LLC has announced the start of construction on an anaerobic co-digestion project at Meadowbrook Dairy in Lake Odessa, MI ... its first in Michigan. By co-digesting cow manure and food waste ... designed to produce up to four million kilowatt hours of electricity and 135,000 dekatherms of RNG. ... being financed in part by Celtic Bank. ... UGI Energy Services (UGIES), a subsidiary of UGI Corporation, is a part-owner of all Ag-Grid Energy projects",
+   "said": "December 7, 2026 ... Meadowbrook Ag-Grid, LLC has announced the start of construction on an anaerobic co-digestion project at Meadowbrook Dairy in Lake Odessa, MI ... its first in Michigan. By co-digesting cow manure and food waste ... designed to produce up to four million kilowatt hours of electricity and 135,000 dekatherms of RNG. ... being financed in part by Celtic Bank. ... UGI Energy Services (UGIES), a subsidiary of UGI Corporation, is a part-owner of all Ag-Grid Energy projects",
    "publisher": "Ag-Grid Energy, by the American Biogas Council",
    "state": {
     "is": "still open",
     "date": "2026-12-07",
     "what": "Construction has started.",
     "url": "https://americanbiogascouncil.org/ag-grid-energy-starts-construction-on-waste-to-rng-project-in-michigan/",
-    "said": "December 7, 2026 — Meadowbrook Ag-Grid, LLC has announced the start of construction on an anaerobic co-digestion project at Meadowbrook Dairy in Lake Odessa, MI ... its first in Michigan. By co-digesting cow manure and food waste ... designed to produce up to four million kilowatt hours of electricity and 135,000 dekatherms of RNG. ... being financed in part by Celtic Bank. ... UGI Energy Services (UGIES), a subsidiary of UGI Corporation, is a part-owner of all Ag-Grid Energy projects",
+    "said": "December 7, 2026 ... Meadowbrook Ag-Grid, LLC has announced the start of construction on an anaerobic co-digestion project at Meadowbrook Dairy in Lake Odessa, MI ... its first in Michigan. By co-digesting cow manure and food waste ... designed to produce up to four million kilowatt hours of electricity and 135,000 dekatherms of RNG. ... being financed in part by Celtic Bank. ... UGI Energy Services (UGIES), a subsidiary of UGI Corporation, is a part-owner of all Ag-Grid Energy projects",
     "publisher": "Ag-Grid Energy, by the American Biogas Council"
    }
   },
@@ -860,14 +880,14 @@
   {
    "gap": "",
    "date": "2025-12-29",
-   "what": "NW Natural told the Oregon utility commission that its RNG plant in Lexington, Nebraska will probably be retired after about four years. The plant lives on waste water from a Tyson beef plant, which Tyson said it would shut in January 2026. The plant stood in the books at about USD 8.3 million. Its gas served a utility's customers, not vehicles.",
+   "what": "NW Natural told the Oregon utility commission that its RNG plant in Lexington, Nebraska will probably be retired. It began making gas in early 2022. The plant lives on waste water from a Tyson beef plant, which Tyson said it would shut in January 2026. The plant stood in the books at about USD 8.3 million. NW Natural recovers its cost from gas customers: it was not a plant for vehicles.",
    "kind": "failure, fire or closure",
    "parties": "NW Natural; Tyson Foods; Oregon Public Utility Commission",
    "law": false,
    "rank": 2,
    "url": "https://edocs.puc.state.or.us/efdocs/HAA/haa342590028.pdf",
    "title": "Application to defer costs and revenues, Lexington RNG project",
-   "said": "December 29, 2025 ... associated with the probable retirement of its renewable natural gas ... project began producing RNG in early 2022. ... On November 21, 2025, Tyson Foods, Inc. announced its intent to end ... operations at its Lexington beef facility in January 2026. ... RNG will also cease unless the plant is re-opened by Tyson or a different operator. ... RNG Project investment is approximately $8.3 million.",
+   "said": "December 29, 2025 ... associated with the probable retirement of its renewable natural gas ... project began producing RNG in early 2022. ... NW Natural recovers the costs of ... On November 21, 2025, Tyson Foods, Inc. announced its intent to end ... operations at its Lexington beef facility in January 2026. ... RNG will also cease unless the plant is re-opened by Tyson or a different operator. ... RNG Project investment is approximately $8.3 million.",
    "publisher": "NW Natural, by the Oregon Public Utility Commission",
    "state": {
     "is": "still open",

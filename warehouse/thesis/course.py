@@ -159,7 +159,7 @@ class Course:
             else:
                 m = n - 1
                 t = self.task(f"look{n}.md", fill_p, f"Follow `{BRIEFS}/look.md` whole.\n\n{where}- the report: `{rel(self.v(m, '.md'))}`; its writer's note: `{rel(self.v(m, '_notes.md'))}`; the store as its writer had it: `{rel(self.w(f'store{m}.md'))}`\n"
-                              f"- the verdicts: `{rel(self.v(m, '_a.md'))}` and `{rel(self.v(m, '_b.md'))}`\n- write the fill: `{rel(fill_p)}` (\"by\": \"editor, {k} {n}\")\n- write the note: `{rel(note)}`")
+                              f"- the verdicts: `{rel(self.v(m, '_a.md'))}` and `{rel(self.v(m, '_b.md'))}`\n- the cells the second reader refused last time: `{rel(self.w(f'gather{m}_merged.json'))}` (\"dropped\")\n- write the fill: `{rel(fill_p)}` (\"by\": \"editor, {k} {n}\")\n- write the note: `{rel(note)}`")
             raise Waiting([t])
         try:
             fill = load(fill_p)
@@ -216,7 +216,9 @@ class Course:
         if os.path.exists(full) and os.path.getmtime(full) >= max(os.path.getmtime(report), os.path.getmtime(figures)):
             return
         if not (os.path.exists(report) and os.path.exists(figures)):
-            give = (f"- the store: `{rel(self.w(f'store{n}.md'))}`; its sources, for the check: `{rel(self.w(f'sources{n}.json'))}`\n- write the report: `{rel(report)}`\n- the figures file: `{rel(figures)}`\n- the note: `{rel(note)}`\n"
+            give = (f"- the store: `{rel(self.w(f'store{n}.md'))}`; its sources, for the check: `{rel(self.w(f'sources{n}.json'))}`\n" + "".join(f"- the note of gathering {i}: `{rel(self.w(f'gather{i}_note.md'))}`\n" for i in range(1, n + 1) if n == 1 or i < n)
+                    + (f"- the cells the second reader refused, and why: `{rel(self.w('gather1_merged.json'))}` (\"dropped\")\n" if n == 1 else "")
+                    + f"- write the report: `{rel(report)}`\n- the figures file: `{rel(figures)}`\n- the note: `{rel(note)}`\n"
                     f"- the check: `python {BRIEFS.rsplit('/', 1)[0]}/course_check.py {rel(report)} {rel(figures)} {rel(self.w(f'sources{n}.json'))}`")
             if n == 1:
                 raise Waiting([self.task(f"write{n}.md", report, f"Follow `{BRIEFS}/writer.md` whole.\n\n- niche: {self.a.niche}; geography: {self.a.geo}\n{give}")])

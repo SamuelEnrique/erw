@@ -1,0 +1,601 @@
+{
+ "key": "crude",
+ "niche": "US crude oil exports",
+ "geography": "United States",
+ "by": "gatherer, crude 1",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Gibson Energy",
+   "role": {
+    "value": "Owns the Gateway terminal at Ingleside, Texas, the second largest US crude export terminal by capacity. Its two deep-water docks can load two very large crude carriers at once, it has about 8.6 million barrels of storage, and it handled about 670,000 barrels a day in 2025.",
+    "url": "https://www.gibsonenergy.com/wp-content/uploads/2026/02/GEI-2025-AIF-SEDAR.pdf",
+    "said": "The Gateway Terminal includes approximately 8.6 million barrels of storage and has averaged approximately 670,000 barrels per day of throughput in 2025. With two deep-water docks that enable the simultaneous loading of VLCCs, the Gateway Terminal is the second largest U.S. crude oil export terminal by capacity.",
+    "publisher": "Gibson Energy (annual information form for 2025)",
+    "as_of": "2025-12-31"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-12-08",
+   "what": "US crude exports were 4,145 thousand barrels a day in October 2026 at an average of USD 110.12 a barrel, against 4,368 thousand at USD 65.41 a year before. The month's exports were worth about USD 14.1 billion, against 8.9 billion (computed). The Census Bureau counts the value at the US port, before the sea freight.",
+   "kind": "record or published count",
+   "parties": "US Census Bureau, Bureau of Economic Analysis",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.census.gov/foreign-trade/Press-Release/current_press_release/ft900.pdf",
+   "title": "U.S. International Trade in Goods and Services, October 2026 (FT-900), Exhibit 17",
+   "said": "Exports are valued at the f.a.s. (free alongside ship) value ... Quantity Thousands of Value Unit Price (thousands of (thousands of (thousands of barrels per day (thousands of (dollars) barrels) dollars) barrels) (average) dollars) ... October 278,279 17,807,193 135,417 4,368 8,857,941 65.41 ... October 296,598 30,770,872 128,491 4,145 14,149,930 110.12",
+   "publisher": "US Census Bureau and Bureau of Economic Analysis",
+   "state": {
+    "is": "final",
+    "date": "2026-12-08",
+    "what": "From January to October 2026 crude exports were worth about USD 121.9 billion at USD 91.28 a barrel, against 83.7 billion at USD 69.92 in the same months of 2025 (computed).",
+    "url": "https://www.census.gov/foreign-trade/Press-Release/current_press_release/ft900.pdf",
+    "said": "Jan. - Oct. 2,625,761 177,838,276 1,197,130 3,938 83,709,247 69.92 ... 2026 Jan. - Oct. 3,019,618 262,749,615 1,335,007 4,391 121,860,342 91.28",
+    "publisher": "US Census Bureau and Bureau of Economic Analysis",
+    "computed": [
+     {
+      "figure": "121.9",
+      "how": "121860342 / 1000000"
+     },
+     {
+      "figure": "83.7",
+      "how": "83709247 / 1000000"
+     }
+    ]
+   },
+   "computed": [
+    {
+     "figure": "14.1",
+     "how": "14149930 / 1000000"
+    },
+    {
+     "figure": "8.9",
+     "how": "8857941 / 1000000"
+    }
+   ]
+  },
+  {
+   "gap": "US crude exports were 4,098 thousand barrels a day in September 2026",
+   "date": "2026-11-30",
+   "what": "US crude exports were 4,098 thousand barrels a day in September 2026, against 4,356 a year before. They had peaked at 5,728 in May and fallen to 3,556 by July, below every month from January to April.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCREXUS2&f=M",
+   "title": "Monthly U.S. Exports of Crude Oil",
+   "said": "2025 3,968 4,263 3,985 3,835 3,610 3,761 3,499 3,998 4,356 4,401 3,818 4,068 2026 3,922 4,345 4,043 5,593 5,728 4,735 3,556 3,992 4,098",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-08",
+    "what": "The Census Bureau, whose count comes out a month sooner, put October at 4,145 thousand barrels a day, and September at 4,079 thousand by its own measure.",
+    "url": "https://www.census.gov/foreign-trade/Press-Release/current_press_release/ft900.pdf",
+    "said": "September 295,903 28,331,650 122,357 4,079 12,113,711 99.00 October 296,598 30,770,872 128,491 4,145 14,149,930 110.12",
+    "publisher": "US Census Bureau and Bureau of Economic Analysis"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-11",
+   "what": "Sending crude from the US Gulf to Britain and the near Continent in an Aframax, a mid-size tanker, cost USD 19.81 a barrel in the week to 11 December 2026, USD 0.74 more than the week before, by the count of Kpler, a data company. The far longer voyage to China in a very large tanker cost USD 15.33.",
+   "kind": "record or published count",
+   "parties": "Kpler",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.kpler.com/blog/vlcc-rates-search-for-a-floor-as-mrs-surge",
+   "title": "VLCC rates search for a floor as MRs surge",
+   "said": "USG–China (TD22): Slightly bearish | Rates fell $0.89/bbl to $15.33/bbl ... USG to UKC Aframax rates rose $0.74/bbl w/w to $19.81/bbl from $19.07/bbl, peaking at $20.10/bbl on 9 December before easing in the final session.",
+   "publisher": "Kpler",
+   "state": {
+    "is": "final",
+    "date": "2026-12-11",
+    "what": "US crude delivered to Rotterdam sold on 8 December at about USD 7.50 a barrel above the North Sea price, and as selling to Asia did not pay, more US crude stayed in the Atlantic.",
+    "url": "https://www.kpler.com/blog/vlcc-rates-search-for-a-floor-as-mrs-surge",
+    "said": "WTI delivered to Rotterdam traded near Dated +$7.50/bbl on 8 December, and the closed eastbound arbitrage for Atlantic grades has kept more US crude within the basin.",
+    "publisher": "Kpler"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-04",
+   "what": "Very large crude carriers took only 390 thousand barrels a day from the US Gulf Coast in November 2026, which Kpler, a data company, calls a low, while its first count of loadings in Aframaxes, a smaller ship, set a record of 2.4 million barrels a day.",
+   "kind": "record or published count",
+   "parties": "Kpler",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.kpler.com/blog/midsize-rates-gain-ground-as-vlccs-retreat",
+   "title": "Midsize rates gain ground as VLCCs retreat",
+   "said": "pressuring VLCC exports from PADD3 to a low of 390 kbd in November. ... Preliminary data place November Aframax loadings in PADD 3 at a record high of 2.4 Mbd, while ignoring an overall drop in regional exports",
+   "publisher": "Kpler",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-11",
+    "what": "A week later Kpler said fewer very large carriers were being booked from the US Gulf to China, because Atlantic crude had become too dear for refiners in Asia.",
+    "url": "https://www.kpler.com/blog/vlcc-rates-search-for-a-floor-as-mrs-surge",
+    "said": "Atlantic crude has become too expensive for Asian refiners, so fewer VLCC cargoes are being fixed from the US Gulf to China.",
+    "publisher": "Kpler"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-02",
+   "what": "A barrel of US crude from Midland, Texas, landed in northwest Europe turned from USD 2.65 dearer than the rival North Sea grade Forties to USD 0.75 cheaper within a week, for loading in early January 2027, by the count of Kpler, a data company.",
+   "kind": "record or published count",
+   "parties": "Kpler",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.kpler.com/blog/midland-arb-reopens-as-north-sea-crude-premiums-surge",
+   "title": "Midland arb reopens as North Sea crude premiums surge",
+   "said": "Kpler's WTI Midland landed arbitrage into NWE against Forties improved by $3.40/bbl week-on-week, from −$2.65/bbl to +$0.75/bbl for early-January loading. Stronger Forties FOB differentials were the main driver, more than offsetting the impact of rising USGC–NWE Aframax freight.",
+   "publisher": "Kpler",
+   "state": {
+    "is": "final",
+    "date": "2026-12-02",
+    "what": "Kpler expected the gap to keep drawing US crude to Europe into January.",
+    "url": "https://www.kpler.com/blog/midland-arb-reopens-as-north-sea-crude-premiums-surge",
+    "said": "We expect North Sea premiums to remain firm into January as regional supply tightens, keeping Midland's arbitrage into NWE attractive.",
+    "publisher": "Kpler"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-01",
+   "what": "Moving a barrel from Crane, in the Permian Basin, to the export docks at Ingleside on the Gray Oak pipeline cost USD 1.37 to 1.49 for a shipper with a 7-year volume contract and USD 2.75 for one without (computed), by the tariff that took effect on 1 November 2026. It covers the pipeline alone, not the dock.",
+   "kind": "other",
+   "parties": "Gray Oak Pipeline, Enbridge",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.enbridge.com/~/media/Enb/Documents/Tariffs/2026/GO-FERC-2391.pdf?rev=b8af525611724298a6e6e12b2788528a&hash=84039D947015DD270222760E95D8E202",
+   "title": "Gray Oak Pipeline, LLC, FERC No. 2.39.1",
+   "said": "The rates published in this tariff are in cents per barrel of 42 U.S. Gallons each ... ISSUED: October 1, 2026 EFFECTIVE: November 1, 2026 ... 7 Year Committed Shipper Rates 1,2 Volume Commitment in Barrels per Day Origins (From) Destinations (To) 5,000 - 34,999 35,000 – 64,999 65,000+ Uncommitted ... Crane, Ingleside, San Patricio County, TX 3,6,7 148.75 143.01 137.28 275.00 Crane County, TX",
+   "publisher": "Gray Oak Pipeline, LLC (tariff filed with the Federal Energy Regulatory Commission)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-01",
+    "what": "The shippers who signed in the open season of 2024 pay the same three rates from Crane, in cents a barrel: 148.75, 143.01 and 137.28, less for a larger volume.",
+    "url": "https://www.enbridge.com/~/media/Enb/Documents/Tariffs/2026/GO-FERC-2391.pdf?rev=b8af525611724298a6e6e12b2788528a&hash=84039D947015DD270222760E95D8E202",
+    "said": "2024 Open Season MVC Committed Rates * (rates in cents per Barrel) ... 5,000 -34,999 35,000 -64,999 65,000+ (From) Corpus, Nueces County, TX 3,6,7 148.75 143.01 137.28 Crane, Crane Ingleside, San Patricio County, TX 3,6,7 148.75 143.01 137.28",
+    "publisher": "Gray Oak Pipeline, LLC"
+   },
+   "computed": [
+    {
+     "figure": "1.37",
+     "how": "137.28 / 100"
+    },
+    {
+     "figure": "1.49",
+     "how": "148.75 / 100"
+    },
+    {
+     "figure": "2.75",
+     "how": "275.00 / 100"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-01-01",
+   "what": "The Port of Corpus Christi charges USD 0.1251 on a barrel of crude that crosses its wharves, with a security surcharge of 10% on top, by its tariff in force from 1 January 2026. That is the port's public charge, not what a private terminal asks to load a ship.",
+   "kind": "other",
+   "parties": "Port of Corpus Christi Authority",
+   "law": false,
+   "rank": 2,
+   "url": "https://portofcc.com/wp-content/uploads/Tariff_200_effective-01.01.26.pdf",
+   "title": "Tariff 200, effective 1 January 2026",
+   "said": "Security Surcharge of 10.0% on all wharfage and dockage ... Effective January 1, 2026 ... PETROLEUM ITEM 3.210 Crude unrefined $0.1251 per 42-gal barrel",
+   "publisher": "Port of Corpus Christi Authority",
+   "state": {
+    "is": "final",
+    "date": "2026-01-01",
+    "what": "The tariff applies on the public and the private wharves of the port.",
+    "url": "https://portofcc.com/wp-content/uploads/Tariff_200_effective-01.01.26.pdf",
+    "said": "NAMING: Rates, Rules and Regulations Applying on the Public and Private Wharves PORT OF CORPUS CHRISTI AUTHORITY",
+    "publisher": "Port of Corpus Christi Authority"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11",
+   "what": "Gibson Energy said its Gateway crude export terminal at Ingleside, Texas, had moved 760 thousand barrels a day so far in 2026, against 670 thousand in 2025 and 580 thousand in 2024.",
+   "kind": "record or published count",
+   "parties": "Gibson Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.gibsonenergy.com/wp-content/uploads/2026/11/Investor-Presentation-Nov-2026-v2.pdf",
+   "title": "Corporate Presentation, November 2026",
+   "said": "Gateway Throughput (mbbl/d) 1.1 Japan 42 107 throughput growth Taiwan 73 79 760 since 2024 670 France 20 49 580 ... 2024 2025 2026 YTD",
+   "publisher": "Gibson Energy",
+   "state": {
+    "is": "final",
+    "date": "2026-11",
+    "what": "Very large crude carriers fell from 60% of the ships it loaded in 2025 to 47% so far in 2026, and Aframaxes, a smaller ship, rose from 12% to 23%.",
+    "url": "https://www.gibsonenergy.com/wp-content/uploads/2026/11/Investor-Presentation-Nov-2026-v2.pdf",
+    "said": "Flexible Vessel Mix (% of Vessel Count) 2025 2026 YTD Pipeline Connectivity ~90% VLCC 60% 47% ... Aframax 12% 23%",
+    "publisher": "Gibson Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11",
+   "what": "Gibson Energy plans a third dock at its Gateway crude export terminal in Texas, for $350 million or more, in 2030 or later. The page does not say whether the dollars are Canadian or US.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Gibson Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.gibsonenergy.com/wp-content/uploads/2026/11/Investor-Presentation-Nov-2026-v2.pdf",
+   "title": "Corporate Presentation, November 2026",
+   "said": "Gateway Dock ... Expansion 2026–2030 2026–2030 2026–2030 2028+ 2026–2030 2030+ $300+ mm $250+ mm $250+ mm $200+ mm $100+ mm $350+ mm ... Third dock to support",
+   "publisher": "Gibson Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-11",
+    "what": "The presentation gives a plan and its cost, not a decision to build.",
+    "url": "https://www.gibsonenergy.com/wp-content/uploads/2026/11/Investor-Presentation-Nov-2026-v2.pdf",
+    "said": "growth plan introduced at Investor Day ... Third dock to support",
+    "publisher": "Gibson Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-20",
+   "what": "Frontline said each of its very large crude carriers must earn about USD 24,100 a day over the next twelve months to cover its running costs, loans and interest. On the spot market they earned USD 148,500 a day in the third quarter of 2026.",
+   "kind": "record or published count",
+   "parties": "Frontline",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/913290/000091957426008221/p15160196_exh-1.htm",
+   "title": "Frontline plc, results for the third quarter of 2026",
+   "said": "Estimated average daily cash breakeven rates 2026 Q3 2026 Q2 2026 Q4 2026 Next 12 months VLCC - Spot TCE 131,500 148,500 152,700 562,600 68% VLCC - Time Charter TCE 83,100 88,600 79,000 90,800 100% 24,100 ... are required to earn in the next twelve months to cover operating expenses, including dry docks, repayments of loans, net interest expense, bareboat hire, time charter hire and net general and administrative expenses.",
+   "publisher": "Frontline",
+   "state": {
+    "is": "final",
+    "date": "2026-11-20",
+    "what": "For its Suezmaxes, the next size down, the figure is USD 25,200 a day, against USD 102,500 earned on the spot market in the quarter.",
+    "url": "https://www.sec.gov/Archives/edgar/data/913290/000091957426008221/p15160196_exh-1.htm",
+    "said": "Suezmax - Spot TCE 95,100 102,500 111,500 324,300 69% Suezmax - Time Charter TCE 69,300 84,600 58,900 105,700 100% 25,200",
+    "publisher": "Frontline"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-01",
+   "what": "Frontline agreed to buy nine new very large crude carriers from affiliates of Hemen for USD 1,224.0 million.",
+   "kind": "acquisition or merger",
+   "parties": "Frontline; Hemen",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/913290/000091957426008221/p15160196_exh-1.htm",
+   "title": "Frontline plc, results for the third quarter of 2026",
+   "said": "In January 2026, the Company announced that it had entered into agreements to acquire nine latest-generation, scrubber-fitted ECO VLCC newbuildings from affiliates of Hemen, for an aggregate purchase price of $1,224.0 million. Of these nine vessels, six are from the Hengli shipyard and three from the Dalian shipyard in China.",
+   "publisher": "Frontline",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-20",
+    "what": "Eight of the nine had been delivered, four of the first six let for one year at USD 110,000 to 120,000 a day, and the last was due in the first quarter of 2027.",
+    "url": "https://www.sec.gov/Archives/edgar/data/913290/000091957426008221/p15160196_exh-1.htm",
+    "said": "Six vessels were delivered between April and August 2026, four of which were fixed on one-year time charters at rates of $110,000 to $120,000 per day. A further two vessels have been delivered in the fourth quarter of 2026, and the final vessel is expected to be delivered in the first quarter of 2027.",
+    "publisher": "Frontline"
+   }
+  },
+  {
+   "gap": "DHT Holdings said it had bought ten companies, each with a contract",
+   "date": "2026-12-08",
+   "what": "DHT Holdings said it had bought ten companies, each with a contract for a new very large crude carrier, from an affiliate of Eastern Pacific Shipping. It paid with 16,925,281 of its own shares, which gave the seller about 9.5% of DHT, and took on about USD 991.3 million still owed on the ships, some USD 99.1 million each (computed).",
+   "kind": "acquisition or merger",
+   "parties": "DHT Holdings; Quantum Crude Tankers; Eastern Pacific Shipping",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1331284/000095015726001330/ex99-1.htm",
+   "title": "DHT Holdings, press release of 8 December 2026",
+   "said": "it has completed the acquisition of ten companies, each being party to a contract for the construction of a VLCC, from Quantum Crude Tankers (“QCT”), an affiliate of Eastern Pacific Shipping (“EPS”). ... DHT has issued 16,925,281 shares of DHT common stock to QCT, which now owns approximately 9.5% of the Company. In addition, DHT has assumed approximately $991.3 million of remaining capital expenditure commitments related to the newbuildings.",
+   "publisher": "DHT Holdings (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-12-08",
+    "what": "The ships are to be delivered between the fourth quarter of 2027 and the fourth quarter of 2028, and add about 40% to the number DHT owns.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1331284/000095015726001330/ex99-1.htm",
+    "said": "scheduled for delivery between the fourth quarter of 2027 and the fourth quarter of 2028, with an expected average delivery month of June 2028. ... increasing the number of vessels by approximately 40%",
+    "publisher": "DHT Holdings (SEC filing)"
+   },
+   "computed": [
+    {
+     "figure": "99.1",
+     "how": "991.3 / 10"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-11-09",
+   "what": "DHT Holdings said the four very large crude carriers it ordered in South Korea in 2024 cost USD 130.3 million each on average, and that it had paid USD 521.1 million on them by 30 September 2026.",
+   "kind": "record or published count",
+   "parties": "DHT Holdings; Hyundai Samho Heavy Industries; Hanwha Ocean",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1331284/000114036126042813/ef20080524_ex99-1.htm",
+   "title": "DHT Holdings, report for the third quarter of 2026",
+   "said": "In 2024 the Company entered into agreements to build four large VLCCs ... The average price for the four ships is $130.3 million, adjusted for change orders. As of September 30, 2026, the Company has paid $521.1 million related to the installments under this newbuild program.",
+   "publisher": "DHT Holdings (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-09",
+    "what": "The price leaves out interest: loans for the four ships cost 6.1% a year while they were built.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1331284/000114036126042813/ef20080524_ex99-1.htm",
+    "said": "at an average interest rate of 6.1% per annum",
+    "publisher": "DHT Holdings (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-08",
+   "what": "The Energy Information Administration forecast that Brent, the world crude price, would average USD 85.00 a barrel in 2027 and WTI, the US price, USD 78.85, against 96.44 and 87.00 in 2026.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/outlooks/steo/tables/pdf/2tab.pdf",
+   "title": "Short-Term Energy Outlook, December 2026, Table 2",
+   "said": "West Texas Intermediate Spot Average ............................ 71.85 64.63 65.78 59.64 72.74 95.48 87.02 92.23 85.32 82.66 77.03 70.94 65.40 87.00 78.85 Brent Spot Average ........................................................... 75.83 68.01 69.00 63.63 81.11 102.93 95.95 105.15 91.95 88.66 83.03 76.94 69.04 96.44 85.00",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-08",
+    "what": "It expects world stocks to grow by 3.4 million barrels a day in the first half of 2027 and Brent to fall to USD 77 by the last quarter.",
+    "url": "https://www.eia.gov/outlooks/steo/report/global_oil.php",
+    "said": "Global inventories in our forecast build by 3.4 million b/d in the first half of 2027, pushing the Brent price below $90/b in 2Q27. ... oil prices gradually fall to an average of $77/b in 4Q27.",
+    "publisher": "US Energy Information Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-08",
+   "what": "The Energy Information Administration forecast that the United States would pump 14.30 million barrels of crude a day in 2027, against 13.87 million in 2026 and 13.66 million in 2025.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.eia.gov/outlooks/steo/tables/pdf/4atab.pdf",
+   "title": "Short-Term Energy Outlook, December 2026, Table 4a",
+   "said": "U.S. total crude oil production (a) .................................................... 13.32 13.58 13.82 13.91 13.58 13.88 13.97 14.05 14.26 14.32 14.29 14.33 13.66 13.87 14.30",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-08",
+    "what": "It still expects crude imports to exceed exports in 2027, by 1.98 million barrels a day, against 1.90 million in 2026.",
+    "url": "https://www.eia.gov/outlooks/steo/tables/pdf/4atab.pdf",
+    "said": "Crude oil net imports (d) ............................................................ 2.09 2.42 2.39 1.93 2.39 0.73 2.51 1.95 1.38 1.74 2.61 2.17 2.21 1.90 1.98",
+    "publisher": "US Energy Information Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-16",
+   "what": "Oil and gas firms told the Federal Reserve Bank of Dallas they plan their 2027 spending on a US crude price of USD 73 a barrel on average, against USD 59 in the survey a year before.",
+   "kind": "record or published count",
+   "parties": "Federal Reserve Bank of Dallas",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.dallasfed.org/research/surveys/des/2026/2604",
+   "title": "Dallas Fed Energy Survey, fourth quarter 2026",
+   "said": "What West Texas Intermediate crude oil price is your firm using for capital planning in 2027? ... Responses averaged $73 per barrel, with a median of $75 and a mode of $70. The average was higher than the $59 per barrel reported last year",
+   "publisher": "Federal Reserve Bank of Dallas",
+   "state": {
+    "is": "final",
+    "date": "2026-12-16",
+    "what": "On average they expect USD 79 a barrel at the end of 2027.",
+    "url": "https://www.dallasfed.org/research/surveys/des/2026/2604",
+    "said": "On average, respondents expect a West Texas Intermediate (WTI) oil price of $79 per barrel at year-end 2027",
+    "publisher": "Federal Reserve Bank of Dallas"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03-25",
+   "what": "Oil firms told the Federal Reserve Bank of Dallas they need a US crude price of USD 67 a barrel on average to drill a new well in the Permian Basin at a profit, up from USD 65 a year before.",
+   "kind": "record or published count",
+   "parties": "Federal Reserve Bank of Dallas",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.dallasfed.org/research/surveys/des/2026/2601",
+   "title": "Dallas Fed Energy Survey, first quarter 2026",
+   "said": "What WTI oil price does your firm need to profitably drill a new well? ... Break-even prices in the Permian Basin average $67 per barrel, up from $65 last year.",
+   "publisher": "Federal Reserve Bank of Dallas",
+   "state": {
+    "is": "final",
+    "date": "2026-03-25",
+    "what": "A well already drilled needs far less: large firms put its running cost at USD 32 a barrel and small ones at USD 46. The survey asks it once a year, in the first quarter.",
+    "url": "https://www.dallasfed.org/research/surveys/des/2026/2601",
+    "said": "require prices of $32 per barrel to cover operating expenses for existing wells, based on the average of company responses. That compares with $46 for small firms ... when this question was asked in last year’s first-quarter survey",
+    "publisher": "Federal Reserve Bank of Dallas"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-04-23",
+   "what": "Commerce Secretary Howard Lutnick listed for a House committee the six projects announced under the trade deal with Japan, among them a deepwater crude export terminal on the Gulf of America at USD 2 billion. Their statement does not name the terminal.",
+   "kind": "loan, guarantee, award or programme",
+   "parties": "US Department of Commerce; Japan",
+   "law": false,
+   "rank": 1,
+   "url": "https://docs.house.gov/meetings/AP/AP19/20260423/119193/HHRG-119-AP19-Wstate-LutnickH-20260423.pdf",
+   "title": "Statement of Howard Lutnick, House Appropriations subcommittee, 23 April 2026",
+   "said": "the impressive $550 billion dollar trade deal with Japan has announced six projects in the past six months, including: ... $2 billion for a deepwater crude oil export terminal on the",
+   "publisher": "US Department of Commerce (statement to the House of Representatives)",
+   "state": {
+    "is": "final",
+    "date": "2026-04-23",
+    "what": "The deal is worth USD 550 billion in all, by the same statement.",
+    "url": "https://docs.house.gov/meetings/AP/AP19/20260423/119193/HHRG-119-AP19-Wstate-LutnickH-20260423.pdf",
+    "said": "the impressive $550 billion dollar trade deal with Japan has announced six projects in the past six months",
+    "publisher": "US Department of Commerce (statement to the House of Representatives)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-06",
+   "what": "Enbridge's Gulf Coast pipelines and terminals, which include Gray Oak, Cactus II and the Ingleside export terminal, earned CAD 1,304 million before interest, tax and depreciation in the first nine months of 2026, against 1,496 million a year before. The group also holds pipelines elsewhere, and Enbridge does not give Ingleside alone.",
+   "kind": "record or published count",
+   "parties": "Enbridge",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.prnewswire.com/news-releases/enbridge-reports-strong-third-quarter-results-places-over-3-billion-of-gas-transmission-projects-into-service-and-reaffirms-2026-financial-guidance-302931417.html",
+   "title": "Enbridge reports third quarter 2026 results",
+   "said": "Gulf Coast & Other Systems3 417 424 1,304 1,496 ... Consists of Gray Oak Pipeline, Cactus II Pipeline, Enbridge Ingleside Energy Center, Southern Lights, Bakken System, and others.",
+   "publisher": "Enbridge",
+   "state": {
+    "is": "final",
+    "date": "2026-11-06",
+    "what": "In the third quarter alone it was CAD 417 million, against 424 million.",
+    "url": "https://www.prnewswire.com/news-releases/enbridge-reports-strong-third-quarter-results-places-over-3-billion-of-gas-transmission-projects-into-service-and-reaffirms-2026-financial-guidance-302931417.html",
+    "said": "(unaudited; millions of Canadian dollars) ... Gulf Coast & Other Systems3 417 424 1,304 1,496",
+    "publisher": "Enbridge"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11",
+   "what": "Plains All American, a crude pipeline company, said its share of the profit of companies it does not control fell to USD 263 million in the first nine months of 2026 from 292 million, mainly because long-haul contract rates had been reset to the market in 2025.",
+   "kind": "record or published count",
+   "parties": "Plains All American Pipeline",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000058/paa-20260930.htm",
+   "title": "Plains All American Pipeline, 10-Q for the third quarter of 2026",
+   "said": "Equity earnings in unconsolidated entities 85 96 (11) (11) % 263 292 (29) (10) % ... Equity earnings in unconsolidated entities decreased for the three and nine months ended September 30, 2026 primarily due to the impact of long-haul contract rates on certain of our investments resetting to market in 2025.",
+   "publisher": "Plains All American Pipeline (10-Q)",
+   "state": {
+    "is": "final",
+    "date": "2026-11",
+    "what": "In the third quarter it also wrote USD 68 million off one of those holdings, which it does not name in that passage.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000058/paa-20260930.htm",
+    "said": "In the third quarter of 2026, we recognized an impairment loss of $68 million due to changes in market conditions and expectations regarding future cash flows and value for one of our equity method investments.",
+    "publisher": "Plains All American Pipeline (10-Q)"
+   }
+  },
+  {
+   "gap": "Energy Transfer reported that 4,167 thousand barrels a day of crude passed",
+   "date": "2026-11-05",
+   "what": "Energy Transfer reported that 4,167 thousand barrels a day of crude passed through its terminals in the third quarter of 2026, against 4,262 thousand a year before. The figure counts all crude the terminals handle, not what they load for export. Over the nine months it was 4,533 against 4,500, helped by oil from the strategic reserve and demand for crude exports.",
+   "kind": "record or published count",
+   "parties": "Energy Transfer",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000070/et-20260930.htm",
+   "title": "Energy Transfer 10-Q for the third quarter of 2026",
+   "said": "Crude oil terminal volumes (MBbls/d) 4,167 4,262 (95) 4,533 4,500 33 ... Crude terminal volumes were lower for the three-month period due to lower customer throughput at our Gulf Coast Terminals, but higher for the nine-month period due to higher customer throughput related to strategic petroleum reserve releases and crude export demand at our Gulf Coast terminals.",
+   "publisher": "Energy Transfer (10-Q)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-05",
+    "what": "Its crude business earned USD 871 million before interest, tax and depreciation in the quarter, against 746 million. Trading crude brought USD 193 million more than a year before, and the crude terminals USD 7 million more.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000070/et-20260930.htm",
+    "said": "Segment Adjusted EBITDA $ 871 $ 746 $ 125 ... a $193 million increase from crude marketing activities due to more favorable market conditions ... and a $7 million increase from crude terminal revenue",
+    "publisher": "Energy Transfer (10-Q)"
+   }
+  },
+  {
+   "gap": "The Environmental Protection Agency proposed air permits for the Blue Marlin",
+   "date": "2026-10-01",
+   "what": "The Environmental Protection Agency proposed air permits for the Blue Marlin crude export port off Cameron Parish, Louisiana, which could load about 80,000 barrels an hour, about 605 million barrels a year. The agency called its own review one part of the port's permitting.",
+   "kind": "licence or permit",
+   "parties": "US Environmental Protection Agency; Blue Marlin Offshore Port LLC (a subsidiary of Energy Transfer)",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.epa.gov/newsreleases/epa-proposes-action-unleash-american-energy-gulf-america",
+   "title": "EPA Proposes Action to Unleash American Energy in Gulf of America",
+   "said": "proposed air permits to allow for construction on the Blue Marlin Offshore Port in the Gulf of America off the coast of Cameron Parish, Louisiana. If finalized as proposed, EPA’s actions will enable Blue Marlin to export around 80,000 barrels of crude oil per hour resulting in around 605 million barrels per year. ... EPA’s review and issuance of air permits is just one part of the overall permitting process for the Blue Marlin Deepwater Port.",
+   "publisher": "US Environmental Protection Agency",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-29",
+    "what": "Public comment on the two draft air permits closed on 29 October 2026.",
+    "url": "https://www.epa.gov/publicnotices/blue-marlin-offshore-port-llc-clean-air-act-permits-public-hearing",
+    "said": "EPA's Clean Air Act Draft PSD Preconstruction Permit and Draft Title V Federal Operating Permit for the Blue Marlin Offshore Port LLC Deepwater Port. ... The public comment period is open through October 29, 2026.",
+    "publisher": "US Environmental Protection Agency"
+   }
+  },
+  {
+   "gap": "The Maritime Administration published a further draft environmental statement for the Bluewater",
+   "date": "2026-01-23",
+   "what": "The Maritime Administration published a further draft environmental statement for the Bluewater Texas crude export port off Corpus Christi and opened it to comment for 45 days.",
+   "kind": "licence or permit",
+   "parties": "Maritime Administration, US Coast Guard, Bluewater Texas Terminal LLC",
+   "law": true,
+   "rank": 2,
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-23/html/2026-01255.htm",
+   "title": "Deepwater Port License Application: Bluewater Texas Terminal LLC, Supplemental Draft Environmental Impact Statement",
+   "said": "announces the availability of the Supplemental Draft Environmental Impact Statement (SDEIS) for the Bluewater Texas Terminal Single Point Mooring (Bluewater or Applicant) Deepwater Port License Application for the export of crude oil from the United States to nations abroad. ... initiates a 45-day comment period ... off the coast of Corpus Christi, Texas",
+   "publisher": "Maritime Administration (Federal Register)",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-07",
+    "what": "The Environmental Protection Agency still listed the port's air permit as proposed, with its public notice given on 25 June 2025.",
+    "url": "https://www.epa.gov/caa-permitting/air-permitting-deepwater-port-act-projects-south-central-region",
+    "said": "EPA provided Public Notice on June 25, 2025, for the proposed CAA permit for this DWP facility.",
+    "publisher": "US Environmental Protection Agency"
+   }
+  },
+  {
+   "gap": "Enterprise Products reported crude volumes at its marine terminals of 926",
+   "date": "2026-10-29",
+   "what": "Enterprise Products reported crude volumes at its marine terminals of 926 thousand barrels a day in the third quarter, against 720 thousand a year before. Its whole crude business earned no more for it: a gross operating margin of USD 367 million, against 371 million.",
+   "kind": "record or published count",
+   "parties": "Enterprise Products Partners",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000031/epd-20260930.htm",
+   "title": "Enterprise Products Partners 10-Q for the third quarter of 2026",
+   "said": "Segment gross operating margin $ 367 $ 371 $ 1,181 $ 1,148 ... Crude oil marine terminal volumes (MBPD) 926 720 974 757 ... Gross operating margin from our Crude Oil Pipelines & Services segment for the third quarter of 2026 decreased $4 million when compared to the third quarter of 2025.",
+   "publisher": "Enterprise Products Partners (10-Q)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-04",
+    "what": "Most of the rise in volume, 163 thousand barrels a day, came at its terminal on the Houston Ship Channel, whose crude business earned USD 6 million more, mainly from loading fees and other revenue.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000031/epd-20260930.htm",
+    "said": "Gross operating margin from crude oil activities at EHT increased $6 million quarter-to-quarter primarily due to higher loading and other revenues. Crude oil marine terminal volumes at EHT increased 163 MBPD quarter-to-quarter.",
+    "publisher": "Enterprise Products Partners (10-Q)"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.transportation.gov/briefing-room/trumps-transportation-secretary-sean-p-duffy-approves-1-billion-blue-marlin-offshore",
+   "why": "the robots file answers HTTP 403. The page that would carry the approval of the Blue Marlin port license on 5 November 2026; no other primary page found says it"
+  },
+  {
+   "url": "https://www.maritime.dot.gov/",
+   "why": "the robots file answers HTTP 403. The agency's list of deepwater port applications and decisions"
+  },
+  {
+   "url": "https://www.regulations.gov/",
+   "why": "the robots file answers HTTP 403. The dockets of the deepwater ports"
+  },
+  {
+   "url": "https://www.commerce.gov/",
+   "why": "the robots file answers HTTP 403. The cost and yearly exports of Texas GulfLink under the investment deal with Japan"
+  },
+  {
+   "url": "https://www.energytransfer.com/",
+   "why": "the robots file answers HTTP 403. Energy Transfer on Blue Marlin"
+  },
+  {
+   "url": "https://sentinelmidstream.com/",
+   "why": "the robots file shuts this reader out by name. The owner of Texas GulfLink"
+  },
+  {
+   "url": "https://www.meti.go.jp/",
+   "why": "HTTP 403. Japan's ministry on the investment projects"
+  }
+ ]
+}
