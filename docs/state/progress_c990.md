@@ -36,7 +36,7 @@ Do not edit the audit itself. Push with `bash docs/state/c990/tools/push.sh`, wh
 - 13:25 main unmoved at `a8fe77a3a0`. Read the other windows' branches: chain 995's four agent-written reports (question 4
   now names them), chain 985's design directions (question 7, new), chain 970's landing 18 (an empty queue's words on a grid
   page; no verdict moves). None of rows C990-1 to 48 is taken yet.
-- 13:35 chain 995's three strangers (their page is on its branch) checked item by item on the running pages: rows C990-49 to
+- 13:28 chain 995's three strangers (their page is on its branch) checked item by item on the running pages: rows C990-49 to
   52 and questions 8 and 9 are new; two items refuted.
 
 ## Settled, so that nobody looks again

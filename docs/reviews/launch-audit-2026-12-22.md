@@ -77,8 +77,8 @@ Each was looked for in your decided rulings and is not answered there.
 8. **Your own paragraph on About.** It names you, Ben Domingue and Khalid Osman, with no role beside a name, no word on who pays,
    no address to write to, and nothing on how much of the site AI agents build. A reporter would ask all four. Nobody else
    can write it. Recommended: About waits for it.
-9. **May the menu leave out what is shut?** Ten of the pages that should wait are in the menu, and a visitor sees each greyed with
-   "in review". Recommended: leave them out on the day, and out of Home's text; they return as each opens.
+9. **May the menu leave out what is shut?** Seven of the pages that should wait are in the menu (Thesis Builder, the datacenter
+   tracker, Deals, Capital flows, Equities, Contracts, the shoulder hours), and a visitor sees each greyed with "in review". Recommended: leave them out on the day, and out of Home's text; they return as each opens.
 
 ## What is wrong across the whole site
 
