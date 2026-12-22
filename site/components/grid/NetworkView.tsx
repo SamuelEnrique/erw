@@ -5,7 +5,7 @@ import { SourceLine, Tip } from "@/components/tool/ToolPage";
 import snapJson from "@/data/grid_network.json";
 import indexJson from "@/public/network/daily_index.json";
 import { TABLE as SUPPLY_TABLE, supplyOf, type Supply } from "@/lib/basupply";
-import { fetchHourly, pickSnapshot } from "@/lib/network";
+import { fetchHourly, pickSnapshot, tiesAt } from "@/lib/network";
 import { completeHour, type DailyIndex } from "@/lib/networkV3";
 import type { Shape } from "@/lib/networkMap";
 import { HOURLY, attempt } from "@/lib/supabase";
@@ -83,12 +83,23 @@ export async function NetworkView({ keep, node, shape, grid }: { /** the page's 
   const newest = snap.hours[snap.hours.length - 1];
   const demandTs = snap.nodes.filter((n) => n.iso && n.demand_ts).map((n) => n.demand_ts as string).reduce((a, b) => (b > a ? b : a), "");
   const hourName = (t: string) => `${t.slice(0, 13).replace("T", " ")}:00 UTC`;
+  // session 30060 (the launch audit: the exchange view's answer stood under its controls and caveats): the grid's own figure
+  // first, the sum the section under the picture draws, in the same hour and with the same key
+  const at = shownHour(snap, complete);
+  const ties = grid && grid.slug !== "us48" ? tiesAt(snap, grid.ba, at) : [];
+  const net = ties.reduce((a, t) => a + (t.mw || 0), 0) || 0;
+  const lead = grid && ties.length ? (
+    <p className="mb-2 max-w-3xl text-base leading-relaxed" data-network-lead={grid.ba}>
+      {net === 0 ? <>{grid.label} sent out as much power as it took in in the hour starting {hourName(at)}.</>
+        : <><strong>{grid.label} {net > 0 ? "sent out" : "took in"} <Num check={`net|${net > 0 ? "export" : "import"}|${grid.ba}|${at}`} raw={Math.abs(net)}>{shown(Math.abs(net))}</Num> MW more than it {net > 0 ? "took in" : "sent out"}</strong> in the hour starting {hourName(at)}, the newest that every reporting pair holds.</>}
+    </p>) : null;
   return (
     <div data-grid-network="1">
       {/* session 12205 (chain 800, part C 4): what the view does is a hover tip; the one line names what is drawn */}
       {/* chain 800, hostile read G10, Samuel's word of 4 December 2026: not every node files EIA-930 (the operators in
           Canada and Mexico appear only as the other side of a US authority's ties), and the snapshot does not mark which,
           so the count is of the network's nodes and the words say both kinds are in it */}
+      {lead}
       <p className="mb-4 max-w-3xl text-base leading-relaxed">The {snap.nodes.length} balancing authorities of EIA-930&apos;s network, the US ones that file the form and the operators in Canada and Mexico they trade with, and the power they exchange.<Tip label="this view" id="net-intro">Watch a story, replay any day since {index.first.slice(0, 4)}, or
           click a grid to see who supplies it and trace the power two steps back. The address holds what you are looking at: copy it to share the view.</Tip></p>
       <BaRegions value={regions}>
