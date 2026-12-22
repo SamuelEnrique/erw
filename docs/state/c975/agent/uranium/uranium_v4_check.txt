@@ -1,0 +1,7 @@
+FAULTS
+- 7918 words before the references: 5,000 to 7,500 are wanted
+- untested: a sentence says a thing is not given, none, or the only one, and no entry of "answers" says how that was tested: '**Between the mine and the enrichment plant stands a single US factory.** Metropolis, Illinois, is the only one that turns uranium into the gas that enrichment '
+LOOK AT
+- a constant: sum 'feedt': 0.453592, kilograms in a pound
+- a constant: sum 'feedt': 0.848, part of U3O8's weight that is uranium
+- a constant: sum 'mtw': 0.676, part of UF6's weight that is uranium
