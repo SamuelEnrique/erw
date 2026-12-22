@@ -12,6 +12,10 @@ U.S. Energy Information Administration (EIA), Electric Power Annual (`https://ww
 
 The workbooks last modified 19 October 2026: years 2015 to 2025, months January 2023 to December 2025 ("Values are final", EIA's note). Snapshots (ceiling three requests).
 
+## The months after the annual (session 31009)
+
+The Electric Power Annual's months stop at the last December. EIA's Electric Power Monthly (`https://www.eia.gov/electricity/monthly/`) gives the same tables under other numbers, 6.07.A for fossil fuels and 6.07.B for the others, to about three months ago. With `--extend-monthly` the connector keeps every held row as it is and appends the months after its last one, with source `eia:electric_power_monthly`; EIA's note calls the values for 2026 preliminary, so they may be revised, and the table's header names those months. Before anything is appended, every value both publications hold is compared, and one difference stops the run: for Table 6.07.B, 432 values from January 2024 to December 2025 are equal. The first extension read Table 6.07.B only (retrieved 10 December 2026): its nine series (geothermal, hydroelectric, nuclear, solar photovoltaic, solar thermal, wind, wood, other biomass and other fossil gas) run to September 2026, and the eight coal, natural gas and petroleum series still end in December 2025. Do not compare the two groups past that month.
+
 ## Shape and variables
 
 Series. `eia_capacity_factors_annual` (374 rows) and `eia_capacity_factors_monthly` (1,224 rows): `entity` `eia_epa_cf:<energy source>:<technology>`, 17 series (coal; natural gas combined cycle, gas turbine, steam turbine, internal combustion; petroleum steam turbine, gas turbine, internal combustion; geothermal; hydroelectric; nuclear; other biomass; other fossil gas; solar photovoltaic and thermal; wind; wood), technology `all` where EIA gives none; variables `capacity_factor` (ratio) and `time_adjusted_capacity` (MW: the summer capacity of generators in operation for the whole month; a year's, the months' time weighted average, as EIA notes); `freq` P1Y or P1M; `geo` US. A year's row and its January share `ts_utc`, hence two tables.

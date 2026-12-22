@@ -20,6 +20,7 @@ openpyxl>=3.1      # PJM capacity workbook (session 7)
 lxml>=5.3          # RGGI HTML table via pandas.read_html (session 7)
 redivis>=0.20
 supabase>=2.31
+websockets>=13         # warehouse/connectors/epa_rin_prices_weekly.py reads EPA's dashboard over its own connection (session 31019)
 psycopg[binary]>=3.3   # warehouse/supabase/apply.py with SUPABASE_DB_URL
 matplotlib>=3.9      # Automated Analysis charts, email and social PNGs (session 23)
 pytest>=8.0          # the erw package tests, a required step of the daily workflow (session 29)
