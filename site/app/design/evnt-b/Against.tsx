@@ -13,7 +13,7 @@ export function Against({ storms }: { storms: Storms }) {
   const best = idx.reduce((p, q) => (a[q]! > a[p]! ? q : p)), bt = hourOf(u.t0, best, off), ds = Array.from({ length: n }, (_, j) => ({ j, d: hourOf(u.t0, A + j, off) })).filter((q) => q.d.h === 0), area = upto.length > 1 ? `${line(a, upto)}${[...upto].reverse().map((j) => `L${x(j).toFixed(1)},${y(b[j]!).toFixed(1)}`).join("")}Z` : "", nm = storms.names[r], cap = nm[0].toUpperCase() + nm.slice(1);
   return (
     <div ref={box}>
-      <div className="min-h-[126px] sm:min-h-[90px]"><Say wide={62}>{end ? <>{cap} peaked at <span className="text-accent">{nf(a[best]!)} MW</span>, {bt.week} at {clock(bt.h)}. Usual for that hour: {nf(b[best]!)}.</> : a[i] === null || b[i] === null ? <>{t.week}, {clock(t.h)}: not reported.</> : <>{t.week}, {clock(t.h)}: {nm} uses <span className="text-accent">{nf(a[i]!)} MW</span>. Usual: {nf(b[i]!)}.</>}</Say></div>
+      <div className="min-h-[126px] sm:min-h-[90px]"><Say wide={62}>{end ? <>{cap} peaked at <span className="text-accent">{nf(a[best]!)} MW</span> on {bt.week} at {clock(bt.h)}, against a usual {nf(b[best]!)}.</> : a[i] === null || b[i] === null ? <>{t.week}, {clock(t.h)}: not reported.</> : <>{t.week}, {clock(t.h)}: {nm} uses <span className="text-accent">{nf(a[i]!)} MW</span>. Usual: {nf(b[i]!)}.</>}</Say></div>
       <div className="mt-3 border-t border-ink pt-4">
         <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" className="block h-[260px] w-full sm:h-[320px]" role="img" aria-label={`Hourly demand of ${nm}, December 2022, against usual`}>
           {ds.map((q) => <line key={q.j} x1={x(A + q.j)} x2={x(A + q.j)} y1={0} y2={H} stroke="#E3DACA" strokeWidth={1} vectorEffect="non-scaling-stroke" />)}

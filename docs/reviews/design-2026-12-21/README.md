@@ -72,6 +72,15 @@ The subjects follow the order of the launch audit (chain 990).
 | Data | [tabl-a](tabl-a.mp4), [tabl-b](tabl-b.mp4) | A, with B's sentence on every table. |
 | Terms | [term-a](term-a.mp4), [term-b](term-b.mp4) | B on top, A in place of the table. |
 | Privacy | [priv-a](priv-a.mp4), [priv-b](priv-b.mp4) | A, with B as its picture for "Open a page". |
+| The Flex Alert scorecard | [alrt-a](alrt-a.mp4), [alrt-b](alrt-b.mp4) | A, with B as the picture under it. |
+| Grid conditions | [cond-a](cond-a.mp4), [cond-b](cond-b.mp4) | A for the page, B under it as the history. |
+| Batteries in every place | [plac-a](plac-a.mp4), [plac-b](plac-b.mp4) | B to open, A as the tool. |
+| Events | [evts-a](evts-a.mp4), [evts-b](evts-b.mp4) | B to open the page, A as the list. |
+| One event: Winter Storm Elliott | [evnt-a](evnt-a.mp4), [evnt-b](evnt-b.mp4) | A to open, B under it. |
+| One problem set | [pset-a](pset-a.mp4), [pset-b](pset-b.mp4) | B for the page of a set, A for the page that lists the sets. |
+| One stop of the tour | [stop-a](stop-a.mp4), [stop-b](stop-b.mp4) | A, one such picture a stop. |
+| Demos | [demo-a](demo-a.mp4), [demo-b](demo-b.mp4) | B. |
+| The in-review page | [shut-a](shut-a.mp4), [shut-b](shut-b.mp4) | B, with A's figure above it. |
 
 ## The home page
 
@@ -1027,11 +1036,155 @@ What the audit found on today's page: no short summary of what is kept, how long
 
 For Samuel: today's page gives no end date for questions asked, theses, analysis requests and game scores, so A prints "No end date is given today." for them. It also gives no address to write to about privacy; none was made up here. And its text on the reviewer's cookie names a last day, 17 December 2026, that has passed.
 
+## The Flex Alert scorecard, two directions (session 33056)
+
+What the audit found on today's page: the headline "a cut of -503.18 MW" would be quoted wrongly, and the finding stands four paragraphs down.
+
+| | A, "Did anyone turn it down?" | B, "Too small to see." |
+|---|---|---|
+| First screen | One alert evening: what California used, and what the weather predicted | Two heaps of dots on one scale: hot days without an alert, and with one |
+| The motion is | The 38 scored evenings, one after another, and a tally | The dots fall into their heaps, day by day |
+| Pictures | [1280](alrt-a_1280.png), [390](alrt-a_390.png), [film](alrt-a.mp4) | [1280](alrt-b_1280.png), [390](alrt-b_390.png), [film](alrt-b.mp4) |
+| Strong at | The question everybody asks, and an honest count: 31 of 38 cannot be told either way | Shows why: the guess is wrong by more than any cut anyone expects |
+| Weak at | The tally's 6 that rose reads as failure until the note is read | Asks the reader to understand a spread |
+
+**Recommendation: A, with B as the picture under it.**
+
+Figures: `site/data/design985/flex.json`, from the live tables `flex_alert_effects` and `flex_alert_model`. 38 alert days from 24 July 2018 to 24 July 2024: 31 cannot be told, 1 used less for certain, 6 used more. The average is 503 MW less than predicted with a 90 percent range from 1,275 less to 247 more, on a prediction that misses by 1,599 MW on a hot day without an alert. No page says that alerts work, or that they do not.
+
+## Grid conditions, two directions (session 33057)
+
+What the audit found on today's page: it opens on Texas, where most of its measures are not held. Both directions show California, the one grid with all three.
+
+| | A, "How hard is the grid working?" | B, "Every week since 2018." |
+|---|---|---|
+| First screen | Three measures of one day, each ranked against the same month of other years | A calendar of weeks, darker the higher the peak |
+| The motion is | The last five weeks, a day at a time | The weeks fill in, and the operator's notices are marked |
+| Pictures | [1280](cond-a_1280.png), [390](cond-a_390.png), [film](cond-a.mp4) | [1280](cond-b_1280.png), [390](cond-b_390.png), [film](cond-b.mp4) |
+| Strong at | Answers today's question in one line, with a rank and no jargon | Shows that trouble has a season: 41 of the 56 weeks with a notice fall between June and October |
+| Weak at | High is not the same as short, and the page has to say so | Says nothing about today |
+
+**Recommendation: A for the page, B under it as the history.**
+
+Figures: `site/data/design985/cond.json`, from the site's own page files. The highest hour held is 51.1 GW, on 6 September 2022; notices stand on 135 days.
+
+## Batteries in every place, two directions (session 33058)
+
+What the audit found on today's page: on a phone, place B is off the screen.
+
+| | A, "Yours against theirs." | B, "Who is next?" |
+|---|---|---|
+| First screen | Two states back to back, a bar a year | The ten leading states as bars |
+| The motion is | A year at a time, what runs and then what is planned | The bars grow and change places, year by year, and then the plans are added |
+| Pictures | [1280](plac-a_1280.png), [390](plac-a_390.png), [film](plac-a.mp4) | [1280](plac-b_1280.png), [390](plac-b_390.png), [film](plac-b.mp4) |
+| Strong at | Fits a phone, and any two states can be chosen | The one with a story: Texas passed California in 2026, and with every plan Oregon goes from 13th to 5th |
+| Weak at | Two states only | A race hides whoever is not in the first ten |
+
+**Recommendation: B to open, A as the tool.**
+
+Figures: `site/data/design985/places.json`, from the site's own page files (EIA, Form 860M, October 2026): 56,772 MW in all, 19,805 in Texas and 16,508 in California; Texas reaches 42,662 by the end of 2029 if every plan is built. Between two years the bars slide, and only the year's end is a figure; the page says so.
+
+## Events, two directions (session 33059)
+
+What the audit found on today's page: the cards hide public figures behind "license needed". Both directions use public figures only.
+
+| | A, "Nine times the grid was tested." | B, "Heat or cold?" |
+|---|---|---|
+| First screen | One event, and thirteen regions by how far above usual they went | Eight weather events on one scale, heat above cold |
+| The motion is | Through the nine events | Each event's regions land as marks |
+| Pictures | [1280](evts-a_1280.png), [390](evts-a_390.png), [film](evts-a.mp4) | [1280](evts-b_1280.png), [390](evts-b_390.png), [film](evts-b.mp4) |
+| Strong at | Works as the list of events, each with a picture and a link | One finding no other page has: cold asks more of the grid than heat |
+| Weak at | Nine pictures of the same kind | It is not the list, so a list must follow |
+
+**Recommendation: B to open the page, A as the list.**
+
+Figures: `site/data/design985/storms.json`, from the site's regional demand files (EIA, Form EIA-930). An event's measure is its hardest 24 hours in a region against the mean of the same weekdays one and two years earlier. In the region each event is about, heat brought 24 to 40 percent more, cold 61 to 86; no region stood more than 45 percent above usual in the heat. The pandemic spring took 11 percent off the Carolinas. Hours of zero and lone one-hour spikes over 30 percent are reporting faults (one shows 216 GW in the Mid-Atlantic in April 2020): they are left out, and counted in the file.
+
+## One event: Winter Storm Elliott, two directions (session 33060)
+
+What the audit found on today's page: 80 public figures read "license needed".
+
+| | A, "The cold went east." | B, "An ordinary December, and this one." |
+|---|---|---|
+| First screen | Eight regions in the order the cold reached them | One region's demand over its usual, the gap filled in |
+| The motion is | Hour by hour, the dark cells move down and to the right | The two lines are drawn, and the reader picks the region |
+| Pictures | [1280](evnt-a_1280.png), [390](evnt-a_390.png), [film](evnt-a.mp4) | [1280](evnt-b_1280.png), [390](evnt-b_390.png), [film](evnt-b.mp4) |
+| Strong at | Shows a storm crossing a country in 60 hours, from the Central Plains to Florida, without a map | The simplest picture of what a storm costs a grid, for any region |
+| Weak at | It is demand and not the thermometer, and says so | One region at a time |
+
+**Recommendation: A to open, B under it.**
+
+Figures: `storms.json`, as above. Texas peaked at 73,976 MW on Friday 23 December 2022 at 7 a.m., where 40,557 is usual. This is power delivered: where homes were cut off, the need was higher, and both notes say so.
+
+## One problem set, two directions (session 33061)
+
+What the audit found on today's page: table codes and page paths where a student needs plain, linked names.
+
+| | A, "Texas against California." | B, "The sheet, and its key." |
+|---|---|---|
+| First screen | A question and two bars | The five questions, and lines for the answers |
+| The motion is | Five short contests, each with its answer | A class of 45 minutes goes by, and each answer appears when its time is up |
+| Pictures | [1280](pset-a_1280.png), [390](pset-a_390.png), [film](pset-a.mp4) | [1280](pset-b_1280.png), [390](pset-b_390.png), [film](pset-b.mp4) |
+| Strong at | Makes a stranger want to know the answer | It is the sheet itself, the thing a teacher prints |
+| Weak at | Gives the answers away, so it belongs to the public page and not to the sheet a class gets | Plain, and the times per question are an even share of the 45 minutes, not the teacher's |
+
+**Recommendation: B for the page of a set, A for the page that lists the sets.**
+
+Figures: `site/data/design985/last.json`, from the edition of 21 November 2026 of the set "Know your grid" (`docs/state/c985/tools/design_last_data.py`). The sheet's dates are written out in words; its other words and all its figures are its own.
+
+## One stop of the tour, two directions (session 33062)
+
+What the audit found on today's page: the stop tells a visitor where to click and shows nothing itself. Drawn for stop 8, "Every region of the grid".
+
+| | A, "Every region of the grid." | B, "Three things to do here." |
+|---|---|---|
+| First screen | Thirteen regions and what makes their power | Three steps, and what the first one gives |
+| The motion is | One region after another, named in the line above | The three steps, each with its result: Tennessee's power, its trade, a question |
+| Pictures | [1280](stop-a_1280.png), [390](stop-a_390.png), [film](stop-a.mp4) | [1280](stop-b_1280.png), [390](stop-b_390.png), [film](stop-b.mp4) |
+| Strong at | Worth the stop even for someone who never clicks | Keeps the tour's own instructions and shows why to follow them |
+| Weak at | One picture made for one stop: the other stops need theirs | Longer to read than 40 seconds allow |
+
+**Recommendation: A, one such picture a stop.**
+
+Figures: `last.json`, from the site's regional files (EIA, Form EIA-930). Gas leads in 9 of 13 regions. Each region's year is made of the newest month held of each calendar month, because some regions miss months; a few of those months are of 2024 or 2025, and the note says so. Tennessee's trade is 2025, the mean of what both sides report.
+
+## Demos, two directions (session 33063)
+
+What the audit found on today's page: words too small on a phone, a film cut at both sides, no answer outside the films, and no price in the datacenter film. Both directions draw the three demos on the page instead of playing a film, so the words keep their size.
+
+| | A, "Three tools, ten seconds." | B, "Three questions." |
+|---|---|---|
+| First screen | Three drawings side by side, a question over each | One question, large |
+| The motion is | The three are drawn in turn, and each gets its answer in words | One question, its drawing, its answer; then the next |
+| Pictures | [1280](demo-a_1280.png), [390](demo-a_390.png), [film](demo-a.mp4) | [1280](demo-b_1280.png), [390](demo-b_390.png), [film](demo-b.mp4) |
+| Strong at | Everything at a glance on a computer | The best on a phone, and each demo has its own button to the tool |
+| Weak at | On a phone the second and third are below the fold | Two of the three are out of sight at any moment |
+
+**Recommendation: B.**
+
+Figures: `last.json`, from figures other directions already use. A battery in Texas, twelve months to October 2026: USD 57.90, 80.40 and 97.80 a kW for 2, 4 and 8 hours, by a model that knew every price in advance. California's trade over all its borders: the mean of each hour from 12 to 19 December 2026; part of what it takes in is from plants outside the state that its own utilities own. North Texas: USD 33.93 a MWh over every hour, 26.15 with the 500 dearest left out. The films in the repository are not touched.
+
+## The in-review page, two directions (session 33064)
+
+What the audit found: it will list about 35 open tools in one grey column. The heading stays the same at every closed address, by Samuel's word of 4 December 2026; its words here are new (today it reads "In review").
+
+| | A, "This page is not open yet." | B, "This page is not open yet." |
+|---|---|---|
+| First screen | One figure from a tool that is open, and a button to it | A box that asks "What did you come for?" |
+| The motion is | A figure a second, or nearly, from the open stops of the tour | Four words are typed, and the pages that match come up |
+| Pictures | [1280](shut-a_1280.png), [390](shut-a_390.png), [film](shut-a.mp4) | [1280](shut-b_1280.png), [390](shut-b_390.png), [film](shut-b.mp4) |
+| Strong at | Turns a closed door into a reason to stay | Gets a visitor to what they wanted, and lists everything by kind when the box is empty |
+| Weak at | Does not help whoever came for one thing | A box invites questions it cannot answer: it only looks for the word |
+
+**Recommendation: B, with A's figure above it.**
+
+Figures: The open pages are those of the menu less those the launch audit of 22 December 2026 marks "Not for 4 January": 36. That list is typed in `site/app/design/_lib/open.ts`; the real page would read the release list, as today's does.
+
 ## What was checked on every page
 
 - Stillness with "reduce motion" asked for, a name and a size for every control, one h1, no text under 12 px, no sideways scroll, at 1280 and 390 px:
   `docs/state/c985/tools/still.mjs`, all pass.
-- AccessLint on each page: the faults it found (two button names, one link known only by its color, one name used twice) are mended. The pages of sessions 33025 to 33055 were each audited with no fault found, except that one (gen-a) was not audited again after its height was changed.
+- AccessLint on each page: the faults it found (two button names, one link known only by its color, one name used twice) are mended. The pages of sessions 33025 to 33064 were each audited, and none has a fault left.
 - Types and lint over every page of `site/app/design`: `tsc` and `eslint`, no error.
 - Hallmark's static lint, on the home and Thesis Builder pages only: its gate on focus rings is waived by the brand, which draws the ring for the whole site (`site/app/tokens.css`).
 - Each film's last frame against its page after the same ten seconds: `docs/state/c985/tools/last_frame.mjs`. It found nothing wrong but one film,
