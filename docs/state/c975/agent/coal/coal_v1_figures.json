@@ -1468,7 +1468,547 @@
    "times": 0.001
   },
   {
-   "name": "g_campbell7",
+   "name": "o25_campbell",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:1710:ST:BIT:",
+    "eia923m:1710:ST:SUB:",
+    "eia923m:1710:ST:LIG:",
+    "eia923m:1710:ST:RC:",
+    "eia923m:1710:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "o26_campbell",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:1710:ST:BIT:",
+    "eia923m:1710:ST:SUB:",
+    "eia923m:1710:ST:LIG:",
+    "eia923m:1710:ST:RC:",
+    "eia923m:1710:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "o25_craig",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:6021:ST:BIT:",
+    "eia923m:6021:ST:SUB:",
+    "eia923m:6021:ST:LIG:",
+    "eia923m:6021:ST:RC:",
+    "eia923m:6021:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "o26_craig",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:6021:ST:BIT:",
+    "eia923m:6021:ST:SUB:",
+    "eia923m:6021:ST:LIG:",
+    "eia923m:6021:ST:RC:",
+    "eia923m:6021:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "o25_schahfer",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:6085:ST:BIT:",
+    "eia923m:6085:ST:SUB:",
+    "eia923m:6085:ST:LIG:",
+    "eia923m:6085:ST:RC:",
+    "eia923m:6085:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "o26_schahfer",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:6085:ST:BIT:",
+    "eia923m:6085:ST:SUB:",
+    "eia923m:6085:ST:LIG:",
+    "eia923m:6085:ST:RC:",
+    "eia923m:6085:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "o25_culley",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:1012:ST:BIT:",
+    "eia923m:1012:ST:SUB:",
+    "eia923m:1012:ST:LIG:",
+    "eia923m:1012:ST:RC:",
+    "eia923m:1012:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "o26_culley",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:1012:ST:BIT:",
+    "eia923m:1012:ST:SUB:",
+    "eia923m:1012:ST:LIG:",
+    "eia923m:1012:ST:RC:",
+    "eia923m:1012:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "o25_stanton",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:564:ST:BIT:",
+    "eia923m:564:ST:SUB:",
+    "eia923m:564:ST:LIG:",
+    "eia923m:564:ST:RC:",
+    "eia923m:564:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "o26_stanton",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:564:ST:BIT:",
+    "eia923m:564:ST:SUB:",
+    "eia923m:564:ST:LIG:",
+    "eia923m:564:ST:RC:",
+    "eia923m:564:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "o25_centralia",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:3845:ST:BIT:",
+    "eia923m:3845:ST:SUB:",
+    "eia923m:3845:ST:LIG:",
+    "eia923m:3845:ST:RC:",
+    "eia923m:3845:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "o26_centralia",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:3845:ST:BIT:",
+    "eia923m:3845:ST:SUB:",
+    "eia923m:3845:ST:LIG:",
+    "eia923m:3845:ST:RC:",
+    "eia923m:3845:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "o25_longview",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:56671:ST:BIT:",
+    "eia923m:56671:ST:SUB:",
+    "eia923m:56671:ST:LIG:",
+    "eia923m:56671:ST:RC:",
+    "eia923m:56671:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "o26_longview",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:56671:ST:BIT:",
+    "eia923m:56671:ST:SUB:",
+    "eia923m:56671:ST:LIG:",
+    "eia923m:56671:ST:RC:",
+    "eia923m:56671:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "o25_keystone",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:3136:ST:BIT:",
+    "eia923m:3136:ST:SUB:",
+    "eia923m:3136:ST:LIG:",
+    "eia923m:3136:ST:RC:",
+    "eia923m:3136:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "o26_keystone",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:3136:ST:BIT:",
+    "eia923m:3136:ST:SUB:",
+    "eia923m:3136:ST:LIG:",
+    "eia923m:3136:ST:RC:",
+    "eia923m:3136:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "o25_pleasants",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:6004:ST:BIT:",
+    "eia923m:6004:ST:SUB:",
+    "eia923m:6004:ST:LIG:",
+    "eia923m:6004:ST:RC:",
+    "eia923m:6004:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "o26_pleasants",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:6004:ST:BIT:",
+    "eia923m:6004:ST:SUB:",
+    "eia923m:6004:ST:LIG:",
+    "eia923m:6004:ST:RC:",
+    "eia923m:6004:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "o25_colstrip",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:6076:ST:BIT:",
+    "eia923m:6076:ST:SUB:",
+    "eia923m:6076:ST:LIG:",
+    "eia923m:6076:ST:RC:",
+    "eia923m:6076:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "o26_colstrip",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:6076:ST:BIT:",
+    "eia923m:6076:ST:SUB:",
+    "eia923m:6076:ST:LIG:",
+    "eia923m:6076:ST:RC:",
+    "eia923m:6076:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "o25_brandon",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:602:ST:BIT:",
+    "eia923m:602:ST:SUB:",
+    "eia923m:602:ST:LIG:",
+    "eia923m:602:ST:RC:",
+    "eia923m:602:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "o26_brandon",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:602:ST:BIT:",
+    "eia923m:602:ST:SUB:",
+    "eia923m:602:ST:LIG:",
+    "eia923m:602:ST:RC:",
+    "eia923m:602:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "o25_miamifort",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:2832:ST:BIT:",
+    "eia923m:2832:ST:SUB:",
+    "eia923m:2832:ST:LIG:",
+    "eia923m:2832:ST:RC:",
+    "eia923m:2832:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "o26_miamifort",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:2832:ST:BIT:",
+    "eia923m:2832:ST:SUB:",
+    "eia923m:2832:ST:LIG:",
+    "eia923m:2832:ST:RC:",
+    "eia923m:2832:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "o25_baldwin",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:889:ST:BIT:",
+    "eia923m:889:ST:SUB:",
+    "eia923m:889:ST:LIG:",
+    "eia923m:889:ST:RC:",
+    "eia923m:889:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "o26_baldwin",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:889:ST:BIT:",
+    "eia923m:889:ST:SUB:",
+    "eia923m:889:ST:LIG:",
+    "eia923m:889:ST:RC:",
+    "eia923m:889:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "o25_kincaid",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:876:ST:BIT:",
+    "eia923m:876:ST:SUB:",
+    "eia923m:876:ST:LIG:",
+    "eia923m:876:ST:RC:",
+    "eia923m:876:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "o26_kincaid",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:876:ST:BIT:",
+    "eia923m:876:ST:SUB:",
+    "eia923m:876:ST:LIG:",
+    "eia923m:876:ST:RC:",
+    "eia923m:876:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "o25_merom",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:6213:ST:BIT:",
+    "eia923m:6213:ST:SUB:",
+    "eia923m:6213:ST:LIG:",
+    "eia923m:6213:ST:RC:",
+    "eia923m:6213:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-01-01",
+   "to": "2025-10-31"
+  },
+  {
+   "name": "o26_merom",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:6213:ST:BIT:",
+    "eia923m:6213:ST:SUB:",
+    "eia923m:6213:ST:LIG:",
+    "eia923m:6213:ST:RC:",
+    "eia923m:6213:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-10-31"
+  },
+  {
+   "name": "c25h1",
    "t": "T6",
    "table": "eia923_plant_fuel_monthly",
    "entity": "eia923m:1710:ST:SUB:",
@@ -1476,7 +2016,85 @@
    "by": "year",
    "how": "sum",
    "times": 0.001,
-   "to": "2025-07-31"
+   "from": "2025-01-01",
+   "to": "2025-06-30"
+  },
+  {
+   "name": "c25q3",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": "eia923m:1710:ST:SUB:",
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2025-07-01",
+   "to": "2025-09-30"
+  },
+  {
+   "name": "c26h1",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": "eia923m:1710:ST:SUB:",
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-06-30"
+  },
+  {
+   "name": "c26q3",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": "eia923m:1710:ST:SUB:",
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-07-01",
+   "to": "2026-09-30"
+  },
+  {
+   "name": "sch_jf",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": "eia923m:6085:ST:BIT:",
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-02-28"
+  },
+  {
+   "name": "sch_rest",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": "eia923m:6085:ST:BIT:",
+   "variable": "net_generation",
+   "by": "month",
+   "how": "value",
+   "times": 0.001,
+   "from": "2026-03-01"
+  },
+  {
+   "name": "craig9",
+   "t": "T6",
+   "table": "eia923_plant_fuel_monthly",
+   "entity": [
+    "eia923m:6021:ST:BIT:",
+    "eia923m:6021:ST:SUB:",
+    "eia923m:6021:ST:LIG:",
+    "eia923m:6021:ST:RC:",
+    "eia923m:6021:ST:WC:"
+   ],
+   "variable": "net_generation",
+   "by": "year",
+   "how": "sum",
+   "times": 0.001,
+   "from": "2026-01-01",
+   "to": "2026-09-30"
   },
   {
    "name": "pc",
@@ -1967,62 +2585,6 @@
    }
   },
   {
-   "name": "camp7_drop",
-   "figure": "53",
-   "what": "fall of Campbell's output, January to July 2026 against January to July 2025, percent",
-   "how": "100*(a-b/1000)/a",
-   "in": {
-    "a": [
-     "g_campbell7",
-     2025
-    ],
-    "b": [
-     2441255,
-     "S15"
-    ]
-   }
-  },
-  {
-   "name": "camp7_cf25",
-   "figure": "77",
-   "what": "Campbell's output of January to July 2025, percent of full summer output",
-   "how": "100*a*1000/(b*c)",
-   "in": {
-    "a": [
-     "g_campbell7",
-     2025
-    ],
-    "b": [
-     "mw_campbell",
-     "all"
-    ],
-    "c": [
-     5088,
-     "hours of January to July"
-    ]
-   }
-  },
-  {
-   "name": "camp7_cf26",
-   "figure": "36",
-   "what": "Campbell's output of January to July 2026, percent of full summer output",
-   "how": "100*a/(b*c)",
-   "in": {
-    "a": [
-     2441255,
-     "S15"
-    ],
-    "b": [
-     "mw_campbell",
-     "all"
-    ],
-    "c": [
-     5088,
-     "hours of January to July"
-    ]
-   }
-  },
-  {
    "name": "craig_cf",
    "figure": "2.8",
    "what": "Craig Unit 1's output of January to September 2026, percent of full summer output",
@@ -2290,6 +2852,189 @@
    }
   },
   {
+   "name": "d_campbell",
+   "figure": "37",
+   "what": "fall of Campbell's coal power, January to October 2026 against the same months of 2025, whole plant, percent",
+   "how": "100*(a-b)/a",
+   "in": {
+    "a": [
+     "o25_campbell",
+     2025
+    ],
+    "b": [
+     "o26_campbell",
+     2026
+    ]
+   }
+  },
+  {
+   "name": "d_craig",
+   "figure": "34",
+   "what": "fall of Craig's coal power, January to October 2026 against the same months of 2025, whole plant, percent",
+   "how": "100*(a-b)/a",
+   "in": {
+    "a": [
+     "o25_craig",
+     2025
+    ],
+    "b": [
+     "o26_craig",
+     2026
+    ]
+   }
+  },
+  {
+   "name": "d_schahfer",
+   "figure": "76",
+   "what": "fall of Schahfer's coal power, January to October 2026 against the same months of 2025, whole plant, percent",
+   "how": "100*(a-b)/a",
+   "in": {
+    "a": [
+     "o25_schahfer",
+     2025
+    ],
+    "b": [
+     "o26_schahfer",
+     2026
+    ]
+   }
+  },
+  {
+   "name": "d_culley",
+   "figure": "69",
+   "what": "rise of Culley's coal power, January to October 2026 against the same months of 2025, whole plant, percent",
+   "how": "100*(b-a)/a",
+   "in": {
+    "a": [
+     "o25_culley",
+     2025
+    ],
+    "b": [
+     "o26_culley",
+     2026
+    ]
+   }
+  },
+  {
+   "name": "d_stanton",
+   "figure": "14",
+   "what": "rise of Stanton's coal power, January to October 2026 against the same months of 2025, whole plant, percent",
+   "how": "100*(b-a)/a",
+   "in": {
+    "a": [
+     "o25_stanton",
+     2025
+    ],
+    "b": [
+     "o26_stanton",
+     2026
+    ]
+   }
+  },
+  {
+   "name": "camp_h1",
+   "figure": "62",
+   "what": "fall of Campbell's output, January to June 2026 against 2025, percent",
+   "how": "100*(a-b)/a",
+   "in": {
+    "a": [
+     "c25h1",
+     2025
+    ],
+    "b": [
+     "c26h1",
+     2026
+    ]
+   }
+  },
+  {
+   "name": "camp_q3",
+   "figure": "55",
+   "what": "rise of Campbell's output, July to September 2026 against 2025, percent",
+   "how": "100*(b-a)/a",
+   "in": {
+    "a": [
+     "c25q3",
+     2025
+    ],
+    "b": [
+     "c26q3",
+     2026
+    ]
+   }
+  },
+  {
+   "name": "camp_cf26",
+   "figure": "42",
+   "what": "Campbell's output of January to October 2026, percent of full summer output",
+   "how": "100*a*1000/(b*c)",
+   "in": {
+    "a": [
+     "o26_campbell",
+     2026
+    ],
+    "b": [
+     "mw_campbell",
+     "all"
+    ],
+    "c": [
+     7296,
+     "hours of January to October"
+    ]
+   }
+  },
+  {
+   "name": "camp_cf25",
+   "figure": "67",
+   "what": "Campbell's output of January to October 2025, percent of full summer output",
+   "how": "100*a*1000/(b*c)",
+   "in": {
+    "a": [
+     "o25_campbell",
+     2025
+    ],
+    "b": [
+     "mw_campbell",
+     "all"
+    ],
+    "c": [
+     7296,
+     "hours of January to October"
+    ]
+   }
+  },
+  {
+   "name": "cul_max",
+   "figure": "657",
+   "what": "the most that Culley Unit 2 could make in January to October at its summer capacity, GWh",
+   "how": "a*b/1000",
+   "in": {
+    "a": [
+     "mw_culley",
+     "all"
+    ],
+    "b": [
+     7296,
+     "hours of January to October"
+    ]
+   }
+  },
+  {
+   "name": "left26_pc",
+   "figure": "91",
+   "what": "units listed to retire in 2026 that are under an order, percent of all listed for 2026",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "left26"
+    ],
+    "b": [
+     "due2026",
+     "all"
+    ]
+   }
+  },
+  {
    "name": "camp_cost",
    "figure": "647",
    "what": "Campbell's cost under the orders before market revenue, USD million",
@@ -2445,6 +3190,44 @@
     "c": [
      91,
      "days of the second quarter"
+    ]
+   }
+  },
+  {
+   "name": "sch_q3m",
+   "figure": "7.3",
+   "what": "Schahfer's net cost of the third quarter of 2026, by difference, USD million",
+   "how": "a-b-c",
+   "in": {
+    "a": [
+     "nip_net"
+    ],
+    "b": [
+     38.0,
+     "S23"
+    ],
+    "c": [
+     62.6,
+     "S23"
+    ]
+   }
+  },
+  {
+   "name": "sch_q3",
+   "figure": "110",
+   "what": "the same, USD a MW-day",
+   "how": "a*1000000/(b*c)",
+   "in": {
+    "a": [
+     "sch_q3m"
+    ],
+    "b": [
+     "mw_schahfer",
+     "all"
+    ],
+    "c": [
+     92,
+     "days of the third quarter"
     ]
    }
   },
@@ -2852,6 +3635,22 @@
     "b": [
      "xgtotal",
      2022
+    ]
+   }
+  },
+  {
+   "name": "gap24",
+   "figure": "18.38",
+   "what": "the same, 2024",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "xstotal",
+     2024
+    ],
+    "b": [
+     "xgtotal",
+     2024
     ]
    }
   },
@@ -3669,12 +4468,32 @@
  "counts": [],
  "answers": [
   {
-   "said": "The cited pages do not say how much of the fall is repairs",
-   "why": "Searched the words of S15 and S22, the only cited pages on Campbell's running, for outage, repair, maintenance and dispatch: S15 gives the total for January to July 2026 and no cause; S22 gives money and no output."
+   "said": "From December 2025 to October 2026, ten months, it fell by 808.0 MW",
+   "why": "T2 and S1 give capacity for the whole country and no unit; S48 names no coal unit retired in 2026; T4 still lists Coleto Creek as an operating coal unit. No cited passage explains the 808.0 MW."
   },
   {
-   "said": "The output of Schahfer, Culley 2 and Stanton 1 in 2026",
-   "why": "Searched every cited passage that names Schahfer (S6, S7, S23, S45, S55, S59), Culley (S7, S33, S55, S59) and Stanton (S34, S35, S101) for MWh: none holds an output for 2026. For cost, searched the passages on Craig (S4, S54, S55, S60), Culley and Stanton for USD: none gives the cost of an order. T6 ends in December 2025."
+   "said": "The pages do not say which units that is; Coleto Creek",
+   "why": "The same search: T2, S1, S48 and T4."
+  },
+  {
+   "said": "The contract's fuel and projects are paid on top, so the pages",
+   "why": "S30 and S68 give the fixed payment and say that variable cost and projects are paid apart, without a sum; S22 and S23 give net cost of the orders without parts. No cited passage compares the two."
+  },
+  {
+   "said": "The pages do not say how much of this is repairs",
+   "why": "Searched the passages on Campbell (S15, S22), Schahfer (S6, S7, S23, S45, S55, S59) and Centralia (S9, S19, S41, S46) for outage, repair, maintenance and dispatch: S6 gives the two outages of Schahfer on 18 December 2026 and no length or share; the others give none."
+  },
+  {
+   "said": "Under the first order alone the part met was 65 percent",
+   "why": "S22 gives the sums, USD 42 million net and USD 78 million of revenue for the first order, and no reason for the change."
+  },
+  {
+   "said": "Miami Fort, 1,020 MW, also in Ohio, is to stop",
+   "why": "Searched S12, S13, S29 and T11, and the store's passages for settlement: the word stands in S12 alone, which names no plant."
+  },
+  {
+   "said": "What Culley 2 and Stanton 1 made in 2026",
+   "why": "T6 gives a plant's output by fuel and prime mover and no unit; the passages on Culley (S7, S33, S55, S59) and Stanton (S34, S35, S101) hold no output. For cost, the passages on Craig (S4, S54, S55, S60), Culley and Stanton hold no sum for an order."
   }
  ]
 }

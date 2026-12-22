@@ -1,0 +1,43 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-06-17: Invenergy agreed with the Interior Department to end four offshore wind leases, in the New York Bight, off central California and in the Gulf of Maine, totaling USD 765 million. It is to redirect that amount towards other domestic energy sources, among them gas-fired power plants in five Midwestern states and geothermal projects in the West.",
+   "url": "https://www.doi.gov/node/67131",
+   "said": "06/17/2026 ... Invenergy will voluntarily terminate its affiliates' four offshore wind leases located in the New York Bight, Central Coast of California and the Gulf of Maine totaling $765 million, and redirect that amount towards other domestic energy sources with the demonstrated capability to deliver reliable, affordable power, including the development of natural gas-fired power plants in Indiana, Wisconsin, Iowa, Kansas, and Missouri and geothermal power generation projects in the Western U.S."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Invenergy agreed with the Interior Department to end four offshore wind leases, in the New York Bight, off central California and in the Gulf of Maine, totaling USD 765 million. It is to redirect that amount towards other domestic energy sources, among them gas-fired power plants in five Midwestern states and geothermal projects in the West.\" was followed on 2026-09-22: Eight states, New York first among them, sued on 22 September 2026 in the federal court in Maine to undo the cancellation of three of the leases: one in the New York Bight and two in the Gulf of Maine.",
+   "url": "https://ag.ny.gov/sites/default/files/court-filings/new-york-et-al-v-u.s-department-of-the-interior-et-al-complaint-2026.pdf",
+   "said": "Filed 09/22/26 ... UNITED STATES DISTRICT COURT FOR THE DISTRICT OF MAINE STATE OF NEW YORK ... STATE OF NEW JERSEY ... STATE OF CONNECTICUT ... STATE OF DELAWARE ... STATE OF MAINE ... COMMONWEALTH OF MASSACHUSETTS ... STATE OF RHODE ISLAND ... STATE OF VERMONT ... OCS-A 0542, OCS-A 0562, and OCS-A 0567 (the Leases) ... one lease comprising approximately 84,000 acres in the New York Bight ... two leases comprising approximately 216,000 acres in the Gulf of Maine ... Vacating the Lease cancellations and Settlement Agreements"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-08-04: RWE gave up three US offshore wind leases under settlements of 4 August 2026 with the Interior Department. The government was asked to pay USD 1,100,000,000, USD 121,307,692 and USD 4,307,692 for them.",
+   "url": "https://www.data.boem.gov/PDFDocs/Scan/RENLEASES/2/2161.pdf",
+   "said": "After lease issuance and negotiations with RWE for each of the three lessees, three settlement agreements were executed on August 4, 2026, between the United States, through the Department of the Interior (DOI), and COSW, Canopy, and RWE Gulf. ... DOI subsequently submitted requests for payment in the amounts of $1,100,000,000 (COSW), $121,307,692 (Canopy), and $4,307,692 (RWE Gulf) to the Judgment Fund Branch"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"RWE gave up three US offshore wind leases under settlements of 4 August 2026 with the Interior Department. The government was asked to pay USD 1,100,000,000, USD 121,307,692 and USD 4,307,692 for them.\" was followed on 2026-12-15: Eight states are suing over the largest of the three, the lease off New York and New Jersey for which RWE was paid USD 1.1 billion, Massachusetts announced on 15 December 2026. They challenge both its cancellation and the agreement.",
+   "url": "https://www.mass.gov/news/ag-campbell-challenges-trump-administrations-unlawful-settlement-with-rwe-to-cancel-offshore-wind-lease",
+   "said": "12/15/2026 ... Massachusetts Attorney General Andrea Joy Campbell joined seven other state attorneys general in suing the Trump Administration for unlawfully paying German offshore wind developer RWE $1.1 billion to abandon a major offshore wind project off the coast of New York and New Jersey ... The lawsuit challenges the administration's cancellation of RWE's lease and an agreement"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-04-27: The Interior Department agreed with two offshore wind developers to end their federal leases. Global Infrastructure Partners, part of BlackRock, is to be repaid its bid for the Bluepoint Wind lease, up to USD 765 million, as it invests that much in a US gas export plant. Golden State Wind, off California, can recover approximately USD 120 million in lease fees after investing the same amount in US oil and gas assets, energy infrastructure or gas export projects.",
+   "url": "https://www.doi.gov/pressreleases/interior-announces-two-historic-agreements-promote-affordable-reliable-energy",
+   "said": "Global Infrastructure Partners, a part of BlackRock, has committed to invest up to $765 million, the original bid amount for the Bluepoint Wind offshore wind project (Lease No. OCS-A 0537), into a U.S.-based liquefied natural gas (LNG) facility. Following this accelerated investment, Interior will cancel the lease and reimburse the company's bid payment in the amount invested in the LNG project. ... Golden State Wind will be eligible to recover approximately $120 million in lease fees after an investment has been made of an equal amount in the development of U.S. oil and gas assets, energy infrastructure, and/or LNG projects along the Gulf Coast."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"The Interior Department agreed with two offshore wind developers to end their federal leases. Global Infrastructure Partners, part of BlackRock, is to be repaid its bid for the Bluepoint Wind lease, up to USD 765 million, as it invests that much in a US gas export plant. Golden State Wind, off California, can recover approximately USD 120 million in lease fees after investing the same amount in US oil and gas assets, energy infrastructure or gas export projects.\" was followed on 2026-09-22: Eight states, New York first among them, sued on 22 September 2026 in a federal court in New York to undo the Bluepoint Wind settlement and the cancellation of its lease. It concerns that one lease.",
+   "url": "https://www.mass.gov/doc/bluepoint-complaint/download",
+   "said": "Filed 09/22/26 ... UNITED STATES DISTRICT COURT FOR THE EASTERN DISTRICT OF NEW YORK STATE OF NEW YORK ... STATE OF NEW JERSEY ... STATE OF CONNECTICUT ... STATE OF DELAWARE ... STATE OF MAINE ... COMMONWEALTH OF MASSACHUSETTS ... STATE OF RHODE ISLAND ... STATE OF VERMONT ... between the United States and Bluepoint that unlawfully cancels offshore wind lease number OCS-A 0537 (the Lease) ... Vacating the Lease cancellation and Settlement Agreement"
+  }
+ ]
+}
