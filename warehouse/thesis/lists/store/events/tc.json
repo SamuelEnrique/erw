@@ -15,6 +15,55 @@
  ],
  "events": [
   {
+   "date": "2026-12-22",
+   "what": "A public price for grid study software: PowerWorld lists its power flow program Simulator from USD 11,000 for a first license. A site license is USD 33,000 and a license for a whole organization USD 66,000.",
+   "kind": "other",
+   "rank": 1,
+   "parties": "PowerWorld Corporation",
+   "sources": [
+    {
+     "url": "https://www.powerworld.com/download-purchase/how-to-purchase/pricing",
+     "title": "PowerWorld Simulator and Add-On Pricing",
+     "page_age": "",
+     "passages": [
+      "PowerWorld Simulator solves fully functional power flows, including area transactions, for systems of up to 500,000 buses. Pricing starts at $11,000 for the base package. ... Pricing below applies to commercial licenses. Simulator Pricing with no Add-ons First License US$11,000 Additional Licenses (Each) Each US$5,500 Site License*see below US$33,000 Corporate License*see below US$66,000"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "PowerWorld Simulator solves fully functional power flows, including area transactions, for systems of up to 500,000 buses. Pricing starts at $11,000 for the base package. ... Pricing below applies to commercial licenses. Simulator Pricing with no Add-ons First License US$11,000 Additional Licenses (Each) Each US$5,500 Site License*see below US$33,000 Corporate License*see below US$66,000",
+   "checked": {
+    "by": "second reader, tc 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-22",
+    "what": "A site license with every add-on is USD 323,400. Upkeep after the first year costs 28% of the license price a year, 30% from 1 June 2027.",
+    "pages": [
+     "https://www.powerworld.com/download-purchase/how-to-purchase/pricing"
+    ],
+    "said": "commercial users may renew the maintenance agreement at what is currently 28% but on June 1, 2027, will increase to 30% of the corresponding license’s price at that time. ... Site* License of Simulator with all add-ons ... Site License US$323,400",
+    "publisher": "PowerWorld Corporation",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-12-17",
    "what": "The Public Utility Commission of Texas changed how transmission costs are shared, from four monthly peaks a year to 12, and set a minimum bill for large loads that starts once facilities built for them are energized.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
@@ -159,6 +208,43 @@
      "by": "second reader, tc_v12",
      "day": "2026-12-22"
     }
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "what": "Louisiana's utility commission approved seven gas units of about 5,300 MW and three batteries that Entergy Louisiana will build around its agreement with Meta for a data center in Richland Parish.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Louisiana Public Service Commission; Entergy Louisiana; Meta",
+   "sources": [
+    {
+     "url": "https://www.entergy.com/news/metas-data-center-in-richland-parish-brings-4b-in-customer-benefits-set-to-save-entergy-louisiana-customers-an-average-of-100-annually-on-their-bills",
+     "title": "Meta's data center in Richland Parish brings $4B in customer benefits",
+     "page_age": "",
+     "passages": [
+      "Today, the Louisiana Public Service Commission approved the energy infrastructure associated with Entergy Louisiana’s agreement supporting Meta’s data center investment in Richland Parish ... The Commission’s action approves seven additional generation units and three batteries ... The seven units will provide approximately 5,300 megawatts of new generating capacity"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Today, the Louisiana Public Service Commission approved the energy infrastructure associated with Entergy Louisiana’s agreement supporting Meta’s data center investment in Richland Parish ... The Commission’s action approves seven additional generation units and three batteries ... The seven units will provide approximately 5,300 megawatts of new generating capacity",
+   "checked": {
+    "by": "second reader, tc 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "not known"
    }
   },
   {
@@ -561,6 +647,251 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, tc_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "what": "Congress gave the Federal Energy Regulatory Commission (FERC) one year to start a rule on faster connection studies. Section 2110 of the act says the rule must require transmission providers to share and use, as appropriate, artificial intelligence, machine learning and automation in studying requests to connect. FERC must start and finish such a rule at least once every four years. The act names no product.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "United States Congress; Federal Energy Regulatory Commission",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+     "title": "H.R. 2347, enrolled bill, section 2110",
+     "page_age": "",
+     "passages": [
+      "SEC. 2110. EXPEDITING GENERATOR INTERCONNECTION QUEUES. ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission shall initiate a rulemaking to revise the pro forma Large Generator Interconnection Procedures ... to require public utility transmission providers to share and employ, as appropriate, queue management practices with respect to the use of computing technologies, including artificial intelligence, machine learning, and automation, in evaluating and processing interconnection requests, in order to expedite study results with respect to those requests. ... shall initiate and finalize a rulemaking pursuant to subsection (a) not less frequently than once every 4 years"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "SEC. 2110. EXPEDITING GENERATOR INTERCONNECTION QUEUES. ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission shall initiate a rulemaking to revise the pro forma Large Generator Interconnection Procedures ... to require public utility transmission providers to share and employ, as appropriate, queue management practices with respect to the use of computing technologies, including artificial intelligence, machine learning, and automation, in evaluating and processing interconnection requests, in order to expedite study results with respect to those requests. ... shall initiate and finalize a rulemaking pursuant to subsection (a) not less frequently than once every 4 years",
+   "checked": {
+    "by": "second reader, tc 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-03",
+    "what": "The bill was signed into law on 3 December 2026, so the year ends on 3 December 2027.",
+    "pages": [
+     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/"
+    ],
+    "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347",
+    "publisher": "The White House",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "what": "Congress gave whoever studies a connection a right to the grid data it needs. Section 2111 of the act says a person asked for the data must provide it within 15 days, unless the Federal Energy Regulatory Commission (FERC) sets another time. A transmission provider may name a person or a tool that helps it as its representative for such requests. A breach can bring civil penalties. FERC must issue at least one rule or order on this within a year.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "United States Congress; Federal Energy Regulatory Commission",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+     "title": "H.R. 2347, enrolled bill, section 2111",
+     "page_age": "",
+     "passages": [
+      "SEC. 2111. GRID DATA ACCESS. ... A transmission provider may designate a person or tool assisting the transmission provider in a covered study as its representative for the purpose of making any requests ... shall provide requested grid data not later than 15 days after receiving the request ... Failure to comply with the duties under subsection (b) shall be subject to civil penalties ... The Commission shall issue at least 1 rule or order described in paragraph (1) not later than 1 year after the date of enactment of this section"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "SEC. 2111. GRID DATA ACCESS. ... A transmission provider may designate a person or tool assisting the transmission provider in a covered study as its representative for the purpose of making any requests ... shall provide requested grid data not later than 15 days after receiving the request ... Failure to comply with the duties under subsection (b) shall be subject to civil penalties ... The Commission shall issue at least 1 rule or order described in paragraph (1) not later than 1 year after the date of enactment of this section",
+   "checked": {
+    "by": "second reader, tc 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-03",
+    "what": "The bill was signed into law on 3 December 2026, so the year ends on 3 December 2027.",
+    "pages": [
+     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/"
+    ],
+    "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347",
+    "publisher": "The White House",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "what": "Congress told the Federal Energy Regulatory Commission and the Secretary of Energy to publish, within a year, a specification of the grid data that would let connection studies run fully by software, with no further data requests during a study. Section 2111 has them consult, among others, firms with experience of automated grid study software.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "United States Congress; Federal Energy Regulatory Commission; Department of Energy",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+     "title": "H.R. 2347, enrolled bill, section 2111(b)",
+     "page_age": "",
+     "passages": [
+      "SEC. 2111. GRID DATA ACCESS. ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission and the Secretary of Energy, in consultation with ... entities with automated grid-study software experience ... shall publish a reference specification identifying the data categories, formats or conversion standards, update frequencies, and validation standards needed to enable full automation of interconnection studies, including system impact studies, without supplemental data requests during the study."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "SEC. 2111. GRID DATA ACCESS. ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission and the Secretary of Energy, in consultation with ... entities with automated grid-study software experience ... shall publish a reference specification identifying the data categories, formats or conversion standards, update frequencies, and validation standards needed to enable full automation of interconnection studies, including system impact studies, without supplemental data requests during the study.",
+   "checked": {
+    "by": "second reader, tc 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-03",
+    "what": "The bill was signed into law on 3 December 2026, so the year ends on 3 December 2027.",
+    "pages": [
+     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/"
+    ],
+    "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347",
+    "publisher": "The White House",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "what": "GridTracker, the firm behind the data in Berkeley Lab's yearly queue report, counted about 2.00 TW in 8,771 active requests to connect. Batteries held about 463 GW and gas about 421 GW, up roughly 70% in a year. Solar, alone and with storage, was down about 20%.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "GridTracker",
+   "sources": [
+    {
+     "url": "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew",
+     "title": "Interconnection.fyi newsletter, 2 December 2026",
+     "page_age": "",
+     "passages": [
+      "The active queue sits at about 2.00 TW across 8,771 projects, down slightly from 2.01 TW in our last issue. ... Battery storage (about 463 GW) and gas (about 421 GW, up roughly 70% year over year) still lead, while solar and solar+storage are each down about 20% from a year ago."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The active queue sits at about 2.00 TW across 8,771 projects, down slightly from 2.01 TW in our last issue. ... Battery storage (about 463 GW) and gas (about 421 GW, up roughly 70% year over year) still lead, while solar and solar+storage are each down about 20% from a year ago.",
+   "checked": {
+    "by": "second reader, tc 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-22",
+    "what": "The count is refreshed every day from the public queues of more than 50 grid operators and utilities.",
+    "pages": [
+     "https://www.interconnection.fyi/about-gridtracker"
+    ],
+    "said": "GridTracker, the research firm behind the interconnection data in LBNL's Queued Up ... 50+ Queues Covered Daily Data Refreshes",
+    "publisher": "GridTracker",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "what": "Texas now makes the real cost of a connection public. Since January 2026 a transmission company must report, within 90 days of the end of each month, the total cost of connecting each new generator first energized in that month, any contribution the developer paid and any cost above the allowance. The Texas grid operator, ERCOT, publishes its first yearly report from April 2027.",
+   "kind": "market design or grid operator's rule",
+   "rank": 1,
+   "parties": "ERCOT; Texas transmission service providers",
+   "sources": [
+    {
+     "url": "https://www.ercot.com/files/docs/2026/11/30/December-1-2026-Planning-Guide.pdf",
+     "title": "ERCOT Planning Guide, 1 December 2026, section 5.2.8.4",
+     "page_age": "",
+     "passages": [
+      "Beginning in January 2026, within 90 calendar days from the end of each calendar month, a TSP must provide the following information for each new transmission-level generator with an Initial Energization date in that calendar month: ... The total cost of the interconnection incurred by the TSP ... Any contribution in aid of construction (CIAC) paid by the IE ... Any above-allowance costs incurred by the IE ... Beginning in April 2027 and every calendar year thereafter, ERCOT will publish an annual report on the ERCOT website"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Beginning in January 2026, within 90 calendar days from the end of each calendar month, a TSP must provide the following information for each new transmission-level generator with an Initial Energization date in that calendar month: ... The total cost of the interconnection incurred by the TSP ... Any contribution in aid of construction (CIAC) paid by the IE ... Any above-allowance costs incurred by the IE ... Beginning in April 2027 and every calendar year thereafter, ERCOT will publish an annual report on the ERCOT website",
+   "checked": {
+    "by": "second reader, tc 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-22",
+    "what": "ERCOT has put a monthly file of these costs beside its queue report since March 2026. It posts none for a month in which the companies report no cost.",
+    "pages": [
+     "https://www.ercot.com/gridinfo/resource"
+    ],
+    "said": "Starting March 2026, the monthly GIS report file series includes the Transmission Interconnection Costs Report. ... Note: If TSPs provide no costs for the previous month, a cost report will not be posted for that month.",
+    "publisher": "ERCOT",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 4",
      "day": "2026-12-22"
     }
    }
@@ -985,7 +1316,7 @@
   },
   {
    "date": "2026-10-28",
-   "what": "GE Vernova, which makes gas turbines, had 122 GW of gas power equipment under contract at the end of September 2026: 64 GW on order and 58 GW of reserved places in its production. It shipped 5 GW in the quarter.",
+   "what": "GE Vernova, which makes gas turbines, had 122 GW of gas power equipment under contract at the end of September 2026: 64 GW on order and 58 GW of reserved places in its production. It shipped 5 GW in the quarter. It expected at least 130 GW by the end of the year.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "GE Vernova",
@@ -995,13 +1326,13 @@
      "title": "GE Vernova reports strong third quarter 2026 financial performance",
      "page_age": "",
      "passages": [
-      "Gas Power equipment backlog and slot reservation agreements grew from 116 to 122 GW ... shipped 5 GW of equipment; resulting in backlog growth from 53 to 64 GW and a decrease in slot reservation agreements from 63 to 58 GW."
+      "Gas Power equipment backlog and slot reservation agreements grew from 116 to 122 GW; now anticipate reaching at least 130 GW by year-end 2026 ... shipped 5 GW of equipment; resulting in backlog growth from 53 to 64 GW and a decrease in slot reservation agreements from 63 to 58 GW."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc 3",
+      "by": "second reader, tc 4",
       "day": "2026-12-22"
      }
     }
@@ -1011,23 +1342,23 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "Gas Power equipment backlog and slot reservation agreements grew from 116 to 122 GW ... shipped 5 GW of equipment; resulting in backlog growth from 53 to 64 GW and a decrease in slot reservation agreements from 63 to 58 GW.",
+   "said": "Gas Power equipment backlog and slot reservation agreements grew from 116 to 122 GW; now anticipate reaching at least 130 GW by year-end 2026 ... shipped 5 GW of equipment; resulting in backlog growth from 53 to 64 GW and a decrease in slot reservation agreements from 63 to 58 GW.",
    "checked": {
-    "by": "second reader, tc 3",
+    "by": "second reader, tc 4",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "final",
-    "date": "2026-10-28",
-    "what": "Orders run far ahead of deliveries: in the first nine months of 2026 the company took orders for 36.7 GW of gas turbines and delivered 12.8 GW.",
+    "is": "followed",
+    "date": "2026-12-03",
+    "what": "Its chief executive said that the company would sign 15 to 20 GW of new gas contracts in the fourth quarter, against at least 13 GW expected in October.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev-20260930.htm"
+     "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf"
     ],
-    "said": "Nine months ended September 30 Orders in units 2026 2025 2026 2025 ... Gas Turbine Gigawatts 16.6 7.4 36.7 19.6 ... Sales in units 2026 2025 2026 2025 ... Gas Turbine Gigawatts 5.3 4.0 12.8 12.2",
+    "said": "At October earnings, we talked about doing at least 13 gigawatts of new contracts in the fourth quarter. Sitting here today, we'll do somewhere between 15 and 20 gigawatts of new contracts in the fourth quarter",
     "publisher": "GE Vernova",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc 3",
+     "by": "second reader, tc 4",
      "day": "2026-12-22"
     }
    }
@@ -1947,7 +2278,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc 2b",
+      "by": "second reader, tc 4",
       "day": "2026-12-22"
      }
     }
@@ -1959,23 +2290,11 @@
    "read": "2026-12-22",
    "said": "August 10, 2026 ... has executed its first binding customer lease at its Project Matador campus in Carson County, Texas. ... a subsidiary of AI cloud provider TensorWave Inc., covers a facility supported by 222 megawatts (MW) of total facility power ... Term: Initial term of 15 years ... delivered behind the meter and on a private grid built and operated on site. Subject to entering into binding customer agreements, the project is expected to ramp to approximately 17 GW",
    "checked": {
-    "by": "second reader, tc 2b",
+    "by": "second reader, tc 4",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "followed",
-    "date": "2026-11-12",
-    "what": "The lease is over: Fermi said that it and TensorWave had terminated it. No lease was in force; an unnamed large cloud company had signed agreements ahead of one, for a first 600 MW from 2027, with a prepayment of USD 200 million.",
-    "pages": [
-     "https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-1.htm"
-    ],
-    "said": "DALLAS, November 12, 2026 ... puts us in strong position to evolve from pre-revenue, pre-lease to the next phase of growth. ... Fermi has entered into agreements with an undisclosed investment-grade hyperscale customer to advance development of an initial 600 MW of power capacity beginning in 2027 at Project Matador. The customer is making financial and development commitments ahead of finalizing a lease ... $200 million prepayment agreement ... TensorWave Lease Termination. Fermi and TensorWave have terminated the Data Center Lease and Services Agreement signed in August 2026.",
-    "publisher": "Fermi America",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, tc 2b",
-     "day": "2026-12-22"
-    }
+    "is": "not known"
    }
   },
   {
@@ -2171,6 +2490,55 @@
     "checked": {
      "by": "second reader, tc_v2",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-07-14",
+   "what": "GridTracker counted a shorter wait in the first half of 2026: plants that came online had waited a median of 4.8 years from their request, against 5.5 years for those of 2025. Projects that withdrew had spent a median of 21 months in the queue, against 35 months in 2025.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "GridTracker",
+   "sources": [
+    {
+     "url": "https://newsletter.interconnection.fyi/p/queues-are-healing-whats-happened",
+     "title": "Queues Are Healing: What's Happened So Far In 2026",
+     "page_age": "",
+     "passages": [
+      "Projects that reached commercial operation in the first half waited a median of 4.8 years from queue entry, down from 5.5 years for projects completing in 2025. ... Projects that withdrew in the first half had spent a median of 21 months in the queue, down from 35 months for 2025's withdrawals and 40 months in 2024."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Projects that reached commercial operation in the first half waited a median of 4.8 years from queue entry, down from 5.5 years for projects completing in 2025. ... Projects that withdrew in the first half had spent a median of 21 months in the queue, down from 35 months for 2025's withdrawals and 40 months in 2024.",
+   "checked": {
+    "by": "second reader, tc 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-07-14",
+    "what": "In the same half year 245 GW withdrew and 224 GW of new requests came in; the queue ended June at 1,919 GW, 3.5% smaller than at the start of the year.",
+    "pages": [
+     "https://newsletter.interconnection.fyi/p/queues-are-healing-whats-happened"
+    ],
+    "said": "Withdrawals slowed to 245 GW across 1,319 projects. New applications nearly matched the withdrawn volume, adding 224 GW. The queue ended June at 1,919 GW, down 3.5% from the start of the year.",
+    "publisher": "GridTracker",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 4",
+     "day": "2026-12-22"
     }
    }
   },
@@ -4757,6 +5125,104 @@
    }
   },
   {
+   "date": "2026-02",
+   "what": "GridTracker's own count for 2025 had plants waiting a median of 5.9 years from request to operation, up from 5.1 years in 2024.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "GridTracker",
+   "sources": [
+    {
+     "url": "https://www.interconnection.fyi/blog/2024-to-2025-queue-changes",
+     "title": "How the interconnection queue changed from 2024 to 2025",
+     "page_age": "",
+     "passages": [
+      "Projects that reached commercial operation last year waited a median of 5.9 years from queue entry, up from 5.1 years in 2024"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Projects that reached commercial operation last year waited a median of 5.9 years from queue entry, up from 5.1 years in 2024",
+   "checked": {
+    "by": "second reader, tc 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-07-14",
+    "what": "The July letter gives 5.5 years for projects completing in 2025, and does not say why the figure moved.",
+    "pages": [
+     "https://newsletter.interconnection.fyi/p/queues-are-healing-whats-happened"
+    ],
+    "said": "down from 5.5 years for projects completing in 2025",
+    "publisher": "GridTracker",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-02",
+   "what": "About 488 GW of capacity held signed connection agreements at the end of 2025, about 19 GW of it suspended, by GridTracker's count.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "GridTracker",
+   "sources": [
+    {
+     "url": "https://www.interconnection.fyi/blog/2024-to-2025-queue-changes",
+     "title": "How the interconnection queue changed from 2024 to 2025",
+     "page_age": "",
+     "passages": [
+      "As of the end of 2025, roughly 488 GW of capacity holds signed GIAs, including about 19 GW in suspended status."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "As of the end of 2025, roughly 488 GW of capacity holds signed GIAs, including about 19 GW in suspended status.",
+   "checked": {
+    "by": "second reader, tc 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-02",
+    "what": "GridTracker put the whole queue at the end of 2025 at 1,971 GW, against 2,273 GW a year before.",
+    "pages": [
+     "https://www.interconnection.fyi/blog/2024-to-2025-queue-changes"
+    ],
+    "said": "It's smaller: 1,971 GW versus 2,273 GW a year earlier, a 13% reduction.",
+    "publisher": "GridTracker",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-01-29",
    "what": "Electric Power Engineers, an advisory and engineering firm in Austin, Texas, bought Estudios Electricos, a power systems engineering firm with offices in Argentina, Chile and Colombia.",
    "kind": "acquisition or merger",
@@ -5632,6 +6098,8 @@
  ],
  "passes": [],
  "gaps": [
+  "2026-12-16 Louisiana's utility commission approved seven gas units of about: told once, and no later held line says where it stands",
+  "2026-08-10 Fermi America signed the first binding lease at Project: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): PJM's fourth expedited-track acceptance is in the cited source but not reported. (tc_try5 a)",
   "missing or stale (a reader's lead): Policy is padded with PJM co-location orders and omits FERC's MISO and fast-track rulings. (tc_try5 a)",
   "missing or stale (a reader's lead): FERC's 16 April and 18 June 2026 large-load orders are missing from the timeline. (tc_try5 b)",
