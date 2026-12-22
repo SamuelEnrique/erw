@@ -2977,6 +2977,7 @@ def in_full(number, line, texts):
     return whole == int(whole) and any(re.search(rf"(?<![\d,]){int(whole):,}(?![\d,]*\d)", t) for t in texts or [])
 
 
+_VERBED = re.compile(r"\b(?:is|are|was|were|has|have|had|stood|came|rose|fell|made|exported|imported|sold|paid|cost|priced|generated|\w{3,}ed)\b")
 _SAID_STATUS = {}      # a company's status as its notes gave it, before a match by name on the SEC's list made it public
 
 
@@ -3125,6 +3126,10 @@ def only_confirmed(r, t, ids, log, where):
             titled = {x["id"] for x in r.sources.values() if not own or any(re.search(rf"\b{re.escape(w)}\b", x["title"] or "") for w in own)}
             # (crude try 4: a page the store's second reader opened, whose passage names the bank and the loan, and whose title names neither)
             titled |= {x["id"] for x in r.sources.values() if x.get("checked") and len(own) >= 2 and sum(1 for w in own if any(re.search(rf"\b{re.escape(w)}\b", str(t)) for t in x["cited"])) >= min(4, len(own))}
+            of_ = re.match(r"capital (.+?) amount\b", where)      # (LNG try 6: Cheniere's notes of USD 1.75 billion sourced to Venture Global's loan of that size)
+            if of_:
+                first_ = re.split(r"[\s,(]", of_.group(1))[0].lower()
+                others = [(i, t) for i, t in others if any(first_ in str(x_).lower() for x_ in t)]
             more, added = list(pool), []
             if strong:
                 cands = []
@@ -3164,6 +3169,15 @@ def only_confirmed(r, t, ids, log, where):
                 again, n = only_confirmed(r, shorn, ids, log, f"{where} without its sizing clause")
                 if again and not n:
                     log(f"    {where}: a closing clause sized it with numbers no cited source holds {bad[:6]}; the clause is cut: {s[:140]!r}")
+                    kept.append(again)
+                    continue
+        if bad and not re.search(r"share cut", where):
+            # (LNG try 6: a trend's first sentence lost for its last clause, "and its share of all US LNG exports ...")
+            at_ = max((m_.start() for m_ in re.finditer(r"(?:,|;) (?:and|while) ", s)), default=0)
+            if at_ and len(s[:at_].split()) >= 8 and re.search(r"\d", s[:at_]) and _VERBED.search(s[:at_]):
+                again, n = only_confirmed(r, s[:at_].rstrip(" ,;") + ".", ids, log, f"{where} share cut")
+                if again and not n:
+                    log(f"    {where}: its last clause holds numbers no cited source holds {bad[:6]}; the clause is cut: {s[at_:at_ + 120]!r}")
                     kept.append(again)
                     continue
         if bad:
@@ -3556,7 +3570,9 @@ def pages_of_the_fact(trends, series_ids, r, log):
         if any(not o and not any(f in held or f in whole for f in figures(sent) if len(f) >= 3) for o, sent in zip(others, sentences(text))):
             continue
         want = set().union(*others) if others else set()
-        keep_ = [i for i in ids if i == own or i not in by_id or want & figures(" ".join(by_id[i]["cited"]))]
+        shares_ = set(re.findall(r"(?<![\d.,])\d+(?:\.\d+)?(?=%| percent)", text))      # (LNG try 6: "94% of the volume their export permits allow", its page dropped)
+        keep_ = [i for i in ids if i == own or i not in by_id or want & figures(" ".join(by_id[i]["cited"]))
+                 or shares_ & set(re.findall(r"(?<![\d.,])\d+(?:\.\d+)?(?=%| percent)", " ".join(str(t) for t in by_id[i]["cited"])))]
         if len(keep_) < len(ids) and want <= set().union(*[figures(" ".join(by_id[i]["cited"])) for i in keep_ if i in by_id], set()):
             log(f"    trend {item['n']}: its Fact stands on its series; {len(ids) - len(keep_)} page(s) that hold none of its figures are not cited")
             item["fact"], item["sources"] = dict(item["fact"], sources=keep_), keep_
@@ -4111,6 +4127,13 @@ _VERB = re.compile(r"\b(?:is|are|was|were|has|have|had|rose|fell|slipped|eased|s
                    r"stays?|stayed|ran|hit|reached|slid|sank|dipped|increased|decreased|costs?|averaged|moved|held|keeps?|kept)\b")
 
 
+def turns(title):
+    """Does a title say which way its series moves, or how it stands against another time? A level ("again brings in more crude than it
+    sends out", crude try 5; "puts most of its curtailed solar down to ...") has no direction another span could turn."""
+    said = _PUT_DOWN.sub("names", title)
+    return bool(_UP.search(said) or _DOWN.search(said) or re.search(r"\b(?:above|below|higher|lower|larger|smaller|wider|narrower|more|less|fewer|half)\b[^,;]*\b(?:years?|months?|earlier|before|last|ago|level)\b", said))
+
+
 def longer_run(title, way, span):
     """Chain 975 (both readers of crude try 4, on "slipped below a year earlier after a spring record, though higher over January to
     September": "after three of the four titles a partner cannot say which way the thing is moving"): a title says one thing. Where the
@@ -4158,6 +4181,8 @@ def quarter_so_far(title, fact, s, log, where):
     if week * quarter >= 0 or abs(week) < 0.01 or abs(quarter) < 0.01 or re.search(r"\bthirteen weeks\b", fact):
         return title, fact
     way, num = "higher" if quarter > 0 else "lower", lambda v: f"{v:,.0f}" if v >= 100 else f"{v:,.2f}"
+    if not turns(title):
+        return title, fact.rstrip() + f" The average of the thirteen weeks to {last.day} {MONTHS[last.month - 1]} {last.year} was {num(a)}, {abs(quarter) * 100:,.0f}% {way} than the {num(b)} of the same weeks a year before."
     log(f"    {where}: the latest week and the thirteen weeks to it run opposite ways ({week:+.0%}, {quarter:+.0%}); both are told")
     return (longer_run(title, way, "the last thirteen weeks") or f"{title.rstrip('.')}, though {way} over the last thirteen weeks",
             fact.rstrip() + f" The average of the thirteen weeks to {last.day} {MONTHS[last.month - 1]} {last.year} was {num(a)}, {abs(quarter) * 100:,.0f}% {way} than the {num(b)} of the same weeks a year before.")
@@ -4213,13 +4238,16 @@ def year_so_far(title, fact, s, log, where):
             return title, fact
         fact = f"{fact.rstrip()} In {n_} of the {m} months from {span} {y} it stood {way} than in the same month of {y - 1}."
         log(f"    {where}: the latest month and most of the year so far run opposite ways; the months are counted, their shares not averaged")
-        said_ = _PUT_DOWN.sub("names", title)
-        if not (_UP.search(said_) or _DOWN.search(said_) or re.search(r"\b(?:higher|lower|larger|smaller|more|less|fewer) (?:\w+ ){0,3}than\b", title)):
+        if not turns(title):
             return title, fact      # (curtailment try 6: "puts nearly all ... down to local congestion, though lower in 6 of ...": a level, no direction to turn)
         return f"{title.rstrip('.')}, though {way} in {n_} of the year's {m} months", fact
     if not re.search(r"\bJanuary to\b", fact):
         fact = fact.rstrip() + f" Over {span} {y} it was {abs(year) * 100:,.0f}% {way} than in the same months of {y - 1}."
     log(f"    {where}: {MONTHS[m - 1]} and the year so far run opposite ways ({month:+.0%}, {year:+.0%}); both are told")
+    # (crude try 5: "have fallen back from their May high", true of the months drawn, turned into "rose over January to September")
+    top_ = re.search(r"\bfrom (?:its|their|an?|the) (?:\w+ )?(" + "|".join(MONTHS) + r") (?:high|peak|record)\b", title)
+    if not turns(title) or (top_ and max(pts, key=pts.get)[5:7] == f"{MONTHS.index(top_.group(1)) + 1:02d}"):
+        return title, fact
     return longer_run(title, way, span) or f"{title.rstrip('.')}, though {way} over {span}", fact
 
 
@@ -5909,7 +5937,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     for p in [p for p in players if any(set(tb.corp_keys(p["name"])) & set(tb.corp_keys(n_)) for n_ in aside_)]:      # time to connect try 6: Pattern Energy, back from another niche's list
         log(f"    company {p['name']}: left aside for this niche in aside.json; not a row")
         players = [q for q in players if q is not p]
-    players = st_.stand(players, getattr(r, "store_rows", None), tb.corp_keys, log, asked=m2["incumbents"]["players"], said=_SAID_STATUS, listed=lambda n_, told_="": st_.unlisted(r, n_, tb.sec_listed(), tb.corp_keys, told_))      # chain 975: a checked cell stands
+    players = st_.stand(players, getattr(r, "store_rows", None), tb.corp_keys, log, asked=m2["incumbents"]["players"], said=_SAID_STATUS, listed=lambda n_: st_.unlisted(r, n_, tb.sec_listed(), tb.corp_keys))      # chain 975: a checked cell stands
     inc_ids = sorted({i for p in players for i in p["sources"]})
     risks = []
     for x in m2["risks"]["risks"]:

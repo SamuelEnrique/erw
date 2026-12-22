@@ -522,13 +522,22 @@ NO_ROUND_FOUND = "no round found on its own pages"
 NO_US_LISTING = "Private (no US listing)"
 
 
-def unlisted(r, name, sec, corp_keys, told=""):
+def no_listing(row):
+    """The status of a company no page calls public or private and the SEC's list of tickers does not hold: private for a US partnership
+    or limited company, and for one whose checked cell says who holds it or that no holder is published; for a company of another
+    country, or one partly held on a market, only what the list says (LNG try 6: Samsung Heavy Industries, listed in Seoul, printed as
+    private)."""
+    told = f"{row['name']} {row['role']} {row['owner']}"
+    abroad = re.search(r"% of (?:its|the) shares|\b(?:South Korean|Japanese|Chinese|Canadian|Australian|German|French|British|Norwegian|Italian|Spanish|Dutch|Swedish|Indian)\b|"
+                       r"\b(?:ASX|TSXV?|AIM|LSE|Euronext|KOSDAQ|KOSPI|listed on)\b", told)
+    return NO_US_LISTING if not abroad and (row["owner"] or re.search(r"\b(?:LLC|L\.L\.C\.|LP|L\.P\.)", row["name"])) else "No US listing"
+
+
+def unlisted(r, name, sec, corp_keys):
     """Chain 975 (the writers of queue, EV, LNG and wood pellets try 5: GridUnity, Red E Charge, Delfin Midstream and the Fram mills
     without a row, since no page of theirs says public or private): what the SEC's own list of tickers says of such a company, that
     it holds none of its name, and the id of that list's page; None when the list is not at hand or holds the name."""
     if not sec or any(k in sec for k in corp_keys(name)):
-        return None
-    if re.search(r"\b(?:ASX|TSXV?|AIM|LSE|Euronext|Oslo Børs|KOSDAQ|KOSPI|Tokyo Stock|Hong Kong Stock|listed on)\b", told or ""):      # listed abroad: not private
         return None
     day = re.search(r"tickers (\d{4})(\d\d)(\d\d)$", next(iter(sec.values()), ""))
     day = "-".join(day.groups()) if day else ""
@@ -570,9 +579,9 @@ def stand(players, got, corp_keys, log, asked=(), listed=None, said=None):
                 continue
             log(f"    store: {x['name']}: no page states its status, and the list of tickers matched its name alone ({q.get('ticker') or 'no ticker'}); the row is left out")
             continue
-        none_ = listed(x["name"], f"{x['role']} {x['owner']}") if listed and not x["status"] and x["role"] else None
+        none_ = listed(x["name"]) if listed and not x["status"] and x["role"] else None
         if none_:
-            q["status"], q["ticker"], q["sources"] = NO_US_LISTING, "", list(dict.fromkeys([*q["sources"], none_]))
+            q["status"], q["ticker"], q["sources"] = no_listing(x), "", list(dict.fromkeys([*q["sources"], none_]))
         if x["status"] == "Public":
             q.pop("round", None)
         elif not x["round"] and isinstance(p.get("round"), str) and re.search(r"\bSeries [A-H]\b|\bseed\b", p["round"]) and re.search(r"\d", p["round"]):
@@ -590,12 +599,12 @@ def stand(players, got, corp_keys, log, asked=(), listed=None, said=None):
         if y is not None:
             kinds.setdefault(y["name"], (n, str(p.get("kind") or "")))
     for x in got:
-        none_ = listed(x["name"], f"{x['role']} {x['owner']}") if listed and x["name"] not in seen and x["role"] and not x["status"] else None
+        none_ = listed(x["name"]) if listed and x["name"] not in seen and x["role"] and not x["status"] else None
         if x["name"] in seen or not (x["role"] and (x["status"] or none_)):
             continue
         log(f"    store: {x['name']}: its row, left out by the assembly's rules for unchecked cells, stands from the store")
         q = {"name": x["name"], "kind": x["kind"] or kinds.get(x["name"], (0, ""))[1] or kind_of(x["role"]), "ticker": _symbol(x["ticker"]), "metric": "Role in the niche", "value": _value(x, ""),
-             "as_of": x["as_of"], "sources": _ids(x) + ([none_] if none_ else []), "status": x["status"] or NO_US_LISTING}
+             "as_of": x["as_of"], "sources": _ids(x) + ([none_] if none_ else []), "status": x["status"] or no_listing(x)}
         if x["status"] != "Public" and (x["round"] or x["status"] == "Private" or none_):
             q["round"] = x["round"] or NO_ROUND_FOUND
         out.append(q)

@@ -30,4 +30,11 @@ for key in sorted(f[:-5] for f in os.listdir(os.path.join(st.STORE, "events")) i
         mark = [n for n, d in named.items() if any(x["date"] == e["date"] and e["what"].startswith(x["event"]) for x in d.get(key) or [])]
         bad += len(mark)
         print("  ", e["date"], "rank", e.get("rank"), "/".join(mark).upper(), e["what"][:130])
+    # an event a mender rewrote no longer opens as the side list names it (crude try 5: two must events left out by weight for it)
+    aside_ = json.load(open(os.path.join(st.STORE, "aside.json"), encoding="utf-8")).get(key) or {}
+    for n, d in [*named.items(), ("ranks", {key: aside_.get("ranks") or []})]:
+        for x in d.get(key) or []:
+            if sum(e["date"] == x["date"] and e["what"].startswith(x["event"]) for e in store["events"]) != 1:
+                bad += 1
+                print("   NOT ONE EVENT", n, x["date"], x["event"])
 sys.exit(1 if bad else 0)

@@ -658,8 +658,8 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         say = lambda *_: None      # noqa: E731
         got = [{"name": "GridUnity", "role": "Makes software for grid studies.", "status": "", "ticker": "", "owner": "", "owner_as": "", "round": None, "as_of": "2026-12-21", "kind": "", "ids": {"role": ["S1"]}, "read": "2026-12-21"}]
         self.assertEqual(SR.stand([], got, R.tb.corp_keys, say), [])
-        out = SR.stand([], got, R.tb.corp_keys, say, listed=lambda n, told="": "S9")
-        self.assertEqual((out[0]["status"], out[0]["round"], out[0]["sources"]), ("Private (no US listing)", SR.NO_ROUND_FOUND, ["S1", "S9"]))
+        out = SR.stand([], got, R.tb.corp_keys, say, listed=lambda n: "S9")
+        self.assertEqual((out[0]["status"], out[0]["round"], out[0]["sources"]), ("No US listing", SR.NO_ROUND_FOUND, ["S1", "S9"]))
         sec = {k: "GRVY on Nasdaq, SEC list of tickers 20261220" for k in R.tb.corp_keys("Gravity Co., Ltd.")}
         self.assertIsNone(SR.unlisted(None, "Gravity", sec, R.tb.corp_keys))
         self.assertIsNone(SR.unlisted(None, "GridUnity", {}, R.tb.corp_keys))
@@ -778,7 +778,18 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
             for w in words:
                 if got != "The median was 60.8 months.":      # the runner that holds no table keeps the Fact as it is
                     self.assertIn(w, got)
-        self.assertIsNone(SR.unlisted(None, "Yellow Cake", {"OTHER": "OTH on NYSE, SEC list of tickers 20261221"}, lambda n: {n.upper()}, "a fund listed on AIM"))
+        row = lambda name, role, owner: {"name": name, "role": role, "owner": owner}      # noqa: E731
+        self.assertEqual(SR.no_listing(row("Samsung Heavy Industries", "South Korean shipbuilder", "Samsung Electronics (15.2% of the shares)")), "No US listing")
+        self.assertEqual(SR.no_listing(row("GridUnity", "Sells software", "Founded by its chief executive; its shareholders are not published")), SR.NO_US_LISTING)
+        self.assertEqual(SR.no_listing(row("Fram Renewable Fuels, LLC", "Operates mills", "")), SR.NO_US_LISTING)
+        self.assertEqual(SR.no_listing(row("Red E Charge", "Runs chargers", "")), "No US listing")
+
+    def test_a_level_has_no_direction_to_turn(self):
+        import run as R
+        self.assertFalse(R.turns("The United States again brings in more crude than it sends out"))
+        self.assertFalse(R.turns("CAISO puts most of its curtailed solar down to local congestion"))
+        for t in ("US crude exports have fallen back from their May high", "The D3 credit's price is below its level of a year before", "Biodiesel output climbs back"):
+            self.assertTrue(R.turns(t), t)
 
     def test_an_offer_leads_and_a_long_day_is_not_one_line(self):
         import run as R
