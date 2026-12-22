@@ -67,7 +67,7 @@ export function Hundred({ date, sources, battery, source }: Props) {
               return (
                 <tr key={s.id} className={`border-b border-rule ${on ? "bg-paper" : ""}`}>
                   <th scope="row" className="p-0 text-left font-normal">
-                    <button type="button" data-bar="1" aria-pressed={on} onClick={() => setPick(s.id)} className={`flex min-h-[36px] w-full items-center gap-2.5 bg-transparent px-1 text-left ${on ? "font-semibold" : ""}`}>
+                    <button type="button" data-bar="1" aria-pressed={on} onClick={() => setPick(s.id)} className={`flex h-11 w-full items-center gap-2.5 sm:h-8 bg-transparent px-1 text-left ${on ? "font-semibold" : ""}`}>
                       <span className="block h-3 w-3 shrink-0 border-2" style={{ background: c.fill, borderColor: c.edge }} />{s.name}
                     </button>
                   </th>
@@ -83,7 +83,8 @@ export function Hundred({ date, sources, battery, source }: Props) {
       <div className="order-4 lg:order-none lg:col-span-2">
         <div className="flex items-end gap-4">
           <button type="button" onClick={() => setPlay((v) => !v)} className="min-h-[44px] w-[84px] shrink-0 border border-muted bg-white text-sm">{running ? "Pause" : "Play"}</button>
-          <div className="flex h-[72px] min-w-0 flex-1 items-end gap-[3px] border-b border-ink" role="group" aria-label={`The day by hour: ${followed.name}'s squares`}>
+          <div className="flex h-[72px] min-w-0 flex-1 touch-pan-y items-end gap-[3px] border-b border-ink" role="group" aria-label={`The day by hour: ${followed.name}'s squares`}
+            onPointerMove={(e) => { if (!e.buttons) return; const r = e.currentTarget.getBoundingClientRect(); go(Math.min(23, Math.max(0, Math.floor((24 * (e.clientX - r.left)) / r.width)))); }}>
             {hours.map((x, i) => (
               <button key={i} type="button" data-bar="1" onClick={() => go(i)} aria-label={`${clock(i)}, ${x[at]} of 100`} aria-pressed={i === h} className="flex h-full min-w-0 flex-1 flex-col justify-end bg-transparent p-0">
                 <span className={`block w-full ${i === h ? "bg-accent" : "bg-muted/45"}`} style={{ height: `${Math.max(2, (100 * x[at]) / Math.max(1, most))}%` }} />

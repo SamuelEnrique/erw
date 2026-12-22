@@ -38,3 +38,6 @@ Go on from the last line below.
   px and a ten-second film each. Route 1 (the development server) works with 1.3 GB free at the start. The films need nothing installed:
   the page's clock is held, 300 frames are taken, and the browser codes them. Two faults found by reading the films back and mended: a colour range
   that washed out the fog panel, and a map label moved onto its neighbour. Next: Part D, three directions for Thesis Builder.
+- 11:53 UTC, 22 December 2026 (s33002): Part D done as first versions: three directions for Thesis Builder, pictures, films, README. No report is shown, since none is
+  approved. `still.mjs` passes on all six pages; AccessLint's faults mended. The launch audit is out (`docs/reviews/launch-audit-2026-12-22.md` on
+  `origin/wip/c990-launch-audit`). Next: Part E, two directions each in its table's order: Research, Ask, the Lower 48 grid, one grid, Datacenters.

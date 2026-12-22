@@ -130,7 +130,7 @@ export function YearBill({ head, years, source }: Props) {
           <div className="max-w-[68ch] text-xs text-muted">
             <p className="m-0 flex flex-wrap items-center gap-x-3 gap-y-1 text-ink">
               <span className="inline-flex items-center gap-1.5"><span className="block h-3 w-3 bg-(--chart-blue)" />Below zero</span>
-              <span className="inline-flex items-center gap-1.5"><span className="block h-3 w-20 border border-rule" style={{ background: "linear-gradient(to right, #fff, #8C1515)" }} />0 to {FULL} USD per MWh and over</span>
+              <span className="inline-flex items-center gap-1.5"><span className="block h-3 w-20 border border-rule" style={{ background: "linear-gradient(to right, white, var(--color-accent))" }} />0 to {FULL} USD per MWh and over</span>
             </p>
             <p className="m-0 mt-1.5">One cell an hour, {Y.clock}. {source}</p>
           </div>

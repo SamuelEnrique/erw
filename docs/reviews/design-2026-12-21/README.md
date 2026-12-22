@@ -35,6 +35,42 @@ panel is the strongest second module, or the first screen if the launch is aimed
 The figures of the motions are copied to `site/data/design985/home.json` by `docs/state/c985/tools/design_home_data.mjs`. No price of a grid whose
 license is not settled (NYISO, ISO-NE, MISO, PJM) is shown; A's map shows those regions' flows, which are EIA's and in the public domain.
 
+## Thesis Builder
+
+The page has no finished report to show (none has been read against its sources and approved), so none is shown, quoted or drawn here.
+What each direction shows instead is the tool's own material: real series, and the tool's own rule for picking them.
+
+| | A, the line comes first | B, the sieve | C, every number, traced |
+|---|---|---|---|
+| Files | `thesis-a` | `thesis-b` | `thesis-c` |
+| It bets on | One real line, large: a trend you can see | The size of the warehouse, and how little of it a niche needs | Trust: a paragraph whose every number can be walked back to its rows |
+| The motion | The series draws a month at a time; the figure is the month just drawn | 16,082 series are read; the ones that share no word with the niche step aside, eighty are left | Each number in turn lights the months it came from, with the rows and the arithmetic beside it |
+| Who it is for, on the first screen | "For an investor or a founder with one energy niche in mind" | "For investors and founders who will be asked how they know" | "For the investor who reads the footnotes, and the founder who has to write them" |
+| The niche | A box and four to try, at the left | One wide choice across the page | A box and four to try, under the proof |
+| The character | "A trend with no line under it is an opinion." | "It does not pick winners." | Beside the line on who it is for |
+| Weak at | Looks most like the other tools | The catalog's own names are rough ("production, B50001"), and a visitor sees them | The box to ask in is below the first screen |
+
+**Recommendation: C.** It is the only one that shows what sets the tool apart, and it needs no finished report to do it. When a report is
+approved, its own first Fact can take the paragraph's place.
+
+| Figure | Source |
+|---|---|
+| US net generation from solar, wind and nuclear, 2001-01 to 2026-09 | EIA, Electric Power Operational Data, `state_generation_mix_monthly`. The newest solar month was checked against the live set |
+| Solar output cut on CAISO, 2014-06 to 2026-11 | CAISO, `iso_curtailment_monthly` |
+| 16,082 series, how many share a word, the eighty and their order | `warehouse/thesis/series.py` (`file_catalog`, `narrow`), run by `docs/state/c985/tools/design_thesis_data.py` with no model. A real run also asks a small model for up to twelve words more; the page says so |
+| The seven parts, the eight steps, 3 to 5 minutes, "Live runs are off" | The page's own words (`site/lib/thesis/`) |
+
+The series each niche is drawn with was picked by hand from the eighty. The sentences are written by the page from the series' own values, and
+the page says they are not from a report.
+
+## What was checked on all six
+
+- Stillness with "reduce motion" asked for, a name and a size for every control, one h1, no text under 12 px, no sideways scroll, at 1280 and 390 px:
+  `docs/state/c985/tools/still.mjs`, all pass.
+- AccessLint on each page: the faults it found (two button names, one link known only by its color, one name used twice) are mended.
+- Hallmark's static lint: its gate on focus rings is waived by the brand, which draws the ring for the whole site (`site/app/tokens.css`).
+- Not checked: a real phone, a screen reader, a production build (this laptop cannot make one).
+
 ## For Samuel's ruling
 
 1. **The motion.** `docs/brand.md` section 3 says no motion. This chain's prompt asks for one signature motion on each. Each has a Pause button and

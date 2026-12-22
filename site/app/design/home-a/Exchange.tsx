@@ -104,6 +104,7 @@ export function Exchange({ head, map, regions, hours, demand, links, source }: P
   const step = (d: number) => { setPlay(false); setH((v) => (v + d + hours.length) % hours.length); };
   const when = `${hours[h].slice(0, 10)} ${hours[h].slice(11, 16)} UTC`;
   const btn = "min-h-[44px] min-w-[44px] border border-muted bg-white px-3 text-sm";
+  const slide = (e: { currentTarget: HTMLElement; clientX: number }) => { const r = e.currentTarget.getBoundingClientRect(); setH(Math.min(hours.length - 1, Math.max(0, Math.floor((hours.length * (e.clientX - r.left)) / r.width)))); };
   return (
     <div className="grid gap-x-12 gap-y-6 lg:grid-cols-[336px_minmax(0,1fr)] lg:grid-rows-[auto_1fr]" ref={box}>
       <div>{head}</div>
@@ -116,9 +117,9 @@ export function Exchange({ head, map, regions, hours, demand, links, source }: P
             </select>
           </label>
           <div className="flex gap-2" role="group" aria-label="The hour">
-            <button type="button" className={btn} onClick={() => step(-1)} aria-label="One hour back">&minus;1 h</button>
+            <button type="button" className={btn} onClick={() => step(-1)} aria-label="−1 h, one hour back">&minus;1 h</button>
             <button type="button" className={`${btn} flex-1`} onClick={() => setPlay((v) => !v)} aria-pressed={undefined}>{running ? "Pause" : "Play"}</button>
-            <button type="button" className={btn} onClick={() => step(1)} aria-label="One hour on">+1 h</button>
+            <button type="button" className={btn} onClick={() => step(1)} aria-label="+1 h, one hour on">+1 h</button>
           </div>
           <div className="min-h-[150px] text-sm" aria-live={running ? "off" : "polite"} data-readout="1">
             {focus ? (
@@ -177,12 +178,13 @@ export function Exchange({ head, map, regions, hours, demand, links, source }: P
               );
             })}
           </div>
-          {/* the week, an hour a bar: press one to go there */}
-          <div className="mt-2 flex h-9 items-end gap-px border-b border-ink" role="group" aria-label="The week, one bar an hour">
-            {totals.map((v, i) => <button key={hours[i]} type="button" data-bar="1" tabIndex={-1} aria-label={`${hours[i].slice(0, 10)} ${hours[i].slice(11, 16)} UTC, ${n0(v)} MW`} onClick={() => { setPlay(false); setH(i); }} className="h-full min-w-0 flex-1 bg-transparent p-0"><span className={`block w-full ${i === h ? "bg-accent" : "bg-muted/45"}`} style={{ height: `${(100 * v) / most}%`, marginTop: `${36 * (1 - v / most)}px` }} /></button>)}
+          {/* the week, an hour a bar: press or slide along it to go to an hour; the keyboard has the two hour buttons */}
+          <div className="mt-2 flex h-11 cursor-pointer touch-pan-y items-end gap-px border-b border-ink" aria-hidden="true" data-week="1"
+            onPointerDown={(e) => { setPlay(false); slide(e); }} onPointerMove={(e) => { if (e.buttons) slide(e); }}>
+            {totals.map((v, i) => <span key={hours[i]} className={`block min-w-0 flex-1 ${i === h ? "bg-accent" : "bg-muted/45"}`} style={{ height: `${(82 * v) / most}%` }} />)}
           </div>
           <div className="flex justify-between text-xs text-muted"><span>{hours[0].slice(0, 10)}</span><span>{hours[hours.length - 1].slice(0, 10)}</span></div>
-          <figcaption className="mt-2 max-w-[68ch] text-xs text-muted">{source}</figcaption>
+          <figcaption className="mt-2 max-w-[68ch] text-xs text-muted"><p className="m-0">{source}</p></figcaption>
         </figure>
       </div>
     </div>
