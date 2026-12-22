@@ -1643,6 +1643,10 @@ _A_DAY = re.compile(r"\b(?:\d{1,2} )?(?:January|February|March|April|May|June|Ju
                     r"|\b(?:19|20)\d\d\b|\bwithin \d+ days\b|\bOrder No\. \d+(?:-[A-Z])?|\bMarkets\+")
 
 
+# a ruling of the federal regulator or a court on one project: its size and its deposit are the company's, in the regulator's docket
+RULING = re.compile(r"^(?:FERC|The Federal Energy Regulatory Commission|The (?:US|U\.S\.) Court)\b[^.]*\b(?:denied|refused|rejected|granted|vacated|held)\b")
+
+
 def without_held(what, read=False):
     """The event's words with nothing a held grid measures, "" when nothing is left to tell. A date, a year and an order's number are
     no figures of a grid. Chain 975 (the mender of time to connect v11): of the store's checked events thirteen vanished with no word,
@@ -1656,8 +1660,7 @@ def without_held(what, read=False):
     if not read:
         return ""
     parts = re.split(r"(?<=[.!?]) (?=[A-Z])", what)
-    ruling = re.compile(r"^(?:FERC|The Federal Energy Regulatory Commission|The (?:US|U\.S\.) Court)\b[^.]*\b(?:denied|refused|rejected|granted|vacated|held)\b")
-    kept = [p for p in parts if not (_HELD_NAME.search(p) and fig(p)) or ruling.search(p)]
+    kept = [p for p in parts if not (_HELD_NAME.search(p) and fig(p)) or RULING.search(p)]
     return " ".join(kept) if kept and kept[0] == parts[0] else ""
 
 

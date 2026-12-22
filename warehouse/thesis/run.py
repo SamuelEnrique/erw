@@ -3032,7 +3032,8 @@ def only_confirmed(r, t, ids, log, where):
         # days an order gives are the regulator's, not what a grid measures
         # chain 975 (time to connect try 3: "its projects only in August 2026 and the ... joint process" read as 2026 projects)
         # chain 975 (time to connect try 4: "due within 18 months of the December 2026 law", a law's deadline, beside "PJM began its own in 2026")
-        if HELD_GRID.search(s) and MEASURED.search(re.sub(r"\bwithin (?:\d+|[a-z]+) (?:months?|days?|years?) of the\b|\b(?:in|by|since|until) (?:(?:%s) )?20\d\d\b" % "|".join(MONTHS), " ", s)) and MEASURED.search(re.sub(r"\b(?:(?:\d{1,2} )?(?:%s)|in|by|since|until) 20\d\d\b" % "|".join(MONTHS), " then ", s)) and MEASURED.search(re.sub(r"\b(?:with)?in (?:\d+|sixty|thirty) days\b", "", s) if re.search(r"\b(?:FERC|Commission|court|order(?:ed)?)\b", s) else s):
+        # (the writer of queue try 6: five rulings lost the sentence that names the company and kept "The case turned on ...")
+        if HELD_GRID.search(s) and not ev.RULING.search(s) and MEASURED.search(re.sub(r"\bwithin (?:\d+|[a-z]+) (?:months?|days?|years?) of the\b|\b(?:in|by|since|until) (?:(?:%s) )?20\d\d\b" % "|".join(MONTHS), " ", s)) and MEASURED.search(re.sub(r"\b(?:(?:\d{1,2} )?(?:%s)|in|by|since|until) 20\d\d\b" % "|".join(MONTHS), " then ", s)) and MEASURED.search(re.sub(r"\b(?:with)?in (?:\d+|sixty|thirty) days\b", "", s) if re.search(r"\b(?:FERC|Commission|court|order(?:ed)?)\b", s) else s):
             cut += 1
             lost = i == 0
             log(f"    {where}: a {'sentence' if lost else 'clause'} gives a figure of a grid held for a license ({HELD_GRID.search(s).group(1)}); cut: {s[:140]!r}")
@@ -3352,9 +3353,12 @@ def scaled_twin(text, s, log, where):
     if not scales or not vals:
         return text
     out = []
+    leaving = re.compile(r"\bwithdr[ae]wn?\b|\bwithdrawals?\b|\bleft the queues?\b", re.I)
+    of_leaving = bool(leaving.search(f"{s.get('title') or ''} {s.get('id') or ''}"))
     for i, sent in enumerate(sentences(text)):
         twin = None
-        for m in re.finditer(r"(?<![\w.,-])(\d[\d,]*(?:\.\d+)?)\s*(kW|MW|GW|kWh|MWh|GWh|TWh)\b", sent) if i else ():
+        # (the writers of queue and time to connect try 6: "over 750 GW withdrew" cut as another count of the requests that came in)
+        for m in re.finditer(r"(?<![\w.,-])(\d[\d,]*(?:\.\d+)?)\s*(kW|MW|GW|kWh|MWh|GWh|TWh)\b", sent) if i and (of_leaving or not leaving.search(sent)) else ():
             k = scales.get(m.group(2).lower())
             if k is None:
                 continue
@@ -3771,7 +3775,7 @@ def says_open(text, s, log, where):
     except Exception as exc:      # a table not at hand: the Fact stands as it is
         log(f"    {where}: the share still undecided was not read ({type(exc).__name__})")
         return text
-    if left < 2 or re.search(r"\bneither\b", text):
+    if left < 2 or re.search(r"\bneither\b|\bcan still (?:rise|change)\b|\bundecided\b", text):
         return text
     add = f"Another {left:.1f}% of the {last} MW had neither withdrawn nor begun operating by then, so the share can still rise."
     log(f"    {where}: {add}")
@@ -3787,7 +3791,9 @@ def title_says_open(title, fact, told_before, log, where):
         return title, fact
     if float(m.group(1)) >= 10 and not re.search(r"\b(?:undecided|unresolved|still open)\b", title):
         log(f"    {where}: {m.group(1)}% of its last year is undecided; the title says so")
-        title = f"{title.rstrip('.')}, with {float(m.group(1)):.0f}% of the {m.group(2)} requests still undecided"
+        n_ = float(m.group(1))      # (the writer of queue try 6: a figure in a title, and "of the requests" for a share of their capacity)
+        part_ = next((w for lo, hi, w in ((9, 11, "a tenth"), (18, 23, "about a fifth"), (23, 28, "about a quarter"), (30, 37, "about a third")) if lo <= n_ < hi), f"{n_:.0f}%")
+        title = f"{title.rstrip('.')}, with {part_} of the capacity requested in {m.group(2)} still undecided"
     if any(m.group(0).strip() in t for t in told_before):
         fact = (fact[:m.start()] + fact[m.end():]).strip()
     return title, fact
@@ -4719,6 +4725,11 @@ def held_figure_out_of_title(title, url, log):
     host = (urllib.parse.urlsplit(url or "").hostname or "")
     if not title or not (HELD_GRID.search(title) or HELD_HOSTS.search(host)):
         return title
+    # chain 975 (the writer of queue try 6: "They are batteries of and and a wind farm of", an act of several checked sentences read as a
+    # title): each sentence by itself, and only one that names the grid and is no ruling on a company's own project
+    parts_ = sentences(title)
+    if len(parts_) > 1 or ev.RULING.search(title):
+        return " ".join(p_ if ev.RULING.search(p_) or not HELD_GRID.search(p_) else held_figure_out_of_title(p_, "", log) for p_ in parts_)
 
     def cut(m):
         before = title[:m.start()].split()
@@ -5763,6 +5774,10 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         log(f"    company {p['name']}: its row is as of {p['as_of']}, two years or more before the run, with no round; not a row")
         _ROWS_GONE.append(p["name"])
     players = [p for p in players if p not in old_]
+    aside_ = {x["name"] for x in st_.aside(getattr(r, "store_key", "") or "")["companies"]}
+    for p in [p for p in players if any(set(tb.corp_keys(p["name"])) & set(tb.corp_keys(n_)) for n_ in aside_)]:      # time to connect try 6: Pattern Energy, back from another niche's list
+        log(f"    company {p['name']}: left aside for this niche in aside.json; not a row")
+        players = [q for q in players if q is not p]
     players = st_.stand(players, getattr(r, "store_rows", None), tb.corp_keys, log, asked=m2["incumbents"]["players"], listed=lambda n_: st_.unlisted(r, n_, tb.sec_listed(), tb.corp_keys))      # chain 975: a checked cell stands
     inc_ids = sorted({i for p in players for i in p["sources"]})
     risks = []

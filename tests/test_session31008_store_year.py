@@ -628,7 +628,7 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         say = lambda *_: None      # noqa: E731
         open_ = "Another 21.8% of the 2018 MW had neither withdrawn nor begun operating by then, so the share can still rise."
         title, fact = R.title_says_open("Most requested capacity still withdraws", f"69.9% withdrew. {open_}", [], say, "t")
-        self.assertEqual((title, fact), ("Most requested capacity still withdraws, with 22% of the 2018 requests still undecided", f"69.9% withdrew. {open_}"))
+        self.assertEqual((title, fact), ("Most requested capacity still withdraws, with about a fifth of the capacity requested in 2018 still undecided", f"69.9% withdrew. {open_}"))
         self.assertEqual(R.title_says_open("Less operates", f"8.3% operated. {open_}", [fact], say, "t")[1], "8.3% operated.")
         s = {"unit": "percent", "freq": "annual", "points": [(str(y), v) for y, v in zip(range(2008, 2019), (92.227, 83, 84, 85, 78, 66, 70, 64, 70, 65, 69.9))]}
         self.assertEqual(R.says_high("In 2018 it was 69.9%, against 92.2% in 2008.", s, say, "t"), "In 2018 it was 69.9%, against 92.2% in 2008.")
@@ -739,6 +739,20 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertEqual(R.longer_run("US net crude imports stand below a year earlier", "lower", "the last thirteen weeks"), "US net crude imports fell over the last thirteen weeks from a year before")
         self.assertIsNone(R.longer_run("Exports fell", "higher", "January to September"))
         self.assertIsNone(R.longer_run("Less in September 2026 was sold", "higher", "January to September"))
+
+    def test_a_ruling_on_one_project_keeps_its_sentence(self):
+        import run as R
+        no = lambda *_: None      # noqa: E731
+        t = "FERC denied RWE's complaint against PJM's removal of five projects. They are batteries of 149 and 200 MW and a wind farm of 100 MW."
+        self.assertEqual(R.held_figure_out_of_title(t, "https://www.ferc.gov/x.pdf", no), t)
+        self.assertNotIn("800", R.held_figure_out_of_title("Over 800 New Projects Seek to Connect Under PJM's Process", "https://www.pjm.com/x", no))
+        r = SimpleNamespace(texts_of=lambda ids: ["complaint against removal of its 750 MW project"], sources={})
+        s = "FERC denied Oklo's complaint against the removal of its 750 MW project from PJM's Cycle 01."
+        self.assertEqual(R.only_confirmed(r, s, ["S1"], no, "x"), (s, 0))
+        q = {"id": "erw:x|requested_mw", "title": "capacity requested", "unit": "MW", "points": [("2024", 800000), ("2025", 720000)]}
+        two = "New requests came to 720 GW in 2025. Over 750 GW withdrew in the same year."
+        self.assertEqual(R.scaled_twin(two, q, no, "t"), two)
+        self.assertEqual(SR.owner_words({"owner": "Founded in 2009 by Kenny Habul; its shareholders are not published", "owner_as": ""}), "Founded in 2009 by Kenny Habul; its shareholders are not published.")
 
     def test_the_bound_and_the_day_of_a_round_stay_with_it(self):
         import run as R

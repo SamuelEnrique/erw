@@ -1,0 +1,30 @@
+{
+ "by": "second reader, lng_v14",
+ "day": "2026-12-21",
+ "marks": {
+  "c1.round": {
+   "mark": "wrong",
+   "why": "The page supports the round itself (13 July 2026, USD 500 million, HPS funds as lead investors, usual and customary conditions, for Texas LNG), but it says nothing of a South Korean investment of more than USD 50 billion in Alaska LNG or of its structure; those words stand on another page, Glenfarne's release of 30 September 2026 at alaska-lng.com, which the cell does not cite."
+  },
+  "c2.round": {
+   "mark": "wrong",
+   "why": "The page supports the USD 50 million development capital equity investment by Danaos in Glenfarne Alaska Partners LLC, announced 20 January 2026, but this annual report for 2025, filed in early 2026, cannot say that it is the latest money signed or anything of the South Korean investment of 30 September 2026; the latter stands on another page, Glenfarne's release of that day at alaska-lng.com, which the cell does not cite."
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "p1": {
+   "mark": "wrong",
+   "why": "The page gives the 46.12% minimum, the 22.79% bought on 22 September 2025 and ADNOC's 11.7% of Rio Grande LNG, LLC, but it nowhere says that this company owns Trains 1 to 3 (the company's own statement of 22 October 2025 does), and it says a Global Infrastructure Management affiliate manages only the Train 4 and Train 5 vehicles, not GIP V Velocity Acquisition Partners, L.P., the vehicle of this claim."
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

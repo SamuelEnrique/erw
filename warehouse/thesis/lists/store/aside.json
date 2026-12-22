@@ -118,7 +118,8 @@
   "ranks": [],
   "neighbors": {
    "names": [
-    "AEP Texas"
+    "AEP Texas",
+    "Grid United"
    ],
    "as": "which build the grid's own lines and not a plant's connection"
   }

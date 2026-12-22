@@ -1828,8 +1828,8 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, lng_v13",
-      "day": "2026-12-22"
+      "by": "second reader, lng_v14",
+      "day": "2026-12-21"
      }
     }
    ],
@@ -1840,11 +1840,23 @@
    "read": "2026-12-22",
    "said": "With respect to each project described below that has reached a positive FID, long-term definitive offtake agreements have been secured with third parties for the full initial offtake or generation capacity of the applicable project, other than an SPA with SI Partners for a portion of the offtake from the PA LNG Phase 2 project, which SI Partners intends to resell to third parties",
    "checked": {
-    "by": "second reader, lng_v13",
-    "day": "2026-12-22"
+    "by": "second reader, lng_v14",
+    "day": "2026-12-21"
    },
    "state": {
-    "is": "not known"
+    "is": "still open",
+    "date": "2026-09-30",
+    "what": "Sempra Infrastructure Partners means to sell its part on over time. In September 2026 Sempra Infrastructure signed a contract of 20 years with Petrobras of Brazil for 0.8 million tonnes a year from Phase 2.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/86521/000103220826000054/sre-20260930.htm"
+    ],
+    "said": "an SPA with SI Partners for a portion of the offtake from the PA LNG Phase 2 project, which SI Partners intends to resell to third parties under offtake arrangements it plans to establish from time to time. ... In September 2026, Sempra Infrastructure entered into a definitive, 20-year SPA with Petrobras, a Brazilian energy company, for the offtake of 0.8 Mtpa of LNG from the PA LNG Phase 2 project.",
+    "publisher": "Sempra (Form 10-Q)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v14",
+     "day": "2026-12-21"
+    }
    }
   },
   {
@@ -5350,7 +5362,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-09-30 Port Arthur LNG in Texas has long-term buyers for: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): XRG's Rio Grande deal told only to its January announcement (lng_try5 a)",
   "missing or stale (a reader's lead): Lake Charles suspension, QatarEnergy agreements and Plaquemines commercial operation missing from timeline (lng_try5 a)",
   "missing or stale (a reader's lead): Texas LNG's RWE and Kiewit contracts missing (lng_try5 a)",

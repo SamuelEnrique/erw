@@ -247,7 +247,7 @@
     "class": "debt"
    },
    "gaps": [
-    "status: the second reader marked what was found not found: The page nowhere says that Delfin Midstream is private or unlisted; it says only that Delfin LNG is its wholly owned subsidiary, that no change of control has happened since the notice of July 2018, and that MOL's subsidiary bought 3.18%."
+    "status: no page read says that it is privately held or unlisted: Delfin's release of 3 June 2026, its site, its letter of March 2024 and its filings of July and October 2026 with the Department of Energy"
    ],
    "leads": [
     {
@@ -1422,7 +1422,7 @@
    },
    "round": null,
    "gaps": [
-    "round: the second reader marked what was found wrong: The page does give the USD 500 million of 13 July 2026 led by HPS funds, but it is not the latest: Glenfarne's release of 30 September 2026 (alaska-lng.com newsroom) announces a South Korean investment of over USD 50 billion in its Alaska LNG project, its structure still to be finalised, and this cell counts announced project investments."
+    "round: the second reader marked what was found wrong: The page supports the round itself (13 July 2026, USD 500 million, HPS funds as lead investors, usual and customary conditions, for Texas LNG), but it says nothing of a South Korean investment of more than USD 50 billion in Alaska LNG or of its structure; those words stand on another page, Glenfarne's release of 30 September 2026 at alaska-lng.com, which the cell does not cite."
    ],
    "leads": [],
    "role": {
@@ -2445,18 +2445,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Makes the compressor trains of LNG plants, a market in which the European Commission found it dominant in July 2026. With Chart Industries, the maker of liquefaction equipment whose purchase the Commission then approved on conditions, it would offer all the key components of a liquefaction plant.",
+    "value": "Makes compression, mechanical-drive and power equipment used at LNG plants. Since 16 July 2026 it has owned Chart Industries, a maker of process technology and equipment for handling gases and liquids. To win the European Commission's approval it must sell Chart's process for liquefying gas and its small-scale LNG technology business, which it expects to do in the first quarter of 2027.",
     "pages": [
-     "https://ec.europa.eu/commission/presscorner/api/documents?reference=IP/26/1573&language=en"
+     "https://www.sec.gov/Archives/edgar/data/0001701605/000170160526000035/bkr-20260930.htm"
     ],
-    "said": "The approval is conditional upon full compliance with the commitments offered by Baker Hughes and Chart. ... Both companies are active in the global supply of equipment and technology for the liquefaction of natural gas. ... Together, Baker Hughes and Chart would offer all of the key components needed to set up and operate an LNG liquefaction plant. ... the Commission's investigation found that Baker Hughes holds a dominant position in the market for LNG compressor trains",
-    "publisher": "European Commission",
+    "said": "On July 16, 2026, the Company acquired 100% of the equity interests of Chart, a global leader in the design, engineering, and manufacturing of process technologies and equipment for gas and liquid molecule handling ... IET provides technology solutions and services for mechanical-drive, compression and power-generation applications across the energy industry, including oil and gas, liquefied natural gas (\"LNG\") operations ... the Company committed to the European Commission to dispose of Chart’s Integrated Pre-cooled Single Mixed Refrigerant and small scale LNG process technology business as a condition of obtaining regulatory approval to complete the acquisition of Chart. ... The Company expects to complete the sale in the first quarter of 2027.",
+    "publisher": "Baker Hughes Company (Form 10-Q)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v13",
-     "day": "2026-12-22"
+     "by": "second reader, lng_v14",
+     "day": "2026-12-21"
     },
-    "as_of": "2026-07-10"
+    "as_of": "2026-09-30"
    }
   },
   {
@@ -3194,8 +3194,8 @@
   }
  ],
  "gaps": [
-  "Delfin Midstream Inc.: status: the second reader marked what was found not found: The page nowhere says that Delfin Midstream is private or unlisted; it says only that Delfin LNG is its wholly owned subsidiary, that no change of control has happened since the notice of July 2018, and that MOL's subsidiary bought 3.18%.",
-  "Glenfarne: round: the second reader marked what was found wrong: The page does give the USD 500 million of 13 July 2026 led by HPS funds, but it is not the latest: Glenfarne's release of 30 September 2026 (alaska-lng.com newsroom) announces a South Korean investment of over USD 50 billion in its Alaska LNG project, its structure still to be finalised, and this cell counts announced project investments.",
+  "Delfin Midstream Inc.: status: no page read says that it is privately held or unlisted: Delfin's release of 3 June 2026, its site, its letter of March 2024 and its filings of July and October 2026 with the Department of Energy",
+  "Glenfarne: round: the second reader marked what was found wrong: The page supports the round itself (13 July 2026, USD 500 million, HPS funds as lead investors, usual and customary conditions, for Texas LNG), but it says nothing of a South Korean investment of more than USD 50 billion in Alaska LNG or of its structure; those words stand on another page, Glenfarne's release of 30 September 2026 at alaska-lng.com, which the cell does not cite.",
   "Kimmeridge: round: kimmeridge.com, its releases and its SEC filings name no round of the firm itself, only of its funds and companies",
   "Samsung Heavy Industries: status: a listed company: Samsung Electronics' report for the third quarter of 2026 counts it among its listed holdings. A page that can be read with its ticker was not found: the investor files on samsungshi.com cannot be read, its share page is empty, and global.krx.co.kr answers 403",
   "Samsung Heavy Industries: round: a listed company, so no round applies; see status",
