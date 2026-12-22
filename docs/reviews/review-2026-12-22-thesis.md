@@ -2,7 +2,7 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-**Where it stands at 01:30 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
+**Where it stands at 01:40 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
 of them several times. The best now stand at 6.5 and 7, against a bar of 8 and 8, and no reader has yet said "I would forward
 this". This page changes as each part finishes.
 
@@ -16,7 +16,7 @@ market-report seller. But the page a report cites often holds a bigger fact than
 These are gaps in the store, not in the writing. An agent now reads each of those pages to the end, a second one checks
 every new cell, and the niche is written again.
 
-**Why 6 and not 8 yet.** The last twelve readers opened 50 to 95 pages each and found almost no wrong fact. Four things cost the
+**Why 6 and not 8 yet.** The last twelve readers opened 50 to 95 pages each and found almost no wrong fact. Five things cost the
 points, nearly the same in every niche:
 
 1. **A chart that misses the question.** Home solar's two charts stop on the day the tax credit ended. Curtailment had two charts
@@ -24,7 +24,10 @@ points, nearly the same in every niche:
 2. **The publisher's own headline is absent.** Berkeley Lab says over 750 GW left the queues in 2025. The report gave another
    firm's 733 GW.
 3. **A fact told by half.** Sunrun's fall of 24 percent was told, and its rise of 16 percent on the quarter was not.
-4. **The money section's first sentence was wrong for LNG.** It named a deal of USD 9.75 billion above one of 9.90 billion. That is
+4. **The same fact told several times.** The law's section on grid connection stood in one report four to six times, and a funding
+   round stood both in the money table and in the year's list. Mended in code at 01:33: a deal is told once, unless the line says
+   something the table cannot, and the year's list holds the 16 heaviest events instead of 28.
+5. **The money section's first sentence was wrong for LNG.** It named a deal of USD 9.75 billion above one of 9.90 billion. That is
    mended in code.
 
 **The tool was losing its own checked facts, twice.**
@@ -50,17 +53,17 @@ that no reader saw.
 | Niche | Before | Now | Tries | What holds it down |
 |---|---|---|---|---|
 | Uranium and enrichment | 7 and 7 | 6.5 and 7 | 4 | Today's prices stand far from the 2025 averages they belong beside; too many small events; the money section led by reactor makers |
-| LNG export terminals | 6 and 7 | 6 and 6 | 3 | Fourth report being written, with a chart of what the plants can make |
+| LNG export terminals | 6 and 7 | 6 and 6 | 4 | Fourth report now with its readers |
 | Geothermal | 6 and 6 | 5 and 5 | 2 | Its store is being mended: Fervo's costs and contracts, four private rounds |
 | Renewable gas for transport | 6 and 6 | 6 and 6 | 3 | The price of the fuel credit never drawn; supply never set beside what the law requires. Both now in hand |
-| Time to connect to the grid | 6 and 6 | 6 and 6 | 3 | Fourth report now with its readers |
+| Time to connect to the grid | 6 and 6 | 6 and 5 | 4 | A section of the December law on faster use of existing lines is missing; the law's section on connection is told four to six times; which grids stand behind the wait is not said |
 | EV fast charging | 5 and 5 | 6.5 and 6 | 4 | No use rate or price for the whole country. Paren's free report has both: see the question below |
 | Curtailment, California | 5 and 5 | 6 and 5.5 | 4 | The first open question was false: it says no cause is known for November's rise, and the cited page gives it (full lines). A chart of the causes is now built |
-| Projects that leave the queue | refused | 6 and 6 | 3 | Fourth report now with its readers |
+| Projects that leave the queue | refused | 6 and 6 | 4 | The first half's 245 GW of withdrawals told without its cause; a chart of a flat, noisy line; no chart of yearly withdrawals |
 | Wood pellets | refused | 5 and 5 | 3 | Customs figures by country now drawn, to October 2026; its store is being mended |
 | US crude oil exports (new) | none | 7 and 6.5 | 2 | Who stands behind the port projects; the gap between Brent and US crude, now a chart |
-| Home solar after the tax credit (new) | none | 5 and 5 | 1 | Second report now with its readers |
-| Renewable diesel and biodiesel (new) | none | 6 and 6 | 2 | New report being written, with the price of the credit, which nearly doubled in a year |
+| Home solar after the tax credit (new) | none | 6 and 6 | 2 | A headline on one month (September down 47 percent) when the year so far is 3 percent down; a court ruling told without what it left standing; no permitted source shows the share of leases |
+| Renewable diesel and biodiesel (new) | none | 6 and 6 | 4 | Fourth report now with its readers, with the price of the credit, which nearly doubled in a year. The third was never read: a chart moved under its text |
 
 ## The three new niches, and why
 

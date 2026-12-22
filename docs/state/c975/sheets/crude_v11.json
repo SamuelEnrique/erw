@@ -1,0 +1,31 @@
+{
+ "key": "crude",
+ "niche": "US crude oil exports",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "CruxOCM: what it does in the niche: Sells software that controls the pumps and pressure of liquid pipelines, through the control system a pipeline already has. In its customers' use it cut the commands typed by hand by up to 85%. Human controllers supervise it and can override it at any time. (as of 2026-12-22)",
+   "url": "https://cruxocm.com/products/pipebot",
+   "said": "so your controllers supervise instead of execute. ... Up to 85%Fewer manual commands ... Every command passes through your SCADA/DCS, and operators can override at any time. ... pipeBOT™ is CruxOCM’s closed-loop control software for liquid pipelines. It reads real-time data, executes control actions ... discharge pressure setpoints at mainline pumps ... pump starts and stops"
+  },
+  {
+   "id": "c2.role",
+   "claim": "STAX Engineering: what it does in the niche: Captures the exhaust of ships at berth from barges, tankers among them. In April 2026 it already served tankers in Southern California for Olympus, Shell and MOL Chemical, and agreed to serve TransMontaigne's Martinez and Richmond terminals in Northern California, where the state's rule reaches tankers on 1 January 2027. (as of 2026-04-16)",
+   "url": "https://www.staxengineering.com/stax-hub/stax-engineering-transmontaigne-exclusive-agreement/",
+   "said": "Agreement helps advance tanker compliance ahead of CARB’s Jan. 1, 2027 Northern California at-berth deadline ... STAX will service vessels calling at TransMontaigne’s Martinez and Richmond facilities, ensuring compliance with the Jan. 1, 2027 deadline for tanker vessels under the California Air Resources Board’s (CARB) At-Berth Regulation. ... STAX’s signature green barges have become a familiar presence across California ports, capturing emissions from vessels at berth. ... STAX already services tankers in Southern California for partners such as Olympus, Shell, and MOL Chemical"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2025-04-17: The US Trade Representative set port fees on Chinese ships, at USD 0 for the first 180 days, and left out of the fee on Chinese-built ships any that arrive empty. Ships owned or run by Chinese companies pay under a separate fee.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-04-23/html/2025-06927.htm",
+   "said": "Certain Chinese-built vessels are not subject to the fee, including: ... vessels arriving empty or in ballast ... with the initial fee set at $0 for the first 180 days from the date of determination (that is, until October 14, 2025). ... a vessel operated by a Chinese entity or owned by a Chinese entity, will be subject to the fee imposed under Annex I. (4) A vessel may be subject to Annex II when Annex I and Annex III do not apply. ... Effective as of April 17, 2025, a fee in the amount of $0 per net ton for the arriving vessel."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"The US Trade Representative set port fees on Chinese ships, at USD 0 for the first 180 days, and left out of the fee on Chinese-built ships any that arrive empty. Ships owned or run by Chinese companies pay under a separate fee.\" was followed on 2026-11-06: All the fees are suspended through 9 January 2027, and no one owes them meanwhile.",
+   "url": "https://ustr.gov/sites/default/files/files/Issue_Areas/Enforcement/Section%20301/USTR%20Section%20301%20Ships%20FRN%20Further%20Suspension.pdf",
+   "said": "taken in this investigation are further ... suspended through 11:59 p.m. Eastern ... Time on January 9, 2027. ... During the suspension period, no ... party will accrue liability for or be ... required to pay the fees on maritime ... transport services under Annexes I, II"
+  }
+ ]
+}
