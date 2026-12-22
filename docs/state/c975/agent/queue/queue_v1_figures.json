@@ -31,36 +31,6 @@
    "variable": "cohort_operating_mw_pct"
   },
   {
-   "name": "ac",
-   "t": "T1",
-   "table": "queue_outcomes_annual",
-   "by": "year",
-   "how": "value",
-   "times": 1,
-   "entity": "queue:us:all",
-   "variable": "cohort_active_mw_pct"
-  },
-  {
-   "name": "su",
-   "t": "T1",
-   "table": "queue_outcomes_annual",
-   "by": "year",
-   "how": "value",
-   "times": 1,
-   "entity": "queue:us:all",
-   "variable": "cohort_suspended_mw_pct"
-  },
-  {
-   "name": "wdreq",
-   "t": "T1",
-   "table": "queue_outcomes_annual",
-   "by": "year",
-   "how": "value",
-   "times": 1,
-   "entity": "queue:us:all",
-   "variable": "cohort_withdrawn_requests_pct"
-  },
-  {
    "name": "dated",
    "t": "T1",
    "table": "queue_outcomes_annual",
@@ -69,16 +39,6 @@
    "times": 0.001,
    "entity": "queue:us:all",
    "variable": "withdrawn_dated_mw"
-  },
-  {
-   "name": "datedn",
-   "t": "T1",
-   "table": "queue_outcomes_annual",
-   "by": "year",
-   "how": "value",
-   "times": 1,
-   "entity": "queue:us:all",
-   "variable": "withdrawn_dated_requests"
   },
   {
    "name": "implied",
@@ -233,16 +193,6 @@
    "variable": "cohort_withdrawn_mw_pct"
   },
   {
-   "name": "erop",
-   "t": "T1",
-   "table": "queue_outcomes_annual",
-   "by": "year",
-   "how": "value",
-   "times": 1,
-   "entity": "queue:ercot:all",
-   "variable": "cohort_operating_mw_pct"
-  },
-  {
    "name": "eract",
    "t": "T1",
    "table": "queue_outcomes_annual",
@@ -307,16 +257,6 @@
    "times": 1,
    "entity": "queue:caiso:all",
    "variable": "cohort_withdrawn_mw_pct"
-  },
-  {
-   "name": "caop",
-   "t": "T1",
-   "table": "queue_outcomes_annual",
-   "by": "year",
-   "how": "value",
-   "times": 1,
-   "entity": "queue:caiso:all",
-   "variable": "cohort_operating_mw_pct"
   },
   {
    "name": "caact",
@@ -385,16 +325,6 @@
    "variable": "cohort_withdrawn_mw_pct"
   },
   {
-   "name": "weop",
-   "t": "T1",
-   "table": "queue_outcomes_annual",
-   "by": "year",
-   "how": "value",
-   "times": 1,
-   "entity": "queue:west:all",
-   "variable": "cohort_operating_mw_pct"
-  },
-  {
    "name": "weact",
    "t": "T1",
    "table": "queue_outcomes_annual",
@@ -459,16 +389,6 @@
    "times": 1,
    "entity": "queue:southeast:all",
    "variable": "cohort_withdrawn_mw_pct"
-  },
-  {
-   "name": "seop",
-   "t": "T1",
-   "table": "queue_outcomes_annual",
-   "by": "year",
-   "how": "value",
-   "times": 1,
-   "entity": "queue:southeast:all",
-   "variable": "cohort_operating_mw_pct"
   },
   {
    "name": "seact",
@@ -545,16 +465,6 @@
    "times": 1,
    "entity": "queue:caiso:all",
    "variable": "cohort_active_requests"
-  },
-  {
-   "name": "careqwp",
-   "t": "T1",
-   "table": "queue_outcomes_annual",
-   "by": "year",
-   "how": "value",
-   "times": 1,
-   "entity": "queue:caiso:all",
-   "variable": "cohort_withdrawn_requests_pct"
   },
   {
    "name": "in_all",
@@ -867,36 +777,6 @@
    "variable": "median_months"
   },
   {
-   "name": "durn",
-   "t": "T3",
-   "table": "interconnection_durations_summary",
-   "by": "year",
-   "how": "value",
-   "times": 1,
-   "entity": "lbnl_durations:us",
-   "variable": "projects"
-  },
-  {
-   "name": "dur25",
-   "t": "T3",
-   "table": "interconnection_durations_summary",
-   "by": "year",
-   "how": "value",
-   "times": 1,
-   "entity": "lbnl_durations:us",
-   "variable": "p25_months"
-  },
-  {
-   "name": "dur75",
-   "t": "T3",
-   "table": "interconnection_durations_summary",
-   "by": "year",
-   "how": "value",
-   "times": 1,
-   "entity": "lbnl_durations:us",
-   "variable": "p75_months"
-  },
-  {
    "name": "r2a",
    "t": "T4",
    "table": "interconnection_phases_annual",
@@ -905,16 +785,6 @@
    "times": 1,
    "entity": "queue:us:all",
    "variable": "request_to_agreement_median_months"
-  },
-  {
-   "name": "a2o",
-   "t": "T4",
-   "table": "interconnection_phases_annual",
-   "by": "year",
-   "how": "value",
-   "times": 1,
-   "entity": "queue:us:all",
-   "variable": "agreement_to_operation_median_months"
   },
   {
    "name": "cwn",
@@ -935,16 +805,6 @@
    "times": 0.001,
    "entity": "iso_queue:caiso",
    "variable": "withdrawn_mw"
-  },
-  {
-   "name": "ccn",
-   "t": "T5",
-   "table": "iso_queue_snapshot_summary",
-   "by": "year",
-   "how": "value",
-   "times": 1,
-   "entity": "iso_queue:caiso",
-   "variable": "completed_count"
   },
   {
    "name": "lla",
@@ -1005,16 +865,6 @@
    "times": 0.001,
    "entity": "interconnection_agreements:us",
    "variable": "mw_signed"
-  },
-  {
-   "name": "iaact",
-   "t": "T9",
-   "table": "interconnection_agreements_by_grid",
-   "by": "year",
-   "how": "value",
-   "times": 0.001,
-   "entity": "interconnection_agreements:us",
-   "variable": "active_mw"
   }
  ],
  "sums": [
@@ -1051,22 +901,6 @@
    }
   },
   {
-   "name": "open25",
-   "figure": "2,404",
-   "what": "GW active and suspended at the end of 2024",
-   "how": "a+b",
-   "in": {
-    "a": [
-     "active",
-     "2024"
-    ],
-    "b": [
-     "susp",
-     "2024"
-    ]
-   }
-  },
-  {
    "name": "allin",
    "figure": "3,007",
    "what": "GW in the queue at some time in 2025: active and suspended at the end of 2024, and the year's new requests",
@@ -1082,34 +916,6 @@
     ],
     "c": [
      "entered",
-     "2025"
-    ]
-   }
-  },
-  {
-   "name": "close25",
-   "figure": "2,199",
-   "what": "GW active and suspended at the end of 2025, worked out from the flows",
-   "how": "a+b+c-d-e",
-   "in": {
-    "a": [
-     "active",
-     "2024"
-    ],
-    "b": [
-     "susp",
-     "2024"
-    ],
-    "c": [
-     "entered",
-     "2025"
-    ],
-    "d": [
-     "implied",
-     "2025"
-    ],
-    "e": [
-     "online",
      "2025"
     ]
    }
@@ -2248,22 +2054,6 @@
     "m": [
      1000000,
      "dollars in a million"
-    ]
-   }
-  },
-  {
-   "name": "auck",
-   "figure": "10.5",
-   "what": "USD per kW, the same price",
-   "how": "a/w",
-   "in": {
-    "a": [
-     10500,
-     "S6"
-    ],
-    "w": [
-     1000,
-     "kW in a MW"
     ]
    }
   },
