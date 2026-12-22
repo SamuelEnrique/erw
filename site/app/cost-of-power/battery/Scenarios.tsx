@@ -410,9 +410,10 @@ export function Scenarios({ x, carbon = null, carbonMarginal = null, carbonOn = 
         if (!at.ok) return { v: "not held", raw: null, note: carbon ? at.why : "not built for this battery: the CO2 file holds ERCOT and CAISO, at 2, 4 and 8 hours, under both strategies" };
         const out = at.cell.days_out_list;
         const days = at.cell.days_out ? `over ${at.cell.days_carbon} of ${at.cell.days_solved} days; left out, no intensity held: ${out.slice(0, 4).join(", ")}${out.length > 4 ? ` and ${out.length - 4} more` : ""}` : `over all ${at.cell.days_solved} days solved`;
+        // session 30017 (row BW26): B less A is the difference of the two printed figures, as the Decisions record writes it
         // session 15005 (FW14): A and B with one round trip and one cycle limit share one dispatch, so no difference to find
         const same = cols.a.y.rte === cols.b.y.rte && cols.a.y.cycles === cols.b.y.cycles;
-        const diff = c.p === "b" && co2a.ok ? (same ? "the same dispatch as A, so the same CO2; " : `B less A: ${tons(at.t - co2a.t, true)} t; `) : "";
+        const diff = c.p === "b" && co2a.ok ? (same ? "the same dispatch as A, so the same CO2; " : `B less A: ${tons(Math.round(at.t) - Math.round(co2a.t), true)} t; `) : "";
         return { v: `${tons(at.t)} t`, raw: Math.round(at.t * 1000) / 1000, note: `${diff}${days}` };
       }),
       row("co2m", "CO2 avoided at the marginal rate, last twelve months", `metric tons, for ${size}, at EPA AVERT's marginal rate (2023 fleet) for the hour of day and month; negative: added`,
@@ -420,7 +421,7 @@ export function Scenarios({ x, carbon = null, carbonMarginal = null, carbonOn = 
           const at = c.p === "a" ? co2ma : co2mb;
           if (!at.ok) return { v: "not held", raw: null, note: carbonMarginal ? at.why : "not built for this battery: the marginal file holds ERCOT and CAISO, at 2, 4 and 8 hours, under both strategies" };
           const same = cols.a.y.rte === cols.b.y.rte && cols.a.y.cycles === cols.b.y.cycles;
-          const diff = c.p === "b" && co2ma.ok ? (same ? "the same dispatch as A, so the same CO2; " : `B less A: ${tons(at.t - co2ma.t, true)} t; `) : "";
+          const diff = c.p === "b" && co2ma.ok ? (same ? "the same dispatch as A, so the same CO2; " : `B less A: ${tons(Math.round(at.t) - Math.round(co2ma.t), true)} t; `) : "";
           return { v: `${tons(at.t)} t`, raw: Math.round(at.t * 1000) / 1000, note: `${diff}over the same ${at.cell.days_carbon} of ${at.cell.days_solved} days as the average row` };
         })] : []),
   ];
