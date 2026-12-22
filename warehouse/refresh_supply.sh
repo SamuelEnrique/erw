@@ -69,8 +69,12 @@ fi
   warehouse/output/eia_basin_production_monthly.csv warehouse/output/cftc_cot_positions.csv $CLEARED $LOADS
 # the fuel burn needs the hourly generation workbooks; where none is held (or the build with them fails), the page is
 # built without them and page_keep.py keeps the held fuel burn rows as they were
-if [ "${SUPPLY_NO_BURN:-0}" = "1" ] || [ -z "$(find warehouse/raw/eia930_emissions -name '*.xlsx' 2>/dev/null | head -n 1)" ]; then
+# Session 30034 (chain 970, row C990-24): California's fuel burn also reads caiso_fuel_supply_history (session 11407), which
+# the runner does not hold. The build with the burn failed there on every Saturday from 21 November, and the build
+# without it never ran: health.py returns 0 on a failed step unless it is told --strict, so the "||" saw no failure and
+# the page stood at 17 November. The table is asked for here, and the fallback now sees a failure
+if [ "${SUPPLY_NO_BURN:-0}" = "1" ] || [ ! -f warehouse/output/caiso_fuel_supply_history.csv ] || [ -z "$(find warehouse/raw/eia930_emissions -name '*.xlsx' 2>/dev/null | head -n 1)" ]; then
   "$PY" warehouse/health.py run --step "supply_page" -- "$PY" warehouse/derived/page_keep.py supply --no-burn
 else
-  "$PY" warehouse/health.py run --step "supply_page" --retries 0 -- "$PY" warehouse/derived/page_keep.py supply     || "$PY" warehouse/health.py run --step "supply_page without the fuel burn" -- "$PY" warehouse/derived/page_keep.py supply --no-burn
+  "$PY" warehouse/health.py run --strict --step "supply_page" --retries 0 -- "$PY" warehouse/derived/page_keep.py supply     || "$PY" warehouse/health.py run --step "supply_page without the fuel burn" -- "$PY" warehouse/derived/page_keep.py supply --no-burn
 fi
