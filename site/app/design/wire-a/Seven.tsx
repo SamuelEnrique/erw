@@ -1,0 +1,20 @@
+"use client";
+// Chain 985 (session 33032), Grid network direction A: seven grids, a bar each for what it sends out or takes in at the hour, and its whole week as a line.
+import { useRef } from "react";
+import { Note, Say, Slide, useRun } from "../_lib/stage";
+import { GRID, gw, lower, when, type NetW } from "../_lib/next";
+
+export function Seven({ net, from }: { net: NetW; from: string }) {
+  const N = 167, box = useRef<HTMLDivElement>(null), run = useRun(box, N, 9000), i = run.at, sum = (g: string) => Array.from({ length: N + 1 }, (_, h) => Object.values(net[g].with).reduce((s, v) => s + (v[h] ?? 0), 0)), rows = Object.keys(GRID).map((g) => ({ g, v: sum(g), n: 0 })).map((r) => ({ ...r, n: r.v.reduce((s, q) => s + q, 0) / r.v.length })).sort((a, b) => b.n - a.n), all = rows.flatMap((r) => r.v), hi = Math.max(...all), lo = Math.min(...all), pos = (q: number) => (100 * (q - lo)) / (hi - lo), up = rows.reduce((a, r) => (r.v[i] > a.v[i] ? r : a), rows[0]), dn = rows.reduce((a, r) => (r.v[i] < a.v[i] ? r : a), rows[0]), w = when(from, i);
+  return (
+    <div ref={box}>
+      <div className="min-h-[182px] sm:min-h-[90px]"><Say wide={60}>{w.day} at {w.hour}, <span className="text-accent">{lower(GRID[up.g])}</span> sent out {gw(up.v[i])} GW net, the most of the seven; <span className="text-accent">{lower(GRID[dn.g])}</span> took in {gw(dn.v[i])}.</Say></div>
+      <div className="mt-3 border-t border-ink">{rows.map(({ g, v }) => (
+        <div key={g} className="grid grid-cols-[minmax(0,1fr)_64px] items-center gap-x-4 border-b border-rule py-2 sm:grid-cols-[170px_minmax(0,1fr)_64px_250px]"><span className="text-base" style={{ fontWeight: g === up.g || g === dn.g ? 700 : 400 }}>{GRID[g]} <span className="text-xs font-normal text-muted">{net[g].grid}</span></span><span aria-hidden="true" className="relative order-last col-span-2 mt-2 block sm:order-none sm:col-span-1 sm:mt-0" style={{ height: 26 }}><span className="absolute inset-y-0 block" style={{ left: `${pos(Math.min(0, v[i]))}%`, width: `${Math.abs(pos(v[i]) - pos(0))}%`, background: v[i] >= 0 ? "var(--color-accent)" : "var(--color-ink)" }} /><span className="absolute block bg-ink" style={{ left: `${pos(0)}%`, top: -4, bottom: -4, width: 1 }} /></span><span className="text-right font-mono text-base tabular-nums">{v[i] >= 0 ? "+" : "-"}{gw(v[i])}</span>
+          <span className="relative hidden sm:block" style={{ height: 34 }}><svg viewBox="0 0 167 100" preserveAspectRatio="none" role="img" aria-label={`${GRID[g]} over the week: ${gw(Math.min(...v))} to ${gw(Math.max(...v))} GW, ${v.reduce((s, q) => s + q, 0) >= 0 ? "out" : "in"} on the whole`} className="absolute inset-0 h-full w-full"><line x1="0" x2="167" y1={100 - pos(0)} y2={100 - pos(0)} stroke="#CFC5B4" vectorEffect="non-scaling-stroke" /><path d={`M${v.map((q, h) => `${h},${100 - pos(q)}`).join("L")}`} fill="none" stroke="#CFC5B4" strokeWidth={1.5} vectorEffect="non-scaling-stroke" /><path d={`M${v.slice(0, i + 1).map((q, h) => `${h},${100 - pos(q)}`).join("L")}`} fill="none" stroke="var(--color-ink)" strokeWidth={1.8} vectorEffect="non-scaling-stroke" /></svg></span></div>))}</div>
+      <p className="m-0 mt-2 flex flex-wrap gap-x-6 text-sm"><span className="flex items-center gap-2"><span aria-hidden="true" className="inline-block bg-accent" style={{ width: 12, height: 12 }} />sends out</span><span className="flex items-center gap-2"><span aria-hidden="true" className="inline-block bg-ink" style={{ width: 12, height: 12 }} />takes in</span><span className="text-muted">GW<span className="hidden sm:inline">; at the right, the week</span></span></p>
+      <Slide run={run} now={`${w.day} ${w.date}, ${w.hour}`}><span className="inline-block w-[196px]"><strong>{w.day}</strong> {w.date}, {w.hour}</span></Slide>
+      <Note>Metered power over all of a grid&apos;s borders, what went out less what came in, 12 to 19 December 2026, the newest whole week held. Eastern time. A border between two of the seven is in both rows. Metered flow, not contracts. Source: EIA, Form 930; table eia930_all_interchange.</Note>
+    </div>
+  );
+}
