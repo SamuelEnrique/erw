@@ -7,7 +7,7 @@ reads and tests, and builds nothing that lands. Branch `wip/c995-judgment` only,
 install, no build, never the whole test suite. Model spend: USD 0 (no model API; the readers are agents of this
 session).
 
-**If this window stops here:** (12:34, 22 December) All four parts are written and pushed. A and B: `docs/reviews/review-2026-12-22-thesis-judgment.md` (evidence `docs/state/c995/part_a_account.md`). C: `docs/reviews/research-editor-proposal-2026-12-22.md`. D: `docs/reviews/review-2026-12-22-strangers.md`. The session report: `docs/state/c995/report.md`, with what is for Samuel's ruling and a "To finish" for another window. Nothing is running. What could still be done with the hours left: the other ten niches written by an agent under `docs/state/c995/agent_writer_brief.md`, a reader of the LNG report alone to confirm its 8s, and part D read again when the audit's pictures reach its branch. To push: `bash docs/state/c995/push.sh` from the worktree's root.
+**If this window stops here:** (12:34, 22 December) All four parts are written and pushed. A and B: `docs/reviews/review-2026-12-22-thesis-judgment.md` (evidence `docs/state/c995/part_a_account.md`). C: `docs/reviews/research-editor-proposal-2026-12-22.md`. D: `docs/reviews/review-2026-12-22-strangers.md`. The session report: `docs/state/c995/report.md`, with what is for Samuel's ruling and a "To finish" for another window. Running since 12:36, as a check of the page's own doubts and not yet in it: four readers who each read one agent-written report alone (LNG and EV, `docs/state/c995/solo_brief.md`, verdicts to `docs/state/c995/verdicts/*_solo*.md`), and two more agent writers on the tool's weakest niches (geothermal, wood pellets, to `docs/state/c995/agent/`). If they are lost, the four parts stand as pushed. To push: `bash docs/state/c995/push.sh` from the worktree's root.
 
 ## The four parts
 
@@ -32,6 +32,8 @@ session).
 | 11:34 | Part D is read at second hand: the audit, its 72 reads and the pages' words in the site's source. No picture was seen | The audit's pictures are on the laptop and not in its branch; this window may not build the site. The list says so at its head |
 | 11:36 | A third experiment was added to part A: two agents that had seen no verdict write an LNG and an EV charging report from the store under a written brief | The hand-written reports were written by a reader of 112 verdicts. Whether a fresh agent with a brief does as well is what decides the recommendation, and what gives a token cost |
 | 11:43 | The gates were revised once after the first three appliers (`gates_v2.md`), and three fresh appliers read the same forty | The first version refused one of Samuel's two liked posts and cut the divorce line from the other. The second version was fitted after seeing that, which the proposal says |
+| 12:36 | With the four parts pushed, two checks of the page's own doubts were begun: the two agent-written reports read alone by two fresh readers each, and two more niches (geothermal, the tool's lowest at 5 and 5; wood pellets, the smallest store) written by an agent | A score moves with what is read beside it, and Samuel's bar is of a report read alone. Four niches are few, and none was a weak one |
+| 12:36 | The writer's brief now says that "session" is barred only as a word for this project's work | The EV writer had replaced "charging session" throughout |
 
 ## Steps
 

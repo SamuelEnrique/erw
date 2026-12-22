@@ -74,7 +74,7 @@ must be there.
   amounts. Dates in full. No em dashes anywhere. No hype, no advice, no forecast, no ranking of companies, no
   recommendation: state and compare.
 - Say a fact once, in the place it belongs, and refer to it elsewhere by section.
-- Never speak of your own workings in the report: not "the store", "the tool", "the notes", "the brief", "session",
+- Never speak of your own workings in the report: not "the store", "the tool", "the notes", "the brief", a work "session" of this project (the word is free in its ordinary senses, such as a charging session or a session of a legislature),
   nor any rule you were given. Where you must say where a limit comes from, say "the pages read for this report".
 - The second line of the file is exactly: `Geography <the niche's geography> | written 22 December 2026 | <N> sources
   cited | every figure is from a cited page or an ERW table; a figure marked "arithmetic" is worked out here from cited
