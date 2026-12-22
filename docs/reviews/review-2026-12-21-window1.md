@@ -104,3 +104,7 @@ Each can be undone with one commit, or as said.
 22. **The project map's table leaves out the queues of MISO and NYISO on every machine,** as GitHub's runner already did: requests to MISO
     are paused, and NYISO grants no reuse. SPP's and ISO-NE's are back in it, after eight days without. Undo: `LEFT_OUT` in
     `warehouse/derived/energy_projects.py`.
+23. **Fourteen more finished folders on the data machine were thinned**, since the drive ran short (your ruling 23): 22 GB freed, nothing
+    lost. `git sparse-checkout disable` in a folder brings its files back.
+24. **Three pages no longer say we lack what we hold:** prices of three grids and two policy tables now read "license needed" (MISO: "paused
+    while terms are reviewed"). Undo: revert session 30027.

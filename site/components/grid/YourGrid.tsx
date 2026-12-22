@@ -5,7 +5,7 @@ import { Cite } from "@/components/Cite";
 import { InlineSpark } from "@/components/InlineSpark";
 import { LineChart, type Line } from "@/components/LineChart";
 import { Num, heldBy } from "@/components/Num";   // session 1898: heldBy, the news section held whole
-import { LICENSE_NEEDED, licenseHeldRow, licenseTitle } from "@/lib/license";   // session 9811
+import { LICENSE_NEEDED, licenseGridTitle, licenseHeldGrid, licenseHeldRow, licenseTitle } from "@/lib/license";   // session 9811
 import { Section } from "@/components/Section";
 import { ShareBar } from "@/components/ShareBar";
 import { StackedArea } from "@/components/StackedArea";
@@ -306,6 +306,12 @@ function Clean({ g, d, reviewer }: { g: GridConfig; d: GridData; reviewer: boole
 function Cost({ g, d }: { g: GridConfig; d: GridData }) {
   const T = "price_board_latest", TP = "price_board_peak_offpeak";
   if (!g.prices_public) return <NotYet what={`${g.iso}'s prices: ${(g.prices_note ?? "not public here").replace(/[.]$/, "")}`} where={`${g.iso} publishes them`} href={g.prices_url ?? "https://www.eia.gov/electricity/wholesale/"} />;
+  // session 30027: ISO-NE's, NYISO's and MISO's prices are held and not shown; the line said they were not in the warehouse
+  if (!d.prices.length && licenseHeldGrid(g.iso)) return (
+    <p className="border border-dashed border-rule bg-panel px-3 py-2 text-sm text-muted" role="status" data-license-held={`${g.iso}'s hub prices`} title={g.iso === "MISO" ? undefined : licenseGridTitle(g.iso)}>
+      {g.iso}&apos;s hub prices: {g.iso === "MISO" ? "paused while terms are reviewed" : LICENSE_NEEDED}.
+    </p>
+  );
   if (!g.hub || !d.prices.length) return <NotYet what={`${g.iso}'s hub prices`} where="EIA summarizes wholesale prices" href="https://www.eia.gov/electricity/wholesale/" />;
   const daMean = latestOf(d.prices, "da_latest_day_mean"), rtMean = latestOf(d.prices, "rt_latest_day_mean"), avg30 = latestOf(d.prices, "da_avg_30d");
   const daily = d.prices.filter((r) => r.variable === "da_daily_mean").sort((a, b) => a.ts_utc.localeCompare(b.ts_utc));
