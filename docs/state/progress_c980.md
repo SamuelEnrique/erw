@@ -8,7 +8,8 @@ are subagents of this session. This window lands nothing: each finished part is 
 **If this window stops here:** take the worktree `erw-c980` (or make it again from `origin/wip/c980-map-load`) and go on
 with the first part below not marked done. **Samuel's Christmas pick comes first**: look for it on
 `docs/reviews/review-2026-12-22-christmas.md` (this branch and main) or in a message; then the 10-second film (motion from the
-first frame), square and 9:16, and a thumbnail. Every part of the brief, A to H, is done; only the film waits.
+first frame), square and 9:16, and a thumbnail. Parts A to H, J and K are done; the film (I) waits. After Samuel's numbers on `docs/reviews/review-2026-12-22-findings.md`, the approved findings
+still need their entries in `site/data/findings/daily/findings.json`, which no part of the brief asks for yet.
 
 | Part | State |
 |---|---|
@@ -21,8 +22,19 @@ first frame), square and 9:16, and a thumbnail. Every part of the brief, A to H,
 | F. The benchmark, 150 questions, `docs/benchmark/` | done (C980-5): 150 keys, all agreed by a second reader; no model asked |
 | G. The ERW connector, `connector/` | first version done (C980-6): four tools, 16 tests, ten benchmark questions answered |
 | H. Twelve January posts, `docs/reviews/review-2026-12-22-posts.md` | done (C980-7): twelve stills, seven rounds of readers; six are advised, six are reserves |
+| I. The Christmas film | waits for Samuel's pick of 1, 2 or 3 on `docs/reviews/review-2026-12-22-christmas.md`; not there at 21:59 UTC, 22 December |
+| J. Findings for the Research page, `docs/reviews/review-2026-12-22-findings.md` | done (C980-8): thirty ranked, each with its still; sixteen are advised; waits for Samuel's numbers |
+| K. The benchmark's hostile reader | done (C980-9): twenty charged, five dropped, fifteen mended; 145 questions stand |
 
 ## State, newest first
+
+- Session 32009, part K, 22 December: two hostile readers (grid, statistics) charged twenty questions; `docs/benchmark/third_reader.csv`
+  has each charge and what was done. A blind reader then worked the 23 reworded questions and all 23 agreed. The first page given to
+  the hostile readers stopped at question 21 by a fault in my script; both read the full set afterwards. The live rows the keys were
+  worked from are in `runs/c980/bench/` (not in git); `build.py --pull <folder>` makes them again.
+- Session 32008, part J, 22 December: 42 questions, 37 candidates, thirty kept. Everything is in `docs/state/c980/findings/`. Order of the scripts:
+  `figures.py`, `objections.py`, the second route (`check.sh`, `check_rows.py`, `check_objections.py`), `words.py`, `still.sh`, `page.py`.
+  Eleven readings by fresh readers and markers (`marks.py`). Two findings changed when their hardest objection was worked: the power bill and the wind states.
 
 - Session 32007, part H, 22 December: `docs/reviews/review-2026-12-22-posts.md`. Showing readers the finished pictures, not only
   the titles, found faults the titles hid: two overlapping coal maps, equal percentages in different colors, parts that did not
