@@ -2,7 +2,7 @@
 
 Drawn from `warehouse/metadata/variables/` by `warehouse/codebook/build_docs.py`; never written by hand. The column names many tables share (`ts_utc`, `value`, `entity` and the others) are defined once in [`_shared.yaml`](../../warehouse/metadata/variables/_shared.yaml) and in the [index](README.md).
 
-**What the family holds.** 109 public tables (10 entities, 7 events, 92 series; tiers: 4 derived, 105 source); 109 documented in full.
+**What the family holds.** 110 public tables (10 entities, 7 events, 93 series; tiers: 5 derived, 105 source); 110 documented in full.
 
 - [`abs_suriname_electricity_annual`](#abs_suriname_electricity_annual): One year's value of one Suriname electricity measure (EBS's demand by category, net generation, net consumption or capacity, or a Staatsolie plant's generation), from the statistics office's Environment Statistics Publication.
 - [`aedg_alaska_generation_monthly`](#aedg_alaska_generation_monthly): One Alaska service area's electricity generation from one fuel in one month, from the Alaska Energy Data Gateway.
@@ -83,6 +83,7 @@ Drawn from `warehouse/metadata/variables/` by `warehouse/codebook/build_docs.py`
 - [`predict_price_forecasts`](#predict_price_forecasts): One place's ERW forecast of its grid hub's day-ahead price for one UTC hour of a target day, as the forecast was made on its day (a model's output, not a published figure).
 - [`price_congestion_hourly`](#price_congestion_hourly): One part of the day-ahead price at one hub or load zone for one hour, as SPP or CAISO splits it.
 - [`price_congestion_monthly`](#price_congestion_monthly): One hub or load zone in one month, the means of its day-ahead price parts; derived from price_congestion_hourly.
+- [`queue_outcomes_annual`](#queue_outcomes_annual): One measure of one grid's interconnection requests in one year: by the year they entered (cohort_...), or by the year they were withdrawn (withdrawn_dated_...).
 - [`ree_spain_balance_monthly`](#ree_spain_balance_monthly): One month's value of one series of Spain's electrical energy balance (generation by technology, storage, exchanges, demand at busbars), from Red Electrica's REData.
 - [`rrc_lease_production_monthly`](#rrc_lease_production_monthly): One Texas Railroad Commission lease's reported production of oil, casinghead gas, gas or condensate in Martin County in one month.
 - [`rte_eco2mix_france_halfhourly`](#rte_eco2mix_france_halfhourly): France's consumption, production from one source or net physical exchanges in one half hour, from RTE's eco2mix national files.
@@ -3388,6 +3389,67 @@ Variables (7):
 | `hours_held` | Hours of the month held, count | count | 326 | 2023-08-01T00:00:00Z | 2026-11-01T00:00:00Z |
 | `lmp_mean` | Mean day-ahead LMP over the hours held, USD/MWh | USD/MWh | 326 | 2023-08-01T00:00:00Z | 2026-11-01T00:00:00Z |
 | `loss_mean` | Mean loss part, USD/MWh | USD/MWh | 326 | 2023-08-01T00:00:00Z | 2026-11-01T00:00:00Z |
+
+### `queue_outcomes_annual`
+
+One measure of one grid's interconnection requests in one year: by the year they entered (cohort_...), or by the year they were withdrawn (withdrawn_dated_...).
+
+Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: derived. Rows read on 2026-12-22: 1917.
+
+- **Time:** ts_utc is 1 January of the year at 00:00:00Z (freq P1Y): the year of entry or of withdrawal, as the variable says.
+- **Revisions:** Rewritten whole by each run (write_snapshot). vintage is not filled.
+- **Source:** erw:queue_outcomes_annual ERW derived table (docs/methods/queue_outcomes.md) (https://github.com/SamuelEnrique/erw/blob/main/docs/methods/queue_outcomes.md)
+- **Source:** lbnl:queued_up Lawrence Berkeley National Laboratory and GridTracker, Queued Up: 2026 Edition data file (https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics)
+- **Method note:** [`docs/methods/queue_outcomes.md`](../methods/queue_outcomes.md)
+- **Cite as:** Berkeley Lab. Via the Energy Research Warehouse (ERW), table `queue_outcomes_annual`.
+
+| Column | Label | Unit | Type | Values | Empty cells |
+|---|---|---|---|---|---|
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: queue:<grid>:all, the grids us, ercot, caiso, west and southeast (the last two outside the grid operators) | none | text | queue:caiso:all, queue:ercot:all, queue:southeast:all, queue:us:all, queue:west:all | 0 |
+| `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
+| `ts_utc` | The time of the observation, in UTC | none | utc time | 2003-01-01T00:00:00Z, 2004-01-01T00:00:00Z, 2005-01-01T00:00:00Z, 2006-01-01T00:00:00Z, 2007-01-01T00:00:00Z, 2008-01-01T00:00:00Z, 2009-01-01T00:00:00Z, 2010-01-01T00:00:00Z, 2011-01-01T00:00:00Z, 2012-01-01T00:00:00Z, 2013-01-01T00:00:00Z, 2014-01-01T00:00:00Z, 2015-01-01T00:00:00Z, 2016-01-01T00:00:00Z, 2017-01-01T00:00:00Z, 2018-01-01T00:00:00Z, 2019-01-01T00:00:00Z, 2020-01-01T00:00:00Z, 2021-01-01T00:00:00Z, 2022-01-01T00:00:00Z, 2023-01-01T00:00:00Z, 2024-01-01T00:00:00Z, 2025-01-01T00:00:00Z | 0 |
+| `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 2290386.6; 1399 distinct | 0 |
+| `unit` | The unit of the row's value | none | text | MW, count, pct | 0 |
+| `freq` | How long the interval of the row is | none | text | P1Y | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: US, US-TX for ERCOT, US-CA for CAISO; the West and the Southeast carry US | none | text | US, US-CA, US-TX | 720 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1917 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1917 |
+| `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | erw:queue_outcomes_annual, lbnl:queued_up | 0 |
+| `source_url` | The address of the exact document the row was read from | none | text | https://eta-publications.lbl.gov/sites/default/files/2026-05/lbnl_ix_queue_data_file_thru2025.xlsx, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/queue_outcomes.md | 0 |
+| `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-12-22T00:02:28Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1917 |
+
+Variables (27):
+
+| Variable | Label | Unit | Rows | First | Last |
+|---|---|---|---|---|---|
+| `active_year_end_mw` | Capacity active in the queues at the end of the year, MW | MW | 2 | 2024-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_active_mw` | Of the capacity that entered in the year, the part still active at the end of 2025, MW | MW | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_active_mw_pct` | Share of the year's requested capacity still active at the end of 2025, percent | pct | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_active_requests` | Of the requests that entered in the year, those still active at the end of 2025 | count | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_active_requests_pct` | Share of the year's requests still active at the end of 2025, percent | pct | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_mw` | Capacity of the requests that entered a queue in the year, MW | MW | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_operating_mw` | Of the capacity that entered in the year, the part operating at the end of 2025, MW | MW | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_operating_mw_pct` | Share of the year's requested capacity operating at the end of 2025, percent | pct | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_operating_requests` | Of the requests that entered in the year, those operating at the end of 2025 | count | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_operating_requests_pct` | Share of the year's requests operating at the end of 2025, percent | pct | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_regions_held` | How many of the nine regions hold at least ten requests that entered in the year | count | 23 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_requests` | Requests that entered a queue in the year | count | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_suspended_mw` | Of the capacity that entered in the year, the part suspended at the end of 2025, MW | MW | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_suspended_mw_pct` | Share of the year's requested capacity suspended at the end of 2025, percent | pct | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_suspended_requests` | Of the requests that entered in the year, those suspended at the end of 2025 | count | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_suspended_requests_pct` | Share of the year's requests suspended at the end of 2025, percent | pct | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_withdrawn_mw` | Of the capacity that entered in the year, the part withdrawn at the end of 2025, MW | MW | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_withdrawn_mw_pct` | Share of the year's requested capacity withdrawn at the end of 2025, percent | pct | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_withdrawn_requests` | Of the requests that entered in the year, those withdrawn at the end of 2025 | count | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_withdrawn_requests_pct` | Share of the year's requests withdrawn at the end of 2025, percent | pct | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `entered_mw` | Capacity of the requests of the year, as Berkeley Lab's balance of 2025 counts it, MW | MW | 1 | 2025-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `online_mw` | Capacity that came online in the year, as Berkeley Lab's balance of 2025 counts it, MW | MW | 1 | 2025-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `suspended_year_end_mw` | Capacity suspended in the queues at the end of the year, MW | MW | 2 | 2024-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `withdrawn_dated_mw` | Capacity of the requests withdrawn in the year that give a withdrawal date, MW; less than the year's whole | MW | 17 | 2009-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `withdrawn_dated_regions_held` | How many of the nine regions hold at least ten dated withdrawals in the year | count | 17 | 2009-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `withdrawn_dated_requests` | Requests withdrawn in the year that give a withdrawal date (64 percent of withdrawn requests give one) | count | 17 | 2009-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `withdrawn_implied_mw` | Berkeley Lab's estimate of all the capacity withdrawn in 2025, a balance of the queues' totals, MW | MW | 1 | 2025-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
 
 ### `ree_spain_balance_monthly`
 

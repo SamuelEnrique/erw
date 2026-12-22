@@ -1,25 +1,34 @@
 #!/usr/bin/env python3
-"""EIA's densified biomass (wood pellets): prices, plants and employees, a month (session 558).
+"""EIA's densified biomass (wood pellets): prices, export and production tonnage, plants and employees, a month (session 558).
 
 Energy Research Warehouse (ERW) connector. One series table, warehouse/output/eia_wood_pellets_monthly.csv, from the U.S.
-Energy Information Administration's API v2, three routes of densified-biomass (the Monthly Densified Biomass Fuel Report,
+Energy Information Administration's API v2, five routes of densified-biomass (the Monthly Densified Biomass Fuel Report,
 2016 on):
 
     sales-and-price-by-region   average-price           variable domestic_price (USD/short_ton), by region
     export-sales-and-price      average-price           variable export_price (USD/short_ton), the U.S.
+                                quantity                variable export_quantity (short_ton), the U.S. (session 31002)
+    production-by-region        production              variable production (short_ton), by region and fuel type (session 31002)
     capacity-by-region          number-of-facilities    variable facilities (count), by region
                                 number-of-fte-employees variable fte_employees (count), by region
     feedstocks-and-cost         cost                    variable feedstock_cost (USD/short_ton), by fuel type (session 575)
 
-    entity    eia_wood_pellets:<route>:<region or fuel type>; ts_utc the month's first day at 00:00:00Z; freq P1M; geo US; node EIA's
-              region name. EIA's tons are short tons. Its quantities and capacity in tons are not taken: the vocabulary
-              has no tonnage (a ruling asked in sessions 490 and 519)
+    entity    eia_wood_pellets:<route>:<region or fuel type>, and eia_wood_pellets:production:<region>:<fuel type>; ts_utc the
+              month's first day at 00:00:00Z; freq P1M; geo US; node EIA's region or fuel name. EIA's tons are short tons.
+
+What export_quantity counts: the tons of densified biomass fuel U.S. manufacturers report on Form EIA-63C as the month's
+export sales, the same sales export_price averages. It is a producers' survey, not a customs count of cargoes, and it
+can exceed the month's production (sales come from stocks too). EIA lists no record for the twelve months of 2019.
+production has no all-fuels total from EIA, only the fuel types: wood pellets for utilities (WPU), premium and standard
+wood pellets (WPPS), compressed bricks and logs (CBL). Session 558 left the tonnages out because the unit vocabulary had
+no tonnage; short_ton joined it in session 685 (Decision 50). Still not taken: domestic sales, feedstock, inventory and
+capacity in tons.
 
 A figure EIA withholds has no row; nothing is filled. A unit not in the map stops the run; so does a key given twice.
 
     python warehouse/connectors/eia_wood_pellets.py [--offline | --fresh]
 
-Ceiling: 13 requests a run (pages of 5,000, 3 seconds apart; a page an earlier run saved in warehouse/raw is reused unless
+Ceiling: 13 requests a run, five when nothing is saved (pages of 5,000, 3 seconds apart; a page an earlier run saved in warehouse/raw is reused unless
 --fresh; --offline asks nothing). License: public (EIA, record 1 of license_reads.csv; cite "U.S. Energy Information
 Administration, Monthly Densified Biomass Fuel Report").
 """
@@ -48,14 +57,17 @@ FIRST = "2016-01"
 # route: [(EIA's data column, variable, {EIA's unit: (unit, factor)})]
 ROUTES = {
     "sales-and-price-by-region": [("average-price", "domestic_price", {"usd per ton": ("USD/short_ton", 1.0)})],
-    "export-sales-and-price": [("average-price", "export_price", {"usd per ton": ("USD/short_ton", 1.0)})],
+    # session 31002: the tons sold for export, and production by region and fuel type
+    "export-sales-and-price": [("average-price", "export_price", {"usd per ton": ("USD/short_ton", 1.0)}),
+                               ("quantity", "export_quantity", {"tons": ("short_ton", 1.0)})],
+    "production-by-region": [("production", "production", {"tons": ("short_ton", 1.0)})],
     "capacity-by-region": [("number-of-facilities", "facilities", {"number of facilities": ("count", 1.0)}),
                            ("number-of-fte-employees", "fte_employees", {"number of fte employees": ("count", 1.0)})],
     # session 575: the feedstocks' cost by fuel type (the route is keyed by fuelTypeId, not by region)
     "feedstocks-and-cost": [("cost", "feedstock_cost", {"usd per ton": ("USD/short_ton", 1.0)})],
 }
 SHORT = {"sales-and-price-by-region": "sales", "export-sales-and-price": "export", "capacity-by-region": "capacity",
-         "feedstocks-and-cost": "feedstocks"}
+         "feedstocks-and-cost": "feedstocks", "production-by-region": "production"}
 
 
 def text(v):
@@ -69,6 +81,11 @@ def rows(route, data, url, retrieved):
         dt.date.fromisoformat(month + "-01")
         region = text(r.get("region") or r.get("fuelTypeId")) or "US"
         name = text(r.get("regionDescription") or r.get("region-name") or r.get("regionName") or r.get("fuelTypeDescription")) or region
+        if route == "production-by-region":   # keyed by region and fuel type, both
+            fuel = text(r.get("fuelTypeId"))
+            if not fuel or not text(r.get("region")):
+                raise RuntimeError(f"{route}: a record without a region or a fuel type: {r}")
+            region, name = f"{region}:{fuel}", f"{region}, {text(r.get('fuelTypeDescription')) or fuel}"
         for col, variable, units in ROUTES[route]:
             v = pd.to_numeric(r.get(col), errors="coerce")
             if pd.isna(v):
@@ -86,8 +103,17 @@ def rows(route, data, url, retrieved):
     return t
 
 
+def gap_note(s):
+    """The months between export_quantity's first and last that EIA lists no record for, in words."""
+    have = {t[:7] for t in s.loc[s["variable"] == "export_quantity", "ts_utc"]}
+    if not have:
+        raise RuntimeError("no export quantity read")
+    miss = [m for m in pd.period_range(min(have), max(have), freq="M").astype(str) if m not in have]
+    return f"EIA lists no export quantity for {len(miss)} month{'s' if len(miss) > 1 else ''} ({', '.join(miss)})." if miss else "No month is missing."
+
+
 def main(argv=None):
-    ap = argparse.ArgumentParser(description="EIA's densified biomass (wood pellets): prices, plants and employees, a month")
+    ap = argparse.ArgumentParser(description="EIA's densified biomass (wood pellets): prices, tonnage, plants and employees, a month")
     ap.add_argument("--offline", action="store_true", help="the pages from warehouse/raw only, no request")
     ap.add_argument("--fresh", action="store_true", help="ask every page again, even one saved in warehouse/raw")
     ap.add_argument("--out-dir", help="a trial: the table under this folder, not warehouse/output")
@@ -150,14 +176,18 @@ def main(argv=None):
         s = s[ip.SERIES_COLS]
         span = f"{s['ts_utc'].min()[:7]} to {s['ts_utc'].max()[:7]}"
         header = [
-            "Energy Research Warehouse (ERW): EIA, densified biomass (wood pellets): domestic and export prices, plants and employees, a month (session 558)",
-            "Shape: series (docs/datastandard.md v0). entity eia_wood_pellets:<sales|export|capacity>:<region>; variable domestic_price or export_price (USD/short_ton), "
-            "facilities or fte_employees (count), feedstock_cost (USD/short_ton, by fuel type); ts_utc the month's first day; freq P1M; node EIA's region or fuel name. EIA's tonnages are not taken.",
+            "Energy Research Warehouse (ERW): EIA, densified biomass (wood pellets): domestic and export prices, export and production tonnage, plants and employees, a month (session 558; tonnage session 31002)",
+            "Shape: series (docs/datastandard.md v0). entity eia_wood_pellets:<sales|export|capacity|feedstocks>:<region or fuel type> or eia_wood_pellets:production:<region>:<fuel type>; variable domestic_price or export_price (USD/short_ton), "
+            "facilities or fte_employees (count), feedstock_cost (USD/short_ton, by fuel type), export_quantity and production (short_ton); ts_utc the month's first day; freq P1M; node EIA's region or fuel name.",
+            "export_quantity: the tons of densified biomass fuel U.S. manufacturers report on Form EIA-63C as the month's export sales, the same sales export_price "
+            "averages; a producers' survey, not a customs count of cargoes. " + gap_note(s) + " EIA's tons are short tons (2,000 lb).",
+            "production: tons made in the month, by region and fuel type (WPU wood pellets utility, WPPS wood pellets premium and standard, CBL compressed bricks and logs); "
+            "a zero is EIA's own; US-TOTAL holds the regions, so a sum takes one level. EIA gives no all-fuels total. Not taken: domestic sales, feedstock, inventory and capacity in tons.",
             f"A figure EIA withholds has no row; nothing is filled. Months {span}; records of EIA's: " + ", ".join(f"{k} {v:,}" for k, v in counts.items()) + ".",
             f"Retrieved: {run_id} (UTC) by warehouse/connectors/eia_wood_pellets.py; {asked[0]} requests of {CEILING}",
             f"Run log: warehouse/output/logs/{CONNECTOR}_{run_id}.log",
             f"Raw files: warehouse/raw/{CONNECTOR}/ (not in git)",
-            f"Source: {SOURCE} U.S. Energy Information Administration, Monthly Densified Biomass Fuel Report (API v2, routes densified-biomass/sales-and-price-by-region, export-sales-and-price, capacity-by-region), {PAGE}",
+            f"Source: {SOURCE} U.S. Energy Information Administration, Monthly Densified Biomass Fuel Report (API v2, routes densified-biomass/sales-and-price-by-region, export-sales-and-price, production-by-region, capacity-by-region, feedstocks-and-cost), {PAGE}",
             f"  access: {API}<route>/data/?frequency=monthly&data[]=<column>&start={FIRST}",
             'License: public (a work of the U.S. government; cite "U.S. Energy Information Administration, Monthly Densified Biomass Fuel Report").',
         ]
