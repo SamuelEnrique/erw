@@ -1,0 +1,31 @@
+{
+ "key": "crude",
+ "niche": "US crude oil exports",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-12-11: Kpler, a data company, said crude supply from the Middle East outside Iran had stayed close to its level before the war in spite of continued attacks, and counted a world surplus of about 1.4 million barrels a day in the fourth quarter.",
+   "url": "https://www.kpler.com/blog/risk-premium-unwinds-as-politics-shift-in-israel-and-the-us-fundamentals-still-point-lower",
+   "said": "Our S&D shows a ~1.4 mbd global surplus in Q4 2026 and a ~1.7 mbd crude surplus in 2027. ... The Dubai M1-M3 spread averaged under $1/bbl in November and briefly slipped into contango, and non-Iranian Middle East crude supply stayed close to pre-war levels despite continued attacks."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Kpler, a data company, said crude supply from the Middle East outside Iran had stayed close to its level before the war in spite of continued attacks, and counted a world surplus of about 1.4 million barrels a day in the fourth quarter.\" was followed on 2026-12: Kpler cut its count of the surplus in the fourth quarter to 1.36 million barrels a day, from 2.44 million a month before, and put that of 2027 at 2.13 million, against 3.33 million a month before.",
+   "url": "https://www.kpler.com/blog/a-smaller-surplus-meets-the-restocking-cycle-around-1-mbd-of-2027-length-could-be-absorbed",
+   "said": "Our latest revisions have tightened the global crude balance, narrowing our Q4 2026 surplus to 1.36 Mbd from 2.44 Mbd last month and our projected 2027 surplus to 2.13 Mbd from 3.33 Mbd. ... These will be reflected in the terminal S&D on 22 December."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-11: Venezuela sent out 849 thousand barrels of crude a day in November 2026, 51 thousand less than in October, by the count of Kpler, a data company. Kpler laid the fall to high freight costs, worsening crude quality and weaker interest from buyers.",
+   "url": "https://www.kpler.com/blog/a-smaller-surplus-meets-the-restocking-cycle-around-1-mbd-of-2027-length-could-be-absorbed",
+   "said": "Venezuela crude and condensate supply was decreased by some 110 kbd to 1.19 Mbd in November, as the country’s production recovery continues to lose momentum amid persistent infrastructure constraints, insufficient power supply and limited crude upgrading capacity. Crude outflows declined by 51 kbd m/m to 849 kbd in November, amid elevated freight costs, deteriorating crude quality and softer buying interest."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Venezuela sent out 849 thousand barrels of crude a day in November 2026, 51 thousand less than in October, by the count of Kpler, a data company. Kpler laid the fall to high freight costs, worsening crude quality and weaker interest from buyers.\" is done, and nothing later changed it: Kpler put the country's supply of crude and condensate at 1.19 million barrels a day that month, and said the recovery of its production was losing momentum.",
+   "url": "https://www.kpler.com/blog/a-smaller-surplus-meets-the-restocking-cycle-around-1-mbd-of-2027-length-could-be-absorbed",
+   "said": "Venezuela crude and condensate supply was decreased by some 110 kbd to 1.19 Mbd in November, as the country’s production recovery continues to lose momentum amid persistent infrastructure constraints, insufficient power supply and limited crude upgrading capacity. Crude outflows declined by 51 kbd m/m to 849 kbd in November, amid elevated freight costs, deteriorating crude quality and softer buying interest."
+  }
+ ]
+}

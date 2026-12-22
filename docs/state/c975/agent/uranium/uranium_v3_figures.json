@@ -684,22 +684,6 @@
    }
   },
   {
-   "name": "bill",
-   "figure": "1.38",
-   "what": "enrichment bought in 2025 at the average price paid, USD billion",
-   "how": "a * b / 1000",
-   "in": {
-    "a": [
-     "etot",
-     "2025"
-    ],
-    "b": [
-     "eprice",
-     "2025"
-    ]
-   }
-  },
-  {
    "name": "extra",
    "figure": "906",
    "what": "the same SWU at USD 180 instead of the price paid, more a year, USD million",
@@ -1185,22 +1169,6 @@
    }
   },
   {
-   "name": "nnsa",
-   "figure": "1.9",
-   "what": "the 4 million pounds a year asked about against US output of 2025, times",
-   "how": "a / b",
-   "in": {
-    "a": [
-     4,
-     "S37"
-    ],
-    "b": [
-     "prod",
-     "2025"
-    ]
-   }
-  },
-  {
    "name": "open",
    "figure": "52",
    "what": "uranium not yet under contract as a part of the most needed to 2035, percent",
@@ -1299,22 +1267,6 @@
    }
   },
   {
-   "name": "capgb",
-   "figure": "680",
-   "what": "Orano's extension in France, build cost for each SWU of yearly capacity, EUR",
-   "how": "a * 1000 / b",
-   "in": {
-    "a": [
-     1.7,
-     "S122"
-    ],
-    "b": [
-     2.5,
-     "S122"
-    ]
-   }
-  },
-  {
    "name": "capgle",
    "figure": "293",
    "what": "Global Laser Enrichment, announced cost for each SWU of the 6 million, USD",
@@ -1393,26 +1345,6 @@
    }
   },
   {
-   "name": "silex",
-   "figure": "970",
-   "what": "Silex's three estimates of yearly sales at Paducah together, USD million",
-   "how": "a + b + c",
-   "in": {
-    "a": [
-     500,
-     "S48"
-    ],
-    "b": [
-     110,
-     "S48"
-    ],
-    "c": [
-     360,
-     "S48"
-    ]
-   }
-  },
-  {
    "name": "ledmargin",
    "figure": "32",
    "what": "gross margin of Centrus's enriched uranium business, first nine months of 2026, percent",
@@ -1472,37 +1404,6 @@
     "b": [
      "buy",
      "2025"
-    ]
-   }
-  },
-  {
-   "name": "navlb",
-   "figure": "90.95",
-   "what": "the Sprott trust's net assets for each pound it holds, USD",
-   "how": "a * 1000000000 / b",
-   "in": {
-    "a": [
-     7.43,
-     "S1"
-    ],
-    "b": [
-     81697348,
-     "S1"
-    ]
-   }
-  },
-  {
-   "name": "navdisc",
-   "figure": "73.64",
-   "what": "the same at the price of its units, USD a pound",
-   "how": "a * (1 - b / 100)",
-   "in": {
-    "a": [
-     "navlb"
-    ],
-    "b": [
-     19.03,
-     "S1"
     ]
    }
   },
@@ -1646,37 +1547,6 @@
     "b": [
      186278,
      "S169"
-    ]
-   }
-  },
-  {
-   "name": "earlyyear",
-   "figure": "5.9",
-   "what": "uranium not yet under contract, a year on average, 2026 to 2030, million pounds",
-   "how": "a / 1000 / n",
-   "in": {
-    "a": [
-     29611,
-     "S169"
-    ],
-    "n": [
-     5,
-     "the five years 2026 to 2030"
-    ]
-   }
-  },
-  {
-   "name": "lateyear",
-   "figure": "31.3",
-   "what": "uranium not yet under contract, a year on average, 2031 to 2035, million pounds",
-   "how": "a / n",
-   "in": {
-    "a": [
-     "late"
-    ],
-    "n": [
-     5,
-     "the five years 2031 to 2035"
     ]
    }
   },
@@ -1863,22 +1733,6 @@
     "c": [
      9.0,
      "S27"
-    ]
-   }
-  },
-  {
-   "name": "imfjan",
-   "figure": "26",
-   "what": "the IMF's uranium price for January 2026 below Cameco's month-end spot price, percent",
-   "how": "100 * (1 - a / b)",
-   "in": {
-    "a": [
-     "imf",
-     "2026-01"
-    ],
-    "b": [
-     94.28,
-     "S18"
     ]
    }
   },

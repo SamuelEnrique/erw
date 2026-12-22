@@ -1,0 +1,12 @@
+{
+ "kept": 37,
+ "dropped": [
+  {
+   "id": "e8.state",
+   "claim": "the event \"Kpler, a data company, said crude supply from the Middle East outside Iran had stayed close to its level before the war in spite of continued attacks, and counted a world surplus of about 1.4 million barrels a day in the fourth quarter.\" is done, and nothing later changed it: It expected a surplus of crude of about 1.7 million barrels a day in 2027.",
+   "mark": "wrong",
+   "why": "A later page changed it: Kpler's balance of 18 December 2026 puts the 2027 surplus of crude at 2.13 million barrels a day, not about 1.7 million, and the fourth quarter of 2026 at 1.36 million (kpler.com/blog/a-smaller-surplus-meets-the-restocking-cycle-around-1-mbd-of-2027-length-could-be-absorbed)."
+  }
+ ],
+ "pointers": []
+}

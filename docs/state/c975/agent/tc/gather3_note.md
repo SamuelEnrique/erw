@@ -31,7 +31,7 @@
 - e4: a start by the end of 2025 is also free of the foreign sourcing rule, a second reason why the year of the start matters.
 - e6: Berkeley Lab itself says that a large part of its 2024 and 2025 data is from Texas.
 - The Texas rule on stability assessments was still pending at the state commission on 22 December (ercot.com/mktrules/issues/PGRR146): version 2 stands.
-- BULLETINS
+- No new guidance on the start of construction: the 17 weekly Internal Revenue Bulletins 2026-36 to 2026-52, searched for "2025-42" and "beginning of construction", hold neither (irs.gov/pub/irs-irbs/irb26-52.pdf is the latest). No cell carries this: a page cannot be quoted for what it lacks.
 
 ## What only the press tells (not in the fill)
 
