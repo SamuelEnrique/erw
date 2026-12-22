@@ -102,7 +102,8 @@ class WrittenTitles(unittest.TestCase):
         # and the customs record of the pellets sent to the United Kingdom, beside the whole (session 31014): 1
         # and the geothermal units started in each year (session 31022): 1
         # and the geothermal capacity that asked for a grid connection (session 31023): 1
-        self.assertEqual(seen, 20)      # the twelve above, the two EV charging series titled before (chain 905), and
+        # and what companies paid for federal geothermal leases (session 31024): 1
+        self.assertEqual(seen, 21)      # the twelve above, the two EV charging series titled before (chain 905), and
         #                                 geothermal's yearly capacity, drawn when the monthly one stands level (chain 930, C12);
         #                                 less the count of all charging locations, now near, not drawn (chain 930, C13), and
         #                                 less the pellet plants and the price at home, now near (chain 930, C38)

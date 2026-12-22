@@ -274,6 +274,7 @@ NICHES = [
      "question": "How much geothermal power does the US generate and have in operation, and is it growing?",
      # chain 975 (session 31022, both readers of geothermal try 2: "all three trends describe the old conventional fleet"): what is newly built
      "own": [own("lbnl_interconnection_queue", r"lbnl_geothermal:US", r"geothermal_requested_mw", "geothermal grid requests", "geothermal capacity that asked for a grid connection in each year (Berkeley Lab)"),
+             own("onrr_revenue_monthly", r"onrr_geothermal_bonus:US", r"geothermal_bonus_bids", "bids for geothermal leases", "what companies paid for new federal geothermal leases in each year (ONRR)"),
              own("geothermal_additions_annual", r"geothermal_additions:US", r"added_mw", "new geothermal capacity", "capacity of the geothermal units that started in each year (EIA)"),
              outside("eia:generation:GEO", "US geothermal generation", "US net generation from geothermal, all sectors (EIA)"),
              own("eia_capacity_factors_monthly", r"eia_epa_cf:geothermal:all", r"time_adjusted_capacity", "US geothermal capacity", "US geothermal capacity in operation, monthly (EIA)"),
