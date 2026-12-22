@@ -24,7 +24,7 @@ export const TABBED = {
   "/demand": { param: "view", name: "Demand", tabs: [["metered", "As metered"], ["weather", "With the weather taken out"], ["consumption", "Consumption"], ["country", "The whole country"]] },  // session 8420: the whole country, a new tab (no page folded into it)
   "/deals": { param: "tab", name: "Deals", tabs: [["deals", "Deals"], ["tracker", "Tracker"], ["companies", "Companies"]] },
   "/map": { param: "tab", name: "Project map", tabs: [["projects", "Projects"], ["resources", "Resources"], ["queues", "Queues"]] },  // session 349: Queues
-  "/datacenters": { param: "view", name: "Datacenter tracker", tabs: [["facilities", "Facilities"], ["grids", "By grid"]] },  // session 468: the view by grid
+  "/datacenters": { param: "view", name: "Datacenter tracker", tabs: [["grids", "By grid"], ["facilities", "Facilities"]] },  // session 468: the view by grid; session 30049: first, while the facilities are held
 } as const satisfies Record<string, Tabbed>;
 export type TabbedPage = keyof typeof TABBED;
 
