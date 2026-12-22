@@ -1,0 +1,186 @@
+{
+ "by": "second reader, diesel 2",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "wrong",
+   "why": "Overtaken: the purchase CVR 'agreed to' closed on 15 December 2026, so it now owns and runs the St. Paul Park and Mandan refineries too (its 8-K of that day, sec.gov .../000137613926000054/cvi-20261215.htm, the page of c1.status). The capacities, 206,500, 105,000 and 72,000 barrels a day, are as the page gives them."
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "wrong",
+   "why": "The cited page is more than a year old and 'expected to close in 2026' no longer tells where the sale stands: on 21 October 2026 Reuters said it had not been executed, awaited US Treasury approval, and that Amber faced an April deadline to keep its offer (wsau.com/2026/10/21/factbox-long-fight-over-refiner-citgo-progresses-at-us-appeals-court/); it is also under appeal and under Gold Reserve's motion of 30 November."
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": "True of the page; a later step is that on 15 October 2026 the IEA said its members would deliver the remaining committed volumes (EIA, 17 December 2026, the page of e1)."
+  },
+  "e7": {
+   "mark": "right",
+   "why": "The table is headed December 2026; the release day, 8 December, is on the outlook's own page (petro_prod.php)."
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "wrong",
+   "why": "The cited page is of 14 August 2026 and gives only a date to come; the argument was held that day, 21 October 2026, for more than two hours (Reuters at wsau.com/2026/10/21/factbox-long-fight-over-refiner-citgo-progresses-at-us-appeals-court/; Law360 at mlex.com), so 'was due to hear' must become 'heard', with that page cited."
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": "The page says the bid 'is currently under appeal'; I found no ruling after the argument of 21 October 2026, and Gold Reserve's news list to 21 December shows none."
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": "Gold Reserve's release of 15 December 2026 adds that Venezuela and PDVSA oppose any sale and ask that the order be vacated."
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": "Checked against the whole weekly series: no week between 4 January 2019 and 27 November 2026 is higher."
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": "The series is of total distillate fuel exports."
+  },
+  "e20": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "wrong",
+   "why": "The figures are as the page of 26 October 2026 gives them, but they are overtaken: Kpler's own post of 11 December 2026 (kpler.com/blog/vlcc-rates-search-for-a-floor-as-mrs-surge) has transatlantic middle distillate volumes from the US Gulf rising to 600 thousand barrels a day in the first ten days of December, so the fall to 160 thousand is not where it stands."
+  }
+ }
+}

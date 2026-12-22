@@ -2198,21 +2198,6 @@
    }
   },
   {
-   "name": "truckrate",
-   "figure": "13,300",
-   "what": "a heavy truck's yearly fuel at the July 2026 gap between compressed gas and diesel, USD",
-   "how": "a*b",
-   "in": {
-    "a": [
-     "truckuse"
-    ],
-    "b": [
-     1.36,
-     "S190"
-    ]
-   }
-  },
-  {
    "name": "ceq3",
    "figure": "11.1",
    "what": "growth of all fuel Clean Energy sold, third quarter of 2026 on 2025, percent",
@@ -3309,20 +3294,8 @@
  "counts": [],
  "answers": [
   {
-   "said": "What is not known",
-   "why": "A heading. Each item under it was searched for in the passages of all 197 sources."
-  },
-  {
    "said": "Many plants changed hands in the year, and the pages cited here state no price for a single US RNG plant",
    "why": "Searched all passages for 'purchase price', 'total consideration' and 'for USD': in the twelve months only DTE Vantage (S41, a whole company) and Anaergia's two plants together, in shares (S51), carry an amount; S12, S23, S58, S61, S62 and S85 hold none."
-  },
-  {
-   "said": "Amounts are in USD million No sum means that the page cited gives none",
-   "why": "S12, S23, S58, S61, S62, S68, S80, S85, S89, S98, S114 and S115 were searched for an amount of the deal; none stands in their passages."
-  },
-  {
-   "said": "bp gives no separate figure for its write-down",
-   "why": "S101 gives USD 3,537 million for the transition businesses, principally Archaea and Lightsource bp, and the sensitivity of USD 0.5 billion; no passage of S70, S71, S101 or S102 splits out Archaea."
   },
   {
    "said": "A count of gas trucks sold or ordered across the country in the year was looked for and not found",
@@ -3333,16 +3306,28 @@
    "why": "The same search."
   },
   {
-   "said": "The cause of the November fall was looked for and not found",
-   "why": "OPAL's filings of November and December 2026 (S5, S6, S31, S33, S181, S189) and the web were searched for a reason; none gives one."
-  },
-  {
    "said": "31 August and 16 October 2026 Small refinery exemptions For 2025",
    "why": "S47 says EPA did not establish reallocation volumes for cellulosic biofuel, and its table leaves the cellulosic percentages unchanged."
   },
   {
-   "said": "Montauk says it sells ahead so its price can differ from the index",
-   "why": "S44, S45 and S72 were searched for a reason for WM's lower credit price; none stands in their passages."
+   "said": "What is not known",
+   "why": "A heading. Each item under it was searched for in the passages of all the sources."
+  },
+  {
+   "said": "Amounts are in USD million No sum means that the page cited gives none",
+   "why": "The pages of S12, S23, S58, S61, S62, S68, S80, S85, S89, S98, S114 and S115 were searched whole for a dollar amount of the deal: the only amounts on them are other matters (assets under management, earlier loans, Divert's valuation)."
+  },
+  {
+   "said": "bp gives no separate figure for its write-down",
+   "why": "bp's annual report (S101) was searched whole for Archaea: it gives USD 3,537 million for the transition businesses together and the sensitivity of USD 0.5 billion."
+  },
+  {
+   "said": "The cause of the November fall was looked for and not found",
+   "why": "OPAL's filings of November and December 2026 (S5, S6, S31, S33, S46, S181, S189) name none, and SEC's list of its filings to 16 December shows no notice from Nasdaq."
+  },
+  {
+   "said": "Its report does not say what burns the gas",
+   "why": "Montauk's quarterly report (S25) was searched for every mention of GreenWave: it names expanded transportation fuel uses and exclusive pathways, and no vehicle, ship or engine."
   }
  ]
 }

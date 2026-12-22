@@ -1,0 +1,19 @@
+{
+ "key": "uranium",
+ "niche": "Uranium and enrichment for US reactors",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-08-13: Urenco reported on its expansion in Europe: at Almelo in the Netherlands a new hall for centrifuges has been built, and at Gronau in Germany the first new centrifuges are installed.",
+   "url": "https://www.urenco.com/news/global/2026/half-year-2026-unaudited-financial-results",
+   "said": "In Almelo, a new centrifuge hall has been built; and in Gronau, the first new centrifuges have been installed in an existing plant"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Urenco reported on its expansion in Europe: at Almelo in the Netherlands a new hall for centrifuges has been built, and at Gronau in Germany the first new centrifuges are installed.\" is still open as of 2026-12-22: Urenco's page, read that day, says the expansion at Almelo has been doubled, to about 1.5 million SWU a year in all, the later part from 2030, and that the one in Germany adds about 20%. It says its new US plant, once it runs from 2032, will let it supply more than 45% of US demand for enriched uranium.",
+   "url": "https://www.urenco.com/services/enrichment",
+   "said": "Once operational from 2032, the new plant will increase capacity at our US site by nearly 50%, enabling us to supply more than 45% of US demand for enriched uranium. ... at our site in Almelo, the Netherlands, is progressing as planned. In 2025, we announced our intention to double our expansion target, adding a further 1.5 million SWU of capacity, with the latter phase expected to come online from 2030 onwards. At our German site, construction activity on our expansion project to increase enrichment capacity by around 20% is also continuing"
+  }
+ ]
+}
