@@ -11,7 +11,7 @@
     "value": "Refiner in Kansas and Oklahoma, of about 206,500 barrels a day of crude oil, that agreed in November 2026 to buy Marathon Petroleum's plants at St. Paul Park, of 105,000, and Mandan, of 72,000",
     "as_of": "2026-11-05",
     "url": "https://www.sec.gov/Archives/edgar/data/1376139/000119312526448369/d162994d424b5.htm",
-    "said": "Our Petroleum Segment includes two refineries located in Coffeyville, Kansas and Wynnewood, Oklahoma, with combined nameplate crude oil capacity of approximately 206,500 bpd",
+    "said": "Our Petroleum Segment includes two refineries located in Coffeyville, Kansas and Wynnewood, Oklahoma, with combined nameplate crude oil capacity of approximately 206,500 bpd ... Paul Park, Minnesota, has crude oil throughput capacity of 105,000 barrels per calendar day ... Mandan, North Dakota, is the only refinery in North Dakota and has crude oil throughput capacity of 72,000 bpcd",
     "publisher": "CVR Energy"
    },
    "status": {
@@ -166,61 +166,23 @@
   },
   {
    "gap": "",
-   "date": "2026-12-11",
-   "what": "The International Energy Agency said it expects tightness in world diesel markets to last into 2027, as lower prices and the refilling of heating oil tanks lift demand while refineries stay under pressure.",
-   "kind": "record or published count",
-   "parties": "International Energy Agency",
-   "law": false,
-   "rank": 1,
-   "url": "https://www.iea.org/reports/oil-market-report-december-2026",
-   "title": "Oil Market Report, December 2026",
-   "said": "Published 11 December 2026 ... Tightness in global diesel/gasoil markets is expected to extend into 2027 as easing prices and the replenishment of depleted consumer heating oil tanks boost demand at a time when refinery throughputs remain under pressure.",
-   "publisher": "International Energy Agency",
-   "state": {
-    "is": "still open",
-    "date": "2026-12-11",
-    "what": "In the same report Ukrainian attacks had pushed the oil run by Russian refineries to its lowest in decades.",
-    "url": "https://www.iea.org/reports/oil-market-report-december-2026",
-    "said": "Crude runs are forecast to average 82.9 mb/d in 4Q26, 1.6 mb/d below year-earlier levels as Ukrainian attacks pushed Russian runs to a multi-decade low",
-    "publisher": "International Energy Agency"
-   }
-  },
-  {
-   "gap": "",
    "date": "2026-03-11",
-   "what": "The 32 members of the International Energy Agency agreed to release 400 million barrels of oil from their emergency reserves because of the war in the Middle East, the largest such release ever.",
+   "what": "The 32 member countries of the International Energy Agency agreed to release 400 million barrels of oil and refined products from their reserves. The United States is to give 172 million of them.",
    "kind": "other",
-   "parties": "International Energy Agency and its 32 member countries",
+   "parties": "International Energy Agency and its 32 member countries; US Department of Energy",
    "law": false,
    "rank": 1,
-   "url": "https://www.iea.org/news/iea-member-countries-to-carry-out-largest-ever-oil-stock-release-amid-market-disruptions-from-middle-east-conflict",
-   "title": "IEA Member countries to carry out largest ever oil stock release amid market disruptions from Middle East conflict",
-   "said": "IEA Member countries to carry out largest ever oil stock release amid market disruptions from Middle East conflict ... 11 March 2026 ... The 32 Member countries of the International Energy Agency unanimously agreed today to make 400 million barrels of oil from their emergency reserves available to the market to address disruptions in oil markets stemming from the war in the Middle East.",
-   "publisher": "International Energy Agency",
+   "url": "https://www.energy.gov/articles/united-states-release-172-million-barrels-oil-strategic-petroleum-reserve",
+   "title": "United States to release 172 million barrels of oil from the Strategic Petroleum Reserve",
+   "said": "March 11, 2026 ... Earlier today, 32 member nations of the International Energy Agency unanimously agreed to President Trump's request to lower energy prices with a coordinated release of 400 million barrels of oil and refined products from their respective reserves. \"As part of this effort, President Trump authorized the Department of Energy to release 172 million barrels from the Strategic Petroleum Reserve",
+   "publisher": "US Department of Energy",
    "state": {
     "is": "followed",
-    "date": "2026-10-15",
-    "what": "About 330 million barrels had been released, and the members agreed to complete the remaining 100 million or so, more than 20 million of them diesel, as soon as possible. The total is to pass the 400 million first agreed.",
-    "url": "https://www.iea.org/news/iea-governing-board-statement-on-energy-markets-and-security",
-    "said": "15 October 2026 ... Acknowledged that approximately 330 million barrels have so far been released and agreed to take all necessary steps to complete the remaining releases of around 100 million barrels ... making the total amount of stocks to be released exceed the original total of 400 million barrels. ... Agreed to accelerate the release of the remaining volumes, with specific plans already in place, including over 20 million barrels of diesel as soon as possible.",
-    "publisher": "International Energy Agency"
-   }
-  },
-  {
-   "gap": "The leaders of the G7 agreed to release 100 million barrels of oil from emergency stocks over four months",
-   "date": "2026-10-02",
-   "what": "The leaders of the G7 agreed to release 100 million barrels of oil from emergency stocks over four months, with a large release of diesel in the first 20 days, and to keep energy exports between their countries free of limits.",
-   "kind": "other",
-   "parties": "G7 leaders; International Energy Agency",
-   "law": false,
-   "rank": 1,
-   "state": {
-    "is": "followed",
-    "date": "2026-10-15",
-    "what": "The board of the International Energy Agency agreed to speed up what was left of the release of March 2026, around 100 million barrels, with more than 20 million barrels of diesel as soon as possible.",
-    "url": "https://www.iea.org/news/iea-governing-board-statement-on-energy-markets-and-security",
-    "said": "15 October 2026 ... building on the G7 statement of 2 October. ... reaffirmed its commitment to continue delivering on the March 2026 Collective Action ... complete the remaining releases of around 100 million barrels ... including over 20 million barrels of diesel as soon as possible.",
-    "publisher": "International Energy Agency"
+    "date": "2026-10-02",
+    "what": "The G7 agreed to carry out what was left of the commitments of March with a release of 100 million barrels over four months, with a large release of diesel in the first 20 days.",
+    "url": "https://www.gov.uk/government/news/g7-leaders-statement-on-global-energy-security-and-market-stability",
+    "said": "The G7 requests the IEA to monitor the immediate and full implementation of the March 2026 commitments. In this regard, taking into account commitments that have already been fulfilled, we will implement our commitments with a coordinated release through the IEA of 100 million barrels (MB) to begin immediately over 4 months, including a frontloaded substantial diesel release within the first 20 days",
+    "publisher": "G7 leaders (UK Government)"
    }
   },
   {
@@ -407,7 +369,7 @@
    "rank": 1,
    "url": "https://investor.phillips66.com/financial-information/news-releases/news-release-details/2026/Phillips-66-Kinder-Morgan-and-HF-Sinclair-Announce-Final-Investment-Decision-for-Western-Gateway-Pipeline/default.aspx",
    "title": "Final investment decision for Western Gateway Pipeline",
-   "said": "made a final investment decision ... Western Gateway is a proposed 1,300-mile refined products pipeline system that would create a new fuel supply path from St. Louis, Missouri, and expanded Gulf Coast origin points to Arizona and California. With a design capacity of 230,000 barrels per day ... The project's enterprise value is approximately $5.0 billion. ... Kinder Morgan's existing SFPP East Line and West Line assets would be contributed to the joint venture at a value of approximately $1.5 billion. ... The Western Gateway project is targeting completion in 2029, subject to the receipt of all permits and regulatory approvals.",
+   "said": "Phillips 66 ... made a final investment decision ... Western Gateway is a proposed 1,300-mile refined products pipeline system that would create a new fuel supply path from St. Louis, Missouri, and expanded Gulf Coast origin points to Arizona and California. With a design capacity of 230,000 barrels per day ... The project's enterprise value is approximately $5.0 billion. ... Kinder Morgan's existing SFPP East Line and West Line assets would be contributed to the joint venture at a value of approximately $1.5 billion. ... The Western Gateway project is targeting completion in 2029, subject to the receipt of all permits and regulatory approvals.",
    "publisher": "Phillips 66, Kinder Morgan and HF Sinclair",
    "state": {
     "is": "followed",
@@ -421,7 +383,7 @@
   {
    "gap": "",
    "date": "2026-11-03",
-   "what": "Marathon Petroleum said a unit that will add 90,000 barrels a day of low-sulfur diesel capacity at its Galveston Bay refinery in Texas, for buyers at home and abroad, is due in service at the end of 2027.",
+   "what": "Marathon Petroleum said a hydrotreater of 90 thousand barrels a day at its Galveston Bay refinery, which will add to its supply of ultra-low sulfur diesel for buyers at home and abroad, is due in service at the end of 2027.",
    "kind": "construction, first operation or restart step",
    "parties": "Marathon Petroleum",
    "law": false,
@@ -433,7 +395,7 @@
    "state": {
     "is": "still open",
     "date": "2026-11-03",
-    "what": "The company still counts it among its projects under way. The unit cleans distillate to the low-sulfur grade; the page does not say it makes more distillate in all.",
+    "what": "The company still counts it among its projects under way. The page does not say it makes more distillate in all.",
     "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000069/mpcq32026earningsrelease.htm",
     "said": "MPC's outlook includes high-return investments at its Galveston Bay, Robinson, El Paso, and Garyville refineries. ... Galveston Bay Distillate Hydrotreater 90 thousand bpd (mbpd) hydrotreater, increasing supply of high-value ULSD to domestic and export markets YE27",
     "publisher": "Marathon Petroleum"
@@ -449,7 +411,7 @@
    "rank": 2,
    "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000037/psx-20260930.htm",
    "title": "Phillips 66, 10-Q for the third quarter of 2026",
-   "said": "Three Months Ended September 30 ... Realized Refining Margins** Atlantic Basin/Europe $ 33.34 11.94 21.42 9.24 Gulf Coast 38.83 8.74 24.96 7.61 Central Corridor* 40.70 15.82 25.79 13.35 West Coast 37.30 12.31 27.18 11.17 Worldwide 38.00 12.15 24.44 10.27",
+   "said": "Phillips 66 ... Three Months Ended September 30 ... Realized Refining Margins** Atlantic Basin/Europe $ 33.34 11.94 21.42 9.24 Gulf Coast 38.83 8.74 24.96 7.61 Central Corridor* 40.70 15.82 25.79 13.35 West Coast 37.30 12.31 27.18 11.17 Worldwide 38.00 12.15 24.44 10.27",
    "publisher": "Phillips 66",
    "state": {
     "is": "final",

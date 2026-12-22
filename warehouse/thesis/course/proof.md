@@ -27,7 +27,9 @@ thing only, step 4's sentences. About 25 minutes.
 4. Every sentence that says a thing is not given, not known, undated, without a cause, or "the only one": the store holds passages, not whole pages, so the page
    itself may say it. Open each page the sentence cites (`python warehouse/thesis/read_page.py ADDRESS --find "word|word"`, the address from the sources file; most
    are read from the copy kept) and look. Diesel's first report said a pipeline had "no date given" and that "the pages cited give no cause" for a fall: the cited
-   release gave 2029, and the cited forecast gave two causes. Its first reader stopped at both. Look also at the title of each page a first-page finding rests on:
+   release gave 2029, and the cited forecast gave two causes. Its first reader stopped at both.
+   The same for every count or total of "those with a figure on a cited page": count them on the page. Coal's first report added up four federal awards; its own
+   cited pages gave eleven, and both readers stopped there. Look also at the title of each page a first-page finding rests on:
    a report that leaves out its main source's headline fails too. What the page says and the store does not: quote it with its address and the words
    NOT IN THE STORE, so that it is gathered before the report is mended; the smallest true rewording without it is to take the "not given" out.
 5. Any sentence that a stranger must read twice, and any name or term used before it is explained: quote it.
