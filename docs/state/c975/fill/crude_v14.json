@@ -8,7 +8,7 @@
   {
    "name": "Enterprise Products Partners",
    "role": {
-    "value": "Moves crude oil by pipeline and loads it at its marine terminals: 926 thousand barrels a day in the third quarter of 2026, against 720 thousand a year before. Volumes at its EHT terminal rose by 163 thousand barrels a day.",
+    "value": "Moves crude oil by pipeline and through its marine terminals, which handled 926 thousand barrels a day in the third quarter of 2026, against 720 thousand a year before. Volumes at the terminal it calls EHT rose by 163 thousand barrels a day.",
     "as_of": "2026-09-30",
     "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000028/epd-20261029xex991q.htm",
     "publisher": "Enterprise Products Partners (release)",
@@ -73,7 +73,7 @@
     "date": "2026-12-11",
     "what": "SPOT Terminal Services, which held the license, gave it up with effect from 11 December 2026. Nothing had been built.",
     "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/html/2026-25682.htm",
-    "said": "the surrender of the license to own, construct, and operate a deepwater port issued to SPOT Terminal Services LLC (SPOT) on April 8, 2024 ... Construction and operation of the deepwater port never commenced. ... effective December 11, 2026",
+    "said": "the surrender of the license to own, construct, and operate a deepwater port issued to SPOT Terminal Services LLC (SPOT) on April 8, 2024 ... The surrender of the license and cancellation of all actions related to the license are effective December 11, 2026. ... Construction and operation of the deepwater port never commenced.",
     "publisher": "Maritime Administration (Federal Register)"
    }
   },
@@ -204,10 +204,6 @@
   {
    "what": "Enterprise Products said it had not found enough customers for the Sea Port Oil Terminal, which is why it gave up the license.",
    "url": "https://maritime-executive.com/article/enterprise-withdraws-its-marad-license-for-offshore-vlcc-terminal"
-  },
-  {
-   "what": "The Commerce Department put the Japanese money for Texas GulfLink at USD 2.1 billion; the press gives the same figure as the cost of the port.",
-   "url": "https://gcaptain.com/court-ruling-threatens-license-for-2-1-billion-texas-offshore-oil-export-project/"
   }
  ],
  "permission": []

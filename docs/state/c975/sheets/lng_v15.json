@@ -1,0 +1,67 @@
+{
+ "key": "lng",
+ "niche": "US LNG export terminals",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.round",
+   "claim": "Glenfarne: its latest funding round is investment for the development and early construction of its Texas LNG project, announced subject to the usual conditions, USD 500 million, 2026-07-13, from Funds and accounts managed by HPS Investment Partners, part of BlackRock, as lead investors",
+   "url": "https://www.texaslng.com/companynews/news-and-announcements.html",
+   "said": "Glenfarne Group, LLC (“Glenfarne”) today announced a $500 million investment with lead investors being investment funds and accounts managed by global investment firm, HPS Investment Partners, a part of BlackRock. The investment, which is subject to usual and customary conditions, will support the continued development and early construction works of Texas LNG"
+  },
+  {
+   "id": "c2.round",
+   "claim": "Glenfarne Alaska LNG, LLC: its latest funding round is development capital equity put into Glenfarne Alaska Partners LLC, as part of a partnership with Glenfarne Group to advance the Alaska LNG project, USD 50 million, 2026-01, from Danaos Corporation",
+   "url": "https://www.sec.gov/Archives/edgar/data/1369241/000110465926021574/dac-20251231x20f.htm",
+   "said": "In January 2026, we entered into a strategic partnership with Glenfarne Group LLC (“Glenfarne Group”) to advance the Alaska LNG Project, which consists of (1) a $50 million development capital equity investment by us in Glenfarne Alaska Partners LLC"
+  },
+  {
+   "id": "c3.role",
+   "claim": "Global Infrastructure Partners: what it does in the niche: Partnerships it manages took 50% of the holding companies of Trains 4 and 5 of Rio Grande LNG in Texas. Another partnership, GIP V Velocity, is an indirect owner of at least 46.12% of the economic interest in the holding company above Rio Grande LNG, LLC. An affiliate of ADNOC took 22.79% of that partnership in September 2025. (as of 2026-01-26)",
+   "url": "https://www.energy.gov/sites/default/files/2026-01/Rio%20Grande%20LNG%202026%20CIC%20Response%20Letter%20-%20FINAL.pdf",
+   "said": "GIP V Velocity Aggregator T4, L.P. (GIP V Velocity T4), a limited partnership managed by a controlled affiliate of Global Infrastructure Management, LLC, and Global LNG North America Corp., a subsidiary of TotalEnergies SE, acquired 50% and 10% membership interests, respectively ... an affiliate of the Abu Dhabi National Oil Company (ADNOC), acquired a 22.79% interest in GIP V Velocity Acquisition Partners, L.P. ... “an indirect upstream owner of a minimum of 46.12% economic interest in Rio Grande LNG Intermediate Holdings, LLC” ... GIP V Velocity Aggregator T5, L.P. (GIP V Velocity T5), a limited partnership managed by a controlled affiliate of Global Infrastructure Management, LLC, acquired a 50% membership interest"
+  },
+  {
+   "id": "p1",
+   "claim": "plant Rio Grande LNG terminal: is owned by Rio Grande LNG, LLC, one of the companies that hold its export permits, in part: GIP V Velocity Acquisition Partners, L.P. is an indirect owner of at least 46.12% of the economic interest in the holding company above it, and ADNOC, whose affiliate bought 22.79% of that partnership on 22 September 2025, has an 11.7% equity stake through its affiliates",
+   "url": "https://www.energy.gov/sites/default/files/2026-01/Rio%20Grande%20LNG%202026%20CIC%20Response%20Letter%20-%20FINAL.pdf",
+   "said": "a transaction that closed on September 22, 2025 (Transaction II).19 RGLNG states that, through this Transaction II, Raven Holding Company LLC, a Delaware limited liability company and an affiliate of the Abu Dhabi National Oil Company (ADNOC), acquired a 22.79% interest in GIP V Velocity Acquisition Partners, L.P. (GIP V Velocity).20 GIP V Velocity is “an indirect upstream owner of a minimum of 46.12% economic interest in Rio Grande LNG Intermediate Holdings, LLC” (RGIH), which, in turn, is the upstream owner of RGLNG.21 According to RGLNG, Transaction II resulted in ADNOC, through its affiliates, acquiring an 11.7% equity stake in RGLNG."
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-09-30: Nine large US LNG plants were running on 30 September 2026, with permits to export 20.71 billion cubic feet a day, by the table of the Department of Energy. The department counts eleven large plants that use its permits to export US gas, because two of them are in Mexico. US plants under construction after a final investment decision held 17.71 billion more. These are the volumes it authorizes, not what the plants make in normal running.",
+   "url": "https://www.energy.gov/sites/default/files/2026-09/LNG%20Snapshot%20September%2030%202026.pdf",
+   "said": "Eleven large-scale LNG facilities are using authorizations to export U.S.-sourced natural gas. ... NORTH AMERICAN LARGE-SCALE LNG EXPORT PROJECTS WITH NON-FTA EXPORT AUTHORITY FROM DOE TO EXPORT U.S.-SOURCED NATURAL GAS Volume (Bcf/d) ... U.S. TOTAL 49.81 17.71 20.71 ... Phase 1 July operating 21 Energia Costa Azul | Ensenada, Mexico 2.18 0 0.44 2026 ... 24 NFE Altamira FLNG | Tamaulipas , Mexico 0.40 0 0.40 Aug. 2024 Operating"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Nine large US LNG plants were running on 30 September 2026, with permits to export 20.71 billion cubic feet a day, by the table of the Department of Energy. The department counts eleven large plants that use its permits to export US gas, because two of them are in Mexico. US plants under construction after a final investment decision held 17.71 billion more. These are the volumes it authorizes, not what the plants make in normal running.\" is done, and nothing later changed it: The two in Mexico are Energia Costa Azul, with 0.44 billion cubic feet a day running, and Altamira, with 0.40. The largest US plants were Sabine Pass at 4.55, Corpus Christi at 3.99 and Plaquemines at 3.85.",
+   "url": "https://www.energy.gov/sites/default/files/2026-09/LNG%20Snapshot%20September%2030%202026.pdf",
+   "said": "1 Sabine Pass | Cameron, LA 4.55 0 4.55 Operating ... 4 Corpus Christi | Corpus Christi, TX 4.46 0.47 3.99 ... Venture Global Plaquemines | Plaquemines 14 3.85 0 3.85 Dec. 2024 Operating ... 21 Energia Costa Azul | Ensenada, Mexico 2.18 0 0.44 2026 ... 24 NFE Altamira FLNG | Tamaulipas , Mexico 0.40 0 0.40 Aug. 2024 Operating"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-04-23: LNG export plants often run above their nominal capacity, though below their peak capacity, the Energy Information Administration says. It gives Golden Pass in Texas, once complete, a nominal 2.0 billion cubic feet a day and a peak of 2.4 billion.",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67564",
+   "said": "April 23, 2026 ... The total nominal capacity of the facility will be 2.0 Bcf/d (2.4 Bcf/d peak capacity). LNG export facilities often operate at more than 100% of their nominal capacity but less than 100% of their peak capacity."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"LNG export plants often run above their nominal capacity, though below their peak capacity, the Energy Information Administration says. It gives Golden Pass in Texas, once complete, a nominal 2.0 billion cubic feet a day and a peak of 2.4 billion.\" was followed on 2026-09-15: In September 2026 it gave the two largest US plants the same two measures: Sabine Pass a nominal 3.6 billion cubic feet a day and 4.6 billion at peak, and Corpus Christi 3.1 billion and 3.9 billion.",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68144",
+   "said": "September 15, 2026 ... The additional capacity expands the total nominal capacity of the facility to 3.1 billion cubic feet per day (Bcf/d), or 3.9 Bcf/d peak capacity. With the addition, the Corpus Christi terminal became the second-largest facility in the United States after Sabine Pass in Louisiana, which has a nominal capacity of 3.6 Bcf/d (4.6 Bcf/d peak capacity)."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2025-12: US LNG exports came to 569,267 million cubic feet in December 2025, more than in any month before it. That is about eighteen billion cubic feet a day.",
+   "url": "https://www.eia.gov/dnav/ng/hist/n9133us2m.htm",
+   "said": "Liquefied U.S. Natural Gas Exports (Million Cubic Feet) ... 2025 414,951 409,232 457,660 448,242 435,298 406,036 436,840 451,139 451,755 503,475 525,089 569,267"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"US LNG exports came to 569,267 million cubic feet in December 2025, more than in any month before it. That is about eighteen billion cubic feet a day.\" was followed on 2026-03: March 2026 passed it, with 573,089 million cubic feet. September, the latest month published, had 532,547 million.",
+   "url": "https://www.eia.gov/dnav/ng/hist/n9133us2m.htm",
+   "said": "2026 539,203 493,596 573,089 537,936 502,812 521,059 518,777 514,617 532,547 ... Release Date: 11/30/2026"
+  }
+ ]
+}

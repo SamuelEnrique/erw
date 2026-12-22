@@ -70,14 +70,14 @@
   {
    "gap": "The US Trade Representative proposed tariffs of up to 20 perc",
    "date": "2026-11-25",
-   "what": "The US Trade Representative proposed tariffs on goods from 14 economies: among them up to 20 percent on goods of China and of Singapore and 15 percent on goods of the European Union, each net of certain tariffs already in force and with exemptions for certain goods.",
+   "what": "The US Trade Representative proposed tariffs on goods from 14 economies: among them 15 percent on goods of the European Union, up to 18 percent on those of Indonesia and Malaysia, and up to 20 percent on those of Singapore, each net of certain tariffs already in force and with exemptions for certain goods.",
    "kind": "law, tax guidance or tariff",
    "parties": "USTR; Clean Fuels Alliance America",
    "law": true,
    "rank": 1,
    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
    "title": "USTR Makes Determinations and Proposes Actions in 14 Section 301 Investigations",
-   "said": "The 14 economies covered by today's determinations are China, the European Union, Singapore ... tariffs of up to 20 percent, net of existing Section 301 tariffs, on all goods of Singapore, with exemptions for certain goods ... on all goods of the EU a tariff rate of 15 percent, net of MFN rates and existing Section 301 tariffs, with exemptions for certain goods",
+   "said": "The 14 economies covered by today’s determinations are China, the European Union, Singapore ... on all goods of the EU a tariff rate of 15 percent, net of MFN rates and existing Section 301 tariffs, with exemptions for certain goods ... tariffs on all goods of Indonesia of up to 18 percent, net of existing Section 301 tariffs, with exemptions for certain goods ... tariffs on all goods of Malaysia of up to 18 percent, net of existing Section 301 tariffs, with exemptions for certain goods ... tariffs of up to 20 percent, net of existing Section 301 tariffs, on all goods of Singapore, with exemptions for certain goods",
    "publisher": "US Trade Representative",
    "state": {
     "is": "still open",
@@ -147,7 +147,7 @@
     "date": "2026-09-01",
     "what": "The plant was making 60 million gallons of aviation fuel a year and expected to pass 80 million by the end of 2026 and 120 million by spring 2027. The money is to come from its own earnings and a last USD 34 million of the federal loan, with no outside equity.",
     "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000029/montanarenewablesannounces.htm",
-    "said": "Montana Renewables is currently producing at a run-rate of 60 million gallons of SAF per year; expects to exceed an 80 million gallon run-rate by year-end 2026; surpass 120 million gallons by Spring 2027 ... Phase 2 DOE funding is reduced from up to $658 million to a single, final draw of $34 million, with the balance of the expansion self-funded from MRL earnings. ... The amended structure requires no third-party equity",
+    "said": "Phase 2 DOE funding is reduced from up to $658 million to a single, final draw of $34 million, with the balance of the expansion self-funded from MRL earnings. ... The amended structure requires no third-party equity ... Montana Renewables is currently producing at a run-rate of 60 million gallons of SAF per year; expects to exceed an 80 million gallon run-rate by year-end 2026; surpass 120 million gallons by Spring 2027",
     "publisher": "Calumet"
    }
   },

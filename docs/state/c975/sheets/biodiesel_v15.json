@@ -1,0 +1,145 @@
+{
+ "key": "biodiesel",
+ "niche": "Renewable diesel and biodiesel made in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.round",
+   "claim": "LanzaJet: its latest funding round is Senior secured notes, first of two closings, USD 10.0 million issued and a further USD 10.0 million committed on conditions, of up to USD 25.0 million, 2026-10-14, from Future Solution Investments, a company tied to a large existing stockholder of LanzaTech",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843724/000162828026074002/lnza-20260930.htm",
+   "said": "FSI, an entity affiliated with a large existing stockholder of the Company, as purchaser and collateral agent ... LanzaJet issued $10.0 million aggregate principal amount of senior secured notes (the “FSI Senior Secured Notes”) to FSI on the Tranche 1 Closing Date and may issue up to $25.0 million aggregate principal amount of FSI Senior Secured Notes in total. ... to purchase an additional $10.0 million aggregate principal amount of FSI Senior Secured Notes at a subsequent closing to occur on or before December 1, 2026"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-12-13: California's Low Carbon Fuel Standard credits changed hands at an average of USD 90.93 a tonne in the week of 7 to 13 December 2026.",
+   "url": "https://ww2.arb.ca.gov/resources/documents/weekly-lcfs-credit-transfer-activity-reports",
+   "said": "LCFS Weekly Snapshot December 7, 2026 - December 13, 2026 ... Average Price3 ($/MT) $90.93"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"California's Low Carbon Fuel Standard credits changed hands at an average of USD 90.93 a tonne in the week of 7 to 13 December 2026.\" is done, and nothing later changed it: The credit averaged USD 80.60 a tonne in the third quarter of 2026, against USD 53.36 a year before, and USD 71.43 in the first nine months, against USD 57.30.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026066795/a9302026exh9901earningsrel.htm",
+   "said": "Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 ... California Low-Carbon Fuel Standard carbon credit (dollars per metric ton) 80.60 53.36 71.43 57.30"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-11-30: US plants made 7,335 thousand barrels of renewable diesel and 1,179 thousand barrels of other biofuels in September 2026. At forty-two gallons a barrel that is about three hundred and fifty-eight million gallons, or about eighty-six percent of what the Energy Information Administration says they could have made that month.",
+   "url": "https://www.eia.gov/dnav/pet/pet_sum_snd_d_nus_mbbl_m_cur.htm",
+   "said": "Biofuels Plant Net Production ... Renewable Diesel Fuel - - 7,335 ... Other Biofuels - - 1,179 ... Release Date: 11/30/2026"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"US plants made 7,335 thousand barrels of renewable diesel and 1,179 thousand barrels of other biofuels in September 2026. At forty-two gallons a barrel that is about three hundred and fifty-eight million gallons, or about eighty-six percent of what the Energy Information Administration says they could have made that month.\" is done, and nothing later changed it: The plants could make 5,033 million gallons a year of renewable diesel and other biofuels, which is about four hundred and fourteen million gallons in a month of 30 days.",
+   "url": "https://www.eia.gov/dnav/pet/pet_pnp_capbio_dcu_nus_m.htm",
+   "said": "Biofuels Operable Production Capacity (Million Gallons per Year) ... Sep-26 ... Renewable Diesel and Other Biofuels 4,969 4,969 4,969 4,972 4,972 5,033 ... Release Date: 11/30/2026"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-11-25: The US Trade Representative proposed tariffs on goods from 14 economies: among them 15 percent on goods of the European Union, up to 18 percent on those of Indonesia and Malaysia, and up to 20 percent on those of Singapore, each net of certain tariffs already in force and with exemptions for certain goods.",
+   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+   "said": "The 14 economies covered by today’s determinations are China, the European Union, Singapore ... on all goods of the EU a tariff rate of 15 percent, net of MFN rates and existing Section 301 tariffs, with exemptions for certain goods ... tariffs on all goods of Indonesia of up to 18 percent, net of existing Section 301 tariffs, with exemptions for certain goods ... tariffs on all goods of Malaysia of up to 18 percent, net of existing Section 301 tariffs, with exemptions for certain goods ... tariffs of up to 20 percent, net of existing Section 301 tariffs, on all goods of Singapore, with exemptions for certain goods"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"The US Trade Representative proposed tariffs on goods from 14 economies: among them 15 percent on goods of the European Union, up to 18 percent on those of Indonesia and Malaysia, and up to 20 percent on those of Singapore, each net of certain tariffs already in force and with exemptions for certain goods.\" is still open as of 2026-11-30: Imported renewable diesel stays exempt from the proposed tariffs, says Clean Fuels Alliance America, the trade association of US makers, because it has the same customs code as petroleum diesel. US makers pay tariffs on the raw materials they import, while makers abroad get them at a relatively lower cost.",
+   "url": "https://cleanfuels.org/clean_fuels_welcomes_ustr_section_301_investigation_report/",
+   "said": "expressed disappointment that imported renewable diesel remains exempt from the proposed tariffs. Under current tariff policies - including existing Section 301 tariffs - distillate fuels are exempt. Since renewable diesel is classified under the same Harmonized Tariff Schedule code as petroleum diesel, imports are also exempt. While U.S. biodiesel, renewable diesel and SAF producers pay tariffs on imported feedstocks, overseas producers access them at a relative reduced cost."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-12-14: US makers of biodiesel, renewable diesel and like fuels used nearly 40 billion pounds of fats and oils in the year to September 2026, of which 61 percent was vegetable oil, and made a record 5.3 billion gallons. Soybean oil gave 14.8 billion pounds, tallow 8.1 billion, corn oil 4.8 billion and canola oil 3.6 billion.",
+   "url": "https://www.ers.usda.gov/media/30505/ocs-26l.pdf?v=76541",
+   "said": "Biomass-based diesel production in MY 2025/26 reached a record 5.3 billion gallons and utilized nearly 40 billion pounds of feedstocks ... Marketing year (October-September) ... increased to 61 percent in MY 2025/26 ... Both soybean oil and canola oil use in biofuels finished higher than last year at 14.8 billion pounds and 3.6 billion pounds, respectively. In addition, corn oil biofuel use increased to 4.8 billion pounds. The decline in animal fat usage is largely a result of lower tallow use at 8.1 billion pounds."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"US makers of biodiesel, renewable diesel and like fuels used nearly 40 billion pounds of fats and oils in the year to September 2026, of which 61 percent was vegetable oil, and made a record 5.3 billion gallons. Soybean oil gave 14.8 billion pounds, tallow 8.1 billion, corn oil 4.8 billion and canola oil 3.6 billion.\" is still open as of 2026-12-14: USDA forecasts that biofuels will take 17.8 billion pounds of soybean oil in the year to September 2027, at an average price of 68 cents a pound.",
+   "url": "https://www.ers.usda.gov/media/30505/ocs-26l.pdf?v=76541",
+   "said": "The forecast for soybean oil use in biofuel production for MY 2026/27 is unchanged this month at 17.8 billion pounds ... The MY 2026/27 average price for soybean oil is unchanged at 68 cents per pound."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-11-30: US biofuel makers used 1,413 million pounds of soybean oil in September 2026, 758 million of tallow, 619 million of yellow grease, which includes used cooking oil, 427 million of corn oil and 293 million of canola oil.",
+   "url": "https://www.eia.gov/dnav/pet/pet_pnp_feedbiofuel_dcu_nus_m.htm",
+   "said": "Feedstocks Consumed for Production of Biofuels (Million Pounds) ... Sep-26 ... Tallow 660 796 754 771 511 758 ... Yellow Grease 471 605 689 610 607 619 ... Total Canola Oil 365 293 320 330 381 293 ... Total Corn Oil 477 457 365 453 373 427 ... Total Soybean Oil 1,224 1,434 1,556 1,687 1,400 1,413 ... Yellow grease includes used cooking oil. ... Release Date: 11/30/2026"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"US biofuel makers used 1,413 million pounds of soybean oil in September 2026, 758 million of tallow, 619 million of yellow grease, which includes used cooking oil, 427 million of corn oil and 293 million of canola oil.\" is done, and nothing later changed it: More than half of the soybean oil, 779 million pounds, went to biodiesel plants and 634 million to renewable diesel plants. Renewable diesel plants took most of the corn oil, 388 million pounds.",
+   "url": "https://www.eia.gov/dnav/pet/pet_pnp_feedbiofuel_dcu_nus_m.htm",
+   "said": "Total Corn Oil 477 457 365 453 373 427 ... Renewable Diesel Plants 438 406 330 411 340 388 ... Total Soybean Oil 1,224 1,434 1,556 1,687 1,400 1,413 2021-2026 Biodiesel Plants 686 747 790 816 775 779 2021-2026 Renewable Diesel Plants 537 687 766 871 625 634"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-09-01: Calumet set out a smaller plan to expand Montana Renewables at Great Falls: USD 137 million is left to spend, in place of the USD 1.2 billion first planned, to reach about 200 million gallons a year of aviation fuel by the end of 2028.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000029/montanarenewablesannounces.htm",
+   "said": "September 1, 2026 ... The total remaining project capital spend for this expansion is $137 million, compared to the $1.2 billion megaproject contemplated in the original loan ... and reach approximately 200 million gallons by year-end 2028"
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Calumet set out a smaller plan to expand Montana Renewables at Great Falls: USD 137 million is left to spend, in place of the USD 1.2 billion first planned, to reach about 200 million gallons a year of aviation fuel by the end of 2028.\" is still open as of 2026-09-01: The plant was making 60 million gallons of aviation fuel a year and expected to pass 80 million by the end of 2026 and 120 million by spring 2027. The money is to come from its own earnings and a last USD 34 million of the federal loan, with no outside equity.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000029/montanarenewablesannounces.htm",
+   "said": "Phase 2 DOE funding is reduced from up to $658 million to a single, final draw of $34 million, with the balance of the expansion self-funded from MRL earnings. ... The amended structure requires no third-party equity ... Montana Renewables is currently producing at a run-rate of 60 million gallons of SAF per year; expects to exceed an 80 million gallon run-rate by year-end 2026; surpass 120 million gallons by Spring 2027"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-10-20: XCF Global agreed to buy the idle Paramount, California, plant from Air Products for USD 10,000,000 at closing and a further USD 50,000,000 within three years, less if it pays early. XCF puts the size of the plant at about 50 million gallons a year.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226052518/form10-q.htm",
+   "said": "entered into an Asset Purchase and Sale Agreement ... with Air Products Manufacturing LLC ... The purchase price consists of (i) $10,000,000 in cash payable at closing, subject to customary prorations and adjustments, and (ii) an additional payment with a base amount of $50,000,000, which may be prepaid at any time without premium or penalty, with payments made within twenty-four months after closing reducing the base amount by a specified factor that declines over time. ... final payment is due thirty-six months after closing. ... Management estimates that the facility has the potential to contribute approximately 50 million gallons of annual renewable fuel production capacity"
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"XCF Global agreed to buy the idle Paramount, California, plant from Air Products for USD 10,000,000 at closing and a further USD 50,000,000 within three years, less if it pays early. XCF puts the size of the plant at about 50 million gallons a year.\" is still open as of 2026-12-21: The purchase had not closed: on 15 December 2026 buyer and seller moved the date after which either may walk away to 31 December 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226057657/form8-k.htm",
+   "said": "The Purchase Agreement provided that either party may terminate the Purchase Agreement if closing has not occurred by 5:00 p.m. (Central Time) on December 15, 2026 (the “Outside Date”) ... extends the Outside Date to December 31, 2026. ... Dated: December 21, 2026"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-12-10: A lender gave XCF Global a commitment letter to pay for the Paramount plant it is buying from Air Products, so this is money for that one purchase, not a second deal. A bridge loan of USD 12,240,000 covers the USD 10,000,000 due at closing. Up to USD 110,000,000 would follow, of which up to USD 45,250,000 is a sale and leaseback of the plant that repays USD 10,000,000 of the bridge loan and pays Air Products the rest, and USD 59,750,000 a loan to restart it.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/form8-k.htm",
+   "said": "a single advance of a $12,240,000 senior secured Bridge Loan ... to fund the $10,000,000 closing payment under the Asset Purchase and Sale Agreement with Air Products Manufacturing LLC ... up to $110,000,000 in Take Out Financing ... up to $45,250,000 in acquisition funding by an owner entity, which will acquire the Paramount Facility from the Paramount Borrower and lease it back ... with the proceeds applied to repay $10,000,000 of the Bridge Loan and pay the deferred payment amount under the Air Products Purchase Agreement ... $59,750,000 senior secured restart loan"
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"A lender gave XCF Global a commitment letter to pay for the Paramount plant it is buying from Air Products, so this is money for that one purchase, not a second deal. A bridge loan of USD 12,240,000 covers the USD 10,000,000 due at closing. Up to USD 110,000,000 would follow, of which up to USD 45,250,000 is a sale and leaseback of the plant that repays USD 10,000,000 of the bridge loan and pays Air Products the rest, and USD 59,750,000 a loan to restart it.\" is still open as of 2026-12-14: The company is not a party to the commitment letters and cannot enforce them. A separate letter covers up to USD 191,000,000 for its plant at Reno.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/form8-k.htm",
+   "said": "issued by New Rise CFO SPV 1 LLC ... for an up to $191,000,000 New Rise Reno Acquisition, Lease Continuation and Reinstatement Facility ... The Company is not a party to the Commitment Letters and may not rely on or enforce them; its rights will arise only under the Mirror Agreement, which has not yet been entered into. ... Dated: December 14, 2026"
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-10-20: XCF Global completed its all-stock merger with Southern Energy Renewables, four days after the one with DevvStream took effect. It issued 119,397,857 shares to the holders of Southern, about 20% of its shares after the two mergers.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2019793/000121390026111746/ea0309265-8k_xcfglobal.htm",
+   "said": "consummated on October 16, 2026, and (iii) Southern Merger Sub merging with and into Southern Energy ... consummated on October 20, 2026 ... were converted into 119,397,857 XCF Global Common Shares ... the former holders of Southern Energy shares hold approximately 20% of the XCF Global Common Shares following consummation of the Mergers"
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"XCF Global completed its all-stock merger with Southern Energy Renewables, four days after the one with DevvStream took effect. It issued 119,397,857 shares to the holders of Southern, about 20% of its shares after the two mergers.\" was followed on 2026-11-18: A month later Nasdaq decided to delist XCF's shares.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226053814/ex99-1.htm",
+   "said": "On November 18, 2026, the Company received a notice from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) determining to delist XCF’s Class A common stock"
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-10-14: LanzaJet's owners and lenders exchanged part of its debt, some convertible notes and preferred stock, and rights to buy its fuel for warrants on new senior preferred stock, priced at USD 0.001 a share. LanzaTech, which held about 45.7% of LanzaJet, received a warrant that would lift it to 66.67% if USD 20.0 million of new secured notes is funded. Future Solution Investments, a company tied to a large existing stockholder of LanzaTech, bought the first USD 10.0 million of those notes.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843724/000162828026074002/lnza-20260930.htm",
+   "said": "FSI, an entity affiliated with a large existing stockholder of the Company, as purchaser and collateral agent ... LanzaJet issued $10.0 million aggregate principal amount of senior secured notes ... ownership interest to approximately 45.7% ... with an exercise price of $0.001 per share, to purchase shares of newly created tranches of preferred stock ... (ii) certain convertible notes and preferred stock of LanzaJet and (iii) the relinquishment of certain offtake rights ... LanzaTech, Inc. would own 66.67% of LanzaJet’s fully diluted shares, assuming $20.0 million of FSI Senior Secured Notes is funded"
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"LanzaJet's owners and lenders exchanged part of its debt, some convertible notes and preferred stock, and rights to buy its fuel for warrants on new senior preferred stock, priced at USD 0.001 a share. LanzaTech, which held about 45.7% of LanzaJet, received a warrant that would lift it to 66.67% if USD 20.0 million of new secured notes is funded. Future Solution Investments, a company tied to a large existing stockholder of LanzaTech, bought the first USD 10.0 million of those notes.\" is still open as of 2026-11-16: On 16 November 2026 the second USD 10.0 million of the notes was still a commitment, on conditions, to be bought by 1 December 2026, and up to USD 5.0 million more could be sold with it. The warrants had not yet changed who owns LanzaJet.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843724/000162828026074002/lnza-20260930.htm",
+   "said": "to purchase an additional $10.0 million aggregate principal amount of FSI Senior Secured Notes at a subsequent closing to occur on or before December 1, 2026 ... may purchase up to an additional $5.0 million aggregate principal amount of FSI Senior Secured Notes on the Tranche 2 Closing Date. ... The issuance of the LanzaJet Warrants had no immediate effect on the Company’s ownership of LanzaJet."
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-10-22: Diamond Green Diesel, Valero's renewable diesel venture, made an operating profit of USD 353 million in the third quarter of 2026 after a loss of USD 28 million a year before. Its margin was USD 1.62 a gallon against USD 0.50; after running costs and depreciation USD 1.12 a gallon was left, against a loss of USD 0.11. In nine months it made USD 1,209 million after a loss of USD 248 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026066795/a9302026exh9901earningsrel.htm",
+   "said": "The Renewable Diesel segment, which consists of the Diamond Green Diesel joint venture (DGD) ... Renewable Diesel operating income (loss) (from Table Page 5) $ 353 $ (28) $ 1,209 $ (248) ... Renewable Diesel margin per gallon of sales $ 1.62 $ 0.50 $ 1.81 $ 0.26 ... Renewable Diesel operating income (loss) per gallon of sales $ 1.12 $ (0.11) $ 1.29 $ (0.34)"
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"Diamond Green Diesel, Valero's renewable diesel venture, made an operating profit of USD 353 million in the third quarter of 2026 after a loss of USD 28 million a year before. Its margin was USD 1.62 a gallon against USD 0.50; after running costs and depreciation USD 1.12 a gallon was left, against a loss of USD 0.11. In nine months it made USD 1,209 million after a loss of USD 248 million.\" is done, and nothing later changed it: Its raw materials cost more in the quarter than a year before: used cooking oil USD 0.76 a pound against USD 0.62, distillers corn oil USD 0.77 against USD 0.64, and tallow USD 0.75 against USD 0.62, all on the Gulf Coast.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026066795/a9302026exh9901earningsrel.htm",
+   "said": "U.S. Gulf Coast (USGC) used cooking oil (dollars per pound) 0.76 0.62 0.74 0.56 USGC distillers corn oil (dollars per pound) 0.77 0.64 0.76 0.58 USGC fancy bleachable tallow (dollars per pound) 0.75 0.62 0.73 0.56"
+  }
+ ]
+}

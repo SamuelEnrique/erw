@@ -605,6 +605,8 @@ DERIVED_OK = {
     # chain 975 (session 31014): the customs record of wood pellets, the tonnage alone, for the places named in ENTITY_ONLY
     # (docs/methods/census_wood_pellet_exports.md)
     "census_wood_pellet_exports_monthly": {"export_quantity": "wood pellets exported from the US in the month"},
+    # chain 975: 372 states and sectors, more than the catalog takes whole; the price US homes pay, which both home solar readers of try 4 missed
+    "eia_retail_electricity_prices": {"retail_price": "average price paid for electricity, by month"},
 }
 # chain 975 (session 31010): a unit's code in a table, and the words a report prints for it (the same figure)
 UNIT_WORDS = {"kbbl": "thousand barrels", "kbbl/d": "thousand barrels a day", "t": "tonnes"}
@@ -622,6 +624,7 @@ FULL_YEARS_ONLY.add("epa_rfs_fuel_annual")      # EPA's credit year in progress 
 LAST_WHOLE = {"lbnl_tracking_the_sun": 2023}
 # chain 905: a derived table offered for some of its entities only
 ENTITY_ONLY = {"ercot_storage_dam_awards_monthly": {"ercot:esr_fleet"},
+               "eia_retail_electricity_prices": {"eia:retail_price:US:RES"},
                "eia_petroleum_snd_monthly": {"eia_petroleum_snd:MCREXUS2"},      # chain 975 (session 31012): crude oil alone
                "eia_petroleum_exports_by_destination": {f"eia_petroleum_exports:NUS-{c}:EPC0" for c in _CRUDE_TO},
                "census_wood_pellet_exports_monthly": {f"census_wood_pellets:{c}" for c in ("all", *_PELLETS_TO)}}
