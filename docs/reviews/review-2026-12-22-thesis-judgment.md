@@ -12,8 +12,9 @@ same store, four reports written outside the assembly were read blind beside the
 readers. All ten forwarded the other report and none the tool's. Then agents wrote four niches under one brief, and
 eight more fresh readers each read one of those reports alone, as your bar asks: 7, 7, 7, 8, 8, 7, 7, 7. The tool's
 own reports of the same four niches, read alone, had 6, 6, 6.5, 6.5, 6, 6, 5, 5. **So the honest size of the gain
-is a point to a point and a half: from 6 to 7, with every reader saying show and none finding a blocking fault. An
-8 is in reach and not yet held: no report has two readers at 8 who saw it alone.**
+is a point to a point and a half: from 6 to 7, with every reader saying show and none finding a blocking fault.
+And it stops at 7.** The two nearest reports were then mended once from their readers' lists and read by four new
+readers: 7, 7, 7, 7. Of twelve readings alone, ten are 7 and two are 8, and no report has two readers at 8.
 
 ## A. Why it stays at 6
 
@@ -99,13 +100,34 @@ the same way afterwards, the tool's lowest (geothermal) and its smallest store (
 (Web search was cut off part of the way for six of the eight by this session's allowance: they had between 1 and
 13 searches and read 35 to 48 pages directly. The two pellets readers had about 20 each.)
 
+**One mending pass does not make an 8.** The two reports nearest the bar were each given to an agent as editor,
+with their readers' verdicts: mend every fault named, and add a fact from outside only after opening its page. Two
+new readers then read each mended report alone (`docs/state/c995/mend_brief.md`, the notes beside the reports).
+
+| Report | Faults named, mended in full or in part | Facts added from pages opened | Alone before | Alone after |
+|---|---|---|---|---|
+| Wood pellets | 23, 21 | about 33 | 8, 7 | 7, 7 |
+| LNG export terminals | 37, 31 | 30 | 7, 8 | 7, 7 |
+
+- **The new readers did not find the old faults. They found new ones**, and again none that blocks. Each had 16 to
+  30 searches and brought back things no earlier reader had: a July issue of the price report where the mender
+  had January's; the coupon of a bond the report called unpriced; a repair time of April overtaken by the
+  company's own statement of December; four to six agreements of the year the list lacks.
+- **They are of one kind: the report is behind the day it is read on**, or says "not given" of what one search
+  gives. A store gathered once and a writer held to it cannot see this. A reader with thirty searches always can.
+- **The scale itself matters.** The readers' brief says "7 or more means SHOW" and says nothing of what an 8 is.
+  Ten of twelve fresh readers gave exactly 7: show, with a list. Each of the two 8s sits beside a 7 from the other
+  reader of the same report. On this instrument an 8 and a 7 are within its noise, and "two readers at 8" is
+  partly a matter of which two readers.
+
 ## What each costs for one report
 
 | Way | Tokens for the writing, measured | Note |
 |---|---|---|
 | The pipeline's writing calls (4 to 7 calls) | about 73,000 to 154,000 in and 6,000 to 14,000 out, ten niches' last tries, counted at four characters a token | The paid runs of 14 December cost USD 0.77 each on average; the plan with the store is USD 1.00 |
 | An agent with the store and the tables | 158,000 to 353,000, four reports (LNG 158,000; geothermal 208,000; pellets 346,000; EV 353,000), 21 to 43 minutes each, as this session counts an agent's tokens | One pass, no second try |
-| One cold reader with thirty searches, as a gate | 172,000 to 212,000 | Eight readers of one report each |
+| One mending pass by an agent, from two to four verdicts | 196,000 and 204,000, 50 and 31 minutes | Did not raise the score |
+| One cold reader with thirty searches, as a gate | 172,000 to 245,000 | Twelve readers of one report each |
 
 Both ways need the store first, and its cost is the same for both. The pipeline's low price a run is not its price
 a report: chain 975 ran each niche six times, with a mend of the code between, to reach 6.3.
@@ -123,15 +145,20 @@ a report: chain 975 ran each niche six times, with a mend of the code between, t
    not into the prose.
 4. **Spend the mending on the store's search**: latest rounds, the companies a search finds in a minute, deal
    prices of earlier years. This is what every reader found missing in both reports of a pair.
-5. **On 4 January, sell reports, not a button.** A report on a niche whose store is built, and whose cold readers
-   said 8 reading it alone, can be sold that day. LNG and wood pellets are the nearest: each has a 7 and an 8 alone, with its mends named. A box
-   that writes any niche in minutes cannot be promised by then: no paid run can be tested before 1 January, and the
-   launch audit already holds the tool back.
+5. **On 4 January, sell reports, not a button.** A box that writes any niche in minutes cannot be promised by
+   then: no paid run can be tested before 1 January, and the launch audit already holds the tool back. A report on
+   a niche whose store is built can be: written by an agent, checked, read cold, mended, and dated.
+6. **Decide what the bar is, because no report meets "two readers at 8, read alone" today**, and one mending pass
+   did not bring one there. What the evidence supports for 4 January is a report that twelve of twelve cold readers
+   would show, with no blocking fault, at 7. If the bar stays at 8, the reader's brief should first say what an 8
+   is, or the bar cannot be told from noise.
 
 What this gives up: a fixed price near a dollar a run, and the same layout every time. What I am not sure of:
-whether the last point, from 7 to 8, comes from the "not given" check and one mending pass, or needs the store's
-search mended first. I think both, and neither is tested here. Four niches of twelve were written this way. And an
-agent's cost varies more than a pipeline's: the four measured differ by more than two to one.
+whether an 8 can be reached at all by reading and mending in turn. One pass did not. A second pass of another kind
+(the editor first reads as the next reader will: every first-page claim against anything later, every dated source
+against its latest issue) is running on the same two reports as this is written; its result is added below when
+it is in. Four niches of twelve were written this way. And an agent's cost varies more than a pipeline's: the four
+measured differ by more than two to one.
 
 ## B. The investor's five minutes
 

@@ -7,7 +7,7 @@ reads and tests, and builds nothing that lands. Branch `wip/c995-judgment` only,
 install, no build, never the whole test suite. Model spend: USD 0 (no model API; the readers are agents of this
 session).
 
-**If this window stops here:** (13:25, 22 December) All four parts are written and pushed, and the two checks of part A's own doubts are in the page. A and B: `docs/reviews/review-2026-12-22-thesis-judgment.md` (evidence `docs/state/c995/part_a_account.md`). C: `docs/reviews/research-editor-proposal-2026-12-22.md`. D: `docs/reviews/review-2026-12-22-strangers.md`. The session report: `docs/state/c995/report.md`, with what is for Samuel's ruling and a "To finish". Running since 13:25, a test of the page's last open question (does one mending pass turn a 7 into an 8): two menders on the LNG and the wood pellets reports under `docs/state/c995/mend_brief.md` (to `docs/state/c995/agent/lng_agent2.md` and `pellets_agent2.md`), then two new readers of each alone. If they are lost, everything above stands as pushed. To push: `bash docs/state/c995/push.sh` from the worktree's root.
+**If this window stops here:** (14:40, 22 December) All four parts are written and pushed, and the two checks of part A's own doubts are in the page. A and B: `docs/reviews/review-2026-12-22-thesis-judgment.md` (evidence `docs/state/c995/part_a_account.md`). C: `docs/reviews/research-editor-proposal-2026-12-22.md`. D: `docs/reviews/review-2026-12-22-strangers.md`. The session report: `docs/state/c995/report.md`, with what is for Samuel's ruling and a "To finish". The mending test is in the page: one pass gave 7, 7, 7, 7. Running since 14:32, a second pass of another kind under `docs/state/c995/mend_brief2.md` on the same two reports (to `docs/state/c995/agent/pellets_agent3.md` and `lng_agent3.md`), then two new readers of each alone. If they are lost, everything above stands as pushed. To push: `bash docs/state/c995/push.sh` from the worktree's root.
 
 ## The four parts
 
@@ -35,6 +35,7 @@ session).
 | 12:36 | With the four parts pushed, two checks of the page's own doubts were begun: the two agent-written reports read alone by two fresh readers each, and two more niches (geothermal, the tool's lowest at 5 and 5; wood pellets, the smallest store) written by an agent | A score moves with what is read beside it, and Samuel's bar is of a report read alone. Four niches are few, and none was a weak one |
 | 12:36 | The writer's brief now says that "session" is barred only as a word for this project's work | The EV writer had replaced "charging session" throughout |
 | 13:25 | A fourth test was begun: one mending pass on the two reports nearest the bar (LNG, wood pellets), each then read alone by two new readers. A fact a reader found outside the store may enter only if the mender opens the page and reads it there | The page says an 8 is in reach and says it is not tested whether one pass gets there. That is the question Samuel's date turns on, and it can be answered today |
+| 14:32 | A second pass was begun on the same two reports, of another kind: the editor first reads as the next reader will (each first-page claim against anything later, each dated source against its latest issue, the five main companies' last 90 days), then mends | The first pass mended what was named and the next readers found new things of one kind, a report behind its day. Whether that kind can be exhausted is what decides if reading and mending in turn ever reaches 8 |
 
 ## Steps
 
@@ -60,3 +61,8 @@ session).
 | 12:49 | 36023 | Part A. The two agent-written reports read alone by four fresh readers: EV 7 and 7, LNG 7 and 8. The page corrected: the paired 8s were lifted by what was read beside them |
 | 13:10 | 36025 | Part A. Wood pellets written by an agent (345,684 tokens) and read alone by two: 8 and 7 (the tool's own: 6 and 6) |
 | 13:25 | 36028 | Part A. Geothermal written by an agent (208,420 tokens) and read alone by two: 7 and 7 (the tool's own: 5 and 5). The page, the evidence file (sections 6 and 7) and the report brought to these results |
+| 13:57 | 36030 | Part A. The wood pellets report mended once by an agent (203,822 tokens): 23 faults named, 21 mended in full or part |
+| 14:07 | 36031 | Part A. The mended pellets report read alone by two new readers: 7 and 7 (before: 8 and 7) |
+| 14:15 | 36032 | Part A. The LNG report mended once by an agent (196,450 tokens): 37 faults named, 31 mended in full or part |
+| 14:28 | 36033 | Part A. The mended LNG report read alone by two new readers: 7 and 7 (before: 7 and 8) |
+| 14:40 | 36034 | Part A. The mending test written into the page, the evidence file (section 8) and the report; a second pass begun |

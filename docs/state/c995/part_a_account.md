@@ -228,3 +228,36 @@ tokens, 21 minutes). Two fresh readers read each alone (`geo_solo1.md`, `geo_sol
 - Searches each solo reader had before the allowance ran out: EV 13 and 12, LNG 5 and 1, pellets 19 and 21,
   geothermal 11 and 8. Each then read 30 to 48 pages directly.
 
+## 8. One mending pass on the two nearest reports
+
+An agent as editor, under `docs/state/c995/mend_brief.md`, was given each report, its writer's note, the store and
+the verdicts on it (pellets: the two solo verdicts; LNG: the two solo and the two paired verdicts on the agent's
+report). Rule: mend every fault named or answer it; a fact from outside the store enters only from a page the
+editor opened. Results: `docs/state/c995/agent/pellets_agent2.md` with `pellets_mend_notes.md` (203,822 tokens, 31
+minutes; 23 faults named, 15 mended in full and 6 in part; about 33 facts added, 20 of them from 8 new pages) and
+`lng_agent2.md` with `lng_mend_notes.md` (196,450 tokens, 50 minutes; 37 named, 26 in full and 5 in part; 30 facts
+added, 11 of them from 6 new pages). Two new readers read each alone (`pellets_solo3.md`, `pellets_solo4.md`,
+`lng_solo3.md`, `lng_solo4.md`).
+
+| Report | Alone before the pass | Alone after | Searches the new readers had |
+|---|---|---|---|
+| Wood pellets | 8, 7 | 7, 7 | 27, 30 |
+| LNG export terminals | 7, 8 | 7, 7 | 21, 16 |
+
+- All four say show; none marks a blocking fault; no company or capital row was found wrong in either report.
+- What the new readers put between the report and an 8 was new each time. Pellets: a later open issue of the Argus
+  price report (one reader opened the issue of 1 July 2026: spot USD 230.72 a tonne against the report's 205.43, so
+  the contract's premium over spot is about 15%, not 25%); the coupon of Drax's November bond (5.875%, read in the
+  company's announcement) where the report says none is given; the FCA closing its Drax investigation on 18 June
+  2026; three makers' status "not found" that are private. LNG: QatarEnergy's statement of 5 December 2026 that the
+  repair looks like three years where the report carries five from an April outlook; four to six agreements of the
+  year missing from a list of eleven; bank margins for a second company on a cited filing, where the report says
+  only one company's are given; a cost a tonne that includes a transfer between phases.
+- Both pellets readers found the later price issue and the FCA closing, apart. Both LNG readers found the
+  agreements list short. So the finds are not endless, but one pass does not exhaust them.
+- Over the twelve solo readings of agent-written reports: 7 ten times, 8 twice. The reader brief
+  (`docs/state/c975/reader_brief.md`, line 52) defines one point of the scale: "7 or more means SHOW".
+- The mended reports are longer (pellets 7,495 words by the plain count; LNG 8,621 by the plain count and 7,495
+  without table bars), and the pellets editor cut the fourth series for room. Neither new reader of pellets named
+  the missing series; both passed the trends line on the three that remain.
+
