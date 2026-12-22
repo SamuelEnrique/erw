@@ -1,15 +1,15 @@
 # Public EV fast charging in the US
-Geography United States | written 22 December 2026 | 124 sources cited | every figure is from a cited page or an ERW table; a figure marked "arithmetic" is worked out here from cited figures
+Geography United States | written 22 December 2026 | 121 sources cited | every figure is from a cited page or an ERW table; a figure marked "arithmetic" is worked out here from cited figures
 
 ## 1. The market on one page
 
-1. **Ports are being added faster than cars.** The Department of Energy counted 82,392 public DC fast charging ports on 21 December 2026, 15,692 more than a year earlier, a rise of 23.5% (arithmetic) [S1, S80]. New electric vehicle sales in the third quarter of 2026 were 262,649, 39.5% below the same quarter of 2025 [S26]. At the end of 2025 there were 82.9 registered electric vehicles for each DC fast port, down from 93.8 two years before (arithmetic, T1, T2). Sections 4 and 5.
+1. **Ports are growing faster than the car fleet.** The Department of Energy counted 82,392 public DC fast charging ports on 21 December 2026, 15,692 more than a year earlier, a rise of 23.5% (arithmetic) [S1, S80]. New electric vehicle sales in the third quarter of 2026 were 262,649, 39.5% below the same quarter of 2025 [S26]. At the end of 2025 there were 82.9 registered electric vehicles for each DC fast port, down from 93.8 two years before (arithmetic, T1, T2). Sections 4 and 5.
 2. **Use of each port has roughly held so far.** Public fast chargers gave 50.3 million charges in the third quarter of 2026, up 26% on a year earlier, from 25% more ports [S13]: about 6.8 charges a port a day (arithmetic). Each of EVgo's public stalls sold 283 kWh a day, 4% less than a year earlier, and 7% more once the free charging that carmakers pay for is left out [S18]. Sections 3 and 5.
 3. **One operator's stall, margin against cost.** EVgo's charging network brought in USD 71.8 million in that quarter and cost USD 43.8 million to run before depreciation [S18]: a margin of USD 28.0 million, or about USD 27,900 for each public stall over a year at that quarter's rate (arithmetic, a run-rate). A national laboratory's estimate for a port of 350 kW or more, bought and installed, is USD 180,100 to USD 285,300 (arithmetic from [S124]). The company as a whole had an operating loss of USD 49.4 million in the quarter [S18]. Section 3.
 4. **Most of that operator's revenue growth did not come from selling more energy.** Of the USD 16.0 million rise in EVgo's network revenue, 77.8% came from carmakers' network fees, mainly charging credits that went unused, and from regulatory credits. The lines paid for charging itself rose 7.0%, by USD 3.6 million, while the cost of running the network rose USD 7.7 million (arithmetic from [S18]). Section 3.
-5. **The driver pays 3.8 times the average commercial price of power.** The advertised price for a driver with no membership averaged USD 0.545 a kWh in the third quarter of 2026, up 2.8% [S13]. The average price of electricity to US commercial customers in September 2026 was USD 0.1427 a kWh (T3), which gives the ratio (arithmetic). IONNA, the carmakers' network, never charges more than USD 0.39 a kWh [S39]. Sections 3 and 4.
+5. **The driver pays 3.8 times the average commercial price of power.** The advertised price for a driver with no membership averaged USD 0.545 a kWh in the third quarter of 2026, up 2.8% [S13]. The average price of electricity to US commercial customers in September 2026 was USD 0.1427 a kWh (T3), which gives the ratio (arithmetic). IONNA, the carmakers' network, never charges more than USD 0.39 a kWh before tax [S39]. Sections 3 and 4.
 6. **Federal money is being taken back, not added.** The USD 5 billion formula programme for states (NEVI) reached the end of its last funded year on 30 September 2026 and no later year is funded [S32, S33]. A law of 3 February 2026 took back USD 878.8 million of unspent charging money (arithmetic from [S71]). The tax credit for chargers ended for equipment placed in service after 30 June 2026 [S47]. Three proposals, the President's budget, a House bill and a Senate text, would remove between USD 1,071.9 million and USD 4,223 million more (arithmetic from [S60, S50, S51]). Section 8.
-7. **Carmakers and retailers are building, the listed operator has slowed, and little outside equity was found.** IONNA, owned by eight carmakers, passed 180 live sites by 30 September 2026, more than double its size at the start of the year, and 220 by 18 November [S29, S14]. Walmart opened its 100th site [S41]. EVgo cut its 2026 outlook for new stalls by about a fifth [S19], and LS Power, which controls it, made a non-binding offer of USD 2.00 a share for the Class A shares it does not own, USD 271.7 million in all (arithmetic from [S24]); a committee of independent directors was still reviewing it on 9 November 2026 [S19]. The pages read for this report show USD 40.0 million of priced private money in the twelve months, in three raises, two of them by companies that serve only fleets (arithmetic, section 7).
+7. **Carmakers and retailers are building, the listed operator has slowed, and little outside equity was found.** IONNA, owned by eight carmakers, passed 180 live sites by 30 September 2026, more than double its size at the start of the year, and 220 by 18 November [S29, S14]. Walmart opened its 100th site [S41]. EVgo cut its 2026 outlook for new stalls by about a fifth [S19], and LS Power, which controls it, made a non-binding offer of USD 2.00 a share for the Class A shares it does not own, USD 271.7 million in all (arithmetic from [S24]); a committee of independent directors was still reviewing it on 9 November 2026 [S19]. The pages read for this report show USD 40.0 million of priced private money in the twelve months, in three raises, two of them by companies whose customers are fleets (arithmetic, section 7).
 
 ## 2. What the report covers
 
@@ -26,7 +26,7 @@ Public fast charging is the sale of electricity to any driver at direct current 
 Terms a newcomer needs:
 
 - **Port, stall, connector, charging point.** Each source's word for one place where one car can charge. A **station**, **site** or **location** holds several. This report keeps each source's word and does not add counts made in different words.
-- **DC fast and Level 2.** The federal programme's minimum for a DC fast port is 150 kW [S94]; one network now offers up to 400 kW [S14]. Level 2 chargers are the slower ones at workplaces and car parks.
+- **DC fast and Level 2.** The federal programme's minimum for a DC fast port is 150 kW [S94]; one network now offers up to 400 kW [S14]. Level 2 chargers are slower.
 - **A charge.** One visit by one car to one port, from plugging in to unplugging.
 - **Demand charge.** The part of a commercial power bill set by the highest draw in the month, in USD a kW, whatever the energy used [S123].
 - **Breakage.** Charging credits a carmaker has paid a network for and its drivers never use [S18].
@@ -38,9 +38,9 @@ Every electricity price here is in USD a kWh. Out of scope: home and Level 2 cha
 
 EVgo's quarterly report is the fullest account read, and it is one company's, not the market's. Its count of public stalls at the end of the quarter, 4,020 [S19], is used below for the whole quarter; if stalls were added during the quarter, each figure per stall or per kWh is somewhat understated.
 
-**What a stall sells.** Each EVgo public stall sold 283 kWh a day in the third quarter of 2026, against 295 kWh a year earlier. Charging given free by carmakers to their buyers fell to 13 kWh from 42 kWh; without it the figure rose to 270 kWh from 253 kWh [S18]. At 150 kW, 283 kWh is 1.9 hours of full power a day, 7.9% of the day (arithmetic). Across the market there were about 6.8 charges a port a day (arithmetic from [S13]). Pennsylvania's NEVI stations gave 49,378 charges and 1,928,079 kWh in the same quarter [S35], 39.0 kWh a charge (arithmetic); L-Charge's fleet customers took about 40 kWh a charge (arithmetic from [S75]).
+**What a stall sells.** Each EVgo public stall sold 283 kWh a day in the third quarter of 2026, 4% less than the 295 kWh of a year earlier. Charging given free by carmakers to their buyers fell to 13 kWh from 42 kWh; without it the figure rose 7%, to 270 kWh from 253 kWh [S18]. At 150 kW, 283 kWh is 1.9 hours of full power a day, 7.9% of the day (arithmetic). Across the market there were about 6.8 charges a port a day (arithmetic from [S13]). Pennsylvania's NEVI stations gave 49,378 charges and 1,928,079 kWh in the same quarter [S35], 39.0 kWh a charge (arithmetic); L-Charge's fleet customers took about 40 kWh a charge (arithmetic from [S75]).
 
-**What it earns.** EVgo's charging network revenue has five lines [S18]:
+**What it earns.** EVgo's charging network revenue, USD 71.8 million in the quarter, has five lines [S18]:
 
 | Line, third quarter | 2026, USD thousand | 2025, USD thousand | Change (arithmetic) | Share of 2026 (arithmetic) |
 |---|---|---|---|---|
@@ -51,9 +51,9 @@ EVgo's quarterly report is the fullest account read, and it is one company's, no
 | Regulatory credits | 6,644 | 2,753 | 3,891 | 9.3% |
 | Total | 71,788 | 55,785 | 16,003 | 100% |
 
-The first three lines are paid for energy delivered. Together they were USD 54,336 thousand, up USD 3,553 thousand or 7.0% (arithmetic). The last two are not tied to energy sold in the quarter: network fees rose mainly because more of the credits carmakers had bought went unused [S18]. Those two lines rose USD 12,450 thousand, 77.8% of the whole rise, and made up 24.3% of network revenue against 9.0% a year earlier (arithmetic). Set against energy sold, the three energy lines come to about USD 0.519 a kWh, and retail and commercial charging alone to about USD 0.513 for each of the 270 kWh a day not paid for by carmakers (arithmetic). That is 5.8% below the market's average advertised price of USD 0.545 [S13], which is a price for drivers with no membership.
+The first three lines are paid for energy delivered. Together they were USD 54,336 thousand, up USD 3,553 thousand or 7.0% (arithmetic). The last two are not tied to energy sold in the quarter: network fees rose mainly because more of the credits carmakers had bought went unused [S18]. Those two lines rose USD 12,450 thousand, 77.8% of the whole rise, and made up 24.3% of network revenue against 9.0% a year earlier (arithmetic). Set against energy sold, the three energy lines come to about USD 0.519 a kWh, and retail and commercial charging alone to about USD 0.513 for each of the 270 kWh a day not paid for by carmakers (arithmetic). That is 5.8% below the market's average advertised price of USD 0.545 [S13], which is a price for drivers with no membership. IONNA's ceiling of USD 0.39 before tax, with no paid membership [S39], is 28.4% below it (arithmetic).
 
-**What it costs to run.** Running the network cost EVgo USD 43.8 million in the quarter before depreciation, against USD 36.1 million a year earlier: the power it buys, upkeep, repairs, network charges and site rents, not split in the passages read [S18]. That is about USD 0.418 for each kWh sold (arithmetic). The cost rose USD 7.7 million, or 21.3%, while the three energy lines rose USD 3.6 million (arithmetic). Had network fees stayed at their level of a year earlier, the margin would have been USD 19.4 million, against USD 19.7 million a year earlier (arithmetic): the gain in margin is the gain in breakage.
+**What it costs to run.** Running the network cost EVgo USD 43.8 million in the quarter before depreciation, against USD 36.1 million a year earlier: the power it buys, upkeep, repairs, network charges and site rents, not split in the passages read [S18]. That is about USD 0.418 for each kWh sold, and it leaves a margin of USD 28.0 million, 39.0% of network revenue, against USD 19.7 million and 35.3% a year earlier (arithmetic). The cost rose USD 7.7 million, or 21.3%, while the three energy lines rose USD 3.6 million (arithmetic). Had network fees stayed at their level of a year earlier, the margin would have been USD 19.4 million (arithmetic): the gain in margin is the gain in breakage.
 
 Power is the cost that turns on use. In sample utility bills for eight Mountain West states, a charge at a 150 kW charger cost its operator USD 399.06 with 4 charges a month, USD 41.52 with 40 and USD 5.73 with 400, because the demand charge is spread over more charges; energy and demand charges together were 45% of what a station operator must recover [S123]. The market's average, about 208 charges a port a month (arithmetic from [S13]), sits between the last two cases.
 
@@ -69,7 +69,7 @@ Power is the cost that turns on use. In sample utility bills for eight Mountain 
 | Cost to buy and install, 350 kW or more | | 180,100 to 285,300, once |
 | Cost to buy and install, 150 kW | | 112,200 to 196,200, once |
 
-At that run-rate the margin of one stall equals the laboratory's cost of a 350 kW port in 6.5 to 10.2 years, and of a 150 kW port in 4.0 to 7.0 years (arithmetic). This sets a 2026 margin against a 2023 cost estimate. It leaves out head-office costs, grid upgrades and grants, and it counts the breakage of one quarter as if it recurred. EVgo itself expects adjusted EBITDA for 2026 between a loss of USD 30 million and a loss of USD 15 million [S19].
+At that run-rate the margin of one stall equals the laboratory's cost of a 350 kW port in 6.5 to 10.2 years, and of a 150 kW port in 4.0 to 7.0 years (arithmetic). This sets a 2026 margin against a 2023 cost estimate. It leaves out head-office costs, grid upgrades and grants, and it counts the breakage of one quarter as if it recurred. EVgo as a whole had an operating loss of USD 49.4 million in the quarter [S18] and expects adjusted EBITDA for 2026 between a loss of USD 30 million and a loss of USD 15 million [S19].
 
 **What is missing.** The price any operator pays for power; the power rating and cost of EVgo's own stalls; any figure of this kind for Tesla, Electrify America or IONNA, each of which appears in section 5.
 
@@ -126,7 +126,6 @@ California has 25.3% of the ports and 32.4% of the vehicles (arithmetic).
 | September | United States | California | Texas |
 |---|---|---|---|
 | 2001 | 0.0822 | 0.1440 | 0.0753 |
-| 2005 | 0.0918 | 0.1332 | 0.0952 |
 | 2010 | 0.1052 | 0.1525 | 0.0912 |
 | 2014 | 0.1116 | 0.1830 | 0.0804 |
 | 2016 | 0.1077 | 0.1672 | 0.0823 |
@@ -140,14 +139,13 @@ California has 25.3% of the ports and 32.4% of the vehicles (arithmetic).
 | 2025 | 0.1392 | 0.3017 | 0.0863 |
 | 2026 | 0.1427 | 0.3038 | 0.0896 |
 
-The national price stayed near USD 0.11 from 2014 to 2020 and has risen 29.5% since September 2020, to 0.1427; California's rose 51.7%, to 0.3038, and Texas's 14.9%, to 0.0896 (arithmetic). The state with a quarter of the ports buys power at 2.1 times the national price (arithmetic). From September 2025 to September 2026 the national price rose 2.5% (arithmetic), close to the 2.8% rise in the advertised price of fast charging [S13]. The series is an average over all commercial customers. It does not show what a fast charger pays, which depends on its demand charge and so on its use (section 3). EVgo's running cost of about USD 0.418 a kWh is USD 0.276 above the national commercial price (arithmetic).
+The national price stayed near USD 0.11 from 2014 to 2020 and has risen 29.5% since September 2020, to 0.1427; California's rose 51.7%, to 0.3038, and Texas's 14.9%, to 0.0896 (arithmetic). The state with a quarter of the ports buys power at 2.1 times the national price (arithmetic). The advertised USD 0.545 for fast charging [S13] is 3.8 times the national price of September 2026, 1.8 times California's and 6.1 times Texas's (arithmetic). From September 2025 to September 2026 the national price rose 2.5% (arithmetic), close to the 2.8% rise in the advertised price of fast charging [S13]. The series is an average over all commercial customers. It does not show what a fast charger pays, which depends on its demand charge and so on its use (section 3). EVgo's running cost of about USD 0.418 a kWh is USD 0.276 above the national commercial price (arithmetic).
 
 **4.4 Regular gasoline, US average retail price, 1990 to 2026.** Source: T4, the Energy Information Administration's weekly price, 1,890 weeks from 20 August 1990 to 14 December 2026; the last week of selected years, and five marked weeks.
 
 | Week of | USD a gallon |
 |---|---|
 | 3 December 1990 | 1.341 |
-| 25 December 2000 | 1.414 |
 | 27 December 2010 | 3.052 |
 | 29 December 2014 | 2.299 |
 | 28 December 2020 | 2.243 |
@@ -156,7 +154,7 @@ The national price stayed near USD 0.11 from 2014 to 2020 and has risen 29.5% si
 | 26 December 2022 | 3.091 |
 | 25 December 2023 | 3.116 |
 | 30 December 2024 | 3.006 |
-| 15 December 2025 | 2.895 |
+| 15 December 2025, a year before the latest | 2.895 |
 | 12 January 2026, the lowest week of 2026 | 2.779 |
 | 11 May 2026, the highest week of 2026 | 4.500 |
 | 14 December 2026, the latest | 3.393 |
@@ -177,7 +175,7 @@ Gasoline rose from 2.779 in January 2026 to 4.500 in May and stood at 3.393 on 1
 | 30 September 2026 | 77,269 | 4,209 | 45.8 | [S2] |
 | 21 December 2026 | 82,392 | 5,123 | 62.5 | [S1] |
 
-Against these: 234,000 electric vehicles sold in the fourth quarter of 2025, the lowest quarter since the end of 2022, after federal sales incentives ended [S77]; 262,649 in the third quarter of 2026, 6.4% of new vehicle sales against more than 10% a year earlier [S26]; and 76,285 in November 2026, 0.2% below a year earlier [S27].
+Against these: 234,000 electric vehicles sold in the fourth quarter of 2025 [S77]; 262,649 in the third quarter of 2026, 39.5% below a year earlier and 6.4% of new vehicle sales against more than 10% [S26]; and 76,285 in November 2026, 0.2% below a year earlier [S27].
 
 **By owner.** The port figures of [S3] are the Department of Energy's list of 21 December 2026; for every network but Tesla they count ports of all speeds.
 
@@ -185,19 +183,18 @@ Against these: 234,000 electric vehicles sold in the fourth quarter of 2025, the
 |---|---|---|
 | Tesla | 44,604 Supercharger ports in the US and Canada [S3]; worldwide 84,465 connectors at 8,904 stations on 30 September 2026 [S25] | Worldwide, 10,648 connectors added in the twelve months to 30 September 2026 (arithmetic from [S25]); no US plan in the pages read |
 | Electrify America | 6,459 ports [S3] | About 700 chargers and 140 stations a year, a similar pace expected in 2027 [S12] |
-| EVgo | 5,360 ports [S3]; 5,530 stalls on 30 September 2026, of which 4,020 public and owned [S19] | 1,075 to 1,275 new stalls in 2026, cut from 1,350 to 1,625 [S19, S20] |
-| IONNA | 2,010 ports [S3]; over 220 locations on 18 November 2026 [S14] | About 85 Circle K sites to convert, over 40 of them online by 30 September 2026; more than 350 sites is an ambition with no date [S59, S29] |
+| EVgo | 5,360 ports [S3]; 5,530 stalls on 30 September 2026, of which 4,020 public and owned [S19] | 1,075 to 1,275 new stalls in 2026, cut by about a fifth from 1,350 to 1,625 [S19, S20] |
+| IONNA | 2,010 ports [S3]; more than 180 live sites on 30 September 2026, more than double the start of the year [S29]; over 220 locations on 18 November 2026 [S14] | About 85 Circle K sites to convert, over 40 of them online by 30 September 2026; more than 350 sites is an ambition with no date [S59, S29] |
 | Walmart | 1,381 ports [S3]; 100 stores in 20 states on 21 August 2026 [S41] | Expansion stated, no number [S41] |
 | Pilot, with General Motors and EVgo | 332 locations and 1,430 stalls on 21 December 2026 [S4] | 20 locations and 100 stalls added in the second half of 2026 [S4]; the partnership's ceiling is up to 2,000 stalls [S18] |
 | Rivian; bp pulse; Mercedes-Benz High-Power Charging | 1,261 ports; 892 ports [S3]; more than 775 charging points in 25 states and British Columbia in June 2026 [S101] | None given |
 | Voltera, with Revel | 26 operating sites with 822 stalls on 10 December 2026, for fleets and some public sites [S46] | 12 hubs opened in 2026 [S46]; Revel lists more than 260 stalls as coming [S45] |
 | Francis Energy | 200 stations in 12 states, by its own count [S120] | More than 1,200 sites in development, by its own count [S120] |
-| WattUp USA | 29 locations listed; the pages read do not say how many are open [S65] | Under construction at Riverside (24 chargers), Los Alamitos, Cerritos and Gardena [S119, S65] |
 
 Three readings:
 
 1. **Building slowed a little by one count, and more by another.** The public count rose by 15,692 in the twelve months to 21 December 2026, 7.1% fewer than the 16,899 of the twelve months before (arithmetic from [S1, S80, S81]). Kempower, a charger maker citing market data, reports new public DC charging points in North America 21% fewer in January to September 2026 than a year earlier, and its own North American orders fell 59% in the third quarter, to EUR 6.9 million [S22]. The two measures do not agree on size; both point down from 2025.
-2. **Ports grew faster than the fleet can have.** A year of sales at the rate of the third quarter of 2026 would be 1,050,596 vehicles (a run-rate, arithmetic from [S26]), 18.5% of the 5,689,100 registered at the end of 2025 (T2), before any vehicle leaves the road. Ports grew 23.5%. On those figures the number of vehicles for each port fell for a third year in 2026; the 2026 registration count is not yet in T2. Charges for each port did not fall in the third quarter (finding 2), and the pages read do not say whether each vehicle charged in public more often or more vehicles used fast chargers.
+2. **Ports grew faster than the fleet can have.** A year of sales at the rate of the third quarter of 2026 would be 1,050,596 vehicles (a run-rate, arithmetic from [S26]), 18.5% of the 5,689,100 registered at the end of 2025 (T2), before any vehicle leaves the road. Ports grew 23.5%. On those figures the number of vehicles for each port fell for a third year in 2026; the 2026 registration count is not yet in T2. Charges rose 26% on 25% more ports in the third quarter, to 50.3 million [S13], so charges for each port did not fall, and the pages read do not say whether each vehicle charged in public more often or more vehicles used fast chargers.
 3. **Tesla is the largest network by far and the least described.** Its 44,604 ports equal 54.1% of the national count of 82,392 (arithmetic); the true US share is lower, since its figure includes Canada. The next five networks on the list, Electrify America, EVgo, IONNA, Walmart and Rivian, have 16,471 ports of all speeds between them, at most 20.0% (arithmetic from [S3, S1]).
 
 ## 6. Who is where
@@ -208,13 +205,13 @@ Three readings:
 |---|---|---|
 | Tesla, public (Nasdaq: TSLA) | The Supercharger network; also sells Superchargers to site owners, a programme above 600 stalls [S25] | Listed [S83] |
 | EVgo, public (Nasdaq: EVGO) | More than 1,200 locations in 47 states; 4,020 public stalls it owns, 120 for autonomous fleets, 1,390 built with partners [S19] | Listed; LS Power has about 56% of the votes [S91] |
-| Electrify America, subsidiary | More than 6,200 chargers at over 1,200 stations in the US and Canada [S12] | Volkswagen, with Siemens a minority shareholder since 2022 [S84]; latest round USD 450 million in June 2022, at USD 2.45 billion after the money [S85] |
+| Electrify America, subsidiary | More than 6,200 chargers at over 1,200 stations in the US and Canada [S12] | Volkswagen, with Siemens a minority shareholder since 2022 [S84, S85]; latest round USD 450 million from the two in June 2022, at USD 2.45 billion after the money [S85] |
 | IONNA, private | Over 220 locations in November 2026 [S14] | A joint venture of BMW, General Motors, Honda, Hyundai, Kia, Mercedes-Benz, Stellantis and Toyota [S86, S87] |
 | Mercedes-Benz High-Power Charging, private | More than 775 charging points, open to all brands [S101] | A joint venture between subsidiaries of Mercedes-Benz Group and MN8 Energy [S101] |
 | bp pulse, subsidiary | 892 charging ports in the US [S3] | bp [S97, S98] |
 | Rivian, public (Nasdaq: RIVN) | Makes its own DC fast chargers and runs them as the Rivian Adventure Network, over 95% of it open to other makers' cars [S33] | Listed |
 | Francis Energy, private | 200 stations in 12 states, most with fast chargers [S120, S121] | Alliance Resource Partners holds about 15.2% [S66]; a further USD 30 million secured, September 2024 [S120] |
-| WattUp USA, private | Building public sites in California with 310 kW chargers; 29 locations listed [S119] | Shareholders not published; a structured capital facility of at least USD 130 million, March 2026, lender not named [S64] |
+| WattUp USA, private | Building public sites in California with 310 kW chargers; 29 locations listed, some under construction [S119, S65] | Shareholders not published; a structured capital facility of at least USD 130 million, March 2026, lender not named [S64] |
 | Revel, subsidiary | Public hubs in dense cities, 100 live stalls [S45] | Voltera [S45] |
 
 **Site owners, hosts and a carmaker partner (4)**
@@ -239,7 +236,7 @@ Three readings:
 | EnviroSpark, private | Designs, installs and operates Level 2 and fast stations for property owners [S112] | Funds advised by Basalt Infrastructure Partners (USD 50 million, May 2024) and Ultra Capital [S114, S113]; share sale, USD 3,013,128 sold of USD 11,500,000 offered, March 2026 [S63] |
 | Blink Energy, public (Nasdaq: BLNK) | Sells, owns and operates chargers, mostly Level 2: about 2,069 fast chargers among about 45,833 on its network [S99, S100] | Listed |
 
-**Charging for fleets, not the public (5)**
+**Charging for fleets (5)**
 
 | Company and status | What it has | Owner or backers; latest money |
 |---|---|---|
@@ -260,7 +257,7 @@ Privately held, with money from outside investors in the twelve months to 22 Dec
 - EnviroSpark, buyers not named [S63].
 - Francis Energy, from GoodFinch [S76].
 
-WattUp USA announced a facility but named no lender [S64]. EcoG and EV Realty raised in November 2025, just before the twelve months.
+WattUp USA announced a facility but named no lender [S64].
 
 ## 7. Capital in the twelve months
 
@@ -278,11 +275,10 @@ WattUp USA announced a facility but named no lender [S64]. EcoG and EV Realty ra
 | Factory investment | Alpitronic Americas | USD 33.94 million | 18 November 2026 | [S15] |
 | Sale of tax credits | EVgo, its 2025 section 30C credits | USD 7.7 million | Reported 9 November 2026 | [S18] |
 | Investment carried at zero | Alliance Resource Partners, its USD 20 million in Francis Energy | From USD 4.3 million to zero | 31 December 2025 | [S66] |
-| State awards of federal NEVI money | North Carolina to eight businesses; Washington to five companies | USD 14.4 million; USD 12.16 million | 14 September 2026; January 2026 | [S38, S78] |
 
 What the table shows:
 
-- **Who provided money.** Banks lent to fleet depots: Terawatt's facility is the largest in the table, and half of it is committed. Ultra Capital led both equity rounds that name an investor. Priced private money came to USD 40.0 million (10 + 27 + 3.0, arithmetic), of which USD 37 million went to L-Charge and Mitra EV, which serve fleets, not the public. For a network whose business is public fast charging, the pages read show no equity round with a price in the twelve months; they show WattUp's facility with no lender named, GoodFinch's undisclosed sum, and the offer for EVgo.
+- **Who provided money.** Banks lent to fleet depots: Terawatt's facility is the largest in the table, and half of it is committed. Ultra Capital led both equity rounds that name an investor. Priced private money came to USD 40.0 million (10 + 27 + 3.0, arithmetic), of which USD 37 million went to L-Charge and Mitra EV, whose customers are fleets. For a network whose business is public fast charging, the pages read show no equity round with a price in the twelve months; they show WattUp's facility with no lender named, GoodFinch's undisclosed sum, and the offer for EVgo.
 - **Where a price exists.** LS Power's USD 2.00 is 59% above EVgo's close of 30 October 2026 [S23], which puts that close near USD 1.26 (arithmetic). If every share of both classes were counted at USD 2.00, 314,515,720 shares would come to USD 629.0 million, or about USD 152,000 for each of the 4,140 stalls EVgo owns, and about USD 167,000 with the federal loan outstanding added and cash taken off (arithmetic from [S24, S18, S19]). The filings read do not say that a Class B share carries the economic rights of a Class A share, so this is a bound, not a valuation. It can be set beside the laboratory's USD 180,100 to USD 285,300 for one new 350 kW port (section 3). Other prices: Alliance carries about 15.2% of Francis Energy at zero [S66]; Blink was given until 25 January 2027 to bring its shares back above Nasdaq's USD 1.00 minimum bid, and merged every 30 shares into one on 11 December 2026 [S43, S44].
 - **What has no price.** The Revel and Voltera merger; any private round's valuation; what each carmaker has paid into IONNA; Electrify America's value since 2022.
 - **Government as lender.** The ceiling of EVgo's guaranteed loan was cut by about USD 498 million (arithmetic). EVgo held USD 167.5 million of cash at 30 September 2026 against USD 210.7 million at the end of 2025, after operations used USD 57.1 million in nine months [S18].
@@ -302,11 +298,10 @@ What the table shows:
 | 5 June 2026 | H.R. 9170, 2027 transportation spending bill, reported in the House | Would move USD 1,000,000,000 of unspent NEVI money to the Federal Aviation Administration and USD 900,000,000 to other road projects [S50] | Not enacted; the Senate committee's text of 16 November 2026 would move USD 1,071,937,936 [S51] |
 | 30 June 2026 | Section 30C, under Public Law 119-21 | The charger tax credit ends for property placed in service after this date; the same law ended the new clean vehicle credit for vehicles acquired after 30 September 2025 [S47] | Law; EVgo expects no material direct effect on its accounts [S18] |
 | 18 February and 30 September 2026 | Final rules on vehicles | The Environmental Protection Agency rescinds the 2009 endangerment finding and its greenhouse gas standards for vehicles [S67]; the National Highway Traffic Safety Administration resets fuel economy standards for model years 2022 to 2031 [S30] | Both challenged, in the D.C. Circuit and the First Circuit [S68, S31] |
-| 1 October 2026 | Department of Agriculture, Rural Energy for America Program, final rule | Makes chargers and charging stations ineligible [S28] | In force from 16 October 2026 [S28] |
 | 16 November 2026 | Senate Appropriations Committee statement | Counts 147 CFI grants worth USD 1,779,000,000, many still under review, and would require a report on each [S16] | Committee text, not law |
 | 12 December 2026 | H.R. 1520, stopgap | Funds agencies without a full-year budget and extends surface transportation programmes through 19 March 2027 [S8, S9] | Law |
 
-The uncommitted NEVI money in the budget request, USD 2,665 million, is 53.3% of the programme's USD 5 billion (arithmetic), stated in April 2026, in the fifth of its five years. On the ground: Pennsylvania, by its own account the state with the most NEVI stations open, had more than 50 on 15 December 2026, and 159 active projects holding USD 93.7 million of federal money [S35], about USD 589,000 a project (arithmetic). North Carolina's USD 14.4 million covers 14 locations [S38], about USD 1.03 million each (arithmetic). Texas authorized a grant round on 30 April 2026 from its USD 323.08 million allocation, with agreements scheduled for November 2026 [S57]. California's own programme takes applications for at least USD 28 million through 14 January 2027 [S53].
+The law of 3 February 2026 took back USD 878.8 million in all (arithmetic). The proposals still open would remove USD 4,223 million (the budget, NEVI and CFI together), USD 1,900 million (the House bill) or USD 1,071.9 million (the Senate text) (arithmetic). The uncommitted NEVI money in the budget request, USD 2,665 million, is 53.3% of the programme's USD 5 billion (arithmetic), stated in the fifth of its five years. On the ground: Pennsylvania, by its own account the state with the most NEVI stations open, had more than 50 on 15 December 2026, and 159 active projects holding USD 93.7 million of federal money [S35], about USD 589,000 a project (arithmetic). North Carolina's USD 14.4 million covers 14 locations [S38], about USD 1.03 million each (arithmetic). Texas authorized a grant round on 30 April 2026 from its USD 323.08 million allocation, with agreements scheduled for November 2026 [S57]. California's own programme takes applications for at least USD 28 million through 14 January 2027 [S53].
 
 ## 9. The last twelve months, in order of weight
 
@@ -321,7 +316,7 @@ The uncommitted NEVI money in the budget request, USD 2,665 million, is 53.3% of
 9. 29 April 2026: EVgo's guaranteed federal loan is cut to USD 750 million [S58].
 10. 14 April 2026: IONNA agrees to run and convert Circle K's charging sites [S59].
 11. 30 June 2026: Revel becomes part of Voltera [S45].
-12. 24 June 2026: Terawatt's bank facility for fleet depots [S49]; 12 November: four more depots, 22 MW [S17].
+12. 24 June 2026: Terawatt's bank facility for fleet depots [S49].
 13. 3 November 2026: Kempower cuts its outlook [S22].
 14. April to November 2026: three proposals to remove unspent NEVI money [S60, S50, S51].
 15. 23 January 2026: a federal court rules for the states on withheld NEVI money [S73].
@@ -348,7 +343,6 @@ The uncommitted NEVI money in the budget request, USD 2,665 million, is 53.3% of
 
 - Tesla's charging business in the US: its US port count alone, its prices, its revenue and its use for each port. The pages read give only world totals and a list that joins the US and Canada.
 - Any operator's price for power, and any split of running cost between power, rent and upkeep.
-- The power rating, age and cost of the stalls behind the 283 kWh a day.
 - Accounts for Electrify America, IONNA, Walmart's and Pilot's charging, bp pulse and Mercedes-Benz High-Power Charging.
 - Reliability: the only measure read is IONNA's first place among fast chargers in the J.D. Power 2026 study [S29].
 - Which programmes stand behind EVgo's regulatory credits, 9.3% of its network revenue.
@@ -380,7 +374,6 @@ Pages:
 - S14: IONNA and Automaker Partners Prove Network Scale with Multiple Cross-Country Road Trips. https://www.ionna.com/news/ionna-and-automaker-partners-prove-network-scale-with-multiple-cross-country-road-trips/
 - S15: Alpitronic Americas selects York County for first South Carolina operation. https://www.sccommerce.com/newsroom/alpitronic-americas-selects-york-county-first-south-carolina-operation
 - S16: Explanatory statement, transportation spending bill for 2027. https://www.appropriations.senate.gov/wp-content/uploads/media/doc/thud_explanatory_stmt.pdf
-- S17: Terawatt Infrastructure Expands National Charging Network With Four New Fleet Depots. https://www.terawattinfrastructure.com/blog/terawatt-expands-national-charging-network-with-four-new-fleet-depots
 - S18: EVgo Form 10-Q for the quarter ended September 30, 2026. https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm
 - S19: EVgo Inc. Reports Third Quarter 2026 Results. https://www.sec.gov/Archives/edgar/data/1821159/000182115926000032/exhibit991evgoearningsrele.htm
 - S20: EVgo (SEC filing). https://www.sec.gov/Archives/edgar/data/1821159/000182115926000017/exhibit991evgoearningsrele.htm
@@ -391,7 +384,6 @@ Pages:
 - S25: Tesla Q3 2026 update. https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm
 - S26: EV Sales in the U.S. Continue to Rise: Q3 2026 Hits Highest Volume in a Year. https://www.coxautoinc.com/insights/q3-2026-ev-sales-report-commentary/
 - S27: Cox Automotive. https://www.coxautoinc.com/insights/ev-market-monitor-november-2026/
-- S28: Unleashing American Energy and Economic Prosperity; Rural Energy for America Program (REAP). https://www.govinfo.gov/content/pkg/FR-2026-10-01/html/2026-20178.htm
 - S29: IONNA Ranked #1 in JD Power Study as Network More than Doubles Size During 2026. https://www.ionna.com/news/ionna-ranked-1-in-jd-power-study-as-network-more-than-doubles-size-during-2026/
 - S30: The Safer Affordable Fuel-Efficient (SAFE) Vehicles Rule III for Model Years 2022 to 2031 Passenger Cars and Light .... https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-19964.htm
 - S31: California Department of Justice. https://oag.ca.gov/news/press-releases/attorney-general-bonta-files-lawsuit-challenging-trump-administration%E2%80%99s-rollback
@@ -439,7 +431,6 @@ Pages:
 - S75: L-Charge. https://l-charge.net/news/press-release-l-charge-surpasses-10-gwh-delivered-and-250000-charging-sessions-for-fleet-electrification/
 - S76: Francis Energy Announces Supercharger Upgrade at Crest Fresh Market in Norman, Oklahoma. https://www.okcommerce.gov/francis-energy-announces-supercharger-upgrade-at-crest-in-norman/
 - S77: Despite Q4 Collapse, 2025 EV Sales Decline Only 2% Versus 2024. https://www.coxautoinc.com/insights/q4-2025-ev-sales-report-commentary/
-- S78: WSDOT announces $12.16 million in awards to expand electric vehicle charging across Washington. https://wsdot.wa.gov/about/news/2026/wsdot-announces-1216-million-awards-expand-electric-vehicle-charging-across-washington
 - S80: Alternative Fueling Station Counts by State, 21 December 2025. https://afdc.energy.gov/stations/states?date=2025-12-21
 - S81: US Department of Energy, Alternative Fuels Data Center. https://afdc.energy.gov/stations/states?date=2024-12-21
 - S82: Attorney General Bonta: Trump Administration's Illegal Attempt to Stop Funding for EV Charging Infrastructure Must Hit .... https://oag.ca.gov/news/press-releases/attorney-general-bonta-trump-administration%E2%80%99s-illegal-attempt-stop-funding-ev
