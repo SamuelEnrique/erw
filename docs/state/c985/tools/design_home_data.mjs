@@ -7,8 +7,8 @@
 //           authority pairs of site/data/grid_network.json (EIA-930), grouped by the region code EIA gives each authority
 //           (site/data/eia930_ba_names.json). A pair with no reported hour is null in that hour and is not counted as zero.
 //   day     the Lower 48's net generation by source, the newest whole Eastern day (table eia930_all_generation, live set)
-//   year    ERCOT's hourly real-time price at the North load zone for the last twelve whole months
-//           (site/data/datacenter/ercot_*.json, the Datacenters page's own files), in Central standard time
+//   years   the hourly real-time price at each open grid's main place (ERCOT, CAISO, SPP) for the last twelve whole
+//           months (site/data/datacenter/<grid>_*.json, the Datacenters page's own files), in the grid's standard time
 import fs from "node:fs";
 import path from "node:path";
 import { createRequire } from "node:module";
@@ -100,15 +100,18 @@ for (const r of gen) { const v = r.variable.replace(/^net_generation_|_mw$/g, ""
 const daySpan = { date: iso(start).slice(0, 10), hours: dayHours, by: byVar, demand: dayHours.map((h) => dem.get(h) ?? null) };
 
 // ---- the year: the last twelve whole months the price file holds, hour by hour (the file runs from 1 January, one value an hour)
-const y25 = read("datacenter/ercot_2025.json"), y26 = read("datacenter/ercot_2026.json");
-const v25 = y25.regions.LZ_NORTH.rt, v26 = y26.regions.LZ_NORTH.rt;
 const DAYS = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31], cum = DAYS.reduce((a, d) => [...a, a.at(-1) + d * 24], [0]);
-const whole = cum.filter((c) => c <= v26.s + v26.v.length).length - 1;   // whole months of 2026 held
-const last = v26.v.slice(cum[0] - v26.s, cum[whole]), first = v25.v.slice(cum[whole] - v25.s);
-const price = [...first, ...last];
-if (price.length !== 8760) throw new Error(`the twelve months hold ${price.length} hours, not 8,760`);
+const INDEX = read("datacenter/index.json");
 const pad = (n) => String(n).padStart(2, "0");
-const year = { grid: "ERCOT", place: "LZ_NORTH", market: "real time", from: `2025-${pad(whole + 1)}`, to: `2026-${pad(whole)}`, months: DAYS, start_month: whole, price, built: y26.built };
+const years = {};
+for (const g of ["ercot", "caiso", "spp"]) {
+  const place = INDEX.grids[g].main, y25 = read(`datacenter/${g}_2025.json`), y26 = read(`datacenter/${g}_2026.json`);
+  const v25 = y25.regions[place].rt, v26 = y26.regions[place].rt;
+  const whole = cum.filter((c) => c <= v26.s + v26.v.length).length - 1;   // whole months of 2026 held
+  const price = [...v25.v.slice(cum[whole] - v25.s), ...v26.v.slice(cum[0] - v26.s, cum[whole])];
+  if (price.length !== 8760) throw new Error(`${g}: the twelve months hold ${price.length} hours, not 8,760`);
+  years[g] = { grid: INDEX.grids[g].name, place, clock: INDEX.grids[g].std_name, table: INDEX.tables?.[g] ?? null, from: `2025-${pad(whole + 1)}`, to: `2026-${pad(whole)}`, start_month: whole, price, built: y26.built };
+}
 
 const out = {
   about: "The figures of chain 985's three home page directions (docs/reviews/design-2026-12-21/). Written by docs/state/c985/tools/design_home_data.mjs; no figure is typed.",
@@ -117,9 +120,9 @@ const out = {
     flows: { table: "eia930_all_interchange", publisher: "U.S. Energy Information Administration, Form EIA-930", file: "site/data/grid_network.json", built: net.built, rule: net.rule },
     day: { table: "eia930_all_generation", publisher: "U.S. Energy Information Administration, Form EIA-930" },
     demand: { table: "eia930_all_demand", publisher: "U.S. Energy Information Administration, Form EIA-930" },
-    year: { table: "iso_rtm_hub_prices and its history", publisher: "ERCOT, settlement point prices", file: "site/data/datacenter/ercot_2025.json, ercot_2026.json" },
+    years: { publisher: "ERCOT, CAISO and SPP, real-time prices", file: "site/data/datacenter/<grid>_2025.json, <grid>_2026.json" },
   },
-  map: { width: 975, height: 610, outline, states }, regions, flows: { hours: net.hours, us_demand: usDemand, links }, day: daySpan, year,
+  map: { width: 975, height: 610, outline, states }, regions, flows: { hours: net.hours, us_demand: usDemand, links }, day: daySpan, years,
 };
 fs.mkdirSync(path.join(SITE, "data", "design985"), { recursive: true });
 const f = path.join(SITE, "data", "design985", "home.json");
@@ -134,4 +137,4 @@ console.log(`flows ${net.hours[0]} to ${net.hours.at(-1)}: ${inner.length} US pa
 console.log(links.map((l) => `${l.a}-${l.b} ${Math.round(mean(l.mw.filter((v) => v !== null)))}`).join(", "));
 console.log(`demand held for ${usDemand.filter((v) => v !== null).length} of ${H} hours`);
 console.log(`day ${daySpan.date}: ${Object.entries(byVar).map(([k, v]) => `${k} ${v.map((x) => (x === null ? "null" : Math.round(x / 1000))).join(" ")}`).join("\n  ")}`);
-console.log(`year ${year.from} to ${year.to}: mean ${mean(price.filter((v) => v !== null)).toFixed(4)}, nulls ${price.filter((v) => v === null).length}, most ${Math.max(...price)}, least ${Math.min(...price)}`);
+for (const y of Object.values(years)) { const p = y.price.filter((v) => v !== null); console.log(`${y.grid} ${y.place} ${y.from} to ${y.to}: mean ${mean(p).toFixed(4)}, not held ${8760 - p.length}, most ${Math.max(...p)}, least ${Math.min(...p)}, below zero ${p.filter((v) => v < 0).length}`); }
