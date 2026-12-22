@@ -271,15 +271,6 @@
    "how": "count",
    "from": "2025-01-01",
    "to": "2025-12-31"
-  },
-  {
-   "name": "imf",
-   "t": "T5",
-   "table": "imf_commodity_prices",
-   "entity": "imf:PCPS:PURAN",
-   "variable": "price",
-   "by": "month",
-   "how": "value"
   }
  ],
  "sums": [
@@ -632,22 +623,6 @@
     ],
     "c": [
      "rs2025"
-    ]
-   }
-  },
-  {
-   "name": "supup",
-   "figure": "27.5",
-   "what": "rise of US suppliers' stocks from the end of 2020 to the end of 2025, million pounds",
-   "how": "a - b",
-   "in": {
-    "a": [
-     "invs",
-     "2025"
-    ],
-    "b": [
-     "invs",
-     "2020"
     ]
    }
   },
@@ -1653,22 +1628,6 @@
    }
   },
   {
-   "name": "leuwar",
-   "figure": "2.7",
-   "what": "the lowest warrant price against the price of 4 December, times",
-   "how": "a / b",
-   "in": {
-    "a": [
-     226.8625,
-     "S67"
-    ],
-    "b": [
-     83.5,
-     "S166"
-    ]
-   }
-  },
-  {
    "name": "pen",
    "figure": "25.9",
    "what": "Peninsula Energy, the two share sales of May 2026, USD million",
@@ -1737,18 +1696,51 @@
    }
   },
   {
-   "name": "imfnov",
-   "figure": "18",
-   "what": "the same for November 2026, percent",
-   "how": "100 * (1 - a / b)",
+   "name": "bought3",
+   "figure": "35",
+   "what": "bought pounds of Ur-Energy and enCore as a part of all pounds the two and Energy Fuels sold, percent",
+   "how": "100 * a / (b + c)",
    "in": {
     "a": [
-     "imf",
-     "2026-11"
+     "bought2"
     ],
     "b": [
-     89.78,
-     "S18"
+     "sold2"
+    ],
+    "c": [
+     1140000,
+     "S52"
+    ]
+   }
+  },
+  {
+   "name": "wm25p",
+   "figure": "48",
+   "what": "White Mesa's part of 2025's output, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "wm25"
+    ],
+    "b": [
+     "prodlb",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "award",
+   "figure": "18",
+   "what": "the federal award as a part of Orano's build cost, percent",
+   "how": "100 * a / (b * 1000)",
+   "in": {
+    "a": [
+     900,
+     "S120"
+    ],
+    "b": [
+     5,
+     "S35"
     ]
    }
   }
@@ -1770,10 +1762,6 @@
   {
    "said": "The EIA tables give the uranium owners have still to buy",
    "why": "S169 (table 11), S170 (table 15), S168 (table 17), S83, S84 read: enrichment is told only as bought in the past year; S134 names Russia with no amount."
-  },
-  {
-   "said": "No study cited here gives a usable figure either",
-   "why": "S174 is the one study in the store: it gives SWU and uranium per plant and year, no cost of making a SWU."
   }
  ]
 }
