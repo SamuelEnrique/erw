@@ -5,10 +5,10 @@ by 4 January 2027. Branch `wip/c975-thesis-store` only, worktree `erw-c975`, fro
 `origin/wip/c950-thesis` merged in. Nothing lands from this window and no file under `site/` is changed. Model spend:
 USD 0 (no model API called, no paid report run; the fillers, readers and writers are agents of this session).
 
-**If this window stops here:** (12:13, 22 December) Part A: a mender writes `docs/state/c975/fill/KEY_vN.json` (`mender.md`), a
+**If this window stops here:** (12:19, 22 December) Part A: a mender writes `docs/state/c975/fill/KEY_vN.json` (`mender.md`), a
 fresh second reader marks it (`marks/KEY_vN.json`), `pass.py merge KEY_vN` keeps the right cells; then key figures go in
-`figures.json`, the events a year cannot be told without in `must.json`, and `reach.py` must exit 0. Out now: two
-second readers on the fills geo_v17 and geo_v18; when their marks are in `docs/state/c975/marks/`, merge with `pass.py merge`, set `figures.json` and `must.json`, freeze, and write geothermal 5. Part B: done. Part C: only geothermal has tries left (three, this one included). 
+`figures.json`, the events a year cannot be told without in `must.json`, and `reach.py` must exit 0. Out now: the
+writer of geothermal 5, on the frozen copy r29. Next: `last.sh geo 5`, two fresh readers, then try 6, the last. Part B: done. Part C: only geothermal has tries left (three, this one included). 
 For a further try: mend what they name, `freeze.sh`, a writer (`writer.md`),
 `last.sh geo N` twice with a fresh agent between (`last_reader.md`), then two fresh readers (`reader_brief.md`) on `geo_tNb.md`.
 
@@ -66,3 +66,4 @@ A try counts toward the five when two readers read it: a rehearsal and a report 
 | 11:43 | 31008 | Geothermal: 67 cells kept (Nevada's fixed prices of USD 105 and 107 per MWh, what public buyers pay for nine projects, Google's 115 MW, Meta's two partners, Rodatherm, Power Planet, Cape Station's turbines, Eavor's setback, both sides of the dispute on Fervo's pilot). Three cells were marked wrong: two reworded until marked right, one left out (convertible notes are no new raise). TerraWave's investors are in the press only: a question for Samuel. Try 4 is with its writer |
 | 12:00 | 31008 | Geothermal 4 written on r28, last-read (16 faults named, all 16 mended) and with its two readers. A bug found in the last read: a mend of one sentence in a risk of several replaced the whole risk; mended with a test, and no earlier report was hit. Also mended from the writer's list: the latest value called the highest when it is; a near change kept when a far percent goes; a program's awards listed as policy. Kept in the store: EIA's 2,713.9 MW of geothermal plants at the end of September, California's average costs of 2025, and ten cells on the price of its fuel credits |
 | 12:13 | 31008 | Geothermal 4 scored 6.5 and 6: its figures held, and it leaves things out (earthquakes near Cape Station, Fervo's cash, Sage's Texas plant, Invenergy's settlement). Two fills of 28 cells, geo_v17 and geo_v18, are with two second readers and not merged. In code: a high is told against the whole of the chart when it holds there |
+| 12:19 | 31008 | 38 cells for geothermal merged from five small fills (geo_v17 to geo_v21), each marked right by a second reader; eight marked wrong went back and were rewritten. In the store now: three earthquakes above magnitude 3 near Milford and the count of the year, Fervo's cash, the Coso price in two parts, Invenergy's settlement and its cancelled leases, Sage's facility in Texas. Frozen copy r29; the writer of geothermal 5 is out |

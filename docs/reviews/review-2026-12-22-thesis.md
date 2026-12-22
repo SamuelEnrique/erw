@@ -2,7 +2,7 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-**Where it stands at 12:13 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
+**Where it stands at 12:19 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
 of them four or five times. No niche has reached the bar of 8 and 8. The best is renewable gas (7 and 7). Crude exports, uranium and time
 to connect have 7 and 6. Eleven niches have used their five tries without reaching the bar. Only geothermal has tries left: two, after 6.5 and 6 on its fourth. One reader in two said
 "show it", narrowly, of uranium's last two tries, of time to connect's last and of crude's last; both readers said it of renewable
@@ -71,7 +71,7 @@ that count each niche may have five.
 |---|---|---|---|---|
 | Uranium and enrichment | 7 and 7 | 6 and 7 | 5, the last | Output of 2026 read as a fall, though nine months already passed the whole of 2025; owners' stocks of enriched uranium called "not known", though the cited page gives them; Centrus's plan of 7 December missing |
 | LNG export terminals | 6 and 7 | 6.5 and 6.5 | 5, the last | "Eleven large terminals" counts two in Mexico (being corrected in the store); a South Korean plan with no settled terms stood in the money table (taken out in code since); plants run above the capacity drawn, and the report did not say so |
-| Geothermal | 6 and 6 | 6.5 and 6 | 3 | Its figures held. It leaves out the earthquakes near Fervo's Utah plant, Fervo's cash, Sage's plant in Texas and Invenergy's settlement of USD 765 million (pages for these are found and with a second reader); a well blowout in May and who led two rounds are told by the press only |
+| Geothermal | 6 and 6 | 6.5 and 6 | 3 | Its figures held. It leaves out the earthquakes near Fervo's Utah plant, Fervo's cash, Sage's plant in Texas and Invenergy's settlement of USD 765 million (all in the store since; try 5 is being written); a well blowout in May and who led two rounds are told by the press only |
 | Renewable gas for transport | 6 and 6 | 7 and 7 | 5, the last | No wrong row. It asks what plants are worth and leaves out what bp paid for Archaea; Divert's purchase of two plants is missing (what bp paid is in the store since; Divert's purchase is told by the press only); figures spelled in words (mended in code since) |
 | Time to connect to the grid | 6 and 6 | 6 and 7 | 5, the last | The projects behind each median came from other regions a year before, and the trends did not say so (mended in code since); GridUnity's row lacks money its own cited page gives (in the store since) |
 | EV fast charging | 5 and 5 | 6 and 6 | 5, the last | LS Power's offer for the whole of EVgo was left out of the money lead, being priced by the share (mended in code since); no use rate for the whole country: see the question below |
@@ -93,7 +93,7 @@ Each was taken from the news of the last twelve months, and each has current pub
 - **Renewable diesel and biodiesel made in the US.** New federal fuel volumes, the small refinery decisions and the rules of
   the 45Z credit all changed its economics this year.
 
-## What the store holds (12:12 UTC, 22 December)
+## What the store holds (12:18 UTC, 22 December)
 
 A cell counts only when a second reader opened its page and marked it right.
 
@@ -101,7 +101,7 @@ A cell counts only when a second reader opened its page and marked it right.
 |---|---|---|
 | Companies | 422, of which 397 have a status, an owner and a round, or "no round applies" | 25 |
 | Plants with an owner | 102 of 103 | 1: Rio Grande LNG, whose partners changed in July 2026 |
-| Events of the year | 959, of which 955 say where they stand now | 4 |
+| Events of the year | 971, of which 967 say where they stand now | 4 |
 
 Among the 397, seven private companies publish no owner. Their cell names the founder and says the shareholders are not
 published. Whether that meets your bar is yours to say.
