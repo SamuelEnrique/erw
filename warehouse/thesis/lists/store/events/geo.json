@@ -112,12 +112,76 @@
    }
   },
   {
+   "date": "2026-12-07",
+   "what": "Ormat Technologies and Oriah Geothermal signed a joint development agreement that gives Ormat exclusive access to evaluate approximately 185,000 acres, with an option on up to 20,000 acres, for up to two next-generation geothermal projects of up to 1 GW in total.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "Ormat Technologies; Oriah Geothermal",
+   "sources": [
+    {
+     "url": "https://investor.ormat.com/news-events/news/news-details/2026/Ormat-Technologies-Signs-Strategic-Joint-Development-Agreement-with-Oriah-Geothermal-to-Advance-Up-to-1-GW-of-Next-Generation-Geothermal-Power/default.aspx",
+     "title": "Ormat Technologies Signs Strategic Joint Development Agreement with Oriah Geothermal",
+     "page_age": "",
+     "passages": [
+      "Under the agreement, Ormat will have exclusive access to evaluate approximately 185,000 acres of land and geothermal rights held by Oriah and its affiliates, with the option to select up to 20,000 acres of geothermal rights for development. The agreement contemplates the potential development of up to two geothermal power projects with aggregate generating capacity of up to 1 GW"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, geo_v2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Under the agreement, Ormat will have exclusive access to evaluate approximately 185,000 acres of land and geothermal rights held by Oriah and its affiliates, with the option to select up to 20,000 acres of geothermal rights for development. The agreement contemplates the potential development of up to two geothermal power projects with aggregate generating capacity of up to 1 GW",
+   "checked": {
+    "by": "second reader, geo_v2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-07",
+    "what": "Nothing is built or chosen yet: the projects depend on the evaluation of the resource.",
+    "pages": [
+     "https://investor.ormat.com/news-events/news/news-details/2026/Ormat-Technologies-Signs-Strategic-Joint-Development-Agreement-with-Oriah-Geothermal-to-Advance-Up-to-1-GW-of-Next-Generation-Geothermal-Power/default.aspx"
+    ],
+    "said": "subject to successful resource evaluation and project development",
+    "publisher": "Ormat Technologies",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-12-03",
-   "what": "The Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347) makes federal geothermal lease sales yearly instead of every 2 years, sets 30-day steps for deciding a geothermal drilling permit, orders a categorical exclusion for geothermal observation test projects within 1 year, and creates a Geothermal Ombudsman at the Bureau of Land Management within 60 days.",
+   "what": "The President signed into law the Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347), which reforms federal permitting.",
    "kind": "law, tax guidance or tariff",
    "rank": 1,
-   "parties": "United States Congress; Department of the Interior",
+   "parties": "United States Congress; President of the United States; Department of the Interior",
    "sources": [
+    {
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+     "title": "Congressional Bill H.R. 2347 Signed into Law",
+     "page_age": "",
+     "passages": [
+      "On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the “Bipartisan American Affordability and Jobs Act of 2026,” which reforms the Federal permitting process"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, geo_v2",
+      "day": "2026-12-22"
+     }
+    },
     {
      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
      "title": "H.R. 2347, enrolled bill, 119th Congress",
@@ -136,27 +200,27 @@
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": true,
-   "read": "2026-12-21",
-   "said": "[H.R. 2347 Enrolled Bill (ENR)] ... This Act may be cited as the ``Bipartisan American Affordability and Jobs Act of 2026'' ... Not later than 1 year after the date of enactment of this section, the Secretary concerned shall develop a categorical exclusion for geothermal observation test projects. ... (a) Annual Leasing. ... by striking ``2 years'' and inserting ``year'' ... Not later than 30 days after the Secretary has provided written notice to an applicant for a geothermal drilling permit that the application for such permit is complete ... (i) issue the permit ... (ii) defer the decision on the permit ... Not later than 60 days after the date of enactment of this Act, the Secretary of the Interior shall appoint from within the Bureau an individual to serve as Geothermal Ombudsman.",
+   "read": "2026-12-22",
+   "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the “Bipartisan American Affordability and Jobs Act of 2026,” which reforms the Federal permitting process",
    "checked": {
-    "by": "second reader, geo_events",
-    "day": "2026-12-21"
+    "by": "second reader, geo_v2",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-12-03",
-    "what": "The President signed H.R. 2347 into law on Thursday, 3 December 2026.",
+    "what": "For geothermal power, the act makes federal lease sales yearly instead of every 2 years, sets 30-day steps for deciding a drilling permit, orders a categorical exclusion for observation test projects within 1 year, and creates a Geothermal Ombudsman within 60 days.",
     "pages": [
-     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/"
+     "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm"
     ],
-    "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the “Bipartisan American Affordability and Jobs Act of 2026,” which reforms the Federal permitting process",
-    "publisher": "The White House",
-    "read": "2026-12-21",
+    "said": "Not later than 1 year after the date of enactment of this section, the Secretary concerned shall develop a categorical exclusion for geothermal observation test projects. ... (a) Annual Leasing. ... by striking ``2 years'' and inserting ``year'' ... Not later than 30 days after the Secretary has provided written notice to an applicant for a geothermal drilling permit that the application for such permit is complete ... Not later than 60 days after the date of enactment of this Act, the Secretary of the Interior shall appoint from within the Bureau an individual to serve as Geothermal Ombudsman.",
+    "publisher": "United States Congress (enrolled bill)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, geo_events",
-     "day": "2026-12-21"
+     "by": "second reader, geo_v2",
+     "day": "2026-12-22"
     }
    }
   },
@@ -206,6 +270,55 @@
     "checked": {
      "by": "second reader, geo_events",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "what": "Ormat Technologies said the Coso geothermal complex in California, which it has agreed to buy, had revenue of USD 60.7 million and EBITDA of USD 14 million in 2025, and that its long-term contracts are priced significantly below current market levels.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Ormat Technologies; Atlantica Sustainable Infrastructure plc",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1296445/000143774926038675/ex_1053597.htm",
+     "title": "Ormat Technologies' release of 30 November 2026 on the Coso purchase",
+     "page_age": "",
+     "passages": [
+      "The Coso geothermal complex is currently operating below its potential generating capacity and the pricing under the existing long-term PPAs is significantly below current market levels. In 2025, the Coso geothermal complex generated revenue of $60.7 million and EBITDA of $14 million."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, geo_v2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The Coso geothermal complex is currently operating below its potential generating capacity and the pricing under the existing long-term PPAs is significantly below current market levels. In 2025, the Coso geothermal complex generated revenue of $60.7 million and EBITDA of $14 million.",
+   "checked": {
+    "by": "second reader, geo_v2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-30",
+    "what": "The contracts run to December 2036, for about 60% of the output, and to December 2041 for the rest.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1296445/000143774926038675/ex_1053597.htm"
+    ],
+    "said": "approximately 60% of the complex’s production sold under power purchase agreements (“PPAs”) with Silicon Valley Clean Energy and Central Coast Community Energy, both expiring in December 2036. The remaining 40% of production is sold under a PPA with the Southern California Public Power Authority, which expires in December 2041.",
+    "publisher": "Ormat Technologies (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v2",
+     "day": "2026-12-22"
     }
    }
   },
@@ -353,6 +466,251 @@
     "checked": {
      "by": "second reader, geo_events",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-11-10",
+   "what": "Fervo Energy said it is renegotiating the delivery timing under certain of its existing power purchase agreements for Phase II of Cape Station, and expects those deliveries in the early 2030s.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "Fervo Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm",
+     "title": "Fervo Energy, Form 10-Q for the quarter ended 30 September 2026",
+     "page_age": "",
+     "passages": [
+      "Separately, we are currently renegotiating the delivery timing under certain of our existing Cape Station Phase II PPAs, with delivery expected to occur in the early 2030s."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, geo_v2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Separately, we are currently renegotiating the delivery timing under certain of our existing Cape Station Phase II PPAs, with delivery expected to occur in the early 2030s.",
+   "checked": {
+    "by": "second reader, geo_v2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-10",
+    "what": "The talks were still under way.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm"
+    ],
+    "said": "we are currently renegotiating the delivery timing under certain of our existing Cape Station Phase II PPAs",
+    "publisher": "Fervo Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-10",
+   "what": "Fervo Energy said it holds approximately 300 MW of interconnection and transmission rights for its next project at Cape Station, not enough for the 396 MW contracted under its Google agreement.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Fervo Energy; Google",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm",
+     "title": "Fervo Energy, Form 10-Q for the quarter ended 30 September 2026",
+     "page_age": "",
+     "passages": [
+      "for our next project at Cape Station, we currently have approximately 300 megawatts of interconnection and transmission rights, which is insufficient to support the 396 megawatts of capacity contracted under our Google PPA."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, geo_v2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "for our next project at Cape Station, we currently have approximately 300 megawatts of interconnection and transmission rights, which is insufficient to support the 396 megawatts of capacity contracted under our Google PPA.",
+   "checked": {
+    "by": "second reader, geo_v2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-10",
+    "what": "The additional capacity was still to be secured; without it, Fervo says it may be unable to deliver the additional contracted megawatts.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm"
+    ],
+    "said": "If we are unable to secure additional interconnection and transmission capacity or alternative delivery arrangements on a timely basis or at all, our original PPAs would remain in effect; however, we may be unable to deliver the additional megawatts of contracted capacity",
+    "publisher": "Fervo Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-09",
+   "what": "Fervo Energy reported an expected total cost of approximately USD 7,000 per kilowatt for the first three 33 MW GeoBlocks of Cape Station, a target of USD 5,500 per kilowatt for the blocks that serve Google, and a long-term target of USD 3,000 per kilowatt.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Fervo Energy; Google",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026071911/exhibit991earningsrelease1.htm",
+     "title": "Fervo Energy Reports Third Quarter 2026 Results",
+     "page_age": "",
+     "passages": [
+      "Expected total cost for GeoBlocks 1 through 3 remains approximately $7,000 per kilowatt. ... This is the first of three 33-megawatt GeoBlocks that make up Cape Station Phase I ... Fervo continues to target an installed cost of $5,500 per kilowatt for Cape Google 400, on the path to its long-term target of $3,000 per kilowatt."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, geo_v2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Expected total cost for GeoBlocks 1 through 3 remains approximately $7,000 per kilowatt. ... This is the first of three 33-megawatt GeoBlocks that make up Cape Station Phase I ... Fervo continues to target an installed cost of $5,500 per kilowatt for Cape Google 400, on the path to its long-term target of $3,000 per kilowatt.",
+   "checked": {
+    "by": "second reader, geo_v2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-09",
+    "what": "The two lower figures are targets: GeoBlocks 2 through 11 were still under construction.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1853868/000162828026071911/exhibit991earningsrelease1.htm"
+    ],
+    "said": "capacity under construction now stands at 466 megawatts, encompassing GeoBlocks 2 through 11",
+    "publisher": "Fervo Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-09",
+   "what": "Fervo Energy reported 1,054 MW under binding power purchase agreements, representing approximately USD 11.9 billion of contracted revenue, up from 658 MW and approximately USD 7.2 billion at the end of June 2026; the increase of 396 MW and about USD 4.7 billion (computed) came with the signing of the Google contract.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Fervo Energy; Google",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026071911/exhibit991earningsrelease1.htm",
+     "title": "Fervo Energy Reports Third Quarter 2026 Results",
+     "page_age": "",
+     "passages": [
+      "With the signing of the Google agreement, Fervo now has 1,054 megawatts of capacity under binding power purchase agreements, representing approximately $11.9 billion in contracted revenue, compared to 658 megawatts and approximately $7.2 billion at the end of the second quarter of 2026."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, geo_v6",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "With the signing of the Google agreement, Fervo now has 1,054 megawatts of capacity under binding power purchase agreements, representing approximately $11.9 billion in contracted revenue, compared to 658 megawatts and approximately $7.2 billion at the end of the second quarter of 2026.",
+   "checked": {
+    "by": "second reader, geo_v6",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-10",
+    "what": "The sum counts the output expected under each contract over its whole term and assumes every party performs in full. Fervo says it may change with the timing of its projects, with lower production, or with contracts amended or ended.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm"
+    ],
+    "said": "Backlog is calculated using expected energy output, as defined in each PPA, over the entire term of each PPA and reflects contracted pricing (including any escalators or indexation) and full counterparty performance ... Backlog is an operating metric and may change based on project timing, production variability or curtailment, and potential contract amendments or termination.",
+    "publisher": "Fervo Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v6",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-09",
+   "what": "Fervo Energy's 15-year, 396 MW contract with Google took its contracted revenue from approximately USD 7.2 billion to approximately USD 11.9 billion. That implies an average of at least about USD 90 per MWh (computed) over the term, price rises included: the sum lets all 396 MW run every hour, and lower output means a higher price. The release does not state the price.",
+   "kind": "other",
+   "rank": 1,
+   "parties": "Fervo Energy; Google",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026071911/exhibit991earningsrelease1.htm",
+     "title": "Fervo Energy Announces Third Quarter 2026 Results",
+     "page_age": "",
+     "passages": [
+      "The agreement is a 15-year, grid-connected, take-or-pay contract for 396 megawatts across eight GeoBlocks, with fixed terms. ... With the signing of the Google agreement, Fervo now has 1,054 megawatts of capacity under binding power purchase agreements, representing approximately $11.9 billion in contracted revenue, compared to 658 megawatts and approximately $7.2 billion at the end of the second quarter of 2026."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, geo_v5",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The agreement is a 15-year, grid-connected, take-or-pay contract for 396 megawatts across eight GeoBlocks, with fixed terms. ... With the signing of the Google agreement, Fervo now has 1,054 megawatts of capacity under binding power purchase agreements, representing approximately $11.9 billion in contracted revenue, compared to 658 megawatts and approximately $7.2 billion at the end of the second quarter of 2026.",
+   "checked": {
+    "by": "second reader, geo_v5",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-09",
+    "what": "First power is expected in the middle of 2028, with all eight blocks targeted to run by the end of that year.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1853868/000162828026071911/exhibit991earningsrelease1.htm"
+    ],
+    "said": "First power is expected from these GeoBlocks in mid-2028, with full capacity in operation targeted by year-end 2028.",
+    "publisher": "Fervo Energy (release filed with the SEC)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -651,6 +1009,55 @@
    }
   },
   {
+   "date": "2026-10-01",
+   "what": "Controlled Thermal Resources and Plum Acquisition Corp. IV announced agreements under which convertible notes expected to total approximately USD 245 million would leave the developer's debt when their merger closes: approximately USD 205 million would convert to equity and approximately USD 40 million into a new share placement.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "Controlled Thermal Resources; Plum Acquisition Corp. IV",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2030482/000121390026105490/ea030732501ex99-1.htm",
+     "title": "Controlled Thermal Resources and Plum Acquisition Corp. IV Announce Strengthened Capital Structure",
+     "page_age": "",
+     "passages": [
+      "The Company’s outstanding convertible notes, expected to total approximately $245 million at closing, are currently held by strategic investors. Based on the recently signed agreements, at closing approximately $205 million is expected to convert to equity and approximately $40 million is expected to convert into the new planned PIPE structure."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, geo_v2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The Company’s outstanding convertible notes, expected to total approximately $245 million at closing, are currently held by strategic investors. Based on the recently signed agreements, at closing approximately $205 million is expected to convert to equity and approximately $40 million is expected to convert into the new planned PIPE structure.",
+   "checked": {
+    "by": "second reader, geo_v2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-27",
+    "what": "The merger, on which the conversion depends, had not closed, and its registration statement was still to be filed.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2030482/000121390026124399/ea0313729-425_plum4.htm"
+    ],
+    "said": "Plum IV and CTR intend to file with the SEC a registration statement on Form S-4",
+    "publisher": "Plum Acquisition Corp. IV (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-09-30",
    "what": "Fervo Energy declared commercial operation of the first 33 MW GeoBlock at Cape Station, Utah, after synchronizing it to the grid on 24 September 2026.",
    "kind": "construction, first operation or restart step",
@@ -897,36 +1304,36 @@
   },
   {
    "date": "2026-08-27",
-   "what": "Quaise Energy closed its Series B at USD 180 million, including USD 35 million from Nabors Industries, which brings its total funding to USD 280 million.",
+   "what": "Quaise Energy closed its Series B at USD 180 million, with USD 35 million from Nabors Industries, after a first close in July 2026 led by Prelude Ventures with JERA and Idemitsu Kosan; its total funding is USD 280 million.",
    "kind": "private round or project finance",
    "rank": 1,
-   "parties": "Quaise Energy; Nabors Industries",
+   "parties": "Quaise Energy; Nabors Industries; Prelude Ventures; JERA; Idemitsu Kosan",
    "sources": [
     {
      "url": "https://www.quaise.com/news/quaise-energy-closes-180-million-series-b-with-35-million-investment-by-nabors-industries",
      "title": "Quaise Energy Closes $180 Million Series B with $35 Million Investment from Nabors Industries",
      "page_age": "",
      "passages": [
-      "today announced the final close of its Series B, raising a total of $180 million in equity financing, including a $35 million investment from Nabors Industries (NYSE: NBR) ... The Series B brings Quaise’s total funding to date to $280 million."
+      "today announced the final close of its Series B, raising a total of $180 million in equity financing, including a $35 million investment from Nabors Industries (NYSE: NBR) ... The Series B brings Quaise’s total funding to date to $280 million. ... The Series B round's first close, announced in July 2026, was led by Prelude Ventures, with strategic investments from JERA Co., Inc. and Idemitsu Kosan"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, geo_events",
-      "day": "2026-12-21"
+      "by": "second reader, geo_v2",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "today announced the final close of its Series B, raising a total of $180 million in equity financing, including a $35 million investment from Nabors Industries (NYSE: NBR) ... The Series B brings Quaise’s total funding to date to $280 million.",
+   "read": "2026-12-22",
+   "said": "today announced the final close of its Series B, raising a total of $180 million in equity financing, including a $35 million investment from Nabors Industries (NYSE: NBR) ... The Series B brings Quaise’s total funding to date to $280 million. ... The Series B round's first close, announced in July 2026, was led by Prelude Ventures, with strategic investments from JERA Co., Inc. and Idemitsu Kosan",
    "checked": {
-    "by": "second reader, geo_events",
-    "day": "2026-12-21"
+    "by": "second reader, geo_v2",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
@@ -935,12 +1342,12 @@
     "pages": [
      "https://www.quaise.com/news/looking-back-on-2026"
     ],
-    "said": "we closed a $180M Series B, the largest ever by a geothermal company, thanks to strategic investments from Nabors Industries, Idemitsu, and JERA.",
+    "said": "we closed a $180M Series B",
     "publisher": "Quaise Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, geo_events",
-     "day": "2026-12-21"
+     "by": "second reader, geo_v2",
+     "day": "2026-12-22"
     }
    }
   },
@@ -990,6 +1397,55 @@
     "checked": {
      "by": "second reader, geo_events",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-07-09",
+   "what": "Hephae Energy Technology completed a USD 17.8 million Series A co-led by Susquehanna Sustainable Investments and Underground Ventures, with Nabors Industries among the other investors, to bring its high-temperature drilling systems to market; its total capital raised is USD 24.7 million.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "Hephae Energy Technology; Susquehanna Sustainable Investments; Underground Ventures; Nabors Industries",
+   "sources": [
+    {
+     "url": "https://natlawreview.com/press-releases/hephae-energy-technology-raises-178-million-commercial-deployment-superhot",
+     "title": "Hephae Energy Technology Raises $17.8 Million for Commercial Deployment of Superhot Drilling Tech",
+     "page_age": "",
+     "passages": [
+      "today announced the successful completion of a $17.8 million Series A financing round to accelerate the commercial deployment of its advanced drilling systems to expand the frontier of depth, heat, and drilling speed. This new round brings total capital raised to $24.7M. ... The financing round was co-led by Susquehanna Sustainable Investments and Underground Ventures, with participation from alfa8, Baruch Future Ventures, Centaurus Capital LP, Elemental Impact, Exa Ventures, Future Ventures, Grantham Foundation for The Protection of the Environment, New System Ventures, and True North Institute, joining existing investor Nabors Industries."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, geo_v2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "today announced the successful completion of a $17.8 million Series A financing round to accelerate the commercial deployment of its advanced drilling systems to expand the frontier of depth, heat, and drilling speed. This new round brings total capital raised to $24.7M. ... The financing round was co-led by Susquehanna Sustainable Investments and Underground Ventures, with participation from alfa8, Baruch Future Ventures, Centaurus Capital LP, Elemental Impact, Exa Ventures, Future Ventures, Grantham Foundation for The Protection of the Environment, New System Ventures, and True North Institute, joining existing investor Nabors Industries.",
+   "checked": {
+    "by": "second reader, geo_v2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-07-09",
+    "what": "The round is complete.",
+    "pages": [
+     "https://natlawreview.com/press-releases/hephae-energy-technology-raises-178-million-commercial-deployment-superhot"
+    ],
+    "said": "today announced the successful completion of a $17.8 million Series A financing round",
+    "publisher": "Hephae Energy Technology (its release)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v2",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1333,6 +1789,55 @@
     "checked": {
      "by": "second reader, geo_events",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-04-13",
+   "what": "Zanskar and California Community Power, which represents nine community choice aggregators, announced an agreement under which Zanskar looks for new geothermal fields in California and the aggregators may buy power from them.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "parties": "Zanskar; California Community Power",
+   "sources": [
+    {
+     "url": "https://zanskargeothermal.substack.com/p/zanskar-and-cc-power-sign-geode-agreement",
+     "title": "Zanskar and CC Power Sign GEODE Agreement",
+     "page_age": "",
+     "passages": [
+      "April 13, 2026 - Zanskar, the first AI-native geothermal energy company, has signed a Geothermal Exploration, Offtake and Development Engagement (GEODE) Agreement with California Community Power (CC Power). CC Power is a joint powers authority representing nine California CCAs ... CC Power and its CCA members will have the opportunity to support the development of Zanskar’s greenfield geothermal projects and procure power from them."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, geo_v2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "April 13, 2026 - Zanskar, the first AI-native geothermal energy company, has signed a Geothermal Exploration, Offtake and Development Engagement (GEODE) Agreement with California Community Power (CC Power). CC Power is a joint powers authority representing nine California CCAs ... CC Power and its CCA members will have the opportunity to support the development of Zanskar’s greenfield geothermal projects and procure power from them.",
+   "checked": {
+    "by": "second reader, geo_v2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-04-13",
+    "what": "It gives the aggregators an opportunity to buy, not a contract to buy: Zanskar must first find the fields.",
+    "pages": [
+     "https://zanskargeothermal.substack.com/p/zanskar-and-cc-power-sign-geode-agreement"
+    ],
+    "said": "Zanskar will use its market-leading prospecting toolkit to locate new utility-scale geothermal resources across California ISO’s balancing authority area, and through the GEODE agreement, CC Power and its CCA members will have the opportunity to support the development",
+    "publisher": "Zanskar",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v2",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1828,11 +2333,26 @@
   },
   {
    "date": "2026-01",
-   "what": "Ormat Technologies signed a 20-year power purchase agreement with Switch for approximately 13 MW from its Salt Wells power plant.",
+   "what": "Ormat Technologies signed a 20-year power purchase agreement with Switch, a data center company, for approximately 13 MW from its Salt Wells geothermal plant in Nevada, with deliveries to start in the first quarter of 2030.",
    "kind": "agreement with a buyer or a supplier",
-   "rank": 3,
+   "rank": 2,
    "parties": "Ormat Technologies; Switch",
    "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1296445/000129644526000017/ora-20260930.htm",
+     "title": "Ormat Technologies, Form 10-Q for the quarter ended 30 September 2026",
+     "page_age": "",
+     "passages": [
+      "In January 2026, we entered into a new 20-year PPA with Switch, Inc., a leading provider of data center infrastructure, pursuant to which Switch will purchase approximately 13MW of carbon-free geothermal capacity from our Salt Wells geothermal power plant located near Fallon, Nevada. Under the agreement, energy deliveries are scheduled to commence in the first quarter of 2030, following the completion of a planned major upgrade to the Salt Wells facility."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, geo_v2",
+      "day": "2026-12-22"
+     }
+    },
     {
      "url": "https://www.sec.gov/Archives/edgar/data/1296445/000143774926005680/ex_925292.htm",
      "title": "Exhibit 99.1 of Ormat Technologies' Form 8-K, 25 February 2026",
@@ -1851,27 +2371,27 @@
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "In January 2026, we signed a 20-year PPA with Switch for approximately 13MW from the Salt Wells power plant.",
+   "read": "2026-12-22",
+   "said": "In January 2026, we entered into a new 20-year PPA with Switch, Inc., a leading provider of data center infrastructure, pursuant to which Switch will purchase approximately 13MW of carbon-free geothermal capacity from our Salt Wells geothermal power plant located near Fallon, Nevada. Under the agreement, energy deliveries are scheduled to commence in the first quarter of 2030, following the completion of a planned major upgrade to the Salt Wells facility.",
    "checked": {
-    "by": "second reader, geo_events",
-    "day": "2026-12-21"
+    "by": "second reader, geo_v2",
+    "day": "2026-12-22"
    },
    "state": {
-    "is": "final",
-    "date": "2026-05-06",
-    "what": "Ormat's first quarter release lists the agreement as signed.",
+    "is": "still open",
+    "date": "2026-11-05",
+    "what": "Deliveries wait for a major upgrade of the plant.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1296445/000143774926015235/ex_958050.htm"
+     "https://www.sec.gov/Archives/edgar/data/1296445/000129644526000017/ora-20260930.htm"
     ],
-    "said": "In January 2026, we signed a 20-year PPA with Switch for approximately 13MW from our Salt Wells power plant.",
-    "publisher": "Ormat Technologies",
-    "read": "2026-12-21",
+    "said": "energy deliveries are scheduled to commence in the first quarter of 2030, following the completion of a planned major upgrade to the Salt Wells facility",
+    "publisher": "Ormat Technologies (SEC filing)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, geo_events",
-     "day": "2026-12-21"
+     "by": "second reader, geo_v2",
+     "day": "2026-12-22"
     }
    }
   }

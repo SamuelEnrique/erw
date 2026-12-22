@@ -1,0 +1,5 @@
+{"by": "second reader, rng v20", "day": "2026-12-22",
+ "marks": {
+  "e1": {"mark": "right", "why": ""},
+  "e1.state": {"mark": "wrong", "why": "The event is bp's 2022 agreement to buy Archaea, and that is not still open: the cited report itself counts 'our Archaea Energy business' among bp's own, so the purchase was finished and a later act followed it. The sale half holds (the cited page lists the Archaea business among those 'subject to disposal or divestment', and bp's other 6-K of 30 October 2026, https://www.sec.gov/Archives/edgar/data/313807/000165495426009265/a0767b.htm, says it 'announced plans to market our North Sea and Archaea businesses'), so the state is 'followed', not 'still open'."}
+ }}

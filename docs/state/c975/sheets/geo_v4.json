@@ -1,0 +1,25 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-11-09: Fervo Energy's contract with Google works out at about USD 90 per MWh (computed), if all 396 MW run every hour of its 15 years: the signing took Fervo's contracted revenue from approximately USD 7.2 billion to approximately USD 11.9 billion. Fervo has not published the price.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026071911/exhibit991earningsrelease1.htm",
+   "said": "The agreement is a 15-year, grid-connected, take-or-pay contract for 396 megawatts across eight GeoBlocks, with fixed terms. ... With the signing of the Google agreement, Fervo now has 1,054 megawatts of capacity under binding power purchase agreements, representing approximately $11.9 billion in contracted revenue, compared to 658 megawatts and approximately $7.2 billion at the end of the second quarter of 2026.",
+   "computed": [
+    {
+     "figure": "90",
+     "how": "(11.9 - 7.2) * 1000000000 / (396 * 8760 * 15)"
+    }
+   ]
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Fervo Energy's contract with Google works out at about USD 90 per MWh (computed), if all 396 MW run every hour of its 15 years: the signing took Fervo's contracted revenue from approximately USD 7.2 billion to approximately USD 11.9 billion. Fervo has not published the price.\" is still open as of 2026-11-09: First power is expected in the middle of 2028, with all eight blocks targeted to run by the end of that year.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026071911/exhibit991earningsrelease1.htm",
+   "said": "First power is expected from these GeoBlocks in mid-2028, with full capacity in operation targeted by year-end 2028."
+  }
+ ]
+}

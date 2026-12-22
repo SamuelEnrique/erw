@@ -272,12 +272,12 @@ def check(fill, read=None):
 
 def worked(computed, said, w, errors):
     """The figures a cell works out from its own passage, {"figure": "37", "how": "5872 / 158.2"}: each number of the sum stands in
-    the passage (or is a plain power of ten), and the sum, done again here, gives the figure to its own last digit."""
+    the passage (or is a plain power of ten, or the 8,760 hours of a year), and the sum, done again here, gives the figure to its own last digit."""
     out = set()
     for c in computed or []:
         how, figure = str(c.get("how") or ""), str(c.get("figure") or "")
         parts = re.findall(r"\d[\d,]*(?:\.\d+)?", how)
-        strange = [p for p in parts if not (_numbers(p) & _numbers(said)) and not re.fullmatch(r"10+", p)]
+        strange = [p for p in parts if not (_numbers(p) & _numbers(said)) and not re.fullmatch(r"10+|8,?760", p)]
         if not parts or strange or not re.fullmatch(r"[\d.,()+\-*/ ]+", how):
             errors.append(f"{w}: the sum {how!r} uses {', '.join(strange) or 'more than plain arithmetic'}, which its passage does not hold")
             continue
