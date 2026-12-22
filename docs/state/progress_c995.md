@@ -29,7 +29,7 @@ or four editor's passes have been made on the report. Versions are `docs/state/c
 
 | Niche | Before part E | Pass 1 | Pass 2 | Pass 3 | Pass 4 | Now |
 |---|---|---|---|---|---|---|
-| EV fast charging | written: 7, 7 | edited 22:06 (`ev_agent2.md`): 8, 7 (30 searches each) | editor running since 22:15 (`ev_agent3.md`) | | | `ev_agent2.md`, readers' copy `blind/ev_p1.md` |
+| EV fast charging | written: 7, 7 | edited 22:06 (`ev_agent2.md`): 8, 7 (30 searches each) | edited 23:02 (`ev_agent3.md`); two readers running since 23:02 | | | `ev_agent3.md`, readers' copy `blind/ev_p2.md` |
 | Geothermal | written: 7, 7 | edited 22:01 (`geo_agent2.md`): 8, 8, then two confirming readers 7, 7 (29 or 30 searches each): not confirmed | mended 22:44 from what the four named (`geo_agent3.md`): 8, 7 (33 and 30 searches) | editor running since 22:54 (`geo_agent4.md`) | | `geo_agent3.md`, readers' copy `blind/geo_p2.md` |
 | Home solar | written: 8, 7; pass 1: 7, 7 | (made before) | edited 22:07 (`homesolar_agent3.md`): 7, 7 (33 and 36 searches) | edited 22:55 (`homesolar_agent4.md`); two readers running since 22:55 | | `homesolar_agent4.md`, readers' copy `blind/homesolar_p3.md` |
 | Wood pellets | written: 8, 7; pass 1: 7, 7; pass 2: 7, 7 | (made before) | (made before) | edited 22:17 (`pellets_agent4.md`): **8, 8, then two confirming readers 8, 7** (26 to 32 searches each): three readers of four at 8 | editor running since 22:26 on what the four named (`pellets_agent5.md`) | `pellets_agent4.md`, readers' copy `blind/pellets_p3.md` |
@@ -133,3 +133,4 @@ Part F: `docs/reviews/review-2026-12-22-thesis-offer.md`, not yet written. Its t
 | 22:45 | 36089 | Part E. Geothermal's second pass done (254,704 tokens, 35 minutes, 4 searches): every fault the four readers named is mended. Two fresh readers started on it |
 | 22:54 | 36090 | Part E. Geothermal after its second pass, two readers alone: 8 and 7 (no blocking fault, no wrong row; a company's outlook for 2027 missing from the first page). Its third editor started |
 | 22:55 | 36091 | Part E. Home solar's third editor's pass done (299,866 tokens, 40 minutes, 33 searches); two fresh readers started on it |
+| 23:02 | 36092 | Part E. EV fast charging's second editor's pass done (315,264 tokens, 47 minutes, 26 searches); two fresh readers started on it |
