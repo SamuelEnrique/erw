@@ -50,7 +50,8 @@ Each was looked for in your decided rulings and is not answered there.
    everybody, and the month's money lasts ten full days. Decide whether launch month gets more.
 
 7. **Pick the designs before the first-screen mends land.** Chain 985 drew directions for the home page, Thesis Builder,
-   Research, Ask, the two Grid views, Datacenters, Batteries, Generators, the price board, Storage, Curtailment and Queues
+   Research, Ask, the two Grid views, Datacenters, Batteries, Generators, the price board, Storage, Curtailment, Queues,
+   Policy, the map and Companies
    (`docs/reviews/design-2026-12-21/README.md` on `wip/c985-launch`). A direction you pick redraws the first screen, so a mend of
    that screen made first may be done twice. Mends of figures, charts and downloads hold either way.
 
