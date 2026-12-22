@@ -35,6 +35,14 @@
   {
    "date": "2026-12-17",
    "event": "Urenco USA announced the startup, on 15 December 2026, of the seventh"
+  },
+  {
+   "date": "2026-11-05",
+   "event": "Centrus reported that its orders for enriched uranium"
+  },
+  {
+   "date": "2026-11-02",
+   "event": "Urenco USA said it had produced its first cylinder of LEU+"
   }
  ],
  "crude": [
@@ -73,6 +81,10 @@
   {
    "date": "2026-12-11",
    "event": "SPOT Terminal Services gave up the federal license for the Sea Port"
+  },
+  {
+   "date": "2026-10-01",
+   "event": "The Environmental Protection Agency proposed air permits for the Blue Marlin"
   }
  ],
  "rng": [
@@ -111,6 +123,14 @@
   {
    "date": "2026-12-16",
    "event": "The House of Representatives rejected, by 301 votes to 117, a bill"
+  },
+  {
+   "date": "2026-10-10",
+   "event": "Aemetis Biogas signed the thirteenth amendment"
+  },
+  {
+   "date": "2026-04-01",
+   "event": "EPA wrote that RINs from RNG are generated on a new basis"
   }
  ],
  "ev": [
@@ -255,6 +275,120 @@
   {
    "date": "2026-12-03",
    "event": "The Bipartisan American Affordability and Jobs Act of 2026 changes"
+  }
+ ],
+ "queue": [
+  {
+   "date": "2026-04-16",
+   "event": "FERC refused to let PJM return"
+  },
+  {
+   "date": "2026-05-21",
+   "event": "The rule for leaving a queue without penalty"
+  },
+  {
+   "date": "2026-06-18",
+   "event": "FERC ordered each of the six"
+  },
+  {
+   "date": "2026-07-04",
+   "event": "The construction deadline that Public Law 119-21"
+  },
+  {
+   "date": "2026-07-31",
+   "event": "The US Court of Appeals"
+  },
+  {
+   "date": "2026-08-03",
+   "event": "PJM sent withdrawal notices"
+  },
+  {
+   "date": "2026-09-28",
+   "event": "PJM began the first study phase"
+  },
+  {
+   "date": "2026-10-08",
+   "event": "Texas's interconnection rule for large loads"
+  },
+  {
+   "date": "2026-12-10",
+   "event": "CAISO posted the result of its Cluster 16"
+  }
+ ],
+ "curt": [
+  {
+   "date": "2026-03-10",
+   "event": "Alphabet, Google's parent"
+  },
+  {
+   "date": "2026-05-01",
+   "event": "The California Independent System Operator and PacifiCorp"
+  },
+  {
+   "date": "2026-05",
+   "event": "CAISO curtailed 1,447,540 MWh"
+  },
+  {
+   "date": "2026-05-19",
+   "event": "CAISO's Board approved a USD 150 million"
+  },
+  {
+   "date": "2026-07-04",
+   "event": "The 12 months that Public Law 119-21"
+  },
+  {
+   "date": "2026-10",
+   "event": "CAISO's market monitor named the lines"
+  },
+  {
+   "date": "2026-10-01",
+   "event": "Portland General Electric"
+  },
+  {
+   "date": "2026-12-01",
+   "event": "The Regional Organization for Western Energy"
+  },
+  {
+   "date": "2026-04-02",
+   "event": "Soluna Holdings, which runs data centers"
+  }
+ ],
+ "homesolar": [
+  {
+   "date": "2025-12-31",
+   "event": "The 30 percent federal credit for homeowners"
+  },
+  {
+   "date": "2026-02-23",
+   "event": "Renewbrook Energy"
+  },
+  {
+   "date": "2026-04-15",
+   "event": "The home solar installer Freedom Forever"
+  },
+  {
+   "date": "2026-06-06",
+   "event": "A federal court in Washington threw out"
+  },
+  {
+   "date": "2026-07-04",
+   "event": "The last day to begin building solar"
+  },
+  {
+   "date": "2026-08-06",
+   "event": "The President set minimum import prices"
+  },
+  {
+   "date": "2026-11-20",
+   "event": "Enphase Energy said it would cut"
+  },
+  {
+   "date": "2026-11-19",
+   "event": "SunPower reported an operating loss"
+  },
+  {
+   "date": "2026-11-04",
+   "event": "California's property tax exclusion"
   }
  ]
 }

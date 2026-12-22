@@ -18,6 +18,12 @@
    "what": "the crude oil shipped out of the United States to all countries, averaged over the month, in thousand barrels a day"
   },
   {
+   "id": "erw:eia_petroleum_trade_weekly|eia:WCRNTUS2|flow",
+   "title": "US net imports of crude oil, weekly (EIA)",
+   "measure": "crude oil net imports, thousand barrels a day",
+   "what": "crude oil imports less crude oil exports for the whole country, averaged over the week, in thousand barrels a day; below zero, the country sent out more crude than it took in"
+  },
+  {
    "id": "erw:crude_price_gap_monthly|crude_price_gap:brent_wti|brent_over_wti",
    "title": "What a barrel of Brent crude cost above US crude (WTI at Cushing), monthly average (EIA)",
    "measure": "Brent over US crude",
@@ -40,12 +46,6 @@
    "title": "US crude oil exported to South Korea, monthly (EIA)",
    "measure": "crude oil exports to South Korea, thousand barrels a day",
    "what": "the crude oil shipped from the United States to South Korea, averaged over the month, in thousand barrels a day"
-  },
-  {
-   "id": "erw:eia_petroleum_trade_weekly|eia:WCRNTUS2|flow",
-   "title": "US net imports of crude oil, weekly (EIA)",
-   "measure": "crude oil net imports, thousand barrels a day",
-   "what": "crude oil imports less crude oil exports for the whole country, averaged over the week, in thousand barrels a day; below zero, the country sent out more crude than it took in"
   }
  ],
  "near": [

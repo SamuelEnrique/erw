@@ -99,8 +99,32 @@ def round_words(cell):
         who = ""
     if who and not re.match(r"(?:led|co-led|from|with|arranged by)\b", who, re.I):      # (EV: "from arranged by Founders First Advisory")
         who = "from " + who
-    return ", ".join(x for x in (sy.plain(cell.get("kind")), "amount not disclosed" if amount.lower() in ("", "not disclosed") else sy.plain(amount),
-                                 in_words(cell.get("date")), who) if x)
+    kind, amount, when = sy.plain(cell.get("kind")), "amount not disclosed" if amount.lower() in ("", "not disclosed") else sy.plain(amount), in_words(cell.get("date"))
+    # chain 975 (uranium try 5: "as announced on 17 December 2025, December 2025", "was added in December, December 2026"): a
+    # date is said once
+    month = when.split(" ")[-2:] if when else []
+    if len(month) == 2 and re.search(rf"\b{month[0]}$", amount):
+        amount, when = f"{amount} {month[1]}", ""
+    elif month and " ".join(month) in f"{kind} {amount}":
+        when = ""
+    return ", ".join(x for x in (kind, amount, when, who) if x)
+
+
+def rounds_of_table(players, rounds, corp_keys, log):
+    """Chain 975 (uranium try 5: Uranium Digital with "no round found on its own pages" under a Capital row of its venture round,
+    which its investor's page tells): a private company with a checked row of equity in the report's own Capital table has that
+    row as its latest round."""
+    equity = re.compile(r"\bseries [a-h]\b|\bseed\b|\bventure\b|\bequity (?:round|investment|financing)\b|\bgrowth (?:round|investment)\b", re.I)
+    for p in players:
+        if p.get("round") != NO_ROUND_FOUND:
+            continue
+        mine = [x for x in rounds if isinstance(x.get("date"), str) and equity.search(str(x.get("kind"))) and corp_keys(str(x.get("company"))) & corp_keys(p["name"])]
+        if mine:
+            x = max(mine, key=lambda y: y["date"])
+            amount = re.sub(r"^((?:up to|more than|over|about|nearly|almost|at least|approximately) )?([\d.,]+(?: [mb]illion)?) USD$", r"\1USD \2", x["amount"]) if isinstance(x.get("amount"), str) else ""
+            p["round"] = round_words({"kind": x["kind"], "amount": amount, "date": x["date"], "investors": x["investors"] if isinstance(x.get("investors"), str) else ""})
+            p["sources"] = list(dict.fromkeys([*(p.get("sources") or []), *(x.get("sources") or [])]))
+            log(f"    store: {p['name']}: its latest round is its own Capital row: {p['round'][:100]!r}")
 
 
 def everywhere(name, corp_keys, but="", folder=None):
@@ -219,6 +243,7 @@ def owner_words(row):
     # "Owned by ARC Energy Fund 9 ..., with their co-investors, hold the majority"): names alone follow the head words; a cell
     # that is a sentence of its own stands as one
     who = re.sub(r",? (?:is|are) (?:(?:its|the) )?(?:latest |named )?(?:backers?|investors?|shareholders)\b(?: (?:it|the company|its own page) (?:names|named|has announced))?$", "", who)
+    who = re.sub(r", an? [^,;]*\bthat (?:backs|owns) it$", "", who)      # "Backed by Vision Ridge Partners, an investment firm that backs it"
     main_ = re.sub(r"\b(?:which|that|who|where|when)\b[^,;]*", " ", re.sub(r"\([^)]*\)", " ", who.split(";")[0]))
     if re.match(r"(?:(?:co-)?(?:founded|built|led|managed|run|controlled|chaired)|(?:majority|jointly|wholly)[ -](?:owned|held|controlled)) by\b", who, re.I):      # GridUnity: "Founded by ...", whose holders no page names
         return who[:1].upper() + who[1:] + "."

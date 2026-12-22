@@ -1,0 +1,38 @@
+{
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "by": "mender after the two readers of ev_t4b (v12)",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "EVgo's total revenue slipped 1% to USD 91.4 million in the t",
+   "date": "2026-11-09",
+   "what": "EVgo's total revenue slipped 1% to USD 91.4 million in the third quarter of 2026: eXtend, its business of building and running stations for others, brought in USD 15.7 million less than a year earlier, at USD 16.2 million, and its autonomous vehicle and ancillary line USD 1.2 million less, which outweighed USD 16.0 million more from its charging network.",
+   "kind": "record or published count",
+   "parties": "EVgo",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+   "title": "EVgo Form 10-Q for the quarter ended September 30, 2026",
+   "said": "Total revenue for the three months ended September 30, 2026 decreased $0.9 million, or 1%, to $91.4 million compared to $92.3 million for the three months ended September 30, 2025. As further discussed below, the decrease in total revenue was primarily due to a $15.7 million decrease in eXtend revenue and a $1.2 million decrease in AV and ancillary revenue, partially offset by a $16.0 million increase in charging network revenue. ... eXtend revenue for the three months ended September 30, 2026 decreased $15.7 million, or 49%, to $16.2 million compared to $31.9 million",
+   "publisher": "EVgo (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-09",
+    "what": "eXtend fell mainly because it had fewer stations to build: its construction revenue was USD 13.8 million lower. EVgo's operating loss widened to USD 49.4 million from USD 34.1 million.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+    "said": "The decrease was primarily due to a $13.8 million decrease in construction revenue, due to lower construction project activity ... we had an operating loss of $49.4 million, an increase of $15.4 million, or 45%, compared to $34.1 million",
+    "publisher": "EVgo (SEC filing)"
+   },
+   "replaces": {
+    "date": "2026-11-09",
+    "what": "EVgo's total revenue slipped 1% to USD 91.4 million in the third quarter of 2026: its charging network brought in USD 16.0 million more than a year earlier, at USD 71.8 million, while eXtend, its business of building and running stations for others, brought in USD 15.7 million less, at USD 16.2 million."
+   }
+  }
+ ],
+ "permission": [],
+ "not_found": []
+}

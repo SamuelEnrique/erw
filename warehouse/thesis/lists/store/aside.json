@@ -25,12 +25,6 @@
   ],
   "ranks": [
    {
-    "date": "2026-12-01",
-    "event": "MN8 Energy, owner of the Pome battery",
-    "rank": 3,
-    "why": "the purchase of a fund, not surplus power"
-   },
-   {
     "date": "2026-04-21",
     "event": "Chief Judge Denise Casper",
     "rank": 3,
@@ -77,6 +71,12 @@
     "event": "The U.S. Environmental Protection Agency announced the last phase of the battery",
     "rank": 3,
     "why": "a fire's cleanup, not surplus power"
+   },
+   {
+    "date": "2026-12-01",
+    "event": "MN8 Energy, an owner of solar plants and batteries with a ba",
+    "rank": 3,
+    "why": "the purchase of a fund, not surplus power"
    }
   ]
  },
@@ -139,6 +139,19 @@
    "as": "which charge vehicle fleets and not the public"
   },
   "companies": [],
+  "ranks": []
+ },
+ "queue": {
+  "companies": [
+   {
+    "name": "Current Hydro",
+    "why": "its complaint is about one plant's place in line, not about leaving it (reader b of queue try 4)"
+   },
+   {
+    "name": "Clearway Energy Group",
+    "why": "its cited pages tell of plants it builds, not of leaving a queue (reader b of queue try 4)"
+   }
+  ],
   "ranks": []
  }
 }

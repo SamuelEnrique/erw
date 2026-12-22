@@ -1563,18 +1563,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Pays commercial, industrial and home users to change their use when the grid needs it, in nine wholesale markets, CAISO among them",
+    "value": "Runs virtual power plants, which link batteries and flexible users of power to electricity markets; it announced in November 2026 a deal to buy Athena, Stem's battery software, in use at more than 800 sites",
     "pages": [
-     "https://www.voltus.co/"
+     "https://www.voltus.co/press/voltus-to-acquire-stems-athena-platform"
     ],
-    "said": "Voltus pays thousands of commercial, industrial and residential energy users to adjust their energy use when the grid needs it most. ... We pay energy users across all nine wholesale power markets in the US and Canada ... California Independent System Operator (CAISO)",
+    "said": "November 16, 2026 - Voltus, Inc., a leading distributed energy resource platform, today announced its acquisition of Athena®, the distributed battery optimization and management platform built by Stem, Inc. (NYSE: STEM). ... more than 800 BESS sites in North America ... Voltus is a leading DER technology platform and virtual power plant operator connecting distributed energy resources to electricity markets",
     "publisher": "Voltus",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_companies",
-     "day": "2026-12-21"
+     "by": "second reader, curt_v11",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-12-21"
+    "as_of": "2026-11-16"
    }
   },
   {
@@ -2027,7 +2027,21 @@
     "class": "equity round"
    },
    "gaps": [],
-   "leads": []
+   "leads": [],
+   "role": {
+    "value": "Sensors and software that rate how much power a transmission line can carry at a given time, so that utilities can use more of it; its customers are utilities and owners of transmission lines",
+    "pages": [
+     "https://www.linevisioninc.com/news/linevision-secures-capital-to-accelerate-global-deployment"
+    ],
+    "said": "its Dynamic Line Ratings (DLR) solution, and enables the accelerated deployment of the company’s platform to help utilities around the world optimize and expand transmission grid capacity. ... data from field sensors ... LineVision works with some of the largest utilities and transmission owners across the US and UK",
+    "publisher": "LineVision",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v11",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-17"
+   }
   },
   {
    "name": "Smart Wires",

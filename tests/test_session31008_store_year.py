@@ -474,8 +474,37 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         row = lambda c, amt: {"date": "2026-05-01", "company": c, "kind": "Series C", "amount": amt, "investors": "x", "sources": ["S1"]}      # noqa: E731
         got = R.lead_of_rows([row("Antares", "470 million USD"), row("DISA Uranium", "105 million USD")], no, {"names": ["Antares"], "as": "which build reactors"})["text"]
         self.assertIn("DISA Uranium's: Series C, USD 105 million", got)
-        self.assertIn("The row of Antares, which build reactors, is in the table and not in this comparison.", got)
+        self.assertIn("The row of companies that build reactors (Antares) is in the table and not in this comparison.", got)
         self.assertIn("Antares", R.lead_of_rows([row("Antares", "470 million USD")], no)["text"])
+
+    def test_what_the_writers_of_uranium_five_and_pellets_four_listed(self):
+        import run as R
+        say = lambda *_: None      # noqa: E731
+        self.assertEqual(SR.round_words({"kind": "Series D", "amount": "more than USD 300 million, as announced on 17 December 2025", "date": "2025-12-17", "investors": "led by Alpha"}),
+                         "Series D, more than USD 300 million, as announced on 17 December 2025, led by Alpha")
+        self.assertEqual(SR.round_words({"kind": "placement", "amount": "USD 105 million closed and USD 45 million was added in December", "date": "2026-12-14", "investors": ""}),
+                         "placement, USD 105 million closed and USD 45 million was added in December 2026")
+        ps = [{"name": "Uranium Digital", "round": SR.NO_ROUND_FOUND, "sources": ["S1"]}, {"name": "Beta", "round": SR.NO_ROUND_FOUND, "sources": []}]
+        SR.rounds_of_table(ps, [{"company": "Uranium Digital", "kind": "venture investment", "date": "2026-11-05", "amount": {"missing": "not_disclosed"}, "investors": "Blockchain Capital", "sources": ["S27"]},
+                                {"company": "Beta", "kind": "loan", "date": "2026-11-05", "amount": "5 million USD", "investors": "a bank", "sources": ["S2"]}], R.tb.corp_keys, say)
+        self.assertRegex(ps[0]["round"], r"^venture investment, amount not disclosed, .*November 2026, from Blockchain Capital$")
+        self.assertEqual((ps[0]["sources"], ps[1]["round"]), (["S1", "S27"], SR.NO_ROUND_FOUND))
+        self.assertEqual(SR.owner_words({"owner": "Vision Ridge Partners, an investment firm that backs it", "owner_as": "investors"}), "Backed by Vision Ridge Partners.")
+        us = {"title": "wood pellets exported from the US in the month, customs record"}
+        self.assertEqual(R.place_of_code("US pellet exports rose on the year", us, None, "trend 1 title"), "US pellet exports rose on the year")
+        R._ROWS_GONE[:], R._SCOPE_GONE[:] = ["Fram Renewable Fuels, LLC"], []
+        try:
+            text = "Albioma bought 80 percent of Archer Forest Products from Fram Renewable Fuels in July 2026. No funding round was found for Enviva and Fram Renewable Fuels. Fram Renewable Fuels raised USD 5 million."
+            got = R.gone_named({"text": text, "sources": ["S1"]}, say, rounds=[{"company": "Archer Forest Products", "investors": "Albioma"}])
+        finally:
+            R._ROWS_GONE[:] = []
+        self.assertEqual(got["text"], text.rsplit(" Fram Renewable Fuels raised", 1)[0])
+        rows = [{"date": "2026-12-18", "company": "Yellow Cake plc", "kind": "possible acquisition, no firm offer made", "amount": "about 1,461 million GBP", "investors": "Sprott", "sources": ["S2"]},
+                {"date": "2026-10-19", "company": "Westerman", "kind": "acquisition", "amount": "116 million USD", "investors": "Centrus", "sources": ["S3"]},
+                {"date": "2026-07-27", "company": "Antares", "kind": "Series C", "amount": "470 million USD", "investors": "Paradigm", "sources": ["S4"]}]
+        lead = R.lead_of_rows(rows, say, {"names": ["Antares"], "as": "which build or run reactors"})["text"]
+        self.assertIn("below with its amount stated in dollars is the acquisition of Westerman", lead)
+        self.assertIn("The row of companies that build or run reactors (Antares) is in the table and not in this comparison.", lead)
 
     def test_the_bound_and_the_day_of_a_round_stay_with_it(self):
         import run as R

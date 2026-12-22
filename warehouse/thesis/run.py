@@ -1826,14 +1826,14 @@ def lead_of_rows(rounds, log, neighbors=None):
         if with_:
             when += f", a sum that also counts {with_.group(1)}"
         # chain 975 (both renewable gas readers: "the largest deal" of USD 180 million above a row of no stated amount, USD 400 million)
-        silent = " with its amount stated" if any(not isinstance(y.get("amount"), str) or not usd_amounts(y["amount"]) for y in rounds) else ""
+        silent = " with its amount stated in dollars" if any(isinstance(y.get("amount"), str) and re.search(r"\d", y["amount"]) and not usd_amounts(y["amount"]) for y in rounds) else " with its amount stated" if any(not isinstance(y.get("amount"), str) or not usd_amounts(y["amount"]) for y in rounds) else ""
         if re.match(r"(?:acquisition|purchase) of (?:the|its|a|an) ", kind) or re.match(r"acquisition\b", kind, re.I):      # "Tallgrass Energy's crude oil business': acquisition ..., from Enbridge"
             part_ = re.match(r"acquisition of (an? [^,;]*?(?:interest|stake|share))\b", kind, re.I)      # "the acquisition of Sempra Infrastructure Partners", of 45% of it
             return (f"The largest {name.split(',')[0]} below{silent} is the acquisition of {part_.group(1) + ' in ' if part_ else ''}{x['company']}{who.replace(', from ', ' by ')}, {amount} in {when}.", x)
         return (f"The largest {name.split(',')[0]} below{silent}{', w' + name.split(', w', 1)[1] if ', w' in name else ''} is {x['company']}{"'" if x['company'].endswith('s') else "'s"}: {kind if kind[:6] in ('Series',) or kind.isupper() else kind[:1].lower() + kind[1:]}, "
                 f"{amount} in {when}{who}.", x)
     dated = [x for x in rounds if isinstance(x.get("amount"), str) and isinstance(x.get("date"), str)]
-    not_yet = re.compile(r"\b(?:letters? of (?:interest|intent)|no loan signed|conditional|proposed|potential|not closed|offer to|terms not settled|not settled|waiting on|announced national)\b", re.I)
+    not_yet = re.compile(r"\b(?:letters? of (?:interest|intent)|no loan signed|conditional|proposed|potential|not closed|offer to|terms not settled|not settled|waiting on|announced national|possible|no firm offer|in (?:advanced )?talks)\b", re.I)
     waits = [x for x in dated if not_yet.search(str(x["kind"]))]
     dated = [x for x in dated if x not in waits]
     private_payer = re.compile(r"\b(?:CAISO|ERCOT|Independent System Operator)\b")      # curtailment try 4: a grid operator's guarantee is no public money
@@ -1860,8 +1860,9 @@ def lead_of_rows(rounds, log, neighbors=None):
     log(f"    capital fact: written from the table's own rows ({len(said)} sentence(s))")
     if beside:
         log(f"    capital fact: {', '.join(beside)} stand beside the niche; their rows lead nothing")
-        said.append((f"The {'rows' if len(beside) > 1 else 'row'} of {' and '.join([', '.join(beside[:-1]), beside[-1]] if len(beside) > 1 else beside)}, {neighbors['as']}, "
-                     f"{'are' if len(beside) > 1 else 'is'} in the table and not in this comparison.", None))
+        # chain 975 (uranium try 5: "The row of Antares, which build or run reactors"): the kind first, the names after it
+        said.append((f"The {'rows' if len(beside) > 1 else 'row'} of companies {re.sub('^which ', 'that ', neighbors['as'])} "
+                     f"({' and '.join([', '.join(beside[:-1]), beside[-1]] if len(beside) > 1 else beside)}) {'are' if len(beside) > 1 else 'is'} in the table and not in this comparison.", None))
     return {"text": " ".join(t for t, _ in said), "sources": ids}
 
 
@@ -1919,7 +1920,7 @@ def shares_of(s, ws):
     share C48 asks for, cut as a number no source holds): the part's share of its whole in the last years of both, computed."""
     whole = {str(p[0])[:10]: p[1] for p in ws.get("points") or [] if p[1]}
     got = [(str(p[0])[:10], 100.0 * p[1] / whole[str(p[0])[:10]]) for p in s.get("points") or [] if p[1] is not None and whole.get(str(p[0])[:10])]
-    return "The part's share of its whole: " + "; ".join(f"{d}: {v:.0f}% ({v:.1f}%)" for d, v in got[-11:])
+    return "The part's share of its whole: " + "; ".join(f"{d}: {v:.0f}% ({v:.1f}%)" for d, v in got[-14:])      # fourteen: a month's share stands beside its own of the year before (pellets try 4)
 
 
 def whole_of(pid, by_id):
@@ -1931,6 +1932,10 @@ def whole_of(pid, by_id):
     buyer = re.fullmatch(r"(erw:census_wood_pellet_exports_monthly\|census_wood_pellets:)\d+", head)
     if buyer:      # chain 975 (session 31014): one country's part of all pellets exported
         k = f"{buyer.group(1)}all|{var}"
+        return k if k in by_id else None
+    buyer = re.fullmatch(r"(erw:eia_petroleum_exports_by_destination\|eia_petroleum_exports:NUS-)N[A-Z]{2}(:EPC0)", head)
+    if buyer:      # chain 975 (crude try 3: "and its share" cut from a title over exports to Japan): all US crude exports
+        k = f"{buyer.group(1)}Z00{buyer.group(2)}|{var}"
         return k if k in by_id else None
     if not sep or not _PART_OF.search(var):
         return None
@@ -2877,6 +2882,14 @@ def expectation_end(m):
     return dt.date(int(m.group("ey")), 12, 31)
 
 
+def _expects(text):
+    """The expectations a text holds (_EXPECT). Chain 975 (crude try 3: "One planned port gave up its license in December 2026" and
+    "Exports set their record while ..., and by September 2026 were below a year before", cut as expectations): "planned" before
+    the thing itself, "set" as a verb, and a clause that tells what happened expect nothing."""
+    done = re.compile(r"\b(?:gave|was|were|had|has|have|did|signed|won|got|received|closed|ended|fell|rose|began|became|lost|withdrew|vacated|denied|approved)\b", re.I)
+    return [m for m in _EXPECT.finditer(text or "") if not done.search(m.group(0)) and not re.match(r"set\b(?! (?:to|for|in|by)\b)", m.group(0), re.I)]
+
+
 def past_expectations(t, ids, r, log, where, today=None):
     """Chain 875 (both readers of nuclear try 8, and try 9's Risks: "Constellation's first extended uprate application is
     expected in the fourth quarter of 2026", from a page of late October, written on 11 December, while the NRC's list read
@@ -2884,7 +2897,7 @@ def past_expectations(t, ids, r, log, where, today=None):
     days, is news only from a page read in those last weeks; from an older page the clause is not written (the thing has
     happened or slipped, and the page cannot say which)."""
     today = today or dt.date.today()
-    if not t or not _EXPECT.search(t):
+    if not t or not _expects(t):
         return t
     fresh = any(days_old(x) is not None and days_old(x) <= 30 for x in r.sources.values() if x["id"] in (ids or []) and _EXPECT.search(" ".join(x["cited"])))
     if fresh:
@@ -2892,7 +2905,7 @@ def past_expectations(t, ids, r, log, where, today=None):
     out = []
     for sent in sentences(t):
         parts = re.split(r"(?<=;)\s+", sent)
-        keep_ = [c for c in parts if not any(expectation_end(m) <= today + dt.timedelta(days=30) for m in _EXPECT.finditer(c))]
+        keep_ = [c for c in parts if not any(expectation_end(m) <= today + dt.timedelta(days=30) for m in _expects(c))]
         if "not known" in where:      # chain 975: what an old page expected and nobody has told since is what is not known
             keep_ = parts
         if len(keep_) < len(parts):
@@ -3332,7 +3345,8 @@ def place_of_code(text, s, log=None, where=""):
     out = re.sub(r"\b[Oo]ne (?:US |U\.S\. )?(?:LNG )?(?:export )?terminal's\b", re.sub(r"\s*\(.*\)|,.*", "", place) + "'s", text)
     out = re.sub(r"\b[Oo]ne (?:US |U\.S\. )?(?:LNG )?(?:export )?terminal(?: \(series code [^)]*\))?", place, out)
     out = re.sub(r"\s*\(series code [^)]*\)", "", out)
-    if where.endswith("title") and place.split(",")[0] not in out:      # a title on one place's series names it, as one grid's does
+    # chain 975 (pellets try 4: "The US: US pellet exports rose", "The US to the United Kingdom: exports to the United Kingdom")
+    if where.endswith("title") and place.split(",")[0] not in out and not re.match(r"the (?:US|United States)\b", place):      # a title on one place's series names it, as one grid's does
         out = f"{place}: {out[:1].lower() + out[1:] if re.match(r'[A-Z][a-z]+ [a-z]', out) else out}"
     if out != text and log:
         log(f"    {where}: the series' place is named, not 'one terminal' by its code: {out[:100]!r}")
@@ -4005,7 +4019,7 @@ def title_direction(title, s, log=None, where=""):
     if not reach and second and second.group(1) not in clean(s.get("title", "")).lower() and second.group(1) not in ("peak", "high", "highest", "level", "value", "record"):
         reach = second
     # and "slightly below its longest", "below their earlier high" (time to connect and queue try 4): the series holds a higher value
-    if reach and re.search(r"\bbelow (?:its|their) (?:own |earlier |recent |former )?(?:high|highs|highest|peak|longest|largest|record|most)\b", title) and max(float(p[1]) for p in pts) > float(last[1]) and (
+    if reach and re.search(r"\bbelow (?:its|their) (?:own |earlier |recent |former )?(?:high|highs|highest|peak|longest|largest|record|most|levels?)\b", title) and max(float(p[1]) for p in pts) > float(last[1]) and (
             "recent" not in reach.group(0) or max(float(p[1]) for p in pts[-6:]) > float(last[1])):
         reach = None
     if reach and re.search(r"\bbelow its recent (?:high|peak)\b", title) and max(float(p[1]) for p in pts[-6:]) > float(last[1]):
@@ -6209,6 +6223,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     # where no venture round is among the rows the lead says so and says where the tool looked, in the report's own sources
     # chain 975: beside a checked store the lead is the table's own largest rows (lead_of_rows): no sentence opens it anew,
     # and none counts the report's sources
+    st_.rounds_of_table(report["incumbents"].get("players") or [], report["capital"].get("rounds") or [], tb.corp_keys, log)
     report["capital"], _ = mn.by_rule(report["capital"], players, mn.where_looked([by_id[i] for i in cited_ids(report) if i in by_id and not getattr(r, "store_rows", None)], players),
                                       lambda ids: [t for i in ids if i in by_id for t in (by_id[i].get("cited") or [])], dt.date.today(), log,
                                       led=bool(getattr(r, "store_rows", None)) and str(report["capital"]["fact"].get("text") or "").startswith("The largest "))
@@ -6812,12 +6827,16 @@ def gone_named(fact, log, rounds=None):
     held = {k for x in rounds or [] for k in tb.corp_keys(x["company"])}
     # chain 975 (pellets try 3: Albioma, a buyer in the table, had no row under Companies, and the lead's sentence went)
     held |= {k for x in rounds or [] if isinstance(x.get("investors"), str) for n_ in re.split(r",| and |;|\(", x["investors"]) if n_.strip() for k in tb.corp_keys(n_)}
-    gone = list(_SCOPE_GONE) + [g for g in _ROWS_GONE if not tb.corp_keys(g) & held]
+    # chain 975 (pellets try 4: "Albioma bought 80 percent of Archer Forest Products from Fram" went for its seller's missing
+    # row, and "No funding round was found for Enviva, Highland Pellets, Fram ..."): the seller of a deal that has a row, or a
+    # company named to say that nothing was found, takes no sentence out
+    gone = [g for g in [*_SCOPE_GONE, *_ROWS_GONE] if not tb.corp_keys(g) & held] if rounds else list(_SCOPE_GONE) + list(_ROWS_GONE)
     if not gone or not isinstance(fact, dict) or not fact.get("text"):
         return fact
     keep_, cut = [], []
     for sent in sentences(fact["text"]):
-        hit = next((g for g in gone if any(re.search(rf"\b{re.escape(k)}\b", sent.lower()) for k in tb.corp_keys(g) if len(k) >= 4)), "")
+        hit = "" if re.match(r"No (?:[\w-]+ ){0,4}(?:rounds?|money|financing)\b", sent) else next(
+            (g for g in gone if any(re.search(rf"(?<!from )(?<!from the )\b{re.escape(k)}\b", sent.lower()) for k in tb.corp_keys(g) if len(k) >= 4)), "")
         (cut if hit else keep_).append(sent)
     if cut:
         log(f"    capital fact: {len(cut)} sentence(s) naming a company outside the scope or with no Capital row not written: {cut[0][:100]!r}")

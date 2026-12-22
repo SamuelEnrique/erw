@@ -1113,19 +1113,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Puts solar and batteries on homes with nothing to pay up front, through local installers",
+    "value": "Offers homes a lease or a power purchase agreement for solar and batteries, with nothing to pay up front, installed by local companies; it works in 16 states",
     "pages": [
-     "https://www.goeverbright.com/about-us"
+     "https://www.goeverbright.com/"
     ],
-    "said": "connect with trusted local solar installers ... EverBright makes solar and battery systems accessible to homes across America. ... A solar system installed with no money down",
+    "said": "16 Active States ... EverBright connects you with trusted local installers ... Whether you choose a solar lease or a power purchase agreement (PPA), you can upgrade to solar today with zero upfront costs.",
     "publisher": "EverBright",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar 3",
+     "by": "second reader, homesolar_v11",
      "day": "2026-12-22"
     },
-    "as_of": "2026-12-21",
-    "part": "Lessors and loan funders"
+    "as_of": "2026-12-21"
    }
   },
   {
@@ -1155,18 +1154,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Its main business was solar and batteries for homes and businesses until the third quarter of 2025, and has been building commercial battery projects since; it reports substantial doubt that it can stay in business for another year",
+    "value": "Sells and installs solar and batteries for homes and businesses, which brought in USD 19.4 million of its USD 31.8 million of revenue in the first nine months of 2026; a large battery project it is building in Texas is on hold until its owner finds the money. It reports substantial doubt that it can stay in business for another year",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1519472/000164033426001826/solarmax_10q.htm"
     ],
-    "said": "Since the third quarter of 2025, the Company's primary business has been negotiating contracts and performing engineering, procurement and construction (\"EPC\") services for solar-based battery energy storage systems (\"BESS\") commercial systems. ... Prior to the third quarter of 2025, the Company's primary business was the sale and installation of photovoltaic and battery backup systems for residential and commercial customers ... there is substantial doubt regarding the Company's ability to continue as a going concern within one year from the date of issuance of these financial statements",
+    "said": "there is substantial doubt regarding the Company's ability to continue as a going concern within one year ... The Company sells solar energy and battery storage systems to residential and commercial customers ... Revenues for the nine months ended September 30, 2026 were $31.8 million ... the large-scale EPC contract with Longfellow to develop a BESS facility in Texas ... As a result of the delay in funding from Longfellow in 2026, the project is currently on hold until the funding is received ... Our revenue from residential and commercial solar energy and battery sales increased from $16.6 million for the nine months ended September 30, 2025 to $19.4 million for the nine months ended September 30, 2026",
     "publisher": "SolarMax Technology",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar_v1",
+     "by": "second reader, homesolar_v11",
      "day": "2026-12-22"
     },
-    "as_of": "2026-11-16"
+    "as_of": "2026-09-30"
    }
   },
   {
@@ -1552,7 +1551,7 @@
    },
    "round": null,
    "gaps": [
-    "round: the second reader marked what was found wrong: A later round exists: Base Power announced a Series D of USD 1 billion on 3 August 2026 at a USD 13 billion post-money valuation, led by Ribbit, Addition, Valor Equity Partners and JPMorganChase's Strategic Investment Group, with Lightspeed among the existing investors re-investing (nacleanenergy.com, 3 August 2026; evertiq.com, 5 August 2026); the Series C of October 2025 is not the latest."
+    "round: the press alone tells of the latest one, a Series D of USD 1 billion announced on 3 August 2026; the company's own site, its investors Lightspeed, Andreessen Horowitz, Ribbit and Valor, JPMorganChase's newsroom and PR Newswire show no page on it, and Business Wire's robots file could not be read. Lightspeed's page gives only the Series C of 8 October 2025, USD 1 billion"
    ],
    "leads": [],
    "role": {
@@ -1639,6 +1638,6 @@
  "gaps": [
   "Freedom Forever: owner: neither the court docket nor the company's own releases read here name its owners; the claims agent's site refuses automated reading",
   "Freedom Forever: round: no release, filing or docket entry read here tells of an outside round",
-  "Base Power: round: the second reader marked what was found wrong: A later round exists: Base Power announced a Series D of USD 1 billion on 3 August 2026 at a USD 13 billion post-money valuation, led by Ribbit, Addition, Valor Equity Partners and JPMorganChase's Strategic Investment Group, with Lightspeed among the existing investors re-investing (nacleanenergy.com, 3 August 2026; evertiq.com, 5 August 2026); the Series C of October 2025 is not the latest."
+  "Base Power: round: the press alone tells of the latest one, a Series D of USD 1 billion announced on 3 August 2026; the company's own site, its investors Lightspeed, Andreessen Horowitz, Ribbit and Valor, JPMorganChase's newsroom and PR Newswire show no page on it, and Business Wire's robots file could not be read. Lightspeed's page gives only the Series C of 8 October 2025, USD 1 billion"
  ]
 }

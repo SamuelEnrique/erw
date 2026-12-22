@@ -1694,9 +1694,23 @@
    },
    "round": null,
    "gaps": [
-    "round: no round of the last years was found on Francis Energy's own pages; Alliance Resource Partners' filing names one note of USD 20 million, since turned into equity, with no date of its signing beside it"
+    "round: not looked at again in this fill: the store's cell stands"
    ],
-   "leads": []
+   "leads": [],
+   "role": {
+    "value": "Runs a public fast charging network and is extending it across the middle of the country, with the aim of a station every 50 miles. Businesses can have its stations on their own sites.",
+    "pages": [
+     "https://francisenergy.com/"
+    ],
+    "said": "Francis Energy is creating a contiguous electric vehicle direct-current fast charging (DCFC) network every 50 miles across Middle America. ... Hosting a station with us means you’re more than just a pin on the map ... public charging stations across America",
+    "publisher": "Francis Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, ev_v12",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-22"
+   }
   },
   {
    "name": "Red E Charge",
@@ -1730,7 +1744,7 @@
   "Gravity: status: gravitytechnologies.com (home, press room, careers, terms) does not say how it is held, and GV's portfolio lists active and past investments alike; no filer of that name at the SEC",
   "Gravity: round: the same pages give no day or sum; only the press tells of a seed round led by GV in 2023",
   "Terawatt Infrastructure: status: no page of the company or of its investors read here says that it is private or privately held: its home page, its about page, its blog, its release of 2022 on raising more than USD 1 billion and its privacy page were read",
-  "Francis Energy: round: no round of the last years was found on Francis Energy's own pages; Alliance Resource Partners' filing names one note of USD 20 million, since turned into equity, with no date of its signing beside it",
+  "Francis Energy: round: not looked at again in this fill: the store's cell stands",
   "Red E Charge: status: its about page and home page say neither who owns it nor whether its shares trade",
   "Red E Charge: owner: its about page and home page name no owner or investor",
   "Red E Charge: round: its about page, home page and list of news name no round"

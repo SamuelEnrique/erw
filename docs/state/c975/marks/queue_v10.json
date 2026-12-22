@@ -56,7 +56,7 @@
   },
   "e5.state": {
    "mark": "wrong",
-   "why": "The cited page is the order of 2023, and FERC changed this test in Order No. 2023-A (89 FR 27006, 16 April 2024, paragraph 231 and section 3.7.1): the exit must have a material impact on requests in the same cluster, and the words 'with an equal or lower Queue Position' were taken out, so 'nothing later changed it' and the equal or lower place test are not so today; the 25% exemption and the sums of the fine stand."
+   "why": "The cited page is the order of 2023, and FERC changed this test in Order No. 2023-A (89 FR 27006, 16 April 2024, revised section 3.7.1 of its model procedures): the exit must have a material impact on requests in the same cluster, and the words 'with an equal or lower Queue Position' were taken out, so 'nothing later changed it' and the equal or lower place test are not so today; the 25% exemption and the sums of the fine stand."
   },
   "e6": {
    "mark": "right",

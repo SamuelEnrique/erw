@@ -1,0 +1,832 @@
+{
+ "key": "lng",
+ "niche": "US LNG export terminals",
+ "geography": "United States",
+ "by": "mender, lng_v10",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "MidOcean Energy",
+   "role": {
+    "value": "LNG company formed and managed by EIG, an energy investor, with interests in LNG projects in the United States, Latin America, Canada and Australia.",
+    "url": "https://www.uniindia.com/business-wire-india/midocean-concludes-2026-equity-raise-securing-more-than-4-billion-of-equity-commitments-to-accelerat/199542",
+    "said": "MidOcean Energy, a pure play LNG company formed and managed by EIG ... MidOcean has established a platform with interests in LNG projects across the US, Latin America, Canada and Australia",
+    "publisher": "MidOcean Energy (release, Business Wire India)",
+    "as_of": "2026-10-01"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.uniindia.com/business-wire-india/midocean-concludes-2026-equity-raise-securing-more-than-4-billion-of-equity-commitments-to-accelerat/199542",
+    "said": "Among the new investors are the Private Department of Sheikh Mohammed bin Khalid Al Nahyan, Idemitsu Kosan, NYK Line (through Diamond Gas MidOcean), The Arab Energy Fund, Shizuoka Gas and certain Korean institutional investors. ... MidOcean Energy, a pure play LNG company formed and managed by EIG",
+    "publisher": "MidOcean Energy (release, Business Wire India)"
+   },
+   "owner": {
+    "value": "EIG, which formed and manages it, with Aramco as a minority shareholder",
+    "url": "https://www.aramco.com/en/news-media/news/2023/aramco-to-enter-global-lng-business-by-acquiring-stake-in-midocean-energy",
+    "said": "has signed definitive agreements to acquire a strategic minority stake in MidOcean Energy for $500 million. MidOcean Energy is a liquefied natural gas (LNG) company formed and managed by EIG ... It is an honor for MidOcean Energy to have Aramco as a key shareholder and strategic partner.",
+    "publisher": "Aramco",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2026-10-01",
+    "kind": "Equity raise of 2026, commitments closed and pending",
+    "amount": "more than USD 4 billion",
+    "investors": "Private Department of Sheikh Mohammed bin Khalid Al Nahyan, Idemitsu Kosan, NYK Line (through Diamond Gas MidOcean), The Arab Energy Fund, Shizuoka Gas and Korean institutions, beside earlier investors",
+    "url": "https://www.uniindia.com/business-wire-india/midocean-concludes-2026-equity-raise-securing-more-than-4-billion-of-equity-commitments-to-accelerat/199542",
+    "said": "MidOcean Energy (\"MidOcean\" or the \"Company\"), a liquefied natural gas (LNG) company formed and managed by EIG, today announced the conclusion of its 2026 equity capital raise, securing more than $4 billion of closed and pending commitments over the last 12 months ... The capital committed significantly exceeded the Company's original target of $2 billion ... Among the new investors are the Private Department of Sheikh Mohammed bin Khalid Al Nahyan, Idemitsu Kosan, NYK Line (through Diamond Gas MidOcean), The Arab Energy Fund, Shizuoka Gas and certain Korean institutional investors.",
+    "publisher": "MidOcean Energy (release, Business Wire India)"
+   }
+  },
+  {
+   "name": "Argent LNG, LLC",
+   "role": {
+    "value": "Plans an LNG export terminal of about 25 million tonnes a year at Port Fourchon, Louisiana, made of 12 modular liquefaction units. The Department of Energy allowed it on 23 July 2026 to export to nations with a free trade agreement; its request for other nations was left to a later order.",
+    "url": "https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf",
+    "said": "or approximately 25 million metric tons per annum (mtpa) of LNG. ... seeks authorization to export domestically produced LNG to FTA countries is being reviewed pursuant to NGA section 3(c)12 and approved in this Order. The portion of the Application that seeks authorization to export domestically produced LNG to non-FTA countries will be reviewed pursuant to NGA section 3(a)13 and addressed in a separate order. ... 12 modular liquefaction units ... Issued in Washington, D.C., on July 23, 2026.",
+    "publisher": "US Department of Energy",
+    "as_of": "2026-07-23"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf",
+    "said": "According to Argent LNG, Argent LNG HoldCo LLC (HoldCo), a Delaware limited liability company, is the sole member of Argent LNG. ... Argent LNG Holdings LLC, a Delaware limited liability company (Argent Holdings), owns a controlling equity interest in HoldCo, while Baker Hughes Energy Services LLC, a Delaware limited liability company, owns a minority percentage (5%) of the equity of HoldCo. ... represents that Jonathan Bass is the sole member of Argent Holdings.",
+    "publisher": "US Department of Energy"
+   },
+   "owner": {
+    "value": "Jonathan Bass, who controls it as the sole member of its holding company Argent LNG Holdings LLC, and Baker Hughes Energy Services LLC (5%)",
+    "url": "https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf",
+    "said": "According to Argent LNG, Argent LNG HoldCo LLC (HoldCo), a Delaware limited liability company, is the sole member of Argent LNG. ... Argent LNG Holdings LLC, a Delaware limited liability company (Argent Holdings), owns a controlling equity interest in HoldCo, while Baker Hughes Energy Services LLC, a Delaware limited liability company, owns a minority percentage (5%) of the equity of HoldCo. ... represents that Jonathan Bass is the sole member of Argent Holdings.",
+    "publisher": "US Department of Energy",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "closely held"
+   }
+  },
+  {
+   "name": "Plaquemines Expansion",
+   "role": {
+    "value": "Plans an LNG export terminal beside Venture Global's running Plaquemines plant in Louisiana, to start as early as 2029. It has had a permit since 6 May 2026 to export to nations with a free trade agreement. Its permit for other nations and its construction permit from FERC are pending, and no long-term contract was signed by 1 October 2026.",
+    "url": "https://www.energy.gov/sites/default/files/2026-10/Plaquemines%20Expansion%20October%202026%20DOE%20Progress%20Report.pdf",
+    "said": "On May 6, 2026, DOE/HGEO issued Order No. 5418, authorizing Plaquemines Expansion to export LNG from the Project to nations with which the United States currently has, or in the future will have, an FTA. Plaquemines Expansion’s application for authorization to export LNG from the Project to nations with which the United States does not have such a FTA, but with which trade is not prohibited, is pending in the same proceeding. ... Assuming that the necessary authorizations from FERC and DOE/HGEO are obtained when targeted, Plaquemines Expansion anticipates it will begin initial operation of the Project as early as 2029. ... Plaquemines Expansion has not yet entered into long-term contracts associated with the long-term export of LNG",
+    "publisher": "Plaquemines Expansion, LLC (report to the US Department of Energy)",
+    "as_of": "2026-10-01"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "NextDecade Corporation",
+   "role": {
+    "value": "Builds Rio Grande LNG near Brownsville, Texas: five trains are under construction, and with a planned sixth the site is to make 36 million tonnes a year. Beside it NextDecade plans RG2, a project of two trains and 12 million tonnes a year. TotalEnergies has agreed to become a 25% partner in the sixth train and in RG2, neither of which is decided.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000066/a20261217pressrelease.htm",
+    "said": "RG2, a two-train, 12 million tonnes per annum (MTPA) development project on the western end of the Rio Grande LNG site ... a joint venture for Train 6, in which TotalEnergies would become a 25% equity partner, to enter into a joint venture for RG2, in which TotalEnergies would become a 25% equity partner ... currently delivering the first five trains of Rio Grande LNG ... achieving a positive FID on Train 6 in the second half of 2027 ... over 48 MTPA of potential liquefaction capacity currently under construction or in development, including 36 million tonnes at Rio Grande LNG and 12 million tonnes at RG2",
+    "publisher": "NextDecade Corporation (release filed with the SEC)",
+    "as_of": "2026-12-17"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Golden Pass LNG",
+   "role": {
+    "value": "Is starting up the Golden Pass LNG export terminal in Texas. The first of its three trains made its first LNG on 30 March 2026, shipped its first cargo on 22 April and was still being commissioned on 1 October. FERC has let it begin commissioning systems of the second train; building of the second and third goes on. It may export up to 937 billion cubic feet of gas a year to nations without a free trade agreement.",
+    "url": "https://www.energy.gov/sites/default/files/2026-10/DOE%20Semi-Annual%20Report%201012026_Final_Golden%20Pass%20LNG.pdf",
+    "said": "increasing GPLNG’s approved export volume to 937 billion cubic feet per year (Bcf/yr) of natural gas and amending Golden Pass’s long-term authorization to export LNG to non-free trade countries ... GPLNG has commenced commissioning and startup of Train 1, with first LNG production achieved on March 30, 2026. Construction on Trains 2 and 3 is ongoing. ... The first export of LNG occurred on April 22, 2026 ... Golden Pass received approval from FERC to begin commissioning Train 2 systems.",
+    "publisher": "Golden Pass LNG Terminal LLC (report to the US Department of Energy)",
+    "as_of": "2026-10-01"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Texas LNG Brownsville LLC",
+   "round": {
+    "date": "2026-07-13",
+    "kind": "investment for development and early construction, announced subject to closing conditions; whether equity or debt is not said",
+    "amount": "USD 500 million",
+    "investors": "Funds and accounts managed by HPS Investment Partners, part of BlackRock, as lead investors",
+    "url": "https://www.texaslng.com/companynews/news-and-announcements.html",
+    "said": "Glenfarne Group, LLC (“Glenfarne”) today announced a $500 million investment with lead investors being investment funds and accounts managed by global investment firm, HPS Investment Partners, a part of BlackRock. The investment, which is subject to usual and customary conditions, will support the continued development and early construction works of Texas LNG",
+    "publisher": "Texas LNG Brownsville LLC (Glenfarne releases)"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Baker Hughes Company",
+   "role": {
+    "value": "Makes the main liquefaction equipment, gas turbines and compressors, for US LNG plants. It supplied all five trains being built at Rio Grande LNG, about 30 million tonnes a year, and has a contract to maintain gas turbines and compressors there through 2046.",
+    "url": "https://www.bakerhughes.com/company/news/baker-hughes-secures-significant-longterm-lifecycle-services-agreement-supporting-nextdecades-rio",
+    "said": "Extending through 2046, the agreement includes planned maintenance and repairs for four Frame 7 gas turbines and 12 centrifugal compressors. ... Baker Hughes has supplied the primary liquefaction equipment across all five trains currently under construction. Together, the five trains are expected to deliver approximately 30 MTPA of LNG production capacity",
+    "publisher": "Baker Hughes Company",
+    "as_of": "2026-12-21"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.bakerhughes.com/company/news/baker-hughes-secures-significant-longterm-lifecycle-services-agreement-supporting-nextdecades-rio",
+    "said": "Baker Hughes (NASDAQ: BKR), an energy technology company, announced Monday a significant long-term lifecycle services agreement with NextDecade",
+    "publisher": "Baker Hughes Company",
+    "ticker": "NASDAQ: BKR"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Technip Energies N.V.",
+   "role": {
+    "value": "Designs and builds LNG plants from modules, and is the contractor for engineering and construction of Commonwealth LNG in Louisiana, which is to operate in 2030.",
+    "url": "https://caturus.com/caturus-and-aramco-trading-americas-llc-sign-20-year-lng-offtake-agreement/",
+    "said": "when the facility begins operations in 2030 ... Technip Energies, a world leader in modular engineering, design, and delivery of LNG projects, is providing engineering, procurement, and construction services.",
+    "publisher": "Caturus",
+    "as_of": ""
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.ten.com/en/media/press-releases/technip-energies-launches-snaplng-15-honeywell-technologies-and-siemens-energy",
+    "said": "Technip Energies (PARIS:TE) today announced SnapLNG™ 1.5, a standardized, fully modular and electrified LNG solution enabled by Honeywell Technologies and Siemens Energy.",
+    "publisher": "Technip Energies",
+    "ticker": "Euronext Paris: TE"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Kiewit",
+   "role": {
+    "value": "Contractor for the Texas LNG export plant at Brownsville under a fixed-price contract. It has begun engineering and long-lead orders under a limited go-ahead of July 2026, and is to make the plant's liquefaction modules at its yard in Ingleside, Texas.",
+    "url": "https://www.texaslng.com/companynews/news-and-announcements.html",
+    "said": "with a Limited Notice to Proceed (“LNTP”) ... The LNTP to Kiewit covers purchase orders for long-lead equipment, engineering activities for the EPC phase, and geotechnical work ... Texas LNG has executed a lump-sum turnkey EPC agreement with Kiewit ... “Kiewit is proud to be selected by Glenfarne to construct and fabricate Texas LNG’s modules at our Ingleside, Texas, yard,”",
+    "publisher": "Texas LNG Brownsville LLC (Glenfarne releases)",
+    "as_of": "2026-07-02"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.kiewit.com/about-us/",
+    "said": "backed by a multi-billion-dollar, employee-owned organization",
+    "publisher": "Kiewit"
+   },
+   "owner": {
+    "value": "Its employees",
+    "url": "https://www.kiewit.com/about-us/",
+    "said": "backed by a multi-billion-dollar, employee-owned organization",
+    "publisher": "Kiewit",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "closely held"
+   }
+  },
+  {
+   "name": "Bridger Photonics, Inc.",
+   "role": {
+    "value": "Finds and measures methane leaks at LNG export plants from the air, with a laser sensor carried by a drone. Cheniere and Chevron are among its customers.",
+    "url": "https://www.bridgerphotonics.com/solutions/gml-for-lng",
+    "said": "Adopted by the industry’s largest operators, including Cheniere and Chevron, GML has become the gold standard for methane detection in export facilities ... Aerial LiDAR monitoring eliminates the need for ground crews in hazardous zones. ... GML is deployed via UAV sensor deployment.",
+    "publisher": "Bridger Photonics",
+    "as_of": "2026-12-22"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.prnewswire.com/news-releases/montana-based-group-invests-55m-in-home-grown-high-tech-methane-detection-company-bridger-photonics-inc-301616594.html",
+    "said": "Bridger Photonics, Inc. (Bridger) announced today that Montana-based syndicate, Beaverhead Partners LLC, has invested $55 million in the company to support its rapid growth. The syndicate is composed of Bozeman-based Madison Valley Partners, sustainability and climate action focused Carica Sustainable Investments, and Bozeman-based Next Frontier Capital. ... This minority-share investment in Bridger represents the largest investment of its type for each of the investors.",
+    "publisher": "Bridger Photonics (via PR Newswire)"
+   },
+   "owner": {
+    "value": "Beaverhead Partners, a Montana group made up of Madison Valley Partners, Carica Sustainable Investments and Next Frontier Capital, with a minority of the shares",
+    "url": "https://www.prnewswire.com/news-releases/montana-based-group-invests-55m-in-home-grown-high-tech-methane-detection-company-bridger-photonics-inc-301616594.html",
+    "said": "Bridger Photonics, Inc. (Bridger) announced today that Montana-based syndicate, Beaverhead Partners LLC, has invested $55 million in the company to support its rapid growth. The syndicate is composed of Bozeman-based Madison Valley Partners, sustainability and climate action focused Carica Sustainable Investments, and Bozeman-based Next Frontier Capital. ... This minority-share investment in Bridger represents the largest investment of its type for each of the investors.",
+    "publisher": "Bridger Photonics (via PR Newswire)",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2022-09-01",
+    "kind": "Minority share investment",
+    "amount": "USD 55 million",
+    "investors": "Beaverhead Partners (Madison Valley Partners, Carica Sustainable Investments and Next Frontier Capital)",
+    "url": "https://www.prnewswire.com/news-releases/montana-based-group-invests-55m-in-home-grown-high-tech-methane-detection-company-bridger-photonics-inc-301616594.html",
+    "said": "Bridger Photonics, Inc. (Bridger) announced today that Montana-based syndicate, Beaverhead Partners LLC, has invested $55 million in the company to support its rapid growth. The syndicate is composed of Bozeman-based Madison Valley Partners, sustainability and climate action focused Carica Sustainable Investments, and Bozeman-based Next Frontier Capital. ... This minority-share investment in Bridger represents the largest investment of its type for each of the investors.",
+    "publisher": "Bridger Photonics (via PR Newswire)"
+   }
+  },
+  {
+   "name": "GHGSat Inc.",
+   "role": {
+    "value": "Measures methane from satellites and aircraft. S&P Global used its readings in a 2025 study of US LNG exports, to set the emissions of US LNG beside those of other suppliers.",
+    "url": "https://www.ghgsat.com/resources/sp-globals-latest-us-lng-impact-study-leverages-ghgsat-data-for-international-oil-gas-benchmarking/",
+    "said": "Mar 13 2025 ... High-resolution satellite methane measurements from GHGSat’s pioneering constellation ensured a robust and comprehensive analysis of the emissions landscape associated with U.S. LNG activities, enabling benchmarking of the U.S. LNG sector to other sources",
+    "publisher": "GHGSat",
+    "as_of": "2025-03-13"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.ghgsat.com/resources/ghgsat-secures-47m-in-new-funding-to-accelerate-global-expansion/",
+    "said": "The convertible note portion was led by new investor Yaletown Partners, alongside existing investors Fonds de solidarite FTQ (FTQ) and BDC Capital. ... GHGSat has raised $173M CAD in equity and debt financing",
+    "publisher": "GHGSat"
+   },
+   "owner": {
+    "value": "Yaletown Partners, Fonds de solidarité FTQ and BDC Capital",
+    "url": "https://www.ghgsat.com/resources/ghgsat-secures-47m-in-new-funding-to-accelerate-global-expansion/",
+    "said": "The convertible note portion was led by new investor Yaletown Partners, alongside existing investors Fonds de solidarite FTQ (FTQ) and BDC Capital. ... GHGSat has raised $173M CAD in equity and debt financing",
+    "publisher": "GHGSat",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2026-10",
+    "kind": "Convertible notes",
+    "amount": "not disclosed",
+    "investors": "Mitsubishi Electric (through its ME Innovation Fund), MUFG Bank and Climate Investment",
+    "url": "https://www.ghgsat.com/resources/new-investment-in-ghgsats-satellite-based-monitoring/",
+    "said": "Mitsubishi Electric Corporation, MUFG Bank, and Climate Investment, in October 2026, invested in convertible notes issued by GHGSat Incorporated, a company engaged in satellite-based greenhouse gas (“GHG”) monitoring. ... Mitsubishi Electric invested via the corporate venture capital fund “ME Innovation Fund” co-managed with Global Brain Corp.",
+    "publisher": "GHGSat"
+   }
+  },
+  {
+   "name": "Spark Commodities",
+   "role": {
+    "value": "Publishes the daily price of hiring an LNG ship. Its Atlantic price is for a round trip between Sabine Pass in Louisiana and the Gate terminal, and LNG freight futures on the ICE exchange settle against it.",
+    "url": "https://www.sparkcommodities.com/lng-freight/",
+    "said": "Spark30S is the Atlantic LNG spot freight rate: the round-trip hire rate, in US dollars per day, for a 174,000 m³ two-stroke LNG carrier on a 30-day round trip between Sabine Pass and Gate, with vessel delivery 15 to 45 days after the assessment date. ICE Spark30S Atlantic LNG Freight Futures are cash settled against it.",
+    "publisher": "Spark Commodities",
+    "as_of": "2026-12-22"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.sparkcommodities.com/company/",
+    "said": "Spark launched in early 2019 with the backing of Kpler Ventures, part of Kpler, the world’s leading provider of shipping tracking and commodity data intelligence, and EEX (formerly Powernext), part of Deutsche Boerse Group, a globally recognised exchange. In November 2021, The Intercontinental Exchange (ICE), the market leader in gas and LNG markets, joined as a shareholder",
+    "publisher": "Spark Commodities"
+   },
+   "owner": {
+    "value": "Kpler Ventures (part of Kpler), EEX (part of Deutsche Boerse Group) and Intercontinental Exchange (ICE)",
+    "url": "https://www.sparkcommodities.com/company/",
+    "said": "Spark launched in early 2019 with the backing of Kpler Ventures, part of Kpler, the world’s leading provider of shipping tracking and commodity data intelligence, and EEX (formerly Powernext), part of Deutsche Boerse Group, a globally recognised exchange. In November 2021, The Intercontinental Exchange (ICE), the market leader in gas and LNG markets, joined as a shareholder",
+    "publisher": "Spark Commodities",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2021-11",
+    "kind": "New shareholder",
+    "amount": "not disclosed",
+    "investors": "Intercontinental Exchange (ICE)",
+    "url": "https://www.sparkcommodities.com/company/",
+    "said": "Spark launched in early 2019 with the backing of Kpler Ventures, part of Kpler, the world’s leading provider of shipping tracking and commodity data intelligence, and EEX (formerly Powernext), part of Deutsche Boerse Group, a globally recognised exchange. In November 2021, The Intercontinental Exchange (ICE), the market leader in gas and LNG markets, joined as a shareholder",
+    "publisher": "Spark Commodities"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-01-26",
+   "what": "The European Union adopted a regulation that bans imports of Russian natural gas. Russian LNG under long-term contracts signed before 17 June 2025 is shut out from 1 January 2027; under short-term contracts it was shut out from 25 April 2026. In a declared supply emergency the European Commission may suspend the ban, for no more than 4 weeks at a time.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "European Union; European Commission",
+   "law": true,
+   "rank": 1,
+   "url": "https://eur-lex.europa.eu/eli/reg/2026/261/oj/eng/pdf",
+   "title": "Regulation (EU) 2026/261 on phasing out Russian natural gas imports",
+   "said": "of 26 January 2026 on phasing out Russian natural gas imports ... the prohibition pursuant to Article 3(2) shall apply as of 25 April 2026 ... The prohibition pursuant to Article 3(2) shall apply as of 1 January 2027, where it can be demonstrated to the authorising authorities that the relevant imports are carried out under a long-term supply contract concluded before 17 June 2025 ... the Commission may, by means of a decision, temporarily suspend the application of Chapter II of this Regulation in one or more Member States ... It shall not be granted for more than 4 weeks at a time",
+   "publisher": "Official Journal of the European Union",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "The last step comes on 1 January 2027. In November 2026 the EU still imported 2.02 billion cubic feet a day of Russian LNG, 6% more than a year before, beside 8.8 billion from the United States.",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
+    "said": "Imports from the United States were below 1Q26 levels between May and September before increasing again in November to 8.8 billion cubic feet per day (Bcf/d) ... The EU is scheduled to end all LNG imports from Russia beginning on January 1, 2027. Data from Vortexa indicate that November imports of LNG from Russia increased to 2.02 Bcf/d, up 6% from November 2025.",
+    "publisher": "US Energy Information Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-28",
+   "what": "The Strait of Hormuz closed to LNG ships, which cut off over 10 billion cubic feet a day, about 20% of the world's LNG supply and mostly Qatar's. US plants could replace only a small part of it: in March they already ran at 94% of the volume their export permits allow.",
+   "kind": "failure, fire or closure",
+   "parties": "QatarEnergy; US LNG exporters",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67604",
+   "title": "International LNG prices rise amid Strait of Hormuz closure",
+   "said": "since the February 28 closure of the Strait of Hormuz ... The closure of the strait has affected over 10 billion cubic feet per day (Bcf/d) of global LNG supplies, or approximately 20%, mostly from Qatar’s Ras Laffan export facility. ... We expect U.S. LNG exports will increase, but only by a small portion of the missing volumes. ... The export terminal capacity utilization in March amounted to 94% of the maximum DOE-approved export levels",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "Ship traffic through the strait is still disrupted, and over 10 billion cubic feet a day of Qatari exports with it. Buyers compete for spot cargoes from other suppliers, the United States among them.",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
+    "said": "Since March 2026, the ongoing disruption of vessel traffic through the Strait of Hormuz has significantly restricted Qatari LNG exports. Over 10 Bcf/d of Qatari exports, which were mostly sent to Asian destinations, have been disrupted, increasing global competition for spot cargoes from remaining suppliers, including the United States.",
+    "publisher": "US Energy Information Administration"
+   }
+  },
+  {
+   "gap": "QatarEnergy declared force majeure after the closure of the Strait of Hormuz",
+   "date": "2026-03-04",
+   "what": "QatarEnergy declared force majeure on its LNG, days after the Strait of Hormuz closed. Asian buyers, who take over 80% of Qatar's gas, had to compete for spot cargoes to replace what their contracts no longer brought.",
+   "kind": "other",
+   "parties": "QatarEnergy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67604",
+   "title": "International LNG prices rise amid Strait of Hormuz closure",
+   "said": "since the February 28 closure of the Strait of Hormuz ... QatarEnergy declared force majeure on March 4, which has forced Asian buyers who import over 80% of Qatari gas to compete for spot cargoes on global markets to replace lost contract volumes.",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "Qatar has not resumed normal exports: over 10 billion cubic feet a day are still cut off.",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
+    "said": "Since March 2026, the ongoing disruption of vessel traffic through the Strait of Hormuz has significantly restricted Qatari LNG exports. Over 10 Bcf/d of Qatari exports, which were mostly sent to Asian destinations, have been disrupted, increasing global competition for spot cargoes from remaining suppliers, including the United States.",
+    "publisher": "US Energy Information Administration"
+   }
+  },
+  {
+   "gap": "An attack on Qatar's Ras Laffan LNG export plant damaged two",
+   "date": "2026-03-18",
+   "what": "An attack on Qatar's Ras Laffan LNG plant damaged two liquefaction trains, 17% of Qatar's export capacity; QatarEnergy put the repairs at up to five years. With LNG through the Strait of Hormuz disrupted as well, the US Energy Information Administration raised its forecast of US exports in 2027 by 0.5 to 18.6 billion cubic feet a day. The price gap between Europe and the US averaged USD 14.89 per million British thermal units in March, 83% more than in February.",
+   "kind": "failure, fire or closure",
+   "parties": "QatarEnergy; US Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/outlooks/steo/archives/apr26.pdf",
+   "title": "Short-Term Energy Outlook, April 2026",
+   "said": "2027 exports will total 18.6 Bcf/d, up 0.5 Bcf/d from our January forecast ... averaged $14.89 per million British thermal units (MMBtu), according to data from Bloomberg, L.P. That spread was up 83% compared with February. ... An attack on the Ras Laffan LNG export facility in Qatar on March 18 damaged two liquefaction trains, representing 17% of Qatari export capacity. ... As of March 19, QatarEnergy estimates repairs on those trains to take up to five years.",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "still open",
+    "date": "2026-11",
+    "what": "In November 2026 LNG exports through the Strait of Hormuz were still well below their level before the war, held back by strikes on tankers.",
+    "url": "https://www.eia.gov/outlooks/steo/archives/nov26.pdf",
+    "said": "Tanker strikes and other logistical disruptions have continued to limit LNG exports through the Strait of Hormuz, which remain well below pre-war levels.",
+    "publisher": "US Energy Information Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-01",
+   "what": "US LNG exports averaged 17.4 billion cubic feet a day in the first half of 2026, 23% more than a year before, because there was more plant capacity to export from. The closing of the Strait of Hormuz changed where they went: shipments to Asia rose by 2.3 billion cubic feet a day, or 108%, and those to Europe by 0.1 billion, or 1%.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68064",
+   "title": "U.S. LNG exports rose 23% in the first half of 2026 because of higher capacity",
+   "said": "U.S. LNG exports rose 23% in the first half of 2026 because of higher capacity ... U.S. liquefied natural gas (LNG) exports averaged 17.4 billion cubic feet per day (Bcf/d) in the first six months of the year, 23% more than the same period in 2025 ... Market disruptions from the closure of the Strait of Hormuz contributed to a doubling of U.S. LNG shipments to Asia in 1H26 compared with last year. Exports to both Europe and Asia were both higher on a volume basis, rising 0.1 Bcf/d (1%) and 2.3 Bcf/d (108%) from 1H25, respectively.",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-21",
+    "what": "Europe has since bought more: its imports of US LNG rose from August, and reached 8.8 billion cubic feet a day in November.",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
+    "said": "Imports from the United States were below 1Q26 levels between May and September before increasing again in November to 8.8 billion cubic feet per day (Bcf/d) ... An uptick in LNG imports from the United States beginning in August helped increase inventory refill rates in the EU.",
+    "publisher": "US Energy Information Administration"
+   }
+  },
+  {
+   "gap": "US LNG exports have levelled off since December 2025",
+   "date": "2026-09",
+   "what": "The United States exported 17.77 billion cubic feet of LNG a day in September 2026, 17.9% more than a year before and the most for any September since the count began in 1997. It went to 34 countries.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/naturalgas/monthly/",
+   "title": "Natural Gas Monthly, data for September 2026",
+   "said": "The daily rate of LNG exports in September 2026 was 17.9% higher than the daily rate in September 2025, the highest rate for the month of September since we began tracking LNG exports in 1997. In September 2026, the United States exported 17.77 Bcf/d of LNG to 34 countries.",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-08",
+    "what": "The agency then estimated that exports average 18.7 billion cubic feet a day in the last quarter of 2026, up from 17.0 in the third.",
+    "url": "https://www.eia.gov/outlooks/steo/archives/dec26.pdf",
+    "said": "LNG gross exports (d) ....................................... 14.2 14.2 14.6 17.4 17.8 17.2 17.0 18.7 18.9 18.1 18.4 21.5 15.1 17.7 19.2",
+    "publisher": "US Energy Information Administration"
+   }
+  },
+  {
+   "gap": "The United States exported 573,089 million cubic feet of LNG in March",
+   "date": "2026-03",
+   "what": "The United States exported 573,089 million cubic feet of LNG in March 2026, more than in any other month of 2025 or 2026: about eighteen and a half billion cubic feet a day.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.eia.gov/dnav/ng/hist/n9133us2m.htm",
+   "title": "Liquefied US natural gas exports by month",
+   "said": "2025 414,951 409,232 457,660 448,242 435,298 406,036 436,840 451,139 451,755 503,475 525,089 569,267 ... 2026 539,203 493,596 573,089 537,936 502,812 521,059 518,777 514,617 532,547 ... Release Date: 11/30/2026",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-30",
+    "what": "No month since has passed it. September 2026, the latest counted, came to 532,547 million cubic feet.",
+    "url": "https://www.eia.gov/dnav/ng/hist/n9133us2m.htm",
+    "said": "2026 539,203 493,596 573,089 537,936 502,812 521,059 518,777 514,617 532,547 ... Release Date: 11/30/2026",
+    "publisher": "US Energy Information Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-08",
+   "what": "US LNG exports are estimated at 18.7 billion cubic feet a day in the last quarter of 2026, more than in any quarter of 2025 or earlier in 2026. They were 17.0 in the third quarter, 17.8 in the first and 17.4 in the last quarter of 2025. The figure is an estimate by the US Energy Information Administration, made before the quarter ended.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/outlooks/steo/archives/dec26.pdf",
+   "title": "Short-Term Energy Outlook, December 2026, Table 5a",
+   "said": "LNG gross exports (d) ....................................... 14.2 14.2 14.6 17.4 17.8 17.2 17.0 18.7 18.9 18.1 18.4 21.5 15.1 17.7 19.2",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-30",
+    "what": "The monthly count runs to September 2026, at 532,547 million cubic feet. The record month is still March 2026, at 573,089 million, which is about eighteen and a half billion cubic feet a day.",
+    "url": "https://www.eia.gov/dnav/ng/hist/n9133us2m.htm",
+    "said": "2026 539,203 493,596 573,089 537,936 502,812 521,059 518,777 514,617 532,547 ... Release Date: 11/30/2026",
+    "publisher": "US Energy Information Administration"
+   }
+  },
+  {
+   "gap": "TotalEnergies agreed to buy about USD 121 million of NextDecade's shares",
+   "date": "2026-12-17",
+   "what": "NextDecade and TotalEnergies signed a framework for 18 million tonnes a year of new LNG capacity at Brownsville, Texas: the sixth train of Rio Grande LNG, and RG2, a new two-train project of 12 million beside it. TotalEnergies would own 25% of each and help NextDecade raise its share of the equity. It buys about USD 121 million of NextDecade's stock, which lifts its stake to about 22.8%. It also signed for about 1.5 million tonnes a year for 20 years, 1.25 million of it priced on Henry Hub gas plus a fixed fee, and is to buy 3 million more from RG2.",
+   "kind": "acquisition or merger",
+   "parties": "TotalEnergies; NextDecade Corporation",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000066/a20261217pressrelease.htm",
+   "title": "NextDecade release on its agreements with TotalEnergies, 17 December 2026",
+   "said": "RG2, a two-train, 12 million tonnes per annum (MTPA) development project ... a joint venture for Train 6, in which TotalEnergies would become a 25% equity partner, to enter into a joint venture for RG2, in which TotalEnergies would become a 25% equity partner, and that TotalEnergies will support NextDecade in securing its equity financing ... signed a 20-year LNG sale and purchase agreement (SPA) on a free-on-board basis for approximately 1.5 MTPA, including 1.25 MTPA at a price indexed to Henry Hub plus a fixed fee ... agreed to enter into a 3 MTPA SPA for RG2 ... TotalEnergies will purchase approximately $121 million of NextDecade common stock, raising its interest in NextDecade to approximately 22.8%. ... development of 18 MTPA of new competitive capacities",
+   "publisher": "NextDecade Corporation (release filed with the SEC)",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-17",
+    "what": "Nothing is closed yet. The share purchase is due in the first quarter of 2027, after antitrust review, and the final investment decision on Train 6 is aimed at for the second half of 2027. The RG2 purchase still needs its commercial terms.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000066/a20261217pressrelease.htm",
+    "said": "subject to finalizing commercial terms and formation of the RG2 joint venture ... Closing is expected in the first quarter of 2027, subject to expiration or termination of the Hart-Scott-Rodino Antitrust Improvements Act of 1976 waiting period and other customary conditions. ... NextDecade is targeting closing of the Train 6 joint venture and achieving a positive FID on Train 6 in the second half of 2027",
+    "publisher": "NextDecade Corporation (release filed with the SEC)"
+   }
+  },
+  {
+   "gap": "Venture Global raised its 2026 profit guidance (adjusted EBITDA) to",
+   "date": "2026-11-10",
+   "what": "Venture Global has sold 99% of its 2026 LNG cargoes, at an average liquefaction fee of USD 6.46 per million British thermal units. For the last cargoes it assumes USD 21.00 to 22.00. They matter little to the year: a change of USD 1.00 in that fee moves its adjusted EBITDA for 2026 by USD 20 to 30 million, on guidance of USD 10.0 to 10.3 billion, raised from USD 8.7 to 9.1 billion.",
+   "kind": "record or published count",
+   "parties": "Venture Global, Inc.",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000091/vgincq32026earningsrelease.htm",
+   "title": "Venture Global reports third quarter 2026 results",
+   "said": "Increased Consolidated Adjusted EBITDA guidance to $10.0 - $10.3 billion1, up from $8.7 - $9.1 billion, which assumes a weighted average liquefaction fee of $21.00/MMBtu - $22.00/MMBtu for our remaining unsold cargos, in line with current forward curves. ... Increased contracted 2026 cargos to 99% of available cargos at a weighted average liquefaction fee of $6.46/MMBtu. ... +/- $1.00/MMBtu change in fixed liquefaction fees will impact our full year 2026 Consolidated Adjusted EBITDA by $20 million - $30 million.",
+   "publisher": "Venture Global, Inc. (release filed with the SEC)",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-09",
+    "what": "The guidance covers 2026 only. The liquefaction fee is the part of the LNG price that is left once the cost of the gas itself is taken out; it can be fixed or tied to gas prices abroad.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm",
+    "said": "liquefaction fee means the portion of our LNG sales price that is a fixed liquefaction fee or a fee indexed to foreign gas markets, exclusive of an actual or implied commodity fee",
+    "publisher": "Venture Global, Inc. (Form 10-Q)"
+   }
+  },
+  {
+   "gap": "Venture Global took its CP2 LNG plant in Louisiana into its second phase",
+   "date": "2026-03-13",
+   "what": "Venture Global decided the second phase of its CP2 LNG plant in Louisiana and closed USD 8.6 billion of project financing for it. The lenders are 26 banks, among them Bank of America, Goldman Sachs, J.P. Morgan Chase, Mizuho, Royal Bank of Canada, Banco Santander and Wells Fargo; BBVA and MUFG arranged the loans. Banks had offered over USD 19 billion, and no outside equity was needed.",
+   "kind": "private round or project finance",
+   "parties": "Venture Global, Inc.; Venture Global CP2 LNG, LLC; BBVA; MUFG Bank",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000018/cp2phase2fidpressrelease.htm",
+   "title": "Venture Global release on CP2 Phase 2",
+   "said": "closing of an $8.6 billion project financing for the second phase ... over $19 billion of commitments for Phase Two ... required no outside equity investment ... The lender group includes: Banco Santander, Bank of America, Bank of China, Barclays, CaixaBank, Canadian Imperial Bank of Commerce, Deutsche Bank, Goldman Sachs, Industrial and Commercial Bank of China, Intesa Sanpaolo, J.P. Morgan Chase, Landesbank Baden-Wuttemberg, Mizuho, National Bank of Canada, National Westminster Bank, Natixis, PNC Bank, Regions Bank, Royal Bank of Canada, Standard Chartered, Sumitomo Mitsui, The Bank of Nova Scotia, The Huntington National Bank, Truist, U.S. Bank National Association, and Wells Fargo. ... (BBVA) and MUFG Bank, Ltd. (MUFG) served as Lead Arrangers",
+   "publisher": "Venture Global, Inc. (release filed with the SEC)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-10",
+    "what": "CP2 is under construction: 24 of its 36 liquefaction modules are on site and first LNG is expected in mid-2027.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000091/vgincq32026earningsrelease.htm",
+    "said": "we are narrowing the timeline for first LNG production to mid-year 2027. We now have 24 of the 36 liquefaction modules on site",
+    "publisher": "Venture Global, Inc. (release filed with the SEC)"
+   }
+  },
+  {
+   "gap": "NextDecade's Rio Grande LNG, LLC completed an offering of senior secured",
+   "date": "2026-07-02",
+   "what": "Rio Grande LNG, LLC, NextDecade's company for the first three trains, sold USD 3.5 billion of senior secured notes in one offering, to repay about the same sum of bank borrowing. It came in four series: USD 1.0 billion due 2031, USD 500.0 million due 2034, USD 1.25 billion due 2036 and USD 750.0 million due 2041, at 5.25% to 6.15% a year.",
+   "kind": "private round or project finance",
+   "parties": "Rio Grande LNG, LLC; NextDecade Corporation",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000062/next-20260930.htm",
+   "title": "NextDecade's report for the third quarter of 2026",
+   "said": "In July 2026, Phase 1 LLC completed an offering of $3.5 billion aggregate principal amount of senior secured notes. The net proceeds from the offering were used to repay approximately $3.5 billion of outstanding borrowings under the Phase 1 LLC credit facilities ... $1.0 billion aggregate principal amount of senior secured notes due 2031, which bear interest at 5.25% ... $500.0 million aggregate principal amount of senior secured notes due 2034 ... $1.25 billion aggregate principal amount of senior secured notes due 2036 ... $750.0 million aggregate principal amount of senior secured notes due 2041, which bear interest at 6.15%",
+   "publisher": "NextDecade Corporation (Form 10-Q)",
+   "state": {
+    "is": "final",
+    "date": "2026-07-02",
+    "what": "The notes are sold. They were offered only to large institutional buyers and to investors outside the United States.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000043/next-20260702.htm",
+    "said": "The Notes were offered only to persons reasonably believed to be qualified institutional buyers in reliance on Rule 144A under the Securities Act of 1933, as amended (the “Securities Act”), and outside the United States, only to non-U.S. investors pursuant to Regulation S",
+    "publisher": "NextDecade Corporation (Form 8-K)"
+   }
+  },
+  {
+   "gap": "Cheniere Energy Partners issued USD 1.0 billion of 5.350% Senior",
+   "date": "2026-06-09",
+   "what": "Cheniere Energy Partners, the owner of Sabine Pass, closed one offering of senior notes in two series, one and three quarter billion dollars together: USD 1 billion at 5.350% due 2036 and USD 750 million at 6.050% due 2056.",
+   "kind": "private round or project finance",
+   "parties": "Cheniere Energy Partners, L.P.; BofA Securities",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1383650/000119312526263864/d76657d8k.htm",
+   "title": "Cheniere Energy Partners, Form 8-K, 9 June 2026",
+   "said": "closed the sale of its previously announced offering of $1 billion aggregate principal amount of 5.350% Senior Notes due 2036 (the “2036 Notes”) and $750 million aggregate principal amount of 6.050% Senior Notes due 2056",
+   "publisher": "Cheniere Energy Partners, L.P. (Form 8-K)",
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "The notes are sold. Part of the money redeemed USD 1.5 billion of Sabine Pass notes due 2027, and part paid for early work on the Sabine Pass expansion.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1383650/000138365026000031/cqp20262ndqtrerex991.htm",
+    "said": "a portion of the net proceeds were used to fully redeem $1.5 billion aggregate principal amount of SPL’s 5.00% Senior Secured Notes due 2027, as well as for general corporate purposes, including funding a portion of the LNTP related to the first phase of the SPL Expansion Project",
+    "publisher": "Cheniere Energy Partners, L.P."
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-04",
+   "what": "Port Arthur LNG I, the company building the first phase of Port Arthur LNG in Texas, sold USD 2.0 billion of senior secured notes at 6.43% a year, due June 2048, to repay part of its construction loan.",
+   "kind": "private round or project finance",
+   "parties": "Port Arthur LNG I; Sempra",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/86521/000103220826000054/sre-20260930.htm",
+   "title": "Sempra's report for the third quarter of 2026",
+   "said": "In April 2026, Port Arthur LNG I issued senior secured notes for an aggregate principal amount of $2.0 billion and received proceeds of $1.98 billion (net of debt issuance costs of $18 million). The notes bear interest at the rate of 6.43% and mature on June 15, 2048. The net proceeds were used to repay borrowings and accrued interest under the existing Port Arthur LNG I term loan facility.",
+   "publisher": "Sempra (Form 10-Q)",
+   "state": {
+    "is": "final",
+    "date": "2026-09-30",
+    "what": "The notes are sold. USD 2.9 billion was still drawn on the project's bank loan at 30 September 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/86521/000103220826000054/sre-20260930.htm",
+    "said": "At September 30, 2026 and December 31, 2025, $2.9 billion and $3.2 billion, respectively, of borrowings are outstanding, and previous borrowings totaling $3.0 billion have been repaid and cannot be reborrowed under the term loan facility agreement.",
+    "publisher": "Sempra (Form 10-Q)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-24",
+   "what": "Cheniere Energy Partners renewed its revolving credit line at USD 1.25 billion, with MUFG Bank as agent and Société Générale beside it as bookrunner.",
+   "kind": "private round or project finance",
+   "parties": "Cheniere Energy Partners, L.P.; MUFG Bank; Société Générale",
+   "law": false,
+   "rank": 3,
+   "url": "https://www.sec.gov/Archives/edgar/data/1383650/000119312526482174/d175087d8k.htm",
+   "title": "Cheniere Energy Partners, Form 8-K, 30 November 2026",
+   "said": "On November 24, 2026 (the “Closing Date”), Cheniere Energy Partners, L.P. (“CQP” or the “Partnership”), a subsidiary of Cheniere Energy, Inc. (“CEI”), entered into a $1.25 billion Amended and Restated Credit and Guaranty Agreement ... MUFG Bank, Ltd. and Société Générale, as joint bookrunners",
+   "publisher": "Cheniere Energy Partners, L.P. (Form 8-K)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-24",
+    "what": "The new line replaces the agreement of June 2023.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1383650/000119312526482174/d175087d8k.htm",
+    "said": "The CQP Revolving Credit Facility amends and restates CQP’s existing Credit and Guaranty Agreement, dated as of June 23, 2023",
+    "publisher": "Cheniere Energy Partners, L.P. (Form 8-K)"
+   }
+  },
+  {
+   "gap": "Glenfarne announced a USD 500 million investment in its Texas LNG project",
+   "date": "2026-07-13",
+   "what": "Glenfarne announced a USD 500 million investment in its Texas LNG project at Brownsville, led by funds and accounts of HPS Investment Partners, part of BlackRock, for further development and early construction. It was announced subject to the usual closing conditions.",
+   "kind": "private round or project finance",
+   "parties": "Glenfarne Group, LLC; Texas LNG Brownsville LLC; HPS Investment Partners",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.texaslng.com/companynews/news-and-announcements.html",
+   "title": "Texas LNG: news and announcements, 13 July 2026",
+   "said": "July 13, 2026: ... Glenfarne Group, LLC (“Glenfarne”) today announced a $500 million investment with lead investors being investment funds and accounts managed by global investment firm, HPS Investment Partners, a part of BlackRock. The investment, which is subject to usual and customary conditions, will support the continued development and early construction works of Texas LNG",
+   "publisher": "Texas LNG Brownsville LLC (Glenfarne releases)",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-16",
+    "what": "The final investment decision that the money leads to is not taken: Glenfarne expects it in the first quarter of 2027.",
+    "url": "https://www.texaslng.com/companynews/news-and-announcements.html",
+    "said": "Glenfarne expects to reach Final Investment Decision on Texas LNG in the first quarter of 2027.",
+    "publisher": "Texas LNG Brownsville LLC (Glenfarne releases)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-01",
+   "what": "MidOcean Energy, the LNG company that EIG formed and manages, ended its 2026 equity raise with more than USD 4 billion of commitments, closed and pending, against a first target of USD 2 billion. New investors include the Private Department of Sheikh Mohammed bin Khalid Al Nahyan, Idemitsu Kosan, NYK Line, The Arab Energy Fund and Shizuoka Gas.",
+   "kind": "private round or project finance",
+   "parties": "MidOcean Energy; EIG; Idemitsu Kosan; NYK Line; The Arab Energy Fund; Shizuoka Gas",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.uniindia.com/business-wire-india/midocean-concludes-2026-equity-raise-securing-more-than-4-billion-of-equity-commitments-to-accelerat/199542",
+   "title": "MidOcean Energy's release on its 2026 equity raise, carried by Business Wire India",
+   "said": "MidOcean Energy (\"MidOcean\" or the \"Company\"), a liquefied natural gas (LNG) company formed and managed by EIG, today announced the conclusion of its 2026 equity capital raise, securing more than $4 billion of closed and pending commitments over the last 12 months ... The capital committed significantly exceeded the Company's original target of $2 billion ... Among the new investors are the Private Department of Sheikh Mohammed bin Khalid Al Nahyan, Idemitsu Kosan, NYK Line (through Diamond Gas MidOcean), The Arab Energy Fund, Shizuoka Gas and certain Korean institutional investors.",
+   "publisher": "MidOcean Energy (release, Business Wire India)",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-01",
+    "what": "Part of the money is committed but not yet paid in. In the United States MidOcean is negotiating to take up to 50% of Delfin's second floating LNG vessel.",
+    "url": "https://www.energy.gov/sites/default/files/2026-10/Delfin%20October%201%202026%20DOE%20Progress%20Report%20%28final%29.pdf",
+    "said": "announced their agreement pursuant to which MidOcean can acquire up to a 50% equity interest in Delfin’s second FLNGV ... Delfin and MidOcean continue to progress negotiations to finalize all agreements related to the second FLNGV",
+    "publisher": "Delfin LNG LLC (report to the US Department of Energy)"
+   }
+  },
+  {
+   "gap": "Large US LNG export plants held 20.71 Bcf a day of capacity",
+   "date": "2026-09-30",
+   "what": "Large US LNG plants in operation held permits to export 20.71 billion cubic feet a day on 30 September 2026, and plants under construction after a final investment decision held 17.71 billion more. Permits to export to nations without a free trade agreement came to 49.81 billion in all, the running plants and those being built included. These are the volumes the Department of Energy authorizes, not what the plants make in normal running.",
+   "kind": "record or published count",
+   "parties": "US Department of Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.energy.gov/sites/default/files/2026-09/LNG%20Snapshot%20September%2030%202026.pdf",
+   "title": "LNG Snapshot, 30 September 2026",
+   "said": "Eleven large-scale LNG facilities are using authorizations to export U.S.-sourced natural gas. Six other large-scale terminals with DOE authorization are under construction pursuant to FID. ... NORTH AMERICAN LARGE-SCALE LNG EXPORT PROJECTS WITH NON-FTA EXPORT AUTHORITY FROM DOE TO EXPORT U.S.-SOURCED NATURAL GAS Volume (Bcf/d) Under Initial Project Authorized Construction Operating Operation ... U.S. TOTAL 49.81 17.71 20.71",
+   "publisher": "US Department of Energy",
+   "state": {
+    "is": "final",
+    "date": "2026-09-30",
+    "what": "The largest plants in operation were Sabine Pass at 4.55, Corpus Christi at 3.99 and Plaquemines at 3.85 billion cubic feet a day. Corpus Christi counts on both sides, with 0.47 still being built.",
+    "url": "https://www.energy.gov/sites/default/files/2026-09/LNG%20Snapshot%20September%2030%202026.pdf",
+    "said": "1 Sabine Pass | Cameron, LA 4.55 0 4.55 Operating ... 4 Corpus Christi | Corpus Christi, TX 4.46 0.47 3.99 ... Venture Global Plaquemines | Plaquemines 14 3.85 0 3.85 Dec. 2024 Operating",
+    "publisher": "US Department of Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-16",
+   "what": "Baker Hughes bought Chart Industries, a maker of equipment for liquefying and handling gas, for USD 14.8 billion, the repayment of its debt included and USD 14.2 billion of it in cash. To get the European Commission's approval it promised to sell two of Chart's businesses: its Integrated Pre-cooled Single Mixed Refrigerant process for liquefying gas, and its small-scale LNG process technology.",
+   "kind": "acquisition or merger",
+   "parties": "Baker Hughes Company; Chart Industries, Inc.; European Commission",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/0001701605/000170160526000035/bkr-20260930.htm",
+   "title": "Baker Hughes's report for the third quarter of 2026",
+   "said": "During July 2026, the Company committed to the European Commission to dispose of Chart’s Integrated Pre-cooled Single Mixed Refrigerant and small scale LNG process technology business as a condition of obtaining regulatory approval to complete the acquisition of Chart. ... On July 16, 2026, we completed our previously announced acquisition of Chart Industries (\"Chart\"), for $210 per share. Total consideration paid for Chart was $14.8 billion, including net cash paid for the acquisition of $14.2 billion, which included the cash paid to Chart shareholders, amounts paid to settle Chart's outstanding third-party debt",
+   "publisher": "Baker Hughes Company (Form 10-Q)",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-30",
+    "what": "The LNG process business is held for sale; Baker Hughes expects to complete the sale in the first quarter of 2027.",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001701605/000170160526000035/bkr-20260930.htm",
+    "said": "These assets have been classified as held for sale and are included in the table below. The Company expects to complete the sale in the first quarter of 2027.",
+    "publisher": "Baker Hughes Company (Form 10-Q)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06-02",
+   "what": "Samsung Heavy Industries of South Korea disclosed its order to build Delfin's first floating LNG vessel off Louisiana, a contract of about USD 2.9 billion.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Samsung Heavy Industries; Delfin Midstream Inc.",
+   "law": false,
+   "rank": 2,
+   "url": "https://samsungshi.com/En/Notice_news_view.aspx?no=149",
+   "title": "SHI Emerges as a Key Partner in U.S. LNG Exports",
+   "said": "the ceremony officially marked the launch of the construction of Delfin FLNG Unit 1, an approximately USD 2.9 billion (KRW 4.3 trillion) project disclosed by Samsung Heavy Industries on June 2.",
+   "publisher": "Samsung Heavy Industries",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-01",
+    "what": "Delfin expects the vessel in commercial operation in the first half of 2031, and two more in 2032 if they are decided in time.",
+    "url": "https://www.energy.gov/sites/default/files/2026-10/Delfin%20October%201%202026%20DOE%20Progress%20Report%20%28final%29.pdf",
+    "said": "Delfin expects to start commercial operations of its first FLNGV in the first half of 2031, with operations of the next two FLNGVs expected to commence in 2032 contingent on the timing of FIDs and associated execution schedules.",
+    "publisher": "Delfin LNG LLC (report to the US Department of Energy)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-24",
+   "what": "US LNG is generally sold at the dock: the buyer pays a liquefaction fee that rises with inflation, plus the gas, commonly put at 115% of the Henry Hub futures price. Contracts let the buyer send the cargo elsewhere or sell on its place at the terminal.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67224",
+   "title": "Ten years after first Sabine Pass cargo, U.S. LNG exports are still on the rise",
+   "said": "U.S. contracts generally feature destination flexibility, allowing customers to redirect cargoes or resell access to terminal capacity if they do not want to take receipt of the natural gas. ... generally buy U.S. LNG on a free-on-board basis, in which the buyer pays an inflation-indexed liquefaction fee for liquefaction, storage, and loading services, plus feedgas costs when a vessel is loaded. ... A common estimate used in U.S. LNG tolling agreements for feedgas costs is 115% of the Henry Hub futures price.",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "final",
+    "date": "2026-03-03",
+    "what": "Of the volumes sold under new contracts in 2025, 56% are confirmed to be priced on Henry Hub, against 67% in 2024, and about 95% are sold for 20 years.",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=67264",
+    "said": "Approximately 95% of volumes sold were under 20-year SPAs, effective when commissioning is complete and the projects begin long-term commercial operations. For pricing, 56% of sold volumes are confirmed to be indexed to the U.S. benchmark Henry Hub natural gas price, compared with 67% in 2024.",
+    "publisher": "US Energy Information Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03-03",
+   "what": "US developers signed contracts in 2025 to sell 40 million tonnes a year of LNG from planned plants, equal to 5.2 billion cubic feet a day and the most since 2022. Port Arthur's second phase sold 1.4 billion cubic feet a day, Rio Grande's second phase 1.2, CP2 1.1 and Commonwealth 0.7.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67264",
+   "title": "U.S. LNG developers sign highest volume of sale and purchase contracts since 2022",
+   "said": "U.S. developers signed sale and purchase agreements (SPA) for 40 million tons per annum of liquefied natural gas (LNG) in 2025 from planned export facilities ... This LNG volume equals 5.2 billion cubic feet per day (Bcf/d), the highest volume since 7.0 Bcf/d in 2022. ... Developers of Port Arthur Phase 2 contracted 1.4 Bcf/d of export capacity in 2025, the most nationwide, followed by Rio Grande Phase 2 with 1.2 Bcf/d, CP2 with 1.1 Bcf/d, and Commonwealth LNG with 0.7 Bcf/d.",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-09",
+    "what": "CP2 sold 3.0 million tonnes a year more in 2026 under three contracts of 20 years, which takes it to 29.0 million, all of its peak capacity.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm",
+    "said": "In 2026, the CP2 Project entered into or increased contracted capacity under three 20-year post-COD SPAs for the delivery of a combined 3.0 mtpa from Phase 2, increasing total post-COD capacity contracted from 26.0 mtpa to 29.0 mtpa.",
+    "publisher": "Venture Global, Inc. (Form 10-Q)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10",
+   "what": "Mitsubishi Electric, MUFG Bank and Climate Investment, an investor founded by members of the Oil and Gas Climate Initiative, invested in convertible notes of GHGSat, a Canadian company that measures methane from satellites. The sum was not published.",
+   "kind": "private round or project finance",
+   "parties": "GHGSat Incorporated; Mitsubishi Electric Corporation; MUFG Bank; Climate Investment",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.ghgsat.com/resources/new-investment-in-ghgsats-satellite-based-monitoring/",
+   "title": "New Investment in GHGSat's Satellite-Based Monitoring, 5 November 2026",
+   "said": "Mitsubishi Electric Corporation, MUFG Bank, and Climate Investment, in October 2026, invested in convertible notes issued by GHGSat Incorporated, a company engaged in satellite-based greenhouse gas (“GHG”) monitoring. ... Climate Investment was founded by member companies of the Oil & Gas Climate Initiative (OGCI).",
+   "publisher": "GHGSat",
+   "state": {
+    "is": "final",
+    "date": "2026-11-05",
+    "what": "The notes are issued. Mitsubishi Electric paid through its venture fund, the ME Innovation Fund.",
+    "url": "https://www.ghgsat.com/resources/new-investment-in-ghgsats-satellite-based-monitoring/",
+    "said": "Mitsubishi Electric invested via the corporate venture capital fund “ME Innovation Fund” co-managed with Global Brain Corp.",
+    "publisher": "GHGSat"
+   }
+  },
+  {
+   "gap": "NextDecade's report for the third quarter of 2026 puts the whole cost of Rio Grande LNG",
+   "date": "2026-10-28",
+   "what": "NextDecade's report for the third quarter of 2026 puts the whole cost of Rio Grande LNG at about USD 18.0 billion for Trains 1 to 3 and about USD 6.7 billion each for Trains 4 and 5.",
+   "kind": "record or published count",
+   "parties": "NextDecade Corporation",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000062/next-20260930.htm",
+   "title": "NextDecade's report for the third quarter of 2026",
+   "publisher": "NextDecade Corporation (Form 10-Q)",
+   "said": "Total expected capital costs for Phase 1 are estimated to be approximately $18.0 billion ... Total expected capital costs for Train 4 are estimated to be approximately $6.7 billion ... Total expected capital costs for Train 5 are estimated to be approximately $6.7 billion",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-28",
+    "what": "All five trains are being built. In September 2026 Trains 1 and 2 were 79.7% complete, Train 3 55.2%, Train 4 22.5% and Train 5 14.0%.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000062/next-20260930.htm",
+    "said": "as of September 2026 consisted of: Overall Completion Percentage Engineering Procurement Construction Commissioning Trains 1 and 2 79.7% ... Train 3 55.2% ... Train 4 22.5% ... Train 5 14.0%",
+    "publisher": "NextDecade Corporation (Form 10-Q)"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.businesswire.com/news/home/20261001738066/en/",
+   "why": "its robots file did not answer (time out), so the release was read as Business Wire India carries it"
+  },
+  {
+   "url": "https://www.midoceanenergy.com/",
+   "why": "its robots file cannot be read (HTTP 202)"
+  },
+  {
+   "url": "https://www.eigpartners.com/",
+   "why": "its robots file cannot be read (HTTP 202)"
+  },
+  {
+   "url": "https://www.eia.gov/naturalgas/weekly/archivenew_ngwu/2026/12_17/",
+   "why": "robots.txt disallows it"
+  }
+ ],
+ "press_only": [
+  {
+   "what": "USD 1.13 billion of MidOcean's 2026 raise came from one investor, by the title of a press report found in a search; the report was not opened",
+   "url": "https://lngprime.com/americas/eigs-midocean-secures-1-13-billion-investment/191304/"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "by": "second reader, homesolar_v11",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "wrong",
+   "why": "The page ties the credit for company-owned systems through 2030 to capacity already safe-harbored, and says that projects that missed the start of construction deadline of 4 July 2026 must be in service by 31 December 2027, while the claim says without a condition that a company that owns the panels can still claim it through 2030; the 7 and 28 percent and the loss of 25D stand."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

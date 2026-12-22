@@ -436,8 +436,22 @@
     "as": "owner"
    },
    "round": {
-    "applies": false,
-    "why": "subsidiary"
+    "value": "Exchange of preferred units held since 2022 for new units and a warrant, no new cash",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000036/clmt-20260930.htm"
+    ],
+    "said": "On November 4, 2026, the Company and certain of its subsidiaries completed a recapitalization of MRHL ... the 12,500,000 preferred units of MRHL held by Warburg Pincus, were exchanged for 12,500,000 newly issued preferred units ... No cash was contributed by Warburg Pincus in connection with the transaction.",
+    "publisher": "Calumet",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v10",
+     "day": "2026-12-22"
+    },
+    "date": "2026-11-04",
+    "kind": "Exchange of preferred units held since 2022 for new units and a warrant",
+    "amount": "no new cash",
+    "investors": "Warburg Pincus",
+    "class": "investment"
    },
    "gaps": [],
    "leads": [],
@@ -803,15 +817,15 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Makes biodiesel beside its chemicals at Batesville, Arkansas. The plant, idle a year before, sold 12.5 million gallons in the third quarter of 2026, and still lost money on them: the biofuel segment's gross loss was USD 9,829 thousand, against USD 2,419 thousand. Across the company, derivatives cost a net USD 8,695 thousand in the quarter.",
+    "value": "Makes biodiesel beside its chemicals at Batesville, Arkansas. The plant, idle a year before, sold 12.5 million gallons in the third quarter of 2026. The biofuel segment had a gross loss of USD 9,829 thousand, against USD 2,419 thousand: a net loss of USD 8,695 thousand on derivatives and USD 7,900 thousand of added plant costs after the restart outweighed the higher prices.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1337298/000143774926035902/ff20260930_10q.htm"
     ],
-    "said": "Total gains and losses on derivative instruments ... amounted to a net loss of $8,695 (including loss settlements of $8,253) ... Biofuel Segment ... (in thousands, except percentages) Three Months Ended September 30, ... Gross loss $ (9,829 ) $ (2,419 ) ... During the third quarter of 2025, the facility was idled ... sales volume increased by 11.3 million gallons to 12.5 million gallons in the third quarter of 2026",
+    "said": "During the third quarter of 2025, the facility was idled ... sales volume increased by 11.3 million gallons to 12.5 million gallons in the third quarter of 2026. Favorable market pricing and credit values contributed ... Biofuel gross widened by $7,410 to $9,829 for the three months ended September 30, 2026, compared to a loss of $2,419 ... an additional $7,900 in plant operating and fixed manufacturing expenses ... Net derivative losses totaled $8,695",
     "publisher": "FutureFuel",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel_v3",
+     "by": "second reader, biodiesel_v10",
      "day": "2026-12-22"
     },
     "as_of": "2026-09-30"
@@ -1005,18 +1019,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Building a plant at Hastings, Nebraska, to make 80 million gallons a year of renewable diesel from tallow, a rendered animal fat, supplied by Cargill. The plant missed an opening set for July 2024. In October 2025 its owner, the Love's Family of Companies, expected it to open in the second half of 2026",
+    "value": "Is building a plant at Hastings, Nebraska, to make up to 80 million gallons a year of renewable diesel, which its owner Love's will sell at its own pumps. On 22 December 2026 Love's still described the plant as under construction, with first output due in the second half of 2026, and had announced no opening.",
     "pages": [
-     "https://www.loves.com/heartwell-renewables/heartwell-renewables-news/2025/october/heartwell-renewables-expected-to-open-next-year"
+     "https://www.loves.com/heartwell-renewables"
     ],
-    "said": "Oct. 16, 2025 - Despite construction delays, a cutting-edge renewable diesel refinery being built east of Hastings is expected to open in the second half of 2026. The Love’s Family of Companies has taken full ownership of the Heartwell Renewables project ... Cargill remains part of the project as the provider of the primary feedstock, tallow. As one of the largest beef processors in North America, Cargill will provide the rendered animal fat ... The plant originally was scheduled to open in July 2024 ... Once open, the renewable diesel processing facility is expected to initially produce 80 million gallons per year.",
-    "publisher": "Love's Travel Stops",
+    "said": "Heartwell Renewables, a Love’s Travel Stop affiliate company, is constructing a renewable diesel (RD) production facility in Hastings, NE to produce low-carbon intensity RD and distribute to the retail pump. Once operational, the facility will produce up to 80 MM gallons of RD annually. Commissioning and production are anticipated for the second half of 2026.",
+    "publisher": "Love's",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel_v4",
+     "by": "second reader, biodiesel_v10",
      "day": "2026-12-22"
     },
-    "as_of": "2025-10-16"
+    "as_of": "2026-12-22"
    }
   },
   {
@@ -1137,15 +1151,15 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Oilseed crusher that also makes biodiesel. In the third quarter of 2026 its crushing profit rose by USD 298 million on a year before, and profit in refined products rose 82 percent, largely on North American biodiesel margins. ADM credits both to demand from the federal blending rule and to higher global energy prices.",
+    "value": "Oilseed crusher that also makes biodiesel. In the third quarter of 2026 its crushing profit rose by USD 298 million on a year before, and profit in refined products rose 82 percent, largely on North American biodiesel margins, a rise that counts changes in the market value of its stocks and contracts. ADM credits both to demand from the federal blending rule and to higher global energy prices.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/7084/000000708426000054/adm-ex991_20260930xq3.htm"
     ],
-    "said": "Crushing operating profit increased by $298 million compared to the prior year quarter ... The constructive margin environment continued to be driven by higher domestic demand resulting from the Renewable Volume Obligation (RVO) policy finalized in March of this year, combined with higher global energy prices. ... Refined Products and Other operating profit was 82% higher compared to the prior year quarter. The year-over-year increase was largely attributable to favorable North American biodiesel margins, including mark-to-market and timing impacts, driven by higher domestic demand resulting from the RVO policy finalization, combined with higher global energy prices.",
+    "said": "Crushing operating profit increased by $298 million compared to the prior year quarter ... Refined Products and Other operating profit was 82% higher compared to the prior year quarter. The year-over-year increase was largely attributable to favorable North American biodiesel margins, including mark-to-market and timing impacts, driven by higher domestic demand resulting from the RVO policy finalization, combined with higher global energy prices.",
     "publisher": "ADM",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel_v3",
+     "by": "second reader, biodiesel_v10",
      "day": "2026-12-22"
     },
     "as_of": "2026-11-03"
@@ -1167,15 +1181,15 @@
     }
    },
    "owner": {
-    "value": "Topsøe Holding of the Topsøe family (about 68 percent), Dahlia Investment (about 29 percent) and employees (about 2 percent)",
+    "value": "Topsøe Holding of the Topsøe family (about 68 percent), Temasek through Dahlia Investment (about 29 percent) and employees (about 2 percent)",
     "pages": [
      "https://www.topsoe.com/about/corporate-governance"
     ],
-    "said": "Topsoe A/S is owned by Topsøe Holding A/S (~68%), Dahlia Investment Pte. Ltd. (~29%), and company employees through the Employee Share Program (~2%). ... Topsøe Holding A/S is wholly owned by the Topsøe family.",
+    "said": "Topsoe A/S is owned by Topsøe Holding A/S (~68%), Dahlia Investment Pte. Ltd. (~29%), and company employees through the Employee Share Program (~2%). ... Topsøe Holding A/S is wholly owned by the Topsøe family. ... Dahlia Investment Pte. Ltd., of Singapore, is wholly owned by Temasek",
     "publisher": "Topsoe",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel_v3",
+     "by": "second reader, biodiesel_v10",
      "day": "2026-12-22"
     },
     "as": "owner"
@@ -1269,15 +1283,15 @@
     }
    },
    "owner": {
-    "value": "IAG, Shell, Groupe ADP, LanzaTech and Mitsui",
+    "value": "LanzaTech (about 45.7 percent in June 2026, with a warrant since October 2026 that could lift it to 66.67 percent), British Airways, Mitsui and Shell",
     "pages": [
-     "https://www.lanzajet.com/news-insights/lanzajet-announces-47m-in-new-capital-and-first-close-of-equity-round-at-650m-pre-money-valuation"
+     "https://www.sec.gov/Archives/edgar/data/1843724/000162828026074002/lnza-20260930.htm"
     ],
-    "said": "The round is co-led by IAG and Shell, with participation from Groupe ADP, LanzaTech, and Mitsui - all existing shareholders",
-    "publisher": "LanzaJet",
+    "said": "LanzaJet, British Airways PLC (“British Airways”), Mitsui & Co., Ltd. (“Mitsui”), Shell Ventures LLC (“Shell”) and Suncor Energy Inc. (“Suncor”) (collectively, the “LanzaJet Investment Parties”) ... In March and June 2026, LanzaJet issued additional Series A Preferred Stock to a third party, reducing the Company’s ownership interest to approximately 45.7%. ... Upon exercise by LanzaTech, Inc. of the Class Y Warrant, LanzaTech, Inc. would own 66.67% of LanzaJet’s fully diluted shares",
+    "publisher": "LanzaTech",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel_v3",
+     "by": "second reader, biodiesel_v10",
      "day": "2026-12-22"
     },
     "as": "investors"
@@ -1334,15 +1348,15 @@
     }
    },
    "owner": {
-    "value": "Nomura",
+    "value": "Nomura, Idemitsu and Chevron Renewable Energy Group",
     "pages": [
      "https://www.terviva.com/news"
     ],
-    "said": "8/5/25 Nomura announces investment in Terviva",
+    "said": "Nomura announces investment in Terviva ... Terviva Secures Investment from Idemitsu to Scale Sustainable Pongamia Production ... Terviva Receives Investment from Chevron Renewable Energy Group to Scale Renewable Pongamia for Biofuel Production",
     "publisher": "Terviva",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel_v3",
+     "by": "second reader, biodiesel_v10",
      "day": "2026-12-22"
     },
     "as": "investors"
@@ -1498,6 +1512,33 @@
     "as_of": "2026-12-21",
     "part": "renewable diesel plants"
    }
+  },
+  {
+   "name": "Neste",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.neste.com/investors"
+    ],
+    "said": "Neste (NESTE, Nasdaq Helsinki)",
+    "publisher": "Neste",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v10",
+     "day": "2026-12-22"
+    },
+    "ticker": "Nasdaq Helsinki: NESTE"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
   }
  ],
  "plants": [
