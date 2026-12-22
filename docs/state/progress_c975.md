@@ -5,32 +5,32 @@ by 4 January 2027. Branch `wip/c975-thesis-store` only, worktree `erw-c975`, fro
 `origin/wip/c950-thesis` merged in. Nothing lands from this window and no file under `site/` is changed. Model spend:
 USD 0 (no model API called, no paid report run; the fillers, readers and writers are agents of this session).
 
-**If this window stops here:** (23:46) Part A: the store is filled but for the listed not-found cells; it now grows from the
-readers' verdicts. For each niche a mender writes `docs/state/c975/fill/KEY_v2.json` (`mender.md`), a fresh second reader marks
-it (`marks/KEY_v2.json`), `pass.py merge KEY_v2` keeps the right ones. Merged: uranium, ev, pellets. With their second reader:
-tc, pellets_v3, home solar's round 2. Still being filled: geo, lng, queue, curt, rng (and biodiesel, `biodiesel_v1.json`).
-Part B: biodiesel and crude are done and in the store; home solar waits for `marks2.json`, then `new.sh homesolar`. Part C: the
-verdicts of try 2 are all in (`verdicts/KEY_t2_a.md`, `_b.md`; biodiesel `_t1_`); try 3 of uranium and ev is being written on the
-frozen copy r5; crude's first report stands (`reports/crude_t1.md`) and its re-assembled copy goes to two readers. A new
-table of US biofuel output and imports is with its agent (session 31010). `later.json` in the store names the checked events
-that carry a drawn series further. Tests: `bash docs/state/c975/tests.sh`. Push: `bash docs/state/c975/push.sh`. A saved try is
-re-assembled with `docs/state/c975/replay.sh KEY TRY`, which pins the store that try was written from.
+**If this window stops here:** (00:17, 22 December) Part A: the store grows from the readers' verdicts: a mender writes
+`docs/state/c975/fill/KEY_vN.json` (`mender.md`), a fresh second reader marks it (`marks/KEY_vN.json`), `pass.py merge KEY_vN`
+keeps the right ones, and the key figures it names go in `warehouse/thesis/lists/store/figures.json`. Being filled: uranium_v4,
+ev_v4, geo_v2, rng_v4, pellets_v4; with its second reader: crude_v1. Part B: done, all three new niches went through the stage
+(`new_niche.py`) to "nothing lacking". Part C: with two readers: pellets try 3 (`reports/pellets_t3b.md`, re-assembled); being
+written on r7: tc, lng, queue, curt try 3; on r8: home solar try 1, biodiesel try 2. Next: two fresh readers for each, crude try 2
+and geo and rng try 3 after their merges, uranium and ev try 4. `freeze.sh` makes the copy a try reads. Tests:
+`bash docs/state/c975/tests.sh`. Push: `bash docs/state/c975/push.sh`. A saved try is re-assembled with
+`docs/state/c975/replay.sh KEY TRY`, which pins the store that try was written from.
 
 **Tries and scores** (readers a and b, of 10)
 
 | Niche | t1 | t2 | t3 |
 |---|---|---|---|
-| uranium | rehearsal | 6, 5 | writing |
+| uranium | rehearsal | 6, 5 | 6, 6 |
 | lng | rehearsal | 4, 5 | |
 | geo | rehearsal | 5, 5 | |
 | rng | rehearsal | 4, 5 | |
 | tc | rehearsal | 5, 4 (page numbers wrong by my re-assembly) | |
-| ev | rehearsal | 4, 4 | writing |
+| ev | rehearsal | 4, 4 | 6, 6 |
 | curt | rehearsal | 5, 4 (the same) | |
 | queue | rehearsal | 6, 5 | |
-| pellets | rehearsal | 5.5, 5 | |
+| pellets | rehearsal | 5.5, 5 | with its readers |
 | biodiesel | 5, 4 | | |
-| crude | written | | |
+| crude | 5, 4 | | |
+| homesolar | writing | | |
 
 | UTC | Session | Step |
 |---|---|---|
@@ -41,3 +41,4 @@ re-assembled with `docs/state/c975/replay.sh KEY TRY`, which pins the store that
 | 22:44 | 31003 | Five rehearsals of Part C (uranium, geo, lng, pellets, queue), written before any mend and sent to no reader: their writers' lists gave 15 faults of assembly. Mended with tests: a checked claim travels with its source, so its date and figures stand (the year's events of uranium went from 15 to 28, pellets 7 to 15, geo 19 to 28); a law under Policy says where it stands now; the part's share of its whole is computed; foreign tickers; kinds of companies; who took notes and loans; titles that lost their subject. Replayed from the saved answers at no cost (`runs/c975/replay.sh`). Thesis tests: four parts, all exit 0. 141 mended cells written, 49 of them read and 45 kept |
 | 23:18 | 31004 to 31008 | The nine second tries written by nine stand-in writers on the frozen copy r2. Their lists gave about 60 remarks, most of one root: each writer told the store's events again, and the rules for unchecked lines then merged, moved or cut them. Mended at the root (`store_year.py`, session 31006): for a niche with a checked store the year's list and the laws under Policy come from the checked events, each once with where it stands now; also a status taken from another niche's list by exact name, trend figures no longer changed by a rule for levels, the Capital lead from the table's own rows. A new derived table, homes with solar on net metering (session 31007, equal to EIA's own total in all 11 years), since Tracking the Sun ends in 2023 and the stage now refuses it. Thesis tests: four parts, all exit 0. Biodiesel's lists: 31 companies, 21 plants, 21 events, one company with no status |
 | 23:46 | 31008 to 31010 | Verdicts of all nine second tries and of biodiesel's first: 4 to 6. **An error of mine:** curt and tc were re-assembled after the store had grown, so their page numbers pointed at other pages (75 and 74 of them; rng 2); both readers of each saw it. The tool's own first assembly had them right. `replay.sh` now pins the store. Common root of the faults: the cited page holds a larger fact than the cell. Menders sent for all ten niches, brief extended ("the larger fact on the same page"). Assembly mended from the verdicts, with tests: no ticker by a shared name, no false "not disclosed", gaps in a series said, a title no wider than its Fact, a month against its year, a series' high, requests still open, a publisher's later figure, a checked round's own Capital row, titles of references, one form of money |
+| 00:17 | 31008 to 31013 | Third tries of uranium and EV charging: 6 and 6 each. Their readers still miss the numbers that size the market, which the store often held: `figures.json` names each niche's five to eight checked key figures and the assembly prints them itself (11 niches). Laws from before the twelve months that still govern a market are told under Policy with their own day (the Russian uranium ban, the EU's deforestation rule). Home solar's third fill: 27 of 31 kept; its reader found PosiGen, filled as private, in liquidation. New tables outside git: EIA's crude exports by destination read again (Japan five times its buying of the year before), US uranium output and enrichment by country (Russia 26% of 2025). Four empty Python processes of finished helpers held a processor each for two hours; the landing window told me, I read their command lines and stopped those four; the briefs now warn of the form. Thesis tests: four parts, all exit 0; `test_session147` failed once more in one run and passed 3 of 3 alone |
