@@ -82,7 +82,7 @@ const sec = note.slice(note.indexOf("## The decisions on the pages"));
 const keys = [...sec.slice(0, sec.indexOf("\n## ", 5)).matchAll(/^\| \d+ \| `([a-z-]+)` \|/gm)].map((m) => m[1]);
 ok(JSON.stringify(keys) === JSON.stringify(EVENT_DECISIONS.map((d) => d.key)), `the method note lists the same ${keys.length} choices in the same order`);
 
-// ---- the hold as it stands (fault 1, a ruling: no hold is lifted here)
+// ---- the hold as it stands: since session 30030 EIA's own figures are drawn (public domain, by row); the hubs of ISO-NE, MISO and NYISO are not
 let held = 0, eiaShown = 0, heldHubShown = 0;
 for (const [slug] of PAGES) {
   const html = drawn[slug].html;
@@ -90,7 +90,7 @@ for (const [slug] of PAGES) {
   eiaShown += (html.match(/data-check="(series\|event_window_daily|es)\|[^"]*eia930:/g) ?? []).length;
   heldHubShown += (html.match(/data-check="series\|event_window_daily\|(isone|miso|nyiso):/g) ?? []).length;
 }
-ok(held > 1000 && eiaShown === 0 && heldHubShown === 0, `the hold is drawn as it stands: ${held} figures "license needed", no EIA-930 figure and no ISO-NE, MISO or NYISO hub figure drawn as a number`);
+ok(eiaShown > 1000 && heldHubShown === 0, `the hold is drawn as it stands: ${eiaShown} of EIA-930's figures drawn, ${held} figures "license needed", no ISO-NE, MISO or NYISO hub figure drawn as a number`);
 ok(drawn.index.html.includes('data-check="series|event_window_daily|ercot:HB_HUBAVG|rt_max|2021-02-17'), "ERCOT's hub figures are not held and are drawn");
 
 // ---- the replication's figures file

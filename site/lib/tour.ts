@@ -126,7 +126,7 @@ export const NEW_STOPS: Stop[] = [
   {
     href: "/conditions", title: "Grid conditions", seconds: 35, landed: true,
     line: "Is a grid tight, and is it congested: demand against the forecast, the megawatts out of service, the constraints binding and the alerts in force, on one time axis, for any day or for one of the nine events.",
-    look: "Read \"The strips\" for ERCOT, then choose Winter Storm Uri under Event; then read \"What is held for each grid\".",
+    look: "Read \"The strips\" for California, then choose ERCOT and Winter Storm Uri under Event; then read \"What is held for each grid\".",
     headings: ["The strips", "What is held for each grid"],
   },
 ];

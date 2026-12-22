@@ -47,6 +47,9 @@ const CONS_COUNT_WORDS = "The count is of (constraint, contingency) pairs as the
 const CAISO_OUT_WORDS = "CAISO's figure is every curtailment its report lists, planned and forced: outages, and also derates the operator files as forced (ambient conditions, transmission induced, fuel). So it is megawatts unavailable, not only plants out of service, and not the same measure as SPP's generation on outage.";
 const STRIP_NAMES: Record<string, string> = { demand: "Demand and forecast", out: "Out of service", constraints: "Constraints binding", scarcity: "Scarcity adder", alerts: "Alerts", reserves: "Reserves against the requirement" };
 
+const ANY_HOLDS = (strip: string) => INDEX.operators.some((o) => FILES[o.op].strips[strip]?.status === "shown");
+const STRIPS_HELD = Object.keys(STRIP_NAMES).filter(ANY_HOLDS);
+
 /** Session 11000 (chain 750): the clock a file's days and hours run on, said once. The files write `time` as a whole
  *  phrase ("America/Chicago clock time for days and hours"); a file that gave the zone alone would still read right. */
 function clockWords(time: string): string {
@@ -55,9 +58,10 @@ function clockWords(time: string): string {
 
 function Blank({ s, name, k }: { s: Strip; name: string; k: string }) {
   return (
-    <div className="my-2 flex h-16 cursor-help items-center justify-center border border-dashed border-rule bg-panel text-sm text-muted" title={`${s.status}: ${s.why ?? ""}`} data-blank-strip={k}>
+    // session 30041: one line, no longer a dashed block the height of a chart
+    <p className="my-2 cursor-help text-sm text-muted" title={`${s.status}: ${s.why ?? ""}`} data-blank-strip={k}>
       {name}: {s.status}
-    </div>
+    </p>
   );
 }
 
@@ -245,14 +249,15 @@ function Operator({ f, event, day, tag }: { f: OperatorFile; event?: string; day
           )}
         </>
       ) : <Blank s={st.alerts} name={STRIP_NAMES.alerts} k={`${tag}-alerts`} />}
-      <Blank s={st.reserves} name={STRIP_NAMES.reserves} k={`${tag}-reserves`} />
+      {/* session 30041: a strip no grid has a source for (the reserves) is not drawn for any; it comes back with its first source */}
+      {ANY_HOLDS("reserves") ? <Blank s={st.reserves} name={STRIP_NAMES.reserves} k={`${tag}-reserves`} /> : null}
     </div>
   );
 }
 
 export default async function ConditionsPage({ searchParams }: { searchParams: Promise<Query> }) {
   const q = await searchParams;
-  const a = OP_IDS.includes(one(q, "a") ?? "") ? (one(q, "a") as string) : "ercot";
+  const a = OP_IDS.includes(one(q, "a") ?? "") ? (one(q, "a") as string) : "caiso";  // session 30041 (row C990-47): the grid with the most strips held; ERCOT, which has two blank, stood here
   const bRaw = one(q, "b");
   const b = bRaw && bRaw !== NONE && OP_IDS.includes(bRaw) && bRaw !== a ? bRaw : NONE;
   const event = INDEX.events.some((e) => e.id === one(q, "event")) ? (one(q, "event") as string) : undefined;
@@ -260,7 +265,7 @@ export default async function ConditionsPage({ searchParams }: { searchParams: P
   const day = !event && dayRaw && /^\d{4}-\d{2}-\d{2}$/.test(dayRaw) ? dayRaw : undefined;
   const ops = [FILES[a], ...(b !== NONE ? [FILES[b]] : [])];
   const opOptions = INDEX.operators.map((o) => ({ value: o.op, label: o.name }));
-  const statusRows = INDEX.operators.map((o) => ({ key: o.op, highlight: o.op === a || o.op === b, cells: [o.name, ...Object.keys(STRIP_NAMES).map((k) => {
+  const statusRows = INDEX.operators.map((o) => ({ key: o.op, highlight: o.op === a || o.op === b, cells: [o.name, ...STRIPS_HELD.map((k) => {
     const s = FILES[o.op].strips[k];
     return <span key={k} className={s.status === "shown" ? "" : "cursor-help text-muted"} title={s.status === "shown" ? s.source : s.why} data-status={`${o.op}-${k}`}>{s.status}</span>;
   })] }));
@@ -295,7 +300,7 @@ export default async function ConditionsPage({ searchParams }: { searchParams: P
       </ToolSection>
 
       <ToolSection title="What is held for each grid" id="held">
-        <ToolTable minWidth={720} caption="Each strip's state for each grid: shown, or the reason it is blank (on hover)" head={["Grid", ...Object.values(STRIP_NAMES)]} rows={statusRows} />
+        <ToolTable minWidth={720} caption="Each strip's state for each grid: shown, or the reason it is blank (on hover)" head={["Grid", ...STRIPS_HELD.map((k) => STRIP_NAMES[k])]} rows={statusRows} />
       </ToolSection>
 
       <ConditionsDecisions />
