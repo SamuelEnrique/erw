@@ -24,7 +24,7 @@ A power plant, a battery or a very large consumer that wants to join the US tran
 | Signed agreement | The developer commits to pay for its upgrades | Both sides |
 | Exit | The developer withdraws, or the operator removes the request | Either side, under rules of the Federal Energy Regulatory Commission (FERC) or, for loads in Texas, the state commission |
 
-Terms used below:
+Terms:
 
 - **Withdrawal**: any exit before operation, chosen or forced.
 - **Connection cost**: all that a study quotes to a project. It has two parts: the works at its own point of connection, and **network upgrades**, the works on the wider grid.
@@ -38,7 +38,7 @@ Out of scope: small plants joining local networks, other countries, and the queu
 
 Withdrawal covers three things, and a national total mixes them.
 
-**The developer chooses to go.** Berkeley Lab names the likely reasons for the exits of 2025 without a count for each: larger deposits and penalties, stricter tests to go on, dear upgrades where the grid is short, barriers to wind permits, market conditions, and federal tax credits about to expire [S43]. In late October 2026 GridTracker counted 35.8 GW of exits in 204 projects, most of it from a study group of the Midcontinent ISO (MISO) that had just learned its upgrade shares. The more a project there was asked to pay, the more likely it was to leave, though not always [S18].
+**The developer chooses to go.** Berkeley Lab names likely reasons for the exits of 2025, uncounted: larger deposits and penalties, stricter tests to go on, dear upgrades where the grid is short, barriers to wind permits, market conditions, and federal tax credits about to expire [S43]. In late October 2026 GridTracker counted 35.8 GW of exits in 204 projects, most of it from a study group of the Midcontinent ISO (MISO) that had just learned its upgrade shares. The more a project there was asked to pay, the more likely it was to leave, though not always [S18].
 
 **The rules shut it out.** CAISO, the California operator, made its class of 2023 file again and then scored what came in. Of 541 requests for 347 GW, 255 were filed again, 177 passed the scoring, and 145, for 68 GW, went on to study [S119]. So 396 requests, or 73%, were gone before any study: 286 not filed again, 78 out at the scoring, and 32 after it [a][S119].
 
@@ -359,7 +359,7 @@ Of the 344 loads 208 need no further study: 110 already run, for 24.5 GW, and 98
 | California Independent System Operator (CAISO) | Nonprofit [S85] | California's queue; scoring and, where needed, an auction to enter a study [S7] |
 | Electric Reliability Council of Texas (ERCOT) | Nonprofit [S86] | The Texas queue and Batch Zero; 344 loads inside it and 406 outside [S9] |
 
-BPA, a federal agency in the Pacific Northwest, runs the third queue followed closely here. Its first group study held 167 requests for 60,499 MW [S63]. By June 2026 138 had filed papers to stay, so 29 had not [S64][a]. By December two of its 11 areas were empty; they had held 9,160 MW, 15% of the group [S13][S63][a]. Its second phase began on 1 December [S12].
+BPA, a federal agency in the Pacific Northwest, runs the third queue followed here. Its first group study held 167 requests for 60,499 MW [S63]. By June 2026 138 had filed papers to stay, so 29 had not [S64][a]. By December two of its 11 areas were empty; they had held 9,160 MW, 15% of the group [S13][S63][a]. Its second phase began on 1 December [S12].
 
 ### Those who make study and process software
 
@@ -458,7 +458,7 @@ None of these pages gives a valuation or a purchase price.
 11. **16 April 2026.** FERC refuses to waive the rule that puts the deposits of Murphy and Bells at risk [S55].
 12. **17 December 2026.** FERC denies three complaints over removals on one day [S2][S3][S4].
 13. **September 2026.** BPA's new study leaves one Oregon project alone with its line [S67].
-14. **22 January 2026.** FERC gives two projects with signed agreements more time to build [S130][S131].
+14. **22 January 2026.** FERC gives two projects more time to build [S130][S131].
 
 ## 11. Open questions
 
