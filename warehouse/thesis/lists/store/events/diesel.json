@@ -108,11 +108,26 @@
   },
   {
    "date": "2026-12-17",
-   "what": "The European Union, in its 22nd set of sanctions on Russia, banned the import of fuels that other countries refine from Russian fuel oil or vacuum gas oil.",
+   "what": "The European Union banned the import of fuels that other countries refine from Russian fuel oil or vacuum gas oil. The ban starts on 19 March 2027. The one on fuels made from Russian crude has held since 21 January 2026.",
    "kind": "law, tax guidance or tariff",
    "rank": 1,
    "parties": "European Union member states; European Commission",
    "sources": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202602846",
+     "title": "Council Regulation (EU) 2026/2846 of 17 December 2026",
+     "page_age": "",
+     "passages": [
+      "Council Regulation (EU) 2026/2846 of 17 December 2026 ... It shall be prohibited, as of 21 January 2026, to purchase, import or transfer, directly or indirectly into the Union, petroleum products falling under CN code 2710 obtained in a third country from crude oil falling under CN code 2709 00 originating in Russia. It shall be prohibited, as of 19 March 2027 to purchase, import or transfer, directly or indirectly into the Union petroleum products falling under CN code 2710 obtained in a third country from fuel oil or vacuum gas oil originating in Russia."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 1b",
+      "day": "2026-12-22"
+     }
+    },
     {
      "url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en",
      "title": "EU adopts 22nd package of sanctions against Russia",
@@ -134,9 +149,9 @@
    "day": "2026-12-22",
    "law": true,
    "read": "2026-12-22",
-   "said": "17 December 2026 ... The European Commission welcomes the adoption by EU Member States of the 22nd package of sanctions against Russia. ... The import or purchase of refined petroleum obtained in a third country from Russian fuel oil or vacuum gas oil is also prohibited",
+   "said": "Council Regulation (EU) 2026/2846 of 17 December 2026 ... It shall be prohibited, as of 21 January 2026, to purchase, import or transfer, directly or indirectly into the Union, petroleum products falling under CN code 2710 obtained in a third country from crude oil falling under CN code 2709 00 originating in Russia. It shall be prohibited, as of 19 March 2027 to purchase, import or transfer, directly or indirectly into the Union petroleum products falling under CN code 2710 obtained in a third country from fuel oil or vacuum gas oil originating in Russia.",
    "checked": {
-    "by": "second reader, diesel 1",
+    "by": "second reader, diesel 1b",
     "day": "2026-12-22"
    },
    "state": {
@@ -150,7 +165,7 @@
     "publisher": "Council of the European Union (Official Journal)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, diesel 1",
+     "by": "second reader, diesel 1b",
      "day": "2026-12-22"
     }
    }
@@ -418,7 +433,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, diesel 1",
+      "by": "second reader, diesel 1b",
       "day": "2026-12-22"
      }
     }
@@ -430,11 +445,23 @@
    "read": "2026-12-22",
    "said": "Brent Spot Average ........................................................... 75.83 68.01 69.00 63.63 81.11 102.93 95.95 105.15 91.95 88.66 83.03 76.94 69.04 96.44 85.00 ... Diesel Fuel ................................................................... 2.39 2.18 2.38 2.33 2.85 3.81 4.39 4.23 3.33 3.14 3.23 3.13 2.32 3.81 3.21",
    "checked": {
-    "by": "second reader, diesel 1",
+    "by": "second reader, diesel 1b",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "still open",
+    "date": "2026-12-08",
+    "what": "A forecast. In the same outlook US net exports of distillate average 1.12 million barrels a day in 2027, down from 1.31 million in 2026, and stocks end 2027 at 113.9 million barrels.",
+    "pages": [
+     "https://www.eia.gov/outlooks/steo/tables/pdf/4atab.pdf"
+    ],
+    "said": "Distillate fuel oil .......................................................................... -0.87 -1.17 -1.17 -1.15 -1.02 -1.42 -1.53 -1.28 -0.92 -1.19 -1.25 -1.12 -1.09 -1.31 -1.12 ... Distillate fuel oil ............................................................................... 117.5 109.1 125.5 128.2 118.6 109.4 105.2 115.5 112.8 107.9 109.5 113.9 128.2 115.5 113.9",
+    "publisher": "US Energy Information Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1b",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -1925,7 +1952,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, diesel 1",
+      "by": "second reader, diesel 1b",
       "day": "2026-12-22"
      }
     }
@@ -1937,11 +1964,23 @@
    "read": "2026-12-22",
    "said": "USCA Case #26-1140 Document #2175923 Filed: 05/29/2026 ... UNITED STATES COURT OF APPEALS FOR THE DISTRICT OF COLUMBIA CIRCUIT ... American Fuel & Petrochemical Manufacturers hereby petitions this Court for review of the final rule of the United States Environmental Protection Agency (\"EPA\") issued on April 1, 2026, entitled \"Renewable Fuel Standard (RFS) Program: Standards for 2026 and 2027",
    "checked": {
-    "by": "second reader, diesel 1",
+    "by": "second reader, diesel 1b",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-10-13",
+    "what": "The EPA proposed to add to the same rule more biofuel duties carried over from 2025. The trade body called that unlawful.",
+    "pages": [
+     "https://afpm.org/newsroom/news/afpm-rfs-reallocation-would-undercut-wh-fuel-affordability-efforts"
+    ],
+    "said": "October 13, 2026 ... EPA's release of a proposed rule to expand the 2026-2027 Renewable Fuel Standard (RFS) by tacking on additional obligations from 2025 via \"reallocation:\" ... EPA's proposed 'reallocation' is unlawful",
+    "publisher": "American Fuel & Petrochemical Manufacturers",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1b",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -2242,8 +2281,5 @@
  "leads": [],
  "left_out": [],
  "passes": [],
- "gaps": [
-  "2026-12-08 The US Energy Information Administration forecast that the wholesale: told once, and no later held line says where it stands",
-  "2026-05-29 The American Fuel & Petrochemical Manufacturers, the refiners' trade: told once, and no later held line says where it stands"
- ]
+ "gaps": []
 }

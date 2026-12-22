@@ -31,7 +31,7 @@ No connection at all: proezaventures.com, sqmlithiumventures.com.
 - energytransfer.com
 - qatarenergy.qa
 - sempra.com
-- eur-lex.europa.eu
+- eur-lex.europa.eu (an earlier fetch was refused; its robots file, read on 22 December, allows the pages of a law at a delay of 10 seconds, and they answer)
 - consilium.europa.eu
 - capestation.com
 - atlantica.com
