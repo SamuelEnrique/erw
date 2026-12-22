@@ -2,6 +2,37 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
+## Which reports can carry ERW's name on 4 January (kept current; written 21:40 UTC, 22 December)
+
+**The course now is chain 995's, on your word of 22 December.** An agent writes the report from the checked store and our tables, two
+fresh readers judge it, each alone, and an editor who has first read as the next reader will mends it. It goes round until both give 8,
+or four versions have been read. Every version and verdict is kept in `docs/state/c975/agent/`.
+
+| Niche | The tool, last try | By the course, version by version | Fit to carry ERW's name on 4 January? |
+|---|---|---|---|
+| LNG export terminals | 6.5, 6.5 | 7, 8; 7, 7; 8, 8; 8, 8 (chain 995) | **Yes.** The one to read: `docs/state/c995/agent/lng_agent4.md` on `wip/c995-judgment` |
+| Wood pellets | 6, 6 | 8, 7; 7, 7; 7, 7 (chain 995) | Not at your bar. Every reader would show it |
+| Renewable diesel | 6, 6 | 8, 7.5; 8, 7; 7.5, 7 (chain 995) | Not at your bar. Every reader would show it |
+| Home solar | 6, 6 | 8, 7; 7, 7 (chain 995) | Not at your bar. Every reader would show it |
+| EV fast charging | 6, 6 | 7, 7 (chain 995) | Not at your bar. Every reader would show it |
+| Geothermal | 7, 6 | 7, 7 (chain 995) | Not at your bar. Every reader would show it |
+| Uranium | 7, 6 | version 1 is being written | Not yet read |
+| Renewable gas | 7, 7 | the store is being brought to today | Not yet read |
+| Time to connect | 7, 6 | version 1 is being written | Not yet read |
+| Curtailment | 6, 6 | version 1 is being written | Not yet read |
+| Queue withdrawals | 6, 6 | the store is being brought to today | Not yet read |
+| Crude exports | 7, 6 | the store is being brought to today | Not yet read |
+| US diesel exports (new) | never seen | its lists are being filled | Not yet read |
+| US coal plants kept open (new) | never seen | its lists are being filled | Not yet read |
+
+- **One rule is stricter than chain 995's.** Its writers could add a page they opened themselves. You asked for every figure from the store or
+  a table, so here a new page goes into the store first and a second reader opens it before a report may use it.
+- **"Four passes" is read as four versions**, each judged by two fresh readers. Say so if you meant four mends after the first.
+- **The two new niches were picked by a rule:** the largest subjects in our own news of the last year that no list covers and that have
+  current US figures. Hydrogen came next and has no current series.
+
+## The tool's own runs, before the course (closed at 13:23 UTC, 22 December)
+
 **Where it stands at 13:23 UTC, 22 December: not ready.** All twelve niches have used their five tries, and none has
 reached the bar of 8 and 8. The best is renewable gas (7 and 7). Crude exports, uranium, time to connect and geothermal have 7 and 6.
 One reader in two said "show it", narrowly, of uranium's last two tries and of the last tries of time to connect, crude and geothermal; both readers said it of renewable
