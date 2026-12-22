@@ -1249,6 +1249,55 @@
    }
   },
   {
+   "date": "2026-12-04",
+   "what": "Shipping crude across the Atlantic in a Suezmax, a larger tanker than an Aframax, was USD 9.30 cheaper than in an Aframax in early December 2026, on figures of Argus given by Kpler, a data company, in a post that quotes its rates by the barrel. Kpler expected the gap to move cargoes into the larger ship.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Kpler; Argus Media",
+   "sources": [
+    {
+     "url": "https://www.kpler.com/blog/midsize-rates-gain-ground-as-vlccs-retreat",
+     "title": "Midsize rates gain ground as VLCCs retreat",
+     "page_age": "",
+     "passages": [
+      "December 4, 2026 ... Rate gains should moderate over the forecast as a $9.30 discount in the use of Suezmaxes instead of Aframaxes for transatlantic trades (Argus) should promote an upsizing of cargoes."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 3p",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "December 4, 2026 ... Rate gains should moderate over the forecast as a $9.30 discount in the use of Suezmaxes instead of Aframaxes for transatlantic trades (Argus) should promote an upsizing of cargoes.",
+   "checked": {
+    "by": "second reader, crude 3p",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-11",
+    "what": "The rate for an Aframax from the US Gulf to northwest Europe was USD 19.81 a barrel in the week to 11 December 2026.",
+    "pages": [
+     "https://www.kpler.com/blog/vlcc-rates-search-for-a-floor-as-mrs-surge"
+    ],
+    "said": "December 11, 2026 ... USG to UKC Aframax rates rose $0.74/bbl w/w to $19.81/bbl from $19.07/bbl, peaking at $20.10/bbl on 9 December before easing in the final session.",
+    "publisher": "Kpler",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 3p",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-12-02",
    "what": "A barrel of US crude from Midland, Texas, landed in northwest Europe turned from USD 2.65 dearer than the rival North Sea grade Forties to USD 0.75 cheaper within a week, for loading in early January 2027, by the count of Kpler, a data company.",
    "kind": "record or published count",
@@ -1342,6 +1391,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12",
+   "what": "Kpler, a data company, put the world surplus of crude in 2027 at around 2.1 million barrels a day on the assumption that the stalemate between the United States and Iran lasts through 2027. It estimated that restocking would absorb around 1 million barrels a day of it, roughly half.",
+   "kind": "other",
+   "rank": 1,
+   "parties": "Kpler",
+   "sources": [
+    {
+     "url": "https://www.kpler.com/blog/a-smaller-surplus-meets-the-restocking-cycle-around-1-mbd-of-2027-length-could-be-absorbed",
+     "title": "A smaller surplus meets the restocking cycle: around 1 mbd of 2027 length could be absorbed",
+     "page_age": "",
+     "passages": [
+      "Assuming the US-Iran stalemate persists through 2027, our balances narrow to a surplus of around 2.1 Mbd ... Restocking should absorb a large share of that build. We estimate it at around 1 Mbd on average in 2027, or roughly half the projected surplus, potentially rising to 2 Mbd if prices fall far enough."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 3p",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Assuming the US-Iran stalemate persists through 2027, our balances narrow to a surplus of around 2.1 Mbd ... Restocking should absorb a large share of that build. We estimate it at around 1 Mbd on average in 2027, or roughly half the projected surplus, potentially rising to 2 Mbd if prices fall far enough.",
+   "checked": {
+    "by": "second reader, crude 3p",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12",
+    "what": "It is a forecast for a year that has not begun.",
+    "pages": [
+     "https://www.kpler.com/blog/a-smaller-surplus-meets-the-restocking-cycle-around-1-mbd-of-2027-length-could-be-absorbed"
+    ],
+    "said": "Assuming the US-Iran stalemate persists through 2027, our balances narrow to a surplus of around 2.1 Mbd ... Restocking should absorb a large share of that build. We estimate it at around 1 Mbd on average in 2027, or roughly half the projected surplus, potentially rising to 2 Mbd if prices fall far enough.",
+    "publisher": "Kpler",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 3p",
      "day": "2026-12-22"
     }
    }
@@ -1592,6 +1690,55 @@
    }
   },
   {
+   "date": "2026-11-20",
+   "what": "Frontline counted 332 very large crude carriers on order in the world in November 2026, with 215 Suezmaxes and 216 tankers of the Aframax and LR2 class. Together the orders come to 27.0% of the existing fleet of those classes.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Frontline",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/913290/000091957426008221/p15160196_exh-1.htm",
+     "title": "Frontline plc, results for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "20 November 2026 ... The overall tanker orderbook for the asset classes Frontline owns is now 27.0% of the existing global fleet, with 332, 215, and 216 vessels on order for VLCCs, Suezmax tankers and Aframax/LR2 tankers, respectively."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 3p",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "20 November 2026 ... The overall tanker orderbook for the asset classes Frontline owns is now 27.0% of the existing global fleet, with 332, 215, and 216 vessels on order for VLCCs, Suezmax tankers and Aframax/LR2 tankers, respectively.",
+   "checked": {
+    "by": "second reader, crude 3p",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-20",
+    "what": "The ships were on order at that day.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/913290/000091957426008221/p15160196_exh-1.htm"
+    ],
+    "said": "20 November 2026 ... The overall tanker orderbook for the asset classes Frontline owns is now 27.0% of the existing global fleet, with 332, 215, and 216 vessels on order for VLCCs, Suezmax tankers and Aframax/LR2 tankers, respectively.",
+    "publisher": "Frontline",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 3p",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-11-19",
    "what": "Brent, the world crude price, averaged USD 124 a barrel on the spot market in October 2026, the highest of any month since the conflict with Iran began, though the Middle East was producing and shipping more. The Energy Information Administration gives four reasons: world stocks were 400 million barrels lower than at the start of April, the world used more oil, governments had almost stopped selling from their reserves, and high refining margins led refiners to buy more crude.",
    "kind": "record or published count",
@@ -1641,6 +1788,104 @@
    }
   },
   {
+   "date": "2026-11-19",
+   "what": "Oil shipments through the chokepoints around the Middle East (the Strait of Hormuz, Bab el-Mandeb and the Suez route together, crude and products) rose by 19% in the third quarter of 2026 on the second, by the count of the Energy Information Administration. Those through Hormuz and Suez each rose. Smaller ships took oil out of the Persian Gulf and handed crude to very large carriers, and shipments stayed near that level in October.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68485",
+     "title": "Oil flows through Middle East chokepoints increased in the third quarter",
+     "page_age": "",
+     "passages": [
+      "November 19, 2026 ... Collective oil shipments through key chokepoints around the Middle East increased by 19% in the third quarter of 2026 (3Q26) ... Oil shipments through the Strait of Hormuz and Suez Canal each increased while those through the Bab el-Mandeb decreased compared with the second quarter ... because of the use of smaller ships to move oil out of the Persian Gulf for ship-to-ship transfers of crude oil onto VLCCs ... shipments remained close to 3Q26 levels in October."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 3p",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "November 19, 2026 ... Collective oil shipments through key chokepoints around the Middle East increased by 19% in the third quarter of 2026 (3Q26) ... Oil shipments through the Strait of Hormuz and Suez Canal each increased while those through the Bab el-Mandeb decreased compared with the second quarter ... because of the use of smaller ships to move oil out of the Persian Gulf for ship-to-ship transfers of crude oil onto VLCCs ... shipments remained close to 3Q26 levels in October.",
+   "checked": {
+    "by": "second reader, crude 3p",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-08",
+    "what": "In December the agency assumed that oil flows from the Middle East stay constrained, because tankers are few and exports through the Strait of Hormuz need transfers from ship to ship.",
+    "pages": [
+     "https://www.eia.gov/outlooks/steo/report/global_oil.php"
+    ],
+    "said": "Release Date: December 8, 2026 ... we assume oil flows from the Middle East remain constrained due to limited tanker availability and the need for ship-to-ship transfers to route exports through the Strait of Hormuz.",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 3p",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-19",
+   "what": "Supply from the US Strategic Petroleum Reserve peaked in the second quarter of 2026 at more than 1 million barrels a day and slowed to almost zero during October, the Energy Information Administration said.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Energy Information Administration; US Department of Energy",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68485",
+     "title": "Oil flows through Middle East chokepoints increased in the third quarter",
+     "page_age": "",
+     "passages": [
+      "November 19, 2026 ... Supply to the market from the U.S. Strategic Petroleum Reserve (SPR) peaked in 2Q26 at more than 1 million b/d. However, those draws slowed to almost zero during October."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 3p",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "November 19, 2026 ... Supply to the market from the U.S. Strategic Petroleum Reserve (SPR) peaked in 2Q26 at more than 1 million b/d. However, those draws slowed to almost zero during October.",
+   "checked": {
+    "by": "second reader, crude 3p",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-08",
+    "what": "In December the agency expected the reserve to end the year at 253.8 million barrels, against 283.4 million at the end of September.",
+    "pages": [
+     "https://www.eia.gov/outlooks/steo/tables/pdf/4atab.pdf"
+    ],
+    "said": "Short-Term Energy Outlook - December 2026 ... Crude oil in SPR (e) ................................................................................. 396.7 403.0 407.0 413.5 414.8 322.2 283.4 253.8 241.4 241.4 293.0 344.6 413.5 253.8 344.6",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 3p",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-11-13",
    "what": "Sending crude from the US Gulf to China in a very large tanker cost USD 17.09 a barrel by 13 November 2026, 41% less than at the last count, when it was USD 29.26 (computed). Few ships had come to the Atlantic in October, when those in the Gulf of Oman earned about USD 270 thousand a day more; the high rate that followed left less to gain from selling to Asia, by the count of Kpler, a data company.",
    "kind": "record or published count",
@@ -1685,6 +1930,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, crude_v17",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-13",
+   "what": "Shipping crude from the US Gulf to northwest Europe in an Aframax cost USD 8.64 a barrel by 13 November 2026, USD 3.07 less than a week before, which undid the gains made since early September, by the count of Kpler, a data company.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Kpler",
+   "sources": [
+    {
+     "url": "https://www.kpler.com/blog/vlcc-rates-retreat-from-record-highs-amid-geopolitical-shifts-and-fundamental-pressures",
+     "title": "VLCC rates retreat from record highs amid geopolitical shifts and fundamental pressures",
+     "page_age": "",
+     "passages": [
+      "November 13, 2026 ... The correction in USG-UKC Aframax rates moderated over the past week, with assessments closing at $8.64/bbl, down $3.07/bbl w/w, effectively erasing all gains made since early September."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 3p",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "November 13, 2026 ... The correction in USG-UKC Aframax rates moderated over the past week, with assessments closing at $8.64/bbl, down $3.07/bbl w/w, effectively erasing all gains made since early September.",
+   "checked": {
+    "by": "second reader, crude 3p",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-11",
+    "what": "The rate for an Aframax from the US Gulf to northwest Europe was USD 19.81 a barrel in the week to 11 December 2026.",
+    "pages": [
+     "https://www.kpler.com/blog/vlcc-rates-search-for-a-floor-as-mrs-surge"
+    ],
+    "said": "December 11, 2026 ... USG to UKC Aframax rates rose $0.74/bbl w/w to $19.81/bbl from $19.07/bbl, peaking at $20.10/bbl on 9 December before easing in the final session.",
+    "publisher": "Kpler",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 3p",
      "day": "2026-12-22"
     }
    }
@@ -2028,6 +2322,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, crude 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-06",
+   "what": "Kpler, a data company, forecast that demand for very large crude carriers would rebound by 21% in 2027 and that for Suezmaxes grow by 6%, while that for Aframaxes would ease by 2%, after a jump of 22% in 2026 on US exports.",
+   "kind": "other",
+   "rank": 1,
+   "parties": "Kpler",
+   "sources": [
+    {
+     "url": "https://www.kpler.com/blog/geopolitics-keeps-freight-afloat",
+     "title": "Geopolitics keeps freight afloat",
+     "page_age": "",
+     "passages": [
+      "November 6, 2026 ... VLCC demand rebounds 21% y/y in 2027 while Suezmax demand grows 6% and Aframax eases 2% after a 22% jump in 2026 on US exports."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 3p",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "November 6, 2026 ... VLCC demand rebounds 21% y/y in 2027 while Suezmax demand grows 6% and Aframax eases 2% after a 22% jump in 2026 on US exports.",
+   "checked": {
+    "by": "second reader, crude 3p",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-06",
+    "what": "It is a forecast for a year that has not begun.",
+    "pages": [
+     "https://www.kpler.com/blog/geopolitics-keeps-freight-afloat"
+    ],
+    "said": "November 6, 2026 ... VLCC demand rebounds 21% y/y in 2027 while Suezmax demand grows 6% and Aframax eases 2% after a 22% jump in 2026 on US exports.",
+    "publisher": "Kpler",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 3p",
      "day": "2026-12-22"
     }
    }
@@ -3626,6 +3969,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, crude_v9",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-07-15",
+   "what": "The Energy Information Administration named record crude exports and high refinery runs as key drivers of the fall in US crude stocks in the second quarter of 2026. Commercial stocks ended the quarter at their lowest level for the season since 2014.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=67865",
+     "title": "Petroleum markets responded to disruptions in the Middle East in the second quarter",
+     "page_age": "",
+     "passages": [
+      "July 15, 2026 ... commercial stocks declined from above the seasonal five-year (2021-2025) average at the beginning of the quarter, to its lowest seasonal level since 2014 at the end of the quarter. Record crude oil exports and high refinery runs were key drivers behind U.S. inventory drawdowns."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 3p",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "July 15, 2026 ... commercial stocks declined from above the seasonal five-year (2021-2025) average at the beginning of the quarter, to its lowest seasonal level since 2014 at the end of the quarter. Record crude oil exports and high refinery runs were key drivers behind U.S. inventory drawdowns.",
+   "checked": {
+    "by": "second reader, crude 3p",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-07-15",
+    "what": "The count is of a quarter that has ended.",
+    "pages": [
+     "https://www.eia.gov/todayinenergy/detail.php?id=67865"
+    ],
+    "said": "July 15, 2026 ... commercial stocks declined from above the seasonal five-year (2021-2025) average at the beginning of the quarter, to its lowest seasonal level since 2014 at the end of the quarter. Record crude oil exports and high refinery runs were key drivers behind U.S. inventory drawdowns.",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 3p",
      "day": "2026-12-22"
     }
    }
@@ -5573,7 +5965,7 @@
   },
   {
    "date": "2025-12-31",
-   "what": "Enterprise Products still held the federal license for the Sea Port Oil Terminal, its planned crude export port off Texas, at the end of 2025. It had taken no final investment decision and was watching what customers wanted.",
+   "what": "Enterprise Products still held the federal license for the Sea Port Oil Terminal, its planned crude export port off Texas, at the end of 2025. It was designed to load very large crude carriers and other tankers at about 85,000 barrels an hour. The company had taken no final investment decision and was watching what customers wanted.",
    "kind": "record or published count",
    "rank": 2,
    "parties": "Enterprise Products Partners; SPOT Terminal Services LLC",
@@ -5583,13 +5975,13 @@
      "title": "Enterprise Products annual report for 2025",
      "page_age": "",
      "passages": [
-      "The Sea Port Oil Terminal (“SPOT”) is a proposed deepwater crude oil export facility ... While we have not made a final investment decision, we continue to hold the license and monitor customer demand for this project."
+      "The Sea Port Oil Terminal (“SPOT”) is a proposed deepwater crude oil export facility ... SPOT is designed to load VLCCs and other crude oil tankers at rates of approximately 85,000 barrels per hour. ... While we have not made a final investment decision, we continue to hold the license and monitor customer demand for this project."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, crude_v14",
+      "by": "second reader, crude 3p",
       "day": "2026-12-22"
      }
     }
@@ -5599,23 +5991,23 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "The Sea Port Oil Terminal (“SPOT”) is a proposed deepwater crude oil export facility ... While we have not made a final investment decision, we continue to hold the license and monitor customer demand for this project.",
+   "said": "The Sea Port Oil Terminal (“SPOT”) is a proposed deepwater crude oil export facility ... SPOT is designed to load VLCCs and other crude oil tankers at rates of approximately 85,000 barrels per hour. ... While we have not made a final investment decision, we continue to hold the license and monitor customer demand for this project.",
    "checked": {
-    "by": "second reader, crude_v14",
+    "by": "second reader, crude 3p",
     "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
     "date": "2026-12-11",
-    "what": "SPOT Terminal Services, which held the license, gave it up with effect from 11 December 2026. Nothing had been built.",
+    "what": "The license was given up, in effect on 11 December 2026, and the port was never built.",
     "pages": [
      "https://www.govinfo.gov/content/pkg/FR-2026-12-17/html/2026-25682.htm"
     ],
-    "said": "the surrender of the license to own, construct, and operate a deepwater port issued to SPOT Terminal Services LLC (SPOT) on April 8, 2024 ... The surrender of the license and cancellation of all actions related to the license are effective December 11, 2026. ... Construction and operation of the deepwater port never commenced.",
-    "publisher": "Maritime Administration (Federal Register)",
+    "said": "The surrender of the license and cancellation of all actions related to the license are effective December 11, 2026. ... Construction and operation of the deepwater port never commenced.",
+    "publisher": "Maritime Administration (Federal Register, 91 FR 83400)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude_v14",
+     "by": "second reader, crude 3p",
      "day": "2026-12-22"
     }
    }
@@ -5861,6 +6253,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, crude 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2020-02-28",
+   "what": "Phillips 66 and Trafigura formed Bluewater Texas Terminal LLC, half each, to develop a port about 21 nautical miles off Corpus Christi with up to two mooring buoys that can fill very large crude carriers. They made their decision to invest wait for the permit and for customers to commit volumes.",
+   "kind": "other",
+   "rank": 2,
+   "parties": "Phillips 66; Trafigura; Bluewater Texas Terminal LLC",
+   "sources": [
+    {
+     "url": "https://www.trafigura.com/news-and-insights/press-releases/2020/phillips-66-and-trafigura-form-joint-venture-to-develop-deepwater-port/",
+     "title": "Phillips 66 and Trafigura form joint venture to develop deepwater port",
+     "page_age": "",
+     "passages": [
+      "Houston, February 28, 2020 - Phillips 66 (NYSE:PSX) and Trafigura Group Pte. Ltd announce they have formed a 50/50 joint venture, Bluewater Texas Terminal LLC ... approximately 21 nautical miles east of the entrance to the Port of Corpus Christi. ... up to two single point mooring buoys capable of fully loading Very Large Crude Carriers (VLCCs) to export crude oil. ... The joint venture owners expect to make a final investment decision later this year, pending permit approval and customer volume commitments"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 3p",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Houston, February 28, 2020 - Phillips 66 (NYSE:PSX) and Trafigura Group Pte. Ltd announce they have formed a 50/50 joint venture, Bluewater Texas Terminal LLC ... approximately 21 nautical miles east of the entrance to the Port of Corpus Christi. ... up to two single point mooring buoys capable of fully loading Very Large Crude Carriers (VLCCs) to export crude oil. ... The joint venture owners expect to make a final investment decision later this year, pending permit approval and customer volume commitments",
+   "checked": {
+    "by": "second reader, crude 3p",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-01-23",
+    "what": "The federal license is still being weighed: the Maritime Administration put out a further draft environmental statement in January 2026.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-01-23/html/2026-01255.htm"
+    ],
+    "said": "announces the availability of the Supplemental Draft Environmental Impact Statement (SDEIS) for the Bluewater Texas Terminal Single Point Mooring (Bluewater or Applicant) Deepwater Port License Application for the export of crude oil from the United States to nations abroad.",
+    "publisher": "Maritime Administration (Federal Register)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 3p",
      "day": "2026-12-22"
     }
    }
