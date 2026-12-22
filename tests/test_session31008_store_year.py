@@ -544,7 +544,7 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         s = {"id": "x", "freq": "weekly", "points": pts}
         title, fact = R.year_so_far("The price is below a year before", "It was 2.5.", s, lambda *_: None, "t")
         self.assertEqual(title, "The price is below a year before, though higher over the last thirteen weeks")
-        self.assertIn("The average of the thirteen weeks to that one was 2.50, ", fact)
+        self.assertRegex(fact, r"The average of the thirteen weeks to \d{1,2} [A-Z][a-z]+ \d{4} was 2\.50, ")
         self.assertEqual(R.credits_made("The United States generated 5 RINs.", {"id": "erw:epa_rfs_rins_monthly|epa_rfs:d3|rins_generated"}), "Makers and importers generated 5 RINs.")
         self.assertEqual(R.credits_made("The United States generated 5 MWh.", {"id": "erw:x"}), "The United States generated 5 MWh.")
 
@@ -675,6 +675,34 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         rows = [{"date": "2026-11-02", "company": "EVgo", "kind": "non-binding offer to take the company private", "amount": "USD 2.00 per share", "investors": "LS Power", "sources": ["S1"]},
                 {"date": "2026-03-12", "company": "WattUp USA", "kind": "structured capital facility, a minimum", "amount": "130 million USD", "investors": "arranged by F", "sources": ["S2"]}]
         self.assertIn("The offer for EVgo is priced by the share, so its whole size is not compared here.", R.lead_of_rows(rows, lambda *_: None)["text"])
+
+    def test_the_lead_of_crude_try_4(self):
+        import run as R
+        row = lambda d, c, k, a, i: {"date": d, "company": c, "kind": k, "amount": a, "investors": i, "sources": ["S1"]}      # noqa: E731
+        got = R.lead_of_rows([row("2026-12-01", "Applied Impact Robotics", "Series A", "5 million USD", "Chrysalix (lead)"),
+                              row("2026-11-20", "Kpler", "growth equity, purchase of shares", "over 1.5 billion USD", "Sixth Street"),
+                              row("2026-08-26", "Salt Creek Midstream", "Acquisition, closed October 2026", "600 million USD", "Enbridge"),
+                              row("2026-09-09", "Tallgrass Energy", "acquisition, agreed and not closed", "2.55 billion USD", "Enbridge")], lambda *_: None)["text"]
+        self.assertIn("The largest equity round below is Kpler's: growth equity, over USD 1.5 billion", got)
+        self.assertIn("The largest other closed deal below is the acquisition of Salt Creek Midstream by Enbridge, USD 600 million", got)
+        self.assertIn("The largest deal agreed and not closed below is the acquisition of Tallgrass Energy by Enbridge, USD 2.55 billion in September 2026.", got)
+
+    def test_the_first_year_drawn_is_not_told_twice(self):
+        import run as R
+        s = {"points": [("2022-05-13", 2.0), ("2024-06-07", 5.0), ("2026-12-11", 1.0)]}
+        t = "Imports were 1 against 5 in June 2024, the highest of the weeks from May 2022 on."
+        self.assertEqual(R.window_edge(t, s, lambda *_: None, "trend 2"), t)
+
+    def test_an_amount_glued_to_its_currency_is_held(self):
+        import run as R
+        run_ = SimpleNamespace(texts_of=lambda ids: ["signed a loan agreement amounting to approximately USD104 million with Japan Invest 2 LLC"], sources={"u": {"id": "S51", "title": "JBIC: Japan Invest 2 LLC", "cited": ["signed a loan agreement amounting to approximately USD104 million with Japan Invest 2 LLC"], "url": "u"}})
+        s = "The Japan Bank for International Cooperation signed a loan of about USD 104 million toward a crude export terminal."
+        self.assertEqual(R.only_confirmed(run_, s, ["S51"], lambda *_: None, "trend 4 fact"), (s, 0))
+        # and its page is found where the sentence cites another, when a second reader has opened it
+        page = {"id": "S51", "title": "Financing for Crude Oil Transportation, 1 May 2026", "url": "u", "cited": ["The Japan Bank for International Cooperation signed a loan agreement amounting to approximately USD104 million"]}
+        for checked, left in ((True, 0), (False, 1)):
+            r2 = SimpleNamespace(texts_of=lambda ids: ["exports to Japan"], sources={"u": dict(page, checked=checked)})
+            self.assertEqual(R.only_confirmed(r2, s, ["E4"], lambda *_: None, "trend 4 fact")[1], left)
 
     def test_the_bound_and_the_day_of_a_round_stay_with_it(self):
         import run as R

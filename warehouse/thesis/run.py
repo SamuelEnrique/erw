@@ -1859,7 +1859,7 @@ def lead_of_rows(rounds, log, neighbors=None):
     # chain 975 (biodiesel try 2: an equity round led as the largest public award, for a ministry among its seven investors; LNG
     # try 3: notes sold by private placement led as the largest private round): shares are private money, paper is not a round
     paper = re.compile(r"\b(?:notes?|bonds?|loans?|facility|debt)\b", re.I)
-    shares_ = lambda x: re.search(r"\bseries [a-h]\b|\bseed\b|\bequity (?:round|raise|investment|financing|commitments?|and (?:a )?(?:credit|loan|debt))|\bgrowth investment\b|^investment\b", str(x["kind"]), re.I) is not None      # noqa: E731
+    shares_ = lambda x: re.search(r"\bseries [a-h]\b|\bseed\b|\bequity (?:round|raise|investment|financing|commitments?|and (?:a )?(?:credit|loan|debt))|\bgrowth (?:investment|equity)\b|^investment\b", str(x["kind"]), re.I) is not None      # noqa: E731
     part_ = re.compile(r"\b(first|second|third|last) part\b", re.I)      # renewable diesel try 5, reader a: a part paid out in the year is money of the year
     public = [x for x in dated if (not re.search(r"\b(?:amended|reduced|cut)\b", str(x["kind"]), re.I) or part_.search(str(x["kind"]))) and not shares_(x) and not private_payer.search(str(x["investors"])) and payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}")]
     replaced = re.compile(r"\b(?:refinanc\w*|amend\w*|redemption|redeem\w*|repurchase|repay\w*)\b", re.I)
@@ -1884,6 +1884,13 @@ def lead_of_rows(rounds, log, neighbors=None):
         # comparison, not after it (the writer of uranium try 6: "largest" of USD 105 million above rows of 470, explained at the end)
         said[0] = (f"Leaving aside the companies {re.sub('^which ', 'that ', neighbors['as'])} ({' and '.join([', '.join(beside[:-1]), beside[-1]] if len(beside) > 1 else beside)}), "
                    f"{said[0][0][:1].lower() + said[0][0][1:]}", said[0][1])
+    # the writer of crude try 4: Enbridge's purchase of USD 2.55 billion, agreed and not closed, told by no sentence above a table it leads
+    agreed = [x for x in waits if re.search(r"\bagreed\b", str(x["kind"])) and re.match(r"(?:acquisition|purchase|merger|sale)\b", str(x["kind"]), re.I)]
+    if agreed and most_(agreed) > max(most_(private), most_(public), most_(other)):
+        more_ = of(agreed, "deal agreed and not closed")
+        if more_ and more_[1]["company"] not in " ".join(t for t, _ in said):
+            said.append(more_)
+            ids = list(dict.fromkeys([*ids, *more_[1]["sources"][:2]]))
     # both EV readers of try 5: a facility of USD 130 million led as the largest deal, above an offer for the whole of EVgo at USD 2.00 a share
     by_share = list(dict.fromkeys(str(x["company"]) for x in rounds if isinstance(x.get("amount"), str) and re.search(r"\bper share\b|\ba share\b", x["amount"])))
     if by_share:
@@ -3049,7 +3056,9 @@ def only_confirmed(r, t, ids, log, where):
             q = re.sub(r"\b20[2-5]\d\b(?!\s*(?:MW|GW|MWh|million|billion|percent|%))", lambda m: "a year" if int(m.group(0)) >= now_.year else m.group(0), q)
         elif where.startswith("timing"):
             q = re.sub(rf"\b((?:{'|'.join(MONTHS)}) ){now_.year}\b", r"\1", q)
-        check = lambda texts: [b for b in (chat_ask.unverified(q, texts) if texts else re.findall(r"\d[\d,.]*", q)) if b.replace(",", "") not in ident and not in_full(b, q, texts)]      # noqa: E731
+        # (crude try 4: the Japanese state bank writes "USD104 million", and a true sentence with USD 104 million was cut)
+        loose = lambda texts: [re.sub(r"\b(USD|EUR|GBP|JPY|CAD|AUD)(?=\d)", r"\1 ", str(t)) for t in texts]      # noqa: E731
+        check = lambda texts: [b for b in (chat_ask.unverified(q, loose(texts)) if texts else re.findall(r"\d[\d,.]*", q)) if b.replace(",", "") not in ident and not in_full(b, q, texts)]      # noqa: E731
         bad = check(pool)
         if bad:
             # a figure the row's own sources do not hold may stand in a passage another source of the run gives: that
@@ -3068,6 +3077,8 @@ def only_confirmed(r, t, ids, log, where):
             own = {w for w in re.findall(r"\b[A-Z][A-Za-z0-9&-]{2,}\b", s) if w not in _TITLE_GENERIC}
             others = [(x["id"], x["cited"] + [x["title"]]) for x in r.sources.values() if x["id"] not in ids and x["cited"]]
             titled = {x["id"] for x in r.sources.values() if not own or any(re.search(rf"\b{re.escape(w)}\b", x["title"] or "") for w in own)}
+            # (crude try 4: a page the store's second reader opened, whose passage names the bank and the loan, and whose title names neither)
+            titled |= {x["id"] for x in r.sources.values() if x.get("checked") and len(own) >= 2 and sum(1 for w in own if any(re.search(rf"\b{re.escape(w)}\b", str(t)) for t in x["cited"])) >= min(4, len(own))}
             more, added = list(pool), []
             if strong:
                 cands = []
@@ -3928,7 +3939,7 @@ def window_edge(text, s, log, where):
     first = str(pts[0][0])[:4] if pts else ""
     if not first.isdigit() or re.search(rf"\b(?:begins?|starts?|since|from) (?:in )?{first}\b", text):
         return text
-    if re.search(rf"\bfrom (?:[A-Z][a-z]+ )?{first} to\b", text):      # chain 930 (C110): a span stated says where it begins
+    if re.search(rf"\bfrom (?:[A-Z][a-z]+ )?{first} (?:to|on)\b", text):      # (crude try 4: "of the weeks from May 2022 on. The series begins in 2022.")      # chain 930 (C110): a span stated says where it begins
         return text
     out, added = [], False
     for sent in sentences(text):
@@ -4018,7 +4029,7 @@ def quarter_so_far(title, fact, s, log, where):
     way, num = "higher" if quarter > 0 else "lower", lambda v: f"{v:,.0f}" if v >= 100 else f"{v:,.2f}"
     log(f"    {where}: the latest week and the thirteen weeks to it run opposite ways ({week:+.0%}, {quarter:+.0%}); both are told")
     return (f"{title.rstrip('.')}, though {way} over the last thirteen weeks",
-            fact.rstrip() + f" The average of the thirteen weeks to that one was {num(a)}, {abs(quarter) * 100:,.0f}% {way} than the {num(b)} of the same weeks a year before.")
+            fact.rstrip() + f" The average of the thirteen weeks to {last.day} {MONTHS[last.month - 1]} {last.year} was {num(a)}, {abs(quarter) * 100:,.0f}% {way} than the {num(b)} of the same weeks a year before.")
 
 
 def credits_made(text, s):

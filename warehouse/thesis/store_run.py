@@ -326,6 +326,11 @@ def _value(row, value):
         kept = re.sub(r"(?<=[.!?]) (?:Owned|Backed) by [^.]*\.(?= [A-Z]|$)", "", line).strip()
         line = kept if len(kept) >= 40 else line
     lead = re.split(r"[,;(]| and ", re.sub(r"^(?:Owned|Backed) by ", "", own))[0].strip().rstrip(".")
+    # (crude try 4: "..., owned by more than 1,400 of its employees. Owned by its employees: more than 1,400 are shareholders.")
+    told_ = re.search(r"\bowned by [^.;]*", line)
+    want_ = [w for w in re.findall(r"[A-Za-z]{5,}", lead)]
+    if own and told_ and want_ and all(w.lower() in told_.group(0).lower() for w in want_):
+        return line
     # EV try 5: IONNA's eight carmakers in its role, and again as "A joint venture of eight automakers: BMW, ..."
     names_ = [n.strip(" .") for n in re.split(r",| and ", own.split(":", 1)[1])] if ":" in own else []
     if len([n for n in names_ if n]) >= 3 and all(n in line for n in names_ if n):
