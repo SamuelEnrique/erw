@@ -16,7 +16,8 @@ is a point to a point and a half: from 6 to 7, with every reader saying show and
 One pass alone stays at 7.** The two nearest reports were then mended twice, each time from new readers' lists,
 and read alone by new readers after each pass. After one pass: 7, 7, 7, 7. After a second pass, in which the editor
 first reads as the next reader will: wood pellets 7 and 7, **LNG export terminals 8 and 8. That is the first report
-to meet your bar, two fresh readers at 8 who saw it alone** (`docs/state/c995/agent/lng_agent3.md`). It took a
+to meet your bar, two fresh readers at 8 who saw it alone** (`docs/state/c995/agent/lng_agent3.md`); two more
+readers, with fuller web search, then gave it 8 and 8 as well. It took a
 writer, two editors and six readers, about two million tokens, and the same course left pellets at 7.
 
 ## A. Why it stays at 6
@@ -141,11 +142,13 @@ include. Then mend. Two new readers read each result alone.
   facts, to stale ones, to the reasoning of three first-page findings (a delivered price set against a price at the
   port; a rise measured from a trough year; a bond that was shelved counted as priced). The market itself is thin:
   the largest seller has published nothing since December 2024, and no editor can find what is not there.
-- **A doubt about the 8s that I have not removed.** This session's allowance of web searches was spent when the
-  two LNG readers ran: they had 13 searches and 1, and read 22 and 44 pages directly. Across the sixteen solo
-  readings, three of the four 8s came from readers with 13 searches or fewer, and five of the twelve 7s. A reader who searches less finds
-  less that is missing. A third reader of the same version, started when the allowance had come back, is
-  reported below.
+- **A doubt about the 8s, tested and removed.** This session's allowance of web searches was spent when those two
+  LNG readers ran: they had 13 searches and 1, and read 22 and 44 pages directly. A reader who searches less finds
+  less that is missing. So two more fresh readers read the same version when the allowance had come back, with 26
+  and 21 searches: **8 and 8 again. Four fresh readers of four, each alone, give the LNG report's third version
+  8**, with no blocking fault, no row wrong, and every sum they rebuilt right. What the two with fuller search
+  added is small and named: a second train's start slipped to 2027 (Reuters, 30 November), two more sales in the
+  year's list, November's record exports.
 
 ## What each costs for one report
 
@@ -186,8 +189,7 @@ a report: chain 975 ran each niche six times, with a mend of the code between, t
    LNG. It belongs before the first reading, not after the fourth.
 
 What this gives up: a fixed price near a dollar a run, and the same layout every time. What I am not sure of:
-whether LNG's 8 and 8 would stand with readers who had their full searches (see the doubt above and the check
-below); whether pellets is held at 7 by its thin market or by chance; and whether the course works on the eight
+whether pellets is held at 7 by its thin market or by chance; and whether the course works on the eight
 niches not tried. Two reports went through it, and one arrived. And an agent's cost varies more than a pipeline's:
 the four first drafts differ by more than two to one.
 

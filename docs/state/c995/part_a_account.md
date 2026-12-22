@@ -291,4 +291,9 @@ readers read each alone (`pellets_solo5.md`, `pellets_solo6.md`, `lng_solo5.md`,
 - Tokens for the whole course. LNG: writer 157,896, first editor 196,450, second editor 368,187, and six solo
   readers at 177,827 to 245,185 each: about 2.0 million with six readers. Pellets: 345,684, 203,822, 232,249 and
   six readers summing to 1,214,540: 1,996,295.
+- The check of the searches doubt: two more fresh readers of LNG version 3 (`lng_solo7.md`, `lng_solo8.md`), started
+  at 15:38 UTC when the allowance had come back, with 26 and 21 searches answered: 8 and 8. Version 3 has four
+  readings alone, all 8. Both check readers found, apart, that Golden Pass Train 2 slipped to the first quarter of
+  2027 (Reuters, 30 November 2026), which the report does not have. Eighteen solo readings in all: twelve 7s, six
+  8s. The 8s by searches: 19, 1, 13, 1, 26, 21.
 
