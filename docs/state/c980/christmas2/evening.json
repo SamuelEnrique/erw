@@ -1,0 +1,132 @@
+{
+ "CAL": {
+  "name": "California",
+  "median": -8.75,
+  "lower": 7,
+  "n": 7,
+  "low": -10.5,
+  "high": -7.3,
+  "route2": -8.9,
+  "n2": 7
+ },
+ "NW": {
+  "name": "Northwest",
+  "median": -6.31,
+  "lower": 7,
+  "n": 7,
+  "low": -9.1,
+  "high": -1.7,
+  "route2": -5.9,
+  "n2": 7
+ },
+ "SW": {
+  "name": "Southwest",
+  "median": -10.35,
+  "lower": 7,
+  "n": 7,
+  "low": -11.7,
+  "high": -6.1,
+  "route2": -8.3,
+  "n2": 7
+ },
+ "TEX": {
+  "name": "Texas",
+  "median": -8.23,
+  "lower": 6,
+  "n": 6,
+  "low": -12.7,
+  "high": -4.3,
+  "route2": -7.2,
+  "n2": 5
+ },
+ "CENT": {
+  "name": "Central",
+  "median": -8.32,
+  "lower": 6,
+  "n": 7,
+  "low": -11.1,
+  "high": 9.7,
+  "route2": -8.7,
+  "n2": 3
+ },
+ "MIDW": {
+  "name": "Midwest",
+  "median": -9.99,
+  "lower": 7,
+  "n": 7,
+  "low": -15.3,
+  "high": -5.6,
+  "route2": -10.8,
+  "n2": 3
+ },
+ "TEN": {
+  "name": "Tennessee",
+  "median": -14.58,
+  "lower": 5,
+  "n": 5,
+  "low": -18.2,
+  "high": -7.9,
+  "route2": -18.3,
+  "n2": 3
+ },
+ "SE": {
+  "name": "Southeast",
+  "median": -13.22,
+  "lower": 6,
+  "n": 6,
+  "low": -16.9,
+  "high": -6.8,
+  "route2": -16.7,
+  "n2": 3
+ },
+ "MIDA": {
+  "name": "Mid-Atlantic",
+  "median": -10.36,
+  "lower": 6,
+  "n": 6,
+  "low": -13.5,
+  "high": -1.1,
+  "route2": -12.0,
+  "n2": 3
+ },
+ "CAR": {
+  "name": "Carolinas",
+  "median": -14.23,
+  "lower": 7,
+  "n": 7,
+  "low": -18.5,
+  "high": -4.6,
+  "route2": -18.5,
+  "n2": 2
+ },
+ "FLA": {
+  "name": "Florida",
+  "median": -10.47,
+  "lower": 6,
+  "n": 6,
+  "low": -12.0,
+  "high": -6.4,
+  "route2": -10.9,
+  "n2": 5
+ },
+ "NY": {
+  "name": "New York",
+  "median": -7.16,
+  "lower": 7,
+  "n": 7,
+  "low": -12.2,
+  "high": -3.4,
+  "route2": -7.6,
+  "n2": 6
+ },
+ "NE": {
+  "name": "New England",
+  "median": -8.48,
+  "lower": 7,
+  "n": 7,
+  "low": -13.8,
+  "high": -5.8,
+  "route2": -10.9,
+  "n2": 5
+ }
+}
