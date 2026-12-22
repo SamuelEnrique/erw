@@ -1,0 +1,19 @@
+{
+ "key": "uranium",
+ "niche": "Uranium and enrichment for US reactors",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-09-28: General Matter said it had submitted its first NRC license application, under 10 CFR Part 70, for an enrichment plant at Paducah, Kentucky, and had asked for an accelerated review. It will ask to make HALEU by an amendment that it means to submit in 2027. It says this is how it will produce LEU, LEU+ and HALEU by 2030.",
+   "url": "https://www.generalmatter.com/news/submitted-our-first-nrc-license",
+   "said": "General Matter has submitted our first license application to the U.S. Nuclear Regulatory Commission ... This first license application was filed under 10 CFR Part 70, the standard federal process for uranium enrichment licenses, to produce special nuclear material at our facility in Paducah, Kentucky. Next year, we intend to submit an amendment to produce High-Assay Low-Enriched Uranium (HALEU). ... enabled us to request an accelerated review ... This approach is how we will produce LEU, LEU+, and HALEU by 2030."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"General Matter said it had submitted its first NRC license application, under 10 CFR Part 70, for an enrichment plant at Paducah, Kentucky, and had asked for an accelerated review. It will ask to make HALEU by an amendment that it means to submit in 2027. It says this is how it will produce LEU, LEU+ and HALEU by 2030.\" is still open as of 2026-11-27: The NRC opened the environmental review of the plant and takes comments on what it should cover until 28 December 2026; a draft statement for public comment comes next. The license asked for would let General Matter build the plant and run it for up to 40 years, on about 107 acres leased from the Department of Energy.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24127.htm",
+   "said": "Friday, November 27, 2026 ... DATES: Submit comments on the scope of the EIS by December 28, 2026. ... then operating a facility for up to 40 years that enriches uranium. ... The site proposed for the GMPEF is situated on approximately 107 acres of land leased from the U.S. Department of Energy Paducah Site ... the NRC will first conduct a scoping process and, as soon as practicable thereafter, will prepare a draft EIS for public comment."
+  }
+ ]
+}
