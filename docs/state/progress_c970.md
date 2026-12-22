@@ -7,8 +7,8 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 0. Live, each with 0 differences in 29 pages: landings 1 to 17 (the last at 12:17 UTC, 22 December).
 0b. **In order after 16:15 UTC on 22 December, once GitHub's daily run has pushed:** 18, 19, 20 (gated clean at 13:23, 13:52 and 14:22 UTC),
-   then 21 to 30, the launch audit's mends, each stacked on the one before. `wip/c970-land30` holds the commits of all ten; each is gated
-   in its turn from its own branch (`task/c970-land-21` to `-30` on the data machine; the session numbers are below).
+   then 21 to 37, the launch audit's mends, each stacked on the one before. `wip/c970-land37` holds the commits of all; each is gated
+   in its turn from its own branch (`task/c970-land-21` to `-37` on the data machine; the session numbers are below).
 1. The steps are scripts (`runs/c970/` on the data machine): `cycle.sh <gated N>` lands N; `both.sh <N> - 560` waits, takes the after snapshot and
    compares; `next_gate.sh <gated N> <next X>` merges N into X, pushes X and starts its gate. Each stops at the first thing not clean.
 2. After it, on the main that holds the daily run's push: the lines of `energy_projects` in `coverage.csv`, `docs/coverage.md`,
@@ -213,5 +213,19 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
     hour in place of "no data" from midnight to the daily run.
   - 30 (30038, rows 11, 20, 22): `/policy` opens on the monitor while the scored list is held; `/states` gave a visitor the search log in 27
     states, not only Texas; the figure second on `/ai-energy`.
-- Seven older tests fail where `site/node_modules` exists and skip in the gate, where it does not yet (sessions 7534, 8901, 7601, two of
-  8410, two of 8430). Each fails on `main` too: pinned figures of older page files. To mend in a landing of their own.
+  - 31 (30039, rows 27, 29, 31): the battery game's buttons stood below a phone's screen (666 to 748 px of 664); they stay at its foot now.
+    A held grid's address says why it shows nothing, where it was a bare 404. The 588 sources of `/terms` in one fold.
+  - 32 (30040, rows 37, 41): a company's line is a sentence with its megawatts; its names stand once; the open tools in groups.
+  - 33 (30041, rows 47, 48): `/conditions` opens on California (ERCOT has two strips blank); the queue explorer on 2021 for CAISO,
+    whose list holds 361 positions of that year, 2 of 2022 and 4 of 2023, and it says so.
+  - 34 (30042, row 43): **the project map's file held 278 rows of the datacenter tracker, which is held whole for a license.** They are out,
+    and the builder now asks the license record, so they come back by themselves the day it is cleared.
+  - 35 (30043, row 6): charts that answered only through the browser's own title answer a finger too, by one shared card. Tried on
+    the live pages at 390 px: every one of 166 marks on five pages answered. `/board` has none left.
+  - 36 (30044, row 16): the customer battery page opens on Seattle City Light's published rates, said to be an example, one button to clear.
+    Seattle's and not Austin's: Austin's tariff carries "no unauthorized use", Seattle's page has no such words.
+  - 37 (30045, row 38): which session or ruling made a choice is drawn in the internal view alone.
+- Row 39 (the demos) is built on `wip/c970-demos` and **not** landed: those four pages are open, and a landing may move nothing on an open
+  page. Question 5 of the review page.
+- Eleven older tests fail where `site/node_modules` exists and skip in the gate, where it does not yet (sessions 148, 7534, 8901, 7601,
+  14101, 17030, `test_audit_prices_5`, two of 8410, two of 8430). Each fails on `main` too: pinned figures of older page files. To mend in a landing of their own.
