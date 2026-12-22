@@ -57,6 +57,10 @@
   {
    "date": "2026-11-10",
    "event": "Venture Global has sold 99% of its 2026 LNG cargoes"
+  },
+  {
+   "date": "2026-04-23",
+   "event": "LNG export plants often run above"
   }
  ],
  "geo": [
@@ -301,6 +305,14 @@
   {
    "date": "2026-03-27",
    "event": "EPA projected what a gallon would cost"
+  },
+  {
+   "date": "2026-12-13",
+   "event": "California's Low Carbon Fuel"
+  },
+  {
+   "date": "2026-12-14",
+   "event": "US makers of biodiesel, renewable"
   }
  ],
  "crude": [
@@ -331,6 +343,10 @@
   {
    "date": "2026-12-08",
    "event": "Trafigura said in its annual report"
+  },
+  {
+   "date": "2026-04",
+   "event": "US crude exports rose from 4,043"
   }
  ],
  "homesolar": [

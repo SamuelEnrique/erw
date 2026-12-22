@@ -1,0 +1,25 @@
+{
+ "key": "crude",
+ "niche": "US crude oil exports",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Tallgrass Energy: what it does in the niche: Energy infrastructure company with more than 10,000 miles of pipelines in operations across 14 states. It operates the Pony Express crude oil line, and from 21 August 2026 it gave shippers 30 days to sign up for space on it. (as of 2026-08-21)",
+   "url": "https://www.tallgrass.com/newsroom/press-releases/tallgrass-announces-open-season-for-the-pony-express-pipeline-082126",
+   "said": "Tallgrass Pony Express Pipeline, LLC, operated by Tallgrass ... for shipper commitments for crude oil transportation from Bridger's Guernsey Hub. This open season will run for 30 days, commencing August 21, 2026. ... Tallgrass is an established, industry-leading operator with large-scale, multicommodity infrastructure across 14 states, including more than 10,000 miles of pipelines."
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-12-11: Sending crude from the US Gulf to China in a very large tanker cost USD 15.33 a barrel in the week to 11 December 2026, USD 0.89 less than the week before, by the count of Kpler, a data company. US crude had become too dear for refiners in Asia, so fewer cargoes were being booked.",
+   "url": "https://www.kpler.com/blog/vlcc-rates-search-for-a-floor-as-mrs-surge",
+   "said": "December 11, 2026 ... USG to China VLCC rates fell $0.89/bbl w/w to $15.33/bbl from $16.22/bbl, a 5.5% decline. The move reflects a closed arbitrage: Atlantic crude has become too expensive for Asian refiners, so fewer VLCC cargoes are being fixed from the US Gulf to China."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Sending crude from the US Gulf to China in a very large tanker cost USD 15.33 a barrel in the week to 11 December 2026, USD 0.89 less than the week before, by the count of Kpler, a data company. US crude had become too dear for refiners in Asia, so fewer cargoes were being booked.\" was followed on 2026-12-14: By Monday 14 December 2026 the same data company put the rate from the Middle East to China at USD 22.31 a barrel, USD 6.50 less than a week before and the lowest since 9 September.",
+   "url": "https://www.kpler.com/blog/mideast-gulf-freight-a-correction-not-a-collapse",
+   "said": "December 14, 2026 ... MEG-China VLCC freight fell to $22.31/bbl on Monday, down $6.50/bbl in the last week. The decline started on Friday and rates have now hit the lowest level since 9 September"
+  }
+ ]
+}
