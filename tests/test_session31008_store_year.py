@@ -1099,6 +1099,21 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
             self.assertEqual(FL.not_primary(u), "not a primary page")
         self.assertEqual(FL.not_primary("https://www.sec.gov/Archives/x.htm"), "")
 
+    def test_a_filled_cell_that_time_may_have_overtaken_is_named(self):
+        import datetime as dt
+        import fill as FL
+        day = dt.date(2026, 12, 22)
+        c = lambda n, **k: dict({"name": n, "status": {"value": "Private", "checked": {}}}, **k)      # noqa: E731
+        comp = {"companies": [c("XGS", round={"value": "new financing", "date": "2025-03", "checked": {}}, owner={"value": "Backed by ClearSky", "as": "investors"}),
+                              c("Sage", round={"value": "Series B", "date": "2026-01-21", "checked": {}}), c("Bare"),
+                              {"name": "Ormat", "status": {"value": "Public"}, "round": {"applies": False, "why": "public"}}]}
+        e = lambda **k: dict({"date": "2026-11-10", "what": "Fervo holds 300 MW", "rank": 1, "parties": "Fervo Energy", "state": {"is": "still open", "date": "2026-11-10"}}, **k)      # noqa: E731
+        got = FL.look_again(comp, {"events": [e(), e(what="closed", state={"is": "final", "date": "2026-01-01"}), e(what="minor", rank=2), e(what="fresh", state={"is": "still open", "date": "2026-12-16"})]}, day)
+        self.assertEqual([x.split(":")[0].split("'")[0].strip() for x in got], ["event 2026-11-10", "XGS", "Sage", "Bare"])
+        self.assertIn("ClearSky", got[1])
+        self.assertEqual(FL.days_since("2025-12", day), 356)
+        self.assertIsNone(FL.days_since("", day))
+
     def test_what_the_writer_of_geothermal_try_5_found(self):
         import build as B
         import run as R

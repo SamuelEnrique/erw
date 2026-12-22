@@ -469,6 +469,40 @@ def comp_gaps(comp):
     return out
 
 
+def days_since(when, today):
+    """Whole days from a date of the store (a day, a month or a year, taken at its end) to today; None for none."""
+    m = re.fullmatch(r"(\d{4})(?:-(\d\d))?(?:-(\d\d))?", str(when or ""))
+    if not m:
+        return None
+    y, mo, d = int(m.group(1)), int(m.group(2) or 12), m.group(3)
+    day = dt.date(y, mo, int(d)) if d else dt.date(y + mo // 12, mo % 12 + 1, 1) - dt.timedelta(days=1)
+    return (today - day).days
+
+
+def look_again(comp, year, today, round_days=300, event_days=30):
+    """Chain 975 (both readers of geothermal try 5: XGS's round of March 2025 told as its latest, with a Series B of February 2026 on an
+    investor's own page; 300 MW of transmission told as it stood on 10 November, overtaken eight days later): the checked cells that time
+    may have overtaken, each with where to look. A filled cell is not a current one. The latest word first in rank, then the oldest."""
+    out = []
+    for c in comp.get("companies") or []:
+        x = c.get("round")
+        if (c.get("status") or {}).get("value") != "Private":
+            continue
+        owner = (c.get("owner") or {}).get("value") or ""
+        where = "the company's own news page" + (f", and the news page of each investor it names ({owner[:140]})" if (c.get("owner") or {}).get("as") == "investors" else "")
+        age = days_since(x.get("date"), today) if cl.filled(x) else None
+        if cl.filled(x) and age is not None and age > round_days:
+            out.append((2, -age, f"{c['name']}: its latest round is of {x['date']}, {round(age / 30.44)} months ago; look for a later one on {where}"))
+        elif not cl.filled(x) and not cl.not_applying(x):
+            out.append((3, 0, f"{c['name']}: no round is held; look on {where}"))
+    for e in (year or {}).get("events") or []:
+        s = e.get("state") or {}
+        age = days_since(s.get("date"), today)
+        if e.get("rank") == 1 and s.get("is") == "still open" and age is not None and age > event_days:
+            out.append((1, -age, f"event {e['date']} {e['what'][:90]!r}: left open on {s['date']}, {age} days ago; look for news of {e.get('parties') or 'its parties'} since that day"))
+    return [t for _, _, t in sorted(out)]
+
+
 def audit():
     """Every list's cells: first-hand and checked, second-hand (from a held report), empty."""
     rows = []
@@ -491,7 +525,7 @@ def audit():
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("command", choices=("check", "sheet", "merge", "audit"))
+    ap.add_argument("command", choices=("check", "sheet", "merge", "audit", "again"), help="again KEY: the checked cells time may have overtaken")
     ap.add_argument("fill", nargs="?")
     ap.add_argument("--marks")
     ap.add_argument("--out")
@@ -505,6 +539,10 @@ def main(argv=None):
             f = lambda t: f"{t[0]} checked, {t[1]} held, {t[2]} none applies, {t[3]} empty"
             print(f"| {n['key']} | {n['companies']} | {f(n['role'])} | {f(n['status'])} | {f(n['owner'])} | {f(n['round'])} | {n['plants'][0]} of {n['plants'][1]} | {n['events'][0]} of {n['events'][1]} | {n['stateless']} |")
         return 0
+    if a.command == "again":
+        lines = look_again(store_companies(a.fill), store_events(a.fill), dt.date.today()) if a.fill else []
+        print("\n".join("- " + x for x in lines) or "nothing to look at again" if a.fill else "a niche's key is needed")
+        return 0 if a.fill else 2
     if not a.fill or not os.path.exists(a.fill):
         print("a fill file is needed")
         return 2

@@ -1,0 +1,13 @@
+- event 2025-07-01 "California's amended Low Carbon Fuel Standard took effect and limits the credits for diese": left open on 2026-03, 266 days ago; look for news of California Air Resources Board since that day
+- event 2026-11 'At the end of November 2026, 1,375,381,367 D4 credits made in 2025 were still unused, alre': left open on 2026-04-01, 265 days ago; look for news of EPA since that day
+- event 2026-02-03 'Treasury and the IRS proposed the rules that carry out the changed clean fuel production c': left open on 2026-09-08, 105 days ago; look for news of Treasury; IRS since that day
+- event 2026-09-08 'The IRS published the 2026 emissions rate table for the 45Z credit, with a safe harbor for': left open on 2026-09-08, 105 days ago; look for news of IRS; Treasury since that day
+- event 2026-09-24 "EIA's yearly count found 19 US plants for renewable diesel and other biofuels able to make": left open on 2026-09-25, 88 days ago; look for news of EIA; Clean Fuels Alliance America since that day
+- event 2026-06-10 'The D4 credit, which biomass-based diesel earns whether made in the US or imported, traded': left open on 2026-10-15, 68 days ago; look for news of EIA since that day
+- event 2025-12 'CVR Energy turned the renewable diesel unit at its Wynnewood, Oklahoma, refinery back to m': left open on 2026-11-03, 49 days ago; look for news of CVR Energy since that day
+- event 2026-03-27 'EPA required 9.07 billion RINs of biomass-based diesel for 2026 and 9.20 billion for 2027,': left open on 2026-11-03, 49 days ago; look for news of EPA since that day
+- event 2026-09-29 'Senators Grassley and Klobuchar proposed (S. 5583) to extend through 2029 a federal credit': left open on 2026-11-09, 43 days ago; look for news of Chuck Grassley; Amy Klobuchar; FutureFuel since that day
+- event 2026-10-14 "LanzaJet's owners and lenders exchanged part of its debt, some convertible notes and prefe": left open on 2026-11-16, 36 days ago; look for news of LanzaJet; LanzaTech; Future Solution Investments since that day
+- event 2026-10-16 'EPA has set no renewable fuel volumes for any year after 2027. It wrote in October 2026 th': left open on 2026-11-18, 34 days ago; look for news of EPA since that day
+- Terviva: its latest round is of 2025-08-04, 17 months ago; look for a later one on the company's own news page, and the news page of each investor it names (Nomura, Idemitsu and Chevron Renewable Energy Group)
+- NXTClean Fuels (was NEXT Renewable Fuels): its latest round is of 2025-12-29, 12 months ago; look for a later one on the company's own news page, and the news page of each investor it names (Sojitz and United Airlines)
