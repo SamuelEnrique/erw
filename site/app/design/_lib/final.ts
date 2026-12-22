@@ -10,7 +10,7 @@ export type Sources = { n: number; by: Record<string, number>; who: Who[] };
 export type Table = [string, string, string, string, string, number];
 export const n0 = (v: number) => Math.round(v).toLocaleString("en-US");
 export const val = (p: Val) => (typeof p === "string" ? p : `${Math.abs(p.v) >= 1000 ? n0(p.v) : Number(p.v.toFixed(2))}${p.u.trim() ? (p.u === "%" ? " percent" : ` ${p.u.trim()}`) : ""}`);
-const BIG = new Set("us eia eia930 caiso ercot spp noaa epa doe ferc lng ppa dam rtm hsl ba da rt uk eu nrc co2 ghg afdc usgs bls bea faa aer aeso cfe ieso ons nve cftc sec phmsa wti rin eqr lmp lcoe pv mw".split(" "));
+const BIG = new Set("us eia eia930 caiso ercot spp noaa epa doe ferc lng ppa dam rtm hsl ba da rt uk eu nrc co2 ghg afdc usgs bls bea faa aer aeso cfe ieso ons nve cftc sec phmsa wti rin eqr lmp lcoe pv mw msha cer aedg aeo afdc aneel atb avert blm boem bpa bsee carb cbecs cec cftc crsp cso czso desnz dosm edf eha esr ev fema fhwa frb gb gfz ghgrp hgl hifld ieo imf irs lbnl lcfs lmop mecs mtlf ncei ngl nhc npd ntd nz oe417 onrr ornl owid padd recs rfs rrc rte sced scb seds snd ssb steo tri usbr uscrn usdm usgs wapa nlr mpp cdr epra ree smard sors ons 4cp rins".split(" "));
 /** a table's name as words, its short names in capitals */
 export const plain = (t: string) => { const w = t.split("_").map((x) => (BIG.has(x) ? x.toUpperCase() : x)); w[0] = w[0][0].toUpperCase() + w[0].slice(1); return w.join(" "); };
 /** What each of ERCOT's stored questions is called for short, and its figure in a sentence. */

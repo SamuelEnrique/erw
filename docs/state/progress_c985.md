@@ -62,3 +62,5 @@ Go on from the last line below.
 - 18:28 UTC (s33037 to s33042): README sections for storage, its owners, the other queues, large loads, industry and AI's appetite added.
 - 18:28 UTC (s33043 to s33048): README sections for one hub, a research card, the bill, one company, policy for one state and data faults added. Next: the last seven subjects (s33049 to s33055), whose pages are placed and not yet looked at.
 - 18:49 UTC (s33049 to s33055): the fourteen pages of the last seven subjects looked at at both widths, mended (the resource map had counted the Great Lakes as land) and passed by AccessLint, tsc and eslint; films next.
+- 19:22 UTC (s33049 to s33055): the last seven subjects filmed, pictured, checked and written up; the checks section brought up to date. Every subject of the launch audit's order now has its directions.
+- 19:23 UTC: a pick list (58 subjects, 116 films) stands at the top of docs/reviews/design-2026-12-21/README.md. What is left is small: gen-a audited again, queue-b filmed again, and a look at the launch audit for a page passed over.

@@ -1,4 +1,4 @@
-# Design directions, chain 985: the home page and Thesis Builder
+# Design directions, chain 985: the home page, Thesis Builder and the pages of the launch audit
 
 Energy Research Warehouse (ERW). For Samuel's pick. Nothing here has landed and nothing here lands without that pick.
 Branch `wip/c985-launch`. The pages are working pages (`site/app/design/`), read by the development server on the old laptop;
@@ -6,6 +6,72 @@ they are in no menu and ask not to be indexed.
 
 Each direction has a picture at 1280 px and one at 390 px (`<name>_1280.png`, `<name>_390.png`) and a ten-second recording at its true
 speed (`<name>.mp4`, 1280 by 800, no sound).
+
+## The pick list
+
+Every subject, its films, and which direction this chain would take. Each row's reasons, figures and weak points are in its section below.
+The subjects follow the order of the launch audit (chain 990).
+
+| Subject | Films | Recommendation |
+|---|---|---|
+| The home page | [home-a](home-a.mp4), [home-b](home-b.mp4), [home-c](home-c.mp4) | B for the first screen. |
+| Thesis Builder | [thesis-a](thesis-a.mp4), [thesis-b](thesis-b.mp4), [thesis-c](thesis-c.mp4) | C. |
+| Research | [research-a](research-a.mp4), [research-b](research-b.mp4) | A for the page, with B's guess offered on the findings that run over years. |
+| Ask | [ask-a](ask-a.mp4), [ask-b](ask-b.mp4) | A. |
+| Grid, the Lower 48 | [grid-a](grid-a.mp4), [grid-b](grid-b.mp4) | A for the page. B would make a good second tab, or a post. |
+| Grid, one grid (ERCOT) | [ercot-a](ercot-a.mp4), [ercot-b](ercot-b.mp4) | A, with B's picture as its second block. |
+| Datacenters | [dc-a](dc-a.mp4), [dc-b](dc-b.mp4) | A as the page, B as the block under it. |
+| Batteries | [bat-a](bat-a.mp4), [bat-b](bat-b.mp4) | A. |
+| Generators | [gen-a](gen-a.mp4), [gen-b](gen-b.mp4) | B as the page's opening, A as the first chart under it. |
+| Price board | [board-a](board-a.mp4), [board-b](board-b.mp4) | A, with B as its second tab. |
+| Storage | [storage-a](storage-a.mp4), [storage-b](storage-b.mp4) | A, with B as its second figure. |
+| Curtailment | [waste-a](waste-a.mp4), [waste-b](waste-b.mp4) | B, with A under it. |
+| Queues | [queue-a](queue-a.mp4), [queue-b](queue-b.mp4) | A, with B under it. |
+| Policy | [policy-a](policy-a.mp4), [policy-b](policy-b.mp4) | A, with B as its second tab. |
+| Map | [map-a](map-a.mp4), [map-b](map-b.mp4) | A as the opening, with B one switch away. |
+| Companies | [firm-a](firm-a.mp4), [firm-b](firm-b.mp4) | B as the page, with A's sentence and field above it. |
+| Battery game | [play-a](play-a.mp4), [play-b](play-b.mp4) | A as the game, B as the version for a reader who wants no clock. |
+| EV game | [ev-a](ev-a.mp4), [ev-b](ev-b.mp4) | A, with B under it. |
+| About | [about-a](about-a.mp4), [about-b](about-b.mp4) | A, with B on the Data and methods page. |
+| Power prices | [prices-a](prices-a.mp4), [prices-b](prices-b.mp4) | A for Power prices, B for "One hub's prices" |
+| ERCOT peak premium | [peak-a](peak-a.mp4), [peak-b](peak-b.mp4) | A, with B under it. |
+| Where power is cheap | [cheap-a](cheap-a.mp4), [cheap-b](cheap-b.mp4) | A, with B as the second look. |
+| Demand growth | [demand-a](demand-a.mp4), [demand-b](demand-b.mp4) | A, with B as the second look. |
+| Supply | [supply-a](supply-a.mp4), [supply-b](supply-b.mp4) | B, with A opened by a tap on the first tank. |
+| Severance tax | [sever-a](sever-a.mp4), [sever-b](sever-b.mp4) | B for the page, A for the way in to it. |
+| What Texas's batteries were awarded | [award-a](award-a.mp4), [award-b](award-b.mp4) | A, with B under it. |
+| Local impact | [impact-a](impact-a.mp4), [impact-b](impact-b.mp4) | A. |
+| Every state | [state-a](state-a.mp4), [state-b](state-b.mp4) | B on the first screen, A when a tile is tapped. |
+| Consumption by sector | [sales-a](sales-a.mp4), [sales-b](sales-b.mp4) | A for the page, B as the second look. |
+| Where and when power is spare | [spare-a](spare-a.mp4), [spare-b](spare-b.mp4) | B, with A under it. |
+| Congestion | [jam-a](jam-a.mp4), [jam-b](jam-b.mp4) | A for the page, B for the trader's tab. |
+| Grid: how clean | [clean-a](clean-a.mp4), [clean-b](clean-b.mp4) | B. |
+| Grid: exchange | [trade-a](trade-a.mp4), [trade-b](trade-b.mp4) | A, with B when a region is tapped. |
+| ERW forecast | [fore-a](fore-a.mp4), [fore-b](fore-b.mp4) | B on the first screen, A when a region is tapped. |
+| Grid: the network | [wire-a](wire-a.mp4), [wire-b](wire-b.mp4) | B, with A as the way in. |
+| Datacenters: grid by grid | [dcg-a](dcg-a.mp4), [dcg-b](dcg-b.mp4) | A for the page, B as the second look. |
+| What a battery saves a customer | [cust-a](cust-a.mp4), [cust-b](cust-b.mp4) | A. |
+| Severance tax for a lease | none drawn | See its section: why nothing was drawn |
+| Map: queues | [qmap-a](qmap-a.mp4), [qmap-b](qmap-b.mp4) | A, with B when a queue is tapped. |
+| Storage: what is running | [stor-a](stor-a.mp4), [stor-b](stor-b.mp4) | A, with B under it. |
+| Storage: who owns it | [own-a](own-a.mp4), [own-b](own-b.mp4) | A. |
+| Queues outside the seven grids | [outq-a](outq-a.mp4), [outq-b](outq-b.mp4) | A. |
+| Large loads: asked or signed | [big-a](big-a.mp4), [big-b](big-b.mp4) | A. |
+| Industry | [ind-a](ind-a.mp4), [ind-b](ind-b.mp4) | B. |
+| AI's appetite | [aiq-a](aiq-a.mp4), [aiq-b](aiq-b.mp4) | A, with B under it. |
+| One hub | [hub-a](hub-a.mp4), [hub-b](hub-b.mp4) | A. |
+| A research card | [card-a](card-a.mp4), [card-b](card-b.mp4) | A for the card, B for a post. |
+| The bill | [bill-a](bill-a.mp4), [bill-b](bill-b.mp4) | A on top, B under it. |
+| One company | [comp-a](comp-a.mp4), [comp-b](comp-b.mp4) | A. |
+| Policy for one state | [stpol-a](stpol-a.mp4), [stpol-b](stpol-b.mp4) | A. |
+| Data faults | [fault-a](fault-a.mp4), [fault-b](fault-b.mp4) | A. |
+| Resource map | [gnd-a](gnd-a.mp4), [gnd-b](gnd-b.mp4) | A. |
+| Ask ERCOT | [askt-a](askt-a.mp4), [askt-b](askt-b.mp4) | A, with B opening under an answer. |
+| Problem sets | [less-a](less-a.mp4), [less-b](less-b.mp4) | A. |
+| The tour | [tour-a](tour-a.mp4), [tour-b](tour-b.mp4) | B for the first screen, with A's line under it. |
+| Data | [tabl-a](tabl-a.mp4), [tabl-b](tabl-b.mp4) | A, with B's sentence on every table. |
+| Terms | [term-a](term-a.mp4), [term-b](term-b.mp4) | B on top, A in place of the table. |
+| Privacy | [priv-a](priv-a.mp4), [priv-b](priv-b.mp4) | A, with B as its picture for "Open a page". |
 
 ## The home page
 
@@ -849,14 +915,129 @@ What the audit found on today's page: a long log and no answer to the one questi
 
 Figures: `learn.json`, as above, from the site's own list of known faults.
 
+## Resource map, two directions (session 33049)
+
+What the audit found on today's page: on a phone the map and its legend come far below the controls. Both directions put the map first at every width.
+
+| | A, "How much is enough?" | B, "Coast to coast." |
+|---|---|---|
+| First screen | The lower 48 in one color, and the share of the land that clears the bar | The sun in color, a line across the country, and the sun and the wind along it |
+| The motion is | The bar rising, the land that falls short going pale | A mark crossing from the Pacific to the Atlantic |
+| Pictures | [1280](gnd-a_1280.png), [390](gnd-a_390.png), [film](gnd-a.mp4) | [1280](gnd-b_1280.png), [390](gnd-b_390.png), [film](gnd-b.mp4) |
+| Strong at | A developer's own question, answered by the reader's own bar | The two resources side by side: the good sun and the good wind are not in one place |
+| Weak at | One resource at a time | Two resources, along one line |
+
+**Recommendation: A.**
+
+Figures: `site/data/design985/ground.json`, by `docs/state/c985/tools/design_ground_data.py`, from the site's own layers of the National Laboratory of the Rockies (sun 1998 to 2016, wind at 100 meters 2007 to 2013), averaged to cells of about 40 km. A cell counts only when its middle is on land by the Census Bureau's outline of the states; the layers reach over the Great Lakes and some coast, and 457 cells of 5,566 were left out for it. The laboratory's notice is kept in the file, as its terms ask.
+
+## Ask ERCOT, two directions (session 33050)
+
+What the audit found on today's page: an empty box and no example answered. Both directions show real answers, stored on 19 October 2026 and graded right; no model was called.
+
+| | A, "Five questions, already answered." | B, "Where did that number come from?" |
+|---|---|---|
+| First screen | A question typing itself, then its answer | The table an answer names, every row a bar |
+| The motion is | One question after another | Two lines closing on the rows the question asks for |
+| Pictures | [1280](askt-a_1280.png), [390](askt-a_390.png), [film](askt-a.mp4) | [1280](askt-b_1280.png), [390](askt-b_390.png), [film](askt-b.mp4) |
+| Strong at | A visitor learns what to ask, and that the page also says no | Trust: the figure can be counted from its rows |
+| Weak at | Looks like many other question boxes | It explains an answer; it does not invite a question |
+
+**Recommendation: A, with B opening under an answer.**
+
+Figures: `askrows.json`, by the same script: the rows were read again from the live set, and all four figures worked out from them agree with the stored answers.
+
+## Problem sets, two directions (session 33051)
+
+What the audit found on today's page: the three copies of a set are hard to tell apart. A gives each set a title, a line and three links.
+
+| | A, "Class is ready." | B, "Try one." |
+|---|---|---|
+| First screen | Ten sets with their three links, and one question worked beside them | One question, and time to think |
+| The motion is | The worked answer being written, set after set | The time running out, then the answer |
+| Pictures | [1280](less-a_1280.png), [390](less-a_390.png), [film](less-a.mp4) | [1280](less-b_1280.png), [390](less-b_390.png), [film](less-b.mp4) |
+| Strong at | A teacher finds a set, its length and its key at once | A student or a visitor is in the middle of a problem in one second |
+| Weak at | A list is a list | A teacher has to look for the list |
+
+**Recommendation: A.** The audit marks "When the grid broke" as not for 4 January; A's list has it, as today's page does, and it is one row to take out. B's film and pictures use a question from that same set (Winter Storm Elliott): if the set waits, B needs another question on its first screen before it is shown.
+
+Figures: `final.json`, by `design_final_data.mjs`, from the dated edition of 21 November 2026, which both name.
+
+## The tour, two directions (session 33052)
+
+What the audit found on today's page: the introduction does not match the sixteen stops, and the start button is far down. Both directions count the stops from the tour's own list and start on the first screen.
+
+| | A, "Ten minutes, sixteen stops." | B, "One number at a time." |
+|---|---|---|
+| First screen | The tour as one line, each stop as wide as its time | One large figure and what it is |
+| The motion is | A mark walking the ten minutes | One figure giving way to the next |
+| Pictures | [1280](tour-a_1280.png), [390](tour-a_390.png), [film](tour-a.mp4) | [1280](tour-b_1280.png), [390](tour-b_390.png), [film](tour-b.mp4) |
+| Strong at | A promise about time, kept in view | Curiosity, and real figures before the first click |
+| Weak at | Says what the stops are, not why to go | Two stops have no figure; and the figures need a refresh by a script |
+
+**Recommendation: B for the first screen, with A's line under it.**
+
+Figures: `final.json`, by `design_tour_facts.mjs`, each read from the file behind another direction of this review, so no figure is typed.
+
+## Data, two directions (session 33053)
+
+What the audit found on today's page: tables under their code names, without a search. Both directions say in a sentence what a row is.
+
+| | A, "Find the table." | B, "What is one row?" |
+|---|---|---|
+| First screen | A search box and the largest tables that match | One table's row in a sentence, and its shelf |
+| The motion is | Five words typing themselves, the list narrowing | One table after another drawn from the gas shelf |
+| Pictures | [1280](tabl-a_1280.png), [390](tabl-a_390.png), [film](tabl-a.mp4) | [1280](tabl-b_1280.png), [390](tabl-b_390.png), [film](tabl-b.mp4) |
+| Strong at | The job most visitors came to do | Learning what a table is before opening it |
+| Weak at | A search needs a word to begin with | Slow for whoever knows the name |
+
+**Recommendation: A, with B's sentence on every table.** The titles here are the tables' code names with the underscores taken out and known short names in capitals; a plain name for each is work for the pages' owner.
+
+Figures: `tables.json`, by `design_final_data.mjs`, from the catalogue by the site's own rule. 655 tables are listed and 536 have a row described in words; only those are shown.
+
+## Terms, two directions (session 33054)
+
+What the audit found on today's page: a table of 588 sources in the middle of the terms. Both directions fold it.
+
+| | A, "Whose data is it?" | B, "The terms, in five sentences." |
+|---|---|---|
+| First screen | A publisher, and what its terms allow | 588 squares in three heaps |
+| The motion is | Through four large publishers | One sentence after another, its squares lit |
+| Pictures | [1280](term-a_1280.png), [390](term-a_390.png), [film](term-a.mp4) | [1280](term-b_1280.png), [390](term-b_390.png), [film](term-b.mp4) |
+| Strong at | The question of whoever wants to reuse a figure | The whole of the terms in under a minute |
+| Weak at | The rest of the terms are in the note | A summary is not the terms, and says so |
+
+**Recommendation: B on top, A in place of the table.**
+
+Figures: `final.json`, as above, by the page's own rule: 483 sources may be shown, 82 are for our own use, 23 wait for permission.
+
+## Privacy, two directions (session 33055)
+
+What the audit found on today's page: no short summary of what is kept, how long and whom to ask. Both directions are that summary, and every line restates one on today's privacy or terms page.
+
+| | A, "What do we keep?" | B, "One visit, written down." |
+|---|---|---|
+| First screen | Six things a visitor may do, and what each leaves | The one line a page view leaves |
+| The motion is | From one action to the next | The day running to midnight, the code deleted, two years passing |
+| Pictures | [1280](priv-a_1280.png), [390](priv-a_390.png), [film](priv-a.mp4) | [1280](priv-b_1280.png), [390](priv-b_390.png), [film](priv-b.mp4) |
+| Strong at | Every case, and how long | The idea that a visit is not a visitor |
+| Weak at | More to read | One case of six |
+
+**Recommendation: A, with B as its picture for "Open a page".**
+
+For Samuel: today's page gives no end date for questions asked, theses, analysis requests and game scores, so A prints "No end date is given today." for them. It also gives no address to write to about privacy; none was made up here. And its text on the reviewer's cookie names a last day, 17 December 2026, that has passed.
+
 ## What was checked on every page
 
 - Stillness with "reduce motion" asked for, a name and a size for every control, one h1, no text under 12 px, no sideways scroll, at 1280 and 390 px:
   `docs/state/c985/tools/still.mjs`, all pass.
-- AccessLint on each page: the faults it found (two button names, one link known only by its color, one name used twice) are mended.
+- AccessLint on each page: the faults it found (two button names, one link known only by its color, one name used twice) are mended. The pages of sessions 33025 to 33055 were each audited with no fault found, except that one (gen-a) was not audited again after its height was changed.
+- Types and lint over every page of `site/app/design`: `tsc` and `eslint`, no error.
 - Hallmark's static lint, on the home and Thesis Builder pages only: its gate on focus rings is waived by the brand, which draws the ring for the whole site (`site/app/tokens.css`).
 - Each film's last frame against its page after the same ten seconds: `docs/state/c985/tools/last_frame.mjs`. It found nothing wrong but one film,
-  Generators B, which stopped a month before its answer; the recorder is mended and that film made again. Home A never stands still, so there only the dots differ.
+  Generators B, which stopped a month before its answer; the recorder is mended and that film made again. Home A never stands still, so there only the dots differ. Two more films, stor-a and big-a, differ from their page by 0.178 percent of the pixels, a little over the tool's limit of 0.15; read by eye they are the same picture, and the cause was not looked for.
+- On a phone the small state tiles of state-b, sales-b and stpol-a are 30 by 32 px; a State list beside them does the same job.
+- The film of queue-b opens with the site's short visitor menu for a moment. That is the site's header, not the design.
 - Not checked: a real phone, a screen reader, a production build (this laptop cannot make one).
 
 ## For Samuel's ruling
