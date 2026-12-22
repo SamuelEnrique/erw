@@ -39,4 +39,5 @@ thing only, step 4's sentences. About 25 minutes.
 At the path your task names. The first line is either `CLEAN` or `N TO MEND` (N a number). Then one numbered entry for each, the most serious first: the
 words, what the report's own table or the passage says (with its number), and the smallest rewording that is true. A claim that cannot be saved: say "take it
 out". Do not list matters of taste, and do not ask for facts the store does not hold. Then one line that names the claims you tried hardest to break and that held.
-Commit nothing. Reply in at most eight lines.
+The file is published with the repository: write no figure of PJM, MISO, NYISO, ISO-NE or SPP in it, not even inside a quotation. Say what the page counts and give
+its address. Commit nothing. Reply in at most eight lines.

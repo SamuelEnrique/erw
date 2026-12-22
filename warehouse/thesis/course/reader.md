@@ -76,6 +76,8 @@ source one a careful investor would not trust?
   stale for that reason alone; say so only if the report hides it.
 - Name any scratch file after your own report and letter ("KEY_a_"), outside the repository's tracked folders. Never use rm with a wildcard. No commit, no push.
 
+Your verdict is published with the repository: write no figure of PJM, MISO, NYISO, ISO-NE or SPP in it, not even inside a quotation; name the page and what it counts.
+
 Never start Python on an empty here-document (`python - <<E` with nothing in it): it does not end, and holds a processor. Put a script
 in a file of your own and run that with `$PY`.
 
