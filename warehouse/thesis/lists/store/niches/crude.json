@@ -12,10 +12,28 @@
  "built": "2026-12-21",
  "own": [
   {
-   "id": "erw:eia_petroleum_trade_weekly|eia:WCREXUS2|flow",
-   "title": "US exports of crude oil, weekly (EIA)",
+   "id": "erw:eia_petroleum_snd_monthly|eia_petroleum_snd:MCREXUS2|exports_per_day",
+   "title": "US exports of crude oil, monthly (EIA)",
    "measure": "crude oil exports, thousand barrels a day",
-   "what": "the crude oil shipped out of the United States to all countries, averaged over the week, in thousand barrels a day"
+   "what": "the crude oil shipped out of the United States to all countries, averaged over the month, in thousand barrels a day"
+  },
+  {
+   "id": "erw:eia_petroleum_exports_by_destination|eia_petroleum_exports:NUS-NJA:EPC0|exports_per_day",
+   "title": "US crude oil exported to Japan, monthly (EIA)",
+   "measure": "crude oil exports to Japan, thousand barrels a day",
+   "what": "the crude oil shipped from the United States to Japan, averaged over the month, in thousand barrels a day"
+  },
+  {
+   "id": "erw:eia_petroleum_exports_by_destination|eia_petroleum_exports:NUS-NNL:EPC0|exports_per_day",
+   "title": "US crude oil exported to the Netherlands, monthly (EIA)",
+   "measure": "crude oil exports to the Netherlands, thousand barrels a day",
+   "what": "the crude oil shipped from the United States to the Netherlands, averaged over the month, in thousand barrels a day"
+  },
+  {
+   "id": "erw:eia_petroleum_exports_by_destination|eia_petroleum_exports:NUS-NKS:EPC0|exports_per_day",
+   "title": "US crude oil exported to South Korea, monthly (EIA)",
+   "measure": "crude oil exports to South Korea, thousand barrels a day",
+   "what": "the crude oil shipped from the United States to South Korea, averaged over the month, in thousand barrels a day"
   },
   {
    "id": "erw:eia_petroleum_trade_weekly|eia:WCRNTUS2|flow",
@@ -25,6 +43,11 @@
   }
  ],
  "near": [
+  {
+   "id": "erw:eia_petroleum_trade_weekly|eia:WCREXUS2|flow",
+   "measure": "crude oil exports, thousand barrels a day",
+   "what": "the crude oil shipped out of the United States to all countries, averaged over the week, in thousand barrels a day"
+  },
   {
    "id": "erw:eia_petroleum_trade_weekly|eia:WCRIMUS2|flow",
    "measure": "US imports of crude oil, weekly, thousand barrels a day",

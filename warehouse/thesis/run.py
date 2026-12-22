@@ -4294,6 +4294,25 @@ def long_span_lead(said, s, log, where):
     return " ".join([new] + sents[1:]).strip() if new else " ".join(sents[1:]).strip()
 
 
+def short_figures(report):
+    """Chain 975 (pellets try 3: "6,822,397,943 kilograms ..., close to 7 million tonnes, worth GBP 1,170,860,389"): a weight in
+    kilograms of a thousand million and more is written in million tonnes, and a sum of money of as many in billions, to the
+    hundredth; the rounder figure beside it then says nothing. The series a chart draws is not touched."""
+    def words(t):
+        n = lambda m: float(m.group(1).replace(",", ""))      # noqa: E731
+        t = re.sub(r"\b(\d{1,3}(?:,\d{3}){3,}) kilograms\b", lambda m: f"{n(m) / 1e9:,.2f} million tonnes", t)
+        t = re.sub(r"(million tonnes[^.;]{0,90}?),? (?:close to|about) \d+ million tonnes,?", r"\1,", t).replace(",.", ".")
+        return re.sub(r"\b((?:USD|GBP|EUR)) (\d{1,3}(?:,\d{3}){3})(?![\d.,]*\d)", lambda m: f"{m.group(1)} {float(m.group(2).replace(',', '')) / 1e9:,.2f} billion", t)
+
+    def walk(x, key=""):
+        if isinstance(x, dict):
+            return {k: (v if k in ("sources", "series", "chart", "table", "url") else walk(v, k)) for k, v in x.items()}
+        if isinstance(x, list):
+            return [walk(v, key) for v in x]
+        return words(x) if isinstance(x, str) else x
+    return walk(report)
+
+
 def cited_ids(report):
     """Every source id a finished report cites: each list under a key named sources, wherever it stands, and the page
     of each Policy action when it is one of the run's sources (an action is cited by its address)."""
@@ -5972,6 +5991,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     # 930's 64 verdicts and held the score down in 46): a lead that only counts its table, a Policy line with no link to
     # the niche and a second telling of one act are taken out here, before the references are read off the report
     report, _, _ = el.take_out(report, {s["id"]: s["url"] for s in r.sources.values()}, log)
+    report = short_figures(report)
     by_id = {s["id"]: s for s in r.sources.values()}
     erw = {e["id"]: e for e in r.erw}
     # chain 950 (mend 5 of the same diagnosis: the money section was named thin or holding the wrong things in 57 of the

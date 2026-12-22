@@ -226,5 +226,35 @@ class TheRows(unittest.TestCase):
         self.assertEqual(SR._value(row, new), row["role"])
 
 
+class TheYearsBefore(unittest.TestCase):
+    """The verdicts of try 3 on uranium, EV charging and pellets."""
+
+    def test_a_large_weight_and_sum_are_written_short(self):
+        import run as RUN
+        t = ("UK customs counted 6,822,397,943 kilograms of wood pellets from the United States in January to October 2026, close to 7 million tonnes, "
+             "worth GBP 1,170,860,389. The mill makes 180,000 tonnes.")
+        out = RUN.short_figures({"timing": {"evidence": [{"text": t, "sources": ["S1"]}]}, "chart": {"unit": "1,170,860,389 kilograms"}})
+        self.assertEqual(out["timing"]["evidence"][0]["text"], "UK customs counted 6.82 million tonnes of wood pellets from the United States in January to October 2026, "
+                                                               "worth GBP 1.17 billion. The mill makes 180,000 tonnes.")
+        self.assertEqual(out["chart"]["unit"], "1,170,860,389 kilograms")
+
+    def test_a_checked_law_from_before_the_year_is_offered_apart(self):
+        class R:
+            def __init__(self):
+                self.sources = {}
+
+            def source(self, url, title, age, passage):
+                self.sources.setdefault(url, {"id": f"S{len(self.sources) + 1}", "url": url, "title": title, "cited": [], "retrieved": ""})["cited"].append(passage)
+                return self.sources[url]["id"]
+        src = [{"url": "https://www.congress.gov/x", "title": "Act", "passages": ["Became law."], "checked": "2026-12-21"}]
+        law = {"date": "2024-05-13", "what": "The Act became law: it bans imports.", "kind": "law, tax guidance or tariff", "rank": 1, "parties": "US Congress", "sources": src,
+               "state": {"what": "In force.", "as_of": "2026-12-01", "url": "https://www.congress.gov/x", "passage": "Became law.", "checked": "2026-12-21"}}
+        minor = dict(law, date="2024-06-01", rank=2)
+        year = dict(law, date="2026-06-01")
+        store, day = {"events": [law, minor, year]}, dt.date(2026, 12, 22)
+        self.assertEqual([e["date"] for e in ev.register(R(), store, day)], ["2026-06-01"])
+        self.assertEqual([e["date"] for e in ev.register(R(), store, day, older=True)], ["2024-05-13"])
+
+
 if __name__ == "__main__":
     unittest.main()

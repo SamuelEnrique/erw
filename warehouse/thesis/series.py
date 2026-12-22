@@ -552,7 +552,7 @@ DERIVED_OK = {
     "eia_petroleum_exports_by_destination": {"exports_per_day": "US exports per day in the month"},
 }
 # chain 975 (session 31010): a unit's code in a table, and the words a report prints for it (the same figure)
-UNIT_WORDS = {"kbbl": "thousand barrels"}
+UNIT_WORDS = {"kbbl": "thousand barrels", "kbbl/d": "thousand barrels a day"}
 # chain 905: tables whose coverage interval names snapshot rows beside yearly ones; only the yearly rows are offered
 YEARLY_ROWS_ONLY = {"iso_queue_snapshot_summary"}
 # Chain 975 (session 31002): a series by the year requests ENTERED a queue is settled only some years later: a request of 2023
