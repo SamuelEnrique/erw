@@ -33,7 +33,7 @@ or four editor's passes have been made on the report. Versions are `docs/state/c
 | Geothermal | written: 7, 7 | edited 22:01 (`geo_agent2.md`): 8, 8, then two confirming readers 7, 7 (29 or 30 searches each): not confirmed | a mend of what the four named, running since 22:10 (`geo_agent3.md`) | | | `geo_agent2.md`, readers' copy `blind/geo_p1.md` |
 | Home solar | written: 8, 7; pass 1: 7, 7 | (made before) | edited 22:07 (`homesolar_agent3.md`): 7, 7 (33 and 36 searches) | editor running since 22:15 (`homesolar_agent4.md`) | | `homesolar_agent3.md`, readers' copy `blind/homesolar_p2.md` |
 | Wood pellets | written: 8, 7; pass 1: 7, 7; pass 2: 7, 7 | (made before) | (made before) | edited 22:17 (`pellets_agent4.md`); two readers running since 22:17 | | `pellets_agent4.md`, readers' copy `blind/pellets_p3.md` |
-| Renewable diesel | written: 8, 7.5; pass 1: 8, 7; pass 2: 7.5, 7 | (made before) | (made before) | editor running since 21:31 | | `biodiesel_agent4.md` being written |
+| Renewable diesel | written: 8, 7.5; pass 1: 8, 7; pass 2: 7.5, 7 | (made before) | (made before) | edited 22:18 (`biodiesel_agent4.md`); two readers running since 22:18 | | `biodiesel_agent4.md`, readers' copy `blind/biodiesel_p3.md` |
 
 Part F: `docs/reviews/review-2026-12-22-thesis-offer.md`, not yet written. Its trial: a writer with no store, on small modular reactors in the US (`docs/state/c995/agent_writer_brief3.md`), running since 21:49; it writes `docs/state/c995/agent/smr_agent.md`, a note beside it and a store at `runs/c995/store/smr_store.md` (outside git).
 <!-- part E table ends -->
@@ -122,3 +122,4 @@ Part F: `docs/reviews/review-2026-12-22-thesis-offer.md`, not yet written. Its t
 | 22:15 | 36079 | Part E. EV fast charging after its first editor's pass, two readers alone: 8 and 7 (30 searches each; no blocking fault; every status right). Its second editor started |
 | 22:17 | 36080 | Part E. Wood pellets' third editor's pass done (349,381 tokens, 46 minutes, 21 searches); two fresh readers started on it |
 | 22:18 | 36081 | Part E. Geothermal's first-pass version read by two confirming readers: 7 and 7 (four readers: 8, 8, 7, 7; none with a blocking fault or a wrong row). The 8 and 8 is not confirmed; the mend that was running was given all four verdicts |
+| 22:18 | 36082 | Part E. Renewable diesel's third editor's pass done (108,797 tokens, 47 minutes, 13 searches); two fresh readers started on it |
