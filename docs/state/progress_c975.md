@@ -5,32 +5,33 @@ by 4 January 2027. Branch `wip/c975-thesis-store` only, worktree `erw-c975`, fro
 `origin/wip/c950-thesis` merged in. Nothing lands from this window and no file under `site/` is changed. Model spend:
 USD 0 (no model API called, no paid report run; the fillers, readers and writers are agents of this session).
 
-**If this window stops here:** (02:05, 22 December) Part A: a mender writes `docs/state/c975/fill/KEY_vN.json` (`mender.md`), a
+**If this window stops here:** (02:14, 22 December) Part A: a mender writes `docs/state/c975/fill/KEY_vN.json` (`mender.md`), a
 fresh second reader marks it (`marks/KEY_vN.json`), `pass.py merge KEY_vN` keeps the right cells; then the key figures go in
 `warehouse/thesis/lists/store/figures.json` and the events a year cannot be told without in `must.json`; `aside.json` holds what a
-report leaves aside and the companies beside the niche. Out now: menders of geo_v2 and of crude_v12, uranium_v12, rng_v12 and
-pellets_v12 (roles that name their assets); second reader of lng_v11. Part B: done. Part C: two readers each on uranium 5, RNG 4 and
-pellets 4 (`reports/KEY_tNb.md`); home solar 3 is being written on copy r17. After those verdicts, and their mends in assembly, a new
-`freeze.sh` and: tc 5, EV 5, curt 5, queue 5, renewable diesel 5, LNG 5 (each the last), crude 4 (its second chart is now net
-imports), geo 3.
+report leaves aside and the companies beside the niche. Out now: menders of geo_v2; of crude_v12, uranium_v12, rng_v12 and pellets_v12
+(roles that name their assets); of uranium_v13 and pellets_v13; of rng_v13 (each then needs a second reader). Part B: done. Part C:
+two readers on home solar 3; being written on copy r18: LNG 5, EV 5, curt 5, queue 5, tc 5, renewable diesel 5. Next, on a new
+`freeze.sh` once their stores are merged: crude 4, uranium 6, RNG 5, pellets 5, geo 3.
 Tests: `bash docs/state/c975/tests.sh`. Push: `bash docs/state/c975/push.sh`. A saved try is re-assembled with
 `docs/state/c975/replay.sh KEY TRY`, which pins the store that try was written from and says when it did not finish.
 
 **Tries and scores** (readers a and b, of 10)
 
-| Niche | t1 | t2 | t3 | t4 |
-|---|---|---|---|---|
-| uranium | rehearsal | 6, 5 | 6, 6 | 6.5, 7 |
+A try counts toward the five when two readers read it: a rehearsal and a report set aside unread do not.
+
+| Niche | t1 | t2 | t3 | t4 | t5 |
+|---|---|---|---|---|---|
+| uranium | rehearsal | 6, 5 | 6, 6 | 6.5, 7 | 6, 7 (SHOW) |
 | lng | rehearsal | 4, 5 | 6, 6 | 6, 6 |
 | geo | rehearsal | 5, 5 | | |
-| rng | rehearsal | 4, 5 | 6, 6 | |
+| rng | rehearsal | 4, 5 | 6, 6 | 6, 6 |
 | tc | rehearsal | 5, 4 (page numbers wrong by my re-assembly) | 6, 6 | 6, 5 |
 | ev | rehearsal | 4, 4 | 6, 6 | 6.5, 6 |
 | curt | rehearsal | 5, 4 (the same) | 6, 6 | 6, 5.5 |
 | queue | rehearsal | 6, 5 | 6, 6 | 6, 6 |
-| pellets | rehearsal | 5.5, 5 | 5, 5 (page numbers from S40 wrong by my re-assembly) | |
+| pellets | rehearsal | 5.5, 5 | 5, 5 (page numbers from S40 wrong by my re-assembly) | 6, 6 |
 | biodiesel | 5, 4 | 6, 6 | written, not read | 6, 6 |
-| crude | 5, 4 | 7, 6.5 | | |
+| crude | 5, 4 | 7, 6.5 | written, not read (its charts changed under it) | |
 | homesolar | 5, 5 | 6, 6 | | |
 
 | UTC | Session | Step |
@@ -50,3 +51,4 @@ Tests: `bash docs/state/c975/tests.sh`. Push: `bash docs/state/c975/push.sh`. A 
 | 01:40 | 31008, 31022 | Verdicts of time to connect 4 (6, 5), queue 4 (6, 6) and home solar 2 (6, 6). Checked and merged: 144 cells of crude, uranium, RNG and EV (the message of commit 6eb32cb469 says 146; 144 is the count). Mended in code with tests, from those verdicts and from the writers of renewable diesel 4 and LNG 4: a deal is told once unless its line says more than the table's row; the year's list holds 16 events; a month that moved otherwise than its year gives the year so far beside it; a count in the millions may be told rounded; an investor cell is no longer cut at a decimal point; one clause is read for one financing. Session 31022 looked for the share of new home solar that is leased and built nothing: California's data bars automated use in its terms, and EIA's owner sheet covers only the companies that file, so a share from it would be false. |
 | 01:52 | 31008, 31023 | Verdicts of LNG 4 and renewable diesel 4: 6 and 6 each. **An error of mine:** the year's list, cut to 16 at 01:33, kept the newest of the first rank, so LNG's year began on 13 July; it is now spread over the quarters and keeps the events `must.json` names (seven niches so far). Also mended in code with tests: a company beside the niche no longer leads its Capital section (reactor makers for uranium, fleet depots for EV); a price that rose in a month of a falling year says so; a sum that counts a grant says so. Second readers: 43 of 45, 41 of 48, 71 of 80, 55 of 60, 27 of 27 and 8 of 9 cells right; the wrong ones went back. Dropped: two events of upgrade costs per grid (a question to Samuel), and one event only the press has. |
 | 02:05 | 31008, 31023 | Kept after a second reader: 205 cells of queue, curtailment, home solar, EV, renewable diesel and LNG; each wrong one went back with the page's own words. Crude 3 was written and is not read: its frame changed under it (the question asks whether exports cover imports, and no chart did; net imports is now the second). Mended in code with tests, from the lists of four writers: a title doubled by its place, a sentence cut for naming a deal's seller, facts told in the past cut as expectations, a lead that passed over an offer in pounds, a private company with "no round found" under its own Capital row, dates said twice. Session 31023 built no table: only 57% of the capacity that left US queues in 2025 carries a date, so a yearly line would be false. |
+| 02:14 | 31008 | Verdicts: uranium 5 (6 and 7, the first SHOW of any reader), RNG 4 (6 and 6), wood pellets 4 (6 and 6). Mended in code with tests, from those six verdicts and home solar's third writer: a law lost the order that waived it when that order was itself an event; a change in brackets was overwritten by the level of the year before (47 percent, 144 MW, printed as 306 MW; caught before any reader); a number cut at its comma in the money lead; two loans of two lenders joined as one; holders whom a page describes and does not name printed as "not disclosed"; a price per short ton now also per metric ton; a week against a week told beside its thirteen weeks; fuel credits that include imports say so; a Fact that stands on its series cites no other page. Uranium's third chart is now the price of enrichment. |

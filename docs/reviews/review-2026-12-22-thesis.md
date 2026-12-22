@@ -2,9 +2,9 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-**Where it stands at 01:52 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
-of them several times. The best now stand at 6.5 and 7, against a bar of 8 and 8, and no reader has yet said "I would forward
-this". This page changes as each part finishes.
+**Where it stands at 02:12 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
+of them several times. No niche has reached the bar of 8 and 8. The best are crude exports (7 and 6.5) and uranium (6 and 7). One
+reader of uranium was the first to say "show it", narrowly; the other did not. This page changes as each part finishes.
 
 **What fifty readings say, in one line:** the rows are nearly all right, and no reader found a storage title or a
 market-report seller. But the page a report cites often holds a bigger fact than the one the report took. Three examples:
@@ -49,23 +49,24 @@ niche the tool has never seen runs from start to end without a person.
 ## Score of each niche
 
 The readers are agents, not people. "Before" is chain 930's best of five tries or fewer. Those reports did not pass
-through the tool's own assembly, so the "Now" scores are the first true ones, and lower. A try counts when a report was written, so "2" holds one rehearsal
-that no reader saw.
+through the tool's own assembly, so the "Now" scores are the first true ones, and lower. The "Tries" column counts the reports that two
+readers read. The rehearsals no reader saw, and two reports set aside because a chart changed under their text, are not in it. By
+that count each niche may have five.
 
 | Niche | Before | Now | Tries | What holds it down |
 |---|---|---|---|---|
-| Uranium and enrichment | 7 and 7 | 6.5 and 7 | 4 | Today's prices stand far from the 2025 averages they belong beside; too many small events; the money section led by reactor makers |
-| LNG export terminals | 6 and 7 | 6 and 6 | 4 | The year's list began in July (my fault, mended); whole bond offerings shown as one part; the EU's ban on Russian LNG missing |
-| Geothermal | 6 and 6 | 5 and 5 | 2 | Its store is being mended: Fervo's costs and contracts, four private rounds |
-| Renewable gas for transport | 6 and 6 | 6 and 6 | 3 | The price of the fuel credit never drawn; supply never set beside what the law requires. Both now in hand |
-| Time to connect to the grid | 6 and 6 | 6 and 5 | 4 | A section of the December law on faster use of existing lines is missing; the law's section on connection is told four to six times; which grids stand behind the wait is not said |
-| EV fast charging | 5 and 5 | 6.5 and 6 | 4 | No use rate or price for the whole country. Paren's free report has both: see the question below |
-| Curtailment, California | 5 and 5 | 6 and 5.5 | 4 | The first open question was false: it says no cause is known for November's rise, and the cited page gives it (full lines). A chart of the causes is now built |
-| Projects that leave the queue | refused | 6 and 6 | 4 | The first half's 245 GW of withdrawals told without its cause; a chart of a flat, noisy line; no chart of yearly withdrawals |
-| Wood pellets | refused | 5 and 5 | 3 | Customs figures by country now drawn, to October 2026; its store is being mended |
+| Uranium and enrichment | 7 and 7 | 6 and 7 (6.5 and 7 the try before) | 4 | The tool dropped the order that waived the new Russia duties, so the law read as in force. That is mended. General Matter's round is only a label on an investor's page; the price of enrichment was not drawn, and now is |
+| LNG export terminals | 6 and 7 | 6 and 6 | 3 | The year's list began in July (my fault, mended); whole bond offerings shown as one part; the EU's ban on Russian LNG missing |
+| Geothermal | 6 and 6 | 5 and 5 | 1 | Its store is being mended: Fervo's costs and contracts, four private rounds |
+| Renewable gas for transport | 6 and 6 | 6 and 6 | 3 | A fall in the credit's price read from one week against one, while the quarter rose; imports counted as made in the US; two deals missing |
+| Time to connect to the grid | 6 and 6 | 6 and 5 | 3 | A section of the December law on faster use of existing lines is missing; the law's section on connection is told four to six times; which grids stand behind the wait is not said |
+| EV fast charging | 5 and 5 | 6.5 and 6 | 3 | No use rate or price for the whole country. Paren's free report has both: see the question below |
+| Curtailment, California | 5 and 5 | 6 and 5.5 | 3 | The first open question was false: it says no cause is known for November's rise, and the cited page gives it (full lines). A chart of the causes is now built |
+| Projects that leave the queue | refused | 6 and 6 | 3 | The first half's 245 GW of withdrawals told without its cause; a chart of a flat, noisy line; no chart of yearly withdrawals |
+| Wood pellets | refused | 6 and 6 | 3 | A price per short ton set against contracts per metric ton (mended in the tool); three buyers' contracts of 2018 never tested against Enviva's bankruptcy |
 | US crude oil exports (new) | none | 7 and 6.5 | 2 | Who stands behind the port projects; the gap between Brent and US crude, now a chart |
 | Home solar after the tax credit (new) | none | 6 and 6 | 2 | A headline on one month (September down 47 percent) when the year so far is 3 percent down; a court ruling told without what it left standing; no permitted source shows the share of leases |
-| Renewable diesel and biodiesel (new) | none | 6 and 6 | 4 | Credits made to November were never set beside what the year requires, though both figures were in the report; imports of biodiesel missing; deal terms dropped. The third report was never read: a chart moved under its text |
+| Renewable diesel and biodiesel (new) | none | 6 and 6 | 3 | Credits made to November were never set beside what the year requires, though both figures were in the report; imports of biodiesel missing; deal terms dropped. The third report was never read: a chart moved under its text |
 
 ## The three new niches, and why
 
@@ -78,17 +79,17 @@ Each was taken from the news of the last twelve months, and each has current pub
 - **Renewable diesel and biodiesel made in the US.** New federal fuel volumes, the small refinery decisions and the rules of
   the 45Z credit all changed its economics this year.
 
-## What the store holds (01:51 UTC, 22 December)
+## What the store holds (02:12 UTC, 22 December)
 
 A cell counts only when a second reader opened its page and marked it right.
 
 | | Now | Still empty |
 |---|---|---|
-| Companies | 386, of which 355 have a status, an owner and a round, or "no round applies" | 31 |
+| Companies | 394, of which 363 have a status, an owner and a round, or "no round applies" | 31 |
 | Plants with an owner | 100 of 101 | 1: Rio Grande LNG, whose partners changed in July 2026 |
-| Events of the year | 744, of which 741 say where they stand now | 3 |
+| Events of the year | 776, of which 774 say where they stand now | 2 |
 
-Among the 355, seven private companies publish no owner. Their cell names the founder and says the shareholders are not
+Among the 363, seven private companies publish no owner. Their cell names the founder and says the shareholders are not
 published. Whether that meets your bar is yours to say.
 
 Most of the empty cells are rounds or owners that only the press tells, or that no page states.
@@ -117,8 +118,9 @@ Most of the empty cells are rounds or owners that only the press tells, or that 
 
 ## Three questions for you
 
-1. **Paren's free quarterly report on EV charging.** It gives the country's use rate and price, which every EV reader asks for. Its terms
-   need permission to reuse the figures. Shall we ask for it? Without it I do not expect EV charging to reach 8.
+1. **Paren's free quarterly report on EV charging.** It gives the country's use rate, which every EV reader asks for. Its terms
+   need permission to reuse the figures. Shall we ask for it? The country's price no longer waits on it: an agent found it in another
+   institute's count (USD 0.545 a kWh, up 2.8 percent), on a page we may cite.
 2. **Two figures from a federal docket about projects in PJM** (USD 44.1 million and 126 MW, in the queue niche). They are a company's own
    words to the regulator, not PJM's data. I left them in. If your rule on PJM's figures covers them, say so and they go.
 3. **What grid upgrades cost the projects that left, against those that stayed.** GridTracker, a research firm, gives it for three grids

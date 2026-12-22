@@ -1,0 +1,101 @@
+{
+ "key": "uranium",
+ "niche": "Uranium and enrichment for US reactors",
+ "geography": "United States",
+ "by": "filler of the cells a second look found poor or out of date (v12)",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Solstice Advanced Materials",
+   "role": {
+    "value": "Runs the uranium conversion plant at Metropolis, Illinois, and owns half of ConverDyn, which sells conversion into uranium hexafluoride to nuclear utilities. The Department of Energy has agreed to share certain costs of expanding the plant.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2064953/000206495326000100/sols-20260930.htm",
+    "said": "the costs of operating its uranium conversion facility in Metropolis (the “Nuclear Facility”) ... The Company owns a 50% interest in ConverDyn, which provides uranium hexafluoride conversion and related services to utilities operating nuclear power plants. ... contamination of properties around the plant by the city of Metropolis, Illinois ... Under the Company’s agreement with the DoE, the DoE has also agreed to share in certain costs in connection with the expansion of our Nuclear Facility.",
+    "publisher": "Solstice Advanced Materials",
+    "as_of": "2026-09-30"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "Uranium Energy Corp",
+   "role": {
+    "value": "Mines uranium in Wyoming at Christensen Ranch (47,964 pounds in the quarter to October 2026, through its Irigaray plant) and in Texas at Burke Hollow (32,435 pounds, through its Hobson plant). It is building a third mine, Ludeman, and preparing a fourth, Sweetwater.",
+    "url": "https://www.uraniumenergy.com/news/releases/index.php?content_id=1147",
+    "said": "its first fiscal quarter ended October 31, 2026 ... Ludeman, our third ISR mine, is under construction, and Sweetwater, our fourth ISR mine and next production platform, is being readied for construction. ... Powder River Basin, Wyoming, Hub-and-Spoke ISR Operations Hub: Irigaray Central Processing Plant (“CPP”); Spokes: Christensen Ranch and Ludeman Christensen Ranch produced 47,964 pounds of precipitated uranium and dried and drummed U3O8 ... South Texas Hub-and-Spoke ISR Operations Hub: Hobson CPP; Spoke: Burke Hollow Burke Hollow produced 32,435 pounds of precipitated uranium and dried and drummed U3O8",
+    "publisher": "Uranium Energy Corp",
+    "as_of": "2026-10-31"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "enCore Energy",
+   "role": {
+    "value": "Owns the Rosita uranium plant in South Texas, with a new satellite at Upper Spring Creek built to feed it, and 70% of the Alta Mesa plant. Alta Mesa's PAA-7 wellfield was finished and shut in August 2026, and another is being built.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1500881/000162828026073447/encr-20260930.htm",
+    "said": "The Company has a 70% interest in the Alta Mesa Central Processing Plant (“CPP”) and Wellfield project ... The Company owns a 100% interest in the South Texas Integrated Projects (Rosita CPP) ... the first phase of construction on the USC - Brown satellite facility was completed. ... the new plant will produce uranium from the first wellfield at the Upper Spring Creek project area. ... Uranium extraction operations have been completed in Wellfield PAA-7. This PAA-7 production area was shut down in August of 2026. ... Wellfield development operations at Alta Mesa PAA-8 are ongoing.",
+    "publisher": "enCore Energy",
+    "as_of": "2026-09-30"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "Cameco",
+   "role": {
+    "value": "Owns 49% of Westinghouse, and 49% of the laser enrichment company GLE with an option to reach 75%. Its two US uranium operations, Crow Butte and Smith Ranch-Highland, are not producing, since a 2016 decision to curtail them.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526439858/d106072dex993.htm",
+    "said": "Cameco also has a 49% interest in Westinghouse Electric Company (Westinghouse) ... Cameco’s operations in the United States, Crow Butte and Smith Ranch-Highland, are not currently producing as the decision was made in 2016 to curtail production and defer all wellfield development. ... GLE is the exclusive licensee of the proprietary Separation of Isotopes by Laser Excitation (SILEX) laser enrichment technology ... Cameco owns a 49% interest in GLE with an option to attain a majority interest of up to 75% ownership.",
+    "publisher": "Cameco",
+    "as_of": "2026-09-30"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "Ur-Energy",
+   "role": {
+    "value": "Mines uranium in Wyoming at Lost Creek, where it is also processed, and at Shirley Basin, which began in April 2026 and sends its uranium to Lost Creek. The two are licensed for 4.2 million pounds a year; contracts from 2026 through 2033 cover 6.4 million pounds.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1375205/000110465926124585/urg-20260930x10q.htm",
+    "said": "At Lost Creek, we extract and process uranium oxide (“U3O8”) at the Lost Creek processing plant ... Our second ISR operation in Wyoming, Shirley Basin is a satellite mine and facility ... We commenced initial operations to extract and capture U3O8 at Shirley Basin in April 2026 and commenced transporting U3O8 from Shirley Basin to Lost Creek for processing in August 2026. ... Our combined licensed capacity at Lost Creek and Shirley Basin totals 4.2 million pounds of U3O8 per year. We currently have multi-year sales agreements with 12 global nuclear energy and trading companies with base delivery commitments of 6.4 million pounds of U3O8 from 2026 through 2033",
+    "publisher": "Ur-Energy",
+    "as_of": "2026-09-30"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "Orano",
+   "role": {
+    "value": "Is developing Project IKE, a uranium enrichment plant at Oak Ridge, Tennessee, meant to start in 2031. The NRC's draft environmental statement, announced on 10 December 2026, recommends a license unless its separate safety review says otherwise; the licensing review should end in mid-2027.",
+    "url": "https://www.orano.group/usa/en/our-news/news-releases/2026/orano-welcomes-nrc-staff-licensing-recommendation-included-in-draft-eis-for-project-ike",
+    "said": "OAK RIDGE, Tenn., Dec. 10, 2026 - Orano announced today that the U.S. Nuclear Regulatory Commission (NRC) has posted its draft Environmental Impact Statement (EIS) for Project IKE, the company’s uranium enrichment facility development in Oak Ridge, Tennessee. ... the staff’s preliminary recommendation is that the NRC issue Orano a license to construct and operate the Project IKE uranium enrichment facility, unless the NRC’s ongoing separate Safety Review mandates otherwise. The NRC’s accelerated licensing review process is expected to conclude in mid-2027. ... to support the beginning of operations in 2031.",
+    "publisher": "Orano",
+    "as_of": "2026-12-10"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  }
+ ],
+ "events": [],
+ "plants": []
+}
