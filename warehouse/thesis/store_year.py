@@ -36,7 +36,7 @@ def share(text, other):
     return len(want & set(_TOK.findall(str(text).lower()))) / len(want) if want else 0.0
 
 
-_HAPPENED = (r"\bbeg[au]n\b|\bstarted\b", r"\bcompleted\b|\bfinished\b", r"\bno decision\b|\bundecided\b|\bnot (?:yet )?decided\b", r"\bresumed\b", r"\brejected\b|\bdenied\b",
+_HAPPENED = (r"\b(?:was|were) (?:held in|vetoed|signed|rejected|withdrawn|tabled|struck down)\b|\bdied in\b", r"\bbeg[au]n\b|\bstarted\b", r"\bcompleted\b|\bfinished\b", r"\bno decision\b|\bundecided\b|\bnot (?:yet )?decided\b", r"\bresumed\b", r"\brejected\b|\bdenied\b",
              r"\bwithdr[ae]wn?\b", r"\bvacated\b", r"\bnot (?:yet )?(?:signed|closed|begun|started|approved|issued|running)\b")
 
 

@@ -838,12 +838,30 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         go = lambda **k: lr.mend(rep(), {"faults": [dict(f, **k)]}, Run(), R.only_confirmed, R.sentences, lambda *_: None)      # noqa: E731
         got, n = go()
         self.assertEqual((got["timing"]["text"]["text"], n), ("Nine US terminals were exporting. Six more are being built.", 1))
+        got, n = go(words="Six more are being built", replacement="Six more US plants are being built.")
+        self.assertEqual(got["timing"]["text"]["text"], "Eleven US terminals were exporting. Six more US plants are being built.")
         self.assertEqual(go(other="ten are US plants")[1], 0)                      # a proof that stands nowhere
         self.assertEqual(go(words="Twelve terminals")[1], 0)                       # words the report does not hold
         self.assertEqual(go(words="The largest is X.")[1], 0)                      # a line the store and the table own
         got, n = go(replacement="About 77 US terminals were exporting.")           # a number no page holds: the sentence goes, not the number stands
         self.assertEqual((got["timing"]["text"]["text"], n), ("Six more are being built.", 1))
         self.assertIn("L1 [timing, stage] Eleven US terminals", lr.message(rep(), src, [{"date": "2026-01", "what": "x", "ids": ["S1"]}]))
+
+    def test_what_the_writer_of_home_solar_try_5_found(self):
+        import run as R
+        a = {"date": "2026-10-01", "company": "Maxwell Power", "kind": "investment commitment to buy battery storage and solar projects", "amount": "800 million USD", "investors": "Fairtide Partners", "sources": ["S1"]}
+        b = {"date": "2026-06-01", "company": "Maxwell Power", "kind": "investment commitment to buy projects", "amount": "750 million USD", "investors": "Fairtide Partners", "sources": ["S2"]}
+        c = {"date": "2026-06-05", "company": "Suniva", "kind": "merger with SUNation Energy, paid in SUNation shares", "amount": "700 million USD", "investors": "SUNation Energy", "sources": ["S3"]}
+        said = {"S1": "Maxwell Power Secures an additional $800 Million from Fairtide Partners, after $750 million in June", "S2": "$750 million commitment"}
+        self.assertEqual(len(R.part_of_larger([a, b], lambda ids: [said[i] for i in ids], lambda *_: None)), 2)
+        said["S1"] = "the $800 million facility, of which $750 million closed in June"
+        self.assertEqual(len(R.part_of_larger([a, b], lambda ids: [said[i] for i in ids], lambda *_: None)), 1)
+        lead = R.lead_of_rows([a, c], lambda *_: None, {})["text"]
+        self.assertIn("Maxwell Power", lead)
+        self.assertNotIn("Suniva", lead)
+        self.assertFalse(SY.told("A bill to extend it, AB 2389, came before the Assembly's tax committee on 27 April 2026.", "The bill to extend it, AB 2389, was held in the Assembly Appropriations Committee on 14 May 2026."))
+        self.assertEqual(SR.owner_words({"owner": "Investors named at its round of January 2022, before its bankruptcy: Magnetar Capital and SJF Ventures", "owner_as": "investors"}),
+                         "Investors named at its round of January 2022, before its bankruptcy: Magnetar Capital and SJF Ventures.")
 
     def test_a_sum_of_two_series_of_notes(self):
         import run as R

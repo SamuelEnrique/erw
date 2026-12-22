@@ -275,6 +275,9 @@ def owner_words(row):
     who = re.sub(r",? (?:is|are) (?:(?:its|the) )?(?:latest |named )?(?:backers?|investors?|shareholders)\b(?: (?:it|the company|its own page) (?:names|named|has announced))?$", "", who)
     who = re.sub(r", an? [^,;]*\bthat (?:backs|owns) it$", "", who)      # "Backed by Vision Ridge Partners, an investment firm that backs it"
     main_ = re.sub(r"\b(?:which|that|who|where|when)\b[^,;]*", " ", re.sub(r"\([^)]*\)", " ", who.split(";")[0]))
+    named_at = re.match(r"(Investors named at [^:]+): (.+)$", who)      # home solar try 5: "Backed by Investors named at its round of January 2022, ...: Magnetar"
+    if named_at:
+        return f"{named_at.group(1)}: {named_at.group(2)}."
     if re.match(r"(?:(?:co-)?(?:founded|built|led|managed|run|controlled|chaired)|(?:majority|jointly|wholly)[ -](?:owned|held|controlled)) (?:by|in)\b", who, re.I):      # GridUnity: "Founded by ...", whose holders no page names
         return who[:1].upper() + who[1:] + "."
     if re.search(r"\b(?:holds?|owns?|leads?|is|are) (?:the |a |an |its |\d)", main_) and not re.match(r"(?:its|a|an|the) [a-z]", who, re.I):

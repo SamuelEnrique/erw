@@ -1860,7 +1860,7 @@ def lead_of_rows(rounds, log, neighbors=None):
     # chain 975 (biodiesel try 2: an equity round led as the largest public award, for a ministry among its seven investors; LNG
     # try 3: notes sold by private placement led as the largest private round): shares are private money, paper is not a round
     paper = re.compile(r"\b(?:notes?|bonds?|loans?|facility|debt)\b", re.I)
-    shares_ = lambda x: re.search(r"\bseries [a-h]\b|\bseed\b|\bequity (?:round|raise|investment|financing|commitments?|and (?:a )?(?:credit|loan|debt))|\bgrowth (?:investment|equity)\b|^investment\b", str(x["kind"]), re.I) is not None      # noqa: E731
+    shares_ = lambda x: re.search(r"\bseries [a-h]\b|\bseed\b|\bequity (?:round|raise|investment|financing|commitments?|and (?:a )?(?:credit|loan|debt))|\bgrowth (?:investment|equity)\b|^investment\b(?! commitment to buy)", str(x["kind"]), re.I) is not None      # noqa: E731
     part_ = re.compile(r"\b(first|second|third|last) part\b", re.I)      # renewable diesel try 5, reader a: a part paid out in the year is money of the year
     public = [x for x in dated if (not re.search(r"\b(?:amended|reduced|cut)\b", str(x["kind"]), re.I) or part_.search(str(x["kind"]))) and not shares_(x) and not private_payer.search(str(x["investors"])) and payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}")]
     replaced = re.compile(r"\b(?:refinanc\w*|amend\w*|redemption|redeem\w*|repurchase|repay\w*)\b", re.I)
@@ -1871,6 +1871,9 @@ def lead_of_rows(rounds, log, neighbors=None):
     cut_rows = [x for x in dated if x not in public and payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}") and (re.search(r"\b(?:reduced|cut|lowered|to a lower)\b", str(x["kind"]), re.I))]
     # chain 975 (renewable diesel try 3: Montana Renewables' reduced loan led twice, as the largest public commitment and as the largest other deal)
     other = [x for x in dated if x not in public and x not in private and x not in cut_rows and (not old_.search(str(x["kind"])) or re.search(r"\bpart(?:ly)?\b|^(?:acquisition|purchase|merger|sale)\b", str(x["kind"]), re.I))]      # LNG try 5: Chart, bought for USD 14.8 billion "debt repayment included"
+    # (home solar try 5: a merger paid in the buyer's shares led over USD 800 million of money in the row above it)
+    cash_ = [x for x in other if not re.search(r"\bpaid in\b.{0,40}\bshares\b", str(x["kind"]), re.I)]
+    other = cash_ or other
     reduced = [x for x in dated if x not in public and payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}") and re.search(r"\b(?:reduced|cut|lowered|to a lower)\b", str(x["kind"]), re.I) and not re.search(r"\b(?:first|second|third|last) part\b", str(x["kind"]), re.I)]      # renewable diesel try 5: the second part of a loan, USD 34 million of 815.8, as the largest commitment
     most_ = lambda rows: max((max(usd_amounts(x["amount"]) or [0]) for x in rows), default=0)      # noqa: E731
     cut_ = of(reduced, "public commitment, which was cut in the year,") if reduced and most_(reduced) > 2 * most_(public) else None      # both EV readers: a guarantee of USD 750 million under a lead of USD 150 million
@@ -4081,7 +4084,7 @@ def window_edge(text, s, log, where):
     holds says where the series begins, in a sentence of its own."""
     pts = [p for p in s.get("points") or [] if p[1] is not None]
     first = str(pts[0][0])[:4] if pts else ""
-    if not first.isdigit() or re.search(rf"\b(?:begins?|starts?|since|from) (?:in )?(?:(?:\d{{1,2}} )?(?:{'|'.join(MONTHS)}) )?{first}\b", text):
+    if not first.isdigit() or re.search(rf"\b(?:begins?|starts?|since|from) (?:only )?(?:in )?(?:(?:\d{{1,2}} )?(?:{'|'.join(MONTHS)}) )?{first}\b", text):
         return text
     if re.search(rf"\bfrom (?:\d{{1,2}} )?(?:[A-Z][a-z]+ )?{first} (?:to|on)\b", text):      # (renewable gas try 5: "from 25 April 2022 to ... . The series begins in 2022.", of a series held from 2013)      # (crude try 4: "of the weeks from May 2022 on. The series begins in 2022.")      # chain 930 (C110): a span stated says where it begins
         return text
@@ -4377,6 +4380,9 @@ def title_direction(title, s, log=None, where=""):
     early = next((m for m in re.finditer(r"\b(?:19|20)\d\d\b", title) if first_y.isdigit() and int(m.group(0)) < int(first_y)), None)
     if not reach and early:
         reach = early
+    # (home solar try 5: "Homes added by companies that file as solar owners", over the count of just those homes)
+    if reach and reach.group(0).lower() == "added by" and re.search(r"\bowned by a company\b", clean(s.get("title", ""))) and re.match(r"\s+compan", title[reach.end():]):
+        reach = None
     # datacenter run 41dc6a: "Approved large loads in ERCOT draw less than their approvals" over a series of the loads'
     # peaks alone: a comparison with a second quantity of the same things (their approvals, its capacity, its target) is
     # one a single series cannot show
@@ -4454,6 +4460,8 @@ def title_direction(title, s, log=None, where=""):
     what = re.sub(r"\s*\([^()]*,[^()]*\)", "", what).strip()
     # chain 975 (uranium and pellets try 0: "... bought by US reactor owners and operators in the year fell in 2025",
     # "Utility wood pellets made in the US in the month was higher"): the title's own month or year stands at its end
+    net_ = re.search(r",? added in the (month|year), net$", what)      # "Homes with solar owned by ..., added in the month, net rose"
+    what = f"Net {net_.group(1)}ly additions of {what[:1].lower() + what[1:net_.start()]}" if net_ else what
     what = re.sub(r" in the (?:month|year)$|, (?:weekly|monthly|yearly)$", "", what).strip()
     be_ = "were" if re.match(r"(?:[A-Za-z-]+ ){0,4}?(?:pellets|services|exports|imports|projects|requests|deliveries|sales|purchases|prices)\b", what) else "was"
     # chain 845 (a reader of nuclear try 4: "... approved in total held level in 2025" is not an English sentence)
@@ -5095,6 +5103,10 @@ def part_of_larger(rounds, texts_of, log):
             # the lenders' facility of up to USD 50 million in December, whose papers tell of both)
             names = [set(re.findall(r"\b[A-Z][A-Za-z]{2,}\b", z["investors"])) - {"Lenders", "Buyers", "Funds", "Not", "Capital", "Management", "Partners", "The"} if isinstance(z.get("investors"), str) else set() for z in (x, y)]
             if all(names) and not names[0] & names[1]:
+                continue
+            # (home solar try 5: Fairtide's USD 800 million "additional" to its 750 million of June: two sums on one page, not a part)
+            both_ = " ".join(texts_of(list(dict.fromkeys([*(y.get("sources") or []), *(x.get("sources") or [])]))))
+            if re.search(r"\b(?:additional|further|another)\s+(?:USD\s*|\$)?" + large, both_, re.I):
                 continue
             if (re.search(small, " ".join(texts_of(y.get("sources") or [])), re.I)
                     or re.search(large, " ".join(texts_of(x.get("sources") or [])), re.I)):
@@ -5962,7 +5974,16 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         if p["status"] == "Public" or not isinstance(got, str) or any(tb.corp_keys(row["company"]) & tb.corp_keys(p["name"]) for row in rounds):
             continue
         row = round_row(p["name"], got, p["sources"])
-        if row and row["date"] >= (dt.date.today() - dt.timedelta(days=365)).isoformat()[:len(row["date"])]:
+        from_ = (dt.date.today() - dt.timedelta(days=365)).isoformat()
+        if row and row["date"] == from_[:7]:
+            # home solar try 5: Haven's round "in December 2025", of 9 December by its page, in a table that starts on the 22nd
+            y_, m_ = int(from_[:4]), MONTHS[int(from_[5:7]) - 1]
+            cell_ = next((str(x_.get("round_date") or "") for x_ in getattr(r, "store_rows", None) or [] if x_["name"] == p["name"]), "")
+            days_ = [int(d_) for t_ in r.texts_of(row["sources"]) for d_ in re.findall(rf"\b(?:{m_}|{m_[:3]})\.? (\d{{1,2}}), {y_}\b", t_)] + ([int(cell_[8:])] if len(cell_) == 10 and cell_[:7] == from_[:7] else [])
+            if days_ and max(days_) < int(from_[8:]):
+                log(f"    capital {p['name']}: its round is of {max(days_)} {m_} {y_}, before the twelve months; no Capital row")
+                continue
+        if row and row["date"] >= from_[:len(row["date"])]:
             rounds.append(row)
             rounds.sort(key=lambda x: x["date"] if isinstance(x["date"], str) else "", reverse=True)
             used.update(row["sources"])

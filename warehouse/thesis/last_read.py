@@ -153,8 +153,8 @@ def mend(report, answer, r, confirmed, sentences, log, sources=None, events=None
             continue
         old = holder[key]
         parts = [old] if key in ("title", "risk", "question", "not_known") else sentences(old)
-        at = next((i for i in range(len(parts)) for j in range(i + 1, len(parts) + 1) if holds(" ".join(parts[i:j]), f["words"])), 0)
-        upto = next((j for j in range(at + 1, len(parts) + 1) if holds(" ".join(parts[at:j]), f["words"])), at + 1)
+        # the fewest sentences that hold the words: a sentence before them is not touched
+        at, upto = next(((i, i + n_) for n_ in range(1, len(parts) + 1) for i in range(len(parts) - n_ + 1) if holds(" ".join(parts[i:i + n_]), f["words"])), (0, len(parts)))
         was, new = " ".join(parts[at:upto]), str(f.get("replacement") or "").strip()
         alone = upto - at == len(parts)
         if new and len(new.split()) > len(was.split()) + 35:
