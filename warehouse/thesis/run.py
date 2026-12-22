@@ -1836,7 +1836,10 @@ def lead_of_rows(rounds, log, neighbors=None):
         if re.search(r"\ba minimum\b", str(x["kind"])) and re.match(r"USD", amount):
             amount = "at least " + amount
         kind = re.sub(r"\s*\(.*?\)", "", str(x["kind"])).split(":")[0]
+        whole_part = re.search(r"\b(first|second|third|last) part\b", str(x["kind"]), re.I)
         kind = re.split(r",(?!\d{3})", kind)[0].strip()      # home solar try 3: "agreements of 38," for 38,706
+        if whole_part and re.search(r"\bloan\b", kind, re.I) and "part" not in kind:
+            kind = f"the {whole_part.group(1).lower()} part of a {kind[:1].lower() + kind[1:]}"
         with_ = re.search(r"\b(?:counted )?together with (an? [^,;()]*\bgrants?\b)", str(x["kind"]), re.I)      # both renewable diesel readers of try 4: USD 47 million of a round and a UK grant, told as the round's
         if with_:
             when += f", a sum that also counts {with_.group(1)}"
@@ -1857,7 +1860,8 @@ def lead_of_rows(rounds, log, neighbors=None):
     # try 3: notes sold by private placement led as the largest private round): shares are private money, paper is not a round
     paper = re.compile(r"\b(?:notes?|bonds?|loans?|facility|debt)\b", re.I)
     shares_ = lambda x: re.search(r"\bseries [a-h]\b|\bseed\b|\bequity (?:round|raise|investment|financing|commitments?|and (?:a )?(?:credit|loan|debt))|\bgrowth investment\b|^investment\b", str(x["kind"]), re.I) is not None      # noqa: E731
-    public = [x for x in dated if not re.search(r"\b(?:amended|reduced|cut)\b", str(x["kind"]), re.I) and not shares_(x) and not private_payer.search(str(x["investors"])) and payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}")]
+    part_ = re.compile(r"\b(first|second|third|last) part\b", re.I)      # renewable diesel try 5, reader a: a part paid out in the year is money of the year
+    public = [x for x in dated if (not re.search(r"\b(?:amended|reduced|cut)\b", str(x["kind"]), re.I) or part_.search(str(x["kind"]))) and not shares_(x) and not private_payer.search(str(x["investors"])) and payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}")]
     replaced = re.compile(r"\b(?:refinanc\w*|amend\w*|redemption|redeem\w*|repurchase|repay\w*)\b", re.I)
     # (nor is a joint venture of two listed companies a round: reader b of home solar try 3, Sunrun and HASI)
     private = [x for x in dated if x not in public and not re.match(r"joint venture\b", str(x["company"]), re.I) and not replaced.search(str(x["kind"])) and (shares_(x) or not paper.search(str(x["kind"])) and (tb.VENTURE.search(str(x["kind"])) or re.search(r"\b(?:private placement|equity (?:round|investment|and (?:a )?(?:credit|loan|debt))|growth investment)\b", str(x["kind"]), re.I)))]
@@ -3830,11 +3834,18 @@ def same_months(text, s, log, where):
     year_, month_ = 100 * (now / was - 1), 100 * (pts[last] / pts[f"{y - 1}-{m:02d}"] - 1)
     # chain 975 (LNG try 4: "sold for somewhat more than a year before", of September alone, in a year whose price stood below the
     # one before): a month that rose in a year that fell says so whatever the size
-    if abs(year_ - month_) < 10 and not (year_ * month_ < 0 and min(abs(year_), abs(month_)) >= 0.95):
+    trough = [pts.get(f"{y - 2}-{k:02d}") for k in run]
+    trough = None not in trough and sum(trough) > 0 and year_ >= 2 and now / sum(trough) <= 0.98
+    if abs(year_ - month_) < 10 and not (year_ * month_ < 0 and min(abs(year_), abs(month_)) >= 0.95) and not trough:
         return text
     how = f"{abs(year_):.0f}% {'above' if year_ > 0 else 'below'}" if abs(year_) >= 0.95 else "level with"
     average = "the average of " if re.match(r"USD", clean(s.get("unit", ""))) else ""      # prices are not added up
-    add = f"Over {MONTHS[run[0] - 1]} to {MONTHS[m - 1]}, {average}{y} stands {how} {'that of ' if average else ''}the same months of {y - 1}."
+    # renewable diesel try 5, reader a ("The trends measure growth from a trough and do not say so"): where the year before last turns the
+    # comparison round, its own size stands beside it
+    prior = [pts.get(f"{y - 2}-{k:02d}") for k in run]
+    back = 100 * (now / sum(prior) - 1) if None not in prior and sum(prior) > 0 else 0
+    two = f" and {abs(back):.0f}% {'above' if back > 0 else 'below'} {'that' if average else 'those'} of {y - 2}" if back * year_ < 0 and abs(back) >= 2 and abs(year_) >= 2 else ""
+    add = f"Over {MONTHS[run[0] - 1]} to {MONTHS[m - 1]}, {average}{y} stands {how} {'that of ' if average else ''}the same months of {y - 1}{two}."
     log(f"    {where}: {add}")
     return text.rstrip() + " " + add
 

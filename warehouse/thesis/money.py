@@ -373,7 +373,9 @@ def by_rule(capital, players=None, looked="", texts_of=None, today=None, log=Non
     # 905: "The rows hold no public money" reads as a machine's). A section with no row at all is the writer's (C98)
     # chain 975 (both crude readers: "No venture or growth round ... was found" two lines above Sixth Street's purchase of over
     # USD 1.5 billion of Kpler's shares): money for a private company's own shares is told by its row, whatever it is called
-    shares_ = re.compile(r"\bshares? by (?:a |an )?new investors?\b", re.I)
+    # (LNG try 5: "No venture or growth round ... was found" after "The largest equity round below is MidOcean Energy's", and over a
+    # row of GHGSat's convertible notes: a private company's equity raise or convertible paper is a round of its own)
+    shares_ = re.compile(r"\bshares? by (?:a |an )?new investors?\b|^equity raise\b|^convertible notes?\b", re.I)
     if rounds and not any(ok and (is_venture(x) or shares_.search(str(x.get("kind") or ""))) for x, ok in zip(rounds, inside)) and not any(_round_told(s, today) for s in sents):
         at = next((j for j, s in enumerate(sents) if _NONE_FOUND.search(s)), None)
         if at is None:

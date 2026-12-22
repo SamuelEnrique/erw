@@ -596,7 +596,7 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertNotIn("public", got)
         self.assertIn("acquisition of Chart Industries by Baker Hughes Company, USD 14.8 billion", got)
         # renewable diesel: the second part of a loan is not the size of the commitment
-        self.assertNotIn("34.0", lead(row("Montana Renewables", "loan, second part, cut from USD 658.0 million and paid out", "34.0 million USD", "U.S. Department of Energy"), row("LanzaJet", "senior secured notes", "10.0 million USD", "FSI")))
+        self.assertIn("The largest public award or loan below is Montana Renewables': the second part of a loan, USD 34.0 million", lead(row("Montana Renewables", "loan, second part, cut from USD 658.0 million and paid out", "34.0 million USD", "U.S. Department of Energy"), row("LanzaJet", "senior secured notes", "10.0 million USD", "FSI")))
         # the leads as leads, an arranger as one, a minimum as one, a whole not yet closed as one
         self.assertIn("in July 2026, led by Centaurus Capital and New System Ventures.", lead(row("LineVision", "Series D", "up to 37.5 million USD", "Centaurus Capital (lead); New System Ventures (lead); National Grid Partners")))
         self.assertIn("at least USD 130 million in July 2026, arranged by Founders First Advisory.", lead(row("WattUp USA", "structured capital facility, a minimum, for fast chargers", "130 million USD", "arranged by Founders First Advisory")))
@@ -631,6 +631,25 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         s = {"unit": "percent", "freq": "annual", "points": [(str(y), v) for y, v in zip(range(2008, 2019), (92.227, 83, 84, 85, 78, 66, 70, 64, 70, 65, 69.9))]}
         self.assertEqual(R.says_high("In 2018 it was 69.9%, against 92.2% in 2008.", s, say, "t"), "In 2018 it was 69.9%, against 92.2% in 2008.")
         self.assertIn("The highest value from 2008 on was 92.2%, for 2008.", R.says_high("In 2018 it was 69.9%.", s, say, "t"))
+
+    def test_no_round_found_is_not_said_over_an_equity_raise(self):
+        import datetime as dt
+        import money as MN
+        src = open(MN.__file__, encoding="utf-8").read()
+        import re as re_
+        rule = re_.compile(re_.search(r'shares_ = re\.compile\(r"(.*?)", re\.I\)', src).group(1), re_.I)
+        for kind in ("equity raise of 2026, commitments closed and pending", "convertible notes", "purchase of shares by a new investor"):
+            self.assertTrue(rule.search(kind), kind)
+        for kind in ("senior secured notes", "term loan", "private offering of convertible senior notes"):
+            self.assertFalse(rule.search(kind), kind)
+
+    def test_growth_from_a_trough_says_so(self):
+        import run as R
+        pts = [(f"{y}-{m:02d}-01", v) for y, v in ((2024, 100), (2025, 80), (2026, 90)) for m in range(1, 10)]
+        s = {"id": "x", "freq": "monthly", "unit": "thousand barrels", "points": pts}
+        self.assertEqual(R.same_months("Output was 90.", s, lambda *_: None, "t"), "Output was 90. Over January to September, 2026 stands 12% above the same months of 2025 and 10% below those of 2024.")
+        up = dict(s, points=[(d, v if not d.startswith("2024") else 70) for d, v in pts])
+        self.assertEqual(R.same_months("Output was 90.", up, lambda *_: None, "t"), "Output was 90.")
 
     def test_the_bound_and_the_day_of_a_round_stay_with_it(self):
         import run as R

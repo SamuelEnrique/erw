@@ -1,8 +1,8 @@
 # Verdict, reader a: "Projects that leave the interconnection queue" (queue_t5b.md)
 
-**NOT YET. 6 of 10.** The facts are unusually clean: of some 60 figures I checked on the cited pages, none was misquoted. But the report does not tell an investor why projects leave, its first trend can be read the wrong way round, and it calls open a question that a page it cites already answers in part.
+**NOT YET. 6 of 10.** The facts are unusually clean: no figure I checked against its cited page was misquoted. But the report does not tell an investor why projects leave, its first trend can be read the wrong way round, and it calls open a question that a page it cites already answers in part.
 
-How I read: 21 December 2026. I opened 57 pages, nearly all of them the report's own sources, plus a few it does not cite. Web search was mostly refused (shared allowance spent). Three searches ran, and two were useful: LandGate and ThinkLabs. So "is there a later round?" is unverified for Nira, GridStrong, Pearl Street and PowerGEM beyond the pages read.
+How I read: 21 December 2026. I opened most of the report's cited pages (long documents by search for the passages at issue) and a few it does not cite. Web search was mostly refused (shared allowance spent). Three searches ran, and two were useful: LandGate and ThinkLabs. So "is there a later round?" is unverified for Nira, GridStrong, PowerGEM and GridCARE beyond the pages read.
 
 ## The seven bar lines
 
@@ -57,7 +57,7 @@ The definition says "often when a study shows its share of grid costs", and no f
 **6. The last twelve months miss what a principal would expect. Should be mended.**
 - 245 GW withdrawn in the first half of 2026, against 283 GW in the first half of 2025 (S26, cited). This is the only 2026 total there is, and it is absent.
 - About 35.8 GW withdrew between 17 and 30 October 2026, 31.2 GW of it in MISO (5 November issue). That is larger than the 30 GW the report gives for early October.
-- Wood Mackenzie bought LandGate, announced on 24 June 2026 (woodmac.com press release; date from the search results). The report lists LandGate as "Owned by Wood Mackenzie" and never says this happened this year. It is a rare exit in this niche and belongs in Capital or Timing.
+- Wood Mackenzie bought LandGate, announced on 24 June 2026 (woodmac.com press release). The report lists LandGate as "Owned by Wood Mackenzie" and never says this happened this year. It is a rare exit in this niche and belongs in Capital or Timing.
 - At fault: search; writer for the first.
 
 **7. Lanyard Power Holdings is padding. Should be mended.**
@@ -116,10 +116,10 @@ Companies:
 - Pearl Street Technologies: right (bought by Enverus, announced 13 March 2025).
 - Nira Energy: right on the May 2025 partnership and the present claims; a later round could not be verified. The report omits that Nira says it has been profitable since 2021 (S47).
 - Tapestry: right in substance; it is "a group within Google", not a subsidiary company.
-- Siemens AG: right on the product; I did not open the page for the listing.
-- GE Vernova: right on the product; no exchange named and the listing page not opened.
-- CAISO: right on the queue and the auction; nonprofit page not opened.
-- ERCOT: right on the counts; nonprofit page not opened.
+- Siemens AG: right (Frankfurt and Xetra, SIE; S50, S51).
+- GE Vernova: right (NYSE: GEV; the row names no exchange).
+- CAISO: right (nonprofit public benefit corporation, S55).
+- ERCOT: right (S4, S56).
 - PowerGEM: right.
 - Paces: right (its news page shows no round after July 2024).
 - GridCARE: right.
