@@ -1,0 +1,22 @@
+{
+ "by": "second reader, rng 3pb",
+ "day": "2026-12-22",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "wrong",
+   "why": "The 2025 figures were not simply published again: the release says OPAL changed its accounting for ITCs and 45Z credits in the third quarter of 2026 and applied it retrospectively to the prior periods presented, which raised Adjusted EBITDA of the third quarter of 2025 by USD 0.7 million and of its nine months by USD 1.2 million."
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "kept": 3,
+ "dropped": [
+  {
+   "id": "e2.state",
+   "claim": "the event \"OPAL Fuels' adjusted earnings for the third quarter of 2025, the quarter it compares 2026 with, add back an expense for renewable energy certificates (RECs) that belonged to the Section 45Z output of the first and second quarters. The note stands under the table of 2025, not of 2026, and does not state the amount apart.\" is done, and nothing later changed it: The figures of 2025 were published again beside those of 2026 in the results of 9 November 2026.",
+   "mark": "wrong",
+   "why": "The 2025 figures were not simply published again: the release says OPAL changed its accounting for ITCs and 45Z credits in the third quarter of 2026 and applied it retrospectively to the prior periods presented, which raised Adjusted EBITDA of the third quarter of 2025 by USD 0.7 million and of its nine months by USD 1.2 million."
+  }
+ ],
+ "pointers": []
+}
