@@ -8,8 +8,8 @@ USD 0 (no model API called, no paid report run; the fillers, readers and writers
 **If this window stops here:** (02:23, 22 December) Part A: a mender writes `docs/state/c975/fill/KEY_vN.json` (`mender.md`), a
 fresh second reader marks it (`marks/KEY_vN.json`), `pass.py merge KEY_vN` keeps the right cells; then the key figures go in
 `warehouse/thesis/lists/store/figures.json` and the events a year cannot be told without in `must.json`. Out now: menders of geo_v2 and
-of homesolar_v13, queue_v12 and curt_v13; the second reader of uranium_v13 and pellets_v13 (after its merge, General Matter's round
-goes out by hand: no page announces one). Part B: done. Part C: twelve readers on `reports/{lng,ev,curt,queue,tc,biodiesel}_t5b.md`.
+of homesolar_v13, queue_v12, curt_v13 and rng_v14 (each then needs a second reader). General Matter's round stays as its investor's
+own page labels it (no page announces it). Part B: done. Part C: twelve readers on `reports/{lng,ev,curt,queue,tc,biodiesel}_t5b.md`.
 Next, on a new `freeze.sh`: RNG 5 (its store is ready), crude 4, uranium 6, pellets 5, geo 3, homesolar 4.
 Tests: `bash docs/state/c975/tests.sh`. Push: `bash docs/state/c975/push.sh`. A saved try is re-assembled with
 `docs/state/c975/replay.sh KEY TRY`, which pins the store that try was written from and says when it did not finish.

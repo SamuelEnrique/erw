@@ -67,16 +67,16 @@
     }
    },
    "owner": {
-    "value": "American Industrial Partners, through its fund AIPCF VIII, since 2024",
+    "value": "American Industrial Partners, a private equity firm, through a fund that held 43.0 percent when Enviva left bankruptcy on 6 December 2024",
     "pages": [
-     "https://americanindustrial.com/portfolio/enviva/"
+     "https://www.sec.gov/Archives/edgar/data/1592057/000110465924128584/tm2430857d1_sc13d.htm"
     ],
-    "said": "Enviva, LLC is a leading producer of industrial wood pellets ... Acquisition Year 2024 Status Current Industry Paper, Packaging, and Forest Products Fund AIPCF VIII",
-    "publisher": "American Industrial Partners",
+    "said": "on December 6, 2024 (the \"Effective Date\"), the Plan became effective ... AIP VIII Cayman GP is a private equity fund affiliated with the private equity firm commonly known as American Industrial Partners. ... Lightship III directly held 32,230,491 shares of Common Stock representing 43.0% of the outstanding Common Stock ... Immediately following the effectiveness of the LLC Conversion, Lightship III directly held the same number of Common Units, which represented the same percentage of then outstanding Common Units.",
+    "publisher": "American Industrial Partners' fund, Schedule 13D (SEC filing)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, pellets_v4",
-     "day": "2026-12-21"
+     "by": "second reader, pellets_v13",
+     "day": "2026-12-22"
     },
     "as": "investors"
    },
@@ -599,18 +599,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Contracted with Enviva's sponsor to take 250,000 tonnes of wood pellets a year for 15 years from 2021, for new biomass power plants in Japan",
+    "value": "Was one of the six customers from which Enviva expected substantially all its revenue in 2023. The contracts with the six covered substantially all the pellets that Enviva then expected to sell.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1592057/000159205719000003/eva-20181231x10k.htm"
+     "https://www.sec.gov/Archives/edgar/data/1592057/000159205723000004/eva-20221231.htm"
     ],
-    "said": "Our sponsor has executed the following take-or-pay off-take contacts to supply new biomass power plants in Japan: ... A 15-year, 250,000 MTPY contact with Sumitomo Corporation commencing in 2021",
-    "publisher": "Enviva Partners, LP (SEC filing)",
-    "read": "2026-12-21",
+    "said": "We expect to derive substantially all our revenues from six customers in 2023, four of which are located in Europe. ... Our contracts with Drax, Lynemouth Power, MGT, Ørsted, Sumitomo, and Mitsubishi, four of which are located in Europe, represent substantially all of our expected product sales volumes in 2023",
+    "publisher": "Enviva Inc. (SEC filing)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, pellets_mend",
-     "day": "2026-12-21"
+     "by": "second reader, pellets_v13",
+     "day": "2026-12-22"
     },
-    "as_of": "2018-12-31"
+    "as_of": "2023-03-01"
    }
   },
   {
@@ -640,18 +640,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Danish power producer whose listed contract with Enviva, 420,000 tonnes a year from 2016, was signed to end in 2026",
+    "value": "Was one of the six customers from which Enviva expected substantially all its revenue in 2023. The contracts with the six covered substantially all the pellets that Enviva then expected to sell.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1592057/000159205719000003/eva-20181231x10k.htm"
+     "https://www.sec.gov/Archives/edgar/data/1592057/000159205723000004/eva-20221231.htm"
     ],
-    "said": "The following table provides an overview of our off-take contracts ... Ørsted Bioenergy & Thermal Power A/S Europe 2016 2026 420,000",
-    "publisher": "Enviva Partners, LP (SEC filing)",
+    "said": "We expect to derive substantially all our revenues from six customers in 2023, four of which are located in Europe. ... Our contracts with Drax, Lynemouth Power, MGT, Ørsted, Sumitomo, and Mitsubishi, four of which are located in Europe, represent substantially all of our expected product sales volumes in 2023",
+    "publisher": "Enviva Inc. (SEC filing)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, pellets_v10",
+     "by": "second reader, pellets_v13",
      "day": "2026-12-22"
     },
-    "as_of": "2018-12-31"
+    "as_of": "2023-03-01"
    }
   },
   {
@@ -681,18 +681,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Japanese trading house that had signed, by the end of 2018, to take 180,000 tonnes of pellets a year from Enviva from 2022 to 2037, and 450,000 more a year for 15 years from a joint venture of Enviva's sponsor",
+    "value": "Was one of the six customers from which Enviva expected substantially all its revenue in 2023. The contracts with the six covered substantially all the pellets that Enviva then expected to sell.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1592057/000159205719000003/eva-20181231x10k.htm"
+     "https://www.sec.gov/Archives/edgar/data/1592057/000159205723000004/eva-20221231.htm"
     ],
-    "said": "The following table provides an overview of our off-take contracts, as well as those of Enviva Holdings, LP and its joint ventures ... Mitsubishi Corporation Japan 2022 2037 180,000 ... Second Hancock JV Mitsubishi Corporation Japan 2022 15 450,000",
-    "publisher": "Enviva Partners, LP (SEC filing)",
+    "said": "We expect to derive substantially all our revenues from six customers in 2023, four of which are located in Europe. ... Our contracts with Drax, Lynemouth Power, MGT, Ørsted, Sumitomo, and Mitsubishi, four of which are located in Europe, represent substantially all of our expected product sales volumes in 2023",
+    "publisher": "Enviva Inc. (SEC filing)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, pellets_v10",
+     "by": "second reader, pellets_v13",
      "day": "2026-12-22"
     },
-    "as_of": "2018-12-31"
+    "as_of": "2023-03-01"
    }
   },
   {

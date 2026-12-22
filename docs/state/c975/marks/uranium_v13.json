@@ -1,0 +1,86 @@
+{
+ "by": "second reader, uranium v13",
+ "day": "2026-12-22",
+ "marks": {
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "wrong",
+   "why": "The page's 17,600 tonnes is an expansion of the late 2000s in a timeline, not the nameplate today: the World Nuclear Association (world-nuclear.org, USA nuclear fuel cycle) says the nameplate was cut to 7,000 tonnes of uranium a year in 2017, with a licence for up to 15,000 at the restart of July 2023."
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "wrong",
+   "why": "The day is not supported: EIA's revision notice for the report (production/annual/includes/revision-notice.php) says this very sentence, 2.1 million pounds against 657,000, was put in on 20 August 2026 as a clarification, so the page does not show that EIA said it on 23 June. The figures themselves are right (Table 3: 2,109 and 657 thousand pounds)."
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": "Note: the report is dated 29 October 2026 on its first page; 30 October is the day in the exchange's address for it."
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}
