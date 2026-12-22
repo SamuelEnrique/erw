@@ -267,6 +267,28 @@ class Course:
         put(full, md.rstrip() + "\n\n" + cc.annex(fig, src, self.values))
         self.log(f"write {n}: clean, {len(fig.get('sums') or [])} sums, {len(fig.get('tables') or [])} series")
 
+    def proof(self, n):
+        """Before two strangers read a version, a third tries its claims against its own tables and passages, and the writer mends it in place
+        (session 31029: curtailment 2 lost both readers on a first-page claim that its own table contradicts). A version already out with its
+        readers is left alone."""
+        said, done = self.v(n, "_proof.md"), self.v(n, "_proof_done.md")
+        if os.path.exists(done) or os.path.exists(self.w(f"read{n}a.md")) or os.path.exists(self.v(n, "_a.md")):
+            return
+        k = f"- the report, with its sums: `{rel(self.v(n, '_full.md'))}`\n- its figures file: `{rel(self.v(n, '_figures.json'))}`\n- the store: `{rel(self.w(f'store{n}.md'))}`; its passages: `{rel(self.w(f'sources{n}.json'))}`\n"
+        if not os.path.exists(said):
+            raise Waiting([self.task(f"proof{n}.md", said, f"Follow `{BRIEFS}/proof.md` whole.\n\n{k}- write: `{rel(said)}`")])
+        first = next((l for l in open(said, encoding="utf-8").read().split("\n") if l.strip()), "").strip(" #*`")
+        if first.upper().startswith("CLEAN"):
+            put(done, "Nothing to mend.\n")
+            return
+        if not re.match(r"\d+ TO MEND", first, re.I):
+            raise Waiting([("mend", rel(said), "its first line is neither CLEAN nor N TO MEND")])
+        raise Waiting([self.task(f"answer{n}.md", done, f"You wrote `{rel(self.v(n, '.md'))}`. A proof reader tried its claims against its own tables and the store's passages: `{rel(said)}`. For each entry, open the table or "
+                                 "the passage and mend the report in place, or keep the words and say why. A rewording keeps the rules of "
+                                 f"`{BRIEFS}/writer.md`: no new figure that is not in the store or a table, no longer than before. A claim mended on the first page is mended in its section too.\n\n{k}"
+                                 f"- the check, clean before you finish: `python {BRIEFS.rsplit('/', 1)[0]}/course_check.py {rel(self.v(n, '.md'))} {rel(self.v(n, '_figures.json'))} {rel(self.w(f'sources{n}.json'))}`\n"
+                                 f"- last of all, write: `{rel(done)}`: one line for each entry, mended or kept and why. About 15 minutes, no search, no commit. Reply in at most five lines.")])
+
     def reads(self, n):
         """The two scores of a version, or the readers' tasks."""
         out, wait = [], []
@@ -297,6 +319,8 @@ class Course:
             self.gather(n)
             self.store(n)
             self.write(n)
+            self.proof(n)
+            self.write(n)      # the version the proof changed is checked again
             got.append(self.reads(n))
             self.log(f"read {n}: " + ", ".join(f"{s:g} {w}" for s, w in got[-1]))
             if all(s >= self.a.bar for s, _ in got[-1]):

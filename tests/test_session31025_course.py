@@ -183,6 +183,15 @@ class TheCourse(unittest.TestCase):
                 put(at("zz_v1_figures.json"), FIG)
                 self.assertEqual(self.step(c)[0][0], "mend")
                 put(at("zz_v1.md"), report())
+                self.assertIn("proof1.md", self.step(c)[0][0])      # its claims against its own tables, before a stranger reads it
+                put(at("zz_v1_proof.md"), "Looks fine.\n")
+                self.assertEqual(self.step(c)[0][0], "mend")
+                put(at("zz_v1_proof.md"), "1 TO MEND\n\n1. most of what\n")
+                self.assertIn("answer1.md", self.step(c)[0][0])
+                put(at("zz_v1.md"), report("It sold 733 MW [S1]."))
+                put(at("zz_v1_proof_done.md"), "1. mended\n")
+                self.assertEqual(self.step(c)[0][0], "mend")      # what the mend changed is checked again
+                put(at("zz_v1.md"), report())
                 two = self.step(c)
                 self.assertEqual(len(two), 2)      # both readers at once, each with a copy that names no version
                 self.assertNotIn("v1", open(os.path.join(co.ROOT, two[0][0]) if not os.path.isabs(two[0][0]) else two[0][0]).read())
@@ -202,6 +211,8 @@ class TheCourse(unittest.TestCase):
                 self.assertIn("mend2.md", self.step(c)[0][0])
                 put(at("zz_v2.md"), report("It sold 120 MW [S1]."))
                 put(at("zz_v2_figures.json"), FIG)
+                self.step(c)
+                put(at("zz_v2_proof.md"), "CLEAN\n")
                 for t in self.step(c):
                     put(t[1], "**SHOW, 8 of 10**\n")
                 got = self.step(c)

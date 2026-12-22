@@ -1,0 +1,30 @@
+{
+ "by": "second reader, diesel 1b",
+ "day": "2026-12-22",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": "The day is that of the trade body's statement, made 'today on EPA's release'; the EPA had announced the plan on 31 August 2026. No later page I opened shows a final rule or a court ruling."
+  },
+  "e2": {
+   "mark": "right",
+   "why": "The table is headed December 2026; the release day, 8 December, is on the outlook's own page (petro_prod.php)."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}
