@@ -2601,7 +2601,7 @@
   },
   {
    "name": "samer",
-   "figure": "30",
+   "figure": "31",
    "what": "the same, rounded for the first page",
    "how": "1000*r-a",
    "in": {
@@ -3211,7 +3211,7 @@
   },
   {
    "name": "waga",
-   "figure": "3.0",
+   "figure": "3.1",
    "what": "what seven new Waga plants could make in a year, million MMBtu",
    "how": "(3*a+2*b+c+d)/1000",
    "in": {

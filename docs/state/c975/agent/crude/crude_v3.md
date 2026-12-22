@@ -15,7 +15,7 @@ Geography United States | written 22 December 2026 | 134 sources cited | every f
 
 6. **Ships and one large trading arm gained more than docks did.** DHT's very large carriers earned USD 167,100 a day on the spot market in the third quarter, 4.3 times [a] the year before [S27]. Over nine months Energy Transfer's crude segment earned USD 354 million more before interest, tax and depreciation: trading brought 365 million more, of which it expects to give back 100 million, and terminals 7 million more [S33]. Enterprise's crude margin rose 2.9% [a] [S42]; Enbridge's Gulf Coast group earned 12.8% [a] less [S30]. The ships trade worldwide, and no group's figure is for docks alone (section 3).
 
-7. **2027 is forecast at a lower price and with more rival oil.** EIA puts the US price at USD 70.94 in the last quarter of 2027 [S14]; oil firms on average expect 79 at the year's end [S4]. A new well in the Permian Basin of West Texas needs 67 on average [S79]. EIA expects Middle East output outside Iran back at its pre-war average by the end of June [S9]. Kpler, leaving Iran out, saw supply close to that level in December [S140]; EIA counted 3.2 million barrels a day shut in for November and does not say whether Iran is in it [S9] (sections 3 and 5).
+7. **2027 is forecast at a lower price and with more rival oil.** EIA puts the US price at USD 70.94 in the last quarter of 2027 [S14]; oil firms on average expect 79 at the year's end [S4]. A new well in the Permian Basin of West Texas needs 67 on average [S79]. EIA expects Middle East output outside Iran back at its pre-war average by the end of June [S9]. Kpler, also leaving Iran out, saw supply close to that in December [S140]; EIA had 3.2 million barrels a day shut in for November and does not say whether Iran is in it [S9] (sections 3 and 5).
 
 [a] marks a figure worked out here from cited figures; beside the name of a row or column it applies to every figure in it. Every such sum is set out at the end.
 
@@ -156,7 +156,7 @@ Volume rose at some docks. Gateway moved 760 thousand barrels a day so far in 20
 
 Source: T1. The yearly rows are sums of EIA's monthly counts from 2015.
 
-EIA lays April's record to the disruption of oil through the Strait of Hormuz [S57]. Exports grew in every year but two of the ten after 2015: 2021 and 2025. From January to September 2026 they came to 1,212.9 million barrels, 13.5% [a] over the 1,068.8 million of the same months of 2025 [T1]. April to June brought 147.6 million barrels [a] more than a year before; the first quarter was little changed and the third was lower. By the Census Bureau's count the crude exported in ten months was worth USD 121.9 billion against 83.7 billion; of the extra 38.2 billion [a], 9.6 billion [a] comes from more barrels and the rest from price [S13].
+EIA lays April's record to the disruption of oil through the Strait of Hormuz [S57]. Exports grew in every year but two of the ten after 2015: 2021 and 2025. From January to September 2026 they were 13.5% [a] above the same months of 2025 [T1]. April to June brought 147.6 million barrels [a] more than a year before; the first quarter was little changed and the third was lower. By the Census Bureau's count the crude exported in ten months was worth USD 121.9 billion against 83.7 billion; of the extra 38.2 billion [a], 9.6 billion [a] comes from more barrels and the rest from price [S13].
 
 The autumn is below last year: 4,098 thousand barrels a day in September against 4,356 thousand [S19]. For October the Census Bureau counts 4,145 thousand against 4,368 thousand, worth 59.7% [a] more [S13].
 
@@ -180,9 +180,9 @@ The autumn is below last year: 4,098 thousand barrels a day in September against
 
 Source: T2. A cargo is counted to the country where it lands, which need not be where it is refined. These six are chosen for their part in the story and are not the six largest.
 
-**The largest swing was Japan's.** From January to September Japan, the Netherlands and South Korea together took 189.3 million barrels [a] more than a year before, more than the whole rise of 144.1 million [a]. Others took less, India above all, by 52.2 million [a] [T2]. By September Japan was down to 379 thousand a day from 1,084 thousand in May [S20].
+**The largest swing was Japan's.** From January to September Japan, the Netherlands and South Korea together took 189.3 million barrels [a] more than a year before, more than the whole rise of 144.1 million [a]. Others took less, India above all, by 52.2 million [a] [T2].
 
-China bought 176.0 million barrels in 2020 and 8.3 million in 2025 [T2]. The last month with a cargo is February 2025 [S21], the month in which it put an extra tariff of 10% on US crude [S97].
+China's last month with a cargo is February 2025 [S21], when it put an extra tariff of 10% on US crude [S97].
 
 ### The price gap
 
@@ -211,19 +211,19 @@ China bought 176.0 million barrels in 2020 and 8.3 million in 2025 [T2]. The las
 | 2025 | 3.58 |
 | 2026, January to November | 9.52 |
 
-| 2026 | Brent over WTI | Brent | WTI |
-|---|---|---|---|
-| January | 6.55 | 66.59 | 60.04 |
-| February | 6.38 | 70.89 | 64.51 |
-| March | 11.75 | 103.13 | 91.38 |
-| April | 17.66 | 117.29 | 99.63 |
-| May | 5.41 | 107.14 | 101.73 |
-| June | 0.83 | 85.63 | 84.81 |
-| July | 3.76 | 83.76 | 79.99 |
-| August | 7.34 | 91.08 | 83.74 |
-| September | 17.06 | 114.16 | 97.10 |
-| October | 21.86 | 123.93 | 102.07 |
-| November | 6.16 | 95.54 | 89.38 |
+| 2026 | Brent over WTI |
+|---|---|
+| January | 6.55 |
+| February | 6.38 |
+| March | 11.75 |
+| April | 17.66 |
+| May | 5.41 |
+| June | 0.83 |
+| July | 3.76 |
+| August | 7.34 |
+| September | 17.06 |
+| October | 21.86 |
+| November | 6.16 |
 
 Source: T3, the mean of the daily differences between EIA's two spot prices; it can differ by a few cents from EIA's own months, used in section 3. Before 2010 every fifth year is given, and 1987, when the count begins.
 
@@ -258,7 +258,7 @@ A wide gap makes US crude cheap to a foreign buyer, before freight. The mean of 
 
 Source: T4, the last weekly count in each period; December 2026 is the week to 11 December. Years before 2019 are chosen.
 
-Commercial stocks stand at 422.5 million barrels, within half a million of where they ended 2025. The reserve fell by 150.1 million [a] over the same time, so almost the whole net draw of the year is the government's.
+Commercial stocks stand within half a million barrels of where they ended 2025. The reserve fell by 150.1 million [a], so almost the whole net draw of the year is the government's.
 
 ## 5. The sum that decides the market
 
@@ -289,7 +289,7 @@ Is there room at the docks, and are there barrels to send?
 
 ### Is there room without them?
 
-**April and May show room for two months, and no more than that.** The Gulf's docks loaded 1,674 thousand barrels a day [a] more in May than in September, and 1,505 thousand [a] more in April. Both are more than Texas GulfLink's 1,000 thousand. May's figure is about Blue Marlin's yearly average under its draft permits, and less than its stated maximum. In one week, to 24 April, the country exported 6,438 thousand a day by EIA's rougher weekly count [S69].
+**April and May show room for two months, and no more than that.** The Gulf's docks loaded 1,674 thousand barrels a day [a] more in May than in September, and 1,505 thousand [a] more in April. Both are above Texas GulfLink's 1,000 thousand; May's is about Blue Marlin's yearly average under its draft permits, and below its stated maximum. In one week, to 24 April, the country exported 6,438 thousand a day by EIA's rougher weekly count [S69].
 
 **The surge went mostly past the largest port.** Take the port's own count from EIA's count for the country:
 
@@ -433,7 +433,7 @@ Of these private data and tool companies, three took outside money in the twelve
 
 **Ships drew money at high prices.** Frontline paid USD 136.0 million a new ship [a] in January. DHT's ten come to USD 136.6 million each [a] in December, with its shares at the value used for a filing fee [S141]. By July a ship nine years old sold for nearly the price of a new one: Frontline got USD 135.0 million each [a] for two of 2017. In January it had sold eight older ones, of 2015 and 2016, for USD 103.9 million each [a].
 
-**New export docks drew one loan facility, from Japan.** The bank's ceiling began at USD 104 million in April. The Commerce Secretary put a deepwater crude export terminal under the trade agreement with Japan, which he did not name, at USD 2 billion [S72]. Without a terminal's charge to load a ship, a new dock's return cannot be worked out here.
+**New export docks drew one loan facility, from Japan.** The bank's ceiling began at USD 104 million in April. The Commerce Secretary put a deepwater crude export terminal under the trade agreement with Japan at USD 2 billion, without its name [S72]. Without a terminal's charge to load a ship, a new dock's return cannot be worked out here.
 
 ## 8. Policy
 
@@ -444,7 +444,7 @@ Of these private data and tool companies, three took outside money in the twelve
 | 1 October 2026 | Air permits for Blue Marlin | Would let it load about 605 million barrels a year, or 1,658 thousand a day [a] [S47]; its stated maximum is higher (section 5) | Still called proposed on 8 December [S145]; for the license see section 5 |
 | 5 November 2026 | Rules for deepwater port applications | Move the work from the Coast Guard to the Maritime Administration [S31] | Proposed; comments due by 4 January 2027 |
 | 24 April 2026 | Ceiling on oil pipeline rates, five years from 1 July 2026 | Producer prices minus 0.55%, where it was plus 0.78% [S71] | In force; petitions for review are pending [S33] |
-| 7 May 2026 | H.R. 8670 | Would ban exports of crude, gasoline and diesel until the war with Iran is over and the Strait of Hormuz open [S66] | In committee; put forward again as an amendment on 18 June [S67]. Bloomberg reported in May 2026 that the President saw no need for curbs on oil exports |
+| 7 May 2026 | H.R. 8670 | Would ban exports of crude, gasoline and diesel until the war with Iran is over and the Strait of Hormuz open [S66] | In committee; offered again as an amendment on 18 June [S67]. Bloomberg reported in May 2026 that the President saw no need for curbs on oil exports |
 | 28 September 2026 | US Treasury General License 46E | Authorizes certain activities with oil from Venezuela [S159] | On the Treasury's list of licenses in force on 22 December |
 | 6 November 2026 | US port fees on Chinese ships | Suspends the action again, so that no ship owes them when it calls to load [S28] | Through 9 January 2027 |
 | 4 February 2025 | China's extra tariff of 10% on US crude | Runs from 10 February 2025 [S97] | A second order covers US goods in general: section 10 |

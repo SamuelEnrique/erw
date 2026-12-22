@@ -2,7 +2,7 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-## Which reports can carry ERW's name on 4 January (kept current; last written 23:23 UTC, 22 December)
+## Which reports can carry ERW's name on 4 January (kept current; last written 23:27 UTC, 22 December)
 
 **The course now is chain 995's, on your word of 22 December.** An agent writes the report from the checked store and our tables, two
 fresh readers judge it, each alone, and an editor who has first read as the next reader will mends it. It goes round until both give 8,
@@ -23,7 +23,7 @@ or four versions have been read. Every version and verdict is kept in `docs/stat
 | Queue withdrawals | 6, 6 | 6.5, 7.5; 7.5, 7.5 | Not at your bar. Both readers of version 2 would show it, and neither found a wrong status or round. Missing: that exits have slowed since June, and the federal orders of June on large loads. Version 3 under way |
 | Crude exports | 7, 6 | 6, 6.5; 7.5, 7 | Not at your bar. Both readers of version 2 would show it. Missing: the rise of imports from Venezuela, and the government's own forecast of when the reserve's oil comes back. Version 3 under way |
 | US diesel exports (new) | never seen | 7, 6.5 | Not yet. One reader of two would show it. No wrong figure or status; it twice says a page gives no date or cause when the page does, and leaves out that world diesel exports recovered in October. Version 2 under way |
-| US coal plants kept open (new) | never seen | version 1 is with its two readers | Not yet read. Our table of plant output now runs to October: over ten months Campbell made 37% less, not the 53% to July, and two of the six plants made more |
+| US coal plants kept open (new) | never seen | 6.5, 6.5 | Not yet. Both readers stopped at one false total: it counts four federal awards, USD 253 million, where its own cited pages give eleven, USD 576 million. The sale of the Pleasants plant is missing, and so is demand, the reason the plants are wanted. No wrong status. Version 2 under way |
 
 - **What the first twelve readings say.** Hardly a figure was wrong. The points went on what the store did not hold (a law of December, a court ruling, a
   young company, a record price) and on what a figure means (the wrong base, unlike margins). Chain 995's first versions stood at 7 to 8, these at 6 to 7.5.
