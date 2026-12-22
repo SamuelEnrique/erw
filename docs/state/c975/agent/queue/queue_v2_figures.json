@@ -817,16 +817,6 @@
    "variable": "capex"
   },
   {
-   "name": "pvcap",
-   "t": "T8",
-   "table": "nlr_atb_electricity_costs",
-   "by": "year",
-   "how": "value",
-   "times": 1,
-   "entity": "nlr_atb_2025:utilitypv:class5:tracking_pv:utility:moderate",
-   "variable": "capex"
-  },
-  {
    "name": "iash",
    "t": "T9",
    "table": "interconnection_agreements_by_grid",
@@ -1689,26 +1679,6 @@
    }
   },
   {
-   "name": "cap10",
-   "figure": "50",
-   "what": "USD million of upgrades at which BPA's 10% charge reaches its cap",
-   "how": "a/(p/c)",
-   "in": {
-    "a": [
-     5,
-     "S69"
-    ],
-    "p": [
-     10,
-     "S69"
-    ],
-    "c": [
-     100,
-     "percent"
-    ]
-   }
-  },
-  {
    "name": "cap20",
    "figure": "25",
    "what": "USD million of upgrades at which BPA's 20% charge reaches its cap",
@@ -1761,22 +1731,6 @@
    }
   },
   {
-   "name": "pvsh",
-   "figure": "46",
-   "what": "percent, the mean quote of withdrawn projects against the modelled cost of a large solar plant",
-   "how": "100*a/b",
-   "in": {
-    "a": [
-     671,
-     "S65"
-    ],
-    "b": [
-     "pvcap",
-     "2025"
-    ]
-   }
-  },
-  {
    "name": "bcmw",
    "figure": "125",
    "what": "MW of Maryland Blue Crab, its solar and its batteries added",
@@ -1819,37 +1773,6 @@
     ],
     "b": [
      "bcmw"
-    ]
-   }
-  },
-  {
-   "name": "bcd",
-   "figure": "80",
-   "what": "USD per kW, the deposit Blue Crab put at risk",
-   "how": "a*1000000/(b*1000)",
-   "in": {
-    "a": [
-     10,
-     "S58"
-    ],
-    "b": [
-     "bcmw"
-    ]
-   }
-  },
-  {
-   "name": "bcds",
-   "figure": "14",
-   "what": "percent, that deposit against the upgrade bill",
-   "how": "100*a/b",
-   "in": {
-    "a": [
-     10,
-     "S58"
-    ],
-    "b": [
-     71.6,
-     "S58"
     ]
    }
   },
@@ -1918,46 +1841,6 @@
    }
   },
   {
-   "name": "gar",
-   "figure": "299,000",
-   "what": "USD per MW by which Gaston's upgrades rose",
-   "how": "(a-b)/c",
-   "in": {
-    "a": [
-     16030381,
-     "S47"
-    ],
-    "b": [
-     9145122,
-     "S47"
-    ],
-    "c": [
-     23,
-     "S47"
-    ]
-   }
-  },
-  {
-   "name": "ber",
-   "figure": "203,000",
-   "what": "USD per MW by which Bethel's upgrades rose",
-   "how": "(a-b)/c",
-   "in": {
-    "a": [
-     38874396,
-     "S47"
-    ],
-    "b": [
-     24649633,
-     "S47"
-    ],
-    "c": [
-     70,
-     "S47"
-    ]
-   }
-  },
-  {
    "name": "bpb",
    "figure": "296",
    "what": "USD per kW, BPA's request G0826 in February 2026",
@@ -2001,38 +1884,6 @@
     "b": [
      "wcap",
      "2025"
-    ]
-   }
-  },
-  {
-   "name": "bpcap",
-   "figure": "18",
-   "what": "USD per kW, BPA's capped charge spread over the 280 MW",
-   "how": "a*1000000/(b*1000)",
-   "in": {
-    "a": [
-     5,
-     "S69"
-    ],
-    "b": [
-     280,
-     "S67"
-    ]
-   }
-  },
-  {
-   "name": "so1",
-   "figure": "20",
-   "what": "requests in South Oregon 1 before the exits",
-   "how": "a+b",
-   "in": {
-    "a": [
-     17,
-     "S67"
-    ],
-    "b": [
-     3,
-     "S67"
     ]
    }
   },
@@ -2193,22 +2044,6 @@
    }
   },
   {
-   "name": "bzask",
-   "figure": "501",
-   "what": "GW of large load in Batch Zero and outside it",
-   "how": "a/1000+b",
-   "in": {
-    "a": [
-     180072,
-     "S9"
-    ],
-    "b": [
-     321.2,
-     "S9"
-    ]
-   }
-  },
-  {
    "name": "bzpk",
    "figure": "35",
    "what": "times Batch Zero stood to the highest summed peak ERCOT has reported for its large loads",
@@ -2221,46 +2056,6 @@
     "b": [
      "llp",
      "2026-11-17"
-    ]
-   }
-  },
-  {
-   "name": "rem",
-   "figure": "2,602",
-   "what": "MW in the removal cases that give a size",
-   "how": "a+b+c+d+e+f+g+h",
-   "in": {
-    "a": [
-     149,
-     "S2"
-    ],
-    "b": [
-     51,
-     "S2"
-    ],
-    "c": [
-     200,
-     "S2"
-    ],
-    "d": [
-     200,
-     "S2"
-    ],
-    "e": [
-     100,
-     "S2"
-    ],
-    "f": [
-     30,
-     "S3"
-    ],
-    "g": [
-     1122,
-     "S4"
-    ],
-    "h": [
-     750,
-     "S25"
     ]
    }
   },
@@ -2457,5 +2252,50 @@
   }
  ],
  "counts": [],
- "answers": []
+ "answers": [
+  {
+   "said": "| PJM's transition groups | Up 25% or more and by over USD 10,000 per MW at Decision Point II",
+   "why": "these are the tests of a tariff as FERC's public order in EL26-39 states them (S47), read there word by word; no queue total, cost average or price of that operator is shown"
+  },
+  {
+   "said": "Two solar projects in PJM's queue were refused the return of USD 44.1 million",
+   "why": "one public order of FERC on two named projects (S55): the deposits and the size are the order's own words; no total or average of that operator is shown"
+  },
+  {
+   "said": "In the last two weeks of October 2026 GridTracker counted 35.8 GW of exits in 204 projects",
+   "why": "35.8 GW and 204 projects are the count of all US queues in S18; that operator's own part, which S18 also gives, is named in words and without its figure"
+  },
+  {
+   "said": "The cited pages do not say what a leaver has spent in all, on land, permits and studies",
+   "why": "searched every source for sunk, spent, write-off, written off, impairment and forfeit: S43 names sunk costs without a figure, S58 and S21 speak of a deposit or security and not of all that was spent"
+  },
+  {
+   "said": "The pages read do not say how much of the 993 GW had begun construction by 4 July 2026",
+   "why": "searched all sources for began or begun construction, started construction, under construction and safe harbor: S114 alone, on the rule and not on a count"
+  },
+  {
+   "said": "| GridUnity | No listing found; ownership not published | Founded by Brian Fitzsimons",
+   "why": "searched the words of every source that names the company for private, public, shareholder, investor and raised: none; S20, S71 and S72 tell the founder and the award"
+  },
+  {
+   "said": "| PowerWorld Corporation | No listing found; ownership not published | Founded in 1996",
+   "why": "searched the words of every source that names the company for private, public, shareholder, investor and raised: none; S84 tells the founders"
+  },
+  {
+   "said": "| GridTracker | No listing found; ownership not published | Run by CS Technology Ventures",
+   "why": "searched the words of every source that names the company for private, public, shareholder, investor and raised: none; S95 and S96 tell the operator"
+  },
+  {
+   "said": "| SunEnergy1 | No listing found; ownership not published | Founded in 2009",
+   "why": "searched the words of every source that names the company for private, public, shareholder, investor and raised: none; S102 tells the founder and S47 and S55 its subsidiaries"
+  },
+  {
+   "said": "None of these pages gives a valuation or a purchase price, so what investors and buyers paid",
+   "why": "searched all sources for valuation, purchase price, valued at, terms and undisclosed: no hit in S5, S20, S35, S36, S38, S49, S50, S52, S61, S111, S115 or S116, which give the size of a round at most"
+  },
+  {
+   "said": "- No total of what developers forfeit in a year, or have written off in queue deposits, was found",
+   "why": "searched all sources for forfeit, write-off, written off, impairment, spend on software, market size and license fee: only the single deposit of S58 and the rule of S21, no total"
+  }
+ ]
 }

@@ -1,57 +1,52 @@
 # Projects that leave the US interconnection queue: who goes, what it costs, and who is left with the bill
 
-Geography United States | written 22 December 2026 | 118 sources cited | every figure is from a cited page or an ERW table; a figure marked [a] is worked out here, and the sum is at the end
+Geography United States | written 22 December 2026 | 111 sources cited | every figure is from a cited page or an ERW table; a figure marked [a] is worked out here, and the sum is at the end
 
 ## 1. The market on one page
 
-1. **In 2025 about 14 GW left the queue for each GW that reached operation [a].** Berkeley Lab puts the year's withdrawals at 756 GW, against 603 GW of new requests and 53 GW of plants that began operating [T1][S43]. The 756 GW is an estimate, because many operators give no date for a withdrawal. A second counter shows the outflow slowing, to 245 GW in the first half of 2026 from 283 GW a year before [S34]. (Sections 5 and 6)
-2. **Stricter entry rules now thin a class before its studies begin.** In California 541 requests were filed in 2023. Developers then had to file again and pass a scoring, and 145 went on to study [S119]. Of all US capacity requested in 2023, 64.3% was gone by the end of 2025, about the share that the class of 2017 had lost by then [T1]. Classes after 2020 are not settled. (Sections 3 and 5)
-3. **Projects that left had been quoted 3.5 times the connection cost of those that finished their studies [a].** The means are USD 671 and USD 194 per kW, in five areas outside the regional grid operators [S65]. A quote is not a final cost: most of it is for the wider network, and that part is often paid back over up to 20 years, but only to a project that is built [S65]. Cost is a strong reason to go, but projects with low quotes leave too. (Section 4)
-4. **Under the national rule it costs far less to leave than to fund the upgrades, but deposits can change that.** For a 100 MW project at the leavers' mean quote the network part is about USD 57 million, and the rule's charges run from USD 2.9 million to USD 11.4 million by stage [a]. Two solar projects in PJM's queue were refused USD 44.1 million, or USD 175 per kW [S55][a]. (Section 4)
-5. **An exit can move the bill to whoever stays.** One 280 MW request in Oregon carried USD 83 million of upgrades in February 2026 and USD 1,540 million in September, after the others at the same point on the grid had left [S66][S67]. It is a single case, not a rate, and the operator's estimates are not binding. (Section 4)
-6. **The new law puts a price known in advance before the penalty for leaving.** An act of December 2026 has regional grid operators publish a fixed fee per MW, set one decision point, and penalize those that withdraw after they know their full cost [S10]. It does not reach the areas of finding 3. Under the present rules federal regulators gave no relief in the eight decided cases told here, all from the queue of one operator, PJM. (Sections 3 and 9)
-7. **Two dates press on the next exits.** In Texas 344 large loads, for 180.1 GW, may leave or shrink ERCOT's one-time study until 29 January 2027 and get their security back, less what they owe [S8][S9]. Solar and wind projects not begun by 4 July 2026 must be in service by the end of 2027 to earn their tax credits; 993 GW of them stood in the queue at the end of 2025 [S114][a]. What counts as begun is less settled since a court struck down the tax agency's notice on it in June. Clifford Chance, a law firm, wrote in September 2026 that the time to appeal had passed without an appeal. (Sections 6 and 9)
-
-[a] Worked out here from the cited figures. Every such sum is set out at the end.
+1. **In 2025 about 14 GW left the queue for each GW that reached operation [a].** Berkeley Lab puts the year's exits at 756 GW, against 603 GW of new requests and 53 GW that began operating [T1][S43]. The 756 GW is an estimate, because many exits carry no date. A second counter shows the outflow slowing, to 245 GW in the first half of 2026 from 283 GW a year before [S34]. (Sections 5 and 6)
+2. **In California stricter entry rules thinned a class before its study began.** Of 541 requests filed in 2023, 145 went on to study after a new filing and a scoring [S119]. Of all US capacity requested in 2023, 64.3% was gone by the end of 2025, about the share that the class of 2017 had lost by then [T1]. The class of 2023 is not settled yet. (Sections 3 and 5)
+3. **Projects that left had been quoted 3.5 times the connection cost of those that finished their studies [a].** The means are USD 671 and USD 194 per kW, in five areas outside the regional grid operators [S65]. Most of a quote is for the wider network, and that part is often paid back over up to 20 years, but only to a project that is built [S65]. Projects with low quotes leave too. (Section 4)
+4. **Under the national rule it costs far less to leave than to fund the upgrades, but deposits can change that.** For a 100 MW project at the leavers' mean quote the network part is about USD 57 million, and the rule's charges run from USD 2.9 million to USD 11.4 million by stage [a]. Two solar projects in PJM's queue were refused the return of USD 44.1 million, or USD 175 per kW [S55][a]. (Section 4)
+5. **An exit can move the bill to whoever stays.** One 280 MW request in Oregon carried USD 83 million of upgrades in February 2026 and USD 1,540 million in September, after the others at the same point on the grid had left [S66][S67]. It is a single case, and the estimates are not binding. (Section 4)
+6. **The new law puts a price known in advance before the penalty for leaving.** An act of December 2026 has regional grid operators publish a fixed fee per MW, set one decision point, and penalize those that withdraw after they know their full cost [S10]. It does not reach the areas of finding 3. Under the present rules regulators gave no relief in the eight decided cases told here, all from one operator's queue, PJM's. (Sections 3 and 9)
+7. **Two dates press on the next exits.** In Texas 344 large loads, for 180.1 GW, may leave or shrink ERCOT's one-time study until 29 January 2027 and get their security back, less what they owe [S8][S9]. Solar and wind projects not begun by 4 July 2026 must be in service by the end of 2027 to earn their tax credits; 993 GW of them stood in the queue at the end of 2025 [S114][a]. What counts as begun is less settled since a court struck down the tax agency's notice on it in June. (Sections 6 and 9)
 
 ## 2. What the report covers
 
-A power plant, a battery or a very large consumer that wants to join the US transmission grid files a request with the grid's operator and waits in a line, the interconnection queue. This report follows the requests that leave the line without being built.
+A power plant, a battery or a very large consumer that wants to join the US transmission grid files a request with the grid's operator and waits in a line, the interconnection queue. This report follows the requests that leave it unbuilt.
 
 | Step | What happens | Who does it |
 |---|---|---|
 | Request | The developer files its site, size and models and pays a deposit; some operators score requests at the door | Developers such as RWE Americas, SunEnergy1 and Oklo; site data from LandGate, Paces and Nira Energy |
 | Cluster study | The operator studies a group of requests together and gives each a share of the upgrades | Operators such as CAISO, the Bonneville Power Administration (BPA) and PJM, with software from PowerGEM, Siemens and others |
-| Restudy | The group is studied again after some have left | The same |
-| Facilities study | The upgrades are designed and priced for each project | The operator and the transmission owner |
+| Restudy, then facilities study | The group is studied again after some have left; then the upgrades are designed and priced for each project | The operator and the transmission owner |
 | Signed agreement | The developer commits to pay for its upgrades | Both sides |
 | Exit | The developer withdraws, or the operator removes the request | Either side; the rules are set or approved by the Federal Energy Regulatory Commission (FERC), and for loads in Texas by the state commission |
 
 Terms used below:
 
 - **Withdrawal**: any exit before operation, chosen or forced. Most counts do not separate the two.
-- **Cluster**: a group of requests studied together.
 - **Connection cost**: all that a study quotes to a project. It has two parts: the works at its own point of connection, and **network upgrades**, the works on the wider grid.
-- **Readiness deposit** or **security**: money posted to stay in the line, part or all of which may be lost on leaving.
-- **Withdrawal penalty**: a charge for leaving that rises with the stage of study.
+- **Readiness deposit** or **security**: money posted to stay in the line, part or all of which may be lost on leaving. A **withdrawal penalty** is a charge for leaving that rises with the stage of study.
 - **Decision point**: the day by which a developer must post more money or go.
 - **Large load**: a big consumer such as a data center. In Texas the line is 75 MW [S21].
 
-Out of scope: small plants joining local networks, other countries, and the queue totals of five regional operators (PJM, MISO, NYISO, ISO-NE and SPP). Those five are inside every US total here, and single projects in them appear where a public order of FERC describes them.
+Out of scope: small plants joining local networks, other countries, and the queue totals of five regional operators (PJM, MISO, NYISO, ISO-NE and SPP). The five are inside every US total, and single projects in them appear where a public order of FERC describes them.
 
 ## 3. Three ways out of the queue
 
-One word, withdrawal, covers three different things, and a national total mixes them.
+One word, withdrawal, covers three things, and a national total mixes them.
 
-**The developer chooses to go.** Berkeley Lab names the likely reasons for the exits of 2025 without a count for each: larger deposits and penalties, stricter tests to go on, dear upgrades where the grid is short, barriers to wind permits, market conditions, and federal tax credits about to expire [S43]. In the last two weeks of October 2026 GridTracker counted 35.8 GW of exits in 204 projects, most of it from a study group of the Midcontinent ISO (MISO) that had just learned its upgrade shares [S18]. The dearer the project there, the likelier it was to go, yet some cheap ones left and a few very dear ones stayed.
+**The developer chooses to go.** Berkeley Lab names the likely reasons for the exits of 2025 without a count for each: larger deposits and penalties, stricter tests to go on, dear upgrades where the grid is short, barriers to wind permits, market conditions, and federal tax credits about to expire [S43]. In the last two weeks of October 2026 GridTracker counted 35.8 GW of exits in 204 projects, most of it from a study group of the Midcontinent ISO (MISO) that had just learned its upgrade shares [S18]. The dearer the project there, the likelier it was to go, yet some cheap ones left and a few very dear ones stayed [S18].
 
-**The rules shut it out.** This can happen at the door. CAISO, the California operator, made its class of 2023 file again under new rules and then scored what came in. Of 541 requests for 347 GW, 255 were filed again, 177 passed the scoring, and 145, for 68 GW, went on to study [S119]. So 396 requests, or 73%, were gone before any study began [a][S119], some of them by the developer's choice not to file again. In PacifiCorp's newest group 19 of 119 requests had withdrawn before they appeared in the queue data [S46][a].
+**The rules shut it out.** This can happen at the door. CAISO, the California operator, made its class of 2023 file again and then scored what came in. Of 541 requests for 347 GW, 255 were filed again, 177 passed the scoring, and 145, for 68 GW, went on to study [S119]. So 396 requests, or 73%, were gone before any study began [a][S119], some of them by the developer's choice not to file again. In PacifiCorp's newest group 19 of 119 requests had withdrawn before they appeared in the queue data [S46][a].
 
-It can also happen later. In spring 2026 PJM closed its old queue, and the projects in it had to apply again by 27 April [S34]. GridTracker calls most of the May wave administrative for that reason. The clean-out was still less than half of the 144 GW that left in April and May, in 807 projects [S34]. Two other causes were study groups of MISO and of the Southwest Power Pool, the second leaving once it saw its results [S34]. In Los Angeles the city's utility itself withdrew 12 of the 27 projects that left its queue in one GridTracker report, which usually means a missed requirement [S28].
+It can also happen later. In spring 2026 PJM closed its old queue, and the projects in it had to apply again by 27 April. GridTracker calls most of the May wave administrative for that reason. Yet the clean-out was less than half of the 144 GW that left in April and May. The other causes were study groups of MISO and of the Southwest Power Pool, the second leaving once it saw its results [S34].
 
 **The record catches up.** GridTracker's count for two weeks of August 2026, 55.5 GW in 179 projects, was the second largest of the year to that date [S28]. Los Angeles, with 27 projects and 14.8 GW, was a late record: 24 had left between February and June. BPA's part was larger, 24.7 GW in 58 projects, all from its first group study [S28]; BPA had finished on 14 August its check of the papers that show who is ready to go on [S110]. A list can turn the other way too. In November GridTracker counted 9 more BPA withdrawals, for 3.07 GW, and 32 BPA requests back in active status, without saying which [S46].
 
-Most exits come early, and most are solar and batteries. Of the requests that the lab could date as withdrawn in 2025, 1,080 were solar, 642 batteries, 416 solar with batteries, 192 wind and 54 gas, so solar and batteries made up 90% of these five kinds [S43][a]. These are requests, not capacity. Most came in the cluster study, though the lab knows the stage for only 47% of withdrawn requests [S43]. Late exits still happen: in ERCOT's autumn update 11 projects that left, for 3.0 GW, had signed agreements [S46].
+Most dated exits are solar and batteries. Of the requests that the lab could date as withdrawn in 2025, 1,080 were solar, 642 batteries, 416 solar with batteries, 192 wind and 54 gas, so solar and batteries made up 90% of these five kinds [S43][a]. These are requests, not capacity. Late exits still happen: in ERCOT's autumn update 11 projects that left, for 3.0 GW, had signed agreements [S46].
 
 ### The contested exits
 
@@ -69,9 +64,9 @@ All nine cases below arose in PJM's process, so they show how one operator's rul
 | 17 December 2026 | Lanyard Power's Morgantown, 1,122 MW of batteries | To undo a removal, or a waiver | Denied [S4] |
 | Open | Current Hydro, four projects | To undo removals | Complaint of 1 September; no decision seen on the pages read [S26] |
 
-The removals turned on paperwork and models, not on cost: a transformer rating, stability data, proof of site control. FERC held to one chance to correct an application [S25]. The removal cases that give a size add up to 2,602 MW [a]. In each decided removal case FERC noted that the developer may correct the faults and apply to the next cycle [S2][S3][S4][S23][S25]. Oklo told investors in November that its project was an early-stage one, separate from its planned campus in Ohio [S105].
+The removals turned on paperwork and models, not on cost: a transformer rating, stability data, proof of site control. FERC held to one chance to correct an application [S25]. In each decided removal case FERC noted that the developer may correct the faults and apply to the next cycle [S2][S3][S4][S23][S25].
 
-On the money, FERC said in the Murphy and Bells case that deposits shield other developers from the costs of an exit [S55]. In the Gaston and Bethel case it said that the two had chosen to stay, knowing the risks [S47].
+FERC said in the Murphy and Bells case that deposits shield other developers from the costs of an exit [S55]. In the Gaston and Bethel case it said that the two had chosen to stay, knowing the risks [S47].
 
 ## 4. What leaving costs one project
 
@@ -92,13 +87,13 @@ Network upgrades were 85% of the total in those years, over all projects, and th
 
 Four cautions. The 85% is one share for all projects; the lab finds it greater among withdrawn projects than among completed ones, so the first column is, if anything, low and the last high. The national charge is the greater of these sums and the study deposit, and it is owed only where the exit has a material impact on others in the cluster [S30]. The figures are quotes, not payments: those who leave generally do not pay the full cost, though study and milestone fees already paid are typically not returned [S65]. And PacifiCorp's projects weigh most in the means, while areas differ: for projects with completed studies the mean was USD 56 per kW at BPA and USD 497 at Duke Energy Carolinas [S65].
 
-At the leavers' mean quote a project must fund USD 47.7 million more than at the mean of completed projects [a]. A charge of 5% to 20% is small beside that gap. BPA's own charge is smaller still for large bills: it is capped at USD 5 million for the present group, a sum that the 10% charge reaches at USD 50 million of network upgrades and the 20% charge at USD 25 million [S69][a].
+At the leavers' mean quote a project must fund USD 47.7 million more than at the mean of completed projects [a]. A charge of 5% to 20% is small beside that gap. BPA caps its own charge at USD 5 million for the present group, which a 20% charge reaches at USD 25 million of network upgrades [S69][a].
 
-For scale, the average installed cost of US wind projects completed in 2025 was USD 2,096 per kW in dollars of 2025 [T7]. The leavers' mean quote is 32% of that and the completed projects' mean is 9% [a]. Against a national laboratory's modelled cost of a large solar plant for 2025, USD 1,465 per kW in dollars of 2023, the leavers' quote is 46% [T8][a]. These are not sums to add: the samples and dollar years differ, part of the quote may come back, and an installed cost may already hold some connection cost.
+For scale, the average installed cost of US wind projects completed in 2025 was USD 2,096 per kW in dollars of 2025 [T7]. The leavers' mean quote is 32% of that and the completed projects' mean is 9% [a]. Samples and dollar years differ, and an installed cost may already hold some connection cost, so the two are not to be added.
 
 ### Where the developer does not pay for the network
 
-In ERCOT generators do not pay for network upgrades. The operator connects them under an approach called connect and manage, which Berkeley Lab calls one likely reason for the higher rate of signed agreements there [S43]. ERCOT also has the lowest exits of the regions in section 6: of the capacity requested from 2011 to 2018, 52.7% has withdrawn and 29.7% operates, against 70.2% and 16.8% for the United States [T1][a]. The lab ties the approach to agreements, not to exits, and ERCOT differs from other grids in more than this.
+In ERCOT generators do not pay for network upgrades. Berkeley Lab calls this approach, connect and manage, one likely reason for the higher rate of signed agreements there [S43]. ERCOT also has the lowest exits of the regions in section 6: of the capacity requested from 2011 to 2018, 52.7% has withdrawn and 29.7% operates, against 70.2% and 16.8% for the United States [T1][a]. The lab ties the approach to agreements, not to exits, and ERCOT differs from other grids in more than this.
 
 ### What it cost in named cases
 
@@ -110,13 +105,13 @@ In ERCOT generators do not pay for network upgrades. The operator connects them 
 | BPA request G0826, Lake County, Oregon | 280 | USD 83 million | USD 1,540 million | 296 and 5,500 | At most USD 5 million under BPA's charge |
 | Murphy and Bells | 252 together [a] | | | | USD 44.1 million of deposits, USD 175 per kW [a] |
 
-Sources: [S58] for Blue Crab, [S47] for Gaston and Bethel, [S66], [S67] and [S69] for the BPA request, [S55] for Murphy and Bells.
+Sources: [S58], [S47], [S66], [S67], [S69] and [S55].
 
-**Blue Crab left when its bill jumped.** One study round gave it USD 1.25 million of upgrades and the next about USD 71.6 million, to rebuild some eight miles of line [S58]. It gave notice on 21 October 2025. RWE said that staying without posting security would have cost it a deposit of about USD 10 million, which is USD 80 per kW, or 14% of the new bill [a].
+**Blue Crab left when its bill jumped.** One study round gave it USD 1.25 million of upgrades and the next about USD 71.6 million [S58].
 
-**The Oregon request shows the last one standing.** In BPA's February study eight requests shared a new substation and a 500 kV line at one point on the grid [S66]. The others left. By September the project stood alone there and would carry the whole of a 165-mile line [S67]. At USD 5,500 per kW its grid cost alone is 2.6 times the average cost of a complete wind project [a]. In that study area 17 of 20 requests have gone [S67][a]. If the project left at a stage where BPA's charge applied, the cap would hold it to USD 5 million, or USD 18 per kW [S69][a].
+**The Oregon request shows the last one standing.** In BPA's February study eight requests shared a new substation and a 500 kV line at one point on the grid [S66]. The others left. By September the project stood alone there and would carry the whole of a 165-mile line [S67]. At USD 5,500 per kW its grid cost alone is 2.6 times the average cost of a complete wind project [a].
 
-**Murphy and Bells left over a change in tax law.** Their owner said that it made both projects uneconomic [S55]. Their deposits, per kW, came to 90% of the whole mean quote of completed projects in the lab's five areas [a].
+**Murphy and Bells left over a change in tax law.** Their owner said that it made both projects uneconomic [S55]. Their deposits, per kW, came to 90% of the whole mean quote of completed projects in the lab's five areas [a]. The grids differ, so this shows scale only.
 
 ### The rules for leaving free differ by place
 
@@ -126,21 +121,19 @@ Sources: [S58] for Blue Crab, [S47] for Gaston and Bethel, [S66], [S67] and [S69
 | CAISO, from 5 August 2026 | Before the first cluster study starts; no material impact; up more than 25% after a restudy; or more than 100% in the facilities study | In May 2026: the greater of the study deposit and 5% of network upgrades, plus 50% of a Merchant Option Deposit in a merchant zone | [S29][S51] |
 | BPA, from 1 October 2025 | No material impact; up more than 40% between study reports; or more than 100% in the facilities study. BPA may also waive the charge for good cause | 10%, then 20% of network upgrades, capped at USD 5 million for the present group | [S69] |
 | PJM's transition groups | Up 25% or more and by over USD 10,000 per MW at Decision Point II; up 35% or more and by over USD 25,000 per MW at Decision Point III | Readiness deposits; no free exit after Decision Point III | [S47] |
-| ERCOT, large loads in Batch Zero | Withdrawal or cut by 29 January 2027, less amounts owed; two classes of load also keep the right after the study | After the study, 20% or 50% of the security on the capacity allotted, by class | [S9][S21] |
+| ERCOT, large loads in Batch Zero | Withdrawal or cut by 29 January 2027, less amounts owed | After the study, 20% or 50% of the security on the capacity allotted, by class | [S9][S21] |
 
-The same rise can be free in one place and costly in another. Gaston's upgrades rose by about USD 299,000 per MW and Bethel's by about USD 203,000 [a]. Both rises, 75.3% and 57.7%, pass the 25% test of the national rule after a cluster restudy and BPA's 40% test [S47]. In their own group both exceed the last threshold, but no free exit was left after that decision point [S47]. The stage at which the bill rises can matter more than the size of the rise.
+The same rise can be free in one place and costly in another. Gaston's upgrades rose 75.3% and Bethel's 57.7% after a restudy, which the operator put down to other projects' exits [S47]. Both rises pass the 25% test of the national rule and BPA's 40% test. In their own group no free exit was left after the last decision point [S47].
 
 ### What a large load puts down
 
-In Texas each load that must still be studied in Batch Zero had to post security of USD 50,000 per MW of its peak demand [S106]. The 136 that qualified ask for 107,296 MW [S107]. At that rate their security comes to about USD 5.4 billion [a], worked from the rule and not a total that ERCOT reports. One that leaves after the study first pays what it owes, and then loses 20% of the security on the capacity allotted to it, or USD 10,000 per MW [S21][a]. A class of 14 base loads, for 6,183 MW, loses 50% [S109]; its security has no single price, since it could follow the cost of the upgrades and could be nothing [S108]. Two further classes get all of it back, less what they owe [S21]. A load that stays posts USD 50,000 per MW or its share of upgrade costs, whichever is greater [S21].
+In Texas each load that must still be studied in Batch Zero had to post security of USD 50,000 per MW of its peak demand [S106]. The 136 that qualified ask for 107,296 MW [S107]. At that rate their security comes to about USD 5.4 billion [a], worked from the rule and not a total that ERCOT reports. One that leaves after the study first pays what it owes, and then loses 20% of the security on the capacity allotted to it, or USD 10,000 per MW [S21][a]. A class of 14 base loads, for 6,183 MW, loses 50% [S21][S109]; its security has no single price, since it could follow the cost of the upgrades and could be nothing [S108]. Two further classes get all of it back, less what they owe, as does a load still to be studied that is allotted nothing. A load that neither withdraws in time nor signs may lose it all [S21].
 
-### Entry has a price too
+### Entry has a price too, and what is missing
 
-In December 2026 CAISO held an auction for the right to go on to study in one zone. Five projects bid, three go on, and the price cleared at USD 10,500 per MW [S6]. On 100 MW that is USD 1.05 million, a little over a third of the 5% charge at the leavers' mean quote [a].
+In December 2026 CAISO held an auction for the right to go on to study in one zone. Five projects bid, three go on, and the price cleared at USD 10,500 per MW [S6], or USD 1.05 million on 100 MW [a].
 
-### What is missing from the unit
-
-The cited pages do not say what a leaver has spent in all, on land, permits and studies as well as deposits. Nor do they price the software that promises better decisions. The nearest thing to a return is a claim by an investor in Piq Energy, that its software helped one customer avoid USD 10 million of queue deposits by refining its portfolio [S36].
+The cited pages do not say what a leaver has spent in all, on land, permits and studies as well as deposits. Nor do they price the software that promises better decisions. The nearest thing to a return is an investor's claim that Piq Energy's software helped one customer avoid USD 10 million of queue deposits [S36].
 
 ## 5. Four series
 
@@ -174,7 +167,7 @@ The cited pages do not say what a leaver has spent in all, on land, permits and 
 
 Source: [T1], from Berkeley Lab's Queued Up data file, 2026 edition. Shares are of capacity. The rest of each class is still active or suspended.
 
-Of all the capacity that entered from 2003 to 2018, 76.6% has withdrawn and 15.5% operates [a]. The share that left was highest, at 92.2%, for the class of 2008, and lowest among those years, at 64.3%, for that of 2015. The class of 2023 is the largest, at 836.4 GW, and has already lost 64.3%. The table shows how much of each class was gone at the end of 2025, not when it went. Classes after 2020 will move further. The lab's own figure for requests of 2000 to 2020 agrees: 75% withdrawn, 13% operating, 10% active [S43].
+Of all the capacity that entered from 2003 to 2018, 76.6% has withdrawn and 15.5% operates [a]. The class of 2023 is the largest, at 836.4 GW, and has already lost 64.3%, as much as the class of 2015, the lowest of those years.
 
 ### Series 2. Capacity withdrawn from US queues in each year, dated exits only
 
@@ -200,7 +193,7 @@ Of all the capacity that entered from 2003 to 2018, 76.6% has withdrawn and 15.5
 
 Source: [T1]. Only requests with a recorded withdrawal date are counted.
 
-Dated exits rose from 57.4 GW in 2014, the lowest year of the series, to 429.4 GW in 2025. The last figure is 57% of the 756 GW that the lab estimates for the year [a], so the series shows direction and not level. Some of the rise may be better record keeping. GridTracker, which supplies the lab's data, shows how much this matters: it first reported 296 GW for 2024 and now puts the true total at roughly 440 to 590 GW [S44]. By its own method it counts 733 GW withdrawn in 2025, in 4,061 projects, and 481 GW entered [S44].
+Dated exits rose from 57.4 GW in 2014, the lowest year of the series, to 429.4 GW in 2025. The last figure is 57% of the 756 GW that the lab estimates for the year [a], so the series shows direction and not level. Some of the rise may be better record keeping: GridTracker, which supplies the lab's data, first reported 296 GW for 2024 and now puts the true total at roughly 440 to 590 GW [S44]. By its own method it counts 733 GW withdrawn in 2025 [S44].
 
 ### Series 3. Capacity entering US queues in each year, by kind, GW
 
@@ -237,9 +230,9 @@ Dated exits rose from 57.4 GW in 2014, the lowest year of the series, to 429.4 G
 | 2024 | 536.7 | 77.9 | 116.5 | 85.0 | 157.4 | 52.2 |
 | 2025 | 550.0 | 156.1 | 96.5 | 97.3 | 104.4 | 55.1 |
 
-Source: [T2], from the same data file. The total holds other kinds, offshore wind among them. A blank means no such request in the file.
+Source: [T2], from the same data file. The total holds other kinds. A blank means no such request in the file.
 
-Requests peaked at 861.0 GW in 2023 and stood at 550.0 GW in 2025. The totals are a little above those of series 1, which counts only areas that report every status. The 2025 figure is lower than the lab's 603 GW, which adds an estimate of about 50 GW for storage at hybrid plants that some queues leave out [S43]. Gas requests doubled in a year, from 77.9 GW to 156.1 GW, and made up 28% of the capacity that entered in 2025 [a]. Batteries alone fell to 104.4 GW from 238.4 GW in 2023, their peak year.
+Requests peaked at 861.0 GW in 2023 and stood at 550.0 GW in 2025. The totals are a little above those of series 1, which counts only areas that report every status, and the 2025 figure is below the lab's 603 GW, which adds an estimate of about 50 GW for storage at hybrid plants [S43]. Gas requests doubled in a year, from 77.9 GW to 156.1 GW, and made up 28% of the capacity that entered in 2025 [a]. Batteries alone fell to 104.4 GW from 238.4 GW in 2023, their peak year.
 
 Of the requests of 2000 to 2020:
 
@@ -254,7 +247,7 @@ Of the requests of 2000 to 2020:
 
 Source: [T2]. "Still in the queue" is active and suspended together.
 
-Gas requests have the highest rate of completion and also the highest rate of withdrawal in this table, because few of them are still waiting. A low withdrawal share, as for solar with batteries, partly means that the outcome is still to come.
+Gas requests have the highest rate of completion and also the highest rate of withdrawal in this table, because few of them are still waiting.
 
 ### Series 4. Months from request to signed agreement and to operation, US medians
 
@@ -285,11 +278,11 @@ Gas requests have the highest rate of completion and also the highest rate of wi
 
 Sources: [T3] for request to operation, [T4] for request to agreement; both are Berkeley Lab's medians. A project is counted in the year it signed or began operating.
 
-The median project that began operating in 2025 had asked 60.8 months before, or 5.1 years [a], against 30.1 months in 2004. The median agreement signed in 2025 came 44.8 months after the request, the longest in the series. Only finishers are counted. GridTracker, by its own method, sees both waits shorten in the first half of 2026: a median of 4.8 years for projects that began operating, from 5.5 for those of 2025, and 21 months for those that left, from 35 [S34]. A half year is short, and it does not yet undo the rise in the table.
+The median project that began operating in 2025 had asked 60.8 months before, or 5.1 years [a], against 30.1 months in 2004. The median agreement signed in 2025 came 44.8 months after the request, the longest in the series. Only finishers are counted. GridTracker, by its own method, sees both waits shorten in the first half of 2026: a median of 4.8 years for projects that began operating, from 5.5 for those of 2025, and 21 months for those that left, from 35 [S34].
 
 ### California's class of 2023, which two counts follow
 
-CAISO's own reports follow the class from 541 requests to the 145 that went on to study [S119]. Under its present rules CAISO then counts 37 withdrawals in the fourth quarter of 2025, none in the next, 8 in the second quarter of 2026 and 15 in the third [S27]. If those are all from this group, 85 were left at the end of September, or 16% of the 541 [a]. No facilities study had been finished [S27]. Berkeley Lab's file has 594 California requests of 2023, for 252.3 GW, with 486 gone and 108 active at the end of 2025 [T1]. The two count the class differently, in number and in capacity, and are not joined here.
+CAISO's own reports follow the class from 541 requests to the 145 that went on to study [S119]. Under its present rules CAISO then counts 37 withdrawals in the fourth quarter of 2025, none in the next, 8 in the second quarter of 2026 and 15 in the third [S27]. If those are all from this group, 85 were left at the end of September, or 16% of the 541 [a]. No facilities study had been finished [S27]. Berkeley Lab's file has 594 California requests of 2023, for 252.3 GW, with 486 gone and 108 active at the end of 2025 [T1]. The two counts differ in number and in capacity, and are not joined here.
 
 ## 6. The sum that decides the market
 
@@ -304,9 +297,9 @@ CAISO's own reports follow the class from 541 requests to the 145 that went on t
 
 Sources: [T1] for the first three rows, which are Berkeley Lab's figures; [S34] for the last, which is GridTracker's by its own method.
 
-Of the 3,007 GW that stood in the queue at some time in 2025, 25% withdrew in the year, 1.7% began operating and 73% was still there at the end [a]. The withdrawals exceeded the new requests by 153 GW [a]. In the first half of 2026 the gap was 21 GW by GridTracker's count, and exits were 13% below those of a year before [a]. It put the queue at 1,919 GW at the end of June [S34] and at about 2.00 TW, in 8,771 projects, on 2 December; gas stood at about 421 GW, up roughly 70% in a year [S19]. That rise is not new growth: the total jumped in August, when PJM's first cycle under its new process entered the data at once, and has hardly moved since [S113][S19].
+Of the 3,007 GW that stood in the queue at some time in 2025, 25% withdrew in the year, 1.7% began operating and 73% was still there at the end [a]. Withdrawals exceeded new requests by 153 GW [a]. In the first half of 2026 the gap was 21 GW by GridTracker's count, and exits were 13% below the 283 GW of a year before [S34][a]. It put the queue at 1,919 GW at the end of June [S34] and at about 2.00 TW, in 8,771 projects, on 2 December; gas stood at about 421 GW, up roughly 70% in a year [S19]. That rise is not new growth: the total jumped in August, when PJM's first cycle under its new process entered the data at once, and has hardly moved since [S113][S19].
 
-Two-week counts swing with single groups and with late records, from between 5 and 6 GW in two periods of the autumn to 55.5 GW in August [S24][S28]. One of them alone is no trend.
+Two-week counts swing with single groups and with late records, from between 5 and 6 GW in two periods of the autumn to 55.5 GW in August [S24][S28].
 
 ### Where the capacity sits
 
@@ -318,28 +311,26 @@ Two-week counts swing with single groups and with late records, from between 5 a
 | Southeast | 76.6 | 17.2 | 72.1 | 54.7 | 129.4 |
 | United States | 70.2 | 16.8 | 836.4 | 64.3 | 1,786.9 |
 
-Source: [T1]. The US row holds every region, those not shown included. It counts recorded capacity only, in areas with full status records, so its active total is below the 2,061 GW of the lab's headline. A region's year with fewer than 30 requests is left out; for CAISO that includes 2022, 2024 and 2025.
+Source: [T1]. The US row holds every region, those not shown included. It counts areas with full status records only, so its active total is below the lab's 2,061 GW. A region's year with fewer than 30 requests is left out.
 
-Among these regions ERCOT built the most of what was asked for from 2011 to 2018 and lost the least; section 4 gives a likely reason. California lost the largest share of its requests of 2023, most of them at the door (section 3).
+ERCOT built the most of what was asked for from 2011 to 2018 and lost the least; section 4 gives one possible reason. California lost the largest share of its requests of 2023, most of them at the door (section 3).
 
 ### What falls due
 
 | Date | What happens | What hangs on it |
 |---|---|---|
 | 29 January 2027 | Last day for loads in Batch Zero to withdraw or shrink [S1] | 180.1 GW in 344 loads, of which 107.3 GW is still to be studied [S8] |
-| 12 February 2027 | Date CAISO asked for its next queue rules to take effect [S14] | Projects parked for want of deliverability |
 | 26 March 2027 | Results of the first phase of PJM's first reformed cycle [S2] | The next moment at which its developers see their costs |
-| 31 March 2027 | Texas complaints of excluded and disqualified loads settled, as ERCOT assumes [S1] | The two dates below |
 | 8 October 2027 | Batch Zero report, first due on 9 April 2027 [S9][S8] | Capacity allotted to each load |
 | 7 December 2027 | Last day for large loads to commit [S9] | Part or all of their security |
 | 31 December 2027 | Last day in service for tax credits, for wind and solar begun after 4 July 2026 [S114] | 993 GW of solar and wind active at the end of 2025, less what began in time [a] |
 | Within 18 months of 3 December 2026 | FERC's rule on the advance fee, the single decision point and penalties [S10][S11] | Every regional organization's process, to be filed within two years of the act, unless found to comply already |
 
-**Reading one: the tax deadline and the pace of building.** Solar and wind made up 993 GW, or 48%, of the active queue at the end of 2025 [a]. Two more years at 2025's pace would bring 105 GW of all kinds into operation, a run-rate and not a forecast, which is 11% of the 993 GW [a]. The pages read do not say how much of the 993 GW had begun construction by 4 July 2026 and so keeps more time. Nor is the test settled: with the agency's notice struck down, spending five percent of the cost may again count as a start (section 9). A project may also be built without the credit.
+**Reading one: the tax deadline and the pace of building.** Solar and wind made up 993 GW, or 48%, of the active queue at the end of 2025 [a]. Two more years at 2025's pace would bring 105 GW of all kinds into operation, a run-rate and not a forecast, which is 11% of the 993 GW [a]. The pages read do not say how much of the 993 GW had begun construction by 4 July 2026 and so keeps more time. Nor is the test settled: with the agency's notice struck down, spending five percent of the cost may again count as a start (section 9).
 
-**Reading two: a signature is not a plant.** At the end of 2025, 499 GW had a signed agreement, or 25% of the 2,002 GW that the lab's project file lists as active [T9][a]. Of the capacity that signed from 2000 to 2022, 41% had withdrawn by the end of 2025, 43% was operating and 15% was still active [S43]. That sample leans on two grids, one of them ERCOT with 22% of it, and is not a national rate.
+**Reading two: a signature is not a plant.** At the end of 2025, 499 GW had a signed agreement, or 25% of the 2,002 GW that the lab's project file lists as active [T9][a]. Of the capacity that signed from 2000 to 2022, 41% had withdrawn by the end of 2025, 43% was operating and 15% was still active [S43]. That sample leans on two grids and is not a national rate.
 
-**Reading three: in Texas disqualification explains most of the fall so far.** Batch Zero fell from 194.3 GW in 362 projects on 3 September 2026 to 180.1 GW in 344 on 10 December [S8]. The fall is 14.2 GW and 18 projects [a]. ERCOT's audit, which the governor had asked for, disqualified 18 loads for 11,237 MW [S8], which is 79% of the fall in capacity [a]. ERCOT also names withdrawals and cancellations as a cause, so the match in numbers is a net result [S9]. Batch Zero and the 321.2 GW outside it make 501 GW of requests [S9][a]. The highest sum of peaks that ERCOT has reported for its approved large loads is 5,115 MW, in its report of 17 November 2026, against 9,456 MW approved [T6]. Batch Zero is 35 times that peak [a].
+**Reading three: in Texas disqualification explains most of the fall so far.** Batch Zero fell from 194.3 GW in 362 projects on 3 September 2026 to 180.1 GW in 344 on 10 December [S8]. The fall is 14.2 GW and 18 projects [a]. ERCOT's audit, which the governor had asked for, disqualified 18 loads for 11,237 MW [S8], which is 79% of the fall in capacity [a]. ERCOT also names withdrawals and cancellations, so the match is a net result [S9]. The highest sum of peaks that ERCOT has reported for its approved large loads is 5,115 MW [T6]; Batch Zero is 35 times that [a].
 
 ## 7. Who is where
 
@@ -350,7 +341,7 @@ Among these regions ERCOT built the most of what was asked for from 2011 to 2018
 | California Independent System Operator (CAISO) | Nonprofit [S85] | California's queue; scoring and, where needed, an auction to enter a study [S7] |
 | Electric Reliability Council of Texas (ERCOT) | Nonprofit [S86] | The Texas queue and Batch Zero; 110 of its 344 loads already run, and 406 projects stand outside the study [S9] |
 
-BPA, a federal agency in the Pacific Northwest, runs the third queue followed closely here. Its first group study held 167 requests for 60,499 MW [S63]. By June 138 had filed papers to stay, so 29 had not [S64][a]. In August GridTracker counted 58 requests gone from it, for 24.7 GW [S28]. By December two of its 11 areas were empty; they had held 9,160 MW, 15% of the group [S13][S63][a]. The second phase of its study began on 1 December [S12].
+BPA, a federal agency in the Pacific Northwest, runs the third queue followed closely here. Its first group study held 167 requests for 60,499 MW [S63]. By June 138 had filed papers to stay, so 29 had not [S64][a]. In August GridTracker counted 58 requests gone from it, for 24.7 GW [S28]. By December two of its 11 areas were empty; they had held 9,160 MW, 15% of the group [S13][S63][a]. Its second phase began on 1 December [S12].
 
 ### Those who make study and process software
 
@@ -374,8 +365,8 @@ BPA, a federal agency in the Pacific Northwest, runs the third queue followed cl
 | Nira Energy | Private [S76] | Energize Capital, with two board seats [S77] | Siting and queue decisions; more than 100 developers [S75] | Growth investment, no sum on the page, May 2025 [S77] |
 | Paces | Private [S89] | Navitas Capital, Suffolk Technologies, MCJ Collective and others [S89] | Site choice; nearly 200 developers [S88] | Series A, USD 11 million, July 2024 [S89] |
 | GridCARE | Private [S52] | Sutter Hill Ventures, John Doerr, National Grid Partners, Future Energy Ventures and others [S52] | Finds spare grid capacity for data centers; over 2 GW engaged | Series A, USD 64 million, May 2026 [S52] |
-| LandGate | Subsidiary [S39] | Wood Mackenzie, purchase announced on 24 June 2026 [S38] | Capacity studies at more than 21,000 grid points [S92] | None applies |
-| Cleanview | Private [S94] | Its staff in part; calls itself bootstrapped [S94] | Tracks planned projects; 54% of solar, 35% of battery and 56% of wind projects shown with a signed agreement [S93] | None applies |
+| LandGate | Subsidiary [S39] | Wood Mackenzie, purchase announced on 24 June 2026 [S38] | Capacity studies at grid points [S92] | None applies |
+| Cleanview | Private [S94] | Its staff in part; calls itself bootstrapped [S94] | Tracks planned projects and their agreements [S93] | None applies |
 | GridTracker | No listing found; ownership not published | Run by CS Technology Ventures, LLC [S96] | Daily records of more than 50 operators and utilities; supplies Berkeley Lab [S95] | No round found |
 | Enverus | Private [S104] | Blackstone, whose backing its chief executive names [S5] | Energy data; owns Pearl Street and Grid Strategies [S74][S5] | None applies |
 | Grid Strategies | Subsidiary [S5] | Enverus, since 16 December 2026 [S5] | Advice on transmission and interconnection policy [S5] | None applies |
@@ -399,9 +390,7 @@ BPA, a federal agency in the Pacific Northwest, runs the third queue followed cl
 | Critical Loop | Private [S115] | Conifer Infrastructure Partners, Hanover, Better Ventures, Climate Capital and others [S115] | On-site power and controls for industrial sites that wait for the grid [S115] | Series A, USD 26 million, April 2026 [S115] |
 | Halcyon | Private [S116] | Energize Capital, Zero Infinity Partners, Congruent Ventures, Obvious Ventures and others [S116] | Makes regulatory filings on energy searchable [S116] | Series A, USD 21 million, March 2026 [S116] |
 
-Privately held and raised from outside investors in the twelve months: Piq Energy, ThinkLabs AI, GridCARE and PowerGEM, and beside the niche Critical Loop and Halcyon. Energize Capital has backed three of the companies in this section: Nira Energy, GridStrong and Halcyon [S77][S91][S116].
-
-The makers of study software also gain a policy date. Section 2110 of the December act has FERC start a rulemaking within one year on automation and artificial intelligence in assessing requests [S10].
+Energize Capital has backed three of the companies in this section: Nira Energy, GridStrong and Halcyon [S77][S91][S116].
 
 ## 8. Capital in the twelve months to 22 December 2026
 
@@ -420,37 +409,34 @@ The makers of study software also gain a policy date. Section 2110 of the Decemb
 | Beside the niche: Series A | Critical Loop, led by Conifer Infrastructure Partners and Hanover | USD 26 million | 13 April 2026 | [S115] |
 | Beside the niche: Series A | Halcyon, led by Energize Capital | USD 21 million | 16 March 2026 | [S116] |
 
-The three venture rounds in the niche whose own pages give a sum total USD 97 million [a]. About two thirds of that went to GridCARE, which looks for grid capacity for data centers and does not serve generators deciding whether to stay. The two rounds beside the niche add USD 47 million [a].
+The three venture rounds in the niche whose own pages give a sum total USD 97 million [a]. About two thirds of that went to GridCARE, which serves data centers and not generators deciding whether to stay. The two rounds beside the niche add USD 47 million [a].
 
-Investors tied to utilities took part in two of the rounds: National Grid Partners in GridCARE and Edison International in ThinkLabs [S52][S62]. Aneden's new owner ties its purchase to the growth of the queues [S111].
+Investors tied to utilities took part in two of the rounds: National Grid Partners in GridCARE and Edison International in ThinkLabs [S52][S62].
 
-GridUnity's federal grant has two figures. The award announced in October 2024 was USD 49.5 million, to be matched equally [S72]. The company's page of October 2026 speaks of an additional USD 100 million of investment, supported by a USD 45 million matching grant [S20]. The page leaves unclear whether the larger sum includes the grant. It is money the company says that it is investing, not a round.
+GridUnity's USD 100 million is money the company says that it is investing, not a round, and its page leaves unclear whether the sum includes the grant [S20]. The award announced in October 2024 was USD 49.5 million, to be matched equally [S72].
 
-None of these pages gives a valuation, so what investors and buyers paid for growth cannot be compared.
+None of these pages gives a valuation or a purchase price, so what investors and buyers paid cannot be compared.
 
 ## 9. Policy
 
 | Date | Measure | What it does | Where it stands |
 |---|---|---|---|
 | 1 October 2025 | BPA's withdrawal charge | 10% or 20% of network upgrades, capped | In force; the present group has not reached the stage where it starts [S69][S13] |
-| 13 March 2026 | FERC on the Southwest Power Pool's Consolidated Planning Process | One entry charge per MW toward the grid; its security is not refunded after the decision point | Accepted, subject to a condition; the first portfolio with its transition study went to construction notices in November [S117][S118] |
+| 13 March 2026 | FERC on the Southwest Power Pool's Consolidated Planning Process | One entry charge per MW toward the grid; its security is not refunded after the decision point | Accepted, subject to a condition; in November the operator's board allowed notices to build for part of the plan that holds its transition study [S117][S118] |
 | 6 June 2026 | Federal court on IRS Notice 2025-42 | Struck down the notice that had let most wind and solar projects show a start only by physical work, and no longer by spending five percent of the cost | Vacated in full and sent back to the agency [S114] |
-| 9 June 2026 | PJM's Expedited Interconnection Track, accepted by FERC | A separate route for ready projects, open to 31 December 2027 | In force; a rehearing was asked, and PJM answered on 24 July [S41][S42][S25] |
-| 18 June 2026 | FERC's orders on large loads | Told CAISO and other operators to defend or change their rules; 50 MW and more counts as large | CAISO answered on 16 November and asked for effect on 16 February 2027 [S40][S15] |
 | 4 July 2026 | Construction deadline for wind and solar credits, Public Law 119-21 | Later starts must be in service by the end of 2027 | Passed; the deadline is in the statute and stands [S114] |
 | 31 July 2026 | Court of Appeals on FERC's Order No. 2023 | Upheld group studies, deposits and rising fines for leaving | Petitions denied [S33] |
 | 4 August 2026 | FERC on CAISO's queue changes | Extended the commercial viability test to energy-only projects; kept the duty to repay upgrades | In force from 5 August [S31][S32] |
 | 8 October 2026 | Texas rule on large loads, section 25.194 | Security of USD 50,000 per MW or the share of upgrades, if greater; part is lost on a late exit, by class | In force [S21] |
-| 5 November 2026 | Standard agreement for large loads in Texas | Takes capacity back from loads more than 24 months late | Proposed; comments closed on 14 December [S16][S17] |
 | 23 November 2026 | CAISO's next queue rules | End parking; cut deliverability groups from four to two | Before FERC; effect asked for 12 February 2027 [S14] |
 | 3 December 2026 | Bipartisan American Affordability and Jobs Act, section 2106 | A fixed fee per MW published for each planned connection point, a single decision point, security that is not refunded, and penalties after the full cost is known | Law; FERC's rule is due within 18 months, the operators' filings within two years [S10][S11] |
 | 3 December 2026 | The same act, section 2110 | A FERC rulemaking on automation and artificial intelligence in assessing connection requests | Law; to start within one year [S10][S11] |
 
-**The order of price and penalty is what changes.** Under the national rule a developer posts money first and learns its cost from one study after another, which is the choice shown in section 4. Section 2106 turns that round: the fee stands before the request, and the penalty applies once the total cost has been given to the customer [S10]. Leaving late would cost more, and the surprise shown in section 4 would be smaller. FERC may also find that an operator's present process already complies.
+**The order of price and penalty is what changes.** Under the national rule a developer posts money first and learns its cost from one study after another. Section 2106 turns that round: the fee is published in advance, and the penalty applies once the customer has its total cost [S10]. A fee known in advance bears on the cost surprises of section 4; a penalty high enough to deter speculation raises the price of a late exit. FERC may also find that an operator's present process already complies.
 
 **There is a working model, and a limit.** FERC accepted the Southwest Power Pool's process in March, subject to a condition, and expects its higher security to reduce speculative requests. In a concurrence a commissioner notes that the operator publishes its charge before each year's requests are submitted [S117]. Section 2106 covers regional organizations only, so the areas whose quotes section 4 uses are outside it.
 
-**The tax rule moved too.** The notice had held most wind and solar projects to physical work. It fell four weeks before the deadline, and the court said that the agency may adopt new guidance [S114]. Clifford Chance, a law firm, wrote in September 2026 that the time to appeal had passed without an appeal.
+**The tax rule moved too.** The court said that the agency may adopt new guidance on what counts as a start [S114]. Clifford Chance, a law firm, wrote in September 2026 that the time to appeal had passed without an appeal.
 
 ## 10. The last twelve months, in order of weight
 
@@ -466,29 +452,23 @@ None of these pages gives a valuation, so what investors and buyers paid for gro
 10. **16 April 2026.** FERC refuses to return the deposits of Murphy and Bells [S55].
 11. **17 December 2026.** FERC denies RWE, Lanyard and Agilitas on one day [S2][S3][S4].
 12. **September 2026.** BPA's new study leaves one Oregon project alone with its line [S67].
-13. **5 November 2026.** GridTracker: a wave of exits follows a study's cost shares [S18].
-14. **28 September 2026.** PJM starts its first reformed cycle; a group of projects, gas foremost, leaves in the days before [S24].
-15. **10 December 2026.** CAISO posts an auction price for entry to a study [S6].
-16. **24 June 2026.** Wood Mackenzie buys LandGate [S38].
 
 ## 11. Open questions
 
-- **How much of the outflow is choice?** For the first half of 2026 GridTracker splits part of it by cause, operator by operator. No national split of the 245 GW, or of 2025's exits, stands on the pages read.
+- **How much of the outflow is choice?** For April and May 2026 GridTracker splits part of it by cause, for operators among the five whose totals are left out of this report (section 12). No national split of the 245 GW, or of 2025's exits, stands on the pages read.
 - **Will the requests of 2024 and 2025 leave as fast as those of 2023?** They had lost 48.0% and 18.0% by the end of 2025 (series 1).
 - **How high will FERC set a penalty that deters speculation, and how will operators set the fee?** The act leaves both to the rule and to the filings under it.
 - **How much solar and wind began construction by 4 July 2026, and by which test?** The rest of the 993 GW faces the end of 2027.
-- **How many loads leave ERCOT's study by 29 January 2027?** Until then security comes back, less amounts owed.
 - **Who pays for the Oregon line if the last project leaves?** BPA's September study gives one project the whole cost [S67].
-- **Will gas stay?** It has the better record of completion, and its requests doubled in 2025. It also led the exits before PJM's September deadline [S24].
+- **Will gas stay?** It has the better record of completion, but it led the exits before PJM's September deadline [S24].
 
 ## 12. What this report leaves out
 
 - The five regional operators named in section 2 have no queue total, price or cost average here. Where a page splits a national count by those operators, the report gives the cause in words. The regional table is partial for the same reason.
-- US totals come from two counters, Berkeley Lab and GridTracker, whose methods differ.
 - The connection costs in section 4 come from five areas outside the regional operators and are means, which a few large quotes can pull up. The network share is one average, not a figure for each area.
 - No total of what developers forfeit in a year, or have written off in queue deposits, was found, and none of what they spend on study software. The market therefore has no size here.
 - No order was seen on the rehearing requests of SunEnergy1, Gaston and Bethel, or on Current Hydro's complaint. One may have come since the pages read.
-- FERC also ruled in 2026 on which withdrawal charge a transition project owes in the queues of PacifiCorp and of Public Service Company of New Mexico. The orders were not at hand, so their outcome is not told.
+- FERC also ruled in 2026 on which withdrawal charge a transition project owes in the queues of PacifiCorp and of Public Service Company of New Mexico. Its orders were not at hand, and their outcome is left out.
 - What only a newspaper or an adviser reports is told in one sentence with its name and month, and without a figure, because no primary page of it was found.
 
 ## References
@@ -499,7 +479,6 @@ None of these pages gives a valuation, so what investors and buyers paid for gro
 - T4: Months from request to signed agreement, Berkeley Lab's published medians (interconnection_phases_annual); retrieved 21 December 2026. https://eta-publications.lbl.gov/sites/default/files/2026-05/lbnl_ix_queue_data_file_thru2025.xlsx
 - T6: ERCOT, Monthly Operational Overview, October 2026, posted 17 November 2026: approved and observed large load, with the earlier status reports from May 2025 (ercot_large_load_status); retrieved 11 December 2026. https://www.ercot.com/files/docs/2026/11/17/ERCOT-Monthly-Operational-Overview-October-2026.pdf
 - T7: Average installed cost of US wind projects by year of completion, in 2025 dollars (lbnl_wind_costs), Berkeley Lab, Land-Based Wind Energy Technology Data Update, 2026 edition; retrieved 23 October 2026. https://eta-publications.lbl.gov/publications/land-based-wind-energy-technology-0
-- T8: Modelled capital cost of a utility-scale solar plant, 2025, in 2023 dollars (nlr_atb_electricity_costs), National Laboratory of the Rockies, 2025 Electricity Annual Technology Baseline, moderate case; retrieved 21 October 2026. https://atb.nrel.gov/electricity/
 - T9: US generation in the queue with a signed interconnection agreement at the end of 2025 (interconnection_agreements_by_grid), worked out by the ERW on 23 October 2026 from the Queued Up data file. https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics
 - S1: ERCOT, Market Notice M-E121826-01. https://www.ercot.com/services/comm/mkt_notices/M-E121826-01
 - S2: Federal Energy Regulatory Commission, RWE Americas, LLC v. PJM Interconnection, L.L.C., Order Denying Complaint, Docket No. EL26-106-000. https://www.ferc.gov/sites/default/files/2026-12/EL26-106-000.pdf
@@ -515,9 +494,6 @@ None of these pages gives a valuation, so what investors and buyers paid for gro
 - S12: Bonneville Power Administration, Generator Interconnection Phase Two Cluster Study Begins Dec. 1, 2026. https://www.bpa.gov/energy-and-services/transmission/notices/20261120-generator-interconnection-phase-two-cluster-study-begins-dec-1-2026
 - S13: Bonneville Power Administration, status page of the Transition Cluster Study, updated 2 December 2026. https://www.bpa.gov/energy-and-services/transmission/interconnection/large-generator-interconnection/transition-process
 - S14: California ISO, Interconnection Process Enhancements 5.0 and Interconnection Service Capacity and Deliverability Retention, Tariff Amendment, Docket No. ER27-620. https://www.caiso.com/documents/nov-23-2026-tariff-amendment-interconnection-process-enhancements-5-interconnection-service-capacity-and-deliverability-retention-er27-620.pdf
-- S15: California ISO, Large Loads Tariff Amendment, Response to Order to Show Cause, 16 November 2026. https://www.caiso.com/documents/nov-16-2026-tariff-amendment-large-loads-er27-532.pdf
-- S16: Public Utility Commission of Texas, Request for Comments on the Standardized Large Load Interconnection Agreement, Project No. 59999. https://interchange.puc.texas.gov/Documents/59999_4_1699922.PDF
-- S17: Public Utility Commission of Texas, list of filings in Project No. 59999. https://interchange.puc.texas.gov/search/filings/?ControlNumber=59999
 - S18: GridTracker (Interconnection.fyi), newsletter of 5 November 2026: queue update. https://newsletter.interconnection.fyi/p/queue-update-25-gw-withdraws-from
 - S19: GridTracker (Interconnection.fyi), newsletter of 2 December 2026. https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew
 - S20: GridUnity, page of 13 October 2026: GridUnity is named Clean Energy Company of the Year by the Alliance for Climate Transition. https://www.gridunity.com/resources/gridunity-is-named-clean-energy-company-of-the-year-by-the-alliance-for-climate-transition
@@ -538,9 +514,6 @@ None of these pages gives a valuation, so what investors and buyers paid for gro
 - S36: CLAI Ventures, an investor in Piq Energy, note on its investment. https://claivc.substack.com/p/clai-ventures-invests-in-piq-energy
 - S38: LandGate and Wood Mackenzie, Wood Mackenzie acquires LandGate. https://www.landgate.com/news/wood-mackenzie-acquires-landgate
 - S39: LandGate, About us. https://www.landgate.com/about-us
-- S40: Federal Energy Regulatory Commission, Order to show cause, Docket EL26-71-000, 195 FERC 61,214. https://www.ferc.gov/sites/default/files/2026-06/EL26-71-000.pdf
-- S41: Federal Energy Regulatory Commission, PJM Interconnection, L.L.C., Order Accepting Tariff Revisions, Docket Nos. ER26-1563-000 and ER26-1563-001. https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260609-er26-1563-000.PDF
-- S42: PJM Interconnection, Regulatory Report, August 2026. https://www.pjm.com/-/media/DotCom/committees-groups/committees/mc/2026/20260824-web/item-03c---pjm-regulatory-report.pdf
 - S43: Lawrence Berkeley National Laboratory, Queued Up: 2026 Edition, slide deck, June 2026. https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf
 - S44: GridTracker (Interconnection.fyi), 733 GW Withdrew from U.S. Interconnection Queues in 2025. https://www.interconnection.fyi/blog/2024-to-2025-queue-changes
 - S46: GridTracker (Interconnection.fyi), newsletter of 18 November 2026: large load reform on the horizon. https://newsletter.interconnection.fyi/p/large-load-reform-on-the-horizon
