@@ -112,7 +112,7 @@
   {
    "gap": "",
    "date": "2026-12",
-   "what": "CAISO's monthly counts of curtailed wind and solar power for January to November 2026 add up to more than five and a half million MWh, about half as much again as in the same months of 2025; November 2026 alone made up 310,250 MWh by this count, which runs a little above the one in its monthly renewables report.",
+   "what": "CAISO's monthly counts of curtailed wind and solar power for January to November 2026 add up to more than five and a half million MWh, about half as much again as in the same months of 2025; November 2026 alone made up 310,250 MWh in this count, that of its Key Statistics.",
    "kind": "record or published count",
    "parties": "California ISO",
    "law": false,
@@ -294,7 +294,7 @@
     "date": "2026-12-18",
     "what": "For the study of the other loads ERCOT takes withdrawals and reductions until 29 January 2027, and it assumes that the commission settles the complaints over its classes by 31 March 2027.",
     "url": "https://www.ercot.com/services/comm/mkt_notices/M-E121826-01",
-    "said": "ERCOT must receive each adjustment ... by 5:00 p.m. Central Prevailing Time (CPT) on January 29, 2027. ... ERCOT's Batch Zero schedule assumes the PUCT resolves these complaints by March 31, 2027.",
+    "said": "ERCOT is finalizing the Batch Zero study cases and can accommodate a limited set of adjustments ... ERCOT's Batch Zero schedule assumes the PUCT resolves these complaints by March 31, 2027. ... ERCOT must receive each adjustment ... by 5:00 p.m. Central Prevailing Time (CPT) on January 29, 2027.",
     "publisher": "ERCOT"
    }
   },
@@ -355,7 +355,7 @@
    "state": {
     "is": "still open",
     "date": "2026-12-11",
-    "what": "The first of those projects, Dorothy 3A, signed ChronoScale as its tenant on 11 December 2026; a request for a further 50 MW at the campus is under study.",
+    "what": "The Dorothy 3 campus signed its first AI tenant, ChronoScale, on 11 December 2026; a request for a further 50 MW there is under study.",
     "url": "https://www.solunacomputing.com/news/soluna-and-applied-digital-dorothy-3-joint-venture/",
     "said": "ALBANY, NY, December 11, 2026 ... The lease is the first with an AI tenant at Dorothy 3 ... Soluna's request for that additional 50 MW remains under study and advancing.",
     "publisher": "Soluna Holdings"

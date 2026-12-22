@@ -105,7 +105,7 @@
     "publisher": "Love's Travel Stops"
    },
    "role": {
-    "value": "Building a plant at Hastings, Nebraska, to make 80 million gallons a year of renewable diesel from beef tallow supplied by Cargill. In October 2025 Love's put its opening in the second half of 2026, two years after the first date of July 2024.",
+    "value": "Building a plant at Hastings, Nebraska, to make 80 million gallons a year of renewable diesel from tallow supplied by Cargill. In October 2025 Love's put its opening in the second half of 2026, two years after the first date of July 2024.",
     "url": "https://www.loves.com/heartwell-renewables/heartwell-renewables-news/2025/october/heartwell-renewables-expected-to-open-next-year",
     "said": "Despite construction delays, a cutting-edge renewable diesel refinery being built east of Hastings is expected to open in the second half of 2026. ... Cargill remains part of the project as the provider of the primary feedstock, tallow. ... The plant originally was scheduled to open in July 2024 ... Once open, the renewable diesel processing facility is expected to initially produce 80 million gallons per year.",
     "publisher": "Love's Travel Stops",
@@ -142,7 +142,7 @@
    "role": {
     "value": "Makes biodiesel beside its chemicals at Batesville, Arkansas. The plant, idle a year before, sold 12.5 million gallons in the third quarter of 2026, and still lost money on them: the biofuel segment's gross loss was USD 9,829 thousand, against USD 2,419 thousand. Across the company, derivatives cost a net USD 8,695 thousand in the quarter.",
     "url": "https://www.sec.gov/Archives/edgar/data/1337298/000143774926035902/ff20260930_10q.htm",
-    "said": "at the Batesville plant ... During the third quarter of 2025, the facility was idled ... sales volume increased by 11.3 million gallons to 12.5 million gallons in the third quarter of 2026 ... (in thousands, except percentages) ... Gross loss $ (9,829 ) $ (2,419 ) ... amounted to a net loss of $8,695 (including loss settlements of $8,253)",
+    "said": "Total gains and losses on derivative instruments ... amounted to a net loss of $8,695 (including loss settlements of $8,253) ... Biofuel Segment ... (in thousands, except percentages) Three Months Ended September 30, ... Gross loss $ (9,829 ) $ (2,419 ) ... During the third quarter of 2025, the facility was idled ... sales volume increased by 11.3 million gallons to 12.5 million gallons in the third quarter of 2026",
     "publisher": "FutureFuel",
     "as_of": "2026-09-30"
    },
@@ -211,7 +211,7 @@
   {
    "gap": "",
    "date": "2026-10-22",
-   "what": "Wholesale diesel, the price renewable diesel sells against, averaged USD 4.33 a gallon in the third quarter of 2026, against USD 2.35 a year before.",
+   "what": "Wholesale diesel, on the New York futures market, averaged USD 4.33 a gallon in the third quarter of 2026, against USD 2.35 a year before.",
    "kind": "record or published count",
    "parties": "Valero Energy; EIA",
    "law": false,
@@ -223,7 +223,7 @@
    "state": {
     "is": "still open",
     "date": "2026-12-17",
-    "what": "EIA puts the rise down to lost supply from the Middle East and Russia: seaborne diesel flows ran 11 percent below 2025 from March to September, and Gulf refineries still run low because of attacks in the conflict with Iran and limits on shipping through the Strait of Hormuz. EIA expects US diesel refining margins to fall in 2027.",
+    "what": "Supply was cut in the Middle East and Russia, EIA says: seaborne diesel flows ran 11 percent below 2025 from March to September, and Gulf refineries still run low because of attacks in the conflict with Iran and limits on shipping through the Strait of Hormuz. EIA expects US diesel refining margins to fall in 2027.",
     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
     "said": "Global seaborne diesel flows increased in October and November following disruptions in the Middle East and Russia that kept diesel flows 11% lower from March to September of this year compared with the same period in 2025. ... Refineries in the Middle East are operating at low utilization rates because of attacks in the conflict with Iran and shipping constraints through the Strait of Hormuz, a key chokepoint for global oil trade. ... we expect U.S. net exports of diesel and U.S. diesel refining margins to decrease in 2027",
     "publisher": "EIA"
@@ -274,14 +274,14 @@
   {
    "gap": "",
    "date": "2026-11-10",
-   "what": "Darling Ingredients, Valero's partner in Diamond Green Diesel, gave four reasons for the venture's better 2026: more volume, 45Z tax credits, dearer RINs after EPA's rule for 2026 and 2027, and higher diesel prices. The venture booked about USD 503.0 million of the tax credits in nine months of 2026, against USD 392.1 million a year before.",
+   "what": "Darling Ingredients, Valero's partner in Diamond Green Diesel, said its fuel segment earned USD 709.8 million more in nine months of 2026 than a year before, for four reasons, all at the venture: more volume, federal tax credits for production, dearer RINs after EPA's rule for 2026 and 2027, and higher diesel prices. The venture booked about USD 503.0 million of the tax credits, against USD 392.1 million a year before.",
    "kind": "record or published count",
    "parties": "Darling Ingredients; Valero Energy",
    "law": false,
    "rank": 1,
    "url": "https://www.sec.gov/Archives/edgar/data/916540/000091654026000029/dar-20261003.htm",
    "title": "Darling Ingredients quarterly report for the third quarter of 2026",
-   "said": "an increase in production and sales volumes and production tax credits recognized at the DGD Joint Venture, increases in RINs values in connection with the EPA finalizing the rulemaking process for renewable volume obligations for 2026-27 and an increase in diesel prices which resulted in higher sales prices and margins for the DGD Joint Venture as compared to the same period in fiscal 2025 ... the DGD Joint Venture recorded approximately $503.0 million and $392.1 million",
+   "said": "the DGD Joint Venture recorded approximately $503.0 million and $392.1 million of production tax credits ... was $674.3 million, an increase of $709.8 million or 1,999.4% as compared to the same period in fiscal 2025. The increase in operating income was due to a combination of factors, including an increase in production and sales volumes and production tax credits recognized at the DGD Joint Venture, increases in RINs values in connection with the EPA finalizing the rulemaking process for renewable volume obligations for 2026-27 and an increase in diesel prices which resulted in higher sales prices and margins for the DGD Joint Venture as compared to the same period in fiscal 2025.",
    "publisher": "Darling Ingredients",
    "state": {
     "is": "final",
@@ -323,12 +323,12 @@
    "rank": 1,
    "url": "https://www.sec.gov/Archives/edgar/data/916540/000091654026000029/dar-20261003.htm",
    "title": "Darling Ingredients quarterly report for the third quarter of 2026",
-   "said": "on July 10, 2026, the Internal Revenue Service released Notice 2026-41, announcing the 2026 calendar year inflation adjustment factor ... Specifically, the base credit for on-road transportation fuel is increased to $1.09 per gallon (from $1.00 per gallon) and SAF is $1.09 per gallon for amounts produced in 2026 ... provided the fuel is produced at a qualified facility meeting the prevailing wage and apprenticeship requirements.",
+   "said": "on July 10, 2026, the Internal Revenue Service released Notice 2026-41, announcing the 2026 calendar year inflation adjustment factor ... Specifically, the base credit for on-road transportation fuel is increased to $1.09 per gallon (from $1.00 per gallon) and SAF is $1.09 per gallon for amounts produced in 2026 ... provided the fuel is produced at a qualified facility meeting the prevailing wage and apprenticeship requirements. ... the IR Act's 45Z",
    "publisher": "Darling Ingredients",
    "state": {
     "is": "still open",
     "date": "2026-12-21",
-    "what": "The credit goes to the maker of the fuel, not the blender, and a dirtier fuel earns less of it. It covers fuel made in the US and sold by 31 December 2029, and since 2026 only from feedstock of the US, Mexico or Canada.",
+    "what": "The credit goes to the maker of the fuel and is scaled by an emissions factor for each fuel. It covers fuel made in the US and sold by 31 December 2029, and since 2026 only from feedstock of the US, Mexico or Canada.",
     "url": "https://www.irs.gov/credits-deductions/clean-fuel-production-credit",
     "said": "The credit is for clean transportation fuel produced domestically and sold between January 1, 2025 and December 31, 2029. ... any clean transportation fuel produced after December 31, 2025 must be exclusively derived from feedstocks either produced or grown in the United States, Mexico, or Canada. ... The credit is equal to the product of: the applicable amount per gallon (or gallon equivalent) for any transportation fuel that is produced by the taxpayer at a qualified facility, and sold by the taxpayer in a qualified sale during the taxable year, and the emissions factor for such fuel",
     "publisher": "IRS"
@@ -347,8 +347,8 @@
    "said": "LCFS Weekly Snapshot December 7, 2026 - December 13, 2026 ... Average Price3 ($/MT) $90.93",
    "publisher": "California Air Resources Board",
    "state": {
-    "is": "followed",
-    "date": "2026-12-13",
+    "is": "final",
+    "date": "2026-10-22",
     "what": "The credit averaged USD 80.60 a tonne in the third quarter of 2026, against USD 53.36 a year before.",
     "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026066795/a9302026exh9901earningsrel.htm",
     "said": "Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 ... California Low-Carbon Fuel Standard carbon credit (dollars per metric ton) 80.60 53.36 71.43 57.30",
@@ -358,7 +358,7 @@
   {
    "gap": "",
    "date": "2026-10-28",
-   "what": "Soybean oil, the main crop feedstock, averaged USD 0.70 a pound in the third quarter of 2026, against USD 0.53 a year before.",
+   "what": "Soybean oil on the Chicago market averaged USD 0.70 a pound in the third quarter of 2026, against USD 0.53 a year before.",
    "kind": "record or published count",
    "parties": "Phillips 66; Valero Energy",
    "law": false,
@@ -463,7 +463,7 @@
   {
    "gap": "",
    "date": "2026-11-04",
-   "what": "CHS, a farmers' cooperative, said it will build a soybean plant at Evansville, Wisconsin, for about USD 700 million, raising its soybean processing capacity by two-thirds. It is to open in late 2028 or 2029, once permits are in hand.",
+   "what": "CHS, an agricultural cooperative, said it will build a soybean plant at Evansville, Wisconsin, for about USD 700 million, raising its soybean processing capacity by two-thirds. It is to open in late 2028 or 2029, once approvals are in hand.",
    "kind": "construction, first operation or restart step",
    "parties": "CHS",
    "law": false,
@@ -496,7 +496,7 @@
    "state": {
     "is": "still open",
     "date": "2026-11-30",
-    "what": "The tariffs are proposed, not in force. US makers had complained in the inquiry that foreign renewable diesel undercuts them at home through a gap in the present tariffs.",
+    "what": "US makers of clean fuels had told the inquiry that a gap in the present tariffs lets foreign renewable diesel undercut them at home, and the report on Singapore takes note of it.",
     "url": "https://cleanfuels.org/media/news-featured-stories/",
     "said": "Nov 30, 2026 Clean Fuels welcomed the U.S. Trade Representative's Section 301 Investigation Report on Singapore's Structural Excess Capacity and Production in Manufacturing Sectors. The report acknowledges Clean Fuels' public comments on the investigation, which highlight a loophole in current tariff policies that allows foreign renewable diesel producers to outcompete U.S. clean fuels producers in their own market.",
     "publisher": "Clean Fuels Alliance America"
@@ -512,7 +512,7 @@
    "rank": 2,
    "url": "https://www.lanzajet.com/news-insights/lanzajet-announces-47m-in-new-capital-and-first-close-of-equity-round-at-650m-pre-money-valuation",
    "title": "LanzaJet Announces $47M in New Capital and First Close of Equity Round at $650M Pre-Money Valuation",
-   "said": "The first close of the equity round and the grant together provide LanzaJet with $47 million in capital.",
+   "said": "today announced the first close of an overall $135 million target equity investment round, at a $650 million pre-money enterprise valuation. The round is co-led by IAG and Shell ... Separately, LanzaJet was previously awarded a substantial grant from the UK Department for Transport's Advanced Fuels Fund (AFF) to accelerate development of its Project Speedbird, a major SAF biorefinery in Teesside, United Kingdom. The first close of the equity round and the grant together provide LanzaJet with $47 million in capital.",
    "publisher": "LanzaJet",
    "state": {
     "is": "followed",

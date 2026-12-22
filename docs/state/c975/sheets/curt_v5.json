@@ -1,0 +1,247 @@
+{
+ "key": "curt",
+ "niche": "Curtailed wind and solar power and where the surplus goes",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Crusoe: what it does in the niche: Develops the two AI data centers, of 265 MW and 260 MW, that Texas approved behind the meter of the 265.5 MW Goodnight wind farm in Armstrong County; Ensign Infrastructure is to run them (as of 2026-07-24)",
+   "url": "https://interchange.puc.texas.gov/Documents/59220_69_1668205.PDF",
+   "said": "a generating facility in Armstrong County with two intermittent, non-dispatchable wind generation resources that provide a total of 265.5 megawatts (MW) of generating capacity. ... Crusoe is the current owner and developer of two AI data-center complexes located in Armstrong County: a 265-MW data center complex referred to as \"the Crusoe One Load\" and a 260-MW AI data-center complex referred to as \"the Crusoe Two Load.\" Both the Crusoe One and Crusoe Two loads are co-located with GOODNIT1. ... Ensign is the intended large load customer"
+  },
+  {
+   "id": "c1.status",
+   "claim": "Crusoe: is Private, today",
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+   "said": "today announced the initial closing of its anticipated $3.9 billion Series F funding round, at a $30.9 billion post-money valuation"
+  },
+  {
+   "id": "c1.owner",
+   "claim": "Crusoe: its named investors include Atreides Management, Mubadala Capital, Valor Equity Partners, Founders Fund, GIC, NVIDIA, Qatar Investment Authority, Radical Ventures and TPG, among others",
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+   "said": "The oversubscribed round was co-led by Atreides Management, Mubadala Capital, and Valor Equity Partners, alongside significant backing from new and existing investors including Founders Fund, GIC, NVIDIA, Qatar Investment Authority (QIA), Radical Ventures, and TPG."
+  },
+  {
+   "id": "c1.round",
+   "claim": "Crusoe: its latest funding round is Series F, USD 3.9 billion, at a valuation of USD 30.9 billion after the money, 2026-09-17, from Atreides Management, Mubadala Capital and Valor Equity Partners (co-leads), with Founders Fund, GIC, NVIDIA, Qatar Investment Authority, Radical Ventures and TPG among others",
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+   "said": "September 17, 2026 - Crusoe, the industry's first vertically-integrated AI infrastructure provider, today announced the initial closing of its anticipated $3.9 billion Series F funding round, at a $30.9 billion post-money valuation. The oversubscribed round was co-led by Atreides Management, Mubadala Capital, and Valor Equity Partners, alongside significant backing from new and existing investors including Founders Fund, GIC, NVIDIA, Qatar Investment Authority (QIA), Radical Ventures, and TPG."
+  },
+  {
+   "id": "c2.role",
+   "claim": "Applied Digital: what it does in the niche: Owns 51% of the joint venture with Soluna for a data center near Silverton, Texas, that is to draw power from the 150 MW Briscoe Wind Farm and the grid; ChronoScale, which it majority-owns, has leased the center for 10 years (as of 2026-12-11)",
+   "url": "https://www.solunacomputing.com/news/soluna-and-applied-digital-dorothy-3-joint-venture/",
+   "said": "for the venture's planned 52+ MW critical IT data center near Silverton, Texas. ... ChronoScale, an AI-accelerated compute platform purpose-built to support demanding AI workloads and a publicly traded company majority-owned by Applied ... buying the 150 MW Briscoe Wind Farm in April ... Ownership: Applied holds a 51% interest in the joint venture. ... Lease: 10-year triple-net lease ... Power: The facility is expected to draw power from Briscoe Wind and the grid."
+  },
+  {
+   "id": "c2.status",
+   "claim": "Applied Digital: is Public, listed as Nasdaq: APLD, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/form8-k.htm",
+   "said": "Common Stock APLD Nasdaq Global Select Market"
+  },
+  {
+   "id": "c3.owner",
+   "claim": "Emerald AI: its named investors include Energize Capital, DCVC, NVIDIA, Siemens, GE Vernova, RWE, Aramco Ventures and Salesforce Ventures, among others",
+   "url": "https://www.emeraldai.co/blog/emerald-ai-raises-150-million-series-a",
+   "said": "The Series A round was co-led by Energize Capital and DCVC. ... participated, including NVIDIA, Samsung Ventures, Siemens, Aramco Ventures, Salesforce Ventures, GE Vernova, RWE"
+  },
+  {
+   "id": "c3.round",
+   "claim": "Emerald AI: its latest funding round is Series A, USD 150 million, at a valuation of USD 1.05 billion, 2026-08-25, from Energize Capital and DCVC (co-leads), with NVIDIA, Siemens, GE Vernova, RWE, Aramco Ventures and Salesforce Ventures among others",
+   "url": "https://www.emeraldai.co/blog/emerald-ai-raises-150-million-series-a",
+   "said": "August 25, 2026 - Emerald AI, the company transforming data centers into flexible assets for the power grid, today announced it has raised $150 million in an oversubscribed Series A financing at a valuation of $1.05 billion. ... The Series A round was co-led by Energize Capital and DCVC. ... participated, including NVIDIA, Samsung Ventures, Siemens, Aramco Ventures, Salesforce Ventures, GE Vernova, RWE"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-11: CAISO curtailed 301,100 MWh of wind and solar power in November 2026, about ten times as much as in November 2025: 108,700 MWh of wind, about 24 times as much, and 192,400 MWh of solar, about eight times as much, though prices were below zero in fewer than one in a thousand of its five-minute intervals.",
+   "url": "https://www.caiso.com/documents/monthly-renewables-performance-report-nov-2026.html",
+   "said": "192400MWh Nov Solar Energy Curtailed ... 108700MWh Nov Wind Energy Curtailed ... 0.09257% Percent of 5-min Intervals with Negative Prices ... 301100MWh Nov Wind and Solar Energy Curtailed"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"CAISO curtailed 301,100 MWh of wind and solar power in November 2026, about ten times as much as in November 2025: 108,700 MWh of wind, about 24 times as much, and 192,400 MWh of solar, about eight times as much, though prices were below zero in fewer than one in a thousand of its five-minute intervals.\" is done, and nothing later changed it: A year earlier, in November 2025, CAISO curtailed 28,933 MWh: 4,527 MWh of wind and 24,406 MWh of solar.",
+   "url": "https://www.caiso.com/documents/monthly-renewables-performance-report-november-2025.html",
+   "said": "24406MWh Nov Solar Energy Curtailed ... 4527MWh Nov Wind Energy Curtailed ... 28933MWh Nov Wind and Solar Energy Curtailed"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-12: CAISO's monthly counts of curtailed wind and solar power for January to November 2026 add up to more than five and a half million MWh, about half as much again as in the same months of 2025; November 2026 alone made up 310,250 MWh in this count, that of its Key Statistics.",
+   "url": "https://www.caiso.com/documents/key-statistics-nov-2026.pdf",
+   "said": "Wind and solar 1,500,000 1,460,0051,448,995 curtailment totals 1,200,000 Learn about curtailment and managing the evolving grid. 774,415 600,081 Nov. 2026 curtailment: 310,250 MWh 242,714 241,073 154,939166,629182,465 26,572 Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"CAISO's monthly counts of curtailed wind and solar power for January to November 2026 add up to more than five and a half million MWh, about half as much again as in the same months of 2025; November 2026 alone made up 310,250 MWh in this count, that of its Key Statistics.\" is done, and nothing later changed it: By the same count the twelve months of 2025 add up to more than three and three quarter million MWh, 28,933 MWh of it in November and 30,155 MWh in December.",
+   "url": "https://www.caiso.com/documents/key-statistics-dec-2025.pdf",
+   "said": "Wind and solar 1,000,000 919,020 curtailment totals 800,000 December 2025 738,184 Learn about curtailment and curtailment: managing the evolving grid. 30,155 MWh 502,516 451,683 253,672 256,407 179,640 145,471 130,267 130,117 28,933 Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-05: CAISO curtailed 1,447,540 MWh of wind and solar power in May 2026, more than three times as much as in May 2025: 1,359,900 MWh of solar and 87,640 MWh of wind, with prices below zero in 22.03% of its five-minute intervals.",
+   "url": "https://www.caiso.com/documents/monthly-renewables-performance-report-may-2026.html",
+   "said": "1359900MWh May Solar Energy Curtailed ... 87640MWh May Wind Energy Curtailed ... 22.03% Percent of 5-min Intervals with Negative Prices ... 1447540MWh May Wind and Solar Energy Curtailed"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"CAISO curtailed 1,447,540 MWh of wind and solar power in May 2026, more than three times as much as in May 2025: 1,359,900 MWh of solar and 87,640 MWh of wind, with prices below zero in 22.03% of its five-minute intervals.\" is done, and nothing later changed it: A year earlier, in May 2025, CAISO curtailed 451,680 MWh, and prices were below zero in 10.08% of the intervals.",
+   "url": "https://www.caiso.com/documents/monthly-renewables-performance-report-may-2025.html",
+   "said": "10.08% Percent of 5-min Intervals with Negative Prices ... 451680MWh May Wind and Solar Energy Curtailed"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-10-29: CAISO reported that sales to its neighbors in the real-time Western market avoided 80,832, 197,404 and 55,204 MWh of renewable curtailment in its area in the first three quarters of 2026, against 76,015, 112,712 and 33,227 MWh in the same quarters of 2025: about half as much again over the nine months.",
+   "url": "https://www.westernenergymarkets.com/documents/western-energy-markets-quarterly-benefits-report-q3-2026.pdf",
+   "said": "Prepared by: Market Performance and Advanced Analytics October 29, 2026 ... If not for energy transfers facilitated by the WEIM, some renewable generation located within the ISO would have been curtailed ... 2025 1 76,015 32,534 2 112,712 48,241 3 33,227 14,221 4 36,261 15,520 2026 1 80,832 34,596 2 197,404 84,489 3 55,204 23,627"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"CAISO reported that sales to its neighbors in the real-time Western market avoided 80,832, 197,404 and 55,204 MWh of renewable curtailment in its area in the first three quarters of 2026, against 76,015, 112,712 and 33,227 MWh in the same quarters of 2025: about half as much again over the nine months.\" is done, and nothing later changed it: In the last quarter of 2025 such sales avoided 36,261 MWh.",
+   "url": "https://www.westernenergymarkets.com/documents/western-energy-markets-quarterly-benefits-report-q3-2026.pdf",
+   "said": "2025 1 76,015 32,534 2 112,712 48,241 3 33,227 14,221 4 36,261 15,520"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2025-05-28: The U.S. Energy Information Administration reported that CAISO curtailed 3.4 million MWh of utility-scale wind and solar output in 2024, 29% more than in 2023 and 93% of it solar, and that trading in the real-time Western market avoided more than 274,000 MWh besides, equal to about 8% of what was curtailed.",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=65364",
+   "said": "May 28, 2025 Solar and wind power curtailments are increasing in California ... In 2024, CAISO curtailed 3.4 million megawatthours (MWh) of utility-scale wind and solar output, a 29% increase from the amount of electricity curtailed in 2023. Solar accounted for 93% of all the energy curtailed in CAISO in 2024. ... In 2024, more than 274,000 MWh of curtailments were avoided by trading within the WEIM, equivalent to about 8% of the electricity curtailed that year."
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"The U.S. Energy Information Administration reported that CAISO curtailed 3.4 million MWh of utility-scale wind and solar output in 2024, 29% more than in 2023 and 93% of it solar, and that trading in the real-time Western market avoided more than 274,000 MWh besides, equal to about 8% of what was curtailed.\" was followed on 2025-12: CAISO's twelve monthly counts for 2025 add up to more than three and three quarter million MWh.",
+   "url": "https://www.caiso.com/documents/key-statistics-dec-2025.pdf",
+   "said": "Wind and solar 1,000,000 919,020 curtailment totals 800,000 December 2025 738,184 Learn about curtailment and curtailment: managing the evolving grid. 30,155 MWh 502,516 451,683 253,672 256,407 179,640 145,471 130,267 130,117 28,933 Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-12-21: California's battery storage grew from less than 700 MW at the start of 2019 to more than 23,000 MW by mid-2026, the Governor announced; most of it is four-hour batteries, which shift stored energy such as solar power from when it is abundant to after sunset.",
+   "url": "https://www.gov.ca.gov/2026/12/21/governor-newsom-delivers-californias-biggest-year-ever-for-clean-energy-8000-megawatts-added-as-pollution-falls-and-the-economy-grows/",
+   "said": "Dec 21, 2026 ... California has built one of the largest battery storage fleets in the world, growing from less than 700 MW at the start of 2019 to more than 23,000 MW by mid-2026, an increase of more than 3,100%. ... California's fleet is mostly four-hour batteries, so it can deliver stored energy for about twice as long; the battery fleet dispatches daily to shift stored energy, such as solar power, from when it's abundant and deliver it after sunset"
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"California's battery storage grew from less than 700 MW at the start of 2019 to more than 23,000 MW by mid-2026, the Governor announced; most of it is four-hour batteries, which shift stored energy such as solar power from when it is abundant to after sunset.\" is done, and nothing later changed it: On its own grid, which serves about 80% of the state's demand, CAISO counted 18,158 MW of batteries in commercial operation in December 2026.",
+   "url": "https://www.caiso.com/documents/key-statistics-nov-2026.pdf",
+   "said": "Resource adequacy net qualifying Installed battery capacity4 capacity (NQC) = 55,632 MW 18,158 MW As of 12/17/26. Does not include current outages. As of 12/1/26; subject to change. ... Includes storage resources that have achieved commercial operation date, and does not include pumped storage. ... Serves ~80% of California demand"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-06-18: The Public Utility Commission of Texas approved ERCOT's Batch Zero, which studies requests to connect data centers and other loads of 75 MW or more in one group instead of one by one, and opens a path for customers who let ERCOT cut their use when local lines are full.",
+   "url": "https://www.ercot.com/news/release/06182026-puct-approves-ercots",
+   "said": "The Public Utility Commission of Texas (PUCT) today approved ERCOT's Batch Zero process for large-user connection requests ... groups qualified large projects that are 75 megawatts (MW) and greater into a single study ... eliminates a previous project-by-project evaluation ... the framework creates a pathway to connect for large customers who agree to let ERCOT curtail their power use in response to local transmission constraints"
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"The Public Utility Commission of Texas approved ERCOT's Batch Zero, which studies requests to connect data centers and other loads of 75 MW or more in one group instead of one by one, and opens a path for customers who let ERCOT cut their use when local lines are full.\" was followed on 2026-12-18: After a pause that began in August, ERCOT resumed approvals for the loads it classed as base load, and it is finalizing the cases for the study of the rest.",
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-E121826-01",
+   "said": "ERCOT will now resume processing requests for approval to energize a Large Load that ... is classified as Base Load ... ERCOT is finalizing the Batch Zero study cases"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-08-03: Governor Greg Abbott directed the Texas utility commission and ERCOT to verify and audit the large loads in ERCOT's connection process, and ERCOT paused its Batch Zero study and the connection of new data centers and crypto-mining sites of 75 MW or more.",
+   "url": "https://www.ercot.com/news/release/12102026-ercot-publishes-data",
+   "said": "Governor Greg Abbott's August 3, 2026 letter directing the Public Utility Commission of Texas (PUCT) and ERCOT to conduct a comprehensive verification and audit of large loads in ERCOT's interconnection process ... In response to Governor Abbott's August 3 directive, ERCOT paused its Batch Zero study and new energizations of data centers and crypto-mining facilities of 75 MW or greater"
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"Governor Greg Abbott directed the Texas utility commission and ERCOT to verify and audit the large loads in ERCOT's connection process, and ERCOT paused its Batch Zero study and the connection of new data centers and crypto-mining sites of 75 MW or more.\" was followed on 2026-12-18: ERCOT ended the pause for loads classed as base load that passed its audit; the other loads still wait for the Batch Zero study.",
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-E121826-01",
+   "said": "ERCOT paused approvals to energize for data centers that are Large Loads following Governor Greg Abbott's August 3, 2026 letter. ERCOT will now resume processing requests for approval to energize a Large Load that has completed the requirements in Planning Guide Section 9.6, Initial Energization and Continuing Operations for Large Loads; is classified as Base Load not Subject to Additional Study in the Batch Zero Process (Base Load); and has passed the Batch Zero eligibility verification."
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-12-10: ERCOT's audit found that 344 large loads, 180,072 MW in all, qualify for its Batch Zero process, 110 of them already running: 72,776 MW is classed as base load and 107,296 MW is still to be studied. It disqualified 18 loads of 11,237 MW.",
+   "url": "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF",
+   "said": "Large Loads Qualified 72,776 MW Total Requested 107,296 MW Total Requested ... Total qualified (including energized Large Loads): 344 Large Loads, 180,072 Peak MW Disqualified following verification: 18 Large Loads, 11,237 Peak MW (12 Base, 6 Studied) Source: ERCOT Batch Zero Eligibility Verification and Audit Report, Dec. 10, 2026 ... 110 energized loads needed no verification"
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"ERCOT's audit found that 344 large loads, 180,072 MW in all, qualify for its Batch Zero process, 110 of them already running: 72,776 MW is classed as base load and 107,296 MW is still to be studied. It disqualified 18 loads of 11,237 MW.\" is still open as of 2026-12-16: ERCOT is to run the study from April to October 2027 and to post its report on 8 October 2027.",
+   "url": "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF",
+   "said": "Apr.-Oct. 2027 ERCOT performs Batch Zero studies ... Oct. 8,2027 Batch Zero study report posted"
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-12-18: ERCOT resumed approvals to connect large data centers, paused since the Governor's letter of 3 August 2026, for the loads it classed as base load and that passed its audit, with one form for loads standing alone and one for loads sited with a power plant.",
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-E121826-01",
+   "said": "NOTICE DATE: December 18, 2026 ... ERCOT paused approvals to energize for data centers that are Large Loads following Governor Greg Abbott's August 3, 2026 letter. ERCOT will now resume processing requests for approval to energize a Large Load that ... is classified as Base Load not Subject to Additional Study in the Batch Zero Process (Base Load); and has passed the Batch Zero eligibility verification. ... Energization Request for Standalone Large Load ... Energization Request for Co-located Large Load"
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"ERCOT resumed approvals to connect large data centers, paused since the Governor's letter of 3 August 2026, for the loads it classed as base load and that passed its audit, with one form for loads standing alone and one for loads sited with a power plant.\" is still open as of 2026-12-18: For the study of the other loads ERCOT takes withdrawals and reductions until 29 January 2027, and it assumes that the commission settles the complaints over its classes by 31 March 2027.",
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-E121826-01",
+   "said": "ERCOT is finalizing the Batch Zero study cases and can accommodate a limited set of adjustments ... ERCOT's Batch Zero schedule assumes the PUCT resolves these complaints by March 31, 2027. ... ERCOT must receive each adjustment ... by 5:00 p.m. Central Prevailing Time (CPT) on January 29, 2027."
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-07-24: The Public Utility Commission of Texas approved a second AI data center, of 260 MW, behind the meter of the 265.5 MW Goodnight wind farm in Armstrong County, beside one of 265 MW approved in April 2026: together about twice what the plant can make. Each must cut its load within 30 minutes when ERCOT orders it to avoid or ease a grid emergency. Crusoe develops both and Ensign Infrastructure is to run them.",
+   "url": "https://interchange.puc.texas.gov/Documents/59220_69_1668205.PDF",
+   "said": "The Commission approves the net metering arrangement, subject to the conditions ... in Armstrong County ... a total of 265.5 megawatts (MW) of generating capacity. ... Crusoe will construct a 265-MW AI data-center complex located next to GOODNIT1 ... within 30 minutes of ERCOT's instruction ... that curtailment of the [Crusoe One Load] ... is necessary to avoid or mitigate ... Order (Apr. 23, 2026). ... Crusoe is developing a second AI data-center, with a 260-MW load, which will be operated by Ensign (Crusoe Two). ... within 30 minutes of ERCOT's instruction to Goodnight's Qualified Scheduling Entity (QSE) that curtailment of the Crusoe Two Load or availability of GOODNIT1's generation capacity is necessary to avoid or mitigate an actual or anticipated transmission emergency"
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"The Public Utility Commission of Texas approved a second AI data center, of 260 MW, behind the meter of the 265.5 MW Goodnight wind farm in Armstrong County, beside one of 265 MW approved in April 2026: together about twice what the plant can make. Each must cut its load within 30 minutes when ERCOT orders it to avoid or ease a grid emergency. Crusoe develops both and Ensign Infrastructure is to run them.\" is still open as of 2026-10-19: Ensign Infrastructure has asked a district court in Travis County to reverse three of the order's conditions, the emergency cut among them.",
+   "url": "https://interchange.puc.texas.gov/Documents/59220_75_1694610.PDF",
+   "said": "Ensign Infrastructure LLC (Ensign) is seeking judicial review of the order issued by the Public Utility Commission of Texas on July 24,2026 in PUC Docket No . 59220 ... IN THE DISTRICT COURT OF ... TRAVIS COUNTY, TEXAS ... Conditions 1, 2, and 3 in the Commission' s Order should be reversed on appeal."
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-11-04: Avantus raised its corporate credit facility to USD 1.28 billion from the USD 1.05 billion closed in August 2026; Helaba, MUFG, NordLB, Santander and Standard Chartered joined the lenders, with SMBC as agent. The money backs its plan to own solar and storage plants in California and the Desert Southwest.",
+   "url": "https://avantus.com/news/avantus-increases-corporate-credit-facility",
+   "said": "November 4, 2026 - Avantus, a leading developer, owner and operator of utility-scale solar and storage projects, today announced it has further upsized its corporate credit facility, increasing total commitments to $1.28 billion. The expanded facility builds on the $1.05 billion facility the company closed in August 2026. The additional capacity adds momentum to Avantus' independent power producer (IPP) strategy across California and the Desert Southwest ... New Lead Arrangers joining the consortium include Helaba, MUFG, NordLB, Santander and Standard Chartered. They join existing lenders SMBC, serving as Administrative Agent"
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"Avantus raised its corporate credit facility to USD 1.28 billion from the USD 1.05 billion closed in August 2026; Helaba, MUFG, NordLB, Santander and Standard Chartered joined the lenders, with SMBC as agent. The money backs its plan to own solar and storage plants in California and the Desert Southwest.\" is done, and nothing later changed it: The larger facility is in place.",
+   "url": "https://avantus.com/news/avantus-increases-corporate-credit-facility",
+   "said": "has further upsized its corporate credit facility, increasing total commitments to $1.28 billion"
+  },
+  {
+   "id": "e13",
+   "claim": "on 2026-12-03: Soluna Holdings won the right to move power from its Bitcoin sites at Dorothy 2 and Kati 1 in Texas to AI projects on the same campuses. Its partner Spring Lane Capital is to receive USD 10 million and minority stakes in three AI projects, targeted at 8.0% in each of two Dorothy 3 buildings and 9.5% in Kati 2.",
+   "url": "https://www.solunacomputing.com/news/soluna-unlocks-power-for-ai-in-spring-lane-restructuring/",
+   "said": "Soluna can redeploy power from its D2 and K1 operations to AI projects at the same campuses without further approval from Spring Lane. ... Spring Lane, Soluna's equity partner at both bitcoin sites, will receive $10 million and, once the notice-to-proceed conditions for the applicable project are satisfied, minority stakes in three AI projects: Dorothy 3A, Dorothy 3B and Kati 2. ... in exchange for its Dorothy 2 and Kati 1 interests, targeting 8.0% in each of Dorothy 3A and Dorothy 3B and 9.5% in Kati 2."
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"Soluna Holdings won the right to move power from its Bitcoin sites at Dorothy 2 and Kati 1 in Texas to AI projects on the same campuses. Its partner Spring Lane Capital is to receive USD 10 million and minority stakes in three AI projects, targeted at 8.0% in each of two Dorothy 3 buildings and 9.5% in Kati 2.\" is still open as of 2026-12-11: The Dorothy 3 campus signed its first AI tenant, ChronoScale, on 11 December 2026; a request for a further 50 MW there is under study.",
+   "url": "https://www.solunacomputing.com/news/soluna-and-applied-digital-dorothy-3-joint-venture/",
+   "said": "ALBANY, NY, December 11, 2026 ... The lease is the first with an AI tenant at Dorothy 3 ... Soluna's request for that additional 50 MW remains under study and advancing."
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-06-18: California Community Power, a buyer for nine community power suppliers, announced commercial operation of Tumbleweed in Kern County, California's first eight-hour utility-scale battery, developed by REV Renewables, an LS Power company, to store solar energy made by day for use overnight.",
+   "url": "https://cacommunitypower.org/california-community-power-declares-commercial-operations-for-the-first-eight-hour-energy-storage-project-in-california/",
+   "said": "June 18, 2026 - Today, California Community Power (CC Power) marked a major milestone with the recognition of commercial operations for the Tumbleweed Energy Storage facility in Kern County, California. ... formed on behalf of nine (9) Community Choice Aggregators ... The project is the first eight-hour utility-scale battery energy storage system in California ... Developed by REV Renewables (REV), an LS Power company ... bulk-shifting solar energy generated during the day to power homes and businesses overnight"
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"California Community Power, a buyer for nine community power suppliers, announced commercial operation of Tumbleweed in Kern County, California's first eight-hour utility-scale battery, developed by REV Renewables, an LS Power company, to store solar energy made by day for use overnight.\" is done, and nothing later changed it: REV Renewables says that the battery came online ahead of the date the California Public Utilities Commission had set; Ava Community Energy is a partner in it too.",
+   "url": "https://www.revrenewables.com/rev-renewables-and-northern-california-community-choice-aggregators-launch-first-ever-eight-hour-energy-storage-project-in-california/",
+   "said": "Developed in partnership with Ava Community Energy and California Community Power (CC Power) ... the project was brought online ahead of California Public Utilities Commission's (CPUC) requirements."
+  },
+  {
+   "id": "e15",
+   "claim": "on 2026-08-12: Hydrostor, developer of the Willow Rock compressed air storage project, secured a USD 230 million equity investment: new money from Baker Hughes, Hatch, Realize Capital Partners and others, and a convertible note committed earlier by Canada Growth Fund, Goldman Sachs Alternatives and CPP Investments.",
+   "url": "https://hydrostor.ca/hydrostor-secures-230-million-to-progress-advanced-compressed-air-energy-storage-projects/",
+   "said": "has secured a $230 million USD equity investment, including previously announced funding from a convertible note that had been committed from Canada Growth Fund Inc. (\"CGF\"), Goldman Sachs Alternatives (\"Goldman Sachs\"), and Canada Pension Plan Investment Board (\"CPP Investments\"). The additional funding comes from a strategic equity round, which includes investments from Baker Hughes; Hatch; Realize Capital Partners, a Social Finance Fund wholesaler; and others. ... Hydrostor's flagship U.S. project, the Willow Rock Energy Storage Center"
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"Hydrostor, developer of the Willow Rock compressed air storage project, secured a USD 230 million equity investment: new money from Baker Hughes, Hatch, Realize Capital Partners and others, and a convertible note committed earlier by Canada Growth Fund, Goldman Sachs Alternatives and CPP Investments.\" is still open as of 2026-11-12: Hydrostor said it had started work on the 500 MW Willow Rock project, and put the cost of a plant of its kind at USD 2 billion. It had planned financial close before the end of 2026.",
+   "url": "https://hydrostor.ca/from-proven-components-to-bankable-projects/",
+   "said": "12 November, 2026 ... An A-CAES facility is a massive $2 billion project ... the Willow Rock Energy Storage Center, our flagship 500 MW A-CAES facility located in Kern County, California, where we've already started work."
+  },
+  {
+   "id": "e16",
+   "claim": "on 2026-05: ERCOT's independent market monitor reported that batteries in Texas's ERCOT market passed 17 GW by the end of 2025 and that their average duration rose from 1.67 to 1.83 hours in the year, as they turned from grid services to buying power when it is cheap and selling it when it is dear.",
+   "url": "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf",
+   "said": "Total energy storage capacity exceeded 17 GW, and average duration increased from 1.67 hours to 1.83 hours. The increase in average duration corresponds to ESR market participation shifting from AS to energy arbitrage. ... reaching more than 17,000 MW by the end of 2025"
+  },
+  {
+   "id": "e16.state",
+   "claim": "the event \"ERCOT's independent market monitor reported that batteries in Texas's ERCOT market passed 17 GW by the end of 2025 and that their average duration rose from 1.67 to 1.83 hours in the year, as they turned from grid services to buying power when it is cheap and selling it when it is dear.\" is done, and nothing later changed it: The batteries' yearly revenue per unit of capacity fell by 37% in 2025, as pay for grid services fell.",
+   "url": "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf",
+   "said": "Annual revenue per unit of ESR capacity declined by 37% in 2025 as revenues from providing AS fell by the same amount."
+  }
+ ]
+}
