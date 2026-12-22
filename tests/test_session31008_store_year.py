@@ -784,6 +784,12 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertEqual(SR.no_listing(row("Fram Renewable Fuels, LLC", "Operates mills", "")), SR.NO_US_LISTING)
         self.assertEqual(SR.no_listing(row("Red E Charge", "Runs chargers", "")), "No US listing")
 
+    def test_the_owner_who_is_named_only_as_a_buyer_is_told(self):
+        row = {"role": "Georgia pellet maker, set to feed Albioma's power plants in the French West Indies", "owner": "Albioma, with 80 percent since July 2026", "owner_as": "owner", "newer": ""}
+        self.assertTrue(SR._value(row, "").endswith("Owned by Albioma, with 80 percent since July 2026."))
+        row = dict(row, role="Georgia pellet maker, a unit of Albioma of France")
+        self.assertNotIn("Owned by", SR._value(row, ""))
+
     def test_a_sum_of_two_series_of_notes(self):
         import run as R
         t = "closed the sale of $1 billion aggregate principal amount of Senior Notes due 2036 and $750 million aggregate principal amount due 2056"

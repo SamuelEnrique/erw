@@ -1983,57 +1983,6 @@
    }
   },
   {
-   "date": "2026-04-15",
-   "what": "The U.S. Department of Energy sent Congress a list of nearly 2,000 awards it plans to retain or modify, and GridUnity's DIGITAL award is on it under \"RETAIN/MODIFY\".",
-   "kind": "loan, guarantee, award or programme",
-   "rank": 3,
-   "parties": "U.S. Department of Energy; GridUnity",
-   "sources": [
-    {
-     "url": "https://www.latitudemedia.com/news/scoop-doe-sends-a-list-of-retained-projects-to-congress/",
-     "title": "Scoop: DOE sends a list of 'retained' projects to Congress (Latitude Media, 15 April 2026)",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/queue_try3.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "trade or business press"
-    },
-    {
-     "url": "https://www.latitudemedia.com/wp-content/uploads/2026/04/PRP_Status_Final.pdf",
-     "title": "RETAIN/MODIFY award list, the list sent to Congress that Latitude Media links (PRP_Status_Final.pdf, April 2026)",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/queue_try3.md; its passage is not held here",
-     "retrieved": "2026-12-15",
-     "primary": "trade or business press"
-    }
-   ],
-   "found_by": "chain 950, from the documents chain 930 stored",
-   "lead": "",
-   "day": "2026-12-18",
-   "law": false,
-   "from": "docs/state/c930/reports/queue_try3.md",
-   "said": "The U.S. Department of Energy sent Congress a list of nearly 2,000 awards it plans to retain or modify, and GridUnity's DIGITAL award is on it under \"RETAIN/MODIFY\".",
-   "told_in": [
-    "docs/state/c930/reports/queue_try3.md"
-   ],
-   "state": {
-    "is": "still open",
-    "date": "2026-10-13",
-    "what": "GridUnity still counts on the department's money: it says a matching grant of USD 45 million supports its spending on the platform, and does not call the grant DIGITAL.",
-    "pages": [
-     "https://www.gridunity.com/resources/gridunity-is-named-clean-energy-company-of-the-year-by-the-alliance-for-climate-transition"
-    ],
-    "said": "October 13, 2026 ... GridUnity is investing an additional $100 million to accelerate development of the platform, supported by a $45 million matching grant from the U.S. Department of Energy.",
-    "publisher": "GridUnity",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, queue_last",
-     "day": "2026-12-21"
-    }
-   }
-  },
-  {
    "date": "2026-03-12",
    "what": "The U.S. Department of Energy announced nearly USD 2 billion under SPARK, the third funding opportunity of its GRIP grid grant programme, for replacing the conductors of transmission lines and other key upgrades.",
    "kind": "loan, guarantee, award or programme",

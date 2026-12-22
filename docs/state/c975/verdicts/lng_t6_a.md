@@ -1,6 +1,6 @@
 # Verdict: US LNG export terminals (lng_t6b.md), reader a, 21 December 2026
 
-How it was checked: web search was refused (the shared allowance was spent), so the report was checked by opening pages directly: SEC filings, DOE, EIA, and company newsrooms. About 60 page reads. "Could not verify" below means the page was not opened or did not settle the point, not that the row looks wrong.
+How it was checked: web search was refused (the shared allowance was spent), so the report was checked by opening pages directly: SEC filings, DOE, EIA, and company newsrooms. About 50 pages were opened. "Could not verify" below means the page was not opened or did not settle the point, not that the row looks wrong.
 
 ## 1. Verdict
 
@@ -75,12 +75,12 @@ The sourcing is strong and nearly every figure I opened is right. It is held bac
 - Fault of: writer.
 
 **12. Machine-made wording a partner would wince at. Minor.**
-- "Also an owner or a backer of Southern LNG Company, L.L.C. and Elba Liquefaction Company, L.L.C.." (double full stop, and Kinder Morgan plainly is an owner). "Also an owner or a backer of ..." recurs in nine rows.
+- "Also an owner or a backer of Southern LNG Company, L.L.C. and Elba Liquefaction Company, L.L.C.." (double full stop, and Kinder Morgan plainly is an owner). "Also an owner or a backer of ..." recurs in ten rows.
 - "no round applies (closely held)", "no round found on its own pages".
 - Technip Energies has no "As of" date. GHGSat is dated 13 March 2025 beside a round of October 2026. Woodside and Louisiana LNG are dated 31 December 2025 though the third-quarter report cited as S104 gives the plant as 32% complete.
 - Fault of: writer templates and checks.
 
-**13. Fifty-three company rows without rank. Minor.**
+**13. Fifty-one company rows without rank. Minor.**
 - Owners, joint ventures, investment arms and a methane sensor maker stand in one flat table. The project companies and their owners repeat one another (Elba twice and Kinder Morgan, Cove Point and BHE GT&S, Sabine Pass twice, Port Arthur twice). The five or six that matter are not easy to find.
 - Fault of: writer (layout).
 
@@ -114,7 +114,7 @@ References: sound. The weakest is a wire copy on uniindia.com for the MidOcean r
 | CP2 Phase 2, USD 8.6 billion | Right (release); bank names not checked |
 | Glenfarne Alaska Partners, USD 50 million, Danaos | Right (release) |
 
-### Companies (53)
+### Companies (51)
 
 - **Wrong (1):** Samsung Heavy Industries (public in Korea, not "No US listing").
 - **Right but incomplete (4):**
@@ -124,9 +124,9 @@ References: sound. The weakest is a wire copy on uniindia.com for the MidOcean r
   - Caturus: leaves out the 7.75 million tonne expansion announced on 15 September 2026, though S45 is that release.
 - **Right, page opened (30):** Cheniere, Venture Global, Golden Pass LNG, NextDecade, Southern LNG, Cameron LNG, Louisiana LNG Infrastructure, Argent LNG, Bechtel Energy (its Rio Grande contracts), Global Infrastructure Partners, XRG, Kinder Morgan, Woodside, Sempra, Cove Point LNG, Freeport LNG, BHE GT&S, Energy Transfer, Elba Liquefaction, ExxonMobil Holdings (NYSE: XOM), Williams, ConocoPhillips (stake), KKR, Blackstone, CPP Investments (22.8% and 10.3%), Brookfield, Port Arthur LNG, Port Arthur LNG Phase II (the 9.9% holder's name not read), Texas LNG Brownsville, Delfin FLNG 1.
 - **Right, page opened, smaller rows (7):** TotalEnergies (16.7%), MidOcean, GHGSat, Spark Commodities (its page gives ICE in November 2021), Kiewit (employee-owned), Mubadala Energy (24.1%), Glenfarne Alaska LNG.
-- **Could not verify, nothing looks wrong (11):** Plaquemines Expansion, Glenfarne, QatarEnergy, Stonepeak (controller's name seen, sole-member claim not), Kimmeridge (managers' names; its 52.6% is right), Alaska Gasline Development Corporation, Baker Hughes, Technip Energies, Bridger Photonics (round of 2022).
+- **Could not verify, nothing looks wrong (9):** Plaquemines Expansion, Glenfarne, QatarEnergy, Stonepeak (controller's name seen, sole-member claim not), Kimmeridge (managers' names; its 52.6% is right), Alaska Gasline Development Corporation, Baker Hughes, Technip Energies, Bridger Photonics (round of 2022).
 
-The last list names nine; with Samsung Heavy Industries and the four incomplete rows the opened and unopened rows come to every row I judged. The counts in brackets are my tally by hand.
+Of the rows marked right, two owner claims were not themselves seen: Golden Pass at 70% and 30% (and so ExxonMobil's 30%), and Bechtel Energy's parent.
 
 Missing companies: none without which the niche cannot be understood. Shell, the buyer of Elba's output and a large US offtaker, and the trading buyers have no row; Honeywell and Air Products (liquefaction technology) and Siemens Energy (Delfin's equipment) are gaps in the equipment group.
 

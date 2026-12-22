@@ -80,7 +80,7 @@ Method: web search was refused (the shared allowance was spent), so I opened the
 | Sumitomo Corporation | Right on the listing as known, role stale | Source of March 2023. |
 | Orsted | Right on the contract, stale | 420,000 tonnes, 2016 to 2026 confirmed as reported for 2018. |
 | Mitsubishi Corporation | Right on the contract, stale | 180,000 and 450,000 tonnes confirmed as reported for 2018. |
-| Albioma | Right on the purchase and on KKR | The 94.5 and 4.4 percent shares were not confirmed in the part of the page I read. |
+| Albioma | Right | 94.5 percent KKR through Kyoto BidCo, 4.4 percent Bpifrance, unlisted since October 2022: confirmed on its own page. |
 | Capital: Archer, 2 July 2026, 80 percent | Right | Price not disclosed in the release. |
 
 No row is wrong. No listed company is given a venture round.

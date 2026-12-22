@@ -335,6 +335,12 @@ def _value(row, value):
     names_ = [n.strip(" .") for n in re.split(r",| and ", own.split(":", 1)[1])] if ":" in own else []
     if len([n for n in names_ if n]) >= 3 and all(n in line for n in names_ if n):
         return line
+    if own and lead.lower() in line.lower() and re.match(r"Owned by ", own) and re.search(r"%|\bpercent\b|\bsince\b", own):
+        # (wood pellets try 6: Archer Forest Products, "Subsidiary", whose line named Albioma as the buyer of its pellets and not as its
+        # owner of 80 percent): a line that names the owner and says nothing of owning still takes the owner's sentence
+        near = " ".join(s for s in re.split(r"(?<=[.!?;]) ", line) if lead.lower() in s.lower())
+        if not re.search(r"\b(?:own(?:s|ed|er|ers|ing)?|bought|buys?|acquir\w+|parent|subsidiary|unit|arm|affiliate\w*|stake|shares?|venture|belongs|part of|holds?|held|division|backed|founded|funds?|invest\w*|partner\w*|controls?|controlled|majority|sold|merg\w+)\b", near, re.I):
+            return (line + " " + own).strip()
     return (line + " " + own).strip() if own and lead.lower() not in line.lower() else line
 
 

@@ -347,6 +347,8 @@ def by_rule(capital, players=None, looked="", texts_of=None, today=None, log=Non
             line = "No money of the twelve months was found: every sum below is older."
         else:
             line = f"No {'wholly ' if 'part refinancing' in kinds else ''}new money of the twelve months was found: the {'sums' if any(usd(x.get('amount')) for x in rounds) else 'deals'} below are {_list([_PLURAL.get(k, k) for k in kinds])}."
+            if len(rounds) == 1 and _PLURAL.get(kinds[0], kinds[0]) != kinds[0]:      # wood pellets try 6: "the deals below are changes of owner" over one row
+                line = f"No {'wholly ' if 'part refinancing' in kinds else ''}new money of the twelve months was found: the one {'sum' if usd(rounds[0].get('amount')) else 'deal'} below is a {kinds[0]}."
         did("lead sentence written", line, "no row is new money of the twelve months and the lead did not say so")
         sents.insert(0, line)
         named.insert(0, [])
@@ -376,7 +378,7 @@ def by_rule(capital, players=None, looked="", texts_of=None, today=None, log=Non
     # (LNG try 5: "No venture or growth round ... was found" after "The largest equity round below is MidOcean Energy's", and over a
     # row of GHGSat's convertible notes: a private company's equity raise or convertible paper is a round of its own)
     shares_ = re.compile(r"\bshares? by (?:a |an )?new investors?\b|^equity raise\b|^convertible notes?\b|^series [a-h]\d?\b", re.I)      # (renewable diesel try 6: LanzaJet's "Series A preferred stock ... and an earlier UK government grant", read as a grant)
-    if rounds and not any(ok and (is_venture(x) or shares_.search(str(x.get("kind") or ""))) for x, ok in zip(rounds, inside)) and not any(_round_told(s, today) for s in sents):
+    if rounds and not any(re.match(r"No (?:wholly )?(?:new )?money of the twelve months was found: the one ", s) for s in sents) and not any(ok and (is_venture(x) or shares_.search(str(x.get("kind") or ""))) for x, ok in zip(rounds, inside)) and not any(_round_told(s, today) for s in sents):
         at = next((j for j, s in enumerate(sents) if _NONE_FOUND.search(s)), None)
         if at is None:
             line = "No venture or growth round of the twelve months was found." + (f" {looked}" if looked else "")

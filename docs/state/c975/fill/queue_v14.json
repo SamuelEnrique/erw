@@ -118,7 +118,7 @@
   {
    "gap": "",
    "date": "2026-08-03",
-   "what": "PJM opened the first cycle of its reformed interconnection process by naming the projects that qualified to be studied in it. A developer must now put down money and prove control of its site before entering, so that a project that is not ready is stopped at the door and does not leave later. PJM said that no backlog from its earlier queues remains.",
+   "what": "PJM opened the first cycle of its reformed interconnection process by naming the projects that qualified to be studied in it. A developer must now put down money and prove control of its site before entering, which is meant to reduce speculative projects. PJM said that no backlog from its earlier queues remains.",
    "kind": "market design or grid operator's rule",
    "parties": "PJM Interconnection",
    "law": false,
@@ -139,7 +139,7 @@
   {
    "gap": "",
    "date": "2026-12-03",
-   "what": "The Bipartisan American Affordability and Jobs Act of 2026 makes leaving a queue dearer by law. Section 2106 has the Federal Energy Regulatory Commission (FERC) issue a rule within 18 months under which each regional grid organization studies new connections with a single decision point, security that is not refunded, and penalties for withdrawing once the full cost is known that are high enough to deter speculative projects. FERC may find that an organization's present process already complies.",
+   "what": "The Bipartisan American Affordability and Jobs Act of 2026 orders penalties for projects that leave the queue of a regional grid organization late. Section 2106 has the Federal Energy Regulatory Commission (FERC) issue a rule within 18 months under which each regional grid organization studies new connections with a single decision point, security that is not refunded, and penalties for withdrawing once the full cost is known that are high enough to deter speculative projects. FERC may find that an organization's present process already complies.",
    "kind": "law, tax guidance or tariff",
    "parties": "U.S. Congress; Federal Energy Regulatory Commission",
    "law": true,
