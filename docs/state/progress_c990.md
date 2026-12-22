@@ -45,9 +45,12 @@ Do not edit the audit itself. Push with `bash docs/state/c990/tools/push.sh`, wh
   in this worktree are that branch's, uncommitted: `git restore -- site warehouse docs/methods scripts` puts them back.
 - 15:06 the stack to landing 37 (39 rows) built here and read: every mend holds, C990-38 in part. `tools/after_landings.mjs` says
   what each page still needs. **When a landing is on main: set its pages' verdicts (`patch_verdicts.mjs`), and its rows to "on
-  main".** The site's files in this worktree are now `wip/c970-land37`'s, uncommitted; the same command puts them back.
+  main".** The site's files in this worktree are now `wip/c970-land43`'s, uncommitted; the same command puts them back.
 - 15:26 chain 995's LNG report has 8 and 8, read alone: question 4 rewritten. A third reader's score is awaited there. The local
   server on 3990 was stopped for low memory and stays off until a landing needs a read.
+- 15:59 the stack to landing 43 (48 rows) built here and read: it holds; 4,444 of 4,444 figures match. This build left out the type
+  check for want of memory (window 1's gate runs it). The server is off: start it only for the length of a check. LNG has four
+  readers of four at 8.
 
 ## Settled, so that nobody looks again
 

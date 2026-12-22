@@ -45,18 +45,20 @@ are off screen, the first lines are table names and licenses, and few pages say 
 
 ## What each page needs once window 1's mends are on main
 
-Window 1 (chain 970) took this audit's rows the same day and wrote mends for 39 of the 54, in landings 21 to 37. **None was on main
-at 15:06 UTC;** they land one at a time after 16:15 UTC. All of them were built together on this machine and the pages read again:
-every mend does what its row asks (C990-38 in part), no page is wider than a phone, and no figure disagrees with its table. The
-verdicts in this audit stay those of main until each lands. After that:
+Window 1 (chain 970) took this audit's rows the same day and wrote mends for 48 of the 54, in landings 21 to 43. **None was on main at
+15:59 UTC;** they land one at a time after 16:15 UTC. All were built together on this machine and the pages read again: each does
+what its row asks, two with a small rest that the row names. No page is wider than a phone, and no figure read disagrees with its table.
+One cannot be proved before it lands: the price board's Texas prices, four weeks old, move the first night after landing 40.
+The verdicts in this audit stay those of main until each lands. After that:
 
-- **Nothing named left (40):** Grid, the Lower 48; Grid, one grid (ERCOT); Datacenters: what one pays; Policy; Companies; Games: the battery; Home; Power prices; One hub's prices; Where power is cheap; Supply and trade; Datacenters: grid by grid; What Texas's batteries were awarded; What a battery saves a customer; Local impact; Grid: how clean; Flex Alert scorecard; Demand growth; Grid conditions; Explorer: queues; Storage: who owns it; Energy per AI query; Policy: the monitor; Events; Event: Uri; Event: Elliott; Event: California 2020; Event: California 2022; Event: Texas 2023; Event: cold of 2025; Event: heat of 2025; Event: cold of 2026; One company; A problem set on events; Tour; Data and methods; Data faults; Terms; Privacy; The in-review page.
-- **Only your word on downloads left, question 2 (17):** Storage; Curtailment; Project map; ERCOT peak premium; Severance tax; Severance tax for a lease; Consumption by sector; Where and when power is spare; ERW forecast; Every state; Explorer: ERCOT peak premium; Explorer: demand growth; Map: resources; Queues outside the seven grids; Storage: the build-out; Batteries in every place; Industry's energy.
-- **More left (19):** Research (no row: its line says why); Ask (C990-15); Batteries (C990-2, C990-26, C990-49); Generators (C990-2, C990-10); Price board (C990-7, C990-2, C990-26); Queues (C990-52); About (no row: its line says why); Grid: the network (no row: its line says why); Grid: exchange (no row: its line says why); Congestion (no row: its line says why); Map: queues (C990-51); Datacenters: large load by grid (C990-21, C990-26, C990-50); A research card (C990-54); Ask ERCOT (C990-15); Event: COVID (C990-53); A problem set (C990-2); Demo: battery (C990-39); Demo: network (C990-39); Demo: datacenter (C990-39).
+- **Nothing named left (44):** Grid, the Lower 48; Grid, one grid (ERCOT); Datacenters: what one pays; Queues; Policy; Companies; Games: the battery; Home; Power prices; One hub's prices; Where power is cheap; Supply and trade; Datacenters: grid by grid; What Texas's batteries were awarded; What a battery saves a customer; Local impact; Grid: how clean; Flex Alert scorecard; Demand growth; Grid conditions; Explorer: queues; Map: queues; Storage: who owns it; Energy per AI query; A research card; Policy: the monitor; Events; Event: Uri; Event: Elliott; Event: COVID; Event: California 2020; Event: California 2022; Event: Texas 2023; Event: cold of 2025; Event: heat of 2025; Event: cold of 2026; One company; A problem set on events; Tour; Data and methods; Data faults; Terms; Privacy; The in-review page.
+- **Only your word on downloads left, question 2 (18):** Storage; Curtailment; Project map; ERCOT peak premium; Severance tax; Severance tax for a lease; Consumption by sector; Where and when power is spare; ERW forecast; Every state; Explorer: ERCOT peak premium; Explorer: demand growth; Map: resources; Queues outside the seven grids; Datacenters: large load by grid; Storage: the build-out; Batteries in every place; Industry's energy.
+- **More left (14):** Research (no row: its line says why); Ask (C990-15); Batteries (questions 1 and 2); Generators (question 1); Price board (question 2, and closed files, C990-2); About (no row: its line says why); Grid: the network (no row: its line says why); Grid: exchange (no row: its line says why); Congestion (no row: its line says why); Ask ERCOT (C990-15); A problem set (C990-2); Demo: battery (C990-39); Demo: network (C990-39); Demo: datacenter (C990-39).
 
-"Nothing named left" is not praise: a page's line in the tables may still name a weakness no row was written for. The two that cost the
-most and have no owner yet are the price board's Texas rows, four weeks old (C990-7), and the four mends written since (C990-49, 52, 53
-and 54). The tag that keeps search engines away (C990-4) stays on until you say to open.
+"Nothing named left" is not praise: a page's line in the tables may still name a weakness no row was written for. **What is left
+after the landings is almost all yours:** questions 1 and 2, your paragraph on About, the Research findings, and the four demo pages,
+which are open now and so wait for your yes (`wip/c970-demos`). The tag that keeps search engines away (C990-4) stays on until you say
+to open.
 
 ## What needs your word
 
@@ -75,14 +77,15 @@ Each was looked for in your decided rulings and is not answered there.
    themselves when the license is settled. Say so only if you want them shown before that.
 4. **May the LNG report be the one Thesis Builder shows?** Today the tool shows none, and it is a form nobody may use. Chain 995 had
    an agent write four reports from the tool's store. After two passes of mending, **the one on LNG export terminals has met your
-   bar: two fresh readers, each alone, gave it 8 and 8** (15:15 UTC). The readers are AI agents, and chain 995 names its own doubt: these two had only 13
-   web searches and 1, and a reader who searches less finds less missing. A third, with its searches back, is reading it now.
+   bar: two fresh readers, each alone, gave it 8 and 8**, and two more with fuller web search gave it 8 and 8 again. All four are AI agents.
    Wood pellets stayed at 7 and 7; EV charging and geothermal had 7 and 7. Recommended: read the LNG report yourself
    (`docs/state/c995/agent/lng_agent3.md` on `wip/c995-judgment`); if you like it, show that one and keep the button that writes a new
    one shut. The page also needs a public kind of viewer: a visitor gets 404 whatever the release line says. This audit did not
    read the reports.
 5. **More findings for Research.** The 14 you approved ended on 17 December, so on 4 January "Today's finding" would be 18
    days old. Recommended: approve at least 14 more before the day.
+   One card has new words that also wait for you: "In ERCOT the share rose to 52 percent in 2021, fell to 33 in 2024 and stood at
+   41 in 2025", in place of a headline its own chart refuted (row C990-54).
 6. **Ask's ceiling.** USD 3 a day and USD 30 a month, at about USD 0.043 a question, is about 70 questions a day for
    everybody, and the month's money lasts ten full days. Decide whether launch month gets more.
 
