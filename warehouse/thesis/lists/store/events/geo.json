@@ -14,6 +14,55 @@
  ],
  "events": [
   {
+   "date": "2026-12-21",
+   "what": "The federal earthquake catalog counts 144 earthquakes of magnitude 2 or more around Milford, Utah, from 1 January to 21 December 2026. It counts all those of the area, whatever their cause.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "U.S. Geological Survey; University of Utah Seismograph Stations",
+   "sources": [
+    {
+     "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-01-01&endtime=2026-12-22&minmagnitude=2&minlatitude=38.3&maxlatitude=38.7&minlongitude=-113.2&maxlongitude=-112.6&eventtype=earthquake&orderby=time",
+     "title": "USGS earthquake catalog: magnitude 2 and above around Milford, Utah, 2026",
+     "page_age": "",
+     "passages": [
+      "\"title\": \"USGS Earthquakes\", \"status\": 200, \"api\": \"2.8.4\", \"count\": 144 ... \"place\": \"14 km NE of Milford, Utah\""
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, geo_v18",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "\"title\": \"USGS Earthquakes\", \"status\": 200, \"api\": \"2.8.4\", \"count\": 144 ... \"place\": \"14 km NE of Milford, Utah\"",
+   "checked": {
+    "by": "second reader, geo_v18",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2025-12-31",
+    "what": "In the whole of 2025 the same count was 14.",
+    "pages": [
+     "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-01-01&endtime=2026-01-01&minmagnitude=2&minlatitude=38.3&maxlatitude=38.7&minlongitude=-113.2&maxlongitude=-112.6&eventtype=earthquake&orderby=time"
+    ],
+    "said": "\"title\": \"USGS Earthquakes\", \"status\": 200, \"api\": \"2.8.4\", \"count\": 14 ... \"place\": \"15 km NE of Milford, Utah\"",
+    "publisher": "U.S. Geological Survey, with the measurements of the University of Utah Seismograph Stations",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v18",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-12-18",
    "what": "Rodatherm Energy said that the underground loop of its geothermal pilot near Milford, Utah, is fully operational and circulates a refrigerant continuously. The pilot does not make electricity yet.",
    "kind": "construction, first operation or restart step",
@@ -843,6 +892,55 @@
    }
   },
   {
+   "date": "2026-11-10",
+   "what": "Fervo Energy reported USD 1,916.5 million of unrestricted cash at 30 September 2026. Its capital spending was USD 656.0 million in the nine months to that day, against USD 305.2 million (computed) a year before, and it projected USD 450.0 million to USD 500.0 million more for the rest of 2026.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Fervo Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm",
+     "title": "Fervo Energy, quarterly report (Form 10-Q) for the quarter to 30 September 2026",
+     "page_age": "",
+     "passages": [
+      "Unrestricted cash (in millions) $ 1,916.5 ... As of September 30, 2026, we project total capital expenditures for the remainder of 2026 of approximately $450.0 million to $500.0 million ... Capital expenditures incurred during the nine months ended September 30, 2026 were $656.0 million ... Nine Months Ended September 30, (Dollars in thousands) 2026 2025 ... Investing activities (656,022) (305,184) ... related entirely to capital expenditures"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, geo_v18",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Unrestricted cash (in millions) $ 1,916.5 ... As of September 30, 2026, we project total capital expenditures for the remainder of 2026 of approximately $450.0 million to $500.0 million ... Capital expenditures incurred during the nine months ended September 30, 2026 were $656.0 million ... Nine Months Ended September 30, (Dollars in thousands) 2026 2025 ... Investing activities (656,022) (305,184) ... related entirely to capital expenditures",
+   "checked": {
+    "by": "second reader, geo_v18",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-16",
+    "what": "The Department of Energy issued a conditional commitment for a loan of up to USD 4.8 billion for the expansions at Cape Station. The loan still depends on due diligence, final documents and other closing requirements.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1853868/000162828026079475/exhibit991pressrelease1216.htm"
+    ],
+    "said": "has issued a conditional commitment to Fervo for a loan of up to $4.8 billion ... The conditional commitment remains subject to satisfaction of customary conditions, including completion of due diligence, definitive documentation, and other closing requirements.",
+    "publisher": "Fervo Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v18",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-11-09",
    "what": "Fervo Energy reported an expected total cost of approximately USD 7,000 per kilowatt for the first three 33 MW GeoBlocks of Cape Station, a target of USD 5,500 per kilowatt for the blocks that serve Google, and a long-term target of USD 3,000 per kilowatt.",
    "kind": "record or published count",
@@ -1334,7 +1432,7 @@
   },
   {
    "date": "2026-10-06",
-   "what": "Morpheus Research, a short seller, published a report on Fervo Energy alleging that it had failed to disclose issues with production temperatures and thermal decline, water loss, equipment damage from seismicity, transmission capacity and rising costs.",
+   "what": "Morpheus Research, a short seller, published a report on Fervo Energy alleging that it had failed to disclose issues with production temperatures and thermal decline, water loss, equipment damage from seismicity, transmission capacity and rising costs. It said that a magnitude 3.1 earthquake had struck at Cape Station in September, and that Fervo's own rules call for a stop of at least 24 hours at that level.",
    "kind": "other",
    "rank": 1,
    "parties": "Morpheus Research; Fervo Energy",
@@ -1344,13 +1442,13 @@
      "title": "Morpheus Research on Fervo Energy",
      "page_age": "",
      "passages": [
-      "Published on 06 Oct 2026 ... reveals that Fervo has failed to disclose existential issues related to inconsistent production temperatures and premature thermal decline, excessive water loss, seismicity-related equipment damage, transmission capacity, and ballooning costs."
+      "Published on 06 Oct 2026 ... reveals that Fervo has failed to disclose existential issues related to inconsistent production temperatures and premature thermal decline, excessive water loss, seismicity-related equipment damage, transmission capacity, and ballooning costs. ... 24 days ago, Fervo’s Cape Station site experienced its first ever “Red Level” seismic event ... a 3.1 magnitude earthquake that should have triggered a complete operational shutdown for at least 24 hours and notifications to regulators, per Fervo’s safety protocols."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, geo_v15",
+      "by": "second reader, geo_v18",
       "day": "2026-12-22"
      }
     }
@@ -1360,9 +1458,9 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "Published on 06 Oct 2026 ... reveals that Fervo has failed to disclose existential issues related to inconsistent production temperatures and premature thermal decline, excessive water loss, seismicity-related equipment damage, transmission capacity, and ballooning costs.",
+   "said": "Published on 06 Oct 2026 ... reveals that Fervo has failed to disclose existential issues related to inconsistent production temperatures and premature thermal decline, excessive water loss, seismicity-related equipment damage, transmission capacity, and ballooning costs. ... 24 days ago, Fervo’s Cape Station site experienced its first ever “Red Level” seismic event ... a 3.1 magnitude earthquake that should have triggered a complete operational shutdown for at least 24 hours and notifications to regulators, per Fervo’s safety protocols.",
    "checked": {
-    "by": "second reader, geo_v15",
+    "by": "second reader, geo_v18",
     "day": "2026-12-22"
    },
    "state": {
@@ -1376,7 +1474,7 @@
     "publisher": "Hagens Berman, a law firm that seeks clients for the suit",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, geo_v15",
+     "by": "second reader, geo_v18",
      "day": "2026-12-22"
     }
    }
@@ -1906,6 +2004,55 @@
    },
    "state": {
     "is": "not known"
+   }
+  },
+  {
+   "date": "2026-08-12",
+   "what": "Fervo Energy said it had drilled Sawtooth 7, a well of its new, longer design for the second phase of Cape Station, to a measured depth of nearly 19,500 feet in rock of 460 degrees Fahrenheit in 21 days, a company record.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Fervo Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026055942/exhibit991earningsrelease8.htm",
+     "title": "Fervo Energy Reports Second Quarter 2026 Results",
+     "page_age": "",
+     "passages": [
+      "During the quarter, Fervo drilled Sawtooth 7, its ninth Fervo 3.0 well, reaching a measured depth of nearly 19,500 feet in a 460°F resource in just 21 days spud-to-total-depth, a new Company record for drilling pace on its most complex well design to date."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, geo_v18",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "During the quarter, Fervo drilled Sawtooth 7, its ninth Fervo 3.0 well, reaching a measured depth of nearly 19,500 feet in a 460°F resource in just 21 days spud-to-total-depth, a new Company record for drilling pace on its most complex well design to date.",
+   "checked": {
+    "by": "second reader, geo_v18",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-09",
+    "what": "Drilling for the blocks that are to serve Google was approximately 18% complete.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1853868/000162828026071911/exhibit991earningsrelease1.htm"
+    ],
+    "said": "Cape Google 400, which is expected to fulfill Fervo’s approximately 400-megawatt power purchase agreement with Google ... In the subsurface, drilling for these GeoBlocks is approximately 18 percent complete.",
+    "publisher": "Fervo Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v18",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -3713,6 +3860,43 @@
    }
   },
   {
+   "date": "2025-01-24",
+   "what": "The seismologists of Utah FORGE, the research site next to Fervo Energy's Cape Station, wrote that Cape Station's injections had brought more and larger earthquakes than their own, some above magnitude 2. They put the project's warning levels at magnitude 2 for amber and magnitude 3 for red.",
+   "kind": "other",
+   "rank": 1,
+   "parties": "University of Utah Seismograph Stations; Utah FORGE; Fervo Energy",
+   "sources": [
+    {
+     "url": "https://gdr.openei.org/files/1706/TLS_V2_final.pdf",
+     "title": "Utah FORGE Traffic Light System (Version 2)",
+     "page_age": "",
+     "passages": [
+      "a commercial EGS facility is being established on leases adjacent to the Utah FORGE facility, Cape Station (Fervo). ... Operations at Cape Station have incorporated larger injected volumes and rates than have been pumped at Utah FORGE and the seismic response has been more significant--more seismic events and larger magnitudes, including M > 2 events (Figure 1). ... The Cape Station TLS uses an Amber threshold of M ≥ 2 and a Red threshold of M ≥ 3, but operational actions differ between operations."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, geo_v18",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "a commercial EGS facility is being established on leases adjacent to the Utah FORGE facility, Cape Station (Fervo). ... Operations at Cape Station have incorporated larger injected volumes and rates than have been pumped at Utah FORGE and the seismic response has been more significant--more seismic events and larger magnitudes, including M > 2 events (Figure 1). ... The Cape Station TLS uses an Amber threshold of M ≥ 2 and a Red threshold of M ≥ 3, but operational actions differ between operations.",
+   "checked": {
+    "by": "second reader, geo_v18",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "not known"
+   }
+  },
+  {
    "date": "2024-08-26",
    "what": "Meta and Sage Geosystems announced a partnership to deliver up to 150 MW of new geothermal power for Meta's data centers, with a first phase meant to run in 2027.",
    "kind": "agreement with a buyer or a supplier",
@@ -3896,6 +4080,7 @@
   "2026-08-19 Sage Geosystems announced that it had placed its SMECI: told once, and no later held line says where it stands",
   "2026-06-17 The Department of the Interior announced a settlement in: told once, and no later held line says where it stands",
   "2026-02-19 The Energy Information Administration reported that Fervo Energy planned: told once, and no later held line says where it stands",
+  "2025-01-24 The seismologists of Utah FORGE, the research site next: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): Fervo's short report, share collapse and class action are missing (geo_try5 a)",
   "missing or stale (a reader's lead): Fervo's August 2026 share fall is missing (geo_try5 a)",
   "missing or stale (a reader's lead): XGS's DOE selection is not mentioned (geo_try5 a)",
