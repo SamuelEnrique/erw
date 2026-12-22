@@ -408,6 +408,10 @@ TITLE_WORDS.update({
         "foreign-origin enrichment services bought by US reactor owners and operators in the year (EIA)",
     ("eia_uranium_marketing_annual", "eia_uranium:us", "enrichment_price"):
         "average price of the enrichment services US reactor owners and operators bought in the year (EIA)",
+    # chain 975 (session 31013): where the uranium and the enrichment come from: what the US makes itself, and Russia by name
+    ("eia_uranium_supply_annual", "eia_uranium_supply:us", "us_production"): "uranium concentrate (U3O8) produced in the United States in the year (EIA)",
+    ("eia_uranium_supply_annual", "eia_uranium_supply:us", "enrichment_from_russia"):
+        "enrichment services from Russia bought by US reactor owners and operators in the year (EIA)",
     ("eia_capacity_factors_monthly", "eia_epa_cf:geothermal:all", "capacity_factor"): "US geothermal capacity factor in the month (EIA)",
     ("eia_capacity_factors_monthly", "eia_epa_cf:geothermal:all", "time_adjusted_capacity"): "US geothermal capacity in operation in the month (EIA)",
     # chain 930 (C12): drawn when the monthly capacity stands level
@@ -550,6 +554,10 @@ DERIVED_OK = {
     # offered for the crude oil exports named in ENTITY_ONLY and nothing else
     "eia_petroleum_snd_monthly": {"exports_per_day": "US exports per day in the month"},
     "eia_petroleum_exports_by_destination": {"exports_per_day": "US exports per day in the month"},
+    # chain 975 (session 31013): two of the table's series, named here so that it is offered before the coverage file names it
+    # (docs/methods/eia_uranium_supply.md). Russia's holds six years (2020 to 2025) and is offered from MIN_POINTS years on
+    "eia_uranium_supply_annual": {"us_production": "uranium concentrate produced in the United States in the year",
+                                  "enrichment_from_russia": "enrichment services from Russia bought by US reactor owners and operators in the year"},
 }
 # chain 975 (session 31010): a unit's code in a table, and the words a report prints for it (the same figure)
 UNIT_WORDS = {"kbbl": "thousand barrels", "kbbl/d": "thousand barrels a day"}
