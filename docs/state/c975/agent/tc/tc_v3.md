@@ -1,5 +1,5 @@
 # Time to connect new power plants to the grid: 2,061 GW waiting, 98 GW under way
-Geography United States | written 22 December 2026 | 129 sources cited | every figure is from a cited page or an ERW table; a figure marked [a] is worked out here, and the sum is at the end
+Geography United States | written 22 December 2026 | 126 sources cited | every figure is from a cited page or an ERW table; a figure marked [a] is worked out here, and the sum is at the end
 
 ## 1. The market on one page
 
@@ -111,7 +111,7 @@ Median months, by the year the agreement was signed (first half) or operation be
 
 **The Texas connection is not the same thing.** It resembles ERIS, the lighter form of connection used elsewhere, but often differs in practice. It is faster even than that: requests made since 2010 took 24 months on average to reach an agreement, against 37 for ERIS and 41 for the fuller form in other regions. A plant in Texas does not pay for upgrades to the wider grid (section 7), a likely reason why more requests there reach an agreement [S67].
 
-Limits. The wait to agreement holds no project of PJM from 2023 on, and none of New York or the Southeast in 2024 and 2025; earlier years hold all three, so part of the rise outside Texas may be a change of grids. A large part of the data for those two years is from Texas, Berkeley Lab says [S67]. Its report prints a Texas sample of 225 for 2025; its file, used here, lists 216.
+Limits. The wait to agreement holds no project of PJM from 2023 on, and none of New York or the Southeast in 2024 and 2025; earlier years hold all three, so part of the rise outside Texas may be a change of grids. A large part of the data for those two years is from Texas, Berkeley Lab says [S67].
 
 The months after the agreement go largely to equipment and power sale contracts, permits and the completion of lines, Berkeley Lab says [S67].
 
@@ -256,8 +256,6 @@ Source: EIA [T5].
 
 ## 6. Texas: 118.6 GW signed, 15.4 GW started in 2025
 
-ERCOT, the Texas operator, screens each project of 1 MW or more; the transmission companies do the later studies [S110].
-
 | Year the developer plans to start | Signed agreement, GW | No agreement yet, GW |
 |---|---|---|
 | 2026 or before | 1.5 | 3.9 |
@@ -334,7 +332,6 @@ Paperwork takes part of the time. Several regional operators report that more th
 | 3 December 2026 | Bipartisan American Affordability and Jobs Act, section 2106 | FERC must order regional grid organizations to join connection studies and line planning, with a fixed fee per MW for each planned location, one decision point and penalties for late withdrawal | Law. FERC has 18 months, the organizations two years to file; a present process may be found good enough [S10] [S11] |
 | 3 December 2026 | Same Act, section 2109 | Utilities must use line ratings, flow control, switching software and better conductors where the benefits exceed the cost, or lose some of their return on equity | Law. FERC has one year for its rule [S10] |
 | 16 November 2026 | PJM, Fast Energization | One yearly study of plants and large loads together | Needs FERC's approval; planned from late November 2027, first round done in 2029 [S14] [S15] |
-| 4 August and 30 September 2026 | California ISO, changes to its connection rules | Meant to serve projects that are ready first | Accepted in part, rejected in part [S39] [S40] |
 | 31 July 2026 | FERC Order No. 2023 | Study deadlines for grid operators, automatic late fees, and deposits on entry (section 7) | Upheld by the federal appeals court in Washington; petitions denied [S45] |
 | 4 July 2026 | Start of construction deadline for wind and solar tax credits | Plants begun later must be in service by the end of 2027 | Passed [S154] |
 | 18 June 2026 | FERC's six orders to the electric markets | Asks each to defend or change its rules on large loads | All six had answered by 2 December, GridTracker reports [S60] [S62] |
@@ -343,7 +340,6 @@ Paperwork takes part of the time. Several regional operators report that more th
 | 13 March 2026 | Southwest Power Pool, joint planning process | Joins the connection study with the yearly line plan, at a standard rate for upgrades | In use; further changes pending [S79] [S80] |
 | 12 February 2026 | IRS Notice 2026-15, prohibited foreign entities | Says how material help from them, which bars the credits, is worked out | Interim; reaches construction begun after 31 December 2025 [S169] [S170] |
 | 22 January 2026 | Midcontinent ISO and Southwest Power Pool, fast studies | For plants needed soon | Upheld on rehearing [S90] [S92]; the first was taken to court in November 2025 [S163] |
-| 14 January 2026 | Southwest Power Pool, plants that serve a large load nearby | A faster connection | Accepted [S61] |
 | 1 January 2026 | Texas, allowance for connecting a plant (section 7) | Under new agreements the plant pays its line company's connection cost above the allowance | In force [S171] |
 
 **The direction is one: study plants, lines and sometimes loads together, and tell the developer the price early.** The Southwest Power Pool already works so. For the others the deadline falls late: FERC's order is due by 3 June 2028, after the tax date of 31 December 2027.
@@ -393,7 +389,7 @@ The list is not complete. Status, owner and round are as the companies, their in
 | Smart Wires | Private; BP Energy Partners and Keystone Group among others | Flow control equipment; over 5 GW delivered worldwide [S132] | Growth capital, USD 65 million, January 2025 [S133] |
 | TS Conductor | Private; Wellington Management, which led its Series B in 2024, and others [S135] | A conductor it says gives a line 2 to 3 times more capacity [S134]; a USD 134 million plant opened in May 2026 [S71] | USD 60 million, July 2024 [S71] |
 | CTC Global | Endeavour Capital and Greenbelt Capital Partners are investors; the second still lists it [S174] | The ACCC conductor | Strategic investment, February 2024, no sum in the release [S144] |
-| Splight | Private; Blue Bear Capital and ZOMA Capital | Real-time control of plants and loads; more than 4 GW, the early ones in Latin America [S141] | SAFE round, USD 12.4 million, August 2025 [S143] |
+| Splight | Private; Blue Bear Capital and ZOMA Capital | Real-time control of plants and loads, in its early years in Latin America [S141] | SAFE round, USD 12.4 million, August 2025 [S143] |
 
 Axios reported in July 2024 that TS Conductor's round of that month was its Series B.
 
@@ -471,7 +467,6 @@ The rounds are those found on a page of the company or of an investor; no total 
 - **How a start of construction will be shown.** The IRS may replace the notice [S156]. Whether the government asked for more time on 4 September 2026 is not known here, nor how much of the 57.6 GW of section 5 had begun in time.
 - **Whether reform has shortened anything yet.** The first study phase of PJM's new process ends on 26 March 2027 [S42]; California's group begins its study on 14 January 2027 [S21].
 - **Whether FERC will accept PJM's yearly joint study** [S15], and which present processes it will find good enough under the Act [S10].
-- **How much of the gas in the queue is real.** The largest single plan, Fermi America's, had no lease in force in November 2026 [S153].
 - **Whether the fast studies stand.** Three environmental groups asked the appeals court in Washington in November 2025 to set aside FERC's approval of the Midcontinent ISO's [S163]. FERC kept to it in January 2026 [S90]; no ruling of the court was found.
 - **Whether freed lines go to new plants or to new loads.** AEP Texas ties its loan to up to 41 GW of possible new load, and says it also helps to connect plants [S48].
 
@@ -512,8 +507,6 @@ The rounds are those found on a page of the company or of an investor; no total 
 - S33: LineVision secures capital to accelerate global deployment. https://linevisioninc.com/news/linevision-secures-capital-to-accelerate-global-deployment
 - S34: Amazon Web Services, AWS Launches Agentic Grid Planning Program to Accelerate Interconnection Studies. https://press.aboutamazon.com/aws/2026/9/aws-launches-agentic-grid-planning-program-to-accelerate-interconnection-studies
 - S37: Emerald AI raises $150M Series A at $1.05B valuation. https://www.emeraldai.co/blog/emerald-ai-raises-150-million-series-a
-- S39: FERC, order on the California ISO's tariff revisions, Docket ER26-2747-000, 4 August 2026. https://www.caiso.com/documents/aug-4-2026-order-on-tariff-revisions-interconnection-process-enhancements-5-er26-2747.pdf
-- S40: FERC, letter order accepting the California ISO's tariff revisions, Docket ER26-2747, 30 September 2026. https://www.caiso.com/documents/sep-30-2026-letter-order-accepting-tariff-revisions-interconnection-process-enhancements-5-er26-2747.pdf
 - S41: PJM, news release on the first cycle of its reformed process, 3 August 2026. https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20260803-over-700-new-generation-projects-accepted-into-first-cycle-of-reformed-interconnection-process.pdf
 - S42: PJM, cycle schedule update, 14 December 2026. https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/ips/2026/20261214/20261214-item-03---cycle-schedule-update.pdf
 - S45: U.S. Court of Appeals for the D.C. Circuit, opinion in No. 23-1282, 31 July 2026. https://media.cadc.uscourts.gov/opinions/docs/2026/07/23-1282-2185998.pdf
@@ -524,7 +517,6 @@ The rounds are those found on a page of the company or of an investor; no total 
 - S52: U.S. Energy Information Administration, Construction cost data for electric generators installed in 2024. https://www.eia.gov/electricity/generatorcosts/
 - S53: Internal Revenue Service, IRS Notice 2025-42, beginning of construction for wind and solar facilities. https://www.irs.gov/pub/irs-drop/n-25-42.pdf
 - S60: FERC, order to the California ISO on large loads, Docket EL26-71-000, 18 June 2026. https://www.ferc.gov/sites/default/files/2026-06/EL26-71-000.pdf
-- S61: FERC, order to PJM on large loads, Docket EL26-67-000, 18 June 2026. https://www.ferc.gov/sites/default/files/2026-06/EL26-67-000.pdf
 - S62: GridTracker, newsletter of 2 December 2026. https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew
 - S63: FERC, order accepting PJM's Expedited Interconnection Track, Docket ER26-1563, 9 June 2026. https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260609-er26-1563-000.PDF
 - S64: PJM, update on the Expedited Interconnection Track, 14 December 2026. https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/ips/2026/20261214/20261214-item-04---eit-update.pdf

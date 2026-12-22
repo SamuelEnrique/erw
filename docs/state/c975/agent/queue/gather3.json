@@ -248,7 +248,7 @@
   {
    "gap": "",
    "date": "2026-07-14",
-   "what": "Offshore wind has all but left US queues. Its capacity was cut nearly in half in 2025 and fell another 58% in the first half of 2026, to 6.9 GW nationwide, GridTracker reported.",
+   "what": "The offshore wind capacity waiting in US queues was cut nearly in half in 2025 and fell another 58% in the first half of 2026, to 6.9 GW nationwide, GridTracker reported.",
    "kind": "record or published count",
    "parties": "GridTracker",
    "law": false,
@@ -323,7 +323,7 @@
    "state": {
     "is": "final",
     "date": "2026-08-04",
-    "what": "The leases are given up and canceled. The letter carries no date in the text that was read; the agreements are of 4 August 2026.",
+    "what": "The leases are given up and canceled.",
     "url": "https://www.data.boem.gov/PDFDocs/Scan/RENLEASES/2/2161.pdf",
     "said": "three settlement agreements were executed on August 4, 2026 ... DOI is hereby canceling Leases No. OCS-A 0539, OCS-P 0561, and OCS-G-37334. ... DOI has received and has hereby processed the relinquishments",
     "publisher": "US Department of the Interior"
@@ -393,7 +393,7 @@
    },
    "computed": [
     {
-     "value": "175000",
+     "figure": "175000",
      "how": "44.1*1000000/(126+126)"
     }
    ]
@@ -462,23 +462,23 @@
    },
    "computed": [
     {
-     "value": "344",
+     "figure": "344",
      "how": "51+59+17+9+57+14+1+136"
     },
     {
-     "value": "208",
+     "figure": "208",
      "how": "51+59+17+9+57+14+1"
     },
     {
-     "value": "24518",
+     "figure": "24518",
      "how": "9022+15496"
     },
     {
-     "value": "98",
+     "figure": "98",
      "how": "17+9+57+14+1"
     },
     {
-     "value": "48258",
+     "figure": "48258",
      "how": "6604+3056+31215+6183+1200"
     }
    ]
