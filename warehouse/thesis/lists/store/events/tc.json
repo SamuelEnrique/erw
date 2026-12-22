@@ -244,7 +244,19 @@
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "final",
+    "date": "2026-12-16",
+    "what": "The approval is given. Meta is bound to minimum bills for 20 years, so that its payments exceed the cost of the added supply.",
+    "pages": [
+     "https://www.entergy.com/news/metas-data-center-in-richland-parish-brings-4b-in-customer-benefits-set-to-save-entergy-louisiana-customers-an-average-of-100-annually-on-their-bills"
+    ],
+    "said": "The agreement also includes minimum bill obligations for 20 years to ensure that revenue received from Meta will exceed the cost of incremental resources needed to serve the project during the term of the Meta contract. ... The Commission’s action approves seven additional generation units and three batteries",
+    "publisher": "Entergy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 4b",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -2278,7 +2290,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc 4",
+      "by": "second reader, tc 4b",
       "day": "2026-12-22"
      }
     }
@@ -2290,11 +2302,23 @@
    "read": "2026-12-22",
    "said": "August 10, 2026 ... has executed its first binding customer lease at its Project Matador campus in Carson County, Texas. ... a subsidiary of AI cloud provider TensorWave Inc., covers a facility supported by 222 megawatts (MW) of total facility power ... Term: Initial term of 15 years ... delivered behind the meter and on a private grid built and operated on site. Subject to entering into binding customer agreements, the project is expected to ramp to approximately 17 GW",
    "checked": {
-    "by": "second reader, tc 4",
+    "by": "second reader, tc 4b",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-11-12",
+    "what": "The lease is over: Fermi said that it and TensorWave had terminated it. Another customer, which Fermi does not name, agreed to prepay USD 200 million toward a first 600 MW but had not signed a lease.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-1.htm"
+    ],
+    "said": "DALLAS, November 12, 2026 ... an initial 600 MW of power capacity beginning in 2027 at Project Matador. The customer is making financial and development commitments ahead of finalizing a lease ... $200 million prepayment agreement: Provides for substantial upfront customer funding in connection with the proposed 600 MW development. ... The parties continue to work toward a definitive long-term lease ... The customer’s identity remains confidential. ... Fermi and TensorWave have terminated the Data Center Lease and Services Agreement signed in August 2026.",
+    "publisher": "Fermi America",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 4b",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -6098,8 +6122,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-12-16 Louisiana's utility commission approved seven gas units of about: told once, and no later held line says where it stands",
-  "2026-08-10 Fermi America signed the first binding lease at Project: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): PJM's fourth expedited-track acceptance is in the cited source but not reported. (tc_try5 a)",
   "missing or stale (a reader's lead): Policy is padded with PJM co-location orders and omits FERC's MISO and fast-track rulings. (tc_try5 a)",
   "missing or stale (a reader's lead): FERC's 16 April and 18 June 2026 large-load orders are missing from the timeline. (tc_try5 b)",

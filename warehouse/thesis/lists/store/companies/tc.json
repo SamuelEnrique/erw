@@ -2360,6 +2360,32 @@
     },
     "as_of": "2026-12-22"
    }
+  },
+  {
+   "name": "PowerWorld",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: its home and price pages, read 22 December 2026: none is given",
+    "owner: its home and price pages, read 22 December 2026: none is given",
+    "round: its home and price pages, read 22 December 2026: none is given"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Makes Simulator, a program that solves power flows for systems of up to 500,000 buses, and sells it from a public price list that starts at USD 11,000",
+    "pages": [
+     "https://www.powerworld.com/download-purchase/how-to-purchase/pricing"
+    ],
+    "said": "PowerWorld Simulator solves fully functional power flows, including area transactions, for systems of up to 500,000 buses. Pricing starts at $11,000 for the base package.",
+    "publisher": "PowerWorld Corporation",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 4b",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-22"
+   }
   }
  ],
  "plants": [],
@@ -2370,6 +2396,9 @@
   "Invenergy: round: the same page: none is named",
   "GridTracker: status: its about page and Interconnection.fyi, read 22 December 2026: neither says",
   "GridTracker: owner: the same pages: none is named",
-  "GridTracker: round: the same pages: none is named"
+  "GridTracker: round: the same pages: none is named",
+  "PowerWorld: status: its home and price pages, read 22 December 2026: none is given",
+  "PowerWorld: owner: its home and price pages, read 22 December 2026: none is given",
+  "PowerWorld: round: its home and price pages, read 22 December 2026: none is given"
  ]
 }
