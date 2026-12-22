@@ -1,0 +1,107 @@
+page,status,load_ms,height_1280,height_390,words,license_needed,no_data,charts,answer_mouse,tapped,answer_finger,wide_390,small_text_pct,small_targets_390,exceptions,h1,tells
+/about,200,220,2558,3950,640,0,0,0,0/0,0,0/0,0,0,11,0,About the ERW,table:21 code:4
+/ai-energy,200,969,4132,4911,1841,0,0,0,0/0,0,0/0,0,0,7,0,"Energy per AI query, as published",table:1
+/ask,200,162,944,1706,269,0,0,0,0/0,0,0/0,0,0,8,0,Ask the warehouse,table:3 code:3
+/ask/ercot,200,103,800,844,98,0,0,0,0/0,0,0/0,0,0,7,0,Ask ERCOT,
+/attention,200,289,3318,4731,779,0,0,3,3/3,3,3/3,0,0,31,0,Attention,notRead:1 table:6
+/battery/customer,200,362,2387,2790,486,0,0,0,0/0,0,0/0,0,0,7,0,What a battery saves a customer,
+/board,200,1134,4323,7870,1549,10,0,1,0/1,1,0/1,0,0,57,0,Price board,path:4 table:45
+/companies,200,451,3154,4466,1089,3,0,0,0/0,0,0/0,0,0,17,0,Companies,path:1 table:4
+/conditions,200,211,2666,3345,779,12,0,2,2/2,2,2/2,0,0,11,0,Grid conditions,path:1 notRead:1 table:6
+/congestion,200,798,5925,8103,3061,3,0,3,3/3,3,3/3,0,0.7,13,0,Congestion,path:1 table:4
+/contracts,200,1683,1019,1454,342,0,0,0,0/0,0,0/0,0,0,11,0,Where power contracts are being struck,table:1
+/cost-of-power,200,1572,7738,12867,2606,0,0,1,1/1,1,1/1,0,0,23,0,Datacenters,table:22 code:40
+/cost-of-power/battery,200,578,5611,9381,2796,5,0,1,1/1,1,1/1,0,0,36,0,What a battery earns,session:12 table:9 code:2
+/cost-of-power/battery/awards,200,1783,8384,12097,4356,0,0,1,0/1,1,0/1,0,0,11,0,What Texas's batteries were awarded day-ahead,table:8
+/cost-of-power/seller,200,2138,7067,12064,3144,2,0,2,2/2,2,2/2,0,0,25,0,What a generator earns,session:1 notRead:1 table:9 code:14
+/cost-of-power?view=allgrids,200,3248,7669,9807,4229,94,0,0,0/0,0,0/0,0,0,369,0,Datacenters,table:2 code:17
+/cost-of-power?view=grids,200,1251,4166,5580,769,0,0,8,7/8,4,4/4,0,0,30,0,Datacenters,table:12 code:7
+/curtailment,200,479,10833,14856,2451,1,0,8,8/8,4,4/4,0,0,133,0,Curtailment,table:11
+/curtailment/where-when,200,247,2577,3130,715,1,0,1,1/1,1,1/1,0,1.4,9,0,Where and when power is spare,table:10 code:49
+/datacenters,200,206,4498,6518,1727,4,0,1,1/1,1,1/1,0,0,9,0,Datacenter power tracker,notRead:2 table:6
+/datacenters?view=grids,200,854,6329,7337,1865,45,0,1,1/1,1,1/1,0,0.4,7,0,Datacenter power tracker,notRead:2 table:5
+/data,200,377,2896,4389,820,0,0,0,0/0,0,0/0,0,0,170,0,Data and methods,path:1 table:7
+/data/faults,200,1257,19758,30786,8155,0,0,0,0/0,0,0/0,0,0,7,0,Known data faults,path:33 session:60 notRead:2 table:219
+/data/licenses,200,6985,383662,586398,101236,107,17,0,0/0,0,0/0,0,0,7,0,Licenses,undefinedWord:5 path:27 session:2584 notRead:273 todo:3 table:2272
+/data/methods,307,2000,2896,4389,820,0,0,0,0/0,0,0/0,0,0,170,0,Data and methods,path:1 table:7
+/data/methods/grid_network,200,329,44797,78652,18813,5,1,0,0/0,0,0/0,0,0,7,0,The grid network: method,undefinedWord:2 path:152 session:95 notRead:1 table:247 code:1
+/data/standard,200,2709,26970,49119,10860,1,0,0,0/0,0,0/0,0,0,7,0,ERW Data Standard v0,undefinedWord:1 path:39 session:124 table:411 code:3
+/deals,200,442,977,1261,291,2,0,0,0/0,0,0/0,0,0,7,0,Energy deals,table:2
+/deals/capital,200,359,800,844,134,0,0,0,0/0,0,0/0,0,0,9,0,Capital flows,path:1 table:4
+/deals?tab=companies,200,202,1992,3362,687,1,0,0,0/0,0,0/0,0,0,28,0,Companies,path:3 table:8
+/deals?tab=tracker,200,751,1728,2225,404,2,0,0,0/0,0,0/0,0,0,8,0,The deals tracker,path:2 table:4
+/demand,200,784,3261,4483,804,0,0,4,4/4,4,4/4,0,0,7,0,Demand growth,table:1
+/demand?view=consumption,200,1225,3378,4396,1088,0,2,0,0/0,0,0/0,0,0,7,0,Consumption by sector,table:6
+/demos,200,1005,849,2166,175,0,0,0,0/0,0,0/0,0,0,7,0,Demos,
+/demos/battery,200,986,1245,863,78,0,0,0,0/0,0,0/0,0,0,7,0,What a battery earns,
+/demos/datacenter,200,393,1269,863,85,0,0,0,0/0,0,0/0,0,0,7,0,What a datacenter pays,
+/demos/network,200,1017,1269,863,83,0,0,0,0/0,0,0/0,0,0,7,0,The power grid as a network,
+/digest,200,62,1281,1492,227,0,0,0,0/0,0,0/0,0,0,7,0,ERW's Energy Digest,path:1
+/digest/2026-11-12,200,519,2362,3099,523,1,0,1,0/1,1,0/1,0,0,11,0,"ERW Daily Digest, 2026-11-12",table:2
+/equities,200,8011,31295,33942,9810,327,0,2,2/2,2,2/2,0,0,13,0,Energy equities,path:1 table:7
+/events,200,87,1434,2772,523,9,0,0,0/0,0,0/0,0,0,7,0,Events,session:1 table:5
+/events/caiso-heat-2020,200,336,6449,8065,1988,24,0,7,6/7,4,4/4,0,0.2,20,0,The August 2020 heat wave: CAISO,path:1 table:21
+/events/caiso-heat-2022,200,306,6685,8219,1860,25,0,7,6/7,4,4/4,0,0.2,19,0,The September 2022 heat wave: CAISO,path:1 table:22
+/events/cold-2025,200,814,8299,11711,2420,58,0,14,8/8,4,4/4,0,0.3,33,0,The January 2025 cold: six grids,path:1 session:3 table:32 code:1
+/events/cold-2026,200,411,8305,11757,2454,57,0,14,8/8,4,4/4,0,0.3,33,0,The late January 2026 cold: six grids,path:1 session:4 table:32 code:1
+/events/covid-2020,200,825,7711,10729,2203,69,0,14,8/8,4,4/4,0,0.2,33,0,"COVID-19: demand in the seven ISO grids, spring 2020",path:1 table:19 code:1
+/events/east-heat-2025,200,1273,7338,9986,2140,42,0,11,6/8,4,4/4,0,0.2,27,0,The June 2025 heat: four eastern grids,path:1 session:3 table:29
+/events/elliott-2022,200,649,8060,12099,2505,80,0,16,8/8,4,4/4,0,0.2,38,0,"Winter Storm Elliott: six grids, December 2022",path:1 table:24 code:1
+/events/ercot-heat-2023,200,2927,6996,8514,1956,23,0,8,7/8,4,4/4,0,0.3,22,0,The summer 2023 heat: ERCOT,path:1 table:24 code:1
+/events/uri-2021,200,1369,6820,8185,1899,22,0,8,7/8,4,4/4,0,0.3,23,0,"Winter Storm Uri: ERCOT, February 2021",path:1 table:20 code:1
+/explore/demand-growth,200,862,3949,4428,991,0,0,3,3/3,3,3/3,0,0,11,0,Demand growth,table:14
+/explore/ercot-peak-premium,200,629,4084,5601,918,0,0,3,3/3,3,3/3,0,0,17,0,ERCOT peak premium,table:7 code:25
+/explore/interconnection,200,297,4060,5232,1120,6,0,3,3/3,3,3/3,0,0,18,0,Interconnection queues,table:4
+/forecast,200,1352,12906,19745,4898,2,0,6,6/6,4,4/4,0,0,20,0,ERW forecast,table:11
+/grid,200,663,4161,6124,859,0,0,3,3/3,4,3/4,0,0,21,0,The Lower 48 states,table:7
+/grid/caiso/alerts,200,289,7595,15917,2439,0,0,40,0/8,4,0/4,0,0,8,0,"The Flex Alert scorecard: CAISO, 2018 to 2024",table:15
+/grid?grid=ercot,200,1021,8860,12254,2001,3,0,5,5/5,4,4/4,0,0,26,0,ERCOT: Electric Reliability Council of Texas,path:1 table:30 code:5
+/grid?grid=ercot&view=clean,200,1529,5360,7379,1341,0,0,6,6/6,4,4/4,0,0,33,0,ERCOT: Electric Reliability Council of Texas,table:17 code:4
+/grid?grid=ercot&view=exchange,200,968,4246,6441,1397,0,0,2,2/2,2,1/2,0,0,23,0,ERCOT: Electric Reliability Council of Texas,table:10 code:5
+/grid?grid=us48&view=mix,200,543,4161,6124,859,0,0,3,3/3,4,3/4,0,0,21,0,The Lower 48 states,table:7
+/grid?view=network,200,404,2244,3307,779,0,0,1,1/1,1,0/1,0,0,14,0,The Lower 48 states,table:8
+/,200,1514,1912,3363,539,3,0,0,0/0,0,0/0,0,0,7,0,"The live, citable record of the US energy system.",table:7 code:2
+/home/v2,200,999,1522,3438,708,0,0,0,0/0,0,0/0,0,0,7,0,Energy Research Warehouse,
+/impact,200,1884,3445,5465,1077,0,0,4,4/4,4,4/4,0,0,48,0,Local impact,notRead:1 table:7
+/industry,200,517,7989,9680,3066,0,0,4,4/4,4,4/4,0,0,15,0,Energy use by industry,table:8
+/in-review,200,62,2435,3904,1426,0,0,0,0/0,0,0/0,0,0,7,0,In review,
+/learn/bill,200,426,2536,4613,1215,1,0,0,0/0,0,0/0,0,0,24,0,What is on an electricity bill,path:2 table:5 code:1
+/learn/problems,200,101,2052,4185,1173,0,0,0,0/0,0,0/0,0,0,8,0,Problem setsi,path:10 table:33
+/learn/problems/know-your-grid,200,252,2056,2689,557,0,0,0,0/0,0,0/0,0,0,12,0,Know your grid: ERCOT and CAISO side by side,table:13
+/map,200,1099,3423,5059,791,4,0,5,5/5,4,4/4,0,7.7,30,0,The project map,table:9
+/map?tab=queues,200,618,3052,3439,679,0,0,3,3/3,3,3/3,0,0,14,0,The interconnection queues,table:12
+/map?tab=resources,200,495,2929,3029,506,2,0,1,1/1,1,1/1,0,0,29,0,Where the resources are,table:4
+/play/battery,200,681,3828,5733,1995,0,0,0,0/0,0,0/0,0,0,7,0,The home battery game,path:2 table:8 code:1
+/play/ev,200,1057,1311,2230,325,0,0,1,1/1,1,0/1,0,0,23,0,Should your family get an EV?,
+/policy,200,150,800,844,83,1,0,0,0/0,0,0/0,0,0,7,0,Policy,
+/policy?view=monitor&state=MD,200,1237,4194,13048,2097,2,0,2,2/2,2,2/2,0,0,36,0,Policy,path:2 table:5
+/prices,200,293,3094,3843,643,18,11,0,0/0,0,0/0,0,0,7,0,Power prices,path:6 table:46 code:9
+/prices/compare,200,246,4903,7734,2063,48,0,1,0/1,1,0/1,0,0,7,0,Where power is cheap,table:10
+/prices/ercot%3AHB_HUBAVG,200,287,1132,1715,306,0,0,1,1/1,1,1/1,0,0,9,0,HB_HUBAVG,table:7 code:2
+/prices?tab=ercot,200,1097,2573,3187,490,0,0,3,3/3,3,3/3,0,0,13,0,ERCOT peak premium,table:11 code:9
+/privacy,200,141,2267,3132,1069,0,0,0,0/0,0,0/0,0,0,7,0,Privacy,table:3
+/queues,200,185,4148,5719,1152,0,0,3,0/3,3,0/3,0,0,7,0,The interconnection queue,table:2
+/queues/places,200,189,4986,5658,1239,0,0,1,1/1,1,1/1,0,0,9,0,Queues outside the seven grids,table:5
+/reports/draft/ai-gigawatts,404,3897,800,844,63,0,0,0,0/0,0,0/0,0,0,7,0,No page at this address,
+/reports/draft/shape-premium,404,1189,800,844,63,0,0,0,0/0,0,0/0,0,0,7,0,No page at this address,
+/research,200,559,3580,4629,631,0,0,14,6/8,1,0/1,0,0,7,0,Research,table:2
+/research/card/gas_sets_price,200,138,1378,1944,506,1,0,1,1/1,1,1/1,0,0,12,0,GAS SETS THE PRICE LESS OFTEN?,todo:1 table:4 code:2
+/roundup,200,311,2749,4316,817,0,0,0,0/0,0,0/0,0,0,9,0,"ERW Weekly Roundup, 2026-W45",path:2 session:1 table:3
+/severance,200,549,3101,6304,2032,0,0,0,0/0,0,0/0,0,0,15,0,"Severance tax calculator: Texas, Louisiana, New Mexico",path:1 notRead:1 table:3
+/severance/finder,404,151,800,844,63,0,0,0,0/0,0,0/0,0,0,7,0,No page at this address,
+/severance/lease/real,404,223,800,844,63,0,0,0,0/0,0,0/0,0,0,7,0,No page at this address,
+/severance?tab=lease,200,461,1631,2748,682,0,0,0,0/0,0,0/0,0,0,8,0,"Severance tax for a lease: every well, every month",path:1 table:24
+/shoulder,200,352,3875,5536,1284,0,0,2,0/2,2,0/2,0,0,102,0,The shoulder hours,table:5
+/start,200,3573,2157,3128,508,0,0,1,0/1,1,0/1,0,0,7,0,Energy Research Warehouse,table:3 code:4
+/states,200,199,7771,9926,1607,0,0,6,6/6,4,4/4,0,0,19,0,Every state,session:1 notRead:1 table:23
+/storage,200,4512,3582,4740,1035,0,0,4,3/4,4,4/4,0,20.8,13,0,Battery storage,table:10
+/storage/places,200,2318,5101,6358,1962,0,0,1,1/1,1,1/1,0,0,9,0,Batteries in every authority and state,table:4
+/storage?tab=buildout,200,208,2777,3707,701,0,0,2,0/2,2,0/2,0,0,8,0,How much storage has been built,table:2
+/storage?tab=owners,200,508,3571,4589,867,0,0,1,0/1,1,0/1,0,0,7,0,Who owns the batteries,table:1
+/subscribe,200,117,1297,1947,534,0,0,0,0/0,0,0/0,0,0,19,0,Email,path:1 table:1
+/supply,200,9384,9930,14556,3722,2,0,14,8/8,4,4/4,0,11.3,54,0,Supply and trade,table:6
+/terms,200,220,32390,43128,10672,24,0,0,0/0,0,0/0,0,0,7,0,Terms,path:68 session:4 table:99
+/thesis,404,180,800,844,63,0,0,0,0/0,0,0/0,0,0,7,0,No page at this address,
+/thesis?as=reviewer,404,426,1282,2398,425,0,0,0,0/0,0,0/0,0,0,8,0,Thesis Builder,
+/tour,200,166,2061,2636,727,0,0,0,0/0,0,0/0,0,0,23,0,The tour,
+/tour/1,200,442,800,844,136,0,0,0,0/0,0,0/0,0,0,25,0,What a battery earns,

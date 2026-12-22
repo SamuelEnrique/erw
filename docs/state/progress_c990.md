@@ -1,25 +1,26 @@
-# Chain 990 progress: the launch audit
+# Progress, chain 990: the launch audit (portable laptop, 22 December 2026)
 
-Energy Research Warehouse (ERW). portable-laptop (a code machine), one window, sessions 35000 to 35999 (35000 free on
-origin/main at 10:51 UTC, 22 December 2026). Branch `wip/c990-launch-audit` only, worktree `erw-c990`, cut from origin/main
-at `578d7259fe`. Unattended, 10 hours from 10:51 UTC. Model spend USD 0: no model API is called; the fresh readers are
-Claude Code subagents. Nothing lands from this chain. Builds are local only. `held_public` runs before every push.
+Energy Research Warehouse (ERW). Branch `wip/c990-launch-audit`, worktree `erw-c990`, cut from `origin/main` at
+`578d7259fe`. Started 10:51 UTC, unattended, to about 20:51 UTC. Model spend USD 0. Nothing lands; production is not touched.
 
-The page: `docs/reviews/launch-audit-2026-12-22.md`. Samuel's word of 21 December 2026: the ERW goes public on
-4 January 2027 with every tool that is ready.
+**If this window stops here:** the audit is `docs/reviews/launch-audit-2026-12-22.md` and its mends are rows C990-1 to
+C990-30 in `docs/state/landing_request_window1.md`. Both are on this branch and complete as a first version. To go on:
+read the pages that have no stranger's read yet (`read: null` in `docs/state/c990/verdicts.mjs`), change that file, and run
+`node docs/state/c990/tools/build_audit.mjs`, which rebuilds the audit from it, the measurements and `audit_words.md`.
+Do not edit the audit itself. Push with `bash docs/state/c990/tools/push.sh`, which runs held_public first.
 
-**If this window stops here:** fetch, take the worktree `erw-c990` (or `git worktree add ../erw-c990 wip/c990-launch-audit`),
-`npm ci` in `site/`, `python docs/state/c990/tools/open_all.py <main checkout>` (the two public-read keys, and every page
-opened in an uncommitted `site/lib/release.ts`), `bash docs/state/c990/tools/build.sh`, serve with `npx next start -p 3990`,
-measure with `node docs/state/c990/tools/audit.mjs http://localhost:3990 runs/c990/pages 0 1 --pages <a,b>`, and go on from
-the last line below.
+## What was done, by the clock (UTC)
 
-## Steps
+- 10:51 precheck and freeze read (no freeze); worktree, branch.
+- 10:57 the local production build with every page's release line opened. That change to `site/lib/release.ts` is not
+  committed and must not be (skip-worktree is set on it).
+- 11:09 first push: the tools and the readers' brief.
+- to 11:14 106 addresses opened at 1280 and 390 px; `check-values` over 192 addresses; 531 links followed.
+- 11:19 to 11:25 the reads of strangers, 72 pages; the verdicts; the rows; the audit's first version.
 
-- 10:51 UTC (s35000): start. Chain 985's branch `wip/c985-launch` holds its measuring script and no audit page, so its
-  method is kept: a local production build with every page open and no cookie, which is what a stranger will get on
-  4 January.
-- 10:56 UTC (s35000): precheck exit 0, no freeze, no other window running here. Build started under the build lock, with no
-  model key, no service key and no internal token in the worktree.
-- 10:57 UTC (s35000): the measuring script extended: a finger's tap at 390 px, the visible text kept for the fresh readers,
-  marks of unfinished text.
+## Settled, so that nobody looks again
+
+- The battery game plays to its end on a phone in all three modes. A first run could not find the button in Normal and
+  Hard: the script looked for "Charge" and the button says "Hold to charge (buy)". The script's fault, not the page's.
+- `check-values` fails 18 pages and no figure: `/policy` has none, and 17 addresses of held grids answer 404.
+- The board's strip does not compare different days: it falls back to the last day all its grids hold.

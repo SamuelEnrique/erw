@@ -22,7 +22,7 @@ await Promise.all(["Easy", "Normal", "Hard"].map((mode) => withBrowser(async (h)
     await h.send("Network.enable");
     await h.send("Network.setBlockedURLs", { urls: ["*/api/*"] });
     await h.send("Emulation.setTouchEmulationEnabled", { enabled: true, maxTouchPoints: 1 });
-    await h.goto(`${base}/play/battery`);
+    await h.go(`${base}/play/battery`);
     await h.sleep(2500);
     log.push(`mode ${await click(h, mode)}`);
     await h.sleep(400);
@@ -31,7 +31,7 @@ await Promise.all(["Easy", "Normal", "Hard"].map((mode) => withBrowser(async (h)
     log.push(`start now ${await click(h, "Start now")}`);
     await h.sleep(1500);
     await shot(h, `play_${mode}_a.jpg`);
-    const box = await h.evaluate("(() => { const b=[...document.querySelectorAll('button')].find((e)=>/^(charge|buy)/i.test(e.innerText.trim())); if(!b) return null; const r=b.getBoundingClientRect(); return {x:r.x+r.width/2,y:r.y+r.height/2,vis:r.top>=0&&r.bottom<=innerHeight,t:b.innerText}; })()");
+    const box = await h.evaluate("(() => { const b=[...document.querySelectorAll('button')].find((e)=>/charge/i.test(e.innerText.trim())); if(!b) return null; const r=b.getBoundingClientRect(); return {x:r.x+r.width/2,y:r.y+r.height/2,vis:r.top>=0&&r.bottom<=innerHeight,t:b.innerText}; })()");
     log.push(`charge button ${JSON.stringify(box)}`);
     if (box) {
       await h.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x: box.x, y: box.y }] });
