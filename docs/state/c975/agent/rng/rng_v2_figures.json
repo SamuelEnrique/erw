@@ -1498,22 +1498,6 @@
    }
   },
   {
-   "name": "mcost",
-   "figure": "20.80",
-   "what": "Montauk, all costs of the RNG segment for each MMBtu, USD",
-   "how": "a/b",
-   "in": {
-    "a": [
-     32073,
-     "S25"
-    ],
-    "b": [
-     1542,
-     "S25"
-    ]
-   }
-  },
-  {
    "name": "mroy",
    "figure": "5.56",
    "what": "Montauk, royalties, transport and plant fuel for each MMBtu, USD",
@@ -1953,22 +1937,6 @@
    }
   },
   {
-   "name": "sfgal",
-   "figure": "33",
-   "what": "South Fork, cost for each gallon a year, USD",
-   "how": "a/b",
-   "in": {
-    "a": [
-     85,
-     "S119"
-    ],
-    "b": [
-     2.6,
-     "S119"
-    ]
-   }
-  },
-  {
    "name": "sfitc",
    "figure": "31",
    "what": "the investment tax credit's part of South Fork's cost, percent",
@@ -2195,22 +2163,6 @@
    }
   },
   {
-   "name": "fortdrawn",
-   "figure": "154.8",
-   "what": "OPAL, preferred stock facility drawn by 30 September 2026, USD million",
-   "how": "a-b",
-   "in": {
-    "a": [
-     180,
-     "S100"
-    ],
-    "b": [
-     25.2,
-     "S31"
-    ]
-   }
-  },
-  {
    "name": "aemx",
    "figure": "5.0",
    "what": "Aemetis Biogas, redemption price over four times the third quarter's sales to customers, times",
@@ -2239,22 +2191,6 @@
     "b": [
      43.4,
      "S43"
-    ]
-   }
-  },
-  {
-   "name": "lcdef",
-   "figure": "2.06",
-   "what": "deficits less credits, second quarter of 2026, million",
-   "how": "a-b",
-   "in": {
-    "a": [
-     10.21,
-     "S42"
-    ],
-    "b": [
-     8.15,
-     "S42"
     ]
    }
   },
@@ -2303,26 +2239,6 @@
     "b": [
      2.29,
      "S25"
-    ]
-   }
-  },
-  {
-   "name": "ligh",
-   "figure": "28",
-   "what": "Lightning Renewables, planned money for each plant, USD million",
-   "how": "(a+b)/c",
-   "in": {
-    "a": [
-     780,
-     "S130"
-    ],
-    "b": [
-     300,
-     "S130"
-    ],
-    "c": [
-     39,
-     "S130"
     ]
    }
   },
@@ -2815,6 +2731,10 @@
   {
    "said": "The cause of the November fall was looked for and not found",
    "why": "OPAL's filings of November and December 2026 (S5, S6, S31, S33, S181, S189) and the web were searched for a reason; none gives one."
+  },
+  {
+   "said": "31 August and 16 October 2026 Small refinery exemptions For 2025",
+   "why": "S47 says EPA did not establish reallocation volumes for cellulosic biofuel, and its table leaves the cellulosic percentages unchanged."
   }
  ]
 }

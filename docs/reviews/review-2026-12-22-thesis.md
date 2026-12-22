@@ -2,7 +2,7 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-## Which reports can carry ERW's name on 4 January (kept current; last written 22:38 UTC, 22 December)
+## Which reports can carry ERW's name on 4 January (kept current; last written 22:42 UTC, 22 December)
 
 **The course now is chain 995's, on your word of 22 December.** An agent writes the report from the checked store and our tables, two
 fresh readers judge it, each alone, and an editor who has first read as the next reader will mends it. It goes round until both give 8,
@@ -18,10 +18,10 @@ or four versions have been read. Every version and verdict is kept in `docs/stat
 | Geothermal | 7, 6 | 7, 7 (chain 995) | Not at your bar. Every reader would show it |
 | Uranium | 7, 6 | 6.5, 6.5; 7, 7.5 | Not at your bar. Both readers of version 2 would show it, and neither found a wrong figure. Missing: Cameco's agreement to buy all the output of one planned plant. Two sums the press reports are left out under your rule on primary pages. Version 3 under way |
 | Renewable gas | 7, 7 | 6.5, 6.5 | Not yet: two dairy and landfill margins on unlike bases, and the year's record diesel price is missing. Version 2 being written |
-| Time to connect | 7, 6 | 6.5, 6.5 | Not yet: a court struck down the tax notice the report leans on, and the first page sets the tax date against the wrong wait. Version 2, with both mended, is being read |
-| Curtailment | 6, 6 | 6.5, 6.5 | Not yet: a young company whose whole business is this niche is missing, and a lease between related companies stands as a market price. Version 2, with both mended, is being read |
+| Time to connect | 7, 6 | 6.5, 6.5; 7.5, 7.5 | Not at your bar. Both readers of version 2 would show it. Missing: two rounds of 8 October (Voltus, VEIR) and the Texas allowance above which a new plant pays for its own connection. Version 3 under way |
+| Curtailment | 6, 6 | 6.5, 6.5; 6.5, 6.5 | Not yet: the figures hold, but a first-page claim on where the year's money went leaves out Crusoe's USD 3.9 billion, which its own table lists. Version 3 under way |
 | Queue withdrawals | 6, 6 | 6.5, 7.5 | Not yet: a charge is worked out on the wrong base, and the repayment of grid costs is left out. One reader of two would show it. Version 2 being written |
-| Crude exports | 7, 6 | 6, 6.5 | Not yet: the license of the Blue Marlin port (November) is known from the press only, and the report hid it instead of naming the paper. Version 2, which names it, is being read |
+| Crude exports | 7, 6 | 6, 6.5; 7.5, 7 | Not at your bar. Both readers of version 2 would show it. Missing: the rise of imports from Venezuela, and the government's own forecast of when the reserve's oil comes back. Version 3 under way |
 | US diesel exports (new) | never seen | its lists are closed; the facts for its first report are with their second reader | Not yet read |
 | US coal plants kept open (new) | never seen | its lists are closed; the facts for its first report are being gathered | Not yet read |
 
@@ -30,6 +30,8 @@ or four versions have been read. Every version and verdict is kept in `docs/stat
   One likely reason, not tested: its writers could open a page and use it at once, and these may not.
 - **One rule is stricter than chain 995's.** Its writers could add a page they opened themselves. You asked for every figure from the store or
   a table, so here a new page goes into the store first and a second reader opens it before a report may use it.
+- **A new stage since version 2.** Both of curtailment's readers stopped at a claim its own table contradicts, and uranium's named one of the same kind. From here a third
+  agent tries every claim against the report's own tables, without the web, before two strangers read it.
 - **What the press alone reports costs points.** Both readers of uranium 2 asked for two rounds' sums from Axios and Fortune, marked as reported. Your rule
   keeps them out, and the report names the paper and the month without the sum. This is question 5 below, now for sums as well as names.
 - **Web searches are the limit now.** This window's allowance (1,000, then about 100 an hour) ran out at about 22:33 UTC. A reader uses about 30. When it is refused

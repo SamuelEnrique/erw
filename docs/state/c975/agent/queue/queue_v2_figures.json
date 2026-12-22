@@ -787,26 +787,6 @@
    "variable": "request_to_agreement_median_months"
   },
   {
-   "name": "cwn",
-   "t": "T5",
-   "table": "iso_queue_snapshot_summary",
-   "by": "year",
-   "how": "value",
-   "times": 1,
-   "entity": "iso_queue:caiso",
-   "variable": "withdrawn_count"
-  },
-  {
-   "name": "cwm",
-   "t": "T5",
-   "table": "iso_queue_snapshot_summary",
-   "by": "year",
-   "how": "value",
-   "times": 0.001,
-   "entity": "iso_queue:caiso",
-   "variable": "withdrawn_mw"
-  },
-  {
    "name": "lla",
    "t": "T6",
    "table": "ercot_large_load_status",
@@ -2460,7 +2440,7 @@
    }
   },
   {
-   "name": "iash",
+   "name": "iashw",
    "figure": "25",
    "what": "percent of the active capacity in the lab's project file that had a signed agreement at the end of 2025",
    "how": "100*a/b",
