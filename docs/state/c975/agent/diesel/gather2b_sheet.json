@@ -1,0 +1,43 @@
+{
+ "key": "diesel",
+ "niche": "US diesel exports",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "CVR Energy: what it does in the niche: Refiner of about 384,000 barrels a day of crude oil, up from about 207,000 before it closed its purchase of Marathon Petroleum's St. Paul Park, Minnesota plant, of 105,000, and Mandan, North Dakota plant, of 72,000 (as of 2026-12-15)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000054/exhibit991-acquisitionclos.htm",
+   "said": "December 15, 2026 ... announced the completion of its previously announced acquisition ... the 105,000 barrel-per-day St. Paul Park refinery in Minnesota and the 72,000 barrel-per-day Mandan refinery in North Dakota. ... With the closing of the transaction, CVR Energy's crude oil throughput capacity increases from approximately 207,000 to approximately 384,000 barrels per day"
+  },
+  {
+   "id": "c2.role",
+   "claim": "Amber Energy: what it does in the niche: Buyer whose bid for the parent of Citgo the federal court in Delaware chose more than a year ago; on 14 December 2026 it told the court that it was still seeking the US Treasury's approval, as it had for over a year (as of 2026-12-14)",
+   "url": "https://goldreserve.bm/s/3-Elliott-Amber-_-Answering-Brief-in-Opposition.pdf",
+   "said": "Filed 12/14/26 ... Attorneys for Amber Energy, Inc. ... resulted in the Court selecting Amber's fully financed, actionable bid more than a year ago. ... Amber has diligently and productively pursued OFAC approval for over a year"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-10-21: The federal appeals court for the Third Circuit heard argument in the appeal against the order that approves the sale of the parent of Citgo to Amber Energy.",
+   "url": "https://goldreserve.bm/s/3-Elliott-Amber-_-Answering-Brief-in-Opposition.pdf",
+   "said": "the pending appeal from the Sale Order ... The Third Circuit denied both motions and heard oral argument on October 21, 2026."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"The federal appeals court for the Third Circuit heard argument in the appeal against the order that approves the sale of the parent of Citgo to Amber Energy.\" is still open as of 2026-12-21: The appeal was still pending, and the US Treasury's licence for the sale still outstanding, by the brief Gold Reserve filed that day.",
+   "url": "https://goldreserve.bm/s/2026-12-21-2727-Crystallex-International-Corporation-v-REPLY-BRIEF-re-2711-MOTION-to-Vacate-2553-Opi.pdf",
+   "said": "Filed 12/21/26 ... The point thus is not just that the existing Third Circuit appeal remains pending or an OFAC license remains outstanding"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-10-21: Kpler said the US Gulf Coast had supplied almost half of the diesel that northwest Europe imported over the past twelve months, a much larger share than a year before.",
+   "url": "https://www.kpler.com/blog/diesel-arbitrage-why-freight-has-shut-the-europe-import-window",
+   "said": "October 21, 2026 ... The US Gulf Coast supplied almost half of North West Europe's diesel imports over the past 12 months, a much larger share than a year earlier."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Kpler said the US Gulf Coast had supplied almost half of the diesel that northwest Europe imported over the past twelve months, a much larger share than a year before.\" was followed on 2026-12-11: In the first ten days of December the diesel and similar fuels shipped from the US Gulf Coast across the Atlantic rose to 600 thousand barrels a day, by Kpler's count.",
+   "url": "https://www.kpler.com/blog/vlcc-rates-search-for-a-floor-as-mrs-surge",
+   "said": "December 11, 2026 ... The first decade of December has seen PADD 3 MR loadings climb to a record of 2.6 Mbd, with transatlantic Middle Distillate volumes rising to 600 kbd."
+  }
+ ]
+}
