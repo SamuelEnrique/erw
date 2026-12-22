@@ -1,0 +1,21 @@
+diff --git a/site/components/Num.tsx b/site/components/Num.tsx
+index a4b05eae9b..9e11782766 100644
+--- a/site/components/Num.tsx
++++ b/site/components/Num.tsx
+@@ -1,4 +1,4 @@
+-import { LICENSE_NEEDED, gridEntityOfKey, gridOfEntity, licenseGridTitle, licenseHeldGrid, licenseHeldRow, licenseTitle } from "@/lib/license";
++import { LICENSE_NEEDED, gridEntityOfKey, gridOfEntity, licenseByGrid, licenseGridTitle, licenseHeldGrid, licenseHeldRow, licenseTitle } from "@/lib/license";
+ 
+ // A number on the page, carrying where it came from: `check` names the Supabase
+ // table and key it was read from, and `raw` the value as read. scripts/check-values.mjs
+@@ -72,6 +72,10 @@ export function heldBy(check: string): { table: string; title: string } | null {
+   else if (head === "dcgrid" && p[1] === "reserve_margin") table = "ercot_cdr_reserve_margins";
+   else if (head in KEY_TABLE) table = KEY_TABLE[head];
+   if (!table) return null;
++  // Samuel's answer 4 of 30 November 2026 (docs/reviews/for-samuel-2026-11-30.md): EIA's own demand, generation and carbon
++  // are in the public domain for every grid, and the pages draw them. The hold of a table decided by grid is on the grids'
++  // own prices, so an EIA-930 row of it is shown; it was asked about whole, and even Texas's demand read "license needed"
++  if (licenseByGrid(table) && p.slice(1).some((x) => /^eia930:/i.test(x))) return null;
+   return licenseHeldRow(table, entity ?? (head.startsWith("series") || head === "es" ? undefined : null)) ? { table, title: licenseTitle(table) } : null;
+ }
+ 

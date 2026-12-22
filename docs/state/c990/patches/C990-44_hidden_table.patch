@@ -1,0 +1,22 @@
+diff --git a/site/app/tokens.css b/site/app/tokens.css
+index e6f7517be6..7d0e7487f8 100644
+--- a/site/app/tokens.css
++++ b/site/app/tokens.css
+@@ -410,7 +410,7 @@ body:has(.brand-a) > footer :focus-visible {
+   .brand-a figure:not([data-chart-width]) > svg[role="img"] {
+     min-width: 600px;
+   }
+-  .brand-a figure:not([data-chart-width]):has(> svg[role="img"]) > :not(svg) {
++  .brand-a figure:not([data-chart-width]):has(> svg[role="img"]) > :not(svg, .sr-only) {
+     position: sticky;
+     left: 0;
+   }
+@@ -425,7 +425,7 @@ body:has(.brand-a) > footer :focus-visible {
+   .brand-a figure:not([data-chart-width]) > [data-bars-hover]:has(> svg[role="img"]) {
+     min-width: 600px;
+   }
+-  .brand-a figure:not([data-chart-width]):has(> [data-bars-hover] > svg[role="img"]) > :not([data-bars-hover]) {
++  .brand-a figure:not([data-chart-width]):has(> [data-bars-hover] > svg[role="img"]) > :not([data-bars-hover], .sr-only) {
+     position: sticky;
+     left: 0;
+   }

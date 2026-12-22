@@ -26,11 +26,15 @@ Do not edit the audit itself. Push with `bash docs/state/c990/tools/push.sh`, wh
 - The cold second reader refuted the first version in parts; each claim checked, then taken: Storage and six pages down to
   "with mends" (111 refused downloads, not 4), the map (278 rows of a held table, row C990-43), Curtailment (this audit's
   picture was wrong: every full desk picture was taken again), seven mends rewritten.
+- 12:05 a second cold reader on rows C990-31 to 45: the event pages were wrongly put off (Samuel's answer 4 of 30 November
+  allows EIA's figures); the mend was written, built here and read: 1,014 of 1,014 figures match. Three more mends tried in
+  the same build. All four are patches in `docs/state/c990/patches/`, the site's files are back as main has them.
+- The build in `site/.next` is the one WITH the four patches: build again before measuring main.
 
 ## Settled, so that nobody looks again
 
-- The battery game ends properly on a phone in all three modes. The first two runs were not at phone width (Chrome's window is
-  never under 500 px: set the device metrics), so their "390 px" was wrong; the third was, and found row C990-31.
+- The battery game ends properly on a phone in all three modes. In Normal and Hard its two buttons stand 666 to 748 px down:
+  off a 664 px screen, in view at 844 (`tools/play_tap.mjs`; `play.mjs` moved the page before it measured).
 - `check-holds.mjs` lists 23 figures (Texas's and California's bills, a load the reader types): none is of a held grid.
 - `check-values` fails 18 pages and no figure: `/policy` has none, and 17 addresses of held grids answer 404.
 - The board's strip does not compare different days: it falls back to the last day all its grids hold.

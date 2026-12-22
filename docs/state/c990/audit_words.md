@@ -1,7 +1,8 @@
 # The launch audit: what can open on 4 January 2027
 
-Energy Research Warehouse (ERW), chain 990, 22 December 2026, from the portable laptop. Third version, corrected after
-a second reader tried to refute the first (section "What the second reader changed"), and kept current until the chain ends. Read on `origin/main` at `578d7259fe`, a production build on this machine with every page's release line
+Energy Research Warehouse (ERW), chain 990, 22 December 2026, from the portable laptop. Fourth version, corrected after
+two second readers tried to refute it (section "What the second readers changed"),
+and kept current until the chain ends. Read on `origin/main` at `578d7259fe`, a production build on this machine with every page's release line
 opened, as a visitor with no cookie. Nothing was landed and production was not touched.
 
 **In one paragraph.** Many tools can open, as you asked. Of the nineteen addresses that make up your sixteen tools,
@@ -9,9 +10,13 @@ opened, as a visitor with no cookie. Nothing was landed and production was not t
 the Datacenters tracker (its list is held) and Deals (every deal is held). No page fails to load, none is wider than a
 phone, and every checked figure agrees with its table: 14,933 match, and 3 more on the home page had only been overtaken by a
 newer price. That check is thin on the tools (Board, Queues, Policy, the map, Companies and one grid's page have no checked
-figure at all) and cannot see a wrong table or a wrong name; five faults of that kind were found by reading: rows
-C990-1, C990-25, C990-32, C990-33 and C990-43. The rest of what is wrong is how the pages open and speak: on a phone the newest years
+figure at all) and cannot see a wrong table or a wrong name; four faults of that kind were found by reading: rows
+C990-1, C990-25, C990-32 and C990-43. The rest of what is wrong is how the pages open and speak: on a phone the newest years
 are off screen, the first lines are table names and licenses, and few pages say their answer in a sentence.
+
+**The best news in it.** The nine event pages can open. They read "license needed" 409 times, though you ruled on
+30 November that EIA's public figures are drawn; one small rule in the code does what you ruled (row C990-33). Tried here:
+1,014 of 1,014 figures match their tables, and two new readers who saw the mended pages would send part of them on.
 
 ## The table to read first: the tools
 
@@ -47,7 +52,7 @@ One landing each, the first six before anything else.
 |---|---|---|
 | C990-1 | The stacked mix chart is painted over in red when batteries charge | Grid, both pages |
 | C990-25 | Three hubs of Texas are all called "ERCOT HB_HUBAVG", so a ranking of five grids lists ERCOT three times | Datacenters, grid by grid |
-| C990-33 | The event pages' charts draw a table held for a license, beside figures that say "license needed" | the event pages: must land before any of them opens |
+| C990-33 | EIA's public figures hidden behind "license needed", against your answer of 30 November; the mend is written and tried | the nine event pages, their index and a problem set |
 | C990-43 | The map gives a visitor 278 datacenters of a table held for a license | the project map: must land before it opens |
 | C990-26 | 111 download links that refuse a visitor | 23 pages: your word (question 2), or the links go |
 | C990-2 | A tool's own files stay shut when its page opens | Batteries, Generators, the board's battery rows, problem sets |
@@ -61,17 +66,29 @@ Three things recur on nearly every page and are design, so they are here and not
 lines above every page; "Decisions on this page (each with its default and its source on hover)" reads as an internal
 log to every reader who noticed it, and a phone has no hover; ERW, ERCOT, CAISO and SPP are never spelled out.
 
-## What the second reader changed
+## What the second readers changed
 
-A reader with no part in the first version was given its rows and verdicts and told to refute them. Each claim was checked
-here before it was taken.
+Two readers with no part in this audit were given its rows and verdicts and told to refute them. Each claim was checked here
+before it was taken.
 
+- **The event pages were "not for 4 January" and can open.** The first version took their charts for a breach of a hold. They
+  are what your answer of 30 November allows; the figures were wrong to be hidden.
 - **Storage was "ready now" and is not:** 16 of its download links refuse a visitor. Six more pages moved for the same cause.
 - **The map** draws a held table's rows (C990-43). The first version missed it.
+- **The demo films** do show their answers. The first version judged them from one still.
 - **Curtailment's "squashed sliver"** was this audit's picture and not the page. The real fault is its dates.
-- **Seven mends were changed** because they would not have worked as written: C990-1, 2, 3, 7, 11, 16 and 25.
+- **The battery game's buttons** are off the screen on a small phone only, not on every phone.
+- **Twenty-three rows were rewritten:** C990-1, 2, 3, 7, 11, 14, 16, 25, 26, 31 to 40 and 42 to 45. Each says what changed where
+  the fault itself was wrong.
 - **Asked and found sound:** whether the policy monitor shows the held publisher's records. Its builder leaves them out, 0 of
   1,639.
+
+## Mends already written
+
+Four are on this branch as patches, tried together on a local build and not landed (`docs/state/c990/patches/`): the event
+pages' figures (C990-33), the Grid's red bands and its crowded axis (C990-1 and C990-45), and the blank third of a screen on
+the Datacenters page (C990-44). Of the 79 test files that name the changed files, two pin the old behavior and are named in
+the rows; the others give the same result with and without the patches. The whole suite was not run: the landing gate does.
 
 ## The other pages
 
@@ -95,7 +112,8 @@ here before it was taken.
   111 downloads (row C990-26), the battery's 3 files, the seller's 3, the Roundup's picture, and `/thesis`, linked from the
   menu of about 100 pages. The first version took a sample and counted 12.
 - **Held figures.** The site's own `check-holds.mjs` over 104 pages lists 23 figures, all of Texas's and California's bills or
-  a load typed by the reader, none of a held grid. It does not read a chart's lines: row C990-33 was found by hand, and nor does it read the map's file: row C990-43.
+  a load typed by the reader, none of a held grid. It does not read a chart's lines or the map's file: row
+  C990-43 was found by hand.
 - **The desk pictures.** The strangers' full pictures at 1280 px were taken just after a measurement that narrows the page, so
   charts below the first screen were drawn narrow in them. All were taken again; what they said of a chart's width at a desk
   was looked at on the live page, and the one finding that rested on it (Curtailment's) is corrected.

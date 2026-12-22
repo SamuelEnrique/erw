@@ -1,7 +1,8 @@
 # The launch audit: what can open on 4 January 2027
 
-Energy Research Warehouse (ERW), chain 990, 22 December 2026, from the portable laptop. Third version, corrected after
-a second reader tried to refute the first (section "What the second reader changed"), and kept current until the chain ends. Read on `origin/main` at `578d7259fe`, a production build on this machine with every page's release line
+Energy Research Warehouse (ERW), chain 990, 22 December 2026, from the portable laptop. Fourth version, corrected after
+two second readers tried to refute it (section "What the second readers changed"),
+and kept current until the chain ends. Read on `origin/main` at `578d7259fe`, a production build on this machine with every page's release line
 opened, as a visitor with no cookie. Nothing was landed and production was not touched.
 
 **In one paragraph.** Many tools can open, as you asked. Of the nineteen addresses that make up your sixteen tools,
@@ -9,9 +10,13 @@ opened, as a visitor with no cookie. Nothing was landed and production was not t
 the Datacenters tracker (its list is held) and Deals (every deal is held). No page fails to load, none is wider than a
 phone, and every checked figure agrees with its table: 14,933 match, and 3 more on the home page had only been overtaken by a
 newer price. That check is thin on the tools (Board, Queues, Policy, the map, Companies and one grid's page have no checked
-figure at all) and cannot see a wrong table or a wrong name; five faults of that kind were found by reading: rows
-C990-1, C990-25, C990-32, C990-33 and C990-43. The rest of what is wrong is how the pages open and speak: on a phone the newest years
+figure at all) and cannot see a wrong table or a wrong name; four faults of that kind were found by reading: rows
+C990-1, C990-25, C990-32 and C990-43. The rest of what is wrong is how the pages open and speak: on a phone the newest years
 are off screen, the first lines are table names and licenses, and few pages say their answer in a sentence.
+
+**The best news in it.** The nine event pages can open. They read "license needed" 409 times, though you ruled on
+30 November that EIA's public figures are drawn; one small rule in the code does what you ruled (row C990-33). Tried here:
+1,014 of 1,014 figures match their tables, and two new readers who saw the mended pages would send part of them on.
 
 ## The table to read first: the tools
 
@@ -34,7 +39,7 @@ are off screen, the first lines are table names and licenses, and few pages say 
 | Project map, `/map` | Ready with mends | It draws 278 datacenters of a table held for a license: they come out, or you rule that they may be shown. |
 | Deals, `/deals` | Not for 4 January | All 590 deals are held for a license, so there is not one deal to read. |
 | Companies, `/companies` | Ready with mends | The ranking figure, Footprint MW, is not defined, and a row's parts do not add to it. |
-| Games: the battery, `/play/battery` | Ready with mends | On a phone, in Normal and Hard, the charge and sell buttons are below the screen while the clock runs. |
+| Games: the battery, `/play/battery` | Ready with mends | On a small phone, in Normal and Hard, the charge and sell buttons are just under the screen while the clock runs. |
 | Games: the EV, `/play/ev` | **Ready now** | It never says yes or no in a sentence, nor that it counts only price and fuel. |
 
 ## What needs your word
@@ -67,7 +72,7 @@ One landing each, the first six before anything else.
 |---|---|---|
 | C990-1 | The stacked mix chart is painted over in red when batteries charge | Grid, both pages |
 | C990-25 | Three hubs of Texas are all called "ERCOT HB_HUBAVG", so a ranking of five grids lists ERCOT three times | Datacenters, grid by grid |
-| C990-33 | The event pages' charts draw a table held for a license, beside figures that say "license needed" | the event pages: must land before any of them opens |
+| C990-33 | EIA's public figures hidden behind "license needed", against your answer of 30 November; the mend is written and tried | the nine event pages, their index and a problem set |
 | C990-43 | The map gives a visitor 278 datacenters of a table held for a license | the project map: must land before it opens |
 | C990-26 | 111 download links that refuse a visitor | 23 pages: your word (question 2), or the links go |
 | C990-2 | A tool's own files stay shut when its page opens | Batteries, Generators, the board's battery rows, problem sets |
@@ -81,17 +86,29 @@ Three things recur on nearly every page and are design, so they are here and not
 lines above every page; "Decisions on this page (each with its default and its source on hover)" reads as an internal
 log to every reader who noticed it, and a phone has no hover; ERW, ERCOT, CAISO and SPP are never spelled out.
 
-## What the second reader changed
+## What the second readers changed
 
-A reader with no part in the first version was given its rows and verdicts and told to refute them. Each claim was checked
-here before it was taken.
+Two readers with no part in this audit were given its rows and verdicts and told to refute them. Each claim was checked here
+before it was taken.
 
+- **The event pages were "not for 4 January" and can open.** The first version took their charts for a breach of a hold. They
+  are what your answer of 30 November allows; the figures were wrong to be hidden.
 - **Storage was "ready now" and is not:** 16 of its download links refuse a visitor. Six more pages moved for the same cause.
 - **The map** draws a held table's rows (C990-43). The first version missed it.
+- **The demo films** do show their answers. The first version judged them from one still.
 - **Curtailment's "squashed sliver"** was this audit's picture and not the page. The real fault is its dates.
-- **Seven mends were changed** because they would not have worked as written: C990-1, 2, 3, 7, 11, 16 and 25.
+- **The battery game's buttons** are off the screen on a small phone only, not on every phone.
+- **Twenty-three rows were rewritten:** C990-1, 2, 3, 7, 11, 14, 16, 25, 26, 31 to 40 and 42 to 45. Each says what changed where
+  the fault itself was wrong.
 - **Asked and found sound:** whether the policy monitor shows the held publisher's records. Its builder leaves them out, 0 of
   1,639.
+
+## Mends already written
+
+Four are on this branch as patches, tried together on a local build and not landed (`docs/state/c990/patches/`): the event
+pages' figures (C990-33), the Grid's red bands and its crowded axis (C990-1 and C990-45), and the blank third of a screen on
+the Datacenters page (C990-44). Of the 79 test files that name the changed files, two pin the old behavior and are named in
+the rows; the others give the same result with and without the patches. The whole suite was not run: the landing gate does.
 
 ## The other pages
 
@@ -145,21 +162,21 @@ here before it was taken.
 | Ask ERCOT, `/ask/ercot` | Ready with mends | It shows no answer and no question to click, and cannot answer before 1 January. |
 | Policy: the monitor, `/policy?view=monitor&state=MD` | Ready with mends | Opened for one state, its charts and its long figures table stay national and do not say so. |
 | Attention, `/attention` | Not for 4 January | "The week's stories could not be read": the headlines behind its figure are held for a license. |
-| Events, `/events` | Not for 4 January | Seven of nine events show "license needed" where their figure should be. |
-| Event: Uri, `/events/uri-2021` | Not for 4 January | The demand answer is "license needed above what its baseline days predict". |
-| Event: Elliott, `/events/elliott-2022` | Not for 4 January | 80 "license needed", and a sentence that says a held figure agrees with a report. |
-| Event: COVID, `/events/covid-2020` | Not for 4 January | 69 "license needed", and two regions' peaks are impossible: 215,682 MW for the Mid-Atlantic, 43,225 for Tennessee. |
-| Event: California 2020, `/events/caiso-heat-2020` | Not for 4 January | 24 "license needed"; not one checked figure drawn. |
-| Event: California 2022, `/events/caiso-heat-2022` | Not for 4 January | 25 "license needed"; not one checked figure drawn. |
-| Event: Texas 2023, `/events/ercot-heat-2023` | Not for 4 January | 23 "license needed". |
-| Event: cold of 2025, `/events/cold-2025` | Not for 4 January | 58 "license needed". |
-| Event: heat of 2025, `/events/east-heat-2025` | Not for 4 January | 42 "license needed", a blank price chart, and not one checked figure drawn. |
-| Event: cold of 2026, `/events/cold-2026` | Not for 4 January | 57 "license needed", and a sentence with a blank date: "the highest daily mean not held on ." |
+| Events, `/events` | Ready with mends | Its cards hide EIA's public figures behind "license needed", against your answer of 30 November; one line of code brings them back. |
+| Event: Uri, `/events/uri-2021` | Ready with mends | The demand figures read "license needed", though they are public; one line of code brings them back. |
+| Event: Elliott, `/events/elliott-2022` | Ready with mends | 80 public figures read "license needed"; one line of code brings them back. |
+| Event: COVID, `/events/covid-2020` | Ready with mends | Impossible peaks, 215,682 MW for the Mid-Atlantic and 43,225 for Tennessee, beside 69 public figures that read "license needed". |
+| Event: California 2020, `/events/caiso-heat-2020` | Ready with mends | 24 public figures read "license needed"; one line of code brings them back. |
+| Event: California 2022, `/events/caiso-heat-2022` | Ready with mends | 25 public figures read "license needed"; one line of code brings them back. |
+| Event: Texas 2023, `/events/ercot-heat-2023` | Ready with mends | 23 public figures read "license needed"; one line of code brings them back. |
+| Event: cold of 2025, `/events/cold-2025` | Ready with mends | 58 public figures read "license needed"; one line of code brings them back. |
+| Event: heat of 2025, `/events/east-heat-2025` | Ready with mends | 42 public figures read "license needed"; one line of code brings them back. |
+| Event: cold of 2026, `/events/cold-2026` | Ready with mends | 57 public figures read "license needed"; one line of code brings them back. |
 | The bill, `/learn/bill` | **Ready now** | Five long cards come before "Build a bill". |
 | Problem sets, `/learn/problems` | **Ready now** | Each set lists its table names and file paths before its links. |
 | One company, `/companies/eia-6452` | Ready with mends | The sentence under its name is a list of raw values. |
 | A problem set, `/learn/problems/know-your-grid` | Ready with mends | Table codes and page paths where a student needs plain linked names. |
-| A problem set on events, `/learn/problems/when-the-grid-broke` | Not for 4 January | Its worked example divides "license needed" by "license needed". |
+| A problem set on events, `/learn/problems/when-the-grid-broke` | Ready with mends | Its worked example divides "license needed" by "license needed"; the event pages' mend fills it. |
 | Digest, `/digest` | Not for 4 January | Paused: the newest is of 12 November. |
 | One day's Digest, `/digest/2026-11-12` | Not for 4 January | Paused; its news section is "license needed". |
 | Roundup, `/roundup` | Not for 4 January | Paused, and its picture of week 45 answers 404. |
@@ -167,26 +184,26 @@ here before it was taken.
 | One stop of the tour, `/tour/8` | **Ready now** | It tells where to click on another page and shows nothing itself. |
 | Data and methods, `/data` | Ready with mends | It names one tool, Datacenters, and gives no way to find a table quickly. |
 | Data standard, `/data/standard` | Not for 4 January | The rulebook for whoever writes a connector, with every session's decisions in it. |
-| Data faults, `/data/faults` | Ready with mends | It says no fault is held for approval any longer and, in its list, that 8 are. |
+| Data faults, `/data/faults` | Ready with mends | Its list is of 16 November and says 8 faults are held; none is. |
 | Licenses, `/data/licenses` | Not for 4 January | A working log, not a page: 383,662 px long at a desk, with 2,073 lines naming files or sessions. |
 | A method note, `/data/methods/grid_network` | Not for 4 January | "A development diary rather than an explanation": session numbers, machine names and request logs. |
 | Terms, `/terms` | Ready with mends | The terms themselves are buried by a table of 588 sources with no search. |
 | Privacy, `/privacy` | Ready with mends | It says a reviewer's cookie lasts until 17 December 2026, and names no one to write to. |
 | Email, `/subscribe` | Not for 4 January | It offers the Digest and the Roundup, which are paused, and shows no issue. |
 | Demos, `/demos` | **Ready now** | A visitor sees no way from a film to its tool: right while the tools are shut (your instruction of 30 November), wrong on the day they open. |
-| Demo: battery, `/demos/battery` | Ready with mends | On a phone the film is the desk page cropped at both sides: the answer is cut in half. |
-| Demo: network, `/demos/network` | **Ready now** | It has no key to its colours and no finding in words. Open since 30 November. |
-| Demo: datacenter, `/demos/datacenter` | Ready with mends | The film shows a form being filled and never the price its title promises. |
+| Demo: battery, `/demos/battery` | Ready with mends | It plays in a loop with no way to stop it, and its finding is not in words. |
+| Demo: network, `/demos/network` | Ready with mends | It has no key to its colours and no finding in words. Open since 30 November. |
+| Demo: datacenter, `/demos/datacenter` | Ready with mends | It plays in a loop with no way to stop it, and its finding is not in words. |
 | Home, version 2, `/home/v2` | Not for 4 January | A draft of the front page. |
-| The in-review page, `/in-review` | Ready with mends | It does not name the tool a visitor came for, and lists about 35 others in one grey column. |
+| The in-review page, `/in-review` | Ready with mends | It lists about 35 open tools in one grey column. |
 | Draft reports, `/reports/draft/ai-gigawatts` | Not for 4 January | Drafts, internal: 404 to a visitor by design. |
 | Severance finder, real leases, `/severance/finder` | Not for 4 January | Internal: 404 to a visitor by design. |
 
 ## The three sorts
 
-**Ready now (6).** Games: the EV; The bill; Problem sets; One stop of the tour; Demos; Demo: network.
+**Ready now (5).** Games: the EV; The bill; Problem sets; One stop of the tour; Demos.
 
-**Ready with mends (61).** The rows named are in `docs/state/landing_request_window1.md`, one landing each; those that serve the whole site (C990-3, C990-5) are named only where they decide it.
+**Ready with mends (73).** The rows named are in `docs/state/landing_request_window1.md`, one landing each; those that serve the whole site (C990-3, C990-5) are named only where they decide it.
 
 | Page | Its rows |
 |---|---|
@@ -241,18 +258,30 @@ here before it was taken.
 | A research card | no row: what it needs is written in its line below, or is a ruling |
 | Ask ERCOT | C990-15 |
 | Policy: the monitor | C990-11, C990-34 |
+| Events | C990-33, C990-38 |
+| Event: Uri | C990-33, C990-38 |
+| Event: Elliott | C990-33, C990-38 |
+| Event: COVID | C990-33, C990-32, C990-38 |
+| Event: California 2020 | C990-33, C990-38 |
+| Event: California 2022 | C990-33, C990-38 |
+| Event: Texas 2023 | C990-33, C990-38 |
+| Event: cold of 2025 | C990-33, C990-38 |
+| Event: heat of 2025 | C990-33, C990-32, C990-38 |
+| Event: cold of 2026 | C990-33, C990-38 |
 | One company | C990-41 |
 | A problem set | C990-2 |
+| A problem set on events | C990-33 |
 | Tour | C990-28 |
 | Data and methods | C990-23 |
 | Data faults | C990-36 |
 | Terms | C990-29 |
 | Privacy | C990-35 |
 | Demo: battery | C990-39 |
+| Demo: network | C990-39 |
 | Demo: datacenter | C990-39 |
 | The in-review page | C990-37 |
 
-**Not for 4 January (36).** Thesis Builder; Datacenters: the tracker; Deals; Start (the reviewer's page); Energy equities; Power contracts; Datacenters: all grids; The shoulder hours; Flex Alert scorecard; Grid conditions; Explorer: queues; Deals: tracker; Deals: companies; Capital flows; Attention; Events; Event: Uri; Event: Elliott; Event: COVID; Event: California 2020; Event: California 2022; Event: Texas 2023; Event: cold of 2025; Event: heat of 2025; Event: cold of 2026; A problem set on events; Digest; One day's Digest; Roundup; Data standard; Licenses; A method note; Email; Home, version 2; Draft reports; Severance finder, real leases.
+**Not for 4 January (25).** Thesis Builder; Datacenters: the tracker; Deals; Start (the reviewer's page); Energy equities; Power contracts; Datacenters: all grids; The shoulder hours; Flex Alert scorecard; Grid conditions; Explorer: queues; Deals: tracker; Deals: companies; Capital flows; Attention; Digest; One day's Digest; Roundup; Data standard; Licenses; A method note; Email; Home, version 2; Draft reports; Severance finder, real leases.
 
 ## How it was read
 
@@ -261,14 +290,15 @@ here before it was taken.
   address of the Lower 48's mix, and the real leases (internal).
 - **Values.** The site's own `check-values.mjs` over 192 addresses. 18 pages failed it, none for a figure: `/policy` has no
   figure to check, and 17 addresses of PJM, NYISO, ISO-NE and MISO answer a visitor 404 (row C990-27).
-- **Strangers.** 102 pages were each read by a new reader (a Claude model, not a person) that saw only the pictures
+- **Strangers.** 104 pages were each read by a new reader (a Claude model, not a person) that saw only the pictures
   and the words, wrote what it understood from the first screen before opening the rest, and knew nothing of the project.
   Their words are in `docs/state/c990/reads/`. A page with none says so below.
 - **Links.** every file and download the pages draw was asked for, and three of each kind of page address: 641. 119 fail:
   111 downloads (row C990-26), the battery's 3 files, the seller's 3, the Roundup's picture, and `/thesis`, linked from the
   menu of about 100 pages. The first version took a sample and counted 12.
 - **Held figures.** The site's own `check-holds.mjs` over 104 pages lists 23 figures, all of Texas's and California's bills or
-  a load typed by the reader, none of a held grid. It does not read a chart's lines: row C990-33 was found by hand, and nor does it read the map's file: row C990-43.
+  a load typed by the reader, none of a held grid. It does not read a chart's lines or the map's file: row
+  C990-43 was found by hand.
 - **The desk pictures.** The strangers' full pictures at 1280 px were taken just after a measurement that narrows the page, so
   charts below the first screen were drawn narrow in them. All were taken again; what they said of a chart's width at a desk
   was looked at on the live page, and the one finding that rested on it (Curtailment's) is corrected.
@@ -389,7 +419,7 @@ Ready with mends. The ranking figure, Footprint MW, is not defined, and a row's 
 
 ### Games: the battery, `/play/battery`
 
-Ready with mends. On a phone, in Normal and Hard, the charge and sell buttons are below the screen while the clock runs.
+Ready with mends. On a small phone, in Normal and Hard, the charge and sell buttons are just under the screen while the clock runs.
 
 **Loads:** yes, 0.7 s here; 5,733 px long on a phone. **Values:** 9 checked, all match. **License needed:** 0. **Charts:** mouse none drawn, finger none drawn. **Thirty seconds:** Clear, and the reader would press Start. **Phone:** Played to the end in all three modes at 390 px: Easy's buttons are in view, Normal's and Hard's are not (at 779 and 759 px down a 664 px screen). **Unfinished or machine-made:** "The game's rules (version 5)"; MISO's and SPP's reports named on a Texas and California game. **Rows:** C990-31.
 
@@ -689,63 +719,63 @@ Not for 4 January. "The week's stories could not be read": the headlines behind 
 
 ### Events, `/events`
 
-Not for 4 January. Seven of nine events show "license needed" where their figure should be.
+Ready with mends. Its cards hide EIA's public figures behind "license needed", against your answer of 30 November; one line of code brings them back.
 
-**Loads:** yes, 0.1 s here; 2,772 px long on a phone. **Values:** 2 checked, all match. **License needed:** 9. **Charts:** mouse none drawn, finger none drawn. **Thirty seconds:** Clear. **Phone:** Nothing cut. **Unfinished or machine-made:** "(session 60)".
+**Loads:** yes, 0.1 s here; 2,772 px long on a phone. **Values:** 2 checked, all match. **License needed:** 9. **Charts:** mouse none drawn, finger none drawn. **Thirty seconds:** Clear. **Phone:** Nothing cut. **Unfinished or machine-made:** "(session 60)". **Rows:** C990-33, C990-38.
 
 ### Event: Uri, `/events/uri-2021`
 
-Not for 4 January. The demand answer is "license needed above what its baseline days predict".
+Ready with mends. The demand figures read "license needed", though they are public; one line of code brings them back.
 
-**Loads:** yes, 1.4 s here; 8,185 px long on a phone. **Values:** 9 checked, all match. **License needed:** 22. **Charts:** mouse 7 of 8, finger 4 of 4. **Thirty seconds:** Clear on price only. **Phone:** The estimate table is crushed. **Unfinished or machine-made:** "license neededlicense needed to license needed".
+**Loads:** yes, 1.4 s here; 8,185 px long on a phone. **Values:** 9 checked, all match. **License needed:** 22. **Charts:** mouse 7 of 8, finger 4 of 4. **Thirty seconds:** Clear on price only. **Phone:** The estimate table is crushed. **Unfinished or machine-made:** "license neededlicense needed to license needed". **Rows:** C990-33, C990-38.
 
 ### Event: Elliott, `/events/elliott-2022`
 
-Not for 4 January. 80 "license needed", and a sentence that says a held figure agrees with a report.
+Ready with mends. 80 public figures read "license needed"; one line of code brings them back.
 
-**Loads:** yes, 0.6 s here; 12,099 px long on a phone. **Values:** 10 checked, all match. **License needed:** 80. **Charts:** mouse 8 of 8, finger 4 of 4. **Thirty seconds:** Clear from the top chart. **Phone:** The estimate table is crushed. **Unfinished or machine-made:** "the twin of warehouse/derived/event_study.py". **Rows:** C990-33.
+**Loads:** yes, 0.6 s here; 12,099 px long on a phone. **Values:** 10 checked, all match. **License needed:** 80. **Charts:** mouse 8 of 8, finger 4 of 4. **Thirty seconds:** Clear from the top chart. **Phone:** The estimate table is crushed. **Unfinished or machine-made:** "the twin of warehouse/derived/event_study.py". **Rows:** C990-33, C990-38.
 
 ### Event: COVID, `/events/covid-2020`
 
-Not for 4 January. 69 "license needed", and two regions' peaks are impossible: 215,682 MW for the Mid-Atlantic, 43,225 for Tennessee.
+Ready with mends. Impossible peaks, 215,682 MW for the Mid-Atlantic and 43,225 for Tennessee, beside 69 public figures that read "license needed".
 
-**Loads:** yes, 0.8 s here; 10,729 px long on a phone. **Values:** 7 checked, all match. **License needed:** 69. **Charts:** mouse 8 of 8, finger 4 of 4. **Thirty seconds:** The topic, not the answer. **Phone:** The estimate tables are cut. **Unfinished or machine-made:** "license needed below what its baseline days predict". **Rows:** C990-32, C990-33.
+**Loads:** yes, 0.8 s here; 10,729 px long on a phone. **Values:** 7 checked, all match. **License needed:** 69. **Charts:** mouse 8 of 8, finger 4 of 4. **Thirty seconds:** The topic, not the answer. **Phone:** The estimate tables are cut. **Unfinished or machine-made:** "license needed below what its baseline days predict". **Rows:** C990-33, C990-32, C990-38.
 
 ### Event: California 2020, `/events/caiso-heat-2020`
 
-Not for 4 January. 24 "license needed"; not one checked figure drawn.
+Ready with mends. 24 public figures read "license needed"; one line of code brings them back.
 
-**Loads:** yes, 0.3 s here; 8,065 px long on a phone. **Values:** no checked figure. **License needed:** 24. **Charts:** mouse 6 of 7, finger 4 of 4. **Thirty seconds:** The topic, not the answer. **Phone:** Tables cut; one is crushed. **Unfinished or machine-made:** "approved by Samuel on 30 November 2026", shown to a visitor. **Rows:** C990-33.
+**Loads:** yes, 0.3 s here; 8,065 px long on a phone. **Values:** no checked figure. **License needed:** 24. **Charts:** mouse 6 of 7, finger 4 of 4. **Thirty seconds:** The topic, not the answer. **Phone:** Tables cut; one is crushed. **Unfinished or machine-made:** "approved by Samuel on 30 November 2026", shown to a visitor. **Rows:** C990-33, C990-38.
 
 ### Event: California 2022, `/events/caiso-heat-2022`
 
-Not for 4 January. 25 "license needed"; not one checked figure drawn.
+Ready with mends. 25 public figures read "license needed"; one line of code brings them back.
 
-**Loads:** yes, 0.3 s here; 8,219 px long on a phone. **Values:** no checked figure. **License needed:** 25. **Charts:** mouse 6 of 7, finger 4 of 4. **Thirty seconds:** The topic, not the answer. **Phone:** Four tables cut. **Unfinished or machine-made:** Promises the temperature of two cities and shows none. **Rows:** C990-33.
+**Loads:** yes, 0.3 s here; 8,219 px long on a phone. **Values:** no checked figure. **License needed:** 25. **Charts:** mouse 6 of 7, finger 4 of 4. **Thirty seconds:** As it is, the topic and not the answer; with the mend a new reader would send its first two screens. **Phone:** Four tables cut. **Unfinished or machine-made:** Promises the temperature of two cities and shows none. **Rows:** C990-33, C990-38.
 
 ### Event: Texas 2023, `/events/ercot-heat-2023`
 
-Not for 4 January. 23 "license needed".
+Ready with mends. 23 public figures read "license needed"; one line of code brings them back.
 
-**Loads:** yes, 2.9 s here; 8,514 px long on a phone. **Values:** 10 checked, all match. **License needed:** 23. **Charts:** mouse 7 of 8, finger 4 of 4. **Thirty seconds:** The topic, not the answer. **Phone:** Four tables cut. **Unfinished or machine-made:** "license needed above ... license needed of the license needed expected". **Rows:** C990-33.
+**Loads:** yes, 2.9 s here; 8,514 px long on a phone. **Values:** 10 checked, all match. **License needed:** 23. **Charts:** mouse 7 of 8, finger 4 of 4. **Thirty seconds:** The topic, not the answer. **Phone:** Four tables cut. **Unfinished or machine-made:** "license needed above ... license needed of the license needed expected". **Rows:** C990-33, C990-38.
 
 ### Event: cold of 2025, `/events/cold-2025`
 
-Not for 4 January. 58 "license needed".
+Ready with mends. 58 public figures read "license needed"; one line of code brings them back.
 
-**Loads:** yes, 0.8 s here; 11,711 px long on a phone. **Values:** 10 checked, all match. **License needed:** 58. **Charts:** mouse 8 of 8, finger 4 of 4. **Thirty seconds:** The topic, not the answer. **Phone:** The estimate table is crushed. **Unfinished or machine-made:** "the highest daily mean not held on ;". **Rows:** C990-33.
+**Loads:** yes, 0.8 s here; 11,711 px long on a phone. **Values:** 10 checked, all match. **License needed:** 58. **Charts:** mouse 8 of 8, finger 4 of 4. **Thirty seconds:** As it is, the topic and not the answer; with the mend a new reader would stay and send the demand chart. **Phone:** The estimate table is crushed. **Unfinished or machine-made:** "the highest daily mean not held on ;". **Rows:** C990-33, C990-38.
 
 ### Event: heat of 2025, `/events/east-heat-2025`
 
-Not for 4 January. 42 "license needed", a blank price chart, and not one checked figure drawn.
+Ready with mends. 42 public figures read "license needed"; one line of code brings them back.
 
-**Loads:** yes, 1.3 s here; 9,986 px long on a phone. **Values:** no checked figure. **License needed:** 42. **Charts:** mouse 6 of 8, finger 4 of 4. **Thirty seconds:** The topic, not the answer. **Phone:** The estimate table is crushed. **Unfinished or machine-made:** "Texas on 6; Northwest on 5 hours". **Rows:** C990-33.
+**Loads:** yes, 1.3 s here; 9,986 px long on a phone. **Values:** no checked figure. **License needed:** 42. **Charts:** mouse 6 of 8, finger 4 of 4. **Thirty seconds:** The topic, not the answer. **Phone:** The estimate table is crushed. **Unfinished or machine-made:** "Texas on 6; Northwest on 5 hours". **Rows:** C990-33, C990-32, C990-38.
 
 ### Event: cold of 2026, `/events/cold-2026`
 
-Not for 4 January. 57 "license needed", and a sentence with a blank date: "the highest daily mean not held on ."
+Ready with mends. 57 public figures read "license needed"; one line of code brings them back.
 
-**Loads:** yes, 0.4 s here; 11,757 px long on a phone. **Values:** 10 checked, all match. **License needed:** 57. **Charts:** mouse 8 of 8, finger 4 of 4. **Thirty seconds:** The topic, not the answer. **Phone:** The estimate table is crushed. **Unfinished or machine-made:** "on the data machine (session 308)". **Rows:** C990-33.
+**Loads:** yes, 0.4 s here; 11,757 px long on a phone. **Values:** 10 checked, all match. **License needed:** 57. **Charts:** mouse 8 of 8, finger 4 of 4. **Thirty seconds:** The topic, not the answer. **Phone:** The estimate table is crushed. **Unfinished or machine-made:** "on the data machine (session 308)". **Rows:** C990-33, C990-38.
 
 ### The bill, `/learn/bill`
 
@@ -773,9 +803,9 @@ Ready with mends. Table codes and page paths where a student needs plain linked 
 
 ### A problem set on events, `/learn/problems/when-the-grid-broke`
 
-Not for 4 January. Its worked example divides "license needed" by "license needed".
+Ready with mends. Its worked example divides "license needed" by "license needed"; the event pages' mend fills it.
 
-**Loads:** yes, 0.6 s here; 2,737 px long on a phone. **Values:** 7 checked, all match. **License needed:** 8. **Charts:** mouse none drawn, finger none drawn. **Thirty seconds:** Clear that it is a class exercise; it cannot be taught. **Phone:** A long wall before the example. **Unfinished or machine-made:** "license needed MW / license needed MW = 1.27 times". **Rows:** C990-40.
+**Loads:** yes, 0.6 s here; 2,737 px long on a phone. **Values:** 7 checked, all match. **License needed:** 8. **Charts:** mouse none drawn, finger none drawn. **Thirty seconds:** Clear that it is a class exercise; it cannot be taught. **Phone:** A long wall before the example. **Unfinished or machine-made:** "license needed MW / license needed MW = 1.27 times". **Rows:** C990-33.
 
 ### Digest, `/digest`
 
@@ -821,7 +851,7 @@ Not for 4 January. The rulebook for whoever writes a connector, with every sessi
 
 ### Data faults, `/data/faults`
 
-Ready with mends. It says no fault is held for approval any longer and, in its list, that 8 are.
+Ready with mends. Its list is of 16 November and says 8 faults are held; none is.
 
 **Loads:** yes, 1.3 s here; 30,786 px long on a phone. **Values:** no checked figure. **License needed:** 0. **Charts:** mouse none drawn, finger none drawn. **Thirty seconds:** Clear: faults found in publishers' data. The reader would send one entry to a colleague. **Phone:** Status and tables are off screen. **Unfinished or machine-made:** "a person approves it by taking the table out of HELD"; 40 file paths. **Rows:** C990-36.
 
@@ -863,21 +893,21 @@ Ready now. A visitor sees no way from a film to its tool: right while the tools 
 
 ### Demo: battery, `/demos/battery`
 
-Ready with mends. On a phone the film is the desk page cropped at both sides: the answer is cut in half.
+Ready with mends. It plays in a loop with no way to stop it, and its finding is not in words.
 
-**Loads:** yes, 1.0 s here; 863 px long on a phone. **Values:** no checked figure. **License needed:** 0. **Charts:** mouse none drawn, finger none drawn. **Thirty seconds:** Half: it looks like a page inside a page. **Phone:** "Badly broken": sentences cut on both sides. **Unfinished or machine-made:** 80.40 in one frame and 57.90 in another, with no word on why. **Rows:** C990-39.
+**Loads:** yes, 1.0 s here; 863 px long on a phone. **Values:** no checked figure. **License needed:** 0. **Charts:** mouse none drawn, finger none drawn. **Thirty seconds:** Half: it looks like a page inside a page. **Phone:** The film is the same one, small; it zooms to its answer. **Unfinished or machine-made:** 80.40 in one frame and 50.45 in another: the film changes the battery's hours and does not say so. **Rows:** C990-39.
 
 ### Demo: network, `/demos/network`
 
-Ready now. It has no key to its colours and no finding in words. Open since 30 November.
+Ready with mends. It has no key to its colours and no finding in words. Open since 30 November.
 
-**Loads:** yes, 1.0 s here; 863 px long on a phone. **Values:** no checked figure. **License needed:** 0. **Charts:** mouse none drawn, finger none drawn. **Thirty seconds:** Half: it looks like something to operate and is a film. **Phone:** The map and its words are tiny. **Unfinished or machine-made:** The title twice; "Prices: off" beside a Price button.
+**Loads:** yes, 1.0 s here; 863 px long on a phone. **Values:** no checked figure. **License needed:** 0. **Charts:** mouse none drawn, finger none drawn. **Thirty seconds:** Half: it looks like something to operate and is a film. **Phone:** The map and its words are tiny. **Unfinished or machine-made:** The title twice; "Prices: off" beside a Price button. **Rows:** C990-39.
 
 ### Demo: datacenter, `/demos/datacenter`
 
-Ready with mends. The film shows a form being filled and never the price its title promises.
+Ready with mends. It plays in a loop with no way to stop it, and its finding is not in words.
 
-**Loads:** yes, 0.4 s here; 863 px long on a phone. **Values:** no checked figure. **License needed:** 0. **Charts:** mouse none drawn, finger none drawn. **Thirty seconds:** Could not tell a recording from a tool. **Phone:** Lines cut in half in the film. **Unfinished or machine-made:** The title twice; four table names. **Rows:** C990-39.
+**Loads:** yes, 0.4 s here; 863 px long on a phone. **Values:** no checked figure. **License needed:** 0. **Charts:** mouse none drawn, finger none drawn. **Thirty seconds:** Could not tell a recording from a tool. **Phone:** The film is the same one, small. **Unfinished or machine-made:** It ends on a price table whose headings are out of view; four table names. **Rows:** C990-39.
 
 ### Home, version 2, `/home/v2`
 
@@ -887,7 +917,7 @@ Not for 4 January. A draft of the front page.
 
 ### The in-review page, `/in-review`
 
-Ready with mends. It does not name the tool a visitor came for, and lists about 35 others in one grey column.
+Ready with mends. It lists about 35 open tools in one grey column.
 
 **Loads:** yes, 0.1 s here; 3,904 px long on a phone. **Values:** no checked figure. **License needed:** 0. **Charts:** mouse none drawn, finger none drawn. **Thirty seconds:** Clear that the tool is shut, not which or when. **Phone:** About 3,900 px of small text. **Unfinished or machine-made:** "Internal." at the end of an entry under "Open now". **Rows:** C990-37.
 
