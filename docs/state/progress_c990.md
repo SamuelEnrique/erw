@@ -4,7 +4,7 @@ Energy Research Warehouse (ERW). Branch `wip/c990-launch-audit`, worktree `erw-c
 `578d7259fe`. Started 10:51 UTC, unattended, to about 20:51 UTC. Model spend USD 0. Nothing lands; production is not touched.
 
 **If this window stops here:** the audit is `docs/reviews/launch-audit-2026-12-22.md` and its mends are rows C990-1 to
-C990-48 in `docs/state/landing_request_window1.md`. Both are on this branch. Every page a visitor could open has been read by a stranger. To
+C990-52 in `docs/state/landing_request_window1.md`. Both are on this branch. Every page a visitor could open has been read by a stranger. To
 go on: fetch origin/main, see what landed of the rows, change `docs/state/c990/verdicts.mjs` (or `patch_verdicts.mjs` with a
 file of changes) and `audit_words.md`, and run `bash docs/state/c990/tools/refresh.sh`, which keeps the reads and rebuilds the audit.
 Do not edit the audit itself. Push with `bash docs/state/c990/tools/push.sh`, which runs held_public first.
@@ -36,6 +36,8 @@ Do not edit the audit itself. Push with `bash docs/state/c990/tools/push.sh`, wh
 - 13:25 main unmoved at `a8fe77a3a0`. Read the other windows' branches: chain 995's four agent-written reports (question 4
   now names them), chain 985's design directions (question 7, new), chain 970's landing 18 (an empty queue's words on a grid
   page; no verdict moves). None of rows C990-1 to 48 is taken yet.
+- 13:35 chain 995's three strangers (their page is on its branch) checked item by item on the running pages: rows C990-49 to
+  52 and questions 8 and 9 are new; two items refuted.
 
 ## Settled, so that nobody looks again
 

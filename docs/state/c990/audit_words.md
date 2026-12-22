@@ -54,6 +54,12 @@ Each was looked for in your decided rulings and is not answered there.
    (`docs/reviews/design-2026-12-21/README.md` on `wip/c985-launch`). A direction you pick redraws the first screen, so a mend of
    that screen made first may be done twice. Mends of figures, charts and downloads hold either way.
 
+8. **Your own paragraph on About.** It names you, Ben Domingue and Khalid Osman, with no role beside a name, no word on who pays,
+   no address to write to, and nothing on how much of the site AI agents build. A reporter would ask all four. Nobody else
+   can write it. Recommended: About waits for it.
+9. **May the menu leave out what is shut?** Ten of the pages that should wait are in the menu, and a visitor sees each greyed with
+   "in review". Recommended: leave them out on the day, and out of Home's text; they return as each opens.
+
 ## What is wrong across the whole site
 
 One landing each, the first six before anything else.
@@ -94,6 +100,12 @@ before it was taken.
   the fault itself was wrong.
 - **Asked and found sound:** whether the policy monitor shows the held publisher's records. Its builder leaves them out, 0 of
   1,639.
+
+A third reading came from chain 995 (`docs/reviews/review-2026-12-22-strangers.md` on `wip/c995-judgment`): three strangers who
+read this audit's first version and the site's source, but saw no page. Its twenty items were checked here on the running pages.
+Rows C990-49 to 52 and questions 8 and 9 come from it. Two of its items do not hold: the Research card "barely moved" is right for
+ERCOT, which it names (38.8 percent in 2019, 40.9 in 2025), and the overhead ratio of 1.56 was decided on 29 November.
+Generators' -76.66 million is an old value in a note on a change, and goes with row C990-38.
 
 ## Mends already written
 

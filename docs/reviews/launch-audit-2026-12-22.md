@@ -74,6 +74,12 @@ Each was looked for in your decided rulings and is not answered there.
    (`docs/reviews/design-2026-12-21/README.md` on `wip/c985-launch`). A direction you pick redraws the first screen, so a mend of
    that screen made first may be done twice. Mends of figures, charts and downloads hold either way.
 
+8. **Your own paragraph on About.** It names you, Ben Domingue and Khalid Osman, with no role beside a name, no word on who pays,
+   no address to write to, and nothing on how much of the site AI agents build. A reporter would ask all four. Nobody else
+   can write it. Recommended: About waits for it.
+9. **May the menu leave out what is shut?** Ten of the pages that should wait are in the menu, and a visitor sees each greyed with
+   "in review". Recommended: leave them out on the day, and out of Home's text; they return as each opens.
+
 ## What is wrong across the whole site
 
 One landing each, the first six before anything else.
@@ -115,6 +121,12 @@ before it was taken.
 - **Asked and found sound:** whether the policy monitor shows the held publisher's records. Its builder leaves them out, 0 of
   1,639.
 
+A third reading came from chain 995 (`docs/reviews/review-2026-12-22-strangers.md` on `wip/c995-judgment`): three strangers who
+read this audit's first version and the site's source, but saw no page. Its twenty items were checked here on the running pages.
+Rows C990-49 to 52 and questions 8 and 9 come from it. Two of its items do not hold: the Research card "barely moved" is right for
+ERCOT, which it names (38.8 percent in 2019, 40.9 in 2025), and the overhead ratio of 1.56 was decided on 29 November.
+Generators' -76.66 million is an old value in a note on a change, and goes with row C990-38.
+
 ## Mends already written
 
 Four are on this branch as patches, tried together on a local build and not landed (`docs/state/c990/patches/`): the event
@@ -127,7 +139,7 @@ the rows; the others give the same result with and without the patches. The whol
 | Page | Verdict | What most holds it back |
 |---|---|---|
 | Home, `/` | Ready with mends | Three of the six power prices say "license needed" and none has a plain place name. |
-| About, `/about` | Ready with mends | It says how the ERW is built, not what a reader can find out with it. |
+| About, `/about` | Ready with mends | It does not say who pays, how to write to you, or how the site is built: it needs your paragraph (question 8). |
 | Start (the reviewer's page), `/start` | Not for 4 January | It is the reviewer's landing page: "Your review link works until the end of 17 December 2026". |
 | Power prices, `/prices` | Ready with mends | From midnight to about 11 am Central every day, every day-ahead price reads "no data". |
 | ERCOT peak premium, `/prices?tab=ercot` | Ready with mends | A visitor sees four download links and each answers 403. |
@@ -224,12 +236,12 @@ the rows; the others give the same result with and without the patches. The whol
 | Grid, the Lower 48 | C990-1, C990-45 |
 | Grid, one grid (ERCOT) | C990-1 |
 | Datacenters: what one pays | C990-3, C990-44 |
-| Batteries | C990-2, C990-5, C990-26 |
+| Batteries | C990-2, C990-5, C990-26, C990-49 |
 | Generators | C990-2, C990-10 |
 | Price board | C990-7, C990-8, C990-2, C990-26 |
 | Storage | C990-26 |
 | Curtailment | C990-5, C990-14, C990-26 |
-| Queues | C990-3, C990-5, C990-6 |
+| Queues | C990-3, C990-5, C990-6, C990-52 |
 | Policy | C990-11 |
 | Project map | C990-43, C990-5, C990-26 |
 | Companies | C990-13 |
@@ -261,10 +273,10 @@ the rows; the others give the same result with and without the patches. The whol
 | Explorer: ERCOT peak premium | C990-3, C990-26 |
 | Explorer: demand growth | C990-3, C990-5, C990-26 |
 | Explorer: queues | C990-48 |
-| Map: queues | C990-5 |
+| Map: queues | C990-5, C990-51 |
 | Map: resources | C990-26 |
 | Queues outside the seven grids | C990-26 |
-| Datacenters: large load by grid | C990-21, C990-26 |
+| Datacenters: large load by grid | C990-21, C990-26, C990-50 |
 | Storage: the build-out | C990-26 |
 | Storage: who owns it | C990-3, C990-5 |
 | Batteries in every place | C990-26 |
@@ -376,7 +388,7 @@ Not for 4 January. The facility list, which is the tracker, is held for a licens
 
 Ready with mends. Its three downloads answer 404 to a visitor, because /battery/ files stay shut when the page opens.
 
-**Loads:** yes, 0.6 s here; 9,381 px long on a phone. **Values:** 184 checked, all match. **License needed:** 5. **Charts:** mouse 1 of 1, finger 1 of 1. **Thirty seconds:** Clear: USD 80.40 per kW, debt covered 2.58 times. **Phone:** The answer starts two screens down; the income table shows one year. **Unfinished or machine-made:** "(session 67)", "chain 795", "the owner's ruling of 12 October 2026"; no yes or no to "Is it worth building?". **Rows:** C990-2, C990-5, C990-26.
+**Loads:** yes, 0.6 s here; 9,381 px long on a phone. **Values:** 184 checked, all match. **License needed:** 5. **Charts:** mouse 1 of 1, finger 1 of 1. **Thirty seconds:** Clear: USD 80.40 per kW, debt covered 2.58 times. **Phone:** The answer starts two screens down; the income table shows one year. **Unfinished or machine-made:** "Earned USD 80.40", stated flat, is a model with perfect foresight; "(session 67)", "the owner's ruling of 12 October 2026". **Rows:** C990-2, C990-5, C990-26, C990-49.
 
 ### Generators, `/cost-of-power/seller`
 
@@ -406,7 +418,7 @@ Ready with mends. The dates under the daily chart are printed over each other; o
 
 Ready with mends. On a phone all three charts stop near 2013, so the story (2025, the longer wait) is off screen.
 
-**Loads:** yes, 0.2 s here; 5,719 px long on a phone. **Values:** no checked figure. **License needed:** 0. **Charts:** mouse 0 of 3, finger 0 of 3. **Thirty seconds:** Clear: 18.78 percent built, 70.89 percent withdrawn. **Phone:** Built, withdrawn and years columns off screen; no figure on the first screen. **Unfinished or machine-made:** "This page is in review"; charts give a value to a slow mouse only. **Rows:** C990-3, C990-5, C990-6.
+**Loads:** yes, 0.2 s here; 5,719 px long on a phone. **Values:** no checked figure. **License needed:** 0. **Charts:** mouse 0 of 3, finger 0 of 3. **Thirty seconds:** Clear: 18.78 percent built, 70.89 percent withdrawn. **Phone:** Built, withdrawn and years columns off screen; no figure on the first screen. **Unfinished or machine-made:** The headline wait, 3.58 years, pools every year since 2000; its own chart has 5.44 for 2025. **Rows:** C990-3, C990-5, C990-6, C990-52.
 
 ### Policy, `/policy`
 
@@ -452,7 +464,7 @@ Ready with mends. Three of the six power prices say "license needed" and none ha
 
 ### About, `/about`
 
-Ready with mends. It says how the ERW is built, not what a reader can find out with it.
+Ready with mends. It does not say who pays, how to write to you, or how the site is built: it needs your paragraph (question 8).
 
 **Loads:** yes, 0.2 s here; 3,950 px long on a phone. **Values:** no checked figure. **License needed:** 0. **Charts:** mouse none drawn, finger none drawn. **Thirty seconds:** Half: a data warehouse at Stanford. **Phone:** The one demonstration loses its price and value columns. **Unfinished or machine-made:** "The same price" shown with three hubs on three days; STATUS.md named as a source.
 
@@ -640,7 +652,7 @@ Ready with mends. It opens on 2023, a year of 4 positions, "far fewer than the r
 
 Ready with mends. No total or answer; recent waits rest on one project and are drawn like the rest.
 
-**Loads:** yes, 0.6 s here; 3,439 px long on a phone. **Values:** 222 checked, all match. **License needed:** 0. **Charts:** mouse 3 of 3, finger 3 of 3. **Thirty seconds:** Clear enough. **Phone:** Half the table is off screen. **Unfinished or machine-made:** "This tab is in review"; two end labels printed over each other. **Rows:** C990-5.
+**Loads:** yes, 0.6 s here; 3,439 px long on a phone. **Values:** 222 checked, all match. **License needed:** 0. **Charts:** mouse 3 of 3, finger 3 of 3. **Thirty seconds:** Clear enough. **Phone:** Half the table is off screen. **Unfinished or machine-made:** "This tab is in review"; two end labels printed over each other. **Rows:** C990-5, C990-51.
 
 ### Map: resources, `/map?tab=resources`
 
@@ -658,7 +670,7 @@ Ready with mends. Queue owners are codes (TSGT, CLPT) with no names.
 
 Ready with mends. Its best part, "Where can a gigawatt go?", is under a one-row table, with 45 "license needed" below.
 
-**Loads:** yes, 0.9 s here; 7,337 px long on a phone. **Values:** 172 checked, all match. **License needed:** 45. **Charts:** mouse 1 of 1, finger 1 of 1. **Thirty seconds:** Could not tell. **Phone:** The chart stops at 2022. **Unfinished or machine-made:** "three sources", two of them withheld. **Rows:** C990-21, C990-26.
+**Loads:** yes, 0.9 s here; 7,337 px long on a phone. **Values:** 172 checked, all match. **License needed:** 45. **Charts:** mouse 1 of 1, finger 1 of 1. **Thirty seconds:** Could not tell. **Phone:** The chart stops at 2022. **Unfinished or machine-made:** "three sources", two of them withheld. **Rows:** C990-21, C990-26, C990-50.
 
 ### Storage: the build-out, `/storage?tab=buildout`
 
