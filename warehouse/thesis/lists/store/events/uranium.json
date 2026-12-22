@@ -405,23 +405,23 @@
   },
   {
    "date": "2026-12-07",
-   "what": "Centrus Energy said it targets deploying its potential 96 centrifuge cascades at Piketon, Ohio, by 2033, 13 years ahead of prior conceptual estimates.",
+   "what": "Centrus Energy said it targets having its potential 96 centrifuge cascades at Piketon, Ohio, in place by 2033, 13 years ahead of its earlier estimate. All 96 depend on additional investment. It raised the capital it expects to deploy in 2026 to USD 500 million to USD 650 million, from USD 350 million to USD 500 million, and the revenue it expects to USD 500 million to USD 550 million, from USD 450 million to USD 500 million.",
    "kind": "construction, first operation or restart step",
    "rank": 1,
-   "parties": "Centrus Energy Corp.",
+   "parties": "Centrus Energy",
    "sources": [
     {
      "url": "https://www.centrusenergy.com/news/centrus-accelerates-uranium-enrichment-buildout-targets-deployment-of-cascades-13-years-ahead-of-schedule/",
      "title": "Centrus Accelerates Uranium Enrichment Buildout, Targets Deployment of Cascades 13 Years Ahead of Schedule",
      "page_age": "",
      "passages": [
-      "PIKETON, Ohio, Dec. 7, 2026 ... management will discuss the significantly accelerated timeline for its planned uranium enrichment capacity expansion, targeting a deployment of its potential 96 cascades by 2033, 13 years ahead of prior conceptual estimates."
+      "PIKETON, Ohio, Dec. 7, 2026 ... targeting a deployment of its potential 96 cascades by 2033, 13 years ahead of prior conceptual estimates. ... Deployment of 96 cascades is subject to additional investments ... Total revenue to be in the range of $500 million to $550 million, up from its previous outlook of $450 million to $500 million; and Total capital deployment to be in the range of $500 million to $650 million, driven by increased investment in the Company's accelerated industrial build out related to its centrifuge manufacturing and up from its previous outlook of $350 million to $500 million."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, uranium_v10",
+      "by": "second reader, uranium_v14",
       "day": "2026-12-22"
      }
     }
@@ -431,9 +431,58 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "PIKETON, Ohio, Dec. 7, 2026 ... management will discuss the significantly accelerated timeline for its planned uranium enrichment capacity expansion, targeting a deployment of its potential 96 cascades by 2033, 13 years ahead of prior conceptual estimates.",
+   "said": "PIKETON, Ohio, Dec. 7, 2026 ... targeting a deployment of its potential 96 cascades by 2033, 13 years ahead of prior conceptual estimates. ... Deployment of 96 cascades is subject to additional investments ... Total revenue to be in the range of $500 million to $550 million, up from its previous outlook of $450 million to $500 million; and Total capital deployment to be in the range of $500 million to $650 million, driven by increased investment in the Company's accelerated industrial build out related to its centrifuge manufacturing and up from its previous outlook of $350 million to $500 million.",
    "checked": {
-    "by": "second reader, uranium_v10",
+    "by": "second reader, uranium_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-07",
+    "what": "It is a target: Centrus says construction is underway, aims at first production in 2029, and calls the 96 cascades by 2033 a potential buildout.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/ex991_investordaypresent.htm"
+    ],
+    "said": "Accelerated Buildout: 96 cascades, 13 years sooner2 Source: Company Estimates and Filings. 1. Based on previous company build rate announcements 2. Potential buildout ... 96 cascades by 2033 vs. 2046 ... Construction underway ... 2029 First production targeted",
+    "publisher": "Centrus Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "what": "Planned US enrichment, Centrus at Piketon, Ohio: the buildings that stand there can hold 96 cascades, about 3.5 million SWU a year. Centrus aims at first production in 2029 and at all 96 by 2033.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "Centrus Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/ex991_investordaypresent.htm",
+     "title": "Centrus Energy, Investor Day presentation of 7 December 2026",
+     "page_age": "",
+     "passages": [
+      "Existing process buildings can host approximately 3.5 million SWU1 per year ... Current facility capable of holding 96 cascades ... 96 cascades by 2033 vs. 2046 ... 2029 First production targeted"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Existing process buildings can host approximately 3.5 million SWU1 per year ... Current facility capable of holding 96 cascades ... 96 cascades by 2033 vs. 2046 ... 2029 First production targeted",
+   "checked": {
+    "by": "second reader, uranium_v14",
     "day": "2026-12-22"
    },
    "state": {
@@ -447,7 +496,7 @@
     "publisher": "US Nuclear Regulatory Commission",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v11",
+     "by": "second reader, uranium_v14",
      "day": "2026-12-22"
     }
    }
@@ -812,36 +861,36 @@
   },
   {
    "date": "2026-11-20",
-   "what": "EIA reported that the United States produced 243,673 pounds of uranium concentrate in the third quarter of 2026, down 78% from 1,087,504 pounds in the second, mainly because the White Mesa mill in Utah said it would stop processing in June to rebuild its ore inventory.",
+   "what": "EIA reported that the United States made 243,673 pounds of uranium concentrate in the third quarter of 2026, 78% less than the 1,087,504 pounds of the second. The main cause was one plant: the White Mesa mill in Utah had said it would stop processing in June to rebuild its stock of ore, and it is not among the eight sites that produced in the quarter.",
    "kind": "record or published count",
    "rank": 1,
-   "parties": "US Energy Information Administration; Energy Fuels",
+   "parties": "EIA; Energy Fuels",
    "sources": [
     {
      "url": "https://www.eia.gov/uranium/production/quarterly/",
-     "title": "Domestic Uranium Production Report, third quarter 2026",
+     "title": "Domestic Uranium Production Report, Quarterly, third quarter of 2026",
      "page_age": "",
      "passages": [
-      "Release Date: November 20, 2026 ... U.S. production of uranium concentrate (U3O8) in the third quarter of 2026 totaled 243,673 pounds U3O8, a 78% decrease from the second quarter of 2026 (1,087,504 pounds U3O8). The third quarter production decrease is primarily attributable to the White Mesa mill, which announced it would stop processing in June to rebuild its ore inventory."
+      "U.S. production of uranium concentrate (U3O8) in the third quarter of 2026 totaled 243,673 pounds U3O8, a 78% decrease from the second quarter of 2026 (1,087,504 pounds U3O8). The third quarter production decrease is primarily attributable to the White Mesa mill, which announced it would stop processing in June to rebuild its ore inventory. This quarter's total uranium production occurred at eight facilities: four in Wyoming (Ross CPP, Lost Creek Project, Smith Ranch-Highland Operation, and Willow Creek Project), three in Texas (Alta Mesa, Burke Hollow, and Hobson ISR), and one in Nebraska (Crow Butte Operation)."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, uranium_v2",
-      "day": "2026-12-21"
+      "by": "second reader, uranium_v14",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "Release Date: November 20, 2026 ... U.S. production of uranium concentrate (U3O8) in the third quarter of 2026 totaled 243,673 pounds U3O8, a 78% decrease from the second quarter of 2026 (1,087,504 pounds U3O8). The third quarter production decrease is primarily attributable to the White Mesa mill, which announced it would stop processing in June to rebuild its ore inventory.",
+   "read": "2026-12-22",
+   "said": "U.S. production of uranium concentrate (U3O8) in the third quarter of 2026 totaled 243,673 pounds U3O8, a 78% decrease from the second quarter of 2026 (1,087,504 pounds U3O8). The third quarter production decrease is primarily attributable to the White Mesa mill, which announced it would stop processing in June to rebuild its ore inventory. This quarter's total uranium production occurred at eight facilities: four in Wyoming (Ross CPP, Lost Creek Project, Smith Ranch-Highland Operation, and Willow Creek Project), three in Texas (Alta Mesa, Burke Hollow, and Hobson ISR), and one in Nebraska (Crow Butte Operation).",
    "checked": {
-    "by": "second reader, uranium_v2",
-    "day": "2026-12-21"
+    "by": "second reader, uranium_v14",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
@@ -852,10 +901,10 @@
     ],
     "said": "Release Date: November 20, 2026 ... We are reviewing the report's data for inconsistencies and will repost it when the review is complete.",
     "publisher": "EIA",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v2",
-     "day": "2026-12-21"
+     "by": "second reader, uranium_v14",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1399,6 +1448,55 @@
    }
   },
   {
+   "date": "2026-11",
+   "what": "Planned US enrichment, Orano at Oak Ridge, Tennessee: the plant would make 6 million SWU a year in normal running and 7.4 million at most, with operation to begin by January 2032, the NRC's draft environmental statement says.",
+   "kind": "licence or permit",
+   "rank": 1,
+   "parties": "Orano; US Nuclear Regulatory Commission",
+   "sources": [
+    {
+     "url": "https://www.nrc.gov/docs/ML2631/ML26317A254.pdf",
+     "title": "NRC, draft environmental impact statement for the Project IKE enrichment facility",
+     "page_age": "",
+     "passages": [
+      "Draft Report for Comment Docket Number: 070-7038 Issued: NOVEMBER 2026 ... If the requested license is granted, Orano anticipates beginning construction in 2027 and commencing operation by January 2032 ... with a nominal capacity of 6 million and maximum of 7.4 million SWUs per year."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Draft Report for Comment Docket Number: 070-7038 Issued: NOVEMBER 2026 ... If the requested license is granted, Orano anticipates beginning construction in 2027 and commencing operation by January 2032 ... with a nominal capacity of 6 million and maximum of 7.4 million SWUs per year.",
+   "checked": {
+    "by": "second reader, uranium_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "Orano itself plans to start with 4 million SWU a year and says its license is for 7 million. It does not have the license yet.",
+    "pages": [
+     "https://www.orano.group/usa/en/our-portfolio-expertise/project-ike-enrichment"
+    ],
+    "said": "the NRC license application review is targeted for completion by April 2027, construction begins September 2027 ... With an initial capacity of 4 million SWU, the Project IKE enrichment facility's license is for a 7 million SWU capacity.",
+    "publisher": "Orano USA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-10-30",
    "what": "Global Laser Enrichment still aims to begin operating by 2030, reported Cameco, which is to market all it makes. That is subject to licensing, a feasibility assessment, the market and a final investment decision. Global Laser Enrichment is still working to show that its SILEX laser enrichment reaches Technology Readiness Level 7.",
    "kind": "construction, first operation or restart step",
@@ -1645,50 +1743,50 @@
   },
   {
    "date": "2026-10-19",
-   "what": "Centrus's subsidiary Enrichment Corp. and DOE amended the lease for the Piketon, Ohio, enrichment site, fixing its expiration at 1 October 2027 and permitting continued use of the demonstration cascade.",
+   "what": "Centrus's subsidiary Enrichment Corp. and the Department of Energy fixed 1 October 2027 as the end of the lease of the Piketon, Ohio, enrichment site. The Department has said it will work to complete a long-term extension before 31 December 2026, but is not bound to.",
    "kind": "other",
    "rank": 1,
-   "parties": "Centrus Energy Corp.; US Department of Energy",
+   "parties": "Centrus Energy; US Department of Energy",
    "sources": [
     {
      "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
      "title": "Centrus Energy Corp. Form 10-Q for the quarter ended 30 September 2026",
      "page_age": "",
      "passages": [
-      "on October 19, 2026, Enrichment Corp. and DOE entered into an amendment to the lease for Piketon. Pursuant to the amendment, the expiration date of the lease was fixed at October 1, 2027, and DOE expressly permitted continued use of the demonstration cascade."
+      "on October 19, 2026, Enrichment Corp. and DOE entered into an amendment to the lease for Piketon. Pursuant to the amendment, the expiration date of the lease was fixed at October 1, 2027 ... The DOE has indicated that it will work diligently with the Company to complete a long-term extension of the lease for Piketon before December 31, 2026. However, the DOE is under no obligation to do so"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, uranium_events",
-      "day": "2026-12-21"
+      "by": "second reader, uranium_v14",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "on October 19, 2026, Enrichment Corp. and DOE entered into an amendment to the lease for Piketon. Pursuant to the amendment, the expiration date of the lease was fixed at October 1, 2027, and DOE expressly permitted continued use of the demonstration cascade.",
+   "read": "2026-12-22",
+   "said": "on October 19, 2026, Enrichment Corp. and DOE entered into an amendment to the lease for Piketon. Pursuant to the amendment, the expiration date of the lease was fixed at October 1, 2027 ... The DOE has indicated that it will work diligently with the Company to complete a long-term extension of the lease for Piketon before December 31, 2026. However, the DOE is under no obligation to do so",
    "checked": {
-    "by": "second reader, uranium_events",
-    "day": "2026-12-21"
+    "by": "second reader, uranium_v14",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
     "date": "2026-11-05",
-    "what": "A long-term extension is not signed: DOE has said it will work to complete one before 31 December 2026 but is under no obligation to do so.",
+    "what": "Centrus reported no extension signed, and no assurance that one will be by 31 December 2026, or at all, or on terms it can accept.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm"
     ],
-    "said": "The DOE has indicated that it will work diligently with the Company to complete a long-term extension of the lease for Piketon before December 31, 2026. However, the DOE is under no obligation to do so",
+    "said": "The DOE has indicated that it will work diligently with the Company to complete a long-term extension of the lease for Piketon before December 31, 2026. However, the DOE is under no obligation to do so, and there can be no assurance that an extension of the Company's existing lease will be executed by December 31, 2026, or at all, or that any such extension will be on terms that are acceptable to",
     "publisher": "Centrus Energy (SEC filing)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_events",
-     "day": "2026-12-21"
+     "by": "second reader, uranium_v14",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1742,6 +1840,55 @@
    }
   },
   {
+   "date": "2026-10-16",
+   "what": "Silex Systems, which owns 51% of Global Laser Enrichment, put the long-term contract price of enrichment at about USD 180 per SWU.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Silex Systems",
+   "sources": [
+    {
+     "url": "https://clients3.weblink.com.au/pdf/SLX/03149163.pdf",
+     "title": "Silex Systems, annual general meeting presentation of 16 October 2026",
+     "page_age": "",
+     "passages": [
+      "2026 Annual General Meeting 16 October 2026 ... Equity interest in GLE - currently at 51% ... At today's long-term SWU price of US ~$180/SWU"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "2026 Annual General Meeting 16 October 2026 ... Equity interest in GLE - currently at 51% ... At today's long-term SWU price of US ~$180/SWU",
+   "checked": {
+    "by": "second reader, uranium_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-05",
+    "what": "It is below the spot price, which Centrus reported at USD 203 per SWU on 30 September 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm"
+    ],
+    "said": "As of September 30, 2026, spot prices remained steady at $203 per SWU.",
+    "publisher": "Centrus Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-10-15",
    "what": "Quantum Leap Energy, a subsidiary of ASP Isotopes, signed a binding agreement with South Africa's state nuclear company Necsa for a joint venture, about 80% its own, to build a plant for HALEU at Pelindaba.",
    "kind": "agreement with a buyer or a supplier",
@@ -1787,6 +1934,55 @@
     "checked": {
      "by": "second reader, uranium_v2",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-10",
+   "what": "Planned US enrichment, Global Laser Enrichment at Paducah, Kentucky: commercial enrichment is to begin by 2030 or sooner and to grow over the six years after that to 6 million SWU a year, the NRC's final environmental statement says.",
+   "kind": "licence or permit",
+   "rank": 1,
+   "parties": "Global Laser Enrichment; US Nuclear Regulatory Commission",
+   "sources": [
+    {
+     "url": "https://www.nrc.gov/docs/ML2628/ML26286A042.pdf",
+     "title": "NRC, final environmental impact statement for the Paducah Laser Enrichment Facility",
+     "page_age": "",
+     "passages": [
+      "Final Report Docket Number: 070-07033 Issued: October 2026 ... commence commercial enrichment operations by 2030 or sooner, and in the following 6-year period, increase to an initial maximum target production capacity of 6 million SWUs"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Final Report Docket Number: 070-07033 Issued: October 2026 ... commence commercial enrichment operations by 2030 or sooner, and in the following 6-year period, increase to an initial maximum target production capacity of 6 million SWUs",
+   "checked": {
+    "by": "second reader, uranium_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-30",
+    "what": "The licence is issued, but the plant is not certain: Global Laser Enrichment said it was still working towards a final investment decision and on scaling up its technology.",
+    "pages": [
+     "https://www.gle-us.com/wp-content/uploads/2026/11/NRC-Issues-PLEF-License.pdf"
+    ],
+    "said": "November 30, 2026 ... has issued a special nuclear material license under 10 CFR Part 70 authorizing the construction and operation of the planned Paducah Laser Enrichment Facility ... We remain focused on technology scale-up, commercial development activities, and achieving the key milestones needed to support a final investment decision and commencement of commercial operations.",
+    "publisher": "Global Laser Enrichment",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v14",
+     "day": "2026-12-22"
     }
    }
   },
@@ -2031,6 +2227,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, uranium_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-27",
+   "what": "Planned US enrichment, General Matter at Paducah, Kentucky: two halls that together could make several million SWU a year, the first to be commissioned in 2028 and the second in 2029. That timetable, in its report to the NRC, counts on having the license in 2027.",
+   "kind": "licence or permit",
+   "rank": 1,
+   "parties": "General Matter; US Nuclear Regulatory Commission",
+   "sources": [
+    {
+     "url": "https://www.nrc.gov/docs/ML2627/ML26273A150.pdf",
+     "title": "General Matter, environmental report for the Paducah enrichment facility",
+     "page_age": "",
+     "passages": [
+      "September 27, 2026 ... Two Production Halls (Production Halls A and B) with a production capacity of several million Separative Work Units (SWUs) ... 2027 - NRC license issuance ... 2028 - Commissioning of Production Hall A ... 2029 - Commissioning of Production Hall B"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "September 27, 2026 ... Two Production Halls (Production Halls A and B) with a production capacity of several million Separative Work Units (SWUs) ... 2027 - NRC license issuance ... 2028 - Commissioning of Production Hall A ... 2029 - Commissioning of Production Hall B",
+   "checked": {
+    "by": "second reader, uranium_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-10-29",
+    "what": "The NRC estimates that its review will end in April 2028, later than the timetable assumes.",
+    "pages": [
+     "https://www.nrc.gov/docs/ML2630/ML26300A017.pdf"
+    ],
+    "said": "the NRC staff cannot commit at this time to a schedule shorter than the estimated April 2028 completion date.",
+    "publisher": "US Nuclear Regulatory Commission",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v14",
      "day": "2026-12-22"
     }
    }
@@ -2477,6 +2722,70 @@
    }
   },
   {
+   "date": "2026-08-20",
+   "what": "EIA stated that US facilities made about 2.1 million pounds of uranium concentrate in 2025, up from 657,000 pounds in 2024.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "EIA",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/uranium/production/annual/includes/revision-notice.php",
+     "title": "2025 Domestic Uranium Production Report, revision notice",
+     "page_age": "",
+     "passages": [
+      "August 20, 2026 EIA has revised the 2025 Domestic Uranium Production Report to reflect the following clarification: U.S. uranium production facilities produced about 2.1 million pounds of triuranium octoxide (U3O8) concentrate in 2025, a significant increase from the 657,000 pounds produced in 2024."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_v14",
+      "day": "2026-12-22"
+     }
+    },
+    {
+     "url": "https://www.eia.gov/uranium/production/annual/",
+     "title": "Domestic Uranium Production Report, Annual",
+     "page_age": "",
+     "passages": [
+      "U.S. uranium production facilities produced about 2.1 million pounds of triuranium octoxide (U3O8) concentrate in 2025, a significant increase from the 657,000 pounds produced in 2024. ... At the end of 2025, in-situ recovery (ISR) facilities Alta Mesa Project, Lost Creek Project, the Smith Ranch-Highland Operation, Ross Central Processing Project, and Willow Creek Project were operating with a combined capacity of 13.3 million pounds U3O8 per year down from the industry-wide ISR capacity of 14.1 million pounds in 2024. Five in-situ recovery plants were on standby as of the end of 2025 with a combined annual production capacity of 8.8 million pounds U3O8."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "August 20, 2026 EIA has revised the 2025 Domestic Uranium Production Report to reflect the following clarification: U.S. uranium production facilities produced about 2.1 million pounds of triuranium octoxide (U3O8) concentrate in 2025, a significant increase from the 657,000 pounds produced in 2024.",
+   "checked": {
+    "by": "second reader, uranium_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-20",
+    "what": "In 2026 the second quarter alone brought 1,087,504 pounds, about half of that year's total, and the third 243,673 pounds. EIA is reviewing the third-quarter report for inconsistencies.",
+    "pages": [
+     "https://www.eia.gov/uranium/production/quarterly/"
+    ],
+    "said": "We are reviewing the report's data for inconsistencies and will repost it when the review is complete. ... U.S. production of uranium concentrate (U3O8) in the third quarter of 2026 totaled 243,673 pounds U3O8, a 78% decrease from the second quarter of 2026 (1,087,504 pounds U3O8).",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-08-19",
    "what": "Ur-Energy made the first shipment of uranium from its Shirley Basin mine in Wyoming, its second in situ recovery operation, with licensed capacity of up to 2.0 million pounds of U3O8 equivalent, to its Lost Creek processing plant.",
    "kind": "construction, first operation or restart step",
@@ -2771,24 +3080,24 @@
    }
   },
   {
-   "date": "2026-07-31",
-   "what": "Uranium Energy Corp sold 11,100,047 new shares on the market for USD 190.64 million before costs in its year to 31 July 2026, under a programme that began in November 2025. From all its share sales, and options that were used, it took in USD 529.96 million net in that year.",
-   "kind": "private round or project finance",
-   "rank": 1,
-   "parties": "Uranium Energy Corp",
+   "date": "2026-08-05",
+   "what": "Energy Fuels reported that its White Mesa mill in Utah made 865,000 pounds of finished uranium in the second quarter of 2026 and 1,655,000 pounds in the first half, which completed a run on ore begun in the last quarter of 2025.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Energy Fuels",
    "sources": [
     {
-     "url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926031414/uec20260731_10k.htm",
-     "title": "Uranium Energy Corp, Form 10-K for the year to 31 July 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000029/efr-20260630.htm",
+     "title": "Energy Fuels, Form 10-Q for the second quarter of 2026",
      "page_age": "",
      "passages": [
-      "During Fiscal 2026, we received net proceeds of $529.96 million from our at-the-market offerings, public offerings, a flow-through share private placement and from exercises of our stock options. ... On November 14, 2025, we entered into an at-the-market offering agreement (the “2025 ATM Offering Agreement”) ... During Fiscal 2026, we issued 10,077,186 and 11,100,047 shares of our common stock under the 2024 ATM Offering Agreement and the 2025 ATM Offering Agreement for gross cash proceeds of $101.97 million and $190.64 million, respectively."
+      "resulted in 865,000 and 1,655,000 pounds of finished U3O8 production during the three and six months ended June 30, 2026, respectively. As planned, the Company commenced its conventional ore processing campaign at the Mill in Q4 2025 and completed it in Q2 2026."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, uranium_v10",
+      "by": "second reader, uranium_v14",
       "day": "2026-12-22"
      }
     }
@@ -2798,9 +3107,58 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "During Fiscal 2026, we received net proceeds of $529.96 million from our at-the-market offerings, public offerings, a flow-through share private placement and from exercises of our stock options. ... On November 14, 2025, we entered into an at-the-market offering agreement (the “2025 ATM Offering Agreement”) ... During Fiscal 2026, we issued 10,077,186 and 11,100,047 shares of our common stock under the 2024 ATM Offering Agreement and the 2025 ATM Offering Agreement for gross cash proceeds of $101.97 million and $190.64 million, respectively.",
+   "said": "resulted in 865,000 and 1,655,000 pounds of finished U3O8 production during the three and six months ended June 30, 2026, respectively. As planned, the Company commenced its conventional ore processing campaign at the Mill in Q4 2025 and completed it in Q2 2026.",
    "checked": {
-    "by": "second reader, uranium_v10",
+    "by": "second reader, uranium_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-04",
+    "what": "The mill's total for the first nine months was 1.66 million pounds, so the third quarter added next to nothing. The next run on ore was set to start in the last quarter of 2026 and to go into the second quarter of 2027.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm"
+    ],
+    "said": "The Mill processed and produced 1.66 million pounds of finished U3O8 during the nine months ended September 30, 2026. ... the next conventional uranium ore run at the Mill, which is currently scheduled to commence in Q4 2026 and run into Q2 2027",
+    "publisher": "Energy Fuels (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-07-31",
+   "what": "Uranium Energy Corp took in USD 529.96 million net in its year to 31 July 2026 from all its sales of shares and from options that were used. Before costs, sales on the market brought USD 101.97 million under an older programme and USD 190.64 million under one opened in November 2025, and a public offering in October 2025 brought USD 203.83 million and then USD 30.57 million more.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Uranium Energy Corp",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926031414/uec20260731_10k.htm",
+     "title": "Uranium Energy Corp, Form 10-K for the year to 31 July 2026",
+     "page_age": "",
+     "passages": [
+      "During Fiscal 2026, we received net proceeds of $529.96 million from our at-the-market offerings, public offerings, a flow-through share private placement and from exercises of our stock options. ... On November 14, 2025, we entered into an at-the-market offering agreement (the \"2025 ATM Offering Agreement\") ... under the 2024 ATM Offering Agreement and the 2025 ATM Offering Agreement for gross cash proceeds of $101.97 million and $190.64 million, respectively. ... On October 6, 2025, we completed a public offering ... resulting in gross proceeds of $203.83 million. On October 9, 2025, the underwriter exercised its over-allotment option ... providing additional gross proceeds to us of $30.57 million."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "During Fiscal 2026, we received net proceeds of $529.96 million from our at-the-market offerings, public offerings, a flow-through share private placement and from exercises of our stock options. ... On November 14, 2025, we entered into an at-the-market offering agreement (the \"2025 ATM Offering Agreement\") ... under the 2024 ATM Offering Agreement and the 2025 ATM Offering Agreement for gross cash proceeds of $101.97 million and $190.64 million, respectively. ... On October 6, 2025, we completed a public offering ... resulting in gross proceeds of $203.83 million. On October 9, 2025, the underwriter exercised its over-allotment option ... providing additional gross proceeds to us of $30.57 million.",
+   "checked": {
+    "by": "second reader, uranium_v14",
     "day": "2026-12-22"
    },
    "state": {
@@ -2814,7 +3172,7 @@
     "publisher": "Uranium Energy Corp (SEC filing)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v10",
+     "by": "second reader, uranium_v14",
      "day": "2026-12-22"
     }
    }
@@ -2834,37 +3192,37 @@
       "is considering renewal of Crow Butte Resources, Inc.'s (CBR or the licensee), source and byproduct materials license SUA-1534 for continued in situ recovery (ISR) of uranium at the Crow Butte Project and for construction and operation of a satellite facility and support operations at the Marsland Expansion Area in Crawford, Nebraska, for an additional 20 years. The NRC staff is issuing an environmental assessment (EA) and finding of no significant impact (FONSI)."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, uranium_events",
-      "day": "2026-12-21"
+      "by": "second reader, uranium_v14",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
-   "law": true,
-   "read": "2026-12-21",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
    "said": "is considering renewal of Crow Butte Resources, Inc.'s (CBR or the licensee), source and byproduct materials license SUA-1534 for continued in situ recovery (ISR) of uranium at the Crow Butte Project and for construction and operation of a satellite facility and support operations at the Marsland Expansion Area in Crawford, Nebraska, for an additional 20 years. The NRC staff is issuing an environmental assessment (EA) and finding of no significant impact (FONSI).",
    "checked": {
-    "by": "second reader, uranium_events",
-    "day": "2026-12-21"
+    "by": "second reader, uranium_v14",
+    "day": "2026-12-22"
    },
    "state": {
-    "is": "still open",
-    "date": "2026-10-29",
-    "what": "The NRC's page on the site, last updated on 29 October 2026, still lists the licence renewal among pending actions.",
+    "is": "followed",
+    "date": "2026-07",
+    "what": "The NRC approved the renewal in July 2026, which extends the licence through 2046, Cameco reported.",
     "pages": [
-     "https://www.nrc.gov/facilities-safety/facility-finder/materials/uranium/licensed-facilities/crow-butte"
+     "https://www.sec.gov/Archives/edgar/data/1009001/000119312526439858/d106072dex992.htm"
     ],
-    "said": "Pending Licensing Actions: License Renewal Application Accepted July 31, 2025 ... Page Last Reviewed/Updated Thursday, October 29, 2026",
-    "publisher": "NRC",
-    "read": "2026-12-21",
+    "said": "In July, the NRC approved the renewal of the Crow Butte operating licence, extending its term through 2046.",
+    "publisher": "Cameco (SEC filing)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_events",
-     "day": "2026-12-21"
+     "by": "second reader, uranium_v14",
+     "day": "2026-12-22"
     }
    }
   },
@@ -3065,6 +3423,104 @@
    }
   },
   {
+   "date": "2026-07-29",
+   "what": "US reactor owners held 51,818 thousand pounds of uranium (counted as U3O8) already enriched, as UF6, at the end of 2025, against 52,940 thousand a year before, and 7,793 thousand more as finished fuel not yet in a reactor, EIA reported. EIA withholds how much enriched uranium suppliers hold. All US commercial stocks, natural and enriched, came to 169,986 thousand pounds, up from 155,961 thousand.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/uranium/marketing/table22.php",
+     "title": "Table 22 of EIA's 2025 Uranium Marketing Annual Report: inventories of natural and enriched uranium",
+     "page_age": "",
+     "passages": [
+      "Inventories of natural and enriched uranium by material type as of end of year, 2021-2025 thousand pounds U3O8 equivalent ... Owners and operators of U.S. civilian nuclear power reactors inventories 108,503 102,409 114,287 115,132 118,256 ... Enriched UF6 43,195 46,059 55,591 52,940 51,818 ... Fabricated fuel (not inserted into a reactor) 9,182 6,397 5,009 6,934 7,793 ... U.S. supplier inventories ... Enriched UF6 W W W W W ... Total commercial inventories 141,658 143,070 157,398 155,961 169,986 ... W = Data withheld to avoid disclosure of individual company data."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Inventories of natural and enriched uranium by material type as of end of year, 2021-2025 thousand pounds U3O8 equivalent ... Owners and operators of U.S. civilian nuclear power reactors inventories 108,503 102,409 114,287 115,132 118,256 ... Enriched UF6 43,195 46,059 55,591 52,940 51,818 ... Fabricated fuel (not inserted into a reactor) 9,182 6,397 5,009 6,934 7,793 ... U.S. supplier inventories ... Enriched UF6 W W W W W ... Total commercial inventories 141,658 143,070 157,398 155,961 169,986 ... W = Data withheld to avoid disclosure of individual company data.",
+   "checked": {
+    "by": "second reader, uranium_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-08-13",
+    "what": "The fuel put into US reactors during 2025 held 40.9 million pounds, 15% less than the 48.1 million of 2024, so the reactor owners' enriched stock alone was more than one year of loadings.",
+    "pages": [
+     "https://www.eia.gov/uranium/marketing/"
+    ],
+    "said": "Re-release date August 13, 2026 (Revision Notice) ... Uranium in fuel assemblies loaded into U.S. civilian nuclear power reactors during 2025 contained 40.9 million pounds U3O8e, which is 15% less than the 48.1 million pounds loaded in 2024",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-07-29",
+   "what": "Most of the uranium delivered to US reactor owners in 2025 came from abroad: 32% from Canada, 28% from Kazakhstan, 15% from Australia, 7% from Uzbekistan and 4% from Namibia, EIA reported. US uranium was 7% of the 46.9 million pounds, down from 8% in 2024.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/uranium/marketing/",
+     "title": "EIA's 2025 Uranium Marketing Annual Report",
+     "page_age": "",
+     "passages": [
+      "purchased a total of 46.9 million pounds U3O8e ... during 2025 ... The largest sources of uranium delivered in 2025 were of foreign origin with Canada as the top source at 32% of total deliveries, followed closely by Kazakhstan (28%) and Australia (15%). Uzbekistan-origin material accounted for 7% of total deliveries, and Namibia-origin accounted for 4% of total deliveries. U.S. material accounted for 7% of total deliveries in 2025, down from 8% in 2024"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "purchased a total of 46.9 million pounds U3O8e ... during 2025 ... The largest sources of uranium delivered in 2025 were of foreign origin with Canada as the top source at 32% of total deliveries, followed closely by Kazakhstan (28%) and Australia (15%). Uzbekistan-origin material accounted for 7% of total deliveries, and Namibia-origin accounted for 4% of total deliveries. U.S. material accounted for 7% of total deliveries in 2025, down from 8% in 2024",
+   "checked": {
+    "by": "second reader, uranium_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-07-29",
+    "what": "Foreign uranium was 43,495 thousand of the 46,871 thousand pounds, at an average USD 59.51 a pound against USD 44.97 for US uranium. EIA withholds the amount from Russia, which was 2,031 thousand pounds in 2024.",
+    "pages": [
+     "https://www.eia.gov/uranium/marketing/table3.php"
+    ],
+    "said": "Russia 6,314 22.76 4,781 35.20 6,042 30.86 2,031 50.89 W W ... Total Foreign 44,263 33.40 38,467 38.45 49,239 43.95 51,590 53.60 43,495 59.51 United States 2,474 43.04 2,052 50.96 2,386 40.63 4,331 42.17 3,376 44.97 Total Purchases 46,736 33.91 40,519 39.08 51,625 43.80 55,921 52.71 46,871 58.46 ... W = Data withheld to avoid disclosure of individual company data.",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-07-27",
    "what": "Antares, a microreactor developer that buys enriched uranium, raised a USD 470 million Series C, USD 370 million of it equity and USD 100 million debt, co-led by Paradigm and Caffeinated Capital, with Point72 Ventures, Shine Capital and Industrious Ventures.",
    "kind": "private round or project finance",
@@ -3109,6 +3565,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, uranium_v4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-07-23",
+   "what": "The Department of Energy made conditional commitments of HALEU to NASA and to the reactor developer Radiant, the third round it has allocated from government sources. It said no US supplier sells HALEU today.",
+   "kind": "loan, guarantee, award or programme",
+   "rank": 2,
+   "parties": "US Department of Energy; NASA; Radiant",
+   "sources": [
+    {
+     "url": "https://www.energy.gov/ne/articles/energy-department-distribute-third-round-haleu-nasa-and-radiant",
+     "title": "Energy Department to Distribute Third Round of HALEU to NASA and Radiant",
+     "page_age": "",
+     "passages": [
+      "July 23, 2026 ... today made conditional commitments to provide high-assay low-enriched uranium (HALEU) to the National Aeronautics and Space Administration (NASA) and Radiant Industries, Inc. ... The third round of HALEU allocations ... HALEU is not currently available from domestic suppliers ... DOE created a process for nuclear developers to request HALEU material from DOE sources"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "July 23, 2026 ... today made conditional commitments to provide high-assay low-enriched uranium (HALEU) to the National Aeronautics and Space Administration (NASA) and Radiant Industries, Inc. ... The third round of HALEU allocations ... HALEU is not currently available from domestic suppliers ... DOE created a process for nuclear developers to request HALEU material from DOE sources",
+   "checked": {
+    "by": "second reader, uranium_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-07-23",
+    "what": "The contracts that allocate the material were still to be made, and more rounds are planned.",
+    "pages": [
+     "https://www.energy.gov/ne/articles/energy-department-distribute-third-round-haleu-nasa-and-radiant"
+    ],
+    "said": "As a next step, DOE will initiate the contracting process with NASA and Radiant to allocate the material. The HALEU Availability Program is ongoing, and DOE plans to continue HALEU allocations to additional companies in the future.",
+    "publisher": "US Department of Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v14",
      "day": "2026-12-22"
     }
    }
@@ -3409,55 +3914,6 @@
   },
   {
    "date": "2026-06-23",
-   "what": "EIA reported that US facilities produced about 2.1 million pounds of uranium concentrate in 2025, up from 657,000 pounds in 2024. The five in situ recovery plants at work at the end of 2025 could make 13.3 million pounds a year, down from 14.1 million in 2024 and several times what the whole country made. Five more, on standby, could make 8.8 million.",
-   "kind": "record or published count",
-   "rank": 1,
-   "parties": "EIA",
-   "sources": [
-    {
-     "url": "https://www.eia.gov/uranium/production/annual/",
-     "title": "Domestic Uranium Production Report, Annual",
-     "page_age": "",
-     "passages": [
-      "U.S. uranium production facilities produced about 2.1 million pounds of triuranium octoxide (U3O8) concentrate in 2025, a significant increase from the 657,000 pounds produced in 2024. ... At the end of 2025, in-situ recovery (ISR) facilities Alta Mesa Project, Lost Creek Project, the Smith Ranch-Highland Operation, Ross Central Processing Project, and Willow Creek Project were operating with a combined capacity of 13.3 million pounds U3O8 per year down from the industry-wide ISR capacity of 14.1 million pounds in 2024. Five in-situ recovery plants were on standby as of the end of 2025 with a combined annual production capacity of 8.8 million pounds U3O8."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, uranium_v10",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "U.S. uranium production facilities produced about 2.1 million pounds of triuranium octoxide (U3O8) concentrate in 2025, a significant increase from the 657,000 pounds produced in 2024. ... At the end of 2025, in-situ recovery (ISR) facilities Alta Mesa Project, Lost Creek Project, the Smith Ranch-Highland Operation, Ross Central Processing Project, and Willow Creek Project were operating with a combined capacity of 13.3 million pounds U3O8 per year down from the industry-wide ISR capacity of 14.1 million pounds in 2024. Five in-situ recovery plants were on standby as of the end of 2025 with a combined annual production capacity of 8.8 million pounds U3O8.",
-   "checked": {
-    "by": "second reader, uranium_v10",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "followed",
-    "date": "2026-11-20",
-    "what": "Output then fell: EIA put the third quarter of 2026 at 243,673 pounds, 78% less than the second, mainly because the White Mesa mill said it would stop processing in June to rebuild its stock of ore. The figure may change: EIA is reviewing that report's data for inconsistencies and will post it again.",
-    "pages": [
-     "https://www.eia.gov/uranium/production/quarterly/"
-    ],
-    "said": "We are reviewing the report’s data for inconsistencies and will repost it when the review is complete. ... U.S. production of uranium concentrate (U3O8) in the third quarter of 2026 totaled 243,673 pounds U3O8, a 78% decrease from the second quarter of 2026 (1,087,504 pounds U3O8). The third quarter production decrease is primarily attributable to the White Mesa mill, which announced it would stop processing in June to rebuild its ore inventory.",
-    "publisher": "EIA",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, uranium_v13",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
-   "date": "2026-06-23",
    "what": "EIA listed five in situ recovery plants as operating at the end of 2025: Smith Ranch-Highland, of 5,500,000 pounds a year, Ross, of 3,000,000, Lost Creek, of 2,000,000, Alta Mesa, of 1,500,000, and Willow Creek, of 1,300,000.",
    "kind": "record or published count",
    "rank": 1,
@@ -3506,24 +3962,24 @@
    }
   },
   {
-   "date": "2026-06-02",
-   "what": "Urenco USA announced that it will build a new enrichment plant at its site in Eunice, New Mexico, with 2.1 million SWU of capacity. That expands the only commercial enrichment plant in the United States by nearly 50%. The first cascades are to produce in 2032 and the last are to be installed through 2036. Urenco said that customers' new long-term contracts support the decision.",
-   "kind": "construction, first operation or restart step",
+   "date": "2026-06-23",
+   "what": "The five US in situ recovery plants at work at the end of 2025 could make 13.3 million pounds of uranium a year, EIA reported, against the 2.1 million pounds that all US plants made that year. Five more, on standby, could make 8.8 million.",
+   "kind": "record or published count",
    "rank": 1,
-   "parties": "Urenco USA",
+   "parties": "EIA",
    "sources": [
     {
-     "url": "https://www.urenco.com/news/usa/2026/urenco-usa-plans-significant-expansion-of-us-uranium-enrichment-capacity",
-     "title": "Urenco USA Plans Significant Expansion of U.S. Uranium Enrichment Capacity",
+     "url": "https://www.eia.gov/uranium/production/annual/",
+     "title": "Domestic Uranium Production Report, Annual",
      "page_age": "",
      "passages": [
-      "it will expand the capacity of the United States' only commercial uranium enrichment facility by nearly 50% ... This strategic, multi-billion-dollar investment will fund the construction of a new enrichment plant at Urenco USA's National Enrichment Facility, located in Eunice, New Mexico ... Urenco will install 2.1 million separative work units (SWU) of new enrichment capacity ... with the initial cascades starting production in 2032 and additional cascades installed through 2036 ... Their commitments through new long-term contracts support our investment decision"
+      "Release Date: June 23, 2026 ... U.S. uranium production facilities produced about 2.1 million pounds of triuranium octoxide (U3O8) concentrate in 2025 ... were operating with a combined capacity of 13.3 million pounds U3O8 per year down from the industry-wide ISR capacity of 14.1 million pounds in 2024. Five in-situ recovery plants were on standby as of the end of 2025 with a combined annual production capacity of 8.8 million pounds U3O8."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, uranium_v13",
+      "by": "second reader, uranium_v14",
       "day": "2026-12-22"
      }
     }
@@ -3533,9 +3989,58 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "it will expand the capacity of the United States' only commercial uranium enrichment facility by nearly 50% ... This strategic, multi-billion-dollar investment will fund the construction of a new enrichment plant at Urenco USA's National Enrichment Facility, located in Eunice, New Mexico ... Urenco will install 2.1 million separative work units (SWU) of new enrichment capacity ... with the initial cascades starting production in 2032 and additional cascades installed through 2036 ... Their commitments through new long-term contracts support our investment decision",
+   "said": "Release Date: June 23, 2026 ... U.S. uranium production facilities produced about 2.1 million pounds of triuranium octoxide (U3O8) concentrate in 2025 ... were operating with a combined capacity of 13.3 million pounds U3O8 per year down from the industry-wide ISR capacity of 14.1 million pounds in 2024. Five in-situ recovery plants were on standby as of the end of 2025 with a combined annual production capacity of 8.8 million pounds U3O8.",
    "checked": {
-    "by": "second reader, uranium_v13",
+    "by": "second reader, uranium_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-08-27",
+    "what": "It is the latest yearly count; the next is due in May 2027.",
+    "pages": [
+     "https://www.eia.gov/uranium/production/annual/"
+    ],
+    "said": "Next Release Date: May 2027 full reportPDF Re-release date August 27, 2026",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v14",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-06-02",
+   "what": "Planned US enrichment, Urenco USA at Eunice, New Mexico: a new plant of 2.1 million SWU a year, with first production in 2032 and the last cascades installed through 2036. Urenco announced it on 2 June 2026, and it comes on top of 700,000 SWU being added by 2027 to the 4.3 million SWU a year of today. Urenco said that customers' new long-term contracts support the decision.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "Urenco USA",
+   "sources": [
+    {
+     "url": "https://www.urenco.com/news/usa/2026/urenco-usa-plans-significant-expansion-of-us-uranium-enrichment-capacity",
+     "title": "Urenco USA Plans Significant Expansion of U.S. Uranium Enrichment Capacity",
+     "page_age": "",
+     "passages": [
+      "02 June 2026 ... Urenco will install 2.1 million separative work units (SWU) of new enrichment capacity ... with the initial cascades starting production in 2032 and additional cascades installed through 2036. ... The facility has an existing annual capacity of 4.3 million SWU, which is approximately one-third of current U.S. demand, and has an ongoing expansion project to add 700,000 SWU of capacity that will be completed in 2027. ... Their commitments through new long-term contracts support our investment decision"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "02 June 2026 ... Urenco will install 2.1 million separative work units (SWU) of new enrichment capacity ... with the initial cascades starting production in 2032 and additional cascades installed through 2036. ... The facility has an existing annual capacity of 4.3 million SWU, which is approximately one-third of current U.S. demand, and has an ongoing expansion project to add 700,000 SWU of capacity that will be completed in 2027. ... Their commitments through new long-term contracts support our investment decision",
+   "checked": {
+    "by": "second reader, uranium_v14",
     "day": "2026-12-22"
    },
    "state": {
@@ -3549,7 +4054,7 @@
     "publisher": "Urenco USA",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v13",
+     "by": "second reader, uranium_v14",
      "day": "2026-12-22"
     }
    }
@@ -3860,6 +4365,55 @@
     "checked": {
      "by": "second reader, uranium_events",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-03-31",
+   "what": "US plants made 1,039,075 pounds of uranium concentrate in the first quarter of 2026, against 310,533 pounds a year before, EIA counted. One mill, White Mesa in Utah, made 788,404 pounds of it. In the four quarters of 2025 the country made 310,533, then 477,501, 329,623 and 1,043,474 pounds, of which White Mesa made 148,856, then 180,755, none and 684,947.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "EIA; Energy Fuels",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/uranium/production/quarterly/qupdtable1.php",
+     "title": "Domestic Uranium Production Report, Quarterly, table 1: total production of uranium concentrate",
+     "page_age": "",
+     "passages": [
+      "Table 1. Total production of uranium concentrate in the United States pounds U3O8 Facility Location Q1 2025 Q2 2025 Q3 2025 Q4 2025 Q1 2026 ... White Mesa Mill San Juan, Utah 148,856 180,755 - 684,947 788,404 ... Total production 310,533 477,501 329,623 1,043,474 1,039,075"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Table 1. Total production of uranium concentrate in the United States pounds U3O8 Facility Location Q1 2025 Q2 2025 Q3 2025 Q4 2025 Q1 2026 ... White Mesa Mill San Juan, Utah 148,856 180,755 - 684,947 788,404 ... Total production 310,533 477,501 329,623 1,043,474 1,039,075",
+   "checked": {
+    "by": "second reader, uranium_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-20",
+    "what": "The second quarter of 2026 brought 1,087,504 pounds and the third 243,673. With the first quarter, that makes more in nine months than in the whole of 2025, and more than twice the same nine months of 2025. EIA is reviewing the third-quarter report for inconsistencies.",
+    "pages": [
+     "https://www.eia.gov/uranium/production/quarterly/"
+    ],
+    "said": "Release Date: November 20, 2026 ... We are reviewing the report's data for inconsistencies and will repost it when the review is complete. ... U.S. production of uranium concentrate (U3O8) in the third quarter of 2026 totaled 243,673 pounds U3O8, a 78% decrease from the second quarter of 2026 (1,087,504 pounds U3O8).",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v14",
+     "day": "2026-12-22"
     }
    }
   },
@@ -4224,7 +4778,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, uranium_v13",
+      "by": "second reader, uranium_v14",
       "day": "2026-12-22"
      }
     }
@@ -4236,11 +4790,23 @@
    "read": "2026-12-22",
    "said": "its Metropolis Works, Ill., facility is projected to produce over 10 kilotonnes (10 kt) of uranium hexafluoride (UF6) in 2026, which represents about a 20% increase from its planned output in 2024. ... Metropolis Works is the only UF6 conversion facility in the United States.",
    "checked": {
-    "by": "second reader, uranium_v13",
+    "by": "second reader, uranium_v14",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-07-20",
+    "what": "Solstice put the plant's capacity at more than 10 thousand tonnes a year, largely contracted through 2030.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2064953/000121390026079407/ea029850001ex99-1.htm"
+    ],
+    "said": "Investor Update July 20th, 2026 ... 10+ kt/yr Annual Conversion Capacity $2+ billion High - Quality Order Backlog Production Capacity Largely Contracted Through 2030",
+    "publisher": "Solstice Advanced Materials (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v14",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -4585,6 +5151,43 @@
      "day": "2026-12-22"
     }
    }
+  },
+  {
+   "date": "2017-05-09",
+   "what": "The Department of Energy recorded that the Metropolis, Illinois, conversion plant, rated until then at 15 million kilograms of uranium a year, was to be permanently cut to 7 million, and took that as its likely upper limit in the coming years.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "ConverDyn; Honeywell; US Department of Energy",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-2017-05-09/html/2017-09243.htm",
+     "title": "Department of Energy, Excess Uranium Management: Secretarial Determination",
+     "page_age": "",
+     "passages": [
+      "announcement from Honeywell that the nameplate production capacity of MTW--previously reported at 15 million kgU--will be permanently reduced to 7 million kgU ... DOE believes it is likely to be an accurate reflection of the upper bound of MTW capacity in the coming years."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_v14",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "announcement from Honeywell that the nameplate production capacity of MTW--previously reported at 15 million kgU--will be permanently reduced to 7 million kgU ... DOE believes it is likely to be an accurate reflection of the upper bound of MTW capacity in the coming years.",
+   "checked": {
+    "by": "second reader, uranium_v14",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "not known"
+   }
   }
  ],
  "leads": [],
@@ -4665,7 +5268,7 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-02-10 Solstice Advanced Materials projected that its Metropolis, Illinois, plant: told once, and no later held line says where it stands",
+  "2017-05-09 The Department of Energy recorded that the Metropolis, Illinois: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): Orano's licence steps missing from the timeline (uranium_try3 a)",
   "missing or stale (a reader's lead): DOE's USD 2.7 billion awards missing from the timeline (uranium_try3 a)",
   "missing or stale (a reader's lead): January 2026 spot price peak missing from the timeline (uranium_try3 a)",

@@ -423,18 +423,18 @@
     }
    ],
    "role": {
-    "value": "Owns 49% of Westinghouse, and 49% of the laser enrichment company GLE with an option to reach 75%. Its two US uranium operations, Crow Butte and Smith Ranch-Highland, are not producing, since a 2016 decision to curtail them.",
+    "value": "Owns 49% of Westinghouse, and 49% of the laser enrichment company GLE with an option to reach 75%. By its own account its two US uranium sites, Crow Butte and Smith Ranch-Highland, are not producing, after a decision of 2016 to curtail them.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1009001/000119312526439858/d106072dex993.htm"
     ],
-    "said": "Cameco also has a 49% interest in Westinghouse Electric Company (Westinghouse) ... Cameco’s operations in the United States, Crow Butte and Smith Ranch-Highland, are not currently producing as the decision was made in 2016 to curtail production and defer all wellfield development. ... GLE is the exclusive licensee of the proprietary Separation of Isotopes by Laser Excitation (SILEX) laser enrichment technology ... Cameco owns a 49% interest in GLE with an option to attain a majority interest of up to 75% ownership.",
-    "publisher": "Cameco",
+    "said": "October 29, 2026 ... Cameco also has a 49% interest in Westinghouse Electric Company (Westinghouse) ... Cameco's operations in the United States, Crow Butte and Smith Ranch-Highland, are not currently producing as the decision was made in 2016 to curtail production and defer all wellfield development. ... Cameco owns a 49% interest in GLE with an option to attain a majority interest of up to 75% ownership.",
+    "publisher": "Cameco (SEC filing)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v12",
+     "by": "second reader, uranium_v14",
      "day": "2026-12-22"
     },
-    "as_of": "2026-09-30"
+    "as_of": "2026-10-29"
    }
   },
   {
@@ -790,27 +790,27 @@
    "status": {
     "value": "Private",
     "pages": [
-     "https://www.nrc.gov/docs/ML2633/ML26334A169.pdf"
+     "https://www.urenco.com/investors/our-governance"
     ],
-    "said": "Urenco Limited was incorporated and registered in England and Wales as a private company limited by shares on August 31, 1971",
-    "publisher": "US Nuclear Regulatory Commission (the licensee's Safety Analysis Report)",
-    "read": "2026-12-21",
+    "said": "One third of Urenco's shares are ultimately held by the UK government, through Enrichment Investments Limited, one third by the Dutch government, through Ultra-Centrifuge Nederland N.V., and one third by two German utilities ... It was incorporated as an English private limited liability company on 31 August 1971.",
+    "publisher": "Urenco",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_companies",
-     "day": "2026-12-21"
+     "by": "second reader, uranium_v14",
+     "day": "2026-12-22"
     }
    },
    "owner": {
-    "value": "The UK government (one third), the Dutch government (one third), and the German utilities E.ON and RWE (one third between them, half each)",
+    "value": "Two governments and two German utilities: the UK government (one third), the Dutch government (one third), and E.ON and RWE (one third between them, half each)",
     "pages": [
      "https://www.urenco.com/investors/our-governance"
     ],
     "said": "One third of Urenco's shares are ultimately held by the UK government, through Enrichment Investments Limited, one third by the Dutch government, through Ultra-Centrifuge Nederland N.V., and one third by two German utilities, through a holding company, Uranit UK Limited. Shares in the German holding company are indirectly held 50% by E.ON S.E. and 50% by RWE AG.",
     "publisher": "Urenco",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_companies",
-     "day": "2026-12-21"
+     "by": "second reader, uranium_v14",
+     "day": "2026-12-22"
     },
     "as": "owner"
    },
@@ -1742,6 +1742,47 @@
      "day": "2026-12-22"
     },
     "as_of": "2026-08-19"
+   }
+  },
+  {
+   "name": "Yellow Cake plc",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://sprott.com/investor-relations/press-releases/sprott-physical-uranium-trust-and-yellow-cake-plc-confirm-they-are-in-advanced-discussions-regarding-a-possible-combination/"
+    ],
+    "said": "Dec. 18, 2026 ... Yellow Cake plc (\"Yellow Cake\") (AIM: YCA) are in advanced discussions",
+    "publisher": "Sprott",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v14",
+     "day": "2026-12-22"
+    },
+    "ticker": "AIM: YCA"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Buys uranium and holds it for the long term, so that its shares follow the uranium price. It held 24.37 million pounds of U3O8, stored with Cameco in Canada and Orano in France, and put its net assets at USD 2,233.2 million on 24 November 2026.",
+    "pages": [
+     "https://www.yellowcakeplc.com/wp-content/uploads/2026/12/Interim-Report-for-the-six-month-period-ended-30-September-2026.pdf"
+    ],
+    "said": "holding physical uranium (\"U₃O₈\") for the long term and engaged in uranium-related commercial activities ... has title to and has paid for is held at the Cameco storage facility in Canada and the 3 8 Orano storage facility in France. ... estimated net asset value as at 24 November 20267 was GBP6.77 per share or USD2,233.2 million, based on 24.37 million lb of U₃O₈",
+    "publisher": "Yellow Cake plc",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v14",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-11-24"
    }
   }
  ],

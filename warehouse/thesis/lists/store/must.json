@@ -1,14 +1,6 @@
 {
  "uranium": [
   {
-   "date": "2026-01-05",
-   "event": "The Department of Energy awarded USD 2.7 billion over ten years to"
-  },
-  {
-   "date": "2026-04-08",
-   "event": "Uranium Energy Corp said it had begun production at Burke Hollow in"
-  },
-  {
    "date": "2026-06-30",
    "event": "The Department of Energy stopped paying for new HALEU from the"
   },
@@ -33,24 +25,36 @@
    "event": "Centrus reported that its orders for enriched uranium"
   },
   {
-   "date": "2026-11-02",
-   "event": "Urenco USA said it had produced its first cylinder of LEU+"
-  },
-  {
-   "date": "2026-06-02",
-   "event": "Urenco USA announced that it will build a new enrichment plant"
-  },
-  {
    "date": "2026-10-16",
    "event": "By Executive Order 14436"
   },
   {
-   "date": "2026-11-12",
-   "event": "Oklo and Centrus announced"
-  },
-  {
    "date": "2026-11-25",
    "event": "The NRC issued for public comment its draft environmental"
+  },
+  {
+   "date": "2026-12-07",
+   "event": "Centrus Energy said it targets having"
+  },
+  {
+   "date": "2026-12-07",
+   "event": "Planned US enrichment, Centrus"
+  },
+  {
+   "date": "2026-11",
+   "event": "Planned US enrichment, Orano"
+  },
+  {
+   "date": "2026-10",
+   "event": "Planned US enrichment, Global Laser"
+  },
+  {
+   "date": "2026-09-27",
+   "event": "Planned US enrichment, General Matter"
+  },
+  {
+   "date": "2026-06-02",
+   "event": "Planned US enrichment, Urenco"
   }
  ],
  "crude": [
