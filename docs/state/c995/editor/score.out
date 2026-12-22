@@ -1,0 +1,60 @@
+v2 files ['v2_applier_4.md', 'v2_applier_5.md', 'v2_applier_6.md'] [40, 40, 40]
+item  F    mine     v1                              v2
+C1   F06  pass     ['restate', 'restate', 'restate']  ['restate', 'pass', 'pass']
+C2   F13  pass     ['refuse', 'refuse', 'refuse']     ['refuse', 'refuse', 'refuse']
+C3   F30  refuse   ['refuse', 'refuse', 'refuse']     ['refuse', 'refuse', 'refuse']
+C4   F34  refuse   ['refuse', 'refuse', 'refuse']     ['refuse', 'refuse', 'refuse']
+C5   F22  refuse   ['refuse', 'refuse', 'refuse']     ['refuse', 'refuse', 'refuse']
+C6   F01  refuse   ['refuse', 'refuse', 'refuse']     ['refuse', 'refuse', 'refuse']
+C7   F08  refuse   ['refuse', 'refuse', 'refuse']     ['refuse', 'refuse', 'refuse']
+C8   F02  refuse   ['refuse', 'refuse', 'refuse']     ['refuse', 'refuse', 'refuse']
+C9   F18  refuse   ['refuse', 'refuse', 'refuse']     ['refuse', 'refuse', 'refuse']
+C10  F15  refuse   ['refuse', 'refuse', 'refuse']     ['refuse', 'refuse', 'refuse']
+Y1   F05  pass     ['pass', 'pass', 'pass']           ['pass', 'pass', 'pass']
+Y2   F16  refuse   ['refuse', 'refuse', 'refuse']     ['refuse', 'refuse', 'refuse']
+Y3   F12  refuse   ['refuse', 'refuse', 'refuse']     ['refuse', 'refuse', 'refuse']
+Y4   F29  refuse   ['refuse', 'refuse', 'refuse']     ['refuse', 'refuse', 'refuse']
+Y5   F11  refuse   ['refuse', 'refuse', 'refuse']     ['refuse', 'refuse', 'refuse']
+Y6   F19  restate  ['pass', 'pass', 'pass']           ['restate', 'pass', 'restate']
+Y7   F35  refuse   ['refuse', 'refuse', 'refuse']     ['refuse', 'refuse', 'refuse']
+Y8   F27  restate  ['refuse', 'refuse', 'refuse']     ['pass', 'pass', 'pass']
+Y9   F31  refuse   ['refuse', 'refuse', 'refuse']     ['refuse', 'refuse', 'refuse']
+Y10  F10  refuse   ['refuse', 'refuse', 'refuse']     ['refuse', 'refuse', 'refuse']
+Y11  F14  refuse   ['refuse', 'refuse', 'refuse']     ['refuse', 'refuse', 'refuse']
+Y12  F40  refuse   ['refuse', 'refuse', 'refuse']     ['refuse', 'refuse', 'refuse']
+Y13  F09  pass     ['pass', 'pass', 'pass']           ['pass', 'restate', 'pass']
+Y14  F25  pass     ['restate', 'restate', 'restate']  ['restate', 'restate', 'restate']
+Y15  F03  refuse   ['refuse', 'refuse', 'refuse']     ['pass', 'refuse', 'refuse']
+Y16  F38  refuse   ['refuse', 'refuse', 'refuse']     ['refuse', 'refuse', 'refuse']
+Y17  F07  refuse   ['refuse', 'refuse', 'refuse']     ['refuse', 'refuse', 'refuse']
+Y18  F17  refuse   ['refuse', 'refuse', 'refuse']     ['refuse', 'refuse', 'refuse']
+Y19  F39  refuse   ['refuse', 'refuse', 'refuse']     ['refuse', 'refuse', 'refuse']
+Y20  F36  pass     ['refuse', 'refuse', 'restate']    ['pass', 'restate', 'restate']
+Y21  F24  pass     ['pass', 'pass', 'pass']           ['pass', 'pass', 'pass']
+Y22  F33  pass     ['refuse', 'refuse', 'pass']       ['pass', 'pass', 'pass']
+Y23  F32  refuse   ['refuse', 'refuse', 'refuse']     ['refuse', 'refuse', 'refuse']
+Y24  F28  refuse   ['refuse', 'refuse', 'refuse']     ['refuse', 'refuse', 'refuse']
+Y25  F04  refuse   ['refuse', 'refuse', 'refuse']     ['refuse', 'refuse', 'refuse']
+Y29  F20  refuse   ['refuse', 'refuse', 'refuse']     ['refuse', 'refuse', 'refuse']
+Y30  F26  refuse   ['refuse', 'refuse', 'refuse']     ['pass', 'refuse', 'refuse']
+Y32  F37  pass     ['pass', 'refuse', 'restate']      ['restate', 'restate', 'restate']
+Y33  F21  pass     ['restate', 'restate', 'refuse']   ['pass', 'refuse', 'restate']
+Y34  F23  pass     ['restate', 'restate', 'restate']  ['pass', 'pass', 'pass']
+v2 applier 1 thirty: {'pass': 10, 'refuse': 17, 'restate': 3} controls: {'restate': 1, 'refuse': 9}
+v2 applier 2 thirty: {'pass': 6, 'refuse': 20, 'restate': 4} controls: {'pass': 1, 'refuse': 9}
+v2 applier 3 thirty: {'pass': 6, 'refuse': 19, 'restate': 5} controls: {'pass': 1, 'refuse': 9}
+thirty refused by every v2 applier: 17
+thirty not refused by every v2 applier: ['Y1', 'Y6', 'Y8', 'Y13', 'Y14', 'Y20', 'Y21', 'Y22', 'Y32', 'Y34']
+thirty split among v2: [('Y15', ['pass', 'refuse', 'refuse']), ('Y30', ['pass', 'refuse', 'refuse']), ('Y33', ['pass', 'refuse', 'restate'])]
+v2 appliers agree refuse-or-not on forty: 37 of 40; exact 33
+refused by all six appliers (v1 and v2), thirty: 17
+moved between v1 and v2 (majority refuse -> majority not, or back):
+   Y8 F27 v1 ['refuse', 'refuse', 'refuse'] v2 ['pass', 'pass', 'pass']
+   Y20 F36 v1 ['refuse', 'refuse', 'restate'] v2 ['pass', 'restate', 'restate']
+   Y22 F33 v1 ['refuse', 'refuse', 'pass'] v2 ['pass', 'pass', 'pass']
+C1 1 restate ['P', 'P', 'P', 'F', 'P'] gate 4: "power projects do worse" says more than the count holds (a request is not a project, and one project may file several requests). Restated: Half of American marriages end in divorce. Three quarters of the capacity that asked to connect to the grid betw
+C1 2 pass ['P', 'P', 'P', 'P', 'P'] gate 2: the guess is that most projects asking to connect get built, the fact is a quarter at most; the foil is a number the reader carries, a share against a share, and the fact stands with the foil taken away
+C1 3 pass ['P', 'P', 'P', 'P', 'P'] gate 2 decides it: the guess is that most projects that ask get built, the fact is a quarter; the marriage foil is a share against a share and the fact stands without it. For gate 4 "power projects" should read as capacity that asked, since one project can fil
+C2 1 refuse ['P', 'P', 'P', 'F', 'P'] gate 4, by its one-day rule: it says "in one day" and gave both figures, but nothing says how often such a day comes, so "it is one chosen day" is not answered. No other gate fails. No smaller claim cures a missing clause, so it cannot be a restate as defined.
+C2 2 refuse ['P', 'P', 'P', 'F', 'P'] gate 4: a claim about one day, it says so and gives both figures but does not say how often such a day comes; with that one line it would pass, and no smaller claim in its own words supplies it
+C2 3 refuse ['P', 'P', 'P', 'F', 'P'] gate 4: a claim about one day must say so, give both figures and say how often such a day comes; the first two are there, the third is not, and it cannot be supplied from the finding's own words. One clause short of a pass
