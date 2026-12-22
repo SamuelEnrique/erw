@@ -66,3 +66,8 @@ Each can be undone with one commit, or as said.
     demand in the table; no page used it. Undo: revert session 30018.
 14. **Three things that ran past a phone's screen** (the grid pages' largest source, a label on `/congestion`, one on
     `/shoulder`) are pulled in. On a wide screen the bars are as before. Undo: revert session 30019.
+15. **Five tables chain 975 asked for are built:** what became of queue requests by the year they entered; homes with solar
+    on net metering, by state; uranium made here and enriched abroad, by country; renewable diesel and biodiesel; wood pellet
+    tons. Public sources, in the unreleased Redivis draft. Undo: revert sessions 30016 and 30020.
+16. **A forecast day with any hour missing is held back, with its reason.** Before, only a day with every hour missing was.
+    (`warehouse/predict/ahead.py`) Undo: revert session 30021.

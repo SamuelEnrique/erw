@@ -5,18 +5,21 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
-0. Landing 1 is live (23:33 UTC, 0 differences in 29 pages). Landing 2 (`7397bb50b`) passed its gate and is pushed as
-   `task/c970-land-2`; when merged and deployed: `snapshot-live.mjs take c970-after-land2`, `compare c970-before-land2`.
-1. Waiting, in this order, each its own gate (`runs/c970/gate.sh`) and landing, each branch holding the ones before it:
-   `wip/c970-land3`, `4`, `5`, `6`, `7`, `8`, `9`, `11`, `12` (a region's demand), `13` (three things past the screen's edge at
-   390 px). After gate 13, `site/scripts/check-390.mjs` on its own build: the grid pages must read 390/390.
-2. The main checkout is up to date with main and holds three nightly commits (18 to 20 December) replayed on it, not
-   pushed. Push them between two landings, with the push guard and a snapshot.
-3. After landing 2 is live: `scripts/register_data_machine_daily.ps1` again (20 hours, `--wait 240`); the IEA prune
-   (`load.py --prune` under the data lock: `runs/c900/sources_diff.py` says it removes one row, the stray IEA source, and
-   nothing else), then `load.py`; then `large_load_waits.py --write` and `large_load_wait_summary.py`.
-4. Row C975-2 (`task/c970-land-10` in `erw-c970`, not pushed): write both tables under the data lock, register
-   `queue_outcomes_annual`, then its gate. The oil reserve (Part 1, item 1) on or after 23 December.
+0. Live: landing 1 (23:33 UTC) and landing 2 (00:20 UTC, 22 December), each 0 differences in 29 pages.
+1. In its gate: landing 3 (`wip/c970-land3`, checked out in `erw-c970b`): the Digest block, and the three nights' page files
+   of 18 to 20 December that the main checkout holds. When it lands, `git pull --rebase` there leaves nothing to push.
+2. Waiting, in this order, each its own gate (`runs/c970/gate.sh`, from a full checkout: it refuses a sparse one) and
+   landing, each branch holding the ones before it: `wip/c970-land4`, `5`, `6`, `7`, `8`, `9`, `11`, `12`, `13`, `10`, `14`.
+   The local branches `task/c970-land-N` are merged forward; push each to its `wip/` name before its gate. After gate 13,
+   `site/scripts/check-390.mjs` on its own build: the grid pages must read 390/390.
+3. **By 17:00 UTC on 22 December, landings 10 and 14 must be on main**, or these four new tables must be set aside from
+   `warehouse/output` of the main checkout first: `queue_outcomes_annual`, `home_solar_net_metering_annual`,
+   `eia_uranium_supply_annual`, `eia_biofuels_supply_monthly`. A table the coverage rules do not know stops the nightly run.
+4. After landing 14: pull the main checkout; `scripts/register_data_machine_daily.ps1` again (20 hours, `--wait 240`; before
+   17:00 UTC); then the live-set load with the IEA prune (`load.py --prune --dry-run` first: it refuses while this machine's
+   tables are not the ones coverage describes; `runs/c900/sources_diff.py` must show the IEA row as the only extra); then
+   `warehouse/thesis/warehouse_catalog.csv.gz` (`runs/c905/dump_catalog.py`).
+5. The oil reserve (Part 1, item 1) on or after 23 December.
 
 ## 21 December
 
@@ -82,3 +85,20 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 23:56 Every internal page read at 390 px (194) and for fault words. No page shows a broken value. Past the edge: the
   grid pages and `/mix` (one line, 7 to 23 px), one label on `/congestion`, one on `/shoulder`: mended, landing 13.
   Gate 3 started on `57c1106de`.
+
+## 22 December
+
+- 00:20 **Landing 2 is live**: merged `1172a8486`, 29 pages read before and after, **0 differences**.
+- 00:12 Four python processes of chain 975 had stood at full speed for two hours, empty scripts of helpers that had ended.
+  Told to that window, which stopped them itself.
+- 00:24 Gate 3, first try, failed falsely: its copy came from a sparse checkout, so folders were missing. Stopped; the gate
+  script now refuses one. One failure was real (a test holds the home page's source line word for word): mended.
+- 00:36 The large-load waits and their summary rebuilt under the data lock: 2,819 and 150 rows as before; only megawatts
+  and size classes differ, as in the trial.
+- 00:43 Every test that names a file the ten waiting landings change: 4,097 passed, 0 failed.
+- 00:54 Gate 3, second try: 3 failures, all from the nights' data. EIA held nothing for South Carolina's public service
+  authority from 4 to 16 December, nor for Public Service Company of Colorado from 9 to 12 December. The pages say so; the
+  tests knew only a filing that had stopped. Mended (session 30021), with one fault of the builder: a day ahead with one
+  hour missing is now held back with its reason. Third try started 01:01 on `c4709bfe1`.
+- 00:55 **Row C975-2** (landing 10) and **rows C975-4 and C975-5** (landing 14): six tables written under the data lock,
+  validator 0, in the unreleased Redivis draft with equal counts.
