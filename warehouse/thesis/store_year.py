@@ -234,7 +234,12 @@ def policy(changed, actions, fact, by_src, log, most=14):
         a["title"], a["why"] = (a["title"].rstrip() + " " + a["why"]).strip(), ""
     if told_:
         if len(out) >= 4:      # biodiesel: four laws of the store, each told again under its Federal Register title
-            actions = [a for a in actions if "federalregister.gov" not in str(a.get("url"))]
+            # (the writer of crude try 6: the rule on oil pipelines' yearly rates, told by no line of the store, went without a word)
+            again = lambda a: any(abs((_day(a["date"]) - _day(b["date"])).days) <= 60 and share(b["title"], a["title"]) >= 0.2 for b in out)      # noqa: E731
+            gone = [a for a in actions if "federalregister.gov" in str(a.get("url")) and (len(a["date"]) < 7 or again(a))]
+            for a in gone:
+                log(f"    policy: a document of the Federal Register whose act the store's own lines tell; not listed again: {a['title'][:90]!r}")
+            actions = [a for a in actions if a not in gone]
         rest = [a for a in actions if not any(len(a["date"]) >= 7 and abs((_day(a["date"]) - _day(b["date"])).days) <= 45 and share(b["title"], a["title"]) >= 0.4 for b in out)]
         log(f"    policy: {len(out)} law(s), order(s) and rule(s) of the checked store told under Policy, once, and not in the year's list")
         return sorted(rest + out, key=lambda a: a["date"], reverse=True), keep

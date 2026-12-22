@@ -645,12 +645,16 @@ def named_as_owner(players, got, corp_keys, log):
         core = re.sub(r"\s*\([^)]*\)", "", p["name"]).strip()
         core = re.sub(r",? (?:Inc\.?|LLC|L\.?P\.?|LP|Corp\.?|Corporation|plc|PLC|Ltd\.?|Limited|Partners|Infrastructure|SE|S\.?A\.?|Company|Co\.?|Energy|Group|Holdings)$", "", core).strip() if len(core.split()) > 1 else core
         value = p.get("value") if isinstance(p.get("value"), str) else ""
-        rows_, sole = [], []
+        rows_, sole, backs = [], [], []
         for x in got:
             if len(core) < 3 or x["name"] == p["name"] or not x["owner"] or not (x["role"] and x["status"]) or core.lower() in x["name"].lower():
                 continue
             if re.search(rf"(?<![\w-]){re.escape(core)}(?![\w-])", x["owner"]) and re.sub(r",? (?:LLC|Inc\.?|L\.P\.|LP)$", "", x["name"]) not in value:
+                if " ".join(x["name"].split()[:1]) in value.split() and len(x["name"].split()[0]) >= 7:      # crude try 6: "holds half of the planned Bluewater Texas port. Also an owner or a backer of Bluewater Texas Terminal LLC"
+                    continue
                 rows_.append(x["name"])
+                if x["owner_as"] == "investors":
+                    backs.append(x["name"])
                 if x["status"] == "Subsidiary" and x["owner"].lower().startswith((p["name"].split(" (")[0].lower(), core.lower())) and not re.search(r"%|percent|;| and |jointly|stake|part of", x["owner"]):
                     sole.append(x["name"])
         if rows_ and rows_ == sole and value:      # (curtailment try 6: "Also an owner or a backer of" the utility it owns whole)
@@ -658,7 +662,7 @@ def named_as_owner(players, got, corp_keys, log):
             log(f"    store: {p['name']}: the owner of {len(sole)} other row(s), and its own row says so")
         elif rows_ and value:
             said = ", ".join(rows_[:-1]) + (" and " if len(rows_) > 1 else "") + rows_[-1] if len(rows_) <= 5 else ", ".join(rows_[:4]) + f" and {len(rows_) - 4} more"
-            p = dict(p, value=value.rstrip() + f" Also an owner or a backer of {said}.")      # ("as that row says", nine times in LNG try 5: a machine's words)
+            p = dict(p, value=value.rstrip() + f" Also {'a backer of' if backs == rows_ else 'an owner or a backer of' if backs else 'a part owner of'} {said}.")      # ("as that row says", nine times in LNG try 5: a machine's words)
             log(f"    store: {p['name']}: named as an owner in {len(rows_)} other row(s), and its own row says so")
         out.append(p)
     return out

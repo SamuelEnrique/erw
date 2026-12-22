@@ -4324,6 +4324,32 @@ def year_so_far(title, fact, s, log, where):
     return longer_run(title, way, span) or f"{title.rstrip('.')}, though {way} over {span}", fact
 
 
+def title_of_a_moment(title, s):
+    """Does a title tell a turn its series shows, by the month it names: "peaked in May 2026, then fell below a year earlier", "fell below
+    zero for one week in April 2026"? (The writer of crude try 6: both written over with the last thirteen weeks and the year so far.)"""
+    pts = [(str(p[0])[:10], float(p[1])) for p in s.get("points") or [] if p[1] is not None]
+    m = re.search(r"\bin (" + "|".join(MONTHS) + r") (20\d\d)\b", title or "")
+    if not m or len(pts) < 14:
+        return False
+    key = f"{m.group(2)}-{MONTHS.index(m.group(1)) + 1:02d}"
+    there = [v for d, v in pts if d.startswith(key)]
+    if not there:
+        return False
+    if re.search(r"\bbelow zero\b[^,;]*\bin " + m.group(1), title):
+        one_week = re.search(r"\b(?:for|in) (?:one|a single) week\b", title)
+        return min(there) < 0 and (not one_week or sum(1 for _, v in pts if v < 0) == 1) and not re.search(r"\bthen\b", title)
+    if re.search(r"\bpeaked in " + m.group(1), title):
+        since = [v for d, v in pts if d >= f"{int(key[:4]) - 2}{key[4:]}"]
+        last, ago = pts[-1], next((v for d, v in pts if d == f"{int(pts[-1][0][:4]) - 1}{pts[-1][0][4:]}"), None)
+        rest = title[m.end():]
+        if max(there) < max(since) or last[1] >= max(there) or re.search(r"\d", rest):
+            return False
+        if re.search(r"\bbelow (?:a|the) year (?:earlier|before)\b", rest):
+            return ago is not None and last[1] < ago
+        return bool(re.fullmatch(r",?(?: and| then| and then)? (?:fell|have fallen|has fallen|came) (?:back|since)\.?", rest)) or not rest.strip(" .")
+    return False
+
+
 def title_direction(title, s, log=None, where=""):
     """Chain 825 (session 15201; the verdicts of rounds 5 and 6 flagged titles that say rising over figures that fell, and
     run b8277f's "ticks up" stood over a series read again at 94 and 94): a drawn trend's title that says its subject
@@ -5468,7 +5494,8 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
                 "chart": {"kind": "none", "title": "", "category": 0, "values": [1], "unit": ""}, "series": None, "no_series": NO_SERIES}
         if s:
             item["title"] = series_checked(item["title"], s, log, f"trend {n} title")      # session 12410 (T7): a title's figure too
-            item["title"] = title_direction(item["title"], s, log, f"trend {n} title")
+            moment_ = title_of_a_moment(item["title"], s)      # true to its series as it stands: no other span is put in its place
+            item["title"] = item["title"] if moment_ else title_direction(item["title"], s, log, f"trend {n} title")
             item["title"] = place_of_code(item["title"], s, log, f"trend {n} title")
             # chain 825 (both readers of storage try 1: the curtailment trends never said they were CAISO's)
             grid_ = re.match(r"(?:share of )?(CAISO|ERCOT|SPP|PJM|NYISO|ISO-NE|MISO)\b", clean(s["title"]))
@@ -5492,7 +5519,11 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         item["title"] = title_past_its_fact(item["title"], item["fact"]["text"], log, f"trend {n} title", s)
         if s and item["fact"]["text"] != "not confirmed":
             item["fact"] = dict(item["fact"], text=credits_made(item["fact"]["text"], s))
+            as_was_ = item["title"]
             item["title"], told_ = year_so_far(item["title"], item["fact"]["text"], s, log, f"trend {n} title")
+            if moment_ and item["title"] != as_was_:
+                item["title"] = as_was_
+                log(f"    trend {n} title: it names a month's turn, which its series shows; it stands, and the Fact gives the other span")
             # "1.9 months shorter than in 2024, the highest of any year from 2004 to 2025" reads as if the later year were the highest
             told_ = re.sub(r"(\bthan (?:in|for) (?:[A-Z][a-z]+ )?\d{4}), the (highest|lowest|longest|shortest|most|least)\b", r"\1, which was the \2", told_)
             item["title"] = nearly_all(item["title"], s, log, f"trend {n} title")

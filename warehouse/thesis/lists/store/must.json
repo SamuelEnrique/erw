@@ -107,8 +107,12 @@
    "event": "Enbridge agreed to buy"
   },
   {
-   "date": "2025-12-31",
-   "event": "Enterprise Products still held"
+   "date": "2026-04-24",
+   "event": "US crude exports reached 6,438"
+  },
+  {
+   "date": "2026-04-24",
+   "event": "The United States sent out more crude than it brought in"
   }
  ],
  "rng": [

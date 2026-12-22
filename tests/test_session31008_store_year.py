@@ -292,7 +292,7 @@ class WhatTheWritersOfTryThreeListed(unittest.TestCase):
         base = {"role": "x", "status": "Private", "owner_as": "", "round": "", "ids": {}}
         got = [dict(base, name="Port Arthur LNG, LLC", owner="Sempra Infrastructure Partners, KKR (42%) and ConocoPhillips"), dict(base, name="KKR", owner="")]
         out = SR.named_as_owner([{"name": "KKR", "value": "Buys a stake in Sempra Infrastructure."}, {"name": "Port Arthur LNG, LLC", "value": "Builds a plant."}], got, None, lambda *_: None)
-        self.assertEqual(out[0]["value"], "Buys a stake in Sempra Infrastructure. Also an owner or a backer of Port Arthur LNG, LLC.")
+        self.assertEqual(out[0]["value"], "Buys a stake in Sempra Infrastructure. Also a part owner of Port Arthur LNG, LLC.")
         import run as R
         self.assertEqual(R.cited_ids({"policy": {"fact": "x", "fact_sources": ["S23"], "actions": []}, "sources": [{"id": "S9"}]}), {"S23"})
         self.assertEqual(out[1]["value"], "Builds a plant.")
@@ -896,6 +896,22 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertEqual(go(kind="left out")[1], 0)
         self.assertEqual(go(words="EPA decided 34 petitions.")[1], 0)      # never the first sentence
         self.assertEqual(go(replacement="EPA did so.")[1], 0)              # never written again
+
+    def test_a_title_that_names_a_turn_its_series_shows_stands(self):
+        import run as R
+        months = [f"{y}-{m:02d}-01" for y in (2024, 2025, 2026) for m in range(1, 13)][:33]
+        s = {"points": [[d, 4000.0] for d in months], "freq": "P1M", "title": "US exports of crude oil"}
+        s["points"][28][1], s["points"][32][1] = 5728.0, 3900.0      # May 2026, September 2026
+        self.assertTrue(R.title_of_a_moment("Crude exports peaked in May 2026, then fell below a year earlier", s))
+        self.assertTrue(R.title_of_a_moment("Crude exports peaked in May 2026, then fell back", s))
+        self.assertFalse(R.title_of_a_moment("Crude exports peaked in April 2026, then fell back", s))
+        s["points"][20][1] = 3000.0
+        self.assertFalse(R.title_of_a_moment("Crude exports peaked in May 2026, then fell below a year earlier", s))
+        s["points"][27][1] = -688.0
+        self.assertTrue(R.title_of_a_moment("Net crude imports fell below zero for one week in April 2026", s))
+        s["points"][3][1] = -1.0
+        self.assertFalse(R.title_of_a_moment("Net crude imports fell below zero for one week in April 2026", s))
+        self.assertFalse(R.title_of_a_moment("Net crude imports fell", s))
 
     def test_a_sum_of_two_series_of_notes(self):
         import run as R
