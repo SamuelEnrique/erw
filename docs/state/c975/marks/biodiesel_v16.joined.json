@@ -1,0 +1,14 @@
+{
+ "by": "second reader, biodiesel_v16",
+ "day": "2026-12-22",
+ "marks": {
+  "e1": {
+   "mark": "wrong",
+   "why": "The cell says this is money for that one purchase, but the filing says the up to USD 110,000,000 also holds a USD 5,000,000 advance to XCF for the separate project of its subsidiary Southern Energy Renewables, whose terms are not agreed, and a loan to restart the plant. The sale and leaseback money also pays acquisition closing costs, so Air Products gets USD 31,250,000 of it, not all that is left after the USD 10,000,000. The later financing also depends on legal due diligence and other conditions, which the cell leaves out."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

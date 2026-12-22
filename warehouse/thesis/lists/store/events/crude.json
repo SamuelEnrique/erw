@@ -173,7 +173,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, crude_v14",
+      "by": "second reader, crude_v15",
       "day": "2026-12-22"
      }
     }
@@ -185,11 +185,23 @@
    "read": "2026-12-22",
    "said": "December 11, 2026 ... USG to China VLCC rates fell $0.89/bbl w/w to $15.33/bbl from $16.22/bbl, a 5.5% decline. The move reflects a closed arbitrage: Atlantic crude has become too expensive for Asian refiners, so fewer VLCC cargoes are being fixed from the US Gulf to China.",
    "checked": {
-    "by": "second reader, crude_v14",
+    "by": "second reader, crude_v15",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-12-14",
+    "what": "By Monday 14 December 2026 the same data company put the rate from the Middle East to China at USD 22.31 a barrel, USD 6.50 less than a week before and the lowest since 9 September.",
+    "pages": [
+     "https://www.kpler.com/blog/mideast-gulf-freight-a-correction-not-a-collapse"
+    ],
+    "said": "December 14, 2026 ... MEG-China VLCC freight fell to $22.31/bbl on Monday, down $6.50/bbl in the last week. The decline started on Friday and rates have now hit the lowest level since 9 September",
+    "publisher": "Kpler",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v15",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -3117,7 +3129,5 @@
  "leads": [],
  "left_out": [],
  "passes": [],
- "gaps": [
-  "2026-12-11 Sending crude from the US Gulf to China in: told once, and no later held line says where it stands"
- ]
+ "gaps": []
 }

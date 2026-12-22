@@ -1616,7 +1616,7 @@
   },
   {
    "date": "2026-09-30",
-   "what": "Large US LNG plants in operation held permits to export 20.71 billion cubic feet a day on 30 September 2026, and plants under construction after a final investment decision held 17.71 billion more. Permits to export to nations without a free trade agreement came to 49.81 billion in all, the running plants and those being built included. These are the volumes the Department of Energy authorizes, not what the plants make in normal running.",
+   "what": "Nine large US LNG plants were running on 30 September 2026, with 20.71 billion cubic feet a day of export volume in operation, by the table of the Department of Energy. The department counts eleven large plants that use its permits to export US gas, because two of them are in Mexico. US plants under construction after a final investment decision held 17.71 billion more. These are volumes the department authorizes, not what the plants make in normal running.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "US Department of Energy",
@@ -1626,13 +1626,13 @@
      "title": "LNG Snapshot, 30 September 2026",
      "page_age": "",
      "passages": [
-      "Eleven large-scale LNG facilities are using authorizations to export U.S.-sourced natural gas. Six other large-scale terminals with DOE authorization are under construction pursuant to FID. ... NORTH AMERICAN LARGE-SCALE LNG EXPORT PROJECTS WITH NON-FTA EXPORT AUTHORITY FROM DOE TO EXPORT U.S.-SOURCED NATURAL GAS Volume (Bcf/d) Under Initial Project Authorized Construction Operating Operation ... U.S. TOTAL 49.81 17.71 20.71"
+      "Eleven large-scale LNG facilities are using authorizations to export U.S.-sourced natural gas. ... NORTH AMERICAN LARGE-SCALE LNG EXPORT PROJECTS WITH NON-FTA EXPORT AUTHORITY FROM DOE TO EXPORT U.S.-SOURCED NATURAL GAS Volume (Bcf/d) ... U.S. TOTAL 49.81 17.71 20.71 ... Phase 1 July operating 21 Energia Costa Azul | Ensenada, Mexico 2.18 0 0.44 2026 ... 24 NFE Altamira FLNG | Tamaulipas , Mexico 0.40 0 0.40 Aug. 2024 Operating"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, lng_v10",
+      "by": "second reader, lng_v16",
       "day": "2026-12-22"
      }
     }
@@ -1642,9 +1642,9 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "Eleven large-scale LNG facilities are using authorizations to export U.S.-sourced natural gas. Six other large-scale terminals with DOE authorization are under construction pursuant to FID. ... NORTH AMERICAN LARGE-SCALE LNG EXPORT PROJECTS WITH NON-FTA EXPORT AUTHORITY FROM DOE TO EXPORT U.S.-SOURCED NATURAL GAS Volume (Bcf/d) Under Initial Project Authorized Construction Operating Operation ... U.S. TOTAL 49.81 17.71 20.71",
+   "said": "Eleven large-scale LNG facilities are using authorizations to export U.S.-sourced natural gas. ... NORTH AMERICAN LARGE-SCALE LNG EXPORT PROJECTS WITH NON-FTA EXPORT AUTHORITY FROM DOE TO EXPORT U.S.-SOURCED NATURAL GAS Volume (Bcf/d) ... U.S. TOTAL 49.81 17.71 20.71 ... Phase 1 July operating 21 Energia Costa Azul | Ensenada, Mexico 2.18 0 0.44 2026 ... 24 NFE Altamira FLNG | Tamaulipas , Mexico 0.40 0 0.40 Aug. 2024 Operating",
    "checked": {
-    "by": "second reader, lng_v10",
+    "by": "second reader, lng_v16",
     "day": "2026-12-22"
    },
    "state": {
@@ -1658,7 +1658,7 @@
     "publisher": "US Department of Energy",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v15",
+     "by": "second reader, lng_v16",
      "day": "2026-12-22"
     }
    }
