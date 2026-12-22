@@ -88,3 +88,5 @@ Each can be undone with one commit, or as said.
 18. **The nightly run may take 20 hours and waits 4 hours for its turn** (your ruling 24). It still starts at 09:00.
 19. **One more table for the Thesis Builder:** geothermal units by the year they started, from EIA lists the warehouse holds. Undo:
     revert session 30024.
+20. **What a generator earns, "your plant's profile", works again** for a signed-in reader. It had failed on every grid since
+    4 December, when its price files were closed to requests without the sign-in. Undo: revert session 30025.
