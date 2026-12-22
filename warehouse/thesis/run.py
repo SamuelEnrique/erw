@@ -1891,6 +1891,8 @@ def lead_of_rows(rounds, log, neighbors=None):
     said = [y for y in (of(private, "private deal" if any(bought_(x) for x in private) else "equity round" if private and all(shares_(x) for x in private) else "private round"), waiting_, None if waiting_ and most_(public) < 0.05 * most_(public_waits) else cut_ or of(public, "public award or loan") or of([x for x in waits if payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}")], "public commitment, with no money received yet,"), of(other, "public sale of shares" if sold_ else ("other closed deal" if private or public else "closed deal") if most_(waits) > most_(other) else "other deal" if private or public else "deal")) if y]
     if not said:
         return None
+    # (geothermal try 4: "with its amount stated" in each of four sentences): once, in the first
+    said = [y if n_ == 0 or y is None else (re.sub(r" with its amount stated(?: in dollars)?", "", y[0], count=1), y[1]) for n_, y in enumerate(said)]
     ids = list(dict.fromkeys(i for _, x in said for i in x["sources"][:2]))
     log(f"    capital fact: written from the table's own rows ({len(said)} sentence(s))")
     if beside:
@@ -1901,6 +1903,8 @@ def lead_of_rows(rounds, log, neighbors=None):
                    f"{said[0][0][:1].lower() + said[0][0][1:]}", said[0][1])
     # the writer of crude try 4: Enbridge's purchase of USD 2.55 billion, agreed and not closed, told by no sentence above a table it leads
     agreed = [x for x in waits if re.search(r"\bagreed\b", str(x["kind"])) and re.match(r"(?:acquisition|purchase|merger|sale)\b", str(x["kind"]), re.I)]
+    # (geothermal try 4: a merger with a listed shell, at an enterprise value, led as the largest deal: no money changes hands at that sum)
+    agreed = [x for x in agreed if not re.search(r"\benterprise value\b", f"{x['kind']} {x['amount']}")]
     if agreed and most_(agreed) > max(most_(private), most_(public), most_(other)):
         more_ = of(agreed, "deal agreed and not closed")
         if more_ and more_[1]["company"] not in " ".join(t for t, _ in said):
@@ -4447,6 +4451,9 @@ def title_direction(title, s, log=None, where=""):
         reach = None
     if reach and re.search(r"\bbelow its recent (?:high|peak)\b", title) and max(float(p[1]) for p in pts[-6:]) > float(last[1]):
         reach = None      # chain 975 (geothermal try 0): the series does show a recent value above its latest
+    # (geothermal try 4: "jumped in 2025 after years near zero", over four years of less than a quarter of the latest)
+    if reach and reach.group(0).lower() == "after years" and re.match(r" (?:near zero|of (?:little|almost none|very little)|low\b)", title[reach.end():]) and len(pts) > 4 and all(float(p[1]) < 0.25 * float(last[1]) for p in pts[-5:-1]):
+        reach = None
     if reach and log:
         log(f"    {where}: the title claims {reach.group(0)!r}, which its series cannot show")
     # chain 845 (both readers of nuclear try 5: "remains high" stood over the two lowest values of the eleven drawn): a
@@ -4918,6 +4925,27 @@ def one_amount_form(amount):
     return re.sub(r"(?<![\d,.])(\d[\d,]*\.\d*?)0+(?= (?:million|billion)\b)", lambda m: m.group(1).rstrip("."), out)
 
 
+def latest_is(s, word):
+    """Chain 975: whether a series' latest value is itself the highest (or the lowest) of the values drawn."""
+    vals = [float(p[1]) for p in s.get("points") or [] if p[1] is not None]
+    return bool(vals) and vals[-1] == (min if word in ("lowest", "shortest", "least") else max)(vals)
+
+
+def without_far_percent(said):
+    """Chain 975 (the writer of geothermal try 4: "USD 17.1 million more than in 2024 ..., though 36% less than in 2008" replaced whole
+    by a percent of 16,209): a first sentence that also tells a change from a near year keeps it, and loses only the clause that sets a
+    percent against a year more than ten years back. None when there is no such near year before it."""
+    sents = sentences(said or "")
+    parts = re.split(r"((?:,? (?:though|but|while|and) )|, )", sents[0]) if sents else []
+    year = lambda t: [int(y) for y in re.findall(r"\b(19\d\d|20\d\d)\b", t)]      # noqa: E731
+    last = max(year(sents[0]), default=0) if sents else 0
+    at = next((i for i in range(0, len(parts), 2) if "%" in parts[i] and any(last - y > 10 for y in year(parts[i]))), None)
+    head = "".join(parts[:at - 1]) if at else ""
+    if not head or not re.search(r"\bthan\b", head) or not any(0 < last - y <= 10 for y in year(head)) or any(last - y > 10 for y in year(head)):
+        return None
+    return " ".join([head.rstrip(" ,") + ".", *sents[1:]])
+
+
 def long_span_lead(said, s, log, where):
     """Chain 825 (the laptop's row FV2: "549,988 MW in 2025, up from 8,749 MW in 1997, a rise of 6,186%" led a report on
     software): a Fact's first sentence that sets a percent against a year more than ten years before is not the lead; the
@@ -4934,6 +4962,10 @@ def long_span_lead(said, s, log, where):
     years = [int(y) for y in re.findall(r"\b(19\d\d|20\d\d)\b", first_)]
     if len(years) < 2 or max(years) - min(years) <= 10 or "%" not in first:
         return said
+    near = without_far_percent(said)
+    if near:
+        log(f"    {where}: a percent against a year {max(years) - min(years)} years back is left out; the nearer change stands")
+        return near
     pts = [(str(p)[:10], float(v)) for p, v in (s.get("points") or [])]
     new = ""
     if pts:
@@ -4946,8 +4978,9 @@ def long_span_lead(said, s, log, where):
             num = (lambda v: f"{v:,.0f}" if abs(v) >= 100 or v == int(v) else f"{v:,.1f}")      # noqa: E731
             unit = {"pct": "%", "count": ""}.get(s.get("unit", ""), " " + str(s.get("unit", "")))
             pct = (last_v - prev) / prev * 100
-            new = (f"{s['title'][:1].upper()}{s['title'][1:]}: {num(last_v)}{unit} in {label(last_p)}, {abs(pct):.0f}% "
-                   f"{'more' if pct >= 0 else 'less'} than the {num(prev)}{unit} of {label(target)}.")
+            new = (f"{s['title'][:1].upper()}{s['title'][1:]}: {num(last_v)}{unit} in {label(last_p)}, "
+                   + (f"against {num(prev)}{unit} in {label(target)}." if pct > 500 else      # sixteen thousand percent says less than its two values
+                      f"{abs(pct):.0f}% {'more' if pct >= 0 else 'less'} than the {num(prev)}{unit} of {label(target)}."))
     log(f"    {where}: a percent against a year {max(years) - min(years)} years back is not the lead; "
         + (f"the five-year change written in its place: {new!r}" if new else "the series holds no point five years back; the sentence is left out"))
     return " ".join([new] + sents[1:]).strip() if new else " ".join(sents[1:]).strip()
@@ -5539,7 +5572,9 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
                 item["title"] = as_was_
                 log(f"    trend {n} title: it names a month's turn, which its series shows; it stands, and the Fact gives the other span")
             # "1.9 months shorter than in 2024, the highest of any year from 2004 to 2025" reads as if the later year were the highest
-            told_ = re.sub(r"(\bthan (?:in|for) (?:[A-Z][a-z]+ )?\d{4}), the (highest|lowest|longest|shortest|most|least)\b", r"\1, which was the \2", told_)
+            # (and geothermal try 4: "3,361 MW more than in 2015, the highest of any year", where the year just told is the highest)
+            told_ = re.sub(r"(\bthan (?:in|for) (?:[A-Z][a-z]+ )?(\d{4})), the (highest|lowest|longest|shortest|most|least)\b",
+                           lambda m: f"{m.group(1)}, {'and' if latest_is(s, m.group(3)) else 'which was'} the {m.group(3)}", told_)
             item["title"] = nearly_all(item["title"], s, log, f"trend {n} title")
             item["title"], told_ = title_says_open(item["title"], told_, [x["fact"]["text"] for x in trends], log, f"trend {n} title")
             item["fact"] = dict(item["fact"], text=told_)
@@ -7283,6 +7318,8 @@ def plant_decision(text, kind, players):
     "not policy at all", and three of the five Policy lines repeated the year's list): a regulator's decision on one
     company of the Companies table, with no rule, programme or law in it, is that company's event, not policy."""
     if kind != ev.KINDS[5] or _POLICY_WORDS.search(text or ""):
+        return False
+    if re.search(r"\b(?:[2-9]|\d{2,}) (?:[\w-]+ ){0,3}projects\b", text or "", re.I):      # geothermal try 4: "$99 Million for 21 Projects" is a program's round
         return False
     # try 7 of chain 875: the NRC's assessments for the Crane and Duane Arnold restarts name the plant, not its owner
     if _ONE_PLANT.search(text or ""):

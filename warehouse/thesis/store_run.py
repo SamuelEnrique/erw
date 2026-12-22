@@ -641,6 +641,9 @@ def kind_said_once(p):
     company that works with Ormat"): a role that opens with the words of the kind beside it goes on from there."""
     kind, value = str(p.get("kind") or "").strip(), p.get("value") if isinstance(p.get("value"), str) else ""
     m = re.match(rf"(?:an? )?{re.escape(kind)}(?:: | (?:that|which) (?!its |this )(?=[a-z]+s ))", value, re.I) if kind else None
+    if not m and kind:      # geothermal try 4: "Datacenter operator, buyer of geothermal power | Buyer: it has partnerships with"
+        m = re.match(r"([A-Z][a-z]+): it (?=[a-z]+s )", value)
+        m = m if m and m.group(1).lower() in kind.lower() else None
     if not m or len(value[m.end():].split(".")[0].split()) < 5:
         return p
     rest = value[m.end():]

@@ -1,0 +1,31 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-10-06: Morpheus Research, a short seller, published a report on Fervo Energy alleging that it had failed to disclose issues with production temperatures and thermal decline, water loss, equipment damage from seismicity, transmission capacity and rising costs.",
+   "url": "https://www.morpheus-research.com/fervo/",
+   "said": "Published on 06 Oct 2026 ... reveals that Fervo has failed to disclose existential issues related to inconsistent production temperatures and premature thermal decline, excessive water loss, seismicity-related equipment damage, transmission capacity, and ballooning costs."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Morpheus Research, a short seller, published a report on Fervo Energy alleging that it had failed to disclose issues with production temperatures and thermal decline, water loss, equipment damage from seismicity, transmission capacity and rising costs.\" was followed on 2026-11-19: A securities class action was filed on 19 November 2026 by buyers of the shares sold in the public offering. The law firm that tells of it says the complaint counts the report among the disclosures after which the shares fell.",
+   "url": "https://www.prnewswire.com/news-releases/fervo-energy-company-nasdaq-frvo-securities-class-action-hagens-berman-alerts-frvo-ipo-investors-of-jan-19-2027-lead-plaintiff-deadline-following-q3-2026-losses-and-technology-disclosures-302971120.html",
+   "said": "The federal securities class action was filed on November 19, 2026 ... According to the complaint, the truth emerged through a series of disclosures that drove FRVO stock down more than 71% below its $27.00 IPO price: October 6, 2026 Investigative Report: Short-seller and investigative research firm Morpheus Research published a report"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-11-24: US geothermal plants had 2,713.9 MW of net summer capacity in service at the end of September 2026, 30.0 MW more than a month before, by the count of the Energy Information Administration. The 30.0 MW added in September is all that was added in the past 12 months.",
+   "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_6_01",
+   "said": "Data for September 2026 Release Date: November 24, 2026 ... Table 6.1. Electric Generating Summer Capacity Changes (MW), August 2026 to September 2026 ... Geothermal Utility Scale Facilities 2,683.9 30.0 0.0 2,713.9 30.0 30.0 30.0 0.0 60.0 0.0 0.0 0.0 60.0 2,713.9 2,773.9"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"US geothermal plants had 2,713.9 MW of net summer capacity in service at the end of September 2026, 30.0 MW more than a month before, by the count of the Energy Information Administration. The 30.0 MW added in September is all that was added in the past 12 months.\" is still open as of 2026-11-24: Plants report plans to add 60.0 MW in the 12 months after September 2026, which would bring the total to 2,773.9 MW.",
+   "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_6_01",
+   "said": "Changes in and Total Net Summer Capacity -- Outlook Based on Reports to EIA ... Geothermal Utility Scale Facilities 2,683.9 30.0 0.0 2,713.9 30.0 30.0 30.0 0.0 60.0 0.0 0.0 0.0 60.0 2,713.9 2,773.9"
+  }
+ ]
+}

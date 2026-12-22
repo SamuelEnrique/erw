@@ -965,6 +965,19 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertEqual((small.count("Alpha's"), small.count("Gamma")), (1, 0))      # a sum a hundredth of it leads nothing
         self.assertIn("up to approximately USD 35 million", R.lead_of_rows([row("Beta", "federal award", "up to approximately 35 million USD")], lambda *_: None)["text"])
 
+    def test_what_the_writer_of_geothermal_try_4_listed(self):
+        import run as R
+        log = lambda *_: None      # noqa: E731
+        bids = {"title": "bonus bids", "unit": "million USD", "freq": "P1Y", "points": [["2008-01-01", 28.0], ["2020-01-01", 0.11], ["2021-01-01", 1.56], ["2022-01-01", 3.75], ["2023-01-01", 0.21], ["2024-01-01", 0.83], ["2025-01-01", 17.94]]}
+        said = "Companies paid USD 17.9 million in 2025, USD 17.1 million more than in 2024 and USD 17.8 million more than in 2020, though 36% less than in 2008, the highest year. More follows."
+        self.assertEqual(R.long_span_lead(said, bids, log, "t"), "Companies paid USD 17.9 million in 2025, USD 17.1 million more than in 2024 and USD 17.8 million more than in 2020. More follows.")
+        self.assertIn("in 2025, against 0.1 million USD in 2020.", R.long_span_lead("Companies paid USD 17.9 million in 2025, 36% less than in 2008.", bids, log, "t"))
+        self.assertTrue(R.latest_is({"points": [["2024", 1], ["2025", 5]]}, "highest"))
+        self.assertFalse(R.latest_is({"points": [["2024", 9], ["2025", 5]]}, "highest"))
+        self.assertFalse(R.plant_decision("Energy Department Announces $99 Million for 21 Projects to Advance U.S. Geothermal Energy", R.ev.KINDS[5], [{"name": "Energy Department Partners", "status": "Private"}]))
+        got = R.st_.kind_said_once({"kind": "Datacenter operator, buyer of geothermal power", "value": "Buyer: it has partnerships with two developers of geothermal power."})
+        self.assertEqual(got["value"], "Has partnerships with two developers of geothermal power.")
+
     def test_a_sum_a_page_writes_out_whole_is_the_same_sum(self):
         import run as R
         f = R.tb.written_whole

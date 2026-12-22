@@ -675,10 +675,6 @@
    "event": "Morpheus Research"
   },
   {
-   "date": "2026-09-17",
-   "event": "Mazama Energy raised"
-  },
-  {
    "date": "2026-09-01",
    "event": "Fervo Energy and Google announced a 396 MW"
   },
@@ -713,6 +709,14 @@
   {
    "date": "2026-03-10",
    "event": "Ormat Technologies raised the price of two geothermal contracts"
+  },
+  {
+   "date": "2026-11-19",
+   "event": "Fervo Energy was sued in a securities class action"
+  },
+  {
+   "date": "2026-02-17",
+   "event": "Ormat Technologies signed a portfolio agreement with NV Energy"
   }
  ]
 }
