@@ -1658,7 +1658,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, diesel 2",
+      "by": "second reader, diesel 2b",
       "day": "2026-12-22"
      }
     }
@@ -1670,11 +1670,72 @@
    "read": "2026-12-22",
    "said": "October 21, 2026 ... The US Gulf Coast supplied almost half of North West Europe's diesel imports over the past 12 months, a much larger share than a year earlier.",
    "checked": {
-    "by": "second reader, diesel 2",
+    "by": "second reader, diesel 2b",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-12-11",
+    "what": "In the first ten days of December the diesel and similar fuels shipped from the US Gulf Coast across the Atlantic rose to 600 thousand barrels a day, by Kpler's count.",
+    "pages": [
+     "https://www.kpler.com/blog/vlcc-rates-search-for-a-floor-as-mrs-surge"
+    ],
+    "said": "December 11, 2026 ... The first decade of December has seen PADD 3 MR loadings climb to a record of 2.6 Mbd, with transatlantic Middle Distillate volumes rising to 600 kbd.",
+    "publisher": "Kpler",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2b",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10-21",
+   "what": "The federal appeals court for the Third Circuit heard argument in the appeal against the order that approves the sale of the parent of Citgo to Amber Energy.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "US Court of Appeals for the Third Circuit; Amber Energy (Elliott); Gold Reserve; PDVSA; Venezuela",
+   "sources": [
+    {
+     "url": "https://goldreserve.bm/s/3-Elliott-Amber-_-Answering-Brief-in-Opposition.pdf",
+     "title": "Amber Energy's brief against Gold Reserve's motion, 14 December 2026",
+     "page_age": "",
+     "passages": [
+      "the pending appeal from the Sale Order ... The Third Circuit denied both motions and heard oral argument on October 21, 2026."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 2b",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "the pending appeal from the Sale Order ... The Third Circuit denied both motions and heard oral argument on October 21, 2026.",
+   "checked": {
+    "by": "second reader, diesel 2b",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "The appeal was still pending, and the US Treasury's licence for the sale still outstanding, by the brief Gold Reserve filed that day.",
+    "pages": [
+     "https://goldreserve.bm/s/2026-12-21-2727-Crystallex-International-Corporation-v-REPLY-BRIEF-re-2711-MOTION-to-Vacate-2553-Opi.pdf"
+    ],
+    "said": "Filed 12/21/26 ... The point thus is not just that the existing Third Circuit appeal remains pending or an OFAC license remains outstanding",
+    "publisher": "Gold Reserve (its reply brief to the US District Court for the District of Delaware)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2b",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -2906,7 +2967,5 @@
  "leads": [],
  "left_out": [],
  "passes": [],
- "gaps": [
-  "2026-10-21 Kpler said the US Gulf Coast had supplied almost: told once, and no later held line says where it stands"
- ]
+ "gaps": []
 }

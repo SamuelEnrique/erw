@@ -1408,7 +1408,47 @@
     "why": "listed"
    },
    "gaps": [],
-   "leads": []
+   "leads": [],
+   "role": {
+    "value": "Refiner of about 384,000 barrels a day of crude oil, up from about 207,000 before it closed its purchase of Marathon Petroleum's St. Paul Park, Minnesota plant, of 105,000, and Mandan, North Dakota plant, of 72,000",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000054/exhibit991-acquisitionclos.htm"
+    ],
+    "said": "December 15, 2026 ... announced the completion of its previously announced acquisition ... the 105,000 barrel-per-day St. Paul Park refinery in Minnesota and the 72,000 barrel-per-day Mandan refinery in North Dakota. ... With the closing of the transaction, CVR Energy's crude oil throughput capacity increases from approximately 207,000 to approximately 384,000 barrels per day",
+    "publisher": "CVR Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2b",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-15"
+   }
+  },
+  {
+   "name": "Amber Energy",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: amberenergy.com does not say it is private or unlisted",
+    "owner: its own pages say only \"a group of strategic U.S. energy investors\"",
+    "round: its own pages name no round of money"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Buyer whose bid for the parent of Citgo the federal court in Delaware chose more than a year ago; on 14 December 2026 it told the court that it was still seeking the US Treasury's approval, as it had for over a year",
+    "pages": [
+     "https://goldreserve.bm/s/3-Elliott-Amber-_-Answering-Brief-in-Opposition.pdf"
+    ],
+    "said": "Filed 12/14/26 ... Attorneys for Amber Energy, Inc. ... resulted in the Court selecting Amber's fully financed, actionable bid more than a year ago. ... Amber has diligently and productively pursued OFAC approval for over a year",
+    "publisher": "Amber Energy (its brief to the US District Court for the District of Delaware; copy on the site of Gold Reserve, a party)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2b",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-14"
+   }
   }
  ],
  "plants": [
@@ -1595,6 +1635,9 @@
  ],
  "gaps": [
   "Vitol: status: No primary page read says that the Vitol group is private, unlisted or owned by its employees. Looked at vitol.com (home, about, our people, careers, contact, ethics, media, 2016, 2024 and 2025 reviews, Noble Resources and Saras releases), its ESG report for 2025 (speaks only of an 'employee ownership model'), its UK statement for 2020 (calls only its UK service company private), the US Justice Department's 2020 case (names only the holding company) and two SEC ownership filings.",
-  "Vitol: round: Needs the status Private, which no page read bears out. No primary page read says that the Vitol group is private, unlisted or owned by its employees. Looked at vitol.com (home, about, our people, careers, contact, ethics, media, 2016, 2024 and 2025 reviews, Noble Resources and Saras releases), its ESG report for 2025 (speaks only of an 'employee ownership model'), its UK statement for 2020 (calls only its UK service company private), the US Justice Department's 2020 case (names only the holding company) and two SEC ownership filings."
+  "Vitol: round: Needs the status Private, which no page read bears out. No primary page read says that the Vitol group is private, unlisted or owned by its employees. Looked at vitol.com (home, about, our people, careers, contact, ethics, media, 2016, 2024 and 2025 reviews, Noble Resources and Saras releases), its ESG report for 2025 (speaks only of an 'employee ownership model'), its UK statement for 2020 (calls only its UK service company private), the US Justice Department's 2020 case (names only the holding company) and two SEC ownership filings.",
+  "Amber Energy: status: amberenergy.com does not say it is private or unlisted",
+  "Amber Energy: owner: its own pages say only \"a group of strategic U.S. energy investors\"",
+  "Amber Energy: round: its own pages name no round of money"
  ]
 }

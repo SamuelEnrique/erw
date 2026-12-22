@@ -1,0 +1,30 @@
+{
+ "by": "second reader, diesel 2b",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": "The brief says 'OFAC approval', the Treasury office that grants the licence, and that Amber stays optimistic it 'is forthcoming'."
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": "Kpler says this in its note on medium-size (MR) tankers, so the 600 thousand barrels a day may be of those ships only."
+  }
+ }
+}
