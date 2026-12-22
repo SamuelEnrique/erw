@@ -13,6 +13,9 @@ await withBrowser(async (h) => {
     await h.send("Emulation.setDeviceMetricsOverride", { width: w, height: 800, deviceScaleFactor: 1, mobile: w < 600 });
     await h.send("Emulation.setEmulatedMedia", { features: [{ name: "prefers-reduced-motion", value: "reduce" }] });
     await h.go(`http://localhost:3985${p}`); await sleep(900);
+    // the site's header first draws a short menu, then the full one: on a slow machine that is later than 0.9 s, and is no motion of the design
+    for (let i = 0; i < 160 && !(await h.evaluate("(document.querySelector('header')?.innerText ?? '').includes('Economics')")); i += 1) await sleep(50);
+    await h.evaluate("document.fonts.ready.then(() => true)"); await sleep(300);
     // the development server's own badge blinks in the corner: it is no part of the page
     await h.evaluate("(() => { const s = document.createElement('style'); s.textContent = 'nextjs-portal{display:none!important}'; document.head.appendChild(s); return 1; })()");
     const shot = async () => (await h.send("Page.captureScreenshot", { format: "png", clip: { x: 0, y: 0, width: w, height: 1600, scale: 1 }, captureBeyondViewport: true })).data;
@@ -36,3 +39,4 @@ await withBrowser(async (h) => {
   return 0;
 }, { width: 1280, height: 800 });
 process.exitCode = bad ? 1 : 0;
+setTimeout(() => process.exit(process.exitCode ?? 0), 800);  // do not wait for the browser to finish closing

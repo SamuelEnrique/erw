@@ -31,3 +31,4 @@ await withBrowser(async (h) => {
   return 0;
 });
 srv.close();
+setTimeout(() => process.exit(process.exitCode ?? 0), 800);  // do not wait for the browser to finish closing
