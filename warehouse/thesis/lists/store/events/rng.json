@@ -308,6 +308,55 @@
    }
   },
   {
+   "date": "2026-12-08",
+   "what": "A credit under California's Low Carbon Fuel Standard, which stands for one metric ton of greenhouse gas, sold for USD 88 on average in November 2026, with 4,340,000 credits changing hands. The average was USD 63 in the first quarter of 2026, USD 65 in the second and USD 75 in the third, and USD 60 over the whole of 2025.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "California Air Resources Board",
+   "sources": [
+    {
+     "url": "https://ww2.arb.ca.gov/sites/default/files/2026-12/November%202026%20-%20Monthly%20LCFS%20Credit%20Transfer%20Activity.pdf",
+     "title": "Monthly LCFS Credit Transfer Activity Report for November 2026",
+     "page_age": "",
+     "passages": [
+      "Monthly LCFS Credit Transfer Activity Report for November 2026 Posted on 12/08/2026 ... Total Volume¹ ² Average Price¹ ³ (numbers) (credits-MTs) ($ per Credit) Nov-26 312 4,340,000 $88 ... Q3 2026 1,264 18,228,000 $75 Q2 2026 1,300 17,245,000 $65 Q1 2026 1,238 17,527,000 $63 ... CY 2025 4,486 79,088,000 $60"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v30",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Monthly LCFS Credit Transfer Activity Report for November 2026 Posted on 12/08/2026 ... Total Volume¹ ² Average Price¹ ³ (numbers) (credits-MTs) ($ per Credit) Nov-26 312 4,340,000 $88 ... Q3 2026 1,264 18,228,000 $75 Q2 2026 1,300 17,245,000 $65 Q1 2026 1,238 17,527,000 $63 ... CY 2025 4,486 79,088,000 $60",
+   "checked": {
+    "by": "second reader, rng_v30",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-08",
+    "what": "A year before, in November 2025, the average was USD 56 a credit, with 3,805,000 credits changing hands.",
+    "pages": [
+     "https://ww2.arb.ca.gov/sites/default/files/2025-12/November%202025%20-%20Monthly%20LCFS%20Credit%20Transfer%20Activity.pdf"
+    ],
+    "said": "Monthly LCFS Credit Transfer Activity Report for November 2025 Posted on 12/9/2025 ... (credits-MTs) ($ per Credit) Nov-25 216 3,805,000 $56",
+    "publisher": "California Air Resources Board",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v30",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-12-07",
    "what": "Laurel Ridge, a landfill RNG plant in Laurel County, Kentucky, that Vision RNG had created, was bought by Peaks Renewables, a subsidiary of Summit Utilities. It can make about 525,000 MMBtu (million British thermal units) a year. Its gas goes into the regional pipeline system for homes, businesses and industries; transport is not named as a use. No price was given.",
    "kind": "acquisition or merger",
@@ -1641,6 +1690,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, rng_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10-30",
+   "what": "The bank of unused credits in California's Low Carbon Fuel Standard shrank to 34.80 million metric tons at the end of June 2026. Fuel suppliers ran up 10.21 million tons of deficits in the second quarter of 2026, against 8.15 million tons of new credits.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "California Air Resources Board",
+   "sources": [
+    {
+     "url": "https://ww2.arb.ca.gov/sites/default/files/classic/fuels/lcfs/dashboard/quarterlysummary/Q2%202026%20Data%20Summary.pdf",
+     "title": "2026 LCFS Quarterly Data Summary, Report No. 2, 30 October 2026",
+     "page_age": "",
+     "passages": [
+      "Approximately 8.15 million metric tons (MT) of credits were generated in Q2 2026 compared to 10.21 million MT of deficits. Cumulatively through Q2 2026, 242.14 million MT credits and 207.34 million MT deficits have been generated, for a net 34.80 million MT credits. Please note that these figures are subject to change as regulated entities may correct their quarterly data."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v30",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Approximately 8.15 million metric tons (MT) of credits were generated in Q2 2026 compared to 10.21 million MT of deficits. Cumulatively through Q2 2026, 242.14 million MT credits and 207.34 million MT deficits have been generated, for a net 34.80 million MT credits. Please note that these figures are subject to change as regulated entities may correct their quarterly data.",
+   "checked": {
+    "by": "second reader, rng_v30",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10-30",
+    "what": "A year before, at the end of June 2025, the bank held 43.40 million metric tons, and new credits still outran deficits, 9.67 million tons against 6.49 million in the quarter.",
+    "pages": [
+     "https://ww2.arb.ca.gov/sites/default/files/classic/fuels/lcfs/dashboard/quarterlysummary/Q2%202025%20Data%20Summary.pdf"
+    ],
+    "said": "Approximately 9.67 million metric tons (MT) of credits were generated in Q2 2025 compared to 6.49 million MT of deficits. Cumulatively through Q2 2025, 211.08 million MT credits and 167.68 million MT deficits have been generated, for a net 43.40 million MT credits.",
+    "publisher": "California Air Resources Board",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v30",
      "day": "2026-12-22"
     }
    }
