@@ -26,6 +26,7 @@ import { DEMAND_GROWTH_DECISIONS } from "../explore/demand-growth/Decisions";
 import faultsJson from "@/data/data_faults.json";
 import { publicSource, publicText } from "@/lib/publicwords";
 import { demandGrowth } from "@/lib/siting";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
 // Session 7543 (chain 304, part C: the read of /demand as a utility planner reads it,
 // docs/reviews/demand-read-2026-11-16.md). Three hovers the reader needed, each read from the file that holds the words
@@ -57,7 +58,7 @@ const CA_2019 = faults.rows.find((f) => f.id === CA_BASE_FAULT);
 // chart answers the mouse (components/demand/Hover.tsx). No method or limitations prose stands on the face: a short
 // placeholder carries it as a hover (components/demand/Hint.tsx) and the method is in the two Method notes
 // (docs/methods/demand_growth.md, docs/methods/demand_weather.md).
-export const metadata: Metadata = { title: "Demand growth", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/demand", { title: "Demand growth", robots: { index: false, follow: false } });
 
 const file = fileJson as unknown as DemandFile;
 const N = ({ k, children }: { k: string; children: string }) => <span data-n={k}>{children}</span>;

@@ -12,13 +12,14 @@ import fileJson from "@/data/supply.json";
 import { HEADLINE, PLACEHOLDER, burnWeekWords, joinWords, choiceOf, dateWords, easternNow, fmt, holdRows, latestTitle, nextRelease, hrefOf, pct, reading, releaseWords, rowsOf, shortDate, signed, surprises, toggled, unitTitle, withPlaceWords, withUnitWords, burnPair, type BurnPair, type Choice, type Group, type Row, type SupplyFile } from "@/lib/supply";
 import { licenseGridTitle, licenseHeldGrids } from "@/lib/license";
 import { GRID_CHOICES, gridHref } from "@/lib/gridtool";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
 // Session 134: Supply and trade, for a trader in oil, gas and power. One question: is the market tighter or looser than
 // last week, last year and normal for the season. Every number stands against those three, and the week's change against
 // the five-year average change, with the surprise marked. Every figure is in the site's own file (data/supply.json,
 // written by warehouse/derived/supply_page.py from tables in the warehouse). No method stands on the page face: it is in
 // docs/methods/supply_and_trade.md. The whole state is in the address.
-export const metadata: Metadata = { title: "Supply and trade", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/supply", { title: "Supply and trade", robots: { index: false, follow: false } });
 
 // session 7541: a grid held for a license on the day has its day-ahead cleared row drawn "license needed", made so
 // here, on the server, so no held figure is in what the browser receives (lib/supply.ts, holdRows)

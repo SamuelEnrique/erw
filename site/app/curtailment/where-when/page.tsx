@@ -9,6 +9,7 @@ import { TableDownloads } from "@/components/tool/TableDownloads";
 import { ALL, MONTHS, curtailCells, maxOf, newestYear, priceCells, shareOf, type CurtailmentPlace, type PricePlace, type WhereWhen } from "@/lib/wherewhen";
 import raw from "@/data/curtailment/where_when.json";
 import { WhereWhenDecisions } from "./Decisions";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
 // Session 8014 (chain 581, part C): "Where and when", a new view of the curtailment tool. For a chosen place, a grid of
 // the hour of the day against the month, colored by the energy the operator curtailed or by the share of hours priced
@@ -16,7 +17,7 @@ import { WhereWhenDecisions } from "./Decisions";
 // or unpaid, from the operators' own figures and the public prices. It gives no advice on where to put a load. The
 // page /curtailment as it is does not change. Reads data/curtailment/where_when.json (warehouse/derived/where_when.py,
 // contract docs/state/page_files_curtailment.md, method docs/methods/where_when.md). In review, in no menu.
-export const metadata: Metadata = { title: "Where and when power is spare", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/curtailment/where-when", { title: "Where and when power is spare", robots: { index: false, follow: false } });
 export const dynamic = "force-dynamic";
 
 const F = raw as unknown as WhereWhen;

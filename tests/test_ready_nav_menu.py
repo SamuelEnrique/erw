@@ -37,7 +37,7 @@ def own_title(href):
         parts, rx = TITLE_AT[href]
         return re.search(rx, src(*parts)).group(1)
     page = src("site", "app", *href.strip("/").split("/"), "page.tsx")
-    return re.search(r'export const metadata: Metadata = \{ title: "([^"]+)"', page).group(1)
+    return re.search(r'export const metadata: Metadata = (?:untilLive\("[^"]+", )?\{ title: "([^"]+)"', page).group(1)
 
 
 @unittest.skipUnless(NODE, "node is not installed")

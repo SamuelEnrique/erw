@@ -12,6 +12,7 @@ import {
   peopleShare, price12, readIndex, readState, retailNewest, share12, sharePoints, wholeGenYears, yearOfMonths, yearPoints, type Arr, type Retail, type StateFile,
 } from "@/lib/states";
 import { StatesDecisions } from "./Decisions";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
 // Session 8014 (chain 581, part B): "Every state on one page". A reader chooses a state, or two side by side, and sees
 // what it runs on and how that changed since 2001, what its homes, businesses and industry buy and pay, what is built
@@ -21,7 +22,7 @@ import { StatesDecisions } from "./Decisions";
 // draws the figures as they stand; every figure says its source on hover; a figure the file does not hold is "not
 // held" with the reason. Monthly: no public source gives a state's generation by the hour, and the page says so once.
 // Facts and no view. In review (no line in lib/release.ts), in no menu (chain 581).
-export const metadata: Metadata = { title: "Every state", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/states", { title: "Every state", robots: { index: false, follow: false } });
 export const dynamic = "force-dynamic";
 
 type Query = Record<string, string | string[] | undefined>;
