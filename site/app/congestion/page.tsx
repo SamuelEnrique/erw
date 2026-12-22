@@ -160,7 +160,8 @@ export default async function CongestionPage({ searchParams }: { searchParams: P
     points: p.monthly.filter((m) => m[4] !== null).map((m) => ({ t: monthT(m[0]), v: m[4] as number })) }));
   const shareLines: Line[] = [A, ...(B ? [B] : [])].map((p, i) => ({ label: labelOf(p), color: i ? "series-3" : "accent",
     points: p.monthly.filter((m) => m[7] !== null).map((m) => ({ t: monthT(m[0]), v: m[7] as number })) }));
-  const hoursLine: Line[] = C ? [{ label: constraintLabel(C), color: "accent", points: C.monthly.map((m) => ({ t: monthT(m[0]), v: m[1] })) }] : [];
+  // session 30019: one line, its constraint named above the chart; the constraint's own name was cut at the chart's edge
+  const hoursLine: Line[] = C ? [{ label: "hours bound", color: "accent", points: C.monthly.map((m) => ({ t: monthT(m[0]), v: m[1] })) }] : [];
   const placeOptions = PLACES.map((p) => ({ value: p.id, label: labelOf(p) }));
   const blank = F.operators.filter((o) => o.status !== "shown");
 
