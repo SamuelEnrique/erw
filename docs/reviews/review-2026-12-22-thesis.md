@@ -188,6 +188,10 @@ fuels, and Arizona's vote on its largest utility's rates. One round had: Heimdal
 3. **What grid upgrades cost the projects that left, against those that stayed.** GridTracker, a research firm, gives it for three grids
    whose data we may not show. It is the best answer to why projects leave. I left it out: taking the grid's name off would not
    change whose figure it is. If GridTracker's own count is outside your rule, say so and it goes in.
+   **One thing to know:** no report prints such a figure, but the working files behind the queue reports do. The quoted passages of GridTracker's
+   newsletter, and a few readers' verdicts, give PJM's and the Southwest Power Pool's exits in GW, and they are already on the public branch. The
+   held-figures check passes them, because it compares with our tables and these are not in them. From tonight proofs and verdicts may not carry
+   them. If your rule covers them, I clean the files; the branch's history would still hold them, and only you can decide to rewrite that.
 
 4. **May the niches go on past five tries?** You set five, and all twelve have used them. Their stores and the tool have been mended
    since their last reading, but no reader has scored those mends, so I cannot say what they are worth. I would rather spend the next

@@ -29,7 +29,7 @@ None of these blocks showing. The first four are what a specialist would catch.
    - Part: writer (the page was already cited twice); a check should compare a "that count" sentence with its subject. Should be mended.
 
 3. **A false statement about a source.** Words: "GridTracker separates administrative from chosen exits in words, for the first half of 2026. A split in GW would change how the 245 GW is read."
-   - What is true: the page (S34) gives GW. It puts PJM's administrative purge at 43.1 GW in 353 projects and the Southwest Power Pool exits, which it calls "organic", at 28.5 GW in 126 projects.
+   - What is true: the page (S34) gives GW. It gives PJM's administrative purge and the Southwest Power Pool exits, which it calls "organic", each in GW and projects (two held grids' figures, taken out of this file by the session).
    - Section 3 makes it worse. It sets "most of the May wave administrative" beside "April and May held 144 GW", so a reader may think most of 144 GW was administrative. The purge is about 30% of the 144 GW and 18% of the half year. It also leaves out MISO, which the source names first among the drivers.
    - If the held-grid rule keeps these figures out, the report should say that the split exists and is not shown here. It should not say that the source lacks it.
    - Part: writer; checks (a claim that a source lacks something should be tested against the page). Should be mended.
