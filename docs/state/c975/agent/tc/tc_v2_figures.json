@@ -4338,22 +4338,6 @@
    }
   },
   {
-   "name": "spk",
-   "figure": "228",
-   "what": "USD per kW freed by the 31 federal projects, at most",
-   "how": "a*10**9/(b*10**6)",
-   "in": {
-    "a": [
-     5.25,
-     "S29"
-    ],
-    "b": [
-     23,
-     "S29"
-    ]
-   }
-  },
-  {
    "name": "plants",
    "figure": "70.5",
    "what": "USD million raised by three makers of grid software and line sensors, at most",

@@ -221,19 +221,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Runs three refineries, at Lake Charles, Corpus Christi and Lemont, that can process up to 829,000 barrels a day.",
+    "value": "Runs three refineries, at Lake Charles, Corpus Christi and Lemont, rated at about 829,000 barrels a day. They made a record 365,000 barrels a day of distillates in the third quarter of 2026, and it shipped more from the Gulf Coast to Europe, Brazil and the Caribbean.",
     "pages": [
-     "https://www.citgo.com/what-we-do/refineries/"
+     "https://www.prnewswire.com/news-releases/citgo-reports-record-third-quarter-2026-results-302937367.html"
     ],
-    "said": "Processing up to 829,000 barrels a day, our refineries in Lake Charles, Lemont and Corpus Christi",
+    "said": "a quarterly distillate production record of 365,000 bpd for all three refineries combined ... CITGO increased Gulf Coast distillate exports across Europe, Brazil and the Caribbean ... total rated crude oil refining capacity of approximately 829,000 bpd, located in Lake Charles, La., Corpus Christi, Texas, and Lemont, Ill.",
     "publisher": "Citgo Petroleum",
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, diesel 1",
      "day": "2026-12-22"
     },
-    "as_of": "2026-12-22",
-    "part": "Refineries"
+    "as_of": "2026-09-30"
    }
   },
   {
@@ -1301,6 +1300,88 @@
     },
     "as_of": "2025-07-31",
     "part": "Software, data and prices"
+   }
+  },
+  {
+   "name": "ExxonMobil",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://investor.exxonmobil.com/company-information/press-releases/detail/1213/exxonmobil-announces-third-quarter-2026-results"
+    ],
+    "said": "ExxonMobil Holdings Corporation (NYSE:XOM)",
+    "publisher": "ExxonMobil",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE: XOM"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Ran its US Gulf Coast refineries at 100% of their crude oil capacity in the third quarter of 2026 and made the second most diesel there on record. The expansion of its Beaumont, Texas plant helped to raise its distillate output on that coast by about 40% since 2019.",
+    "pages": [
+     "https://investor.exxonmobil.com/company-information/press-releases/detail/1213/exxonmobil-announces-third-quarter-2026-results"
+    ],
+    "said": "On the U.S. Gulf Coast, investments such as our Beaumont refinery expansion have contributed to an increase in our distillate production by approximately 40% since 2019. ... strong operational performance including 100% crude unit utilization at our U.S. Gulf Coast refineries and the second-highest U.S. Gulf Coast diesel production on record",
+    "publisher": "ExxonMobil",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-30"
+   }
+  },
+  {
+   "name": "MPLX",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1552000/000155200026000047/mplx-20260930.htm"
+    ],
+    "said": "Common Units Representing Limited Partnership Interests MPLX New York Stock Exchange",
+    "publisher": "MPLX (10-Q)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE: MPLX"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Its pipelines for refined fuels moved 2,054 thousand barrels a day in the third quarter of 2026, for an average of USD 1.17 a barrel, against USD 1.09 a year before. Marathon Petroleum owns its general partner and about 64 percent of its units.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1552000/000155200026000047/mplx-20260930.htm"
+    ],
+    "said": "Product pipelines 2,054 2,055 2,040 2,056 ... Average tariff rates ($ per barrel)(1) ... Product pipelines 1.17 1.09 1.12 1.08 ... As of September 30, 2026, MPC owned our general partner and an approximate 64 percent limited partner interest in us.",
+    "publisher": "MPLX (10-Q)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-30"
    }
   }
  ],

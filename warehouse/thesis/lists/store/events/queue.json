@@ -797,7 +797,7 @@
   },
   {
    "date": "2026-10-08",
-   "what": "The Public Utility Commission of Texas's interconnection rule for large loads took effect, and it sets a price on leaving Batch Zero, the study that ERCOT, the grid operator, requires first. A load of 75 megawatts (MW) or more posts security of USD 50,000 per MW. If it withdraws after the study has allotted it capacity, a load that had still to be studied gives up 20% of the security on that capacity, and one that ERCOT had classed as committed gives up 50%. A load that neither withdraws in time nor signs an agreement may lose it all.",
+   "what": "The Public Utility Commission of Texas's interconnection rule for large loads took effect, and it sets a price on leaving Batch Zero, the study that ERCOT, the grid operator, requires first. It covers loads of 75 megawatts (MW) or more. What a load that leaves after the study loses of the security it posted depends on its class in ERCOT's Planning Guide. Those of section 9.2.1.2(1), still to be studied, lose 20% of the security on the capacity allotted to them, and those of section 9.2.1.1(1)(f) lose 50%. Those of sections 9.2.1.1(1)(e) and 9.2.1.1(1)(g) get all of it back, less what they owe, as does a load still to be studied that is allotted nothing. One that stays must sign the standard agreement, whose security is the greater of USD 50,000 per MW and the upgrade costs the study allots to it. A load that neither withdraws in time nor signs may lose all it posted.",
    "kind": "law, tax guidance or tariff",
    "rank": 1,
    "parties": "Public Utility Commission of Texas; ERCOT",
@@ -807,13 +807,13 @@
      "title": "Interconnection Standards for Large Load Customers, 16 TAC section 25.194",
      "page_age": "",
      "passages": [
-      "equal to or exceeds 75 megawatts (MW) ... effective 10/08/2026 (P-58481) ... $50,000 per MW of the requested peak demand ... Not later than 60 days after ERCOT issues a study report ... must return to the large load customer the remaining balance ... Section 9.2.1.1(1)(e) ... is allocated zero MW across all study years ... 50% of the financial security associated with the transmission capacity allocated by ERCOT to a large load customer that meets the criteria in ERCOT Planning Guide Section 9.2.1.1(1)(f) ... or (ii) 20% of the financial security ... Section 9.2.1.2(1) ... A large load customer that does not withdraw its interconnection request before the deadline to execute a SLLIA and does not execute a SLLIA before the deadline ... may be deemed to have forfeited any financial security"
+      "equal to or exceeds 75 MW ... effective 10/08/2026 (P-58481) ... greater of: (I) $50,000 per MW of the contracted peak demand; or (II) the costs allocated to the large load customer for system upgrades as a result of a batch zero interconnection study ... must return to the large load customer the remaining balance ... Section 9.2.1.1(1)(e) ... Section 9.2.1.1(1)(g) ... Section 9.2.1.2(1) ... is allocated zero MW across all study years ... 50% of the financial security associated with the transmission capacity allocated by ERCOT ... Section 9.2.1.1(1)(f) ... or (ii) 20% of the financial security ... Section 9.2.1.2(1) ... does not withdraw its interconnection request before the deadline to execute a SLLIA and does not execute a SLLIA before the deadline ... may be deemed to have forfeited any financial security ... A batch zero load must execute a SLLIA"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, queue_v12",
+      "by": "second reader, queue 2c",
       "day": "2026-12-22"
      }
     }
@@ -823,9 +823,9 @@
    "day": "2026-12-22",
    "law": true,
    "read": "2026-12-22",
-   "said": "equal to or exceeds 75 megawatts (MW) ... effective 10/08/2026 (P-58481) ... $50,000 per MW of the requested peak demand ... Not later than 60 days after ERCOT issues a study report ... must return to the large load customer the remaining balance ... Section 9.2.1.1(1)(e) ... is allocated zero MW across all study years ... 50% of the financial security associated with the transmission capacity allocated by ERCOT to a large load customer that meets the criteria in ERCOT Planning Guide Section 9.2.1.1(1)(f) ... or (ii) 20% of the financial security ... Section 9.2.1.2(1) ... A large load customer that does not withdraw its interconnection request before the deadline to execute a SLLIA and does not execute a SLLIA before the deadline ... may be deemed to have forfeited any financial security",
+   "said": "equal to or exceeds 75 MW ... effective 10/08/2026 (P-58481) ... greater of: (I) $50,000 per MW of the contracted peak demand; or (II) the costs allocated to the large load customer for system upgrades as a result of a batch zero interconnection study ... must return to the large load customer the remaining balance ... Section 9.2.1.1(1)(e) ... Section 9.2.1.1(1)(g) ... Section 9.2.1.2(1) ... is allocated zero MW across all study years ... 50% of the financial security associated with the transmission capacity allocated by ERCOT ... Section 9.2.1.1(1)(f) ... or (ii) 20% of the financial security ... Section 9.2.1.2(1) ... does not withdraw its interconnection request before the deadline to execute a SLLIA and does not execute a SLLIA before the deadline ... may be deemed to have forfeited any financial security ... A batch zero load must execute a SLLIA",
    "checked": {
-    "by": "second reader, queue_v12",
+    "by": "second reader, queue 2c",
     "day": "2026-12-22"
    },
    "state": {
@@ -839,7 +839,7 @@
     "publisher": "ERCOT, filed at the Public Utility Commission of Texas",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue 2b",
+     "by": "second reader, queue 2c",
      "day": "2026-12-22"
     }
    }
@@ -2897,7 +2897,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, queue 2b",
+      "by": "second reader, queue 2c",
       "day": "2026-12-22"
      }
     }
@@ -2909,11 +2909,23 @@
    "read": "2026-12-22",
    "said": "(Issued March 13, 2026) ... we accept SPP's proposed Tariff revisions, effective March 1, 2026, as requested, subject to condition. ... we find that the higher financial security requirements will reduce speculative interconnection requests ... we find that SPP's proposal to make the GRID FS non-refundable for all interconnection customers after the Decision Point is just and reasonable ... via a one-time, per-MW, upfront entry fee-the \"GRID-C\" charge. ... SPP publishes the GRID-C charge before interconnection requests are submitted annually.",
    "checked": {
-    "by": "second reader, queue 2b",
+    "by": "second reader, queue 2c",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-11-17",
+    "what": "On 17 November 2026 the operator's board authorized it to send notices to build for select projects in the portfolio of its 2026 transmission plan and its transition study for the new process.",
+    "pages": [
+     "https://www.spp.org/engineering/transmission-planning/integrated-transmission-planning/"
+    ],
+    "said": "SPP's 2026 ITP and CPP Transition Study ... At its Nov. 17, 2026 meeting, the board authorized SPP to issue notification to construct (NTC) letters for select projects in the approved portfolio.",
+    "publisher": "Southwest Power Pool",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2c",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -3431,7 +3443,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-03-13 FERC accepted the Southwest Power Pool's Consolidated Planning Process: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): PJM's Cycle 01 removals are told as a mailing date, not as removals FERC upheld. (queue_try3 a)",
   "missing or stale (a reader's lead): PJM's removals and FERC's Oklo ruling are told only as a notice date. (queue_try3 b)",
   "missing or stale (a reader's lead): FERC's 2026 action on large-load interconnection is missing. (queue_try3 b)",

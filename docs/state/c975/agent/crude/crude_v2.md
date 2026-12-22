@@ -255,7 +255,7 @@ A wide gap makes US crude cheap to a foreign buyer, who must still pay freight a
 
 Source: T4, the last weekly count in each period; December 2026 is the week to 11 December. Years before 2019 are chosen; every year from 2019 and every month from March 2026 is given.
 
-Commercial stocks rose to 461.6 million barrels at the end of March, fell to 407.0 million by the end of July, and stand at 422.5 million, within half a million of where they ended 2025. The reserve fell by 150.1 million barrels [a] over the same time, so almost the whole net draw of the year is the government's. The table does not show whether oil left for a refinery or a ship.
+Commercial stocks rose to 461.6 million barrels at the end of March, fell to 407.0 million by the end of July, and stand at 422.5 million, within half a million of where they ended 2025. The reserve fell by 150.1 million barrels [a] over the same time, so almost the whole net draw of the year is the government's.
 
 ## 5. The sum that decides the market
 

@@ -1,0 +1,9 @@
+clean
+LOOK AT
+- a constant: sum 'mwh': 8760, hours in a year
+- a constant: sum 'sz': 6, June, the sixth month
+- a constant: sum 'sz': 9, September, the ninth month
+- a constant: sum 'win54': 2030, the end of the fourth calendar year after 2026
+- a constant: sum 'win54': 2026, the year of the deadline
+- a constant: sum 'win54': 12, December, the twelfth month
+- a constant: sum 'win54': 6, the six full months before July

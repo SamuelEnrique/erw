@@ -32,4 +32,4 @@
 - EIA has Middle East output back by the end of June 2027, as the reserve's barrels return.
 - Hormuz: 7.5 against 13.5 million barrels a day (Kpler), against a tanker count that does not fit it.
 
-**Unsure of**: the five-day table holds one day's premium still; three press turns (China, the export ban, SPOT's customer) were seen by me as search extracts, not as whole pages.
+**Unsure of**: the five-day table holds one day's premium still; two press turns (the talk with China, the President's word on an export ban) were read only as search extracts, by me and by the readers; a person should open those two pages.

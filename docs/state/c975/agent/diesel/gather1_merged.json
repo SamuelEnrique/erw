@@ -1,0 +1,24 @@
+{
+ "kept": 36,
+ "dropped": [
+  {
+   "id": "e3.state",
+   "claim": "the event \"The American Fuel & Petrochemical Manufacturers, the refiners' trade body, asked the federal appeals court in Washington to review the rule that sets how much biofuel must be blended into US fuel in 2026 and 2027.\" is still open as of 2026-06-03: The trade body said the cost of the rules had passed 35 cents a gallon for the first time, and that its full case would follow in a brief. No page read gives a ruling, and the rule stands.",
+   "mark": "wrong",
+   "why": "The cited page is of 3 June 2026 and cannot say that the rule stands today; since then EPA proposed, by 13 October 2026, to expand the 2026-2027 rule with obligations carried over from 2025 (afpm.org/newsroom/news/afpm-rfs-reallocation-would-undercut-wh-fuel-affordability-efforts), and the case was joined with others (Argus, 26 June 2026). The 35 cents and the coming brief are as the page says, and I found no ruling either."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"The US Energy Information Administration forecast that the wholesale price of diesel will fall to an average of USD 3.21 a gallon in 2027, from USD 3.81 in 2026, and Brent crude to USD 85.00 a barrel, from USD 96.44. In 2025 they were USD 2.32 and USD 69.04.\" is still open as of 2026-12-08: A forecast. In the same outlook US net exports of distillate average 1.12 million barrels a day in 2027, down from 1.31 million in 2026, and stocks end 2027 at 113.9 million barrels. The next outlook is due on 12 January 2027.",
+   "mark": "wrong",
+   "why": "The forecast figures are right (net exports 1.31 then 1.12, stocks 113.9), but the cited table gives no day for the next outlook; 12 January 2027 stands on another page, eia.gov/outlooks/steo/report/petro_prod.php (the page of e5), which the cell must cite."
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-12-17: The European Union, in its 22nd set of sanctions on Russia, banned the import of fuels that other countries refine from Russian fuel oil or vacuum gas oil. The ban starts on 19 March 2027. The one on fuels made from Russian crude has held since 21 January 2026.",
+   "mark": "wrong",
+   "why": "The two bans and their days are as the regulation says, but the cited text never calls itself the 22nd set of sanctions; that number stands on other pages, such as globalsanctions.com/2026/12/eu-agrees-22nd-sanctions-package-against-russia/ (14 December 2026), which the cell must cite, or the number must go."
+  }
+ ],
+ "pointers": []
+}
