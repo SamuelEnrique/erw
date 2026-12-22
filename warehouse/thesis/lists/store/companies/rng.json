@@ -938,8 +938,22 @@
     "as": "owner"
    },
    "round": {
-    "applies": false,
-    "why": "owned by funds"
+    "value": "Senior secured credit facility for its trucking business, Sagepoint Logistics, to buy heavy trucks and fueling equipment, not disclosed",
+    "pages": [
+     "https://powersustainable.com/en/news/power-sustainable-infrastructure-credit-closes-financing-for-sagepoints-rng-fueled-logistics-platform/"
+    ],
+    "said": "August 5, 2026 ... Power Sustainable Infrastructure Credit Manager L.P. (“PSIC”) recently closed a senior secured financing to support the launch and expansion of Sagepoint Logistics, the for-hire trucking business of Sagepoint Energy LLC (“Sagepoint”). The financing will fund the acquisition of a dedicated fleet of Class 8 heavy-duty trucks and related fueling infrastructure ... The transaction follows PSIC’s previously announced credit facility supporting the expansion of Sagepoint’s landfill RNG asset base. ... the PSIC facility provides additional capacity to expand the fleet",
+    "publisher": "Power Sustainable",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v14",
+     "day": "2026-12-22"
+    },
+    "date": "2026-08-05",
+    "kind": "Senior secured credit facility for its trucking business, Sagepoint Logistics, to buy heavy trucks and fueling equipment",
+    "amount": "not disclosed",
+    "investors": "Power Sustainable Infrastructure Credit, which had earlier financed the expansion of its landfill RNG plants",
+    "class": "debt"
    },
    "gaps": [],
    "leads": [],

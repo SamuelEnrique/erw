@@ -4210,7 +4210,7 @@
   },
   {
    "date": "2025-07-01",
-   "what": "California's amended Low Carbon Fuel Standard took effect, with an end to the extra credits that dairy and swine manure projects earn for methane kept out of the air. For a project that breaks ground after 31 December 2029 they stop on 31 December 2040 where the RNG fuels trucks. Pathways certified before the rule took effect may have three ten-year periods; those certified after it and before 1 January 2030 may have two.",
+   "what": "California's amended Low Carbon Fuel Standard took effect and set end dates for the extra credits that projects earn for methane kept out of the air. For projects that break ground after 31 December 2029, those credits end on 31 December 2040 where the gas is used in compressed gas vehicles, and on 31 December 2045 where the biomethane is made into hydrogen or electricity. For dairy and swine manure, pathways certified before 1 July 2025 may have three ten-year periods of them, and pathways certified from then to the end of 2029 may have two.",
    "kind": "law, tax guidance or tariff",
    "rank": 1,
    "parties": "California Air Resources Board",
@@ -4220,13 +4220,13 @@
      "title": "Low Carbon Fuel Standard, the amended sections as approved, unofficial version of 1 July 2025",
      "page_age": "",
      "passages": [
-      "The effective date of the approved amendments is July 1, 2025. ... Avoided methane crediting for dairy and swine manure pathways ... certified before July 1, 2025, is limited to three consecutive 10 -years crediting periods ... certified on or after July 1, 2025, and before January 1, 2030, is limited to two consecutive 10-year crediting periods ... For pathways for bio-CNG, bio-LNG, and bio-L-CNG used in CNG vehicles associated with projects that break ground after December 31, 2029, the Executive Officer shall only approve avoided methane crediting through December 31, 2040."
+      "The effective date of the approved amendments is July 1, 2025. ... Avoided methane crediting for dairy and swine manure pathways ... certified before July 1, 2025, is limited to three consecutive 10 -years crediting periods ... certified on or after July 1, 2025, and before January 1, 2030, is limited to two consecutive 10-year crediting periods ... For pathways for bio-CNG, bio-LNG, and bio-L-CNG used in CNG vehicles associated with projects that break ground after December 31, 2029, the Executive Officer shall only approve avoided methane crediting through December 31, 2040. For pathways for biomethane used to produce hydrogen or electricity that break ground after December 31, 2029, the Executive Officer shall only approve avoided methane crediting through December 31, 2045."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, rng_v11",
+      "by": "second reader, rng_v14",
       "day": "2026-12-22"
      }
     }
@@ -4236,23 +4236,23 @@
    "day": "2026-12-22",
    "law": true,
    "read": "2026-12-22",
-   "said": "The effective date of the approved amendments is July 1, 2025. ... Avoided methane crediting for dairy and swine manure pathways ... certified before July 1, 2025, is limited to three consecutive 10 -years crediting periods ... certified on or after July 1, 2025, and before January 1, 2030, is limited to two consecutive 10-year crediting periods ... For pathways for bio-CNG, bio-LNG, and bio-L-CNG used in CNG vehicles associated with projects that break ground after December 31, 2029, the Executive Officer shall only approve avoided methane crediting through December 31, 2040.",
+   "said": "The effective date of the approved amendments is July 1, 2025. ... Avoided methane crediting for dairy and swine manure pathways ... certified before July 1, 2025, is limited to three consecutive 10 -years crediting periods ... certified on or after July 1, 2025, and before January 1, 2030, is limited to two consecutive 10-year crediting periods ... For pathways for bio-CNG, bio-LNG, and bio-L-CNG used in CNG vehicles associated with projects that break ground after December 31, 2029, the Executive Officer shall only approve avoided methane crediting through December 31, 2040. For pathways for biomethane used to produce hydrogen or electricity that break ground after December 31, 2029, the Executive Officer shall only approve avoided methane crediting through December 31, 2045.",
    "checked": {
-    "by": "second reader, rng_v11",
+    "by": "second reader, rng_v14",
     "day": "2026-12-22"
    },
    "state": {
     "is": "final",
-    "date": "2025-07-01",
-    "what": "The regulation has been in force since 1 July 2025.",
+    "date": "2025-09-25",
+    "what": "The end dates stand. The Board's later amendment of the Fuel Standard, approved on 25 September 2025, concerns only the credits that hydrogen refueling stations earn for unused capacity.",
     "pages": [
-     "https://ww2.arb.ca.gov/rulemaking/2024/lcfs2024"
+     "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2025/acf_lcfs/uid.pdf"
     ],
-    "said": "The effective date of the regulation is July 1, 2025.",
+    "said": "The derating factors for LMD-HRI crediting within the LCFS regulation were modified. Hydrogen refueling stations approved for hydrogen refueling infrastructure (HRI) crediting receive credits for their unused refueling capacity ... at the public hearing held on September 25, 2025. ... At the conclusion of the hearing, Resolution 25-9 was approved ... and amending Cal. Code Regs., title 17, section 95486.3.",
     "publisher": "California Air Resources Board",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_v13",
+     "by": "second reader, rng_v14",
      "day": "2026-12-22"
     }
    }

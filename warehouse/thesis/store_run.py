@@ -490,7 +490,23 @@ def tell_later(trends, later, events, checked_ids, log):
 NO_ROUND_FOUND = "no round found on its own pages"
 
 
-def stand(players, got, corp_keys, log, asked=()):
+NO_US_LISTING = "No US listing"
+
+
+def unlisted(r, name, sec, corp_keys):
+    """Chain 975 (the writers of queue, EV, LNG and wood pellets try 5: GridUnity, Red E Charge, Delfin Midstream and the Fram mills
+    without a row, since no page of theirs says public or private): what the SEC's own list of tickers says of such a company, that
+    it holds none of its name, and the id of that list's page; None when the list is not at hand or holds the name."""
+    if not sec or any(k in sec for k in corp_keys(name)):
+        return None
+    day = re.search(r"tickers (\d{4})(\d\d)(\d\d)$", next(iter(sec.values()), ""))
+    day = "-".join(day.groups()) if day else ""
+    ids = _register(r, {"pages": ["https://www.sec.gov/files/company_tickers_exchange.json"], "read": day, "said": "the list of companies with shares on a US exchange, read by the tool; what it does not hold is not listed in the US"},
+                    "US Securities and Exchange Commission: company tickers and exchanges")
+    return ids[0] if ids else None
+
+
+def stand(players, got, corp_keys, log, asked=(), listed=None):
     """The assembled rows with the store's checked cells as the store has them; a store row the assembly took out for a
     blank or an unconfirmed cell comes back when its role and its status are checked."""
     if not got:
@@ -517,11 +533,14 @@ def stand(players, got, corp_keys, log, asked=()):
             # that states its status, so a listed company that shares its name is not it
             log(f"    store: {x['name']}: no page states its status, and the list of tickers matched its name alone ({q.get('ticker') or 'no ticker'}); the row is left out")
             continue
+        none_ = listed(x["name"]) if listed and not x["status"] and x["role"] else None
+        if none_:
+            q["status"], q["ticker"], q["sources"] = NO_US_LISTING, "", list(dict.fromkeys([*q["sources"], none_]))
         if x["status"] == "Public":
             q.pop("round", None)
         elif not x["round"] and isinstance(p.get("round"), str) and re.search(r"\bSeries [A-H]\b|\bseed\b", p["round"]) and re.search(r"\d", p["round"]):
             pass      # home solar try 3: Base Power's Series C, from a page of the run, written over as "no round found on its own pages"
-        elif not x["round"] and x["status"] == "Private":      # "not disclosed" was false of rounds the press had told
+        elif not x["round"] and (x["status"] == "Private" or none_):      # "not disclosed" was false of rounds the press had told
             q["round"] = NO_ROUND_FOUND
         elif x["round"]:
             if p.get("round") != x["round"]:
@@ -534,12 +553,13 @@ def stand(players, got, corp_keys, log, asked=()):
         if y is not None:
             kinds.setdefault(y["name"], (n, str(p.get("kind") or "")))
     for x in got:
-        if x["name"] in seen or not (x["role"] and x["status"]):
+        none_ = listed(x["name"]) if listed and x["name"] not in seen and x["role"] and not x["status"] else None
+        if x["name"] in seen or not (x["role"] and (x["status"] or none_)):
             continue
         log(f"    store: {x['name']}: its row, left out by the assembly's rules for unchecked cells, stands from the store")
         q = {"name": x["name"], "kind": x["kind"] or kinds.get(x["name"], (0, ""))[1] or kind_of(x["role"]), "ticker": _symbol(x["ticker"]), "metric": "Role in the niche", "value": _value(x, ""),
-             "as_of": x["as_of"], "sources": _ids(x), "status": x["status"]}
-        if x["status"] != "Public" and (x["round"] or x["status"] == "Private"):
+             "as_of": x["as_of"], "sources": _ids(x) + ([none_] if none_ else []), "status": x["status"] or NO_US_LISTING}
+        if x["status"] != "Public" and (x["round"] or x["status"] == "Private" or none_):
             q["round"] = x["round"] or NO_ROUND_FOUND
         out.append(q)
     out = named_as_owner(out, got, corp_keys, log)

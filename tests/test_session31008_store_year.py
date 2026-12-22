@@ -476,7 +476,7 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         row = lambda c, amt: {"date": "2026-05-01", "company": c, "kind": "Series C", "amount": amt, "investors": "x", "sources": ["S1"]}      # noqa: E731
         got = R.lead_of_rows([row("Antares", "470 million USD"), row("DISA Uranium", "105 million USD")], no, {"names": ["Antares"], "as": "which build reactors"})["text"]
         self.assertIn("DISA Uranium's: Series C, USD 105 million", got)
-        self.assertIn("The row of companies that build reactors (Antares) is in the table and not in this comparison.", got)
+        self.assertTrue(got.startswith("Leaving aside the companies that build reactors (Antares), the largest "), got)
         self.assertIn("Antares", R.lead_of_rows([row("Antares", "470 million USD")], no)["text"])
 
     def test_what_the_writers_of_uranium_five_and_pellets_four_listed(self):
@@ -506,7 +506,7 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
                 {"date": "2026-07-27", "company": "Antares", "kind": "Series C", "amount": "470 million USD", "investors": "Paradigm", "sources": ["S4"]}]
         lead = R.lead_of_rows(rows, say, {"names": ["Antares"], "as": "which build or run reactors"})["text"]
         self.assertIn("below with its amount stated in dollars is the acquisition of Westerman", lead)
-        self.assertIn("The row of companies that build or run reactors (Antares) is in the table and not in this comparison.", lead)
+        self.assertTrue(lead.startswith("Leaving aside the companies that build or run reactors (Antares), the largest "), lead)
 
     def test_a_price_per_short_ton_is_given_per_metric_ton_and_a_month_beside_its_own_five_years_before(self):
         import series as sr
@@ -652,6 +652,29 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertEqual(R.same_months("Output was 90.", s, lambda *_: None, "t"), "Output was 90. Over January to September, 2026 stands 12% above the same months of 2025 and 10% below those of 2024.")
         up = dict(s, points=[(d, v if not d.startswith("2024") else 70) for d, v in pts])
         self.assertEqual(R.same_months("Output was 90.", up, lambda *_: None, "t"), "Output was 90.")
+
+    def test_a_company_no_page_calls_public_or_private(self):
+        import run as R
+        say = lambda *_: None      # noqa: E731
+        got = [{"name": "GridUnity", "role": "Makes software for grid studies.", "status": "", "ticker": "", "owner": "", "owner_as": "", "round": None, "as_of": "2026-12-21", "kind": "", "ids": {"role": ["S1"]}, "read": "2026-12-21"}]
+        self.assertEqual(SR.stand([], got, R.tb.corp_keys, say), [])
+        out = SR.stand([], got, R.tb.corp_keys, say, listed=lambda n: "S9")
+        self.assertEqual((out[0]["status"], out[0]["round"], out[0]["sources"]), ("No US listing", SR.NO_ROUND_FOUND, ["S1", "S9"]))
+        sec = {k: "GRVY on Nasdaq, SEC list of tickers 20261220" for k in R.tb.corp_keys("Gravity Co., Ltd.")}
+        self.assertIsNone(SR.unlisted(None, "Gravity", sec, R.tb.corp_keys))
+        self.assertIsNone(SR.unlisted(None, "GridUnity", {}, R.tb.corp_keys))
+
+    def test_a_title_that_says_since_a_year(self):
+        import run as R
+        s = {"id": "x", "title": "price paid for uranium", "freq": "annual", "unit": "USD/lb", "points": [(str(y), v) for y, v in ((2018, 38.8), (2019, 35.6), (2020, 33.3), (2021, 33.9), (2022, 39.1), (2023, 43.8), (2024, 52.7), (2025, 58.5))]}
+        self.assertIn("each year since 2020", R.title_direction("The average price paid for uranium has risen each year since 2020", s))
+        self.assertNotIn("each year", R.title_direction("The average price paid for uranium has risen each year since 2018", s))
+
+    def test_an_offer_priced_by_the_share_is_named(self):
+        import run as R
+        rows = [{"date": "2026-11-02", "company": "EVgo", "kind": "non-binding offer to take the company private", "amount": "USD 2.00 per share", "investors": "LS Power", "sources": ["S1"]},
+                {"date": "2026-03-12", "company": "WattUp USA", "kind": "structured capital facility, a minimum", "amount": "130 million USD", "investors": "arranged by F", "sources": ["S2"]}]
+        self.assertIn("The offer for EVgo is priced by the share, so its whole size is not compared here.", R.lead_of_rows(rows, lambda *_: None)["text"])
 
     def test_the_bound_and_the_day_of_a_round_stay_with_it(self):
         import run as R

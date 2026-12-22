@@ -1880,9 +1880,14 @@ def lead_of_rows(rounds, log, neighbors=None):
     log(f"    capital fact: written from the table's own rows ({len(said)} sentence(s))")
     if beside:
         log(f"    capital fact: {', '.join(beside)} stand beside the niche; their rows lead nothing")
-        # chain 975 (uranium try 5: "The row of Antares, which build or run reactors"): the kind first, the names after it
-        said.append((f"The {'rows' if len(beside) > 1 else 'row'} of companies {re.sub('^which ', 'that ', neighbors['as'])} "
-                     f"({' and '.join([', '.join(beside[:-1]), beside[-1]] if len(beside) > 1 else beside)}) {'are' if len(beside) > 1 else 'is'} in the table and not in this comparison.", None))
+        # chain 975 (uranium try 5: "The row of Antares, which build or run reactors"): the kind first, the names after it; and before the
+        # comparison, not after it (the writer of uranium try 6: "largest" of USD 105 million above rows of 470, explained at the end)
+        said[0] = (f"Leaving aside the companies {re.sub('^which ', 'that ', neighbors['as'])} ({' and '.join([', '.join(beside[:-1]), beside[-1]] if len(beside) > 1 else beside)}), "
+                   f"{said[0][0][:1].lower() + said[0][0][1:]}", said[0][1])
+    # both EV readers of try 5: a facility of USD 130 million led as the largest deal, above an offer for the whole of EVgo at USD 2.00 a share
+    by_share = list(dict.fromkeys(str(x["company"]) for x in rounds if isinstance(x.get("amount"), str) and re.search(r"\bper share\b|\ba share\b", x["amount"])))
+    if by_share:
+        said.append((f"The offer for {' and '.join(by_share)} is priced by the share, so its whole size is not compared here.", None))
     return {"text": " ".join(t for t, _ in said), "sources": ids}
 
 
@@ -1897,7 +1902,7 @@ def buyers_words(row):
         who = "buyers of the notes, none named"
     elif re.search(r"\b(?:term loan|loan|credit (?:facility|agreement)|project financing)\b", kind):
         who = "lenders, none named"
-    elif re.search(r"\bpublic offering\b|\bipo\b|\bat.the.market\b|\bregistered direct\b", kind):
+    elif re.search(r"\bpublic offering\b|\b(?:new )?shares sold on the market\b|\bipo\b|\bat.the.market\b|\bregistered direct\b", kind):
         who = "buyers in a public offering"
     else:
         return row
@@ -4176,6 +4181,10 @@ def title_direction(title, s, log=None, where=""):
     every = re.search(r",?\s*(?:year after year|every year|each year since \d{4}|in each of the last \w+ years|for \w+ consecutive years|without a break)\b", title)
     if every and (up or down):
         last6 = [float(p[1]) for p in pts[-7:]]
+        # chain 975 (the writer of uranium try 6: "has risen each year since 2020", true of every year after 2020, cut for 2020's own fall)
+        from_ = re.search(r"since (\d{4})", every.group(0))
+        if from_:
+            last6 = [float(p[1]) for p in pts if str(p[0])[:4] >= from_.group(1)]
         against = any((b < a) if up else (b > a) for a, b in zip(last6, last6[1:]))
         if against:
             trimmed = (title[:every.start()] + title[every.end():]).strip(" ,")
@@ -5148,7 +5157,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             said = says_high(said, s, log, f"trend {n} fact")
             said = low_base(said, s, log, f"trend {n} fact")
             said = same_months(said, s, log, f"trend {n} fact")
-            if said and sr.metric_ton(s) is not None and "metric ton" not in said:      # chain 975: export contracts are priced by the metric ton
+            if said and sr.metric_ton(s) is not None and not re.search(r"\bmetric tons?\b|\btonnes?\b", said):      # chain 975: export contracts are priced by the metric ton
                 said = f"{said.rstrip()} That latest price is USD {sr.metric_ton(s):.2f} per metric ton, the unit export contracts are priced in."
             said = whole_record(said, s, log, f"trend {n} fact")
         if s and said:
@@ -5715,7 +5724,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         log(f"    company {p['name']}: its row is as of {p['as_of']}, two years or more before the run, with no round; not a row")
         _ROWS_GONE.append(p["name"])
     players = [p for p in players if p not in old_]
-    players = st_.stand(players, getattr(r, "store_rows", None), tb.corp_keys, log, asked=m2["incumbents"]["players"])      # chain 975: a checked cell stands
+    players = st_.stand(players, getattr(r, "store_rows", None), tb.corp_keys, log, asked=m2["incumbents"]["players"], listed=lambda n_: st_.unlisted(r, n_, tb.sec_listed(), tb.corp_keys))      # chain 975: a checked cell stands
     inc_ids = sorted({i for p in players for i in p["sources"]})
     risks = []
     for x in m2["risks"]["risks"]:
@@ -6225,6 +6234,12 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             timing["text"]["sources"] = list(dict.fromkeys([*timing["text"].get("sources", []), *(i for e in timing["evidence"] if e not in more for i in e["sources"])]))
             timing["evidence"] = more
         few = list(dict.fromkeys(i for e in says_ for i in keep(e["sources"])))
+        # chain 975 (the writer of uranium try 6: a sentence of three clauses from three pages, of which one was cited): the pages of
+        # each clause the paragraph takes from another line of evidence stand too
+        for c_ in [c_ for t_ in told_twice for c_ in re.split(r";|, and |, while |, but ", t_) if len(c_.split()) >= 5]:
+            best_ = max(tim["evidence"], key=lambda e: sy_.share(e["text"], c_), default=None)
+            if few and best_ and sy_.share(best_["text"], c_) >= 0.6:
+                few += [i for i in keep(best_["sources"]) if i not in few]
         # chain 975 (queue try 4: the paragraph's sentence on PJM and ERCOT, whose evidence no line kept, was left with two pages that do
         # not say it): the list is shortened only when every sentence of the paragraph is told by a line of evidence
         if any(max((sy_.share(e["text"], t_) for e in says_), default=0) < 0.4 for t_ in told_twice):
