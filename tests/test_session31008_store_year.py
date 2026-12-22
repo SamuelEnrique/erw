@@ -754,6 +754,22 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertEqual(R.scaled_twin(two, q, no, "t"), two)
         self.assertEqual(SR.owner_words({"owner": "Founded in 2009 by Kenny Habul; its shareholders are not published", "owner_as": ""}), "Founded in 2009 by Kenny Habul; its shareholders are not published.")
 
+    def test_one_deal_of_one_day_is_one_row(self):
+        import run as R
+        no = lambda *_: None      # noqa: E731
+        miss = {"missing": "not disclosed"}
+        row = {"date": "2026-08-05", "company": "Sagepoint Logistics", "kind": "Senior secured financing", "amount": dict(miss), "investors": "Power Sustainable Infrastructure Credit", "sources": ["S52"]}
+        x = {"name": "Sagepoint Energy", "status": "Private", "round_date": "2026-08-05", "ids": {"round": ["S111"]},
+             "cell": {"kind": "Senior secured credit facility", "amount": "", "investors": "Power Sustainable Infrastructure Credit, which had earlier lent"}}
+        keys = lambda n: {n.lower()}      # noqa: E731
+        got = SR.capital([dict(row)], [x], keys, "2025-12-22", miss, no)
+        self.assertEqual([(g["company"], g["kind"], g["sources"]) for g in got], [("Sagepoint Energy", "Senior secured credit facility", ["S111", "S52"])])
+        other = dict(x, cell=dict(x["cell"], investors="Another Lender of Ohio"))
+        self.assertEqual(len(SR.capital([dict(row)], [other], keys, "2025-12-22", miss, no)), 2)
+        s = {"points": [("2022-04-25", 3.0), ("2022-06-13", 3.3), ("2026-11-23", 2.28)]}
+        t = "It was 31% below the week of 13 June 2022, the highest of any week from 25 April 2022 to 23 November 2026."
+        self.assertEqual(R.window_edge(t, s, no, "t"), t)
+
     def test_the_bound_and_the_day_of_a_round_stay_with_it(self):
         import run as R
         row = R.round_row("Radiant", "Series D, more than USD 300 million, as announced on 17 December 2025, December 2025, led by Draper Associates", ["S1"])

@@ -408,6 +408,18 @@ def capital(rounds, got, corp_keys, since, missing, log):
         keys = corp_keys(x["name"])
         if any(corp_keys(y["company"]) & keys and (str(y["date"])[:7] == day[:7] or (amount and y["amount"] == amount)) for y in out):
             continue
+        # chain 975 (the writer of renewable gas try 5: "Sagepoint Logistics" and "Sagepoint Energy", "Viridi Energy, Marathon ..." and
+        # "Viridi Energy", one deal of one day told twice): a row of the same day whose company begins with the same word and whose
+        # buyer or lender does too is this round; it takes the checked cell's name and words
+        first_ = lambda t: (re.findall(r"[a-z0-9]+", str(t).lower()) or [""])[0]      # noqa: E731
+        twin = next((y for y in out if str(y["date"]) == day and len(day) == 10 and first_(y["company"]) == first_(x["name"]) and len(first_(x["name"])) > 3
+                     and isinstance(y["investors"], str) and " ".join(re.findall(r"\w+", y["investors"])[:3]) == " ".join(re.findall(r"\w+", c["investors"])[:3])), None)
+        if twin is not None:
+            log(f"    capital {x['name']}: its checked round of {day} is the row of {twin['company']}; told once, in the checked words")
+            twin.update(company=x["name"], kind=c["kind"], sources=list(dict.fromkeys(list(x["ids"]["round"]) + list(twin.get("sources") or []))))
+            if amount:
+                twin["amount"] = amount
+            continue
         who = "" if re.match(r"not (?:named|disclosed|stated|given)|none named", c["investors"], re.I) else c["investors"].rstrip(".")
         if not amount and not who:      # a row with neither tells a reader nothing; it stands under Companies
             continue

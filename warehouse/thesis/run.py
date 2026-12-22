@@ -3799,7 +3799,7 @@ def title_says_open(title, fact, told_before, log, where):
     return title, fact
 
 
-_SPAN = r"from (?:[A-Z][a-z]+ )?\d{4} to (?:[A-Z][a-z]+ )?\d{4}"
+_SPAN = r"from (?:(?:\d{1,2} )?[A-Z][a-z]+ )?\d{4} to (?:(?:\d{1,2} )?[A-Z][a-z]+ )?\d{4}"
 
 
 def whole_record(text, s, log, where):
@@ -3957,7 +3957,7 @@ def window_edge(text, s, log, where):
     first = str(pts[0][0])[:4] if pts else ""
     if not first.isdigit() or re.search(rf"\b(?:begins?|starts?|since|from) (?:in )?{first}\b", text):
         return text
-    if re.search(rf"\bfrom (?:[A-Z][a-z]+ )?{first} (?:to|on)\b", text):      # (crude try 4: "of the weeks from May 2022 on. The series begins in 2022.")      # chain 930 (C110): a span stated says where it begins
+    if re.search(rf"\bfrom (?:\d{{1,2}} )?(?:[A-Z][a-z]+ )?{first} (?:to|on)\b", text):      # (renewable gas try 5: "from 25 April 2022 to ... . The series begins in 2022.", of a series held from 2013)      # (crude try 4: "of the weeks from May 2022 on. The series begins in 2022.")      # chain 930 (C110): a span stated says where it begins
         return text
     out, added = [], False
     for sent in sentences(text):
