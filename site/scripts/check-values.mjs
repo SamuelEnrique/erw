@@ -1545,6 +1545,10 @@ async function main() {
       const condOk = /^pf\|conditions\//.test(check) && (text === `${Number(raw).toFixed(2)} USD/MWh` || text === `${Number(raw).toFixed(1)}%` || text === Math.round(Number(raw)).toLocaleString("en-US"));
       const textOk = hourText || pText || text === raw || text.startsWith(usdFormat ? usd(Number(raw)) : whole ? Math.round(Number(raw)).toLocaleString("en-US") : shown(raw)) || storyOk || usdWhole || chartOk || dcWhole || dcOne || forecastOk || dcimpactOk;
       let pass = t !== undefined && t !== null && same && textOk;
+      // session 30057: an amount of power or energy written whole from 100 up (lib/format.ts amount): battery capacity, a grid's
+      // 30-day sums, its queue and its datacenters. Under 100 the general rule above holds it to two decimals
+      const amountOk = /^(storage\|(?!n)|series_sum\||griddc\||gridq\|)/.test(check) && Math.abs(Number(raw)) >= 100 && text === Math.round(Number(raw)).toLocaleString("en-US");
+      if (!pass && amountOk && t !== undefined && t !== null && same) pass = true;
       // session 9001: the conditions pages' forms join the text test on their own line (tests 315 and 1903 pin both ends of textOk)
       if (!pass && condOk && t !== undefined && t !== null && same) pass = true;
       // chain 720 (session 10404): /forecast writes a megawatt of demand whole with commas (lib/predict.ts valueWords): an

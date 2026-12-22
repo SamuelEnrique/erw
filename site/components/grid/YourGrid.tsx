@@ -10,7 +10,7 @@ import { Section } from "@/components/Section";
 import { ShareBar } from "@/components/ShareBar";
 import { StackedArea } from "@/components/StackedArea";
 import type { SeriesRow, StorageUnit } from "@/lib/data";
-import { count, shown } from "@/lib/format";
+import { amount, count, shown } from "@/lib/format";
 import { FUELS, fuelName, fuelOf, type GridData } from "@/lib/grid";
 import { gridHref, zoneWords } from "@/lib/gridtool";
 import { holidayOf } from "@/lib/holidays";   // chain 800, hostile read G9
@@ -163,7 +163,7 @@ function Power({ g, d, reviewer }: { g: GridConfig; d: GridData; reviewer: boole
       <p className="mb-1 text-xs text-muted">The last 24 hours EIA has published, by fuel, MW (hour starts, to {local(isoTs(lastT), g.tz)})</p>
       <StackedArea x={x} layers={layers} unit="MW" ariaLabel={`${g.iso} generation by fuel, the last 24 hours`} height={220} />
       <div className="mt-4 text-xs text-muted">
-        The mix over 30 UTC days, {s0.slice(0, 10)} to {isoTs(end - 24 * H).slice(0, 10)}: <Num check={`series_sum|${T}|net_generation_mw|${s0}|${s1}|${g.entity}`} raw={total}>{shown(total)}</Num> MWh net
+        The mix over 30 UTC days, {s0.slice(0, 10)} to {isoTs(end - 24 * H).slice(0, 10)}: <Num check={`series_sum|${T}|net_generation_mw|${s0}|${s1}|${g.entity}`} raw={total}>{amount(total)}</Num> MWh net
       </div>
       <ShareBar parts={groupsFor(FUELS, reviewer).map((f) => ({ name: f.label, value: sums.filter((s) => groupOf(s.v) === f.key).reduce((a, s) => a + s.mwh, 0), color: `var(--color-fuel-${f.key})` }))}
         unit="MWh" ariaLabel={`${g.iso} generation by fuel, 30 days`} file={`erw-${g.slug}-mix-30d`} />
@@ -174,7 +174,7 @@ function Power({ g, d, reviewer }: { g: GridConfig; d: GridData; reviewer: boole
             {shownSums.map(({ variable, value, folded, s }) => (
               <tr key={variable} className="border-b border-rule">
                 <td className="py-0.5 pr-2">{fuelName(variable)}</td>
-                <td className="pr-2 text-right">{s && !folded ? <Num check={`series_sum|${T}|${s.v}|${s0}|${s1}|${g.entity}`} raw={s.mwh}>{shown(s.mwh)}</Num> : <span data-folded="other">{shown(value)}</span>}</td>
+                <td className="pr-2 text-right">{s && !folded ? <Num check={`series_sum|${T}|${s.v}|${s0}|${s1}|${g.entity}`} raw={s.mwh}>{amount(s.mwh)}</Num> : <span data-folded="other">{amount(value)}</span>}</td>
                 <td className="pr-2 text-right">{s && !folded ? count(s.n) : ""}</td>
               </tr>
             ))}
@@ -227,9 +227,9 @@ function Batteries({ g, d }: { g: GridConfig; d: GridData }) {
         <div className="text-sm tabular-nums">
           <div className="text-xs text-muted">Battery units in {g.iso}&apos;s footprint (EIA-860M, the unit&apos;s balancing authority)</div>
           <div className="flex flex-wrap gap-x-6">
-            <span>Operating: <Num check={`storage|iso_mw|${g.iso}|operating`} raw={mw(op)}>{shown(mw(op))}</Num> MW, <Num check={`storage|iso_mwh|${g.iso}|operating`} raw={mwh(op)}>{shown(mwh(op))}</Num> MWh</span>
-            <span>Under construction: <Num check={`storage|iso_mw|${g.iso}|under_construction`} raw={mw(by(["under_construction"]))}>{shown(mw(by(["under_construction"])))}</Num> MW</span>
-            <span>Planned: <Num check={`storage|iso_mw|${g.iso}|planned`} raw={mw(by(["planned"]))}>{shown(mw(by(["planned"])))}</Num> MW</span>
+            <span>Operating: <Num check={`storage|iso_mw|${g.iso}|operating`} raw={mw(op)}>{amount(mw(op))}</Num> MW, <Num check={`storage|iso_mwh|${g.iso}|operating`} raw={mwh(op)}>{amount(mwh(op))}</Num> MWh</span>
+            <span>Under construction: <Num check={`storage|iso_mw|${g.iso}|under_construction`} raw={mw(by(["under_construction"]))}>{amount(mw(by(["under_construction"])))}</Num> MW</span>
+            <span>Planned: <Num check={`storage|iso_mw|${g.iso}|planned`} raw={mw(by(["planned"]))}>{amount(mw(by(["planned"])))}</Num> MW</span>
           </div>
           <p className="mt-1 text-xs text-muted">MW is how fast a battery can deliver power; MWh is how much energy it holds. EIA-860M gives MWh for operating units, not planned ones.</p>
           <Cite tables={["storage_capacity"]} note="Sums of the battery units whose balancing authority is this grid" />
@@ -381,7 +381,7 @@ function Building({ g, d, reviewer = false }: { g: GridConfig; d: GridData; revi
                 <tr key={r.t} className="border-b border-rule">
                   <td className="py-0.5 pr-2">{r.t.replace(/_/g, " ")}</td>
                   <td className="pr-2 text-right"><Num check={k("active", r.t, "n")} raw={r.n}>{count(r.n)}</Num></td>
-                  <td className="pr-2 text-right"><Num check={k("active", r.t, "mw")} raw={r.mw}>{shown(r.mw)}</Num></td>
+                  <td className="pr-2 text-right"><Num check={k("active", r.t, "mw")} raw={r.mw}>{amount(r.mw)}</Num></td>
                   <td className="pr-2 text-right"><Num check={k("completed", r.t, "n")} raw={r.done}>{count(r.done)}</Num></td>
                 </tr>
               ))}
@@ -403,7 +403,7 @@ function Building({ g, d, reviewer = false }: { g: GridConfig; d: GridData; revi
         <div className="text-xs text-muted">Datacenter facilities mapped to {g.iso}<Chip tier="model_extracted" /></div>
         <div className="tabular-nums">
           {/* session 30054: the words read the same with a figure and with "license needed" (it said "license needed facilities; license needed MW") */}
-          Facilities: <Num check={`griddc|${g.slug}|n`} raw={dcN}>{count(dcN)}</Num>. MW where a source states it: <Num check={`griddc|${g.slug}|mw`} raw={dcMw}>{shown(dcMw)}</Num>.{" "}
+          Facilities: <Num check={`griddc|${g.slug}|n`} raw={dcN}>{count(dcN)}</Num>. MW where a source states it: <Num check={`griddc|${g.slug}|mw`} raw={dcMw}>{amount(dcMw)}</Num>.{" "}
           {/* chain 800, hostile read G13, Samuel's word of 4 December 2026: /datacenters is closed to a reviewer, for whom the link would be plain text pointing at nothing */}
           <InternalOnly><Link href="/datacenters" className="underline">All datacenters</Link>.</InternalOnly>
         </div>

@@ -110,6 +110,18 @@ export function yearTicks(t0: number, t1: number, n: number): number[] {
   for (let y = y0; y <= y1; y += step) out.push(Date.UTC(y, 0, 1));
   return out;
 }
+/** Session 30057: the ticks of a chart of hours (its labels carry the time up to three days, above), on whole hours that divide
+ * the day, so that at most n fit; spaced evenly, a chart of 24 hours read 03:50, 07:40, 11:30. Empty where fewer than two fit. */
+export function hourTicks(t0: number, t1: number, n: number): number[] {
+  const H = 3_600_000;
+  if (t1 - t0 > 72 * H) return [];
+  for (const h of [1, 2, 3, 4, 6, 8, 12, 24]) {
+    const out: number[] = [];
+    for (let t = Math.ceil(t0 / (h * H)) * h * H; t <= t1; t += h * H) out.push(t);
+    if (out.length <= n) return out.length > 1 ? out : [];
+  }
+  return [];
+}
 const ticksOf = (b: Bounds) => { const out: number[] = []; for (let v = b.lo; v <= b.hi + b.step / 2; v += b.step) out.push(Math.round(v * 1e6) / 1e6 || 0); return out; };  // session 416: || 0, no "-0" tick
 
 const PAGE = 500;
@@ -154,7 +166,7 @@ export function TimeChart({ series, unit, ariaLabel, height = 260, stack = false
   const t0 = hod ? 0 : xs[0] ?? 0, t1 = hod ? 23 : xs[xs.length - 1] ?? 1;
   const px = (t: number) => L + ((t - t0) / (t1 - t0 || 1)) * (plotR - L);
   const py = (v: number, b: Bounds) => TOP + ((b.hi - v) / (b.hi - b.lo || 1)) * (height - TOP - BOT);
-  const xTicks = hod ? [0, 4, 8, 12, 16, 20, 23] : (() => { const n = Math.max(2, Math.min(7, Math.floor((plotR - L) / 110))); return x === "year" ? yearTicks(t0, t1, n) : Array.from({ length: n }, (_, i) => t0 + ((t1 - t0) * i) / (n - 1)); })();
+  const xTicks = hod ? [0, 4, 8, 12, 16, 20, 23] : (() => { const n = Math.max(2, Math.min(7, Math.floor((plotR - L) / 110))); const hours = x === "minute" ? hourTicks(t0, t1, n) : []; if (hours.length) return hours; return x === "year" ? yearTicks(t0, t1, n) : Array.from({ length: n }, (_, i) => t0 + ((t1 - t0) * i) / (n - 1)); })();
 
   // each series' path, thinned to the pixels it has; a stacked series is an area from the series below it (or zero) to its own top
   const drawn = series.map((s, k) => {
@@ -288,7 +300,7 @@ export function TimeChart({ series, unit, ariaLabel, height = 260, stack = false
             <text x={L} y={11} fontSize="12" fill="var(--color-muted)">{unit}</text>
             {has2 ? <text x={plotR + 6} y={11} fontSize="12" fill="var(--color-muted)">{unit2}</text> : null}
             {xTicks.map((t, i) => (
-              <text key={`x${i}`} x={px(t)} y={height - BOT + 16} textAnchor={x === "year" ? (t === t0 ? "start" : t === t1 ? "end" : "middle") : i === 0 ? "start" : i === xTicks.length - 1 ? "end" : "middle"} fontSize="12" fill="var(--color-muted)">{TICK[x](t, t1 - t0)}</text>
+              <text key={`x${i}`} x={px(t)} y={height - BOT + 16} textAnchor={x === "year" || x === "minute" ? (t === t0 ? "start" : t === t1 ? "end" : "middle") : i === 0 ? "start" : i === xTicks.length - 1 ? "end" : "middle"} fontSize="12" fill="var(--color-muted)">{TICK[x](t, t1 - t0)}</text>
             ))}
             {drawn.map((d) => (d.area ? <path key={`a${d.s.name}`} d={d.area} fill={d.color} fillOpacity="0.85" stroke="var(--color-surface)" strokeWidth="0.75" /> : null))}
             {drawn.map((d) => (d.area ? null : <path key={`l${d.s.name}`} d={d.d} fill="none" stroke={d.color} strokeWidth="1.5" strokeDasharray={d.s.dashed ? "4 3" : undefined} strokeLinejoin="round" />))}
