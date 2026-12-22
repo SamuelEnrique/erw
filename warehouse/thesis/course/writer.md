@@ -20,8 +20,10 @@ read.
    be used, except that no price or figure of the grids PJM, MISO, NYISO, ISO-NE or SPP may appear in the report (ERCOT and CAISO may).
 
 3. **The gatherer's note**: what was looked for and not found, and what only the press tells. No figure of it may enter the report. When it says that the
-   press reports a later turn of a thing the store tells, do not write that the thing still stands: give the store's line with its day, and say in the last
-   section, in one plain line, that a later turn is reported in the press and was not read on a primary page. A round or a price whose own page
+   press reports a later turn of a thing the store tells, do not write that the thing still stands: give the store's line with its day and, in the same place, one plain sentence that
+   says what the turn is, which paper reports it, in which month, and that no primary page of it could be read ("The Oil & Gas Journal reports that the
+   license was approved in November 2026; the government's own page could not be read"). No figure of the press goes with it, and nothing is built on it.
+   A reader who knows of the turn must not find it hidden or missing: when it bears on a first-page finding, the sentence stands there too. A round or a price whose own page
    gives no sum is "no sum on the company's own page", never "undisclosed" or "not disclosed": the press may well give one, and where the note
    says that it does, the row says "a sum is reported in the press and is not used here". Any total of rounds says that it counts only those
    whose sum a primary page gives, and no ratio is built on a total that a reported round would move.
