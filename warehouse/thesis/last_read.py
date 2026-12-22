@@ -22,7 +22,7 @@ import re
 
 KINDS = ["contradicts another line", "says more than its page", "a figure given another meaning", "a quotation of another thing",
          "overtaken by a later fact", "said to be unknown and known", "title says more than its series", "told twice", "left out"]
-MOST = 12
+MOST = 16
 SCHEMA = {"type": "object", "additionalProperties": False, "required": ["faults"], "properties": {"faults": {"type": "array", "items": {
     "type": "object", "additionalProperties": False, "required": ["line", "words", "kind", "where", "other", "replacement", "sources"], "properties": {
         "line": {"type": "string"}, "words": {"type": "string"}, "kind": {"type": "string"}, "where": {"type": "string"},
@@ -31,7 +31,7 @@ SCHEMA = {"type": "object", "additionalProperties": False, "required": ["faults"
 SYSTEM = (
     "You read a finished market report once more before an investor does. You did not write it. You are given its lines, each with an id; "
     "the passages of the pages it cites; and the facts of the market a second reader has checked on their pages. Name the faults that would "
-    "make a careful investor stop trusting it, worst first, at most twelve. Look for these, by name:\n"
+    "make a careful investor stop trusting it, worst first, at most sixteen. Look for these, by name:\n"
     "- contradicts another line: two lines give different counts, sizes, dates or states of one thing (eleven terminals here, the ninth there).\n"
     "- says more than its page: the sentence claims a cause, a scope or a certainty its passage does not give.\n"
     "- a figure given another meaning: a capacity read as an output or a loss, a forecast as a record, a part as the whole, another country's "
@@ -46,8 +46,9 @@ SYSTEM = (
     "checked fact (F) that proves it; other is that proof's exact words, copied; replacement is the whole sentence written again so that it is "
     "true, at most twenty-five words longer than the old one, or an empty string to take the sentence out; for left out, the old sentence "
     "and after it one new sentence; sources are the ids of the pages (S or E) the replacement rests on. A fact's own pages stand in brackets "
-    "after it. Use only figures that stand in what you are given, in digits as they stand there. Lines marked fixed cannot be changed: use them as proof, or name a fault in "
-    "them with an empty replacement, for the store's keeper. Never predict, never recommend, never praise. A report with no such fault gets an empty list.")
+    "after it. Use only figures that stand in what you are given, in digits as they stand there. Lines marked fixed cannot be written again: use them as proof, or name a fault in "
+    "them with an empty replacement, for the store's keeper. One thing may be done to them: for told twice, a whole sentence of a fixed line, "
+    "not its first, is taken out when another line gives all it gives; words are then that sentence whole, and where is the other line. Never predict, never recommend, never praise. A report with no such fault gets an empty list.")
 
 
 def flat(t):
@@ -81,8 +82,7 @@ def slots(report):
         words = " | ".join(str(x.get(k)) for k in ("date", "company", "kind", "amount", "investors") if isinstance(x.get(k), str))
         out.append(("capital, row", {"row": words}, "row", x, False))
     for a in (report.get("policy") or {}).get("actions") or []:
-        words = " ".join(str(a.get(k) or "") for k in ("date", "agency", "event", "why"))
-        out.append(("policy, action", {"row": words}, "row", a, False))
+        add(f"policy, action of {a.get('date')}, {a.get('agency')}", a, "title", a, False)
     pol = report.get("policy") or {}
     if isinstance(pol.get("fact"), str) and pol["fact"].strip():
         out.append(("policy, lead", pol, "fact", pol, True))
@@ -142,6 +142,18 @@ def mend(report, answer, r, confirmed, sentences, log, sources=None, events=None
             log(f"    {name}: its words stand in no line of the report; not taken: {str(f.get('words'))[:100]!r}")
             continue
         sec, holder, key, src, free = hit
+        twice = not free and f.get("kind") == "told twice" and not str(f.get("replacement") or "").strip() and re.match(r"the year|timing, key figure|policy, action", sec)
+        if twice:
+            # a checked cell is never written again; a later sentence of it may go when another line holds the proof and every figure of it
+            parts = sentences(holder[key])
+            i_ = next((i for i in range(1, len(parts)) if holds(parts[i], f["words"]) and len(flat(f["words"]).split()) >= 0.7 * len(flat(parts[i]).split())), 0)
+            figs = set(re.findall(r"\d[\d,.]*\d|\d", parts[i_])) if i_ else set()
+            twin = next((h[k] for _, h, k, _, _ in lines if h is not holder and holds(h[k], f.get("other")) and all(g in h[k] for g in figs)), None) if i_ else None
+            if twin and not (i_ + 1 < len(parts) and re.match(r"(?:It|Its|They|Their|That|This|These|Both|He|She)\b", parts[i_ + 1])):
+                holder[key] = " ".join(parts[:i_] + parts[i_ + 1:])
+                done += 1
+                log(f"    {name} ({sec}): {parts[i_][:160]!r} -> taken out; another line tells it")
+                continue
         if not free:
             log(f"    {name}: a checked cell or row ({sec}); for the store's keeper: {str(f.get('words'))[:120]!r} against {f.get('where')}: {str(f.get('other'))[:120]!r}")
             continue

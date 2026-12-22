@@ -229,5 +229,17 @@
    }
   ],
   "ranks": []
+ },
+ "homesolar": {
+  "companies": [],
+  "ranks": [],
+  "neighbors": {
+   "names": [
+    "Base Power",
+    "Lunar Energy",
+    "SPAN"
+   ],
+   "as": "which sell home batteries or electric panels, with solar or without it"
+  }
  }
 }

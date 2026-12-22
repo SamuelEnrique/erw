@@ -1846,9 +1846,11 @@ def lead_of_rows(rounds, log, neighbors=None):
             when += f", a sum that also counts {with_.group(1)}"
         # chain 975 (both renewable gas readers: "the largest deal" of USD 180 million above a row of no stated amount, USD 400 million)
         silent = " with its amount stated in dollars" if any(isinstance(y.get("amount"), str) and re.search(r"\d", y["amount"]) and not usd_amounts(y["amount"]) for y in rounds) else " with its amount stated" if any(not isinstance(y.get("amount"), str) or not usd_amounts(y["amount"]) for y in rounds) else ""
-        if re.match(r"(?:acquisition|purchase) of (?:the|its|a|an) ", kind) or re.match(r"acquisition\b", kind, re.I):      # "Tallgrass Energy's crude oil business': acquisition ..., from Enbridge"
-            part_ = re.match(r"acquisition of (an? [^,;]*?(?:interest|stake|share))\b", kind, re.I)      # "the acquisition of Sempra Infrastructure Partners", of 45% of it
-            return (f"The largest {name.split(',')[0]} below{silent} is the acquisition of {part_.group(1) + ' in ' if part_ else ''}{x['company']}{who.replace(', from ', ' by ')}, {amount} in {when}.", x)
+        if re.search(r"\(committed", str(x["kind"])):
+            amount += " committed"
+        if re.match(r"(?:acquisition|purchase) of (?:the|its|a|an) ", kind, re.I) or re.match(r"acquisition\b", kind, re.I):      # "Tallgrass Energy's crude oil business': acquisition ..., from Enbridge"
+            part_ = re.match(r"(?:acquisition|purchase) of (an? [^,;]*?(?:interest|stake|share))\b", kind, re.I)      # "the acquisition of Sempra Infrastructure Partners", of 45% of it
+            return (f"The largest {name.split(',')[0]} below{silent} is the {'purchase' if part_ and kind[:8].lower() == 'purchase' else 'acquisition'} of {part_.group(1) + ' in ' if part_ else ''}{x['company']}{who.replace(', from ', ' by ')}, {amount} in {when}.", x)
         return (f"The largest {name.split(',')[0]} below{silent}{', w' + name.split(', w', 1)[1] if ', w' in name else ''} is {'that of the j' + x['company'][1:] if x['company'].startswith('Joint venture') else x['company'] + ("'" if x['company'].endswith('s') else "'s")}: {kind if kind[:6] in ('Series',) or kind.isupper() else kind[:1].lower() + kind[1:]}, "
                 f"{amount} in {when}{who}.", x)
     dated = [x for x in rounds if isinstance(x.get("amount"), str) and isinstance(x.get("date"), str)]
@@ -1860,7 +1862,7 @@ def lead_of_rows(rounds, log, neighbors=None):
     # chain 975 (biodiesel try 2: an equity round led as the largest public award, for a ministry among its seven investors; LNG
     # try 3: notes sold by private placement led as the largest private round): shares are private money, paper is not a round
     paper = re.compile(r"\b(?:notes?|bonds?|loans?|facility|debt)\b", re.I)
-    shares_ = lambda x: re.search(r"\bseries [a-h]\b|\bseed\b|\bequity (?:round|raise|investment|financing|commitments?|and (?:a )?(?:credit|loan|debt))|\bgrowth (?:investment|equity)\b|^investment\b(?! commitment to buy)", str(x["kind"]), re.I) is not None      # noqa: E731
+    shares_ = lambda x: re.search(r"\bseries [a-h]\b|\bseed\b|\bequity (?:round|raise|investment|financing|commitments?|and (?:a )?(?:credit|loan|debt))|\bgrowth (?:investment|equity)\b|^investment\b(?! commitment to (?:buy|finance))", str(x["kind"]), re.I) is not None      # noqa: E731
     part_ = re.compile(r"\b(first|second|third|last) part\b", re.I)      # renewable diesel try 5, reader a: a part paid out in the year is money of the year
     public = [x for x in dated if (not re.search(r"\b(?:amended|reduced|cut)\b", str(x["kind"]), re.I) or part_.search(str(x["kind"]))) and not shares_(x) and not private_payer.search(str(x["investors"])) and payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}")]
     replaced = re.compile(r"\b(?:refinanc\w*|amend\w*|redemption|redeem\w*|repurchase|repay\w*)\b", re.I)
@@ -4088,6 +4090,16 @@ def window_edge(text, s, log, where):
         return text
     if re.search(rf"\bfrom (?:\d{{1,2}} )?(?:[A-Z][a-z]+ )?{first} (?:to|on)\b", text):      # (renewable gas try 5: "from 25 April 2022 to ... . The series begins in 2022.", of a series held from 2013)      # (crude try 4: "of the weeks from May 2022 on. The series begins in 2022.")      # chain 930 (C110): a span stated says where it begins
         return text
+    if s.get("cut") and pts:
+        # (both readers of renewable gas try 6: "29% below the USD 128.17 of the week beginning 9 May 2022", which is no peak but the first week drawn)
+        day_ = str(pts[0][0])[:10]
+        monthly_ = str(s.get("freq", "")).lower() in ("p1m", "monthly", "m")
+        said_ = day_words(day_).split(" ", 1)[-1] if monthly_ else day_words(day_)
+        m_ = re.search(re.escape(said_) + r"\b(?!,? the first)", text)
+        if m_ and len(day_) == 10 and not re.search(r"\bfirst (?:week|month|day)\b", text):
+            log(f"    {where}: measured from {said_}, the first value drawn; the Fact says so")
+            rest_ = text[m_.end():]
+            text = text[:m_.end()] + f", the first {'month' if monthly_ else 'week' if 'week' in text else 'day'} drawn" + ("" if re.match(r"[.,;)]", rest_) else ",") + rest_
     if s.get("cut"):      # (renewable gas try 6: "The series begins in 2022.", of a price held since 2013 and drawn for its last 240 weeks)
         return text
     out, added = [], False
@@ -6717,10 +6729,47 @@ def pages_read_here(x):
     """Every string of a report with a claim on all that was ever published cut to the pages it read (reader b of crude try 5, on
     "nothing published since shows what would bring the trade back": "two data tables cannot support it", and a page of 14 December did)."""
     if isinstance(x, str):
+        x = numerals(x)
         return re.sub(r"\bnothing published (?:since |yet |so far )?(shows|says|tells|gives|names|explains)\b", r"no page read here \1", x)
     if isinstance(x, list):
         return [pages_read_here(y) for y in x]
-    return {k: v if k in ("sources", "url") else pages_read_here(v) for k, v in x.items()} if isinstance(x, dict) else x
+    return {k: v if k == "sources" and v and isinstance(v[0], str) else public_link(v) if k == "url" else pages_read_here(v) for k, v in x.items()} if isinstance(x, dict) else x
+
+
+def public_link(url):
+    """The page a reader opens for a document read through the Federal Register's data service (both home solar readers: "raw machine data")."""
+    m = re.match(r"https://www\.federalregister\.gov/api/v1/documents/([\w-]+)\.json", str(url or ""))
+    return f"https://www.federalregister.gov/d/{m.group(1)}" if m else url
+
+
+_SPELL = "|".join([*list(_ONES)[1:], *_TENS])
+_SPELLED = re.compile(rf"(?<![\w-])(?:{_SPELL})\b(?!-(?!(?:{_SPELL})\b))(?:(?:[- ]| and |[- ]hundred and |[- ]thousand and )(?:{_SPELL}|hundred|thousand)\b)*(?:[- ](?:hundred|thousand)\b)?", re.I)
+
+
+def numerals(text):
+    """A number of ten or more that a sentence spells out, in digits ("twelve hundred and sixty-nine million" as "1,269 million"): four
+    readers of the last two niches took the words for "a program avoiding its own number check"."""
+    def as_digits(m):
+        total = part = 0
+        for w in re.findall(r"[a-z]+", m.group(0).lower()):
+            if w in _ONES or w in _TENS:
+                n = _ONES.get(w, _TENS.get(w, 0))
+                if part % 100 and not (part % 100 >= 20 and part % 10 == 0 and n < 10):
+                    return m.group(0)      # "nine ten", two numbers and not one
+                part += n
+            elif w == "hundred":
+                part *= 100
+            elif w == "thousand":
+                total, part = total + part * 1000, 0
+        n = total + part
+        # one word alone stays a word ("eleven sites"), unless a measure follows it
+        after = m.string[m.end():]
+        if re.search(rf"\b(?:{_SPELL}) (?:or|to) $", m.string[:m.start()], re.I):      # "one or two hundred"
+            return m.group(0)
+        if n < 10 or (" " not in m.group(0) and "-" not in m.group(0) and not re.match(r" (?:percent|million|billion|thousand|[kMGT]Wh?\b)", after)):
+            return m.group(0)
+        return f"{n:,}"
+    return _SPELLED.sub(as_digits, text)
 
 
 def settled_rounds(rounds, held, log):
@@ -6736,6 +6785,13 @@ def settled_rounds(rounds, held, log):
         if re.match(r"Purchase of (?:existing )?shares\b", c.get("kind") or "") and not re.search(r"\bshares\b", str(x["kind"])):
             log(f"    capital {x['company']}: {str(x['kind'])[:50]!r} is, by its checked cell, {c['kind']!r}")
             x = dict(x, kind=c["kind"])
+        # both readers of renewable gas try 6: HASI's USD 400 million, a commitment of which 233.8 million was paid at closing
+        paid_ = re.match(r"USD ([\d.,]+ [mb]illion) committed\b[:,;]?\s*(USD [\d.,]+ [mb]illion)?[^.;,]*?\b(paid|closing)?", str(c.get("amount") or ""))
+        if paid_ and "committed" not in str(x["kind"]) and [float(n.replace(",", "")) for n in re.findall(r"[\d.,]*\d", str(x.get("amount")))[:1]] == [float(paid_.group(1).split()[0].replace(",", ""))]:
+            x = dict(x, kind=f"{x['kind']} (committed{'; ' + paid_.group(2) + ' paid at closing' if paid_.group(2) and 'closing' in str(c['amount']) else ''})")
+        # both readers of home solar try 5: Suniva's merger, paid in shares, shown as USD 700 million put in by the buyer
+        if re.search(r"\bmerger\b", str(x["kind"]), re.I) and re.search(r"\bpaid in\b.{0,40}\bshares\b", str(x["kind"]), re.I):
+            x = dict(x, investors="none: paid in shares, no money raised")
         out.append(x)
     return out
 

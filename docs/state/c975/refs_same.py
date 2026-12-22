@@ -10,7 +10,8 @@ def refs(path):
         on = on or line.startswith("## References")
         m = re.match(r"-?\s*\[?([SE]\d+)\]?[:.]?\s.*?(https?://\S+)", line) if on else None
         if m:
-            out[m.group(1)] = m.group(2).rstrip(").,;")
+            # a Federal Register document's data address and its public page are one page
+            out[m.group(1)] = re.sub(r"federalregister\.gov/api/v1/documents/([\w-]+)\.json.*", r"federalregister.gov/d/\1", m.group(2).rstrip(").,;"))
     return out
 
 

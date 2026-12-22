@@ -863,6 +863,40 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertEqual(SR.owner_words({"owner": "Investors named at its round of January 2022, before its bankruptcy: Magnetar Capital and SJF Ventures", "owner_as": "investors"}),
                          "Investors named at its round of January 2022, before its bankruptcy: Magnetar Capital and SJF Ventures.")
 
+    def test_what_the_last_readers_of_renewable_gas_and_home_solar_named(self):
+        import run as R
+        for said, want in (("about twelve hundred and sixty-nine million, or eighty-eight percent", "about 1,269 million, or 88 percent"), ("twelve thousand six hundred and fifty ports", "12,650 ports"),
+                           ("about seven hundred and eight MW", "about 708 MW"), ("eleven sites, twenty years, one in ten", "eleven sites, twenty years, one in ten"), ("one or two hundred", "one or two hundred"),
+                           ("Twenty-First Century", "Twenty-First Century"), ("a twenty-year deal", "a twenty-year deal"), ("fifty-six thousand more", "56,000 more")):
+            self.assertEqual(R.numerals(said), want)
+        self.assertEqual(R.public_link("https://www.federalregister.gov/api/v1/documents/2026-05170.json?fields[]=title"), "https://www.federalregister.gov/d/2026-05170")
+        held = [{"name": "Neogenyx Fuels", "round_date": "2026-05-12", "cell": {"kind": "Purchase of a 30% equity interest", "amount": "USD 400.0 million committed: USD 233.8 million was paid to Ameresco at closing, and the rest later"}}]
+        rows = [{"date": "2026-05-12", "company": "Neogenyx Fuels", "kind": "Purchase of a 30% equity interest at the forming of the joint venture", "amount": "400 million USD", "investors": "HASI", "sources": ["S1"]},
+                {"date": "2026-06-05", "company": "Suniva", "kind": "merger with SUNation Energy, paid in SUNation shares", "amount": "700 million USD", "investors": "SUNation Energy", "sources": ["S2"]}]
+        got = R.settled_rounds(rows, held, lambda *_: None)
+        self.assertIn("(committed; USD 233.8 million paid at closing)", got[0]["kind"])
+        self.assertEqual(got[1]["investors"], "none: paid in shares, no money raised")
+        self.assertEqual(R.lead_of_rows(got[:1], lambda *_: None, {})["text"], "The largest deal below is the purchase of a 30% equity interest in Neogenyx Fuels by HASI, USD 400 million committed in May 2026.")
+        s = {"points": [["2022-05-09", 128.17], ["2026-12-07", 90.93]], "cut": True, "freq": "weekly"}
+        self.assertIn("beginning 9 May 2022, the first week drawn.", R.window_edge("Credits cost USD 90.93, 29% below the week beginning 9 May 2022.", s, lambda *_: None, "t"))
+
+    def test_the_last_read_takes_a_second_telling_out_of_a_checked_line(self):
+        import run as R
+        rep = lambda: {"niche": "RNG", "trends": [], "timing": {"text": {"text": "Trucks are few.", "sources": []}, "changed": [], "evidence": []}, "capital": {}, "incumbents": {}, "risks": [], "open_questions": [],      # noqa: E731
+                       "policy": {"fact": "", "actions": [{"date": "2026-08-31", "agency": "EPA", "title": "EPA decided 34 petitions. EPA proposed to add 770 million RINs back.", "sources": []},
+                                                          {"date": "2026-10-16", "agency": "EPA", "title": "EPA's proposal to add 770 million RINs was published.", "sources": []}]}}
+        class Run:
+            sources, erw = {}, []
+            def texts_of(self, ids):
+                return []
+        f = {"line": "L2", "words": "EPA proposed to add 770 million RINs back.", "kind": "told twice", "where": "L3", "other": "EPA's proposal to add 770 million RINs was published", "replacement": "", "sources": []}
+        go = lambda **k: R.lr.mend(rep(), {"faults": [dict(f, **k)]}, Run(), R.only_confirmed, R.sentences, lambda *_: None)      # noqa: E731
+        got, n = go()
+        self.assertEqual((got["policy"]["actions"][0]["title"], n), ("EPA decided 34 petitions.", 1))
+        self.assertEqual(go(kind="left out")[1], 0)
+        self.assertEqual(go(words="EPA decided 34 petitions.")[1], 0)      # never the first sentence
+        self.assertEqual(go(replacement="EPA did so.")[1], 0)              # never written again
+
     def test_a_sum_of_two_series_of_notes(self):
         import run as R
         t = "closed the sale of $1 billion aggregate principal amount of Senior Notes due 2036 and $750 million aggregate principal amount due 2056"
