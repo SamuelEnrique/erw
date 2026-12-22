@@ -233,8 +233,12 @@ NICHES = [
      "names": ["us wood pellet production for export", "wood pellets", "wood pellet exports", "us wood pellets"],
      "question": "How much wood pellet do US mills sell abroad, and at what price?",
      # chain 975: the export tonnage C38 asked for, and the output of the grade power plants burn (EIA's utility pellets)
-     "per_table": 3,
-     "own": [own("eia_wood_pellets_monthly", r"eia_wood_pellets:export:US", r"export_quantity", "pellet exports", "wood pellets US manufacturers sold for export in the month, short tons (EIA)"),
+     # chain 975 (session 31014, both readers of pellets try 3: "to whom the pellets go is never drawn", charts to May 2026): the
+     # customs record, to October 2026, the whole and the United Kingdom's part; EIA's own count of export sales, in short
+     # tons and lower, is near and not drawn beside it, so that one quantity does not stand at two levels
+     "per_table": 2,
+     "own": [own("census_wood_pellet_exports_monthly", r"census_wood_pellets:all", r"export_quantity", "pellet exports", "wood pellets exported from the US in the month, tonnes, by the customs record (US Census Bureau)"),
+             own("census_wood_pellet_exports_monthly", r"census_wood_pellets:4120", r"export_quantity", "pellet exports to the United Kingdom", "wood pellets exported from the US to the United Kingdom, the largest buyer, in the month, tonnes, by the customs record (US Census Bureau)"),
              own("eia_wood_pellets_monthly", r"eia_wood_pellets:production:US-TOTAL:WPU", r"production", "utility pellet output", "utility wood pellets, the grade power plants burn, made in the US in the month, short tons (EIA)"),
              own("eia_wood_pellets_monthly", r"eia_wood_pellets:export:US", r"export_price", "pellet export price", "the price of US wood pellet exports (EIA)"),
              ],
@@ -243,7 +247,9 @@ NICHES = [
      # second); C38 (both readers of wood pellets try 2 of chain 930, 5 and 4: "Trend 2 is off the niche", the plants
      # counted are every US pellet plant, mostly mills of heating pellets for the home market, and export tonnage, the
      # niche's measure, is not a series the warehouse holds): the plants and the price at home are near, not drawn
-     "near": [own("eia_wood_pellets_monthly", r"eia_wood_pellets:capacity:US-TOTAL", r"facilities", "pellet plants", "US wood pellet plants operating, every plant (EIA)"),
+     "near": [own("eia_wood_pellets_monthly", r"eia_wood_pellets:export:US", r"export_quantity", "pellet export sales", "wood pellets US manufacturers sold for export in the month, short tons (EIA)"),
+              own("census_wood_pellet_exports_monthly", r"census_wood_pellets:5880", r"export_quantity", "pellet exports to Japan", "wood pellets exported from the US to Japan in the month, tonnes (US Census Bureau)"),
+              own("eia_wood_pellets_monthly", r"eia_wood_pellets:capacity:US-TOTAL", r"facilities", "pellet plants", "US wood pellet plants operating, every plant (EIA)"),
               own("eia_wood_pellets_monthly", r"eia_wood_pellets:sales:US-TOTAL", r"domestic_price", "pellet domestic price", "the price of wood pellets sold in the US (EIA)")]},
     # chain 930 (uranium try 1 of chain 930, the agent writer: enrichment, half the niche, never drawn: its two series sit
     # in the one table that holds the uranium series, and at most two charts came from one table): every series of this

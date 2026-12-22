@@ -3933,7 +3933,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, lng_v5",
+      "by": "second reader, lng_v6",
       "day": "2026-12-22"
      }
     }
@@ -3945,11 +3945,23 @@
    "read": "2026-12-22",
    "said": "ST LNG requests long-term, multi-contract authorization to export domestically produced liquefied natural gas (LNG) in a volume equivalent to approximately 460 billion cubic feet (Bcf) of natural gas per year (Bcf/yr). ST LNG seeks to export this LNG from its proposed deepwater port (DWP) export terminal project, the ST LNG DWP Development Project (Project), to be located off the southeast coast of Matagorda, Texas",
    "checked": {
-    "by": "second reader, lng_v5",
+    "by": "second reader, lng_v6",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "still open",
+    "date": "2026-09-30",
+    "what": "The Department of Energy still had this request under review on 30 September 2026. By then it had approved ST LNG's other request, to export to nations that have a free trade agreement with the United States.",
+    "pages": [
+     "https://www.energy.gov/sites/default/files/2026-09/Summary%20of%20LNG%20Export%20Applications_9.30.26_1.pdf"
+    ],
+    "said": "Long Term Applications Received by DOE to Export Domestically Produced LNG, CNG, CGL from the Lower-48 States (as of September 30, 2026) ... FTA Applications (b) Non-FTA Applications (c) ... ST LNG, LLC 1.26 Bcf/d Approved (25-155-LNG) Under DOE Review (25-155-LNG)",
+    "publisher": "US Department of Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v6",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -4291,7 +4303,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2025-12-23 The Department of Energy gave notice that ST LNG: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): XRG's Rio Grande deal told only to its January announcement (lng_try5 a)",
   "missing or stale (a reader's lead): Lake Charles suspension, QatarEnergy agreements and Plaquemines commercial operation missing from timeline (lng_try5 a)",
   "missing or stale (a reader's lead): Texas LNG's RWE and Kiewit contracts missing (lng_try5 a)",

@@ -1,27 +1,4 @@
 {
- "pellets": [
-  {
-   "series": "|export_price",
-   "date": "2026-12-14",
-   "event": "EIA counted 74",
-   "value": 203.47,
-   "words": "USD 203.47",
-   "period": "2026-09",
-   "publisher": "EIA",
-   "title": "The price of US wood pellet exports was lower in September 2026 than a year before"
-  },
-  {
-   "series": "|export_quantity",
-   "date": "2026-12-14",
-   "event": "EIA counted 74",
-   "value": 860000,
-   "words": "about 0.86 million short tons",
-   "period": "2026-09",
-   "publisher": "EIA",
-   "rounded": true,
-   "title": "US wood pellet exports were higher in September 2026 than a year before"
-  }
- ],
  "ev": [
   {
    "series": "|ev_ports_dc_fast",

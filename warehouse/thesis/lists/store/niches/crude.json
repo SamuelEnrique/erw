@@ -18,6 +18,12 @@
    "what": "the crude oil shipped out of the United States to all countries, averaged over the month, in thousand barrels a day"
   },
   {
+   "id": "erw:crude_price_gap_monthly|crude_price_gap:brent_wti|brent_over_wti",
+   "title": "What a barrel of Brent crude cost above US crude (WTI at Cushing), monthly average (EIA)",
+   "measure": "Brent over US crude",
+   "what": "The mean of the days' differences between EIA's two daily spot prices, Brent less West Texas Intermediate at Cushing, Oklahoma: what US crude sells for below the price most of its foreign buyers compare it with, before freight. A wide gap makes US crude cheap abroad; it is not a margin, since freight and loading are not taken off."
+  },
+  {
    "id": "erw:eia_petroleum_exports_by_destination|eia_petroleum_exports:NUS-NJA:EPC0|exports_per_day",
    "title": "US crude oil exported to Japan, monthly (EIA)",
    "measure": "crude oil exports to Japan, thousand barrels a day",

@@ -1909,6 +1909,10 @@ def whole_of(pid, by_id):
     given their names alone): the id of the whole a series is a part of, in the same table and for the same entity
     (purchased_foreign_origin in purchased_total), when the catalog lists it; else None."""
     head, sep, var = (pid or "").rpartition("|")
+    buyer = re.fullmatch(r"(erw:census_wood_pellet_exports_monthly\|census_wood_pellets:)\d+", head)
+    if buyer:      # chain 975 (session 31014): one country's part of all pellets exported
+        k = f"{buyer.group(1)}all|{var}"
+        return k if k in by_id else None
     if not sep or not _PART_OF.search(var):
         return None
     stem = _PART_OF.sub("", var)

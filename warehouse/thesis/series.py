@@ -396,6 +396,7 @@ TITLE_WORDS.update({
         "light-duty electric vehicles (EV, not plug-in hybrids) registered in the United States (DOE AFDC)",
     ("eia_small_scale_solar_monthly", "small_scale_solar:US", "residential_capacity_added"): "home solar capacity added in the month in the United States, net (EIA's estimate)",
     ("eia_small_scale_solar_monthly", "small_scale_solar:US", "residential_capacity"): "home solar capacity in place in the United States at the end of the month (EIA's estimate)",
+    ("crude_price_gap_monthly", "crude_price_gap:brent_wti", "brent_over_wti"): "what a barrel of Brent crude cost above US crude (WTI at Cushing), the month's average (EIA)",
     ("us_lng_capacity_annual", "lng_capacity:us", "baseload_shipping"): "liquefaction capacity of the US LNG plants that had begun shipping by the end of the year, in normal running (EIA)",
     ("interconnection_phases_annual", "queue:us:all", "request_to_agreement_median_months"): "median months from interconnection request to signed agreement, US power projects by the year they signed (Berkeley Lab)",
     ("interconnection_phases_annual", "queue:us:all", "agreement_to_operation_median_months"): "median months from signed interconnection agreement to operation, US power projects by the year they began operating (Berkeley Lab)",
@@ -422,6 +423,7 @@ TITLE_WORDS.update({
         "average price of the enrichment services US reactor owners and operators bought in the year (EIA)",
     # chain 975 (session 31013): where the uranium and the enrichment come from: what the US makes itself, and Russia by name
     ("eia_uranium_supply_annual", "eia_uranium_supply:us", "us_production"): "uranium concentrate (U3O8) produced in the United States in the year (EIA)",
+    ("eia_uranium_supply_annual", "eia_uranium_supply:us", "enrichment_total"): "all enrichment services bought by US reactor owners and operators in the year (EIA)",
     ("eia_uranium_supply_annual", "eia_uranium_supply:us", "enrichment_from_russia"):
         "enrichment services from Russia bought by US reactor owners and operators in the year (EIA)",
     ("eia_capacity_factors_monthly", "eia_epa_cf:geothermal:all", "capacity_factor"): "US geothermal capacity factor in the month (EIA)",
@@ -564,6 +566,8 @@ DERIVED_OK = {
     # (docs/methods/queue_outcomes.md); the withdrawals by date are not offered (C32: two thirds of them are dated)
     "queue_outcomes_annual": {"cohort_withdrawn_mw_pct": "share of the MW that entered the queue in the year and has since withdrawn",
                               "cohort_operating_mw_pct": "share of the MW that entered the queue in the year and has since reached operation"},
+    # chain 975 (session 31020): what Brent costs above US crude (docs/methods/crude_price_gap_monthly.md)
+    "crude_price_gap_monthly": {"brent_over_wti": "what Brent crude cost above US crude (WTI) in the month"},
     # chain 975 (session 31018): home solar by month, EIA's estimate for every utility (docs/methods/eia_small_scale_solar_monthly.md)
     "eia_small_scale_solar_monthly": {"residential_capacity_added": "home solar capacity added in the month, net", "residential_capacity": "home solar capacity in place at the end of the month"},
     # chain 975 (sessions 31016, 31017): what the US LNG plants can make, from EIA's list of trains; the two parts of the wait to
@@ -584,6 +588,7 @@ DERIVED_OK = {
     # chain 975 (session 31013): two of the table's series, named here so that it is offered before the coverage file names it
     # (docs/methods/eia_uranium_supply.md). Russia's holds six years (2020 to 2025; SHORT_YEARLY)
     "eia_uranium_supply_annual": {"us_production": "uranium concentrate produced in the United States in the year",
+                                  "enrichment_total": "all enrichment services bought by US reactor owners and operators in the year",
                                   "enrichment_from_russia": "enrichment services from Russia bought by US reactor owners and operators in the year"},
     # chain 975 (session 31014): the customs record of wood pellets, the tonnage alone, for the places named in ENTITY_ONLY
     # (docs/methods/census_wood_pellet_exports.md)

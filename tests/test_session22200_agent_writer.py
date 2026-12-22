@@ -261,8 +261,10 @@ class FitPicks(unittest.TestCase):
         entry = FIT.match("US wood pellet production for export")
         # C38 (both readers of wood pellets try 2): the plants and the price at home are near; the export price alone was drawn,
         # until chain 975 (session 31002) built the export tonnage C38 asked for, and the output of the grade power plants burn
-        self.assertEqual([r["variable"] for r in entry["own"]], ["export_quantity", "production", "export_price"])
-        self.assertEqual([r["variable"] for r in entry["near"]], ["facilities", "domestic_price"])
+        self.assertEqual([r["variable"] for r in entry["own"]], ["export_quantity", "export_quantity", "production", "export_price"])
+        # chain 975 (session 31014): the customs record, whole and to the United Kingdom, leads; EIA's export sales are near
+        self.assertEqual([r["table"] for r in entry["own"]][:2], ["census_wood_pellet_exports_monthly"] * 2)
+        self.assertEqual([r["variable"] for r in entry["near"]], ["export_quantity", "export_quantity", "facilities", "domestic_price"])
 
     def test_the_queue_does_not_lead_with_a_dated_sum(self):
         """C32, both readers of queue try 3 of chain 930: 429,419 MW by withdrawal date against Berkeley Lab's >750 GW."""

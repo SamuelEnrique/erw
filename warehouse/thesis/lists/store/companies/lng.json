@@ -378,18 +378,18 @@
     }
    ],
    "role": {
-    "value": "Runs the Golden Pass LNG export terminal in Texas. Train 1 started in April 2026 and exported less than expected for months; its gas intake was rising again by November 2026.",
+    "value": "Is building the Golden Pass LNG export terminal and starting it up. The first of its three production lines (Train 1) made its first LNG on 30 March 2026 and shipped its first cargo on 22 April. The company's report of 1 October 2026 still has Train 1 in commissioning and startup, with one cargo a month from April to June, and Trains 2 and 3 under construction. The terminal may export up to 937 billion cubic feet of gas a year to countries without a free trade agreement with the United States.",
     "pages": [
-     "https://www.eia.gov/outlooks/steo/archives/nov26.pdf"
+     "https://www.energy.gov/sites/default/files/2026-10/DOE%20Semi-Annual%20Report%201012026_Final_Golden%20Pass%20LNG.pdf"
     ],
-    "said": "Golden Pass LNG has reported a sustained increase in feedgas demand in recent weeks following months of slower-than-expected exports from Train 1 since its April 2026 startup.",
-    "publisher": "US Energy Information Administration",
-    "read": "2026-12-21",
+    "said": "increasing GPLNG’s approved export volume to 937 billion cubic feet per year (Bcf/yr) of natural gas and amending Golden Pass’s long-term authorization to export LNG to non-free trade countries ... GPLNG has commenced commissioning and startup of Train 1, with first LNG production achieved on March 30, 2026. Construction on Trains 2 and 3 is ongoing. ... The first export of LNG occurred on April 22, 2026 ... Reported Completed Cargoes Month Completed and Reported Cargoes January 0 February 0 March 0 April 1 May 1 June 1",
+    "publisher": "Golden Pass LNG Terminal LLC (report to the US Department of Energy)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v6",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-11"
+    "as_of": "2026-10-01"
    }
   },
   {
@@ -717,15 +717,15 @@
     }
    },
    "owner": {
-    "value": "Argent LNG Holdings LLC (the controlling interest) and Baker Hughes Energy Services LLC (5%), through Argent LNG HoldCo LLC",
+    "value": "Jonathan Bass, the sole member of Argent LNG Holdings LLC, which has the controlling interest, and Baker Hughes Energy Services LLC (5%). Both interests are held through Argent LNG HoldCo LLC, the sole member of Argent LNG.",
     "pages": [
      "https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf"
     ],
-    "said": "Argent LNG HoldCo LLC (HoldCo), a Delaware limited liability company, is the sole member of Argent LNG.17 Argent LNG adds that Argent LNG Holdings LLC, a Delaware limited liability company (Argent Holdings), owns a controlling equity interest in HoldCo, while Baker Hughes Energy Services LLC, a Delaware limited liability company, owns a minority percentage (5%) of the equity of HoldCo.",
+    "said": "Argent LNG HoldCo LLC (HoldCo), a Delaware limited liability company, is the sole member of Argent LNG.17 Argent LNG adds that Argent LNG Holdings LLC, a Delaware limited liability company (Argent Holdings), owns a controlling equity interest in HoldCo, while Baker Hughes Energy Services LLC, a Delaware limited liability company, owns a minority percentage (5%) of the equity of HoldCo. ... represents that Jonathan Bass is the sole member of Argent Holdings.",
     "publisher": "US Department of Energy",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v5",
+     "by": "second reader, lng_v6",
      "day": "2026-12-22"
     },
     "as": "owner"
@@ -1740,18 +1740,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "With its co-investor CPP Investments it owns 65% of Sempra Infrastructure Partners, since it bought 45% more on 12 November 2026.",
+    "value": "Has controlled Sempra Infrastructure Partners since 12 November 2026, with 65% of its voting interests; that company owns 50.1% of Phase 2 of the Port Arthur LNG export terminal. Separately, a company controlled by investment vehicles that KKR manages owns 60% of the holding company that has 70% of Port Arthur LNG, LLC, the terminal's first phase.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000057/sempra-20261112.htm"
+     "https://www.energy.gov/sites/default/files/2026-11/Sempra%20Statement%20of%20Change%20in%20Control%20%2811.20.2026%29.pdf"
     ],
-    "said": "On November 12, 2026, Sempra completed the sale of a 45% equity interest in Sempra Infrastructure Partners, LP (“SI Partners”) to entities owned by affiliates of Kohlberg Kravis Roberts & Co. L.P. and indirect co-investor Canada Pension Plan Investment Board (collectively, the “KKR Partners”). ... Following the sale, the KKR Partners own 65% of SI Partners, Sempra retained a 25% interest and ADIA retained a 10% interest.",
-    "publisher": "Sempra (SEC filing)",
-    "read": "2026-12-21",
+    "said": "KKR Pinnacle Investor L.P. (“KKR Pinnacle”), a vehicle managed and advised by affiliates of KKR & Co. Inc. ... The Transaction occurred on November 12, 2026. ... KKR Pinnacle owns and controls 65% of voting interests in SI Partners ... Port Arthur LNG, LLC is wholly owned by Port Arthur Liquefaction Holdings, LLC, which in turn is 30% owned by ConocoPhillips Port Arthur LNG LLC ... and 70% owned by Sempra Energy PALNG Holdings, LLC, which in turn is 60% owned by KKR Denali HoldCo LLC, which is wholly controlled by KKR-managed vehicles ... 50.1% of the shares of Phase II JVCo are held by Port Arthur Liquefaction Holdings Phase II, LLC ... which in turn is wholly owned by SI Partners",
+    "publisher": "Port Arthur LNG, Cameron LNG and others (filing of 20 November 2026 with the US Department of Energy)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v6",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-11-12"
+    "as_of": "2026-11-20"
    }
   },
   {
@@ -2279,21 +2279,21 @@
     "as": "owner"
    },
    "round": {
-    "value": "equity commitments at the final investment decision, with about USD 3.55 billion of project-financed debt beside them, about USD 1.41 billion",
+    "value": "equity commitments at the final investment decision; about USD 3.55 billion of project debt stands beside them, from lenders the filing does not name, about USD 1.41 billion",
     "pages": [
      "https://www.energy.gov/sites/default/files/2026-07/Delfin%20DOE%20filing%20re.%20FLNG%201%20JV%20ownership%20%28070126%20Final%29_Structure%20Chart.pdf"
     ],
-    "said": "DMI announced on June 3, 2026, the positive FID for its first FLNGV ... The transaction involved equity commitments of approximately $1.41 billion and about $3.55 billion of project-financed debt. As part of that process, FLNG 1 is now owned indirectly, through intermediary subsidiaries, by a joint venture, Delfin FLNG 1 JVCO LLC (“FLNG 1 JVCO”), with new investors ... DMI, through its wholly-owned subsidiary Delfin FLNG HoldCo, owns 92.5% of the Class A units ... held by Vitol B.V. ... MOL subsidiary Pegasus ... Global Infrastructure Partners (“GIP”), which is part of BlackRock, Inc.",
+    "said": "The transaction involved equity commitments of approximately $1.41 billion and about $3.55 billion of project-financed debt. ... DMI, through its wholly-owned subsidiary Delfin FLNG HoldCo, owns 92.5% of the Class A units ... held by Vitol B.V. ... MOL subsidiary Pegasus ... Global Infrastructure Partners (“GIP”), which is part of BlackRock, Inc. ... another GIP-controlled entity, GMF V Delfin Alternative (US) LLC ... as a co-investment vehicle through which various third party financial investors participate, including Hanwha Green ESG Export Fund 1, Hanwha U.S. Floating Gas Infrastructure 1, Hanwha U.S. Louisiana FLNG Export Terminal Fund 1, Korea National Pension Service, and Diameter Master Fund, LP.",
     "publisher": "Delfin LNG LLC (filing with the US Department of Energy)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v6",
+     "day": "2026-12-22"
     },
     "date": "2026-06-03",
-    "kind": "equity commitments at the final investment decision, with about USD 3.55 billion of project-financed debt beside them",
+    "kind": "equity commitments at the final investment decision; about USD 3.55 billion of project debt stands beside them, from lenders the filing does not name",
     "amount": "about USD 1.41 billion",
-    "investors": "Global Infrastructure Partners and co-investors through a vehicle it controls, Mitsui O.S.K. Lines, Vitol and Delfin Midstream",
+    "investors": "Global Infrastructure Partners, Mitsui O.S.K. Lines (through its subsidiary Pegasus), Vitol and Delfin Midstream, and, through a second vehicle that Global Infrastructure Partners controls, Diameter Master Fund, three Hanwha funds and Korea's National Pension Service",
     "class": "debt"
    },
    "gaps": [],

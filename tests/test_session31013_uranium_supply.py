@@ -204,7 +204,8 @@ class Offered(unittest.TestCase):
             self.assertEqual(t, SR.TITLE_WORDS[key])
             self.assertTrue(t.endswith("in the year (EIA)"), t)
             self.assertNotIn("_", t)
-        self.assertEqual(set(SR.DERIVED_OK[W.NAME]), {k[2] for k in self.KEYS})
+        # and the whole Russia's part is a part of, given beside it and drawn by no niche (chain 975, both readers of uranium try 4)
+        self.assertEqual(set(SR.DERIVED_OK[W.NAME]), {k[2] for k in self.KEYS} | {"enrichment_total"})
 
     def catalog(self, folder):
         over = os.path.join(folder, "out")
