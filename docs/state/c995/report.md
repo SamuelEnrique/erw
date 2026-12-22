@@ -1,6 +1,6 @@
-# Chain 995, sessions 36000 to 36066: report
+# Chain 995, sessions 36000 to 36070: report
 
-Lab-desktop, a fourth window, 22 December 2026, 10:53 to 17:32 UTC. Branch `wip/c995-judgment`, worktree `erw-c995`.
+Lab-desktop, a fourth window, 22 December 2026, 10:53 to 18:22 UTC. Branch `wip/c995-judgment`, worktree `erw-c995`.
 Nothing landed. No file under `site/` or `warehouse/` was changed. No npm install, no build, no whole test suite.
 Model spend USD 0: every reader and writer was an agent of this session. Every push went through
 `docs/state/c995/push.sh` (held_public over `docs/`: 30 finds, 0 new, each time).
@@ -53,9 +53,10 @@ change the site):
   fresh readers of six at 8 over two versions. `docs/state/c995/agent/lng_agent4.md` is the one to show.
 - A second writer's brief (`docs/state/c995/agent_writer_brief2.md`: the writer reads its own draft as the next
   reader before it finishes), one pass on two niches no agent had written: home solar 8 and 7, renewable diesel 8
-  and 7.5 (the tool alone: 6 and 6 on each). An editor's pass on each, then two new readers: 7 and 7, 8 and 7.
-- Twenty-eight solo readings of agent-written reports in all, six niches: sixteen 7s, one 7.5, eleven 8s; every one
-  says show and none marks a blocking fault. Leaving out the LNG report's last two versions, five 8s in twenty-two.
+  and 7.5 (the tool alone: 6 and 6 on each). An editor's pass on each, then two new readers: 7 and 7, 8 and 7. A
+  second editor's pass on renewable diesel, then two new readers: 7.5 and 7.
+- Thirty solo readings of agent-written reports in all, six niches: seventeen 7s, two 7.5s, eleven 8s; every one
+  says show and none marks a blocking fault. Leaving out the LNG report's last two versions, five 8s in twenty-four.
 - The whole course for one report (writer, two editors, six readers): about 2.0 million tokens, about three hours.
 - Tokens, as the session counts an agent's: an agent writer 353,133 (EV), 157,896 (LNG), 345,684 (pellets) and
   208,420 (geothermal), and under the second brief 229,110 (home solar) and 246,742 (renewable diesel); an

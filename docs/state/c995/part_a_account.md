@@ -355,3 +355,19 @@ answered:
   comparison is of a first version before lightly searching readers with a mended one before fully searching
   readers, and it cannot say that mending does nothing.
 
+## 13. A second editor's pass on renewable diesel
+
+Under `docs/state/c995/mend_brief2.md` with the two newest verdicts, weight on the report's own sums:
+`docs/state/c995/agent/biodiesel_agent3.md` with `biodiesel_mend2_notes.md` (147,034 tokens, 41 minutes, 27
+searches; 21 faults named, 19 mended, 1 stays, 1 not settled; about 20 facts added from 8 new pages). Two new
+readers alone, each with 30 searches answered: `biodiesel_solo5.md` 7.5 and `biodiesel_solo6.md` 7. Neither finds a
+blocking fault or a false fact; one cell is wrong in the rows checked (Hawaii Renewables' "latest money"). Both,
+apart: the requirement binds as a percentage of each refiner's fuel (a trade publisher puts the diesel line at
+8.686 billion against the report's 9.07 billion), and Hawaii Renewables' USD 100 million for 36.5 percent, on the
+report's own source S139.
+
+The renewable diesel report's solo readings by version: 8, 7.5; 8, 7; 7.5, 7. Thirty solo readings of
+agent-written reports in all: seventeen 7s, two 7.5s, eleven 8s; every one says show. Leaving out the six readings
+of the LNG report's third and fourth versions: five 8s in twenty-four. Three reports have had two editors' passes:
+LNG reached 8 from every reader after the second; wood pellets and renewable diesel did not.
+

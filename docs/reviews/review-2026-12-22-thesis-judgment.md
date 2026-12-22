@@ -11,8 +11,8 @@ read it, and sell the reports that pass, beginning with LNG export terminals.**
 - **The store is the asset.** Readers marked 975 of its rows right and 38 wrong. The assembly is what holds the
   score at 6: it prints true rows in fixed boxes, and its rules forbid the sums that readers call analysis.
 - **An agent writing from the same store is read at 7 to 8, where the tool is read at 5 to 6.5.** Six niches of six,
-  each report read alone by fresh readers, as your bar asks. Twenty-eight such readings: every one says show, none
-  finds a blocking fault, sixteen are 7, one is 7.5, eleven are 8. In chain 975's 112 readings of the tool, 7 was
+  each report read alone by fresh readers, as your bar asks. Thirty such readings: every one says show, none
+  finds a blocking fault, seventeen are 7, two are 7.5, eleven are 8. In chain 975's 112 readings of the tool, 7 was
   the highest score; here it is the lowest.
 - **One report meets your bar, and holds it: LNG export terminals, 8 from six fresh readers of six**, each alone,
   over its last two versions. The one to read is `docs/state/c995/agent/lng_agent4.md`.
@@ -23,13 +23,13 @@ read it, and sell the reports that pass, beginning with LNG export terminals.**
 |---|---|---|---|---|
 | LNG export terminals | 6.5, 6.5 | 7, 8 | 7, 7 | **8, 8, 8, 8**, and 8, 8 on a fourth version |
 | Wood pellets | 6, 6 | 8, 7 | 7, 7 | 7, 7 |
-| Renewable diesel (second brief) | 6, 6 | 8, 7.5 | 8, 7 | running as this is written |
+| Renewable diesel (second brief) | 6, 6 | 8, 7.5 | 8, 7 | 7.5, 7 |
 | Home solar (second brief) | 6, 6 | 8, 7 | 7, 7 | |
 | EV fast charging | 6, 6 | 7, 7 | | |
 | Geothermal | 5, 5 | 7, 7 | | |
 
 - **How to read the table.** Leave LNG's last two versions aside and a single fresh reader gives an agent-written
-  report an 8 about one time in four (5 of 22), whether it has been mended or not: four reports stood at 7 and 8,
+  report an 8 about one time in five (5 of 24), whether it has been mended or not: four reports stood at 7 and 8,
   8 and 7, 8 and 7, 8 and 7.5 before their first editor's pass and at 7 and 7, 7 and 7, 7 and 7, 8 and 7 after.
   Each new reader, with thirty searches, finds about five new things, none of them blocking. One thing blurs
   this: by the chance of this session's search allowance, the readers after a pass had far more searches than
@@ -211,8 +211,13 @@ each then read alone by two fresh readers:
   searches). Home solar: 32 faults named, 30 mended in full or part, 295,000 tokens; read 7 and 7. Renewable
   diesel: 21 named, all mended in full or part, about 48 facts added, 141,000 tokens; read 8 and 7. No reader
   found a blocking fault or a wrong row. Both home solar readers found, apart, the same financing the report lacks;
-  both renewable diesel readers found the same company's distress reported in October. A second editor's pass on
-  renewable diesel is running as this is written.
+  both renewable diesel readers found the same company's distress reported in October.
+- **A second editor's pass on renewable diesel did not either: 7.5 and 7** (147,000 tokens; 21 faults named, 19
+  mended; both readers with 30 searches). No fact found wrong; one cell wrong in 41 rows. Both readers, apart,
+  found the same two things: the requirement is owed as a share of the fuel refiners sell, so the report's fixed
+  count overstates the gap by about as much as the gap; and the one arm's-length price paid for a plant in the
+  period (USD 100 million for 36.5 percent) is on a page the report cites and is listed as not given. So two
+  passes brought LNG to the bar and did not bring wood pellets or renewable diesel.
 
 ## What each costs for one report
 
