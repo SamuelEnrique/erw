@@ -2,7 +2,7 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-## Which reports can carry ERW's name on 4 January (kept current; last written 23:07 UTC, 22 December)
+## Which reports can carry ERW's name on 4 January (kept current; last written 23:05 UTC, 22 December)
 
 **The course now is chain 995's, on your word of 22 December.** An agent writes the report from the checked store and our tables, two
 fresh readers judge it, each alone, and an editor who has first read as the next reader will mends it. It goes round until both give 8,
