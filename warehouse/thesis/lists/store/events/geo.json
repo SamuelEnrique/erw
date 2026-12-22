@@ -2217,7 +2217,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, geo_v10",
+      "by": "second reader, geo_v13",
       "day": "2026-12-22"
      }
     }
@@ -2229,11 +2229,23 @@
    "read": "2026-12-22",
    "said": "Prospectus dated May 12, 2026. ... In 2023, we brought our pilot, Project Red, online. The project quickly demonstrated record 24/7 carbon-free power production, generating three megawatts of gross power production to the Nevada grid ... at our Project Red commercial pilot, we have observed consistent, stable temperature output in line with our modeling and expectations. To date, Project Red has not experienced the kind of premature thermal decline that has long plagued traditional geothermal projects.",
    "checked": {
-    "by": "second reader, geo_v10",
+    "by": "second reader, geo_v13",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-10-06",
+    "what": "Morpheus Research, a short seller, disputed it: it said data from the State of Nevada show the pilot's temperature falling at about 24°F a year, and that a former Fervo employee had suggested 1°F to 1.25°F a year is normal for traditional geothermal.",
+    "pages": [
+     "https://www.morpheus-research.com/fervo/"
+    ],
+    "said": "Published on 06 Oct 2026 ... Thermal Decline At Project Red Has Accelerated To ~24°F Per Year, According To Data From The State Of Nevada ... A former Fervo employee suggested that 1°F to 1.25°F per year in declining production temperatures is considered normal for traditional geothermal.",
+    "publisher": "Morpheus Research, a short seller",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v13",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -3608,7 +3620,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-05-12 Fervo Energy told investors in the prospectus of its: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): Fervo's short report, share collapse and class action are missing (geo_try5 a)",
   "missing or stale (a reader's lead): Fervo's August 2026 share fall is missing (geo_try5 a)",
   "missing or stale (a reader's lead): XGS's DOE selection is not mentioned (geo_try5 a)",

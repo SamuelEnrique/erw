@@ -1,0 +1,29 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-06: California's utilities commission reported the average cost of geothermal power under contracts of a fixed price, old and new, in 2025: USD 65 per MWh (computed) for community choice aggregators and USD 82 (computed) for the large investor-owned utilities, in 2025 dollars. Contracts tied to a market index are left out, and the report warns that the two averages cannot be directly compared.",
+   "url": "https://webproda.cpuc.ca.gov/-/media/cpuc-website/industries-and-topics/documents/energy/rps/2026/2026-padilla-report.pdf",
+   "said": "do not incorporate the Index + REC contracts; they only detail costs from fixed-price contracts which include both energy and RECs. ... cannot be directly compared to the IOUs’ RPS procurement expenditures ... These “bundled all-in” contracts make up the entirety of the IOUs’ ... All figures are in 2025 dollars. ... Weighted Average RPS Procurement Expenditures for IOUs in 2025 (¢/kWh) ... Geothermal Total Only 2 Contracts 6.9 - 8.2 ... Weighted Average RPS Procurement Expenditures for CCAs (Bundled Energy, Index + REC, and REC-Only Transactions) for 2025 (¢/kWh) ... Geothermal Total 6.5 -",
+   "computed": [
+    {
+     "figure": "65",
+     "how": "6.5 * 10"
+    },
+    {
+     "figure": "82",
+     "how": "8.2 * 10"
+    }
+   ]
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"California's utilities commission reported the average cost of geothermal power under contracts of a fixed price, old and new, in 2025: USD 65 per MWh (computed) for community choice aggregators and USD 82 (computed) for the large investor-owned utilities, in 2025 dollars. Contracts tied to a market index are left out, and the report warns that the two averages cannot be directly compared.\" is done, and nothing later changed it: The commission lists the report among those it sent to the legislature in June 2026.",
+   "url": "https://webproda.cpuc.ca.gov/about-cpuc/divisions/office-of-governmental-affairs/2026-reports-to-the-legislature",
+   "said": "June 2026: 2026 Padilla Report"
+  }
+ ]
+}
