@@ -121,7 +121,7 @@ def not_primary(url):
         return f"a data vendor's page ({rp.pg.vendor_of(url)})"
     if any(host == h or host.endswith("." + h) for h in press_hosts()):
         return "the press, not a primary page"
-    if re.search(r"(?:^|\.)(?:wikipedia\.org|linkedin\.com|yahoo\.com|marketwatch\.com|stocktitan\.net|tracxn\.com|cbinsights\.com|medium\.com)$", host):
+    if re.search(r"(?:^|\.)(?:wikipedia\.org|linkedin\.com|yahoo\.com|marketwatch\.com|stocktitan\.net|finviz\.com|webull\.com|greenstocknews\.com|tracxn\.com|cbinsights\.com|medium\.com)$", host):
         return "not a primary page"
     return ""
 

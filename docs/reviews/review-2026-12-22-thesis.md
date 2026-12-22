@@ -149,6 +149,9 @@ Most of the empty cells are rounds or owners that only the press tells, or that 
    try, and of its fourth and fifth, marked it down for one round: TerraWave's USD 22 million, whose lead investor is in the trade press and on no page of the company that
    can be read. The same holds for Critical Energy. The report now says "not named on the page cited". I suggest: yes, for
    investors' names only, from two outlets that agree, marked "press" in the row.
+   The same question holds for a company's own release that we can read only as a copy on a finance site, because its publisher refuses
+   our reader. On 18 November Fervo said it had signed for 105 MW more transmission, 505 MW in all, from 2028, subject to approvals. The report leaves it out,
+   and leaves out the older line it overtakes. I suggest: yes, when two copies agree, marked "copy of the release".
 
 ## Sources that need permission
 

@@ -1093,6 +1093,12 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         got = SR.capital([], [x], keys, "2025-12-10", {}, lambda *_: None)
         self.assertEqual(got[0]["amount"], "more than 300 million USD")
 
+    def test_a_copy_of_a_release_on_a_finance_site_is_no_primary_page(self):
+        import fill as FL
+        for u in ("https://finviz.com/news/424581/x", "https://www.webull.com/news/1", "https://greenstocknews.com/news/nasdaq/frvo/x"):
+            self.assertEqual(FL.not_primary(u), "not a primary page")
+        self.assertEqual(FL.not_primary("https://www.sec.gov/Archives/x.htm"), "")
+
     def test_what_the_writer_of_geothermal_try_5_found(self):
         import build as B
         import run as R

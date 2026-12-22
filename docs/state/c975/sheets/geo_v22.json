@@ -1,0 +1,91 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.round",
+   "claim": "XGS Energy: its latest funding round is Series B, not disclosed, 2026-02, from ClearSky Fund IV (co-led)",
+   "url": "https://www.clear-sky.com/about/spring-2026-newsletter/",
+   "said": "In February 2026, ClearSky Fund IV co-led XGS Energy‘s Series B financing round."
+  },
+  {
+   "id": "c2.role",
+   "claim": "Fervo Energy: what it does in the niche: Develops and runs enhanced geothermal plants. It has 36 MW in operation: 33 MW (computed) at Cape Station in Utah and 3 MW at its pilot, Project Red. Another 466 MW is under construction at Cape Station. It has sold 1,054 MW under binding contracts, for approximately USD 11.9 billion of contracted revenue. (as of 2026-11-10)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm",
+   "said": "As of September 30, 2026, we had signed 1,054 megawatts of binding power purchase agreements ... representing approximately $11.9 billion in potential revenue backlog ... Operating: 36 megawatts are currently online and generating power, including 3 megawatts relating to our pilot project, Project Red. ... Under Construction: 466 megawatts are currently in construction at Cape Station",
+   "computed": [
+    {
+     "figure": "33",
+     "how": "36 - 3"
+    }
+   ]
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-02: XGS Energy raised a Series B round co-led by ClearSky Fund IV. The amount was not disclosed.",
+   "url": "https://www.clear-sky.com/about/spring-2026-newsletter/",
+   "said": "ClearSky Co-Leads XGS’ Series B Round In February 2026, ClearSky Fund IV co-led XGS Energy‘s Series B financing round."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"XGS Energy raised a Series B round co-led by ClearSky Fund IV. The amount was not disclosed.\" is done, and nothing later changed it: XGS is developing its New Mexico geothermal project with Meta, with Baker Hughes as its partner for drilling and Vallourec for the pipe.",
+   "url": "https://www.clear-sky.com/about/spring-2026-newsletter/",
+   "said": "XGS is scaling development on its New Mexico geothermal project with Meta and has signed key partnerships with Baker Hughes for drilling and Vallourec for subsurface pipe supply."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-12-16: The Department of Energy issued Fervo Energy a conditional commitment for a loan to expand Cape Station in Utah: USD 4.3 billion for project costs, plus about USD 500 million of interest capitalized during construction. It comes in two parts. The first is USD 1.9 billion. The second is USD 2.9 billion: Fervo must choose it by 30 September 2027, and it needs a power purchase agreement that the department approves.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026079475/frvo-20261216.htm",
+   "said": "“Phase 400” and “Phase 600” are to the first and second tranches of the Conditional Loan ... $4.8 billion, including $4.3 billion for eligible project costs and approximately $500 million for capitalized interest during construction (“IDC”): Phase 400: $1.9 billion ($1.75 billion for eligible project costs and approximately $158 million for IDC) Phase 600¹: $2.9 billion ($2.55 billion for eligible project costs and approximately $345 million for IDC) ... Phase 600 requires the Company to elect it by 9/30/2027 and is subject to execution of a power purchase agreement approved by DOE."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"The Department of Energy issued Fervo Energy a conditional commitment for a loan to expand Cape Station in Utah: USD 4.3 billion for project costs, plus about USD 500 million of interest capitalized during construction. It comes in two parts. The first is USD 1.9 billion. The second is USD 2.9 billion: Fervo must choose it by 30 September 2027, and it needs a power purchase agreement that the department approves.\" is still open as of 2026-12-16: The loan is not closed: Fervo must first satisfy technical, legal, environmental and financial conditions, after which the department enters definitive financing documents and funds it. The department expects it to support 1 GW of new capacity.",
+   "url": "https://www.energy.gov/articles/energy-department-announces-43-billion-loan-fervo-energy-worlds-largest-enhanced",
+   "said": "conditional loan commitment of up to $4.3 billion to support one gigawatt of new generating capacity at Fervo Energy’s Project Cape Expansion in Utah. ... Fervo must satisfy certain technical, legal, environmental, and financial conditions before the Department enters definitive financing documents and funds the loan."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-11-10: Fervo Energy reported USD 1,916.5 million of unrestricted cash at 30 September 2026. Its capital spending was USD 656.0 million in the nine months to that day, against USD 305.2 million (computed) a year before, and it projected USD 450.0 million to USD 500.0 million more for the rest of 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm",
+   "said": "Unrestricted cash (in millions) $ 1,916.5 ... As of September 30, 2026, we project total capital expenditures for the remainder of 2026 of approximately $450.0 million to $500.0 million ... Capital expenditures incurred during the nine months ended September 30, 2026 were $656.0 million ... Nine Months Ended September 30, (Dollars in thousands) 2026 2025 ... Investing activities (656,022) (305,184) ... related entirely to capital expenditures",
+   "computed": [
+    {
+     "figure": "305.2",
+     "how": "305184 / 1000"
+    }
+   ]
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Fervo Energy reported USD 1,916.5 million of unrestricted cash at 30 September 2026. Its capital spending was USD 656.0 million in the nine months to that day, against USD 305.2 million (computed) a year before, and it projected USD 450.0 million to USD 500.0 million more for the rest of 2026.\" was followed on 2026-12-16: The Department of Energy issued a conditional commitment for a loan to expand Cape Station: USD 4.3 billion for project costs, plus about USD 500 million of interest capitalized during construction. The loan had not closed, and its terms may change.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026079475/frvo-20261216.htm",
+   "said": "announcing the receipt of a conditional commitment (the “Conditional Commitment”) from the U.S. Department of Energy (“DOE”) for a loan to finance expansions at Cape Station ... the terms below may change prior to financial close. ... $4.8 billion, including $4.3 billion for eligible project costs and approximately $500 million for capitalized interest during construction"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-08-19: Sage Geosystems completed its first commercial energy storage facility, of 3 MW, at San Miguel Electric Cooperative in Christine, Texas.",
+   "url": "https://www.sagegeosystems.com/projects",
+   "said": "Christine, TX Est. Completion: Completed: 2026 Sage's first commercial energy storage facility ... 3MW at San Miguel Electric Cooperative Inc. (SMECI)"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Sage Geosystems completed its first commercial energy storage facility, of 3 MW, at San Miguel Electric Cooperative in Christine, Texas.\" is done, and nothing later changed it: It is in service. Sage said that this validated key elements of its approach to enhanced geothermal systems.",
+   "url": "https://www.sagegeosystems.com/newsroom?2a7ad679_page=3",
+   "said": "08.19.2026 Press Release Press Release 2026 Sage Geosystems Places SMECI Facility in Service, Validating Key Elements of its Scalable EGS Approach"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-06-16: The Bureau of Land Management's New Mexico geothermal lease sale took USD 16,581,926 in total receipts on 47 parcels totaling 152,381.49 acres.",
+   "url": "https://www.blm.gov/press-release/blm-geothermal-lease-sale-new-mexico-nets-over-165-million",
+   "said": "The Bureau of Land Management accepted winning bids on 47 parcels in New Mexico totaling 152,381.49 acres for $16,581,926 in total receipts for a geothermal lease sale."
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"The Bureau of Land Management's New Mexico geothermal lease sale took USD 16,581,926 in total receipts on 47 parcels totaling 152,381.49 acres.\" is done, and nothing later changed it: Beside its bid, each winner had to pay a first year's rent of USD 2 an acre and a fee of USD 205.00 a parcel.",
+   "url": "https://www.blm.gov/sites/default/files/docs/2026-05/geothermal-lease-sale-notic-blm-nm-050126.pdf",
+   "said": "The sale date is June 16, 2026. ... For each parcel you are the successful high bidder, on the day the parcel closes you must pay 20 percent of the bonus bid; the first year’s advance rental of $2 per acre or fraction of an acre; and a non-refundable administrative fee of $205.00."
+  }
+ ]
+}
