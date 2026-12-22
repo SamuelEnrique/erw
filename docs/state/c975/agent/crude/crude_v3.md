@@ -400,7 +400,7 @@ Status is as each cited page gives it. "Listed" means the company's shares or un
 | Voyager Portal | Private | Voyage and demurrage software; funding of July 2025, no sum on the company's own page [S115] |
 | Applied Impact Robotics | Private | A robot that inspects crude tanks in use, still in field trials; Series A of USD 5 million, December 2026 [S18] |
 | Square Robot | Private | Robots that inspect tanks in use; Series B with Marathon Petroleum in it, 15 December 2025. No sum on the company's own page [S129] |
-| CruxOCM | Private | Pump-control software for liquid pipelines [S130]; Series A of USD 17 million, August 2024 [S131] |
+| CruxOCM | Private | Pump-control software for liquid pipelines [S130]; Series A of USD 17 million led by M12, August 2024 [S131] |
 
 Privately held, and raised from outside investors in the twelve months: Kpler (shares sold to Sixth Street, so the page does not show how much, if any, reached the company), Vortexa (debt) and Applied Impact Robotics (Series A).
 

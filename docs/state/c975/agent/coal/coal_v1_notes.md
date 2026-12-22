@@ -13,4 +13,4 @@ Unsure of:
 - The two EIA lists do not agree with owners everywhere (Coleto Creek, Miami Fort, Kincaid, Columbia, Brandon Shores): told in section 5. The table of closures gives 2,688.4 MW for 2025 and EIA's article 2.6 GW: told, not explained.
 - The offer for Pleasants and Craig's monthly cost, known from the press, carry no figure; Craig's is not mentioned.
 
-Tables used: eia_capacity_factors_annual, eia_capacity_factors_monthly, state_generation_mix_monthly, eia860m_operating_generators, eia860m_retired_generators_all, eia923_plant_fuel_monthly, eia_power_plant_fuel_costs, eia_heat_rates_annual, eia_power_costs_annual, eia_power_fuel_stocks_monthly, eia860_generator_owners. Six of these were not on the list given; all are public EIA data.
+Tables used: eia_capacity_factors_annual, eia_capacity_factors_monthly, state_generation_mix_monthly, eia860m_operating_generators, eia860m_retired_generators_all, eia923_plant_fuel_monthly, eia_power_plant_fuel_costs, eia_heat_rates_annual, eia_power_costs_annual, eia_power_fuel_stocks_monthly, eia860_generator_owners. Seven of these were not on the list given; all are public EIA data.

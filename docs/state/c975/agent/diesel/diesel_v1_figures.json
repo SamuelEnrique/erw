@@ -4662,6 +4662,30 @@
    "how": "mean",
    "from": "2026-07-01",
    "to": "2026-09-30"
+  },
+  {
+   "name": "rdm24",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:M_EPOORDO_VPP_NUS_MBBL",
+   "variable": "product_supplied",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-03-01",
+   "to": "2024-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "bdm24",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:M_EPOORDB_VPP_NUS_MBBL",
+   "variable": "product_supplied",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-03-01",
+   "to": "2024-09-30",
+   "times": 0.004672897196261682
   }
  ],
  "sums": [
@@ -6479,7 +6503,7 @@
   {
    "name": "cwg",
    "figure": "21,739",
-   "what": "Western Gateway's cost for each barrel a day, USD",
+   "what": "Western Gateway's enterprise value for each barrel a day, USD",
    "how": "a / b",
    "in": {
     "a": [
@@ -6543,6 +6567,157 @@
      "S22"
     ]
    }
+  },
+  {
+   "name": "bio24",
+   "figure": "64",
+   "what": "use of renewable diesel and biodiesel together, March to September 2026 below 2024, thousand barrels a day",
+   "how": "a + b - c - d",
+   "in": {
+    "a": [
+     "rdm24",
+     "all"
+    ],
+    "b": [
+     "bdm24",
+     "all"
+    ],
+    "c": [
+     "rdm26",
+     "all"
+    ],
+    "d": [
+     "bdm26",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "ref2w",
+   "figure": "6,531",
+   "what": "stocks added from 27 November to 11 December 2026, thousand barrels",
+   "how": "a - b",
+   "in": {
+    "a": [
+     "stday",
+     "2026-12-11"
+    ],
+    "b": [
+     "stday",
+     "2026-11-27"
+    ]
+   }
+  },
+  {
+   "name": "ref2sh",
+   "figure": "46",
+   "what": "the same as a share of the refill since 30 October, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "ref2w"
+    ],
+    "b": [
+     "refill"
+    ]
+   }
+  },
+  {
+   "name": "q25",
+   "figure": "30.96",
+   "what": "EIA's wholesale price of diesel over Brent crude, third quarter 2025, USD a barrel",
+   "how": "42 * a - b",
+   "in": {
+    "a": [
+     2.38,
+     "S10"
+    ],
+    "b": [
+     69.0,
+     "S10"
+    ]
+   }
+  },
+  {
+   "name": "q26",
+   "figure": "88.43",
+   "what": "the same, third quarter 2026",
+   "how": "42 * a - b",
+   "in": {
+    "a": [
+     4.39,
+     "S10"
+    ],
+    "b": [
+     95.95,
+     "S10"
+    ]
+   }
+  },
+  {
+   "name": "q27",
+   "figure": "52.63",
+   "what": "the same, third quarter 2027, forecast",
+   "how": "42 * a - b",
+   "in": {
+    "a": [
+     3.23,
+     "S10"
+    ],
+    "b": [
+     83.03,
+     "S10"
+    ]
+   }
+  },
+  {
+   "name": "qback",
+   "figure": "62",
+   "what": "part of the third quarter's gain that the forecast gives back a year later, percent",
+   "how": "100 * (b - c) / (b - a)",
+   "in": {
+    "a": [
+     "q25"
+    ],
+    "b": [
+     "q26"
+    ],
+    "c": [
+     "q27"
+    ]
+   }
+  },
+  {
+   "name": "mnd",
+   "figure": "40.10",
+   "what": "Marathon's margin less refining cost alone, third quarter 2026, USD a barrel",
+   "how": "a - b",
+   "in": {
+    "a": [
+     45.7,
+     "S22"
+    ],
+    "b": [
+     5.6,
+     "S22"
+    ]
+   }
+  },
+  {
+   "name": "bid8",
+   "figure": "1.5",
+   "what": "Gold Reserve's bid over Elliott's price with the bondholders' part, times",
+   "how": "a / b",
+   "in": {
+    "a": [
+     12.1,
+     "S15"
+    ],
+    "b": [
+     8,
+     "S15"
+    ]
+   }
   }
  ],
  "counts": [],
@@ -6574,6 +6749,18 @@
   {
    "said": "The notice does not say what follows",
    "why": "S19: the action is suspended through 9 January 2027; its passages give no step after that day."
+  },
+  {
+   "said": "Its page of that day does not give the margin that remained",
+   "why": "S7's passages, 11 December, give the ship's rate, its rise and its cause and no margin; S13, a week before, gives the last one."
+  },
+  {
+   "said": "Its page of 11 December does not give the margin after the ship rose",
+   "why": "S7 as above."
+  },
+  {
+   "said": "CVR s two plants are left out because the pages cited here do not give their capacity",
+   "why": "S6 gives price, plants and stocks; a search of every passage for St. Paul Park and Mandan gives no capacity."
   }
  ]
 }

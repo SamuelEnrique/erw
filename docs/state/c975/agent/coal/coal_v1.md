@@ -139,7 +139,7 @@ A new coal plant is assumed to cost 5.3 to 7.5 times as much a kW as a large gas
 
 Source: T1, the average of each year's months. October 2026 alone was 167,461.9 MW at 41.6 percent, preliminary [S1]; October 2025 was 169,169.9 MW at 42.4 percent [T2].
 
-The fleet lost 41 percent of its capacity in ten years, on average 11,623 MW a year [a]. Its rate of use moved with the weather and the gas price, between 40.5 and 54.3 percent, and shows no steady fall. The table does not show why units left, and some of the loss is plants that changed to gas and still run. The slowdown is recent: the fall from December 2025, 168,269.9 MW [T2], to October 2026 was 808.0 MW [a], less than a tenth of a usual year's. The fleet that is left is old. Units that began in 1970 to 1989 are 71 percent of it [a] [T4].
+The fleet lost 41 percent of its capacity in ten years, on average 11,623 MW a year [a]. Its rate of use moved between 40.5 and 54.3 percent and shows no steady fall. The table does not show why units left, and some of the loss is plants that changed to gas and still run. The slowdown is recent: the fall from December 2025, 168,269.9 MW [T2], to October 2026 was 808.0 MW [a], less than a tenth of a usual year's. The fleet that is left is old. Units that began in 1970 to 1989 are 71 percent of it [a] [T4].
 
 ### 4.2 Coal power: a rebound in 2025, given back in part in 2026
 
@@ -175,7 +175,7 @@ The fleet lost 41 percent of its capacity in ten years, on average 11,623 MW a y
 
 Source: T3, months added up. Small rooftop solar is not in it.
 
-Coal made 51 percent of US utility-scale power in 2001 [a] and 16.6 percent in 2025 [a]. From 2007, the highest year here, to 2025 it fell 64 percent [a]. The year 2025 broke the run, up 12.7 percent on 2024 [a], which was the lowest year in the table. In January to September 2026 coal made 522.9 thousand GWh against 560.3 in the same months of 2025, down 6.7 percent [a], and its part of all power went from 16.6 to 15.1 percent [a]. So in the first year in which almost nothing closed, coal power still fell. The federal forecast says the same of fuel: 420 million short tons burned in 2026, 7 percent less than in 2025, and 402 million in 2027. The figure for 2026 is 10 million tons above the forecast of January, which the agency puts down to a hot summer and in part to delayed closures [S10].
+Coal made 51 percent of US utility-scale power in 2001 [a] and 16.6 percent in 2025 [a]. From 2007, the highest year here, to 2025 it fell 64 percent [a]. The year 2025 was a rise, 12.7 percent on 2024 [a], which was the lowest year in the table. In January to September 2026 coal made 522.9 thousand GWh against 560.3 in the same months of 2025, down 6.7 percent [a], and its part of all power went from 16.6 to 15.1 percent [a]. So in a year with no coal unit on the federal list of closures so far, coal power still fell. The federal forecast says the same of fuel: 420 million short tons burned in 2026, 7 percent less than in 2025, and 402 million in 2027. The figure for 2026 is 10 million tons above the forecast of January, which the agency puts down to a hot summer and in part to delayed closures [S10].
 
 ### 4.3 The fuel bill: coal is steady, gas is not
 
@@ -212,7 +212,7 @@ This is a national average of fuel alone; a large new gas plant is assumed to ne
 
 Source: T9, large investor-owned utilities; fuel, operation and maintenance, without capital cost. The steam row takes in plants that burn oil or gas in a boiler as well as coal [S16].
 
-The gap was USD 3.84 a MWh in 2015, closed to USD 0.58 in 2022 when gas was dear, and was USD 13.90 in 2025 [a]. Fuel explains less than half of it: in 2025 a steam plant paid USD 30.62 a MWh for fuel against USD 24.61, and USD 6.08 for operation and USD 5.42 for maintenance [S16]. An old steam plant needs more people and more repair for each MWh, and the fewer MWh it makes, the more of that falls on each. That is the position the orders put a plant in when they keep it available and it seldom runs.
+The gap was USD 3.84 a MWh in 2015, closed to USD 0.58 in 2022 when gas was dear, and was USD 13.90 in 2025 [a]. Fuel explains less than half of it: in 2025 a steam plant paid USD 30.62 a MWh for fuel against USD 24.61, and USD 6.08 for operation and USD 5.42 for maintenance [S16]. A steam plant spends more on operation and repair for each MWh, and the fewer MWh it makes, the more of its standing cost falls on each. That is the position the orders put a plant in when they keep it available and it seldom runs.
 
 ## 5. The sum that decides the market: what is due to close, and what will not
 
@@ -236,7 +236,7 @@ The gap was USD 3.84 a MWh in 2015, closed to USD 0.58 in 2022 when gas was dear
 | 2024 | 3,958.6 |
 | 2025 | 2,688.4 |
 
-Source: T5, each unit's summer capacity, issue of August 2026. The federal count for 2025 is 2.6 GW at four power plants, the least since 2010 [S42]; the table is a little higher because it takes in small units outside the power sector. For 2026 the list of retired units, January to October, names no coal unit [S48]. Vistra says that its Coleto Creek plant in Texas retired as a coal plant in September 2026 and is being turned into a gas plant of up to 600 MW [S29]; the federal unit list of October still shows it as an operating coal unit of 655 MW [T4].
+Source: T5, each unit's summer capacity, issue of August 2026. The federal count for 2025 is 2.6 GW at four power plants, the least since 2010 [S42]; the table, a later issue, is a little higher, a difference this report cannot explain. For 2026 the list of retired units, January to October, names no coal unit [S48]. Vistra says that its Coleto Creek plant in Texas retired as a coal plant in September 2026 and is being turned into a gas plant of up to 600 MW [S29]; the federal unit list of October still shows it as an operating coal unit of 655 MW [T4].
 
 ### What is listed to close
 
@@ -397,7 +397,7 @@ E&E News has reported doubts about whether the Alaska plant stands on firm groun
 
 What it shows:
 
-- **The largest sums are federal, and they are limits, not payments.** The three programmes add up to USD 950 million at most [a]. The four jobs whose own federal sum is on a cited page come to USD 253 million [a]. The federal part is half at Warrior Run, 27 percent at Mitchell [a] and 19 percent at Ghent [a]; the owners, and through them mostly their customers, pay the rest. At Mitchell, Kentucky's approval depends on the federal money arriving [S32].
+- **The largest sums are federal, and they are limits, not payments.** The three programmes add up to USD 950 million at most [a]. The four jobs whose own federal sum is on a cited page come to USD 253 million [a]. The federal part is half at Warrior Run, 27 percent at Mitchell [a] and 19 percent at Ghent [a]; the rest is for the owners to find. At Mitchell, Kentucky's approval depends on the federal money arriving [S32].
 - **The money mends and designs; it does not yet build.** The Alaska award is for engineering and design, and West Virginia's for a study and first design [S38]. At the federal cost assumption for a new coal plant with capture, 1,250 MW would cost USD 6.9 billion to USD 9.7 billion before interest, and before what it costs to build in Alaska [a] [S44]. KOREIT's USD 500 million is a commitment against that.
 - **Two trades have a price.** Keystone's share came to USD 348 a kW [a]; Colstrip's shares went for nothing. The two are not like for like: at Colstrip the taker took on the operating cost, and the price had been agreed in January 2023 and July 2024 [S56].
 - **Venture money is thin.** The one round above, USD 18 million, went to a maker of carbon capture and not to a plant. The table counts only rounds whose sum a company's or an agency's own page gives.

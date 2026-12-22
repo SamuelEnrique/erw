@@ -3811,22 +3811,6 @@
    }
   },
   {
-   "name": "txsum",
-   "figure": "48.6",
-   "what": "Texas: the two medians of 2025 added, months",
-   "how": "a+b",
-   "in": {
-    "a": [
-     "ra_tx",
-     "2025"
-    ],
-    "b": [
-     "ao_tx",
-     "2025"
-    ]
-   }
-  },
-  {
    "name": "yrsigned",
    "figure": "9.5",
    "what": "Years of building at the 2025 pace in the 549 GW with a draft or signed agreement",

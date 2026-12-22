@@ -20,7 +20,7 @@
 | B4 | Rival oil from one side | Mended: a section with EIA, Kpler and the strait side by side |
 | B6 | China remark undated | Mended: open questions (month) and section 11 (14 December); not in the list, as no deal exists |
 | B8 | "The room is there" | Mended: "May shows room for a month, and no more than that" |
-| A, B rows | Kpler's holders; CruxOCM's lead; customers for young companies | Kpler's row and a paragraph on who buys mended; the CruxOCM lead (M12) stays out of the row |
+| A, B rows | Kpler's holders; CruxOCM's lead; customers for young companies | Mended: both rows, and a paragraph on who buys from the young companies |
 
 My own reading, claim by claim against the tables:
 

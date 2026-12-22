@@ -107,11 +107,11 @@ Median months, by the year the agreement was signed (first half) or operation be
 
 **The jump in the US median in 2025 is larger than the change in either part.** It rose 9.6 months in one year [a], Texas 1.9 [a] and the rest 4.9 [a]. The national middle falls in the empty space between a fast group and a slow one, with a quarter of projects at about 20 months or less and a quarter at 60 or more [T2], so a small shift in either moves it a long way.
 
-**The two halves do not add up to the whole.** The 45, the 31 and the 61 months each rest on a different set of projects [S67]. In Texas alone the two halves of 2025 come to 48.6 months [a], close to the 48 measured from end to end.
+**The two halves do not add up to the whole**: the 45, the 31 and the 61 months each rest on a different set of projects [S67].
 
 **The Texas connection is not the same thing.** It resembles ERIS, the lighter form of connection used elsewhere, but often differs in practice. It is faster even than that: requests made since 2010 took 24 months on average to reach an agreement, against 37 for ERIS and 41 for the fuller form in other regions. A plant in Texas does not pay for upgrades to the wider grid (section 7), a likely reason why more requests there reach an agreement [S67].
 
-Limits. The wait to agreement holds no project of PJM from 2023 on, and none of New York or the Southeast in 2024 and 2025; earlier years hold all three, so part of the rise outside Texas may be a change of grids. A large part of the data for those two years is from Texas, Berkeley Lab says [S67].
+Limits. The wait to agreement holds no project of PJM from 2023 on, and none of New York or the Southeast in 2024 and 2025; earlier years hold all three, so part of the rise outside Texas may be a change of grids. A large part of the data for those two years is from Texas, Berkeley Lab says [S67]. The full wait, from request to operation, does include PJM.
 
 The months after the agreement go largely to equipment and power sale contracts, permits and the completion of lines, Berkeley Lab says [S67].
 
@@ -217,7 +217,7 @@ Source: EIA's list of planned generators, October 2026 edition, nameplate capaci
 
 GW. First three columns: Berkeley Lab [S67]. Its shares are of active requests only, 536 of the 2,061 GW. The 549 GW is its wider count of all that has an agreement and does not yet operate, with requests on hold perhaps the difference. The rest: EIA [T4] [T5]. A plant can be on one list and not on the other.
 
-**The stock with an agreement is large against any building pace yet seen.** The 549 GW is 9.5 years of what started in 2025 [a]. Part of it is only a draft. If it withdrew as the agreements of 2000 to 2022 did, by 41%, 324 GW would be left, or 5.6 years [a], a sum and not a forecast: the older agreements had other rules. What is being built is 1.7 years [a], and 34% of the planned list [a]. Within it, 17.4 GW was finished and not yet in commercial operation [T5].
+**The stock with an agreement is large against any building pace yet seen.** The 549 GW is 9.5 years of what started in 2025 [a]. If it withdrew as the agreements of 2000 to 2022 did, by 41%, 324 GW would be left, or 5.6 years [a], a sum and not a forecast: the older agreements had other rules. What is being built is 1.7 years [a], and 34% of the planned list [a]. Within it, 17.4 GW was finished and not yet in commercial operation [T5].
 
 **The tax date splits wind and solar by the year in which building began.** They earn the clean electricity credits with no fixed date for entering service only if construction began by 4 July 2026 [S154]. Such a plant counts as built without a break if it is in service no more than four calendar years after the year it was begun [S155].
 
@@ -229,7 +229,7 @@ GW. First three columns: Berkeley Lab [S67]. Its shares are of active requests o
 | After 4 July 2026 | 2027, fixed in the law | 18 [a] |
 
 - *Against the wait.* The median from agreement to operation is 31 months, and 37 outside Texas. For a plant that signed only in July 2026, a start in 2024 leaves less than either; many signed earlier. The first three dates are no hard stop: a later plant can still qualify if the facts show that work on it was continuous [S155].
-- *Begun too late.* In the October list, 26.3 GW of wind and solar not under construction was due by the end of 2027, now 12 months away, and 57.6 GW later [T5].
+- *Begun too late.* In the October list, 26.3 GW of wind and solar not under construction was due by the end of 2027, and 57.6 GW later [T5].
 - *Only now asking for a connection.* The solar projects that began operating in 2025 had taken a median of 78 months from their request [a], over the 75 that can be dated [T7].
 
 A start by the end of 2025 has a second value: the rule against material help from prohibited foreign entities reaches only plants and storage begun after that day. The IRS guidance on it is interim [S170].
@@ -344,7 +344,7 @@ Paperwork takes part of the time. Several regional operators report that more th
 
 **The direction is one: study plants, lines and sometimes loads together, and tell the developer the price early.** The Southwest Power Pool already works so. For the others the deadline falls late: FERC's order is due by 3 June 2028, after the tax date of 31 December 2027.
 
-**Being ready is tested harder.** On 17 December 2026 FERC refused to put five RWE projects back into PJM's first cycle, from which they had been removed over faults in their modeling data [S2].
+**Faults in a file can cost the place in line.** On 17 December 2026 FERC refused to put five RWE projects back into PJM's first cycle, from which they had been removed over faults in their modeling data [S2].
 
 ## 9. Who is where
 
@@ -386,7 +386,7 @@ The list is not complete. Status, owner and round are as the companies, their in
 | Gridsight | Private; Insight Partners, Galvanize, Airtree and others | Software that shows utilities their spare capacity, mostly for new demand | Series B, USD 26 million, September 2026 [S149] |
 | LineVision | Private; Centaurus Capital, New System Ventures and others | Sensors and software for line ratings [S121] | Series D, up to USD 37.5 million, September 2026 [S33] |
 | Heimdall Power | Private; Orlen, NRP Zero, Investinor and others | Line sensors placed by drone [S136] | NOK 79.2 million in the first half of 2026 [S31]; before it a Series B, USD 25 million, July 2024 [S136] |
-| Smart Wires | Private; BP Energy Partners and Keystone Group among others | Flow control equipment; over 5 GW delivered worldwide [S132] | Growth capital, USD 65 million, January 2025 [S133] |
+| Smart Wires | Private; BP Energy Partners and Keystone Group among others | Flow control equipment [S132] | Growth capital, USD 65 million, January 2025 [S133] |
 | TS Conductor | Private; Wellington Management, which led its Series B in 2024, and others [S135] | A conductor it says gives a line 2 to 3 times more capacity [S134]; a USD 134 million plant opened in May 2026 [S71] | USD 60 million, July 2024 [S71] |
 | CTC Global | Endeavour Capital and Greenbelt Capital Partners are investors; the second still lists it [S174] | The ACCC conductor | Strategic investment, February 2024, no sum in the release [S144] |
 | Splight | Private; Blue Bear Capital and ZOMA Capital | Real-time control of plants and loads, in its early years in Latin America [S141] | SAFE round, USD 12.4 million, August 2025 [S143] |
@@ -447,8 +447,8 @@ Privately held, with money from outside investors in the twelve months: ThinkLab
 
 The rounds are those found on a page of the company or of an investor; no total of them measures the market.
 
-- **Of the dollar rounds found, 87% [a] of the money went to the load side.** The six add to USD 629 million [a], study software and line sensors to USD 70.5 million at most [a]. Gridsight, whose spare capacity goes mostly to new demand, is counted on neither side; with it the dollar rounds come to USD 725.5 million [a]. Neara's Australian dollars and Heimdall Power's kroner are in no total. The sides are not pure: Voltus works with capacity already on the grid [S167], and without it the share is 81% [a]; GridStrong's tests serve data centers and plants alike [S5]; GridCARE took the largest federal award for connecting new power sources.
-- **The engineers are being bought.** Of seven purchases, four are of consultancies or engineering firms: Grid Strategies, Telos Energy, Aneden Consulting and Estudios Electricos. The buyers of all four are backed by investment firms. No release gives a price.
+- **Of the dollar rounds found, 87% [a] of the money went to the load side.** The six add to USD 629 million [a], study software and line sensors to USD 70.5 million at most [a]. Gridsight, whose spare capacity goes mostly to new demand, is counted on neither side; with it the dollar rounds come to USD 725.5 million [a]. Neara's Australian dollars and Heimdall Power's kroner are in no total. The sides are not pure: Voltus works with capacity already on the grid [S167], and without it the share is 81% [a]; software for studies can serve both, as GridStrong's does [S5]; GridCARE took the largest federal award for connecting new power sources.
+- **The engineers are being bought.** Of seven purchases, four are of consultancies or engineering firms: Grid Strategies, Telos Energy, Aneden Consulting and Estudios Electricos. The buyers of all four are backed by investment firms.
 - **Federal money for lines is large, and most of it is not yet firm.** Of up to USD 7.96 billion [a], loans and grants together, 41% [a] is the signed AEP Texas loan. Even there, the agreement names eight eligible projects out of nearly 100 [S48] [S51]. The Wyoming commitment has conditions to meet, and the grants were to be awarded between October 2026 and January 2027 [S30].
 
 ## 11. The last twelve months, in order of weight
@@ -474,7 +474,7 @@ The rounds are those found on a page of the company or of an investor; no total 
 
 - The five operators' own figures named in section 2, and the rates the Southwest Power Pool has posted for its joint process [S80].
 - The price of study software and line sensors, and so the size of that market; what a signed place in line sells for; how long transformers and breakers take to arrive. No public figure was found.
-- Who owns GridUnity; the size of the California ISO's new group; the Texas allowance as adjusted for 2026; offshore wind's court cases.
+- Who owns GridUnity; the size of the California ISO's new group; the Texas allowance as adjusted for 2026.
 - The figures of what only the press or a data vendor tells, because the page behind it could not be read or does not say it: Canary Media and Axios in section 9, valuations of Neara and Heimdall Power, a vendor's count for California.
 
 ## References
