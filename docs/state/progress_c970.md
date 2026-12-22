@@ -5,17 +5,21 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
-0. Live: landings 1 (23:33 UTC), 2 (00:20 UTC, 22 December) and 3 (02:20 UTC), each 0 differences in 29 pages. The main
+0. Live: landings 1 (23:33 UTC), 2 (00:20 UTC, 22 December), 3 (02:20 UTC) and 4 (03:29 UTC), each 0 differences in 29 pages. The main
    checkout is at main and has nothing to push.
-1. In its gate: landing 4 (`wip/c970-land4` at `094ecd9252`, checked out in `erw-c970b`; log `runs/c970/gate4.log`).
+1. On GitHub: landing 5 (`953acaba73`, gated clean). In its gate: landing 6 (log `runs/c970/gate6.log`). The steps are two
+   scripts in the main checkout, `runs/c970/land_go.sh <gated N> <next N>` and `runs/c970/land_after.sh <N> 18`, and
+   `runs/c970/start_gate.ps1 -N <next N> -Old <first 8 of the last sha>`; each stops at the first thing not clean.
 2. Waiting, in this order, each its own gate (`runs/c970/gate.sh`, from a full checkout: it refuses a sparse one) and
-   landing, each branch holding the ones before it: `wip/c970-land5`, `6`, `7`, `8`, `9`, `11`, `12`, `13`, `10`, `14`.
+   landing, each branch holding the ones before it: `wip/c970-land7`, `8`, `9`, `11`, `12`, `13`, `10`, `14`, `15`.
    The local branches `task/c970-land-N` are merged forward; push each to its `wip/` name before its gate. After gate 13,
    `site/scripts/check-390.mjs` on its own build: the grid pages must read 390/390.
-3. **By 17:00 UTC on 22 December, landings 10 and 14 must be on main**, or these four new tables must be set aside from
+3. **By 17:00 UTC on 22 December, landings 10, 14 and 15 must be on main**, or these twelve new tables must be set aside from
    `warehouse/output` of the main checkout first: `queue_outcomes_annual`, `home_solar_net_metering_annual`,
-   `eia_uranium_supply_annual`, `eia_biofuels_supply_monthly`. A table the coverage rules do not know stops the nightly run.
-4. After landing 14: pull the main checkout; then the live-set load with the IEA prune (`load.py --prune --dry-run` first: it refuses while this machine's
+   `eia_uranium_supply_annual`, `eia_biofuels_supply_monthly`, and landing 15's eight: `eia_net_metering_monthly`,
+   `eia_small_scale_solar_monthly`, `interconnection_phases_annual`, `caiso_curtailment_causes_monthly`,
+   `census_wood_pellet_exports_monthly`, `us_lng_capacity_annual`, `crude_price_gap_monthly`, `epa_rin_prices_weekly`. A table the coverage rules do not know stops the nightly run.
+4. After landing 15: pull the main checkout; then the live-set load with the IEA prune (`load.py --prune --dry-run` first: it refuses while this machine's
    tables are not the ones coverage describes; `runs/c900/sources_diff.py` must show the IEA row as the only extra); then
    `warehouse/thesis/warehouse_catalog.csv.gz` (`runs/c905/dump_catalog.py`).
 5. The oil reserve (Part 1, item 1) on or after 23 December.
@@ -121,3 +125,12 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 02:22 **The nightly task registered again** (ruling 24): stopped after 20 hours, waits 4 hours for the data lock, not 1.
   Its start stays 09:00 local, 17:00 UTC: the script's own default is 10:00, so it was run with `-At 09:00`. The task as it
   was is kept on this machine (`runs/c970/task_before.xml`).
+- 03:25 **Landing 4 merged** (`1e3675cc0a`), Vercel `success` 03:28:51, after snapshot 03:29:20: **0 differences in 29 pages**.
+  03:28 gate 5 passed (0, 0, 0); 03:30 landing 5 pushed, gate 6 started.
+- 03:50 **Row C975-7** (landing 15, session 30023): eight new tables and two read further, written under the data lock from
+  window 2's own saved files, so no publisher was asked twice; two requests to EIA for the capacity factors of fossil plants,
+  which had not been read. Every figure equals window 2's trial. Validator 0 on all ten; draft counts on Redivis equal the
+  tables, nothing released. The request header that named the project's address is not sent. `caiso_midday_exports` is row
+  C975-3, held by its window, and stays out; the test class that reads the unlanded tool stays with C975-6.
+- 03:50 548 test files that name a changed file were run: two failures. One was real (the curtailment causes' license line did
+  not say "public"), mended and rebuilt with the same rows. The other reads a copy an old build left in this folder.

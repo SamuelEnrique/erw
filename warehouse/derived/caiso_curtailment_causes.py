@@ -103,7 +103,7 @@ def main(argv=None):
             f"Source: {SOURCE} ERW derived table ({METHOD}), {METHOD_URL}",
             "Source: caiso:renewable_curtailment California ISO, daily renewable reports, https://www.caiso.com/library/daily-renewable-reports",
             f"Derived from: {INPUT}",
-            "License: as iso_curtailment_monthly (CAISO, public figures with attribution).",
+            "License: public, as iso_curtailment_monthly (CAISO's public figures, with attribution).",
         ]
         ip.write_snapshot(frame(rows, retrieved), NAME, header, log, ip.SERIES_COLS)
         ip.update_sources([dict(source=SOURCE, publisher="Energy Research Warehouse (ERW), derived",
