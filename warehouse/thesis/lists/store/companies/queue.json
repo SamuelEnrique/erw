@@ -1424,23 +1424,23 @@
     "publisher": "Genstar Capital (a seller of Enverus)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue 1",
+     "by": "second reader, queue 3",
      "day": "2026-12-22"
     }
    },
    "owner": {
-    "value": "Blackstone, whose backing over the last year its chief executive names; the size of the stake is not given",
+    "value": "Blackstone, whose private equity funds agreed on 6 August 2025 to buy it from Hellman & Friedman and Genstar Capital",
     "pages": [
-     "https://www.prnewswire.com/news-releases/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software-302969294.html"
+     "https://www.gencap.com/blackstone-announces-agreement-to-acquire-enverus/"
     ],
-    "said": "\"Over the last three years and specifically in the last year with the backing of Blackstone, acquisitions that continue to enhance energy performance",
-    "publisher": "Enverus",
+    "said": "AUGUST 6, 2025 ... private equity funds affiliated with Blackstone (\"Blackstone\") have entered into a definitive agreement to acquire Enverus, a premier data analytics energy intelligence platform, from Hellman & Friedman and Genstar Capital.",
+    "publisher": "Genstar Capital (a seller of Enverus)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue 1",
+     "by": "second reader, queue 3",
      "day": "2026-12-22"
     },
-    "as": "investors"
+    "as": "owner"
    },
    "round": {
     "applies": false,
@@ -1457,7 +1457,7 @@
     "publisher": "Enverus",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue 1",
+     "by": "second reader, queue 3",
      "day": "2026-12-22"
     },
     "as_of": "2026-12-16"
