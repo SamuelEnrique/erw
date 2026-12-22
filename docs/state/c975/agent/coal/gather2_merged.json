@@ -1,0 +1,30 @@
+{
+ "kept": 53,
+ "dropped": [
+  {
+   "id": "e5",
+   "claim": "on 2026-07-26: Omnis Pleasants, owner of the 1,278 MW Pleasants coal plant in West Virginia, filed for Chapter 11 protection to support a sale of the plant.",
+   "mark": "wrong",
+   "why": "The page is a release of 27 July 2026 that says only that Pleasants 'has filed' and gives no day; the petition date of 26 July 2026 is true but stands on another page, https://cases.stretto.com/pleasantspowerstation."
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Omnis Pleasants, owner of the 1,278 MW Pleasants coal plant in West Virginia, filed for Chapter 11 protection to support a sale of the plant.\" is still open as of 2026-12-22: The case is before the bankruptcy court in Delaware, No. 26-11169. The claims agent lists 30 November 2026 as the last day for general claims and 22 January 2027 for those of governments; a hearing set for 18 December 2026 was cancelled.",
+   "mark": "wrong",
+   "why": "Overtaken: on 18 November 2026 the bankruptcy court approved the sale of the plant to Pleasants Power Generation, a company of Rockland Capital, for a base price of USD 422 million, and closing waits on regulators (https://www.theintelligencer.net/news/community/2026/11/former-pleasants-power-plant-has-potential-buyer-2/)."
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"Colorado regulators let Comanche Unit 2, 330 MW, run through 2026, past its closing date of 31 December 2025.\" is still open as of 2026-02-25: Xcel's annual report lists the unit among its approved early retirements for 2026.",
+   "mark": "wrong",
+   "why": "Overtaken: a later page of 7 November 2026 says Xcel and others have put a settlement before the Colorado commission that would let Comanche 2 run through 2027, with a way to ask for longer (https://www.kunc.org/news/2026-11-07/how-long-should-xcel-keep-this-coal-plant-running); no decision on it was found."
+  },
+  {
+   "id": "e24",
+   "claim": "on 2026-05-18: Babcock & Wilcox, which supplies boilers and emission controls to coal plants, sold 12.4 million new shares to the public and received USD 218.2 million.",
+   "mark": "wrong",
+   "why": "The page has the share sale, the 12.4 million shares and the USD 218.2 million, but the word coal is nowhere on it: it speaks of steam-generating and environmental equipment and emissions control for industrial, utility and other customers."
+  }
+ ],
+ "pointers": []
+}

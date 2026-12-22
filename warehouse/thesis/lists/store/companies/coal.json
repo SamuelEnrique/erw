@@ -497,7 +497,7 @@
     "publisher": "Vistra",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, coal 1",
+     "by": "second reader, coal 2",
      "day": "2026-12-22"
     },
     "ticker": "NYSE: VST"
@@ -513,19 +513,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Power producer that lists four coal plants in Illinois and Ohio with expected coal retirement dates, 3,928 MW in all: Baldwin, Kincaid, Miami Fort and Newton, going between mid 2027 and early 2028.",
+    "value": "Power producer that lists four coal plants in Illinois and Ohio with expected coal retirement dates, 3,928 MW in all: Baldwin, Kincaid and Newton in 2027 and Miami Fort by early 2028. It means to turn Miami Fort to gas and is studying the same for the other three.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm"
     ],
-    "said": "Facility Location ISO/RTO Fuel Type Net Capacity (MW) Expected Coal Retirement Date Segment Baldwin Baldwin, IL MISO Coal 1,185 By the end of 2027 (a) East Kincaid Kincaid, IL PJM Coal 1,108 By the middle of 2027 (a) East Miami Fort North Bend, OH PJM Coal 1,020 By early 2028 East Newton Newton, IL MISO Coal 615 By the end of 2027 (a) East Total 3,928 ____________ (a)Expected retirement dates may change if economic or other conditions dictate, or if we are required to continue running the plants for grid reliability reasons.",
+    "said": "Miami Fort North Bend, OH PJM Coal 1,020 By early 2028 East Newton Newton, IL MISO Coal 615 By the end of 2027 (a) East Total 3,928 ... The Company also intends to repower Miami Fort as a gas-fueled facility upon its retirement as a coal-fueled facility. We are currently evaluating the feasibility of repowering the other coal-fueled facilities with expected retirement dates in 2027 to gas-fueled facilities.",
     "publisher": "Vistra",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, coal 1",
+     "by": "second reader, coal 2",
      "day": "2026-12-22"
     },
-    "as_of": "2026-09-30",
-    "part": "Independent coal plant owners"
+    "as_of": "2026-09-30"
    }
   },
   {
@@ -1037,7 +1036,7 @@
     "publisher": "Babcock & Wilcox",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, coal 1",
+     "by": "second reader, coal 2",
      "day": "2026-12-22"
     },
     "ticker": "NYSE: BW"
@@ -1053,19 +1052,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Supplier of emission controls and energy technology, coal included, to electric utilities, with aftermarket services that keep existing power plants running.",
+    "value": "Maker of boilers and emission controls for power plants; its supercritical boilers are the ones chosen for the planned 1,600 MW TerraSpark coal plant in West Virginia.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1630805/000163080526000018/bw-20251231.htm"
+     "https://www.energy.gov/hgeo/project-selections-broad-agency-announcement-de-foa-0003605-restoring-reliability-coal-0"
     ],
-    "said": "providing diversified energy and emissions control solutions to a broad range of industrial, electrical utility, municipal and other customers. We support global energy needs and baseload power demand by providing advanced technologies that utilize coal, natural gas, hydrogen, waste and biomass to produce energy, environmental solutions and carbon capture systems. Our proven platforms help utilities, data centers, oil and gas, and other industries meet rising demand, while our comprehensive aftermarket services keep existing power plants operating efficiently.",
-    "publisher": "Babcock & Wilcox",
+    "said": "a proposed greenfield 1,600 MW (target gross) next-generation coal-fired power plant ... The power plant will integrate state-of-the-art emission controls with Babcock & Wilcox supercritical boilers",
+    "publisher": "US Department of Energy",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, coal 1",
+     "by": "second reader, coal 2",
      "day": "2026-12-22"
     },
-    "as_of": "2025-12-31",
-    "part": "Plant equipment, upkeep and emission controls"
+    "as_of": "2026-10-05"
    }
   },
   {
