@@ -29,7 +29,7 @@ or four editor's passes have been made on the report. Versions are `docs/state/c
 
 | Niche | Before part E | Pass 1 | Pass 2 | Pass 3 | Pass 4 | Now |
 |---|---|---|---|---|---|---|
-| EV fast charging | written: 7, 7 | edited 22:06 (`ev_agent2.md`); two readers running since 22:07 | | | | `ev_agent2.md`, readers' copy `blind/ev_p1.md` |
+| EV fast charging | written: 7, 7 | edited 22:06 (`ev_agent2.md`): 8, 7 (30 searches each) | editor running since 22:15 (`ev_agent3.md`) | | | `ev_agent2.md`, readers' copy `blind/ev_p1.md` |
 | Geothermal | written: 7, 7 | edited 22:01 (`geo_agent2.md`): **8, 8** (30 searches each); two confirming readers running since 22:10 | narrow mend of what the two named, running since 22:10 (`geo_agent3.md`) | | | `geo_agent2.md`, readers' copy `blind/geo_p1.md` |
 | Home solar | written: 8, 7; pass 1: 7, 7 | (made before) | edited 22:07 (`homesolar_agent3.md`): 7, 7 (33 and 36 searches) | editor running since 22:15 (`homesolar_agent4.md`) | | `homesolar_agent3.md`, readers' copy `blind/homesolar_p2.md` |
 | Wood pellets | written: 8, 7; pass 1: 7, 7; pass 2: 7, 7 | (made before) | (made before) | editor running since 21:31 | | `pellets_agent4.md` being written |
@@ -118,3 +118,4 @@ Part F: `docs/reviews/review-2026-12-22-thesis-offer.md`, not yet written. Its t
 | 22:07 | 36076 | Part E. Home solar's second editor's pass done (138,244 tokens, 42 minutes, 29 searches); two fresh readers started on it. Six readers now reading: geothermal, EV fast charging and home solar |
 | 22:10 | 36077 | Part E. Geothermal after its first editor's pass, two readers alone with 30 searches each: 8 and 8, no blocking fault, no wrong row in 45. Two confirming readers started on the same version, and a narrow mend of what the two named (as with LNG's fourth version) |
 | 22:15 | 36078 | Part E. Home solar after its second editor's pass, two readers alone: 7 and 7 (33 and 36 searches; no blocking fault; both found on other hosts what the report says could not be opened). Its third editor started. EV fast charging after its first pass: the first reader 8 |
+| 22:15 | 36079 | Part E. EV fast charging after its first editor's pass, two readers alone: 8 and 7 (30 searches each; no blocking fault; every status right). Its second editor started |
