@@ -1,0 +1,230 @@
+{
+ "by": "second reader, queue 2",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "wrong",
+   "why": "The page says the notice kept the Five Percent Safe Harbor for solar projects of no more than 1.5 megawatts and removed it for all wind and most solar; the claim says it was removed without that exception. The rest (the day, arbitrary and capricious, vacated in full, sent back) is right."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": "Note: Clifford Chance's briefing of 4 September 2026 says the government's 60 days to appeal ended on 5 August with no notice of appeal filed; no later appeal or new IRS notice was found."
+  },
+  "e2": {
+   "mark": "right",
+   "why": "Note: the page is of 6 June 2026, before the deadline; the Clifford Chance briefing of 4 September 2026 states the same rule after it."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": "Note: FERC accepted the process subject to condition; that the charge is published before each year's requests stands in the commissioner's concurrence attached to the order."
+  },
+  "e3.state": {
+   "mark": "wrong",
+   "why": "Out of date: the page is of 29 June 2026, and SPP's own pages now say its board authorized construction notices for the 2026 plan and transition study portfolio on 17 November 2026 (spp.org/engineering/transmission-planning/integrated-transmission-planning/) and list an official posting of the GRID-C rates (spp.org/engineering/consolidated-planning-process/; the rates file itself could not be read)."
+  },
+  "e4": {
+   "mark": "right",
+   "why": "Note: the bill's text gives no day; 3 December 2026 is on the White House page."
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": "Note: the bill's text gives no day; 3 December 2026 is on the White House page."
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "wrong",
+   "why": "The page says only that 32 BPA requests returned to active status in the data; it does not say that they are among the 58 that left in August, so 'part of the exit was undone' is not on the page. The same issue counts 9 further BPA withdrawals, 3.07 GW, which the claim leaves out."
+  },
+  "e7": {
+   "mark": "right",
+   "why": "Note: the notice says customers had been told informally on 15 July 2026 that no restudy was needed; its own news of 1 September is a two-week delay of the updated reports, to 25 September."
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": "Note: the issue of 2 December 2026 is the latest in the newsletter's archive on 22 December."
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": "Note: the page says about 100 MISO requests (18 GW) were set to 0 MW since mid-November, without which the total would have grown."
+  },
+  "e10": {
+   "mark": "wrong",
+   "why": "The page calls E Source a 'utilities-focused portfolio company', a firm that serves utilities, not 'a utilities company'. The rest (the day, the buyer, the owner, 2017, no price, the growth of the queues) is right."
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": "Note: no request for rehearing was found by a search."
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "wrong",
+   "why": "Out of date: the page is of July 2025, and Cluster 15 has shrunk since. CAISO posted on 17 December 2025 that a restudy was required, and GridTracker's issue of 29 July 2026 counts about 11.6 GW of exits from the cluster over two periods (newsletter.interconnection.fyi/p/queue-update-load-cluster-studies). The count of 145 itself is right for the start of the study."
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "wrong",
+   "why": "The rule does name an amount for Batch Zero loads: under (h)(3) such a load must sign the standard agreement by subsection (f), whose security is the greater of USD 50,000 per MW of contracted peak demand and the upgrade costs the batch zero study allots to it. Only the 20% and 50% shares work on what was posted under the Planning Guide. The 50% class (Planning Guide 9.2.1.1(1)(f)) is also not 'committed by its security' alone: ERCOT's sheet asks for site control, approvals and contractor contracts too."
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": "Note: the results are as of 10 December 2026, shown on 17 December."
+  },
+  "e19": {
+   "mark": "wrong",
+   "why": "The amounts are right, but the page does not say these loads count as committed because of the security they posted: the sheet asks a load of this class (Planning Guide 9.2.1.1(1)(f)) to show site control, discretionary approvals, signed general and substation contractor contracts and paid direct connection costs as well as security."
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

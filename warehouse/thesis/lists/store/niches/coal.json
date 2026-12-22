@@ -1,0 +1,67 @@
+{
+ "key": "coal",
+ "name": "US coal power plants and the orders that keep them open",
+ "names": [
+  "coal-fired power plants",
+  "coal plant retirements and delays",
+  "DOE 202(c) orders for coal plants",
+  "US coal fleet",
+  "coal plant life extension"
+ ],
+ "question": "How much coal power capacity is still in operation in the US, and how hard is it being run?",
+ "built": "2026-12-22",
+ "own": [
+  {
+   "id": "erw:eia_capacity_factors_annual|eia_epa_cf:coal:all|time_adjusted_capacity",
+   "title": "US coal power capacity in operation, average over the year (EIA)",
+   "measure": "coal power capacity in operation",
+   "what": "The summer generating capacity, in megawatts, of the coal units at US utility-scale power plants that were in operation, averaged over the months of the year."
+  },
+  {
+   "id": "erw:eia_capacity_factors_annual|eia_epa_cf:coal:all|capacity_factor",
+   "title": "US coal power plant capacity factor in the year (EIA)",
+   "measure": "coal power capacity factor",
+   "what": "The electricity US utility-scale coal units made in the year as a share of what they would have made at full output all year."
+  },
+  {
+   "id": "erw:state_generation_mix_monthly|eia:US|net_generation_coal_mwh",
+   "title": "US electricity generated from coal in the month (EIA)",
+   "measure": "electricity generated from coal",
+   "what": "The net electricity, in megawatt-hours, made from coal in the month at US utility-scale power plants in all sectors."
+  },
+  {
+   "id": "erw:eia_capacity_factors_monthly|eia_epa_cf:coal:all|time_adjusted_capacity",
+   "title": "US coal power capacity in operation in the month (EIA)",
+   "measure": "coal power capacity in operation",
+   "what": "The summer generating capacity, in megawatts, of the coal units at US utility-scale power plants that were in operation for the whole month."
+  },
+  {
+   "id": "erw:eia_capacity_factors_monthly|eia_epa_cf:coal:all|capacity_factor",
+   "title": "US coal power plant capacity factor in the month (EIA)",
+   "measure": "coal power capacity factor",
+   "what": "The electricity US utility-scale coal units made in the month as a share of what they would have made at full output all month."
+  }
+ ],
+ "near": [
+  {
+   "id": "erw:eia_heat_rates_annual|eia_epa_heat_rate:coal|heat_rate",
+   "measure": "The fuel heat US coal plants burn for each megawatt-hour they make, a year: how efficient the plants are, not how many stay open.",
+   "what": "The fuel heat US coal plants burn for each megawatt-hour they make, a year: how efficient the plants are, not how many stay open."
+  },
+  {
+   "id": "erw:eia_primary_energy_monthly|eia:CLTCBUS|consumption",
+   "measure": "All coal consumed in the US in the month, in trillion Btu: wider than power plants, since it includes industry.",
+   "what": "All coal consumed in the US in the month, in trillion Btu: wider than power plants, since it includes industry."
+  },
+  {
+   "id": "erw:onrr_production_monthly|onrr_production:federal:onshore:coal|production",
+   "measure": "Coal mined on federal lands in the month, in short tons: part of the supply, and not all of it goes to US power plants.",
+   "what": "Coal mined on federal lands in the month, in short tons: part of the supply, and not all of it goes to US power plants."
+  },
+  {
+   "id": "erw:frb_utility_output_monthly|frb_g17:N221112|production",
+   "measure": "The Federal Reserve's index of electricity output from all fossil fuels: coal and gas together.",
+   "what": "The Federal Reserve's index of electricity output from all fossil fuels: coal and gas together."
+  }
+ ]
+}

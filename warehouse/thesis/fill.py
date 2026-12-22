@@ -336,9 +336,10 @@ def pointed_at(e, year):
     day = re.match(r"(20\d\d-\d\d(?:-\d\d)?)[:,]?\s+", gap)
     words_ = gap[day.end():] if day else gap
     if words_:
-        for o in events:
-            if str(o["what"]).startswith(words_[:60]) and (not day or str(o["date"]) == day.group(1)):
-                return o
+        named = [o for o in events if str(o["what"]).startswith(words_[:60]) and (not day or str(o["date"]) == day.group(1))]
+        if named:      # two events may open alike (crude, 22 December: the bank's loan of April and its raise of October): the most words, then the day
+            alike = lambda o: len(os.path.commonprefix([str(o["what"]), words_]))      # noqa: E731
+            return max(named, key=lambda o: (alike(o), str(o["date"]) == str(e.get("date"))))
     return next((o for o in events if o["date"] == e.get("date") and o["what"].lower()[:60] == str(e.get("what") or "").lower()[:60]), None)
 
 

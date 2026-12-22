@@ -1,0 +1,24 @@
+{
+ "kept": 53,
+ "dropped": [
+  {
+   "id": "c1.round",
+   "claim": "Maas Energy Works: its latest funding round is Preferred equity in its affiliates, with more put in during 2023, about USD 200 million committed, 2022-10, from Stonepeak",
+   "mark": "wrong",
+   "why": "The page bears out Stonepeak's preferred equity of October 2022 (about USD 200 million committed, more put in during 2023), but it is a report of August 2024 and the round is not shown to be the latest: Clean Energy Fuels' 10-Q of 5 November 2026 (https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm) says it signed a joint development agreement with Maas on 8 May 2024, contemplates up to USD 132.0 million of equity in dairy projects Maas manages, and paid in USD 12.0 million in 2025 and USD 36.0 million in the first nine months of 2026."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-07-31: Compressed natural gas at the pump was cheaper than diesel by USD 1.36 for the energy of a gallon of diesel on average across the United States in July 2026, by the prices the Energy Department's coalitions reported. The gap ran from USD 0.56 in New England to USD 2.12 on the West Coast. The report counts all compressed gas, RNG or not.",
+   "mark": "wrong",
+   "why": "The July 2026 prices and gaps (USD 1.36, USD 0.56, USD 2.12) are as the page gives them, but the last sentence, that the report counts all compressed gas, RNG or not, is not on the page: it never mentions RNG or where the gas comes from."
+  },
+  {
+   "id": "e25",
+   "claim": "on 2026-08-06: Waga Energy and Casella Waste Systems started an RNG plant at the Hyland landfill in Angelica, New York, that can make up to 610,000 MMBtu (million British thermal units) a year.",
+   "mark": "wrong",
+   "why": "The plant did not start on 2026-08-06: that is the day of Waga's own release, which says the facility has been turning gas into RNG 'since operations began', and Casella had announced the same start on 28 July 2026 (https://finviz.com/news/373665/casella-waste-systems-and-waga-energy-announce-start-of-operations-of-rng-facility-at-hyland-landfill); the plant, the place and the 610,000 MMBtu are right."
+  }
+ ],
+ "pointers": []
+}

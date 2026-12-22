@@ -2131,6 +2131,70 @@
    }
   },
   {
+   "date": "2026-10-20",
+   "what": "The Japan Bank for International Cooperation, Japan's state bank, raised the ceiling of its loan to Japan Invest 2 LLC, a US company set up with the bank's equity, from about USD 138 million to about USD 283 million. With private banks lending beside it the whole comes to about USD 850 million. It pays for more investment in the crude export project that the bank described on 1 May 2026, under the strategic investment initiative of the United States and Japan.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Japan Bank for International Cooperation, Japan Invest 2 LLC, Nippon Export and Investment Insurance",
+   "sources": [
+    {
+     "url": "https://www.jbic.go.jp/en/information/press/press-2026/press_00100.html",
+     "title": "Financing for Crude Oil Transportation and Export Infrastructure Project in United States: Supporting Additional Investment for Project",
+     "page_age": "",
+     "passages": [
+      "increased on October 20 the maximum amount of financing available under its loan agreement with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC, to approximately USD283 million (from approximately USD138 million*1). The loan is co-financed with private financial institutions, bringing the total co-financing amount to approximately USD850 million. ... a crude oil transportation and export infrastructure project*2 for industrial use, under the Strategic Investment Initiative ... This loan corresponds to the additional investment for this project. ... For an overview of the project, see Press Release on May 1, 2026."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude_v17",
+      "day": "2026-12-22"
+     }
+    },
+    {
+     "url": "https://www.jbic.go.jp/en/information/press/press-2026/press_00016.html",
+     "title": "Financing for Crude Oil Transportation and Export Infrastructure Project in United States, 1 May 2026",
+     "page_age": "",
+     "passages": [
+      "signed on April 17 a loan agreement amounting to approximately USD104 million with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC. The loan is co-financed with private financial institutions, bringing the total co-financing amount to approximately USD313 million. ... This project constitutes one of the first batch of projects under the Strategic Investment Initiative ... This loan corresponds to the initial investment for this project. This project will develop a crude oil export terminal in deep waters off the coast of Texas, capable of directly berthing and loading very large crude carriers (VLCCs)."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude_v17",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "increased on October 20 the maximum amount of financing available under its loan agreement with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC, to approximately USD283 million (from approximately USD138 million*1). The loan is co-financed with private financial institutions, bringing the total co-financing amount to approximately USD850 million. ... a crude oil transportation and export infrastructure project*2 for industrial use, under the Strategic Investment Initiative ... This loan corresponds to the additional investment for this project. ... For an overview of the project, see Press Release on May 1, 2026.",
+   "checked": {
+    "by": "second reader, crude_v17",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-13",
+    "what": "The bank says the loan is raised in step with the project's progress.",
+    "pages": [
+     "https://www.jbic.go.jp/en/information/press/press-2026/press_00100.html"
+    ],
+    "said": "November 13, 2026 ... The loan amount will be increased in line with the progress of the project.",
+    "publisher": "Japan Bank for International Cooperation",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v17",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-10-16",
    "what": "International Seaways agreed to buy Bruton Limited, a shipowner listed in Oslo with 4 new very large crude carriers, in deals that value it at about USD 370 million. About 96% of the price was to be paid in some 3.12 million of its own shares, 0.0519 for each Bruton share, and the rest in cash.",
    "kind": "acquisition or merger",
@@ -3553,21 +3617,6 @@
       "by": "second reader, crude 2",
       "day": "2026-12-22"
      }
-    },
-    {
-     "url": "https://www.jbic.go.jp/en/information/press/press-2026/press_00100.html",
-     "title": "Financing for Crude Oil Transportation and Export Infrastructure Project in United States: Supporting Additional Investment for Project",
-     "page_age": "",
-     "passages": [
-      "increased on October 20 the maximum amount of financing available under its loan agreement with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC, to approximately USD283 million (from approximately USD138 million*1). The loan is co-financed with private financial institutions, bringing the total co-financing amount to approximately USD850 million. ... a crude oil transportation and export infrastructure project*2 for industrial use, under the Strategic Investment Initiative ... This loan corresponds to the additional investment for this project. ... For an overview of the project, see Press Release on May 1, 2026."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, crude_v17",
-      "day": "2026-12-22"
-     }
     }
    ],
    "found_by": "chain 975",
@@ -3592,55 +3641,6 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, crude 2",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
-   "date": "2026-04-17",
-   "what": "The Japan Bank for International Cooperation, Japan's state bank, signed a loan of about USD 104 million to Japan Invest 2 LLC, a US company set up with the bank's equity, for its first investment in a crude export terminal to be built in deep water off Texas, able to load very large crude carriers; with private banks' lending the whole came to about USD 313 million. The bank does not name the terminal.",
-   "kind": "private round or project finance",
-   "rank": 1,
-   "parties": "Japan Bank for International Cooperation, Japan Invest 2 LLC, Nippon Export and Investment Insurance",
-   "sources": [
-    {
-     "url": "https://www.jbic.go.jp/en/information/press/press-2026/press_00016.html",
-     "title": "Financing for Crude Oil Transportation and Export Infrastructure Project in United States, 1 May 2026",
-     "page_age": "",
-     "passages": [
-      "signed on April 17 a loan agreement amounting to approximately USD104 million with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC. The loan is co-financed with private financial institutions, bringing the total co-financing amount to approximately USD313 million. ... This loan corresponds to the initial investment for this project. ... This project will develop a crude oil export terminal in deep waters off the coast of Texas, capable of directly berthing and loading very large crude carriers (VLCCs)."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, crude_v9",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "signed on April 17 a loan agreement amounting to approximately USD104 million with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC. The loan is co-financed with private financial institutions, bringing the total co-financing amount to approximately USD313 million. ... This loan corresponds to the initial investment for this project. ... This project will develop a crude oil export terminal in deep waters off the coast of Texas, capable of directly berthing and loading very large crude carriers (VLCCs).",
-   "checked": {
-    "by": "second reader, crude_v9",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "followed",
-    "date": "2026-10-20",
-    "what": "The loan's ceiling was raised in steps, last on 20 October 2026, from about USD 138 million to about USD 283 million, and the co-financing to about USD 850 million.",
-    "pages": [
-     "https://www.jbic.go.jp/en/information/press/press-2026/press_00100.html"
-    ],
-    "said": "increased on October 20 the maximum amount of financing available under its loan agreement with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC, to approximately USD283 million (from approximately USD138 million*1). The loan is co-financed with private financial institutions, bringing the total co-financing amount to approximately USD850 million.",
-    "publisher": "Japan Bank for International Cooperation",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, crude_v9",
      "day": "2026-12-22"
     }
    }

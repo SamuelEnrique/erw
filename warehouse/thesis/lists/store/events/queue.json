@@ -356,7 +356,7 @@
   },
   {
    "date": "2026-12-03",
-   "what": "The Bipartisan American Affordability and Jobs Act of 2026 orders penalties for projects that leave the queue of a regional grid organization late. Section 2106 has the Federal Energy Regulatory Commission (FERC) issue a rule within 18 months under which each regional grid organization studies new connections with a single decision point, security that is not refunded, and penalties for withdrawing once the full cost is known that are high enough to deter speculative projects. FERC may find that an organization's present process already complies.",
+   "what": "The Bipartisan American Affordability and Jobs Act of 2026 orders penalties for projects that leave the queue of a regional grid organization late, and a fee known in advance. Section 2106 has the Federal Energy Regulatory Commission (FERC) issue a rule within 18 months. Each organization is then to publish a fixed fee per megawatt for each planned connection point, study projects with a single decision point and security that is not refunded, and charge those that withdraw once their full cost is known enough to deter speculative projects. The new process must be filed within two years of the act. FERC may find that an organization's present process already complies.",
    "kind": "law, tax guidance or tariff",
    "rank": 1,
    "parties": "U.S. Congress; Federal Energy Regulatory Commission",
@@ -366,13 +366,13 @@
      "title": "H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026, as enrolled: section 2106",
      "page_age": "",
      "passages": [
-      "SEC. 2106. CONSOLIDATED PLANNING PROCESS. ... Not later than 18 months after the date of enactment ... the Federal Energy Regulatory Commission ... shall issue a rule requiring each Transmission Organization to file ... a single decision point; ... meaningful and nonrefundable financial security; and ... withdrawal penalties after the determination of total costs of interconnection ... that are sufficient to deter speculative projects ... Nothing in this section prevents the Commission from finding-- ... that the current generator interconnection and regional transmission planning processes are compliant with the rule"
+      "SEC. 2106. CONSOLIDATED PLANNING PROCESS. ... Not later than 18 months after the date of enactment ... shall issue a rule requiring each Transmission Organization to file ... an upfront, fixed, subregional, per-megawatt fee for each planned generation and storage interconnection location ... a single decision point; ... meaningful and nonrefundable financial security; and ... withdrawal penalties after the determination of total costs of interconnection and any limitations from contingencies are provided to the customer that are sufficient to deter speculative projects ... filed with the Commission not later than 2 years after the date of enactment ... Nothing in this section prevents the Commission from finding-- ... that the current generator interconnection and regional transmission planning processes are compliant with the rule"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, queue_v14",
+      "by": "second reader, queue 2",
       "day": "2026-12-22"
      }
     }
@@ -382,9 +382,9 @@
    "day": "2026-12-22",
    "law": true,
    "read": "2026-12-22",
-   "said": "SEC. 2106. CONSOLIDATED PLANNING PROCESS. ... Not later than 18 months after the date of enactment ... the Federal Energy Regulatory Commission ... shall issue a rule requiring each Transmission Organization to file ... a single decision point; ... meaningful and nonrefundable financial security; and ... withdrawal penalties after the determination of total costs of interconnection ... that are sufficient to deter speculative projects ... Nothing in this section prevents the Commission from finding-- ... that the current generator interconnection and regional transmission planning processes are compliant with the rule",
+   "said": "SEC. 2106. CONSOLIDATED PLANNING PROCESS. ... Not later than 18 months after the date of enactment ... shall issue a rule requiring each Transmission Organization to file ... an upfront, fixed, subregional, per-megawatt fee for each planned generation and storage interconnection location ... a single decision point; ... meaningful and nonrefundable financial security; and ... withdrawal penalties after the determination of total costs of interconnection and any limitations from contingencies are provided to the customer that are sufficient to deter speculative projects ... filed with the Commission not later than 2 years after the date of enactment ... Nothing in this section prevents the Commission from finding-- ... that the current generator interconnection and regional transmission planning processes are compliant with the rule",
    "checked": {
-    "by": "second reader, queue_v14",
+    "by": "second reader, queue 2",
     "day": "2026-12-22"
    },
    "state": {
@@ -398,7 +398,56 @@
     "publisher": "The White House",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_v14",
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "what": "Congress told FERC to start a rulemaking within one year that has transmission providers share and use, where fitting, computing tools such as automation and artificial intelligence to assess connection requests and speed up the studies. It is section 2110 of the act that also orders withdrawal penalties.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "U.S. Congress; Federal Energy Regulatory Commission",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+     "title": "H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026, as enrolled: section 2110",
+     "page_age": "",
+     "passages": [
+      "SEC. 2110. EXPEDITING GENERATOR INTERCONNECTION QUEUES. ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission shall initiate a rulemaking to revise the pro forma Large Generator Interconnection Procedures ... to require public utility transmission providers to share and employ, as appropriate, queue management practices with respect to the use of computing technologies, including artificial intelligence, machine learning, and automation, in evaluating and processing interconnection requests, in order to expedite study results"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "SEC. 2110. EXPEDITING GENERATOR INTERCONNECTION QUEUES. ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission shall initiate a rulemaking to revise the pro forma Large Generator Interconnection Procedures ... to require public utility transmission providers to share and employ, as appropriate, queue management practices with respect to the use of computing technologies, including artificial intelligence, machine learning, and automation, in evaluating and processing interconnection requests, in order to expedite study results",
+   "checked": {
+    "by": "second reader, queue 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-03",
+    "what": "The President signed the Act into law on 3 December 2026.",
+    "pages": [
+     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/"
+    ],
+    "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347",
+    "publisher": "The White House",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
      "day": "2026-12-22"
     }
    }
@@ -649,6 +698,55 @@
    }
   },
   {
+   "date": "2026-10-21",
+   "what": "PacifiCorp's window for its Cluster 6 closed. By GridTracker's report of 18 November 2026 the group held 100 active requests for about 15 GW, and 19 more, for roughly 1.9 GW, had withdrawn before they even appeared in the queue data. It is smaller than the clusters before it.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "PacifiCorp; GridTracker",
+   "sources": [
+    {
+     "url": "https://newsletter.interconnection.fyi/p/large-load-reform-on-the-horizon",
+     "title": "Large Load Reform on the Horizon, ERCOT's Queue Shuffle, and More",
+     "page_age": "",
+     "passages": [
+      "Nov 18, 2026 ... This cluster includes 100 active requests totaling about 15 GW, filed during the application window from Sep 10 to Oct 21. ... Cluster 6 is also smaller than PacifiCorp's previous clusters, and 19 of its requests (roughly 1.9 GW) had already withdrawn before appearing in the queue data."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Nov 18, 2026 ... This cluster includes 100 active requests totaling about 15 GW, filed during the application window from Sep 10 to Oct 21. ... Cluster 6 is also smaller than PacifiCorp's previous clusters, and 19 of its requests (roughly 1.9 GW) had already withdrawn before appearing in the queue data.",
+   "checked": {
+    "by": "second reader, queue 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-18",
+    "what": "The cluster was in PacifiCorp's queue, as GridTracker's report of 18 November 2026 shows.",
+    "pages": [
+     "https://newsletter.interconnection.fyi/p/large-load-reform-on-the-horizon"
+    ],
+    "said": "Nov 18, 2026 ... PacifiCorp posted requests from their generator interconnection Cluster 6. This cluster includes 100 active requests",
+    "publisher": "GridTracker (Interconnection.fyi)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-10-13",
    "what": "GridUnity, whose software manages requests to connect to the grid, said that it is investing an additional USD 100 million in its platform, supported by a USD 45 million matching grant from the U.S. Department of Energy.",
    "kind": "loan, guarantee, award or programme",
@@ -741,7 +839,7 @@
     "publisher": "ERCOT, filed at the Public Utility Commission of Texas",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue 1",
+     "by": "second reader, queue 2",
      "day": "2026-12-22"
     }
    }
@@ -926,7 +1024,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, queue_v5",
+      "by": "second reader, queue 2",
       "day": "2026-12-22"
      }
     }
@@ -938,21 +1036,70 @@
    "read": "2026-12-22",
    "said": "ORDER DENYING COMPLAINT (Issued September 24, 2026) ... Cycle 01 ... entitle the Applicant to only one opportunity to cure PJM's initial deficiency notice ... PJM found that Oklo's cure model only demonstrated that the 300 MW IBR (fuel cell) portion of the 750 MW facility would be stable, rather than showing that the entire 750 MW Project, including the nuclear and natural gas units would be stable.",
    "checked": {
-    "by": "second reader, queue_v5",
+    "by": "second reader, queue 2",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "final",
-    "date": "2026-09-24",
-    "what": "The removal stands. FERC said that Oklo can correct the faults and apply to PJM's Cycle 02, or consider PJM's Expedited Interconnection Track, a separate route open until 31 December 2027. Oklo told FERC that the track is not workable for the project.",
+    "is": "followed",
+    "date": "2026-11-06",
+    "what": "Oklo told its investors of the loss in its report for the third quarter of 2026. It calls the project an early-stage one in Virginia, separate from its application for a campus in Ohio.",
     "pages": [
-     "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260924-el26-101-000.PDF"
+     "https://www.sec.gov/Archives/edgar/data/1849056/000162828026071319/oklo-20260930.htm"
     ],
-    "said": "Oklo argues that the complaint in this docket is its only recourse because contrary to PJM's suggestion, PJM's EIT is not a viable alternative. ... While we deny the complaint, we note that Oklo can still cure the additional errors and submit the Project to PJM's Cycle 02. Alternatively, if Oklo is committed to moving forward with the Project expeditiously, Oklo may further consider the possibility of submitting the Project for consideration in PJM's EIT process, which is open until December 31, 2027.",
-    "publisher": "Federal Energy Regulatory Commission",
+    "said": "We have experienced an adverse outcome in this process. FERC denied our complaint challenging PJM Interconnection, L.L.C.'s (\"PJM\") withdrawal of an interconnection request for an early-stage potential project in Virginia. That proceeding concerned a request separate from the Ohio campus application. ... Date: November 6, 2026",
+    "publisher": "Oklo, filed at the Securities and Exchange Commission",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_v5",
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-19",
+   "what": "ERCOT's question sheet for loads still to be studied in Batch Zero puts the security each must have posted at USD 50,000 per MW of its peak demand.",
+   "kind": "market design or grid operator's rule",
+   "rank": 1,
+   "parties": "ERCOT",
+   "sources": [
+    {
+     "url": "https://www.ercot.com/files/docs/2026/09/18/RFI_Verification_Studied_Question_Reference_19092026.pdf",
+     "title": "ERCOT Eligibility Verification RFI, Load Type Studied, Question Reference Guide",
+     "page_age": "",
+     "passages": [
+      "Published 9/19/2026 ... it posted financial security for system upgrades equal to $50,000 per MW of its peak Demand in its most recent Load Commissioning Plan (LCP), as required by Planning Guide Section 9.2.1.2(1)(c)."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Published 9/19/2026 ... it posted financial security for system upgrades equal to $50,000 per MW of its peak Demand in its most recent Load Commissioning Plan (LCP), as required by Planning Guide Section 9.2.1.2(1)(c).",
+   "checked": {
+    "by": "second reader, queue 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-17",
+    "what": "After the check 136 loads of this kind qualified, asking for 107,296 MW, and 6 were disqualified.",
+    "pages": [
+     "https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf"
+    ],
+    "said": "December 17, 2026 ... Studied: 136 (40%) ... Studied: 107,296 (60%) ... Disqualified following verification: 18 Large Loads, 11,237 Peak MW (12 Base, 6 Studied)",
+    "publisher": "ERCOT",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
      "day": "2026-12-22"
     }
    }
@@ -1007,6 +1154,55 @@
    }
   },
   {
+   "date": "2026-09-01",
+   "what": "BPA said that the first phase of its transition study needs no second round. It had taken until 14 August 2026, more than four weeks longer than expected, to check the papers in which customers show again that they are ready to go on.",
+   "kind": "market design or grid operator's rule",
+   "rank": 2,
+   "parties": "Bonneville Power Administration",
+   "sources": [
+    {
+     "url": "https://www.bpa.gov/energy-and-services/transmission/notices/20260901-schedule-adjustment-for-issuance-of-updated-large-generator-interconnect",
+     "title": "Schedule adjustment for issuance of updated Large Generator Interconnection reports, 1 September 2026",
+     "page_age": "",
+     "passages": [
+      "a Cluster Re-Study of the Phase One Cluster Study is not needed. ... due to the high volume and complexity of the customer redemonstration cures and validations, this work was not completed until Aug. 14, more than four weeks later than expected."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "a Cluster Re-Study of the Phase One Cluster Study is not needed. ... due to the high volume and complexity of the customer redemonstration cures and validations, this work was not completed until Aug. 14, more than four weeks later than expected.",
+   "checked": {
+    "by": "second reader, queue 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "The transition group is now in the second phase of its study.",
+    "pages": [
+     "https://www.bpa.gov/energy-and-services/transmission/interconnection/large-generator-interconnection/transition-process"
+    ],
+    "said": "Current Status (Last Updated: 12/02/26) The Transition Cluster Study is currently in Phase Two.",
+    "publisher": "Bonneville Power Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-09",
    "what": "Under CAISO's present interconnection rules 37 requests were withdrawn in the fourth quarter of 2025, when the cluster study was finished for 145, its quarterly count shows. None left in the next quarter, 8 did in the second quarter of 2026, when the restudy was finished for 102, and 15 in the third. Another 25 had left in the second quarter of 2025, before any of these studies was finished.",
    "kind": "record or published count",
@@ -1057,7 +1253,7 @@
   },
   {
    "date": "2026-08-27",
-   "what": "GridTracker counted 55.5 GW of withdrawals in 179 projects over the two weeks to 21 August 2026, its second largest two-week total of the year to then. The Bonneville Power Administration's queue lost 24.7 GW in 58 projects and that of the Los Angeles Department of Water and Power 14.8 GW in 27. Of all 27 Los Angeles projects the utility itself, not the developer, withdrew 12, which usually means that a project missed a requirement. Part of the count is late record keeping: 24 of the 27 left between February and June.",
+   "what": "GridTracker counted 55.5 GW of withdrawals in 179 projects over the two weeks to 21 August 2026, its second largest two-week total of the year to then. The Bonneville Power Administration's queue lost 24.7 GW in 58 projects, all from its transition group, and that of the Los Angeles Department of Water and Power 14.8 GW in 27. Part of the count is late record keeping: 24 of the 27 left between February and June.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "GridTracker; Bonneville Power Administration; Los Angeles Department of Water and Power",
@@ -1067,13 +1263,13 @@
      "title": "Big Withdrawals in WECC, Batch Zero Pauses in TX, and more",
      "page_age": "",
      "passages": [
-      "Aug 27, 2026 ... Withdrawals: 55.5 GW (179 projects) ... Bonneville Power Administration (BPA) alone saw 24.7 GW of withdrawals across 58 projects. LADWP: 14.8 GW across 27 projects. ... the second largest two-week total we've seen so far in 2026. ... only three of its 27 withdrawals this period include withdrawal dates between August 8th and 21st. The remaining 24 range from February 25th through June 26th, which suggests this is a larger queue data update ... 12 were withdrawn by the transmission provider. Transmission provider-initiated withdrawals usually indicate a project didn't meet queue process milestones or requirements"
+      "Aug 27, 2026 ... Withdrawals: 55.5 GW (179 projects) ... Bonneville Power Administration (BPA) alone saw 24.7 GW of withdrawals across 58 projects. LADWP: 14.8 GW across 27 projects. ... the second largest two-week total we've seen so far in 2026. ... All 58 withdrawals are recorded as Transition Cluster projects. ... only three of its 27 withdrawals this period include withdrawal dates between August 8th and 21st. The remaining 24 range from February 25th through June 26th, which suggests this is a larger queue data update"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, queue_v11",
+      "by": "second reader, queue 2",
       "day": "2026-12-22"
      }
     }
@@ -1083,23 +1279,60 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "Aug 27, 2026 ... Withdrawals: 55.5 GW (179 projects) ... Bonneville Power Administration (BPA) alone saw 24.7 GW of withdrawals across 58 projects. LADWP: 14.8 GW across 27 projects. ... the second largest two-week total we've seen so far in 2026. ... only three of its 27 withdrawals this period include withdrawal dates between August 8th and 21st. The remaining 24 range from February 25th through June 26th, which suggests this is a larger queue data update ... 12 were withdrawn by the transmission provider. Transmission provider-initiated withdrawals usually indicate a project didn't meet queue process milestones or requirements",
+   "said": "Aug 27, 2026 ... Withdrawals: 55.5 GW (179 projects) ... Bonneville Power Administration (BPA) alone saw 24.7 GW of withdrawals across 58 projects. LADWP: 14.8 GW across 27 projects. ... the second largest two-week total we've seen so far in 2026. ... All 58 withdrawals are recorded as Transition Cluster projects. ... only three of its 27 withdrawals this period include withdrawal dates between August 8th and 21st. The remaining 24 range from February 25th through June 26th, which suggests this is a larger queue data update",
    "checked": {
-    "by": "second reader, queue_v11",
+    "by": "second reader, queue 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "not known"
+   }
+  },
+  {
+   "date": "2026-08-12",
+   "what": "The national interconnection queue passed 2 terawatts (TW) again, but because of a listing and not of new growth: PJM's first cycle under its reformed process entered GridTracker's data at once. The total stood at 2.01 TW in 9,068 projects, against 1.79 TW in 8,335 two weeks before.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "GridTracker; PJM Interconnection",
+   "sources": [
+    {
+     "url": "https://newsletter.interconnection.fyi/p/queue-update-pjms-cycle-1-is-in-large",
+     "title": "Queue Update: PJM's Cycle 1 Is In",
+     "page_age": "",
+     "passages": [
+      "Aug 12, 2026 ... With PJM's first reformed cycle (C01) now reflected in the data, we are back to over that threshold at 2.01 TW of active queue capacity across 9,068 projects, up from 1.79 TW across 8,335 projects last period."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Aug 12, 2026 ... With PJM's first reformed cycle (C01) now reflected in the data, we are back to over that threshold at 2.01 TW of active queue capacity across 9,068 projects, up from 1.79 TW across 8,335 projects last period.",
+   "checked": {
+    "by": "second reader, queue 2",
     "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
-    "date": "2026-10-07",
-    "what": "After two quieter periods of 5 to 6 GW each, about 30 GW left in the two weeks that GridTracker reported on 7 October 2026. PJM's queue accounted for most of it.",
+    "date": "2026-12-02",
+    "what": "The total has hardly moved since: about 2.00 TW in 8,771 projects on 2 December 2026.",
     "pages": [
-     "https://newsletter.interconnection.fyi/p/queue-update"
+     "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew"
     ],
-    "said": "Oct 07, 2026 ... This period saw the most withdrawals since mid-August. About 30 GW left the queues and about 17 GW entered ... The two prior periods each saw only between 5 and 6 GW of withdrawals. ... PJM accounts for about 21 GW of withdrawals",
+    "said": "Dec 02, 2026 ... The active queue sits at about 2.00 TW across 8,771 projects, down slightly from 2.01 TW in our last issue.",
     "publisher": "GridTracker (Interconnection.fyi)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_v11",
+     "by": "second reader, queue 2",
      "day": "2026-12-22"
     }
    }
@@ -1302,23 +1535,23 @@
   },
   {
    "date": "2026-07-14",
-   "what": "Withdrawals from US interconnection queues slowed to 245 GW in 1,319 projects in the first half of 2026, from 283 GW a year before, GridTracker reported. More than half of it, 144 GW in 807 projects, left in April and May, and most of the May wave was a clean-out and not a choice: PJM closed its old queue, and projects in it had to apply again by 27 April to enter the first cycle of its new process. The other part of the May wave was a study group of the Southwest Power Pool, whose developers left once they saw their results. The projects that left in the half year had spent a median of 21 months in the queue, against 35 months for those that left in 2025 and 40 months in 2024. New requests added 224 GW.",
+   "what": "Withdrawals from US interconnection queues slowed to 245 GW in 1,319 projects in the first half of 2026, from 283 GW a year before, GridTracker reported. Of it 144 GW in 807 projects left in April and May, for three reasons: exits from a Midcontinent ISO study group, the closing of PJM's old queue, whose projects had to apply again by 27 April, and a study group of the Southwest Power Pool that left on seeing its results. Most of the May wave was the PJM clean-out. New requests added 224 GW, and the queue ended June at 1,919 GW, down 3.5% since the start of the year. Projects that left had spent a median of 21 months in the queue, against 35 for those that left in 2025. Those that began operating had waited a median of 4.8 years, down from 5.5.",
    "kind": "record or published count",
    "rank": 1,
-   "parties": "GridTracker; PJM Interconnection; Southwest Power Pool",
+   "parties": "GridTracker; PJM Interconnection; Southwest Power Pool; Midcontinent ISO",
    "sources": [
     {
      "url": "https://newsletter.interconnection.fyi/p/queues-are-healing-whats-happened",
      "title": "Queues Are Healing: What's Happened So Far In 2026",
      "page_age": "",
      "passages": [
-      "Withdrawals slowed to 245 GW across 1,319 projects. ... adding 224 GW. ... in April and May: 144 GW across 807 projects ... Most of that May wave was administrative. ... PJM required all of them to reapply as new projects for Cycle 1, the first cluster of its reformed process, before the application window closed on April 27. ... The other May driver was organic. SPP's DISIS-2024-001 study cluster reached its Phase 1 decision point ... dropped once they saw their study results. ... 2025, when 283 GW exited in the first six months ... Projects that withdrew in the first half had spent a median of 21 months in the queue, down from 35 months for 2025's withdrawals and 40 months in 2024."
+      "Withdrawals slowed to 245 GW across 1,319 projects. ... adding 224 GW. The queue ended June at 1,919 GW, down 3.5% from the start of the year. ... in April and May: 144 GW across 807 projects, driven by more MISO DPP 2025 withdrawals, PJM cleaning out their legacy serial queue, and SPP's DISIS 2024 Phase 1 decision point. ... Most of that May wave was administrative. ... reapply as new projects ... closed on April 27. ... dropped once they saw their study results. ... 283 GW exited in the first six months ... waited a median of 4.8 years from queue entry, down from 5.5 years for projects completing in 2025. ... had spent a median of 21 months in the queue, down from 35 months for 2025's withdrawals"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, queue_v14",
+      "by": "second reader, queue 2",
       "day": "2026-12-22"
      }
     }
@@ -1328,23 +1561,23 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "Withdrawals slowed to 245 GW across 1,319 projects. ... adding 224 GW. ... in April and May: 144 GW across 807 projects ... Most of that May wave was administrative. ... PJM required all of them to reapply as new projects for Cycle 1, the first cluster of its reformed process, before the application window closed on April 27. ... The other May driver was organic. SPP's DISIS-2024-001 study cluster reached its Phase 1 decision point ... dropped once they saw their study results. ... 2025, when 283 GW exited in the first six months ... Projects that withdrew in the first half had spent a median of 21 months in the queue, down from 35 months for 2025's withdrawals and 40 months in 2024.",
+   "said": "Withdrawals slowed to 245 GW across 1,319 projects. ... adding 224 GW. The queue ended June at 1,919 GW, down 3.5% from the start of the year. ... in April and May: 144 GW across 807 projects, driven by more MISO DPP 2025 withdrawals, PJM cleaning out their legacy serial queue, and SPP's DISIS 2024 Phase 1 decision point. ... Most of that May wave was administrative. ... reapply as new projects ... closed on April 27. ... dropped once they saw their study results. ... 283 GW exited in the first six months ... waited a median of 4.8 years from queue entry, down from 5.5 years for projects completing in 2025. ... had spent a median of 21 months in the queue, down from 35 months for 2025's withdrawals",
    "checked": {
-    "by": "second reader, queue_v14",
+    "by": "second reader, queue 2",
     "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
-    "date": "2026-11-05",
-    "what": "Withdrawals went on in the second half of the year. In the last two weeks of October 2026 GridTracker counted 35.8 GW in 204 projects, most of it from one study group of the Midcontinent ISO that had just learned its share of upgrade costs.",
+    "date": "2026-12-02",
+    "what": "The queue stood at about 2.00 TW in 8,771 projects on 2 December 2026, a little under the 2.01 TW of the issue before. Withdrawals in the period were 7.1 GW in 42 projects.",
     "pages": [
-     "https://newsletter.interconnection.fyi/p/queue-update-25-gw-withdraws-from"
+     "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew"
     ],
-    "said": "Nov 05, 2026 ... Withdrawals: 35.8 GW (204 projects) ... MISO drives nearly all of the activity this period ... DPP-2022, MISO's last legacy queue cycle, reached Decision Point 2 (DP 2) on October 20, after Phase 2 study results had assigned each project its share of network upgrade costs.",
+    "said": "Dec 02, 2026 ... Withdrawals: 7.1 GW (42 projects) ... The active queue sits at about 2.00 TW across 8,771 projects, down slightly from 2.01 TW in our last issue.",
     "publisher": "GridTracker (Interconnection.fyi)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_v14",
+     "by": "second reader, queue 2",
      "day": "2026-12-22"
     }
    }
@@ -1400,11 +1633,26 @@
   },
   {
    "date": "2026-07-04",
-   "what": "The construction deadline that Public Law 119-21 set for wind and solar projects passed: one that begins construction later earns the clean electricity credits only if it is in service by the end of 2027.",
+   "what": "The construction deadline that Public Law 119-21 set for wind and solar projects passed. A project that had not begun construction by 4 July 2026 earns the clean electricity credits only if it is in service by the end of 2027.",
    "kind": "law, tax guidance or tariff",
    "rank": 1,
    "parties": "Internal Revenue Service; U.S. Department of the Treasury",
    "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-04400/pdf/USCOURTS-dcd-1_25-cv-04400-0.pdf",
+     "title": "Oregon Environmental Council v. Internal Revenue Service, No. 25-4400, Memorandum Opinion: the statute as the court states it",
+     "page_age": "",
+     "passages": [
+      "Under current law, two significant tax credits for new clean energy projects are available only for projects that either begin construction on or before July 4, 2026, or are completed and placed in service on or before December 31, 2027. See 26 U.S.C. §§ 45Y, 48E (as amended by Pub. L. No. 119-21"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 2",
+      "day": "2026-12-22"
+     }
+    },
     {
      "url": "https://www.irs.gov/pub/irs-drop/n-25-42.pdf",
      "title": "Notice 2025-42, Beginning of Construction Requirements for Purposes of the Termination of Clean Electricity Production Credits and Clean Electricity Investment Credits for Applicable Wind and Solar Facilities",
@@ -1423,27 +1671,27 @@
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": true,
-   "read": "2026-12-21",
-   "said": "added to §§ 45Y and 48E of the Internal Revenue Code (Code)1 by §§ 70512 and 70513 of Public Law 119-21 ... The credit termination date applies to applicable wind and solar facilities the construction of which begins after July 4, 2026 (beginning of construction deadline), the date that is 12 months after the date of enactment of the OBBBA. ... terminate the § 45Y credit and the § 48E credit, respectively, for applicable wind and solar facilities placed in service after December 31, 2027.",
+   "read": "2026-12-22",
+   "said": "Under current law, two significant tax credits for new clean energy projects are available only for projects that either begin construction on or before July 4, 2026, or are completed and placed in service on or before December 31, 2027. See 26 U.S.C. §§ 45Y, 48E (as amended by Pub. L. No. 119-21",
    "checked": {
-    "by": "second reader, queue_all",
-    "day": "2026-12-21"
+    "by": "second reader, queue 2",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-07-04",
-    "what": "The deadline is in the statute; the Internal Revenue Service's Notice 2025-42 says construction begins with physical work of a significant nature.",
+    "what": "The deadline is in the statute and stands. What counts as starting is less settled: the IRS notice that had narrowed it was vacated by a federal court on 6 June 2026, four weeks before the deadline.",
     "pages": [
-     "https://www.irs.gov/pub/irs-drop/n-25-42.pdf"
+     "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-04400/pdf/USCOURTS-dcd-1_25-cv-04400-0.pdf"
     ],
-    "said": "The credit termination date applies to applicable wind and solar facilities the construction of which begins after July 4, 2026 (beginning of construction deadline), the date that is 12 months after the date of enactment of the OBBBA. ... Construction of an applicable wind or solar facility begins when physical work of a significant nature begins.",
-    "publisher": "Internal Revenue Service",
-    "read": "2026-12-21",
+    "said": "Filed 06/06/26 ... the appropriate remedy is to vacate the Notice in full and remand the matter to the agency for further consideration",
+    "publisher": "U.S. District Court for the District of Columbia",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1919,6 +2167,55 @@
    }
   },
   {
+   "date": "2026-06",
+   "what": "In Texas a generator does not pay for the wider grid upgrades its connection calls for, Berkeley Lab noted. ERCOT's approach, known as connect and manage, differs from other regions, and the lab calls it one likely reason why more requests there reach a signed agreement.",
+   "kind": "market design or grid operator's rule",
+   "rank": 1,
+   "parties": "Lawrence Berkeley National Laboratory; ERCOT",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+     "title": "Queued Up: 2026 Edition, slide deck, June 2026",
+     "page_age": "",
+     "passages": [
+      "Generators do not pay for network upgrades under ERCOT's \"connect and manage\" approach to interconnection. This approach differs from other regions, and is likely one reason for the higher IA rates seen in ERCOT."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Generators do not pay for network upgrades under ERCOT's \"connect and manage\" approach to interconnection. This approach differs from other regions, and is likely one reason for the higher IA rates seen in ERCOT.",
+   "checked": {
+    "by": "second reader, queue 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-06",
+    "what": "The approach is still in use, by the same report.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
+    ],
+    "said": "ERCOT maintains its unique \"Connect and Manage\" model of interconnection, and continues to refine and automate study processes",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-05-21",
    "what": "FERC denied the complaint of Gaston Green Acres Solar (23 MW) and Bethel NC Hwy 11 Solar (70 MW), two companies of the SunEnergy1 group, who sought to leave PJM's interconnection queue without penalty after a restudy raised their grid upgrade costs. Gaston's rose 75.3%, from USD 9,145,122 to USD 16,030,381, and Bethel's 57.7%, from USD 24,649,633 to USD 38,874,396. That is about USD 697 per kW for Gaston and USD 555 per kW for Bethel (computed). PJM said that the rise came from the exit of other projects. FERC said that the two chose to stay, knowing the risks.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
@@ -2277,6 +2574,55 @@
    }
   },
   {
+   "date": "2026-04-13",
+   "what": "Critical Loop, which puts batteries, generation and controls at industrial sites that wait for a grid connection, raised a USD 26 million Series A led by Conifer Infrastructure Partners and Hanover. Its equity and debt to date come to USD 49 million.",
+   "kind": "private round or project finance",
+   "rank": 3,
+   "parties": "Critical Loop; Conifer Infrastructure Partners; Hanover",
+   "sources": [
+    {
+     "url": "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection",
+     "title": "Critical Loop Raises $26M Series A to Accelerate Grid Interconnection",
+     "page_age": "",
+     "passages": [
+      "LOS ANGELES, California (April 13, 2026) ... today announced a $26 million Series A round led by Conifer Infrastructure Partners and Hanover ... The raise brings total committed equity and debt funding to date for the company to $49 million ... The company combines battery storage, generation, and Cygnus, its software-defined power controller, into a single deployable platform."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "LOS ANGELES, California (April 13, 2026) ... today announced a $26 million Series A round led by Conifer Infrastructure Partners and Hanover ... The raise brings total committed equity and debt funding to date for the company to $49 million ... The company combines battery storage, generation, and Cygnus, its software-defined power controller, into a single deployable platform.",
+   "checked": {
+    "by": "second reader, queue 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-04-13",
+    "what": "The round was announced as raised.",
+    "pages": [
+     "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection"
+    ],
+    "said": "Critical Loop Raises $26M Series A to Accelerate Grid Interconnection",
+    "publisher": "Critical Loop",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-03-19",
    "what": "FERC denied RWE Clean Energy's complaint over the grid cost that drove its Maryland Blue Crab project out of PJM's queue. The project was 100 MW of solar and 25 MW of batteries. RWE said that one study round had given it USD 1.25 million of upgrades and the next about USD 71.6 million, to rebuild some eight miles of line: about USD 573 per kW (computed). It withdrew on 21 October 2025 and said that staying without posting security would have cost it a deposit of about USD 10 million.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
@@ -2323,6 +2669,92 @@
      "by": "second reader, queue 1",
      "day": "2026-12-22"
     }
+   }
+  },
+  {
+   "date": "2026-03-16",
+   "what": "Halcyon, which turns utility regulators' filings into searchable data for energy developers and investors, raised a USD 21 million Series A led by Energize Capital.",
+   "kind": "private round or project finance",
+   "rank": 3,
+   "parties": "Halcyon; Energize Capital",
+   "sources": [
+    {
+     "url": "https://energizecap.com/insights/why-we-invested-in-halcyon",
+     "title": "Why We Invested in Halcyon",
+     "page_age": "",
+     "passages": [
+      "Mar 16th, 2026 ... Energize Capital is proud to lead the $21 million Series A in Halcyon ... mission-critical to developers, utilities, large energy buyers, financial investors, and policymakers. ... Halcyon aggregates, structures, and validates regulatory filings and energy-related public documents at scale."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Mar 16th, 2026 ... Energize Capital is proud to lead the $21 million Series A in Halcyon ... mission-critical to developers, utilities, large energy buyers, financial investors, and policymakers. ... Halcyon aggregates, structures, and validates regulatory filings and energy-related public documents at scale.",
+   "checked": {
+    "by": "second reader, queue 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-03-16",
+    "what": "The lead investor announced the round as made; one of its partners joins the board.",
+    "pages": [
+     "https://energizecap.com/insights/why-we-invested-in-halcyon"
+    ],
+    "said": "Energize partner Tyler Lancaster will join the Halcyon board",
+    "publisher": "Energize Capital (lead investor)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-03-13",
+   "what": "FERC accepted the Southwest Power Pool's Consolidated Planning Process, under which a developer knows its main grid charge before it applies. The charge, called GRID-C, is set per megawatt and published before each year's requests. Once a project has passed the decision point, the security it posted for the charge is not refunded. FERC expects the higher security to reduce speculative requests.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Federal Energy Regulatory Commission; Southwest Power Pool",
+   "sources": [
+    {
+     "url": "https://www.wrightlaw.com/wp-content/uploads/2026/03/Order-Accepting-Tariff-Revisions-Subject-to-Condition-re-Southwest-Power-Pool-Inc.-under-ER26-414.pdf",
+     "title": "Order Accepting Tariff Revisions, Subject to Condition, Docket No. ER26-414, 194 FERC 61,192 (the order as a law firm posts it)",
+     "page_age": "",
+     "passages": [
+      "(Issued March 13, 2026) ... we accept SPP's proposed Tariff revisions, effective March 1, 2026, as requested, subject to condition. ... we find that the higher financial security requirements will reduce speculative interconnection requests ... we find that SPP's proposal to make the GRID FS non-refundable for all interconnection customers after the Decision Point is just and reasonable ... via a one-time, per-MW, upfront entry fee-the \"GRID-C\" charge. ... SPP publishes the GRID-C charge before interconnection requests are submitted annually."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "(Issued March 13, 2026) ... we accept SPP's proposed Tariff revisions, effective March 1, 2026, as requested, subject to condition. ... we find that the higher financial security requirements will reduce speculative interconnection requests ... we find that SPP's proposal to make the GRID FS non-refundable for all interconnection customers after the Decision Point is just and reasonable ... via a one-time, per-MW, upfront entry fee-the \"GRID-C\" charge. ... SPP publishes the GRID-C charge before interconnection requests are submitted annually.",
+   "checked": {
+    "by": "second reader, queue 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "not known"
    }
   },
   {
@@ -2523,7 +2955,7 @@
   },
   {
    "date": "2026-02",
-   "what": "Projects that left the queue had been quoted more than three times the connection cost of those that completed their studies, Berkeley Lab found in five areas outside the regional grid operators: PacifiCorp, the Bonneville Power Administration and three Duke Energy areas. In studies of 2018 to 2024 the mean quoted cost was USD 671 per kilowatt (kW) for withdrawn projects, USD 294 for active ones and USD 194 for completed ones. At USD 500 per kW a 100 MW plant would face USD 50 million. Those who leave generally do not pay the full quoted cost, but study and milestone fees already paid are typically not returned.",
+   "what": "Projects that left the queue had been quoted more than three times the connection cost of those that completed their studies, Berkeley Lab found in five areas outside the regional grid operators: PacifiCorp, the Bonneville Power Administration and three Duke Energy areas. In studies of 2018 to 2024 the mean quoted cost was USD 671 per kilowatt (kW) for withdrawn projects, USD 294 for active ones and USD 194 for completed ones. PacifiCorp's projects weigh most in these means. The quote is not the developer's final cost: the part for the wider network, 85% of the total in those years, is often paid back over up to 20 years, but only to a project that is built.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "Lawrence Berkeley National Laboratory; PacifiCorp; Bonneville Power Administration; Duke Energy",
@@ -2533,13 +2965,13 @@
      "title": "Generator Interconnection Costs to the Transmission System in non-ISO Balancing Authorities",
      "page_age": "",
      "passages": [
-      "Projects that withdraw their interconnection requests generally are not required to pay the full quoted interconnection costs, although milestone or study fees already paid are typically nonrefundable. ... high interconnection costs of $500/kW represent charges of $50 million for a 100MW generator. ... We rely on mean statistics ... Data includes interconnection costs in the 5 BAs studied 2018-2024: PAC, BPA, DEC, DEP, DEF. ... Recent (2018-2024) projects that complete all ... ($194/kW), compared to active ($294/kW) and ... withdrawn ($671/kW) projects."
+      "(e.g., network upgrade costs) are often refunded by the transmission provider to the IC over time and with interest, up to 20 years. ... The IC can only receive credits if the generator achieves commercial operation ... Data includes interconnection costs in the 5 BAs studied 2018-2024: PAC, BPA, DEC, DEP, DEF. ... ($194/kW), compared to active ($294/kW) and ... withdrawn ($671/kW) projects. ... PAC statistics heavily influence the ... rising from 35% in ... the 2000s to 85% in"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, queue 1",
+      "by": "second reader, queue 2",
       "day": "2026-12-22"
      }
     }
@@ -2549,23 +2981,23 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "Projects that withdraw their interconnection requests generally are not required to pay the full quoted interconnection costs, although milestone or study fees already paid are typically nonrefundable. ... high interconnection costs of $500/kW represent charges of $50 million for a 100MW generator. ... We rely on mean statistics ... Data includes interconnection costs in the 5 BAs studied 2018-2024: PAC, BPA, DEC, DEP, DEF. ... Recent (2018-2024) projects that complete all ... ($194/kW), compared to active ($294/kW) and ... withdrawn ($671/kW) projects.",
+   "said": "(e.g., network upgrade costs) are often refunded by the transmission provider to the IC over time and with interest, up to 20 years. ... The IC can only receive credits if the generator achieves commercial operation ... Data includes interconnection costs in the 5 BAs studied 2018-2024: PAC, BPA, DEC, DEP, DEF. ... ($194/kW), compared to active ($294/kW) and ... withdrawn ($671/kW) projects. ... PAC statistics heavily influence the ... rising from 35% in ... the 2000s to 85% in",
    "checked": {
-    "by": "second reader, queue 1",
+    "by": "second reader, queue 2",
     "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-02",
-    "what": "The report stands as published. Of the projects it holds a cost estimate for, 1,001 had withdrawn, 623 were active and 172 were operating.",
+    "what": "The report stands as published. The areas differ widely: for projects with completed studies the recent mean was lowest at Bonneville, USD 56 per kW, and highest at Duke Energy Carolinas, USD 497.",
     "pages": [
      "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf"
     ],
-    "said": "Most projects with cost estimates ultimately withdraw from the queue (1,001), ... followed by active (623), unknown (223), operational (172)",
+    "said": "Recent average interconnection costs ... for complete projects are lowest in BPA ($56/kW) and highest in DEC ($497/kW).",
     "publisher": "Lawrence Berkeley National Laboratory",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue 1",
+     "by": "second reader, queue 2",
      "day": "2026-12-22"
     }
    }
@@ -2670,7 +3102,7 @@
   },
   {
    "date": "2025-10-01",
-   "what": "BPA's charge for leaving its interconnection queue took effect with its transmission rates of 1 October 2025, which FERC had approved on an interim basis. A project that leaves during its facilities study pays 10% of its share of the estimated grid upgrades, and one that leaves after signing a funded agreement, or is never built, pays 20%. The charge is capped at USD 5 million for the present transition group. Nothing is owed if the exit does not materially change the cost or timing of another request in the group, or if the project's own upgrade cost had risen by more than 40% from the study report before.",
+   "what": "BPA's charge for leaving its interconnection queue took effect with its transmission rates of 1 October 2025, which FERC had approved on an interim basis. A project that leaves during its facilities study pays 10% of its share of the estimated grid upgrades, and one that leaves after signing a funded agreement, or is never built, pays 20%. The charge is capped at USD 5 million for the present transition group. Nothing is owed if the exit does not materially change the cost or timing of another request, or if the project's own upgrade cost rose by more than 40% between study reports, or by more than 100% from the last cluster report to the facilities study. BPA may also waive the charge for good cause.",
    "kind": "market design or grid operator's rule",
    "rank": 1,
    "parties": "Bonneville Power Administration; Federal Energy Regulatory Commission",
@@ -2680,13 +3112,13 @@
      "title": "Final Transmission Rate Schedules and General Rate Schedule Provisions, section II.N, Generator Interconnection Withdrawal Charge",
      "page_age": "",
      "passages": [
-      "October 1, 2025, and contained herein, were approved on an interim basis by the Federal Energy Regulatory Commission ... the GIW Charge applies after executing an Interconnection Facilities Study Agreement ... the charge will be 10 percent of the Interconnection Request's share of estimated Network Upgrade costs ... does not reach Commercial Operation after the execution and funding of a LGIA, the charge will be 20 percent ... the GIW Charge may not exceed $5 million. ... does not have a material impact on the cost or timing of any other Interconnection ... increased by more than 40 percent from the estimated Network Upgrade costs assigned to the Interconnection Request in the preceding Cluster Study Report"
+      "October 1, 2025, and contained herein, were approved on an interim basis by the Federal Energy Regulatory Commission ... the charge will be 10 percent of the Interconnection Request's share of estimated Network Upgrade costs ... after the execution and funding of a LGIA, the charge will be 20 percent ... the GIW Charge may not exceed $5 million. ... does not have a material impact on the cost or timing of any other Interconnection ... increased by more than 40 percent from the estimated Network Upgrade costs ... in the most recent Facilities Study report issued to the Interconnection Customer prior to withdrawal increased by more than 100 percent ... BPA may, in its sole discretion, waive or reduce a GIW Charge if requested by the Interconnection Customer for good cause shown."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, queue 1",
+      "by": "second reader, queue 2",
       "day": "2026-12-22"
      }
     }
@@ -2696,9 +3128,9 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "October 1, 2025, and contained herein, were approved on an interim basis by the Federal Energy Regulatory Commission ... the GIW Charge applies after executing an Interconnection Facilities Study Agreement ... the charge will be 10 percent of the Interconnection Request's share of estimated Network Upgrade costs ... does not reach Commercial Operation after the execution and funding of a LGIA, the charge will be 20 percent ... the GIW Charge may not exceed $5 million. ... does not have a material impact on the cost or timing of any other Interconnection ... increased by more than 40 percent from the estimated Network Upgrade costs assigned to the Interconnection Request in the preceding Cluster Study Report",
+   "said": "October 1, 2025, and contained herein, were approved on an interim basis by the Federal Energy Regulatory Commission ... the charge will be 10 percent of the Interconnection Request's share of estimated Network Upgrade costs ... after the execution and funding of a LGIA, the charge will be 20 percent ... the GIW Charge may not exceed $5 million. ... does not have a material impact on the cost or timing of any other Interconnection ... increased by more than 40 percent from the estimated Network Upgrade costs ... in the most recent Facilities Study report issued to the Interconnection Customer prior to withdrawal increased by more than 100 percent ... BPA may, in its sole discretion, waive or reduce a GIW Charge if requested by the Interconnection Customer for good cause shown.",
    "checked": {
-    "by": "second reader, queue 1",
+    "by": "second reader, queue 2",
     "day": "2026-12-22"
    },
    "state": {
@@ -2712,9 +3144,46 @@
     "publisher": "Bonneville Power Administration",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue 1",
+     "by": "second reader, queue 2",
      "day": "2026-12-22"
     }
+   }
+  },
+  {
+   "date": "2025-06-12",
+   "what": "CAISO reported how far its new intake rules had thinned Cluster 15 before any study began. Of 541 requests filed in 2023, for 347 GW, 255 were filed again when the window reopened, 177 passed the scoring, and 145, for 68 GW, went on to the study. That is 73% fewer requests and 80% less capacity.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "California Independent System Operator",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/documents/summary-of-cluster-15-intake-scoring-results.pdf",
+     "title": "Summary of Cluster 15 Intake Scoring Results",
+     "page_age": "",
+     "passages": [
+      "Initial Interconnection Requests (2023 window) 541 347 Resubmissions (2025 window) 255 118 ... Projects proceeding to validation 177 96 ... Projects proceeding to studies (includes project withdrawals 145 68 prior to the start of studies) ... reduction OVERALL 73% 80%"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Initial Interconnection Requests (2023 window) 541 347 Resubmissions (2025 window) 255 118 ... Projects proceeding to validation 177 96 ... Projects proceeding to studies (includes project withdrawals 145 68 prior to the start of studies) ... reduction OVERALL 73% 80%",
+   "checked": {
+    "by": "second reader, queue 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "not known"
    }
   }
  ],
@@ -2791,6 +3260,9 @@
  ],
  "passes": [],
  "gaps": [
+  "2026-08-27 GridTracker counted 55.5 GW of withdrawals in 179 projects: told once, and no later held line says where it stands",
+  "2026-03-13 FERC accepted the Southwest Power Pool's Consolidated Planning Process: told once, and no later held line says where it stands",
+  "2025-06-12 CAISO reported how far its new intake rules had: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): PJM's Cycle 01 removals are told as a mailing date, not as removals FERC upheld. (queue_try3 a)",
   "missing or stale (a reader's lead): PJM's removals and FERC's Oklo ruling are told only as a notice date. (queue_try3 b)",
   "missing or stale (a reader's lead): FERC's 2026 action on large-load interconnection is missing. (queue_try3 b)",

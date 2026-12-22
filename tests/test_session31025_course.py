@@ -244,6 +244,18 @@ class PointerTwice(unittest.TestCase):
         self.assertTrue(old["what"].startswith(got["event"]) and not new["what"].startswith(got["event"]))
 
 
+class TwoThatOpenAlike(unittest.TestCase):
+    """Session 31029 (crude, 22 December): the rewrite of April's loan took the place of October's raise, which opens with the same 66 characters."""
+    def test_a_rewrite_takes_the_place_of_the_event_it_names(self):
+        import fill as fl
+        words = "The Japan Bank for International Cooperation, Japan's state bank, "
+        raised, signed = {"date": "2026-10-20", "what": words + "raised the ceiling of its loan."}, {"date": "2026-04-17", "what": words + "signed a loan of USD 104 million."}
+        year = {"events": [raised, signed]}
+        self.assertIs(fl.pointed_at({"date": "2026-04-17", "gap": words + "signed a loan"}, year), signed)
+        self.assertIs(fl.pointed_at({"date": "2026-04-17", "gap": words.strip()}, year), signed)      # as many words of each: the day tells
+        self.assertIs(fl.pointed_at({"date": "2026-04-17", "gap": "2026-10-20 " + words.strip()}, year), raised)
+
+
 class BoldClaim(unittest.TestCase):
     """Session 31027 (curt, version 1): a finding's bold claim is a title, and none is about batteries."""
     def test_a_finding_about_batteries_is_a_fault(self):

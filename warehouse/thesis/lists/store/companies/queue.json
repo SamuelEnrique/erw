@@ -1512,6 +1512,234 @@
     },
     "as_of": "2026-12-16"
    }
+  },
+  {
+   "name": "E Source",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://aligncp.com/news/e-source-acquires-aneden-consulting-to-deepen-interconnection-engineering-capabilities/"
+    ],
+    "said": "Align Capital Partners' (\"ACP\") utilities-focused portfolio company E Source",
+    "publisher": "Align Capital Partners",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Align Capital Partners",
+    "pages": [
+     "https://aligncp.com/news/e-source-acquires-aneden-consulting-to-deepen-interconnection-engineering-capabilities/"
+    ],
+    "said": "Align Capital Partners' (\"ACP\") utilities-focused portfolio company E Source",
+    "publisher": "Align Capital Partners",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Serves utilities. In August 2026 it bought Aneden Consulting, to strengthen what it offers utilities, developers and hyperscalers (the largest data center companies) in interconnection due diligence and compliance work.",
+    "pages": [
+     "https://aligncp.com/news/e-source-acquires-aneden-consulting-to-deepen-interconnection-engineering-capabilities/"
+    ],
+    "said": "E Source (the \"Company\") has acquired Aneden Consulting, an interconnection and compliance firm ... This acquisition strengthens E Source's ability to guide utilities, developers and hyperscalers through interconnection due diligence and compliance work ... Aneden will be part of E Source's growing Grid Engineering and Interconnection solution area.",
+    "publisher": "Align Capital Partners",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-08-24"
+   }
+  },
+  {
+   "name": "Aneden Consulting",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://aligncp.com/news/e-source-acquires-aneden-consulting-to-deepen-interconnection-engineering-capabilities/"
+    ],
+    "said": "E Source (the \"Company\") has acquired Aneden Consulting",
+    "publisher": "Align Capital Partners",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "E Source, which bought it in August 2026",
+    "pages": [
+     "https://aligncp.com/news/e-source-acquires-aneden-consulting-to-deepen-interconnection-engineering-capabilities/"
+    ],
+    "said": "CLEVELAND and DALLAS, August 24, 2026 ... E Source (the \"Company\") has acquired Aneden Consulting",
+    "publisher": "Align Capital Partners",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "A power systems engineering firm founded in 2017 that works on interconnection for grid operators, transmission owners, independent power producers and renewable developers.",
+    "pages": [
+     "https://www.taftlaw.com/news-events/news/taft-represents-aneden-consulting-in-acquisition-by-e-source/"
+    ],
+    "said": "Founded in 2017, Aneden Consulting is a power systems engineering firm serving transmission asset owners, independent system operators, regional transmission organizations, independent power producers, and renewable energy developers across the United States and Canada.",
+    "publisher": "Taft (Aneden's law firm)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-08-26"
+   }
+  },
+  {
+   "name": "Critical Loop",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection"
+    ],
+    "said": "Critical Loop, an industrial power solutions company, today announced a $26 million Series A round led by Conifer Infrastructure Partners and Hanover",
+    "publisher": "Critical Loop",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Conifer Infrastructure Partners and Hanover (leads of the Series A), Better Ventures, Climate Capital, Adapt Nation Capital and Cyrus Ventures",
+    "pages": [
+     "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection"
+    ],
+    "said": "Series A round led by Conifer Infrastructure Partners and Hanover, with participation from Better Ventures, Climate Capital, Adapt Nation Capital, and Cyrus Ventures.",
+    "publisher": "Critical Loop",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series A, USD 26 million",
+    "pages": [
+     "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection"
+    ],
+    "said": "LOS ANGELES, California (April 13, 2026) ... Critical Loop, an industrial power solutions company, today announced a $26 million Series A round led by Conifer Infrastructure Partners and Hanover, with participation from Better Ventures, Climate Capital, Adapt Nation Capital, and Cyrus Ventures.",
+    "publisher": "Critical Loop",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    },
+    "date": "2026-04-13",
+    "kind": "Series A",
+    "amount": "USD 26 million",
+    "investors": "Conifer Infrastructure Partners and Hanover (leads), Better Ventures, Climate Capital, Adapt Nation Capital and Cyrus Ventures",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "A neighbor of the niche: it sets up batteries, generation and its own power controller at industrial sites, so that they can run or expand while the grid connection is still years away.",
+    "pages": [
+     "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection"
+    ],
+    "said": "Businesses and utilities across the United States routinely wait for years for permanent grid infrastructure upgrades before they can connect or expand. Critical Loop's approach couples flexible interconnection with microgrids to close that gap to days or weeks. The company combines battery storage, generation, and Cygnus, its software-defined power controller, into a single deployable platform.",
+    "publisher": "Critical Loop",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-04-13"
+   }
+  },
+  {
+   "name": "Halcyon",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://energizecap.com/insights/why-we-invested-in-halcyon"
+    ],
+    "said": "Energize Capital is proud to lead the $21 million Series A in Halcyon",
+    "publisher": "Energize Capital (lead investor)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Energize Capital (lead of the Series A), Zero Infinity Partners, Congruent Ventures, Obvious Ventures, Sabanci Climate Ventures and others",
+    "pages": [
+     "https://energizecap.com/insights/why-we-invested-in-halcyon"
+    ],
+    "said": "Energize Capital is proud to lead the $21 million Series A in Halcyon ... Other investors in the round include Zero Infinity Partners, Congruent Ventures, Obvious Ventures, Sabanci Climate Ventures, and others.",
+    "publisher": "Energize Capital (lead investor)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series A, USD 21 million",
+    "pages": [
+     "https://energizecap.com/insights/why-we-invested-in-halcyon"
+    ],
+    "said": "Mar 16th, 2026 ... Energize Capital is proud to lead the $21 million Series A in Halcyon ... Other investors in the round include Zero Infinity Partners, Congruent Ventures, Obvious Ventures, Sabanci Climate Ventures, and others.",
+    "publisher": "Energize Capital (lead investor)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    },
+    "date": "2026-03-16",
+    "kind": "Series A",
+    "amount": "USD 21 million",
+    "investors": "Energize Capital (lead), Zero Infinity Partners, Congruent Ventures, Obvious Ventures, Sabanci Climate Ventures and others",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "A neighbor of the niche: it turns the filings of utility regulators and other public energy documents into data that can be searched, for developers, utilities and investors.",
+    "pages": [
+     "https://energizecap.com/insights/why-we-invested-in-halcyon"
+    ],
+    "said": "These documents contain insights that are mission-critical to developers, utilities, large energy buyers, financial investors, and policymakers. ... Halcyon aggregates, structures, and validates regulatory filings and energy-related public documents at scale. ... the platform transforms previously unstructured text into searchable, traceable, and analysis-ready d",
+    "publisher": "Energize Capital (lead investor)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-03-16"
+   }
   }
  ],
  "plants": [],
