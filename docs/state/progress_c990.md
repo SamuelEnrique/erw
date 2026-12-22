@@ -66,6 +66,8 @@ opens every page for local reading and is hidden from git (skip-worktree): never
 - 18:35 the daily run's commit a624b18baa is on main (site data only, no landing). Its `board.json` still has the 25 dated Texas rows at 27 to
   29 November, as before: row C990-7 is not mended until landing 40 is on main and a night has run. Window 1 has merged main into landing 18.
 - 19:47 landing 18 on main (4d1649b8ba, merged 19:45): none of this audit's rows. 19 and 20 are older rows too; the audit's begin at 21.
+- 20:21 landing 19 on main (397a3ac190): older faults, no row of this audit. Chain 990 closes: nothing running, nothing landed by it, model
+  spend USD 0, the whole test suite not run on this laptop (window 1's gate runs it for each landing).
 
 ## Settled, so that nobody looks again
 

@@ -27,9 +27,10 @@ are off screen, the first lines are table names and licenses, and few pages say 
 
 Window 1 (chain 970) took this audit's rows the same day and wrote mends for 51 of the 57, in landings 21 to 59; some of those
 landings mend faults the tables name without a row (owners and constraints named in words, the seven big grids named in the network
-picture, whole megawatts, the car game's answer first). **None was on main at 19:47 UTC, 22 December;** they
-land one at a time. Landing 18 merged at 19:45 UTC: it mends an older fault (the project map drew queues of 5 November, and the page of SPP
-said it held no queue), so no verdict here moves. All were built together on this machine, and every page was read at both widths at landing 53 and the eight
+picture, whole megawatts, the car game's answer first). **None was on main at 20:21 UTC, 22 December;** they
+land one at a time. Landings 18 and 19 merged at 19:45 and 20:21 UTC: they mend older faults (the project map drew queues of 5 November, and the page of SPP
+said it held no queue;
+four places said a figure was not held when it is held for a license, or drawn elsewhere), so no verdict here moves. All were built together on this machine, and every page was read at both widths at landing 53 and the eight
 changed since at landing 59: no page is wider than a phone, and no figure was found wrong. The value check's finds are the closed
 pages of held grids, five November figures of the paused Roundup, older than the live set appears to keep, and figures that
 today's daily run replaced while a page kept its copy for an hour (most of them gone when the hour was up).
