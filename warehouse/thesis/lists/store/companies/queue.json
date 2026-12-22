@@ -84,10 +84,10 @@
     ],
     "said": "We're backed by a $28 million Series A led by Energy Impact Partners, with Southern California Edison among our first customers. Backed by Energy Impact Partners led our $28 million Series A, with participation from NVentures, NVIDIA's venture capital arm, and Edison International.",
     "publisher": "ThinkLabs AI",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue_v12",
+     "day": "2026-12-22"
     }
    },
    "owner": {
@@ -97,29 +97,29 @@
     ],
     "said": "We're backed by a $28 million Series A led by Energy Impact Partners, with Southern California Edison among our first customers. Backed by Energy Impact Partners led our $28 million Series A, with participation from NVentures, NVIDIA's venture capital arm, and Edison International.",
     "publisher": "ThinkLabs AI",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue_v12",
+     "day": "2026-12-22"
     },
     "as": "investors"
    },
    "round": {
     "value": "Series A, USD 28 million",
     "pages": [
-     "https://www.prnewswire.com/news-releases/thinklabs-ai-expands-leadership-bench-to-meet-ais-speed-to-power-challenge-302933946.html"
+     "https://www.activeimpactinvestments.com/insights/aint-no-mountain-high-enough-3h3pj-dlyml-cerzg-wkwga-dtp7n-wc6br-fjwla-emcs7-ck2zn-efhy9-xagsp"
     ],
-    "said": "Nov. 10, 2026 ... These appointments follow a period of strong momentum for ThinkLabs, including the recent addition of Dragos co-founder and CEO Robert M. Lee to its board of directors, and a $28 million Series A funding round earlier this year.",
-    "publisher": "ThinkLabs AI (PR Newswire)",
-    "read": "2026-12-21",
+    "said": "Mar 4 Written by Kelley MacDonald ... ThinkLabs raised $28M USD led by Energy Impact Partners",
+    "publisher": "Active Impact Investments, an investor in ThinkLabs AI",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_evmend",
-     "day": "2026-12-21"
+     "by": "second reader, queue_v12",
+     "day": "2026-12-22"
     },
-    "date": "2026",
+    "date": "2026-03",
     "kind": "Series A",
     "amount": "USD 28 million",
-    "investors": "",
+    "investors": "led by Energy Impact Partners",
     "class": "equity round"
    },
    "gaps": [],
@@ -131,10 +131,10 @@
     ],
     "said": "Interconnection studies that took months now run in minutes Major North American investor-owned utility · Transmission Planning ~4 GW of large load flexibility and interconnection studies run in minutes. Previously months.",
     "publisher": "ThinkLabs AI",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue_v12",
+     "day": "2026-12-22"
     },
     "as_of": "2026-12-21"
    }
@@ -222,23 +222,23 @@
     ],
     "said": "By Pearl Street Technologies, a Part of Enverus",
     "publisher": "Pearl Street Technologies",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue_v12",
+     "day": "2026-12-22"
     }
    },
    "owner": {
-    "value": "Enverus",
+    "value": "Enverus, which announced the purchase on 13 March 2025",
     "pages": [
      "https://www.prnewswire.com/news-releases/undo-the-queue-enverus-acquires-pearl-street-technologies-to-solve-for-a-more-reliable-resilient-grid-302401156.html"
     ],
     "said": "AUSTIN, Texas, March 13, 2025 /PRNewswire/ -- Enverus, the most trusted energy-dedicated SaaS company announced today that it has acquired Pearl Street Technologies, a leading provider of automation solutions that streamline interconnection studies for transmission providers, utilities and energy developers.",
     "publisher": "Enverus",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue_v12",
+     "day": "2026-12-22"
     },
     "as": "owner"
    },
@@ -255,10 +255,10 @@
     ],
     "said": "500+ GW contracted by ISOs to automate interconnection processes 2000+ Projects Modeled more than 2000 generation and storage projects",
     "publisher": "Pearl Street Technologies",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue_v12",
+     "day": "2026-12-22"
     },
     "as_of": "2026-12-21"
    }
@@ -333,10 +333,10 @@
     ],
     "said": "DENVER, May 29, 2025 /PRNewswire/ -- Nira Energy, a leader in transmission automation software, and Energize Capital, a leading climate-focused investment firm, today announced a strategic partnership to scale Nira's platform to meet rising operational demands of the transmission industry. ... As part of the partnership, Energize's Tyler Lancaster and Mark Tomasovic have joined Nira's Board of Directors",
     "publisher": "Nira Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue_v12",
+     "day": "2026-12-22"
     }
    },
    "owner": {
@@ -386,10 +386,10 @@
     ],
     "said": "100+ Developers Use Nira Energy 700+ GW Projects Modeled ... Enable Generation Developers to make smarter siting and queue decisions",
     "publisher": "Nira Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue_v12",
+     "day": "2026-12-22"
     },
     "as_of": "2026-12-21"
    }
@@ -926,23 +926,23 @@
     ],
     "said": "LandGate, a Wood Mackenzie business, is the leading provider of data solutions for site selection, origination, development, financing, and market analysis of energy and infrastructure projects",
     "publisher": "LandGate",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue_v12",
+     "day": "2026-12-22"
     }
    },
    "owner": {
-    "value": "Wood Mackenzie",
+    "value": "Wood Mackenzie, which announced the purchase on 24 June 2026",
     "pages": [
-     "https://www.landgate.com/about-us"
+     "https://www.landgate.com/news/wood-mackenzie-acquires-landgate"
     ],
-    "said": "LandGate, a Wood Mackenzie business, is the leading provider of data solutions for site selection, origination, development, financing, and market analysis of energy and infrastructure projects",
-    "publisher": "LandGate",
-    "read": "2026-12-21",
+    "said": "24 June 2026 - Wood Mackenzie, a global leader in data, analytics and insights for the energy and natural resources industry, today announced the acquisition of LandGate.",
+    "publisher": "LandGate and Wood Mackenzie",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue_v12",
+     "day": "2026-12-22"
     },
     "as": "owner"
    },
@@ -959,10 +959,10 @@
     ],
     "said": "Proprietary offtake capacity studies at 21,000+ Points of Interconnection across the US.",
     "publisher": "LandGate",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue_v12",
+     "day": "2026-12-22"
     },
     "as_of": "2026-12-21"
    }
@@ -1020,22 +1020,22 @@
    "name": "GridTracker",
    "status": null,
    "owner": {
-    "value": "CS Technology Ventures, LLC, the company that offers GridTracker and Interconnection.fyi",
+    "value": "Run by CS Technology Ventures, LLC, the company that provides the service; its owners are not published",
     "pages": [
      "https://www.gridtracker.io/terms-of-use"
     ],
-    "said": "GridTracker Energy Intelligence Platform ... CS Technology Ventures, LLC Terms of Use Last Modified: April 3, 2026 ... interconnection.fyi services offered from time to time (\"Services\") of CS Technology Ventures, LLC (hereinafter, \"Company\")",
+    "said": "CS Technology Ventures, LLC Terms of Use ... services offered from time to time (\"Services\") of CS Technology Ventures, LLC (hereinafter, \"Company\")",
     "publisher": "GridTracker",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_v10",
+     "by": "second reader, queue_v12",
      "day": "2026-12-22"
     },
     "as": "owner"
    },
    "round": null,
    "gaps": [
-    "status: gridtracker.io (home, terms of use of 3 April 2026, privacy policy), interconnection.fyi (home, about GridTracker) and its newsletter: the service is offered by CS Technology Ventures, LLC, under terms governed by Delaware law, and no page says who owns that company or that it is privately held",
+    "status: gridtracker.io (home, terms of use of 3 April 2026, privacy policy), interconnection.fyi and its newsletter: CS Technology Ventures, LLC provides the service, and no page says that it is a parent or how it is held",
     "round: the same pages name no round and no investor"
    ],
    "leads": [],
@@ -1046,10 +1046,10 @@
     ],
     "said": "Interconnection.fyi is a free public resource by GridTracker, the research firm behind the interconnection data in LBNL's Queued Up (2025 and 2026 editions). Our researchers compile, clean, and standardize interconnection queue data from 50+ ISOs and utilities across the United States, with daily updates.",
     "publisher": "GridTracker",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue_v12",
+     "day": "2026-12-22"
     },
     "as_of": "2026-12-21"
    }
@@ -1393,7 +1393,7 @@
   "PowerWorld Corporation: status: powerworld.com (company, history, news, partners, contact), the University of Illinois's Research Park and engineering pages and Professor Overbye's page at Texas A&M name its founders and do not say how it is held; no filer of that name at the SEC",
   "PowerWorld Corporation: round: the same pages name no round",
   "Cleanview: round: the store holds this cell; not one to mend",
-  "GridTracker: status: gridtracker.io (home, terms of use of 3 April 2026, privacy policy), interconnection.fyi (home, about GridTracker) and its newsletter: the service is offered by CS Technology Ventures, LLC, under terms governed by Delaware law, and no page says who owns that company or that it is privately held",
+  "GridTracker: status: gridtracker.io (home, terms of use of 3 April 2026, privacy policy), interconnection.fyi and its newsletter: CS Technology Ventures, LLC provides the service, and no page says that it is a parent or how it is held",
   "GridTracker: round: the same pages name no round and no investor",
   "SunEnergy1: status: sunenergy1.com (home, history, team, careers, its releases to 10 September 2026) and FERC's order of 16 April 2026 do not say how it is held; no filer of that name at the SEC",
   "SunEnergy1: round: sunenergy1.com tells only of project sales to Brookfield and names no round",

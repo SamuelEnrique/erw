@@ -460,7 +460,7 @@
    "what": "MN8 Energy, an owner of solar plants and batteries with a battery in California, completed its merger with Greenbacker Renewable Energy Company, a deal in cash and equity valued at up to approximately USD 375 million.",
    "kind": "acquisition or merger",
    "rank": 2,
-   "parties": "MN8 Energy; Greenbacker Renewable Energy Company",
+   "parties": "MN8 Energy; Greenbacker Renewable Energy Company; MUFG Bank",
    "sources": [
     {
      "url": "https://mn8.com/mn8-energy-closes-greenbacker-acquisition-creating-a-top-tier-american-power-platform/",
@@ -473,7 +473,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_v11",
+      "by": "second reader, curt_v13",
       "day": "2026-12-22"
      }
     }
@@ -485,21 +485,21 @@
    "read": "2026-12-22",
    "said": "December 1st, 2026 - MN8 Energy Holdings LLC (MN8) ... has completed its acquisition of Greenbacker Renewable Energy Company LLC (Greenbacker) in a cash-and-equity transaction valued at up to approximately $375 million. ... The combined company owns and operates more than 6 gigawatts of solar, battery storage, wind and distributed generation projects ... a 100-megawatt battery online in California.",
    "checked": {
-    "by": "second reader, curt_v11",
+    "by": "second reader, curt_v13",
     "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-12-01",
-    "what": "MN8 paid about USD 84.6 million in cash and gave Greenbacker's holders about 243.3 million of its own units. Part of the cash came from a USD 225.0 million loan it took on 24 November 2026.",
+    "what": "MN8 paid about USD 84.6 million in cash and gave Greenbacker's holders about 243.3 million of its own units. Part of the cash came from a USD 225.0 million loan it took on 24 November 2026, with MUFG Bank as administrative agent.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/2136853/000213685326000005/mn8-20261124.htm"
     ],
-    "said": "On November 24, 2026, MN8 Energy entered into a Credit Agreement ... which provides for a $225.0 million term loan facility ... will be used to fund a portion of the Merger ... MN8 paid approximately $84.6 million in cash and issued approximately 243.3 million MN8 Common Units as closing consideration.",
+    "said": "On November 24, 2026, MN8 Energy entered into a Credit Agreement ... the lenders party thereto and MUFG Bank, Ltd., as administrative agent, which provides for a $225.0 million term loan facility ... will be used to fund a portion of the Merger ... MN8 paid approximately $84.6 million in cash and issued approximately 243.3 million MN8 Common Units as closing consideration.",
     "publisher": "MN8 Energy Holdings, Form 8-K of 1 December 2026",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v11",
+     "by": "second reader, curt_v13",
      "day": "2026-12-22"
     }
    }
@@ -549,6 +549,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, curt_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12",
+   "what": "CAISO's Key Statistics sheet counts 310,250 MWh of wind and solar power curtailed in November 2026, a little more than the monthly renewables report of the same operator does.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "California ISO",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/documents/key-statistics-nov-2026.pdf",
+     "title": "Key Statistics, November 2026",
+     "page_age": "",
+     "passages": [
+      "Nov. 2026 curtailment: 310,250 MWh"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Nov. 2026 curtailment: 310,250 MWh",
+   "checked": {
+    "by": "second reader, curt_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2025-11",
+    "what": "A year before, the same sheet counted 28,933 MWh for November 2025, about a tenth as much and the lowest month of 2025 to then.",
+    "pages": [
+     "https://www.caiso.com/documents/key-statistics-nov-2025.pdf"
+    ],
+    "said": "919,020 curtailment totals November 2025 800,000 738,184 Learn about curtailment and curtailment: managing the evolving grid. 28,933 MWh 502,516 451,683 253,672 256,407 179,640 145,471 130,267 130,117 Feb Mar",
+    "publisher": "California ISO",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v13",
      "day": "2026-12-22"
     }
    }
@@ -611,6 +660,55 @@
     "checked": {
      "by": "second reader, curt_last",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-11-17",
+   "what": "CAISO's area sent more than 970 MW on average, net, to its neighbors in the sunny hours of July to September 2026 through the real-time Western market, and those are the hours when its exports are highest, its market monitor reported.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "California ISO, Department of Market Monitoring",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/documents/2026-third-quarter-report-on-market-issues-and-performance.pdf",
+     "title": "Q3 2026 Report on Market Issues and Performance",
+     "page_age": "",
+     "passages": [
+      "November 17, 2026 ... the CAISO balancing area exported on net over 970 MW on average out to neighboring balancing areas during the mid-day hours. These hours typically contain the highest levels of exports out of the CAISO balancing area because of significant solar production."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "November 17, 2026 ... the CAISO balancing area exported on net over 970 MW on average out to neighboring balancing areas during the mid-day hours. These hours typically contain the highest levels of exports out of the CAISO balancing area because of significant solar production.",
+   "checked": {
+    "by": "second reader, curt_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10",
+    "what": "In May and June 2026, by the same measure, it was more than 2,300 MW.",
+    "pages": [
+     "https://www.caiso.com/documents/2026-second-quarter-report-on-market-issues-and-performance.pdf"
+    ],
+    "said": "Average 5-minute market WEIM exports in mid-day solar hours (May-June 2026) ... the CAISO balancing area exported on net over 2,300 MW on average out to neighboring balancing areas during the mid-day hours.",
+    "publisher": "California ISO, Department of Market Monitoring",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v13",
+     "day": "2026-12-22"
     }
    }
   },
@@ -763,7 +861,7 @@
   },
   {
    "date": "2026-11",
-   "what": "CAISO curtailed 301,100 MWh of wind and solar power in November 2026, 192,400 MWh of it solar and 108,700 MWh wind.",
+   "what": "CAISO curtailed 301,100 MWh of wind and solar power in November 2026, 192,400 MWh of it solar and 108,700 MWh wind, while prices were below zero in only 0.09257% of its five-minute intervals.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "California ISO",
@@ -773,13 +871,13 @@
      "title": "Monthly Renewables Performance Report, November 2026",
      "page_age": "",
      "passages": [
-      "192400MWh Nov Solar Energy Curtailed ... 108700MWh Nov Wind Energy Curtailed ... 301100MWh Nov Wind and Solar Energy Curtailed ... Monthly Economic Curtailment in the 5-minute Market (RTD) by Resource Type"
+      "192400MWh Nov Solar Energy Curtailed ... 108700MWh Nov Wind Energy Curtailed ... 0.09257% Percent of 5-min Intervals with Negative Prices ... 301100MWh Nov Wind and Solar Energy Curtailed"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_v12",
+      "by": "second reader, curt_v13",
       "day": "2026-12-22"
      }
     }
@@ -789,23 +887,23 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "192400MWh Nov Solar Energy Curtailed ... 108700MWh Nov Wind Energy Curtailed ... 301100MWh Nov Wind and Solar Energy Curtailed ... Monthly Economic Curtailment in the 5-minute Market (RTD) by Resource Type",
+   "said": "192400MWh Nov Solar Energy Curtailed ... 108700MWh Nov Wind Energy Curtailed ... 0.09257% Percent of 5-min Intervals with Negative Prices ... 301100MWh Nov Wind and Solar Energy Curtailed",
    "checked": {
-    "by": "second reader, curt_v12",
+    "by": "second reader, curt_v13",
     "day": "2026-12-22"
    },
    "state": {
     "is": "final",
-    "date": "2026-11",
-    "what": "A year before, in November 2025, the count was 28,933 MWh, about a tenth as much. That was the lowest month of 2025 to then.",
+    "date": "2026-05",
+    "what": "In May 2026, when it curtailed 1,447,540 MWh, prices were below zero in 22.03% of the intervals.",
     "pages": [
-     "https://www.caiso.com/documents/key-statistics-nov-2025.pdf"
+     "https://www.caiso.com/documents/monthly-renewables-performance-report-may-2026.html"
     ],
-    "said": "919,020 curtailment totals November 2025 800,000 738,184 Learn about curtailment and curtailment: managing the evolving grid. 28,933 MWh 502,516 451,683 253,672 256,407 179,640 145,471 130,267 130,117 Feb Mar",
+    "said": "22.03% Percent of 5-min Intervals with Negative Prices ... 1447540MWh May Wind and Solar Energy Curtailed",
     "publisher": "California ISO",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v12",
+     "by": "second reader, curt_v13",
      "day": "2026-12-22"
     }
    }
@@ -905,6 +1003,55 @@
     "checked": {
      "by": "second reader, curt_events",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-10-28",
+   "what": "Batteries took power equal to about 10 percent of demand in CAISO's Western market between 9 a.m. and 1 p.m. in 2025, when solar output is highest, CAISO's market monitor reported.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "California ISO, Department of Market Monitoring",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/documents/2025-special-report-on-battery-storage-oct-28-2026.pdf",
+     "title": "2025 Special Report on Battery Storage",
+     "page_age": "",
+     "passages": [
+      "From hours-ending 10 to 13, battery charging represented around 10 percent of load in the ISO market footprint in 2025."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "From hours-ending 10 to 13, battery charging represented around 10 percent of load in the ISO market footprint in 2025.",
+   "checked": {
+    "by": "second reader, curt_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-17",
+    "what": "In July to September 2026 batteries in California charged more in the sunny hours than a year before, the monitor reported.",
+    "pages": [
+     "https://www.caiso.com/documents/2026-third-quarter-report-on-market-issues-and-performance.pdf"
+    ],
+    "said": "Battery discharging increased during morning and evening hours, and battery charging increased during mid-day solar hours.",
+    "publisher": "California ISO, Department of Market Monitoring",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v13",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1363,7 +1510,7 @@
   },
   {
    "date": "2026-09-17",
-   "what": "Crusoe, developer of the two data centers beside the Goodnight wind farm in Texas, announced the first closing of a Series F round. It anticipates USD 3.9 billion in all, at a valuation of USD 30.9 billion after the money, and did not state how much has closed.",
+   "what": "Crusoe, developer of the two data centers beside the Goodnight wind farm in Texas, announced the first closing of a Series F round that it anticipated at USD 3.9 billion in all, at a valuation of USD 30.9 billion after the money. Atreides Management, Mubadala Capital and Valor Equity Partners led it.",
    "kind": "private round or project finance",
    "rank": 2,
    "parties": "Crusoe; Atreides Management; Mubadala Capital; Valor Equity Partners",
@@ -1373,13 +1520,13 @@
      "title": "Crusoe Announces Series F Funding",
      "page_age": "",
      "passages": [
-      "September 17, 2026 - Crusoe, the industry's first vertically-integrated AI infrastructure provider, today announced the initial closing of its anticipated $3.9 billion Series F funding round, at a $30.9 billion post-money valuation."
+      "September 17, 2026 - Crusoe, the industry's first vertically-integrated AI infrastructure provider, today announced the initial closing of its anticipated $3.9 billion Series F funding round, at a $30.9 billion post-money valuation. The oversubscribed round was co-led by Atreides Management, Mubadala Capital, and Valor Equity Partners"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_v10",
+      "by": "second reader, curt_v13",
       "day": "2026-12-22"
      }
     }
@@ -1389,23 +1536,23 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "September 17, 2026 - Crusoe, the industry's first vertically-integrated AI infrastructure provider, today announced the initial closing of its anticipated $3.9 billion Series F funding round, at a $30.9 billion post-money valuation.",
+   "said": "September 17, 2026 - Crusoe, the industry's first vertically-integrated AI infrastructure provider, today announced the initial closing of its anticipated $3.9 billion Series F funding round, at a $30.9 billion post-money valuation. The oversubscribed round was co-led by Atreides Management, Mubadala Capital, and Valor Equity Partners",
    "checked": {
-    "by": "second reader, curt_v10",
+    "by": "second reader, curt_v13",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "still open",
-    "date": "2026-09-17",
-    "what": "Atreides Management, Mubadala Capital and Valor Equity Partners lead the round.",
+    "is": "followed",
+    "date": "2026-10-22",
+    "what": "Crusoe wrote in October 2026 that the USD 3.9 billion round had closed in September.",
     "pages": [
-     "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding"
+     "https://www.crusoe.ai/resources/newsroom/neuberger-and-crusoe-announce-700-million-facility"
     ],
-    "said": "The oversubscribed round was co-led by Atreides Management, Mubadala Capital, and Valor Equity Partners",
+    "said": "October 22, 2026 ... following the close of a $3.9 billion Series F round in September 2026 at a $30.9 billion post-money valuation.",
     "publisher": "Crusoe",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v10",
+     "by": "second reader, curt_v13",
      "day": "2026-12-22"
     }
    }
@@ -1464,7 +1611,7 @@
    "what": "Jupiter Power, a battery owner based in Austin, announced USD 1.4 billion of financing for ten battery projects in Texas and Michigan. It closed in four deals between April and July 2026: project loans, tax equity bridge loans and a private sale of notes.",
    "kind": "private round or project finance",
    "rank": 1,
-   "parties": "Jupiter Power",
+   "parties": "Jupiter Power; HSBC; SMBC; AB CarVal; Nuveen; ING Capital; Societe Generale; MUFG",
    "sources": [
     {
      "url": "https://jupiterpower.io/jupiter-power-secures-1-4-billion-in-project-financing-for-ten-utility-scale-battery-energy-storage-projects/",
@@ -1477,7 +1624,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_v10",
+      "by": "second reader, curt_v13",
       "day": "2026-12-22"
      }
     }
@@ -1489,23 +1636,11 @@
    "read": "2026-12-22",
    "said": "Austin, TX - September 16, 2026 - Jupiter Power LLC (“Jupiter Power”) today announced the closing of $1.4 billion in financing across four separate transactions, supporting ten utility-scale battery energy storage system (BESS) projects in Texas and Michigan ... The transactions include senior secured project debt, tax equity bridge loans, and an investment-grade U.S. private placement ... Closing between April and July 2026",
    "checked": {
-    "by": "second reader, curt_v10",
+    "by": "second reader, curt_v13",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "final",
-    "date": "2026-07",
-    "what": "The largest of the four, USD 536 million from HSBC and SMBC in July 2026, pays for three more batteries in Texas: Tidwell Prairie II, Bee Branch and Barton Branch.",
-    "pages": [
-     "https://jupiterpower.io/jupiter-power-secures-1-4-billion-in-project-financing-for-ten-utility-scale-battery-energy-storage-projects/"
-    ],
-    "said": "In July, Jupiter Power closed its single largest project financing to date: a $536 million senior secured facility ... This will finance the construction of three other Texas projects, Tidwell Prairie II, Bee Branch and Barton Branch. HSBC Bank US, N.A. and SMBC served as lenders.",
-    "publisher": "Jupiter Power",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, curt_v10",
-     "day": "2026-12-22"
-    }
+    "is": "not known"
    }
   },
   {
@@ -2146,6 +2281,55 @@
    }
   },
   {
+   "date": "2026-08-03",
+   "what": "Base Power, which puts batteries on homes and sells them electricity, raised USD 1 billion in a Series D at a valuation of USD 13 billion after the money. Ribbit, Addition, Valor and JPMorganChase's Strategic Investment Group led it.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Base Power; Ribbit Capital; Addition; Valor Equity Partners; JPMorganChase",
+   "sources": [
+    {
+     "url": "https://jobs.a16z.com/company/base-power",
+     "title": "Base Power",
+     "page_age": "",
+     "passages": [
+      "3 Aug 2026 Series D Raised $1B Valuation $13B post-money Led by Ribbit, Addition, Valor, and JPMorganChase's Strategic Investment Group; a16z participated. Other investors included Altimeter, D1, Sands, Coatue, Layer Global, Energy Impact Partners, Thrive, Lightspeed, Trust Ventures, and CapitalG."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "3 Aug 2026 Series D Raised $1B Valuation $13B post-money Led by Ribbit, Addition, Valor, and JPMorganChase's Strategic Investment Group; a16z participated. Other investors included Altimeter, D1, Sands, Coatue, Layer Global, Energy Impact Partners, Thrive, Lightspeed, Trust Ventures, and CapitalG.",
+   "checked": {
+    "by": "second reader, curt_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-08-03",
+    "what": "The round followed a Series C of USD 1 billion in October 2025, which Addition led.",
+    "pages": [
+     "https://jobs.a16z.com/company/base-power"
+    ],
+    "said": "8 Oct 2025 Series C Raised $1B ... Led by Addition, with a16z participating.",
+    "publisher": "Andreessen Horowitz, an investor in Base Power",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-07-30",
    "what": "CAISO reported that transfers in its real-time Western market avoided 197,404 MWh of renewable curtailment in its area in April to June 2026, against 112,712 MWh a year earlier.",
    "kind": "record or published count",
@@ -2662,9 +2846,9 @@
   },
   {
    "date": "2026-06",
-   "what": "The 550-mile SunZia transmission line, designed to deliver up to 3,650 MW of New Mexico wind power to Arizona and the CAISO grid, was energized.",
+   "what": "The 550-mile SunZia line, designed to bring up to 3,650 MW of New Mexico wind power to Arizona and CAISO's grid, was energized. CAISO can reach 3,167 MW of that power, it says.",
    "kind": "construction, first operation or restart step",
-   "rank": 2,
+   "rank": 1,
    "parties": "Pattern Energy; California ISO",
    "sources": [
     {
@@ -2672,40 +2856,40 @@
      "title": "California ISO 2026 Year in Review",
      "page_age": "",
      "passages": [
-      "In June, the 550-mile SunZia transmission line was energized. It is designed to deliver up to 3,650 MW of New Mexico wind energy to Arizona and the CAISO grid"
+      "In June, the 550-mile SunZia transmission line was energized. It is designed to deliver up to 3,650 MW of New Mexico wind energy to Arizona and the CAISO grid, with the CAISO being able to access 3,167 MW of that power."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_events",
-      "day": "2026-12-21"
+      "by": "second reader, curt_v13",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "In June, the 550-mile SunZia transmission line was energized. It is designed to deliver up to 3,650 MW of New Mexico wind energy to Arizona and the CAISO grid",
+   "read": "2026-12-22",
+   "said": "In June, the 550-mile SunZia transmission line was energized. It is designed to deliver up to 3,650 MW of New Mexico wind energy to Arizona and the CAISO grid, with the CAISO being able to access 3,167 MW of that power.",
    "checked": {
-    "by": "second reader, curt_events",
-    "day": "2026-12-21"
+    "by": "second reader, curt_v13",
+    "day": "2026-12-22"
    },
    "state": {
-    "is": "final",
+    "is": "followed",
     "date": "2026-07-20",
-    "what": "The line is energized and under CAISO's operational control.",
+    "what": "The line is in service and under CAISO's operational control. In July 2026 CAISO put its own share of the power at 2,100 MW.",
     "pages": [
      "https://www.caiso.com/about/news/energy-matters-blog/new-sunzia-transmission-line-is-a-plus-for-reliability-and-affordability"
     ],
-    "said": "has been energized and put under the ISO’s operational control",
+    "said": "has been energized and put under the ISO's operational control ... The 550-mile line has been designed to deliver up to 3,650 megawatts (MW) of New Mexico wind energy to Arizona and the CAISO grid, and the CAISO's share of that power is 2,100 MW.",
     "publisher": "California ISO",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_events",
-     "day": "2026-12-21"
+     "by": "second reader, curt_v13",
+     "day": "2026-12-22"
     }
    }
   },
@@ -4229,7 +4413,7 @@
   },
   {
    "date": "2026-01-28",
-   "what": "Jupiter Power, a battery owner based in Austin, closed a USD 500 million revolving loan and letter of credit facility, up from USD 225 million in September 2024.",
+   "what": "Jupiter Power, a battery owner based in Austin, closed a USD 500 million revolving loan and letter of credit facility, up from USD 225 million in September 2024. Barclays, HSBC, ING Capital, Societe Generale and SMBC arranged it.",
    "kind": "private round or project finance",
    "rank": 2,
    "parties": "Jupiter Power; Barclays; HSBC; ING; Societe Generale; SMBC",
@@ -4239,13 +4423,13 @@
      "title": "Jupiter Power Secures $500 Million in Upsized Corporate Credit Facility to Accelerate Portfolio Expansion",
      "page_age": "",
      "passages": [
-      "Austin, TX - January 28th, 2026 - Jupiter Power LLC (“Jupiter Power”), a leading developer and operator of utility-scale battery energy storage systems (BESS), has closed a $500 million Senior Secured Green Revolving Loan and Letter of Credit Facility (the “Facility”), upsizing the company’s existing $225 million facility originally closed in September 2024."
+      "has closed a $500 million Senior Secured Green Revolving Loan and Letter of Credit Facility (the \"Facility\"), upsizing the company's existing $225 million facility originally closed in September 2024. ... Barclays Bank PLC, HSBC Bank USA, ING Capital LLC, National Association, Societe Generale and SMBC acted as Coordinating Lead Arrangers. HSBC Bank USA, National Association also served as Administrative Agent and Collateral Agent."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_v10",
+      "by": "second reader, curt_v13",
       "day": "2026-12-22"
      }
     }
@@ -4255,9 +4439,9 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "Austin, TX - January 28th, 2026 - Jupiter Power LLC (“Jupiter Power”), a leading developer and operator of utility-scale battery energy storage systems (BESS), has closed a $500 million Senior Secured Green Revolving Loan and Letter of Credit Facility (the “Facility”), upsizing the company’s existing $225 million facility originally closed in September 2024.",
+   "said": "has closed a $500 million Senior Secured Green Revolving Loan and Letter of Credit Facility (the \"Facility\"), upsizing the company's existing $225 million facility originally closed in September 2024. ... Barclays Bank PLC, HSBC Bank USA, ING Capital LLC, National Association, Societe Generale and SMBC acted as Coordinating Lead Arrangers. HSBC Bank USA, National Association also served as Administrative Agent and Collateral Agent.",
    "checked": {
-    "by": "second reader, curt_v10",
+    "by": "second reader, curt_v13",
     "day": "2026-12-22"
    },
    "state": {
@@ -4271,7 +4455,7 @@
     "publisher": "Jupiter Power (release of Samsung SDI)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v10",
+     "by": "second reader, curt_v13",
      "day": "2026-12-22"
     }
    }
@@ -4790,6 +4974,7 @@
  ],
  "passes": [],
  "gaps": [
+  "2026-09-16 Jupiter Power, a battery owner based in Austin, announced: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): Bonneville's 16 March 2026 proposed decision is missing (curt_try5 a)",
   "missing or stale (a reader's lead): Record April and May 2026 curtailment is not told (curt_try5 a)",
   "missing or stale (a reader's lead): ROWE loan guarantee told only to the request, not FERC's August acceptance (curt_try5 a)",

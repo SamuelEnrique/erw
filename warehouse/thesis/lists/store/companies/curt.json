@@ -210,10 +210,10 @@
     ],
     "said": "It is the parent company of Pacific Gas and Electric Company, an energy company that serves 16 million Californians",
     "publisher": "PG&E Corporation, third-quarter 2026 release",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_companies",
-     "day": "2026-12-21"
+     "by": "second reader, curt_v13",
+     "day": "2026-12-22"
     }
    },
    "owner": {
@@ -223,10 +223,10 @@
     ],
     "said": "PG&E Corporation (NYSE: PCG) is a holding company headquartered in Oakland, California. It is the parent company of Pacific Gas and Electric Company",
     "publisher": "PG&E Corporation, third-quarter 2026 release",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_companies",
-     "day": "2026-12-21"
+     "by": "second reader, curt_v13",
+     "day": "2026-12-22"
     },
     "as": "owner"
    },
@@ -237,18 +237,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "California utility that has power purchase agreements with Avantus for 800 MW of solar and 3,200 MWh of storage, which Avantus is to deliver",
+    "value": "California utility that signed 20-year agreements in November 2026 to buy the output of 800 MW of solar and 3,200 MWh of batteries that Avantus is to build in Kern County; the agreements are subject to approval by the California Public Utilities Commission",
     "pages": [
-     "https://avantus.com/news"
+     "https://avantus.com/news/avantus-to-deliver-power-to-PGE"
     ],
-    "said": "Avantus to Deliver Reliable, Affordable Clean Power to PG&E in One of California’s Largest Clean Energy Deals ... Landmark power purchase agreements (PPAs) for 800 MW solar and 3,200 MWh storage to help meet California’s growing electricity demand",
+    "said": "today announced the signing of 20-year power purchase agreements (PPAs) with Pacific Gas and Electric Company (PG&E)* for Buttonbush 1A and 1B ... a combined 800 megawatts (MW) of solar generation and 3,200 megawatt-hours (MWh) of battery storage ... * The Power Purchase Agreements are subject to approval by the California Public Utilities Commission (CPUC).",
     "publisher": "Avantus",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_mend",
-     "day": "2026-12-21"
+     "by": "second reader, curt_v13",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-12-21"
+    "as_of": "2026-11-17"
    }
   },
   {
@@ -1145,10 +1145,10 @@
     ],
     "said": "Common stock of $1.00 par value HZN The New York Stock Exchange ... Bright Horizon Energy Corporation, a South Dakota corporation formerly known as Black Hills Corporation",
     "publisher": "Bright Horizon Energy, Form 8-K of 13 November 2026",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_companies",
-     "day": "2026-12-21"
+     "by": "second reader, curt_v13",
+     "day": "2026-12-22"
     },
     "ticker": "NYSE: HZN"
    },
@@ -1885,7 +1885,7 @@
     "publisher": "Crusoe",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v10",
+     "by": "second reader, curt_v13",
      "day": "2026-12-22"
     }
    },
@@ -1898,13 +1898,13 @@
     "publisher": "Crusoe",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v10",
+     "by": "second reader, curt_v13",
      "day": "2026-12-22"
     },
     "as": "investors"
    },
    "round": {
-    "value": "Series F, first closing, anticipated USD 3.9 billion in all, the part closed so far not stated, at a valuation of USD 30.9 billion after the money",
+    "value": "Series F, USD 3.9 billion for the whole round, at a valuation of USD 30.9 billion after the money",
     "pages": [
      "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding"
     ],
@@ -1912,12 +1912,12 @@
     "publisher": "Crusoe",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v10",
+     "by": "second reader, curt_v13",
      "day": "2026-12-22"
     },
     "date": "2026-09-17",
-    "kind": "Series F, first closing",
-    "amount": "anticipated USD 3.9 billion in all, the part closed so far not stated, at a valuation of USD 30.9 billion after the money",
+    "kind": "Series F",
+    "amount": "USD 3.9 billion for the whole round, at a valuation of USD 30.9 billion after the money",
     "investors": "Atreides Management, Mubadala Capital and Valor Equity Partners (co-leads), with Founders Fund, GIC, NVIDIA, Qatar Investment Authority, Radical Ventures and TPG among others",
     "class": "equity round"
    },
@@ -1932,7 +1932,7 @@
     "publisher": "Public Utility Commission of Texas",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v10",
+     "by": "second reader, curt_v13",
      "day": "2026-12-22"
     },
     "as_of": "2026-07-24"
@@ -2176,34 +2176,49 @@
    "status": {
     "value": "Private",
     "pages": [
-     "https://www.lsvp.com/company/base-power/"
+     "https://www.lsvp.com/companies/base-power.md"
     ],
-    "said": "**Status:** Private",
-    "publisher": "Lightspeed Venture Partners, an investor",
+    "said": "# Base Power ... **Status:** Private",
+    "publisher": "Lightspeed, an investor in Base Power",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v10",
+     "by": "second reader, curt_v13",
      "day": "2026-12-22"
     }
    },
    "owner": {
-    "value": "Lightspeed Venture Partners, among others",
+    "value": "Ribbit Capital, Addition, Valor Equity Partners and JPMorganChase's Strategic Investment Group (leads of the Series D), with Andreessen Horowitz, Altimeter, D1, Sands, Coatue, Energy Impact Partners, Thrive, Lightspeed and CapitalG among others",
     "pages": [
-     "https://www.lsvp.com/company/base-power/"
+     "https://jobs.a16z.com/company/base-power"
     ],
-    "said": "**Invested:** 2025 - **Funds:** LSVP",
-    "publisher": "Lightspeed Venture Partners",
+    "said": "3 Aug 2026 Series D Raised $1B Valuation $13B post-money Led by Ribbit, Addition, Valor, and JPMorganChase's Strategic Investment Group; a16z participated. Other investors included Altimeter, D1, Sands, Coatue, Layer Global, Energy Impact Partners, Thrive, Lightspeed, Trust Ventures, and CapitalG.",
+    "publisher": "Andreessen Horowitz, an investor in Base Power",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v10",
+     "by": "second reader, curt_v13",
      "day": "2026-12-22"
     },
     "as": "investors"
    },
-   "round": null,
-   "gaps": [
-    "round: Its Series D of 3 August 2026 stands on its release at businesswire.com, which could not be read (robots.txt timed out, tried five times), and in trade press; its own press, careers, core, about and utilities pages and its investors' pages (Lightspeed, a16z, CapitalG, Valor, Thrive, Altimeter, Addition, JPMorganChase) tell only the Series C or the USD 2.5 billion raised to date"
-   ],
+   "round": {
+    "value": "Series D, USD 1 billion at a valuation of USD 13 billion after the money",
+    "pages": [
+     "https://jobs.a16z.com/company/base-power"
+    ],
+    "said": "3 Aug 2026 Series D Raised $1B Valuation $13B post-money Led by Ribbit, Addition, Valor, and JPMorganChase's Strategic Investment Group; a16z participated. Other investors included Altimeter, D1, Sands, Coatue, Layer Global, Energy Impact Partners, Thrive, Lightspeed, Trust Ventures, and CapitalG.",
+    "publisher": "Andreessen Horowitz, an investor in Base Power",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v13",
+     "day": "2026-12-22"
+    },
+    "date": "2026-08-03",
+    "kind": "Series D",
+    "amount": "USD 1 billion at a valuation of USD 13 billion after the money",
+    "investors": "led by Ribbit Capital, Addition, Valor Equity Partners and JPMorganChase's Strategic Investment Group",
+    "class": "equity round"
+   },
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "Texas company that puts batteries in homes, sells the homes their power and runs the batteries as one fleet for the grid; it counts more than 40,000 homes and USD 2.5 billion raised to date",
@@ -2214,7 +2229,7 @@
     "publisher": "Base Power",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v10",
+     "by": "second reader, curt_v13",
      "day": "2026-12-22"
     },
     "as_of": "2026-12-22"
@@ -2268,6 +2283,93 @@
      "day": "2026-12-22"
     },
     "as_of": "2026-09-16"
+   }
+  },
+  {
+   "name": "NorthWestern Energy",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1130464/000110465926127601/tm2629827d1_8k.htm"
+    ],
+    "said": "completed its previously announced all-stock merger with NorthWestern Energy Group, Inc. ... with NorthWestern continuing as the surviving entity and a direct wholly owned subsidiary of the Company",
+    "publisher": "Bright Horizon Energy, Form 8-K of 13 November 2026",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v13",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Bright Horizon Energy Corporation, since the merger of 13 November 2026",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1130464/000110465926127601/tm2629827d1_8k.htm"
+    ],
+    "said": "Bright Horizon Energy Corporation, a South Dakota corporation formerly known as Black Hills Corporation ... completed its previously announced all-stock merger with NorthWestern Energy Group, Inc. ... with NorthWestern continuing as the surviving entity and a direct wholly owned subsidiary of the Company",
+    "publisher": "Bright Horizon Energy, Form 8-K of 13 November 2026",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v13",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Utility that plans to raise the power that can flow between Montana and Wyoming without a new line; the U.S. Department of Energy selected the project, for which it asked USD 26,500,000 of a total of USD 53,000,000",
+    "pages": [
+     "https://www.energy.gov/documents/selected-applications-de-foa-003580-spark"
+    ],
+    "said": "Prime Applicant: NorthWestern Energy Project Title: Enhancing Inter-State Transfer Capability Between Montana and Wyoming through Advanced Power Flow Control and Dynamic Line Rating ... Federal Funds Requested: $ 26,500,000 Total Project Value: $ 53,000,000",
+    "publisher": "U.S. Department of Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v13",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09"
+   }
+  },
+  {
+   "name": "Pattern Energy",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://patternenergy.com/sunzia-comes-online/"
+    ],
+    "said": "Pattern Energy is one of the world's largest privately owned developers and operators of clean energy and transmission infrastructure.",
+    "publisher": "Pattern Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v13",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "owner: patternenergy.com (about, news and SunZia pages) says it is privately owned and does not name the holders",
+    "round: the same pages name no equity round; CPP Investments, whose site is refused to this reader, was not asked"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Built and runs SunZia, about 3,650 MW of wind in New Mexico and the 550-mile line that carries it to Arizona and the western grid, CAISO's included; fully operational since June 2026",
+    "pages": [
+     "https://patternenergy.com/sunzia-comes-online/"
+    ],
+    "said": "The approximately 3,650-megawatt (MW) wind project and 550-mile high-voltage direct current (HVDC) transmission line that comprise SunZia are generating and delivering affordable, American-made energy from New Mexico to Arizona and to customers across the western grid.",
+    "publisher": "Pattern Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v13",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-06-18"
    }
   }
  ],
@@ -2346,6 +2448,7 @@
   }
  ],
  "gaps": [
-  "Base Power: round: Its Series D of 3 August 2026 stands on its release at businesswire.com, which could not be read (robots.txt timed out, tried five times), and in trade press; its own press, careers, core, about and utilities pages and its investors' pages (Lightspeed, a16z, CapitalG, Valor, Thrive, Altimeter, Addition, JPMorganChase) tell only the Series C or the USD 2.5 billion raised to date"
+  "Pattern Energy: owner: patternenergy.com (about, news and SunZia pages) says it is privately owned and does not name the holders",
+  "Pattern Energy: round: the same pages name no equity round; CPP Investments, whose site is refused to this reader, was not asked"
  ]
 }

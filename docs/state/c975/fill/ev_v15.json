@@ -16,7 +16,7 @@
    },
    "round": {
     "date": "2022-04-05",
-    "kind": "convertible note, since turned into preferred equity",
+    "kind": "preferred equity, first paid in as a convertible note",
     "amount": "USD 20 million",
     "investors": "Alliance Resource Partners",
     "url": "https://www.sec.gov/Archives/edgar/data/1086600/000155837022007742/arlp-20220331x10q.htm",
@@ -96,7 +96,7 @@
     "date": "2026-11-09",
     "what": "EVgo's operating loss widened to USD 49.4 million from USD 34.1 million, and USD 13.1 million of the difference was a larger impairment expense, mostly equipment written off.",
     "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
-    "said": "we had an operating loss of $49.4 million, an increase of $15.4 million, or 45%, compared to $34.1 million ... The increase was primarily driven by a $13.1 million increase in impairment expense, reflecting an 52 Table of Contents equipment write-off and, to a lesser extent, charges related to abandoned projects",
+    "said": "The increase was primarily driven by a $13.1 million increase in impairment expense, reflecting an ... equipment write-off and, to a lesser extent, charges related to abandoned projects ... we had an operating loss of $49.4 million, an increase of $15.4 million, or 45%, compared to $34.1 million",
     "publisher": "EVgo (SEC filing)"
    },
    "replaces": {
@@ -121,7 +121,7 @@
     "date": "2026-11-09",
     "what": "Most of the credit programs are winding down. EVgo still held USD 14.8 million paid for charging credits at 30 September 2026, which it expects to book as revenue over the next 2.3 years.",
     "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
-    "said": "Part of the decline reflects the expiration of OEM charging credits, which certain automakers provided to purchasers of their new vehicles as complimentary charging on our network. Those sessions have historically been the lowest-margin part of our charging business, and most of these programs are winding down. ... As of September 30, 2026, there was $14.8 million in consideration received for charging credits, for which the timing of revenue recognition is uncertain. The Company expects to recognize revenue for these amounts as customers use their charging credits over the next 2.3 years.",
+    "said": "As of September 30, 2026, there was $14.8 million in consideration received for charging credits, for which the timing of revenue recognition is uncertain. The Company expects to recognize revenue for these amounts as customers use their charging credits over the next 2.3 years. ... Part of the decline reflects the expiration of OEM charging credits, which certain automakers provided to purchasers of their new vehicles as complimentary charging on our network. Those sessions have historically been the lowest-margin part of our charging business, and most of these programs are winding down.",
     "publisher": "EVgo (SEC filing)"
    },
    "replaces": {
@@ -144,7 +144,7 @@
    "state": {
     "is": "final",
     "date": "2026-11-09",
-    "what": "Power gave USD 4.2 million of the rise, from more energy sold and higher utility rates; upkeep and rent on a larger network gave USD 3.5 million. Depreciation, counted apart, came to USD 18.7 million across the company.",
+    "what": "Power gave USD 4.2 million of the rise, from more energy sold and higher utility rates; upkeep and rent on a larger network gave USD 3.5 million.",
     "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
     "said": "a $4.2 million increase in energy costs from higher throughput, as well as an increase in utility rates and a $3.5 million increase in non-energy costs, resulting primarily from increased maintenance activities, rent and related expenses due to the growth of our network",
     "publisher": "EVgo (SEC filing)"
@@ -167,21 +167,21 @@
     "date": "2026-11-09",
     "what": "EVgo said that cash covers at least twelve months. It owed USD 229.4 million on its federal loan and had USD 409.0 million more open to borrow there, if it meets the loan's conditions.",
     "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
-    "said": "restricted cash on hand as of September 30, 2026 are sufficient to meet our current working capital and capital expenditure requirements for a period of at least twelve months ... As of September 30, 2026, the outstanding balance under the DOE Loan was $229.4 million, which includes $13.5 million in paid-in-kind interest. As of September 30, 2026, Swift Borrower had $409.0 million of principal remaining available to borrow under the DOE Loan, subject to the satisfaction of conditions",
+    "said": "As of September 30, 2026, the outstanding balance under the DOE Loan was $229.4 million, which includes $13.5 million in paid-in-kind interest. As of September 30, 2026, Swift Borrower had $409.0 million of principal remaining available to borrow under the DOE Loan, subject to the satisfaction of conditions ... restricted cash on hand as of September 30, 2026 are sufficient to meet our current working capital and capital expenditure requirements for a period of at least twelve months",
     "publisher": "EVgo (SEC filing)"
    }
   },
   {
    "gap": "",
    "date": "2026-11-02",
-   "what": "LS Power's offer for EVgo adds up to about two hundred and seventy million dollars: USD 2.00 in cash for each of the 141,715,720 Class A shares except the 5,882,352 it holds already. With its Class B shares it has 56.81% of the votes.",
-   "kind": "private round or project finance",
+   "what": "LS Power's offer for EVgo adds up to about two hundred and seventy million dollars: USD 2.00 in cash for each of the 141,715,720 Class A shares, by the count of July 2026, except the 5,882,352 it holds already. With its Class B shares it has 56.81% of the votes.",
+   "kind": "acquisition or merger",
    "parties": "LS Power; EVgo",
    "law": false,
    "rank": 1,
    "url": "https://www.sec.gov/Archives/edgar/data/1821159/000110465926120924/xslSCHEDULE_13D_X02/primary_doc.xml",
    "title": "Schedule 13D, Amendment No. 2, on EVgo Inc.",
-   "said": "5,882,352 shares of Class A Common Stock of the Issuer held by EVgo Member Holdings, LLC ... 56.81% of the Class A Common Stock and Class B Common Stock held by such persons voting together as a single class, based on 141,715,720 shares of Class A Common Stock issued and outstanding ... a proposal (the \"Proposal\") for LS Power to acquire all of the outstanding shares of Class A Common Stock that are not owned by it for a purchase price of $2.00 per share in cash",
+   "said": "5,882,352 shares of Class A Common Stock of the Issuer held by EVgo Member Holdings, LLC ... 56.81% of the Class A Common Stock and Class B Common Stock held by such persons voting together as a single class, based on 141,715,720 shares of Class A Common Stock issued and outstanding and 172,800,000 shares of Class B Common Stock issued and outstanding as of July 28, 2026 ... a proposal (the \"Proposal\") for LS Power to acquire all of the outstanding shares of Class A Common Stock that are not owned by it for a purchase price of $2.00 per share in cash",
    "publisher": "LS Power (SEC filing)",
    "state": {
     "is": "still open",
@@ -237,8 +237,8 @@
   {
    "gap": "Nasdaq told Blink Charging that its shares still closed belo",
    "date": "2026-07-28",
-   "what": "Nasdaq gave Blink Charging a second and last period, to 25 January 2027, to bring its shares back above the USD 1.00 minimum bid: they must close at USD 1.00 or more for at least 10 business days in a row, or Nasdaq will tell the company its shares are to be delisted.",
-   "kind": "other",
+   "what": "Nasdaq gave Blink Charging a second period, to 25 January 2027, to bring its shares back above the USD 1.00 minimum bid: they must close at USD 1.00 or more for at least 10 business days in a row, or Nasdaq will tell the company its shares are to be delisted.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
    "parties": "Blink Energy; Nasdaq",
    "law": false,
    "rank": 1,
@@ -262,7 +262,7 @@
   {
    "gap": "",
    "date": "2026-12-21",
-   "what": "Pilot said its charging network for cars had reached 332 travel centers and 1,430 stalls in 40 states, after 20 locations and 100 stalls were added in the second half of 2026.",
+   "what": "Pilot said its charging network for cars had reached 332 locations and 1,430 stalls in 40 states, after 20 of those locations and 100 stalls were added in the second half of 2026.",
    "kind": "record or published count",
    "parties": "Pilot",
    "law": false,
@@ -295,7 +295,7 @@
    "state": {
     "is": "final",
     "date": "2026-12-21",
-    "what": "The same table stood at 77,269 at the end of September 2026, so about five thousand one hundred ports were added in the twelve weeks since, more than in any full quarter of 2026 before it.",
+    "what": "The same table stood at 77,269 at the end of September 2026, so about five thousand one hundred ports were added in under three months, more than in any full quarter of 2026 before it.",
     "url": "https://afdc.energy.gov/stations/states?date=2026-09-30",
     "said": "Historical Data: You are viewing historical station counts from 9/30/2026. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,996 697 4,804 82,511 | 260,097 698 | 182,118 | 77,269",
     "publisher": "US Department of Energy, Alternative Fuels Data Center"
@@ -387,7 +387,7 @@
    "state": {
     "is": "final",
     "date": "2025-09-30",
-    "what": "The same table stood at 49,867 at the end of 2024, so nearly twelve thousand seven hundred ports were added in the first nine months of 2025.",
+    "what": "The same table stood at 49,867 at the end of 2024, so about twelve thousand six hundred and fifty ports were added in the first nine months of 2025.",
     "url": "https://afdc.energy.gov/stations/states?date=2024-12-31",
     "said": "Historical Data: You are viewing historical station counts from 12/31/2024. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,429 748 4,460 69,583 | 195,699 788 | 145,019 | 49,867",
     "publisher": "US Department of Energy, Alternative Fuels Data Center"
@@ -408,7 +408,7 @@
    "state": {
     "is": "final",
     "date": "2026-12-22",
-    "what": "The table counts the ports of stations open on the day; those out of service for a time are left out unless a reader adds them. Older chargers are in it, home chargers are not.",
+    "what": "The table counts the ports of stations in service on the day; those out of service for a time are left out unless a reader adds them. Older chargers are in it, home chargers are not.",
     "url": "https://afdc.energy.gov/stations/states",
     "said": "This table shows available alternative fueling station counts by state and fuel type. Temporarily unavailable stations may be included by checking the box below. ... Includes legacy chargers but does not include residential electric vehicle charging infrastructure. ... For electric, the total includes charging ports rather than station locations.",
     "publisher": "US Department of Energy, Alternative Fuels Data Center"
@@ -501,7 +501,7 @@
   }
  ],
  "not_found": [
-  "Tesla's own price for drivers of other cars: tesla.com refuses automated reading, and its shareholder deck of October 2026 was the only other page of Tesla's considered",
+  "Tesla's own price for drivers of other cars: tesla.com refuses automated reading, and its shareholder deck of October 2026 at the SEC gives no price",
   "Walmart's own count after 21 August 2026 (100 stores in 20 states): its newsroom, location facts, climate page and 10-Q for October 2026 tell no later one",
   "How the Transportation Energy Institute counts its 80,547 ports: the NACS page of 20 November 2026 says only that they are US public fast chargers",
   "The use at which a station pays back: no page read of a filing, a national laboratory or the Department of Energy states one",

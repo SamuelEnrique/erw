@@ -715,6 +715,14 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertEqual(R.same_months(t, s, lambda *_: None, "trend 1"), t + f" Against the same months of 2024, 2026 stands {100 * (1 - now / two):.0f}% below.")
         self.assertIn("the same months of 2025 and", R.same_months("US plants made 180 in September 2026.", s, lambda *_: None, "trend 1"))
 
+    def test_a_key_figure_a_trend_gives_is_told_once(self):
+        fig = lambda t: {"text": t, "sources": ["S1"]}      # noqa: E731
+        figs = [fig("The average was USD 108.70 per SWU in 2025, against 97.66 in 2024.")] + [fig(f"Plant {n} can make {n}00,000 pounds a year.") for n in range(1, 5)]
+        facts = ["Owners paid an average USD 108.70 per SWU in 2025, 11% more than the 97.66 of 2024."]
+        self.assertEqual(SR.told_by_trends(figs, facts), figs[1:])
+        self.assertEqual(SR.told_by_trends(figs[:4], facts), figs[:4])      # four stay
+        self.assertEqual(SR.told_by_trends(figs, ["In 2025 a plant of 100,000 pounds opened."]), figs)
+
     def test_the_bound_and_the_day_of_a_round_stay_with_it(self):
         import run as R
         row = R.round_row("Radiant", "Series D, more than USD 300 million, as announced on 17 December 2025, December 2025, led by Draper Associates", ["S1"])

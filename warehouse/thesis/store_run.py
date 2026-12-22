@@ -427,6 +427,17 @@ def later_figures(key, folder=None):
         return json.load(f).get(key) or []
 
 
+def told_by_trends(figs, facts, floor=4):
+    """Chain 975 (both readers of uranium try 6: "Timing restates all four trends"): the key figures without those whose numbers a trend's
+    Fact above already gives, half of them or more; at least `floor` stay, in the order they are read."""
+    nums = lambda t: {n.rstrip(".,").replace(",", "") for n in re.findall(r"(?<![\w.,-])\d[\d,]*(?:\.\d+)?", t)      # noqa: E731
+                      if not re.fullmatch(r"(?:19|20)\d\d|[12]?\d|3[01]", n.rstrip(".,"))}
+    said = nums(" ".join(facts))
+    again = [f for f in figs for n in [nums(f["text"])] if len(n & said) >= 2 and len(n & said) >= 0.5 * len(n)]
+    again = again[:max(0, len(figs) - floor)]
+    return [f for f in figs if not any(f is a for a in again)]
+
+
 def figures(key, events, checked_ids, folder=None):
     """The niche's key figures: the checked events of the store that size its market (a price today, a volume, what is being
     built, a cost, how much is used), named in lists/store/figures.json in the order they are read. The assembly prints them

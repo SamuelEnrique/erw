@@ -6268,6 +6268,10 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             log(f"    timing: its paragraph cites the {len(few)} source(s) of the evidence it says, not all {len(timing['text']['sources'])}")
             timing["text"]["sources"] = few
     if figs_:      # the store's figures first; of the writer's lines those that say something else
+        fewer_ = st_.told_by_trends(figs_, [str((t_.get("fact") or {}).get("text") or "") if isinstance(t_.get("fact"), dict) else str(t_.get("fact") or "") for t_ in trends])
+        if len(fewer_) < len(figs_):
+            log(f"    timing: {len(figs_) - len(fewer_)} key figure(s) whose numbers a trend above gives, not told twice")
+            figs_ = fewer_
         # with four figures or more the writer's lines only tell the stage's paragraph again (six writers of try 3 said so)
         more = [] if len(figs_) >= 4 else [e for e in timing["evidence"] if max(sy_.share(f_["text"], e["text"]) for f_ in figs_) < 0.5]
         timing["evidence"] = [{"text": f_["text"], "sources": f_["sources"]} for f_ in figs_] + more[:3]

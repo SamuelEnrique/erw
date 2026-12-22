@@ -1,0 +1,134 @@
+{
+ "by": "second reader, queue_v12",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.round": {
+   "mark": "right",
+   "why": "Year checked: the investor's index of posts (https://www.activeimpactinvestments.com/insights) dates 'the series a team' 2026-03-04, the post cites Carta data from the second half of 2025, and ThinkLabs's release of 10 November 2026 says 'a $28 million Series A funding round earlier this year'. The post says 'recently closed', so March 2026 is the month of the report; no page read gives the closing day."
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": "The release is older than a year; the company's own news page, read today, shows no sale, listing or later round."
+  },
+  "c2.owner": {
+   "mark": "wrong",
+   "why": "The cited release (29 May 2025) speaks only of a strategic partnership and two board seats and never says that Energize Capital put money in, so it says less than the claim. The fact itself stands on the investor's own page of the same day, https://energizecap.com/insights/why-we-invested-in-nira-energy: 'Energize Capital is proud to lead a strategic growth investment in Nira Energy'; cite that page."
+  },
+  "c2.round": {
+   "mark": "wrong",
+   "why": "The cited release announces a strategic partnership, not a funding round. The investor's own page of the same day (https://energizecap.com/insights/why-we-invested-in-nira-energy) names the round: a strategic growth investment that Energize Capital leads, no amount given. The date, the board seats and 'not disclosed' are right; the round's name and the page are not."
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "wrong",
+   "why": "All the figures and dates stand on the page, but 'only those studied loads must commit within 60 days' does not. The report says studied loads must commit within 60 days and never says only they must; the staff table attached to it gives 60 days to sign after the results for base loads too, and the PUC rule 25.194(h)(3)(A) says a batch zero load must execute the agreement, with a loss of 50% for a committed base load that withdraws before that deadline. Drop 'only'."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "wrong",
+   "why": "The page does say that CAISO's Cluster 15 had to re-submit in 2024 and that many did not, but it lists this under request pauses and queue caps, as a reason for the smaller active queue and the fewer new requests, not as an example of why capacity left in 2025. Those exits date from 2024 (the lab uses the resubmittal deadline as the withdrawal date), so they do not bear out the event, which is about 2025."
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}
