@@ -1,4 +1,4 @@
-Marks of the third gathering that the second reader took back (23:20 UTC, 22 December 2026, while marking gather3b):
+Marks of the third gathering that the second reader took back (23:13 UTC, 22 December 2026, while marking gather3b):
 
 - e13.state (Invenergy's leases): marked right, is wrong. "Nothing later changed it" is false: eight states sued on 22 September 2026 to set aside three of the four cancellations
   (https://ag.ny.gov/sites/default/files/court-filings/new-york-et-al-v-u.s-department-of-the-interior-et-al-complaint-2026.pdf). It was refused with its event; the cell goes round again.
