@@ -1,0 +1,24 @@
+{
+ "kept": 68,
+ "dropped": [
+  {
+   "id": "c2.status",
+   "claim": "Lightning Renewables, LLC: is Private, today",
+   "mark": "wrong",
+   "why": "The page is Archaea's quarterly report for September 2022, four years old: it calls Lightning a joint venture with Republic and cannot say what is so today; no later page read shows a change (Republic's report of 30 September 2026 still carries such a venture, unnamed), so the cell needs a newer page."
+  },
+  {
+   "id": "e21",
+   "claim": "on 2025-12-31: A dairy plant's own carbon score earns far more California credits than the standard one. Seven of Aemetis' dairies won scores of their own in 2025, minus 385 on average against the default of minus 150, which gave 160% more credits from the same gas.",
+   "mark": "wrong",
+   "why": "The page says the approvals 'allowed us to generate 160% more LCFS credits from RNG sales'; it does not say 'from the same gas', and the same paragraph says that higher production also raised the number of credits."
+  },
+  {
+   "id": "e23",
+   "claim": "on 2026-11-09: Ameresco's biogas business, nearly all of it now Neogenyx Fuels, earned an adjusted EBITDA of USD 69.1 million in 2025 and USD 53.3 million in the first nine months of 2026. After interest and wear on the plants it lost USD 5.5 million in 2025. The segment sells power and heat as well as RNG (computed from thousands).",
+   "mark": "wrong",
+   "why": "The two adjusted EBITDA figures and the loss of USD 5.5 million stand, but the page nowhere says that the segment sells power and heat as well as RNG, nor calls it a biogas business: it says only that substantially all of the segment is now Neogenyx Fuels."
+  }
+ ],
+ "pointers": []
+}

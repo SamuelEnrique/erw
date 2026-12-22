@@ -650,15 +650,15 @@
     }
    },
    "owner": {
-    "value": "UGI Energy Services holds 99.99%, through UGI Dakota, LLC; the other owners, Sevana Bioenergy and a subsidiary of California Bioenergy, manage the projects day to day",
+    "value": "UGI Energy Services and South Dakota Biogas LLC. CalBio bought Sevana Bioenergy's interest in South Dakota Biogas in August 2026",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/884614/000088461426000070/ugi-20260930.htm"
+     "https://americanbiogascouncil.org/california-bioenergy-increases-stake-in-south-dakota-dairy-rng-projects/"
     ],
-    "said": "Ownership Interest Investees 2026 2025 2026 2025 ... MBL Bioenergy 226 222 99.99% 99.99% ... MBL Bioenergy is a company jointly owned by UGI Dakota, LLC (a wholly-owned subsidiary of Energy Services), Sevana Bioenergy and a subsidiary of California Bioenergy. ... our partners manage the day-to-day project management and operations for MBL Bioenergy and its subsidiaries.",
-    "publisher": "UGI Corporation (SEC filing)",
+    "said": "September 23, 2026 ... California Bioenergy LLC (“CalBio”) completed its acquisition last month of Sevana Bioenergy’s interest in South Dakota Biogas LLC, a joint venture previously held by the two companies. South Dakota Biogas LLC and UGI Energy Services (“UGIES”) hold ownership interests in MBL Bioenergy",
+    "publisher": "CalBio, by the American Biogas Council",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_v9",
+     "by": "second reader, rng 1",
      "day": "2026-12-22"
     },
     "as": "owner"
@@ -681,18 +681,18 @@
     }
    ],
    "role": {
-    "value": "Joint venture that develops dairy RNG projects in South Dakota: three dairy waste digester systems.",
+    "value": "Joint venture that develops and runs dairy RNG at eight farms in South Dakota, in three clusters: about 5.5 million gallons equivalent (GGE) of vehicle fuel a year (computed).",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/884614/000088461426000070/ugi-20260930.htm"
+     "https://americanbiogascouncil.org/california-bioenergy-increases-stake-in-south-dakota-dairy-rng-projects/"
     ],
-    "said": "The sole purpose of MBL Bioenergy is the development of RNG projects in South Dakota comprising three dairy waste anaerobic digester systems.",
-    "publisher": "UGI Corporation",
-    "read": "2026-12-21",
+    "said": "MBL Bioenergy, a joint venture partnership formed to develop and operate eight dairy renewable natural gas (“RNG”) projects in South Dakota ... Combined, the three clusters are producing approximately 2,000,000 standard cubic feet of renewable compressed natural gas (“R-CNG”) per day, equivalent to approximately 15,000 gasoline gallon equivalents (“GGEs”) of vehicle-ready fuel, or approximately 5,500,000 GGEs annually.",
+    "publisher": "CalBio, by the American Biogas Council",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, rng 1",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-09-30"
+    "as_of": "2026-09-23"
    }
   },
   {
@@ -2499,6 +2499,44 @@
     },
     "as_of": "2026-10-01"
    }
+  },
+  {
+   "name": "Lightning Renewables, LLC",
+   "status": null,
+   "owner": {
+    "value": "Archaea Energy (60%) and Republic Services (40%), at the end of September 2022",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1823766/000182376622000025/lfg-20220930.htm"
+    ],
+    "said": "The Company holds a 60% ownership interest in the Lightning JV ... Republic holds a 40% noncontrolling ownership interest in the Lightning JV",
+    "publisher": "Archaea Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 1",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": null,
+   "gaps": [
+    "status: the second reader marked what was found wrong: The page is Archaea's quarterly report for September 2022, four years old: it calls Lightning a joint venture with Republic and cannot say what is so today; no later page read shows a change (Republic's report of 30 September 2026 still carries such a venture, unnamed), so the cell needs a newer page.",
+    "round: not found on a primary page"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Joint venture of Archaea Energy and Republic Services, formed in 2022 to build 39 RNG plants at Republic's landfills across the US.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1823766/000182376622000025/lfg-20220930.htm"
+    ],
+    "said": "Lightning Renewables, LLC, a joint venture with Republic Services Renewable Energy, LLC ... On May 5, 2022, the Company and Republic Services, Inc. (“Republic”) announced the formation of the Lightning JV to develop 39 RNG projects across the U.S. that will be located at various landfill sites owned or operated by Republic.",
+    "publisher": "Archaea Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2022-09-30"
+   }
   }
  ],
  "plants": [
@@ -2614,6 +2652,8 @@
  "gaps": [
   "PSI Fuels: status: the joint release on berqrng.com of 19 November 2026 names two co-founders and does not say whether the company is private; its own site is on the permission list and was not opened",
   "PSI Fuels: owner: the same release names Jeff Lucero and Aaron Lay as co-founders and states no owner; its own site was not opened",
-  "PSI Fuels: round: the same release says BerQ RNG will invest in its stations through a joint venture and gives no amount and no date of closing"
+  "PSI Fuels: round: the same release says BerQ RNG will invest in its stations through a joint venture and gives no amount and no date of closing",
+  "Lightning Renewables, LLC: status: the second reader marked what was found wrong: The page is Archaea's quarterly report for September 2022, four years old: it calls Lightning a joint venture with Republic and cannot say what is so today; no later page read shows a change (Republic's report of 30 September 2026 still carries such a venture, unnamed), so the cell needs a newer page.",
+  "Lightning Renewables, LLC: round: not found on a primary page"
  ]
 }

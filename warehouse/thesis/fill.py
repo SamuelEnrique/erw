@@ -422,6 +422,10 @@ def merge(fill, marks, comp=None, year=None, today=None):
             m = said_of.get(f"c{i}.{k}") or {}
             if m.get("mark") == "wrong" and k not in new and cl.filled(row.get(k)) and not row[k].get("checked"):
                 row[k] = None
+        if (said_of.get(f"c{i}.status") or {}).get("mark") != "right" and not cl.filled(row.get("status")):
+            for k in ("owner", "round"):      # chain 975 (session 31027, rng): "no round applies" rests on the status, and goes with one that was refused
+                if cl.not_applying(row.get(k)):
+                    row[k] = None
         settle(row, c.get("not_found") or {}, said_of, i)
     plants = {p["plant"]: p for p in comp.get("plants") or []}
     for i, p in enumerate(fill.get("plants") or [], 1):

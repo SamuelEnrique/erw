@@ -235,5 +235,20 @@ class PointerTwice(unittest.TestCase):
         self.assertTrue(old["what"].startswith(got["event"]) and not new["what"].startswith(got["event"]))
 
 
+class RefusedStatus(unittest.TestCase):
+    """Session 31027 (rng, 22 December): a joint venture's status was refused, and its "no round applies" stood without one."""
+    def test_no_round_applies_goes_with_the_refused_status(self):
+        import fill as fl
+        cell = {"url": "https://www.example.com/a", "said": "Bright, a joint venture of A and B", "publisher": "A"}
+        fill = {"key": "k", "niche": "n", "geography": "United States", "by": "filler", "day": "2026-12-22", "events": [], "companies": [
+            {"name": "Bright", "role": dict(cell, value="Joint venture of A and B"), "status": dict(cell, value="Private"), "owner": dict(cell, value="A and B"),
+             "round": {"applies": False, "why": "joint venture"}, "not_found": {}}]}
+        for mark, held in (("wrong", None), ("right", {"applies": False, "why": "joint venture"})):
+            marks = {"by": "reader", "day": "2026-12-22", "marks": {"c1.role": {"mark": "right"}, "c1.status": {"mark": mark, "why": "old"}, "c1.owner": {"mark": "right"}}}
+            comp, _, _, _ = fl.merge(fill, marks, today="2026-12-22")
+            self.assertEqual(comp["companies"][0]["round"], held)
+            self.assertEqual([x for x in fl.cl.validate(comp) if "does not fit" in x], [])
+
+
 if __name__ == "__main__":
     unittest.main()
