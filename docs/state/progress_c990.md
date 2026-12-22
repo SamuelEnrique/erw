@@ -53,6 +53,8 @@ Do not edit the audit itself. Push with `bash docs/state/c990/tools/push.sh`, wh
   readers of four at 8.
 - 17:06 the stack to landing 53 built here and all 105 addresses read at both widths; 45 of the value check's finds explained (carbon
   loaded after the build, held grids, the paused Roundup). Rows C990-55 to 57 new: no landing yet, window 1 has not been told but by this branch.
+- 17:10 window 1 has written landings 54 to 56 (the queues tab's labels, plan numbering out of the words, the car game's answer first); not
+  read here yet. Still nothing past landing 17 on main.
 
 ## Settled, so that nobody looks again
 

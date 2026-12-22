@@ -46,7 +46,7 @@ new). After the landings:
 "Nothing named left" is not praise: a page's line in the tables may still name a weakness no row was written for. **What is left
 after the landings is mostly yours:** questions 1 and 2, your paragraph on About, the Research findings, and the four demo pages,
 which are open now and so wait for your yes (`wip/c970-demos`). The tag that keeps search engines away (C990-4) stays on until you say
-to open.
+to open: its mend is written on `wip/c970-search-tag` and waits for question 4 of window 1's review page.
 
 ## What needs your word
 
