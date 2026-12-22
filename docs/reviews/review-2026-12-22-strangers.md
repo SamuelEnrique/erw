@@ -90,7 +90,8 @@ quoted:
   license", to be mended before the map opens. Its question 3 asks Samuel whether the map may show them and
   recommends no.
 - **Item 15 is wrong in its second half.** The Research card headed "barely moved" is right for ERCOT, which it
-  names: 38.8 percent in 2019 and 40.9 in 2025. The chart's 33 to 52 percent is not ERCOT's line. The first half
+  names: 38.8 percent in 2019 and 40.9 in 2025. (Which line the reader's 33 to 52 percent was, the audit does
+  not say and I have not seen.) The first half
   ("Today's finding" of 17 December) is not withdrawn by the audit.
 - **Item 19 does not hold.** The overhead ratio of 1.56 was decided on 29 November. It is a ruling, not an
   oversight; a stranger may still ask, and the page can say whose choice it is.
