@@ -59,7 +59,7 @@ Hallador's Merom plant, 1,080 MW by its owner's rating, has a filing that sets o
 
 Source: S18. Segment profit is before depreciation, interest and tax, so it is not what is left for the owner.
 
-Revenue a MWh did not move. More than half of the fall is power that Hallador bought in; labor and other costs rose as well. It bought 513 thousand MWh, 14 percent of what it sold [a], against 7 percent the year before [a], while Merom's own output fell 15 percent [a]. If the whole of that cost line is for those MWh, each one cost about USD 67 [a], against USD 45.76 received for energy. In money, the segment made USD 19.8 million in the nine months against USD 67.7 million [a]. The third quarter alone was better, USD 11.34 a MWh, and still below the USD 16.42 of a year before [S18].
+Revenue a MWh did not move. More than half of the fall is power that Hallador bought in; labor and other costs rose as well. It bought 513 thousand MWh, 14 percent of what it sold [a], against 7 percent the year before [a], while Merom's own output fell 15 percent [a]. If the whole of that cost line is for those MWh, each one cost about USD 67 [a], against USD 45.76 received for energy. The third quarter alone was better, USD 11.34 a MWh, and still below the USD 16.42 of a year before [S18].
 
 ### What capacity already sold is worth
 
@@ -140,7 +140,7 @@ A new coal plant is assumed to cost 5.3 to 7.5 times as much a kW as a large gas
 
 Source: T1, the average of each year's months. October 2026 alone was 167,461.9 MW at 41.6 percent, preliminary [S1]; October 2025 was 169,169.9 MW at 42.4 percent [T2].
 
-The fleet lost 41 percent of its capacity in ten years, on average 11,623 MW a year [a]. Its rate of use stepped down after 2018, from between 52.8 and 54.3 percent to between 40.5 and 49.1, with no steady fall since. Some of the loss is plants that changed to gas and still run. The slowdown is recent: the fall from December 2025, 168,269.9 MW [T2], to October 2026 was 808.0 MW in ten months [a], on preliminary figures. The pages do not say which units that is; Coleto Creek is not among them (section 5). The fleet that is left is old. Units that began in 1970 to 1989 are 71 percent of it [a] [T4].
+The fleet lost 41 percent of its capacity in ten years, on average 11,623 MW a year [a]. Its rate of use stepped down after 2018, from between 52.8 and 54.3 percent to between 40.5 and 49.1, with no steady fall since. Some of the loss is plants that changed to gas and still run. The slowdown is recent: the fall from December 2025, 168,269.9 MW [T2], to October 2026 was 808.0 MW in ten months [a], on preliminary figures. The pages do not say which units that is; Coleto Creek is not among them (section 5). Units that began in 1970 to 1989 are 71 percent of it [a] [T4].
 
 ### 4.2 Coal power: a rebound in 2025, given back in part in 2026
 
@@ -258,7 +258,7 @@ Three readings of it:
 
 - **The dated part is small:** 38,691.3 MW, 23 percent of the coal fleet [a].
 - **A fifth of the dated part is already doubtful.** Beside the 3,249.5 MW under orders, 4,343.3 MW has a date that the owner or a regulator has put off, Brandon Shores and Columbia, or allowed to slip, Kingston 1 to 6 and Cumberland 1 [a]. Together that is 7,592.8 MW, 20 percent [a]. The extension of Brandon Shores is not beyond challenge: Maryland's consumer advocate asked for a rehearing in September 2026 [S30].
-- **2027 and 2028 are where the list meets the fleet.** The two years hold 18,278.5 MW [a]. The record gives little reason to take a list at its word: in 2025 owners closed 2.6 GW of the 8.5 GW they had planned, 31 percent [a], put off 4.8 GW and cancelled 1.1 GW [S42].
+- **2027 and 2028 are where the list meets the fleet.** The two years hold 18,278.5 MW [a]. In 2025 owners closed 2.6 GW of the 8.5 GW they had planned, 31 percent [a], put off 4.8 GW and cancelled 1.1 GW [S42].
 
 The list also misses closings. Vistra expects to stop burning coal at Miami Fort, 1,020 MW, by early 2028, and says that its dates may change with the economics or if it is required to run on [S29]; the federal list has no date for the plant [T4].
 
@@ -299,7 +299,7 @@ The bill can be read at two owners. Campbell cost USD 647 million to keep and ru
 
 Source: T6 for output, T4 for summer capacity. The fleet's average in 2025 was 48.8 percent [T1]. Newton's figures for 2026 lack a month and are left out.
 
-How hard a plant runs does not decide whether it stays. Three of Vistra's four plants with a coal end date ran well above the national rate in 2025. Schahfer, which is held open, ran at 22 percent, less than half of it [a]. Pleasants hardly ran in 2025 and made far more in 2026, the year its owner went into bankruptcy.
+How hard a plant runs does not decide whether it stays. Three of Vistra's four plants with a coal end date ran well above the national rate in 2025. Schahfer, which is held open, ran at 22 percent, less than half of it [a].
 
 ## 6. Who is where
 
@@ -384,7 +384,7 @@ E&E News has reported doubts about whether the Alaska plant stands on firm groun
 |---|---|---|---|---|
 | Federal award, up to | Four projects: Warrior Run and Puerto Rico, both plants of the name AES; Alaska; West Virginia | USD 350 million | 4 June 2026 | S36, S37 |
 | of it, restart | Warrior Run, 205 MW, shut in 2024 | USD 78,000,000, half the cost | Page of 5 October 2026 | S38 |
-| of it, design | Alaska, 1,250 MW | USD 89,000,000 | Page of 5 October 2026 | S38 |
+| of it, design | Terra Energy Center, Alaska, 1,250 MW | USD 89,000,000 | Page of 5 October 2026 | S38 |
 | Federal money under the Defense Production Act, a law that lets the government pay to secure supply, up to | Twelve projects at coal plants | USD 425 million | 4 June 2026 | S39 |
 | Federal award, one job | Mitchell 2 cooling tower | USD 51 million of USD 191 million | June 2026 | S32 |
 | Federal award | Six projects at coal plants | USD 175 million | 11 February 2026 | S52 |
@@ -398,7 +398,7 @@ E&E News has reported doubts about whether the Alaska plant stands on firm groun
 What it shows:
 
 - **Federal programmes are the largest source, up to USD 950 million together [a]; the largest single sum is KOREIT's USD 500 million, a commitment.** Two of the three programmes are limits [S37, S39], and none is shown here as paid out. The four jobs whose own federal sum is on a cited page come to USD 253 million [a]. The federal part is half at Warrior Run, 27 percent at Mitchell [a] and 19 percent at Ghent [a]; the rest is for the owners to find. At Mitchell, Kentucky's approval depends on the federal money arriving [S32].
-- **The money mends and designs; it does not yet build.** The Alaska award is for engineering and design [S38]. At the federal cost assumption for a new coal plant with capture, 1,250 MW would cost USD 6.9 billion to USD 9.7 billion before interest, and before what it costs to build in Alaska [a] [S44]. KOREIT's USD 500 million is for Terra Energy Center, which appears to be the same plant.
+- **The money mends and designs; it does not yet build.** The Alaska award is for engineering and design [S38]. At the federal cost assumption for a new coal plant with capture, 1,250 MW would cost USD 6.9 billion to USD 9.7 billion before interest, and before what it costs to build in Alaska [a] [S44]. It goes to Terra Energy Center Corporation [S38], whose plant KOREIT's USD 500 million is for [S98].
 - **Two trades have a price.** Keystone's share came to USD 348 a kW [a]; Colstrip's shares went for nothing. At Colstrip the taker took on the operating cost [S56].
 - **Venture money is thin.** The one round, USD 18 million, went to a maker of carbon capture.
 
@@ -418,7 +418,7 @@ What it shows:
 | 8 December 2026 | Ohio, Senate Bill 151 | A coal plant that agreed in a settlement to shut must run on, if certain conditions are met; covers earlier settlements and plants of cooperatives, by the bill's analysis [S12] | Takes effect on 9 March 2027 [S13] |
 | 4 June 2026 | Colorado, act on units held open by federal order | A utility with a unit held open by federal order must report its cost and output after 150 days, then every 90 [S40] | Law |
 
-The states pull in two directions. Ohio's law can hold a plant past the date its owner agreed to; the one Ohio unit with a date in the federal list is Cardinal 3, 620 MW, December 2028 [T4], which Buckeye Power owns [T11]. Miami Fort, 1,020 MW, also in Ohio, is to stop burning coal by early 2028 by its owner's word [S29]; the pages do not say that a settlement binds either. Colorado's law only makes the cost visible. The EPA repeals and the delay on ash water cut what a plant must spend to stay; they bring no revenue to a unit that seldom runs.
+The states pull in two directions. Ohio's law can hold a plant past the date its owner agreed to; the one Ohio unit with a date in the federal list is Cardinal 3, 620 MW, December 2028 [T4], which Buckeye Power owns [T11]. Miami Fort, 1,020 MW, also in Ohio, is to stop burning coal by early 2028 by its owner's word [S29]; the pages do not say that a settlement binds either. The EPA repeals and the delay on ash water cut what a plant must spend to stay; they bring no revenue to a unit that seldom runs.
 
 ## 9. The last twelve months, in order of weight
 
@@ -437,10 +437,9 @@ The states pull in two directions. Ohio's law can hold a plant past the date its
 13. **26 July 2026.** The owner of Pleasants, 1,278 MW, files for Chapter 11 [S31].
 14. **1 October to 2 November 2026.** Arizona Public Service's partner says that Four Corners will run past 2031; the utility's plan finds that this could save close to USD 1 billion [S20, S21].
 15. **8 December 2026.** Ohio enacts its law on plants that agreed to shut [S12, S13].
-16. **1 April 2026.** WEC keeps Oak Creek 7 and 8 through 2027 [S43].
-17. **September 2026.** Vistra retires Coleto Creek as a coal plant [S29], and Talen sells its share of Keystone [S30].
-18. **19 February 2026.** EPA repeals most of the 2024 tightening of the mercury limits [S49, S50].
-19. **11 February 2026.** The President seeks military contracts for coal power [S51]; USD 175 million goes to six coal projects [S52].
+16. **September 2026.** Vistra retires Coleto Creek as a coal plant [S29], and Talen sells its share of Keystone [S30].
+17. **19 February 2026.** EPA repeals most of the 2024 tightening of the mercury limits [S49, S50].
+18. **11 February 2026.** The President seeks military contracts for coal power [S51]; USD 175 million goes to six coal projects [S52].
 
 ## 10. Open questions
 

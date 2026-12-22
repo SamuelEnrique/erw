@@ -1891,6 +1891,55 @@
    }
   },
   {
+   "date": "2026-11-16",
+   "what": "Montauk Renewables gives a part of its RINs to the counterparties that use its RNG as transportation fuel. In the first nine months of 2026 they kept 5,224 thousand of the 45,886 thousand RINs made, or 11.4%, against 4,288 thousand of 31,570 thousand, or 13.6%, a year before. In the third quarter alone it was 2,191 thousand of 16,237 thousand, or 13.5%, against 1,178 thousand of 11,228 thousand, or 10.5% (all computed). So the share moves from quarter to quarter and shows no steady rise.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Montauk Renewables",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+     "title": "Quarterly report, third quarter 2026",
+     "page_age": "",
+     "passages": [
+      "net of a portion of Environmental Attributes shared with off-take counterparties as consideration for such counterparties using the RNG as a transportation fuel. ... Current RIN generation ( x 11.6935) (2) 16,237 11,228 5,009 44.6 % Less: Counterparty share (RINs) (2,191 ) (1,178 ) (1,013 ) (86.0 %) ... For the nine months ended September 30, ... Current RIN generation ( x 11.6935) (2) 45,886 31,570 14,316 45.3 % Less: Counterparty share (RINs) (5,224 ) (4,288 ) (936 ) (21.8 %)"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 3b",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "net of a portion of Environmental Attributes shared with off-take counterparties as consideration for such counterparties using the RNG as a transportation fuel. ... Current RIN generation ( x 11.6935) (2) 16,237 11,228 5,009 44.6 % Less: Counterparty share (RINs) (2,191 ) (1,178 ) (1,013 ) (86.0 %) ... For the nine months ended September 30, ... Current RIN generation ( x 11.6935) (2) 45,886 31,570 14,316 45.3 % Less: Counterparty share (RINs) (5,224 ) (4,288 ) (936 ) (21.8 %)",
+   "checked": {
+    "by": "second reader, rng 3b",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-16",
+    "what": "For whole years, by the annual report, the share was 5,470 thousand of 42,970 thousand, or 12.7%, in 2025 and 4,824 thousand of 48,177 thousand, or 10.0%, in 2024 (computed).",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1826600/000119312526102364/mntk-20251231.htm"
+    ],
+    "said": "Current RIN generation ( x 11.6935) (2) 42,970 48,177 (5,207 ) (10.8 %) Less: Counterparty share (RINs) (5,470 ) (4,824 ) (646 ) 13.4 %",
+    "publisher": "Montauk Renewables (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 3b",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-11-15",
    "what": "Montauk Renewables' chief financial officer, Kevin Van Asdalan, gave notice of resignation, and was to stay until 9 December 2026. The company said the resignation came from no disagreement with it or its auditors.",
    "kind": "other",
@@ -7735,7 +7784,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, rng 2",
+      "by": "second reader, rng 3b",
       "day": "2026-12-22"
      }
     }
@@ -7747,21 +7796,21 @@
    "read": "2026-12-22",
    "said": "has selected Waga Energy to build, own, operate, and maintain a renewable natural gas (RNG) production unit at the Short Mountain Landfill in Eugene, Oregon. When in operation, the plant is designed to produce about 407,000 MMBtu of RNG per year. ... EPUD selected Waga Energy to generate RNG, replacing the engines at the site. ... for an initial 25- year period.",
    "checked": {
-    "by": "second reader, rng 2",
+    "by": "second reader, rng 3b",
     "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
-    "date": "2026-01-15",
-    "what": "The plant is yet to be built.",
+    "date": "2026-12-22",
+    "what": "Waga's own list of projects shows the plant as under construction, with a start in the fourth quarter of 2027.",
     "pages": [
-     "https://waga-energy.com/wp-content/uploads/2026-01-15_PR_RNG-Project_ShortMountain_WagaEnergy-1.pdf"
+     "https://waga-energy.com/projects/"
     ],
-    "said": "Once operational, it is able to process up to 2,000 standard cubic feet per minute (scfm) of landfill gas",
+    "said": "Short Mountain (Lane County) State: Under construction Region: United States Model: 3200 m3/h Comissioning date: Q4-2027 Installed capacity: 119 GWh/year",
     "publisher": "Waga Energy",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng 2",
+     "by": "second reader, rng 3b",
      "day": "2026-12-22"
     }
    }
@@ -7833,7 +7882,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, rng 2",
+      "by": "second reader, rng 3b",
       "day": "2026-12-22"
      }
     }
@@ -7845,21 +7894,21 @@
    "read": "2026-12-22",
    "said": "Hillsborough County has selected Waga Energy to build, own, operate, and maintain a renewable natural gas (RNG) production unit at the Southeast County Landfill in Lithia, Florida. When in operation, the plant will be able to produce up to 610,000 MMBtu of RNG per year. ... delivering gas to the local pipeline for at least 20 years.",
    "checked": {
-    "by": "second reader, rng 2",
+    "by": "second reader, rng 3b",
     "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
-    "date": "2026-01-12",
-    "what": "The plant is yet to be built.",
+    "date": "2026-12-22",
+    "what": "Waga's own list of projects shows the plant as under construction, with a start in the fourth quarter of 2027.",
     "pages": [
-     "https://waga-energy.com/wp-content/uploads/2026-01-12_PR_RNG-Project_Hillsborough_WagaEnergyVF-1.pdf"
+     "https://waga-energy.com/projects/"
     ],
-    "said": "Once operational, it will be able to process up to 3,000 standard cubic feet per minute (scfm) of landfill gas",
+    "said": "Hillsborough (Hillsborough County) State: Under construction Region: United States Model: 4800 m3/h Comissioning date: Q4-2027 Installed capacity: 179 GWh/year",
     "publisher": "Waga Energy",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng 2",
+     "by": "second reader, rng 3b",
      "day": "2026-12-22"
     }
    }
@@ -8693,6 +8742,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, rng 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2025-03",
+   "what": "Montauk Renewables formed a joint venture, GreenWave Energy Partners, of which it holds 51% and Pioneer Renewable Energy Marketing 49%. The venture dispenses RNG through what Montauk calls expanded transportation fuel uses under the Renewable Fuel Standard, to help with the limited room for RNG in transport. It is to give other producers access to pathways Montauk calls exclusive, and is not expected to use Montauk's own gas. Montauk is paid in separated RINs.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "Montauk Renewables; Pioneer Renewable Energy Marketing; GreenWave Energy Partners",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+     "title": "Quarterly report, third quarter 2026",
+     "page_age": "",
+     "passages": [
+      "In March 2025, the Company entered into a joint venture, GreenWave Energy Partners, LLC, (\"GreenWave\"). ... with an ownership percentage of 51% and Pioneer Renewable Energy Marketing, LLC (\"PREM\"), with an ownership percentage of 49%. ... The joint venture is primarily intended to help address the limited capacity of RNG usage in transportation by dispensing RNG through expanded transportation fuel uses under the RFS. While the joint venture is not expected to use RNG produced by the Company, it is expected to provide access to exclusive unique and proprietary pathways for other industry producers of RNG. ... As part of the agreement, the Company receives separated RINs as distributions."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 3b",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "In March 2025, the Company entered into a joint venture, GreenWave Energy Partners, LLC, (\"GreenWave\"). ... with an ownership percentage of 51% and Pioneer Renewable Energy Marketing, LLC (\"PREM\"), with an ownership percentage of 49%. ... The joint venture is primarily intended to help address the limited capacity of RNG usage in transportation by dispensing RNG through expanded transportation fuel uses under the RFS. While the joint venture is not expected to use RNG produced by the Company, it is expected to provide access to exclusive unique and proprietary pathways for other industry producers of RNG. ... As part of the agreement, the Company receives separated RINs as distributions.",
+   "checked": {
+    "by": "second reader, rng 3b",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-16",
+    "what": "Montauk had put in USD 4,000 thousand. Its share of GreenWave's income was USD 9,728 thousand in the first nine months of 2026, against USD 1,485 thousand in all of 2025.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm"
+    ],
+    "said": "Contributions ... 4,000 Income from joint venture 9,728 1,485",
+    "publisher": "Montauk Renewables (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 3b",
      "day": "2026-12-22"
     }
    }

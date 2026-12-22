@@ -166,7 +166,7 @@
   {
    "gap": "",
    "date": "2026-01-05",
-   "what": "Meta agreed to pay Oklo in advance for power from a planned campus of 1.2 gigawatts in Pike County, Ohio, the county of Centrus's plant, and to help pay for its reactors.",
+   "what": "Meta agreed to pay Oklo in advance for power from a planned campus of 1.2 gigawatts in Pike County, Ohio, and to help pay for its reactors.",
    "kind": "agreement with a buyer or a supplier",
    "parties": "Oklo; Meta",
    "law": false,
@@ -194,7 +194,7 @@
    "rank": 1,
    "url": "https://www.nrc.gov/docs/ML2631/ML26317A254.pdf",
    "title": "NRC, draft environmental impact statement for the Project IKE enrichment facility",
-   "said": "with a nominal capacity of 6 million and maximum of 7.4 million SWUs per year. ... Preconstruction (i.e., site preparation) activities at the site would begin in 2027; if the license is approved, Orano would begin NRC-authorized construction of the IKE facility in 2028. Operation is expected to begin in early 2032, with a multi-year startup period running concurrently with construction activities that would continue through 2039. The facility is projected to reach full production capacity in 2036.",
+   "said": "Preconstruction (i.e., site preparation) activities at the site would begin in 2027; if the license is approved, Orano would begin NRC-authorized construction of the IKE facility in 2028. Operation is expected to begin in early 2032, with a multi-year startup period running concurrently with construction activities that would continue through 2039. The facility is projected to reach full production capacity in 2036. ... with a nominal capacity of 6 million and maximum of 7.4 million SWUs per year.",
    "publisher": "US Nuclear Regulatory Commission",
    "state": {
     "is": "still open",
@@ -354,6 +354,27 @@
   },
   {
    "gap": "",
+   "date": "2026-04",
+   "what": "Ur-Energy began mining at Shirley Basin in Wyoming, its second mine there.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Ur-Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1375205/000110465926124585/urg-20260930x10q.htm",
+   "title": "Ur-Energy, Form 10-Q for the third quarter of 2026",
+   "said": "Our second ISR operation in Wyoming, Shirley Basin is a satellite mine and facility ... We commenced initial operations to extract and capture U3O8 at Shirley Basin in April 2026",
+   "publisher": "Ur-Energy (SEC filing)",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-09",
+    "what": "The first uranium left for Lost Creek in August, but in the third quarter the start-up went more slowly than Ur-Energy had expected.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1375205/000110465926124585/urg-20260930x10q.htm",
+    "said": "The ramp up of production operations at Shirley Basin and optimization of the transfer system from Shirley Basin to Lost Creek proceeded slower than expected during the third quarter of 2026.",
+    "publisher": "Ur-Energy (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
    "date": "2025-10-03",
    "what": "Energy Fuels, which owns the White Mesa mill in Utah, closed the sale of USD 700.00 million of notes that pay 0.75% a year, fall due in 2031 and can be turned into shares. It received about USD 674.67 million.",
    "kind": "private round or project finance",
@@ -374,5 +395,14 @@
    }
   }
  ],
- "permission": []
+ "permission": [
+  {
+   "url": "https://investor.solstice.com/",
+   "why": "The robots file cannot be read (HTTP 403). Solstice's own investor site, which may say more of its study of a second conversion plant."
+  },
+  {
+   "url": "https://npp.khnp.co.kr/eng/board/BRD_000191/boardMain.do?mnCd=EN050101",
+   "why": "The robots file cannot be read (no answer). Korea Hydro & Nuclear Power's own news, which may hold its letter of intent with Orano of September 2026."
+  }
+ ]
 }

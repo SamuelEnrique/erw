@@ -3409,38 +3409,6 @@
    }
   },
   {
-   "name": "mer_e",
-   "figure": "19.8",
-   "what": "segment EBITDA of January to September 2026, USD million",
-   "how": "a*b/1000",
-   "in": {
-    "a": [
-     5.41,
-     "S18"
-    ],
-    "b": [
-     3656,
-     "S18"
-    ]
-   }
-  },
-  {
-   "name": "mer_e25",
-   "figure": "67.7",
-   "what": "the same, 2025, USD million",
-   "how": "a*b/1000",
-   "in": {
-    "a": [
-     17.05,
-     "S18"
-    ],
-    "b": [
-     3970,
-     "S18"
-    ]
-   }
-  },
-  {
    "name": "mer_gdrop",
    "figure": "15",
    "what": "fall of the MWh Merom made, January to September 2026 against 2025, percent",
