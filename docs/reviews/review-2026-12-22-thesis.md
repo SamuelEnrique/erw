@@ -2,7 +2,7 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-**Where it stands at 02:12 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
+**Where it stands at 02:23 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
 of them several times. No niche has reached the bar of 8 and 8. The best are crude exports (7 and 6.5) and uranium (6 and 7). One
 reader of uranium was the first to say "show it", narrowly; the other did not. This page changes as each part finishes.
 
@@ -65,7 +65,7 @@ that count each niche may have five.
 | Projects that leave the queue | refused | 6 and 6 | 3 | The first half's 245 GW of withdrawals told without its cause; a chart of a flat, noisy line; no chart of yearly withdrawals |
 | Wood pellets | refused | 6 and 6 | 3 | A price per short ton set against contracts per metric ton (mended in the tool); three buyers' contracts of 2018 never tested against Enviva's bankruptcy |
 | US crude oil exports (new) | none | 7 and 6.5 | 2 | Who stands behind the port projects; the gap between Brent and US crude, now a chart |
-| Home solar after the tax credit (new) | none | 6 and 6 | 2 | A headline on one month (September down 47 percent) when the year so far is 3 percent down; a court ruling told without what it left standing; no permitted source shows the share of leases |
+| Home solar after the tax credit (new) | none | 6 and 5 | 3 | Base Power stood as "no round found" although a page the report cites names its Series C, and it is one of the sector's largest raises; a headline on one month (both mended in the tool); no permitted source shows the share of leases |
 | Renewable diesel and biodiesel (new) | none | 6 and 6 | 3 | Credits made to November were never set beside what the year requires, though both figures were in the report; imports of biodiesel missing; deal terms dropped. The third report was never read: a chart moved under its text |
 
 ## The three new niches, and why
@@ -79,17 +79,17 @@ Each was taken from the news of the last twelve months, and each has current pub
 - **Renewable diesel and biodiesel made in the US.** New federal fuel volumes, the small refinery decisions and the rules of
   the 45Z credit all changed its economics this year.
 
-## What the store holds (02:12 UTC, 22 December)
+## What the store holds (02:23 UTC, 22 December)
 
 A cell counts only when a second reader opened its page and marked it right.
 
 | | Now | Still empty |
 |---|---|---|
-| Companies | 394, of which 363 have a status, an owner and a round, or "no round applies" | 31 |
+| Companies | 398, of which 367 have a status, an owner and a round, or "no round applies" | 31 |
 | Plants with an owner | 100 of 101 | 1: Rio Grande LNG, whose partners changed in July 2026 |
-| Events of the year | 776, of which 774 say where they stand now | 2 |
+| Events of the year | 781, of which 779 say where they stand now | 2 |
 
-Among the 363, seven private companies publish no owner. Their cell names the founder and says the shareholders are not
+Among the 367, seven private companies publish no owner. Their cell names the founder and says the shareholders are not
 published. Whether that meets your bar is yours to say.
 
 Most of the empty cells are rounds or owners that only the press tells, or that no page states.

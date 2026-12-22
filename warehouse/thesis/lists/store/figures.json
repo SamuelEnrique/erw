@@ -91,16 +91,20 @@
  ],
  "rng": [
   {
-   "date": "2026-11-30",
-   "event": "EPA counted 1,290,777,387"
-  },
-  {
-   "date": "2025-12-31",
-   "event": "About 93% of the cellulosic (D3) RINs"
-  },
-  {
    "date": "2026-11-16",
    "event": "The D3 RIN index price averaged USD 2.47"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "Cellulosic (D3) RINs, imports included, were generated"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "Not every RIN generated counts"
+  },
+  {
+   "date": "2026-03",
+   "event": "Almost all the natural gas that vehicles"
   },
   {
    "date": "2026-11-16",
@@ -113,10 +117,6 @@
   {
    "date": "2026-12-13",
    "event": "California's Low Carbon Fuel Standard credits"
-  },
-  {
-   "date": "2026-11-01",
-   "event": "DTE Energy agreed to sell"
   }
  ],
  "tc": [
