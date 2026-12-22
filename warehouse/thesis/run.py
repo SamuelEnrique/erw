@@ -1834,7 +1834,9 @@ def lead_of_rows(rounds, log):
     private = [x for x in dated if x not in public and not replaced.search(str(x["kind"])) and (shares_(x) or not paper.search(str(x["kind"])) and (tb.VENTURE.search(str(x["kind"])) or re.search(r"\b(?:private placement|equity (?:round|investment|and (?:a )?(?:credit|loan|debt))|growth investment)\b", str(x["kind"]), re.I)))]
     # money that replaces money, or a price paid later, leads nothing (RNG rehearsal: Aemetis Biogas' amended units)
     old_ = re.compile(r"\b(?:refinanc\w*|amend\w*|redemption|redeem\w*|repurchase|repay\w*|extension|extended)\b", re.I)
-    other = [x for x in dated if x not in public and x not in private and (not old_.search(str(x["kind"])) or re.search(r"\bpart(?:ly)?\b", str(x["kind"]), re.I))]
+    cut_rows = [x for x in dated if x not in public and payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}") and (re.search(r"\b(?:reduced|cut)\b", str(x["kind"]), re.I))]
+    # chain 975 (renewable diesel try 3: Montana Renewables' reduced loan led twice, as the largest public commitment and as the largest other deal)
+    other = [x for x in dated if x not in public and x not in private and x not in cut_rows and (not old_.search(str(x["kind"])) or re.search(r"\bpart(?:ly)?\b", str(x["kind"]), re.I))]
     reduced = [x for x in dated if x not in public and payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}") and re.search(r"\b(?:reduced|cut)\b", str(x["kind"]), re.I)]
     most_ = lambda rows: max((max(usd_amounts(x["amount"]) or [0]) for x in rows), default=0)      # noqa: E731
     cut_ = of(reduced, "public commitment, which was cut in the year,") if reduced and most_(reduced) > 2 * most_(public) else None      # both EV readers: a guarantee of USD 750 million under a lead of USD 150 million
@@ -2967,7 +2969,8 @@ def only_confirmed(r, t, ids, log, where):
         # chain 975 (queue and time to connect try 0: FERC's "file again within 60 days" cut as a figure of PJM's): the
         # days an order gives are the regulator's, not what a grid measures
         # chain 975 (time to connect try 3: "its projects only in August 2026 and the ... joint process" read as 2026 projects)
-        if HELD_GRID.search(s) and MEASURED.search(re.sub(r"\b(?:(?:\d{1,2} )?(?:%s)|in|by|since|until) 20\d\d\b" % "|".join(MONTHS), " then ", s)) and MEASURED.search(re.sub(r"\b(?:with)?in (?:\d+|sixty|thirty) days\b", "", s) if re.search(r"\b(?:FERC|Commission|court|order(?:ed)?)\b", s) else s):
+        # chain 975 (time to connect try 4: "due within 18 months of the December 2026 law", a law's deadline, beside "PJM began its own in 2026")
+        if HELD_GRID.search(s) and MEASURED.search(re.sub(r"\bwithin (?:\d+|[a-z]+) (?:months?|days?|years?) of the\b|\b(?:in|by|since|until) (?:(?:%s) )?20\d\d\b" % "|".join(MONTHS), " ", s)) and MEASURED.search(re.sub(r"\b(?:(?:\d{1,2} )?(?:%s)|in|by|since|until) 20\d\d\b" % "|".join(MONTHS), " then ", s)) and MEASURED.search(re.sub(r"\b(?:with)?in (?:\d+|sixty|thirty) days\b", "", s) if re.search(r"\b(?:FERC|Commission|court|order(?:ed)?)\b", s) else s):
             cut += 1
             lost = i == 0
             log(f"    {where}: a {'sentence' if lost else 'clause'} gives a figure of a grid held for a license ({HELD_GRID.search(s).group(1)}); cut: {s[:140]!r}")
@@ -2978,6 +2981,9 @@ def only_confirmed(r, t, ids, log, where):
         # word, not a preposition or a month, then one or two digits and no unit) and an ISO date written as a source
         # writes it ("2026-06-04" as "June 4, 2026"), so that its day and year are looked for, not "06" and "04"
         q = _NAMED_NUM.sub(lambda m: m.group(0) if m.group(1) in _NOT_A_NAME else m.group(1), s)
+        # chain 975 (renewable diesel try 3: "the 45Z credit" cut a question as a number no source holds): a section of the tax
+        # code and a kind of fuel credit are names
+        q = re.sub(r"\b(?:25[CDE]|30[CD]|40[AB]|45[A-Z]|48[A-E]|179D|D[3-7])\b(?= (?:tax |production |fuel |clean )*(?:credits?|RINs?|rules?|price|market))", "the", q)
         q = re.sub(r"\b(\d{4})-(\d{2})-(\d{2})\b", lambda m: f"{MONTHS[int(m.group(2)) - 1]} {int(m.group(3))}, {m.group(1)}" if 1 <= int(m.group(2)) <= 12 else m.group(0), q)
         q = re.sub(r"\b(\d{4})-(\d{2})\b(?!-)", lambda m: f"{MONTHS[int(m.group(2)) - 1]} {m.group(1)}" if 1 <= int(m.group(2)) <= 12 else m.group(0), q)
         # chain 975 ("on 21 December 2026", the run's own day, "in 2027" of a question, cut as numbers no source holds): the
@@ -3639,7 +3645,7 @@ def says_gaps(text, s, log, where):
         return text
     if not lost or len(lost) > 4:
         return text
-    add = "The publisher gives no value for " + (lost[0] if len(lost) == 1 else ", ".join(lost[:-1]) + " or " + lost[-1]) + "."
+    add = "The series drawn has no value for " + (lost[0] if len(lost) == 1 else ", ".join(lost[:-1]) + " or " + lost[-1]) + "."
     log(f"    {where}: {add}")
     return text.rstrip() + " " + add
 
@@ -3686,6 +3692,22 @@ def whole_record(text, s, log, where):
     if out != text:
         log(f"    {where}: its high or low is that of the whole series, held from {since}; said so")
     return out
+
+
+def low_base(text, s, log, where):
+    """Chain 975 (both readers of curtailment try 4: "747% more" than a November far below the ones around it): a monthly value that is
+    twice or more its year-earlier one, when that one was itself less than three fifths of the value a year before it, says so."""
+    pts = {str(p[0])[:7]: float(p[1]) for p in s.get("points") or [] if p[1] is not None}
+    if str(s.get("freq", "")).lower() not in ("p1m", "monthly", "m") or not text or not pts:
+        return text
+    last = max(pts)
+    ago, two = f"{int(last[:4]) - 1}{last[4:]}", f"{int(last[:4]) - 2}{last[4:]}"
+    if not (pts.get(ago) and pts.get(two)) or pts[last] < 2 * pts[ago] or pts[ago] >= 0.6 * pts[two] or iso_in_words(two) in text:
+        return text
+    by = pts[last] / pts[two] - 1
+    add = f"{iso_in_words(ago)} was itself a low month: against {iso_in_words(two)}, {iso_in_words(last)} was {abs(by) * 100:.0f}% {'higher' if by > 0 else 'lower'}."
+    log(f"    {where}: {add}")
+    return text.rstrip() + " " + add
 
 
 def says_high(text, s, log, where):
@@ -3909,6 +3931,10 @@ def title_direction(title, s, log=None, where=""):
     second = re.search(r"\b(?:less|more|fewer|lower|higher|smaller|larger|below|above|short of|behind|ahead of) (?:than )?(?:their|its) (?:own )?([a-z]{4,})", title)
     if not reach and second and second.group(1) not in clean(s.get("title", "")).lower() and second.group(1) not in ("peak", "high", "highest", "level", "value", "record"):
         reach = second
+    # and "slightly below its longest", "below their earlier high" (time to connect and queue try 4): the series holds a higher value
+    if reach and re.search(r"\bbelow (?:its|their) (?:own |earlier |recent |former )?(?:high|highs|highest|peak|longest|largest|record|most)\b", title) and max(float(p[1]) for p in pts) > float(last[1]) and (
+            "recent" not in reach.group(0) or max(float(p[1]) for p in pts[-6:]) > float(last[1])):
+        reach = None
     if reach and re.search(r"\bbelow its recent (?:high|peak)\b", title) and max(float(p[1]) for p in pts[-6:]) > float(last[1]):
         reach = None      # chain 975 (geothermal try 0): the series does show a recent value above its latest
     if reach and log:
@@ -3957,6 +3983,9 @@ def title_direction(title, s, log=None, where=""):
     fuel_ = re.fullmatch(r"([a-z][a-z ]+?)\s*\((US net generation), [^)]*\)", what, re.I)
     what = f"{fuel_.group(2)} from {fuel_.group(1).lower()}" if fuel_ else what
     what = re.sub(r"\s*\([^)]*\)$", "", what).strip()      # chain 825: the unit is the chart's, not the title's
+    # chain 975 (time to connect try 4: "Median months ..., generation projects (power plants, not loads) that began operating fell in
+    # 2025", cut at the comma inside its brackets)
+    what = re.sub(r"\s*\([^()]*,[^()]*\)", "", what).strip()
     # chain 975 (uranium and pellets try 0: "... bought by US reactor owners and operators in the year fell in 2025",
     # "Utility wood pellets made in the US in the month was higher"): the title's own month or year stands at its end
     what = re.sub(r" in the (?:month|year)$|, (?:weekly|monthly|yearly)$", "", what).strip()
@@ -4326,6 +4355,9 @@ def usd_amounts(text):
             continue
         n, unit = (m.group(1), m.group(2)) if m.group(1) else (m.group(3), m.group(4))
         out.append(float(n.replace(",", "")) * (1000 if unit == "billion" else 1))
+    # chain 975 (home solar try 2: "the largest equity round" of USD 102 million above a row of "163,252,859 USD", an SEC form's
+    # amount in whole dollars, which was not read as one)
+    out += [int((m.group(1) or m.group(2)).replace(",", "")) / 1e6 for m in re.finditer(r"(?:USD |\$)(\d{1,3}(?:,\d{3}){2,})(?![\d,.]*\d)(?! (?:million|billion))|(?<![\d,.])(\d{1,3}(?:,\d{3}){2,}) USD", text or "")]
     return out
 
 
@@ -4892,6 +4924,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             said = says_gaps(said, s, log, f"trend {n} fact")
             said = says_open(said, s, log, f"trend {n} fact")
             said = says_high(said, s, log, f"trend {n} fact")
+            said = low_base(said, s, log, f"trend {n} fact")
             said = whole_record(said, s, log, f"trend {n} fact")
         if s and said:
             said = f"{said} {other_figure(r, s, ids, log, f'trend {n} fact')}".strip()
@@ -5344,7 +5377,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             return "it is dated by its year alone"
         if not isinstance(x.get("amount"), str) and not isinstance(x.get("investors"), str):
             return "it gives neither an amount nor an investor"
-        if not isinstance(x.get("amount"), str) and re.search(r"\b(?:purchase|offtake|supply|tolling|service) agreement|\bagreement\b|\bcontract\b", str(x.get("kind", "")), re.I):
+        if not isinstance(x.get("amount"), str) and re.search(r"\b(?:purchase|offtake|supply|tolling|service) agreement|\bagreement\b|\bcontract\b", str(x.get("kind", "")), re.I) and not re.search(r"\b(?:merger|merge|acqui\w+|combination)\b", str(x.get("kind", "")), re.I):      # chain 975: SUNation's agreement to merge with Suniva
             return "it is an agreement to buy power or a service, with no money raised"
         if _listed_round(x):
             return "a listed company is given a round"
@@ -5957,6 +5990,10 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             timing["text"]["sources"] = list(dict.fromkeys([*timing["text"].get("sources", []), *(i for e in timing["evidence"] if e not in more for i in e["sources"])]))
             timing["evidence"] = more
         few = list(dict.fromkeys(i for e in says_ for i in keep(e["sources"])))
+        # chain 975 (queue try 4: the paragraph's sentence on PJM and ERCOT, whose evidence no line kept, was left with two pages that do
+        # not say it): the list is shortened only when every sentence of the paragraph is told by a line of evidence
+        if any(max((sy_.share(e["text"], t_) for e in says_), default=0) < 0.4 for t_ in told_twice):
+            few = []
         if few and len(few) < len(timing["text"]["sources"]):
             log(f"    timing: its paragraph cites the {len(few)} source(s) of the evidence it says, not all {len(timing['text']['sources'])}")
             timing["text"]["sources"] = few
@@ -6372,6 +6409,18 @@ def gone_companies(r, players, rounds, log):
                     break
             if p["name"] in gone:
                 break
+    # chain 975 (home solar try 2: SunPower, listed, left out for the bankruptcy of the older SunPower Corporation, and Freedom Forever,
+    # whose bankruptcy the reader should see): a company of the checked store keeps its row, and its line says so from the checked event
+    held = {k for x in getattr(r, "store_rows", None) or [] if x.get("status") for k in tb.corp_keys(x["name"])}
+    for p in players:
+        if p["name"] in gone and tb.corp_keys(p["name"]) & held:
+            sid, sent = gone.pop(p["name"])
+            e = next((e for e in getattr(r, "year_events", None) or [] if p["name"] in sentences(e["what"])[0] and _GONE.search(sentences(e["what"])[0]) and not re.search(r"\b(?:original|former|old)\b", e["what"])), None)
+            if e is not None and isinstance(p.get("value"), str):
+                said_ = sentences(e["what"])[0]
+                p["value"] = f"{p['value'].rstrip()} On {iso_in_words(e['date'])}, {said_[:1].lower() + said_[1:] if re.match(r'(?:The|A|An) ', said_) else said_}"
+                p["sources"] = list(dict.fromkeys(list(p.get("sources") or []) + list(e["ids"])))
+            log(f"    company {p['name']}: a passage of {sid} says a company of that name has stopped; its checked row stays" + (", with the event" if e is not None else ""))
     for name, (sid, sent) in gone.items():
         log(f"    company {name}: {sid} says it has stopped operating ({sent[:120]!r}); left out, with its Capital rows")
     keys = [tb.corp_keys(n) for n in gone]
@@ -6771,7 +6820,7 @@ def series_checked(t, s, log, where):
     for p, v in s["points"]:
         by.setdefault(str(p)[:4], []).append((str(p)[:7], v))
     out, shift = t, 0
-    for m in re.finditer(rf"(?<![\d.,])(\d[\d,]*(?:\.\d+)?)(?:{rx_u})", t, re.I):
+    for m in re.finditer(rf"(?<![\w.,])(\d[\d,]*(?:\.\d+)?)(?:{rx_u})", t, re.I):      # chain 975: the 4 of "D4 credits" is a name
         # the period in the same clause: after the figure, or just before it ("in 2025 at 65.3 months"); never across a comma
         after = re.match(rf"[^\d;,.]{{0,40}}?\b(?:in|for|during|as of|by)\s+{_PERIOD}", t[m.end():m.end() + 70], re.I)
         lead = r"|^(?:the\s+)?" if m.start() <= 90 else ""      # a title's leading year, only at the text's own start

@@ -119,8 +119,9 @@ NICHES = [
      "own": [own("iso_curtailment_monthly", r"caiso:ISO", r"curtailed_solar_mwh", "CAISO solar curtailed", "CAISO's solar output curtailed in the month, MWh"),
              # chain 975 (curtailment try 3, reader A: both charts were CAISO solar and nearly one number, 192,592 and 192,495 MWh
              # in November 2026): wind stands second, the local part of solar after it
+             # chain 975 (session 31021, both readers of curtailment try 4: "use the local and system split as a trend")
+             own("caiso_curtailment_causes_monthly", r"caiso:ISO", r"solar_local_share_pct", "local congestion's share of curtailed solar", "the share of CAISO's curtailed solar output put down to local congestion, lines too full to carry it, in the month; the rest is a surplus of the whole area"),
              own("iso_curtailment_monthly", r"caiso:ISO", r"curtailed_wind_mwh", "CAISO wind curtailed", "CAISO's wind output curtailed in the month, MWh"),
-             own("iso_curtailment_monthly", r"caiso:ISO", r"curtailed_solar_local_mwh", "CAISO solar curtailed by local congestion", "the part of CAISO's curtailed solar output put down to local congestion, lines too full to carry it, in the month, MWh"),
              own("iso_curtailment_monthly", r"caiso:ISO", r"share_curtailed_pct", "CAISO share curtailed", "the share of CAISO's wind and solar output curtailed in the month"),
              own("caiso_curtailment_profile", r"caiso:ISO", r"battery_charging_mwh", "CAISO battery charging", "the energy CAISO's batteries charged in the month: where midday surplus goes")],
      "near": [own("storage_buildout_monthly", r"iso:caiso", r"battery_operating_mw", "CAISO battery power", "battery storage operating in CAISO")]},
@@ -199,7 +200,9 @@ NICHES = [
     {"key": "rng_transport", "name": "Renewable natural gas for transport (D3 RINs)",
      "names": ["renewable natural gas for transport", "renewable natural gas", "rng for transport", "biogas for transport", "renewable natural gas for transport (d3 rins)"],
      "question": "How much biogas-based fuel is produced for transport under the Renewable Fuel Standard, and what credits does it earn?",
-     "own": [own("epa_rfs_rins_monthly", r"epa_rfs:d3", r"rins_generated", "D3 RINs generated", "cellulosic (D3) RINs generated each month (EPA EMTS); in 2025, 1,206 million of the 1,291 million were from renewable natural gas, CNG or LNG"),
+     # chain 975 (session 31019, both readers of RNG try 3: the price of the credit, which decides what a project earns, is not drawn)
+     "own": [own("epa_rin_prices_weekly", r"epa_rin:d3", r"price_weekly_avg", "D3 RIN price", "the week's average price of a cellulosic (D3) RIN, USD per RIN, from the trades reported to EPA"),
+             own("epa_rfs_rins_monthly", r"epa_rfs:d3", r"rins_generated", "D3 RINs generated", "cellulosic (D3) RINs generated each month (EPA EMTS); since 1 January 2025 a RIN is generated when the gas enters the pipeline, before its use as fuel is proven, so the months before and after that day are not counted alike; in 2025, 1,206 million of the 1,291 million were from renewable natural gas, CNG or LNG"),
              # not the yearly rows by EPA's fuel category: EPA moved renewable natural gas from category 190 (688 million D3 RINs
              # in 2023, 1.9 million in 2025) to 215 (1,204 million in 2025), so each category's series breaks where the code changed
              own("carb_lcfs_credit_prices", r"carb:lcfs_credit", r"credit_price_weekly_avg", "LCFS credit price", "California's Low Carbon Fuel Standard credit price, weekly (a second credit RNG earns)")],

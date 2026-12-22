@@ -396,6 +396,9 @@ TITLE_WORDS.update({
         "light-duty electric vehicles (EV, not plug-in hybrids) registered in the United States (DOE AFDC)",
     ("eia_small_scale_solar_monthly", "small_scale_solar:US", "residential_capacity_added"): "home solar capacity added in the month in the United States, net (EIA's estimate)",
     ("eia_small_scale_solar_monthly", "small_scale_solar:US", "residential_capacity"): "home solar capacity in place in the United States at the end of the month (EIA's estimate)",
+    ("caiso_curtailment_causes_monthly", "caiso:ISO", "solar_local_share_pct"): "share of CAISO's curtailed solar output put down to local congestion, by month",
+    ("epa_rin_prices_weekly", "epa_rin:d3", "price_weekly_avg"): "average price of a cellulosic (D3) fuel credit, by week (EPA)",
+    ("epa_rin_prices_weekly", "epa_rin:d4", "price_weekly_avg"): "average price of a biomass-based diesel (D4) fuel credit, by week (EPA)",
     ("crude_price_gap_monthly", "crude_price_gap:brent_wti", "brent_over_wti"): "what a barrel of Brent crude cost above US crude (WTI at Cushing), the month's average (EIA)",
     ("us_lng_capacity_annual", "lng_capacity:us", "baseload_shipping"): "liquefaction capacity of the US LNG plants that had begun shipping by the end of the year, in normal running (EIA)",
     ("interconnection_phases_annual", "queue:us:all", "request_to_agreement_median_months"): "median months from interconnection request to signed agreement, US power projects by the year they signed (Berkeley Lab)",
@@ -566,6 +569,10 @@ DERIVED_OK = {
     # (docs/methods/queue_outcomes.md); the withdrawals by date are not offered (C32: two thirds of them are dated)
     "queue_outcomes_annual": {"cohort_withdrawn_mw_pct": "share of the MW that entered the queue in the year and has since withdrawn",
                               "cohort_operating_mw_pct": "share of the MW that entered the queue in the year and has since reached operation"},
+    # chain 975 (session 31021): why CAISO's solar output is curtailed (docs/methods/caiso_curtailment_causes_monthly.md)
+    "caiso_curtailment_causes_monthly": {"solar_local_share_pct": "local congestion's share of CAISO's curtailed solar output in the month"},
+    # chain 975 (session 31019): EPA's own weekly average of the prices of fuel credits (docs/methods/epa_rin_prices_weekly.md)
+    "epa_rin_prices_weekly": {"price_weekly_avg": "the average price of the credit in the week"},
     # chain 975 (session 31020): what Brent costs above US crude (docs/methods/crude_price_gap_monthly.md)
     "crude_price_gap_monthly": {"brent_over_wti": "what Brent crude cost above US crude (WTI) in the month"},
     # chain 975 (session 31018): home solar by month, EIA's estimate for every utility (docs/methods/eia_small_scale_solar_monthly.md)

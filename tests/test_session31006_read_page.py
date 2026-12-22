@@ -21,6 +21,9 @@ class Reader(unittest.TestCase):
     def test_other_json_is_its_own_text(self):
         self.assertIn("a value", RP.json_text(b'{"k": "a value"}'))
 
+    def test_a_csv_file_reads_as_one_line_a_row(self):
+        self.assertEqual(RP.csv_text(b'\xef\xbb\xbfRIN Year,Quantity\r\n2026,"1,290"\r\n,\r\n'), "RIN Year | Quantity\n2026 | 1,290")
+
     def test_links_are_absolute_and_once(self):
         got = RP.links_of(b'<p><a class="x" href="/a?b=1&amp;c=2">The <b>first</b></a> <a href="/a?b=1&amp;c=2">again</a><a href="mailto:x">m</a></p>', "https://example.com/z")
         self.assertEqual(got, [["The first", "https://example.com/a?b=1&c=2"]])

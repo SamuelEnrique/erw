@@ -1,0 +1,439 @@
+{
+ "key": "crude",
+ "niche": "US crude oil exports",
+ "geography": "United States",
+ "by": "mender of the t2 verdicts (v10)",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Enterprise Products Partners",
+   "role": {
+    "value": "Runs crude docks on the Houston Ship Channel that can load up to 2.9 million barrels a day, onto ships no larger than a Suezmax tanker. At the end of 2025 it still held the federal license for the Sea Port Oil Terminal (SPOT), a port planned at sea for the largest tankers, and had not decided to build it.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231.htm",
+    "said": "The EHT marine terminal located on the Houston Ship Channel includes export assets capable of loading up to 2.9 MMBPD of crude oil. ... EHT can accommodate vessels with up to a 45-foot draft, including Suezmax tankers, which are the largest tankers that can navigate the Houston Ship Channel. ... SPOT is designed to load VLCCs and other crude oil tankers at rates of approximately 85,000 barrels per hour. ... In April 2024, we received the deepwater port license for SPOT from the U.S. Department of Transportation's Maritime Administration. While we have not made a final investment decision, we continue to hold the license and monitor customer demand for this project.",
+    "publisher": "Enterprise Products Partners (10-K)",
+    "as_of": "2025-12-31"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "Enbridge",
+   "role": {
+    "value": "Runs the Enbridge Ingleside Energy Center near Corpus Christi, the largest crude export terminal by volume in North America, which loads about 25% of the crude exported from the US Gulf Coast. Enbridge gave its export capacity as 2.4 million barrels a day in July 2026.",
+    "url": "https://www.enbridge.com/~/media/enb/documents/factsheets/fs_energyinfrastructureassets.pdf",
+    "said": "Last Updated: July 28, 2026 ... EIEC is the largest crude oil export terminal by volume in the North America, loading an average of 25% of all U.S. Gulf Coast crude exports every year. ... Export capacity: 2.4 million barrels per day",
+    "publisher": "Enbridge",
+    "as_of": "2026-07-28"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "Applied Impact Robotics",
+   "role": {
+    "value": "Makes a robot that inspects the floors of crude oil storage tanks while the tanks stay in use; it was still in field trials in December 2026.",
+    "url": "https://www.appliedimpactrobotics.com/post/applied-impact-robotics-raises-5-million-to-tackle-one-of-oil-and-gas-inspection-s-toughest-challen",
+    "said": "to advance field trials and commercialization of its Oil Tank Inspection Robot, or OTIR (pronounced \"otter\"), which is designed to perform in-service inspections of aboveground crude oil storage tanks. ... Proceeds from the Series A round will accelerate robot and software development, fund completion of field trials",
+    "publisher": "Applied Impact Robotics",
+    "as_of": "2026-12-01"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.appliedimpactrobotics.com/post/applied-impact-robotics-raises-5-million-to-tackle-one-of-oil-and-gas-inspection-s-toughest-challen",
+    "said": "Applied Impact Robotics today announced it has completed a $5 million Series A funding round to advance field trials and commercialization of its Oil Tank Inspection Robot, or OTIR (pronounced \"otter\"), which is designed to perform in-service inspections of aboveground crude oil storage tanks. ... The funding round was led by Chrysalix Venture Capital, with participation from Cottonwood Technology Fund, a new investor in Applied Impact Robotics. ... Additional investors in the round include the Virginia Innovation Partnership Corporation, SoundBoard Venture Fund, and the Charlottesville Angel Network.",
+    "publisher": "Applied Impact Robotics"
+   },
+   "owner": {
+    "value": "Chrysalix Venture Capital (lead), Cottonwood Technology Fund, Virginia Innovation Partnership Corporation, SoundBoard Venture Fund and the Charlottesville Angel Network",
+    "url": "https://www.appliedimpactrobotics.com/post/applied-impact-robotics-raises-5-million-to-tackle-one-of-oil-and-gas-inspection-s-toughest-challen",
+    "said": "Applied Impact Robotics today announced it has completed a $5 million Series A funding round to advance field trials and commercialization of its Oil Tank Inspection Robot, or OTIR (pronounced \"otter\"), which is designed to perform in-service inspections of aboveground crude oil storage tanks. ... The funding round was led by Chrysalix Venture Capital, with participation from Cottonwood Technology Fund, a new investor in Applied Impact Robotics. ... Additional investors in the round include the Virginia Innovation Partnership Corporation, SoundBoard Venture Fund, and the Charlottesville Angel Network.",
+    "publisher": "Applied Impact Robotics",
+    "as": "investors"
+   },
+   "round": {
+    "url": "https://www.appliedimpactrobotics.com/post/applied-impact-robotics-raises-5-million-to-tackle-one-of-oil-and-gas-inspection-s-toughest-challen",
+    "said": "Applied Impact Robotics today announced it has completed a $5 million Series A funding round to advance field trials and commercialization of its Oil Tank Inspection Robot, or OTIR (pronounced \"otter\"), which is designed to perform in-service inspections of aboveground crude oil storage tanks. ... The funding round was led by Chrysalix Venture Capital, with participation from Cottonwood Technology Fund, a new investor in Applied Impact Robotics. ... Additional investors in the round include the Virginia Innovation Partnership Corporation, SoundBoard Venture Fund, and the Charlottesville Angel Network.",
+    "publisher": "Applied Impact Robotics",
+    "date": "2026-12-01",
+    "kind": "Series A",
+    "amount": "$5 million",
+    "investors": "Chrysalix Venture Capital (lead), Cottonwood Technology Fund, Virginia Innovation Partnership Corporation, SoundBoard Venture Fund and the Charlottesville Angel Network"
+   }
+  },
+  {
+   "name": "Square Robot",
+   "role": {
+    "value": "Inspects above-ground storage tanks with robots that go into the tank while it stays in use; Marathon Petroleum, one of its investors, uses them at its terminals and refineries.",
+    "url": "https://squarerobot.com/resources/news/square-robot-inc.-announces-new-funding-and-collaboration",
+    "said": "Marathon will participate in the Series B funding round ... while continuing to deploy Square Robot's existing fleet to conduct critical tank inspections across its nationwide network of terminals and refineries. ... a US-based robotics technology company specializing in submersible robotic inspections of above-ground storage tanks. With a mission to keep tanks online, eliminate confined space entry",
+    "publisher": "Square Robot",
+    "as_of": "2025-12-15"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://squarerobot.com/resources/news/square-robot-inc.-announces-new-funding-and-collaboration",
+    "said": "announced the completion of a new funding and collaboration with Marathon Petroleum Corp.(NYSE: MPC) ... Marathon will participate in the Series B funding round alongside several other investors.",
+    "publisher": "Square Robot"
+   },
+   "owner": {
+    "value": "Marathon Petroleum, with several others that are not named",
+    "url": "https://squarerobot.com/resources/news/square-robot-inc.-announces-new-funding-and-collaboration",
+    "said": "announced the completion of a new funding and collaboration with Marathon Petroleum Corp.(NYSE: MPC) ... Marathon will participate in the Series B funding round alongside several other investors.",
+    "publisher": "Square Robot",
+    "as": "investors"
+   },
+   "round": {
+    "url": "https://squarerobot.com/resources/news/square-robot-inc.-announces-new-funding-and-collaboration",
+    "said": "December 15, 2025 ... announced the completion of a new funding and collaboration with Marathon Petroleum Corp.(NYSE: MPC) ... Marathon will participate in the Series B funding round alongside several other investors.",
+    "publisher": "Square Robot",
+    "date": "2025-12-15",
+    "kind": "Series B",
+    "amount": "not disclosed",
+    "investors": "Marathon Petroleum and several others"
+   }
+  },
+  {
+   "name": "CruxOCM",
+   "role": {
+    "value": "Sells software that runs pipeline control rooms by itself, for pipelines that carry crude, refined products and natural gas liquids.",
+    "url": "https://cruxocm.com/resources",
+    "said": "Calmer control rooms, fewer alarms, and safer crude, products, and NGL pipeline control with closed-loop autonomy. ... Safely increase throughput for crude, refined products, and NGL pipelines",
+    "publisher": "CruxOCM",
+    "as_of": "2026-12-22"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://cruxocm.com/resources/cruxocm-featured-by-m12-meet-the-founders-automating-energy",
+    "said": "In August 2024, CruxOCM announced their Series A funding round of $17M, proudly led by M12. ... This investment was made alongside ONEOK, Raven Indigenous Capital Partners and EIC Rose Rock Fund and with continued support from existing investors Angular Ventures, Bullpen Capital, Root Ventures, Industry Ventures, Cendana Capital, Pipeline Capital Partners, and Golden Ventures.",
+    "publisher": "CruxOCM"
+   },
+   "owner": {
+    "value": "M12 (lead), ONEOK, Raven Indigenous Capital Partners, EIC Rose Rock Fund, Angular Ventures, Bullpen Capital, Root Ventures, Industry Ventures, Cendana Capital, Pipeline Capital Partners and Golden Ventures",
+    "url": "https://cruxocm.com/resources/cruxocm-featured-by-m12-meet-the-founders-automating-energy",
+    "said": "In August 2024, CruxOCM announced their Series A funding round of $17M, proudly led by M12. ... This investment was made alongside ONEOK, Raven Indigenous Capital Partners and EIC Rose Rock Fund and with continued support from existing investors Angular Ventures, Bullpen Capital, Root Ventures, Industry Ventures, Cendana Capital, Pipeline Capital Partners, and Golden Ventures.",
+    "publisher": "CruxOCM",
+    "as": "investors"
+   },
+   "round": {
+    "url": "https://cruxocm.com/resources/cruxocm-featured-by-m12-meet-the-founders-automating-energy",
+    "said": "In August 2024, CruxOCM announced their Series A funding round of $17M, proudly led by M12. ... This investment was made alongside ONEOK, Raven Indigenous Capital Partners and EIC Rose Rock Fund and with continued support from existing investors Angular Ventures, Bullpen Capital, Root Ventures, Industry Ventures, Cendana Capital, Pipeline Capital Partners, and Golden Ventures.",
+    "publisher": "CruxOCM",
+    "date": "2024-08",
+    "kind": "Series A",
+    "amount": "$17 million",
+    "investors": "M12 (lead), ONEOK, Raven Indigenous Capital Partners, EIC Rose Rock Fund, Angular Ventures, Bullpen Capital, Root Ventures, Industry Ventures, Cendana Capital, Pipeline Capital Partners and Golden Ventures"
+   }
+  },
+  {
+   "name": "STAX Engineering",
+   "role": {
+    "value": "Captures the exhaust of ships at berth, tankers among them. Its tanker work is in California, where a state rule covers tankers from January 2027.",
+    "url": "https://www.staxengineering.com/stax-hub/stax-engineering-150m-financing-bain-capital-maritime-emissions-capture-carb-2027/",
+    "said": "to ensure tanker operators have access to service capacity ahead of the January 1, 2027 tanker compliance deadline under the California Air Resources Board's (CARB) At-Berth Regulation. ... building on STAX's experience with tankers in Southern California since early 2025. ... By connecting directly to exhaust stacks from the water, STAX captures up to 99% of harmful emissions while allowing vessels to continue normal operations at berth.",
+    "publisher": "STAX Engineering",
+    "as_of": "2026-06-30"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.staxengineering.com/stax-hub/stax-engineering-150m-financing-bain-capital-maritime-emissions-capture-carb-2027/",
+    "said": "today announced a $150 million financing commitment from Bain Capital's Private Capital Group to fund contracted builds through 2027 ... Bain Capital is serving as the sole financing partner on the transaction, which refinances STAX's existing debt and provides new capital investment to complete contracted builds through 2027.",
+    "publisher": "STAX Engineering"
+   },
+   "round": {
+    "url": "https://www.staxengineering.com/stax-hub/stax-engineering-150m-financing-bain-capital-maritime-emissions-capture-carb-2027/",
+    "said": "June 30, 2026 ... today announced a $150 million financing commitment from Bain Capital's Private Capital Group to fund contracted builds through 2027 ... Bain Capital is serving as the sole financing partner on the transaction, which refinances STAX's existing debt and provides new capital investment to complete contracted builds through 2027.",
+    "publisher": "STAX Engineering",
+    "date": "2026-06-30",
+    "kind": "financing commitment, part of it to refinance debt",
+    "amount": "$150 million",
+    "investors": "Bain Capital's Private Capital Group"
+   },
+   "not_found": {
+    "owner": "its about page and its releases of 2025 and 2026 name its founders and its lenders, not who owns its shares"
+   }
+  }
+ ],
+ "plants": [
+  {
+   "plant": "Sea Port Oil Terminal (SPOT), planned off Brazoria County, Texas, license given up in December 2026",
+   "counted": "a crude export port planned at sea, not built",
+   "owner": "Enterprise Products Operating, the operating company of Enterprise Products Partners (100% of SPOT Terminal Services)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231xexx211.htm",
+   "said": "SPOT Terminal Services LLC Texas Enterprise Products Operating LLC - 100%",
+   "publisher": "Enterprise Products Partners (10-K for 2025, Exhibit 21.1)"
+  },
+  {
+   "plant": "Blue Marlin Offshore Port, planned off Cameron Parish, Louisiana",
+   "counted": "a crude export port planned at sea, not built",
+   "owner": "Energy Transfer, through its subsidiary Blue Marlin Offshore Port LLC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et12312025ex211.htm",
+   "said": "SUBSIDIARIES OF ENERGY TRANSFER LP, a Delaware limited partnership ... Blue Marlin Offshore Port LLC Delaware",
+   "publisher": "Energy Transfer (10-K for 2025, Exhibit 21.1)"
+  }
+ ],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-12-16",
+   "what": "WTI, the US crude price, averaged USD 89.38 a barrel on the spot market in November 2026, down from USD 102.07 in October and up from USD 60.06 in November 2025.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RWTC&f=M",
+   "title": "Cushing, OK WTI Spot Price FOB, monthly",
+   "said": "2025 75.74 71.53 68.24 63.54 62.17 68.17 68.39 64.86 63.96 60.89 60.06 57.97 2026 60.04 64.51 91.38 100.32 102.13 84.81 80.46 83.90 97.31 102.07 89.38 ... Release Date: 12/16/2026",
+   "publisher": "EIA",
+   "state": {
+    "is": "final",
+    "date": "2026-12-16",
+    "what": "Brent, the world price, averaged USD 95.66 in November, about USD 6 more than WTI, and USD 123.93 in October, about USD 22 more.",
+    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M",
+    "said": "2025 79.27 75.44 72.73 68.13 64.45 71.44 71.04 67.87 67.99 64.54 63.80 62.54 2026 66.60 70.89 103.13 117.29 107.14 85.40 83.76 91.08 114.16 123.93 95.66 ... Release Date: 12/16/2026",
+    "publisher": "EIA"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-01",
+   "what": "Applied Impact Robotics, whose robot inspects crude oil storage tanks while they stay in use, raised a USD 5 million Series A round led by Chrysalix Venture Capital.",
+   "kind": "private round or project finance",
+   "parties": "Applied Impact Robotics; Chrysalix Venture Capital; Cottonwood Technology Fund",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.appliedimpactrobotics.com/post/applied-impact-robotics-raises-5-million-to-tackle-one-of-oil-and-gas-inspection-s-toughest-challen",
+   "title": "Applied Impact Robotics Raises $5 Million",
+   "said": "Applied Impact Robotics today announced it has completed a $5 million Series A funding round to advance field trials and commercialization of its Oil Tank Inspection Robot, or OTIR (pronounced \"otter\"), which is designed to perform in-service inspections of aboveground crude oil storage tanks. ... The funding round was led by Chrysalix Venture Capital, with participation from Cottonwood Technology Fund, a new investor in Applied Impact Robotics. ... Additional investors in the round include the Virginia Innovation Partnership Corporation, SoundBoard Venture Fund, and the Charlottesville Angel Network.",
+   "publisher": "Applied Impact Robotics",
+   "state": {
+    "is": "final",
+    "date": "2026-12-01",
+    "what": "The round is complete.",
+    "url": "https://www.appliedimpactrobotics.com/post/applied-impact-robotics-raises-5-million-to-tackle-one-of-oil-and-gas-inspection-s-toughest-challen",
+    "said": "Applied Impact Robotics today announced it has completed a $5 million Series A funding round",
+    "publisher": "Applied Impact Robotics"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09",
+   "what": "The Port of Corpus Christi counted crude exports of 2,178,429 barrels a day in September 2026, against 2,254,031 a year before.",
+   "kind": "record or published count",
+   "parties": "Port of Corpus Christi; US Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://portofcc.com/transparency/by-the-numbers/outbound-crude-oil-domestic-and-export-markets/",
+   "title": "Outbound Crude Oil - Domestic and Export Markets",
+   "said": "Outbound Crude Oil - Domestic and Export Markets 2026 BPD Jan'26 Feb'26 Mar'26 Apr'26 May'26 Jun'26 Jul'26 Aug'26 Sep'26 Oct'26 Nov'26 Dec'26 ... Exports 2,125,295 2,167,672 2,462,665 2,518,931 2,402,899 2,230,426 1,924,566 2,011,175 2,178,429 2,296,922 2,144,680 ... Outbound Crude Oil - Domestic and Export Markets 2025 BPD ... Exports 2,410,546 2,341,867 2,342,595 2,181,462 2,156,680 2,239,314 2,022,517 2,228,194 2,254,031 2,227,433 2,218,791 2,088,258",
+   "publisher": "Port of Corpus Christi",
+   "state": {
+    "is": "final",
+    "date": "2026-11-30",
+    "what": "The Energy Information Administration counted 4,098 thousand barrels a day from the whole country in the same month, so the port's count is a little over half of it.",
+    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCREXUS2&f=M",
+    "said": "2026 3,922 4,345 4,043 5,593 5,728 4,735 3,556 3,992 4,098 ... Release Date: 11/30/2026",
+    "publisher": "EIA"
+   }
+  },
+  {
+   "gap": "A federal appeals court vacated the Maritime Administration'",
+   "date": "2026-08-12",
+   "what": "A federal appeals court vacated the Maritime Administration's approval of Texas GulfLink, because the port's pipeline would cross the planned pipeline of the SPOT port and the law allows one deepwater port to an area.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "US Court of Appeals for the Fifth Circuit; Citizens for Clean Air & Clean Water in Brazoria County; Maritime Administration; Texas GulfLink",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-60202-CV0.pdf",
+   "title": "Citizens for Clean Air & Clean Water in Brazoria County v. US Department of Transportation, No. 25-60202",
+   "said": "Texas GulfLink's application area, properly drawn, would have intersected with SPOT's planned pipeline; thus, MARAD's ROD approving Texas GulfLink's application violated the DWPA's requirement that only one deepwater port be approved per application area. Accordingly, we GRANT the petition for review, VACATE the ROD, and REMAND for further proceedings.",
+   "publisher": "US Court of Appeals for the Fifth Circuit",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-11",
+    "what": "The federal license of SPOT, the port whose planned pipeline stood in the way, was given up, and SPOT's own approval of 2022 was withdrawn.",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/html/2026-25682.htm",
+    "said": "announces the surrender of the license to own, construct, and operate a deepwater port issued to SPOT Terminal Services LLC (SPOT) on April 8, 2024, the termination of all agency actions related to the license, and the rescission of the November 21, 2022, Record of Decision (ROD). ... The surrender of the license and cancellation of all actions related to the license are effective December 11, 2026.",
+    "publisher": "Maritime Administration (Federal Register, 91 FR 83400)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06-30",
+   "what": "STAX Engineering, which captures the exhaust of ships at berth, took a USD 150 million financing commitment from Bain Capital to build for tankers in California; part of it refinances existing debt.",
+   "kind": "private round or project finance",
+   "parties": "STAX Engineering; Bain Capital",
+   "law": false,
+   "rank": 3,
+   "url": "https://www.staxengineering.com/stax-hub/stax-engineering-150m-financing-bain-capital-maritime-emissions-capture-carb-2027/",
+   "title": "STAX Engineering Secures $150 Million Financing from Bain Capital",
+   "said": "today announced a $150 million financing commitment from Bain Capital's Private Capital Group to fund contracted builds through 2027 ... With this financing, we can build the capacity needed to serve our Northern California tanker customers ... Bain Capital is serving as the sole financing partner on the transaction, which refinances STAX's existing debt and provides new capital investment",
+   "publisher": "STAX Engineering",
+   "state": {
+    "is": "final",
+    "date": "2026-06-30",
+    "what": "The commitment was announced as made, for builds through 2027.",
+    "url": "https://www.staxengineering.com/stax-hub/stax-engineering-150m-financing-bain-capital-maritime-emissions-capture-carb-2027/",
+    "said": "today announced a $150 million financing commitment from Bain Capital's Private Capital Group to fund contracted builds through 2027",
+    "publisher": "STAX Engineering"
+   }
+  },
+  {
+   "gap": "A bill in the House, H.R. 8670, would bar exports of crude o",
+   "date": "2026-05-07",
+   "what": "A bill in the House, H.R. 8670, would ban exports of crude oil, gasoline and diesel until the President declares that the military operations against Iran have ceased and certifies that the Strait of Hormuz is fully open. He could waive the ban only for crude that cannot be refined efficiently in the United States, and that crude would have to be refined abroad and brought back.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "US House of Representatives; Representative Brad Sherman",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8670ih/html/BILLS-119hr8670ih.htm",
+   "title": "H.R. 8670, Stop Oil Exports to Lower Gas Prices Act",
+   "said": "H. R. 8670 ... May 7, 2026 ... prohibited during the period beginning on the date of the enactment of this subsection and ending on the date on which the President-- ``(A) declares that military operations against Iran which began in March 2026 have ceased; and ``(B) determines and certifies to Congress that the Strait of Hormuz is fully open and global shipping through the Strait has resumed ... In the case of a proposed export of crude oil, the President may waive the prohibition in paragraph (1) if the President determines that crude oil cannot be efficiently refined in the United States. ... further require that such crude oil is to be refined abroad and imported back into the United States.",
+   "publisher": "US House of Representatives (bill text)",
+   "state": {
+    "is": "still open",
+    "date": "2026-06-18",
+    "what": "The bill's author put the same ban forward again, as an amendment to another House bill.",
+    "url": "https://amendments-rules.house.gov/amendments/SHERMA_152%20-%20Oil%20Exports%20Prohibition260618105434697.pdf",
+    "said": "AMENDMENT TO RULES COMM. PRINT 119-33 OFFERED BY MR. SHERMAN OF CALIFORNIA ... June 18, 2026",
+    "publisher": "US House of Representatives, Committee on Rules (amendment text)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-04-07",
+   "what": "The Energy Information Administration said Brent cost USD 11 a barrel more than WTI on average in March 2026, the widest gap in over five years, and USD 25 more on 31 March. Brent was more exposed to higher shipping costs and lost oil flows near the Strait of Hormuz, while large US stocks held WTI back.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67424",
+   "title": "Today in Energy, 7 April 2026",
+   "said": "The Brent price increased more sharply than the WTI price due to exposure to higher shipping costs and reduced oil flows between regions near the Strait of Hormuz, while strong U.S. inventories and plans to release crude oil from the Strategic Petroleum Reserve helped limit WTI price increases. After beginning the quarter around $4/b, the Brent-WTI spread increased in March, peaking at $25/b on March 31 and averaging $11/b in the month, the highest in over five years.",
+   "publisher": "EIA",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-08",
+    "what": "In the third quarter of 2026 Brent averaged USD 95.95 a barrel on the spot market and WTI USD 87.02.",
+    "url": "https://www.eia.gov/outlooks/steo/tables/pdf/2tab.pdf",
+    "said": "Short-Term Energy Outlook - December 2026 ... West Texas Intermediate Spot Average ............................ 71.85 64.63 65.78 59.64 72.74 95.48 87.02 92.23 ... Brent Spot Average ........................................................... 75.83 68.01 69.00 63.63 81.11 102.93 95.95 105.15",
+    "publisher": "EIA"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-13",
+   "what": "Enbridge said in its annual report for 2025 that its Ingleside terminal could export 1.6 million barrels of crude a day, and that the two docks it bought next door in October 2024 add to that capacity.",
+   "kind": "record or published count",
+   "parties": "Enbridge",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/895728/000119312526049810/enb-20251231.htm",
+   "title": "Enbridge 10-K for 2025",
+   "said": "EIEC has an export capability of 1.6 mmbpd. ... in October 2024 we completed the acquisition of two marine docks and land adjacent to EIEC. This acquisition adds crude oil export capacity",
+   "publisher": "Enbridge (10-K)",
+   "state": {
+    "is": "followed",
+    "date": "2026-07-28",
+    "what": "Enbridge gave the terminal's export capacity as 2.4 million barrels a day, over 4 berths, 2 of which can take very large crude carriers.",
+    "url": "https://www.enbridge.com/~/media/enb/documents/factsheets/fs_energyinfrastructureassets.pdf",
+    "said": "Last Updated: July 28, 2026 ... Export capacity: 2.4 million barrels per day ... Loading capacity: 200,000 barrels per hour across 4 deep-water vessel berths, 2 of which can handle Very Large Crude Carriers (VLCCs)",
+    "publisher": "Enbridge"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-04-23",
+   "what": "The US Trade Representative set port fees on Chinese ships, and left out of the fee on Chinese-built ships any that arrive empty. Ships owned or run by Chinese companies pay under a separate fee.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Office of the US Trade Representative; China",
+   "law": true,
+   "rank": 2,
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-04-23/html/2025-06927.htm",
+   "title": "Notice of Action, China's Targeting of the Maritime, Logistics, and Shipbuilding Sectors (90 FR 17114)",
+   "said": "Certain Chinese-built vessels are not subject to the fee, including: certain vessels enrolled in certain U.S. Maritime Administration programs (e.g., the Maritime Security Program and Tanker Security Program); vessels arriving empty or in ballast ... A vessel that meets the conditions of Annex I, e.g., a vessel operated by a Chinese entity or owned by a Chinese entity, will be subject to the fee imposed under Annex I. (4) A vessel may be subject to Annex II when Annex I and Annex III do not apply.",
+   "publisher": "Office of the US Trade Representative (Federal Register)",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-06",
+    "what": "All the fees are suspended through 9 January 2027, and no one owes them meanwhile.",
+    "url": "https://ustr.gov/sites/default/files/files/Issue_Areas/Enforcement/Section%20301/USTR%20Section%20301%20Ships%20FRN%20Further%20Suspension.pdf",
+    "said": "taken in this investigation are further ... suspended through 11:59 p.m. Eastern ... Time on January 9, 2027. ... During the suspension period, no ... party will accrue liability for or be ... required to pay the fees on maritime ... transport services under Annexes I, II",
+    "publisher": "Office of the US Trade Representative (Federal Register)"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.transportation.gov/briefing-room/trumps-transportation-secretary-sean-p-duffy-approves-1-billion-blue-marlin-offshore",
+   "why": "robots.txt answers 403; the department's own release on the approval of Blue Marlin, which no other primary page read here tells"
+  },
+  {
+   "url": "https://www.regulations.gov/docket/MARAD-2020-0127",
+   "why": "robots.txt answers 403; the Blue Marlin docket, with the record of decision"
+  },
+  {
+   "url": "https://ir.energytransfer.com/",
+   "why": "robots.txt answers 403; Energy Transfer's own releases on Blue Marlin"
+  },
+  {
+   "url": "https://www.energytransfer.com/",
+   "why": "robots.txt answers 403; Energy Transfer's own site"
+  },
+  {
+   "url": "https://ir.enterpriseproducts.com/",
+   "why": "robots.txt answers 403; Enterprise's own releases on the Sea Port Oil Terminal"
+  },
+  {
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8670",
+   "why": "robots.txt shuts this reader out by name; the later steps and cosponsors of H.R. 8670"
+  }
+ ],
+ "press_only": [
+  {
+   "what": "The Maritime Administration approved the Blue Marlin license application on 5 November 2026: Energy Transfer's port, about USD 1 billion, up to 2 million barrels a day.",
+   "url": "https://www.ogj.com/general-interest/government/news/55418858/marad-approves-energy-transfers-1-billion-blue-marlin-crude-oil-export-port"
+  },
+  {
+   "what": "The same approval, in a second outlet.",
+   "url": "https://gcaptain.com/marad-approves-1-billion-offshore-crude-oil-export-port-off-louisiana/"
+  },
+  {
+   "what": "Enterprise's chief executive on the lack of customer commitments for the Sea Port Oil Terminal.",
+   "url": "https://gcaptain.com/enterprise-abandons-spot-offshore-oil-export-project-surrenders-federal-license/"
+  },
+  {
+   "what": "The surrender of the SPOT license could be material to the Texas GulfLink case.",
+   "url": "https://maritime-executive.com/article/enterprise-withdraws-its-marad-license-for-offshore-vlcc-terminal"
+  },
+  {
+   "what": "Sentinel Midstream says work on Texas GulfLink goes on and that it still expects to start in the fourth quarter of 2028.",
+   "url": "https://www.ogj.com/pipelines-transportation/news/55421365/sentinel-midstream-calls-texas-gulflink-offshore-port-progress-business-as-usual"
+  },
+  {
+   "what": "The Port of Corpus Christi's chief executive puts its share of US crude exports at 60%.",
+   "url": "https://www.marinelink.com/news/port-corpus-christi-deep-water-big-energy-539322"
+  },
+  {
+   "what": "Energy Transfer and TotalEnergies signed a non-binding outline deal in 2023 for 4 million barrels a month through Blue Marlin.",
+   "url": "https://www.marinelink.com/news/energy-transfer-totalenergies-pen-deal-509503"
+  },
+  {
+   "what": "Spot Ship, ship chartering software, closed a GBP 1 million round in January 2026.",
+   "url": "https://tech.eu/2026/01/14/spot-ship-closes-ps1m-round-led-by-ventureseu-to-modernise-ship-chartering/"
+  }
+ ],
+ "not_found": [
+  "Bluewater's owners today: Phillips 66's 10-Ks for 2021 to 2025 with the subsidiary list for 2025, and Trafigura's annual report of 2026, do not name it; the store's cell of February 2020 stands.",
+  "What makes Enbridge's 1.6 and 2.4 million barrels a day differ: neither page says.",
+  "What the surrender of SPOT means for Texas GulfLink: the agency's notices of 17 and 18 December do not say.",
+  "Why China stopped buying US crude: no EIA page read says.",
+  "Who owns the shares of STAX Engineering."
+ ]
+}

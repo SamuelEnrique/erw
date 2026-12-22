@@ -26,6 +26,8 @@ same day unless --again. Refusals are kept in refused.jsonl: the list of sources
 Exit 0 read (or the passage stands), 1 refused or not read (or the passage does not stand), 2 bad input. No model call.
 """
 
+import csv
+import io
 import argparse
 import datetime as dt
 import hashlib
@@ -267,7 +269,7 @@ def read(url, again=False, get=None):
                 rec["why"] = f"longer than {MAX_BYTES} bytes"
                 break
             kind = head.get("content-type", "")
-            text = json_text(body) if "json" in kind.lower() else pg.text_of(kind, body)[1]
+            text = json_text(body) if "json" in kind.lower() else csv_text(body) if "csv" in kind.lower() else pg.text_of(kind, body)[1]
             rec["links"] = links_of(body, target) if "html" in kind.lower() else []
             rec["sha256"] = hashlib.sha256(body).hexdigest()
             rec["text"], rec["ok"] = text or "", bool((text or "").strip())
@@ -284,6 +286,13 @@ def read(url, again=False, get=None):
         with open(os.path.join(STORE, "refused.jsonl"), "a", encoding="utf-8") as f:
             f.write(json.dumps({k: rec[k] for k in ("url", "final_url", "day", "status", "why")}) + "\n")
     return rec
+
+
+def csv_text(body):
+    """A CSV file as lines of text, one a row, its cells set apart by " | " (chain 975: EPA publishes its counts of fuel credits
+    generated and retired as CSV files alone, and a filler could not open them)."""
+    rows = csv.reader(io.StringIO(body.decode("utf-8-sig", "replace")))
+    return "\n".join(" | ".join(c.strip() for c in row) for row in rows if any(c.strip() for c in row))[:2_000_000]
 
 
 def json_text(body):

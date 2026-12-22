@@ -115,7 +115,7 @@ class AfterTheReaders(unittest.TestCase):
         import run as R
         no = lambda *_: None      # noqa: E731
         s = {"points": [[f"{y}-01-01", 1.0] for y in range(2010, 2026) if y not in (2019, 2020, 2022)], "freq": "P1Y"}
-        self.assertTrue(R.says_gaps("It fell.", s, no, "t").endswith("The publisher gives no value for 2019, 2020 or 2022."))
+        self.assertTrue(R.says_gaps("It fell.", s, no, "t").endswith("The series drawn has no value for 2019, 2020 or 2022."))
         self.assertEqual(R.says_gaps("It fell.", dict(s, points=[[f"{y}-01-01", 1.0] for y in range(2010, 2026)]), no, "t"), "It fell.")
         self.assertEqual(R.title_past_its_fact("Foreign enrichment bought fell faster than all, lowering its share", "It fell 20% from 2024.", no, "t"), "Foreign enrichment bought fell faster than all")
         self.assertEqual(R.title_past_its_fact("Foreign uranium fell with all purchases, its share little changed", "That was 93% of all the uranium.", no, "t"),

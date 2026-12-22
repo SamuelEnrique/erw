@@ -18,10 +18,10 @@
    "what": "Net output of renewable diesel at US renewable fuels plants in the month, in thousand barrels, from January 2021. Imported fuel is not in it; fuel made here and later exported is. Renewable jet fuel is not in it. It is a volume of fuel in barrels, and cannot be set against EPA's volumes, which are in credits (RINs)."
   },
   {
-   "id": "erw:eia_retail_fuel_prices|eia:EMD_EPD2D_PTE_NUS_DPG|retail_price",
-   "title": "US retail price of highway diesel, weekly (EIA)",
-   "measure": "the pump price of diesel, the fuel renewable diesel and biodiesel replace",
-   "what": "The average price at US pumps of ultra low sulfur highway diesel, taxes included, in USD per gallon, by week. Renewable diesel and biodiesel are sold as diesel, so this price is the larger part of what their makers earn beside the credits. It is a pump price: a maker is paid the wholesale price, which is lower."
+   "id": "erw:epa_rin_prices_weekly|epa_rin:d4|price_weekly_avg",
+   "title": "Average price of a biomass-based diesel (D4) credit, by week (EPA)",
+   "measure": "what a D4 credit sells for",
+   "what": "The average price, in USD per credit (RIN), of the D4 credits whose sale was reported to EPA in the week, weighted by volume. A maker earns more than one credit on each gallon, so the price is a large part of what it earns. EPA leaves out trades it reads as reporting errors, and dates a sale by the day the credit changed hands."
   },
   {
    "id": "erw:eia_biofuels_supply_monthly|eia_biofuels_supply:M_EPOORDB_YNP_NUS_MBBL|biofuels_plant_net_production",
@@ -34,6 +34,12 @@
    "title": "Biomass-based diesel (D4) credits generated under the Renewable Fuel Standard in the month, United States (EPA)",
    "measure": "biomass-based diesel credited under the Renewable Fuel Standard",
    "what": "The D4 credits (RINs) generated in the month for biomass-based diesel, the unit in which EPA sets the biomass-based diesel volume. Nearly all of it is renewable diesel and biodiesel; renewable jet fuel made in the same way is in it too. Fuel made abroad and imported with credits is counted beside fuel made in the United States."
+  },
+  {
+   "id": "erw:eia_retail_fuel_prices|eia:EMD_EPD2D_PTE_NUS_DPG|retail_price",
+   "title": "US retail price of highway diesel, weekly (EIA)",
+   "measure": "the pump price of diesel, the fuel renewable diesel and biodiesel replace",
+   "what": "The average price at US pumps of ultra low sulfur highway diesel, taxes included, in USD per gallon, by week. Renewable diesel and biodiesel are sold as diesel, so this price is the larger part of what their makers earn beside the credits. It is a pump price: a maker is paid the wholesale price, which is lower."
   }
  ],
  "near": [

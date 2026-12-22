@@ -263,6 +263,13 @@ def take_out(report, url_of=None, log=None):
         if told is not None:
             said = (told.get("text") or {}).get("text", "")
             if not (a.get("why") or "").strip():
+                # chain 975 (queue try 4: ERCOT's list of the loads that qualify, 180,072 MW, left out for another line of the same day
+                # and page that gives none of its figures): a line whose own words the other does not hold stays
+                figs = lambda x: set(re.findall(r"\d[\d,.]*\d|\d", re.sub(r"\b20\d\d\b", " ", x)))      # noqa: E731
+                if covered(a.get("title", ""), said) < 0.6 and len(figs(a.get("title", "")) - figs(said)) >= 2:
+                    kept_actions.append(a)
+                    seen.append(a)
+                    continue
                 out(RULES[3], "Policy", _line(a), f"the last twelve months tell this act on {told.get('date')}, and the line adds no word of its own")
                 continue
             if covered(a["why"], said) >= 0.6:
