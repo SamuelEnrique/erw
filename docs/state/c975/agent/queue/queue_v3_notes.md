@@ -32,6 +32,6 @@ Cut the part "Four PJM projects in money" of section 4 whole. The row of PJM's r
 - California's active queue fell from roughly 190 to about 105 GW in a year (finding 2, section 5).
 - The Oregon estimates are called non-binding on page one. BPA's September study also says that its costs hold a contingency; that is not in the store and not told.
 - Bold claims tried against the tables: 756 over 53; 396 of 541; 671 over 194; USD 83 to 1,540 million; 58%; 41%; 11,237 MW over 14.2 GW. Each holds.
-- Pages opened again for an absence: FERC on Lanyard (no owner), BPA's September study, the lab's deck (no shares by stage), GridTracker of 14 July and 2 December (no cause for the offshore fall).
+- Pages opened again for an absence: FERC on Lanyard (no owner), BPA's September study, the lab's deck (no shares by stage). GridTracker's pages of 14 July and 2 December were searched in the copies saved today (no cause for the offshore fall).
 
 Not told: NV Energy's request for free exits, refused by FERC in autumn 2025. Only the press has it, and the month could not be fixed.

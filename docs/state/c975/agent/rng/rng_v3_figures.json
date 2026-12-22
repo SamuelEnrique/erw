@@ -291,6 +291,54 @@
    }
   },
   {
+   "name": "tenm25",
+   "figure": "1,063.0",
+   "what": "D3 RINs made in January to October 2025, million",
+   "how": "a+b+c+d+e+f+g+h+i+j",
+   "in": {
+    "a": [
+     "gm",
+     "2025-01"
+    ],
+    "b": [
+     "gm",
+     "2025-02"
+    ],
+    "c": [
+     "gm",
+     "2025-03"
+    ],
+    "d": [
+     "gm",
+     "2025-04"
+    ],
+    "e": [
+     "gm",
+     "2025-05"
+    ],
+    "f": [
+     "gm",
+     "2025-06"
+    ],
+    "g": [
+     "gm",
+     "2025-07"
+    ],
+    "h": [
+     "gm",
+     "2025-08"
+    ],
+    "i": [
+     "gm",
+     "2025-09"
+    ],
+    "j": [
+     "gm",
+     "2025-10"
+    ]
+   }
+  },
+  {
    "name": "pace26",
    "figure": "1,542.2",
    "what": "D3 RINs of 2026 if November and December each match October, million",
@@ -2165,30 +2213,6 @@
    }
   },
   {
-   "name": "ceh1",
-   "figure": "16.5",
-   "what": "growth of all fuel Clean Energy sold, first half of 2026 on 2025, percent",
-   "how": "100*((a-c)/(b-d)-1)",
-   "in": {
-    "a": [
-     251.6,
-     "S37"
-    ],
-    "c": [
-     85.1,
-     "S37"
-    ],
-    "b": [
-     219.5,
-     "S37"
-    ],
-    "d": [
-     76.6,
-     "S37"
-    ]
-   }
-  },
-  {
    "name": "neox",
    "figure": "26",
    "what": "Neogenyx, enterprise value over the segment's adjusted EBITDA of 2025, times",
@@ -2360,22 +2384,6 @@
     "u": [
      673292,
      "S201"
-    ]
-   }
-  },
-  {
-   "name": "madegr",
-   "figure": "20.8",
-   "what": "growth of D3 RINs made, file of November 2026 on file of November 2025, percent",
-   "how": "100*(a/b-1)",
-   "in": {
-    "a": [
-     1290777387,
-     "S201"
-    ],
-    "b": [
-     1068468472,
-     "S209"
     ]
    }
   },
@@ -2557,7 +2565,7 @@
   },
   {
    "name": "propov",
-   "figure": "16.0",
+   "figure": "16",
    "what": "that less the requirement, million",
    "how": "a-1000*r",
    "in": {
@@ -2586,42 +2594,12 @@
   },
   {
    "name": "samesh",
-   "figure": "30.5",
+   "figure": "31",
    "what": "the requirement less that, million",
    "how": "1000*r-a",
    "in": {
     "a": [
      "same"
-    ],
-    "r": [
-     1.36,
-     "S22"
-    ]
-   }
-  },
-  {
-   "name": "samer",
-   "figure": "31",
-   "what": "the same, rounded for the first page",
-   "how": "1000*r-a",
-   "in": {
-    "a": [
-     "same"
-    ],
-    "r": [
-     1.36,
-     "S22"
-    ]
-   }
-  },
-  {
-   "name": "propr",
-   "figure": "16",
-   "what": "the first scaling above the requirement, rounded",
-   "how": "a-1000*r",
-   "in": {
-    "a": [
-     "prop"
     ],
     "r": [
      1.36,
@@ -3096,22 +3074,6 @@
    }
   },
   {
-   "name": "ceadd",
-   "figure": "24.2",
-   "what": "rise of the RNG Clean Energy sold in nine months, million GGE",
-   "how": "a-b",
-   "in": {
-    "a": [
-     197.4,
-     "S37"
-    ],
-    "b": [
-     173.2,
-     "S37"
-    ]
-   }
-  },
-  {
    "name": "gwless",
    "figure": "2,025",
    "what": "Montauk, loss before tax of the third quarter without GreenWave, USD thousand",
@@ -3230,6 +3192,100 @@
     "d": [
      205.0,
      "S207"
+    ]
+   }
+  },
+  {
+   "name": "made9",
+   "figure": "1,132.0",
+   "what": "D3 RINs made in January to September 2026, million",
+   "how": "a+b+c",
+   "in": {
+    "a": [
+     "m26q1"
+    ],
+    "b": [
+     "m26q2"
+    ],
+    "c": [
+     "m26q3"
+    ]
+   }
+  },
+  {
+   "name": "made925",
+   "figure": "948.1",
+   "what": "the same of 2025, million",
+   "how": "a+b+c",
+   "in": {
+    "a": [
+     "m25q1"
+    ],
+    "b": [
+     "m25q2"
+    ],
+    "c": [
+     "m25q3"
+    ]
+   }
+  },
+  {
+   "name": "made9gr",
+   "figure": "19.4",
+   "what": "change on a year, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     "made9"
+    ],
+    "b": [
+     "made925"
+    ]
+   }
+  },
+  {
+   "name": "use9gr",
+   "figure": "18.6",
+   "what": "RINs separated as transportation fuel, nine months, change on a year, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     734350683,
+     "S203"
+    ],
+    "b": [
+     619408736,
+     "S211"
+    ]
+   }
+  },
+  {
+   "name": "short25",
+   "figure": "4.7",
+   "what": "requirement of 2025 less what was separated in the end, million",
+   "how": "1000*r-a",
+   "in": {
+    "r": [
+     1.21,
+     "S22"
+    ],
+    "a": [
+     "sepall25"
+    ]
+   }
+  },
+  {
+   "name": "nov25",
+   "figure": "5.5",
+   "what": "RINs made in EPA's file of November 2025 less today's count of January to October 2025, million",
+   "how": "m/1000000-a",
+   "in": {
+    "m": [
+     1068468472,
+     "S209"
+    ],
+    "a": [
+     "tenm25"
     ]
    }
   }

@@ -28,4 +28,4 @@
 26. Mended: Silver Creek, Bruton, Japan Invest 2, Sentinel, and the two sellers of ships.
 27. Mended: title, Dated Brent, the Permian Basin, the [a] line, the empty cells ("not read"), the days of the bookings.
 
-Taken out so that the report is no longer than it was: who does each step in section 2 (section 6 has it), the Brent and WTI columns of the monthly gap, Ingleside's use of its capacity, Gateway's mix of ships, Energy Transfer's terminal volumes, the four-week average of weekly exports, the bank's July ceiling, and two lines of the twelve months (the China voyage, the Japanese loan), which stand in sections 3 and 7.
+Taken out so that the report is no longer than it was: who does each step in section 2 (section 6 has it), the Brent and WTI columns of the monthly gap, Ingleside's use of its capacity, Gateway's mix of ships, Energy Transfer's terminal volumes, the four-week average of weekly exports, what the Japanese loan came to with private banks in April and July, and two lines of the twelve months: the fall of the China voyage in the autumn (section 3 keeps the 15.33 of December and the peaks) and the Japanese loan (sections 5 and 7).
