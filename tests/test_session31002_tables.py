@@ -79,7 +79,8 @@ class TheRun(unittest.TestCase):
             try:
                 W.ip.RAW_DIR = os.path.join(tmp, "raw")
                 with mock.patch.dict(os.environ, {"EIA_API_KEY": "test-key", "ERW_LOCK_EXEMPT": "1"}), \
-                        mock.patch.object(W.requests, "get", get), mock.patch.object(W.time, "sleep"):
+                        mock.patch.object(W.requests, "get", get), mock.patch.object(W.time, "sleep"), \
+                        mock.patch.object(W, "from_report", lambda s, old, log, **k: (s.iloc[:0], (0, 0, "2026-05"))):      # session 31014 has its own tests
                     code = W.main(["--fresh", "--out-dir", os.path.join(tmp, "out")])
                 path = os.path.join(tmp, "out", W.NAME + ".csv")
                 if not os.path.exists(path):

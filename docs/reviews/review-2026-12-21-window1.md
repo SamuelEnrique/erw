@@ -80,3 +80,9 @@ Each can be undone with one commit, or as said.
     tons. Public sources, in the unreleased Redivis draft. Undo: revert sessions 30016 and 30020.
 16. **A forecast day with any hour missing is held back, with its reason.** Before, only a day with every hour missing was.
     (`warehouse/predict/ahead.py`) Undo: revert session 30021.
+17. **Eight more tables chain 975 asked for are built, and two reach further:** homes with solar by state and month; small solar's
+    capacity; how long each half of a grid connection takes; why California's solar is cut; wood pellet exports by country; LNG
+    export capacity; Brent over WTI; EPA's weekly credit prices. Pellets and capacity factors now reach September 2026.
+    The credit prices are read from EPA's public dashboard as any visitor sees it: EPA publishes them nowhere else, offers them
+    for export there, and the host has no robots file. Undo: revert session 30023.
+18. **The nightly run may take 20 hours and waits 4 hours for its turn** (your ruling 24). It still starts at 09:00.

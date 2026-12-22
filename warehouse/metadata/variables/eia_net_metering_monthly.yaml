@@ -1,0 +1,195 @@
+# The codebook's metadata of table eia_net_metering_monthly (warehouse/codebook/build_variables.py; chain 630).
+# Read fields are rewritten from the table by the script; written fields (row, time, vintage_rule,
+# label, unit, missing_meaning, source_name, documented_by, particular) are kept. Shared column names
+# are defined in _shared.yaml.
+table: eia_net_metering_monthly
+family: ''
+shape: series
+row: One monthly measure of homes with solar on net metering in the US or a state, from EIA's sample of utilities.
+time: ts_utc is the first day of the month at 00:00:00Z (freq P1M); a value is of the end of that month.
+vintage_rule: Rewritten whole by each run (write_snapshot). vintage is the workbook's last-modified time.
+keys:
+- entity
+- variable
+- ts_utc
+license: public
+tier: source
+interval: P1M
+source:
+- name: eia:eia861m:net_metering U.S. Energy Information Administration, Form EIA-861M, net metering
+  url: https://www.eia.gov/electricity/data/eia861m/
+cite: EIA. Via the Energy Research Warehouse (ERW), table `eia_net_metering_monthly`.
+method: docs/methods/eia_net_metering_monthly.md
+header_title: EIA, homes with solar on net metering, their capacity and the homes whose solar a third party owns, the U.S.
+  and each state, a month (session 31015)
+header_shape: 'Shape: series (docs/datastandard.md v0). entity home_solar_monthly:<US or state>; ts_utc the month''s first
+  day, a value of the end of that month; freq P1M. homes: residential customers with solar on net metering. capacity: their
+  solar capacity, MW in AC. third_party_homes: homes whose solar belongs to a company that files the form as a third party
+  owner. _added: the change from the month before.'
+read:
+  date: '2026-12-22'
+  rows: 2414
+  key_duplicates: 0
+columns:
+- name: entity
+  shared: true
+  type: text
+  values:
+    distinct: 51
+    examples:
+    - home_solar_monthly:AK
+    - home_solar_monthly:AR
+    - home_solar_monthly:AZ
+    - home_solar_monthly:CA
+    - home_solar_monthly:CO
+  missing_cells: 0
+  particular: home_solar_monthly:US or home_solar_monthly:<state>
+- name: variable
+  shared: true
+  type: text
+  values:
+    see: variables
+  missing_cells: 0
+- name: ts_utc
+  shared: true
+  type: utc time
+  values:
+    list:
+      '2026-01-01T00:00:00Z': 142
+      '2026-02-01T00:00:00Z': 286
+      '2026-03-01T00:00:00Z': 286
+      '2026-04-01T00:00:00Z': 286
+      '2026-05-01T00:00:00Z': 286
+      '2026-06-01T00:00:00Z': 282
+      '2026-07-01T00:00:00Z': 282
+      '2026-08-01T00:00:00Z': 282
+      '2026-09-01T00:00:00Z': 282
+  missing_cells: 0
+- name: value
+  shared: true
+  type: number
+  values:
+    distinct: 1969
+    lowest: -3149.0
+    highest: 5489624.0
+  missing_cells: 0
+- name: unit
+  shared: true
+  type: text
+  values:
+    list:
+      MW: 867
+      count: 1547
+  missing_cells: 0
+- name: freq
+  shared: true
+  type: text
+  values:
+    list:
+      P1M: 2414
+  missing_cells: 0
+- name: geo
+  shared: true
+  type: text
+  values:
+    distinct: 51
+    examples:
+    - US
+    - US-AK
+    - US-AR
+    - US-AZ
+    - US-CA
+  missing_cells: 0
+- name: market
+  shared: true
+  type: empty
+  values:
+    note: no cell holds a value
+  missing_cells: 2414
+  particular: 'Not filled: no cell holds a value'
+- name: node
+  shared: true
+  type: empty
+  values:
+    note: no cell holds a value
+  missing_cells: 2414
+  particular: 'Not filled: no cell holds a value'
+- name: source
+  shared: true
+  type: text
+  values:
+    list:
+      eia:eia861m:net_metering: 2414
+  missing_cells: 0
+- name: source_url
+  shared: true
+  type: text
+  values:
+    list:
+      https://www.eia.gov/electricity/data/eia861m/xls/net_metering2026.xlsx: 2414
+  missing_cells: 0
+- name: retrieved_at
+  shared: true
+  type: utc time
+  values:
+    list:
+      '2026-12-22T00:47:29Z': 2414
+  missing_cells: 0
+- name: vintage
+  shared: true
+  type: utc time
+  values:
+    list:
+      '2026-11-24T17:34:23Z': 2414
+  missing_cells: 0
+  particular: The workbook's last-modified time from EIA's server
+variables:
+- name: capacity
+  label: Capacity of their panels, MW in alternating current, with EIA's estimate for utilities outside the sample
+  unit: MW
+  rows: 459
+  first: '2026-01-01T00:00:00Z'
+  last: '2026-09-01T00:00:00Z'
+- name: capacity_added
+  label: Change of that capacity from the month before, MW
+  unit: MW
+  rows: 408
+  first: '2026-02-01T00:00:00Z'
+  last: '2026-09-01T00:00:00Z'
+- name: homes
+  label: Residential customers with solar panels on net metering at the end of the month, in the utilities EIA samples
+  unit: count
+  rows: 459
+  first: '2026-01-01T00:00:00Z'
+  last: '2026-09-01T00:00:00Z'
+- name: homes_added
+  label: Change of that count from the month before
+  unit: count
+  rows: 408
+  first: '2026-02-01T00:00:00Z'
+  last: '2026-09-01T00:00:00Z'
+- name: homes_added_steps_out
+  label: The same change for the US without a utility whose own count stepped in the month
+  unit: count
+  rows: 8
+  first: '2026-02-01T00:00:00Z'
+  last: '2026-09-01T00:00:00Z'
+- name: third_party_homes
+  label: Homes whose panels belong to a company that files the form as a third party owner
+  unit: count
+  rows: 352
+  first: '2026-01-01T00:00:00Z'
+  last: '2026-09-01T00:00:00Z'
+- name: third_party_homes_added
+  label: Change of that count from the month before
+  unit: count
+  rows: 312
+  first: '2026-02-01T00:00:00Z'
+  last: '2026-09-01T00:00:00Z'
+- name: third_party_homes_added_steps_out
+  label: The same change for the US without an owner whose own count stepped in the month
+  unit: count
+  rows: 8
+  first: '2026-02-01T00:00:00Z'
+  last: '2026-09-01T00:00:00Z'
+second_look: null

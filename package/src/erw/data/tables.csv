@@ -40,6 +40,7 @@ bsee_offshore_incidents,public,,,,"U.S. Department of the Interior, Bureau of Sa
 caiso_area_load_hourly,public,,,,CAISO,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 caiso_as_prices,public,,,,CAISO,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 caiso_battery_storage,public,,,,CAISO,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",32 days
+caiso_curtailment_causes_monthly,public,,,,CAISO,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",whole
 caiso_curtailment_daily,public,,,,CAISO,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",100 days
 caiso_curtailment_intervals,public,,,,CAISO,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 caiso_curtailment_profile,public,,,,CAISO,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
@@ -72,6 +73,7 @@ census_cbp_hosting_annual,public,,,,Census Bureau,"Public: every publisher's ter
 census_county_population,public,,,,Census Bureau,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 census_metro_population,public,,,,Census Bureau,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 census_qss_utilities_hosting_quarterly,public,,,,Census Bureau,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
+census_wood_pellet_exports_monthly,public,,,,Census Bureau,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",whole
 cer_electricity_trade,public,,,,Canada Energy Regulator (CER),"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 cer_gas_trade,public,,,,Canada Energy Regulator (CER),"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 cer_pipeline_throughput,public,,,,"Canada Energy Regulator (CER), Open Government Licence - Canada","Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
@@ -88,6 +90,7 @@ cosit_iraq_electricity_annual,internal,,,"Central Statistical Organization, Iraq
 cost_of_power_carbon,unsettled,license needed,2026-10-21,ISO-NE; MISO; NYISO,CAISO; ERCOT; ISO-NE; MISO; NYISO; SPP,"ISO-NE; MISO; NYISO's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21).",whole
 cost_of_power_hourly_profile,unsettled,license needed,2026-10-21,ISO-NE; MISO; NYISO,CAISO; ERCOT; ISO-NE; MISO; NYISO; SPP,"ISO-NE; MISO; NYISO's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21).",whole
 cost_of_power_monthly,unsettled,license needed,2026-10-21,ISO-NE; MISO; NYISO,CAISO; ERCOT; ISO-NE; MISO; NYISO; SPP,"ISO-NE; MISO; NYISO's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21).",whole
+crude_price_gap_monthly,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",whole
 cso_ireland_electricity_monthly,public,,,,"Central Statistics Office, Ireland (CSO)","Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 csp_latvia_electricity_monthly,internal,,,,Central Statistical Bureau of Latvia (CSP),The ERW holds it for its own use only; it is never redistributed.,none
 czso_cz_regional_electricity_annual,public,,,,Czech Statistical Office (CZSO),"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
@@ -268,6 +271,7 @@ eia_lng_storage_annual,public,,,,EIA,"Public: every publisher's terms the ERW re
 eia_mecs_manufacturing,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_meters_state_annual,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_net_imports_monthly,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
+eia_net_metering_monthly,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",whole
 eia_net_metering_state_annual,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_ngl_production_monthly,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_nuclear_outages_daily,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
@@ -305,6 +309,7 @@ eia_seds_industrial_annual,public,,,,EIA,"Public: every publisher's terms the ER
 eia_seds_residential_annual,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_seds_state_energy,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_shale_gas_reserves_annual,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
+eia_small_scale_solar_monthly,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",whole
 eia_state_capacity_annual,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_state_generation_monthly,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_state_source_disposition_annual,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
@@ -345,6 +350,7 @@ epa_lmop_landfill_projects,public,,,,EPA,"Public: every publisher's terms the ER
 epa_needs_units,public,,,,EPA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 epa_rfs_fuel_annual,public,,,,EPA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 epa_rfs_rins_monthly,public,,,,EPA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
+epa_rin_prices_weekly,public,,,,EPA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",whole
 epa_tri_energy_releases_annual,public,,,,EPA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 epe_brazil_consumption_monthly,public,,,,Empresa de Pesquisa Energetica (EPE),"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 epra_kenya_electricity_annual,public,,,,"Energy and Petroleum Regulatory Authority, Kenya (EPRA)","Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
@@ -499,6 +505,7 @@ interconnection_agreements_by_grid,public,,,,Berkeley Lab,"Public: every publish
 interconnection_agreements_signed,public,,,,Berkeley Lab,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 interconnection_durations,public,,,,Berkeley Lab,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 interconnection_durations_summary,public,,,,Berkeley Lab,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
+interconnection_phases_annual,public,,,,Berkeley Lab,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",whole
 interconnection_queue_summary,public,,,,Berkeley Lab,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 irena_capacity_annual,internal,,,International Renewable Energy Agency (IRENA),International Renewable Energy Agency (IRENA),The ERW holds it for its own use only (needs written permission); it is never redistributed.,none
 irs_soi_energy_credits_annual,public,,,,"Internal Revenue Service (IRS), Statistics of Income","Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
@@ -697,6 +704,7 @@ svk_sweden_production_hourly,internal,,,,Svenska kraftnat,The ERW holds it for i
 texas_delivery_charges,internal,,,"AEP Texas Inc.; CenterPoint Energy Houston Electric, LLC; Oncor Electric Delivery Company LLC; Public Utility Commission of Texas","AEP Texas Inc.; CenterPoint Energy Houston Electric, LLC; Oncor Electric Delivery Company LLC; Public Utility Commission of Texas; Texas-New Mexico Power Company",The ERW holds it for its own use only (needs written permission); it is never redistributed.,none
 texas_transmission_matrix,internal,,,Public Utility Commission of Texas,Public Utility Commission of Texas,The ERW holds it for its own use only (needs written permission); it is never redistributed.,none
 treasury_1603_awards,internal,,,,U.S. Department of the Treasury,The ERW holds it for its own use only (not settled (needs written permission by default)); it is never redistributed.,none
+us_lng_capacity_annual,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",whole
 usace_nid_dams,unsettled,,,,U.S. Army Corps of Engineers (USACE),"The terms of U.S. Army Corps of Engineers (USACE) have not been read or settled, so the ERW does not redistribute it until they are.",none
 usaspending_doe_obligations,internal,,,,"U.S. Department of the Treasury, Bureau of the Fiscal Service (USAspending.gov)",The ERW holds it for its own use only (not settled (needs written permission by default)); it is never redistributed.,none
 usbr_crsp_reservoirs_daily,public,,,,U.S. Bureau of Reclamation (USBR),"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
