@@ -14,13 +14,8 @@
     "publisher": "GridUnity",
     "said": "October 13, 2026 ... GridUnity has grown to serve utilities and system operators covering more than 60% of U.S. electricity users. ... The GridUnity platform manages generation and load interconnection end-to-end, across both transmission and distribution. ... The platform is used by the majority of U.S. ISOs/RTOs and is being deployed to more than 70 transmission owners and utilities"
    },
-   "status": {
-    "value": "Private",
-    "url": "https://www.gridunity.com/privacy",
-    "publisher": "GridUnity",
-    "said": "GridUnity, Inc., a New Jersey company, on its own behalf, and on behalf of each its subsidiaries"
-   },
    "not_found": {
+    "status": "no page of the company says that it is privately held; its privacy policy names only GridUnity, Inc., a New Jersey company, which the second reader of tc_s1 found to be no proof; no exchange, parent or later buyer is named on its pages",
     "owner": "gridunity.com (home, about, careers, terms, privacy and its releases from 2022 to 13 October 2026) names no owner or investor",
     "round": "its own pages tell of no equity round, only of the federal grant announced on 18 October 2024 (USD 49.5 million, which it now gives as USD 45 million); the search of SEC filings by name is closed to the reader"
    }
@@ -744,7 +739,7 @@
  ],
  "not_found": [
   "The medians from request to agreement and from agreement to operation in 2024: Berkeley Lab's slides give them only as a chart, whose text holds 45 months for 2025, and 21 months for 2008 and 31 for 2025.",
-  "GridUnity's owner, investors and any equity round: nothing on its own pages.",
+  "GridUnity's status, owner, investors and any equity round: nothing on its own pages. The store's owner cell of tc_s1, 'Founded by Brian Fitzsimons, its chief executive; its shareholders are not published', names no owner and prints after 'Owned by': it should be emptied by hand, which a fill cannot do.",
   "Why GridUnity's federal grant is USD 49.5 million in 2024 and USD 45 million in 2026: neither page says.",
   "How many of AEP Texas's projects the Department has approved since July 2026: the agreement of 7 July 2026 names eight, and its later filings read (10-Q of June and September, S-3 of December) give no count.",
   "Who has used PJM's Expedited Interconnection Track so far: PJM's news site could not be read."

@@ -1,0 +1,624 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "by": "mender after the verdicts on queue_t3b",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Cleanview",
+   "role": {
+    "value": "Sells data on planned solar, wind and battery projects in the major interconnection queues and on data center projects. It describes itself as a small, bootstrapped team.",
+    "url": "https://www.cleanview.co/about",
+    "said": "Our most popular products are our clean energy project tracker and data center project tracker. ... We track where data centers and power projects (solar, wind, batteries and natural gas) are being built across the US ... We're a small, bootstrapped team based in Colorado.",
+    "publisher": "Cleanview",
+    "as_of": "2026-12-22"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "its home and about pages name its founder, Michael Thomas, and no owner",
+    "round": "its about page calls it bootstrapped, so it tells of no round; the form has no word for a bootstrapped company, so the role says it"
+   }
+  },
+  {
+   "name": "RWE Americas",
+   "role": {
+    "value": "Develops, owns and runs power plants and energy storage across the United States. Of its 22 applications to PJM's Cycle 01, 16 were accepted, and in December 2026 FERC upheld the removal of four battery projects and one wind farm.",
+    "url": "https://www.ferc.gov/sites/default/files/2026-12/EL26-106-000.pdf",
+    "said": "ORDER DENYING COMPLAINT (Issued December 17, 2026) ... RWE states that it is a limited liability company engaged in developing, owning and operating wholesale electric generation and energy storage facilities throughout the United States ... RWE states that it submitted 22 Applications into PJM Cycle 01 ... PJM accepted 16 project Applications ... four battery energy storage system (BESS) projects ... and one wind project, the Livingston Project",
+    "publisher": "Federal Energy Regulatory Commission",
+    "as_of": "2026-12-17"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Oklo",
+   "role": {
+    "value": "Develops nuclear power plants. Its 750 MW project of nuclear, fuel cell and gas generation was removed from PJM's interconnection process, and FERC denied its complaint in September 2026.",
+    "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260924-el26-101-000.PDF",
+    "said": "ORDER DENYING COMPLAINT (Issued September 24, 2026) ... Oklo states that it is an advanced nuclear technology company that develops next generation fission powerhouses ... the Project is a multi-fuel type generator comprised of natural gas, fuel cell, and advanced nuclear generation. ... the entire 750 MW Project ... PJM's decision to reject and withdraw the Project from Cycle 01 was consistent with",
+    "publisher": "Federal Energy Regulatory Commission",
+    "as_of": "2026-09-24"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Agilitas Energy",
+   "owner": {
+    "value": "funds managed by CarVal Investors (a minority position since June 2022)",
+    "as": "investors",
+    "url": "https://agilitasenergy.com/agilitas-energy-raises-350-million-to-build-national-renewable-energy-storage-platform-2/",
+    "said": "June 8, 2022 ... Funds managed by CarVal have assumed a minority position in Agilitas Energy and the companies have established a joint venture to own and operate the energy assets.",
+    "publisher": "Agilitas Energy"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-06",
+   "what": "Over 750 GW of capacity withdrew from US interconnection queues in 2025, against over 600 GW of new requests, by Berkeley Lab's estimate: the second year running that more left than entered. The 600 GW includes about 50 GW of hybrid storage that the lab estimated because some queues do not record it. Of the 2,290 GW active in 2024, only 53 GW, or 2%, reached operation in 2025.",
+   "kind": "record or published count",
+   "parties": "Lawrence Berkeley National Laboratory; GridTracker",
+   "law": false,
+   "rank": 1,
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+   "title": "Queued Up: 2026 Edition, slide deck, June 2026",
+   "said": "June 2026 ... Capacity withdrawn from queues exceeded that added via new requests for the second year running ... The 600 GW added in 2025 includes ~50 GW of imputed capacity from hybrid storage that is missing in some queues. ... Over 600 GW of new interconnection requests were submitted in 2025 while over 750 GW were withdrawn, resulting in a net reduction in active queue capacity Of the 2,290 GW of active capacity in the 2024 interconnection queue, only 53 GW reached operational status in 2025, yielding an annual throughput rate of just 2%.",
+   "publisher": "Lawrence Berkeley National Laboratory",
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "GridTracker, which supplies the lab's queue data, counts by its own method 733 GW withdrawn and 481 GW entered in the same year.",
+    "url": "https://www.interconnection.fyi/blog/2024-to-2025-queue-changes",
+    "said": "In 2025, 733 GW of proposed generation withdrew from U.S. interconnection queues across 4,061 projects. ... 481 GW of new capacity entered the queue in 2025 ... Interconnection.fyi is a free public resource by GridTracker, the research firm behind the interconnection data in LBNL's Queued Up",
+    "publisher": "GridTracker (Interconnection.fyi)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06",
+   "what": "The capacity still active in US interconnection queues fell 10% in 2025, to 2,061 GW, Berkeley Lab reported. New requests were roughly stable from 2024 to 2025, but lower than in 2023. Gas capacity in the queues rose 86% in the year to 253 GW, while solar fell 19% to 773 GW, storage 16% to 749 GW and wind 19% to 220 GW.",
+   "kind": "record or published count",
+   "parties": "Lawrence Berkeley National Laboratory",
+   "law": false,
+   "rank": 1,
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+   "title": "Queued Up: 2026 Edition, slide deck, June 2026",
+   "said": "June 2026 ... Total (cumulative) active capacity in queues decreased 10% in 2025 to 2,061 GW; new (annual) requests were roughly stable from 2024-2025 ... reduction in annual requests relative to 2023 ... Active gas (253 GW) capacity in queues increased by 86% year-over-year, whereas solar (773 GW, -19%), storage (749 GW, -16%), and wind (220 GW, -19%) all decreased in 2025",
+   "publisher": "Lawrence Berkeley National Laboratory",
+   "state": {
+    "is": "followed",
+    "date": "2026-07-14",
+    "what": "GridTracker counts 1,919 GW in the queue at the end of June 2026, down 3.5% from the start of the year by its own method.",
+    "url": "https://newsletter.interconnection.fyi/p/queues-are-healing-whats-happened",
+    "said": "Jul 14, 2026 ... The queue ended June at 1,919 GW, down 3.5% from the start of the year.",
+    "publisher": "GridTracker (Interconnection.fyi)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06",
+   "what": "A signed interconnection agreement does not mean that a project stays: 41% of the capacity that signed one from 2000 to 2022, or 296 GW, had withdrawn by the end of 2025, Berkeley Lab found. Another 43%, or 309 GW, was operating and 15%, or 105 GW, was still active. The count covers the grid operators whose signing dates are known. Most withdrawals in 2025 came earlier, at the system impact or cluster study.",
+   "kind": "record or published count",
+   "parties": "Lawrence Berkeley National Laboratory",
+   "law": false,
+   "rank": 1,
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+   "title": "Queued Up: 2026 Edition, slide deck, June 2026",
+   "said": "June 2026 ... Even after signing an interconnection agreement (IA), many requests withdraw. 41% of capacity that signed IAs 2000-2022 had withdrawn by the end of 2025 ... EOY 2025 Operational Active Suspended Withdrawn ... Includes data from 7 ISOs and 7 non-ISO BAs for which IA dates Cap. (GW) 309 105 6 296 could be identified. ... Percentage 43% 15% 1% 41% ... The majority of 2025 withdrawals occurred in the system impact study (or cluster study) phase, with fewer late-stage withdrawals",
+   "publisher": "Lawrence Berkeley National Laboratory",
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "A late withdrawal costs the developer more and can force the projects that stay to be studied again, the lab says.",
+    "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+    "said": "Later-stage withdrawals can be more costly for developers (sunk costs, deposits) and can trigger re-studies for other projects in the queue, increasing delays.",
+    "publisher": "Lawrence Berkeley National Laboratory"
+   }
+  },
+  {
+   "gap": "Berkeley Lab published the 2026 edition of Queued Up. Of the",
+   "date": "2026-05",
+   "what": "Berkeley Lab published the 2026 edition of Queued Up. Of the capacity that asked to connect from 2000 to 2020, 75% had been withdrawn by the end of 2025, 13% had reached commercial operation and 10% was still active.",
+   "kind": "record or published count",
+   "parties": "Berkeley Lab",
+   "law": false,
+   "rank": 1,
+   "url": "https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics",
+   "title": "Queued Up: 2026 Edition, Characteristics of Power Plants Seeking Transmission Interconnection As of the End of 2025",
+   "said": "Queued Up: 2026 Edition ... Date Published 05/2026 ... High withdrawal rates alongside relatively fewer new requests resulted in a 10% decrease in total active queue volume compared to the prior year. ... Only 13% of capacity that submitted interconnection requests from 2000-2020 had reached commercial operations by the end of 2025; 75% of that capacity had been withdrawn and 10% was still active.",
+   "publisher": "Lawrence Berkeley National Laboratory",
+   "state": {
+    "is": "final",
+    "date": "2026-05",
+    "what": "The report counts the queues as of the end of 2025: 1,312 GW of generation and approximately 749 GW of storage were still seeking to connect.",
+    "url": "https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics",
+    "said": "As of the end of 2025, there were ~8,200 projects actively seeking grid interconnection in the U.S., representing 1,312 GW of generation and approximately 749 GW of storage.",
+    "publisher": "Lawrence Berkeley National Laboratory"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-14",
+   "what": "Withdrawals from US interconnection queues slowed in the first half of 2026 to 245 GW across 1,319 projects, GridTracker reported, from 283 GW in the first six months of 2025. New requests added 224 GW. The projects that withdrew had spent a median of 21 months in the queue, against 35 months for those that left in 2025.",
+   "kind": "record or published count",
+   "parties": "GridTracker",
+   "law": false,
+   "rank": 1,
+   "url": "https://newsletter.interconnection.fyi/p/queues-are-healing-whats-happened",
+   "title": "Queues Are Healing: What's Happened So Far In 2026",
+   "said": "Jul 14, 2026 ... Withdrawals slowed to 245 GW across 1,319 projects. New applications nearly matched the withdrawn volume, adding 224 GW. ... the half-year total of 245 GW runs well behind 2025, when 283 GW exited in the first six months ... Projects that withdrew in the first half had spent a median of 21 months in the queue, down from 35 months for 2025's withdrawals",
+   "publisher": "GridTracker (Interconnection.fyi)",
+   "state": {
+    "is": "final",
+    "date": "2026-07-14",
+    "what": "The count covers January to June 2026.",
+    "url": "https://newsletter.interconnection.fyi/p/queues-are-healing-whats-happened",
+    "said": "In the first half of 2026, timelines sped up, studies moved forward, and contracts were signed ... The first half of 2026 played out differently. Withdrawals slowed to 245 GW across 1,319 projects.",
+    "publisher": "GridTracker (Interconnection.fyi)"
+   }
+  },
+  {
+   "gap": "GridTracker, which supplies queue data to Berkeley Lab, repo",
+   "date": "2026-02",
+   "what": "GridTracker, which supplies queue data to Berkeley Lab, reported that 733 GW of proposed generation in 4,061 projects withdrew from US interconnection queues in 2025. The 296 GW it had reported for 2024 left out withdrawals without a recorded date, and it puts the true 2024 total at roughly 440 to 590 GW. Even with that adjustment, it says, withdrawals in 2025 significantly exceeded those of 2024.",
+   "kind": "record or published count",
+   "parties": "GridTracker",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.interconnection.fyi/blog/2024-to-2025-queue-changes",
+   "title": "733 GW Withdrew from U.S. Interconnection Queues in 2025",
+   "said": "In 2025, 733 GW of proposed generation withdrew from U.S. interconnection queues across 4,061 projects. ... February 2026 ... Our 2024 retrospective reported 296 GW withdrawn, but that figure only included projects with explicitly recorded withdrawal dates. We estimate that captured between 50% and 67% of actual 2024 withdrawals, implying a true 2024 total of roughly 440 to 590 GW. ... even adjusting for the difference, 2025 withdrawals significantly exceeded 2024. ... Interconnection.fyi is a free public resource by GridTracker, the research firm behind the interconnection data in LBNL's Queued Up",
+   "publisher": "GridTracker (Interconnection.fyi)",
+   "state": {
+    "is": "followed",
+    "date": "2026-06",
+    "what": "Berkeley Lab, which works from GridTracker's data, estimates that over 750 GW withdrew in 2025.",
+    "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+    "said": "June 2026 ... Over 600 GW of new interconnection requests were submitted in 2025 while over 750 GW were withdrawn",
+    "publisher": "Lawrence Berkeley National Laboratory"
+   }
+  },
+  {
+   "gap": "FERC denied Lanyard Power Holdings' complaint over PJM's rem",
+   "date": "2026-12-17",
+   "what": "FERC denied Lanyard Power Holdings' complaint over PJM's removal of its Morgantown Battery Project, of 1,122 MW, from Cycle 01, and its request for a waiver. The case turned on one chance to correct an application: Lanyard had sent the files that were missing, but those files held further faults. FERC said that a waiver after the deadline had passed would be retroactive, which the law on filed rates forbids.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "FERC; Lanyard Power Holdings; PJM Interconnection",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/EL26-107-000.pdf",
+   "title": "Lanyard Power Holdings, LLC v. PJM Interconnection, L.L.C., Order Denying Complaint and Waiver Request, Docket No. EL26-107-000",
+   "said": "ORDER DENYING COMPLAINT AND WAIVER REQUEST (Issued December 17, 2026) ... PJM's withdrawal of the Morgantown Battery Project (Project) from the Cycle 01 ... the Project is a proposed 1,122 MW battery energy storage system ... Lanyard submitted the missing files, but these files contained further deficiencies ... the same opportunity to cure its submission ... Lanyard's September 9, 2026 request for waiver of the timeframe for PJM to validate or reject the Application in section 403(B)(1)(c) of the Tariff is retroactive in nature and is prohibited by the filed rate doctrine.",
+   "publisher": "Federal Energy Regulatory Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-12-17",
+    "what": "The removal stands. Lanyard may still correct the application and submit the project to PJM's Cycle 02.",
+    "url": "https://www.ferc.gov/sites/default/files/2026-12/EL26-107-000.pdf",
+    "said": "While we deny the complaint, we note that Lanyard can still attempt to cure the remaining deficiencies and submit the Project to PJM's Cycle 02.",
+    "publisher": "Federal Energy Regulatory Commission"
+   }
+  },
+  {
+   "gap": "FERC denied RWE Americas' complaint against PJM's removal of",
+   "date": "2026-12-17",
+   "what": "FERC denied RWE Americas' complaint against PJM's removal of five projects from the interconnection process: batteries of 149, 51, 200 and 200 MW and a wind farm of 100 MW. RWE had filed 22 applications, of which 16 were accepted. The case turned on faults left after the one chance to correct them, such as errors in the batteries' models, and on the wind farm's proof of site control, which another RWE request also used.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "FERC; RWE Americas; PJM Interconnection",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/EL26-106-000.pdf",
+   "title": "RWE Americas, LLC v. PJM Interconnection, L.L.C., Order Denying Complaint, Docket No. EL26-106-000",
+   "said": "ORDER DENYING COMPLAINT (Issued December 17, 2026) ... RWE states that it submitted 22 Applications ... PJM accepted 16 project Applications but withdrew the remaining six projects, and RWE presently contests the withdrawal of five projects. ... York River BESS 1 is a 149 MW BESS ... York River BESS 2 is a 51 MW BESS ... Meade BESS is a 200 MW BESS ... Kendell County BESS is a 200 MW BESS ... the Livingston Project is a 100 MW wind generating facility ... RWE failed to resolve the deficiencies that PJM had identified. ... Because RWE submitted two New Service Requests with the same legal entity using the same Site Control evidence",
+   "publisher": "Federal Energy Regulatory Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-12-17",
+    "what": "The removal stands. RWE may still correct the applications and submit the projects to PJM's next cycle, Cycle 02.",
+    "url": "https://www.ferc.gov/sites/default/files/2026-12/EL26-106-000.pdf",
+    "said": "While we deny the complaint, we note that RWE can still attempt to cure the remaining deficiencies and submit the Projects to PJM's Cycle 02.",
+    "publisher": "Federal Energy Regulatory Commission"
+   }
+  },
+  {
+   "gap": "FERC denied Agilitas Energy's complaint against PJM's remova",
+   "date": "2026-12-17",
+   "what": "FERC denied Agilitas Energy's complaint against PJM's removal of its 30 MW Tygart hydroelectric project from Cycle 01. The main cause was that the application gave inconsistent and incorrect ratings for the project's transformer.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "FERC; Agilitas Energy; PJM Interconnection",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/EL26-105-000.pdf",
+   "title": "Agilitas Energy, Inc. v. PJM Interconnection, L.L.C., Order Denying Complaint, Docket No. EL26-105-000",
+   "said": "ORDER DENYING COMPLAINT (Issued December 17, 2026) ... PJM withdrew Agilitas' project from Cycle 01 of PJM's interconnection study process ... In this order, we deny the Complaint, as discussed below. ... the 30 MW hydroelectric Tygart Project ... the inconsistent and incorrect transformer base ratings were the primary cause for withdrawal of the Tygart Project",
+   "publisher": "Federal Energy Regulatory Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-12-17",
+    "what": "The removal stands. Agilitas may still correct the application and submit the project to PJM's Cycle 02.",
+    "url": "https://www.ferc.gov/sites/default/files/2026-12/EL26-105-000.pdf",
+    "said": "While we deny the Complaint, we note that Agilitas can still attempt to cure the remaining deficiencies and submit the Tygart Project to PJM's Cycle 02.",
+    "publisher": "Federal Energy Regulatory Commission"
+   }
+  },
+  {
+   "gap": "FERC denied Oklo's complaint against the removal of its proj",
+   "date": "2026-09-24",
+   "what": "FERC denied Oklo's complaint against the removal of its 750 MW project from PJM's Cycle 01. The case turned on the corrected computer model of the plant, which showed that only its 300 MW of fuel cells would be stable, and not its nuclear and gas units. FERC found that an applicant has only one chance to correct the faults PJM first finds.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "FERC; Oklo; PJM Interconnection",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260924-el26-101-000.PDF",
+   "title": "Oklo Inc. v. PJM Interconnection, L.L.C., Order Denying Complaint, Docket No. EL26-101-000",
+   "said": "ORDER DENYING COMPLAINT (Issued September 24, 2026) ... Cycle 01 ... entitle the Applicant to only one opportunity to cure PJM's initial deficiency notice ... PJM found that Oklo's cure model only demonstrated that the 300 MW IBR (fuel cell) portion of the 750 MW facility would be stable, rather than showing that the entire 750 MW Project, including the nuclear and natural gas units would be stable.",
+   "publisher": "Federal Energy Regulatory Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-09-24",
+    "what": "The removal stands. FERC said that Oklo can correct the faults and apply to PJM's Cycle 02, or consider PJM's Expedited Interconnection Track, a separate route open until 31 December 2027. Oklo told FERC that the track is not workable for the project.",
+    "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260924-el26-101-000.PDF",
+    "said": "Oklo argues that the complaint in this docket is its only recourse because contrary to PJM's suggestion, PJM's EIT is not a viable alternative. ... While we deny the complaint, we note that Oklo can still cure the additional errors and submit the Project to PJM's Cycle 02. Alternatively, if Oklo is committed to moving forward with the Project expeditiously, Oklo may further consider the possibility of submitting the Project for consideration in PJM's EIT process, which is open until December 31, 2027.",
+    "publisher": "Federal Energy Regulatory Commission"
+   }
+  },
+  {
+   "gap": "FERC denied the complaint of Gaston Green Acres Solar and Be",
+   "date": "2026-05-21",
+   "what": "FERC denied the complaint of Gaston Green Acres Solar (23 MW) and Bethel NC Hwy 11 Solar (70 MW), who sought to leave PJM's interconnection queue without penalty after a restudy raised their grid upgrade costs. Gaston's rose 75.3%, from USD 9,145,122 to USD 16,030,381, and Bethel's 57.7%, from USD 24,649,633 to USD 38,874,396. PJM said that the rise came from the exit of other projects. FERC said that the two had earlier chances to leave without penalty and chose to stay.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "FERC; Gaston Green Acres Solar; Bethel NC Hwy 11 Solar; PJM Interconnection",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.ferc.gov/sites/default/files/2026-05/EL26-39-000.pdf",
+   "title": "Gaston Green Acres Solar, LLC v. PJM Interconnection, L.L.C., Order Denying Complaint, Docket No. EL26-39-000",
+   "said": "(Issued May 21, 2026) ... Gaston is a 23 MW solar ... Bethel is a 70 MW solar ... Network Upgrade costs of $9,145,122 to Gaston and $24,649,633 to Bethel. ... allocated $16,030,381 of Network Upgrade costs to Gaston, which represents a 75.3% increase ... Bethel to $38,874,396, which represents a 57.7% increase ... PJM explains that these increased cost allocations result from the withdrawal of other projects ... we deny the complaint. ... multiple opportunities for penalty-free withdrawal subject to certain conditions at other stages ... Complainants chose to remain in Transition Cycle No. 1, knowing that there were risks to doing so",
+   "publisher": "Federal Energy Regulatory Commission",
+   "state": {
+    "is": "still open",
+    "date": "2026-07-07",
+    "what": "The two companies asked FERC on 22 June 2026 to hear the case again, and PJM asked it to refuse; no order on the request was found.",
+    "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20260707-el26-39-001.pdf",
+    "said": "in response to the request for rehearing filed by Gaston Green Acres Solar, LLC (\"Gaston\") and Bethel NC Hwy 11 Solar, LLC ... (June 22, 2026) (\"Rehearing Request\") ... The Commission should continue to reject Complainants' arguments and deny the Rehearing Request.",
+    "publisher": "PJM Interconnection"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-05-21",
+   "what": "The rule for leaving a queue without penalty differs by grid operator, and FERC held that the one PJM used for its first transition group need not follow Order No. 2023's. In it a developer that leaves gets its readiness deposits back if its grid upgrade costs rose by 25% or more and by more than USD 10,000 per MW at Decision Point II, or by 35% or more and by more than USD 25,000 per MW at Decision Point III. No such exit follows after that.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "FERC; PJM Interconnection; Gaston Green Acres Solar; Bethel NC Hwy 11 Solar",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.ferc.gov/sites/default/files/2026-05/EL26-39-000.pdf",
+   "title": "Gaston Green Acres Solar, LLC v. PJM Interconnection, L.L.C., Order Denying Complaint, Docket No. EL26-39-000",
+   "said": "at Decision Point III ... \"increases overall by 35 percent or more;\" and (2) \"increased by more than $25,000 per MW.\" ... refunding Readiness Deposits at Decision Point II ... increases 25% or more and increases by more than $10,000 per MW. ... Part VII of the Tariff need not comply with the withdrawal penalty provisions of Order No. 2023. ... the lack of opportunities for penalty-free withdrawal after Decision Point III of Transition Cycle No. 1 ... the Commission permits RTOs and ISOs to propose generator interconnection processes that deviate from the Commission's pro forma generator interconnection processes to better fit regional needs",
+   "publisher": "Federal Energy Regulatory Commission",
+   "state": {
+    "is": "still open",
+    "date": "2026-07-07",
+    "what": "The two companies asked FERC on 22 June 2026 to hear the case again, and PJM asked it to refuse; no order on the request was found.",
+    "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20260707-el26-39-001.pdf",
+    "said": "in response to the request for rehearing filed by Gaston Green Acres Solar, LLC (\"Gaston\") and Bethel NC Hwy 11 Solar, LLC ... (June 22, 2026) (\"Rehearing Request\") ... The Commission should continue to reject Complainants' arguments and deny the Rehearing Request.",
+    "publisher": "PJM Interconnection"
+   }
+  },
+  {
+   "gap": "FERC refused to let PJM return the readiness deposits of Mur",
+   "date": "2026-04-16",
+   "what": "FERC refused to let PJM return approximately USD 44.1 million of readiness deposits to Murphy Solar and Bells Solar, two projects of 126 MW each by affiliates of SunEnergy1. Both had left the queue, saying that the change in federal tax credits made them uneconomic, and FERC said that their deposits shield other developers from the costs of their exit.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "FERC; SunEnergy1; Murphy Solar; Bells Solar; PJM Interconnection",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.ferc.gov/sites/default/files/2026-04/ER26-1020-000.pdf",
+   "title": "Murphy Solar, LLC and Bells Solar, LLC, Order Denying Waiver Request, Docket No. ER26-1020-000",
+   "said": "ORDER DENYING WAIVER REQUEST (Issued April 16, 2026) ... SunEnergy1, LLC and SE1 Devco, LLC (collectively, SE1 Parties) on behalf of their affiliates Murphy Solar, LLC and Bells Solar, LLC ... two separate proposed 126 MW solar generating facilities ... since the tax credits are vital to the economics of both projects, this change in circumstances required withdrawal from PJM's interconnection queue ... the approximately $44.1 million in Readiness Deposits submitted by Murphy and Bells shield other interconnection customers from additional costs resulting from their decision to withdraw from the queue. ... Accordingly, we deny SE1 Parties' requested waiver.",
+   "publisher": "Federal Energy Regulatory Commission",
+   "state": {
+    "is": "still open",
+    "date": "2026-06-02",
+    "what": "SunEnergy1 asked FERC for a rehearing on 14 May 2026, and PJM asked FERC to deny it on 2 June 2026; no order on the request was found.",
+    "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20260602-er26-1020-000.pdf",
+    "said": "the request for rehearing filed by SunEnergy1, LLC (“SunEnergy1”) and SE1 Devco, LLC ... on behalf of their affiliates Murphy Solar, LLC (“Murphy”) and Bells Solar, LLC ... Docket No. ER26-1020-001 (May 14, 2026) ... PJM requests that the Commission accept this answer and deny the Request for Rehearing ... June 2, 2026",
+    "publisher": "PJM Interconnection (its answer filed at FERC)"
+   }
+  },
+  {
+   "gap": "The US Court of Appeals for the District of Columbia Circuit",
+   "date": "2026-07-31",
+   "what": "The US Court of Appeals for the District of Columbia Circuit ruled on 31 July 2026 that FERC acted lawfully in Order No. 2023, the rule that overhauled interconnection queues, and denied every petition against it. The whole rule stands: studies in groups, larger deposits, fines for leaving that rise at each stage, and late fees for grid operators that miss a study deadline. So does the last way out without a fine, for a developer whose assigned upgrade costs rise by 100 percent or more after the final cluster study.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "US Court of Appeals for the District of Columbia Circuit; FERC; Advanced Energy United",
+   "law": false,
+   "rank": 1,
+   "url": "https://media.cadc.uscourts.gov/opinions/docs/2026/07/23-1282-2185998.pdf",
+   "title": "Advanced Energy United, et al. v. Federal Energy Regulatory Commission, No. 23-1282",
+   "said": "Decided July 31, 2026 ... moving from a serial, project-by- project model to clustered studies, requiring substantial deposits, imposing withdrawal fines, setting firm study deadlines, and backing those deadlines with automatic late fees. ... We conclude that FERC acted within its authority and reasonably explained its order. Accordingly, we deny the petitions. ... a tiered schedule of withdrawal fines that increase as a project advances ... withdraw without a fine between the final cluster study and the individual facilities study stages only if the customer's assigned network upgrade costs increase by 100 percent or more over earlier estimates",
+   "publisher": "US Court of Appeals for the District of Columbia Circuit",
+   "state": {
+    "is": "final",
+    "date": "2026-07-31",
+    "what": "The fine that stands is the greater of a project's study deposit or a sum that grows with the stage: 2 times its study costs in the cluster study, 5% of its grid upgrade costs in a restudy, 10% in the facilities study and 20% if its signed agreement ends before it operates.",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2023-09-06/pdf/2023-16628.pdf",
+    "said": "calculated as the greater of the study ... deposit or: (1) two times the study cost ... withdraws during the cluster study or with the same or lower queue positions ... 5% of the interconnection customer's ... identified network upgrade costs if the ... during the cluster restudy or after ... (3) 10% of the interconnection ... withdraws during the facilities study, ... or (4) 20% of the interconnection ... Initial Cluster Study ... 2 times study costs.",
+    "publisher": "Federal Energy Regulatory Commission, Order No. 2023 in the Federal Register, 6 September 2023"
+   }
+  },
+  {
+   "gap": "Texas's interconnection rule for large loads took effect. A ",
+   "date": "2026-10-08",
+   "what": "Texas's interconnection rule for large loads took effect. A customer of 75 MW or more must post security of USD 50,000 per MW. Once ERCOT's Batch Zero study has allotted it capacity, a load may still withdraw until the deadline to sign its agreement, 60 days after the study report, but it loses part of the security tied to that capacity: 50% if ERCOT classes it as committed, 20% if it is one of the loads to be studied. One that neither withdraws nor signs may forfeit it all.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Public Utility Commission of Texas; ERCOT",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.puc.texas.gov/agency/rulesnlaws/subrules/electric/25.194/25.194.pdf",
+   "title": "Interconnection Standards for Large Load Customers, 16 TAC section 25.194",
+   "said": "equal to or exceeds 75 megawatts (MW) ... effective 10/08/2026 (P-58481) ... $50,000 per MW of the requested peak demand ... Not later than 60 days after ERCOT issues a study report ... must execute and fund a SLLIA ... (h) Batch zero load. ... 50% of the financial security associated with the transmission capacity allocated by ERCOT to a large load customer that meets the criteria in ERCOT Planning Guide Section 9.2.1.1(1)(f) ... or (ii) 20% of the financial security ... Section 9.2.1.2(1) ... does not execute a SLLIA before the deadline set forth in subsection (f) of this section may be deemed to have forfeited any financial security ... after ERCOT issues a study report that allocates transmission capacity and prior to the deadline to execute a SLLIA",
+   "publisher": "Public Utility Commission of Texas",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-16",
+    "what": "The rule is in force, and two days matter for the Batch Zero loads. By 29 January 2027 utilities must tell ERCOT which loads withdraw or shrink before the study, and those get their security back less what they owe. 7 December 2027 is the deadline to sign and commit. ERCOT counts 14 committed loads, for 6183 MW.",
+    "url": "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF",
+    "said": "Committed Large Load - 9.2.1.1(1)(f) 6183 MW, 14 projects ... Financial security is returned for the ... withdrawn or reduced ... less ... amounts owed. ... Jan. 29,2027 Deadline for TSP/DSP to inform ERCOT a Large Load is ... reducing, withdrawing, or changing load composition ... Dec. 7,2027 Large Load commitment deadline 60-day window, PG 9.3.1(2)(c); P. U.C. Subst. R. 25.194",
+    "publisher": "ERCOT, filed at the Public Utility Commission of Texas"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-10",
+   "what": "The large load that ERCOT must still study in Batch Zero fell to 107.3 GW in 136 projects on 10 December 2026, from 125.4 GW in 158 projects on 3 September. ERCOT gives three reasons: disputes that moved loads from one class to another, the disqualification of 18 loads in its audit, and withdrawals and cancellations.",
+   "kind": "record or published count",
+   "parties": "ERCOT; Public Utility Commission of Texas",
+   "law": false,
+   "rank": 1,
+   "url": "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF",
+   "title": "ERCOT presentation on the Batch Zero verification, Project No. 59142, for the open meeting of 17 December 2026",
+   "said": "Changes Since September 3: Base Load Up, Studied Load Down ... Conditional classification, Sept. 3 Updated classification, Dec. 10 ... (125.4 GW, 158 projects) ... (107.3 GW, 136 projects) ... Why the numbers changed ... Dispute resolutions: reclassifications and ADRs changed ... whether and how a Large Load was included ... Verification: 18 Large Loads disqualified ... Withdrawals and cancelations",
+   "publisher": "ERCOT, filed at the Public Utility Commission of Texas",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-10",
+    "what": "ERCOT's audit report gives a higher start, 127.9 GW for the same 158 projects in September. Of the loads to be studied it disqualified 6, for 3,648 MW. The count can still change as developers withdraw or cancel and as disputes are decided.",
+    "url": "https://interchange.puc.texas.gov/Documents/59142_100_1708798.PDF",
+    "said": "Studied load - 9.2.1.2(1) 136 107,296 6 3,648 ... the findings in this report could change for various reasons ... an ILLE's desire to withdrawal or cancel their project from the Batch Zero Process. Further changes to the results above could occur depending on the final determinations in pending or future contested cases. ... Conditional Classification (Sept. 3,2026) ... Conditionally included as studied load 158 127.9",
+    "publisher": "ERCOT, filed at the Public Utility Commission of Texas"
+   }
+  },
+  {
+   "gap": "ERCOT reported which large loads qualify for its Batch Zero ",
+   "date": "2026-12-10",
+   "what": "ERCOT reported which large loads qualify for its Batch Zero study. The 344 that qualified, for 180,072 MW, include 208 counted as base load, 110 of them already running, and only 136, for 107,296 MW, are still to be studied. It disqualified 18, for 11,237 MW, and another 406 projects of 321.2 GW stand outside the study.",
+   "kind": "market design or grid operator's rule",
+   "parties": "ERCOT; Public Utility Commission of Texas",
+   "law": false,
+   "rank": 1,
+   "url": "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF",
+   "title": "ERCOT presentation on the Batch Zero verification, Project No. 59142, for the open meeting of 17 December 2026",
+   "said": "Batch Zero Loads Post-Verification: 208 Base Loads, 136 Studied ... 72,776 MW Total Requested 107,296 MW Total Requested ... Total qualified (including energized Large Loads): 344 Large Loads, 180,072 Peak MW Disqualified following verification: 18 Large Loads, 11,237 Peak MW (12 Base, 6 Studied) ... 110 energized loads needed no verification ... Results as of Dec. 10, 2026. ... This chart omits Excluded Load (321.2 GW, 406 projects).",
+   "publisher": "ERCOT, filed at the Public Utility Commission of Texas",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-16",
+    "what": "The study has yet to run. 29 January 2027 is the last day for utilities to tell ERCOT that a load withdraws or shrinks before the study. The study report is due on 8 October 2027, and 7 December 2027 is the deadline for each load to sign and commit. A disqualified load may ask to join a later batch.",
+    "url": "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF",
+    "said": "Disqualified Large Loads may ... seek inclusion in a future batch study. ... Withdrawals and reductions: Allowed until Jan. 29,2027 ... Jan. 29,2027 Deadline for TSP/DSP to inform ERCOT a Large Load is ... reducing, withdrawing, or changing load composition ... Oct. 8,2027 Batch Zero study report posted ... Dec. 7,2027 Large Load commitment deadline",
+    "publisher": "ERCOT, filed at the Public Utility Commission of Texas"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09",
+   "what": "CAISO's quarterly count shows that developers withdrew 37 requests in the fourth quarter of 2025, none in the first quarter of 2026, 8 in the second and 15 in the third, under its present interconnection rules. Another 25 had left in the second quarter of 2025. The cluster study was finished for 145 requests in the fourth quarter of 2025 and the restudy for 102 in the second quarter of 2026. No facilities study was finished by the end of September 2026.",
+   "kind": "record or published count",
+   "parties": "CAISO",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.caiso.com/documents/ferc-845-interconnection-study-statistics-ris-kk-3-6-1.pdf",
+   "title": "CAISO Interconnection Statistics Quarterly Report, Resource Interconnection Standards",
+   "said": "Resource Interconnection Standards Q1 2025 Q2 2025 Q3 2025 Q4 2025 Q1 2026 Q2 2026 Q3 2026 ... (A) IRs that have Completed Cluster Study 0 0 0 145 0 0 0 ... (A) Number of Interconnection Requests that had Cluster Restudies completed 0 0 0 0 0 102 0 ... (A) Number of Interconnection Requests that had Facilities Studies completed 0 0 0 0 0 0 0 ... (A) IRs Withdrawn during Quarter 0 25 0 37 0 8 15",
+   "publisher": "California ISO",
+   "state": {
+    "is": "still open",
+    "date": "2026-09",
+    "what": "The count runs on. The requests withdrawn in the third quarter of 2026 had stood in the queue for a mean of 596 days, against 367 days for those of the fourth quarter of 2025.",
+    "url": "https://www.caiso.com/documents/ferc-845-interconnection-study-statistics-ris-kk-3-6-1.pdf",
+    "said": "Resource Interconnection Standards Q1 2025 Q2 2025 Q3 2025 Q4 2025 Q1 2026 Q2 2026 Q3 2026 ... Mean number of days for all withdrawals, from the date when the IR was determined valid to when the CAISO received the request to withdraw the IR 0 86 0 367 0 582 596",
+    "publisher": "California ISO"
+   }
+  },
+  {
+   "gap": "CAISO held meetings on the results of its Cluster 15 restudy",
+   "date": "2026-05",
+   "what": "CAISO held meetings on the results of its Cluster 15 restudy and told developers what leaving before the next study, expected to begin on 3 July 2026, would cost: the greater of the study deposit or 5% of their estimated network upgrades and, for a project in a merchant zone, 50% of its Merchant Option Deposit as well. A project leaves without penalty if its assigned upgrade costs rose by more than 25% or if its exit does not materially affect the cost or timing of others in the cluster.",
+   "kind": "market design or grid operator's rule",
+   "parties": "CAISO",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.caiso.com/documents/presentation-2025-reassessment-and-cluster-15-restudy-results-meetings-may-2026.pdf",
+   "title": "2025 Reassessment, Cluster 15 Restudy, Report Meetings by Study Area, May 2026",
+   "said": "Cluster 15 Restudy ... Prior to Interconnection Facilities Study commencement (anticipated date 7/3/26) • Greater of: Study Deposit or 5% of estimated NU, and • 50% of Merchant Option Deposit (for projects in a Merchant Zone) Withdrawals exempt from penalties per Appendix KK Section 3.8.1 • Assigned Network Upgrade costs increased by more than 25% compared to costs identified in the Cluster Study Report, or • Withdrawal does not have a material impact on the cost or timing of any Interconnection Request in the same Cluster",
+   "publisher": "California ISO",
+   "state": {
+    "is": "followed",
+    "date": "2026-09",
+    "what": "The restudy was finished for 102 requests in the second quarter of 2026. By CAISO's count developers withdrew 8 requests in that quarter and 15 in the third, after 37 in the fourth quarter of 2025, when the first cluster study was finished.",
+    "url": "https://www.caiso.com/documents/ferc-845-interconnection-study-statistics-ris-kk-3-6-1.pdf",
+    "said": "Resource Interconnection Standards Q1 2025 Q2 2025 Q3 2025 Q4 2025 Q1 2026 Q2 2026 Q3 2026 ... (A) IRs that have Completed Cluster Study 0 0 0 145 0 0 0 ... Cluster Restudies completed 0 0 0 0 0 102 0 ... (A) IRs Withdrawn during Quarter 0 25 0 37 0 8 15",
+    "publisher": "California ISO"
+   }
+  },
+  {
+   "gap": "FERC ordered CAISO to show why its tariff is still fair with",
+   "date": "2026-06-18",
+   "what": "FERC ordered CAISO to show why its tariff is still fair without rules for studying and serving large loads such as data centers, or to say how it would change it.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "FERC; California Independent System Operator (CAISO)",
+   "law": false,
+   "rank": 3,
+   "url": "https://www.ferc.gov/sites/default/files/2026-06/EL26-71-000.pdf",
+   "title": "California Independent System Operator Corporation, Order Instituting Proceeding under Section 206 of the Federal Power Act, Docket No. EL26-71-000",
+   "said": "(Issued June 18, 2026) ... we direct CAISO and the Participating Transmission Owners, within 60 days of the date of this order, to either: (1) show cause as to why their tariffs remain just and reasonable and not unduly discriminatory or preferential without provisions addressing: (a) the application process, study procedures, and ongoing operational requirements that apply to Eligible Customers seeking transmission service on behalf of large loads",
+   "publisher": "Federal Energy Regulatory Commission",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-16",
+    "what": "CAISO answered with a tariff amendment for large loads and asked for it to take effect on 16 February 2027, except for two sections that would start later. California's transmission owners are to set the deposits and security in their own tariffs, and CAISO expects them to deal with study procedures and speculative requests in filings of their own.",
+    "url": "https://www.caiso.com/documents/nov-16-2026-tariff-amendment-large-loads-er27-532.pdf",
+    "said": "November 16, 2026 ... the PTOs will implement just and reasonable deposit, security, reimbursement, and cost-recovery provisions in their own tariffs. ... The PTOs will therefore respond to the Order's findings in their PTO filings. The CAISO expects the PTOs to develop consistent study procedures to be completed within 60 to 90 days, as required by the Commission. The CAISO also expects the PTOs to address network upgrade considerations and deterring speculative requests. ... With the exception of the two sections described below, the CAISO requests that the Commission accept the tariff revisions contained in this filing effective February 16, 2027",
+    "publisher": "California ISO"
+   }
+  },
+  {
+   "gap": "CAISO asked FERC to approve a further set of queue rules. A ",
+   "date": "2026-11-23",
+   "what": "CAISO asked FERC to approve a further set of queue rules. A project that is not given deliverability at its first request could no longer be parked in the queue, but would get more chances to ask, and the groups that compete for deliverability would fall from four to two.",
+   "kind": "market design or grid operator's rule",
+   "parties": "CAISO; FERC",
+   "law": false,
+   "rank": 3,
+   "url": "https://www.caiso.com/documents/nov-23-2026-tariff-amendment-interconnection-process-enhancements-5-interconnection-service-capacity-and-deliverability-retention-er27-620.pdf",
+   "title": "Interconnection Process Enhancements 5.0 and Interconnection Service Capacity and Deliverability Retention, Tariff Amendment, Docket No. ER27-620",
+   "said": "November 23, 2026 ... reducing the prioritization process from four deliverability allocation groups down to two ... The CAISO additionally proposes to discontinue the option to \"park\" a project that does not receive an allocation of transmission plan deliverability at its first request and replace the option with additional opportunities to receive an allocation.",
+   "publisher": "California ISO",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-23",
+    "what": "CAISO asked FERC to let the rules take effect on 12 February 2027.",
+    "url": "https://www.caiso.com/documents/nov-23-2026-tariff-amendment-interconnection-process-enhancements-5-interconnection-service-capacity-and-deliverability-retention-er27-620.pdf",
+    "said": "The CAISO requests that the Commission accept these tariff revisions effective February 12, 2027.",
+    "publisher": "California ISO"
+   }
+  },
+  {
+   "gap": "CAISO opened the window for completed applications to Cluste",
+   "date": "2026-10-01",
+   "what": "CAISO opened the window for completed applications to Cluster 16, its next group of interconnection requests.",
+   "kind": "market design or grid operator's rule",
+   "parties": "CAISO",
+   "law": false,
+   "rank": 3,
+   "url": "https://www.caiso.com/notices/grip-portal-now-available-for-interconnection-customers-to-apply-for-cluster-16-user-guide-updated",
+   "title": "GRIP portal now available for Interconnection Customers to apply for Cluster 16; User Guide updated",
+   "said": "customers will not be able to submit a completed application until Oct. 1, 2026. Submissions will be blocked until the window opens on Oct. 1, 2026.",
+   "publisher": "California ISO",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-10",
+    "what": "CAISO scored the projects and held an auction to decide which go on to the study, with bids due by 4 December 2026, and posted the results.",
+    "url": "https://www.caiso.com/notices/cluster-16-auction-results-posted",
+    "said": "Cluster 16 required an auction process following the points assessment and distribution factor analysis. Projects that qualified for the auction were required to submit confidential bids no later than Dec. 4, 2026. The bids have been reviewed, and the results are now posted",
+    "publisher": "California ISO"
+   }
+  },
+  {
+   "gap": "GridCARE, whose software looks for spare capacity in the gri",
+   "date": "2026-05",
+   "what": "GridCARE, whose software looks for spare capacity in the grid so that data centers can connect sooner, closed a USD 64 million Series A led by Sutter Hill Ventures and John Doerr. National Grid Partners and Future Energy Ventures also took part.",
+   "kind": "private round or project finance",
+   "parties": "GridCARE; Sutter Hill Ventures; John Doerr; National Grid Partners; Future Energy Ventures",
+   "law": false,
+   "rank": 3,
+   "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+   "title": "FEV participates in GridCARE's $64M Series A led by Sutter Hill Ventures and John Doerr",
+   "said": "15.05.2026 ... The oversubscribed round led by Sutter Hill Ventures and John Doerr ... GridCARE, the pioneer of Power Acceleration for Al, today announced the closing of its $64 million oversubscribed Series A financing ... GridCARE delivers affordable, sustainable energy by unlocking capacity in the grid we've already built. ... Additional participants include utility strategics National Grid Partners and Future Energy Ventures",
+   "publisher": "Future Energy Ventures (an investor in GridCARE)",
+   "state": {
+    "is": "final",
+    "date": "2026-05",
+    "what": "The round is closed.",
+    "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+    "said": "today announced the closing of its $64 million oversubscribed Series A financing",
+    "publisher": "Future Energy Ventures (an investor in GridCARE)"
+   }
+  },
+  {
+   "gap": "ThinkLabs AI, a maker of grid study software, raised USD 28 ",
+   "date": "2026-03",
+   "what": "ThinkLabs AI, a maker of grid study software, raised USD 28 million in a Series A led by Energy Impact Partners, its investor Active Impact Investments reported.",
+   "kind": "private round or project finance",
+   "parties": "ThinkLabs AI; Energy Impact Partners; NVentures; Edison International; Active Impact Investments",
+   "law": false,
+   "rank": 3,
+   "url": "https://www.activeimpactinvestments.com/insights/aint-no-mountain-high-enough-3h3pj-dlyml-cerzg-wkwga-dtp7n-wc6br-fjwla-emcs7-ck2zn-efhy9-xagsp",
+   "title": "The Series A Team (Active Impact Investments)",
+   "said": "Mar 4 ... Three Fund III companies recently closed significant Series A rounds. ThinkLabs raised $28M USD led by Energy Impact Partners ... ThinkLabs attracted a preemptive round on the back of strong demand for AI applied to critical grid infrastructure and early traction with major utilities.",
+   "publisher": "Active Impact Investments (an investor in ThinkLabs AI)",
+   "state": {
+    "is": "final",
+    "date": "2026-03",
+    "what": "The round is closed. NVentures, NVIDIA's venture capital arm, and Edison International also took part.",
+    "url": "https://thinklabs.ai/about",
+    "said": "We're backed by a $28 million Series A led by Energy Impact Partners, with Southern California Edison among our first customers. Backed by Energy Impact Partners led our $28 million Series A, with participation from NVentures, NVIDIA's venture capital arm, and Edison International.",
+    "publisher": "ThinkLabs AI"
+   }
+  }
+ ],
+ "rank_reasons": {
+  "FERC ordered CAISO to show why": "It is about serving large loads, not about requests that leave.",
+  "CAISO asked FERC to approve a further": "It is about how a project gets deliverability, and only its end of parking touches the stay in the queue.",
+  "CAISO opened the window": "The auction result of 10 December 2026 tells what followed and which projects go on.",
+  "GridCARE, whose software": "GridCARE finds spare capacity for datacenters, not projects that leave; its round stands in the company's row and in Capital.",
+  "ThinkLabs AI, a maker": "The round stands in the company's row and in Capital, and the event tells nothing of projects that leave."
+ },
+ "key_figures": [
+  {
+   "date": "2026-06",
+   "event": "Over 750 GW of capacity withdrew from US interconnection queues in 2025,"
+  },
+  {
+   "date": "2026-07-14",
+   "event": "Withdrawals from US interconnection queues slowed in the first half of 2026"
+  },
+  {
+   "date": "2026-06",
+   "event": "The capacity still active in US interconnection queues fell 10% in 2025,"
+  },
+  {
+   "date": "2026-06",
+   "event": "A signed interconnection agreement does not mean that a project stays: 41%"
+  },
+  {
+   "date": "2026-07-31",
+   "event": "The US Court of Appeals for the District of Columbia Circuit ruled"
+  },
+  {
+   "date": "2026-09",
+   "event": "CAISO's quarterly count shows that developers withdrew 37 requests in the fourth"
+  },
+  {
+   "date": "2026-12-10",
+   "event": "The large load that ERCOT must still study in Batch Zero fell"
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.ferc.gov/explainer-interconnection-final-rule",
+   "why": "HTTP 403 to the tool's reader; the fines of Order No. 2023 were read in the Federal Register at govinfo.gov instead"
+  },
+  {
+   "url": "https://www.federalregister.gov/documents/2023/09/06/2023-16628/improvements-to-generator-interconnection-procedures-and-agreements",
+   "why": "its robots file disallows it; the same text was read at govinfo.gov"
+  }
+ ],
+ "press_only": []
+}

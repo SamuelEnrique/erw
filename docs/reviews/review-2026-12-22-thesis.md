@@ -76,6 +76,9 @@ A cell counts only when a second reader opened its page and marked it right.
 | Plants with an owner | 98 of 99 | 1: Rio Grande LNG, whose partners changed in July 2026 |
 | Events of the year | 615, and all of them say where they stand now | 0 |
 
+Among the 337, seven private companies publish no owner. Their cell names the founder and says the shareholders are not
+published. Whether that meets your bar is yours to say.
+
 Most of the empty cells are rounds or owners that only the press tells, or that no page states.
 
 ## What is built

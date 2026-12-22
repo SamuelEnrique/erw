@@ -282,6 +282,7 @@ class WhatTheWritersOfTryThreeListed(unittest.TestCase):
         self.assertEqual(SR.owner_words(dict(row, owner="Wellington Management, Fifth Wall and Amazon's Alexa Fund are backers it names", owner_as="investors")), "Backed by Wellington Management, Fifth Wall and Amazon's Alexa Fund.")
         self.assertEqual(SR.owner_words(dict(row, owner="ARC Energy Fund 9 and ARC Energy Fund 10, with their co-investors, hold the majority; the founder holds a minority")),
                          "ARC Energy Fund 9 and ARC Energy Fund 10, with their co-investors, hold the majority; the founder holds a minority.")
+        self.assertEqual(SR.owner_words(dict(row, owner="Founded by Brian Fitzsimons; its shareholders are not published")), "Founded by Brian Fitzsimons; its shareholders are not published.")
         self.assertEqual(SR.owner_words(dict(row, owner="Its members, which hold interests they did not buy; PJM has no parent company")), "Owned by its members, which hold interests they did not buy; PJM has no parent company.")
         self.assertEqual(SR.owner_words(dict(row, owner="A Global Infrastructure Partners vehicle")), "Owned by a Global Infrastructure Partners vehicle.")
 

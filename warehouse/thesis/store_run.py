@@ -192,6 +192,8 @@ def owner_words(row):
     # that is a sentence of its own stands as one
     who = re.sub(r",? (?:is|are) (?:(?:its|the) )?(?:latest |named )?(?:backers?|investors?|shareholders)\b(?: (?:it|the company|its own page) (?:names|named|has announced))?$", "", who)
     main_ = re.sub(r"\b(?:which|that|who|where|when)\b[^,;]*", " ", re.sub(r"\([^)]*\)", " ", who.split(";")[0]))
+    if re.match(r"(?:co-)?(?:founded|built|led|managed) by\b", who, re.I):      # GridUnity: "Founded by ...", whose holders no page names
+        return who[:1].upper() + who[1:] + "."
     if re.search(r"\b(?:holds?|owns?|leads?|is|are) (?:the |a |an |its |\d)", main_) and not re.match(r"(?:its|a|an|the) [a-z]", who, re.I):
         return who[:1].upper() + who[1:] + "."
     who = re.sub(r"^(Local|Regional|Private|Funds|Members|Former|Individual|Farmers?|Employees|Several|Other|Most|All|Unit holders|Shareholders)\b(?= [a-z])", lambda m: m.group(1)[:1].lower() + m.group(1)[1:], who)
