@@ -137,6 +137,24 @@ The audit's complaint: "today", "yesterday" and "newest" name three different da
 
 All from the live set by `docs/state/c985/tools/design_grid_data.mjs`; an hour not held would stop it or stay empty, and none was.
 
+## Datacenters, two directions (session 33005)
+
+What the audit found on today's page: on a phone the answer stands under a screen of inputs, and the year chart stops at 2021. Both directions put the answer first and fit every year held on a phone.
+
+| | A, "The sentence is the form" | B, "What if it could pause?" |
+|---|---|---|
+| First screen | One sentence holds the inputs and the answer: size, place and year are words a reader changes | One sentence and a slider: sit out the dearest hours and see what is left of the average |
+| The motion is | The years held, one at a time, on one unbroken scale; it rests on the last twelve months | The dearest hours leaving the year's hours as a thread and leaving the year's bill as a slab |
+| Pictures | [1280](dc-a_1280.png), [390](dc-a_390.png), [film](dc-a.mp4) | [1280](dc-b_1280.png), [390](dc-b_390.png), [film](dc-b.mp4) |
+| Strong at | Answering the page's own question at once, and showing 2021 at its true height | A finding a reader repeats: in North Texas 280 hours, 3.2 percent of the year, were 21.2 percent of the bill |
+| Weak at | Load shape, contract and flexibility need a second layer below | It is hindsight, and says so; it is a finding, not the calculator |
+
+**Recommendation: A as the page, B as the block under it.** A answers the question the page asks; B is the reason to come back.
+
+Figures: the page's own hourly files, `site/data/datacenter/`, through `docs/state/c985/tools/design_dc_data.py`. They match today's page: USD 33.93 per MWh and USD 29.72 million for 100 MW over the last twelve months at LZ_NORTH, 150.61 for 2021, 33.83 for the whole months of 2026. The three grids are those the site may show: ERCOT, CAISO and SPP. A year held in part is the mean of the hours held, and the page says how many: CAISO's 2023 has 4,297 hours, SPP's 2024 has 2,929.
+
+Left open: on a phone A's year bars are 24 px wide, under the 44 px used elsewhere; the year list in the sentence makes the same choice at full size.
+
 ## What was checked on every page
 
 - Stillness with "reduce motion" asked for, a name and a size for every control, one h1, no text under 12 px, no sideways scroll, at 1280 and 390 px:

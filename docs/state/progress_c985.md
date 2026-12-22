@@ -45,3 +45,4 @@ Go on from the last line below.
   added up again from their rows and agree. Next in the audit's order: the Lower 48 grid, one grid (ERCOT), Datacenters, Batteries, Generators, Board.
 - 12:15 UTC, 22 December 2026 (s33004): Part E, the Lower 48 grid and one grid (ERCOT), two directions each, from the live set (`design_grid_data.mjs`). "The evening
   peak rolls west" was tried and dropped: the week's figures do not show it. Next in the audit's order: Datacenters, Batteries, Generators, Board.
+- 12:28 UTC (s33005): Datacenters, two directions (dc-a, dc-b) with pictures, films and README section; next Batteries, Generators, Board, then the audit's order.
