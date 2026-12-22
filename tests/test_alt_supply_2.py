@@ -30,10 +30,27 @@ class PjmAgainstMiso(unittest.TestCase):
             raise AssertionError(p.stderr[-2000:])
         cls.f = json.loads(p.stdout)
         cls.p = {x["fuel"]: x for x in cls.f["pair"]}
+        # session 30034: the file is rebuilt every week, so what the page's library must answer is worked out here from the
+        # file's own rows, not pinned to the figures of 17 November (which the docstring keeps)
+        with open(os.path.join(SITE, "data", "supply.json"), encoding="utf-8") as fh:
+            rows = {r["id"]: r for r in json.load(fh)["rows"]}
+        cls.rows = rows
+
+    def expected(self, fuel):
+        a, b = (dict(zip(self.rows[f"burn-{g}-{fuel}"]["spark"]["t"], self.rows[f"burn-{g}-{fuel}"]["spark"]["v"])) for g in ("pjm", "miso"))
+        both = sorted(t for t in a if t in b and a[t] is not None and b[t] is not None)
+        return len(both), both[-1], a[both[-1]], b[both[-1]], sum(a[t] for t in both) / len(both), sum(b[t] for t in both) / len(both)
+
+    def check(self, fuel):
+        g, e = self.p[fuel], self.expected(fuel)
+        self.assertEqual((g["weeks"], g["week"]), e[:2])
+        self.assertGreater(g["weeks"], 40)
+        for k, v in zip(("a", "b", "meanA", "meanB"), e[2:]):
+            self.assertAlmostEqual(g[k], v, places=6)
 
     def test_the_column_sets_different_weeks(self):
         m = self.f["column"]
-        self.assertEqual((m["pjm_gas"]["t"], m["miso_gas"]["t"]), ("2026-11-13", "2026-11-06"))
+        self.assertEqual((m["pjm_gas"]["t"], m["miso_gas"]["t"]), tuple(self.rows[f"burn-{g}-natural-gas"]["last"]["t"] for g in ("pjm", "miso")))
 
     def test_the_box_does_not_take_the_country_sections_letter(self):
         """"The whole country" reads ?b= as its second region: the box's grids have names of their own, and its form keeps g and s."""
@@ -44,12 +61,10 @@ class PjmAgainstMiso(unittest.TestCase):
         self.assertIn('{c.s ? <input type="hidden" name="s" value={c.s} /> : null}', s)
 
     def test_gas(self):
-        g = self.p["natural-gas"]
-        self.assertEqual((g["weeks"], g["week"], round(g["a"], 2), round(g["b"], 2), round(g["meanA"], 2), round(g["meanB"], 2)), (50, "2026-10-30", 6.08, 4.92, 7.41, 5.09))
+        self.check("natural-gas")
 
     def test_coal(self):
-        c = self.p["coal"]
-        self.assertEqual((c["weeks"], c["week"], round(c["a"], 1), round(c["b"], 1), round(c["meanA"], 1), round(c["meanB"], 1)), (50, "2026-10-30", 154.8, 217.4, 227.8, 272.7))
+        self.check("coal")
 
 
 class OnAPhone(unittest.TestCase):
