@@ -1,0 +1,30 @@
+{
+ "kept": 22,
+ "dropped": [
+  {
+   "id": "e2",
+   "claim": "on 2026-06-19: The Interior Department announced an agreement to cancel Duke Energy's offshore wind lease in the Carolina Long Bay, two days after the one with Invenergy. The complaint of the eight states, which tells it, gives no sum for it.",
+   "mark": "wrong",
+   "why": "The day is wrong, by the complaint's own slip (\"Two days after announcing the Invenergy deal\"). The Interior Department's release is dated 29 June 2026, and it gives the sum: a lease valued at USD 129 million, a partial reimbursement, which Duke Energy will reinvest in generating capacity for its customers in the Carolinas (https://www.doi.gov/node/67266)."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-07-14: Withdrawals from US interconnection queues slowed to 245 GW in 1,319 projects in the first half of 2026, from 283 GW a year before, GridTracker reported. Of it 144 GW in 807 projects left in April and May, for three reasons: exits from a Midcontinent ISO study group, the closing of PJM's old queue, whose projects had to apply again by 27 April, and a study group of the Southwest Power Pool that left on seeing its results. Most of the May wave was the PJM clean-out. New requests added 224 GW, and the queue ended June at 1,919 GW, down 3.5% since the start of the year. Projects that left had spent a median of 21 months in the queue, against 35 for those that left in 2025. GridTracker reads this as weak projects leaving earlier, which FERC's Order No. 2023 was meant to bring about. Those that began operating had waited a median of 4.8 years, down from 5.5.",
+   "mark": "wrong",
+   "why": "The claim has the Southwest Power Pool's study group itself leave on seeing its results. The page says that a number of its projects dropped once they saw their study results, not the whole group. The rest of the cell agrees with the page."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"FERC accepted the Southwest Power Pool's Consolidated Planning Process, under which a developer knows its main grid charge before it applies. The charge, called GRID-C, is set per megawatt and published before each year's requests. Once a project has passed the decision point, the security it posted for the charge is not refunded. FERC expects the higher security to reduce speculative requests. The first charge was still to come: the operator expected to post it by the end of 2026, and its first window for requests is to close 60 days after that.\" was followed on 2026-11-17: On 17 November 2026 the operator's board authorized it to send notices to build for select projects in the portfolio of its 2026 transmission plan and its transition study for the new process.",
+   "mark": "wrong",
+   "why": "The board's step of 17 November is on the page, but it is not what followed the event, which ends on the first charge being still to come. The operator's own page for the process now lists \"GRID-C_Official_Rates_Posting\" among its documents (https://www.spp.org/engineering/consolidated-planning-process/), so the first charge has been posted, and by the order the first window closes 60 days after that. The state should say so; the day of the posting is not on that page, and the rates file could not be read."
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"Gas projects that left the queue lately do not seem to have gone mainly over cost, Berkeley Lab found in the same five areas. They had been quoted USD 219 per kilowatt in the mean, about what gas projects that completed their studies in 2011 to 2017 were, USD 213. No gas project of its recent sample completed all its studies.\" is done, and nothing later changed it: The report stands as published. The means are of the costs quoted in studies of 2018 to 2024.",
+   "mark": "wrong",
+   "why": "The event names two means, and only one of them is from studies of 2018 to 2024: the USD 219 per kW of projects lately withdrawn. The USD 213 per kW is of gas projects that completed their studies in 2011 to 2017, so \"the means are of the costs quoted in studies of 2018 to 2024\" does not hold."
+  }
+ ],
+ "pointers": []
+}

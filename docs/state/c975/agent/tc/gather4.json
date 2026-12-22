@@ -40,7 +40,7 @@
    "role": {
     "value": "Sells utilities AI models of their transmission network that run a full interconnection assessment in minutes; it counts more than 15 investor-owned utilities served and more than 10 GW of large load connection projects analyzed",
     "url": "https://thinklabs.ai/transmission-planning",
-    "said": "runs a full interconnection assessment in minutes ... >15 IOUs served ... 10+GWs of large load interconnection projects analyzed",
+    "said": "runs a full interconnection assessment in minutes ... 10+GWs of large load interconnection projects analyzed ... >15 IOUs served",
     "publisher": "ThinkLabs AI",
     "as_of": "2026-12-22"
    },
@@ -211,7 +211,7 @@
    "rank": 1,
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
    "title": "H.R. 2347, enrolled bill, section 2110",
-   "said": "Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission shall initiate a rulemaking to revise the pro forma Large Generator Interconnection Procedures ... to require public utility transmission providers to share and employ, as appropriate, queue management practices with respect to the use of computing technologies, including artificial intelligence, machine learning, and automation, in evaluating and processing interconnection requests, in order to expedite study results with respect to those requests. ... shall initiate and finalize a rulemaking pursuant to subsection (a) not less frequently than once every 4 years",
+   "said": "SEC. 2110. EXPEDITING GENERATOR INTERCONNECTION QUEUES. ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission shall initiate a rulemaking to revise the pro forma Large Generator Interconnection Procedures ... to require public utility transmission providers to share and employ, as appropriate, queue management practices with respect to the use of computing technologies, including artificial intelligence, machine learning, and automation, in evaluating and processing interconnection requests, in order to expedite study results with respect to those requests. ... shall initiate and finalize a rulemaking pursuant to subsection (a) not less frequently than once every 4 years",
    "publisher": "United States Congress",
    "state": {
     "is": "still open",
@@ -232,7 +232,7 @@
    "rank": 1,
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
    "title": "H.R. 2347, enrolled bill, section 2111",
-   "said": "shall provide requested grid data not later than 15 days after receiving the request ... A transmission provider may designate a person or tool assisting the transmission provider in a covered study as its representative for the purpose of making any requests ... Failure to comply with the duties under subsection (b) shall be subject to civil penalties ... The Commission shall issue at least 1 rule or order described in paragraph (1) not later than 1 year after the date of enactment of this section",
+   "said": "SEC. 2111. GRID DATA ACCESS. ... A transmission provider may designate a person or tool assisting the transmission provider in a covered study as its representative for the purpose of making any requests ... shall provide requested grid data not later than 15 days after receiving the request ... Failure to comply with the duties under subsection (b) shall be subject to civil penalties ... The Commission shall issue at least 1 rule or order described in paragraph (1) not later than 1 year after the date of enactment of this section",
    "publisher": "United States Congress",
    "state": {
     "is": "still open",
@@ -253,7 +253,7 @@
    "rank": 1,
    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
    "title": "H.R. 2347, enrolled bill, section 2111(b)",
-   "said": "Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission and the Secretary of Energy, in consultation with ... entities with automated grid-study software experience ... shall publish a reference specification identifying the data categories, formats or conversion standards, update frequencies, and validation standards needed to enable full automation of interconnection studies, including system impact studies, without supplemental data requests during the study.",
+   "said": "SEC. 2111. GRID DATA ACCESS. ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission and the Secretary of Energy, in consultation with ... entities with automated grid-study software experience ... shall publish a reference specification identifying the data categories, formats or conversion standards, update frequencies, and validation standards needed to enable full automation of interconnection studies, including system impact studies, without supplemental data requests during the study.",
    "publisher": "United States Congress",
    "state": {
     "is": "still open",
@@ -330,7 +330,7 @@
   {
    "gap": "",
    "date": "2026-02",
-   "what": "GridTracker's own count for 2025 had plants waiting a median of 5.9 years from request to operation, up from 5.1 years in 2024. In July 2026 it gave 5.5 years for the same year.",
+   "what": "GridTracker's own count for 2025 had plants waiting a median of 5.9 years from request to operation, up from 5.1 years in 2024.",
    "kind": "record or published count",
    "parties": "GridTracker",
    "law": false,
@@ -413,8 +413,8 @@
   },
   {
    "gap": "",
-   "date": "2021",
-   "what": "What sensors cost on one line: PPL put 18 line rating sensors on three 230 kV circuits in Pennsylvania for under USD 1 million in all. Rewiring was put at USD 0.5 million a mile and a second circuit at USD 2 to 3 million a mile, Idaho National Laboratory records.",
+   "date": "2023-03",
+   "what": "What sensors cost on one line: in 2021 PPL put 18 line rating sensors on three 230 kV circuits in Pennsylvania for under USD 1 million in all. Rewiring was put at USD 0.5 million a mile and a second circuit at USD 2 to 3 million a mile, Idaho National Laboratory records.",
    "kind": "record or published count",
    "parties": "PPL; Ampacimon; Idaho National Laboratory",
    "law": false,
@@ -425,7 +425,7 @@
    "publisher": "Idaho National Laboratory",
    "state": {
     "is": "final",
-    "date": "2021",
+    "date": "2023-03",
     "what": "The projected gain in rating was 25% to 29% on average, from a simulation made before the sensors went up.",
     "url": "https://inl.gov/content/uploads/2023/03/A-Guide-to-Case-Studies-for-Grid-Enhancing-Technologies.pdf",
     "said": "Simulation results prior to the installation show that DLR should provide a 25-29% average gain",
@@ -442,7 +442,7 @@
    "rank": 1,
    "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
    "title": "GE Vernova reports strong third quarter 2026 financial performance",
-   "said": "now anticipate reaching at least 130 GW by year-end 2026 ... Gas Power equipment backlog and slot reservation agreements grew from 116 to 122 GW ... shipped 5 GW of equipment; resulting in backlog growth from 53 to 64 GW and a decrease in slot reservation agreements from 63 to 58 GW.",
+   "said": "Gas Power equipment backlog and slot reservation agreements grew from 116 to 122 GW; now anticipate reaching at least 130 GW by year-end 2026 ... shipped 5 GW of equipment; resulting in backlog growth from 53 to 64 GW and a decrease in slot reservation agreements from 63 to 58 GW.",
    "publisher": "GE Vernova",
    "state": {
     "is": "followed",

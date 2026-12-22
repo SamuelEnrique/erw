@@ -218,7 +218,11 @@ class TheCourse(unittest.TestCase):
                 late["what"] = "On 2 May the agency approved the Baytown plant, of 480 MW, at a cost of USD 600 million."
                 put(at("gather2p.json"), dict(fill, by="editor", events=[late]))
                 self.assertIn("mark2p.md", self.step(c)[0][0])
-                put(at("gather2p_marks.json"), {"by": "second reader", "day": "2026-12-22", "marks": {"e1": {"mark": "right"}, "e1.state": {"mark": "right"}}})
+                put(at("gather2p_marks.json"), {"by": "second reader", "day": "2026-12-22", "marks": {"e1": {"mark": "right"}, "e1.state": {"mark": "wrong", "why": "a later step"}}})
+                self.assertIn("right2pb.md", self.step(c)[0][0])      # a refused one goes back once here too
+                put(at("gather2pb.json"), dict(fill, by="editor", events=[dict(late, gap="On 2 May the agency approved the Baytown plant,")]))
+                self.assertIn("mark2pb.md", self.step(c)[0][0])
+                put(at("gather2pb_marks.json"), {"by": "second reader", "day": "2026-12-22", "marks": {"e1": {"mark": "right"}, "e1.state": {"mark": "right"}}})
                 self.assertIn("answer2.md", self.step(c)[0][0])
                 self.assertIn("at a cost of USD 600 million", open(at("store2.md"), encoding="utf-8").read())
                 self.assertIn("gather2p.json", open(at("answer2.md"), encoding="utf-8").read())

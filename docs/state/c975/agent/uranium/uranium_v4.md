@@ -5,11 +5,11 @@ Geography United States | written 22 December 2026 | 140 sources cited | every f
 ## 1. The market on one page
 
 1. **The deadline comes before the capacity.** US reactor owners bought 25.8% [a] of their enrichment from Russia in 2025: 3.28 million SWU, the unit in which it is sold [T1]. The import ban allows no waiver after 1 January 2028 [S121]. Before then only one US plant is due to grow, Urenco's at Eunice, New Mexico, by 700,000 SWU a year [S3]. The first new plant has 2028 on its owner's timetable [S60], but the Nuclear Regulatory Commission (NRC) expects to finish reviewing its licence only in April of that year [S61] (section 5).
-2. **If every plan were built, the United States could make more enrichment in 2036 than its reactor owners buy today. The need may move too.** Four owners' plans add up to between 16.6 [a] and 22.6 [a] million SWU a year; owners bought an average of 14.3 million [a] from 2021 to 2025. Their own plans to 2035 show no growth [S170], while forecasts quoted by one would-be seller put the need of 2045 anywhere from 11 to 39 million [S113]. Only Urenco runs a commercial-scale plant today; the other three plans still wait for money, a licence or a decision to build (section 5).
+2. **If every plan were built, the United States could make more enrichment in 2036 than its reactor owners buy today. The need may move too.** Four owners' plans add up to between 16.6 [a] and 22.6 [a] million SWU a year; owners bought an average of 14.3 million [a] from 2021 to 2025. Their own plans for 2035 are lower than those for 2026 [S170], while forecasts quoted by one would-be seller put the need of 2045 anywhere from 11 to 39 million [S113]. Only Urenco runs a commercial-scale plant today; the other three plans still wait for money, a licence or a decision to build (section 5).
 3. **In 2025 reactor owners paid far less for enrichment than the market asks now.** They paid an average of USD 108.70 per SWU [S83], all of it under long-term contracts [S168]. The spot price was USD 203 at the end of September 2026 [S29], and the price for new long-term contracts about USD 180 in October [S48] (section 3).
 4. **US uranium mining is recovering from almost nothing, and leans on one mill.** The country made 2.1 million pounds in 2025 [S70], 4.5% [a] of what reactor owners bought. White Mesa in Utah made 48% [a] of it, and when it paused in 2026 national output fell 78% in one quarter [S23]. The Energy Information Administration (EIA) says it is reviewing the data of its quarterly report, on which both of these last figures rest, for inconsistencies [S23] (section 4).
 5. **Between the mine and the enrichment plant stands a single US factory.** Metropolis, Illinois, is the only one that turns uranium into the gas that enrichment needs [S116], and its capacity is largely contracted through 2030 [S91]. Its owner is studying new capacity [S116]. The first date given for a full-size rival is 2030 to 2031 [S26] (section 6).
-6. **The federal money for new enrichment is a promise, and the first money of fuel buyers has begun to arrive.** The Department of Energy awarded USD 2.73 billion [a] in January 2026, nearly all of it to be paid over ten years as milestones are met [S120]. Four reactor developers have agreed to prepay Centrus. A first sum came in November from Meta, which wants the power of one of them [S34] (section 7).
+6. **The federal money for new enrichment is a promise, and some customers pay in advance.** The Department of Energy awarded USD 2.73 billion [a] in January 2026, nearly all of it to be paid over ten years as milestones are met [S120]. Four reactor developers have agreed to prepay Centrus. Meta, which wants the power of one of them, sent it a first sum in November [S34] (section 7).
 7. **Private rounds of fuel suppliers come to at least USD 169.2 million [a] in the twelve months.** That counts only rounds whose sum a company or a filing gives. It is a floor: FluxPoint, General Matter and Uranium Digital took money too, but no sum stands on the pages of theirs and of their investors cited here. Axios reported in March 2026 that General Matter was raising more (section 7).
 
 ## 2. What the report covers
@@ -212,16 +212,16 @@ What it shows: stocks of 170.0 million pounds are the largest in the table. What
 
 ### What is needed, and how far it may move
 
-Reactor owners bought 14.3 million SWU [a] a year on average from 2021 to 2025, and 12.71 million in 2025 [T1]. EIA's yearly survey also gives how much uranium they plan to send to be enriched. In thousand pounds [S170]:
+Reactor owners bought 14.3 million SWU [a] a year on average from 2021 to 2025, and 12.71 million in 2025 [T1]. What they plan to send to be enriched, in thousand pounds of uranium [S170]:
 
 | Plans made | 2026 | 2027 | 2028 | 2029 | 2030 | 2031 | 2032 | 2033 | 2034 | 2035 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | At the end of 2024 | 44,235 | 44,719 | 41,111 | 38,376 | 42,673 | 38,623 | 38,734 | 37,402 | 20,238 | - |
 | At the end of 2025 | 39,399 | 40,355 | 36,345 | 36,549 | 37,093 | 37,163 | 33,149 | 35,619 | 29,352 | 31,382 |
 
-They sent 32.1 million pounds in 2025 [T2]. The plans show no growth, and within a year those for 2026 to 2033 were cut by 30.2 million pounds in all [S170]. They are no ceiling either: the far years fill up later, as 2034 did by 9.1 million pounds [S170].
+The plans fall over the ten years, though all of those to 2033 stand above the 32.1 million pounds sent in 2025 [T2]. Within a year those for 2026 to 2033 were cut by 30.2 million pounds in all [S170]. They are no ceiling either: the far years fill up later, as 2034 did by 9.1 million pounds [S170].
 
-In 2021 to 2025 owners bought between 0.36 [a] and 0.45 [a] SWU for each pound they sent. At those ratios the plans for 2028 would mean 13.0 [a] to 16.5 [a] million SWU, and those for 2035 11.2 [a] to 14.3 [a] million. It is a rough guide: a year's purchases and shipments are not the same fuel.
+From 2021 to 2025 owners bought between 0.36 [a] and 0.45 [a] SWU for each pound they sent. At those ratios the plans for 2028 would mean 13.0 [a] to 16.5 [a] million SWU, and those for 2035 11.2 [a] to 14.3 [a] million. It is a rough guide: a year's purchases and shipments are not the same fuel.
 
 New reactors could change this. LIS Technologies, which wants to sell enrichment, quotes a market study in its prospectus: 11 million SWU in 2045 in a low case, about 39 million if US nuclear capacity roughly triples by 2050 [S113].
 
@@ -244,14 +244,14 @@ LIS Technologies plans about 0.5 million SWU around 2030 and about 3.0 million a
 
 **Europe is adding in those years.** Orano's 2.5 million SWU extension in France starts in 2028 and is complete in 2030 [S122]. Urenco has built a new centrifuge hall in the Netherlands and installed the first new machines in Germany [S75].
 
-**Stocks can bridge a gap in total, not for everyone.** The owners' enriched UF6 equals 1.2 years [a] of average loadings. Spread over a part of fuel as large as Russia's, it would last about 4.5 years [a] if it were run down to nothing. The stock belongs to many companies, and Centrus says it is not clear that US stocks are enough [S29].
+**Stocks can bridge a gap in total, not for everyone.** The owners' enriched UF6 equals 1.2 years [a] of average loadings. Spread over a part of fuel as large as Russia's, it would last about 4.5 years [a] if run down to nothing. The stock belongs to many companies, and Centrus says it is not clear that US stocks are enough [S29].
 
 **If all four plans are built, capacity passes today's need by the middle of the 2030s; whether it passes the need of that day is open.** At the lower figure each owner gives, Urenco, Centrus, Orano and Global Laser Enrichment come to 16.6 million SWU [a] a year, 1.2 times [a] the average bought; at the higher, 22.6 million [a], 1.6 times [a]. Both totals stand above what the owners' plans for 2035 imply and above the low case for 2045, and well below the high one [S113]. The lower total takes Orano's first 4 million and the 2 million at Paducah on which its owner Silex bases its sales estimate [S48]; the higher takes 6 million for each. Part of the output would be HALEU, and part may go abroad. The plans are of unequal weight:
 
 - Urenco has a running plant, and has decided to build [S99].
 - Centrus calls 96 cascades a potential buildout that needs further investment [S11] [S12], on a lease that ends on 1 October 2027 [S29]. It held USD 2,236.1 million of cash on 30 September [S29].
 - Orano owns its site [S4] and has a preliminary staff recommendation, not a licence [S20]. The NRC's review was put back with some questions unanswered; late answers may mean an 18-month review [S164].
-- Global Laser Enrichment has a licence and a buyer but no final investment decision yet [S17]. Part of its work would be to draw natural-grade uranium out of old waste.
+- Global Laser Enrichment has a licence and a buyer but no final investment decision yet [S17]. Part of its work would be to re-enrich old waste.
 
 ### Who has signed for the new output
 
@@ -261,11 +261,11 @@ LIS Technologies plans about 0.5 million SWU around 2030 and about 3.0 million a
 | Centrus | The federal government, by its award [S120]; X-energy (LEU and HALEU), Radiant, Antares and Oklo (HALEU); and others | USD 5.4 billion of orders rest on the new plant, USD 5.1 billion of it under definitive agreements [S29] |
 | Global Laser Enrichment | Cameco, for everything it makes [S125] | Agreement of September 2026 at market prices, meant to support the investment decision [S48]. Cameco is also its 49% owner |
 | General Matter | The federal government, by its award [S120]; Antares [S9]; unnamed power companies in Japan and South Korea | For the exports, only letters of interest from the US Export-Import Bank for up to USD 4.2 billion of potential financing [S182] |
-| Orano | The federal government, by its award [S120]; no reactor owner named on the pages cited here | World Nuclear News reported in September 2026 that Korea Hydro & Nuclear Power had signed a letter of intent on enrichment with Orano |
+| Orano | The federal government, by its award [S120]; no reactor owner named as a buyer on the pages cited here | World Nuclear News reported in September 2026 that Korea Hydro & Nuclear Power had signed a letter of intent on enrichment with Orano |
 
 ### What the law of 3 December changes
 
-The Bipartisan American Affordability and Jobs Act [S161] lets the building of an enrichment plant start before the NRC grants its licence, on the terms that hold for other fuel plants [S162]. It matters to Orano, General Matter and LIS Technologies, which have none. General Matter had already begun to clear and grade its site, with leave of the NRC and the Department of Energy [S189]. The law speaks of building, not of running [S162].
+The Bipartisan American Affordability and Jobs Act [S161] lets an enrichment plant be built before the NRC licenses it, on the terms that hold for other fuel plants [S162]. It matters to Orano, General Matter and LIS Technologies, which have none. General Matter had already begun to clear and grade its site, with leave of the NRC and the Department of Energy [S189]. The law speaks of building, not of running [S162].
 
 ### The same question for uranium and for HALEU
 
@@ -323,7 +323,7 @@ US reactor owners sent 32.1 million pounds of uranium to be enriched in 2025, th
 | Urenco USA | Subsidiary of Urenco, which the UK and Dutch governments and two German utilities own by thirds [S137] | The one commercial-scale plant; first LEU+ made in November [S33]; 7.1 million SWU [a] by 2036 | Site investment to pass USD 8 billion [S100] |
 | Centrus Energy | Public (NYSE: LEU) | Piketon, Ohio, leased from the government; first production 2029 [S12]. Sells Russian enrichment meanwhile [S140] | USD 2,236.1 million of cash on 30 September [S29]; USD 500 million offering, September [S67]; USD 55.0 million of shares sold on the market [S29]; bought Westerman, a supplier, for about USD 116 million [S46] |
 | Orano | State-owned (France, majority) [S76] | Oak Ridge, Tennessee, USD 5 billion [S35] | USD 900 million federal award [S120] |
-| General Matter | Private; investors named are Founders Fund [S128] and Anti Fund [S127] | Paducah, Kentucky, on leased federal land, over USD 1.7 billion of planned spending [S10]; since February also leases an unused federal building at Hanford, Washington, its use still to be settled [S117] | USD 900 million federal award [S120]; an investment by Anti Fund in 2026, no sum on the investor's own page [S127] |
+| General Matter | Private; investors named are Founders Fund [S128] and Anti Fund [S127] | Paducah, Kentucky, on leased federal land, over USD 1.7 billion of planned spending [S10]; since February also leases an unused federal building at Hanford, Washington, its use still to be settled [S117] | USD 900 million federal award [S120]; investment by Anti Fund, 2026 [S127] |
 | Global Laser Enrichment | Private joint venture: Silex 51%, Cameco 49% with an option on 26% more until April 2028 [S48] | Paducah; licensed; over 200,000 tonnes of federal depleted uranium under contract [S110] | USD 28 million federal award [S120]; preliminary approval in Kentucky of up to USD 98.9 million of incentives, if it meets targets for spending and jobs [S109] |
 | LIS Technologies | Public (NASDAQ: LIS) since 16 December | Laser process at Oak Ridge; no revenue and no buyer yet [S113] [S177] | USD 18.6 million listing [S5], after a Series B and a Series C [S113] |
 | Quantum Leap Energy | Subsidiary of ASP Isotopes, an isotope maker, which plans to list it separately [S50] | HALEU plant planned in South Africa [S49] | USD 72.2 million of notes in November 2025, before the twelve months, USD 30.0 million of it from its parent [S50] |
@@ -401,7 +401,7 @@ Centrus's enriched uranium orders rose from USD 2.9 billion to USD 6.2 billion i
 | 18 September 2026 | Graham Sanctioning Russia and Iran Act [S63] | Duties of up to 500% on Russian goods, low-enriched uranium under a waiver exempt; later, sanctions on Rosatom's heads | Duties and most sanctions waived by Executive Order 14436 of 16 October; the 2024 ban is untouched [S47] |
 | 3 December 2026 | Bipartisan American Affordability and Jobs Act of 2026, section 1502 [S161] [S162] | Lets an enrichment plant be built before its NRC licence, on the terms for other fuel plants | In force; the NRC has 180 days to write its rules |
 
-On the Russian side a decree, extended through 2027, makes every shipment to Centrus need its own export licence [S29].
+A Russian decree, extended through 2027, makes every shipment to Centrus need an export licence [S29].
 
 ## 9. The last twelve months, in order of weight
 

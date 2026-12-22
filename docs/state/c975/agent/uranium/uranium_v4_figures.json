@@ -1641,8 +1641,8 @@
    "why": "S26, S127, S128, S30 and S149 opened and searched for 'million' and 'Series': no sum for these three companies."
   },
   {
-   "said": "no reactor owner named on the pages cited here",
-   "why": "S4, S20, S35, S36 and S122 searched for a utility or a customer by name: none."
+   "said": "no reactor owner named as a buyer on the pages cited here",
+   "why": "S4, S20, S35, S36 and S122 searched for customers and utilities by name: none as a buyer. S36 and S35 name the Tennessee Valley Authority only as an example of a utility and as the site's power supplier."
   }
  ]
 }

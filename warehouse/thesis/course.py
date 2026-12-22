@@ -310,11 +310,17 @@ class Course:
         if re.search(r"not in the store|neither [\w ]{1,30} is in the store", open(said, encoding="utf-8").read(), re.I):
             # what a cited page says and the store lacks goes in by the same door as every fact, before the version is mended (session 31031, crude 3: a page-one claim on what a sale to
             # Europe paid failed on two pages the report cited, and neither figure was in the store)
-            if not os.path.exists(self.w(f"gather{n}p_merged.json")):
-                self.take(f"{n}p")
-                if load(self.w(f"gather{n}p_merged.json"))["kept"]:
+            late, kept = [f"{n}p", f"{n}pb"], lambda tag: load(self.w(f"gather{tag}_merged.json"))["kept"]
+            if not os.path.exists(self.w(f"gather{late[0]}_merged.json")):
+                self.take(late[0])
+                if kept(late[0]):
                     self.store(n, again=True)
-            if load(self.w(f"gather{n}p_merged.json"))["kept"]:
+            dropped = load(self.w(f"gather{late[0]}_merged.json"))["dropped"]      # its refused cells go back once, like any other's
+            if dropped and not os.path.exists(self.w(f"gather{late[1]}_merged.json")):
+                self.take(late[1], dropped, self.w(f"gather{late[0]}_merged.json"))
+                if kept(late[1]):
+                    self.store(n, again=True)
+            if kept(late[0]) or (dropped and kept(late[1])):
                 more = f"What it found on the pages and the store lacked has been gathered and marked: the kept cells of `{rel(self.w(f'gather{n}p.json'))}` are in the store now (`{rel(self.w(f'gather{n}p_merged.json'))}` lists any refused), so use them. "
         raise Waiting([self.task(f"answer{n}.md", done, f"You wrote `{rel(self.v(n, '.md'))}`. A proof reader tried its claims against its own tables and the store's passages: `{rel(said)}`. {more}For each entry, open the table or "
                                  "the passage and mend the report in place, or keep the words and say why. A rewording keeps the rules of "
