@@ -18,6 +18,15 @@ For Samuel. Internal. Newest facts first in each section. Progress, a line a ste
 - It would read: "You may quote this and reprint the chart. Credit: Energy Research Warehouse, from" and the publisher's name.
 - **My default: no line until you say yes.** With your yes it is one landing.
 
+**3. Rebuild California's CO2 rate for 12 December 2023 to 15 December 2025?** (Part 1, item 5: the cause is found.)
+
+- EIA's hourly figures counted geothermal and biomass plants, and the charging of batteries, as natural gas. So they counted
+  CO2 for power that burned no gas: about 7.8 million tons too much in 2024 and 9.8 million in 2025.
+- For: California's rate for those two years is too high on every page that uses it. CAISO's own gas figures are held for 98
+  of every 100 of those hours, and matched EIA's before and after.
+- Against: the new figure would be CAISO's gas times EIA's factor, so it is ours, not one EIA printed. The pages must say so.
+- **My default: yes, after your word.** Nothing is rebuilt until then. The pages it shows on are in review, not open to visitors.
+
 ## Part A: the two branches, and what the other two hold
 
 - **Deleted from GitHub on 21 December at 21:40 UTC, on your yes:** `wip/c900-notes` and `wip/c940-large-load`. No other

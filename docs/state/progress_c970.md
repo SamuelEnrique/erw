@@ -102,3 +102,9 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   hour missing is now held back with its reason. Third try started 01:01 on `c4709bfe1`.
 - 00:55 **Row C975-2** (landing 10) and **rows C975-4 and C975-5** (landing 14): six tables written under the data lock,
   validator 0, in the unreleased Redivis draft with equal counts.
+- 01:14 **The cause of California's CO2 rate (Part 1 item 5, find C910-F9) is found**, from files already here, nothing fetched
+  and nothing rebuilt: from 12 December 2023 to 16 December 2025 EIA counted geothermal, biomass and battery charging as gas.
+  Written in `docs/methods/eia930_caiso_break.md`; the counts in `docs/state/c970/find_f9_cause.txt`, the scripts
+  `runs/c970/f9_*.py`. Question 3 of the review page asks for the rebuild.
+- 01:14 Row BW21 (a Research card's large number): mostly mended by chain 860; the rest needs a model call, so it waits for
+  January. BW15 is a question of the menu. No other row of the value read is open.

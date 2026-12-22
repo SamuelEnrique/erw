@@ -48,12 +48,29 @@ CAISO publishes its supply by fuel source every five minutes (Today's Outlook). 
 
 Read across the break: **after 2025-12-16, EIA's gas and geothermal equal CAISO's own to within 1 percent; before it, EIA's "natural gas" was about 73 GWh a day above CAISO's**, of which about 18 is the geothermal that was then not separated. Solar runs about 22 GWh a day below CAISO's own on both sides of the break: a standing difference, not this break.
 
+## When it began, and what the extra gas was (added 22 December 2026)
+
+The step of 16 December 2025 is the end of a fault, not its start. EIA's half-year files, set hour by hour beside CAISO's own supply by fuel, show three periods:
+
+| Period | EIA's gas less CAISO's gas, mean MW |
+|---|---|
+| July to November 2023 | within 20 MW in July to October, 238 MW below in November |
+| 2024 | 2,235 MW above |
+| 2025, to 15 December | about 2,900 MW above |
+| January to June 2026 | within 53 MW in every month |
+
+- **It began on 12 December 2023** (10 December is high as well, 11 December is not), and ended in the hour starting 2025-12-16 08:00 UTC.
+- **What the extra gas was.** Two things that burn no gas account for nearly all of it, on average: CAISO's geothermal, biomass and biogas (1,200 MW in 2024, 1,119 in 2025) and the power its batteries took in to charge (1,078 MW in 2024, 1,629 in 2025). Together they are 2,278 of 2,235 MW in 2024 and 2,748 of 2,913 in 2025. In hours when the batteries were not charging, the extra gas was 1,025 and 1,060 MW, close to the geothermal and biomass alone.
+- **By the hour the match is looser:** the sum misses the extra gas by 540 MW on average in 2024 and 614 in 2025, more in sunny hours. EIA's solar, wind and water series also run an hour late in that period, as said below.
+- **What it does to the CO2.** EIA estimates CO2 as generation times a factor (0.4051 tCO2 per MWh of gas), so it counted CO2 for power that came from geothermal plants and for charging. That is about 7.8 million tons too much in 2024 (30 percent over CAISO's gas) and 9.8 million in 2025 to the break (46 percent).
+- **This is read from the numbers.** EIA has not said it, in the files read. California's average CO2 rate for those two years is not yet corrected in the ERW: read it as too high.
+
 ## What the evidence supports, and no more
 
 - **A reporting change on 2025-12-16, not a change in the grid.** The step is in one hour, in the fuel categories, with demand and interchange unmoved.
 - **The same day, EIA's fuel categories changed elsewhere too.** ERCOT's "unknown energy storage" (`UES`) series ends on 2025-12-15. That suggests a change in EIA-930's categories, not one California made alone; EIA states none in the workbook's notes. EIA's known-issues page answered HTTP 403 to a plain request on 2026-10-03 and was not read.
 - **From the break, EIA's California generation by fuel matches CAISO's own; its total no longer balances EIA's demand.** About 55 to 80 GWh a day that EIA's demand still counts is in no fuel. Before the break it was in EIA's "natural gas", above CAISO's own figure.
-- **Not settled by these data:** what that generation is. It could be resources CAISO's own fuel mix does not show, or a definition of demand that changed less than generation did.
+- **Not settled in October by these data** (answered above, from CAISO's own batteries, geothermal and biomass): what that generation is. It could be resources CAISO's own fuel mix does not show, or a definition of demand that changed less than generation did.
 
 ## Other grids
 
