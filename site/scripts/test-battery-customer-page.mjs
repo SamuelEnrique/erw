@@ -39,7 +39,7 @@ ok(!["use client", "fetch(", "XMLHttpRequest", "sendBeacon", "WebSocket", "local
 ok(code.includes("prefetch={false}") && (code.match(/href=/g) ?? []).length === 1, "its one link is to the method note and does not prefetch");
 const page = read("../app/battery/customer/page.tsx");
 ok(page.includes("<CustomerBatteryDecisions />") && page.includes("<Brand noUsage>") && page.includes('export const dynamic = "force-static"'), "the page mounts the block, stays static and keeps its promise that nothing is counted");
-ok(page.indexOf("<Calc />") < page.indexOf("<CustomerBatteryDecisions />") && page.indexOf("<CustomerBatteryDecisions />") < page.indexOf("Source: none."), "the block is under the calculator and its two folds, above the source line");
+ok(page.indexOf("<Calc opensWith={EXAMPLE} />") < page.indexOf("<CustomerBatteryDecisions />") && page.indexOf("<CustomerBatteryDecisions />") < page.indexOf("Source: none."), "the block is under the calculator and its two folds, above the source line");
 for (const w of ["This page uses your own numbers, not ERW data.", "Nothing you type is sent or stored.", "What this assumes", "What it leaves out", "Source: none."]) ok(page.includes(w), `the page still says: ${w}`);
 
 // the starting values the block states are the fields'
@@ -82,6 +82,13 @@ ok(flat.includes("At your rates moving energy does not pay") && flat.includes("A
 // 3. the page as it opens
 const opens = text(renderToStaticMarkup(h(Calc)));
 ok(opens.includes("Fill in every field to see what the battery saves. 6 of 9 still needed. No number is assumed for you.") && !/\$\d/.test(opens), "as it opens: six of nine fields still needed and no figure");
+
+// session 30044: the page opens on a published tariff, said to be an example, one of the replication's cases
+const kept = JSON.parse(read("../../replication/battery_customer/cases.json")).cases.find((c) => c.id === "seattle-md-city-tou").typed;
+ok(JSON.stringify(kept) === JSON.stringify(lib.EXAMPLE.typed), "the example is the replication's case seattle-md-city-tou, value for value");
+const shows = text(renderToStaticMarkup(h(Calc, { opensWith: lib.EXAMPLE })));
+ok(shows.includes("An example, not your bill:") && shows.includes("Clear it and type mine") && shows.includes("In this example, a 100 kW battery holding 400 kWh") && shows.includes("$11,830 a year") && !shows.includes("On your numbers"),
+  "as the page opens: the example says it is one, and saves $11,830 a year (replicate.py's figure for the case)");
 
 console.log(`${n - failed} of ${n} passed`);
 if (failed) process.exitCode = 1;
