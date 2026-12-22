@@ -1,6 +1,6 @@
-# Chain 995, sessions 36000 to 36020: report
+# Chain 995, sessions 36000 to 36023: report
 
-Lab-desktop, a fourth window, 22 December 2026, 10:53 to 12:36 UTC. Branch `wip/c995-judgment`, worktree `erw-c995`.
+Lab-desktop, a fourth window, 22 December 2026, 10:53 to 12:50 UTC. Branch `wip/c995-judgment`, worktree `erw-c995`.
 Nothing landed. No file under `site/` or `warehouse/` was changed. No npm install, no build, no whole test suite.
 Model spend USD 0: every reader and writer was an agent of this session. Every push went through
 `docs/state/c995/push.sh` (held_public over `docs/`: 30 finds, 0 new, each time).
@@ -39,8 +39,9 @@ change the site):
   forward the hand-written one.
 - Two reports written by agents that had seen no verdict, under `docs/state/c995/agent_writer_brief.md` (EV fast
   charging, LNG), each read blind by two fresh readers beside the tool's last try: EV agent 8 and 7.5, tool 6 and
-  5.5; LNG agent 8 and 8, tool 6.5 and 6. Four of four forward the agent's report. The LNG report is the first with
-  two fresh readers at 8.
+  5.5; LNG agent 8 and 8, tool 6.5 and 6. Four of four forward the agent's report.
+- The same two reports read alone by four more fresh readers: EV 7 and 7, LNG 7 and 8 (the tool's own, alone, in
+  chain 975: 6 and 6, 6.5 and 6.5). Read alone the gain is one point, and no report has two readers at 8.
 - Tokens, as the session counts an agent's: an agent writer 353,133 (EV) and 157,896 (LNG); a blind reader of a
   pair 208,819 to 238,924; the pipeline's writing calls, counted from chain 975's prompt files at four characters a
   token, about 73,000 to 154,000 in and 6,000 to 14,000 out a report.
@@ -87,6 +88,10 @@ They are in `docs/state/progress_c995.md`, with the time and the reason for each
   `git add` of the folder). The finished files replaced them in later commits; held_public passed on each.
 - EIA's summary text gives USD 76.01 for 2025 uranium spot purchases and its table USD 75.83; the hand-written
   uranium report uses the table and says so.
+
+- The session's web search allowance ran out at about 12:40 UTC, after ten paired readers' searches of about thirty each.
+  The four solo readers had 13, 12, 5 and 1 searches and read pages directly for the rest. Any reader started later
+  today has no search.
 
 ## For Samuel's ruling
 

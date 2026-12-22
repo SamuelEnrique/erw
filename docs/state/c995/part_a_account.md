@@ -166,3 +166,34 @@ reports 6 and 6 (EV) and 6.5 and 6.5 (LNG), read alone.
   the LNG report (98 tool calls, 43 minutes). A reader of a pair used 208,819 to 238,924.
 - One fault of the brief: it listed "session" among the words a report may not use, meaning this project's
   sessions, and the EV writer replaced "charging session" with "a charge" throughout.
+
+## 6. The same two reports, read alone
+
+A reader who has just seen a weaker report marks the better one up, and one who has just seen a better report marks
+the weaker one down: the tool's renewable gas report had 7 and 7 from chain 975's readers alone, and 6, 5 and 6
+beside the hand-written one. Samuel's bar is two fresh readers at 8 for a report read alone. So four more fresh
+readers each read one agent-written report alone, under chain 975's reader brief with `docs/state/c995/solo_brief.md`
+(verdicts `docs/state/c995/verdicts/ev_solo1.md`, `ev_solo2.md`, `lng_solo1.md`, `lng_solo2.md`).
+
+| Report | Beside the tool's | Alone | The tool's own last try, alone (chain 975) |
+|---|---|---|---|
+| EV fast charging, agent | 8, 7.5 | 7, 7 | 6, 6 |
+| LNG export terminals, agent | 8, 8 | 7, 8 | 6.5, 6.5 |
+| Mean | 7.9 | 7.25 | 6.25 |
+
+- Read alone the gain is one point, not two. Pairing added about 0.6 to the better report.
+- All four say show; none marks a blocking fault; every figure traced to its page stood (about forty in one verdict).
+- No report has two readers at 8 who read it alone. LNG has 7 and 8.
+- Both EV readers, apart, found the same sum at fault: "USD 167.5 million of cash" is cash and restricted cash
+  (free cash USD 98.7 million), and the per-stall bound adds one loan of USD 229.4 million where long-term debt is
+  USD 316.6 million. Corrected, the stall falls inside the laboratory's cost range, where the report has it below.
+  The writer's own script redid the sum from the inputs it chose; it could not know an input was the wrong line of
+  the balance sheet. A check of a figure's name against its source's line would.
+- Both LNG readers, apart, found the lost Qatari supply carried at its first size ("over 10 Bcf/d ... still on
+  21 December 2026") when cargoes have partly resumed: a fact the store lacks.
+- Each also found a statement that the pages do not give something which a cited page gives (EV: a first-attempt
+  success rate, the charging credits left; LNG: Train 7's contract and completion date). The brief's checks do not
+  test "the pages read do not say" against the passages, and should.
+- Limits of this reading: the session's web search allowance ran out, and the four readers had 13, 12, 5 and 1
+  searches; they read 35 to 45 pages each directly, and marked what they could not open "could not verify".
+

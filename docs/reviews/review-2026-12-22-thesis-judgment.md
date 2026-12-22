@@ -10,7 +10,9 @@ writes.** The store is the asset: readers marked 975 of its rows right and 38 wr
 score at 6: it prints true rows in fixed boxes, and its rules forbid the sums that readers call analysis. From the
 same store, four reports written outside the assembly were read blind beside the tool's last try by ten fresh
 readers. All ten forwarded the other report and none the tool's. The two written by agents under one brief scored
-8, 7.5, 8 and 8: the LNG report is the first of this project to have two fresh readers at 8.
+8, 7.5, 8 and 8 beside the tool's, and 7, 7, 7 and 8 when four more readers read them alone. Read alone, the
+tool's own reports of those two niches had 6, 6, 6.5 and 6.5. **So the honest size of the gain is one point: from
+6 to 7, with an 8 in reach. No report yet has two readers at 8 who saw it alone.**
 
 ## A. Why it stays at 6
 
@@ -71,6 +73,21 @@ redone, every source id both ways), which the pipeline's writer cannot do. They 
 a false sentence on the LNG report's first page ("No loan's margin is published", when a cited filing gives one),
 and both found a column wrongly named. A cold reader is still needed before a report is shown.
 
+**Read alone, the 8s shrink.** A score moves with what is read beside it, and your bar is a report read alone. So
+four more fresh readers each read one of the two agent-written reports with nothing beside it.
+
+| | Beside the tool's | Alone | The tool's own, alone (chain 975) |
+|---|---|---|---|
+| EV fast charging, written by an agent | 8, 7.5 | 7, 7 | 6, 6 |
+| LNG export terminals, written by an agent | 8, 8 | 7, 8 | 6.5, 6.5 |
+
+All four said show, none found a blocking fault, and every figure they traced to its page stood. What kept them
+from 8 was the same in each pair of readers, which is why I trust it: in EV, one sum that counts restricted cash
+as cash and leaves out part of a company's debt, and Tesla's share, which a public report gives and the store lacks;
+in LNG, a lost supply counted at its first size when it has partly returned, and two facts called "not given" that
+stand on pages the report cites. Three of these four are the store's search or a check against a cited page. (The
+solo readers' web search was cut off early by this session's allowance; they read 35 to 45 pages directly instead.)
+
 ## What each costs for one report
 
 | Way | Tokens for the writing, measured | Note |
@@ -95,14 +112,15 @@ a report: chain 975 ran each niche six times, with a mend of the code between, t
 4. **Spend the mending on the store's search**: latest rounds, the companies a search finds in a minute, deal
    prices of earlier years. This is what every reader found missing in both reports of a pair.
 5. **On 4 January, sell reports, not a button.** A report on a niche whose store is built, and whose cold readers
-   said 8, can be sold that day; LNG is one mend of a sentence away. A box that writes any niche in minutes cannot
-   be promised by then: no paid run can be tested before 1 January, and the launch audit already holds the tool
-   back.
+   said 8 reading it alone, can be sold that day. LNG is the nearest: 7 and 8 alone, with four named mends. A box
+   that writes any niche in minutes cannot be promised by then: no paid run can be tested before 1 January, and the
+   launch audit already holds the tool back.
 
-What this gives up: a fixed price near a dollar a run, and the same layout every time. What I am not sure of: a
-score moves about a point with what is read beside it (the tool's renewable gas report had 7 and 7 read alone, and
-6, 5 and 6 beside a better one), so the 8s should be confirmed by a reader who sees the report alone. Four niches
-are four niches. And an agent's cost varies more than a pipeline's: the two measured differ by more than two to one.
+What this gives up: a fixed price near a dollar a run, and the same layout every time. What I am not sure of:
+whether the last point, from 7 to 8, comes from one more pass (the reader's finds mended, then a new reader) or
+needs the store's search mended first; I think the second, and it is not tested here. Four niches are four niches,
+and none was one of the tool's weakest. And an agent's cost varies more than a pipeline's: the two measured differ
+by more than two to one.
 
 ## B. The investor's five minutes
 
