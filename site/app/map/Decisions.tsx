@@ -5,6 +5,7 @@
 // edited on other branches), and is drawn with the same marks, so a test reads it as it reads the others. Words only:
 // no figure of the page reads it. docs/methods/map.md, section 14, carries the same list;
 // tests/test_session7601_map.py holds the two to one list.
+import { InternalOnly } from "@/components/Internal";
 import { Tip } from "@/components/tool/ToolPage";
 
 export type MapDecision = { key: string; text: string; session: string; def: string; source: string };
@@ -21,7 +22,7 @@ export const MAP_DECISIONS: MapDecision[] = [
   { key: "not-withdrawn", session: "sessions 16 and 167",
     text: "A queue position is on the map while it is not withdrawn: active, suspended, completed, or with no status stated. A completed position may be a unit the inventory already lists.",
     def: "Withdrawn positions are left out.",
-    source: "The table energy_projects, its standard status; the first version of the map (session 16)." },
+    source: "The table energy_projects, its standard status; the first version of the map." },
   { key: "queues-drawn", session: "sessions 159, 167 and 11405",
     text: "The queue positions drawn are ERCOT's, SPP's and CAISO's. MISO's, NYISO's and ISO-NE's are held back, counted and not drawn, and no queue of PJM is held.",
     def: "Three queues.",
@@ -71,7 +72,7 @@ export function MapDecisions() {
             <Tip id={`decision-map-${d.key}`} label="this choice's default and source">
               <span className="block" data-decision-default={d.key}><strong>Default:</strong> {d.def}</span>
               <span className="block" data-decision-source={d.key}><strong>Source:</strong> {d.source}</span>
-              <span className="block" data-decision-session={d.key}><strong>Made in:</strong> {d.session}.</span>
+              <span className="block" data-decision-session={d.key}><InternalOnly><strong>Made in:</strong> {d.session}.</InternalOnly></span>
             </Tip>
           </li>
         ))}

@@ -357,7 +357,7 @@ export function Country({ q, index, fileOf, forecast = false }: { q: Q; index: I
         <>
           <ToolSection title="Demand by day" id="by-day"
             note={<><Hint words="What is drawn" why="For each local day of the place: the highest hour of the day's used hours, and the day's average, which is the day's demand in MWh over the hours used (a day of 23 or 25 hours when the clocks change). A day's demand is held only when all its hours are used; a day that is not held is a break in the line, never a filled point. Demand is the load the grid served: during rotating outages, what customers could not draw is not in it, so a day of load shed reads below what was wanted (docs/methods/events.md). Point at a chart for a day's figures, or switch it to a table." />{" "}
-              <Hint words="Days drawn" why={`Every day the files hold, or the days of one year: the list "Days drawn" above. Default: every day held, this page's own choice (session 8420). The table under the charts counts the days drawn. Shown now: ${days === "all" ? "every day held" : days}.`} /></>}>
+              <Hint words="Days drawn" why={`Every day the files hold, or the days of one year: the list "Days drawn" above. Default: every day held, this page's own choice. The table under the charts counts the days drawn. Shown now: ${days === "all" ? "every day held" : days}.`} /></>}>
             <div className={cols}>
               {slots.map((s) => {
                 const peak = s.state === "drawn" ? dailyPoints(s.file!.daily, "peak", days, s.file!.tz) : [], avg = s.state === "drawn" ? dailyPoints(s.file!.daily, "average", days, s.file!.tz) : [];
@@ -389,7 +389,7 @@ export function Country({ q, index, fileOf, forecast = false }: { q: Q; index: I
               <div className="mt-6" data-cd-newest="1">
                 <h3 className="mb-1 text-base">The newest days</h3>
                 <ToolTable minWidth={slots.length > 1 ? 620 : 420} caption={`The newest ${NEWEST_DAYS} days the files hold, for each place`}
-                  head={[<Head key="d" mark="newday" words="Day" why={`The newest ${NEWEST_DAYS} local days the files hold, newest first. Default: ${NEWEST_DAYS} days, this page's own choice (session 8420); every day is in the chart above and in the file. EIA's hourly values are revised after they are first filed, and the file holds them as they stood when it was built (docs/methods/eia930_all_demand.md).`} />,
+                  head={[<Head key="d" mark="newday" words="Day" why={`The newest ${NEWEST_DAYS} local days the files hold, newest first. Default: ${NEWEST_DAYS} days, this page's own choice; every day is in the chart above and in the file. EIA's hourly values are revised after they are first filed, and the file holds them as they stood when it was built (docs/methods/eia930_all_demand.md).`} />,
                     ...slots.flatMap((s) => [
                       <Head key={`${s.mark}g`} mark={`new-${s.mark}-gwh`} words={`${s.name}: demand, GWh`} why={`${s.name}: the day's demand, held only when every hour of the day is used.`} />,
                       <Head key={`${s.mark}m`} mark={`new-${s.mark}-mw`} words={`${s.name}: highest hour, MW`} why={`${s.name}: the highest of the day's used hours. Hover a figure for when it was.`} />])]}

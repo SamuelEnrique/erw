@@ -1,6 +1,7 @@
 // Energy Research Warehouse (ERW) site, session 8014 (chain 581, part C): the decisions of the curtailment tool's "Where
 // and when" view, in the form of the states page's (app/states/Decisions.tsx). docs/methods/where_when.md,
 // "Decisions (session 8014)", carries the same list; tests/test_session8014_where_when.py holds the two to one list.
+import { InternalOnly } from "@/components/Internal";
 import { Tip } from "@/components/tool/ToolPage";
 
 export type WhereDecision = { key: string; text: string; session: string; def: string; source: string };
@@ -51,7 +52,7 @@ export function WhereWhenDecisions() {
             <Tip id={`decision-where-when-${d.key}`} label="this choice's default and source">
               <span className="block" data-decision-default={d.key}><strong>Default:</strong> {d.def}</span>
               <span className="block" data-decision-source={d.key}><strong>Source:</strong> {d.source}</span>
-              <span className="block" data-decision-session={d.key}><strong>Made in:</strong> {d.session}.</span>
+              <span className="block" data-decision-session={d.key}><InternalOnly><strong>Made in:</strong> {d.session}.</InternalOnly></span>
             </Tip>
           </li>
         ))}

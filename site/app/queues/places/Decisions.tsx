@@ -1,5 +1,6 @@
 // Energy Research Warehouse (ERW) site, session 8014 (chain 581, part F2): the decisions of "Queues outside the seven
 // grids", in the states page's form. docs/methods/queue_places.md, "Decisions (session 8014)", carries the same list.
+import { InternalOnly } from "@/components/Internal";
 import { Tip } from "@/components/tool/ToolPage";
 
 export type QpDecision = { key: string; text: string; session: string; def: string; source: string };
@@ -27,7 +28,7 @@ export function QueuePlacesDecisions() {
             <Tip id={`decision-queue-places-${d.key}`} label="this choice's default and source">
               <span className="block" data-decision-default={d.key}><strong>Default:</strong> {d.def}</span>
               <span className="block" data-decision-source={d.key}><strong>Source:</strong> {d.source}</span>
-              <span className="block" data-decision-session={d.key}><strong>Made in:</strong> {d.session}.</span>
+              <span className="block" data-decision-session={d.key}><InternalOnly><strong>Made in:</strong> {d.session}.</InternalOnly></span>
             </Tip>
           </li>
         ))}

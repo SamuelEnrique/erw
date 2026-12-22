@@ -222,9 +222,9 @@ class TheSource(unittest.TestCase):
     def test_each_default_is_said_with_whose_choice_it_is(self):
         lib = src("site", "lib", "countrydemand.ts")
         view = src("site", "components", "demand", "Country.tsx")
-        self.assertIn("This page's own choice (session 8420); no publisher's default stands behind it.", lib)
-        self.assertIn("Default: every day held, this page's own choice (session 8420).", view)
-        self.assertIn("this page's own choice (session 8420); every day is in the chart above and in the file.", view)
+        self.assertIn("This page's own choice; no publisher's default stands behind it.", lib)
+        self.assertIn("Default: every day held, this page's own choice.", view)
+        self.assertIn("this page's own choice; every day is in the chart above and in the file.", view)
         self.assertIn("Defaults: the year's energy, in the last whole year held, as the weather view of the seven grids opens.", view)
 
     def test_the_method_note_says_what_the_view_shows(self):

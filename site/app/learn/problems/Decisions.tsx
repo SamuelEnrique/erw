@@ -5,6 +5,7 @@
 // index draws them all. Words only: no figure reads this list, and it is drawn whether or not the tables could be read.
 // docs/methods/problem_sets.md, "The decisions", carries the same list; site/scripts/test-problem-sets-render.mjs holds
 // the two to one list.
+import { InternalOnly } from "@/components/Internal";
 import { Tip } from "@/components/tool/ToolPage";
 import { DECISIONS as REPORT_DECISIONS } from "@/lib/problemsets/a-forecasts-report-card";
 
@@ -119,7 +120,7 @@ export function ProblemDecisions({ slug, waiting }: { slug?: string; waiting?: P
             <Tip id={`decision-problems-${d.key}`} label="this choice's default and source">
               <span className="block" data-decision-default={d.key}><strong>Default:</strong> {d.def}</span>
               <span className="block" data-decision-source={d.key}><strong>Source:</strong> {d.source}</span>
-              <span className="block" data-decision-session={d.key}><strong>Made in:</strong> {d.session}.</span>
+              <span className="block" data-decision-session={d.key}><InternalOnly><strong>Made in:</strong> {d.session}.</InternalOnly></span>
             </Tip>
           </li>
         ))}
