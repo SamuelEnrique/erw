@@ -253,7 +253,7 @@ export default async function Compare({ searchParams }: { searchParams: Promise<
                 <ToolTable minWidth={700} caption={`Hub and zone prices compared, ${market.name.toLowerCase()}, ${when}`}
                   head={["Hub or zone", ...MEASURES.map((m) => (
                     <Link key={m.slug} href={`${href({ ...c, ...keep, sort: m.slug, dir: m.slug === c.sort.slug ? (c.dir === "asc" ? "desc" : "asc") : undefined })}#table`} className="underline" data-sort={m.slug}>
-                      {m.slug === "spread" ? "Spread, 4 hours" : m.slug === "carbon" ? "Grid carbon" : m.slug === "high" ? "Hours above 200" : m.name}{m.slug === c.sort.slug ? (c.dir === "asc" ? " ↑" : " ↓") : ""}
+                      {m.slug === "spread" ? "Spread, 4 hours" : m.slug === "carbon" ? "Grid carbon" : m.slug === "high" ? "Hours above 200, %" : m.slug === "neg" ? `${m.name}, %` : m.name}{m.slug === c.sort.slug ? (c.dir === "asc" ? " ↑" : " ↓") : ""}
                     </Link>)), "Hours held"]}
                   rows={[...rows.map((r) => ({ key: r.entity, cells: [nameCell(r), ...MEASURES.map((m) => cell(r, m)),
                     <span key="h"><N k={`${r.entity}|hours`}>{(c.market === "dam" ? r.dam_hours_held! : r.rtm_hours_held!).toLocaleString("en-US")}</N> of {(c.market === "dam" ? r.dam_hours_in_window! : r.rtm_hours_in_window!).toLocaleString("en-US")}</span>] })),

@@ -4741,7 +4741,7 @@ public_waiting,field_rate_mine,The input rate: changed by you,default,,
 public_waiting,tip_rate_default,The input rate: the default its tip names,5.0,5,0.05
 public_waiting,credit_switch,The federal credit switch,off,,
 public_waiting,chart_cross_label,The chart's crossing label,none,,
-public_waiting,waiting,The line in place of the results,Type a public charger's price on the left to see the results.,,
+public_waiting,waiting,The line in place of the results,Type a public charger's price to see the results.,,
 public_waiting,parents_electricity_at_home,For your parents: Electricity at home,18.16 cents/kWh,18.16,0.005
 public_waiting,parents_src_electricity_at_home,"For your parents: Electricity at home, where it comes from","eia_retail_electricity_prices, eia:retail_price:US:RES, August 2026",,
 public_waiting,parents_gasoline,For your parents: Gasoline,$3.995/gal,3.995,0.0005
@@ -4803,7 +4803,7 @@ public_not_a_number,field_rate_mine,The input rate: changed by you,default,,
 public_not_a_number,tip_rate_default,The input rate: the default its tip names,5.0,5,0.05
 public_not_a_number,credit_switch,The federal credit switch,off,,
 public_not_a_number,chart_cross_label,The chart's crossing label,none,,
-public_not_a_number,waiting,The line in place of the results,Type a public charger's price on the left to see the results.,,
+public_not_a_number,waiting,The line in place of the results,Type a public charger's price to see the results.,,
 public_not_a_number,parents_electricity_at_home,For your parents: Electricity at home,18.16 cents/kWh,18.16,0.005
 public_not_a_number,parents_src_electricity_at_home,"For your parents: Electricity at home, where it comes from","eia_retail_electricity_prices, eia:retail_price:US:RES, August 2026",,
 public_not_a_number,parents_gasoline,For your parents: Gasoline,$3.995/gal,3.995,0.0005

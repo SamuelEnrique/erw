@@ -159,7 +159,7 @@ class TheNetworkWhenTheMapHasNeverBeenOpened(unittest.TestCase):
         for words in (
             '<div ref={box} className="w-full min-w-0 cursor-grab overflow-hidden border border-rule" style={{ height: "min(72vh, 620px)", minHeight: 420 }}',
             'aria-label="A 3D network of the US balancing authorities and their interchange; drag to rotate, scroll to zoom, click a grid for its panel" role="img" />',
-            '"Drag to rotate, scroll to zoom, click a grid; it turns slowly until touched."',
+            '"Drag to rotate, scroll or pinch to zoom, click or tap a grid; it turns slowly until touched."',
             "<span>Sphere: demand (the seven ISOs) or interchange volume (the others)</span>",
             '{batteriesOn && shape === "network" ? <span>Ring: batteries reported for the hour, fuller as they discharge, emptier as they charge.</span> : null}',
             '(["map", "network", "gravity"] as const)',

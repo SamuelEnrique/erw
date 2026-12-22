@@ -33,7 +33,7 @@ const whole = (v: number) => Math.round(v).toLocaleString("en-US");
 const one1 = (v: number) => v.toLocaleString("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 const twh = (v: number) => (v / 1e6).toLocaleString("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 const gw = (v: number) => (v / 1e3).toLocaleString("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
-const pct = (v: number) => `${v.toFixed(1)}%`;
+const pct = (v: number) => `${(Math.abs(v) < 0.05 ? 0 : v).toFixed(1)}%`;  // session 30053: a share just under zero reads 0.0%, not -0.0%
 const cents = (v: number) => `${(v / 10).toFixed(2)}`;
 const bn = (v: number) => `$${(v / 1e9).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} bn`;
 const mt = (v: number) => (v / 1e6).toLocaleString("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 });

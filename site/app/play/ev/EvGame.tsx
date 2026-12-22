@@ -230,7 +230,7 @@ export function EvGame({ states, us, built, start }: { states: StatePrices[]; us
           // session 7536: the line names what is missing; a state without a held price asked for a public charger's price
           <p className="mb-6 text-base" data-ev-waiting>{gas === null || power === null
             ? `The warehouse holds no ${power === null ? "electricity" : "gasoline"} price for ${where}, so the game has no results to show there.`
-            : "Type a public charger's price on the left to see the results."}</p>
+            : "Type a public charger's price to see the results."}</p>
         )}
         <details className="border-b border-rule py-2" data-parents>
           <summary className="cursor-pointer font-serif text-lg text-accent">Every number, for your parents</summary>

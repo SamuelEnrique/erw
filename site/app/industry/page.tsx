@@ -141,7 +141,7 @@ export default async function IndustryPage({ searchParams }: { searchParams: Pro
       />
 
       <HeadlineRow>
-        <HeadlineNumber label="Industrial sector, latest month" value={last ? <Fig v={monthValue(F, "total", last)} src={SRC.monthly} k="h-month" /> : <Fig v={null} src={SRC.monthly} k="h-month" />} unit={F.monthly.unit} note={last ? `${monthWords(last)}: ${F.monthly.labels.total}` : undefined} />
+        <HeadlineNumber label="Industrial sector, latest month" value={last ? <Fig v={monthValue(F, "total", last)} src={SRC.monthly} k="h-month" /> : <Fig v={null} src={SRC.monthly} k="h-month" />} unit={F.monthly.unit} note={last ? `${monthWords(last)}: ${F.monthly.labels.total}. TBtu: trillion British thermal units` : undefined} />
         <HeadlineNumber label={`Industrial sector, ${lastYear ?? "latest whole year"}`} value={<Fig v={lastYear ? yearSum(F, "total", lastYear) : null} src={`The sum of the year's twelve months. ${SRC.monthly}`} k="h-year" />} unit={F.monthly.unit} note="the twelve months summed" />
         <HeadlineNumber label={`Largest manufacturing industry by fuel, ${F.industries.survey_year}`} value={<Fig v={top.total} src={SRC.mecs} k="h-top" />} unit={F.industries.unit.split(" ")[0]} note={`${top.name} (NAICS ${top.naics}), United States: fuel consumption, feedstocks not counted`} />
       </HeadlineRow>
