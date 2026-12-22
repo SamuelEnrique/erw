@@ -874,6 +874,55 @@
    }
   },
   {
+   "date": "2026-09-23",
+   "what": "Investinor, a shareholder of Heimdall Power, reported on 23 September 2026 that the maker of power line sensors took in NOK 79.2 million of new capital in the first half of the year, of which Investinor gave NOK 15.0 million.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "Heimdall Power; Investinor",
+   "sources": [
+    {
+     "url": "https://investinor.no/wp-content/uploads/Investinor-delarsrapport-H1-2026.pdf",
+     "title": "Investinor, half-year report, first half of 2026 (in Norwegian)",
+     "page_age": "",
+     "passages": [
+      "Totalt ble porteføljeselskapene tilført 519,7 millioner kroner i ny kapital, hvorav 110,8 millioner kroner fra Investinor. ... Trondheim 23.09.2026 ... Nedenfor følger en oversikt over alle fondenes oppfølgingsinvesteringer som er gjennomført i første halvår. Fond Selskap Totalt tilført* Investinors andel Kroner Prosent ... Direkte 2013 Heimdall Power AS 79,2 15,0 18,9 %"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_w3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Totalt ble porteføljeselskapene tilført 519,7 millioner kroner i ny kapital, hvorav 110,8 millioner kroner fra Investinor. ... Trondheim 23.09.2026 ... Nedenfor følger en oversikt over alle fondenes oppfølgingsinvesteringer som er gjennomført i første halvår. Fond Selskap Totalt tilført* Investinors andel Kroner Prosent ... Direkte 2013 Heimdall Power AS 79,2 15,0 18,9 %",
+   "checked": {
+    "by": "second reader, tc_w3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-23",
+    "what": "The money was paid in by the end of June 2026.",
+    "pages": [
+     "https://investinor.no/wp-content/uploads/Investinor-delarsrapport-H1-2026.pdf"
+    ],
+    "said": "Totalt ble porteføljeselskapene tilført 519,7 millioner kroner i ny kapital, hvorav 110,8 millioner kroner fra Investinor. ... Trondheim 23.09.2026 ... Nedenfor følger en oversikt over alle fondenes oppfølgingsinvesteringer som er gjennomført i første halvår. Fond Selskap Totalt tilført* Investinors andel Kroner Prosent ... Direkte 2013 Heimdall Power AS 79,2 15,0 18,9 %",
+    "publisher": "Investinor",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_w3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-09-18",
    "what": "The Public Utility Commission of Texas adopted its large load interconnection standards: a large load must sign an intermediate agreement, make disclosures and post security of USD 50,000 per MW before ERCOT studies it.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",

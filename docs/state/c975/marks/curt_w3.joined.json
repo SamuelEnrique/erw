@@ -1,0 +1,26 @@
+{
+ "by": "second reader, curt_w3",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.round": {
+   "mark": "right",
+   "why": "The table's first money column is the total put into the company (79.2), the second Investinor's own share (15.0, 18.9%), for the first half of 2026. The section's total of 519.7 million, which the page calls new capital, only adds up with Heimdall's 79.2 in it. The page does not say shares or loan, nor whether it was one closing. The company's own news page to 15 December 2026 names no later round."
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": "Both steps were ahead on 8 July 2026. Looked for a later page on the seller's, the buyer's and news pages: none found that says whether deliveries began."
+  },
+  "e2": {
+   "mark": "right",
+   "why": "Page signed in Trondheim on 23.09.2026; 79.2 in all, 15.0 from Investinor, which holds 18.8%. The date is the board's signing of the report."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": "The table lists follow-on investments carried out in the first half of 2026, so by 30 June. No later change found on the company's or the investor's pages."
+  }
+ }
+}

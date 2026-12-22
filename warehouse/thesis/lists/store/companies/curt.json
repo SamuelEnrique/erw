@@ -2137,22 +2137,22 @@
     "as": "investors"
    },
    "round": {
-    "value": "Series B, USD 25 million",
+    "value": "new capital in the first half of 2026, series not named, NOK 79.2 million",
     "pages": [
-     "https://www.heimdallpower.com/news/heimdall-power-raises-25-million-usd-series-b-to-accelerate-power-grid-optimization-globally"
+     "https://investinor.no/wp-content/uploads/Investinor-delarsrapport-H1-2026.pdf"
     ],
-    "said": "July 16, 2024 ... today announced a $25 million USD capital raise in a Series B financing. The round was co-led by the international energy company Orlen, Nordic cleantech fund NRP Zero, and the Steinsvik Family Office. Existing shareholders, including Investinor, Eviny, Hafslund, Lyse, and Sarsia Seed, participated in the round",
-    "publisher": "Heimdall Power",
+    "said": "Totalt ble porteføljeselskapene tilført 519,7 millioner kroner i ny kapital, hvorav 110,8 millioner kroner fra Investinor. ... Trondheim 23.09.2026 ... Nedenfor følger en oversikt over alle fondenes oppfølgingsinvesteringer som er gjennomført i første halvår. Fond Selskap Totalt tilført* Investinors andel Kroner Prosent ... Direkte 2013 Heimdall Power AS 79,2 15,0 18,9 %",
+    "publisher": "Investinor",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v10",
+     "by": "second reader, curt_w3",
      "day": "2026-12-22"
     },
-    "date": "2024-07-16",
-    "kind": "Series B",
-    "amount": "USD 25 million",
-    "investors": "Orlen, NRP Zero and the Steinsvik Family Office (co-leads)",
-    "class": "equity round"
+    "date": "2026",
+    "kind": "new capital in the first half of 2026, series not named",
+    "amount": "NOK 79.2 million",
+    "investors": "Investinor, the Norwegian state's investment company, with NOK 15.0 million (18.9%); the others are not named",
+    "class": "investment"
    },
    "gaps": [],
    "leads": [],

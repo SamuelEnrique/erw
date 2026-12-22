@@ -1558,6 +1558,55 @@
    }
   },
   {
+   "date": "2026-09-23",
+   "what": "Investinor, a shareholder of Heimdall Power, reported on 23 September 2026 that the maker of power line sensors took in NOK 79.2 million of new capital in the first half of the year, of which Investinor gave NOK 15.0 million.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "Heimdall Power; Investinor",
+   "sources": [
+    {
+     "url": "https://investinor.no/wp-content/uploads/Investinor-delarsrapport-H1-2026.pdf",
+     "title": "Investinor, half-year report, first half of 2026 (in Norwegian)",
+     "page_age": "",
+     "passages": [
+      "Totalt ble porteføljeselskapene tilført 519,7 millioner kroner i ny kapital, hvorav 110,8 millioner kroner fra Investinor. ... Trondheim 23.09.2026 ... Nedenfor følger en oversikt over alle fondenes oppfølgingsinvesteringer som er gjennomført i første halvår. Fond Selskap Totalt tilført* Investinors andel Kroner Prosent ... Direkte 2013 Heimdall Power AS 79,2 15,0 18,9 %"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_w3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Totalt ble porteføljeselskapene tilført 519,7 millioner kroner i ny kapital, hvorav 110,8 millioner kroner fra Investinor. ... Trondheim 23.09.2026 ... Nedenfor følger en oversikt over alle fondenes oppfølgingsinvesteringer som er gjennomført i første halvår. Fond Selskap Totalt tilført* Investinors andel Kroner Prosent ... Direkte 2013 Heimdall Power AS 79,2 15,0 18,9 %",
+   "checked": {
+    "by": "second reader, curt_w3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-23",
+    "what": "The money was paid in by the end of June 2026.",
+    "pages": [
+     "https://investinor.no/wp-content/uploads/Investinor-delarsrapport-H1-2026.pdf"
+    ],
+    "said": "Totalt ble porteføljeselskapene tilført 519,7 millioner kroner i ny kapital, hvorav 110,8 millioner kroner fra Investinor. ... Trondheim 23.09.2026 ... Nedenfor følger en oversikt over alle fondenes oppfølgingsinvesteringer som er gjennomført i første halvår. Fond Selskap Totalt tilført* Investinors andel Kroner Prosent ... Direkte 2013 Heimdall Power AS 79,2 15,0 18,9 %",
+    "publisher": "Investinor",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_w3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-09-17",
    "what": "NV Energy signed to join CAISO's Extended Day-Ahead Market in 2028, the 9th Western energy provider to commit; the Los Angeles Department of Water and Power, the Balancing Authority of Northern California, Public Service Company of New Mexico and Turlock Irrigation District join before it, in 2027.",
    "kind": "market design or grid operator's rule",
@@ -2813,7 +2862,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_w2",
+      "by": "second reader, curt_w3",
       "day": "2026-12-22"
      }
     }
@@ -2825,11 +2874,23 @@
    "read": "2026-12-22",
    "said": "announced they have signed a Power Purchase Agreement (PPA) for 600 megawatts (MW) of SunZia. ... SRP will receive 400 MW of energy beginning this fall and will increase its allocation to 600 MW by summer of 2027.",
    "checked": {
-    "by": "second reader, curt_w2",
+    "by": "second reader, curt_w3",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "still open",
+    "date": "2026-07-08",
+    "what": "On 8 July 2026 both steps were still ahead: 400 MW from the fall of 2026 and 600 MW by the summer of 2027. No later page read says whether the first deliveries have begun.",
+    "pages": [
+     "https://patternenergy.com/salt-river-project-to-add-600-mw-of-wind-energy-to-arizona-grid-from-pattern-energys-sunzia-project/"
+    ],
+    "said": "SRP will receive 400 MW of energy beginning this fall and will increase its allocation to 600 MW by summer of 2027.",
+    "publisher": "Pattern Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_w3",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -5381,7 +5442,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-07-08 Pattern Energy agreed to sell 600 MW of its: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): Bonneville's 16 March 2026 proposed decision is missing (curt_try5 a)",
   "missing or stale (a reader's lead): Record April and May 2026 curtailment is not told (curt_try5 a)",
   "missing or stale (a reader's lead): ROWE loan guarantee told only to the request, not FERC's August acceptance (curt_try5 a)",

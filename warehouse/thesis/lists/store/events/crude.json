@@ -1153,7 +1153,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, crude_w1",
+      "by": "second reader, crude_w3",
       "day": "2026-12-22"
      }
     }
@@ -1165,11 +1165,23 @@
    "read": "2026-12-22",
    "said": "DOE's latest awards of more than 40 million barrels complete our commitment to release 172 million barrels from the Strategic Petroleum Reserve ... we have secured the return of more than 216 million barrels to the Reserve beginning early next year",
    "checked": {
-    "by": "second reader, crude_w1",
+    "by": "second reader, crude_w3",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "still open",
+    "date": "2026-12-11",
+    "what": "The reserve held 263,108 thousand barrels of crude oil on 11 December 2026, against 413,219 thousand on 26 December 2025, by the Energy Information Administration's weekly count.",
+    "pages": [
+     "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCSSTUS1&f=W"
+    ],
+    "said": "2025-Dec 12/05 411,922 12/12 412,171 12/19 412,971 12/26 413,219 ... 2026-Dec 12/04 267,072 12/11 263,108",
+    "publisher": "US Energy Information Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_w3",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -3441,7 +3453,5 @@
  "leads": [],
  "left_out": [],
  "passes": [],
- "gaps": [
-  "2026-10-29 The Energy Department awarded contracts for more than 40: told once, and no later held line says where it stands"
- ]
+ "gaps": []
 }
