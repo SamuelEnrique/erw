@@ -6,6 +6,7 @@ Writes site/data/design985/infra.json:
   fleet     battery MW and MWh operating at each month's end, by grid (storage_buildout_monthly, from EIA-860M)
   day       the average MW of each hour of the day, month by month, what the batteries gave (+) and took (-): Texas from EIA-930
             (eia930_all_storage), California from CAISO (caiso_battery_storage). Standard time. A month is kept when 95 percent of its hours are held
+            and the batteries took in at least what they gave back
   waste     California's wind and solar curtailed by hour of the day, each year (site/data/curtailment_profile.json), and the share
             curtailed each month, California and SPP (site/data/curtailment/shares.json)
   queue     what became of the requests that entered each year, by grid and technology (site/data/queues.json, from Berkeley Lab)
@@ -65,7 +66,13 @@ def day(name, entity, variables, off):
         by = collections.defaultdict(list)
         for (_, k), v in h.items():
             by[k].append(sum(v) / len(v))
-        out[m] = [round(sum(by[k]) / len(by[k]), 1) for k in range(24)]
+        v = [round(sum(by[k]) / len(by[k]), 1) for k in range(24)]
+        # a battery takes in more than it gives back: a month that shows less has no charging in it (EIA-930 for Texas before
+        # 15 December 2025, docs/methods/eia930_all_storage.md), and its zero hours are not idle batteries
+        if sum(v) > 0:
+            print("  left out", entity, m, "no charging in the series")
+            continue
+        out[m] = v
     a = list(out)
     print("day", entity, a[0], a[-1], len(a), [round(x) for x in out[a[-1]]])
     return out

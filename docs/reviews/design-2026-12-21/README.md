@@ -212,14 +212,14 @@ What the audit found on today's page: 56,772.20 MW to the hundredth, tables cut 
 | | A, "Who has the batteries?" | B, "The night shift." |
 |---|---|---|
 | First screen | Eight places in order, with Texas first by power | The average day of Texas's batteries: filling below the line, giving back above it |
-| The motion is | The fleet growing month by month since January 2015 | The same day growing month by month since December 2024 |
+| The motion is | The fleet growing month by month since January 2015 | The same day growing month by month, January to October 2026 |
 | Pictures | [1280](storage-a_1280.png), [390](storage-a_390.png), [film](storage-a.mp4) | [1280](storage-b_1280.png), [390](storage-b_390.png), [film](storage-b.mp4) |
 | Strong at | One switch, MW to MWh, moves the lead from Texas to California, which most readers do not expect | Shows what a battery is for without a word of explanation |
-| Weak at | A bar chart of eight rows, five of them small | Texas and California only; California's record here starts in September 2025 |
+| Weak at | A bar chart of eight rows, five of them small | Texas and California only, ten months of the first and fourteen of the second |
 
 **Recommendation: A, with B as its second figure.** The page is asked "how much and where" first.
 
-Figures: `storage_buildout_monthly` (EIA-860M of October 2026), `eia930_all_storage` (Texas) and `caiso_battery_storage` (California), through `docs/state/c985/tools/design_infra_data.py`. The eight places add to the US total, 56,772.2 MW. "Would last about 1.7 hours" is MWh over MW, the page's own division, and reads a little low where a plant does not report its MWh. Months under 95 percent of their hours are left out: Texas November 2024, December 2025 and November 2026; California August 2025 and November 2026.
+Figures: `storage_buildout_monthly` (EIA-860M of October 2026), `eia930_all_storage` (Texas) and `caiso_battery_storage` (California), through `docs/state/c985/tools/design_infra_data.py`. The eight places add to the US total, 56,772.2 MW. "Would last about 1.7 hours" is MWh over MW, the page's own division, and reads a little low where a plant does not report its MWh. Months under 95 percent of their hours are left out: Texas November 2024, December 2025 and November 2026; California August 2025 and November 2026. **Texas before December 2025 is left out too:** EIA-930 carried only what those batteries gave, not what they took (`docs/methods/eia930_all_storage.md`), so a drawing of it shows batteries that never charge. The first version of this direction, pushed as `edee45f29`, drew those months; its film and pictures are replaced.
 
 ## Curtailment, two directions (session 33010)
 
@@ -252,6 +252,54 @@ What the audit found on today's page: all three charts are cut at about 2013 on 
 **Recommendation: A, with B under it.** Both have the same two choosers (where, and what kind of plant) and refuse a group too small to speak for.
 
 Figures: `site/data/queues.json`, the page's own file, from Berkeley Lab's Queued Up, copied. The shares of 18.78, 70.89 and 10.33 percent are rounded to whole squares that add to a hundred.
+
+## Policy, two directions (session 33012)
+
+What the audit found on today's page: it opens on a view that may not be shown ("license needed"), the charts ignore the filter, and the table is cut on a phone. Both directions open on what can be shown, and in both the choice moves the sentence, the drawing and the list together.
+
+| | A, "What is due." | B, "The paper trail." |
+|---|---|---|
+| First screen | The next sixty days, a square for every date an agency has set | Who wrote how much on energy, month by month |
+| The motion is | The days arriving in order, and the count with them | The months arriving in order |
+| Pictures | [1280](policy-a_1280.png), [390](policy-a_390.png), [film](policy-a.mp4) | [1280](policy-b_1280.png), [390](policy-b_390.png), [film](policy-b.mp4) |
+| Strong at | The one thing a reader can act on, each date with the sentence that sets it | The shape of the whole record, and the newest papers of any month |
+| Weak at | It goes stale in a day if the file is not rebuilt | Counts paper, not weight: a rule and a meeting notice are one square each |
+
+**Recommendation: A, with B as its second tab.**
+
+Figures: `site/data/policy/monitor.json`, the page's own public file, as built on 21 December. Kept: the 1,630 of 1,639 records whose source is a government address. A date ahead is kept only when its own sentence names the day: 297 are. No model-written summary or score is shown. In B a record sits in the month of its latest document, so an old month holds what has gone quiet since; the note says so.
+
+## Map, two directions (session 33013)
+
+What the audit found on today's page: no map on the first screen at either width, and on a phone a thumb-high strip after about twenty figures. Both directions put the map first.
+
+| | A, "Every plant still running." | B, "What is coming." |
+|---|---|---|
+| First screen | Every operating unit in the order it opened, beside the capacity of each kind | Every unit not open yet, in the year its owner gives, beside the six states with the most |
+| The motion is | 1920 to 2026, one year at a time | 2026 to 2039, one year at a time |
+| Pictures | [1280](map-a_1280.png), [390](map-a_390.png), [film](map-a.mp4) | [1280](map-b_1280.png), [390](map-b_390.png), [film](map-b.mp4) |
+| Strong at | A century of building in ten seconds, and one kind of plant at a time | The question a site buyer or a neighbour asks first |
+| Weak at | Closed plants are missing, so early years show what lasted, not what there was | Owners' dates slip, and some plans are dropped |
+
+**Recommendation: A as the opening, with B one switch away.** Neither replaces the finder: clicking one plant, and everything near an address, stay on the full map.
+
+Figures: `site/data/map_v2.json` (EIA-860M of October 2026) through `docs/state/c985/tools/design_map_data.mjs`: 28,780 operating units, 1,428,117.4 MW, as on the page; 98,449.6 MW under construction and 190,057.1 MW planned. 231 units, 6,496.5 MW, lie where the projection does not reach and are not drawn; A's figures leave them out, B's totals and states keep them. The 278 datacenters and the queues are not used: the first are held.
+
+## Companies, two directions (session 33014)
+
+What the audit found on today's page: "Footprint MW" ranks the table and is never explained, its parts do not add up in the row, and every MW column is off the screen on a phone.
+
+| | A, "Half of it." | B, "Look one up." |
+|---|---|---|
+| First screen | All operating capacity as one field; the 85 largest companies cover half | One company and four numbers: runs, owns in others' plants, is building or planning, has asked Texas to connect |
+| The motion is | The companies laid in one by one, largest first, to scale | Five large companies in turn, until the reader types a name |
+| Pictures | [1280](firm-a_1280.png), [390](firm-a_390.png), [film](firm-a.mp4) | [1280](firm-b_1280.png), [390](firm-b_390.png), [film](firm-b.mp4) |
+| Strong at | A fact worth repeating, drawn exactly | Drops "footprint" and shows its parts, which are not added |
+| Weak at | Not a tool: it answers one question | Holds 293 companies here, not the 12,708 of the directory |
+
+**Recommendation: B as the page, with A's sentence and field above it.**
+
+Figures: `site/data/companies/index.json`, the page's own public file. The 85 of 6,087 is worked out here from its operating MW (716,593.8 of 1,428,117.4). A company is an operator as EIA names it, so sister companies count apart, and the holding companies behind them would be fewer.
 
 ## What was checked on every page
 

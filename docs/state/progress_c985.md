@@ -49,3 +49,4 @@ Go on from the last line below.
 - 12:40 UTC (s33006, s33007): Batteries (bat-a, bat-b) and Generators (gen-a, gen-b), pictures, films and README sections; next the price board, then Storage, Curtailment, Queues, Policy, Map, Companies, Games.
 - 12:50 UTC (s33008): the price board, two directions (board-a, board-b), pictures, films and README section; next Storage, Curtailment, Queues, Policy, Map, Companies, Games.
 - 13:09 UTC (s33009 to s33011): Storage (storage-a, storage-b), Curtailment (waste-a, waste-b) and Queues (queue-a, queue-b), pictures, films and README sections; next Policy, Map, Companies, Games.
+- 13:33 UTC (s33012 to s33014): Policy (policy-a, policy-b), Map (map-a, map-b) and Companies (firm-a, firm-b), pictures, films and README sections; next the two games, then Home and About as the audit lists them.
