@@ -6,14 +6,16 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 ## If this window stops here (kept current)
 
 0. Live, each with 0 differences in 29 pages: landings 1 to 17 (the last at 12:17 UTC, 22 December).
-0b. **In order after 16:15 UTC on 22 December, once GitHub's daily run has pushed:** 18 to 26 (gated clean),
-   then 27 to 59, the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land59` holds the commits of all; each is gated
-   in its turn from its own branch (`task/c970-land-27` to `-59` on the data machine; the session numbers are below).
+0b. **In order: 18 to 59,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land59` holds the
+   commits of all. A gate reads one tree, and GitHub's daily push changes main's, so a gate made before the push of a day is made again after
+   it (18 to 27 were clean at midday on 22 December, on the tree before that day's push). One is gated while the one before it lands. Each is
+   gated from its own branch (`task/c970-land-18` to `-59` on the data machine; the session numbers are below).
 1. The steps are scripts (`runs/c970/` on the data machine): `cycle.sh <gated N>` lands N; `both.sh <N> - 560` waits, takes the after snapshot and
    compares; `next_gate.sh <gated N> <next X>` merges N into X, pushes X and starts its gate. Each stops at the first thing not clean.
 2. After it, on the main that holds the daily run's push: the lines of `energy_projects` in `coverage.csv`, `docs/coverage.md`,
    `sources.csv` and `redivis_uploads.csv` (kept in `runs/c970/ep_meta/` on the data machine; the builders write them again).
-3. `python warehouse/metadata/build_status.py --gate` after GitHub's run of 14:00 UTC, 22 December: it should exit 0, by 27 December at the latest.
+3. **The health gate is open** since GitHub's run of 22 December (0 failed tables; `python warehouse/metadata/build_status.py --gate`
+   exit 0 at 18:09 UTC). Look again after each day's push, about 18:10 UTC.
 4. `warehouse/thesis/warehouse_catalog.csv.gz` (`runs/c905/dump_catalog.py`).
 5. The oil reserve (Part 1, item 1) on or after 23 December.
 
@@ -259,3 +261,12 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   page. Question 5 of the review page.
 - Eleven older tests fail where `site/node_modules` exists and skip in the gate, where it does not yet (sessions 148, 7534, 8901, 7601,
   14101, 17030, `test_audit_prices_5`, two of 8410, two of 8430). Each fails on `main` too: pinned figures of older page files. To mend in a landing of their own.
+- 18:09 **Part B done: the health gate is open.** GitHub's run of 22 December pushed at 18:08, "failed: none";
+  `build_status.py --gate` exits 0. The four tables are green, five days before 27 December.
+- 18:16 Main's push merged into 18 and carried up to 59. One file differed each time a landing had written it: the
+  catalogue in `package/llms.txt`, a generated list, built again from the merged lists (landings 26 and 27). The chain's own
+  tests on the merged top: 205 pass, 2 skip.
+- 18:22 The live pages read again for blocks that have stopped: none new. Two were looked into. CAISO's notices end on 8 October because
+  CAISO's own report was last revised on 9 October (read on 20 December). The peak premium's "computed on 12 December" was the
+  repository's list, eight days behind until 21 December; the table itself was built on 20 December.
+- 18:40 Landing 18's gate on the new main: clean. Pushed 18:42.
