@@ -1007,6 +1007,104 @@
    }
   },
   {
+   "date": "2026-11-16",
+   "what": "Soluna Holdings raised USD 170.1 million from January to September 2026 by selling new shares. The money paid for the Briscoe Wind Farm, work on its sites, the shares its partners held in two of them and USD 40.5 million of debt.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Soluna Holdings; H.C. Wainwright; YA II PN (Yorkville)",
+   "sources": [
+    {
+     "url": "https://www.solunacomputing.com/news/q3-2026-results/",
+     "title": "Soluna Reports Q3'26 Results",
+     "page_age": "",
+     "passages": [
+      "The $170.1 million raised year-to-date through the ATM and SEPA funded the Briscoe Wind acquisition, project capex, buyouts of the JV partners at Dorothy 1A and 1B, and $40.5 million of debt repayments"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The $170.1 million raised year-to-date through the ATM and SEPA funded the Briscoe Wind acquisition, project capex, buyouts of the JV partners at Dorothy 1A and 1B, and $40.5 million of debt repayments",
+   "checked": {
+    "by": "second reader, curt 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-17",
+    "what": "It may sell up to USD 250 million of shares to one investor under a standing agreement. The share price was USD 0.35 on 4 December 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/64463/000149315226057215/form424b3.htm"
+    ],
+    "said": "On December 4, 2026, the last reported sale price of our Common Stock as reported on Nasdaq was $0.35 per share. ... the Company has the right to issue and sell to the Selling Holder, from time to time, and the Selling Holder agreed to purchase from the Company, up to $250 million of the Company’s shares of Common Stock",
+    "publisher": "Soluna Holdings",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-16",
+   "what": "Soluna Holdings lost USD 66,849 thousand in January to September 2026, its shareholders' part, against USD 38,894 thousand a year before.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Soluna Holdings",
+   "sources": [
+    {
+     "url": "https://www.solunacomputing.com/news/q3-2026-results/",
+     "title": "Soluna Reports Q3'26 Results",
+     "page_age": "",
+     "passages": [
+      "Net loss attributable to Soluna Holdings, Inc. $ (28,674) $ (23,956) $ (66,849) $ (38,894)"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Net loss attributable to Soluna Holdings, Inc. $ (28,674) $ (23,956) $ (66,849) $ (38,894)",
+   "checked": {
+    "by": "second reader, curt 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-16",
+    "what": "Its shares outstanding rose from 102,531,089 at the end of 2025 to 256,182,519 at the end of September 2026.",
+    "pages": [
+     "https://www.solunacomputing.com/news/q3-2026-results/"
+    ],
+    "said": "256,387,010 shares issued and 256,182,519 shares outstanding as of September 30, 2026 and 102,617,684 shares issued and 102,531,089 shares outstanding as of December 31, 2025",
+    "publisher": "Soluna Holdings",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-11-13",
    "what": "Black Hills Corporation closed its all-stock merger with NorthWestern Energy Group and took the name Bright Horizon Energy Corporation.",
    "kind": "acquisition or merger",
@@ -2098,7 +2196,7 @@
   },
   {
    "date": "2026-10",
-   "what": "Berkeley Lab put the share of solar output curtailed in 2025 at 6.9% in Texas's ERCOT market and 3.8% in CAISO, though solar supplies 13% of ERCOT's power and 33% of CAISO's.",
+   "what": "Berkeley Lab put the share of solar output curtailed in 2025 at 6.9% in Texas's ERCOT market and 3.8% in CAISO. It divides by all solar production, that of small distributed systems such as rooftops included, so the shares are lower than those of the large plants alone, and are not comparable with a share of plant output.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "Lawrence Berkeley National Laboratory",
@@ -2108,13 +2206,13 @@
      "title": "Utility-Scale Solar, 2026 Edition",
      "page_age": "",
      "passages": [
-      "the rate of solar curtailment stayed mostly stable in 2025 and is highest in ERCOT (6.9%) compared with CAISO (3.8%) ... even though solar’s penetration rate is far lower in ERCOT (13%) than in CAISO (33%)."
+      "the rate of solar curtailment stayed mostly stable in 2025 and is highest in ERCOT (6.9%) compared with CAISO (3.8%) ... The data shows ISO-wide solar curtailment relative to total solar production ... (sum of utility-scale and distributed solar)"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt 1",
+      "by": "second reader, curt 4",
       "day": "2026-12-22"
      }
     }
@@ -2124,23 +2222,23 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "the rate of solar curtailment stayed mostly stable in 2025 and is highest in ERCOT (6.9%) compared with CAISO (3.8%) ... even though solar’s penetration rate is far lower in ERCOT (13%) than in CAISO (33%).",
+   "said": "the rate of solar curtailment stayed mostly stable in 2025 and is highest in ERCOT (6.9%) compared with CAISO (3.8%) ... The data shows ISO-wide solar curtailment relative to total solar production ... (sum of utility-scale and distributed solar)",
    "checked": {
-    "by": "second reader, curt 1",
+    "by": "second reader, curt 4",
     "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-10",
-    "what": "About half of the solar power curtailed in Texas in 2025 was in West Texas, down from about two-thirds in 2024, as curtailment spread to the south and north of the state.",
+    "what": "For the value of solar power in Texas, Berkeley Lab takes curtailment plant by plant from the High Sustained Limit that plants report; for CAISO it spreads the operator's own count over the plants.",
     "pages": [
      "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf"
     ],
-    "said": "West Texas accounted for approximately half of modeled plant-level curtailed energy in 2025, down from about two-thirds in 2024 as curtailment became more geographically dispersed across the South and North zones.",
+    "said": "Hourly curtailment data is either derived from plant-level reports (ERCOT: High Sustained Limit - MW) or allocated from ISO-level reports (CAISO and SPP).",
     "publisher": "Lawrence Berkeley National Laboratory",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt 1",
+     "by": "second reader, curt 4",
      "day": "2026-12-22"
     }
    }
@@ -2239,6 +2337,104 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, curt 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10",
+   "what": "Berkeley Lab matched what U.S. solar plants earn with what they cost, by the year they opened. After tax credits, the energy and capacity value less the cost came to USD 0 per MWh for plants of 2023 and USD 3 for plants of 2024, on a national average.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Lawrence Berkeley National Laboratory",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf",
+     "title": "Utility-Scale Solar, 2026 Edition",
+     "page_age": "",
+     "passages": [
+      "National average net value (levelized energy + capacity value minus LCOE) for solar standalone rose from $0/MWh for 2023 COD to $3/MWh for 2024 COD projects (after accounting for tax credits)."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "National average net value (levelized energy + capacity value minus LCOE) for solar standalone rose from $0/MWh for 2023 COD to $3/MWh for 2024 COD projects (after accounting for tax credits).",
+   "checked": {
+    "by": "second reader, curt 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10",
+    "what": "It ran from minus USD 34 per MWh to USD 19 by region, and was positive in 13 of 25 areas in 2025.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf"
+    ],
+    "said": "Net value ranges from -$34/MWh in NYISO to $19/MWh in SPP. 13 out of 25 BAs have positive net values in 2025.",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10",
+   "what": "The cost of the batteries built beside U.S. solar plants rose to USD 413 per kWh in 2025, all costs counted, Berkeley Lab reported.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Lawrence Berkeley National Laboratory",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf",
+     "title": "Utility-Scale Solar, 2026 Edition",
+     "page_age": "",
+     "passages": [
+      "All-in battery CapEx increased to $413/kWh in 2025."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "All-in battery CapEx increased to $413/kWh in 2025.",
+   "checked": {
+    "by": "second reader, curt 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10",
+    "what": "The average pairing in 2025 stored 3.4 hours, and 48 new ones were built in the year.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf"
+    ],
+    "said": "Interest in pairing PV with batteries continued to grow in 2025 (48 new projects). ... greater storage:PV capacity ratio (0.67) and duration (3.4h)",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 4",
      "day": "2026-12-22"
     }
    }
@@ -7168,6 +7364,153 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, curt_v12",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2024-05",
+   "what": "ERCOT's independent market monitor reported that full lines cut wind output in Texas by 4.2% in 2023, after 5% in 2022, and close to 3% of solar output in 2023, when solar plants made about 33,733 GWh.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Potomac Economics; ERCOT",
+   "sources": [
+    {
+     "url": "https://www.potomaceconomics.com/wp-content/uploads/2024/05/2023-State-of-the-Market-Report_Final.pdf",
+     "title": "2023 State of the Market Report for the ERCOT Electricity Markets",
+     "page_age": "",
+     "passages": [
+      "The quantity of curtailments implemented to manage congestion decreased slightly from a 5% reduction in wind output in 2022 to a 4.2% reduction in 2023. ... total solar production in 2023 was approximately 33,733 GWh, and close to 3% of that production was curtailed to manage congestion caused by solar resources."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The quantity of curtailments implemented to manage congestion decreased slightly from a 5% reduction in wind output in 2022 to a 4.2% reduction in 2023. ... total solar production in 2023 was approximately 33,733 GWh, and close to 3% of that production was curtailed to manage congestion caused by solar resources.",
+   "checked": {
+    "by": "second reader, curt 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2025-05",
+    "what": "In 2024 more than 4% of wind output and nearly 6% of solar output was curtailed.",
+    "pages": [
+     "https://www.potomaceconomics.com/wp-content/uploads/2025/06/2024-State-of-the-Market-Report.pdf"
+    ],
+    "said": "Wind generation grew by 3.9% from 2023 to 2024, with more than 4% of output curtailed due to congestion. Solar generation grew more sharply, increasing by 62% with nearly 6% of that output curtailed.",
+    "publisher": "ERCOT's independent market monitor (Potomac Economics)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2023-05",
+   "what": "ERCOT's independent market monitor reported that solar plants in Texas made 24,200 GWh in 2022 and that a further 9% was curtailed because of full lines.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Potomac Economics; ERCOT",
+   "sources": [
+    {
+     "url": "https://www.potomaceconomics.com/wp-content/uploads/2023/05/2022-State-of-the-Market-Report_Final_060623.pdf",
+     "title": "2022 State of the Market Report for the ERCOT Electricity Markets",
+     "page_age": "",
+     "passages": [
+      "total solar production in 2022 was 24,200 GWh and an additional 9% was curtailed to manage congestion caused by solar resources."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "total solar production in 2022 was 24,200 GWh and an additional 9% was curtailed to manage congestion caused by solar resources.",
+   "checked": {
+    "by": "second reader, curt 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2024-05",
+    "what": "The share fell to close to 3% in 2023.",
+    "pages": [
+     "https://www.potomaceconomics.com/wp-content/uploads/2024/05/2023-State-of-the-Market-Report_Final.pdf"
+    ],
+    "said": "close to 3% of that production was curtailed to manage congestion caused by solar resources",
+    "publisher": "ERCOT's independent market monitor (Potomac Economics)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2023-02-24",
+   "what": "The contract behind the USD 20.70 per MWh for curtailed wind power is older than Soluna's purchase of the farm. The Briscoe Wind Farm, then owned by others, agreed on 24 February 2023 to sell a growing part of its power to a cooperative, Golden Spread Electric, which pays the ERCOT price for energy and USD 20.70 per MWh for curtailed energy.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "Briscoe Wind Farm; Golden Spread Electric Cooperative",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/64463/000149315226028986/ex99-1.htm",
+     "title": "Briscoe Wind Farm, LLC, audited financial statements, 2025 and 2024",
+     "page_age": "",
+     "passages": [
+      "On February 24, 2023, the Company executed a Power Purchase Agreement (“PPA”) with Golden Spread Electric Cooperative, Inc. ... The customer is invoiced monthly an amount equal to energy multiplied by the variable market rate as published by ERCOT and all curtailed energy multiplied by a rate of $20.70/MWh. ... During 2025 and 2024, the Company derived 71% and 66% of its revenues from its PPA."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "On February 24, 2023, the Company executed a Power Purchase Agreement (“PPA”) with Golden Spread Electric Cooperative, Inc. ... The customer is invoiced monthly an amount equal to energy multiplied by the variable market rate as published by ERCOT and all curtailed energy multiplied by a rate of $20.70/MWh. ... During 2025 and 2024, the Company derived 71% and 66% of its revenues from its PPA.",
+   "checked": {
+    "by": "second reader, curt 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-16",
+    "what": "The cooperative sells the power on, through a second one, to Soluna's Dorothy data centers. Since April 2026 Soluna owns the farm as well.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/64463/000162828026074138/slnh-20260930.htm"
+    ],
+    "said": "Since February 2023, Briscoe has sold electricity under a power purchase agreement (“PPA”) with Golden Spread Electric Cooperative, Inc. (“GSEC”). GSEC resells this electricity to Lighthouse Electric Cooperative, Inc. (“LHEC”), which sells it to the Company’s Project Dorothy data centers",
+    "publisher": "Soluna Holdings",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 4",
      "day": "2026-12-22"
     }
    }
