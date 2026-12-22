@@ -378,15 +378,15 @@
     }
    ],
    "role": {
-    "value": "Is building the Golden Pass LNG export terminal and starting it up. The first of its three production lines (Train 1) made its first LNG on 30 March 2026 and shipped its first cargo on 22 April. The company's report of 1 October 2026 still has Train 1 in commissioning and startup, with one cargo a month from April to June, and Trains 2 and 3 under construction. The terminal may export up to 937 billion cubic feet of gas a year to countries without a free trade agreement with the United States.",
+    "value": "Is starting up the Golden Pass LNG export terminal in Texas. The first of its three trains made its first LNG on 30 March 2026, shipped its first cargo on 22 April and was still being commissioned on 1 October. FERC has let it begin commissioning systems of the second train; building of the second and third goes on. It may export up to 937 billion cubic feet of gas a year to nations without a free trade agreement.",
     "pages": [
      "https://www.energy.gov/sites/default/files/2026-10/DOE%20Semi-Annual%20Report%201012026_Final_Golden%20Pass%20LNG.pdf"
     ],
-    "said": "increasing GPLNG’s approved export volume to 937 billion cubic feet per year (Bcf/yr) of natural gas and amending Golden Pass’s long-term authorization to export LNG to non-free trade countries ... GPLNG has commenced commissioning and startup of Train 1, with first LNG production achieved on March 30, 2026. Construction on Trains 2 and 3 is ongoing. ... The first export of LNG occurred on April 22, 2026 ... Reported Completed Cargoes Month Completed and Reported Cargoes January 0 February 0 March 0 April 1 May 1 June 1",
+    "said": "increasing GPLNG’s approved export volume to 937 billion cubic feet per year (Bcf/yr) of natural gas and amending Golden Pass’s long-term authorization to export LNG to non-free trade countries ... GPLNG has commenced commissioning and startup of Train 1, with first LNG production achieved on March 30, 2026. Construction on Trains 2 and 3 is ongoing. ... The first export of LNG occurred on April 22, 2026 ... Golden Pass received approval from FERC to begin commissioning Train 2 systems.",
     "publisher": "Golden Pass LNG Terminal LLC (report to the US Department of Energy)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v6",
+     "by": "second reader, lng_v10",
      "day": "2026-12-22"
     },
     "as_of": "2026-10-01"
@@ -419,18 +419,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Builds the Rio Grande LNG export terminal near Brownsville, Texas: five trains of about 30 million tonnes a year in all are under construction, with first LNG from Train 1 expected in the second quarter of 2027. It expects up to about 20.8% of the cash from Trains 1 to 3, 40% from Train 4 and 50% from Train 5, more from the last two later.",
+    "value": "Builds Rio Grande LNG near Brownsville, Texas: five trains are under construction, and with a planned sixth the site is to make 36 million tonnes a year. Beside it NextDecade plans RG2, a project of two trains and 12 million tonnes a year. TotalEnergies has agreed to become a 25% partner in the sixth train and in RG2, neither of which is decided.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000062/next-20260930.htm"
+     "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000066/a20261217pressrelease.htm"
     ],
-    "said": "The first five liquefaction trains and related infrastructure (together, “Phase 1”, “Train 4”, and “Train 5”) at the Rio Grande LNG Facility are currently under construction. ... We expect first LNG production from Train 1 at the Rio Grande LNG Facility in the second quarter of 2027 ... five liquefaction trains with a total expected LNG production capacity of 30 MTPA ... we expect to receive up to approximately 20.8% of distributions ... we expect to receive 40% of distributions of available cash generated from Train 4 operations, which will increase to 60% ... we expect to receive 50% of distributions of available cash generated from Train 5 operations, which will increase to 70%",
-    "publisher": "NextDecade Corporation (Form 10-Q)",
+    "said": "RG2, a two-train, 12 million tonnes per annum (MTPA) development project on the western end of the Rio Grande LNG site ... a joint venture for Train 6, in which TotalEnergies would become a 25% equity partner, to enter into a joint venture for RG2, in which TotalEnergies would become a 25% equity partner ... currently delivering the first five trains of Rio Grande LNG ... achieving a positive FID on Train 6 in the second half of 2027 ... over 48 MTPA of potential liquefaction capacity currently under construction or in development, including 36 million tonnes at Rio Grande LNG and 12 million tonnes at RG2",
+    "publisher": "NextDecade Corporation (release filed with the SEC)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v5",
+     "by": "second reader, lng_v10",
      "day": "2026-12-22"
     },
-    "as_of": "2026-10-28"
+    "as_of": "2026-12-17"
    }
   },
   {
@@ -687,52 +687,52 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Plans an LNG export terminal of 31.0 million tonnes a year beside the running Plaquemines terminal in Louisiana. Its FERC and DOE permits are pending and it is not decided.",
+    "value": "Plans an LNG export terminal beside Venture Global's running Plaquemines plant in Louisiana, to start as early as 2029. It has had a permit since 6 May 2026 to export to nations with a free trade agreement. Its permit for other nations and its construction permit from FERC are pending, and no long-term contract was signed by 1 October 2026.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm"
+     "https://www.energy.gov/sites/default/files/2026-10/Plaquemines%20Expansion%20October%202026%20DOE%20Progress%20Report.pdf"
     ],
-    "said": "Our applications with the FERC and DOE proposing a 31.0 mtpa expansion of the Plaquemines Project are pending approval.",
-    "publisher": "Venture Global, Inc. (Form 10-Q)",
+    "said": "On May 6, 2026, DOE/HGEO issued Order No. 5418, authorizing Plaquemines Expansion to export LNG from the Project to nations with which the United States currently has, or in the future will have, an FTA. Plaquemines Expansion’s application for authorization to export LNG from the Project to nations with which the United States does not have such a FTA, but with which trade is not prohibited, is pending in the same proceeding. ... Assuming that the necessary authorizations from FERC and DOE/HGEO are obtained when targeted, Plaquemines Expansion anticipates it will begin initial operation of the Project as early as 2029. ... Plaquemines Expansion has not yet entered into long-term contracts associated with the long-term export of LNG",
+    "publisher": "Plaquemines Expansion, LLC (report to the US Department of Energy)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v5",
+     "by": "second reader, lng_v10",
      "day": "2026-12-22"
     },
-    "as_of": "2026-11-09"
+    "as_of": "2026-10-01"
    }
   },
   {
    "name": "Argent LNG, LLC",
    "status": {
-    "value": "Subsidiary",
+    "value": "Private",
     "pages": [
      "https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf"
     ],
-    "said": "According to Argent LNG, Argent LNG HoldCo LLC (HoldCo), a Delaware limited liability company, is the sole member of Argent LNG.17 Argent LNG adds that Argent LNG Holdings LLC, a Delaware limited liability company (Argent Holdings), owns a controlling equity interest in HoldCo, while Baker Hughes Energy Services LLC, a Delaware limited liability company, owns a minority percentage (5%) of the equity of HoldCo.",
-    "publisher": "US Department of Energy",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, lng_companies",
-     "day": "2026-12-21"
-    }
-   },
-   "owner": {
-    "value": "Jonathan Bass, the sole member of Argent LNG Holdings LLC, which has the controlling interest, and Baker Hughes Energy Services LLC (5%). Both interests are held through Argent LNG HoldCo LLC, the sole member of Argent LNG.",
-    "pages": [
-     "https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf"
-    ],
-    "said": "Argent LNG HoldCo LLC (HoldCo), a Delaware limited liability company, is the sole member of Argent LNG.17 Argent LNG adds that Argent LNG Holdings LLC, a Delaware limited liability company (Argent Holdings), owns a controlling equity interest in HoldCo, while Baker Hughes Energy Services LLC, a Delaware limited liability company, owns a minority percentage (5%) of the equity of HoldCo. ... represents that Jonathan Bass is the sole member of Argent Holdings.",
+    "said": "According to Argent LNG, Argent LNG HoldCo LLC (HoldCo), a Delaware limited liability company, is the sole member of Argent LNG. ... Argent LNG Holdings LLC, a Delaware limited liability company (Argent Holdings), owns a controlling equity interest in HoldCo, while Baker Hughes Energy Services LLC, a Delaware limited liability company, owns a minority percentage (5%) of the equity of HoldCo. ... represents that Jonathan Bass is the sole member of Argent Holdings.",
     "publisher": "US Department of Energy",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v6",
+     "by": "second reader, lng_v10",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Jonathan Bass, who controls it as the sole member of its holding company Argent LNG Holdings LLC, and Baker Hughes Energy Services LLC (5%)",
+    "pages": [
+     "https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf"
+    ],
+    "said": "According to Argent LNG, Argent LNG HoldCo LLC (HoldCo), a Delaware limited liability company, is the sole member of Argent LNG. ... Argent LNG Holdings LLC, a Delaware limited liability company (Argent Holdings), owns a controlling equity interest in HoldCo, while Baker Hughes Energy Services LLC, a Delaware limited liability company, owns a minority percentage (5%) of the equity of HoldCo. ... represents that Jonathan Bass is the sole member of Argent Holdings.",
+    "publisher": "US Department of Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v10",
      "day": "2026-12-22"
     },
     "as": "owner"
    },
    "round": {
     "applies": false,
-    "why": "subsidiary"
+    "why": "closely held"
    },
    "gaps": [],
    "leads": [
@@ -743,18 +743,18 @@
     }
    ],
    "role": {
-    "value": "Plans an LNG export terminal of 25 million tonnes a year at Port Fourchon, Louisiana, the first phase of 12 million.",
+    "value": "Plans an LNG export terminal of about 25 million tonnes a year at Port Fourchon, Louisiana, made of 12 modular liquefaction units. The Department of Energy allowed it on 23 July 2026 to export to nations with a free trade agreement; its request for other nations was left to a later order.",
     "pages": [
-     "https://www.argentlng.com/"
+     "https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf"
     ],
-    "said": "The terminal is structured in two phases, with Phase 1 targeting 12 MTPA and full buildout reaching 25 MTPA.",
-    "publisher": "Argent LNG",
-    "read": "2026-12-21",
+    "said": "or approximately 25 million metric tons per annum (mtpa) of LNG. ... seeks authorization to export domestically produced LNG to FTA countries is being reviewed pursuant to NGA section 3(c)12 and approved in this Order. The portion of the Application that seeks authorization to export domestically produced LNG to non-FTA countries will be reviewed pursuant to NGA section 3(a)13 and addressed in a separate order. ... 12 modular liquefaction units ... Issued in Washington, D.C., on July 23, 2026.",
+    "publisher": "US Department of Energy",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v10",
+     "day": "2026-12-22"
     },
-    "as_of": ""
+    "as_of": "2026-07-23"
    }
   },
   {
@@ -2115,19 +2115,19 @@
     "as": "owner"
    },
    "round": {
-    "value": "investment for development and early construction, whether equity or debt is not said, USD 500 million",
+    "value": "investment for development and early construction, announced subject to closing conditions; whether equity or debt is not said, USD 500 million",
     "pages": [
      "https://www.texaslng.com/companynews/news-and-announcements.html"
     ],
-    "said": "July 13, 2026: ... Glenfarne Group, LLC (“Glenfarne”) today announced a $500 million investment with lead investors being investment funds and accounts managed by global investment firm, HPS Investment Partners, a part of BlackRock. The investment, which is subject to usual and customary conditions, will support the continued development and early construction works of Texas LNG",
+    "said": "Glenfarne Group, LLC (“Glenfarne”) today announced a $500 million investment with lead investors being investment funds and accounts managed by global investment firm, HPS Investment Partners, a part of BlackRock. The investment, which is subject to usual and customary conditions, will support the continued development and early construction works of Texas LNG",
     "publisher": "Texas LNG Brownsville LLC (Glenfarne releases)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v10",
+     "day": "2026-12-22"
     },
     "date": "2026-07-13",
-    "kind": "investment for development and early construction, whether equity or debt is not said",
+    "kind": "investment for development and early construction, announced subject to closing conditions; whether equity or debt is not said",
     "amount": "USD 500 million",
     "investors": "Funds and accounts managed by HPS Investment Partners, part of BlackRock, as lead investors",
     "class": "debt"
@@ -2352,6 +2352,380 @@
      "day": "2026-12-22"
     },
     "as_of": "2025-12-31"
+   }
+  },
+  {
+   "name": "MidOcean Energy",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.uniindia.com/business-wire-india/midocean-concludes-2026-equity-raise-securing-more-than-4-billion-of-equity-commitments-to-accelerat/199542"
+    ],
+    "said": "Among the new investors are the Private Department of Sheikh Mohammed bin Khalid Al Nahyan, Idemitsu Kosan, NYK Line (through Diamond Gas MidOcean), The Arab Energy Fund, Shizuoka Gas and certain Korean institutional investors. ... MidOcean Energy, a pure play LNG company formed and managed by EIG",
+    "publisher": "MidOcean Energy (release, Business Wire India)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v10",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "EIG, which formed and manages it, with Aramco as a minority shareholder",
+    "pages": [
+     "https://www.aramco.com/en/news-media/news/2023/aramco-to-enter-global-lng-business-by-acquiring-stake-in-midocean-energy"
+    ],
+    "said": "has signed definitive agreements to acquire a strategic minority stake in MidOcean Energy for $500 million. MidOcean Energy is a liquefied natural gas (LNG) company formed and managed by EIG ... It is an honor for MidOcean Energy to have Aramco as a key shareholder and strategic partner.",
+    "publisher": "Aramco",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v10",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Equity raise of 2026, commitments closed and pending, more than USD 4 billion",
+    "pages": [
+     "https://www.uniindia.com/business-wire-india/midocean-concludes-2026-equity-raise-securing-more-than-4-billion-of-equity-commitments-to-accelerat/199542"
+    ],
+    "said": "MidOcean Energy (\"MidOcean\" or the \"Company\"), a liquefied natural gas (LNG) company formed and managed by EIG, today announced the conclusion of its 2026 equity capital raise, securing more than $4 billion of closed and pending commitments over the last 12 months ... The capital committed significantly exceeded the Company's original target of $2 billion ... Among the new investors are the Private Department of Sheikh Mohammed bin Khalid Al Nahyan, Idemitsu Kosan, NYK Line (through Diamond Gas MidOcean), The Arab Energy Fund, Shizuoka Gas and certain Korean institutional investors.",
+    "publisher": "MidOcean Energy (release, Business Wire India)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v10",
+     "day": "2026-12-22"
+    },
+    "date": "2026-10-01",
+    "kind": "Equity raise of 2026, commitments closed and pending",
+    "amount": "more than USD 4 billion",
+    "investors": "Private Department of Sheikh Mohammed bin Khalid Al Nahyan, Idemitsu Kosan, NYK Line (through Diamond Gas MidOcean), The Arab Energy Fund, Shizuoka Gas and Korean institutions, beside earlier investors",
+    "class": "investment"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "LNG company formed and managed by EIG, an energy investor, with interests in LNG projects in the United States, Latin America, Canada and Australia.",
+    "pages": [
+     "https://www.uniindia.com/business-wire-india/midocean-concludes-2026-equity-raise-securing-more-than-4-billion-of-equity-commitments-to-accelerat/199542"
+    ],
+    "said": "MidOcean Energy, a pure play LNG company formed and managed by EIG ... MidOcean has established a platform with interests in LNG projects across the US, Latin America, Canada and Australia",
+    "publisher": "MidOcean Energy (release, Business Wire India)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v10",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-10-01"
+   }
+  },
+  {
+   "name": "Baker Hughes Company",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.bakerhughes.com/company/news/baker-hughes-secures-significant-longterm-lifecycle-services-agreement-supporting-nextdecades-rio"
+    ],
+    "said": "Baker Hughes (NASDAQ: BKR), an energy technology company, announced Monday a significant long-term lifecycle services agreement with NextDecade",
+    "publisher": "Baker Hughes Company",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v10",
+     "day": "2026-12-22"
+    },
+    "ticker": "NASDAQ: BKR"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Makes the main liquefaction equipment, gas turbines and compressors, for US LNG plants. It supplied all five trains being built at Rio Grande LNG, about 30 million tonnes a year, and has a contract to maintain gas turbines and compressors there through 2046.",
+    "pages": [
+     "https://www.bakerhughes.com/company/news/baker-hughes-secures-significant-longterm-lifecycle-services-agreement-supporting-nextdecades-rio"
+    ],
+    "said": "Extending through 2046, the agreement includes planned maintenance and repairs for four Frame 7 gas turbines and 12 centrifugal compressors. ... Baker Hughes has supplied the primary liquefaction equipment across all five trains currently under construction. Together, the five trains are expected to deliver approximately 30 MTPA of LNG production capacity",
+    "publisher": "Baker Hughes Company",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v10",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "Technip Energies N.V.",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.ten.com/en/media/press-releases/technip-energies-launches-snaplng-15-honeywell-technologies-and-siemens-energy"
+    ],
+    "said": "Technip Energies (PARIS:TE) today announced SnapLNG™ 1.5, a standardized, fully modular and electrified LNG solution enabled by Honeywell Technologies and Siemens Energy.",
+    "publisher": "Technip Energies",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v10",
+     "day": "2026-12-22"
+    },
+    "ticker": "Euronext Paris: TE"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Designs and builds LNG plants from modules, and is the contractor for engineering and construction of Commonwealth LNG in Louisiana, which is to operate in 2030.",
+    "pages": [
+     "https://caturus.com/caturus-and-aramco-trading-americas-llc-sign-20-year-lng-offtake-agreement/"
+    ],
+    "said": "when the facility begins operations in 2030 ... Technip Energies, a world leader in modular engineering, design, and delivery of LNG projects, is providing engineering, procurement, and construction services.",
+    "publisher": "Caturus",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v10",
+     "day": "2026-12-22"
+    },
+    "as_of": ""
+   }
+  },
+  {
+   "name": "Kiewit",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.kiewit.com/about-us/"
+    ],
+    "said": "backed by a multi-billion-dollar, employee-owned organization",
+    "publisher": "Kiewit",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v10",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Its employees",
+    "pages": [
+     "https://www.kiewit.com/about-us/"
+    ],
+    "said": "backed by a multi-billion-dollar, employee-owned organization",
+    "publisher": "Kiewit",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v10",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "closely held"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Contractor for the Texas LNG export plant at Brownsville under a fixed-price contract. It has begun engineering and long-lead orders under a limited go-ahead of July 2026, and is to make the plant's liquefaction modules at its yard in Ingleside, Texas.",
+    "pages": [
+     "https://www.texaslng.com/companynews/news-and-announcements.html"
+    ],
+    "said": "with a Limited Notice to Proceed (“LNTP”) ... The LNTP to Kiewit covers purchase orders for long-lead equipment, engineering activities for the EPC phase, and geotechnical work ... Texas LNG has executed a lump-sum turnkey EPC agreement with Kiewit ... “Kiewit is proud to be selected by Glenfarne to construct and fabricate Texas LNG’s modules at our Ingleside, Texas, yard,”",
+    "publisher": "Texas LNG Brownsville LLC (Glenfarne releases)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v10",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-07-02"
+   }
+  },
+  {
+   "name": "Bridger Photonics, Inc.",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/montana-based-group-invests-55m-in-home-grown-high-tech-methane-detection-company-bridger-photonics-inc-301616594.html"
+    ],
+    "said": "Bridger Photonics, Inc. (Bridger) announced today that Montana-based syndicate, Beaverhead Partners LLC, has invested $55 million in the company to support its rapid growth. The syndicate is composed of Bozeman-based Madison Valley Partners, sustainability and climate action focused Carica Sustainable Investments, and Bozeman-based Next Frontier Capital. ... This minority-share investment in Bridger represents the largest investment of its type for each of the investors.",
+    "publisher": "Bridger Photonics (via PR Newswire)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v10",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Beaverhead Partners, a Montana group made up of Madison Valley Partners, Carica Sustainable Investments and Next Frontier Capital, with a minority of the shares",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/montana-based-group-invests-55m-in-home-grown-high-tech-methane-detection-company-bridger-photonics-inc-301616594.html"
+    ],
+    "said": "Bridger Photonics, Inc. (Bridger) announced today that Montana-based syndicate, Beaverhead Partners LLC, has invested $55 million in the company to support its rapid growth. The syndicate is composed of Bozeman-based Madison Valley Partners, sustainability and climate action focused Carica Sustainable Investments, and Bozeman-based Next Frontier Capital. ... This minority-share investment in Bridger represents the largest investment of its type for each of the investors.",
+    "publisher": "Bridger Photonics (via PR Newswire)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v10",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Minority share investment, USD 55 million",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/montana-based-group-invests-55m-in-home-grown-high-tech-methane-detection-company-bridger-photonics-inc-301616594.html"
+    ],
+    "said": "Bridger Photonics, Inc. (Bridger) announced today that Montana-based syndicate, Beaverhead Partners LLC, has invested $55 million in the company to support its rapid growth. The syndicate is composed of Bozeman-based Madison Valley Partners, sustainability and climate action focused Carica Sustainable Investments, and Bozeman-based Next Frontier Capital. ... This minority-share investment in Bridger represents the largest investment of its type for each of the investors.",
+    "publisher": "Bridger Photonics (via PR Newswire)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v10",
+     "day": "2026-12-22"
+    },
+    "date": "2022-09-01",
+    "kind": "Minority share investment",
+    "amount": "USD 55 million",
+    "investors": "Beaverhead Partners (Madison Valley Partners, Carica Sustainable Investments and Next Frontier Capital)",
+    "class": "investment"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Finds and measures methane leaks at LNG export plants from the air, with a laser sensor carried by a drone. Cheniere and Chevron are among its customers.",
+    "pages": [
+     "https://www.bridgerphotonics.com/solutions/gml-for-lng"
+    ],
+    "said": "Adopted by the industry’s largest operators, including Cheniere and Chevron, GML has become the gold standard for methane detection in export facilities ... Aerial LiDAR monitoring eliminates the need for ground crews in hazardous zones. ... GML is deployed via UAV sensor deployment.",
+    "publisher": "Bridger Photonics",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v10",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-22"
+   }
+  },
+  {
+   "name": "GHGSat Inc.",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.ghgsat.com/resources/ghgsat-secures-47m-in-new-funding-to-accelerate-global-expansion/"
+    ],
+    "said": "The convertible note portion was led by new investor Yaletown Partners, alongside existing investors Fonds de solidarite FTQ (FTQ) and BDC Capital. ... GHGSat has raised $173M CAD in equity and debt financing",
+    "publisher": "GHGSat",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v10",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Yaletown Partners, Fonds de solidarité FTQ and BDC Capital",
+    "pages": [
+     "https://www.ghgsat.com/resources/ghgsat-secures-47m-in-new-funding-to-accelerate-global-expansion/"
+    ],
+    "said": "The convertible note portion was led by new investor Yaletown Partners, alongside existing investors Fonds de solidarite FTQ (FTQ) and BDC Capital. ... GHGSat has raised $173M CAD in equity and debt financing",
+    "publisher": "GHGSat",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v10",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Convertible notes, not disclosed",
+    "pages": [
+     "https://www.ghgsat.com/resources/new-investment-in-ghgsats-satellite-based-monitoring/"
+    ],
+    "said": "Mitsubishi Electric Corporation, MUFG Bank, and Climate Investment, in October 2026, invested in convertible notes issued by GHGSat Incorporated, a company engaged in satellite-based greenhouse gas (“GHG”) monitoring. ... Mitsubishi Electric invested via the corporate venture capital fund “ME Innovation Fund” co-managed with Global Brain Corp.",
+    "publisher": "GHGSat",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v10",
+     "day": "2026-12-22"
+    },
+    "date": "2026-10",
+    "kind": "Convertible notes",
+    "amount": "not disclosed",
+    "investors": "Mitsubishi Electric (through its ME Innovation Fund), MUFG Bank and Climate Investment",
+    "class": "debt"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Spark Commodities",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sparkcommodities.com/company/"
+    ],
+    "said": "Spark launched in early 2019 with the backing of Kpler Ventures, part of Kpler, the world’s leading provider of shipping tracking and commodity data intelligence, and EEX (formerly Powernext), part of Deutsche Boerse Group, a globally recognised exchange. In November 2021, The Intercontinental Exchange (ICE), the market leader in gas and LNG markets, joined as a shareholder",
+    "publisher": "Spark Commodities",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v10",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Kpler Ventures (part of Kpler), EEX (part of Deutsche Boerse Group) and Intercontinental Exchange (ICE)",
+    "pages": [
+     "https://www.sparkcommodities.com/company/"
+    ],
+    "said": "Spark launched in early 2019 with the backing of Kpler Ventures, part of Kpler, the world’s leading provider of shipping tracking and commodity data intelligence, and EEX (formerly Powernext), part of Deutsche Boerse Group, a globally recognised exchange. In November 2021, The Intercontinental Exchange (ICE), the market leader in gas and LNG markets, joined as a shareholder",
+    "publisher": "Spark Commodities",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v10",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "New shareholder, not disclosed",
+    "pages": [
+     "https://www.sparkcommodities.com/company/"
+    ],
+    "said": "Spark launched in early 2019 with the backing of Kpler Ventures, part of Kpler, the world’s leading provider of shipping tracking and commodity data intelligence, and EEX (formerly Powernext), part of Deutsche Boerse Group, a globally recognised exchange. In November 2021, The Intercontinental Exchange (ICE), the market leader in gas and LNG markets, joined as a shareholder",
+    "publisher": "Spark Commodities",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v10",
+     "day": "2026-12-22"
+    },
+    "date": "2021-11",
+    "kind": "New shareholder",
+    "amount": "not disclosed",
+    "investors": "Intercontinental Exchange (ICE)",
+    "class": "investment"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Publishes the daily price of hiring an LNG ship. Its Atlantic price is for a round trip between Sabine Pass in Louisiana and the Gate terminal, and LNG freight futures on the ICE exchange settle against it.",
+    "pages": [
+     "https://www.sparkcommodities.com/lng-freight/"
+    ],
+    "said": "Spark30S is the Atlantic LNG spot freight rate: the round-trip hire rate, in US dollars per day, for a 174,000 m³ two-stroke LNG carrier on a 30-day round trip between Sabine Pass and Gate, with vessel delivery 15 to 45 days after the assessment date. ICE Spark30S Atlantic LNG Freight Futures are cash settled against it.",
+    "publisher": "Spark Commodities",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v10",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-22"
    }
   }
  ],

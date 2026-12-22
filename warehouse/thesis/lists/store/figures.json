@@ -31,32 +31,32 @@
  ],
  "lng": [
   {
-   "date": "2026-09-30",
-   "event": "Large US LNG export plants held 20.71 Bcf a day of capacity"
+   "date": "2026-12-08",
+   "event": "US LNG exports are estimated at 18.7 billion cubic feet"
   },
   {
    "date": "2026-09",
-   "event": "US LNG exports have levelled off since December 2025"
+   "event": "The United States exported 17.77 billion cubic feet of LNG a day"
+  },
+  {
+   "date": "2026-09-30",
+   "event": "Large US LNG plants in operation held permits to export 20.71"
   },
   {
    "date": "2026-10",
    "event": "Gas futures abroad averaged USD 28.51 per million British thermal"
   },
   {
-   "date": "2026-11-10",
-   "event": "Venture Global raised its 2026 profit guidance (adjusted EBITDA) to"
+   "date": "2026-02-28",
+   "event": "The Strait of Hormuz closed to LNG ships"
   },
   {
-   "date": "2026-12-08",
-   "event": "EIA forecast US LNG exports of 19.2 billion cubic feet a day in 2027,"
+   "date": "2026-11-10",
+   "event": "Venture Global has sold 99% of its 2026 LNG cargoes"
   },
   {
    "date": "2026-05-15",
-   "event": "Caturus took the final investment decision on Commonwealth LNG, a USD"
-  },
-  {
-   "date": "2026-12-15",
-   "event": "Venture Global and PetroChina International signed a 20-year agreement"
+   "event": "Caturus took the final investment decision on Commonwealth LNG"
   }
  ],
  "geo": [
@@ -270,6 +270,10 @@
   }
  ],
  "biodiesel": [
+  {
+   "date": "2026-11",
+   "event": "Makers and importers generated 7,649,299,403 D4 credits"
+  },
   {
    "date": "2026-10-22",
    "event": "The D4 credit averaged USD 2.23 on the market"

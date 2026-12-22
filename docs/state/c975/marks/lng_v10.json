@@ -1,0 +1,318 @@
+{
+ "by": "second reader, lng v10",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": "The page is of 2023; MEES of 10 July 2026 says Aramco completed the purchase in May 2024 and held 24.4% at the end of 2025, still a minority."
+  },
+  "c1.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.role": {
+   "mark": "right",
+   "why": "Right as written; the 2046 maintenance contract covers Trains 4 and 5 only."
+  },
+  "c7.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.role": {
+   "mark": "wrong",
+   "why": "The cited page speaks only of satellite measurements: the word aircraft is not on it (GHGSat's page of 12 September 2025 is the one that names aircraft); the S&P Global part is right."
+  },
+  "c11.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c12.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "wrong",
+   "why": "1 January 2027 is the last step only for LNG: Article 4 of the regulation lets pipeline gas under long-term contracts in until 30 September 2027, or 1 November 2027, and the event speaks of the ban on all Russian natural gas; the November import figures are right."
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "wrong",
+   "why": "The page says over 10 billion cubic feet a day of Qatari exports 'have been disrupted' and exports are 'significantly restricted', not that the whole volume is still cut off; EIA's November outlook says LNG exports through the strait 'remain well below pre-war levels', so some moves."
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "wrong",
+   "why": "The page says the lender group 'includes' 26 named banks, not that the lenders are 26, and it gives no count; BBVA and MUFG, the lead arrangers, stand outside that list; the date, the USD 8.6 billion, the USD 19 billion and the equity sentence are right."
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "wrong",
+   "why": "The page speaks of one 'Integrated Pre-cooled Single Mixed Refrigerant and small scale LNG process technology business' to be disposed of, not of two businesses; the date and the sums are right."
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22.state": {
+   "mark": "wrong",
+   "why": "The cited report gives 29.0 million tonnes contracted but does not say it is all of CP2's peak capacity: it gives a permit of 28.0 million and a pending request for 35.0 (the 29 million peak is in the release of March 2026)."
+  },
+  "e23": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

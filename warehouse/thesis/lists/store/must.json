@@ -211,10 +211,6 @@
  ],
  "lng": [
   {
-   "date": "2026-03-04",
-   "event": "QatarEnergy declared force majeure after the closure"
-  },
-  {
    "date": "2026-03-18",
    "event": "An attack on Qatar's Ras Laffan"
   },
@@ -389,6 +385,44 @@
   {
    "date": "2026-11-04",
    "event": "California's property tax exclusion"
+  }
+ ],
+ "biodiesel": [
+  {
+   "date": "2026-02-03",
+   "event": "Treasury and the IRS proposed the rules"
+  },
+  {
+   "date": "2026-03-27",
+   "event": "EPA required 9.07 billion RINs"
+  },
+  {
+   "date": "2026-04",
+   "event": "Hawaii Renewables began commercial operations"
+  },
+  {
+   "date": "2026-08-28",
+   "event": "Montana Renewables and the Department of Energy cut"
+  },
+  {
+   "date": "2026-08-31",
+   "event": "EPA decided 34 small refinery petitions"
+  },
+  {
+   "date": "2026-10-13",
+   "event": "EPA proposed two ways to put back"
+  },
+  {
+   "date": "2026-10",
+   "event": "Bunge Chevron Ag Renewables started"
+  },
+  {
+   "date": "2026-11-12",
+   "event": "Chevron said it will restart"
+  },
+  {
+   "date": "2026-06-10",
+   "event": "The D4 credit, which biomass-based diesel earns"
   }
  ]
 }

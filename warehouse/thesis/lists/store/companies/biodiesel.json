@@ -1524,7 +1524,7 @@
     "publisher": "Neste",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel_v10",
+     "by": "second reader, biodiesel_v11",
      "day": "2026-12-22"
     },
     "ticker": "Nasdaq Helsinki: NESTE"
@@ -1538,7 +1538,21 @@
     "why": "listed"
    },
    "gaps": [],
-   "leads": []
+   "leads": [],
+   "role": {
+    "value": "Finnish refiner that calls itself the world's leading producer of renewable diesel and aviation fuel. It makes them in Finland, the Netherlands, Singapore and, in a joint operation with Marathon Petroleum, at Martinez, California, with a capacity of about 5.5 million tons a year in all.",
+    "pages": [
+     "https://www.neste.com/about-neste/who-we-are"
+    ],
+    "said": "the world’s leading producer of renewable diesel and sustainable aviation fuel (SAF). ... at our refineries in Finland, the Netherlands and Singapore as well as through our joint operation with Marathon Petroleum in Martinez, California, from renewable raw materials with an annual nameplate capacity of approximately 5.5 million tons.",
+    "publisher": "Neste",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v11",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-22"
+   }
   }
  ],
  "plants": [

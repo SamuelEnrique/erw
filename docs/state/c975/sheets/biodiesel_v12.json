@@ -1,0 +1,19 @@
+{
+ "key": "biodiesel",
+ "niche": "Renewable diesel and biodiesel made in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-11: Makers and importers generated 7,649,299,403 D4 credits in the first eleven months of 2026. Another 1,375,381,367 D4 credits from 2025, already separated from their fuel and not locked, were still unused at the end of November.",
+   "url": "https://www.epa.gov/system/files/other-files/2026-12/availablerins-nov2026.csv",
+   "said": "Available_RIN Year | Available_Fuel (D Code) | Available_Assignment | Available_Total Generated | Available_Total Retired | Available_Total Locked | Available_Total Unlocked ... 2025 | Biomass-Based Diesel (D4) | Separated | 0 | 5741964150 | 3538063 | 1375381367 ... 2026 | Biomass-Based Diesel (D4) | Assigned | 7649299403 | 5662332 | 7414440 | 439662728"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Makers and importers generated 7,649,299,403 D4 credits in the first eleven months of 2026. Another 1,375,381,367 D4 credits from 2025, already separated from their fuel and not locked, were still unused at the end of November.\" is done, and nothing later changed it: By the end of November 656,940,761 separated and 5,662,332 assigned D4 credits of 2026 had been retired.",
+   "url": "https://www.epa.gov/system/files/other-files/2026-12/availablerins-nov2026.csv",
+   "said": "2026 | Biomass-Based Diesel (D4) | Assigned | 7649299403 | 5662332 ... 2026 | Biomass-Based Diesel (D4) | Separated | 0 | 656940761"
+  }
+ ]
+}

@@ -1117,6 +1117,55 @@
    }
   },
   {
+   "date": "2026-11",
+   "what": "Makers and importers generated 7,649,299,403 D4 credits in the first eleven months of 2026. Another 1,375,381,367 D4 credits from 2025, already separated from their fuel and not locked, were still unused at the end of November.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "EPA",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/system/files/other-files/2026-12/availablerins-nov2026.csv",
+     "title": "EPA, Available RINs to date, November 2026",
+     "page_age": "",
+     "passages": [
+      "Available_RIN Year | Available_Fuel (D Code) | Available_Assignment | Available_Total Generated | Available_Total Retired | Available_Total Locked | Available_Total Unlocked ... 2025 | Biomass-Based Diesel (D4) | Separated | 0 | 5741964150 | 3538063 | 1375381367 ... 2026 | Biomass-Based Diesel (D4) | Assigned | 7649299403 | 5662332 | 7414440 | 439662728"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v12",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Available_RIN Year | Available_Fuel (D Code) | Available_Assignment | Available_Total Generated | Available_Total Retired | Available_Total Locked | Available_Total Unlocked ... 2025 | Biomass-Based Diesel (D4) | Separated | 0 | 5741964150 | 3538063 | 1375381367 ... 2026 | Biomass-Based Diesel (D4) | Assigned | 7649299403 | 5662332 | 7414440 | 439662728",
+   "checked": {
+    "by": "second reader, biodiesel_v12",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11",
+    "what": "By the end of November 656,940,761 separated and 5,662,332 assigned D4 credits of 2026 had been retired.",
+    "pages": [
+     "https://www.epa.gov/system/files/other-files/2026-12/availablerins-nov2026.csv"
+    ],
+    "said": "2026 | Biomass-Based Diesel (D4) | Assigned | 7649299403 | 5662332 ... 2026 | Biomass-Based Diesel (D4) | Separated | 0 | 656940761",
+    "publisher": "EPA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v12",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-10-28",
    "what": "Soybean oil on the Chicago market averaged USD 0.70 a pound in the third quarter of 2026, against USD 0.53 a year before.",
    "kind": "record or published count",
@@ -1362,12 +1411,27 @@
    }
   },
   {
-   "date": "2026-10-16",
-   "what": "XCF Global closed its all-stock merger with Southern Energy Renewables and DevvStream.",
+   "date": "2026-10-20",
+   "what": "XCF Global completed its all-stock merger with Southern Energy Renewables, four days after the one with DevvStream took effect.",
    "kind": "acquisition or merger",
-   "rank": 3,
+   "rank": 2,
    "parties": "XCF Global; Southern Energy Renewables; DevvStream",
    "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2019793/000121390026111746/ea0309265-8k_xcfglobal.htm",
+     "title": "XCF Global Form 8-K, completion of the business combination",
+     "page_age": "",
+     "passages": [
+      "consummated on October 16, 2026, and (iii) Southern Merger Sub merging with and into Southern Energy ... consummated on October 20, 2026"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel_v11",
+      "day": "2026-12-22"
+     }
+    },
     {
      "url": "https://www.sec.gov/Archives/edgar/data/2019793/000121390026111746/ea030926501ex99-1.htm",
      "title": "XCF Global Completes Business Combination with Southern Energy Renewables and DevvStream",
@@ -1386,13 +1450,13 @@
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "today announced the completion of its previously announced all-stock business combination with Southern Energy Renewables Inc. (“Southern”) and DevvStream Corp. (“DevvStream”)",
+   "read": "2026-12-22",
+   "said": "consummated on October 16, 2026, and (iii) Southern Merger Sub merging with and into Southern Energy ... consummated on October 20, 2026",
    "checked": {
-    "by": "second reader, biodiesel 1",
-    "day": "2026-12-21"
+    "by": "second reader, biodiesel_v11",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
@@ -1405,7 +1469,7 @@
     "publisher": "XCF Global",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel_v10",
+     "by": "second reader, biodiesel_v11",
      "day": "2026-12-22"
     }
    }
