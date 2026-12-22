@@ -32,8 +32,8 @@ or four editor's passes have been made on the report. Versions are `docs/state/c
 | EV fast charging | written: 7, 7 | editor running since 21:24 | | | | `ev_agent2.md` being written |
 | Geothermal | written: 7, 7 | editor running since 21:24 | | | | `geo_agent2.md` being written |
 | Home solar | written: 8, 7; pass 1: 7, 7 | (made before) | editor running since 21:24 | | | `homesolar_agent3.md` being written |
-| Wood pellets | written: 8, 7; pass 1: 7, 7; pass 2: 7, 7 | (made before) | (made before) | not begun | | newest `pellets_agent3.md` |
-| Renewable diesel | written: 8, 7.5; pass 1: 8, 7; pass 2: 7.5, 7 | (made before) | (made before) | not begun | | newest `biodiesel_agent3.md` |
+| Wood pellets | written: 8, 7; pass 1: 7, 7; pass 2: 7, 7 | (made before) | (made before) | editor running since 21:32 | | `pellets_agent4.md` being written |
+| Renewable diesel | written: 8, 7.5; pass 1: 8, 7; pass 2: 7.5, 7 | (made before) | (made before) | editor running since 21:32 | | `biodiesel_agent4.md` being written |
 
 Part F: `docs/reviews/review-2026-12-22-thesis-offer.md`, not yet written.
 <!-- part E table ends -->
@@ -110,3 +110,4 @@ Part F: `docs/reviews/review-2026-12-22-thesis-offer.md`, not yet written.
 | 18:10 | 36068 | Part A. The renewable diesel report after a second editor's pass (147,034 tokens) |
 | 18:21 | 36070 | Part A. That version read alone by two new readers: 7.5 and 7. The page, the evidence file (section 13) and the report closed on it. Nothing running |
 | 21:25 | 36071 | Part E begun (the chain's second prompt: the LNG course on five niches, and part F, the offer page). `docs/state/c995/course_brief.md` written: what thirty readings add to the editor's brief. Editors started on EV fast charging and geothermal (first pass) and home solar (second pass) |
+| 21:33 | 36072 | Part E. Editors started on wood pellets and renewable diesel (third pass each). Part F: `docs/state/c995/agent_writer_brief3.md` written, the writer's brief for a niche with no store, for a trial of the offer |
