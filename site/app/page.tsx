@@ -8,7 +8,8 @@ import * as BS from "@/lib/batterystack";
 import { MARKETS, latestPrices, newest, storageUnits } from "@/lib/data";
 import { day, node, price, shown, utc } from "@/lib/format";
 import { DOCS, digestChartDays, digestTitle, render, topItems } from "@/lib/markdown";
-import { GROUPS } from "@/lib/pages";
+import { dayWords } from "@/lib/digest";
+import { GROUPS, NEWSLETTERS_PAUSED } from "@/lib/pages";
 import { HOURLY, required, rest } from "@/lib/supabase";
 import findings from "@/data/findings/catalogue.json";
 import markets from "@/data/markets.json";
@@ -184,6 +185,14 @@ function Digest() {
   const title = digestTitle(DOCS.latest).replace(/^(?:(?:ERW's )?Energy|ERW Daily) Digest,\s*/, "");
   // chain 840 (window 2's row BW16): the opening line without its markdown marks; no file path on the home page
   const opening = (DOCS.latest.split("\n").map((s) => s.trim()).find((s) => s && !s.startsWith("#")) ?? "").replace(/\*\*|__/g, "");
+  // session 30006 (chain 970): while the newsletters are paused (lib/pages.ts), the block says so and gives the archive; it
+  // printed "The weekday brief of energy news" over an issue five weeks old
+  if (NEWSLETTERS_PAUSED)
+    return (
+      <ToolSection title="ERW's Energy Digest" id="digest" note={<>The brief of energy news, scored and ranked.</>}>
+        <p className="text-sm text-muted" data-home-digest={title} data-newsletters-paused="home">Paused: no Digest is written for now. The newest is of {dayWords(title)}: <Link href="/digest">read it and the archive</Link>. Every past <Link href="/roundup">Roundup</Link> stays too.</p>
+      </ToolSection>
+    );
   return (
     <ToolSection title="ERW's Energy Digest" id="digest" note={<>The weekday brief of energy news, scored and ranked. <Link href="/digest">The full Digest of {title} and the archive</Link>; <Link href="/roundup">ERW&apos;s Roundup</Link> on Sundays.</>}>
       {items && items.length ? <p className="mb-3 text-sm text-muted" data-home-digest={title}>{opening}</p> : null}
@@ -214,7 +223,7 @@ export default async function Home() {
           <Groups N={N} />
           <Digest />
           <SourceLine tables={[...new Set(["latest_prices", markets.fuels.table, ...(chartTable ? [chartTable] : []), ...HOME_GROUPS.map((g) => N[g]?.table).filter((t): t is string => !!t && !t.includes(" "))])]}
-            note={<>Every figure of the strip and the five groups is read from the ERW&apos;s tables and checked against them, and today&apos;s chart from its table; the analyses are counted from the library&apos;s own catalogue; the Digest&apos;s stories are the news as each source reported it. <Link href="/data">Data and methods</Link>.</>} />
+            note={<>Every figure of the strip and the five groups is read from the ERW&apos;s tables and checked against them, and today&apos;s chart from its table; the analyses are counted from the library&apos;s own catalogue; {NEWSLETTERS_PAUSED ? null : <>the Digest&apos;s stories are the news as each source reported it. </>}<Link href="/data">Data and methods</Link>.</>} />
         </div>
       </ToolPage>
     </Brand>
