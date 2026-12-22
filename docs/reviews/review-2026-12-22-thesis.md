@@ -93,7 +93,7 @@ Each was taken from the news of the last twelve months, and each has current pub
 - **Renewable diesel and biodiesel made in the US.** New federal fuel volumes, the small refinery decisions and the rules of
   the 45Z credit all changed its economics this year.
 
-## What the store holds (12:18 UTC, 22 December)
+## What the store holds (12:46 UTC, 22 December)
 
 A cell counts only when a second reader opened its page and marked it right.
 
@@ -101,7 +101,7 @@ A cell counts only when a second reader opened its page and marked it right.
 |---|---|---|
 | Companies | 422, of which 397 have a status, an owner and a round, or "no round applies" | 25 |
 | Plants with an owner | 102 of 103 | 1: Rio Grande LNG, whose partners changed in July 2026 |
-| Events of the year | 971, of which 967 say where they stand now | 4 |
+| Events of the year | 973, of which 969 say where they stand now | 4 |
 
 Among the 397, seven private companies publish no owner. Their cell names the founder and says the shareholders are not
 published. Whether that meets your bar is yours to say.

@@ -8,7 +8,7 @@ USD 0 (no model API called, no paid report run; the fillers, readers and writers
 **If this window stops here:** (12:32, 22 December) Part A: a mender writes `docs/state/c975/fill/KEY_vN.json` (`mender.md`), a
 fresh second reader marks it (`marks/KEY_vN.json`), `pass.py merge KEY_vN` keeps the right cells; then key figures go in
 `figures.json`, the events a year cannot be told without in `must.json`, and `reach.py` must exit 0. Out now: the
-mender of geo_v22. Next: a second reader on it, merge, freeze, and geothermal 6, the last try. Part B: done. Part C: only geothermal has tries left (three, this one included). 
+writer of geothermal 6, on the frozen copy r30, the last try. Next: `last.sh geo 6`, two fresh readers, then the review page and a landing row C975-13 for the code since C975-12. Part B: done. Part C: only geothermal has tries left (three, this one included). 
 For a further try: mend what they name, `freeze.sh`, a writer (`writer.md`),
 `last.sh geo N` twice with a fresh agent between (`last_reader.md`), then two fresh readers (`reader_brief.md`) on `geo_tNb.md`.
 
@@ -69,3 +69,4 @@ A try counts toward the five when two readers read it: a rehearsal and a report 
 | 12:19 | 31008 | 38 cells for geothermal merged from five small fills (geo_v17 to geo_v21), each marked right by a second reader; eight marked wrong went back and were rewritten. In the store now: three earthquakes above magnitude 3 near Milford and the count of the year, Fervo's cash, the Coso price in two parts, Invenergy's settlement and its cancelled leases, Sage's facility in Texas. Frozen copy r29; the writer of geothermal 5 is out |
 | 12:32 | 31008 | Geothermal 5 written on r29, its writer's list mended in assembly (row C975-12 covers the try before; these go into the next row), last-read (15 faults named, 14 mended) and with its two readers. The lease trend now tells 2026 beside 2025, and the capacity trend the two plants that started this year |
 | 12:39 | 31008 | Geothermal 5 scored 6 and 6. In code since: plain words for two stock phrases, the year named in a title, a sentence that lease receipts are a wider count than bonus bids. The mender's fill geo_v22 is being written (Fervo's transmission of 18 November, XGS's round, the loan's two parts) |
+| 12:46 | 31008 | 14 cells for geothermal merged (geo_v22, geo_v23): XGS's Series B, the two parts of the federal loan, Fervo's 36 MW by plant, Sage's facility. Left out, since only copies of the release can be read: Fervo's 105 MW of transmission of 18 November; the older 300 MW line it overtakes is no longer offered. Frozen copy r30; the writer of geothermal 6, the last try, is out |
