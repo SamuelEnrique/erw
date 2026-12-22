@@ -30,12 +30,12 @@ or four editor's passes have been made on the report. Versions are `docs/state/c
 | Niche | Before part E | Pass 1 | Pass 2 | Pass 3 | Pass 4 | Now |
 |---|---|---|---|---|---|---|
 | EV fast charging | written: 7, 7 | editor running since 21:24 | | | | `ev_agent2.md` being written |
-| Geothermal | written: 7, 7 | editor running since 21:24 | | | | `geo_agent2.md` being written |
+| Geothermal | written: 7, 7 | edited 22:01 (`geo_agent2.md`); two readers running since 22:02 | | | | `geo_agent2.md`, readers' copy `blind/geo_p1.md` |
 | Home solar | written: 8, 7; pass 1: 7, 7 | (made before) | editor running since 21:24 | | | `homesolar_agent3.md` being written |
 | Wood pellets | written: 8, 7; pass 1: 7, 7; pass 2: 7, 7 | (made before) | (made before) | editor running since 21:31 | | `pellets_agent4.md` being written |
 | Renewable diesel | written: 8, 7.5; pass 1: 8, 7; pass 2: 7.5, 7 | (made before) | (made before) | editor running since 21:31 | | `biodiesel_agent4.md` being written |
 
-Part F: `docs/reviews/review-2026-12-22-thesis-offer.md`, not yet written.
+Part F: `docs/reviews/review-2026-12-22-thesis-offer.md`, not yet written. Its trial: a writer with no store, on small modular reactors in the US (`docs/state/c995/agent_writer_brief3.md`), running since 21:49; it writes `docs/state/c995/agent/smr_agent.md`, a note beside it and a store at `runs/c995/store/smr_store.md` (outside git).
 <!-- part E table ends -->
 
 ## Decisions made without a person
@@ -63,6 +63,7 @@ Part F: `docs/reviews/review-2026-12-22-thesis-offer.md`, not yet written.
 | 21:23 | Part E's "four passes" are counted on the report, with the passes made before the second prompt: wood pellets and renewable diesel have had two, home solar one, EV fast charging and geothermal none | The prompt says "repeat to 8 and 8 or four passes" of the LNG course, and the LNG report's course is counted from its first editor |
 | 21:23 | A version that two readers both score 8 is read by two more fresh readers before it is called at the bar | About one fresh reader in five gives an agent-written report an 8 whatever is done to it (5 of 24); over fifteen pairs of readings a chance 8 and 8 is more likely than not. The LNG report was confirmed the same way |
 | 21:24 | Editors of part E are given the two pages the next reader is given, and are told to check every company and capital row and the last twelve months first, reading pages directly where they can | That is where every reader spends thirty searches; the search allowance is shared and the readers need it more. Editors are started in two groups for the same reason |
+| 21:49 | Part F is given one trial: a report on a niche chain 975 never gathered (small modular reactors in the US), written by an agent with no store, then read alone by two fresh readers | The offer is a niche the buyer names; every report so far was written from a store the pipeline had gathered, so neither the cost nor the score of the offer is known without it. A niche with listed and private companies and an agency's dockets, one an energy investor would name |
 
 ## Steps
 
@@ -111,3 +112,5 @@ Part F: `docs/reviews/review-2026-12-22-thesis-offer.md`, not yet written.
 | 18:21 | 36070 | Part A. That version read alone by two new readers: 7.5 and 7. The page, the evidence file (section 13) and the report closed on it. Nothing running |
 | 21:25 | 36071 | Part E begun (the chain's second prompt: the LNG course on five niches, and part F, the offer page). `docs/state/c995/course_brief.md` written: what thirty readings add to the editor's brief. Editors started on EV fast charging and geothermal (first pass) and home solar (second pass) |
 | 21:31 | 36072 | Part E. Editors started on wood pellets and renewable diesel (third pass each). Part F: `docs/state/c995/agent_writer_brief3.md` written, the writer's brief for a niche with no store, for a trial of the offer |
+| 21:49 | 36073 | Part F. The trial of the offer begun: a writer given only a niche's name (small modular reactors in the US), web search and the ERW tables, no store. Part E: five editors at work |
+| 22:02 | 36074 | Part E. Geothermal's first editor's pass done (163,364 tokens, 37 minutes, 17 searches); two fresh readers started on it |
