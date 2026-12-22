@@ -1,7 +1,7 @@
 # The launch audit: what can open on 4 January 2027
 
-Energy Research Warehouse (ERW), chain 990, 22 December 2026, from the portable laptop. First version; kept current until
-the chain ends. Read on `origin/main` at `578d7259fe`, a production build on this machine with every page's release line
+Energy Research Warehouse (ERW), chain 990, 22 December 2026, from the portable laptop. Second version, kept current
+until the chain ends. Read on `origin/main` at `578d7259fe`, a production build on this machine with every page's release line
 opened, as a visitor with no cookie. Nothing was landed and production was not touched.
 
 **In one paragraph.** Many tools can open, as you asked. Of the nineteen addresses that make up your sixteen tools,
@@ -9,8 +9,8 @@ opened, as a visitor with no cookie. Nothing was landed and production was not t
 the Datacenters tracker (its list is held) and Deals (every deal is held). No page fails to load, none is wider than a
 phone, and every checked figure agrees with its table: 14,933 match, and 3 more on the home page had only been overtaken by a
 newer price. That check cannot see a wrong table or a wrong name, and four faults of that kind were found by reading: rows
-C990-1, C990-25, C990-32 and C990-33. The rest of what is wrong is how the pages open and speak: on a phone the newest years are off screen, the first lines
-are table names and licenses, and few pages say their answer in a sentence.
+C990-1, C990-25, C990-32 and C990-33. The rest of what is wrong is how the pages open and speak: on a phone the newest years
+are off screen, the first lines are table names and licenses, and few pages say their answer in a sentence.
 
 ## The table to read first: the tools
 

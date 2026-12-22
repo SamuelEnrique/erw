@@ -7,6 +7,7 @@ page,status,load_ms,height_1280,height_390,words,license_needed,no_data,charts,a
 /battery/customer,200,362,2387,2790,486,0,0,0,0/0,0,0/0,0,0,7,0,What a battery saves a customer,
 /board,200,1134,4323,7870,1549,10,0,1,0/1,1,0/1,0,0,57,0,Price board,path:4 table:45
 /companies,200,451,3154,4466,1089,3,0,0,0/0,0,0/0,0,0,17,0,Companies,path:1 table:4
+/companies/eia-6452,200,2151,2455,3557,421,0,0,1,1/1,1,1/1,0,0,26,0,Florida Power & Light Co,path:1 table:10
 /conditions,200,211,2666,3345,779,12,0,2,2/2,2,2/2,0,0,11,0,Grid conditions,path:1 notRead:1 table:6
 /congestion,200,798,5925,8103,3061,3,0,3,3/3,3,3/3,0,0.7,13,0,Congestion,path:1 table:4
 /contracts,200,1683,1019,1454,342,0,0,0,0/0,0,0/0,0,0,11,0,Where power contracts are being struck,table:1
@@ -68,6 +69,7 @@ page,status,load_ms,height_1280,height_390,words,license_needed,no_data,charts,a
 /learn/bill,200,426,2536,4613,1215,1,0,0,0/0,0,0/0,0,0,24,0,What is on an electricity bill,path:2 table:5 code:1
 /learn/problems,200,101,2052,4185,1173,0,0,0,0/0,0,0/0,0,0,8,0,Problem setsi,path:10 table:33
 /learn/problems/know-your-grid,200,252,2056,2689,557,0,0,0,0/0,0,0/0,0,0,12,0,Know your grid: ERCOT and CAISO side by side,table:13
+/learn/problems/when-the-grid-broke,200,620,2060,2737,573,8,0,0,0/0,0,0/0,0,0,12,0,When the grid broke: four events,table:9
 /map,200,1099,3423,5059,791,4,0,5,5/5,4,4/4,0,7.7,30,0,The project map,table:9
 /map?tab=queues,200,618,3052,3439,679,0,0,3,3/3,3,3/3,0,0,14,0,The interconnection queues,table:12
 /map?tab=resources,200,495,2929,3029,506,2,0,1,1/1,1,1/1,0,0,29,0,Where the resources are,table:4
@@ -105,3 +107,4 @@ page,status,load_ms,height_1280,height_390,words,license_needed,no_data,charts,a
 /thesis?as=reviewer,404,426,1282,2398,425,0,0,0,0/0,0,0/0,0,0,8,0,Thesis Builder,
 /tour,200,166,2061,2636,727,0,0,0,0/0,0,0/0,0,0,23,0,The tour,
 /tour/1,200,442,800,844,136,0,0,0,0/0,0,0/0,0,0,25,0,What a battery earns,
+/tour/8,200,101,800,844,171,0,0,0,0/0,0,0/0,0,0,25,0,Every region of the grid,

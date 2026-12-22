@@ -1,7 +1,7 @@
 # The launch audit: what can open on 4 January 2027
 
-Energy Research Warehouse (ERW), chain 990, 22 December 2026, from the portable laptop. First version; kept current until
-the chain ends. Read on `origin/main` at `578d7259fe`, a production build on this machine with every page's release line
+Energy Research Warehouse (ERW), chain 990, 22 December 2026, from the portable laptop. Second version, kept current
+until the chain ends. Read on `origin/main` at `578d7259fe`, a production build on this machine with every page's release line
 opened, as a visitor with no cookie. Nothing was landed and production was not touched.
 
 **In one paragraph.** Many tools can open, as you asked. Of the nineteen addresses that make up your sixteen tools,
@@ -9,8 +9,8 @@ opened, as a visitor with no cookie. Nothing was landed and production was not t
 the Datacenters tracker (its list is held) and Deals (every deal is held). No page fails to load, none is wider than a
 phone, and every checked figure agrees with its table: 14,933 match, and 3 more on the home page had only been overtaken by a
 newer price. That check cannot see a wrong table or a wrong name, and four faults of that kind were found by reading: rows
-C990-1, C990-25, C990-32 and C990-33. The rest of what is wrong is how the pages open and speak: on a phone the newest years are off screen, the first lines
-are table names and licenses, and few pages say their answer in a sentence.
+C990-1, C990-25, C990-32 and C990-33. The rest of what is wrong is how the pages open and speak: on a phone the newest years
+are off screen, the first lines are table names and licenses, and few pages say their answer in a sentence.
 
 ## The table to read first: the tools
 
@@ -136,11 +136,14 @@ log to every reader who noticed it, and a phone has no hover; ERW, ERCOT, CAISO 
 | Event: cold of 2026, `/events/cold-2026` | Not for 4 January | 57 "license needed", and a sentence with a blank date: "the highest daily mean not held on ." |
 | The bill, `/learn/bill` | **Ready now** | Five long cards come before "Build a bill". |
 | Problem sets, `/learn/problems` | **Ready now** | Each set lists its table names and file paths before its links. |
+| One company, `/companies/eia-6452` | Ready with mends | The sentence under its name is a list of raw values. |
 | A problem set, `/learn/problems/know-your-grid` | Ready with mends | Table codes and page paths where a student needs plain linked names. |
+| A problem set on events, `/learn/problems/when-the-grid-broke` | Not for 4 January | Its worked example divides "license needed" by "license needed". |
 | Digest, `/digest` | Not for 4 January | Paused: the newest is of 12 November. |
 | One day's Digest, `/digest/2026-11-12` | Not for 4 January | Paused; its news section is "license needed". |
 | Roundup, `/roundup` | Not for 4 January | Paused, and its picture of week 45 answers 404. |
 | Tour, `/tour` | Ready with mends | Its introduction promises the forecast and equities, and its 16 stops hold neither. |
+| One stop of the tour, `/tour/8` | **Ready now** | It tells where to click on another page and shows nothing itself. |
 | Data and methods, `/data` | Ready with mends | It names one tool, Datacenters, and gives no way to find a table quickly. |
 | Data standard, `/data/standard` | Not for 4 January | The rulebook for whoever writes a connector, with every session's decisions in it. |
 | Data faults, `/data/faults` | Ready with mends | It says no fault is held for approval any longer and, in its list, that 8 are. |
@@ -160,9 +163,9 @@ log to every reader who noticed it, and a phone has no hover; ERW, ERCOT, CAISO 
 
 ## The three sorts
 
-**Ready now (11).** Storage; Games: the EV; Consumption by sector; Map: resources; Storage: the build-out; Batteries in every place; Industry's energy; The bill; Problem sets; Demos; Demo: network.
+**Ready now (12).** Storage; Games: the EV; Consumption by sector; Map: resources; Storage: the build-out; Batteries in every place; Industry's energy; The bill; Problem sets; One stop of the tour; Demos; Demo: network.
 
-**Ready with mends (53).** The rows named are in `docs/state/landing_request_window1.md`, one landing each; those that serve the whole site (C990-3, C990-5) are named only where they decide it.
+**Ready with mends (54).** The rows named are in `docs/state/landing_request_window1.md`, one landing each; those that serve the whole site (C990-3, C990-5) are named only where they decide it.
 
 | Page | Its rows |
 |---|---|
@@ -210,6 +213,7 @@ log to every reader who noticed it, and a phone has no hover; ERW, ERCOT, CAISO 
 | A research card | no row: what it needs is written in its line below, or is a ruling |
 | Ask ERCOT | C990-15 |
 | Policy: the monitor | C990-11, C990-34 |
+| One company | C990-41 |
 | A problem set | C990-2 |
 | Tour | C990-28 |
 | Data and methods | C990-23 |
@@ -220,16 +224,16 @@ log to every reader who noticed it, and a phone has no hover; ERW, ERCOT, CAISO 
 | Demo: datacenter | C990-39 |
 | The in-review page | C990-37 |
 
-**Not for 4 January (35).** Thesis Builder; Datacenters: the tracker; Deals; Start (the reviewer's page); Energy equities; Power contracts; Datacenters: all grids; The shoulder hours; Flex Alert scorecard; Grid conditions; Explorer: queues; Deals: tracker; Deals: companies; Capital flows; Attention; Events; Event: Uri; Event: Elliott; Event: COVID; Event: California 2020; Event: California 2022; Event: Texas 2023; Event: cold of 2025; Event: heat of 2025; Event: cold of 2026; Digest; One day's Digest; Roundup; Data standard; Licenses; A method note; Email; Home, version 2; Draft reports; Severance finder, real leases.
+**Not for 4 January (36).** Thesis Builder; Datacenters: the tracker; Deals; Start (the reviewer's page); Energy equities; Power contracts; Datacenters: all grids; The shoulder hours; Flex Alert scorecard; Grid conditions; Explorer: queues; Deals: tracker; Deals: companies; Capital flows; Attention; Events; Event: Uri; Event: Elliott; Event: COVID; Event: California 2020; Event: California 2022; Event: Texas 2023; Event: cold of 2025; Event: heat of 2025; Event: cold of 2026; A problem set on events; Digest; One day's Digest; Roundup; Data standard; Licenses; A method note; Email; Home, version 2; Draft reports; Severance finder, real leases.
 
 ## How it was read
 
-- **Pages.** 99 addresses, each opened at 1280 and 390 px in a real Chrome (a finger at 390). Not judged on their own:
+- **Pages.** 102 addresses, each opened at 1280 and 390 px in a real Chrome (a finger at 390). Not judged on their own:
   the second draft report, the tour's first stop, `/data/methods` (the index of the notes), one price hub's page, a second
   address of the Lower 48's mix, and the real leases (internal).
 - **Values.** The site's own `check-values.mjs` over 192 addresses. 18 pages failed it, none for a figure: `/policy` has no
   figure to check, and 17 addresses of PJM, NYISO, ISO-NE and MISO answer a visitor 404 (row C990-27).
-- **Strangers.** 98 pages were each read by a new reader (a Claude model, not a person) that saw only the pictures
+- **Strangers.** 101 pages were each read by a new reader (a Claude model, not a person) that saw only the pictures
   and the words, wrote what it understood from the first screen before opening the rest, and knew nothing of the project.
   Their words are in `docs/state/c990/reads/`. A page with none says so below.
 - **Links.** 531 links from 105 pages were opened as a visitor. 12 fail: the battery's 3 files, the seller's 3, the
@@ -717,11 +721,23 @@ Ready now. Each set lists its table names and file paths before its links.
 
 **Loads:** yes, 0.1 s here; 4,185 px long on a phone. **Values:** no checked figure. **License needed:** 0. **Charts:** mouse none drawn, finger none drawn. **Thirty seconds:** Clear to a teacher, who would send it. **Phone:** Dense, nothing cut. **Unfinished or machine-made:** Six file paths.
 
+### One company, `/companies/eia-6452`
+
+Ready with mends. The sentence under its name is a list of raw values.
+
+**Loads:** yes, 2.2 s here; 3,557 px long on a phone. **Values:** no checked figure. **License needed:** 0. **Charts:** mouse 1 of 1, finger 1 of 1. **Thirty seconds:** Clear: the reader would send it to a developer or a reporter. **Phone:** The chart stops in the 1990s: the newest plants are out of sight. **Unfinished or machine-made:** One name listed seven times; "Match 0.90". **Rows:** C990-41.
+
 ### A problem set, `/learn/problems/know-your-grid`
 
 Ready with mends. Table codes and page paths where a student needs plain linked names.
 
 **Loads:** yes, 0.3 s here; 2,689 px long on a phone. **Values:** 19 checked, all match. **License needed:** 0. **Charts:** mouse none drawn, finger none drawn. **Thirty seconds:** Clear: the reader would send it to an instructor. **Phone:** Nothing cut. **Unfinished or machine-made:** "variable demand_mw for eia930:ERCO"; raw paths as instructions. **Rows:** C990-2.
+
+### A problem set on events, `/learn/problems/when-the-grid-broke`
+
+Not for 4 January. Its worked example divides "license needed" by "license needed".
+
+**Loads:** yes, 0.6 s here; 2,737 px long on a phone. **Values:** 7 checked, all match. **License needed:** 8. **Charts:** mouse none drawn, finger none drawn. **Thirty seconds:** Clear that it is a class exercise; it cannot be taught. **Phone:** A long wall before the example. **Unfinished or machine-made:** "license needed MW / license needed MW = 1.27 times". **Rows:** C990-40.
 
 ### Digest, `/digest`
 
@@ -746,6 +762,12 @@ Not for 4 January. Paused, and its picture of week 45 answers 404.
 Ready with mends. Its introduction promises the forecast and equities, and its 16 stops hold neither.
 
 **Loads:** yes, 0.2 s here; 2,636 px long on a phone. **Values:** no checked figure. **License needed:** 0. **Charts:** mouse none drawn, finger none drawn. **Thirty seconds:** Clear: 16 stops, about 10 minutes. **Phone:** Fits; the button to start is under all 16 stops. **Unfinished or machine-made:** Two stops read as release notes: "six of them new to the site". **Rows:** C990-28.
+
+### One stop of the tour, `/tour/8`
+
+Ready now. It tells where to click on another page and shows nothing itself.
+
+**Loads:** yes, 0.1 s here; 844 px long on a phone. **Values:** no checked figure. **License needed:** 0. **Charts:** mouse none drawn, finger none drawn. **Thirty seconds:** Clear as a signpost. **Phone:** Nothing cut. **Unfinished or machine-made:** "Open Every region of the grid"; "six of them new to the site".
 
 ### Data and methods, `/data`
 
