@@ -160,9 +160,9 @@ const code = await withBrowser(async (h) => {
         row = { ...row, ...status, at: await h.evaluate("location.pathname + location.search"), ...read };
         const shot = await h.send("Page.captureScreenshot", { format: "jpeg", quality: 72 });
         fs.writeFileSync(`${f}_first.jpg`, Buffer.from(shot.data, "base64"));
-        row.m390 = await h.evaluate(M390);
         const full = await h.send("Page.captureScreenshot", { format: "jpeg", quality: 55, captureBeyondViewport: true, clip: { x: 0, y: 0, width, height: Math.min(read.height, 7000), scale: mobile ? 1 : 0.6 } });
         fs.writeFileSync(`${f}_full.jpg`, Buffer.from(full.data, "base64"));
+        row.m390 = await h.evaluate(M390);   // after the pictures: it narrows the page for a moment, and charts follow
         fs.writeFileSync(`${f}.txt`, read.text); delete row.text;
         h.auditAt = await h.evaluate("location.href");
         if (name === "1280") row.hover = await hover(h); else row.tap = await tap(h);
