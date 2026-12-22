@@ -57,6 +57,8 @@ Do not edit the audit itself. Push with `bash docs/state/c990/tools/push.sh`, wh
   read here yet. Still nothing past landing 17 on main.
 - 18:00 the stack to landing 59 built here; rows C990-55 to 57 mended by window 1 within the half hour and read: they hold. The network's
   phone picture is blank in a whole-page capture only (`tools/net_scroll.mjs` scrolls to it: drawn within a second). Server off.
+- 18:35 the daily run's commit a624b18baa is on main (site data only, no landing). Its `board.json` still has the 25 dated Texas rows at 27 to
+  29 November, as before: row C990-7 is not mended until landing 40 is on main and a night has run. Window 1 has merged main into landing 18.
 
 ## Settled, so that nobody looks again
 
