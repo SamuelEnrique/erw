@@ -333,6 +333,22 @@ What the audit found on today's page: the answer is under the sliders, and the p
 
 Figures: `site/data/ev_prices.json` and the page's own arithmetic (`site/lib/ev.ts`), with the page's own starting values. Nothing is counted but the price of the car and what it runs on, and A says so in a full line, not a footnote. Left out and named: repairs, insurance, a home charger, resale.
 
+## About, two directions (session 33016)
+
+What the audit found on today's page: it says how the ERW is built, not what a reader can find out with it, and its four counts compete. Both directions say in one line what the ERW is and who it is for, and use one count.
+
+| | A, "What can you find out here?" | B, "What is in it." |
+|---|---|---|
+| First screen | Three questions, each answered in a sentence with the way to its tool | Every record kept over time, a line each, by subject |
+| The motion is | The figures behind the three answers, drawn one after another | 1919 to 2026, the lines growing as the records begin |
+| Pictures | [1280](about-a_1280.png), [390](about-a_390.png), [film](about-a.mp4) | [1280](about-b_1280.png), [390](about-b_390.png), [film](about-b.mp4) |
+| Strong at | What the fresh reader asked for: questions first, tools a click away | How much there is and how far back, seen at once |
+| Weak at | Three questions stand for thirty tools | Little happens before 1970, so the film starts slowly; the subjects are a guide, not a count to quote |
+
+**Recommendation: A, with B on the Data and methods page.** How a file becomes a table, the before and after and the lineage map stay on Data and methods.
+
+Figures: `site/data/design985/about.json`, by `docs/state/c985/tools/design_about_data.mjs`. The tables are the 678 the live About page's own rule lists (`site/lib/about.ts`) from the catalogue of 22 December; 564 of them are kept over time and drawn in B. A's three answers are the figures of the Curtailment, Datacenters and Companies directions. The names under "Built at Stanford" are those on today's page.
+
 ## What was checked on every page
 
 - Stillness with "reduce motion" asked for, a name and a size for every control, one h1, no text under 12 px, no sideways scroll, at 1280 and 390 px:
