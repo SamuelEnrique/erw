@@ -1099,6 +1099,15 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
             self.assertEqual(FL.not_primary(u), "not a primary page")
         self.assertEqual(FL.not_primary("https://www.sec.gov/Archives/x.htm"), "")
 
+    def test_what_the_writer_of_geothermal_try_6_found(self):
+        import run as R
+        s = {"title": "nameplate capacity of the units that started in the year", "id": "x", "unit": "MW", "points": [["2008-01-01", 64], ["2025-01-01", 23]]}
+        f = "Units of 23 MW started in 2025. Plants plan to add 60.0 MW in the next twelve months."
+        self.assertEqual(R.scaled_twin(f, s, lambda *_: None, "t"), f)
+        self.assertEqual(R.scaled_twin("Units of 23 MW started in 2025. Another count gives 60.0 MW.", s, lambda *_: None, "t"), "Units of 23 MW started in 2025.")
+        ipo = {"date": "2026-05-12", "company": "Fervo Energy", "kind": "initial public offering", "amount": "2,173.5 million USD", "investors": "buyers of the public offering, through underwriters", "sources": ["S1"]}
+        self.assertNotIn("from buyers", R.lead_of_rows([ipo], lambda *_: None, {})["text"])
+
     def test_a_filled_cell_that_time_may_have_overtaken_is_named(self):
         import datetime as dt
         import fill as FL

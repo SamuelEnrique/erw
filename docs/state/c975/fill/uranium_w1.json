@@ -1,0 +1,51 @@
+{
+ "key": "uranium",
+ "niche": "Uranium and enrichment for US reactors",
+ "geography": "United States",
+ "by": "mender of the look-again pass (uranium_w1)",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "General Matter said it had submitted its first NRC license application, under 10 CFR Part 70, for an enrichment plant at Paducah, Kentucky, and had asked for an accelerated review. It will ask to make HALEU by an amendment that it means to submit in 2027. It says this is how it will produce LEU, LEU+ and HALEU by 2030.",
+   "date": "2026-09-28",
+   "what": "General Matter said it had submitted its first NRC license application, under 10 CFR Part 70, for an enrichment plant at Paducah, Kentucky, and had asked for an accelerated review. It will ask to make HALEU by an amendment that it means to submit in 2027. It says this is how it will produce LEU, LEU+ and HALEU by 2030.",
+   "kind": "licence or permit",
+   "parties": "General Matter; NRC",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.generalmatter.com/news/submitted-our-first-nrc-license",
+   "title": "Filed: NRC License Application",
+   "said": "General Matter has submitted our first license application to the U.S. Nuclear Regulatory Commission ... This first license application was filed under 10 CFR Part 70, the standard federal process for uranium enrichment licenses, to produce special nuclear material at our facility in Paducah, Kentucky. Next year, we intend to submit an amendment to produce High-Assay Low-Enriched Uranium (HALEU). ... enabled us to request an accelerated review ... This approach is how we will produce LEU, LEU+, and HALEU by 2030.",
+   "publisher": "General Matter",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-27",
+    "what": "The NRC opened the environmental review of the plant and takes comments on what it should cover until 28 December 2026; a draft statement for public comment comes next. The license asked for would let General Matter build the plant and run it for up to 40 years, on about 107 acres leased from the Department of Energy.",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24127.htm",
+    "said": "Friday, November 27, 2026 ... DATES: Submit comments on the scope of the EIS by December 28, 2026. ... then operating a facility for up to 40 years that enriches uranium. ... The site proposed for the GMPEF is situated on approximately 107 acres of land leased from the U.S. Department of Energy Paducah Site ... the NRC will first conduct a scoping process and, as soon as practicable thereafter, will prepare a draft EIS for public comment.",
+    "publisher": "US Nuclear Regulatory Commission, in the Federal Register"
+   }
+  }
+ ],
+ "press_only": [
+  {
+   "what": "Radiant raised its Series D to USD 350 million from USD 300 million, reported on 7 January 2026 (found by an earlier fill, not read again)",
+   "url": "https://www.axios.com/pro/climate-deals/2026/01/07/radiant-series-d-350-million-advanced-nuclear"
+  },
+  {
+   "what": "Uranium Digital closed a Series A of USD 16.5 million led by Blockchain Capital in October 2026, reported on 5 November 2026 (found by an earlier fill, not read again)",
+   "url": "https://fortune.com/"
+  }
+ ],
+ "not_found": [
+  "Uranium Digital, round: uraniumdigital.com, Blockchain Capital's post of 5 November 2026 and Framework Ventures' portfolio still give no round, sum or closing day."
+ ],
+ "permission": [
+  {
+   "url": "https://efts.sec.gov/LATEST/search-index",
+   "why": "its robots file answers 403: the SEC's full-text search, for a Form D of Radiant, Nusano or Uranium Digital"
+  }
+ ]
+}

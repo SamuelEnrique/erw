@@ -1817,7 +1817,7 @@ def lead_of_rows(rounds, log, neighbors=None):
         amount = f"USD {whole_ / 1000:.2f} billion in all" if whole_ and whole_ >= 1000 else f"USD {whole_:g} million in all" if whole_ else re.sub(r"^((?:(?:up to|more than|over|about|nearly|almost|at least|approximately) )*)(.*) USD$", r"\1USD \2", x["amount"])
         when = iso_in_words(str(x["date"]))
         when = when.split(" ", 1)[1] if re.match(r"\d{1,2} [A-Z]", when) else when
-        who = x["investors"] if isinstance(x["investors"], str) and not re.search(r"not (?:named|disclosed|stated)|none named", x["investors"]) else ""
+        who = x["investors"] if isinstance(x["investors"], str) and not re.search(r"not (?:named|disclosed|stated)|none named|^(?:the )?(?:buyers|public)\b", x["investors"]) else ""
         # chain 975 (five writers of try 5: "from arranged by Founders First Advisory", "from Centaurus Capital (lead); New System
         # Ventures (lead)", "from U.S. Department of Energy"): the leads are named as leads, an arranger as one
         leads_ = [m_.group(1).strip() for m_ in (re.match(r"(.*?)\s*\((?:co-)?leads?\b[^)]*\)", p_.strip()) for p_ in who.split(";")) if m_]
@@ -3476,6 +3476,9 @@ def scaled_twin(text, s, log, where):
         for m in re.finditer(r"(?<![\w.,-])(\d[\d,]*(?:\.\d+)?)\s*(kW|MW|GW|kWh|MWh|GWh|TWh)\b", sent) if i and (of_leaving or not leaving.search(sent)) else ():
             # (the writer of geothermal try 3: Fervo's 396 MW sold to Google, cut as another count of the requests of 2002 to 2025)
             if re.match(r"[^.;]{0,30}\b(?:contract\w*|sold|agreement)\b", sent[m.end():]) and not re.search(r"\bcontract|\bagreement|\bsold\b", str(s.get("title")), re.I):
+                continue
+            # (the writer of geothermal try 6: the 60.0 MW plants plan to add, cut as another count of what started)
+            if re.search(r"\b(?:plans?|planned|expect(?:s|ed)?) to (?:add|start|build)\b[^.;]{0,20}$", sent[:m.start()]) and not re.search(r"\bplan", str(s.get("title")), re.I):
                 continue
             k = scales.get(m.group(2).lower())
             if k is None:

@@ -1,0 +1,35 @@
+{
+ "key": "pellets",
+ "niche": "US wood pellet production for export",
+ "geography": "United States",
+ "by": "mender of the look-again pass (pellets_w1)",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "A step of the European Union's 2023 renewable energy directive became due from this day at the earliest: plants of 10 MW or more that started before 2021 must cut greenhouse gases by at least 80 percent once they have run for 15 years; the directive also bars direct support for burning saw logs, veneer logs, industrial grade roundwood, stumps and roots.",
+   "date": "2026-01-01",
+   "what": "A step of the European Union's 2023 renewable energy directive became due from this day at the earliest: plants of 10 MW or more that started before 2021 must cut greenhouse gases by at least 80 percent once they have run for 15 years; the directive also bars direct support for burning saw logs, veneer logs, industrial grade roundwood, stumps and roots. Nor may member states grant or renew support for power from forest biomass in plants that make only electricity, with exceptions such as coal regions in transition. By 2027 the Commission is to report on whether to limit support further.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "European Union",
+   "law": true,
+   "rank": 1,
+   "url": "https://eur-lex.europa.eu/eli/dir/2023/2413/oj/eng",
+   "title": "Directive (EU) 2023/2413",
+   "said": "Member States shall not grant direct financial support for: (a) the use of saw logs, veneer logs, industrial grade roundwood, stumps and roots to produce energy ... Member States shall not grant new support or renew any support for the production of electricity from forest biomass in electricity-only installations, unless such electricity meets at least one of the following conditions ... territorial just transition plan ... By 2027, the Commission shall publish a report ... and shall assess the possibility for further limitations regarding support schemes for forest biomass. ... equal to or exceeding 10 MW that started operating before 1 January 2021, at least 80 % after they have been operating for 15 years, at the earliest from 1 January 2026 and at the latest from 31 December 2029",
+   "publisher": "European Union, Official Journal",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-17",
+    "what": "The Commission published draft rules to tighten the certification that shows renewable fuels meet the directive's sustainability and greenhouse gas criteria, for suppliers outside the European Union as well as inside it. Comments are open until 28 January 2027, and the rules are to be adopted in 2027.",
+    "url": "https://energy.ec.europa.eu/news/sustainability-certification-renewables-commission-launches-call-feedback-revision-rules-2026-12-17_en",
+    "said": "The European Commission has published a call for feedback on draft rules updating the sustainability certification of renewable fuels. Verification of renewable fuels' compliance with sustainability and greenhouse gas emissions saving criteria is required under the Renewable Energy Directive (EU) 2018/2001. ... This will ensure a level playing field in certification not only among all EU countries, but also in non-EU countries that supply the EU market with raw materials and fuels. ... submit feedback on the draft text by 28 January 2027. This input will be taken into account by the Commission before the text is put to a vote in the relevant comitology committee and formally adopted in 2027.",
+    "publisher": "European Commission"
+   }
+  }
+ ],
+ "press_only": [],
+ "not_found": [],
+ "permission": []
+}
