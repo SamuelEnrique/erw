@@ -776,7 +776,7 @@ docs/guide.md, the reader's guide.
 
 ## 10. Every table: the catalogue (generated)
 
-Generated: 2026-12-22T13:55:27Z by scripts/build_llms.py from warehouse/metadata/coverage.csv (newest last_run: 2026-12-22T13:48:26Z), warehouse/metadata/sources.csv, the package's license record (erw/data/tables.csv), the Redivis release records (docs/redivis/) and site/lib/pages.ts. Not edited by hand. The chat's briefing leaves this section out; its list_tables tool reads the same record.
+Generated: 2026-12-22T13:58:51Z by scripts/build_llms.py from warehouse/metadata/coverage.csv (newest last_run: 2026-12-22T13:48:26Z), warehouse/metadata/sources.csv, the package's license record (erw/data/tables.csv), the Redivis release records (docs/redivis/) and site/lib/pages.ts. Not edited by hand. The chat's briefing leaves this section out; its list_tables tool reads the same record.
 
 733 tables: 557 public, 176 held. Spans and rows move daily: erw.coverage() gives today's.
 
@@ -1583,7 +1583,7 @@ The tools' pages, Analysis:
 
 The tools' pages, Games:
 - /play/battery (Home battery game): Run a home battery through a real day of ERCOT prices: charge cheap, sell dear, answer the fleet call, and see what perfect foresight would have earned.
-- /tour (The tour): A guided path for a first visit, one page a stop with Back and Next: the three tools, the grid, research, the price board and the digest, then the whole country: its regions, a storm across it, demand, trade, the resource map, where energy goes, the energy of AI, every state, grid conditions, the ERW forecast and energy equities.
+- /tour (The tour): A guided path for a first visit, one page a stop with Back and Next: the three tools, the grid, research, the price board and the digest, then the whole country: its regions, a storm across it, demand, trade, the resource map, where energy goes, the energy of AI, every state and grid conditions.
 - /learn/bill (What is on a bill): Five real electricity bills built line by line from the tariffs (PG&E, SCE and SDG&E in California; Oncor and CenterPoint in Texas), and how much of each is the wholesale price of energy.
 - /learn/problems (Problem sets): Eleven sets of questions for a class: know your grid; prices and your bill; when the grid broke; storage and taxes; networks and money; five on the whole country; and the ERW forecast's report card. Each answer is worked from the warehouse's tables or the page files built from them.
 - /play/ev (Should your family get an EV?): For a middle-schooler and their parents: what driving costs in your state on gasoline and on electricity, payback and net present value, and every number with its source, ready to print.

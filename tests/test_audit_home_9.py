@@ -37,8 +37,13 @@ class TheTourCount(unittest.TestCase):
         lead = src("site", "app", "tour", "page.tsx")
         self.assertNotIn("Twelve stops", line)
         self.assertNotIn("eight minutes", line)
+        self.assertIn("its regions, a storm across it, demand, trade, the resource map, where energy goes, the energy of AI, every state and grid conditions.", line)
+        # session 30035 (row C990-28): the page's introduction is made of the stops' own titles, so it names each and no other;
+        # the two stops that wait (the ERW forecast, energy equities) are promised in neither place
+        self.assertIn("listWords(STOPS.slice(RULED_STOPS.length)", lead)
         for words in (line, lead):
-            self.assertIn("its regions, a storm across it, demand, trade, the resource map, where energy goes, the energy of AI, every state, grid conditions, the ERW forecast and energy equities", words)
+            self.assertNotIn("energy equities\"", words)
+        self.assertNotIn("forecast", line)
 
 
 if __name__ == "__main__":
