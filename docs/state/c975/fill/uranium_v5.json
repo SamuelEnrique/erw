@@ -1,0 +1,234 @@
+{
+ "key": "uranium",
+ "niche": "Uranium and enrichment for US reactors",
+ "geography": "United States",
+ "by": "mender, repair after the second reader of uranium_v4",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Solstice Advanced Materials",
+   "role": {
+    "value": "Sells uranium conversion services, the step that turns uranium concentrate into the gas that enrichment plants take in. Orders of its nuclear business stood at USD 2.6 billion when it reported on 4 November 2026; nuclear sales were USD 66 million in the third quarter of 2026, up 4% on a year before.",
+    "as_of": "2026-11-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/2064953/000206495326000098/exhibit991-earningsrelease.htm",
+    "publisher": "Solstice Advanced Materials (SEC filing)",
+    "said": "MORRIS PLAINS, N.J., November 4, 2026 ... Nuclear 66 63 4% ... Nuclear revenues increased 4% in the third quarter of 2026 compared to the third quarter of 2025. ... Demand for the Company’s conversion services continues to be robust, with the backlog for Nuclear now at $2.6 billion."
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "DISA Uranium",
+   "round": {
+    "date": "2026-12-14",
+    "kind": "private placement",
+    "amount": "more than USD 150 million in commitments, of which USD 105 million closed on 19 August 2026 and more than USD 45 million was added in December",
+    "investors": "IsoEnergy, Tembo Capital, BHP, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs, Veriten, Constellation, two pension funds and Tribeca Nuclear Energy Opportunities Fund",
+    "url": "https://www.sec.gov/Archives/edgar/data/1997377/000127956926001147/ex991.htm",
+    "publisher": "IsoEnergy, its largest shareholder (SEC filing)",
+    "said": "has upsized its oversubscribed private placement financing to more than US$150 million. DISA Uranium secured more than US$45 million in additional investment commitments from Constellation, two major pension funds and Tribeca Nuclear Energy Opportunities Fund (\"Tribeca\"). The initial closing on August 19, 2026, raised US$105 million. ... including, IsoEnergy, Tembo Capital, BHP, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs and Veriten"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Radiant",
+   "round": {
+    "date": "2025-12-17",
+    "kind": "Series D",
+    "amount": "more than USD 300 million, as announced on 17 December 2025",
+    "investors": "led by Draper Associates and Boost VC, with existing investors",
+    "url": "https://www.orrick.com/en/News/2025/12/Radiant-Closes-Over-300-Million-in-Series-D-Funding",
+    "publisher": "Orrick (Radiant's counsel in the round)",
+    "said": "December.17.2025 ... has successfully closed a Series D financing raising more than $300 million to advance its mission of developing mass-produced nuclear microreactors. The round was led by Draper Associates and Boost VC and also includes financial commitments from current investors. Orrick advised Radiant."
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Global Laser Enrichment",
+   "role": {
+    "value": "Holds the NRC licence, issued on 30 November 2026, to build and run a laser enrichment plant at Paducah, Kentucky, for up to 2,000 tonnes a year of natural-grade uranium and 6 million SWU a year of enrichment. It would start by enriching over 200,000 tonnes of the government's depleted stock; its technology is still to be shown at full scale.",
+    "as_of": "2026-11-30",
+    "url": "https://www.silex.com.au/silex-technology/global-laser-enrichment/",
+    "publisher": "Silex Systems (its majority owner)",
+    "said": "remain focused on the TRL-7 program, which will result in the detailed design and demonstration of the SILEX technology with full-scale production equipment ... acquisition of over 200,000 metric tonnes of depleted tails owned by the DOE, provides the feedstock ... On 30 November 2026, the US Nuclear Regulatory Commission (NRC) issued GLE a full licence under 10 CFR Part 70, which authorises the construction and operation of the planned PLEF in Paducah, Kentucky. ... annual production of up to 2,000 MTU of natural UF6 and up to 6 million units of enrichment (i.e., Separative Work Units (SWU)) to produce LEU"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Silex Systems",
+   "role": {
+    "value": "Australian company that owns the SILEX laser enrichment process and 51% of Global Laser Enrichment, which alone may use it for uranium and which the NRC licensed on 30 November 2026 to build a plant at Paducah, Kentucky. Silex is due a royalty of at least 7% of that company's enrichment revenue and USD 20 million of milestone payments.",
+    "as_of": "2026-11-30",
+    "url": "https://www.silex.com.au/silex-technology/global-laser-enrichment/",
+    "publisher": "Silex Systems",
+    "said": "Global Laser Enrichment (GLE) is jointly owned by Silex Systems Limited (51%) and Cameco Corporation (49%) GLE is the exclusive licensee of the SILEX technology for uranium enrichment ... GLE was issued an NRC licence on 30 November 2026 which authorises the construction and operation of the planned PLEF in Paducah, Kentucky. ... Perpetual royalty of a minimum of 7%: payable to Silex on GLE’s enrichment (SWU1) revenues from use of the SILEX technology US$20 million in Milestone Payments: payable to Silex"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-10-16",
+   "what": "By Executive Order 14436 the President waived the duties of the Graham Act and most of its sanctions and restrictions, its section 111 on Russian uranium among them, until he or the Secretary of State decides that more is needed. He handed the duty in section 111(a), to carry out the import ban of 2024, to the Secretary of Energy. The waivers are of the Graham Act only, not of the ban of 2024.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "The White House; US Department of Energy; US Department of State",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/10/implementing-the-lindsey-o-graham-sanctioning-russia-and-iran-act-of-2026/",
+   "title": "Executive Order 14436, Implementing the Lindsey O. Graham Sanctioning Russia and Iran Act of 2026",
+   "publisher": "The White House",
+   "said": "October 16, 2026 Executive Order 14436 ... I hereby waive the application of any duties provided for in sections 112 and 113 of the Graham Act or this order. ... I hereby waive the application of the following sanctions provisions with respect to foreign persons and restrictions with respect to persons: sections 102(a), 102(e), 103, 104, 105, 106, 107, 108, 109, 110, 111, and 117 of the Graham Act. ... shall remain in effect until such time as the President or the Secretary of State ... determine that further action is appropriate. ... section 111(a) to the Secretary of Energy, in consultation with the Secretary of State, the Secretary of Commerce, and the Secretary of the Treasury",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-05",
+    "what": "The waivers can be withdrawn, and the ban of 2024 still holds: after the order Centrus, which buys from Russia's TENEX, reported that it still needs waivers of the ban from the Department of Energy.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+    "publisher": "Centrus Energy (SEC filing)",
+    "said": "The “Prohibiting Russian Uranium Imports Act” enacted in May 2024 that bans imports of LEU from Russia into the U.S., effective August 11, 2024, subject to issuance of waivers by the DOE ... The U.S. ban on imports of Russian LEU, without the grant of additional timely waivers, would have a negative material impact on our business. ... waiving most of the requirements under the Graham Act via the October 16, 2026, Executive Order 14436 ... However, should the waiver be subsequently removed, this could lead to the imposition of duties of up to 500% on goods being imported from Russia."
+   }
+  },
+  {
+   "gap": "The Lindsey O. Graham Sanctioning Russia and Iran Act of 202",
+   "date": "2026-09-18",
+   "what": "The Lindsey O. Graham Sanctioning Russia and Iran Act of 2026 became law: it orders duties of up to 500% on goods from Russia, tells the President to carry out the existing ban on Russian uranium, and from the day the waivers of that ban must end, 1 January 2028, orders sanctions on the heads of Rosatom. It exempts low-enriched uranium imported under such a waiver.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "US Congress; The White House",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ111/html/PLAW-119publ111.htm",
+   "title": "Public Law 119-111",
+   "publisher": "US Congress (Public Law 119-111)",
+   "said": "the President shall take all necessary steps to implement the requirements of section 3112A(d) of the USEC Privatization Act ... Beginning on the date described in section 3112A(d)(2)(C) of the USEC Privatization Act ... the President shall impose sanctions described in section 102(e) with respect to any ... leaders, officials, senior executive officers, or members of the board of directors of ... Rosatom State Atomic Energy Corporation ... to a rate of up to 500 percent ad valorem. ... This title shall not apply with respect to imports into the United States of low-enriched uranium ... for which a waiver has been issued ... Approved September 18, 2026.",
+   "state": {
+    "is": "followed",
+    "date": "2026-10-16",
+    "what": "By Executive Order 14436 the President waived the Act's duties and most of its sanctions, those of section 111 on Russian uranium among them, and passed the task of carrying out the uranium ban to the Secretary of Energy.",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/10/implementing-the-lindsey-o-graham-sanctioning-russia-and-iran-act-of-2026/",
+    "publisher": "The White House",
+    "said": "October 16, 2026 Executive Order 14436 ... I hereby waive the application of any duties provided for in sections 112 and 113 of the Graham Act or this order. ... I hereby waive the application of the following sanctions provisions with respect to foreign persons and restrictions with respect to persons: sections 102(a), 102(e), 103, 104, 105, 106, 107, 108, 109, 110, 111, and 117 of the Graham Act. ... section 111(a) to the Secretary of Energy"
+   }
+  },
+  {
+   "gap": "The Prohibiting Russian Uranium Imports Act became law: from",
+   "date": "2024-05-13",
+   "what": "The Prohibiting Russian Uranium Imports Act became law: from 90 days later it bans imports of low-enriched uranium from Russia until the end of 2040. The Secretary of Energy may waive the ban within yearly limits (464,183 kilograms in 2026 and 459,083 in 2027), but every waiver ends by 1 January 2028, so from that day none may come in for US power reactors.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "US Congress; US Department of Energy",
+   "law": true,
+   "rank": 1,
+   "state": {
+    "is": "followed",
+    "date": "2026-10-16",
+    "what": "The Graham Act of September 2026 had told the President to carry out this ban. By Executive Order 14436 he waived most of that Act, its section on Russian uranium included, and gave the task to the Secretary of Energy. The order waives nothing in this ban.",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/10/implementing-the-lindsey-o-graham-sanctioning-russia-and-iran-act-of-2026/",
+    "publisher": "The White House",
+    "said": "Executive Order 14436 ... On September 18, 2026, I signed the Graham Act into law. ... I hereby waive the application of the following sanctions provisions with respect to foreign persons and restrictions with respect to persons: sections 102(a), 102(e), 103, 104, 105, 106, 107, 108, 109, 110, 111, and 117 of the Graham Act. ... I hereby delegate the functions and authorities vested in the President by the Graham Act as follows: ... section 111(a) to the Secretary of Energy"
+   }
+  },
+  {
+   "gap": "The NRC issued Global Laser Enrichment a licence to build and operate the Paducah",
+   "date": "2026-11-30",
+   "what": "The NRC issued Global Laser Enrichment a licence to build and operate the Paducah Laser Enrichment Facility in Kentucky, the first for a new US commercial enrichment plant in more than a decade, after a review of 16 months. The plant would recover uranium from the government's depleted stock and also enrich uranium for reactor fuel.",
+   "kind": "licence or permit",
+   "parties": "Global Laser Enrichment; NRC; Silex Systems; Cameco",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.nrc.gov/about-nrc/news-releases/2026/26-085",
+   "title": "NRC Licenses World's First Commercial Laser Uranium Enrichment Plant",
+   "publisher": "NRC",
+   "said": "The Nuclear Regulatory Commission has issued a license to Global Laser Enrichment to build and operate the Paducah Laser Enrichment Facility in McCracken County, Kentucky. The license marks the NRC’s first authorization for a new commercial uranium enrichment facility in more than a decade. The agency completed its safety, security and environmental reviews in 16 months ... would use laser technology to recover usable uranium from depleted uranium stockpiles stored at the Department of Energy’s Paducah Site. It would also enrich uranium for use in nuclear fuel",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-30",
+    "what": "The licence is issued, but the plant is not certain: Global Laser Enrichment said it was still working towards a final investment decision and on scaling up its technology.",
+    "url": "https://www.gle-us.com/wp-content/uploads/2026/11/NRC-Issues-PLEF-License.pdf",
+    "publisher": "Global Laser Enrichment",
+    "said": "November 30, 2026 ... has issued a special nuclear material license under 10 CFR Part 70 authorizing the construction and operation of the planned Paducah Laser Enrichment Facility ... We remain focused on technology scale-up, commercial development activities, and achieving the key milestones needed to support a final investment decision and commencement of commercial operations."
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06-30",
+   "what": "The Department of Energy stopped paying for new HALEU from the demonstration cascade that Centrus runs at Piketon, Ohio: of the two years of options left it took up three months, of upkeep and storage with no production, for USD 15 million. It has told Centrus that it does not now intend to use the rest, and the budget proposed for 2027 holds no more money for the cascade, which made up USD 0.8 billion of Centrus's orders on that day.",
+   "kind": "loan, guarantee, award or programme",
+   "parties": "US Department of Energy, Centrus Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026053863/leu-20260630.htm",
+   "title": "Centrus's quarterly report for the three months to 30 June 2026",
+   "publisher": "Centrus Energy (SEC filing)",
+   "said": "On June 30, 2026, DOE issued an amendment to the HALEU Operation Contract to extend the period of performance to September 30, 2026 and to divide the upcoming two-year option period ... Option 1b now requires three months of cascade maintenance and HALEU storage, with no HALEU production, for a fixed price of $15.0 million. ... The current DOE budget proposed for fiscal year 2027 does not include further funding for the operation of the HALEU cascade under the HALEU Operation Contract, which represents $0.8 billion of the Technical Solutions backlog as of June 30, 2026. Separately, DOE has communicated that it does not currently intend to exercise further options under the HALEU Operation Contract.",
+   "state": {
+    "is": "followed",
+    "date": "2026-10-20",
+    "what": "The three months ended on 30 September. On 20 October the Department passed the HALEU made, and the cost of looking after it, to Centrus, which means to run the cascade for its own customers; the agreements for that were not yet reached on 5 November.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+    "publisher": "Centrus Energy (SEC filing)",
+    "said": "the DOE exercised Option 1b, which ended on September 30, 2026. ... on October 20, 2026, the Company signed a contract with the DOE (the “HALEU Transfer Agreement”) under which the DOE transferred to ACO title to certain materials produced or procured under the HALEU Operation Contract, including HALEU ... and ACO assumed the DOE’s financial and operational responsibility ... the Company is working with DOE on further agreements to enable the Company to privately operate the cascade indefinitely on a commercial basis, but there can be no assurances that any additional agreements are ultimately agreed."
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-19",
+   "what": "Solstice Advanced Materials said in its annual report that the Department of Energy will share in some of the costs of expanding its uranium conversion plant at Metropolis, Illinois, the only one in the United States that makes uranium hexafluoride, and will repay it for certain litigation costs. Solstice may owe damages if it misses the timing set for projects the Department helps to pay for.",
+   "kind": "loan, guarantee, award or programme",
+   "parties": "US Department of Energy, Solstice Advanced Materials",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2064953/000206495326000008/sols-20251231.htm",
+   "title": "Solstice Advanced Materials' annual report for 2025",
+   "publisher": "Solstice Advanced Materials (SEC filing)",
+   "said": "Because the AES Facility is the sole domestic facility producing uranium hexafluoride gas ... the Department of Energy has entered into an agreement with the Company pursuant to which the Department of Energy will share in certain costs in connection with the expansion of our AES Facility. While we do not believe it to be a probable scenario, if we do not meet certain timing requirements for completing projects partially funded by the Department of Energy, we may be required to pay liquidated damages. ... radiation contamination of properties around the plant by the city of Metropolis, Illinois ... extending reimbursement to the Company for certain litigation costs.",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-04",
+    "what": "The repayment now covers settlement costs too: in September 2026 Solstice reached an agreement in principle to settle all the lawsuits over the plant, which still needs a final agreement and the court's approval.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2064953/000206495326000100/sols-20260930.htm",
+    "publisher": "Solstice Advanced Materials (SEC filing)",
+    "said": "In September 2026, the Company announced that it had reached an agreement in principle with plaintiffs ... on a global settlement of all litigation relating to the Metropolis facility, which agreement in principle is subject to a final settlement agreement and review and approval by the court and other stakeholders. ... extending reimbursement to the Company for certain litigation and settlement costs."
+   }
+  }
+ ],
+ "not_found": [
+  "Any act on Russian uranium under the Graham Act after 16 October 2026: the Federal Register's search, read on 22 December 2026, holds no later document that names the Act.",
+  "Radiant's Series D after 17 December 2025: radiantnuclear.com, dcvc.com and boost.vc give no later sum; SEC's full-text search refuses automated readers.",
+  "One page that gives both Solstice's USD 2.6 billion of orders and that Metropolis is the only US conversion plant: the first is in its release of 4 November 2026, the second in its annual report, so the second stands in the event of 19 February 2026."
+ ],
+ "press_only": [
+  {
+   "what": "Radiant raised its Series D to USD 350 million from USD 300 million, reported by Axios on 7 January 2026 and listed by its investor DCVC as a headline only.",
+   "url": "https://www.axios.com/pro/climate-deals/2026/01/07/radiant-series-d-350-million-advanced-nuclear"
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://efts.sec.gov/",
+   "why": "robots.txt cannot be read (HTTP 403): the SEC's full-text search, for Radiant's Form D"
+  },
+  {
+   "url": "https://investor.solstice.com/",
+   "why": "robots.txt cannot be read (HTTP 403)"
+  }
+ ]
+}

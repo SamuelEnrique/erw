@@ -1,0 +1,13 @@
+{
+ "key": "biodiesel",
+ "niche": "Renewable diesel and biodiesel made in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.status",
+   "claim": "NXTClean Fuels (was NEXT Renewable Fuels): is Private, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1755471/000110465926017631/xslFormDX01/primary_doc.xml",
+   "said": "Notice of Exempt Offering of Securities ... Corporation ... NEXT Renewable Fuels, Inc. ... Christopher Efird Executive Chairman 2026-02-19"
+  }
+ ]
+}

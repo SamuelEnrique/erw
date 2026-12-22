@@ -1,0 +1,123 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "by": "filler s1, the last empty company cells",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "AlterG Resources",
+   "status": {
+    "value": "Private",
+    "url": "https://altergresources.com/",
+    "said": "serves as Legal Counsel for AlterG Resources LLC ... Itzhak Gartenberg CEO & Co-Founder ... Nicholas Goodman President & Co-Founder",
+    "publisher": "AlterG Resources"
+   },
+   "owner": {
+    "value": "Founded by Itzhak Gartenberg, its chief executive, and Nicholas Goodman, its president; its shareholders are not published",
+    "url": "https://altergresources.com/",
+    "said": "Itzhak Gartenberg CEO & Co-Founder ... Nicholas Goodman President & Co-Founder",
+    "publisher": "AlterG Resources",
+    "as": "owner"
+   },
+   "not_found": {
+    "round": "altergresources.com names no financing; no filer of that name at the SEC",
+    "role": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "GreenFire Energy",
+   "status": {
+    "value": "Private",
+    "url": "https://www.vallourec.com/app/uploads/2022/05/20220518-Vallourec-Press-Release-Q1-2022-results.pdf",
+    "said": "On May 3, 2022, Vallourec announced an investment in GreenFire Energy Inc., an American start-up developing Advanced Geothermal Systems ... This transaction was carried out alongside other major investors, Baker Hughes and Helmerich & Payne.",
+    "publisher": "Vallourec (an investor in GreenFire Energy)"
+   },
+   "owner": {
+    "value": "Baker Hughes, Helmerich & Payne and Vallourec",
+    "url": "https://www.vallourec.com/app/uploads/2022/05/20220518-Vallourec-Press-Release-Q1-2022-results.pdf",
+    "said": "On May 3, 2022, Vallourec announced an investment in GreenFire Energy Inc., an American start-up developing Advanced Geothermal Systems ... This transaction was carried out alongside other major investors, Baker Hughes and Helmerich & Payne.",
+    "publisher": "Vallourec (an investor in GreenFire Energy)",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2022-05-03",
+    "kind": "venture investment",
+    "amount": "not disclosed",
+    "investors": "Vallourec, alongside Baker Hughes and Helmerich & Payne",
+    "url": "https://www.vallourec.com/app/uploads/2022/05/20220518-Vallourec-Press-Release-Q1-2022-results.pdf",
+    "said": "On May 3, 2022, Vallourec announced an investment in GreenFire Energy Inc., an American start-up developing Advanced Geothermal Systems ... This transaction was carried out alongside other major investors, Baker Hughes and Helmerich & Payne.",
+    "publisher": "Vallourec (an investor in GreenFire Energy)"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "400C Energy",
+   "owner": {
+    "value": "Co-founded by Blake Wood, its chief executive; its shareholders are not published",
+    "url": "https://www.400cenergy.com/general-8",
+    "said": "said Blake Wood, Cofounder and CEO of 400C Energy.",
+    "publisher": "400C Energy",
+    "as": "owner"
+   },
+   "not_found": {
+    "status": "400cenergy.com (home, media, release of 22 September 2026), Stanford's TomKat Center and the Department of Energy do not say what kind of company it is or how it is held; no filer of that name at the SEC",
+    "round": "the same pages name no round; the money they name is federal, up to USD 7.8 million",
+    "role": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Cyrq Energy",
+   "status": {
+    "value": "Private",
+    "url": "https://www.swri.org/sites/default/files/documents/gems-donald-leger-2023.pdf",
+    "said": "Cyrq is the second largest privately held geothermal power producer in the U.S.",
+    "publisher": "Cyrq Energy (its presentation, kept by Southwest Research Institute)"
+   },
+   "owner": {
+    "value": "Funds of Macquarie Asset Management, as Cyrq said in November 2023",
+    "url": "https://www.swri.org/sites/default/files/documents/gems-donald-leger-2023.pdf",
+    "said": "Cyrq Energy GEMS Workshop November 2023 ... Cyrq is a portfolio company of Macquarie Asset",
+    "publisher": "Cyrq Energy (its presentation, kept by Southwest Research Institute)",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Critical Energy",
+   "round": {
+    "date": "2026-06-18",
+    "kind": "venture investment",
+    "amount": "not disclosed",
+    "investors": "MaC Venture Capital",
+    "url": "https://criticalenergy.com/",
+    "said": "06.18.26 MaC Venture Capital is excited to announce investment into Critical",
+    "publisher": "Critical Energy"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [],
+ "permission": [
+  {
+   "url": "https://www.greenfireenergy.com/series-a-financing/",
+   "why": "its robots file answers HTTP 403"
+  }
+ ],
+ "press_only": [
+  "Critical Energy: USD 22 million seed, June 2026: https://www.thinkgeoenergy.com/critical-energy-raises-22m-seed-funding-for-modular-geothermal-power-plants/"
+ ]
+}

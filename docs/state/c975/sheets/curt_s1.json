@@ -1,0 +1,19 @@
+{
+ "key": "curt",
+ "niche": "Curtailed wind and solar power and where the surplus goes",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Black Hills Corp.: what it does in the niche: Two of the group's electric utilities, Black Hills Power and Cheyenne Light, Fuel and Power, entered California ISO's Western Energy Imbalance Market on 6 May 2026 (as of 2026-05-06)",
+   "url": "https://www.caiso.com/about/news/news-releases/black-hills-corp-s-south-dakota-and-wyoming-electric-utility-subsidiaries-join-western-energy-imbalance-market",
+   "said": "Two electric utility subsidiaries of Black Hills Corporation, a utility based in Rapid City, South Dakota ... are now participating in the Western Energy Imbalance Market (WEIM). Black Hills Power Inc. and Cheyenne Light, Fuel and Power Company, which both do business as Black Hills Energy, entered the WEIM market on May 6."
+  },
+  {
+   "id": "c1.status",
+   "claim": "Black Hills Corp.: is Public, listed as NYSE: HZN, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1130464/000110465926127601/tm2629827d1_8k.htm",
+   "said": "Common stock of $1.00 par value HZN The New York Stock Exchange ... Bright Horizon Energy Corporation, a South Dakota corporation formerly known as Black Hills Corporation"
+  }
+ ]
+}

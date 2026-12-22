@@ -1,0 +1,43 @@
+{
+ "key": "lng",
+ "niche": "US LNG export terminals",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.status",
+   "claim": "Delfin Midstream Inc.: is Private, today",
+   "url": "https://www.energy.gov/sites/default/files/2026-07/Delfin%20DOE%20filing%20re.%20FLNG%201%20JV%20ownership%20%28070126%20Final%29_Structure%20Chart.pdf",
+   "said": "Delfin LNG has been, and remains, a wholly-owned subsidiary of Delfin Midstream, Inc. (\"DMI\"). ... MOL through its subsidiary Pegasus Investment, US, LLC (\"Pegasus\") acquired a 3.18% ownership interest in DMI."
+  },
+  {
+   "id": "c2.owner",
+   "claim": "Glenfarne: is owned by Founded in 2011 by Brendan Duval, its managing partner; its shareholders are not published",
+   "url": "https://www.sec.gov/Archives/edgar/data/1818880/000121390022015165/f10k2021_glenfarnemerger.htm",
+   "said": "The Company is an affiliate of Glenfarne Group, LLC (\"Glenfarne\"). ... Brendan Duval is the founder and Managing Partner of Glenfarne ... Brendan founded Glenfarne in 2011 and is responsible for the strategic direction of the firm."
+  },
+  {
+   "id": "c3.status",
+   "claim": "Stonepeak: is Private, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984149/000110465924109644/tm2426418d1_sc13da.htm",
+   "said": "Stonepeak GP Investors Holdings Manager LLC is the general partner of Stonepeak GP Investors Upper Holdings LP. Mr. Dorrell serves as the sole member of Stonepeak GP Investors Holdings Manager LLC."
+  },
+  {
+   "id": "c3.owner",
+   "claim": "Stonepeak: is owned by Controlled by Michael Dorrell, its co-founder, chairman and chief executive, as sole member of the company at the head of its general partners",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984146/000114036123033518/brhc20055610_sc13d.htm",
+   "said": "Stonepeak GP Investors Holdings Manager LLC is the general partner of Stonepeak GP Investors Upper Holdings LP. Mr. Michael B. Dorrell is the Chairman, Chief Executive Officer, co-founder and sole member of Stonepeak GP Investors Holdings Manager LLC."
+  },
+  {
+   "id": "c4.status",
+   "claim": "Kimmeridge: is Private, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1706220/000090266425004824/xslSCHEDULE_13D_X01/primary_doc.xml",
+   "said": "The Reporting Person is managed by a board of managers, each of whom is a Managing Member of the Reporting Person, consisting of Benjamin Dell, Henry Makansi, Neil McMahon, Noam Lockshin, Alexander Inkster, Neda Jafar and Emily Mills ... The Reporting Person is a Delaware limited liability company."
+  },
+  {
+   "id": "c4.owner",
+   "claim": "Kimmeridge: is owned by Its managing members: Benjamin Dell, Henry Makansi, Neil McMahon, Noam Lockshin, Alexander Inkster, Neda Jafar and Emily Mills",
+   "url": "https://www.sec.gov/Archives/edgar/data/1706220/000090266425004824/xslSCHEDULE_13D_X01/primary_doc.xml",
+   "said": "The Reporting Person is managed by a board of managers, each of whom is a Managing Member of the Reporting Person, consisting of Benjamin Dell, Henry Makansi, Neil McMahon, Noam Lockshin, Alexander Inkster, Neda Jafar and Emily Mills ... The Reporting Person is a Delaware limited liability company."
+  }
+ ]
+}

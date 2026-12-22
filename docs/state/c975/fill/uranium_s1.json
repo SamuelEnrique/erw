@@ -1,0 +1,47 @@
+{
+ "key": "uranium",
+ "niche": "Uranium and enrichment for US reactors",
+ "geography": "United States",
+ "by": "filler s1, the last empty company cells",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "General Matter",
+   "round": {
+    "date": "2026",
+    "kind": "growth investment",
+    "amount": "not disclosed",
+    "investors": "Anti Fund",
+    "url": "https://antifund.com/",
+    "said": "General Matter Nuclear fuel infrastructure. Invested 2026·Growth",
+    "publisher": "Anti Fund (an investor in General Matter)"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "FluxPoint Energy",
+   "owner": {
+    "value": "Founded by Mike Chilton, its chief executive; its shareholders are not published",
+    "url": "https://www.fluxpointenergy.com/",
+    "said": "said Mike Chilton, Founder & CEO of FluxPoint Energy.",
+    "publisher": "FluxPoint Energy",
+    "as": "owner"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [],
+ "permission": [],
+ "press_only": [
+  "General Matter: raising about USD 500 million, March 2026: https://www.axios.com/pro/climate-deals/2026/03/13/general-matter-nuclear-fuel-enriched-uranium-haleu"
+ ]
+}

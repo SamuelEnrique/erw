@@ -117,9 +117,11 @@ NICHES = [
                "curtailment and where surplus goes", "curtailed wind and solar power and where the surplus goes", "curtailment"],
      "question": "How much wind and solar output do the grids curtail, and what takes up the surplus (batteries charging, exports, flexible load)?",
      "own": [own("iso_curtailment_monthly", r"caiso:ISO", r"curtailed_solar_mwh", "CAISO solar curtailed", "CAISO's solar output curtailed in the month, MWh"),
+             # chain 975 (curtailment try 3, reader A: both charts were CAISO solar and nearly one number, 192,592 and 192,495 MWh
+             # in November 2026): wind stands second, the local part of solar after it
+             own("iso_curtailment_monthly", r"caiso:ISO", r"curtailed_wind_mwh", "CAISO wind curtailed", "CAISO's wind output curtailed in the month, MWh"),
              own("iso_curtailment_monthly", r"caiso:ISO", r"curtailed_solar_local_mwh", "CAISO solar curtailed by local congestion", "the part of CAISO's curtailed solar output put down to local congestion, lines too full to carry it, in the month, MWh"),
              own("iso_curtailment_monthly", r"caiso:ISO", r"share_curtailed_pct", "CAISO share curtailed", "the share of CAISO's wind and solar output curtailed in the month"),
-             own("iso_curtailment_monthly", r"caiso:ISO", r"curtailed_wind_mwh", "CAISO wind curtailed", "CAISO's wind output curtailed in the month, MWh"),
              own("caiso_curtailment_profile", r"caiso:ISO", r"battery_charging_mwh", "CAISO battery charging", "the energy CAISO's batteries charged in the month: where midday surplus goes")],
      "near": [own("storage_buildout_monthly", r"iso:caiso", r"battery_operating_mw", "CAISO battery power", "battery storage operating in CAISO")]},
     {"key": "queue_withdrawals", "name": "Projects that leave the interconnection queue",

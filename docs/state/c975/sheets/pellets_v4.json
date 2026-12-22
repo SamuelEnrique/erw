@@ -1,0 +1,49 @@
+{
+ "key": "pellets",
+ "niche": "US wood pellet production for export",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.owner",
+   "claim": "Archer Forest Products: is owned by Albioma, with 80 percent since July 2026; Fram Renewable Fuels, which sold it that stake, keeps 20 percent",
+   "url": "https://albioma.com/app/uploads/2026/07/Albioma_CP_20260702_ENG.pdf",
+   "said": "Press release Paris La Défense, on July 2, 2026 ... Albioma has announced the acquisition of an 80% stake in Archer Forest Products, a wood pellet production facility located in the state of Georgia, USA, from Fram Renewable Fuels, a recognised pioneer in the sector, which will retain a 20% minority interest."
+  },
+  {
+   "id": "c2.role",
+   "claim": "Albioma: what it does in the niche: French power producer that bought 80 percent of Archer Forest Products, a Georgia mill of about 180,000 tonnes a year, in July 2026 to send its pellets to its own plants, those in the French Caribbean above all (as of 2026-07-02)",
+   "url": "https://albioma.com/app/uploads/2026/07/Albioma_CP_20260702_ENG.pdf",
+   "said": "Press release Paris La Défense, on July 2, 2026 ... Albioma has announced the acquisition of an 80% stake in Archer Forest Products, a wood pellet production facility located in the state of Georgia, USA ... The Archer facility has an annual production capacity of approximately 180,000 tonnes of wood pellets ... it benefits from logistics well suited to exporting pellets to Albioma's assets, particularly in the French Caribbean."
+  },
+  {
+   "id": "c2.status",
+   "claim": "Albioma: is Private, today",
+   "url": "https://www.albioma.com/en/finance/shareholding/",
+   "said": "Since October 13, 2022, Albioma's shareholding has changed. Following a friendly takeover bid, KKR Infrastructures, through Kyoto BidCo SAS, holds 94.5% of Albioma's capital. ... The Albioma Group has not been listed on the stock exchange since the same date."
+  },
+  {
+   "id": "c2.owner",
+   "claim": "Albioma: is owned by KKR, through Kyoto BidCo SAS, with 94.5% of the capital since October 2022; Bpifrance holds 4.4%",
+   "url": "https://www.albioma.com/en/finance/shareholding/",
+   "said": "Since October 13, 2022, Albioma's shareholding has changed. Following a friendly takeover bid, KKR Infrastructures, through Kyoto BidCo SAS, holds 94.5% of Albioma's capital. Among the other shareholders of the Group, Bpifrance holds 4.4%."
+  },
+  {
+   "id": "c4.role",
+   "claim": "Highland FR, LLC: what it does in the niche: Makes wood pellets at Pine Bluff, Arkansas, in the mill that was Fiber Resources; the state raised its limit from 150,000 to 180,000 tonnes a year in September 2026 (as of 2026-09-15)",
+   "url": "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/0684-AOP-R1-SOB.pdf",
+   "said": "Highland FR, LLC (formerly Fiber Resources, Inc.), located at 1609 Celia Road, Pine Bluff, AR 71611, is a pellet mill which processes green wood fiber to produce wood pellets. ... Revise the production limit from 150,000 to 180,000 metric tons of finished pellets per consecutive 12-month period."
+  },
+  {
+   "id": "c5.role",
+   "claim": "Enviva, LLC: what it does in the niche: Makes industrial wood pellets at 10 mills across the US South, Epes in Alabama among them, with a capacity of up to 5,500,000 tonnes a year, and ships them from 6 ports (as of 2026-04-24)",
+   "url": "https://www.envivabiomass.com/wp-content/uploads/Enviva-LLC_Supply-Base-Report_2026.pdf",
+   "said": "Enviva Epes SBP-12-17 ... Date report finalised: 24 Apr 2026 ... Enviva operates 10 pellet producing mills across the south. Enviva ships pellets from 6 port locations across the south. ... Annual maximum production capacity (metric tonnes): 5500000"
+  },
+  {
+   "id": "c5.owner",
+   "claim": "Enviva, LLC: its named investors include American Industrial Partners, through its fund AIPCF VIII, since 2024",
+   "url": "https://americanindustrial.com/portfolio/enviva/",
+   "said": "Enviva, LLC is a leading producer of industrial wood pellets ... Acquisition Year 2024 Status Current Industry Paper, Packaging, and Forest Products Fund AIPCF VIII"
+  }
+ ]
+}
