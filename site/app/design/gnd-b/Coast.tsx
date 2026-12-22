@@ -1,0 +1,20 @@
+"use client";
+// Chain 985 (session 33049), Map of resources direction B: a drive from the Pacific to the Atlantic along one parallel; the sun and the wind under the car are drawn as it goes.
+import { useRef, useState } from "react";
+import { Choose, Note, Say, Slide, useRun } from "../_lib/stage";
+import { Lit, lonOf, type Ground } from "../_lib/ground";
+
+const ROAD: [string, string, number][] = [["33", "33.4° north, by Phoenix", 40], ["39", "39.8° north, by Denver", 24], ["45", "45.0° north, by Minneapolis", 11]], MAX = { sun: 6.5, wind: 10 };
+export function Coast({ ground: g }: { ground: Ground }) {
+  const [k, setK] = useState("39"), r = ROAD.find((q) => q[0] === k)![2], cols = Array.from({ length: g.cols }, (_, c) => c).filter((c) => g.sun[r * g.cols + c] !== null), N = cols.length - 1, box = useRef<HTMLDivElement>(null), run = useRun(box, N, 9200), c = cols[Math.min(N, run.at)], s = g.sun[r * g.cols + c]!, w = g.wind[r * g.cols + c]!, done = run.at >= N, best = (q: "sun" | "wind") => cols.reduce((a, b) => (g[q][r * g.cols + b]! > g[q][r * g.cols + a]! ? b : a), cols[0]), deg = (q: number) => `${Math.abs(lonOf(g, q)).toFixed(0)}° west`, x = (q: number) => (1000 * (q + 0.5)) / g.cols, path = (q: "sun" | "wind") => cols.filter((z) => z <= c).map((z, i, a) => `${i === 0 || a[i - 1] !== z - 1 ? "M" : "L"}${x(z).toFixed(1)},${(120 - (120 * g[q][r * g.cols + z]!) / MAX[q]).toFixed(1)}`).join(""), heat = (i: number) => { const v = g.sun[i]!; const t = Math.max(0, Math.min(1, (v - 3) / 3)); return `rgb(${Math.round(244 - 20 * t)}, ${Math.round(236 - 82 * t)}, ${Math.round(218 - 160 * t)})`; };
+  const bs = best("sun"), bw = best("wind");
+  return (
+    <div ref={box}>
+      <div className="min-h-[182px] sm:min-h-[90px]"><Say wide={62}>{done ? <>On this road the best sun is at <span className="whitespace-nowrap text-accent">{deg(bs)}</span>, and the best wind at <span className="whitespace-nowrap text-accent">{deg(bw)}</span>.</> : <>At {deg(c)}: <span className="whitespace-nowrap tabular-nums text-accent">{s.toFixed(1)} kWh</span> of sun a square meter a day, and wind at <span className="whitespace-nowrap tabular-nums text-accent">{w.toFixed(1)} meters</span> a second.</>}</Say></div>
+      <div className="mt-3" style={{ maxWidth: 760 }}><Lit g={g} color={heat} line={{ row: r, col: c }} say={`The lower 48, the sun in color, with a road along ${ROAD.find((q) => q[0] === k)![1]}`} />
+        {(["sun", "wind"] as const).map((q) => <div key={q} className="mt-3"><p className="m-0 flex justify-between text-sm" style={{ maxWidth: "none" }}><strong>{q === "sun" ? "Sun" : "Wind, 100 meters up"}</strong><span className="font-mono tabular-nums">{(q === "sun" ? s : w).toFixed(1)} <span className="text-xs text-muted">{q === "sun" ? "kWh a square meter a day" : "meters a second"}</span></span></p><svg viewBox="0 0 1000 122" preserveAspectRatio="none" role="img" aria-label={`${q} along the road, from ${deg(cols[0])} to ${deg(cols[N])}, highest ${Math.max(...cols.map((z) => g[q][r * g.cols + z]!)).toFixed(1)} at ${deg(best(q))}`} className="mt-1 block w-full" style={{ height: 62 }}><line x1="0" x2="1000" y1="121" y2="121" stroke="var(--color-ink)" vectorEffect="non-scaling-stroke" /><path d={path(q)} fill="none" stroke={q === "sun" ? "#B07A1E" : "var(--color-ink)"} strokeWidth={3} vectorEffect="non-scaling-stroke" /></svg></div>)}</div>
+      <div className="mt-2 flex flex-wrap items-center gap-x-10 gap-y-2"><Choose label="Road" value={k} onPick={(q) => { setK(q); run.restart(); }} of={ROAD.map((q) => [q[0], q[1]] as const)} /><div className="min-w-0 flex-1" style={{ flexBasis: 380 }}><Slide run={run} now={deg(c)}><strong className="inline-block w-[82px] tabular-nums">{deg(c)}</strong></Slide></div></div>
+      <Note>Long-run averages from a model, not measurements at a site: sun on flat ground over 1998 to 2016, wind at 100 meters over 2007 to 2013. Cells of about 40 km. Both lines start at zero. The drive is along a parallel, not along a road you can take. Credit: U.S. Department of Energy, NLR and ALLIANCE, whose notice is kept with the figures.</Note>
+    </div>
+  );
+}

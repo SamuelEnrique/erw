@@ -477,6 +477,378 @@ What the audit found on today's page: scenarios A and B open identical, and the 
 
 Figures: by `docs/state/c985/tools/design_jobs_data.mjs`, which runs the live tool's own function at its own settings: 200 MW of wind in Texas is 515 years of building work and 44.7 jobs a year, as on the page.
 
+## Every state, two directions (session 33025)
+
+What the audit found on today's page: it shows a visitor a note about a robots file and a session number. Neither direction has a word of ours in it.
+
+| | A, "What powers your state." | B, "Fifty states, one color each." |
+|---|---|---|
+| First screen | One state's mix of fuels, picked from a tile map | The whole country in fifty tiles, each the color of its first fuel |
+| The motion is | A column a year from 2001 to 2025, the coal thinning, the wind and the sun widening | The same years, coal's color giving way to gas's |
+| Pictures | [1280](state-a_1280.png), [390](state-a_390.png), [film](state-a.mp4) | [1280](state-b_1280.png), [390](state-b_390.png), [film](state-b.mp4) |
+| Strong at | A visitor's own state in one tap | The finding without a word: coal was first in 32 states in 2001 and in 9 in 2025, gas in 27 |
+| Weak at | One state at a time | Says only what is first, not by how much |
+
+**Recommendation: B on the first screen, A when a tile is tapped.** On a phone a tile is 30 by 32 px, over the 24 px that WCAG 2.2 AA asks and under the 44 px we aim for. The same choice is a list under the tiles, 44 px high.
+
+Figures: `site/data/design985/where.json`, by `docs/state/c985/tools/design_where_data.py`, from the site's own page files; no request was made. Yearly generation by state, EIA. No state had solar first in 2025.
+
+## Consumption by sector, two directions (session 33026)
+
+What the audit found on today's page: its 8 download links refuse a visitor. The directions have none.
+
+| | A, "Who uses the power." | B, "Where business grew." |
+|---|---|---|
+| First screen | Homes, businesses and factories as three lines, with the day the first two crossed | Fifty tiles, darker the more the businesses of a state have grown since 2019 |
+| The motion is | Twenty-five years, twelve months at a time | 2019 to the year to September 2026, the tiles filling with color |
+| Pictures | [1280](sales-a_1280.png), [390](sales-a_390.png), [film](sales-a.mp4) | [1280](sales-b_1280.png), [390](sales-b_390.png), [film](sales-b.mp4) |
+| Strong at | News: businesses passed homes for the first time in the twelve months to March 2026 | Nebraska up 82 percent, Virginia up 65, Texas up 31: where datacenters went, without saying they are the only cause |
+| Weak at | The crossing is by 5 TWh in 1,549, and the page must not make more of it | Says how much it grew, not why |
+
+**Recommendation: A for the page, B as the second look.**
+
+Figures: `site/data/design985/where.json`, by `docs/state/c985/tools/design_where_data.py`, from the site's own page files; no request was made. EIA's monthly retail sales to September 2026.
+
+## Where and when power is spare, two directions (session 33027)
+
+What the audit found on today's page: on a phone the heat map shows midnight to 9 a.m., nearly all blank. Both directions fit a phone whole.
+
+| | A, "When power is worth less than nothing." | B, "Set your clock." |
+|---|---|---|
+| First screen | One place's year as twelve months by 24 hours, darker the more often the price was below zero | Nine places, 24 bars each: how often each hour went below zero |
+| The motion is | December 2025 to November 2026, a month at a time, the count of hours climbing | The day hour by hour, the place with the most spare power in red |
+| Pictures | [1280](spare-a_1280.png), [390](spare-a_390.png), [film](spare-a.mp4) | [1280](spare-b_1280.png), [390](spare-b_390.png), [film](spare-b.mp4) |
+| Strong at | Season and hour in one picture: Southern California, February to June, 8 a.m. to 5 p.m. | The answer a flexible load wants: midday in Southern California, night on the Plains |
+| Weak at | 288 small squares, a lot for a first look | Says nothing of the season |
+
+**Recommendation: B, with A under it.**
+
+Figures: `site/data/design985/where.json`, by `docs/state/c985/tools/design_where_data.py`, from the site's own page files; no request was made. Hours below zero in twelve months: Southern California 1,130 (12.9 percent), the southern Plains 1,111, West Texas 1,052. The Plains' prices are day-ahead since January, and the note says so.
+
+## Congestion, two directions (session 33028)
+
+What the audit found on today's page: the ranking is of codes (TMP128_29363) with no line name or place. Both directions name places; B names the two ends of each line.
+
+| | A, "The price of a full line." | B, "Twelve crowded lines." |
+|---|---|---|
+| First screen | Eight places on either side of zero: what full lines add to the price, or take off it | The twelve costliest lines of the Plains in 2026, by name |
+| The motion is | The year to August 2024 through the year to November 2026, some bars changing sides | From the twelfth to the costliest, Russett to Sbrown: 2,676 hours at 124 USD |
+| Pictures | [1280](jam-a_1280.png), [390](jam-a_390.png), [film](jam-a.mp4) | [1280](jam-b_1280.png), [390](jam-b_390.png), [film](jam-b.mp4) |
+| Strong at | Who pays and who gains in one look: San Diego's customers paid 2.07 USD a MWh more, the southern Plains 3.18 less | A list a trader can use |
+| Weak at | Does not say which line | The Plains only, and the names of substations mean little elsewhere |
+
+**Recommendation: A for the page, B for the trader's tab.**
+
+Figures: `site/data/design985/where.json`, by `docs/state/c985/tools/design_where_data.py`, from the site's own page files; no request was made.
+
+## Grid: how clean, two directions (session 33029)
+
+What the audit found on today's page: it says "none kg CO2 per MWh used here" where it has no figure. Both directions speak of the share made without carbon, which every region shown has.
+
+| | A, "How clean is this hour?" | B, "When to plug in." |
+|---|---|---|
+| First screen | Twelve regions, one bar each: the share made without carbon at this hour | One region's average day, its four cleanest hours together in red |
+| The motion is | The 24 hours of November 2026's average day, the cleanest region in red | November 2025 to November 2026, the red hours moving through the day |
+| Pictures | [1280](clean-a_1280.png), [390](clean-a_390.png), [film](clean-a.mp4) | [1280](clean-b_1280.png), [390](clean-b_390.png), [film](clean-b.mp4) |
+| Strong at | California 25 to 48 percent, New York 63 down to 50: both ways, honestly | Something to do with the figure: Texas is 61 percent clean from 10 a.m. to 2 p.m. and 31 at 5 p.m. |
+| Weak at | A month stands for a year, because several regions have gaps in 2019 | An average day, not tomorrow |
+
+**Recommendation: B.**
+
+Figures: `site/data/design985/where.json`, by `docs/state/c985/tools/design_where_data.py`, from the site's own page files; no request was made. EIA-930 by fuel. California's "other" holds its batteries and is left out in the months it does; Florida has gaps and is left out. No figure comes from the table that needs a license.
+
+## Grid: exchange, two directions (session 33030)
+
+What the audit found on today's page: its answer (155 MW net, 0.3 percent of demand) is under controls and caveats. Both directions put it in the headline.
+
+| | A, "Who sells, who buys." | B, "Next door." |
+|---|---|---|
+| First screen | Every region above or below zero: sellers and buyers | One region in the middle, power coming in on one side and going out on the other |
+| The motion is | 2019 to 2025, year by year | The same years, each band as wide as its power |
+| Pictures | [1280](trade-a_1280.png), [390](trade-a_390.png), [film](trade-a.mp4) | [1280](trade-b_1280.png), [390](trade-b_390.png), [film](trade-b.mp4) |
+| Strong at | The whole country's trade: California took in 39 TWh in 2025, the Mid-Atlantic sent out 33 | Answers from whom: California's 39 came 25 from the Southwest and 15 from the Northwest |
+| Weak at | Texas is almost invisible, which is the truth about Texas | Needs a pick first |
+
+**Recommendation: A, with B when a region is tapped.**
+
+Figures: `site/data/design985/where.json`, by `docs/state/c985/tools/design_where_data.py`, from the site's own page files; no request was made. EIA-930; Canada sent 6.0 TWh in 2025 and 47 in 2019.
+
+## ERW forecast, two directions (session 33031)
+
+What the audit found on today's page: it never says who wins. Both directions say it in the headline, and it is not always us.
+
+| | A, "How good is the guess?" | B, "Thirteen regions, three guesses." |
+|---|---|---|
+| First screen | One region, three errors: ours, the grid operator's own, and yesterday repeated | Thirteen regions on one scale, three marks each |
+| The motion is | 24 months, the three lines drawn together | The 24 hours of the day, then the two years as a whole |
+| Pictures | [1280](fore-a_1280.png), [390](fore-a_390.png), [film](fore-a.mp4) | [1280](fore-b_1280.png), [390](fore-b_390.png), [film](fore-b.mp4) |
+| Strong at | The plain verdict: in Texas ours misses by 4.9 percent and the operator's by 2.1 | The honest count: we beat yesterday in all thirteen regions and the operator in two, the Northwest and California |
+| Weak at | One region at a time | 39 marks at once, close together on a phone |
+
+**Recommendation: B on the first screen, A when a region is tapped.**
+
+Figures: `site/data/design985/next.json`, by `docs/state/c985/tools/design_next_data.py`, from the site's own page files; no request was made. Tested on days the forecast had not seen. The two-year figures leave out months in which an operator's own filing was broken (California's most of all: 7.7 percent with them, 6.8 without).
+
+## Grid: the network, two directions (session 33032)
+
+What the audit found on today's page: no dot is named, so the picture cannot be read without a click. Both directions name every grid and say what happened in the hour.
+
+| | A, "Seven grids, one week." | B, "Who is on the other end?" |
+|---|---|---|
+| First screen | Seven named grids, each sending out or taking in | One grid in the middle and its neighbors by name, each line as thick as its power |
+| The motion is | The week hour by hour, the bars crossing zero while each week's line is drawn | The same week, the marks running the way the power runs |
+| Pictures | [1280](wire-a_1280.png), [390](wire-a_390.png), [film](wire-a.mp4) | [1280](wire-b_1280.png), [390](wire-b_390.png), [film](wire-b.mp4) |
+| Strong at | Compares all seven at a glance | The motion is the thing itself, and the closest to what the page is loved for |
+| Weak at | Not a network: the other sixty-odd operators are gone | One grid at a time |
+
+**Recommendation: B, with A as the way in.**
+
+Figures: `site/data/design985/next.json`, by `docs/state/c985/tools/design_next_data.py`, from the site's own page files; no request was made. EIA-930, 13 to 19 December 2026 in UTC.
+
+## Datacenters: grid by grid, two directions (session 33033)
+
+What the audit found on today's page: three heat maps carry one title and three bars the one name "ERCOT". Both directions give every place a plain name of its own.
+
+| | A, "A year without a break." | B, "Four hours off." |
+|---|---|---|
+| First screen | Nine places and one bill each: 100 MW, every hour, twelve months | One place's average day, the four dearest hours struck out |
+| The motion is | The months piling up on each bar | Twelve months, the dear hours moving through the day |
+| Pictures | [1280](dcg-a_1280.png), [390](dcg-a_390.png), [film](dcg-a.mp4) | [1280](dcg-b_1280.png), [390](dcg-b_390.png), [film](dcg-b.mp4) |
+| Strong at | The one comparison a site search starts with: 24.7 million USD in the southern Plains, 30.9 in Houston | Turns a chart into a choice: how much a pause is worth |
+| Weak at | The power alone; delivery can change the order, and the note says so | Assumes the same four hours all month |
+
+**Recommendation: A for the page, B as the second look.**
+
+Figures: `site/data/design985/next.json`, by `docs/state/c985/tools/design_next_data.py`, from the site's own page files; no request was made. Day-ahead prices of ERCOT, CAISO and SPP only. ERCOT's file is short two days of November 2026 and SPP's one day each of June and October; the month's mean stands for them, and the note says so.
+
+## What a battery saves a customer, two directions (session 33034)
+
+What the audit found on today's page: it opens on empty boxes and shows no figure. Both directions open on an example that says it is one, with the boxes ready to type over.
+
+| | A, "How big a battery?" | B, "Two ways to save." |
+|---|---|---|
+| First screen | The yearly saving against the size of the battery, for a 500 kW customer | The saving split in two: a lower peak, and cheaper hours |
+| The motion is | The battery growing from nothing to one and a half times the peak; the line goes flat | The demand charge climbing from 0 to 40 USD a kW |
+| Pictures | [1280](cust-a_1280.png), [390](cust-a_390.png), [film](cust-a.mp4) | [1280](cust-b_1280.png), [390](cust-b_390.png), [film](cust-b.mp4) |
+| Strong at | Answers the question a buyer has: when to stop | Shows which tariff makes a battery pay |
+| Weak at | The straight climb is the arithmetic's; a real building bends sooner, and the note says so | One size of battery |
+
+**Recommendation: A.**
+
+Figures: the example is a round one (500 kW, 20 USD a kW a month, 0.20 and 0.10 USD a kWh) and is nobody's bill. Every result is the full page's own function (`site/lib/customerbattery.ts`), so the two cannot differ. Nothing typed is sent or kept.
+
+## Severance tax for a lease, no direction drawn (session 33035)
+
+What the audit found on today's page: no sample result shows what comes out. The only sample in the repository is an invented lease (`SAMPLE_CSV` in `site/lib/lease.ts`, marked fictional), and the real ones are internal. These directions use real figures only, so none is drawn. What the page needs is a decision: show the invented sample, plainly marked as invented, or have an owner agree to lend a real one.
+
+## Map: queues, two directions (session 33036)
+
+What the audit found on today's page: no total and no answer. Both directions answer in the headline.
+
+| | A, "What became of them." | B, "Twenty years of asking." |
+|---|---|---|
+| First screen | Nine queues, each a full bar: running, waiting, gave up | One queue, a column a year |
+| The motion is | The year of asking, 2005 to 2020 | 2005 to 2025, year by year |
+| Pictures | [1280](qmap-a_1280.png), [390](qmap-a_390.png), [film](qmap-a.mp4) | [1280](qmap-b_1280.png), [390](qmap-b_390.png), [film](qmap-b.mp4) |
+| Strong at | The number a lender needs: of 100 who asked in 2020, 7 run today; in Texas, 26 | Shows the flood after 2018, and how much of it still waits |
+| Weak at | Counts projects, not megawatts | Recent years look worse than they will end |
+
+**Recommendation: A, with B when a queue is tapped.**
+
+Figures: `site/data/design985/next.json`, by `docs/state/c985/tools/design_next_data.py`, from the site's own page files; no request was made. LBNL, Queued Up, 2026 edition. A year with fewer than 20 requests gives no share.
+
+## Storage: what is running, two directions (session 33037)
+
+What the audit found on today's page: a phone's first screen shows no figure, and the page sets a test for its bars without giving the answer. Both directions open with the figure in a sentence.
+
+| | A, "How fast it grew." | B, "Where the batteries are." |
+|---|---|---|
+| First screen | A column a year, running in black, being built in red, planned in stripes | Fifty tiles, darker the more a state has |
+| The motion is | 2015 to October 2026, then the plans to 2029 | The same years, the color reaching state after state |
+| Pictures | [1280](stor-a_1280.png), [390](stor-a_390.png), [film](stor-a.mp4) | [1280](stor-b_1280.png), [390](stor-b_390.png), [film](stor-b.mp4) |
+| Strong at | The growth and the plan in one shape: 57 GW running, 61 more by the end of 2029, 25 of it being built | A visitor's own state, and the surprise that two states hold 64 percent |
+| Weak at | Counts power, not hours; the hours are in the note (2.8 on average) | Says where, not when it was built |
+
+**Recommendation: A, with B under it.**
+
+Figures: `site/data/design985/more.json`, by `docs/state/c985/tools/design_more_data.py`, from the site's own page files; no request was made. EIA, Form 860M, October 2026.
+
+## Storage: who owns it, two directions (session 33038)
+
+What the audit found on today's page: a phone hides the MW column, and project companies stand apart from their parents. The first is mended in both; the second is in the data and both notes say so.
+
+| | A, "Who owns the batteries?" | B, "How few hands?" |
+|---|---|---|
+| First screen | A curve from the largest owner to all 662, with the eight largest by name | Eight areas, and how much of each its largest owners have |
+| The motion is | The curve filling owner by owner, past half at the 65th | From the largest owner to the ten largest |
+| Pictures | [1280](own-a_1280.png), [390](own-a_390.png), [film](own-a.mp4) | [1280](own-b_1280.png), [390](own-b_390.png), [film](own-b.mp4) |
+| Strong at | One answer worth repeating: 65 owners have half | The contrast: ten owners have 99 percent on the Plains and 32 percent in Texas |
+| Weak at | A curve asks a little more of a reader than bars do | The Plains have half a GW in all, so the 99 percent is of very little |
+
+**Recommendation: A.**
+
+Figures: `more.json`, as above. EIA, Form 860M, September 2026, one month before the storage page's own.
+
+## Queues outside the seven grids, two directions (session 33039)
+
+What the audit found on today's page: an intro and a long chooser fill the first screens. Both directions show the figure first.
+
+| | A, "The other queues." | B, "Which state is waiting?" |
+|---|---|---|
+| First screen | The twelve longest lines by name, with what gave up | The states as tiles, darker the more is waiting |
+| The motion is | The requests still waiting, by the year they were made | From the state with the least waiting to the one with the most |
+| Pictures | [1280](outq-a_1280.png), [390](outq-a_390.png), [film](outq-a.mp4) | [1280](outq-b_1280.png), [390](outq-b_390.png), [film](outq-b.mp4) |
+| Strong at | Whom to call: Bonneville Power has 130 GW waiting and 200 that gave up | Where to look: Oregon 104 GW, Arizona 84, Washington 55 |
+| Weak at | Twelve rows and small print | Half the map is empty, because the seven grids are not here |
+
+**Recommendation: A.**
+
+Figures: `more.json`, as above, from the interconnection queues of the utilities outside the seven grids. Waiting is not building: A prints what gave up beside each.
+
+## Large loads: asked or signed, two directions (session 33040)
+
+What the audit found on today's page: stages from different companies stand in one table and invite adding. Neither direction adds two figures, and both say never to.
+
+| | A, "Asked for is not built." | B, "Who has signed?" |
+|---|---|---|
+| First screen | One utility's stages as squares, one inside the other | The fourteen largest figures filed as under agreement |
+| The motion is | From asked to in service, the square shrinking | From the smallest to the largest |
+| Pictures | [1280](big-a_1280.png), [390](big-a_390.png), [film](big-a.mp4) | [1280](big-b_1280.png), [390](big-b_390.png), [film](big-b.mp4) |
+| Strong at | The gap in one look: Oncor has 293,000 MW asked, 21,000 in study, 10,000 connected | Comparison, with the date of each filing |
+| Weak at | Few utilities file three stages | "Under agreement" means a letter for one company and a contract for another; a line under the bars says which |
+
+**Recommendation: A.**
+
+Figures: `more.json`, as above. Each figure is the company's own, from a filing with the Securities and Exchange Commission, and A links each one.
+
+## Industry, two directions (session 33041)
+
+What the audit found on today's page: "not held" fills much of the ranking, and the first chart's lines are squashed near zero. Both directions show only what is held.
+
+| | A, "Fifty years of factories." | B, "Who uses it to make what?" |
+|---|---|---|
+| First screen | Five fuels as five lines, 1973 to 2025 | Thirteen industries ranked by all their energy |
+| The motion is | The years drawn from left to right | The ranking sorts itself again when only electricity is counted |
+| Pictures | [1280](ind-a_1280.png), [390](ind-a_390.png), [film](ind-a.mp4) | [1280](ind-b_1280.png), [390](ind-b_390.png), [film](ind-b.mp4) |
+| Strong at | The long story: coal down 80 percent, electricity bought up 52 | Whom to call about electricity: chemicals, then metals, then food |
+| Weak at | Industry here holds mines, farms and building too | 2022 is the newest survey there is |
+
+**Recommendation: B.**
+
+Figures: `more.json`, as above. EIA, Monthly Energy Review and the Manufacturing Energy Consumption Survey of 2022.
+
+## AI's appetite, two directions (session 33042)
+
+What the audit found on today's page: its first screen gives no energy figure. Both directions open with one.
+
+| | A, "How much is one question?" | B, "From one question to a whole fleet." |
+|---|---|---|
+| First screen | A ten-watt bulb burning as long as one question would light it | Six published figures on one ladder, each step ten times the last |
+| The motion is | The seconds passing, each company's figure reached in turn | From a question to Microsoft's year |
+| Pictures | [1280](aiq-a_1280.png), [390](aiq-a_390.png), [film](aiq-a.mp4) | [1280](aiq-b_1280.png), [390](aiq-b_390.png), [film](aiq-b.mp4) |
+| Strong at | Something to say at dinner: 122 seconds by OpenAI's figure | Shows why both "it is nothing" and "it is enormous" are said |
+| Weak at | Three figures, each its company's own and none checked by anyone else | Figures counted in different ways, on a scale few read daily |
+
+**Recommendation: A, with B under it.**
+
+Figures: `more.json`, as above, from the site's table of published AI energy figures, each with its paper or report. The seconds and the number of questions are our arithmetic, and the notes say so.
+
+## One hub, two directions (session 33043)
+
+What the audit found on today's page: the chart, the table and the latest price stop at three different times. Both directions stop everything at 18 December 2026 and print the date.
+
+| | A, "Promised and paid." | B, "One day at a time." |
+|---|---|---|
+| First screen | Two lines, the price agreed the day before and the price that came | One day's 24 hours, the cheapest and the dearest marked |
+| The motion is | Thirty days drawn hour by hour | One day giving way to the next, thirty times |
+| Pictures | [1280](hub-a_1280.png), [390](hub-a_390.png), [film](hub-a.mp4) | [1280](hub-b_1280.png), [390](hub-b_390.png), [film](hub-b.mp4) |
+| Strong at | The two prices are explained by their difference: $24.69 promised, $22.98 paid, on average | What a battery or a flexible load looks for: when |
+| Weak at | Two lines close together ask for a careful look | Thirty days are thirty pictures; the month as a whole is not on the screen |
+
+**Recommendation: A.**
+
+Figures: `site/data/design985/learn.json`, by `docs/state/c985/tools/design_learn_data.py`: ERCOT's Hub Average, 19 November to 18 December 2026.
+
+## A research card, two directions (session 33044)
+
+What the audit found on today's page: the headline claims more than the line under it shows. Both directions say what the figures say: Texas swings with no steady trend, and California and the Plains have risen since 2024.
+
+| | A, "Does gas still set the price?" | B, "Out of a hundred hours." |
+|---|---|---|
+| First screen | Three lines, one a grid, 2019 to 2026 | A hundred squares, the hours too cheap for gas in red |
+| The motion is | The years drawn from left to right | The red squares coming and going year by year |
+| Pictures | [1280](card-a_1280.png), [390](card-a_390.png), [film](card-a.mp4) | [1280](card-b_1280.png), [390](card-b_390.png), [film](card-b.mp4) |
+| Strong at | Three grids beside each other, and an honest answer | A reader who does not read charts |
+| Weak at | "Below a gas plant's fuel cost" has to be explained | One grid at a time |
+
+**Recommendation: A for the card, B for a post.**
+
+Figures: `learn.json`, as above, by the card's own method, on hours in which both the hub's price and the gas price are held. 2026 is so far, not a whole year.
+
+## The bill, two directions (session 33045)
+
+What the audit found on today's page: the total and what it is made of come after the method. Both directions lead with the total.
+
+| | A, "Where does the money go?" | B, "One bill, line by line." |
+|---|---|---|
+| First screen | Five real home tariffs, each one bar, the power itself in red | One home's bill, a line at a time, with what each charge is for |
+| The motion is | From no use to 600 kWh, the bars growing | The lines being written and the sum rising |
+| Pictures | [1280](bill-a_1280.png), [390](bill-a_390.png), [film](bill-a.mp4) | [1280](bill-b_1280.png), [390](bill-b_390.png), [film](bill-b.mp4) |
+| Strong at | The surprise: at 600 kWh the wholesale power is 7 to 25 percent of the bill, and San Diego pays $333 where Houston pays $95 | It teaches the words on a reader's own bill |
+| Weak at | Five tariffs are not the country | Slow for a visitor in a hurry |
+
+**Recommendation: A on top, B under it.**
+
+Figures: the site's own bill calculation (`site/lib/bill.ts`) on its own tariff files, run again in the page, so the design and the lesson cannot disagree.
+
+## One company, two directions (session 33046)
+
+What the audit found on today's page: raw values stand where a sentence should. Both directions say it in a sentence.
+
+| | A, "How old is the fleet?" | B, "What do they run on?" |
+|---|---|---|
+| First screen | One company's fleet, by the year each unit began | The ten largest fleets, each one bar in fuels |
+| The motion is | The years adding up to today's fleet | From the tenth largest to the largest |
+| Pictures | [1280](comp-a_1280.png), [390](comp-a_390.png), [film](comp-a.mp4) | [1280](comp-b_1280.png), [390](comp-b_390.png), [film](comp-b.mp4) |
+| Strong at | A lender's question: half of Florida Power & Light's 40.8 GW began in 2011 or later, and the oldest unit is from 1958 | Comparison, which a page on one company cannot give |
+| Weak at | Shows what still runs, not what was retired | Ten companies of thousands |
+
+**Recommendation: A.**
+
+Figures: `learn.json`, as above. EIA, Form 860M. A project company is counted under its own name unless the site holds its parent.
+
+## Policy for one state, two directions (session 33047)
+
+What the audit found on today's page: a state's records come far below the monitor's own controls. Both directions open on the state.
+
+| | A, "What is moving in your state?" | B, "The latest for your state." |
+|---|---|---|
+| First screen | Fifty tiles, darker the more records name a state, and the newest record of the chosen one | One state's six newest records in the agencies' own titles, over a line of their dates |
+| The motion is | The months adding up, October 2025 to December 2026 | From the oldest of the six to the newest |
+| Pictures | [1280](stpol-a_1280.png), [390](stpol-a_390.png), [film](stpol-a.mp4) | [1280](stpol-b_1280.png), [390](stpol-b_390.png), [film](stpol-b.mp4) |
+| Strong at | The reader's own state, and how it stands beside the others: California 100, Texas 71, Maryland 7 | News, at once |
+| Weak at | A count of records says nothing of how much each matters | The titles are long, and the agency wrote them |
+
+**Recommendation: A.**
+
+Figures: `learn.json`, as above, from the policy monitor's own file. Federal agencies' records that name a state; the states' own commissions are not in it.
+
+## Data faults, two directions (session 33048)
+
+What the audit found on today's page: a long log and no answer to the one question a reader has, whether a figure can be used. It also says that no fault is held for approval while eight are listed so; that is for the page's owner to settle, and neither direction repeats it.
+
+| | A, "Can you use the number?" | B, "When the data was wrong." |
+|---|---|---|
+| First screen | Thirty squares sorting into two heaps, kept out of ERW's figures or standing as published, over a list of six | The faults as bars on a line of years |
+| The motion is | One fault at a time named and put on its heap | A date moving along the years, with the faults it meets |
+| Pictures | [1280](fault-a_1280.png), [390](fault-a_390.png), [film](fault-a.mp4) | [1280](fault-b_1280.png), [390](fault-b_390.png), [film](fault-b.mp4) |
+| Strong at | The answer: 14 of 30 are kept out, 16 stand as published with a note | A reader with a date in hand |
+| Weak at | Thirty short titles are still thirty | Six faults have no dates and stand under the line |
+
+**Recommendation: A.**
+
+Figures: `learn.json`, as above, from the site's own list of known faults.
+
 ## What was checked on every page
 
 - Stillness with "reduce motion" asked for, a name and a size for every control, one h1, no text under 12 px, no sideways scroll, at 1280 and 390 px:

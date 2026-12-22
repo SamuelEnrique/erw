@@ -57,3 +57,7 @@ Go on from the last line below.
 - 16:58 UTC (s33025 to s33048): twenty-four subjects' pages are written, looked at and pass AccessLint; one job is filming them, and their README sections wait for it. The figures of the last seven subjects (s33049 to s33055: resource map, Ask ERCOT, problem sets, tour, data, terms, privacy) are built by `design_final_data.mjs`, `design_ground_data.py` and `design_tour_facts.mjs`, in that order; their pages come next.
 - 17:23 UTC: the recorder no longer waits for its browser to die (170 s a film, now 66); the filming job was stopped for low memory after ten pages, so films go on in short runs.
 - 18:23 UTC (s33025 to s33048): all forty-eight pages filmed and pictured; every film ends on its page's last picture; the stillness check now waits for the site's header, which swaps its menu late on a slow machine.
+- 18:28 UTC (s33025 to s33030): README sections for Every state, Retail sales, Spare power, Congestion, Clean hours and Trade added, read against the films.
+- 18:28 UTC (s33031 to s33036): README sections for the forecast, the network, datacenters by grid, the customer's battery, severance for a lease (no direction) and the queues map added.
+- 18:28 UTC (s33037 to s33042): README sections for storage, its owners, the other queues, large loads, industry and AI's appetite added.
+- 18:28 UTC (s33043 to s33048): README sections for one hub, a research card, the bill, one company, policy for one state and data faults added. Next: the last seven subjects (s33049 to s33055), whose pages are placed and not yet looked at.

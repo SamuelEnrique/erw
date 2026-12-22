@@ -1,0 +1,23 @@
+"use client";
+// Chain 985 (session 33050), Ask ERCOT direction B: the rows of the table an answer names; two blinds close on the rows the question asks for, and the figure is what is left.
+import { useRef, useState } from "react";
+import { Choose, Note, Say, Slide, useRun } from "../_lib/stage";
+import { MON } from "../_lib/learn";
+import { TOLD, n0, type Told } from "../_lib/final";
+
+export function Follow({ ask }: { ask: Told[] }) {
+  const held = ask.filter((q) => q.rows), [id, setId] = useState("s302:q05"), e = held.find((q) => q.id === id)!, t = TOLD[id], R = e.rows!, inside = R.map(([d]) => d >= e.start! && d < e.end!), a = inside.indexOf(true), z = inside.lastIndexOf(true), M = z - a + 1, N = 40, box = useRef<HTMLDivElement>(null), run = useRun(box, N, 7600), p = Math.max(0, Math.min(1, (run.at - 6) / 26)), e2 = p * p * (3 - 2 * p), from = Math.round(a * e2), to = Math.round(R.length - 1 - (R.length - 1 - z) * e2), left = to - from + 1, done = run.at >= 34, tallest = Math.max(...R.slice(a, z + 1).map((r) => r[1])), cap = Math.min(Math.max(...R.map((r) => r[1])), tallest * 2.4), over = R.filter((r) => r[1] > cap), top = over.reduce((s, r) => (r[1] > s[1] ? r : s), ["", 0] as [string, number]), when = (d: string) => (e.step === "year" ? d.slice(0, 4) : e.step === "month" ? `${MON[Number(d.slice(5, 7)) - 1]} ${d.slice(0, 4)}` : `${Number(d.slice(8))} ${MON[Number(d.slice(5, 7)) - 1]} ${d.slice(0, 4)}`), pos = (i: number) => (100 * i) / R.length;
+  const bars = (f: (i: number) => boolean) => R.map((r, i) => (f(i) ? `M${((1000 * i) / R.length).toFixed(2)},240v${(-236 * Math.min(r[1], cap) / cap).toFixed(1)}h${Math.max(0.6, 1000 / R.length - (R.length < 200 ? 2 : 0)).toFixed(2)}V240z` : "")).join("");
+  return (
+    <div ref={box}>
+      <div className="min-h-[182px] sm:min-h-[90px]"><Say wide={62}>{done ? <>{t.line} <span className="whitespace-nowrap tabular-nums text-accent">{t.unit.startsWith("USD") ? `$${e.figure}` : e.figure}</span> {t.unit.startsWith("USD") ? "a MWh" : t.unit}. {M === 1 ? "One row says so." : `It is the mean of ${n0(M)} days.`}</> : run.at < 6 ? <>The table has {n0(R.length)} rows since {R[0][0].slice(0, 4)}, one a {e.step}.</> : <>The question wants only some of them. <span className="whitespace-nowrap tabular-nums text-accent">{n0(left)} {left === 1 ? "row" : "rows"}</span> left.</>}</Say></div>
+      <p className="m-0 mt-3 border-t border-ink pt-3 text-base" style={{ maxWidth: "none" }}><span className="text-sm text-muted">Asked:</span> {e.q}</p>
+      <div className="relative mt-3" style={{ height: "clamp(190px, 21vw, 240px)" }}><svg viewBox="0 0 1000 240" preserveAspectRatio="none" role="img" aria-label={`${n0(R.length)} rows, ${when(R[0][0])} to ${when(R[R.length - 1][0])}; the question asks for ${when(R[a][0])}${M > 1 ? ` to ${when(R[z][0])}` : ""}`} className="absolute inset-0 h-full w-full"><path d={bars((i) => i < from || i > to)} fill="#E3DACA" /><path d={bars((i) => i >= from && i <= to && !(done && inside[i]))} fill="var(--color-ink)" /><path d={bars((i) => i >= from && i <= to && done && inside[i])} fill="var(--color-accent)" /><line x1="0" x2="1000" y1="239.5" y2="239.5" stroke="var(--color-ink)" vectorEffect="non-scaling-stroke" /></svg>
+        <span aria-hidden="true" className="absolute inset-y-0 block border-l-2 border-accent" style={{ left: `${pos(from)}%` }} /><span aria-hidden="true" className="absolute inset-y-0 block border-l-2 border-accent" style={{ left: `calc(${pos(to + 1)}% - 2px)` }} /></div>
+      <div aria-hidden="true" className="mt-1 flex justify-between text-xs"><span>{when(R[0][0])}</span><span>{when(R[R.length - 1][0])}</span></div>
+      {over.length > 0 && <p className="m-0 mt-1 text-xs text-muted">{over.length === 1 ? "One bar is" : `${n0(over.length)} bars are`} taller than the picture. The tallest: {n0(top[1])} {t.unit}, {when(top[0])}.</p>}
+      <div className="mt-1 flex flex-wrap items-center gap-x-10 gap-y-2"><Choose label="Question" value={id} onPick={(q) => { setId(q); run.restart(); }} of={held.map((q) => [q.id, TOLD[q.id].short] as const)} /><div className="min-w-0 flex-1" style={{ flexBasis: 380 }}><Slide run={run} now={`${n0(left)} rows left`}><span className="inline-block w-[110px]"><strong className="tabular-nums">{n0(left)}</strong> {left === 1 ? "row" : "rows"} left</span></Slide></div></div>
+      <Note>The answer is a stored one, given in October 2026 and graded right; no model is called here. The rows are the table&apos;s own, read again on 22 December 2026, and the figure worked out from them is the same. A busy hour is a weekday hour from 6 a.m. to 10 p.m.; prices are the Hub Average of ERCOT, the Texas grid, in real time. Table: {e.table}.</Note>
+    </div>
+  );
+}
