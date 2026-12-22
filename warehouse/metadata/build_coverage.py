@@ -157,6 +157,9 @@ SECTOR_RULES = [
     (r"^iso_reserve_margin_reports$", "power"),  # session 3798: grid operators' reserve margins as their assessments print them (the registry)
     (r"^generator_pipeline_by_grid$", "power"),  # session 2951: EIA-860M's pipeline by grid and its monthly moves (derived)
     (r"^queue_outcomes_annual$", "power"),  # session 30016 (chain 975): what became of queue requests by entry year (derived)
+    (r"^home_solar_net_metering_annual$", "power"),  # session 30020 (chain 975): homes with solar on net metering, by state (derived)
+    (r"^eia_uranium_supply_annual$", "power;uranium"),  # session 30020 (chain 975): US output of uranium, enrichment by country
+    (r"^eia_biofuels_supply_monthly$", "products"),  # session 30020 (chain 975): US output and imports of renewable diesel and biodiesel
     (r"^iso_queue_snapshot_summary$", "power"),  # session 2953: the ISO queues summarized from their own snapshots (derived)
     (r"^nuclear_fleet_status$", "power"),  # session 2955: the reactor fleet by reactor and year, and by grid (derived)
     (r"^gas_balance_weekly$", "gas"),  # session 2956: weekly gas storage by region and the monthly U.S. gas balance (derived)

@@ -62,12 +62,19 @@ X_ANNUAL = ["x_fuel_category", "x_d_code_name"]
 
 
 def newest(page_html, stem):
-    """The newest <stem>_<mon><year>.csv a listing page links, as (year, month, absolute url)."""
-    found = []
+    """The newest <stem>_<mon><year>.csv a listing page links, as (year, month, absolute url). Session 31010: EPA wrote the
+    files of November 2026 with a hyphen (rindata-nov2026.csv), and the run took October's without a word: both marks are
+    read, a month in full or in part (june, sept) and EPA's "_0" at the end, and a link of the stem whose month cannot be
+    read stops the run, for it may be the newest."""
+    found, unread = [], []
     for href in re.findall(r'href="([^"]+\.csv)"', page_html):
-        m = re.search(rf"/{stem}_([a-z]{{3}})(\d{{4}})\.csv$", href, re.I)
-        if m and m.group(1).lower() in MON:
-            found.append((int(m.group(2)), MON[m.group(1).lower()], href if href.startswith("http") else HOST + href))
+        m = re.search(rf"/{stem}[_-]([a-z]{{3,9}})(\d{{4}})(?:_\d+)?\.csv$", href, re.I)
+        if m and m.group(1).lower()[:3] in MON:
+            found.append((int(m.group(2)), MON[m.group(1).lower()[:3]], href if href.startswith("http") else HOST + href))
+        elif stem in href.rsplit("/", 1)[-1].lower():
+            unread.append(href)
+    if unread:
+        raise RuntimeError(f"a {stem} link whose month cannot be read, perhaps the newest: {unread[:3]}")
     if not found:
         raise RuntimeError(f"no {stem}_<month><year>.csv link on the listing page")
     return max(found)

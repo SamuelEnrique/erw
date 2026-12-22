@@ -2164,6 +2164,10 @@
     "/data"
    ]
   },
+  "eia_biofuels_supply_monthly": {
+   "status": "public",
+   "pages": []
+  },
   "eia_capacity_factors_annual": {
    "status": "public",
    "pages": [
@@ -2811,6 +2815,10 @@
    "pages": [
     "/data"
    ]
+  },
+  "eia_uranium_supply_annual": {
+   "status": "public",
+   "pages": []
   },
   "eia_wood_pellets_monthly": {
    "status": "public",
@@ -3693,6 +3701,10 @@
     "/data",
     "/map"
    ]
+  },
+  "home_solar_net_metering_annual": {
+   "status": "public",
+   "pages": []
   },
   "hub_price_comparison": {
    "status": "license needed",

@@ -3518,6 +3518,8 @@ eia_biofuel_plants,x_city,column,
 eia_biofuel_plants,x_capacity_mmgal_per_year,column,
 eia_biofuel_plants,x_capacity_kbbl_per_day,column,
 eia_biofuel_plants,x_coprocessing,column,
+eia_biofuels_supply_monthly,biofuels_plant_net_production,series variable,kbbl
+eia_biofuels_supply_monthly,imports,series variable,kbbl
 eia_capacity_factors_annual,capacity_factor,series variable,ratio
 eia_capacity_factors_annual,time_adjusted_capacity,series variable,MW
 eia_capacity_factors_monthly,capacity_factor,series variable,ratio
@@ -4093,6 +4095,15 @@ eia_uranium_marketing_annual,purchased_us_origin,series variable,lb
 eia_uranium_marketing_annual,uranium_loaded,series variable,lb
 eia_uranium_production_quarterly,facilities_producing,series variable,count
 eia_uranium_production_quarterly,production,series variable,lb
+eia_uranium_supply_annual,enrichment_foreign_total,series variable,SWU
+eia_uranium_supply_annual,enrichment_from_france,series variable,SWU
+eia_uranium_supply_annual,enrichment_from_germany,series variable,SWU
+eia_uranium_supply_annual,enrichment_from_netherlands,series variable,SWU
+eia_uranium_supply_annual,enrichment_from_russia,series variable,SWU
+eia_uranium_supply_annual,enrichment_from_united_kingdom,series variable,SWU
+eia_uranium_supply_annual,enrichment_from_united_states,series variable,SWU
+eia_uranium_supply_annual,enrichment_total,series variable,SWU
+eia_uranium_supply_annual,us_production,series variable,lb
 eia_wood_pellets_monthly,domestic_price,series variable,USD/short_ton
 eia_wood_pellets_monthly,export_price,series variable,USD/short_ton
 eia_wood_pellets_monthly,export_quantity,series variable,short_ton
@@ -6586,6 +6597,8 @@ hifld_transmission_lines,x_source,column,
 hifld_transmission_lines,x_source_date,column,
 hifld_transmission_lines,x_val_date,column,
 hifld_transmission_lines,x_raw_sha256,column,
+home_solar_net_metering_annual,systems,series variable,count
+home_solar_net_metering_annual,systems_added,series variable,count
 ieso_generation_fuel_hourly,control_actions,series variable,MWh
 ieso_generation_fuel_hourly,generation_biofuel,series variable,MWh
 ieso_generation_fuel_hourly,generation_gas,series variable,MWh
