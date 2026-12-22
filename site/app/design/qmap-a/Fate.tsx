@@ -3,7 +3,7 @@
 // still wait. The entry years pass from 2005 to 2020.
 import { useRef } from "react";
 import { Note, Say, Slide, useRun } from "../_lib/stage";
-import { QUEUE, lower, type Built } from "../_lib/next";
+import { QUEUE, type Built } from "../_lib/next";
 import { slide } from "../_lib/use";
 
 const YS = Array.from({ length: 16 }, (_, i) => String(2005 + i));
