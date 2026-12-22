@@ -34,8 +34,8 @@ status from the news (dated), else the operator; every member's id and source li
 Shape: entities (docs/datastandard.md), entity_type datacenter, a snapshot. A derived table
 (Decision 23): source erw:datacenter_facilities, source_url the method doc.
 
-Session 166 (accuracy): country is "US" when the row states a US state (or the District of Columbia) and empty
-otherwise; no source records a country, so a row without a US state has none (Firmus's Tasmanian rows among them),
+Session 166 (accuracy): country is "US" when the row states a US state (or the District of Columbia). Session 30056:
+a row without a US state has the country its news story states (Australia, India), and is empty where none does,
 and geo is "US-<state>" or empty, never "US" for a row whose country no source states. The page counts only rows
 with country "US" whose status is not withdrawn (cancelled) in its totals and bars.
 """
@@ -108,6 +108,11 @@ def country_of(state):
     return "US" if state in US_STATES else ""
 
 
+def outside_us(country):
+    """Session 30056: the country a story states, when it is not the United States. "US" stays for a stated US state only."""
+    return "" if country in ("", "US", "USA", "United States") else country
+
+
 def read(name):
     path = os.path.join(IN_DIR or ip.OUT_DIR, name + ".csv")
     if not os.path.exists(path):
@@ -175,7 +180,9 @@ def members(log):
                         **{f: r[f] for f in NEWS_ONLY},
                         # session 2243: the fields of session 2236, empty in a table extracted before it
                         grid=r.get("grid", "") if r.get("grid_basis", "") == "named" else "", mw_basis=r.get("mw_basis", ""),
-                        **{f: r.get(f, "") for f in NEWS_2236}))
+                        **{f: r.get(f, "") for f in NEWS_2236},
+                        # session 30056 (row C910-F3): a country outside the US that the story states
+                        stated_country=outside_us(r.get("country", ""))))
     ops = read(OPS)
     if ops is None:
         log(f"  WARNING: {OPS}.csv is missing; no operator sites (run warehouse/datacenters/operators/run.py)")
@@ -327,9 +334,11 @@ def facility(g, now):
     by_state = STATE_GRID.get(r["state"], "")
     r["grid"], r["grid_basis"] = ((named, "named") if named else (queue, "queue") if queue else
                                   (by_state, "state") if by_state else ("", ""))
-    # session 166: a country only where a US state is stated; geo is never "US" on the word of no source
-    r["country"] = country_of(r["state"])
-    r["geo"] = f"US-{r['state']}" if r["country"] else ""
+    # session 166: "US" only where a US state is stated; geo is never "US" on the word of no source
+    # session 30056: with no US state, the country a news story states (Australia, India); it is never in the US sums
+    us = country_of(r["state"])
+    r["country"] = us or first("stated_country", by_news_first)
+    r["geo"] = f"US-{r['state']}" if us else ""
     return r
 
 
@@ -371,7 +380,7 @@ def main(argv=None):
             f"Deduplication: operator (aliases) plus location (same state and county or city, or within {MATCH_KM:g} km); "
             "an operator's own separately listed sites are never merged with each other.",
             f"Facilities: {len(table)}; with a stated MW: {n_mw}; with a US state stated (country US): "
-            f"{int((table['country'] == 'US').sum())}. No source records a country: a row without a US state has none, "
+            f"{int((table['country'] == 'US').sum())}. A row without a US state has the country its story states, or none, "
             "and geo is empty for it (session 166).",
             "License: public (the news rows carry no outlet text; operator and queue facts are public).",
         ]

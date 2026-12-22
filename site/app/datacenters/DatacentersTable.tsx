@@ -17,7 +17,7 @@ export type Facility = {
   state: string;
   county: string;
   city: string;
-  country: string; // session 166: "US" when a US state is stated, else "" (no source records a country)
+  country: string; // session 166: "US" when a US state is stated; session 30056: else the country its story states, or ""
   mw: number | null;
   phase: string;
   status: string;
@@ -81,9 +81,9 @@ const BASIS_LABEL: Record<string, string> = { it: "IT load", total: "total", ten
 const GRID_BASIS: Record<string, string> = { named: "named in a story", queue: "its queue's ISO", state: "the grid that serves most of its state" };
 
 const KIND_LABEL: Record<string, string> = { news: "news", operator: "operator list", queue: "ISO queue" };
-// session 166: a row whose story or operator page states no US state: no source the ERW reads records a country
+// session 166: a row whose story or operator page states neither a US state nor (session 30056) a country
 const NO_COUNTRY = "country not stated";
-const NO_COUNTRY_WHY = "No source the ERW reads states a country. This row may be outside the US, or a US site whose story or operator page names no state. It is left out of the totals and the bars.";
+const NO_COUNTRY_WHY = "No source the ERW reads states a country for this row. It may be outside the US, or a US site whose story or operator page names no state. It is left out of the totals and the bars.";
 
 const uniq = (xs: string[]) => Array.from(new Set(xs.filter(Boolean))).sort();
 const label = (s: string) => s.replace("_", " ");
@@ -221,7 +221,8 @@ export function DatacentersTable({ rows }: { rows: Facility[] }) {
                 </td>
                 <td className="py-1 pr-3">
                   {[f.city, f.county, f.state].filter(Boolean).join(", ") || blank}
-                  {f.country ? null : <div className="text-xs text-muted" title={NO_COUNTRY_WHY} data-no-country="1">{NO_COUNTRY}</div>}
+                  {!f.country ? <div className="text-xs text-muted" title={NO_COUNTRY_WHY} data-no-country="1">{NO_COUNTRY}</div>
+                    : f.country !== "US" ? <div className="text-xs text-muted" title="Outside the US, as its story states. It is left out of the totals and the bars." data-other-country="1">{f.country}</div> : null}
                   {f.placed ? <div className="text-xs text-muted">on the map</div> : null}
                   {f.grid ? <div className="text-xs" title={`The grid: ${GRID_BASIS[f.gridBasis] ?? "as the table gives it"}`} data-facility-grid={f.grid}>{f.grid}</div> : null}
                   {f.siting ? <div className="text-xs" data-facility-siting={f.siting.how}><a href={f.siting.href} className="underline" aria-label={`${f.site || f.operator}: what a load of its size pays at ${f.siting.row}, on the All grids tab. ${f.siting.why}`}>on All grids</a>{" "}<span className="text-muted">({f.siting.how === "county" ? "its county" : "its state"})</span></div> : null}

@@ -54,6 +54,8 @@ class OneTracker(unittest.TestCase):
             for value in re.findall(attr + r'="([^"]+)"', old):
                 if value == "The datacenter tracker":                                    # the old page's own title: the page is the tracker now
                     continue
+                if value.startswith("No source the ERW reads states a country. A site with"):     # no longer true: since session 30056 a story's country is kept
+                    continue
                 self.assertIn(f'{attr}="{value}"', new, value)
         for head in re.findall(r"head=\{(\[[^\]]+\])\}", old):
             self.assertIn(head, new, head)
