@@ -4,10 +4,16 @@ Energy Research Warehouse (ERW). Branch `wip/c990-launch-audit`, worktree `erw-c
 `578d7259fe`. Started 10:51 UTC, unattended, to about 20:51 UTC. Model spend USD 0. Nothing lands; production is not touched.
 
 **If this window stops here:** the audit is `docs/reviews/launch-audit-2026-12-22.md` and its mends are rows C990-1 to
-C990-54 in `docs/state/landing_request_window1.md`. Both are on this branch. Every page a visitor could open has been read by a stranger. To
+C990-57 in `docs/state/landing_request_window1.md`. Both are on this branch. Every page a visitor could open has been read by a stranger. To
 go on: fetch origin/main, see what landed of the rows, change `docs/state/c990/verdicts.mjs` (or `patch_verdicts.mjs` with a
 file of changes) and `audit_words.md`, and run `bash docs/state/c990/tools/refresh.sh`, which keeps the reads and rebuilds the audit.
 Do not edit the audit itself. Push with `bash docs/state/c990/tools/push.sh`, which runs held_public first.
+
+**Next, in order:** (1) As window 1's landings 21 to 59 reach main, set each row to "on main" and its pages' verdicts: `docs/state/c990/tools/after_landings.mjs`
+says which row is in which landing and what each page still needs. (2) The morning after landing 40, open `/board`: the Texas rows
+should have left 29 November (row C990-7). (3) Rows with no landing: C990-2, 15, 26, 30, 39 and 4; each waits for Samuel's word or for
+1 January, as its state says. (4) To read a page again: `build.sh`, then `recheck.mjs`, both in `docs/state/c990/tools/`. `site/lib/release.ts` in this worktree
+opens every page for local reading and is hidden from git (skip-worktree): never commit it.
 
 ## What was done, by the clock (UTC)
 
