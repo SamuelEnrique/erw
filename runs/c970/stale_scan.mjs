@@ -1,6 +1,6 @@
 // Chain 970: blocks that have stopped. Every date said beside a word of currency, on every page: node stale_scan.mjs <base> <out.json> <days>. Reads only.
 import fs from "node:fs"; import path from "node:path"; import { pathToFileURL } from "node:url";
-const [base, out, days = "10"] = process.argv.slice(2); const site = "C:/Users/Shared/Documents/erw/site";
+const [base, out, days = "10"] = process.argv.slice(2); const site = path.resolve("site");
 const j = JSON.parse(fs.readFileSync("runs/c970/pagelist.json", "utf8")); const pages = [...new Set([...j.pages, ...j.internal])];
 const { unlockPost } = await import(pathToFileURL(path.join(site, "scripts", "browser.mjs")).href);
 const tok = process.env.INTERNAL_TOKEN || (fs.readFileSync(site + "/.env.local", "utf8").match(/^INTERNAL[A-Z_]*=["']?([^"'\r\n]+)/m) ?? [])[1];

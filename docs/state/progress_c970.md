@@ -5,13 +5,13 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
-0. Live: landings 1 (23:33 UTC), 2 (00:20 UTC, 22 December), 3 (02:20 UTC) and 4 (03:29 UTC), each 0 differences in 29 pages. The main
-   checkout is at main and has nothing to push.
-1. On GitHub: landing 5 (`953acaba73`, gated clean). In its gate: landing 6 (log `runs/c970/gate6.log`). The steps are two
-   scripts in the main checkout, `runs/c970/land_go.sh <gated N> <next N>` and `runs/c970/land_after.sh <N> 18`, and
-   `runs/c970/start_gate.ps1 -N <next N> -Old <first 8 of the last sha>`; each stops at the first thing not clean.
+0. Live, each with 0 differences in 29 pages: landings 1 (23:33 UTC), 2 (00:20 UTC, 22 December), 3 (02:20), 4 (03:29),
+   5 (04:06), 6 (04:36) and 7 (05:21).
+1. On GitHub: landing 8 (`3e11caa189`). Gated clean and next to push: landing 9 (`ae219e9c0a`). In its gate: landing 11.
+   The steps are scripts (`runs/c970/`): `cycle.sh <gated N>` lands N; `land_after.sh <N> 18` waits, takes the after snapshot
+   and compares; `next_gate.sh <gated N> <next X>` readies X and starts its gate. Each stops at the first thing not clean.
 2. Waiting, in this order, each its own gate (`runs/c970/gate.sh`, from a full checkout: it refuses a sparse one) and
-   landing, each branch holding the ones before it: `wip/c970-land7`, `8`, `9`, `11`, `12`, `13`, `10`, `14`, `15`.
+   landing, each branch holding the ones before it: `wip/c970-land12`, `13`, `10`, `14`, `15`.
    The local branches `task/c970-land-N` are merged forward; push each to its `wip/` name before its gate. After gate 13,
    `site/scripts/check-390.mjs` on its own build: the grid pages must read 390/390.
 3. **By 17:00 UTC on 22 December, landings 10, 14 and 15 must be on main**, or these twelve new tables must be set aside from
@@ -134,3 +134,8 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   C975-3, held by its window, and stays out; the test class that reads the unlanded tool stays with C975-6.
 - 03:50 548 test files that name a changed file were run: two failures. One was real (the curtailment causes' license line did
   not say "public"), mended and rebuilt with the same rows. The other reads a copy an old build left in this folder.
+- 04:06 Landing 5 live, 04:36 landing 6, 05:21 landing 7: 0 differences each. GitHub's tests take 19 to 31 minutes, its runner's
+  own pace, so gates now run ahead of the landings; the order and one snapshot pair a landing are kept.
+- 05:24 **Every link and download of the 194 pages followed** (`runs/c970/link_scan.mjs`: 1,310 links; 286 addresses asked, up to
+  six variants of a page): none answers an error. Four places on `/research` are missing from the plain page only: they are
+  internal cards, which the browser adds for a signed-in reader.
