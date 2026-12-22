@@ -53,6 +53,12 @@ For Samuel. Internal. Newest facts first in each section. Progress, a line a ste
 - It is a finding, so the words are yours to approve. The page is in review: no visitor reads it before you answer.
 - **My default: yes, keep the new line.** With your no, session 30050 is reverted and the card is held.
 
+**7. Which of window 3's thirty findings may go on the Research page?** (`docs/reviews/review-2026-12-22-findings.md`, row C980-8.)
+
+- Window 3 says the approved findings ran out on 17 December. Sixteen would carry the page from 4 to 19 January, one a day.
+- Each has its picture, its caution and the marks of three readers. I landed the page; I did not judge the findings again.
+- **Default, as that page advises: 1 to 16. Nothing goes on the site before you write the numbers.**
+
 ## Part B: the health gate is open
 
 - Since GitHub's daily run of 22 December: 0 failed tables, five days before your date of 27 December. All four tables you named are green.
