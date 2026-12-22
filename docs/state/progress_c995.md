@@ -7,7 +7,7 @@ reads and tests, and builds nothing that lands. Branch `wip/c995-judgment` only,
 install, no build, never the whole test suite. Model spend: USD 0 (no model API; the readers are agents of this
 session).
 
-**If this window stops here:** (18:22, 22 December) All four parts are written and pushed, and the two checks of part A's own doubts are in the page. A and B: `docs/reviews/review-2026-12-22-thesis-judgment.md` (evidence `docs/state/c995/part_a_account.md`). C: `docs/reviews/research-editor-proposal-2026-12-22.md`. D: `docs/reviews/review-2026-12-22-strangers.md`. The session report: `docs/state/c995/report.md`, with what is for Samuel's ruling and a "To finish". The page's first part is the whole answer on the Thesis Builder, with one table: agent-written reports read alone at 7 to 8 on six niches (thirty readings, all show), one report at Samuel's bar (LNG, 8 from six readers of six; read `docs/state/c995/agent/lng_agent4.md`), and no course that reaches 8 and 8 every time. Nothing is running and nothing is owed. To push: `bash docs/state/c995/push.sh` from the worktree's root.
+**If this window stops here:** (18:21, 22 December) All four parts are written and pushed, and the two checks of part A's own doubts are in the page. A and B: `docs/reviews/review-2026-12-22-thesis-judgment.md` (evidence `docs/state/c995/part_a_account.md`). C: `docs/reviews/research-editor-proposal-2026-12-22.md`. D: `docs/reviews/review-2026-12-22-strangers.md`. The session report: `docs/state/c995/report.md`, with what is for Samuel's ruling and a "To finish". The page's first part is the whole answer on the Thesis Builder, with one table: agent-written reports read alone at 7 to 8 on six niches (thirty readings, all show), one report at Samuel's bar (LNG, 8 from six readers of six; read `docs/state/c995/agent/lng_agent4.md`), and no course that reaches 8 and 8 every time. Nothing is running and nothing is owed. To push: `bash docs/state/c995/push.sh` from the worktree's root.
 
 ## The four parts
 
@@ -85,4 +85,4 @@ session).
 | 17:29 | 36066 | Part A. An editor's pass on the two reports of the second brief, read alone: home solar 7 and 7, renewable diesel 8 and 7. The page's first part rewritten as the whole answer with one table; a second editor begun on renewable diesel |
 | 17:52 | 36067 | Part A. The session report brought current; the second editor of the renewable diesel report still at work |
 | 18:10 | 36068 | Part A. The renewable diesel report after a second editor's pass (147,034 tokens) |
-| 18:22 | 36070 | Part A. That version read alone by two new readers: 7.5 and 7. The page, the evidence file (section 13) and the report closed on it. Nothing running |
+| 18:21 | 36070 | Part A. That version read alone by two new readers: 7.5 and 7. The page, the evidence file (section 13) and the report closed on it. Nothing running |

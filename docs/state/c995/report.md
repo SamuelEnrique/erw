@@ -1,6 +1,6 @@
 # Chain 995, sessions 36000 to 36070: report
 
-Lab-desktop, a fourth window, 22 December 2026, 10:53 to 18:22 UTC. Branch `wip/c995-judgment`, worktree `erw-c995`.
+Lab-desktop, a fourth window, 22 December 2026, 10:53 to 18:21 UTC. Branch `wip/c995-judgment`, worktree `erw-c995`.
 Nothing landed. No file under `site/` or `warehouse/` was changed. No npm install, no build, no whole test suite.
 Model spend USD 0: every reader and writer was an agent of this session. Every push went through
 `docs/state/c995/push.sh` (held_public over `docs/`: 30 finds, 0 new, each time).
@@ -149,7 +149,12 @@ Nothing is half-landed. If another window takes this up:
   `docs/state/c995/agent_writer_brief2.md`. The course that reached 8: writer, two readers alone
   (`solo_brief.md`), an editor under `mend_brief2.md`, two new readers. Curtailment and the queue touch grids whose
   figures the ERW may not show: check before choosing them.
-- The faults the blind readers found in the four new reports are listed in each `*_compare.md` under
-  `docs/state/c995/verdicts/`; none was mended, so that the scores stay the scores of what was read.
+- The newest version of each agent-written report is under `docs/state/c995/agent/`: `lng_agent4.md`,
+  `pellets_agent3.md`, `biodiesel_agent3.md`, `homesolar_agent2.md`, `ev_agent.md`, `geo_agent.md`. The newest
+  verdicts on each (the highest-numbered `*_solo*.md` under `docs/state/c995/verdicts/`) list what its last readers
+  would still mend; none of that was mended after the last reading, so that the scores stay the scores of what was
+  read. The hand-written reports' faults are in the `*_compare.md` files.
+- The stores were cut outside git (`runs/c995/store/`) and each editor added pages; an added page is listed in the
+  editor's note beside the report, with the passage read. Nothing was written back into chain 975's store.
 - The launch audit's pictures, when they reach `origin/wip/c990-launch-audit`, should be set against the strangers'
   items 1, 11, 12 and 16.

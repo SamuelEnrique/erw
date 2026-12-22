@@ -227,8 +227,8 @@ each then read alone by two fresh readers:
 | An agent with the store and the tables | 158,000 to 353,000, four reports (LNG 158,000; geothermal 208,000; pellets 346,000; EV 353,000), 21 to 43 minutes each, as this session counts an agent's tokens | One pass, no second try: 7 to 8 alone, mean 7.25 |
 | The same under the second brief (the writer reads as the next reader before it finishes) | 229,000 and 247,000, 32 and 33 minutes | One pass: 8 and 7, 8 and 7.5 alone |
 | One mending pass by an agent, from two to four verdicts | 196,000 and 204,000, 50 and 31 minutes | Did not raise the score |
-| A second pass, the editor reading as the next reader first | 368,000 and 232,000, 40 and 30 minutes | LNG to 8 and 8; pellets stayed at 7 and 7 |
-| One cold reader with thirty searches | 172,000 to 245,000 | Sixteen readers of one report each |
+| A second pass, the editor reading as the next reader first | 368,000, 232,000 and 147,000; 40, 30 and 41 minutes | LNG to 8 and 8; pellets stayed at 7 and 7; renewable diesel 7.5 and 7 |
+| One cold reader with thirty searches | 172,000 to 273,000 | Thirty readers of one report each |
 | **The whole course for one report: writer, two readers, editor, two readers, second editor, two readers** | **about 2.0 million each (LNG and pellets)** | Three versions; about three hours end to end when the steps run one after another |
 
 Both ways need the store first, and its cost is the same for both. The pipeline's low price a run is not its price
