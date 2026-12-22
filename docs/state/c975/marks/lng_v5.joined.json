@@ -1,0 +1,250 @@
+{
+ "by": "second reader, lng_v5",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.round": {
+   "mark": "wrong",
+   "why": "The four names are not all the equity: the filing says one of the two GIP entities, with 19.23% of the Class B units (15.38% of the joint venture), is a co-investment vehicle through which Diameter Master Fund, three Hanwha funds and Korea's National Pension Service invest, and Delfin's own release of 3 June 2026 names Diameter Capital Partners among the investors; the amounts and the date stand."
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.role": {
+   "mark": "wrong",
+   "why": "The page of April 2026 says only that Train 1 shipped a first cargo on 22 April, not that it is in service, and Golden Pass's own report to the Department of Energy of 1 October 2026 still has Train 1 in commissioning and startup, one cargo a month in April to June, with Trains 2 and 3 under construction; the EIA's later article of 1 September 2026 (detail.php?id=68064) expects Train 2 to be completed only in late 2026."
+  },
+  "c8.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c11.role": {
+   "mark": "wrong",
+   "why": "Out of date: the page is the annual report for 2025, which speaks of a sale still to close, but the sale closed on 12 November 2026 (Sempra's 8-K, cell e8 of this sheet), so the KKR Partners now own 65% of Sempra Infrastructure Partners; the 42% and 28% of Phase 1 stand on the page."
+  },
+  "c12.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c13.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c14.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c15.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c16.owner": {
+   "mark": "wrong",
+   "why": "The page is a filing of July 2023, more than three years old, and says Mr. Dorrell is the sole member of the company that is general partner at the head of one fund's chain (Fund IV), which is control; it does not say that he owns Stonepeak, and it says investors in the Stonepeak persons may have a right to the proceeds."
+  },
+  "c17.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c18.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "wrong",
+   "why": "Not the latest state, and the page of 23 December 2025 cannot say what was so on 23 February 2026: the Department of Energy's list of applications of 30 September 2026 shows ST LNG's request for free trade agreement nations approved and the request for the other nations still under review (docket 25-155-LNG)."
+  }
+ }
+}

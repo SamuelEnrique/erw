@@ -227,7 +227,7 @@
   },
   {
    "date": "2026-12-01",
-   "what": "The Department of Energy authorized Cheniere's Corpus Christi plant to export a further 251 Bcf of gas a year as LNG to nations with and without a free trade agreement.",
+   "what": "The Department of Energy, by its Order 5527, authorized Cheniere's Corpus Christi plant to export a further 251 Bcf of gas a year as LNG, or 0.69 Bcf a day, to nations with and without a free trade agreement.",
    "kind": "licence or permit",
    "rank": 1,
    "parties": "Department of Energy; Corpus Christi Liquefaction, LLC; CCL Midscale 8-9, LLC; Cheniere Marketing, LLC",
@@ -237,26 +237,26 @@
      "title": "DOE/HGEO Order No. 5527",
      "page_age": "",
      "passages": [
-      "ORDER GRANTING LONG-TERM AUTHORIZATION TO EXPORT LIQUEFIED NATURAL GAS TO FREE TRADE AGREEMENT AND NON-FREE TRADE AGREEMENT NATIONS DOE/HGEO ORDER NO. 5527 DECEMBER 1, 2026 ... The volume authorized in this Order is equivalent to 251 Bcf/yr of natural gas for a term to commence on the date of first export, and to extend through December 31, 2050."
+      "ORDER GRANTING LONG-TERM AUTHORIZATION TO EXPORT LIQUEFIED NATURAL GAS TO FREE TRADE AGREEMENT AND NON-FREE TRADE AGREEMENT NATIONS DOE/HGEO ORDER NO. 5527 DECEMBER 1, 2026 ... in a volume equivalent to 251 billion cubic feet (Bcf) per year (Bcf/yr) of natural gas (0.69 Bcf per day (Bcf/d)) ... The volume authorized in this Order is equivalent to 251 Bcf/yr of natural gas"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, lng_events",
-      "day": "2026-12-21"
+      "by": "second reader, lng_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": true,
-   "read": "2026-12-21",
-   "said": "ORDER GRANTING LONG-TERM AUTHORIZATION TO EXPORT LIQUEFIED NATURAL GAS TO FREE TRADE AGREEMENT AND NON-FREE TRADE AGREEMENT NATIONS DOE/HGEO ORDER NO. 5527 DECEMBER 1, 2026 ... The volume authorized in this Order is equivalent to 251 Bcf/yr of natural gas for a term to commence on the date of first export, and to extend through December 31, 2050.",
+   "read": "2026-12-22",
+   "said": "ORDER GRANTING LONG-TERM AUTHORIZATION TO EXPORT LIQUEFIED NATURAL GAS TO FREE TRADE AGREEMENT AND NON-FREE TRADE AGREEMENT NATIONS DOE/HGEO ORDER NO. 5527 DECEMBER 1, 2026 ... in a volume equivalent to 251 billion cubic feet (Bcf) per year (Bcf/yr) of natural gas (0.69 Bcf per day (Bcf/d)) ... The volume authorized in this Order is equivalent to 251 Bcf/yr of natural gas",
    "checked": {
-    "by": "second reader, lng_events",
-    "day": "2026-12-21"
+    "by": "second reader, lng_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
@@ -267,33 +267,33 @@
     ],
     "said": "The majority of the trains impacted by this order are already operating and will be able to increase their export capacity immediately.",
     "publisher": "US Department of Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_events",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     }
    }
   },
   {
    "date": "2026-11-30",
-   "what": "Cheniere Energy announced a positive final investment decision on the first phase of the SPL Expansion Project at Sabine Pass, adding about 6.5 to 7.0 million tonnes a year of LNG capacity.",
+   "what": "Cheniere Energy announced a positive final investment decision on the first phase of the Sabine Pass expansion (Train 7), which adds about 6.5 to 7.0 million tonnes a year of LNG capacity, and gave Bechtel full notice to proceed.",
    "kind": "construction, first operation or restart step",
    "rank": 1,
    "parties": "Cheniere Energy, Inc.; Cheniere Energy Partners, L.P.; Bechtel Energy Inc.",
    "sources": [
     {
      "url": "https://lngir.cheniere.com/news-events/press-releases/detail/354/cheniere-announces-positive-final-investment-decision-on",
-     "title": "Cheniere Announces Positive Final Investment Decision on the First Phase of the SPL Expansion Project",
+     "title": "Cheniere announces positive final investment decision on the SPL Expansion Project",
      "page_age": "",
      "passages": [
-      "November 30, 2026 ... announced today that its Board of Directors has made a positive Final Investment Decision (“FID”) with respect to the first phase of the SPL Expansion Project (“Phase 1”) and has issued full notice to proceed to Bechtel Energy Inc. ... Phase 1 has an expected total production capacity of approximately 6.5 to 7.0 million tonnes per annum"
+      "has made a positive Final Investment Decision (“FID”) with respect to the first phase of the SPL Expansion Project (“Phase 1”) and has issued full notice to proceed to Bechtel Energy Inc. ... Phase 1 has an expected total production capacity of approximately 6.5 to 7.0 million tonnes per annum"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, lng_events",
-      "day": "2026-12-21"
+      "by": "second reader, lng_v5",
+      "day": "2026-12-22"
      }
     },
     {
@@ -325,27 +325,27 @@
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "November 30, 2026 ... announced today that its Board of Directors has made a positive Final Investment Decision (“FID”) with respect to the first phase of the SPL Expansion Project (“Phase 1”) and has issued full notice to proceed to Bechtel Energy Inc. ... Phase 1 has an expected total production capacity of approximately 6.5 to 7.0 million tonnes per annum",
+   "read": "2026-12-22",
+   "said": "has made a positive Final Investment Decision (“FID”) with respect to the first phase of the SPL Expansion Project (“Phase 1”) and has issued full notice to proceed to Bechtel Energy Inc. ... Phase 1 has an expected total production capacity of approximately 6.5 to 7.0 million tonnes per annum",
    "checked": {
-    "by": "second reader, lng_events",
-    "day": "2026-12-21"
+    "by": "second reader, lng_v5",
+    "day": "2026-12-22"
    },
    "state": {
-    "is": "final",
-    "date": "2026-11-25",
-    "what": "The board of Cheniere Partners' general partner took the decision on 23 November 2026, and Bechtel was given notice to proceed with construction on 25 November 2026.",
+    "is": "still open",
+    "date": "2026-12-01",
+    "what": "It was decided before one permit was in hand: on 1 December 2026 the Department of Energy said the expansion's request to export to nations without a free trade agreement was still pending.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1383650/000119312526482174/d175087d8k.htm"
+     "https://www.energy.gov/sites/default/files/2026-12/ord5527.pdf"
     ],
-    "said": "On November 23, 2026, the board of directors of the general partner of the Partnership made a positive final investment decision with respect to the investment in the development, construction and operation of Phase 1 at the Sabine Pass Liquefaction Facility. ... On November 25, 2026, SPL, a wholly-owned indirect subsidiary of the Partnership, issued a notice to proceed to Bechtel under the EPC Contract to commence construction of Phase 1.",
-    "publisher": "Cheniere Energy Partners, L.P. (Form 8-K)",
-    "read": "2026-12-21",
+    "said": "DOE/HGEO ORDER NO. 5527 DECEMBER 1, 2026 ... recently reached FID on the first phase of the Stage 5 Project. ... The non-FTA portion of the Sabine Pass Stage 5 Project remains pending before DOE in Docket No. 24-27-LNG.",
+    "publisher": "US Department of Energy",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_events",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -513,7 +513,7 @@
   },
   {
    "date": "2026-11-12",
-   "what": "Sempra completed the sale of 45% of Sempra Infrastructure Partners to KKR and Canada Pension Plan Investment Board. Before interest and adjustments the price is USD 4.56 billion in cash at closing, USD 4.14 billion due by the end of 2027 and USD 1.20 billion in notes due in 2034.",
+   "what": "Sempra completed the sale of 45% of Sempra Infrastructure Partners to KKR and Canada Pension Plan Investment Board. It received USD 4.56 billion in cash; USD 4.14 billion is due by the end of 2027 and USD 1.20 billion in 2034, both with interest. The buyers now own 65%, Sempra 25% and ADIA 10%.",
    "kind": "acquisition or merger",
    "rank": 1,
    "parties": "Sempra; Kohlberg Kravis Roberts & Co. L.P.; Canada Pension Plan Investment Board",
@@ -523,40 +523,40 @@
      "title": "Sempra Form 8-K, 12 November 2026",
      "page_age": "",
      "passages": [
-      "On November 12, 2026, Sempra completed the sale of a 45% equity interest in Sempra Infrastructure Partners, LP (“SI Partners”) to entities owned by affiliates of Kohlberg Kravis Roberts & Co. L.P. and indirect co-investor Canada Pension Plan Investment Board ... Sempra received $4.56 billion in cash proceeds as part of the purchase price, subject to post-closing adjustments. ... The remainder of the purchase price will be paid to Sempra under promissory notes and other instruments ... $4.14 billion plus interest ... through maturity on December 31, 2027 ... $1.20 billion plus interest ... through maturity on February 11, 2034 ... under promissory notes"
+      "On November 12, 2026, Sempra completed the sale of a 45% equity interest in Sempra Infrastructure Partners, LP (“SI Partners”) to entities owned by affiliates of Kohlberg Kravis Roberts & Co. L.P. and indirect co-investor Canada Pension Plan Investment Board ... On the closing date, Sempra received $4.56 billion in cash proceeds as part of the purchase price ... $4.14 billion plus interest compounded quarterly at 7.5% per annum through maturity on December 31, 2027 ... $1.20 billion plus interest ... through maturity on February 11, 2034 ... Following the sale, the KKR Partners own 65% of SI Partners, Sempra retained a 25% interest and ADIA retained a 10% interest."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, lng_v2",
-      "day": "2026-12-21"
+      "by": "second reader, lng_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "On November 12, 2026, Sempra completed the sale of a 45% equity interest in Sempra Infrastructure Partners, LP (“SI Partners”) to entities owned by affiliates of Kohlberg Kravis Roberts & Co. L.P. and indirect co-investor Canada Pension Plan Investment Board ... Sempra received $4.56 billion in cash proceeds as part of the purchase price, subject to post-closing adjustments. ... The remainder of the purchase price will be paid to Sempra under promissory notes and other instruments ... $4.14 billion plus interest ... through maturity on December 31, 2027 ... $1.20 billion plus interest ... through maturity on February 11, 2034 ... under promissory notes",
+   "read": "2026-12-22",
+   "said": "On November 12, 2026, Sempra completed the sale of a 45% equity interest in Sempra Infrastructure Partners, LP (“SI Partners”) to entities owned by affiliates of Kohlberg Kravis Roberts & Co. L.P. and indirect co-investor Canada Pension Plan Investment Board ... On the closing date, Sempra received $4.56 billion in cash proceeds as part of the purchase price ... $4.14 billion plus interest compounded quarterly at 7.5% per annum through maturity on December 31, 2027 ... $1.20 billion plus interest ... through maturity on February 11, 2034 ... Following the sale, the KKR Partners own 65% of SI Partners, Sempra retained a 25% interest and ADIA retained a 10% interest.",
    "checked": {
-    "by": "second reader, lng_v2",
-    "day": "2026-12-21"
+    "by": "second reader, lng_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-11-12",
-    "what": "The sale is closed: the KKR partners own 65%, Sempra keeps 25% and ADIA 10%, and Sempra no longer controls the company.",
+    "what": "The whole price agreed in September 2025 was about USD 9.99 billion before adjustments: USD 4.65 billion in cash at closing, and the USD 4.14 billion and USD 1.20 billion to be paid later.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000057/sempra-20261112.htm"
+     "https://www.sec.gov/Archives/edgar/data/86521/000103220826000054/sre-20260930.htm"
     ],
-    "said": "Following the sale, the KKR Partners own 65% of SI Partners, Sempra retained a 25% interest and ADIA retained a 10% interest. As a result of Sempra’s loss of a controlling financial interest in SI Partners, it has deconsolidated SI Partners effective November 12, 2026",
-    "publisher": "Sempra (Form 8-K)",
-    "read": "2026-12-21",
+    "said": "In September 2025, we entered into an agreement to sell 45% of the outstanding Class A Units and all general partner interests in SI Partners to the KKR Partners for an aggregate base purchase price of approximately $9.99 billion, subject to the adjustments described below. ... $4.65 billion in cash at closing ... $4.14 billion plus interest compounded quarterly at 7.5% per annum through maturity on December 31, 2027 ... $1.20 billion plus interest compounded quarterly at 8.5%",
+    "publisher": "Sempra (Form 10-Q)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -611,50 +611,50 @@
   },
   {
    "date": "2026-11-09",
-   "what": "Venture Global reported that a third long-term customer of Calcasieu Pass, not named, seeks more than USD 2.0 billion in arbitration. The company says a cap of USD 255 million applies, which the customer disputes.",
+   "what": "Venture Global reported three arbitrations still open with long-term customers of Calcasieu Pass. BP, which won on the breach of contract, seeks USD 3.7 billion to more than USD 6.0 billion, and the company does not expect a cap to apply. Galp's award is capped at USD 170 million. A third customer, not named, seeks more than USD 2.0 billion; the company says a cap of USD 255 million applies, which the customer disputes.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "rank": 1,
-   "parties": "Venture Global Calcasieu Pass, LLC; a customer that the filing does not name",
+   "parties": "Venture Global Calcasieu Pass, LLC; BP Gas Marketing Limited; Galp Trading S.A.; a customer that the filing does not name",
    "sources": [
     {
      "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm",
      "title": "Venture Global Form 10-Q for the quarter ended 30 September 2026",
      "page_age": "",
      "passages": [
-      "The remedies sought by the remaining Calcasieu Project post-COD SPA customer in arbitration proceedings include damages in excess of $2.0 billion, rather than the termination of the post-COD SPA. We believe this dispute is subject to the $255 million seller aggregate liability limitation under the post-COD SPA. However, this customer is also disputing whether the liability limitation in such post-COD SPA is applicable."
+      "found that VGCP had breached its obligations to declare COD ... we do not anticipate that the final award will be subject to the seller aggregate liability limitation in the BP post-COD SPA. The remedies sought by BP include damages ranging from $3.7 billion to potentially in excess of $6.0 billion ... the final award will be subject to the $170 million seller aggregate liability limitation in the Galp post-COD SPA ... include damages in excess of $2.0 billion ... We believe this dispute is subject to the $255 million seller aggregate liability limitation under the post-COD SPA. However, this customer is also disputing whether the liability limitation in such post-COD SPA is applicable."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, lng_v2",
-      "day": "2026-12-21"
+      "by": "second reader, lng_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "The remedies sought by the remaining Calcasieu Project post-COD SPA customer in arbitration proceedings include damages in excess of $2.0 billion, rather than the termination of the post-COD SPA. We believe this dispute is subject to the $255 million seller aggregate liability limitation under the post-COD SPA. However, this customer is also disputing whether the liability limitation in such post-COD SPA is applicable.",
+   "read": "2026-12-22",
+   "said": "found that VGCP had breached its obligations to declare COD ... we do not anticipate that the final award will be subject to the seller aggregate liability limitation in the BP post-COD SPA. The remedies sought by BP include damages ranging from $3.7 billion to potentially in excess of $6.0 billion ... the final award will be subject to the $170 million seller aggregate liability limitation in the Galp post-COD SPA ... include damages in excess of $2.0 billion ... We believe this dispute is subject to the $255 million seller aggregate liability limitation under the post-COD SPA. However, this customer is also disputing whether the liability limitation in such post-COD SPA is applicable.",
    "checked": {
-    "by": "second reader, lng_v2",
-    "day": "2026-12-21"
+    "by": "second reader, lng_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
     "date": "2026-11-09",
-    "what": "The case is undecided, one of three arbitrations with customers of the plant that are still open.",
+    "what": "BP's damages are to be heard in May 2027. Four earlier arbitrations with the plant's customers are over.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm"
     ],
-    "said": "the Calcasieu Project remains involved in arbitration proceedings with three of its post-COD SPA customers.",
+    "said": "Following the resolution of four arbitration proceedings, the Calcasieu Project remains involved in arbitration proceedings with three of its post-COD SPA customers. ... a separate damages hearing which is scheduled to occur in May 2027",
     "publisher": "Venture Global, Inc. (Form 10-Q)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -709,7 +709,7 @@
   },
   {
    "date": "2026-11",
-   "what": "Sempra put the cost of Port Arthur LNG in Texas at about USD 13 billion for Phase 1 and about USD 14 billion for Phase 2. Bechtel's contract for Phase 2 rose to about USD 10 billion from USD 9.2 billion in October 2026.",
+   "what": "Sempra kept the whole cost of Port Arthur LNG's Phase 2 in Texas at about USD 14 billion. Bechtel's contract inside it rose to about USD 10 billion from USD 9.2 billion in October 2026, because it took in a nitrogen rejection unit already planned when the project was decided. Phase 1 is put at about USD 13 billion.",
    "kind": "record or published count",
    "rank": 2,
    "parties": "Sempra; Port Arthur LNG, LLC; Port Arthur LNG Phase II, LLC; Bechtel",
@@ -719,40 +719,40 @@
      "title": "Sempra Form 10-Q for the quarter ended 30 September 2026",
      "page_age": "",
      "passages": [
-      "with capital expenditures for the project of approximately $13 billion including capitalized interest at the project level and project contingency. ... to construct the PA LNG Phase 2 project, which has an estimated price of approximately $10 billion, an increase from $9.2 billion following a change order in October 2026 ... We estimate total capital expenditures for the PA LNG Phase 2 project to remain at approximately $14 billion, including, among other items, project contingency and a $1.9 billion true-up payment to the PA LNG Phase 1 project"
+      "with capital expenditures for the project of approximately $13 billion ... We have an EPC contract with Bechtel to construct the PA LNG Phase 2 project, which has an estimated price of approximately $10 billion, an increase from $9.2 billion following a change order in October 2026 to include construction costs for a nitrogen rejection unit that was contemplated at FID. We estimate total capital expenditures for the PA LNG Phase 2 project to remain at approximately $14 billion"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, lng_v2",
-      "day": "2026-12-21"
+      "by": "second reader, lng_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "with capital expenditures for the project of approximately $13 billion including capitalized interest at the project level and project contingency. ... to construct the PA LNG Phase 2 project, which has an estimated price of approximately $10 billion, an increase from $9.2 billion following a change order in October 2026 ... We estimate total capital expenditures for the PA LNG Phase 2 project to remain at approximately $14 billion, including, among other items, project contingency and a $1.9 billion true-up payment to the PA LNG Phase 1 project",
+   "read": "2026-12-22",
+   "said": "with capital expenditures for the project of approximately $13 billion ... We have an EPC contract with Bechtel to construct the PA LNG Phase 2 project, which has an estimated price of approximately $10 billion, an increase from $9.2 billion following a change order in October 2026 to include construction costs for a nitrogen rejection unit that was contemplated at FID. We estimate total capital expenditures for the PA LNG Phase 2 project to remain at approximately $14 billion",
    "checked": {
-    "by": "second reader, lng_v2",
-    "day": "2026-12-21"
+    "by": "second reader, lng_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
     "date": "2026-11",
-    "what": "The first train is on schedule for commercial operation at or near the end of 2027.",
+    "what": "The first two trains are due to run commercially at or near the end of 2027 and in 2028, the third and fourth in 2030 and 2031.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/86521/000103220826000054/sre-20260930.htm"
     ],
-    "said": "The first train of the Port Arthur LNG liquefaction project remains on schedule, and we continue to expect the first and second trains to commence commercial operations at or near the end of 2027 and in 2028, respectively.",
+    "said": "we continue to expect the first and second trains to commence commercial operations at or near the end of 2027 and in 2028, respectively. ... We expect the third and fourth trains of the Port Arthur LNG liquefaction project to commence commercial operations in 2030 and 2031, respectively.",
     "publisher": "Sempra (Form 10-Q)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1015,6 +1015,55 @@
    }
   },
   {
+   "date": "2026-10-15",
+   "what": "Venture Global signed frame agreements with GE Vernova and Baker Hughes for up to 16 new power units of 720 MW each, to expand its own off-grid power network.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "parties": "Venture Global, Inc.; GE Vernova; Baker Hughes Energy Services",
+   "sources": [
+    {
+     "url": "https://ventureglobal.com/2026/10/",
+     "title": "Venture Global press releases, October 2026",
+     "page_age": "",
+     "passages": [
+      "today announced it has entered into power and grid frame agreements with GE Vernova and Baker Hughes Energy Services for up to 16 new, 720 MW power island units and associated power transformer equipment, supporting the continued expansion of its existing behind-the-meter, Island-Mode industrial power network that is not reliant on the grid. Continue reading October 15, 2026"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, lng_v5",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "today announced it has entered into power and grid frame agreements with GE Vernova and Baker Hughes Energy Services for up to 16 new, 720 MW power island units and associated power transformer equipment, supporting the continued expansion of its existing behind-the-meter, Island-Mode industrial power network that is not reliant on the grid. Continue reading October 15, 2026",
+   "checked": {
+    "by": "second reader, lng_v5",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-10",
+    "what": "The company calls the expansion potential, to be made in stages as the market asks, and says it could support the building of data centers.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000091/vgincq32026earningsrelease.htm"
+    ],
+    "said": "to support potential expansion of our existing off-grid, island-mode power network. This staged, market-driven expansion could enable Venture Global to support the build out of data centers.",
+    "publisher": "Venture Global, Inc. (third-quarter release)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-10-07",
    "what": "Venture Global Calcasieu Pass was told that an ICC tribunal, by a majority, had found it breached its duty to declare commercial operation in time under its contract with Galp Trading.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
@@ -1136,40 +1185,40 @@
      "title": "Short-Term Energy Outlook, November 2026",
      "page_age": "",
      "passages": [
-      "Since the U.S.-Iran conflict began on February 28, the monthly near-month futures price at the European benchmark Dutch Title Transfer ... Facility rose from an average of $11.27/MMBtu in February 2026 to an average of $28.51/MMBtu in October ... the Japan-Korea Marker near-month futures price in East Asia rose from an average of $10.82/MMBtu in February to $28.59/MMBtu in October."
+      "rose from an average of $11.27/MMBtu in February 2026 to an average of $28.51/MMBtu in October, according to data from Bloomberg, L.P. Similarly, the Japan-Korea Marker near-month futures price in East Asia rose from an average of $10.82/MMBtu in February to $28.59/MMBtu in October."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, lng_v2",
-      "day": "2026-12-21"
+      "by": "second reader, lng_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "Since the U.S.-Iran conflict began on February 28, the monthly near-month futures price at the European benchmark Dutch Title Transfer ... Facility rose from an average of $11.27/MMBtu in February 2026 to an average of $28.51/MMBtu in October ... the Japan-Korea Marker near-month futures price in East Asia rose from an average of $10.82/MMBtu in February to $28.59/MMBtu in October.",
+   "read": "2026-12-22",
+   "said": "rose from an average of $11.27/MMBtu in February 2026 to an average of $28.51/MMBtu in October, according to data from Bloomberg, L.P. Similarly, the Japan-Korea Marker near-month futures price in East Asia rose from an average of $10.82/MMBtu in February to $28.59/MMBtu in October.",
    "checked": {
-    "by": "second reader, lng_v2",
-    "day": "2026-12-21"
+    "by": "second reader, lng_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
     "date": "2026-11",
-    "what": "The prices were the highest since December 2022, and shipments through the Strait of Hormuz were still well below their level before the war.",
+    "what": "The price at home went the other way: Henry Hub spot gas averaged USD 2.99 per million British thermal units in October 2026, against USD 3.62 in February, and USD 3.03 in November.",
     "pages": [
-     "https://www.eia.gov/outlooks/steo/archives/nov26.pdf"
+     "https://www.eia.gov/dnav/ng/hist/rngwhhdm.htm"
     ],
-    "said": "international natural gas prices have risen to the highest levels since December 2022, supporting U.S. liquefied natural gas (LNG) export economics. ... Tanker strikes and other logistical disruptions have continued to limit LNG exports through the Strait of Hormuz, which remain well below pre-war levels.",
+    "said": "2026 7.72 3.62 3.04 2.77 2.94 3.15 2.89 2.78 2.95 2.99 3.03",
     "publisher": "US Energy Information Administration",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1219,6 +1268,104 @@
     "checked": {
      "by": "second reader, lng_v2",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-09-30",
+   "what": "Large US LNG export plants held 20.71 Bcf a day of capacity in operation on 30 September 2026, and 17.71 Bcf a day was under construction after a final investment decision, by the Department of Energy's count. Its permits to export from such plants to nations without a free trade agreement came to 49.81 Bcf a day, a total that includes the plants running and being built.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Department of Energy",
+   "sources": [
+    {
+     "url": "https://www.energy.gov/sites/default/files/2026-09/LNG%20Snapshot%20September%2030%202026.pdf",
+     "title": "LNG Snapshot, 30 September 2026",
+     "page_age": "",
+     "passages": [
+      "as of September 30, 2026. ... NORTH AMERICAN LARGE-SCALE LNG EXPORT PROJECTS WITH NON-FTA EXPORT AUTHORITY FROM DOE TO EXPORT U.S.-SOURCED NATURAL GAS Volume (Bcf/d) ... U.S. TOTAL 49.81 17.71 20.71"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, lng_v5",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "as of September 30, 2026. ... NORTH AMERICAN LARGE-SCALE LNG EXPORT PROJECTS WITH NON-FTA EXPORT AUTHORITY FROM DOE TO EXPORT U.S.-SOURCED NATURAL GAS Volume (Bcf/d) ... U.S. TOTAL 49.81 17.71 20.71",
+   "checked": {
+    "by": "second reader, lng_v5",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-30",
+    "what": "Nine plants were operating, the largest being Sabine Pass at 4.55 Bcf a day, Corpus Christi at 3.99 and Plaquemines at 3.85. The count shows nothing under construction at Sabine Pass on that day.",
+    "pages": [
+     "https://www.energy.gov/sites/default/files/2026-09/LNG%20Snapshot%20September%2030%202026.pdf"
+    ],
+    "said": "1 Sabine Pass | Cameron, LA 4.55 0 4.55 Operating ... 4 Corpus Christi | Corpus Christi, TX 4.46 0.47 3.99 ... Venture Global Plaquemines | Plaquemines 14 3.85 0 3.85 Dec. 2024 Operating",
+    "publisher": "US Department of Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-30",
+   "what": "Eight US LNG export projects made up the 17.71 Bcf a day under construction on 30 September 2026: CP2 with 3.96, Port Arthur 3.82, Rio Grande 3.61, Louisiana LNG 2.33, Golden Pass 1.71, Commonwealth 1.21, Delfin 0.60 and Corpus Christi 0.47.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Department of Energy; Venture Global; Sempra Infrastructure Partners; NextDecade; Woodside; Golden Pass LNG; Caturus; Delfin; Cheniere",
+   "sources": [
+    {
+     "url": "https://www.energy.gov/sites/default/files/2026-09/LNG%20Snapshot%20September%2030%202026.pdf",
+     "title": "LNG Snapshot, 30 September 2026",
+     "page_age": "",
+     "passages": [
+      "4 Corpus Christi | Corpus Christi, TX 4.46 0.47 3.99 ... 7 Golden Pass| Sabine Pass, TX 2.57 1.71 0.86 ... 10 Delfin | Gulf 1.80 0.60 0 2030 (est.) ... 11 Port Arthur | Port Arthur, TX 3.82 3.82 0 2027 (est.) ... Louisiana LNG Infrastructure | Calcasieu Under 12 3.88 2.33 0 2029 (est.) ... 15 Rio Grande LNG | Brownsville, TX 3.61 3.61 0 2027 (est.) ... 18 Commonwealth| Cameron Parish, LA 1.21 1.21 0 2030 (est.) ... 19 Venture Global CP2 | Cameron Parish, LA 3.96 3.96 0 2027 (est.) ... U.S. TOTAL 49.81 17.71 20.71"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, lng_v5",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "4 Corpus Christi | Corpus Christi, TX 4.46 0.47 3.99 ... 7 Golden Pass| Sabine Pass, TX 2.57 1.71 0.86 ... 10 Delfin | Gulf 1.80 0.60 0 2030 (est.) ... 11 Port Arthur | Port Arthur, TX 3.82 3.82 0 2027 (est.) ... Louisiana LNG Infrastructure | Calcasieu Under 12 3.88 2.33 0 2029 (est.) ... 15 Rio Grande LNG | Brownsville, TX 3.61 3.61 0 2027 (est.) ... 18 Commonwealth| Cameron Parish, LA 1.21 1.21 0 2030 (est.) ... 19 Venture Global CP2 | Cameron Parish, LA 3.96 3.96 0 2027 (est.) ... U.S. TOTAL 49.81 17.71 20.71",
+   "checked": {
+    "by": "second reader, lng_v5",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-09-30",
+    "what": "First operation was estimated for 2027 at CP2, Port Arthur and Rio Grande, 2029 at Louisiana LNG and 2030 at Commonwealth and Delfin. Permitted projects still without a decision were Alaska LNG at 2.55 Bcf a day, Lake Charles at 2.33, Gulf LNG at 1.53 and Texas LNG at 0.56.",
+    "pages": [
+     "https://www.energy.gov/sites/default/files/2026-09/LNG%20Snapshot%20September%2030%202026.pdf"
+    ],
+    "said": "9 Lake Charles | Lake Charles, LA 2.33 0 0 N/A Pending FID ... 2030 (est.) ... 11 Port Arthur | Port Arthur, TX 3.82 3.82 0 2027 (est.) ... 2029 (est.) ... 13 Gulf LNG | Jackson County, MS 1.53 0 0 N/A Pending FID ... 15 Rio Grande LNG | Brownsville, TX 3.61 3.61 0 2027 (est.) ... 16 Texas LNG | Brownsville, TX 0.56 0 0 N/A Pending FID 17 Alaska LNG | Kenai Peninsula, AK 2.55 0 0 N/A Pending FID ... 19 Venture Global CP2 | Cameron Parish, LA 3.96 3.96 0 2027 (est.)",
+    "publisher": "US Department of Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1335,36 +1482,36 @@
   },
   {
    "date": "2026-09-03",
-   "what": "Venture Global LNG closed a USD 3 billion senior secured revolving credit facility that runs for 364 days, for general corporate purposes, arranged by Bank of America.",
+   "what": "Venture Global LNG closed a USD 3 billion senior secured revolving credit facility that runs for 364 days. The money is for general corporate purposes, including some costs of the CP2 and Plaquemines expansions before their final investment decisions. Bank of America arranged it with 15 other banks.",
    "kind": "private round or project finance",
    "rank": 1,
-   "parties": "Venture Global LNG, Inc.; Bank of America",
+   "parties": "Venture Global LNG, Inc.; Bank of America; BBVA; Goldman Sachs; ING; J.P. Morgan; Mizuho; MUFG; NBC; RBC; Scotia; SMBC; U.S. Bank; Wells Fargo; Barclays; Santander; Deutsche Bank",
    "sources": [
     {
      "url": "https://ventureglobal.com/2026/09/03/venture-global-announces-closing-of-3000000000-364-day-senior-secured-revolving-credit-facility/",
      "title": "Venture Global announces closing of $3,000,000,000 364-day senior secured revolving credit facility",
      "page_age": "",
      "passages": [
-      "September 3, 2026 ... Venture Global Announces Closing of $3,000,000,000 364-Day Senior Secured Revolving Credit Facility ... for general corporate purposes of VGLNG and its subsidiaries ... Bank of America, N.A. served as Coordinating Lead Arranger and Sole Bookrunner"
+      "has entered into a new, $3,000,000,000 364-day revolving credit facility (the “Facility”). Venture Global expects to use the proceeds from borrowings under the Facility for general corporate purposes of VGLNG and its subsidiaries, including to fund certain project costs for the CP2 and Plaquemines bolt-on expansions prior to their respective FIDs. ... Bank of America, N.A. served as Coordinating Lead Arranger and Sole Bookrunner and will also serve as Administrative Agent. BBVA, Goldman Sachs, ING, J.P. Morgan, Mizuho, MUFG, NBC, RBC, Scotia, SMBC, U.S. Bank, and Wells Fargo served as Coordinating Lead Arrangers and Barclays, Santander, and Deutsche Bank served as Joint Lead Arrangers."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, lng_v2",
-      "day": "2026-12-21"
+      "by": "second reader, lng_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "September 3, 2026 ... Venture Global Announces Closing of $3,000,000,000 364-Day Senior Secured Revolving Credit Facility ... for general corporate purposes of VGLNG and its subsidiaries ... Bank of America, N.A. served as Coordinating Lead Arranger and Sole Bookrunner",
+   "read": "2026-12-22",
+   "said": "has entered into a new, $3,000,000,000 364-day revolving credit facility (the “Facility”). Venture Global expects to use the proceeds from borrowings under the Facility for general corporate purposes of VGLNG and its subsidiaries, including to fund certain project costs for the CP2 and Plaquemines bolt-on expansions prior to their respective FIDs. ... Bank of America, N.A. served as Coordinating Lead Arranger and Sole Bookrunner and will also serve as Administrative Agent. BBVA, Goldman Sachs, ING, J.P. Morgan, Mizuho, MUFG, NBC, RBC, Scotia, SMBC, U.S. Bank, and Wells Fargo served as Coordinating Lead Arrangers and Barclays, Santander, and Deutsche Bank served as Joint Lead Arrangers.",
    "checked": {
-    "by": "second reader, lng_v2",
-    "day": "2026-12-21"
+    "by": "second reader, lng_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
@@ -1375,20 +1522,35 @@
     ],
     "said": "due September 2027 ... VGLNG has two options to extend the maturity date of the VGLNG Short-Term Revolver by an additional 364 days per option, subject to the approval of the lenders.",
     "publisher": "Venture Global, Inc. (Form 10-Q)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     }
    }
   },
   {
    "date": "2026-09",
-   "what": "The United States exported 17.77 Bcf a day of LNG to 34 countries in September 2026, the highest rate for a September since tracking began in 1997.",
+   "what": "US LNG exports have levelled off since December 2025: they were 532,547 million cubic feet in September 2026, against 569,267 million in December and a record 573,089 million in March. In September 2025 they were 451,755 million.",
    "kind": "record or published count",
-   "rank": 2,
+   "rank": 1,
    "parties": "US Energy Information Administration",
    "sources": [
+    {
+     "url": "https://www.eia.gov/dnav/ng/hist/n9133us2m.htm",
+     "title": "Liquefied U.S. Natural Gas Exports (monthly)",
+     "page_age": "",
+     "passages": [
+      "2025 414,951 409,232 457,660 448,242 435,298 406,036 436,840 451,139 451,755 503,475 525,089 569,267 ... 2026 539,203 493,596 573,089 537,936 502,812 521,059 518,777 514,617 532,547"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, lng_v5",
+      "day": "2026-12-22"
+     }
+    },
     {
      "url": "https://www.eia.gov/naturalgas/monthly/",
      "title": "Natural Gas Monthly",
@@ -1407,27 +1569,27 @@
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "The daily rate of LNG exports in September 2026 was 17.9% higher than the daily rate in September 2025, the highest rate for the month of September since we began tracking LNG exports in 1997. In September 2026, the United States exported 17.77 Bcf/d of LNG to 34 countries.",
+   "read": "2026-12-22",
+   "said": "2025 414,951 409,232 457,660 448,242 435,298 406,036 436,840 451,139 451,755 503,475 525,089 569,267 ... 2026 539,203 493,596 573,089 537,936 502,812 521,059 518,777 514,617 532,547",
    "checked": {
-    "by": "second reader, lng_events",
-    "day": "2026-12-21"
+    "by": "second reader, lng_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-09",
-    "what": "It is the latest month EIA has published.",
+    "what": "September 2026 is the latest month published: 17.77 Bcf a day to 34 countries, 17.9% above a year earlier and the highest rate for a September since tracking began in 1997.",
     "pages": [
      "https://www.eia.gov/naturalgas/monthly/"
     ],
-    "said": "In September 2026, the United States exported 17.77 Bcf/d of LNG to 34 countries.",
+    "said": "The daily rate of LNG exports in September 2026 was 17.9% higher than the daily rate in September 2025, the highest rate for the month of September since we began tracking LNG exports in 1997. In September 2026, the United States exported 17.77 Bcf/d of LNG to 34 countries.",
     "publisher": "US Energy Information Administration",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_events",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -2192,24 +2354,24 @@
   },
   {
    "date": "2026-06-03",
-   "what": "Delfin Midstream took a USD 5 billion final investment decision on its first floating LNG vessel, off Louisiana. A joint venture whose largest holder is Global Infrastructure Partners now owns the vessel, with about USD 1.41 billion of equity commitments and about USD 3.55 billion of project debt.",
+   "what": "Delfin Midstream took a final investment decision on its first floating LNG vessel, off Louisiana, with about USD 1.41 billion of equity and about USD 3.55 billion of project debt. A joint venture whose largest holder is Global Infrastructure Partners now owns the vessel. The filing does not name the lenders.",
    "kind": "construction, first operation or restart step",
    "rank": 1,
-   "parties": "Delfin Midstream Inc.; Global Infrastructure Partners; Mitsui O.S.K. Lines; Vitol",
+   "parties": "Delfin Midstream Inc.; Global Infrastructure Partners; Mitsui O.S.K. Lines; Vitol; lenders, none named",
    "sources": [
     {
      "url": "https://www.energy.gov/sites/default/files/2026-07/Delfin%20DOE%20filing%20re.%20FLNG%201%20JV%20ownership%20%28070126%20Final%29_Structure%20Chart.pdf",
      "title": "Delfin LNG's filing on the ownership of FLNG 1, 1 July 2026",
      "page_age": "",
      "passages": [
-      "Louisiana ... DMI announced on June 3, 2026, the positive FID for its first FLNGV ... The transaction involved equity commitments of approximately $1.41 billion and about $3.55 billion of project-financed debt. As part of that process, FLNG 1 is now owned indirectly, through intermediary subsidiaries, by a joint venture, Delfin FLNG 1 JVCO LLC (“FLNG 1 JVCO”), with new investors ... The largest holder of Class B shares is GMF V Delfin Holdings LP (“GMF V Delfin”), which is a wholly-owned subsidiary of Global Infrastructure Partners (“GIP”)"
+      "DMI announced on June 3, 2026, the positive FID for its first FLNGV ... The transaction involved equity commitments of approximately $1.41 billion and about $3.55 billion of project-financed debt. As part of that process, FLNG 1 is now owned indirectly, through intermediary subsidiaries, by a joint venture, Delfin FLNG 1 JVCO LLC (“FLNG 1 JVCO”), with new investors ... The largest holder of Class B shares is GMF V Delfin Holdings LP (“GMF V Delfin”), which is a wholly-owned subsidiary of Global Infrastructure Partners (“GIP”)"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, lng_v2",
-      "day": "2026-12-21"
+      "by": "second reader, lng_v5",
+      "day": "2026-12-22"
      }
     },
     {
@@ -2256,27 +2418,27 @@
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "Louisiana ... DMI announced on June 3, 2026, the positive FID for its first FLNGV ... The transaction involved equity commitments of approximately $1.41 billion and about $3.55 billion of project-financed debt. As part of that process, FLNG 1 is now owned indirectly, through intermediary subsidiaries, by a joint venture, Delfin FLNG 1 JVCO LLC (“FLNG 1 JVCO”), with new investors ... The largest holder of Class B shares is GMF V Delfin Holdings LP (“GMF V Delfin”), which is a wholly-owned subsidiary of Global Infrastructure Partners (“GIP”)",
+   "read": "2026-12-22",
+   "said": "DMI announced on June 3, 2026, the positive FID for its first FLNGV ... The transaction involved equity commitments of approximately $1.41 billion and about $3.55 billion of project-financed debt. As part of that process, FLNG 1 is now owned indirectly, through intermediary subsidiaries, by a joint venture, Delfin FLNG 1 JVCO LLC (“FLNG 1 JVCO”), with new investors ... The largest holder of Class B shares is GMF V Delfin Holdings LP (“GMF V Delfin”), which is a wholly-owned subsidiary of Global Infrastructure Partners (“GIP”)",
    "checked": {
-    "by": "second reader, lng_v2",
-    "day": "2026-12-21"
+    "by": "second reader, lng_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
-    "date": "2026-10-01",
-    "what": "The decision stands: commercial operation of the first vessel is expected in the first half of 2031.",
+    "date": "2026-06-03",
+    "what": "Delfin gives the whole decision as USD 5 billion. The vessel is to export up to 4.4 million tonnes of LNG a year and to start making it in 2030.",
     "pages": [
-     "https://www.energy.gov/sites/default/files/2026-10/Delfin%20October%201%202026%20DOE%20Progress%20Report%20%28final%29.pdf"
+     "https://delfinmidstream.com/wp-content/uploads/2026/06/Delfin_FID-Press-Release.pdf"
     ],
-    "said": "announced the $5 billion Final Investment Decision (“FID”) on the Project’s first FLNG vessel ... Delfin expects to start commercial operations of its first FLNGV in the first half of 2031",
-    "publisher": "Delfin LNG LLC (report to the US Department of Energy)",
-    "read": "2026-12-21",
+    "said": "Delfin Midstream Announces $5 Billion Final Investment Decision for First FLNG Vessel ... with an expected export capacity of 4.4 million tonnes of LNG per year ... With the first vessel scheduled to begin LNG production in 2030",
+    "publisher": "Delfin Midstream Inc.",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -2553,7 +2715,7 @@
    "date": "2026-05-06",
    "what": "The Department of Energy authorized Venture Global's Plaquemines Expansion to export LNG equal to 1,624.25 Bcf a year for 20 years, to nations with a free trade agreement only.",
    "kind": "licence or permit",
-   "rank": 2,
+   "rank": 3,
    "parties": "Department of Energy; Plaquemines Expansion, LLC; Venture Global, Inc.",
    "sources": [
     {
@@ -2564,11 +2726,11 @@
       "ORDER GRANTING LONG-TERM AUTHORIZATION TO EXPORT LIQUEFIED NATURAL GAS TO FREE TRADE AGREEMENT NATIONS DOE/HGEO ORDER NO. 5418 MAY 6, 2026 ... The volume authorized in this Order is equivalent to 1,624.25 Bcf/yr of natural gas for a 20-year term to commence on the date of first commercial export from the Expansion Project."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, lng_events",
-      "day": "2026-12-21"
+      "by": "second reader, lng_v5",
+      "day": "2026-12-22"
      }
     },
     {
@@ -2587,27 +2749,27 @@
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": true,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "ORDER GRANTING LONG-TERM AUTHORIZATION TO EXPORT LIQUEFIED NATURAL GAS TO FREE TRADE AGREEMENT NATIONS DOE/HGEO ORDER NO. 5418 MAY 6, 2026 ... The volume authorized in this Order is equivalent to 1,624.25 Bcf/yr of natural gas for a 20-year term to commence on the date of first commercial export from the Expansion Project.",
    "checked": {
-    "by": "second reader, lng_events",
-    "day": "2026-12-21"
+    "by": "second reader, lng_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
-    "date": "2026-11-09",
-    "what": "The wider permission is still pending: Venture Global's FERC and DOE applications for the 31.0 million tonnes a year expansion await approval.",
+    "date": "2026-11-10",
+    "what": "The expansion is not decided: Venture Global aims at a final investment decision in mid-2027 and first LNG in 2029, if the regulators approve.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm"
+     "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000091/vgincq32026earningsrelease.htm"
     ],
-    "said": "Our applications with the FERC and DOE proposing a 31.0 mtpa expansion of the Plaquemines Project are pending approval.",
-    "publisher": "Venture Global, Inc. (Form 10-Q)",
-    "read": "2026-12-21",
+    "said": "early development of the Plaquemines brownfield expansion ... Subject to regulatory approvals, we are targeting FID in mid 2027 and first LNG in 2029.",
+    "publisher": "Venture Global, Inc. (third-quarter release)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_events",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -2615,7 +2777,7 @@
    "date": "2026-04-30",
    "what": "The Department of Energy moved Cameron LNG's deadline to start exports from its expansion from 5 May 2026 to 16 March 2033, and cancelled the volume tied to the proposed Train 5, 165 Bcf a year.",
    "kind": "licence or permit",
-   "rank": 2,
+   "rank": 3,
    "parties": "Department of Energy; Cameron LNG, LLC",
    "sources": [
     {
@@ -2626,11 +2788,11 @@
       "DOE/HGEO ORDER NO. 3846-C APRIL 30, 2026 ... DOE is granting the requested extension of Cameron LNG’s export commencement deadline of May 5, 2026 ... Cameron LNG now has until March 16, 2033, to commence non-FTA exports from the Expansion Project ... (ii) DOE is granting the requested partial vacatur of Cameron LNG’s authorized non-FTA export volume associated with the proposed Train 5 at the Expansion Project (165 Bcf/yr of natural gas)"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, lng_events",
-      "day": "2026-12-21"
+      "by": "second reader, lng_v5",
+      "day": "2026-12-22"
      }
     },
     {
@@ -2649,13 +2811,13 @@
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": true,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "DOE/HGEO ORDER NO. 3846-C APRIL 30, 2026 ... DOE is granting the requested extension of Cameron LNG’s export commencement deadline of May 5, 2026 ... Cameron LNG now has until March 16, 2033, to commence non-FTA exports from the Expansion Project ... (ii) DOE is granting the requested partial vacatur of Cameron LNG’s authorized non-FTA export volume associated with the proposed Train 5 at the Expansion Project (165 Bcf/yr of natural gas)",
    "checked": {
-    "by": "second reader, lng_events",
-    "day": "2026-12-21"
+    "by": "second reader, lng_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
@@ -2666,10 +2828,10 @@
     ],
     "said": "Cameron LNG now has until March 16, 2033, to commence non-FTA exports from the Expansion Project",
     "publisher": "US Department of Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_events",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -2866,6 +3028,55 @@
     "checked": {
      "by": "second reader, lng_events",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-03-26",
+   "what": "Venture Global and Edison signed an agreement that settles their whole arbitration over Calcasieu Pass, with extra LNG cargoes to Europe beyond Edison's long-term contract.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "parties": "Venture Global, Inc.; Edison",
+   "sources": [
+    {
+     "url": "https://ventureglobal.com/2026/03/27/venture-global-and-edison-announce-calcasieu-pass-arbitration-settlement/",
+     "title": "Venture Global and Edison announce Calcasieu Pass arbitration settlement",
+     "page_age": "",
+     "passages": [
+      "Today, Venture Global and Edison jointly announced the signature of a commercial agreement for the settlement of the pending arbitration between the two companies concerning the Calcasieu Pass project. ... The agreement fully resolves the arbitration in its entirety. As part of the settlement, Edison and Venture Global have also agreed to the delivery to Europe of additional cargoes beyond those envisaged under the long-term contract"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, lng_v5",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Today, Venture Global and Edison jointly announced the signature of a commercial agreement for the settlement of the pending arbitration between the two companies concerning the Calcasieu Pass project. ... The agreement fully resolves the arbitration in its entirety. As part of the settlement, Edison and Venture Global have also agreed to the delivery to Europe of additional cargoes beyond those envisaged under the long-term contract",
+   "checked": {
+    "by": "second reader, lng_v5",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-09",
+    "what": "By November 2026 four of the plant's customer arbitrations were over and three went on.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm"
+    ],
+    "said": "Following the resolution of four arbitration proceedings, the Calcasieu Project remains involved in arbitration proceedings with three of its post-COD SPA customers.",
+    "publisher": "Venture Global, Inc. (Form 10-Q)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -3095,7 +3306,7 @@
    "date": "2026-03",
    "what": "The United States exported 573,089 million cubic feet of LNG in March 2026, more than in any earlier month and above the 569,267 million of December 2025.",
    "kind": "record or published count",
-   "rank": 2,
+   "rank": 3,
    "parties": "US Energy Information Administration",
    "sources": [
     {
@@ -3103,26 +3314,26 @@
      "title": "Liquefied U.S. Natural Gas Exports (monthly)",
      "page_age": "",
      "passages": [
-      "Liquefied U.S. Natural Gas Exports (Million Cubic Feet) Year Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec ... 2025 414,951 409,232 457,660 448,242 435,298 406,036 436,840 451,139 451,755 503,475 525,089 569,267 2026 539,203 493,596 573,089"
+      "2025 414,951 409,232 457,660 448,242 435,298 406,036 436,840 451,139 451,755 503,475 525,089 569,267 ... 2026 539,203 493,596 573,089"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, lng_events",
-      "day": "2026-12-21"
+      "by": "second reader, lng_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "Liquefied U.S. Natural Gas Exports (Million Cubic Feet) Year Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec ... 2025 414,951 409,232 457,660 448,242 435,298 406,036 436,840 451,139 451,755 503,475 525,089 569,267 2026 539,203 493,596 573,089",
+   "read": "2026-12-22",
+   "said": "2025 414,951 409,232 457,660 448,242 435,298 406,036 436,840 451,139 451,755 503,475 525,089 569,267 ... 2026 539,203 493,596 573,089",
    "checked": {
-    "by": "second reader, lng_events",
-    "day": "2026-12-21"
+    "by": "second reader, lng_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
@@ -3133,10 +3344,10 @@
     ],
     "said": "2026 539,203 493,596 573,089 537,936 502,812 521,059 518,777 514,617 532,547",
     "publisher": "US Energy Information Administration",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_events",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -3301,36 +3512,36 @@
   },
   {
    "date": "2026-02-17",
-   "what": "Sierra Club and the Natural Resources Defense Council asked the D.C. Circuit to review the Department of Energy's final export order for Venture Global's CP2 LNG.",
+   "what": "Sierra Club and the Natural Resources Defense Council asked the D.C. Circuit to review the Department of Energy's final export order for Venture Global's CP2 LNG. They also attack the department's rule that spares such export permits a full environmental review.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "rank": 2,
    "parties": "Sierra Club; Natural Resources Defense Council; Department of Energy; Venture Global CP2 LNG, LLC",
    "sources": [
     {
      "url": "https://www.energy.gov/sites/default/files/2026-12/ord5527.pdf",
-     "title": "DOE/HGEO Order No. 5527 (footnote on the CP2 LNG Final Order)",
+     "title": "DOE/HGEO Order No. 5527",
      "page_age": "",
      "passages": [
-      "Sierra Club and Natural Resources Defense Council are currently challenging the CP2 LNG Final Order. See Sierra Club, et al. v. Wright, Joint Petition for Review of Orders of the United States Department of Energy, Case No. 26-1036 (D.C. Cir. Feb. 17, 2026)."
+      "Sierra Club and Natural Resources Defense Council are currently challenging the B5.7 categorical exclusion, both as applied in a DOE export authorization and on its face. ... Sierra Club and Natural Resources Defense Council are currently challenging the CP2 LNG Final Order. See Sierra Club, et al. v. Wright, Joint Petition for Review of Orders of the United States Department of Energy, Case No. 26-1036 (D.C. Cir. Feb. 17, 2026). Petitioners are challenging: (i) the CP2 LNG Final Order; and (ii) DOE’s B5.7 categorical exclusion rulemaking"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, lng_events",
-      "day": "2026-12-21"
+      "by": "second reader, lng_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": true,
-   "read": "2026-12-21",
-   "said": "Sierra Club and Natural Resources Defense Council are currently challenging the CP2 LNG Final Order. See Sierra Club, et al. v. Wright, Joint Petition for Review of Orders of the United States Department of Energy, Case No. 26-1036 (D.C. Cir. Feb. 17, 2026).",
+   "read": "2026-12-22",
+   "said": "Sierra Club and Natural Resources Defense Council are currently challenging the B5.7 categorical exclusion, both as applied in a DOE export authorization and on its face. ... Sierra Club and Natural Resources Defense Council are currently challenging the CP2 LNG Final Order. See Sierra Club, et al. v. Wright, Joint Petition for Review of Orders of the United States Department of Energy, Case No. 26-1036 (D.C. Cir. Feb. 17, 2026). Petitioners are challenging: (i) the CP2 LNG Final Order; and (ii) DOE’s B5.7 categorical exclusion rulemaking",
    "checked": {
-    "by": "second reader, lng_events",
-    "day": "2026-12-21"
+    "by": "second reader, lng_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
@@ -3341,10 +3552,10 @@
     ],
     "said": "DOE/HGEO ORDER NO. 5527 DECEMBER 1, 2026 ... Sierra Club and Natural Resources Defense Council are currently challenging the CP2 LNG Final Order.",
     "publisher": "US Department of Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_events",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -3448,50 +3659,50 @@
   },
   {
    "date": "2026-02-04",
-   "what": "Texas LNG put together a group of banks for its construction debt: each lead bank would underwrite USD 750 million of a USD 5.7 billion senior facility, once conditions are met.",
+   "what": "Texas LNG put together a group of banks for its construction debt: each lead bank would underwrite USD 750 million of a USD 5.7 billion senior facility, once conditions are met. The release names none of the lenders; CIBC and Mizuho are the financial advisers.",
    "kind": "private round or project finance",
    "rank": 2,
-   "parties": "Texas LNG Brownsville LLC; CIBC; Mizuho",
+   "parties": "Texas LNG Brownsville LLC; lenders, none named; CIBC and Mizuho as financial advisers",
    "sources": [
     {
      "url": "https://www.texaslng.com/companynews/news-and-announcements.html",
      "title": "Texas LNG news and announcements",
      "page_age": "",
      "passages": [
-      "February 4, 2026: ... These institutions will lead the financing upon satisfaction of certain conditions, with Initial Coordinating Lead Arrangers (“ICLAs”) underwriting $750 million each, for a total senior facility of $5.7 billion ... The project financing effort is being led by CIBC and Mizuho as financial advisors."
+      "These institutions will lead the financing upon satisfaction of certain conditions, with Initial Coordinating Lead Arrangers (“ICLAs”) underwriting $750 million each, for a total senior facility of $5.7 billion ... The project financing effort is being led by CIBC and Mizuho as financial advisors."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, lng_v2",
-      "day": "2026-12-21"
+      "by": "second reader, lng_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "February 4, 2026: ... These institutions will lead the financing upon satisfaction of certain conditions, with Initial Coordinating Lead Arrangers (“ICLAs”) underwriting $750 million each, for a total senior facility of $5.7 billion ... The project financing effort is being led by CIBC and Mizuho as financial advisors.",
+   "read": "2026-12-22",
+   "said": "These institutions will lead the financing upon satisfaction of certain conditions, with Initial Coordinating Lead Arrangers (“ICLAs”) underwriting $750 million each, for a total senior facility of $5.7 billion ... The project financing effort is being led by CIBC and Mizuho as financial advisors.",
    "checked": {
-    "by": "second reader, lng_v2",
-    "day": "2026-12-21"
+    "by": "second reader, lng_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
     "date": "2026-12-16",
-    "what": "The loan waits on the final investment decision, then expected in early 2026 and now in the first quarter of 2027.",
+    "what": "The loan waits on a final investment decision that has slipped by about a year: it was due in early 2026, then in the second quarter, and is now expected in the first quarter of 2027.",
     "pages": [
      "https://www.texaslng.com/companynews/news-and-announcements.html"
     ],
-    "said": "Glenfarne expects to reach Final Investment Decision on Texas LNG in the first quarter of 2027. ... The project remains on schedule for an early 2026 Final Investment Decision (“FID”).",
+    "said": "Glenfarne expects to reach Final Investment Decision on Texas LNG in the first quarter of 2027. ... Texas LNG remains on schedule for a second quarter 2026 final investment decision. ... The project remains on schedule for an early 2026 Final Investment Decision (“FID”).",
     "publisher": "Texas LNG Brownsville LLC (Glenfarne releases)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -3607,6 +3818,55 @@
    }
   },
   {
+   "date": "2026-01-21",
+   "what": "Venture Global Calcasieu Pass was told that an ICC tribunal had denied all of Repsol's claims, found that it acted as a reasonable and prudent operator in declaring commercial operation on 15 April 2025, and awarded it fees.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Venture Global Calcasieu Pass, LLC; Repsol LNG Holding, S.A.",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000004/vg-20260121.htm",
+     "title": "Venture Global Form 8-K, 21 January 2026",
+     "page_age": "",
+     "passages": [
+      "On January 21, 2026, the International Chamber of Commerce (“ICC”) International Court of Arbitration informed Venture Global Calcasieu Pass, LLC ... The award issued by the arbitration tribunal found that VGCP had acted as a “Reasonable and Prudent Operator” in accordance with the SPA in declaring COD on April 15, 2025, and denied Repsol’s claims in their entirety. Additionally, the arbitration tribunal awarded fees to VGCP."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, lng_v5",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "On January 21, 2026, the International Chamber of Commerce (“ICC”) International Court of Arbitration informed Venture Global Calcasieu Pass, LLC ... The award issued by the arbitration tribunal found that VGCP had acted as a “Reasonable and Prudent Operator” in accordance with the SPA in declaring COD on April 15, 2025, and denied Repsol’s claims in their entirety. Additionally, the arbitration tribunal awarded fees to VGCP.",
+   "checked": {
+    "by": "second reader, lng_v5",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-01-21",
+    "what": "A tribunal had already decided for Venture Global in Shell's case, as the company said on 13 August 2025.",
+    "pages": [
+     "https://ventureglobal.com/2025/08/13/venture-global-statement-on-shell-arbitration-decision/"
+    ],
+    "said": "August 13, 2025 ... in response to the positive tribunal decision on the arbitration proceeding with Shell",
+    "publisher": "Venture Global, Inc.",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-01-20",
    "what": "Danaos agreed to put USD 50 million of equity into Glenfarne Alaska Partners for the development of Alaska LNG, and became the preferred provider of at least six LNG carriers.",
    "kind": "private round or project finance",
@@ -3656,10 +3916,47 @@
    }
   },
   {
+   "date": "2025-12-23",
+   "what": "The Department of Energy gave notice that ST LNG asks to export about 460 Bcf of gas a year as LNG, from a planned deepwater port off Matagorda, Texas, to nations without a free trade agreement.",
+   "kind": "licence or permit",
+   "rank": 3,
+   "parties": "Department of Energy; ST LNG, LLC",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-23/html/2025-23763.htm",
+     "title": "ST LNG, LLC; Application for Long-Term Authorization To Export Liquefied Natural Gas to Non-Free Trade Agreement Nations",
+     "page_age": "",
+     "passages": [
+      "ST LNG requests long-term, multi-contract authorization to export domestically produced liquefied natural gas (LNG) in a volume equivalent to approximately 460 billion cubic feet (Bcf) of natural gas per year (Bcf/yr). ST LNG seeks to export this LNG from its proposed deepwater port (DWP) export terminal project, the ST LNG DWP Development Project (Project), to be located off the southeast coast of Matagorda, Texas"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, lng_v5",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "ST LNG requests long-term, multi-contract authorization to export domestically produced liquefied natural gas (LNG) in a volume equivalent to approximately 460 billion cubic feet (Bcf) of natural gas per year (Bcf/yr). ST LNG seeks to export this LNG from its proposed deepwater port (DWP) export terminal project, the ST LNG DWP Development Project (Project), to be located off the southeast coast of Matagorda, Texas",
+   "checked": {
+    "by": "second reader, lng_v5",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "not known"
+   }
+  },
+  {
    "date": "2025-12-16",
    "what": "The Department of Energy moved the deadline for Woodside's Louisiana LNG to start exports from 2 May 2026 to 31 December 2029.",
    "kind": "licence or permit",
-   "rank": 2,
+   "rank": 3,
    "parties": "Department of Energy; Louisiana LNG Infrastructure LLC; Woodside Energy Group Ltd",
    "sources": [
     {
@@ -3670,23 +3967,23 @@
       "DOE/FECM ORDER NO. 4373-C DECEMBER 16, 2025 ... to extend the deadline to commence exports from May 2, 2026, to December 31, 2029 ... Louisiana LNG must commence LNG export operations no later than December 31, 2029."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, lng_events",
-      "day": "2026-12-21"
+      "by": "second reader, lng_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": true,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "DOE/FECM ORDER NO. 4373-C DECEMBER 16, 2025 ... to extend the deadline to commence exports from May 2, 2026, to December 31, 2029 ... Louisiana LNG must commence LNG export operations no later than December 31, 2029.",
    "checked": {
-    "by": "second reader, lng_events",
-    "day": "2026-12-21"
+    "by": "second reader, lng_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
@@ -3697,10 +3994,10 @@
     ],
     "said": "The Louisiana LNG Project remains on budget, targeting first LNG in 2029. It is 32% complete with Train 1 41% complete.",
     "publisher": "Woodside Energy Group Ltd (third-quarter report, Form 6-K)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_events",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -3994,6 +4291,7 @@
  ],
  "passes": [],
  "gaps": [
+  "2025-12-23 The Department of Energy gave notice that ST LNG: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): XRG's Rio Grande deal told only to its January announcement (lng_try5 a)",
   "missing or stale (a reader's lead): Lake Charles suspension, QatarEnergy agreements and Plaquemines commercial operation missing from timeline (lng_try5 a)",
   "missing or stale (a reader's lead): Texas LNG's RWE and Kiewit contracts missing (lng_try5 a)",

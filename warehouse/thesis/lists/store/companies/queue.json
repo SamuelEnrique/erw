@@ -158,8 +158,8 @@
    },
    "round": null,
    "gaps": [
-    "status: the second reader marked what was found wrong: The page is a privacy policy that only names 'GridUnity, Inc., a New Jersey company'; it says nothing of being privately held, and 'Inc.' is no proof. No later page read says otherwise.",
-    "round: gridunity.com's releases to 13 October 2026, its privacy policy and terms of use tell of no equity round, only of a federal grant of October 2024; no filer of that name, nor of its former name Qado Energy, in the SEC's name list of 22 December 2026"
+    "status: gridunity.com (about, privacy policy, terms, all 39 items of its resources page to October 2026), its releases on prnewswire.com and the Department of Energy's OSTI records do not say how it is held; no filer named GridUnity or Qado at the SEC",
+    "round: the same pages tell of no equity round, only of a matching federal grant"
    ],
    "leads": [
     {
@@ -551,8 +551,8 @@
    },
    "round": null,
    "gaps": [
-    "status: the second reader marked what was found wrong: The page tells who founded the company in 1996 and who is president; it never says the company is privately held or who owns it, so the status is only inferred.",
-    "round: powerworld.com (home, history, news, partners) names no round and does not say whether its founders still hold it; no filer of that name at the SEC"
+    "status: powerworld.com (company, history, news, partners, contact), the University of Illinois's Research Park and engineering pages and Professor Overbye's page at Texas A&M name its founders and do not say how it is held; no filer of that name at the SEC",
+    "round: the same pages name no round"
    ],
    "leads": [
     {
@@ -982,11 +982,23 @@
      "day": "2026-12-22"
     }
    },
-   "owner": null,
+   "owner": {
+    "value": "Founded by Michael Thomas; it calls itself a small, bootstrapped team",
+    "pages": [
+     "https://www.cleanview.co/about"
+    ],
+    "said": "Cleanview was founded by Michael Thomas ... We're a small, bootstrapped team based in Colorado.",
+    "publisher": "Cleanview",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue_s2",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
    "round": null,
    "gaps": [
-    "owner: its home and about pages name its founder, Michael Thomas, and no owner",
-    "round: its about page calls it bootstrapped, so it tells of no round; the form has no word for a bootstrapped company, so the role says it"
+    "round: cleanview.co calls the team bootstrapped and names no round"
    ],
    "leads": [],
    "role": {
@@ -1250,12 +1262,24 @@
   {
    "name": "SunEnergy1",
    "status": null,
-   "owner": null,
+   "owner": {
+    "value": "Founded in 2009 by Kenny Habul; its shareholders are not published",
+    "pages": [
+     "https://www.sunenergy1.com/about/history/"
+    ],
+    "said": "2009 Founded by CEO Kenny Habul",
+    "publisher": "SunEnergy1",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue_s2",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
    "round": null,
    "gaps": [
-    "status: the second reader marked what was found wrong: The page only names 'SunEnergy1, LLC (SE1)' and what it builds; it says nothing of being privately held, and 'LLC' is no proof.",
-    "owner: the second reader marked what was found wrong: The founding by Kenny Habul stands, but 'its chief executive' is not safe today: the company's own team page (sunenergy1.com/about/team/) lists Larry Ostema as CEO and does not list Habul, while a release of 18 August 2026 still calls Habul CEO.",
-    "round: sunenergy1.com (home, history, team, news to 10 September 2026) tells only of project sales to Brookfield; it names no round and does not say whether its founder holds it alone; no filer of that name at the SEC"
+    "status: sunenergy1.com (home, history, team, careers, its releases to 10 September 2026) and FERC's order of 16 April 2026 do not say how it is held; no filer of that name at the SEC",
+    "round: sunenergy1.com tells only of project sales to Brookfield and names no round"
    ],
    "leads": [],
    "role": {
@@ -1277,23 +1301,23 @@
    "name": "Advantage Capital Renewables",
    "status": null,
    "owner": {
-    "value": "Advantage Capital, its sponsor",
+    "value": "Advantage Capital and Perennial Power Holdings (set up by Sumitomo Corporation), the second through Perennial Renewables, its joint venture with Advantage Capital",
     "pages": [
-     "https://www.advantagecap.com/renewable-energy/"
+     "https://advantagerenew.com/our-partners/"
     ],
-    "said": "We sponsor Advantage Renewables, a solar development company that finances and develops high-impact, utility scale solar projects.",
-    "publisher": "Advantage Capital",
-    "read": "2026-12-21",
+    "said": "Advantage Renewables partners with premiere and longstanding financial institutions to power our growth and build our projects. ... Perennial Power Holdings is unique in the independent power production (IPP) industry. Perennial Power was established in 2002 by Sumitomo Corporation ... Perennial Power invests in Advantage Renewables via Perennial Renewables, a joint venture with Advantage Capital.",
+    "publisher": "Advantage Renewables",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_v2",
-     "day": "2026-12-21"
+     "by": "second reader, queue_s2",
+     "day": "2026-12-22"
     },
     "as": "investors"
    },
    "round": null,
    "gaps": [
-    "status: the second reader marked what was found wrong: The page describes two partners of Advantage Renewables and never says that the company is privately held or whose company it is; the status is only inferred.",
-    "round: held until its status is proven: a joint venture's part, no round of its own, by advantagerenew.com's partners page"
+    "status: the second reader marked what was found wrong: The release, of 21 May 2024, calls Advantage Renewables 'a solar and energy storage development company sponsored by' Advantage Capital and 'the firm's' platform; it does not say that the company is privately held, and at two and a half years old it cannot show the status today.",
+    "round: advantagerenew.com and advantagecap.com give no day or sum for either partner's investment"
    ],
    "leads": [],
    "role": {
@@ -1364,18 +1388,16 @@
  ],
  "plants": [],
  "gaps": [
-  "GridUnity: status: the second reader marked what was found wrong: The page is a privacy policy that only names 'GridUnity, Inc., a New Jersey company'; it says nothing of being privately held, and 'Inc.' is no proof. No later page read says otherwise.",
-  "GridUnity: round: gridunity.com's releases to 13 October 2026, its privacy policy and terms of use tell of no equity round, only of a federal grant of October 2024; no filer of that name, nor of its former name Qado Energy, in the SEC's name list of 22 December 2026",
-  "PowerWorld Corporation: status: the second reader marked what was found wrong: The page tells who founded the company in 1996 and who is president; it never says the company is privately held or who owns it, so the status is only inferred.",
-  "PowerWorld Corporation: round: powerworld.com (home, history, news, partners) names no round and does not say whether its founders still hold it; no filer of that name at the SEC",
-  "Cleanview: owner: its home and about pages name its founder, Michael Thomas, and no owner",
-  "Cleanview: round: its about page calls it bootstrapped, so it tells of no round; the form has no word for a bootstrapped company, so the role says it",
+  "GridUnity: status: gridunity.com (about, privacy policy, terms, all 39 items of its resources page to October 2026), its releases on prnewswire.com and the Department of Energy's OSTI records do not say how it is held; no filer named GridUnity or Qado at the SEC",
+  "GridUnity: round: the same pages tell of no equity round, only of a matching federal grant",
+  "PowerWorld Corporation: status: powerworld.com (company, history, news, partners, contact), the University of Illinois's Research Park and engineering pages and Professor Overbye's page at Texas A&M name its founders and do not say how it is held; no filer of that name at the SEC",
+  "PowerWorld Corporation: round: the same pages name no round",
+  "Cleanview: round: cleanview.co calls the team bootstrapped and names no round",
   "GridTracker: status: interconnection.fyi (home, about, terms of January 2026) and its newsletter do not say what kind of company it is or how it is held; gridtracker.com is now another firm's site; no filer of that name at the SEC",
   "GridTracker: round: the same pages name no round",
-  "SunEnergy1: status: the second reader marked what was found wrong: The page only names 'SunEnergy1, LLC (SE1)' and what it builds; it says nothing of being privately held, and 'LLC' is no proof.",
-  "SunEnergy1: owner: the second reader marked what was found wrong: The founding by Kenny Habul stands, but 'its chief executive' is not safe today: the company's own team page (sunenergy1.com/about/team/) lists Larry Ostema as CEO and does not list Habul, while a release of 18 August 2026 still calls Habul CEO.",
-  "SunEnergy1: round: sunenergy1.com (home, history, team, news to 10 September 2026) tells only of project sales to Brookfield; it names no round and does not say whether its founder holds it alone; no filer of that name at the SEC",
-  "Advantage Capital Renewables: status: the second reader marked what was found wrong: The page describes two partners of Advantage Renewables and never says that the company is privately held or whose company it is; the status is only inferred.",
-  "Advantage Capital Renewables: round: held until its status is proven: a joint venture's part, no round of its own, by advantagerenew.com's partners page"
+  "SunEnergy1: status: sunenergy1.com (home, history, team, careers, its releases to 10 September 2026) and FERC's order of 16 April 2026 do not say how it is held; no filer of that name at the SEC",
+  "SunEnergy1: round: sunenergy1.com tells only of project sales to Brookfield and names no round",
+  "Advantage Capital Renewables: status: the second reader marked what was found wrong: The release, of 21 May 2024, calls Advantage Renewables 'a solar and energy storage development company sponsored by' Advantage Capital and 'the firm's' platform; it does not say that the company is privately held, and at two and a half years old it cannot show the status today.",
+  "Advantage Capital Renewables: round: advantagerenew.com and advantagecap.com give no day or sum for either partner's investment"
  ]
 }

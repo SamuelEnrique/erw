@@ -1437,7 +1437,19 @@
   },
   {
    "name": "NXTClean Fuels (was NEXT Renewable Fuels)",
-   "status": null,
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://data.sec.gov/submissions/CIK0001755471.json"
+    ],
+    "said": "NEXT Renewable Fuels, Inc., CIK 1755471; former names: Next Energy Group, Inc.; tickers: none ... 2026-02-20 | D/A | ... 2026-01-14 | D | ... 2024-02-29 | D | ... 2018-10-10 | D |",
+    "publisher": "U.S. Securities and Exchange Commission (its record of the company, under the name it still files by: no ticker, and only Forms D)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_s2",
+     "day": "2026-12-22"
+    }
+   },
    "owner": {
     "value": "Sojitz and United Airlines",
     "pages": [
@@ -1470,9 +1482,7 @@
     "investors": "Sojitz",
     "class": "equity round"
    },
-   "gaps": [
-    "status: the second reader marked what was found wrong: The page is a Form D of NEXT Renewable Fuels, Inc. for notes and warrants: an exempt offering does not prove a company private, and the page does not hold the name NXTClean Fuels. The SEC's record of its filings (data.sec.gov/submissions/CIK0001755471.json) shows no ticker and only Forms D, which is better support but is not the page cited."
-   ],
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "Plans a renewable diesel and aviation fuel plant of up to 50,000 barrels a day at Port Westward, Oregon; its federal permit is pending and it makes no fuel yet",
@@ -1871,7 +1881,5 @@
    }
   }
  ],
- "gaps": [
-  "NXTClean Fuels (was NEXT Renewable Fuels): status: the second reader marked what was found wrong: The page is a Form D of NEXT Renewable Fuels, Inc. for notes and warrants: an exempt offering does not prove a company private, and the page does not hold the name NXTClean Fuels. The SEC's record of its filings (data.sec.gov/submissions/CIK0001755471.json) shows no ticker and only Forms D, which is better support but is not the page cited."
- ]
+ "gaps": []
 }

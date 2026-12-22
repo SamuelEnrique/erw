@@ -40,18 +40,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Runs the Sabine Pass and Corpus Christi LNG export terminals: about 56 million tonnes a year of liquefaction capacity in operation and about 5 million under construction.",
+    "value": "Runs the Sabine Pass and Corpus Christi LNG export terminals: about 56 to 58 million tonnes a year in operation and a further 11.5 to 12 million under construction, counting the Sabine Pass expansion decided on 30 November 2026.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/3570/000000357026000040/cei20263rdqtrerex991.htm"
+     "https://lngir.cheniere.com/news-events/press-releases/detail/354/cheniere-announces-positive-final-investment-decision-on"
     ],
-    "said": "In aggregate across the Sabine Pass LNG terminal and the Corpus Christi LNG terminal, we have approximately 56 mtpa of liquefaction capacity in operation, approximately 5 mtpa under construction, and over 40 mtpa in the regulatory permitting process.",
-    "publisher": "Cheniere Energy, Inc. (SEC filing)",
-    "read": "2026-12-21",
+    "said": "has made a positive Final Investment Decision (“FID”) with respect to the first phase of the SPL Expansion Project ... with total combined production capacity of approximately 56 to 58 mtpa of LNG in operation and an additional approximately 11.5 to 12 mtpa of expected production capacity under construction.",
+    "publisher": "Cheniere Energy, Inc.",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-09-30"
+    "as_of": "2026-11-30"
    }
   },
   {
@@ -97,18 +97,18 @@
     }
    ],
    "role": {
-    "value": "Develops, builds, owns and operates LNG export plants on the US Gulf Coast: Calcasieu Pass operating, Plaquemines in commissioning, CP2 under construction.",
+    "value": "Runs LNG export plants in Louisiana: Calcasieu Pass, and Plaquemines, whose first phase began commercial operation on 31 October 2026. CP2 is under construction. Expansions of 31.0 million tonnes a year at Plaquemines and 11.7 million at CP2 await FERC and DOE permits.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm"
     ],
-    "said": "The Company is a liquefied natural gas (\"LNG\") company engaged in the development, construction, ownership, and operation of LNG production facilities and associated infrastructure along the U.S. Gulf Coast. ... Calcasieu Project Operating Plaquemines Project Construction and Commissioning Plaquemines Expansion Project Development CP2 Project Construction",
-    "publisher": "Venture Global, Inc. (SEC filing)",
-    "read": "2026-12-21",
+    "said": "On October 31, 2026, the first phase of the Plaquemines Project, our second LNG export facility, declared COD and commenced the sale of LNG ... Our applications with the FERC and DOE proposing a 31.0 mtpa expansion of the Plaquemines Project are pending approval. ... Our third LNG export project remains under construction. ... we filed an application with the FERC for an 11.7 mtpa expansion of the CP2 Project, or the CP2 Expansion Project. ... Both applications with the FERC and DOE are pending approval. ... the Calcasieu Project remains involved in arbitration proceedings",
+    "publisher": "Venture Global, Inc. (Form 10-Q)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-09-30"
+    "as_of": "2026-11-09"
    }
   },
   {
@@ -247,7 +247,7 @@
     "class": "debt"
    },
    "gaps": [
-    "status: the second reader marked what was found wrong: The page (DOE filing of 1 July 2026) says Delfin LNG is wholly owned by Delfin Midstream and that a MOL subsidiary took 3.18% of Delfin Midstream; it does not say that Delfin Midstream itself is privately held."
+    "status: the second reader marked what was found wrong: The page, a letter of 1 March 2024, says that two Talisman funds came to control and largely own Delfin in July 2018; it does not say that Delfin Midstream is privately held, and it is too old for today: Delfin's release of 3 June 2026 names MOL, Vitol and Diameter as existing investors."
    ],
    "leads": [
     {
@@ -419,18 +419,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Builds the Rio Grande LNG export terminal near Brownsville, Texas. It shares Trains 1 to 3, 4 and 5 with equity partners and expects up to about 20.8%, 40% and 50% of their distributions, more from Trains 4 and 5 later; it still owns the planned Trains 6 to 8 whole.",
+    "value": "Builds the Rio Grande LNG export terminal near Brownsville, Texas: five trains of about 30 million tonnes a year in all are under construction, with first LNG from Train 1 expected in the second quarter of 2027. It expects up to about 20.8% of the cash from Trains 1 to 3, 40% from Train 4 and 50% from Train 5, more from the last two later.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000062/next-20260930.htm"
     ],
-    "said": "joint venture agreement with equity partners for ownership of Phase 1 at the Rio Grande LNG Facility, we expect to receive up to approximately 20.8% of distributions ... we expect to receive 40% of distributions of available cash generated from Train 4 operations, which will increase to 60% ... we expect to receive 50% of distributions of available cash generated from Train 5 operations, which will increase to 70% ... These trains are currently wholly owned by NextDecade",
+    "said": "The first five liquefaction trains and related infrastructure (together, “Phase 1”, “Train 4”, and “Train 5”) at the Rio Grande LNG Facility are currently under construction. ... We expect first LNG production from Train 1 at the Rio Grande LNG Facility in the second quarter of 2027 ... five liquefaction trains with a total expected LNG production capacity of 30 MTPA ... we expect to receive up to approximately 20.8% of distributions ... we expect to receive 40% of distributions of available cash generated from Train 4 operations, which will increase to 60% ... we expect to receive 50% of distributions of available cash generated from Train 5 operations, which will increase to 70%",
     "publisher": "NextDecade Corporation (Form 10-Q)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-09-30"
+    "as_of": "2026-10-28"
    }
   },
   {
@@ -637,18 +637,18 @@
     }
    ],
    "role": {
-    "value": "Has the permits for the Louisiana LNG project, where work on Trains 1, 2 and 3 is under way; first exports are expected in 2029.",
+    "value": "Builds the Louisiana LNG plant near Lake Charles, Louisiana: three trains of 16.5 million tonnes a year in all, decided in April 2025, with first LNG targeted for 2029. The permits allow up to 27.6 million.",
     "pages": [
-     "https://www.energy.gov/sites/default/files/2026-10/2026.10.01%20LA%20LNG%20Semi-Annual%20Report.pdf"
+     "https://www.sec.gov/Archives/edgar/data/844551/000162828026010858/exhibit152-2025annualrep.htm"
     ],
-    "said": "Louisiana LNG Infrastructure LLC (“LALNG”) is providing herein the semi-annual status report for the Woodside Louisiana LNG Project (the “Project”) ... LALNG has obtained all applicable federal, state, and local permits required for the Project at this time. ... concrete work for LNG Trains 1, 2, and 3 ... First exports from the Project are currently expected to commence in 2029.",
-    "publisher": "US Department of Energy (Louisiana LNG Infrastructure LLC's report)",
-    "read": "2026-12-21",
+    "said": "total permitted capacity of 27.6 Mtpa ... In April 2025, Woodside took FID to develop the foundation phase of the Louisiana LNG Project, comprising three trains with a combined capacity of 16.5 Mtpa. ... First LNG is targeted for 2029. ... Louisiana LNG Infrastructure LLC Operator 60% Louisiana LNG Plant",
+    "publisher": "Woodside Energy Group Ltd (SEC filing)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_mend",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-10-01"
+    "as_of": "2025-12-31"
    }
   },
   {
@@ -687,18 +687,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Plans an LNG export terminal beside the Plaquemines terminal in Plaquemines Parish, Louisiana; it applied to FERC on 17 November 2025 and expects first operation as early as 2029, if the approvals come when targeted.",
+    "value": "Plans an LNG export terminal of 31.0 million tonnes a year beside the running Plaquemines terminal in Louisiana. Its FERC and DOE permits are pending and it is not decided.",
     "pages": [
-     "https://www.energy.gov/sites/default/files/2026-10/Plaquemines%20Expansion%20October%202026%20DOE%20Progress%20Report.pdf"
+     "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm"
     ],
-    "said": "their application for the siting, construction, and operation of the Project on November 17, 2025 (“FERC Application”). As described in the FERC Application, the Project consists of an LNG export terminal and associated facilities to be sited adjacent to the LNG export terminal and associated facilities currently under construction and commissioning by Plaquemines LNG along the west bank of the Mississippi River in Plaquemines Parish, Louisiana ... Assuming that the necessary authorizations from FERC and DOE/HGEO are obtained when targeted, Plaquemines Expansion anticipates it will begin initial operation of the Project as early as 2029.",
-    "publisher": "US Department of Energy (Plaquemines Expansion, LLC's report)",
-    "read": "2026-12-21",
+    "said": "Our applications with the FERC and DOE proposing a 31.0 mtpa expansion of the Plaquemines Project are pending approval.",
+    "publisher": "Venture Global, Inc. (Form 10-Q)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_mend",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-10-01"
+    "as_of": "2026-11-09"
    }
   },
   {
@@ -717,16 +717,16 @@
     }
    },
    "owner": {
-    "value": "Argent LNG HoldCo LLC, controlled by Argent LNG Holdings LLC, with Baker Hughes Energy Services LLC holding 5%",
+    "value": "Argent LNG Holdings LLC (the controlling interest) and Baker Hughes Energy Services LLC (5%), through Argent LNG HoldCo LLC",
     "pages": [
      "https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf"
     ],
-    "said": "According to Argent LNG, Argent LNG HoldCo LLC (HoldCo), a Delaware limited liability company, is the sole member of Argent LNG.17 Argent LNG adds that Argent LNG Holdings LLC, a Delaware limited liability company (Argent Holdings), owns a controlling equity interest in HoldCo, while Baker Hughes Energy Services LLC, a Delaware limited liability company, owns a minority percentage (5%) of the equity of HoldCo.",
+    "said": "Argent LNG HoldCo LLC (HoldCo), a Delaware limited liability company, is the sole member of Argent LNG.17 Argent LNG adds that Argent LNG Holdings LLC, a Delaware limited liability company (Argent Holdings), owns a controlling equity interest in HoldCo, while Baker Hughes Energy Services LLC, a Delaware limited liability company, owns a minority percentage (5%) of the equity of HoldCo.",
     "publisher": "US Department of Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     },
     "as": "owner"
    },
@@ -855,18 +855,18 @@
     }
    ],
    "role": {
-    "value": "Infrastructure investor, part of BlackRock: the largest holder of the joint venture behind Delfin's first floating LNG vessel, with 35.76% of its own, and it controls a further 15.38% held for co-investors.",
+    "value": "Holds 50% each of Trains 4 and 5 of Rio Grande LNG in Texas through vehicles it manages. Another, in which ADNOC took 22.79% in September 2025, has at least 46.12% of the economic interest in Trains 1 to 3.",
     "pages": [
-     "https://www.energy.gov/sites/default/files/2026-07/Delfin%20DOE%20filing%20re.%20FLNG%201%20JV%20ownership%20%28070126%20Final%29_Structure%20Chart.pdf"
+     "https://www.energy.gov/sites/default/files/2026-01/Rio%20Grande%20LNG%202026%20CIC%20Response%20Letter%20-%20FINAL.pdf"
     ],
-    "said": "Global Infrastructure Partners (“GIP”), which is part of BlackRock, Inc. (“BlackRock”). ... GIP’s subsidiary, GMF V Delfin, owns 44.7% of the Class B shares, for a 35.76% equity interest in FLNG 1 JVCO. ... another GIP-controlled entity, GMF V Delfin Alternative (US) LLC (“GMF”) ... (or 15.38% of the joint venture ownership) as a co-investment vehicle through which various third party financial investors participate",
-    "publisher": "Delfin LNG LLC (filing with the US Department of Energy)",
-    "read": "2026-12-21",
+    "said": "GIP V Velocity Aggregator T4, L.P. (GIP V Velocity T4), a limited partnership managed by a controlled affiliate of Global Infrastructure Management, LLC, and Global LNG North America Corp., a subsidiary of TotalEnergies SE, acquired 50% and 10% membership interests, respectively ... an affiliate of the Abu Dhabi National Oil Company (ADNOC), acquired a 22.79% interest in GIP V Velocity Acquisition Partners, L.P. (GIP V Velocity).20 GIP V Velocity is “an indirect upstream owner of a minimum of 46.12% economic interest in Rio Grande LNG Intermediate Holdings, LLC” ... GIP V Velocity Aggregator T5, L.P. (GIP V Velocity T5), a limited partnership managed by a controlled affiliate of Global Infrastructure Management, LLC, acquired a 50% membership interest in Rio Grande LNG Train 5 Intermediate Holdings, LLC",
+    "publisher": "US Department of Energy",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-07-01"
+    "as_of": "2026-01-26"
    }
   },
   {
@@ -1128,18 +1128,18 @@
     }
    ],
    "role": {
-    "value": "Builds the Louisiana LNG project, with a 90% interest in Louisiana LNG LLC: the project was 32% complete, with first LNG targeted in 2029.",
+    "value": "Builds the 16.5 million tonnes a year Louisiana LNG plant through two companies: the plant belongs to Louisiana LNG Infrastructure LLC, where Stonepeak bought 40% and Woodside's side keeps 60%, and the company above it, Louisiana LNG LLC, is 90% Woodside's after 10% went to Williams.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/844551/000119312526427148/d166690dex991.htm"
+     "https://www.sec.gov/Archives/edgar/data/844551/000162828026010858/exhibit152-2025annualrep.htm"
     ],
-    "said": "The Louisiana LNG Project remains on budget, targeting first LNG in 2029. It is 32% complete with Train 1 41% complete. ... Capital expenditure is reported on the basis of Woodside’s net ownership interests for each project as at 30 September 2026. Louisiana LNG (90% Louisiana LNG LLC, 60% Louisiana LNG Infrastructure LLC and 20% Driftwood Pipeline LLC)",
+    "said": "comprising three trains with a combined capacity of 16.5 Mtpa. ... In June 2025, Woodside closed the sale of a 40% interest in Louisiana LNG Infrastructure LLC (InfraCo) to Stonepeak. ... divesting a 10% interest in Louisiana LNG LLC (HoldCo), and an 80% interest in and operatorship of Driftwood Pipeline LLC (PipelineCo) to Williams ... As of year-end Woodside owns 20% of PipelineCo, 60% of InfraCo and 90% of HoldCo",
     "publisher": "Woodside Energy Group Ltd (SEC filing)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_mend",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-09-30"
+    "as_of": "2025-12-31"
    }
   },
   {
@@ -1406,11 +1406,23 @@
      "day": "2026-12-21"
     }
    },
-   "owner": null,
+   "owner": {
+    "value": "Founded by Brendan Duval, its chief executive; its shareholders are not published",
+    "pages": [
+     "https://alaska-lng.com/wp-content/uploads/2026/09/2026-09-30-Glenfarne-Commerce-Press-Release-vf-web.pdf"
+    ],
+    "said": "ANCHORAGE, Alaska, September 30, 2026 - Glenfarne Group, LLC (\"Glenfarne\"), the lead developer and majority owner of Alaska LNG ... Brendan Duval, CEO and Founder of Glenfarne",
+    "publisher": "Glenfarne (its release of 30 September 2026, on the site of Alaska LNG)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_s2",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
    "round": null,
    "gaps": [
-    "owner: the second reader marked what was found wrong: The page is an annual report for 2021, filed in 2022, and its title for Duval is old: Glenfarne's release of 30 September 2026 (alaska-lng.com/wp-content/uploads/2026/09/2026-09-30-Glenfarne-Commerce-Press-Release-vf-web.pdf) calls him 'CEO and Founder of Glenfarne', not managing partner. The founding in 2011 stands.",
-    "round: glenfarnegroup.com refuses the reader (robots file, HTTP 403); its releases of 2026, the Department of Energy's dockets of Magnolia LNG and Alaska LNG and the SEC filings of its affiliates tell of no equity raised by the group itself"
+    "round: its releases of 2026 on alaska-lng.com, the Department of Energy's dockets and its affiliates' SEC filings tell of no equity raised by the group itself"
    ],
    "leads": [],
    "role": {
@@ -1769,29 +1781,52 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Holds 49.9% of Phase 2 of Port Arthur LNG in Texas, since September 2025.",
+    "value": "Holds 41.5% of the units of Cheniere Energy Partners, the owner of Sabine Pass LNG, together with Brookfield: chiefly through CQP Target Holdco, which an affiliate of each owns by halves.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000010/sre-20251231.htm"
+     "https://www.sec.gov/Archives/edgar/data/1383650/000138365026000038/cqp-20260930.htm"
     ],
-    "said": "Since September 2025, SI Partners owns 50.1% and Blackstone owns 49.9% of the PA LNG Phase 2 project",
-    "publisher": "Sempra (SEC filing)",
-    "read": "2026-12-21",
+    "said": "48.6% by Cheniere, 41.5% by CQP Target Holdco L.L.C. (“CQP Target Holdco”) and other affiliates of Blackstone Inc. (“Blackstone”) and Brookfield Asset Management Inc. (“Brookfield”) and 7.9% by the public. ... CQP Target Holdco’s equity interests are 50.0% owned by BIP Chinook Holdco L.L.C., an affiliate of Blackstone, and 50.0% owned by BIF IV Cypress Aggregator (Delaware) LLC, an affiliate of Brookfield.",
+    "publisher": "Cheniere Energy Partners, L.P. (Form 10-Q)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     },
-    "as_of": "2025-12-31"
+    "as_of": "2026-09-30"
    }
   },
   {
    "name": "Kimmeridge",
-   "status": null,
-   "owner": null,
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/time-for-action-kimmeridge-releases-letter-to-the-future-board-of-devon-energy-302755651.html"
+    ],
+    "said": "NEW YORK, April 28, 2026 /PRNewswire/ -- Kimmeridge, a private investment firm focused on the energy sector",
+    "publisher": "Kimmeridge (its release of 28 April 2026)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_s2",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Run by a board of managers, each a managing member of the firm: Benjamin Dell, Henry Makansi, Neil McMahon, Noam Lockshin, Alexander Inkster, Neda Jafar and Emily Mills; how its ownership is divided is not published",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1706220/000090266425004824/xslSCHEDULE_13D_X01/primary_doc.xml"
+    ],
+    "said": "The Reporting Person is managed by a board of managers, each of whom is a Managing Member of the Reporting Person, consisting of Benjamin Dell, Henry Makansi, Neil McMahon, Noam Lockshin, Alexander Inkster, Neda Jafar and Emily Mills",
+    "publisher": "Kimmeridge Energy Management Company, LLC (its filing of 10 November 2025 to the SEC)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_s2",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
    "round": null,
    "gaps": [
-    "status: the second reader marked what was found wrong: The page says Kimmeridge is a Delaware limited liability company run by a board of managers; it does not say that it is privately held, and the form of the company is no proof.",
-    "owner: the second reader marked what was found wrong: The page says the seven named people manage the company and that each is 'a Managing Member'; it does not say that they own it, alone or in what shares, nor that there are no other members.",
-    "round: not found on a primary page"
+    "round: kimmeridge.com, its releases and its SEC filings name no round of the firm itself, only of its funds and companies"
    ],
    "leads": [],
    "role": {
@@ -1875,16 +1910,16 @@
     }
    },
    "owner": {
-    "value": "The Government of Canada, as a Crown corporation that is managed at arm's length from it",
+    "value": "The Government of Canada",
     "pages": [
      "https://www.energy.gov/sites/default/files/2026-06/Commonwealth%20LNG%20DOE%20Notice%20of%20Change%20in%20Control%20%28CPP%29.pdf"
     ],
     "said": "CPP Investments is a federal Crown corporation that is owned by the Government of Canada but that is governed and managed independently of the Canada Pension Plan and at an arm’s length from the government.",
     "publisher": "Commonwealth LNG, LLC (filing with the US Department of Energy)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     },
     "as": "owner"
    },
@@ -1936,18 +1971,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Its affiliate Bowie Acquisitions LLC owns 25% of the Cove Point LNG export plant in Maryland.",
+    "value": "Holds 41.5% of the units of Cheniere Energy Partners, the owner of Sabine Pass LNG, together with Blackstone: chiefly through CQP Target Holdco, which an affiliate of each owns by halves.",
     "pages": [
-     "https://www.energy.gov/documents/order-5436"
+     "https://www.sec.gov/Archives/edgar/data/1383650/000138365026000038/cqp-20260930.htm"
     ],
-    "said": "Bowie Acquisitions LLC, an affiliate of the “global alternative asset manager” Brookfield Asset Management Inc., owns the remaining 25% of Cove Point’s limited partnership interest.",
-    "publisher": "US Department of Energy",
-    "read": "2026-12-21",
+    "said": "48.6% by Cheniere, 41.5% by CQP Target Holdco L.L.C. (“CQP Target Holdco”) and other affiliates of Blackstone Inc. (“Blackstone”) and Brookfield Asset Management Inc. (“Brookfield”) and 7.9% by the public. ... CQP Target Holdco’s equity interests are 50.0% owned by BIP Chinook Holdco L.L.C., an affiliate of Blackstone, and 50.0% owned by BIF IV Cypress Aggregator (Delaware) LLC, an affiliate of Brookfield.",
+    "publisher": "Cheniere Energy Partners, L.P. (Form 10-Q)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     },
-    "as_of": ""
+    "as_of": "2026-09-30"
    }
   },
   {
@@ -2036,16 +2071,16 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Builds Phase 2 of Port Arthur LNG in Texas: the third and fourth trains, due to run commercially in 2030 and 2031.",
+    "value": "Builds Phase 2 of Port Arthur LNG in Texas: the third and fourth trains, about 13 million tonnes a year in all, due to run commercially in 2030 and 2031, at a whole cost of about USD 14 billion.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/86521/000103220826000054/sre-20260930.htm"
     ],
-    "said": "We expect the third and fourth trains of the Port Arthur LNG liquefaction project to commence commercial operations in 2030 and 2031, respectively.",
-    "publisher": "Sempra (SEC filing)",
-    "read": "2026-12-21",
+    "said": "nameplate capacity of approximately 13 Mtpa ... We estimate total capital expenditures for the PA LNG Phase 2 project to remain at approximately $14 billion ... We expect the third and fourth trains of the Port Arthur LNG liquefaction project to commence commercial operations in 2030 and 2031, respectively.",
+    "publisher": "Sempra (Form 10-Q)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     },
     "as_of": "2026-09-30"
    }
@@ -2100,16 +2135,16 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Plans an LNG export terminal at the Port of Brownsville, Texas. A USD 500 million investment led by HPS Investment Partners, part of BlackRock, was announced on 13 July 2026 for its development and early construction. The final investment decision is not taken: its owner expects it in the first quarter of 2027.",
+    "value": "Plans an LNG export terminal of 4 million tonnes a year at the Port of Brownsville, Texas, to supply from around 2030. The final investment decision is not taken: its owner Glenfarne expected it in early 2026 and now expects it in the first quarter of 2027.",
     "pages": [
      "https://www.texaslng.com/companynews/news-and-announcements.html"
     ],
-    "said": "Glenfarne expects to reach Final Investment Decision on Texas LNG in the first quarter of 2027. ... July 13, 2026: ... Glenfarne Group, LLC (“Glenfarne”) today announced a $500 million investment with lead investors being investment funds and accounts managed by global investment firm, HPS Investment Partners, a part of BlackRock. The investment, which is subject to usual and customary conditions, will support the continued development and early construction works of Texas LNG",
+    "said": "Glenfarne expects to reach Final Investment Decision on Texas LNG in the first quarter of 2027. ... The project remains on schedule for an early 2026 Final Investment Decision (“FID”). ... toward the delivery of a dependable new source of U.S. LNG supply beginning around 2030 ... a four million tonnes per annum (“MTPA”) liquefied natural gas (“LNG”) export terminal",
     "publisher": "Texas LNG Brownsville LLC (Glenfarne releases)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     },
     "as_of": "2026-12-16"
    }
@@ -2264,16 +2299,16 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Joint venture that owns Delfin FLNG 1, the first of Delfin's floating LNG export vessels off Louisiana, since the final investment decision of 3 June 2026.",
+    "value": "Owns Delfin FLNG 1, the first of Delfin's floating LNG export vessels off Louisiana, through companies below it. The vessel can make up to 4.4 million tonnes a year, and its final investment decision was announced on 3 June 2026.",
     "pages": [
      "https://www.energy.gov/sites/default/files/2026-07/Delfin%20DOE%20filing%20re.%20FLNG%201%20JV%20ownership%20%28070126%20Final%29_Structure%20Chart.pdf"
     ],
-    "said": "DMI announced on June 3, 2026, the positive FID for its first FLNGV ... FLNG 1 is now owned indirectly, through intermediary subsidiaries, by a joint venture, Delfin FLNG 1 JVCO LLC (“FLNG 1 JVCO”), with new investors",
+    "said": "each of which can produce, in an optimized peak scenario, up to 4.4 million metric tonnes per annum of LNG for export ... DMI announced on June 3, 2026, the positive FID for its first FLNGV ... FLNG 1 is now owned indirectly, through intermediary subsidiaries, by a joint venture, Delfin FLNG 1 JVCO LLC",
     "publisher": "Delfin LNG LLC (filing with the US Department of Energy)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     },
     "as_of": "2026-07-01"
    }
@@ -2305,18 +2340,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Agreed on 17 December 2026 to buy about USD 121 million of NextDecade's shares, which would raise its interest to about 22.8%, and to become a 25% partner in Rio Grande LNG's Train 6 and second phase in Texas. The purchase had not closed.",
+    "value": "Holds 16.60% of Cameron LNG in Louisiana and, in Rio Grande LNG in Texas, 16.67% of the control of the company behind Trains 1 to 3 (20.31% of its economic interest) and 10.00% of the one behind Train 4.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000066/a20261217pressrelease.htm"
+     "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm"
     ],
-    "said": "in which TotalEnergies would become a 25% equity partner, to enter into a joint venture for RG2, in which TotalEnergies would become a 25% equity partner ... TotalEnergies will purchase approximately $121 million of NextDecade common stock, raising its interest in NextDecade to approximately 22.8%. ... Closing is expected in the first quarter of 2027",
-    "publisher": "NextDecade Corporation (release filed with the SEC)",
-    "read": "2026-12-21",
+    "said": "Cameron LNG Holdings LLC 16.60 % ... Rio Grande LNG Intermediate Holdings, LLC (b) 20.31 % ... Rio Grande LNG Train 4 Intermediate Holdings, LLC (d) 10.00 % ... (b)Rio Grande LNG Intermediate Holdings LLC, % of control different from % of interest : 16.67%",
+    "publisher": "TotalEnergies SE (Form 20-F for 2025)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v5",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-12-17"
+    "as_of": "2025-12-31"
    }
   }
  ],
@@ -2697,12 +2732,9 @@
   }
  ],
  "gaps": [
-  "Delfin Midstream Inc.: status: the second reader marked what was found wrong: The page (DOE filing of 1 July 2026) says Delfin LNG is wholly owned by Delfin Midstream and that a MOL subsidiary took 3.18% of Delfin Midstream; it does not say that Delfin Midstream itself is privately held.",
-  "Glenfarne: owner: the second reader marked what was found wrong: The page is an annual report for 2021, filed in 2022, and its title for Duval is old: Glenfarne's release of 30 September 2026 (alaska-lng.com/wp-content/uploads/2026/09/2026-09-30-Glenfarne-Commerce-Press-Release-vf-web.pdf) calls him 'CEO and Founder of Glenfarne', not managing partner. The founding in 2011 stands.",
-  "Glenfarne: round: glenfarnegroup.com refuses the reader (robots file, HTTP 403); its releases of 2026, the Department of Energy's dockets of Magnolia LNG and Alaska LNG and the SEC filings of its affiliates tell of no equity raised by the group itself",
-  "Kimmeridge: status: the second reader marked what was found wrong: The page says Kimmeridge is a Delaware limited liability company run by a board of managers; it does not say that it is privately held, and the form of the company is no proof.",
-  "Kimmeridge: owner: the second reader marked what was found wrong: The page says the seven named people manage the company and that each is 'a Managing Member'; it does not say that they own it, alone or in what shares, nor that there are no other members.",
-  "Kimmeridge: round: not found on a primary page",
+  "Delfin Midstream Inc.: status: the second reader marked what was found wrong: The page, a letter of 1 March 2024, says that two Talisman funds came to control and largely own Delfin in July 2018; it does not say that Delfin Midstream is privately held, and it is too old for today: Delfin's release of 3 June 2026 names MOL, Vitol and Diameter as existing investors.",
+  "Glenfarne: round: its releases of 2026 on alaska-lng.com, the Department of Energy's dockets and its affiliates' SEC filings tell of no equity raised by the group itself",
+  "Kimmeridge: round: kimmeridge.com, its releases and its SEC filings name no round of the firm itself, only of its funds and companies",
   "plant Rio Grande LNG terminal: who owns it was not found on a primary page"
  ]
 }

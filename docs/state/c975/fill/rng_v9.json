@@ -1,0 +1,516 @@
+{
+ "key": "rng",
+ "niche": "Renewable natural gas for transport (D3 RINs)",
+ "geography": "United States",
+ "by": "mender of four reports' faults (v9)",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "CE bp Renew Co, LLC",
+   "role": {
+    "value": "The 50-50 joint venture of Clean Energy and bp that develops, owns and runs RNG plants fed by digester gas. All six of its plants are now running: the sixth, East Valley in Jerome, Idaho, has begun producing. Together they are estimated to make up to 8.2 million gallons equivalent a year.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+    "said": "created a 50-50 joint venture (the “bpJV”) to develop, own and operate new ADG RNG production facilities in the U.S. ... Five of six projects under the bpJV were in operation during 2025. The six projects under the bp JV are estimated to produce up to 8.2 million GGEs of RNG annually. ... In the first quarter of 2026, we announced that the East Valley RNG facility in Jerome, Idaho had begun producing and injecting negative carbon-intensity RNG into the interstate pipeline for use as transportation fuel. ... The project is financed through the bpJV.",
+    "publisher": "Clean Energy Fuels (SEC filing)",
+    "as_of": "2026-09-30"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "TotalEnergies SE",
+   "role": {
+    "value": "Builds RNG plants in the US through two joint ventures: a 50/50 one with Vanguard Renewables, agreed in April 2024 for ten plants on farms that take organic waste, the first three in Wisconsin and Virginia; and one with Clean Energy Fuels, of which it held 19.42% at the end of 2025, whose Del Rio plant in Texas opened in March 2023.",
+    "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231xex15d1.htm",
+    "said": "TotalEnergies and Vanguard Renewables, a U.S. company, subsidiary of BlackRock, active in the production of biomethane from organic waste, signed an agreement in April 2024 to create a 50/50 joint-venture in order to develop, build and operate farm-based organics-to-renewable natural gas projects in the United States. The agreement provides for the development of ten renewable natural gas projects ... the first three projects ... produce or have entered the construction phase in the states of Wisconsin and Virginia. ... As part of their joint-venture, TotalEnergies and its US partner NASDAQ-listed Clean Energy Fuels Corp., in which TotalEnergies had a 19.42% interest at December 31, 2025, commissioned the 40 GWh/y Del Rio methanization unit in Texas in March 2023.",
+    "publisher": "TotalEnergies (Universal Registration Document 2025, filed with the SEC)",
+    "as_of": "2025-12-31"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "MBL Bioenergy",
+   "owner": {
+    "value": "UGI Energy Services holds 99.99%, through UGI Dakota, LLC; the other owners, Sevana Bioenergy and a subsidiary of California Bioenergy, manage the projects day to day",
+    "as": "owner",
+    "url": "https://www.sec.gov/Archives/edgar/data/884614/000088461426000070/ugi-20260930.htm",
+    "said": "Ownership Interest Investees 2026 2025 2026 2025 ... MBL Bioenergy 226 222 99.99% 99.99% ... MBL Bioenergy is a company jointly owned by UGI Dakota, LLC (a wholly-owned subsidiary of Energy Services), Sevana Bioenergy and a subsidiary of California Bioenergy. ... our partners manage the day-to-day project management and operations for MBL Bioenergy and its subsidiaries.",
+    "publisher": "UGI Corporation (SEC filing)"
+   },
+   "not_found": {
+    "role": "not looked at again in this fill: the store's cell stands",
+    "status": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "PSI Fuels",
+   "role": {
+    "value": "Develops, builds and services compressed natural gas (CNG) fuelling stations for truck and municipal fleets in North America and buys RNG for them; BerQ RNG is to invest in its stations through a joint venture announced on 19 November 2026.",
+    "url": "https://www.berqrng.com/news",
+    "said": "November 19, 2026 ... announced the development of a joint venture under which BerQ RNG will invest in PSI Fuels’ development of compressed natural gas (CNG) fueling infrastructure throughout North America. ... PSI Fuels provides integrated CNG and RNG fueling solutions for commercial and municipal fleets throughout North America. The company supports customers across the fueling lifecycle, including feasibility analysis, engineering and design, CNG station development and construction, operations and maintenance, station optimization, RNG procurement",
+    "publisher": "BerQ RNG and PSI Fuels (their joint release)",
+    "as_of": "2026-11-19"
+   },
+   "not_found": {
+    "status": "the release of 19 November 2026 on berqrng.com names Jeff Lucero and Aaron Lay as co-founders and says neither who owns the company nor whether it is privately held; psifuels.com is not used, since its terms of use bar automated extraction",
+    "owner": "the release of 19 November 2026 on berqrng.com names Jeff Lucero and Aaron Lay as co-founders and says neither who owns the company nor whether it is privately held; psifuels.com is not used, since its terms of use bar automated extraction",
+    "round": "no round on that release"
+   }
+  },
+  {
+   "name": "Archaea Energy",
+   "role": {
+    "value": "The US biogas business of bp, which said on 4 August 2026 that it was launching a process to market it for a potential sale.",
+    "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000016/bp-20260630.htm",
+    "said": "Today, we announced our intention to sell Archaea, our biogas business in the US. ... bp today announced that it is launching a process to market Archaea Energy for a potential sale.",
+    "publisher": "bp",
+    "as_of": "2026-08-04"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "OPAL Fuels Inc.",
+   "role": {
+    "value": "Makes RNG from landfill gas and dairy manure and supplies it to trucking fleets through fuelling stations: 1.3 million MMBtu (million British thermal units) of RNG produced and 40.0 million gallons equivalent of fuel delivered in all in the third quarter of 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm",
+    "said": "Our principal sources of biogas are (i) LFG, which is produced by the decomposition of organic waste at landfills, and (ii) dairy manure, which is processed through anaerobic digesters to produce the biogas. We also design, develop, construct, operate and service Fueling Stations for trucking fleets across the country ... established an expanding network of Fueling Stations for dispensing RNG ... Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 RNG Fuel volume produced (Million MMBtus) 1.3 1.3 3.8 3.5 ... Total volume delivered (Million GGEs) 40.0 38.9 117.9 120.4",
+    "publisher": "OPAL Fuels",
+    "as_of": "2026-09-30"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "Montauk Renewables, Inc.",
+   "role": {
+    "value": "Turns biogas, mostly from landfills, into RNG and power at 13 operating projects; it produced 1.5 million MMBtu (million British thermal units) of RNG in the third quarter of 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462117/mntk-ex99_1.htm",
+    "said": "We produced 1.5 million Metric Million British Thermal Units (“MMBtu”) of RNG during the third quarter of 2026 ... develops, operates and manages landfill methane-fueled renewable energy projects. The Company has current operations at 13 operating projects",
+    "publisher": "Montauk Renewables",
+    "as_of": "2026-09-30"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "CalBio",
+   "role": {
+    "value": "Develops and runs dairy digesters that turn manure gas into RNG for vehicles and into power: over 120 projects operating or in development and over 5.1 million MMBtu (million British thermal units) a year of RNG and electricity, by its own count.",
+    "url": "https://www.calbioenergy.com/",
+    "said": "At CalBio, we partner with dairy families to capture methane-rich biogas in a dairy digester. We then harness this gas to produce energy - powering vehicles and generating electricity ... 120+ Projects either operational or in development 5.1M+ MMBtus of RNG & Electricity produced annually",
+    "publisher": "CalBio",
+    "as_of": "2026-12-21"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "Kinder Morgan, Inc.",
+   "role": {
+    "value": "Makes RNG beside its pipeline business, with about 6.9 billion cubic feet (Bcf) a year of gross RNG generation capacity.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1506307/000150630726000132/kmi-20260930.htm",
+    "said": "We own an interest in or operate approximately 78,000 miles of pipelines, more than 130 terminals, over 700 Bcf of working natural gas storage capacity, and RNG generation capacity of approximately 6.9 Bcf per year of gross production.",
+    "publisher": "Kinder Morgan",
+    "as_of": "2026-09-30"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "Chevron Corporation",
+   "role": {
+    "value": "Owns and operates 26 dairy digester plants (25 operating, one under construction) in nine states, holds investments in 29 CalBioGas digester projects in California, and sells RNG to third parties and through 67 compressed natural gas (CNG) stations.",
+    "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm",
+    "said": "Chevron’s wholly-owned and operated renewable gas assets include 26 anaerobic digester facilities (25 operational, one under construction) in nine U.S. states that capture methane from manure at dairy farms and process it into natural gas. CalBioGas investments have 29 anaerobic digester projects at dairy farms in California producing natural gas or directly supplying electricity. Chevron sells RNG to third parties and through Chevron’s network of 67 compressed natural gas (CNG) stations under the Chevron and Beyond6 brands.",
+    "publisher": "Chevron",
+    "as_of": "2025-12-31"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "CalBioGas Hilmar LLC",
+   "role": {
+    "value": "Runs the Hilmar cluster in California: gas from eight family dairy farms is cleaned at one central plant and put into the pipeline as fuel for trucks and buses; about 250,000 MMBtu (million British thermal units) of RNG produced since December 2024.",
+    "url": "https://blogs.cdfa.ca.gov/Oars-blog/index.php/2026/02/02/hilmar-cluster-making-a-real-difference/",
+    "said": "Comprised of eight (8) family farms (5 funded through DDRDP) and a strategic relationship with California Bioenergy (CalBio) and Chevron USA ... injected directly into the nearby PG&E utility line and marketed as an alternative renewable fuel for trucks and buses. ... Since the commissioning of all the Hilmar cluster projects in December of 2024, the projects have produced approximately 250,000 MMBtu of ultra-negative carbon intensity RNG",
+    "publisher": "California Department of Food and Agriculture",
+    "as_of": "2026-02-02"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "BerQ RNG",
+   "role": {
+    "value": "Develops, owns and runs RNG plants; on 6 October 2026 it completed the purchase of the Rialto food waste plant in California, which can produce up to 1 million MMBtu (million British thermal units) a year.",
+    "url": "https://www.berqrng.com/news",
+    "said": "October 6, 2026 ... BerQ RNG, an innovative developer, owner and operator of renewable natural gas (“RNG”) facilities headquartered in Burlington, Ontario, announced today that it has completed the acquisition of a portfolio of assets from Sevana Bioenergy. The transaction includes the Rialto Bioenergy Facility, an organic waste anaerobic digestion to RNG facility located in Rialto, California ... has the capacity to produce up to 1 million MMBtu of RNG annually",
+    "publisher": "BerQ RNG",
+    "as_of": "2026-10-06"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "GFL Environmental Inc.",
+   "role": {
+    "value": "Owns half of two landfill RNG plants under construction with OPAL Fuels at its landfills in Alabama and Georgia, with nearly 2 million MMBtu (million British thermal units) of design capacity together.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026040255/gradyroadandstonesthrowcon.htm",
+    "said": "announced today the advancement of construction for two new RNG facilities at the Stones Throw Landfill in Tallapoosa County, Alabama and the Grady Road Landfill in Polk County, Georgia. The projects together represent nearly 2 million MMBTU of plant design capacity and are owned jointly, 50 percent each, by GFL and OPAL Fuels.",
+    "publisher": "OPAL Fuels and GFL Environmental",
+    "as_of": "2026-06-03"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "Mobius Renewables (GreenGasUSA)",
+   "role": {
+    "value": "Develops, owns and runs RNG plants; with the six US landfill gas plants it bought from Air Liquide in May 2026 and GreenGasUSA it generates and distributes over 5.5 million MMBtu (million British thermal units) a year in North America and Europe.",
+    "url": "https://americanbiogascouncil.org/mobius-renewables-acquires-air-liquides-biogas-production-activities-in-the-united-states-france-norway-and-sweden/",
+    "said": "The acquisition includes six operating landfill gas-to-RNG (Renewable Natural Gas) sites in the U.S. ... GreenGasUSA and the acquired portfolio will operate under one brand ... Generating and distributing over 5.5 million MMBtu of renewable natural gas each year from landfill gas and anaerobic digestion",
+    "publisher": "Mobius Renewables (its release, on the American Biogas Council's site)",
+    "as_of": "2026-05-04"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "Terreva Renewables",
+   "role": {
+    "value": "Develops, owns and runs RNG projects with capacity to produce more than 3.9 million MMBtu (million British thermal units) a year, by its own count.",
+    "url": "https://www.terrevarenewables.com/",
+    "said": "Terreva is an industry-leading developer, owner and operator of renewable natural gas projects. ... Terreva's current portfolio has the capacity to produce more than 3.9 million MMBtu annually.",
+    "publisher": "Terreva Renewables",
+    "as_of": "2026-12-21"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "Pine Creek RNG",
+   "role": {
+    "value": "Develops, owns and operates RNG plants: five operating in Washington, Utah, Iowa and Illinois, producing about 1.5 million MMBtu (million British thermal units) a year.",
+    "url": "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html",
+    "said": "Pine Creek RNG, an independent developer, owner, and operator of renewable natural gas (RNG) production assets ... five operating Pine Creek RNG production facilities. The portfolio of facilities, located in Washington, Utah, Iowa and Illinois, currently produces approximately 1.5 million MMBtus of RNG per year",
+    "publisher": "Constellation",
+    "as_of": "2026-05-14"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "Constellation",
+   "role": {
+    "value": "Power producer and energy supplier that agreed in May 2026 to buy a minority interest in five RNG plants of Pine Creek RNG and to develop about 3.0 million MMBtu (million British thermal units) a year more with it; it can also market the gas and its credits.",
+    "url": "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html",
+    "said": "Constellation's purchase of a minority equity interest in five operating Pine Creek RNG production facilities. ... the agreement creates the framework for Constellation and Pine Creek to develop approximately 3.0 million MMBtus annually of additional RNG production. ... our ability to market the RNG production and environmental attributes",
+    "publisher": "Constellation",
+    "as_of": "2026-05-14"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "bp announced its intention to sell Archaea Energy, its US bi",
+   "date": "2026-08-04",
+   "what": "The oil company bp announced its intention to sell Archaea Energy, its US biogas business, and launched a process to market it.",
+   "kind": "acquisition or merger",
+   "parties": "bp; Archaea Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426007201/a0879p.htm",
+   "title": "bp second-quarter 2026 results",
+   "said": "Today, we are announcing our intention to sell Archaea, our biogas business in the US. ... bp today is announcing that it is launching a process to market Archaea Energy for a potential sale.",
+   "publisher": "bp (SEC filing)",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-30",
+    "what": "No sale is announced: bp's third-quarter report of 30 October 2026 still names Archaea among its businesses subject to disposal or divestment.",
+    "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000018/a30092026bp6kq3.htm",
+    "said": "the North Sea business, the Archaea business and other bp businesses and assets subject to disposal or divestment ... Dated: 30 October 2026",
+    "publisher": "bp (SEC filing)"
+   }
+  },
+  {
+   "gap": "Montauk Renewables lowered its 2026 outlook for RNG revenue ",
+   "date": "2026-11-16",
+   "what": "Montauk Renewables lowered its 2026 outlook for RNG revenue to between USD 175 million and USD 180 million, a reduction it puts down to Environmental Attributes pricing, and left its RNG production outlook unchanged at 5.8 to 6.0 million MMBtu (million British thermal units).",
+   "kind": "record or published count",
+   "parties": "Montauk Renewables",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462117/mntk-ex99_1.htm",
+   "title": "Montauk Renewables Announces Third Quarter 2026 Results",
+   "said": "RNG revenues are expected to range between $175 and $180 million (reduction from Environmental Attributes pricing) ... RNG production volumes are expected to range between 5.8 and 6.0 million MMBtu (unchanged)",
+   "publisher": "Montauk Renewables (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-16",
+    "what": "The outlook of 16 November 2026 is the latest Montauk has published.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462117/mntk-ex99_1.htm",
+    "said": "PITTSBURGH, PENNSYLVANIA - November 16, 2026 ... RNG revenues are expected to range between $175 and $180 million (reduction from Environmental Attributes pricing)",
+    "publisher": "Montauk Renewables (SEC filing)"
+   }
+  },
+  {
+   "gap": "Making RNG cost Montauk Renewables USD 15.98 of operating ex",
+   "date": "2026-11-16",
+   "what": "Making RNG cost Montauk Renewables USD 15.98 of operating expenses per MMBtu (million British thermal units) in the third quarter of 2026, against USD 15.16 a year before. Natural gas averaged USD 2.95 per MMBtu, and one MMBtu of RNG used as vehicle fuel can earn 11.6935 RINs, which Montauk sold at an average of USD 2.58.",
+   "kind": "record or published count",
+   "parties": "Montauk Renewables",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+   "title": "Montauk Renewables Form 10-Q, third quarter 2026",
+   "said": "Average Realized RIN price $ 2.58 $ 2.29 $ 0.29 12.7 % Operating Expenses Renewable Natural Gas Operating Expenses $ 24,644 $ 21,899 $ 2,745 12.5 % Operating Expenses per MMBtu (actual) $ 15.98 $ 15.16 ... One MMBtu of RNG has the same energy content as 11.6935 gallons of ethanol, and thus may generate 11.6935 RINs under the RFS program. ... Average commodity pricing for natural gas for the third quarter of 2026 was $2.95 per MMBtu",
+   "publisher": "Montauk Renewables (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-16",
+    "what": "It is the latest quarter Montauk has reported.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+    "said": "For the three months ended September 30, Change 2026 2025 ... Operating Expenses per MMBtu (actual) $ 15.98 $ 15.16",
+    "publisher": "Montauk Renewables (SEC filing)"
+   }
+  },
+  {
+   "gap": "Aemetis sold 158.2 thousand MMBtu of dairy RNG in the third ",
+   "date": "2026-11-05",
+   "what": "Aemetis sold 158.2 thousand MMBtu (million British thermal units) of dairy RNG in the third quarter of 2026 at an average of USD 3.16 per MMBtu for the gas, and beside it 1,371 thousand RINs at USD 2.45 each and 27.8 thousand California Low Carbon Fuel Standard credits at USD 73 each.",
+   "kind": "record or published count",
+   "parties": "Aemetis",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035092/ex_1037901.htm",
+   "title": "Aemetis Reports Third Quarter 2026 Financial Results",
+   "said": "MMBtu sold (in thousands) 158.2 ... Average price per MMBtu $ 3.16 ... RINs sold (in thousands) 1,371 ... Average price per RIN $ 2.45 ... LCFS credits sold (in thousands) 27.8 ... Average price per LCFS credit $ 73",
+   "publisher": "Aemetis (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-05",
+    "what": "It is the latest quarter Aemetis has reported.",
+    "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035092/ex_1037901.htm",
+    "said": "November 5, 2026 ... Average price per RIN $ 2.45",
+    "publisher": "Aemetis (SEC filing)"
+   }
+  },
+  {
+   "gap": "Aemetis said the update of 8 September 2026 to the governmen",
+   "date": "2026-11-05",
+   "what": "Aemetis said the update of 8 September 2026 to the government's emissions model raised the Section 45Z credit on its dairy RNG from about USD 15 to about USD 62 per MMBtu (million British thermal units), before the discount and costs of selling the credit. Its dairy RNG earned USD 20.1 million of the credit in the third quarter, of which about USD 11.0 million made up for the first half of the year.",
+   "kind": "record or published count",
+   "parties": "Aemetis; Treasury Department; Department of Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035092/ex_1037901.htm",
+   "title": "Aemetis Reports Third Quarter 2026 Financial Results",
+   "said": "The September 8th update to the 45ZCF-GREET model increased the Section 45Z credit value for our dairy RNG from approximately $15 to approximately $62 per MMBtu, before sale discounts and transaction costs ... comprised of $20.1 million for Dairy RNG ... an approximately $11.0 million cumulative true-up for RNG dispensed in the first and second quarters of 2026",
+   "publisher": "Aemetis Reports Third Quarter 2026 Financial Results",
+   "state": {
+    "is": "final",
+    "date": "2026-11-05",
+    "what": "The credit now runs to 31 December 2029.",
+    "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035093/amtx20260930_10q.htm",
+    "said": "enacted in July 2025 extended the term of the credits to December 31, 2029. In September 2026, updates to the 45ZCF-GREET model decreased the emissions rate used in calculating Section 45Z credits, resulting in an increase in the credit earned for 2026.",
+    "publisher": "Aemetis (SEC filing)"
+   }
+  },
+  {
+   "gap": "BerQ RNG completed the purchase of assets of Sevana Bioenerg",
+   "date": "2026-10-06",
+   "what": "BerQ RNG completed the purchase of assets of Sevana Bioenergy: the Rialto Bioenergy Facility in California, which can produce up to 1 million MMBtu (million British thermal units) of RNG a year from organic waste, and dairy and swine manure RNG development projects in Idaho, California and Kansas.",
+   "kind": "acquisition or merger",
+   "parties": "BerQ RNG; Sevana Bioenergy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.berqrng.com/news",
+   "title": "BerQ RNG Acquires Rialto Bioenergy Facility",
+   "said": "(October 6, 2026) ... announced today that it has completed the acquisition of a portfolio of assets from Sevana Bioenergy. The transaction includes the Rialto Bioenergy Facility, an organic waste anaerobic digestion to RNG facility located in Rialto, California, together with a pipeline of dairy and swine manure RNG development projects in Idaho, California and Kansas. ... has the capacity to produce up to 1 million MMBtu of RNG annually.",
+   "publisher": "BerQ RNG",
+   "state": {
+    "is": "final",
+    "date": "2026-10-06",
+    "what": "The purchase is complete; the page gives no price.",
+    "url": "https://www.berqrng.com/news",
+    "said": "(October 6, 2026) ... announced today that it has completed the acquisition of a portfolio of assets from Sevana Bioenergy. The transaction includes the Rialto Bioenergy Facility, an organic waste anaerobic digestion to RNG facility located in Rialto, California, together with a pipeline of dairy and swine manure RNG development projects in Idaho, California and Kansas.",
+    "publisher": "BerQ RNG"
+   }
+  },
+  {
+   "gap": "Waga Energy said the McKean landfill RNG plant in Pennsylvan",
+   "date": "2026-09-04",
+   "what": "Waga Energy said the McKean landfill RNG plant in Pennsylvania, the last of three it built with Casella Waste Systems, had begun producing; it is expected to make up to 407,000 MMBtu (million British thermal units) a year.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Waga Energy; Casella Waste Systems",
+   "law": false,
+   "rank": 2,
+   "url": "https://waga-energy.com/news/mckean-rng-facility-begins-operations-marking-a-new-milestone-in-the-casella-waga-energy-partnership/",
+   "title": "McKean RNG Facility Begins Operations",
+   "said": "Sep 4, 2026 The McKean RNG facility in Mount Jewett, Pennsylvania, is now producing Renewable Natural Gas (RNG), marking the completion of a three-project development program launched jointly by Casella Waste Systems and Waga Energy in 2023. ... the facility is expected to produce as much as 407,000 MMBtu (120 GWh) of RNG annually.",
+   "publisher": "Waga Energy",
+   "state": {
+    "is": "final",
+    "date": "2026-09-04",
+    "what": "The plant is producing.",
+    "url": "https://waga-energy.com/news/mckean-rng-facility-begins-operations-marking-a-new-milestone-in-the-casella-waga-energy-partnership/",
+    "said": "The McKean RNG facility in Mount Jewett, Pennsylvania, is now producing Renewable Natural Gas (RNG), marking the completion of a three-project development program launched jointly by Casella Waste Systems and Waga Energy in 2023.",
+    "publisher": "Waga Energy"
+   }
+  },
+  {
+   "gap": "OPAL Fuels and GFL Environmental said construction was advan",
+   "date": "2026-06-03",
+   "what": "OPAL Fuels and GFL Environmental said construction was advancing on two landfill RNG plants they own 50 percent each, at the Stones Throw Landfill in Alabama and the Grady Road Landfill in Georgia, with nearly 2 million MMBtu (million British thermal units) of design capacity together.",
+   "kind": "construction, first operation or restart step",
+   "parties": "OPAL Fuels; GFL Environmental",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026040255/gradyroadandstonesthrowcon.htm",
+   "title": "OPAL Fuels and GFL Environmental Advance Growth Strategy with New RNG Projects in Alabama and Georgia",
+   "said": "June 3, 2026 ... announced today the advancement of construction for two new RNG facilities at the Stones Throw Landfill in Tallapoosa County, Alabama and the Grady Road Landfill in Polk County, Georgia. The projects together represent nearly 2 million MMBTU of plant design capacity and are owned jointly, 50 percent each, by GFL and OPAL Fuels.",
+   "publisher": "OPAL Fuels and GFL Environmental Advance Growth Strategy with New RNG Projects in Alabama and Georgia",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-30",
+    "what": "OPAL's quarterly report for the period ended 30 September 2026 lists both plants, Grady Road and Stones Throw, among its RNG projects in construction.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm",
+    "said": "For the quarterly period ended September 30, 2026 ... RNG Projects in Construction(5): ... Grady Road 530,000 LFG 100% Stones Throw 390,000 LFG 100%",
+    "publisher": "OPAL Fuels (SEC filing)"
+   }
+  },
+  {
+   "gap": "Waga Energy and Casella Waste Systems inaugurated an RNG pla",
+   "date": "2026-05-14",
+   "what": "Waga Energy and Casella Waste Systems inaugurated an RNG plant at the Chemung County landfill in Elmira, New York, which will produce up to 610,000 MMBtu (million British thermal units) a year.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Waga Energy; Casella Waste Systems",
+   "law": false,
+   "rank": 2,
+   "url": "https://waga-energy.com/news/waga-energy-and-casella-inaugurate-the-largest-wagabox-unit-in-elmira-united-states/",
+   "title": "Waga Energy and Casella inaugurate the largest WAGABOX unit in Elmira",
+   "said": "On May 14, 2026, Waga Energy and Casella Waste Systems inaugurated a new RNG production unit at the Chemung County landfill site in Elmira, New York state. ... The installation will produce up to 610,000 MMBtu of renewable gas per year",
+   "publisher": "Waga Energy",
+   "state": {
+    "is": "final",
+    "date": "2026-05-19",
+    "what": "The plant has been running since January 2026.",
+    "url": "https://waga-energy.com/news/waga-energy-and-casella-inaugurate-the-largest-wagabox-unit-in-elmira-united-states/",
+    "said": "In operation since January 2026",
+    "publisher": "Waga Energy"
+   }
+  },
+  {
+   "gap": "Constellation agreed to buy a minority equity interest in fi",
+   "date": "2026-05-14",
+   "what": "Constellation agreed to buy a minority equity interest in five operating RNG plants of Pine Creek RNG, in Washington, Utah, Iowa and Illinois, which make about 1.5 million MMBtu (million British thermal units) a year. The agreement also sets a framework for the two to develop about 3.0 million MMBtu a year more. No price was given.",
+   "kind": "private round or project finance",
+   "parties": "Constellation; Pine Creek RNG",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html",
+   "title": "Constellation and Pine Creek RNG Announce Equity Purchase Agreement in RNG Facilities",
+   "said": "May 14, 2026 ... today announced a long-term agreement that includes Constellation's purchase of a minority equity interest in five operating Pine Creek RNG production facilities. The portfolio of facilities, located in Washington, Utah, Iowa and Illinois, currently produces approximately 1.5 million MMBtus of RNG per year, and the agreement creates the framework for Constellation and Pine Creek to develop approximately 3.0 million MMBtus annually of additional RNG production.",
+   "publisher": "Constellation",
+   "state": {
+    "is": "still open",
+    "date": "2026-05-14",
+    "what": "Announced as an agreement; the page names no closing date.",
+    "url": "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html",
+    "said": "May 14, 2026 ... today announced a long-term agreement that includes Constellation's purchase of a minority equity interest in five operating Pine Creek RNG production facilities.",
+    "publisher": "Constellation"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03",
+   "what": "The American Biogas Council, a trade association, counted 631 US farms with biogas capture systems in its market snapshot of March 2026, beside 598 landfill gas projects. The count takes in farms that use the gas for power as well as those that make RNG, and draws in part on EPA's farm digester figures of 2024.",
+   "kind": "record or published count",
+   "parties": "American Biogas Council",
+   "law": false,
+   "rank": 3,
+   "url": "https://americanbiogascouncil.org/biogas-market-data/",
+   "title": "Biogas Industry Market Snapshot",
+   "said": "There are 631 farms with biogas capture systems, over 1,240 water resource recovery facilities using an anaerobic digester, 121 stand-alone systems that digest food waste, and 598 landfill gas projects ... Sources: American Biogas Council Biogas Projects Database, EPA LMOP 2024, EPA AgSTAR 2024 ... Last updated March 2026.",
+   "publisher": "American Biogas Council",
+   "state": {
+    "is": "final",
+    "date": "2026-03",
+    "what": "The snapshot was last updated in March 2026.",
+    "url": "https://americanbiogascouncil.org/biogas-market-data/",
+    "said": "Last updated March 2026.",
+    "publisher": "American Biogas Council"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.anl.gov/esia/reference/renewable-natural-gas-database",
+   "why": "Argonne's site refuses its robots file (HTTP 403), so its RNG project count was not read"
+  },
+  {
+   "url": "https://psifuels.com/",
+   "why": "its terms of use bar automated tools that extract content without authorization; no cell rests on it"
+  },
+  {
+   "url": "https://totalenergies.com/",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://ir.montaukrenewables.com/",
+   "why": "its robots file cannot be read (HTTP 403)"
+  }
+ ]
+}

@@ -1526,8 +1526,8 @@
    },
    "round": null,
    "gaps": [
-    "status: the second reader marked what was found wrong: The page is GV's list of 'active and past investments' with the name Gravity; it does not say that Gravity is privately held today.",
-    "round: gravitytechnologies.com (home, press room, terms) and GV's portfolio page give no day or sum; no Form D under its name; only the press tells of a seed round led by GV in November 2023"
+    "status: gravitytechnologies.com (home, press room, careers, terms) does not say how it is held, and GV's portfolio lists active and past investments alike; no filer of that name at the SEC",
+    "round: the same pages give no day or sum; only the press tells of a seed round led by GV in 2023"
    ],
    "leads": [],
    "role": {
@@ -1581,7 +1581,7 @@
     "class": "investment"
    },
    "gaps": [
-    "status: the second reader marked what was found wrong: The page is Vision Ridge's list of investments, where TeraWatt is not marked exited; it does not say that the company is privately held or who owns it."
+    "status: the second reader marked what was found wrong: The SEC's list holds two Forms D, of 29 August and 16 September 2022, and no ticker: it shows exempt offerings four years ago and does not say who holds the company today. The company's own about page, read today, says 'Backed by leading climate and infrastructure investors', and nothing read says it was sold or listed, but that is not the page cited."
    ],
    "leads": [],
    "role": {
@@ -1666,8 +1666,8 @@
  ],
  "plants": [],
  "gaps": [
-  "Gravity: status: the second reader marked what was found wrong: The page is GV's list of 'active and past investments' with the name Gravity; it does not say that Gravity is privately held today.",
-  "Gravity: round: gravitytechnologies.com (home, press room, terms) and GV's portfolio page give no day or sum; no Form D under its name; only the press tells of a seed round led by GV in November 2023",
-  "Terawatt Infrastructure: status: the second reader marked what was found wrong: The page is Vision Ridge's list of investments, where TeraWatt is not marked exited; it does not say that the company is privately held or who owns it."
+  "Gravity: status: gravitytechnologies.com (home, press room, careers, terms) does not say how it is held, and GV's portfolio lists active and past investments alike; no filer of that name at the SEC",
+  "Gravity: round: the same pages give no day or sum; only the press tells of a seed round led by GV in 2023",
+  "Terawatt Infrastructure: status: the second reader marked what was found wrong: The SEC's list holds two Forms D, of 29 August and 16 September 2022, and no ticker: it shows exempt offerings four years ago and does not say who holds the company today. The company's own about page, read today, says 'Backed by leading climate and infrastructure investors', and nothing read says it was sold or listed, but that is not the page cited."
  ]
 }

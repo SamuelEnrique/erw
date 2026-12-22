@@ -3985,6 +3985,11 @@ def title_direction(title, s, log=None, where=""):
         new = f"{what[:1].upper() + what[1:]} {verb} in {year}" if what else title
         if yoy_ and what:
             new = f"{what[:1].upper() + what[1:]} {yoy_} {year}"
+            # chain 975 (crude try 2: "exported to Japan was higher than a year earlier", 65% under its May 2026 high, and the
+            # Netherlands' the same): a rise on the year well under a high of the last twelve months says both
+            top_ = max(pts[-12:], key=lambda p: float(p[1]))
+            if d > 0 and float(top_[1]) > 0 and float(last[1]) <= 0.75 * float(top_[1]) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(top_[0])[:10]):
+                new += f", {round((1 - float(last[1]) / float(top_[1])) * 100)}% below {day_words(str(top_[0])[:10]).split(' ', 1)[-1]}"
         if high_claim and what and annual:
             # chain 930 (C91, both readers of time to connect try 5 of chain 930: "the highest since 2004", the first year
             # drawn, read as if 2004 stood higher): a rank is said against the years it is drawn from

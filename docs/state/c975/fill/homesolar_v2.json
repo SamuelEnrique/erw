@@ -1,0 +1,135 @@
+{
+ "key": "homesolar",
+ "niche": "Home solar after the federal tax credit",
+ "geography": "United States",
+ "by": "mender of the cells refused in homesolar_v1",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "SPAN",
+   "round": {
+    "date": "2026-01-15",
+    "kind": "equity round, series not named",
+    "amount": "USD 163,252,859 sold of USD 175,842,412 offered",
+    "investors": "15 investors, none named in the filing",
+    "url": "https://www.sec.gov/Archives/edgar/data/1763476/000176347626000001/xslFormDX01/primary_doc.xml",
+    "said": "Name of Issuer Span.IO, Inc. ... Date of First Sale 2026-01-15 ... Type(s) of Securities Offered (select all that apply) X Equity ... Total Offering Amount $175,842,412 USD ... Total Amount Sold $163,252,859 USD ... enter the total number of investors who already have invested in the offering: 15",
+    "publisher": "SPAN (Span.IO, Inc.), Form D of 27 January 2026"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-12-21",
+   "what": "A Delaware court approved an agreement between the creditors' trustee and two law firms, Levi & Korsinsky and Robbins, that settles two claims in the bankruptcy of the original SunPower, SunPower Corporation, which filed for Chapter 11 on 5 August 2024 and had its plan confirmed by the court on 18 October 2024.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "SunPower Corporation (the original); its creditor trustee; Levi & Korsinsky; Robbins",
+   "law": false,
+   "rank": 3,
+   "url": "https://www.inforuptcy.com/browse-filings/delaware-bankruptcy-court/1:24-bk-11649/bankruptcy-case-sunpower-corporation",
+   "title": "Docket of case 24-11649, Delaware Bankruptcy Court",
+   "said": "SunPower Corporation ... Chapter 11 Voluntary Asset Date filed: 08/05/2024 Plan confirmed: 10/18/2024 ... Order Approving the Stipulation by and Between the Creditor Trustee and Levi & Korsinsky, LLP and Robbins LLP Resolving Proof of Claim Nos. 11860 and 11894 (related document(s) 1888, 1889, 1912) Signed on 12/21/2026.",
+   "publisher": "Delaware Bankruptcy Court docket, as copied by Inforuptcy",
+   "state": {
+    "is": "final",
+    "date": "2026-12-21",
+    "what": "A Delaware court approved an agreement between the creditors' trustee and two law firms, Levi & Korsinsky and Robbins, that settles two claims in the bankruptcy of the original SunPower, SunPower Corporation, which filed for Chapter 11 on 5 August 2024 and had its plan confirmed by the court on 18 October 2024.",
+    "url": "https://www.inforuptcy.com/browse-filings/delaware-bankruptcy-court/1:24-bk-11649/bankruptcy-case-sunpower-corporation",
+    "said": "SunPower Corporation ... Chapter 11 Voluntary Asset Date filed: 08/05/2024 Plan confirmed: 10/18/2024 ... Order Approving the Stipulation by and Between the Creditor Trustee and Levi & Korsinsky, LLP and Robbins LLP Resolving Proof of Claim Nos. 11860 and 11894 (related document(s) 1888, 1889, 1912) Signed on 12/21/2026.",
+    "publisher": "Delaware Bankruptcy Court docket, as copied by Inforuptcy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-08-16",
+   "what": "Breakwall Credit Management, agent for a group of lenders to the solar panel maker Silfab Solar, gave Silfab notice that it had defaulted on its term loans.",
+   "kind": "failure, fire or closure",
+   "parties": "Silfab Solar; Breakwall Credit Management",
+   "law": false,
+   "rank": 2,
+   "url": "https://cfcanada.fticonsulting.com/SilfabSolar/docs/app%20record.pdf",
+   "title": "Silfab Solar application record, December 2026",
+   "said": "Breakwall, as administrative agent and collateral agent (in such capacities, the \"Term Loan Agent\") ... On August 16, 2026, Breakwall delivered a notice of default under the Term Loan Credit Agreement. ... The Company subsequently missed scheduled interest payments due under that facility.",
+   "publisher": "Silfab Solar, its court filing, on the monitor FTI Consulting's site",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-21",
+    "what": "At Silfab's request, an Ontario court barred its creditors from acting against it until 31 December 2026, under Canada's law for companies that must settle with their creditors, and set the next hearing for 30 December 2026.",
+    "url": "https://cfcanada.fticonsulting.com/SilfabSolar/docs/InitalOrder.pdf",
+    "said": "ONTARIO SUPERIOR COURT OF JUSTICE ... MONDAY, THE 21ST ... DAY OF DECEMBER, 2026 ... INITIAL ORDER THIS APPLICATION, made by the Applicants, pursuant to the Companies' Creditors Arrangement Act, R.S.C. 1985, c. C-36, as amended ... THIS COURT ORDERS that until and including December 31, 2026, or such later date as this Court may order (the \"Stay Period\"), no proceeding or enforcement process in any court or tribunal (each, a \"Proceeding\") shall be commenced or continued against or in respect of the Applicants ... THIS COURT ORDERS that the comeback hearing shall be heard on December 30, 2026",
+    "publisher": "Ontario Superior Court of Justice, its order, on the monitor FTI Consulting's site"
+   }
+  },
+  {
+   "gap": "The installer SUNation Energy and the solar cell maker Suniv",
+   "date": "2026-06-05",
+   "what": "The installer SUNation Energy and the solar cell maker Suniva signed an agreement to merge.",
+   "kind": "acquisition or merger",
+   "parties": "SUNation Energy; Suniva",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/22701/000002270126000012/sune-20260930x10q.htm",
+   "title": "SUNation Energy Form 10-Q, third quarter 2026",
+   "said": "On June 5, 2026, the Company entered into an Agreement and Plan of Merger (the \"Merger Agreement\") with SUNation Merger Sub, Inc., a Delaware corporation and a wholly-owned subsidiary of the Company (the \"Merger Sub\"), and Suniva, Inc., a Delaware corporation (\"Suniva\")",
+   "publisher": "SUNation Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-17",
+    "what": "SUNation filed the merger's registration statement (Form S-4) with the US securities regulator on 17 December 2026; its stockholders had still to approve the merger, which was expected to close in the first quarter of 2027.",
+    "url": "https://www.sec.gov/Archives/edgar/data/22701/000114036126048492/ny20075765x5_s4.htm",
+    "said": "As filed with the Securities and Exchange Commission on December 17, 2026 ... Form S-4 REGISTRATION STATEMENT ... SUNation Energy, Inc. (Exact name of registrant as specified in its charter) ... in order to obtain the stockholder approvals necessary to complete the Merger ... The Merger is currently anticipated to close in the first quarter of 2027, but the exact timing cannot be predicted.",
+    "publisher": "SUNation Energy, Form S-4"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06-24",
+   "what": "Sunrun, Tesla and Renew Home agreed on a framework to offer datacenters and utilities more than 16 GW of flexible power from home batteries, thermostats and cars, much of it on devices already in homes.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Sunrun; Tesla; Renew Home",
+   "law": false,
+   "rank": 1,
+   "url": "https://investors.sunrun.com/news-events/press-releases/detail/372/sunrun-renew-home-and-tesla-team-up-to-deliver-more-than",
+   "title": "Sunrun release of 24 June 2026",
+   "said": "The nation's largest developers and operators of home battery storage, smart thermostats, and vehicle-to-grid systems can orchestrate more than 16 GW of home energy resources to help meet surging electricity demand from data centers and AI growth ... SAN FRANCISCO, June 24, 2026 ... to hyperscalers and utilities. The agreement establishes a framework for three of the largest players in home energy to aggregate millions of existing demand side and energy exporting devices in states across the country",
+   "publisher": "Sunrun",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-14",
+    "what": "In October 2026 the framework still rested on a non-binding letter of intent; in September the three companies had announced plans to enroll nearly 21,000 home devices in a programme with the Californian utility PG&E that Google pays for.",
+    "url": "https://investors.sunrun.com/news-events/press-releases/detail/384/sunrun-leads-record-grid-dispatch-delivering-enough-energy",
+    "said": "SAN FRANCISCO, Oct. 14, 2026 ... Last month, Sunrun, Tesla, and Everyday Electric (formerly Renew Home) announced plans to enroll nearly 21,000 existing flexible energy devices in a new Google-funded distributed power plant with PG&E. Focused on the San Jose area ... the initiative with Tesla and Everyday Electric to provide flexible capacity to utilities and hyperscalers, which is subject to a non-binding letter of intent.",
+    "publisher": "Sunrun"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-23",
+   "what": "Sunrun agreed to put solar and batteries on new homes, in Texas and other markets, to help power the AI computing nodes that SPAN places in them.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Sunrun; SPAN",
+   "law": false,
+   "rank": 2,
+   "url": "https://investors.sunrun.com/news-events/press-releases/detail/382/sunrun-and-span-expand-partnership-to-accelerate",
+   "title": "Sunrun release of 23 September 2026",
+   "said": "SAN FRANCISCO, Sept. 23, 2026 ... Under the partnership, Sunrun will provide home solar and battery storage to help power SPAN's XFRA distributed data center solution ... SPAN and Sunrun will partner with leading homebuilders and begin deployments in new construction residential communities in Texas and other specified markets",
+   "publisher": "Sunrun",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-23",
+    "what": "The release of 23 September 2026 speaks of the first homes as still to come: the two companies will begin in new housing developments in Texas and other markets, with no day given.",
+    "url": "https://investors.sunrun.com/news-events/press-releases/detail/382/sunrun-and-span-expand-partnership-to-accelerate",
+    "said": "SAN FRANCISCO, Sept. 23, 2026 ... Under the partnership, Sunrun will provide home solar and battery storage to help power SPAN's XFRA distributed data center solution ... SPAN and Sunrun will partner with leading homebuilders and begin deployments in new construction residential communities in Texas and other specified markets",
+    "publisher": "Sunrun"
+   }
+  }
+ ],
+ "permission": []
+}

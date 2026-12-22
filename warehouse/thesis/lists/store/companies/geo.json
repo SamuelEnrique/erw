@@ -1733,7 +1733,7 @@
    },
    "round": null,
    "gaps": [
-    "round: the second reader marked what was found wrong: The same page has, on the same day, 06.18.26, 'TechCrunch: SpaceX alum nabs $22M to turn rocket engines into geothermal power plants': the round's amount is published as USD 22 million, not undisclosed, and MaC is told only as one investor in Critical, not as the round's sole source."
+    "round: the second reader marked what was found wrong: The page holds two separate lines, 'nabs $22M' and MaC's 'investment into Critical', and does not say that the USD 22 million came from MaC. The Next Web gives the USD 22 million as a USD 19 million seed co-led by Susa Ventures and Upfront Ventures plus USD 3 million of venture debt from Silicon Valley Bank; ThinkGeoEnergy names the same two leads, with MaC only a participant. So the equity is not USD 22 million and the leads are missing."
    ],
    "leads": [],
    "role": {
@@ -1770,8 +1770,8 @@
    },
    "round": null,
    "gaps": [
-    "status: the second reader marked what was found wrong: The page only names 'AlterG Resources LLC' and its founders; it does not say the company is privately held, and 'LLC' is no proof.",
-    "round: altergresources.com names no financing; no filer of that name at the SEC"
+    "status: altergresources.com, its only site, names its board and managers and does not say how it is held; no filer of that name at the SEC",
+    "round: altergresources.com names no financing"
    ],
    "leads": [],
    "role": {
@@ -1825,7 +1825,7 @@
     "class": "equity round"
    },
    "gaps": [
-    "status: the second reader marked what was found wrong: The page, of May 2022, calls GreenFire an American start-up in which Vallourec invested; it does not say it is privately held, and at more than four years old it cannot say what is so today (the company's own site could not be read)."
+    "status: the second reader marked what was found wrong: The SEC's list holds one filing, a Form D of 10 June 2015, and no ticker: that shows an exempt offering eleven years ago, not that the company is privately held today; the company's own site could not be read (its robots file answers 403)."
    ],
    "leads": [],
    "role": {
@@ -2013,10 +2013,10 @@
  "gaps": [
   "XGS Energy: round: the second reader marked what was found wrong: ClimateIC's page is only a dated headline (25 March 2025, additional 13 million dollars) and names no investor; XGS's own release (www.xgsenergy.com/xgs-energy-secures-additional-13-million-to-accelerate/) names four: Aligned Climate Capital, ClearSky, ClimateIC and WovenEarth Ventures, so giving ClimateIC alone is a guess from whose page it was and leaves three out.",
   "Controlled Thermal Resources: round: the second reader marked what was found wrong: The form's figures are read right, but it is not the latest funding round and the form does not say what the claim adds about it: it says nothing of a last equity sale or of convertible notes, while the company's own pages give a Stellantis investment of more than 100 million dollars in 2023 and, on 1 October 2026, about 245 million dollars of convertible notes expected at closing.",
-  "Critical Energy: round: the second reader marked what was found wrong: The same page has, on the same day, 06.18.26, 'TechCrunch: SpaceX alum nabs $22M to turn rocket engines into geothermal power plants': the round's amount is published as USD 22 million, not undisclosed, and MaC is told only as one investor in Critical, not as the round's sole source.",
-  "AlterG Resources: status: the second reader marked what was found wrong: The page only names 'AlterG Resources LLC' and its founders; it does not say the company is privately held, and 'LLC' is no proof.",
-  "AlterG Resources: round: altergresources.com names no financing; no filer of that name at the SEC",
-  "GreenFire Energy: status: the second reader marked what was found wrong: The page, of May 2022, calls GreenFire an American start-up in which Vallourec invested; it does not say it is privately held, and at more than four years old it cannot say what is so today (the company's own site could not be read).",
+  "Critical Energy: round: the second reader marked what was found wrong: The page holds two separate lines, 'nabs $22M' and MaC's 'investment into Critical', and does not say that the USD 22 million came from MaC. The Next Web gives the USD 22 million as a USD 19 million seed co-led by Susa Ventures and Upfront Ventures plus USD 3 million of venture debt from Silicon Valley Bank; ThinkGeoEnergy names the same two leads, with MaC only a participant. So the equity is not USD 22 million and the leads are missing.",
+  "AlterG Resources: status: altergresources.com, its only site, names its board and managers and does not say how it is held; no filer of that name at the SEC",
+  "AlterG Resources: round: altergresources.com names no financing",
+  "GreenFire Energy: status: the second reader marked what was found wrong: The SEC's list holds one filing, a Form D of 10 June 2015, and no ticker: that shows an exempt offering eleven years ago, not that the company is privately held today; the company's own site could not be read (its robots file answers 403).",
   "400C Energy: status: 400cenergy.com (home, media, release of 22 September 2026), Stanford's TomKat Center and the Department of Energy do not say what kind of company it is or how it is held; no filer of that name at the SEC",
   "400C Energy: round: the same pages name no round; the money they name is federal, up to USD 7.8 million"
  ]
