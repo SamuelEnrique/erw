@@ -1,0 +1,2149 @@
+# The context benchmark: 150 questions. Written by build.py from questions.py; keys.json holds each key's full record. Do not edit here.
+questions:
+- id: r01
+  group: recent
+  asker: trader
+  question: "What was ERCOT's average electricity demand on Tuesday 15 December 2026, Central time, in gigawatts?"
+  expected: [57.2806]
+  text: []
+  unit: "GW"
+  tolerance: 0.286
+  tables: ["eia930_all_demand"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-21T15:19"
+  stands_until: "2027-01-19"
+  how: "eia930:ERCO demand_mw, mean of the 24 hours of the local day"
+- id: r02
+  group: recent
+  asker: trader
+  question: "What was the highest hourly electricity demand in PJM from 13 to 19 December 2026, Eastern time, in gigawatts?"
+  expected: [118.402]
+  text: []
+  unit: "GW"
+  tolerance: 0.592
+  tables: ["eia930_all_demand"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-21T15:19"
+  stands_until: "2027-01-17"
+  how: "eia930:PJM demand_mw, maximum of the 168 hours"
+- id: r03
+  group: recent
+  asker: lab energy team
+  question: "Across the Lower 48 states, what was the lowest hourly electricity demand from 13 to 19 December 2026, Eastern time, in gigawatts?"
+  expected: [423.4]
+  text: []
+  unit: "GW"
+  tolerance: 2.12
+  tables: ["eia930_all_demand"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-21T15:19"
+  stands_until: "2027-01-17"
+  how: "eia930:US48 demand_mw, minimum of the 168 hours"
+- id: r04
+  group: recent
+  asker: trader
+  question: "How far off was New York's day-ahead demand forecast on 10 December 2026, Eastern time, as the mean of the 24 hourly absolute errors, each in percent of that hour's demand?"
+  expected: [2.36579]
+  text: []
+  unit: "pct"
+  tolerance: 0.0118
+  tables: ["eia930_all_demand"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-21T15:19"
+  stands_until: "2027-01-14"
+  how: "eia930:NYIS, mean over the 24 local hours of |demand_forecast_mw - demand_mw| / demand_mw"
+- id: r05
+  group: recent
+  asker: developer
+  question: "On 16 December 2026, Central time, how many times larger was ERCOT's highest hour of demand than its lowest?"
+  expected: [1.25934]
+  text: []
+  unit: "ratio"
+  tolerance: 0.0063
+  tables: ["eia930_all_demand"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-21T15:19"
+  stands_until: "2027-01-20"
+  how: "eia930:ERCO demand_mw, maximum hour over minimum hour of the local day"
+- id: r06
+  group: recent
+  asker: lab energy team
+  question: "What was the load factor (average demand over peak hourly demand) of the Southwest Power Pool from 6 to 12 December 2026, Central time, in percent?"
+  expected: [86.1745]
+  text: []
+  unit: "pct"
+  tolerance: 0.431
+  tables: ["eia930_all_demand"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-21T15:19"
+  stands_until: "2027-01-10"
+  how: "eia930:SWPP demand_mw, mean of 168 hours over their maximum"
+- id: r07
+  group: recent
+  asker: trader
+  question: "By how many gigawatts did New England's peak hourly demand on 15 December 2026 exceed that of 12 December 2026 (Eastern time)? Give a negative number if it was lower."
+  expected: [-0.15]
+  text: []
+  unit: "GW"
+  tolerance: 0.005
+  tables: ["eia930_all_demand"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-21T15:19"
+  stands_until: "2027-01-16"
+  how: "eia930:ISNE demand_mw, daily maximum of 15 December less that of 12 December, local days"
+- id: r08
+  group: recent
+  asker: trader
+  question: "By how many million barrels did US commercial crude oil stocks (without the Strategic Petroleum Reserve) change in the week ending 11 December 2026? Negative means a draw."
+  expected: [-2.074]
+  text: []
+  unit: "million bbl"
+  tolerance: 0.0104
+  tables: ["eia_petroleum_stocks_weekly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-17T15:22"
+  stands_until: "2030-11-14"
+  how: "eia:WCESTUS1 stocks, 11 December less 4 December"
+- id: r09
+  group: recent
+  asker: investor
+  question: "How many million barrels of gasoline did the US hold in stock on 11 December 2026?"
+  expected: [226.344]
+  text: []
+  unit: "million bbl"
+  tolerance: 1.13
+  tables: ["eia_petroleum_stocks_weekly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-17T15:22"
+  stands_until: "2030-11-21"
+  how: "eia:WGTSTUS1 stocks (total gasoline)"
+- id: r10
+  group: recent
+  asker: trader
+  question: "By what percentage did US distillate stocks change between 13 November and 11 December 2026?"
+  expected: [8.04473]
+  text: []
+  unit: "pct"
+  tolerance: 0.0402
+  tables: ["eia_petroleum_stocks_weekly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-17T15:22"
+  stands_until: "2030-10-24"
+  how: "eia:WDISTUS1 stocks"
+- id: r11
+  group: recent
+  asker: investor
+  question: "How many million barrels were in the US Strategic Petroleum Reserve on 11 December 2026?"
+  expected: [263.108]
+  text: []
+  unit: "million bbl"
+  tolerance: 1.32
+  tables: ["eia_petroleum_stocks_weekly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-17T15:22"
+  stands_until: "2030-11-21"
+  how: "eia:WCSSTUS1 stocks"
+- id: r12
+  group: recent
+  asker: trader
+  question: "What was the average level of US jet fuel stocks over the four weekly readings of November 2026, in million barrels?"
+  expected: [43.6893]
+  text: []
+  unit: "million bbl"
+  tolerance: 0.218
+  tables: ["eia_petroleum_stocks_weekly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-17T15:22"
+  stands_until: "2030-10-17"
+  how: "eia:WKJSTUS1 stocks, mean of 6, 13, 20 and 27 November"
+- id: r13
+  group: recent
+  asker: investor
+  question: "What did a gallon of regular gasoline cost on average in the US on 14 December 2026?"
+  expected: [3.393]
+  text: []
+  unit: "USD/gal"
+  tolerance: 0.017
+  tables: ["eia_retail_fuel_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-16T08:28"
+  stands_until: "2030-11-27"
+  how: "eia:EMM_EPMR_PTE_NUS_DPG (regular)"
+- id: r14
+  group: recent
+  asker: developer
+  question: "How much more did a gallon of diesel cost than a gallon of regular gasoline in the US on 14 December 2026?"
+  expected: [1.622]
+  text: []
+  unit: "USD/gal"
+  tolerance: 0.00811
+  tables: ["eia_retail_fuel_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-16T08:28"
+  stands_until: "2030-11-27"
+  how: "EMD_EPD2D less EMM_EPMR, same week"
+- id: r15
+  group: recent
+  asker: trader
+  question: "By how many cents did the US average price of regular gasoline change between 26 October and 14 December 2026?"
+  expected: [-87.6]
+  text: []
+  unit: "cents/gal"
+  tolerance: 0.438
+  tables: ["eia_retail_fuel_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-16T08:28"
+  stands_until: "2030-10-09"
+  how: "EMM_EPMR, 14 December less 26 October, times 100"
+- id: r16
+  group: recent
+  asker: trader
+  question: "What was the Brent premium over WTI at Cushing on 1 December 2026, spot, in dollars a barrel?"
+  expected: [11.56]
+  text: []
+  unit: "USD/bbl"
+  tolerance: 0.0578
+  tables: ["eia_fuel_spot_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-17T15:20"
+  stands_until: "2030-11-14"
+  how: "eia:brent less eia:wti_cushing"
+- id: r17
+  group: recent
+  asker: trader
+  question: "What was the average Henry Hub spot price in November 2026?"
+  expected: [3.028]
+  text: []
+  unit: "USD/MMBtu"
+  tolerance: 0.0151
+  tables: ["eia_fuel_spot_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-17T15:20"
+  stands_until: "2030-10-15"
+  how: "eia:henry_hub, mean of the trading days held in November"
+- id: r18
+  group: recent
+  asker: trader
+  question: "What was the highest Henry Hub spot price between 23 October and 15 December 2026?"
+  expected: [3.31]
+  text: []
+  unit: "USD/MMBtu"
+  tolerance: 0.0166
+  tables: ["eia_fuel_spot_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-17T15:20"
+  stands_until: "2030-10-06"
+  how: "eia:henry_hub, maximum of the days held"
+- id: r19
+  group: recent
+  asker: investor
+  question: "What was the average WTI spot price at Cushing in November 2026?"
+  expected: [89.3795]
+  text: []
+  unit: "USD/bbl"
+  tolerance: 0.447
+  tables: ["eia_fuel_spot_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-17T15:20"
+  stands_until: "2030-10-15"
+  how: "eia:wti_cushing, mean of the trading days held"
+- id: r20
+  group: recent
+  asker: developer
+  question: "How many gigawatt-hours of solar did California's grid operator curtail in November 2026?"
+  expected: [192.592]
+  text: []
+  unit: "GWh"
+  tolerance: 0.963
+  tables: ["caiso_curtailment_daily"]
+  publishers: ["CAISO"]
+  license: public
+  retrieved: "2026-12-21T15:38"
+  stands_until: "2027-02-08"
+  how: "caiso:ISO curtailed_solar_mwh, sum of 30 days"
+- id: r21
+  group: recent
+  asker: developer
+  question: "Of all the wind and solar energy California's grid operator curtailed in November 2026, what percentage was wind?"
+  expected: [36.0695]
+  text: []
+  unit: "pct"
+  tolerance: 0.18
+  tables: ["caiso_curtailment_daily"]
+  publishers: ["CAISO"]
+  license: public
+  retrieved: "2026-12-21T15:38"
+  stands_until: "2027-02-08"
+  how: "caiso:ISO curtailed_wind_mwh over curtailed_wind_mwh plus curtailed_solar_mwh, sums of 30 days"
+- id: r22
+  group: recent
+  asker: developer
+  question: "On which date between 23 October and 19 December 2026 did California curtail the most solar? Answer as YYYY-MM-DD."
+  expected: []
+  text: ["2026-11-20"]
+  unit: "date"
+  tables: ["caiso_curtailment_daily"]
+  publishers: ["CAISO"]
+  license: public
+  retrieved: "2026-12-21T15:38"
+  stands_until: "2027-01-30"
+  how: "caiso:ISO curtailed_solar_mwh, the day of the maximum"
+- id: r23
+  group: recent
+  asker: investor
+  question: "How much wind energy did the Southwest Power Pool curtail in its main (eastern) area in the first two weeks of December 2026 (1 to 14 December), in gigawatt-hours?"
+  expected: [630.241]
+  text: []
+  unit: "GWh"
+  tolerance: 3.15
+  tables: ["spp_curtailment_daily"]
+  publishers: ["SPP"]
+  license: public
+  retrieved: "2026-12-21T15:38"
+  stands_until: "2027-03-10"
+  how: "spp:SPP curtailed_wind_mwh, sum of 14 days"
+- id: r24
+  group: recent
+  asker: developer
+  question: "What was the single largest day of wind curtailment in the Southwest Power Pool's main (eastern) area between 1 and 20 December 2026, in gigawatt-hours?"
+  expected: [155.804]
+  text: []
+  unit: "GWh"
+  tolerance: 0.779
+  tables: ["spp_curtailment_daily"]
+  publishers: ["SPP"]
+  license: public
+  retrieved: "2026-12-21T15:38"
+  stands_until: "2027-03-10"
+  how: "spp:SPP curtailed_wind_mwh, daily maximum"
+- id: r25
+  group: recent
+  asker: investor
+  question: "What share of the wind and solar energy that could have been produced did the Southwest Power Pool curtail in November 2026, in percent?"
+  expected: [10.2273]
+  text: []
+  unit: "pct"
+  tolerance: 0.0511
+  tables: ["iso_curtailment_monthly"]
+  publishers: ["CAISO", "ERCOT", "SPP"]
+  license: public
+  retrieved: "2026-12-21T15:38"
+  stands_until: "2039-08-23"
+  how: "spp:SPP share_curtailed_pct for 2026-11-01"
+- id: r26
+  group: recent
+  asker: developer
+  question: "From 1 to 7 December 2026, by what percentage did ERCOT's wind output fall short of the high sustained limits its wind plants reported, counting the shortfall only in the hours it was below them, as a share of the limits over all hours?"
+  expected: [7.72763]
+  text: []
+  unit: "pct"
+  tolerance: 0.0386
+  tables: ["ercot_wind_solar_hsl_daily"]
+  publishers: ["ERCOT"]
+  license: public
+  retrieved: "2026-12-21T15:38"
+  stands_until: "2027-03-04"
+  how: "ercot:system wind_below_hsl_mwh over wind_hsl_mwh, sums of 7 days"
+- id: r27
+  group: recent
+  asker: investor
+  question: "How many gigawatt-hours of solar power did ERCOT produce on 12 December 2026?"
+  expected: [177.729]
+  text: []
+  unit: "GWh"
+  tolerance: 0.889
+  tables: ["ercot_wind_solar_hsl_daily"]
+  publishers: ["ERCOT"]
+  license: public
+  retrieved: "2026-12-21T15:38"
+  stands_until: "2027-03-15"
+  how: "ercot:system solar_generation_mwh"
+- id: r28
+  group: recent
+  asker: trader
+  question: "On 10 December 2026, how many times more energy did ERCOT get from wind than from solar?"
+  expected: [1.14284]
+  text: []
+  unit: "ratio"
+  tolerance: 0.00571
+  tables: ["ercot_wind_solar_hsl_daily"]
+  publishers: ["ERCOT"]
+  license: public
+  retrieved: "2026-12-21T15:38"
+  stands_until: "2027-03-13"
+  how: "ercot:system wind_generation_mwh over solar_generation_mwh"
+- id: r29
+  group: recent
+  asker: investor
+  question: "How much energy did California's grid batteries discharge on an average day from 1 to 14 December 2026, in gigawatt-hours?"
+  expected: [45.9385]
+  text: []
+  unit: "GWh"
+  tolerance: 0.23
+  tables: ["storage_daily_cycle"]
+  publishers: ["CAISO", "EIA"]
+  license: public
+  retrieved: "2026-12-21T15:40"
+  stands_until: "2027-04-22"
+  how: "caiso:ISO mwh_discharged, mean of 14 days"
+- id: r30
+  group: recent
+  asker: developer
+  question: "From 1 to 14 December 2026, what percentage of the energy put into California's grid batteries came back out?"
+  expected: [86.8219]
+  text: []
+  unit: "pct"
+  tolerance: 0.434
+  tables: ["storage_daily_cycle"]
+  publishers: ["CAISO", "EIA"]
+  license: public
+  retrieved: "2026-12-21T15:40"
+  stands_until: "2027-04-22"
+  how: "caiso:ISO sum of mwh_discharged over sum of mwh_charged, 14 days"
+- id: r31
+  group: recent
+  asker: investor
+  question: "What was the most energy ERCOT's batteries discharged in one day from 1 to 17 December 2026, in gigawatt-hours?"
+  expected: [40.652]
+  text: []
+  unit: "GWh"
+  tolerance: 0.203
+  tables: ["storage_daily_cycle"]
+  publishers: ["CAISO", "EIA"]
+  license: public
+  retrieved: "2026-12-21T15:40"
+  stands_until: "2027-04-22"
+  how: "eia930:ERCO mwh_discharged, maximum of 17 days"
+- id: r32
+  group: recent
+  asker: investor
+  question: "How many times more energy did batteries discharge in California than in ERCOT over 1 to 17 December 2026?"
+  expected: [1.8655]
+  text: []
+  unit: "ratio"
+  tolerance: 0.00933
+  tables: ["storage_daily_cycle"]
+  publishers: ["CAISO", "EIA"]
+  license: public
+  retrieved: "2026-12-21T15:40"
+  stands_until: "2027-04-22"
+  how: "caiso:ISO over eia930:ERCO, sums of mwh_discharged, 17 days"
+- id: r33
+  group: recent
+  asker: lab energy team
+  question: "What was the average carbon intensity of the electricity used in ERCOT over 1 to 14 December 2026 (the plain mean of the daily figures, UTC days), in kilograms of CO2 per megawatt-hour?"
+  expected: [290.303]
+  text: []
+  unit: "kgCO2/MWh"
+  tolerance: 1.45
+  tables: ["carbon_intensity_daily"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-21T15:24"
+  stands_until: "2027-02-20"
+  how: "eia930:ERCO intensity_demand, mean of 14 days"
+- id: r34
+  group: recent
+  asker: lab energy team
+  question: "On 10 December 2026 (UTC), how many times as carbon-intensive was the electricity used in PJM as in New York?"
+  expected: [1.33141]
+  text: []
+  unit: "ratio"
+  tolerance: 0.00666
+  tables: ["carbon_intensity_daily"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-21T15:24"
+  stands_until: "2027-03-01"
+  how: "intensity_demand of eia930:PJM over eia930:NYIS"
+- id: r35
+  group: recent
+  asker: lab energy team
+  question: "Which grid had the lowest carbon intensity of electricity used on 15 December 2026 (UTC): California (CAISO), ERCOT, New England, New York, PJM or the Southwest Power Pool? Answer with the name as written here."
+  expected: []
+  text: ["New England"]
+  unit: "name"
+  tables: ["carbon_intensity_daily"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-21T15:24"
+  stands_until: "2027-03-06"
+  how: "lowest intensity_demand of the six on the day"
+- id: r36
+  group: recent
+  asker: lab energy team
+  question: "How many kilograms of CO2 came with each megawatt-hour generated in the Lower 48 states in November 2026?"
+  expected: [323.984]
+  text: []
+  unit: "kgCO2/MWh"
+  tolerance: 1.62
+  tables: ["carbon_intensity_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-21T15:24"
+  stands_until: "2035-04-23"
+  how: "eia930:US48 intensity_generation for 2026-11-01"
+- id: r37
+  group: recent
+  asker: lab energy team
+  question: "By what percentage did the carbon intensity of generation in the Lower 48 differ in November 2026 from November 2025?"
+  expected: [-3.75902]
+  text: []
+  unit: "pct"
+  tolerance: 0.0188
+  tables: ["carbon_intensity_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-21T15:24"
+  stands_until: "2034-04-23"
+  how: "eia930:US48 intensity_generation, 2026-11-01 over 2025-11-01, less one"
+- id: r38
+  group: recent
+  asker: trader
+  question: "What was ERCOT's evening premium in November 2026: the median evening-peak price less the median midday price at the hub average (HB_HUBAVG), real time?"
+  expected: [23.53]
+  text: []
+  unit: "USD/MWh"
+  tolerance: 0.118
+  tables: ["ercot_peak_premium_monthly"]
+  publishers: ["ERCOT"]
+  license: public
+  retrieved: "2026-12-20T17:55"
+  stands_until: "2028-10-19"
+  how: "ercot:HB_HUBAVG peak_minus_midday_median for 2026-11-01"
+- id: r39
+  group: recent
+  asker: trader
+  question: "In how many real-time intervals was the price at or below zero at ERCOT's West hub in November 2026?"
+  expected: [221.0]
+  text: []
+  unit: "count"
+  tolerance: 1.1
+  tables: ["ercot_peak_premium_monthly"]
+  publishers: ["ERCOT"]
+  license: public
+  retrieved: "2026-12-20T17:55"
+  stands_until: "2028-10-19"
+  how: "ercot:HB_WEST n_negative for 2026-11-01"
+- id: r40
+  group: recent
+  asker: trader
+  question: "What was the highest real-time price at ERCOT's Houston hub in November 2026?"
+  expected: [276.19]
+  text: []
+  unit: "USD/MWh"
+  tolerance: 1.38
+  tables: ["ercot_peak_premium_monthly"]
+  publishers: ["ERCOT"]
+  license: public
+  retrieved: "2026-12-20T17:55"
+  stands_until: "2028-10-19"
+  how: "ercot:HB_HOUSTON all_max for 2026-11-01"
+- id: r41
+  group: recent
+  asker: trader
+  question: "What was the average real-time price (plain mean) at ERCOT's Houston hub less that at its West hub in November 2026?"
+  expected: [-3.24846]
+  text: []
+  unit: "USD/MWh"
+  tolerance: 0.0162
+  tables: ["ercot_peak_premium_monthly"]
+  publishers: ["ERCOT"]
+  license: public
+  retrieved: "2026-12-20T17:55"
+  stands_until: "2028-10-19"
+  how: "all_mean of ercot:HB_HOUSTON less ercot:HB_WEST"
+- id: r42
+  group: recent
+  asker: investor
+  question: "On a day-ahead schedule, not with perfect foresight, how much did a 4-hour battery at California's southern hub (SP15) earn from energy and ancillary services together in November 2026, in dollars per megawatt?"
+  expected: [5943.01]
+  text: []
+  unit: "USD/MW"
+  tolerance: 29.7
+  tables: ["battery_stack_monthly"]
+  publishers: ["CAISO", "ERCOT"]
+  license: public
+  retrieved: "2026-12-21T16:03"
+  stands_until: "2028-10-20"
+  how: "caiso:TH_SP15_GEN-APND dayahead_4h_revenue_total_usd_per_mw"
+- id: r43
+  group: recent
+  asker: investor
+  question: "How many times as much per megawatt did an 8-hour battery earn as a 2-hour battery at California's southern hub (SP15) in November 2026, on a day-ahead schedule, all services?"
+  expected: [1.88639]
+  text: []
+  unit: "ratio"
+  tolerance: 0.00943
+  tables: ["battery_stack_monthly"]
+  publishers: ["CAISO", "ERCOT"]
+  license: public
+  retrieved: "2026-12-21T16:03"
+  stands_until: "2028-10-20"
+  how: "dayahead_8h over dayahead_2h, revenue_total_usd_per_mw"
+- id: r44
+  group: recent
+  asker: investor
+  question: "What percentage of a 2-hour battery's day-ahead revenue at California's southern hub (SP15) came from ancillary services in November 2026?"
+  expected: [62.0457]
+  text: []
+  unit: "pct"
+  tolerance: 0.31
+  tables: ["battery_stack_monthly"]
+  publishers: ["CAISO", "ERCOT"]
+  license: public
+  retrieved: "2026-12-21T16:03"
+  stands_until: "2028-10-20"
+  how: "dayahead_2h_revenue_ancillary over dayahead_2h_revenue_total"
+- id: r45
+  group: recent
+  asker: developer
+  question: "How many requests in ERCOT's interconnection queue, as it stood on 21 December 2026, carry a queue date in November 2026?"
+  expected: [36.0]
+  text: []
+  unit: "count"
+  tolerance: 0.5
+  tables: ["ercot_interconnection_queue"]
+  publishers: ["ERCOT"]
+  license: public
+  retrieved: "2026-12-21T15:40"
+  stands_until: null
+  how: "rows with queue_date from 2026-11-01 to 2026-11-30, any status"
+- id: r46
+  group: recent
+  asker: developer
+  question: "How many megawatts do the requests in ERCOT's interconnection queue dated November 2026 add up to, as it stood on 21 December 2026?"
+  expected: [15675.2]
+  text: []
+  unit: "MW"
+  tolerance: 78.4
+  tables: ["ercot_interconnection_queue"]
+  publishers: ["ERCOT"]
+  license: public
+  retrieved: "2026-12-21T15:40"
+  stands_until: null
+  how: "sum of capacity_mw over rows with queue_date in November 2026"
+- id: r47
+  group: recent
+  asker: developer
+  question: "How many megawatts of projects does the Southwest Power Pool's interconnection queue date as withdrawn between 23 October and 21 December 2026?"
+  expected: [142.55]
+  text: []
+  unit: "MW"
+  tolerance: 0.713
+  tables: ["spp_interconnection_queue"]
+  publishers: ["SPP"]
+  license: public
+  retrieved: "2026-12-21T15:41"
+  stands_until: null
+  how: "sum of capacity_mw over rows with withdrawn_date in the window"
+- id: r48
+  group: recent
+  asker: investor
+  question: "What was the largest share of California's evening peak met by batteries on any day from 1 to 13 December 2026, in percent?"
+  expected: [29.6026]
+  text: []
+  unit: "pct"
+  tolerance: 0.148
+  tables: ["caiso_reliability_daily"]
+  publishers: ["CAISO", "EIA"]
+  license: public
+  retrieved: "2026-12-18T19:12"
+  stands_until: "2028-02-17"
+  how: "caiso:ISO battery_share_pct, maximum of the days held"
+- id: r49
+  group: recent
+  asker: trader
+  question: "Between 1 and 13 December 2026, what was the most by which California's highest hour from 5 to 9 pm stood above its average demand from noon to 3 pm, in gigawatts?"
+  expected: [2.03467]
+  text: []
+  unit: "GW"
+  tolerance: 0.0102
+  tables: ["caiso_reliability_daily"]
+  publishers: ["CAISO", "EIA"]
+  license: public
+  retrieved: "2026-12-18T19:12"
+  stands_until: "2028-02-17"
+  how: "eia930:CISO evening_ramp_mw, maximum of the days held"
+- id: r50
+  group: recent
+  asker: lab energy team
+  question: "What was the highest hour of demand on California's grid (CAISO) from 6 to 12 December 2026, Pacific time, in gigawatts?"
+  expected: [31.341]
+  text: []
+  unit: "GW"
+  tolerance: 0.157
+  tables: ["eia930_all_demand"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-21T15:19"
+  stands_until: "2027-01-10"
+  how: "eia930:CISO demand_mw, maximum of the 168 hours"
+- id: j01
+  group: join
+  asker: developer
+  question: "From 1 to 14 December 2026, for every megawatt-hour of solar California curtailed, how many megawatt-hours did its grid batteries discharge?"
+  expected: [11.9755]
+  text: []
+  unit: "ratio"
+  tolerance: 0.0599
+  tables: ["storage_daily_cycle", "caiso_curtailment_daily"]
+  publishers: ["CAISO", "EIA"]
+  license: public
+  retrieved: "2026-12-21T15:40"
+  stands_until: "2027-03-10"
+  how: "caiso:ISO, sums of 14 days: mwh_discharged over curtailed_solar_mwh"
+- id: j02
+  group: join
+  asker: investor
+  question: "What percentage of all the electricity used in ERCOT on 15 December 2026 (Central time) passed through its batteries, counting what they discharged?"
+  expected: [2.72052]
+  text: []
+  unit: "pct"
+  tolerance: 0.0136
+  tables: ["storage_daily_cycle", "eia930_all_demand"]
+  publishers: ["CAISO", "EIA"]
+  license: public
+  retrieved: "2026-12-21T15:40"
+  stands_until: "2027-01-19"
+  how: "eia930:ERCO mwh_discharged of the day over the sum of the 24 local hours of demand_mw"
+- id: j03
+  group: join
+  asker: investor
+  question: "What percentage of the electricity used on California's grid from 6 to 12 December 2026 (Pacific time) came out of batteries?"
+  expected: [7.67625]
+  text: []
+  unit: "pct"
+  tolerance: 0.0384
+  tables: ["storage_daily_cycle", "eia930_all_demand"]
+  publishers: ["CAISO", "EIA"]
+  license: public
+  retrieved: "2026-12-21T15:40"
+  stands_until: "2027-01-10"
+  how: "caiso:ISO mwh_discharged, 7 days, over the sum of eia930:CISO demand_mw, 168 local hours"
+- id: j04
+  group: join
+  asker: investor
+  question: "How many full cycles a day did ERCOT's battery fleet average in November 2026, measuring discharge against the fleet's energy capacity at the end of October?"
+  expected: [0.731349]
+  text: []
+  unit: "cycles/day"
+  tolerance: 0.00366
+  tables: ["storage_daily_cycle", "storage_buildout_monthly"]
+  publishers: ["CAISO", "EIA"]
+  license: public
+  retrieved: "2026-12-21T15:40"
+  stands_until: "2027-03-23"
+  how: "eia930:ERCO mean daily mwh_discharged in November over iso:ercot battery_operating_mwh for 2026-10-01"
+- id: j05
+  group: join
+  asker: investor
+  question: "How many full cycles a day did California's (CAISO) battery fleet average from 1 to 14 December 2026, measuring discharge against the fleet's energy capacity at the end of October?"
+  expected: [0.769151]
+  text: []
+  unit: "cycles/day"
+  tolerance: 0.00385
+  tables: ["storage_daily_cycle", "storage_buildout_monthly"]
+  publishers: ["CAISO", "EIA"]
+  license: public
+  retrieved: "2026-12-21T15:40"
+  stands_until: "2027-04-22"
+  how: "caiso:ISO mean daily mwh_discharged, 14 days, over iso:caiso battery_operating_mwh for 2026-10-01"
+- id: j06
+  group: join
+  asker: lab energy team
+  question: "How many thousand metric tons of CO2 came with the electricity used in ERCOT on 10 December 2026 (the UTC day)?"
+  expected: [385.649]
+  text: []
+  unit: "thousand t"
+  tolerance: 1.93
+  tables: ["carbon_intensity_daily", "eia930_all_demand"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-21T15:24"
+  stands_until: "2027-01-14"
+  how: "eia930:ERCO intensity_demand of the UTC day times the sum of its 24 hours of demand_mw"
+- id: j07
+  group: join
+  asker: lab energy team
+  question: "How many thousand metric tons of CO2 came with the electricity used in PJM on 15 December 2026 (the UTC day)?"
+  expected: [804.722]
+  text: []
+  unit: "thousand t"
+  tolerance: 4.02
+  tables: ["carbon_intensity_daily", "eia930_all_demand"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-21T15:24"
+  stands_until: "2027-01-19"
+  how: "eia930:PJM intensity_demand of the UTC day times the sum of its 24 hours of demand_mw"
+- id: j08
+  group: join
+  asker: investor
+  question: "California's operating batteries at the end of October 2026 could supply what percentage of the grid's highest hour of demand from 6 to 12 December 2026 (Pacific time), at full power?"
+  expected: [55.0892]
+  text: []
+  unit: "pct"
+  tolerance: 0.275
+  tables: ["storage_buildout_monthly", "eia930_all_demand"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-21T15:19"
+  stands_until: "2027-01-10"
+  how: "iso:caiso battery_operating_mw for 2026-10-01 over the maximum of eia930:CISO demand_mw"
+- id: j09
+  group: join
+  asker: investor
+  question: "ERCOT's operating batteries at the end of October 2026 could supply what percentage of its highest hour of demand from 13 to 19 December 2026 (Central time), at full power?"
+  expected: [30.3481]
+  text: []
+  unit: "pct"
+  tolerance: 0.152
+  tables: ["storage_buildout_monthly", "eia930_all_demand"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-21T15:19"
+  stands_until: "2027-01-17"
+  how: "iso:ercot battery_operating_mw for 2026-10-01 over the maximum of eia930:ERCO demand_mw"
+- id: j10
+  group: join
+  asker: investor
+  question: "How much did Virginia's commercial customers, data centers included, spend on electricity in September 2026, in millions of dollars (sales times average price)?"
+  expected: [952.028]
+  text: []
+  unit: "million USD"
+  tolerance: 4.76
+  tables: ["eia_retail_sales_monthly", "eia_retail_electricity_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T14:54"
+  stands_until: "2028-11-27"
+  how: "VA:COM retail_sales (MWh) times retail_price (USD/MWh)"
+- id: j11
+  group: join
+  asker: investor
+  question: "How much did Texas homes spend on electricity in July 2026, in billions of dollars (sales times average price)?"
+  expected: [3.25361]
+  text: []
+  unit: "billion USD"
+  tolerance: 0.0163
+  tables: ["eia_retail_sales_monthly", "eia_retail_electricity_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T14:54"
+  stands_until: "2028-09-26"
+  how: "TX:RES retail_sales times retail_price"
+- id: j12
+  group: join
+  asker: lab energy team
+  question: "Weighting each month by what was sold, what did industrial customers in Ohio pay for electricity on average from January to September 2026?"
+  expected: [102.217]
+  text: []
+  unit: "USD/MWh"
+  tolerance: 0.511
+  tables: ["eia_retail_sales_monthly", "eia_retail_electricity_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T14:54"
+  stands_until: "2028-03-29"
+  how: "OH:IND, sum over nine months of sales times price, over the sum of sales"
+- id: j13
+  group: join
+  asker: investor
+  question: "Weighting each month by what was sold, what did US homes pay for electricity on average over the twelve months from October 2025 to September 2026?"
+  expected: [180.509]
+  text: []
+  unit: "USD/MWh"
+  tolerance: 0.903
+  tables: ["eia_retail_sales_monthly", "eia_retail_electricity_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T14:54"
+  stands_until: "2027-12-28"
+  how: "US:RES, sum of sales times price over the sum of sales, 12 months"
+- id: j14
+  group: join
+  asker: lab energy team
+  question: "Virginia's power plants generated what percentage of the electricity sold in the state in 2025?"
+  expected: [72.0908]
+  text: []
+  unit: "pct"
+  tolerance: 0.36
+  tables: ["state_generation_mix_monthly", "eia_retail_sales_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T15:00"
+  stands_until: "2027-03-30"
+  how: "eia:VA, every net_generation_* row, not_itemized included, 12 months, over VA:ALL retail_sales"
+- id: j15
+  group: join
+  asker: trader
+  question: "How many terawatt-hours more did Pennsylvania generate than its customers bought in September 2026?"
+  expected: [8.62048]
+  text: []
+  unit: "TWh"
+  tolerance: 0.0431
+  tables: ["state_generation_mix_monthly", "eia_retail_sales_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T15:00"
+  stands_until: "2028-11-27"
+  how: "eia:PA, every net_generation_* row, not_itemized included, less PA:ALL retail_sales"
+- id: j16
+  group: join
+  asker: investor
+  question: "Texas solar generation in August 2026 equaled what percentage of all the electricity sold in the state that month?"
+  expected: [17.7999]
+  text: []
+  unit: "pct"
+  tolerance: 0.089
+  tables: ["state_generation_mix_monthly", "eia_retail_sales_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T15:00"
+  stands_until: "2028-10-27"
+  how: "eia:TX net_generation_solar_mwh over TX:ALL retail_sales"
+- id: j17
+  group: join
+  asker: investor
+  question: "Iowa's wind generation in March 2026 equaled what percentage of the electricity sold in the state that month?"
+  expected: [96.5887]
+  text: []
+  unit: "pct"
+  tolerance: 0.483
+  tables: ["state_generation_mix_monthly", "eia_retail_sales_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T15:00"
+  stands_until: "2028-05-27"
+  how: "eia:IA net_generation_wind_mwh over IA:ALL retail_sales"
+- id: j18
+  group: join
+  asker: investor
+  question: "Illinois nuclear plants generated what percentage of the electricity sold in the state in the first nine months of 2026?"
+  expected: [70.5329]
+  text: []
+  unit: "pct"
+  tolerance: 0.353
+  tables: ["state_generation_mix_monthly", "eia_retail_sales_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T15:00"
+  stands_until: "2028-03-29"
+  how: "eia:IL net_generation_nuclear_mwh over IL:ALL retail_sales, January to September"
+- id: j19
+  group: join
+  asker: investor
+  question: "West Virginia's coal plants generated how many times the electricity sold in the state in January 2026?"
+  expected: [1.61063]
+  text: []
+  unit: "ratio"
+  tolerance: 0.00805
+  tables: ["state_generation_mix_monthly", "eia_retail_sales_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T15:00"
+  stands_until: "2028-03-29"
+  how: "eia:WV net_generation_coal_mwh over WV:ALL retail_sales"
+- id: j20
+  group: join
+  asker: lab energy team
+  question: "Washington's hydropower equaled what percentage of the electricity sold in the state in 2025?"
+  expected: [71.7544]
+  text: []
+  unit: "pct"
+  tolerance: 0.359
+  tables: ["state_generation_mix_monthly", "eia_retail_sales_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T15:00"
+  stands_until: "2027-03-30"
+  how: "eia:WA net_generation_hydro_mwh over WA:ALL retail_sales, 12 months"
+- id: j21
+  group: join
+  asker: trader
+  question: "How much higher was the price of LNG exported from Sabine Pass than the average Henry Hub spot price in September 2026, treating a thousand cubic feet as one million Btu?"
+  expected: [4.00136]
+  text: []
+  unit: "USD/MMBtu"
+  tolerance: 0.02
+  tables: ["eia_lng_exports_monthly", "eia_fuel_spot_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-17T15:20"
+  stands_until: "2030-08-15"
+  how: "eia:NGM_EPG0_PNG_YSPL-Z00_DMCF export_price less the mean of eia:henry_hub over September's trading days"
+- id: j22
+  group: join
+  asker: trader
+  question: "How many times the average Henry Hub spot price was the price of LNG exported from Cove Point in September 2026, treating a thousand cubic feet as one million Btu?"
+  expected: [2.63512]
+  text: []
+  unit: "ratio"
+  tolerance: 0.0132
+  tables: ["eia_lng_exports_monthly", "eia_fuel_spot_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-17T15:20"
+  stands_until: "2030-08-15"
+  how: "eia:NGM_EPG0_PNG_YCPT-Z00_DMCF export_price over the mean of eia:henry_hub in September"
+- id: j23
+  group: join
+  asker: investor
+  question: "At September 2026's rate of crude imports from Canada, how many days of them did US commercial crude stocks equal on 25 September 2026?"
+  expected: [108.073]
+  text: []
+  unit: "days"
+  tolerance: 0.54
+  tables: ["eia_petroleum_stocks_weekly", "eia_crude_imports_by_country"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-17T15:22"
+  stands_until: "2030-08-03"
+  how: "eia:WCESTUS1 stocks on 2026-09-25 over eia:MCRIMUSCA2 imports (kbbl/d) for 2026-09-01"
+- id: j24
+  group: join
+  asker: investor
+  question: "How many days of total US crude imports, at September 2026's rate, did the Strategic Petroleum Reserve hold on 25 September 2026?"
+  expected: [44.6807]
+  text: []
+  unit: "days"
+  tolerance: 0.223
+  tables: ["eia_petroleum_stocks_weekly", "eia_crude_imports_by_country"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-17T15:22"
+  stands_until: "2030-08-03"
+  how: "eia:WCSSTUS1 stocks on 2026-09-25 over eia:MCRIMUS2 imports for 2026-09-01"
+- id: j25
+  group: join
+  asker: trader
+  question: "How far below the average WTI spot price was the first purchase price of North Dakota crude in September 2026? Give a negative number if it was above."
+  expected: [4.99818]
+  text: []
+  unit: "USD/bbl"
+  tolerance: 0.025
+  tables: ["eia_crude_first_purchase_prices", "eia_fuel_spot_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-17T15:20"
+  stands_until: "2030-08-03"
+  how: "mean of eia:wti_cushing over September's trading days less eia:F002038__3 (North Dakota) first_purchase_price"
+- id: j26
+  group: join
+  asker: trader
+  question: "What was the gap between the pump price of regular gasoline, times 42 gallons, and the Brent spot price on 14 December 2026?"
+  expected: [58.226]
+  text: []
+  unit: "USD/bbl"
+  tolerance: 0.291
+  tables: ["eia_retail_fuel_prices", "eia_fuel_spot_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-17T15:20"
+  stands_until: "2030-11-27"
+  how: "42 times EMM_EPMR less eia:brent, both 14 December"
+- id: j27
+  group: join
+  asker: trader
+  question: "On 7 December 2026, a barrel's worth (42 gallons) of diesel at the pump cost how many times a barrel of WTI?"
+  expected: [2.65628]
+  text: []
+  unit: "ratio"
+  tolerance: 0.0133
+  tables: ["eia_retail_fuel_prices", "eia_fuel_spot_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-17T15:20"
+  stands_until: "2030-11-20"
+  how: "42 times EMD_EPD2D over eia:wti_cushing, both 7 December"
+- id: j28
+  group: join
+  asker: developer
+  question: "How many megawatts of solar were active in ERCOT's interconnection queue on 21 December 2026 for each megawatt of solar operating in ERCOT at the end of October 2026?"
+  expected: [4.15946]
+  text: []
+  unit: "ratio"
+  tolerance: 0.0208
+  tables: ["ercot_interconnection_queue", "storage_buildout_monthly"]
+  publishers: ["EIA", "ERCOT"]
+  license: public
+  retrieved: "2026-12-21T15:40"
+  stands_until: "2028-09-02"
+  how: "queue rows with status active and fuel_technology beginning 'Solar', capacity_mw, over iso:ercot solar_operating_mw for 2026-10-01"
+- id: j29
+  group: join
+  asker: developer
+  question: "How many megawatts of batteries were active in ERCOT's interconnection queue on 21 December 2026 for each megawatt operating at the end of October 2026?"
+  expected: [7.773]
+  text: []
+  unit: "ratio"
+  tolerance: 0.0389
+  tables: ["ercot_interconnection_queue", "storage_buildout_monthly"]
+  publishers: ["EIA", "ERCOT"]
+  license: public
+  retrieved: "2026-12-21T15:40"
+  stands_until: "2028-09-02"
+  how: "queue rows active with fuel_technology 'Other - Battery Energy Storage' over iso:ercot battery_operating_mw for 2026-10-01"
+- id: j30
+  group: join
+  asker: developer
+  question: "The projects active in the Southwest Power Pool's queue on 21 December 2026 with wind as their only fuel equal what percentage of the nameplate wind capacity EIA lists there as operating (status OP)?"
+  expected: [62.8334]
+  text: []
+  unit: "pct"
+  tolerance: 0.314
+  tables: ["spp_interconnection_queue", "eia860m_operating_generators"]
+  publishers: ["EIA", "SPP"]
+  license: public
+  retrieved: "2026-12-21T15:41"
+  stands_until: null
+  how: "queue rows active with fuel_technology wind or wind - wind, in any case, capacity_mw, over generators of EIA status OP with balancing_authority SWPP and technology_group wind"
+- id: j31
+  group: join
+  asker: developer
+  question: "Gas plants active in ERCOT's interconnection queue on 21 December 2026 equal what percentage of the nameplate gas capacity EIA lists there as operating (status OP)?"
+  expected: [128.929]
+  text: []
+  unit: "pct"
+  tolerance: 0.645
+  tables: ["ercot_interconnection_queue", "eia860m_operating_generators"]
+  publishers: ["EIA", "ERCOT"]
+  license: public
+  retrieved: "2026-12-21T15:40"
+  stands_until: null
+  how: "queue rows active with fuel_technology beginning 'Gas' over generators of EIA status OP with balancing_authority ERCO and technology_group natural_gas, capacity_mw"
+- id: j32
+  group: join
+  asker: investor
+  question: "Batteries in ERCOT that EIA lists as under construction, or built and not yet in service, equal what percentage of those operating there at the end of October 2026, by power?"
+  expected: [36.8688]
+  text: []
+  unit: "pct"
+  tolerance: 0.184
+  tables: ["storage_capacity", "storage_buildout_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-18T15:37"
+  stands_until: "2028-09-02"
+  how: "storage_capacity rows with iso ERCOT and status under_construction, capacity_mw, over iso:ercot battery_operating_mw for 2026-10-01"
+- id: j33
+  group: join
+  asker: lab energy team
+  question: "What was the average capacity factor of Illinois nuclear plants in August 2026, against the net summer capacity EIA lists as operating (status OP)? It can pass 100."
+  expected: [100.467]
+  text: []
+  unit: "pct"
+  tolerance: 0.502
+  tables: ["state_generation_mix_monthly", "eia860m_operating_generators"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-18T15:37"
+  stands_until: "2029-06-28"
+  how: "eia:IL net_generation_nuclear_mwh over (sum of net_summer_mw of IL nuclear units of EIA status OP times 744 hours)"
+- id: j34
+  group: join
+  asker: lab energy team
+  question: "What was the average capacity factor of Pennsylvania's nuclear plants in September 2026, against the net summer capacity EIA lists as operating (status OP)? It can pass 100."
+  expected: [98.9638]
+  text: []
+  unit: "pct"
+  tolerance: 0.495
+  tables: ["state_generation_mix_monthly", "eia860m_operating_generators"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-18T15:37"
+  stands_until: "2029-07-29"
+  how: "eia:PA net_generation_nuclear_mwh over (net_summer_mw of PA nuclear units of EIA status OP times 720 hours)"
+- id: j35
+  group: join
+  asker: investor
+  question: "What was the average capacity factor of Texas wind in March 2026, against the nameplate capacity EIA lists there as operating (status OP)?"
+  expected: [45.7547]
+  text: []
+  unit: "pct"
+  tolerance: 0.229
+  tables: ["state_generation_mix_monthly", "eia860m_operating_generators"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-18T15:37"
+  stands_until: "2029-01-26"
+  how: "eia:TX net_generation_wind_mwh over (nameplate_mw of TX wind units of EIA status OP times 744 hours)"
+- id: j36
+  group: join
+  asker: investor
+  question: "What was the average capacity factor of Iowa wind in August 2026, against the nameplate capacity EIA lists there as operating (status OP)?"
+  expected: [21.1857]
+  text: []
+  unit: "pct"
+  tolerance: 0.106
+  tables: ["state_generation_mix_monthly", "eia860m_operating_generators"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-18T15:37"
+  stands_until: "2029-06-28"
+  how: "eia:IA net_generation_wind_mwh over (nameplate_mw of IA wind units of EIA status OP times 744 hours)"
+- id: j37
+  group: join
+  asker: investor
+  question: "The US coal units retired in 2025 equal, by nameplate megawatts, what percentage of the coal capacity EIA still lists as operating (status OP)?"
+  expected: [1.46166]
+  text: []
+  unit: "pct"
+  tolerance: 0.00731
+  tables: ["eia860m_retired_generators", "eia860m_operating_generators"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-18T15:37"
+  stands_until: null
+  how: "retired generators with technology_group coal and retirement_date in 2025 over generators of EIA status OP with technology_group coal, capacity_mw (nameplate)"
+- id: j38
+  group: join
+  asker: investor
+  question: "The batteries on New York's grid (NYISO), operating, planned and under construction, would, all together at nameplate power, supply what percentage of the state grid's highest hour of demand from 13 to 19 December 2026 (Eastern time)?"
+  expected: [5.31023]
+  text: []
+  unit: "pct"
+  tolerance: 0.05
+  tables: ["storage_capacity", "eia930_all_demand"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-21T15:19"
+  stands_until: "2027-01-17"
+  how: "storage_capacity rows with iso NYISO and status operating, under_construction or planned, capacity_mw, over the maximum of eia930:NYIS demand_mw"
+- id: j39
+  group: join
+  asker: investor
+  question: "The batteries on New England's grid (ISO-NE) that the ERW's storage list marks as operating, at nameplate power, could supply what percentage of the region's highest hour of demand from 13 to 19 December 2026 (Eastern time), at full power?"
+  expected: [6.30938]
+  text: []
+  unit: "pct"
+  tolerance: 0.0315
+  tables: ["storage_capacity", "eia930_all_demand"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-21T15:19"
+  stands_until: "2027-01-17"
+  how: "storage_capacity rows with iso ISO-NE and status operating, capacity_mw, over the maximum of eia930:ISNE demand_mw"
+- id: j40
+  group: join
+  asker: trader
+  question: "The wind energy the Southwest Power Pool curtailed in its main (eastern) area from 1 to 14 December 2026 would have met what percentage of its demand over those days (Central time)?"
+  expected: [5.67613]
+  text: []
+  unit: "pct"
+  tolerance: 0.0284
+  tables: ["spp_curtailment_daily", "eia930_all_demand"]
+  publishers: ["EIA", "SPP"]
+  license: public
+  retrieved: "2026-12-21T15:38"
+  stands_until: "2027-01-05"
+  how: "spp:SPP curtailed_wind_mwh, 14 days, over the sum of eia930:SWPP demand_mw, 336 local hours"
+- id: j41
+  group: join
+  asker: trader
+  question: "Wind met what percentage of ERCOT's electricity use on 10 December 2026 (Central time)?"
+  expected: [19.6427]
+  text: []
+  unit: "pct"
+  tolerance: 0.0982
+  tables: ["ercot_wind_solar_hsl_daily", "eia930_all_demand"]
+  publishers: ["EIA", "ERCOT"]
+  license: public
+  retrieved: "2026-12-21T15:38"
+  stands_until: "2027-01-14"
+  how: "ercot:system wind_generation_mwh over the sum of the 24 local hours of eia930:ERCO demand_mw"
+- id: j42
+  group: join
+  asker: trader
+  question: "Solar met what percentage of ERCOT's electricity use on 12 December 2026 (Central time)?"
+  expected: [15.0107]
+  text: []
+  unit: "pct"
+  tolerance: 0.0751
+  tables: ["ercot_wind_solar_hsl_daily", "eia930_all_demand"]
+  publishers: ["EIA", "ERCOT"]
+  license: public
+  retrieved: "2026-12-21T15:38"
+  stands_until: "2027-01-16"
+  how: "ercot:system solar_generation_mwh over the sum of the 24 local hours of eia930:ERCO demand_mw"
+- id: j43
+  group: join
+  asker: investor
+  question: "Between October 2025 and October 2026, by how many dollars did ERCOT's evening premium (median evening-peak price less median midday price, HB_HUBAVG) change for each gigawatt of batteries added? A fall is negative."
+  expected: [-0.304008]
+  text: []
+  unit: "USD/MWh per GW"
+  tolerance: 0.005
+  tables: ["ercot_peak_premium_monthly", "storage_buildout_monthly"]
+  publishers: ["EIA", "ERCOT"]
+  license: public
+  retrieved: "2026-12-20T17:55"
+  stands_until: "2027-09-03"
+  how: "change of ercot:HB_HUBAVG peak_minus_midday_median, 2025-10-01 to 2026-10-01, over the change of iso:ercot battery_operating_mw in GW"
+- id: j44
+  group: join
+  asker: investor
+  question: "If every megawatt of batteries operating in California (CAISO) at the end of October 2026 had earned what a 4-hour battery could at the southern hub (SP15) day-ahead that month, energy and ancillary services together, how many millions of dollars would the fleet have made?"
+  expected: [129.981]
+  text: []
+  unit: "million USD"
+  tolerance: 0.65
+  tables: ["battery_stack_monthly", "storage_buildout_monthly"]
+  publishers: ["CAISO", "EIA", "ERCOT"]
+  license: public
+  retrieved: "2026-12-21T16:03"
+  stands_until: "2028-09-02"
+  how: "caiso:TH_SP15_GEN-APND dayahead_4h_revenue_total_usd_per_mw times iso:caiso battery_operating_mw, both 2026-10-01"
+- id: j45
+  group: join
+  asker: lab energy team
+  question: "For an industrial buyer in Texas paying the state's average industrial price in September 2026, how many kilograms of CO2 came with each dollar spent, at ERCOT's average carbon intensity of electricity used that month?"
+  expected: [4.87397]
+  text: []
+  unit: "kgCO2/USD"
+  tolerance: 0.0244
+  tables: ["carbon_intensity_monthly", "eia_retail_electricity_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-21T15:24"
+  stands_until: "2029-07-26"
+  how: "eia930:ERCO intensity_demand for 2026-09-01 over TX:IND retail_price (USD/MWh)"
+- id: j46
+  group: join
+  asker: lab energy team
+  question: "What would a 100 MW data center running flat out through September 2026 in ERCOT have paid, in millions of dollars, at Texas's average commercial price plus a charge of 50 dollars for each metric ton of CO2 at ERCOT's carbon intensity of electricity used that month?"
+  expected: [7.67769]
+  text: []
+  unit: "million USD"
+  tolerance: 0.0384
+  tables: ["carbon_intensity_monthly", "eia_retail_electricity_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-21T15:24"
+  stands_until: "2029-07-26"
+  how: "72,000 MWh times (TX:COM retail_price plus 50 times eia930:ERCO intensity_demand / 1000), 2026-09-01"
+- id: j47
+  group: join
+  asker: investor
+  question: "Electricity supplied what percentage of all the energy US commercial customers used on site in August 2026 (sales to commercial customers, at 3.412 million Btu a megawatt-hour, over the sector's end-use total)?"
+  expected: [69.4163]
+  text: []
+  unit: "pct"
+  tolerance: 0.347
+  tables: ["eia_retail_sales_monthly", "eia_sector_energy_consumption_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-03T15:13"
+  stands_until: "2028-10-27"
+  how: "US:COM retail_sales times 3.412e-6 (TBtu) over eia:TNCCBUS energy_consumption"
+- id: j48
+  group: join
+  asker: investor
+  question: "The solar energy California (CAISO) curtailed on an average day of November 2026 would have filled what percentage of its batteries, by the energy capacity operating at the end of October?"
+  expected: [10.7486]
+  text: []
+  unit: "pct"
+  tolerance: 0.0537
+  tables: ["storage_buildout_monthly", "caiso_curtailment_daily"]
+  publishers: ["CAISO", "EIA"]
+  license: public
+  retrieved: "2026-12-21T15:38"
+  stands_until: "2027-02-08"
+  how: "mean daily caiso:ISO curtailed_solar_mwh in November over iso:caiso battery_operating_mwh for 2026-10-01"
+- id: j49
+  group: join
+  asker: lab energy team
+  question: "Georgia's nuclear capacity (net summer, EIA status OP) equals what percentage of the average rate at which the state's customers used electricity in September 2026?"
+  expected: [30.3117]
+  text: []
+  unit: "pct"
+  tolerance: 0.152
+  tables: ["eia860m_operating_generators", "eia_retail_sales_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-18T15:37"
+  stands_until: "2028-11-27"
+  how: "net_summer_mw of GA nuclear units of EIA status OP over GA:ALL retail_sales / 720 hours"
+- id: j50
+  group: join
+  asker: investor
+  question: "In August 2026, the average price US homes paid for electricity was how many times ERCOT's average real-time price at the hub average (HB_HUBAVG, the plain mean, not load-weighted)?"
+  expected: [5.12263]
+  text: []
+  unit: "ratio"
+  tolerance: 0.0256
+  tables: ["eia_retail_electricity_prices", "ercot_peak_premium_monthly"]
+  publishers: ["EIA", "ERCOT"]
+  license: public
+  retrieved: "2026-12-20T17:55"
+  stands_until: "2028-07-19"
+  how: "US:RES retail_price over ercot:HB_HUBAVG all_mean, 2026-08-01"
+- id: v01
+  group: revised
+  asker: investor
+  question: "How many terawatt-hours of electricity did customers of all kinds in Texas buy in December 2025?"
+  expected: [40.7823]
+  text: []
+  unit: "TWh"
+  tolerance: 0.204
+  before_revision: 38.9096
+  tables: ["eia_retail_sales_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T14:54"
+  stands_until: "2028-02-27"
+  how: "TX:ALL retail_sales"
+- id: v02
+  group: revised
+  asker: investor
+  question: "How many terawatt-hours of electricity did customers of all kinds in California buy in December 2025?"
+  expected: [19.9465]
+  text: []
+  unit: "TWh"
+  tolerance: 0.0997
+  before_revision: 18.6761
+  tables: ["eia_retail_sales_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T14:54"
+  stands_until: "2028-02-27"
+  how: "CA:ALL retail_sales"
+- id: v03
+  group: revised
+  asker: lab energy team
+  question: "How many terawatt-hours of electricity did industrial customers in Texas buy in November 2025?"
+  expected: [15.1127]
+  text: []
+  unit: "TWh"
+  tolerance: 0.0756
+  before_revision: 13.3988
+  tables: ["eia_retail_sales_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T14:54"
+  stands_until: "2028-01-28"
+  how: "TX:IND retail_sales"
+- id: v04
+  group: revised
+  asker: investor
+  question: "How many terawatt-hours of electricity did customers of all kinds in California buy in June 2025?"
+  expected: [20.6835]
+  text: []
+  unit: "TWh"
+  tolerance: 0.103
+  before_revision: 20.2073
+  tables: ["eia_retail_sales_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T14:54"
+  stands_until: "2027-08-28"
+  how: "CA:ALL retail_sales"
+- id: v05
+  group: revised
+  asker: investor
+  question: "How many terawatt-hours of electricity did customers of all kinds in Texas buy in April 2026?"
+  expected: [40.0841]
+  text: []
+  unit: "TWh"
+  tolerance: 0.2
+  before_revision: 39.0892
+  tables: ["eia_retail_sales_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T14:54"
+  stands_until: "2028-06-27"
+  how: "TX:ALL retail_sales"
+- id: v06
+  group: revised
+  asker: lab energy team
+  question: "How many terawatt-hours of electricity did industrial customers in the West South Central states (Arkansas, Louisiana, Oklahoma, Texas) buy in December 2025?"
+  expected: [22.8409]
+  text: []
+  unit: "TWh"
+  tolerance: 0.114
+  before_revision: 21.3414
+  tables: ["eia_retail_sales_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T14:54"
+  stands_until: "2028-02-27"
+  how: "WSC:IND retail_sales"
+- id: v07
+  group: revised
+  asker: investor
+  question: "How many terawatt-hours of electricity did customers in Texas buy in the whole of 2025?"
+  expected: [533.26]
+  text: []
+  unit: "TWh"
+  tolerance: 2.67
+  before_revision: 519.7
+  tables: ["eia_retail_sales_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T14:54"
+  stands_until: "2027-03-30"
+  how: "TX:ALL retail_sales, 12 months"
+- id: v08
+  group: revised
+  asker: investor
+  question: "How many terawatt-hours of electricity did industrial customers in Texas buy in the whole of 2025?"
+  expected: [188.108]
+  text: []
+  unit: "TWh"
+  tolerance: 0.941
+  before_revision: 175.019
+  tables: ["eia_retail_sales_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T14:54"
+  stands_until: "2027-03-30"
+  how: "TX:IND retail_sales, 12 months"
+- id: v09
+  group: revised
+  asker: investor
+  question: "By what percentage did electricity sales in Texas grow from December 2024 to December 2025?"
+  expected: [6.97582]
+  text: []
+  unit: "pct"
+  tolerance: 0.0349
+  before_revision: 2.06345
+  tables: ["eia_retail_sales_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T14:54"
+  stands_until: "2027-02-27"
+  how: "TX:ALL retail_sales, 2025-12-01 over 2024-12-01, less one"
+- id: v10
+  group: revised
+  asker: investor
+  question: "By what percentage did electricity sales in California change from December 2024 to December 2025?"
+  expected: [-1.1027]
+  text: []
+  unit: "pct"
+  tolerance: 0.00551
+  before_revision: -7.40162
+  tables: ["eia_retail_sales_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T14:54"
+  stands_until: "2027-02-27"
+  how: "CA:ALL retail_sales, 2025-12-01 over 2024-12-01, less one"
+- id: v11
+  group: revised
+  asker: lab energy team
+  question: "Industrial customers bought what percentage of all the electricity sold in Texas in December 2025?"
+  expected: [38.3838]
+  text: []
+  unit: "pct"
+  tolerance: 0.192
+  before_revision: 36.2774
+  tables: ["eia_retail_sales_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T14:54"
+  stands_until: "2028-02-27"
+  how: "TX:IND over TX:ALL retail_sales"
+- id: v12
+  group: revised
+  asker: investor
+  question: "What was the average price of electricity for homes in California in April 2025, in cents per kilowatt-hour?"
+  expected: [27.76]
+  text: []
+  unit: "cents/kWh"
+  tolerance: 0.139
+  before_revision: 33.82
+  tables: ["eia_retail_electricity_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-25T14:59"
+  stands_until: "2028-02-24"
+  how: "CA:RES retail_price over 10"
+- id: v13
+  group: revised
+  asker: investor
+  question: "What was the average price of electricity for homes in California in December 2025, in cents per kilowatt-hour?"
+  expected: [29.95]
+  text: []
+  unit: "cents/kWh"
+  tolerance: 0.15
+  before_revision: 34.71
+  tables: ["eia_retail_electricity_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-25T14:59"
+  stands_until: "2028-10-25"
+  how: "CA:RES retail_price over 10"
+- id: v14
+  group: revised
+  asker: investor
+  question: "What was the average price of electricity for homes in Maryland in March 2026, in cents per kilowatt-hour?"
+  expected: [22.2]
+  text: []
+  unit: "cents/kWh"
+  tolerance: 0.111
+  before_revision: 35.85
+  tables: ["eia_retail_electricity_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-25T14:59"
+  stands_until: "2029-01-23"
+  how: "MD:RES retail_price over 10"
+- id: v15
+  group: revised
+  asker: investor
+  question: "What was the average price of electricity for customers of all kinds in Maryland in March 2026, in cents per kilowatt-hour?"
+  expected: [19.06]
+  text: []
+  unit: "cents/kWh"
+  tolerance: 0.0953
+  before_revision: 25.43
+  tables: ["eia_retail_electricity_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-25T14:59"
+  stands_until: "2029-01-23"
+  how: "MD:ALL retail_price over 10"
+- id: v16
+  group: revised
+  asker: lab energy team
+  question: "What was the average price of electricity for commercial customers in Oregon in August 2025, in cents per kilowatt-hour?"
+  expected: [9.84]
+  text: []
+  unit: "cents/kWh"
+  tolerance: 0.0492
+  before_revision: 10.62
+  tables: ["eia_retail_electricity_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-25T14:59"
+  stands_until: "2028-06-25"
+  how: "OR:COM retail_price over 10"
+- id: v17
+  group: revised
+  asker: lab energy team
+  question: "What was the average price of electricity for industrial customers in Maine in March 2025, in cents per kilowatt-hour?"
+  expected: [14.98]
+  text: []
+  unit: "cents/kWh"
+  tolerance: 0.0749
+  before_revision: 16.52
+  tables: ["eia_retail_electricity_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-25T14:59"
+  stands_until: "2028-01-24"
+  how: "ME:IND retail_price over 10"
+- id: v18
+  group: revised
+  asker: lab energy team
+  question: "What was the average price of electricity for industrial customers in West Virginia in April 2026, in cents per kilowatt-hour?"
+  expected: [7.96]
+  text: []
+  unit: "cents/kWh"
+  tolerance: 0.0398
+  before_revision: 8.84
+  tables: ["eia_retail_electricity_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-25T14:59"
+  stands_until: "2029-02-23"
+  how: "WV:IND retail_price over 10"
+- id: v19
+  group: revised
+  asker: lab energy team
+  question: "What was the average price of electricity for commercial customers in Idaho in June 2025, in cents per kilowatt-hour?"
+  expected: [8.08]
+  text: []
+  unit: "cents/kWh"
+  tolerance: 0.0404
+  before_revision: 9.0
+  tables: ["eia_retail_electricity_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-25T14:59"
+  stands_until: "2028-04-25"
+  how: "ID:COM retail_price over 10"
+- id: v20
+  group: revised
+  asker: investor
+  question: "What was the average price of electricity for homes in Nevada in December 2025, in cents per kilowatt-hour?"
+  expected: [13.74]
+  text: []
+  unit: "cents/kWh"
+  tolerance: 0.0687
+  before_revision: 12.83
+  tables: ["eia_retail_electricity_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-25T14:59"
+  stands_until: "2028-10-25"
+  how: "NV:RES retail_price over 10"
+- id: v21
+  group: revised
+  asker: lab energy team
+  question: "What was the average price of electricity for commercial customers in Minnesota in March 2026, in cents per kilowatt-hour?"
+  expected: [11.92]
+  text: []
+  unit: "cents/kWh"
+  tolerance: 0.0596
+  before_revision: 11.18
+  tables: ["eia_retail_electricity_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-25T14:59"
+  stands_until: "2029-01-23"
+  how: "MN:COM retail_price over 10"
+- id: v22
+  group: revised
+  asker: lab energy team
+  question: "What was the average price of electricity for commercial customers in the District of Columbia in February 2026, in cents per kilowatt-hour?"
+  expected: [24.19]
+  text: []
+  unit: "cents/kWh"
+  tolerance: 0.121
+  before_revision: 22.38
+  tables: ["eia_retail_electricity_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-25T14:59"
+  stands_until: "2028-12-26"
+  how: "DC:COM retail_price over 10"
+- id: v23
+  group: revised
+  asker: lab energy team
+  question: "What was the average price of electricity for industrial customers in Illinois in September 2025, in cents per kilowatt-hour?"
+  expected: [10.13]
+  text: []
+  unit: "cents/kWh"
+  tolerance: 0.0506
+  before_revision: 10.75
+  tables: ["eia_retail_electricity_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-25T14:59"
+  stands_until: "2028-07-26"
+  how: "IL:IND retail_price over 10"
+- id: v24
+  group: revised
+  asker: investor
+  question: "What did 500 kilowatt-hours cost a California home in April 2025, at the state's average residential price?"
+  expected: [138.8]
+  text: []
+  unit: "USD"
+  tolerance: 0.694
+  before_revision: 169.1
+  tables: ["eia_retail_electricity_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-25T14:59"
+  stands_until: "2028-02-24"
+  how: "500 kWh times CA:RES retail_price (USD/MWh) over 1000"
+- id: v25
+  group: revised
+  asker: investor
+  question: "By what percentage did the average price Maryland homes paid for electricity change from March 2025 to March 2026?"
+  expected: [16.7806]
+  text: []
+  unit: "pct"
+  tolerance: 0.0839
+  before_revision: 89.2819
+  tables: ["eia_retail_electricity_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-25T14:59"
+  stands_until: "2028-01-24"
+  how: "MD:RES retail_price, 2026-03-01 over 2025-03-01, less one"
+- id: v26
+  group: revised
+  asker: investor
+  question: "In which of the 48 contiguous states did homes pay the highest average price for electricity in March 2026?"
+  expected: []
+  text: ["California"]
+  unit: "name"
+  before_revision: "Maryland"
+  tables: ["eia_retail_electricity_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-25T14:59"
+  stands_until: "2029-01-23"
+  how: "the state with the highest RES retail_price for 2026-03-01, the 48 contiguous states, without the District of Columbia"
+- id: v27
+  group: revised
+  asker: investor
+  question: "How many times the average price of US homes did California homes pay for a kilowatt-hour in April 2025?"
+  expected: [1.61395]
+  text: []
+  unit: "ratio"
+  tolerance: 0.00807
+  before_revision: 1.92707
+  tables: ["eia_retail_electricity_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-25T14:59"
+  stands_until: "2028-02-24"
+  how: "CA:RES over US:RES retail_price, 2025-04-01"
+- id: v28
+  group: revised
+  asker: investor
+  question: "How many terawatt-hours did Texas generate from solar at power plants in August 2025?"
+  expected: [7.2834]
+  text: []
+  unit: "TWh"
+  tolerance: 0.0364
+  before_revision: 6.48978
+  tables: ["state_generation_mix_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T15:00"
+  stands_until: "2028-06-28"
+  how: "eia:TX net_generation_solar_mwh"
+- id: v29
+  group: revised
+  asker: investor
+  question: "How many terawatt-hours did Texas generate from coal in June 2026?"
+  expected: [5.00318]
+  text: []
+  unit: "TWh"
+  tolerance: 0.025
+  before_revision: 5.64685
+  tables: ["state_generation_mix_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T15:00"
+  stands_until: "2029-04-28"
+  how: "eia:TX net_generation_coal_mwh"
+- id: v30
+  group: revised
+  asker: investor
+  question: "How many terawatt-hours did the United States generate from conventional hydropower in December 2025?"
+  expected: [21.4804]
+  text: []
+  unit: "TWh"
+  tolerance: 0.107
+  before_revision: 23.92
+  tables: ["state_generation_mix_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T15:00"
+  stands_until: "2028-10-28"
+  how: "eia:US net_generation_hydro_mwh"
+- id: v31
+  group: revised
+  asker: investor
+  question: "How many terawatt-hours did the United States generate from conventional hydropower in November 2025?"
+  expected: [16.3917]
+  text: []
+  unit: "TWh"
+  tolerance: 0.082
+  before_revision: 18.4145
+  tables: ["state_generation_mix_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T15:00"
+  stands_until: "2028-09-28"
+  how: "eia:US net_generation_hydro_mwh"
+- id: v32
+  group: revised
+  asker: investor
+  question: "How many terawatt-hours did Oregon generate from conventional hydropower in March 2025?"
+  expected: [3.45522]
+  text: []
+  unit: "TWh"
+  tolerance: 0.0173
+  before_revision: 2.96951
+  tables: ["state_generation_mix_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T15:00"
+  stands_until: "2028-01-27"
+  how: "eia:OR net_generation_hydro_mwh"
+- id: v33
+  group: revised
+  asker: investor
+  question: "How many terawatt-hours did Washington generate from conventional hydropower in August 2025?"
+  expected: [5.09298]
+  text: []
+  unit: "TWh"
+  tolerance: 0.0255
+  before_revision: 5.35399
+  tables: ["state_generation_mix_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T15:00"
+  stands_until: "2028-06-28"
+  how: "eia:WA net_generation_hydro_mwh"
+- id: v34
+  group: revised
+  asker: trader
+  question: "How many terawatt-hours did Illinois generate from natural gas in July 2025?"
+  expected: [4.04349]
+  text: []
+  unit: "TWh"
+  tolerance: 0.0202
+  before_revision: 4.89664
+  tables: ["state_generation_mix_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T15:00"
+  stands_until: "2028-05-28"
+  how: "eia:IL net_generation_natural_gas_mwh"
+- id: v35
+  group: revised
+  asker: trader
+  question: "How many terawatt-hours did Ohio generate from natural gas in July 2025?"
+  expected: [7.95103]
+  text: []
+  unit: "TWh"
+  tolerance: 0.0398
+  before_revision: 8.40843
+  tables: ["state_generation_mix_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T15:00"
+  stands_until: "2028-05-28"
+  how: "eia:OH net_generation_natural_gas_mwh"
+- id: v36
+  group: revised
+  asker: trader
+  question: "How many terawatt-hours did Georgia generate from natural gas in October 2025?"
+  expected: [4.56292]
+  text: []
+  unit: "TWh"
+  tolerance: 0.0228
+  before_revision: 4.98254
+  tables: ["state_generation_mix_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T15:00"
+  stands_until: "2028-08-28"
+  how: "eia:GA net_generation_natural_gas_mwh"
+- id: v37
+  group: revised
+  asker: trader
+  question: "How many terawatt-hours did Indiana generate from natural gas in July 2025?"
+  expected: [4.07473]
+  text: []
+  unit: "TWh"
+  tolerance: 0.0204
+  before_revision: 4.39489
+  tables: ["state_generation_mix_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T15:00"
+  stands_until: "2028-05-28"
+  how: "eia:IN net_generation_natural_gas_mwh"
+- id: v38
+  group: revised
+  asker: trader
+  question: "How many terawatt-hours did New York generate from natural gas in February 2025?"
+  expected: [4.98156]
+  text: []
+  unit: "TWh"
+  tolerance: 0.0249
+  before_revision: 4.65411
+  tables: ["state_generation_mix_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T15:00"
+  stands_until: "2027-12-30"
+  how: "eia:NY net_generation_natural_gas_mwh"
+- id: v39
+  group: revised
+  asker: investor
+  question: "How many terawatt-hours did Oklahoma generate from wind in March 2025?"
+  expected: [3.70336]
+  text: []
+  unit: "TWh"
+  tolerance: 0.0185
+  before_revision: 3.93632
+  tables: ["state_generation_mix_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T15:00"
+  stands_until: "2028-01-27"
+  how: "eia:OK net_generation_wind_mwh"
+- id: v40
+  group: revised
+  asker: investor
+  question: "How many terawatt-hours did Texas generate from nuclear plants in January 2025?"
+  expected: [3.79533]
+  text: []
+  unit: "TWh"
+  tolerance: 0.019
+  before_revision: 3.58915
+  tables: ["state_generation_mix_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T15:00"
+  stands_until: "2027-11-29"
+  how: "eia:TX net_generation_nuclear_mwh"
+- id: v41
+  group: revised
+  asker: trader
+  question: "How many terawatt-hours did Michigan generate from natural gas in March 2026?"
+  expected: [3.72907]
+  text: []
+  unit: "TWh"
+  tolerance: 0.0186
+  before_revision: 3.47605
+  tables: ["state_generation_mix_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T15:00"
+  stands_until: "2029-01-26"
+  how: "eia:MI net_generation_natural_gas_mwh"
+- id: v42
+  group: revised
+  asker: trader
+  question: "How many terawatt-hours did Arizona generate from natural gas in April 2026?"
+  expected: [3.75327]
+  text: []
+  unit: "TWh"
+  tolerance: 0.0188
+  before_revision: 3.5749
+  tables: ["state_generation_mix_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T15:00"
+  stands_until: "2029-02-26"
+  how: "eia:AZ net_generation_natural_gas_mwh"
+- id: v43
+  group: revised
+  asker: investor
+  question: "How many terawatt-hours did Texas generate from solar at power plants in the whole of 2025?"
+  expected: [66.0583]
+  text: []
+  unit: "TWh"
+  tolerance: 0.33
+  before_revision: 58.6344
+  tables: ["state_generation_mix_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T15:00"
+  stands_until: "2027-11-29"
+  how: "eia:TX net_generation_solar_mwh, 12 months"
+- id: v44
+  group: revised
+  asker: investor
+  question: "By what percentage did solar generation at power plants in Texas grow from August 2024 to August 2025?"
+  expected: [53.389]
+  text: []
+  unit: "pct"
+  tolerance: 0.267
+  before_revision: 36.6753
+  tables: ["state_generation_mix_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T15:00"
+  stands_until: "2027-06-29"
+  how: "eia:TX net_generation_solar_mwh, 2025-08-01 over 2024-08-01, less one"
+- id: v45
+  group: revised
+  asker: investor
+  question: "By what percentage did US conventional hydropower generation change from December 2024 to December 2025?"
+  expected: [9.96928]
+  text: []
+  unit: "pct"
+  tolerance: 0.05
+  before_revision: 22.4584
+  tables: ["state_generation_mix_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T15:00"
+  stands_until: "2027-10-29"
+  how: "eia:US net_generation_hydro_mwh, 2025-12-01 over 2024-12-01, less one"
+- id: v46
+  group: revised
+  asker: investor
+  question: "In June 2025, solar generation at power plants in Texas equaled what percentage of its wind generation?"
+  expected: [57.619]
+  text: []
+  unit: "pct"
+  tolerance: 0.288
+  before_revision: 52.2374
+  tables: ["state_generation_mix_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T15:00"
+  stands_until: "2028-04-28"
+  how: "eia:TX net_generation_solar_mwh over net_generation_wind_mwh, 2025-06-01"
+- id: v47
+  group: revised
+  asker: trader
+  question: "What was the WTI spot price at Cushing on 14 October 2026?"
+  expected: [96.34]
+  text: []
+  unit: "USD/bbl"
+  tolerance: 0.482
+  before_revision: 101.91
+  tables: ["eia_fuel_spot_prices"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-17T15:20"
+  stands_until: "2030-09-27"
+  how: "eia:wti_cushing"
+- id: v48
+  group: revised
+  asker: trader
+  question: "What was the average price of LNG exported from Elba Island in April 2026, in dollars per thousand cubic feet?"
+  expected: [6.59]
+  text: []
+  unit: "USD/Mcf"
+  tolerance: 0.033
+  before_revision: 3.83
+  tables: ["eia_lng_exports_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-14T15:14"
+  stands_until: "2039-05-14"
+  how: "eia:NGM_EPG0_PNG_YELBA-Z00_DMCF export_price"
+- id: v49
+  group: revised
+  asker: trader
+  question: "How many terawatt-hours did Alabama generate from natural gas in January 2025?"
+  expected: [6.39506]
+  text: []
+  unit: "TWh"
+  tolerance: 0.032
+  before_revision: 6.10839
+  tables: ["state_generation_mix_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-11-28T15:00"
+  stands_until: "2027-11-29"
+  how: "eia:AL net_generation_natural_gas_mwh"
+- id: v50
+  group: revised
+  asker: investor
+  question: "How many trillion Btu of petroleum did US industry consume in November 2025?"
+  expected: [713.491]
+  text: []
+  unit: "TBtu"
+  tolerance: 3.57
+  before_revision: 690.582
+  tables: ["eia_sector_energy_consumption_monthly"]
+  publishers: ["EIA"]
+  license: public
+  retrieved: "2026-12-03T15:13"
+  stands_until: "2028-02-02"
+  how: "eia:PAICBUS energy_consumption"

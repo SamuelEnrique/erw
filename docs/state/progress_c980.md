@@ -8,7 +8,7 @@ are subagents of this session. This window lands nothing: each finished part is 
 **If this window stops here:** take the worktree `erw-c980` (or make it again from `origin/wip/c980-map-load`) and go on
 with the first part below not marked done. **Samuel's Christmas pick comes first**: look for it on
 `docs/reviews/review-2026-12-22-christmas.md` (this branch and main) or in a message; then the 10-second film (motion from the
-first frame), square and 9:16, and a thumbnail. Until then go on with F.
+first frame), square and 9:16, and a thumbnail. Until then go on with H.
 
 | Part | State |
 |---|---|
@@ -18,9 +18,9 @@ first frame), square and 9:16, and a thumbnail. Until then go on with F.
 | C. The skeptical read of the large-load table | done: 18 rows mended, one added, written under the data lock at 22:13 UTC |
 | D. The 19 parents that name no figure | done: seven have a public figure |
 | E. What "where can a gigawatt go" needs | done: in landing row C980-2 |
-| F. The benchmark, 150 questions, `docs/benchmark/` | started: tables profiled, revisions found; no question written |
-| G. The ERW connector, a local MCP server outside `site/` | not started |
-| H. Twelve January posts, `docs/reviews/review-2026-12-22-posts.md` | not started |
+| F. The benchmark, 150 questions, `docs/benchmark/` | done (C980-5): 150 keys, all agreed by a second reader; no model asked |
+| G. The ERW connector, `connector/` | first version done (C980-6): four tools, 16 tests, ten benchmark questions answered |
+| H. Twelve January posts, `docs/reviews/review-2026-12-22-posts.md` | started: state maps computed in `runs/c980/h1.py` to `h3.py`; no reader asked yet |
 
 ## State, newest first
 
@@ -43,3 +43,7 @@ first frame), square and 9:16, and a thumbnail. Until then go on with F.
   Neither idea of the brief was plain to the readers; the third map is how much later the morning climb comes on Christmas
   than on a working day of the same temperature. Five draws of three readers. Scripts in `docs/state/c980/christmas/`.
   Found on the way: `eia930_region_hourly` has no demand for CAR, NW, SE and SW, and little for MIDW (landing row C980-1).
+
+**Session 32006, 22 December, 11:27 UTC (parts F and G).** The benchmark's 150 keys were built, read again by three fresh
+readers and, where a word or key changed, by a fourth. The connector answers ten of them over standard input and output.
+Neither has been put before a model (model spend USD 0).
