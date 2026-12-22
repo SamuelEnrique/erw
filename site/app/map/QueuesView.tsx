@@ -11,11 +11,14 @@ import { SourceLine, Tip, ToolHeader, ToolTable } from "@/components/tool/ToolPa
 import { LICENSE_NEEDED, licenseHeldGrid } from "@/lib/license";
 import { HOURLY, attempt, rest } from "@/lib/supabase";
 import { QueueCharts } from "./QueueCharts";
+import { NOT_HELD as EXPLORER } from "@/lib/explore/interconnection";
 
 export const QUEUE_TABLE = "iso_queue_statistics";
 const METHOD = "/data/methods/energy_projects";
 export const QUEUE_ISOS: [string, string][] = [["caiso", "CAISO"], ["ercot", "ERCOT"], ["nyiso", "NYISO"], ["miso", "MISO"], ["spp", "SPP"], ["isone", "ISO-NE"]];
 const NOT_HELD: Record<string, string> = {
+  // session 30047 (row C990-51): California's 2022 and 2023 fell from hundreds to a handful with no word on why; the explorer's sentence
+  caiso: EXPLORER.caiso,
   // session 10216 (the map audit, finding 1), and chain 795 (29 November 2026): ERCOT's "Operating" is read by the day of
   // approval to synchronize in every pull (warehouse/derived/queue_statistics.py, OPERATION_BY_DAY)
   ercot: "ERCOT's report lists active and completed positions only, so no withdrawn count and no withdrawal rate are held. Its \"Operating\" is the positions ERCOT approved to synchronize, by the day its report gives; a position with a signed interconnection agreement and no such day is still waiting. Approval to synchronize is not yet commercial operation.",

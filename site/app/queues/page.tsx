@@ -9,7 +9,7 @@ import connectJson from "@/data/siting/connect.json";
 import { DecisionsBlock } from "@/components/tool/DecisionsBlock";
 import { toRight } from "@/lib/timeaxis";
 import { QUEUES_DECISIONS } from "@/lib/decisions";
-import { GRIDS, TABLE, TECHS, choices, href, noneWithdrawn, onYears, outcome, peakActive, queueOf, two, viewOf, whole, withdrawnOf, yearsOf, type Grid, type QueueFile, type Tech, type View } from "@/lib/queues";
+import { GRIDS, TABLE, TECHS, choices, href, newestWait, noneWithdrawn, onYears, outcome, peakActive, queueOf, two, viewOf, whole, withdrawnOf, yearsOf, type Grid, type QueueFile, type Tech, type View } from "@/lib/queues";
 // Session 7545 (chain 304, part C: the read, docs/reviews/queues-read-2026-11-16.md): every grid for the chosen
 // technology side by side (row 1), the one operation year written when it is the only one (row 2), the share withdrawn
 // of a view the file labels no withdrawn request with said on the figure (row 3), each year entered as counts (row 5),
@@ -184,6 +184,7 @@ export default async function Queues({ searchParams }: { searchParams: Promise<R
   const item = (on: boolean) => `no-underline ${on ? "font-semibold text-accent" : "text-ink hover:text-accent"}`;
   const [p0, p1] = file.past;
   const peak = view ? peakActive(view) : null;
+  const nw = view ? newestWait(view, file.last_year) : null;
   const share = (v: number | undefined, k: string) => (v === undefined ? NOT : <N k={k}>{two(v)}</N>);
   const kinds = TECHS.filter((t) => t.slug !== "all").map((t) => ({ t, v: viewOf(file, grid.slug, t.slug) }));
 
@@ -220,7 +221,9 @@ export default async function Queues({ searchParams }: { searchParams: Promise<R
                   ? <>Of the <N k="past_requests">{whole(w.past_requests)}</N> that entered from {p0} to {p1}, <N k="past_operating_share_pct">{two(w.past_operating_share_pct)}</N> percent reached operation and <N k="past_withdrawn_share_pct">{two(w.past_withdrawn_share_pct!)}</N> percent were withdrawn.</>
                   : <>Only <N k="past_requests">{whole(w.past_requests)}</N> entered from {p0} to {p1}: too few for a share.</>}{" "}
                 {w.median_years_to_operation !== undefined
-                  ? <>Those that were built took a median of <N k="median_years_to_operation">{two(w.median_years_to_operation)}</N> years from request to operation.</>
+                  ? nw
+                    ? <span data-newest-wait={nw.year}>Those that began operating in {nw.year} took a median of <N k={`on|${nw.year}|on_median_years_to_operation`}>{two(nw.on_median_years_to_operation)}</N> years from request to operation, over <N k={`on|${nw.year}|on_requests_dated`}>{whole(nw.on_requests_dated)}</N> dated requests (<N k="median_years_to_operation">{two(w.median_years_to_operation)}</N> years over every year held).</span>
+                    : <>Those that were built took a median of <N k="median_years_to_operation">{two(w.median_years_to_operation)}</N> years from request to operation.</>
                   : <>The file dates too few of those that were built to give a median wait.</>}
               </p>
               <HeadlineRow>
@@ -230,8 +233,8 @@ export default async function Queues({ searchParams }: { searchParams: Promise<R
                   note={w.past_operating_share_pct !== undefined ? <>Of <N k="head|past_requests">{whole(w.past_requests)}</N> requests. By capacity: {share(w.past_mw_operating_share_pct, "head|operating_mw")} percent of <N k="head|past_mw">{whole(w.past_mw)}</N> MW.</> : <>Fewer than {file.min_share} requests entered in those years: no share is given.</>} />
                 <HeadlineNumber label="Withdrawn" value={<Withdrawn v={view} k="head|withdrawn" grid={grid} tech={tech} />} unit={w.past_withdrawn_share_pct !== undefined ? "percent" : undefined}
                   note={w.past_withdrawn_share_pct !== undefined ? <>By capacity: {share(w.past_mw_withdrawn_share_pct, "head|withdrawn_mw")} percent. Still active or suspended: {share(w.past_open_share_pct, "head|open")} percent of the requests.</> : null} />
-                <HeadlineNumber label="Request to operation" value={w.median_years_to_operation === undefined ? notMedian(grid.slug) : share(w.median_years_to_operation, "head|median")} unit={w.median_years_to_operation !== undefined ? "years, median" : undefined}
-                  note={<>Over <N k="head|dated">{whole(w.years_to_operation_n)}</N> of the <N k="head|operating_requests">{whole(w.operating_requests)}</N> requests that reached operation: the ones with both dates.
+                <HeadlineNumber label={`Request to operation, ${nw ? `began operating in ${nw.year}` : "every year held"}`} value={nw ? <N k={`on|${nw.year}|on_median_years_to_operation`}>{two(nw.on_median_years_to_operation)}</N> : w.median_years_to_operation === undefined ? notMedian(grid.slug) : share(w.median_years_to_operation, "head|median")} unit={w.median_years_to_operation !== undefined ? "years, median" : undefined}
+                  note={<>{nw ? <>Over every year held: <N k="head|median">{two(w.median_years_to_operation!)}</N> years, median. </> : null}Over <N k="head|dated">{whole(w.years_to_operation_n)}</N> of the <N k="head|operating_requests">{whole(w.operating_requests)}</N> requests that reached operation: the ones with both dates.
                     {/* session 7630 (entry 92, decided by chain 795 on 29 November 2026): the requests that reached operation in the last three
                         operation years, as the All grids tab counts them (data/siting/connect.json) */}
                     {(() => { const r = recentWait(grid.slug, tech.slug); return r ? <span data-recent-wait={grid.slug}> Of those that reached operation in {CONNECT.from} to {CONNECT.to}: <strong>{(r.median / 12).toFixed(2)}</strong> years, median, over {whole(r.n)} requests, the figure the All grids tab draws ({r.median.toFixed(1)} months).</span> : null; })()}</>} />
