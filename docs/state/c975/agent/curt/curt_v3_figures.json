@@ -2353,22 +2353,6 @@
    }
   },
   {
-   "name": "brk",
-   "figure": "353",
-   "what": "price paid per kW of the wind farm, USD",
-   "how": "1000*a/b",
-   "in": {
-    "a": [
-     53.0,
-     "S114"
-    ],
-    "b": [
-     150,
-     "S114"
-    ]
-   }
-  },
-  {
    "name": "rent",
    "figure": "105.3",
    "what": "base rent a year, USD million",
@@ -2568,45 +2552,6 @@
     "b": [
      23,
      "S41"
-    ]
-   }
-  },
-  {
-   "name": "hsl",
-   "figure": "1,892,197",
-   "what": "ERCOT wind and solar output below the plants' limits, October and November 2026, MWh",
-   "how": "a+b+d+e",
-   "in": {
-    "a": [
-     "hsolar",
-     "2026-10"
-    ],
-    "b": [
-     "hsolar",
-     "2026-11"
-    ],
-    "d": [
-     "hwind",
-     "2026-10"
-    ],
-    "e": [
-     "hwind",
-     "2026-11"
-    ]
-   }
-  },
-  {
-   "name": "con",
-   "figure": "483,717",
-   "what": "CAISO's cut in the same two months, MWh",
-   "how": "a+b",
-   "in": {
-    "a": [
-     "cm",
-     "2026-10"
-    ],
-    "b": [
-     "nov26"
     ]
    }
   },
@@ -3620,6 +3565,79 @@
      "S50"
     ]
    }
+  },
+  {
+   "name": "sysday",
+   "figure": "7,257",
+   "what": "cut filed as a surplus of the whole area on the average day of April and May 2026, MWh",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "amsys"
+    ],
+    "b": [
+     61,
+     "days in April and May"
+    ]
+   }
+  },
+  {
+   "name": "locday",
+   "figure": "40,431",
+   "what": "the rest of that day's cut, MWh",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "amday"
+    ],
+    "b": [
+     "sysday"
+    ]
+   }
+  },
+  {
+   "name": "listx",
+   "figure": "5.4",
+   "what": "the batteries on the federal list over that part, times",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "plmwh"
+    ],
+    "b": [
+     "sysday"
+    ]
+   }
+  },
+  {
+   "name": "n2029",
+   "figure": "4,000",
+   "what": "Buttonbush and Rexford 2, due in 2029, MWh",
+   "how": "a+b",
+   "in": {
+    "a": [
+     3200,
+     "S18"
+    ],
+    "b": [
+     800,
+     "S77"
+    ]
+   }
+  },
+  {
+   "name": "wer",
+   "figure": "50",
+   "what": "rise of the cuts avoided by real-time trade, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     "we26"
+    ],
+    "b": [
+     "we25"
+    ]
+   }
   }
  ],
  "counts": [],
@@ -3661,10 +3679,6 @@
    "why": "Searched S37, S73, S97, S98, S144 and S145 for a rate or a price of heat or power: none; the gatherer's note says the same of the docket."
   },
   {
-   "said": "The plan models a later grid with other lines, so none of this",
-   "why": "A judgement on a comparison, not a claim that a page lacks something; both sides are printed beside it."
-  },
-  {
    "said": "No figure here covers those grids",
    "why": "A statement on this report's own scope: its text was searched for the five other grid operators and holds no figure of theirs."
   },
@@ -3689,16 +3703,28 @@
    "why": "Searched the pages of the plant owners (S4, S13, S26, S50, S61, S79, S94, S166, S191) for curtail: S25 alone holds a figure."
   },
   {
-   "said": "For 2026 there is a glimpse and an estimate",
-   "why": "The tables held for ERCOT were read: iso_curtailment_monthly has no ERCOT curtailment, and T7's header calls its own figure an estimate; S105 is a yearly report on 2025; S213 gives one moment."
+   "said": "It models a later grid with other lines, so none of this",
+   "why": "A judgement on a comparison, not a claim that a page lacks something; both sides are printed beside it."
   },
   {
-   "said": "None found in the twelve months",
-   "why": "Intersect's plants outside the sale: S142 is the one page held on them and it names no round."
+   "said": "For 2026 there is one glimpse",
+   "why": "The tables held for ERCOT were read: iso_curtailment_monthly has no ERCOT curtailment, and T7's header calls its own figure an estimate, so it is not shown; S105 is a yearly report on 2025; S213 gives one moment."
   },
   {
-   "said": "Rune, which computes at solar plants, gives no sum",
+   "said": "What the Kati 1 site pays at another wind farm",
+   "why": "S23, S53, S54 and S182 were searched for a price at Kati or Las Majadas: none."
+  },
+  {
+   "said": "Rune, which says it puts computers at solar plants, gives no sum",
    "why": "S206 and S207 are the pages of the company that were read; neither names a round or a sum."
+  },
+  {
+   "said": "Emerald AI, whose status its pages do not show",
+   "why": "S60, S211 and S212 were searched for private, Inc., LLC, Nasdaq and NYSE: none stands there."
+  },
+  {
+   "said": "no financial close announced",
+   "why": "S62, S63 and S66 were searched for a financial close of Willow Rock: none; the store says so to 21 December 2026."
   }
  ]
 }

@@ -404,6 +404,55 @@
    }
   },
   {
+   "date": "2026-12-10",
+   "what": "ERCOT left 373 projects, for 302.2 GW, out of Batch Zero in its conditional classification of 3 September 2026, its report of 10 December shows. A load that does not meet the criteria could be studied in a future interconnection process, depending on its compliance with ERCOT's future requirements.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "ERCOT; Public Utility Commission of Texas",
+   "sources": [
+    {
+     "url": "https://interchange.puc.texas.gov/Documents/59142_100_1708798.PDF",
+     "title": "ERCOT, Batch Zero Eligibility Verification and Audit Report, 10 December 2026, Project No. 59142",
+     "page_age": "",
+     "passages": [
+      "(3) load that has not met the eligibility criteria to be included in Batch Zero but, depending the load's compliance with future ERCOT requirements, could be studied in a future interconnection process. ... Conditional Classification (Sept. 3,2026) ... Excluded from Batch Zero 373 302.2"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 3b",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "(3) load that has not met the eligibility criteria to be included in Batch Zero but, depending the load's compliance with future ERCOT requirements, could be studied in a future interconnection process. ... Conditional Classification (Sept. 3,2026) ... Excluded from Batch Zero 373 302.2",
+   "checked": {
+    "by": "second reader, queue 3b",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-16",
+    "what": "The excluded load stood at 321.2 GW in 406 projects in ERCOT's filing of 16 December 2026.",
+    "pages": [
+     "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF"
+    ],
+    "said": "Filed Date - 2026-12-16 ... Excluded Load (321.2 GW, 406 projects)",
+    "publisher": "ERCOT, filing with the Public Utility Commission of Texas",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 3b",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-12-03",
    "what": "The Bipartisan American Affordability and Jobs Act of 2026 orders penalties for projects that leave the queue of a regional grid organization late, and a fee known in advance. Section 2106 has the Federal Energy Regulatory Commission (FERC) issue a rule within 18 months. Each organization is then to publish a fixed fee per megawatt for each planned connection point, study projects with a single decision point and security that is not refunded, and charge those that withdraw once their full cost is known enough to deter speculative projects. The new process must be filed within two years of the act. FERC may find that an organization's present process already complies.",
    "kind": "law, tax guidance or tariff",
@@ -889,6 +938,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, queue 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10-23",
+   "what": "GridTracker counted 8.00 GW of withdrawals in 38 projects in its issue of 23 October 2026, for early October.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "GridTracker",
+   "sources": [
+    {
+     "url": "https://newsletter.interconnection.fyi/p/queue-update-nyisos-new-cluster-a",
+     "title": "Queue Update, 23 October 2026",
+     "page_age": "",
+     "passages": [
+      "Oct 23, 2026 ... Withdrawals: 8.00 GW (38 projects) ... about 8 GW withdrew in early October"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 3b",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Oct 23, 2026 ... Withdrawals: 8.00 GW (38 projects) ... about 8 GW withdrew in early October",
+   "checked": {
+    "by": "second reader, queue 3b",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-05",
+    "what": "GridTracker's issue of 5 November 2026 gives 16 GW of withdrawals for the period before 17 October.",
+    "pages": [
+     "https://newsletter.interconnection.fyi/p/queue-update-25-gw-withdraws-from"
+    ],
+    "said": "Nov 05, 2026 ... about 36 GW withdrew between October 17 and 30 ... In the prior period, we saw 43 GW of additions and 16 GW of withdrawals",
+    "publisher": "GridTracker (Interconnection.fyi)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 3b",
      "day": "2026-12-22"
     }
    }
@@ -2553,6 +2651,43 @@
      "by": "second reader, queue 3",
      "day": "2026-12-22"
     }
+   }
+  },
+  {
+   "date": "2026-06-17",
+   "what": "Invenergy agreed with the Interior Department to end four offshore wind leases, in the New York Bight, off central California and in the Gulf of Maine, totaling USD 765 million. It is to redirect that amount towards other domestic energy sources, among them gas-fired power plants in five Midwestern states and geothermal projects in the West.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "US Department of the Interior; Invenergy",
+   "sources": [
+    {
+     "url": "https://www.doi.gov/node/67131",
+     "title": "Interior Announces New Energy Agreement to Strengthen American Energy Security and Lower Costs",
+     "page_age": "",
+     "passages": [
+      "06/17/2026 ... Invenergy will voluntarily terminate its affiliates' four offshore wind leases located in the New York Bight, Central Coast of California and the Gulf of Maine totaling $765 million, and redirect that amount towards other domestic energy sources with the demonstrated capability to deliver reliable, affordable power, including the development of natural gas-fired power plants in Indiana, Wisconsin, Iowa, Kansas, and Missouri and geothermal power generation projects in the Western U.S."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 3b",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "06/17/2026 ... Invenergy will voluntarily terminate its affiliates' four offshore wind leases located in the New York Bight, Central Coast of California and the Gulf of Maine totaling $765 million, and redirect that amount towards other domestic energy sources with the demonstrated capability to deliver reliable, affordable power, including the development of natural gas-fired power plants in Indiana, Wisconsin, Iowa, Kansas, and Missouri and geothermal power generation projects in the Western U.S.",
+   "checked": {
+    "by": "second reader, queue 3b",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "not known"
    }
   },
   {
@@ -4325,6 +4460,7 @@
  ],
  "passes": [],
  "gaps": [
+  "2026-06-17 Invenergy agreed with the Interior Department to end four: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): PJM's Cycle 01 removals are told as a mailing date, not as removals FERC upheld. (queue_try3 a)",
   "missing or stale (a reader's lead): PJM's removals and FERC's Oklo ruling are told only as a notice date. (queue_try3 b)",
   "missing or stale (a reader's lead): FERC's 2026 action on large-load interconnection is missing. (queue_try3 b)",
