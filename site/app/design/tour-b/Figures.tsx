@@ -10,7 +10,7 @@ export function Figures({ tour }: { tour: TourStop[] }) {
   const S = tour.map((t, i) => ({ ...t, n: i + 1 })).filter((t) => t.fig), N = S.length * PER, box = useRef<HTMLDivElement>(null), run = useRun(box, N, 9700), k = Math.min(S.length - 1, Math.floor(run.at / PER)), t = S[k], minutes = Math.round(tour.reduce((s, x) => s + x.seconds, 0) / 60);
   return (
     <div ref={box}>
-      <div className="border-t border-ink pt-5" style={{ minHeight: 236 }}>
+      <div style={{ minHeight: 216 }}>
         <p className="m-0 text-sm text-muted">Stop {t.n} of {tour.length}: <strong className="text-ink">{t.title}</strong></p>
         <p className="m-0 mt-2 font-serif font-semibold tabular-nums text-accent" style={{ fontSize: "clamp(40px, 7.4vw, 96px)", lineHeight: 1.04, maxWidth: "none" }}>{t.fig}</p>
         <p className="m-0 mt-3 font-serif font-semibold leading-snug" style={{ fontSize: "clamp(20px, 2vw, 26px)", maxWidth: "56ch" }}>{t.says}</p></div>

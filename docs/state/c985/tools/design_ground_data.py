@@ -3,7 +3,8 @@
     python docs/state/c985/tools/design_ground_data.py [out folder]
 
   sun, wind  site/data/resources/layers: solar_ghi_0p2 and wind_speed_100m_0p2, both on one 0.4 degree grid (each cell the mean of the cells of the site's own
-             0.2 degree layer that are in it and held). The laboratory's notice is kept with its figures, as its terms ask.
+             0.2 degree layer that are in it and held). The layers reach over the Great Lakes and some coast: a cell counts only when its middle is on
+             land, by the outline of the states in us-atlas (site/node_modules/us-atlas/states-10m.json, the Census Bureau's). The laboratory's notice is kept with its figures, as its terms ask.
   ask        site/data/grid_ask_examples.json: ERCOT's stored answers, each graded right in a recorded run; no model is called. Beside each, the rows of the table
              the answer names, read again from the live set with the public key, and the figure worked out again from them: the script stops if one no longer agrees.
 Writes ground.json and askrows.json.
@@ -27,6 +28,23 @@ man = {l["id"]: l for l in load("resources", "manifest.json")["layers"]}
 for k in ("wind_speed_100m", "solar_ghi"): print(k, {q: man[k][q] for q in man[k] if q in ("title", "unit", "period", "what", "note", "credit", "vintage", "source")})
 sun, notice = grid("solar_ghi_0p2"); wind, _ = grid("wind_speed_100m_0p2")
 land = [i for i, x in enumerate(sun) if x is not None and wind[i] is not None]; print("cells with both", len(land), "sun", min(sun[i] for i in land), max(sun[i] for i in land), "wind", min(wind[i] for i in land), max(wind[i] for i in land))
+atlas = json.load(open(os.path.join(ROOT, "site", "node_modules", "us-atlas", "states-10m.json"), encoding="utf-8")); (kx, ky), (tx, ty) = atlas["transform"]["scale"], atlas["transform"]["translate"]; arcs = []
+for a in atlas["arcs"]:
+    x = y = 0; pts = []
+    for dx, dy in a: x += dx; y += dy; pts.append((x * kx + tx, y * ky + ty))
+    arcs.append(pts)
+rings = []
+for s in atlas["objects"]["states"]["geometries"]:
+    if s["id"] in ("02", "15", "60", "66", "69", "72", "78"): continue
+    for poly in (s["arcs"] if s["type"] == "MultiPolygon" else [s["arcs"]]):
+        for r in poly: rings.append([p for i in r for p in (arcs[i] if i >= 0 else arcs[~i][::-1])])
+def onland(lon, lat):
+    odd = False
+    for r in rings:
+        for (x1, y1), (x2, y2) in zip(r, r[1:]):
+            if (y1 > lat) != (y2 > lat) and lon < x1 + (lat - y1) * (x2 - x1) / (y2 - y1): odd = not odd
+    return odd
+dry = {i for i in land if onland(W + (i % COLS + 0.5) * C, N - (i // COLS + 0.5) * C)}; print("on land", len(dry), "water or beyond the coast left out", len(land) - len(dry)); wind = [x if i in dry else None for i, x in enumerate(wind)]
 sun = [x if wind[i] is not None else None for i, x in enumerate(sun)]; wind = [x if sun[i] is not None else None for i, x in enumerate(wind)]
 f = os.path.join(OUT, "ground.json"); json.dump({"_about": "Written by docs/state/c985/tools/design_ground_data.py", "west": W, "north": N, "cell": C, "cols": COLS, "rows": ROWS, "sun": sun, "wind": wind, "notice": notice}, open(f, "w", encoding="utf-8", newline="\n"), separators=(",", ":"), ensure_ascii=False); print("ground", os.path.getsize(f))
 

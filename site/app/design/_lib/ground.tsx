@@ -18,6 +18,6 @@ export function Lit({ g, color, say, line }: { g: Ground; color: (i: number) => 
   });
   return (
     <div className="relative w-full" style={{ aspectRatio: `${g.cols * NARROW} / ${g.rows}` }}><canvas ref={ref} width={1168} height={Math.round((1168 * g.rows) / (g.cols * NARROW))} role="img" aria-label={say} className="absolute inset-0 h-full w-full" />
-      {TOWN.map(([n, a, o]) => <span key={n} aria-hidden="true" className="absolute hidden text-xs font-semibold sm:block" style={{ left: `${(100 * (o - g.west)) / (g.cols * g.cell)}%`, top: `${(100 * (g.north - a)) / (g.rows * g.cell)}%`, transform: "translate(-50%, -50%)", textShadow: "0 0 3px #FFFFFF, 0 0 3px #FFFFFF, 0 0 3px #FFFFFF, 0 0 3px #FFFFFF" }}>{n}</span>)}</div>
+      {TOWN.map(([n, a, o]) => <span key={n} aria-hidden="true" className="absolute hidden text-xs font-semibold sm:block" style={{ left: `${(100 * (o - g.west)) / (g.cols * g.cell)}%`, top: `${(100 * (g.north - a)) / (g.rows * g.cell)}%`, transform: "translate(-50%, -50%)", background: "#FFFFFF", padding: "0 4px" }}>{n}</span>)}</div>
   );
 }
