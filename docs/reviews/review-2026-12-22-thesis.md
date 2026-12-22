@@ -2,7 +2,7 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-## Which reports can carry ERW's name on 4 January (kept current; last written 23:05 UTC, 22 December)
+## Which reports can carry ERW's name on 4 January (kept current; last written 23:14 UTC, 22 December)
 
 **The course now is chain 995's, on your word of 22 December.** An agent writes the report from the checked store and our tables, two
 fresh readers judge it, each alone, and an editor who has first read as the next reader will mends it. It goes round until both give 8,
@@ -16,14 +16,14 @@ or four versions have been read. Every version and verdict is kept in `docs/stat
 | Home solar | 6, 6 | 8, 7; 7, 7 (chain 995) | Not at your bar. Every reader would show it |
 | EV fast charging | 6, 6 | 7, 7 (chain 995) | Not at your bar. Every reader would show it |
 | Geothermal | 7, 6 | 7, 7 (chain 995) | Not at your bar. Every reader would show it |
-| Uranium | 7, 6 | 6.5, 6.5; 7, 7.5 | Not at your bar. Both readers of version 2 would show it, and neither found a wrong figure. Missing: Cameco's agreement to buy all the output of one planned plant. Two sums the press reports are left out under your rule on primary pages. Version 3 is with its two readers |
+| Uranium | 7, 6 | 6.5, 6.5; 7, 7.5; 7.5, 7.5 | Not at your bar. Both readers of version 3 would show it, with no blocking fault. One buyer stands beside the wrong plant, and the overcapacity finding holds need still at 2025. Two sums the press reports are left out under your rule on primary pages (question 5). Version 4, the last, under way |
 | Renewable gas | 7, 7 | 6.5, 6.5; 6.5, 7.5 | Not at your bar. One reader of two would show it. The other stopped at EIA's vehicle gas for 2025: our table, read in October, held 53.1 billion cubic feet and EIA now says 64.8 (table read again since). Missing: EPA's own count of the credits that turned valid in 2026. Version 3 under way |
 | Time to connect | 7, 6 | 6.5, 6.5; 7.5, 7.5 | Not at your bar. Both readers of version 2 would show it. Missing: two rounds of 8 October (Voltus, VEIR) and the Texas allowance above which a new plant pays for its own connection. Version 3 under way |
 | Curtailment | 6, 6 | 6.5, 6.5; 6.5, 6.5 | Not yet: the figures hold, but a first-page claim on where the year's money went leaves out Crusoe's USD 3.9 billion, which its own table lists. Version 3 under way |
 | Queue withdrawals | 6, 6 | 6.5, 7.5; 7.5, 7.5 | Not at your bar. Both readers of version 2 would show it, and neither found a wrong status or round. Missing: that exits have slowed since June, and the federal orders of June on large loads. Version 3 under way |
 | Crude exports | 7, 6 | 6, 6.5; 7.5, 7 | Not at your bar. Both readers of version 2 would show it. Missing: the rise of imports from Venezuela, and the government's own forecast of when the reserve's oil comes back. Version 3 under way |
-| US diesel exports (new) | never seen | version 1 is written; the claims reader found 24 to mend, being mended | Not yet read |
-| US coal plants kept open (new) | never seen | version 1 is being written | Not yet read |
+| US diesel exports (new) | never seen | 7, 6.5 | Not yet. One reader of two would show it. No wrong figure or status; it twice says a page gives no date or cause when the page does, and leaves out that world diesel exports recovered in October. Version 2 under way |
+| US coal plants kept open (new) | never seen | version 1 is written and being mended: our table of plant output now runs to October, and Campbell's fall is 37%, not the 53% to July | Not yet read |
 
 - **What the first twelve readings say.** Hardly a figure was wrong. The points went on what the store did not hold (a law of December, a court ruling, a
   young company, a record price) and on what a figure means (the wrong base, unlike margins). Chain 995's first versions stood at 7 to 8, these at 6 to 7.5.
@@ -37,8 +37,8 @@ or four versions have been read. Every version and verdict is kept in `docs/stat
 - **Web searches are the limit now.** This window's allowance (1,000, then about 100 an hour) ran out at about 22:33 UTC. A reader uses about 30. When it is refused
   they open pages directly, which finds less. A pair of 8s counts here only if both readers could search.
 - **Our own tables can be the fault.** The gas figure above was right when we read it and old when the reader looked. The course now names every table a
-  report uses that was last read over 40 days ago. Of the seven reports, three use such tables, five tables in all: four are yearly, and EIA has taken the fifth, uranium
-  output by quarter, off its site while it reviews the data "for inconsistencies".
+  report uses that was last read over 40 days ago. It named five in three older reports (four yearly, and uranium
+  output by quarter, which EIA has taken off its site while it reviews the data "for inconsistencies") and six in coal's. Reading coal's again changed one of its main findings.
 - **"Four passes" is read as four versions**, each judged by two fresh readers. Say so if you meant four mends after the first.
 - **The two new niches were picked by a rule:** the largest subjects in our own news of the last year that no list covers and that have
   current US figures. Hydrogen came next and has no current series.
