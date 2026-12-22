@@ -2772,7 +2772,7 @@
   },
   {
    "date": "2026-10-16",
-   "what": "Silex Systems, which owns 51% of Global Laser Enrichment, put the long-term contract price of enrichment at about USD 180 per SWU.",
+   "what": "Silex Systems, which owns 51% of Global Laser Enrichment, put the long-term contract price of enrichment at about USD 180 per SWU, to reckon what the planned Paducah plant might sell. It calls the sales an estimate. The chart of price trends in the same presentation credits UxC, a price publisher.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "Silex Systems",
@@ -2782,13 +2782,13 @@
      "title": "Silex Systems, annual general meeting presentation of 16 October 2026",
      "page_age": "",
      "passages": [
-      "2026 Annual General Meeting 16 October 2026 ... Equity interest in GLE - currently at 51% ... At today's long-term SWU price of US ~$180/SWU"
+      "2026 Annual General Meeting 16 October 2026 ... Equity interest in GLE - currently at 51% ... At today’s long-term SWU price of US ~$180/SWU ... All estimates are subject to technology maturation outcomes, market conditions including market pricing ... Favourable Nuclear Fuel Market Price Trends ... Source: UxC"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, uranium_v14",
+      "by": "second reader, uranium 4p",
       "day": "2026-12-22"
      }
     }
@@ -2798,9 +2798,9 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "2026 Annual General Meeting 16 October 2026 ... Equity interest in GLE - currently at 51% ... At today's long-term SWU price of US ~$180/SWU",
+   "said": "2026 Annual General Meeting 16 October 2026 ... Equity interest in GLE - currently at 51% ... At today’s long-term SWU price of US ~$180/SWU ... All estimates are subject to technology maturation outcomes, market conditions including market pricing ... Favourable Nuclear Fuel Market Price Trends ... Source: UxC",
    "checked": {
-    "by": "second reader, uranium_v14",
+    "by": "second reader, uranium 4p",
     "day": "2026-12-22"
    },
    "state": {
@@ -2814,7 +2814,7 @@
     "publisher": "Centrus Energy (SEC filing)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v14",
+     "by": "second reader, uranium 4p",
      "day": "2026-12-22"
     }
    }
@@ -2883,37 +2883,37 @@
       "October 15, 2026 ... has signed a Heads of Agreement (the \"Agreement\") with the Nuclear Energy Corporation of South Africa SOC Limited (\"Necsa\"). The Agreement establishes a binding commercial framework for a joint venture between QLE and Necsa ... for the production of High-Assay Low-Enriched Uranium (\"HALEU\") at Necsa's Pelindaba site in South Africa. ... QLE will hold approximately 80% of the ownership interest in the Joint Venture"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, uranium_v2",
-      "day": "2026-12-21"
+      "by": "second reader, uranium 4p",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "October 15, 2026 ... has signed a Heads of Agreement (the \"Agreement\") with the Nuclear Energy Corporation of South Africa SOC Limited (\"Necsa\"). The Agreement establishes a binding commercial framework for a joint venture between QLE and Necsa ... for the production of High-Assay Low-Enriched Uranium (\"HALEU\") at Necsa's Pelindaba site in South Africa. ... QLE will hold approximately 80% of the ownership interest in the Joint Venture",
    "checked": {
-    "by": "second reader, uranium_v2",
-    "day": "2026-12-21"
+    "by": "second reader, uranium 4p",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
     "date": "2026-11-16",
-    "what": "TerraPower has agreed to buy up to 150 metric tons of HALEU over 10 years and to lend towards the plant; none of the loan had been drawn by 30 September 2026.",
+    "what": "TerraPower has two agreements to buy the HALEU of the planned plant: one for the first cores of its Natrium reactor in Wyoming, one for up to 150 metric tons over 10 years. It has also promised a loan towards the plant, on conditions; none of it had been drawn by 30 September 2026.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1921865/000119312526463698/aspi-20260930.htm"
     ],
-    "said": "No drawdowns have been requested as of September 30, 2026. ... The long-term supply agreement is a 10-year supply agreement of up to a total of 150 metric tons",
+    "said": "conditional commitments from TerraPower ... No drawdowns have been requested as of September 30, 2026. ... have entered into two supply agreements for the HALEU expected to be produced at the Company’s uranium enrichment facility. The initial core supply agreement is intended to support the supply of the required first fuel cores for the initial loading of TerraPower’s Natrium project in Wyoming. The long-term supply agreement is a 10-year supply agreement of up to a total of 150 metric tons",
     "publisher": "ASP Isotopes (SEC filing)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v2",
-     "day": "2026-12-21"
+     "by": "second reader, uranium 4p",
+     "day": "2026-12-22"
     }
    }
   },
@@ -3572,7 +3572,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, uranium_v14",
+      "by": "second reader, uranium 4p",
       "day": "2026-12-22"
      }
     }
@@ -3584,21 +3584,21 @@
    "read": "2026-12-22",
    "said": "September 27, 2026 ... Two Production Halls (Production Halls A and B) with a production capacity of several million Separative Work Units (SWUs) ... 2027 - NRC license issuance ... 2028 - Commissioning of Production Hall A ... 2029 - Commissioning of Production Hall B",
    "checked": {
-    "by": "second reader, uranium_v14",
+    "by": "second reader, uranium 4p",
     "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
     "date": "2026-10-29",
-    "what": "The NRC estimates that its review will end in April 2028, later than the timetable assumes.",
+    "what": "The NRC accepted the application for review and estimates that it will finish in April 2028, later than the timetable assumes. It says it cannot commit now to a shorter schedule, but that its staff will look for ways to speed up parts of the review if General Matter answers fully and in time and the NRC has the staff for it.",
     "pages": [
      "https://www.nrc.gov/docs/ML2630/ML26300A017.pdf"
     ],
-    "said": "the NRC staff cannot commit at this time to a schedule shorter than the estimated April 2028 completion date.",
+    "said": "October 29, 2026 ... has determined that the application provides sufficient information to proceed with a detailed technical review ... the NRC staff cannot commit at this time to a schedule shorter than the estimated April 2028 completion date. However, provided that General Matter maintains this strong level of engagement, supplies timely and complete information, and NRC resources are available, the staff will pursue appropriate efficiencies and consider opportunities to expedite portions of the review.",
     "publisher": "US Nuclear Regulatory Commission",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v14",
+     "by": "second reader, uranium 4p",
      "day": "2026-12-22"
     }
    }

@@ -24,7 +24,7 @@ Curtailment is wind or solar power that a plant could have made and did not, bec
 | Using it on the spot | Data centers, heat for factories, hydrogen | Soluna, Crusoe, Rune, Antora, Rondo, ACES Delta |
 | Moving the demand | Homes, cars and businesses are paid or priced to use power at midday | Clean Power Alliance, Voltus, Lunar Energy, IREN |
 
-Terms a newcomer needs:
+Terms:
 
 - **Local and system.** CAISO's two causes: local, the lines nearby were full; system, the whole area had too much power.
 - **Behind the meter.** On the plant's side of the grid connection, where power that cannot leave can still be used.
@@ -164,7 +164,7 @@ For January to November 2026 as a whole the local share was 83 percent; in 2024 
 | Of the whole, filed as local | 1,478 | 79 |
 | Of the whole, filed as a surplus of the whole area | 385 | 21 |
 
-Source: [T1]. The groups of months add up to the whole; the last three rows overlap with them.
+Source: [T1]. The last three rows overlap with the months.
 
 Neither CAISO nor its market monitor divides the rise among causes. On record:
 
@@ -387,7 +387,7 @@ What it shows:
 5. **November 2026:** 301 thousand MWh [a] cut in California, against 27 thousand [a] a year before [T1].
 6. **1 May 2026:** EDAM opened with PacifiCorp [S103].
 7. **24 July and 15 October 2026:** Texas approved a second data center behind the Goodnight wind farm's meter, and a first one behind a solar plant's [S74] [S196].
-8. **27 August 2026:** CAISO's updated plan put the 2035 cut at 4,634 GWh and said Path 15 needs a further line [S59].
+8. **27 August 2026:** CAISO's updated plan put the 2035 cut at 4,634 GWh [S59].
 9. **3 August to 18 December 2026:** Texas paused new large data centers, audited them and let part of them go on [S67] [S3].
 10. **August 2026:** Texas approved two of Oncor's 765 kV lines to the Permian Basin [S71].
 11. **3 December 2026:** the federal law on permits and power lines was signed [S7].
@@ -397,7 +397,7 @@ What it shows:
 ## 10. What is not known
 
 - **What surplus power sells for elsewhere.** The one contract price found is for one wind farm. The pages of Rune, Crusoe and Antora do not say what they pay.
-- **What made California's jump.** How much belongs to SunZia, to new solar plants, to water in the Northwest or to the lines, and why November was so high.
+- **What made California's jump.** How much belongs to SunZia, new solar plants, the Northwest's water or the lines, and why November was so high.
 - **Which plants are cut, and what it costs their owners.** CAISO's count is for the whole system. Of the owners in section 6.1 only Clearway gives such a figure, and it is not split by state.
 - **Whether 2026 is a step or a peak.** Spring 2027 will be the first with SunZia and EDAM running from its start.
 - **What Texas cut before October 2026.** The market monitor's last report is on 2025, and our estimate begins in late September.
