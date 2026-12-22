@@ -76,18 +76,18 @@
     }
    ],
    "role": {
-    "value": "Develops and runs enhanced geothermal plants, chiefly Cape Station in Utah. It has 36 MW in operation, 33 MW of it the first block of Cape Station, and 466 MW under construction. It has sold 1,054 MW under binding contracts, for approximately USD 11.9 billion of contracted revenue.",
+    "value": "Develops and runs enhanced geothermal plants. It has 36 MW in operation: 33 MW (computed) at Cape Station in Utah and 3 MW at its pilot, Project Red. Another 466 MW is under construction at Cape Station. It has sold 1,054 MW under binding contracts, for approximately USD 11.9 billion of contracted revenue.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1853868/000162828026071911/exhibit991earningsrelease1.htm"
+     "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm"
     ],
-    "said": "Fervo now has 1,054 megawatts of capacity under binding power purchase agreements, representing approximately $11.9 billion in contracted revenue ... On September 30, Fervo declared commercial operation for GeoBlock 1 ... This is the first of three 33-megawatt GeoBlocks that make up Cape Station Phase I ... Capacity in operation reached 36 megawatts, up from 3 megawatts at the end of Q2, while capacity under construction now stands at 466 megawatts, encompassing GeoBlocks 2 through 11.",
+    "said": "As of September 30, 2026, we had signed 1,054 megawatts of binding power purchase agreements ... representing approximately $11.9 billion in potential revenue backlog ... Operating: 36 megawatts are currently online and generating power, including 3 megawatts relating to our pilot project, Project Red. ... Under Construction: 466 megawatts are currently in construction at Cape Station",
     "publisher": "Fervo Energy (SEC filing)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, geo_v6",
+     "by": "second reader, geo_v22",
      "day": "2026-12-22"
     },
-    "as_of": "2026-11-09"
+    "as_of": "2026-11-10"
    }
   },
   {
@@ -602,22 +602,22 @@
     "as": "investors"
    },
    "round": {
-    "value": "new financing (dated by the news page of its investor ClimateIC, climateic.com/news), USD 13 million",
+    "value": "Series B, not disclosed",
     "pages": [
-     "https://www.xgsenergy.com/xgs-energy-secures-additional-13-million-to-accelerate/"
+     "https://www.clear-sky.com/about/spring-2026-newsletter/"
     ],
-    "said": "XGS Energy has secured $13 million in new financing from Aligned Climate Capital, ClearSky, ClimateIC, and WovenEarth Ventures to accelerate its next-generation geothermal power projects across the Western U.S.",
-    "publisher": "XGS Energy",
+    "said": "In February 2026, ClearSky Fund IV co-led XGS Energy‘s Series B financing round.",
+    "publisher": "ClearSky (investor)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, geo_v2",
+     "by": "second reader, geo_v22",
      "day": "2026-12-22"
     },
-    "date": "2025-03",
-    "kind": "new financing (dated by the news page of its investor ClimateIC, climateic.com/news)",
-    "amount": "USD 13 million",
-    "investors": "Aligned Climate Capital, ClearSky, ClimateIC and WovenEarth Ventures",
-    "class": "investment"
+    "date": "2026-02",
+    "kind": "Series B",
+    "amount": "not disclosed",
+    "investors": "ClearSky Fund IV (co-led)",
+    "class": "equity round"
    },
    "gaps": [],
    "leads": [

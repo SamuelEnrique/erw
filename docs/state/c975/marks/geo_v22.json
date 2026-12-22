@@ -1,0 +1,54 @@
+{
+ "by": "second reader, geo v22",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.round": {
+   "mark": "right",
+   "why": "The page gives no amount and does not name the other co-lead."
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": "Figures are as of 30 September 2026, in the filing of 10 November 2026."
+  },
+  "e1": {
+   "mark": "right",
+   "why": "The page is silent on the amount."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": "Still so in December 2026: a page of 17 December says an exploration well is being drilled for the project with Meta."
+  },
+  "e2": {
+   "mark": "right",
+   "why": "Both parts, the election date and the power purchase agreement are in the 8-K; both parts include capitalized interest."
+  },
+  "e2.state": {
+   "mark": "wrong",
+   "why": "The page says the financing will support approximately 400 MW in two phases, with the potential for an additional 600 MW, so 1 GW is the total only if the second part goes ahead. Right: The department says the loan will support approximately 400 MW of new capacity, with the potential for an additional 600 MW, one gigawatt in all."
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "wrong",
+   "why": "The page gives only the year 2026 for completion, not 19 August; that is the day Sage announced the facility was placed in service, after more than 120 days of operation (thinkgeoenergy.com, 20 August 2026: first electricity sold in Q2 2026; canarymedia.com, 19 August 2026: running since April). Right: On 19 August 2026 Sage Geosystems announced that its first commercial energy storage facility, of 3 MW, at San Miguel Electric Cooperative in Christine, Texas, had been placed in service."
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": "The headline supports it; the day in the event itself is marked at e4."
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": "The rent is USD 2 per acre or fraction of an acre."
+  }
+ }
+}
