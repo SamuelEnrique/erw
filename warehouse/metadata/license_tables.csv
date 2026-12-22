@@ -631,6 +631,7 @@ price_congestion_hourly,CAISO; SPP,the source registry
 price_congestion_monthly,CAISO; SPP,the source registry and the tables its header derives it from: price_congestion_hourly
 price_years_by_window,CAISO; EIA; ERCOT; NOAA NCEI; SPP,"the source registry and the tables its header derives it from: battery_stack_monthly, battery_stack_review_monthly, battery_stack_stress_daily, ercot_all_hub_prices_history, ercot_zone_prices_history, iso_dam_hub_prices, iso_hub_prices_history, iso_rtm_hub_prices, merchant_revenue_monthly"
 pse_poland_balance_15min,PSE S.A. (Polskie Sieci Elektroenergetyczne),the source registry
+queue_outcomes_annual,Berkeley Lab,the source registry and the tables its header derives it from: lbnl_interconnection_queue
 ree_spain_balance_monthly,Red Electrica (REE),the source registry
 region_weather_hourly,ERW,the source registry
 ren_portugal_balance_annual,REN (Redes Energeticas Nacionais),the source registry
