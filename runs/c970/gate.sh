@@ -10,6 +10,7 @@ cd "$ROOT" || exit 9
 mkdir -p "$OUT"; OUT=$(cd "$OUT" && pwd)      # absolute: the hand checks run from another folder
 say() { echo "$(date -u +%H:%M:%S) $*"; }
 say "acquire $WHO"
+[ "$(git -C "$WT" config --worktree core.sparseCheckout 2>/dev/null)" = true ] && { say "refused: $WT is a sparse checkout, and the gate copy would lack the same folders"; exit 8; }
 $PY "$WT/scripts/buildlock.py" acquire "$WHO"; say "lock=$?"
 release() { $PY "$WT/scripts/buildlock.py" release "$WHO"; say "release=$?"; }
 ( cd "$WT" && git fetch -q origin && git merge -q --no-edit origin/main && git push -q origin "HEAD:refs/heads/$REF" ) > "$OUT/merge.out" 2>&1
