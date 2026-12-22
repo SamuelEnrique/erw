@@ -1,0 +1,129 @@
+{
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "by": "mender after the second reader of ev_v15 (v16)",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Francis Energy",
+   "round": {
+    "date": "2026-01-14",
+    "kind": "capital for the Tesla Supercharger upgrade of its station in Norman, Oklahoma",
+    "amount": "not disclosed",
+    "investors": "GoodFinch, an asset management company",
+    "url": "https://www.okcommerce.gov/francis-energy-announces-supercharger-upgrade-at-crest-in-norman/",
+    "publisher": "Oklahoma Department of Commerce, carrying Francis Energy's release",
+    "said": "January 14, 2026 ... today announced the successful upgrade of its charging site at Crest Fresh Market in Norman, Oklahoma. GoodFinch, a leading asset management company focused on the evolution of energy markets, provided capital for the upgrade."
+   },
+   "not_found": {
+    "role": "the store's cell stands; not looked at again in this fill",
+    "status": "the store's cell stands; not looked at again in this fill",
+    "owner": "the store's cell stands; not looked at again in this fill"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "kind": "record or published count",
+   "parties": "US Department of Energy",
+   "law": false,
+   "title": "Alternative Fueling Station Counts by State",
+   "publisher": "US Department of Energy, Alternative Fuels Data Center",
+   "gap": "The Department of Energy's station table counted 82,392 publ",
+   "date": "2026-12-21",
+   "what": "The Department of Energy's station table counted 82,392 public DC fast charging ports in the US.",
+   "rank": 1,
+   "url": "https://afdc.energy.gov/stations/states",
+   "said": "Station Access Public Private Total ... Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 2,005 651 4,764 84,959 | 268,584 642 | 185,538 | 82,392 ... Data last updated: 12/21/2026",
+   "state": {
+    "is": "final",
+    "date": "2026-12-21",
+    "what": "The same table stood at 77,269 at the end of September 2026, so about five thousand one hundred ports were added in under three months.",
+    "url": "https://afdc.energy.gov/stations/states?date=2026-09-30",
+    "said": "Historical Data: You are viewing historical station counts from 9/30/2026. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,996 697 4,804 82,511 | 260,097 698 | 182,118 | 77,269",
+    "publisher": "US Department of Energy, Alternative Fuels Data Center"
+   },
+   "replaces": {
+    "date": "2026-12-21",
+    "what": "The Department of Energy's station table counted 82,392 public DC fast charging ports in the US."
+   }
+  },
+  {
+   "kind": "record or published count",
+   "parties": "US Department of Energy",
+   "law": false,
+   "title": "Alternative Fueling Station Counts by State",
+   "publisher": "US Department of Energy, Alternative Fuels Data Center",
+   "gap": "The Department of Energy's station table counted 77,269 publ",
+   "date": "2026-09-30",
+   "what": "The Department of Energy's station table counted 77,269 public DC fast charging ports in the US at the end of September 2026.",
+   "rank": 1,
+   "url": "https://afdc.energy.gov/stations/states?date=2026-09-30",
+   "said": "Historical Data: You are viewing historical station counts from 9/30/2026. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,996 697 4,804 82,511 | 260,097 698 | 182,118 | 77,269",
+   "state": {
+    "is": "final",
+    "date": "2026-09-30",
+    "what": "The same table stood at 73,060 at the end of June 2026, so about four thousand two hundred ports were added in the third quarter.",
+    "url": "https://afdc.energy.gov/stations/states?date=2026-06-30",
+    "said": "Historical Data: You are viewing historical station counts from 6/30/2026. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,998 710 4,993 80,883 | 250,928 710 | 177,139 | 73,060",
+    "publisher": "US Department of Energy, Alternative Fuels Data Center"
+   },
+   "replaces": {
+    "date": "2026-09-30",
+    "what": "The Department of Energy's station table counted 77,269 public DC fast charging ports in the US at the end of September 2026."
+   }
+  },
+  {
+   "kind": "record or published count",
+   "parties": "US Department of Energy",
+   "law": false,
+   "title": "Alternative Fueling Station Counts by State",
+   "publisher": "US Department of Energy, Alternative Fuels Data Center",
+   "gap": "The Department of Energy's station table counted 73,060 publ",
+   "date": "2026-06-30",
+   "what": "The Department of Energy's station table counted 73,060 public DC fast charging ports in the US at the end of June 2026.",
+   "rank": 2,
+   "url": "https://afdc.energy.gov/stations/states?date=2026-06-30",
+   "said": "Historical Data: You are viewing historical station counts from 6/30/2026. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,998 710 4,993 80,883 | 250,928 710 | 177,139 | 73,060",
+   "state": {
+    "is": "final",
+    "date": "2026-06-30",
+    "what": "The same table stood at 70,244 at the end of March 2026, so about two thousand eight hundred ports were added in the second quarter.",
+    "url": "https://afdc.energy.gov/stations/states?date=2026-03-31",
+    "said": "Historical Data: You are viewing historical station counts from 3/31/2026. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,980 726 4,972 78,695 | 243,090 716 | 172,110 | 70,244",
+    "publisher": "US Department of Energy, Alternative Fuels Data Center"
+   },
+   "replaces": {
+    "date": "2026-06-30",
+    "what": "The Department of Energy's station table counted 73,060 public DC fast charging ports in the US at the end of June 2026."
+   }
+  },
+  {
+   "kind": "record or published count",
+   "parties": "US Department of Energy",
+   "law": false,
+   "title": "Alternative Fueling Station Counts by State",
+   "publisher": "US Department of Energy, Alternative Fuels Data Center",
+   "gap": "",
+   "date": "2025-12-31",
+   "what": "The Department of Energy's station table counted 66,985 public DC fast charging ports in the US at the end of 2025.",
+   "rank": 1,
+   "url": "https://afdc.energy.gov/stations/states?date=2025-12-31",
+   "said": "Historical Data: You are viewing historical station counts from 12/31/2025. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,335 717 4,835 78,432 | 238,009 734 | 170,268 | 66,985",
+   "state": {
+    "is": "followed",
+    "date": "2026-09-30",
+    "what": "The same table stood at 77,269 at the end of September 2026, so a little over ten thousand ports were added in the first nine months of 2026.",
+    "url": "https://afdc.energy.gov/stations/states?date=2026-09-30",
+    "said": "Historical Data: You are viewing historical station counts from 9/30/2026. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,996 697 4,804 82,511 | 260,097 698 | 182,118 | 77,269",
+    "publisher": "US Department of Energy, Alternative Fuels Data Center"
+   }
+  }
+ ],
+ "permission": [],
+ "not_found": [
+  "A sum for GoodFinch's capital in Francis Energy, and any round of equity in Francis after Alliance Resource Partners' of 2022"
+ ]
+}

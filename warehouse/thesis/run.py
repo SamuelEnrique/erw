@@ -3085,9 +3085,12 @@ def only_confirmed(r, t, ids, log, where):
                 for sid, texts in [(i, t) for i, t in others if i in titled and gives_(t)]:
                     left = check(pool + texts)
                     if any(b not in left for b in strong):
-                        cands.append((len(left), sid, texts))
-                cands.sort(key=lambda c: c[0])
-                for _, sid, texts in cands:
+                        # (crude try 4, reader b: a loan of 17 April beside the bank's page of August, which names its first sum in passing)
+                        days_ = re.findall(rf"\b(\d{{1,2}}) ({'|'.join(MONTHS)})\b", s)
+                        on_ = all(any(re.search(rf"\b(?:{d_} {m_}|{m_} {d_})\b", str(t)) for t in texts) for d_, m_ in days_)
+                        cands.append((len(left), 0 if on_ else 1, sid, texts))
+                cands.sort(key=lambda c: c[:2])
+                for _, _, sid, texts in cands:
                     if len(added) == 2 or not bad:
                         break
                     left = check(more + texts)

@@ -1,0 +1,22 @@
+{
+ "by": "second reader, curt_v14",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "wrong",
+   "why": "The page gives a list of electric and natural gas operations (generation, gas production and storage, gas and electric lines) across the eight states together and says it serves electric and natural gas customers; it does not say the company runs power plants and power lines in eight states, and the claim leaves the gas business out."
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

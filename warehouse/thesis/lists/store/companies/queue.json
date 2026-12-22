@@ -335,41 +335,41 @@
     "publisher": "Nira Energy",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_v12",
+     "by": "second reader, queue_v13",
      "day": "2026-12-22"
     }
    },
    "owner": {
-    "value": "Energize Capital (two seats on the board)",
+    "value": "Energize Capital, which led the investment of May 2025 and took two seats on the board",
     "pages": [
-     "https://www.prnewswire.com/news-releases/nira-energy-partners-with-energize-capital-to-scale-transmission-automation-software-302467710.html"
+     "https://energizecap.com/insights/why-we-invested-in-nira-energy"
     ],
-    "said": "DENVER, May 29, 2025 /PRNewswire/ -- Nira Energy, a leader in transmission automation software, and Energize Capital, a leading climate-focused investment firm, today announced a strategic partnership to scale Nira's platform to meet rising operational demands of the transmission industry. ... As part of the partnership, Energize's Tyler Lancaster and Mark Tomasovic have joined Nira's Board of Directors",
-    "publisher": "Nira Energy",
-    "read": "2026-12-21",
+    "said": "May 29th, 2025 ... Energize Capital is proud to lead a strategic growth investment in Nira Energy ... Energize partner Tyler Lancaster and principal Mark Tomasovic will join Nira's board.",
+    "publisher": "Energize Capital, an investor in Nira Energy",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue_v13",
+     "day": "2026-12-22"
     },
     "as": "investors"
    },
    "round": {
-    "value": "Strategic partnership with Energize Capital, which took two board seats, not disclosed",
+    "value": "Strategic growth investment, not disclosed",
     "pages": [
-     "https://www.prnewswire.com/news-releases/nira-energy-partners-with-energize-capital-to-scale-transmission-automation-software-302467710.html"
+     "https://energizecap.com/insights/why-we-invested-in-nira-energy"
     ],
-    "said": "DENVER, May 29, 2025 /PRNewswire/ -- Nira Energy, a leader in transmission automation software, and Energize Capital, a leading climate-focused investment firm, today announced a strategic partnership to scale Nira's platform to meet rising operational demands of the transmission industry. ... As part of the partnership, Energize's Tyler Lancaster and Mark Tomasovic have joined Nira's Board of Directors",
-    "publisher": "Nira Energy",
-    "read": "2026-12-21",
+    "said": "May 29th, 2025 ... Energize Capital is proud to lead a strategic growth investment in Nira Energy ... Energize partner Tyler Lancaster and principal Mark Tomasovic will join Nira's board.",
+    "publisher": "Energize Capital, an investor in Nira Energy",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue_v13",
+     "day": "2026-12-22"
     },
     "date": "2025-05-29",
-    "kind": "Strategic partnership with Energize Capital, which took two board seats",
+    "kind": "Strategic growth investment",
     "amount": "not disclosed",
-    "investors": "Energize Capital",
-    "class": "investment"
+    "investors": "led by Energize Capital",
+    "class": "equity round"
    },
    "gaps": [],
    "leads": [
@@ -388,7 +388,7 @@
     "publisher": "Nira Energy",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_v12",
+     "by": "second reader, queue_v13",
      "day": "2026-12-22"
     },
     "as_of": "2026-12-21"

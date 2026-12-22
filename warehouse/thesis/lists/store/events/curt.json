@@ -1624,7 +1624,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_v13",
+      "by": "second reader, curt_v14",
       "day": "2026-12-22"
      }
     }
@@ -1636,11 +1636,23 @@
    "read": "2026-12-22",
    "said": "Austin, TX - September 16, 2026 - Jupiter Power LLC (“Jupiter Power”) today announced the closing of $1.4 billion in financing across four separate transactions, supporting ten utility-scale battery energy storage system (BESS) projects in Texas and Michigan ... The transactions include senior secured project debt, tax equity bridge loans, and an investment-grade U.S. private placement ... Closing between April and July 2026",
    "checked": {
-    "by": "second reader, curt_v13",
+    "by": "second reader, curt_v14",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "final",
+    "date": "2026-07",
+    "what": "The largest of the four, USD 536 million lent by HSBC and SMBC, pays for three more batteries in Texas: Tidwell Prairie II, Bee Branch and Barton Branch. Another, of USD 281 million, joins an issue of notes, which AB CarVal and Nuveen bought, with a letter of credit facility. ING Capital and Societe Generale lent USD 294 million, and Societe Generale and MUFG arranged USD 258 million.",
+    "pages": [
+     "https://jupiterpower.io/jupiter-power-secures-1-4-billion-in-project-financing-for-ten-utility-scale-battery-energy-storage-projects/"
+    ],
+    "said": "a $536 million senior secured facility ... This will finance the construction of three other Texas projects, Tidwell Prairie II, Bee Branch and Barton Branch. HSBC Bank US, N.A. and SMBC served as lenders. ... a $281 million senior secured note issuance and Letter of Credit Facility ... AB CarVal and Nuveen served as note purchasers ... a $294 million financing package ... ING Capital and Societe Generale served as lenders. ... a $258 million senior secured facility ... Societe Generale and MUFG served as Coordinating Lead Arrangers.",
+    "publisher": "Jupiter Power",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v14",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -4974,7 +4986,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-09-16 Jupiter Power, a battery owner based in Austin, announced: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): Bonneville's 16 March 2026 proposed decision is missing (curt_try5 a)",
   "missing or stale (a reader's lead): Record April and May 2026 curtailment is not told (curt_try5 a)",
   "missing or stale (a reader's lead): ROWE loan guarantee told only to the request, not FERC's August acceptance (curt_try5 a)",

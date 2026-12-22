@@ -1701,7 +1701,10 @@ def register(r, store, today=None, pages=None, older=False):
             who = payer_passage("\n".join(list(s.get("passages") or []) + [(pages or {}).get(s["url"], "")])) if money_event(e) else ""
             if holds and s not in holds and not who:      # a page that does not hold the event's amount is not its source
                 continue
-            if _HELD_HOST.search(host_of(s["url"])) and re.search(r"\d{3}", s["url"].split("/", 3)[-1] + " " + (s.get("title") or "")):
+            # (chain 975: a federal order kept on a grid's own site, "20260924-el26-101-000.PDF", held no figure but its day and its docket,
+            # and seven checked events of the queue and the time to connect went with it)
+            address = re.sub(r"(?i)\b20\d\d(?:[01]\d(?:[0-3]\d)?)?\b|\b(?:er|el|rm|ad)\d\d-\d+(?:-\d{3})*", " ", (s["url"].split("/", 3)[-1] + " " + (s.get("title") or "")).replace("_", " "))
+            if _HELD_HOST.search(host_of(s["url"])) and re.search(r"\d{3}", address if s.get("checked") else s["url"].split("/", 3)[-1] + " " + (s.get("title") or "")):
                 continue      # a held grid's own page whose address or title carries a figure is not made a reference
             sid = None
             if holds and s not in holds:      # chain 930: a page kept for the names of who pays alone

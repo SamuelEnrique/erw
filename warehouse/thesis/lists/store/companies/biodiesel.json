@@ -415,10 +415,10 @@
     ],
     "said": "Montana Renewables, LLC (“Montana Renewables” or “MRL”), an unrestricted subsidiary of Calumet",
     "publisher": "Calumet",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel 1",
-     "day": "2026-12-21"
+     "by": "second reader, biodiesel_v13",
+     "day": "2026-12-22"
     }
    },
    "owner": {
@@ -428,27 +428,27 @@
     ],
     "said": "Montana Renewables, LLC (“Montana Renewables” or “MRL”), an unrestricted subsidiary of Calumet",
     "publisher": "Calumet",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel 1",
-     "day": "2026-12-21"
+     "by": "second reader, biodiesel_v13",
+     "day": "2026-12-22"
     },
     "as": "owner"
    },
    "round": {
-    "value": "Exchange of preferred units held since 2022 for new units and a warrant, no new cash",
+    "value": "Exchange of preferred units held since 2022 for new units with a preferred return of 11.5% and a warrant on up to 8.0% of the common units, no new cash",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000036/clmt-20260930.htm"
     ],
-    "said": "On November 4, 2026, the Company and certain of its subsidiaries completed a recapitalization of MRHL ... the 12,500,000 preferred units of MRHL held by Warburg Pincus, were exchanged for 12,500,000 newly issued preferred units ... No cash was contributed by Warburg Pincus in connection with the transaction.",
+    "said": "the 12,500,000 preferred units of MRHL held by Warburg Pincus, were exchanged for 12,500,000 newly issued preferred units ... the right to acquire up to 8.0% of the common units of MRHL ... a preferred return based on an internal rate of return of 11.5% (increased from 8.0%) ... No cash was contributed by Warburg Pincus in connection with the transaction.",
     "publisher": "Calumet",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel_v10",
+     "by": "second reader, biodiesel_v13",
      "day": "2026-12-22"
     },
     "date": "2026-11-04",
-    "kind": "Exchange of preferred units held since 2022 for new units and a warrant",
+    "kind": "Exchange of preferred units held since 2022 for new units with a preferred return of 11.5% and a warrant on up to 8.0% of the common units",
     "amount": "no new cash",
     "investors": "Warburg Pincus",
     "class": "investment"
@@ -462,10 +462,10 @@
     ],
     "said": "The total remaining project capital spend for this expansion is $137 million, compared to the $1.2 billion megaproject contemplated in the original loan ... Montana Renewables is currently producing at a run-rate of 60 million gallons of SAF per year ... and reach approximately 200 million gallons by year-end 2028",
     "publisher": "Calumet",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel_v1",
-     "day": "2026-12-21"
+     "by": "second reader, biodiesel_v13",
+     "day": "2026-12-22"
     },
     "as_of": "2026-09-01"
    }
@@ -1276,10 +1276,10 @@
     ],
     "said": "all existing shareholders who are expanding their investment in LanzaJet’s growth and operations",
     "publisher": "LanzaJet",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel 2",
-     "day": "2026-12-21"
+     "by": "second reader, biodiesel_v13",
+     "day": "2026-12-22"
     }
    },
    "owner": {
@@ -1291,26 +1291,26 @@
     "publisher": "LanzaTech",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel_v10",
+     "by": "second reader, biodiesel_v13",
      "day": "2026-12-22"
     },
     "as": "investors"
    },
    "round": {
-    "value": "Senior secured notes, first closing, USD 10,000,000 of up to USD 25,000,000",
+    "value": "Senior secured notes, first of two closings, USD 10.0 million issued and a further USD 10.0 million committed on conditions, of up to USD 25.0 million",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1843724/000162828026066526/amci-20261014.htm"
+     "https://www.sec.gov/Archives/edgar/data/1843724/000162828026074002/lnza-20260930.htm"
     ],
-    "said": "Future Solution Investments LLC (\"FSI\"), an entity affiliated with a large existing stockholder of the Company, as purchaser and collateral agent, pursuant to which LanzaJet issued $10,000,000 aggregate principal amount of senior secured notes on the Tranche 1 Closing Date and may issue up to $25,000,000 aggregate principal amount of senior secured notes in total",
+    "said": "LanzaJet issued $10.0 million aggregate principal amount of senior secured notes (the “FSI Senior Secured Notes”) to FSI on the Tranche 1 Closing Date and may issue up to $25.0 million aggregate principal amount of FSI Senior Secured Notes in total. FSI has committed, subject to certain conditions ... to purchase an additional $10.0 million aggregate principal amount of FSI Senior Secured Notes at a subsequent closing to occur on or before December 1, 2026",
     "publisher": "LanzaTech",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel_v3",
+     "by": "second reader, biodiesel_v13",
      "day": "2026-12-22"
     },
     "date": "2026-10-14",
-    "kind": "Senior secured notes, first closing",
-    "amount": "USD 10,000,000 of up to USD 25,000,000",
+    "kind": "Senior secured notes, first of two closings",
+    "amount": "USD 10.0 million issued and a further USD 10.0 million committed on conditions, of up to USD 25.0 million",
     "investors": "Future Solution Investments",
     "class": "debt"
    },
@@ -1323,13 +1323,12 @@
     ],
     "said": "Freedom Pines Fuels is the world’s first commercial-scale alcohol-to-jet production facility, with a production capacity of 10 million gallons per year and has already produced SAF and Renewable Diesel that meet ASTM specifications.",
     "publisher": "LanzaJet",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel 2",
-     "day": "2026-12-21"
+     "by": "second reader, biodiesel_v13",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-10-15",
-    "part": "new crops and new routes to feedstock"
+    "as_of": "2026-10-15"
    }
   },
   {
@@ -1459,7 +1458,7 @@
     "publisher": "U.S. Securities and Exchange Commission (its record of the company, under the name it still files by: no ticker, and only Forms D)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel_s2",
+     "by": "second reader, biodiesel_v13",
      "day": "2026-12-22"
     }
    },
@@ -1470,30 +1469,30 @@
     ],
     "said": "Sojitz has made a strategic investment in NEXT. ... United Airlines, an existing shareholder and strategic partner",
     "publisher": "NXTClean Fuels",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel 3",
-     "day": "2026-12-21"
+     "by": "second reader, biodiesel_v13",
+     "day": "2026-12-22"
     },
     "as": "investors"
    },
    "round": {
-    "value": "Strategic investment by Sojitz, Not disclosed",
+    "value": "Promissory notes with warrants to buy common stock, USD 499,000 sold by February 2026, of USD 500,000 offered",
     "pages": [
-     "https://nxtclean.com/news-3/"
+     "https://www.sec.gov/Archives/edgar/data/1755471/000110465926017631/xslFormDX01/primary_doc.xml"
     ],
-    "said": "HOUSTON, May 30, 2023 - Sojitz Corporation and its subsidiary, Sojitz Corporation of America (“Sojitz”), and NEXT Renewable Fuels, Inc. (“NEXT”) are pleased to announce that Sojitz and NEXT have entered into a strategic relationship whereby Sojitz has made a strategic investment in NEXT.",
-    "publisher": "NXTClean Fuels",
-    "read": "2026-12-21",
+    "said": "Date of First Sale 2025-12-29 ... promissory notes + warrants to purchase common stock ... Total Offering Amount $500,000 ... Total Amount Sold $499,000 ... enter the total number of investors who already have invested in the offering: 1",
+    "publisher": "NEXT Renewable Fuels, in its filing with the U.S. Securities and Exchange Commission",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel_v1",
-     "day": "2026-12-21"
+     "by": "second reader, biodiesel_v13",
+     "day": "2026-12-22"
     },
-    "date": "2023-05-30",
-    "kind": "Strategic investment by Sojitz",
-    "amount": "Not disclosed",
-    "investors": "Sojitz",
-    "class": "equity round"
+    "date": "2025-12-29",
+    "kind": "Promissory notes with warrants to buy common stock",
+    "amount": "USD 499,000 sold by February 2026, of USD 500,000 offered",
+    "investors": "one investor, not named",
+    "class": "debt"
    },
    "gaps": [],
    "leads": [],
@@ -1504,13 +1503,12 @@
     ],
     "said": "Our original development project is proposed for Port Westward near Clatskanie, Oregon and adjacent to the Columbia River maritime channel. If all permitting approvals are granted, this site will be the home to a renewable diesel and sustainable aviation fuel hub with production capacity of up to 50,000 barrels of clean fuel per day. ... Federal Facility Permit Pending",
     "publisher": "NXTClean Fuels",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel 2",
-     "day": "2026-12-21"
+     "by": "second reader, biodiesel_v13",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-12-21",
-    "part": "renewable diesel plants"
+    "as_of": "2026-12-21"
    }
   },
   {
@@ -1552,6 +1550,56 @@
      "day": "2026-12-22"
     },
     "as_of": "2026-12-22"
+   }
+  },
+  {
+   "name": "CHS",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/823277/000082327726000039/chscp-20260831.htm"
+    ],
+    "said": "The Registrant has no voting or non-voting common equity (the Registrant is a member cooperative). ... The Registrant has no common stock outstanding.",
+    "publisher": "CHS",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v13",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Its members: farmers, ranchers and member cooperatives. Only its five series of preferred stock trade, on Nasdaq.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/823277/000082327726000039/chscp-20260831.htm"
+    ],
+    "said": "As a cooperative, we are owned by farmers, ranchers and member cooperatives (referred to herein as “members”) across the United States. We also have preferred shareholders who own shares of our five series of preferred stock, which are listed and traded on the Global Select Market of The Nasdaq Stock Market",
+    "publisher": "CHS",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v13",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "closely held"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Crushes soybeans into oil and meal for food, feed and renewable fuel. Its plants at Fairmont and Mankato, Minnesota, process about 119 million bushels a year. In November 2026 it began to build a USD 700 million plant at Evansville, Wisconsin, for 80 million bushels more.",
+    "pages": [
+     "https://www.chsinc.com/evansville-soy-processing"
+    ],
+    "said": "Construction began in early November on the new $700 million CHS soybean processing facility in Evansville, Wis. The new plant will process 80 million bushels of U.S.-grown soybeans annually ... help meet growing demand across food, feed and renewable fuel ... existing soy processing operations at Fairmont and Mankato, Minnesota. Together, those two facilities currently process approximately 119 million bushels of soybeans annually.",
+    "publisher": "CHS",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, biodiesel_v13",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-11"
    }
   }
  ],

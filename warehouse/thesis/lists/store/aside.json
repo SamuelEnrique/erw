@@ -189,5 +189,14 @@
    ],
    "as": "which make jet fuel from ethanol and not from fats and oils"
   }
+ },
+ "crude": {
+  "companies": [
+   {
+    "name": "STAX Engineering",
+    "why": "cleans the exhaust of ships at berth in California; its page ties it to no crude leaving the country (both readers of try 4)"
+   }
+  ],
+  "ranks": []
  }
 }

@@ -1027,18 +1027,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Travel center chain that offers EV charging at about 245 of its sites at the end of 2025, under an agreement with General Motors for up to 2,000 fast charging stalls at up to 500 US locations.",
+    "value": "Travel center chain with fast charging for cars at 332 of its locations, 1,430 stalls in 40 states, in December 2026, and for heavy trucks at its first three Tesla Megacharger sites.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm"
+     "https://newsroom.pilotcompany.com/pilot-delivers-more-at-every-stop-with-upgraded-experiences-new-truck-parking-and-expanded-ev-charging/"
     ],
-    "said": "Pilot provides charging stations for electric vehicles at approximately 245 travel centers in connection with an agreement with General Motors to develop a nationwide electric vehicle fast charger network of up to 2,000 charging stalls in up to 500 U.S. locations.",
-    "publisher": "Berkshire Hathaway (SEC filing)",
-    "read": "2026-12-21",
+    "said": "Pilot opened its first Tesla Megacharger sites in Ellabell, Georgia, and Tulare, California, in October, followed by North Las Vegas, Nevada, in December. ... Passenger EV Network Reaches 332 Locations and 1,430 Stalls ... across 40 states",
+    "publisher": "Pilot",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_companies",
-     "day": "2026-12-21"
+     "by": "second reader, ev_v15",
+     "day": "2026-12-22"
     },
-    "as_of": "2025-12-31"
+    "as_of": "2026-12-21"
    }
   },
   {
@@ -1046,16 +1046,16 @@
    "status": {
     "value": "Public",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000013/gm-20251231.htm"
+     "https://www.sec.gov/Archives/edgar/data/1467858/000119312526496757/d172624d8k.htm"
     ],
-    "said": "Common Stock, $0.01 par value GM New York Stock Exchange",
+    "said": "Common Stock, $0.01 par value GM The Nasdaq Stock Market LLC",
     "publisher": "General Motors (SEC filing)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_companies",
-     "day": "2026-12-21"
+     "by": "second reader, ev_v15",
+     "day": "2026-12-22"
     },
-    "ticker": "NYSE: GM"
+    "ticker": "Nasdaq: GM"
    },
    "owner": {
     "applies": false,
@@ -1694,19 +1694,19 @@
    },
    "round": null,
    "gaps": [
-    "round: not looked at again in this fill: the store's cell stands"
+    "round: the second reader marked what was found wrong: The page is from May 2022 and gives the USD 20 million convertible note of 5 April 2022, but cannot say it is the latest round; Alliance's later annual reports, with no further money from Alliance, show its share of Francis falling from 17.0% (end of 2023) to 16.7% (2024) and 15.2% (2025), which points to equity issued to others since."
    ],
    "leads": [],
    "role": {
-    "value": "Runs a public fast charging network and is extending it across the middle of the country, with the aim of a station every 50 miles. Businesses can have its stations on their own sites.",
+    "value": "Runs a public fast charging network across the middle of the country, 200 stations in 12 states by its own count, most of them with fast chargers. It said in September 2024 that it had secured a further USD 30 million to build stations.",
     "pages": [
      "https://francisenergy.com/"
     ],
-    "said": "Francis Energy is creating a contiguous electric vehicle direct-current fast charging (DCFC) network every 50 miles across Middle America. ... Hosting a station with us means you’re more than just a pin on the map ... public charging stations across America",
+    "said": "200 stations available 1200+ Sites in development 12 States active ... Our network primarily uses fast chargers ... Francis Energy Secures an Additional $30M Construction Financing for Deployment of Electric Vehicle Charging Stations TULSA, Okla., September 5, 2024",
     "publisher": "Francis Energy",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_v12",
+     "by": "second reader, ev_v15",
      "day": "2026-12-22"
     },
     "as_of": "2026-12-22"
@@ -1718,9 +1718,9 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "status: its about page and home page say neither who owns it nor whether its shares trade",
-    "owner: its about page and home page name no owner or investor",
-    "round: its about page, home page and list of news name no round"
+    "status: its privacy policy names Red E Charging LLC, a Michigan limited liability company, and nothing of whether it is privately held; home, about, terms and careers pages and the California Energy Commission's grant papers of November 2025 and December 2026 were read",
+    "owner: the same pages name no owner, parent or investor; its founder is Abass El-Hage",
+    "round: the same pages and its list of news name no round"
    ],
    "leads": [],
    "role": {
@@ -1744,9 +1744,9 @@
   "Gravity: status: gravitytechnologies.com (home, press room, careers, terms) does not say how it is held, and GV's portfolio lists active and past investments alike; no filer of that name at the SEC",
   "Gravity: round: the same pages give no day or sum; only the press tells of a seed round led by GV in 2023",
   "Terawatt Infrastructure: status: no page of the company or of its investors read here says that it is private or privately held: its home page, its about page, its blog, its release of 2022 on raising more than USD 1 billion and its privacy page were read",
-  "Francis Energy: round: not looked at again in this fill: the store's cell stands",
-  "Red E Charge: status: its about page and home page say neither who owns it nor whether its shares trade",
-  "Red E Charge: owner: its about page and home page name no owner or investor",
-  "Red E Charge: round: its about page, home page and list of news name no round"
+  "Francis Energy: round: the second reader marked what was found wrong: The page is from May 2022 and gives the USD 20 million convertible note of 5 April 2022, but cannot say it is the latest round; Alliance's later annual reports, with no further money from Alliance, show its share of Francis falling from 17.0% (end of 2023) to 16.7% (2024) and 15.2% (2025), which points to equity issued to others since.",
+  "Red E Charge: status: its privacy policy names Red E Charging LLC, a Michigan limited liability company, and nothing of whether it is privately held; home, about, terms and careers pages and the California Energy Commission's grant papers of November 2025 and December 2026 were read",
+  "Red E Charge: owner: the same pages name no owner, parent or investor; its founder is Abass El-Hage",
+  "Red E Charge: round: the same pages and its list of news name no round"
  ]
 }

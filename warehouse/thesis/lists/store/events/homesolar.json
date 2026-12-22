@@ -418,7 +418,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar_v13",
+      "by": "second reader, homesolar_v14",
       "day": "2026-12-22"
      }
     }
@@ -430,7 +430,7 @@
    "read": "2026-12-22",
    "said": "The July 4, 2026, begin-construction deadline has passed, locking in a safe-harbored pipeline ... Projects that missed the begin construction deadline now face a December 31, 2027, placed-in-service cliff. ... lower customer urgency after the expiration of the 25D tax credit. ... Continued third-party-ownership (TPO) eligibility for the ITC through 2030 supports the recovery. The TPO market is expanding as new OEMs, installers and traditional financiers launch or expand TPO products and prepaid leases gain market share (7% in 2026, 28% by 2028). There is also shared confidence among leading financiers that safe-harbor capacity will be able to safely meet demand through 2030.",
    "checked": {
-    "by": "second reader, homesolar_v13",
+    "by": "second reader, homesolar_v14",
     "day": "2026-12-22"
    },
    "state": {
@@ -2234,7 +2234,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar_v13",
+      "by": "second reader, homesolar_v14",
       "day": "2026-12-22"
      }
     }
@@ -2246,11 +2246,23 @@
    "read": "2026-12-22",
    "said": "SAN FRANCISCO, April 28, 2026 ... first issuance in 2026. ... This $584 million securitization transaction ... The Class A Notes were priced with a coupon of 6.30%. The pricing of the Class A-1 Notes reflects a spread of 220 basis points and a 6.353% yield. The initial balance of the Class A Notes represents a 79.3% advance rate on the Securitization Share of ADSAB (present value using a 7.5% discount rate). ... The notes are backed by a diversified portfolio of 38,706 systems",
    "checked": {
-    "by": "second reader, homesolar_v13",
+    "by": "second reader, homesolar_v14",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-08-04",
+    "what": "Sunrun priced its second sale of the year, USD 267 million, on 4 August 2026 at 6.28 percent. That sale refinanced an older pool of systems, and its notes equal 74.2 percent of the value Sunrun puts on the payments.",
+    "pages": [
+     "https://investors.sunrun.com/news-events/press-releases/detail/377/sunrun-prices-267-million-securitization-of-residential"
+    ],
+    "said": "SAN FRANCISCO, Aug. 04, 2026 ... second issuance in 2026. ... This $267 million public securitization involves refinancing a seasoned portfolio of residential solar assets. ... The Class A Notes were priced with a coupon of 6.28%. ... The initial balance of the Class A Notes represents a 74.2% advance rate on ADSAB",
+    "publisher": "Sunrun",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v14",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -3091,7 +3103,6 @@
  "left_out": [],
  "passes": [],
  "gaps": [
-  "2026-12-08 Prepaid leases, in which the home pays for the: told once, and no later held line says where it stands",
-  "2026-04-28 Sunrun priced a USD 584 million sale of notes: told once, and no later held line says where it stands"
+  "2026-12-08 Prepaid leases, in which the home pays for the: told once, and no later held line says where it stands"
  ]
 }

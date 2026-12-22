@@ -130,7 +130,7 @@
   },
   {
    "date": "2026-06",
-   "event": "Berkeley Lab's three median waits for 2025 do not rest"
+   "event": "The sample behind Berkeley Lab's median waits changed"
   },
   {
    "date": "2026-02",
@@ -163,20 +163,20 @@
    "event": "The Department of Energy's station table counted 82,392"
   },
   {
-   "date": "2026-11-03",
-   "event": "Kempower, a maker of fast chargers, reported"
-  },
-  {
    "date": "2026-11-09",
    "event": "EVgo's charging network brought in USD 71.8 million"
   },
   {
-   "date": "2025-12-21",
-   "event": "The Department of Energy's station table counted 66,700"
-  },
-  {
    "date": "2026-11-09",
    "event": "EVgo reported that each of its public stalls sold"
+  },
+  {
+   "date": "2023-06",
+   "event": "The national laboratory now called"
+  },
+  {
+   "date": "2024-08-20",
+   "event": "How much a fast charger is used"
   }
  ],
  "curt": [
@@ -198,15 +198,15 @@
   },
   {
    "date": "2026-05",
-   "event": "Batteries in Texas's ERCOT market earned almost 37%"
-  },
-  {
-   "date": "2026-05",
    "event": "ERCOT's independent market monitor reported that 4.7%"
   },
   {
-   "date": "2026-12-21",
-   "event": "California's battery storage grew from less than 700 MW"
+   "date": "2026-11-17",
+   "event": "CAISO's area sent more than 970 MW"
+  },
+  {
+   "date": "2026-10-28",
+   "event": "Batteries took power equal to about 10 percent"
   }
  ],
  "queue": [
@@ -223,8 +223,8 @@
    "event": "A signed interconnection agreement does not mean"
   },
   {
-   "date": "2026-06",
-   "event": "Solar and battery projects make up most"
+   "date": "2026-08-05",
+   "event": "CAISO's interconnection rules, in the form"
   },
   {
    "date": "2026-06",
@@ -272,15 +272,19 @@
  "biodiesel": [
   {
    "date": "2026-11",
+   "event": "US plants made 2,186 million gallons of renewable diesel"
+  },
+  {
+   "date": "2026-11",
+   "event": "US plants made 971 million gallons of biodiesel"
+  },
+  {
+   "date": "2026-11",
    "event": "Makers and importers generated 7,649,299,403 D4 credits"
   },
   {
    "date": "2026-10-22",
-   "event": "The D4 credit averaged USD 2.23 on the market"
-  },
-  {
-   "date": "2026-10-22",
-   "event": "Wholesale diesel, on the New York futures market"
+   "event": "The D4 credit averaged USD 2.23"
   },
   {
    "date": "2026-10-28",
@@ -288,15 +292,11 @@
   },
   {
    "date": "2026-10-22",
-   "event": "Diamond Green Diesel, Valero"
+   "event": "Diamond Green Diesel, Valero's"
   },
   {
-   "date": "2026-11-30",
-   "event": "US plants could make 5,033 million"
-  },
-  {
-   "date": "2026-11-30",
-   "event": "Biodiesel imports returned in the summer"
+   "date": "2026-03-27",
+   "event": "EPA projected what a gallon would cost"
   }
  ],
  "crude": [

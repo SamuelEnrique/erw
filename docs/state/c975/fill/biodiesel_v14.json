@@ -1,0 +1,39 @@
+{
+ "key": "biodiesel",
+ "niche": "Renewable diesel and biodiesel made in the US",
+ "geography": "United States",
+ "by": "mender of one state of biodiesel (v14)",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "US plants made 971 million gallons of biodiesel in the first",
+   "date": "2026-11",
+   "what": "US plants made 971 million gallons of biodiesel in the first eight months of 2026, up from 775 million a year before but still below the 1,099 million of 2024. The whole of 2025 brought 1,151 million gallons, after 1,671 million in 2024.",
+   "kind": "record or published count",
+   "parties": "EIA",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/totalenergy/data/monthly/pdf/sec10_8.pdf",
+   "title": "EIA Monthly Energy Review, November 2026, Table 10.4a",
+   "said": "Table 10.4a Biodiesel Overview ... 216 3 39,795 1,671 213 ... 149 2 27,402 1,151 147 ... 8-Month Total ..... 126 2 23,119 971 124 ... 2025 8-Month Total ..... 100 1 18,457 775 99 ... 2024 8-Month Total ..... 142 2 26,158 1,099 140",
+   "publisher": "EIA",
+   "state": {
+    "is": "final",
+    "date": "2026-11-30",
+    "what": "In September 2026 US plants made 3,242 thousand barrels, against 2,468 thousand in September 2025 and 3,361 thousand in September 2024.",
+    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=M_EPOORDB_YNP_NUS_MBBL&f=M",
+    "said": "2024 3,026 2,987 3,232 3,178 3,407 3,370 3,477 3,482 3,361 3,449 3,446 3,381 2025 1,861 1,936 2,371 2,479 2,384 2,351 2,492 2,582 2,468 2,371 2,085 2,022 2026 2,157 2,342 2,726 2,861 3,082 3,330 3,397 3,225 3,242",
+    "publisher": "EIA"
+   },
+   "replaces": {
+    "date": "2026-11",
+    "what": "US plants made 971 million gallons of biodiesel in the first eight months of 2026, up from 775 million a year before but still below the 1,099 million of 2024. The whole of 2025 brought 1,151 million gallons, after 1,671 million in 2024."
+   }
+  }
+ ],
+ "not_found": [],
+ "press_only": [],
+ "permission": []
+}

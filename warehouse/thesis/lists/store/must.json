@@ -181,6 +181,18 @@
   {
    "date": "2026-11-09",
    "event": "EVgo cut its 2026 outlook for new stalls by about a fifth, to 1,075 to"
+  },
+  {
+   "date": "2026-11-02",
+   "event": "LS Power's offer for EVgo adds up"
+  },
+  {
+   "date": "2026-07-28",
+   "event": "Nasdaq gave Blink Charging"
+  },
+  {
+   "date": "2026-11-09",
+   "event": "EVgo's total revenue slipped"
   }
  ],
  "pellets": [
@@ -232,7 +244,7 @@
   },
   {
    "date": "2026-03-13",
-   "event": "Venture Global took its CP2 LNG plant in Louisiana into its second phase"
+   "event": "Venture Global decided the second phase of its CP2"
   },
   {
    "date": "2026-04-22",
@@ -289,10 +301,6 @@
    "event": "The U.S. Court of Appeals for the D.C. Circuit upheld"
   },
   {
-   "date": "2026-08-03",
-   "event": "PJM announced which new generation projects"
-  },
-  {
    "date": "2026-08-04",
    "event": "FERC accepted in part and rejected in part the California ISO"
   },
@@ -303,6 +311,14 @@
   {
    "date": "2026-12-03",
    "event": "The Bipartisan American Affordability and Jobs Act of 2026 changes"
+  },
+  {
+   "date": "2026-06",
+   "event": "Several grid operators took no new requests"
+  },
+  {
+   "date": "2026-10-15",
+   "event": "The California ISO closed its window"
   }
  ],
  "queue": [
@@ -316,7 +332,7 @@
   },
   {
    "date": "2026-06-18",
-   "event": "FERC ordered each of the six"
+   "event": "FERC found that CAISO's rules for connecting large loads"
   },
   {
    "date": "2026-07-04",
@@ -336,7 +352,7 @@
   },
   {
    "date": "2026-10-08",
-   "event": "Texas's interconnection rule for large loads"
+   "event": "The Public Utility Commission of Texas's interconnection rule"
   },
   {
    "date": "2026-12-10",
@@ -437,10 +453,6 @@
    "event": "Hawaii Renewables began commercial operations"
   },
   {
-   "date": "2026-08-28",
-   "event": "Montana Renewables and the Department of Energy cut"
-  },
-  {
    "date": "2026-08-31",
    "event": "EPA decided 34 small refinery petitions"
   },
@@ -459,6 +471,22 @@
   {
    "date": "2026-06-10",
    "event": "The D4 credit, which biomass-based diesel earns"
+  },
+  {
+   "date": "2026-08-28",
+   "event": "The Department of Energy's loan to Montana Renewables"
+  },
+  {
+   "date": "2026-10-14",
+   "event": "LanzaJet's owners and lenders"
+  },
+  {
+   "date": "2025-12",
+   "event": "CVR Energy turned"
+  },
+  {
+   "date": "2026-11",
+   "event": "At the end of November 2026, 1,375,381,367"
   }
  ]
 }

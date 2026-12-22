@@ -313,7 +313,19 @@
   },
   {
    "name": "Grid United",
-   "status": null,
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm"
+    ],
+    "said": "Grid United (energy infrastructure company) Co-founder & Chairman (2021-present) ... Other Current Public Company Directorships: •None",
+    "publisher": "Meta Platforms, proxy statement of 16 April 2026 (the biography of its director John Arnold, chairman of Grid United, who sits on the board of no other public company)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v11",
+     "day": "2026-12-22"
+    }
+   },
    "owner": {
     "value": "Co-founded by John Arnold, its chairman; its shareholders are not published",
     "pages": [
@@ -330,8 +342,7 @@
    },
    "round": null,
    "gaps": [
-    "status: the second reader marked what was found wrong: The page is John Arnold's biography: co-founder and chairman of Grid United, a developer; it does not say the company is privately held.",
-    "round: gridunited.com, its founders' pages and the SEC's name list give no equity round; only the press tells of its chairman's money"
+    "round: gridunited.com, its founders' pages, its Texas filings and ALLETE's annual report give no equity round; only the press tells of its chairman's money"
    ],
    "leads": [
     {
@@ -870,8 +881,8 @@
    },
    "round": null,
    "gaps": [
-    "status: no page of the company says that it is privately held; its privacy policy names only GridUnity, Inc., a New Jersey company, which the second reader of tc_s1 found to be no proof; no exchange, parent or later buyer is named on its pages",
-    "round: its own pages tell of no equity round, only of the federal grant announced on 18 October 2024 (USD 49.5 million, which it now gives as USD 45 million); the search of SEC filings by name is closed to the reader"
+    "status: its About, careers, terms, privacy and news pages, its releases of 2022 to 2026, its PR Newswire list, MassCEC's portfolio and OSTI say neither private nor public",
+    "round: no equity round on its own pages; the federal grant of 18 October 2024 is an award, told as an event"
    ],
    "leads": [
     {
@@ -1392,16 +1403,16 @@
     }
    },
    "owner": {
-    "value": "National Grid Partners (since 2021), among others",
+    "value": "Wellington Management, among others",
     "pages": [
-     "https://tsconductor.com/news/"
+     "https://www.wellington.com/en/capabilities/private-investing/our-investments"
     ],
-    "said": "11/03/21 National Grid Partners Selects TS Conductor for Investment",
-    "publisher": "TS Conductor",
-    "read": "2026-12-21",
+    "said": "Our investments ... Sector: Climate technology TS Conductor TS Conductor delivers 2-3 times the capacity of traditional ACSR",
+    "publisher": "Wellington Management (its list of private investments)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_companies",
-     "day": "2026-12-21"
+     "by": "second reader, tc_v11",
+     "day": "2026-12-22"
     },
     "as": "investors"
    },
@@ -1891,9 +1902,8 @@
  ],
  "plants": [],
  "gaps": [
-  "Grid United: status: the second reader marked what was found wrong: The page is John Arnold's biography: co-founder and chairman of Grid United, a developer; it does not say the company is privately held.",
-  "Grid United: round: gridunited.com, its founders' pages and the SEC's name list give no equity round; only the press tells of its chairman's money",
-  "GridUnity: status: no page of the company says that it is privately held; its privacy policy names only GridUnity, Inc., a New Jersey company, which the second reader of tc_s1 found to be no proof; no exchange, parent or later buyer is named on its pages",
-  "GridUnity: round: its own pages tell of no equity round, only of the federal grant announced on 18 October 2024 (USD 49.5 million, which it now gives as USD 45 million); the search of SEC filings by name is closed to the reader"
+  "Grid United: round: gridunited.com, its founders' pages, its Texas filings and ALLETE's annual report give no equity round; only the press tells of its chairman's money",
+  "GridUnity: status: its About, careers, terms, privacy and news pages, its releases of 2022 to 2026, its PR Newswire list, MassCEC's portfolio and OSTI say neither private nor public",
+  "GridUnity: round: no equity round on its own pages; the federal grant of 18 October 2024 is an award, told as an event"
  ]
 }
